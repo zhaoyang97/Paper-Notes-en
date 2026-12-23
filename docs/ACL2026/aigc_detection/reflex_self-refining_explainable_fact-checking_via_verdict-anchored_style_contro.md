@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c06f893c7298c199
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/) for clean math rendering, diagrams, and cross-venue search.
+
 # REFLEX: Self-Refining Explainable Fact-Checking via Verdict-Anchored Style Control
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: c06f893c7298c199
 **Code**: The paper claims to be open-sourced; specific URL not provided in the cache  
 **Area**: AIGC Detection / Explainable Fact-Checking  
 **Keywords**: Explainable Fact-Checking, Activation Steering, Hallucination Suppression, Verdict-Anchored Explanation, Self-Refinement  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/](https://en.papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/)  
 
 ## TL;DR
 REFLEX binds verdict prediction and explanation generation in fact-checking by constructing internal steering vectors from self-disagreement samples between the backbone and fine-tuned models. Without relying on search APIs or closed-source teacher models, it improves the verdict Macro-F1 and produces shorter, more consistent, and less misleading explanations.

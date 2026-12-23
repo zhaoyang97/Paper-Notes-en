@@ -13,13 +13,17 @@ tags:
   - "AsynKV"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don’t Pause! Every prediction matters in a streaming video
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.24317](https://arxiv.org/abs/2604.24317)  
 **Paper**: [Project Page](https://arxiv.org/abs/2604.24317)  
 **Area**: Video Understanding  
-**Keywords**: Streaming Video Understanding, Proactive VideoQA, SPOT-Bench, Timeliness-F1, AsynKV
+**Keywords**: Streaming Video Understanding, Proactive VideoQA, SPOT-Bench, Timeliness-F1, AsynKV  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/](https://en.papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/)  
 
 ## TL;DR
 Addressing the flaw where current streaming benchmarks rely on retrospective "pause-ask-play" setups and overlook idle dead-time, this paper introduces SPOT-Bench—the first benchmark for continuous proactive streaming prediction—along with a time-sensitive metric Timeliness-F1, and proposes AsynKV, an asynchronous training-free KV cache adaptation that suppresses response echoing by utilizing dead-time.

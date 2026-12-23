@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c8f076d2804862a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/beyond_explicit_refusals_soft-failure_attacks_on_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/beyond_explicit_refusals_soft-failure_attacks_on_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18663](https://arxiv.org/abs/2604.18663)  
 **Code**: None  
 **Area**: AI Safety / RAG Security  
-**Keywords**: RAG Attack, Soft-Failure, Adversarial Document, Evolutionary Optimization, Availability Attack
+**Keywords**: RAG Attack, Soft-Failure, Adversarial Document, Evolutionary Optimization, Availability Attack  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/beyond_explicit_refusals_soft-failure_attacks_on_retrieval-augmented_generation/](https://en.papernotes.org/ACL2026/llm_safety/beyond_explicit_refusals_soft-failure_attacks_on_retrieval-augmented_generation/)  
 
 ## TL;DR
 

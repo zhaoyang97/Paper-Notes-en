@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 320676a24c075fb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Token is Worth over 1,000 Tokens: Efficient Knowledge Distillation through Low-Rank Clone
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.12781](https://arxiv.org/abs/2505.12781)  
 **Code**: GitHub + HuggingFace (mentioned in the paper)  
 **Area**: Model Compression / Knowledge Distillation
-**Keywords**: knowledge distillation, low-rank projection, small language models, activation cloning, efficient pretraining
+**Keywords**: knowledge distillation, low-rank projection, small language models, activation cloning, efficient pretraining  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/](https://en.papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/)  
 
 ## TL;DR
 This paper proposes Low-Rank Clone (LRC), which compresses teacher weights into student weights via learnable low-rank projection matrices (soft pruning), while aligning intermediate activations of both attention and FFN modules (activation cloning). A 1.7B model trained on only 20B tokens surpasses Qwen3-1.7B trained on 36T tokens (64.98 vs. 63.17), achieving a **1,000× improvement in training efficiency**.

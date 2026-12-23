@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06f3d7b1be0c1648
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16839](https://arxiv.org/abs/2604.16839)  
 **Code**: [GitHub](https://github.com/hela-mem)  
 **Area**: LLM Agent / Memory Systems  
-**Keywords**: Hebbian Learning, Associative Memory, Long-term Dialogue, Episodic-Semantic Dual-path, Spreading Activation
+**Keywords**: Hebbian Learning, Associative Memory, Long-term Dialogue, Episodic-Semantic Dual-path, Spreading Activation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/](https://en.papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/)  
 
 ## TL;DR
 HeLa-Mem proposes a neuroscience-inspired memory architecture for LLM agents that models conversation history as a dynamic graph with Hebbian learning dynamics. It strengthens inter-memory connections through co-activation, condenses hub memories into semantic knowledge via reflective distillation, and combines semantic similarity with Hebbian spreading activation in a dual-path retrieval process, achieving state-of-the-art performance on LoCoMo with significantly fewer tokens.

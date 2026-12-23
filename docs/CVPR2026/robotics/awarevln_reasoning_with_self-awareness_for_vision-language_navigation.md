@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da64212107b968fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/awarevln_reasoning_with_self-awareness_for_vision-language_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/awarevln_reasoning_with_self-awareness_for_vision-language_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AwareVLN: Reasoning with Self-awareness for Vision-Language Navigation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.22816](https://arxiv.org/abs/2605.22816)  
 **Code**: https://gwxuan.github.io/AwareVLN/ (Project Page)  
 **Area**: Robotics / Embodied Navigation / Multi-modal VLM  
-**Keywords**: Vision-Language Navigation, Self-aware Reasoning, Sparse Reasoning, Auto-Data Engine, VLN-CE
+**Keywords**: Vision-Language Navigation, Self-aware Reasoning, Sparse Reasoning, Auto-Data Engine, VLN-CE  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/awarevln_reasoning_with_self-awareness_for_vision-language_navigation/](https://en.papernotes.org/CVPR2026/robotics/awarevln_reasoning_with_self-awareness_for_vision-language_navigation/)  
 
 ## TL;DR
 AwareVLN equips end-to-end VLN models with "self-aware reasoning" capabilities—sparsely triggering structured reasoning only at critical navigation nodes (subtask completion, path deviation, or stopping errors). It utilizes an automated data engine that requires no manual annotation to generate introspective supervision, enabling a pure monocular RGB agent to significantly outperform previous SOTA models on R2R-CE and RxR-CE.

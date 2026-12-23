@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70b41e6fbf34dc1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCOPE: Scene-Contextualized Incremental Few-Shot 3D Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.06572](https://arxiv.org/abs/2603.06572)  
 **Code**: [GitHub](https://github.com/thengane/SCOPE)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Incremental Few-Shot Learning, 3D Semantic Segmentation, Prototype Network, Background Mining, Point Cloud
+**Keywords**: Incremental Few-Shot Learning, 3D Semantic Segmentation, Prototype Network, Background Mining, Point Cloud  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/](https://en.papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/)  
 
 ## TL;DR
 SCOPE proposes a plug-and-play background-guided prototype enrichment framework. After training on base classes, a class-agnostic segmentation model is utilized to mine pseudo-instances from background regions to establish an Instance Prototype Bank (IPB). When novel classes emerge in a few-shot manner, background prototypes are fused with few-shot prototypes using Contextual Prototype Retrieval (CPR) and Attention-Based Prototype Enrichment (APE), achieving up to 6.98% improvement in novel class IoU on ScanNet/S3DIS.

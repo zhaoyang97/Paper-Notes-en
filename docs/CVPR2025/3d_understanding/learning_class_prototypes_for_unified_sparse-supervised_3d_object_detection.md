@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 789609fbcdca6214
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/learning_class_prototypes_for_unified_sparse-supervised_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/learning_class_prototypes_for_unified_sparse-supervised_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Class Prototypes for Unified Sparse-Supervised 3D Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21099](https://arxiv.org/abs/2503.21099)  
 **Code**: [GitHub](https://github.com/zyrant/CPDet3D)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D object detection, sparse supervision, prototype learning, optimal transport, self-training
+**Keywords**: 3D object detection, sparse supervision, prototype learning, optimal transport, self-training  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/learning_class_prototypes_for_unified_sparse-supervised_3d_object_detection/](https://en.papernotes.org/CVPR2025/3d_understanding/learning_class_prototypes_for_unified_sparse-supervised_3d_object_detection/)  
 
 ## TL;DR
 

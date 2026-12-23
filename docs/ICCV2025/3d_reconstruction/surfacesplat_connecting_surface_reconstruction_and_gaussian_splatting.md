@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e33c84f203ec760
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/surfacesplat_connecting_surface_reconstruction_and_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/surfacesplat_connecting_surface_reconstruction_and_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SurfaceSplat: Connecting Surface Reconstruction and Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15602](https://arxiv.org/abs/2507.15602)  
 **Code**: [https://github.com/aim-uofa/SurfaceSplat](https://github.com/aim-uofa/SurfaceSplat)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Surface Reconstruction, Gaussian Splatting, SDF, Sparse-View, Novel View Synthesis
+**Keywords**: Surface Reconstruction, Gaussian Splatting, SDF, Sparse-View, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/surfacesplat_connecting_surface_reconstruction_and_gaussian_splatting/](https://en.papernotes.org/ICCV2025/3d_reconstruction/surfacesplat_connecting_surface_reconstruction_and_gaussian_splatting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f9c15ed88a6c179
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's a (Blind) Match! Towards Vision-Language Correspondence without Parallel Data
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.24129](https://arxiv.org/abs/2503.24129)  
 **Code**: [https://dominik-schnaus.github.io/itsamatch](https://dominik-schnaus.github.io/itsamatch) (project page available)  
 **Area**: Multimodal VLM  
-**Keywords**: Unsupervised Alignment, Quadratic Assignment Problem, Vision-Language Matching, Platonic Representation Hypothesis, Gromov-Wasserstein
+**Keywords**: Unsupervised Alignment, Quadratic Assignment Problem, Vision-Language Matching, Platonic Representation Hypothesis, Gromov-Wasserstein  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/](https://en.papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 185b72d5a88d3fd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViSpec: Accelerating Vision-Language Models with Vision-Aware Speculative Decoding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15235](https://arxiv.org/abs/2509.15235)  
 **Code**: [GitHub](https://github.com/KangJialiang/ViSpec)  
 **Area**: Multimodal VLM
-**Keywords**: Speculative decoding, VLM acceleration, image token compression, draft model, inference acceleration
+**Keywords**: Speculative decoding, VLM acceleration, image token compression, draft model, inference acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_efficiency/vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin/](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin/)  
 
 ## TL;DR
 

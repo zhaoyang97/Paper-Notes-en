@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1bf0181b3cd3ccc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computational Speckle Pattern Interferometry
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Computational_Speckle_Pattern_Interferometry_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Speckle Interferometry, Single-Frame Displacement Recovery, Matrix Factorization Calibration, Phasor, Optical Flow Reconstruction
+**Keywords**: Speckle Interferometry, Single-Frame Displacement Recovery, Matrix Factorization Calibration, Phasor, Optical Flow Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/](https://en.papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/)  
 
 ## TL;DR
 Reformulates classic Electronic Speckle Pattern Interferometry (ESPI) into an inner product model of "speckle appearance vector $\times$ displacement phasor vector". It calibrates the system without precise phase-shifting hardware via a single matrix factorization, and then recovers sub-micron per-pixel displacements from a **single** speckle pattern using a Horn-Schunck-style energy functional, while additionally reading out the amount of in-exposure motion using the phasor amplitude.

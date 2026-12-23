@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3c85e5d1a777f2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoOpt: A Dataset and a Unified Framework for Automating Optimization Problem Solving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21436](https://arxiv.org/abs/2510.21436)  
 **Code**: [https://github.com/Shobhit1201/AutoOpt](https://github.com/Shobhit1201/AutoOpt)  
 **Area**: Optimization Automation
-**Keywords**: Image OCR, LaTeX-to-PYOMO, Bilevel Optimization Solving, Mathematical Programming, Handwriting Recognition
+**Keywords**: Image OCR, LaTeX-to-PYOMO, Bilevel Optimization Solving, Mathematical Programming, Handwriting Recognition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/](https://en.papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/)  
 
 ## TL;DR
 AutoOpt introduces the first end-to-end framework for converting optimization problem images to executable code — comprising the AutoOpt-11k dataset of 11,554 optimization formula images (handwritten + printed), an M1 hybrid encoder (ResNet+Swin→mBART) for image-to-LaTeX conversion (BLEU 96.70), an M2 DeepSeek-Coder module for LaTeX-to-PYOMO translation, and an M3 bilevel decomposition solver, achieving an overall pipeline success rate of 94.20%.

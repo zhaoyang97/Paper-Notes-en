@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6154527521172dd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/) for clean math rendering, diagrams, and cross-venue search.
+
 # TriLite: Efficient WSOL with Universal Visual Features and Tri-Region Disentanglement
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23120](https://arxiv.org/abs/2602.23120)  
 **Code**: Coming Soon  
 **Area**: Human Understanding  
-**Keywords**: Weakly Supervised Object Localization (WSOL), ViT, DINOv2, Tri-region Disentanglement, Parameter-efficient
+**Keywords**: Weakly Supervised Object Localization (WSOL), ViT, DINOv2, Tri-region Disentanglement, Parameter-efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/](https://en.papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/)  
 
 ## TL;DR
 

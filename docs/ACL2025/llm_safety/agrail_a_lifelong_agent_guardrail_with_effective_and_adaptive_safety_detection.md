@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3293b1f1b8d90045
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/agrail_a_lifelong_agent_guardrail_with_effective_and_adaptive_safety_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/agrail_a_lifelong_agent_guardrail_with_effective_and_adaptive_safety_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11448](https://arxiv.org/abs/2502.11448)  
 **Code**: [https://eddyluo1232.github.io/AGrail/](https://eddyluo1232.github.io/AGrail/)  
 **Area**: LLM Safety  
-**Keywords**: LLM Agent, Guardrail, Safety Detection, test-time adaptation, Memory Module
+**Keywords**: LLM Agent, Guardrail, Safety Detection, test-time adaptation, Memory Module  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/agrail_a_lifelong_agent_guardrail_with_effective_and_adaptive_safety_detection/](https://en.papernotes.org/ACL2025/llm_safety/agrail_a_lifelong_agent_guardrail_with_effective_and_adaptive_safety_detection/)  
 
 ## TL;DR
 

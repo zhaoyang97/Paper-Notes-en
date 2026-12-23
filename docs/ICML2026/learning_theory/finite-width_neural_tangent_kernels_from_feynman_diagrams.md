@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3d599f079bc760d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finite-Width Neural Tangent Kernels from Feynman Diagrams
 
 **Conference**: ICML2026  
 **arXiv**: [2508.11522](https://arxiv.org/abs/2508.11522)  
 **Code**: https://github.com/PhilippMisofCH/ntk-unlimited  
 **Area**: Learning Theory / Neural Tangent Kernel / Finite-width corrections  
-**Keywords**: Neural Tangent Kernel, Finite-width, Feynman diagrams, 1/n expansion, Critical initialization
+**Keywords**: Neural Tangent Kernel, Finite-width, Feynman diagrams, 1/n expansion, Critical initialization  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/](https://en.papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/)  
 
 ## TL;DR
 This paper adapts Feynman diagrams from quantum field theory to neural network analysis, providing a graphical framework of rules for the "finite-width statistical corrections of NTK." This transforms extremely tedious layer-wise recursive derivations into a "draw and translate" process. It proves the critical stability of NTK and demonstrates that scale-invariant activations like ReLU have no finite-width corrections on the diagonal. Numerically, the results align with sampled networks at widths $n \gtrsim 20$.

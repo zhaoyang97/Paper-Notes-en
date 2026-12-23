@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e834f58d2f35693
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/beyond_sharpness_a_flatness_decomposition_framework_for_efficient_continual_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/beyond_sharpness_a_flatness_decomposition_framework_for_efficient_continual_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Sharpness: A Flatness Decomposition Framework for Efficient Continual Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.07636](https://arxiv.org/abs/2601.07636)  
 **Code**: Not available  
 **Area**: Model Compression
-**Keywords**: continual learning, Sharpness-Aware Minimization, Flatness Decomposition, catastrophic forgetting, Loss Landscape
+**Keywords**: continual learning, Sharpness-Aware Minimization, Flatness Decomposition, catastrophic forgetting, Loss Landscape  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/beyond_sharpness_a_flatness_decomposition_framework_for_efficient_continual_lear/](https://en.papernotes.org/AAAI2026/model_compression/beyond_sharpness_a_flatness_decomposition_framework_for_efficient_continual_lear/)  
 
 ## TL;DR
 

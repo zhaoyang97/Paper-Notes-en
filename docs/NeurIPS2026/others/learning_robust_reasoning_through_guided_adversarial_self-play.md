@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260200173gasp001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/others/learning_robust_reasoning_through_guided_adversarial_self-play/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/others/learning_robust_reasoning_through_guided_adversarial_self-play/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Robust Reasoning through Guided Adversarial Self-Play
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260200173gasp001
 **OpenReview**: [https://openreview.net/forum?id=BiyhNYlJ62](https://openreview.net/forum?id=BiyhNYlJ62)  
 **Paper**: [https://arxiv.org/abs/2602.00173](https://arxiv.org/abs/2602.00173)  
 **Area**: Others  
-**Keywords**: robust reasoning, adversarial self-play, verifiable reward RL, in-distribution repair guidance, error diagnosis and recovery
+**Keywords**: robust reasoning, adversarial self-play, verifiable reward RL, in-distribution repair guidance, error diagnosis and recovery  
+**Web**: [https://en.papernotes.org/NeurIPS2026/others/learning_robust_reasoning_through_guided_adversarial_self-play/](https://en.papernotes.org/NeurIPS2026/others/learning_robust_reasoning_through_guided_adversarial_self-play/)  
 
 ## TL;DR
 GASP introduces an adversarial self-play framework within a single model—pairing a polluter that generates locally coherent corruptions with an agent trained to detect and repair errors—augmented by in-distribution repair guidance to achieve dramatic gains in reasoning robustness and clean accuracy using only verifiable outcome rewards.

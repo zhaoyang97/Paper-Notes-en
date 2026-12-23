@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 96c8e2ed49aa5099
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/do_vision-language_models_measure_up_benchmarking_visual_measurement_reading_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/do_vision-language_models_measure_up_benchmarking_visual_measurement_reading_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Vision-Language Models Measure Up? Benchmarking Visual Measurement Reading with MeasureBench
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 96c8e2ed49aa5099
 **Code**: https://flageval-baai.github.io/MeasureBenchPage/ (Project page, including data and synthesis pipeline)  
 **Area**: Multimodal VLM  
 **Keywords**: Gauge reading, fine-grained perception, VLM benchmark, data synthesis, reinforcement fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/do_vision-language_models_measure_up_benchmarking_visual_measurement_reading_wit/](https://en.papernotes.org/CVPR2026/multimodal_vlm/do_vision-language_models_measure_up_benchmarking_visual_measurement_reading_wit/)  
 
 ## TL;DR
 MeasureBench constructs a "reading" benchmark using 2,442 real and synthetic images of measuring instruments. It reveals that even the most powerful frontier VLMs achieve an overall accuracy of only around 30%. While they can identify units and instrument types (>90%), they fail to accurately read the values corresponding to pointers or scales, exposing a fundamental bottleneck in fine-grained spatial localization for VLMs.

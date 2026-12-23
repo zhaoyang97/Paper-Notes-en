@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d81a734c6c5baa55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/social_computing/t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/social_computing/t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca/) for clean math rendering, diagrams, and cross-venue search.
+
 # T2Agent: A Tool-augmented Multimodal Misinformation Detection Agent with Monte Carlo Tree Search
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2505.19768](https://arxiv.org/abs/2505.19768)  
 **Code**: [github.com/cuixing100876/T2Agent](https://github.com/cuixing100876/T2Agent)  
 **Area**: Social Computing
-**Keywords**: Multimodal Misinformation Detection, Monte Carlo Tree Search, Tool-augmented Agent, Multi-source Verification, Training-free Detection
+**Keywords**: Multimodal Misinformation Detection, Monte Carlo Tree Search, Tool-augmented Agent, Multi-source Verification, Training-free Detection  
+**Web**: [https://en.papernotes.org/AAAI2026/social_computing/t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca/](https://en.papernotes.org/AAAI2026/social_computing/t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca/)  
 
 ## TL;DR
 

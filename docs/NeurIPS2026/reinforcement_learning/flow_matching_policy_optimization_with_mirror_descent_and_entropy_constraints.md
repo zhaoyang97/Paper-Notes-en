@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: e270937e6937807b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Matching Policy Optimization with Mirror Descent and Entropy Constraints
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: e270937e6937807b
 **OpenReview**: [https://openreview.net/forum?id=zxpb2T9sJT](https://openreview.net/forum?id=zxpb2T9sJT)  
 **Code**: [https://github.com/gtanaelle/FMER.git](https://github.com/gtanaelle/FMER.git)  
 **Area**: Reinforcement Learning  
-**Keywords**: flow matching, policy optimization, mirror descent, entropy constraints, reinforcement learning
+**Keywords**: flow matching, policy optimization, mirror descent, entropy constraints, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/)  
 
 ## TL;DR
 Addressing the core bottlenecks of gradient instability and intractable policy entropy in diffusion-based continuous control, this paper introduces Flow Matching Policy Optimization with Mirror Descent and Entropy Constraints (FMER), achieving simulation-free policy training alongside unbiased bounded-action entropy control across sparse-reward FrankaKitchen and continuous MuJoCo benchmarks.

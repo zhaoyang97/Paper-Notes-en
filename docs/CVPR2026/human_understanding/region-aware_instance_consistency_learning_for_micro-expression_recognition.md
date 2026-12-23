@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c14255eca3a6f31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Region-Aware Instance Consistency Learning for Micro-Expression Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Region-Aware_Instance_Consistency_Learning_for_Micro-Expression_Recognition_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / Micro-Expression Recognition  
-**Keywords**: Micro-Expression Recognition, Apex-free, Instance Consistency, Attention Consistency, Self-supervised
+**Keywords**: Micro-Expression Recognition, Apex-free, Instance Consistency, Attention Consistency, Self-supervised  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/](https://en.papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/)  
 
 ## TL;DR
 This paper views a micro-expression sequence as a multi-instance set composed of "onset frame + multiple middle frames." By using a Siamese network to force the alignment of attention maps across different instances (IRC) and employing learnable facial queries to uncover neglected weak activation regions (MRD), the method completely eliminates the need for expensive apex frame annotations and outperforms state-of-the-art (SOTA) methods across four public datasets.

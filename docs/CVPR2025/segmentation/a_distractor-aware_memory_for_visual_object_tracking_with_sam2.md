@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c438870623b24613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/a_distractor-aware_memory_for_visual_object_tracking_with_sam2/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/a_distractor-aware_memory_for_visual_object_tracking_with_sam2/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Distractor-Aware Memory for Visual Object Tracking with SAM2
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17576](https://arxiv.org/abs/2411.17576)  
 **Code**: [https://github.com/jovanavidenovic/DAM4SAM](https://github.com/jovanavidenovic/DAM4SAM)  
 **Area**: Segmentation / Visual Object Tracking  
-**Keywords**: SAM2, Distractor-Aware Memory, Visual Object Tracking, Memory Management, Robustness
+**Keywords**: SAM2, Distractor-Aware Memory, Visual Object Tracking, Memory Management, Robustness  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/a_distractor-aware_memory_for_visual_object_tracking_with_sam2/](https://en.papernotes.org/CVPR2025/segmentation/a_distractor-aware_memory_for_visual_object_tracking_with_sam2/)  
 
 ## TL;DR
 

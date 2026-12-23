@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11c0a6a90866c3f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Answers to Arguments: Toward Trustworthy Clinical Diagnostic Reasoning with Toulmin-Guided Curriculum Goal-Conditioned Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11137](https://arxiv.org/abs/2604.11137)  
 **Code**: [https://github.com/Leonard-zc/CGCL](https://github.com/Leonard-zc/CGCL)  
 **Area**: Medical NLP  
-**Keywords**: Clinical Reasoning, Toulmin Argumentation Model, Curriculum Learning, Goal-Conditioned Learning, Trustworthy Diagnosis
+**Keywords**: Clinical Reasoning, Toulmin Argumentation Model, Curriculum Learning, Goal-Conditioned Learning, Trustworthy Diagnosis  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/](https://en.papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/)  
 
 ## TL;DR
 This paper adapts the Toulmin argumentation model to the clinical diagnostic process and proposes the CGCL three-stage curriculum training framework (Fact Collection → Hypothesis Testing → Comprehensive Conclusion). Coupled with T-Eval for quantifying reasoning structural integrity, it achieves diagnostic reasoning quality comparable to RL methods without requiring RL.

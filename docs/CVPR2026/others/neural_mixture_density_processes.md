@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 9ea14e19d03ff809
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/neural_mixture_density_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/neural_mixture_density_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Mixture Density Processes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Neural_Mixture_Density_Processes_CVPR_2026_paper.html)  
 **Area**: Probabilistic Meta-Learning / Neural Processes  
-**Keywords**: Neural Processes, Mixture Density, Dirichlet Prior, Importance Sampling, EM/MM Optimization
+**Keywords**: Neural Processes, Mixture Density, Dirichlet Prior, Importance Sampling, EM/MM Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/others/neural_mixture_density_processes/](https://en.papernotes.org/CVPR2026/others/neural_mixture_density_processes/)  
 
 ## TL;DR
 Addressing the limitation where classical Neural Processes (NPs) only output unimodal predictive distributions due to Gaussian likelihood assumptions, this paper proposes Neural Mixture Density Processes (NMDP). By using a Dirichlet latent variable on a simplex to linearly weight a set of task-shared density experts and training with an importance-weighted EM/MM proxy objective, NMDP achieves competitive predictive accuracy, superior uncertainty calibration, and interpretable task representations on heterogeneous, multi-modal function families.

@@ -15,6 +15,9 @@ date: 2026-10-27
 content_hash: 8a3eee0f92436106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Masked Pretraining for Dynamic Point Cloud
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: 8a3eee0f92436106
 **OpenReview**: [https://openreview.net/forum?id=xFR59J1lic](https://openreview.net/forum?id=xFR59J1lic)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: dynamic point cloud, self-supervised pretraining, diffusion models, positional leakage, spatio-temporal representation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/](https://en.papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/)  
 
 ## TL;DR
 

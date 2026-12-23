@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6c4bf322c6300b84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaylorPODA: A Taylor Expansion-Based Method to Improve Post-Hoc Attributions for Opaque Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.10643](https://arxiv.org/abs/2507.10643)  
 **Code**: Provided in Appendix  
 **Area**: Other
-**Keywords**: local attribution, Taylor expansion, post-hoc explainability, feature interaction, AUP optimization
+**Keywords**: local attribution, Taylor expansion, post-hoc explainability, feature interaction, AUP optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/](https://en.papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/)  
 
 ## TL;DR
 Under the Taylor expansion framework, three postulates—precision, federation, and zero-discrepancy—are proposed to regulate feature attribution. An adaptation property is further introduced to optimize the allocation weights of interaction effects via an AUP objective, making TaylorPODA the only post-hoc, model-agnostic attribution method that simultaneously satisfies all postulates and properties.

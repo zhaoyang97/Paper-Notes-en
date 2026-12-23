@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 614fea0c9d7d7823
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeMotion: A Unified Framework for Number-free Text-to-Motion Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.15763](https://arxiv.org/abs/2405.15763)  
 **Code**: Yes ([https://VankouF.github.io/FreeMotion](https://VankouF.github.io/FreeMotion))  
 **Area**: Human Understanding  
-**Keywords**: Text-to-Motion Generation, Multi-person Motion Synthesis, Diffusion Models, Conditional Motion Modeling, Spatial Control
+**Keywords**: Text-to-Motion Generation, Multi-person Motion Synthesis, Diffusion Models, Conditional Motion Modeling, Spatial Control  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/](https://en.papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/)  
 
 ## TL;DR
 

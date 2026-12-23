@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0976678665274a36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.21094](https://arxiv.org/abs/2512.21094)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Evaluation Benchmark  
-**Keywords**: Text-to-Audio-Video Generation, Cross-modal Alignment, Evaluation Benchmark, MLLM-as-Judge, Audio-Visual Imbalance
+**Keywords**: Text-to-Audio-Video Generation, Cross-modal Alignment, Evaluation Benchmark, MLLM-as-Judge, Audio-Visual Imbalance  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/](https://en.papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/)  
 
 ## TL;DR
 T2AV-Compass is the first comprehensive evaluation benchmark for Text-to-Audio-Video (T2AV) generation. It features 500 complex prompts and a dual-level evaluation framework combining low-level signal metrics with high-level MLLM diagnostics. By evaluating 15 cutting-edge T2AV systems, it quantitatively reveals an "audio realism bottleneck," where even top-tier models achieve over 85% realism in video but only approximately 50% in audio.

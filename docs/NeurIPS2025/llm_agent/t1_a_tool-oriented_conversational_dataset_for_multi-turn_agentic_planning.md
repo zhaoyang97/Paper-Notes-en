@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b71535a99d4a8069
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/t1_a_tool-oriented_conversational_dataset_for_multi-turn_agentic_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/t1_a_tool-oriented_conversational_dataset_for_multi-turn_agentic_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # T1: A Tool-Oriented Conversational Dataset for Multi-Turn Agentic Planning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16986](https://arxiv.org/abs/2505.16986)  
 **Code**: [https://github.com/CapitalOne-Research/T1](https://github.com/CapitalOne-Research/T1)  
 **Area**: LLM Agent
-**Keywords**: tool-use, multi-turn dialogue, agentic planning, benchmark, inter-tool dependency
+**Keywords**: tool-use, multi-turn dialogue, agentic planning, benchmark, inter-tool dependency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/t1_a_tool-oriented_conversational_dataset_for_multi-turn_agentic_planning/](https://en.papernotes.org/NeurIPS2025/llm_agent/t1_a_tool-oriented_conversational_dataset_for_multi-turn_agentic_planning/)  
 
 ## TL;DR
 This paper introduces T1, a dataset of 13.5K multi-turn dialogues spanning 9 domains (4 single-domain + 5 cross-domain) and 14 tools, with a focus on inter-tool dependencies and dynamic replanning. A baseline system, T1-Agent (code generation + caching mechanism), is proposed for systematic evaluation. Experiments show that SFT-tuned Llama 8B achieves 87.17% Tool Call F1, surpassing untuned 70B models, yet still trailing closed-source models such as GPT-5 and o3.

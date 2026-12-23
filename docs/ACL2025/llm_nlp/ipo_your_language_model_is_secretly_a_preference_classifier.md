@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fde255ee7c9f9650
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/ipo_your_language_model_is_secretly_a_preference_classifier/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/ipo_your_language_model_is_secretly_a_preference_classifier/) for clean math rendering, diagrams, and cross-venue search.
+
 # IPO: Your Language Model is Secretly a Preference Classifier
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.16182](https://arxiv.org/abs/2502.16182)  
 **Code**: [github](https://github.com/shivank21/Implicit_Preference_Optimization)  
 **Area**: LLM/NLP  
-**Keywords**: Preference Optimization, Reward Modeling, Self-Improvement, DPO, RLHF
+**Keywords**: Preference Optimization, Reward Modeling, Self-Improvement, DPO, RLHF  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/ipo_your_language_model_is_secretly_a_preference_classifier/](https://en.papernotes.org/ACL2025/llm_nlp/ipo_your_language_model_is_secretly_a_preference_classifier/)  
 
 ## TL;DR
 

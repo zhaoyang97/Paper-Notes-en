@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69eb0bb25f6437ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/lavr_scene_latent_conditioned_generative_video_trajectory_re-rendering_using_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/lavr_scene_latent_conditioned_generative_video_trajectory_re-rendering_using_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_LaVR_Scene_Latent_Conditioned_Generative_Video_Trajectory_Re-Rendering_using_Large_CVPR_2026_paper.html)  
 **Code**: None (Project page only: lavr-4d-scene-rerender.github.io)  
 **Area**: Video Generation  
-**Keywords**: Video Re-rendering, Dynamic Novel View Synthesis, 4D Reconstruction Models, Video Diffusion, Camera Trajectory Control
+**Keywords**: Video Re-rendering, Dynamic Novel View Synthesis, 4D Reconstruction Models, Video Diffusion, Camera Trajectory Control  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/lavr_scene_latent_conditioned_generative_video_trajectory_re-rendering_using_lar/](https://en.papernotes.org/CVPR2026/video_generation/lavr_scene_latent_conditioned_generative_video_trajectory_re-rendering_using_lar/)  
 
 ## TL;DR
 Given a monocular video, LaVR feeds the latent states of a pre-trained 4D reconstruction model (CUT3R) as "soft" geometric conditions into a video diffusion model. This allows for both preserving the visual quality of the diffusion prior and maintaining geometric consistency when re-rendering the scene along any novel camera trajectory—outperforming both explicit point cloud conditioning and unconditional baselines in terms of consistency and pose recovery accuracy.

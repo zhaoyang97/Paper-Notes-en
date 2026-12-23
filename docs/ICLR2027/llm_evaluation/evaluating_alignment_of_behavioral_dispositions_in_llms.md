@@ -14,6 +14,9 @@ content_hash: 42aa0156dd7e81b4
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Alignment of Behavioral Dispositions in LLMs
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=NuVpQ65fHJ](https://openreview.net/forum?id=NuVpQ65fHJ)  
 **Code**: [https://kaggle.com/datasets/conferencerelease/alignment-of-behavioral-dispositions-in-llms](https://kaggle.com/datasets/conferencerelease/alignment-of-behavioral-dispositions-in-llms)  
 **Area**: LLM Evaluation  
-**Keywords**: Behavioral Disposition Alignment, Situational Judgment Tests, Distributional Alignment, Directional Alignment, Psychometric Evaluation
+**Keywords**: Behavioral Disposition Alignment, Situational Judgment Tests, Distributional Alignment, Directional Alignment, Psychometric Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/](https://en.papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/)  
 
 ## TL;DR
 This paper introduces Star, an evaluation framework that adapts established psychometric questionnaires into 2,262 human-validated Situational Judgment Tests (SJTs) annotated with 23k human preferences across 25 LLMs, finding that frontier models still contradict high human consensus in 15–20% of cases, collapse onto homogeneous advice (>83% cross-model agreement) when humans disagree, and exhibit a stark gap between self-reported values and revealed advisory behavior.

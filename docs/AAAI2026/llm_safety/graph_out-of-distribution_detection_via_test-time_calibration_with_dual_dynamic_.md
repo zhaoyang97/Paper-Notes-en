@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e01a3ab8d5f2b47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Out-of-Distribution Detection via Test-Time Calibration with Dual Dynamic Dictionaries
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.13541](https://arxiv.org/abs/2511.13541)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Graph OOD Detection, Test-Time Calibration, Graphon Mixture, Dual Dynamic Dictionaries, Priority Queue
+**Keywords**: Graph OOD Detection, Test-Time Calibration, Graphon Mixture, Dual Dynamic Dictionaries, Priority Queue  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/](https://en.papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/)  
 
 ## TL;DR
 

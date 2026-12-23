@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e763f3d41412c470
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_understanding/sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_understanding/sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse-to-Dense: A Free Lunch for Lossless Acceleration of Video Understanding in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19155](https://arxiv.org/abs/2505.19155)  
 **Code**: None  
 **Area**: Video Understanding / LLM Inference Acceleration  
-**Keywords**: Video Large Language Models, Speculative Decoding, Sparse Attention, KV Cache, Lossless Acceleration
+**Keywords**: Video Large Language Models, Speculative Decoding, Sparse Attention, KV Cache, Lossless Acceleration  
+**Web**: [https://en.papernotes.org/ACL2025/video_understanding/sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in/](https://en.papernotes.org/ACL2025/video_understanding/sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in/)  
 
 ## TL;DR
 

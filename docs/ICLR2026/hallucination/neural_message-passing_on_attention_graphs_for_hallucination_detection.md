@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 0fd656bd05e028a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Message-Passing on Attention Graphs for Hallucination Detection
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 0fd656bd05e028a1
 **Code**: [https://github.com/Noired/charm](https://github.com/Noired/charm)  
 **Area**: Hallucination detection / Graph Neural Networks / LLM Interpretability  
 **Keywords**: hallucination detection, attention graph, GNN, message passing, computational traces  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/](https://en.papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/)  
 
 ## TL;DR
 The authors treat internal attention matrices and activations of LLMs as an "attributed directed graph" (tokens as nodes, attention flow as edges). A GNN is used for message passing to detect hallucinations. It is theoretically proven that this framework encompasses previous attention-based heuristics while empirically surpassing them.

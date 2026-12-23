@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1c1234c80032c0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Missing Mass for Differentially Private Domain Discovery
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yBpzF8hp3J](https://openreview.net/forum?id=yBpzF8hp3J)  
 **Code**: See paper Supplement (data processing and experimental code)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Domain Discovery, Missing Mass, Set Union, Top-k Selection
+**Keywords**: Differential Privacy, Domain Discovery, Missing Mass, Set Union, Top-k Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/](https://en.papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/)  
 
 ## TL;DR
 This paper redefines the utility of "domain discovery" in differential privacy—extracting informative high-frequency items from an unknown massive dictionary—from "the number of distinct items (cardinality)" to "the amount of mass (missing mass)." Based on this, it proves that a simple and scalable Weighted Gaussian Mechanism (WGM) provides near-optimal $\ell_1$ missing mass guarantees for Zipf-distributed data and distribution-free $\ell_\infty$ guarantees. These guarantees are extended to private top-k and k-hit set tasks via a meta-algorithm that allocates half the budget to domain discovery and the other half to known-domain algorithms. Experiments on six real-world datasets show that the proposed approach matches or outperforms existing methods.

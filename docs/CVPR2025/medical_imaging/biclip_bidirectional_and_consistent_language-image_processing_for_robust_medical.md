@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed8c22fcd847ba40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiCLIP: Bidirectional and Consistent Language-Image Processing for Robust Medical Image Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.00156](https://arxiv.org/abs/2603.00156)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: Medical Image Segmentation, Vision-Language Models, Bidirectional Fusion, Semi-Supervised, Robustness
+**Keywords**: Medical Image Segmentation, Vision-Language Models, Bidirectional Fusion, Semi-Supervised, Robustness  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/](https://en.papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/)  
 
 ## TL;DR
 BiCLIP proposes a bidirectional consistent vision-language segmentation framework. Through bidirectional multimodal fusion (BMF, letting visual features reversely refine text embeddings) and image augmentation consistency (IAC, regularization across weak/strong perturbations), it maintains robust performance on COVID-19 CT segmentation with only 1% of labeled data and shows tolerance to clinical image degradation (noise/blur).

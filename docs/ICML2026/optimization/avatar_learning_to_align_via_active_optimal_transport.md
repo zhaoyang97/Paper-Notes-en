@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2e25f94c5b095ec6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # AvAtar: Learning to Align via Active Optimal Transport
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2e25f94c5b095ec6
 **Code**: None  
 **Area**: Optimization  
 **Keywords**: Optimal Transport, Active Learning, Alignment, Gradient Propagation, Conjugate Gradient Method  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/](https://en.papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/)  
 
 ## TL;DR
 

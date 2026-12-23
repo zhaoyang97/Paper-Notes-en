@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4a05ed67746f6fc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeAugment: Data Augmentation Search Across All Degrees of Freedom
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.04820](https://arxiv.org/abs/2409.04820)  
 **Code**: [https://tombekor.github.io/FreeAugment-web](https://tombekor.github.io/FreeAugment-web)  
 **Area**: Others  
-**Keywords**: Data Augmentation, AutoML, Differentiable Optimization, Gumbel-Sinkhorn, Bi-level Optimization
+**Keywords**: Data Augmentation, AutoML, Differentiable Optimization, Gumbel-Sinkhorn, Bi-level Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/](https://en.papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/)  
 
 ## TL;DR
 

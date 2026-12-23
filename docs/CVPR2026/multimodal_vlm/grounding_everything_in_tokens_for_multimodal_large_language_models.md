@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 36130e4b3ec27bfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/grounding_everything_in_tokens_for_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/grounding_everything_in_tokens_for_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding Everything in Tokens for Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 36130e4b3ec27bfc
 **Code**: https://getokpage.github.io (Project Page)  
 **Area**: Multimodal VLM  
 **Keywords**: Visual Grounding, Spatial token, MLLM, Grid-offset token, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/grounding_everything_in_tokens_for_multimodal_large_language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/grounding_everything_in_tokens_for_multimodal_large_language_models/)  
 
 ## TL;DR
 GETok augments the MLLM vocabulary with a set of "grid tokens + offset tokens," discretizing the image plane into a 2D anchor grid and using small-step offset iterations for error correction. Without altering the autoregressive architecture, the model represents various grounding forms (points, boxes, masks, polylines) as unified token sequences, achieving SOTA performance in both SFT and RL paradigms.

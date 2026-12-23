@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ac802614d3cfb50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/boost_your_human_image_generation_model_via_direct_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/boost_your_human_image_generation_model_via_direct_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boost Your Human Image Generation Model via Direct Preference Optimization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.20216](https://arxiv.org/abs/2405.20216)  
 **Code**: To be confirmed  
 **Area**: Alignment RLHF / Human Image Generation  
-**Keywords**: DPO, Human Image, Curriculum Learning, Statistics Matching, LoRA
+**Keywords**: DPO, Human Image, Curriculum Learning, Statistics Matching, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/boost_your_human_image_generation_model_via_direct_preference_optimization/](https://en.papernotes.org/CVPR2025/image_generation/boost_your_human_image_generation_model_via_direct_preference_optimization/)  
 
 ## TL;DR
 This paper proposes HG-DPO, which utilizes real human images as winning images (instead of generated image pairs) and designs a three-stage curriculum learning strategy (Easy/Normal/Hard) to progressively bridge the distribution gap between generated and real images. Combined with a statistics matching loss to resolve color shift, it reduces the FID from 37.34 to 29.41 (-21.4%), improves CI-Q from 0.906 to 0.934, and outperforms Diffusion-DPO with a 99.97% win rate.

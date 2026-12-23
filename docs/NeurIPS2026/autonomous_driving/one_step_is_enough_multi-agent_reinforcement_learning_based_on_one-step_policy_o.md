@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 2288904ef8b88b93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/one_step_is_enough_multi-agent_reinforcement_learning_based_on_one-step_policy_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/one_step_is_enough_multi-agent_reinforcement_learning_based_on_one-step_policy_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Step is Enough: Multi-Agent Reinforcement Learning Based on One-Step Policy Optimization for Order Dispatch on Ride-Sharing Platforms
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2507.15351](https://arxiv.org/abs/2507.15351)  
 **Code**: [https://github.com/RS2002/OSPO](https://github.com/RS2002/OSPO)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Vehicle Fleet, Order Dispatch, Multi-Agent Reinforcement Learning, Policy Optimization, One-Step Reward
+**Keywords**: Autonomous Vehicle Fleet, Order Dispatch, Multi-Agent Reinforcement Learning, Policy Optimization, One-Step Reward  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/one_step_is_enough_multi-agent_reinforcement_learning_based_on_one-step_policy_o/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/one_step_is_enough_multi-agent_reinforcement_learning_based_on_one-step_policy_o/)  
 
 ## TL;DR
 Addressing the severe bias and instability of neural critic networks in autonomous vehicle order dispatch, this paper establishes the value homogeneity of homogeneous fleets under rapid transportation network mixing and proposes critic-free Single-Trajectory GRPO (ST-GRPO) along with One-Step Policy Optimization (OSPO), achieving SOTA service rates and pickup efficiency with minimal GPU footprint.

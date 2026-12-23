@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dfcca7706bee8f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Wasserstein Adversarial Imitation Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.05440](https://arxiv.org/abs/2603.05440)  
 **Code**: [GitHub](https://github.com/JackyYang258/LWAIL)  
 **Area**: Imitation Learning/Reinforcement Learning  
-**Keywords**: Wasserstein Distance, ICVF, Dynamics-aware Embedding, State-only Imitation, Few-shot
+**Keywords**: Wasserstein Distance, ICVF, Dynamics-aware Embedding, State-only Imitation, Few-shot  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/)  
 
 ## TL;DR
 The authors propose LWAIL, which utilizes ICVF to learn dynamics-aware latent representations from a small amount of random data. By upgrading the "ground metric" of the Wasserstein distance from Euclidean distance to latent space distance, the method achieves expert-level imitation performance using only a single state trajectory.

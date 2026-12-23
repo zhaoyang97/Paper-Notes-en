@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc4548d135769b0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/sugar_learning_skeleton_representation_with_visual-motion_knowledge_for_action_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/sugar_learning_skeleton_representation_with_visual-motion_knowledge_for_action_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # SUGAR: Learning Skeleton Representation with Visual-Motion Knowledge for Action Recognition
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10091](https://arxiv.org/abs/2511.10091)  
 **Code**: N/A  
 **Area**: Video Understanding / Action Recognition
-**Keywords**: Skeleton-based action recognition, large language models, visual-motion knowledge, contrastive learning, zero-shot recognition
+**Keywords**: Skeleton-based action recognition, large language models, visual-motion knowledge, contrastive learning, zero-shot recognition  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/sugar_learning_skeleton_representation_with_visual-motion_knowledge_for_action_r/](https://en.papernotes.org/AAAI2026/video_understanding/sugar_learning_skeleton_representation_with_visual-motion_knowledge_for_action_r/)  
 
 ## TL;DR
 

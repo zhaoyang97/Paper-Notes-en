@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 358ec4bd1c086bcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/ice_intrinsic_concept_extraction_from_a_single_image_via_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/ice_intrinsic_concept_extraction_from_a_single_image_via_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICE: Intrinsic Concept Extraction from a Single Image via Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19902](https://arxiv.org/abs/2503.19902)  
 **Code**: [https://visual-ai.github.io/ice](https://visual-ai.github.io/ice)  
 **Area**: Image Generation  
-**Keywords**: concept learning, intrinsic concepts, diffusion model, Stable Diffusion, triplet loss, concept decomposition
+**Keywords**: concept learning, intrinsic concepts, diffusion model, Stable Diffusion, triplet loss, concept decomposition  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/ice_intrinsic_concept_extraction_from_a_single_image_via_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/ice_intrinsic_concept_extraction_from_a_single_image_via_diffusion_models/)  
 
 ## TL;DR
 

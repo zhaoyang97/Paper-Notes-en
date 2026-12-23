@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: debd16bff0bf3a4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TEAR: Temporal-aware Automated Red-teaming for Text-to-Video Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.21145](https://arxiv.org/abs/2511.21145)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Text-to-Video Safety, Automated Red-teaming, Temporal-aware, Adversarial Prompt Generation, AI Safety
+**Keywords**: Text-to-Video Safety, Automated Red-teaming, Temporal-aware, Adversarial Prompt Generation, AI Safety  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/](https://en.papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/)  
 
 ## TL;DR
 The study proposes TEAR, the first automated red-teaming framework targeting temporal-dimensional vulnerabilities in T2V models. By utilizing a two-stage optimized temporal-aware test generator and an iterative refinement model, it generates prompts that are textually harmless but trigger harmful videos through temporal dynamics, achieving 80%+ attack success rates on both open-source and commercial T2V models.

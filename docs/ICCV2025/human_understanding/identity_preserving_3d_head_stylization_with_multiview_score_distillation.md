@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: aa0e5015bf52025c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/identity_preserving_3d_head_stylization_with_multiview_score_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/identity_preserving_3d_head_stylization_with_multiview_score_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identity Preserving 3D Head Stylization with Multiview Score Distillation
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: aa0e5015bf52025c
 - **Code**: Not released
 - **Area**: 3D Vision
 - **Keywords**: 3D head stylization, identity preservation, score distillation, GAN, PanoHead
+- **Web**: [https://en.papernotes.org/ICCV2025/human_understanding/identity_preserving_3d_head_stylization_with_multiview_score_distillation/](https://en.papernotes.org/ICCV2025/human_understanding/identity_preserving_3d_head_stylization_with_multiview_score_distillation/)
 
 ## TL;DR
 

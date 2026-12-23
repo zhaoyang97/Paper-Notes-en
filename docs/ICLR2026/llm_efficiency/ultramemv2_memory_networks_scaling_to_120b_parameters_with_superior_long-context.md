@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4bb67f7a36c5a5e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/ultramemv2_memory_networks_scaling_to_120b_parameters_with_superior_long-context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/ultramemv2_memory_networks_scaling_to_120b_parameters_with_superior_long-context/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltraMemV2: Memory Networks Scaling to 120B Parameters with Superior Long-Context Learning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 4bb67f7a36c5a5e2
 **Code**: To be confirmed  
 **Area**: LLM Efficiency  
 **Keywords**: Sparse models, memory layers, long-context learning, MoE alternative architecture, inference efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/ultramemv2_memory_networks_scaling_to_120b_parameters_with_superior_long-context/](https://en.papernotes.org/ICLR2026/llm_efficiency/ultramemv2_memory_networks_scaling_to_120b_parameters_with_superior_long-context/)  
 
 ## TL;DR
 UltraMemV2 redesigns the memory-layer sparse architecture by integrating memory layers into every Transformer block and utilizing more efficient retrieval, value processing, initialization, and computational proportions. This allows the memory network to approach the performance of an 8-expert MoE under the same active computation while demonstrating stronger long-context memory and in-context learning with lower inference memory access.

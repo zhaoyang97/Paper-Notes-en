@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e3e3312fa8797feb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/scaling_value_iteration_networks_to_5000_layers_for_extreme_long-term_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/scaling_value_iteration_networks_to_5000_layers_for_extreme_long-term_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Value Iteration Networks to 5000 Layers for Extreme Long-Term Planning
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: e3e3312fa8797feb
 **Authors**: Yuhui Wang, Qingyuan Wu, Dylan R. Ashley, Francesco Faccio, Weida Li, Chao Huang, Jürgen Schmidhuber
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning  
-**Keywords**: Value Iteration Network, long-term planning, dynamic transition kernel, adaptive highway loss, deep network training
+**Keywords**: Value Iteration Network, long-term planning, dynamic transition kernel, adaptive highway loss, deep network training  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/scaling_value_iteration_networks_to_5000_layers_for_extreme_long-term_planning/](https://en.papernotes.org/ICML2025/reinforcement_learning/scaling_value_iteration_networks_to_5000_layers_for_extreme_long-term_planning/)  
 
 ## TL;DR
 

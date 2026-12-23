@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48eab36d5b5157e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/open_your_eyes_vision_enhances_message_passing_neural_networks_in_link_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/open_your_eyes_vision_enhances_message_passing_neural_networks_in_link_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open Your Eyes: Vision Enhances Message Passing Neural Networks in Link Prediction
 
 **Conference**: ICML2025  
 **arXiv**: [2505.08266](https://arxiv.org/abs/2505.08266)  
 **Code**: [WEIYanbin1999/EGVN](https://github.com/WEIYanbin1999/EGVN)  
 **Area**: Graph Learning / Link Prediction  
-**Keywords**: Graph Neural Networks, Link Prediction, Visual Perception, Multimodal Learning, Structural Features
+**Keywords**: Graph Neural Networks, Link Prediction, Visual Perception, Multimodal Learning, Structural Features  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/open_your_eyes_vision_enhances_message_passing_neural_networks_in_link_predictio/](https://en.papernotes.org/ICML2025/graph_learning/open_your_eyes_vision_enhances_message_passing_neural_networks_in_link_predictio/)  
 
 ## TL;DR
 

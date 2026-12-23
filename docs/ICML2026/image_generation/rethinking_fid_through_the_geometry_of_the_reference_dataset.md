@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe5724e971cec81d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking FID Through the Geometry of the Reference Dataset
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29335](https://arxiv.org/abs/2605.29335)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Generative Model Evaluation  
-**Keywords**: FID, Generative Evaluation, Reference Set Geometry, Distribution Density, Effective Rank
+**Keywords**: FID, Generative Evaluation, Reference Set Geometry, Distribution Density, Effective Rank  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/](https://en.papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/)  
 
 ## TL;DR
 This paper demonstrates that the "lower-is-better" assumption of FID systematically fails across different reference datasets. By introducing two geometric descriptors—distribution density $\langle -\log d_k\rangle$ and effective rank $\mathrm{erank}(A)$—the authors use hierarchical linear modeling to prove these descriptors explain ~70% of the cross-dataset variance in the "sample quality → FID" slope, providing the first quantitative attribution of FID's fragility to the reference set itself.

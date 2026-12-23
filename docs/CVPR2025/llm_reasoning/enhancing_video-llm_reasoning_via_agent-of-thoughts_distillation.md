@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cedec9f4d04de77c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Video-LLM Reasoning via Agent-of-Thoughts Distillation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01694](https://arxiv.org/abs/2412.01694)  
 **Code**: [https://zhengrongz.github.io/AoTD/](https://zhengrongz.github.io/AoTD/)  
 **Area**: Video Understanding / Agent  
-**Keywords**: Agent Distillation, Video Question Answering, Chain-of-Thought (CoT), Spatiotemporal Grounding, Multi-step Reasoning
+**Keywords**: Agent Distillation, Video Question Answering, Chain-of-Thought (CoT), Spatiotemporal Grounding, Multi-step Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/](https://en.papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/)  
 
 ## TL;DR
 AoTD uses an LLM agent to decompose complex video questions into subtasks, invokes expert vision models to execute them, and collects intermediate results as a Chain-of-Thought (CoT). After quality filtering using an LLM, the CoT is distilled into a Video-LLM, enabling the end-to-end model to achieve both accurate answers and interpretable multi-step reasoning capabilities.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5164fc14eb1dc85e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing LLMs in Bayesian Optimization: Preference-Guided Framework for Scientific Discovery
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 5164fc14eb1dc85e
 **Code**: Not yet public  
 **Area**: Bayesian Optimization / Scientific Discovery  
 **Keywords**: Bayesian Optimization, LLM Preference, Region Lifting, Scientific Experiment Optimization, Wet-lab  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/](https://en.papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/)  
 
 ## TL;DR
 LGBO continuously converts LLM semantic preferences about "where is worth trying" into controllable mean shifts of the GP surrogate model. This allows Bayesian optimization (BO) to utilize domain knowledge to accelerate cold starts in scientific discovery tasks without delegating final point selection to potentially unstable LLMs.

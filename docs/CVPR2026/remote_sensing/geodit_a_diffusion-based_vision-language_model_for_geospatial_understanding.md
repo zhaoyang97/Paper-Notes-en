@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f92e4129b48c4098
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoDiT: A Diffusion-based Vision-Language Model for Geospatial Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_GeoDiT_A_Diffusion-based_Vision-Language_Model_for_Geospatial_Understanding_CVPR_2026_paper.html)  
 **Code**: The paper states resources are available on the project page; no explicit repository link provided (⚠️ refer to the original text)  
 **Area**: Remote Sensing / Multimodal VLM / Diffusion Models  
-**Keywords**: Remote Sensing VLM, Discrete Diffusion, Parallel Decoding, Mask-and-Predict, Visual Grounding
+**Keywords**: Remote Sensing VLM, Discrete Diffusion, Parallel Decoding, Mask-and-Predict, Visual Grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/](https://en.papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/)  
 
 ## TL;DR
 GeoDiT shifts text generation for remote sensing images from "autoregressive token-by-token" to "discrete diffusion parallel iterative denoising." Using SigLIP-2 visual conditioning and the LLaDA-8B bidirectional Transformer, it predicts entire sequences at once and refines them through low-confidence remasking, achieving new SOTA on tasks requiring structured output such as multi-object detection, visual grounding, and image captioning.

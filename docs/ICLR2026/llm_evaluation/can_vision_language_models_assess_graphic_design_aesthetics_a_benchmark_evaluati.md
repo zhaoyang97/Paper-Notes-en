@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1f1cc2622cea164
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Vision–Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.01083](https://arxiv.org/abs/2603.01083)  
 **Code**: [https://github.com/arctanxarc/AesEval-Bench](https://github.com/arctanxarc/AesEval-Bench)  
 **Area**: LLM Evaluation  
-**Keywords**: design aesthetics, VLM evaluation, benchmark, indicator-grounded reasoning, graphic design
+**Keywords**: design aesthetics, VLM evaluation, benchmark, indicator-grounded reasoning, graphic design  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati/](https://en.papernotes.org/ICLR2026/llm_evaluation/can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati/)  
 
 ## TL;DR
 The study introduces AesEval-Bench, the first systematic benchmark to evaluate VLM capabilities in graphic design aesthetic assessment (4 dimensions × 12 indicators × 3 tasks). It finds that existing VLMs (including reasoning-enhanced ones) show limited performance in design aesthetics. By utilizing human-guided VLM labeling and indicator-grounded reasoning to construct training data, a fine-tuned 7B model outperforms GPT-5 on precise localization tasks.

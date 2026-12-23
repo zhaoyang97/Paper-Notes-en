@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7073d0509d2c430b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dejavu: Towards Experience Feedback Learning for Embodied Intelligence
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7073d0509d2c430b
 **Code**: Project Page https://dejavu2025.github.io/  
 **Area**: Embodied Intelligence / Robotics  
 **Keywords**: VLA, Experience Replay Retrieval, Residual Policy, Post-deployment Learning, Soft Actor-Critic  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/](https://en.papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/)  
 
 ## TL;DR
 An Experience Feedback Network (EFN) is attached to a **frozen VLA policy**. It retrieves semantically similar historical trajectories from an "experience bank" that grows continuously during deployment. Using reinforcement learning, it predicts a **residual correction** added to the original action. This allows robots to improve through "accumulating and invoking memory" without updating any backbone weights. Success rates for LIBERO long tasks increased from 53.7% to 76.5%, and average real-world success rates improved from 25.8% to 70.2%.

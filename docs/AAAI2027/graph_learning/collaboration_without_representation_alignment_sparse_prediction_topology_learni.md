@@ -12,6 +12,9 @@ tags:
 content_hash: 305a5961a4cac772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/graph_learning/collaboration_without_representation_alignment_sparse_prediction_topology_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/graph_learning/collaboration_without_representation_alignment_sparse_prediction_topology_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaboration without Representation Alignment: Sparse Prediction Topology Learning for Vertical Graph Views
 
 **Conference**: AAAI 2027 (acceptance reported in the author manuscript; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 305a5961a4cac772
 **Code**: [https://github.com/YinKuanL/TA-DVFG](https://github.com/YinKuanL/TA-DVFG)  
 **Area**: Graph Learning  
 **Keywords**: vertical federated graph learning, prediction consensus, sparse communication topology, heterogeneous predictors  
+**Web**: [https://en.papernotes.org/AAAI2027/graph_learning/collaboration_without_representation_alignment_sparse_prediction_topology_learni/](https://en.papernotes.org/AAAI2027/graph_learning/collaboration_without_representation_alignment_sparse_prediction_topology_learni/)  
 
 ## TL;DR
 

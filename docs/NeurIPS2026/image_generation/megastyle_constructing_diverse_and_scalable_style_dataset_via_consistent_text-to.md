@@ -14,6 +14,9 @@ date: 2026-10-28
 content_hash: 9a725a0a9b599e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/) for clean math rendering, diagrams, and cross-venue search.
+
 # MegaStyle: Constructing Diverse and Scalable Style Dataset via Consistent Text-to-Image Style Mapping
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 9a725a0a9b599e17
 **Paper**: [https://arxiv.org/abs/2604.08364](https://arxiv.org/abs/2604.08364)  
 **Code**: [https://jeoyal.github.io/MegaStyle/](https://jeoyal.github.io/MegaStyle/)  
 **Area**: Image Generation  
-**Keywords**: Style Transfer, Diffusion Models, Style Dataset, Contrastive Learning, Text-to-Image Generation
+**Keywords**: Style Transfer, Diffusion Models, Style Dataset, Contrastive Learning, Text-to-Image Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/](https://en.papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/)  
 
 ## TL;DR
 MegaStyle leverages the consistent text-to-image style mapping capability of advanced generative models to curate MegaStyle-1.4M (170K style prompts across 1.4M images), enabling style-supervised contrastive learning for the MegaStyle-Encoder and paired DiT training for the MegaStyle-FLUX transfer model.

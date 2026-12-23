@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa44b1bbc6b1b442
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Kernelized Learning in Polyhedral Games Beyond Full-Information: From Colonel Blotto to Congestion Games
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20919](https://arxiv.org/abs/2509.20919)  
 **Code**: None  
 **Area**: Other
-**Keywords**: polyhedral games, kernelization, coarse correlated equilibrium, Colonel Blotto, congestion games
+**Keywords**: polyhedral games, kernelization, coarse correlated equilibrium, Colonel Blotto, congestion games  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/](https://en.papernotes.org/NeurIPS2025/learning_theory/efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/)  
 
 ## TL;DR
 

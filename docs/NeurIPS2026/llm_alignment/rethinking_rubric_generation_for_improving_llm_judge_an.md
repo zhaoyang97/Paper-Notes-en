@@ -17,13 +17,17 @@ date: 2026-12-01
 content_hash: 2602051250000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Rubric Generation for Improving LLM Judge and Reward Modeling for Open-ended Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.05125](https://arxiv.org/abs/2602.05125)  
 **Code**: [https://github.com/meta-llama/llama-models](https://github.com/meta-llama/llama-models)  
 **Area**: LLM Alignment  
-**Keywords**: LLM Judge, Reward Modeling, Rubric Generation, Reinforcement Fine-Tuning (RFT), Recursive Decomposition
+**Keywords**: LLM Judge, Reward Modeling, Rubric Generation, Reinforcement Fine-Tuning (RFT), Recursive Decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/](https://en.papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/)  
 
 ## TL;DR
 Addressing the issues of low coverage, conflated dimensions, and redundant correlation in automated rubric generation for open-ended tasks, this paper proposes RRD—a recursive decompose-filter framework coupled with whitened uniform weighting that substantially boosts LLM judge accuracy and downstream RFT reward stability.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 092c8f2ba31ec68f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Color Alignment in Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06746](https://arxiv.org/abs/2503.06746)  
 **Code**: None (not mentioned)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Color Alignment, Diffusion Models, Fine-grained Control, Color-conditioned Generation, Zero-shot
+**Keywords**: Color Alignment, Diffusion Models, Fine-grained Control, Color-conditioned Generation, Zero-shot  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/](https://en.papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/)  
 
 ## TL;DR
 This work proposes a color alignment diffusion method. By projecting intermediate samples or predictions into a conditional color space (using nearest-neighbor color mapping), the diffusion model strictly follows a given color distribution (color values and proportions) while retaining structural generation freedom. It supports three settings: retraining, fine-tuning, and zero-shot.

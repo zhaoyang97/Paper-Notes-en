@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c82f0d0bcffd454
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/task-driven_subspace_decomposition_for_knowledge_sharing_and_isolation_in_lora-b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/task-driven_subspace_decomposition_for_knowledge_sharing_and_isolation_in_lora-b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Driven Subspace Decomposition for Knowledge Sharing and Isolation in LoRA-based Continual Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.00191](https://arxiv.org/abs/2603.00191)  
 **Code**: None  
 **Area**: Model Compression / LoRA / Continual Learning  
-**Keywords**: LoRA, Continual Learning, Subspace Decomposition, Projection Energy, Feature-level Recalibration
+**Keywords**: LoRA, Continual Learning, Subspace Decomposition, Projection Energy, Feature-level Recalibration  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/task-driven_subspace_decomposition_for_knowledge_sharing_and_isolation_in_lora-b/](https://en.papernotes.org/ICML2026/model_compression/task-driven_subspace_decomposition_for_knowledge_sharing_and_isolation_in_lora-b/)  
 
 ## TL;DR
 LoDA decomposes the LoRA down-projection matrix into a shared universal subspace and a task-specific isolation subspace based on "projection energy." It utilizes gradient alignment optimization (GAO) to train up-projections and applies a closed-form feature recalibration during fusion, consistently outperforming existing LoRA-CL methods across multiple benchmarks.

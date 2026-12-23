@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 13ec842d774f1a66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/os_genesis_gui_agent_trajectory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/os_genesis_gui_agent_trajectory/) for clean math rendering, diagrams, and cross-venue search.
+
 # OS-Genesis: Automating GUI Agent Trajectory Construction via Reverse Task Synthesis
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 13ec842d774f1a66
 **Code**: [OS-Genesis Homepage](https://os-genesis.github.io/)  
 **Area**: GUI Agent / Data Synthesis  
 **Keywords**: GUI Agent, Trajectory Synthesis, Reverse Task Synthesis, VLM, Reward Model  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/os_genesis_gui_agent_trajectory/](https://en.papernotes.org/ACL2025/llm_agent/os_genesis_gui_agent_trajectory/)  
 
 ## TL;DR
 

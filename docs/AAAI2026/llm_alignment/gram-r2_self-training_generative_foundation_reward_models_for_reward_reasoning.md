@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d3885383b4c2dcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/gram-r2_self-training_generative_foundation_reward_models_for_reward_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/gram-r2_self-training_generative_foundation_reward_models_for_reward_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRAM-R²: Self-Training Generative Foundation Reward Models for Reward Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.02492](https://arxiv.org/abs/2509.02492)  
 **Code**: N/A  
 **Area**: LLM Alignment
-**Keywords**: Reward modeling, self-training, generative reward, preference reasoning, RLHF
+**Keywords**: Reward modeling, self-training, generative reward, preference reasoning, RLHF  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/gram-r2_self-training_generative_foundation_reward_models_for_reward_reasoning/](https://en.papernotes.org/AAAI2026/llm_alignment/gram-r2_self-training_generative_foundation_reward_models_for_reward_reasoning/)  
 
 ## TL;DR
 

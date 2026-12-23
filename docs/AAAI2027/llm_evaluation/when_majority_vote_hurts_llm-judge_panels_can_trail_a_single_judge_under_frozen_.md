@@ -12,12 +12,16 @@ tags:
 content_hash: d15c4a9f2e483c6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_evaluation/when_majority_vote_hurts_llm-judge_panels_can_trail_a_single_judge_under_frozen_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_evaluation/when_majority_vote_hurts_llm-judge_panels_can_trail_a_single_judge_under_frozen_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
 **arXiv**: [2612.11523](https://arxiv.org/abs/2612.11523)  
 **Area**: LLM Evaluation  
 **Keywords**: LLM judges, majority voting, correlated errors, cross-fitting, labeled auditing  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_evaluation/when_majority_vote_hurts_llm-judge_panels_can_trail_a_single_judge_under_frozen_/](https://en.papernotes.org/AAAI2027/llm_evaluation/when_majority_vote_hurts_llm-judge_panels_can_trail_a_single_judge_under_frozen_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dc7acaec3deac0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-TTA: Bidirectional Test-Time Adapter for Remote Physiological Measurement
 
 **Conference**: ECCV2024  
 **arXiv**: [2409.17316](https://arxiv.org/abs/2409.17316)  
 **Code**: [bi-tta.github.io](https://bi-tta.github.io)  
 **Area**: Safety  
-**Keywords**: rPPG, Test-Time Adaptation, Remote Physiological Measurement, Self-Supervised Prior, Domain Adaptation
+**Keywords**: rPPG, Test-Time Adaptation, Remote Physiological Measurement, Self-Supervised Prior, Domain Adaptation  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/](https://en.papernotes.org/ECCV2024/llm_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/)  
 
 ## TL;DR
 

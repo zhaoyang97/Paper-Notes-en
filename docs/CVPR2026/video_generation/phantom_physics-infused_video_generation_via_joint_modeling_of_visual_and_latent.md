@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0fc8fa49fc275fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phantom: Physics-Infused Video Generation via Joint Modeling of Visual and Latent Physical Dynamics
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08503](https://arxiv.org/abs/2604.08503)  
 **Code**: [https://plan-lab.github.io/phantom](https://plan-lab.github.io/phantom)  
 **Area**: Video Generation / Physical Consistency  
-**Keywords**: Physically Consistent Video Generation, Flow Matching, Dual-branch Architecture, V-JEPA2, Latent Physics Dynamics
+**Keywords**: Physically Consistent Video Generation, Flow Matching, Dual-branch Architecture, V-JEPA2, Latent Physics Dynamics  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/](https://en.papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/)  
 
 ## TL;DR
 The Phantom framework is proposed, adding a physical dynamics branch to the pretrained video diffusion model (Wan2.2-TI2V). By utilizing physical-aware embeddings extracted by V-JEPA2 as latent physical states, it jointly models visual content and physical dynamics evolution via bidirectional cross-attention. It significantly outperforms baselines on physical consistency benchmarks (50.4% improvement on VideoPhy PC) while maintaining visual quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fa9ad04c2d10273
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMG-Avatar: One-shot Multi-LOD Gaussian Head Avatar
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_OMG-Avatar_One-shot_Multi-LOD_Gaussian_Head_Avatar_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Human Understanding  
-**Keywords**: Gaussian Head Avatar, Single-image Reconstruction, Multi-LOD, Occlusion-aware Fusion, Coarse-to-fine
+**Keywords**: Gaussian Head Avatar, Single-image Reconstruction, Multi-LOD, Occlusion-aware Fusion, Coarse-to-fine  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/](https://en.papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/)  
 
 ## TL;DR
 OMG-Avatar reconstructs an animatable 3D Gaussian head avatar from a single image in 0.2 seconds. Through "hierarchical coarse-to-fine feature extraction + depth-buffer-guided occlusion-aware fusion + head-shoulder divide-and-conquer modeling," the unified model dynamically switches levels of detail (LOD) at runtime, achieving SOTA reconstruction quality and 85 FPS real-time speed with fewer Gaussian points.

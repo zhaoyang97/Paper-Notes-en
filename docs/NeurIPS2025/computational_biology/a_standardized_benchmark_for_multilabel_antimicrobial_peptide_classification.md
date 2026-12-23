@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dfcebc3859e0d1f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/a_standardized_benchmark_for_multilabel_antimicrobial_peptide_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/a_standardized_benchmark_for_multilabel_antimicrobial_peptide_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Standardized Benchmark for Multilabel Antimicrobial Peptide Classification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04814](https://arxiv.org/abs/2511.04814)  
 **Authors**: Sebastian Ojeda, Rafael Velasquez, Nicolás Aparicio, Juanita Puentes, Paula Cárdenas, Nicolás Andrade, Gabriel González, Sergio Rincón, Carolina Muñoz-Camargo, Pablo Arbeláez (Universidad de los Andes, Colombia)
 **Area**: LLM Evaluation
-**Keywords**: Antimicrobial Peptide, Multilabel Classification, benchmark, Transformer, Cross-Attention, Drug Discovery
+**Keywords**: Antimicrobial Peptide, Multilabel Classification, benchmark, Transformer, Cross-Attention, Drug Discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/a_standardized_benchmark_for_multilabel_antimicrobial_peptide_classification/](https://en.papernotes.org/NeurIPS2025/computational_biology/a_standardized_benchmark_for_multilabel_antimicrobial_peptide_classification/)  
 
 ## TL;DR
 

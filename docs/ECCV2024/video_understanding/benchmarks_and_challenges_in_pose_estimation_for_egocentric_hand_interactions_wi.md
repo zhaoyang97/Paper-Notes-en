@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a33e16e451d260e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarks and Challenges in Pose Estimation for Egocentric Hand Interactions with Objects
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.16428](https://arxiv.org/abs/2403.16428)  
 **Code**: To be confirmed  
 **Area**: Video Understanding  
-**Keywords**: egocentric hand pose estimation, hand-object interaction, 3D reconstruction, benchmark, multi-view fusion
+**Keywords**: egocentric hand pose estimation, hand-object interaction, 3D reconstruction, benchmark, multi-view fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/](https://en.papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/)  
 
 ## TL;DR
 

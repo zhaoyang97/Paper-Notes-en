@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c87f99eb5dd69e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/the_anatomy_of_evidence_an_investigation_into_explainable_icd_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/the_anatomy_of_evidence_an_investigation_into_explainable_icd_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Anatomy of Evidence: An Investigation Into Explainable ICD Coding
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.01802](https://arxiv.org/abs/2507.01802)  
 **Code**: Yes ([https://github.com/lamarr-xai-group/anatomy-of-evidence](https://github.com/lamarr-xai-group/anatomy-of-evidence))  
 **Area**: Explainability  
-**Keywords**: ICD Coding, Explainability, Evidence Extraction, MDACE Dataset, Feature Attribution
+**Keywords**: ICD Coding, Explainability, Evidence Extraction, MDACE Dataset, Feature Attribution  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/the_anatomy_of_evidence_an_investigation_into_explainable_icd_coding/](https://en.papernotes.org/ACL2025/interpretability/the_anatomy_of_evidence_an_investigation_into_explainable_icd_coding/)  
 
 ## TL;DR
 

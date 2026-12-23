@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bda9676ba91dae64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOVI: Bio-inspired Foveated Interface for Deep Vision Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03766](https://arxiv.org/abs/2602.03766)  
 **Code**: https://github.com/nblauch/fovi  
 **Area**: Efficient Vision Architectures / Bio-inspired  
-**Keywords**: Foveated Sampling, Cortical Magnification Factor, kNN Convolution, Kernel Mapping, LoRA Adaptation
+**Keywords**: Foveated Sampling, Cortical Magnification Factor, kNN Convolution, Kernel Mapping, LoRA Adaptation  
+**Web**: [https://en.papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/](https://en.papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/)  
 
 ## TL;DR
 Inspired by the human retina-V1 pathway, the authors construct FOVI (Foveated Interface), which uses a "cortical magnification function + local isotropic sampling" to create a non-uniform pixel distribution that remains uniformly dense on the sensor manifold. By introducing a novel kNN convolution + kernel mapping technique, FOVI is compatible with both CNNs and ViTs, allowing a DINOv3-ViT to approach full-resolution ImageNet accuracy using only ~1/16 of the pixels.

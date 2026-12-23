@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b39062e2f56d7af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Conservative Planning from Human-AI Preferences in Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yzHwT3gfaE](https://openreview.net/forum?id=yzHwT3gfaE)  
 **Code**: https://github.com/Rshias/MCP (Available)  
 **Area**: Reinforcement Learning / Preference-based RL / Offline RL  
-**Keywords**: Preference-based RL, Offline RL, Conservative Planning, Partial Coverage, Sample Complexity
+**Keywords**: Preference-based RL, Offline RL, Conservative Planning, Partial Coverage, Sample Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes MCP (Model-based Conservative Planning), a model-based offline preference reinforcement learning algorithm. By using the "performance difference relative to a reference policy" as the objective and "deviation regularization from the maximum likelihood model" to implicitly encode conservatism, it becomes the first to simultaneously achieve "provable sample efficiency" and "computational tractability" under conditions of **partial data coverage** and **unknown transition dynamics**. It performs comparably to or better than SOTA on Meta-World benchmarks with real human feedback.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b943adb98e0b3f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/sage_training_smart_any-horizon_agents_for_long_video_reasoning_with_reinforceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/sage_training_smart_any-horizon_agents_for_long_video_reasoning_with_reinforceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Training Smart Any-Horizon Agents for Long Video Reasoning with Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jain_SAGE_Training_Smart_Any-Horizon_Agents_for_Long_Video_Reasoning_with_CVPR_20_paper.html)  
 **Code**: https://github.com/allenai/SAGE  
 **Area**: Agent / Video Understanding / LLM Reasoning  
-**Keywords**: Long Video Reasoning, Any-Horizon Agent, Tool Use, GRPO Reinforcement Learning, Synthetic Data
+**Keywords**: Long Video Reasoning, Any-Horizon Agent, Tool Use, GRPO Reinforcement Learning, Synthetic Data  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/sage_training_smart_any-horizon_agents_for_long_video_reasoning_with_reinforceme/](https://en.papernotes.org/CVPR2026/llm_agent/sage_training_smart_any-horizon_agents_for_long_video_reasoning_with_reinforceme/)  
 
 ## TL;DR
 SAGE transforms long video reasoning from the "DIRECT" paradigm, which feeds thousands of frames in a single pass for a one-shot answer, into an "AGENT" paradigm that performs multi-round on-demand retrieval like humans. By utilizing an orchestrator VLM (SAGE-MM) capable of coordinating 6 tools, combined with low-cost synthetic data and multi-reward GRPO post-training, SAGE achieves up to a 6.1% improvement in open-ended QA on the SAGE-Bench and a 14.6% gain for long videos exceeding 10 minutes.

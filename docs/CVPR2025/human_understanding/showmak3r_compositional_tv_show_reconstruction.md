@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbeef9856556e260
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShowMak3r++: Compositional Entertainment Video Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.19584](https://arxiv.org/abs/2504.19584)  
 **Code**: [https://nstar1125.github.io/showmak3r/](https://nstar1125.github.io/showmak3r/) (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: Dynamic Radiance Fields, 3D Gaussian Splatting, TV Show Reconstruction, Human Positioning, Face Fitting
+**Keywords**: Dynamic Radiance Fields, 3D Gaussian Splatting, TV Show Reconstruction, Human Positioning, Face Fitting  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/](https://en.papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/)  
 
 ## TL;DR
 This paper proposes ShowMak3r++, a compositional pipeline to reconstruct dynamic radiance fields from TV shows and web videos. The core innovations include a depth-prior-based spatio-temporal positioning module, ShotMatcher for cross-shot actor association, and an implicit face-fitting network, supporting post-production editing applications such as actor repositioning, insertion, and deletion.

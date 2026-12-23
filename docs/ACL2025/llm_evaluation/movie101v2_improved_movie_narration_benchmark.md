@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a877f1fc577aa56c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Movie101v2: Improved Movie Narration Benchmark
 
 **Conference**: ACL 2025  
 **arXiv**: [2404.13370](https://arxiv.org/abs/2404.13370)  
 **Code**: [Movie101 Project](https://movie101-dataset.github.io)  
 **Area**: LLM Evaluation  
-**Keywords**: movie narration, video description, benchmark dataset, vision-language model, accessibility technology
+**Keywords**: movie narration, video description, benchmark dataset, vision-language model, accessibility technology  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/](https://en.papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/)  
 
 ## TL;DR
 

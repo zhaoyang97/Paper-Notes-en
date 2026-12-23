@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52d202c74905e8f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/towards_stable_and_storage-efficient_dataset_distillation_matching_convexified_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/towards_stable_and_storage-efficient_dataset_distillation_matching_convexified_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Stable and Storage-efficient Dataset Distillation: Matching Convexified Trajectory
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.19827](https://arxiv.org/abs/2406.19827)  
 **Code**: None  
 **Area**: Optimization / Dataset Distillation  
-**Keywords**: Dataset Distillation, Trajectory Matching, Convexified Trajectory, Neural Tangent Kernel, Storage-efficient
+**Keywords**: Dataset Distillation, Trajectory Matching, Convexified Trajectory, Neural Tangent Kernel, Storage-efficient  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/towards_stable_and_storage-efficient_dataset_distillation_matching_convexified_t/](https://en.papernotes.org/CVPR2025/optimization/towards_stable_and_storage-efficient_dataset_distillation_matching_convexified_t/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: f360b997ef8f9ee7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoDr: Mixture-of-Depth-Recurrent Transformers for Test-Time Reasoning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: f360b997ef8f9ee7
 **Code**: [https://github.com/zhangxjohn/MoDr](https://github.com/zhangxjohn/MoDr)  
 **Area**: LLM Reasoning / Latent Space Reasoning / Recurrent Depth Transformer  
 **Keywords**: Depth-Recurrent Transformer, Huginn, Latent Space Reasoning, Mixture-of-Experts, LoRA, Dynamic Routing, Test-Time Compute  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/)  
 
 ## TL;DR
 Decouples the "single-chain" latent space recurrent module of Depth-Recurrent Transformers (Huginn) into multiple recurrent branches that share a backbone with individual LoRAs. It employs a hard-gate router without auxiliary loss to dynamically switch branches during each token's generation, significantly improving math and commonsense reasoning accuracy by training $<0.2\%$ of parameters.

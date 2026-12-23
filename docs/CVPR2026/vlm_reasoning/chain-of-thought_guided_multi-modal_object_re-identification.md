@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9c0cd031f298b475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Thought Guided Multi-Modal Object Re-Identification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9c0cd031f298b475
 **Code**: Not released  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal Object Re-ID, Chain-of-Thought (CoT), Cross-modal Consistency, MLLM, DINOv3  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/](https://en.papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/)  
 
 ## TL;DR
 CoT-ReID enables multimodal large models to "reason while looking" at RGB/NIR/TIR trimodal objects. It decomposes reasoning chain text into three levels—early, late, and decision-making—to guide visual feature learning, setting new SOTA benchmarks (e.g., MSVR310 mAP 71.7%) across four multispectral ReID datasets.

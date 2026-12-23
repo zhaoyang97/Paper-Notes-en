@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9f21ba4de9c77fcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoMotion: Unified Human Video and Motion Generation via Dual-Modality Diffusion Transformer
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 9f21ba4de9c77fcc
 **Code**: [Project Page](https://yuxiaoyang23.github.io/EchoMotion-webpage/)  
 **Area**: Video Generation / Human Motion Generation  
 **Keywords**: Human Video Generation, SMPL Motion Parameters, Dual-Modality Diffusion Transformer, MVS-RoPE, Joint Distribution Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/](https://en.papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/)  
 
 ## TL;DR
 EchoMotion moves beyond treating human video generation as a pure pixel regression problem by employing a dual-branch DiT to explicitly model the joint distribution $p(x, m \mid y)$ of "video appearance + SMPL parametric motion." Combined with temporally synchronized MVS-RoPE and a two-stage training strategy, it significantly improves anatomical plausibility and motion coherence in complex human videos, while inherently enabling bidirectional cross-modal video-to-motion and motion-to-video generation.

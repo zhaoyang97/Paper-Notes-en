@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11fc1782037234fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.03206](https://arxiv.org/abs/2510.03206)  
 **Code**: https://github.com/zhouc20/CCDD (Available)  
 **Area**: Diffusion Language Models / Latent Reasoning / Multi-modal Diffusion  
-**Keywords**: Diffusion LM, Latent Reasoning, Joint Continuous-Discrete Diffusion, Looped Transformer, CFG
+**Keywords**: Diffusion LM, Latent Reasoning, Joint Continuous-Discrete Diffusion, Looped Transformer, CFG  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/](https://en.papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/)  
 
 ## TL;DR
 This paper systematically compares continuous diffusion, discrete masked diffusion, and looped transformers across the dimensions of expressivity and trainability. It proves that "continuous diffusion" is strictly more expressive than discrete diffusion and can simulate looped transformers, but its practical performance is limited by decoding and representation space. Consequently, the paper proposes **CCDD (Coevolutionary Continuous Discrete Diffusion)**—diffusion performed simultaneously on the discrete token space and the contextual embedding space of a pre-trained LLM, with a single model for joint denoising. CCDD reduces perplexity by 25-35% compared to MDLM on LM1B/OWT and outperforms MDLM with 256 steps using only 8 sampling steps.

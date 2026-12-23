@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02bddee31dbb3bd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/gumiho_a_hybrid_architecture_to_prioritize_early_tokens_in_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/gumiho_a_hybrid_architecture_to_prioritize_early_tokens_in_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gumiho: A Hybrid Architecture to Prioritize Early Tokens in Speculative Decoding
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.10135](https://arxiv.org/abs/2503.10135)  
 **Code**: [Available](https://github.com/AMD-AIG-AIMA/Gumiho)  
 **Area**: Model Compression  
-**Keywords**: Speculative Decoding, Hybrid Architecture, Draft Model, Inference Acceleration, Tree Attention
+**Keywords**: Speculative Decoding, Hybrid Architecture, Draft Model, Inference Acceleration, Tree Attention  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/gumiho_a_hybrid_architecture_to_prioritize_early_tokens_in_speculative_decoding/](https://en.papernotes.org/ICML2025/model_compression/gumiho_a_hybrid_architecture_to_prioritize_early_tokens_in_speculative_decoding/)  
 
 ## TL;DR
 

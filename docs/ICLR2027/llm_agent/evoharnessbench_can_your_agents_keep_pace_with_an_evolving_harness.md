@@ -14,6 +14,9 @@ content_hash: d9b9475f3f59c9ee
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=tNNCBiSaC9](https://openreview.net/forum?id=tNNCBiSaC9)  
 **Paper**: [Project Page](https://mas-orchestra.salesforceresearch.ai/evoharness/)  
 **Area**: LLM Agent  
-**Keywords**: Harness Evolution, Continual Agent Benchmark, Self-Evolving Agents, Tool & Skill Use, Multi-Agent Coordination
+**Keywords**: Harness Evolution, Continual Agent Benchmark, Self-Evolving Agents, Tool & Skill Use, Multi-Agent Coordination  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/](https://en.papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/)  
 
 ## TL;DR
 This paper introduces EvoHarnessBench, a deterministic benchmark that places non-stationarity directly in an agent's externally supplied harness across tools, skills, and specialist agents, exposing harness-induced forgetting, inconsistent self-evolving gains, and a sharp tension between retention and adaptation.

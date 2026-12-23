@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fa9bd4c5820f1065
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating Memory in Model-Free RL with POPGym Arcade
 
 **Conference**: ICML2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: fa9bd4c5820f1065
 **Code**: https://github.com/bolt-research/popgym-arcade  
 **Area**: Reinforcement Learning / POMDP / Memory Models  
 **Keywords**: model-free RL, POMDP, memory models, recurrent state, value smearing  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/](https://en.papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/)  
 
 ## TL;DR
 This paper argues that comparing RL memory models solely by returns is unreliable. The authors construct a GPU-accelerated MDP/POMDP "twin" benchmark, POPGym Arcade, and propose four diagnostic tools: Observability Gap, Memory Bias, pixel saliency, and Recall Density. These tools reveal a "value smearing" pathology: memory models incorrectly distribute value credit across irrelevant historical observations, causing a single OOD observation to persistently contaminate policies through the recurrent state.

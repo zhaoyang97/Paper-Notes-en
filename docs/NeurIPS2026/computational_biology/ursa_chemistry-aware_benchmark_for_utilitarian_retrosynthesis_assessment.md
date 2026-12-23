@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 55b8684fab3fef33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # URSA: Chemistry-Aware Benchmark for Utilitarian Retrosynthesis Assessment
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 55b8684fab3fef33
 **OpenReview**: [https://openreview.net/forum?id=3WEHvL562O](https://openreview.net/forum?id=3WEHvL562O)  
 **Code**: [https://github.com/insilicomedicine/URSA](https://github.com/insilicomedicine/URSA)  
 **Area**: Computational Biology  
-**Keywords**: Retrosynthesis Planning, Chemical Plausibility Benchmark, Solv-N Formalism, Computer-Aided Synthesis Planning, Drug Candidates Dataset
+**Keywords**: Retrosynthesis Planning, Chemical Plausibility Benchmark, Solv-N Formalism, Computer-Aided Synthesis Planning, Drug Candidates Dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/](https://en.papernotes.org/NeurIPS2026/computational_biology/ursa_chemistry-aware_benchmark_for_utilitarian_retrosynthesis_assessment/)  
 
 ## TL;DR
 Addressing the long-standing evaluation bottleneck between trivial stock termination and overly restrictive exact route reproduction, this paper proposes URSA, a standardized benchmarking suite powered by ChemCensor precedent checking that systematically assesses CASP algorithms and LLMs at the Solv-2 chemical plausibility boundary.

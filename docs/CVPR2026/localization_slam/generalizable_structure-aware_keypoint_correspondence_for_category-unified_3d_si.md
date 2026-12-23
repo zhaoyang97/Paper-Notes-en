@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e3928853b39591e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Structure-Aware Keypoint Correspondence for Category-Unified 3D Single Object Tracking
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8e3928853b39591e
 **Code**: None  
 **Area**: Geometric Matching & Localization  
 **Keywords**: 3D SOT, Point Cloud Tracking, Category-Unified, Keypoint Correspondence, Structure-Aware  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/](https://en.papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/)  
 
 ## TL;DR
 UniKPT proposes replacing point-to-point dense matching with a set of **adaptive sparse keypoints**. Through three modules—Adaptive Keypoint Extraction, Progressive Correspondence Alignment, and Confidence-Aware Structure Localization—it unifies the tracking of diverse categories such as pedestrians, trucks, and buses within a single model. On nuScenes, it outperforms category-specific SOTA methods by 4.37%/5.16% in Success/Precision.

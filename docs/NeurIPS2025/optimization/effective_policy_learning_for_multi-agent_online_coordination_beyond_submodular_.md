@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 276d1bcf6fc615ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Effective Policy Learning for Multi-Agent Online Coordination Beyond Submodular Objectives
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.22596](https://arxiv.org/abs/2509.22596)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: multi-agent coordination, submodular, weakly submodular, online optimization, policy learning
+**Keywords**: multi-agent coordination, submodular, weakly submodular, online optimization, policy learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/](https://en.papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/)  
 
 ## TL;DR
 This paper proposes two multi-agent online coordination algorithms, MA-SPL and MA-MPL, which leverage a *policy-based continuous extension* technique to surpass the limitations of submodularity. For the first time, both algorithms achieve the optimal $(1 - c/e)$ approximation ratio under submodular and weakly submodular objectives, while supporting time-varying objectives and the practical constraint of local-only feedback.

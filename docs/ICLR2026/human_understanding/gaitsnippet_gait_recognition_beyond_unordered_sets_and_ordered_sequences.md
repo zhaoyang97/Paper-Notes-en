@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c63f2682bab25cdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaitSnippet: Gait Recognition Beyond Unordered Sets and Ordered Sequences
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: c63f2682bab25cdf
 **Code**: To be confirmed  
 **Area**: Human understanding  
 **Keywords**: gait recognition, snippet paradigm, temporal modeling, silhouette, 2D convolution  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences/](https://en.papernotes.org/ICLR2026/human_understanding/gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences/)  
 
 ## TL;DR
 

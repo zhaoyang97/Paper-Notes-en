@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e16315e4045c9da1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benefits of Early Stopping in Gradient Descent for Overparameterized Logistic Regression
 
 **Conference**: ICML2025  
 **arXiv**: [2502.13283](https://arxiv.org/abs/2502.13283)  
 **Code**: None (Theoretical work)  
 **Area**: Optimization  
-**Keywords**: early stopping, implicit regularization, logistic regression, overparameterization, gradient descent, calibration, maximum margin
+**Keywords**: early stopping, implicit regularization, logistic regression, overparameterization, gradient descent, calibration, maximum margin  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/](https://en.papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/)  
 
 ## TL;DR
 This paper theoretically proves that early-stopped gradient descent (GD) possesses a statistical advantage over asymptotic GD in overparameterized logistic regression: early-stopped GD is calibrated and consistent, whereas the logistic risk of asymptotic GD diverges to infinity and its calibration error does not vanish. Additionally, a quantitative connection between early stopping and $\ell_2$ regularization is established.

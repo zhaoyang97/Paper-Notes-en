@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: fc4c82577d777e2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/trust_before_fusion_qimg_7_and_source_aware_resolution_for_polluted_multimodal_rag_1720/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/trust_before_fusion_qimg_7_and_source_aware_resolution_for_polluted_multimodal_rag_1720/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust Before Fusion: QIMG-7 and Source-Aware Resolution for Polluted Multimodal RAG
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1720/)  
 **Code**: [https://github.com/mbzuai-nlp/Trust_Before_Fusion](https://github.com/mbzuai-nlp/Trust_Before_Fusion)  
 **Area**: LLM Reasoning  
-**Keywords**: Multimodal RAG, Retrieval Pollution, Selective Trust Routing, Factuality QA, Robustness Benchmark
+**Keywords**: Multimodal RAG, Retrieval Pollution, Selective Trust Routing, Factuality QA, Robustness Benchmark  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/trust_before_fusion_qimg_7_and_source_aware_resolution_for_polluted_multimodal_rag_1720/](https://en.papernotes.org/EMNLP2026/llm_reasoning/trust_before_fusion_qimg_7_and_source_aware_resolution_for_polluted_multimodal_rag_1720/)  
 
 ## TL;DR
 Addressing the extreme vulnerability of Multimodal RAG when exposed to topically relevant yet factually polluted external evidence, this paper introduces QIMG-7—a controlled stress-test benchmark spanning 4 datasets, 7 image-pollution families, and 16 paired regimes—along with Source-Aware Trust Resolution (SATR), a training-free framework that isolates and routes among Parametric, Text-only, and Multimodal candidate branches, improving balanced factuality support by 11.7 points over naive multimodal fusion.

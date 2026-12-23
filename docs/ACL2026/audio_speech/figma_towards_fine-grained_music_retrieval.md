@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44568cc1e5638d15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # FIGMA: Towards Fine-Grained Music Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.06615](https://arxiv.org/abs/2606.06615)  
 **Code**: Project Page https://nishitanand.github.io/figma-website  
 **Area**: Audio & Speech / Cross-Modal Retrieval  
-**Keywords**: Fine-grained music retrieval, Contrastive learning, Frame-level alignment, Multi-view loss, Dataset construction
+**Keywords**: Fine-grained music retrieval, Contrastive learning, Frame-level alignment, Multi-view loss, Dataset construction  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/](https://en.papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/)  
 
 ## TL;DR
 To address the issue where CLAP-like music retrieval models "only utilize the first 40–50 tokens of a caption and collapse long descriptions into a bag-of-words," FIGMA introduces a frame-token level fine-grained contrastive loss (multi-view contrast) alongside the standard global contrastive loss. It also includes the FGMCaps dataset featuring 380k pairs with music theory annotations, enabling the model to retrieve music based on precise attributes like tempo, key, chords, and time signature, achieving a maximum relative improvement of 73.3%.

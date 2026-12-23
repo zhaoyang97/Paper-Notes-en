@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e5a67432b235b28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # I See What You Mean: Co-Speech Gestures for Reference Resolution in Multimodal Dialogue
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.00071](https://arxiv.org/abs/2503.00071)  
 **Code**: [https://github.com/EsamGhaleb/ReferenceResolution](https://github.com/EsamGhaleb/ReferenceResolution)  
 **Area**: Multimodal Understanding / Human-Computer Interaction  
-**Keywords**: Iconic gestures, reference resolution, multimodal dialogue, self-supervised pre-training, gesture representation learning
+**Keywords**: Iconic gestures, reference resolution, multimodal dialogue, self-supervised pre-training, gesture representation learning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/](https://en.papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/)  
 
 ## TL;DR
 This paper proposes a self-supervised pre-training method to learn embeddings of co-speech iconic gestures, grounding skeleton motions into language. It demonstrates the complementarity of gestures and speech in face-to-face reference resolution tasks, where the gesture+speech accuracy of 31% significantly outperforms speech-only (24%) or gesture-only (19%).

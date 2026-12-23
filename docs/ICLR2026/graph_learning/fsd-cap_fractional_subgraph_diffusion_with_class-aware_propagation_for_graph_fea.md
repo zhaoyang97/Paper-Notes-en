@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5c7caeb770aca0fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSD-CAP: Fractional Subgraph Diffusion with Class-Aware Propagation for Graph Feature Imputation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5c7caeb770aca0fd
 **Code**: [https://github.com/ssjcode/FSD-CAP](https://github.com/ssjcode/FSD-CAP)  
 **Area**: Graph Learning / Graph Feature Imputation  
 **Keywords**: Missing Feature Imputation, Diffusion Propagation, Fractional Diffusion, Subgraph Expansion, Class-Aware Propagation, GNN  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/](https://en.papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/)  
 
 ## TL;DR
 To address graph node feature imputation under extreme sparsity (up to 99.5% missing rate), FSD-CAP utilizes a fractional diffusion operator with adjustable "sharpness" for locally adaptive propagation, suppresses error accumulation via progressive subgraph diffusion expanding outward from observed nodes, and injects semantic structure through class-aware propagation driven by pseudo-labels and neighborhood entropy. The imputed features allow GCNs to approach or even exceed the performance of models trained on complete features in node classification and link prediction tasks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bdd1301407ac4719
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DTeethSAM: Taming SAM2 for 3D Teeth Segmentation
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: bdd1301407ac4719
 **Code**: [https://github.com/Crisitofy/3DTeethSAM](https://github.com/Crisitofy/3DTeethSAM)  
 **Area**: Medical Imaging  
 **Keywords**: 3D Teeth Segmentation, SAM2 Adaptation, Multi-view Rendering, Deformable Attention, Foundation Model Transfer  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/](https://en.papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/)  
 
 ## TL;DR
 Adapts the SAM2 foundation model to the 3D teeth segmentation task by rendering 3D meshes into 2D images from multiple views. It designs three lightweight adapters (Prompt Embedding Generator, Mask Refiner, and Mask Classifier) and a Deformable Global Attention Plugin (DGAP) to address automatic prompting, boundary refinement, and semantic classification challenges, achieving a new state-of-the-art with 91.90% T-mIoU on the Teeth3DS dataset.

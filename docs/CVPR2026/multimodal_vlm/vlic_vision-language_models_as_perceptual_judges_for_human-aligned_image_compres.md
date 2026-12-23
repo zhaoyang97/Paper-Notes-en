@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7b79b0f817ac33d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLIC: Vision-Language Models As Perceptual Judges for Human-Aligned Image Compression
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sargent_VLIC_Vision-Language_Models_As_Perceptual_Judges_for_Human-Aligned_Image_Compression_CVPR_2026_paper.html)  
 **Area**: Image Compression / Diffusion Models  
-**Keywords**: Perceptual Compression, VLM Discrimination, Diffusion DPO, Diffusion Autoencoder, Human Alignment
+**Keywords**: Perceptual Compression, VLM Discrimination, Diffusion DPO, Diffusion Autoencoder, Human Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/)  
 
 ## TL;DR
 The authors discovered that off-the-shelf VLMs (Gemini 2.5-Flash) can zero-shot reproduce human pairwise preference judgments. By treating the VLM as a "perceptual judge" and utilizing Diffusion DPO to post-train a FlowMo-based diffusion autoencoder, they developed VLIC—an image compression system highly aligned with human perception that achieves SOTA performance across most perceptual metrics.

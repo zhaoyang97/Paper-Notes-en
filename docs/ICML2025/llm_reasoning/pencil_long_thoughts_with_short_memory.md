@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 12e28476afe2920d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/pencil_long_thoughts_with_short_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/pencil_long_thoughts_with_short_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # PENCIL: Long Thoughts with Short Memory
 
 **Conference**: ICML2025  
 **arXiv**: [2503.14337](https://arxiv.org/abs/2503.14337)  
 **Code**: [chr26195/PENCIL](https://github.com/chr26195/PENCIL)  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought, Memory Management, Context Compression, Turing Completeness, Reduction Rule, Space Efficiency
+**Keywords**: Chain-of-Thought, Memory Management, Context Compression, Turing Completeness, Reduction Rule, Space Efficiency  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/pencil_long_thoughts_with_short_memory/](https://en.papernotes.org/ICML2025/llm_reasoning/pencil_long_thoughts_with_short_memory/)  
 
 ## TL;DR
 

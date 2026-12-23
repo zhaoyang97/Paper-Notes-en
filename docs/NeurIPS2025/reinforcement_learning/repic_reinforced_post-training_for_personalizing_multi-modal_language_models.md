@@ -14,9 +14,13 @@ date: 2026-05-08
 content_hash: 9971837a30a90a3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/repic_reinforced_post-training_for_personalizing_multi-modal_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/repic_reinforced_post-training_for_personalizing_multi-modal_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RePIC: Reinforced Post-Training for Personalizing Multi-Modal Language Models
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/repic_reinforced_post-training_for_personalizing_multi-modal_language_models/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/repic_reinforced_post-training_for_personalizing_multi-modal_language_models/)  
 
 **arXiv**: [2506.18369](https://arxiv.org/abs/2506.18369)
 

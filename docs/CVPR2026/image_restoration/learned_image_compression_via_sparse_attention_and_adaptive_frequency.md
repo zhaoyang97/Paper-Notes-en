@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9028a0ce0e9f9c9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learned Image Compression via Sparse Attention and Adaptive Frequency
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Learned_Image_Compression_via_Sparse_Attention_and_Adaptive_Frequency_CVPR_2026_paper.html)  
 **Code**: https://github.com/ (The paper claims "SAAF" is open-sourced; refer to the original text for the specific address ⚠️)  
 **Area**: Image Restoration / Learned Image Compression  
-**Keywords**: Learned Image Compression, Sparse Attention, Adaptive Frequency Transform, Denoising Regularization, Rate-Distortion
+**Keywords**: Learned Image Compression, Sparse Attention, Adaptive Frequency Transform, Denoising Regularization, Rate-Distortion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/](https://en.papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/)  
 
 ## TL;DR
 SAAF utilizes a "spatial-frequency dual-path" transform network for learned image compression. The spatial path employs Cross-Sparse Window Attention (CSWA) to efficiently model long-range dependencies with minimal global tokens, while the frequency path replaces fixed wavelet transforms with content-adaptive frequency reweighting (AFB). A Denoising-as-Regularizer (DaR), active only during training, smoothens the latent space. SAAF achieves SOTA BD-rate on Kodak/CLIC/Tecnick benchmarks with the lowest latency (67 ms).

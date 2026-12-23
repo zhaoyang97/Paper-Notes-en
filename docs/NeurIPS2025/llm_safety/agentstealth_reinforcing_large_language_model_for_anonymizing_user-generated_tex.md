@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 511017955cc83187
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/agentstealth_reinforcing_large_language_model_for_anonymizing_user-generated_tex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/agentstealth_reinforcing_large_language_model_for_anonymizing_user-generated_tex/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentStealth: Reinforcing Large Language Model for Anonymizing User-generated Text
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.22508](https://arxiv.org/abs/2506.22508)  
 **Code**: [GitHub](https://github.com/tsinghua-fib-lab/AgentStealth)  
 **Area**: AI Safety / Privacy Protection  
-**Keywords**: text anonymization, privacy protection, reinforcement learning, adversarial training, small language models
+**Keywords**: text anonymization, privacy protection, reinforcement learning, adversarial training, small language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/agentstealth_reinforcing_large_language_model_for_anonymizing_user-generated_tex/](https://en.papernotes.org/NeurIPS2025/llm_safety/agentstealth_reinforcing_large_language_model_for_anonymizing_user-generated_tex/)  
 
 ## TL;DR
 

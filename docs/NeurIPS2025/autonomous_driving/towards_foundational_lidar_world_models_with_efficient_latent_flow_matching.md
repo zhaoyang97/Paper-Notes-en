@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: eef4f15a2e5fa106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_foundational_lidar_world_models_with_efficient_latent_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_foundational_lidar_world_models_with_efficient_latent_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Foundational LiDAR World Models with Efficient Latent Flow Matching
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.23434](https://arxiv.org/abs/2506.23434)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving
-**Keywords**: LiDAR world model, flow matching, 4D semantic occupancy prediction, domain transfer, VAE compression, foundation model
+**Keywords**: LiDAR world model, flow matching, 4D semantic occupancy prediction, domain transfer, VAE compression, foundation model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_foundational_lidar_world_models_with_efficient_latent_flow_matching/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_foundational_lidar_world_models_with_efficient_latent_flow_matching/)  
 
 ## TL;DR
 

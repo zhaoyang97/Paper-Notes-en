@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c4b16bfd86b1b59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/sequentially_auditing_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/sequentially_auditing_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequentially Auditing Differential Privacy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.07055](https://arxiv.org/abs/2509.07055)  
 **Code**: [Available](https://github.com/google-research/google-research/tree/master/dp_sequential_test)  
 **Area**: Safety  
-**Keywords**: differential privacy, Sequential Testing, MMD, E-values, DP-SGD Auditing
+**Keywords**: differential privacy, Sequential Testing, MMD, E-values, DP-SGD Auditing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/sequentially_auditing_differential_privacy/](https://en.papernotes.org/NeurIPS2025/llm_safety/sequentially_auditing_differential_privacy/)  
 
 ## TL;DR
 

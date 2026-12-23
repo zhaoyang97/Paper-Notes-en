@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c26773a60ba9fdf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/automated_multi-agent_workflows_for_rtl_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/automated_multi-agent_workflows_for_rtl_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # VeriMaAS: Automated Multi-Agent Workflows for RTL Design
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20182](https://arxiv.org/abs/2509.20182)  
 **Code**: [https://github.com/](https://github.com/) (available, mentioned in the paper)  
 **Area**: Code Generation / Hardware Design Automation
-**Keywords**: RTL code generation, multi-agent workflow, formal verification, HDL, EDA
+**Keywords**: RTL code generation, multi-agent workflow, formal verification, HDL, EDA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/automated_multi-agent_workflows_for_rtl_design/](https://en.papernotes.org/NeurIPS2025/code_intelligence/automated_multi-agent_workflows_for_rtl_design/)  
 
 ## TL;DR
 

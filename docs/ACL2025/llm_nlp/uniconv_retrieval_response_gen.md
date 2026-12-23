@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1ad8ab3de9b0cc84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/uniconv_retrieval_response_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/uniconv_retrieval_response_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniConv: Unifying Retrieval and Response Generation for Large Language Models in Conversations
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 1ad8ab3de9b0cc84
 **Code**: None (Amazon)  
 **Area**: LLM (Other)  
 **Keywords**: Conversational Search, Unified Model, Retrieval & Generation, Joint Training, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/uniconv_retrieval_response_gen/](https://en.papernotes.org/ACL2025/llm_nlp/uniconv_retrieval_response_gen/)  
 
 ## TL;DR
 

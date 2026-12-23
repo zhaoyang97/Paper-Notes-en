@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1fecc89126695b39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/mitigating_posterior_salience_attenuation_in_long-context_llms_with_positional_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/mitigating_posterior_salience_attenuation_in_long-context_llms_with_positional_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Posterior Salience Attenuation in Long-Context LLMs with Positional Contrastive Decoding
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 1fecc89126695b39
 **Authors**: Zikai Xiao, Ziyang Wang, Wen Ma, Yan Zhang, Wei Shen, Yan Wang, Luqi Gong, Zuozhu Liu  
 **Affiliations**: Zhejiang University, University of Science and Technology of China, ByteDance, Zhejiang Lab  
 **Area**: LLM Efficiency / Long-Context Understanding  
-**Keywords**: Long-context LLM, Posterior Salience Attenuation, Positional Contrastive Decoding, RoPE, Decoding Strategy, Training-free
+**Keywords**: Long-context LLM, Posterior Salience Attenuation, Positional Contrastive Decoding, RoPE, Decoding Strategy, Training-free  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/mitigating_posterior_salience_attenuation_in_long-context_llms_with_positional_c/](https://en.papernotes.org/ACL2025/llm_efficiency/mitigating_posterior_salience_attenuation_in_long-context_llms_with_positional_c/)  
 
 ## TL;DR
 

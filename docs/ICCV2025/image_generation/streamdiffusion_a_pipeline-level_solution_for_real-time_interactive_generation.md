@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 601b3f689a8cd83e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/streamdiffusion_a_pipeline-level_solution_for_real-time_interactive_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/streamdiffusion_a_pipeline-level_solution_for_real-time_interactive_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamDiffusion: A Pipeline-level Solution for Real-time Interactive Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2312.12491](https://arxiv.org/abs/2312.12491)  
 **Code**: [GitHub](https://github.com/cumulo-autumn/StreamDiffusion)  
 **Area**: Diffusion Models · Image Generation
-**Keywords**: real-time generation, streaming diffusion, Stream Batch, residual CFG, stochastic similarity filtering, pipeline optimization
+**Keywords**: real-time generation, streaming diffusion, Stream Batch, residual CFG, stochastic similarity filtering, pipeline optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/streamdiffusion_a_pipeline-level_solution_for_real-time_interactive_generation/](https://en.papernotes.org/ICCV2025/image_generation/streamdiffusion_a_pipeline-level_solution_for_real-time_interactive_generation/)  
 
 ## TL;DR
 

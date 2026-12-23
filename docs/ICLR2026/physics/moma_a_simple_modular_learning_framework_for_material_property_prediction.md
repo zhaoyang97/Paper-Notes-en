@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: de9ff8d192f29631
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoMa: A Simple Modular Learning Framework for Material Property Prediction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: de9ff8d192f29631
 **Code**: [https://github.com/GenSI-THUAIR/MoMa](https://github.com/GenSI-THUAIR/MoMa)  
 **Area**: Material Property Prediction / Modular Deep Learning / AI for Science  
 **Keywords**: Modular Learning, Material Property Prediction, Model Merging, kNN Proxy Error, Convex Optimization, Few-shot Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/](https://en.papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/)  
 
 ## TL;DR
 MoMa trains each material property task as an independent "module" and stores it in a Hub. For new tasks, it utilizes a training-free, representation-driven algorithm (kNN performance estimation + convex optimization for weights + weight space merging) to adaptively combine the most synergistic modules for fine-tuning. It achieves an average performance gain of 14% over the strongest baseline across 17 material tasks.

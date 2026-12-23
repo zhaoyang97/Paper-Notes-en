@@ -12,13 +12,18 @@ tags:
 date: 2026-12-19
 content_hash: 921fc47fe7d996b9
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # History Replays Itself: Unleashing Long-Context Capability in Linear Attention
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.15715](https://arxiv.org/abs/2610.15715)  
 **OpenReview**: [https://openreview.net/forum?id=Q9UhSURI9U](https://openreview.net/forum?id=Q9UhSURI9U)  
 **Area**: LLM Efficiency  
-**Keywords**: linear attention, long-context modeling, sparse episodic memory, native-feature addressing, evidence replay
+**Keywords**: linear attention, long-context modeling, sparse episodic memory, native-feature addressing, evidence replay  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/](https://en.papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/)  
 
 ## TL;DR
 NoteBank is a training-free, plug-and-play sparse episodic memory that decouples long-term evidence storage from recurrent computation using only the backbone's native features for writing, addressing, and forward replay, lifting 1M-token Gated DeltaNet RULER retrieval accuracy from 1.7% to 70.3% with $\le 0.025\%$ added analytical FLOPs and ~1/2,600 the persistent storage of a matched full-MHA KV cache.

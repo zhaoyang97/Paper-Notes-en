@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f0f52bcbca0bce6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/countsteer_steering_attention_for_object_counting_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/countsteer_steering_attention_for_object_counting_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CountSteer: Steering Attention for Object Counting in Diffusion Models
 
 **Conference**: AAAI2026
 **arXiv**: [2511.11253](https://arxiv.org/abs/2511.11253)  
 **Code**: To be confirmed  
 **Area**: Image Generation
-**Keywords**: diffusion models, object counting, steering vector, cross-attention, training-free
+**Keywords**: diffusion models, object counting, steering vector, cross-attention, training-free  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/countsteer_steering_attention_for_object_counting_in_diffusion_models/](https://en.papernotes.org/AAAI2026/object_detection/countsteer_steering_attention_for_object_counting_in_diffusion_models/)  
 
 ## TL;DR
 

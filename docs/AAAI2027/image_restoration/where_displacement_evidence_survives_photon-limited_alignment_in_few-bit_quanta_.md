@@ -11,6 +11,10 @@ tags:
   - Deformable Alignment
 content_hash: 6c9734531374ff28
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration
 
 **Conference**: AAAI2027 (acceptance reported by the authors only; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 6c9734531374ff28
 **Code**: [https://github.com/samuelthen/DualQuanta](https://github.com/samuelthen/DualQuanta)  
 **Area**: Image Restoration  
 **Keywords**: low-light video restoration, photon counting, alignment detectability, deformable alignment, heterogeneous sensing  
+**Web**: [https://en.papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/](https://en.papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 41624d6bc5d5773a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATLAS: Alibaba Dataset and Benchmark for Learning-Augmented Scheduling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QBvxXzHdZx](https://openreview.net/forum?id=QBvxXzHdZx)  
 **Code**: https://github.com/zhiyunjiang0810/non-clairvoyant-with-predictions  
 **Area**: Datasets and Benchmarks / Learning-Augmented Scheduling / Algorithms and Prediction  
-**Keywords**: Learning-augmented scheduling, non-clairvoyant scheduling, Alibaba PAI trace, job duration prediction, competitive ratio
+**Keywords**: Learning-augmented scheduling, non-clairvoyant scheduling, Alibaba PAI trace, job duration prediction, competitive ratio  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/](https://en.papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/)  
 
 ## TL;DR
 This paper cleans and performs feature engineering on the Alibaba PAI-2020 GPU cluster trace to create ATLAS, a "non-clairvoyant scheduling" dataset containing 730,000 jobs with ground-truth job duration labels. It introduces an end-to-end benchmark, LASched, which evaluates both prediction tasks (estimating job duration using features available at submission) and scheduling tasks (using predictions to optimize total completion time, max stretch, and makespan). This allows "algorithm + prediction" theories, previously confined to synthetic data, to be fairly reproduced and compared on real-world workloads.

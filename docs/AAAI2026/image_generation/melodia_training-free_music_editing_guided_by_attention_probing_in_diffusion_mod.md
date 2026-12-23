@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c075c61e3898d96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/melodia_training-free_music_editing_guided_by_attention_probing_in_diffusion_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/melodia_training-free_music_editing_guided_by_attention_probing_in_diffusion_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Melodia: Training-Free Music Editing Guided by Attention Probing in Diffusion Models
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.08252](https://arxiv.org/abs/2511.08252)  
 **Code**: None  
 **Area**: Image Generation / Music Editing
-**Keywords**: Music Editing, Diffusion Models, Attention Mechanism, Training-Free, Self-Attention Manipulation
+**Keywords**: Music Editing, Diffusion Models, Attention Mechanism, Training-Free, Self-Attention Manipulation  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/melodia_training-free_music_editing_guided_by_attention_probing_in_diffusion_mod/](https://en.papernotes.org/AAAI2026/image_generation/melodia_training-free_music_editing_guided_by_attention_probing_in_diffusion_mod/)  
 
 ## TL;DR
 

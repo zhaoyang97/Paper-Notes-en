@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b64cd96e43192b41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.19789](https://arxiv.org/abs/2602.19789)  
 **Code**: https://github.com/saintslab/data-frugality  
 **Area**: AI Safety / Sustainable AI / Data Efficiency  
-**Keywords**: Data frugality, coreset, carbon emissions, responsible AI, subset selection
+**Keywords**: Data frugality, coreset, carbon emissions, responsible AI, subset selection  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve/](https://en.papernotes.org/ICML2026/recommender/position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve/)  
 
 ## TL;DR
 This position paper points out that the ML community has long been "preaching without practicing" regarding "data frugality"—while verbally acknowledging that coresets save energy, almost no one actually reports energy consumption or carbon emissions. Using ImageNet-1K as a case study, the authors calculate a conservative lower bound of approximately 5.82 GWh / 2589 tCO2e for downstream training and storage, calling for data frugality to evolve from a slogan into a measurable, actionable, and rewardable engineering practice.

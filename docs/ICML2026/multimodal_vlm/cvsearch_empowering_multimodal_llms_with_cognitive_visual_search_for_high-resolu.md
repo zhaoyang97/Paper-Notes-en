@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 71f977325647f236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/) for clean math rendering, diagrams, and cross-venue search.
+
 # CVSearch: Empowering Multimodal LLMs with Cognitive Visual Search for High-Resolution Image Perception
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 71f977325647f236
 **Code**: https://github.com/ICML26-CVSearch (Open-sourced as declared in the paper)  
 **Area**: Multimodal VLM  
 **Keywords**: High-resolution perception, visual search, training-free framework, semantic adaptive patching, bottom-up search  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/](https://en.papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/)  
 
 ## TL;DR
 CVSearch proposes a training-free "Assess-then-Search" cognitive framework: a rapid localization is first performed using a visual expert (SAM 3); if the expert fails, a semantic-guided adaptive patching and bottom-up search are triggered as a fallback. It achieves SOTA in both accuracy and efficiency on high-resolution benchmarks such as V*Bench and HR-Bench.

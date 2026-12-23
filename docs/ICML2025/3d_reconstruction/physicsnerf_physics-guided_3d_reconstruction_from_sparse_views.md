@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ef32e3705888978
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysicsNeRF: Physics-Guided 3D Reconstruction from Sparse Views
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23481](https://arxiv.org/abs/2505.23481)  
 **Code**: [Available](https://github.com/bmrayan/PhysicsNeRF)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF, Sparse Views, Physics Priors, 3D Reconstruction, Generalization Analysis
+**Keywords**: NeRF, Sparse Views, Physics Priors, 3D Reconstruction, Generalization Analysis  
+**Web**: [https://en.papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/](https://en.papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/)  
 
 ## TL;DR
 

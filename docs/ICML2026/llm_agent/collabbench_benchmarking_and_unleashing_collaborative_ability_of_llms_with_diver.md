@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92840abe67aee851
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/collabbench_benchmarking_and_unleashing_collaborative_ability_of_llms_with_diver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/collabbench_benchmarking_and_unleashing_collaborative_ability_of_llms_with_diver/) for clean math rendering, diagrams, and cross-venue search.
+
 # CollabBench: Benchmarking and Unleashing Collaborative Ability of LLMs with Diverse Players via Proactive Engagement
 
 **Conference**: ICML2026  
 **arXiv**: [2606.05793](https://arxiv.org/abs/2606.05793)  
 **Code**: https://github.com/BW297/CollabBench  
 **Area**: LLM Agent / Multi-Agent Collaboration  
-**Keywords**: Collaborative Agents, Cooperative Games, Personality Simulation, Agentic Reinforcement Learning, Affective Alignment
+**Keywords**: Collaborative Agents, Cooperative Games, Personality Simulation, Agentic Reinforcement Learning, Affective Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/collabbench_benchmarking_and_unleashing_collaborative_ability_of_llms_with_diver/](https://en.papernotes.org/ICML2026/llm_agent/collabbench_benchmarking_and_unleashing_collaborative_ability_of_llms_with_diver/)  
 
 ## TL;DR
 The paper proposes CollabBench, a benchmark and training framework for LLM agents to collaborate with "diverse personality teammates" in cooperative games. It simulates diverse players driven by the Big Five personality traits, employs a unified agentic rollout with a dual-layer mixed "efficiency/affective" reward for reinforcement learning, and provides an evaluation protocol covering both efficiency and affective metrics. After training, Qwen2.5-7B achieves improvements of approximately 19.5% and 24.4% in efficiency and affective dimensions, respectively.

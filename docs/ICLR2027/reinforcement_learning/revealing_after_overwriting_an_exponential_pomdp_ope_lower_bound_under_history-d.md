@@ -14,13 +14,17 @@ content_hash: 5b4f1269fb9c8372
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revealing After Overwriting: An Exponential POMDP OPE Lower Bound under History-Dependent Logging
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.05063](https://arxiv.org/abs/2610.05063)  
 **OpenReview**: [https://openreview.net/forum?id=fHnt37QnF2](https://openreview.net/forum?id=fHnt37QnF2)  
 **Area**: Reinforcement Learning  
-**Keywords**: POMDP, Off-Policy Evaluation, History-Dependent Logging, Sample Complexity Lower Bound, Sensor Calibration
+**Keywords**: POMDP, Off-Policy Evaluation, History-Dependent Logging, Sample Complexity Lower Bound, Sensor Calibration  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/](https://en.papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/)  
 
 ## TL;DR
 This paper resolves the open "history-dependent logging + multi-step revealing" cell of finite-horizon POMDP off-policy evaluation (OPE) in the negative via a four-action, at-most-four-state-per-layer two-model construction whose overlap, history-coverage, and observation-only revealing coefficients are all $O(1)$ yet every estimator requires $\Omega(4^{H-1})$ trajectories; it also establishes a finite-class polynomial upper bound via history-conditioned value representations and matching minimax rates for budgeted pre-overwrite readouts and post-reset sensor calibration.

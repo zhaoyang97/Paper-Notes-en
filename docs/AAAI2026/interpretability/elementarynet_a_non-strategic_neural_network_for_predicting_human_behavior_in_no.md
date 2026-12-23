@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ce62d6e06d2dbddc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/elementarynet_a_non-strategic_neural_network_for_predicting_human_behavior_in_no/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/elementarynet_a_non-strategic_neural_network_for_predicting_human_behavior_in_no/) for clean math rendering, diagrams, and cross-venue search.
+
 # ElementaryNet: A Non-Strategic Neural Network for Predicting Human Behavior in Normal-Form Games
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.05925](https://arxiv.org/abs/2503.05925)  
 **Code**: [https://github.com/gregdeon/elementarynet](https://github.com/gregdeon/elementarynet)  
 **Area**: Interpretability
-**Keywords**: Behavioral game theory, human behavior prediction, non-strategic neural network, iterated reasoning, interpretability
+**Keywords**: Behavioral game theory, human behavior prediction, non-strategic neural network, iterated reasoning, interpretability  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/elementarynet_a_non-strategic_neural_network_for_predicting_human_behavior_in_no/](https://en.papernotes.org/AAAI2026/interpretability/elementarynet_a_non-strategic_neural_network_for_predicting_human_behavior_in_no/)  
 
 ## TL;DR
 

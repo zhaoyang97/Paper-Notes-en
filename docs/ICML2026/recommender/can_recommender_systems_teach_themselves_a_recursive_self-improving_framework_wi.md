@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f8965eae32adef7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Recommender Systems Teach Themselves? A Recursive Self-Improving Framework with Fidelity Control
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.15659](https://arxiv.org/abs/2602.15659)  
 **Code**: https://github.com/USTC-StarTeam/RSIR  
 **Area**: Recommender Systems / Data Augmentation / Self-training  
-**Keywords**: Sequential Recommendation, Self-training, Data Sparsity, Fidelity Control, Implicit Regularization
+**Keywords**: Sequential Recommendation, Self-training, Data Sparsity, Fidelity Control, Implicit Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/](https://en.papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/)  
 
 ## TL;DR
 RSIR enables sequential recommendation models to generate new synthetic user interaction sequences using their own predictive capabilities, train a new model, and filter out samples deviating from the user preference manifold using a rank-based "fidelity check" to prevent self-consuming model collapse. It consistently improves NDCG/Recall by 4–11% across 4 datasets and 3 mainstream backbones, theoretically proving that this process is equivalent to implicit regularization along the tangent space of the user preference manifold.

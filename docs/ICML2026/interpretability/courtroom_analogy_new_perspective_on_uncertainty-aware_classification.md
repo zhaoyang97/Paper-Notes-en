@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c598ad2a862d8fa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/courtroom_analogy_new_perspective_on_uncertainty-aware_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/courtroom_analogy_new_perspective_on_uncertainty-aware_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Courtroom Analogy: New Perspective on Uncertainty-Aware Classification
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25616](https://arxiv.org/abs/2605.25616)  
 **Code**: To be confirmed  
 **Area**: Interpretability  
-**Keywords**: Uncertainty Quantification, Evidential Deep Learning, Dirichlet Mixture, Interpretability, Single-forward UQ
+**Keywords**: Uncertainty Quantification, Evidential Deep Learning, Dirichlet Mixture, Interpretability, Single-forward UQ  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/courtroom_analogy_new_perspective_on_uncertainty-aware_classification/](https://en.papernotes.org/ICML2026/interpretability/courtroom_analogy_new_perspective_on_uncertainty-aware_classification/)  
 
 ## TL;DR
 This paper proposes a "courtroom analogy" perspective, modeling second-order uncertainty in classification as a structured mixture of $K$ class-advocate Dirichlet opinions under input-dependent weights. This is instantiated as the MoDEX network (comprising three lightweight heads: shared evidence $\bm{\alpha}$, class-specific advocacy strength $\tau_k$, and credibility $\bm{\omega}$). MoDEX consistently outperforms baselines such as EDL and $\mathcal{F}$-EDL across benchmarks including CIFAR/SVHN/TIN/CIFAR-10-C/CIFAR-10-LT with a single forward pass, providing semantically clear uncertainty decomposition.

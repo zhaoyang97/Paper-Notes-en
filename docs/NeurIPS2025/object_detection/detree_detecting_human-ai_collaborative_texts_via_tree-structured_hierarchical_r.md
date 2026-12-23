@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3c468b988bd8a1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/detree_detecting_human-ai_collaborative_texts_via_tree-structured_hierarchical_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/detree_detecting_human-ai_collaborative_texts_via_tree-structured_hierarchical_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # DETree: DEtecting Human-AI Collaborative Texts via Tree-Structured Hierarchical Representation Learning
 
 **Conference**: NEURIPS2025
 **arXiv**: [2510.17489](https://arxiv.org/abs/2510.17489)  
 **Code**: [heyongxin233/DETree](https://github.com/heyongxin233/DETree)  
 **Area**: Object Detection
-**Keywords**: AI text detection, human-AI collaborative text, hierarchical representation learning, contrastive learning, out-of-distribution generalization
+**Keywords**: AI text detection, human-AI collaborative text, hierarchical representation learning, contrastive learning, out-of-distribution generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/detree_detecting_human-ai_collaborative_texts_via_tree-structured_hierarchical_r/](https://en.papernotes.org/NeurIPS2025/object_detection/detree_detecting_human-ai_collaborative_texts_via_tree-structured_hierarchical_r/)  
 
 ## TL;DR
 

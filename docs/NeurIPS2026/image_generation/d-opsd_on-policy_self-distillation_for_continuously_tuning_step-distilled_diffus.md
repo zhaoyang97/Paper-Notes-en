@@ -14,13 +14,17 @@ date: 2026-10-27
 content_hash: 6e0a289e95c9e379
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-OPSD: On-Policy Self-Distillation for Continuously Tuning Step-Distilled Diffusion Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.05204](https://arxiv.org/abs/2605.05204)  
 **Paper**: [https://openreview.net/forum?id=HM5bMcRfJ3](https://openreview.net/forum?id=HM5bMcRfJ3)  
 **Area**: Image Generation  
-**Keywords**: Step-Distilled Diffusion Models, On-Policy Self-Distillation, Continual Fine-Tuning, Flow Matching, Image Generation
+**Keywords**: Step-Distilled Diffusion Models, On-Policy Self-Distillation, Continual Fine-Tuning, Flow Matching, Image Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/](https://en.papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/)  
 
 ## TL;DR
 This paper discovers that modern diffusion models equipped with large language model (LLM) or vision-language model (VLM) encoders naturally inherit in-context learning capabilities, and proposes D-OPSD, an on-policy self-distillation framework where the same model acts as both a text-conditioned student and a multimodal-conditioned teacher to align velocity predictions along the student's own few-step rollout trajectories without external reward models.

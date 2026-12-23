@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b93602adafa4d4da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/a_drop-in_solution_for_on-the-fly_adaptation_of_speculative_decoding_in_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/a_drop-in_solution_for_on-the-fly_adaptation_of_speculative_decoding_in_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Drop-In Solution for On-the-Fly Adaptation of Speculative Decoding in Large Language Models
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: speculative decoding, window adaptation, LLM inference acceleration, draft model selection, end-to-end speed optimization
+**Keywords**: speculative decoding, window adaptation, LLM inference acceleration, draft model selection, end-to-end speed optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/a_drop-in_solution_for_on-the-fly_adaptation_of_speculative_decoding_in_large_la/](https://en.papernotes.org/ACL2025/llm_efficiency/a_drop-in_solution_for_on-the-fly_adaptation_of_speculative_decoding_in_large_la/)  
 
 ## TL;DR
 

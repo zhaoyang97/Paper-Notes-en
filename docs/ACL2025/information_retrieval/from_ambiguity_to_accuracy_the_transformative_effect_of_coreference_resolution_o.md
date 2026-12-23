@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa235c535f68935a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/from_ambiguity_to_accuracy_the_transformative_effect_of_coreference_resolution_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/from_ambiguity_to_accuracy_the_transformative_effect_of_coreference_resolution_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Ambiguity to Accuracy: The Transformative Effect of Coreference Resolution on RAG Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.07847](https://arxiv.org/abs/2507.07847)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Coreference Resolution, RAG, Retrieval-Augmented Generation, Embedding Models, Question Answering Systems
+**Keywords**: Coreference Resolution, RAG, Retrieval-Augmented Generation, Embedding Models, Question Answering Systems  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/from_ambiguity_to_accuracy_the_transformative_effect_of_coreference_resolution_o/](https://en.papernotes.org/ACL2025/information_retrieval/from_ambiguity_to_accuracy_the_transformative_effect_of_coreference_resolution_o/)  
 
 ## TL;DR
 

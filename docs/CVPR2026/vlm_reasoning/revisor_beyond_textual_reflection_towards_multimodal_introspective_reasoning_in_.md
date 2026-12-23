@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 124e4719dbdd15e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/revisor_beyond_textual_reflection_towards_multimodal_introspective_reasoning_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/revisor_beyond_textual_reflection_towards_multimodal_introspective_reasoning_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # REVISOR: Beyond Textual Reflection, Towards Multimodal Introspective Reasoning in Long-Form Video Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_REVISOR_Beyond_Textual_Reflection_Towards_Multimodal_Introspective_Reasoning_in_Long-Form_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Long Video Understanding, Multimodal Reflection, Tool-augmented Reasoning, Reinforcement Learning, Video Temporal Grounding
+**Keywords**: Long Video Understanding, Multimodal Reflection, Tool-augmented Reasoning, Reinforcement Learning, Video Temporal Grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/revisor_beyond_textual_reflection_towards_multimodal_introspective_reasoning_in_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/revisor_beyond_textual_reflection_towards_multimodal_introspective_reasoning_in_/)  
 
 ## TL;DR
 REVISOR upgrades "textual reflection" to "visual reflection"—enabling multimodal large models to propose a specific video segment for re-watching after an initial reasoning pass, call tools to densely resample that segment, and conduct a second-stage reasoning with the new visual evidence; combined with DADR (Dual Attribution Decoupled Reward) to ensure correct segment selection, it achieves an average improvement of ~2% for Qwen2.5-VL-7B across VideoMME, LongVideoBench, MLVU, and LVBench.

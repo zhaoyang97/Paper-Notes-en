@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54cabf3dcd993cee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/adjustment_for_confounding_using_pre-trained_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/adjustment_for_confounding_using_pre-trained_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adjustment for Confounding using Pre-Trained Representations
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.14329](https://arxiv.org/abs/2506.14329)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Causal Inference, Average Treatment Effect, Pre-trained Representations, Double Machine Learning, Intrinsic Dimension
+**Keywords**: Causal Inference, Average Treatment Effect, Pre-trained Representations, Double Machine Learning, Intrinsic Dimension  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/adjustment_for_confounding_using_pre-trained_representations/](https://en.papernotes.org/ICML2025/optimization/adjustment_for_confounding_using_pre-trained_representations/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11a068ab5596507d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPROD: Spurious-Aware Prototype Refinement for Reliable Out-of-Distribution Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.23881](https://arxiv.org/abs/2506.23881)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Spurious correlations, prototype refinement, generative scoring, out-of-distribution detection, K-means
+**Keywords**: Spurious correlations, prototype refinement, generative scoring, out-of-distribution detection, K-means  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/](https://en.papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/)  
 
 ## TL;DR
 SPROD is a post-hoc OOD detection method designed to handle spurious correlations in training data. It subdivides each class prototype into "correctly classified" and "misclassified" subgroups (the latter sharing spurious features), combined with K-means-style refinement and distance-based (generative) scoring. Across 5 spurious-correlation OOD benchmarks, it achieves an average AUROC of 85.1% (+4.8% vs. runner-up KNN) and FPR@95 of 49.0% (−9.3% vs. runner-up).

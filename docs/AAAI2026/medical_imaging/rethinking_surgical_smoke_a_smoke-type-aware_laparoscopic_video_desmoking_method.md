@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87f1aaa0da4a3205
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Surgical Smoke: A Smoke-Type-Aware Laparoscopic Video Desmoking Method and Dataset
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.02780](https://arxiv.org/abs/2512.02780)  
 **Code**: [GitHub (Dataset)](https://simon-leong.github.io/STSVD/)  
 **Area**: Medical Imaging / Video Restoration
-**Keywords**: Laparoscopic video desmoking, smoke-type awareness, smoke mask segmentation, smoke disentanglement, surgical video
+**Keywords**: Laparoscopic video desmoking, smoke-type awareness, smoke mask segmentation, smoke disentanglement, surgical video  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/](https://en.papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/)  
 
 ## TL;DR
 

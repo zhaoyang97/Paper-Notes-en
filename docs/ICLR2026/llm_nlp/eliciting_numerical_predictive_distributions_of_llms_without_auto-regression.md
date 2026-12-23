@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f1ca54c0343e2ad6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/eliciting_numerical_predictive_distributions_of_llms_without_auto-regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/eliciting_numerical_predictive_distributions_of_llms_without_auto-regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eliciting Numerical Predictive Distributions of LLMs Without Auto-Regression
 
 **Conference**: ICLR 2026  
 **Code**: https://github.com/kasia-kobalczyk/guess_llm  
 **Area**: LLM Numerical Prediction / Internal Representation Probing  
-**Keywords**: LLM Probing, Uncertainty Quantization, Numerical Prediction, Auto-regression Alternative, Time Series Forecasting
+**Keywords**: LLM Probing, Uncertainty Quantization, Numerical Prediction, Auto-regression Alternative, Time Series Forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/eliciting_numerical_predictive_distributions_of_llms_without_auto-regression/](https://en.papernotes.org/ICLR2026/llm_nlp/eliciting_numerical_predictive_distributions_of_llms_without_auto-regression/)  
 
 ## TL;DR
 

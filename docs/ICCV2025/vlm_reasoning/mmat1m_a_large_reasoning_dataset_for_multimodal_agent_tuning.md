@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43fe7928b840917b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMAT-1M: A Large Reasoning Dataset for Multimodal Agent Tuning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.21924](https://arxiv.org/abs/2507.21924)  
 **Code**: [https://github.com/VIS-MPU-Agent/MMAT-1M](https://github.com/VIS-MPU-Agent/MMAT-1M)  
 **Area**: Multimodal VLM / Agent
-**Keywords**: multimodal agent tuning, chain-of-thought, reflection, tool usage, reasoning dataset
+**Keywords**: multimodal agent tuning, chain-of-thought, reflection, tool usage, reasoning dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/](https://en.papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/)  
 
 ## TL;DR
 This paper introduces MMAT-1M, the first million-scale multimodal agent tuning dataset, constructed via a four-stage data engine (Foundation → Rationale → Reflection → Integration). It endows MLLMs with CoT reasoning, tool invocation, and self-reflection capabilities, achieving an average improvement of 2.7% on InternVL2.5-8B and 8.8% on RAG tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 809cba9d05b284d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/udapose_unsupervised_domain_adaptation_for_low_light_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/udapose_unsupervised_domain_adaptation_for_low_light_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UDAPose: Unsupervised Domain Adaptation for Low-Light Human Pose Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.10485](https://arxiv.org/abs/2604.10485)  
 **Code**: VMIL/UDAPose  
 **Area**: Image Restoration  
-**Keywords**: Low-light human pose estimation, Domain adaptation, Stable Diffusion, Attention control, High-frequency injection
+**Keywords**: Low-light human pose estimation, Domain adaptation, Stable Diffusion, Attention control, High-frequency injection  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/udapose_unsupervised_domain_adaptation_for_low_light_human_pose_estimation/](https://en.papernotes.org/CVPR2026/image_restoration/udapose_unsupervised_domain_adaptation_for_low_light_human_pose_estimation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f52e2c36476a1854
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/) for clean math rendering, diagrams, and cross-venue search.
+
 # CorrSteer: Generation-Time LLM Steering via Correlated Sparse Autoencoder Features
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.12535](https://arxiv.org/abs/2508.12535)  
 **Code**: https://github.com/seonglae/CorrSteer  
 **Area**: Mechanistic Interpretability / SAE / Steering  
-**Keywords**: Sparse Autoencoders, Representation Steering, Feature Selection, Pearson Correlation, Side-Effect Rate
+**Keywords**: Sparse Autoencoders, Representation Steering, Feature Selection, Pearson Correlation, Side-Effect Rate  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/](https://en.papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/)  
 
 ## TL;DR
 By calculating the Pearson correlation between SAE activations on generation-time tokens and task correctness, CorrSteer identifies interpretable steering features. Using mean activations from positive samples as coefficients without contrasting datasets or backpropagation, it improves MMLU by +3.3% and HarmBench by +27.1% on Gemma-2 2B / LLaMA-3.1 8B, achieving a lower side-effect rate than fine-tuning.

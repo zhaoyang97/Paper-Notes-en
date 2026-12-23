@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9be79228199b1138
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Persistent Noise-Tolerant Active Learning of Regular Languages with Class Query
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1XMUe2dGRr](https://openreview.net/forum?id=1XMUe2dGRr)  
 **Code**: https://github.com/lkwargs/CAPAL  
 **Area**: Learning Theory / Automata Learning / Neuro-symbolic  
-**Keywords**: DFA Active Learning, Persistent Noise, Class Query, Discrimination Tree, LLM as Oracle
+**Keywords**: DFA Active Learning, Persistent Noise, Class Query, Discrimination Tree, LLM as Oracle  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/](https://en.papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/)  
 
 ## TL;DR
 This paper proposes the pMAT (Probabilistic Minimally Adequate Teacher) formal framework to capture the scenario where an LLM serves as a persistent noisy Membership Query (MQ) Oracle and a simulator/checker serves as an exact Equivalence Query (EQ) Oracle. It introduces the CAPAL algorithm—which replaces blind trust in single MQ labels with statistical "homomorphical class queries" and uses discrimination trees to compress the set of distinguishing suffixes—enabling the provable learning of correct DFAs under persistent noise while significantly reducing LLM calls (requiring only a single call for code-based oracles).

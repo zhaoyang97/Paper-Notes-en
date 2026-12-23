@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36c76defd94c771d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeXpert: A Multi-Level Benchmark for Evaluating LaTeX Code Generation by LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.16990](https://arxiv.org/abs/2506.16990)  
 **Code**: [https://github.com/knowledge-verse-ai/TeXpert](https://github.com/knowledge-verse-ai/TeXpert)  
 **Area**: NLP Generation / Code Generation Evaluation  
-**Keywords**: LaTeX generation, LLM evaluation, benchmark, code generation, scientific documents
+**Keywords**: LaTeX generation, LLM evaluation, benchmark, code generation, scientific documents  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms/](https://en.papernotes.org/ACL2025/code_intelligence/texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms/)  
 
 ## TL;DR
 Proposes TeXpert, the first multi-difficulty level benchmark for systematically evaluating LLMs' capability to generate LaTeX code for scientific documents from natural language instructions. It contains 440 high-quality samples across three levels (Simple/Average/Hard). Evaluation of 9 open-source and closed-source LLMs reveals that LaTeX generation remains a significant weakness (accuracy on the Hard task is generally below 17.5%), with logical and formatting errors being the primary bottlenecks.

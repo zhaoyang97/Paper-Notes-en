@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # RigidFormer: Learning Rigid Dynamics using Transformers
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=QWRZoUcNGH](https://openreview.net/forum?id=QWRZoUcNGH)  
 **Paper**: [https://arxiv.org/abs/2605.09196](https://arxiv.org/abs/2605.09196)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: rigid-body dynamics, physics simulation, mesh-free point cloud, Transformer, rotary position embedding
+**Keywords**: rigid-body dynamics, physics simulation, mesh-free point cloud, Transformer, rotary position embedding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/](https://en.papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/)  
 
 ## TL;DR
 Overcoming the computational bottleneck and topology dependencies of mesh- and vertex-based neural simulators, RigidFormer introduces an object-centric mesh-free Transformer simulator that integrates Anchor-based RoPE (ARoPE), Anchor-Vertex Pooling (AVP), and differentiable Kabsch rigid projection, achieving high-fidelity, time-step-controllable multi-rigid contact dynamics from point clouds at real-time speed (23.9 FPS).

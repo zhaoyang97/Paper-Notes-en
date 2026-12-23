@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b5ca56b2e5d79c5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/bayesian_neural_scaling_law_extrapolation_with_prior-data_fitted_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/bayesian_neural_scaling_law_extrapolation_with_prior-data_fitted_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Neural Scaling Law Extrapolation with Prior-Data Fitted Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23032](https://arxiv.org/abs/2505.23032)  
 **Code**: [github.com/DongWooLee-Eli/nslpfn](https://github.com/DongWooLee-Eli/nslpfn)  
 **Area**: LLM Pre-training  
-**Keywords**: Neural Scaling Laws, Bayesian Inference, PFN, Uncertainty Quantification, Meta-learning, Extrapolation Prediction
+**Keywords**: Neural Scaling Laws, Bayesian Inference, PFN, Uncertainty Quantification, Meta-learning, Extrapolation Prediction  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/bayesian_neural_scaling_law_extrapolation_with_prior-data_fitted_networks/](https://en.papernotes.org/ICML2025/llm_pretraining/bayesian_neural_scaling_law_extrapolation_with_prior-data_fitted_networks/)  
 
 ## TL;DR
 

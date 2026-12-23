@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: fcd4117b1e0cf2e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversified Multinomial Logit Contextual Bandits
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=swwelQtLRn](https://openreview.net/forum?id=swwelQtLRn)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Online Learning / Combinatorial Bandits  
-**Keywords**: MNL bandit, diversity, submodular functions, approximate regret, UCB
+**Keywords**: MNL bandit, diversity, submodular functions, approximate regret, UCB  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/](https://en.papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/)  
 
 ## TL;DR
 This paper directly embeds "combinatorial diversity" into the selection probabilities of the Multinomial Logit (MNL) model. It proposes the DMNL contextual bandit model and designs OFU-DMNL, a white-box UCB algorithm that eliminates the need for a black-box optimization oracle. By constructing assortments through item-wise greedy selection with $O(NK)$ per-round overhead, the authors prove a $(1-\frac{1}{e+1})$-approximate regret bound of $\tilde{O}(d\sqrt{T/K})$.

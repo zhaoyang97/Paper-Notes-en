@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 5bc50efcc9aca187
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/see_think_act_teaching_multimodal_agents_to_effectively_interact_with_gui_by_ide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/see_think_act_teaching_multimodal_agents_to_effectively_interact_with_gui_by_ide/) for clean math rendering, diagrams, and cross-venue search.
+
 # See, Think, Act: Teaching Multimodal Agents to Effectively Interact with GUI by Identifying Toggles
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 5bc50efcc9aca187
 **Code**: [Available](https://github.com/ZrW00/StaR)  
 **Area**: Multimodal VLM  
 **Keywords**: GUI Agent, Toggle Control, Multimodal Reasoning, State-aware Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/see_think_act_teaching_multimodal_agents_to_effectively_interact_with_gui_by_ide/](https://en.papernotes.org/CVPR2026/vlm_reasoning/see_think_act_teaching_multimodal_agents_to_effectively_interact_with_gui_by_ide/)  
 
 ## TL;DR
 

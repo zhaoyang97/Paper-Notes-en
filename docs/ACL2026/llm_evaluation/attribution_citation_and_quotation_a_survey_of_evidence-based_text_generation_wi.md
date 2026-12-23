@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1068935f772e3c0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attribution, Citation, and Quotation: A Survey of Evidence-based Text Generation with Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.15396](https://arxiv.org/abs/2508.15396)  
 **Code**: [https://github.com/faerber-lab/AttributeCiteQuote](https://github.com/faerber-lab/AttributeCiteQuote)  
 **Area**: Survey/NLP  
-**Keywords**: Evidence-based text generation, citation attribution, LLM trustworthiness, evaluation framework, RAG
+**Keywords**: Evidence-based text generation, citation attribution, LLM trustworthiness, evaluation framework, RAG  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/](https://en.papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/)  
 
 ## TL;DR
 

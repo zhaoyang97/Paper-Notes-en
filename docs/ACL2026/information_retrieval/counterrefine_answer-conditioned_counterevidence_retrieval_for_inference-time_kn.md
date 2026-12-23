@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6d814240cd5a9a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/) for clean math rendering, diagrams, and cross-venue search.
+
 # CounterRefine: Answer-Conditioned Counterevidence Retrieval for Inference-Time Knowledge Repair in Factual Question Answering
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.16091](https://arxiv.org/abs/2603.16091)  
 **Code**: None  
 **Area**: Information Retrieval / Question Answering  
-**Keywords**: Inference-time repair, counterevidence retrieval, answer conditioning, factual QA, RAG enhancement
+**Keywords**: Inference-time repair, counterevidence retrieval, answer conditioning, factual QA, RAG enhancement  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/](https://en.papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/)  
 
 ## TL;DR
 This paper proposes CounterRefine, a lightweight inference-time repair layer: first, a standard RAG generates a preliminary answer; then, answer-conditioned counterevidence retrieval gathers supporting/refuting evidence; finally, a constrained KEEP/REVISE decision and deterministic verification repair incorrect answers. It improves the accuracy of GPT-5 on SimpleQA from 67.3% to 73.1%.

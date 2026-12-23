@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 115fec7b2f311997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # MINED: Probing and Updating with Multimodal Time-Sensitive Knowledge for Large Multimodal Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.19457](https://arxiv.org/abs/2510.19457)  
 **Code**: TBD (Not provided in the paper)  
 **Area**: Multimodal LMM / Knowledge Evaluation / Knowledge Editing / Time-sensitive Knowledge  
-**Keywords**: time-sensitive knowledge, temporal awareness, benchmark, knowledge editing, LMM probing
+**Keywords**: time-sensitive knowledge, temporal awareness, benchmark, knowledge editing, LMM probing  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/](https://en.papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/)  
 
 ## TL;DR
 The authors propose MINED—the first evaluation benchmark for **multimodal time-sensitive knowledge**, consisting of 2,104 $(subject, hypernym, property, attribute-list)$ quadruplets across 11 sub-tasks in 6 dimensions (Cognition / Awareness / Trustworthiness / Understanding / Reasoning / Robustness), totaling 4,208 questions. Evaluation of 15 LME's shows Gemini-2.5-Pro achieving the highest average $\text{CEM}=63.07$ but still lacking ~15% of the knowledge; further tests using knowledge editing methods like FT-LLM / IKE effectively update outdated knowledge in LLaVA-v1.5 and Qwen-VL under single editing, but performance significantly degrades under lifelong editing (FT-LLM drops by 43.2% on average).

@@ -13,6 +13,9 @@ tags:
   - "temporal hard negatives"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive but Not Plannable: RC-aux for Latent World Models
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **Code**: [https://github.com/Guang000/RC-aux](https://github.com/Guang000/RC-aux)  
 **Area**: Others  
 **Keywords**: latent world models, goal-conditioned planning, reachability correction, multi-horizon prediction, temporal hard negatives  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/)  
 
 ## TL;DR
 Addressing the spatiotemporal mismatch where reconstruction-free latent world models achieve accurate short-step prediction but suffer from planning failure along geometrically close yet unreachable shortcuts, this paper proposes RC-aux—a lightweight auxiliary objective that aligns open-loop rollout dynamics and learns budget-conditioned reachability with temporal hard negatives, boosting pixel-based planning with only 3.74% parameter overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a465173454d70dba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/semi-supervised_echocardiography_video_segmentation_via_anchor_semantic_awarenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/semi-supervised_echocardiography_video_segmentation_via_anchor_semantic_awarenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-supervised Echocardiography Video Segmentation via Anchor Semantic Awareness and Continuous Pseudo-label Reforging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_Semi-supervised_Echocardiography_Video_Segmentation_via_Anchor_Semantic_Awareness_and_Continuous_CVPR_2026_paper.html)  
 **Code**: https://github.com/YunPeng-Fang/EchoForge  
 **Area**: Medical Imaging  
-**Keywords**: Echocardiography segmentation, semi-supervised video segmentation, learnable anchors, pseudo-labels, temporal consistency
+**Keywords**: Echocardiography segmentation, semi-supervised video segmentation, learnable anchors, pseudo-labels, temporal consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/semi-supervised_echocardiography_video_segmentation_via_anchor_semantic_awarenes/](https://en.papernotes.org/CVPR2026/medical_imaging/semi-supervised_echocardiography_video_segmentation_via_anchor_semantic_awarenes/)  
 
 ## TL;DR
 EchoForge utilizes a set of learnable anchors to recalibrate noisy ultrasound regions and propagates anatomical semantic prototypes across frames. By employing a "progressive reforging" pseudo-label strategy, it fully exploits unlabeled frames, achieving real-time and precise echocardiography video segmentation under extremely sparse supervision where only ED/ES frames are annotated.

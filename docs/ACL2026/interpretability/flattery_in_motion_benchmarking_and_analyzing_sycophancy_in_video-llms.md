@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3d347ddb03101e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flattery in Motion: Benchmarking and Analyzing Sycophancy in Video-LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.07180](https://arxiv.org/abs/2506.07180)  
 **Code**: https://anonymous.4open.science/r/Video-Sycophancy-567F  
 **Area**: Multimodal VLM / Alignment / Sycophancy / Interpretability  
-**Keywords**: Video-LLM, sycophancy, key-frame selection, representation steering, attention analysis
+**Keywords**: Video-LLM, sycophancy, key-frame selection, representation steering, attention analysis  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/](https://en.papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/)  
 
 ## TL;DR
 The authors construct the first Video-LLM sycophancy benchmark, ViSE (367 videos / 6,367 multiple-choice questions / 7 categories of sycophantic scenarios). They systematically reveal the universal phenomenon across 9 SOTA Video-LLMs where "models abandon visual evidence to cater to users" and propose two training-free mitigation methods: (i) key-frame selection reduces sycophancy by up to 22.01% (and is proven via attention analysis to eliminate "first-frame bias" and "middle-layer instability"); (ii) representation steering reduces MSS by an average of 35.69% in the most difficult scenarios, bringing MSS close to 0 across 5 categories on LLaVA-OneVision.

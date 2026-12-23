@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36e68d994e4c3aa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoSemba: Reconstructing State Space Model for Cross Paradigm Representation in Medical Image Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_GeoSemba_Reconstructing_State_Space_Model_for_Cross_Paradigm_Representation_in_CVPR_2026_paper.html)  
 **Code**: https://github.com/Mrliujunwen/GeoSemba  
 **Area**: Medical Image / Semantic Segmentation / State Space Models (Mamba)  
-**Keywords**: Mamba, Medical Image Segmentation, State Space Models, Geometric Semantic Propagation, Spatial-Channel Interaction
+**Keywords**: Mamba, Medical Image Segmentation, State Space Models, Geometric Semantic Propagation, Spatial-Channel Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/](https://en.papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/)  
 
 ## TL;DR
 Addressing Mamba's issues where 2D images are flattened into 1D sequences—causing information to "propagate by scanning order rather than semantic relevance" and "spatial-channel decoupling"—GeoSemba introduces the Semantic-guided State Refiner (SSR) for geometrically conditioned cross-region semantic propagation and the Cross-dimensional Affinity Refiner (CAR) for coarse-to-fine spatial-channel selective enhancement. It refreshes segmentation accuracy across six medical modalities with lower computational overhead.

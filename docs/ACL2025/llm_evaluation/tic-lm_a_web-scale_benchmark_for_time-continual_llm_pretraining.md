@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e715f1cfd3ab9587
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/tic-lm_a_web-scale_benchmark_for_time-continual_llm_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/tic-lm_a_web-scale_benchmark_for_time-continual_llm_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # TiC-LM: A Web-Scale Benchmark for Time-Continual LLM Pretraining
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.02107](https://arxiv.org/abs/2504.02107)  
 **Code**: [GitHub](https://github.com/apple/ml-tic-lm)  
 **Area**: LLM Evaluation  
-**Keywords**: Continual Pretraining, Temporal Distribution Shift, Data Replay, Common Crawl, Forgetting Problem
+**Keywords**: Continual Pretraining, Temporal Distribution Shift, Data Replay, Common Crawl, Forgetting Problem  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/tic-lm_a_web-scale_benchmark_for_time-continual_llm_pretraining/](https://en.papernotes.org/ACL2025/llm_evaluation/tic-lm_a_web-scale_benchmark_for_time-continual_llm_pretraining/)  
 
 ## TL;DR
 

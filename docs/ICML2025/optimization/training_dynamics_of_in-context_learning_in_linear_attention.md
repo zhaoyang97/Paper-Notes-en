@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1d4e121628599baa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/training_dynamics_of_in-context_learning_in_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/training_dynamics_of_in-context_learning_in_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Dynamics of In-Context Learning in Linear Attention
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2501.16265](https://arxiv.org/abs/2501.16265)  
 **Code**: [yedizhang/linattn-icl](https://github.com/yedizhang/linattn-icl)  
 **Area**: Optimization  
-**Keywords**: In-context learning, linear attention, training dynamics, gradient flow, saddle-to-saddle dynamics, principal component regression
+**Keywords**: In-context learning, linear attention, training dynamics, gradient flow, saddle-to-saddle dynamics, principal component regression  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/training_dynamics_of_in-context_learning_in_linear_attention/](https://en.papernotes.org/ICML2025/optimization/training_dynamics_of_in-context_learning_in_linear_attention/)  
 
 ## TL;DR
 

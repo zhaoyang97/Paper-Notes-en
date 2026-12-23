@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 158bdc1bc786a87e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cognibench_cognitive_faithfulness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cognibench_cognitive_faithfulness/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogniBench: A Legal-inspired Framework and Dataset for Assessing Cognitive Faithfulness of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20767](https://arxiv.org/abs/2505.20767)  
 **Code**: [GitHub](https://github.com/FUTUREEEEEE/CogniBench)  
 **Area**: LLM/NLP  
-**Keywords**: cognitive faithfulness, hallucination detection, legal-inspired framework, benchmark, knowledge-grounded dialogue
+**Keywords**: cognitive faithfulness, hallucination detection, legal-inspired framework, benchmark, knowledge-grounded dialogue  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cognibench_cognitive_faithfulness/](https://en.papernotes.org/ACL2025/llm_nlp/cognibench_cognitive_faithfulness/)  
 
 ## TL;DR
 

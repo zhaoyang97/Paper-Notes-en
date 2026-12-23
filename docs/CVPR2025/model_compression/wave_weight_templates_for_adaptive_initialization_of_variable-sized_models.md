@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 606f1508264816c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/wave_weight_templates_for_adaptive_initialization_of_variable-sized_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/wave_weight_templates_for_adaptive_initialization_of_variable-sized_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # WAVE: Weight Templates for Adaptive Initialization of Variable-sized Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.17503](https://arxiv.org/abs/2406.17503)  
 **Code**: [GitHub](https://github.com/fu-feng/WAVE)  
 **Area**: Model Compression / Model Initialization  
-**Keywords**: Weight Templates, Model Initialization, Learngene, Kronecker Product, Variable-sized Models
+**Keywords**: Weight Templates, Model Initialization, Learngene, Kronecker Product, Variable-sized Models  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/wave_weight_templates_for_adaptive_initialization_of_variable-sized_models/](https://en.papernotes.org/CVPR2025/model_compression/wave_weight_templates_for_adaptive_initialization_of_variable-sized_models/)  
 
 ## TL;DR
 

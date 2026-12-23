@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 658816088456d95f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/low_resource_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/low_resource_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Read it in Two Steps: Translating Extremely Low-Resource Languages with Code-Augmented Grammar Books
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 658816088456d95f
 **Institution**: Peking University (Wangxuan Institute of Computer Technology)  
 **Area**: Multilingual MT / Extremely Low-Resource Translation  
 **Keywords**: extremely low-resource translation, grammar book, code representation, Zhuang language, rule retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/low_resource_translation/](https://en.papernotes.org/ACL2025/multilingual_mt/low_resource_translation/)  
 
 ## TL;DR
 

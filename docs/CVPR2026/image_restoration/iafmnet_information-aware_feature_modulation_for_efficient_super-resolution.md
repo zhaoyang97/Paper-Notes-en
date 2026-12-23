@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0e522b48cb8f741
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/iafmnet_information-aware_feature_modulation_for_efficient_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/iafmnet_information-aware_feature_modulation_for_efficient_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # IAFMNet: Information-Aware Feature Modulation for Efficient Super-Resolution
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b0e522b48cb8f741
 **Code**: None (Not provided in the original text)  
 **Area**: Image Restoration / Efficient Super-Resolution  
 **Keywords**: SISR, Information Density, Sparse Convolution, Adaptive Computation, Affine Modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/iafmnet_information-aware_feature_modulation_for_efficient_super-resolution/](https://en.papernotes.org/CVPR2026/image_restoration/iafmnet_information-aware_feature_modulation_for_efficient_super-resolution/)  
 
 ## TL;DR
 IAFMNet quantifies the "uneven information distribution across image regions" into an **Information Density Map (IDM)** using information theory. This IDM drives a dual-branch network featuring sparse convolution and affine modulation, concentrating computational power on "difficult-to-reconstruct, information-dense" areas like textures and edges, achieving superior reconstruction quality with lower FLOPs compared to other efficient SR methods of similar scales.

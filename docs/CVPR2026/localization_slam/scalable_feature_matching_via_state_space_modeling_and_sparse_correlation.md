@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3bdde5b7b6933eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Feature Matching via State Space Modeling and Sparse Correlation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choo_Scalable_Feature_Matching_via_State_Space_Modeling_and_Sparse_Correlation_CVPR_2026_paper.html)  
 **Code**: https://github.com/Band-127/SLiM  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Feature Matching, State Space Models (Mamba), Sparse Correlation, High-Resolution Scalability, Semi-Dense Matching
+**Keywords**: Feature Matching, State Space Models (Mamba), Sparse Correlation, High-Resolution Scalability, Semi-Dense Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/](https://en.papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/)  
 
 ## TL;DR
 SLiM utilizes a "Conv-Mamba linear-complexity backbone + L2-norm guided sparse correlation + lightweight recurrent coordinate refinement" triad to liberate semi-dense feature matching from quadratic computational costs. On MegaDepth, it achieves AUC@5°=57.9 with only 5.9M parameters (1.5 points higher than Efficient LoFTR). At 1200×1200 resolution, it reduces memory consumption by 45% compared to JamMa and is 1.8× faster than Efficient LoFTR.

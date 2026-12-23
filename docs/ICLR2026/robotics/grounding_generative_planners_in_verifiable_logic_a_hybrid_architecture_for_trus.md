@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c23859c50902d020
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding Generative Planners in Verifiable Logic: A Hybrid Architecture for Trustworthy Embodied AI
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.08373](https://arxiv.org/abs/2602.08373)  
 **Code**: [https://github.com/Sn0wm1an/VIRF](https://github.com/Sn0wm1an/VIRF)  
 **Area**: Robotics  
-**Keywords**: embodied AI, neuro-symbolic, safe planning, LLM agent, formal verification
+**Keywords**: embodied AI, neuro-symbolic, safe planning, LLM agent, formal verification  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/](https://en.papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/)  
 
 ## TL;DR
 

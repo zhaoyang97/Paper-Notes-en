@@ -14,6 +14,9 @@ content_hash: d4e158deefcd6709
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/towards_safe_autonomy_for_computer_use/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/towards_safe_autonomy_for_computer_use/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Safe Autonomy for Computer Use
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=bHQSQoQIKS](https://openreview.net/forum?id=bHQSQoQIKS)  
 **Code**: [https://github.com/Dominik5431/SA-CUA](https://github.com/Dominik5431/SA-CUA)  
 **Area**: LLM Safety  
-**Keywords**: computer use agents, indirect prompt injection, information-flow control, dual-LLM architecture, robust endorsement
+**Keywords**: computer use agents, indirect prompt injection, information-flow control, dual-LLM architecture, robust endorsement  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/towards_safe_autonomy_for_computer_use/](https://en.papernotes.org/ICLR2027/llm_safety/towards_safe_autonomy_for_computer_use/)  
 
 ## TL;DR
 This paper introduces SA-CUA, a dual-LLM security framework for computer use agents (CUAs) that combines default-deny screen unmasking over the AT-SPI accessibility tree with an automated robust endorsement channel, achieving 0% attack success rate across WASP†, RTC†, and the new RTC-value benchmark while retaining substantially higher utility than CaMeL-CUA.

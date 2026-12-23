@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b97491aca6017e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/steering_generative_models_with_experimental_data_for_protein_fitness_optimizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/steering_generative_models_with_experimental_data_for_protein_fitness_optimizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Generative Models with Experimental Data for Protein Fitness Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15093](https://arxiv.org/abs/2505.15093)  
 **Code**: [Available](https://github.com/jsunn-y/SGPO)  
 **Area**: Medical Imaging / Computational Biology
-**Keywords**: protein fitness optimization, generative model steering, discrete diffusion models, protein language models, Bayesian optimization
+**Keywords**: protein fitness optimization, generative model steering, discrete diffusion models, protein language models, Bayesian optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/steering_generative_models_with_experimental_data_for_protein_fitness_optimizati/](https://en.papernotes.org/NeurIPS2025/computational_biology/steering_generative_models_with_experimental_data_for_protein_fitness_optimizati/)  
 
 ## TL;DR
 

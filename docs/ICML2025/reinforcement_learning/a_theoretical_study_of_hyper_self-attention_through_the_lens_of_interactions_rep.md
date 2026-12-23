@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c1f7362f7052c2ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theoretical Study of (Hyper) Self-Attention through the Lens of Interactions: Representation, Training, Generalization
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: c1f7362f7052c2ff
 **Code**: None  
 **Area**: Theoretical Analysis, Self-Attention  
 **Keywords**: self-attention, mutual interaction, representation theory, HyperAttention, length generalization  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep/](https://en.papernotes.org/ICML2025/reinforcement_learning/a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep/)  
 
 ## TL;DR
 

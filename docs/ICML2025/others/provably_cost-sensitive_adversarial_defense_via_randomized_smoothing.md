@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 217eb3fda36defef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/provably_cost-sensitive_adversarial_defense_via_randomized_smoothing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/provably_cost-sensitive_adversarial_defense_via_randomized_smoothing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Cost-Sensitive Adversarial Defense via Randomized Smoothing
 
 **Conference**: ICML2025  
 **arXiv**: [2310.08732](https://arxiv.org/abs/2310.08732)  
 **Code**: [AppleXY/Cost-Sensitive-RS](https://github.com/AppleXY/Cost-Sensitive-RS)  
 **Area**: LLM Evaluation  
-**Keywords**: randomized smoothing, cost-sensitive robustness, certified defense, adversarial examples, cost matrix
+**Keywords**: randomized smoothing, cost-sensitive robustness, certified defense, adversarial examples, cost matrix  
+**Web**: [https://en.papernotes.org/ICML2025/others/provably_cost-sensitive_adversarial_defense_via_randomized_smoothing/](https://en.papernotes.org/ICML2025/others/provably_cost-sensitive_adversarial_defense_via_randomized_smoothing/)  
 
 ## TL;DR
 A "cost-sensitive certified radius" is proposed based on the randomized smoothing framework, achieving the first scalable cost-sensitive adversarial robustness certification and training for large models and high-dimensional data. This significantly improves robustness against high-cost misclassifications while maintaining overall accuracy.

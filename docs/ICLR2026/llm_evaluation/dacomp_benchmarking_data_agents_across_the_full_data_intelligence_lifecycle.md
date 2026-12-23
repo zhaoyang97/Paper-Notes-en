@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8fcb168a139bbc34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 8fcb168a139bbc34
 **Code**: https://da-comp.github.io  
 **Area**: LLM Evaluation / Data Agents / Benchmark  
 **Keywords**: Data Agents, Data Engineering, Data Analysis, Warehouse-level Evaluation, LLM-judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/](https://en.papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/)  
 
 ## TL;DR
 DAComp is a 210-task benchmark covering the enterprise-grade "full data intelligence lifecycle." It decomposes data intelligence into a "Hard axis" for warehouse-level Data Engineering (DE) and a "Soft axis" for open-ended Data Analysis (DA). These are evaluated using executable multi-metrics and hierarchical rubric-based LLM-judging, respectively. The study found that even GPT-5's strict success rate on DE is only 20%, and its DA average is below 50%, exposing critical weaknesses in current data agents regarding holistic pipeline orchestration and open-ended reasoning.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 233b8d5e29ed02b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/tv2tv_a_unified_framework_for_interleaved_language_and_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/tv2tv_a_unified_framework_for_interleaved_language_and_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TV2TV: A Unified Framework for Interleaved Language and Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_TV2TV_A_Unified_Framework_for_Interleaved_Language_and_Video_Generation_CVPR_2026_paper.html)  
 **Area**: Video Generation / Multimodal  
-**Keywords**: Interleaved Generation, Video Flow Matching, Mixture-of-Transformers, Controllable Video Generation, Visual Planning
+**Keywords**: Interleaved Generation, Video Flow Matching, Mixture-of-Transformers, Controllable Video Generation, Visual Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/tv2tv_a_unified_framework_for_interleaved_language_and_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/tv2tv_a_unified_framework_for_interleaved_language_and_video_generation/)  
 
 ## TL;DR
 TV2TV utilizes a unified Transfusion-style model to decompose video generation into an interleaved process: first "thinking" about what will happen next in text, then "acting" it out in pixels. This allows the language tower to handle semantic decisions while the video tower manages rendering. It simultaneously surpasses baselines such as "direct T2V" and "think-then-act" in both visual quality (91% win rate in human evaluation) and fine-grained controllability (+19 points in instruction following accuracy).

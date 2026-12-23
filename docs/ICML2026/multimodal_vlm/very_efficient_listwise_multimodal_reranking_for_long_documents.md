@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fa32c31112c6c74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/very_efficient_listwise_multimodal_reranking_for_long_documents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/very_efficient_listwise_multimodal_reranking_for_long_documents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Very Efficient Listwise Multimodal Reranking for Long Documents
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.11864](https://arxiv.org/abs/2605.11864)  
 **Code**: <https://github.com/dukesun99/ZipRerank>  
 **Area**: Information Retrieval / Multimodal RAG / Efficient Inference  
-**Keywords**: listwise reranking, VLM, visual token pruning, single-step decoding, teacher distillation
+**Keywords**: listwise reranking, VLM, visual token pruning, single-step decoding, teacher distillation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/very_efficient_listwise_multimodal_reranking_for_long_documents/](https://en.papernotes.org/ICML2026/multimodal_vlm/very_efficient_listwise_multimodal_reranking_for_long_documents/)  
 
 ## TL;DR
 ZipRerank simultaneously eliminates the two major bottlenecks of listwise reranking in VLMs—"excessive visual token sequence length" and "sequential token-by-token ranking output in autoregressive decoding." By utilizing query-aware token pruning and single-logit ranking, it reduces LLM inference latency on MMDocIR by an order of magnitude while matching or exceeding the current SOTA, MM-R5.

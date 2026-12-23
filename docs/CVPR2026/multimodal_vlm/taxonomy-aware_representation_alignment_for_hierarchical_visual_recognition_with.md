@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba5f626e2549bc87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taxonomy-Aware Representation Alignment for Hierarchical Visual Recognition with Large Multimodal Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00431](https://arxiv.org/abs/2603.00431)  
 **Code**: [https://github.com/PKU-ICST-MIPL/TARA_CVPR2026](https://github.com/PKU-ICST-MIPL/TARA_CVPR2026)  
 **Area**: Multimodal VLM  
-**Keywords**: Hierarchical visual recognition, Biological taxonomy, Representation alignment, Biological foundation model, Reinforcement learning fine-tuning
+**Keywords**: Hierarchical visual recognition, Biological taxonomy, Representation alignment, Biological foundation model, Reinforcement learning fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/](https://en.papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/)  
 
 ## TL;DR
 The TARA framework is proposed to inject taxonomic hierarchical knowledge into Large Multimodal Models (LMMs) by aligning their intermediate representations with the taxonomy-aware features of Biological Foundation Models (BFMs), significantly improving hierarchical visual recognition performance for both known and novel categories.

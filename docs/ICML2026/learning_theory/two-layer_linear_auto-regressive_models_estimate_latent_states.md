@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b5fd4c5d49ce5917
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two-Layer Linear Auto-Regressive Models Estimate Latent States
 
 **Conference**: ICML2026  
 **arXiv**: [2606.12691](https://arxiv.org/abs/2606.12691)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / System Identification / Autoregressive Models  
-**Keywords**: Autoregressive models, Kalman filtering, latent state recovery, finite-sample guarantees, non-convex optimization landscape
+**Keywords**: Autoregressive models, Kalman filtering, latent state recovery, finite-sample guarantees, non-convex optimization landscape  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/](https://en.papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/)  
 
 ## TL;DR
 This paper theoretically proves that training a **two-layer linear autoregressive model** using empirical risk minimization on data from a partially observable linear dynamical system results in the hidden layer activations spontaneously approximating (up to a similarity transform) the optimal latent state estimates provided by a Kalman filter. The model learns filtering "end-to-end" without being informed of system parameters or states, providing triple finite-sample guarantees for prediction, parameters, and state recovery.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1c5e0f1e0faa827f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastVAR: Linear Visual Autoregressive Modeling via Cached Token Pruning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.23367](https://arxiv.org/abs/2503.23367)  
 **Code**: [https://github.com/csguoh/FastVAR](https://github.com/csguoh/FastVAR)  
 **Area**: Model Acceleration / Visual Autoregressive / Token Pruning
-**Keywords**: Visual Autoregressive, next-scale prediction, token pruning, high-resolution generation, training-free acceleration, cached token restoration
+**Keywords**: Visual Autoregressive, next-scale prediction, token pruning, high-resolution generation, training-free acceleration, cached token restoration  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/](https://en.papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/)  
 
 ## TL;DR
 FastVAR proposes a training-free post-hoc acceleration method for VAR models. Grounded in the observation that large-scale steps primarily model high-frequency textures and are robust to pruning, it selects pivotal tokens via frequency-guided scoring (PTS) to retain only high-frequency tokens during the forward pass, and restores pruned positions using cached token maps from earlier scales (CTR). Built on top of FlashAttention, FastVAR achieves an additional 2.7× speedup with less than 1% performance degradation, and for the first time enables 2K image generation in 1.5 seconds on a single RTX 3090 GPU.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b99c28a9f689c63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/a_unified_shape-aware_foundation_model_for_time_series_class/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/a_unified_shape-aware_foundation_model_for_time_series_class/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Shape-Aware Foundation Model for Time Series Classification
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.06429v1](https://arxiv.org/abs/2601.06429v1)  
 **Code**: [https://github.com/qianlima-lab/UniShape](https://github.com/qianlima-lab/UniShape)  
 **Area**: Time Series Classification / Foundation Models
-**Keywords**: Time Series Classification, Foundation Model, Shapelet, Prototype Learning, Interpretability
+**Keywords**: Time Series Classification, Foundation Model, Shapelet, Prototype Learning, Interpretability  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/a_unified_shape-aware_foundation_model_for_time_series_class/](https://en.papernotes.org/AAAI2026/time_series/a_unified_shape-aware_foundation_model_for_time_series_class/)  
 
 ## TL;DR
 This paper proposes UniShape — a foundation model for time series classification that adaptively aggregates multi-scale discriminative subsequences (shapelets) via a shape-aware adapter, and learns transferable shapelet representations at both instance and shape levels through prototype-based contrastive pretraining. With only 3.1M parameters, UniShape achieves state-of-the-art performance on 128 UCR datasets (average accuracy 87.08%) while providing strong classification interpretability.

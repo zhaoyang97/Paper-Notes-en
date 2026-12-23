@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c099335dfb08fec1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaSL: Exploring Single-Layer Mamba for Time Series Classification
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c099335dfb08fec1
 **Code**: To be confirmed (Paper promises to release all checkpoints)  
 **Area**: Time Series Classification / State Space Models  
 **Keywords**: Mamba, Selective SSM, Time Series Classification, UEA, Single-layer Architecture  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/](https://en.papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/)  
 
 ## TL;DR
 By using only a **single-layer Mamba** and applying minimal modifications to the selective SSM and projection layers based on four TSC-specific hypotheses (H1–H4), this work re-evaluates 20 strong baselines across all 30 UEA datasets fairly, achieving a statistically significant SOTA.

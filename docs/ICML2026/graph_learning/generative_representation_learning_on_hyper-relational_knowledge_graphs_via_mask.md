@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2c7a4c3fd6a84f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Representation Learning on Hyper-relational Knowledge Graphs via Masked Discrete Diffusion
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24064](https://arxiv.org/abs/2605.24064)  
 **Code**: https://github.com/bdi-lab/KREPE (Available)  
 **Area**: Graph Learning / Knowledge Graph Representation / Generative Modeling  
-**Keywords**: Hyper-relational Knowledge Graphs, Fact Generation, Masked Discrete Diffusion, Contextual Message Passing, Link Prediction
+**Keywords**: Hyper-relational Knowledge Graphs, Fact Generation, Masked Discrete Diffusion, Contextual Message Passing, Link Prediction  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/](https://en.papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/)  
 
 ## TL;DR
 This paper introduces the "Fact Generation" task, extending Hyper-relational Knowledge Graph (HKG) completion from "filling a single blank" to "generating complete facts from arbitrary mask patterns or even from scratch." It proposes KREPE, the first generative HKG representation learning method: it encodes intra-fact and inter-fact dependencies via contextual message passing and models the joint conditional distribution of missing components using masked discrete diffusion. KREPE achieves SOTA on link prediction across three HKG benchmarks and significantly outperforms strong LLM baselines (e.g., GPT-5.2 / Gemini 3 Pro) in fact generation (e.g., WikiPeople- generation from scratch: 0.855 vs. LLM best 0.343).

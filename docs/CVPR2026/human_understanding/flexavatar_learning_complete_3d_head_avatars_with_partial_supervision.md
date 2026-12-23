@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eab9f53bee9b299a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/flexavatar_learning_complete_3d_head_avatars_with_partial_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/flexavatar_learning_complete_3d_head_avatars_with_partial_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexAvatar: Learning Complete 3D Head Avatars with Partial Supervision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.15599](https://arxiv.org/abs/2512.15599)  
 **Code**: [Available](https://tobias-kirschstein.github.io/flexavatar/)  
 **Area**: Human Understanding / 3D Head Avatar Generation  
-**Keywords**: 3D Head Avatar, Single-image Reconstruction, Bias Sinks, 3D Gaussian Splatting, Transformer
+**Keywords**: 3D Head Avatar, Single-image Reconstruction, Bias Sinks, 3D Gaussian Splatting, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/flexavatar_learning_complete_3d_head_avatars_with_partial_supervision/](https://en.papernotes.org/CVPR2026/human_understanding/flexavatar_learning_complete_3d_head_avatars_with_partial_supervision/)  
 
 ## TL;DR
 

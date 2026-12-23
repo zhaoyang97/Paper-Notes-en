@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9ea7eb732c600b04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seesaw: Accelerating Training by Balancing Learning Rate and Batch Size Scheduling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Nj0XBF2o7z](https://openreview.net/forum?id=Nj0XBF2o7z)  
 **Area**: LLM Efficiency / Optimizer and Training Acceleration  
-**Keywords**: batch size scheduling, learning rate decay, training acceleration, normalized SGD, critical batch size
+**Keywords**: batch size scheduling, learning rate decay, training acceleration, normalized SGD, critical batch size  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/](https://en.papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/)  
 
 ## TL;DR
 This paper theoretically proves the finite-sample equivalence between "learning rate decay" and "batch size increase" under SGD (and normalized SGD as a proxy for Adam). Based on this, it proposes the plug-and-play Seesaw scheduler: whenever a cosine schedule would halve the learning rate, it instead multiplies the learning rate by $1/\sqrt{2}$ and doubles the batch size. This matches the loss curve of cosine decay under iso-FLOPs while reducing serial wall-clock time by approximately 36%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d33da2c1f376a57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled Entropy Minimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03256](https://arxiv.org/abs/2511.03256)  
 **Code**: [https://github.com/HAIV-Lab/DEM](https://github.com/HAIV-Lab/DEM)  
 **Area**: LLM Evaluation
-**Keywords**: entropy minimization, domain adaptation, test-time adaptation, self-supervised learning, reward collapse
+**Keywords**: entropy minimization, domain adaptation, test-time adaptation, self-supervised learning, reward collapse  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/](https://en.papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/)  
 
 ## TL;DR
 This paper decouples classical entropy minimization (EM) into two opposing components — the Cluster Aggregation Driving Factor (CADF, which rewards dominant classes) and the Gradient Mitigation Calibrator (GMC, which penalizes high-confidence classes) — revealing two inherent flaws of classical EM (reward collapse and easy-class bias). The proposed AdaDEM addresses these issues via normalized rewards and marginal entropy calibration, achieving significant improvements across semi-supervised learning, domain adaptation, reinforcement learning, and other tasks.

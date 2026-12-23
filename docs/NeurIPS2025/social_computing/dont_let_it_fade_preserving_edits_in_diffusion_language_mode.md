@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 8d2b7e6de64de589
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/dont_let_it_fade_preserving_edits_in_diffusion_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/dont_let_it_fade_preserving_edits_in_diffusion_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 8d2b7e6de64de589
 - **Authors**: Woojin Kim, Jaeyoung Do (Seoul National University)
 - **Institution**: AIDAS Laboratory, Seoul National University
 - **Code**: Planned open-source (Apache 2.0)
+- **Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/dont_let_it_fade_preserving_edits_in_diffusion_language_mode/](https://en.papernotes.org/NeurIPS2025/social_computing/dont_let_it_fade_preserving_edits_in_diffusion_language_mode/)
 
 ## TL;DR
 This paper proposes Token Timestep Allocation (TTA-Diffusion), which assigns independent denoising timesteps to each token to address the *update-forgetting* problem caused by classifier guidance in diffusion language models, achieving substantial improvements in both stability and efficiency for controllable text generation.

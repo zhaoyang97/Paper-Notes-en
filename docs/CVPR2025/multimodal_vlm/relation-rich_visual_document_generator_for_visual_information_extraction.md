@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e6ea16d29583cc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/relation-rich_visual_document_generator_for_visual_information_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/relation-rich_visual_document_generator_for_visual_information_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relation-Rich Visual Document Generator for Visual Information Extraction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.10659](https://arxiv.org/abs/2504.10659)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Document Understanding, Synthetic Data Generation, Visual Information Extraction, Layout Generation, Hierarchical Structure Learning
+**Keywords**: Document Understanding, Synthetic Data Generation, Visual Information Extraction, Layout Generation, Hierarchical Structure Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/relation-rich_visual_document_generator_for_visual_information_extraction/](https://en.papernotes.org/CVPR2025/multimodal_vlm/relation-rich_visual_document_generator_for_visual_information_extraction/)  
 
 ## TL;DR
 

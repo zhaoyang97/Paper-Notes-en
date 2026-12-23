@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a8c6dd4b35e4d5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/when_top-ranked_recommendations_fail_modeling_multi-granular_negative_feedback_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/when_top-ranked_recommendations_fail_modeling_multi-granular_negative_feedback_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Top-ranked Recommendations Fail: Modeling Multi-Granular Negative Feedback for Explainable and Robust Video Recommendation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18700](https://arxiv.org/abs/2511.18700)  
 **Code**: None  
 **Area**: Recommender Systems
-**Keywords**: Negative feedback modeling, explainable recommendation, multimodal video understanding, MLLM Agent, reinforcement learning
+**Keywords**: Negative feedback modeling, explainable recommendation, multimodal video understanding, MLLM Agent, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/when_top-ranked_recommendations_fail_modeling_multi-granular_negative_feedback_f/](https://en.papernotes.org/AAAI2026/recommender/when_top-ranked_recommendations_fail_modeling_multi-granular_negative_feedback_f/)  
 
 ## TL;DR
 

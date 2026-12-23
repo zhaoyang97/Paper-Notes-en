@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84cd0ac5e72fe2c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neutral-Reference Prompting for Vision-Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15615](https://arxiv.org/abs/2605.15615)  
 **Code**: https://github.com/Sheldon04/NeRP (Available)  
 **Area**: Multimodal VLM / Prompt Tuning / Efficient Transfer  
-**Keywords**: Base-Novel Trade-off, Asymmetric Confusion, Neutral Reference Prompt, Bayesian Prior, Plug-and-play Bias Correction
+**Keywords**: Base-Novel Trade-off, Asymmetric Confusion, Neutral Reference Prompt, Bayesian Prior, Plug-and-play Bias Correction  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/](https://en.papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/)  
 
 ## TL;DR
 This paper re-attributes the Base-New Trade-off (BNT) in VLM efficient transfer to "unremoved asymmetric category preferences from pre-training in novel classes." It proposes NeRP: using a semantically neutral text prompt and the "training image mean" as reference inputs to estimate zero-parameter prior shifts for each category on a trained VLM. A Bayesian-style proxy score is then used to perform local flips between confused category pairs, improving novel class accuracy while preserving base class accuracy without modifying model parameters.

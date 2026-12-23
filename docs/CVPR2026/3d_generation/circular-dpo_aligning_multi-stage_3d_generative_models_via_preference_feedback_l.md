@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e22cc69bd7465286
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Circular-DPO: Aligning Multi-Stage 3D Generative Models via Preference Feedback Loop
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e22cc69bd7465286
 **Code**: None (Not publicly available)  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D Generation, Preference Alignment, DPO, Multi-Stage Pipeline, Trellis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/](https://en.papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/)  
 
 ## TL;DR
 Addressing multi-stage 3D generative models like Trellis—which "generate sparse structures first and then fill in local details"—this work utilizes a "data loop" to route preference signals generated after end-stage DPO alignment back to the initial stage, bypassing non-differentiable discretization. Combined with dual noise-filtering weights, it jointly aligns geometry and texture, achieving a 35.15% improvement in ImageReward and a 21.44% improvement in Reward3D over the Trellis baseline.

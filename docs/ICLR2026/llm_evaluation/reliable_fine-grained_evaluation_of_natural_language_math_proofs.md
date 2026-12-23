@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 498b5449f562ed0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Fine-Grained Evaluation of Natural Language Math Proofs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 498b5449f562ed0e
 **Code**: Dataset [huggingface.co/datasets/wenjiema02/ProofBench](https://huggingface.co/datasets/wenjiema02/ProofBench)  
 **Area**: LLM Evaluation / Math Reasoning / LLM-as-a-judge  
 **Keywords**: Natural Language Proofs, Fine-grained Scoring, Benchmark, Reward Model, Best-of-n  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/](https://en.papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/)  
 
 ## TL;DR
 Addressing the gap where "LLM-generated natural language math proofs cannot be reliably scored," this paper first constructs the first fine-grained expert-annotated set, PROOFBENCH (145 problems / 435 proofs / 0–7 scale). It then systematically searches the evaluator design space (backbone model, context, instructions, workflow) to derive PROOFGRADER (O3 + reference solutions and marking schemes + simple ensemble), which achieves a Mean Absolute Error as low as 0.926 compared to expert scores and approaches the human upper bound in best-of-n selection.

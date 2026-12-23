@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: dfaec5a548ef248a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/muse_harnessing_precise_and_diverse_semantics_for_few-shot_whole_slide_image_cla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/muse_harnessing_precise_and_diverse_semantics_for_few-shot_whole_slide_image_cla/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUSE: Harnessing Precise and Diverse Semantics for Few-Shot Whole Slide Image Classification
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.20873](https://arxiv.org/abs/2602.20873)  
 **Code**: [JiahaoXu-god/CVPR2026_MUSE](https://github.com/JiahaoXu-god/CVPR2026_MUSE)  
 **Area**: Medical Imaging  
-**Keywords**: Whole Slide Image Classification, Few-Shot Learning, Multiple Instance Learning, Vision-Language Models, Semantic Augmentation, MoE, Knowledge Base Retrieval
+**Keywords**: Whole Slide Image Classification, Few-Shot Learning, Multiple Instance Learning, Vision-Language Models, Semantic Augmentation, MoE, Knowledge Base Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/muse_harnessing_precise_and_diverse_semantics_for_few-shot_whole_slide_image_cla/](https://en.papernotes.org/CVPR2026/medical_imaging/muse_harnessing_precise_and_diverse_semantics_for_few-shot_whole_slide_image_cla/)  
 
 ## TL;DR
 

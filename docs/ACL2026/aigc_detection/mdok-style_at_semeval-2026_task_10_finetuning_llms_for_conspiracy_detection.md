@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1e980a71691d72f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # mdok-style at SemEval-2026 Task 10: Finetuning LLMs for Conspiracy Detection
 
 **Conference**: ACL 2026 (SemEval-2026 Task 10)  
 **arXiv**: [2605.02712](https://arxiv.org/abs/2605.02712)  
 **Code**: https://github.com/kinit-sk/mdok-style-psycomark2026 (Available)  
 **Area**: Conspiracy Theory Detection / SemEval / LLM Finetuning  
-**Keywords**: PsyCoMark, QLoRA, Self-training, Data Augmentation, Qwen3-32B
+**Keywords**: PsyCoMark, QLoRA, Self-training, Data Augmentation, Qwen3-32B  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/](https://en.papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/)  
 
 ## TL;DR
 The authors port the finetuning paradigm of their PAN@CLEF2025-winning machine-generated text (MGT) detector, mdok, to conspiracy detection: four types of data augmentation (anonymization, case variation, homoglyphs, and deduplication) are used to expand the training set, followed by a round of self-training (retaining only high-confidence pseudo-labels where $p \ge 0.99$ or $p \le 0.01$). Qwen3-32B is then finetuned using QLoRA 4-bit PEFT, ultimately achieving a Macro F1 = 0.78 and ranking 8/52 (85th percentile) in SemEval-2026 Task 10 subtask 2.

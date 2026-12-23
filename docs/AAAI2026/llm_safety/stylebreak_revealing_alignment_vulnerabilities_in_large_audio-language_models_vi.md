@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ee8d0f52f2ff003
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/stylebreak_revealing_alignment_vulnerabilities_in_large_audio-language_models_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/stylebreak_revealing_alignment_vulnerabilities_in_large_audio-language_models_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyleBreak: Revealing Alignment Vulnerabilities in Large Audio-Language Models via Style-Aware Audio Jailbreak
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10692](https://arxiv.org/abs/2511.10692)  
 **Code**: None  
 **Area**: AI Safety
-**Keywords**: Audio jailbreak, large audio-language models, alignment robustness, speech style attack, adaptive strategy
+**Keywords**: Audio jailbreak, large audio-language models, alignment robustness, speech style attack, adaptive strategy  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/stylebreak_revealing_alignment_vulnerabilities_in_large_audio-language_models_vi/](https://en.papernotes.org/AAAI2026/llm_safety/stylebreak_revealing_alignment_vulnerabilities_in_large_audio-language_models_vi/)  
 
 ## TL;DR
 

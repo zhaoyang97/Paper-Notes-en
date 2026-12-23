@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f03d8f9588307ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reducing Contextual Stochastic Bilevel Optimization via Structured Function Approximation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3qzgB7QIDl](https://openreview.net/forum?id=3qzgB7QIDl)  
 **Code**: https://github.com/mbscry/CSBO-reduction  
 **Area**: Optimization Theory / Bilevel Optimization  
-**Keywords**: Contextual Stochastic Bilevel Optimization, Bilevel Optimization, Function Approximation, Chebyshev Polynomials, Sample Complexity
+**Keywords**: Contextual Stochastic Bilevel Optimization, Bilevel Optimization, Function Approximation, Chebyshev Polynomials, Sample Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/](https://en.papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/)  
 
 ## TL;DR
 This paper parameterizes the context-dependent lower-level solution $y^\star(x,\xi)$ as $W(x)\Phi(\xi)$ using a set of sufficiently expressive basis functions. This reduces the challenging Contextual Stochastic Bilevel Optimization (CSBO) problem to a standard Stochastic Bilevel Optimization (SBO) problem, eliminating the reliance on conditional sampling oracles and improving the sample complexity of CSBO from $\tilde O(\epsilon^{-4})$ to a near-optimal $\tilde O(\epsilon^{-3})$, matching SBO.

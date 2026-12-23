@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f817ba9a0318d108
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/g_mixer_geodesic_mixup_based_implicit_semantic_expansion_for_zero_shot_cir/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/g_mixer_geodesic_mixup_based_implicit_semantic_expansion_for_zero_shot_cir/) for clean math rendering, diagrams, and cross-venue search.
+
 # G-MIXER: Geodesic Mixup-based Implicit Semantic Expansion and Explicit Semantic Re-ranking for Zero-Shot Composed Image Retrieval
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.14710](https://arxiv.org/abs/2604.14710)  
 **Code**: [github.com/maya0395/gmixer](https://github.com/maya0395/gmixer)  
 **Area**: Multimodal/Vision-Language Models  
-**Keywords**: composed image retrieval, zero-shot, geodesic mixup, semantic expansion, re-ranking
+**Keywords**: composed image retrieval, zero-shot, geodesic mixup, semantic expansion, re-ranking  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/g_mixer_geodesic_mixup_based_implicit_semantic_expansion_for_zero_shot_cir/](https://en.papernotes.org/CVPR2026/multimodal_vlm/g_mixer_geodesic_mixup_based_implicit_semantic_expansion_for_zero_shot_cir/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5d4c6f4fbe6223dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/graph-grpo_training_graph_flow_models_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/graph-grpo_training_graph_flow_models_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-GRPO: Training Graph Flow Models with Reinforcement Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 5d4c6f4fbe6223dd
 **Code**: https://github.com/Zhubaoheng/Graph-GRPO  
 **Area**: Graph Learning / Graph Generation / Reinforcement Learning  
 **Keywords**: Graph Flow Models, Discrete Flow Matching, GRPO, Molecular Optimization, Differentiable Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/graph-grpo_training_graph_flow_models_with_reinforcement_learning/](https://en.papernotes.org/ICML2026/graph_learning/graph-grpo_training_graph_flow_models_with_reinforcement_learning/)  
 
 ## TL;DR
 To address the challenge that "Graph Flow Models (GFMs) are difficult to align with complex objectives using reinforcement learning," this paper proposes Graph-GRPO. First, it derives the non-differentiable Monte Carlo rate matrix in GFM sampling into an **analytical expression**, making the entire denoising trajectory differentiable and trainable via GRPO. Second, it introduces a **refinement strategy** that performs "local noise injection and re-generation" on high-scoring graphs. With only 50 denoising steps, it achieves 95.0%/97.5% V.U.N. on Planar/Tree datasets and outperforms previous graph RL and genetic algorithm methods in molecular optimization (protein docking, PMO).

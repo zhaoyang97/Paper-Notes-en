@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 78714b02cf33bd48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/focalcodec_low-bitrate_speech_coding_via_focal_modulation_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/focalcodec_low-bitrate_speech_coding_via_focal_modulation_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # FocalCodec: Low-Bitrate Speech Coding via Focal Modulation Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.04465](https://arxiv.org/abs/2502.04465)  
 **Code**: [lucadellalib/focalcodec-web](https://lucadellalib.github.io/focalcodec-web/)  
 **Area**: image_generation (speech codec / speech tokenization)
-**Keywords**: speech codec, low bitrate, Focal Modulation, binary quantization, single codebook, speech tokenization, VQ-VAE
+**Keywords**: speech codec, low bitrate, Focal Modulation, binary quantization, single codebook, speech tokenization, VQ-VAE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/focalcodec_low-bitrate_speech_coding_via_focal_modulation_networks/](https://en.papernotes.org/NeurIPS2025/image_generation/focalcodec_low-bitrate_speech_coding_via_focal_modulation_networks/)  
 
 ## TL;DR
 

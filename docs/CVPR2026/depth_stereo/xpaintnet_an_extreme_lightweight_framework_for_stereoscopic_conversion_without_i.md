@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45f9d908acd0a9bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # XPaintNet: An eXtreme Lightweight Framework for Stereoscopic Conversion without Inpainting Network
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yoon_XPaintNet_An_eXtreme_Lightweight_Framework_for_Stereoscopic_Conversion_without_Inpainting_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereoscopic conversion, 2D-to-3D, Bidirectional Warp, Real-time rendering, Optical flow
+**Keywords**: Stereoscopic conversion, 2D-to-3D, Bidirectional Warp, Real-time rendering, Optical flow  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/](https://en.papernotes.org/CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i/)  
 
 ## TL;DR
 To address the issues of slow performance and artifacts at occlusion boundaries in the traditional "depth estimation + forward warping + heavy inpainting network" pipeline for 2D-to-3D stereoscopic conversion, this paper proposes Bi-Warp (bidirectional warp fusion) to completely eliminate the inpainting network. Based on this, a lightweight network named XPaintNet is constructed, which achieves 100+ FPS at 2K resolution while matching SOTA quality.

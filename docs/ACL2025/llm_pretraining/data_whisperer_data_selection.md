@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44ca7529826d803a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Whisperer: Efficient Data Selection for Task-Specific LLM Fine-Tuning via Few-Shot In-Context Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12212](https://arxiv.org/abs/2505.12212)  
 **Code**: [https://github.com/gszfwsb/Data-Whisperer](https://github.com/gszfwsb/Data-Whisperer)  
 **Area**: LLM Pre-training  
-**Keywords**: data selection, in-context learning, attention weighting, fine-tuning efficiency, coreset selection
+**Keywords**: data selection, in-context learning, attention weighting, fine-tuning efficiency, coreset selection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/](https://en.papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/)  
 
 ## TL;DR
 Data Whisperer proposes a training-free few-shot ICL data selection method using attention weighting. It leverages the pre-trained model's own ICL capabilities and attention scores to evaluate training samples, outperforming full-data fine-tuning with only 10% of the data while operating 7-20 times faster than existing methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7eef010c805179b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/few-shot_knowledge_distillation_of_llms_with_counterfactual_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/few-shot_knowledge_distillation_of_llms_with_counterfactual_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Knowledge Distillation of LLMs With Counterfactual Explanations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21631](https://arxiv.org/abs/2510.21631)  
 **Code**: [FaisalHamman/CoD](https://github.com/FaisalHamman/CoD)  
 **Area**: Causal Inference
-**Keywords**: knowledge distillation, Counterfactual Explanation, few-shot learning, LLM Compression, Decision Boundary
+**Keywords**: knowledge distillation, Counterfactual Explanation, few-shot learning, LLM Compression, Decision Boundary  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/few-shot_knowledge_distillation_of_llms_with_counterfactual_explanations/](https://en.papernotes.org/NeurIPS2025/model_compression/few-shot_knowledge_distillation_of_llms_with_counterfactual_explanations/)  
 
 ## TL;DR
 

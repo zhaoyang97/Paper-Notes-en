@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e211bfc15dc07e22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/seetrek_training-free_spatial_prompting_for_multimodal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/seetrek_training-free_spatial_prompting_for_multimodal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # See&Trek: Training-Free Spatial Prompting for Multimodal Large Language Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16087](https://arxiv.org/abs/2509.16087)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Spatial Understanding, Multimodal Large Language Model, Visual Prompting, Visual Odometry, Training-Free
+**Keywords**: Spatial Understanding, Multimodal Large Language Model, Visual Prompting, Visual Odometry, Training-Free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/seetrek_training-free_spatial_prompting_for_multimodal_large_language_model/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/seetrek_training-free_spatial_prompting_for_multimodal_large_language_model/)  
 
 ## TL;DR
 This paper proposes See&Trek, a training-free and GPU-free spatial prompting framework that enhances spatial understanding in MLLMs through maximum semantic richness sampling and motion reconstruction, achieving up to 3.5% improvement on VSI-Bench.

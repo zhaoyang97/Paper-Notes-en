@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d72b3a747dbd5007
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoSca: Dynamic Gaussian Fusion from Casual Videos via 4D Motion Scaffolds
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.17421](https://arxiv.org/abs/2405.17421)  
 **Code**: [https://www.cis.upenn.edu/~leijh/projects/mosca](https://www.cis.upenn.edu/~leijh/projects/mosca)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, dynamic scene, Gaussian splatting, motion scaffold, deformation graph, pose-free
+**Keywords**: 4D reconstruction, dynamic scene, Gaussian splatting, motion scaffold, deformation graph, pose-free  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/](https://en.papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/)  
 
 ## TL;DR
 

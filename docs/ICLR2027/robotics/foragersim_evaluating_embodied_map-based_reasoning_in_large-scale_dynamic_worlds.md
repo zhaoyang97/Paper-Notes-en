@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 373dce666e6c8d03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForagerSim: Evaluating Embodied Map-Based Reasoning in Large-Scale Dynamic Worlds
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 373dce666e6c8d03
 **OpenReview**: [https://openreview.net/forum?id=KH9izZNOKI](https://openreview.net/forum?id=KH9izZNOKI)  
 **Code**: [https://github.com/MrTomzor/foragersim](https://github.com/MrTomzor/foragersim)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Embodied Navigation, Cognitive Maps, Simulation Benchmark, Reinforcement Learning, Autonomous Exploration
+**Keywords**: Embodied Navigation, Cognitive Maps, Simulation Benchmark, Reinforcement Learning, Autonomous Exploration  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/](https://en.papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/)  
 
 ## TL;DR
 This paper introduces ForagerSim, an open-source Unity-based simulation platform that independently varies scale, topology, dynamics, sensing, and task complexity to benchmark RL agents, a classical ROS 2 exploration stack, and a human reference across 8 scenarios, exposing map-based reasoning as the primary bottleneck for learned policies in complex topologies and homing-based foraging.

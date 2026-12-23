@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 58bfceb35b735825
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-modal Identity Mapping: Minimizing Information Loss in Modality Conversion via Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01696](https://arxiv.org/abs/2603.01696)  
 **Code**: To be released (Public after paper acceptance)  
 **Area**: Reinforcement Learning  
-**Keywords**: Image Captioning, Cross-modal Information Loss, Retrieval Reward, Reinforcement Learning, GRPO
+**Keywords**: Image Captioning, Cross-modal Information Loss, Retrieval Reward, Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/](https://en.papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/)  
 
 ## TL;DR
 The authors propose Cross-modal Identity Mapping (CIM), which quantifies information loss in image descriptions by analyzing the representation consistency (GRC) of images retrieved via the caption and their relevance to the source image (QIR). This serves as an RL reward signal to train LVLMs to generate fine-grained and accurate descriptions without requiring additional human annotations.

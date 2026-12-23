@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 393a608ce818eee5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mahalanobis Distance-Based Multi-View Optimal Transport for Multi-View Crowd Localization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.01726](https://arxiv.org/abs/2409.01726)  
 **Code**: Yes (Project Page)  
 **Area**: Other  
-**Keywords**: Multi-view crowd localization, Optimal transport, Mahalanobis distance, Density map, Point supervision
+**Keywords**: Multi-view crowd localization, Optimal transport, Mahalanobis distance, Density map, Point supervision  
+**Web**: [https://en.papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/](https://en.papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/)  
 
 ## TL;DR
 

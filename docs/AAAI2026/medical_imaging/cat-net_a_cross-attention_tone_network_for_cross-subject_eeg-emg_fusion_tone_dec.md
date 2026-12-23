@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 571be877b0a82c5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAT-Net: A Cross-Attention Tone Network for Cross-Subject EEG-EMG Fusion Tone Decoding
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10935](https://arxiv.org/abs/2511.10935)  
 **Code**: [github.com/YifanZhuang/CAT-Net](https://github.com/YifanZhuang/CAT-Net)  
 **Area**: Other
-**Keywords**: Brain-Computer Interface, EEG-EMG Fusion, Cross-Attention, Mandarin Tone Classification, Cross-Subject Generalization
+**Keywords**: Brain-Computer Interface, EEG-EMG Fusion, Cross-Attention, Mandarin Tone Classification, Cross-Subject Generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/](https://en.papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4e337ccd79f8c97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zoo3D: Zero-Shot 3D Object Detection at Scene Level
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lemeshko_Zoo3D_Zero-Shot_3D_Object_Detection_at_Scene_Level_CVPR_2026_paper.html)  
 **Code**: https://github.com/col14m/zoo3d  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Zero-shot detection, Open-vocabulary, 3D object detection, Training-free, Multi-view
+**Keywords**: Zero-shot detection, Open-vocabulary, 3D object detection, Training-free, Multi-view  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/](https://en.papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/)  
 
 ## TL;DR
 Zoo3D proposes the first **fully training-free (zero-shot)** scene-level 3D object detection framework. It directly constructs 3D boxes via graph clustering of 2D instance masks and assigns semantic labels using an open-vocabulary module featuring "best-view selection + SAM refinement + multi-scale CLIP." By leveraging DUSt3R, it relaxes input requirements from point clouds to unposed RGB images, outperforming all self-supervised methods on ScanNet200 and ARKitScenes in a zero-shot setting.

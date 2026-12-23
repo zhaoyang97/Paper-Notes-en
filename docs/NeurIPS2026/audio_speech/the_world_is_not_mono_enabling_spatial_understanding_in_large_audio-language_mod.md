@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 73f06a9a0bbe2f55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # The World is Not Mono: Enabling Spatial Understanding in Large Audio-Language Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 73f06a9a0bbe2f55
 **OpenReview**: [https://openreview.net/forum?id=51hFveUNno](https://openreview.net/forum?id=51hFveUNno)  
 **Paper**: [https://arxiv.org/abs/2601.02954](https://arxiv.org/abs/2601.02954)  
 **Area**: Audio & Speech
-**Keywords**: Spatial Audio-Language Model, Auditory Scene Analysis, First-Order Ambisonics, Multi-Task Learning, Alignment & Preference Optimization
+**Keywords**: Spatial Audio-Language Model, Auditory Scene Analysis, First-Order Ambisonics, Multi-Task Learning, Alignment & Preference Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/](https://en.papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/)  
 
 ## TL;DR
 Addressing the collapse of multichannel audio into monaural semantic streams in large audio-language models, this paper formalizes a three-level Auditory Scene Analysis (ASA) task and introduces TWNM, combining First-Order Ambisonics physical simulation, slot-regularized spatial encoding, dense hybrid projection, and progressive preference optimization to enable multi-source attribute binding and spatial cognitive reasoning.

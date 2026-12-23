@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: b3a612cfa6f17c4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/output_centric_interpretability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/output_centric_interpretability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Automated Interpretability with Output-Centric Feature Descriptions
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: b3a612cfa6f17c4b
 - **Code**: [https://github.com/yoavgur/Feature-Descriptions](https://github.com/yoavgur/Feature-Descriptions)
 - **Area**: Interpretability / Automated Explanation Pipelines
 - **Keywords**: Automated Interpretability, Feature Descriptions, Output-Centric, SAE Features, Model Steering
+- **Web**: [https://en.papernotes.org/ACL2025/interpretability/output_centric_interpretability/](https://en.papernotes.org/ACL2025/interpretability/output_centric_interpretability/)
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50fec281f1073c00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Invariant Manifolds in ReLU-Based RNNs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EAwLAwHvhk](https://openreview.net/forum?id=EAwLAwHvhk)  
 **Code**: https://github.com/DurstewitzLab/DetectingManifolds  
 **Area**: Time Series / Dynamical Systems Reconstruction / RNN Interpretability  
-**Keywords**: Piecewise Linear RNN, Invariant Manifolds, Attractor Basins, Homoclinic Orbits, Chaos
+**Keywords**: Piecewise Linear RNN, Invariant Manifolds, Attractor Basins, Homoclinic Orbits, Chaos  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/](https://en.papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/)  
 
 ## TL;DR
 This paper proposes a semi-analytical algorithm for ReLU-based Piecewise Linear RNNs (PLRNNs) that directly computes the stable and unstable manifolds of saddle points or saddle periodic points. This allows for mapping the boundaries of different attractor basins in state space, identifying homoclinic/heteroclinic intersections, and proving the existence of chaos within the RNN—filling a long-standing gap in how to analyze the dynamical topology of discrete-time ReLU RNNs with discontinuous Jacobians.

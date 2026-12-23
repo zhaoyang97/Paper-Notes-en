@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: df5bb26ffb752b72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/provable_maximum_entropy_manifold_exploration_via_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/provable_maximum_entropy_manifold_exploration_via_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable Maximum Entropy Manifold Exploration via Diffusion Models
 
 **Conference**: ICML2025  
 **arXiv**: [2506.15385](https://arxiv.org/abs/2506.15385)  
 **Code**: To be confirmed  
 **Area**: Diffusion Model Exploration  
-**Keywords**: Diffusion Models, Maximum Entropy Exploration, Manifold Exploration, Mirror Descent, Score Function, Fine-Tuning
+**Keywords**: Diffusion Models, Maximum Entropy Exploration, Manifold Exploration, Mirror Descent, Score Function, Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/provable_maximum_entropy_manifold_exploration_via_diffusion_models/](https://en.papernotes.org/ICML2025/llm_pretraining/provable_maximum_entropy_manifold_exploration_via_diffusion_models/)  
 
 ## TL;DR
 

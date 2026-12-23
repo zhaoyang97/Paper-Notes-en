@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee8aa8cc287d73ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Symbolic Mechanisms: Emergent Symbol Processing in Vision Language Models
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2506.15871](https://arxiv.org/abs/2506.15871)  
 **Code**: Available (open-sourced datasets, analysis, and intervention code)  
 **Area**: Multimodal VLM / Interpretability  
-**Keywords**: visual binding, position IDs, mechanistic interpretability, causal mediation, VLM
+**Keywords**: visual binding, position IDs, mechanistic interpretability, causal mediation, VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/)  
 
 ## TL;DR
 This paper discovers an emergent three-stage symbolic processing mechanism (ID retrieval → ID selection → feature retrieval) within VLMs. It utilizes content-independent spatial position indices (position IDs) to solve the visual binding problem and demonstrates that binding errors can be directly traced to the failure of these mechanisms.

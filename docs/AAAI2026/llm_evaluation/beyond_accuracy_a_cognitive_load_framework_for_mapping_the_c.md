@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98940a8342e2f9cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Accuracy: A Cognitive Load Framework for Mapping the Capability Boundaries of Tool-use Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.20412](https://arxiv.org/abs/2601.20412)  
 **Code**: None  
 **Area**: LLM Agent / Tool-use Evaluation
-**Keywords**: Cognitive Load Theory, Tool-use Agent, Capability Boundaries, Tool Interaction Graph, Benchmark
+**Keywords**: Cognitive Load Theory, Tool-use Agent, Capability Boundaries, Tool Interaction Graph, Benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/](https://en.papernotes.org/AAAI2026/llm_evaluation/beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/)  
 
 ## TL;DR
 Drawing on Cognitive Load Theory (CLT) from psychology, this work decomposes the complexity of tool-use tasks into intrinsic load (structural complexity of the solution path) and extraneous load (ambiguity of problem formulation). It constructs ToolLoad-Bench, a benchmark with parametrically adjustable cognitive load, and employs an exponential decay model $\text{Acc} \approx e^{-(k \cdot CL + b)}$ to precisely characterize the capability boundaries of different agents.

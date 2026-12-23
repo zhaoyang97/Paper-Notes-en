@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c32242eaaec5f707
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/vector_contrastive_learning_for_pixel-wise_pretraining_in_medical_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/vector_contrastive_learning_for_pixel-wise_pretraining_in_medical_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vector Contrastive Learning for Pixel-wise Pretraining in Medical Vision
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.20850](https://arxiv.org/abs/2506.20850)  
 **Code**: [GitHub](https://github.com/YutingHe-list/COVER)  
 **Area**: Medical Imaging
-**Keywords**: Contrastive Learning, Pixel-wise Pretraining, Medical Vision Foundation Model, Displacement Vector Regression, Over-dispersion Problem
+**Keywords**: Contrastive Learning, Pixel-wise Pretraining, Medical Vision Foundation Model, Displacement Vector Regression, Over-dispersion Problem  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/vector_contrastive_learning_for_pixel-wise_pretraining_in_medical_vision/](https://en.papernotes.org/ICCV2025/medical_imaging/vector_contrastive_learning_for_pixel-wise_pretraining_in_medical_vision/)  
 
 ## TL;DR
 

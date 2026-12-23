@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a06bb3d3714e9ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # METEOR: Multi-Encoder Collaborative Token Pruning for Efficient Vision Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20842](https://arxiv.org/abs/2507.20842)  
 **Code**: [https://github.com/YuchenLiu98/METEOR](https://github.com/YuchenLiu98/METEOR)  
 **Area**: Multimodal VLM
-**Keywords**: Multi-encoder VLM, visual token pruning, collaborative compression, adaptive pruning, feature rank allocation
+**Keywords**: Multi-encoder VLM, visual token pruning, collaborative compression, adaptive pruning, feature rank allocation  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m/](https://en.papernotes.org/ICCV2025/vlm_efficiency/meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m/)  
 
 ## TL;DR
 

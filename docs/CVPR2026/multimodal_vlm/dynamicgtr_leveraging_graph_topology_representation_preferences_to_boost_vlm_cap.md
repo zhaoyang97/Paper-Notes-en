@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0168b6d86ee7842
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynamicGTR: Leveraging Graph Topology Representation Preferences to Boost VLM Capabilities on Graph QAs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21864](https://arxiv.org/abs/2602.21864)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Graph QA, Graph Topology Representation, VLM Zero-shot Reasoning, Dynamic Routing, Accuracy-Simplicity Trade-off
+**Keywords**: Graph QA, Graph Topology Representation, VLM Zero-shot Reasoning, Dynamic Routing, Accuracy-Simplicity Trade-off  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/](https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/)  
 
 ## TL;DR
 

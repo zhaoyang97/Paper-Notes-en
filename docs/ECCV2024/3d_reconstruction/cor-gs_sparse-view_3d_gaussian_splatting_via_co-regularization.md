@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3a5aea127317602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoR-GS: Sparse-View 3D Gaussian Splatting via Co-Regularization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.12110](https://arxiv.org/abs/2405.12110)  
 **Code**: Yes ([https://jiaw-z.github.io/CoR-GS](https://jiaw-z.github.io/CoR-GS))  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Sparse-View, Novel View Synthesis, Co-Regularization, Point Cloud Pruning
+**Keywords**: 3D Gaussian Splatting, Sparse-View, Novel View Synthesis, Co-Regularization, Point Cloud Pruning  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/](https://en.papernotes.org/ECCV2024/3d_reconstruction/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/)  
 
 ## TL;DR
 

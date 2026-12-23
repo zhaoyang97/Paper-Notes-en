@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e09829450bfd410e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/cautious_weight_decay/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/cautious_weight_decay/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cautious Weight Decay
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Gwe6gbGng5](https://openreview.net/forum?id=Gwe6gbGng5)  
 **Code**: To be confirmed  
 **Area**: optimization  
-**Keywords**: Weight decay, optimizer, implicit regularization, sliding mode dynamics, Lyapunov analysis
+**Keywords**: Weight decay, optimizer, implicit regularization, sliding mode dynamics, Lyapunov analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/cautious_weight_decay/](https://en.papernotes.org/ICLR2026/optimization/cautious_weight_decay/)  
 
 ## TL;DR
 This paper proposes Cautious Weight Decay (CWD), a one-line, optimizer-agnostic modification: weight decay is applied only on coordinates where the "optimizer update direction" aligns with the "parameter sign." This preserves the original loss objective (no longer implicitly optimizing a regularized/constrained proxy objective) and generates sliding mode dynamics upon reaching the stationary manifold, leading towards a local Pareto-optimal small-norm solution. Without adding new hyperparameters, CWD consistently reduces final loss and improves accuracy for language model pre-training and ImageNet across ADAMW / LION / MUON.

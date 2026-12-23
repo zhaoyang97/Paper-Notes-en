@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9935f87c28601952
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoMP: Predicting Volumetric Mechanical Property Fields
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 9935f87c28601952
 **Paper**: [NVIDIA Project Page](https://research.nvidia.com/labs/sil/projects/vomp)  
 **Code**: Not yet public (Project Page: research.nvidia.com/labs/sil/projects/vomp)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Volumetric material prediction, Young's modulus, Feed-forward inference, Material latent space, Multi-view feature aggregation
+**Keywords**: Volumetric material prediction, Young's modulus, Feed-forward inference, Material latent space, Multi-view feature aggregation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/](https://en.papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/)  
 
 ## TL;DR
 VoMP is the first feed-forward method to predict **internal** volumetric mechanical material fields (Young's modulus $E$, Poisson's ratio $\nu$, density $\rho$) for 3D objects. It aggregates multi-view DINOv2 features per voxel for any voxelizable and renderable 3D representation (Mesh / Gaussian Splatting / NeRF / SDF), predicts per-voxel material latent codes via a Geometry Transformer, and decodes them into real physical triplets using a MatVAE constrained on a "physics-feasible material manifold." It generates simulation-ready materials within seconds, significantly outperforming previous methods in both accuracy and speed.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84a1090b651276ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analyzing and Evaluating Unbiased Language Model Watermark
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6T4LR1oRwA](https://openreview.net/forum?id=6T4LR1oRwA)  
 **Code**: https://github.com/cavosamir/UWBench.git  
 **Area**: LLM Security / Text Watermarking  
-**Keywords**: Unbiased Watermarking, Distribution Shift, Impossibility Theorem, Certified Robustness, Evaluation Benchmark
+**Keywords**: Unbiased Watermarking, Distribution Shift, Impossibility Theorem, Certified Robustness, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/](https://en.papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/)  
 
 ## TL;DR
 This paper proposes UWBENCH—the first open-source benchmark specifically designed for evaluating "distortion-free language model watermarks." It theoretically proves an impossibility theorem stating that "any detectable unbiased watermark cannot maintain the original distribution under repeated queries for the same prompt," introduces the SPMG metric to quantify distribution shift across multiple generations, and provides $\ell_0$ certified robustness bounds for token-level editing attacks. Empirically, it establishes a tri-axial evaluation protocol for "Unbiasedness / Detectability / Robustness" and identifies that token replacement attacks yield more stable and reproducible robustness conclusions than paraphrase attacks.

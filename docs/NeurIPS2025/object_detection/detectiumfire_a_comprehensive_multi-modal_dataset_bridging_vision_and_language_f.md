@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d3738809336c77d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/detectiumfire_a_comprehensive_multi-modal_dataset_bridging_vision_and_language_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/detectiumfire_a_comprehensive_multi-modal_dataset_bridging_vision_and_language_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # DetectiumFire: A Comprehensive Multi-modal Dataset Bridging Vision and Language for Fire Understanding
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2511.02495](https://arxiv.org/abs/2511.02495)  
 **Code**: [https://kaggle.com/datasets/detectiumfire](https://kaggle.com/datasets/detectiumfire)  
 **Area**: Dataset / Multi-modal  
-**Keywords**: Fire Detection, Multi-modal Dataset, Synthetic Data, RLHF, Vision-Language Model
+**Keywords**: Fire Detection, Multi-modal Dataset, Synthetic Data, RLHF, Vision-Language Model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/detectiumfire_a_comprehensive_multi-modal_dataset_bridging_vision_and_language_f/](https://en.papernotes.org/NeurIPS2025/object_detection/detectiumfire_a_comprehensive_multi-modal_dataset_bridging_vision_and_language_f/)  
 
 ## TL;DR
 DetectiumFire constructs the largest multi-modal fire understanding dataset — 14.5K real images + 2.5K videos + 8K synthetic images + 12K RLHF preference pairs — with a low duplication rate (0.03 PHash vs. D-Fire 0.15), a 4-level severity classification scheme, and detailed scene descriptions. Fine-tuning YOLOv11m achieves mAP 43.74, and fine-tuning LLaMA-3.2-11B yields 83.84% accuracy on fire severity classification.

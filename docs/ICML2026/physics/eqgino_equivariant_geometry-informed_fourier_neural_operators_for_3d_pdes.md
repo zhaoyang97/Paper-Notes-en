@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b8117895a2f94cb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # EqGINO: Equivariant Geometry-Informed Fourier Neural Operators for 3D PDEs
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b8117895a2f94cb6
 **Code**: The paper mentions it is "available at this URL," but no specific repository is provided.  
 **Area**: Scientific Computing / Neural Operators / Equivariant Networks / 3D PDE  
 **Keywords**: Fourier Neural Operator, SE(3) Equivariance, Spectral Convolution, Orbit-based Weight Sharing, 3D PDE Surrogate  
+**Web**: [https://en.papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/](https://en.papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/)  
 
 ## TL;DR
 EqGINO transforms GINO's GNO encoder, FNO backbone, and GNO decoder into SE(3) equivariant modules: GNO adopts relative distances as rotation-invariant kernels, and FNO utilizes "orbit-based weight sharing" to enforce isotropy ($W(R\mathbf k)=W(\mathbf k)$) in the frequency domain. This maintains the global receptive field of FNO while ensuring robustness to arbitrary rigid transformations in 3D PDE surrogates and reducing spectral weight complexity from $\mathcal O(K^3)$ to $\mathcal O(K)$.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b590ebfc1b158d38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DEgo: 3D Editing on the Go!
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: b590ebfc1b158d38
 **Code**: [https://3dego.github.io/](https://3dego.github.io/) (with project page)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Editing, 3D Gaussian Splatting, Multi-view Consistency, Text-guided Editing, COLMAP-free  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/](https://en.papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/)  
 
 ## TL;DR
 3DEgo compresses the traditional three-stage 3D editing pipeline (COLMAP pose estimation $\rightarrow$ unedited scene initialization $\rightarrow$ iterative editing and update) into a single-stage framework: first performing multi-view consistent 2D editing on video frames using an autoregressive noise blending module, and then directly reconstructing the 3D scene from the edited frames using COLMAP-free 3DGS, boosting the speed by approximately 10x and supporting videos from arbitrary sources.

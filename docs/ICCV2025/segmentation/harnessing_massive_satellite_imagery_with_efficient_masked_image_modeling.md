@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00f91dfc46ca76c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/harnessing_massive_satellite_imagery_with_efficient_masked_image_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/harnessing_massive_satellite_imagery_with_efficient_masked_image_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Massive Satellite Imagery with Efficient Masked Image Modeling
 
 **Conference**: ICCV 2025
 **arXiv**: [2406.11933](https://arxiv.org/abs/2406.11933)  
 **Code**: [SelectiveMAE](https://github.com/fengxiangwang/SelectiveMAE)  
 **Area**: Image Segmentation
-**Keywords**: Remote Sensing Foundation Model, Masked Image Modeling, Large-Scale Dataset, Efficient Pre-training, SelectiveMAE
+**Keywords**: Remote Sensing Foundation Model, Masked Image Modeling, Large-Scale Dataset, Efficient Pre-training, SelectiveMAE  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/harnessing_massive_satellite_imagery_with_efficient_masked_image_modeling/](https://en.papernotes.org/ICCV2025/segmentation/harnessing_massive_satellite_imagery_with_efficient_masked_image_modeling/)  
 
 ## TL;DR
 

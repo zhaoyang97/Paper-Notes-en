@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c27cb44a3322bd53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Tip of Efficiency: Uncovering the Submerged Threats of Jailbreak Attacks in Small Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19883](https://arxiv.org/abs/2502.19883)  
 **Code**: None  
 **Area**: LLM Alignment / AI Safety  
-**Keywords**: Small Language Models, Jailbreak Attacks, SLM Safety, Model Compression, Safety Evaluation
+**Keywords**: Small Language Models, Jailbreak Attacks, SLM Safety, Model Compression, Safety Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/](https://en.papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/)  
 
 ## TL;DR
 This paper systematically evaluates the safety of 13 SOTA small language models (<4B parameters) under 5 jailbreak attacks, finding that while SLMs can resist direct attacks, they are significantly more vulnerable under jailbreak attacks than large language models. It further analyzes the impact of SLM practices such as structural compression, quantization, and knowledge distillation on safety.

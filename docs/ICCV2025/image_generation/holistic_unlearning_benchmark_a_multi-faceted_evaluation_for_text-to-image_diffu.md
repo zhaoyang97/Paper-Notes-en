@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd6a3002c5dd2677
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Holistic Unlearning Benchmark: A Multi-Faceted Evaluation for Text-to-Image Diffusion Model Unlearning
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.05664](https://arxiv.org/abs/2410.05664)  
 **Code**: [GitHub](https://github.com/ml-postech/HUB)  
 **Area**: Diffusion Models / Concept Unlearning
-**Keywords**: Concept Unlearning, Evaluation Benchmark, Text-to-Image Safety, Multi-Dimensional Evaluation, Diffusion Models
+**Keywords**: Concept Unlearning, Evaluation Benchmark, Text-to-Image Safety, Multi-Dimensional Evaluation, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/](https://en.papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/)  
 
 ## TL;DR
 HUB introduces the first comprehensive benchmark for evaluating concept unlearning methods in text-to-image diffusion models, covering 33 target concepts across 6 evaluation dimensions (faithfulness, alignment, pinpoint-ness, multilingual robustness, adversarial robustness, and efficiency), with 16,000 prompts per concept. The benchmark reveals that no single method achieves superiority across all dimensions.

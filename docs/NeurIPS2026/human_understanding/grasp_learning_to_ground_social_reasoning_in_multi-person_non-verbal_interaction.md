@@ -13,6 +13,9 @@ tags:
   - "social grounding reward"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRASP: Learning to Ground Social Reasoning in Multi-Person Non-Verbal Interactions
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=OCToX2DQjz](https://openreview.net/forum?id=OCToX2DQjz)  
 **Paper**: [https://arxiv.org/abs/2605.15764](https://arxiv.org/abs/2605.15764)  
 **Area**: Others  
-**Keywords**: multimodal social reasoning, gaze tracking, deictic gestures, reinforcement learning post-training, social grounding reward
+**Keywords**: multimodal social reasoning, gaze tracking, deictic gestures, reinforcement learning post-training, social grounding reward  
+**Web**: [https://en.papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/](https://en.papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/)  
 
 ## TL;DR
 The paper introduces GRASP, the first large-scale grounded social reasoning benchmark that bridges high-level social QA with fine-grained gaze and gesture events (290K QA pairs across 46K videos), and proposes the Social Grounding Reward (SGR) to discipline MLLM reasoning traces toward verified interaction participants under GRPO, outperforming proprietary front-runners while eliminating ungrounded deliberation hallucinations.

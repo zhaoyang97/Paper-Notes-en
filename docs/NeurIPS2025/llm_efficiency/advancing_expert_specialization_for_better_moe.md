@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc49032c4a1acae8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Expert Specialization for Better MoE
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2505.22323](https://arxiv.org/abs/2505.22323)  
 **Code**: None  
 **Area**: LLM Efficiency
-**Keywords**: Mixture-of-Experts, expert specialization, orthogonality loss, routing variance, load balancing
+**Keywords**: Mixture-of-Experts, expert specialization, orthogonality loss, routing variance, load balancing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/)  
 
 ## TL;DR
 By jointly optimizing an orthogonality loss (reducing projection overlap among experts) and a variance loss (increasing routing score diversity), the proposed method reduces expert overlap by 45% and improves routing variance by 150% without modifying the MoE architecture, achieving an average gain of 23.79% across 11 benchmarks while fully preserving load balance.

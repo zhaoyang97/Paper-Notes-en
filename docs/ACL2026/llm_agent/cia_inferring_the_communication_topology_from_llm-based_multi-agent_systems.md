@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e756f0658f6ceac7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # CIA: Inferring the Communication Topology from LLM-based Multi-Agent Systems
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12461](https://arxiv.org/abs/2604.12461)  
 **Code**: https://github.com/aabbbcd/CIA  
 **Area**: LLM Agent  
-**Keywords**: Communication Topology Inference, Black-box Attack, Global Bias Disentanglement, LLM Weak Supervision, Privacy Risk
+**Keywords**: Communication Topology Inference, Black-box Attack, Global Bias Disentanglement, LLM Weak Supervision, Privacy Risk  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/](https://en.papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/)  
 
 ## TL;DR
 This paper proposes CIA (Communication Inference Attack), which, under a strict black-box setting where only the final output is observable, induces multi-agent systems to expose intermediate agent reasoning through adversarial queries. By combining global bias disentanglement with LLM weak supervision to model semantic correlations, it successfully reconstructs the MAS communication topology, achieving an average AUC of 0.87 and a peak of 0.99.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc691414ba05a2b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanSplat: 4K Panorama Synthesis with Feed-Forward Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.12096](https://arxiv.org/abs/2412.12096)  
 **Code**: [https://github.com/chengzhag/PanSplat](https://github.com/chengzhag/PanSplat)  
 **Area**: 3D Vision / Autonomous Driving  
-**Keywords**: Panorama Synthesis, Gaussian Splatting, Feed-forward, 4K Resolution, Spherical Representation
+**Keywords**: Panorama Synthesis, Gaussian Splatting, Feed-forward, 4K Resolution, Spherical Representation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/](https://en.papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/)  
 
 ## TL;DR
 PanSplat proposes a feed-forward panorama view synthesis method. By designing a spherical 3D Gaussian pyramid, Fibonacci lattice arrangement, and hierarchical spherical cost volume, it achieves high-efficiency 4K resolution (2048×4096) panoramic generation for the first time, trainable on a single A100 GPU.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a94bdd43163f0c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/human-centric_multi-exposure_fusion_benchmark_and_bi-level_cognition_distillatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/human-centric_multi-exposure_fusion_benchmark_and_bi-level_cognition_distillatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-Centric Multi-Exposure Fusion: Benchmark and Bi-level Cognition Distillation Framework
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shang_Human-Centric_Multi-Exposure_Fusion_Benchmark_and_Bi-level_Cognition_Distillation_Framework_CVPR_2026_paper.html)  
 **Code**: https://github.com/501586528/HC-MEF  
 **Area**: Image Restoration / Multi-Exposure Fusion / Low-level Vision / EEG-guided Cognition  
-**Keywords**: Multi-Exposure Fusion, EEG, Bi-level Optimization, Knowledge Distillation, Human Perception
+**Keywords**: Multi-Exposure Fusion, EEG, Bi-level Optimization, Knowledge Distillation, Human Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/human-centric_multi-exposure_fusion_benchmark_and_bi-level_cognition_distillatio/](https://en.papernotes.org/CVPR2026/image_restoration/human-centric_multi-exposure_fusion_benchmark_and_bi-level_cognition_distillatio/)  
 
 ## TL;DR
 This paper introduces human electroencephalogram (EEG) cognitive signals into multi-exposure fusion (MEF): first by constructing Cog-Expo, the first paired MEF-EEG dataset, and then employing "bi-level optimization" to distill cognitive knowledge from an EEG-guided Teacher to a Student that **only uses images and requires no EEG during inference**, achieving SOTA results on MEF benchmarks with fusion results more aligned with human perception.

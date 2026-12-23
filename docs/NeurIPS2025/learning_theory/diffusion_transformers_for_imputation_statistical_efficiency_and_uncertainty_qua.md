@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 39e4a56c8bb79958
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Transformers for Imputation: Statistical Efficiency and Uncertainty Quantification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02216](https://arxiv.org/abs/2510.02216)  
 **Code**: [Available](https://github.com/liamyzq/DiT_time_series_imputation)  
 **Area**: Time Series / Generative Model Theory
-**Keywords**: Diffusion models, Transformer, time series imputation, uncertainty quantification, statistical learning theory
+**Keywords**: Diffusion models, Transformer, time series imputation, uncertainty quantification, statistical learning theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua/](https://en.papernotes.org/NeurIPS2025/learning_theory/diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua/)  
 
 ## TL;DR
 

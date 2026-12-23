@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fbb8c793c357114
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/cxreasonbench_a_benchmark_for_evaluating_structured_diagnostic_reasoning_in_ches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/cxreasonbench_a_benchmark_for_evaluating_structured_diagnostic_reasoning_in_ches/) for clean math rendering, diagrams, and cross-venue search.
+
 # CXReasonBench: A Benchmark for Evaluating Structured Diagnostic Reasoning in Chest X-rays
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18087](https://arxiv.org/abs/2505.18087)  
 **Code**: [GitHub](https://github.com/ttumyche/CXReasonBench)  
 **Area**: Medical Imaging
-**Keywords**: chest X-ray, diagnostic reasoning, vision-language models, benchmark, structured evaluation
+**Keywords**: chest X-ray, diagnostic reasoning, vision-language models, benchmark, structured evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/cxreasonbench_a_benchmark_for_evaluating_structured_diagnostic_reasoning_in_ches/](https://en.papernotes.org/NeurIPS2025/medical_imaging/cxreasonbench_a_benchmark_for_evaluating_structured_diagnostic_reasoning_in_ches/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b421fdb6e5f853ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/modes_accelerating_mixture-of-experts_multimodal_large_language_models_via_dynam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/modes_accelerating_mixture-of-experts_multimodal_large_language_models_via_dynam/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # MoDES: Accelerating Mixture-of-Experts Multimodal Large Language Models via Dynamic Expert Skipping
 
@@ -22,7 +25,8 @@ content_hash: b421fdb6e5f853ca
 **arXiv**: [2511.15690](https://arxiv.org/abs/2511.15690)  
 **Code**: [ModelTC/MoDES](https://github.com/ModelTC/MoDES)  
 **Area**: Multimodal VLM  
-**Keywords**: MoE Acceleration, Expert Skipping, Multimodal Large Language Models, Training-free, Inference Efficiency
+**Keywords**: MoE Acceleration, Expert Skipping, Multimodal Large Language Models, Training-free, Inference Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/modes_accelerating_mixture-of-experts_multimodal_large_language_models_via_dynam/](https://en.papernotes.org/CVPR2026/vlm_efficiency/modes_accelerating_mixture-of-experts_multimodal_large_language_models_via_dynam/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7953e668e7b8829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Social Story Frames: Contextual Reasoning about Narrative Intent and Reception
 
 **Conference**: ACL2026  
 **arXiv**: [2512.15925](https://arxiv.org/abs/2512.15925)  
 **Code**: social-story-frames (Project name provided in paper; no full URL in main text)  
 **Area**: NLP Understanding / Computational Social Science / Narrative Reasoning  
-**Keywords**: Narrative understanding, reader response, social media, contextual reasoning, model distillation
+**Keywords**: Narrative understanding, reader response, social media, contextual reasoning, model distillation  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/](https://en.papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/)  
 
 ## TL;DR
 This paper proposes SocialStoryFrames, utilizing a reader response taxonomy with 10 dimensions and two distilled models to place Reddit stories back into community and conversational contexts. It infers narrative intent, reader sentiment, and value judgments, demonstrating a more granular analysis of community narrative practices across 6,140 social media stories compared to semantic similarity.

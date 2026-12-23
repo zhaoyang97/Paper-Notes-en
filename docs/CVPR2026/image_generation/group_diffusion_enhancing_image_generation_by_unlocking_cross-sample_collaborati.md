@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ec86cf1d6b81d529
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group Diffusion: Enhancing Image Generation by Unlocking Cross-Sample Collaboration
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ec86cf1d6b81d529
 **Code**: [Project Page](https://sichengmo.github.io/GroupDiff/)  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Cross-sample Attention, Group Diffusion, Diffusion Transformer, Representation Learning, FID  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/](https://en.papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/)  
 
 ## TL;DR
 Diffusion models have traditionally generated images independently during inference. This paper enables a group of semantically similar images to "reference" each other's patches via **cross-sample attention** during denoising. With only a token reshaping modification, it improves the FID of SiT-XL/2 on ImageNet-256 by 32.2%.

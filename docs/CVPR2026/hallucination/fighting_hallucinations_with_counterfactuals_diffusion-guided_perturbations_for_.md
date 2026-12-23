@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1b25ad28144e35f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/fighting_hallucinations_with_counterfactuals_diffusion-guided_perturbations_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/fighting_hallucinations_with_counterfactuals_diffusion-guided_perturbations_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fighting Hallucinations with Counterfactuals: Diffusion-Guided Perturbations for LVLM Hallucination Suppression
 
 ## Basic Information
@@ -25,6 +28,7 @@ content_hash: 1b25ad28144e35f0
 **Code**: [Project Page](https://hamidreza-dastmalchi.github.io/cipher-cvpr2026/)  
 **Area**: Hallucination Detection  
 **Keywords**: Large Vision-Language Models, Hallucination Suppression, Counterfactual Reasoning, Diffusion Models, Feature Projection, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/fighting_hallucinations_with_counterfactuals_diffusion-guided_perturbations_for_/](https://en.papernotes.org/CVPR2026/hallucination/fighting_hallucinations_with_counterfactuals_diffusion-guided_perturbations_for_/)  
 
 ## TL;DR
 

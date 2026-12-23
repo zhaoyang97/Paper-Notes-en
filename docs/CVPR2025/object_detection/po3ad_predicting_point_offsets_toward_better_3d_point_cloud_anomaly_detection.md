@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6e1a2ac38371fde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/po3ad_predicting_point_offsets_toward_better_3d_point_cloud_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/po3ad_predicting_point_offsets_toward_better_3d_point_cloud_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # PO3AD: Predicting Point Offsets toward Better 3D Point Cloud Anomaly Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.12617](https://arxiv.org/abs/2412.12617)  
 **Code**: None  
 **Area**: 3D Vision / Anomaly Detection  
-**Keywords**: Point Cloud Anomaly Detection, Offset Prediction, Normal-Guided, Pseudo-Anomaly Generation, Anomaly-Free Training
+**Keywords**: Point Cloud Anomaly Detection, Offset Prediction, Normal-Guided, Pseudo-Anomaly Generation, Anomaly-Free Training  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/po3ad_predicting_point_offsets_toward_better_3d_point_cloud_anomaly_detection/](https://en.papernotes.org/CVPR2025/object_detection/po3ad_predicting_point_offsets_toward_better_3d_point_cloud_anomaly_detection/)  
 
 ## TL;DR
 

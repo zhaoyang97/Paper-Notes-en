@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d011f6319213bfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoG: Enhancing LLM Reasoning through Stepwise Verification on Knowledge Graphs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0RdAmwfVku](https://openreview.net/forum?id=0RdAmwfVku)  
 **Code**: https://github.com/WenxinAZhao/VoG  
 **Area**: LLM Reasoning  
-**Keywords**: Knowledge Graph Question Answering, Multi-hop Reasoning, Stepwise Verification, Multi-Armed Bandit, Adaptive Revision
+**Keywords**: Knowledge Graph Question Answering, Multi-hop Reasoning, Stepwise Verification, Multi-Armed Bandit, Adaptive Revision  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/](https://en.papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/)  
 
 ## TL;DR
 VoG utilizes a "plan-retrieve-verify-revise" iteration loop with three agents to enable multi-hop reasoning over Knowledge Graphs (KG). Per-step retrieval results (KG triplets) are checked against current reasoning plans. Upon detecting inconsistencies, a Multi-Armed Bandit (MAB) is used to adaptively select a context range for plan rewriting, improving both accuracy and efficiency across three KGQA benchmarks (with lower token consumption than baselines).

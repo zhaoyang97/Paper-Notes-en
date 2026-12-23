@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ca95055ccb7dc32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/efficient_fine-tuning_and_concept_suppression_for_pruned_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/efficient_fine-tuning_and_concept_suppression_for_pruned_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Fine-Tuning and Concept Suppression for Pruned Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15341](https://arxiv.org/abs/2412.15341)  
 **Code**: [GitHub](https://github.com/rezashkv/bilevel-pruning)  
 **Area**: Image Generation / Model Compression  
-**Keywords**: Diffusion model pruning, knowledge distillation, concept erasing, bilevel optimization, safe deployment
+**Keywords**: Diffusion model pruning, knowledge distillation, concept erasing, bilevel optimization, safe deployment  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/efficient_fine-tuning_and_concept_suppression_for_pruned_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/efficient_fine-tuning_and_concept_suppression_for_pruned_diffusion_models/)  
 
 ## TL;DR
 

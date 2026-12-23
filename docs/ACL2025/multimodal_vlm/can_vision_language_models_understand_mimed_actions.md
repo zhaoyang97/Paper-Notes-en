@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 1a4f535a545226b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/can_vision_language_models_understand_mimed_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/can_vision_language_models_understand_mimed_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Vision Language Models Understand Mimed Actions?
+
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/can_vision_language_models_understand_mimed_actions/](https://en.papernotes.org/ACL2025/multimodal_vlm/can_vision_language_models_understand_mimed_actions/)  
 
 | Metadata | Content |
 |------|------|

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e283ff528b70ff1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PartDiffuser: Part-wise 3D Mesh Generation via Discrete Diffusion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9e283ff528b70ff1
 **Code**: TBD  
 **Area**: 3D Generation & Editing  
 **Keywords**: Artist-grade Mesh Generation, Discrete Diffusion, Semi-Autoregressive, Part-level Generation, Point Cloud to Mesh  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/](https://en.papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/)  
 
 ## TL;DR
 PartDiffuser replaces the "per-token autoregressive mesh generation" with a semi-autoregressive framework characterized by "inter-part autoregression and intra-part parallel discrete diffusion." It injects hierarchical geometric conditions through part-aware cross-attention to refine local high-frequency details while ensuring global topology. On Objaverse, it reduces Chamfer Distance by approximately 27% compared to the second-best method.

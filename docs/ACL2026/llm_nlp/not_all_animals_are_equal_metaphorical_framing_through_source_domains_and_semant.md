@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fd7981e45ed3146
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/not_all_animals_are_equal_metaphorical_framing_through_source_domains_and_semant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/not_all_animals_are_equal_metaphorical_framing_through_source_domains_and_semant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Animals Are Equal: Metaphorical Framing through Source Domains and Semantic Frames
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.20454](https://arxiv.org/abs/2604.20454)  
 **Code**: [https://github.com/julia-nixie/ConceptFrameMet](https://github.com/julia-nixie/ConceptFrameMet)  
 **Area**: LLM/NLP  
-**Keywords**: Metaphor Detection, Conceptual Metaphor Theory, Semantic Frames, Discourse Analysis, Media Framing
+**Keywords**: Metaphor Detection, Conceptual Metaphor Theory, Semantic Frames, Discourse Analysis, Media Framing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/not_all_animals_are_equal_metaphorical_framing_through_source_domains_and_semant/](https://en.papernotes.org/ACL2026/llm_nlp/not_all_animals_are_equal_metaphorical_framing_through_source_domains_and_semant/)  
 
 ## TL;DR
 

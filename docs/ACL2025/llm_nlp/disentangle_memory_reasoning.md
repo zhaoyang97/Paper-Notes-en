@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 29ca900e1fdcc0ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/disentangle_memory_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/disentangle_memory_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Memory and Reasoning Ability in Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 29ca900e1fdcc0ef
 **Code**: [https://github.com/MingyuJ666/Disentangling-Memory-and-Reasoning](https://github.com/MingyuJ666/Disentangling-Memory-and-Reasoning)  
 **Area**: LLM Reasoning  
 **Keywords**: Disentangling memory and reasoning, special tokens, interpretable reasoning, knowledge forgetting, CoT improvement  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/disentangle_memory_reasoning/](https://en.papernotes.org/ACL2025/llm_nlp/disentangle_memory_reasoning/)  
 
 ## TL;DR
 It proposes explicitly decomposing the reasoning process of LLMs into "memory recall" and "logical reasoning" steps—introducing two learnable special tokens, `<memory>` and `<reason>`, to mark whether each step is knowledge recall or logical reasoning. After generating training data using a dual-LLM framework, the target LLM is fine-tuned using LoRA. This improves performance and enhances interpretability on StrategyQA, CommonsenseQA, and TruthfulQA, with the 8B model surpassing GPT-4o on TruthfulQA.

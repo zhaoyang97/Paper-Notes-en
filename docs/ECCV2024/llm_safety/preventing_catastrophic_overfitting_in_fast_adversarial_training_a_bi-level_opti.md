@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cddc4577acc39ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preventing Catastrophic Overfitting in Fast Adversarial Training: A Bi-level Optimization Perspective
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.12443](https://arxiv.org/abs/2407.12443)  
 **Code**: [HandingWangXDGroup/FGSM-PCO](https://github.com/HandingWangXDGroup/FGSM-PCO)  
 **Area**: Safety  
-**Keywords**: fast adversarial training, catastrophic overfitting, bilevel optimization, FGSM, adversarial examples
+**Keywords**: fast adversarial training, catastrophic overfitting, bilevel optimization, FGSM, adversarial examples  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/](https://en.papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)  
 
 ## TL;DR
 Analyzes the causes of catastrophic overfitting in fast adversarial training from a bi-level optimization perspective, and proposes the FGSM-PCO method. By adaptively fusing historical and current adversarial examples along with custom regularization loss, it effectively prevents and corrects the collapse of inner optimization.

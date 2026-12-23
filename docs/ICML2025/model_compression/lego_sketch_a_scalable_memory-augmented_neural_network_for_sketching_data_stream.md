@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbd0e1d87b38b5ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/lego_sketch_a_scalable_memory-augmented_neural_network_for_sketching_data_stream/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/lego_sketch_a_scalable_memory-augmented_neural_network_for_sketching_data_stream/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lego Sketch: A Scalable Memory-augmented Neural Network for Sketching Data Streams
 
 **Conference**: ICML2025  
 **arXiv**: [2505.19561](https://arxiv.org/abs/2505.19561)  
 **Code**: [FFY0/LegoSketch_ICML](https://github.com/FFY0/LegoSketch_ICML)  
 **Area**: Model Compression  
-**Keywords**: data stream sketch, frequency estimation, memory-augmented neural network, scalability, meta-learning
+**Keywords**: data stream sketch, frequency estimation, memory-augmented neural network, scalability, meta-learning  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/lego_sketch_a_scalable_memory-augmented_neural_network_for_sketching_data_stream/](https://en.papernotes.org/ICML2025/model_compression/lego_sketch_a_scalable_memory-augmented_neural_network_for_sketching_data_stream/)  
 
 ## TL;DR
 

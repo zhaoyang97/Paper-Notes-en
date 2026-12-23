@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2992a191cd01bc33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # VMD-FACT: A New Video Dataset and MLLM-based method for Detecting Realistic AI-Generated Video Misinformation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VMD-FACT_A_New_Video_Dataset_and_MLLM-based_method_for_Detecting_CVPR_2026_paper.html)  
 **Code**: https://gitee.com/VR_NAVE/ravm (Available)  
 **Area**: Safety  
-**Keywords**: Video Misinformation Detection, AI-Generated Content, Multi-modal Large Language Model, Evidence Graph, Multi-agent Data Construction
+**Keywords**: Video Misinformation Detection, AI-Generated Content, Multi-modal Large Language Model, Evidence Graph, Multi-agent Data Construction  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/](https://en.papernotes.org/CVPR2026/llm_safety/vmd-fact_a_new_video_dataset_and_mllm-based_method_for_detecting_realistic_ai-ge/)  
 
 ## TL;DR
 Addressing the detection blind spot where "AI-generated video misinformation is highly realistic, cross-modally consistent, and existing datasets have obvious editing artifacts," this paper utilizes a multi-agent framework to iteratively generate 9049 pairs of highly realistic claim–video forgery samples to form the RAVM dataset. It further proposes the IEEG model, which constructs a directed acyclic evidence graph consisting of "multimodal evidence + fact-checking results + their dependencies." IEEG achieves 75.99% Accuracy with 7B parameters on RAVM, surpassing 25 open/closed-source MLLMs (including Gemini 2.5 at 68.89%).

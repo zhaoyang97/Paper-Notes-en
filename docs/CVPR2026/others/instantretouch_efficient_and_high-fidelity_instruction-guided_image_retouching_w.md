@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7dcb1b7a33e740d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_InstantRetouch_Efficient_and_High-Fidelity_Instruction-Guided_Image_Retouching_with_Bilateral_Space_CVPR_2026_paper.html)  
 **Code**: https://openimaginglab.github.io/InstantRetouch/ (Project Page)  
 **Area**: Image Restoration and Enhancement / Instruction-Guided Retouching / Diffusion Distillation / Bilateral Grid  
-**Keywords**: Language-guided retouching, Bilateral grid, One-step distillation, Variational Score Distillation, Content fidelity
+**Keywords**: Language-guided retouching, Bilateral grid, One-step distillation, Variational Score Distillation, Content fidelity  
+**Web**: [https://en.papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/](https://en.papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/)  
 
 ## TL;DR
 InstantRetouch shifts language-guided photo retouching from "direct pixel/latent editing" to "predicting a single set of affine transformation grids in a compact, content-disentangled bilateral space." By distilling a multi-step diffusion teacher into a single-step generator using Variational Score Distillation (VSD), it achieves 68ms inference at 4K resolution—70–900 times faster than diffusion baselines—while maintaining near-perfect content fidelity (zero content drift).

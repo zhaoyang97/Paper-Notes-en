@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 217ce608bcc2e807
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowCast: Advancing Precipitation Nowcasting with Conditional Flow Matching
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.09731](https://arxiv.org/abs/2511.09731)  
 **Code**: [GitHub](https://github.com/b-rbmp/FlowCast)  
 **Area**: Diffusion Models / Weather Forecasting  
-**Keywords**: Conditional Flow Matching, Precipitation Nowcasting, Probabilistic Forecasting, Latent Space Generation, Spatio-temporal Prediction
+**Keywords**: Conditional Flow Matching, Precipitation Nowcasting, Probabilistic Forecasting, Latent Space Generation, Spatio-temporal Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/](https://en.papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/)  
 
 ## TL;DR
 Ours is the first to apply Conditional Flow Matching (CFM) as an end-to-end probabilistic generative model for precipitation nowcasting. It learns a direct mapping from noise to data in a compressed latent space, surpassing diffusion models in predictive accuracy and probabilistic performance with significantly fewer sampling steps.

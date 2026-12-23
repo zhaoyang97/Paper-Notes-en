@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67b738c0c2044305
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/pix-tab_efficient_pixel-precise_table_structure_recognition_approach_with_specul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/pix-tab_efficient_pixel-precise_table_structure_recognition_approach_with_specul/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIX-TAB: Efficient PIXel-Precise TABle Structure Recognition Approach with Speculative Decoding and Region-Based Image Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zaytsev_PIX-TAB_Efficient_PIXel-Precise_TABle_Structure_Recognition_Approach_with_Speculative_Decoding_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Semantic Segmentation / Document Intelligence  
-**Keywords**: Table Structure Recognition, pixel-level tokens, speculative decoding, region segmentation, edge deployment
+**Keywords**: Table Structure Recognition, pixel-level tokens, speculative decoding, region segmentation, edge deployment  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/pix-tab_efficient_pixel-precise_table_structure_recognition_approach_with_specul/](https://en.papernotes.org/CVPR2026/segmentation/pix-tab_efficient_pixel-precise_table_structure_recognition_approach_with_specul/)  
 
 ## TL;DR
 PIX-TAB utilizes "Position-Aware Pixel-level (PAPP)" tokens to embed row/column pixel coordinates directly into the sequence, eliminating the need for a separate bounding box head during inference. Combined with analytical speculative decoding and a flood-fill-based Region-Based Image Segmentation (RBIS) for large tables, this lightweight encoder-decoder model achieves over 3x speedup compared to full-scale versions while remaining deployable on mobile devices.

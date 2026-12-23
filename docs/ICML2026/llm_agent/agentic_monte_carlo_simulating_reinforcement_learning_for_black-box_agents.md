@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52e1445d4a5d51da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Monte Carlo: Simulating Reinforcement Learning for Black-Box Agents
 
 **Conference**: ICML2026  
 **arXiv**: [2606.05296](https://arxiv.org/abs/2606.05296)  
 **Code**: https://github.com/layer6ai-labs/Agentic-Monte-Carlo  
 **Area**: Agent / Reinforcement Learning / LLM  
-**Keywords**: Black-box Agent, Sequential Monte Carlo, Control-as-Inference, Value Function, Test-time Compute
+**Keywords**: Black-box Agent, Sequential Monte Carlo, Control-as-Inference, Value Function, Test-time Compute  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/](https://en.papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/)  
 
 ## TL;DR
 The paper reframes "RL for black-box LLM Agents" as "sampling from the posterior of an optimal policy." By employing Sequential Monte Carlo (SMC) with a lightweight value function to guide frozen black-box models during test time, the authors achieve RL-style optimization without accessing any parameters. This approach outperforms prompting baselines on three AgentGym environments and surpasses GRPO (which requires full parameter access) by scaling test-time computation.

@@ -13,6 +13,9 @@ tags:
 content_hash: 67e69c7a220d285c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumanScore: Benchmarking Human Motions in Generated Videos
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 67e69c7a220d285c
 **OpenReview**: [https://openreview.net/forum?id=YGSNuUj5dh](https://openreview.net/forum?id=YGSNuUj5dh)  
 **Paper**: [https://cs.stanford.edu/~xtiange/projects/humanscore/](https://cs.stanford.edu/~xtiange/projects/humanscore/)  
 **Area**: Human Understanding  
-**Keywords**: Human Motion Evaluation, Biomechanical Plausibility, AI-Generated Video Benchmark, Kinematic & Kinetic Analysis
+**Keywords**: Human Motion Evaluation, Biomechanical Plausibility, AI-Generated Video Benchmark, Kinematic & Kinetic Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/](https://en.papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/)  
 
 ## TL;DR
 This paper presents HumanScore, the first systematic benchmark for evaluating the biomechanical plausibility of human motions in AI-generated videos; built upon a three-tier anatomical, kinematic, and kinetic hierarchy with six interpretable metrics across 102 standardized motion prompts, it evaluates 13 state-of-the-art video generators and exposes a clear gap between pixel-level visual realism and physical/physiological fidelity.

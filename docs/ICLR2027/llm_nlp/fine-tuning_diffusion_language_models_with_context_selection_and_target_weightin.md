@@ -14,13 +14,17 @@ content_hash: 450ead48f2644126
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Tuning Diffusion Language Models with Context Selection and Target Weighting
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38385](https://arxiv.org/abs/2609.38385)  
 **OpenReview**: [https://openreview.net/forum?id=A5ta3GbrBF](https://openreview.net/forum?id=A5ta3GbrBF)  
 **Area**: LLM (Other)  
-**Keywords**: diffusion language models, supervised fine-tuning, submodular optimization, context selection, target weighting
+**Keywords**: diffusion language models, supervised fine-tuning, submodular optimization, context selection, target weighting  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/](https://en.papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/)  
 
 ## TL;DR
 This paper introduces **GoldiMask**, a two-pass supervised fine-tuning (SFT) strategy for masked discrete diffusion language models (DLLMs) that selects revealed context via non-monotone submodular maximization and reweights remaining masked targets via response-driven capped water-filling, achieving the highest average accuracy across reasoning and code benchmarks while reducing parallel decoding iterations.

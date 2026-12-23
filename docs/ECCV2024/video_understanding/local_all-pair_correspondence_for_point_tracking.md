@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 579716d442ff3914
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local All-Pair Correspondence for Point Tracking
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.15420](https://arxiv.org/abs/2407.15420)  
 **Code**: [https://github.com/KU-CVLAB/LocoTrack](https://github.com/KU-CVLAB/LocoTrack)  
 **Area**: Video Understanding / Point Tracking  
-**Keywords**: Point Tracking, 4D Correlation, All-Pair Correspondence, TAP-Vid, Efficient Transformer
+**Keywords**: Point Tracking, 4D Correlation, All-Pair Correspondence, TAP-Vid, Efficient Transformer  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/](https://en.papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/)  
 
 ## TL;DR
 This paper proposes LocoTrack, which achieves all-pair correspondence matching for any points in a video via a local 4D correlation volume. Combined with a lightweight correlation encoder and a length-generalizable Transformer, it obtains state-of-the-art accuracy across all TAP-Vid benchmarks while executing nearly 6 times faster than SOTA methods.

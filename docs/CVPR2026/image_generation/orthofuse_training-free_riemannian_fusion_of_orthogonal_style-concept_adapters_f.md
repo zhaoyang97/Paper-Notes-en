@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 27409ae18b62ae38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrthoFuse: Training-free Riemannian Fusion of Orthogonal Style-Concept Adapters for Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 27409ae18b62ae38
 **Code**: https://github.com/ControlGenAI/OrthoFuse (Available)  
 **Area**: Image Generation / Diffusion Models / Parameter-Efficient Fine-Tuning  
 **Keywords**: Orthogonal Fine-Tuning, Adapter Fusion, Riemannian Manifold, Geodesics, Style-Concept Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/](https://en.papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/)  
 
 ## TL;DR
 The first training-free fusion method for **multiplicative orthogonal adapters** (OFT): it treats Group-and-Shuffle (GS) orthogonal matrices as points on a Riemannian manifold, synthesizes a "concept adapter" and a "style adapter" into one via block-level geodesic interpolation, and applies a spectral recovery transform to restore eigenvalues flattened by interpolation. This allows merging a specified subject with a specific artistic style into a single image without retraining.

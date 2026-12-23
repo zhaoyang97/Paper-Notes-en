@@ -14,13 +14,17 @@ content_hash: 44a8fc312b3ae449
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.12491](https://arxiv.org/abs/2605.12491)  
 **OpenReview**: [https://openreview.net/forum?id=oYxVTGVK6I](https://openreview.net/forum?id=oYxVTGVK6I)  
 **Area**: Model Compression  
-**Keywords**: Vision Transformer, Linear Attention, Core-Periphery Architecture, Elastic Inference, Visual Representation Learning
+**Keywords**: Vision Transformer, Linear Attention, Core-Periphery Architecture, Elastic Inference, Visual Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/](https://en.papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/)  
 
 ## TL;DR
 This paper introduces VECA (Visual Elastic-Core Attention), which eliminates direct patch-to-patch self-attention by routing global communication through a small set of elastic learned core tokens while preserving and iteratively updating all dense patches, reducing attention complexity from $O(N^2)$ to $O(N)$, outperforming controlled linear-complexity baselines on 6 of 7 benchmarks, and supporting retraining-free elastic compute scaling at inference time.

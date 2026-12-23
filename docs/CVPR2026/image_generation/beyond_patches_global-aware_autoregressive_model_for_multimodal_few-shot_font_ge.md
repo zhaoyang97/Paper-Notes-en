@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2209be9395257995
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Patches: Global-aware Autoregressive Model for Multimodal Few-Shot Font Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.01593](https://arxiv.org/abs/2601.01593)  
 **Code**: https://xtryer-s.github.io/projects_pages/GAR_Font (Project Homepage)  
 **Area**: Image Generation / Autoregressive Generation / Font Generation  
-**Keywords**: Few-shot Font Generation (FFG), Autoregressive Models, Global-aware Tokenizer, Multimodal Style Control, GRPO Post-refinement
+**Keywords**: Few-shot Font Generation (FFG), Autoregressive Models, Global-aware Tokenizer, Multimodal Style Control, GRPO Post-refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/](https://en.papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/)  
 
 ## TL;DR
 GAR-Font employs a combination of a "global-aware tokenizer + autoregressive generator + lightweight language adapter + GRPO post-refinement" to upgrade few-shot Chinese font generation from image-only patch-level modeling to a multimodal autoregressive framework that balances local strokes with global style. It can supplement style intent with a single text description, matching the generation quality of 8 reference images with only 4 images and 1 sentence.

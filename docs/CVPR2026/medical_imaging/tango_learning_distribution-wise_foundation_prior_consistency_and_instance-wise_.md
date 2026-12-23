@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6560042d08641fcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/tango_learning_distribution-wise_foundation_prior_consistency_and_instance-wise_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/tango_learning_distribution-wise_foundation_prior_consistency_and_instance-wise_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TANGO: Learning Distribution-wise Foundation Prior Consistency and Instance-wise Style Calibration for Medical Image Generalization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TANGO_Learning_Distribution-wise_Foundation_Prior_Consistency_and_Instance-wise_Style_Calibration_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Medical Image  
-**Keywords**: Continual Test-time Adaptation, Medical Image Segmentation, Visual Foundation Model, Frequency Domain Prior, Style Calibration
+**Keywords**: Continual Test-time Adaptation, Medical Image Segmentation, Visual Foundation Model, Frequency Domain Prior, Style Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/tango_learning_distribution-wise_foundation_prior_consistency_and_instance-wise_/](https://en.papernotes.org/CVPR2026/medical_imaging/tango_learning_distribution-wise_foundation_prior_consistency_and_instance-wise_/)  
 
 ## TL;DR
 TanGo distills the low-frequency generalization priors of Visual Foundation Models (SAM/DINOv2) into a lightweight source model during the **training phase** and employs learnable per-sample "decorators" to pull drifted test images back to the augmented source distribution during the **testing phase**, achieving SOTA in Continual Test-time Adaptation (CTTA) for medical image segmentation.

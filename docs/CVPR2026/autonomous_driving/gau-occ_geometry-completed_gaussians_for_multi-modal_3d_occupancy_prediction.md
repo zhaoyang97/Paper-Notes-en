@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3107e58f872b30ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/gau-occ_geometry-completed_gaussians_for_multi-modal_3d_occupancy_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/gau-occ_geometry-completed_gaussians_for_multi-modal_3d_occupancy_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gau-Occ: Geometry-Completed Gaussians for Multi-Modal 3D Occupancy Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_Gau-Occ_Geometry-Completed_Gaussians_for_Multi-Modal_3D_Occupancy_Prediction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Semantic Occupancy Prediction  
-**Keywords**: 3D Occupancy Prediction, Multi-Modal Fusion, Semantic Gaussians, LiDAR Completion, Diffusion Models
+**Keywords**: 3D Occupancy Prediction, Multi-Modal Fusion, Semantic Gaussians, LiDAR Completion, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/gau-occ_geometry-completed_gaussians_for_multi-modal_3d_occupancy_prediction/](https://en.papernotes.org/CVPR2026/autonomous_driving/gau-occ_geometry-completed_gaussians_for_multi-modal_3d_occupancy_prediction/)  
 
 ## TL;DR
 Gau-Occ models autonomous driving scenes as a set of compact semantic 3D Gaussian anchors. It uses a "point-wise local diffusion" LiDAR completion module to complete sparse point clouds into geometrically complete structures, and then uses Gaussian Anchor Fusion to efficiently inject multi-view image semantics into each anchor. This avoids expensive dense voxel/BEV tensors, achieving state-of-the-art results with high computational efficiency on three benchmarks: SurroundOcc, Occ3D, and KITTI-360.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad397e2f429b3602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAVIS: A Benchmark for Multimodal Source Attribution in Long-form Visual Question Answering
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12142](https://arxiv.org/abs/2511.12142)  
 **Code**: Available  
 **Area**: Information Retrieval
-**Keywords**: source attribution, multimodal RAG, visual question answering, citation generation, reliability evaluation
+**Keywords**: source attribution, multimodal RAG, visual question answering, citation generation, reliability evaluation  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/](https://en.papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/)  
 
 ## TL;DR
 MAVIS is the first benchmark for evaluating multimodal source attribution systems, comprising 157K visual QA instances with fact-level citations to multimodal documents per answer, along with automatic evaluation metrics across three dimensions: informativeness, groundedness, and fluency.

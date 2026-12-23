@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4aa83bdeb3836818
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/boosting_multi-domain_reasoning_of_llms_via_curvature-guided_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/boosting_multi-domain_reasoning_of_llms_via_curvature-guided_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Multi-Domain Reasoning of LLMs via Curvature-Guided Policy Optimization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 4aa83bdeb3836818
 **Code**: https://github.com/MIRALab-USTC/CGPO  
 **Area**: Reinforcement Learning / RLHF / LLM Reasoning  
 **Keywords**: Multi-domain RL, Cross-domain conflict, Curvature guidance, Gradient alignment, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/boosting_multi-domain_reasoning_of_llms_via_curvature-guided_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/boosting_multi-domain_reasoning_of_llms_via_curvature-guided_policy_optimization/)  
 
 ## TL;DR
 Addressing the cross-domain conflict in multi-domain RL training for LLMs (e.g., "improving math degrades writing"), CGPO draws on the idea of Newton's method using curvature to precondition gradients. Instead of explicitly computing the Hessian, CGPO splits a batch into domain-specific sub-batches and **performs serial updates in a random order**. Domains updated later naturally perceive the curvature perturbations left by earlier ones, which in expectation is equivalent to maximizing the inner product of gradients across domains—implicitly aligning cross-domain gradients. On Qwen2.5-3B/7B across four domains and seven benchmarks, the average score consistently outperforms joint training and gradient balancing baselines (7B: 59.59 vs. Joint 56.62) with almost zero additional overhead.

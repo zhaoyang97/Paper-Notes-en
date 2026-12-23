@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5f434605fa1c84b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TriC-Motion: Tri-domain Causal Modeling for Text-to-Action Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ROh4oDPVpD](https://openreview.net/forum?id=ROh4oDPVpD)  
 **Code**: https://caoyiyang1105.github.io/TriC-Motion/ (Available)  
 **Area**: Diffusion Models / Text-to-Motion Generation / Human Understanding  
-**Keywords**: Text-to-Motion, Diffusion Models, Joint Spatio-Temporal-Frequency Modeling, Causal Intervention, Counterfactual Disentanglement
+**Keywords**: Text-to-Motion, Diffusion Models, Joint Spatio-Temporal-Frequency Modeling, Causal Intervention, Counterfactual Disentanglement  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/](https://en.papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/)  
 
 ## TL;DR
 TriC-Motion models human motion across **temporal, spatial, and frequency domains** in parallel within a diffusion denoising framework. It employs a score-guided gating mechanism for tri-domain fusion and introduces **causal counterfactual intervention** to strip away motion-irrelevant noise cues, achieving a new SOTA R@1 of 0.612 on HumanML3D.

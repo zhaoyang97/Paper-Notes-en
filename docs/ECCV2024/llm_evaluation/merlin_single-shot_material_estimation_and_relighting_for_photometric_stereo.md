@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9401ef9a684ee04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/merlin_single-shot_material_estimation_and_relighting_for_photometric_stereo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/merlin_single-shot_material_estimation_and_relighting_for_photometric_stereo/) for clean math rendering, diagrams, and cross-venue search.
+
 # MERLiN: Single-Shot Material Estimation and Relighting for Photometric Stereo
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.00674](https://arxiv.org/abs/2409.00674)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Inverse Rendering, Single-image Relighting, Photometric Stereo, svBRDF Estimation, Global Illumination
+**Keywords**: Inverse Rendering, Single-image Relighting, Photometric Stereo, svBRDF Estimation, Global Illumination  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/merlin_single-shot_material_estimation_and_relighting_for_photometric_stereo/](https://en.papernotes.org/ECCV2024/llm_evaluation/merlin_single-shot_material_estimation_and_relighting_for_photometric_stereo/)  
 
 ## TL;DR
 

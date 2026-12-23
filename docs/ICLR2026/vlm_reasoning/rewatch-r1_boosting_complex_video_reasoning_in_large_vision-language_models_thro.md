@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e3f3258313d7add
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReWatch-R1: Boosting Complex Video Reasoning in Large Vision-Language Models through Agentic Data Synthesis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xindJJLSr1](https://openreview.net/forum?id=xindJJLSr1)  
 **Code**: Project Page (see paper)  
 **Area**: Multimodal VLM / Video Understanding / LLM Reasoning  
-**Keywords**: Video Reasoning, RLVR, Agentic Data Synthesis, ReAct, Process Rewards
+**Keywords**: Video Reasoning, RLVR, Agentic Data Synthesis, ReAct, Process Rewards  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/](https://en.papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/)  
 
 ## TL;DR
 To address the bottleneck of high-quality training data for complex video reasoning, this paper develops a multi-stage "agentic data synthesis" pipeline to create the ReWatch dataset (hierarchical captions + high-difficulty QA + re-watching CoT). By applying SFT followed by RLVR with an "Observation & Reasoning (O&R)" reward, Qwen2.5-VL-7B is trained into ReWatch-R1, achieving SOTA performance among models of similar size across five challenging video reasoning benchmarks.

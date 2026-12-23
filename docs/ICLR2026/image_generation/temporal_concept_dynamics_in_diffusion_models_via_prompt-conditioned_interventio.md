@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cca09aedf3d7991
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/temporal_concept_dynamics_in_diffusion_models_via_prompt-conditioned_interventio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/temporal_concept_dynamics_in_diffusion_models_via_prompt-conditioned_interventio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Concept Dynamics in Diffusion Models via Prompt-Conditioned Interventions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.08486](https://arxiv.org/abs/2512.08486)  
 **Code**: [PCI Framework](https://github.com/agoerguen/PCI)  
 **Area**: Diffusion Models / Interpretability / Image Editing  
-**Keywords**: Temporal Concept Dynamics, Prompt-Conditioned Intervention, Concept Insertion Success, Diffusion Interpretability, Training-free Editing
+**Keywords**: Temporal Concept Dynamics, Prompt-Conditioned Intervention, Concept Insertion Success, Diffusion Interpretability, Training-free Editing  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/temporal_concept_dynamics_in_diffusion_models_via_prompt-conditioned_interventio/](https://en.papernotes.org/ICLR2026/image_generation/temporal_concept_dynamics_in_diffusion_models_via_prompt-conditioned_interventio/)  
 
 ## TL;DR
 

@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: dbc49b1affd82462
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/visual-rrt_finding_paths_toward_visual-goals_via_differentiable_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/visual-rrt_finding_paths_toward_visual-goals_via_differentiable_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual-RRT: Finding Paths toward Visual-Goals via Differentiable Rendering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Visual-RRT_Finding_Paths_toward_Visual-Goals_via_Differentiable_Rendering_CVPR_2026_paper.html)  
-**Code**: https://sgvr.kaist.ac.kr/Visual-RRT (Project Page)
+**Code**: https://sgvr.kaist.ac.kr/Visual-RRT (Project Page)  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/visual-rrt_finding_paths_toward_visual-goals_via_differentiable_rendering/](https://en.papernotes.org/CVPR2026/robotics/visual-rrt_finding_paths_toward_visual-goals_via_differentiable_rendering/)  
 
 **Area**: Robotics / Motion Planning  
 **Keywords**: Motion Planning, RRT, Differentiable Rendering, Visual Goals, Sampling-based Planning

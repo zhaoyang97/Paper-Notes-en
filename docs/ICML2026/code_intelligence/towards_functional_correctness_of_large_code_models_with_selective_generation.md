@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47bba1a96b16d5e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Functional Correctness of Code Models with Selective Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.13553](https://arxiv.org/abs/2505.13553)  
 **Code**: https://github.com/trustml-lab/selective-code-generation  
 **Area**: Code Generation / Trustworthy Machine Learning  
-**Keywords**: Selective Generation, Code Hallucination, FDR Control, Fuzzing, Automated Unit Test Generation
+**Keywords**: Selective Generation, Code Hallucination, FDR Control, Fuzzing, Automated Unit Test Generation  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/](https://en.papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/)  
 
 ## TL;DR
 This work utilizes fuzzing to automatically generate a large volume of unit tests to determine the functional correctness of generated code. Based on this, it trains a selective code generator capable of "active abstention," providing PAC-style guarantees to keep the code hallucination rate (FDR-CE) below a user-specified threshold for non-abstaining responses.

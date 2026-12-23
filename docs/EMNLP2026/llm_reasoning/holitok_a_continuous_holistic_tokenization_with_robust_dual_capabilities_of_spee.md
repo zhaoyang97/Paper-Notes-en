@@ -16,13 +16,17 @@ date: 2026-11-10
 content_hash: 50bd2717a8cd842c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/) for clean math rendering, diagrams, and cross-venue search.
+
 # HoliTok: A Continuous Holistic Tokenization with Robust Dual Capabilities of Speech Generation and Understanding
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1308/)  
 **Code**: [https://github.com/bovod-sjtu/HoliTok](https://github.com/bovod-sjtu/HoliTok)  
 **Area**: Audio & Speech  
-**Keywords**: Speech Tokenizer, Continuous Latent Space, Unified Generation and Understanding, Progressive Training, AR+DiT Architecture
+**Keywords**: Speech Tokenizer, Continuous Latent Space, Unified Generation and Understanding, Progressive Training, AR+DiT Architecture  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/](https://en.papernotes.org/EMNLP2026/llm_reasoning/holitok_a_continuous_holistic_tokenization_with_robust_dual_capabilities_of_spee/)  
 
 ## TL;DR
 HoliTok introduces a holistic continuous speech tokenizer that compresses 48 kHz audio into a compact 25 Hz sequence of 128-dimensional continuous latents, achieving high-fidelity waveform reconstruction while resolving the representation conflict between speech generation and understanding within a shared AR+DiT backbone.

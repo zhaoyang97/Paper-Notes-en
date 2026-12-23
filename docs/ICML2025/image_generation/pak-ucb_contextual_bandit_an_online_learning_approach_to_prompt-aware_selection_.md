@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7c7baefd25518e05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/pak-ucb_contextual_bandit_an_online_learning_approach_to_prompt-aware_selection_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/pak-ucb_contextual_bandit_an_online_learning_approach_to_prompt-aware_selection_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAK-UCB Contextual Bandit: An Online Learning Approach to Prompt-Aware Selection of Generative Models and LLMs
 
 **Conference**: ICML2025  
 **arXiv**: [2410.13287](https://arxiv.org/abs/2410.13287)  
 **Code**: [github.com/yannxiaoyanhu/dgm-online-select](https://github.com/yannxiaoyanhu/dgm-online-select)  
 **Area**: Online Learning / LLM Selection  
-**Keywords**: contextual bandit, generative model selection, kernel methods, UCB, random Fourier features, prompt-aware
+**Keywords**: contextual bandit, generative model selection, kernel methods, UCB, random Fourier features, prompt-aware  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/pak-ucb_contextual_bandit_an_online_learning_approach_to_prompt-aware_selection_/](https://en.papernotes.org/ICML2025/image_generation/pak-ucb_contextual_bandit_an_online_learning_approach_to_prompt-aware_selection_/)  
 
 ## TL;DR
 

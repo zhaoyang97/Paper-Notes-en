@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 431f7f578c2a237d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuoKA: Query-Oriented KV Selection for Efficient LLM Prefill
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YS4N1YxXSM](https://openreview.net/forum?id=YS4N1YxXSM)  
 **Code**: TBD  
 **Area**: LLM Efficiency  
-**Keywords**: Sparse Attention, Chunked Prefill, KV Selection, Query Selection, Long Context Inference
+**Keywords**: Sparse Attention, Chunked Prefill, KV Selection, Query Selection, Long Context Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/](https://en.papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/)  
 
 ## TL;DR
 QuoKA proposes a training-free sparse attention method that does not depend on custom kernels. During the chunked prefill phase, it utilizes the geometric observation that "queries farther from the mean are more important" to select a few representative queries. Key KVs are then chosen for these queries using cosine similarity. This reduces attention computation to sub-quadratic complexity, achieving a 3× reduction in TTFT latency and up to ~7× attention speedup while maintaining near-lossless performance on long-context tasks.

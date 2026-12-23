@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c238763db1418a01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/distil_data-free_inversion_of_suspicious_trojan_inputs_via_latent_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/distil_data-free_inversion_of_suspicious_trojan_inputs_via_latent_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # DISTIL: Data-Free Inversion of Suspicious Trojan Inputs via Latent Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22813](https://arxiv.org/abs/2507.22813)  
 **Code**: [https://github.com/AdaptiveMotorControlLab/DISTIL](https://github.com/AdaptiveMotorControlLab/DISTIL)  
 **Area**: Object Detection / Model Security
-**Keywords**: Backdoor defense, trigger inversion, diffusion models, zero-shot detection, model security
+**Keywords**: Backdoor defense, trigger inversion, diffusion models, zero-shot detection, model security  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/distil_data-free_inversion_of_suspicious_trojan_inputs_via_latent_diffusion/](https://en.papernotes.org/ICCV2025/object_detection/distil_data-free_inversion_of_suspicious_trojan_inputs_via_latent_diffusion/)  
 
 ## TL;DR
 

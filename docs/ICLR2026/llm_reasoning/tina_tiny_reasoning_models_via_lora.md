@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db06929680ab4df5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tina: Tiny Reasoning Models via LoRA
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P2OXYO3bEe](https://openreview.net/forum?id=P2OXYO3bEe)  
 **Code**: https://github.com/shangshang-wang/Tina  
 **Area**: LLM Reasoning  
-**Keywords**: LoRA, Reinforcement Learning, GRPO, Small Model Reasoning, Cost Efficiency
+**Keywords**: LoRA, Reinforcement Learning, GRPO, Small Model Reasoning, Cost Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/](https://en.papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/)  
 
 ## TL;DR
 On a tiny 1.5B model, LoRA was used for RL (GRPO) post-training. By spending only \$9, the mathematical reasoning capability was trained to be comparable to or even better than the full-parameter SOTA of the same base model. The "Rapid Reasoning Format Adaptation" hypothesis is proposed to explain why this low-cost approach is effective.

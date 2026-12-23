@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 093bbc72e74758f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/function_encoders_a_principled_approach_to_transfer_learning_in_hilbert_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/function_encoders_a_principled_approach_to_transfer_learning_in_hilbert_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Function Encoders: A Principled Approach to Transfer Learning in Hilbert Spaces
 
 **Conference**: ICML2025  
 **arXiv**: [2501.18373](https://arxiv.org/abs/2501.18373)  
 **Code**: [tyler-ingebrand/FEtransfer](https://tyler-ingebrand.github.io/FEtransfer)  
 **Area**: Transfer Learning  
-**Keywords**: Transfer Learning, Hilbert Space, Basis Functions, Function Encoder, Least Squares
+**Keywords**: Transfer Learning, Hilbert Space, Basis Functions, Function Encoder, Least Squares  
+**Web**: [https://en.papernotes.org/ICML2025/others/function_encoders_a_principled_approach_to_transfer_learning_in_hilbert_spaces/](https://en.papernotes.org/ICML2025/others/function_encoders_a_principled_approach_to_transfer_learning_in_hilbert_spaces/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85ce7e4559edbb7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/as_eastern_powers_i_will_veto_an_investigation_of_nation-level_bias_of_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/as_eastern_powers_i_will_veto_an_investigation_of_nation-level_bias_of_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # "As Eastern Powers, I Will Veto." : An Investigation of Nation-Level Bias of Large Language Models in International Relations
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10695](https://arxiv.org/abs/2511.10695)  
 **Code**: [GitHub](https://github.com/concistency/Nation-Level_Bias)  
 **Area**: Information Retrieval
-**Keywords**: nation-level bias, international relations, UN Security Council, explicit bias, implicit bias
+**Keywords**: nation-level bias, international relations, UN Security Council, explicit bias, implicit bias  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/as_eastern_powers_i_will_veto_an_investigation_of_nation-level_bias_of_large_lan/](https://en.papernotes.org/AAAI2026/information_retrieval/as_eastern_powers_i_will_veto_an_investigation_of_nation-level_bias_of_large_lan/)  
 
 ## TL;DR
 

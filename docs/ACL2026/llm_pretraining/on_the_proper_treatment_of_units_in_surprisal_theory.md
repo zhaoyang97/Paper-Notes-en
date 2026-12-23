@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efd724897a206175
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Proper Treatment of Units in Surprisal Theory
 
 **Conference**: ACL2026  
 **arXiv**: [2604.28147](https://arxiv.org/abs/2604.28147)  
 **Code**: https://github.com/samuki/units-surprisal  
 **Area**: LLM Pre-training / Psycholinguistics / LM Evaluation  
-**Keywords**: Surprisal theory, unit inventory, finite-state transduction, eye-tracking reading time, GPT-2
+**Keywords**: Surprisal theory, unit inventory, finite-state transduction, eye-tracking reading time, GPT-2  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/](https://en.papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/)  
 
 ## TL;DR
 This paper points out that the choice of the "next unit" in surprisal theory has historically been implicitly determined by pre-trained language model tokenizers. It proposes a finite-state transduction framework that explicitly decouples model tokens, linguistic units, and experimental Regions of Interest (ROI), demonstrating on MECO eye-tracking data that different unit inventories fundamentally alter how surprisal predicts reading time.

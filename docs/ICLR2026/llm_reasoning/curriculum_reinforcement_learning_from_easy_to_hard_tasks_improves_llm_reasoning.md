@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e58ea788fc909582
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/curriculum_reinforcement_learning_from_easy_to_hard_tasks_improves_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/curriculum_reinforcement_learning_from_easy_to_hard_tasks_improves_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curriculum Reinforcement Learning from Easy to Hard Tasks Improves LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e58ea788fc909582
 **Code**: [https://github.com/divelab/E2H-Reasoning](https://github.com/divelab/E2H-Reasoning)  
 **Area**: LLM Reasoning / RL Post-training  
 **Keywords**: Curriculum Learning, Reinforcement Learning, GRPO, Reasoning, Task Scheduling, Sampling Strategy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/curriculum_reinforcement_learning_from_easy_to_hard_tasks_improves_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/curriculum_reinforcement_learning_from_easy_to_hard_tasks_improves_llm_reasoning/)  
 
 ## TL;DR
 The paper proposes **E2H Reasoner**, which decomposes training data into four difficulty levels—"trivial, easy, medium, and hard"—and utilizes a probability scheduler (Cosine or Gaussian) to smoothly shift the sampling focus from easy to hard. This approach enables small models to master complex reasoning tasks that are unsolvable zero-shot, while providing theoretical guarantees for CRL convergence and sample complexity.

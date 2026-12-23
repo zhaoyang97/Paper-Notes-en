@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3e73e398af56303
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/background_invariance_testing_according_to_semantic_proximity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/background_invariance_testing_according_to_semantic_proximity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Background Invariance Testing According to Semantic Proximity
 
 **Conference**: ICCV 2025
 **arXiv**: [2208.09286](https://arxiv.org/abs/2208.09286)  
 **Code**: [https://github.com/Zukang-Liao/background_invariance_testing](https://github.com/Zukang-Liao/background_invariance_testing)  
 **Area**: Multimodal VLM / AI Safety
-**Keywords**: background invariance testing, association ontology, semantic distance, visualization-based testing, neuron coverage
+**Keywords**: background invariance testing, association ontology, semantic distance, visualization-based testing, neuron coverage  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/background_invariance_testing_according_to_semantic_proximity/](https://en.papernotes.org/ICCV2025/multimodal_vlm/background_invariance_testing_according_to_semantic_proximity/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9afa21529d60b099
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/disaggregation_reveals_hidden_training_dynamics_the_case_of_agreement_attraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/disaggregation_reveals_hidden_training_dynamics_the_case_of_agreement_attraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disaggregation Reveals Hidden Training Dynamics: The Case of Agreement Attraction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24934](https://arxiv.org/abs/2510.24934)  
 **Code**: [GitHub](https://github.com/jmichaelov/sv-disaggregation-cognitive-interpretability)  
 **Area**: LLM Pre-training / Interpretability
-**Keywords**: Training Dynamics, Subject-Verb Agreement, Grammar Learning, Fine-Grained Analysis, Psycholinguistics
+**Keywords**: Training Dynamics, Subject-Verb Agreement, Grammar Learning, Fine-Grained Analysis, Psycholinguistics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/disaggregation_reveals_hidden_training_dynamics_the_case_of_agreement_attraction/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/disaggregation_reveals_hidden_training_dynamics_the_case_of_agreement_attraction/)  
 
 ## TL;DR
 

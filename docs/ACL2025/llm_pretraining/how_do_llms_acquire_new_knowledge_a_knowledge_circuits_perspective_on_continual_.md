@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1199c8c4dcf4210e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Do LLMs Acquire New Knowledge? A Knowledge Circuits Perspective on Continual Pre-Training
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11196](https://arxiv.org/abs/2502.11196)  
 **Code**: [GitHub](https://github.com/zjunlp/DynamicKnowledgeCircuits)  
 **Area**: LLM Pre-training / Mechanistic Interpretability  
-**Keywords**: Knowledge Circuits, Continual Pre-training, Knowledge Acquisition, Circuit Evolution, Phase Transition
+**Keywords**: Knowledge Circuits, Continual Pre-training, Knowledge Acquisition, Circuit Evolution, Phase Transition  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/](https://en.papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/)  
 
 ## TL;DR
 

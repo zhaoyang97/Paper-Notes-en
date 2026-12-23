@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68778ac9161aaa61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sci2Pol: Evaluating and Fine-tuning LLMs' "Science-to-Policy Brief" Generation Capabilities
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S6gJESWNSX](https://openreview.net/forum?id=S6gJESWNSX)  
 **Code**: https://github.com/WeiminWu2000/Sci2Pol  
 **Area**: NLP Understanding / LLM Evaluation / Datasets & Benchmarks  
-**Keywords**: Policy brief generation, Evaluation benchmark, Training corpus, LLM-as-a-judge, Supervised fine-tuning
+**Keywords**: Policy brief generation, Evaluation benchmark, Training corpus, LLM-as-a-judge, Supervised fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/](https://en.papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/)  
 
 ## TL;DR
 This paper introduces **Sci2Pol-Bench**, the first benchmark for the "generating policy briefs from scientific papers" task (decomposing the five-stage writing process into 18 tasks), and **Sci2Pol-Corpus**, a training corpus (filtering 639 high-quality "paper-brief" pairs from 5.6 million policy documents). The authors point out that BERTScore/ROUGE cannot measure the quality of briefs and instead use an LLM evaluation metric aligned with expert judgment. After fine-tuning on the corpus, Gemma-3-27B outperforms much larger models like GPT-4o and DeepSeek-V3 (671B).

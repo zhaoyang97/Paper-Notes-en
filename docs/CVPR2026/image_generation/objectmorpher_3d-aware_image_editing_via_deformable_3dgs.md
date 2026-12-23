@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a16eae5563a5b6f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/) for clean math rendering, diagrams, and cross-venue search.
+
 # ObjectMorpher: 3D-Aware Image Editing via Deformable 3DGS
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_ObjectMorpher_3D-Aware_Image_Editing_via_Deformable_3DGS_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: 3D-aware image editing, 3D Gaussian Splatting, ARAP non-rigid deformation, drag-and-drop editing, generative composition
+**Keywords**: 3D-aware image editing, 3D Gaussian Splatting, ARAP non-rigid deformation, drag-and-drop editing, generative composition  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/](https://en.papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/)  
 
 ## TL;DR
 ObjectMorpher lifts target objects from an image into editable 3D Gaussian Splatting (3DGS) representations using an image-to-3D generator. This allows users to perform physically plausible, non-rigid deformations with tight as-rigid-as-possible (ARAP) constraints by dragging sparse control points. A LoRA-finetuned composition diffusion model then seamlessly blends the modified object back into the original image, achieving high controllability, realism, and near-real-time performance ($<10$s interaction) across KID, LPIPS, SIFID, and user preference metrics.

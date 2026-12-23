@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1e6328d7a98b53c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ddt_decoupled_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ddt_decoupled_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # DDT: Decoupled Diffusion Transformer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1e6328d7a98b53c9
 **Code**: https://github.com/MCG-NJU/DDT  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Diffusion Transformer, Encoder-Decoder Decoupling, Representation Alignment, Self-Conditioning Sharing, Dynamic Programming Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ddt_decoupled_diffusion_transformer/](https://en.papernotes.org/CVPR2026/image_generation/ddt_decoupled_diffusion_transformer/)  
 
 ## TL;DR
 DDT splits the traditional "decoder-only" Diffusion Transformer into a dedicated condition encoder for semantic extraction and a dedicated velocity decoder for velocity field regression. This decouples the optimization conflict between "semantic encoding" and "high-frequency decoding." It achieves a 1.31 FID on ImageNet 256×256 in only 256 epochs (approximately 4× faster than REPA) and further accelerates inference by nearly 3× by leveraging dynamic programming to share highly similar self-conditions across adjacent steps.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 56cf427464900093
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Homaloidal parametrization for detecting critical two-view configurations
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 56cf427464900093
 **Code**: https://github.com/rakshith95/degeneracy-homoloidal  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Fundamental Matrix, Critical Configurations, Degeneracy Detection, Quadratic Transformation, Homaloidal Net  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/](https://en.papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/)  
 
 ## TL;DR
 This paper proposes a novel quadratic transformation parametrization for detecting general critical surface degeneracies in two-view configurations using the "homaloidal net of conics" from projective geometry. By solving a **linear system** with 7 image correspondences to fit the quadratic transformation and using an 8th point for verification, the method identifies degeneracies **without pre-estimating the fundamental matrix**. It achieves higher precision and approximately 200× faster performance than the only comparable method by Luong–Faugeras.

@@ -14,13 +14,17 @@ content_hash: 446dedd57e71e8a5
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cognitive Expert Language Models Better Align with the Corresponding Brain Systems
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36239](https://arxiv.org/abs/2609.36239)  
 **OpenReview**: [https://openreview.net/forum?id=MpWfEs4E4v](https://openreview.net/forum?id=MpWfEs4E4v)  
 **Area**: Interpretability  
-**Keywords**: LLM representations, brain alignment, cognitive expert models, fMRI encoding models, functional specialization
+**Keywords**: LLM representations, brain alignment, cognitive expert models, fMRI encoding models, functional specialization  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/](https://en.papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/)  
 
 ## TL;DR
 Specializing large language models into six cognitive domain experts via system prompting or LoRA fine-tuning shifts their internal representations to selectively align better with the matching functional brain systems across three fMRI datasets and three base models, while leaving whole-brain prediction accuracy largely unchanged.

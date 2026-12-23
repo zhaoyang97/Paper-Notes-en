@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 515e2947da595ed9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coded-E2LF: Coded Aperture Light Field Imaging from Events
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.22620](https://arxiv.org/abs/2602.22620)  
 **Code**: To be confirmed  
 **Area**: others (Computational Photography / Event Camera)  
-**Keywords**: light field imaging, event camera, coded aperture, deep optics, end-to-end optimization, black-first coding sequence
+**Keywords**: light field imaging, event camera, coded aperture, deep optics, end-to-end optimization, black-first coding sequence  
+**Web**: [https://en.papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/](https://en.papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/)  
 
 ## TL;DR
 

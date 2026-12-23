@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3f132fd10c1fabf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Captain Cinema: Towards Short Movie Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zlNZBxQZIC](https://openreview.net/forum?id=zlNZBxQZIC)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Short Movie Generation, Long Context, Keyframe Planning, Memory Compression, Interleaved Conditioning
+**Keywords**: Short Movie Generation, Long Context, Keyframe Planning, Memory Compression, Interleaved Conditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/](https://en.papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/)  
 
 ## TL;DR
 Captain Cinema decomposes the task of "generating a short movie" into two steps: top-down planning of a full set of keyframe storyboards, followed by bottom-up synthesis of video motion between these keyframes. It utilizes Golden Ratio Memory Compression (GoldenMem) to fit historical frames from thousands of seconds across dozens of shots into a fixed token budget, maintaining character and scene consistency over long sequences.

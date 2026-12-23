@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: da095cedcde17222
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # GoldenStart: Q-Guided Priors and Entropy Control for Distilling Flow Policies
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: da095cedcde17222
 **Code**: [https://github.com/ZhHe11/GSFlow-RL](https://github.com/ZhHe11/GSFlow-RL)  
 **Area**: reinforcement learning  
 **Keywords**: flow-matching policy, policy distillation, offline-to-online RL, Q-guided prior, entropy regularization, conditional VAE  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/](https://en.papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/)  
 
 ## TL;DR
 GoldenStart (GS-flow) enhances single-step distilled flow-matching policies by implementing two mechanisms: relocating the generated "starting noise" to high-value regions ("Golden Start") via a Q-guided conditional VAE, and transforming the deterministic actor into a controllable stochastic distribution using entropy regularization. This addresses the challenges of "precise exploitation" and "online exploration" while maintaining single-step inference speed.

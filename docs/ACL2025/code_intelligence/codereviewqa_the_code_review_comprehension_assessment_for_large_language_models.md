@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa6b001eb10862d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/codereviewqa_the_code_review_comprehension_assessment_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/codereviewqa_the_code_review_comprehension_assessment_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeReviewQA: The Code Review Comprehension Assessment for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.16167](https://arxiv.org/abs/2503.16167)  
 **Code**: [https://huggingface.co/datasets/Tomo-Melb/CodeReviewQA](https://huggingface.co/datasets/Tomo-Melb/CodeReviewQA)  
 **Area**: Code Intelligence  
-**Keywords**: Code Review, Benchmark, Multiple-Choice Probing, Data Contamination, Reasoning Decomposition
+**Keywords**: Code Review, Benchmark, Multiple-Choice Probing, Data Contamination, Reasoning Decomposition  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/codereviewqa_the_code_review_comprehension_assessment_for_large_language_models/](https://en.papernotes.org/ACL2025/code_intelligence/codereviewqa_the_code_review_comprehension_assessment_for_large_language_models/)  
 
 ## TL;DR
 The CodeReviewQA benchmark is proposed, decomposing the Automated Code Refinement (ACR) task into three intermediate reasoning steps: Change Type Recognition (CTR), Change Localization (CL), and Solution Identification (SI). Each step is formulated as a multiple-choice question-answering (MCQA) probe with different difficulty levels. Evaluated with 72 LLMs on 900 human-verified, high-quality samples (across 9 languages), it reveals specific weaknesses of models in code review comprehension.

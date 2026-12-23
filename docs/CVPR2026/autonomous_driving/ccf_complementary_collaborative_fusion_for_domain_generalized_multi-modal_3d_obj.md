@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6982a1f9b29cd8c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/ccf_complementary_collaborative_fusion_for_domain_generalized_multi-modal_3d_obj/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/ccf_complementary_collaborative_fusion_for_domain_generalized_multi-modal_3d_obj/) for clean math rendering, diagrams, and cross-venue search.
+
 # CCF: Complementary Collaborative Fusion for Domain Generalized Multi-Modal 3D Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23276](https://arxiv.org/abs/2603.23276)  
 **Code**: [GitHub](https://github.com/IMPL-Lab/CCF.git)  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-modal 3D detection, Domain Generalization, Modal Imbalance, LiDAR-Camera Fusion, Cross-domain Robustness
+**Keywords**: Multi-modal 3D detection, Domain Generalization, Modal Imbalance, LiDAR-Camera Fusion, Cross-domain Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/ccf_complementary_collaborative_fusion_for_domain_generalized_multi-modal_3d_obj/](https://en.papernotes.org/CVPR2026/autonomous_driving/ccf_complementary_collaborative_fusion_for_domain_generalized_multi-modal_3d_obj/)  
 
 ## TL;DR
 

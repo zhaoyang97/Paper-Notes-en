@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a38110d4619a44d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/generative_visual_code_mobile_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/generative_visual_code_mobile_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Visual Code Mobile World Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01576](https://arxiv.org/abs/2602.01576)  
 **Code**: Yes (Project Page, Code, gWorld 8B/32B weights, and MWMBench provided)  
 **Area**: LLM Agent / Multimodal VLM / Mobile GUI World Model  
-**Keywords**: Mobile GUI World Model, Renderable Code Generation, VLM Post-training, Cross-modal Re-labeling, Look-ahead Reasoning
+**Keywords**: Mobile GUI World Model, Renderable Code Generation, VLM Post-training, Cross-modal Re-labeling, Look-ahead Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/generative_visual_code_mobile_world_models/](https://en.papernotes.org/ICML2026/image_generation/generative_visual_code_mobile_world_models/)  
 
 ## TL;DR
 The authors reformulate mobile GUI world modeling into a new paradigm where "VLMs generate renderable web code." They propose an automated data synthesis pipeline that rewrites policy trajectories into (image state, action) $\rightarrow$ (reasoning chain, next-state code) training samples. The resulting gWorld-8B/32B models achieve SOTA across six in/out-of-distribution benchmarks, improving baseline instruction accuracy by 27–46 percentage points and reducing rendering failure rates to $<1\%$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b13d98ba510d21a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/start_small_think_big_curriculum-based_relative_policy_optimization_for_visual_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/start_small_think_big_curriculum-based_relative_policy_optimization_for_visual_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Start Small, Think Big: Curriculum-based Relative Policy Optimization for Visual Grounding
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13924](https://arxiv.org/abs/2511.13924)  
 **Code**: [github.com/qyoung-yan/CuRPO](https://github.com/qyoung-yan/CuRPO)  
 **Area**: Reinforcement Learning
-**Keywords**: Visual Grounding, Curriculum Learning, GRPO, Chain-of-Thought, Vision-Language Models
+**Keywords**: Visual Grounding, Curriculum Learning, GRPO, Chain-of-Thought, Vision-Language Models  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/start_small_think_big_curriculum-based_relative_policy_optimization_for_visual_g/](https://en.papernotes.org/AAAI2026/reinforcement_learning/start_small_think_big_curriculum-based_relative_policy_optimization_for_visual_g/)  
 
 ## TL;DR
 

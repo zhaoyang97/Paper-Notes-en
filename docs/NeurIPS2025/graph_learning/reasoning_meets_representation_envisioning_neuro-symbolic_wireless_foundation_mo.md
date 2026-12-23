@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe1febb46575ba55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/reasoning_meets_representation_envisioning_neuro-symbolic_wireless_foundation_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/reasoning_meets_representation_envisioning_neuro-symbolic_wireless_foundation_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Meets Representation: Envisioning Neuro-Symbolic Wireless Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.16369](https://arxiv.org/abs/2511.16369)  
 **Code**: None  
 **Area**: Neuro-Symbolic AI / Wireless Communications
-**Keywords**: Neuro-Symbolic AI, Wireless Foundation Models, Knowledge Graphs, Differentiable Logic, 6G
+**Keywords**: Neuro-Symbolic AI, Wireless Foundation Models, Knowledge Graphs, Differentiable Logic, 6G  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/reasoning_meets_representation_envisioning_neuro-symbolic_wireless_foundation_mo/](https://en.papernotes.org/NeurIPS2025/graph_learning/reasoning_meets_representation_envisioning_neuro-symbolic_wireless_foundation_mo/)  
 
 ## TL;DR
 

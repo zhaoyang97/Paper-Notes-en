@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 077048059f66d9ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are We in the AI-Generated Text World Already? Quantifying and Monitoring AIGT on Social Media
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 077048059f66d9ab
 **Code**: [https://github.com/TrustAIRLab/AIGT_on_Social_Media](https://github.com/TrustAIRLab/AIGT_on_Social_Media)  
 **Area**: AIGC Detection  
 **Keywords**: AI-Generated Text, Social Media Monitoring, Text Detection, Longitudinal Analysis, Platform Differences  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/](https://en.papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/)  
 
 ## TL;DR
 This work offers the first large-scale quantification of the changing proportion of AI-Generated Text (AIGT) on social media. By collecting 2.4 million posts across Medium, Quora, and Reddit, constructing the AIGTBench dataset, and training the optimal detector OSM-Det, the study reveals that the AIGT proportion on Medium and Quora zoomed from ~2% to ~37-39% between 2022 and 2024, whereas Reddit's proportion only increased from 1.3% to 2.5%.

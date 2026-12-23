@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 484b718bc8e05841
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/gapo_preferential_prompt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/gapo_preferential_prompt/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAPO: Learning Preferential Prompt through Generative Adversarial Policy Optimization
 
 **Conference**: ACL 2025 (Long Paper)  
@@ -22,6 +25,7 @@ content_hash: 484b718bc8e05841
 **Code**: [https://github.com/MikeGu721/GAPO](https://github.com/MikeGu721/GAPO)  
 **Area**: LLM/NLP  
 **Keywords**: Preferential Prompt, GAN, PPO, Encoder-only Reward Model, Constraint Following  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/gapo_preferential_prompt/](https://en.papernotes.org/ACL2025/llm_nlp/gapo_preferential_prompt/)  
 
 ## TL;DR
 

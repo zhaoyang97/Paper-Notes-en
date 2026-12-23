@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35cefbb3412d13b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/eta_inversion_designing_an_optimal_eta_function_for_diffusion-based_real_image_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/eta_inversion_designing_an_optimal_eta_function_for_diffusion-based_real_image_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eta Inversion: Designing an Optimal Eta Function for Diffusion-based Real Image Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.09468](https://arxiv.org/abs/2403.09468)  
 **Code**: Available  
 **Area**: Image Generation  
-**Keywords**: Diffusion Inversion, Image Editing, DDIM Sampling, Eta Function, Real Image Editing
+**Keywords**: Diffusion Inversion, Image Editing, DDIM Sampling, Eta Function, Real Image Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/eta_inversion_designing_an_optimal_eta_function_for_diffusion-based_real_image_e/](https://en.papernotes.org/ECCV2024/image_generation/eta_inversion_designing_an_optimal_eta_function_for_diffusion-based_real_image_e/)  
 
 ## TL;DR
 

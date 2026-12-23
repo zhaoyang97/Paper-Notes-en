@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2b962f11033cab1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weight Weaving: Parameter Pooling for Data-Free Model Merging
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.13921](https://arxiv.org/abs/2510.13921)  
 **Code**: [https://github.com/VirtualSpaceman/weight_weaving](https://github.com/VirtualSpaceman/weight_weaving)  
 **Area**: Other
-**Keywords**: model merging, data-free, scaling factor, parameter pooling, task vectors
+**Keywords**: model merging, data-free, scaling factor, parameter pooling, task vectors  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/](https://en.papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/)  
 
 ## TL;DR
 This paper proposes Weight Weaving, a plug-and-play data-free model merging enhancement method that eliminates the dependency on evaluation data by pooling model parameters (e.g., via averaging or random selection) over the scaling factor search space. Across three scenarios — multi-task learning, continual learning, and domain generalization — the method achieves an average accuracy improvement of up to 15.9 percentage points.

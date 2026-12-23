@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d150a24139b4aa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Regression-based Training of Normalizing Flows for Boltzmann Generators
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ctdnzPxDI3](https://openreview.net/forum?id=ctdnzPxDI3)  
 **Code**: https://github.com/danyalrehman/RegFlow  
 **Area**: Scientific Computing / Molecular Sampling / Normalizing Flows / Boltzmann Generator  
-**Keywords**: Normalizing Flows, Regression-based Training, Boltzmann Generator, Optimal Transport, reflow
+**Keywords**: Normalizing Flows, Regression-based Training, Boltzmann Generator, Optimal Transport, reflow  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/](https://en.papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/)  
 
 ## TL;DR
 This paper proposes REGFLOW, which replaces the classic Maximum Likelihood Estimation (MLE) training typically used for Normalizing Flows (NF) with a simple $\ell_2$ regression objective. By allowing the NF to directly fit noise-data pairs from "known invertible mappings" provided by reflow (pre-trained CNF) or Optimal Transport, REGFLOW bypasses the numerical instability and Jacobian overhead of MLE. For molecular conformational equilibrium sampling, it maintains "one-step sampling + exact likelihood" while significantly outperforming the same NF architectures trained via MLE.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed9dc9517b4628dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is That Your Final Answer? Test-Time Scaling Improves Selective Question Answering
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13962](https://arxiv.org/abs/2502.13962)  
 **Code**: [https://github.com/wjurayj/final_answer](https://github.com/wjurayj/final_answer)  
 **Area**: LLM Inference  
-**Keywords**: Test-time scaling, selective question answering, confidence calibration, compute budget, abstention
+**Keywords**: Test-time scaling, selective question answering, confidence calibration, compute budget, abstention  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/](https://en.papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/)  
 
 ## TL;DR
 This paper presents the first evaluation of test-time scaling models (DeepSeek R1, S1) in selective question answering scenarios (where abstaining from answering is allowed). It finds that increasing test-time compute not only improves accuracy but also enhances the model's confidence in correct answers. The authors propose a selection function based on a confidence threshold and a "Jeopardy Odds" utility function to evaluate test-time scaling performance under non-zero penalties for incorrect answers.

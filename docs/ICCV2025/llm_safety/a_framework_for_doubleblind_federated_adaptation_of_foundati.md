@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 13f3c786c1230c9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Framework for Double-Blind Federated Adaptation of Foundation Models
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: 13f3c786c1230c9c
 **Code**: [https://github.com/tnurbek/blindfed](https://github.com/tnurbek/blindfed)  
 **Authors**: Nurbek Tastan (MBZUAI), Karthik Nandakumar (MBZUAI / MSU)
 **Area**: Safety  
-**Keywords**: double-blind federated learning, fully homomorphic encryption, split learning, foundation model adaptation, privacy preservation
+**Keywords**: double-blind federated learning, fully homomorphic encryption, split learning, foundation model adaptation, privacy preservation  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/](https://en.papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/)  
 
 ## TL;DR
 BlindFed proposes a double-blind federated foundation model adaptation framework combining FHE-friendly architectural redesign (polynomial approximation of nonlinear operations), a two-stage split learning protocol (offline knowledge distillation + online encrypted inference), and privacy enhancements (sample permutation + random block sampling), achieving adaptation accuracy close to LoRA under the constraint that the data owner cannot observe the model and the model owner cannot observe the data.

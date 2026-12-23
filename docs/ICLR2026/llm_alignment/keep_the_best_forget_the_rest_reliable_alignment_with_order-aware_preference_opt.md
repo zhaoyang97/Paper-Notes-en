@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e635c0abeeab5816
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Keep the Best, Forget the Rest: Reliable Alignment with Order-Aware Preference Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e635c0abeeab5816
 **Code**: [https://github.com/pxyWaterMoon/rappo](https://github.com/pxyWaterMoon/rappo)  
 **Area**: LLM Alignment / Preference Optimization  
 **Keywords**: DPO, Preference Optimization, Reference Policy, Sample Selection, Generalization Bound, RLHF  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/](https://en.papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/)  
 
 ## TL;DR
 RAPPO uses the reference policy to assign "credibility" scores to samples within each batch, temporarily excluding high-loss preference pairs where the reference model itself is misaligned and the samples are the hardest to learn. By modifying DPO with just a few lines of code, it consistently outperforms baselines like SimPO/DPO in sentiment, detoxification, summarization, and safety alignment, while providing a tighter generalization bound.

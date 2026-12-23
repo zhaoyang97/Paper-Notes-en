@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c9421b3f2d3400b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/unlocking_generalization_power_in_lidar_point_cloud_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/unlocking_generalization_power_in_lidar_point_cloud_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Generalization Power in LiDAR Point Cloud Registration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10149](https://arxiv.org/abs/2503.10149)  
 **Code**: [GitHub](https://github.com/peakpang/UGP)  
 **Area**: Autonomous Driving  
-**Keywords**: point cloud registration, cross-range generalization, cross-dataset generalization, self-attention, BEV features
+**Keywords**: point cloud registration, cross-range generalization, cross-dataset generalization, self-attention, BEV features  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/unlocking_generalization_power_in_lidar_point_cloud_registration/](https://en.papernotes.org/CVPR2025/autonomous_driving/unlocking_generalization_power_in_lidar_point_cloud_registration/)  
 
 ## TL;DR
 

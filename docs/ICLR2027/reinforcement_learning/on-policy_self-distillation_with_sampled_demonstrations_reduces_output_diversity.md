@@ -14,13 +14,17 @@ content_hash: 76fe108342abe960
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/) for clean math rendering, diagrams, and cross-venue search.
+
 # On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.26091](https://arxiv.org/abs/2606.26091)  
 **OpenReview**: [https://openreview.net/forum?id=YrFQfNdCBC](https://openreview.net/forum?id=YrFQfNdCBC)  
 **Area**: Reinforcement Learning  
-**Keywords**: on-policy self-distillation, output diversity collapse, pointwise conditional mutual information, GRPO, pass@k scaling
+**Keywords**: on-policy self-distillation, output diversity collapse, pointwise conditional mutual information, GRPO, pass@k scaling  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/](https://en.papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/)  
 
 ## TL;DR
 This paper proves theoretically and demonstrates empirically that on-policy self-distillation with sampled demonstrations (SDSD) achieves strong pass@1 accuracy at the cost of collapsing functional and semantic diversity, because its optimal policy tilts the base distribution by expected pointwise conditional mutual information (PCMI) rather than uniform task reward, flattening pass@k curves and failing on out-of-distribution tasks that require diverse strategies.

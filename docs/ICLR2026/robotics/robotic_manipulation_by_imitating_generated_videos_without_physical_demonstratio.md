@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6226cdee88729933
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 6226cdee88729933
 **Paper**: [Project Page rigvid-robot.github.io](https://rigvid-robot.github.io/)  
 **Code**: See project page  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Robotic Manipulation, Video Generation, Imitation Learning, 6D Pose Tracking, Zero-shot demonstration
+**Keywords**: Robotic Manipulation, Video Generation, Imitation Learning, 6D Pose Tracking, Zero-shot demonstration  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/](https://en.papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/)  
 
 ## TL;DR
 RIGVid enables robots to perform manipulation tasks such as pouring water and sweeping trash using only "AI-generated videos." Given a language instruction and a scene image, the method uses a video diffusion model to generate demonstration videos, filters failed generations with a VLM, tracks 6D pose trajectories of objects from the video, and retargets them for execution by a robotic arm. This process requires no real demonstrations or robot training data, achieving performance comparable to real human demonstration videos.

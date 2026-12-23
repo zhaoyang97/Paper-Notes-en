@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d124d21247a18178
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/mess_dynamically_learned_inference-time_llm_routing_in_model_zoos_with_service_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/mess_dynamically_learned_inference-time_llm_routing_in_model_zoos_with_service_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # MESS+: Dynamically Learned Inference-Time LLM Routing in Model Zoos with Service Level Guarantees
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19947](https://arxiv.org/abs/2505.19947)  
 **Code**: [GitHub](https://github.com/laminair/mess-plus)  
 **Area**: Optimization
-**Keywords**: Cost Optimization, LLM Routing, Virtual Queue, SLA Guarantee, Online Learning
+**Keywords**: Cost Optimization, LLM Routing, Virtual Queue, SLA Guarantee, Online Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/mess_dynamically_learned_inference-time_llm_routing_in_model_zoos_with_service_l/](https://en.papernotes.org/NeurIPS2025/optimization/mess_dynamically_learned_inference-time_llm_routing_in_model_zoos_with_service_l/)  
 
 ## TL;DR
 

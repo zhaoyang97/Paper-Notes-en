@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3317793e73f7974
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00903](https://arxiv.org/abs/2603.00903)  
 **Code**: [GitHub](https://github.com/datake/FAME)  
 **Area**: Reinforcement Learning  
-**Keywords**: continual RL, catastrophic forgetting, knowledge transfer, dual-learner, meta learning
+**Keywords**: continual RL, catastrophic forgetting, knowledge transfer, dual-learner, meta learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/)  
 
 ## TL;DR
 

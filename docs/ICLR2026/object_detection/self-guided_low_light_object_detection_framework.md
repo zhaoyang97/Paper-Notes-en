@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 166d1cba530418b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/self-guided_low_light_object_detection_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/self-guided_low_light_object_detection_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Guided Low Light Object Detection Framework
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MGgAJ8yy2D](https://openreview.net/forum?id=MGgAJ8yy2D)  
 **Code**: https://github.com/gw-shin/SGLDet  
 **Area**: Object Detection / Low-Light Object Detection  
-**Keywords**: Low-Light Object Detection, Self-Guided Supervision, Image Enhancement, Image Denoising, Fourier Fusion
+**Keywords**: Low-Light Object Detection, Self-Guided Supervision, Image Enhancement, Image Denoising, Fourier Fusion  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/self-guided_low_light_object_detection_framework/](https://en.papernotes.org/ICLR2026/object_detection/self-guided_low_light_object_detection_framework/)  
 
 ## TL;DR
 

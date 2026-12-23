@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67e4bee7f353b807
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distillation Dynamics: Towards Understanding Feature-Based Distillation in Vision Transformers
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06848](https://arxiv.org/abs/2511.06848)  
 **Code**: [GitHub](https://github.com/thy960112/Distillation-Dynamics)  
 **Area**: Video Understanding
-**Keywords**: Knowledge Distillation, Vision Transformer, Spectral Analysis, Information Bottleneck, Negative Transfer
+**Keywords**: Knowledge Distillation, Vision Transformer, Spectral Analysis, Information Bottleneck, Negative Transfer  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/](https://en.papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/)  
 
 ## TL;DR
 

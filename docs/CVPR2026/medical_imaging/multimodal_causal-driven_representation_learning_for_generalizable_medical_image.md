@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 920f8666db57354d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Causality-Driven Representation Learning for Generalizable Medical Image Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.05008](https://arxiv.org/abs/2508.05008)  
 **Code**: None  
 **Area**: Medical Imaging / Domain Generalization / Multimodal VLM  
-**Keywords**: Causal Intervention, Confounder Dictionary, Domain Generalization, CLIP, Endoscopic Segmentation
+**Keywords**: Causal Intervention, Confounder Dictionary, Domain Generalization, CLIP, Endoscopic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/](https://en.papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/)  
 
 ## TL;DR
 To address domain drift caused by differences in equipment, lighting, and imaging modalities in medical images, this paper explicitly models these differences as "confounders." By constructing a confounder dictionary using CLIP text prompts and performing causal intervention through backdoor adjustment, the method improves the cross-domain average mDice by 2.0% over the strongest baseline in endoscopic segmentation.

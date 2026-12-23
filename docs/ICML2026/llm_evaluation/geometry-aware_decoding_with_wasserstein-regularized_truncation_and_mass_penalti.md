@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c86ab6e4300abd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/geometry-aware_decoding_with_wasserstein-regularized_truncation_and_mass_penalti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/geometry-aware_decoding_with_wasserstein-regularized_truncation_and_mass_penalti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Top-W: Geometry-Aware Decoding with Wasserstein-Regularized Truncation and Mass Penalties for LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.10346](https://arxiv.org/abs/2602.10346)  
 **Code**: https://github.com/arashgholami/top-w-decoding (Available)  
 **Area**: LLM Decoding / Evaluation / Runtime Control  
-**Keywords**: Truncated Decoding, Wasserstein Distance, Token Embedding Geometry, Entropy Constraint, High-Temperature Robustness
+**Keywords**: Truncated Decoding, Wasserstein Distance, Token Embedding Geometry, Entropy Constraint, High-Temperature Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/geometry-aware_decoding_with_wasserstein-regularized_truncation_and_mass_penalti/](https://en.papernotes.org/ICML2026/llm_evaluation/geometry-aware_decoding_with_wasserstein-regularized_truncation_and_mass_penalti/)  
 
 ## TL;DR
 Top-W formulates next-token truncation as a minimization problem of "Wasserstein-Entropy-Mass" that incorporates token embedding geometry. It theoretically proves that the optimal solution is either a single token or a prefix sorted by $f(i)+\lambda\log p_i$. The engineering implementation entails an $O(n\log n)$ scan. It outperforms baselines in the majority of 15 (T, model) combinations across GSM8K, GPQA, AlpacaEval, and MT-Bench; notably, it yields a Gain of up to 33.7% over Top-H on GSM8K under high temperatures.

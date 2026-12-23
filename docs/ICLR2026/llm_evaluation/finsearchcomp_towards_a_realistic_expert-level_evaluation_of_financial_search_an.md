@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0eb72a9ba7a5b6ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0eb72a9ba7a5b6ca
 **Code**: GitHub / HuggingFace open-sourced (provided in the paper)  
 **Area**: LLM Evaluation / Financial Search Agent Benchmark  
 **Keywords**: Financial Search, Agent Evaluation, Time-sensitive Data, End-to-end Agent, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/](https://en.papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/)  
 
 ## TL;DR
 FinSearchComp is the first fully open-source, end-to-end open-domain financial search and reasoning agent benchmark. It comprises 635 analyst tasks across Global and Greater China markets annotated by 70 financial experts. Evaluations of 21 models reveal that the strongest, Grok 4 (web), still lags behind human experts by 6.1 percentage points.

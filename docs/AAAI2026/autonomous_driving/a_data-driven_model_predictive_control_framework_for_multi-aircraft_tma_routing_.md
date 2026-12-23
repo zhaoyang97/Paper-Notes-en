@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 57ae28d2c86fd218
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/a_data-driven_model_predictive_control_framework_for_multi-aircraft_tma_routing_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/a_data-driven_model_predictive_control_framework_for_multi-aircraft_tma_routing_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Data-Driven Model Predictive Control Framework for Multi-Aircraft TMA Routing Under Travel Time Uncertainty
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19452](https://arxiv.org/abs/2511.19452)  
 **Area**: Air Traffic Management / Terminal Maneuvering Area Route Planning
-**Keywords**: TMA operations, STAR route planning, travel time uncertainty, model predictive control, MILP
+**Keywords**: TMA operations, STAR route planning, travel time uncertainty, model predictive control, MILP  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/a_data-driven_model_predictive_control_framework_for_multi-aircraft_tma_routing_/](https://en.papernotes.org/AAAI2026/autonomous_driving/a_data-driven_model_predictive_control_framework_for_multi-aircraft_tma_routing_/)  
 
 ## TL;DR
 

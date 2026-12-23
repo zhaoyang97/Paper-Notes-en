@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0993baecc3eee03c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/rethinking_temporal_fusion_with_a_unified_gradient_descent_view_for_3d_semantic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/rethinking_temporal_fusion_with_a_unified_gradient_descent_view_for_3d_semantic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDFusion: Rethinking Temporal Fusion with a Unified Gradient Descent View for 3D Semantic Occupancy Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16718](https://arxiv.org/abs/2411.16718)  
 **Code**: [https://cdb342.github.io/GDFusion](https://cdb342.github.io/GDFusion)  
 **Area**: Autonomous Driving / 3D Occupancy Prediction  
-**Keywords**: Temporal Fusion, Gradient Descent, RNN Re-interpretation, 3D Semantic Occupancy, Memory-efficient
+**Keywords**: Temporal Fusion, Gradient Descent, RNN Re-interpretation, 3D Semantic Occupancy, Memory-efficient  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/rethinking_temporal_fusion_with_a_unified_gradient_descent_view_for_3d_semantic_/](https://en.papernotes.org/CVPR2025/autonomous_driving/rethinking_temporal_fusion_with_a_unified_gradient_descent_view_for_3d_semantic_/)  
 
 ## TL;DR
 

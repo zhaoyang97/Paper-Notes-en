@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d123ea3d87a5867d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/ibisagent_reinforcing_pixel-level_visual_reasoning_in_mllms_for_universal_biomed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/ibisagent_reinforcing_pixel-level_visual_reasoning_in_mllms_for_universal_biomed/) for clean math rendering, diagrams, and cross-venue search.
+
 # IBISAgent: Reinforcing Pixel-Level Visual Reasoning in MLLMs for Universal Biomedical Object Referring and Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_IBISAgent_Reinforcing_Pixel-Level_Visual_Reasoning_in_MLLMs_for_Universal_Biomedical_CVPR_2026_paper.html)  
 **Code**: https://github.com/Yankai96/IBISAgent  
 **Area**: Medical Imaging / Multimodal Agents / Pixel-level Reasoning Segmentation  
-**Keywords**: Biomedical Segmentation, MLLM Agent, Multi-step Reasoning, Interactive Segmentation, Reinforcement Learning
+**Keywords**: Biomedical Segmentation, MLLM Agent, Multi-step Reasoning, Interactive Segmentation, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/ibisagent_reinforcing_pixel-level_visual_reasoning_in_mllms_for_universal_biomed/](https://en.papernotes.org/CVPR2026/medical_imaging/ibisagent_reinforcing_pixel-level_visual_reasoning_in_mllms_for_universal_biomed/)  
 
 ## TL;DR
 Addressing the issues where existing medical MLLM segmentation relies on joint fine-tuning of implicit `<SEG>` tokens and external pixel decoders (prone to catastrophic forgetting, poor cross-domain performance, and restricted to a single forward pass), IBISAgent reformulates segmentation as a multi-step Markov Decision Process (MDP) of "think $\rightarrow$ click action $\rightarrow$ call segmentation tool $\rightarrow$ observe mask." By training Qwen2.5-VL-7B with cold-start SFT and agentic RL (fine-grained rule rewards) without changing the architecture, it enables iterative mask refinement. It significantly outperforms closed-source and open-source SOTA on multiple in-domain and out-of-domain biomedical segmentation benchmarks (In-domain IoU 85.58 vs. 50.74 for the second best).

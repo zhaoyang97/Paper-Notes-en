@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a58e79646e542ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/advchain_adversarial_chain-of-thought_tuning_for_robust_safety_alignment_of_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/advchain_adversarial_chain-of-thought_tuning_for_robust_safety_alignment_of_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdvChain: Adversarial Chain-of-Thought Tuning for Robust Safety Alignment of Large Reasoning Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mIe17L3kWn](https://openreview.net/forum?id=mIe17L3kWn)  
 **Code**: To be confirmed  
 **Area**: Alignment & Safety / Safety Alignment for Large Reasoning Models  
-**Keywords**: Safety Alignment, Large Reasoning Models, Chain-of-Thought, Self-Correction, Adversarial Fine-tuning
+**Keywords**: Safety Alignment, Large Reasoning Models, Chain-of-Thought, Self-Correction, Adversarial Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/advchain_adversarial_chain-of-thought_tuning_for_robust_safety_alignment_of_larg/](https://en.papernotes.org/ICLR2026/llm_safety/advchain_adversarial_chain-of-thought_tuning_for_robust_safety_alignment_of_larg/)  
 
 ## TL;DR
 Aiming at the "Snowball Effect" in Large Reasoning Models (LRMs) where small deviations in the Chain-of-Thought (CoT) are progressively amplified—leading to either a slide from safety analysis into harmful compliance or from helpfulness into over-refusal—this paper proposes AdvChain. By constructing adversarial CoT samples featuring "Temptation-Correction" and "Hesitation-Correction" (intentionally introducing errors and then correcting them) to fine-tune the model, it teaches the model dynamic self-correction. With only 1k data samples, AdvChain reduces the Attack Success Rate (ASR) of jailbreaks and CoT-hijacking to levels comparable to RealSafe-R1 (trained on 15× more data) while significantly reducing over-refusal without damaging math or code reasoning capabilities.

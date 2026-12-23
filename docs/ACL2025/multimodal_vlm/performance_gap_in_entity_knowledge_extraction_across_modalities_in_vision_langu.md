@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3c47a7a105cc6cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/performance_gap_in_entity_knowledge_extraction_across_modalities_in_vision_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/performance_gap_in_entity_knowledge_extraction_across_modalities_in_vision_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Performance Gap in Entity Knowledge Extraction Across Modalities in Vision Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.14133](https://arxiv.org/abs/2412.14133)  
 **Code**: Yes (POPVQA dataset and experimental code)  
 **Area**: Multimodal / Vision-Language Models  
-**Keywords**: VLM, Entity Knowledge Extraction, Cross-Modal Gap, Mechanistic Interpretability, POPVQA
+**Keywords**: VLM, Entity Knowledge Extraction, Cross-Modal Gap, Mechanistic Interpretability, POPVQA  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/performance_gap_in_entity_knowledge_extraction_across_modalities_in_vision_langu/](https://en.papernotes.org/ACL2025/multimodal_vlm/performance_gap_in_entity_knowledge_extraction_across_modalities_in_vision_langu/)  
 
 ## TL;DR
 

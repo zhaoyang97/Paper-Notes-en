@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0f749bf2d8291c4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/scapo_self-supervised_category-level_articulated_pose_estimation_from_a_single_3/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/scapo_self-supervised_category-level_articulated_pose_estimation_from_a_single_3/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCAPO: Self-Supervised Category-Level Articulated Pose Estimation from a Single 3D Observation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0f749bf2d8291c4c
 **Code**: https://lulusindazc.github.io/SCAPOproject/  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Articulated Objects, Category-Level Pose Estimation, Self-Supervision, SE(3) Equivariance, Blend Skinning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/scapo_self-supervised_category-level_articulated_pose_estimation_from_a_single_3/](https://en.papernotes.org/CVPR2026/3d_understanding/scapo_self-supervised_category-level_articulated_pose_estimation_from_a_single_3/)  
 
 ## TL;DR
 SCAPO utilizes an SE(3) equivariant autoencoder to align articulated objects in arbitrary poses (e.g., laptops, drawers, safes) to a shared canonical space. It then employs "articulation-aware blend skinning" to simultaneously regress part segmentation and joint axes/pivots/states. The entire pipeline is trained via self-supervision through cycle reconstruction and cross-space alignment without any annotations, CAD templates, or multi-frame inputs, outperforming all self-supervised baselines on both synthetic and real-world data.

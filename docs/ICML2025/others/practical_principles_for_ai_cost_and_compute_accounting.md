@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f28106a192be103c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/practical_principles_for_ai_cost_and_compute_accounting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/practical_principles_for_ai_cost_and_compute_accounting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Practical Principles for AI Cost and Compute Accounting
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.15873](https://arxiv.org/abs/2502.15873)  
 **Code**: None  
 **Area**: AI Governance / Policy  
-**Keywords**: Compute Auditing, AI Regulation, Compute Thresholds, Distillation Loophole, Cost Accounting
+**Keywords**: Compute Auditing, AI Regulation, Compute Thresholds, Distillation Loophole, Cost Accounting  
+**Web**: [https://en.papernotes.org/ICML2025/others/practical_principles_for_ai_cost_and_compute_accounting/](https://en.papernotes.org/ICML2025/others/practical_principles_for_ai_cost_and_compute_accounting/)  
 
 ## TL;DR
 

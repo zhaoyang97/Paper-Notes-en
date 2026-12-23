@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bd7c14c9a86ffe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/lirec-net_a_target-free_and_learning-based_network_for_lidar_rgb_and_event_calib/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/lirec-net_a_target-free_and_learning-based_network_for_lidar_rgb_and_event_calib/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiREC-Net: A Target-Free and Learning-Based Network for LiDAR, RGB, and Event Calibration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21754](https://arxiv.org/abs/2602.21754)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-sensor calibration, Target-free calibration, Tri-modal fusion, Event camera, Extrinsic estimation
+**Keywords**: Multi-sensor calibration, Target-free calibration, Tri-modal fusion, Event camera, Extrinsic estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/lirec-net_a_target-free_and_learning-based_network_for_lidar_rgb_and_event_calib/](https://en.papernotes.org/CVPR2026/autonomous_driving/lirec-net_a_target-free_and_learning-based_network_for_lidar_rgb_and_event_calib/)  
 
 ## TL;DR
 

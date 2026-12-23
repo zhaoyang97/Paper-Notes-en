@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bec3dd68fd3de479
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focus and Dilution: The Multi-stage Learning Process of Attention
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.01199](https://arxiv.org/abs/2605.01199)  
 **Code**: None  
 **Area**: LLM Pre-training / Transformer Training Dynamics  
-**Keywords**: Attention Training Dynamics, Focus-Dilution Cycle, Condensation Phenomenon, Markovian Data, Saddle-point Linearization
+**Keywords**: Attention Training Dynamics, Focus-Dilution Cycle, Condensation Phenomenon, Markovian Data, Saddle-point Linearization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/](https://en.papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/)  
 
 ## TL;DR
 By performing phased linearization of gradient flow around a series of critical points in a simplified setting where a single-layer Transformer learns Markovian data, this paper reveals and rigorously characterizes the recurring "focus–dilution" cycles in attention training, observing consistent phenomena on WikiText and TinyStories.

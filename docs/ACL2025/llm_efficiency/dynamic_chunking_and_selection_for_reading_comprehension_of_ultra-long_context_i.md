@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33ea13858d4205e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/dynamic_chunking_and_selection_for_reading_comprehension_of_ultra-long_context_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/dynamic_chunking_and_selection_for_reading_comprehension_of_ultra-long_context_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Chunking and Selection for Reading Comprehension of Ultra-Long Context in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00773](https://arxiv.org/abs/2506.00773)  
 **Code**: [GitHub](https://github.com/ECNU-Text-Computing/DCS)  
 **Area**: LLM Efficiency  
-**Keywords**: long-context QA, dynamic chunking, chunk selection, reading comprehension, semantic segmentation
+**Keywords**: long-context QA, dynamic chunking, chunk selection, reading comprehension, semantic segmentation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/dynamic_chunking_and_selection_for_reading_comprehension_of_ultra-long_context_i/](https://en.papernotes.org/ACL2025/llm_efficiency/dynamic_chunking_and_selection_for_reading_comprehension_of_ultra-long_context_i/)  
 
 ## TL;DR
 

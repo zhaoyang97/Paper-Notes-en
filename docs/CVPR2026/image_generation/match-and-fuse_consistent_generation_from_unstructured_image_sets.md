@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 0e9ab1587bc2301e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Match-and-Fuse: Consistent Generation from Unstructured Image Sets
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22287](https://arxiv.org/abs/2511.22287)  
 **Area**: Image Generation / Consistent Generation  
-**Keywords**: Set-to-set generation, cross-image consistency, diffusion models, feature fusion, correspondence, training-free, zero-shot
+**Keywords**: Set-to-set generation, cross-image consistency, diffusion models, feature fusion, correspondence, training-free, zero-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/](https://en.papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/)  
 
 ## TL;DR
 Match-and-Fuse is proposed as the first training-free consistent generation method for unstructured image sets. By constructing a pairwise consistency graph with images as nodes and image pairs as edges, it manipulates internal features during diffusion inference through Multi-view Feature Fusion (MFF) and feature guidance to achieve set-level cross-image consistency. It achieves a DINO-MatchSim of 0.80, significantly outperforming all baselines.

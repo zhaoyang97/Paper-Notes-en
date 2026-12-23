@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: ae2dca75938259c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: ae2dca75938259c9
 **Paper**: [https://arxiv.org/abs/2605.21605](https://arxiv.org/abs/2605.21605)  
 **Code**: [https://ephemeral182.github.io/GenEvolve/](https://ephemeral182.github.io/GenEvolve/)  
 **Area**: Image Generation  
-**Keywords**: Image Generation Agents, Tool Orchestration, Visual Experience Distillation, On-Policy Self-Distillation, Multimodal Trajectory Learning
+**Keywords**: Image Generation Agents, Tool Orchestration, Visual Experience Distillation, On-Policy Self-Distillation, Multimodal Trajectory Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/](https://en.papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/)  
 
 ## TL;DR
 GenEvolve reformulates open-ended image generation as a tool-orchestrated multi-turn visual trajectory learning task, distilling five-slot structured visual experience extracted from best-worst trajectory pairs into a privileged teacher branch to enable self-evolving generation agents via on-policy self-distillation and GRPO.

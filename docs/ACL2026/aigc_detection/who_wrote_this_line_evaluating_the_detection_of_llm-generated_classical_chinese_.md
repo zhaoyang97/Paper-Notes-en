@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b64960110ac0c19e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/who_wrote_this_line_evaluating_the_detection_of_llm-generated_classical_chinese_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/who_wrote_this_line_evaluating_the_detection_of_llm-generated_classical_chinese_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who Wrote This Line? Evaluating the Detection of LLM-Generated Classical Chinese Poetry
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10101](https://arxiv.org/abs/2604.10101)  
 **Code**: [GitHub](https://github.com/VelikayaScarlet/ChangAn)  
 **Area**: AIGC Detection  
-**Keywords**: Classical Chinese Poetry Detection, AI-Generated Text, Chinese NLP, Benchmark, Literary Creation
+**Keywords**: Classical Chinese Poetry Detection, AI-Generated Text, Chinese NLP, Benchmark, Literary Creation  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/who_wrote_this_line_evaluating_the_detection_of_llm-generated_classical_chinese_/](https://en.papernotes.org/ACL2026/aigc_detection/who_wrote_this_line_evaluating_the_detection_of_llm-generated_classical_chinese_/)  
 
 ## TL;DR
 

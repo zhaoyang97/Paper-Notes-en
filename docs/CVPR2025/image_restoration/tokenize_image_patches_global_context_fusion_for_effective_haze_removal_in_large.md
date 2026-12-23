@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 314f8acd6fbd09f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/tokenize_image_patches_global_context_fusion_for_effective_haze_removal_in_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/tokenize_image_patches_global_context_fusion_for_effective_haze_removal_in_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tokenize Image Patches: Global Context Fusion for Effective Haze Removal in Large Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.09621](https://arxiv.org/abs/2504.09621)  
 **Code**: [https://github.com/CastleChen339/DehazeXL](https://github.com/CastleChen339/DehazeXL)  
 **Area**: Image Restoration / Dehazing  
-**Keywords**: Large image dehazing, global attention, patch tokenization, high resolution, attribution analysis
+**Keywords**: Large image dehazing, global attention, patch tokenization, high resolution, attribution analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/tokenize_image_patches_global_context_fusion_for_effective_haze_removal_in_large/](https://en.papernotes.org/CVPR2025/image_restoration/tokenize_image_patches_global_context_fusion_for_effective_haze_removal_in_large/)  
 
 ## TL;DR
 

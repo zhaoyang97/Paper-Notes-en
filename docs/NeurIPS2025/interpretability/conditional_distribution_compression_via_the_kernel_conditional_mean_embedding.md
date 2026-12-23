@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f84b556b189cc63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/conditional_distribution_compression_via_the_kernel_conditional_mean_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/conditional_distribution_compression_via_the_kernel_conditional_mean_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Distribution Compression via the Kernel Conditional Mean Embedding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.10139](https://arxiv.org/abs/2504.10139)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: distribution compression, kernel methods, conditional mean embedding, RKHS, data compression
+**Keywords**: distribution compression, kernel methods, conditional mean embedding, RKHS, data compression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/conditional_distribution_compression_via_the_kernel_conditional_mean_embedding/](https://en.papernotes.org/NeurIPS2025/interpretability/conditional_distribution_compression_via_the_kernel_conditional_mean_embedding/)  
 
 ## TL;DR
 

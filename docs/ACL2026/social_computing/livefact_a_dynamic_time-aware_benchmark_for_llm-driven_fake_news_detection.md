@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 967e9b8551e3e0fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiveFact: A Dynamic, Time-Aware Benchmark for LLM-Driven Fake News Detection
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 967e9b8551e3e0fe
 **Code**: https://github.com/bebxy/livefact  
 **Area**: Social Computing / Fake News Detection / LLM Evaluation  
 **Keywords**: Dynamic benchmark, Time-aware, benchmark contamination, cognitive humility, Fog of War  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/](https://en.papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/)  
 
 ## TL;DR
 LiveFact upgrades "fake news detection" from static binary classification to a dynamic reasoning benchmark updated monthly with time-sliced evidence. It evaluates both factual judgment and cognitive humility ("knowing when to say I don't know") via a dual Classification + Inference mode, while explicitly monitoring benchmark contamination through SSA entity substitution.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f2154f511aa3aa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/sceneforge_enhancing_3d-text_alignment_with_structured_scene_compositions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/sceneforge_enhancing_3d-text_alignment_with_structured_scene_compositions/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneForge: Enhancing 3D-text alignment with Structured Scene Compositions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15693](https://arxiv.org/abs/2509.15693)  
 **Code**: Not available  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D-text contrastive learning, compositional augmentation, point cloud scene composition, spatial relations, zero-shot classification
+**Keywords**: 3D-text contrastive learning, compositional augmentation, point cloud scene composition, spatial relations, zero-shot classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/sceneforge_enhancing_3d-text_alignment_with_structured_scene_compositions/](https://en.papernotes.org/NeurIPS2025/3d_understanding/sceneforge_enhancing_3d-text_alignment_with_structured_scene_compositions/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb2a50297e8a70fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/few-shot_incremental_3d_object_detection_in_dynamic_indoor_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/few-shot_incremental_3d_object_detection_in_dynamic_indoor_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Incremental 3D Object Detection in Dynamic Indoor Environments
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.07997](https://arxiv.org/abs/2604.07997)  
 **Code**: [https://github.com/zyrant/FI3Det](https://github.com/zyrant/FI3Det)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Few-shot incremental learning, 3D object detection, Vision-Language Models, Multi-modal prototypes, Indoor scene understanding
+**Keywords**: Few-shot incremental learning, 3D object detection, Vision-Language Models, Multi-modal prototypes, Indoor scene understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/few-shot_incremental_3d_object_detection_in_dynamic_indoor_environments/](https://en.papernotes.org/CVPR2026/3d_understanding/few-shot_incremental_3d_object_detection_in_dynamic_indoor_environments/)  
 
 ## TL;DR
 

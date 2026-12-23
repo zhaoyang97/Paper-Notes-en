@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96549e671b079486
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/) for clean math rendering, diagrams, and cross-venue search.
+
 # FUSER: Feed-Forward Multiview 3D Registration Transformer and SE(3)$^N$ Diffusion Refinement
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.09373](https://arxiv.org/abs/2512.09373)  
 **Code**: https://github.com/Jiang-HB/FUSER (Available)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Multiview Registration, Feed-forward Transformer, Pose Synchronization, SE(3) Diffusion, 2D Prior Transfer
+**Keywords**: Multiview Registration, Feed-forward Transformer, Pose Synchronization, SE(3) Diffusion, 2D Prior Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/](https://en.papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/)  
 
 ## TL;DR
 FUSER transforms "multiview point cloud registration" from the traditional two-stage "pairwise matching + pose graph synchronization" pipeline into a single feed-forward inference. All scans are processed together in a compact latent space for joint reasoning, directly regressing global poses for each scan, followed by refinement using FUSER-DF, a diffusion model in the joint SE(3)$^N$ space. It significantly outperforms existing methods on ScanNet/3DMatch/ArkitScenes and reduces per-sequence processing time from hundreds of seconds to mere seconds.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 812b08fae49898bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dreamstereo_towards_real-time_stereo_inpainting_for_hd_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dreamstereo_towards_real-time_stereo_inpainting_for_hd_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamStereo: Towards Real-Time Stereo Inpainting for HD Videos
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 812b08fae49898bb
 **Code**: None (ByteDance, not yet public as of the paper release)  
 **Area**: Diffusion Models / Video Generation / Stereo Video  
 **Keywords**: Monocular-to-Stereo, Stereo Inpainting, Backward Warping, Sparse Token, Real-Time Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dreamstereo_towards_real-time_stereo_inpainting_for_hd_videos/](https://en.papernotes.org/CVPR2026/image_generation/dreamstereo_towards_real-time_stereo_inpainting_for_hd_videos/)  
 
 ## TL;DR
 DreamStereo models the "monocular-to-stereo video" conversion as an **occlusion inpainting** problem. It utilizes gradient-aware backward warping to generate clean training data and a sparse strategy that limits diffusion calculations solely to tokens in occluded regions. This achieves 25 FPS real-time HD stereo inpainting (768×1280) on a single A100 GPU (NFE=1, PSNR 30.5 dB).

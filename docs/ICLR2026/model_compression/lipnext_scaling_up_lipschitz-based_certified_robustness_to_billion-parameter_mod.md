@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac41d94ce7082ab1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/lipnext_scaling_up_lipschitz-based_certified_robustness_to_billion-parameter_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/lipnext_scaling_up_lipschitz-based_certified_robustness_to_billion-parameter_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # LipNeXt: Scaling up Lipschitz-based Certified Robustness to Billion-parameter Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.18513](https://arxiv.org/abs/2601.18513)  
 **Code**: None  
 **Area**: Others / Adversarial Robustness  
-**Keywords**: Lipschitz constraints, Certified robustness, Orthogonal matrices, Manifold optimization, Spatial shift module
+**Keywords**: Lipschitz constraints, Certified robustness, Orthogonal matrices, Manifold optimization, Spatial shift module  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/lipnext_scaling_up_lipschitz-based_certified_robustness_to_billion-parameter_mod/](https://en.papernotes.org/ICLR2026/model_compression/lipnext_scaling_up_lipschitz-based_certified_robustness_to_billion-parameter_mod/)  
 
 ## TL;DR
 

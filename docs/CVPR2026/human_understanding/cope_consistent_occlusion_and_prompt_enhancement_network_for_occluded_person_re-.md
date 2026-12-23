@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e3ebdab783eafd0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/) for clean math rendering, diagrams, and cross-venue search.
+
 # COPE: Consistent Occlusion and Prompt Enhancement Network for Occluded Person Re-identification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e3ebdab783eafd0b
 **Code**: https://github.com/Cecoming/COPE  
 **Area**: Person Re-Identification / Occluded ReID  
 **Keywords**: Occluded Person Re-identification, Consistent Occlusion, Prompt Enhancement, Vision-Language Alignment, Retrieval Re-ranking  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/](https://en.papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/)  
 
 ## TL;DR
 COPE addresses the deep-seated issues of "feature interference" and "information loss" in occluded ReID using three lightweight modules: Cross-Identity Consistent Occlusion (CICO) imposes the **same occlusion** across different identities and constrains feature consistency in occluded areas; Prompt-Based Background Filling (PBF) uses CLIP text prompts to locate the foreground and randomly fill the background; and Prompt Similarity Scoring (PSS) post-processes retrieval during inference based on foreground completeness scores. It achieves approximately 82% Rank-1 and 75–76% mAP on Occluded-Duke with almost no additional inference cost.

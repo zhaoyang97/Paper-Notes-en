@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6b548aeb040ba85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/streamline_without_sacrifice_--_squeeze_out_computation_redundancy_in_lmm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/streamline_without_sacrifice_--_squeeze_out_computation_redundancy_in_lmm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streamline Without Sacrifice — Squeeze out Computation Redundancy in LMM
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.15816](https://arxiv.org/abs/2505.15816)  
 **Authors**: Penghao Wu, Lewei Lu, Ziwei Liu  
 **Area**: Multimodal Large Models / Visual Token Computational Efficiency  
-**Keywords**: computation redundancy, proxy vision tokens, ProxyV, decoder-only LMM, token efficiency
+**Keywords**: computation redundancy, proxy vision tokens, ProxyV, decoder-only LMM, token efficiency  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/streamline_without_sacrifice_--_squeeze_out_computation_redundancy_in_lmm/](https://en.papernotes.org/ICML2025/multimodal_vlm/streamline_without_sacrifice_--_squeeze_out_computation_redundancy_in_lmm/)  
 
 ## TL;DR
 ProxyV is proposed to introduce a small number of proxy vision tokens to replace original vision tokens during recomputation operations (self-attention, FFN) in LLM decoder layers. This significantly compresses computational redundancy while retaining all visual information, and even improves performance under certain settings.

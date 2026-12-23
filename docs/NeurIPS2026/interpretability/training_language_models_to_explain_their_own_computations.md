@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 5232a5d00e9fd81f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/training_language_models_to_explain_their_own_computations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/training_language_models_to_explain_their_own_computations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Language Models to Explain Their Own Computations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.08579](https://arxiv.org/abs/2511.08579)  
 **Code**: [https://github.com/TransluceAI/introspective-interp](https://github.com/TransluceAI/introspective-interp)  
 **Area**: Interpretability  
-**Keywords**: Introspective Interpretability, Privileged Access, Sparse Autoencoders, Activation Patching, Input Ablation
+**Keywords**: Introspective Interpretability, Privileged Access, Sparse Autoencoders, Activation Patching, Input Ablation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/training_language_models_to_explain_their_own_computations/](https://en.papernotes.org/NeurIPS2026/interpretability/training_language_models_to_explain_their_own_computations/)  
 
 ## TL;DR
 

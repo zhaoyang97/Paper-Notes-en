@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4455fdcdf2e396ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scout: Active Information Foraging for Long-Text Understanding with Decoupled Epistemic States
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04496](https://arxiv.org/abs/2605.04496)  
 **Code**: Available on Project Page  
 **Area**: LLM Efficiency / Long-Text Understanding / Agent  
-**Keywords**: Long-Text Understanding, Information Foraging, Agent, Epistemic State, ReAct Decoupling
+**Keywords**: Long-Text Understanding, Information Foraging, Agent, Epistemic State, ReAct Decoupling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/](https://en.papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/)  
 
 ## TL;DR
 Scout remodels million-token long-text understanding (LTU) as an "active information foraging" process. It introduces a provenance-anchored epistemic state $\mathcal{E}_t$, decoupled from the interaction trajectory, as the sole base for reasoning. Through gap-diagnosed self-evaluation, it iteratively converges to a sufficient subset of information. On LooGLE-v2 and $\infty$Bench, Scout matches or exceeds frontier models like Gemini-3-Pro while reducing token costs to approximately $1/8$.

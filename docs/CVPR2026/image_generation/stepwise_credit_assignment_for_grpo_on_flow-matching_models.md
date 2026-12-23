@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 921d3e3772d5b1ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stepwise-Flow-GRPO: Assigning Stepwise Credit to Denoising Steps in Flow-Matching Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 921d3e3772d5b1ee
 **Code**: None (Project page: stepwiseflowgrpo.com)  
 **Area**: Diffusion Models / Alignment RLHF / Image Generation  
 **Keywords**: Flow-GRPO, Credit Assignment, Tweedie Formula, Incremental Advantage, T2I-RL  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/](https://en.papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/)  
 
 ## TL;DR
 To address the flaw in Flow-GRPO that distributes the "same final image advantage" uniformly across all denoising steps, this paper uses the Tweedie formula to estimate intermediate rewards. It employs "adjacent step reward gain" as the stepwise advantage for GRPO and incorporates a DDIM-style SDE to improve sampling quality, achieving higher sample efficiency and faster convergence in text-to-image RL.

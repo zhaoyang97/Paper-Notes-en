@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1eda57fcd153595
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/when_visualizing_is_the_first_step_to_reasoning_mira_a_benchmark_for_visual_chai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/when_visualizing_is_the_first_step_to_reasoning_mira_a_benchmark_for_visual_chai/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Visualizing is the First Step to Reasoning: MIRA, a Benchmark for Visual Chain-of-Thought
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_When_Visualizing_is_the_First_Step_to_Reasoning_MIRA_a_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Chain-of-Thought, Multimodal Reasoning, Benchmark, MLLM, Intermediate Visual Cues
+**Keywords**: Visual Chain-of-Thought, Multimodal Reasoning, Benchmark, MLLM, Intermediate Visual Cues  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/when_visualizing_is_the_first_step_to_reasoning_mira_a_benchmark_for_visual_chai/](https://en.papernotes.org/CVPR2026/vlm_reasoning/when_visualizing_is_the_first_step_to_reasoning_mira_a_benchmark_for_visual_chai/)  
 
 ## TL;DR
 MIRA is a multimodal benchmark specifically designed for problems that "require drawing intermediate diagrams before reasoning": 546 problems across Euclidean Geometry, Physics Reasoning, Abstract Spatial & Logic Puzzles, and Causal Transformation are provided with human-annotated intermediate visual cues. A three-level diagnostic protocol ("Direct / Text-CoT / Visual-CoT") is used to isolate the contribution of visual information. Results show that even GPT-5, Gemini 2.5 Pro, and o3 achieve less than 20% accuracy under direct input, while the average relative improvement reaches 33.7% when provided with human intermediate diagrams, proving that "drawing to think" is a core missing capability in current MLLMs.

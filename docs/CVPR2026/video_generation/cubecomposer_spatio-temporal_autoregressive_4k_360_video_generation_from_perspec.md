@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afeadd4bfdc31602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/cubecomposer_spatio-temporal_autoregressive_4k_360_video_generation_from_perspec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/cubecomposer_spatio-temporal_autoregressive_4k_360_video_generation_from_perspec/) for clean math rendering, diagrams, and cross-venue search.
+
 # CubeComposer: Spatio-Temporal Autoregressive 4K 360° Video Generation from Perspective Video
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04291](https://arxiv.org/abs/2603.04291)  
 **Code**: [Project Page](https://lg-li.github.io/project/cubecomposer)  
 **Area**: Video Generation / 360° Panoramic Video  
-**Keywords**: 360° Video Generation, Cube Mapping, Spatio-Temporal Autoregressive, Diffusion Model, 4K Native Generation
+**Keywords**: 360° Video Generation, Cube Mapping, Spatio-Temporal Autoregressive, Diffusion Model, 4K Native Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/cubecomposer_spatio-temporal_autoregressive_4k_360_video_generation_from_perspec/](https://en.papernotes.org/CVPR2026/video_generation/cubecomposer_spatio-temporal_autoregressive_4k_360_video_generation_from_perspec/)  
 
 ## TL;DR
 

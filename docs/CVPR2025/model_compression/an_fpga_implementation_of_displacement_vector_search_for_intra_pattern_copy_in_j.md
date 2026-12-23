@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b64becc8f8d5ab97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/an_fpga_implementation_of_displacement_vector_search_for_intra_pattern_copy_in_j/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/an_fpga_implementation_of_displacement_vector_search_for_intra_pattern_copy_in_j/) for clean math rendering, diagrams, and cross-venue search.
+
 # An FPGA Implementation of Displacement Vector Search for Intra Pattern Copy in JPEG XS
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10671](https://arxiv.org/abs/2603.10671)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Hardware Acceleration / Video Coding  
-**Keywords**: FPGA implementation, JPEG XS, Intra Pattern Copy, displacement vector search, hardware acceleration
+**Keywords**: FPGA implementation, JPEG XS, Intra Pattern Copy, displacement vector search, hardware acceleration  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/an_fpga_implementation_of_displacement_vector_search_for_intra_pattern_copy_in_j/](https://en.papernotes.org/CVPR2025/model_compression/an_fpga_implementation_of_displacement_vector_search_for_intra_pattern_copy_in_j/)  
 
 ## TL;DR
 

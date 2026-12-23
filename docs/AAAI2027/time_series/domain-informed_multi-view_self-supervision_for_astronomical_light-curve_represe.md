@@ -12,6 +12,9 @@ tags:
 content_hash: 0b31a1e55dd7f328
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 0b31a1e55dd7f328
 **Code**: [https://github.com/ruiyicheng/domain-informed-lightcurve-jepa](https://github.com/ruiyicheng/domain-informed-lightcurve-jepa)  
 **Area**: Time Series  
 **Keywords**: irregular time series, astronomical light curves, self-supervised learning, periodograms, measurement uncertainty  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe/](https://en.papernotes.org/AAAI2027/time_series/domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe/)  
 
 ## TL;DR
 

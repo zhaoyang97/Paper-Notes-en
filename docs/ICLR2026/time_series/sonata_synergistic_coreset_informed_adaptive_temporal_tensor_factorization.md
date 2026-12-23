@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56ed13c75a2d4b51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SONATA: Synergistic Coreset Informed Adaptive Temporal Tensor Factorization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P1PZBR6a4S](https://openreview.net/forum?id=P1PZBR6a4S)  
 **Code**: https://github.com/Applied-Machine-Learning-Lab/ICLR2026_SONATA  
 **Area**: Temporal Tensor Factorization / Streaming Learning  
-**Keywords**: Dynamic Tensor Streams, Tensor Factorization, Coreset Selection, Linear Dynamical Systems, Bayesian Streaming Inference
+**Keywords**: Dynamic Tensor Streams, Tensor Factorization, Coreset Selection, Linear Dynamical Systems, Bayesian Streaming Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/](https://en.papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/)  
 
 ## TL;DR
 SONATA unifies "expressive dynamic embedding modeling" and "adaptive coreset sample selection" into a streaming tensor factorization framework. It employs Linear Dynamical Systems (LDS) derived from Matérn kernels to characterize the multi-scale temporal evolution of entity embeddings. By utilizing a four-criterion scoring system comprising "Uncertainty + Influence + Novelty + Information Gain" in conjunction with the Bellman equation to dynamically maintain a compact, highly informative coreset, the model reduces the RMSE by up to 61.5% relative to the runner-up method on datasets like CA Traffic under a single-pass data stream constraint.

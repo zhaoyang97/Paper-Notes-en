@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af869afb35732432
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speech World Model: Causal State–Action Planning with Explicit Reasoning for Speech
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YGUKPGO182](https://openreview.net/forum?id=YGUKPGO182)  
 **Code**: https://github.com/eureka235/eureka235.github.io  
 **Area**: Speech Understanding / Multimodal / World Models  
-**Keywords**: Speech Language Models, Causal Graphs, World Models, Explicit Reasoning, Semi-supervised Learning
+**Keywords**: Speech Language Models, Causal Graphs, World Models, Explicit Reasoning, Semi-supervised Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/](https://en.papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/)  
 
 ## TL;DR
 This paper proposes the Speech World Model (SWM), which decomposes speech understanding into four modules: World Model Activation, Theory of Mind, Speech Act, and Pragmatic Intent. These modules infer states through a Causal Directed Acyclic Graph (DAG). The resulting structured states serve as explicit prompts for instruction-tuned Speech Language Models (SLMs), achieving speech reasoning performance comparable to Gemini 2.5 Pro at a low cost of only 20 GPU-hours.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ff0b0899b782f753
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TopoFormer: Topology Meets Attention for Graph Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xanpQt9YZh](https://openreview.net/forum?id=xanpQt9YZh)  
 **Code**: https://github.com/joshem163/TOPOFORMER  
 **Area**: Graph Learning / Topological Graph Representation Learning  
-**Keywords**: Graph Learning, Topological Data Analysis, Topo-Scan, Transformer, Molecular Property Prediction
+**Keywords**: Graph Learning, Topological Data Analysis, Topo-Scan, Transformer, Molecular Property Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/](https://en.papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/)  
 
 ## TL;DR
 TopoFormer segments a graph into a sequence of local topological slices based on node or edge filtration functions. It constructs a short token sequence using Betti numbers and scale statistics from each slice, which is then processed by a Transformer to learn graph-level representations. This approach achieves performance comparable to or exceeding strong baselines in graph classification and molecular property prediction at a lower computational cost.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db87723625472486
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/controlling_the_world_by_sleight_of_hand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/controlling_the_world_by_sleight_of_hand/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controlling the World by Sleight of Hand
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.07147](https://arxiv.org/abs/2408.07147)  
 **Code**: [Project Page](https://coshand.cs.columbia.edu/)  
 **Area**: Image Generation  
-**Keywords**: Action-Conditioned Generation, Hand Interaction, Diffusion Models, World Models, Robot Generalization
+**Keywords**: Action-Conditioned Generation, Hand Interaction, Diffusion Models, World Models, Robot Generalization  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/controlling_the_world_by_sleight_of_hand/](https://en.papernotes.org/ECCV2024/image_generation/controlling_the_world_by_sleight_of_hand/)  
 
 ## TL;DR
 

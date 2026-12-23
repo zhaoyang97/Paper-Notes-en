@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 11f08b8cd8c2b0e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedGMAE: Gaussian Masked Autoencoders for Medical Volumetric Representation Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 11f08b8cd8c2b0e1
 **Code**: [https://github.com/windrise/MedGMAE](https://github.com/windrise/MedGMAE)  
 **Area**: Medical Imaging / Self-supervised Representation Learning / 3D Gaussian Splatting  
 **Keywords**: Masked Autoencoder, 3D Gaussian Primitives, Volumetric Pre-training, Zero-shot Initialization, CT Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/](https://en.papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/)  
 
 ## TL;DR
 MedGMAE shifts the MIM pre-training target for 3D medical imaging from "reconstructing discrete voxel intensities" to "predicting a set of continuous 3D Gaussian primitives followed by volume rendering." This learns encoder representations that better align with anatomical continuity and transforms the decoder into a transferable "geometric prior" capable of providing zero-shot initialization for 3DGS-CT reconstruction.

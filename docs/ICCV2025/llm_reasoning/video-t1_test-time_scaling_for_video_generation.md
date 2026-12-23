@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1efef8c06af1f674
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-T1: Test-Time Scaling for Video Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.18942](https://arxiv.org/abs/2503.18942)  
 **Code**: [liuff19.github.io/Video-T1](https://liuff19.github.io/Video-T1)  
 **Area**: LLM Reasoning
-**Keywords**: Test-time scaling, video generation, Tree-of-Frames, diffusion models, autoregressive video
+**Keywords**: Test-time scaling, video generation, Tree-of-Frames, diffusion models, autoregressive video  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/](https://en.papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 345b84fcc7942aba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/lora_meets_riemannion_muon_optimizer_for_parametrization-independent_low-rank_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/lora_meets_riemannion_muon_optimizer_for_parametrization-independent_low-rank_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRA meets Riemannion: Muon Optimizer for Parametrization-independent Low-Rank Adapters
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 345b84fcc7942aba
 **Code**: [https://github.com/Bogachevv/RiemanianFinetune](https://github.com/Bogachevv/RiemanianFinetune)  
 **Area**: Parameter-Efficient Fine-Tuning / Optimization Methods  
 **Keywords**: LoRA, Riemannian optimization, Muon, fixed-rank manifold, transformation invariance, LLM fine-tuning, diffusion model  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/lora_meets_riemannion_muon_optimizer_for_parametrization-independent_low-rank_ad/](https://en.papernotes.org/ICLR2026/optimization/lora_meets_riemannion_muon_optimizer_for_parametrization-independent_low-rank_ad/)  
 
 ## TL;DR
 This work treats LoRA low-rank updates as points on a "fixed-rank manifold" for direct optimization, lifting the Muon optimizer to the Riemannian manifold (termed Riemannion). This fundamentally eliminates the parameterization ambiguity caused by LoRA factorization. Combined with a gradient-aligned initialization and a single-backpropagation implementation, it improves both convergence speed and final accuracy for LLM and diffusion model fine-tuning.

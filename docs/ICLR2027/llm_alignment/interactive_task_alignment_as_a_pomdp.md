@@ -14,13 +14,17 @@ content_hash: a51050ba2b99bee9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interactive Task Alignment as a POMDP
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.16412](https://arxiv.org/abs/2607.16412)  
 **OpenReview**: [https://openreview.net/forum?id=untGC2eNiN](https://openreview.net/forum?id=untGC2eNiN)  
 **Area**: LLM Alignment  
-**Keywords**: task alignment, POMDP, interactive clarification, uncertainty resolution, RL post-training
+**Keywords**: task alignment, POMDP, interactive clarification, uncertainty resolution, RL post-training  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/](https://en.papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/)  
 
 ## TL;DR
 This paper formalizes multi-turn user-intent disambiguation as a Partially Observable Markov Decision Process (POMDP) over latent task specifications, revealing that frontier LLMs recover only 22%–32% of ambiguous user tasks across shopping, coding, and professional work (versus 48% for humans), and that SFT/RL post-training substantially improves recovery and calibration yet still trails human communicative effectiveness.

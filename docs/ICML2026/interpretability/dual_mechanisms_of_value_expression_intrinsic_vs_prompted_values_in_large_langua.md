@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8845e7e35a745a53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.24319](https://arxiv.org/abs/2509.24319)  
 **Code**: https://github.com/holi-lab/ValueMechanism (Available)  
 **Area**: Interpretability / Mechanistic Interpretability / Value Alignment  
-**Keywords**: Value vectors, value neurons, Schwartz basic values, residual stream direction, instruction following
+**Keywords**: Value vectors, value neurons, Schwartz basic values, residual stream direction, instruction following  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/](https://en.papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/)  
 
 ## TL;DR
 This paper utilizes difference-in-means to extract "intrinsic" (no system prompt) and "prompted" (with value-based system prompts) directions representing 10 Schwartz values in the residual stream. Using SVD, these directions are decomposed into shared and unique axes. Causal evidence at both the vector and MLP neuron levels demonstrates that: the shared component carries true value semantics and generalizes across languages, replicating the Schwartz circumplex structure; the intrinsic-unique component contributes to lexical/semantic diversity; and the prompted-unique component encodes a value-agnostic "universal instruction-following" channel that increases jailbreak attack success rates from 13%–27% to 83%–97%.

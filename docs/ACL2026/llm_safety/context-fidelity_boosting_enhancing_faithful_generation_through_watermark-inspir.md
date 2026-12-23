@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: baa31f5296799c88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Fidelity Boosting: Enhancing Faithful Generation through Watermark-Inspired Decoding
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.22335](https://arxiv.org/abs/2604.22335)  
 **Code**: <https://github.com/weixuzhang/CFB>  
 **Area**: LLM Safety / Faithful Generation / Decoding Strategy  
-**Keywords**: faithfulness hallucination, logit shaping, watermark, context-aware decoding, RAG
+**Keywords**: faithfulness hallucination, logit shaping, watermark, context-aware decoding, RAG  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/](https://en.papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/)  
 
 ## TL;DR
 CFB repurposes the additive logit bias technique used in text watermarking—applying a bonus to tokens "supported by the input context" at each decoding step. It proposes three progressive strategies: static, context-aware (adaptive scaling via JSD), and token-aware (redistribution via attention + semantic relevance). This approach consistently improves faithfulness metrics in summarization and QA across multiple models with near-zero decoding overhead.

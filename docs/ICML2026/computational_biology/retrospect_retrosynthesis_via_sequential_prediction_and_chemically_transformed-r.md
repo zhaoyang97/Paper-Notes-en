@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 115d91abb2e8e805
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/) for clean math rendering, diagrams, and cross-venue search.
+
 # RETROSPECT: RETROsynthesis via Sequential Prediction, and Chemically Transformed-ranking
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07181](https://arxiv.org/abs/2606.07181)  
 **Code**: To be confirmed  
 **Area**: Computational Biology / Computational Chemistry / Retrosynthesis Prediction  
-**Keywords**: Single-step Retrosynthesis, SMILES Augmentation, Transformer Generator, LambdaMART Reranking, USPTO-50K
+**Keywords**: Single-step Retrosynthesis, SMILES Augmentation, Transformer Generator, LambdaMART Reranking, USPTO-50K  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/](https://en.papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/)  
 
 ## TL;DR
 Single-step retrosynthesis is decomposed into two independent modules: "proposal" and "selection." A single ChemAlign Transformer, optimized through enhanced training, generates candidate precursors. Subsequently, LambdaMART performs Learning to Rank (LTR) on the merged and deduplicated candidate pool. On the USPTO-50K dataset, the single-model top-1 accuracy reaches 55.00%, increasing to 59.4% after reranking, while honestly attributing the reranking gains to specific feature sets.

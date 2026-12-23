@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2a4f61ee8f0aebb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_whats_shared_recovering_lost_unique_information_from_intermediate_layers_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_whats_shared_recovering_lost_unique_information_from_intermediate_layers_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond What's Shared: Recovering Lost Unique Information from Intermediate Layers to Boost Multimodal Geo-Foundation Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2a4f61ee8f0aebb2
 **Code**: None  
 **Area**: Multimodal VLM / Geo-Foundation Models / Contrastive Learning  
 **Keywords**: Geo-foundation models, Contrastive learning, Information bottleneck, Hierarchical fusion, Modality-specific information  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_whats_shared_recovering_lost_unique_information_from_intermediate_layers_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_whats_shared_recovering_lost_unique_information_from_intermediate_layers_/)  
 
 ## TL;DR
 The authors observe that the intermediate layers of multimodal contrastive models (e.g., SatCLIP) retain modality-specific (unique) information that is discarded by the final alignment layers. Consequently, they propose BWS (Beyond What's Shared), which performs deep weighted concatenation of intermediate and final layer representations. Without any additional training objectives or external models, this single step leads to consistent performance gains across seven geospatial downstream tasks.

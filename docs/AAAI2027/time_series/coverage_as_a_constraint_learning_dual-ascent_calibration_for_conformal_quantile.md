@@ -12,12 +12,16 @@ tags:
 content_hash: 8e1e0fa2f0768148
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors, not independently verified)  
 **arXiv**: [2612.07369](https://arxiv.org/abs/2612.07369)  
 **Area**: Time Series  
 **Keywords**: probabilistic forecasting, conformal calibration, quantile regression, online calibration, coverage  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile/](https://en.papernotes.org/AAAI2027/time_series/coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile/)  
 
 ## TL;DR
 

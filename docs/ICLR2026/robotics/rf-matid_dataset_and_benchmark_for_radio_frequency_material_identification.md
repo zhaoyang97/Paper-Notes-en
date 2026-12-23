@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2919a612a87ac697
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # RF-MatID: Dataset and Benchmark for Radio Frequency Material Identification
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20377](https://arxiv.org/abs/2601.20377)  
 **Code**: Yes (provided on project page)  
 **Area**: AI Safety / Embodied AI / RF Sensing  
-**Keywords**: RF sensing, material identification, UWB-mmWave, dataset benchmark, embodied AI
+**Keywords**: RF sensing, material identification, UWB-mmWave, dataset benchmark, embodied AI  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/](https://en.papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/)  
 
 ## TL;DR
 Constructs the first open-source, large-scale, wideband (4-43.5 GHz), and geometrically diverse RF material identification dataset, RF-MatID, containing 16 fine-grained material categories (5 superclasses) and 142K samples. A systematic benchmark is established covering 9 deep learning models, 5 frequency protocols, and 7 data splits.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d916347102af47b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/causal_fine-tuning_under_latent_confounded_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/causal_fine-tuning_under_latent_confounded_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Fine-Tuning under Latent Confounded Shift
 
 **Conference**: ICML 2026  
 **arXiv**: [2410.14375](https://arxiv.org/abs/2410.14375)  
 **Code**: https://github.com/jialin-yu/CausalFineTuning (Available)  
 **Area**: LLM (Other)  
-**Keywords**: Causal Fine-Tuning, Latent Confounding, Front-door Adjustment, Single-domain Generalization, BERT
+**Keywords**: Causal Fine-Tuning, Latent Confounding, Front-door Adjustment, Single-domain Generalization, BERT  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/causal_fine-tuning_under_latent_confounded_shift/](https://en.papernotes.org/ICML2026/llm_nlp/causal_fine-tuning_under_latent_confounded_shift/)  
 
 ## TL;DR
 This paper proposes Causal Fine-Tuning (CFT): an SCM-inspired decomposition of "high-level stable features $C$ + low-level confounding-sensitive features $\Phi$" is embedded into standard BERT fine-tuning. By utilizing a front-door style do-calculus adjustment for prediction, it significantly outperforms single-domain generalization baselines such as SFT/SWA/WISE under text spurious correlation injection attacks.

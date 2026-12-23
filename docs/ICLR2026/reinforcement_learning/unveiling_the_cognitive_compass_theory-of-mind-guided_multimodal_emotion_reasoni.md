@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 1aa06e03e3cdf47d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Cognitive Compass: Theory-of-Mind-Guided Multimodal Emotion Reasoning
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 1aa06e03e3cdf47d
 - **Code**: [https://HitEmotion.github.io/](https://HitEmotion.github.io/)
 - **Area**: Multimodal Affective Computing / Theory of Mind / Reinforcement Learning / Large Models
 - **Keywords**: Theory of Mind, Emotion Reasoning, MLLM, Hierarchical Benchmark, GRPO, Reasoning Chain Optimization
+- **Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/](https://en.papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/)
 
 ## TL;DR
 The authors construct HitEmotion, a hierarchical multimodal emotion understanding benchmark based on Theory of Mind (ToM), and propose the TMPO framework to enhance MLLM emotion reasoning capabilities by using intermediate mental states as process-level supervision.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1de90667549c824
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Instance Gaussian Splatting Registration via Geometry-Aware Feature-Guided Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21936](https://arxiv.org/abs/2603.21936)  
 **Code**: [https://bgu-cs-vil.github.io/GSA-project](https://bgu-cs-vil.github.io/GSA-project)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, Cross-Instance Registration, Similarity Transformation, Geometry-Aware Features, Inverse Radiance Fields
+**Keywords**: 3D Gaussian Splatting, Cross-Instance Registration, Similarity Transformation, Geometry-Aware Features, Inverse Radiance Fields  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/](https://en.papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/)  
 
 ## TL;DR
 The authors propose GSA (Gaussian Splatting Alignment), the first method to achieve cross-instance category-level 3DGS registration. By combining geometry-aware feature-guided coarse alignment (extended ICP for Sim(3) similarity transformation) and multi-view feature consistency fine alignment, the method significantly outperforms existing approaches in both same-object and cross-object scenarios.

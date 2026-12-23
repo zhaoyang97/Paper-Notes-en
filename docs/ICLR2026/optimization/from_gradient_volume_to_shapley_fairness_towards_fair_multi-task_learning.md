@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bce51a0c0366895c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Gradient Volume to Shapley Fairness: Towards Fair Multi-Task Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2PdLKGdtqW](https://openreview.net/forum?id=2PdLKGdtqW)  
 **Code**: See supplementary material  
 **Area**: Optimization / Multi-Task Learning  
-**Keywords**: Multi-Task Learning, Gradient Conflict, Shapley Value, Fair Optimization, Gram Matrix
+**Keywords**: Multi-Task Learning, Gradient Conflict, Shapley Value, Fair Optimization, Gram Matrix  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/](https://en.papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/)  
 
 ## TL;DR
 Addressing the unfairness issue in multi-task learning where gradient conflicts cause "strong tasks to dominate update directions and weak tasks to be repeatedly sacrificed," this paper proposes SVFair. It uses the volume of the parallelepiped spanned by normalized gradients (Gram determinant) as the utility function for a Shapley cooperative game. This allows for calculating the degree of task gradient deviation from the whole in a single forward pass, redistributing update weights accordingly to achieve superior MR and $\Delta m\%$ across supervised and reinforcement learning benchmarks.

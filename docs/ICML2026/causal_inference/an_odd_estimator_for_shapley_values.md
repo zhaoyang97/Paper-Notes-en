@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a093c1a075e1a386
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Odd Estimator for Shapley Values
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: a093c1a075e1a386
 **Code**: https://github.com/FFmgll/oddshap  
 **Area**: Interpretability  
 **Keywords**: Shapley values, feature attribution, OddSHAP, paired sampling, Fourier regression  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/](https://en.papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/)  
 
 ## TL;DR
 This paper demonstrates that the Shapley value depends solely on the odd component of a set function. Based on this, it proposes OddSHAP: a method that isolates odd signals via paired sampling, screens high-order odd Fourier interactions using GBT, and performs sparse odd regression. It significantly outperforms flexible-budget Shapley estimators on mid-to-high dimensional explanation tasks.

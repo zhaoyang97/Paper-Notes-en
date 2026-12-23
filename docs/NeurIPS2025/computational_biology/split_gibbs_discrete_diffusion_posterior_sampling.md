@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66785ad0a375a125
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/split_gibbs_discrete_diffusion_posterior_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/split_gibbs_discrete_diffusion_posterior_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Split Gibbs Discrete Diffusion Posterior Sampling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.01161](https://arxiv.org/abs/2503.01161)  
 **Code**: [GitHub](https://github.com/chuwd19/Split-Gibbs-Discrete-Diffusion-Posterior-Sampling)  
 **Area**: Diffusion Models / Discrete Generation
-**Keywords**: Discrete Diffusion Models, Posterior Sampling, Split Gibbs Sampling, Inverse Problems, DNA Sequence Design
+**Keywords**: Discrete Diffusion Models, Posterior Sampling, Split Gibbs Sampling, Inverse Problems, DNA Sequence Design  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/split_gibbs_discrete_diffusion_posterior_sampling/](https://en.papernotes.org/NeurIPS2025/computational_biology/split_gibbs_discrete_diffusion_posterior_sampling/)  
 
 ## TL;DR
 

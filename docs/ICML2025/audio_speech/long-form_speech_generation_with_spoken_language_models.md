@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed9f1e19e7e970a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Form Speech Generation with Spoken Language Models
 
 **Conference**: ICML 2025 Oral  
 **arXiv**: [2412.18603](https://arxiv.org/abs/2412.18603)  
 **Code**: [https://google.github.io/tacotron/publications/speechssm/](https://google.github.io/tacotron/publications/speechssm/)  
 **Area**: Speech Generation  
-**Keywords**: Spoken Language Models, Long-Form Speech Generation, State Space Models, SSM, Speech Evaluation
+**Keywords**: Spoken Language Models, Long-Form Speech Generation, State Space Models, SSM, Speech Evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/](https://en.papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/)  
 
 ## TL;DR
 Proposes SpeechSSM, the first textless spoken language model capable of learning and generating up to 16 minutes of speech in a single decoding session. It leverages the Griffin hybrid SSM architecture to achieve constant-memory decoding and infinite context, and introduces the LibriSpeech-Long evaluation benchmark along with new embedding and LLM-as-a-judge metrics.

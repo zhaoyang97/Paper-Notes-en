@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 023f285643281c1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/dyn-hamr_recovering_4d_interacting_hand_motion_from_a_dynamic_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/dyn-hamr_recovering_4d_interacting_hand_motion_from_a_dynamic_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dyn-HaMR: Recovering 4D Interacting Hand Motion from a Dynamic Camera
+
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/dyn-hamr_recovering_4d_interacting_hand_motion_from_a_dynamic_camera/](https://en.papernotes.org/CVPR2025/human_understanding/dyn-hamr_recovering_4d_interacting_hand_motion_from_a_dynamic_camera/)  
 
 ## TL;DR
 

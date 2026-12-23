@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 06937c02a76fc524
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-LoRA: Efficient Sharpness-Aware Minimization for Fine-Tuning Large-Scale Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 06937c02a76fc524
 **Code**: [https://github.com/CrazyElements/Bi-LoRA](https://github.com/CrazyElements/Bi-LoRA)  
 **Area**: optimization  
 **Keywords**: LoRA, Sharpness-Aware Minimization, flat minima, Parameter-Efficient Fine-Tuning, adversarial perturbation, generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/](https://en.papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/)  
 
 ## TL;DR
 Bi-LoRA utilizes an additional "adversarial LoRA module" to specifically carry SAM's adversarial perturbations, merging the original sequential two-step "perturb-then-descend" process into a single parallel forward-backward pass. This enables SAM to be practically applied to large-scale model LoRA fine-tuning with almost no added cost, while escaping the restricted subspace of LoRA-SAM to find flatter minima.

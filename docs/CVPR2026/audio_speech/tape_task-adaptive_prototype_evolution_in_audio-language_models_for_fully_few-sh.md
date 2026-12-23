@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e763df0a968fb0fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAPE: Task-Adaptive Prototype Evolution in Audio-Language Models for Fully Few-shot Class-incremental Audio Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_TAPE_Task-Adaptive_Prototype_Evolution_in_Audio-Language_Models_for_Fully_Few-shot_CVPR_2026_paper.html)  
 **Code**: https://github.com/YvoGao/TAPE  
 **Area**: Audio/Speech  
-**Keywords**: Audio-Language Models, Few-Shot Class-Incremental Learning, Catastrophic Forgetting, Prototype Evolution, CLAP
+**Keywords**: Audio-Language Models, Few-Shot Class-Incremental Learning, Catastrophic Forgetting, Prototype Evolution, CLAP  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh/](https://en.papernotes.org/CVPR2026/audio_speech/tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh/)  
 
 ## TL;DR
 Addressing the "Fully Few-shot Class-incremental Audio Classification" (FFCAC) task where both base and incremental stages have extremely few samples, TAPE avoids fine-tuning the text branch of CLAP. Instead, it freezes the audio encoder and learns a linear Task-Adapter to project audio into an orthogonal reference point space to resist forgetting. During inference, it dynamically updates class prototypes using low-entropy query samples to combat overfitting. The method improves average accuracy from 54.93% to 82.76% across three datasets.

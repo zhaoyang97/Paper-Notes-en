@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1db84b7be008780c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/code-switching_red-teaming_llm_evaluation_for_safety_and_multilingual_understand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/code-switching_red-teaming_llm_evaluation_for_safety_and_multilingual_understand/) for clean math rendering, diagrams, and cross-venue search.
+
 # Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.15481](https://arxiv.org/abs/2406.15481)  
 **Code**: [https://github.com/haneul-yoo/csrt](https://github.com/haneul-yoo/csrt)  
 **Area**: Multilingual Translation  
-**Keywords**: Code-switching, Red-teaming, LLM safety, Multilingual understanding, Safety alignment
+**Keywords**: Code-switching, Red-teaming, LLM safety, Multilingual understanding, Safety alignment  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/code-switching_red-teaming_llm_evaluation_for_safety_and_multilingual_understand/](https://en.papernotes.org/ACL2025/multilingual_mt/code-switching_red-teaming_llm_evaluation_for_safety_and_multilingual_understand/)  
 
 ## TL;DR
 

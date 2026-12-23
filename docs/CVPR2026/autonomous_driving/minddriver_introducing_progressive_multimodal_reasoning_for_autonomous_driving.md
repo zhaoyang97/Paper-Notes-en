@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27f33a09b522e61f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21952](https://arxiv.org/abs/2602.21952)  
 **Code**: [https://github.com/hotdogcheesewhite/MindDriver](https://github.com/hotdogcheesewhite/MindDriver)  
 **Area**: Autonomous Driving  
-**Keywords**: Multimodal Reasoning, Chain-of-Thought, VLM Autonomous Driving, Progressive Reasoning, Reinforcement Fine-Tuning
+**Keywords**: Multimodal Reasoning, Chain-of-Thought, VLM Autonomous Driving, Progressive Reasoning, Reinforcement Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/)  
 
 ## TL;DR
 MindDriver introduces a progressive multimodal reasoning framework that mimics the human "Perception → Imagination → Action" mechanism. It executes textual semantic understanding first, followed by imagining future scene images (bridging semantic and physical spaces), and finally predicting trajectories. Combined with a feedback-guided data annotation pipeline and progressive reinforcement fine-tuning, it achieves state-of-the-art performance in both nuScenes open-loop and Bench2Drive closed-loop evaluations.

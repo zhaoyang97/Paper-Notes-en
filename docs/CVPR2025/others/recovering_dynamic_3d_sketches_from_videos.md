@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f59782c02fb6ed4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/recovering_dynamic_3d_sketches_from_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/recovering_dynamic_3d_sketches_from_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recovering Dynamic 3D Sketches from Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20321](https://arxiv.org/abs/2503.20321)  
 **Code**: [https://jaeah.me/liv3stroke_web](https://jaeah.me/liv3stroke_web) (Project Page)  
 **Area**: Others  
-**Keywords**: Dynamic Sketch, 3D Motion Abstraction, Bézier Curve, Differentiable Rendering, Motion Representation
+**Keywords**: Dynamic Sketch, 3D Motion Abstraction, Bézier Curve, Differentiable Rendering, Motion Representation  
+**Web**: [https://en.papernotes.org/CVPR2025/others/recovering_dynamic_3d_sketches_from_videos/](https://en.papernotes.org/CVPR2025/others/recovering_dynamic_3d_sketches_from_videos/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cf5c10e9857b36a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoOT: Learning to Coordinate In-Context with Coordination Transformers
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: cf5c10e9857b36a7
 **Code**: https://coot-project.github.io/coot/ (with demo)  
 **Area**: LLM Agent  
 **Keywords**: Ad-hoc teamwork, In-context learning, Decision Transformer, Hidden-utility Markov Games, Zero-shot coordination  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/](https://en.papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/)  
 
 ## TL;DR
 This work reframes "cooperating with unknown partners" from a task-generalization problem to a partner-generalization in-context learning problem. By training a Decision Transformer to predict best-response actions over cross-episode interaction trajectories, the model adapts to unseen partners within a few episodes during test-time without updating parameters.

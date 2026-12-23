@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 64b4a7904dc10ad4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two Failure Modes of Deep Transformers and How to Avoid Them: A Unified Theory of Signal Propagation at Initialisation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=utSqpxQHXq](https://openreview.net/forum?id=utSqpxQHXq)  
 **Area**: Learning Theory / Transformer Signal Propagation  
-**Keywords**: Initialization, Signal Propagation, Rank Collapse, Entropy Collapse, Random Energy Model
+**Keywords**: Initialization, Signal Propagation, Rank Collapse, Entropy Collapse, Random Energy Model  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/](https://en.papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/)  
 
 ## TL;DR
 This paper leverages the Random Energy Model (REM) from statistical physics to provide an asymptotically exact theory of signal propagation in deep Transformers at initialization. It unifies "rank collapse" and "entropy collapse" as a single phase transition controlled by the query/key initialization variance $\beta$. Based on this, it derives an algorithm to generate "trainability maps," guiding practitioners on selecting residual strength and initial weights to ensure trainability in deep models.

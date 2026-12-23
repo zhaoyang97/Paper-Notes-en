@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9f9da5f6a995f8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/latent_drifting_in_diffusion_models_for_counterfactual_medical_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/latent_drifting_in_diffusion_models_for_counterfactual_medical_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Drifting in Diffusion Models for Counterfactual Medical Image Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.20651](https://arxiv.org/abs/2412.20651)  
 **Code**: [https://latentdrifting.github.io/](https://latentdrifting.github.io/) (Project Page)  
 **Area**: Medical Imaging / Diffusion Models  
-**Keywords**: Counterfactual Image Generation, Diffusion Model Fine-Tuning, Latent Drifting, Medical Image Synthesis, Distribution Shift
+**Keywords**: Counterfactual Image Generation, Diffusion Model Fine-Tuning, Latent Drifting, Medical Image Synthesis, Distribution Shift  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/latent_drifting_in_diffusion_models_for_counterfactual_medical_image_synthesis/](https://en.papernotes.org/CVPR2025/medical_imaging/latent_drifting_in_diffusion_models_for_counterfactual_medical_image_synthesis/)  
 
 ## TL;DR
 This paper proposes Latent Drifting (LD), which introduces a scalar drift parameter $\delta$ into both the forward and reverse processes of diffusion models to bridge the gap between pre-trained natural image models and target medical image distributions, significantly improving medical image generation and counterfactual image synthesis across various fine-tuning strategies.

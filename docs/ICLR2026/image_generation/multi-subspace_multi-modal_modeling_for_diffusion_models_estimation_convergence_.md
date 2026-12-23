@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cf8a4a44921fda8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Subspace Multi-Modal Modeling for Diffusion Models: Estimation, Convergence and Mixture of Experts
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cf8a4a44921fda8f
 **Code**: To be confirmed  
 **Area**: Diffusion Theory / Generative Models  
 **Keywords**: Diffusion Models, Estimation Error, Curse of Dimensionality, Mixture of Experts (MoE), Low-Rank Gaussian Mixture, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/](https://en.papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/)  
 
 ## TL;DR
 This paper proposes "Mixture of Subspaces with Mixture of Low-rank Gaussians" (MoLR-MoG) modeling, characterizing real image data as a union of multiple low-dimensional linear subspaces, with a Gaussian mixture residing within each subspace. This induces a nonlinear score function with an inherent MoE structure, theoretically reducing the estimation error to $\sqrt{\sum_k n_k}\sqrt{\sum_k n_k d_k}/\sqrt{n}$ (escaping the curse of dimensionality) and proving local strong convexity for convergence guarantees. Empirically, it generates clear images using a network with 10× fewer parameters than a U-Net.

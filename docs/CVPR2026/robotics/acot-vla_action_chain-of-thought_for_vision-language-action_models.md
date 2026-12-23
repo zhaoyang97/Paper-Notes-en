@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6e2c514ae6f1708
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/acot-vla_action_chain-of-thought_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/acot-vla_action_chain-of-thought_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACoT-VLA: Action Chain-of-Thought for Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_ACoT-VLA_Action_Chain-of-Thought_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/AgibotTech/ACoT-VLA  
 **Area**: Robotics / Embodied AI  
-**Keywords**: VLA, Action Chain-of-Thought, Robotic Manipulation, Flow Matching, Explicit/Implicit Reasoning
+**Keywords**: VLA, Action Chain-of-Thought, Robotic Manipulation, Flow Matching, Explicit/Implicit Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/acot-vla_action_chain-of-thought_for_vision-language-action_models/](https://en.papernotes.org/CVPR2026/robotics/acot-vla_action_chain-of-thought_for_vision-language-action_models/)  
 
 ## TL;DR
 The "intermediate reasoning" of VLA is replaced from language subtasks or target images with **coarse-grained reference action sequences in the action space** (Action Chain-of-Thought). An explicit action reasoner generates reference trajectories, while an implicit action reasoner extracts action priors from the VLM's KV cache. These two pathways jointly condition the action head, achieving SOTA on LIBERO/LIBERO-Plus/VLABench simulation benchmarks and real-world hardware.

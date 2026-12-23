@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 84c10f187f1b5290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 84c10f187f1b5290
 **Code**: https://github.com/hotdogcheesewhite/DeepSight  
 **Area**: Autonomous Driving / VLM / World Model / End-to-End Planning  
 **Keywords**: End-to-End Driving, World Model, Implicit Semantic Features, Long-Horizon BEV Prediction, Adaptive CoT  
+**Web**: [https://en.papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/](https://en.papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/)  
 
 ## TL;DR
 DeepSight shifts "future world prediction" from explicit pixel reconstruction (single-frame codebook) to **parallel implicit multi-frame prediction** of DINOv3 semantic features in BEV space. Combined with an on-demand Adaptive Chain-of-Thought, it achieves a Driving Score of 86.23 (+7.39) and a Success Rate of 71.36% (+13.63) on the Bench2Drive closed-loop benchmark while adding only ~4% inference latency.

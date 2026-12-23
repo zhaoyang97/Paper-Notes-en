@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d61471f55f5e7c17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/few-shot_acoustic_synthesis_with_multimodal_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/few-shot_acoustic_synthesis_with_multimodal_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-shot Acoustic Synthesis with Multimodal Flow Matching
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.19176](https://arxiv.org/abs/2603.19176)  
 **Code**: [Project Page](https://amandinebtto.github.io/FLAC/)  
 **Area**: Image Generation (Audio Generation / Acoustic Synthesis)  
-**Keywords**: flow matching, room impulse response, few-shot acoustic synthesis, diffusion transformer, multimodal conditioning, joint embedding
+**Keywords**: flow matching, room impulse response, few-shot acoustic synthesis, diffusion transformer, multimodal conditioning, joint embedding  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/few-shot_acoustic_synthesis_with_multimodal_flow_matching/](https://en.papernotes.org/CVPR2026/image_generation/few-shot_acoustic_synthesis_with_multimodal_flow_matching/)  
 
 ## TL;DR
 

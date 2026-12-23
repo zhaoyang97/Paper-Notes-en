@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 55fe219752da8b8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Variability of Concept Activation Vectors
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.24058](https://arxiv.org/abs/2509.24058)  
 **Code**: To be released  
 **Area**: Other
-**Keywords**: Concept Activation Vectors, TCAV, variance analysis, asymptotic normality, interpretable AI stability
+**Keywords**: Concept Activation Vectors, TCAV, variance analysis, asymptotic normality, interpretable AI stability  
+**Web**: [https://en.papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/](https://en.papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/)  
 
 ## TL;DR
 

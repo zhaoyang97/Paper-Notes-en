@@ -14,6 +14,9 @@ content_hash: 58c047452cef22d9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AssemblyWorld: Rethinking 3D Assembly with General-Purpose Agents
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=UbWa5tcebQ](https://openreview.net/forum?id=UbWa5tcebQ)  
 **Paper**: [Project Page](https://assemblyworld.github.io)  
 **Area**: LLM Agent  
-**Keywords**: 3D Part Assembly, General-Purpose Agents, Model Context Protocol, Interactive 3D Environment, Cross-Domain Benchmark
+**Keywords**: 3D Part Assembly, General-Purpose Agents, Model Context Protocol, Interactive 3D Environment, Cross-Domain Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/](https://en.papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/)  
 
 ## TL;DR
 This paper introduces AssemblyWorld, an MCP-based interactive 3D assembly environment, and AssemblyWorldBench (100 tasks across 80 objects), showing that the strongest pretrained general-purpose agent reaches 80.9% part accuracy but only 59.4% complete-assembly success without assembly-specific fine-tuning, while demonstrating how visual agents and specialized geometric models complement each other.

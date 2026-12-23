@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4928cde5bfae3227
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeedPrints: Fingerprints Can Even Tell Which Seed Your Large Language Model Was Trained From
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Kan6Z0zzZi](https://openreview.net/forum?id=Kan6Z0zzZi)  
 **Code**: https://github.com/YnezT0311/SeedPrints  
 **Area**: LLM Security / Model Fingerprinting / Copyright Provenance  
-**Keywords**: Model Fingerprinting, Initialization Bias, Lineage Verification, Hypothesis Testing, Large-scale Pre-training
+**Keywords**: Model Fingerprinting, Initialization Bias, Lineage Verification, Hypothesis Testing, Large-scale Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/](https://en.papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/)  
 
 ## TL;DR
 This paper proposes SeedPrints, which utilizes the "preference bias" left by random initialization seeds in the model's output dimensions—still statistically detectable after training—as an intrinsic LLM fingerprint. It moves fingerprinting from a "post-hoc feature after training" to an "innate trait present at birth." This enables lineage verification using a p-value across the entire lifecycle, from early pre-training to fine-tuning, matching strong baselines on real benchmarks like LeaFBench.

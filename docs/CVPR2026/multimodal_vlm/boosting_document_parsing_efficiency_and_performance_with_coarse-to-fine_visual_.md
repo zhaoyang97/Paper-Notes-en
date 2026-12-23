@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b2f04de7c736ec42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Document Parsing Efficiency and Performance with Coarse-to-Fine Visual Processing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b2f04de7c736ec42
 **Code**: https://github.com/PaddlePaddle/PaddleOCR  
 **Area**: Multimodal VLM  
 **Keywords**: Document parsing, coarse-to-fine, visual token compression, layout analysis, reading order  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/)  
 
 ## TL;DR
 PaddleOCR-VL utilizes a lightweight "coarse-to-fine" two-stage framework that "localizes valid regions first, then identifies chunk-by-chunk," filtering out redundant backgrounds in high-resolution documents from the VLM. With only 0.9B parameters and approximately 2.5k visual tokens, it achieves a SOTA overall score of 92.62 on OmniDocBench v1.5, while delivering 50% higher throughput than the strongest baseline.

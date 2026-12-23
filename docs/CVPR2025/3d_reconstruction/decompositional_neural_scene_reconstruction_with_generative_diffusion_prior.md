@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dc335e7a4a24b74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/decompositional_neural_scene_reconstruction_with_generative_diffusion_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/decompositional_neural_scene_reconstruction_with_generative_diffusion_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decompositional Neural Scene Reconstruction with Generative Diffusion Prior
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14830](https://arxiv.org/abs/2503.14830)  
 **Code**: [Project Page](https://dp-recon.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Decompositional Scene Reconstruction, Diffusion Prior, SDS Loss, Visibility Guidance, Sparse-View Reconstruction
+**Keywords**: Decompositional Scene Reconstruction, Diffusion Prior, SDS Loss, Visibility Guidance, Sparse-View Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/decompositional_neural_scene_reconstruction_with_generative_diffusion_prior/](https://en.papernotes.org/CVPR2025/3d_reconstruction/decompositional_neural_scene_reconstruction_with_generative_diffusion_prior/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94c9889a09f49aaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnIte: Uncertainty-based Iterative Document Sampling for Domain Adaptation in Information Retrieval
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.25142](https://arxiv.org/abs/2604.25142)  
 **Code**: https://github.com/ldilab/UnIte  
 **Area**: Information Retrieval  
-**Keywords**: Unsupervised Domain Adaptation, Document Sampling, Retrieval Augmentation, Uncertainty Estimation, BEIR
+**Keywords**: Unsupervised Domain Adaptation, Document Sampling, Retrieval Augmentation, Uncertainty Estimation, BEIR  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/](https://en.papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/)  
 
 ## TL;DR
 UnIte shifts the bottleneck of unsupervised domain adaptation for neural retrievers from "generating more pseudo-queries" to "smarter document selection." It first filters low-density noisy documents using aleatoric uncertainty, then iteratively samples high-value documents based on epistemic uncertainty that evolves dynamically with model training. It consistently outperforms DUQGen on large BEIR corpora while using fewer pseudo-queries.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f59c64cbda4df846
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/association_of_radiologic_ppfe_change_with_mortality_in_lung_cancer_screening_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/association_of_radiologic_ppfe_change_with_mortality_in_lung_cancer_screening_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Association of Radiologic PPFE Change with Mortality in Lung Cancer Screening Cohorts
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.09531](https://arxiv.org/abs/2603.09531)  
 **Code**: Not publicly available  
 **Area**: Medical Imaging  
-**Keywords**: PPFE, Lung Cancer Screening, CT Imaging Biomarker, Mortality, Longitudinal Analysis
+**Keywords**: PPFE, Lung Cancer Screening, CT Imaging Biomarker, Mortality, Longitudinal Analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/association_of_radiologic_ppfe_change_with_mortality_in_lung_cancer_screening_co/](https://en.papernotes.org/CVPR2025/medical_imaging/association_of_radiologic_ppfe_change_with_mortality_in_lung_cancer_screening_co/)  
 
 ## TL;DR
 

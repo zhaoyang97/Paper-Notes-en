@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90c9fff2c2bdf3da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/exploring_reasoning_reward_model_for_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/exploring_reasoning_reward_model_for_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Reasoning Reward Model for Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.22154](https://arxiv.org/abs/2601.22154)  
 **Code**: https://github.com/kxfan2002/Reagent  
 **Area**: LLM Alignment / Reward Model / Agentic RL  
-**Keywords**: agentic RL, reasoning reward model, GRPO, critique-guided refinement, multimodal feedback
+**Keywords**: agentic RL, reasoning reward model, GRPO, critique-guided refinement, multimodal feedback  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/exploring_reasoning_reward_model_for_agents/](https://en.papernotes.org/ACL2026/llm_agent/exploring_reasoning_reward_model_for_agents/)  
 
 ## TL;DR
 The authors identify that current agentic RL typically employs sparse outcome rewards (evaluating only final correctness), which discards high-quality signals from intermediate reasoning steps. They propose **Agent-RRM**, a reasoning reward model generating structured feedback in three segments: `<think>/<critique>/<score>`. By systematically comparing three integration methods (C: pure critique refinement, R: scalar reward enhancement, U: combined critique + score GRPO), **Reagent-U** achieves 43.7% on GAIA and 46.2% on WebWalkerQA using Qwen3-8B. The results demonstrate that joint supervision using "language-level critique + numerical reward" is significantly more effective than single-signal approaches.

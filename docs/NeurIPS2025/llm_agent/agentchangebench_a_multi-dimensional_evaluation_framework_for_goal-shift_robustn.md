@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b6cb177710212b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentChangeBench: A Multi-Dimensional Evaluation Framework for Goal-Shift Robustness
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18170](https://arxiv.org/abs/2510.18170)  
 **Code**: Available (released with paper)  
 **Area**: LLM Agent
-**Keywords**: benchmark, goal shift, multi-turn dialogue, agent robustness, tool calling
+**Keywords**: benchmark, goal shift, multi-turn dialogue, agent robustness, tool calling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/](https://en.papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/)  
 
 ## TL;DR
 AgentChangeBench is the first benchmark that systematically evaluates the adaptability of LLM agents when user goals shift mid-conversation: 315 base tasks × 9 variants = 2,835 sequences, spanning 3 enterprise domains (banking/retail/airline) and 5 user personas. It introduces 4 complementary metrics including GSRT (Goal-Shift Recovery Time), revealing efficiency and robustness gaps masked by high pass@k—e.g., GPT-4o achieves 92.2% airline recovery rate yet 89.1% retail redundancy rate.

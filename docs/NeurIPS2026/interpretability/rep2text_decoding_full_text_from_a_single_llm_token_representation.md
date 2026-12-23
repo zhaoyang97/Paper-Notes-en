@@ -17,13 +17,17 @@ date: 2026-10-26
 content_hash: dcdff672ea01b8d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rep2Text: Decoding Full Text from a Single LLM Token Representation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.06571](https://arxiv.org/abs/2511.06571)  
 **Code**: [https://github.com/hy-zhao23/Rep2Text](https://github.com/hy-zhao23/Rep2Text)  
 **Area**: Interpretability  
-**Keywords**: Token representation inversion, information bottleneck, LLM interpretability, latent space alignment, privacy leakage risk
+**Keywords**: Token representation inversion, information bottleneck, LLM interpretability, latent space alignment, privacy leakage risk  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/](https://en.papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/)  
 
 ## TL;DR
 Rep2Text presents an end-to-end framework that decodes full input text from a single last-token representation of an LLM by mapping it through a lightweight gated residual adapter into a decoding LLM's embedding space, demonstrating that a single compressed activation retains roughly half of the original tokens without requiring iterative optimization.

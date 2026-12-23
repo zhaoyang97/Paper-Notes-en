@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c2a84d72658c734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/unified_primitive_proxies_for_structured_shape_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/unified_primitive_proxies_for_structured_shape_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Primitive Proxies for Structured Shape Completion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.00759](https://arxiv.org/abs/2601.00759)  
 **Code**: [https://unico-completion.github.io](https://unico-completion.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Shape Completion, Primitive Assembly, 3D Reconstruction, Transformer, Structured Understanding
+**Keywords**: Shape Completion, Primitive Assembly, 3D Reconstruction, Transformer, Structured Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/unified_primitive_proxies_for_structured_shape_completion/](https://en.papernotes.org/CVPR2026/3d_reconstruction/unified_primitive_proxies_for_structured_shape_completion/)  
 
 ## TL;DR
 UniCo is proposed to learn unified primitive representations on shared shape features via primitive proxies. It jointly predicts complete point clouds and assembly-ready quadric primitives (including geometry, semantics, and membership) in a single forward pass, reducing Chamfer distance by up to 50% and improving normal consistency by up to 7% on synthetic and real-world point cloud benchmarks.

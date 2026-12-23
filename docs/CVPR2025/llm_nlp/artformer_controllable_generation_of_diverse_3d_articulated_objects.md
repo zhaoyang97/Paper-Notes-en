@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e71c1b91d87c122
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/artformer_controllable_generation_of_diverse_3d_articulated_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/artformer_controllable_generation_of_diverse_3d_articulated_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArtFormer: Controllable Generation of Diverse 3D Articulated Objects
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07237](https://arxiv.org/abs/2412.07237)  
 **Code**: [https://github.com/ShuYuMo2003/ArtFormer](https://github.com/ShuYuMo2003/ArtFormer)  
 **Area**: LLM (Other)  
-**Keywords**: Articulated Objects, Tree Structure Parameterization, Shape Prior, Controllable Generation, Text/Image Guidance
+**Keywords**: Articulated Objects, Tree Structure Parameterization, Shape Prior, Controllable Generation, Text/Image Guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/artformer_controllable_generation_of_diverse_3d_articulated_objects/](https://en.papernotes.org/CVPR2025/llm_nlp/artformer_controllable_generation_of_diverse_3d_articulated_objects/)  
 
 ## TL;DR
 This work proposes the ArtFormer framework, which generates high-quality, diverse, and kinematically accurate 3D articulated objects from text/image descriptions via tree structure parameterization and a conditional diffusion shape prior, significantly outperforming existing methods in generation quality and diversity.

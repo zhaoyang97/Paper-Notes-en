@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ea2d71abe93f801
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/scssl-bench_benchmarking_self-supervised_learning_for_single-cell_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/scssl-bench_benchmarking_self-supervised_learning_for_single-cell_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # scSSL-Bench: Benchmarking Self-Supervised Learning for Single-Cell Data
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2506.10031](https://arxiv.org/abs/2506.10031)  
 **Code**: [BoevaLab/scSSL-Bench](https://github.com/BoevaLab/scSSL-Bench)  
 **Area**: Computational Biology  
-**Keywords**: self-supervised learning, single-cell genomics, benchmark, batch correction, contrastive learning
+**Keywords**: self-supervised learning, single-cell genomics, benchmark, batch correction, contrastive learning  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/scssl-bench_benchmarking_self-supervised_learning_for_single-cell_data/](https://en.papernotes.org/ICML2025/computational_biology/scssl-bench_benchmarking_self-supervised_learning_for_single-cell_data/)  
 
 ## TL;DR
 

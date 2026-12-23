@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ca6f530795da4aab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/emergent_coordination_in_multi-agent_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/emergent_coordination_in_multi-agent_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Coordination in Multi-Agent Language Models
 
 **Conference**: ICLR 2026  
 **Code**: https://github.com/riedlc/AI-GBS  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent coordination, emergence, partial information decomposition, Theory of Mind, collective intelligence
+**Keywords**: Multi-agent coordination, emergence, partial information decomposition, Theory of Mind, collective intelligence  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/emergent_coordination_in_multi-agent_language_models/](https://en.papernotes.org/ICLR2026/llm_agent/emergent_coordination_in_multi-agent_language_models/)  
 
 ## TL;DR
 

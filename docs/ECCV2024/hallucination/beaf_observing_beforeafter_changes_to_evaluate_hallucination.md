@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d39764ff0e833c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEAF: Observing BEfore-AFter Changes to Evaluate Hallucination in Vision-Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13442](https://arxiv.org/abs/2407.13442)  
 **Code**: [https://beafbench.github.io/](https://beafbench.github.io/)  
 **Area**: Hallucination Detection  
-**Keywords**: Vision-Language Models, Hallucination Evaluation, Scene Manipulation, Image Editing, Benchmark
+**Keywords**: Vision-Language Models, Hallucination Evaluation, Scene Manipulation, Image Editing, Benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/](https://en.papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: 0b181e12cf875210
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/) for clean math rendering, diagrams, and cross-venue search.
+
 # INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=TedbeCjpkV](https://openreview.net/forum?id=TedbeCjpkV)  
 **Code**: [https://github.com/judydnguyen/infuse](https://github.com/judydnguyen/infuse)  
 **Area**: Safety  
-**Keywords**: Indirect Prompt Injection, Agent Security Benchmark, Multi-Surface Attacks, Containerized Sandbox, Defense Evaluation
+**Keywords**: Indirect Prompt Injection, Agent Security Benchmark, Multi-Surface Attacks, Containerized Sandbox, Defense Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/](https://en.papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/)  
 
 ## TL;DR
 INFUSE introduces an end-to-end benchmark for indirect prompt injection (IPI) in long-horizon terminal agents, pairing 40 containerized engineering tasks with 56 multi-surface attacks across five threat categories and evaluating 19 LLMs (41,824 trajectories) and multiple defense families to expose how model capability, execution harness, and trust boundaries interact.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ce7007fca6d3fa26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Online Video Understanding with Evidence-Aligned Timing and Transparent Decisions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oKB0CacHaM](https://openreview.net/forum?id=oKB0CacHaM)  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Online Video Understanding, Streaming Inference, Evidence-Aligned Timing, Transparent Decisions, Hierarchical Memory
+**Keywords**: Online Video Understanding, Streaming Inference, Evidence-Aligned Timing, Transparent Decisions, Hierarchical Memory  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/](https://en.papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/)  
 
 ## TL;DR
 Addressing the issue of "when exactly to answer in an online streaming video"—a question often neglected by offline evaluations—this paper proposes the Thinking-QwenVL framework. It utilizes an Active Thought Decision Maker (ATDM) that externalizes progress $\rho$ and confidence $c$ to align the response timing with the "first sufficient evidence" moment $t^\star$. Additionally, it maintains global causal states within token budgets through Hierarchical Progressive Semantic Integration (HPSI) tokens propagated across clips, improving the StreamingBench SOTA from 67.63% to 71.60%.

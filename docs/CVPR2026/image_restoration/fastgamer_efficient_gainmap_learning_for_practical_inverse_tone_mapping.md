@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2545ce7c92714870
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastGaMer: Efficient GainMap Learning for Practical Inverse Tone Mapping
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_FastGaMer_Efficient_GainMap_Learning_for_Practical_Inverse_Tone_Mapping_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Inverse Tone Mapping / HDR Reconstruction  
-**Keywords**: Inverse Tone Mapping, Color Gain Map, Bilateral Grid, Learnable 3D LUT, Real-time 4K
+**Keywords**: Inverse Tone Mapping, Color Gain Map, Bilateral Grid, Learnable 3D LUT, Real-time 4K  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/](https://en.papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/)  
 
 ## TL;DR
 FastGaMer reformulates inverse tone mapping (SDR $\rightarrow$ HDR/WCG) as predicting a three-channel color gain map. Following the degradation structure of local tone mapping, it decouples the inversion of global compression and local adaptation: using a dynamic bilateral grid to invert local distortions, a learnable 3D LUT for global remapping, and a lightweight neural modulator to ensure global consistency. Because all high-resolution operators are "network-free", the method processes a 4K image in 6.2 ms on a V100 GPU, achieving a 1.4 dB higher PQ-PSNR than the previous state-of-the-art lightweight method while reducing runtime by 70%.

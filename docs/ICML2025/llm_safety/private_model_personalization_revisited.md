@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a7014bca5e08d2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/private_model_personalization_revisited/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/private_model_personalization_revisited/) for clean math rendering, diagrams, and cross-venue search.
+
 # Private Model Personalization Revisited
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.19220](https://arxiv.org/abs/2506.19220)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Model Personalization, Shared Representation Learning, Federated Learning, Johnson-Lindenstrauss
+**Keywords**: Differential Privacy, Model Personalization, Shared Representation Learning, Federated Learning, Johnson-Lindenstrauss  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/private_model_personalization_revisited/](https://en.papernotes.org/ICML2025/llm_safety/private_model_personalization_revisited/)  
 
 ## TL;DR
 

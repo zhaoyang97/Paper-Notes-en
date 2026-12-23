@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6f48d5970ba498e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/softvq-vae_efficient_1-dimensional_continuous_tokenizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/softvq-vae_efficient_1-dimensional_continuous_tokenizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoftVQ-VAE: Efficient 1-Dimensional Continuous Tokenizer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10958](https://arxiv.org/abs/2412.10958)  
 **Code**: [https://github.com/Hhhhhhao/continuous_tokenizer](https://github.com/Hhhhhhao/continuous_tokenizer)  
 **Area**: Image Generation / Image Tokenizers  
-**Keywords**: Image Tokenizers, Soft Vector Quantization, High Compression Ratio, Continuous Latent Space, Generative Efficiency
+**Keywords**: Image Tokenizers, Soft Vector Quantization, High Compression Ratio, Continuous Latent Space, Generative Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/softvq-vae_efficient_1-dimensional_continuous_tokenizer/](https://en.papernotes.org/CVPR2025/image_generation/softvq-vae_efficient_1-dimensional_continuous_tokenizer/)  
 
 ## TL;DR
 

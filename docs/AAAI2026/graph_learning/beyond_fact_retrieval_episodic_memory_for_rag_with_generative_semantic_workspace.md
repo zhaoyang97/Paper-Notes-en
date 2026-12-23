@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60ab6623efbdee8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/beyond_fact_retrieval_episodic_memory_for_rag_with_generative_semantic_workspace/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/beyond_fact_retrieval_episodic_memory_for_rag_with_generative_semantic_workspace/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.07587](https://arxiv.org/abs/2511.07587)  
 **Code**: [Available](https://github.com/roychowdhuryresearch/gsw-memory)  
 **Area**: Video Understanding
-**Keywords**: Episodic Memory, RAG, Long-context Reasoning, Structured Representation, World Model
+**Keywords**: Episodic Memory, RAG, Long-context Reasoning, Structured Representation, World Model  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/beyond_fact_retrieval_episodic_memory_for_rag_with_generative_semantic_workspace/](https://en.papernotes.org/AAAI2026/graph_learning/beyond_fact_retrieval_episodic_memory_for_rag_with_generative_semantic_workspace/)  
 
 ## TL;DR
 

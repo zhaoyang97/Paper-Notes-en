@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3db65fe1085eb688
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/) for clean math rendering, diagrams, and cross-venue search.
+
 # CreatiDesign: A Unified Multi-Conditional Diffusion Transformer for Creative Graphic Design
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3db65fe1085eb688
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Multi-conditional Controllable Generation, Diffusion Transformer, Graphic Design, Attention Mask, Dataset Construction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/](https://en.papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/)  
 
 ## TL;DR
 By adding only 4.1% parameters to FLUX.1-dev, CreatiDesign unifies three types of heterogeneous conditions ("subject images + semantic layouts (descriptions + boxes) + global prompts") into a single token sequence. These are interacted with via multi-modal attention, while a set of attention masks ensures each condition precisely controls its specific canvas area without semantic leakage. Complemented by an automated pipeline that generates a 400,000-sample dataset, the model surpasses both single-condition expert models and existing multi-condition models in subject fidelity, layout alignment, and overall harmony.

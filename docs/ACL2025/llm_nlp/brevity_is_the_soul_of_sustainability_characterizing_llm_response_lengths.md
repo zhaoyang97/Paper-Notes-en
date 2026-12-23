@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b98a29aa590bddab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brevity is the soul of sustainability: Characterizing LLM response lengths
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.08686](https://arxiv.org/abs/2506.08686)  
 **Code**: [https://github.com/sohampoddar26/LLM-brevity](https://github.com/sohampoddar26/LLM-brevity)  
 **Area**: LLM / Efficiency and Sustainability  
-**Keywords**: Response length, energy efficiency, prompt engineering, output compression, Green AI
+**Keywords**: Response length, energy efficiency, prompt engineering, output compression, Green AI  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/](https://en.papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/)  
 
 ## TL;DR
 This work systematically studies the response length behavior of 12 LLMs across 5 datasets. It finds that LLMs widely generate excessively verbose responses (with core answers accounting for only 42%). It proposes various prompting strategies that reduce response length by 25-88% and inference energy consumption by 25-60%, while maintaining or even improving the ROUGE-L F1 quality.

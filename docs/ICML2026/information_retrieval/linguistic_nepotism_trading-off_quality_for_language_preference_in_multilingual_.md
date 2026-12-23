@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a8112438d5b96c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linguistic Nepotism: Trading-off Quality for Language Preference in Multilingual RAG
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.13930](https://arxiv.org/abs/2509.13930)  
 **Code**: https://github.com/dayeonki/lang_preference  
 **Area**: Information Retrieval / Multilingual RAG / Model Interpretability Analysis  
-**Keywords**: Multilingual RAG, Citation Preference, Linguistic Bias, Next-token Prediction, Logit Lens
+**Keywords**: Multilingual RAG, Citation Preference, Linguistic Bias, Next-token Prediction, Logit Lens  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/](https://en.papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/)  
 
 ## TL;DR
 This paper designs a controllable method to measure "language preference" in multilingual RAG using internal signals (next-token citation prediction probability). It finds that six open-source LLMs systematically prefer citing English documents during long-form generation, even when English documents are irrelevant—suggesting language itself influences citation selection more than document relevance.

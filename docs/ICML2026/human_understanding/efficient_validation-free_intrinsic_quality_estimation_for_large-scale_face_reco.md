@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00854dd9d61f81fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient, Validation-Free Intrinsic Quality Estimation for Large-Scale Face Recognition Datasets
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29720](https://arxiv.org/abs/2605.29720)  
 **Code**: None  
 **Area**: Face Recognition / Dataset Quality Assessment / Representation Learning Diagnosis  
-**Keywords**: Intrinsic Quality, Effective Rank, Neighborhood Consistency, Face Recognition Datasets, Validation-Free Evaluation
+**Keywords**: Intrinsic Quality, Effective Rank, Neighborhood Consistency, Face Recognition Datasets, Validation-Free Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/](https://en.papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/)  
 
 ## TL;DR
 Ours proposes Intrinsic Quality (IQ): after extracting embeddings using a proxy model, it weightedly fuses "Neighborhood Label Consistency (Consis)" and "Normalized Spectral Entropy Effective Rank $\tilde{r}_{\mathrm{ent}}$". It provides a "trainability" score for million-scale face recognition datasets without full training or clean validation sets. On WebFace4/12/42M and noise-injected settings, the ranking consistency with downstream MFR-ALL validation accuracy reaches Spearman = 1.0.

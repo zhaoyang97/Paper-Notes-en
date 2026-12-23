@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tool Verification for Test-Time Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=Jd7P3rhNnN](https://openreview.net/forum?id=Jd7P3rhNnN)  
 **Code**: [https://github.com/mayhugotong/T3RL](https://github.com/mayhugotong/T3RL)  
 **Area**: Reinforcement Learning  
-**Keywords**: test-time reinforcement learning, tool verification, code execution, false-popular mode collapse, large reasoning models
+**Keywords**: test-time reinforcement learning, tool verification, code execution, false-popular mode collapse, large reasoning models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/)  
 
 ## TL;DR
 Addressing the vulnerability where majority voting in test-time reinforcement learning (TTRL) collapses into frequent but incorrect answers due to systematic errors, T3RL introduces an external verifier and sandbox code execution to evaluate sampled rollouts, employing verification-weighted voting to establish grounded pseudo-labels and substantially boost reasoning performance with minimal compute overhead.

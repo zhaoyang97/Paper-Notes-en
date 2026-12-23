@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e2860be0ba7bbe0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/frequency-aligned_knowledge_distillation_for_lightweight_spatiotemporal_forecast/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/frequency-aligned_knowledge_distillation_for_lightweight_spatiotemporal_forecast/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDKD: Frequency-Aligned Knowledge Distillation for Lightweight Spatiotemporal Forecasting
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.02939](https://arxiv.org/abs/2507.02939)  
 **Code**: [https://github.com/itsnotacie/SDKD](https://github.com/itsnotacie/SDKD)  
 **Area**: Autonomous Driving
-**Keywords**: Spatiotemporal Forecasting, Knowledge Distillation, Frequency Decoupling, Lightweight Models, CNN-Transformer Hybrid Architecture
+**Keywords**: Spatiotemporal Forecasting, Knowledge Distillation, Frequency Decoupling, Lightweight Models, CNN-Transformer Hybrid Architecture  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/frequency-aligned_knowledge_distillation_for_lightweight_spatiotemporal_forecast/](https://en.papernotes.org/ICCV2025/model_compression/frequency-aligned_knowledge_distillation_for_lightweight_spatiotemporal_forecast/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 25e6d97753e96fdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerated Learning with Linear Temporal Logic using Differentiable Simulation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 25e6d97753e96fdf
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Formal Methods / Differentiable Simulation  
 **Keywords**: Linear Temporal Logic (LTL), Differentiable Simulation, Safe Reinforcement Learning, Sparse Rewards, Büchi Automaton, Soft Labels  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/)  
 
 ## TL;DR
 This paper bridges the gap between Linear Temporal Logic (LTL) specifications and differentiable physics simulators for the first time. By applying "soft-label" relaxation to the discrete transitions of the automaton, the authors derive rewards and state representations that are differentiable with respect to states and actions. This allows first-order gradient algorithms (SHAC/AHAC) to learn efficiently directly from formal specifications, doubling the training speed and returns compared to discrete baselines on contact-rich continuous control tasks.

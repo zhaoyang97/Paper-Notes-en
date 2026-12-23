@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41c0c0ee8d4fba79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClusterRAG: Cluster-Based Collaborative Filtering for Personalized Retrieval-Augmented Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2605.18769](https://arxiv.org/abs/2605.18769)  
 **Code**: https://github.com/academicprojects44/anonymous  
 **Area**: Personalized Recommendation / Personalized RAG  
-**Keywords**: Personalized RAG, Collaborative Filtering, User Clustering, HDBSCAN, LaMP
+**Keywords**: Personalized RAG, Collaborative Filtering, User Clustering, HDBSCAN, LaMP  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/](https://en.papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/)  
 
 ## TL;DR
 ClusterRAG introduces collaborative filtering into personalized RAG by constructing user representations from historical documents and clustering them with HDBSCAN. It hierarchically retrieves profile documents from both the target user and similar users to compose prompts, enabling the hybrid mode to outperform vanillaRAG, LaMP-IPA, ROPG, and CFRAG across the LaMP multi-task benchmark.

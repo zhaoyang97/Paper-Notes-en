@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 934f7daa20b56888
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoofDiffusion: Constructing Roofs from Severely Corrupted Point Data via Diffusion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.09290](https://arxiv.org/abs/2404.09290)  
 **Code**: [https://github.com/kylelo/RoofDiffusion](https://github.com/kylelo/RoofDiffusion)  
 **Area**: Autonomous Driving  
-**Keywords**: Diffusion Models, Height Map Inpainting, Roof Reconstruction, Depth Completion, Remote Sensing
+**Keywords**: Diffusion Models, Height Map Inpainting, Roof Reconstruction, Depth Completion, Remote Sensing  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/](https://en.papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/)  
 
 ## TL;DR
 

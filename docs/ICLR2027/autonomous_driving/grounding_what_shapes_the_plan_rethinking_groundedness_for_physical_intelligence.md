@@ -14,13 +14,17 @@ content_hash: ced9a55736df96ff
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding What Shapes the Plan: Rethinking Groundedness for Physical Intelligence in Autonomous Driving
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.07521](https://arxiv.org/abs/2610.07521)  
 **OpenReview**: [https://openreview.net/forum?id=nYiGxv1qqJ](https://openreview.net/forum?id=nYiGxv1qqJ)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Driving, Grounded Planning, Entity Referencing, Vision-Language-Action Model, Flow Matching
+**Keywords**: Autonomous Driving, Grounded Planning, Entity Referencing, Vision-Language-Action Model, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/](https://en.papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/)  
 
 ## TL;DR
 This paper introduces GroundAct, a grounded planning framework for autonomous driving that uses a Token-as-Reference interface to bind planning-critical entities mentioned during discrete reasoning directly to addressable continuous states, and refines a flow-matching trajectory generator exclusively through the predicted physical interactions of those referenced entities, enabling a 3.9B model to rival or outperform the 34B Alpamayo 2 Super across open-loop and closed-loop benchmarks.

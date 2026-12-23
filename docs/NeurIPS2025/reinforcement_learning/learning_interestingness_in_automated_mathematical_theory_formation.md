@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c5c95a2e311e1350
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_interestingness_in_automated_mathematical_theory_formation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_interestingness_in_automated_mathematical_theory_formation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Interestingness in Automated Mathematical Theory Formation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.14778](https://arxiv.org/abs/2511.14778)  
 **Code**: [https://github.com/trishullab/Fermat](https://github.com/trishullab/Fermat)  
 **Area**: Reinforcement Learning / Automated Mathematical Discovery
-**Keywords**: automated theory formation, interestingness learning, reinforcement learning, evolutionary program synthesis, LLM-driven search
+**Keywords**: automated theory formation, interestingness learning, reinforcement learning, evolutionary program synthesis, LLM-driven search  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_interestingness_in_automated_mathematical_theory_formation/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_interestingness_in_automated_mathematical_theory_formation/)  
 
 ## TL;DR
 

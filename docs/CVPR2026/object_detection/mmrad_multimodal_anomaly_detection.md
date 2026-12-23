@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c3ac987bfbe5902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMR-AD: A Large-Scale Multimodal Dataset for Benchmarking General Anomaly Detection with MLLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.10971](https://arxiv.org/abs/2604.10971)  
 **Code**: [https://xcyao00.github.io/MMR-AD](https://xcyao00.github.io/MMR-AD)  
 **Area**: Object Detection  
-**Keywords**: Anomaly Detection, Multimodal Large Language Models (MLLM), Reasoning Dataset, Reinforcement Learning, General Anomaly Detection (GAD)
+**Keywords**: Anomaly Detection, Multimodal Large Language Models (MLLM), Reasoning Dataset, Reinforcement Learning, General Anomaly Detection (GAD)  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/](https://en.papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/)  
 
 ## TL;DR
 MMR-AD constructs the largest reasoning-based multimodal industrial anomaly detection dataset to date (127K images, 188 product categories, 395 anomaly types) and proposes the Anomaly-R1 baseline model based on GRPO reinforcement learning, which significantly outperforms general MLLMs.

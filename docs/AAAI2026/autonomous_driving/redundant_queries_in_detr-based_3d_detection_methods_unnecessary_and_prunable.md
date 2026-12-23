@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6ee84466c2c3b7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/redundant_queries_in_detr-based_3d_detection_methods_unnecessary_and_prunable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/redundant_queries_in_detr-based_3d_detection_methods_unnecessary_and_prunable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Redundant Queries in DETR-Based 3D Detection: Unnecessary and Prunable
 
 **Conference**: AAAI 2026  
 **arXiv**: [2412.02054](https://arxiv.org/abs/2412.02054)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Object Detection, DETR, Query Pruning, Model Compression, Autonomous Driving
+**Keywords**: 3D Object Detection, DETR, Query Pruning, Model Compression, Autonomous Driving  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/redundant_queries_in_detr-based_3d_detection_methods_unnecessary_and_prunable/](https://en.papernotes.org/AAAI2026/autonomous_driving/redundant_queries_in_detr-based_3d_detection_methods_unnecessary_and_prunable/)  
 
 ## TL;DR
 

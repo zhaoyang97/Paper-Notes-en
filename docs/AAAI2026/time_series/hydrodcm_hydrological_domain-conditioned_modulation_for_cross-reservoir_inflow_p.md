@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 259ea43c952a8b26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/hydrodcm_hydrological_domain-conditioned_modulation_for_cross-reservoir_inflow_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/hydrodcm_hydrological_domain-conditioned_modulation_for_cross-reservoir_inflow_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # HydroDCM: Hydrological Domain-Conditioned Modulation for Cross-Reservoir Inflow Prediction
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.03300](https://arxiv.org/abs/2512.03300)  
 **Code**: [github.com/humphreyhuu/HydroDCM](https://github.com/humphreyhuu/HydroDCM)  
 **Area**: Time Series
-**Keywords**: Domain Generalization, Cross-Reservoir Inflow Prediction, Adversarial Training, FiLM Modulation, Spatial Meta-Attributes
+**Keywords**: Domain Generalization, Cross-Reservoir Inflow Prediction, Adversarial Training, FiLM Modulation, Spatial Meta-Attributes  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/hydrodcm_hydrological_domain-conditioned_modulation_for_cross-reservoir_inflow_p/](https://en.papernotes.org/AAAI2026/time_series/hydrodcm_hydrological_domain-conditioned_modulation_for_cross-reservoir_inflow_p/)  
 
 ## TL;DR
 

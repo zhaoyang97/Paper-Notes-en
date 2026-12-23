@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 321486dbc73e0240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/) for clean math rendering, diagrams, and cross-venue search.
+
 # ContextBench: Modifying Contexts for Targeted Latent Activation and Behaviour Elicitation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xYNZ5swfJG](https://openreview.net/forum?id=xYNZ5swfJG)  
 **Code**: https://github.com/lasr-eliciting-contexts/ContextBench  
 **Area**: Interpretability / AI Safety / Red Teaming  
-**Keywords**: Context Modification, SAE Latents, Behaviour Elicitation, Prompt Optimisation, Fluency-Activation Trade-off
+**Keywords**: Context Modification, SAE Latents, Behaviour Elicitation, Prompt Optimisation, Fluency-Activation Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/](https://en.papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/)  
 
 ## TL;DR
 This paper formalises the task of "automatically generating fluent, natural inputs that precisely trigger specific internal features or behaviours of a model" as **context modification**. It proposes **ContextBench**, a benchmark containing 715 tasks across three categories (SAE activation, story inpainting, and backdoor trigger recovery). Based on the white-box method EPO, it introduces two improvements—LLM-assisted mutation and LLaDA diffusion inpainting—achieving Pareto improvements across the conflicting objectives of "activation strength" and "linguistic fluency."

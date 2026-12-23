@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fd486505b02ca6ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general/) for clean math rendering, diagrams, and cross-venue search.
+
 # FRABench and UFEval: Unified Fine-grained Evaluation with Task and Aspect Generalization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fd486505b02ca6ae
 **Code**: TBD  
 **Area**: MLLM Evaluation / Fine-grained Evaluation / Multimodal Judge Models  
 **Keywords**: MLLM-as-a-Judge, Fine-grained Evaluation, Aspect Generalization, Task Generalization, Evaluation Benchmark, DPO Preference Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general/](https://en.papernotes.org/ICLR2026/llm_evaluation/frabench_and_ufeval_unified_fine-grained_evaluation_with_task_and_aspect_general/)  
 
 ## TL;DR
 The authors propose a hierarchical "Aspect Tree" covering 112 evaluation aspects and construct FRABench, a fine-grained evaluation dataset with 60.4k pairs and 325k labels spanning four task categories: text generation, image understanding, image generation, and interleaved image-text generation. They further train UFEval, the first unified judge model with dual "task + aspect" generalization capabilities. The core thesis is that evaluation aspects are naturally interconnected, and joint multi-task learning yields synergistic gains.

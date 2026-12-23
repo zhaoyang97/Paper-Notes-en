@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4de4011571f3853e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Reasoning for Diffusion Language Models via Group Diffusion Policy Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4de4011571f3853e
 **Code**: TBD  
 **Area**: LLM Reasoning / RL Post-training / Diffusion Language Models  
 **Keywords**: Diffusion Language Models, GRPO, ELBO, Variance Reduction, Semi-deterministic Monte Carlo, Sequence-level Likelihood  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt/](https://en.papernotes.org/ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt/)  
 
 ## TL;DR
 This paper proposes **GDPO** (Group Diffusion Policy Optimization), utilizing a low-variance, low-cost "Semi-deterministic Monte Carlo" scheme to efficiently estimate the sequence-level ELBO of diffusion language models. This allows GRPO-style RL post-training to be effectively applied to diffusion language models, consistently outperforming the previous diffu-GRPO across mathematical, planning, and coding reasoning tasks.

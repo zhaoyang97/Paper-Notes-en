@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7f5e8646603e749
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selective, Regularized, and Calibrated: Harnessing Vision Foundation Models for Cross-Domain Few-Shot Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.19340](https://arxiv.org/abs/2605.19340)  
 **Code**: https://zhiyuan624.github.io/HERA-CDFSS/ (Project Page)  
 **Area**: Semantic Segmentation / Cross-Domain Few-Shot / Vision Foundation Models  
-**Keywords**: Cross-Domain Few-Shot Segmentation, Vision Foundation Models, Test-Time Adaptation, Layer Selection, Attention Regularization
+**Keywords**: Cross-Domain Few-Shot Segmentation, Vision Foundation Models, Test-Time Adaptation, Layer Selection, Attention Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/](https://en.papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/)  
 
 ## TL;DR
 HERA identifies that the failure of using Vision Foundation Models (VFMs) for cross-domain few-shot segmentation stems from "layer sensitivity + attention noise + pixel error." It proposes a three-stage select-regularize-calibrate framework: first, it adaptively selects the most stable layer per episode via Hierarchical Layer Selection (HLS); second, it regularizes the self-attention of that layer using an entropy-gated Gaussian prior (PGR); finally, it fuses multi-path residuals to calibrate pixel predictions (PAC). The entire backbone remains frozen, fine-tuning <2.7% of parameters at test-time without accessing source data, surpassing SOTA by over 4.1 mIoU across four CD-FSS benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99a12d3892f8a1e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioTamperNet: Affinity-Guided State-Space Model Detecting Tampered Biomedical Images
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TB0Pdvxpm8](https://openreview.net/forum?id=TB0Pdvxpm8)  
 **Code**: https://github.com/SoumyaroopNandi/BioTamperNet  
 **Area**: Medical Images  
-**Keywords**: Biomedical Image Forensics, Duplicate Region Detection, State-Space Models, Affinity-Guided Attention, Siamese Networks
+**Keywords**: Biomedical Image Forensics, Duplicate Region Detection, State-Space Models, Affinity-Guided Attention, Siamese Networks  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/](https://en.papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/)  
 
 ## TL;DR
 BioTamperNet constructs a Siamese network using "Affinity-Guided Attention" approximated by State-Space Models (SSM) to jointly localize tampered duplicate regions (source and copied target regions) in biomedical papers. It improves the MCC from the previous best of approximately 0.43 to 0.70 on the BioFors real retracted paper dataset, utilizing only 36.7M parameters and 29.6 GFLOPs.

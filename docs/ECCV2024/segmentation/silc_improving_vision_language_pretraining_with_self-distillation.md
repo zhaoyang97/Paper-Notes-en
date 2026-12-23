@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a8fbf8fdd727d18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SiLC: Improving Vision Language Pretraining with Self-Distillation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2310.13355](https://arxiv.org/abs/2310.13355)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Vision-Language Pretraining, Self-Distillation, CLIP Improvement, Dense Prediction, Local Feature Learning
+**Keywords**: Vision-Language Pretraining, Self-Distillation, CLIP Improvement, Dense Prediction, Local Feature Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/](https://en.papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 34b255a0d9df0f47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/the_geometry_of_llm_quantization_gptq_as_babais_nearest_plane_algorithm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/the_geometry_of_llm_quantization_gptq_as_babais_nearest_plane_algorithm/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Geometry of LLM Quantization: GPTQ as Babai's Nearest Plane Algorithm
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.18553](https://arxiv.org/abs/2507.18553)  
 **Code**: [GitHub](https://github.com/IST-DASLab/GPTQ-Babai)  
 **Area**: Model Compression / Quantization  
-**Keywords**: GPTQ, Quantization, Lattice Theory, Closest Vector Problem, Babai's Algorithm, Error Bound
+**Keywords**: GPTQ, Quantization, Lattice Theory, Closest Vector Problem, Babai's Algorithm, Error Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/the_geometry_of_llm_quantization_gptq_as_babais_nearest_plane_algorithm/](https://en.papernotes.org/ICLR2026/model_compression/the_geometry_of_llm_quantization_gptq_as_babais_nearest_plane_algorithm/)  
 
 ## TL;DR
 

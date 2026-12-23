@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c7dbf4abca1ff5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trajectory-aware Shifted State Space Models for Online Video Super-Resolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RygnSGcV49](https://openreview.net/forum?id=RygnSGcV49)  
 **Code**: https://github.com/QZ1-boy/TS-Mamba (Available)  
 **Area**: Image Restoration / Video Super-Resolution  
-**Keywords**: Online Video Super-Resolution, State Space Models, Mamba, Trajectory Modeling, Hilbert Scanning
+**Keywords**: Online Video Super-Resolution, State Space Models, Mamba, Trajectory Modeling, Hilbert Scanning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/](https://en.papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/)  
 
 ## TL;DR
 This paper proposes TS-Mamba, which combines "video trajectory modeling" with "low-complexity Mamba" for online video super-resolution: it first selects the most similar tokens to the current token from historical frames along trajectories, then aggregates them spatio-temporally using a set of "shifted" State Space Model blocks. While maintaining long-range temporal modeling capabilities, it reduces computational complexity (MACs) by over 22.7% compared to existing online VSR methods and achieves SOTA on most test sets.

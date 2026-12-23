@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d25e07a2c9aba80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/) for clean math rendering, diagrams, and cross-venue search.
+
 # FE2E: From Editor to Dense Geometry Estimator
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.04338](https://arxiv.org/abs/2509.04338)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Depth estimation, normal estimation, image editing models, diffusion models, DiT
+**Keywords**: Depth estimation, normal estimation, image editing models, diffusion models, DiT  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/](https://en.papernotes.org/CVPR2026/depth_stereo/from_editor_to_dense_geometry_estimator/)  
 
 ## TL;DR
 This paper systematically analyzes the differences in fine-tuning behavior between image editing models and generative models for dense geometry estimation tasks. It discovers that editing models possess a natural structural prior advantage. Based on this, the FE2E framework is proposed, which for the first time adapts a DiT-based image editing model into a joint depth and normal estimator, significantly outperforming existing SOTA in zero-shot scenarios (reducing AbsRel by 35% on ETH3D).

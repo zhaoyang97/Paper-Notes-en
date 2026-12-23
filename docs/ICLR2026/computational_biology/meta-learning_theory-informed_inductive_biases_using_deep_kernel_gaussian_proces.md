@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: b8bfff226d9d3709
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/meta-learning_theory-informed_inductive_biases_using_deep_kernel_gaussian_proces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/meta-learning_theory-informed_inductive_biases_using_deep_kernel_gaussian_proces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Learning Theory-Informed Inductive Biases using Deep Kernel Gaussian Processes
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: b8bfff226d9d3709
 **Code**: To be confirmed  
 **Area**: Computational Neuroscience / Bayesian Machine Learning / Meta-Learning  
 **Keywords**: Normative Theory, Gaussian Processes, Deep Kernels, Meta-Learning, Efficient Coding, Bayesian Model Comparison, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/meta-learning_theory-informed_inductive_biases_using_deep_kernel_gaussian_proces/](https://en.papernotes.org/ICLR2026/computational_biology/meta-learning_theory-informed_inductive_biases_using_deep_kernel_gaussian_proces/)  
 
 ## TL;DR
 This work utilizes Bayesian meta-learning to automatically distill "black-box" normative theories (e.g., efficient coding in the retina) into a Deep Kernel Gaussian Process prior (Theory-Informed Kernel). This serves as an inductive bias to improve fitting on real neural data and allows for the rigorous quantification of "theory-data alignment" using exact marginal likelihood.

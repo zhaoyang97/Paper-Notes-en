@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 820689cc7aa11e93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Resolution Editing is All You Need for High-Resolution Editing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.19945](https://arxiv.org/abs/2511.19945)  
 **Code**: None  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: High-Resolution Image Editing, Test-Time Optimization, Detail Transfer Function, Patch Synchronization, Diffusion Models
+**Keywords**: High-Resolution Image Editing, Test-Time Optimization, Detail Transfer Function, Patch Synchronization, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/](https://en.papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/)  
 
 ## TL;DR
 ScaleEdit introduces the first formalization of high-resolution image editing. It achieves high-quality editing at 2K or even 8K resolution via test-time optimization by learning a $1 \times 1$ convolutional transfer function in the intermediate feature space of pre-trained generative models to inject fine-grained textures from the source image, combined with a Blended-Tweedie-based patch synchronization strategy to ensure global consistency.

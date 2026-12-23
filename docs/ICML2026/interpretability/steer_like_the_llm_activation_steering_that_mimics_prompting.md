@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b34f35ff1ded6d1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steer Like the LLM: Activation Steering that Mimics Prompting
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03907](https://arxiv.org/abs/2605.03907)  
 **Code**: <https://github.com/Nokia-Bell-Labs/steer-like-the-llm>  
 **Area**: Mechanistic Interpretability / LLM Alignment / Activation Steering  
-**Keywords**: activation steering, prompt steering, token-specific coefficient, ReLU probe, PSR
+**Keywords**: activation steering, prompt steering, token-specific coefficient, ReLU probe, PSR  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/](https://en.papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/)  
 
 ## TL;DR
 This paper reinterprets "prompt steering" as a form of activation steering implemented by the LLM itself. By distilling activation differences injected by prompts using a **token-specific ReLU probe**, the authors develop the PSR (Prompt Steering Replacement) module. PSR outperforms existing activation steering methods (CAA, ReFT-R1, Stolfo, etc.) across three benchmarks and matches or surpasses prompting in AxBench and persona steering tasks.

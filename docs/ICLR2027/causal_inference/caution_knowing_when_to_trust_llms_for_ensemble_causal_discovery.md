@@ -14,13 +14,17 @@ content_hash: be15d0a6749e8586
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/causal_inference/caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/causal_inference/caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # CauTion: Knowing When to Trust LLMs for Ensemble Causal Discovery
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.03602](https://arxiv.org/abs/2606.03602)  
 **Code**: [https://anonymous.4open.science/r/CauTion-37C6](https://anonymous.4open.science/r/CauTion-37C6)  
 **Area**: Causal Inference  
-**Keywords**: Causal Discovery, Large Language Models, Trust Calibration, Ensemble Learning, Directed Acyclic Graph
+**Keywords**: Causal Discovery, Large Language Models, Trust Calibration, Ensemble Learning, Directed Acyclic Graph  
+**Web**: [https://en.papernotes.org/ICLR2027/causal_inference/caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery/](https://en.papernotes.org/ICLR2027/causal_inference/caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery/)  
 
 ## TL;DR
 CauTion is an annotation-free trust-calibrated ensemble framework that estimates the separate reliability of LLMs and statistical causal discovery algorithms via cross-algorithm consensus and leave-one-out evaluation, selectively invoking the LLM only when algorithmic evidence is indecisive to achieve the best or tied-best SHD and F1 across six standard benchmarks and a newly constructed synthetic network.

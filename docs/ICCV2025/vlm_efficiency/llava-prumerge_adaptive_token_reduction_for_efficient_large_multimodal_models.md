@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9c7dd98102b0d40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/llava-prumerge_adaptive_token_reduction_for_efficient_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/llava-prumerge_adaptive_token_reduction_for_efficient_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2403.15388](https://arxiv.org/abs/2403.15388)  
 **Code**: [https://github.com/yuzhangshang/LLaVA-PruMerge](https://github.com/yuzhangshang/LLaVA-PruMerge)  
 **Area**: Multimodal VLM
-**Keywords**: visual token compression, large multimodal models, token pruning and merging, attention sparsity, efficient inference
+**Keywords**: visual token compression, large multimodal models, token pruning and merging, attention sparsity, efficient inference  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/llava-prumerge_adaptive_token_reduction_for_efficient_large_multimodal_models/](https://en.papernotes.org/ICCV2025/vlm_efficiency/llava-prumerge_adaptive_token_reduction_for_efficient_large_multimodal_models/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fa3ef706e3c38b89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Algorithmic Fidelity of Large Language Models in Generating Synthetic German Public Opinions: A Case Study
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: fa3ef706e3c38b89
 **Code**: [soda-lmu/llm-opinion-german](https://github.com/soda-lmu/llm-opinion-german)  
 **Institution**: LMU Munich, Munich Center for Machine Learning, University of Maryland  
 **Area**: LLM/NLP  
-**Keywords**: algorithmic fidelity, opinion simulation, persona prompting, German survey, Jensen-Shannon distance, political bias
+**Keywords**: algorithmic fidelity, opinion simulation, persona prompting, German survey, Jensen-Shannon distance, political bias  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/](https://en.papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/)  
 
 ## TL;DR
 

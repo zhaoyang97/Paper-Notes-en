@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f18cdebda7f9b97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/empowering_multi-robot_cooperation_via_sequential_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/empowering_multi-robot_cooperation_via_sequential_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empowering Multi-Robot Cooperation via Sequential World Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IvUM6UwYCJ](https://openreview.net/forum?id=IvUM6UwYCJ)  
 **Code**: [SeqWM](https://openreview.net/forum?id=IvUM6UwYCJ) (Available on the paper homepage)  
 **Area**: Robotics / Multi-Agent Systems  
-**Keywords**: Multi-robot cooperation, world models, sequential paradigm, Model Predictive Path Integral, autoregressive dynamics modeling
+**Keywords**: Multi-robot cooperation, world models, sequential paradigm, Model Predictive Path Integral, autoregressive dynamics modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/empowering_multi-robot_cooperation_via_sequential_world_models/](https://en.papernotes.org/ICLR2026/robotics/empowering_multi-robot_cooperation_via_sequential_world_models/)  
 
 ## TL;DR
 

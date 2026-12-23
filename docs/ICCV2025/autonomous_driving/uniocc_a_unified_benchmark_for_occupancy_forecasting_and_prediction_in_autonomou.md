@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cee51b649b914a21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/uniocc_a_unified_benchmark_for_occupancy_forecasting_and_prediction_in_autonomou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/uniocc_a_unified_benchmark_for_occupancy_forecasting_and_prediction_in_autonomou/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniOcc: A Unified Benchmark for Occupancy Forecasting and Prediction in Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.24381](https://arxiv.org/abs/2503.24381)  
 **Code**: [uniocc.github.io](https://uniocc.github.io/)  
 **Area**: Autonomous Driving
-**Keywords**: Occupancy Grid Prediction, Occupancy Prediction Benchmark, Voxel Flow, Cross-Dataset Training, Cooperative Driving
+**Keywords**: Occupancy Grid Prediction, Occupancy Prediction Benchmark, Voxel Flow, Cross-Dataset Training, Cooperative Driving  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/uniocc_a_unified_benchmark_for_occupancy_forecasting_and_prediction_in_autonomou/](https://en.papernotes.org/ICCV2025/autonomous_driving/uniocc_a_unified_benchmark_for_occupancy_forecasting_and_prediction_in_autonomou/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1147de6d0262812c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sonar-TS: Search-Then-Verify Natural Language Querying for Time Series Databases
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.17001](https://arxiv.org/abs/2602.17001)  
 **Code**: https://github.com/Atlamtiz/Sonar-TS  
 **Area**: Time Series / Natural Language Querying / Neuro-symbolic Systems  
-**Keywords**: Time-series databases, natural language querying, neuro-symbolic, Text-to-SQL, morphological retrieval
+**Keywords**: Time-series databases, natural language querying, neuro-symbolic, Text-to-SQL, morphological retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/](https://en.papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/)  
 
 ## TL;DR
 Addressing the new problem of "querying morphological intent using natural language on massive Time Series Databases (TSDB)," this paper proposes the **Sonar-TS** neuro-symbolic framework. Much like active sonar, it first "pings" to coarsely filter candidate windows using SQL on multi-scale feature indices, then "locks on" to raw signals for precise verification using LLM-generated Python programs (Search-Then-Verify). Accompanied by **NLQTSBench**, the first benchmark for library-level long histories, Sonar-TS significantly outperforms traditional Text-to-SQL and Time-series Foundation Models on complex queries (average 0.61 vs. 0.16 for the strongest baseline).

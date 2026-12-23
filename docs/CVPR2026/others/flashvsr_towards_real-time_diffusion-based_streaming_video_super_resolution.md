@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 02391e67d62d5594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashVSR: Towards Real-time Diffusion-Based Streaming Video Super Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_FlashVSR_Towards_Real-time_Diffusion-Based_Streaming_Video_Super_Resolution_CVPR_2026_paper.html)  
 **Code**: https://zhuang2002.github.io/FlashVSR/ (Project page, committed to open-sourcing code/models/datasets)  
 **Area**: Video Super-Resolution / Image & Video Restoration  
-**Keywords**: Video Super-Resolution, Diffusion Models, One-step Distillation, Sparse Attention, Streaming Inference
+**Keywords**: Video Super-Resolution, Diffusion Models, One-step Distillation, Sparse Attention, Streaming Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/](https://en.papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/)  
 
 ## TL;DR
 FlashVSR is the first to establish a "one-step + streaming" framework for diffusion-based video super-resolution (VSR). It compresses a full-attention teacher into a single-step block-sparse causal student via a three-stage distillation pipeline, eliminates the training/inference resolution gap using locally-constrained sparse attention, and introduces a tiny conditional decoder that leverages low-resolution (LR) frames as conditions to bypass the 3D VAE decoding bottleneck (which usually consumes 70% of the runtime). This achieves a processing speed of approximately 17 FPS for $768\times1408$ videos on a single A100 GPU (11.8× faster than the fastest one-step diffusion VSR), while generating stable reconstructions at 1440p resolutions.

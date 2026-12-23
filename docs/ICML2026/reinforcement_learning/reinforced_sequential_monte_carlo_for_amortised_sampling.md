@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0efd194a21701a29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforced Sequential Monte Carlo for Amortised Sampling
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 0efd194a21701a29
 **Code**: https://github.com/hyeok9855/ReinforcedSMC (Available)  
 **Area**: Reinforcement Learning / Probabilistic Inference / Diffusion Models / Neural Samplers  
 **Keywords**: Amortised Sampling, SMC, MaxEnt RL, GFlowNet, Importance Weighted Replay  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/](https://en.papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/)  
 
 ## TL;DR
 This work unifies hierarchical variational inference (HVI), MaxEnt RL, and Sequential Monte Carlo (SMC)/Annealed Importance Sampling (AIS) into a single framework. The learned policy and flow function serve simultaneously as the proposal kernel and twisting target for SMC. Conversely, near-target samples produced by SMC are used as an off-policy behavior policy to train the neural sampler. Coupled with adaptive weight tempering and importance-weighted experience replay, this approach improves both mode coverage and training stability on multi-modal targets and the alanine dipeptide Boltzmann distribution.

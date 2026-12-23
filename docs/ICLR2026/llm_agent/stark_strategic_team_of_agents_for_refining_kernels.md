@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32c2e8a97b8f1775
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/) for clean math rendering, diagrams, and cross-venue search.
+
 # STARK: Strategic Team of Agents for Refining Kernels
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nWaZTH1JMx](https://openreview.net/forum?id=nWaZTH1JMx)  
 **Code**: None  
 **Area**: Agent / LLM Code Generation / GPU Kernel Optimization  
-**Keywords**: Multi-Agent, GPU Kernel Optimization, Policy Search, Tree Memory, KernelBench
+**Keywords**: Multi-Agent, GPU Kernel Optimization, Policy Search, Tree Memory, KernelBench  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/](https://en.papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/)  
 
 ## TL;DR
 STARK reformulates GPU kernel optimization into an agent framework of "professional team collaboration + policy search on tree memory." By utilizing three specialized LLM agents (plan/code/debug), grounded instructions with anchors, role-customized dynamic context windows, and adaptive $\epsilon$-greedy search, it simulates the iterative tuning process of senior engineers. It achieves up to 16× runtime speedup compared to baseline agents on KernelBench.

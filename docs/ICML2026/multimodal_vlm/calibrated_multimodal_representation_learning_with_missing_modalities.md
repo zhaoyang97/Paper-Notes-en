@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 734de89379bb5503
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/calibrated_multimodal_representation_learning_with_missing_modalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/calibrated_multimodal_representation_learning_with_missing_modalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrated Multimodal Representation Learning with Missing Modalities
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.12034](https://arxiv.org/abs/2511.12034)  
 **Code**: https://github.com/Xiaohao-Liu/CalMRL (Available)  
 **Area**: Multimodal VLM / Representation Learning / Missing Modalities  
-**Keywords**: Multimodal Alignment, Missing Modality, anchor shift, Probabilistic PCA, EM Algorithm
+**Keywords**: Multimodal Alignment, Missing Modality, anchor shift, Probabilistic PCA, EM Algorithm  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/calibrated_multimodal_representation_learning_with_missing_modalities/](https://en.papernotes.org/ICML2026/multimodal_vlm/calibrated_multimodal_representation_learning_with_missing_modalities/)  
 
 ## TL;DR
 Addressing the practical scenario of "training unified multimodal alignment using partial modality data such as V-T and A-T," this paper derives theoretical upper and lower bounds for "anchor shift" caused by missing modalities using singular value perturbation theory. It proposes CalMRL: a Probabilistic PCA-style generative model performs closed-form EM imputation for missing modalities in the representation space. The observed and imputed representations are jointly fed into the SVD alignment objective of GRAM/PMRL. On the VAST benchmark, the cross-modal average Recall@1 is improved from 44.8 to 54.2 (+9.4).

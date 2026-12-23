@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d1b0333eade4dfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/identifying_the_periodicity_of_information_in_natural_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/identifying_the_periodicity_of_information_in_natural_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifying the Periodicity of Information in Natural Language
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.27241](https://arxiv.org/abs/2510.27241)  
 **Code**: <https://github.com/CLCS-SUSTech/APS>  
 **Area**: Information-theoretic Linguistics / Information Density / Machine-generated Text Detection  
-**Keywords**: Information Periodicity, surprisal, AutoPeriod, Harmonic Regression, LLM Detection
+**Keywords**: Information Periodicity, surprisal, AutoPeriod, Harmonic Regression, LLM Detection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/identifying_the_periodicity_of_information_in_natural_language/](https://en.papernotes.org/ACL2026/llm_nlp/identifying_the_periodicity_of_information_in_natural_language/)  
 
 ## TL;DR
 This paper adapts the AutoPeriod detection algorithm from signal processing to token-surprisal sequences, proposing APS (AutoPeriod of Surprisal) to **directly detect** information density cycles at a single-document level (e.g., "one cycle every 53 tokens"). It discovers that approximately 11% of human-written documents exhibit strict periodicity, and the periodicity of LLM-generated text is twice as strong as that of humans (30% vs. 14.8%), providing direct evidence for the UID theory and offering explainable features for AI text detection.

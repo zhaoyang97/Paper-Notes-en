@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7a87dd2e72e6a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # RMNP: Row-Momentum Normalized Preconditioning for Scalable Matrix-Based Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.20527](https://arxiv.org/abs/2603.20527)  
 **Code**: The paper mentions "Our code is available at this link"  
 **Area**: Optimization Algorithms / LLM Pre-training  
-**Keywords**: Preconditioning, Muon, Newton-Schulz, Row Normalization, Transformer Hessian
+**Keywords**: Preconditioning, Muon, Newton-Schulz, Row Normalization, Transformer Hessian  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/](https://en.papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/)  
 
 ## TL;DR
 Based on the "row-block diagonal dominant" structure of the Transformer layer-wise Hessian, this paper replaces the expensive Newton-Schulz orthogonalization in the Muon optimizer with a single row-level $\ell_2$ normalization. This reduces the per-step preconditioning complexity from $\mathcal{O}(mn\min(m,n))$ to $\mathcal{O}(mn)$, resulting in a 13–44× wall-clock speedup in GPT-2 / LLaMA pre-training with slightly improved perplexity.

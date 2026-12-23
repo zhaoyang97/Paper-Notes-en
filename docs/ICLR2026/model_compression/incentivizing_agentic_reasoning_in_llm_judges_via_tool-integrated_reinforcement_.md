@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e474a844a532022
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/incentivizing_agentic_reasoning_in_llm_judges_via_tool-integrated_reinforcement_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/incentivizing_agentic_reasoning_in_llm_judges_via_tool-integrated_reinforcement_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentivizing Agentic Reasoning in LLM Judges via Tool-Integrated Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.23038](https://arxiv.org/abs/2510.23038)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: LLM-as-a-Judge, Tool-Integrated Reasoning, Reinforcement Learning, Code Execution, Evaluation
+**Keywords**: LLM-as-a-Judge, Tool-Integrated Reasoning, Reinforcement Learning, Code Execution, Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/incentivizing_agentic_reasoning_in_llm_judges_via_tool-integrated_reinforcement_/](https://en.papernotes.org/ICLR2026/model_compression/incentivizing_agentic_reasoning_in_llm_judges_via_tool-integrated_reinforcement_/)  
 
 ## TL;DR
 Proposes TIR-Judge, an end-to-end RL framework that trains LLM judge models to alternate between reasoning and code execution tools during the evaluation process. It outperforms 32B reasoning reward models with only 8B parameters across 7 public benchmarks, and TIR-Judge-Zero enables self-bootstrapped improvement without distillation.

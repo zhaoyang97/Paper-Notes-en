@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fd4b63300e1f2e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/from_backward_spreading_to_forward_replay_revisiting_target_construction_in_llm_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/from_backward_spreading_to_forward_replay_revisiting_target_construction_in_llm_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Backward Spreading to Forward Replay: Revisiting Target Construction in LLM Parameter Editing
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00358](https://arxiv.org/abs/2605.00358)  
 **Code**: https://github.com/jugechengzi/FE (Available)  
 **Area**: LLM (Other)  
-**Keywords**: Parameter Editing, MEMIT, Multi-layer Coordination, Forward Propagation, Hidden State
+**Keywords**: Parameter Editing, MEMIT, Multi-layer Coordination, Forward Propagation, Hidden State  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/from_backward_spreading_to_forward_replay_revisiting_target_construction_in_llm_/](https://en.papernotes.org/ICML2026/llm_nlp/from_backward_spreading_to_forward_replay_revisiting_target_construction_in_llm_/)  
 
 ## TL;DR
 This paper systematically analyzes why backward spreading in locate-then-edit works and where it falls short. It proposes forward replay: treating the hidden state of the first decisive layer as an optimization variable and performing a standard forward pass to obtain targets for subsequent layers. This achieves consistent performance gains over MEMIT/RECT/PRUNE/AlphaEdit without additional computational overhead.

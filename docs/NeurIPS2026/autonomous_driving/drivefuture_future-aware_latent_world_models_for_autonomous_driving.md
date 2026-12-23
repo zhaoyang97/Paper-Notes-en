@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 001de979e23549a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveFuture: Future-Aware Latent World Models for Autonomous Driving
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 001de979e23549a8
 **OpenReview**: [https://openreview.net/forum?id=tITD5xFjY8](https://openreview.net/forum?id=tITD5xFjY8)  
 **Area**: Autonomous Driving
 **Keywords**: Autonomous Driving, Latent World Model, Diffusion Trajectory Planning, Future-Conditioned Foresight, NAVSIM Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/)  
 
 ## TL;DR
 DriveFuture addresses the fundamental limitation in autonomous driving where latent world models treat future states merely as prediction targets rather than planning conditions, proposing to condition diffusion trajectory generation directly on future world states alongside LatentAlign training and Progressive Foresight Guidance (PFG) to break inference circularity, achieving 55.5 EPDMS on NAVSIM-v2 navhard.

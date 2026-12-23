@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46e43bf92ef9580f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/caddreamer_cad_object_generation_from_single-view_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/caddreamer_cad_object_generation_from_single-view_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # CADDreamer: CAD Object Generation from Single-view Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20732](https://arxiv.org/abs/2502.20732)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: CAD Reconstruction, Single-view 3D Generation, Boundary Representation, Diffusion Models, Geometric Optimization
+**Keywords**: CAD Reconstruction, Single-view 3D Generation, Boundary Representation, Diffusion Models, Geometric Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/caddreamer_cad_object_generation_from_single-view_images/](https://en.papernotes.org/CVPR2025/3d_generation/caddreamer_cad_object_generation_from_single-view_images/)  
 
 ## TL;DR
 

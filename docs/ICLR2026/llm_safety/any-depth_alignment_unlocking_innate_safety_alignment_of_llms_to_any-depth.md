@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2038468891864be3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any-Depth Alignment: Unlocking Innate Safety Alignment of LLMs to Any-Depth
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0fuYOuJyzl](https://openreview.net/forum?id=0fuYOuJyzl)  
 **Code**: TBD  
 **Area**: LLM Safety / Alignment / Inference-time Defense  
-**Keywords**: Shallow alignment, prefill attack, Safety Token, linear probe, inference-time defense
+**Keywords**: Shallow alignment, prefill attack, Safety Token, linear probe, inference-time defense  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/](https://en.papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/)  
 
 ## TL;DR
 Addressing the pain point where LLMs fail to maintain "shallow alignment" once harmful continuation begins, this paper discovers that safety signals are firmly anchored in "safety tokens" such as the assistant header and can be reactivated at any generation depth. The authors propose Any-Depth Alignment (ADA)—either re-injecting the header into the generation stream to re-evoke the model's innate refusal (ADA-RK) or directly applying a linear probe to the header's hidden states to detect harmfulness (ADA-LP). Without modifying model weights, ADA restores the refusal rate of deep prefill attacks (thousands of tokens) to nearly 100% and suppresses the Attack Success Rate (ASR) of GCG/AutoDAN/PAIR/TAP to below 3%.

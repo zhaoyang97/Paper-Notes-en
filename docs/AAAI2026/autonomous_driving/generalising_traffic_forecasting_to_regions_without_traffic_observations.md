@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bec513670562ba0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/generalising_traffic_forecasting_to_regions_without_traffic_observations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/generalising_traffic_forecasting_to_regions_without_traffic_observations/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenCast: Generalizing Traffic Forecasting to Regions without Observations
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.08947](https://arxiv.org/abs/2508.08947)  
 **Code**: [https://github.com/suzy0223/GenCast](https://github.com/suzy0223/GenCast)  
 **Area**: Autonomous Driving
-**Keywords**: traffic forecasting, spatial-temporal, physics-informed, graph neural networks, generalization
+**Keywords**: traffic forecasting, spatial-temporal, physics-informed, graph neural networks, generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/generalising_traffic_forecasting_to_regions_without_traffic_observations/](https://en.papernotes.org/AAAI2026/autonomous_driving/generalising_traffic_forecasting_to_regions_without_traffic_observations/)  
 
 
 ## TL;DR

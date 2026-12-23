@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f72b5b0f10690f28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/) for clean math rendering, diagrams, and cross-venue search.
+
 # Integrating Markov Blanket Discovery into Causal Representation Learning for Domain Generalization
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Causal Inference  
-**Keywords**: Markov Blanket, causal representation learning, domain generalization, invariant prediction, latent variables
+**Keywords**: Markov Blanket, causal representation learning, domain generalization, invariant prediction, latent variables  
+**Web**: [https://en.papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/](https://en.papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/)  
 
 ## TL;DR
 

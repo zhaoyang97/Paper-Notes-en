@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4399dbe5df9aedf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation
 
 **Conference**: ICLR 2026  
 **Code**: https://github.com/pickxiguapi/Embodied-R1  
 **Area**: Robotic Manipulation / Embodied AI  
-**Keywords**: Embodied Reasoning, pointing representation, reinforced fine-tuning, Vision-Language Models, zero-shot generalization
+**Keywords**: Embodied Reasoning, pointing representation, reinforced fine-tuning, Vision-Language Models, zero-shot generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/](https://en.papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/)  
 
 ## TL;DR
 Using "pointing" (2D coordinate points/trajectory sequences) as a unified embodiment-agnostic intermediate representation, a 3B parameter VLM is trained via two-stage reinforced fine-tuning (RFT). It achieves SOTA performance on 11 spatial reasoning benchmarks and 8 real-robot tasks, with a zero-shot success rate of 87.5%.

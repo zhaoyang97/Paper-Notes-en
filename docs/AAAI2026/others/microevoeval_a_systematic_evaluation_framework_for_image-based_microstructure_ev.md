@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d9c324de2d5d1bea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # MicroEvoEval: A Systematic Evaluation Framework for Image-Based Microstructure Evolution Prediction
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08955](https://arxiv.org/abs/2511.08955)  
 **Code**: [GitHub](https://github.com/ArcueidCroft/MircoEvoEval)  
 **Area**: LLM Evaluation
-**Keywords**: Microstructure evolution, spatiotemporal prediction, benchmark evaluation, deep learning surrogate models, materials science
+**Keywords**: Microstructure evolution, spatiotemporal prediction, benchmark evaluation, deep learning surrogate models, materials science  
+**Web**: [https://en.papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/](https://en.papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/)  
 
 ## TL;DR
 This paper introduces MicroEvoEval, the first standardized benchmark for image-level microstructure evolution prediction, encompassing 4 representative physical tasks (planar wave propagation, grain growth, spinodal decomposition, dendritic solidification), 14 models (5 domain-specific + 9 general spatiotemporal architectures), and a multi-dimensional evaluation framework (numerical accuracy + physical fidelity + computational efficiency). The study finds that modern general-purpose architectures (e.g., VMamba) outperform domain-specific models in long-term stability and physical fidelity while achieving an order-of-magnitude improvement in computational efficiency.

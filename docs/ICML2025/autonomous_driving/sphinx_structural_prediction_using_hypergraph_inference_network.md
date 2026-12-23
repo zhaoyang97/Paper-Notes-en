@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01924c6304a0af10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/sphinx_structural_prediction_using_hypergraph_inference_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/sphinx_structural_prediction_using_hypergraph_inference_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPHINX: Structural Prediction using Hypergraph Inference Network
 
 **Conference**: ICML2025  
 **arXiv**: [2410.03208](https://arxiv.org/abs/2410.03208)  
 **Code**: To be confirmed  
 **Area**: Structure Learning / Hypergraph Inference  
-**Keywords**: Hypergraph Inference, Higher-Order Relations, k-subset Sampling, Slot Attention, Trajectory Prediction
+**Keywords**: Hypergraph Inference, Higher-Order Relations, k-subset Sampling, Slot Attention, Trajectory Prediction  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/sphinx_structural_prediction_using_hypergraph_inference_network/](https://en.papernotes.org/ICML2025/autonomous_driving/sphinx_structural_prediction_using_hypergraph_inference_network/)  
 
 ## TL;DR
 This paper proposes SPHINX, an unsupervised hypergraph inference model that frames hyperedge discovery as a sequential soft clustering problem. By employing differentiable k-subset sampling, SPHINX generates discrete, sparse hypergraph structures that can be seamlessly integrated into any hypergraph neural network. SPHINX achieves a 90% overlap rate in hypergraph reconstruction on synthetic data and outperforms existing methods in NBA trajectory prediction and 3D object classification.

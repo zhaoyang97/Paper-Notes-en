@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c91ac60e0d5e8536
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/raise_requirement-adaptive_evolutionary_refinement_for_training-free_text-to-ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/raise_requirement-adaptive_evolutionary_refinement_for_training-free_text-to-ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAISE: Requirement-Adaptive Evolutionary Refinement for Training-Free Text-to-Image Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00483](https://arxiv.org/abs/2603.00483)  
 **Code**: [https://github.com/LiyaoJiang1998/RAISE](https://github.com/LiyaoJiang1998/RAISE)  
 **Area**: Image Generation  
-**Keywords**: Inference-time scaling, Text-to-image alignment, Evolutionary optimization, Requirement-driven, Multi-agent
+**Keywords**: Inference-time scaling, Text-to-image alignment, Evolutionary optimization, Requirement-driven, Multi-agent  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/raise_requirement-adaptive_evolutionary_refinement_for_training-free_text-to-ima/](https://en.papernotes.org/CVPR2026/image_generation/raise_requirement-adaptive_evolutionary_refinement_for_training-free_text-to-ima/)  
 
 ## TL;DR
 This paper proposes the RAISE framework, which models T2I generation as a requirement-driven adaptive evolutionary process. By decomposing prompts into structured checklists via a requirement analyzer, the framework concurrently evolves candidate populations through multi-action mutations (prompt rewriting, noise resampling, and instruction editing). It then employs tool-augmented visual verification to eliminate candidates that fail to meet requirements in each round. This achieves adaptive inference-time scaling—reaching a SOTA score of 0.94 on GenEval while reducing generated samples by 30-40% and VLM calls by 80% compared to reflection fine-tuning baselines.

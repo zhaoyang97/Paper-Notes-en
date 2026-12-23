@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f87fd9fdf75b92fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/syncdiff_synchronized_motion_diffusion_for_multi-body_human-object_interaction_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/syncdiff_synchronized_motion_diffusion_for_multi-body_human-object_interaction_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # SyncDiff: Synchronized Motion Diffusion for Multi-Body Human-Object Interaction Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.20104](https://arxiv.org/abs/2412.20104)  
 **Code**: [https://syncdiff.github.io/](https://syncdiff.github.io/)  
 **Area**: Others
-**Keywords**: Human-Object Interaction, Motion Synthesis, Diffusion Models, Multi-Body Synchronization, Frequency Decomposition
+**Keywords**: Human-Object Interaction, Motion Synthesis, Diffusion Models, Multi-Body Synchronization, Frequency Decomposition  
+**Web**: [https://en.papernotes.org/ICCV2025/others/syncdiff_synchronized_motion_diffusion_for_multi-body_human-object_interaction_s/](https://en.papernotes.org/ICCV2025/others/syncdiff_synchronized_motion_diffusion_for_multi-body_human-object_interaction_s/)  
 
 ## TL;DR
 

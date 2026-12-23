@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49e35859a8f428d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAPD: Dependency-Aware Parallel Decoding via Attention for Diffusion LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.12996](https://arxiv.org/abs/2603.12996)  
 **Code**: https://ai-isl.github.io/dapd (Project Page)  
 **Area**: LLM Efficiency / Diffusion Language Models / Parallel Decoding  
-**Keywords**: dLLM, Parallel Decoding, Self-Attention, Markov Random Field, Graph Coloring
+**Keywords**: dLLM, Parallel Decoding, Self-Attention, Markov Random Field, Graph Coloring  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms/](https://en.papernotes.org/ICML2026/image_restoration/dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms/)  
 
 ## TL;DR
 DAPD transforms the single-step parallel unmasking problem of dLLMs into a dynamic graph coloring problem of "selecting independent sets on self-attention-induced MRFs." Without any training, it simultaneously unmasks weakly dependent positions, reducing decoding steps to 1/3.87 of the original on LLaDA / Dream for multi-question mixed prompts with almost no loss in accuracy.

@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 23f4dd159e262c25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/) for clean math rendering, diagrams, and cross-venue search.
+
 # Manifold Embedding: A Point-to-Hyperplane Approach
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1532/)  
 **Code**: [https://aclanthology.org/2026.emnlp-main.1532/](https://aclanthology.org/2026.emnlp-main.1532/)  
 **Area**: LLM Reasoning  
-**Keywords**: Manifold embedding, Non-Euclidean neural networks, Point-to-hyperplane distance, Constant curvature geometry, Parameter-efficient fine-tuning
+**Keywords**: Manifold embedding, Non-Euclidean neural networks, Point-to-hyperplane distance, Constant curvature geometry, Parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/](https://en.papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/)  
 
 ## TL;DR
 This paper introduces the Point-to-Hyperplane Distance Map (PHDM), an auditable, parameter-free Euclidean-to-manifold mapping that interprets each Euclidean feature scalar as an exact signed geodesic distance to a canonical orthogonal hyperplane, providing closed-form solutions across four constant-curvature geometries that consistently outperform exponential map baselines in LLM arithmetic reasoning, image classification, and graph learning.

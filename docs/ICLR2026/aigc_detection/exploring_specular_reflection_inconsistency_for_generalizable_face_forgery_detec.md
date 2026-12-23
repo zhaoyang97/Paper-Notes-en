@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a312bf427c3c6207
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Specular Reflection Inconsistency for Generalizable Face Forgery Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KwXkLYmZvR](https://openreview.net/forum?id=KwXkLYmZvR)  
 **Code**: None  
 **Area**: AIGC Detection / Face Forgery Detection  
-**Keywords**: deepfake detection, specular reflection, Phong illumination model, Retinex texture, cross-attention
+**Keywords**: deepfake detection, specular reflection, Phong illumination model, Retinex texture, cross-attention  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/](https://en.papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/)  
 
 ## TL;DR
 Starting from the physical principles of facial imaging, this paper notes that the "specular reflection" component in the Phong illumination model possesses the most parameters, the strongest nonlinearity, and is the hardest to replicate by forgery methods. Consequently, it employs Retinex texture estimation to accurately isolate specular reflection and uses a two-stage cross-attention network, SRI-Net, to model the inconsistencies among "specular reflection $\leftrightarrow$ texture $\leftrightarrow$ direct light." This approach achieves SOTA results on both traditional deepfakes and diffusion-generated faces.

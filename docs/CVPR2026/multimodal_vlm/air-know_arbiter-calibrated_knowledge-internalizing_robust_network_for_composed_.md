@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5748475e53ea0742
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Air-Know: Arbiter-Calibrated Knowledge-Internalizing Robust Network for Composed Image Retrieval
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.19386](https://arxiv.org/abs/2604.19386)  
 **Code**: https://github.com/ZhihFu/Air-Know/ (Available)  
 **Area**: Multimodal VLM / Composed Image Retrieval / Robust Learning from Noisy Labels  
-**Keywords**: Composed Image Retrieval, Noisy Triplet Correspondence, MLLM Arbiter, Bayesian Geometric Discrimination, Dual-stream Correction
+**Keywords**: Composed Image Retrieval, Noisy Triplet Correspondence, MLLM Arbiter, Bayesian Geometric Discrimination, Dual-stream Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/)  
 
 ## TL;DR
 Addressing the failure of the traditional "small-loss" assumption in Composed Image Retrieval (CIR) due to "partial matching" noise, this paper uses an MLLM to offline label a high-precision anchor set and distills it into a lightweight Bayesian proxy for online confidence estimation. By diverting training data into "Clean Alignment" and "Feedback Correction" streams, the method decouples the arbiter from the learner to avoid representation pollution, significantly outperforming existing SOTA in high-noise CIR settings.

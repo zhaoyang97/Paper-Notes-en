@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5aaf91c5bd1aeaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/spatia_video_generation_with_updatable_spatial_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/spatia_video_generation_with_updatable_spatial_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatia: Video Generation with Updatable Spatial Memory
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Spatia_Video_Generation_with_Updatable_Spatial_Memory_CVPR_2026_paper.html)  
 **Code**: None (Project page: https://zhaojingjing713.github.io/Spatia/)  
 **Area**: Video Generation  
-**Keywords**: Long-term video generation, spatial memory, scene point cloud, camera control, ControlNet
+**Keywords**: Long-term video generation, spatial memory, scene point cloud, camera control, ControlNet  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/spatia_video_generation_with_updatable_spatial_memory/](https://en.papernotes.org/CVPR2026/video_generation/spatia_video_generation_with_updatable_spatial_memory/)  
 
 ## TL;DR
 Spatia equips video generation models with an "updatable spatial memory" by explicitly maintaining the scene as a 3D point cloud. After generating each video segment, the point cloud is updated using visual SLAM, and the point cloud is then projected back to constrain the next stage of generation. This allows the model to "remember" visited locations over long sequences while enabling clean separation of static scenes and dynamic objects, explicit camera control, and 3D interactive editing.

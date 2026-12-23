@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c283e1284ccc981
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/celo2_towards_learned_optimization_free_lunch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/celo2_towards_learned_optimization_free_lunch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Celo2: Towards Learned Optimization Free Lunch
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.19142](https://arxiv.org/abs/2602.19142)  
 **Code**: [https://github.com/amoudgl/celo2](https://github.com/amoudgl/celo2)  
 **Area**: Optimization  
-**Keywords**: Learned Optimizer, Meta-learning, Meta-generalization, Normalized Update Rules, AdamW Alternative
+**Keywords**: Learned Optimizer, Meta-learning, Meta-generalization, Normalized Update Rules, AdamW Alternative  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/celo2_towards_learned_optimization_free_lunch/](https://en.papernotes.org/ICLR2026/optimization/celo2_towards_learned_optimization_free_lunch/)  
 
 ## TL;DR
 

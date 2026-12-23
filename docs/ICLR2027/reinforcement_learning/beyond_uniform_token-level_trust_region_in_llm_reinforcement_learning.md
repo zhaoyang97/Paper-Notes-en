@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: eff2d5198b8bfccd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Uniform Token-Level Trust Region in LLM Reinforcement Learning
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: eff2d5198b8bfccd
 **OpenReview**: [https://openreview.net/forum?id=XPE0YgOE6H](https://openreview.net/forum?id=XPE0YgOE6H)  
 **Paper**: [Project Page](https://hunyuan-cppo.github.io)  
 **Area**: Reinforcement Learning  
-**Keywords**: LLM Reinforcement Learning, Trust Region, Policy Optimization, Cumulative Prefix Divergence, RLVR
+**Keywords**: LLM Reinforcement Learning, Trust Region, Policy Optimization, Cumulative Prefix Divergence, RLVR  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/](https://en.papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/)  
 
 ## TL;DR
 This paper introduces Cumulative Prefix-divergence Policy Optimization (CPPO), a drop-in token-level trust-region mask combining linearly decreasing position weights with a cumulative prefix divergence budget, outperforming PPO/GRPO/DPPO/TRM baselines across four Qwen3 scales and gaining +5.56 points over DPPO on Qwen3-30B-A3B-Base with 16k rollouts.

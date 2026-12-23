@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: d3aeefe04730590f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuoDiscover: Code Optimization by Discovering What to Optimize and How to Evaluate
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.17184](https://arxiv.org/abs/2610.17184)  
 **OpenReview**: [https://openreview.net/forum?id=8ToDSnOfqT](https://openreview.net/forum?id=8ToDSnOfqT)  
 **Area**: Code Intelligence  
-**Keywords**: Code Optimization, Autonomous Discovery, Proxy Evaluator, Fidelity Testing, Multi-Agent Orchestration
+**Keywords**: Code Optimization, Autonomous Discovery, Proxy Evaluator, Fidelity Testing, Multi-Agent Orchestration  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/](https://en.papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/)  
 
 ## TL;DR
 To break the evaluation bottleneck in real-world code optimization where a single true evaluation takes minutes to hours, DuoDiscover deploys a bottom-up fleet of coding agents that jointly discover local optimization targets and fast proxy evaluators (yardsticks) guarded by continuous rank-correlation fidelity tests, outperforming human experts and strong baselines across repositories, GPU/TPU kernels, production systems, and CPU microarchitecture design.

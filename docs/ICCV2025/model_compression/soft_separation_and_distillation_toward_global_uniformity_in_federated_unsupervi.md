@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0ea7bf88cf99a90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/soft_separation_and_distillation_toward_global_uniformity_in_federated_unsupervi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/soft_separation_and_distillation_toward_global_uniformity_in_federated_unsupervi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Separation and Distillation: Toward Global Uniformity in Federated Unsupervised Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01251](https://arxiv.org/abs/2508.01251)  
 **Code**: [https://ssd-uniformity.github.io/](https://ssd-uniformity.github.io/)  
 **Area**: Model Compression / Federated Learning
-**Keywords**: Federated Unsupervised Learning, Representation Uniformity, Dimension Scaling Regularization, Projector Distillation, Non-IID
+**Keywords**: Federated Unsupervised Learning, Representation Uniformity, Dimension Scaling Regularization, Projector Distillation, Non-IID  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/soft_separation_and_distillation_toward_global_uniformity_in_federated_unsupervi/](https://en.papernotes.org/ICCV2025/model_compression/soft_separation_and_distillation_toward_global_uniformity_in_federated_unsupervi/)  
 
 ## TL;DR
 

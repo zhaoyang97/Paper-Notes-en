@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a3e1e7dd1ee008c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpEx: A Spectral Approach to Explainable Clustering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00885](https://arxiv.org/abs/2511.00885)  
 **Code**: [GitHub](https://github.com/talargv/SpEx)  
 **Area**: Explainable Clustering, Spectral Methods, Graph Partitioning
-**Keywords**: Explainable clustering, spectral graph partitioning, coordinate cuts, decision trees, Cheeger inequality
+**Keywords**: Explainable clustering, spectral graph partitioning, coordinate cuts, decision trees, Cheeger inequality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/](https://en.papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/)  
 
 ## TL;DR
 This paper proposes SpEx, a general spectral graph partitioning-based framework for explainable clustering that can "round" any reference clustering (without requiring centroids) into an explainable clustering via coordinate-cut decision trees, or perform reference-free clustering directly on a kNN graph.

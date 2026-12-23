@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e151fe27c10a848c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/) for clean math rendering, diagrams, and cross-venue search.
+
 # PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: e151fe27c10a848c
 **Code**: [lokali/PersonaX](https://github.com/lokali/PersonaX)  
 **Area**: Human Understanding  
 **Keywords**: multimodal dataset, behavior traits, Big Five, causal representation learning, LLM, identifiability  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/](https://en.papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/)  
 
 ## TL;DR
 Ours constructs the PersonaX multimodal dataset (containing LLM-inferred Big Five behavior traits, facial embeddings, and biographical metadata) and proposes a two-layer analysis framework: structured independence testing + unstructured causal representation learning (with identifiability theoretical guarantees) to reveal cross-modal causal structures.

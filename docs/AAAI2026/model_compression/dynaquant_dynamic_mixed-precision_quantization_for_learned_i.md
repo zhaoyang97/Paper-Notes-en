@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98593da2c10685de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaQuant: Dynamic Mixed-Precision Quantization for Learned Image Compression
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07903](https://arxiv.org/abs/2511.07903)  
 **Code**: [https://github.com/baoyu2020/DynaQuant](https://github.com/baoyu2020/DynaQuant)  
 **Area**: Model Compression
-**Keywords**: Image compression quantization, mixed-precision, dynamic bit-width allocation, quantization-aware training, learned image compression
+**Keywords**: Image compression quantization, mixed-precision, dynamic bit-width allocation, quantization-aware training, learned image compression  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/](https://en.papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/)  
 
 ## TL;DR
 To address the deployment inefficiency of learned image compression (LIC) models, this paper proposes DynaQuant, a framework that achieves content-adaptive quantization at the parameter level via learnable scale/zero-point combined with a Distance-Aware Gradient Modulator, and dynamically assigns optimal bit-widths per layer at the architecture level via a lightweight Bit-Width Selector. Across three baselines (Cheng2020, ELIC, Ballé), the framework achieves near-FP32 R-D performance while delivering up to 5.17× speedup and reducing model size to approximately 1/4 of the original.

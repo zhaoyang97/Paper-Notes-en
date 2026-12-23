@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fcd1099ffc53d3bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Retrieval Systems with Inference-Time Logical Reasoning
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: fcd1099ffc53d3bf
 **Authors**: Felix Faltings, Wei Wei, Yujia Bao  
 **Affiliations**: MIT, Accenture Center for Advanced AI  
 **Area**: LLM Inference / Information Retrieval  
-**Keywords**: Logical Reasoning, Inference-Time Reasoning, Fuzzy Logic, Compositional Queries, Dense Retrieval, Negation Handling
+**Keywords**: Logical Reasoning, Inference-Time Reasoning, Fuzzy Logic, Compositional Queries, Dense Retrieval, Negation Handling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/](https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/)  
 
 ## TL;DR
 

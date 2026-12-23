@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1387f14488e06674
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatiaLab: Can Vision-Language Models Perform Spatial Reasoning in the Wild?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03916](https://arxiv.org/abs/2602.03916)  
 **Code**: [spatialab-reasoning.github.io](https://spatialab-reasoning.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: Spatial Reasoning, VLM Benchmark, MCQ Evaluation, Open-ended Evaluation, Real-world Scenarios
+**Keywords**: Spatial Reasoning, VLM Benchmark, MCQ Evaluation, Open-ended Evaluation, Real-world Scenarios  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/)  
 
 ## TL;DR
 SpatiaLab is introduced as a real-world spatial reasoning benchmark containing 1,400 vision-QA pairs across 6 major categories and 30 subcategories. Supporting both MCQ and open-ended evaluations, it reveals a significant spatial reasoning gap between the strongest current VLM (InternVL3.5-72B at 54.93% MCQ) and humans (87.57%), with the disparity widening in open-ended settings.

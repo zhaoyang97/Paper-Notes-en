@@ -13,13 +13,17 @@ tags:
   - "vision-language model"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gym-Anything: Turn Any Software into an Agent Environment
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.06126](https://arxiv.org/abs/2604.06126)  
 **Code**: [https://cmu-l3.github.io/gym-anything](https://cmu-l3.github.io/gym-anything)  
 **Area**: LLM Agent  
-**Keywords**: computer-use agents, environment construction, multi-agent systems, long-horizon benchmark, vision-language model
+**Keywords**: computer-use agents, environment construction, multi-agent systems, long-horizon benchmark, vision-language model  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/](https://en.papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/)  
 
 ## TL;DR
 Gym-Anything introduces an automated environment-building framework via a multi-agent creation-audit loop grounded in U.S. GDP data, converting 200 software applications into standardized CUA environments and constructing CUA-World with 10K+ tasks alongside the challenging CUA-World-Long benchmark.

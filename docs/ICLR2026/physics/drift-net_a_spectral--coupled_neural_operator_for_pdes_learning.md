@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a0da89683195dbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRIFT-Net: A Spectral--Coupled Neural Operator for PDEs Learning
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.24868](https://arxiv.org/abs/2509.24868)  
 **Code**: None  
 **Area**: Scientific Computing  
-**Keywords**: neural operator, PDE, spectral coupling, dual-branch, Navier-Stokes
+**Keywords**: neural operator, PDE, spectral coupling, dual-branch, Navier-Stokes  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/](https://en.papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/)  
 
 ## TL;DR
 The authors propose DRIFT-Net, a dual-branch neural operator that resolves the autoregressive drift issue caused by insufficient global spectral coupling in windowed attention. By combining controlled low-frequency mixing (spectral branch) with local detail fidelity (image branch) via radial gating bandwidth fusion, it reduces errors on Navier-Stokes benchmarks by 7%-54%.

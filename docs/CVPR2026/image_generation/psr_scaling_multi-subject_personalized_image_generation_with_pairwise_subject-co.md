@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37f3cd53e50b74a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSR: Scaling Multi-Subject Personalized Image Generation with Pairwise Subject-Consistency Rewards
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.01236](https://arxiv.org/abs/2512.01236)  
 **Code**: [https://github.com/wang-shulei/PSR](https://github.com/wang-shulei/PSR)  
 **Area**: Diffusion Models / Personalized Generation  
-**Keywords**: Multi-subject personalized generation, subject consistency, reinforcement learning, pairwise rewards, positional encoding
+**Keywords**: Multi-subject personalized generation, subject consistency, reinforcement learning, pairwise rewards, positional encoding  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/](https://en.papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/)  
 
 ## TL;DR
 To address poor subject consistency and insufficient text compliance in multi-subject personalized image generation, this paper proposes a scalable multi-subject data construction pipeline and Pairwise Subject-Consistency Rewards (PSR). Through a two-stage training process (SFT + RL), the method comprehensively outperforms existing SOTA on the self-constructed PSRBench.

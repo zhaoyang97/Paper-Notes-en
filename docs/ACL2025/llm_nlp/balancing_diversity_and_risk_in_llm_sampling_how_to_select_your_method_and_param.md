@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3dca7facaa212b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing Diversity and Risk in LLM Sampling: How to Select Your Method and Parameter for Open-Ended Text Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.13586](https://arxiv.org/abs/2408.13586)  
 **Code**: [https://github.com/ZhouYuxuanYX/Benchmarking-and-Guiding-Adaptive-Sampling-Decoding-for-LLMs](https://github.com/ZhouYuxuanYX/Benchmarking-and-Guiding-Adaptive-Sampling-Decoding-for-LLMs)  
 **Area**: LLM (Other)  
-**Keywords**: Sampling decoding strategy, Truncation sampling, Diversity-risk trade-off, Prefix tree, Parameter selection
+**Keywords**: Sampling decoding strategy, Truncation sampling, Diversity-risk trade-off, Prefix tree, Parameter selection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/](https://en.papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/)  
 
 ## TL;DR
 This paper proposes a systematic evaluation framework based on Context-Preserving Prefix Trees (CP-Trie) to evaluate the intrinsic adaptability of truncation sampling methods between diversity and risk using probability-free and tuning-free metrics, providing practical guidance for parameter selection in real-world applications.

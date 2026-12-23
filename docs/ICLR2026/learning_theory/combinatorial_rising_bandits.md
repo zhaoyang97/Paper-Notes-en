@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1c81129a8b72c396
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/combinatorial_rising_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/combinatorial_rising_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Combinatorial Rising Bandits
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 1c81129a8b72c396
 **Code**: https://github.com/ml-postech/Combinatorial-Rising-Bandits  
 **Area**: Learning Theory / Bandits / Online Learning  
 **Keywords**: Combinatorial bandit, rising bandit, online learning, regret bound, semi-bandit  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/combinatorial_rising_bandits/](https://en.papernotes.org/ICLR2026/learning_theory/combinatorial_rising_bandits/)  
 
 ## TL;DR
 This paper proposes the Combinatorial Rising Bandit framework to characterize online learning problems where combinatorial actions consist of base arms that strengthen with use. It introduces the CRUCB algorithm, which utilizes Future-UCB at the base arm level to estimate long-term potential. Theoretical analysis provides regret guarantees close to the lower bound, and experiments show superior performance over existing bandit methods in synthetic shortest path and AntMaze hierarchical reinforcement learning tasks.

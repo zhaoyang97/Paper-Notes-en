@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 520c19a0f44bcde7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/) for clean math rendering, diagrams, and cross-venue search.
+
 # XDecomposer: Learning Prior-Free Set Decomposition for Multiphase X-ray Diffraction
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 520c19a0f44bcde7
 **OpenReview**: [https://openreview.net/forum?id=2Q4B95mpTf](https://openreview.net/forum?id=2Q4B95mpTf)  
 **Code**: [https://github.com/Licht0812/XDecomposer](https://github.com/Licht0812/XDecomposer)  
 **Area**: Medical Imaging  
-**Keywords**: powder X-ray diffraction, multiphase separation, blind source separation, set prediction, self-supervised pretraining
+**Keywords**: powder X-ray diffraction, multiphase separation, blind source separation, set prediction, self-supervised pretraining  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/](https://en.papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/)  
 
 ## TL;DR
 To tackle severe peak overlap and unknown phase mixtures in multiphase powder X-ray diffraction (PXRD), XDecomposer formulates multiphase analysis as a blind source separation set-prediction task, combining self-supervised global pretraining, phase-query latent modulation, and physics-consistent continuous masking to cleanly disentangle single-phase signals and abundance ratios in one shot without candidate phase priors.

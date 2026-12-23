@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc4e9756d3034ec0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Vision-Language Models for Time Series Anomaly Detection
 
 **Conference**: AAAI2026 Oral  
 **arXiv**: [2506.06836](https://arxiv.org/abs/2506.06836)  
 **Code**: [ZLHe0/VLM4TS](https://github.com/ZLHe0/VLM4TS)  
 **Area**: Multimodal VLM
-**Keywords**: time series anomaly detection, VLM, vision transformer, zero-shot, ViT4TS
+**Keywords**: time series anomaly detection, VLM, vision transformer, zero-shot, ViT4TS  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/](https://en.papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/)  
 
 ## TL;DR
 A two-stage zero-shot time series anomaly detection framework is proposed: ViT4TS employs a lightweight ViT to perform multi-scale cross-patch matching on line-chart renderings of time series for candidate anomaly interval localization, while VLM4TS leverages GPT-4o with global temporal context to validate and refine detection results. The framework achieves F1-max surpassing the best baseline by 24.6% across 11 benchmarks, with token consumption only 1/36 of existing LLM-based methods.

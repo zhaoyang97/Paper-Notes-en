@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a57afd240addba15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/sdeval_safety_dynamic_evaluation_for_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/sdeval_safety_dynamic_evaluation_for_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDEval: Safety Dynamic Evaluation for Multimodal Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.06142](https://arxiv.org/abs/2508.06142)  
 **Code**: [SDEval](https://github.com/hq-King/SDEval)  
 **Area**: Multimodal VLM
-**Keywords**: MLLM safety, dynamic evaluation, data leakage, jailbreak attacks, safety benchmark
+**Keywords**: MLLM safety, dynamic evaluation, data leakage, jailbreak attacks, safety benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/sdeval_safety_dynamic_evaluation_for_multimodal_large_language_models/](https://en.papernotes.org/AAAI2026/multimodal_vlm/sdeval_safety_dynamic_evaluation_for_multimodal_large_language_models/)  
 
 ## TL;DR
 

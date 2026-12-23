@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3336198ab58fc8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEAL: Generalizable 3D Affordance Learning with Cross-Modal Consistency
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09511](https://arxiv.org/abs/2412.09511)  
 **Code**: [https://github.com/DylanOrange/geal](https://github.com/DylanOrange/geal)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Affordance, Cross-Modal Alignment, Gaussian Splatting, Robustness Benchmark, 2D-3D Knowledge Transfer
+**Keywords**: 3D Affordance, Cross-Modal Alignment, Gaussian Splatting, Robustness Benchmark, 2D-3D Knowledge Transfer  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/](https://en.papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/)  
 
 ## TL;DR
 GEAL proposes a dual-branch architecture that leverages 3D Gaussian Splatting to render point clouds into realistic 2D images, utilizing the generalization capabilities of pre-trained 2D foundation models. Through granularity-adaptive fusion and 2D-3D consistency alignment, it achieves cross-modal knowledge transfer, outperforming existing 3D affordance methods across both standard and corrupted data benchmarks.

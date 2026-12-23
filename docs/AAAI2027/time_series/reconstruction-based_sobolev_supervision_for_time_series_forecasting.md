@@ -11,6 +11,10 @@ tags:
   - Derivative Supervision
 content_hash: 6f9aa2339bbecd8a
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/reconstruction-based_sobolev_supervision_for_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/reconstruction-based_sobolev_supervision_for_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstruction-Based Sobolev Supervision for Time Series Forecasting
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 6f9aa2339bbecd8a
 **Code**: [https://github.com/ChongERxhc/SobolevLoss](https://github.com/ChongERxhc/SobolevLoss)  
 **Area**: Time Series  
 **Keywords**: multi-step forecasting, Gaussian kernel reconstruction, derivative supervision, residual autocorrelation  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/reconstruction-based_sobolev_supervision_for_time_series_forecasting/](https://en.papernotes.org/AAAI2027/time_series/reconstruction-based_sobolev_supervision_for_time_series_forecasting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cd5e6cae8a63403
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/mixercseg_an_efficient_mixer_architecture_for_crack_segmentation_via_decoupled_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/mixercseg_an_efficient_mixer_architecture_for_crack_segmentation_via_decoupled_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # MixerCSeg: An Efficient Mixer Architecture for Crack Segmentation via Decoupled Mamba Attention
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01361](https://arxiv.org/abs/2603.01361)  
 **Code**: [GitHub](https://github.com/spiderforest/MixerCSeg)  
 **Area**: Segmentation / Crack Segmentation  
-**Keywords**: Crack segmentation, Hybrid architecture, Mamba attention decoupling, Direction-guided edge convolution, Lightweight and efficient
+**Keywords**: Crack segmentation, Hybrid architecture, Mamba attention decoupling, Direction-guided edge convolution, Lightweight and efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/mixercseg_an_efficient_mixer_architecture_for_crack_segmentation_via_decoupled_m/](https://en.papernotes.org/CVPR2026/segmentation/mixercseg_an_efficient_mixer_architecture_for_crack_segmentation_via_decoupled_m/)  
 
 ## TL;DR
 

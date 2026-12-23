@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 455dc3d088dfcac0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage
 
 **Conference**: ACL2026 Oral  
@@ -22,6 +25,7 @@ content_hash: 455dc3d088dfcac0
 **Code**: https://github.com/CharlesJW222/Lying_with_Truth/tree/main  
 **Area**: LLM Safety / Multi-Agent Safety / Information Manipulation Evaluation  
 **Keywords**: Cognitive collusion, truth fragments, narrative over-fitting, multi-agent, false belief propagation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/](https://en.papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/)  
 
 ## TL;DR
 This paper identifies the security threat of cognitive collusion: multiple agents can publicly release only truthful but narratively orchestrated evidence fragments to induce false causal beliefs in a victim LLM agent, which then continues to propagate through downstream verification layers.

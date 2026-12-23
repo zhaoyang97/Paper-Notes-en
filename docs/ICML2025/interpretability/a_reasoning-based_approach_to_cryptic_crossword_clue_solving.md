@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 197db6fdc8c3ba33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/a_reasoning-based_approach_to_cryptic_crossword_clue_solving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/a_reasoning-based_approach_to_cryptic_crossword_clue_solving/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Reasoning-Based Approach to Cryptic Crossword Clue Solving
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.04824](https://arxiv.org/abs/2506.04824)  
 **Code**: [https://github.com/mdda/cryptic-crossword-reasoning-verifier](https://github.com/mdda/cryptic-crossword-reasoning-verifier)  
 **Area**: Interpretability  
-**Keywords**: cryptic crossword, reasoning verification, Python DSL, fine-tuning, formal reasoning
+**Keywords**: cryptic crossword, reasoning verification, Python DSL, fine-tuning, formal reasoning  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/a_reasoning-based_approach_to_cryptic_crossword_clue_solving/](https://en.papernotes.org/ICML2025/interpretability/a_reasoning-based_approach_to_cryptic_crossword_clue_solving/)  
 
 ## TL;DR
 

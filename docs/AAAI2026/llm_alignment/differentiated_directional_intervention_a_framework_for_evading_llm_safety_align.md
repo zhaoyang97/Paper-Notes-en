@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf1b6e6c39307540
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/differentiated_directional_intervention_a_framework_for_evading_llm_safety_align/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/differentiated_directional_intervention_a_framework_for_evading_llm_safety_align/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiated Directional Intervention: A Framework for Evading LLM Safety Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06852](https://arxiv.org/abs/2511.06852)  
 **Code**: None  
 **Area**: LLM Alignment
-**Keywords**: LLM safety, jailbreak attacks, activation manipulation, safety alignment, interpretability
+**Keywords**: LLM safety, jailbreak attacks, activation manipulation, safety alignment, interpretability  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/differentiated_directional_intervention_a_framework_for_evading_llm_safety_align/](https://en.papernotes.org/AAAI2026/llm_alignment/differentiated_directional_intervention_a_framework_for_evading_llm_safety_align/)  
 
 ## TL;DR
 This work deconstructs the internal representations of LLM safety alignment from the conventional "single refusal direction" into two functionally independent directions — a **harm detection direction** and a **refusal execution direction** — and proposes the DBDI framework, which applies adaptive projection elimination and direct steering to intervene on each direction separately, achieving a 97.88% attack success rate (ASR) on Llama-2.

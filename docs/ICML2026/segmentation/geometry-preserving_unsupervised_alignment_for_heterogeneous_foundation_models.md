@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 10a9b69a61a17c54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Preserving Unsupervised Alignment for Heterogeneous Foundation Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04385](https://arxiv.org/abs/2606.04385)  
 **Code**: https://github.com/Yuteam14/GPUA (Available)  
 **Area**: Self-Supervised / Representation Learning / Multi-modal Alignment  
-**Keywords**: Visual Foundation Models, VFM-VLM Fusion, Cross-lingual Alignment, Orthogonal Procrustes, Sinkhorn, hubness
+**Keywords**: Visual Foundation Models, VFM-VLM Fusion, Cross-lingual Alignment, Orthogonal Procrustes, Sinkhorn, hubness  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/](https://en.papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/)  
 
 ## TL;DR
 GPUA treats VLMs like CLIP (rich semantics, insufficient local precision) and VFMs like DINOv3 (fine-grained detail, lacking semantics) as two "visual languages." It uses Optimal Transport to mine soft correspondences and solves the Orthogonal Procrustes problem to learn a geometry-preserving linear mapping that translates VFM features into the VLM space. This process is entirely unsupervised, requires no updates to pre-trained parameters, and achieves an average 11.8% improvement in zero-shot classification.

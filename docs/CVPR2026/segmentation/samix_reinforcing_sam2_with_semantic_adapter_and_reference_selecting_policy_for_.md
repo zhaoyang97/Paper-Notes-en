@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bac9c1d20cb3bb39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAMIX: Reinforcing SAM2 with Semantic Adapter and Reference Selecting Policy for Mix-Supervised Segmentation
 
 **Conference**: CVPR 2026  
 **paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAMIX_Reinforcing_SAM2_with_Semantic_Adapter_and_Reference_Selecting_Policy_CVPR_2026_paper.html)  
 **Code**: https://github.com/Huster-Hq/SAMIX  
 **Area**: Semantic Segmentation  
-**Keywords**: Mix-supervised segmentation, SAM2, Semantic Adapter, Reinforcement Learning, Pseudo-label generation
+**Keywords**: Mix-supervised segmentation, SAM2, Semantic Adapter, Reinforcement Learning, Pseudo-label generation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/](https://en.papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/)  
 
 ## TL;DR
 SAMIX transforms the video "instance tracking" memory mechanism of SAM2 into cross-image "semantic tracking." By employing a lightweight semantic adapter and a reference selecting policy network trained via reinforcement learning, it selects a set of semantically similar reference images for each weakly-labeled or unlabeled image as dense contextual prompts. This generates high-quality pseudo-labels to unify mixed-supervised training (mask/box/scribble/point/class/unlabeled), achieving SOTA performance on VOC, Cityscapes, Camouflaged Object Detection (COD), and polyp segmentation datasets.

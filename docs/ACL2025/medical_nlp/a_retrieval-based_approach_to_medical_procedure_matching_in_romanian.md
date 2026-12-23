@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a732544c48c345ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/a_retrieval-based_approach_to_medical_procedure_matching_in_romanian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/a_retrieval-based_approach_to_medical_procedure_matching_in_romanian/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Retrieval-Based Approach to Medical Procedure Matching in Romanian
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.20556](https://arxiv.org/abs/2503.20556)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: Medical Procedure Matching, Retrieval, Sentence Embeddings, Metric Learning, Low-resource Languages
+**Keywords**: Medical Procedure Matching, Retrieval, Sentence Embeddings, Metric Learning, Low-resource Languages  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/a_retrieval-based_approach_to_medical_procedure_matching_in_romanian/](https://en.papernotes.org/ACL2025/medical_nlp/a_retrieval-based_approach_to_medical_procedure_matching_in_romanian/)  
 
 ## TL;DR
 

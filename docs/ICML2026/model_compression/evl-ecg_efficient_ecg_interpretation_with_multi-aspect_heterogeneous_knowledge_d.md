@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87e76efcf5248c70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVL-ECG: Efficient ECG Interpretation With Multi-Aspect Heterogeneous Knowledge Distillation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29977](https://arxiv.org/abs/2605.29977)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging / VLM Distillation / ECG Interpretation  
-**Keywords**: ECG Foundation Models, Cross-Architecture Knowledge Distillation, Multi-Head Cross-Attention, Optimal Transport, Geometric Relation Matching
+**Keywords**: ECG Foundation Models, Cross-Architecture Knowledge Distillation, Multi-Head Cross-Attention, Optimal Transport, Geometric Relation Matching  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/](https://en.papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/)  
 
 ## TL;DR
 Addressing the VLM distillation problem for ECG interpretation—where teacher and student models are heterogeneous in visual token count, tokenizers, and sequence lengths—EVL-ECG introduces a cross-architecture distillation framework combining "Multi-Head Cross-Attention Alignment + Optimal Transport Visual Feature Matching + Geometric Intra-Architecture Matching." This pushes a 2B student model to SOTA, achieving a 2.4% higher AUC and 1.1% higher clinical accuracy than existing KD methods.

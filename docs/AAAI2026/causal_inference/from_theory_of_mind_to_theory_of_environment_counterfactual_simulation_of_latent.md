@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f2ae4b6008fb1a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/causal_inference/from_theory_of_mind_to_theory_of_environment_counterfactual_simulation_of_latent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/causal_inference/from_theory_of_mind_to_theory_of_environment_counterfactual_simulation_of_latent/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Theory of Mind to Theory of Environment: Counterfactual Simulation of Latent Environmental Dynamics
 
 **Conference**: AAAI 2026 (Workshop: ToM4AI)
 **arXiv**: [2601.01599](https://arxiv.org/abs/2601.01599)  
 **Code**: None  
 **Area**: Causal Inference / Cognitive Science
-**Keywords**: Theory of Mind, Theory of Environment, Counterfactual Simulation, Motor Control, Behavioral Innovation
+**Keywords**: Theory of Mind, Theory of Environment, Counterfactual Simulation, Motor Control, Behavioral Innovation  
+**Web**: [https://en.papernotes.org/AAAI2026/causal_inference/from_theory_of_mind_to_theory_of_environment_counterfactual_simulation_of_latent/](https://en.papernotes.org/AAAI2026/causal_inference/from_theory_of_mind_to_theory_of_environment_counterfactual_simulation_of_latent/)  
 
 ## TL;DR
 

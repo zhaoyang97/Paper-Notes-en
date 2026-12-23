@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca5aa839133e379c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/adaspark_adaptive_sparsity_for_efficient_long_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/adaspark_adaptive_sparsity_for_efficient_long_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaSpark: Adaptive Sparsity for Efficient Long-Video Understanding
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.08077](https://arxiv.org/abs/2604.08077)  
 **Code**: None  
 **Area**: Video Understanding / Efficient Inference  
-**Keywords**: long video, adaptive sparsity, Video-LLM, efficient inference, 3D cube
+**Keywords**: long video, adaptive sparsity, Video-LLM, efficient inference, 3D cube  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/adaspark_adaptive_sparsity_for_efficient_long_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/adaspark_adaptive_sparsity_for_efficient_long_video_understanding/)  
 
 ## TL;DR
 

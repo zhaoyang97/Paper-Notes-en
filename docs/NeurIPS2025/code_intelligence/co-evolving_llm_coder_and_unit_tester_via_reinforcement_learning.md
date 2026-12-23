@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 757ba7ffd53517bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.03136](https://arxiv.org/abs/2506.03136)  
 **Code**: [GitHub](https://github.com/Gen-Verse/CURE)  
 **Area**: Code Intelligence / LLM Reasoning
-**Keywords**: Co-evolution, Reinforcement Learning, Unit Test Generation, Code Generation, Self-play, Reward Precision
+**Keywords**: Co-evolution, Reinforcement Learning, Unit Test Generation, Code Generation, Self-play, Reward Precision  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/)  
 
 ## TL;DR
 

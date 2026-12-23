@@ -14,6 +14,9 @@ content_hash: cd3bb2d2358db2ad
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AReA: Adaptive Receptive-Field Attention for Efficient High-Resolution Diffusion Transformers
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Jn2Vq1iyPC](https://openreview.net/forum?id=Jn2Vq1iyPC)  
 **Project**: [https://rajabi2001.github.io/area/](https://rajabi2001.github.io/area/)  
 **Area**: Image Generation  
-**Keywords**: High-Resolution Image Generation, Diffusion Transformers, Adaptive Receptive-Field Attention, Training-Free Inference, Window Attention
+**Keywords**: High-Resolution Image Generation, Diffusion Transformers, Adaptive Receptive-Field Attention, Training-Free Inference, Window Attention  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/](https://en.papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/)  
 
 ## TL;DR
 AReA introduces a training-free adaptive receptive-field attention mechanism for Diffusion Transformers (DiTs) that transitions from cross-scale pooled global attention in early denoising steps to content-adaptive shrinking local windows in later steps, delivering up to $3.2\times$ speedup at $6144^2$ and state-of-the-art structural coherence without modifying RoPE or adding parameters.

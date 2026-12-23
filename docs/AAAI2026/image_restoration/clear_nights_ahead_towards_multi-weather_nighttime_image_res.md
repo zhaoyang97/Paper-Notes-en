@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6157fdd3c4b0849
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clear Nights Ahead: Towards Multi-Weather Nighttime Image Restoration
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.16479](https://arxiv.org/abs/2505.16479)  
 **Code**: [https://henlyta.github.io/ClearNight/](https://henlyta.github.io/ClearNight/)  
 **Area**: Image Restoration / Nighttime Adverse Weather Removal
-**Keywords**: nighttime image restoration, multi-weather, Retinex prior, dynamic MoE, AllWeatherNight dataset
+**Keywords**: nighttime image restoration, multi-weather, Retinex prior, dynamic MoE, AllWeatherNight dataset  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/](https://en.papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: 7cc70ef170eabfa1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Parameter and Context in Attention: Native Sparse Attention from Mixture-of-Head
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38832](https://arxiv.org/abs/2609.38832)  
 **OpenReview**: [https://openreview.net/forum?id=w3eqY0WKjo](https://openreview.net/forum?id=w3eqY0WKjo)  
 **Area**: LLM Efficiency  
-**Keywords**: Sparse Attention, Mixture-of-Head, KV Cache Optimization, Long-Context Inference, Rotary Position Embedding
+**Keywords**: Sparse Attention, Mixture-of-Head, KV Cache Optimization, Long-Context Inference, Rotary Position Embedding  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/](https://en.papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/)  
 
 ## TL;DR
 This paper introduces **NAMOH**, an architecture-native sparse attention mechanism that routes each token to $K$ of $H$ heads before QKV projection so that each head stores and attends only to its assigned subsequence, scaling KV access down by $K^2/H$ while pairing with head-relative RoPE to outperform both matched-total-parameter full attention and matched-active-parameter dense baselines across general and 32K long-context benchmarks.

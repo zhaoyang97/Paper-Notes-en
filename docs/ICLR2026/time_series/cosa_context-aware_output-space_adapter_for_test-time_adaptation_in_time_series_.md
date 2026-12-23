@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7b04c6080fcfda4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/) for clean math rendering, diagrams, and cross-venue search.
+
 # COSA: Context-aware Output-Space Adapter for Test-Time Adaptation in Time Series Forecasting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=L7Z5wBMPrW](https://openreview.net/forum?id=L7Z5wBMPrW)  
 **Code**: https://github.com/bigbases/COSA_ICLR2026  
 **Area**: Time Series Forecasting / Test-Time Adaptation / Distribution Shift  
-**Keywords**: Test-Time Adaptation, Time Series Forecasting, Output-Space Residual, Gating, Adaptive Learning Rate
+**Keywords**: Test-Time Adaptation, Time Series Forecasting, Output-Space Residual, Gating, Adaptive Learning Rate  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/](https://en.papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/)  
 
 ## TL;DR
 COSA attaches a lightweight linear adapter that operates **exclusively in the output space** to a frozen time series forecasting model. It computes a residual using "base model predictions + recent ground truth statistics," constrained by a gating mechanism for calibration. During deployment, these few parameters are updated only on ground truth that arrives with a delay. This approach is much simpler than existing "input + output" dual-adapter schemes, yet it reduces MSE by 13.91–17.03% relative to non-TTA baselines and 10.48–13.05% relative to SOTA TTA methods across 6 datasets, while being 88–90% faster in inference.

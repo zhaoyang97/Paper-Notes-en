@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8069601eea99de3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Challenges and Future Directions of Data-Centric AI Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.01957](https://arxiv.org/abs/2410.01957)  
 **Code**: None  
 **Area**: Alignment RLHF  
-**Keywords**: data-centric alignment, human feedback, RLHF, preference data, feedback reliability
+**Keywords**: data-centric alignment, human feedback, RLHF, preference data, feedback reliability  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/](https://en.papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/)  
 
 ## TL;DR
 

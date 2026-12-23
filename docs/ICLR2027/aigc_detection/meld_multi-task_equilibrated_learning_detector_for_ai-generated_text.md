@@ -15,13 +15,17 @@ content_hash: e5bcd6965edb0757
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # MELD: Multi-Task Equilibrated Learning Detector for AI-Generated Text
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.06903](https://arxiv.org/abs/2605.06903)  
 **OpenReview**: [https://openreview.net/forum?id=U8T1slG6DL](https://openreview.net/forum?id=U8T1slG6DL)  
 **Area**: AIGC Detection  
-**Keywords**: AI-generated text detection, multi-task learning, generator family attribution, format invariance, low-FPR detection
+**Keywords**: AI-generated text detection, multi-task learning, generator family attribution, format invariance, low-FPR detection  
+**Web**: [https://en.papernotes.org/ICLR2027/aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text/](https://en.papernotes.org/ICLR2027/aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text/)  
 
 ## TL;DR
 MELD trains class-balanced, family-specific detection tests over a shared multi-anchor human style space to produce document detection, generator-family attribution, rewrite-task prediction, and AI-span localization in a single forward pass, ranking first among open-source RAID submissions and achieving 99.7% TPR at 1% FPR zero-shot on the frontier MELD-eval benchmark.

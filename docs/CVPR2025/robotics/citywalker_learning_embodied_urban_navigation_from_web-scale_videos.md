@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d8659634113168e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # CityWalker: Learning Embodied Urban Navigation from Web-Scale Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17820](https://arxiv.org/abs/2411.17820)  
 **Code**: [https://ai4ce.github.io/CityWalker/](https://ai4ce.github.io/CityWalker/)  
 **Area**: Embodied Navigation / Reinforcement Learning  
-**Keywords**: Urban Navigation, Imitation Learning, Visual Odometry, Web Video Training, Embodied AI
+**Keywords**: Urban Navigation, Imitation Learning, Visual Odometry, Web Video Training, Embodied AI  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/](https://en.papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/)  
 
 ## TL;DR
 Utilizing over 2,000 hours of city walking and driving videos from the internet, action labels are automatically extracted via Visual Odometry (VO) for large-scale imitation learning. This trains embodied agents capable of navigating complex, dynamic urban environments, achieving a 77.3% success rate in real-world deployment, significantly outperforming existing methods.

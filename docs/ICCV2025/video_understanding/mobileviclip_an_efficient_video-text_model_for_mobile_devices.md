@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4dfc145f4eb59d51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/mobileviclip_an_efficient_video-text_model_for_mobile_devices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/mobileviclip_an_efficient_video-text_model_for_mobile_devices/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileViCLIP: An Efficient Video-Text Model for Mobile Devices
 
 **Conference**: ICCV 2025  
 **arXiv**: [2508.07312](https://arxiv.org/abs/2508.07312)  
 **Code**: [https://github.com/MCG-NJU/MobileViCLIP](https://github.com/MCG-NJU/MobileViCLIP)  
 **Area**: Video Understanding  
-**Keywords**: video-text model, mobile deployment, structural re-parameterization, efficient inference, video retrieval
+**Keywords**: video-text model, mobile deployment, structural re-parameterization, efficient inference, video retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/mobileviclip_an_efficient_video-text_model_for_mobile_devices/](https://en.papernotes.org/ICCV2025/video_understanding/mobileviclip_an_efficient_video-text_model_for_mobile_devices/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: 67998fc2b73651f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/medical_imaging/sci_style_confounder_intervention_for_cross-domain_few-shot_medical_image_segmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/medical_imaging/sci_style_confounder_intervention_for_cross-domain_few-shot_medical_image_segmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCI: Style Confounder Intervention for Cross-Domain Few-Shot Medical Image Segmentation
 
 **Conference**: AAAI 2027 (author-reported; not independently verified)  
 **arXiv**: [2612.07234](https://arxiv.org/abs/2612.07234)  
 **Area**: Medical Imaging  
 **Keywords**: cross-domain few-shot segmentation, style intervention, backdoor adjustment, prototype alignment  
+**Web**: [https://en.papernotes.org/AAAI2027/medical_imaging/sci_style_confounder_intervention_for_cross-domain_few-shot_medical_image_segmen/](https://en.papernotes.org/AAAI2027/medical_imaging/sci_style_confounder_intervention_for_cross-domain_few-shot_medical_image_segmen/)  
 
 ## TL;DR
 

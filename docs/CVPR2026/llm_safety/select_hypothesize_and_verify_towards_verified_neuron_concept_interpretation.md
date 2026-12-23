@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffb84479b9f0f2b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Select, Hypothesize and Verify: Towards Verified Neuron Concept Interpretation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24953](https://arxiv.org/abs/2603.24953)  
 **Code**: None  
 **Area**: LLM Safety  
-**Keywords**: Neuron Interpretation, Concept Verification, Explainable AI, Neuron Functional Analysis, Closed-loop Verification
+**Keywords**: Neuron Interpretation, Concept Verification, Explainable AI, Neuron Functional Analysis, Closed-loop Verification  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/](https://en.papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/)  
 
 ## TL;DR
 

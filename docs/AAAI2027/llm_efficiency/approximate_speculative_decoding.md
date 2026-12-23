@@ -12,6 +12,9 @@ tags:
 content_hash: 4cb0c2ae014c6214
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_efficiency/approximate_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_efficiency/approximate_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Approximate Speculative Decoding
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: 4cb0c2ae014c6214
 **Code**: [https://github.com/Kissmetothemoon/ASD](https://github.com/Kissmetothemoon/ASD)  
 **Area**: LLM Efficiency  
 **Keywords**: speculative decoding, greedy verification, suffix reuse, inference efficiency  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_efficiency/approximate_speculative_decoding/](https://en.papernotes.org/AAAI2027/llm_efficiency/approximate_speculative_decoding/)  
 
 ## TL;DR
 

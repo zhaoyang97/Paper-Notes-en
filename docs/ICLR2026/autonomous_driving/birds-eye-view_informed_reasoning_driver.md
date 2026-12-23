@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0b0967fb682681ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bird's-eye-view Informed Reasoning Driver (BIRDriver)
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0b0967fb682681ff
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / VLM Motion Planning  
 **Keywords**: Autonomous Driving, Motion Planning, BEV, Vision-Language Models, Long-tail Scenarios, Key points, Weighted SFT  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/](https://en.papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/)  
 
 ## TL;DR
 BIRDriver compresses the entire driving scene into a single-frame Bird's-Eye-View (BEV) top-down image fed into a VLM. The VLM outputs no more than three relative coordinate key points to express driving intentions, which are then refined into a trajectory by a motion planner. This low-cost approach grafts the VLM's commonsense reasoning onto long-tail driving scenarios.

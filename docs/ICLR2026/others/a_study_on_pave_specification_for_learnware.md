@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 96a26153982cf50b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Study on PAVE Specification for Learnware
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JkKkquv5lw](https://openreview.net/forum?id=JkKkquv5lw)  
 **Code**: TBD  
 **Area**: Learnware / Model Selection  
-**Keywords**: Learnware, parameter vector specification, model identification, Neural Tangent Kernel (NTK), low-rank approximation
+**Keywords**: Learnware, parameter vector specification, model identification, Neural Tangent Kernel (NTK), low-rank approximation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/](https://en.papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/)  
 
 ## TL;DR
 Addressing the challenge of identifying useful models from a massive repository without accessing training data in the "Learnware = Model + Specification" paradigm, this paper systematically investigates the PArameter VEctor specification (PAVE). By encoding model capabilities and task requirements via parameter updates induced by fine-tuning, the authors prove its homology with the classic RKME specification from an NTK perspective. Leveraging LoRA-style low-rank approximation, storage and computation are compressed to under 1% of the original model parameters. Identified learnwares can outperform user-fine-tuned pre-trained models in few-shot scenarios.

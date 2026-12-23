@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1694360baa4b7c84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency Switching Mechanism for Parameter-Efficient Multi-Task Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21111](https://arxiv.org/abs/2603.21111)  
 **Code**: [https://casperliuliuliu.github.io/projects/Free-Sinewich](https://casperliuliuliu.github.io/projects/Free-Sinewich)  
 **Area**: Multi-Task Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: Parameter-Efficient Fine-Tuning, Multi-Task Learning, Frequency Switching, Sine Transformation, LoRA
+**Keywords**: Parameter-Efficient Fine-Tuning, Multi-Task Learning, Frequency Switching, Sine Transformation, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/](https://en.papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/)  
 
 ## TL;DR
 Free Sinewich proposes a parameter-efficient multi-task learning framework based on frequency switching. By applying sine transformations $M_t = \sin(\omega_t \cdot M_{AWB})$ with different task-specific frequencies to a shared low-rank base matrix, it achieves true parameter reuse and task specialization at near-zero cost, reaching SOTA on dense prediction benchmarks with minimal trainable parameters.

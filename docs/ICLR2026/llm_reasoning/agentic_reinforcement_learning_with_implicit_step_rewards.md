@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41aa9db4c7dab061
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Reinforcement Learning with Implicit Step Rewards
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ooROvpmxMV](https://openreview.net/forum?id=ooROvpmxMV)  
 **Code**: https://github.com/Tongyi-ConvAI/Qwen-Character/tree/main/CharacterRL-iStar  
 **Area**: LLM Agent / Reinforcement Learning / Credit Assignment  
-**Keywords**: agentic RL, implicit process rewards, credit assignment, multi-turn DPO, step-level advantage
+**Keywords**: agentic RL, implicit process rewards, credit assignment, multi-turn DPO, step-level advantage  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/](https://en.papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/)  
 
 ## TL;DR
 This paper proposes iStar, a universal credit assignment strategy for multi-turn reinforcement learning of LLM agents. By alternately optimizing an **implicit process reward model (PRM)** and a policy model, iStar learns dense rewards for each action step through a multi-turn DPO objective. Step-level advantages are combined with episode-level advantages to update the policy. iStar achieves SOTA results on WebShop, VisualSokoban, and the open-ended social environment SOTOPIA, demonstrating superior sample efficiency and training stability.

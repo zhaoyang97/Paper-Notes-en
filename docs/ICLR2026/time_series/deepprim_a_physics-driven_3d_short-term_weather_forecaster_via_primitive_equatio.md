@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dbd7744af3f20f13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepPrim: a Physics-Driven 3D Short-term Weather Forecaster via Primitive Equation Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: dbd7744af3f20f13
 **Code**: https://github.com/DAMO-DI-ML/DeepPrim  
 **Area**: Time Series / Weather Forecasting / Physics-informed Spatiotemporal Modeling  
 **Keywords**: Physics-driven weather forecasting, primitive equations, Neural ODE, 3D atmospheric dynamics, short-term forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/](https://en.papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/)  
 
 ## TL;DR
 DeepPrim explicitly incorporates advection, force terms, and source-sink terms from atmospheric primitive equations into a Neural ODE forecasting framework. By utilizing 3D-BiViT to learn the coupled dynamics across longitude, latitude, and pressure levels, it significantly outperforms most data-driven baselines in global and regional weather forecasting for 6-24 hour horizons.

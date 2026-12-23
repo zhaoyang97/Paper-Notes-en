@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0b604ae341cc1e08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Potential of CoT for Reasoning: A Closer Look at Trace Dynamics
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 0b604ae341cc1e08
 **Code**: None  
 **Area**: Interpretability / CoT Reasoning Trace Analysis  
 **Keywords**: CoT, Reasoning Traces, Potential, Reasoning Insights, CoT Transferability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/](https://en.papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 675f512e446a1290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Draft Policy Misalignment: Group Tree Optimization for Speculative Decoding
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dwPdYFqVWO](https://openreview.net/forum?id=dwPdYFqVWO)  
 **Code**: [https://github.com/hsj576/GTO](https://github.com/hsj576/GTO)  
 **Area**: LLM Efficiency / Speculative Decoding  
-**Keywords**: Speculative Decoding, Draft Policy Misalignment, Tree Drafting, Group Optimization, Acceptance Length
+**Keywords**: Speculative Decoding, Draft Policy Misalignment, Tree Drafting, Group Optimization, Acceptance Length  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/](https://en.papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/)  
 
 ## TL;DR
 During speculative decoding training, only a single greedy draft path is optimized, while during decoding, an entire draft tree is used for re-ranking and verification. This misalignment limits acceleration. This paper proposes Group Tree Optimization (GTO), which uses "draft tree rewards + group-based draft policy training" to directly align with the tree policy used during decoding. GTO achieves an average increase in acceptance length of 7.4% across multiple LLMs, with a relative speedup of 7.7% over EAGLE-3.

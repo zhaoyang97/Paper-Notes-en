@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59fd560d2d1d8441
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/do_not_step_into_the_same_river_twice_learning_to_reason_from_trial_and_error/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/do_not_step_into_the_same_river_twice_learning_to_reason_from_trial_and_error/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Not Step Into the Same River Twice: Learning to Reason from Trial and Error
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.26109](https://arxiv.org/abs/2510.26109)  
 **Code**: [GitHub](https://github.com/JamyDon/LTE)  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Exploration Stagnation, Trial-and-Error Learning, Reinforcement Learning, Prompt-guided Exploration, Mathematical Reasoning
+**Keywords**: Exploration Stagnation, Trial-and-Error Learning, Reinforcement Learning, Prompt-guided Exploration, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/do_not_step_into_the_same_river_twice_learning_to_reason_from_trial_and_error/](https://en.papernotes.org/ACL2026/llm_reasoning/do_not_step_into_the_same_river_twice_learning_to_reason_from_trial_and_error/)  
 
 ## TL;DR
 

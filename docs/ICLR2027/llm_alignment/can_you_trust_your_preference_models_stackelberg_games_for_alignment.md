@@ -14,13 +14,17 @@ content_hash: b2b0ff89230fd5b1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can You Trust Your Preference Models? Stackelberg Games for Alignment
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.15008](https://arxiv.org/abs/2610.15008)  
 **OpenReview**: [https://openreview.net/forum?id=S2DezbHPhP](https://openreview.net/forum?id=S2DezbHPhP)  
 **Area**: LLM Alignment  
-**Keywords**: Stackelberg game, preference models, reward hacking, ensemble uncertainty, mirror descent
+**Keywords**: Stackelberg game, preference models, reward hacking, ensemble uncertainty, mirror descent  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/](https://en.papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/)  
 
 ## TL;DR
 This paper formulates active discovery of preference-model mispredictions as a contextual zero-sum Stackelberg game between two language models, introducing SMIDA (with linear last-iterate convergence) and its neural counterpart Deep-SMIDA to raise the yield of high-disagreement adversarial triplets by 2-11x on held-out UltraFeedback prompts.

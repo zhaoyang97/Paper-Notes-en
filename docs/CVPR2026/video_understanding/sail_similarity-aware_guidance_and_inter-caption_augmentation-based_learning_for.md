@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1043c26b9c3d2045
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAIL: Similarity-Aware Guidance and Inter-Caption Augmentation-based Learning for Weakly-Supervised Dense Video Captioning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05437](https://arxiv.org/abs/2603.05437)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Weakly-supervised Dense Video Captioning, Cross-modal Alignment, LLM Data Augmentation, Gaussian Mask, Event Localization
+**Keywords**: Weakly-supervised Dense Video Captioning, Cross-modal Alignment, LLM Data Augmentation, Gaussian Mask, Event Localization  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/](https://en.papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/)  
 
 ## TL;DR
 SAIL is proposed to achieve dual SOTA in dense video captioning and event localization on ActivityNet and YouCook2 under a weakly-supervised setting (captions only, no temporal boundaries). This is achieved through cross-modal similarity-guided semantic-aware mask generation and auxiliary supervision from LLM-synthesized captions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f931f1610512dd19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Multimodal Misinformation Detection by Replaying the Whole Story from Image Modality Perspective
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06284](https://arxiv.org/abs/2511.06284)  
 **Code**: [https://github.com/wangbing1416/RETSIMD](https://github.com/wangbing1416/RETSIMD)  
 **Area**: Image Generation / Multimodal
-**Keywords**: Multimodal misinformation detection, text-to-image generation, graph neural network, modality contribution, information gain
+**Keywords**: Multimodal misinformation detection, text-to-image generation, graph neural network, modality contribution, information gain  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/](https://en.papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/)  
 
 ## TL;DR
 This paper proposes RetSimd, which "replays the whole story" by segmenting text and generating a series of supplementary images via a text-to-image model, combined with a graph neural network to fuse multi-image relationships. The approach significantly enhances the contribution of the image modality to misinformation detection, consistently improving the performance of five SOTA methods across three benchmark datasets.

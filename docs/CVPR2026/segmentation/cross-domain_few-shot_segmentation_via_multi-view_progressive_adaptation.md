@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ff3319e17b616b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Domain Few-Shot Segmentation via Multi-view Progressive Adaptation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.05217](https://arxiv.org/abs/2602.05217)  
 **Code**: https://github.com/niejiahao1998/MPA (Available)  
 **Area**: Semantic Segmentation / Cross-Domain Few-Shot  
-**Keywords**: Cross-domain few-shot segmentation, progressive adaptation, multi-view, cumulative data augmentation, dual-chain prediction
+**Keywords**: Cross-domain few-shot segmentation, progressive adaptation, multi-view, cumulative data augmentation, dual-chain prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/](https://en.papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/)  
 
 ## TL;DR
 To address the dilemma in Cross-Domain Few-Shot Segmentation (CD-FSS) where "scarcity of target samples + large domain gap weakens the few-shot capability of source models," this paper proposes Multi-view Progressive Adaptation (MPA). It performs "easy-to-hard" adaptation from both **data** and **strategy** perspectives—generating increasingly complex multi-views via Hybrid Progressive Augmentation (HPA) and fully exploiting supervision signals through Dual-chain Multi-view Prediction (DMP) across serial and parallel paths. MPA outperforms Prev. SOTA by an average of 7.0% (1-shot) across four data-scarce domains and reduces training time by 80% with negligible performance drops when omitting source domain training.

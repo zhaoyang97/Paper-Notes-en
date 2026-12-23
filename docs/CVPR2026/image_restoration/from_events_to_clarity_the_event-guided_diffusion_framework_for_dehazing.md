@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a97649e648cd34ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Events to Clarity: The Event-Guided Diffusion Framework for Dehazing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_From_Events_to_Clarity_The_Event-Guided_Diffusion_Framework_for_Dehazing_CVPR_2026_paper.html)  
 **Code**: TBD (Dataset promised to be open-sourced, no repository link provided)  
 **Area**: Image Restoration / Diffusion Models  
-**Keywords**: Event Camera, Image Dehazing, Diffusion Models, High Dynamic Range, Cross-Attention
+**Keywords**: Event Camera, Image Dehazing, Diffusion Models, High Dynamic Range, Cross-Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/](https://en.papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/)  
 
 ## TL;DR
 EvDehaze introduces event cameras to the dehazing task for the first time, remodeling dehazing as "event-conditioned image generation." By injecting high dynamic range (HDR) edge/contrast cues from events into latent space DDIM diffusion via cross-attention, it generates more realistic and clear dehazed images without requiring real-world paired supervision. It includes the first real-world RGB-Event drone dataset for foggy conditions.

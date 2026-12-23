@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b85ba4c2d18ff387
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/readoc_a_unified_benchmark_for_realistic_document_structured_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/readoc_a_unified_benchmark_for_realistic_document_structured_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # READoc: A Unified Benchmark for Realistic Document Structured Extraction
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.05137](https://arxiv.org/abs/2409.05137)  
 **Code**: [Yes](https://github.com/icip-cas/READoc)  
 **Area**: Document AI / Multimodal  
-**Keywords**: Document Structured Extraction, Unified Benchmark, PDF-to-Markdown, Evaluation Suite, Vision-Language Models
+**Keywords**: Document Structured Extraction, Unified Benchmark, PDF-to-Markdown, Evaluation Suite, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/readoc_a_unified_benchmark_for_realistic_document_structured_extraction/](https://en.papernotes.org/ACL2025/llm_evaluation/readoc_a_unified_benchmark_for_realistic_document_structured_extraction/)  
 
 ## TL;DR
 

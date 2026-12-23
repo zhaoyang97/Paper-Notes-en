@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 51ce3e1b79169012
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Decision Making with Generative Action Sets
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J8hn5LzNOE](https://openreview.net/forum?id=J8hn5LzNOE)  
 **Code**: To be confirmed  
 **Area**: Online Learning Theory / Sequential Decision Making / Bandits  
-**Keywords**: Online Decision Making, Expandable Action Space, Double Optimism, Regret Bound, create-to-reuse
+**Keywords**: Online Decision Making, Expandable Action Space, Double Optimism, Regret Bound, create-to-reuse  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/](https://en.papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/)  
 
 ## TL;DR
 This paper investigates a class of online decision problems where action sets can be "generated at a cost and reused permanently." It proposes a "Double Optimism" algorithm that uses LCB to select existing actions and UCB to decide whether to generate a new action. It proves that the algorithm achieves an optimal regret of $O(T^{\frac{d}{d+2}}d^{\frac{d}{d+2}} + d\sqrt{T\log T})$, providing the first sublinear regret bound for scenarios with dynamically expanding action spaces.

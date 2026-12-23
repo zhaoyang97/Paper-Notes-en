@@ -13,13 +13,17 @@ tags:
   - "Message Filtering"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/) for clean math rendering, diagrams, and cross-venue search.
+
 # To trust or not to trust: Attention-based Trust Management for LLM Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2506.02546](https://arxiv.org/abs/2506.02546)  
 **Code**: [https://anonymous.4open.science/r/multi-com-1808](https://anonymous.4open.science/r/multi-com-1808)  
 **Area**: LLM Agent  
-**Keywords**: Large Language Model Multi-Agent Systems, Trust Management, Attention Mechanism, Adversarial Robustness, Message Filtering
+**Keywords**: Large Language Model Multi-Agent Systems, Trust Management, Attention Mechanism, Adversarial Robustness, Message Filtering  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/](https://en.papernotes.org/NeurIPS2026/llm_agent/to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy/)  
 
 ## TL;DR
 Addressing the vulnerability where LLM multi-agent systems indiscriminately trust incoming messages, this paper establishes a six-dimensional trustworthiness taxonomy grounded in human communication theory, proposes a lightweight attention-based evaluator (A-Trust), and introduces a two-tier Trust Management System (TMS) enabling real-time message filtering and dynamic agent tracking.

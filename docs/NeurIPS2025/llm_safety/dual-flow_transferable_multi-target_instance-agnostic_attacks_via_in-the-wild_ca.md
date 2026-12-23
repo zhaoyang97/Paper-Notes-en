@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8de283e3c8246a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Flow: Transferable Multi-Target, Instance-Agnostic Attacks via In-the-wild Cascading Flow Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.02096](https://arxiv.org/abs/2502.02096)  
 **Code**: [github.com/Chyxx/Dual-Flow](https://github.com/Chyxx/Dual-Flow)  
 **Area**: Safety  
-**Keywords**: adversarial attacks, black-box transfer attacks, diffusion models, flow matching, multi-target attacks
+**Keywords**: adversarial attacks, black-box transfer attacks, diffusion models, flow matching, multi-target attacks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/](https://en.papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/)  
 
 ## TL;DR
 This paper proposes the Dual-Flow framework, which leverages the forward ODE flow of a pretrained diffusion model and the reverse flow of a fine-tuned LoRA velocity function to perform multi-target, instance-agnostic adversarial attacks. Through a cascading distribution shift training strategy, the method significantly improves transfer attack success rates (e.g., +34.58% from Inc-v3 to Res-152) and demonstrates strong robustness against defended models.

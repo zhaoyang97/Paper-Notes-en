@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 464a210488a72976
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Sacrifice Persistent-Robustness Adversarial Defense for Pre-Trained Encoders
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AYFUmgCpkB](https://openreview.net/forum?id=AYFUmgCpkB)  
 **Code**: https://github.com/Lawliet0o/ZePAD  
 **Area**: Safety  
-**Keywords**: Adversarial Defense, Downstream-Agnostic Adversarial Examples (DAE), Pre-trained Encoders, Confidence, Dual-branch
+**Keywords**: Adversarial Defense, Downstream-Agnostic Adversarial Examples (DAE), Pre-trained Encoders, Confidence, Dual-branch  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/](https://en.papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/)  
 
 ## TL;DR
 ZePAD utilizes two complementary branches (an adversarially fine-tuned multi-encoder branch + a benign branch trained only on clean data) paired with a confidence-based federated decision mechanism. This allows pre-trained encoders to defend against "Downstream-Agnostic Adversarial Examples" (DAE) across multiple downstream tasks with a **single fine-tuning step**, while maintaining or even improving clean accuracy and providing free adversarial detection.

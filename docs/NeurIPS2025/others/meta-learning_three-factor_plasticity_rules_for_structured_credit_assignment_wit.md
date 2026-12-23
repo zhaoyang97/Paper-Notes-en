@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 53bcb1ecb0dae7d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/meta-learning_three-factor_plasticity_rules_for_structured_credit_assignment_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/meta-learning_three-factor_plasticity_rules_for_structured_credit_assignment_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-learning three-factor plasticity rules for structured credit assignment with sparse feedback
 
 **Conference**: NeurIPS 2025 (Workshop: Symmetry and Geometry in Neural Representations)  
 **arXiv**: [2512.09366](https://arxiv.org/abs/2512.09366)  
 **Code**: None  
 **Area**: Computational Neuroscience / Meta-Learning / Biologically Plausible Learning Rules  
-**Keywords**: Synaptic plasticity, three-factor learning rules, meta-learning, recurrent neural networks, credit assignment
+**Keywords**: Synaptic plasticity, three-factor learning rules, meta-learning, recurrent neural networks, credit assignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/meta-learning_three-factor_plasticity_rules_for_structured_credit_assignment_wit/](https://en.papernotes.org/NeurIPS2025/others/meta-learning_three-factor_plasticity_rules_for_structured_credit_assignment_wit/)  
 
 ## TL;DR
 

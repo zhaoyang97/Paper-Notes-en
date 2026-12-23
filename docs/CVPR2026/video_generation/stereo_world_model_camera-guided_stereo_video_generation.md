@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cabd71cbfe9815d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/stereo_world_model_camera-guided_stereo_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/stereo_world_model_camera-guided_stereo_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stereo World Model: Camera-Guided Stereo Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Stereo_World_Model_Camera-Guided_Stereo_Video_Generation_CVPR_2026_paper.html)  
 **Code**: None (Project page https://sunyangtian.github.io/StereoWorld-web/)  
 **Area**: Video Generation / World Models / Stereo Vision  
-**Keywords**: Stereo World Model, Camera Conditioning, Camera-frame RoPE, Epipolar Attention, Binocular Video Generation
+**Keywords**: Stereo World Model, Camera Conditioning, Camera-frame RoPE, Epipolar Attention, Binocular Video Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/stereo_world_model_camera-guided_stereo_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/stereo_world_model_camera-guided_stereo_video_generation/)  
 
 ## TL;DR
 StereoWorld adapts a pre-trained monocular video diffusion model into a "camera-conditioned stereo world model". It deploys a "unified camera-frame RoPE" that expands token dimensions to inject camera poses without modifying the original RoPE, alongside an efficient stereo-aware attention mechanism that leverages epipolar priors to break down 4D attention into "intra-view 3D attention + horizontal row attention". This approach directly generates left-right consistent stereo videos end-to-end, running 3 times faster than strong baselines that post-process monocular videos into stereo while improving viewpoint consistency by approximately 5%.

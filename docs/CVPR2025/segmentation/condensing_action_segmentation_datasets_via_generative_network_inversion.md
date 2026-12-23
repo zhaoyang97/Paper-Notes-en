@@ -9,11 +9,16 @@ tags:
 date: 2026-05-08
 content_hash: 48fae9a8a67544d4
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/condensing_action_segmentation_datasets_via_generative_network_inversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/condensing_action_segmentation_datasets_via_generative_network_inversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Condensing Action Segmentation Datasets via Generative Network Inversion
 
 **Conference**: CVPR 2025  
 **Institution**: National University of Singapore (NUS)  
 **Subject**: Dataset Distillation / Temporal Action Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/condensing_action_segmentation_datasets_via_generative_network_inversion/](https://en.papernotes.org/CVPR2025/segmentation/condensing_action_segmentation_datasets_via_generative_network_inversion/)  
 
 ## TL;DR
 

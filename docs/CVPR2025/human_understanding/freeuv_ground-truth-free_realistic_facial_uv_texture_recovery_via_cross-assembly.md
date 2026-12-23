@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54267bb2f5c24722
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeUV: Ground-Truth-Free Realistic Facial UV Texture Recovery via Cross-Assembly
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17197](https://arxiv.org/abs/2503.17197)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Facial UV Texture Recovery, GT-Free Training, Cross-Assembly Inference, Stable Diffusion, 3DMM
+**Keywords**: Facial UV Texture Recovery, GT-Free Training, Cross-Assembly Inference, Stable Diffusion, 3DMM  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/](https://en.papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/)  
 
 ## TL;DR
 FreeUV proposes a facial UV texture recovery framework that does not require ground-truth UV texture data. By separately training a UV-to-2D network focused on realistic appearance and a 2D-to-UV network focused on structural consistency, it cross-assembles their UV-related modules into a pre-trained Stable Diffusion model during inference to achieve high-fidelity UV-to-UV texture generation.

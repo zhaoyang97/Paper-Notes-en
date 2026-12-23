@@ -13,6 +13,9 @@ date: 2026-11-08
 content_hash: 376aca761e2e1325
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/information_retrieval/evirank_structured_relevance_evidence_for_multimodal_image_re_ranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/information_retrieval/evirank_structured_relevance_evidence_for_multimodal_image_re_ranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # EviRank: Structured Relevance Evidence for Multimodal Image Re-ranking
 
 **Conference**: EMNLP 2026  
@@ -20,7 +23,8 @@ content_hash: 376aca761e2e1325
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.332.pdf)  
 **Code**: [https://github.com/EnjunDu/EviRank](https://github.com/EnjunDu/EviRank)  
 **Area**: Information Retrieval/RAG  
-**Keywords**: Multimodal Image Re-ranking, Structured Relevance Evidence, Semantic Constraint Satisfaction, Rubric Scoring, Knowledge Distillation
+**Keywords**: Multimodal Image Re-ranking, Structured Relevance Evidence, Semantic Constraint Satisfaction, Rubric Scoring, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/EMNLP2026/information_retrieval/evirank_structured_relevance_evidence_for_multimodal_image_re_ranking/](https://en.papernotes.org/EMNLP2026/information_retrieval/evirank_structured_relevance_evidence_for_multimodal_image_re_ranking/)  
 
 ## TL;DR
 Addressing the opacity of dense embeddings and the omission/hallucination vulnerabilities of free-form chain-of-thought reasoning, EviRank parses multimodal queries into a structured evidence package of required, forbidden, and ignorable criteria across six semantic slots, achieving state-of-the-art training-free re-ranking and enabling effective distillation into an MLLM-free lightweight student.

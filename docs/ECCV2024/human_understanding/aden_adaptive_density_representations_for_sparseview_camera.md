@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d50fc1ca182d1757
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADen: Adaptive Density Representations for Sparse-view Camera Pose Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.09042](https://arxiv.org/abs/2408.09042)  
 **Area**: 3D Vision / Camera Pose Estimation  
 **Keywords**: Sparse-view, Camera Pose, Generator-Discriminator, Adaptive Sampling, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/](https://en.papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/)  
 
 ## TL;DR
 

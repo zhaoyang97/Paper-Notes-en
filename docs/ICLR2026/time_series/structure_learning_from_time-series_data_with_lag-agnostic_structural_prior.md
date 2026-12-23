@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f97d4de6159c16d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure Learning from Time-Series Data with Lag-Agnostic Structural Prior
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kdJsB0J4Ic](https://openreview.net/forum?id=kdJsB0J4Ic)  
 **Code**: None  
 **Area**: Time-Series Structure Learning / Dynamic Causal Discovery  
-**Keywords**: Lag-agnostic prior, Time-series causal discovery, Structure learning, Continuous optimization, DYNOTEARS
+**Keywords**: Lag-agnostic prior, Time-series causal discovery, Structure learning, Continuous optimization, DYNOTEARS  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/](https://en.papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/)  
 
 ## TL;DR
 

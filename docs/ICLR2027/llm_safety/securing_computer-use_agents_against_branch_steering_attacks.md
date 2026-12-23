@@ -14,6 +14,9 @@ content_hash: 8f6496ac147fae6e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Securing Computer-Use Agents Against Branch Steering Attacks
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=BReqQMFlJb](https://openreview.net/forum?id=BReqQMFlJb)  
 **Code**: [https://github.com/giuliozing/securing-cuas-against-branch-steering](https://github.com/giuliozing/securing-cuas-against-branch-steering)  
 **Area**: LLM Safety  
-**Keywords**: Computer-Use Agents, Branch Steering Attacks, Data-Flow Integrity, Dual-LLM Architecture, MCP Security
+**Keywords**: Computer-Use Agents, Branch Steering Attacks, Data-Flow Integrity, Dual-LLM Architecture, MCP Security  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/](https://en.papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/)  
 
 ## TL;DR
 This paper systematically formalizes branch steering attacks against Computer-Use Agents (CUAs), introduces STEER-Bench, and proposes COBRA—a Dual-LLM architecture enforcing ahead-of-time branch-level capability constraints at HTTP and MCP proxy boundaries—reducing attack success to 0% on STEER-Bench while retaining 97% benign utility.

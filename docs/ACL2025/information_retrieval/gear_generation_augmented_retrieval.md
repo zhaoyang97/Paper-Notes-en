@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 290763eeb8ab442d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/gear_generation_augmented_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/gear_generation_augmented_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeAR: Generation Augmented Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.02772](https://arxiv.org/abs/2501.02772)  
 **Code**: [Available](https://github.com/microsoft/LMOps)  
 **Area**: Others  
-**Keywords**: document retrieval, fine-grained retrieval, generation-augmented, bi-encoder, contrastive learning
+**Keywords**: document retrieval, fine-grained retrieval, generation-augmented, bi-encoder, contrastive learning  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/gear_generation_augmented_retrieval/](https://en.papernotes.org/ACL2025/information_retrieval/gear_generation_augmented_retrieval/)  
 
 ## TL;DR
 

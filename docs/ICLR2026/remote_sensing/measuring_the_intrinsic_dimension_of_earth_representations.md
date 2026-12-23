@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6d40ae3f4ee4af5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring the Intrinsic Dimension of Earth Representations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.02101](https://arxiv.org/abs/2511.02101)  
 **Code**: [GitHub](https://github.com/arjunarao619/GeoINRID)  
 **Area**: Remote Sensing / Representation Learning  
-**Keywords**: Intrinsic Dimension, Geographic Implicit Neural Representation, Earth Observation, Representation Learning, Unsupervised Evaluation
+**Keywords**: Intrinsic Dimension, Geographic Implicit Neural Representation, Earth Observation, Representation Learning, Unsupervised Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/](https://en.papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/)  
 
 ## TL;DR
 

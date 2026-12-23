@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98e38bf9553cff31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # BOSCH: Black-Box Binary Optimization for Short-Context Attention-Head Selection in LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05942](https://arxiv.org/abs/2604.05942)  
 **Code**: None  
 **Area**: LLM Efficiency / Attention Optimization  
-**Keywords**: Sliding Window Attention, Attention Head Selection, Black-Box Optimization, Large Neighborhood Search, KV-Cache
+**Keywords**: Sliding Window Attention, Attention Head Selection, Black-Box Optimization, Large Neighborhood Search, KV-Cache  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/](https://en.papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/)  
 
 ## TL;DR
 The authors propose BOSCH, a training-free mixture-of-SWA method at the attention-head level. It models the SWA head selection as a Large Neighborhood Search (LNS) problem and decomposes it into a three-stage optimization (Layer Importance Probing → Adaptive Rate Assignment → Grouped Head Selection). It systematically outperforms layer-level heuristics and six static head-level methods across four models and four ratio settings.

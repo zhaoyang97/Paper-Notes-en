@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7aaabd0bceb740e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interp3D: Correspondence-aware Interpolation for Generative Textured 3D Morphing
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7aaabd0bceb740e1
 **Code**: [https://github.com/xiaolul2/Interp3D](https://github.com/xiaolul2/Interp3D)  
 **Area**: 3D Generation & Editing  
 **Keywords**: textured 3D morphing, training-free, correspondence-aware interpolation, TRELLIS, SLAT, generative prior  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/](https://en.papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/)  
 
 ## TL;DR
 Interp3D proposes a training-free framework that leverages the 3D generative prior of TRELLIS to inject a progressive three-stage correspondence — "Semantic Alignment → Structural Alignment → Texture Alignment" — into the diffusion generation process, thereby generating structurally coherent, visually plausible, and smoothly transitioning morphing sequences between two textured 3D assets.

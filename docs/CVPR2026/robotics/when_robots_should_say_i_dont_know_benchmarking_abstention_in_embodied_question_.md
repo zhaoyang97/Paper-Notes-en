@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3179f9a0c0acec3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/when_robots_should_say_i_dont_know_benchmarking_abstention_in_embodied_question_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/when_robots_should_say_i_dont_know_benchmarking_abstention_in_embodied_question_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Robots Should Say "I Don't Know": Benchmarking Abstention in Embodied Question Answering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_When_Robots_Should_Say_I_Dont_Know_Benchmarking_Abstention_in_CVPR_2026_paper.html)  
 **Code**: https://abstaineqa.github.io/ (Project Page)  
 **Area**: Robotics / Embodied Question Answering  
-**Keywords**: Embodied Question Answering, Abstention, Benchmark, Vision-Language Models, Uncertainty
+**Keywords**: Embodied Question Answering, Abstention, Benchmark, Vision-Language Models, Uncertainty  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/when_robots_should_say_i_dont_know_benchmarking_abstention_in_embodied_question_/](https://en.papernotes.org/CVPR2026/robotics/when_robots_should_say_i_dont_know_benchmarking_abstention_in_embodied_question_/)  
 
 ## TL;DR
 This paper proposes **AbstainEQA**—the first human-annotated benchmark for "when to answer" in Embodied Question Answering (EQA). By rewriting unambiguous questions from OpenEQA into 5 categories of ambiguous queries, it forces agents to learn to **abstain and say "I don't know"** when evidence is insufficient. The results reveal that even the strongest frontier model achieves an abstention recall rate of only 42.79%, far below the human performance of 91.17%. Moreover, scaling, prompting, reasoning, and SFT bring only superficial improvements.

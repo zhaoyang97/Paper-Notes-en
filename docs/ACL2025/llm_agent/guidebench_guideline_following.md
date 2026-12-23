@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb791eb6b512a449
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/guidebench_guideline_following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/guidebench_guideline_following/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuideBench: Benchmarking Domain-Oriented Guideline Following for LLM Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.11368](https://arxiv.org/abs/2505.11368)  
 **Code**: [https://github.com/Dlxxx/GuideBench](https://github.com/Dlxxx/GuideBench)  
 **Area**: LLM Agent  
-**Keywords**: Guideline Following, benchmark, Domain-Oriented Agent, Instruction Following, Rule Compliance
+**Keywords**: Guideline Following, benchmark, Domain-Oriented Agent, Instruction Following, Rule Compliance  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/guidebench_guideline_following/](https://en.papernotes.org/ACL2025/llm_agent/guidebench_guideline_following/)  
 
 ## TL;DR
 

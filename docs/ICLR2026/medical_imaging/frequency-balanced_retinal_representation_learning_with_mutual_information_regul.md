@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7a85f27e9e7fd45b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency-Balanced Retinal Representation Learning with Mutual Information Regularization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7a85f27e9e7fd45b
 **Code**: TBD  
 **Area**: Medical Imaging / Self-Supervised Representation Learning  
 **Keywords**: Retinal fundus images, Masked Autoencoder, frequency bias, mutual information regularization, information bottleneck  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/](https://en.papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/)  
 
 ## TL;DR
 The authors analyze Masked Autoencoders (MAE) from a spatial frequency perspective, discovering a preference for low-frequency backgrounds and an under-encoding of diagnostically critical high-frequency details. They propose RetMAE: a framework that, without modifying the architecture, introduces a High-Frequency Mutual Information (HighFreqMI) regularization. This allows the retinal encoder to learn "frequency-balanced" representations, surpassing existing fundus foundation models using only ~25.6k unlabeled fundus images.

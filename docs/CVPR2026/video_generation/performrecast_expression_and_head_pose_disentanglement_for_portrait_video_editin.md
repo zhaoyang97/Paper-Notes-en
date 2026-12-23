@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28e2a28cd6bdd59e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/performrecast_expression_and_head_pose_disentanglement_for_portrait_video_editin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/performrecast_expression_and_head_pose_disentanglement_for_portrait_video_editin/) for clean math rendering, diagrams, and cross-venue search.
+
 # PerformRecast: Expression and Head Pose Disentanglement for Portrait Video Editing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19731](https://arxiv.org/abs/2603.19731)  
 **Code**: [https://youku-aigc.github.io/PerformRecast](https://youku-aigc.github.io/PerformRecast)  
 **Area**: Video Generation  
-**Keywords**: Portrait Video Editing, Expression Disentanglement, 3DMM, Keypoint Transformation, GAN
+**Keywords**: Portrait Video Editing, Expression Disentanglement, 3DMM, Keypoint Transformation, GAN  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/performrecast_expression_and_head_pose_disentanglement_for_portrait_video_editin/](https://en.papernotes.org/CVPR2026/video_generation/performrecast_expression_and_head_pose_disentanglement_for_portrait_video_editin/)  
 
 ## TL;DR
 

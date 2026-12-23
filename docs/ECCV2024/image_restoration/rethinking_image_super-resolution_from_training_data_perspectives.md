@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2503f1d1e90f21a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Image Super-Resolution from Training Data Perspectives
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.00768](https://arxiv.org/abs/2409.00768)  
 **Code**: [https://github.com/gohtanii/DiverSeg-dataset](https://github.com/gohtanii/DiverSeg-dataset)  
 **Area**: Image Restoration  
-**Keywords**: Super-Resolution, Training Data, Dataset Construction, Image Quality Assessment, Object Diversity
+**Keywords**: Super-Resolution, Training Data, Dataset Construction, Image Quality Assessment, Object Diversity  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/](https://en.papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/)  
 
 ## TL;DR
 

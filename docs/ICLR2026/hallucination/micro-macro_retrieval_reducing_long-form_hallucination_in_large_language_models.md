@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0fda77f71393ee66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Micro-Macro Retrieval: Reducing Long-Form Hallucination in Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0fda77f71393ee66
 **Code**: [https://github.com/WoodScene/M2R](https://github.com/WoodScene/M2R)  
 **Area**: Hallucination Mitigation / Retrieval-Augmented Generation  
 **Keywords**: Long-form hallucination, retrieval augmentation, retrieve-while-generate, key information bank, GRPO, curriculum learning  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/](https://en.papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/)  
 
 ## TL;DR
 M2R proposes a "Macro + Micro Retrieval" dual-layer framework: during the reasoning phase, coarse-grained evidence is retrieved from external sources and answer-aligned key information is stored in a key-value bank; during the answering phase, micro-retrieval is used to **extract these key facts and place them directly next to the answer tokens**. Trained via GRPO and curriculum learning, it fundamentally mitigates hallucinations in long-form generation.

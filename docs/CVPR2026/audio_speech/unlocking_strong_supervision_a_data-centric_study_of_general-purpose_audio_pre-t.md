@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5bcfc660bc1bde8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Strong Supervision: A Data-Centric Study of General-Purpose Audio Pre-Training Methods
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25767](https://arxiv.org/abs/2603.25767)  
 **Code**: [https://github.com/AudenAI/Auden/tree/main/examples/uts](https://github.com/AudenAI/Auden/tree/main/examples/uts)  
 **Area**: Audio & Speech  
-**Keywords**: Audio Pre-training, Unified Tag System, Data-Centric, Label Quality, Cross-domain Generalization
+**Keywords**: Audio Pre-training, Unified Tag System, Data-Centric, Label Quality, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/](https://en.papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/)  
 
 ## TL;DR
 

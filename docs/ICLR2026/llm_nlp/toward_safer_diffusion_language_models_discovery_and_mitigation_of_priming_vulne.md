@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6aecabca4628f003
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/toward_safer_diffusion_language_models_discovery_and_mitigation_of_priming_vulne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/toward_safer_diffusion_language_models_discovery_and_mitigation_of_priming_vulne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Safer Diffusion Language Models: Discovery and Mitigation of Priming Vulnerabilities
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00565](https://arxiv.org/abs/2510.00565)  
 **Code**: [GitHub](https://github.com/mdl-lab/dlm-priming-vulnerability)  
 **Area**: AI Safety / Diffusion Language Models  
-**Keywords**: diffusion language models, jailbreak attacks, priming vulnerability, safety alignment, masked diffusion
+**Keywords**: diffusion language models, jailbreak attacks, priming vulnerability, safety alignment, masked diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/toward_safer_diffusion_language_models_discovery_and_mitigation_of_priming_vulne/](https://en.papernotes.org/ICLR2026/llm_nlp/toward_safer_diffusion_language_models_discovery_and_mitigation_of_priming_vulne/)  
 
 ## TL;DR
 

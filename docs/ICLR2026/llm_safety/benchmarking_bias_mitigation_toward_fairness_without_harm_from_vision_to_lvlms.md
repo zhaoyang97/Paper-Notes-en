@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2383b7bb6a5a07f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Bias Mitigation Toward Fairness Without Harm from Vision to LVLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GLPmZhhCAE](https://openreview.net/forum?id=GLPmZhhCAE)  
 **Code**: https://github.com/osu-srml/NH-Fair  
 **Area**: Safety  
-**Keywords**: Fairness evaluation, fairness without harm, bias mitigation, LVLM, model selection
+**Keywords**: Fairness evaluation, fairness without harm, bias mitigation, LVLM, model selection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/](https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/)  
 
 ## TL;DR
 This paper proposes NH-Fair, a "Fairness Without Harm" evaluation benchmark covering classical vision models and Large Vision-Language Models (LVLMs), unifying data, metrics, and training protocols. Through a two-stage model selection process (DTO to select ERM baseline + FWH four-quadrant selection for mitigation methods), it systematically proves that many specialized debiasing algorithms do not consistently outperform a well-tuned ERM. Data augmentation is the most practical path for harmless enhancement, while simply scaling up models does not necessarily make them fairer.

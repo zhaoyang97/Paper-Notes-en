@@ -14,6 +14,10 @@ date: 2026-12-19
 content_hash: 2cb5578fc5a4c061
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRNDiff: Count-Native Diffusion Framework via Chemical Reaction Networks
 
 **Conference**: ICLR 2027  
@@ -21,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=MIu0NmpXXq](https://openreview.net/forum?id=MIu0NmpXXq)  
 **Code**: [https://anonymous.4open.science/r/CRNDiff-EDCA/](https://anonymous.4open.science/r/CRNDiff-EDCA/)  
 **Area**: Computational Biology  
-**Keywords**: count-native diffusion, chemical reaction networks, single-cell RNA-seq, Feynman-Kac steering, rare subpopulation generation
+**Keywords**: count-native diffusion, chemical reaction networks, single-cell RNA-seq, Feynman-Kac steering, rare subpopulation generation  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/](https://en.papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/)  
 
 ## TL;DR
 CRNDiff formulates count-native diffusion through stochastic chemical reaction networks, using an independent birth-death instantiation to obtain closed-form transition kernels, data-driven spectral terminal-time selection, and two-stage tilted Feynman-Kac steering that achieves top conditional fidelity and improved genealogical diversity on rare human heart scRNA-seq cell types without retraining the generator.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 559545661919b71d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/maskgwm_a_generalizable_driving_world_model_with_video_mask_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/maskgwm_a_generalizable_driving_world_model_with_video_mask_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskGWM: A Generalizable Driving World Model with Video Mask Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.11663](https://arxiv.org/abs/2502.11663)  
 **Code**: [https://github.com/SenseTime-FVG/OpenDWM](https://github.com/SenseTime-FVG/OpenDWM)  
 **Area**: Autonomous Driving  
-**Keywords**: World Models, Diffusion Transformer, Mask Reconstruction, Multi-view Generation, Long-term Prediction
+**Keywords**: World Models, Diffusion Transformer, Mask Reconstruction, Multi-view Generation, Long-term Prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/maskgwm_a_generalizable_driving_world_model_with_video_mask_reconstruction/](https://en.papernotes.org/CVPR2025/autonomous_driving/maskgwm_a_generalizable_driving_world_model_with_video_mask_reconstruction/)  
 
 ## TL;DR
 This paper combines the MAE-style mask reconstruction task with the diffusion generation process to propose the MaskGWM driving world model. Through three innovative designs—diffusion-related mask tokens, row-wise mask attention, and a row-wise cross-view module—it significantly outperforms current SOTA methods in both long-term prediction and multi-view generation scenarios.

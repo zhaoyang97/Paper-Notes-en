@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 065ac72f2770a1b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Learned Data Compression via Dual-Stream Feature Decoupling
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.07239](https://arxiv.org/abs/2604.07239)  
 **Code**: [https://github.com/huidong-ma/FADE](https://github.com/huidong-ma/FADE)  
 **Area**: Model Compression / Data Compression  
-**Keywords**: Learned Data Compression, Dual-Stream Feature Decoupling, Probabilistic Modeling, Concurrent Pipeline, Lossless Compression
+**Keywords**: Learned Data Compression, Dual-Stream Feature Decoupling, Probabilistic Modeling, Concurrent Pipeline, Lossless Compression  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/](https://en.papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/)  
 
 ## TL;DR
 This paper proposes the FADE framework, which separates micro-syntax and macro-semantic features into parallel shallow streams using a Dual-stream Multi-scale Decoupler (replacing deep serial stacking). Combined with a Hierarchical Gated Refiner and a Concurrent Stream Parallel Pipeline, it achieves SOTA performance in both compression ratio and throughput.

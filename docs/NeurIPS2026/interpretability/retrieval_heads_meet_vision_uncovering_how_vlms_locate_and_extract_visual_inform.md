@@ -14,12 +14,16 @@ date: 2026-10-30
 content_hash: b8e1a742c3d5f961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieval Heads Meet Vision: Uncovering How VLMs Locate and Extract Visual Information
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.27417](https://arxiv.org/abs/2608.27417)  
 **Area**: Interpretability  
 **Keywords**: Vision-Language Models, Visual Retrieval Heads, Mechanistic Interpretability, Visual Grounding, Causal Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/](https://en.papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/)  
 
 ## TL;DR
 This paper uncovers the internal mechanism of visual retrieval in vision-language models (VLMs), demonstrating that a sparse subset of attention heads (~1.7%–2.6%), termed Visual Retrieval Heads (VRHs), is causally responsible for binding referring expressions to image regions, functioning as an architecturally shared circuit that generalizes across diverse visual reasoning benchmarks.

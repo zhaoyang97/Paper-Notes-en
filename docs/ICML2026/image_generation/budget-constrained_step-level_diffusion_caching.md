@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 475d5f4a6b43dde8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/budget-constrained_step-level_diffusion_caching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/budget-constrained_step-level_diffusion_caching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Budget-Constrained Step-Level Diffusion Caching
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.13496](https://arxiv.org/abs/2606.13496)  
 **Code**: https://github.com/Westlake-AGI-Lab/BudCache  
 **Area**: Diffusion Models / Image Generation / Inference Acceleration  
-**Keywords**: Step-level caching, Budget-constrained, Combinatorial optimization, Simulated annealing, Schedule alignment
+**Keywords**: Step-level caching, Budget-constrained, Combinatorial optimization, Simulated annealing, Schedule alignment  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/budget-constrained_step-level_diffusion_caching/](https://en.papernotes.org/ICML2026/image_generation/budget-constrained_step-level_diffusion_caching/)  
 
 ## TL;DR
 BudCache transforms step-level caching for diffusion models from "passively triggered by thresholds with input-dependent latency" into "fixing a compute budget $B$ first, then searching for the optimal caching strategy offline." Using a hybrid of Simulated Annealing and Hill Climbing, it produces a static caching mask in minutes. For tight budgets, it employs teacher-student distillation to realign the schedule, outperforming heuristic caching methods like TeaCache and MagCache in quality across FLUX.1-dev and Wan2.1 under identical latency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0db51e7b5cd22f25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/dexterous_manipulation_transfer_via_progressive_kinematic-dynamic_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/dexterous_manipulation_transfer_via_progressive_kinematic-dynamic_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dexterous Manipulation Transfer via Progressive Kinematic-Dynamic Alignment
 
 **Conference**: AAAI2026
 **arXiv**: [2511.10987](https://arxiv.org/abs/2511.10987)  
 **Code**: To be confirmed  
 **Area**: Robotics
-**Keywords**: dexterous manipulation, motion retargeting, reinforcement-learning, hand-object interaction, sim-to-real transfer
+**Keywords**: dexterous manipulation, motion retargeting, reinforcement-learning, hand-object interaction, sim-to-real transfer  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/dexterous_manipulation_transfer_via_progressive_kinematic-dynamic_alignment/](https://en.papernotes.org/AAAI2026/robotics/dexterous_manipulation_transfer_via_progressive_kinematic-dynamic_alignment/)  
 
 ## TL;DR
 

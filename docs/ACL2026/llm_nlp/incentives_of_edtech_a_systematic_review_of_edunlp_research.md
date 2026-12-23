@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 675eb87983147daa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentives Of EdTech: A Systematic Review Of EduNLP Research
 
 **Conference**: ACL2026  
 **arXiv**: [2606.13691](https://arxiv.org/abs/2606.13691)  
 **Code**: Pre-registered on OSF (no code repository)  
 **Area**: NLP / Educational NLP (EduNLP) Systematic Review  
-**Keywords**: Educational Technology, Systematic Literature Review, Stakeholders, Research Incentives, AI Ethics
+**Keywords**: Educational Technology, Systematic Literature Review, Stakeholders, Research Incentives, AI Ethics  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/](https://en.papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/)  
 
 ## TL;DR
 This is the first systematic literature review of EduNLP (Educational Natural Language Processing) focusing on the ACL Anthology. The authors manually annotated 204 papers from the 2024–2025 BEA/NLP4CALL workshops and main conferences across five dimensions: tasks, motives, stakeholder inclusion, incentive structures, and ethical risks. A core tension is identified: research is driven by private sector incentives (e.g., commercial automated grading), while the actual needs of educational infrastructure—especially teachers—are systematically neglected. Teachers are treated as beneficiaries in only 33.3% of papers, real-world deployment accounts for only 9.8%, and ethical engagement often stops at "acknowledgment" rather than "action."

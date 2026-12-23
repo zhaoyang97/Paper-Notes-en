@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b028f190a49dede8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/svip_semantically_contextualized_visual_patches_for_zero-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/svip_semantically_contextualized_visual_patches_for_zero-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVIP: Semantically Contextualized Visual Patches for Zero-Shot Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10252](https://arxiv.org/abs/2503.10252)  
 **Code**: [https://github.com/uqzhichen/SVIP](https://github.com/uqzhichen/SVIP)  
 **Area**: Self-Supervised Learning / Zero-Shot Learning
-**Keywords**: zero-shot learning, semantic alignment, ViT, patch selection, attribute localization
+**Keywords**: zero-shot learning, semantic alignment, ViT, patch selection, attribute localization  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/svip_semantically_contextualized_visual_patches_for_zero-shot_learning/](https://en.papernotes.org/ICCV2025/interpretability/svip_semantically_contextualized_visual_patches_for_zero-shot_learning/)  
 
 ## TL;DR
 

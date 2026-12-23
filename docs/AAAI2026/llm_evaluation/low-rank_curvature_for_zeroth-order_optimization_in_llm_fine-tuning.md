@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 225a795120c01692
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Rank Curvature for Zeroth-Order Optimization in LLM Fine-Tuning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07971](https://arxiv.org/abs/2511.07971)  
 **Code**: [GitHub](https://github.com/hseung88/loren)  
 **Area**: LLM Evaluation
-**Keywords**: zeroth-order optimization, curvature-aware, low-rank preconditioner, variance reduction, memory-efficient
+**Keywords**: zeroth-order optimization, curvature-aware, low-rank preconditioner, variance reduction, memory-efficient  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning/](https://en.papernotes.org/AAAI2026/llm_evaluation/low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning/)  
 
 ## TL;DR
 

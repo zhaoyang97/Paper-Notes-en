@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4749c7afc74f433c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/not_all_splits_are_equal_rethinking_attribute_generalization_across_unrelated_ca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/not_all_splits_are_equal_rethinking_attribute_generalization_across_unrelated_ca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Splits Are Equal: Rethinking Attribute Generalization Across Unrelated Categories
 
 **Conference**: NEURIPS2025
 **arXiv**: [2509.06998](https://arxiv.org/abs/2509.06998)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation
-**Keywords**: attribute generalization, train/test splits, semantic leakage, clustering, linear probing, visual representations
+**Keywords**: attribute generalization, train/test splits, semantic leakage, clustering, linear probing, visual representations  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/not_all_splits_are_equal_rethinking_attribute_generalization_across_unrelated_ca/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/not_all_splits_are_equal_rethinking_attribute_generalization_across_unrelated_ca/)  
 
 ## TL;DR
 

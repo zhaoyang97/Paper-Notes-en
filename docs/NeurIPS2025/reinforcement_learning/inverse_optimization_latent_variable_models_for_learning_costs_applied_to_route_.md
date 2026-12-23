@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ebd9e56c6b36d31d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inverse Optimization Latent Variable Models for Learning Costs Applied to Route Problems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15999](https://arxiv.org/abs/2509.15999)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: inverse optimization, latent variable model, Fenchel-Young loss, route planning, TSP, VAE
+**Keywords**: inverse optimization, latent variable model, Fenchel-Young loss, route planning, TSP, VAE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/)  
 
 ## TL;DR
 This paper proposes IO-LVM (Inverse Optimization Latent Variable Model), which employs a VAE-style encoder to map observed COP solutions into a latent cost space. A Fenchel-Young loss combined with black-box solvers (Dijkstra/TSP solver) ensures feasibility at the decoding stage. The model learns the distribution of cost functions from route data without agent labels, and successfully separates navigation preferences of different agents in an unsupervised manner.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e928f8d0da1801e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mini-o3: Scaling Up Reasoning Patterns and Interaction Turns for Visual Search
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e928f8d0da1801e5
 **Code**: To be open-sourced (Paper promises code/data/model release)  
 **Area**: Multimodal Visual Reasoning / Tool-Augmented Agent  
 **Keywords**: Visual Search, thinking-with-image, Multi-turn tool use, Reinforcement Learning, GRPO, test-time scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/](https://en.papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/)  
 
 ## TL;DR
 Mini-o3 employs a triplet of "hard-sample dataset + diverse cold-start trajectories + over-turn masking" to enable a VLM trained on only 6 interaction turns to naturally extend to dozens of trial-and-error exploration turns during inference, reproducing OpenAI o3-style deep visual search capabilities and achieving new SOTA results.

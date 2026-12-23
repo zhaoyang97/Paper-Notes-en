@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77f885e95e806cca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/profit_a_specialized_optimizer_for_deep_fine_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/profit_a_specialized_optimizer_for_deep_fine_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PROFIT: A Specialized Optimizer for Deep Fine Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.01930](https://arxiv.org/abs/2412.01930)  
 **Code**: Unavailable  
 **Area**: Optimization
-**Keywords**: Fine-tuning optimizer, catastrophic forgetting, gradient orthogonalization, multi-task learning, proximal fine-tuning
+**Keywords**: Fine-tuning optimizer, catastrophic forgetting, gradient orthogonalization, multi-task learning, proximal fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/profit_a_specialized_optimizer_for_deep_fine_tuning/](https://en.papernotes.org/NeurIPS2025/robotics/profit_a_specialized_optimizer_for_deep_fine_tuning/)  
 
 ## TL;DR
 

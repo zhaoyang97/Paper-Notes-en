@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0335235f75180096
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Awareness before Action: Mitigating Logical Inertia via Proactive Cognitive Awareness
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.20413](https://arxiv.org/abs/2604.20413)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Self-Awareness Reasoning, Non-interactive Narrative Reasoning, Structured State Management, Information Fusion, Logical Inertia
+**Keywords**: Self-Awareness Reasoning, Non-interactive Narrative Reasoning, Structured State Management, Information Fusion, Logical Inertia  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/](https://en.papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/)  
 
 ## TL;DR
 The authors propose SABA, a reasoning framework based on the "perceive then act" paradigm. It explicitly constructs and audits knowledge states before making final decisions by utilizing Information Fusion (IF) to integrate narratives into verified baseline states and Query-driven Structured Reasoning (QSR) to recursively identify and resolve missing premises. SABA achieves peak performance across detective reasoning and general reasoning benchmarks.

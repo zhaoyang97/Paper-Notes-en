@@ -13,12 +13,16 @@ tags:
 content_hash: f11cc730d6dfa465
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/medical_nlp/where_listening_matters_most_a_multi-agent_framework_for_adaptive_clinical_inqui/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/medical_nlp/where_listening_matters_most_a_multi-agent_framework_for_adaptive_clinical_inqui/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Listening Matters Most: A Multi-Agent Framework for Adaptive Clinical Inquiry in Therapeutic Dialogue Systems
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.09857](https://arxiv.org/abs/2612.09857)  
 **Area**: Medical LLM  
 **Keywords**: multi-turn dialogue, ordinal reward, session-level reinforcement learning, simulated evaluation  
+**Web**: [https://en.papernotes.org/AAAI2027/medical_nlp/where_listening_matters_most_a_multi-agent_framework_for_adaptive_clinical_inqui/](https://en.papernotes.org/AAAI2027/medical_nlp/where_listening_matters_most_a_multi-agent_framework_for_adaptive_clinical_inqui/)  
 
 ## TL;DR
 

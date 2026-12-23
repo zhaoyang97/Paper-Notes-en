@@ -13,12 +13,16 @@ date: 2026-12-09
 content_hash: 51101f0086fa150a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/casial_geometric_distortion_robust_image_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/casial_geometric_distortion_robust_image_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # CASIAL: Geometric Distortion Robust Image Watermarking
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2607.26729](https://arxiv.org/abs/2607.26729)  
 **Area**: Safety  
 **Keywords**: image watermarking, geometric robustness, spatial attention, perceptual masking  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/casial_geometric_distortion_robust_image_watermarking/](https://en.papernotes.org/AAAI2027/llm_safety/casial_geometric_distortion_robust_image_watermarking/)  
 
 ## TL;DR
 

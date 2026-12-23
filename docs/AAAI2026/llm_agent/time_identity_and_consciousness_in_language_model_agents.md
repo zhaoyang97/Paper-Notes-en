@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48577a67f98f8734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/time_identity_and_consciousness_in_language_model_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/time_identity_and_consciousness_in_language_model_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time, Identity and Consciousness in Language Model Agents
 
 **Conference**: AAAI 2026 Spring Symposium
 **arXiv**: [2603.09043](https://arxiv.org/abs/2603.09043)  
 **Code**: Available  
 **Area**: LLM Agent / AI Safety
-**Keywords**: Machine Consciousness, Identity Evaluation, Language Model Agents, Temporal Consistency, Stack Theory
+**Keywords**: Machine Consciousness, Identity Evaluation, Language Model Agents, Temporal Consistency, Stack Theory  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/time_identity_and_consciousness_in_language_model_agents/](https://en.papernotes.org/AAAI2026/llm_agent/time_identity_and_consciousness_in_language_model_agents/)  
 
 ## TL;DR
 This paper applies the temporal gap concept from Stack Theory to LLM agent evaluation, proposing a conservative evaluation toolkit that distinguishes between "talking like a stable self" and "being organized like a stable self." It reveals identity trade-offs across different scaffold structures via persistence scores and an identity morphospace.

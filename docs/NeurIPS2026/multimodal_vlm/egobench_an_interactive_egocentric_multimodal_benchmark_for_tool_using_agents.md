@@ -13,13 +13,17 @@ tags:
   - "deterministic joint validation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoBench: An Interactive Egocentric Multimodal Benchmark for Tool-Using Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.27820](https://arxiv.org/abs/2605.27820)  
 **Code**: [https://github.com/Wind-Flipped/EgoBench](https://github.com/Wind-Flipped/EgoBench)  
 **Area**: Multimodal VLM  
-**Keywords**: egocentric benchmark, tool-using agents, dynamic user interaction, multi-hop reasoning, deterministic joint validation
+**Keywords**: egocentric benchmark, tool-using agents, dynamic user interaction, multi-hop reasoning, deterministic joint validation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/)  
 
 ## TL;DR
 EgoBench is the first interactive multimodal benchmark grounded in egocentric video for tool-using agents, covering 1,590 tasks across five daily scenarios with deterministic process-and-result joint validation.

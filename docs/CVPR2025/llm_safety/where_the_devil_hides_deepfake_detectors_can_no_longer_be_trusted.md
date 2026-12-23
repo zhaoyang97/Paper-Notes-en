@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1373757e9b45d650
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where the Devil Hides: Deepfake Detectors Can No Longer Be Trusted
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.08255](https://arxiv.org/abs/2505.08255)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Backdoor Attack, Deepfake Detection, Password-Controlled Trigger, Data Poisoning, Adversarial Security
+**Keywords**: Backdoor Attack, Deepfake Detection, Password-Controlled Trigger, Data Poisoning, Adversarial Security  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/](https://en.papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/)  
 
 ## TL;DR
 

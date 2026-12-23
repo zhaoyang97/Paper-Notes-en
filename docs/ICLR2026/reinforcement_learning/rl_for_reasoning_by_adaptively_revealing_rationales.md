@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c5330687c10cbfc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL for Reasoning by Adaptively Revealing Rationales
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wdbgTG5kib](https://openreview.net/forum?id=wdbgTG5kib)  
 **Area**: LLM Reasoning / Reinforcement Learning  
 **Keywords**: Curriculum Learning, Partial Supervision, GRPO, Reasoning Chain, Adaptive Backtracking  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/)  
 
 ## TL;DR
 This paper proposes **AdaBack (Adaptive Backtrack)**: a method that dynamically reveals a prefix of the target reasoning chain as a prompt during RL training and performs a stochastic binary search on the "reveal ratio" based on reward feedback. This allows the model to transition from "completing the last step" to "generating the full chain from scratch," enabling the learning of novel reasoning capabilities on sparse reward tasks where both SFT and standard RL fail.

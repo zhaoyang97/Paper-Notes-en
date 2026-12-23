@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7524d80fe492e2b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/ada-kv_optimizing_kv_cache_eviction_by_adaptive_budget_allocation_for_efficient_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/ada-kv_optimizing_kv_cache_eviction_by_adaptive_budget_allocation_for_efficient_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ada-KV: Optimizing KV Cache Eviction by Adaptive Budget Allocation for Efficient LLM Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2407.11550](https://arxiv.org/abs/2407.11550)  
 **Code**: [GitHub](https://github.com/FFY0/AdaKV)  
 **Area**: LLM Efficiency / Model Compression
-**Keywords**: KV Cache, Attention Eviction, Adaptive Budget Allocation, Long-Sequence Inference, Efficient Inference
+**Keywords**: KV Cache, Attention Eviction, Adaptive Budget Allocation, Long-Sequence Inference, Efficient Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/ada-kv_optimizing_kv_cache_eviction_by_adaptive_budget_allocation_for_efficient_/](https://en.papernotes.org/NeurIPS2025/model_compression/ada-kv_optimizing_kv_cache_eviction_by_adaptive_budget_allocation_for_efficient_/)  
 
 ## TL;DR
 Existing KV cache eviction methods uniformly allocate budgets across all attention heads, ignoring the substantial variation in attention concentration across heads. This paper proposes Ada-KV — the first head-wise adaptive budget allocation strategy — which redistributes budget from sparse heads to dispersed heads. It provides a theoretical proof that the approach minimizes an upper bound on eviction loss, and serves as a plug-and-play improvement over existing methods across 29 datasets.

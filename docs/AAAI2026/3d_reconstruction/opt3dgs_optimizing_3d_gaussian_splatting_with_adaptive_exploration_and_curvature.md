@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51308509598fa853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/) for clean math rendering, diagrams, and cross-venue search.
+
 # Opt3DGS: Optimizing 3D Gaussian Splatting with Adaptive Exploration and Curvature-Aware Exploitation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.13571](https://arxiv.org/abs/2511.13571)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Non-convex Optimization, Stochastic Gradient Langevin Dynamics, Quasi-Newton Method, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Non-convex Optimization, Stochastic Gradient Langevin Dynamics, Quasi-Newton Method, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/](https://en.papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/)  
 
 ## TL;DR
 

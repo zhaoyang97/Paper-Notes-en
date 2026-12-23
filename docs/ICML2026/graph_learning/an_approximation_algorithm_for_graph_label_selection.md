@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 78485f4bd4a6a594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Approximation Algorithm for Graph Label Selection
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 78485f4bd4a6a594
 **Code**: https://github.com/josia-john/icml2026-graph-label-selection  
 **Area**: Graph Learning  
 **Keywords**: Graph label selection, active learning, approximation algorithm, tree cut sparsifier, dynamic programming  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/](https://en.papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/)  
 
 ## TL;DR
 This paper provides the first $\tilde{O}(\log^{1.5} n)$ approximation algorithm for Graph Label Selection without label budget relaxation. By employing tree cut sparsification, flow decision-making, and dynamic programming on trees, it transforms the originally globally coupled node selection problem into a solvable combinatorial optimization pipeline.

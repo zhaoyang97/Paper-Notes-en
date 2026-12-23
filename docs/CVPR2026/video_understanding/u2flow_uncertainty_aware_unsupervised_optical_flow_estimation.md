@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79b8d41df0de9f3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/u2flow_uncertainty_aware_unsupervised_optical_flow_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/u2flow_uncertainty_aware_unsupervised_optical_flow_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # U2Flow: Uncertainty-Aware Unsupervised Optical Flow Estimation
 
 **Conference**: CVPR 2026 Oral  
 **arXiv**: [2604.10056](https://arxiv.org/abs/2604.10056)  
 **Code**: [https://github.com/sunzunyi/U2FLOW](https://github.com/sunzunyi/U2FLOW)  
 **Area**: Video Understanding/Optical Flow Estimation  
-**Keywords**: Optical Flow Estimation, Uncertainty Estimation, Unsupervised Learning, Recurrent Networks, Augmentation Consistency
+**Keywords**: Optical Flow Estimation, Uncertainty Estimation, Unsupervised Learning, Recurrent Networks, Augmentation Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/u2flow_uncertainty_aware_unsupervised_optical_flow_estimation/](https://en.papernotes.org/CVPR2026/video_understanding/u2flow_uncertainty_aware_unsupervised_optical_flow_estimation/)  
 
 ## TL;DR
 

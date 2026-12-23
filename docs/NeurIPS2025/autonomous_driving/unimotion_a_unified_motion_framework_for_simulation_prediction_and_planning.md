@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11cf8428e8464044
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/unimotion_a_unified_motion_framework_for_simulation_prediction_and_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/unimotion_a_unified_motion_framework_for_simulation_prediction_and_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniMotion: A Unified Motion Framework for Simulation, Prediction and Planning
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2602.00566](https://arxiv.org/abs/2602.00566)  
 **Code**: [https://github.com/LogosRoboticsGroup/UniMotion](https://github.com/LogosRoboticsGroup/UniMotion)  
 **Area**: Autonomous Driving  
-**Keywords**: Motion Prediction, Trajectory Simulation, Autonomous Driving Planning, Unified Framework, GPT-style Model
+**Keywords**: Motion Prediction, Trajectory Simulation, Autonomous Driving Planning, Unified Framework, GPT-style Model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/unimotion_a_unified_motion_framework_for_simulation_prediction_and_planning/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/unimotion_a_unified_motion_framework_for_simulation_prediction_and_planning/)  
 
 ## TL;DR
 

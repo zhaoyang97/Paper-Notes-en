@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 812877db3413f4cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/m3dlayout_a_multi-source_dataset_of_3d_indoor_layouts_and_structured_description/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/m3dlayout_a_multi-source_dataset_of_3d_indoor_layouts_and_structured_description/) for clean math rendering, diagrams, and cross-venue search.
+
 # M3DLayout: A Multi-Source Dataset of 3D Indoor Layouts and Structured Descriptions for 3D Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.23728](https://arxiv.org/abs/2509.23728)  
 **Code**: [GitHub](https://github.com/Graphic-Kiliani/M3DLayout-code)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D indoor layout, dataset, text-driven scene generation, diffusion model, autoregressive model
+**Keywords**: 3D indoor layout, dataset, text-driven scene generation, diffusion model, autoregressive model  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/m3dlayout_a_multi-source_dataset_of_3d_indoor_layouts_and_structured_description/](https://en.papernotes.org/CVPR2026/3d_generation/m3dlayout_a_multi-source_dataset_of_3d_indoor_layouts_and_structured_description/)  
 
 ## TL;DR
 

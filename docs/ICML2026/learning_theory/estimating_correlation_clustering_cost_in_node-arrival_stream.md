@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e651f5c0aed03186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/estimating_correlation_clustering_cost_in_node-arrival_stream/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/estimating_correlation_clustering_cost_in_node-arrival_stream/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating Correlation Clustering Cost in Node-Arrival Stream
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07091](https://arxiv.org/abs/2605.07091)  
 **Code**: None  
 **Area**: Algorithmic Theory / Data Stream Algorithms / Graph Clustering  
-**Keywords**: Correlation Clustering, Node-Arrival Stream, Sublinear Space, Pivot Algorithm, Reference Set Sampling
+**Keywords**: Correlation Clustering, Node-Arrival Stream, Sublinear Space, Pivot Algorithm, Reference Set Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/estimating_correlation_clustering_cost_in_node-arrival_stream/](https://en.papernotes.org/ICML2026/learning_theory/estimating_correlation_clustering_cost_in_node-arrival_stream/)  
 
 ## TL;DR
 This paper investigates the problem of approximating correlation clustering cost under the "node-arrival" streaming model. The authors propose the C4Approx algorithm, which utilizes **sublinear** space of $O(n^{(3+\alpha)/4}\log n)$ words and a constant number of passes to achieve an $(O(1), n^{1-\alpha})$-approximation. They also provide two matching lower bounds proving that multiple passes and additive error are both inevitable. On real-world datasets, the algorithm achieves performance comparable to the Pivot algorithm while storing only 2% of nodes.

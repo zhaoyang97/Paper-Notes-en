@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8d8eb16ef3246473
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_generation/anchords_anchoring_dynamic_sources_for_semantically_consiste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_generation/anchords_anchoring_dynamic_sources_for_semantically_consiste/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnchorDS: Anchoring Dynamic Sources for Semantically Consistent Text-to-3D Generation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.11692](https://arxiv.org/abs/2511.11692)  
 **Code**: [https://github.com/viridityzhu/AnchorDS](https://github.com/viridityzhu/AnchorDS)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D, Score Distillation Sampling, Diffusion Models, 3DGS, Dynamic Source Distribution, Semantic Consistency
+**Keywords**: Text-to-3D, Score Distillation Sampling, Diffusion Models, 3DGS, Dynamic Source Distribution, Semantic Consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_generation/anchords_anchoring_dynamic_sources_for_semantically_consiste/](https://en.papernotes.org/AAAI2026/3d_generation/anchords_anchoring_dynamic_sources_for_semantically_consiste/)  
 
 ## TL;DR
 This paper reveals a key issue in SDS: the source distribution is dynamically evolving rather than static. To address this, it proposes AnchorDS, which anchors the source distribution by feeding the current rendered image as an image condition into a dual-conditioned diffusion model. This resolves semantic over-smoothing and multi-view inconsistency in SDS, comprehensively outperforming SDS/VSD/SDS-Bridge on T3Bench.

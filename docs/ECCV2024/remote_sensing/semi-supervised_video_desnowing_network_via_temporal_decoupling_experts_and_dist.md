@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c83d8f8bdfb4793
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/remote_sensing/semi-supervised_video_desnowing_network_via_temporal_decoupling_experts_and_dist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/remote_sensing/semi-supervised_video_desnowing_network_via_temporal_decoupling_experts_and_dist/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-supervised Video Desnowing Network via Temporal Decoupling Experts and Distribution-Driven Contrastive Regularization
 
 **Conference**: ECCV2024  
 **arXiv**: [2410.07901](https://arxiv.org/abs/2410.07901)  
 **Code**: [TonyHongtaoWu/SemiVDN](https://github.com/TonyHongtaoWu/SemiVDN)  
 **Area**: Remote Sensing  
-**Keywords**: video desnowing, semi-supervised learning, mixture of experts, contrastive learning, atmospheric scattering model
+**Keywords**: video desnowing, semi-supervised learning, mixture of experts, contrastive learning, atmospheric scattering model  
+**Web**: [https://en.papernotes.org/ECCV2024/remote_sensing/semi-supervised_video_desnowing_network_via_temporal_decoupling_experts_and_dist/](https://en.papernotes.org/ECCV2024/remote_sensing/semi-supervised_video_desnowing_network_via_temporal_decoupling_experts_and_dist/)  
 
 ## TL;DR
 

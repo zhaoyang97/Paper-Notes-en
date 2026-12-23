@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a775dfa015c488d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/spectral-progressive_thought_flow_for_lightweight_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/spectral-progressive_thought_flow_for_lightweight_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral-Progressive Thought Flow for Lightweight Multimodal Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02842](https://arxiv.org/abs/2606.02842)  
 **Code**: TBD  
 **Area**: Multimodal Reasoning / LLM Inference Efficiency  
-**Keywords**: Multimodal Spatial Reasoning, Flow Matching, Spectral Methods, Progressive Frequency, Efficiency Optimization
+**Keywords**: Multimodal Spatial Reasoning, Flow Matching, Spectral Methods, Progressive Frequency, Efficiency Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/spectral-progressive_thought_flow_for_lightweight_multimodal_reasoning/](https://en.papernotes.org/ICML2026/vlm_reasoning/spectral-progressive_thought_flow_for_lightweight_multimodal_reasoning/)  
 
 ## TL;DR
 SpecFlow shifts multimodal spatial reasoning from "pixel thinking" to "spectral thinking"—using Block Discrete Cosine Transform + Flow Matching + Progressive Frequency Activation to maintain visual intermediate thoughts in a fixed-size spectral workspace, combined with Classifier-Free Guidance (CFG) to let text guide visual evolution, reducing KV cache by 1.6–2.1× while maintaining spatial reasoning accuracy.

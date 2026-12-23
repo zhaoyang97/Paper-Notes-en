@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1536ab79ada908ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/) for clean math rendering, diagrams, and cross-venue search.
+
 # AliMark: Enhancing Robustness of Sentence-Level Watermarking Against Text Paraphrasing
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29434](https://arxiv.org/abs/2605.29434)  
 **Code**: https://github.com/imethanlee/AliMark  
 **Area**: Safety  
-**Keywords**: Sentence-level watermarking, Paraphrasing robustness, Sequence alignment, Structural perturbation, Watermark detection
+**Keywords**: Sentence-level watermarking, Paraphrasing robustness, Sequence alignment, Structural perturbation, Watermark detection  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/](https://en.papernotes.org/ICML2026/llm_safety/alimark_enhancing_robustness_of_sentence-level_watermarking_against_text_paraphr/)  
 
 ## TL;DR
 AliMark reformulates sentence-level text watermarking from "prefix-conditioned sentence-by-sentence detection" to "global secret bit sequence encoding and alignment." By utilizing text reconstruction and adaptive block edit distance, it significantly enhances detection robustness against strong paraphrasing attacks such as DIPPER and GPT-3.5.

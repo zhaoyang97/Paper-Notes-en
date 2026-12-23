@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: e5ffd0c4ff2b0382
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/interpretable_zero-shot_learning_with_locally-aligned_vision-language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/interpretable_zero-shot_learning_with_locally-aligned_vision-language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Zero-Shot Learning with Locally-Aligned Vision-Language Model
 
 **Conference**: ICCV 2025
 **Code**: [https://github.com/shiming-chen/LaZSL](https://github.com/shiming-chen/LaZSL)  
 **Area**: Multimodal VLM
-**Keywords**: Zero-shot learning, interpretability, optimal transport, local alignment, CLIP, attributes
+**Keywords**: Zero-shot learning, interpretability, optimal transport, local alignment, CLIP, attributes  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/interpretable_zero-shot_learning_with_locally-aligned_vision-language_model/](https://en.papernotes.org/ICCV2025/multimodal_vlm/interpretable_zero-shot_learning_with_locally-aligned_vision-language_model/)  
 
 ## TL;DR
 

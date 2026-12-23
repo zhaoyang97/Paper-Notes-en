@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 536707406c3a7783
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoDynamics: A Geometric State-Space Neural Network for Understanding Brain Dynamics on Riemannian Manifolds
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.13570](https://arxiv.org/abs/2601.13570)  
 **Code**: N/A  
 **Area**: Brain Dynamics / State-Space Models / Riemannian Geometry
-**Keywords**: state-space model, SPD manifold, Riemannian geometry, brain dynamics, functional connectivity
+**Keywords**: state-space model, SPD manifold, Riemannian geometry, brain dynamics, functional connectivity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/](https://en.papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/)  
 
 ## TL;DR
 This paper proposes GeoDynamics, which generalizes the classical state-space model (SSM) from Euclidean space to the symmetric positive definite (SPD) manifold. By employing weighted Fréchet mean aggregation and orthogonal group translations, it achieves geometrically consistent state evolution on the manifold, attaining state-of-the-art performance on brain connectome analysis (early diagnosis of AD/PD/ASD) and human action recognition.

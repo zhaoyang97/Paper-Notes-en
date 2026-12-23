@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 208af0f283c21a87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/) for clean math rendering, diagrams, and cross-venue search.
+
 # TagRouter: Learning Route to LLMs through Tags for Open-Domain Text Generation Tasks
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.12473](https://arxiv.org/abs/2506.12473)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: model routing, tag generation, LLM ensemble, cost-efficient inference, open-domain generation
+**Keywords**: model routing, tag generation, LLM ensemble, cost-efficient inference, open-domain generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/](https://en.papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/)  
 
 ## TL;DR
 This paper proposes TagRouter, which uses a small tag generator to compress open-domain text generation requests into a set of semantic tags, and then routes requests by analyzing the relative advantages of each candidate LLM based on these tags. This achieves a higher system acceptance rate than any single large model without retraining the router, while significantly reducing inference costs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 375d2b7683f29e18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/paano_patch-based_representation_learning_for_time-series_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/paano_patch-based_representation_learning_for_time-series_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAANO: Patch-Based Representation Learning for Time-Series Anomaly Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01359](https://arxiv.org/abs/2602.01359)  
 **Code**: [Yes](https://github.com/jinnnju/PaAno)  
 **Area**: Time Series  
-**Keywords**: Time-Series Anomaly Detection, Patch Representation Learning, Lightweight CNN, Memory Bank, Metric Learning
+**Keywords**: Time-Series Anomaly Detection, Patch Representation Learning, Lightweight CNN, Memory Bank, Metric Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/paano_patch-based_representation_learning_for_time-series_anomaly_detection/](https://en.papernotes.org/ICLR2026/object_detection/paano_patch-based_representation_learning_for_time-series_anomaly_detection/)  
 
 ## TL;DR
 

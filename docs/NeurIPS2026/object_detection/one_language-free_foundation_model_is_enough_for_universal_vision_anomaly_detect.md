@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 260105552uniadet
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Language-Free Foundation Model Is Enough for Universal Vision Anomaly Detection
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260105552uniadet
 **OpenReview**: [https://openreview.net/forum?id=tLTO6bWhaB](https://openreview.net/forum?id=tLTO6bWhaB)  
 **Code**: [https://github.com/gaobb/UniADet](https://github.com/gaobb/UniADet)  
 **Area**: Object Detection  
-**Keywords**: Anomaly Detection, Language-Free Foundation Models, Decoupled Classification and Segmentation, Zero-Shot & Few-Shot Generalization, Feature Manifold Decoupling
+**Keywords**: Anomaly Detection, Language-Free Foundation Models, Decoupled Classification and Segmentation, Zero-Shot & Few-Shot Generalization, Feature Manifold Decoupling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/](https://en.papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/)  
 
 ## TL;DR
 Uncovering that the text encoder in vision-language anomaly detection fundamentally serves only to derive decision weights for anomaly classification and segmentation, this paper introduces UniADet, an embarrassingly simple language-free universal anomaly detection framework that completely decouples task weights and multi-scale hierarchical feature weights, achieving state-of-the-art performance across 14 industrial and medical benchmarks with merely 0.002M learnable parameters and outperforming full-shot methods in few-shot settings.

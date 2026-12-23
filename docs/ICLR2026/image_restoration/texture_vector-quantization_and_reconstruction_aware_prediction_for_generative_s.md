@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37f070d2075aee25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Texture Vector-Quantization and Reconstruction Aware Prediction for Generative Super-Resolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OCN81ZmYYj](https://openreview.net/forum?id=OCN81ZmYYj)  
 **Code**: https://github.com/LabShuHangGU/TVQ-RAP  
 **Area**: Image Restoration / Generative Super-Resolution / Vector Quantization  
-**Keywords**: Super-Resolution, Vector Quantization, Texture Codebook, Straight-Through Estimator, Reconstruction-Aware
+**Keywords**: Super-Resolution, Vector Quantization, Texture Codebook, Straight-Through Estimator, Reconstruction-Aware  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/](https://en.papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/)  
 
 ## TL;DR
 Addressing two major issues in VQ-based generative SR—high quantization error in codebooks and "code-level" supervision for predictors—this paper proposes **Texture Vector Quantization (TVQ)**, which assigns only missing textures to the codebook while stripping away structures, and **Reconstruction-Aware Prediction (RAP)**, which leverages a Straight-Through Estimator to feed image-level reconstruction losses directly back to the index predictor. This achieves SOTA perceptual quality with minimal computational cost (38ms/image).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 167e00279b3be3bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Human Pose Estimation Using Diffusion-Based Inverse Solvers
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview / ICLR 2026 Conference Paper](https://iclrinpose-crypto.github.io/ICLRInPose/)  
 **Code**: https://iclrinpose-crypto.github.io/ICLRInPose/ (Available, project page + animations)  
 **Area**: Human Understanding / Human Pose Estimation / Diffusion Models / Inverse Problem Solving  
-**Keywords**: Sparse Sensor Pose Estimation, Diffusion Inverse Problems, Zero-Shot Generalization, Inverse Kinematics Guidance, $\Pi$GDM
+**Keywords**: Sparse Sensor Pose Estimation, Diffusion Inverse Problems, Zero-Shot Generalization, Inverse Kinematics Guidance, $\Pi$GDM  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/](https://en.papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/)  
 
 ## TL;DR
 For the sparse pose estimation task of "recovering full-body 22-joint poses from only a VR headset + two controllers (3 upper-body sensors)," this paper proposes **InPose**: it decomposes the pose into scale-free rotations and scale-dependent joint positions. It uses only rotations as a conditional diffusion prior while treating position measurements as an Inverse Kinematics (IK) likelihood term to guide denoising, achieving **zero-shot generalization to users of different body shapes without any fine-tuning**.

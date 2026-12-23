@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 99892c9f85c218cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-Part: High Fidelity And Structure Coherent Shape Decomposition And Completion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 99892c9f85c218cc
 **Code**: To be open-sourced (The paper states it will be released, Project Page: https://yanxinhao.github.io/Projects/X-Part/)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Part-level 3D generation, shape decomposition and completion, multi-part diffusion, bounding box prompt, semantic point feature  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/](https://en.papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/)  
 
 ## TL;DR
 X-Part decomposes a complete 3D object into semantically meaningful, structurally coherent, and occlusion-completed parts. The core idea is to use "bounding boxes" as part prompts and inject point-wise semantic features as guidance, generating all parts at once in a synchronized multi-part diffusion framework, achieving state-of-the-art (SOTA) performance on both part decomposition and overall generation tasks.

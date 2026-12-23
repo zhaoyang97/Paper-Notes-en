@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 987dd9175cc6afbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/) for clean math rendering, diagrams, and cross-venue search.
+
 # RulePlanner: All-in-One Reinforcement Learner for Unifying Design Rules in 3D Floorplanning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 987dd9175cc6afbb
 **Code**: https://github.com/Thinklab-SJTU/EDA-AI  
 **Area**: Reinforcement Learning / Chip Design / Combinatorial Optimization  
 **Keywords**: 3D Floorplanning, Design Rules, Action Space Constraints, Masked RL, Hybrid PPO  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/](https://en.papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/)  
 
 ## TL;DR
 This paper integrates seven categories of industrial design rules for 3D chip floorplanning into a unified actor-critic RL framework. The core mechanism compiles each rule into a $W\times H$ "adjacency matrix mask" to proactively block illegal positions using large negative values before policy softmax. Combined with a hybrid action space (discrete position + continuous aspect ratio) and Transformer-encoded netlist features, it is the first single agent capable of simultaneously satisfying seven rules—including boundary, grouping, multi-layer alignment, and non-overlap—while demonstrating zero-shot transferability to unseen circuits.

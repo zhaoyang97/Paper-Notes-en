@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9a8bbe2d2ae03533
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-range Modeling and Processing of Multimodal Event Sequences
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 9a8bbe2d2ae03533
 **Code**: [https://github.com/JichuLi/MM-TPP](https://github.com/JichuLi/MM-TPP)  
 **Area**: Time Series / Temporal Point Processes / Multimodal Event Modeling  
 **Keywords**: Temporal Point Process, Multimodal LLM, Long-context, Sequence Compression, Qwen2.5-VL  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/](https://en.papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/)  
 
 ## TL;DR
 MM-TPP extends Temporal Point Processes (TPP) from "Time + Type + Text" to a full multimodal generation framework including "Time + Type + Text + Image." By employing adaptive sequence compression based on time-interval similarity, it fits long sequences involving thousands of events and tens of thousands of tokens into a fixed context window, outperforming SOTA TPP baselines in both prediction accuracy and long-form analytical report generation.

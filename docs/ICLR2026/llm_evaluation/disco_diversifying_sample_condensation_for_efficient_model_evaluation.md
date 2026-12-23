@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3999eb053fd092ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DISCO: Diversifying Sample Condensation for Efficient Model Evaluation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3999eb053fd092ff
 **Code**: [DISCO Codebase (Provided on project page)](https://openreview.net/forum?id=SoOgBHa3dZ)  
 **Area**: Efficient Model Evaluation / LLM Evaluation  
 **Keywords**: Efficient Evaluation, Sample Condensation, Model Disagreement, Performance Prediction, Anchor Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/](https://en.papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/)  
 
 ## TL;DR
 DISCO proposes a minimalist criterion—"selecting samples where models disagree most"—to condense evaluation sets. Coupled with a "model signature + simple regression" approach to directly predict full-set performance, it reduces evaluation costs by 99% using only 100 samples on MMLU/HellaSwag/Winogrande/ARC with an error of approximately 1 percentage point, setting a new SOTA for efficient evaluation.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: df654a86930fb393
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossSDF: 3D Reconstruction of Thin Structures From Cross-Sections
 
 **Conference**: CVPR 2025  
@@ -22,7 +25,8 @@ content_hash: df654a86930fb393
 **Code**: [Project Page](https://iamsalvatore.io/cross_sdf)  
 **Institution**: University of Edinburgh / University of British Columbia  
 **Area**: Medical Imaging / 3D Reconstruction  
-**Keywords**: SDF, cross-section reconstruction, thin structures, neural implicit fields, hash encoding, medical imaging
+**Keywords**: SDF, cross-section reconstruction, thin structures, neural implicit fields, hash encoding, medical imaging  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/](https://en.papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/)  
 
 ## TL;DR
 CrossSDF is proposed to reconstruct a 3D SDF from 2D cross-sectional Signed Distance Fields. By combining hybrid encoding (hash grid + random Fourier features) and symmetric difference loss, it achieves accurate reconstruction of thin tubular structures (such as blood vessels) for the first time.

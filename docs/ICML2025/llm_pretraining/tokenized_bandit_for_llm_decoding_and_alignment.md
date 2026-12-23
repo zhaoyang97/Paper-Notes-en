@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a79c6ea9b319baa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/tokenized_bandit_for_llm_decoding_and_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/tokenized_bandit_for_llm_decoding_and_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tokenized Bandit for LLM Decoding and Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.07276](https://arxiv.org/abs/2506.07276)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Multi-Armed Bandit, LLM Decoding, Decoding-Time Alignment, Greedy Decoding, Sequence Function Optimization
+**Keywords**: Multi-Armed Bandit, LLM Decoding, Decoding-Time Alignment, Greedy Decoding, Sequence Function Optimization  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/tokenized_bandit_for_llm_decoding_and_alignment/](https://en.papernotes.org/ICML2025/llm_pretraining/tokenized_bandit_for_llm_decoding_and_alignment/)  
 
 ## TL;DR
 

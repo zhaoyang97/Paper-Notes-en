@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6f141925dd59005d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6f141925dd59005d
 **Code**: [https://github.com/RiemannGraph/GraphGlue](https://github.com/RiemannGraph/GraphGlue)  
 **Area**: Graph Foundation Model / Riemannian Geometry Representation Learning / Multi-domain Graph Pre-training  
 **Keywords**: Graph Foundation Model, Multi-domain Pre-training, Riemannian Manifold, Manifold Gluing, Holonomy, Transferability  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/](https://en.papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/)  
 
 ## TL;DR
 This paper reconstructs multi-domain graph pre-training from the perspective of "manifold gluing" in differential geometry: it fuses arbitrary graph datasets onto a unified and smooth Riemannian manifold. This provides the first rigorous theoretical characterization of "how knowledge is integrated and transferred across domains" and leads to the GRAPHGLUE framework, which features quantifiable transfer difficulty and geometric scaling laws.

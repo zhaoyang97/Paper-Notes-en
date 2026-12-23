@@ -12,12 +12,16 @@ tags:
 content_hash: 8a8941a738da2d59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/learning_theory/likelihood_is_not_sample_quality_correcting_generative_model_scores_for_local_en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/learning_theory/likelihood_is_not_sample_quality_correcting_generative_model_scores_for_local_en/) for clean math rendering, diagrams, and cross-venue search.
+
 # Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.07252](https://arxiv.org/abs/2612.07252)  
 **Area**: Learning Theory  
 **Keywords**: generative models, likelihood, local entropy, free energy, out-of-distribution detection  
+**Web**: [https://en.papernotes.org/AAAI2027/learning_theory/likelihood_is_not_sample_quality_correcting_generative_model_scores_for_local_en/](https://en.papernotes.org/AAAI2027/learning_theory/likelihood_is_not_sample_quality_correcting_generative_model_scores_for_local_en/)  
 
 This note covers only the general statistical framework and the text and image evidence, not the other applications named in the paper title. The area field follows the existing directory pending review.
 

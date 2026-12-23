@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2c31e949cb9c23e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/adaptive_retrieval_without_self-knowledge_bringing_uncertainty_back_home/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/adaptive_retrieval_without_self-knowledge_bringing_uncertainty_back_home/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Retrieval without Self-Knowledge? Bringing Uncertainty Back Home
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.12835](https://arxiv.org/abs/2501.12835)  
 **Code**: [https://github.com/s-nlp/AdaRAGUE](https://github.com/s-nlp/AdaRAGUE)  
 **Area**: Other  
-**Keywords**: Adaptive Retrieval, RAG, Uncertainty Estimation, Self-knowledge, Question Answering System
+**Keywords**: Adaptive Retrieval, RAG, Uncertainty Estimation, Self-knowledge, Question Answering System  
+**Web**: [https://en.papernotes.org/ACL2025/others/adaptive_retrieval_without_self-knowledge_bringing_uncertainty_back_home/](https://en.papernotes.org/ACL2025/others/adaptive_retrieval_without_self-knowledge_bringing_uncertainty_back_home/)  
 
 ## TL;DR
 

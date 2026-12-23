@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fc66d550f6f7afa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/gaussian-mixture_latent_flow_for_stochastic_3d_human_motion_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/gaussian-mixture_latent_flow_for_stochastic_3d_human_motion_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian-Mixture Latent Flow for Stochastic 3D Human Motion Prediction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fc66d550f6f7afa2
 **Code**: Undisclosed  
 **Area**: Human Understanding / Stochastic Human Motion Prediction  
 **Keywords**: Stochastic Motion Prediction, Normalizing Flows, Flow Matching, Gaussian Mixture Prior, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/gaussian-mixture_latent_flow_for_stochastic_3d_human_motion_prediction/](https://en.papernotes.org/CVPR2026/human_understanding/gaussian-mixture_latent_flow_for_stochastic_3d_human_motion_prediction/)  
 
 ## TL;DR
 To address the long-standing issues in stochastic human motion prediction—sacrificing plausibility for accuracy and diversity and the inability to reliably quantify uncertainty—this paper learns a data-driven Gaussian Mixture Prior via EM in the latent space to decouple different motion modes. It then employs a fully invertible Latent Flow Matching (integrated with a skeleton-aware Transformer) for prediction. This approach enables both precise log-likelihood for uncertainty measurement and SOTA accuracy and plausibility on Human3.6M and AMASS.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 1b4bc57c3efbbe19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Silent Leaks: Implicit Knowledge Extraction Attack on RAG Systems through Benign Queries
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zfVICPB5Sv](https://openreview.net/forum?id=zfVICPB5Sv)  
 **Area**: AI Security / RAG / Knowledge Extraction Attack  
-**Keywords**: RAG, Knowledge Extraction, Anchor Concepts, Stealthy Attack, Black-box
+**Keywords**: RAG, Knowledge Extraction, Anchor Concepts, Stealthy Attack, Black-box  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/](https://en.papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/)  
 
 ## TL;DR
 This paper proposes IKEA (Implicit Knowledge Extraction Attack), which utilizes a set of seemingly normal benign queries. By leveraging "anchor concepts" combined with two mechanisms—Experience Reflection (ER) sampling and Trust Region Directed Mutation (TRDM)—it covertly extracts internal knowledge bases from black-box RAG systems equipped with input/output defenses. The extraction efficiency is over 80% higher and the success rate is over 90% higher than baselines, while the performance of a surrogate RAG reconstructed from the extracted knowledge approaches that of the original system.

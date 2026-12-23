@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9f3ffaec680b3c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/strategyproof_reinforcement_learning_from_human_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/strategyproof_reinforcement_learning_from_human_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strategyproof Reinforcement Learning from Human Feedback
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.09561](https://arxiv.org/abs/2503.09561)  
 **Code**: Not released  
 **Area**: LLM Alignment
-**Keywords**: RLHF, strategyproofness, diverse preferences, mechanism design, social welfare maximization
+**Keywords**: RLHF, strategyproofness, diverse preferences, mechanism design, social welfare maximization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/strategyproof_reinforcement_learning_from_human_feedback/](https://en.papernotes.org/NeurIPS2025/llm_alignment/strategyproof_reinforcement_learning_from_human_feedback/)  
 
 ## TL;DR
 

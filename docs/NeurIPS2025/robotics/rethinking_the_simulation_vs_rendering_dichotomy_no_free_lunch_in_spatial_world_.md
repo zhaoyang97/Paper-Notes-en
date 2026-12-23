@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28beb6cb50082bba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/rethinking_the_simulation_vs_rendering_dichotomy_no_free_lunch_in_spatial_world_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/rethinking_the_simulation_vs_rendering_dichotomy_no_free_lunch_in_spatial_world_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking the Simulation vs. Rendering Dichotomy: No Free Lunch in Spatial World Modelling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20835](https://arxiv.org/abs/2510.20835)  
 **Code**: Not available  
 **Area**: Robotics / Cognitive Science
-**Keywords**: Spatial world models, mental rotation, aphantasia, higher-order theory of consciousness, embodied AI
+**Keywords**: Spatial world models, mental rotation, aphantasia, higher-order theory of consciousness, embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/rethinking_the_simulation_vs_rendering_dichotomy_no_free_lunch_in_spatial_world_/](https://en.papernotes.org/NeurIPS2025/robotics/rethinking_the_simulation_vs_rendering_dichotomy_no_free_lunch_in_spatial_world_/)  
 
 ## TL;DR
 

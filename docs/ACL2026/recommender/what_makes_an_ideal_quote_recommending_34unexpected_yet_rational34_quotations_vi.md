@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4463d233e6645d92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes an Ideal Quote? Recommending "Unexpected yet Rational" Quotations via Novelty
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.22220](https://arxiv.org/abs/2602.22220)  
 **Code**: None  
 **Area**: Recommender Systems / Natural Language Generation  
-**Keywords**: Quote Recommendation, Novelty Estimation, Defamiliarization Theory, Deep Semantic Retrieval, Completion Bias
+**Keywords**: Quote Recommendation, Novelty Estimation, Defamiliarization Theory, Deep Semantic Retrieval, Completion Bias  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/](https://en.papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/)  
 
 ## TL;DR
 

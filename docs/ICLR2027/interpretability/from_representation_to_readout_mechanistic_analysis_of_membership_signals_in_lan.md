@@ -15,13 +15,17 @@ content_hash: 9049c4bbe44a9b5e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Representation to Readout: Mechanistic Analysis of Membership Signals in Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.41445](https://arxiv.org/abs/2610.41445)  
 **OpenReview**: [https://openreview.net/forum?id=urcLHSoYdD](https://openreview.net/forum?id=urcLHSoYdD)  
 **Area**: Interpretability  
-**Keywords**: Membership Inference Attack, Mechanistic Interpretability, Representation-Readout Decomposition, Activation Patching, RLVR Data Contamination
+**Keywords**: Membership Inference Attack, Mechanistic Interpretability, Representation-Readout Decomposition, Activation Patching, RLVR Data Contamination  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/](https://en.papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/)  
 
 ## TL;DR
 This paper introduces DUG—a layer-wise decomposition into Decodable Information Score, Used Information Score, and Readout Accessibility Gap—paired with difference-in-differences and activation patching, showing that SFT shifts both internal representation and readout for members whereas RL-based MIAs primarily amplify membership signals by selectively exempting members from readout suppression, and that RLVR contamination dissociates behavioral membership effects from likelihood-based MIA signals.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5e1258e9d5e9694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-tuning Behavioral Cloning Policies with Preference-Based Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oIiQZfnSxP](https://openreview.net/forum?id=oIiQZfnSxP)  
 **Code**: https://github.com/pfriedric/bridge  
 **Area**: Reinforcement Learning / Preference Learning / Offline-to-Online  
-**Keywords**: Behavioral Cloning, Preference Reinforcement Learning, Offline-to-Online, Regret Bound, Hellinger Confidence Sets
+**Keywords**: Behavioral Cloning, Preference Reinforcement Learning, Offline-to-Online, Regret Bound, Hellinger Confidence Sets  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/](https://en.papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/)  
 
 ## TL;DR
 This paper provides the first rigorous analysis for the "offline imitation + online preference fine-tuning" paradigm, which is widely used in RLHF and robotics but lacks theoretical support. It proposes the BRIDGE algorithm, which first constructs a Hellinger confidence ball in the trajectory distribution space with a radius shrinking at $O(1/\sqrt{n})$ using expert demonstrations, then constrains online preference exploration within this ball. It proves that the online regret bound tends to zero as the offline data volume $n$ increases and validates that the regret is lower than pure imitation or pure online preference RL on discrete and continuous MuJoCo control tasks.

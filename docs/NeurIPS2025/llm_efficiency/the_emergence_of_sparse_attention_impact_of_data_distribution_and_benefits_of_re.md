@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a78c27e3d119941d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Emergence of Sparse Attention: Impact of Data Distribution and Benefits of Repetition
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.17863](https://arxiv.org/abs/2505.17863)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: sparse attention, emergence, power law, repetition, learning dynamics
+**Keywords**: sparse attention, emergence, power law, repetition, learning dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/)  
 
 ## TL;DR
 This paper investigates the emergence mechanism of sparse attention through theoretical analysis and controlled experiments, revealing that the emergence time follows a power-law relationship with respect to sequence length and dimensionality, $T_\epsilon \propto \sqrt{d} \cdot T$. It further demonstrates that both in-context and cross-sample data repetition strategies accelerate emergence, offering a unified sparse attention perspective for understanding capability emergence in LLMs.

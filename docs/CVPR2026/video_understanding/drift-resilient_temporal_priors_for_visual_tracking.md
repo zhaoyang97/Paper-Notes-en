@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 408d39219ec5143a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Drift-Resilient Temporal Priors for Visual Tracking
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02654](https://arxiv.org/abs/2604.02654)  
 **Code**: [GitHub](https://github.com/NorahGreen/DTPTrack)  
 **Area**: Object Detection / Visual Tracking  
-**Keywords**: Visual Tracking, Model Drift, Temporal Modeling, Transformer, Plug-and-play
+**Keywords**: Visual Tracking, Model Drift, Temporal Modeling, Transformer, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc751cbe22aa2e15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Reasoning Models for Queries with Presuppositions
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.03050](https://arxiv.org/abs/2605.03050)  
 **Code**: https://github.com/weakit/equip  
 **Area**: LLM Reasoning / Evaluation / Factuality  
-**Keywords**: Reasoning models, presupposition, sycophancy, factuality, misinformation
+**Keywords**: Reasoning models, presupposition, sycophancy, factuality, misinformation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/)  
 
 ## TL;DR
 This paper constructs ≈13K true/false claims across health, science, and common sense with five levels of presupposition intensity to evaluate 6 major models (GPT-OSS / Qwen3 / GPT-5 Mini / Gemini 2.5) in both thinking-on and thinking-off modes. It finds that reasoning only yields a slight 2-11% accuracy improvement while **making models more "decisive"—being wrong with higher confidence**—and remaining sycophantic to 26-42% of false claims.

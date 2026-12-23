@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1d092fc5f291561
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/hallucination_as_an_upper_bound_a_new_perspective_on_text-to-image_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/hallucination_as_an_upper_bound_a_new_perspective_on_text-to-image_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucination as an Upper Bound: A New Perspective on Text-to-Image Evaluation
 
 **Conference**: NeurIPS 2025 (Workshop: Generative and Protective AI for Content Creation)  
 **arXiv**: [2509.21257](https://arxiv.org/abs/2509.21257)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination, T2I Evaluation, Alignment Upper Bound, Bias Detection, Taxonomy
+**Keywords**: Hallucination, T2I Evaluation, Alignment Upper Bound, Bias Detection, Taxonomy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/hallucination_as_an_upper_bound_a_new_perspective_on_text-to-image_evaluation/](https://en.papernotes.org/NeurIPS2025/hallucination/hallucination_as_an_upper_bound_a_new_perspective_on_text-to-image_evaluation/)  
 
 ## TL;DR
 

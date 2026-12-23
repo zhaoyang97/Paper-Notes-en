@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 5f10e07366d049df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/rare_text_semantics_were_always_there_in_your_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/rare_text_semantics_were_always_there_in_your_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rare Text Semantics Were Always There in Your Diffusion Transformer
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/rare_text_semantics_were_always_there_in_your_diffusion_transformer/](https://en.papernotes.org/NeurIPS2025/image_generation/rare_text_semantics_were_always_there_in_your_diffusion_transformer/)  
 
 **arXiv**: [2510.03886](https://arxiv.org/abs/2510.03886)
 

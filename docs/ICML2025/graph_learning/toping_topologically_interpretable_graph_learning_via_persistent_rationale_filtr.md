@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 43d854581e7ef462
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/toping_topologically_interpretable_graph_learning_via_persistent_rationale_filtr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/toping_topologically_interpretable_graph_learning_via_persistent_rationale_filtr/) for clean math rendering, diagrams, and cross-venue search.
+
 # TopInG: Topologically Interpretable Graph Learning via Persistent Rationale Filtration
 
 **Conference**: ICML 2025  
 **arXiv**: [2510.05102](https://arxiv.org/abs/2510.05102)  
 **Area**: Graph Learning  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/toping_topologically_interpretable_graph_learning_via_persistent_rationale_filtr/](https://en.papernotes.org/ICML2025/graph_learning/toping_topologically_interpretable_graph_learning_via_persistent_rationale_filtr/)  
 
 ## TL;DR
 

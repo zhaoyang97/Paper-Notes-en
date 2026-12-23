@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40e75ee4ce08d320
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # FA: Forced Prompt Learning of Vision-Language Models for Out-of-Distribution Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04511](https://arxiv.org/abs/2507.04511)  
 **Code**: [https://github.com/0xFAFA/FA](https://github.com/0xFAFA/FA)  
 **Area**: Multimodal VLM
-**Keywords**: OOD detection, CLIP prompt learning, few-shot learning, out-of-distribution detection, forced prompt
+**Keywords**: OOD detection, CLIP prompt learning, few-shot learning, out-of-distribution detection, forced prompt  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/](https://en.papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/)  
 
 ## TL;DR
 This paper proposes FA (Forced prompt leArning), which introduces a learnable "forced prompt" and trains it to produce higher ID-class matching scores than a frozen original prompt, compelling it to capture richer ID class descriptions beyond label text semantics. FA achieves significant improvements in CLIP-based few-shot OOD detection without external auxiliary data or additional parameters.

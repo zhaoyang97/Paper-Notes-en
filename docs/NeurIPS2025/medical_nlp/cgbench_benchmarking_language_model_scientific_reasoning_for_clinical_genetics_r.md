@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a07a36eac19537d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11985](https://arxiv.org/abs/2510.11985)  
 **Code**: [GitHub](https://github.com/owencqueen/cgbench)  
 **Area**: Medical Imaging
-**Keywords**: clinical genetics, language models, scientific reasoning, benchmark, evidence evaluation
+**Keywords**: clinical genetics, language models, scientific reasoning, benchmark, evidence evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/](https://en.papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/)  
 
 ## TL;DR
 This paper introduces CGBench, a clinical genetics benchmark grounded in ClinGen expert annotations, designed to evaluate the scientific literature reasoning capabilities of LLMs from both variant and gene curation perspectives. The benchmark encompasses three tasks—evidence scoring, evidence verification, and experimental evidence extraction—and finds that reasoning models perform best on fine-grained tasks but underperform non-reasoning models on high-level judgments.

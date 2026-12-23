@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 644999a86001a07c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/bridging_language_and_items_for_retrieval_and_recommendation_benchmarking_llms_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/bridging_language_and_items_for_retrieval_and_recommendation_benchmarking_llms_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Language and Items for Retrieval and Recommendation: Benchmarking LLMs as Semantic Encoders
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 644999a86001a07c
 **Code**: https://github.com/hyp1231/BLaIR-Bench  
 **Area**: Recommender Systems / LLM Semantic Encoding / Information Retrieval  
 **Keywords**: BLaIR, Amazon Reviews 2023, Semantic Encoders, Complex Query Search, MTEB Correlation  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/bridging_language_and_items_for_retrieval_and_recommendation_benchmarking_llms_a/](https://en.papernotes.org/ACL2026/recommender/bridging_language_and_items_for_retrieval_and_recommendation_benchmarking_llms_a/)  
 
 ## TL;DR
 This paper introduces the Amazon Reviews 2023 large-scale dataset (570M reviews / 48M items) and constructs the BLaIR benchmark. Covering Sequential Recommendation, Collaborative Filtering, and Item Search (short and complex queries), the study benchmarks 11 top-tier LLMs as semantic encoders. It reveals that model rankings on BLaIR are almost uncorrelated with MTEB (Spearman -0.476), highlighting the unique requirements of recommendation scenarios for semantic encoders.

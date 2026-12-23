@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0ab564adc66f0d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Complementing Self-Consistency with Cross-Model Disagreement for Uncertainty Quantification
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lOoRJo8xWy](https://openreview.net/forum?id=lOoRJo8xWy)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Uncertainty Quantification  
-**Keywords**: Uncertainty Quantification, Epistemic Uncertainty, Self-Consistency, Cross-Model Disagreement, Selective Prediction
+**Keywords**: Uncertainty Quantification, Epistemic Uncertainty, Self-Consistency, Cross-Model Disagreement, Selective Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/](https://en.papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/)  
 
 ## TL;DR
 Addressing the failure of self-consistency when a "model confidently gives a wrong answer," this paper estimates epistemic uncertainty (EU) using **semantic disagreement** among a group of same-scale, cross-family open-source LLMs. By adding EU to the original aleatoric uncertainty (AU) to obtain total uncertainty (TU), the study demonstrates that TU's calibration (AUROC) and selective prediction performance are consistently superior to using AU alone across 10 long-form generation tasks using five 7–9B models. The method uses pure text output only, requiring no training or access to logits.

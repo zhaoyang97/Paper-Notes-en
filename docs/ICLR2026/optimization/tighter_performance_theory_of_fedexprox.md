@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9372ad9cd04b03db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/tighter_performance_theory_of_fedexprox/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/tighter_performance_theory_of_fedexprox/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tighter Performance Theory of FedExProx
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PHsFWKJhGv](https://openreview.net/forum?id=PHsFWKJhGv)  
 **Code**: N/A  
 **Area**: Federated Optimization / Convex Optimization Theory  
-**Keywords**: Federated Learning, Extrapolation, Proximal Operator, Convergence Rate, Communication Complexity
+**Keywords**: Federated Learning, Extrapolation, Proximal Operator, Convergence Rate, Communication Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/tighter_performance_theory_of_fedexprox/](https://en.papernotes.org/ICLR2026/optimization/tighter_performance_theory_of_fedexprox/)  
 
 ## TL;DR
 This paper revisits the federated extrapolated proximal method FedExProx, pointing out that its original theory was surprisingly no better than naive Gradient Descent (GD) on quadratic problems. By proposing a new analysis that "proves distance convergence first and then translates it to function value convergence," the authors bypass the $L_{\max}$ dependence that caused looseness. They provide the first rigorous proof that FedExProx's total time complexity can be **strictly superior to GD** in realistic federated scenarios where communication dominates computation, extending the conclusions to partial participation, adaptive extrapolation, and PŁ conditions.

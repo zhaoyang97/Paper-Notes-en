@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a47dcef825367a0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/transferable_black-box_one-shot_forging_of_watermarks_via_image_preference_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/transferable_black-box_one-shot_forging_of_watermarks_via_image_preference_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transferable Black-Box One-Shot Forging of Watermarks via Image Preference Models
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.20468](https://arxiv.org/abs/2510.20468)  
 **Code**: [https://github.com/facebookresearch/videoseal/tree/main/wmforger](https://github.com/facebookresearch/videoseal/tree/main/wmforger)  
 **Area**: Image Generation  
-**Keywords**: watermark forging, preference model, one-shot attack, black-box attack, post-hoc watermarking
+**Keywords**: watermark forging, preference model, one-shot attack, black-box attack, post-hoc watermarking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/transferable_black-box_one-shot_forging_of_watermarks_via_image_preference_model/](https://en.papernotes.org/NeurIPS2025/image_generation/transferable_black-box_one-shot_forging_of_watermarks_via_image_preference_model/)  
 
 ## TL;DR
 

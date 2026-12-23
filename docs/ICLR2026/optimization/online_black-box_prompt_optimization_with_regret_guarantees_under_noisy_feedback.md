@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 860ded836d9b65be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Black-Box Prompt Optimization with Regret Guarantees under Noisy Feedback
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7MzaG8dHRv](https://openreview.net/forum?id=7MzaG8dHRv)  
 **Code**: https://github.com/fangjj2000/ICLR_AOZPT_2026  
 **Area**: Zeroth-order Optimization / Online Learning / Black-box Prompt Optimization  
-**Keywords**: Black-box prompt tuning, zeroth-order optimization, online learning, local regret, uncertainty scale
+**Keywords**: Black-box prompt tuning, zeroth-order optimization, online learning, local regret, uncertainty scale  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/](https://en.papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/)  
 
 ## TL;DR
 This paper proposes AOZPT, the first zeroth-order method for black-box prompt optimization in **online learning + noisy feedback** scenarios. It employs an adaptive uncertainty scaling mechanism to suppress two types of uncertainties: "generative model output noise" and "high variance of zeroth-order gradients." Under non-convex settings, it is proven to achieve **sublinear regret**, demonstrating superior stability and performance over offline and online baselines in text and image generation tasks.

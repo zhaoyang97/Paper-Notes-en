@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0a66731b8d1126a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/distinctad_distinctive_audio_description_generation_in_contexts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/distinctad_distinctive_audio_description_generation_in_contexts/) for clean math rendering, diagrams, and cross-venue search.
+
 # DistinctAD: Distinctive Audio Description Generation in Contexts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18180](https://arxiv.org/abs/2411.18180)  
 **Code**: None  
 **Area**: Speech  
-**Keywords**: audio description, distinctive, contextual, movie, accessibility
+**Keywords**: audio description, distinctive, contextual, movie, accessibility  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/distinctad_distinctive_audio_description_generation_in_contexts/](https://en.papernotes.org/CVPR2025/audio_speech/distinctad_distinctive_audio_description_generation_in_contexts/)  
 
 ## TL;DR
 Generates distinctive audio descriptions (AD) in contexts to avoid generating generic and featureless descriptions by employing contrastive learning to encourage differences from preceding and succeeding ADs.

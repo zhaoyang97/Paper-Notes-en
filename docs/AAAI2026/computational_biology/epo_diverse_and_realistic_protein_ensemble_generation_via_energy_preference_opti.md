@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60d23f5b6216539d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/) for clean math rendering, diagrams, and cross-venue search.
+
 # EPO: Diverse and Realistic Protein Ensemble Generation via Energy Preference Optimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10165](https://arxiv.org/abs/2511.10165)  
 **Code**: None  
 **Area**: Alignment & RLHF / Protein Generation
-**Keywords**: Protein conformational ensemble, energy preference optimization, SDE sampling, Boltzmann distribution, MD-free generation
+**Keywords**: Protein conformational ensemble, energy preference optimization, SDE sampling, Boltzmann distribution, MD-free generation  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/](https://en.papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/)  
 
 ## TL;DR
 This paper proposes EPO (Energy Preference Optimization), which combines reverse SDE sampling with listwise energy-ranked preference optimization to align a pretrained protein generator with the target Boltzmann distribution using only energy signals. EPO achieves state-of-the-art performance across 9 metrics on three benchmarks (Tetrapeptides, ATLAS, and Fast-Folding), entirely eliminating the need for expensive molecular dynamics (MD) simulations.

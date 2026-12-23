@@ -13,13 +13,17 @@ tags:
   - "Geometric Tracking"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pure Exploration Beyond Reward Feedback: The Role of Post-Action Context
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2502.03061](https://arxiv.org/abs/2502.03061)  
 **Code**: [https://github.com/ban-epfl/BAI-with-Post-Action-Context](https://github.com/ban-epfl/BAI-with-Post-Action-Context)  
 **Area**: Learning Theory  
-**Keywords**: Best Arm Identification, Pure Exploration, Multi-Armed Bandits, Post-Action Context, Geometric Tracking
+**Keywords**: Best Arm Identification, Pure Exploration, Multi-Armed Bandits, Post-Action Context, Geometric Tracking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/](https://en.papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/)  
 
 ## TL;DR
 This paper introduces fixed-confidence Best Arm Identification (BAI) with post-action context, establishes instance-dependent sample complexity lower bounds for both separator and non-separator causal structures, and proposes G-tracking and extended Track-and-Stop algorithms that asymptotically achieve optimal sample complexity.

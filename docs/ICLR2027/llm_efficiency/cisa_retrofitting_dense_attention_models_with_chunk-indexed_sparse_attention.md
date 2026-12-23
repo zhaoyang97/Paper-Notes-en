@@ -14,13 +14,17 @@ content_hash: 0918b71fc1af90c3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # CISA: Retrofitting Dense Attention Models with Chunk-Indexed Sparse Attention
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.03200](https://arxiv.org/abs/2611.03200)  
 **OpenReview**: [https://openreview.net/forum?id=UpR5uTu7JV](https://openreview.net/forum?id=UpR5uTu7JV)  
 **Area**: LLM Efficiency  
-**Keywords**: Sparse Attention, Long-Context Inference, Chunk Indexing, Query Sharing, Paged KV Cache
+**Keywords**: Sparse Attention, Long-Context Inference, Chunk Indexing, Query Sharing, Paged KV Cache  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/](https://en.papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/)  
 
 ## TL;DR
 CISA retrofits pretrained dense-attention LLMs into chunk-indexed sparse attention models without any gradient updates by combining tensor-parallel-local chunk representatives, prefill cross-position query sharing (QShare), and in-place paged execution in vLLM, delivering 2.29×–2.61× end-to-end serving throughput on Nemotron 3 Ultra at 1M context while keeping long-context and reasoning scores within 1.5 percentage points of dense attention.

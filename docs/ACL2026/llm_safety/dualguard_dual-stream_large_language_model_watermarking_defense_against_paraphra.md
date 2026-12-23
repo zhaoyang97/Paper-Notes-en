@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e623271d1624c527
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualGuard: Dual-stream Large Language Model Watermarking Defense against Paraphrase and Spoofing Attack
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2512.16182](https://arxiv.org/abs/2512.16182)  
 **Code**: https://github.com/hlee-top/DualGuard  
 **Area**: LLM Security / Watermarking  
-**Keywords**: Dual-stream Watermarking, Spoofing Attack, Paraphrase Attack, Adversarial Traceability, Semantic-invariant Watermarking
+**Keywords**: Dual-stream Watermarking, Spoofing Attack, Paraphrase Attack, Adversarial Traceability, Semantic-invariant Watermarking  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/](https://en.papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/)  
 
 ## TL;DR
 DualGuard proposes the first **dual-stream watermarking** mechanism: it adaptively injects different watermarks using two complementary standard/adversarial watermark heads based on whether content is "benign" or "malicious." This ensures consistency for benign text and divergence for malicious text, maintaining robustness against paraphrasing while enabling the **first-ever detection and traceability** of malicious segments injected via piggyback spoofing.

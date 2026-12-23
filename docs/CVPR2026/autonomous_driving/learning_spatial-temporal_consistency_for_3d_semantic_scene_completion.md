@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d35bed04a021ae3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Spatial-Temporal Consistency for 3D Semantic Scene Completion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Learning_Spatial-Temporal_Consistency_for_3D_Semantic_Scene_Completion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Semantic Scene Completion, Temporal Consistency, Occupancy Prediction, Voxel Refinement, Camera-aware
+**Keywords**: Semantic Scene Completion, Temporal Consistency, Occupancy Prediction, Voxel Refinement, Camera-aware  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/)  
 
 ## TL;DR
 ConSSC lifts historical RGB frames into a unified 3D occupancy space, utilizing "Hierarchical Voxel Refinement" for geometric completion and "Temporal Semantic Aggregation" for semantic completion. Without any additional sensors, it establishes a new SOTA for camera-only semantic scene completion on SemanticKITTI and KITTI-360 (IoU 48.17 / 48.79, mIoU 19.20 / 20.85).

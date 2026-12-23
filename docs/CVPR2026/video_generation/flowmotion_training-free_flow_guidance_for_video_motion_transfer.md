@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70955631d887b0d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowMotion: Training-Free Flow Guidance for Video Motion Transfer
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.06289](https://arxiv.org/abs/2603.06289)  
 **Code**: [HKUST-LongGroup/FlowMotion](https://github.com/HKUST-LongGroup/FlowMotion)  
 **Area**: Video Generation  
-**Keywords**: video motion transfer, flow matching, training-free, latent prediction, velocity regularization
+**Keywords**: video motion transfer, flow matching, training-free, latent prediction, velocity regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/](https://en.papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/)  
 
 ## TL;DR
 

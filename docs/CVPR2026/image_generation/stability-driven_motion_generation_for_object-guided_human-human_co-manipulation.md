@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e15c04ac4f69cab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stability-Driven Motion Generation for Object-Guided Human-Human Co-Manipulation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.20336](https://arxiv.org/abs/2604.20336)  
 **Code**: https://github.com/boycehbz/StaCOM (Available)  
 **Area**: Human Motion Generation / Human-Object Interaction / Physics Simulation  
-**Keywords**: Dual-person collaborative manipulation, flow matching, grasping affordance, adversarial interaction prior, stability simulation
+**Keywords**: Dual-person collaborative manipulation, flow matching, grasping affordance, adversarial interaction prior, stability simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/](https://en.papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/)  
 
 ## TL;DR
 Given an object mesh and its trajectory, this paper employs a flow matching framework to generate full-body motions for two individuals collaborating on object transport. Through three modules—affordance-guided contact strategy, adversarial interaction prior, and sampling-based stability simulation—the generated motions simultaneously satisfy intentional correctness (correct grasping), natural poses, and physical stability (minimal floating and penetration). On Core4D, it significantly outperforms existing HOI baselines in contact accuracy, penetration depth, and distributional fidelity.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8b7ee75965269836
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/fastavatar_towards_unified_and_fast_3d_avatar_reconstruction_with_large_gaussian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/fastavatar_towards_unified_and_fast_3d_avatar_reconstruction_with_large_gaussian/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastAvatar: Towards Unified and Fast 3D Avatar Reconstruction with Large Gaussian Reconstruction Transformers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8b7ee75965269836
 **Code**: [https://github.com/TyrionWuYue/FastAvatar](https://github.com/TyrionWuYue/FastAvatar)  
 **Area**: Human Understanding  
 **Keywords**: 3D Avatar, 3D Gaussian Splatting, Feed-forward Reconstruction, Variable-length Input, Incremental Reconstruction, VGGT  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/fastavatar_towards_unified_and_fast_3d_avatar_reconstruction_with_large_gaussian/](https://en.papernotes.org/ICLR2026/human_understanding/fastavatar_towards_unified_and_fast_3d_avatar_reconstruction_with_large_gaussian/)  
 
 ## TL;DR
 Using a unified feed-forward Transformer (LGRT), FastAvatar reconstructs drivable high-quality 3DGS avatars from an arbitrary number (1~16 frames) of facial observations—single images, multi-view setups, or monocular videos—within seconds. It achieves incremental reconstruction where "more observations lead to better quality" for the first time.

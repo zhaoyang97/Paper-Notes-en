@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75a30b93ea5cccc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Natural Language-Guided Drones: GeoText-1652 Benchmark with Spatial Relation Matching
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.12751](https://arxiv.org/abs/2311.12751)  
 **Code**: [https://multimodalgeo.github.io/GeoText/](https://multimodalgeo.github.io/GeoText/)  
 **Area**: Object Detection / Vision-Language / Drone Navigation  
-**Keywords**: drone navigation, geolocalization, spatial relation matching, vision-language, benchmark
+**Keywords**: drone navigation, geolocalization, spatial relation matching, vision-language, benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/](https://en.papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/)  
 
 ## TL;DR
 Constructed the first natural language-guided drone geolocalization benchmark GeoText-1652 (276K bbox-text pairs, 316K descriptions), and proposed a blending spatial matching method that achieves region-level spatial relation matching via grounding loss + spatial relation loss, achieving a text retrieval Recall@10 of 31.2%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7923c5c1402ae0e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/leveraging_verifier-based_reinforcement_learning_in_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/leveraging_verifier-based_reinforcement_learning_in_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Verifier-Based Reinforcement Learning in Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Leveraging_Verifier-Based_Reinforcement_Learning_in_Image_Editing_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Alignment RLHF / Multimodal VLM  
-**Keywords**: Image Editing, Reward Model, Reinforcement Learning, Chain-of-Thought Verifier, GRPO
+**Keywords**: Image Editing, Reward Model, Reinforcement Learning, Chain-of-Thought Verifier, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/leveraging_verifier-based_reinforcement_learning_in_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/leveraging_verifier-based_reinforcement_learning_in_image_editing/)  
 
 ## TL;DR
 Edit-R1 proposes a "verifier-style reasoning reward model" (RRM) to replace coarse global scoring in image editing. It decomposes editing instructions into verifiable principles (Keep/Follow/Quality), uses Chain-of-Thought (CoT) for point-by-point verification, and aggregates them into fine-grained scores. A new RL algorithm, GCPO, is introduced to optimize "point-wise reasoning rewards" using paired preference data, boosting the 7B RRM to 82.2% preference prediction accuracy. Finally, this RRM serves as the reward signal for GRPO to optimize editing models like FLUX.Kontext and Qwen-Image-Edit, delivering consistent quality improvements.

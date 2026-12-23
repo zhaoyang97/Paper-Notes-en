@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6af36948c107c7e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/sdd_self-degraded_defense_against_malicious_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/sdd_self-degraded_defense_against_malicious_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDD: Self-Degraded Defense against Malicious Fine-tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.21182](https://arxiv.org/abs/2507.21182)  
 **Code**: [GitHub](https://github.com/ZeroNLP/SDD)  
 **Area**: Others  
-**Keywords**: LLM security, malicious fine-tuning defense, safety alignment, self-degraded defense, open-source LLM security
+**Keywords**: LLM security, malicious fine-tuning defense, safety alignment, self-degraded defense, open-source LLM security  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/sdd_self-degraded_defense_against_malicious_fine-tuning/](https://en.papernotes.org/ACL2025/llm_nlp/sdd_self-degraded_defense_against_malicious_fine-tuning/)  
 
 ## TL;DR
 

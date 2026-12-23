@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d931ef00bd0ceda8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/social_computing/defame_dynamic_evidence-based_fact-checking_with_multimodal_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/social_computing/defame_dynamic_evidence-based_fact-checking_with_multimodal_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEFAME: Dynamic Evidence-based FAct-checking with Multimodal Experts
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.10510](https://arxiv.org/abs/2412.10510)  
 **Code**: [GitHub](https://github.com/multimodal-ai-lab/DEFAME/tree/icml)  
 **Area**: Social Computing  
-**Keywords**: Multimodal Fact-Checking, Large Language Model Agent, Retrieval-Augmented Generation, Zero-Shot Reasoning, Explainable AI
+**Keywords**: Multimodal Fact-Checking, Large Language Model Agent, Retrieval-Augmented Generation, Zero-Shot Reasoning, Explainable AI  
+**Web**: [https://en.papernotes.org/ICML2025/social_computing/defame_dynamic_evidence-based_fact-checking_with_multimodal_experts/](https://en.papernotes.org/ICML2025/social_computing/defame_dynamic_evidence-based_fact-checking_with_multimodal_experts/)  
 
 ## TL;DR
 

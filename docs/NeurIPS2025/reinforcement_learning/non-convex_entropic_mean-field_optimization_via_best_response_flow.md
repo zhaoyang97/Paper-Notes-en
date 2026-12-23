@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b4a4591b4386f1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/non-convex_entropic_mean-field_optimization_via_best_response_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/non-convex_entropic_mean-field_optimization_via_best_response_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-convex Entropic Mean-Field Optimization via Best Response Flow
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22760](https://arxiv.org/abs/2505.22760)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Mean-field optimization, Best Response Flow, Non-convex optimization, Entropic regularization, Wasserstein distance
+**Keywords**: Mean-field optimization, Best Response Flow, Non-convex optimization, Entropic regularization, Wasserstein distance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/non-convex_entropic_mean-field_optimization_via_best_response_flow/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/non-convex_entropic_mean-field_optimization_via_best_response_flow/)  
 
 ## TL;DR
 

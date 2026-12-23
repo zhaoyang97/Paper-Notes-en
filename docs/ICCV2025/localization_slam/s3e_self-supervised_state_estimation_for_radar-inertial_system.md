@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04cac21e82a0e1e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/s3e_self-supervised_state_estimation_for_radar-inertial_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/s3e_self-supervised_state_estimation_for_radar-inertial_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # S3E: Self-Supervised State Estimation for Radar-Inertial System
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.25984](https://arxiv.org/abs/2509.25984)  
 **Code**: Not released  
 **Area**: Geometric Matching & Localization  
-**Keywords**: millimeter-wave radar, IMU fusion, self-supervised learning, state estimation, radar spectrum
+**Keywords**: millimeter-wave radar, IMU fusion, self-supervised learning, state estimation, radar spectrum  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/s3e_self-supervised_state_estimation_for_radar-inertial_system/](https://en.papernotes.org/ICCV2025/localization_slam/s3e_self-supervised_state_estimation_for_radar-inertial_system/)  
 
 ## TL;DR
 

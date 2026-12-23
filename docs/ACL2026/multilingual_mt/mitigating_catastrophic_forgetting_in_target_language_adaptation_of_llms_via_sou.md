@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c2d073c32d10cfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.04844](https://arxiv.org/abs/2512.04844)  
 **Code**: [GitHub](https://github.com/gucci-j/ssu)  
 **Area**: LLM Evaluation  
-**Keywords**: Catastrophic Forgetting, Language Adaptation, Selective Parameter Updates, Column-wise Freezing, Source Knowledge Protection
+**Keywords**: Catastrophic Forgetting, Language Adaptation, Selective Parameter Updates, Column-wise Freezing, Source Knowledge Protection  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/](https://en.papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/)  
 
 ## TL;DR
 Proposes Source-Shielded Updates (SSU), a column-wise freezing strategy driven by source data importance scores. In continual pre-training (CPT) using only unlabeled target language data, it reduces source language performance degradation from 20.3% (Full Fine-Tuning) to 3.4% while maintaining comparable or superior target language performance.

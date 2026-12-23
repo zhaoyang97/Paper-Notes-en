@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c4315cdeb0ecd72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/rs-ssm_refining_forgotten_specifics_in_state_space_model_for_video_semantic_segm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/rs-ssm_refining_forgotten_specifics_in_state_space_model_for_video_semantic_segm/) for clean math rendering, diagrams, and cross-venue search.
+
 # RS-SSM: Refining Forgotten Specifics in State Space Model for Video Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24295](https://arxiv.org/abs/2603.24295)  
 **Code**: [https://github.com/zhoujiahuan1991/CVPR2026-RS-SSM](https://github.com/zhoujiahuan1991/CVPR2026-RS-SSM)  
 **Area**: Semantic Segmentation / Video Understanding  
-**Keywords**: Video Semantic Segmentation, State Space Model, Forget Gate Refinement, Frequency Domain Analysis, Mamba
+**Keywords**: Video Semantic Segmentation, State Space Model, Forget Gate Refinement, Frequency Domain Analysis, Mamba  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/rs-ssm_refining_forgotten_specifics_in_state_space_model_for_video_semantic_segm/](https://en.papernotes.org/CVPR2026/segmentation/rs-ssm_refining_forgotten_specifics_in_state_space_model_for_video_semantic_segm/)  
 
 ## TL;DR
 

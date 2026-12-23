@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5eb0148abdede5fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/save_a_generalizable_framework_for_multi-condition_single-cell_generation_with_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/save_a_generalizable_framework_for_multi-condition_single-cell_generation_with_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAVE: A Generalizable Framework for Multi-Condition Single-Cell Generation with Gene Block Attention
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l7QEoK4uDP](https://openreview.net/forum?id=l7QEoK4uDP)  
 **Code**: https://github.com/fdu-wangfeilab/sc-save  
 **Area**: Computational Biology / Single-cell Generation / Conditional Generation / Flow Matching  
-**Keywords**: Single-cell RNA sequencing, Gene Block Attention, Conditional Generation, Flow Matching, Batch Correction
+**Keywords**: Single-cell RNA sequencing, Gene Block Attention, Conditional Generation, Flow Matching, Batch Correction  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/save_a_generalizable_framework_for_multi-condition_single-cell_generation_with_g/](https://en.papernotes.org/ICLR2026/computational_biology/save_a_generalizable_framework_for_multi-condition_single-cell_generation_with_g/)  
 
 ## TL;DR
 SAVE aggregates thousands of genes into several "gene blocks" based on LLM semantic similarity. It performs Transformer attention at the block level, combined with a Variational Autoencoder (VAE) for compression and Latent Flow Matching for generation. By using AdaLN to inject conditions and condition masking to unify generation and transfer tasks, SAVE significantly outperforms existing methods across conditional generation, batch correction, and perturbation prediction, particularly in low-resource and unseen condition configurations.

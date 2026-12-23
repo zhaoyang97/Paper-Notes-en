@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3091ec77d3c9bff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/code_intelligence/efficoder_enhancing_code_generation_in_large_language_models_through_efficiency-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/code_intelligence/efficoder_enhancing_code_generation_in_large_language_models_through_efficiency-/) for clean math rendering, diagrams, and cross-venue search.
+
 # EffiCoder: Enhancing Code Generation in Large Language Models through Efficiency-Aware Fine-tuning
 
 **Conference**: ICML2025  
 **arXiv**: [2410.10209](https://arxiv.org/abs/2410.10209)  
 **Code**: [GitHub - EffiCoder](https://github.com/huangd1999/EffiCoder)  
 **Area**: Code Intelligence  
-**Keywords**: Code Generation, Efficiency-Aware Fine-tuning, Instruction Tuning, Execution Time, Memory Overhead
+**Keywords**: Code Generation, Efficiency-Aware Fine-tuning, Instruction Tuning, Execution Time, Memory Overhead  
+**Web**: [https://en.papernotes.org/ICML2025/code_intelligence/efficoder_enhancing_code_generation_in_large_language_models_through_efficiency-/](https://en.papernotes.org/ICML2025/code_intelligence/efficoder_enhancing_code_generation_in_large_language_models_through_efficiency-/)  
 
 ## TL;DR
 EffiCoder constructs an "accurate and efficient" instruction tuning dataset named EffiInstruct. It enables code LLMs to significantly reduce execution time and total memory overhead while improving the pass@1 rate, demonstrating that "efficiency can be learned through data design."

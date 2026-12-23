@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: 04692366e15cf81d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/improving_flexible_image_tokenizers_for_autoregressive_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/improving_flexible_image_tokenizers_for_autoregressive_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Flexible Image Tokenizers for Autoregressive Image Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 04692366e15cf81d
 **OpenReview**: [https://openreview.net/forum?id=neJJASNqpr](https://openreview.net/forum?id=neJJASNqpr)  
 **Code**: [https://github.com/zfu006/ReTok](https://github.com/zfu006/ReTok)  
 **Area**: Image Generation  
-**Keywords**: image generation, autoregressive models, visual tokenizer, nested dropout, semantic regularization
+**Keywords**: image generation, autoregressive models, visual tokenizer, nested dropout, semantic regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/improving_flexible_image_tokenizers_for_autoregressive_image_generation/](https://en.papernotes.org/NeurIPS2026/image_generation/improving_flexible_image_tokenizers_for_autoregressive_image_generation/)  
 
 ## TL;DR
 To eliminate the downstream autoregressive generation bottleneck caused by information over-concentration in early tokens under naive nested dropout, ReTok introduces redundant token padding and hierarchical semantic regularization to activate tail tokens and deliver high-fidelity progressive generation.

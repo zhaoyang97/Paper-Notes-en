@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5fd7b64c8619430
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advantage Collapse in Group Relative Policy Optimization: Diagnosis and Mitigation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21125](https://arxiv.org/abs/2605.21125)  
 **Code**: https://github.com/hexixiang/Advantage-Collapse-Rate  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: GRPO, RLVR, Advantage Collapse, Training Diagnosis, Virtual Samples
+**Keywords**: GRPO, RLVR, Advantage Collapse, Training Diagnosis, Virtual Samples  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/](https://en.papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/)  
 
 ## TL;DR
 This paper identifies that GRPO loses gradient signals under binary verifiable rewards when intra-group rewards are identical. It proposes the ACR metric for real-time diagnosis of this "advantage collapse" and introduces AVSPO to inject virtual reward samples, restoring intra-group variance. This approach consistently improves performance by 4-6 percentage points across various Qwen2.5 mathematical reasoning models.

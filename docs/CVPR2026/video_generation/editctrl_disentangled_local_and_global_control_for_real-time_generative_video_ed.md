@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d910481e30402a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/) for clean math rendering, diagrams, and cross-venue search.
+
 # EditCtrl: Disentangled Local and Global Control for Real-Time Generative Video Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Litman_EditCtrl_Disentangled_Local_and_Global_Control_for_Real-Time_Generative_Video_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Video Editing / Diffusion Models  
-**Keywords**: Generative Video Editing, Video Inpainting, Local Computation, ControlNet, Real-Time Inference
+**Keywords**: Generative Video Editing, Video Inpainting, Local Computation, ControlNet, Real-Time Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/](https://en.papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/)  
 
 ## TL;DR
 EditCtrl introduces two lightweight adapters on top of a frozen text-to-video diffusion model: a "local context encoder" that processes only tokens within the mask, and a "temporal global context embedder" that observes only the downsampled background. This scales the computational cost linearly with the size of the editing region (rather than the full video resolution), enabling real-time, multi-region, and future-propagated generative editing on 4K videos, saving approximately 10× computational cost compared to existing methods while slightly improving quality.

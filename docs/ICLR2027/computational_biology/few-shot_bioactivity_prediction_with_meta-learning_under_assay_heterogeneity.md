@@ -14,13 +14,17 @@ content_hash: 3c9432c85c14cc49
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Bioactivity Prediction with Meta-Learning under Assay Heterogeneity
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.07079](https://arxiv.org/abs/2610.07079)  
 **OpenReview**: [https://openreview.net/forum?id=1kO8b2U6Uj](https://openreview.net/forum?id=1kO8b2U6Uj)  
 **Area**: Computational Biology  
-**Keywords**: Few-Shot Bioactivity Prediction, Meta-Learning, Assay Heterogeneity, Neural Processes, Linear Attention
+**Keywords**: Few-Shot Bioactivity Prediction, Meta-Learning, Assay Heterogeneity, Neural Processes, Linear Attention  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/](https://en.papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/)  
 
 ## TL;DR
 This paper systematically demonstrates that meta-training task heterogeneity degrades few-shot bioactivity prediction across meta-learning families and introduces MetaHeta, a parameter-sharing Transformer Neural Process that conditions predictions on related auxiliary assays using exact context self-attention and FAVOR+ linear auxiliary self-attention, achieving leading performance on FS-Mol and retrospective Bayesian optimization over BindingDB.

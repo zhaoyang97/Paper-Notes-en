@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: ed13ef27ab553cf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/same_stabilized_mixture-of-experts_for_multimodal_continual_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/same_stabilized_mixture-of-experts_for_multimodal_continual_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAME: Stabilized Mixture-of-Experts for Multimodal Continual Instruction Tuning
 
 **Conference**: ICML2026  
@@ -24,6 +27,7 @@ content_hash: ed13ef27ab553cf9
 **Code**: https://github.com/LAMDA-CL/Prism  
 **Area**: Multimodal VLM / Continual Learning / MoE-LoRA  
 **Keywords**: SAME, MCIT, router drift, expert drift, spectral-aware updates, curvature-aware Riemannian scaling, adaptive expert activation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/same_stabilized_mixture-of-experts_for_multimodal_continual_instruction_tuning/](https://en.papernotes.org/ICML2026/multimodal_vlm/same_stabilized_mixture-of-experts_for_multimodal_continual_instruction_tuning/)  
 
 ## TL;DR
 SAME explicitly decomposes "catastrophic forgetting" in multimodal continual instruction tuning (MCIT) for MoE-LoRA into two independent sources: router drift and expert drift. It addresses these using spectral-aware subspace constrained updates for the router, Riemannian preconditioning with historical input covariance for experts, and an adaptive task-level freezing mechanism to eliminate redundant updates. Ours consistently outperforms existing MoE continual learning SOTAs on CoIN, UCIT, and the newly established TriGap long-sequence benchmarks.

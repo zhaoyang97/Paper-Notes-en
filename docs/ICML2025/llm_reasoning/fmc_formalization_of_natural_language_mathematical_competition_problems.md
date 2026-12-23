@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e725f5f1885d3975
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/fmc_formalization_of_natural_language_mathematical_competition_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/fmc_formalization_of_natural_language_mathematical_competition_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # FMC: Formalization of Natural Language Mathematical Competition Problems
 
 **Conference**: ICML 2025 (AI4MATH Workshop)  
@@ -23,6 +26,7 @@ content_hash: e725f5f1885d3975
 **Code**: —  
 **Area**: LLM Reasoning / Mathematical Formalization / Automated Theorem Proving  
 **Keywords**: Autoformalization, Lean, Error Feedback, Olympiad Math, Formal Reasoning, Theorem Proving  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/fmc_formalization_of_natural_language_mathematical_competition_problems/](https://en.papernotes.org/ICML2025/llm_reasoning/fmc_formalization_of_natural_language_mathematical_competition_problems/)  
 
 ## TL;DR
 

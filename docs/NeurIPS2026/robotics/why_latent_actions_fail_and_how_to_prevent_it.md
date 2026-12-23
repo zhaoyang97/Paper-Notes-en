@@ -12,6 +12,9 @@ tags:
   - "robot manipulation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Latent Actions Fail, and How to Prevent It
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=LWmFD8ITV8](https://openreview.net/forum?id=LWmFD8ITV8)  
 **Code**: [https://github.com/jmleeluck/why-latent-actions-fail](https://github.com/jmleeluck/why-latent-actions-fail)  
 **Area**: Robotics  
-**Keywords**: latent action models, exogenous noise, exogenous block MDP, future information leakage, robot manipulation
+**Keywords**: latent action models, exogenous noise, exogenous block MDP, future information leakage, robot manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/](https://en.papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/)  
 
 ## TL;DR
 Addressing the vulnerability of latent action models to exogenous distractors like background motion in uncurated videos, this paper formulates latent action learning under Exogenous Block MDPs, theoretically uncovers two failure modes—future exogenous state leakage and encoder sensitivity amplification—and proves why exogenous-swap reconstruction and robust-target supervision restore action consistency across environments.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7772c821680ce374
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dont_just_chase_highlighted_tokens_in_mllms_revisiting_visual_holistic_context_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dont_just_chase_highlighted_tokens_in_mllms_revisiting_visual_holistic_context_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Just Chase "Highlighted Tokens" in MLLMs: Revisiting Visual Holistic Context Retention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02912](https://arxiv.org/abs/2510.02912)  
 **Code**: [GitHub](https://github.com/obananas/HoloV)  
 **Area**: Multimodal VLM
-**Keywords**: visual token pruning, inference acceleration, holistic context, adaptive allocation, MLLM efficiency
+**Keywords**: visual token pruning, inference acceleration, holistic context, adaptive allocation, MLLM efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dont_just_chase_highlighted_tokens_in_mllms_revisiting_visual_holistic_context_r/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dont_just_chase_highlighted_tokens_in_mllms_revisiting_visual_holistic_context_r/)  
 
 ## TL;DR
 

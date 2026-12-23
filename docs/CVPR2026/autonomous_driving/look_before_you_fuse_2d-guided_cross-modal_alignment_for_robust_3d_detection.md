@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54f4026caa598241
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Look Before You Fuse: 2D-Guided Cross-Modal Alignment for Robust 3D Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2507.16861](https://arxiv.org/abs/2507.16861)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Object Detection, LiDAR-Camera Fusion, Cross-Modal Alignment, BEV Perception, Depth Estimation
+**Keywords**: 3D Object Detection, LiDAR-Camera Fusion, Cross-Modal Alignment, BEV Perception, Depth Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/)  
 
 ## TL;DR
 

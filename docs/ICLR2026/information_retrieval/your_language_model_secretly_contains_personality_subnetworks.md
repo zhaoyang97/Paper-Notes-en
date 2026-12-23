@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: f554099571bac365
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/your_language_model_secretly_contains_personality_subnetworks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/your_language_model_secretly_contains_personality_subnetworks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Language Model Secretly Contains Personality Subnetworks
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: f554099571bac365
 - **Code**: [GitHub](https://github.com/Ruimeng-Ye/Persona)
 - **Area**: Information Retrieval
 - **Keywords**: persona subnetwork, network pruning, contrastive pruning, MBTI, activation-guided masking
+- **Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/your_language_model_secretly_contains_personality_subnetworks/](https://en.papernotes.org/ICLR2026/information_retrieval/your_language_model_secretly_contains_personality_subnetworks/)
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74d9728dc1c12dde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/apb_distributed_long_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/apb_distributed_long_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # APB: Accelerating Distributed Long-Context Inference by Passing Compressed Context Blocks across GPUs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12085](https://arxiv.org/abs/2502.12085)  
 **Code**: [https://github.com/thunlp/APB](https://github.com/thunlp/APB)  
 **Area**: Model Compression  
-**Keywords**: long-context inference, sequence parallelism, KV cache compression, distributed inference, approximate attention
+**Keywords**: long-context inference, sequence parallelism, KV cache compression, distributed inference, approximate attention  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/apb_distributed_long_context/](https://en.papernotes.org/ACL2025/model_compression/apb_distributed_long_context/)  
 
 ## TL;DR
 APB proposes a distributed long-context inference framework. By introducing local KV cache compression and a mechanism to pass compressed context blocks across GPUs into the sequence parallelism framework, it achieves up to 9.2x, 4.2x, and 1.6x prefill speedup compared to FlashAttn, RingAttn, and StarAttn, respectively, without compromising task performance.

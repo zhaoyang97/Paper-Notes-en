@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f5c9da05450913f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Itself: Mining Internal Knowledge from Vision Language Models for Continual Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Learning_from_Itself_Mining_Internal_Knowledge_from_Vision_Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/jordangong/continual-learning ⚠️ Subject to the original paper  
 **Area**: Multimodal VLM / Continual Learning  
-**Keywords**: CLIP Continual Learning, Pseudo-captions, Self-distillation, Adaptive Mutual Distillation, Internal Knowledge Mining
+**Keywords**: CLIP Continual Learning, Pseudo-captions, Self-distillation, Adaptive Mutual Distillation, Internal Knowledge Mining  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/)  
 
 ## TL;DR
 Addressing the dual challenges of the "text distribution gap" and the "vision/dual-encoder performance mismatch" in CLIP continual learning, this paper proposes Learning from Itself (LfI). LfI optimizes and generates individual "pseudo-caption" tokens for each image using a frozen CLIP to restore pre-training-like signals. It then adaptively distills knowledge between a temporary visual prototype classifier and the CLIP head—facilitating a mechanism where the stronger model teaches more and the weaker model learns more. At inference, only the original CLIP is retained. LfI achieves state-of-the-art (SOTA) performance across multiple continual learning benchmarks without relying on any external large models.

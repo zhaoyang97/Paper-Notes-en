@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6036fd245570756b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/tokenlight_precise_lighting_control_in_images_using_attribute_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/tokenlight_precise_lighting_control_in_images_using_attribute_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenLight: Precise Lighting Control in Images using Attribute Tokens
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.15310](https://arxiv.org/abs/2604.15310)  
 **Code**: [vrroom.github.io/tokenlight/](https://vrroom.github.io/tokenlight/)  
 **Area**: Image Generation / Relighting  
-**Keywords**: relighting, attribute tokens, diffusion transformer, lighting control, synthetic data
+**Keywords**: relighting, attribute tokens, diffusion transformer, lighting control, synthetic data  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/tokenlight_precise_lighting_control_in_images_using_attribute_tokens/](https://en.papernotes.org/CVPR2026/image_generation/tokenlight_precise_lighting_control_in_images_using_attribute_tokens/)  
 
 ## TL;DR
 

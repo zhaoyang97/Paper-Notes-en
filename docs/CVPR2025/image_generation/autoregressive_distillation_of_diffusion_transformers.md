@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdbf2c5a1f95ce1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/autoregressive_distillation_of_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/autoregressive_distillation_of_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoregressive Distillation of Diffusion Transformers
 
 **Conference**: CVPR 2025 (Oral)  
 **arXiv**: [2504.11295](https://arxiv.org/abs/2504.11295)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion model distillation, autoregressive distillation, exposure bias, ODE trajectory history, few-step generation
+**Keywords**: Diffusion model distillation, autoregressive distillation, exposure bias, ODE trajectory history, few-step generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/autoregressive_distillation_of_diffusion_transformers/](https://en.papernotes.org/CVPR2025/image_generation/autoregressive_distillation_of_diffusion_transformers/)  
 
 ## TL;DR
 

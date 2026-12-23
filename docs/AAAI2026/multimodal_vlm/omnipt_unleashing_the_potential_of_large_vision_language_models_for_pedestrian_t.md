@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9e0d1cf7cb5be96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniPT: Unleashing the Potential of Large Vision Language Models for Pedestrian Tracking and Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.17053](https://arxiv.org/abs/2511.17053)  
 **Code**: N/A  
 **Area**: Multimodal VLM
-**Keywords**: Pedestrian tracking, large vision-language models, multi-object tracking, semantic understanding, reinforcement learning
+**Keywords**: Pedestrian tracking, large vision-language models, multi-object tracking, semantic understanding, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/](https://en.papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/)  
 
 ## TL;DR
 This paper proposes OmniPT, a unified pedestrian tracking framework built upon large vision-language models (LVLMs). Through a four-stage RL→Mid Training→SFT→RL training strategy, OmniPT simultaneously supports conventional MOT, language-referred tracking (RMOT/CRMOT), and semantic understanding (SMOT), achieving state-of-the-art results on multiple benchmarks—most notably a HOTA of 75.04 on BenSMOT, surpassing the previous SOTA by 3.06.

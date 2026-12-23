@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 62159380c2bbe091
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/rex-thinker_grounded_object_referring_via_chain-of-thought_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/rex-thinker_grounded_object_referring_via_chain-of-thought_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rex-Thinker: Grounded Object Referring via Chain-of-Thought Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 62159380c2bbe091
 **Code**: https://github.com/IDEA-Research/Rex-Thinker  
 **Area**: Multimodal VLM / Visual-Language Reasoning / Referring Expression Comprehension  
 **Keywords**: Referring Expression Comprehension, Visual Grounding, Chain-of-Thought, Candidate Box Retrieval, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/rex-thinker_grounded_object_referring_via_chain-of-thought_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/rex-thinker_grounded_object_referring_via_chain-of-thought_reasoning/)  
 
 ## TL;DR
 Rex-Thinker reformulates grounded object referring from "direct coordinate generation" into a process where an open-vocabulary detector provides candidate boxes, followed by a multimodal large model (MLLM) performing box-by-box reasoning via a Planning-Action-Summarization framework with rejection capabilities. This approach simultaneously improves grounding accuracy, explainability, and rejection performance for null-target expressions on HumanRef.

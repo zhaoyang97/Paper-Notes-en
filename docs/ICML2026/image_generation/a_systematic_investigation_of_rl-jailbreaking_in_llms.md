@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e9ed9d641ddde6c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Systematic Investigation of RL-Jailbreaking in LLMs
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e9ed9d641ddde6c6
 **Code**: No public code / Unconfirmed  
 **Area**: LLM Security  
 **Keywords**: LLM Security, Automated Red Teaming, Reinforcement Learning, Jailbreak Evaluation, Reward Design  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/](https://en.papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/)  
 
 ## TL;DR
 This paper investigates RL-based LLM jailbreaking as a decomposable POMDP system, finding that environment definition factors—such as reward functions, episode length, and the number of training questions—determine automated red teaming success rates more significantly than the choice of RL algorithm.

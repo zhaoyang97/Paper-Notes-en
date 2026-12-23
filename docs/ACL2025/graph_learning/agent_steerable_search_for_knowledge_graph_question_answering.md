@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: f993cbc7a32a8a88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent Steerable Search for Knowledge Graph Question Answering
 
 **Conference**: ACL 2025  
 **Area**: Graph Learning  
-**Keywords**: Knowledge Graph Question Answering, Steerable Search, Agent, Graph Search Strategy, Reasoning Path
+**Keywords**: Knowledge Graph Question Answering, Steerable Search, Agent, Graph Search Strategy, Reasoning Path  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/](https://en.papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/)  
 
 ## TL;DR
 This paper proposes an agent-based steerable knowledge graph search framework, enabling LLM agents to dynamically adjust graph search strategies (such as search depth, direction, and pruning rules) based on question types and reasoning requirements, achieving fine-grained control over the knowledge graph question answering process.

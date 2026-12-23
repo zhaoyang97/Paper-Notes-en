@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e542a71e379ccdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcing Video Object Segmentation to Think before it Segments
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Reinforcing_Video_Object_Segmentation_to_Think_before_it_Segments_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding / Video Object Segmentation / Reinforcement Learning  
-**Keywords**: Video Reasoning Segmentation, Keyframe Selection, GRPO, Chain-of-Thought, Verifiable Rewards
+**Keywords**: Video Reasoning Segmentation, Keyframe Selection, GRPO, Chain-of-Thought, Verifiable Rewards  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/](https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/)  
 
 ## TL;DR
 Veason-R1 reformulates "Video Reasoning Segmentation (VRS)" as a two-step sequential decision-making process: "select a keyframe first, then locate the target within that frame." It trains a single policy using Chain-of-Thought (CoT) SFT for cold-starting and GRPO reinforcement learning (with three types of verifiable rewards: temporal, spatial, and consistency). Using only the ReVOS dataset, it achieves SOTA results on ReVOS, ReasonVOS, and MeViS while significantly improving robustness against hallucinations.

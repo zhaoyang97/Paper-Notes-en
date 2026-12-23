@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7bb9352821a7ba1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/dwim_towards_tool-aware_visual_reasoning_via_discrepancy-aware_workflow_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/dwim_towards_tool-aware_visual_reasoning_via_discrepancy-aware_workflow_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # DWIM: Towards Tool-aware Visual Reasoning via Discrepancy-aware Workflow Generation & Instruct-Masking Tuning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.19263](https://arxiv.org/abs/2503.19263)  
 **Code**: None  
 **Area**: Multimodal VLM / Visual Reasoning
-**Keywords**: Compositional Visual Reasoning, Tool-awareness, Workflow Generation, Instruct-Masking Fine-tuning, LLM
+**Keywords**: Compositional Visual Reasoning, Tool-awareness, Workflow Generation, Instruct-Masking Fine-tuning, LLM  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/dwim_towards_tool-aware_visual_reasoning_via_discrepancy-aware_workflow_generati/](https://en.papernotes.org/ICCV2025/vlm_reasoning/dwim_towards_tool-aware_visual_reasoning_via_discrepancy-aware_workflow_generati/)  
 
 ## TL;DR
 

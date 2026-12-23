@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 751c7b63353bace7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaRP: Efficient Multi-View Inpainting with Latent Reprojection Priors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_LaRP_Efficient_Multi-View_Inpainting_with_Latent_Reprojection_Priors_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Diffusion Models / 3D Vision  
-**Keywords**: Multi-view Inpainting, Diffusion Models, Cross-view Conditioning, 3D Foundation Models, Latent Reprojection
+**Keywords**: Multi-view Inpainting, Diffusion Models, Cross-view Conditioning, 3D Foundation Models, Latent Reprojection  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/](https://en.papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/)  
 
 ## TL;DR
 LaRP transforms a pre-trained 2D diffusion inpainting model into an "innately 3D-aware" multi-view inpainter. It clones a UNet encoder to process clean reference views and reprojects reference features onto the target view coordinates using camera poses estimated by a 3D foundation model. These features are injected into the decoder to guarantee 3D consistency at the source. The resulting images allow for NeRF training using only standard reconstruction loss, achieving quality comparable to SOTA while being approximately 50× faster.

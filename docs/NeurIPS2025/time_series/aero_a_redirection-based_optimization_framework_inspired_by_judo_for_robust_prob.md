@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6810c873a70563d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/) for clean math rendering, diagrams, and cross-venue search.
+
 # AERO: A Redirection-Based Optimization Framework Inspired by Judo for Robust Probabilistic Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.02415](https://arxiv.org/abs/2506.02415)  
 **Code**: None  
 **Area**: Optimization / Time Series Forecasting
-**Keywords**: Gradient redirection, adversarial optimization, energy conservation, probabilistic forecasting, quantile regression
+**Keywords**: Gradient redirection, adversarial optimization, energy conservation, probabilistic forecasting, quantile regression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/](https://en.papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/)  
 
 ## TL;DR
 AERO proposes an optimization paradigm inspired by the judo principle of "redirecting force rather than resisting it," attempting to redirect adversarial perturbations into beneficial optimization signals. The framework is theoretically grounded in 15 axioms and 4 theorems, constructing an energy-conservation-based gradient redirection system. However, the actual implementation is substantially simplified to momentum SGD with Gaussian noise injection, and validation is conducted solely on a single private solar energy price prediction dataset without any baseline comparisons.

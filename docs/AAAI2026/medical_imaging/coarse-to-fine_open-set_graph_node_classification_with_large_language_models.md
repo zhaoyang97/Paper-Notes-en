@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33b893784523e542
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/coarse-to-fine_open-set_graph_node_classification_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/coarse-to-fine_open-set_graph_node_classification_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coarse-to-Fine Open-Set Graph Node Classification with Large Language Models
 
 **Conference**: AAAI2026
 **arXiv**: [2512.16244](https://arxiv.org/abs/2512.16244)  
 **Code**: [sihuo-design/CFC](https://github.com/sihuo-design/CFC)  
 **Area**: Medical Imaging
-**Keywords**: open-set classification, OOD detection, graph neural networks, large language models, node classification
+**Keywords**: open-set classification, OOD detection, graph neural networks, large language models, node classification  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/coarse-to-fine_open-set_graph_node_classification_with_large_language_models/](https://en.papernotes.org/AAAI2026/medical_imaging/coarse-to-fine_open-set_graph_node_classification_with_large_language_models/)  
 
 ## TL;DR
 

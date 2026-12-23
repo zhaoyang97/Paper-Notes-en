@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04b05deaac1550a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # UCS: Estimating Unseen Coverage for Improved In-Context Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.12015](https://arxiv.org/abs/2604.12015)  
 **Code**: [https://github.com/Raina-Xin/UCS](https://github.com/Raina-Xin/UCS)  
 **Area**: In-Context Learning  
-**Keywords**: In-Context Learning, Exemplar Selection, Coverage Estimation, Good-Turing Estimation, Clustering
+**Keywords**: In-Context Learning, Exemplar Selection, Coverage Estimation, Good-Turing Estimation, Clustering  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/](https://en.papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 588c78d494407360
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/cross-document_contextual_coreference_resolution_in_knowledge_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/cross-document_contextual_coreference_resolution_in_knowledge_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Document Contextual Coreference Resolution in Knowledge Graphs
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.05767](https://arxiv.org/abs/2504.05767)  
 **Code**: None  
 **Area**: Graph Learning  
-**Keywords**: Cross-Document Coreference Resolution, Knowledge Graph, Entity Linking, Graph Reasoning, Contextual Embeddings
+**Keywords**: Cross-Document Coreference Resolution, Knowledge Graph, Entity Linking, Graph Reasoning, Contextual Embeddings  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/cross-document_contextual_coreference_resolution_in_knowledge_graphs/](https://en.papernotes.org/ACL2025/graph_learning/cross-document_contextual_coreference_resolution_in_knowledge_graphs/)  
 
 ## TL;DR
 

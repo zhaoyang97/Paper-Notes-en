@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1656fdba5d812a5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniText: A Training-Free Generalist for Controllable Text-Image Manipulation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 1656fdba5d812a5e
 **Paper**: [Project Page](https://kaist-viclab.github.io/omnitext-site/)  
 **Code**: To be confirmed (see project page)  
 **Area**: Diffusion Models / Image Editing / Controllable Text Rendering  
-**Keywords**: Text-Image Manipulation, Training-Free, Attention Manipulation, Text Removal, Style-Controllable Inpainting
+**Keywords**: Text-Image Manipulation, Training-Free, Attention Manipulation, Text Removal, Style-Controllable Inpainting  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/](https://en.papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/)  
 
 ## TL;DR
 OmniText is a training-free generalist framework that requires no parameter updates. By manipulating the self-attention and cross-attention of the off-the-shelf text diffusion model TextDiff-2, it unifies "text removal + content control + style control." It covers six types of text-image manipulation (TIM) tasks: removal, editing, insertion, rescaling, repositioning, and style transfer. OmniText outperforms similar text synthesis methods and approaches the performance of task-specific models across multiple metrics.

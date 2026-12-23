@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3c70cab72282be53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Helmsman: Autonomous Synthesis of Federated Learning Systems via Collaborative LLM Agents
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3c70cab72282be53
 **Code**: [https://github.com/haoyuan-l/Helmsman](https://github.com/haoyuan-l/Helmsman)  
 **Area**: LLM Agent / Multi-Agent Systems / Automated Federated Learning  
 **Keywords**: Multi-agent collaboration, Federated Learning, Automated System Synthesis, Code Generation, human-in-the-loop, AgentFL-Bench  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/](https://en.papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/)  
 
 ## TL;DR
 Helmsman utilizes a team of specialized LLM agents to automatically synthesize a runnable and simulation-verified Federated Learning (FL) codebase from high-level natural language requirements, such as "deploying a data-heterogeneous object detection system on 15 mobile devices."

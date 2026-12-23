@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfcd9bfff3999598
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rewrite to Jailbreak: Discover Learnable and Transferable Implicit Harmfulness Instruction
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11084](https://arxiv.org/abs/2502.11084)  
 **Code**: [GitHub](https://github.com/ythuang02/R2J/)  
 **Area**: AI Safety / LLM Alignment  
-**Keywords**: jailbreak attack, rewriting, transferable attack, black-box, LLM safety
+**Keywords**: jailbreak attack, rewriting, transferable attack, black-box, LLM safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/](https://en.papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/)  
 
 ## TL;DR
 R2J (Rewrite to Jailbreak) is proposed as a learnable and transferable black-box jailbreak method. By iteratively training an attacker LLM to rewrite harmful instructions (modifying only the phrasing without altering the intent), it achieves an Attack Success Rate (ASR) improvement of over 20% compared to methods like GCG and AutoDAN. R2J generates jailbreak prompts without additional prefixes or suffixes, making them more stealthy and highly transferable across models.

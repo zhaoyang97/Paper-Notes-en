@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a96100f5cb409b75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Illumination-Consistent Human-Scene Reconstruction from Monocular Video
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_Illumination-Consistent_Human-Scene_Reconstruction_from_Monocular_Video_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Human Understanding  
-**Keywords**: Monocular video reconstruction, Human-scene joint, 3D Gaussian Splatting, Relightable human, Shadow estimation, Light volume
+**Keywords**: Monocular video reconstruction, Human-scene joint, 3D Gaussian Splatting, Relightable human, Shadow estimation, Light volume  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/](https://en.papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/)  
 
 ## TL;DR
 This paper jointly reconstructs an animatable human and a static scene from monocular video using 3DGS. The core involves introducing a "light volume" to provide spatially-varying local illumination clues for human PBR and an implicit shadow module to decouple soft shadows cast by the human onto the scene, ensuring human-scene consistency in illumination and shadows while supporting relighting and cross-scene synthesis.

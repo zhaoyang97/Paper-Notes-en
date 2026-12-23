@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e0d281bbd9519a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Continual Learning of Vision-Language Models via Dynamic Prefix Weighting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.18075](https://arxiv.org/abs/2604.18075)  
 **Code**: https://github.com/YonseiML/dpw (Available)  
 **Area**: Multimodal VLM / Continual Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: Continual Learning, prefix-tuning, token-level weighting, adapter, CLIP
+**Keywords**: Continual Learning, prefix-tuning, token-level weighting, adapter, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/)  
 
 ## TL;DR
 Addressing the issue where current PEFT methods for VLM continual learning only weight prefixes/adapters at the "sample level" (treating all tokens within a sample equally), DPW utilizes a gating module (RePA + CondAct) to calculate fine-grained prefix weights for each token. It allows adapters to supplement task knowledge in a "residual" manner only when prefix weights are insufficient. DPW achieves SOTA results on MTIL and ODCL-CIL domain-class incremental benchmarks.

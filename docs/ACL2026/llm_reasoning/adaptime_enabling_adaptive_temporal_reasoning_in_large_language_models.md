@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f165dfd5f0a64f85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdapTime: Enabling Adaptive Temporal Reasoning in Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.24175](https://arxiv.org/abs/2604.24175)  
 **Code**: https://github.com/Applied-Machine-Learning-Lab/ACL2026-AdapTime  
 **Area**: Reasoning  
-**Keywords**: Temporal Reasoning, Temporal QA, Adaptive Planning, LLM Planner, Zero-tool
+**Keywords**: Temporal Reasoning, Temporal QA, Adaptive Planning, LLM Planner, Zero-tool  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/](https://en.papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/)  
 
 ## TL;DR
 This paper proposes AdapTime, which abstracts "temporal reasoning" into three reusable atomic actions: reformulate, rewrite, and review. Guided by an LLM Planner, the system adaptively decides which steps to execute and in what order based on the question and context. Without external tools, manual rules, or fine-tuning, it significantly improves LLM performance on temporal QA, pushing TimeQA-Easy to 85.4 EM on DeepSeek-V3.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43883acda3fa7d89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/cob-gs_clear_object_boundaries_in_3dgs_segmentation_based_on_boundary-adaptive_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/cob-gs_clear_object_boundaries_in_3dgs_segmentation_based_on_boundary-adaptive_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # COB-GS: Clear Object Boundaries in 3DGS Segmentation Based on Boundary-Adaptive Gaussian Splitting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19443](https://arxiv.org/abs/2503.19443)  
 **Code**: [https://github.com/ZestfulJX/COB-GS](https://github.com/ZestfulJX/COB-GS)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, 3D Segmentation, Boundary Optimization, Joint Semantic-Texture Optimization, Gaussian Splitting
+**Keywords**: 3D Gaussian Splatting, 3D Segmentation, Boundary Optimization, Joint Semantic-Texture Optimization, Gaussian Splitting  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/cob-gs_clear_object_boundaries_in_3dgs_segmentation_based_on_boundary-adaptive_g/](https://en.papernotes.org/CVPR2025/3d_understanding/cob-gs_clear_object_boundaries_in_3dgs_segmentation_based_on_boundary-adaptive_g/)  
 
 ## TL;DR
 

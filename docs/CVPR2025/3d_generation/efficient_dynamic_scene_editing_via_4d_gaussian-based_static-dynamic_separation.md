@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8b22ec9fc8283165
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/efficient_dynamic_scene_editing_via_4d_gaussian-based_static-dynamic_separation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/efficient_dynamic_scene_editing_via_4d_gaussian-based_static-dynamic_separation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruct-4DGS: Efficient Dynamic Scene Editing via 4D Gaussian-based Static-Dynamic Separation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.02091](https://arxiv.org/abs/2502.02091)  
 **Code**: [https://hanbyelcho.info/instruct-4dgs/](https://hanbyelcho.info/instruct-4dgs/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D Gaussian, Dynamic Scene Editing, Static-Dynamic Separation, InstructPix2Pix, Score Distillation, Hexplane
+**Keywords**: 4D Gaussian, Dynamic Scene Editing, Static-Dynamic Separation, InstructPix2Pix, Score Distillation, Hexplane  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/efficient_dynamic_scene_editing_via_4d_gaussian-based_static-dynamic_separation/](https://en.papernotes.org/CVPR2025/3d_generation/efficient_dynamic_scene_editing_via_4d_gaussian-based_static-dynamic_separation/)  
 
 ## TL;DR
 

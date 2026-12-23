@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 55cc5960cf71a0cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashCache: Frequency-Domain-Guided Outlier-KV-Aware Multimodal KV Cache Compression
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 55cc5960cf71a0cf
 **Code**: None  
 **Area**: Multimodal VLM / Model Compression  
 **Keywords**: KV Cache Compression, Frequency Domain Analysis, Outlier KV, Dynamic Budget Allocation, FlashAttention Compatibility  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/](https://en.papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/)  
 
 ## TL;DR
 FlashCache is proposed as the first method to analyze the importance distribution of multimodal KV Cache from a frequency-domain perspective. It discovers that "Outlier KVs" deviating from low-frequency principal components encode critical features for inference. By identifying and prioritizing Outlier KVs through DCT low-pass filtering and performing dynamic layer-wise budget allocation, it achieves 1.69× decoding speedup with 80% KV memory compression and negligible performance loss, while maintaining native compatibility with FlashAttention.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0642482e04460059
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Losses Reweighting: Empowering Multi-Task Learning via the Generalization Perspective
 
 **Conference**: ICCV 2025
 **arXiv**: [2211.13723](https://arxiv.org/abs/2211.13723)  
 **Code**: None  
 **Area**: Multi-Task Learning / Optimization
-**Keywords**: Multi-task learning, flat minima, sharpness-aware minimization, gradient conflict, generalization
+**Keywords**: Multi-task learning, flat minima, sharpness-aware minimization, gradient conflict, generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/](https://en.papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/)  
 
 ## TL;DR
 

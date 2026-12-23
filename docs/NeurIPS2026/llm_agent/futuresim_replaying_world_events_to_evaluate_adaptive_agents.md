@@ -6,6 +6,9 @@ content_hash: 7533e2aa7ddcb923
 tags: [LLM Agent, Forecasting, Test-Time Adaptation, World Model, Benchmark]
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # FutureSim: Replaying World Events to Evaluate Adaptive Agents
 
 **Conference**: NeurIPS 2026  
@@ -14,7 +17,8 @@ tags: [LLM Agent, Forecasting, Test-Time Adaptation, World Model, Benchmark]
 **Paper**: [https://arxiv.org/abs/2605.15188](https://arxiv.org/abs/2605.15188)  
 **Code**: [https://openrewardstandard.io/](https://openrewardstandard.io/)  
 **Area**: LLM Agent  
-**Keywords**: Agent Evaluation, Open-Ended Forecasting, Test-Time Adaptation, Sandbox Isolation, Brier Skill Score
+**Keywords**: Agent Evaluation, Open-Ended Forecasting, Test-Time Adaptation, Sandbox Isolation, Brier Skill Score  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/)  
 
 ## TL;DR
 FutureSim evaluates frontier LLM agents on long-horizon test-time adaptation and uncertainty reasoning by sandboxing them within an offline chronological replay of post-cutoff world news and evaluating their evolving probability distributions via the strictly proper Brier Skill Score.

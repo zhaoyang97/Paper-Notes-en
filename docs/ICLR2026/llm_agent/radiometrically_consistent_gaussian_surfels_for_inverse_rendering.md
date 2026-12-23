@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b7c16a63b6b460e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/radiometrically_consistent_gaussian_surfels_for_inverse_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/radiometrically_consistent_gaussian_surfels_for_inverse_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # PerfGuard: A Performance-Aware Agent for Visual Content Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.22571](https://arxiv.org/abs/2601.22571)  
 **Code**: [GitHub](https://github.com/FelixChan9527/PerfGuard)  
 **Area**: AI Agent/Visual Content Generation  
-**Keywords**: LLM Agent, Tool Selection, Performance Boundary Modeling, Visual Generation, AIGC, Preference Optimization
+**Keywords**: LLM Agent, Tool Selection, Performance Boundary Modeling, Visual Generation, AIGC, Preference Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/radiometrically_consistent_gaussian_surfels_for_inverse_rendering/](https://en.papernotes.org/ICLR2026/llm_agent/radiometrically_consistent_gaussian_surfels_for_inverse_rendering/)  
 
 ## TL;DR
 PerfGuard is proposed as a performance-aware Agent framework for visual content generation. It replaces text descriptions with a multi-dimensional scoring matrix for Performance-Aware Selection Modeling (PASM), utilizes Adaptive Preference Update (APU) to dynamically calibrate deviations between theoretical rankings and actual execution, and employs Capability-Aligned Planning Optimization (CAPO) to guide the Planner in generating subtasks matched with tool capabilities. It outperforms SOTA methods such as GenArtist and T2I-Copilot in image generation and editing tasks.

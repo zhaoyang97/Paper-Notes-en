@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cedafbf4600404b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # V-LynX: Token Interface Alignment for VideoX LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00508](https://arxiv.org/abs/2606.00508)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Modality Adaptation  
-**Keywords**: Video LLM, Modality Adaptation, Lightweight Adaptation, Token Interface, Multimodal Alignment
+**Keywords**: Video LLM, Modality Adaptation, Lightweight Adaptation, Token Interface, Multimodal Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/](https://en.papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/)  
 
 ## TL;DR
 V-LynX discovers the **continuous token interface (manifold)** within Video LLMs—a geometric prior carved by the visual encoder and projection layer that is compatible with the LLM's internal operation space. By utilizing lightweight LoRA (68.7M parameters) and **unpaired unimodal data**, V-LynX efficiently integrates new modalities (audio, 3D, high-frame-rate video) into pre-trained Video LLMs, achieving a CIDEr of 145.7 vs. PAVE's 134.5 on AVSD with 46% fewer parameters.

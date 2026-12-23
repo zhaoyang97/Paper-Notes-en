@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8e8decb8c76bf26c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Reinforcement Learning with Action-Conditioned Root Mean Squared Q-Functions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pi4tbBMLsM](https://openreview.net/forum?id=pi4tbBMLsM)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Biologically Plausible Learning  
-**Keywords**: Backpropagation-free learning, Forward-Forward, Local RL, Q-learning, Action-conditioning, Temporal Difference
+**Keywords**: Backpropagation-free learning, Forward-Forward, Local RL, Q-learning, Action-conditioning, Temporal Difference  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/](https://en.papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/)  
 
 ## TL;DR
 Inspired by the "goodness function" of the Forward-Forward algorithm, this paper proposes **ARQ (Action-conditioned Root mean squared Q-functions)**—reading the scalar Q-value directly as the "root mean square after subtracting the mean (i.e., standard deviation)" of the hidden vector output from each cell in local RL. By conditioning the model on the action via one-hot concatenation at the input, it removes the constraint in previous BP-free methods where the "output dimension must equal the number of actions." On MinAtar and DeepMind Control, it outperforms the SOTA local RL method AD and beats BP-trained DQN/SAC on most tasks.

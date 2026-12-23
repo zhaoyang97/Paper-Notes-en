@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2c97da459c8a81c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/learning_relative_gene_expression_trends_from_pathology_images_in_spatial_transc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/learning_relative_gene_expression_trends_from_pathology_images_in_spatial_transc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Relative Gene Expression Trends from Pathology Images in Spatial Transcriptomics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.06612](https://arxiv.org/abs/2512.06612)  
 **Code**: [GitHub](https://github.com/naivete5656/STRank)  
 **Area**: Medical Imaging / Spatial Transcriptomics
-**Keywords**: spatial transcriptomics, gene expression estimation, learning to rank, pathology images, batch effects
+**Keywords**: spatial transcriptomics, gene expression estimation, learning to rank, pathology images, batch effects  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/learning_relative_gene_expression_trends_from_pathology_images_in_spatial_transc/](https://en.papernotes.org/NeurIPS2025/computational_biology/learning_relative_gene_expression_trends_from_pathology_images_in_spatial_transc/)  
 
 ## TL;DR
 

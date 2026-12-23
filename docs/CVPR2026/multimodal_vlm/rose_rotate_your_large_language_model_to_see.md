@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0c5de3d64e6833d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rose_rotate_your_large_language_model_to_see/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rose_rotate_your_large_language_model_to_see/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROSE: Rotate Your Large Language Model to See
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yue_ROSE_Rotate_Your_Large_Language_Model_to_See_CVPR_2026_paper.html)  
 **Code**: To be released (code and model weights pending)  
 **Area**: Multimodal VLM / MLLM Efficiency / Parameter-space Vision Injection  
-**Keywords**: MLLM, vision injection, parameter space, orthogonal rotation, Cayley transform, inference efficiency
+**Keywords**: MLLM, vision injection, parameter space, orthogonal rotation, Cayley transform, inference efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rose_rotate_your_large_language_model_to_see/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rose_rotate_your_large_language_model_to_see/)  
 
 ## TL;DR
 Instead of concatenating visual features as tokens into the LLM input (which causes long sequences, quadratic complexity, and dilutes language priors), this work encodes visual semantics into **orthogonal rotation matrices** that are directly left-multiplied onto the pre-trained weights of the LLM. This avoids context expansion and maintains the angular structure between parameters (i.e., language priors) through orthogonality. The resulting 7B ROSE model matches Qwen2.5-VL-7B across 12 multimodal benchmarks while reducing FLOPs by 80.7% and inference latency by 56.4%.

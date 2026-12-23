@@ -13,6 +13,9 @@ tags:
   - "online vector quantization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation Forcing for Bottleneck-Free Unified Multimodal Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=QlWRlAlLYa](https://openreview.net/forum?id=QlWRlAlLYa)  
 **Code**: [https://github.com/yuqingwang1029/RepresentationForcing](https://yuqingwang1029.github.io/RepresentationForcing)  
 **Area**: Multimodal VLM  
-**Keywords**: unified multimodal models, pixel-space diffusion, representation forcing, structural bottleneck, online vector quantization
+**Keywords**: unified multimodal models, pixel-space diffusion, representation forcing, structural bottleneck, online vector quantization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/representation_forcing_for_bottleneck-free_unified_multimodal_models/)  
 
 ## TL;DR
 To eliminate the structural bottleneck and quality upper bound imposed by frozen VAEs in unified multimodal models, this paper proposes Representation Forcing (RF), which trains the decoder to autoregressively predict understanding-derived discrete representation tokens as in-context scaffolding before pixel-space flow matching, matching state-of-the-art VAE-based generation while boosting visual understanding.

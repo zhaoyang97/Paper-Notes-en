@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58724664ea030ee8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # TopoHR: Hierarchical Centerline Representation for Cyclic Topology Reasoning in Driving Scenes with Point-to-Instance Relations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.24119](https://arxiv.org/abs/2604.24119)  
 **Code**: https://github.com/Yifeng-Bai/TopoHR.git (Available)  
 **Area**: Autonomous Driving / Lane Topology Reasoning  
-**Keywords**: Centerline detection, Topology reasoning, Point-to-instance relation, Cyclic interaction, OpenLane-V2
+**Keywords**: Centerline detection, Topology reasoning, Point-to-instance relation, Cyclic interaction, OpenLane-V2  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/](https://en.papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/)  
 
 ## TL;DR
 TopoHR transforms "centerline detection" and "topology reasoning" from a serial cascade into a **cyclic mutual enhancement** structure. By introducing a "point query + instance query" hierarchical centerline representation, it enables topology reasoning to utilize both fine-grained Point-to-Instance (P2I) and global Instance-to-Instance (I2I) relations. This achieves significant improvements on OpenLane-V2 metrics (subset_A +5.4 TOP$_{ll}$, subset_B +7.9 TOP$_{ll}$).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ebb7286923da56b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning-Augmented Scalable Linear Assignment Problem Optimization via Neural Dual Warm-Starts
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09382](https://arxiv.org/abs/2605.09382)  
 **Code**: None  
 **Area**: Combinatorial Optimization / Learning-Augmented Algorithms / Multi-Object Tracking  
-**Keywords**: Linear Assignment, Dual Variables, Warm-start, LAPJV, Row-independent Network
+**Keywords**: Linear Assignment, Dual Variables, Warm-start, LAPJV, Row-independent Network  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/](https://en.papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/)  
 
 ## TL;DR
 Training a lightweight network to predict the dual variables $\hat{u}$ of the Linear Assignment Problem (LAP) and constructing feasible duals $\hat{v}$ via the Min-Trick provides a warm-start for the LAPJV exact solver. This approach accelerates end-to-end solving of $N=16{,}384$ scale instances by over $2\times$ while maintaining optimality.

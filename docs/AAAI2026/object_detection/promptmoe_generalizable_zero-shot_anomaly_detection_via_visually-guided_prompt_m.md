@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73cfae9056bd561a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptMoE: Generalizable Zero-Shot Anomaly Detection via Visually-Guided Prompt Mixing of Experts
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18116](https://arxiv.org/abs/2511.18116)  
 **Code**: Unavailable  
 **Area**: Anomaly Detection / Vision-Language Models
-**Keywords**: Zero-Shot Anomaly Detection, CLIP, Mixture of Experts, Compositional Prompt Learning, Visually-Guided Routing
+**Keywords**: Zero-Shot Anomaly Detection, CLIP, Mixture of Experts, Compositional Prompt Learning, Visually-Guided Routing  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/](https://en.papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/)  
 
 ## TL;DR
 

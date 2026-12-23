@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 94235ee26e6cb05a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/orapo_oracle-educated_reinforcement_learning_for_data-efficient_and_factual_radi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/orapo_oracle-educated_reinforcement_learning_for_data-efficient_and_factual_radi/) for clean math rendering, diagrams, and cross-venue search.
+
 # OraPO: Oracle-educated Reinforcement Learning for Data-efficient and Factual Radiology Report Generation
 
 **Conference**: CVPR2026  
 **arXiv**: [2509.18600](https://arxiv.org/abs/2509.18600)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: Radiology Report Generation, GRPO, DPO, Reinforcement Learning, Data Efficiency, Clinical Fact Scoring
+**Keywords**: Radiology Report Generation, GRPO, DPO, Reinforcement Learning, Data Efficiency, Clinical Fact Scoring  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/orapo_oracle-educated_reinforcement_learning_for_data-efficient_and_factual_radi/](https://en.papernotes.org/CVPR2026/medical_imaging/orapo_oracle-educated_reinforcement_learning_for_data-efficient_and_factual_radi/)  
 
 ## TL;DR
 

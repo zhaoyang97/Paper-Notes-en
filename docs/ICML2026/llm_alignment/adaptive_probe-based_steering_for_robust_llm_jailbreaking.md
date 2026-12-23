@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c5572d219828d0f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Probe-based Steering for Robust LLM Jailbreaking
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: c5572d219828d0f6
 **Code**: https://github.com/fhdnskfbeuv/adaptiveSteering  
 **Area**: LLM Security / Red Teaming  
 **Keywords**: LLM Jailbreaking, representation intervention, probe steering, adaptive retraining, robustness evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/](https://en.papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/)  
 
 ## TL;DR
 This paper transforms probe-based contrastive steering into a more powerful white-box red-teaming tool. By using adaptive retraining to correct biased probes and automatically setting steering intensity via activation statistics, it significantly exposes the jailbreak vulnerabilities of fortified LLMs.

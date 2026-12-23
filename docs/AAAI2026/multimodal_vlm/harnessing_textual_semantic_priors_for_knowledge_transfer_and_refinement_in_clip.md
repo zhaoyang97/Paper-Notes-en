@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d570500fc5105769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Textual Semantic Priors for Knowledge Transfer and Refinement in CLIP-Driven Continual Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01579](https://arxiv.org/abs/2508.01579)  
 **Code**: [https://github.com/HHHLF/SECA_master](https://github.com/HHHLF/SECA_master)  
 **Area**: Multimodal VLM
-**Keywords**: Continual Learning, CLIP, Textual Semantic Priors, Knowledge Distillation, Modality Gap
+**Keywords**: Continual Learning, CLIP, Textual Semantic Priors, Knowledge Distillation, Modality Gap  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/](https://en.papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/)  
 
 ## TL;DR
 This paper proposes the SECA framework, which leverages the stable semantic priors of the CLIP text branch to guide semantically-aware historical knowledge transfer in the backbone (SG-AKT module), and refines visual prototypes using inter-class semantic relationships derived from text embeddings to build a hybrid classifier (SE-VPR module), achieving state-of-the-art performance on ImageNet-R/A and CIFAR-100.

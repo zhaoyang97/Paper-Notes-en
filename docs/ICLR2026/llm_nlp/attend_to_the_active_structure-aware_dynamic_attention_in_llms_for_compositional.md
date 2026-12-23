@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a471b6143ecafcf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attend to the Active: Structure-Aware Dynamic Attention in LLMs for Compositional Instruction Following
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a471b6143ecafcf4
 **Code**: TBD  
 **Area**: LLM / NLP (Instruction Following, Attention Steering)  
 **Keywords**: Compositional Instruction Following, Attention Steering, Structure-Aware, Training-Free, Mutually Exclusive Subtasks, Inference-Time Intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/](https://en.papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/)  
 
 ## TL;DR
 ATA identifies the structural types of compositional instructions (Chaining/Branching/Paralleling) and decomposes mutually exclusive subtasks in a single forward pass without updating any parameters. By dynamically identifying the currently "active" subtasks at each generation step and masking the "dormant" ones using attention bias, it eliminates interference between subtasks and significantly improves LLM faithfulness to complex compositional instructions.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0b452cb6f958ef44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/generation_then_reconstruction_accelerating_masked_autoregressive_models_via_two/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/generation_then_reconstruction_accelerating_masked_autoregressive_models_via_two/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generation then Reconstruction: Accelerating Masked Autoregressive Models via Two-Stage Sampling
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0b452cb6f958ef44
 **Code**: [https://github.com/feihongyan1/GtR](https://github.com/feihongyan1/GtR)  
 **Area**: Image Generation / Autoregressive Acceleration  
 **Keywords**: Masked Autoregressive, Training-free Acceleration, Two-stage sampling, Checkerboard sampling, Frequency-weighting  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/generation_then_reconstruction_accelerating_masked_autoregressive_models_via_two/](https://en.papernotes.org/ICLR2026/image_generation/generation_then_reconstruction_accelerating_masked_autoregressive_models_via_two/)  
 
 ## TL;DR
 Image generation in Masked Autoregressive (MAR) models is decomposed into a two-stage sampling process: "slow checkerboard skeleton generation" followed by "fast single-step detail reconstruction." Combined with extra diffusion steps allocated to high-frequency detail tokens, this achieves a 3.72× speedup for MAR-H without training and with almost no loss in FID/IS.

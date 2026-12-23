@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efb8636728226cc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Filtering for Learning Neural Signed Distance Functions from 3D Point Clouds
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13342](https://arxiv.org/abs/2407.13342)  
 **Code**: [https://list17.github.io/ImplicitFilter](https://list17.github.io/ImplicitFilter) (with project page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Implicit Fields, Signed Distance Function, Point Cloud Reconstruction, Bilateral Filtering, Feature Preservation
+**Keywords**: Implicit Fields, Signed Distance Function, Point Cloud Reconstruction, Bilateral Filtering, Feature Preservation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/](https://en.papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)  
 
 ## TL;DR
 

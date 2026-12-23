@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8838d36143e8fba4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/beyond_monotonicity_revisiting_factorization_principles_in_multi-agent_q-learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/beyond_monotonicity_revisiting_factorization_principles_in_multi-agent_q-learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Monotonicity: Revisiting Factorization Principles in Multi-Agent Q-Learning
 
 **Conference**: AAAI 2026 (Oral)
 **arXiv**: [2511.09792](https://arxiv.org/abs/2511.09792)  
 **Code**: N/A  
 **Area**: Reinforcement Learning
-**Keywords**: Multi-agent reinforcement learning, value function factorization, IGM consistency, non-monotonic mixing network, dynamical systems analysis
+**Keywords**: Multi-agent reinforcement learning, value function factorization, IGM consistency, non-monotonic mixing network, dynamical systems analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/beyond_monotonicity_revisiting_factorization_principles_in_multi-agent_q-learnin/](https://en.papernotes.org/AAAI2026/reinforcement_learning/beyond_monotonicity_revisiting_factorization_principles_in_multi-agent_q-learnin/)  
 
 ## TL;DR
 

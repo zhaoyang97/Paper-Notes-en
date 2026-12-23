@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e1a67bf812750d77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/viewmask-1-to-3_multi-view_consistent_image_generation_via_multimodal_discrete_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/viewmask-1-to-3_multi-view_consistent_image_generation_via_multimodal_discrete_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViewMask-1-to-3: Multi-View Consistent Image Generation via Multimodal Discrete Diffusion Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.14099](https://arxiv.org/abs/2512.14099)  
 **Code**: TBC  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Discrete Diffusion, Multi-view Generation, Visual Tokenization, Mask Prediction
+**Keywords**: Discrete Diffusion, Multi-view Generation, Visual Tokenization, Mask Prediction  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/viewmask-1-to-3_multi-view_consistent_image_generation_via_multimodal_discrete_d/](https://en.papernotes.org/ICML2026/image_generation/viewmask-1-to-3_multi-view_consistent_image_generation_via_multimodal_discrete_d/)  
 
 ## TL;DR
 By utilizing discrete diffusion models and visual tokenization, multi-view generation is reformulated as a discrete sequence prediction task. A simple random masking strategy combined with self-attention naturally achieves cross-view consistency, significantly outperforming continuous diffusion methods.

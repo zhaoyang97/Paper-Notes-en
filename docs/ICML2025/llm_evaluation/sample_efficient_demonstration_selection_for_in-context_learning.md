@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c505c731de66bb90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample Efficient Demonstration Selection for In-Context Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08607](https://arxiv.org/abs/2506.08607)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: In-Context Learning, Demonstration Selection, Sample Efficiency, ICL
+**Keywords**: In-Context Learning, Demonstration Selection, Sample Efficiency, ICL  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/](https://en.papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/)  
 
 ## TL;DR
 This paper proposes a sample-efficient demonstration selection method for in-context learning (ICL). Under limited annotation budgets, it efficiently selects the optimal combination of demonstrations, significantly improving the ICL performance of LLMs while dramatically reducing the required amount of labeled data.

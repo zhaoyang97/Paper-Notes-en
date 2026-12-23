@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdef39ab61ad118d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/emf_meanflow_text_to_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/emf_meanflow_text_to_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extending One-Step Image Generation from Class Labels to Text via Discriminative Text Representation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.18168](https://arxiv.org/abs/2604.18168)  
 **Code**: [https://github.com/AMAP-ML/EMF](https://github.com/AMAP-ML/EMF)  
 **Area**: Image Generation  
-**Keywords**: MeanFlow, One-step generation, text-to-image, text encoder, semantic discriminability
+**Keywords**: MeanFlow, One-step generation, text-to-image, text encoder, semantic discriminability  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/emf_meanflow_text_to_image/](https://en.papernotes.org/CVPR2026/image_generation/emf_meanflow_text_to_image/)  
 
 ## TL;DR
 

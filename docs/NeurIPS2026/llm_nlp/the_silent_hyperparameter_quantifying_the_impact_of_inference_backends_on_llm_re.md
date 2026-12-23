@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 52a13dfa8bc94e02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Silent Hyperparameter: Quantifying the Impact of Inference Backends on LLM Reproducibility
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.19537](https://arxiv.org/abs/2605.19537)  
 **OpenReview**: [https://openreview.net/forum?id=1gtJHlEFQQ](https://openreview.net/forum?id=1gtJHlEFQQ)  
 **Area**: LLM (Other)  
-**Keywords**: LLM Evaluation, Inference Engines, Reproducibility, System Optimizations, Error Cascades
+**Keywords**: LLM Evaluation, Inference Engines, Reproducibility, System Optimizations, Error Cascades  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/](https://en.papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/)  
 
 ## TL;DR
 This paper systematically quantifies the impact of inference engines on LLM evaluation reproducibility, demonstrating that holding model weights, decoding parameters, and hardware strictly constant, swapping only the inference backend causes benchmark scores to shift by up to 16.6 percentage points due to hidden defaults and compounding numerical drift.

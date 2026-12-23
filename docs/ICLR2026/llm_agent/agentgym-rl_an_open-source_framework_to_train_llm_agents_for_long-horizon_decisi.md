@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0381e8515e80b827
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZgCCDwcGwn](https://openreview.net/forum?id=ZgCCDwcGwn)  
 **Code**: https://github.com/WooooDyy/AgentGym-RL  
 **Area**: Agent / Reinforcement Learning / LLM Training  
-**Keywords**: LLM Agent, Multi-Turn RL, Long-Horizon Decision Making, Interactive Environments, Curriculum Learning
+**Keywords**: LLM Agent, Multi-Turn RL, Long-Horizon Decision Making, Interactive Environments, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/](https://en.papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/)  
 
 ## TL;DR
 This paper introduces AgentGym-RL, an open-source decoupled multi-turn reinforcement learning framework capable of training LLM agents from scratch across five real-world scenarios: Web Navigation, Deep Search, Digital Games, Embodied Control, and Science Tasks. It proposes ScalingInter-RL—a phased training method that progressively increases the number of interaction turns from short-horizon to long-horizon—enabling a 7B model to match or outperform OpenAI o3 and Gemini-2.5-Pro across 27 tasks.

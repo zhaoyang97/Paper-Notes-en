@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 92521b7d1bb93958
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/partition_generative_modeling_masked_modeling_without_masks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/partition_generative_modeling_masked_modeling_without_masks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partition Generative Modeling: Masked Modeling Without Masks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 92521b7d1bb93958
 **Code**: To be confirmed  
 **Area**: Generative Models / Discrete Diffusion / Masked Generative Models  
 **Keywords**: Partition Generative Modeling, Masked Diffusion, Parallel Decoding, Inference Acceleration, Partition Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/partition_generative_modeling_masked_modeling_without_masks/](https://en.papernotes.org/ICLR2026/image_generation/partition_generative_modeling_masked_modeling_without_masks/)  
 
 ## TL;DR
 Ours proposes "Partition Generative Modeling" (PGM), which replaces the `[MASK]` mechanism of Masked Generative Models (MGM) by "partitioning a sequence into two mutually invisible groups that predict each other." This allows the model to process only "clean tokens" during sampling (saving computation like an autoregressive model) while retaining parallel, any-order generation (flexible like MGM). PGM is 5–5.5× faster than MDLM on OpenWebText with lower perplexity and approaches MaskGIT's FID on ImageNet with 7.5× the throughput.

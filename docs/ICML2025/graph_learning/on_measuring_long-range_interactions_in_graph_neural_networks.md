@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d544c53834ba3975
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/on_measuring_long-range_interactions_in_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/on_measuring_long-range_interactions_in_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Measuring Long-Range Interactions in Graph Neural Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.05971](https://arxiv.org/abs/2506.05971)  
 **Code**: [range-measure](https://github.com/BenGutteridge/range-measure)  
 **Area**: Graph Learning  
-**Keywords**: Long-range interactions, GNN Range Measure, message passing, LRGB benchmark, over-squashing
+**Keywords**: Long-range interactions, GNN Range Measure, message passing, LRGB benchmark, over-squashing  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/on_measuring_long-range_interactions_in_graph_neural_networks/](https://en.papernotes.org/ICML2025/graph_learning/on_measuring_long-range_interactions_in_graph_neural_networks/)  
 
 ## TL;DR
 

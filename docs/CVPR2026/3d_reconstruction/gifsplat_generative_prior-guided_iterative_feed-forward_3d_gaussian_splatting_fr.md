@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e321a1069df580c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIFSplat: Generative Prior-Guided Iterative Feed-Forward 3D Gaussian Splatting from Sparse Views
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_GIFSplat_Generative_Prior-Guided_Iterative_Feed-Forward_3D_Gaussian_Splatting_from_Sparse_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://terencepp.github.io/gifsplat-project-page/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward Gaussian Splatting, Sparse View Reconstruction, Iterative Residual Refinement, Generative Prior, Diffusion Enhancement
+**Keywords**: Feed-forward Gaussian Splatting, Sparse View Reconstruction, Iterative Residual Refinement, Generative Prior, Diffusion Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/](https://en.papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/)  
 
 ## TL;DR
 GIFSplat shifts feed-forward 3D Gaussian Splatting from a "one-shot single prediction" paradigm into a "multi-step pure feed-forward residual refinement" process. Each step utilizes the feature differences of render-versus-observation and frozen diffusion model enhancements as Gaussian-level hints to predict residual updates. Without any test-time gradient optimization, without requiring camera poses, and while maintaining second-level inference times, it improves reconstruction quality for sparse-view and cross-domain scenes on DTU by over 2 dB.

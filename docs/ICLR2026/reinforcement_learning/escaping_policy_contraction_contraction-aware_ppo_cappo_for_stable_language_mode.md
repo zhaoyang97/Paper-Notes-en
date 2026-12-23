@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 348b4ac9dd6a1b20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vDlkJewkDu](https://openreview.net/forum?id=vDlkJewkDu)  
 **Area**: Alignment RLHF / Reinforcement Learning  
 **Keywords**: RLHF, PPO, Policy Contraction, Multi-objective Optimization, Entropy Scheduling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/](https://en.papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/)  
 
 ## TL;DR
 This paper points out that PPO in RLHF causes the policy "support set" to gradually contract (entropy collapse, increased repetition, and the zeroing out of probabilities for reasonable SFT answers). It proposes the Support Retention Ratio (SRR) to quantify this phenomenon and designs CaPPO—treating reward, entropy, and KL as equal objectives for minimum-norm multi-gradient updates, combined with an entropy scheduling controller. CaPPO significantly recovers diversity and SRR without dropping alignment win rates (increasing them by +2~4 points instead).

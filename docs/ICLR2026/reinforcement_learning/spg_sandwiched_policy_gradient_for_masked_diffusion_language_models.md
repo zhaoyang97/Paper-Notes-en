@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bc7a9dd14390bc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/spg_sandwiched_policy_gradient_for_masked_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/spg_sandwiched_policy_gradient_for_masked_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPG: Sandwiched Policy Gradient for Masked Diffusion Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=18j5Q49GwN](https://openreview.net/forum?id=18j5Q49GwN)  
 **Code**: https://github.com/facebookresearch/SPG  
 **Area**: Reinforcement Learning / Diffusion Language Models / Policy Gradient  
-**Keywords**: Masked Diffusion Language Models, Policy Gradient, Evidence Upper Bound, GRPO, Block Masking
+**Keywords**: Masked Diffusion Language Models, Policy Gradient, Evidence Upper Bound, GRPO, Block Masking  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/spg_sandwiched_policy_gradient_for_masked_diffusion_language_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/spg_sandwiched_policy_gradient_for_masked_diffusion_language_models/)  
 
 ## TL;DR
 Addressing the issue where the uncomputable log-likelihood of masked diffusion language models (dLLMs) leads to biased RL policy gradients, this paper proposes Sandwiched Policy Gradient (SPG). It maximizes the Evidence Lower Bound (ELBO) for samples with positive advantages and minimizes a newly derived computable Evidence Upper Bound (EUBO) for samples with negative advantages, effectively "sandwiching" the true objective. Combined with block masking estimation, it achieves improvements of 3.6%, 2.6%, 18.4%, and 27.0% over previous SOTA on GSM8K, MATH500, Countdown, and Sudoku, respectively.

@@ -11,11 +11,16 @@ tags:
 date: 2026-05-08
 content_hash: af5920de4b1eb683
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/chexworld_exploring_image_world_modeling_for_radiograph_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/chexworld_exploring_image_world_modeling_for_radiograph_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CheXWorld: Image World Modeling for Radiograph Representation Learning
 
 **Conference**: CVPR 2025  
 **Institution**: Tsinghua University / PLA General Hospital  
 **Keywords**: Chest X-ray, JEPA, World Model, Self-supervised Learning, Representation Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/chexworld_exploring_image_world_modeling_for_radiograph_representation_learning/](https://en.papernotes.org/CVPR2025/self_supervised/chexworld_exploring_image_world_modeling_for_radiograph_representation_learning/)  
 
 ## Background & Motivation
 

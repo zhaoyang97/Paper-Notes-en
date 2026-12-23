@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 780b608eda542e3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/addressing_mark_imbalance_in_integrationfree_neural_marked_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/addressing_mark_imbalance_in_integrationfree_neural_marked_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Mark Imbalance in Integration-free Neural Marked Temporal Point Processes
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20414](https://arxiv.org/abs/2510.20414)  
 **Code**: [GitHub](https://github.com/undes1red/IFNMTPP)  
 **Area**: Others
-**Keywords**: marked temporal point processes, mark imbalance, thresholding method, integration-free approximation, event prediction
+**Keywords**: marked temporal point processes, mark imbalance, thresholding method, integration-free approximation, event prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/addressing_mark_imbalance_in_integrationfree_neural_marked_t/](https://en.papernotes.org/NeurIPS2025/others/addressing_mark_imbalance_in_integrationfree_neural_marked_t/)  
 
 ## TL;DR
 

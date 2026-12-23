@@ -14,12 +14,16 @@ date: 2026-10-26
 content_hash: 6db212efe64118b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # ManiTaskGen: A Comprehensive Task Generator for Benchmarking and Improving Vision-Language Agents on Embodied Decision-Making
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.20726](https://arxiv.org/abs/2505.20726)  
 **Area**: robotics  
 **Keywords**: Embodied AI, Mobile Manipulation, Task Generation, 3D Scene Graph, Vision-Language Decision-Making  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/](https://en.papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/)  
 
 ## TL;DR
 ManiTaskGen addresses the task scarcity and scene dependency of embodied decision-making by grounding task synthesis in the agent-environment interaction cycle and receptacle-aware 3D scene graphs, automatically generating logically comprehensive process- and outcome-based mobile manipulation tasks for arbitrary scenes while enabling inference-time self-reflection optimization.

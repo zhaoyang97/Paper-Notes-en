@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f7921eb93e6fd17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaoBench: A Large-Scale Multidimensional Lao Benchmark for Large Language Models
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 8f7921eb93e6fd17
 **Code**: https://huggingface.co/datasets/BAAI/LaoBench  
 **Area**: Multilingual Evaluation / Low-resource Languages / Southeast Asian Languages / Datasets  
 **Keywords**: Lao, Low-resource NLP, Cultural Reasoning, Black-box Evaluation, Expert + Agent Collaborative Construction  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/](https://en.papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/)  
 
 ## TL;DR
 LaoBench is the first large-scale, multidimensional Lao evaluation benchmark for LLMs, containing 17,000+ expert-curated samples. It covers three dimensions: Culture-Knowledge Application, Lao K12 Curriculum, and Lao-Chinese-English trilingual translation. It features a unique three-part design—Open-source 7k + Black-box 10k + Open-ended 500. The 10k black-box set prevents contamination via a controlled scoring service. Mainstream closed-source models (GPT-5-High, Gemini-2.5-Pro, etc.) still lag behind human experts by ~10-20 percentage points, indicating that Lao cultural reasoning and translation fidelity remain significant unsolved challenges.

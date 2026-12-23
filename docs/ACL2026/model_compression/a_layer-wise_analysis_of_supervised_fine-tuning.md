@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9588402178ea72e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Layer-wise Analysis of Supervised Fine-Tuning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11838](https://arxiv.org/abs/2604.11838)  
 **Code**: [GitHub](https://github.com/lshowway/base)  
 **Area**: Model Compression  
-**Keywords**: Supervised Fine-Tuning, Layer-wise Analysis, Parameter-Efficient Fine-Tuning, Catastrophic Forgetting, LoRA
+**Keywords**: Supervised Fine-Tuning, Layer-wise Analysis, Parameter-Efficient Fine-Tuning, Catastrophic Forgetting, LoRA  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/](https://en.papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/)  
 
 ## TL;DR
 This work conducts a layer-wise analysis of SFT in 1B-32B models through information-theoretic, geometric, and optimization perspectives. It finds that instruction-following capabilities are concentrated in the middle layers (20%-80%) rather than being uniformly distributed. Based on this, a Mid-Block Efficient Tuning strategy is proposed to selectively update middle layers, achieving up to a 10.2% improvement on GSM8K over standard LoRA.

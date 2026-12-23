@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ebe2b46684c22527
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/contrastive_spectral_rectification_test-time_defense_towards_zero-shot_adversari/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/contrastive_spectral_rectification_test-time_defense_towards_zero-shot_adversari/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Spectral Rectification: Test-Time Defense towards Zero-shot Adversarial Robustness of CLIP
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: ebe2b46684c22527
 **Code**: https://github.com/Summu77/CSR  
 **Area**: Multimodal VLM / Adversarial Robustness  
 **Keywords**: CLIP, Adversarial Examples, Test-Time Defense, Frequency Domain, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/contrastive_spectral_rectification_test-time_defense_towards_zero-shot_adversari/](https://en.papernotes.org/ICML2026/multimodal_vlm/contrastive_spectral_rectification_test-time_defense_towards_zero-shot_adversari/)  
 
 ## TL;DR
 The authors discover that adversarial features collapse sharply when middle and high frequencies are gradually removed (unlike clean samples). Based on this, they propose CSR, a test-time defense: it utilizes "spectral consistency" as a gate to detect adversarial samples and then optimizes a rectification perturbation on the input using a contrastive objective—pulling features toward low-pass anchors and pushing them away from original adversarial features—to return the image to the natural manifold. CSR achieves an average improvement of 18.1% against the strong APGD attack across 16 classification benchmarks with minimal inference overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe466aeea0b21d7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # RMAE-ProGRess: Advancing Semantic Segmentation in Unstructured Environments
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bhurtel_RMAE-ProGRess_Advancing_Semantic_Segmentation_in_Unstructured_Environments_CVPR_2026_paper.html)  
 **Code**: https://gitlab.com/coeaiml/rmae-progress  
 **Area**: Semantic Segmentation  
-**Keywords**: Unstructured environments, off-road segmentation, lightweight decoder, multi-scale fusion, MAE encoder
+**Keywords**: Unstructured environments, off-road segmentation, lightweight decoder, multi-scale fusion, MAE encoder  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/](https://en.papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/)  
 
 ## TL;DR
 For semantic segmentation in off-road/unstructured scenes, this paper employs a ViT-MAE encoder (RMAE) with half the layers removed to extract non-adjacent multi-layer features. It is paired with a lightweight decoder, ProGRess, consisting of three modules: Progressive Leapwise Fusion (PLF), Lightweight Channel Attention with Residuals (LCAR), and Bottleneck Feature Fusion (BFF). It achieves SOTA mIoU of 57.41% / 78.95% / 45.63% on RELLIS-3D / RELLIS-3DC / RUGD datasets with significantly fewer parameters.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fdfd8c5efb3a24df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/more_than_irrational_modeling_belief-biased_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/more_than_irrational_modeling_belief-biased_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Than Irrational: Modeling Belief-Biased Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12359](https://arxiv.org/abs/2511.12359)  
 **Code**: [GitHub](https://github.com/Yifan-Zhu/More-Than-Irrational-Modeling-Belief-Biased-Agents)  
 **Area**: User Modeling / Human-AI Collaboration
-**Keywords**: Computational Rationality, Memory Decay, Nested Particle Filter, Belief Bias, Adaptive Assistance
+**Keywords**: Computational Rationality, Memory Decay, Nested Particle Filter, Belief Bias, Adaptive Assistance  
+**Web**: [https://en.papernotes.org/AAAI2026/others/more_than_irrational_modeling_belief-biased_agents/](https://en.papernotes.org/AAAI2026/others/more_than_irrational_modeling_belief-biased_agents/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb74e5ab2992dbd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/) for clean math rendering, diagrams, and cross-venue search.
+
 # AceSearcher: Bootstrapping Reasoning and Search for LLMs via Reinforced Self-Play
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.24193](https://arxiv.org/abs/2509.24193)  
 **Code**: [GitHub](https://github.com/ritaranx/AceSearcher/) / [HuggingFace](https://huggingface.co/AceSearcher)  
 **Area**: LLM/NLP
-**Keywords**: Search-augmented LLM, multi-hop reasoning, question decomposition, self-play, iterative DPO
+**Keywords**: Search-augmented LLM, multi-hop reasoning, question decomposition, self-play, iterative DPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/](https://en.papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/)  
 
 ## TL;DR
 This paper proposes AceSearcher—a collaborative self-play framework in which a single LLM simultaneously plays two roles: a **decomposer** (breaking complex queries into sub-questions to guide retrieval) and a **solver** (integrating retrieved context to generate answers). Through a two-stage training pipeline of SFT followed by iterative DPO, using only final-answer rewards, AceSearcher achieves an average EM improvement of 7.6% across 10 datasets, and the 32B model matches DeepSeek-V3 with fewer than 5% of its parameters.

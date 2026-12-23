@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28c4ada95af97bd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/collabcoder_plan-code_co-evolution_via_collaborative_decision-making_for_efficie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/collabcoder_plan-code_co-evolution_via_collaborative_decision-making_for_efficie/) for clean math rendering, diagrams, and cross-venue search.
+
 # CollabCoder: Plan-Code Co-Evolution via Collaborative Decision-Making for Efficient Code Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.13946](https://arxiv.org/abs/2604.13946)  
 **Code**: [https://github.com/ihbkaiser/CollabCoder](https://github.com/ihbkaiser/CollabCoder)  
 **Area**: Code Generation / Multi-Agent Systems  
-**Keywords**: Code Generation, Plan-Code Co-evolution, Multi-agent, Collaborative Debugging, Reasoning Trajectory
+**Keywords**: Code Generation, Plan-Code Co-evolution, Multi-agent, Collaborative Debugging, Reasoning Trajectory  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/collabcoder_plan-code_co-evolution_via_collaborative_decision-making_for_efficie/](https://en.papernotes.org/ACL2026/code_intelligence/collabcoder_plan-code_co-evolution_via_collaborative_decision-making_for_efficie/)  
 
 ## TL;DR
 

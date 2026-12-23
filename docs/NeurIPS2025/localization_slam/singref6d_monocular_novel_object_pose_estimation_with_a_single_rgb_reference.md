@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1548b5605616cc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/) for clean math rendering, diagrams, and cross-venue search.
+
 # SingRef6D: Monocular Novel Object Pose Estimation with a Single RGB Reference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.21927](https://arxiv.org/abs/2509.21927)  
 **Code**: [https://plusgrey.github.io/singref6d/](https://plusgrey.github.io/singref6d/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 6D pose estimation, monocular depth estimation, single reference image, Depth-Anything, depth-aware matching
+**Keywords**: 6D pose estimation, monocular depth estimation, single reference image, Depth-Anything, depth-aware matching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/](https://en.papernotes.org/NeurIPS2025/localization_slam/singref6d_monocular_novel_object_pose_estimation_with_a_single_rgb_reference/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ date: 2026-11-08
 content_hash: 1ffd619182441597
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongSpace: Exploring Long-Horizon Spatial Memory from Perception to Recall in Video
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.227/)  
 **Area**: Video Understanding  
-**Keywords**: spatial memory, long video understanding, 3D geometric prior, hierarchical KV memory, spatial reasoning
+**Keywords**: spatial memory, long video understanding, 3D geometric prior, hierarchical KV memory, spatial reasoning  
+**Web**: [https://en.papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/](https://en.papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/)  
 
 ## TL;DR
 To tackle the challenge of sparse, scattered spatial cues being diluted by redundant visual tokens in long videos, this paper proposes LongSpace—a unified framework combining 3D Spatial Structure Perception (SSP) and Hierarchical KV Memory (HKM)—alongside LongSpace-Bench, a benchmark spanning seconds to hours of indoor room tours, setting strong state-of-the-art results in long-horizon spatial recall.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8ac3f2e5222e4f51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/thermal_polarimetric_multi-view_stereo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/thermal_polarimetric_multi-view_stereo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thermal Polarimetric Multi-view Stereo
 
 **Conference**: ICCV2025
 **arXiv**: [2510.20972](https://arxiv.org/abs/2510.20972)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: thermal imaging, polarimetric imaging, LWIR, multi-view stereo, SDF, shape from polarization
+**Keywords**: thermal imaging, polarimetric imaging, LWIR, multi-view stereo, SDF, shape from polarization  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/thermal_polarimetric_multi-view_stereo/](https://en.papernotes.org/ICCV2025/3d_reconstruction/thermal_polarimetric_multi-view_stereo/)  
 
 ## TL;DR
 

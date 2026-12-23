@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d411737422c7b653
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Metis: Training LLMs with FP4 Quantization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I2ZrCi5O84](https://openreview.net/forum?id=I2ZrCi5O84)  
 **Code**: https://github.com/sii-research/Metis  
 **Area**: Model Compression / Low-bit Training  
-**Keywords**: FP4 Training, Spectral Domain Quantization, Anisotropy, Randomized SVD, W4A4G4
+**Keywords**: FP4 Training, Spectral Domain Quantization, Anisotropy, Randomized SVD, W4A4G4  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/](https://en.papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/)  
 
 ## TL;DR
 Metis identifies the "anisotropy of weights/activations/gradients singular spectra" as the root cause of FP4 training failure. It proposes splitting the spectrum in the spectral domain into "a few dominant components + long-tail residuals" for separate quantization. By utilizing sparse sampling and random projection, the SVD overhead is reduced to a negligible level, enabling W4A4G4 full FP4 training on LLaMA-3 8B. The training loss is only 0.4% higher than BF16, while downstream accuracy differs by only 0.1%.

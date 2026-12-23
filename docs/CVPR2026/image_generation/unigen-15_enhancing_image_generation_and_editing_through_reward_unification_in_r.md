@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 839bc2c546f6ceba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniGen-1.5: Enhancing Image Generation and Editing through Reward Unification in RL
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_UniGen-1.5_Enhancing_Image_Generation_and_Editing_through_Reward_Unification_in_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Unified Multimodal Models  
-**Keywords**: Unified MLLM, Image Editing, GRPO, Reward Unification, Masked Token Prediction
+**Keywords**: Unified MLLM, Image Editing, GRPO, Reward Unification, Masked Token Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/](https://en.papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/)  
 
 ## TL;DR
 UniGen-1.5 integrates image understanding, text-to-image generation, and image editing into a single 7B multimodal LLM. The key innovation is reformulating "image editing" as "standard image generation," allowing text-to-image and editing to share the same reward model for unified reinforcement learning (GRPO). Working alongside a lightweight Edit Instruction Alignment phase to remedy instruction comprehension, it ultimately outperforms open-source models like BAGEL and approaches GPT-Image-1 on GenEval (0.89), DPG-Bench (86.83), and ImgEdit (4.31).

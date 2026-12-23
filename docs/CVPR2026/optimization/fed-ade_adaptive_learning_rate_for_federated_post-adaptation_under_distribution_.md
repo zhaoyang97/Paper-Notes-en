@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1d9a0b1c7c70f45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/fed-ade_adaptive_learning_rate_for_federated_post-adaptation_under_distribution_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/fed-ade_adaptive_learning_rate_for_federated_post-adaptation_under_distribution_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fed-ADE: Adaptive Learning Rate for Federated Post-adaptation under Distribution Shift
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.01040](https://arxiv.org/abs/2603.01040)  
 **Code**: [h2w1/Fed-ADE](https://github.com/h2w1/Fed-ADE)  
 **Area**: Optimization  
-**Keywords**: federated learning, distribution shift, adaptive learning rate, online adaptation, unsupervised adaptation
+**Keywords**: federated learning, distribution shift, adaptive learning rate, online adaptation, unsupervised adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/fed-ade_adaptive_learning_rate_for_federated_post-adaptation_under_distribution_/](https://en.papernotes.org/CVPR2026/optimization/fed-ade_adaptive_learning_rate_for_federated_post-adaptation_under_distribution_/)  
 
 ## TL;DR
 

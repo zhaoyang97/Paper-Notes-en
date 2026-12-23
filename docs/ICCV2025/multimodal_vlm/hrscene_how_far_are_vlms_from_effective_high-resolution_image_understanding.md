@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d28e759299404c90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/hrscene_how_far_are_vlms_from_effective_high-resolution_image_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/hrscene_how_far_are_vlms_from_effective_high-resolution_image_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # HRScene: How Far Are VLMs from Effective High-Resolution Image Understanding?
 
 **Conference**: ICCV 2025  
 **arXiv**: [2504.18406](https://arxiv.org/abs/2504.18406)  
 **Code**: [Project Page](https://yszh8.github.io/hrscene/)  
 **Area**: Multimodal VLM  
-**Keywords**: High-Resolution Image Understanding, VLM Benchmark, Vision-Language Models, Multimodal Evaluation, Needle-in-a-Haystack
+**Keywords**: High-Resolution Image Understanding, VLM Benchmark, Vision-Language Models, Multimodal Evaluation, Needle-in-a-Haystack  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/hrscene_how_far_are_vlms_from_effective_high-resolution_image_understanding/](https://en.papernotes.org/ICCV2025/multimodal_vlm/hrscene_how_far_are_vlms_from_effective_high-resolution_image_understanding/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b680882e7a19522e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/where_and_what_matters_sensitivity-aware_task_vectors_for_many-shot_multimodal_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/where_and_what_matters_sensitivity-aware_task_vectors_for_many-shot_multimodal_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where and What Matters: Sensitivity-Aware Task Vectors for Many-Shot Multimodal In-Context Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08246](https://arxiv.org/abs/2511.08246)  
 **Code**: [https://github.com/AMAP-ML/STV](https://github.com/AMAP-ML/STV)  
 **Area**: Reinforcement Learning
-**Keywords**: Multimodal In-Context Learning, Task Vectors, Attention Head Sensitivity, Reinforcement Learning, Activation Space Modulation
+**Keywords**: Multimodal In-Context Learning, Task Vectors, Attention Head Sensitivity, Reinforcement Learning, Activation Space Modulation  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/where_and_what_matters_sensitivity-aware_task_vectors_for_many-shot_multimodal_i/](https://en.papernotes.org/AAAI2026/reinforcement_learning/where_and_what_matters_sensitivity-aware_task_vectors_for_many-shot_multimodal_i/)  
 
 ## TL;DR
 

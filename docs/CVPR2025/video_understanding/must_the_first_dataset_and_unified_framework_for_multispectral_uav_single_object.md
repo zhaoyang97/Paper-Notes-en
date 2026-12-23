@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d658610ae17a12d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/must_the_first_dataset_and_unified_framework_for_multispectral_uav_single_object/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/must_the_first_dataset_and_unified_framework_for_multispectral_uav_single_object/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUST: The First Dataset and Unified Framework for Multispectral UAV Single Object Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17699](https://arxiv.org/abs/2503.17699)  
 **Code**: [https://github.com/q2479036243/MUST-Multispectral-UAV-Single-Object-Tracking](https://github.com/q2479036243/MUST-Multispectral-UAV-Single-Object-Tracking)  
 **Area**: Video Understanding  
-**Keywords**: Multispectral Tracking, UAV Object Tracking, Asymmetric Transformer, Spectral Prompt, Background Elimination
+**Keywords**: Multispectral Tracking, UAV Object Tracking, Asymmetric Transformer, Spectral Prompt, Background Elimination  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/must_the_first_dataset_and_unified_framework_for_multispectral_uav_single_object/](https://en.papernotes.org/CVPR2025/video_understanding/must_the_first_dataset_and_unified_framework_for_multispectral_uav_single_object/)  
 
 ## TL;DR
 

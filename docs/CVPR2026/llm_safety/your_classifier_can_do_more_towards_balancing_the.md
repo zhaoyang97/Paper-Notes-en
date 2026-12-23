@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b99af19a0b84745
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Classifier Can Do More: Towards Balancing the Gaps in Classification, Robustness, and Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.19459](https://arxiv.org/abs/2505.19459)  
 **Code**: [GitHub](https://github.com/yujkc/EB-JDAT)  
 **Area**: Safety  
-**Keywords**: adversarial training, energy-based model, JEM, robustness, generation
+**Keywords**: adversarial training, energy-based model, JEM, robustness, generation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/](https://en.papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/)  
 
 ## TL;DR
 

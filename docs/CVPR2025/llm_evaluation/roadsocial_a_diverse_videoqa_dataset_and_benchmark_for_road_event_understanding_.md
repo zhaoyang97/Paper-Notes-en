@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 685d69f494302b7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_evaluation/roadsocial_a_diverse_videoqa_dataset_and_benchmark_for_road_event_understanding_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_evaluation/roadsocial_a_diverse_videoqa_dataset_and_benchmark_for_road_event_understanding_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoadSocial: A Diverse VideoQA Dataset and Benchmark for Road Event Understanding from Social Video Narratives
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: VideoQA, Road Events, Social Media, Dataset, Video LLM
+**Keywords**: VideoQA, Road Events, Social Media, Dataset, Video LLM  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_evaluation/roadsocial_a_diverse_videoqa_dataset_and_benchmark_for_road_event_understanding_/](https://en.papernotes.org/CVPR2025/llm_evaluation/roadsocial_a_diverse_videoqa_dataset_and_benchmark_for_road_event_understanding_/)  
 
 ## TL;DR
 

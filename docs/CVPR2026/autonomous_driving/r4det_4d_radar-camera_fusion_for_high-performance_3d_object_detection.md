@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 771d13c9ded98787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # R4Det: 4D Radar-Camera Fusion for High-Performance 3D Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11566](https://arxiv.org/abs/2603.11566)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: 4D Radar, Radar-Camera Fusion, 3D Object Detection, Depth Estimation, Temporal Fusion
+**Keywords**: 4D Radar, Radar-Camera Fusion, 3D Object Detection, Depth Estimation, Temporal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/)  
 
 ## TL;DR
 

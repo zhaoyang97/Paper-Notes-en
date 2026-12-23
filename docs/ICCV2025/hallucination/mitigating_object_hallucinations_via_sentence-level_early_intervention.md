@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a96b9a5d377c91ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Object Hallucinations via Sentence-Level Early Intervention
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.12455](https://arxiv.org/abs/2507.12455)  
 **Code**: [GitHub](https://github.com/pspdada/SENTINEL)  
 **Area**: Hallucination Detection
-**Keywords**: MLLM hallucination, preference learning, early intervention, DPO, object detection verification
+**Keywords**: MLLM hallucination, preference learning, early intervention, DPO, object detection verification  
+**Web**: [https://en.papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/](https://en.papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/)  
 
 ## TL;DR
 This paper proposes SENTINEL, a framework grounded in the key observation that hallucinations emerge early in generation and propagate forward. By combining in-domain candidate bootstrapping with dual-detector cross-validation to construct sentence-level preference data, and employing Context-aware DPO (C-DPO) for early intervention, SENTINEL reduces hallucinations on Object HalBench by 92% while preserving general capabilities.

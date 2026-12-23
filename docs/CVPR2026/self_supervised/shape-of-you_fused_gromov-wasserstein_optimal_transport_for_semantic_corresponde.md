@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b78520d90c65682a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shape-of-You: Fused Gromov-Wasserstein Optimal Transport for Semantic Correspondence in-the-Wild
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.11618](https://arxiv.org/abs/2603.11618)  
 **Code**: [Shape-of-You](https://github.com/im-jiin/Shape-of-You)  
 **Area**: Self-supervised  
-**Keywords**: Semantic Correspondence, Optimal Transport, Gromov-Wasserstein, 3D Geometric Constraints, Pseudo-labels, Foundation Models
+**Keywords**: Semantic Correspondence, Optimal Transport, Gromov-Wasserstein, 3D Geometric Constraints, Pseudo-labels, Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/](https://en.papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/)  
 
 ## TL;DR
 

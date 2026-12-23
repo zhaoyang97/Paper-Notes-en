@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ba2c70832c9488f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/a_unified_interpretation_of_training-time_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/a_unified_interpretation_of_training-time_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Interpretation of Training-Time Out-of-Distribution Detection
 
 **Conference**: ICCV 2025
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: OOD detection, interaction complexity, training-time methods, high-order interactions, interpretability
+**Keywords**: OOD detection, interaction complexity, training-time methods, high-order interactions, interpretability  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/a_unified_interpretation_of_training-time_out-of-distribution_detection/](https://en.papernotes.org/ICCV2025/interpretability/a_unified_interpretation_of_training-time_out-of-distribution_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f6ff9359bbeaa17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Algorithms with Sharp Convergence Rates for Stochastic Hierarchical Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15399](https://arxiv.org/abs/2509.15399)  
 **Code**: Available (submitted with paper appendix)  
 **Area**: Optimization Theory / Hierarchical Optimization
-**Keywords**: minimax optimization, bilevel optimization, adaptive algorithm, momentum normalization, convergence rate
+**Keywords**: minimax optimization, bilevel optimization, adaptive algorithm, momentum normalization, convergence rate  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/](https://en.papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/)  
 
 ## TL;DR
 This paper proposes Ada-Minimax and Ada-BiO, two adaptive algorithms that combine momentum normalization with a novel online noise estimation strategy to achieve, for the first time, sharp convergence rates of $\tilde{O}(1/\sqrt{T} + \sqrt{\bar{\sigma}}/T^{1/4})$ for nonconvex-strongly-concave minimax and nonconvex-strongly-convex bilevel optimization without requiring prior knowledge of the gradient noise level.

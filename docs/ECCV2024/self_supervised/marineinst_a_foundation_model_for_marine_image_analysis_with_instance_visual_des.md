@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 08b3b6c39f09099a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/) for clean math rendering, diagrams, and cross-venue search.
+
 # MarineInst: A Foundation Model for Marine Image Analysis with Instance Visual Description
 
 **Conference**: ECCV 2024  
 **Code**: [https://marineinst.hkustvgd.com](https://marineinst.hkustvgd.com)  
 **Area**: Self-Supervised Learning / Foundation Models  
-**Keywords**: Marine Image Analysis, Foundation Models, Instance Segmentation, Visual Captioning, Large-scale Datasets
+**Keywords**: Marine Image Analysis, Foundation Models, Instance Segmentation, Visual Captioning, Large-scale Datasets  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/](https://en.papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/)  
 
 ## TL;DR
 This paper proposes MarineInst, a foundation model for marine image analysis that simultaneously outputs instance masks and semantic descriptions. Additionally, it constructs MarineInst20M—the largest marine image dataset to date (20 million images), supporting multi-level marine visual analysis tasks from image-level scene understanding to region-level instance understanding.

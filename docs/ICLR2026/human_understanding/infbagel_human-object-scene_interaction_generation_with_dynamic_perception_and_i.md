@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fc4b3bc7c3fd9980
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfBaGel: Human-Object-Scene Interaction Generation with Dynamic Perception and Iterative Refinement
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fc4b3bc7c3fd9980
 **Code**: [yudezou.github.io/InfBaGel-page](https://yudezou.github.io/InfBaGel-page)  
 **Area**: Human Understanding / Human-Object Interaction Generation  
 **Keywords**: HOSI Generation, Consistency Models, Dynamic Perception, Collision Avoidance, Mixed-data Training, SMPL-X  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/](https://en.papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/)  
 
 ## TL;DR
 InfBaGel aligns Human-Object-Scene Interaction (HOSI) motion generation with the few-step denoising process of a consistency model. By using **dynamic perception** to iteratively update scene occupancy, **bump-aware guidance** to suppress interpenetration, and **mixed-data training** to bypass the scarcity of HOSI labels, the framework achieves real-time generation of long-range interactions—such as carrying large objects while avoiding obstacles—without requiring HOSI-specific annotations.

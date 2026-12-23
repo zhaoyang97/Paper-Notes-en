@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24fc0b597c800e95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dig_scalable_and_efficient_diffusion_models_with_gated_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dig_scalable_and_efficient_diffusion_models_with_gated_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiG: Scalable and Efficient Diffusion Models with Gated Linear Attention
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.18428](https://arxiv.org/abs/2405.18428)  
 **Code**: [https://github.com/hustvl/DiG](https://github.com/hustvl/DiG)  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion Models, Gated Linear Attention, Sub-quadratic Complexity, Efficient Generation, ImageNet
+**Keywords**: Diffusion Models, Gated Linear Attention, Sub-quadratic Complexity, Efficient Generation, ImageNet  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dig_scalable_and_efficient_diffusion_models_with_gated_linear_attention/](https://en.papernotes.org/CVPR2025/image_generation/dig_scalable_and_efficient_diffusion_models_with_gated_linear_attention/)  
 
 ## TL;DR
 

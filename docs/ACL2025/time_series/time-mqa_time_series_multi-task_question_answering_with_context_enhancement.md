@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1a7f2d68e333719
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-MQA: Time Series Multi-Task Question Answering with Context Enhancement
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.01875](https://arxiv.org/abs/2503.01875)  
 **Code**: [HuggingFace](https://huggingface.co/Time-MQA) (Yes, includes datasets and models)  
 **Area**: Time Series / LLM  
-**Keywords**: time series QA, multi-task learning, context enhancement, LLM fine-tuning, TSQA dataset
+**Keywords**: time series QA, multi-task learning, context enhancement, LLM fine-tuning, TSQA dataset  
+**Web**: [https://en.papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/](https://en.papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/)  
 
 ## TL;DR
 Proposes the Time-MQA framework and the TSQA dataset (~200k QA pairs), unifying time series forecasting, imputation, anomaly detection, classification, and open-ended reasoning QA under a natural language question answering paradigm, and endowing LLMs with time series understanding and reasoning capabilities through continual pre-training.

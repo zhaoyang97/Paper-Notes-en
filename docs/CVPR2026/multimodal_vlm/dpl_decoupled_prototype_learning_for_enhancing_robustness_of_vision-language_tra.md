@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b46e5d9a94a675f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/dpl_decoupled_prototype_learning_for_enhancing_robustness_of_vision-language_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/dpl_decoupled_prototype_learning_for_enhancing_robustness_of_vision-language_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPL: Decoupled Prototype Learning for Enhancing Robustness of Vision-Language Transformers to Missing Modalities
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_DPL_Decoupled_Prototype_Learning_for_Enhancing_Robustness_of_Vision-Language_Transformers_CVPR_2026_paper.html)  
 **Code**: https://github.com/OverfitFlow/DPL  
 **Area**: Multimodal VLM  
-**Keywords**: Missing Modality, Prototype Learning, Vision-Language Transformer, ArcFace, Robustness
+**Keywords**: Missing Modality, Prototype Learning, Vision-Language Transformer, ArcFace, Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/dpl_decoupled_prototype_learning_for_enhancing_robustness_of_vision-language_tra/](https://en.papernotes.org/CVPR2026/multimodal_vlm/dpl_decoupled_prototype_learning_for_enhancing_robustness_of_vision-language_tra/)  
 
 ## TL;DR
 To address the performance drop of vision-language models when a modality is missing, this paper proposes DPL: replacing the fixed fully connected classification head with a decoupled prototype prediction head that selects prototypes based on missing patterns and splits them by modality. Combined with a missing-aware ArcFace loss and prototype relationship contrastive loss, it can be integrated into any prompt-based method as a plug-and-play component, consistently outperforming SOTA across multiple missing scenarios on three datasets.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c1709ac9f21ed6ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DREsS: Dataset for Rubric-based Essay Scoring on EFL Writing
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: c1709ac9f21ed6ab
 **Code**: Unreleased (dataset requires consent form submission)  
 **Area**: Others  
 **Keywords**: Automated Essay Scoring, AES, EFL writing, rubric, data augmentation, CASE  
+**Web**: [https://en.papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/](https://en.papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/)  
 
 ## TL;DR
 This paper releases DREsS, a large-scale standardized rubric-based essay scoring dataset containing three sub-datasets (DREsS_New with student classroom data of 1.7K + DREsS_Std with standardized historical dataset of 6.5K + DREsS_CASE with augmented data of 40.1K), and proposes a corruption-based essay augmentation strategy (CASE) that improves the BERT baseline QWK score from 0.471 to 0.685 (a Gain of 45.44%).

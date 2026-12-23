@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e67b48e2dfb7032
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/toward_a_vision-language_foundation_model_for_medical_data_multimodal_dataset_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/toward_a_vision-language_foundation_model_for_medical_data_multimodal_dataset_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward a Vision-Language Foundation Model for Medical Data: Multimodal Dataset and Benchmarks for Vietnamese PET/CT Report Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.24739](https://arxiv.org/abs/2509.24739)  
 **Code**: Not available  
 **Area**: Medical Imaging
-**Keywords**: vision-language model, PET/CT, Vietnamese medical report, dataset, report generation
+**Keywords**: vision-language model, PET/CT, Vietnamese medical report, dataset, report generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/toward_a_vision-language_foundation_model_for_medical_data_multimodal_dataset_an/](https://en.papernotes.org/NeurIPS2025/medical_imaging/toward_a_vision-language_foundation_model_for_medical_data_multimodal_dataset_an/)  
 
 ## TL;DR
 

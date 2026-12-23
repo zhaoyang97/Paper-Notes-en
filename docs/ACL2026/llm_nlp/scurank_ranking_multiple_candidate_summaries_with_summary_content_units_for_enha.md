@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75b112c9404042ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCURank: Ranking Multiple Candidate Summaries with Summary Content Units for Enhanced Summarization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19185](https://arxiv.org/abs/2604.19185)  
 **Code**: [https://github.com/IKMLab/SCURank](https://github.com/IKMLab/SCURank)  
 **Area**: LLM (Other)  
-**Keywords**: Summary Ranking, Summary Content Units, Contrastive Learning, Multi-LLM Distillation, Informativeness
+**Keywords**: Summary Ranking, Summary Content Units, Contrastive Learning, Multi-LLM Distillation, Informativeness  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/](https://en.papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/)  
 
 ## TL;DR
 

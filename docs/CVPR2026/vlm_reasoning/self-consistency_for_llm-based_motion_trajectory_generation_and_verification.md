@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46b4627036e8a09a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Consistency for LLM-Based Motion Trajectory Generation and Verification
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.29301](https://arxiv.org/abs/2603.29301)  
 **Code**: [majiaju.io/trajectory-self-consistency](https://majiaju.io/trajectory-self-consistency)  
 **Area**: Multimodal VLM  
-**Keywords**: Self-consistency, motion trajectory, geometric transformation groups, shape families, unsupervised verification
+**Keywords**: Self-consistency, motion trajectory, geometric transformation groups, shape families, unsupervised verification  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/](https://en.papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/)  
 
 ## TL;DR
 Extends the self-consistency paradigm of LLMs from natural language reasoning to the visual domain—defining shape families of motion trajectories via a hierarchy of Lie transformation groups. By clustering multiple trajectories sampled from LLMs under transformation-invariant distance metrics, it achieves unsupervised improvements in trajectory generation (+4-6%) and verification (+11.8% precision) without training.

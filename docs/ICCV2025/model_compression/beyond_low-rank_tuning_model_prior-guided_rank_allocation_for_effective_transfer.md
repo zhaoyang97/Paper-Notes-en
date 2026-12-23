@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef62dd1c65cc5d70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Low-Rank Tuning: Model Prior-Guided Rank Allocation for Effective Transfer in Low-Data and Large-Gap Regimes
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.00327](https://arxiv.org/abs/2507.00327)  
 **Code**: [https://github.com/EndoluminalSurgicalVision-IMR/SR-LoRA](https://github.com/EndoluminalSurgicalVision-IMR/SR-LoRA)  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning
-**Keywords**: LoRA, Stable Rank, Parameter-Efficient Fine-Tuning, Rank Allocation, Few-Shot Transfer Learning
+**Keywords**: LoRA, Stable Rank, Parameter-Efficient Fine-Tuning, Rank Allocation, Few-Shot Transfer Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/](https://en.papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/)  
 
 ## TL;DR
 This paper proposes SR-LoRA (Stable Rank-Guided LoRA), which leverages the stable rank of pretrained weight matrices as a natural prior to assign optimal per-layer ranks for LoRA modules. Without any search procedure, SR-LoRA achieves flexible layer-wise rank allocation and significantly outperforms fixed low-rank LoRA and other adaptive-rank methods in large-domain-gap and few-shot transfer scenarios such as medical imaging.

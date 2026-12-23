@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96ce819ead241264
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/quantile_advantage_estimation_stabilizing_rlvr_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/quantile_advantage_estimation_stabilizing_rlvr_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantile Advantage Estimation: Stabilizing RLVR for LLM Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WDP5b3mtFV](https://openreview.net/forum?id=WDP5b3mtFV)  
 **Code**: https://github.com/junkangwu/QAE  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: RLVR, Advantage Estimation, Quantile Baseline, Policy Entropy, GRPO/DAPO
+**Keywords**: RLVR, Advantage Estimation, Quantile Baseline, Policy Entropy, GRPO/DAPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/quantile_advantage_estimation_stabilizing_rlvr_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/quantile_advantage_estimation_stabilizing_rlvr_for_llm_reasoning/)  
 
 ## TL;DR
 This paper replaces the "intra-group mean" baseline used in value-free RL (GRPO/DAPO) with a "group-wise K-quantile" baseline (QAE). By using a hyperparameter $K$ to reward rare correct answers on hard problems and punish residual errors on easy ones, it is proven that this approach simultaneously prevents entropy collapse and entropy explosion, consistently improving pass@1 on AIME/AMC mathematical reasoning tasks.

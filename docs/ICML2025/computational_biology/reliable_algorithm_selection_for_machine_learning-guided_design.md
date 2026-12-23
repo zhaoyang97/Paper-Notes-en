@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 939794cd360fe474
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/reliable_algorithm_selection_for_machine_learning-guided_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/reliable_algorithm_selection_for_machine_learning-guided_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Algorithm Selection for Machine Learning-Guided Design
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.20767](https://arxiv.org/abs/2503.20767)  
 **Code**: [GitHub](https://github.com/clarafy/design-algorithm-selection)  
 **Area**: Biological Sequence Design / Statistical Inference  
-**Keywords**: Algorithm Selection, ML-Guided Design, Prediction-Powered Inference, Multiple Hypothesis Testing, Protein Design
+**Keywords**: Algorithm Selection, ML-Guided Design, Prediction-Powered Inference, Multiple Hypothesis Testing, Protein Design  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/reliable_algorithm_selection_for_machine_learning-guided_design/](https://en.papernotes.org/ICML2025/computational_biology/reliable_algorithm_selection_for_machine_learning-guided_design/)  
 
 ## TL;DR
 

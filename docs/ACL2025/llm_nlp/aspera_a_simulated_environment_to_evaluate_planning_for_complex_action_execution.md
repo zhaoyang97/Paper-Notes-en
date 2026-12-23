@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 102aefd650417dcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/aspera_a_simulated_environment_to_evaluate_planning_for_complex_action_execution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/aspera_a_simulated_environment_to_evaluate_planning_for_complex_action_execution/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASPERA: A Simulated Environment to Evaluate Planning for Complex Action Execution
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.15501](https://arxiv.org/abs/2507.15501)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Action Planning, Digital Assistants, Program Generation, Simulated Environments, Benchmarking
+**Keywords**: Action Planning, Digital Assistants, Program Generation, Simulated Environments, Benchmarking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/aspera_a_simulated_environment_to_evaluate_planning_for_complex_action_execution/](https://en.papernotes.org/ACL2025/llm_nlp/aspera_a_simulated_environment_to_evaluate_planning_for_complex_action_execution/)  
 
 ## TL;DR
 

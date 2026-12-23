@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fec430298918e02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Eigen Models for Human Heads
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.04545](https://arxiv.org/abs/2407.04545)  
 **Code**: [https://zielon.github.io/gem/](https://zielon.github.io/gem/) (Project page, code will be released)  
 **Area**: Human Understanding  
-**Keywords**: Gaussian head modeling, eigenbasis distillation, linear morphable models, cross-identity reenactment, real-time rendering
+**Keywords**: Gaussian head modeling, eigenbasis distillation, linear morphable models, cross-identity reenactment, real-time rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/](https://en.papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/)  
 
 ## TL;DR
 Proposes Gaussian Eigen Models (GEM), which distill a high-quality CNN-based Gaussian Avatar into a lightweight linear eigenbasis representation via PCA. By using linear combinations of low-dimensional coefficients to generate facial animations, it achieves high-quality, ultra-lightweight (starting at 7MB), and ultra-fast (200+ fps) animatable avatars, supporting real-time cross-identity expression reenactment from monocular video.

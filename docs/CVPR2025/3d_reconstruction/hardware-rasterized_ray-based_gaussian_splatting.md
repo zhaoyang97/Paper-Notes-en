@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ee3833c64a380b64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hardware-Rasterized Ray-Based Gaussian Splatting
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: ee3833c64a380b64
 **Code**: [https://github.com/facebookresearch/vkraygs](https://github.com/facebookresearch/vkraygs)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Hardware Rasterization, Ray Tracing, Novel View Synthesis, VR Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/)  
 
 ## TL;DR
 This paper presents VKRayGS, the first hardware-rasterized Ray-based 3D Gaussian Splatting (RayGS) rendering scheme. Through rigorous mathematical derivations, it constructs a minimum bounding quad in 3D space, achieving approximately a 40x rendering speedup while maintaining the high-quality rendering of RayGS, and additionally proposes a MIP anti-aliasing scheme for RayGS.

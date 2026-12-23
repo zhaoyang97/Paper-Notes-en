@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c9553852c9411447
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/steering_moe_llms_via_expert_deactivation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/steering_moe_llms_via_expert_deactivation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering MoE LLMs via Expert (De)Activation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.09660](https://arxiv.org/abs/2509.09660)  
 **Code**: [github.com/adobe-research/SteerMoE](https://github.com/adobe-research/SteerMoE)  
 **Area**: Model Compression / Interpretability and Safety  
-**Keywords**: MoE, Expert Routing, Behavior Steering, Safety, Faithfulness, Inference-time Control
+**Keywords**: MoE, Expert Routing, Behavior Steering, Safety, Faithfulness, Inference-time Control  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/steering_moe_llms_via_expert_deactivation/](https://en.papernotes.org/ICLR2026/model_compression/steering_moe_llms_via_expert_deactivation/)  
 
 ## TL;DR
 

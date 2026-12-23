@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e73e40ddc7d9b82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CPM: Class-Conditional Prompting Machine for Audio-Visual Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05358](https://arxiv.org/abs/2407.05358)  
 **Code**: None  
 **Area**: Audio-Visual Segmentation / Multimodal Learning  
-**Keywords**: Audio-Visual Segmentation, Class-Conditional Prompting, Bipartite Matching, Mask2Former, Contrastive Learning
+**Keywords**: Audio-Visual Segmentation, Class-Conditional Prompting, Bipartite Matching, Mask2Former, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/)  
 
 ## TL;DR
 

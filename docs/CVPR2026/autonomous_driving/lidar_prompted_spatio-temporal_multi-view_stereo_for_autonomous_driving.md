@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2e235a95d5a6def
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_LiDAR_Prompted_Spatio-Temporal_Multi-View_Stereo_for_Autonomous_Driving_CVPR_2026_paper.html)  
 **Code**: https://github.com/Akina2001/DriveMVS.git  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-view stereo, metric depth, LiDAR prompt, temporal consistency, autonomous driving
+**Keywords**: Multi-view stereo, metric depth, LiDAR prompt, temporal consistency, autonomous driving  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/)  
 
 ## TL;DR
 DriveMVS injects sparse LiDAR as "geometric prompts" into Multi-View Stereo (MVS): serving both as hard constraints to anchor the absolute scale of the cost volume and as soft features fused via a Triple-Cue Combiner with monocular and geometric priors. A spatio-temporal decoder ensures cross-frame consistency, enabling the model to achieve metric accuracy, temporal stability, and generalization under zero-shot cross-domain settings (KITTI MAE 0.49 m, AbsRel 2.56%).

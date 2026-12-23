@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 160ca39fe28706e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Never Saddle for Reparameterized Steepest Descent as Mirror Flow
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 160ca39fe28706e3
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: steepest descent, mirror flow, implicit bias, saddle point escape, feature learning, AdamW, weight decay, diagonal linear networks  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/](https://en.papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/)  
 
 ## TL;DR
 This paper proposes a "steepest mirror flow" framework that unifies the entire family of steepest descent algorithms under reparameterization—from SignGF (≈Adam) to GF (≈SGD)—into a mirror flow perspective. It geometrically explains why steeper descent escapes saddle points faster and learns sparse features better, thereby elucidating two mechanisms why Adam/AdamW often outperforms SGD in fine-tuning tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed537dd090e9f439
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/synthworlds_controlled_parallel_worlds_for_disentangling_reasoning_and_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/synthworlds_controlled_parallel_worlds_for_disentangling_reasoning_and_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynthWorlds: Controlled Parallel Worlds for Disentangling Reasoning and Knowledge in Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.24427](https://arxiv.org/abs/2510.24427)  
 **Code**: [GitHub](https://github.com/behavioral-data/synthworlds)  
 **Area**: Robotics  
-**Keywords**: Knowledge Advantage Gap, Reasoning vs Memorization, Parallel Corpora, Multi-hop QA, RAG Evaluation
+**Keywords**: Knowledge Advantage Gap, Reasoning vs Memorization, Parallel Corpora, Multi-hop QA, RAG Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/synthworlds_controlled_parallel_worlds_for_disentangling_reasoning_and_knowledge/](https://en.papernotes.org/ICLR2026/information_retrieval/synthworlds_controlled_parallel_worlds_for_disentangling_reasoning_and_knowledge/)  
 
 ## TL;DR
 

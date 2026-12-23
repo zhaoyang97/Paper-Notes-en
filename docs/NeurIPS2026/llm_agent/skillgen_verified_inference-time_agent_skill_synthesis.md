@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: c3985d7bb54c9c7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillGen: Verified Inference-Time Agent Skill Synthesis
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: c3985d7bb54c9c7e
 **OpenReview**: [https://openreview.net/forum?id=uhXX7721wa](https://openreview.net/forum?id=uhXX7721wa)  
 **Code**: [https://github.com/yccm/SkillGen](https://github.com/yccm/SkillGen)  
 **Area**: LLM Agent  
-**Keywords**: Agent Skills, Inference-Time Intervention, Contrastive Induction, Causal Verification, Multi-Agent Systems
+**Keywords**: Agent Skills, Inference-Time Intervention, Contrastive Induction, Causal Verification, Multi-Agent Systems  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/](https://en.papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/)  
 
 ## TL;DR
 SkillGen introduces a training-free, multi-agent framework that automatically synthesizes a single auditable inference-time skill from baseline agent trajectories via contrastive induction and a closed-loop generation-verification-refinement pipeline gated by causal net-effect evaluation.

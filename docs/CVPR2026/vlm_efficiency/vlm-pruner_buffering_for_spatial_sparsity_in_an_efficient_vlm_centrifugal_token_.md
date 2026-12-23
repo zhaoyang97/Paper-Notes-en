@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2e0c246dab17242
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLM-Pruner: Buffering for Spatial Sparsity in an Efficient VLM Centrifugal Token Pruning Paradigm
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.02700](https://arxiv.org/abs/2512.02700)  
 **Code**: [https://github.com/Casey-bit/VLMPruner](https://github.com/Casey-bit/VLMPruner)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision token pruning, Inference acceleration, Spatial sparsity, Training-free, VLM efficiency
+**Keywords**: Vision token pruning, Inference acceleration, Spatial sparsity, Training-free, VLM efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/](https://en.papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/)  
 
 ## TL;DR
 VLM-Pruner is proposed as a training-free centrifugal token pruning method that balances redundancy elimination and local detail integrity through the Buffered Spatial Sparsity (BSS) criterion. It consistently outperforms existing methods across five VLMs at an 88.9% pruning rate while achieving end-to-end inference acceleration.

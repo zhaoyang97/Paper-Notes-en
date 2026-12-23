@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66ee3eba3c5bd12d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # "I See What You Did There": Can Large Vision-Language Models Understand Multimodal Puns?
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05930](https://arxiv.org/abs/2604.05930)  
 **Code**: TBD (Not explicitly provided in the paper)  
 **Area**: Multimodal VLM Evaluation / Humor Understanding / Puns  
-**Keywords**: Multimodal Puns, Homophonic/Homographic Puns, VLM Evaluation, MultiPun Benchmark, Pun-CoT
+**Keywords**: Multimodal Puns, Homophonic/Homographic Puns, VLM Evaluation, MultiPun Benchmark, Pun-CoT  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/](https://en.papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/)  
 
 ## TL;DR
 This paper introduces MultiPun—the first multimodal pun benchmark featuring "adversarial non-pun distractors" (445 puns + 890 non-puns, covering both homophonic and homographic types). It systematically evaluates 11 VLMs across three tasks: detection, localization, and explanation. The study finds that **all models tend to misidentify non-puns as puns** (TNR generally < 0.4). The authors propose Pun-CoT prompting and Pun-Tuning strategies, achieving an average F1 gain of 16.5%.

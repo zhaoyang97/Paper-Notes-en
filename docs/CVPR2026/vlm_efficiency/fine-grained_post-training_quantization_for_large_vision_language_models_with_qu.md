@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52b0dbebfcfef891
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Post-Training Quantization for Large Vision Language Models with Quantization-Aware Integrated Gradients
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17809](https://arxiv.org/abs/2603.17809)  
 **Code**: [https://github.com/ucas-xiang/QIG](https://github.com/ucas-xiang/QIG)  
 **Area**: Multimodal VLM  
-**Keywords**: Post-training quantization, LVLM compression, token-level sensitivity, integrated gradients, model acceleration
+**Keywords**: Post-training quantization, LVLM compression, token-level sensitivity, integrated gradients, model acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/](https://en.papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/)  
 
 ## TL;DR
 This paper proposes Quantization-aware Integrated Gradients (QIG), advancing the sensitivity analysis of LVLM quantization from the modality level to the token level. By utilizing axiomatic attribution principles, it precisely quantifies the contribution of each token to the quantization error. This approach significantly improves the accuracy of quantized models under W4A8 and W3A16 settings with almost no additional computational overhead.

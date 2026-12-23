@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a774f79322fd405a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/learning_interactive_world_model_for_object-centric_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/learning_interactive_world_model_for_object-centric_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Interactive World Model for Object-Centric Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02225](https://arxiv.org/abs/2511.02225)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: world model, Object-Centric RL, Interaction Learning, Hierarchical Policy, Compositional Generalization
+**Keywords**: world model, Object-Centric RL, Interaction Learning, Hierarchical Policy, Compositional Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/learning_interactive_world_model_for_object-centric_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/robotics/learning_interactive_world_model_for_object-centric_reinforcement_learning/)  
 
 ## TL;DR
 

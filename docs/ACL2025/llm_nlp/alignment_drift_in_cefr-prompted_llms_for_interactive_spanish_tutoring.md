@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd923bcb2d041647
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment Drift in CEFR-prompted LLMs for Interactive Spanish Tutoring
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.08351](https://arxiv.org/abs/2505.08351)  
 **Code**: [https://github.com/INTERACT-LLM/alignment-drift-llms](https://github.com/INTERACT-LLM/alignment-drift-llms)  
 **Area**: LLM Applications / Educational NLP  
-**Keywords**: alignment drift, CEFR, language pedagogy, system prompting, conversation simulation
+**Keywords**: alignment drift, CEFR, language pedagogy, system prompting, conversation simulation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/](https://en.papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/)  
 
 ## TL;DR
 Through experiments simulating teacher-student conversations using LLMs, it was discovered that while system prompting based on CEFR levels can initially constrain the difficulty of the generated Spanish text, this constraint gradually decays as the conversation rounds progress. The authors term this phenomenon "alignment drift," indicating that prompt engineering alone is insufficient for sustaining long-term adaptive language educational systems.

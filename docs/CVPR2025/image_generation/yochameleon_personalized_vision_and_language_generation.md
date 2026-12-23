@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a5832d8e51c4d56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/yochameleon_personalized_vision_and_language_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/yochameleon_personalized_vision_and_language_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Yo'Chameleon: Personalized Vision and Language Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.20998](https://arxiv.org/abs/2504.20998)  
 **Code**: [https://thaoshibe.github.io/YoChameleon](https://thaoshibe.github.io/YoChameleon)  
 **Area**: Multimodal VLM / Image Generation  
-**Keywords**: Personalized generation, Large Multimodal Model, soft prompt, unified image-text generation, few-shot learning
+**Keywords**: Personalized generation, Large Multimodal Model, soft prompt, unified image-text generation, few-shot learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/yochameleon_personalized_vision_and_language_generation/](https://en.papernotes.org/CVPR2025/image_generation/yochameleon_personalized_vision_and_language_generation/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 363eb3164cd96f56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q3yLIIkt7z](https://openreview.net/forum?id=Q3yLIIkt7z)  
 **Code**: None  
 **Area**: Learning Theory / Neural Scaling Laws / Feature Learning  
-**Keywords**: Scaling Laws, Feature Learning, Weight Spectra, Compressed Sensing, Approximate Message Passing
+**Keywords**: Scaling Laws, Feature Learning, Weight Spectra, Compressed Sensing, Approximate Message Passing  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/](https://en.papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/)  
 
 ## TL;DR
 This paper **precisely maps** the Empirical Risk Minimization (ERM) problem of two-layer neural networks (diagonal and quadratic) under weight decay training to LASSO and low-rank matrix compressed sensing. This mapping allows for the first analytical characterization of a complete excess risk phase diagram (8 phases, including benign/harmful overfitting and interpolation peaks) in a regime where "true feature learning occurs." Furthermore, it establishes a first-principles correspondence between each scaling law phase and the post-training weight spectrum (bulk / spike / heavy-tail), explaining the empirical observation that "heavy-tailed weight spectra $\leftrightarrow$ better generalization."

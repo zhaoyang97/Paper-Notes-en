@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3a0dbc5317c8434
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/) for clean math rendering, diagrams, and cross-venue search.
+
 # InstantHDR: Single-forward Gaussian Splatting for High Dynamic Range 3D Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11298](https://arxiv.org/abs/2603.11298)  
 **Code**: To be open-sourced  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: HDR Novel View Synthesis, Feed-forward 3D Reconstruction, 3D Gaussian Splatting, Tone Mapping, Multi-exposure Fusion
+**Keywords**: HDR Novel View Synthesis, Feed-forward 3D Reconstruction, 3D Gaussian Splatting, Tone Mapping, Multi-exposure Fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/](https://en.papernotes.org/CVPR2025/3d_reconstruction/instanthdr_single-forward_gaussian_splatting_for_high_dynamic_range_3d_reconstru/)  
 
 ## TL;DR
 This paper proposes InstantHDR, the first feed-forward HDR novel view synthesis method. It performs multi-exposure fusion via geometry-guided appearance modeling and employs a MetaNet to predict a scene-adaptive tone mapper. It reconstructs HDR 3D Gaussians from uncalibrated multi-exposure LDR images in a single forward pass, achieving a speedup of ~700x compared to optimization-based methods.

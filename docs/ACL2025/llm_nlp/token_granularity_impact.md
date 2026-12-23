@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a832c2c225812547
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/token_granularity_impact/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/token_granularity_impact/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Impact of Token Granularity on the Predictive Power of Language Model Surprisal
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.11940](https://arxiv.org/abs/2412.11940)  
 **Code**: [GitHub](https://github.com/byungdoh/ssm-surprisal)  
 **Area**: Cognitive Modeling / Computational Psycholinguistics  
-**Keywords**: token granularity, subword tokenization, surprisal, cognitive modeling, reading times
+**Keywords**: token granularity, subword tokenization, surprisal, cognitive modeling, reading times  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/token_granularity_impact/](https://en.papernotes.org/ACL2025/llm_nlp/token_granularity_impact/)  
 
 ## TL;DR
 

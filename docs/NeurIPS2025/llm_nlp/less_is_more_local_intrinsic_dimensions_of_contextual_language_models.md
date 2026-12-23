@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b469709a9347e719
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/less_is_more_local_intrinsic_dimensions_of_contextual_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/less_is_more_local_intrinsic_dimensions_of_contextual_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less is More: Local Intrinsic Dimensions of Contextual Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01034](https://arxiv.org/abs/2506.01034)  
 **Code**: [GitHub](https://github.com/aidos-lab/Topo_LLM_public)  
 **Area**: LLM (Other)  
-**Keywords**: intrinsic dimension, LLM, fine-tuning, grokking, overfitting detection, embedding geometry
+**Keywords**: intrinsic dimension, LLM, fine-tuning, grokking, overfitting detection, embedding geometry  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/less_is_more_local_intrinsic_dimensions_of_contextual_language_models/](https://en.papernotes.org/NeurIPS2025/llm_nlp/less_is_more_local_intrinsic_dimensions_of_contextual_language_models/)  
 
 ## TL;DR
 

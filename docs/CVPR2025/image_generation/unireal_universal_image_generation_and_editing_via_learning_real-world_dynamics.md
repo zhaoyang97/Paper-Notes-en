@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab7bbcafb98c7821
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/unireal_universal_image_generation_and_editing_via_learning_real-world_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/unireal_universal_image_generation_and_editing_via_learning_real-world_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniReal: Universal Image Generation and Editing via Learning Real-world Dynamics
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07774](https://arxiv.org/abs/2412.07774)  
 **Code**: [Project Page](https://xavierchen34.github.io/UniReal-Page/)  
 **Area**: Image Generation / Unified Generation and Editing  
-**Keywords**: Unified Framework, Image Editing, Video Data Supervision, Diffusion Transformer, Multi-task Generation
+**Keywords**: Unified Framework, Image Editing, Video Data Supervision, Diffusion Transformer, Multi-task Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/unireal_universal_image_generation_and_editing_via_learning_real-world_dynamics/](https://en.papernotes.org/CVPR2025/image_generation/unireal_universal_image_generation_and_editing_via_learning_real-world_dynamics/)  
 
 ## TL;DR
 

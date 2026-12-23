@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cb1a37375aa9a9d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthesizing Performance Constraints for Evaluating and Improving Code Efficiency
 
 **Conference**: NeurIPS 2025  
@@ -22,6 +25,7 @@ content_hash: cb1a37375aa9a9d9
 **Code**: [https://github.com/UChiSeclab/perfforge](https://github.com/UChiSeclab/perfforge)  
 **Area**: AIGC Detection  
 **Keywords**: Performance constraint synthesis, code efficiency evaluation, fuzzing, LLM code optimization, PerfForge  
+**Web**: [https://en.papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/](https://en.papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/)  
 
 ## TL;DR
 This paper proposes Wedge, a framework that uses LLMs to synthesize performance-characterizing constraints to guide constraint-aware fuzzing, generating stress-test inputs that expose code performance bottlenecks. It further constructs the PerfForge benchmark, enabling LLM-based code optimizers (e.g., Effi-Learner) to achieve up to 24% additional reduction in CPU instructions.

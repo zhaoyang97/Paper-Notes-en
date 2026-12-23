@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4f8c5f14a42ffe5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agnostics: Learning to Synthesize Code in Any Programming Language with a Universal Reinforcement Learning Environment
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4f8c5f14a42ffe5d
 **Code**: [agnostics.abgru.me](https://agnostics.abgru.me)  
 **Area**: Code Intelligence / Low-resource Programming Languages / RLVR  
 **Keywords**: Code Generation, Low-resource Languages, Reinforcement Learning with Verifiable Rewards (RLVR), GRPO, Language-agnostic Verifier  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/](https://en.papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/)  
 
 ## TL;DR
 By using "standard program input/output behavior" as the unified scoring criterion, a language-agnostic code execution sandbox and GRPO training framework are developed. This enables RL post-training for any low-resource programming language with only 4-5 lines of YAML configuration, elevating the performance of Qwen-3 4B on Lua, Julia, R, OCaml, and Fortran to levels comparable with 16B–70B models.

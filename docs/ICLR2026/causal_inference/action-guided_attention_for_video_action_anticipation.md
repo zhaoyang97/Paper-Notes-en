@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 633ecb2f93f546fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action-Guided Attention for Video Action Anticipation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 633ecb2f93f546fb
 **Code**: None  
 **Area**: Causal Inference  
 **Keywords**: Action Anticipation, Attention Mechanism, Video Transformer, Explainability, EPIC-Kitchens  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/](https://en.papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/)  
 
 ## TL;DR
 The authors propose the Action-Guided Attention (AGA) mechanism, which employs the model's own action prediction sequences as attention Query and Key (rather than pixel features). Combined with adaptive gated fusion of historical context and current frame features, it achieves robust generalization from validation to test sets on EPIC-Kitchens-100 while supporting post-training interpretability analysis.

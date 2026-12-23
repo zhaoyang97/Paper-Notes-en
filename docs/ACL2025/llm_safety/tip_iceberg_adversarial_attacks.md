@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 795ed2199f19c00e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/tip_iceberg_adversarial_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/tip_iceberg_adversarial_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIP of the Iceberg: Task-in-Prompt Adversarial Attacks on LLMs
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 795ed2199f19c00e
 **Institution**: Télécom SudParis, Institut Polytechnique de Paris  
 **Area**: AI Safety  
 **Keywords**: Jailbreak Attacks, Task-in-Prompt, Adversarial Attacks, LLM Safety, seq2seq encoding, PHRYGE benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/tip_iceberg_adversarial_attacks/](https://en.papernotes.org/ACL2025/llm_safety/tip_iceberg_adversarial_attacks/)  
 
 ## TL;DR
 

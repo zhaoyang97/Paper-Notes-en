@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9757a0143e1591bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffuse Everything: Multimodal Diffusion Models on Arbitrary State Spaces
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.07903](https://arxiv.org/abs/2506.07903)  
 **Code**: [https://github.com/kevinjrojas/DiffuseEverything](https://github.com/kevinjrojas/DiffuseEverything)  
 **Area**: Diffusion Models / Multimodal Generation  
-**Keywords**: Multimodal Diffusion Models, Mixed State Spaces, Decoupled Noise Schedule, Joint Text-Image Generation, Tabular Data Synthesis
+**Keywords**: Multimodal Diffusion Models, Mixed State Spaces, Decoupled Noise Schedule, Joint Text-Image Generation, Tabular Data Synthesis  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/](https://en.papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/)  
 
 ## TL;DR
 This work proposes a unified framework for constructing multimodal diffusion models on arbitrary state spaces. By introducing independent decoupled noise schedules for each modality, it simultaneously achieves both unconditional and modality-conditional generation within a single model without requiring external tokenizers or VAE preprocessing.

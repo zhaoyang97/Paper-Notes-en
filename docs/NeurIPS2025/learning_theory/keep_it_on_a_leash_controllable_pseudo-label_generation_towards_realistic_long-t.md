@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4b415c1d25f365a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Keep It on a Leash: Controllable Pseudo-label Generation Towards Realistic Long-Tailed Semi-Supervised Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.03993](https://arxiv.org/abs/2510.03993)  
 **Code**: [https://github.com/yaxinhou/CPG](https://github.com/yaxinhou/CPG)  
 **Area**: Semi-Supervised Learning / Long-Tailed Learning
-**Keywords**: Long-tailed distribution, semi-supervised learning, pseudo-labels, distribution mismatch, Logit Adjustment
+**Keywords**: Long-tailed distribution, semi-supervised learning, pseudo-labels, distribution mismatch, Logit Adjustment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t/](https://en.papernotes.org/NeurIPS2025/learning_theory/keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa329a94b3622c5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetroGS: Efficient and Stable Reconstruction of Geometrically Accurate High-Fidelity Large-Scale Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_MetroGS_Efficient_and_Stable_Reconstruction_of_Geometrically_Accurate_High-Fidelity_Large-Scale_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://m3phist0.github.io/MetroGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Large-Scale Scene Reconstruction, 2D Gaussian Splatting, Geometric Reconstruction, Appearance Decoupling, Distributed Training
+**Keywords**: Large-Scale Scene Reconstruction, 2D Gaussian Splatting, Geometric Reconstruction, Appearance Decoupling, Distributed Training  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/](https://en.papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/)  
 
 ## TL;DR
 MetroGS uses distributed 2DGS as the backbone, combined with a trio of "point cloud densification + progressive monocular/multi-view hybrid geometric refinement + depth-guided appearance modeling" to simultaneously achieve higher geometric accuracy (F1) and rendering quality (PSNR) on city-scale large scenes, requiring only about 25% of the training time of CityGSV2.

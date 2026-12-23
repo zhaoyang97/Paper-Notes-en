@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 88ec1f378d6b43a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-Object Perception Transformer (3PT)
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 88ec1f378d6b43a2
 **Code**: None (Project page https://www.intrinsic.ai/publications/3pt-cvpr2026)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Zero-shot 6DoF Pose Estimation, 3D Object Detection, Multi-view RGB, Early-fusion Detection, Industrial Robot Grasping  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/](https://en.papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/)  
 
 ## TL;DR
 3PT replaces the existing zero-shot 3D object perception pipelines—often characterized by "assembled frozen foundation models + depth dependency"—with a unified, end-to-end trained Transformer framework (detection + object grouping + iterative refinement) directly conditioned on CAD models. Relying solely on multi-view RGB, it significantly outperforms SOTA in detection and 6DoF pose on BOP benchmarks (with a relative improvement of 56.5% in AP-mm for industrial datasets), securing 7 first-place rankings across 11 tracks in the BOP Challenge 2025.

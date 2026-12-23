@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 973822368677c953
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/systematic_generalization_in_language_models_scales_with_information_entropy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/systematic_generalization_in_language_models_scales_with_information_entropy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Systematic Generalization in Language Models Scales with Information Entropy
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.13089](https://arxiv.org/abs/2505.13089)  
 **Code**: Yes  
 **Area**: LLM NLP  
-**Keywords**: Systematic generalization, information entropy, compositionality, SCAN, out-of-distribution generalization
+**Keywords**: Systematic generalization, information entropy, compositionality, SCAN, out-of-distribution generalization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/systematic_generalization_in_language_models_scales_with_information_entropy/](https://en.papernotes.org/ACL2025/llm_nlp/systematic_generalization_in_language_models_scales_with_information_entropy/)  
 
 ## TL;DR
 

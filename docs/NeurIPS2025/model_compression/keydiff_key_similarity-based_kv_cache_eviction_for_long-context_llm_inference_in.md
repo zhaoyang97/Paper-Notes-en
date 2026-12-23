@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13fa68bc0877bb04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # KeyDiff: Key Similarity-Based KV Cache Eviction for Long-Context LLM Inference in Resource-Constrained Environments
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.15364](https://arxiv.org/abs/2504.15364)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: KV cache eviction, key similarity, long-context inference, attention-free, block prompt processing
+**Keywords**: KV cache eviction, key similarity, long-context inference, attention-free, block prompt processing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/](https://en.papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/)  
 
 ## TL;DR
 This paper proposes KeyDiff — an attention-score-free KV cache eviction strategy that maintains the cache by retaining keys with the lowest average cosine similarity to other keys (i.e., geometrically most unique). Under strict memory constraints in block-wise inference settings, KeyDiff achieves ≤0.04% accuracy loss on LongBench with an 8K cache budget, while reducing end-to-end inference latency by up to 30%.

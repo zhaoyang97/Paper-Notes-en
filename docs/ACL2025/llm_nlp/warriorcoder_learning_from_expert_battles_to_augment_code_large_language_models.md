@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7abf4929e5e9e2ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/warriorcoder_learning_from_expert_battles_to_augment_code_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/warriorcoder_learning_from_expert_battles_to_augment_code_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # WarriorCoder: Learning from Expert Battles to Augment Code Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.17395](https://arxiv.org/abs/2412.17395)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: code LLM, data flywheel, expert battles, Elo rating, instruction mining
+**Keywords**: code LLM, data flywheel, expert battles, Elo rating, instruction mining  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/warriorcoder_learning_from_expert_battles_to_augment_code_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/warriorcoder_learning_from_expert_battles_to_augment_code_large_language_models/)  
 
 ## TL;DR
 WarriorCoder is proposed, which builds an arena among multiple expert code LLMs. An attacker challenges a defender with instructions from its own domain of expertise. A judge evaluates the responses, and the target model is trained on the winning answers. This generates high-quality and highly diverse code training data from scratch without relying on proprietary models or pre-existing datasets, achieving state-of-the-art (SOTA) performance.

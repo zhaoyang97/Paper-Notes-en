@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d765f334144c13b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Tension Between Optimality and Adversarial Robustness in Policy Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ion4VYJWvo](https://openreview.net/forum?id=ion4VYJWvo)  
 **Code**: https://github.com/RyanHaoranLi/BARPO  
 **Area**: Reinforcement Learning / Adversarial Robustness / Policy Optimization  
-**Keywords**: Adversarial Robust RL, Policy Gradient, First-Order Stationary Policy, Bilevel Optimization, Optimal-Robust Tension
+**Keywords**: Adversarial Robust RL, Policy Gradient, First-Order Stationary Policy, Bilevel Optimization, Optimal-Robust Tension  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/)  
 
 ## TL;DR
 This paper reveals from an optimization perspective that although "optimal policies" and "robust optimal policies" can theoretically align, standard policy optimization (SPO) and adversarial robust policy optimization (ARPO) converge to different first-order stationary policies (FOSPs) in practice, creating a tension between "robustness vs. natural return." The root cause is that the strongest adversary reshapes the optimization landscape into a rugged terrain, creating numerous "sticky" suboptimal stable points. Accordingly, the authors propose a bilevel framework, BARPO, which smooths the landscape by modulating adversarial intensity, achieving both high natural rewards and strong robustness on MuJoCo.

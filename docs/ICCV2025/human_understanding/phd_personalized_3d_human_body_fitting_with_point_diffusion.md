@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c75fa361b28ce641
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PHD: Personalized 3D Human Body Fitting with Point Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.21257](https://arxiv.org/abs/2508.21257)  
 **Code**: [https://PHD-Pose.github.io](https://PHD-Pose.github.io)  
 **Area**: Human Understanding  
-**Keywords**: Human pose estimation, personalized body shape, point diffusion model, shape prior, SMPL fitting, plug-and-play
+**Keywords**: Human pose estimation, personalized body shape, point diffusion model, shape prior, SMPL fitting, plug-and-play  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/](https://en.papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/)  
 
 ## TL;DR
 This paper proposes PHD, a personalized 3D human pose estimation paradigm that first calibrates user-specific body shape via SHAPify, then employs a shape-conditioned point diffusion model (PointDiT) as a 3D prior, and iteratively optimizes pose parameters through Point Distillation Sampling combined with 2D keypoint constraints, achieving state-of-the-art absolute pose accuracy on the EMDB dataset.

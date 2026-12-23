@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 64cebd190a64e9fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/selection_bias_node_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/selection_bias_node_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Selection Bias with Node Pruning and Auxiliary Options
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.18857](https://arxiv.org/abs/2409.18857)  
 **Institution**: University of Wisconsin-Madison, Amazon  
-**Keywords**: selection bias, bias node pruning, auxiliary option injection, multiple-choice questions, LLM debiasing
+**Keywords**: selection bias, bias node pruning, auxiliary option injection, multiple-choice questions, LLM debiasing  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/selection_bias_node_pruning/](https://en.papernotes.org/ACL2025/model_compression/selection_bias_node_pruning/)  
 
 ## TL;DR
 

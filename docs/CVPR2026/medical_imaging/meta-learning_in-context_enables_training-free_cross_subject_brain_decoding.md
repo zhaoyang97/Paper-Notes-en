@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 110dbc22ead3c397
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/meta-learning_in-context_enables_training-free_cross_subject_brain_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/meta-learning_in-context_enables_training-free_cross_subject_brain_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-learning In-Context Enables Training-Free Cross Subject Brain Decoding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08537](https://arxiv.org/abs/2604.08537)  
 **Code**: [https://github.com/ezacngm/brainCodec](https://github.com/ezacngm/brainCodec)  
 **Area**: Medical Imaging  
-**Keywords**: Brain Decoding, Meta-learning, In-Context Learning, fMRI, Cross-subject Generalization
+**Keywords**: Brain Decoding, Meta-learning, In-Context Learning, fMRI, Cross-subject Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/meta-learning_in-context_enables_training-free_cross_subject_brain_decoding/](https://en.papernotes.org/CVPR2026/medical_imaging/meta-learning_in-context_enables_training-free_cross_subject_brain_decoding/)  
 
 ## TL;DR
 

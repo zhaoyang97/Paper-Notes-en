@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c7994ad9c28896e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extracting Events Like Code: A Multi-Agent Programming Framework for Zero-Shot Event Extraction
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13118](https://arxiv.org/abs/2511.13118)  
 **Code**: [https://github.com/UESTC-GQJ/Agent-Event-Coder](https://github.com/UESTC-GQJ/Agent-Event-Coder)  
 **Area**: Code Intelligence
-**Keywords**: Zero-Shot Event Extraction, Multi-Agent, Programmatic Framework, Python Class Template, Dual-Loop Refinement
+**Keywords**: Zero-Shot Event Extraction, Multi-Agent, Programmatic Framework, Python Class Template, Dual-Loop Refinement  
+**Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/](https://en.papernotes.org/AAAI2026/code_intelligence/extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/)  
 
 ## TL;DR
 

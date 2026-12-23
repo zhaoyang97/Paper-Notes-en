@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf5b5eae6727b496
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/gallant_voxel_grid-based_humanoid_locomotion_and_local-navigation_across_3-d_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/gallant_voxel_grid-based_humanoid_locomotion_and_local-navigation_across_3-d_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gallant: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ben_Gallant_Voxel_Grid-based_Humanoid_Locomotion_and_Local-navigation_across_3-D_Constrained_CVPR_2026_paper.html)  
 **Code**: Project Page Gallant (Annotated as "Website: Gallant" in the paper; no explicit repository link provided. ⚠️ Refer to the original text)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Humanoid Robots, Perceptual-Motor Control, Voxel Grid, LiDAR Simulation, Local Navigation
+**Keywords**: Humanoid Robots, Perceptual-Motor Control, Voxel Grid, LiDAR Simulation, Local Navigation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/gallant_voxel_grid-based_humanoid_locomotion_and_local-navigation_across_3-d_con/](https://en.papernotes.org/CVPR2026/robotics/gallant_voxel_grid-based_humanoid_locomotion_and_local-navigation_across_3-d_con/)  
 
 ## TL;DR
 Gallant voxelizes vehicle-grade LiDAR point clouds into robot-centric occupancy grids, utilizing a lightweight 2D CNN that treats the z-axis as channels for end-to-end mapping to whole-body control strategies. By incorporating high-fidelity LiDAR simulation that accounts for the robot's own limbs, a single policy achieves zero-shot sim-to-real transfer. It marks the first instance of achieving >90% success rates in tasks like stair climbing and high-platform mounting while covering ground, lateral, and overhead obstacles simultaneously.

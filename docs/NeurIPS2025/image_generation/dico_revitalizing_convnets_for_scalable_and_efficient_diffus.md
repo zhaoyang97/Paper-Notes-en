@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7b04410d73fc504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiCo: Revitalizing ConvNets for Scalable and Efficient Diffusion Modeling
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2505.11196](https://arxiv.org/abs/2505.11196)  
 **Code**: [https://github.com/shallowdream204/DiCo](https://github.com/shallowdream204/DiCo)  
 **Area**: Image Generation
-**Keywords**: ConvNet, diffusion models, channel attention, efficient generation, U-shaped architecture
+**Keywords**: ConvNet, diffusion models, channel attention, efficient generation, U-shaped architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/](https://en.papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/)  
 
 ## TL;DR
 This paper finds that the global self-attention in pretrained DiTs primarily captures local patterns and thus exhibits substantial redundancy in generative tasks. It proposes DiCo, a purely convolutional diffusion model built from standard convolution modules and a Compact Channel Attention (CCA) mechanism. DiCo achieves an FID of 2.05 on ImageNet-256, surpassing DiT-XL/2, with 2.7× faster inference at 256 resolution and 3.1× faster at 512 resolution.

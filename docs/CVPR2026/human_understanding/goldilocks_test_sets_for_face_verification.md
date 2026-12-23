@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 89baf33957827e32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Goldilocks Test Sets for Face Verification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 89baf33957827e32
 **Code**: https://github.com/HaiyuWu/SOTA-FaceRecognition-Train-and-Test  
 **Area**: Human Understanding  
 **Keywords**: Face Verification, Test Set Benchmark, Facial Attributes, Twin Identification, Demographic Fairness  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/](https://en.papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/)  
 
 ## TL;DR
 While mainstream face verification test sets have reached saturation (LFW 99.8%), this study does not rely on reducing image quality or adding occlusions to create difficulty. Instead, it extracts three types of "natural but difficult" image pairs from high-quality controlled face databases: extreme beard differences (Hadrian), strong exposure differences (Eclipse), and identical twins (ND-Twins). A set of "Goldilocks Three Rules" is proposed to ensure the test sets are "just right" in difficulty, resulting in difficulty levels that surpass artificial benchmarks relying on synthetic masks or reduced resolution.

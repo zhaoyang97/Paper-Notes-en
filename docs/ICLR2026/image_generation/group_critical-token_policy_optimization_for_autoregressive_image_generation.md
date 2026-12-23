@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3cc1ba3e12b703a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/group_critical-token_policy_optimization_for_autoregressive_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/group_critical-token_policy_optimization_for_autoregressive_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group Critical-token Policy Optimization for Autoregressive Image Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3cc1ba3e12b703a7
 **Code**: [https://github.com/zghhui/GCPO](https://github.com/zghhui/GCPO)  
 **Area**: Image Generation / Autoregressive Visual Generation / RLVR  
 **Keywords**: Autoregressive Image Generation, GRPO, RLVR, Critical token, token-wise optimization, Text-to-Image  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/group_critical-token_policy_optimization_for_autoregressive_image_generation/](https://en.papernotes.org/ICLR2026/image_generation/group_critical-token_policy_optimization_for_autoregressive_image_generation/)  
 
 ## TL;DR
 This paper proposes GCPO, which identifies truly "critical" tokens in autoregressive image generation from three perspectives: causal dependency, spatial structure of entropy gradients, and intra-group token diversity. By performing RLVR optimization on only 30% of these tokens with dynamic advantage weights, the method outperforms GRPO applied to the entire token sequence.

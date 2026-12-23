@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8de158cbfccf46ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOOD: Geometry-guided Out-of-Distribution Modeling for Open-set Test-time Adaptation in Point Cloud Semantic Segmentation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8de158cbfccf46ec
 **Code**: TBD  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Open-set Test-time Adaptation, Point Cloud Semantic Segmentation, OOD Detection, Superpoint, Geometric Priors, Mean-teacher  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/](https://en.papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/)  
 
 ## TL;DR
 This work shifts Open-set Test-time Adaptation (OSTTA) from "point-wise" to "geometrically connected superpoint" granularity. It utilizes superpoint purity and entropy confidence combined with a GMM to distinguish ID/OOD, supplemented by superpoint ID prototypes for error correction. This addresses the severe class imbalance in 3D point clouds where ID points are overwhelming while OOD points are sparse or absent.

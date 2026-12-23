@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 819dce40665848e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/linguistic_priors_for_visual_decoupling_towards_symmetric_vision-brain_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/linguistic_priors_for_visual_decoupling_towards_symmetric_vision-brain_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linguistic Priors for Visual Decoupling: Towards Symmetric Vision-Brain Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Linguistic_Priors_for_Visual_Decoupling_Towards_Symmetric_Vision-Brain_Alignment_CVPR_2026_paper.html)  
 **Code**: https://github.com/TKQXX/BVSA  
 **Area**: Multimodal VLM / Brain-Visual Decoding  
-**Keywords**: Brain-Visual Decoding, Vision-Brain Alignment, Linguistic Priors, Visual Decoupling, Contrastive Learning
+**Keywords**: Brain-Visual Decoding, Vision-Brain Alignment, Linguistic Priors, Visual Decoupling, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/linguistic_priors_for_visual_decoupling_towards_symmetric_vision-brain_alignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/linguistic_priors_for_visual_decoupling_towards_symmetric_vision-brain_alignment/)  
 
 ## TL;DR
 Aiming at the "semantic information asymmetry" between brain signals and natural images, this work utilizes object-level text descriptions as linguistic priors to explicitly decouple foreground objects from background regions in images. This transforms asymmetric vision-brain alignment into symmetric semantic alignment, achieving new SOTA in zero-shot brain-to-image retrieval on THINGS-EEG / THINGS-MEG.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6541eb4346de5e4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/) for clean math rendering, diagrams, and cross-venue search.
+
 # Drugging the Undruggable: Benchmarking and Modeling Fragment-Based Screening
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MMLAvR1juf](https://openreview.net/forum?id=MMLAvR1juf)  
 **Code**: TBD  
 **Area**: Computational Biology / Drug Discovery / Contrastive Learning  
-**Keywords**: Undruggable Targets, Fragment Screening, Tri-modal Contrastive Learning, Virtual Screening, FBDD
+**Keywords**: Undruggable Targets, Fragment Screening, Tri-modal Contrastive Learning, Virtual Screening, FBDD  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/](https://en.papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/)  
 
 ## TL;DR
 To address the failure of traditional molecular screening on "undruggable" proteins (shallow, transient, or cryptic pockets), this paper constructs FragBench, the first fragment-level virtual screening benchmark (comprising 54 challenging targets annotated via multi-agent LLM and human collaboration). It proposes FragCLIP, a tri-modal contrastive learning framework that jointly encodes pockets, full molecules, and fragments. FragCLIP significantly outperforms docking software and existing ML methods (improving EF@0.5% on FragBench from 1.86 for Glide to 6.85), and its retrieved fragments can be effectively extended or linked into high-affinity lead compounds.

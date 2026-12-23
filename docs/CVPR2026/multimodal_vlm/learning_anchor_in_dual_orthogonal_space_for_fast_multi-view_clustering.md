@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 53573872ed5ec629
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Anchor in Dual Orthogonal Space for Fast Multi-view Clustering
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 53573872ed5ec629
 **Code**: TBD  
 **Area**: Multi-view Clustering / Unsupervised Learning  
 **Keywords**: Multi-view clustering, anchor learning, orthogonal space, anchored clustering centers, large-scale clustering  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_anchor_in_dual_orthogonal_space_for_fast_multi-view_clustering/)  
 
 ## TL;DR
 This paper proposes DOSFMVC, which extends anchor learning for large-scale multi-view clustering from a "single space" to a "dual orthogonal space." It jointly learns anchors in a space spanned by the anchors themselves and an additional orthogonal space based on "anchored clustering centers." By replacing traditional consensus anchor graphs with cluster indicator matrices for anchors and raw data, it achieves state-of-the-art (SOTA) performance across ACC/NMI/Purity/F1 on 7 datasets (up to ~300k samples) while maintaining linear complexity.

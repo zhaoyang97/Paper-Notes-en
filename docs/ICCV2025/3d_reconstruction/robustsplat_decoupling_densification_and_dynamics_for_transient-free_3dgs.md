@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c14fced8399f5053
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/robustsplat_decoupling_densification_and_dynamics_for_transient-free_3dgs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/robustsplat_decoupling_densification_and_dynamics_for_transient-free_3dgs/) for clean math rendering, diagrams, and cross-venue search.
+
 # RobustSplat: Decoupling Densification and Dynamics for Transient-Free 3DGS
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.02751](https://arxiv.org/abs/2506.02751)  
 **Code**: [https://fcyycf.github.io/RobustSplat/](https://fcyycf.github.io/RobustSplat/) (project page available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Novel View Synthesis, Transient Object Removal, Gaussian Densification, Robust Reconstruction
+**Keywords**: 3D Gaussian Splatting, Novel View Synthesis, Transient Object Removal, Gaussian Densification, Robust Reconstruction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/robustsplat_decoupling_densification_and_dynamics_for_transient-free_3dgs/](https://en.papernotes.org/ICCV2025/3d_reconstruction/robustsplat_decoupling_densification_and_dynamics_for_transient-free_3dgs/)  
 
 ## TL;DR
 

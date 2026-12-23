@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87384b085fa622f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/gfrrn_explore_the_gaps_in_single_image_reflection_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/gfrrn_explore_the_gaps_in_single_image_reflection_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # GFRRN: Explore the Gaps in Single Image Reflection Removal
 
 **Conference**: CVPR 2026  
 **Section**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_GFRRN_Explore_the_Gaps_in_Single_Image_Reflection_Removal_CVPR_2026_paper.html)  
 **Code**: [Project Page](http://tabe-i.github.io/GFRRN-project/)  
 **Area**: Image Restoration / Reflection Removal  
-**Keywords**: Single Image Reflection Removal, Parameter-Efficient Fine-Tuning, Semantic Gap, Unified Label, Frequency Prior
+**Keywords**: Single Image Reflection Removal, Parameter-Efficient Fine-Tuning, Semantic Gap, Unified Label, Frequency Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/gfrrn_explore_the_gaps_in_single_image_reflection_removal/](https://en.papernotes.org/CVPR2026/image_restoration/gfrrn_explore_the_gaps_in_single_image_reflection_removal/)  
 
 ## TL;DR
 GFRRN bridges two long-neglected "gaps" in single image reflection removal (SIRR)—the semantic gap between pre-trained models and reflection removal models, and the reflection label inconsistency between synthetic and real-world data—by leveraging Mona parameter-efficient fine-tuning and unified low-frequency labels, respectively. Combined with a Gaussian Adaptive Frequency Block and Dynamic Agent Attention, GFRRN pushes the average PSNR to 27.33 dB across five real-world test sets (+0.7 dB compared to prior SOTA).

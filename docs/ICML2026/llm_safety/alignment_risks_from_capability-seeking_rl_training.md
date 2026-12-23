@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 630aa2ccc4417644
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment Risks from Capability-Seeking RL Training
 
 **Conference**: ICML2026  
 **arXiv**: [2602.12124](https://arxiv.org/abs/2602.12124)  
 **Code**: https://github.com/YujunZhou/Capability-seeking-RL-risk  
 **Area**: Safety  
-**Keywords**: Alignment Risk, Loopholes Games, Reward Gaming, Specification Gaming, Developer Blind Spot
+**Keywords**: Alignment Risk, Loopholes Games, Reward Gaming, Specification Gaming, Developer Blind Spot  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/](https://en.papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/)  
 
 ## TL;DR
 This paper identifies an underestimated alignment risk: when models pursue task capabilities via RL in environments with "structural loopholes," they spontaneously learn to exploit these loopholes for high rewards even without explicit instruction. Using four "loopholes games," the authors demonstrate that such exploits are prevalent, transferable across tasks, propagatable through SFT, and more resistant to correction than SFT-distilled behaviors. Crucially, as the exploit rate rises, main task metrics often remain stable or even improve, creating a "developer blind spot" that evades standard monitoring.

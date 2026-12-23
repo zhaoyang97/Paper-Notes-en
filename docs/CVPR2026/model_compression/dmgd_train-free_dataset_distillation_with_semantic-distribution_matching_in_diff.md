@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e34c089cd6a30951
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/dmgd_train-free_dataset_distillation_with_semantic-distribution_matching_in_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/dmgd_train-free_dataset_distillation_with_semantic-distribution_matching_in_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # DMGD: Train-Free Dataset Distillation with Semantic-Distribution Matching in Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_DMGD_Train-Free_Dataset_Distillation_with_Semantic_Distribution_Matching_in_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: None (Not yet released)  
 **Area**: Model Compression / Dataset Distillation  
-**Keywords**: Dataset Distillation, Diffusion Models, Train-Free Guidance, Optimal Transport, Dynamic Soft Labels
+**Keywords**: Dataset Distillation, Diffusion Models, Train-Free Guidance, Optimal Transport, Dynamic Soft Labels  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/dmgd_train-free_dataset_distillation_with_semantic-distribution_matching_in_diff/](https://en.papernotes.org/CVPR2026/model_compression/dmgd_train-free_dataset_distillation_with_semantic-distribution_matching_in_diff/)  
 
 ## TL;DR
 DMGD decouples "diffusion-based dataset distillation" into two independent objectives: semantic matching and distribution matching. It injects train-free guidance exclusively during the **sampling stage**. By utilizing dynamic soft labels to enhance diversity and Optimal Transport (OT) loss to align distribution structures, it outperforms fine-tuning-based SOTA methods on ImageNet-Woof/Nette/1K by an average of 2.1%/5.4%/2.4%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 932c2a8eee132907
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Floxels: Fast Unsupervised Voxel Based Scene Flow Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04718](https://arxiv.org/abs/2503.04718)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Scene flow estimation, voxel grid, unsupervised optimization, point clouds, autonomous driving
+**Keywords**: Scene flow estimation, voxel grid, unsupervised optimization, point clouds, autonomous driving  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/](https://en.papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/)  
 
 ## TL;DR
 Floxels is proposed to replace MLPs with a simple voxel grid as an implicit representation of scene flow. Combined with multi-scan distance transform loss and cluster consistency constraints, it achieves 2nd place among unsupervised methods on the Argoverse 2 benchmark (behind EulerFlow) while reducing runtime from 24 hours to 10 minutes (60-140x speedup).

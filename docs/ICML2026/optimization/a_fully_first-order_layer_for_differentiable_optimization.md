@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 313109b6c4df0128
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Fully First-Order Layer for Differentiable Optimization
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 313109b6c4df0128
 **Code**: https://github.com/GT-KOALA/FFOLayer  
 **Area**: Optimization / Differentiable Optimization Layer  
 **Keywords**: Differentiable Optimization, Bi-level Optimization, First-order Methods, Hypergradient, Solver-agnostic  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/](https://en.papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/)  
 
 ## TL;DR
 Mainstream differentiable optimization layers rely on implicit differentiation of KKT conditions, which requires computing Hessians and solving large KKT linear systems, making them difficult to scale to large problems. This paper rewrites differentiable optimization as a **bi-level optimization**, constructing a "ghost proxy" problem with a fixed active set and linearized active constraints to simplify inequality constraints into equality constraints locally. It then uses **finite differences** to estimate the hypergradient using only first-order information within nearly constant $\mathcal{O}(\log(1/\epsilon))$ calls. The authors implement FFOLayer, a PyTorch library that is plug-and-play with any convex solver (including GUROBI/MOSEK). It achieves convergence comparable to exact methods while computational time and peak memory grow nearly sublinearly with problem scale.

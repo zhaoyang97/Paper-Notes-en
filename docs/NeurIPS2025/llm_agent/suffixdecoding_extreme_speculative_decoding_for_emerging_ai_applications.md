@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c2f7ad87ae6e4c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuffixDecoding: Extreme Speculative Decoding for Emerging AI Applications
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2411.04975](https://arxiv.org/abs/2411.04975)  
 **Code**: [https://github.com/snowflakedb/ArcticInference](https://github.com/snowflakedb/ArcticInference)  
 **Area**: LLM Agent / Inference Optimization
-**Keywords**: Speculative Decoding, Suffix Tree, Agent Inference, Inference Acceleration, Training-Free
+**Keywords**: Speculative Decoding, Suffix Tree, Agent Inference, Inference Acceleration, Training-Free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/](https://en.papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/)  
 
 ## TL;DR
 Caches long token sequences via suffix trees and achieves 5.3× speedup through adaptive speculation length, targeting highly predictable repetitive inference tasks in agent scenarios.

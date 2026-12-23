@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cb5652241ef172bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Coresets: Unleashing the Power of Uniform Sampling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sOpAa8iR0A](https://openreview.net/forum?id=sOpAa8iR0A)  
 **Code**: https://github.com/amircarmel-lab/StableCoresets  
 **Area**: Learning Theory / Coreset Theory  
-**Keywords**: coreset, uniform sampling, 1-median, $\ell_1$ metric, VC dimension
+**Keywords**: coreset, uniform sampling, 1-median, $\ell_1$ metric, VC dimension  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/](https://en.papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/)  
 
 ## TL;DR
 This paper introduces the new concept of "stable coresets" positioned between weak and strong coresets. It proves that **uniform sampling alone** (a sample of size $O(\epsilon^{-2}\log d)$) can construct a stable coreset for the 1-median problem under the $\ell_1$ metric. This elevates uniform sampling from a "cheap, data-oblivious, and streamable/distributed" heuristic to a tool with rigorous guarantees that transfer to all sub-metrics embeddable in $\ell_1$ (e.g., Kendall-tau, Jaccard).

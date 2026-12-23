@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43f4a6a9cac039b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Adaptive 4D Structured Illumination for Joint Capture of Shape and Reflectance
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.06214](https://arxiv.org/abs/2605.06214)  
 **Code**: TBD  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: 4D Structured Light, Differentiable Capture, Adaptive Illumination, Depth Uncertainty, GGX SVBRDF
+**Keywords**: 4D Structured Light, Differentiable Capture, Adaptive Illumination, Depth Uncertainty, GGX SVBRDF  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/](https://en.papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/)  
 
 ## TL;DR
 Using a unified "spatial-angular 4D structured light" hardware (LED array + LCD mask + single camera), this work **differentiably optimizes the next set of light/mask patterns in real-time** during the capture process to minimize pixel-wise depth uncertainty. This enables efficient joint reconstruction of object shape (depth map) and reflectance (GGX SVBRDF) from a single viewpoint, reducing exposure time by up to 100$\times$ and total acquisition time by 2$\times$.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 464e230d88d0221a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/) for clean math rendering, diagrams, and cross-venue search.
+
 # XIFBench: Evaluating Large Language Models on Multilingual Instruction Following
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 464e230d88d0221a
 **Authors**: Zhenyu Li, Kehai Chen (HIT Shenzhen), Yunfei Long (QMUL), Xuefeng Bai, Yaoyin Zhang, Xuchen Wei, Juntao Li (Soochow Univ.), Min Zhang
 **Code**: [zhenyuli801/XIFBench](https://github.com/zhenyuli801/XIFBench)  
 **Area**: Multilingual Translation
-**Keywords**: multilingual instruction following, constraint-based evaluation, LLM benchmarking, cross-lingual consistency, fine-grained evaluation
+**Keywords**: multilingual instruction following, constraint-based evaluation, LLM benchmarking, cross-lingual consistency, fine-grained evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/)  
 
 ## TL;DR
 

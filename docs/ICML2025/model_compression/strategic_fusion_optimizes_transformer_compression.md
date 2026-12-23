@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be0cf1e1f3d7af5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/strategic_fusion_optimizes_transformer_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/strategic_fusion_optimizes_transformer_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strategic Fusion Optimizes Transformer Compression
 
 **Conference**: ICML2025  
 **arXiv**: [2501.03273](https://arxiv.org/abs/2501.03273)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Transformer compression, Layer pruning, Knowledge distillation, Signal fusion, Random forest
+**Keywords**: Transformer compression, Layer pruning, Knowledge distillation, Signal fusion, Random forest  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/strategic_fusion_optimizes_transformer_compression/](https://en.papernotes.org/ICML2025/model_compression/strategic_fusion_optimizes_transformer_compression/)  
 
 ## TL;DR
 

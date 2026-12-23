@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b178270a1b212db2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # DR.Q: Debiased Model-based Representations for Sample-efficient Continuous Control
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.11711](https://arxiv.org/abs/2605.11711)  
 **Code**: <https://github.com/dmksjfl/DR.Q>  
 **Area**: Reinforcement Learning / off-policy actor-critic / Representation Learning  
-**Keywords**: Model-based representation, mutual information, InfoNCE, faded PER, primacy bias
+**Keywords**: Model-based representation, mutual information, InfoNCE, faded PER, primacy bias  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/](https://en.papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/)  
 
 ## TL;DR
 DR.Q builds upon the MR.Q framework ("model-based representation + actor-critic") by introducing two key components: explicitly maximizing the mutual information between $z_{sa}$ and the next-state representation $z_{s'}$ via InfoNCE, and mitigating early-experience overfitting with "faded prioritized replay" that fuses "PER × forget." It outperforms strong baselines like SimBaV2, MR.Q, and TDMPC2 across 73 continuous control tasks using a single set of hyperparameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7726e420e4890b98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_multimodal_domain_generalization_with_few_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_multimodal_domain_generalization_with_few_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Multimodal Domain Generalization with Few Labels
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22917](https://arxiv.org/abs/2602.22917)  
 **Code**: [https://github.com/lihongzhao99/SSMDG](https://github.com/lihongzhao99/SSMDG)  
 **Area**: Multi-modal VLM  
-**Keywords**: Semi-supervised learning, Domain Generalization, Multi-modal fusion, Pseudo-labeling, Cross-modal prototype alignment
+**Keywords**: Semi-supervised learning, Domain Generalization, Multi-modal fusion, Pseudo-labeling, Cross-modal prototype alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_multimodal_domain_generalization_with_few_labels/](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_multimodal_domain_generalization_with_few_labels/)  
 
 ## TL;DR
 This paper defines and investigates the new Semi-Supervised Multi-modal Domain Generalization (SSMDG) problem, proposing a unified framework driven by consensus-based pseudo-labeling, disagreement-aware regularization, and cross-modal prototype alignment to achieve cross-domain generalization under sparse labeling.

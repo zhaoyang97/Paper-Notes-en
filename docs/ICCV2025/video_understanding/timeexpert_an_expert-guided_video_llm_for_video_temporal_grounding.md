@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 840c9ca5075f8499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/timeexpert_an_expert-guided_video_llm_for_video_temporal_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/timeexpert_an_expert-guided_video_llm_for_video_temporal_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeExpert: An Expert-Guided Video LLM for Video Temporal Grounding
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01699](https://arxiv.org/abs/2508.01699)  
 **Code**: [Project Page](https://mwxely.github.io/projects/yang2025time/index)  
 **Area**: Video Understanding / Temporal Grounding
-**Keywords**: Video Temporal Grounding, MoE, Dynamic Routing, Video-LLM, Dense Video Captioning, Moment Retrieval
+**Keywords**: Video Temporal Grounding, MoE, Dynamic Routing, Video-LLM, Dense Video Captioning, Moment Retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/timeexpert_an_expert-guided_video_llm_for_video_temporal_grounding/](https://en.papernotes.org/ICCV2025/video_understanding/timeexpert_an_expert-guided_video_llm_for_video_temporal_grounding/)  
 
 ## TL;DR
 

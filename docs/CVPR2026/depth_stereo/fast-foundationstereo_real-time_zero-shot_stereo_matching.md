@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26dcb12f8f817910
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_Fast-FoundationStereo_Real-Time_Zero-Shot_Stereo_Matching_CVPR_2026_paper.html)  
 **Code**: https://nvlabs.github.io/Fast-FoundationStereo/ (Project Page)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Matching, Zero-shot Generalization, Knowledge Distillation, Neural Architecture Search, Structured Pruning
+**Keywords**: Stereo Matching, Zero-shot Generalization, Knowledge Distillation, Neural Architecture Search, Structured Pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/](https://en.papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/)  
 
 ## TL;DR
 FoundationStereo, which features strong zero-shot performance but slow execution, is compressed using a "divide and conquer" strategy comprising three pillars: feature distillation, block-wise search for cost filtering, and pruning of the refinement module. Supplemented by an automated pseudo-labeling pipeline processing 1.4M real stereo pairs, this approach maintains near-original zero-shot accuracy at real-time frame rates, achieving a speedup of over 10x compared to FoundationStereo.

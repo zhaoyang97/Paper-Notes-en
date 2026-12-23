@@ -13,12 +13,16 @@ date: 2026-10-30
 content_hash: 027152e889abc622
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning with Multiple Correct Answers: Regret Bounds under Different Feedback Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.09402](https://arxiv.org/abs/2602.09402)  
 **Area**: Learning Theory  
-**Keywords**: online learning, multiple correct answers, feedback models, regret bounds, Littlestone dimension
+**Keywords**: online learning, multiple correct answers, feedback models, regret bounds, Littlestone dimension  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/](https://en.papernotes.org/NeurIPS2026/learning_theory/learning_with_multiple_correct_answers_regret_bounds_under_different_feedba/)  
 
 ## TL;DR
 This paper formalizes online learning with multiple correct answers under mistake-unknown, mistake-known, and set-valued feedback, establishes tight minimax mistake bounds in the realizable setting via tree-based combinatorial dimensions, and reveals a separation of linear, sublinear, and constant regret rates in the agnostic setting.

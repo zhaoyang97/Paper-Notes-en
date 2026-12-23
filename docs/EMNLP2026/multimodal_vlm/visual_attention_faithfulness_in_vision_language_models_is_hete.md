@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: 35e65ae256e48c3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Attention Faithfulness in Vision-Language Models is Heterogeneous
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1155/)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Attention Faithfulness, Causal Perturbation Analysis, Vision-Language Models, Comprehensiveness and Sufficiency, Attention Interpretability
+**Keywords**: Visual Attention Faithfulness, Causal Perturbation Analysis, Vision-Language Models, Comprehensiveness and Sufficiency, Attention Interpretability  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/)  
 
 ## TL;DR
 This work develops the first token-level causal perturbation framework measuring comprehensiveness and sufficiency gap to evaluate visual attention faithfulness in Vision-Language Models (VLMs), revealing that visual attention faithfulness is heterogeneous across three distinct processing modes (Faithful-Sufficient, Faithful-Distributed, and Non-Focal) and that model visual dependencies systematically diverge from human-annotated ground-truth regions.

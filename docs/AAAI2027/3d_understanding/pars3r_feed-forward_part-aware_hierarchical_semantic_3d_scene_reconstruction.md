@@ -12,6 +12,9 @@ tags:
 content_hash: 95aea8424add8bd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction
 
 **Conference**: AAAI2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 95aea8424add8bd3
 **Paper**: [Project page](https://uan021112.github.io/ParS3R/)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: multiview reconstruction, hierarchical segmentation, part understanding, cross-view consistency, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction/](https://en.papernotes.org/AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction/)  
 
 ## TL;DR
 

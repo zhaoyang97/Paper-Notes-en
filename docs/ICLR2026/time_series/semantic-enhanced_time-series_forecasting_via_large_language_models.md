@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8a817574433a2a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/semantic-enhanced_time-series_forecasting_via_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/semantic-enhanced_time-series_forecasting_via_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic-Enhanced Time-Series Forecasting via Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GZ9uSxY3Yn](https://openreview.net/forum?id=GZ9uSxY3Yn)  
 **Code**: https://github.com/LH325/SE-LLM  
 **Area**: Time-Series Forecasting / LLM4TS  
-**Keywords**: Time-Series Forecasting, Large Language Models, Semantic Enhancement, Anomaly Modeling, Adapter Tuning
+**Keywords**: Time-Series Forecasting, Large Language Models, Semantic Enhancement, Anomaly Modeling, Adapter Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/semantic-enhanced_time-series_forecasting_via_large_language_models/](https://en.papernotes.org/ICLR2026/time_series/semantic-enhanced_time-series_forecasting_via_large_language_models/)  
 
 ## TL;DR
 SE-LLM enhances token representations by injecting the periodicity and anomaly characteristics of time series into the semantic space of a pre-trained LLM (via the TSCC module). It further utilizes an LSTM-embedded adapter (Time-Adapter) to complement the LLM's capacity for modeling long- and short-term temporal dependencies, achieving state-of-the-art (SOTA) performance across long-term, short-term, and zero-shot forecasting while keeping the LLM frozen and compressing the sequence length.

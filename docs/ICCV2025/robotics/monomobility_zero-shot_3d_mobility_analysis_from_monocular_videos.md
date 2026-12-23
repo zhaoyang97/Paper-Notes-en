@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34ea0730c4caeb1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/monomobility_zero-shot_3d_mobility_analysis_from_monocular_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/monomobility_zero-shot_3d_mobility_analysis_from_monocular_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # MonoMobility: Zero-Shot 3D Mobility Analysis from Monocular Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.11868](https://arxiv.org/abs/2505.11868)  
 **Code**: [https://monomobility.github.io/MonoMobility](https://monomobility.github.io/MonoMobility) (project page)  
 **Area**: Robotics  
-**Keywords**: Articulated object analysis, monocular video, zero-shot, motion attribute estimation, 2D Gaussian splatting
+**Keywords**: Articulated object analysis, monocular video, zero-shot, motion attribute estimation, 2D Gaussian splatting  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/monomobility_zero-shot_3d_mobility_analysis_from_monocular_videos/](https://en.papernotes.org/ICCV2025/robotics/monomobility_zero-shot_3d_mobility_analysis_from_monocular_videos/)  
 
 ## TL;DR
 

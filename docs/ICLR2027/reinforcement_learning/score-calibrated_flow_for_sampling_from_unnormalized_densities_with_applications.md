@@ -14,13 +14,17 @@ content_hash: 561dcdd63013c42c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/) for clean math rendering, diagrams, and cross-venue search.
+
 # Score-Calibrated Flow for Sampling from Unnormalized Densities with Applications to Generative Online Reinforcement Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04696](https://arxiv.org/abs/2610.04696)  
 **OpenReview**: [https://openreview.net/forum?id=RSjldMHjsr](https://openreview.net/forum?id=RSjldMHjsr)  
 **Area**: Reinforcement Learning  
-**Keywords**: Score-Calibrated Flow, Flow Matching, Unnormalized Density Sampling, Generative Online RL, Maximum-Entropy RL
+**Keywords**: Score-Calibrated Flow, Flow Matching, Unnormalized Density Sampling, Generative Online RL, Maximum-Entropy RL  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/](https://en.papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/)  
 
 ## TL;DR
 This paper introduces Score-Calibrated Flow (SCF), which trains a deterministic flow model to sample from unnormalized Boltzmann densities by enforcing a score-calibrated velocity fixed-point condition via stop-gradient regression on self-generated samples, matching or outperforming state-of-the-art generative online RL baselines while substantially cutting wall-clock training time.

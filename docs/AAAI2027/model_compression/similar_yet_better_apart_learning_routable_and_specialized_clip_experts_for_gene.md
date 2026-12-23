@@ -13,6 +13,9 @@ date: 2026-12-10
 content_hash: 8294bcdf30b91c22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -20,6 +23,7 @@ content_hash: 8294bcdf30b91c22
 **Code**: [https://github.com/qicheng04ruoguchai/MOSAIC-CLIP](https://github.com/qicheng04ruoguchai/MOSAIC-CLIP)  
 **Area**: Model Compression  
 **Keywords**: continual learning, CLIP, expert routing, low-rank adaptation  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/](https://en.papernotes.org/AAAI2027/model_compression/similar_yet_better_apart_learning_routable_and_specialized_clip_experts_for_gene/)  
 
 ## TL;DR
 

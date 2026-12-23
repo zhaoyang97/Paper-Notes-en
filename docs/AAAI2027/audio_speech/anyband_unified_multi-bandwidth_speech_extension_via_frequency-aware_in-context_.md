@@ -14,12 +14,16 @@ tags:
 content_hash: 7637d9a465015850
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyBand: Unified Multi-Bandwidth Speech Extension via Frequency-Aware In-Context Spectral Infilling
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2608.00572](https://arxiv.org/abs/2608.00572)  
 **Area**: Audio & Speech  
 **Keywords**: speech bandwidth extension, spectral infilling, conditional flow matching, frequency attention, curriculum learning  
+**Web**: [https://en.papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/](https://en.papernotes.org/AAAI2027/audio_speech/anyband_unified_multi-bandwidth_speech_extension_via_frequency-aware_in-context_/)  
 
 ## TL;DR
 

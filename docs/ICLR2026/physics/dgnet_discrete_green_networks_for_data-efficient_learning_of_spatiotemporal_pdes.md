@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5afdc97aa2857381
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/dgnet_discrete_green_networks_for_data-efficient_learning_of_spatiotemporal_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/dgnet_discrete_green_networks_for_data-efficient_learning_of_spatiotemporal_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # DGNet: Discrete Green Networks for Data-Efficient Learning of Spatiotemporal PDEs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01762](https://arxiv.org/abs/2603.01762)  
 **Code**: [Available](https://github.com/tanyingjie01/DGNet)  
 **Area**: Scientific Computing  
-**Keywords**: Neural PDE Solvers, Green's Function, Graph Neural Networks, Data-Efficient Learning, Spatiotemporal PDEs
+**Keywords**: Neural PDE Solvers, Green's Function, Graph Neural Networks, Data-Efficient Learning, Spatiotemporal PDEs  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/dgnet_discrete_green_networks_for_data-efficient_learning_of_spatiotemporal_pdes/](https://en.papernotes.org/ICLR2026/physics/dgnet_discrete_green_networks_for_data-efficient_learning_of_spatiotemporal_pdes/)  
 
 ## TL;DR
 

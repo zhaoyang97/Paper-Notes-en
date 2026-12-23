@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6a8a60db6518c2f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/structure-based_rna_design_by_step-wise_optimization_of_latent_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/structure-based_rna_design_by_step-wise_optimization_of_latent_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-based RNA Design by Step-wise Optimization of Latent Diffusion Model
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.19232](https://arxiv.org/abs/2601.19232)  
 **Code**: [Available](https://github.com/darkflash03/SOLD)  
 **Area**: Diffusion Models / RNA Inverse Folding / Reinforcement Learning
-**Keywords**: Latent Diffusion Model, RNA Inverse Folding, Reinforcement Learning, PPO, Step-wise Optimization, RNA-FM
+**Keywords**: Latent Diffusion Model, RNA Inverse Folding, Reinforcement Learning, PPO, Step-wise Optimization, RNA-FM  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/structure-based_rna_design_by_step-wise_optimization_of_latent_diffusion_model/](https://en.papernotes.org/AAAI2026/image_generation/structure-based_rna_design_by_step-wise_optimization_of_latent_diffusion_model/)  
 
 ## TL;DR
 

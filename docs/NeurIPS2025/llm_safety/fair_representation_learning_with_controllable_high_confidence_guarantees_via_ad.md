@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0b7a2e6fe17820e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Representation Learning with Controllable High Confidence Guarantees via Adversarial Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21017](https://arxiv.org/abs/2510.21017)  
 **Code**: [https://github.com/JamesLuoyh/FRG](https://github.com/JamesLuoyh/FRG)  
 **Area**: Safety  
-**Keywords**: fair representation learning, high-confidence guarantees, adversarial inference, statistical testing, demographic parity
+**Keywords**: fair representation learning, high-confidence guarantees, adversarial inference, statistical testing, demographic parity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/](https://en.papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/)  
 
 ## TL;DR
 This paper proposes FRG (Fair Representation learning with high-confidence Guarantees), the first fair representation learning framework that allows users to specify a fairness threshold $\varepsilon$ and confidence level $1-\delta$. By combining VAE-based candidate selection, adversarial inference that maximizes covariance, and a Student's t-test to construct a high-confidence upper bound, FRG guarantees that $\Delta_{DP} \leq \varepsilon$ holds with probability at least $1-\delta$ for **any** downstream model and task.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6693edf8248327f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Summarize User Information for Personalized RLHF (PLUS)
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6693edf8248327f4
 **Code**: Open source (based on OpenRLHF)  
 **Area**: LLM Alignment / Personalized RLHF  
 **Keywords**: Pluralistic alignment, personalized reward model, RLHF, user summary, PPO, co-adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/](https://en.papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/)  
 
 ## TL;DR
 PLUS utilizes RL (PPO) to train a "user summarizer" that compresses each user's preferences, characteristics, and conversation history into a **natural language summary** $z$. This summary conditions the reward model, and both components undergo online co-adaptation. This approach improves reward model accuracy by 11–77% relative to Bradley-Terry without assuming "identical preferences for all users."

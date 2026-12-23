@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f5148b48267b760
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aggregate vs. Personalized Judges in Business Idea Evaluation: Evidence from Expert Disagreement
 
 **Conference**: ACL 2026 Oral  
 **arXiv**: [2604.22517](https://arxiv.org/abs/2604.22517)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-as-a-Judge, Business idea evaluation, Expert disagreement, Personalized judging, Multi-dimensional scoring
+**Keywords**: LLM-as-a-Judge, Business idea evaluation, Expert disagreement, Personalized judging, Multi-dimensional scoring  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/](https://en.papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/)  
 
 ## TL;DR
 Addressing the reality of systematic expert disagreement in business idea evaluation, this work constructs the PBIG-DATA dataset containing 3,000 individual expert ratings. It empirically demonstrates that "personalized judges" (conditioned on a target reviewer's history) align better with expert behavior than "aggregate judges" (conditioned on mixed reviewer histories), challenging the common assumption of using pooled labels as the sole ground truth.

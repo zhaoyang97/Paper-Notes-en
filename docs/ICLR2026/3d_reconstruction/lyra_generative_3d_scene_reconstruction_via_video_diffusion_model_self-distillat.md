@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b21e1b17216ab61e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b21e1b17216ab61e
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Video Diffusion Models, Self-distillation, Feed-forward 3D Reconstruction, 4D Scene Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/](https://en.papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/)  
 
 ## TL;DR
 Lyra employs a camera-controllable video diffusion model as a "teacher" and uses its RGB decoding branch to supervise a newly added 3DGS decoding "student." It achieves feed-forward generation of explicit 3D (and even 4D) Gaussian scenes from a single image or video using only synthetic video self-distillation, without requiring any real-world multi-view data.

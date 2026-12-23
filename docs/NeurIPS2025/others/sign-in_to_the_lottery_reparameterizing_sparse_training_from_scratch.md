@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: aefff7bb2dd82212
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/sign-in_to_the_lottery_reparameterizing_sparse_training_from_scratch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/sign-in_to_the_lottery_reparameterizing_sparse_training_from_scratch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sign-In to the Lottery: Reparameterized Sparse Training from Scratch
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.12801](https://arxiv.org/abs/2504.12801)  
 **Code**: None  
 **Area**: Other
-**Keywords**: sparse training, lottery ticket hypothesis, sign flipping, reparameterization, pruning at initialization
+**Keywords**: sparse training, lottery ticket hypothesis, sign flipping, reparameterization, pruning at initialization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/sign-in_to_the_lottery_reparameterizing_sparse_training_from_scratch/](https://en.papernotes.org/NeurIPS2025/others/sign-in_to_the_lottery_reparameterizing_sparse_training_from_scratch/)  
 
 ## TL;DR
 This paper identifies the root cause of poor performance in pruning-at-initialization (PaI) sparse training as the inability to learn correct parameter signs as dense-to-sparse methods do. To address this, the authors propose Sign-In reparameterization ($\theta = m \odot w$), which introduces an internal degree of freedom to facilitate sign flipping. The approach is theoretically shown to resolve a class of sign-flipping scenarios complementary to those addressed by overparameterization, and empirically yields substantial improvements in sparse-from-scratch training.

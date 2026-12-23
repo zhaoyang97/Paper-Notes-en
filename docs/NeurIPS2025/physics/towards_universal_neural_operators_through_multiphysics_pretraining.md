@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3c3e3b69d14c0f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/towards_universal_neural_operators_through_multiphysics_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/towards_universal_neural_operators_through_multiphysics_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Universal Neural Operators through Multiphysics Pretraining
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10829](https://arxiv.org/abs/2511.10829)  
 **Code**: To be confirmed  
 **Area**: Scientific Computing / Neural Operators
-**Keywords**: neural operator, transfer learning, PDE, multiphysics, foundation model
+**Keywords**: neural operator, transfer learning, PDE, multiphysics, foundation model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/towards_universal_neural_operators_through_multiphysics_pretraining/](https://en.papernotes.org/NeurIPS2025/physics/towards_universal_neural_operators_through_multiphysics_pretraining/)  
 
 ## TL;DR
 

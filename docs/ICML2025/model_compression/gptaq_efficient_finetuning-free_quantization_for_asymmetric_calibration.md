@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e70e3f6a6a72e92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPTAQ: Efficient Finetuning-Free Quantization for Asymmetric Calibration
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.02692](https://arxiv.org/abs/2504.02692)  
 **Code**: [https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ](https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ)  
 **Area**: Model Compression / Quantization  
-**Keywords**: Post-Training Quantization, Asymmetric Calibration, Optimal Brain Compression, GPTQ Improvement, Low-bit Quantization
+**Keywords**: Post-Training Quantization, Asymmetric Calibration, Optimal Brain Compression, GPTQ Improvement, Low-bit Quantization  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/](https://en.papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/)  
 
 ## TL;DR
 GPTAQ proposes a tuning-free quantization method featuring asymmetric calibration. By aligning the output of quantized layers with the exact output of the full-precision model (instead of just the current layer's output) and deriving a closed-form solution based on the Optimal Brain Compression (OBC) framework to jointly minimize both quantization and cumulative asymmetric errors, GPTAQ significantly improves the performance of GPTQ in low-bit quantization while adding only about 20 lines of code.

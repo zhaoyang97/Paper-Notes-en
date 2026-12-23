@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 747a3767a8ed33e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/iclr_inter-chrominance_and_luminance_interaction_for_natural_color_restoration_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/iclr_inter-chrominance_and_luminance_interaction_for_natural_color_restoration_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICLR: Inter-Chrominance and Luminance Interaction for Natural Color Restoration in Low-Light Image Enhancement
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13607](https://arxiv.org/abs/2511.13607)  
 **Code**: N/A  
 **Area**: Image Restoration / Low-Light Enhancement
-**Keywords**: Low-light image enhancement, HVI color space, chrominance-luminance interaction, covariance correction loss, attention fusion
+**Keywords**: Low-light image enhancement, HVI color space, chrominance-luminance interaction, covariance correction loss, attention fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/iclr_inter-chrominance_and_luminance_interaction_for_natural_color_restoration_i/](https://en.papernotes.org/AAAI2026/image_restoration/iclr_inter-chrominance_and_luminance_interaction_for_natural_color_restoration_i/)  
 
 ## TL;DR
 Targeting two overlooked statistical distribution issues in the HVI color space — large distribution discrepancy between chrominance and luminance branches leading to insufficient complementary feature extraction, and weak inter-chrominance correlation causing gradient conflicts — this paper proposes the ICLR framework. It introduces a Dual-stream Interaction Enhancement Module (DIEM) and a Covariance Correction Loss (CCL) to address these issues from the perspectives of fusion enhancement and statistical distribution optimization, respectively, achieving state-of-the-art performance on the LOL benchmark series.

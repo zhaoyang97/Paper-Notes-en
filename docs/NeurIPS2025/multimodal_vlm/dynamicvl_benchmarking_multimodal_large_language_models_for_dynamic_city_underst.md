@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2145582b329f3df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dynamicvl_benchmarking_multimodal_large_language_models_for_dynamic_city_underst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dynamicvl_benchmarking_multimodal_large_language_models_for_dynamic_city_underst/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynamicVL: Benchmarking MLLMs for Dynamic City Understanding
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.21076](https://arxiv.org/abs/2505.21076)  
 **Code**: [GitHub](https://github.com/weihao1115/dynamicvl)  
 **Area**: Multimodal VLM  
-**Keywords**: Remote sensing imagery, urban dynamic understanding, multi-temporal analysis, vision-language benchmark, change detection
+**Keywords**: Remote sensing imagery, urban dynamic understanding, multi-temporal analysis, vision-language benchmark, change detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dynamicvl_benchmarking_multimodal_large_language_models_for_dynamic_city_underst/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dynamicvl_benchmarking_multimodal_large_language_models_for_dynamic_city_underst/)  
 
 ## TL;DR
 

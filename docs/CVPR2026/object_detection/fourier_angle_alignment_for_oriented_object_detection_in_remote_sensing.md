@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf5a627d51b711ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/fourier_angle_alignment_for_oriented_object_detection_in_remote_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/fourier_angle_alignment_for_oriented_object_detection_in_remote_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fourier Angle Alignment for Oriented Object Detection in Remote Sensing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23790](https://arxiv.org/abs/2602.23790)  
 **Code**: [https://github.com/gcy0423/Fourier-Angle-Alignment](https://github.com/gcy0423/Fourier-Angle-Alignment)  
 **Area**: Object Detection  
-**Keywords**: Oriented Object Detection, Fourier Rotation Equivariance, Frequency Domain Orientation Estimation, Feature Fusion, Remote Sensing
+**Keywords**: Oriented Object Detection, Fourier Rotation Equivariance, Frequency Domain Orientation Estimation, Feature Fusion, Remote Sensing  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/fourier_angle_alignment_for_oriented_object_detection_in_remote_sensing/](https://en.papernotes.org/CVPR2026/object_detection/fourier_angle_alignment_for_oriented_object_detection_in_remote_sensing/)  
 
 ## TL;DR
 

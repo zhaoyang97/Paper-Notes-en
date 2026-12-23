@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: e684c4954ef87ea5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small-Scale Experiments: Are We There Yet?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.11859](https://arxiv.org/abs/2608.11859)  
 **OpenReview**: [https://openreview.net/forum?id=hAZxes7EMV](https://openreview.net/forum?id=hAZxes7EMV)  
 **Area**: Pretraining  
-**Keywords**: Scaling Laws, Hyperparameter Tuning, Small-Scale Experiments, Noisy Quadratic Limit, Pretraining
+**Keywords**: Scaling Laws, Hyperparameter Tuning, Small-Scale Experiments, Noisy Quadratic Limit, Pretraining  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/](https://en.papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/)  
 
 ## TL;DR
 This paper traces the notorious unreliability of small-scale language model scaling laws to under-tuned hyperparameters rather than an absence of small-scale regularity, showing that hyperparameter sensitivity fades and effective dimensionality drops toward one as models grow; building on this geometry, the authors propose a diagnostic small-scale experimental methodology and a closed-form compute-optimal tuning allocation rule that recovers Pre-Norm's advantage over Post-Norm using only 4M–134M models.

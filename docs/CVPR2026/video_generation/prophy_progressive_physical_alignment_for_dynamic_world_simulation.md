@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a529e803dc273d47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProPhy: Progressive Physical Alignment for Dynamic World Simulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ProPhy_Progressive_Physical_Alignment_for_Dynamic_World_Simulation_CVPR_2026_paper.html)  
 **Code**: None (Project Page: https://zijunwa.github.io/prophy/ )  
 **Area**: Video Generation / World Models  
-**Keywords**: Physics-aware video generation, World simulator, Mixture of Physical Experts, Token-level alignment, VLM distillation
+**Keywords**: Physics-aware video generation, World simulator, Mixture of Physical Experts, Token-level alignment, VLM distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/](https://en.papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/)  
 
 ## TL;DR
 ProPhy attaches a "physical branch" to video diffusion models, utilizing a two-stage Mixture of Physical Experts (video-level semantic experts + token-level refinement experts) to progressively inject physical priors from text into specific spatial regions. By distilling fine-grained alignment targets from VLM attention maps, it ensures generated videos adhere better to physical laws in complex dynamic scenes such as combustion, collision, and fluids.

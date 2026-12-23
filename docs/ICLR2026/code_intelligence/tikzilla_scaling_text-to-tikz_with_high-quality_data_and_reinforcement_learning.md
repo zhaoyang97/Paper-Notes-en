@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 927ebc9a185bb085
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement Learning
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 927ebc9a185bb085
 **Code**: https://huggingface.co/collections/nllg/tikzilla  
 **Area**: Code Generation / Scientific Graphics Generation  
 **Keywords**: Text-to-TikZ, Code Generation, Scientific Graphics, Reinforcement Learning, Inverse Graphics Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/](https://en.papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/)  
 
 ## TL;DR
 TikZilla surpasses GPT-4o in Text-to-TikZ scientific graphics generation and exceeds GPT-5 on automatic metrics by constructing the million-scale high-quality TikZ dataset DaTikZ-V4 and further training small Qwen models using GRPO with an inverse graphics image encoder-based reward after SFT. This significantly improves compilation rates and graphical semantic alignment.

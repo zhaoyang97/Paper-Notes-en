@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7a69896a918edba4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Up, Speeding Up: A Benchmark of Speculative Decoding for Efficient LLM Test-Time Scaling
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7a69896a918edba4
 **Code**: https://github.com/sunshy-1/SpecTTS-Bench (Available)  
 **Area**: LLM Efficiency / Speculative Decoding / Test-Time Scaling  
 **Keywords**: Speculative Decoding, Test-Time Scaling, N-gram, Best-of-N, Multi-round Thinking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/)  
 
 ## TL;DR
 This paper constructs the first benchmark specifically for evaluating "speculative decoding for accelerating LLM test-time scaling." By comparing 9 speculative decoding methods under a unified protocol across Best-of-N (BoN) and multi-round thinking paradigms, the study finds that reasoning trajectories in test-time scaling are highly redundant. Consequently, simple N-gram-based methods (particularly SAM) can approach or even outperform the training-based EAGLE-3, while hybrid methods combining both achieve the highest overall speedup.

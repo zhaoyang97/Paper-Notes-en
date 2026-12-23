@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b276e8304040ed5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/deliberative_searcher_improving_llm_reliability_via_reinforcement_learning_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/deliberative_searcher_improving_llm_reliability_via_reinforcement_learning_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deliberative Searcher: Improving LLM Reliability via Reinforcement Learning with Constraints
 
 **Conference**: ACL 2026  
 **arXiv**: [2507.16727](https://arxiv.org/abs/2507.16727)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Confidence Calibration, Search-Augmented LLM, Constrained RL, Reliability, Inference Efficiency
+**Keywords**: Confidence Calibration, Search-Augmented LLM, Constrained RL, Reliability, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/deliberative_searcher_improving_llm_reliability_via_reinforcement_learning_with_/](https://en.papernotes.org/ACL2026/reinforcement_learning/deliberative_searcher_improving_llm_reliability_via_reinforcement_learning_with_/)  
 
 ## TL;DR
 

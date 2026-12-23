@@ -14,13 +14,17 @@ tags:
 content_hash: cf8e8754fc177ce6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASCOT: Multi-Agent Socio-Collaborative Companion Systems
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.878/)  
 **Code**: [https://github.com/hello-diana/MASCOT](https://github.com/hello-diana/MASCOT)  
 **Area**: Social Computing  
-**Keywords**: multi-agent systems, socio-collaborative companions, persona collapse, bi-level optimization, RLAIF
+**Keywords**: multi-agent systems, socio-collaborative companions, persona collapse, bi-level optimization, RLAIF  
+**Web**: [https://en.papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/](https://en.papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/)  
 
 ## TL;DR
 To overcome persona collapse and social sycophancy in AI companionship, MASCOT proposes a bi-level optimization framework decoupling individual persona alignment via RLAIF from collective dialogue optimization via a director policy, achieving superior role consistency and non-redundant collaborative support.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f91e65d19be5333
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/multi-modal_assistance_for_unsupervised_domain_adaptation_on_point_cloud_3d_obje/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/multi-modal_assistance_for_unsupervised_domain_adaptation_on_point_cloud_3d_obje/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Modal Assistance for Unsupervised Domain Adaptation on Point Cloud 3D Object Detection
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.07966](https://arxiv.org/abs/2511.07966)  
 **Code**: [github.com/liangp/MMAssist](https://github.com/liangp/MMAssist)  
 **Area**: Autonomous Driving  
-**Keywords**: Unsupervised Domain Adaptation, 3D Object Detection, Multi-Modal Fusion, Point Cloud, Pseudo-Labeling
+**Keywords**: Unsupervised Domain Adaptation, 3D Object Detection, Multi-Modal Fusion, Point Cloud, Pseudo-Labeling  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/multi-modal_assistance_for_unsupervised_domain_adaptation_on_point_cloud_3d_obje/](https://en.papernotes.org/AAAI2026/autonomous_driving/multi-modal_assistance_for_unsupervised_domain_adaptation_on_point_cloud_3d_obje/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 52cc28a6e1255c82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/training-free_mixed-resolution_latent_upsampling_for_spatially_accelerated_diffu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/training-free_mixed-resolution_latent_upsampling_for_spatially_accelerated_diffu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Training-free_Mixed_Resolution_Latent_Upsampling_for_Spatially_Accelerated_Diffusion_Transformers_CVPR_2026_paper.html)  
 **Area**: Diffusion Models / Image Generation Acceleration  
-**Keywords**: Diffusion Transformer, Spatial Acceleration, Latent Upsampling, Mixed-Resolution, Training-free
+**Keywords**: Diffusion Transformer, Spatial Acceleration, Latent Upsampling, Mixed-Resolution, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/training-free_mixed-resolution_latent_upsampling_for_spatially_accelerated_diffu/](https://en.papernotes.org/CVPR2026/image_generation/training-free_mixed-resolution_latent_upsampling_for_spatially_accelerated_diffu/)  
 
 ## TL;DR
 To address the slow inference of Diffusion Transformers (DiT), this paper proposes RALU (Region-Adaptive Latent Upsampling), a training-free method. It performs initial denoising in a low-resolution latent space (1/4 tokens), applies early upsampling only to edge-prone regions, and uses NT-Matching to realign deviated noise and timestep distributions. It achieves a 7.0× speedup on FLUX, reaching up to 15.9× when combined with temporal acceleration and distillation, while maintaining nearly original image quality.

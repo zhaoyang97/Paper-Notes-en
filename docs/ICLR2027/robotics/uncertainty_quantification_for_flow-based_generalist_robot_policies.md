@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: b9a089b24a4710f2
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/uncertainty_quantification_for_flow-based_generalist_robot_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/uncertainty_quantification_for_flow-based_generalist_robot_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty Quantification for Flow-Based Generalist Robot Policies
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.18043](https://arxiv.org/abs/2606.18043)  
 **OpenReview**: [https://openreview.net/forum?id=qzknNfSf8U](https://openreview.net/forum?id=qzknNfSf8U)  
 **Area**: Robotics  
-**Keywords**: Flow Matching, Generalist Robot Policies, Epistemic Uncertainty Quantification, Active Fine-Tuning, Failure Detection
+**Keywords**: Flow Matching, Generalist Robot Policies, Epistemic Uncertainty Quantification, Active Fine-Tuning, Failure Detection  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/uncertainty_quantification_for_flow-based_generalist_robot_policies/](https://en.papernotes.org/ICLR2027/robotics/uncertainty_quantification_for_flow-based_generalist_robot_policies/)  
 
 ## TL;DR
 This paper derives Velocity-Field Disagreement (VFD) from an exact velocity-field expression for the KL divergence between flow-matching models and builds SAVE for uncertainty-guided active multitask fine-tuning, improving runtime failure detection accuracy by 8 pp and lifting real-world multitask success from 39% to 47% under a fixed demonstration budget.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a81d37b004e0365
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Memory Capability in Continuous Lifelog Scenario
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11182](https://arxiv.org/abs/2604.11182)  
 **Code**: [https://github.com/RayNeo-AI-2025/LifeDialBench](https://github.com/RayNeo-AI-2025/LifeDialBench)  
 **Area**: LLM Evaluation  
-**Keywords**: Lifelog Memory, Online Evaluation, Wearable Devices, RAG Baseline, Long-term Dialogue
+**Keywords**: Lifelog Memory, Online Evaluation, Wearable Devices, RAG Baseline, Long-term Dialogue  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/)  
 
 ## TL;DR
 This paper introduces LifeDialBench, a benchmark for evaluating memory capabilities in continuous lifelog scenarios (comprising EgoMem with 7 days of real data and LifeMem with 1 year of simulated data). It introduces an online evaluation protocol to ensure temporal causality and counter-intuitively finds that simple RAG baselines consistently outperform complex memory systems.

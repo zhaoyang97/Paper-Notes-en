@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2da7fdce667155db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/self-reinforcing_controllable_synthesis_of_rare_relational_data_via_bayesian_cal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/self-reinforcing_controllable_synthesis_of_rare_relational_data_via_bayesian_cal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Reinforcing Controllable Synthesis of Rare Relational Data via Bayesian Calibration
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.16817](https://arxiv.org/abs/2604.16817)  
 **Code**: [GitHub](https://github.com/cszhangLMU/RDDG)  
 **Area**: LLM Reasoning / Tabular Data Generation  
-**Keywords**: Tabular Data Synthesis, Imbalanced Classification, Self-Reinforcing Feedback, Bayesian Calibration, In-Context Learning
+**Keywords**: Tabular Data Synthesis, Imbalanced Classification, Self-Reinforcing Feedback, Bayesian Calibration, In-Context Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/self-reinforcing_controllable_synthesis_of_rare_relational_data_via_bayesian_cal/](https://en.papernotes.org/ACL2026/llm_reasoning/self-reinforcing_controllable_synthesis_of_rare_relational_data_via_bayesian_cal/)  
 
 ## TL;DR
 

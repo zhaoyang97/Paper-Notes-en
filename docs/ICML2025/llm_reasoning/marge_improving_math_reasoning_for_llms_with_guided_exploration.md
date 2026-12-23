@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e9da6bc6da3c63f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARGE: Improving Math Reasoning for LLMs with Guided Exploration
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.12500](https://arxiv.org/abs/2505.12500)  
 **Code**: [https://github.com/georgao35/MARGE](https://github.com/georgao35/MARGE)  
 **Area**: LLM Reasoning / Mathematical Reasoning  
-**Keywords**: Mathematical Reasoning, Guided Exploration, Intermediate States, Credit Assignment, Self-Generated Data
+**Keywords**: Mathematical Reasoning, Guided Exploration, Intermediate States, Credit Assignment, Self-Generated Data  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/](https://en.papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/)  
 
 ## TL;DR
 MARGE proposes a "hit-guided exploration" approach to enhance the mathematical reasoning capabilities of LLMs. By systematically exploring the intermediate reasoning states in self-generated solutions, it achieves thorough exploration and better credit assignment without requiring external annotations or additional value models, simultaneously improving single-attempt accuracy and exploration diversity.

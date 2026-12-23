@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fa247bca0e1f605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/) for clean math rendering, diagrams, and cross-venue search.
+
 # IGU-LoRA: Adaptive Rank Allocation via Integrated Gradients and Uncertainty-Aware Scoring
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MnToYQx9My](https://openreview.net/forum?id=MnToYQx9My)  
 **Code**: https://github.com/withyou12/igulora.git  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
-**Keywords**: LoRA, Adaptive Rank Allocation, Integrated Gradients, Uncertainty-Aware, PEFT
+**Keywords**: LoRA, Adaptive Rank Allocation, Integrated Gradients, Uncertainty-Aware, PEFT  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/](https://en.papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/)  
 
 ## TL;DR
 To address the instability of rank allocation in AdaLoRA caused by scoring with instantaneous gradients, IGU-LoRA introduces "Integrated Gradients" into the parameter space to measure the importance of each singular value direction. It then calculates a signal-to-noise ratio (SNR) style uncertainty-aware score using EMA smoothing and deviation tracking to guide pruning, consistently exceeding LoRA / AdaLoRA / DoRA under the same parameter budget.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3db6822fbfa9e367
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/dynaguide_steering_diffusion_polices_with_active_dynamic_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/dynaguide_steering_diffusion_polices_with_active_dynamic_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaGuide: Steering Diffusion Policies with Active Dynamic Guidance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.13922](https://arxiv.org/abs/2506.13922)  
 **Code**: [dynaguide.github.io](https://dynaguide.github.io)  
 **Area**: Image Restoration
-**Keywords**: Diffusion Policy, Classifier Guidance, Latent Dynamics Model, DinoV2, Robot Manipulation
+**Keywords**: Diffusion Policy, Classifier Guidance, Latent Dynamics Model, DinoV2, Robot Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/dynaguide_steering_diffusion_polices_with_active_dynamic_guidance/](https://en.papernotes.org/NeurIPS2025/image_restoration/dynaguide_steering_diffusion_polices_with_active_dynamic_guidance/)  
 
 ## TL;DR
 

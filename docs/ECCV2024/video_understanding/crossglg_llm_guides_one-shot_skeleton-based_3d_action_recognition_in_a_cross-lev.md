@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e6a343170ca471a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossGLG: LLM Guides One-Shot Skeleton-Based 3D Action Recognition in a Cross-Level Manner
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.10082](https://arxiv.org/abs/2403.10082)  
 **Code**: Yes  
 **Area**: Video Understanding  
-**Keywords**: Skeleton-based Action Recognition, One-Shot Learning, Large Language Model, Cross-Modal Guidance, Global-Local-Global
+**Keywords**: Skeleton-based Action Recognition, One-Shot Learning, Large Language Model, Cross-Modal Guidance, Global-Local-Global  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/](https://en.papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/)  
 
 ## TL;DR
 

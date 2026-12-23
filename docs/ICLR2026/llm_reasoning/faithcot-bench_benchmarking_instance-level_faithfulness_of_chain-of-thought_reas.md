@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a256a0abdfff8234
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/faithcot-bench_benchmarking_instance-level_faithfulness_of_chain-of-thought_reas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/faithcot-bench_benchmarking_instance-level_faithfulness_of_chain-of-thought_reas/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaithCoT-Bench: Benchmarking Instance-Level Faithfulness of Chain-of-Thought Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a256a0abdfff8234
 **Code**: [https://github.com/se7esx/FaithCoT-BENCH](https://github.com/se7esx/FaithCoT-BENCH)  
 **Area**: LLM Reasoning / Interpretability / Benchmark  
 **Keywords**: Chain-of-Thought, CoT Faithfulness, Instance-level Detection, Expert-annotated Dataset, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/faithcot-bench_benchmarking_instance-level_faithfulness_of_chain-of-thought_reas/](https://en.papernotes.org/ICLR2026/llm_reasoning/faithcot-bench_benchmarking_instance-level_faithfulness_of_chain-of-thought_reas/)  
 
 ## TL;DR
 This paper proposes FaithCoT-Bench—the first unified benchmark for **instance-level CoT unfaithfulness detection**. It formalizes the question of "whether a specific reasoning chain accurately reflects the model's internal decision-making" as a binary classification problem, supported by the FINE-CoT dataset containing 1,000+ expert-annotated trajectories, and systematically evaluates 11 detection methods.

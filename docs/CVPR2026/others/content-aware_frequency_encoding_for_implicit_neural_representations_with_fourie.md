@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c996aad958b4a3fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/content-aware_frequency_encoding_for_implicit_neural_representations_with_fourie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/content-aware_frequency_encoding_for_implicit_neural_representations_with_fourie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Content-Aware Frequency Encoding for Implicit Neural Representations with Fourier-Chebyshev Features
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ke_Content-Aware_Frequency_Encoding_for_Implicit_Neural_Representations_with_Fourier-Chebyshev_Features_CVPR_2026_paper.html)  
 **Code**: https://github.com/JunboKe0619/CAFE  
 **Area**: Others  
-**Keywords**: Implicit Neural Representations, Spectral Bias, Fourier Features, Chebyshev Polynomials, Frequency Encoding
+**Keywords**: Implicit Neural Representations, Spectral Bias, Fourier Features, Chebyshev Polynomials, Frequency Encoding  
+**Web**: [https://en.papernotes.org/CVPR2026/others/content-aware_frequency_encoding_for_implicit_neural_representations_with_fourie/](https://en.papernotes.org/CVPR2026/others/content-aware_frequency_encoding_for_implicit_neural_representations_with_fourie/)  
 
 ## TL;DR
 To address the inefficiency where Implicit Neural Representations (INRs) use fixed Fourier bases and force the MLP to "synthesize" target frequencies, this paper proposes CAFE. By passing Fourier features through multiple parallel linear layers followed by Hadamard products for frequency multiplication, the representable frequency set is expanded exponentially from $M$ fixed bases to $O(MN3^{N-1})$, using learnable weights to select task-relevant frequencies. Supplemented by Chebyshev features for low-frequency stability (CAFE+), the method consistently outperforms baselines like SIREN, FINER, and SL2A on image fitting, 3D shapes, and NeRF (with image fitting PSNR improving by up to ~5 dB).

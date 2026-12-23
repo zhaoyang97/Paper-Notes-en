@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab6ba62adc94bf31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/) for clean math rendering, diagrams, and cross-venue search.
+
 # $f$-Divergence Regularized RLHF: Two Tales of Sampling and Unified Analyses
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.06977](https://arxiv.org/abs/2605.06977)  
 **Code**: None (Theoretical paper)  
 **Area**: RLHF Alignment / Online Learning / Theory  
-**Keywords**: $f$-divergence, optimism, derivative-as-uncertainty, regret bound, contextual bandit
+**Keywords**: $f$-divergence, optimism, derivative-as-uncertainty, regret bound, contextual bandit  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/](https://en.papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/)  
 
 ## TL;DR
 This paper establishes the first $O(\log T)$ regret and $O(1/T)$ suboptimality gap upper bounds for online RLHF under **general $f$-divergence regularization**. It proposes two sampling strategies: (1) optimism in the face of uncertainty using bonus terms; and (2) a novel **"derivative-as-uncertainty"** perspective, where $f'$ serves as an uncertainty signal to design derivative-based sampling without explicitly estimating confidence bounds in each round.

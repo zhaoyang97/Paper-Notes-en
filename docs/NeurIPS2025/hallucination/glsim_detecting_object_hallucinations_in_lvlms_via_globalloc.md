@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 70709887033c5a04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/) for clean math rendering, diagrams, and cross-venue search.
+
 # GLSim: Detecting Object Hallucinations in LVLMs via Global-Local Similarity
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2508.19972](https://arxiv.org/abs/2508.19972)  
 **Code**: [https://github.com/deeplearning-wisc/glsim](https://github.com/deeplearning-wisc/glsim)  
 **Area**: Hallucination Detection  
-**Keywords**: object hallucination, hallucination detection, global-local similarity, visual logit lens, training-free
+**Keywords**: object hallucination, hallucination detection, global-local similarity, visual logit lens, training-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/](https://en.papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/)  
 
 ## TL;DR
 GLSim is a training-free object hallucination detection method for LVLMs that combines a global scene similarity score (cosine similarity between the object token and the last instruction token) and a local visual grounding similarity score (cosine similarity between the object token and the Top-K image patch embeddings localized via Visual Logit Lens). It achieves 83.7% AUROC on MSCOCO, surpassing SVAR by 9% and Internal Confidence by 10.8%.

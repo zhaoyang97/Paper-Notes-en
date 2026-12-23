@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ad35053b7498be0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/vessa_video-based_object-centric_self-supervised_adaptation_for_visual_foundatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/vessa_video-based_object-centric_self-supervised_adaptation_for_visual_foundatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # VESSA: Video-based objEct-centric Self-Supervised Adaptation for Visual Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20994](https://arxiv.org/abs/2510.20994)  
 **Code**: [GitHub](https://github.com/jesimonbarreto/VESSA)  
 **Area**: Model Compression
-**Keywords**: Visual Foundation Models, Self-Supervised Fine-Tuning, Video Adaptation, Self-Distillation, LoRA
+**Keywords**: Visual Foundation Models, Self-Supervised Fine-Tuning, Video Adaptation, Self-Distillation, LoRA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/vessa_video-based_object-centric_self-supervised_adaptation_for_visual_foundatio/](https://en.papernotes.org/NeurIPS2025/model_compression/vessa_video-based_object-centric_self-supervised_adaptation_for_visual_foundatio/)  
 
 ## TL;DR
 

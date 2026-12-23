@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 310a8157b2215cb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/reinforcement_learning/calf_communication_aware_distributed_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/reinforcement_learning/calf_communication_aware_distributed_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # CALF: Communication-Aware Learning Framework for Distributed Reinforcement Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12543](https://arxiv.org/abs/2603.12543)  
 **Code**: Yes (released with paper)  
 **Area**: Reinforcement Learning / Distributed Systems  
-**Keywords**: Distributed RL, network-aware training, sim-to-real, latency robustness, edge deployment
+**Keywords**: Distributed RL, network-aware training, sim-to-real, latency robustness, edge deployment  
+**Web**: [https://en.papernotes.org/CVPR2025/reinforcement_learning/calf_communication_aware_distributed_rl/](https://en.papernotes.org/CVPR2025/reinforcement_learning/calf_communication_aware_distributed_rl/)  
 
 ## TL;DR
 

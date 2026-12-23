@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8d72f36ea9fe875
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-Sliced Wasserstein Distance: A Geometric Perspective
 
 **Conference**: ICML2025  
 **arXiv**: [2406.13725](https://arxiv.org/abs/2406.13725)  
 **Code**: [GitHub](https://github.com/mint-vu/TSW-SL)  
 **Area**: Image Generation  
-**Keywords**: Sliced Wasserstein, Tree Metric, Radon Transform, Optimal Transport, Generative Models
+**Keywords**: Sliced Wasserstein, Tree Metric, Radon Transform, Optimal Transport, Generative Models  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/](https://en.papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/)  
 
 ## TL;DR
 

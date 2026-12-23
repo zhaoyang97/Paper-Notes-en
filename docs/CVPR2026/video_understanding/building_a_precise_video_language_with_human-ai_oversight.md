@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a836982b2b7d790
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building a Precise Video Language with Human-AI Oversight
 
 **Conference**: CVPR 2026 (Highlight)  
 **arXiv**: [2604.21718](https://arxiv.org/abs/2604.21718)  
 **Code**: https://linzhiqiu.github.io/papers/chai/ (Project page, including data and models)  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Video Captioning, Scalable Oversight, Human-AI Collaborative Annotation, Critique Feedback, Post-training
+**Keywords**: Video Captioning, Scalable Oversight, Human-AI Collaborative Annotation, Critique Feedback, Post-training  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/](https://en.papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/)  
 
 ## TL;DR
 Addressing the long-standing issues of video captioning—"lack of specifications, lack of oversight, and model hallucinations"—this work defines "what should be described" via a **structured specification (5 dimensions + 200+ visual primitives)**. It introduces **CHAI (Critique-based Human-AI Oversight)**, where the model generates a pre-caption, humans provide only "critiques" to pinpoint errors, and the model revises the text into a post-caption, naturally producing (pre-caption, critique, post-caption) triples. By using these preference and critique signals for SFT/DPO post-training, the open-source Qwen3-VL-8B outperforms Gemini-3.1-Pro across captioning, reward modeling, and critique generation. It further enhances Wan2.2 text-to-video generation in following 400-word long prompts.

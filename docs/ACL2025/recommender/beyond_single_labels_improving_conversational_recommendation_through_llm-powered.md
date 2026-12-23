@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc21b6e57801f0f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/recommender/beyond_single_labels_improving_conversational_recommendation_through_llm-powered/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/recommender/beyond_single_labels_improving_conversational_recommendation_through_llm-powered/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Single Labels: Improving Conversational Recommendation through LLM-Powered Data Augmentation
 
 **Conference**: ACL 2025  
 **arXiv**: [2508.05657](https://arxiv.org/abs/2508.05657)  
 **Code**: [github.com/xu1110/FNSCRS](https://github.com/xu1110/FNSCRS)  
 **Area**: Recommendation Systems  
-**Keywords**: Conversational Recommender Systems, Data Augmentation, False Negative Problem, Large Language Models, Two-Stage Training
+**Keywords**: Conversational Recommender Systems, Data Augmentation, False Negative Problem, Large Language Models, Two-Stage Training  
+**Web**: [https://en.papernotes.org/ACL2025/recommender/beyond_single_labels_improving_conversational_recommendation_through_llm-powered/](https://en.papernotes.org/ACL2025/recommender/beyond_single_labels_improving_conversational_recommendation_through_llm-powered/)  
 
 ## TL;DR
 

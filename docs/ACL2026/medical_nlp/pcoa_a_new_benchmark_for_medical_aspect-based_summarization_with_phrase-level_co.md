@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71dc3194aed65390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCoA: A New Benchmark for Medical Aspect-Based Summarization With Phrase-Level Context Attribution
 
 **Conference**: ACL2026  
 **arXiv**: [2601.03418](https://arxiv.org/abs/2601.03418)  
 **Code**: https://github.com/chubohao/PCoA  
 **Area**: Medical NLP / Medical Summarization / Attributable Generation  
-**Keywords**: Medical Aspect-Based Summarization, Phrase-Level Attribution, RCT Summarization, Verifiable Summarization, LLM Evaluation
+**Keywords**: Medical Aspect-Based Summarization, Phrase-Level Attribution, RCT Summarization, Verifiable Summarization, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/](https://en.papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/)  
 
 ## TL;DR
 PCoA constructs a medical aspect-based summarization benchmark for Randomized Controlled Trial (RCT) abstracts, aligning each aspect summary with both supporting sentences and contributory phrases, and utilizes a three-tier metric system (claim, citation, and phrase) to evaluate LLM capabilities in verifiable medical summarization.

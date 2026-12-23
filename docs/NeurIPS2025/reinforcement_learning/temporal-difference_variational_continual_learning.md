@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1618fc58b18fc4ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/temporal-difference_variational_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/temporal-difference_variational_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal-Difference Variational Continual Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.07812](https://arxiv.org/abs/2410.07812)  
 **Code**: [https://github.com/luckeciano/TD-VCL](https://github.com/luckeciano/TD-VCL)  
 **Area**: Reinforcement Learning / Continual Learning
-**Keywords**: Continual Learning, Variational Inference, Temporal Difference, Catastrophic Forgetting, Bayesian Learning
+**Keywords**: Continual Learning, Variational Inference, Temporal Difference, Catastrophic Forgetting, Bayesian Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/temporal-difference_variational_continual_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/temporal-difference_variational_continual_learning/)  
 
 ## TL;DR
 

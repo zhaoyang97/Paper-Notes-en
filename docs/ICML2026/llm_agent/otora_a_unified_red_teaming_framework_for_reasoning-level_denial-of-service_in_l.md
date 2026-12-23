@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3ceb975c70c5c648
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # OTora: A Unified Red Teaming Framework for Reasoning-Level Denial-of-Service in LLM Agents
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3ceb975c70c5c648
 **Code**: https://github.com/llm2409/OTora  
 **Area**: LLM Agent Security / Red Teaming  
 **Keywords**: Reasoning-Level DoS, Red Teaming, Tool Call Hijacking, Reasoning Payload Optimization, ICL Genetic Search  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/](https://en.papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/)  
 
 ## TL;DR
 OTora proposes a novel attack paradigm called Reasoning-Level Denial-of-Service (R-DoS): without compromising task correctness, it employs a two-stage red teaming pipeline (first inducing the agent to actively access attacker-controlled external resources via insertion-aware optimization, then deploying "reasoning payloads" optimized through ICL genetic search within those resources) to force LLM agents into sustained multi-round over-reasoning. It achieves 10$\times$ reasoning token inflation and order-of-magnitude latency attacks on WebShop, Email, and OS agents, while maintaining nearly unchanged task accuracy.

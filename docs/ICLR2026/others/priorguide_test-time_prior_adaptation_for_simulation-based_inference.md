@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8a8e60b321e50257
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # PriorGuide: Test-Time Prior Adaptation for Simulation-Based Inference
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 8a8e60b321e50257
 **Code**: https://github.com/acerbilab/prior-guide  
 **Area**: Probabilistic Methods / Simulation-Based Inference / Diffusion Models  
 **Keywords**: Simulation-Based Inference (SBI), Amortized Bayesian Inference, Diffusion Guidance, Prior Adaptation, Test-Time Compute  
+**Web**: [https://en.papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/](https://en.papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/)  
 
 ## TL;DR
 PriorGuide enables a pre-trained diffusion-based amortized simulation-based inference model to adopt a new prior distribution at **test-time without retraining**. By transforming the prior adaptation into a guidance term added to the diffusion score and employing Gaussian mixture approximations for a closed-form solution, it allows for flexible injection of expert knowledge or prior sensitivity analysis.

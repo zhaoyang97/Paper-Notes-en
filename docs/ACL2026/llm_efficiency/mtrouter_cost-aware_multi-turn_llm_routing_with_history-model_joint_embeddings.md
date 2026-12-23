@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52e9b7bd22867541
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTRouter: Cost-Aware Multi-Turn LLM Routing with History-Model Joint Embeddings
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.23530](https://arxiv.org/abs/2604.23530)  
 **Code**: https://github.com/ZhangYiqun018/ZhangYiqun018/MTRouter  
 **Area**: LLM Routing / Agent / NLP  
-**Keywords**: Multi-turn LLM Routing, Cost-Aware Inference, History-Model Joint Embedding, Offline Trajectory Learning, Tool-use Agents
+**Keywords**: Multi-turn LLM Routing, Cost-Aware Inference, History-Model Joint Embedding, Offline Trajectory Learning, Tool-use Agents  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/](https://en.papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/)  
 
 ## TL;DR
 MTRouter models the selection of "which LLM to invoke at each turn" within multi-turn agent tasks as a per-turn routing problem under cost constraints. By using history-model joint embeddings to predict the contribution of candidate models to the final task outcome, it improves task performance while significantly reducing total invocation costs on ScienceWorld and HLE.

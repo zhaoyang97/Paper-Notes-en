@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 241cb528ed7a1dae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # SonoWorld: From One Image to a 3D Audio-Visual Scene
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28757](https://arxiv.org/abs/2603.28757)  
 **Code**: [https://humathe.github.io/sonoworld/](https://humathe.github.io/sonoworld/)  
 **Area**: Audio & Speech  
-**Keywords**: 3D Audio-Visual Scene, Spatial Audio Generation, Panorama Reconstruction, Ambisonics Encoding, Single-image Generation
+**Keywords**: 3D Audio-Visual Scene, Spatial Audio Generation, Panorama Reconstruction, Ambisonics Encoding, Single-image Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/](https://en.papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/)  
 
 ## TL;DR
 

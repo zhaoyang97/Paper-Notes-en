@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6446591eb896146
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Show, Don't Tell: Detecting Novel Objects by Watching Human Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12751](https://arxiv.org/abs/2603.12751)  
 **Code**: None  
 **Area**: Object Detection / Robotics  
-**Keywords**: Novel Object Detection, Human Demonstration Videos, Self-Supervised Learning, Robotic Manipulation, Open-Set Detection
+**Keywords**: Novel Object Detection, Human Demonstration Videos, Self-Supervised Learning, Robotic Manipulation, Open-Set Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/](https://en.papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/)  
 
 ## TL;DR
 This paper proposes the "Show, Don't Tell" paradigm, which automatically creates training datasets by watching human manipulation demonstration videos to train specialized object detectors for identifying novel objects. It completely bypasses the reliance on language descriptions or prompt engineering in traditional methods, significantly improving the performance of manipulating object detection and recognition on real-world robotic systems.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48f395a63afee1c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global-Local Tree Search in VLMs for 3D Indoor Scene Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18476](https://arxiv.org/abs/2503.18476)  
 **Code**: [https://github.com/dw-dengwei/TreeSearchGen](https://github.com/dw-dengwei/TreeSearchGen)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D Scene Generation, Vision-Language Models, Tree Search, Indoor Scenes, Layout Planning
+**Keywords**: 3D Scene Generation, Vision-Language Models, Tree Search, Indoor Scenes, Layout Planning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/](https://en.papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/)  
 
 ## TL;DR
 Proposes a global-local tree search algorithm that leverages the spatial reasoning capabilities of VLMs. Through hierarchical scene representations and visual prompts from an emoji grid, it achieves high-quality 3D indoor scene layout generation, ranking first on average in user studies.

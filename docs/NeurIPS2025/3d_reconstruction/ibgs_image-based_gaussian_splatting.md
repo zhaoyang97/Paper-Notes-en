@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e9bc644e22ef661
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/ibgs_image-based_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/ibgs_image-based_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # IBGS: Image-Based Gaussian Splatting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.14357](https://arxiv.org/abs/2511.14357)  
 **Code**: [GitHub](https://hoangchuongnguyen.github.io/ibgs)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Novel View Synthesis, Image-Based Rendering, Color Residual, View-Dependent Effects
+**Keywords**: 3D Gaussian Splatting, Novel View Synthesis, Image-Based Rendering, Color Residual, View-Dependent Effects  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/ibgs_image-based_gaussian_splatting/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/ibgs_image-based_gaussian_splatting/)  
 
 ## TL;DR
 

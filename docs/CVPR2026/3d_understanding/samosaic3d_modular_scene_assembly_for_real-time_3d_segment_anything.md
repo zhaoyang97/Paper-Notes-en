@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4baae33565aefec9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/samosaic3d_modular_scene_assembly_for_real-time_3d_segment_anything/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/samosaic3d_modular_scene_assembly_for_real-time_3d_segment_anything/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAMosaic3D: Modular Scene Assembly for Real-Time 3D Segment Anything
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SAMosaic3D_Modular_Scene_Assembly_for_Real-Time_3D_Segment_Anything_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://penk1ng.github.io/SAMosaic3D/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Online 3D Instance Segmentation, SAM Lifting, Differentiable Grouping, Temporal Association, Embodied Perception
+**Keywords**: Online 3D Instance Segmentation, SAM Lifting, Differentiable Grouping, Temporal Association, Embodied Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/samosaic3d_modular_scene_assembly_for_real-time_3d_segment_anything/](https://en.papernotes.org/CVPR2026/3d_understanding/samosaic3d_modular_scene_assembly_for_real-time_3d_segment_anything/)  
 
 ## TL;DR
 Ours treats over-segmented 2D masks from SAM as "mosaic fragments" and employs an end-to-end differentiable framework to first assemble fragments of the same object within a frame and then merge instances into scene memory across frames. Achieving 11.2 FPS, it reaches SOTA among online methods on ScanNet/ScanNet200/SceneNN/3RScan with zero-shot cross-dataset generalization.

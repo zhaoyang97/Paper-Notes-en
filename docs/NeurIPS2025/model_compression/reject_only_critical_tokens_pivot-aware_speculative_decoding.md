@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c01946801aec6a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/reject_only_critical_tokens_pivot-aware_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/reject_only_critical_tokens_pivot-aware_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reject Only Critical Tokens: Pivot-Aware Speculative Decoding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00351](https://arxiv.org/abs/2511.00351)  
 **Code**: [https://github.com/amir-zsh/PAD](https://github.com/amir-zsh/PAD)  
 **Area**: Model Compression
-**Keywords**: speculative decoding, pivot token, utility preservation, LLM inference, acceptance rate
+**Keywords**: speculative decoding, pivot token, utility preservation, LLM inference, acceptance rate  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/reject_only_critical_tokens_pivot-aware_speculative_decoding/](https://en.papernotes.org/NeurIPS2025/model_compression/reject_only_critical_tokens_pivot-aware_speculative_decoding/)  
 
 ## TL;DR
 

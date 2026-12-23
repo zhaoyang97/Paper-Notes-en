@@ -16,6 +16,9 @@ content_hash: 219d0e636fb2f7fe
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bifocal: Training-Free Mixed Granularity Visual Token Pruning for Multimodal LLMs
 
 **Conference**: ICLR 2027  
@@ -23,7 +26,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=NNNxGpgVJ3](https://openreview.net/forum?id=NNNxGpgVJ3)  
 **Code**: [https://github.com/EIT-NLP/Bifocal](https://github.com/EIT-NLP/Bifocal)  
 **Area**: VLM Efficiency  
-**Keywords**: visual token pruning, multimodal LLM, mixed granularity, training-free, visual grounding
+**Keywords**: visual token pruning, multimodal LLM, mixed granularity, training-free, visual grounding  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/](https://en.papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/)  
 
 ## TL;DR
 To fix the severe collapse of training-free visual token pruners on fine-grained OCR and visual grounding despite strong general VQA scores, Bifocal introduces a two-stage mixed-granularity framework that separately allocates pre-LLM budgets to query-focused native patches, image-intrinsic native patches, and residual-pooled coarse context, followed by local-density-adjusted attention pruning inside the LLM, retaining over 90% of unpruned accuracy across all five ability groups on three MLLM families at roughly a quarter of the visual tokens.

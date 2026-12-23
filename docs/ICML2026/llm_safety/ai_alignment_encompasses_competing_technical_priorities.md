@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d511719da569d5a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: 'AI Alignment' Encompasses Competing Technical Priorities
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.14315](https://arxiv.org/abs/2606.14315)  
 **Code**: None (Position Paper)  
 **Area**: Safety  
-**Keywords**: AI Alignment, Position Paper, Threat Models, Conceptual Analysis, Alignment Tension
+**Keywords**: AI Alignment, Position Paper, Threat Models, Conceptual Analysis, Alignment Tension  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/](https://en.papernotes.org/ICML2026/llm_safety/ai_alignment_encompasses_competing_technical_priorities/)  
 
 ## TL;DR
 This ICML position paper argues that "AI alignment" is a **polysemous** term: the ML literature contains at least three high-level alignment ideals that are competing rather than merely different (Task Reliability / Social Judiciousness / Takeover Avoidance). In practice, advancing one type of alignment often **actively undermines** another. The authors explain these tensions via two cross-cutting distinctions—"threat model differences" and "positive/negative alignment differences"—and offer five specific recommendations for researchers.

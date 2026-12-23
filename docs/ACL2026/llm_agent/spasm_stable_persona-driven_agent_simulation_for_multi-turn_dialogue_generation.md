@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9e008a03b759b31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPASM: Stable Persona-driven Agent Simulation for Multi-turn Dialogue Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.09212](https://arxiv.org/abs/2604.09212)  
 **Code**: [GitHub](https://github.com/lhannnn/SPASM)  
 **Area**: LLM Agent  
-**Keywords**: Persona-driven Dialogue, Multi-turn Simulation, Character Drift, Egocentric Projection, Data Generation
+**Keywords**: Persona-driven Dialogue, Multi-turn Simulation, Character Drift, Egocentric Projection, Data Generation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/](https://en.papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/)  
 
 ## TL;DR
 

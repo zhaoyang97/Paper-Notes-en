@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 134408d547181296
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/semantic-aware_wasserstein_policy_regularization_for_large_language_model_alignm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/semantic-aware_wasserstein_policy_regularization_for_large_language_model_alignm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic-aware Wasserstein Policy Regularization for Large Language Model Alignment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01685](https://arxiv.org/abs/2602.01685)  
 **Code**: [https://github.com/aailab-kaist/WPR](https://github.com/aailab-kaist/WPR)  
 **Area**: Alignment RLHF  
-**Keywords**: Wasserstein distance, RLHF regularization, semantic-aware, optimal transport, Sinkhorn algorithm
+**Keywords**: Wasserstein distance, RLHF regularization, semantic-aware, optimal transport, Sinkhorn algorithm  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/semantic-aware_wasserstein_policy_regularization_for_large_language_model_alignm/](https://en.papernotes.org/ICLR2026/llm_alignment/semantic-aware_wasserstein_policy_regularization_for_large_language_model_alignm/)  
 
 ## TL;DR
 This paper identifies that standard KL divergence regularization in RLHF only compares token probabilities at the same index while ignoring semantic similarity. It proposes Semantic-aware Wasserstein Policy Regularization (WPR) based on entropy-regularized Wasserstein distance. By leveraging a dual formulation, the regularization is transformed into a token-level penalty term, which consistently outperforms KL and various f-divergence baselines in dialogue generation and summarization tasks.

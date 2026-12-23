@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80fba34619f00717
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/speakerlm_end-to-end_versatile_speaker_diarization_and_recognition_with_multimod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/speakerlm_end-to-end_versatile_speaker_diarization_and_recognition_with_multimod/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeakerLM: End-to-End Versatile Speaker Diarization and Recognition with Multimodal Large Language Models
 
 **Conference**: AAAI 2026  
 **arXiv**: [2508.06372](https://arxiv.org/abs/2508.06372)  
 **Code**: [Project Page](https://sites.google.com/view/speakerlm/overview)  
 **Area**: Multimodal VLM  
-**Keywords**: Speaker Diarization and Recognition, Multimodal Large Language Models, End-to-End SDR, Speaker Enrollment, Speech Understanding
+**Keywords**: Speaker Diarization and Recognition, Multimodal Large Language Models, End-to-End SDR, Speaker Enrollment, Speech Understanding  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/speakerlm_end-to-end_versatile_speaker_diarization_and_recognition_with_multimod/](https://en.papernotes.org/AAAI2026/multimodal_vlm/speakerlm_end-to-end_versatile_speaker_diarization_and_recognition_with_multimod/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c41ecb3c3eb7f24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Inter-Intra Modal Measure: A Predictive Lens on Fine-Tuning Outcomes in Vision-Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2407.15731](https://arxiv.org/abs/2407.15731)  
 **Code**: [GitHub](https://github.com/mit-ll/IIMM)  
 **Area**: Multimodal VLM
-**Keywords**: Transferability estimation, fine-tuning prediction, modality gap, contrastive learning, catastrophic forgetting
+**Keywords**: Transferability estimation, fine-tuning prediction, modality gap, contrastive learning, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/](https://en.papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b9341b3cc92b038e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stepping Out of Similar Semantic Space for Open-Vocabulary Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.16058](https://arxiv.org/abs/2506.16058)  
 **Code**: Not released  
 **Area**: Image Segmentation
-**Keywords**: Open-vocabulary segmentation, benchmark evaluation, semantic space, CLIP fine-tuning, gradient-free aggregation, proxy calibration
+**Keywords**: Open-vocabulary segmentation, benchmark evaluation, semantic space, CLIP fine-tuning, gradient-free aggregation, proxy calibration  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22a46d98200510a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vulnerable Agent Identification in Large-Scale Multi-Agent Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.15103](https://arxiv.org/abs/2509.15103)  
 **Code**: https://github.com/Waken-dream/VAI  
 **Area**: Reinforcement Learning / Multi-Agent / Adversarial Robustness  
-**Keywords**: Mean-field MARL, Vulnerable Agent ID, Fenchel-Rockafellar, NP-hard Combinatorial Optimization, Robust Bellman
+**Keywords**: Mean-field MARL, Vulnerable Agent ID, Fenchel-Rockafellar, NP-hard Combinatorial Optimization, Robust Bellman  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/](https://en.papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/)  
 
 ## TL;DR
 This paper investigates the bi-level NP-hard problem of "identifying the $K$ most vulnerable agents in a large-scale MARL system with $N$ agents." It formalizes this as HAD-MFC (Hierarchical Adversarial Decentralized Mean Field Control). By applying the Fenchel-Rockafellar transformation, the training of the lower-level worst-case adversarial policy is collapsed into a regularized "robust mean-field Bellman operator." The upper-level combinatorial selection problem is then transformed into an MDP with dense rewards, solved via greedy search or RL. The decomposition is proved to maintain optimality, and the method outperforms baselines in 17 out of 18 tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d3752fcecfa57b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/solverllm_leveraging_test-time_scaling_for_optimization_problem_via_llm-guided_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/solverllm_leveraging_test-time_scaling_for_optimization_problem_via_llm-guided_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # SolverLLM: Solving Optimization Problems via Test-Time Scaling with LLM-Guided Search
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16916](https://arxiv.org/abs/2510.16916)  
 **Code**: None  
 **Area**: LLM/NLP
-**Keywords**: Test-time scaling, Monte Carlo Tree Search, optimization problems, dynamic expansion, uncertainty propagation
+**Keywords**: Test-time scaling, Monte Carlo Tree Search, optimization problems, dynamic expansion, uncertainty propagation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/solverllm_leveraging_test-time_scaling_for_optimization_problem_via_llm-guided_s/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/solverllm_leveraging_test-time_scaling_for_optimization_problem_via_llm-guided_s/)  
 
 ## TL;DR
 

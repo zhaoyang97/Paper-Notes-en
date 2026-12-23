@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b7daf9b1367ea7e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/enhancing_instruction_following_of_llms_via_activation_steering_with_dynamic_rej/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/enhancing_instruction_following_of_llms_via_activation_steering_with_dynamic_rej/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Instruction Following of LLMs via Activation Steering with Dynamic Rejection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b7daf9b1367ea7e3
 **Code**: [Yes](https://github.com/mjk0618/directer)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Activation Steering, Instruction Following, KV Cache Scaling, Dynamic Rejection, Oversteering Mitigation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/enhancing_instruction_following_of_llms_via_activation_steering_with_dynamic_rej/](https://en.papernotes.org/ICLR2026/physics/enhancing_instruction_following_of_llms_via_activation_steering_with_dynamic_rej/)  
 
 ## TL;DR
 

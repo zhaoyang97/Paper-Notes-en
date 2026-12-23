@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 539cc824f2c6905f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-HELIX: Boosting Multimodal Long-Chain Reflective Reasoning with Holistic Platform and Adaptive Hybrid Policy Optimization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 539cc824f2c6905f
 **Project Page**: [https://mm-helix.github.io/](https://mm-helix.github.io/)  
 **Area**: Multimodal Reasoning / Reflective Reasoning / Reinforcement Learning  
 **Keywords**: MLLM, Long-Chain Reflective Reasoning, Benchmark, Data Synthesis, Offline-Online Hybrid RL  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/](https://en.papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/)  
 
 ## TL;DR
 This paper introduces MM-HELIX, an integrated "Evaluation-Data-Training" platform. It features a benchmark of 42 multimodal puzzles requiring iterative trial-and-error generated programmatically, a SERG pipeline that synthesizes 100k high-quality reflective CoT samples, and a single-stage AHPO algorithm that dynamically fuses offline expert supervision with online RL exploration. This approach boosts Qwen2.5-VL-7B by +18.6% on MM-HELIX and +5.7% on general math/logic tasks.

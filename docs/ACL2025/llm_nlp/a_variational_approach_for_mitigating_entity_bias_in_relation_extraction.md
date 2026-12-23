@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f4f535c61da90ec7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_variational_approach_for_mitigating_entity_bias_in_relation_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_variational_approach_for_mitigating_entity_bias_in_relation_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Variational Approach for Mitigating Entity Bias in Relation Extraction
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Entity Bias, Variational Information Bottleneck, Relation Extraction, Debias, PLM
+**Keywords**: Entity Bias, Variational Information Bottleneck, Relation Extraction, Debias, PLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_variational_approach_for_mitigating_entity_bias_in_relation_extraction/](https://en.papernotes.org/ACL2025/llm_nlp/a_variational_approach_for_mitigating_entity_bias_in_relation_extraction/)  
 
 ## TL;DR
 

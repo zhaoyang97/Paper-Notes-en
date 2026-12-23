@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ba4ec477e28d2d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/unires_universal_image_restoration_for_complex_degradations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/unires_universal_image_restoration_for_complex_degradations/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniRes: Universal Image Restoration for Complex Degradations
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.05599](https://arxiv.org/abs/2506.05599)  
 **Code**: Unavailable  
 **Area**: Image Restoration
-**Keywords**: Complex degradations, diffusion models, multi-task training, latent space composition, real-world restoration
+**Keywords**: Complex degradations, diffusion models, multi-task training, latent space composition, real-world restoration  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/unires_universal_image_restoration_for_complex_degradations/](https://en.papernotes.org/ICCV2025/image_restoration/unires_universal_image_restoration_for_complex_degradations/)  
 
 ## TL;DR
 

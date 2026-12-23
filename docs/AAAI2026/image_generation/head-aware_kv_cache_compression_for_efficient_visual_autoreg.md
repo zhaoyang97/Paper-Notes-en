@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4cadd08bfb2cca0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/) for clean math rendering, diagrams, and cross-venue search.
+
 # HACK: Head-Aware KV Cache Compression for Efficient Visual Autoregressive Modeling
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: 4cadd08bfb2cca0e
 **Code**: [https://github.com/Zr2223/HACK](https://github.com/Zr2223/HACK)  
 **Area**: Image Generation / Model Compression  
 **Keywords**: KV Cache Compression, Visual Autoregressive Models, VAR, Attention Head Classification, Next-Scale Prediction  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/](https://en.papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/)  
 
 ## TL;DR
 This paper identifies that attention heads in VAR models naturally fall into two categories — Contextual Heads (semantic consistency, vertical attention patterns) and Structural Heads (spatial coherence, multi-diagonal patterns) — and proposes the HACK framework, which employs asymmetric budget allocation and pattern-specific compression strategies to achieve lossless generation quality at 70% compression, yielding 1.75× memory reduction and 1.57× speedup on Infinity-8B.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db8df99afbf15e4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeAR: Coupled Neural Asset–Renderer Stack
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18600](https://arxiv.org/abs/2511.18600)  
 **Code**: [https://near-project.github.io/](https://near-project.github.io/) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural Rendering, Illumination Homogenization, 3D Gaussian Splatting, Relightable, Asset-Renderer Co-design
+**Keywords**: Neural Rendering, Illumination Homogenization, 3D Gaussian Splatting, Relightable, Asset-Renderer Co-design  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/](https://en.papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/)  
 
 ## TL;DR
 NeAR proposes co-designing neural asset creation and neural rendering as a coupled stack. It utilizes an illumination-homogenized structured 3D latent (LH-SLAT) to eliminate baked lighting from input images, followed by a light-aware neural decoder to synthesize relightable 3D Gaussian fields in real-time. The method outperforms existing approaches across four tasks: forward rendering, reconstruction, relighting, and novel-view relighting.

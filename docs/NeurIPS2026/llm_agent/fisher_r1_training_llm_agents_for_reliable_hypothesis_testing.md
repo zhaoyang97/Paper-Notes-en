@@ -7,6 +7,9 @@ description: "Stanford and UW-Madison present P-Bench and Fisher-R1, addressing 
 tags: [LLM Agent, Hypothesis Testing, Reinforcement Learning, Statistical Inference, P-Bench]
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing
 
 **Conference**: NeurIPS 2026  
@@ -14,7 +17,8 @@ tags: [LLM Agent, Hypothesis Testing, Reinforcement Learning, Statistical Infere
 **OpenReview**: [https://openreview.net/forum?id=ShMNgympCf](https://openreview.net/forum?id=ShMNgympCf)  
 **Paper**: [https://arxiv.org/abs/2608.07437](https://arxiv.org/abs/2608.07437)  
 **Area**: LLM Agent  
-**Keywords**: Hypothesis Testing, LLM Agent, Reinforcement Learning, Statistical Inference, P-Bench
+**Keywords**: Hypothesis Testing, LLM Agent, Reinforcement Learning, Statistical Inference, P-Bench  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/](https://en.papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/)  
 
 ## TL;DR
 Fisher-R1 trains an open-weight agent on verifiable synthetic tasks and evaluates it on P-Bench, a benchmark of 425 real-data tasks; its 14B variant leads the reported baselines on Hard Strict pass@1 at 33.0%, but still fails about two-thirds of single attempts.

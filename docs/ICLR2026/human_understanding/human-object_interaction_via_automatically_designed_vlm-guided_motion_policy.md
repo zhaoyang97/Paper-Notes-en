@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0104f2cfb5d3dbe7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-Object Interaction via Automatically Designed VLM-Guided Motion Policy
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LfkPlFTfe0](https://openreview.net/forum?id=LfkPlFTfe0)  
 **Code**: [https://vlm-rmd.github.io/](https://vlm-rmd.github.io/)  
 **Area**: Human Understanding / Physics-based HOI  
-**Keywords**: Human-Object Interaction, VLM-guided, Relative Motion Dynamics, Automatic Reward Design, Reinforcement Learning, Long-horizon interaction
+**Keywords**: Human-Object Interaction, VLM-guided, Relative Motion Dynamics, Automatic Reward Design, Reinforcement Learning, Long-horizon interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/](https://en.papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/)  
 
 ## TL;DR
 A VLM translates high-level instructions into a part-level bipartite graph of "Relative Motion Dynamics (RMD)," automatically constructing target states and reward functions for reinforcement learning. This enables physically simulated characters to complete long-horizon interactions with static, dynamic, and articulated objects without motion capture data or manual reward tuning.

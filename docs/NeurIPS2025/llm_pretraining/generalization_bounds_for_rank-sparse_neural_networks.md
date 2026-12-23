@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3f90c7b3a7f00b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/generalization_bounds_for_rank-sparse_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/generalization_bounds_for_rank-sparse_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization Bounds for Rank-sparse Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21945](https://arxiv.org/abs/2510.21945)  
 **Code**: None  
 **Area**: Learning Theory / Generalization Theory
-**Keywords**: generalization bounds, low-rank structure, Schatten norm, bottleneck rank, sample complexity
+**Keywords**: generalization bounds, low-rank structure, Schatten norm, bottleneck rank, sample complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/generalization_bounds_for_rank-sparse_neural_networks/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/generalization_bounds_for_rank-sparse_neural_networks/)  
 
 ## TL;DR
 

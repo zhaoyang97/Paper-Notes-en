@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6c14c4694407572
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Guided Multistep Deformation Reversal for Ancient Bamboo Slip Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Physics-Guided_Multistep_Deformation_Reversal_for_Ancient_Bamboo_Slip_Restoration_CVPR_2026_paper.html)  
 **Code**: https://github.com/VillanelleQQ/PGDR-BambooSlips  
 **Area**: Image Restoration / 3D Vision / Digital Archaeology  
-**Keywords**: Bamboo slip restoration, physics-guided, deformation reversal, control point displacement field, wood rheology
+**Keywords**: Bamboo slip restoration, physics-guided, deformation reversal, control point displacement field, wood rheology  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/](https://en.papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/)  
 
 ## TL;DR
 To address the complex non-linear deformations of excavated ancient bamboo slips caused by dehydration stress, this paper utilizes wood rheology to establish a computable "forward physical deformation engine" for generating unpaired training data. It then trains a ControlPointUNet to progressively predict **reverse displacement fields**, "bending" the bamboo slips back to their original state step-by-step. The method significantly outperforms data-driven approaches such as CycleGAN, DewarpNet, and DDRM in terms of text fidelity (TRQ) and physical deformation consistency (DCI).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c51d42cb733ae43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # EASE: Practical and Efficient Safety Alignment for Small Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06512](https://arxiv.org/abs/2511.06512)  
 **Code**: [https://github.com/horanshi/EASE](https://github.com/horanshi/EASE)  
 **Area**: LLM Alignment / SLM Safety
-**Keywords**: small language models, safety alignment, selective reasoning, knowledge distillation, jailbreak defense
+**Keywords**: small language models, safety alignment, selective reasoning, knowledge distillation, jailbreak defense  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/](https://en.papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/)  
 
 ## TL;DR
 This paper proposes EASE, a safety alignment framework for edge-deployed small language models (SLMs), which addresses the tension between "shallow refusal being insufficiently robust" and "deep reasoning being prohibitively expensive" via a two-stage design. Stage one distills safety reasoning capabilities from a large reasoning model into the SLM; stage two applies selective reasoning activation, enabling reasoning only for adversarial queries in vulnerable semantic regions while responding directly to benign queries. EASE reduces jailbreak attack success rate by 17% compared to shallow alignment, while cutting reasoning overhead by 90% compared to full-reasoning alignment.

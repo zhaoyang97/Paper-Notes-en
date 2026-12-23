@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4b5b41bce52053a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # EG-3DVG: Expression and Geometry Aware Grounding Decoder for 3D Visual Grounding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4b5b41bce52053a1
 **Code**: https://github.com/Gwan9Wook/EG3DVG  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 3D Visual Grounding, Cross-modal Alignment, Geometry-aware Attention, Contrastive Learning, Point Cloud  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/](https://en.papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/)  
 
 ## TL;DR
 EG-3DVG embeds two complementary attention modules—PECA, which injects 3D positions into text tokens, and GMA, which filters visual tokens based on geometric relations—within a 3D visual grounding decoder. Complemented by Expression Contrastive Learning (ECL) to distinguish intra-category distractors, it specifically addresses "cross-modal misalignment, intra-category confusion, and geometric reasoning errors," achieving SOTA in bounding box localization and mask prediction on ScanRefer and SR3D/NR3D.

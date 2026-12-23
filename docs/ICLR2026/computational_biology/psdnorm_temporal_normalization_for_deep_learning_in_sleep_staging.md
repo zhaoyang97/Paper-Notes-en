@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9f59e3c32ad8915
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSDNorm: Temporal Normalization for Deep Learning in Sleep Staging
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BZMQotjBwW](https://openreview.net/forum?id=BZMQotjBwW)  
 **Code**: https://github.com/tgnassou/PSDNorm  
 **Area**: Computational Neuroscience / Physiological Signals / Domain Generalization  
-**Keywords**: Normalization layer, Sleep staging, EEG, Optimal transport, Power spectral density
+**Keywords**: Normalization layer, Sleep staging, EEG, Optimal transport, Power spectral density  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/](https://en.papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/)  
 
 ## TL;DR
 This paper proposes PSDNorm—a drop-in normalization layer replacing BatchNorm/InstanceNorm. It aligns the Power Spectral Density (PSD) of each feature map to a moving Riemannian barycenter PSD using Monge mapping within the network. It achieves SOTA on sleep staging across 10 datasets and tens of thousands of subjects, reaching the accuracy of the strongest baseline with only 1/4 of the labeled data.

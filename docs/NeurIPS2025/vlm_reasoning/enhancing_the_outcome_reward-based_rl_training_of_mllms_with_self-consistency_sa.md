@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1986eed6d8ec6a66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_the_outcome_reward-based_rl_training_of_mllms_with_self-consistency_sa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_the_outcome_reward-based_rl_training_of_mllms_with_self-consistency_sa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Outcome Reward-Based RL Training of MLLMs with Self-Consistency Sampling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10648](https://arxiv.org/abs/2511.10648)  
 **Code**: [GitHub](https://github.com/GenuineWWD/SCS)  
 **Area**: Multimodal VLM
-**Keywords**: Reinforcement Learning, Self-Consistency Sampling, Reasoning Faithfulness, Multimodal Reasoning, Outcome Reward
+**Keywords**: Reinforcement Learning, Self-Consistency Sampling, Reasoning Faithfulness, Multimodal Reasoning, Outcome Reward  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_the_outcome_reward-based_rl_training_of_mllms_with_self-consistency_sa/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_the_outcome_reward-based_rl_training_of_mllms_with_self-consistency_sa/)  
 
 ## TL;DR
 

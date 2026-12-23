@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43a0fa785bd7b41b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/) for clean math rendering, diagrams, and cross-venue search.
+
 # When LLMs Get Significantly Worse: A Statistical Approach to Detect Model Degradations
 
 **Conference**: ICLR 2026  
 **Paper**: Published as a conference paper at ICLR 2026 (Amazon)  
 **Code**: https://github.com/amazon-science/LLM-Accuracy-Stats (Available)  
 **Area**: LLM Evaluation / Model Compression / Statistical Hypothesis Testing  
-**Keywords**: Model degradation detection, McNemar test, Quantization, Hypothesis testing, Sample-wise comparison
+**Keywords**: Model degradation detection, McNemar test, Quantization, Hypothesis testing, Sample-wise comparison  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/](https://en.papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/)  
 
 ## TL;DR
 Addressing the question of whether a quantized/sparsified LLM has actually degraded or if the change is merely evaluation noise, this paper formalizes the problem as a statistical hypothesis test. It proposes the **Exact One-sided McNemar Test**, which, instead of examining task-level aggregate accuracy, compares the correctness of two models sample-wise. This allows for the detection of even a 0.3% accuracy drop as "true degradation" while maintaining a controlled false positive rate.

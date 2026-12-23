@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 582b652d3ca416f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Residual Decoding: Mitigating Hallucinations in Large Vision-Language Models via History-Aware Residual Guidance
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.01047](https://arxiv.org/abs/2602.01047)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination mitigation, decoding strategy, vision-language models, residual guidance, training-free
+**Keywords**: Hallucination mitigation, decoding strategy, vision-language models, residual guidance, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/](https://en.papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/)  
 
 ## TL;DR
 Residual Decoding (ResDec) is proposed—a training-free, plug-and-play decoding strategy that discovers the semantic anchoring stage by analyzing U-shaped JSD patterns in historical token logit distributions. It effectively suppresses language prior hallucinations in LVLMs by aggregating logits from this stage as residual guidance for current decoding, incurring nearly zero additional inference overhead.

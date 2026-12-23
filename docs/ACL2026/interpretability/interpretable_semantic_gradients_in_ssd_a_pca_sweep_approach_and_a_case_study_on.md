@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28703465c2f188b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Semantic Gradients in SSD: A PCA Sweep Approach and a Case Study on AI Discourse
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.13038](https://arxiv.org/abs/2603.13038)  
 **Code**: TBA  
 **Area**: Interpretability / Psycholinguistics / Embedding Analysis  
-**Keywords**: Supervised Semantic Differential, PCA Sweep, Semantic Gradients, Narcissism, Researcher Degrees of Freedom
+**Keywords**: Supervised Semantic Differential, PCA Sweep, Semantic Gradients, Narcissism, Researcher Degrees of Freedom  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/](https://en.papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/)  
 
 ## TL;DR
 This paper proposes a PCA sweep procedure for Supervised Semantic Differential (SSD)—a method that estimates semantic gradients of text embeddings using individual difference variables. The procedure jointly utilizes interpretability and stability diagnostics (rather than predictive accuracy) to select the PCA dimension $K$. In a case study involving 349 AI-themed essays and narcissism questionnaires, the sweep-selected $K=15$ yielded a stable semantic gradient of "optimistic collaboration vs. distrustful mockery" related to Admiration, whereas a counterfactual $K=120$ resulted in chaotic and uninterpretable clusters.

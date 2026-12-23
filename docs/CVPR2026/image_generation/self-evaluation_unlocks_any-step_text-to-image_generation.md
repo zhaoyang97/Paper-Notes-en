@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8c2d3636ffb3a0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/self-evaluation_unlocks_any-step_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/self-evaluation_unlocks_any-step_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Evaluation Unlocks Any-Step Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Self-Evaluation_Unlocks_Any-Step_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Any-step generation, text-to-image, self-evaluation, flow matching, few-step sampling
+**Keywords**: Any-step generation, text-to-image, self-evaluation, flow matching, few-step sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/self-evaluation_unlocks_any-step_text-to-image_generation/](https://en.papernotes.org/CVPR2026/image_generation/self-evaluation_unlocks_any-step_text-to-image_generation/)  
 
 ## TL;DR
 This paper introduces the Self-Evaluating Model (Self-E), enabling a text-to-image model trained from scratch to learn local velocity fields like flow matching while simultaneously using its own current scoring as a "dynamic self-teacher." Without pre-trained teachers or distillation, it achieves a single model supporting any-step inference—producing high-quality images in 2 steps while competing with top-tier flow matching models at 50 steps.

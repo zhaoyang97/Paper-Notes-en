@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d0d0e8554db2341
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # RobustVisRAG: Causality-Aware Vision-Based Retrieval-Augmented Generation under Visual Degradations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22013](https://arxiv.org/abs/2602.22013)  
 **Code**: [https://robustvisrag.github.io/](https://robustvisrag.github.io/)  
 **Area**: Information Retrieval  
-**Keywords**: VisRAG, Robustness, Causal Inference, Visual Degradations, Dual-Path Encoding
+**Keywords**: VisRAG, Robustness, Causal Inference, Visual Degradations, Dual-Path Encoding  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/](https://en.papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/)  
 
 ## TL;DR
 RobustVisRAG is a causality-guided dual-path framework that decouples semantic-degradation entanglement in VisRAG by capturing signals through a non-causal path while learning pure semantics via a causal path. It achieves performance gains of 7.35%, 6.35%, and 12.40% in retrieval, generation, and end-to-end tasks under real-world degradation, respectively, while maintaining performance on clean data.

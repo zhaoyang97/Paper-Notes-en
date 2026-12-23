@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6dc78b0d9a8ec288
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # The State of Reinforcement Finetuning for Transformer-based Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Cbg9MR6dR7](https://openreview.net/forum?id=Cbg9MR6dR7)  
 **Code**: None  
 **Area**: Reinforcement Learning / Decision Transformer / meta-RL / Reinforcement Finetuning  
-**Keywords**: Reinforcement Finetuning (RFT), Transformer Agent, meta-RL, Prompt-DT, Q-guided Policy Optimization
+**Keywords**: Reinforcement Finetuning (RFT), Transformer Agent, meta-RL, Prompt-DT, Q-guided Policy Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/)  
 
 ## TL;DR
 This paper systematically introduces Reinforcement Finetuning (RFT) to the few-shot meta-RL adaptation of Transformer-based Agents (TA). Through a large-scale empirical comparison across two orthogonal axes: "Finetuning Parameter Configurations × Finetuning Algorithms," it finds that no single algorithm is universally optimal. Based on this, the authors propose QP (Q-guided Policy Optimization), a lightweight enhancement that combines the stability of SFT with the policy improvement capabilities of RL, consistently outperforming strong SFT/RFT baselines across all settings.

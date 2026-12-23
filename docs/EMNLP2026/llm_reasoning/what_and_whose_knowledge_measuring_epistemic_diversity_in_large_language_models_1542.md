@@ -16,13 +16,17 @@ date: 2026-11-10
 content_hash: 73f554e67e149b7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/) for clean math rendering, diagrams, and cross-venue search.
+
 # What and Whose Knowledge? Measuring Epistemic Diversity in Large Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1542/)  
 **Code**: [https://github.com/dwright37/llm-knowledge](https://github.com/dwright37/llm-knowledge)  
 **Area**: LLM Reasoning  
-**Keywords**: Epistemic diversity, Knowledge collapse, Hill-Shannon diversity, Retrieval-augmented generation, Cross-cultural representation
+**Keywords**: Epistemic diversity, Knowledge collapse, Hill-Shannon diversity, Retrieval-augmented generation, Cross-cultural representation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/](https://en.papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/)  
 
 ## TL;DR
 This work establishes the first systematic empirical measurement of epistemic diversity in LLMs across 27 models, 155 topics, and 12 countries (decomposing 1.7M responses into 70M claims), discovering that while claim diversity has significantly increased over time, all models lag behind a simple web search baseline, model scale counterintuitively reduces diversity due to memorization, and parametric outputs systematically prioritize English over local-language knowledge.

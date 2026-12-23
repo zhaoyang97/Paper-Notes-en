@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3865410bb7c89111
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/refer-agent_a_collaborative_multi-agent_system_with_reasoning_and_reflection_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/refer-agent_a_collaborative_multi-agent_system_with_reasoning_and_reflection_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refer-Agent: A Collaborative Multi-Agent System with Reasoning and Reflection for Referring Video Object Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Refer-Agent_A_Collaborative_Multi-Agent_System_with_Reasoning_and_Reflection_for_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Agent / Video Understanding  
-**Keywords**: Referring Video Object Segmentation, Zero-shot, Multi-agent, Reasoning-Reflection, Frame Selection
+**Keywords**: Referring Video Object Segmentation, Zero-shot, Multi-agent, Reasoning-Reflection, Frame Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/refer-agent_a_collaborative_multi-agent_system_with_reasoning_and_reflection_for/](https://en.papernotes.org/CVPR2026/llm_agent/refer-agent_a_collaborative_multi-agent_system_with_reasoning_and_reflection_for/)  
 
 ## TL;DR
 Refer-Agent decomposes Referring Video Object Segmentation (RVOS) into a step-by-step reasoning pipeline of "frame selection → intent analysis → object localization → mask generation." It further integrates a dual-stage Chain-of-Reflection (Existence Reflection + Consistency Reflection) composed of a Questioner-Responder pair to alternate between reasoning and reflection for self-correction. Without any training and using only a 9B open-source MLLM, it outperforms SFT methods and GPT-4o-based zero-shot methods across five RVOS benchmarks.

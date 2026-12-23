@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 94e42d445f81b8e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event Stream Filtering via Probability Flux Estimation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 94e42d445f81b8e9
 **Code**: No open-source link found  
 **Area**: Image Restoration  
 **Keywords**: Event Camera, Event Denoising, Probability Flux, Stochastic Differential Equation, Real-time Filtering  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/](https://en.papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/)  
 
 ## TL;DR
 This paper reinterprets the event camera imaging process as a "stochastic process of log-irradiance trajectories crossing contrast thresholds," where events are samples of "probability flux" leaking at the thresholds. Accordingly, a generative filter, EDFilter, is proposed. It utilizes temporal kernel density estimation + motion-aware spatial smoothing + asynchronous resampling to reconstruct a clean, continuous, and physically interpretable event stream with $O(1)$ real-time complexity.

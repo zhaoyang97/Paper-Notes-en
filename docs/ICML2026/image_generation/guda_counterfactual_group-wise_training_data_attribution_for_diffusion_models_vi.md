@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7eba0e61e8926c4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUDA: Counterfactual Group-wise Training Data Attribution for Diffusion Models via Unlearning
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22651](https://arxiv.org/abs/2601.22651)  
 **Code**: https://github.com/sony/guda (Available)  
 **Area**: Explainability / Training Data Attribution / Diffusion Models / Machine Unlearning  
-**Keywords**: Training Data Attribution, Counterfactual, Group-wise Attribution, Machine Unlearning, Diffusion Models
+**Keywords**: Training Data Attribution, Counterfactual, Group-wise Attribution, Machine Unlearning, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/](https://en.papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/)  
 
 ## TL;DR
 GUDA reformulates "group-wise training data attribution" as a counterfactual question: "How much would the model's log-likelihood for a given sample drop if a specific group were absent during training?" It uses machine unlearning to "erase a group" from the full model to approximate the counterfactual model obtained via Leave-One-Group-Out (LOGO) retraining. Using the difference in ELBO as the attribution score, GUDA proves more accurate than CLIP similarity and instance-level gradient attribution on CIFAR-10 and Stable Diffusion artistic style attribution, while being approximately 100x faster than LOGO retraining.

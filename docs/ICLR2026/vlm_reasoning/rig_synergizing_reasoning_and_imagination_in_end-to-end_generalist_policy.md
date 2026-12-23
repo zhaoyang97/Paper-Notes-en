@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f3324fa424c6d4e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # RIG: Synergizing Reasoning and Imagination in End-to-End Generalist Policy
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f3324fa424c6d4e2
 **Code**: Not public (The paper states that supplementary materials include training/inference code and checkpoints)  
 **Area**: VLM Reasoning / Embodied Intelligence / Generalist Policy  
 **Keywords**: Embodied Intelligence, World Model, Multimodal Reasoning, Lookahead, Minecraft  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/](https://en.papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/)  
 
 ## TL;DR
 RIG integrates textual reasoning, low-level action prediction, and future frame generation into a single autoregressive Transformer. Through progressively constructed Minecraft trajectory data, the policy is enabled to "think, imagine the outcome, and then refine actions," simultaneously improving control, generation, and reasoning performance with significantly less environmental interaction data.

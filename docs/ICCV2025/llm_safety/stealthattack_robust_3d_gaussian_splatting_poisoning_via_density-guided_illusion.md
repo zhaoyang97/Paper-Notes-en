@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a3d521d55c50e397
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/stealthattack_robust_3d_gaussian_splatting_poisoning_via_density-guided_illusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/stealthattack_robust_3d_gaussian_splatting_poisoning_via_density-guided_illusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # StealthAttack: Robust 3D Gaussian Splatting Poisoning via Density-Guided Illusions
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.02314](https://arxiv.org/abs/2510.02314)  
 **Area**: Safety  
-**Keywords**: 3D Gaussian Splatting, data poisoning attack, adversarial security, kernel density estimation, multi-view consistency
+**Keywords**: 3D Gaussian Splatting, data poisoning attack, adversarial security, kernel density estimation, multi-view consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/stealthattack_robust_3d_gaussian_splatting_poisoning_via_density-guided_illusion/](https://en.papernotes.org/ICCV2025/llm_safety/stealthattack_robust_3d_gaussian_splatting_poisoning_via_density-guided_illusion/)  
 
 ## TL;DR
 

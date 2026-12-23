@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f3e79e107ae32788
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging ML and Algorithms: Comparison of Hyperbolic Embeddings
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f3e79e107ae32788
 **Code**: TBD  
 **Area**: Graph Learning / Hyperbolic Geometric Embeddings  
 **Keywords**: Hyperbolic Embeddings, Scale-free Networks, HRG Model, Benchmark Comparison, Information Criterion, Greedy Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/](https://en.papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/)  
 
 ## TL;DR
 This is an empirical benchmark paper that "bridges academic silos." The authors bring together 14 hyperbolic embedding methods from the Machine Learning (ML), Network Theory (NT), and Algorithms communities—which have long ignored each other—to compete on 38 real-world networks + 600 simulated networks. They find that the near-linear BFKL algorithm from the 2016 Algorithms community is approximately 100x faster than the popular Poincaré/Lorentz embeddings in the ML community while maintaining comparable or superior quality. They also propose a new quality metric, ICV, which penalizes high-dimensional and high-radius embeddings.

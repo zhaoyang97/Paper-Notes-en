@@ -13,13 +13,17 @@ tags:
   - "dual evaluation framework"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.26087](https://arxiv.org/abs/2605.26087)  
 **Code**: [https://github.com/polymathic-ai/DiscoverPhysics](https://github.com/polymathic-ai/DiscoverPhysics)  
 **Area**: LLM Evaluation  
-**Keywords**: scientific discovery benchmark, active experimental design, physical law inference, N-body simulator, dual evaluation framework
+**Keywords**: scientific discovery benchmark, active experimental design, physical law inference, N-body simulator, dual evaluation framework  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/)  
 
 ## TL;DR
 DiscoverPhysics is an interactive discovery benchmark featuring 22 simulated worlds with non-canonical physics (screened forces, fractional Laplacians, dark matter, and extra dimensions), evaluating LLMs through multi-round active experimentation, trajectory MSE, and expert-rubric-judged conceptual explanations.

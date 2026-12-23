@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 092897040044a056
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # XModBench: Benchmarking Cross-Modal Capabilities and Consistency in Omni-Language Models
 
 **Conference**: ICLR 2026  
 **Paper**: [Project Page](https://github.com/XingruiWang/XModBench)  
 **Code**: https://github.com/XingruiWang/XModBench (Available)  
 **Area**: Multi-modal VLM  
-**Keywords**: Omni-modal LLM, cross-modal consistency, audio-video-text, evaluation benchmark, modality bias
+**Keywords**: Omni-modal LLM, cross-modal consistency, audio-video-text, evaluation benchmark, modality bias  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/](https://en.papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/)  
 
 ## TL;DR
 XModBench is the first "tri-modal fully balanced" multiple-choice benchmark, comprising 61,000 questions that ask the same semantic content across Audio/Image/Text modalities and 6 "context $\to$ candidate" directions. It specifically diagnoses whether Omni-modal Large Language Models (OLLMs) achieve modality-agnostic reasoning or rely on surface-level features—concluding that even the strongest Gemini 2.5 Pro falls far short of the standard.

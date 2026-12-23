@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09a0944e5d722403
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Croppable Knowledge Graph Embedding
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.02779](https://arxiv.org/abs/2407.02779)  
 **Code**: Implemented based on the OpenKE framework  
 **Area**: Graph Learning  
-**Keywords**: knowledge graph embedding, croppable model, mutual learning, multi-dimensional, parameter sharing
+**Keywords**: knowledge graph embedding, croppable model, mutual learning, multi-dimensional, parameter sharing  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/](https://en.papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/)  
 
 ## TL;DR
 Proposes the MED framework to train "croppable" knowledge graph embeddings—optimizing 64 sub-models of different dimensions (sharing embedding prefixes) simultaneously in a single training run. Through mutual learning, evolutionary improvement, and dynamic loss weights, sub-models of each dimension can be directly cropped and used, outperforming independent training and distillation methods while being 10 times faster to train.

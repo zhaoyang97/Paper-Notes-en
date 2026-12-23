@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06bc9a58eae9e3bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/dyadit_a_multi-modal_diffusion_transformer_for_socially_favorable_dyadic_gesture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/dyadit_a_multi-modal_diffusion_transformer_for_socially_favorable_dyadic_gesture/) for clean math rendering, diagrams, and cross-venue search.
+
 # DyaDiT: A Multi-Modal Diffusion Transformer for Socially Favorable Dyadic Gesture Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_DyaDiT_A_Multi-Modal_Diffusion_Transformer_for_Socially_Favorable_Dyadic_Gesture_CVPR_2026_paper.html)  
 **Code**: https://puckikk1202.github.io/dyadit_hp/ (Project Page)  
 **Area**: Human Understanding / Gesture Generation / Diffusion Models  
-**Keywords**: Dyadic Gesture Generation, Diffusion Transformer, Social Context, Audio Orthogonalization, Motion Dictionary
+**Keywords**: Dyadic Gesture Generation, Diffusion Transformer, Social Context, Audio Orthogonalization, Motion Dictionary  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/dyadit_a_multi-modal_diffusion_transformer_for_socially_favorable_dyadic_gesture/](https://en.papernotes.org/CVPR2026/human_understanding/dyadit_a_multi-modal_diffusion_transformer_for_socially_favorable_dyadic_gesture/)  
 
 ## TL;DR
 DyaDiT is a multi-modal Diffusion Transformer designed for dyadic dialogue scenarios. It employs an Orthogonalized Cross-Attention (ORCA) module to disentangle two channels of overlapping audio, integrates social conditions such as relationships/personality and a motion dictionary prior, and generates upper-body gestures that align with both dialogue dynamics and social context, surpassing existing dyadic gesture methods in objective metrics and user preference.

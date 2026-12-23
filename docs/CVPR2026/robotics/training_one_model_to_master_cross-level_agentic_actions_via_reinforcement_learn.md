@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90a17d90008ee982
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training One Model to Master Cross-Level Agentic Actions via Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.09706](https://arxiv.org/abs/2512.09706)  
 **Code**: https://github.com/CraftJarvis/OpenHA (Available)  
 **Area**: Embodied AI / Agent / Reinforcement Learning  
-**Keywords**: Heterogeneous Action Spaces, Action Space Selection, Multi-turn GRPO, Embodied Game Agent, Minecraft
+**Keywords**: Heterogeneous Action Spaces, Action Space Selection, Multi-turn GRPO, Embodied Game Agent, Minecraft  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/](https://en.papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/)  
 
 ## TL;DR
 CrossHA unifies heterogeneous action spaces including "language, grounding, motion, atomic, and latent" into a single VLM agent. It employs a three-stage GRPO pipeline—"Mixed SFT → Single-step RL → Multi-turn RL"—to train the agent to **autonomously select the most suitable action space at each step** of a trajectory. Trained on only 30 Minecraft tasks, it generalizes to over 800 tasks and achieves SOTA performance (54.6% ASR across all tasks).

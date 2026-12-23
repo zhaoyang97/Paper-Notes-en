@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9eeaa61aa03971a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/are_llms_prescient_a_continuous_evaluation_using_daily_news_as_the_oracle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/are_llms_prescient_a_continuous_evaluation_using_daily_news_as_the_oracle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are LLMs Prescient? A Continuous Evaluation using Daily News as the Oracle
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.08324](https://arxiv.org/abs/2411.08324)  
 **Code**: [https://agenticlearning.ai/daily-oracle](https://agenticlearning.ai/daily-oracle)  
 **Area**: Time Series / LLM Evaluation  
-**Keywords**: LLM evaluation, continuous benchmark, news forecasting, temporal generalization, knowledge cutoff
+**Keywords**: LLM evaluation, continuous benchmark, news forecasting, temporal generalization, knowledge cutoff  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/are_llms_prescient_a_continuous_evaluation_using_daily_news_as_the_oracle/](https://en.papernotes.org/ICML2025/time_series/are_llms_prescient_a_continuous_evaluation_using_daily_news_as_the_oracle/)  
 
 ## TL;DR
 

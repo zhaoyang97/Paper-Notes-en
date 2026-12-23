@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e7db28f37b4b54ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/reasonmap_towards_fine-grained_visual_reasoning_from_transit_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/reasonmap_towards_fine-grained_visual_reasoning_from_transit_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReasonMap: Towards Fine-Grained Visual Reasoning from Transit Maps
 
 **Conference**: CVPR2026  
 **arXiv**: [2505.18675](https://arxiv.org/abs/2505.18675)  
 **Code**: [fscdc/ReasonMap](https://fscdc.github.io/ReasonMap)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Reasoning, Visual Reasoning, Spatial Reasoning, Transit Maps, Benchmark, RLHF, GRPO
+**Keywords**: Multimodal Reasoning, Visual Reasoning, Spatial Reasoning, Transit Maps, Benchmark, RLHF, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/reasonmap_towards_fine-grained_visual_reasoning_from_transit_maps/](https://en.papernotes.org/CVPR2026/vlm_reasoning/reasonmap_towards_fine-grained_visual_reasoning_from_transit_maps/)  
 
 ## TL;DR
 

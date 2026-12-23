@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 671d87bc1618b37a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Culture in Action: Evaluating Text-to-Image Models through Social Activities
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 671d87bc1618b37a
 **Project Page**: https://sinamalakouti.github.io/AHEaD/  
 **Code**: To be confirmed  
 **Area**: Generative Model Evaluation / Text-to-Image / Cultural Faithfulness / Benchmark  
-**Keywords**: T2I Evaluation, Cultural Faithfulness, Social Activities, Interpretable Metrics, WEIRD Bias
+**Keywords**: T2I Evaluation, Cultural Faithfulness, Social Activities, Interpretable Metrics, WEIRD Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/](https://en.papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/)  
 
 ## TL;DR
 This paper argues that existing text-to-image (T2I) evaluation focuses only on static objects like "food/landmarks/clothing," neglecting social activities that truly carry culture. The authors construct the CULTIVate benchmark (16 countries × 576 social activities × 19k generated images) and propose the AHEaD framework. This framework uses LLM-generated "cultural descriptors" to decompose images into interpretable dimensions, quantifying cultural faithfulness through alignment, hallucination, exaggeration, and diversity. Its composite metric, FAITH, correlates 27% better with human judgment than baselines and reveals that T2I models are systematically more faithful to the Global North than the Global South.

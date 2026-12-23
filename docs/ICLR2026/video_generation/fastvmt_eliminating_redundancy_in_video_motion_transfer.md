@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 25238a8e9b278e5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastVMT: Eliminating Redundancy in Video Motion Transfer
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 25238a8e9b278e5f
 **Code**: To be confirmed  
 **Area**: Video Generation / Motion Transfer  
 **Keywords**: Video Motion Transfer, Diffusion Transformer, Training-Free, Attention Redundancy, Gradient Reuse  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/](https://en.papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/)  
 
 ## TL;DR
 By identifying and eliminating two types of redundancy in training-free video motion transfer pipelines—"motion redundancy" in attention and "gradient redundancy" in optimization—FastVMT utilizes sliding window motion extraction and skip-step gradient optimization to achieve an average 3.43× speedup (up to 14.91×) with almost no loss in fidelity or temporal consistency.

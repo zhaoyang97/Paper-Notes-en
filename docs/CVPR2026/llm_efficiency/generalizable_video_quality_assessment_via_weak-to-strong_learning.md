@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 046feccffd64350b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_efficiency/generalizable_video_quality_assessment_via_weak-to-strong_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_efficiency/generalizable_video_quality_assessment_via_weak-to-strong_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Video Quality Assessment via Weak-to-Strong Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2505.03631](https://arxiv.org/abs/2505.03631)  
 **Code**: https://github.com/clh124/W2S-VQA (Available)  
 **Area**: LLM Efficiency / Video Quality Assessment / Weak Supervision  
-**Keywords**: Video Quality Assessment, weak-to-strong generalization, learning-to-rank, pseudo-labeling, OOD generalization
+**Keywords**: Video Quality Assessment, weak-to-strong generalization, learning-to-rank, pseudo-labeling, OOD generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_efficiency/generalizable_video_quality_assessment_via_weak-to-strong_learning/](https://en.papernotes.org/CVPR2026/llm_efficiency/generalizable_video_quality_assessment_via_weak-to-strong_learning/)  
 
 ## TL;DR
 Without relying on any human annotation labels, off-the-shelf VQA models are utilized as "weak teachers" to supervise a high-capacity Multimodal Large Language Model (MLLM) "strong student." The student is then recycled as the teacher for subsequent iterative rounds. The final model matches in-distribution performance and significantly surpasses all teachers in OOD scenarios, improving the overall OOD SRCC of VQA from 0.59 to 0.745.

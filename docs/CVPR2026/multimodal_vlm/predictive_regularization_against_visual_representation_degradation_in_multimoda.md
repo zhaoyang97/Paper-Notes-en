@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18de2cf785ef1039
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/predictive_regularization_against_visual_representation_degradation_in_multimoda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/predictive_regularization_against_visual_representation_degradation_in_multimoda/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive Regularization Against Visual Representation Degradation in Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20808](https://arxiv.org/abs/2603.20808)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Visual representation degradation, MLLM, predictive regularization, self-supervision, visual fidelity
+**Keywords**: Visual representation degradation, MLLM, predictive regularization, self-supervision, visual fidelity  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/predictive_regularization_against_visual_representation_degradation_in_multimoda/](https://en.papernotes.org/CVPR2026/multimodal_vlm/predictive_regularization_against_visual_representation_degradation_in_multimoda/)  
 
 ## TL;DR
 This paper systematically diagnoses the degradation of visual representations in the intermediate layers of MLLMs at both the global functional level and the patch-level semantic structure level. It reveals that the essence of this phenomenon is "visual sacrifice" under the pure text generation objective and proposes Predictive Regularization (PRe). By requiring degraded intermediate features to predict initial visual features, PRe mitigates degradation and achieves consistent improvements across multiple VL benchmarks.

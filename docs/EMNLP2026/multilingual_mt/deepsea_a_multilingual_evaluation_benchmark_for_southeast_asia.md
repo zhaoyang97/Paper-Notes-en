@@ -15,13 +15,17 @@ date: 2026-11-03
 content_hash: be45d0fa078aa0b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepSEA: A Multilingual Evaluation Benchmark for Southeast Asia
 
 **Conference**: EMNLP 2026  
 **Paper**: [https://aclanthology.org/2026.emnlp-main.1/](https://aclanthology.org/2026.emnlp-main.1/)  
 **Code**: [https://github.com/google-research/deep-sea](https://github.com/google-research/deep-sea)  
 **Area**: Multilingual & Machine Translation  
-**Keywords**: Multilingual Benchmark, Southeast Asian Languages, Resource Disparity, Cross-Lingual Reasoning, Machine Translation
+**Keywords**: Multilingual Benchmark, Southeast Asian Languages, Resource Disparity, Cross-Lingual Reasoning, Machine Translation  
+**Web**: [https://en.papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/](https://en.papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/)  
 
 ## TL;DR
 Google Research introduces DEEPSEA, the first comprehensive human-translated benchmark covering 12 Southeast Asian languages across high- and low-resource tiers on 5 NLP tasks, uncovering severe cross-lingual performance collapse in open-weights models and an overwhelming reliance on English cognitive representations.

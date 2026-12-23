@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ec4674b013741c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/depth_stereo/domain_generalized_stereo_matching_with_uncertainty-guided_data_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/depth_stereo/domain_generalized_stereo_matching_with_uncertainty-guided_data_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain Generalized Stereo Matching with Uncertainty-guided Data Augmentation
 
 **Conference**: AAAI2026  
 **arXiv**: [2508.01303](https://arxiv.org/abs/2508.01303)  
 **Code**: To be confirmed  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Matching, Domain Generalization, Data Augmentation, Uncertainty Modeling, Feature Consistency
+**Keywords**: Stereo Matching, Domain Generalization, Data Augmentation, Uncertainty Modeling, Feature Consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/depth_stereo/domain_generalized_stereo_matching_with_uncertainty-guided_data_augmentation/](https://en.papernotes.org/AAAI2026/depth_stereo/domain_generalized_stereo_matching_with_uncertainty-guided_data_augmentation/)  
 
 ## TL;DR
 

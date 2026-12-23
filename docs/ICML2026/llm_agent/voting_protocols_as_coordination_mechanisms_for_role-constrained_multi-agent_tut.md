@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b701092c5a090015
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/voting_protocols_as_coordination_mechanisms_for_role-constrained_multi-agent_tut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/voting_protocols_as_coordination_mechanisms_for_role-constrained_multi-agent_tut/) for clean math rendering, diagrams, and cross-venue search.
+
 # Voting Protocols as Coordination Mechanisms for Role-Constrained Multi-Agent Tutoring Systems
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08030](https://arxiv.org/abs/2606.08030)  
 **Code**: TBD  
 **Area**: LLM Agent  
-**Keywords**: Voting Protocols, Multi-agent Coordination, Role Constraints, Intelligent Tutoring Systems, Cooperative AI
+**Keywords**: Voting Protocols, Multi-agent Coordination, Role Constraints, Intelligent Tutoring Systems, Cooperative AI  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/voting_protocols_as_coordination_mechanisms_for_role-constrained_multi-agent_tut/](https://en.papernotes.org/ICML2026/llm_agent/voting_protocols_as_coordination_mechanisms_for_role-constrained_multi-agent_tut/)  
 
 ## TL;DR
 The paper situates four "tutoring agents" with non-overlapping responsibilities (Scaffolding/Correction/Encouragement/Metacognition) within the same tutoring turn, allowing them to propose, peer-review, and revise responses before using four distinct voting protocols (Plurality / Borda / Cumulative / Approval) to converge disagreements into a final response. Rather than simply proving "voting makes tutoring better," the study uses tutoring as an experimental testbed for **partially aligned but locally conflicting goals**, systematically characterizing how different voting rules induce divergent coordination behaviors.

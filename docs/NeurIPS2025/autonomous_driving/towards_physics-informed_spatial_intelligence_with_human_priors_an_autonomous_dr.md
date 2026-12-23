@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1388b52d52af0562
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_physics-informed_spatial_intelligence_with_human_priors_an_autonomous_dr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_physics-informed_spatial_intelligence_with_human_priors_an_autonomous_dr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Physics-Informed Spatial Intelligence with Human Priors: An Autonomous Driving Perspective
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.21160](https://arxiv.org/abs/2510.21160)  
 **Code**: [Project Page](https://guanlinwu123.github.io/sigbench)  
 **Area**: Autonomous Driving / Spatial Intelligence
-**Keywords**: Spatial Intelligence Grid, Visual Spatial Reasoning, Human Priors, Multimodal Large Language Models, Driving Scene Understanding
+**Keywords**: Spatial Intelligence Grid, Visual Spatial Reasoning, Human Priors, Multimodal Large Language Models, Driving Scene Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_physics-informed_spatial_intelligence_with_human_priors_an_autonomous_dr/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_physics-informed_spatial_intelligence_with_human_priors_an_autonomous_dr/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 748e05ae5708f81c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/physgen3d_crafting_a_miniature_interactive_world_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/physgen3d_crafting_a_miniature_interactive_world_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysGen3D: Crafting a Miniature Interactive World from a Single Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20746](https://arxiv.org/abs/2503.20746)  
 **Code**: None (Project Page: [https://by-luckk.github.io/PhysGen3D](https://by-luckk.github.io/PhysGen3D))  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-image 3D Reconstruction, Physical Simulation, Physics-based Rendering, Interactive Scenes, Image-to-Video
+**Keywords**: Single-image 3D Reconstruction, Physical Simulation, Physics-based Rendering, Interactive Scenes, Image-to-Video  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/physgen3d_crafting_a_miniature_interactive_world_from_a_single_image/](https://en.papernotes.org/CVPR2025/3d_reconstruction/physgen3d_crafting_a_miniature_interactive_world_from_a_single_image/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0441f9b23eea03bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal-Aware Reasoning Optimization for Video Temporal Grounding
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.09248](https://arxiv.org/abs/2606.09248)  
 **Code**: https://github.com/oceanflowlab/TaRO  
 **Area**: Multimodal VLM / Video Reasoning  
-**Keywords**: Video Temporal Grounding, Multimodal Large Language Models, Reinforcement Learning, Reasoning Quality Reward, Curriculum Learning
+**Keywords**: Video Temporal Grounding, Multimodal Large Language Models, Reinforcement Learning, Reasoning Quality Reward, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding/](https://en.papernotes.org/ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding/)  
 
 ## TL;DR
 This paper proposes TaRO to address the issue of "glitzy but insubstantial reasoning" in RL-trained Video Temporal Grounding (VTG). It constructs high-quality reasoning trajectories using dense captions for warm-starting and introduces a reward based on the "confidence drop after shuffling keyframes" to measure reasoning quality, forcing the model to truly "think with time."

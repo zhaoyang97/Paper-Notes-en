@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b14a42c206f87ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Text–Mask Consistency in Medical Image Segmentation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=riOevy2RwZ](https://openreview.net/forum?id=riOevy2RwZ)  
 **Code**: None  
 **Area**: Medical Imaging / Text-guided Segmentation / Multi-modal Alignment  
-**Keywords**: Text-mask consistency, Contrastive learning, Bi-directional attention, KAN, Medical segmentation
+**Keywords**: Text-mask consistency, Contrastive learning, Bi-directional attention, KAN, Medical segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/](https://en.papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/)  
 
 ## TL;DR
 To address the "mask-text mismatch" in text-guided medical segmentation, C2Seg proposes a two-stage scheme: the pre-training stage utilizes Cluster-aware Contrastive Learning (CaCL) with text-similarity-based soft labels to resolve false negative conflicts caused by templated clinical descriptions; the fusion stage employs Bi-directional Complementary Attention Module (BCAM) to explicitly construct a "language-dominant" spatial feature path, complemented by KAN gating for fine-grained selection, achieving simultaneous improvements in text-mask consistency and segmentation accuracy across four public medical datasets.

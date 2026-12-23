@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc78718f5a1c6fad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Describe, Don't Dictate: Semantic Image Editing with Natural Language Intent
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.20505](https://arxiv.org/abs/2508.20505)  
 **Code**: N/A  
 **Area**: Image Generation / Image Editing
-**Keywords**: semantic image editing, descriptive editing, Cross-Attentive UNet, LoRA, diffusion models
+**Keywords**: semantic image editing, descriptive editing, Cross-Attentive UNet, LoRA, diffusion models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/](https://en.papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4a09e482a057d801
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/ood-chameleon_is_algorithm_selection_for_ood_generalization_learnable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/ood-chameleon_is_algorithm_selection_for_ood_generalization_learnable/) for clean math rendering, diagrams, and cross-venue search.
+
 # OOD-Chameleon: Is Algorithm Selection for OOD Generalization Learnable?
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.02735](https://arxiv.org/abs/2410.02735)  
 **Code**: [GitHub - OOD-Chameleon](https://github.com/LiangzeJiang/OOD-Chameleon)  
 **Area**: OOD Generalization  
-**Keywords**: OOD generalization, algorithm selection, meta-learning, dataset descriptor, distribution shift
+**Keywords**: OOD generalization, algorithm selection, meta-learning, dataset descriptor, distribution shift  
+**Web**: [https://en.papernotes.org/ICML2025/others/ood-chameleon_is_algorithm_selection_for_ood_generalization_learnable/](https://en.papernotes.org/ICML2025/others/ood-chameleon_is_algorithm_selection_for_ood_generalization_learnable/)  
 
 ## TL;DR
 

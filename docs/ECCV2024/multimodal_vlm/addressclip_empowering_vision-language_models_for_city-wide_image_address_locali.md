@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 249f39bb163c26b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/) for clean math rendering, diagrams, and cross-venue search.
+
 # AddressCLIP: Empowering Vision-Language Models for City-wide Image Address Localization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08156](https://arxiv.org/abs/2407.08156)  
 **Code**: [GitHub](https://github.com/xsx1001/AddressCLIP)  
 **Area**: Multimodal VLM  
-**Keywords**: Image Address Localization, CLIP, Contrastive Learning, Manifold Learning, Vision-Language Models
+**Keywords**: Image Address Localization, CLIP, Contrastive Learning, Manifold Learning, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/](https://en.papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/)  
 
 ## TL;DR
 

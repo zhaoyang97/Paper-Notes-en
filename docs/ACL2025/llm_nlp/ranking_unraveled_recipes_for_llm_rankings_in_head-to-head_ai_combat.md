@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: d35a20db35c86073
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ranking Unraveled: Recipes for LLM Rankings in Head-to-Head AI Combat
 
 **Conference**: ACL 2025  
@@ -26,6 +29,7 @@ content_hash: d35a20db35c86073
 **Institution**: University of Michigan  
 **Area**: LLM Evaluation / Ranking Algorithms  
 **Keywords**: LLM ranking, Elo, Bradley-Terry, Glicko, Markov Chain, head-to-head evaluation, Chatbot Arena  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/](https://en.papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/)  
 
 ## TL;DR
 

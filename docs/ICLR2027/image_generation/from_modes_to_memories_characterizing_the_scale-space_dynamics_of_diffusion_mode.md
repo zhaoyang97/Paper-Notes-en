@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 2ddcbe7b24907816
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.39648](https://arxiv.org/abs/2609.39648)  
 **OpenReview**: [https://openreview.net/forum?id=w54AHTqSLe](https://openreview.net/forum?id=w54AHTqSLe)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Memorization Detection, Dynamical Systems, Scale Space, Critical Scale
+**Keywords**: Diffusion Models, Memorization Detection, Dynamical Systems, Scale Space, Critical Scale  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/](https://en.papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/)  
 
 ## TL;DR
 This paper reinterprets a trained diffusion model as a one-parameter family of deterministic dynamical systems indexed by noise scale, introducing the critical scale $\sigma_{\mathrm{c}}$—the largest noise level at which an example persists as a fixed-scale attractor—to detect and interpret memorization across duplication, overfitting, outliers, and Stable Diffusion.

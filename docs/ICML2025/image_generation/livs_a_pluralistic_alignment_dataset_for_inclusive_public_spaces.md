@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 4959924cbc5aba07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/livs_a_pluralistic_alignment_dataset_for_inclusive_public_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/livs_a_pluralistic_alignment_dataset_for_inclusive_public_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIVS: A Pluralistic Alignment Dataset for Inclusive Public Spaces
 
 **Conference**: ICML2025  
 **arXiv**: [2503.01894](https://arxiv.org/abs/2503.01894)  
 **Code**: [mid-space.one](https://mid-space.one)  
 **Area**: Dataset / Fairness / Pluralistic Alignment  
-**Keywords**: Pluralistic Alignment, Text-to-Image, DPO, Intersectionality, Urban Planning, Inclusive Design, Community Engagement
+**Keywords**: Pluralistic Alignment, Text-to-Image, DPO, Intersectionality, Urban Planning, Inclusive Design, Community Engagement  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/livs_a_pluralistic_alignment_dataset_for_inclusive_public_spaces/](https://en.papernotes.org/ICML2025/image_generation/livs_a_pluralistic_alignment_dataset_for_inclusive_public_spaces/)  
 
 ## TL;DR
 

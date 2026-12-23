@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7b2e5f0c713ebda2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/axis_efficient_human-agent-computer_interaction_with_api-first_llm-based_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/axis_efficient_human-agent-computer_interaction_with_api-first_llm-based_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AXIS: Efficient Human-Agent-Computer Interaction with API-First LLM-Based Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.17140](https://arxiv.org/abs/2409.17140)  
 **Code**: Not publicly available  
 **Area**: LLM/NLP  
-**Keywords**: API-first, UI Agent, skill exploration, cognitive load, Agent OS, Human-Agent-Computer Interaction
+**Keywords**: API-first, UI Agent, skill exploration, cognitive load, Agent OS, Human-Agent-Computer Interaction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/axis_efficient_human-agent-computer_interaction_with_api-first_llm-based_agents/](https://en.papernotes.org/ACL2025/llm_nlp/axis_efficient_human-agent-computer_interaction_with_api-first_llm-based_agents/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 497deeee31c59ee1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Prompting for Automating Zero-Shot Visual Recognition with LLMs
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.11755](https://arxiv.org/abs/2403.11755)  
 **Code**: [jmiemirza/Meta-Prompting](https://github.com/jmiemirza/Meta-Prompting)  
 **Area**: LLM/NLP  
-**Keywords**: zero-shot recognition, prompt ensembling, meta-prompting, VLM, LLM
+**Keywords**: zero-shot recognition, prompt ensembling, meta-prompting, VLM, LLM  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/](https://en.papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/)  
 
 ## TL;DR
 

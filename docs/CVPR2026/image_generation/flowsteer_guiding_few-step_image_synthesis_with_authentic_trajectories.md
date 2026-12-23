@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 636fb72227a72211
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowSteer: Guiding Few-Step Image Synthesis with Authentic Trajectories
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 636fb72227a72211
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Few-step distillation, Rectified Flow, Trajectory Alignment, Adversarial Distillation, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/](https://en.papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/)  
 
 ## TL;DR
 FlowSteer supplements the neglected ReFlow/PeRFlow few-step distillation path by guiding the student model along the teacher's **authentic generation trajectories** (instead of linear interpolation). By integrating Online Trajectory Alignment (OTA), trajectory-level adversarial distillation, and a rectified scheduler, it achieves 4-step generation quality on SD3 that surpasses mainstream methods like PCM, Hyper-SD, and Flash Diffusion.

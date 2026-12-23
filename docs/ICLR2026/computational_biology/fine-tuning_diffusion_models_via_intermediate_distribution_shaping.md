@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bad0f330c4d2767
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Tuning Diffusion Models via Intermediate Distribution Shaping
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.02692](https://arxiv.org/abs/2510.02692)  
 **Code**: None  
 **Area**: Computational Biology  
-**Keywords**: Diffusion Model Fine-tuning, Rejection Sampling, KL Regularization, Intermediate Distribution, Inverse Noise Correction
+**Keywords**: Diffusion Model Fine-tuning, Rejection Sampling, KL Regularization, Intermediate Distribution, Inverse Noise Correction  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/](https://en.papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/)  
 
 ## TL;DR
 This paper unifies rejection sampling fine-tuning methods into the GRAFT framework and proves that it implicitly performs KL-regularized reward maximization. Consequently, it proposes P-GRAFT to perform distribution shaping at intermediate denoising steps (achieving a better bias-variance trade-off) and Inverse Noise Correction to improve flow model quality without rewards, achieving an 8.81% VQAScore improvement on T2I tasks.

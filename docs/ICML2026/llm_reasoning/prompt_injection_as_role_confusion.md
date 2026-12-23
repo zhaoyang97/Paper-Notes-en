@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30401db5c2217823
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt Injection as Role Confusion
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.12277](https://arxiv.org/abs/2603.12277)  
 **Code**: https://role-confusion.github.io  
 **Area**: LLM Security / Mechanistic Interpretability  
-**Keywords**: Prompt Injection, Role Perception, CoT Forgery, Linear Probes, Instruction Hierarchy
+**Keywords**: Prompt Injection, Role Perception, CoT Forgery, Linear Probes, Instruction Hierarchy  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/](https://en.papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/)  
 
 ## TL;DR
 This paper attributes the root cause of "prompt injection" to a role confusion phenomenon where LLMs identify "who is speaking" in the latent space **using style rather than labels**. The authors propose "Role Probes" to quantify this confusion and design a CoT Forgery attack. This attack increases success rates from near 0% to over 60% across six frontier models. Furthermore, it demonstrates that the "role confusion degree" measured by probes can predict attack success before the model generates its first token.

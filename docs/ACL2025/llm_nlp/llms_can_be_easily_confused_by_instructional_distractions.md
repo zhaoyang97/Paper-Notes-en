@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23c2b57686cc4bd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Can Be Easily Confused by Instructional Distractions
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.04362](https://arxiv.org/abs/2502.04362)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Instructional Distraction, Instruction-Following Robustness, DIM-Bench, Data Processing Tasks, Input Confusability
+**Keywords**: Instructional Distraction, Instruction-Following Robustness, DIM-Bench, Data Processing Tasks, Input Confusability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/](https://en.papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/)  
 
 ## TL;DR
 

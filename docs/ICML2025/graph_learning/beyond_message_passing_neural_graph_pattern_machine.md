@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7242d35811745db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Message Passing: Neural Graph Pattern Machine
 
 **Conference**: ICML2025  
 **arXiv**: [2501.18739](https://arxiv.org/abs/2501.18739)  
 **Code**: [GitHub - GPM](https://github.com/Zehong-Wang/GPM)  
 **Area**: Graph Learning  
-**Keywords**: Graph Patterns, Random Walks, Message Passing, Substructure Encoding, Graph Transformer
+**Keywords**: Graph Patterns, Random Walks, Message Passing, Substructure Encoding, Graph Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/](https://en.papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/)  
 
 ## TL;DR
 This paper proposes the Neural Graph Pattern Machine (GPM), which samples graph patterns using random walks. It utilizes dual encoders for semantic and anonymous paths to capture node features and topological structures, respectively. A Transformer is then employed to identify task-relevant pattern tokens, bypassing the message-passing paradigm entirely and outperforming SOTA methods across node-, edge-, and graph-level tasks.

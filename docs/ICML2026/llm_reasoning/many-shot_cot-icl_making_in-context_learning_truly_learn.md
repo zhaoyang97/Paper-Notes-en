@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c47da25e7d969ca9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Many-Shot CoT-ICL: Making In-Context Learning Truly Learn
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13511](https://arxiv.org/abs/2605.13511)  
 **Code**: None  
 **Area**: Large Model Reasoning / In-Context Learning / Chain-of-Thought  
-**Keywords**: many-shot ICL, chain-of-thought, in-context test-time learning, demonstration ordering, curvature regularization
+**Keywords**: many-shot ICL, chain-of-thought, in-context test-time learning, demonstration ordering, curvature regularization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/](https://en.papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/)  
 
 ## TL;DR
 This paper systematically reveals that the "rules of thumb" for many-shot ICL in non-reasoning tasks **fail entirely** in CoT reasoning—similarity retrieval is actually harmful, and order sensitivity increases with the number of shots. The study reinterprets successful many-shot CoT as "in-context test-time learning" and proposes the CDS method, which orders demonstrations by embedding trajectory curvature, achieving a 5.42 pp improvement on 64-shot geometry problems.

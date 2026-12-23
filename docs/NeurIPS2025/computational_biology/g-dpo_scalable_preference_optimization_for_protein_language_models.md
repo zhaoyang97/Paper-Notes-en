@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5fb16357aec4719
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # g-DPO: Scalable Preference Optimization for Protein Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19474](https://arxiv.org/abs/2510.19474)  
 **Code**: Available  
 **Area**: LLM Alignment / Protein Engineering
-**Keywords**: DPO, Protein Language Models, Preference Optimization, Scalability, Mutational Landscape
+**Keywords**: DPO, Protein Language Models, Preference Optimization, Scalability, Mutational Landscape  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/](https://en.papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/)  
 
 ## TL;DR
 To address the quadratic growth of preference pairs with respect to sample size when applying DPO to protein language models (PLMs)—which renders training intractable—this paper proposes g-DPO: (1) redundant preference pairs are pruned via union-mask-based clustering in sequence space, retaining more informative comparisons within local neighborhoods; (2) grouped likelihood amortization via shared union masks enables computation of log-likelihoods for all sequences within a group in a single forward pass. Across three protein engineering tasks, g-DPO achieves statistically indistinguishable in silico and in vitro performance compared to standard DPO, while delivering 1.7–5.4× training speedups.

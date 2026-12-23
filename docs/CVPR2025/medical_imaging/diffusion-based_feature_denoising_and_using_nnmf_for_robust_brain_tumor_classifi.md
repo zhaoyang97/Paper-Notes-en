@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcf958e7523d931e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/diffusion-based_feature_denoising_and_using_nnmf_for_robust_brain_tumor_classifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/diffusion-based_feature_denoising_and_using_nnmf_for_robust_brain_tumor_classifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-Based Feature Denoising and Using NNMF for Robust Brain Tumor Classification
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13182](https://arxiv.org/abs/2603.13182)  
 **Code**: To be confirmed  
 **Area**: Medical Images  
-**Keywords**: Brain Tumor Classification, NNMF, Diffusion Denoising, Adversarial Robustness, AutoAttack
+**Keywords**: Brain Tumor Classification, NNMF, Diffusion Denoising, Adversarial Robustness, AutoAttack  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/diffusion-based_feature_denoising_and_using_nnmf_for_robust_brain_tumor_classifi/](https://en.papernotes.org/CVPR2025/medical_imaging/diffusion-based_feature_denoising_and_using_nnmf_for_robust_brain_tumor_classifi/)  
 
 ## TL;DR
 

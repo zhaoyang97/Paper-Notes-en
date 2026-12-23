@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb8a6ca4f8ca0f77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hilbert Curve-Based Attention Enabling Topology-Preserving Image Tensor Representation for Semantic Segmentation Network
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Hilbert_Curve-Based_Attention_Enabling_Topology_Preserving_Image_Tensor_Representation_for_Semantic_CVPR_2026_paper.html)  
 **Code**: https://github.com/mumu-k/TPSegformer  
 **Area**: Semantic Segmentation  
-**Keywords**: Building Defect Segmentation, Hilbert Curve, Topology Preservation, Self-Attention, UAV Inspection
+**Keywords**: Building Defect Segmentation, Hilbert Curve, Topology Preservation, Self-Attention, UAV Inspection  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/](https://en.papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/)  
 
 ## TL;DR
 Aiming at building surface defect segmentation from UAV images, this paper proposes TPSegformer. Before the attention calculation in the decoder, it utilizes the **Hilbert curve** instead of traditional row-major flattening to compress 2D features into 1D sequences, thereby preserving the spatial adjacency of pixels during dimensionality reduction. Combined with dual-branch feature enhancement, high-low resolution fusion, and joint auxiliary supervision using Dice and edge losses, it achieves 80.77% mIoU and 90.22% Acc on the self-built BD3 defect dataset.

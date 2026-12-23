@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f02dcfbe6f40c601
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlattenGPT: Depth Compression for Transformer with Layer Flattening
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.08858](https://arxiv.org/abs/2602.08858)  
 **Code**: Not disclosed  
 **Area**: Model Compression / LLM Acceleration / Depth Pruning  
-**Keywords**: LLM Pruning, Depth Compression, Layer Merging, Channel Pruning, Nyström Approximation
+**Keywords**: LLM Pruning, Depth Compression, Layer Merging, Channel Pruning, Nyström Approximation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/](https://en.papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/)  
 
 ## TL;DR
 This paper proposes FlattenGPT, which first "flattens" adjacent Transformer layers with high input similarity into a single layer of $2\times$ width (preserving all parameter knowledge) and then applies channel pruning to restore the width to its original scale. This approach achieves the inference speedup of depth compression while avoiding the performance collapse caused by knowledge loss in traditional layer pruning.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 224f4712e19d43a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/) for clean math rendering, diagrams, and cross-venue search.
+
 # DDSF: Robust Few-Shot Learning via Disentangled Subspaces with Determinantal Point Process
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 224f4712e19d43a4
 **Code**: https://github.com/24sleeping90/DDSF  
 **Area**: Few-Shot Learning  
 **Keywords**: Robust Few-Shot Learning, Determinantal Point Process (DPP), Subspace Disentanglement, Diffusion Repair, Prototypical Networks  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/](https://en.papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/)  
 
 ## TL;DR
 To address prototype drift caused by noise/hard positive contamination in few-shot support sets, DDSF utilizes the Determinantal Point Process (DPP) to unify a "Filter-Repair-Expand" pipeline: first, suspicious samples are identified via DPP probabilistic inference rather than being discarded; second, they are "repaired" into effective features using a DPP volume-gradient-guided diffusion process; finally, class representations are expanded from fragile mean points into disentangled shared/unique subspaces. On the Meta-Dataset with OOD contamination, DDSF improves accuracy from the Prev. SOTA of 47.0% to 61.6% under 70% noise.

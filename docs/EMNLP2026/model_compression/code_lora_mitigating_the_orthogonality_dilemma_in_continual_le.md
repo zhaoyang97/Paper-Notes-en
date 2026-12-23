@@ -16,6 +16,9 @@ date: 2026-11-10
 content_hash: e9754ff065791e35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs via Knowledge Consolidation and Decoupling
 
 **Conference**: EMNLP 2026  
@@ -23,6 +26,7 @@ content_hash: e9754ff065791e35
 **Code**: [https://github.com/Estrellajer/CoDe-LoRA](https://github.com/Estrellajer/CoDe-LoRA)  
 **Area**: Model Compression  
 **Keywords**: Continual Learning, Parameter-Efficient Fine-Tuning, Orthogonal Projection, Knowledge Consolidation, Semantic Routing  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/](https://en.papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/)  
 
 ## TL;DR
 Addressing the "Orthogonality Dilemma" where strict geometric parameter isolation blocks transferable representation reuse across related tasks, CoDe-LoRA decouples continual adaptation into a shared consolidation branch stabilized by adaptive null-space projection with dynamic scaling and a task-specific expert pool equipped with prototype confidence fallback, consistently outperforming prior SOTA under replay-free constraints.

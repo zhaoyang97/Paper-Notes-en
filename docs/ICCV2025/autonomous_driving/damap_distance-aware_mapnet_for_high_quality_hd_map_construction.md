@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afb501a3cd0acf5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/damap_distance-aware_mapnet_for_high_quality_hd_map_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/damap_distance-aware_mapnet_for_high_quality_hd_map_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAMap: Distance-aware MapNet for High Quality HD Map Construction
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.22675](https://arxiv.org/abs/2510.22675)  
 **Code**: [github.com/jpdong-xjtu/DAMap](https://github.com/jpdong-xjtu/DAMap)  
 **Area**: Autonomous Driving / Online HD Map Construction
-**Keywords**: HD Map, High-Quality Prediction, Task Alignment, Deformable Attention, Focal Loss
+**Keywords**: HD Map, High-Quality Prediction, Task Alignment, Deformable Attention, Focal Loss  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/damap_distance-aware_mapnet_for_high_quality_hd_map_construction/](https://en.papernotes.org/ICCV2025/autonomous_driving/damap_distance-aware_mapnet_for_high_quality_hd_map_construction/)  
 
 ## TL;DR
 

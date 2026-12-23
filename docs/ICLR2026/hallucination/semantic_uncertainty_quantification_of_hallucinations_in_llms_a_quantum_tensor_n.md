@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dd1f2bb013c779d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Uncertainty Quantification of Hallucinations in LLMs: A Quantum Tensor Network Based Method
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=11kPIEkj75](https://openreview.net/forum?id=11kPIEkj75)  
 **Code**: https://github.com/pragasv/semantic-entropy-UQ-  
 **Area**: LLM Hallucination Detection / Uncertainty Quantification  
-**Keywords**: Hallucination Detection, Semantic Entropy, Uncertainty Quantification, Quantum Tensor Network, Entropy Maximization
+**Keywords**: Hallucination Detection, Semantic Entropy, Uncertainty Quantification, Quantum Tensor Network, Entropy Maximization  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/](https://en.papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/)  
 
 ## TL;DR
 To address the blind spot where semantic entropy ignores the "stochastic fluctuations of token sequence probabilities themselves," this paper embeds the kernel mean embedding (KME) of sequence probabilities as a wave function of a Quantum Tensor Network (QTN). It employs perturbation theory to calculate the local uncertainty of each probability in a one-shot manner. These probabilities are then calibrated via "entropy maximization + KL penalty weighted by inverse uncertainty" to derive an interpretable Semantic Rényi Entropy that is more sensitive to confabulation. Across 116 experimental setups involving 4 datasets, 8 models, and 3 quantization levels, the method consistently outperforms SOTA in AUROC/AURAC.

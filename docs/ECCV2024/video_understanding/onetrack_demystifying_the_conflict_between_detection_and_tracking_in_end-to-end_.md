@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8bd8d4b329739b54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneTrack: Demystifying the Conflict Between Detection and Tracking in End-to-End 3D Trackers
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Video Understanding / 3D Object Tracking  
-**Keywords**: 3D Multi-Object Tracking, Detection-Tracking Conflict, Gradient Coordination, End-to-End Tracking, nuScenes
+**Keywords**: 3D Multi-Object Tracking, Detection-Tracking Conflict, Gradient Coordination, End-to-End Tracking, nuScenes  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/](https://en.papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/)  
 
 ## TL;DR
 This paper provides an in-depth analysis of the fundamental cause of the performance conflict between detection and tracking tasks in end-to-end 3D trackers—subtle differences in positive sample assignment lead to contradictory classification gradients. It proposes OneTrack, which leverages gradient coordination, query grouping, and attention masking to achieve conflict-free joint optimization of detection and tracking under a unified feature representation for the first time, achieving SOTA performance on nuScenes.

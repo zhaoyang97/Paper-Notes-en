@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3c615ded84a3a4f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Visual SLAM using a General 3D Prior
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3c615ded84a3a4f5
 **Code**: https://github.com/PRBonn/Pi3MOS-SLAM  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Dynamic SLAM, Feed-forward Reconstruction Model, Moving Object Segmentation, Monocular Pose Estimation, Scale Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/](https://en.papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/)  
 
 ## TL;DR
 This work tightly couples classic patch-based optical flow SLAM (DPV-SLAM) with a feed-forward 3D reconstruction foundational model ($\pi^3$): it uses motion masks predicted by the feed-forward model to filter dynamic pixels, stabilizes bundle adjustment with its depth priors, and resolves the inter-batch scale drift of the feed-forward model via scale alignment with the SLAM sparse point cloud. This achieves accurate poses, clean motion segmentation, and scale-consistent dense depth in dynamic scenes.

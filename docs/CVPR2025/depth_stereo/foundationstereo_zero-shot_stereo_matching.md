@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d54dae341b772a9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoundationStereo: Zero-Shot Stereo Matching
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: d54dae341b772a9b
 **Code**: [https://nvlabs.github.io/FoundationStereo/](https://nvlabs.github.io/FoundationStereo/)  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Zero-shot stereo matching, foundation model, monocular depth prior, synthetic data, cost volume filtering  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/](https://en.papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/)  
 
 ## TL;DR
 Presents FoundationStereo, a large-scale foundation model for stereo depth estimation. By leveraging a million-scale high-fidelity synthetic dataset, fusing monocular depth priors via a Side-Tuning Adapter, and adopting a hybrid cost volume filtering mechanism (incorporating Axial-Planar Convolution and Disparity Transformer), this method achieves strong zero-shot generalization performance without requiring target-domain fine-tuning.

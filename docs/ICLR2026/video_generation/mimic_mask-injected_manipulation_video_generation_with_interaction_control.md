@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c5b48d1d6546ba9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIMIC: Mask-Injected Manipulation Video Generation with Interaction Control
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6c5b48d1d6546ba9
 **Code**: To be confirmed  
 **Area**: Video Generation / Embodied Manipulation / Controllable Video Diffusion  
 **Keywords**: Manipulation Video Generation, Reference Video-Driven, Interaction Mask, Image-to-Video Diffusion, Motion Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/](https://en.papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/)  
 
 ## TL;DR
 MIMIC decomposes "generating manipulation videos" into two stages: first, an Interaction-Motion-Aware (IMA) attention mechanism learns a sequence of semantic masks from a reference video to serve as motion trajectories; second, Pair Prompt Control renders these masks into frames, generating high-fidelity and controllable manipulation videos while preserving contact-rich interaction semantics.

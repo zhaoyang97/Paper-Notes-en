@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1dd99026cb88fce6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # People who frequently use ChatGPT for writing tasks are accurate and robust detectors of AI-generated text
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 1dd99026cb88fce6
 **Code**: [https://github.com/jenna-russell/human_detectors](https://github.com/jenna-russell/human_detectors)  
 **Area**: AI Safety  
 **Keywords**: AI text detection, human detectors, LLM writing, human-AI comparison, robustness  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/](https://en.papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/)  
 
 ## TL;DR
 Through an experiment with 1,740 annotations, it was found that human annotators who frequently use LLMs for writing tasks can detect AI-generated text with extremely high accuracy (only 1/300 errors via a 5-person majority vote). Even when facing paraphrasing and humanization evasion strategies, they perform significantly better than most automated detectors.

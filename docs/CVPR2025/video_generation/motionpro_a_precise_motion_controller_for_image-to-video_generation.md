@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5080f00a38622fb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/motionpro_a_precise_motion_controller_for_image-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/motionpro_a_precise_motion_controller_for_image-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionPro: A Precise Motion Controller for Image-to-Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.20287](https://arxiv.org/abs/2505.20287)  
 **Code**: [https://github.com/zhw-zhang/MotionPro-page](https://github.com/zhw-zhang/MotionPro-page)  
 **Area**: Video Generation  
-**Keywords**: Image-to-Video Generation, Motion Control, Region-wise Trajectory, Motion Mask, Diffusion Models
+**Keywords**: Image-to-Video Generation, Motion Control, Region-wise Trajectory, Motion Mask, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/motionpro_a_precise_motion_controller_for_image-to-video_generation/](https://en.papernotes.org/CVPR2025/video_generation/motionpro_a_precise_motion_controller_for_image-to-video_generation/)  
 
 ## TL;DR
 

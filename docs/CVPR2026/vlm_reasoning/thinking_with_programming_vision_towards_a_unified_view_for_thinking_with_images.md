@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9adcf640f93e13e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking with Programming Vision: Towards a Unified View for Thinking with Images
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9adcf640f93e13e5
 **Code**: https://github.com/ByteDance-BandAI/CodeVision  
 **Area**: Multimodal VLM  
 **Keywords**: Thinking with Images, Code-as-tool, Tool calling, Reinforcement Learning, Dense process rewards  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/)  
 
 ## TL;DR
 This paper proposes CodeVision, which enables MLLMs to directly "write code" as a unified tool interface to manipulate images (rotation, flipping, cropping, enhancement, etc.). It employs a two-stage training process of "SFT cold-start + dense process reward RL" to empower the model with robust multi-turn, multi-tool reasoning capabilities on images contaminated by orientation perturbations. CodeVision achieves an average Gain of over ten points on a self-constructed orientation transformation benchmark compared to base models and nearly doubles the score of the second-best model on the multi-tool benchmark MVToolBench.

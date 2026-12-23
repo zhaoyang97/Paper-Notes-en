@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d4b5d59fe0d460be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/improving_model_factuality_with_fine-grained_critique-based_evaluator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/improving_model_factuality_with_fine-grained_critique-based_evaluator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Model Factuality with Fine-grained Critique-based Evaluator
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: d4b5d59fe0d460be
 **Code**: Unavailable  
 **Area**: LLM Safety  
 **Keywords**: Factuality, Hallucination, Critique-based Evaluator, Preference Training, FenCE  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/improving_model_factuality_with_fine-grained_critique-based_evaluator/](https://en.papernotes.org/ACL2025/llm_safety/improving_model_factuality_with_fine-grained_critique-based_evaluator/)  
 
 ## TL;DR
 

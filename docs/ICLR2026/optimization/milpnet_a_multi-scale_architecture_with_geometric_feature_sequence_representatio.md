@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 84d456fe99d840bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # MILPnet: A Multi-Scale Architecture with Geometric Feature Sequence Representations for Advancing MILP Problems
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 84d456fe99d840bd
 **Code**: [https://github.com/ijklkjhggfajhhjkj/Seq_MILP](https://github.com/ijklkjhggfajhhjkj/Seq_MILP)  
 **Area**: Combinatorial Optimization / Learning to Optimize (MILP Representation Learning)  
 **Keywords**: Mixed Integer Linear Programming, MILP, Geometric Sequence Representation, Multi-scale Attention, Foldable MILP, WL-test, Feasibility Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/](https://en.papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/)  
 
 ## TL;DR
 The authors reformulate MILP instances from "bipartite graphs" into "geometric feature sequences." By employing multi-scale hybrid attention modeling, the approach fundamentally bypasses the expressiveness bottleneck of GNNs restricted by the Weisfeiler-Lehman (WL) test—which fails to distinguish **Foldable MILPs**—while providing theoretical guarantees for approximating feasibility, optimal solutions, and optimal value mappings.

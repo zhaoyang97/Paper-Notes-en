@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d878d8d2711785d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/quantum_algorithms_for_finite-horizon_markov_decision_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/quantum_algorithms_for_finite-horizon_markov_decision_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantum Algorithms for Finite-horizon Markov Decision Processes
 
 **Conference**: ICML2025  
 **arXiv**: [2508.05712](https://arxiv.org/abs/2508.05712)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Quantum algorithms, finite-horizon MDPs, quantum value iteration, quantum speedup, sample complexity lower bounds
+**Keywords**: Quantum algorithms, finite-horizon MDPs, quantum value iteration, quantum speedup, sample complexity lower bounds  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/quantum_algorithms_for_finite-horizon_markov_decision_processes/](https://en.papernotes.org/ICML2025/image_generation/quantum_algorithms_for_finite-horizon_markov_decision_processes/)  
 
 ## TL;DR
 

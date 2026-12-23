@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6dbe4694a1275f15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cactus: Accelerating Auto-Regressive Decoding with Constrained Acceptance Speculative Sampling
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6dbe4694a1275f15
 **Code**: [https://github.com/MANGA-UOFA/Cactus](https://github.com/MANGA-UOFA/Cactus)  
 **Area**: LLM Inference Acceleration / Speculative Sampling  
 **Keywords**: Speculative sampling, constrained optimization, KL divergence, acceptance rate, lossless decoding, LLM inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/](https://en.papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/)  
 
 ## TL;DR
 This paper reformulates speculative sampling as a constrained optimization problem—"maximizing acceptance rate under controlled divergence constraints"—and proposes Cactus. By reading only one probability value of a candidate token and adding a "bonus" determined by $q$ and a divergence budget $\delta$, it significantly improves acceptance rate and throughput while keeping the deviation from the verifier distribution controllable.

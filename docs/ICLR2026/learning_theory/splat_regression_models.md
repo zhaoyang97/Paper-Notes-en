@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 94016142a9fa214e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/splat_regression_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/splat_regression_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splat Regression Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rubeJmT1XM](https://openreview.net/forum?id=rubeJmT1XM)  
 **Area**: Learning Theory / Function Approximation  
-**Keywords**: Function Approximation, Gaussian Splatting, Wasserstein-Fisher-Rao Gradient Flow, Physics-Informed Modeling, Non-parametric Regression
+**Keywords**: Function Approximation, Gaussian Splatting, Wasserstein-Fisher-Rao Gradient Flow, Physics-Informed Modeling, Non-parametric Regression  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/splat_regression_models/](https://en.papernotes.org/ICLR2026/learning_theory/splat_regression_models/)  
 
 ## TL;DR
 This paper proposes Splat Regression Models—a class of function approximators that represent output as a weighted mixture of "heterogeneous, anisotropic bump functions (splats)," optimized via Wasserstein-Fisher-Rao gradient flow in measure space. The framework incorporates the popular 3D Gaussian Splatting as a special case and outperforms KAN/MLP by $10\sim100\times$ in terms of error across low-dimensional approximation, regression, and physics-informed fitting tasks using significantly fewer parameters.

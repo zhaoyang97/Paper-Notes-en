@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d49674790fef1aa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/uncovering_graph_reasoning_in_decoder-only_transformers_with_circuit_tracing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/uncovering_graph_reasoning_in_decoder-only_transformers_with_circuit_tracing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering Graph Reasoning in Decoder-only Transformers with Circuit Tracing
 
 **Conference**: NeurIPS 2025 (Workshop on Efficient Reasoning)  
 **arXiv**: [2509.20336](https://arxiv.org/abs/2509.20336)  
 **Code**: None  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: Graph Reasoning, Transformer, Circuit Tracing, Token Merging, Structural Memorization
+**Keywords**: Graph Reasoning, Transformer, Circuit Tracing, Token Merging, Structural Memorization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/uncovering_graph_reasoning_in_decoder-only_transformers_with_circuit_tracing/](https://en.papernotes.org/NeurIPS2025/interpretability/uncovering_graph_reasoning_in_decoder-only_transformers_with_circuit_tracing/)  
 
 ## TL;DR
 

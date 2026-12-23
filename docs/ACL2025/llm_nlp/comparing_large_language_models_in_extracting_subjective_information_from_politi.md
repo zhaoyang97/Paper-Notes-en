@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c20c494bf59c6994
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparing Large Language Models in Extracting Subjective Information from Political News
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Subjective Information Extraction, Political News Analysis, LLM Evaluation, Sentiment Analysis, Stance Detection
+**Keywords**: Subjective Information Extraction, Political News Analysis, LLM Evaluation, Sentiment Analysis, Stance Detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/](https://en.papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/)  
 
 ## TL;DR
 This paper systematically compares the capabilities of various large language models in extracting subjective information (sentiment inclination, stance, bias, framing effects, etc.) from political news, finding that different LLMs exhibit significant performance variations across different dimensions of subjective information extraction, while revealing the impact of the LLMs' inherent political biases on the extraction results.

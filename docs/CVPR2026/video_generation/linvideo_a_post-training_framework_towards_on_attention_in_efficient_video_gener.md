@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db59098054952b36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/linvideo_a_post-training_framework_towards_on_attention_in_efficient_video_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/linvideo_a_post-training_framework_towards_on_attention_in_efficient_video_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # LinVideo: A Post-Training Framework towards O(n) Attention in Efficient Video Generation
 
 **Conference**: CVPR2026  
 **arXiv**: [2510.08318](https://arxiv.org/abs/2510.08318)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: linear attention, video diffusion, post-training, efficient inference, distribution matching
+**Keywords**: linear attention, video diffusion, post-training, efficient inference, distribution matching  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/linvideo_a_post-training_framework_towards_on_attention_in_efficient_video_gener/](https://en.papernotes.org/CVPR2026/video_generation/linvideo_a_post-training_framework_towards_on_attention_in_efficient_video_gener/)  
 
 ## TL;DR
 

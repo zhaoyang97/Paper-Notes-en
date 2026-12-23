@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44f2b45e5889f416
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenieDrive: Towards Physics-Aware Driving World Model with 4D Occupancy Guided Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_GenieDrive_Towards_Physics-Aware_Driving_World_Model_with_4D_Occupancy_Guided_CVPR_2026_paper.html)  
 **Code**: To be confirmed (visualizations available on project homepage)  
 **Area**: Autonomous Driving / Driving World Models / Video Generation  
-**Keywords**: Driving World Models, 4D Occupancy, Tri-plane VAE, Multi-view Video Generation, Physics-Aware
+**Keywords**: Driving World Models, 4D Occupancy, Tri-plane VAE, Multi-view Video Generation, Physics-Aware  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/](https://en.papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/)  
 
 ## TL;DR
 GenieDrive decouples the black-box process of "generating video directly from driving actions" into two stages: first, using a lightweight occupancy world model with only 3.47M parameters to predict future occupancy from historical 4D occupancy and driving controls (physics constraint); second, projecting the occupancy into semantic maps to guide a pre-trained video model to generate multi-view driving videos. This achieves a relative improvement of 7.2% in mIoU for occupancy prediction at 41 FPS inference, a relative decrease of 20.7% in FVD for video generation, and enables the generation of up to 241 frames (~20s) of editable, multi-view consistent, and physics-aware driving videos.

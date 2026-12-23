@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06e007cd7a0f180c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Template-assisted Contrastive Learning of Task-oriented Dialogue Sentence Embeddings
 
 **Conference**: ACL 2026  
 **arXiv**: [2305.14299](https://arxiv.org/abs/2305.14299)  
 **Code**: [GitHub](https://github.com/minsik-ai/Template-Contrastive-Embedding)  
 **Area**: LLM (Other)  
-**Keywords**: Dialogue sentence embeddings, contrastive learning, template augmentation, intent classification, unsupervised representation learning
+**Keywords**: Dialogue sentence embeddings, contrastive learning, template augmentation, intent classification, unsupervised representation learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/](https://en.papernotes.org/ACL2026/llm_nlp/template-assisted_contrastive_learning_of_task-oriented_dialogue_sentence_embedd/)  
 
 ## TL;DR
 The TaDSE framework is proposed to utilize existing template information in dialogues as auxiliary anchors. Through three stages—template-aware data augmentation, paired contrastive training, and semantic compression inference—it significantly improves the quality of task-oriented dialogue sentence embeddings in unsupervised settings, outperforming previous SOTA and even surpassing supervised commercial embedding models across five benchmarks.

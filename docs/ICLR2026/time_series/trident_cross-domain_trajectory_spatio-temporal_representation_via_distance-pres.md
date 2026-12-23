@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: bb02b9d533e7d06a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRIDENT: Cross-Domain Trajectory Spatio-Temporal Representation via Distance-Preserving Triplet Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gOk3o4lMRD](https://openreview.net/forum?id=gOk3o4lMRD)  
 **Area**: Spatio-Temporal Sequences / Trajectory Representation Learning / Self-Supervised Metric Learning  
-**Keywords**: Trajectory Similarity, Spatio-Temporal Representation, Triplet Learning, Distance Preservation, Cross-Domain Generalization
+**Keywords**: Trajectory Similarity, Spatio-Temporal Representation, Triplet Learning, Distance Preservation, Cross-Domain Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/](https://en.papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/)  
 
 ## TL;DR
 TRIDENT utilizes a unified architecture (GCN spatial embedding + Date2Vec temporal embedding + Bi-directional Cross-Attention Encoder + non-linear tanh projection pooling) to simultaneously model continuous GPS trajectories and discrete badminton hit-point trajectories. It introduces a "Distance-Preserving Multi-kernel Triplet Loss" to align distances in the embedding space with the original trajectory space, consistently outperforming strong baselines in retrieval accuracy, training efficiency, and cross-domain generalization.

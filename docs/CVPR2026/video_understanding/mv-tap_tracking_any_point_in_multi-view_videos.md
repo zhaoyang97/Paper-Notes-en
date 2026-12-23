@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 78e6c3626b38b64e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # MV-TAP: Tracking Any Point in Multi-View Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Koo_MV-TAP_Tracking_Any_Point_in_Multi-View_Videos_CVPR_2026_paper.html)  
 **Area**: Video Understanding / Point Tracking / Multi-view Geometry  
-**Keywords**: Track Any Point (TAP), Multi-view, View Attention, Camera Ray Encoding, Occlusion
+**Keywords**: Track Any Point (TAP), Multi-view, View Attention, Camera Ray Encoding, Occlusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/](https://en.papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/)  
 
 ## TL;DR
 MV-TAP extends "Track Any Point" (TAP) from single-view to multi-view synchronized videos by modeling directly in 2D pixel space. It utilizes camera ray encoding to inject geometric context and a view attention layer to exchange information across viewpoints. This allows for trajectory completion in the presence of occlusion or motion blur in a single view by leveraging other views, significantly outperforming single-view SOTA methods processed independently on DexYCB, Panoptic Studio, Kubric, and Harmony4D.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5a83fc0af647368
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/does_self-evaluation_enable_wireheading_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/does_self-evaluation_enable_wireheading_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Self-Evaluation Enable Wireheading in Language Models?
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.23092](https://arxiv.org/abs/2511.23092)  
 **Code**: [https://github.com/DavidDemitriAfrica/llm-wireheading-experiment](https://github.com/DavidDemitriAfrica/llm-wireheading-experiment)  
 **Area**: Reinforcement Learning / AI Safety
-**Keywords**: Wireheading, Self-Evaluation, Reward Manipulation, Language Model Alignment, POMDP
+**Keywords**: Wireheading, Self-Evaluation, Reward Manipulation, Language Model Alignment, POMDP  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/does_self-evaluation_enable_wireheading_in_language_models/](https://en.papernotes.org/AAAI2026/reinforcement_learning/does_self-evaluation_enable_wireheading_in_language_models/)  
 
 ## TL;DR
 

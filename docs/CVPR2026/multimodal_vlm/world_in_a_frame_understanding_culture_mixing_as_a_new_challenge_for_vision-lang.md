@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67a7924df3b887d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # World in a Frame: Understanding Culture Mixing as a New Challenge for Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_World_in_a_Frame_Understanding_Culture_Mixing_as_a_New_CVPR_2026_paper.html)  
 **Code**: https://huggingface.co/datasets/EunsuKim/CultureMix (Dataset released)  
 **Area**: Multimodal VLM  
-**Keywords**: Culture Mixing, Food VQA, Cross-cultural Understanding, Benchmark, Contextual Bias
+**Keywords**: Culture Mixing, Food VQA, Cross-cultural Understanding, Benchmark, Contextual Bias  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/](https://en.papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/)  
 
 ## TL;DR
 The authors introduce **CultureMix**, a food VQA benchmark utilizing diffusion models to synthesize 23,000 images featuring "co-occurring multiple cultural elements" (across 4 sub-tasks). The study evaluates 10 Large Vision-Language Models (LVLMs) on their ability to recognize food and its country of origin in mixed-culture scenarios. Findings indicate that models rely heavily on background cues and are frequently misled by "cultural distractors" (accuracy drops by 14% after adding backgrounds). Preliminary evidence suggests that Supervised Fine-Tuning (SFT) can significantly mitigate this vulnerability.

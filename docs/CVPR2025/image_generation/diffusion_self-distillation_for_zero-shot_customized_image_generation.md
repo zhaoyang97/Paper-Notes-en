@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8890404c18a8fed3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/diffusion_self-distillation_for_zero-shot_customized_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/diffusion_self-distillation_for_zero-shot_customized_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Self-Distillation for Zero-Shot Customized Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18616](https://arxiv.org/abs/2411.18616)  
 **Code**: [https://primecai.github.io/dsd](https://primecai.github.io/dsd)  
 **Area**: Image Generation / Personalization  
-**Keywords**: Self-Distillation, Zero-Shot Customization, Identity-Preserving Generation, Diffusion Models, Synthetic Paired Data
+**Keywords**: Self-Distillation, Zero-Shot Customization, Identity-Preserving Generation, Diffusion Models, Synthetic Paired Data  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/diffusion_self-distillation_for_zero-shot_customized_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/diffusion_self-distillation_for_zero-shot_customized_image_generation/)  
 
 ## TL;DR
 This paper proposes Diffusion Self-Distillation (DSD), which leverages the emergent capability of pre-trained T2I models to generate consistent grid images in order to automatically construct identity-preserving paired datasets (using LLMs for prompt generation and VLMs for filtering). The same model is then fine-tuned to achieve zero-shot identity-preserving image generation, delivering results close to DreamBooth without requiring test-time optimization.

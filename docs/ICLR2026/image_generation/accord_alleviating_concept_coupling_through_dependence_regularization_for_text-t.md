@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4b82caae2e306e14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACCORD: Alleviating Concept Coupling through Dependence Regularization for Text-to-Image Diffusion Personalization
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/antgroup/ACCORD](https://github.com/antgroup/ACCORD)  
 **Area**: Image Generation / Diffusion Personalization  
 **Keywords**: Concept Coupling, Text-to-Image Personalization, Dependence Regularization, DreamBooth, Plug-and-Play Loss  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/](https://en.papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/)  
 
 ## TL;DR
 ACCORD formalizes "concept coupling" (entanglement between subjects and contexts) in text-to-image personalization as a statistical dependence problem for the first time. It decomposes the total dependence discrepancy into two computable sources: "denoising dependence discrepancy" and "prior dependence discrepancy," eliminating them via two plug-and-play regularization losses (DDLoss + PDLoss). This improves both text controllability and fidelity across subject, style, and face personalization.

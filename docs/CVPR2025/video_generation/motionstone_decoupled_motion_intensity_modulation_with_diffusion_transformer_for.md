@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10693bca77c55c6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/motionstone_decoupled_motion_intensity_modulation_with_diffusion_transformer_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/motionstone_decoupled_motion_intensity_modulation_with_diffusion_transformer_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionStone: Decoupled Motion Intensity Modulation with Diffusion Transformer for Image-to-Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.05848](https://arxiv.org/abs/2412.05848)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Image-to-Video Generation, Motion Intensity Estimation, Object/Camera Motion Decoupling, Contrastive Learning, Diffusion Models
+**Keywords**: Image-to-Video Generation, Motion Intensity Estimation, Object/Camera Motion Decoupling, Contrastive Learning, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/motionstone_decoupled_motion_intensity_modulation_with_diffusion_transformer_for/](https://en.papernotes.org/CVPR2025/video_generation/motionstone_decoupled_motion_intensity_modulation_with_diffusion_transformer_for/)  
 
 ## TL;DR
 

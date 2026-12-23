@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d0fc8e513b160ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/4d_visual_pretraining_for_robot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/4d_visual_pretraining_for_robot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4D Visual Pre-training for Robot Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.17230](https://arxiv.org/abs/2508.17230)  
 **Code**: [https://github.com/JackHck/FVP](https://github.com/JackHck/FVP)  
 **Area**: Robotics  
-**Keywords**: Point cloud pre-training, diffusion models, imitation learning, 3D representation learning, robot manipulation
+**Keywords**: Point cloud pre-training, diffusion models, imitation learning, 3D representation learning, robot manipulation  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/4d_visual_pretraining_for_robot_learning/](https://en.papernotes.org/ICCV2025/robotics/4d_visual_pretraining_for_robot_learning/)  
 
 ## TL;DR
 FVP formulates 3D visual pre-training as a *next-point-cloud-prediction* problem, training a conditional diffusion model to predict the current-frame point cloud from historical-frame point clouds. This approach achieves a 28% average success rate improvement over DP3 across 12 real-world manipulation tasks, establishing a new state of the art.

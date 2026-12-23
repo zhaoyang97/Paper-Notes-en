@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 78bebc18ec0099e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Practical Approach for Building Production-Grade Conversational Agents with Workflow Graphs
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23006](https://arxiv.org/abs/2505.23006)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Conversational Agents, Workflow Graphs, DAG Framework, E-commerce Agent, Fine-Tuning Strategy
+**Keywords**: Conversational Agents, Workflow Graphs, DAG Framework, E-commerce Agent, Fine-Tuning Strategy  
+**Web**: [https://en.papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/](https://en.papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/)  
 
 ## TL;DR
 

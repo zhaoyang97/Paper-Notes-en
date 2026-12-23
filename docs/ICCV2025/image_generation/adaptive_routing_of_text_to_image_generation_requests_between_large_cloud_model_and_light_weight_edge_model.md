@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 83cd7528d1a74005
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text_to_image_generation_requests_between_large_cloud_model_and_light_weight_edge_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text_to_image_generation_requests_between_large_cloud_model_and_light_weight_edge_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Routing of Text-to-Image Generation Requests Between Large Cloud Model and Light-Weight Edge Model
 
 **Conference**: ICCV 2025
 **Code**: N/A  
 **Area**: Text-to-Image Generation / Model Routing
-**Keywords**: text-to-image routing, edge-cloud collaboration, mixture-of-experts, Pareto relative superiority, dual-gate MoE
+**Keywords**: text-to-image routing, edge-cloud collaboration, mixture-of-experts, Pareto relative superiority, dual-gate MoE  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text_to_image_generation_requests_between_large_cloud_model_and_light_weight_edge_model/](https://en.papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text_to_image_generation_requests_between_large_cloud_model_and_light_weight_edge_model/)  
 
 ## TL;DR
 

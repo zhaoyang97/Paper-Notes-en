@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 471b0a4775d04b40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/) for clean math rendering, diagrams, and cross-venue search.
+
 # iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30179](https://arxiv.org/abs/2605.30179)  
 **Code**: https://github.com/GoodGoodMaul/iLoRA (Available)  
 **Area**: Scientific Computing / Microbiome Diagnosis / Parameter-Efficient Fine-Tuning / Bayesian Deep Learning  
-**Keywords**: LoRA, Bayesian Inference, Latent Interaction Graphs, Microbiome, IBD Diagnosis
+**Keywords**: LoRA, Bayesian Inference, Latent Interaction Graphs, Microbiome, IBD Diagnosis  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/](https://en.papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/)  
 
 ## TL;DR
 iLoRA employs a Bayesian approach to infer a sparse microbial interaction graph from each microbiome sample (Poisson edges $\rightarrow$ Laplace sparsification $\rightarrow$ GNN embedding). This graph is then used to generate an input-conditioned LoRA matrix $A$, enabling the LLM to learn which bacteria are "cross-talking" while simultaneously performing IBD diagnosis.

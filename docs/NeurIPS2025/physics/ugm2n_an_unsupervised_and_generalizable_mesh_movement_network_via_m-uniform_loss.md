@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e82c27382a52a1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/) for clean math rendering, diagrams, and cross-venue search.
+
 # UGM2N: An Unsupervised and Generalizable Mesh Movement Network via M-Uniform Loss
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.08615](https://arxiv.org/abs/2508.08615)  
 **Code**: N/A  
 **Area**: Physics & Scientific Computing  
-**Keywords**: mesh movement, PDE solver, unsupervised learning, zero-shot generalization, equidistribution
+**Keywords**: mesh movement, PDE solver, unsupervised learning, zero-shot generalization, equidistribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/](https://en.papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/)  
 
 ## TL;DR
 UGM2N is an unsupervised mesh movement network that achieves zero-shot generalization across PDE types and mesh geometries—without requiring pre-adapted mesh data—through a localized Node Patch representation and an M-Uniform loss function, while guaranteeing freedom from mesh tangling.

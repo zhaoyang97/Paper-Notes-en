@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1d32afe54731acfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/difflm_controllable_synthetic_data_generation_via_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/difflm_controllable_synthetic_data_generation_via_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffLM: Controllable Synthetic Data Generation via Diffusion Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 1d32afe54731acfe
 **Code**: [bytedance/DiffLM](https://github.com/bytedance/DiffLM)  
 **Area**: Data Synthesis, Generative Models  
 **Keywords**: Synthetic Data, VAE, Diffusion Models, LLM, Structured Data Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/difflm_controllable_synthetic_data_generation_via_diffusion_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/difflm_controllable_synthetic_data_generation_via_diffusion_language_models/)  
 
 ## TL;DR
 

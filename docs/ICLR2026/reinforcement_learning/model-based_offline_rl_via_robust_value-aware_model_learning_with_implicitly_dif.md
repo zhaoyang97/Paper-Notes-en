@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: af2b04e3bc7bf652
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROMI: Model-based Offline RL via Robust Value-Aware Model Learning with Implicitly Differentiable Adaptive Weighting
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: af2b04e3bc7bf652
 **Code**: None  
 **Area**: Reinforcement Learning  
 **Keywords**: Offline RL, Model-based Method, Adversarial Model Learning, Wasserstein Duality, Bi-level Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif/](https://en.papernotes.org/ICLR2026/reinforcement_learning/model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif/)  
 
 ## TL;DR
 ROMI achieves robust value-aware model learning by transforming the dynamics uncertainty set into a state uncertainty set via Wasserstein duality. It utilizes an implicitly differentiable adaptive weighting mechanism to balance dynamics accuracy and value awareness, effectively solving the Q-value underestimation and gradient explosion issues inherited from RAMBO, and reaches SOTA performance for model-based offline RL on D4RL and NeoRL.

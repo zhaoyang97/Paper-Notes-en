@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22ad6716912f30d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/on_the_surprising_effectiveness_of_large_learning_rates_under_standard_width_sca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/on_the_surprising_effectiveness_of_large_learning_rates_under_standard_width_sca/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Surprising Effectiveness of Large Learning Rates under Standard Width Scaling
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.22491](https://arxiv.org/abs/2505.22491)  
 **Authors**: Moritz Haas, Sebastian Bordt, Ulrike von Luxburg, Leena Chennuru Vankadara (Tübingen, UCL Gatsby)
 **Area**: Other
-**Keywords**: infinite-width limit, standard parameterization, learning rate scaling, cross-entropy loss, feature learning, controlled divergence
+**Keywords**: infinite-width limit, standard parameterization, learning rate scaling, cross-entropy loss, feature learning, controlled divergence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/on_the_surprising_effectiveness_of_large_learning_rates_under_standard_width_sca/](https://en.papernotes.org/NeurIPS2025/others/on_the_surprising_effectiveness_of_large_learning_rates_under_standard_width_sca/)  
 
 ## TL;DR
 

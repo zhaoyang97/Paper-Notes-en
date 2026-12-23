@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eae6cfeacb89ef95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action Motifs: Self-Supervised Hierarchical Representation of Human Body Movements
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kinoshita_Action_Motifs_Self-Supervised_Hierarchical_Representation_of_Human_Body_Movements_CVPR_2026_paper.html)  
 **Code**: None (Project page https://vision.ist.i.kyoto-u.ac.jp/ )  
 **Area**: Human Understanding / Self-Supervised Representation Learning / Human Behavior Modeling  
-**Keywords**: Action Atoms/Motifs, Hierarchical Representation, Self-Supervised, JEPA, 3D Pose
+**Keywords**: Action Atoms/Motifs, Hierarchical Representation, Self-Supervised, JEPA, 3D Pose  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/](https://en.papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/)  
 
 ## TL;DR
 This paper proposes A4Mer, a nested latent-space Transformer, which learns a two-level hierarchical representation of "Action Atoms → Action Motifs" from 3D pose sequences in a **fully self-supervised** manner. This allows semantically meaningful, reusable, variable-length action segments to "emerge" bottom-up, significantly outperforming existing fixed-granularity representations on action recognition, long-term motion prediction, and motion interpolation.

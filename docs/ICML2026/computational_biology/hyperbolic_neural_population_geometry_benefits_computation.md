@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce770f3d62223178
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/hyperbolic_neural_population_geometry_benefits_computation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/hyperbolic_neural_population_geometry_benefits_computation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Neural Population Geometry Benefits Computation
 
 **Conference**: ICML2026  
 **arXiv**: [2606.10238](https://arxiv.org/abs/2606.10238)  
 **Code**: Yes (Original source code is on GitHub)  
 **Area**: Computational Neuroscience / Associative Memory / Hyperbolic Geometry  
-**Keywords**: Neural population geometry, Hippocampal place cells, Modern Hopfield Networks, MMSE decoding, Memory capacity
+**Keywords**: Neural population geometry, Hippocampal place cells, Modern Hopfield Networks, MMSE decoding, Memory capacity  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/hyperbolic_neural_population_geometry_benefits_computation/](https://en.papernotes.org/ICML2026/computational_biology/hyperbolic_neural_population_geometry_benefits_computation/)  
 
 ## TL;DR
 This paper establishes a theoretical framework for the experimental phenomenon where "hippocampal population activity exhibits a hyperbolic structure." It proves that place cells with exponentially distributed receptive field widths **statistically induce tree-like/hyperbolic stimulus geometry**. It further reveals that the update rules of Modern Hopfield Networks essentially compute the MMSE optimal decoder. Based on this, the authors propose an **associative memory model defined in hyperbolic space (Karcher-flow model)**, with capacity growing exponentially with dimension and double-exponentially with the maximum norm, significantly exceeding existing models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afc9812031ca576c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Registering Source Tokens to Target Language Spaces in Multilingual Neural Machine Translation
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.02979](https://arxiv.org/abs/2501.02979)  
 **Code**: [GitHub](https://github.com/zhiqu22/mitre)  
 **Area**: Multilingual Translation  
-**Keywords**: Multilingual Machine Translation, Registering Mechanism, Attention Mask, Off-target Problem, Decoder-only
+**Keywords**: Multilingual Machine Translation, Registering Mechanism, Attention Mask, Off-target Problem, Decoder-only  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/](https://en.papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f1c0b76b1f1c7ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/distributed_and_decentralised_training_technical_governance_challenges_in_a_shif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/distributed_and_decentralised_training_technical_governance_challenges_in_a_shif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributed and Decentralised Training: Technical Governance Challenges in a Shifting AI Landscape
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.07765](https://arxiv.org/abs/2507.07765)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Distributed training, decentralised training, compute governance, low-communication algorithms, AI policy
+**Keywords**: Distributed training, decentralised training, compute governance, low-communication algorithms, AI policy  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/distributed_and_decentralised_training_technical_governance_challenges_in_a_shif/](https://en.papernotes.org/ICML2025/llm_safety/distributed_and_decentralised_training_technical_governance_challenges_in_a_shif/)  
 
 ## TL;DR
 

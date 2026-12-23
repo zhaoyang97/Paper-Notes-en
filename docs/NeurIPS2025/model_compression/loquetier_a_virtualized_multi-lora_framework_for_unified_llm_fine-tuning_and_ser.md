@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: e79226c7579d4bd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/loquetier_a_virtualized_multi-lora_framework_for_unified_llm_fine-tuning_and_ser/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/loquetier_a_virtualized_multi-lora_framework_for_unified_llm_fine-tuning_and_ser/) for clean math rendering, diagrams, and cross-venue search.
+
 # Loquetier: A Virtualized Multi-LoRA Framework for Unified LLM Fine-tuning and Serving
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/loquetier_a_virtualized_multi-lora_framework_for_unified_llm_fine-tuning_and_ser/](https://en.papernotes.org/NeurIPS2025/model_compression/loquetier_a_virtualized_multi-lora_framework_for_unified_llm_fine-tuning_and_ser/)  
 
 **arXiv**: [2511.00101](https://arxiv.org/abs/2511.00101)
 

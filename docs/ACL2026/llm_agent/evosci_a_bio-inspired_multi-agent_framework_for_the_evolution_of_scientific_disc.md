@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d08f073790fe123f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoSci: A Bio-Inspired Multi-Agent Framework for the Evolution of Scientific Discovery
 
 **Conference**: ACL2026  
 **arXiv**: [2605.24018](https://arxiv.org/abs/2605.24018)  
 **Code**: No public code link found in cache  
 **Area**: LLM Agent  
-**Keywords**: scientific discovery, multi-agent collaboration, bio-inspired evolution, knowledge graph, idea generation
+**Keywords**: scientific discovery, multi-agent collaboration, bio-inspired evolution, knowledge graph, idea generation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/](https://en.papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/)  
 
 ## TL;DR
 This paper proposes EvoSci, which models the generation of scientific ideas as a multi-agent collaboration and bio-inspired evolutionary cycle. By constructing a problem space, executing research in teams, providing reviewer feedback, and performing entity-level crossover/variation/selection, it generates research ideas with higher novelty and overall quality across 10 scientific topics.

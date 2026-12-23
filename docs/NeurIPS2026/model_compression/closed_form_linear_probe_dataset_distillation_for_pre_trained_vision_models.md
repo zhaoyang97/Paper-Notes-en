@@ -13,12 +13,16 @@ tags:
   - "Pre-Trained Vision Models"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closed-Form Linear-Probe Dataset Distillation for Pre-Trained Vision Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07194](https://arxiv.org/abs/2605.07194)  
 **Area**: Model Compression  
-**Keywords**: Dataset Distillation, Linear Probing, Closed-Form Solver, Class-Anchor Cross-Entropy, Pre-Trained Vision Models
+**Keywords**: Dataset Distillation, Linear Probing, Closed-Form Solver, Class-Anchor Cross-Entropy, Pre-Trained Vision Models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/](https://en.papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/)  
 
 ## TL;DR
 Focusing on the frozen-backbone linear-probing transfer paradigm, this paper presents Closed-Form Linear-Probe Dataset Distillation (CLP-DD), which computes the exact linear probe induced by synthetic data via a sample-space kernel ridge solver and optimizes synthetic pixels with a discriminative class-anchor cross-entropy loss, matching or surpassing trajectory-matching methods while accelerating distillation by ~14x and reducing GPU memory to less than one-eighth.

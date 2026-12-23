@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b657fa1196a0d62c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Last Iterate Convergence in Monotone Mean Field Games
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.05127](https://arxiv.org/abs/2410.05127)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: mean field games, last iterate convergence, proximal point, mirror descent, monotone games
+**Keywords**: mean field games, last iterate convergence, proximal point, mirror descent, monotone games  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/)  
 
 ## TL;DR
 This paper proposes a KL-divergence-based proximal point (PP) method that achieves asymptotic last iterate convergence (LIC) in non-strictly monotone mean field games (MFGs), and proves that regularized mirror descent (RMD) converges to regularized equilibria at an exponential rate. The combined approximate proximal point (APP) algorithm reliably converges to non-regularized equilibria on standard benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d48b0c45528efead
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/dynamic_derivation_and_elimination_audio_visual_segmentation_with_enhanced_audio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/dynamic_derivation_and_elimination_audio_visual_segmentation_with_enhanced_audio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Derivation and Elimination: Audio Visual Segmentation with Enhanced Audio Semantics
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12840](https://arxiv.org/abs/2503.12840)  
 **Code**: Yes (See paper for GitHub link)  
 **Area**: Segmentation / Multimodal VLM  
-**Keywords**: Audio-Visual Segmentation, Audio Semantic Derivation, Dynamic Elimination, Intra-class Discriminability Enhancement, Multimodal Alignment
+**Keywords**: Audio-Visual Segmentation, Audio Semantic Derivation, Dynamic Elimination, Intra-class Discriminability Enhancement, Multimodal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/dynamic_derivation_and_elimination_audio_visual_segmentation_with_enhanced_audio/](https://en.papernotes.org/CVPR2025/segmentation/dynamic_derivation_and_elimination_audio_visual_segmentation_with_enhanced_audio/)  
 
 ## TL;DR
 

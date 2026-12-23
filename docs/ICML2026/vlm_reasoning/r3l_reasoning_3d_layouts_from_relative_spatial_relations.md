@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b7e331ce80df957
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/) for clean math rendering, diagrams, and cross-venue search.
+
 # R$^3$L: Reasoning 3D Layouts from Relative Spatial Relations
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.06758](https://arxiv.org/abs/2605.06758)  
 **Code**: Available (github.com/Neal2020GitHub/R3L)  
 **Area**: Multimodal VLM / 3D Scene Generation / Spatial Reasoning  
-**Keywords**: 3D Layout Generation, MLLM, Relational Reasoning, Frame Transformation, Self-consistency
+**Keywords**: 3D Layout Generation, MLLM, Relational Reasoning, Frame Transformation, Self-consistency  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/](https://en.papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/)  
 
 ## TL;DR
 R³L attributes two types of systemic errors in multi-hop "relative spatial relation" reasoning of MLLMs (semantic drift and metric drift) to "recurrent reference frame transformations." Through three modules—Invariant Spatial Decomposition (shortening relation chains), Consistent Spatial Imagination (an imagine-and-revise loop to eliminate conflicts), and Supportive Spatial Optimization (global-to-local pose re-parameterization)—it enables GPT-5 to generate open-vocabulary 3D scenes where collision and out-of-bounds rates across 9 scene types are near zero, significantly outperforming LayoutVLM/Holodeck/LayoutGPT in semantic metrics.

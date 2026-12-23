@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bbbd3c975764e37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-CoT: Towards Unified Chain-of-Thought Reasoning Across Text and Vision
 
 **Conference**: ICLR2026  
 **arXiv**: [2508.05606](https://arxiv.org/abs/2508.05606)  
 **Code**: [https://github.com/Fr0zenCrane/UniCoT](https://github.com/Fr0zenCrane/UniCoT)  
 **Area**: LLM Reasoning  
-**Keywords**: Multimodal CoT, Interleaved Text-Image Reasoning, Macro-Micro Hierarchy, MDP Self-Reflection, Unified Generation
+**Keywords**: Multimodal CoT, Interleaved Text-Image Reasoning, Macro-Micro Hierarchy, MDP Self-Reflection, Unified Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/](https://en.papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/)  
 
 ## TL;DR
 The paper proposes Uni-CoT, a hierarchical macro-micro reasoning framework that decomposes multimodal CoT into macro-level task planning (breaking complex tasks into sub-goals) and micro-level sub-task execution (MDP-style iterative optimization via self-reflection). By designing an attention mask to reduce $O(T^2)$ complexity to $O(T)$, it outperforms the BAGEL baseline by +0.02 on GenEval, achieving unified reasoning for interleaved text and images.

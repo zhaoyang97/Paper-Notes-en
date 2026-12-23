@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afdfef76912cfa0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/from_feature_learning_to_spectral_basis_learning_a_unifying_and_flexible_framewo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/from_feature_learning_to_spectral_basis_learning_a_unifying_and_flexible_framewo/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Feature Learning to Spectral Basis Learning: A Unifying and Flexible Framework for Efficient and Robust Shape Matching
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_From_Feature_Learning_to_Spectral_Basis_Learning_A_Unifying_and_CVPR_2026_paper.html)  
 **Code**: https://github.com/LuoFeifan77/Unsupervised-Spectral-Basis-Learning  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Shape Matching, Functional Maps, Spectral Basis Learning, Heat Diffusion, Unsupervised Learning
+**Keywords**: Shape Matching, Functional Maps, Spectral Basis Learning, Heat Diffusion, Unsupervised Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/from_feature_learning_to_spectral_basis_learning_a_unifying_and_flexible_framewo/](https://en.papernotes.org/CVPR2026/localization_slam/from_feature_learning_to_spectral_basis_learning_a_unifying_and_flexible_framewo/)  
 
 ## TL;DR
 Addressing the long-standing blind spot in deep functional map matching—where only "features" are optimized while the "spectral basis" remains fixed—this paper proposes Advanced Functional Maps. By utilizing a set of learnable "suppression functions" $G$, the fixed Laplacian basis $\Phi$ is transformed into a learnable basis $\Psi=\Phi G$. Features and the spectral basis are jointly optimized end-to-end via a lightweight multi-scale heat diffusion network. This approach significantly outperforms feature-only SOTA methods in difficult scenarios such as non-isometry and topological noise, while being faster and more stable by eliminating the functional map solver.

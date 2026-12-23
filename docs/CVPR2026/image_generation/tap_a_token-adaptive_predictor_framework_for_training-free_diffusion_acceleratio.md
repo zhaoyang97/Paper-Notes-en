@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: cdbb82dbebbc9680
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/tap_a_token-adaptive_predictor_framework_for_training-free_diffusion_acceleratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/tap_a_token-adaptive_predictor_framework_for_training-free_diffusion_acceleratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAP: A Token-Adaptive Predictor Framework for Training-Free Diffusion Acceleration
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: cdbb82dbebbc9680
 - **Code**: Not released
 - **Area**: Image Generation / Diffusion Model Acceleration
 - **Keywords**: Diffusion Acceleration, Token-Adaptive, Training-Free, Feature Caching, Taylor Predictor
+- **Web**: [https://en.papernotes.org/CVPR2026/image_generation/tap_a_token-adaptive_predictor_framework_for_training-free_diffusion_acceleratio/](https://en.papernotes.org/CVPR2026/image_generation/tap_a_token-adaptive_predictor_framework_for_training-free_diffusion_acceleratio/)
 
 ## TL;DR
 

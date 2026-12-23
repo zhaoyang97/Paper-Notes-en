@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65f7465a3daed050
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Topology of Reasoning: Augmenting Generation with Retrieved Cell Complexes for Text-Graph QA
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TiX4Oz0PrQ](https://openreview.net/forum?id=TiX4Oz0PrQ)  
 **Code**: https://github.com/Snnzhao/TopoRAG  
 **Area**: Information Retrieval / GraphRAG / Knowledge Graph Question Answering  
-**Keywords**: Retrieval-Augmented Generation, Text-Graph Question Answering, Cell Complexes, Topological Deep Learning, High-dimensional Structures
+**Keywords**: Retrieval-Augmented Generation, Text-Graph Question Answering, Cell Complexes, Topological Deep Learning, High-dimensional Structures  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/](https://en.papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/)  
 
 ## TL;DR
 TopoRAG "lifts" text graphs into cell complexes, treating nodes, edges, and cycles as 0/1/2-cells. It employs topology-aware sub-complex retrieval and multi-dimensional message passing to feed high-order dependencies (cycles) into LLMs, consistently outperforming GraphRAG baselines such as G-Retriever and SubgraphRAG across three TGQA datasets.

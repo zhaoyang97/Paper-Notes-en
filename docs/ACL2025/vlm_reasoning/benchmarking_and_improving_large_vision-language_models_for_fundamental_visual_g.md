@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7a4e13db1403084d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking and Improving Large Vision-Language Models for Fundamental Visual Graph Understanding and Reasoning
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Graph Structure Understanding, Visual Reasoning, Graph Understanding Benchmark, Large Vision-Language Models, Structured Visual Reasoning
+**Keywords**: Visual Graph Structure Understanding, Visual Reasoning, Graph Understanding Benchmark, Large Vision-Language Models, Structured Visual Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/](https://en.papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/)  
 
 ## TL;DR
 This paper constructs a systematic evaluation benchmark to assess large vision-language models (LVLMs) on basic visual graph structure understanding and reasoning, finding that existing models perform poorly on such tasks, and proposes targeted improvement methods.

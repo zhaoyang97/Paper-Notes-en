@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: bb27ccbadd5e6c80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineVLA: Fine-Grained Instruction Alignment for Steerable Vision-Language-Action Policies
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.27284](https://arxiv.org/abs/2605.27284)  
 **Code**: [https://finevla.xlang.ai/](https://finevla.xlang.ai/)  
 **Area**: Robotics  
-**Keywords**: Embodied AI, Vision-Language-Action Models, Steerable Policies, Fine-Grained Instruction Alignment, Dual-Arm Manipulation
+**Keywords**: Embodied AI, Vision-Language-Action Models, Steerable Policies, Fine-Grained Instruction Alignment, Dual-Arm Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/](https://en.papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/)  
 
 ## TL;DR
 FineVLA introduces an open framework for action-instruction alignment, constructing FineVLA-Data (47,159 human-verified fine-grained trajectories) and RoboFine-Bench, and demonstrating that a 1:1 mixture of fine-grained and raw instructions significantly enhances factor-level steerable control without sacrificing goal-level task success.

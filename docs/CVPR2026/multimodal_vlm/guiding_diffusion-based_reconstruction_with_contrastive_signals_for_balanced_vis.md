@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 538b1ee11ec80460
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guiding Diffusion-based Reconstruction with Contrastive Signals for Balanced Visual Representation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 538b1ee11ec80460
 **Code**: https://github.com/boyuh/DCR  
 **Area**: Multimodal VLM / Representation Learning / Diffusion Models  
 **Keywords**: CLIP vision encoder, diffusion reconstruction, contrastive learning, gradient conflict, representation enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/](https://en.papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/)  
 
 ## TL;DR
 To enable CLIP vision encoders to simultaneously achieve "category discriminability" and "fine-grained perception," this paper proposes DCR. Instead of having the diffusion model reconstruct the original image (which only adds detail but harms discrimination), it injects contrastive signals into the **predicted noise** of the diffusion model to form a unified loss. This single objective optimizes both capabilities simultaneously, bypassing gradient conflicts inherent in naively combining two losses, and achieves consistent gains across 6 CLIP backbones and downstream MLLMs.

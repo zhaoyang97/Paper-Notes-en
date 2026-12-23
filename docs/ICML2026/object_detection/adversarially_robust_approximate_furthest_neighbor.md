@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c3c723270a49685f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarially Robust Approximate Furthest Neighbor
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: c3c723270a49685f
 **Code**: No public code  
 **Area**: Optimization / Theoretical Algorithms  
 **Keywords**: Approximate Furthest Neighbor, Adaptive Query, Adversarially Robust Data Structures, Random Projection, High-dimensional Geometry  
+**Web**: [https://en.papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/](https://en.papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/)  
 
 ## TL;DR
 This theoretical paper provides the first approximate furthest neighbor data structure resistant to adaptive query adversaries. While maintaining a query complexity with $n$-dependence similar to Indyk's classical oblivious algorithm, it demonstrates that traditional random projection furthest neighbor algorithms can be broken by adaptive queries.

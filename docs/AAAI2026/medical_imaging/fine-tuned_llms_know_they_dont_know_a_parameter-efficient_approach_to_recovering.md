@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5d9c073797f48f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Tuned LLMs Know They Don't Know: A Parameter-Efficient Approach to Recovering Honesty
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12991](https://arxiv.org/abs/2511.12991)  
 **Code**: None  
 **Area**: Medical Imaging / LLM Alignment
-**Keywords**: LLM honesty, supervised fine-tuning, knowledge boundary, neuron restoration, parameter-efficient
+**Keywords**: LLM honesty, supervised fine-tuning, knowledge boundary, neuron restoration, parameter-efficient  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/](https://en.papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/)  
 
 ## TL;DR
 

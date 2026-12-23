@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 90fde3a8481922e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/) for clean math rendering, diagrams, and cross-venue search.
+
 # Energy-Efficient Random Variate Generation via Compressed Lookup Tables
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hRY0ytSn00](https://openreview.net/forum?id=hRY0ytSnM0)  
 **Code**: None  
 **Area**: Efficient Sampling / Probabilistic Machine Learning / System & Hardware Energy Efficiency  
-**Keywords**: Random Variate Generation, Compressed Lookup Tables, Energy Efficiency, Entropy-Optimal Sampling, Exact Sampling
+**Keywords**: Random Variate Generation, Compressed Lookup Tables, Energy Efficiency, Entropy-Optimal Sampling, Exact Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/](https://en.papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/)  
 
 ## TL;DR
 This paper proposes the cLUT (compressed lookup table) method: a "geometric frequency" scheme for lossless lookup table compression that compresses a naive table into a "tall and narrow" 2D array. Combined with a sampling step requiring only a few random bits and a single memory lookup, it achieves exact sampling for any finite discrete distribution, with speeds 10–100$\times$ faster than mainstream Python samplers and 25–50% lower energy consumption than SOTA C implementations.

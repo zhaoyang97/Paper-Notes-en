@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 692b8eabd193b3c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Distillation via the Wasserstein Metric
 
 **Conference**: ICCV 2025
 **arXiv**: [2311.18531](https://arxiv.org/abs/2311.18531)  
 **Code**: [https://github.com/Liu-Hy/WMDD](https://github.com/Liu-Hy/WMDD)  
 **Area**: Dataset Distillation / Model Compression
-**Keywords**: Dataset Distillation, Wasserstein Distance, Optimal Transport, Distribution Matching, BatchNorm Regularization
+**Keywords**: Dataset Distillation, Wasserstein Distance, Optimal Transport, Distribution Matching, BatchNorm Regularization  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/](https://en.papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/)  
 
 ## TL;DR
 

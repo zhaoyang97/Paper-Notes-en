@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0848e797b7d9d45d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization Below the Edge of Stability: The Role of Data Geometry
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.18120](https://arxiv.org/abs/2510.18120)  
 **Code**: None  
 **Area**: Learning Theory / Optimization  
-**Keywords**: Generalization Theory, Edge of Stability, Data Geometry, ReLU Networks, Implicit Regularization
+**Keywords**: Generalization Theory, Edge of Stability, Data Geometry, ReLU Networks, Implicit Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/](https://en.papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/)  
 
 ## TL;DR
 

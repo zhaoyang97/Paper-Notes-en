@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c56eb85909f10704
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/slap_the_semantic_least_action_principle_for_variational_video-language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/slap_the_semantic_least_action_principle_for_variational_video-language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLAP: The Semantic Least Action Principle for Variational Video-Language Modeling
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30750](https://arxiv.org/abs/2605.30750)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Long Video Understanding  
-**Keywords**: Video-Language Models, Temporal Interpolation, Least Action Principle, Variational Methods, Object Permanence
+**Keywords**: Video-Language Models, Temporal Interpolation, Least Action Principle, Variational Methods, Object Permanence  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/slap_the_semantic_least_action_principle_for_variational_video-language_modeling/](https://en.papernotes.org/ICML2026/video_understanding/slap_the_semantic_least_action_principle_for_variational_video-language_modeling/)  
 
 ## TL;DR
 SLAP transplants the "Least Action Principle of classical mechanics" onto the video semantic manifold, modeling the completion of missing frames in sparsely sampled videos as a two-point boundary value problem on a Riemannian manifold. By replacing probabilistic generation with semantic dynamics to enforce object permanence, it achieves 83.9% accuracy on tunnel occlusion tests (outperforming diffusion models by 12 points) with a 177× inference speedup.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 48ab6dfbb1521fca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/modeling_cell_dynamics_and_interactions_with_unbalanced_mean_field_schrödinger_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/modeling_cell_dynamics_and_interactions_with_unbalanced_mean_field_schrödinger_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Cell Dynamics and Interactions with Unbalanced Mean Field Schrödinger Bridge
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11197](https://arxiv.org/abs/2505.11197)  
 **Code**: [GitHub](https://github.com/zhenyiizhang/CytoBridge-NeurIPS)  
 **Area**: Computational Biology / Optimal Transport
-**Keywords**: Schrödinger Bridge, cell dynamics, cell-cell interaction, single-cell RNA sequencing, optimal transport
+**Keywords**: Schrödinger Bridge, cell dynamics, cell-cell interaction, single-cell RNA sequencing, optimal transport  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/modeling_cell_dynamics_and_interactions_with_unbalanced_mean_field_schrödinger_b/](https://en.papernotes.org/NeurIPS2025/others/modeling_cell_dynamics_and_interactions_with_unbalanced_mean_field_schrödinger_b/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 16558d6496ec2dd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # First Logit Boosting: Visual Grounding Method to Mitigate Object Hallucination in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 16558d6496ec2dd1
 **Code**: https://github.com/jiwooha20/FLB  
 **Area**: Multimodal VLM / Object Hallucination Mitigation  
 **Keywords**: Object Hallucination, Visual Grounding, Contrastive Decoding, Training-free, Long-term Decay  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/](https://en.papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/)  
 
 ## TL;DR
 Addressing the "long-term decay" problem in Large Vision-Language Models (LVLMs)—where models increasingly detach from images and fabricate objects later in the generation process—this paper proposes First Logit Boosting (FLB). The method **stores the logit of the first generated token and adds it back to the logits of each subsequent step with a weight that increases over time**. FLB is training-free, requires no external models, uses only a single forward pass, and significantly reduces object hallucinations on CHAIR/AMBER benchmarks with almost no added inference overhead.

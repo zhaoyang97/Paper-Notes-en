@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04fe93ca19a20dfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Sampling Correction via Approximately 10 Parameters
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.06503](https://arxiv.org/abs/2411.06503)  
 **Code**: [https://github.com/onefly123/PAS](https://github.com/onefly123/PAS)  
 **Area**: Diffusion Models / Sampling Acceleration  
-**Keywords**: Diffusion model acceleration, PCA sampling correction, low-parameter training, plug-and-play, truncation error
+**Keywords**: Diffusion model acceleration, PCA sampling correction, low-parameter training, plug-and-play, truncation error  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/](https://en.papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48b93b9ad6318ecd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/pixel-aligned_rgb-nir_stereo_imaging_and_dataset_for_robot_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/pixel-aligned_rgb-nir_stereo_imaging_and_dataset_for_robot_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel-Aligned RGB-NIR Stereo Imaging and Dataset for Robot Vision
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18025](https://arxiv.org/abs/2411.18025)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: RGB-NIR Fusion, Pixel Alignment, Stereo Depth Estimation, Robot Vision, Multispectral Dataset
+**Keywords**: RGB-NIR Fusion, Pixel Alignment, Stereo Depth Estimation, Robot Vision, Multispectral Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/pixel-aligned_rgb-nir_stereo_imaging_and_dataset_for_robot_vision/](https://en.papernotes.org/CVPR2025/depth_stereo/pixel-aligned_rgb-nir_stereo_imaging_and_dataset_for_robot_vision/)  
 
 ## TL;DR
 

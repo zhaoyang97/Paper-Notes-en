@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a792830a1914ca7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Parameter Dynamics to Risk Scoring: Quantifying Sample-Level Safety Degradation in LLM Fine-tuning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04572](https://arxiv.org/abs/2605.04572)  
 **Code**: https://github.com/(repo) (Available)  
 **Area**: Safety  
-**Keywords**: Safety Alignment, Fine-tuning Risk, Parameter Dynamics, Task Vectors, Sample Scoring
+**Keywords**: Safety Alignment, Fine-tuning Risk, Parameter Dynamics, Task Vectors, Sample Scoring  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/](https://en.papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/)  
 
 ## TL;DR
 The authors track the cumulative drift of parameters along "danger/safety directions" during LoRA fine-tuning. They discover that the underlying mechanism for alignment collapse caused by benign data is the monotonic parameter drift toward dangerous directions. Consequently, they propose SQSD, which assigns continuous risk scores to individual samples based on the projection difference of a single-step gradient along these two directions. SQSD maintains monotonic ASR rankings across 3 models and 2 datasets and demonstrates transferability across architectures, scales, and from LoRA to Full Fine-tuning.

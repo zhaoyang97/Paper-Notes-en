@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7d90616e33f610e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Classifier-Free Guidance in Masked Diffusion: Low-Dim Theoretical Insights with High-Dim Impact
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7d90616e33f610e4
 **Code**: To be confirmed  
 **Area**: Discrete Diffusion / Image Generation / Classifier-Free Guidance  
 **Keywords**: masked diffusion, classifier-free guidance, guidance schedule, column normalization, discrete diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/](https://en.papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/)  
 
 ## TL;DR
 This paper derives the exact effects of CFG on 1D/2D masked diffusion toy models that allow for analytical solutions. It discovers that the partition function $Z_w$ in existing discrete CFG is erroneously coupled into the jump rates, leading to premature unmasking and quality degradation. The authors propose a "column normalization" fix (one line of code) and theoretically demonstrate that an increasing guidance schedule ("weak early, strong late") is the optimal approach for discrete diffusion.

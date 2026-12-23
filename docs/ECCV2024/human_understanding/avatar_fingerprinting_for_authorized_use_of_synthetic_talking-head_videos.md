@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f92b5a493442c7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Avatar Fingerprinting for Authorized Use of Synthetic Talking-Head Videos
 
 **Conference**: ECCV 2024  
 **arXiv**: [2305.03713](https://arxiv.org/abs/2305.03713)  
 **Code**: [https://research.nvidia.com/labs/nxp/avatar-fingerprinting/](https://research.nvidia.com/labs/nxp/avatar-fingerprinting/)  
 **Area**: Human Understanding / Deepfake Detection  
-**Keywords**: Avatar Fingerprinting, Facial Motion Signatures, Talking-Head Generation, Identity Verification, Deepfake
+**Keywords**: Avatar Fingerprinting, Facial Motion Signatures, Talking-Head Generation, Identity Verification, Deepfake  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/](https://en.papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/)  
 
 ## TL;DR
 

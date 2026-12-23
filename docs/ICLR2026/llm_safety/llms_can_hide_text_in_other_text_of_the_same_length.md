@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: a9d2f89c617276ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Can Hide Text in Other Text of the Same Length
 
 **Conference**: ICLR 2026  
 **Code**: https://github.com/noranta4/calgacus  
 **Area**: LLM Safety / Generative Steganography  
 **Keywords**: Steganography, generative steganography, same-length hiding, LLM alignment, deniability, AI safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/](https://en.papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/)  
 
 ## TL;DR
 A paper proposing "same-length steganography" using LLM token rankings: any piece of meaningful text is encoded into another style-controllable, naturally-reading dummy text of the exact same length. Anyone holding the secret key can precisely reconstruct the original message. This demonstrates the "complete decoupling of text from author intent," sounding an alarm for AI safety.

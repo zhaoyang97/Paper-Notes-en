@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 927c4b93efabe326
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clay-to-Stone: Phase-wise 3D Gaussian Splatting for Monocular Articulated Hand-Object Manipulation Modeling
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 927c4b93efabe326
 **Code**: https://github.com/ru1ven/ARGS  
 **Area**: Human Understanding  
 **Keywords**: Hand-Object Interaction, Articulated Object Modeling, 3D Gaussian Splatting, Monocular Reconstruction, Phase-wise Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/](https://en.papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/)  
 
 ## TL;DR
 To address the unstable optimization caused by the strong coupling of "geometry" and "articulated motion" in monocular video, this paper proposes the Clay-to-Stone dual-phase 3DGS framework. It first utilizes a "soft clay" phase (CLAY) for fine-grained, semantic-aware free deformation to explore structure and motion, followed by a "stone" phase (STONE) that imposes rigid constraints and explicitly estimates axes, pivots, and joint angles. This approach achieves SOTA geometric reconstruction and realistic rendering on the ARCTIC articulated object dataset.

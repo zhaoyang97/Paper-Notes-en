@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db7f2107a3ea1214
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/paper2code_automating_code_generation_from_scientific_papers_in_machine_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/paper2code_automating_code_generation_from_scientific_papers_in_machine_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2504.17192](https://arxiv.org/abs/2504.17192)  
 **Code**: [github.com/going-doer/Paper2Code](https://github.com/going-doer/Paper2Code)  
 **Area**: Code Intelligence  
-**Keywords**: Paper-to-code, multi-agent framework, repository-level code generation, scientific reproducibility, LLM
+**Keywords**: Paper-to-code, multi-agent framework, repository-level code generation, scientific reproducibility, LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/paper2code_automating_code_generation_from_scientific_papers_in_machine_learning/](https://en.papernotes.org/ICLR2026/code_intelligence/paper2code_automating_code_generation_from_scientific_papers_in_machine_learning/)  
 
 ## TL;DR
 

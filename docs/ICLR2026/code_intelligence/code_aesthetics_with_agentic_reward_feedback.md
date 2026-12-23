@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7a8781c47a5cf6a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Code Aesthetics with Agentic Reward Feedback
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7a8781c47a5cf6a4
 **Code**: Not disclosed  
 **Area**: Code Intelligence  
 **Keywords**: Code Aesthetics, Web Generation, Visual Code, Agentic Reward, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/](https://en.papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/)  
 
 ## TL;DR
 This paper defines programming tasks where visual outcomes are critical, such as web design and chart generation, as "code aesthetics" problems. It constructs the AesCode-358K dataset, the OpenDesign evaluation set, and an agentic reward framework consisting of execution, static aesthetic, and interactive aesthetic agents. By training small-scale AesCoder models using GRPO-AR, a 4B model outperforms GPT-4o, GPT-4.1, and various large-scale open-source code models on OpenDesign.

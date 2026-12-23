@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 480fef762c5a6312
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference Adaptive and Sequential Text-to-Image Generation
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.10419](https://arxiv.org/abs/2412.10419)  
 **Code**: [https://www.kaggle.com/datasets/googleai/pasta-data](https://www.kaggle.com/datasets/googleai/pasta-data) (dataset)  
 **Area**: Image Generation  
-**Keywords**: Text-to-Image, Personalization, Sequential Interaction, Reinforcement Learning, User Preference
+**Keywords**: Text-to-Image, Personalization, Sequential Interaction, Reinforcement Learning, User Preference  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/](https://en.papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/)  
 
 ## TL;DR
 PASTA models personalized T2I generation as a multi-turn sequential decision-making problem. By generating candidate prompts via VLM, training a user preference model via EM, and learning a value function using offline RL (IQL), it significantly outperforms baseline LMMs in human evaluations.

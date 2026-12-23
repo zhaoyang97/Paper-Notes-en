@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: ea50977fe62e3bcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inferring Functionality of Attention Heads from their Parameters
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: ea50977fe62e3bcf
 **Code**: [github.com/amitelhelo/MAPS](https://github.com/amitelhelo/MAPS)  
 **Area**: Other  
 **Keywords**: Attention heads, Interpretability, Parameter analysis, LLM internal mechanisms, Vocabulary projection  
+**Web**: [https://en.papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/](https://en.papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/)  
 
 ## TL;DR
 

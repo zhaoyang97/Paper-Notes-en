@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06eb96f32ba81036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/predict_training_data_quality_via_its_geometry_in_metric_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/predict_training_data_quality_via_its_geometry_in_metric_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predict Training Data Quality via Its Geometry in Metric Space
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.15970](https://arxiv.org/abs/2510.15970)  
 **Code**: None  
 **Area**: Data Quality / Topological Data Analysis
-**Keywords**: Persistent Homology, Data Diversity, Training Data Quality, Hill Numbers, Topological Data Analysis
+**Keywords**: Persistent Homology, Data Diversity, Training Data Quality, Hill Numbers, Topological Data Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/predict_training_data_quality_via_its_geometry_in_metric_space/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/predict_training_data_quality_via_its_geometry_in_metric_space/)  
 
 ## TL;DR
 

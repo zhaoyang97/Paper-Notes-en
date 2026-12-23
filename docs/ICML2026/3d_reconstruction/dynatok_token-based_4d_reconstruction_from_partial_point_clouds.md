@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1b9ab831eced6a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaTok: Token-Based 4D Reconstruction from Partial Point Clouds
 
 **Conference**: ICML2026  
 **arXiv**: [2606.12189](https://arxiv.org/abs/2606.12189)  
 **Code**: Project page https://wrchen530.github.io/dynatok/ (Code planned for open-source after acceptance)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, partial point clouds, temporal aggregation, latent tokens, flow matching
+**Keywords**: 4D reconstruction, partial point clouds, temporal aggregation, latent tokens, flow matching  
+**Web**: [https://en.papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/](https://en.papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/)  
 
 ## TL;DR
 DynaTok encodes incomplete, unordered, and non-correspondence partial point clouds of each frame into a set of compact latent tokens. It aggregates complementary observations across frames using a spatio-temporal Transformer, decouples deformation using a unified latent space of "reference geometry + residual motion," and reconstructs time-consistent complete 4D point cloud sequences via a flow-matching decoder.

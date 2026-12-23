@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d6f036c8e80edf96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric-Aware Hypergraph Reasoning for Novel Class Discovery in Point Cloud Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d6f036c8e80edf96
 **Code**: https://github.com/2490o/HyperNCD  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Point cloud segmentation, Novel Class Discovery, Hypergraph reasoning, Geometric-aware prototypes, Open-world  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/](https://en.papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/)  
 
 ## TL;DR
 High-order relationships where "a novel class simultaneously associates with multiple known class prototypes" are modeled using hypergraphs. By augmenting each prototype with geometric structural features, the model collaboratively infers semantics for unseen point cloud classes (e.g., bed) based on known classes (e.g., chair/sofa/table), leading to a significant lead in novel class mIoU on SemanticKITTI and SemanticPOSS.

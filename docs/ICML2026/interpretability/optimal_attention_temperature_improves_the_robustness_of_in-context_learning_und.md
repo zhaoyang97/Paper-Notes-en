@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5713717136612eae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Attention Temperature Improves the Robustness of In-Context Learning under Distribution Shift in High Dimensions
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.01292](https://arxiv.org/abs/2511.01292)  
 **Code**: Not released  
 **Area**: Interpretability / In-Context Learning / Transformer Theory  
-**Keywords**: attention temperature, ICL, distribution shift, high-dimensional linear regression, approximate softmax
+**Keywords**: attention temperature, ICL, distribution shift, high-dimensional linear regression, approximate softmax  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/](https://en.papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/)  
 
 ## TL;DR
 Within the high-dimensional linear regression ICL framework, this paper adopts "approximate softmax attention"—a surrogate that preserves row-wise normalization and temperature selectivity while remaining analytically solvable—to **derive the closed-form solution for ICL generalization error and an explicit expression for the optimal attention temperature** $\tau_{\text{opt}}$. It proves that correctly tuning the inference-time temperature can recover near-Bayes-optimal performance and validates this "lightweight knob" in real-world QA tasks using GPT-2 and Llama2-7B.

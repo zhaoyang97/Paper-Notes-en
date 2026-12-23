@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fe2f62c95597aab9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Intrinsic Motivation Shapes Learned Representations in Decision Transformers: A Cognitive Interpretability Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.13958](https://arxiv.org/abs/2506.13958)  
 **Code**: Not available  
 **Area**: Interpretability
-**Keywords**: Intrinsic Motivation, Decision Transformer, Interpretability, Embedding Analysis, Representation Learning
+**Keywords**: Intrinsic Motivation, Decision Transformer, Interpretability, Embedding Analysis, Representation Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/](https://en.papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/)  
 
 ## TL;DR
 

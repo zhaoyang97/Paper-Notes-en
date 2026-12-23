@@ -9,11 +9,16 @@ tags:
 date: 2025-03-31
 content_hash: be53ec85f16c138a
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chapter-Llama: Efficient Chaptering in Hour-Long Videos with LLMs
 
 **Authors**: Lucas Music, Stanislas Music, Antoine Yang, Cordelia Schmid, Ivan Laptev  
 **Institutions**: École des Ponts ParisTech / Inria / Google DeepMind  
 **Conference**: CVPR 2025  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/](https://en.papernotes.org/CVPR2025/model_compression/chapter-llama_efficient_chaptering_in_hour-long_videos_with_llms/)  
 
 ## TL;DR
 

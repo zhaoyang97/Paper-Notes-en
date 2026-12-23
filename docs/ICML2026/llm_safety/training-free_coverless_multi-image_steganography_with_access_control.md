@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65cbe05e71ea2bb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Coverless Multi-Image Steganography with Access Control
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.09390](https://arxiv.org/abs/2603.09390)  
 **Code**: https://github.com/Minyeol/MIDAS  
 **Area**: Safety  
-**Keywords**: Coverless Steganography, Multi-image Steganography, Access Control, Diffusion Models, Random Basis
+**Keywords**: Coverless Steganography, Multi-image Steganography, Access Control, Diffusion Models, Random Basis  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/](https://en.papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/)  
 
 ## TL;DR
 MIDAS is a training-free coverless multi-image steganography framework based on pre-trained diffusion models. It replaces traditional Noise Flip with Random Basis (orthogonal random bases) to achieve fine-grained access control via private keys. Combined with Latent Vector Fusion to eliminate splicing boundaries, it achieves multi-image hiding and anti-steganographic analysis without transmitting any additional secret-related information.

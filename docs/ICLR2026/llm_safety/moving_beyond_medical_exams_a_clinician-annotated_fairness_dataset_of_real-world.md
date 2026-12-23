@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3bc292ab24088d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/moving_beyond_medical_exams_a_clinician-annotated_fairness_dataset_of_real-world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/moving_beyond_medical_exams_a_clinician-annotated_fairness_dataset_of_real-world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moving Beyond Medical Exams: A Clinician-Annotated Fairness Dataset of Real-World Tasks and Ambiguity in Mental Healthcare
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.16051](https://arxiv.org/abs/2502.16051)  
 **Code**: [GitHub](https://github.com/maxlampe/mentat) (MIT License)  
 **Area**: Medical AI Evaluation / Psychiatry / Fairness  
-**Keywords**: mental healthcare, fairness benchmark, clinical decision-making, demographic bias, expert annotation
+**Keywords**: mental healthcare, fairness benchmark, clinical decision-making, demographic bias, expert annotation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/moving_beyond_medical_exams_a_clinician-annotated_fairness_dataset_of_real-world/](https://en.papernotes.org/ICLR2026/llm_safety/moving_beyond_medical_exams_a_clinician-annotated_fairness_dataset_of_real-world/)  
 
 ## TL;DR
 

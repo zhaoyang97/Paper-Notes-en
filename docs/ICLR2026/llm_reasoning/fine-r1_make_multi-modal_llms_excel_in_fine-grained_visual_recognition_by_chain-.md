@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81f5fac413ac4e41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-R1: Make Multi-modal LLMs Excel in Fine-Grained Visual Recognition by Chain-of-Thought Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07605](https://arxiv.org/abs/2602.07605)  
 **Code**: [https://github.com/PKU-ICST-MIPL/FineR1_ICLR2026](https://github.com/PKU-ICST-MIPL/FineR1_ICLR2026)  
 **Area**: LLM Reasoning  
-**Keywords**: Fine-grained recognition, CoT reasoning, Triplet Augmentation Policy Optimization, Few-shot FGVR, DAPO
+**Keywords**: Fine-grained recognition, CoT reasoning, Triplet Augmentation Policy Optimization, Few-shot FGVR, DAPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/](https://en.papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/)  
 
 ## TL;DR
 Fine-R1 surpasses CLIP and general/reasoning MLLMs in fine-grained visual recognition (FGVR) using only 4-shot training, achieved through CoT Supervised Fine-Tuning (structured reasoning chain: "Visual Analysis → Candidate Subclasses → Comparison → Prediction") and Triplet Augmentation Policy Optimization (TAPO), which utilizes intra-class augmentation for robustness and inter-class augmentation for discriminative power.

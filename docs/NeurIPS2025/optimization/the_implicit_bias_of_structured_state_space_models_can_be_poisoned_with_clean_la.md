@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 083d556f76970b9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/the_implicit_bias_of_structured_state_space_models_can_be_poisoned_with_clean_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/the_implicit_bias_of_structured_state_space_models_can_be_poisoned_with_clean_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Implicit Bias of Structured State Space Models Can Be Poisoned With Clean Labels
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.10473](https://arxiv.org/abs/2410.10473)  
 **Code**: None  
 **Area**: Optimization / Adversarial Machine Learning
-**Keywords**: Implicit Bias, State Space Models, Clean-Label Poisoning, Generalization Theory, SSM
+**Keywords**: Implicit Bias, State Space Models, Clean-Label Poisoning, Generalization Theory, SSM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/the_implicit_bias_of_structured_state_space_models_can_be_poisoned_with_clean_la/](https://en.papernotes.org/NeurIPS2025/optimization/the_implicit_bias_of_structured_state_space_models_can_be_poisoned_with_clean_la/)  
 
 ## TL;DR
 

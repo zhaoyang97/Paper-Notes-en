@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31c7de620fbf4c07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolving High-Quality Rendering and Reconstruction in a Unified Framework with Contribution-Adaptive Regularization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00881](https://arxiv.org/abs/2503.00881)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Surface Reconstruction, Novel View Synthesis, Contribution-Adaptive Regularization, Unified Framework
+**Keywords**: 3D Gaussian Splatting, Surface Reconstruction, Novel View Synthesis, Contribution-Adaptive Regularization, Unified Framework  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/](https://en.papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/)  
 
 ## TL;DR
 

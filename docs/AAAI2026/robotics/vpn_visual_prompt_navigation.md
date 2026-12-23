@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6813bfc47b7f8f83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/vpn_visual_prompt_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/vpn_visual_prompt_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VPN: Visual Prompt Navigation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2508.01766](https://arxiv.org/abs/2508.01766)  
 **Code**: [github.com/farlit/VPN](https://github.com/farlit/VPN)  
 **Area**: Robotics  
-**Keywords**: Visual Navigation, Visual Prompt, Top-down View, Vision-Language Navigation, Data Augmentation
+**Keywords**: Visual Navigation, Visual Prompt, Top-down View, Vision-Language Navigation, Data Augmentation  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/vpn_visual_prompt_navigation/](https://en.papernotes.org/AAAI2026/robotics/vpn_visual_prompt_navigation/)  
 
 ## TL;DR
 

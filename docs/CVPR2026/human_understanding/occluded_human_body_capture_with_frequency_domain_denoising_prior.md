@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bce82d5a210ff741
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Occluded Human Body Capture with Frequency Domain Denoising Prior
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Occluded_Human_Body_Capture_with_Frequency_Domain_Denoising_Prior_CVPR_2026_paper.html)  
 **Code**: https://github.com/boycehbz/FreqMotion  
 **Area**: Human Understanding / 3D Vision  
-**Keywords**: Occluded Human Reconstruction, Frequency Domain Denoising, Discrete Wavelet Transform (DWT), Diffusion Models, Motion Capture
+**Keywords**: Occluded Human Reconstruction, Frequency Domain Denoising, Discrete Wavelet Transform (DWT), Diffusion Models, Motion Capture  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/](https://en.papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/)  
 
 ## TL;DR
 3D human motion capture from monocular occluded video is reformulated as a "wavelet coefficient selection" problem. Uncertainty of occluded keypoints is characterized using Gaussian distributions, and a frequency-domain diffusion prior is utilized to select credible coefficients in the Discrete Wavelet Transform (DWT) domain, enabling consistent and periodicity-preserving motion recovery under long-term occlusion.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f59d6e31e6bdaf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/contrastive_representations_for_temporal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/contrastive_representations_for_temporal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Representations for Temporal Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.13113](https://arxiv.org/abs/2508.13113)  
 **Code**: [GitHub](https://github.com/Princeton-RL/CRTR)  
 **Area**: Self-Supervised Learning / Representation Learning
-**Keywords**: Contrastive Learning, Temporal Reasoning, Combinatorial Problems, Sokoban, Rubik's Cube
+**Keywords**: Contrastive Learning, Temporal Reasoning, Combinatorial Problems, Sokoban, Rubik's Cube  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/contrastive_representations_for_temporal_reasoning/](https://en.papernotes.org/NeurIPS2025/self_supervised/contrastive_representations_for_temporal_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c0a580f433ec97e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/the_alignment_waltz_jointly_training_agents_to_collaborate_for_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/the_alignment_waltz_jointly_training_agents_to_collaborate_for_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Alignment Waltz: Jointly Training Agents to Collaborate for Safety
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2NBS9ilNqM](https://openreview.net/forum?id=2NBS9ilNqM)  
 **Code**: None  
 **Area**: Alignment RLHF / AI Safety  
-**Keywords**: Multi-Agent Reinforcement Learning, Safety Alignment, Over-refusal, Collaborative Feedback, Dynamic Improvement Reward
+**Keywords**: Multi-Agent Reinforcement Learning, Safety Alignment, Over-refusal, Collaborative Feedback, Dynamic Improvement Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/the_alignment_waltz_jointly_training_agents_to_collaborate_for_safety/](https://en.papernotes.org/ICLR2026/llm_safety/the_alignment_waltz_jointly_training_agents_to_collaborate_for_safety/)  
 
 ## TL;DR
 WALTZRL reformulates safety alignment as a "positive-sum collaborative game" between a chat agent and a feedback agent. It jointly trains both agents using a Dynamic Improvement Reward (DIR) that evolves during training. This approach ensures that unsafe responses and over-refusals are "fixed" rather than "blocked," significantly reducing the Attack Success Rate (39.0%→4.6%) and Over-refusal Rate (45.3%→9.9%) across five datasets with almost no loss in general capabilities.

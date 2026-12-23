@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9a604f878bb9d60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/steering_diffusion_models_towards_credible_content_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/steering_diffusion_models_towards_credible_content_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Diffusion Models Towards Credible Content Recommendation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gcT2BCGcZJ](https://openreview.net/forum?id=gcT2BCGcZJ)  
 **Code**: None  
 **Area**: Recommender Systems / Diffusion Models / Credible Content Recommendation  
-**Keywords**: Diffusion Recommendation, Content Credibility, Information Disentanglement, Null Space Projection, Sequential Recommendation
+**Keywords**: Diffusion Recommendation, Content Credibility, Information Disentanglement, Null Space Projection, Sequential Recommendation  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/steering_diffusion_models_towards_credible_content_recommendation/](https://en.papernotes.org/ICLR2026/recommender/steering_diffusion_models_towards_credible_content_recommendation/)  
 
 ## TL;DR
 Addressing the issue of diffusion models recommending untrustworthy content like fake news or misinformation, this paper proposes Disco: a "decoupled diffusion model" that separates user preference signals from untrustworthy signals. It suppresses untrustworthy content by projecting the diffusion target into the null space of untrustworthy features and progressively detects potential untrustworthy items to complete this null space under label scarcity, achieving higher recommendation accuracy and credibility across three real-world datasets.

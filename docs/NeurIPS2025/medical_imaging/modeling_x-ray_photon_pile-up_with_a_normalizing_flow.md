@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6b41a09dc2c9f8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/modeling_x-ray_photon_pile-up_with_a_normalizing_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/modeling_x-ray_photon_pile-up_with_a_normalizing_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling X-ray Photon Pile-up with a Normalizing Flow
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.11863](https://arxiv.org/abs/2511.11863)  
 **Code**: None  
 **Area**: Astronomy / Medical Imaging / Simulation-Based Inference
-**Keywords**: Normalizing Flow, Simulation-Based Inference (SBI), X-ray pile-up, eROSITA, posterior estimation
+**Keywords**: Normalizing Flow, Simulation-Based Inference (SBI), X-ray pile-up, eROSITA, posterior estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/modeling_x-ray_photon_pile-up_with_a_normalizing_flow/](https://en.papernotes.org/NeurIPS2025/medical_imaging/modeling_x-ray_photon_pile-up_with_a_normalizing_flow/)  
 
 ## TL;DR
 

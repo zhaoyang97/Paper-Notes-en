@@ -13,13 +13,17 @@ date: 2026-11-19
 content_hash: 2f96be45c2c3c37a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LPFQA: A Long-Tail Professional Forum-based Benchmark for LLM Evaluation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1741/)  
 **Code**: [https://huggingface.co/datasets/m-a-p/LPFQA](https://huggingface.co/datasets/m-a-p/LPFQA)  
 **Area**: LLM Evaluation  
-**Keywords**: Long-Tail QA, Benchmark Evaluation, Professional Forums, Tool Augmentation, LLM Judge
+**Keywords**: Long-Tail QA, Benchmark Evaluation, Professional Forums, Tool Augmentation, LLM Judge  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/](https://en.papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/)  
 
 ## TL;DR
 Addressing the failure of existing textbook-style benchmarks to measure low-exposure professional knowledge, this paper introduces LPFQA, a benchmark of 430 expert-verified tasks harvested from over 50 specialized forums; evaluations reveal that all frontier LLMs score below passing grade (peaking at 54.42%), and external tool augmentations consistently induce severe negative gains.

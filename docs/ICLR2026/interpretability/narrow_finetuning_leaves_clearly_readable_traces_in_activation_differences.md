@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 12fde97df7eb1b75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13900](https://arxiv.org/abs/2510.13900)  
 **Code**: [science-of-finetuning/diffing-toolkit](https://github.com/science-of-finetuning/diffing-toolkit)  
 **Area**: Interpretability  
-**Keywords**: Model Finetuning, Activation Differences, Model Diffing, Interpretability, AI Safety, Model Organisms, Patchscope
+**Keywords**: Model Finetuning, Activation Differences, Model Diffing, Interpretability, AI Safety, Model Organisms, Patchscope  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences/](https://en.papernotes.org/ICLR2026/interpretability/narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences/)  
 
 ## TL;DR
 

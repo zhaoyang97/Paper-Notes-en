@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0db02c4153295c7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/from_one_to_more_contextual_part_latents_for_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/from_one_to_more_contextual_part_latents_for_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # From One to More: Contextual Part Latents for 3D Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.08772](https://arxiv.org/abs/2507.08772)  
 **Code**: [Project Page](https://copart3d.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Part-level 3D generation, diffusion models, mutual guidance, 3D VAE, part editing
+**Keywords**: Part-level 3D generation, diffusion models, mutual guidance, 3D VAE, part editing  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/from_one_to_more_contextual_part_latents_for_3d_generation/](https://en.papernotes.org/ICCV2025/3d_generation/from_one_to_more_contextual_part_latents_for_3d_generation/)  
 
 ## TL;DR
 

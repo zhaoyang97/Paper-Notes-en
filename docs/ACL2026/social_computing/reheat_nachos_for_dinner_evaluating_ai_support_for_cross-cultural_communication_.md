@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 358835d1827045f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/reheat_nachos_for_dinner_evaluating_ai_support_for_cross-cultural_communication_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/reheat_nachos_for_dinner_evaluating_ai_support_for_cross-cultural_communication_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reheat Nachos for Dinner? Evaluating AI Support for Cross-Cultural Communication of Neologisms
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.23842](https://arxiv.org/abs/2604.23842)  
 **Code**: https://github.com/dayeonki/crosscultural_communication  
 **Area**: Audio & Speech  
-**Keywords**: Cross-cultural communication, Neologisms, AI language learning, Communicative competence, User study
+**Keywords**: Cross-cultural communication, Neologisms, AI language learning, Communicative competence, User study  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/reheat_nachos_for_dinner_evaluating_ai_support_for_cross-cultural_communication_/](https://en.papernotes.org/ACL2026/social_computing/reheat_nachos_for_dinner_evaluating_ai_support_for_cross-cultural_communication_/)  
 
 ## TL;DR
 Through human experiments involving 234 non-native speakers and 144 native evaluators, this paper compares four types of AI and non-AI support. It finds that AI Explanation with contextual information most effectively improves native speaker ratings of neologisms used by non-native speakers, though a significant misalignment remains between learners' confidence and their actual communicative competence.

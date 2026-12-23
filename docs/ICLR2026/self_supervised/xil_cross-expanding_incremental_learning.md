@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63211d6891ade6ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # XIL: Cross-Expanding Incremental Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [Published as a conference paper at ICLR 2026](https://openreview.net/) (⚠️ Link as per original)  
 **Code**: Not mentioned  
 **Area**: Continual Learning / Class-Incremental Learning / Domain Generalization  
-**Keywords**: Class-Incremental Learning, Cross-Domain Transfer, Domain-Specific Prompts, Generative Replay, Prototype Classification
+**Keywords**: Class-Incremental Learning, Cross-Domain Transfer, Domain-Specific Prompts, Generative Replay, Prototype Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/](https://en.papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/)  
 
 ## TL;DR
 This paper proposes a novel continual learning setting, XIL, where class-incremental data originates from **evolving domains**. It requires the model to "fill" new classes back into old domains and "expand" old classes into new domains (Bi-directional Domain Transfer, BiDoT). The XEED framework is introduced, utilizing domain-specific prompts, diffusion models to generate cross-domain transfer samples, and evolving prototype classification, improving BiDoT scores by up to 31.41% on datasets with strong domain shifts.

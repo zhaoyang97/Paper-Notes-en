@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90d6e7ab767dc826
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting the Scaling Properties of Downstream Metrics in Large Language Model Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YnJ2s4WeNF](https://openreview.net/forum?id=YnJ2s4WeNF)  
 **Code**: https://github.com/apple/ml-scaling-downstream-metrics  
 **Area**: LLM Pre-training / Scaling Laws  
-**Keywords**: Downstream metric scaling law, Power law, Direct prediction, Two-stage method, pass@k
+**Keywords**: Downstream metric scaling law, Power law, Direct prediction, Two-stage method, pass@k  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/](https://en.papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/)  
 
 ## TL;DR
 This paper challenges the conventional wisdom that "downstream benchmark accuracy is unpredictable" and proposes a two-parameter power law $-\log Q = A/C^{\alpha}$ to **directly** model downstream accuracy from training FLOPs. It extends this to different token-to-parameter ratios and repeated sampling (pass@k). Experiments on a grid up to 17B parameters and 350B tokens demonstrate that this method is more accurate and stable for extrapolation than the classic "two-stage method" (predicting proxy metrics first, then mapping to accuracy).

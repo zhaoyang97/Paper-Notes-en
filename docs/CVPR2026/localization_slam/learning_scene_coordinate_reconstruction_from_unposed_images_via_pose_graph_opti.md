@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5beb4c60680b0ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Scene Coordinate Reconstruction from Unposed Images via Pose Graph Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tse_Learning_Scene_Coordinate_Reconstruction_from_Unposed_Images_via_Pose_Graph_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Scene coordinate regression, Pose graph optimization, Unsupervised SfM, Uncertainty modeling, ACE-Zero
+**Keywords**: Scene coordinate regression, Pose graph optimization, Unsupervised SfM, Uncertainty modeling, ACE-Zero  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/](https://en.papernotes.org/CVPR2026/localization_slam/learning_scene_coordinate_reconstruction_from_unposed_images_via_pose_graph_opti/)  
 
 ## TL;DR
 Introduces Pose Graph Optimization (PGO) on top of the unsupervised scene coordinate regression framework ACE-Zero. It automatically constructs edges using predicted scene coordinates and estimates confidence for each edge via a dual geometric prior (epipolar + optical flow) for weighted global optimization. This pulls locally refined, drift-prone camera poses into global consistency, matching or exceeding COLMAP in PSNR while compressing reconstruction time from 38h to 30min.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 698ed43883229b5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORE: Concept-Oriented Reinforcement for Bridging the Definition–Application Gap in Mathematical Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pRSRiXdpkm](https://openreview.net/forum?id=pRSRiXdpkm)  
 **Code**: https://github.com/ARC-ASU/CORE  
 **Area**: LLM Reasoning  
-**Keywords**: Concept Reasoning, Verifiable Reward RL, GRPO, Mathematical Reasoning, Definition-application Gap
+**Keywords**: Concept Reasoning, Verifiable Reward RL, GRPO, Mathematical Reasoning, Definition-application Gap  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/](https://en.papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/)  
 
 ## TL;DR
 Addressing the issue where LLMs "can recite definitions but fail to apply concepts," CORE utilizes a clean linear algebra textbook to construct concept-aligned problems. During RL (GRPO) training, when a set of sampled trajectories are entirely incorrect, concept text is injected for correction. This is achieved either by directly replacing failed trajectories (CORE-CR) or by using forward KL to distill the "concept-guided" reasoning distribution into the "concept-free" policy (CORE-KL). Performance improves consistently during testing even without providing concepts.

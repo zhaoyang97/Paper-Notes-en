@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67c34f8c6e3b46df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/) for clean math rendering, diagrams, and cross-venue search.
+
 # P2GS: Physical Prior-guided Gaussian Splatting for Photometrically Consistent Urban Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shimomura_P2GS_Physical_Prior-guided_Gaussian_Splatting_for_Photometrically_Consistent_Urban_Reconstruction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, HDR Radiance Field, Exposure Decoupling, Autonomous Driving Simulation, Photometric Consistency
+**Keywords**: Gaussian Splatting, HDR Radiance Field, Exposure Decoupling, Autonomous Driving Simulation, Photometric Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/](https://en.papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/)  
 
 ## TL;DR
 P2GS shifts the optimization of 3DGS from LDR pixel space to the linear HDR domain. Using only LDR images, it jointly solves for "view-independent HDR radiance + per-view exposure + per-view tone mapping," effectively eliminating exposure seams and photometric inconsistencies in multi-camera driving data to achieve exposure-invariant reconstruction suitable for autonomous driving simulation.

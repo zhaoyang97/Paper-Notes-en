@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 7106565a1b2ed50c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reviving ConvNeXt for Efficient Convolutional Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -21,7 +24,8 @@ content_hash: 7106565a1b2ed50c
 **Code**: Yes (Official implementation public)  
 **Area**: Image Generation  
 **Keywords**: Diffusion Models, ConvNeXt, Fully Convolutional, Efficient Generation, Image Generation  
-**Institutions**: KAIST, ETH Zürich, ISTI-CNR, University of Pisa
+**Institutions**: KAIST, ETH Zürich, ISTI-CNR, University of Pisa  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/)  
 
 ## TL;DR
 This paper proposes FCDM (Fully Convolutional Diffusion Model), adapting the ConvNeXt architecture as a conditional diffusion model backbone. Using only 50% of the FLOPs of DiT-XL, it achieves a competitive FID (2.03) on ImageNet and allows training an XL-sized model on four RTX 4090 GPUs, demonstrating the significantly undervalued efficiency advantages of fully convolutional architectures in generative modeling.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e68138a626210962
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/) for clean math rendering, diagrams, and cross-venue search.
+
 # U-Mind: A Unified Framework for Real-Time Multimodal Interaction with Audiovisual Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23739](https://arxiv.org/abs/2602.23739)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Multimodal Interaction, Real-time Generation, Digital Human, Speech-Gesture Synchronization, Chain-of-Thought Reasoning
+**Keywords**: Multimodal Interaction, Real-time Generation, Digital Human, Speech-Gesture Synchronization, Chain-of-Thought Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/](https://en.papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/)  
 
 ## TL;DR
 Ours proposes U-Mind, the first unified real-time full-stack multimodal interaction system supporting high-level reasoning dialogue and instruction following. It jointly generates text, speech, and motion within a single interaction loop and renders them into realistic videos, balancing reasoning retention and cross-modal alignment through rehearsal-driven learning and text-first decoding strategies.

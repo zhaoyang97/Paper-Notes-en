@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 432e031d2ff746f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoCapAnything: Unified 3D Motion Capture for Arbitrary Skeletons from Monocular Videos
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.10881](https://arxiv.org/abs/2512.10881)  
 **Code**: https://animotionlab.github.io/MoCapAnything/ (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: Category-Agnostic MoCap, Arbitrary skeleton, Monocular video, Inverse Kinematics, Cross-species retargeting
+**Keywords**: Category-Agnostic MoCap, Arbitrary skeleton, Monocular video, Inverse Kinematics, Cross-species retargeting  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/](https://en.papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/)  
 
 ## TL;DR
 Given a monocular video and an arbitrary 3D skeletal asset (human/animal/robot/toy) as a prompt, MoCapAnything first predicts per-joint 3D trajectories and then solves for the asset's specific skeleton rotation (e.g., BVH) using constraint-aware Inverse Kinematics (IK). This achieves unified motion capture and cross-species retargeting across heterogeneous skeletons, reducing the MPJPE of unseen species from 7.42cm to 1.76cm on Truebones Zoo.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d7f74f124e967b98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/variational_garrote_for_sparse_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/variational_garrote_for_sparse_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Garrote for Sparse Inverse Problems
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12562](https://arxiv.org/abs/2603.12562)  
 **Code**: None  
 **Area**: Image Restoration / Sparse Reconstruction  
-**Keywords**: Sparse Regularization, Variational Garrote, LASSO, Inverse Problems, CT Reconstruction, Signal Denoising
+**Keywords**: Sparse Regularization, Variational Garrote, LASSO, Inverse Problems, CT Reconstruction, Signal Denoising  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/variational_garrote_for_sparse_inverse_problems/](https://en.papernotes.org/CVPR2025/image_restoration/variational_garrote_for_sparse_inverse_problems/)  
 
 ## TL;DR
 This paper systematically compares the performance of $\ell_1$ regularization (LASSO) and Variational Garrote (VG, a probabilistic approximation of $\ell_0$) across three inverse problems: signal resampling, denoising, and sparse-view CT reconstruction. It is demonstrated that VG typically achieves lower generalization errors in highly underdetermined regimes (such as low sampling rates or highly sparse angles) because the spike-and-slab prior aligns better with the true sparse distribution.

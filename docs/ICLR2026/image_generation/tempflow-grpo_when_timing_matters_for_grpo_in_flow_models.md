@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 526302ac1ce44f99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TempFlow-GRPO: When Timing Matters for GRPO in Flow Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7mCo3R3Wyn](https://openreview.net/forum?id=7mCo3R3Wyn)  
 **Code**: TBD  
 **Area**: Diffusion Models / Image Generation / Reinforcement Learning Alignment  
-**Keywords**: Flow Matching, GRPO, Text-to-Image Alignment, Process Reward, Time-Aware Optimization
+**Keywords**: Flow Matching, GRPO, Text-to-Image Alignment, Process Reward, Time-Aware Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/](https://en.papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/)  
 
 ## TL;DR
 TempFlow-GRPO identifies that "treating all denoising steps equally" in existing Flow-GRPO training is a core bottleneck. By using a triad of "process rewards via trajectory bifurcation + noise-level reweighting + seed grouping," it matches optimization intensity to the real exploration potential of each step, achieving SOTA on GenEval and PickScore with significantly fewer steps (GenEval 0.63→0.97, ~10× training efficiency).

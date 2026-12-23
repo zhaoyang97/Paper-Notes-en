@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52b82378cd7f7adb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/) for clean math rendering, diagrams, and cross-venue search.
+
 # HISR: Hindsight Information Modulated Segmental Process Rewards for Multi-turn Agentic Reinforcement Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.18683](https://arxiv.org/abs/2603.18683)  
 **Code**: To be open-sourced  
 **Area**: LLM Agent / Multi-turn Reinforcement Learning / Process Reward  
-**Keywords**: agentic RL, segmental process reward, hindsight model, credit assignment, PPO
+**Keywords**: agentic RL, segmental process reward, hindsight model, credit assignment, PPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/](https://en.papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/)  
 
 ## TL;DR
 HISR utilizes GPT-4o to partition agent trajectories into segments aligned with sub-goals. Subsequently, a hindsight model and a policy model calculate importance scores via likelihood ratios to modulate segmental process rewards. This approach improves credit assignment on Alfworld, Virtualhome, and Webshop, achieving an average score increase of 5+ over SPA.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d75441505c5cde72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/zeros_zero-sum_linear_attention_for_efficient_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/zeros_zero-sum_linear_attention_for_efficient_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZeroS: Zero-Sum Linear Attention for Efficient Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.05230](https://arxiv.org/abs/2602.05230)  
 **Code**: Available  
 **Area**: LLM Efficiency
-**Keywords**: zero-sum attention, linear attention, softmax decomposition, radial-angular decoupling, O(N) complexity
+**Keywords**: zero-sum attention, linear attention, softmax decomposition, radial-angular decoupling, O(N) complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/zeros_zero-sum_linear_attention_for_efficient_transformers/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/zeros_zero-sum_linear_attention_for_efficient_transformers/)  
 
 ## TL;DR
 

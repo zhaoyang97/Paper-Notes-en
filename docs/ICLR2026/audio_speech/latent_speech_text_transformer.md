@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d6af360c547fd2fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Speech-Text Transformer
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2510.06195](https://arxiv.org/abs/2510.06195)  
 **Code**: [GitHub](https://github.com/facebookresearch/lst)  
 **Area**: Audio & Speech  
-**Keywords**: speech-text modeling, latent patches, autoregressive, ASR, TTS, cross-modal alignment, BLT
+**Keywords**: speech-text modeling, latent patches, autoregressive, ASR, TTS, cross-modal alignment, BLT  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/](https://en.papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/)  
 
 ## TL;DR
 The authors propose Latent Speech-Text Transformer (LST), which aggregates discrete speech tokens into higher-level "latent speech patches" as autoregressive units (similar to how BLT processes bytes). This aligns the sequence modeling granularity of speech and text (reducing from 20× to ~1:1), achieving a +6.5% absolute gain on Speech HellaSwag with sustained gains from 420M to 7B parameters, while simultaneously reducing ASR/TTS inference computational costs.

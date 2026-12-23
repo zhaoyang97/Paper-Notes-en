@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 332f5a08d01c535a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Landscape-Awareness for Geometric View Diffusion Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Landscape-Awareness_for_Geometric_View_Diffusion_Model_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Two-view pose estimation, Diffusion models, score-based optimization, optimization landscape, Zero123
+**Keywords**: Two-view pose estimation, Diffusion models, score-based optimization, optimization landscape, Zero123  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/](https://en.papernotes.org/CVPR2026/localization_slam/landscape-awareness_for_geometric_view_diffusion_model/)  
 
 ## TL;DR
 Addressing the pain point where using Zero123 noise space MSE for two-view camera pose estimation leads to a loss landscape riddled with local minima requiring brute-force multi-initialization, this paper attributes the root cause to landscape local minima caused by geometric symmetry/self-similarity. It uses a score network in the first stage to reshape update directions toward high-likelihood regions of the ground truth pose, followed by a second stage using frozen Zero123 MSE for refinement, significantly improving success rates and sampling efficiency with minimal reliance on multi-initialization.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ae305e2bb75cc6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_transparent_earth_a_multimodal_foundation_model_for_the_earths_subsurface/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_transparent_earth_a_multimodal_foundation_model_for_the_earths_subsurface/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Transparent Earth: A Multimodal Foundation Model for the Earth's Subsurface
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.02783](https://arxiv.org/abs/2509.02783)  
 **Code**: Not available  
 **Area**: Information Retrieval
-**Keywords**: Earth science foundation model, multimodal fusion, Transformer, subsurface property reconstruction, in-context learning
+**Keywords**: Earth science foundation model, multimodal fusion, Transformer, subsurface property reconstruction, in-context learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_transparent_earth_a_multimodal_foundation_model_for_the_earths_subsurface/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_transparent_earth_a_multimodal_foundation_model_for_the_earths_subsurface/)  
 
 ## TL;DR
 

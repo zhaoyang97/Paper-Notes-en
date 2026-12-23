@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7c9ec5448925fea1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/dream_document_recognition_with_explicit_adaptive_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/dream_document_recognition_with_explicit_adaptive_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # DREAM: Document Recognition with Explicit Adaptive Memory
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_DREAM_Document_Recognition_with_Explicit_Adaptive_Memory_CVPR_2026_paper.html)  
 **Code**: https://github.com/TianqiZhao-THU/DREAM  
 **Area**: Document Recognition (OCR) / Multimodal VLM  
-**Keywords**: Prototype Memory, Document Recognition, Cross-Attention, EMA Consolidation, Plug-and-Play
+**Keywords**: Prototype Memory, Document Recognition, Cross-Attention, EMA Consolidation, Plug-and-Play  
+**Web**: [https://en.papernotes.org/CVPR2026/others/dream_document_recognition_with_explicit_adaptive_memory/](https://en.papernotes.org/CVPR2026/others/dream_document_recognition_with_explicit_adaptive_memory/)  
 
 ## TL;DR
 DREAM equips document recognition models with an "explicit prototype memory"—compressing recurring layout structures and writing styles (margins, skewed text, table lines, etc.) from the training corpus into a set of retrievable prototype vectors. Regional features sparsely "read" these prototypes using cross-attention, which are then "written" back via EMA during training. Serving as non-parametric structural knowledge, these are integrated with visual features for the decoder, allowing a 0.6B parameter model to outperform Large Language Models (LLMs) dozens of times its size on datasets like Fox, DreamDoc, and SCUT-HCCDoc.

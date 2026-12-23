@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 63f1a7283e68252c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Hyperedges through the Lens of Category Theory
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16289](https://arxiv.org/abs/2510.16289)  
 **Code**: [Natural-HNN](https://github.com/Yoonho-Lee-AI4Science/Natural-HNN)  
 **Area**: Self-Supervised
-**Keywords**: hypergraph, disentangled representation, category theory, naturality condition, genetic pathway, cancer subtype classification
+**Keywords**: hypergraph, disentangled representation, category theory, naturality condition, genetic pathway, cancer subtype classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/](https://en.papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/)  
 
 ## TL;DR
 This work is the first to analyze hyperedge disentanglement through the lens of category theory. By deriving a naturality condition, it establishes a "factor representation consistency" criterion (aggregation-then-disentanglement vs. disentanglement-then-aggregation should yield consistent results), and proposes Natural-HNN, which comprehensively outperforms 14 baselines across 6 cancer subtype classification datasets (BRCA F1: 75.7% → 80.4%) while achieving 100% accuracy in capturing the functional context of genetic pathways.

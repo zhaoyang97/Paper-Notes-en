@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: dd7431b65cf7eb0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEM: Generative Entropy-Guided Preference Modeling for Few-shot Alignment of LLMs
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: dd7431b65cf7eb0f
 - **Code**: [https://github.com/SNOWTEAM2023/GEM](https://github.com/SNOWTEAM2023/GEM)
 - **Area**: Medical Imaging
 - **Keywords**: LLM alignment, few-shot preference learning, entropy guidance, chain-of-thought, policy optimization, RLHF
+- **Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/](https://en.papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/)
 
 ## TL;DR
 

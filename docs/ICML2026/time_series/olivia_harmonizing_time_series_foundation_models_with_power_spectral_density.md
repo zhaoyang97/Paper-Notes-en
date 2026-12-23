@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 27fa43bd9432768c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/olivia_harmonizing_time_series_foundation_models_with_power_spectral_density/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/olivia_harmonizing_time_series_foundation_models_with_power_spectral_density/) for clean math rendering, diagrams, and cross-venue search.
+
 # OLIVIA: Harmonizing Time Series Foundation Models with Power Spectral Density
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.17340](https://arxiv.org/abs/2605.17340)  
 **Code**: TBD  
 **Area**: Time Series / Foundation Models  
-**Keywords**: Power Spectral Density, Time Series Foundation Models, Domain Adaptation, Attention Mechanism
+**Keywords**: Power Spectral Density, Time Series Foundation Models, Domain Adaptation, Attention Mechanism  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/olivia_harmonizing_time_series_foundation_models_with_power_spectral_density/](https://en.papernotes.org/ICML2026/time_series/olivia_harmonizing_time_series_foundation_models_with_power_spectral_density/)  
 
 ## TL;DR
 OLIVIA significantly improves the pre-training of time series foundation models on heterogeneous data by introducing a Power Spectral Density (PSD)-driven coordination mechanism—comprising the Harmonizer (orthogonal second-order coordination based on Householder reflections) and HarmonicAttention (low-dimensional interaction via resonators)—achieving SOTA performance across TSLib Zero-shot, GIFT-Eval, and GluonTS benchmarks.

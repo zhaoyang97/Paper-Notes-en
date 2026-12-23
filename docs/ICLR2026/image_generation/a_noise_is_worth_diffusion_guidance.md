@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a296a346dfd9dad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Noise is Worth Diffusion Guidance
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xEWooSOgaz](https://openreview.net/forum?id=xEWooSOgaz)  
 **Code**: https://cvlab-kaist.github.io/NoiseRefine (Project Page)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion Guidance, Classifier-free Guidance, Noise Refinement, Guidance Distillation, Guidance-free Sampling
+**Keywords**: Diffusion Guidance, Classifier-free Guidance, Noise Refinement, Guidance Distillation, Guidance-free Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/](https://en.papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/)  
 
 ## TL;DR
 This paper proposes NoiseRefine: instead of modifying the diffusion model itself, it trains a lightweight network to "refine" random Gaussian noise into a structured noise. This enables generating images with quality close to CFG guidance using only a single forward pass **without any sampling guidance**, thereby eliminating the overhead of dual forward passes per step.

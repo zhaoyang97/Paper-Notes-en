@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d33a37fa6d58a5ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianProperty: Integrating Physical Properties to 3D Gaussians with LMMs
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: d33a37fa6d58a5ad
 - **Code**: [Project Page](https://Gaussian-Property.github.io)
 - **Area**: 3D Vision
 - **Keywords**: 3D Gaussian Splatting, physical property estimation, large multimodal models, robotic grasping, dynamic simulation
+- **Web**: [https://en.papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/](https://en.papernotes.org/ICCV2025/robotics/gaussianproperty_integrating_physical_properties_to_3d_gaussians_with_lmms/)
 
 ## TL;DR
 GaussianProperty presents a training-free framework that assigns physical properties (density, elastic modulus, friction coefficient, etc.) to 3D Gaussians by leveraging SAM for segmentation and GPT-4V for recognition, via a global-local reasoning module and a multi-view voting strategy. The framework supports two downstream tasks: physics-based simulation and robotic grasping.

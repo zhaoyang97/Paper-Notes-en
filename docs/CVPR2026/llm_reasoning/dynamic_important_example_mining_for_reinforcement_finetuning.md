@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0961fd5958646a62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Important Example Mining for Reinforcement Finetuning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0961fd5958646a62
 **Code**: https://github.com/hrtan/DIEM  
 **Area**: LLM Reasoning / Reinforcement Finetuning (RFT)  
 **Keywords**: Reinforcement Finetuning, Data Selection, Gradient Alignment, Example Reweighting, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/](https://en.papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/)  
 
 ## TL;DR
 In each training step of RFT (GRPO/PPO, etc.), DIEM uses the "inner product between single-sample gradients and the total batch gradient" to estimate the marginal contribution of each sample to current policy improvement in real-time. It then solves a constrained optimization problem to reweight samples while maintaining the gradient magnitude. With nearly zero extra overhead (+1.3% time), it improves multimodal reasoning benchmarks by 1–6 points on average.

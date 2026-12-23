@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf815742df5a0d30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/the_role_of_visual_modality_in_multimodal_mathematical_reasoning_challenges_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/the_role_of_visual_modality_in_multimodal_mathematical_reasoning_challenges_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Role of Visual Modality in Multimodal Mathematical Reasoning: Challenges and Insights
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.04167](https://arxiv.org/abs/2503.04167)  
 **Code**: [GitHub](https://github.com/Yufang-Liu/visual_modality_role)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Mathematical Reasoning, Visual Dependency, Benchmark Evaluation, Image Encoder, Dataset Construction
+**Keywords**: Multimodal Mathematical Reasoning, Visual Dependency, Benchmark Evaluation, Image Encoder, Dataset Construction  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/the_role_of_visual_modality_in_multimodal_mathematical_reasoning_challenges_and_/](https://en.papernotes.org/ACL2025/vlm_reasoning/the_role_of_visual_modality_in_multimodal_mathematical_reasoning_challenges_and_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 122f768c757665db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Function Words as Statistical Cues for Language Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.21191](https://arxiv.org/abs/2601.21191)  
 **Code**: <https://github.com/picol-georgetown/function_word>  
 **Area**: Linguistics / Cognition / Computational Language Acquisition  
-**Keywords**: Function words, statistical learning, counterfactual language, BLiMP, Goldilocks effect
+**Keywords**: Function words, statistical learning, counterfactual language, BLiMP, Goldilocks effect  
+**Web**: [https://en.papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/](https://en.papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/)  
 
 ## TL;DR
 The authors use Universal Dependencies corpora across 186 languages to demonstrate that three distributional properties—"high frequency + syntactic predictability + phrase boundary alignment"—are cross-linguistically universal. Simultaneously, they construct seven counterfactual variants of English to train GPT-2 small, proving that transformer learners perform best only when all three properties are satisfied. They identify a Goldilocks effect: function words must be both sufficiently frequent and sufficiently diverse to be both reliable and discriminative.

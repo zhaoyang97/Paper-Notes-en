@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 251e2abd4ad55b8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/) for clean math rendering, diagrams, and cross-venue search.
+
 # KELPS: A Framework for Verified Multi-Language Autoformalization via Semantic-Syntactic Alignment
 
 **Conference**: ICML2025  
 **arXiv**: [2507.08665](https://arxiv.org/abs/2507.08665)  
 **Code**: Provided in supplementary material  
 **Area**: Autoformalization  
-**Keywords**: Autoformalization, Knowledge Equation, Assertional Logic, Lean4, Coq, Isabelle, Multi-Language Translation, Data Synthesis
+**Keywords**: Autoformalization, Knowledge Equation, Assertional Logic, Lean4, Coq, Isabelle, Multi-Language Translation, Data Synthesis  
+**Web**: [https://en.papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/](https://en.papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/)  
 
 ## TL;DR
 

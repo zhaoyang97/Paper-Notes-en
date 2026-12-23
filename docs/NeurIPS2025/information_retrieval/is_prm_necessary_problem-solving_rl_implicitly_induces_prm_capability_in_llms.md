@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9705e1c447935e1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/is_prm_necessary_problem-solving_rl_implicitly_induces_prm_capability_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/is_prm_necessary_problem-solving_rl_implicitly_induces_prm_capability_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is PRM Necessary? Problem-Solving RL Implicitly Induces PRM Capability in LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11227](https://arxiv.org/abs/2505.11227)  
 **Code**: None (uses public models DeepSeek-R1, QwQ-32B)  
 **Area**: Information Retrieval
-**Keywords**: Process Reward Model, Reinforcement Learning, Self-PRM, Reasoning Verification, Introspective Evaluation
+**Keywords**: Process Reward Model, Reinforcement Learning, Self-PRM, Reasoning Verification, Introspective Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/is_prm_necessary_problem-solving_rl_implicitly_induces_prm_capability_in_llms/](https://en.papernotes.org/NeurIPS2025/information_retrieval/is_prm_necessary_problem-solving_rl_implicitly_induces_prm_capability_in_llms/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fb32b834b61d616
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/dgh_dynamic_gaussian_hair/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/dgh_dynamic_gaussian_hair/) for clean math rendering, diagrams, and cross-venue search.
+
 # DGH: Dynamic Gaussian Hair
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.17094](https://arxiv.org/abs/2512.17094)  
 **Code**: [Project Page](https://junyingw.github.io/paper/dgh)  
 **Area**: Human Understanding  
-**Keywords**: Dynamic hair modeling, 3D Gaussian Splatting, hair dynamics, novel view synthesis, digital avatars
+**Keywords**: Dynamic hair modeling, 3D Gaussian Splatting, hair dynamics, novel view synthesis, digital avatars  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/dgh_dynamic_gaussian_hair/](https://en.papernotes.org/NeurIPS2025/human_understanding/dgh_dynamic_gaussian_hair/)  
 
 ## TL;DR
 

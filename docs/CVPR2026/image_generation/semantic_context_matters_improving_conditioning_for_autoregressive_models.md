@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 153d479f874bfa04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/semantic_context_matters_improving_conditioning_for_autoregressive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/semantic_context_matters_improving_conditioning_for_autoregressive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Context Matters: Improving Conditioning for Autoregressive Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 153d479f874bfa04
 **Code**: https://github.com/AMAP-ML/SCAR (Code to be released)  
 **Area**: Image Generation / Autoregressive Models / Controllable Editing  
 **Keywords**: Autoregressive Image Editing, Prefix Conditioning, Semantic Compression, DINOv2, Hidden State Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/semantic_context_matters_improving_conditioning_for_autoregressive_models/](https://en.papernotes.org/CVPR2026/image_generation/semantic_context_matters_improving_conditioning_for_autoregressive_models/)  
 
 ## TL;DR
 SCAR replaces the "prefix conditioning" of autoregressive image editing from lengthy, semantically sparse VQ tokens to dense semantic prefixes (Compressed Semantic Prefilling) extracted by a frozen visual foundation model and compressed 4× via a learnable module. During decoding, an auxiliary loss is used to align the "internal hidden states" of the source image with the target image semantics (Semantic Alignment Guidance), achieving higher visual quality and instruction consistency for both next-token and next-set AR paradigms while reducing training memory by ~24% and increasing speed by ~1.4×.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 83a9c5cb29fb7193
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Aligned Semantic Knowledge for Unpaired Image-text Matching
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 83a9c5cb29fb7193
 **Code**: TBD  
 **Area**: Multimodal / Image-Text Matching  
 **Keywords**: Unpaired Image-Text Matching, Cross-modal Alignment, Visual Prototypes, Word Embeddings, Contrastive Learning, OOD Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/)  
 
 ## TL;DR
 MASK uses pre-trained word vectors as a bridge to align each word to a "prototypical region representation." It leverages the semantic structure of word vectors to reconstruct visual prototypes for out-of-distribution (OOD) words and employs a prototype consistency contrastive loss to compress intra-class variance. This approach significantly outperforms existing knowledge-based methods in "unpaired image-text matching" without relying on in-domain paired data.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 01903fe01e7da81a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/a_state-transition_framework_for_efficient_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/a_state-transition_framework_for_efficient_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A State-Transition Framework for Efficient LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 01903fe01e7da81a
 **Code**: Available  
 **Area**: Model Compression  
 **Keywords**: efficient reasoning, linear attention, state transition, KV cache, long CoT  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/a_state-transition_framework_for_efficient_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/a_state-transition_framework_for_efficient_llm_reasoning/)  
 
 ## TL;DR
 This paper proposes an efficient reasoning framework that models the LLM reasoning process as a state-transition process. By using Linear Attention to compress information from historical reasoning steps into a state matrix, the framework reduces attention complexity from $O(C^2)$ to $O(C)$ and KV cache from $O(C)$ to $O(1)$, while maintaining reasoning capabilities without shortening the CoT sequence. An additional momentum strategy is introduced to mitigate the "overthinking" problem caused by noisy reasoning steps.

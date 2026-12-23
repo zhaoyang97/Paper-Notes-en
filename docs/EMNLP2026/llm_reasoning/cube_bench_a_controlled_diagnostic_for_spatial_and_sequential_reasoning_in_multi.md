@@ -13,6 +13,9 @@ date: 2026-11-10
 content_hash: 9611a77eea91ebc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cube Bench: A Controlled Diagnostic for Spatial and Sequential Reasoning in Multimodal Large Language Models
 
 **Conference**: EMNLP 2026  
@@ -20,7 +23,8 @@ content_hash: 9611a77eea91ebc1
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1259/)  
 **Code**: [https://github.com/dana-23/cube-bench](https://github.com/dana-23/cube-bench)  
 **Area**: LLM Reasoning  
-**Keywords**: Multimodal Large Language Models, Spatial Sequential Reasoning, Rubik's Cube Benchmark, Causal Forecasting, Post-Error Recovery
+**Keywords**: Multimodal Large Language Models, Spatial Sequential Reasoning, Rubik's Cube Benchmark, Causal Forecasting, Post-Error Recovery  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/](https://en.papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/)  
 
 ## TL;DR
 This paper introduces Cube Bench, a fully controlled closed-loop diagnostic built on the Rubik's Cube with deterministic transitions and oracle distances, revealing that current MLLMs exhibit zero immediate error recovery ($P(1)=0$) and that strong single-step performance fails to translate into multi-step recovery.

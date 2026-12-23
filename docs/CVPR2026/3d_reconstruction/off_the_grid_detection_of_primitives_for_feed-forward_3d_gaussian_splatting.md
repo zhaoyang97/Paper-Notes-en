@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae00a425b494fb9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/off_the_grid_detection_of_primitives_for_feed-forward_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/off_the_grid_detection_of_primitives_for_feed-forward_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Off The Grid: Detection of Primitives for Feed-Forward 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.15508](https://arxiv.org/abs/2512.15508)  
 **Code**: [Project Page](https://arthurmoreau.github.io/OffTheGrid/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Feed-forward Reconstruction, Keypoint Detection, Adaptive Density, Pose-free Reconstruction
+**Keywords**: 3D Gaussian Splatting, Feed-forward Reconstruction, Keypoint Detection, Adaptive Density, Pose-free Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/off_the_grid_detection_of_primitives_for_feed-forward_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/off_the_grid_detection_of_primitives_for_feed-forward_3d_gaussian_splatting/)  
 
 ## TL;DR
 

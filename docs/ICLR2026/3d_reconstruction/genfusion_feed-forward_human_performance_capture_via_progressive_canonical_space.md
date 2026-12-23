@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f9d75330c7b3162d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenFusion: Feed-forward Human Performance Capture via Progressive Canonical Space Updates
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f9d75330c7b3162d
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Human Performance Capture, Monocular Video, Progressive Canonical Space, Probabilistic Regression, Diffusion Models, Feed-forward Methods  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/](https://en.papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/)  
 
 ## TL;DR
 GenFusion accumulates monocular RGB video streams frame-by-frame into a progressively "completed" canonical feature space as temporal context. It then warps this context back to the current frame and renders novel views through diffusion-based probabilistic regression. This allows the model to synthesize frontal details consistent with historical observations even from side-view inputs, producing sharper results than deterministic regression.

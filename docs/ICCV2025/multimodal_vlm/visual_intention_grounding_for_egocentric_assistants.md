@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fe6eb3d66ceb048
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_intention_grounding_for_egocentric_assistants/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_intention_grounding_for_egocentric_assistants/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Intention Grounding for Egocentric Assistants
 
 **Conference**: ICCV 2025  
 **arXiv**: [2504.13621](https://arxiv.org/abs/2504.13621)  
 **Code**: To be released  
 **Area**: Multimodal VLMs  
-**Keywords**: Visual Intention Grounding, First-Person Perspective, Egocentric Vision, Object Functionality Reasoning, Instruction Tuning
+**Keywords**: Visual Intention Grounding, First-Person Perspective, Egocentric Vision, Object Functionality Reasoning, Instruction Tuning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_intention_grounding_for_egocentric_assistants/](https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_intention_grounding_for_egocentric_assistants/)  
 
 ## TL;DR
 

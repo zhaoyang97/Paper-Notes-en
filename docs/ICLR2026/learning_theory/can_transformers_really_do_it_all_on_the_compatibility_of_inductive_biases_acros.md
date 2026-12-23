@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60e8294b6b1b48e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Transformers Really Do It All? On the Compatibility of Inductive Biases Across Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B08MW8oDqN](https://openreview.net/forum?id=B08MW8oDqN)  
 **Code**: https://github.com/idiap/lm-afs  
 **Area**: Learning Theory / Transformer Inductive Bias  
-**Keywords**: Transformer Inductive Bias, Architecture Search, Learnable Activation Functions, Algorithmic Reasoning, Cross-task Transfer
+**Keywords**: Transformer Inductive Bias, Architecture Search, Learnable Activation Functions, Algorithmic Reasoning, Cross-task Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/](https://en.papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/)  
 
 ## TL;DR
 

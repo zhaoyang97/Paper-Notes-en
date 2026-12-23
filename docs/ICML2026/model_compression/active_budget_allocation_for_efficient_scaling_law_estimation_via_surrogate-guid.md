@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e1769fd0e2ac91fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Budget Allocation for Efficient Scaling Law Estimation via Surrogate-Guided Pruning
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: e1769fd0e2ac91fe
 **Code**: No specific repository (paper states code will be released)  
 **Area**: Optimization / Scaling Law / Budget Allocation  
 **Keywords**: scaling law, Successive Halving, learning curves, Gaussian Process, budget allocation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/](https://en.papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/)  
 
 ## TL;DR
 This paper models training budget allocation in scaling law experiments as a multi-round resource selection problem. By combining Successive Halving with learning curve surrogates to predict future potential, it approximates the full scaling law with up to 98.7% training cost savings on synthetic and nanoGPT learning curves.

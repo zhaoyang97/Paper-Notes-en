@@ -16,13 +16,17 @@ content_hash: b39319c67ef2a593
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mistake-Bounded Language Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.10809](https://arxiv.org/abs/2605.10809)  
 **OpenReview**: [https://openreview.net/forum?id=LFdwaKqxJL](https://openreview.net/forum?id=LFdwaKqxJL)  
 **Area**: Learning Theory  
-**Keywords**: Language Generation in the Limit, Mistake Bounds, Online Learning, Multiplicative Weights, Noise-Robust Generation
+**Keywords**: Language Generation in the Limit, Mistake Bounds, Online Learning, Multiplicative Weights, Noise-Robust Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/](https://en.papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/)  
 
 ## TL;DR
 This paper shifts the success metric of language generation in the limit from time-of-last-mistake to cumulative total mistakes, establishes a formal reduction to Learning from Correct Demonstrations (LfD) with prior-weighted multiplicative updates, achieves simultaneous optimal $\lfloor\log_2|\mathcal{L}|\rfloor$ mistakes and $\mathsf{Cdim}(\mathcal{L})$ last-mistake time for finite classes, proves a fundamental trade-off between $O(\log i)$ mistakes and prior convergence guarantees for countably infinite classes, and extends mistake bounds to noisy adversaries.

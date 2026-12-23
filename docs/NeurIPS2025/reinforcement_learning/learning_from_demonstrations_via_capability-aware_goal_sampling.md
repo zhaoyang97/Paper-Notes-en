@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e367af8c126c3eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_from_demonstrations_via_capability-aware_goal_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_from_demonstrations_via_capability-aware_goal_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Demonstrations via Capability-Aware Goal Sampling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.08731](https://arxiv.org/abs/2601.08731)  
 **Code**: [GitHub](https://github.com/RU-Automated-Reasoning-Group/Cago)  
 **Area**: Reinforcement Learning
-**Keywords**: Imitation Learning, Curriculum Learning, Goal-Conditioned Reinforcement Learning, Capability-Awareness, World Model
+**Keywords**: Imitation Learning, Curriculum Learning, Goal-Conditioned Reinforcement Learning, Capability-Awareness, World Model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_from_demonstrations_via_capability-aware_goal_sampling/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_from_demonstrations_via_capability-aware_goal_sampling/)  
 
 ## TL;DR
 

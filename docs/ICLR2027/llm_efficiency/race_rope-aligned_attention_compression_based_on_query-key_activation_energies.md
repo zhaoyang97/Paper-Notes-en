@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: bd5ef20d743ecf1b
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/race_rope-aligned_attention_compression_based_on_query-key_activation_energies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/race_rope-aligned_attention_compression_based_on_query-key_activation_energies/) for clean math rendering, diagrams, and cross-venue search.
+
 # RACE: RoPE-Aligned Attention Compression Based On Query-Key Activation Energies
 
 **Conference**: ICLR 2027  
@@ -20,6 +24,7 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=MLdEdeBNWU](https://openreview.net/forum?id=MLdEdeBNWU)  
 **Area**: LLM Efficiency  
 **Keywords**: KV Cache Compression, RoPE, Head-Dimension Compression, Approximate Matrix Multiplication, Long-Context Inference  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/race_rope-aligned_attention_compression_based_on_query-key_activation_energies/](https://en.papernotes.org/ICLR2027/llm_efficiency/race_rope-aligned_attention_compression_based_on_query-key_activation_energies/)  
 
 ## TL;DR
 RACE is a post-training head-dimension compression method that proves coordinate selection commutes with pretrained RoPE if and only if complete rotary pairs are retained, ranks those pairs by joint Q/K activation energy, and folds the reduced Q/K and SVD-compressed V subspaces into the projection weights—cutting total inference FLOPs by 47.8% and boosting throughput by 1.79x at 50% KV-cache retention and 256K context without runtime reconstruction or custom kernels.

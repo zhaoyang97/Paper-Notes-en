@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 90ec3c9846b3c633
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/spindlekv_layered_kv_cache/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/spindlekv_layered_kv_cache/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpindleKV: A Novel KV Cache Reduction Method Balancing Both Shallow and Deep Layers
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 90ec3c9846b3c633
 **Code**: [https://github.com/tyxqc/SpindleKV](https://github.com/tyxqc/SpindleKV)  
 **Area**: Model Compression / LLM Efficiency  
 **Keywords**: KV cache compression, token eviction, codebook, GQA, layer-aware  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/spindlekv_layered_kv_cache/](https://en.papernotes.org/ACL2025/llm_efficiency/spindlekv_layered_kv_cache/)  
 
 ## TL;DR
 SpindleKV proposes a layer-aware KV cache compression strategy: active attention-driven token eviction in deep layers (leveraging sparse attention), and similarity-based codebook substitution in shallow layers (leveraging high token similarity), while resolving GQA compatibility issues to achieve a 50% KV cache reduction without performance loss.

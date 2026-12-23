@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e3eb1a867dc8574
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/follow_the_saliency_supervised_saliency_for_retrieval-augmented_dense_video_capt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/follow_the_saliency_supervised_saliency_for_retrieval-augmented_dense_video_capt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Follow the Saliency: Supervised Saliency for Retrieval-augmented Dense Video Captioning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11460](https://arxiv.org/abs/2603.11460)  
 **Code**: [GitHub](https://github.com/ermitaju1/STaRC)  
 **Area**: Segmentation  
-**Keywords**: Dense video captioning, saliency learning, retrieval augmentation, temporal segmentation, optimal transport
+**Keywords**: Dense video captioning, saliency learning, retrieval augmentation, temporal segmentation, optimal transport  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/follow_the_saliency_supervised_saliency_for_retrieval-augmented_dense_video_capt/](https://en.papernotes.org/CVPR2026/segmentation/follow_the_saliency_supervised_saliency_for_retrieval-augmented_dense_video_capt/)  
 
 ## TL;DR
 

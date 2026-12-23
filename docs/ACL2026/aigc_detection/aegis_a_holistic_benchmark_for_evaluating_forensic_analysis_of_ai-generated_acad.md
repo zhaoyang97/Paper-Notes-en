@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdb063cacd07cb87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/) for clean math rendering, diagrams, and cross-venue search.
+
 # AEGIS: A Holistic Benchmark for Evaluating Forensic Analysis of AI-Generated Academic Images
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.28177](https://arxiv.org/abs/2604.28177)  
 **Code**: https://github.com/BUPT-Reasoning-Lab/AEGIS (Available)  
 **Area**: Image Generation / AIGC Detection / Academic Integrity  
-**Keywords**: AI-generated image forensics, academic image, benchmark, MLLM, manipulation localization
+**Keywords**: AI-generated image forensics, academic image, benchmark, MLLM, manipulation localization  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/](https://en.papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/)  
 
 ## TL;DR
 AEGIS is the first comprehensive benchmark for academic image forgery forensics, covering 7 major academic image categories with 39 subcategories, 4 forgery strategies (entirely fabricated, reference-based rewriting, local inpainting, and local editing), and 25 generative models. It proposes four tasks: forgery scope discrimination, text artifact recognition, manipulation type classification, and tampered pixel localization. Evaluating 25 MLLMs and 9 expert models reveals a structural complementarity: even GPT-5.1 achieves an overall score of only 48.80%, and expert models reach a pixel IoU of only 30.09%, highlighting that "generation evolves faster than forensics" and the trade-off between "MLLM reasoning vs. expert model sensitivity."

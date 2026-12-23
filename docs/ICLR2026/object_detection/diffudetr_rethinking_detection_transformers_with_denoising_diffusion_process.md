@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 972ee76bd46560e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffuDETR: Rethinking Detection Transformers with Denoising Diffusion Process
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nkp4LdWDOr](https://openreview.net/forum?id=nkp4LdWDOr)  
 **Code**: https://mbadran2000.github.io/DiffuDETR  
 **Area**: Object Detection  
-**Keywords**: Detection Transformer, Denoising Diffusion, Query Initialization, Reference Point, DETR
+**Keywords**: Detection Transformer, Denoising Diffusion, Query Initialization, Reference Point, DETR  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/](https://en.papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/)  
 
 ## TL;DR
 DiffuDETR reformulates object detection as an "object query generation task conditioned on an image and a set of noisy reference points." By using denoising diffusion training, the DETR decoder learns to gradually denoise query reference points from Gaussian noise into precise object locations. It consistently outperforms baselines such as Deformable DETR and DINO on COCO, LVIS, and V3Det, while adding negligible computational overhead during inference as it only requires a few extra decoder passes.

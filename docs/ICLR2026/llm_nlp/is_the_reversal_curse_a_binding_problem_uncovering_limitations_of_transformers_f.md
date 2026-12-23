@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e70cb1d0750a2390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is the Reversal Curse a Binding Problem? Uncovering Limitations of Transformers from a Basic Generalization Failure
 
 **Conference**: ICLR 2026  
 **arXiv**: [2504.01928](https://arxiv.org/abs/2504.01928)  
 **Code**: [GitHub](https://github.com/OSU-NLP-Group/reversal-curse-binding)  
 **Area**: LLM/NLP  
-**Keywords**: Reversal Curse, Binding Problem, JEPA, Concept Representation, Transformer Limitations
+**Keywords**: Reversal Curse, Binding Problem, JEPA, Concept Representation, Transformer Limitations  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/](https://en.papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/)  
 
 ## TL;DR
 This paper proposes that the "Reversal Curse" is a manifestation of the "binding problem" from cognitive science in Transformers—stemming from inconsistency and entanglement of concept representations. It designs an architecture based on JEPA and memory layers to truly break the reversal curse for the first time without relying on data augmentation.

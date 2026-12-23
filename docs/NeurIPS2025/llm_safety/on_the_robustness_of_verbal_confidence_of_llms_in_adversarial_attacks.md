@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fc4745afb8f8751
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Robustness of Verbal Confidence of LLMs in Adversarial Attacks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.06489](https://arxiv.org/abs/2507.06489)  
 **Code**: None  
 **Area**: AI Safety
-**Keywords**: verbal confidence, adversarial attacks, LLM robustness, confidence calibration, jailbreak attacks
+**Keywords**: verbal confidence, adversarial attacks, LLM robustness, confidence calibration, jailbreak attacks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/)  
 
 ## TL;DR
 This paper presents the first systematic study on the robustness of LLM verbal confidence under adversarial attacks. It proposes a Verbal Confidence Attack (VCA) framework comprising perturbation-based and jailbreak-based attacks, demonstrating that such attacks can reduce confidence scores by up to 30%, cause answer-flip rates of up to 100%, and that existing defense strategies are largely ineffective.

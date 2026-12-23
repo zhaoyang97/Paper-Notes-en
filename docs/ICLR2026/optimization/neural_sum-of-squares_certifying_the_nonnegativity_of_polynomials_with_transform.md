@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0f0affe6f6705c66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Sum-of-Squares: Certifying the Nonnegativity of Polynomials with Transformers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0f0affe6f6705c66
 **Code**: [https://github.com/ZIB-IOL/Neural-Sum-of-Squares](https://github.com/ZIB-IOL/Neural-Sum-of-Squares)  
 **Area**: Learning-augmented Optimization / Sum-of-Squares Programming / Computational Algebra  
 **Keywords**: SOS Certificate, Semidefinite Programming (SDP), Monomial Basis, Transformer, Algorithms with Predictions  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/](https://en.papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/)  
 
 ## TL;DR
 This work utilizes a Transformer to predict a "compact monomial basis" for polynomials to significantly reduce the scale of Semidefinite Programs (SDP) corresponding to Sum-of-Squares (SOS) certificates. Combined with a repair and expansion fallback mechanism that guarantees correctness, it accelerates non-negativity proofs by 100× to 2000× compared to SOTA solvers.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d5fd1499f3efa62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Otter: Mitigating Background Distractions of Wide-Angle Few-Shot Action Recognition with Enhanced RWKV
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.06741](https://arxiv.org/abs/2511.06741)  
 **Code**: [GitHub](https://github.com/wenbohuang1002/Otter)  
 **Area**: Image Segmentation
-**Keywords**: few-shot action recognition, wide-angle video, RWKV, background distraction, temporal reconstruction
+**Keywords**: few-shot action recognition, wide-angle video, RWKV, background distraction, temporal reconstruction  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/](https://en.papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/)  
 
 ## TL;DR
 To address background distraction in few-shot action recognition (FSAR) for wide-angle videos — where subjects occupy a small portion of the frame and temporal relationships degrade — this paper proposes Otter, an enhanced RWKV-based framework. It introduces a Compound Segmentation Module (CSM) for subject highlighting and a Temporal Reconstruction Module (TRM) for recovering temporal relationships, achieving state-of-the-art results on SSv2, Kinetics, UCF101, and HMDB51 benchmarks.

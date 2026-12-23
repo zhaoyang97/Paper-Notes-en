@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ae6ab5f3a847af7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/escapebench_creative_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/escapebench_creative_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # EscapeBench: Towards Advancing Creative Intelligence of Language Model Agents
 
 **Conference**: ACL 2025 (Long Paper)  
 **arXiv**: [2412.13549](https://arxiv.org/abs/2412.13549)  
 **Code**: [https://github.com/qiancheng0/EscapeBench](https://github.com/qiancheng0/EscapeBench)  
 **Area**: LLM/NLP  
-**Keywords**: creative intelligence, escape room, agent benchmark, tool use, reasoning
+**Keywords**: creative intelligence, escape room, agent benchmark, tool use, reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/escapebench_creative_agent/](https://en.papernotes.org/ACL2025/llm_nlp/escapebench_creative_agent/)  
 
 ## TL;DR
 

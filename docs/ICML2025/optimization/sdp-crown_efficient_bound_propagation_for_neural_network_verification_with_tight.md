@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3de2f22603a53925
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDP-CROWN: Efficient Bound Propagation for Neural Network Verification with Tightness of Semidefinite Programming
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06665](https://arxiv.org/abs/2506.06665)  
 **Code**: [Hong-Ming/SDP-CROWN](https://github.com/Hong-Ming/SDP-CROWN)  
 **Area**: Optimization  
-**Keywords**: Neural Network Verification, Semidefinite Programming, Linear Bound Propagation, ℓ₂ Robustness, ReLU Relaxation, CROWN
+**Keywords**: Neural Network Verification, Semidefinite Programming, Linear Bound Propagation, ℓ₂ Robustness, ReLU Relaxation, CROWN  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/](https://en.papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/)  
 
 ## TL;DR
 

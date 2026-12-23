@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a37d5f3b97d2576
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/highly_efficient_and_effective_llms_with_multi-boolean_architectures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/highly_efficient_and_effective_llms_with_multi-boolean_architectures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Highly Efficient and Effective LLMs with Multi-Boolean Architectures
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.22811](https://arxiv.org/abs/2505.22811)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Weight Binarization, Boolean Parameters, Ultra-low-bit Quantization, Large Language Models, Direct Fine-tuning
+**Keywords**: Weight Binarization, Boolean Parameters, Ultra-low-bit Quantization, Large Language Models, Direct Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/highly_efficient_and_effective_llms_with_multi-boolean_architectures/](https://en.papernotes.org/ICLR2026/model_compression/highly_efficient_and_effective_llms_with_multi-boolean_architectures/)  
 
 ## TL;DR
 

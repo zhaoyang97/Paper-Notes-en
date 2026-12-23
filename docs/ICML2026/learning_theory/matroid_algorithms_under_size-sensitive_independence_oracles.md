@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 796058130d4c7cba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matroid Algorithms Under Size-Sensitive Independence Oracles
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.00201](https://arxiv.org/abs/2605.00201)  
 **Code**: None (Theoretical paper)  
 **Area**: Algorithm Theory / Combinatorial Optimization  
-**Keywords**: Matroids, independence oracle, size-sensitive query cost, lower bounds, bounded girth
+**Keywords**: Matroids, independence oracle, size-sensitive query cost, lower bounds, bounded girth  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/](https://en.papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/)  
 
 ## TL;DR
 The authors propose a "size-sensitive matroid oracle" model where the query cost grows linearly with the size of the query set. They prove that under this model, the optimal query costs for finding a basis, estimating the rank, and estimating the partition number are all $\tilde{\Theta}(n^2)$. Furthermore, for matroids with a bounded girth $c$, they provide a maximum weight basis algorithm with a complexity of $\mathcal{O}(n^{2-1/c}\log n)$, breaking the quadratic lower bound.

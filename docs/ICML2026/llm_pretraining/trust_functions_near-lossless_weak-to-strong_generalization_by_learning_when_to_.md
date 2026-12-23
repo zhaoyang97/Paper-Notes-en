@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33c2323d146edd48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/trust_functions_near-lossless_weak-to-strong_generalization_by_learning_when_to_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/trust_functions_near-lossless_weak-to-strong_generalization_by_learning_when_to_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust Functions: Near-Lossless Weak-to-Strong Generalization by Learning When to Trust the Weak Teacher
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01000](https://arxiv.org/abs/2606.01000)  
 **Code**: Mentioned in the paper (Link to Code / Website)  
 **Area**: Alignment RLHF / Weak Supervision / Data Selection  
-**Keywords**: Weak-to-Strong Generalization, Trust Function, Data Filtering, Teacher Hidden States, Superalignment
+**Keywords**: Weak-to-Strong Generalization, Trust Function, Data Filtering, Teacher Hidden States, Superalignment  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/trust_functions_near-lossless_weak-to-strong_generalization_by_learning_when_to_/](https://en.papernotes.org/ICML2026/llm_pretraining/trust_functions_near-lossless_weak-to-strong_generalization_by_learning_when_to_/)  
 
 ## TL;DR
 This paper reframes "Weak-to-Strong Generalization" as a **data selection** problem and proposes the "Trust Function." By using a lightweight MLP to read the hidden states of the weak teacher's final layer and predicting the reliability of weak labels, the method selects only high-trust samples to train the strong student. This achieves near-lossless or even super-ground-truth performance across multiple tasks and can be iterated into a "Weak-to-Strong Chain" to amplify gains.

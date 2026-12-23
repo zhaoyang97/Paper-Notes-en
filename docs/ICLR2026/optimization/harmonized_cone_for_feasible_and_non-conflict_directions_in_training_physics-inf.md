@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 54d27874ccf4c9e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harmonized Cone for Feasible and Non-conflict Directions in Training Physics-Informed Neural Networks
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 54d27874ccf4c9e4
 **Code**: Reproducible experimental code provided in supplementary materials  
 **Area**: Optimization / Physics-Informed Neural Networks  
 **Keywords**: PINN Training, Multi-Objective Optimization, Gradient Conflict, Loss Reweighting, Cone Geometry  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/](https://en.papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/)  
 
 ## TL;DR
 The paper unifies "implementability by non-negative loss weights" and "avoiding loss increase for any component" into a harmonized cone. It proposes HARMONIC, which uses the Double Description method to construct update directions within this cone, consistently outperforming existing reweighting and multi-objective gradient methods across multiple PDE / IDE benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61252f0bcc0e1643
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Scalpel: Amplifying Adjacent Action Discrepancy via Frequency-Selective Filtering for Skeleton-Based Action Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Spectral_Scalpel_Amplifying_Adjacent_Action_Discrepancy_via_Frequency-Selective_Filtering_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/HaoyuJi/SpecScalpel  
 **Area**: Video Understanding / Temporal Action Segmentation  
-**Keywords**: Skeleton action segmentation, frequency domain filtering, adjacent action discrimination, spectral editing, channel mixing
+**Keywords**: Skeleton action segmentation, frequency domain filtering, adjacent action discrimination, spectral editing, channel mixing  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/](https://en.papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/)  
 
 ## TL;DR
 To address the issues of "indistinguishable adjacent actions" and "blurry boundaries" in Skeleton-based Temporal Action Segmentation (STAS), this paper shifts modeling to the frequency domain. It employs a learnable "Spectral Scalpel" (Multi-scale Adaptive Spectral Filtering, MASF) to amplify action-specific frequencies and suppress shared frequencies, while using an "Adjacent Action Discrepancy Loss" (AADL) as an explicit target to widen the amplitude spectrum gap between adjacent segments. This approach achieves SOTA results across five datasets with lower FLOPs and parameters.

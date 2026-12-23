@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2483a1ed29684405
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discover and Prove: An Open-source Agentic Framework for Hard Mode Automated Theorem Proving in Lean 4
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15839](https://arxiv.org/abs/2604.15839)  
 **Code**: [GitHub](https://github.com/liuchengwucn/discover-and-prove)  
 **Area**: LLM Agent  
-**Keywords**: Automated Theorem Proving, Hard Mode, Lean 4, Answer Discovery, Formal Verification
+**Keywords**: Automated Theorem Proving, Hard Mode, Lean 4, Answer Discovery, Formal Verification  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/](https://en.papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/)  
 
 ## TL;DR
 DAP introduces the concept of Hard Mode ATP (where AI must discover answers before constructing proofs, rather than using Easy Mode statements with embedded answers), releases MiniF2F-Hard and FIMO-Hard benchmarks, and designs a "discover-and-prove" two-stage framework. By using LLMs for natural language reasoning to discover answers and rewriting them into Easy Mode statements for formal provers, DAP increases solved problems from 7 to 10 on CombiBench and proves 36 theorems on PutnamBench Hard Mode for the first time.

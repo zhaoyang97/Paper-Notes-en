@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16c50fc93cb3e94a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/an_attack_to_break_permutation-based_private_third-party_inference_schemes_for_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/an_attack_to_break_permutation-based_private_third-party_inference_schemes_for_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Attack to Break Permutation-Based Private Third-Party Inference Schemes for LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.18332](https://arxiv.org/abs/2505.18332)  
 **Code**: None  
 **Area**: AI Safety  
-**Keywords**: private inference, permutation security, hidden state reversal, LLM, SMPC
+**Keywords**: private inference, permutation security, hidden state reversal, LLM, SMPC  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/an_attack_to_break_permutation-based_private_third-party_inference_schemes_for_l/](https://en.papernotes.org/ICML2025/llm_safety/an_attack_to_break_permutation-based_private_third-party_inference_schemes_for_l/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 311ad3157c4397ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Illusion: When Positive Meets Negative in Multimodal Decoding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 311ad3157c4397ec
 **Code**: https://github.com/JiangYubo4399/PND (Available)  
 **Area**: Multimodal VLM / Hallucination Suppression / Inference-time Decoding  
 **Keywords**: Object Hallucination, Contrastive Decoding, Cross-modal Attention, Bayesian Belief Adjustment, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/)  
 
 ## TL;DR
 Addressing the "over-reliance on language priors and neglect of visual evidence" in Vision-Language Models (VLMs) that leads to object hallucinations, this paper proposes a training-free Positive-and-Negative Decoding (PND). By using an external BLIP cross-modal attention to locate visual evidence, PND constructs a "positive path" to amplify evidence and a "negative path" to erase evidence and expose priors. During each decoding step, logits from three paths are contrastively fused to pull generation toward visual facts, achieving up to a 6.5% accuracy improvement on POPE.

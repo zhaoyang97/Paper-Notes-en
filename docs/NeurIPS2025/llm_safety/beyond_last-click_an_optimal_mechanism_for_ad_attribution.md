@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4e35cb531b1a939
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/beyond_last-click_an_optimal_mechanism_for_ad_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/beyond_last-click_an_optimal_mechanism_for_ad_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Last-Click: An Optimal Mechanism for Ad Attribution
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.22918](https://arxiv.org/abs/2511.22918)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Last-Click, Strategic Manipulation, Dominant Strategy Incentive Compatibility, Peer-Validated, Ad Platforms
+**Keywords**: Last-Click, Strategic Manipulation, Dominant Strategy Incentive Compatibility, Peer-Validated, Ad Platforms  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/beyond_last-click_an_optimal_mechanism_for_ad_attribution/](https://en.papernotes.org/NeurIPS2025/llm_safety/beyond_last-click_an_optimal_mechanism_for_ad_attribution/)  
 
 ## TL;DR
 This paper analyzes the strategic manipulation vulnerabilities of the Last-Click attribution mechanism from a game-theoretic perspective—platforms can obtain unfair attribution credit by falsifying timestamps—and proposes the Peer-Validated Mechanism (PVM), in which each platform's credit depends solely on the reports of other platforms (analogous to peer review). The paper theoretically proves that PVM is dominant strategy incentive compatible (DSIC) and optimal under homogeneous settings, improving attribution accuracy from 34% to 75% in the two-platform case.

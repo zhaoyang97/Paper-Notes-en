@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6027917f936ff208
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TempoControl: Temporal Attention Guidance for Text-to-Video Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Schiber_TempoControl_Temporal_Attention_Guidance_for_Text-to-Video_Models_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://shiraschiber.github.io/TempoControl/)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Text-to-Video, Temporal Control, Cross-Attention, Inference-time Optimization, Training-free
+**Keywords**: Text-to-Video, Temporal Control, Cross-Attention, Inference-time Optimization, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/](https://en.papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/)  
 
 ## TL;DR
 TempoControl performs gradient optimization on cross-attention maps during the denoising process of T2V diffusion models. By using a "Correlation + Magnitude + Entropy" loss to align the temporal attention of specific keywords with user-provided masks, it achieves fine-grained temporal control (e.g., "making an object appear at a specific second") without re-training or annotated data.

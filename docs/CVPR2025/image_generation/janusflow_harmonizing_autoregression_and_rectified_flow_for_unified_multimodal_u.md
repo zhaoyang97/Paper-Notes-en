@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 85a2019b4b6c142f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # JanusFlow: Harmonizing Autoregression and Rectified Flow for Unified Multimodal Understanding and Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.07975](https://arxiv.org/abs/2411.07975)  
 **Code**: [deepseek-ai/Janus](https://github.com/deepseek-ai/Janus)  
 **Area**: Image Generation  
-**Keywords**: unified model, rectified flow, autoregressive LLM, multimodal understanding, decoupled encoder, REPA
+**Keywords**: unified model, rectified flow, autoregressive LLM, multimodal understanding, decoupled encoder, REPA  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/](https://en.papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a396d24888d11c91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Simple Baseline for Spoken Language to Sign Language Translation with 3D Avatars
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: a396d24888d11c91
 **Code**: [https://github.com/FangyunWei/SLRT](https://github.com/FangyunWei/SLRT)  
 **Area**: 3D Vision / Sign Language Translation / Human Pose Estimation  
 **Keywords**: Spoken2Sign, Sign Language Production, SMPLSign-X, 3D Avatar, co-articulation  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/](https://en.papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/)  
 
 ## TL;DR
 This paper proposes the first baseline system for Spoken2Sign translation with 3D Avatar output. The system translates spoken text into 3D sign language animations through a three-step pipeline (dictionary construction $\to$ SMPLSign-X 3D pose estimation $\to$ retrieval-connection-rendering translation). It achieves a back-translation BLEU-4 of 25.46 on Phoenix-2014T, while its 3D sign language byproducts (keypoint enhancement and multi-view understanding) significantly improve the performance of sign language understanding tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7551a2ee7151df6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/simplicity_prevails_rethinking_negative_preference_optimization_for_llm_unlearni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/simplicity_prevails_rethinking_negative_preference_optimization_for_llm_unlearni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simplicity Prevails: Rethinking Negative Preference Optimization for LLM Unlearning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.07163](https://arxiv.org/abs/2410.07163)  
 **Code**: [GitHub](https://github.com/OPTML-Group/Unlearn-Simple)  
 **Area**: LLM Alignment
-**Keywords**: LLM unlearning, negative preference optimization, SimNPO, reference model bias, length normalization
+**Keywords**: LLM unlearning, negative preference optimization, SimNPO, reference model bias, length normalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/simplicity_prevails_rethinking_negative_preference_optimization_for_llm_unlearni/](https://en.papernotes.org/NeurIPS2025/llm_safety/simplicity_prevails_rethinking_negative_preference_optimization_for_llm_unlearni/)  
 
 ## TL;DR
 This paper identifies that reference model bias in NPO (Negative Preference Optimization) leads to uneven optimization power allocation across forget data and early-stage gradient weight smoothing failure. The proposed SimNPO eliminates reference model dependency and adopts length-normalized rewards, improving FQ from 0.79 to 0.99 on TOFU and consistently outperforming NPO across all benchmarks.

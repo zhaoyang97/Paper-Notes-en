@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6269889b4faba537
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient and Effective Internal Memory Retrieval for LLM-Based Healthcare Prediction
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.07659](https://arxiv.org/abs/2604.07659)  
 **Code**: [https://anonymous.4open.science/r/K2K-2390/](https://anonymous.4open.science/r/K2K-2390/)  
 **Area**: Medical NLP  
-**Keywords**: Internal memory retrieval, FFN key-value memory, healthcare prediction, knowledge injection, cross-attention re-ranking
+**Keywords**: Internal memory retrieval, FFN key-value memory, healthcare prediction, knowledge injection, cross-attention re-ranking  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/](https://en.papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/)  
 
 ## TL;DR
 This paper proposes the K2K framework, which treats the LLM's FFN parameter space as a retrievable knowledge base. By injecting clinical knowledge via LoRA, constructing precise retrieval with activation-guided probes, and adaptively integrating via cross-attention re-ranking, it achieves medical prediction SOTA without external retrieval latency.

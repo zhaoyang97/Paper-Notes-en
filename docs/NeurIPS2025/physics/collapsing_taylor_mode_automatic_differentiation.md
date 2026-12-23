@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef8cadd1602319ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/collapsing_taylor_mode_automatic_differentiation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/collapsing_taylor_mode_automatic_differentiation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collapsing Taylor Mode Automatic Differentiation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13644](https://arxiv.org/abs/2505.13644)  
 **Code**: To be confirmed  
 **Area**: Scientific Computing / Automatic Differentiation / PDE
-**Keywords**: Taylor mode AD, automatic differentiation, PDE operators, forward mode, computation graph optimization
+**Keywords**: Taylor mode AD, automatic differentiation, PDE operators, forward mode, computation graph optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/collapsing_taylor_mode_automatic_differentiation/](https://en.papernotes.org/NeurIPS2025/physics/collapsing_taylor_mode_automatic_differentiation/)  
 
 ## TL;DR
 This paper proposes a *collapsing* optimization technique for Taylor mode automatic differentiation. By rewriting the computation graph to propagate derivative summation operations upward, it substantially accelerates the evaluation of PDE operators (e.g., Laplacian, general linear PDE operators), achieving speeds superior to nested backpropagation while retaining the low-memory advantage of forward-mode AD.

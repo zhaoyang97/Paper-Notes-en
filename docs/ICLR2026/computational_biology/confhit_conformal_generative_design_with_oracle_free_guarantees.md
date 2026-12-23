@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17c7d31f246c3e95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/confhit_conformal_generative_design_with_oracle_free_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/confhit_conformal_generative_design_with_oracle_free_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConfHit: Conformal Generative Design with Oracle Free Guarantees
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.07371](https://arxiv.org/abs/2603.07371)  
 **Code**: None  
 **Area**: Computational Biology  
-**Keywords**: conformal prediction, generative design, drug discovery, density ratio, statistical guarantee
+**Keywords**: conformal prediction, generative design, drug discovery, density ratio, statistical guarantee  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/confhit_conformal_generative_design_with_oracle_free_guarantees/](https://en.papernotes.org/ICLR2026/computational_biology/confhit_conformal_generative_design_with_oracle_free_guarantees/)  
 
 ## TL;DR
 

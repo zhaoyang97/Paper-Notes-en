@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0051b4bbbe069f09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/referdino_referring_video_object_segmentation_with_visual_grounding_foundations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/referdino_referring_video_object_segmentation_with_visual_grounding_foundations/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReferDINO: Referring Video Object Segmentation with Visual Grounding Foundations
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.14607](https://arxiv.org/abs/2501.14607)  
 **Code**: [Project Page](https://isee-laboratory.github.io/ReferDINO)  
 **Area**: Image Segmentation
-**Keywords**: Referring Video Object Segmentation, Visual Grounding, GroundingDINO, Deformable Attention, Query Pruning
+**Keywords**: Referring Video Object Segmentation, Visual Grounding, GroundingDINO, Deformable Attention, Query Pruning  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/referdino_referring_video_object_segmentation_with_visual_grounding_foundations/](https://en.papernotes.org/ICCV2025/segmentation/referdino_referring_video_object_segmentation_with_visual_grounding_foundations/)  
 
 ## TL;DR
 

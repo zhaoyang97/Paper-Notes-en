@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abe446a8215dc903
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Multi-Image Object Hallucination Benchmark
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Fine-Grained_Multi_Image_Object_Hallucination_Benchmark_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Hallucination Evaluation  
-**Keywords**: Object Hallucination, Multi-image Reasoning, Evaluation Benchmark, Adversarial Pressure, MLLM Diagnosis
+**Keywords**: Object Hallucination, Multi-image Reasoning, Evaluation Benchmark, Adversarial Pressure, MLLM Diagnosis  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/](https://en.papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/)  
 
 ## TL;DR
 MIOH is the first fine-grained object hallucination diagnostic benchmark designed for **multi-image scenarios**. It creates a matrix of "4 object tasks × 3 multi-image reasoning modes" resulting in 26 question types, further overlaid with three controllable adversarial pressures: "number of images / perceptual difficulty / contextual bias." Evaluations of 29 models reveal that even GPT-5 and Gemini-2.5-Pro achieve overall accuracies of only 63.1% and 64.4%, respectively, with a global average of only 36.1%. The study identifies that hallucinations primarily originate from the **cross-image integration stage** rather than simple perceptual failure.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7eb551fac15fb20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controlling the Risk of Corrupted Contexts for Language Models via Early-Exiting
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.02480](https://arxiv.org/abs/2510.02480)  
 **Code**: https://github.com/andreawynn/controlling-corrupted-context-risk  
 **Area**: LLM (Other)  
-**Keywords**: Corrupted Context, Early-Exiting, Distribution-Free Risk Control, Overthinking, Learn-then-Test
+**Keywords**: Corrupted Context, Early-Exiting, Distribution-Free Risk Control, Overthinking, Learn-then-Test  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/](https://en.papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/)  
 
 ## TL;DR
 This paper formalizes the problem where "user-provided corrupted contexts degrade LLM performance" as a risk control task. By using zero-shot performance as a "safety baseline," combining dynamic early-exit (predicting at intermediate layers to avoid late-layer overthinking of harmful contexts) with a context-aware loss and an improved Learn-then-Test framework (preserving negative loss values via risk transformation rather than clipping), this method guarantees risk $\leq$ user-specified $\epsilon$ while achieving $> 50\%$ computational acceleration across 9 tasks.

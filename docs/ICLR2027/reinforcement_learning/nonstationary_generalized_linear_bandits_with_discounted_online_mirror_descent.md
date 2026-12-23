@@ -14,13 +14,17 @@ content_hash: 709d57c81cfe741c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonstationary Generalized Linear Bandits with Discounted Online Mirror Descent
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.25590](https://arxiv.org/abs/2605.25590)  
 **OpenReview**: [https://openreview.net/forum?id=qw8TdVXsvc](https://openreview.net/forum?id=qw8TdVXsvc)  
 **Area**: Reinforcement Learning  
-**Keywords**: Nonstationary Generalized Linear Bandits, Discounted Online Mirror Descent, Dynamic Regret, Confidence Set, Constant-Time Update
+**Keywords**: Nonstationary Generalized Linear Bandits, Discounted Online Mirror Descent, Dynamic Regret, Confidence Set, Constant-Time Update  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/](https://en.papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/)  
 
 ## TL;DR
 This paper proposes DOMD-GLB, a discounted online mirror descent algorithm for nonstationary generalized linear bandits (GLBs) that achieves $\mathcal{O}(d^3)$ computation and $\mathcal{O}(d^2)$ memory per round (independent of $t$) while proving dynamic regret bounds of $\widetilde{\mathcal{O}}(c_{\mu}^{-1/2}d^{3/4}P_T^{1/4}T^{3/4})$ in drifting environments and $\widetilde{\mathcal{O}}(c_{\mu}^{-1/3}d^{2/3}\Gamma_T^{1/3}T^{2/3})$ in piecewise-stationary environments.

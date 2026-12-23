@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d79d458f671fd49e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/) for clean math rendering, diagrams, and cross-venue search.
+
 # Audio-Driven Talking Face Generation with Stabilized Synchronization Loss
 
 **Conference**: ECCV2024  
 **arXiv**: [2307.09368](https://arxiv.org/abs/2307.09368)  
 **Code**: [yamand16/TalkingFaceGeneration](https://yamand16.github.io/TalkingFaceGeneration/)  
 **Area**: Human Understanding  
-**Keywords**: talking face generation, lip synchronization, SyncNet, lip leaking, GAN
+**Keywords**: talking face generation, lip synchronization, SyncNet, lip leaking, GAN  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/](https://en.papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/)  
 
 ## TL;DR
 

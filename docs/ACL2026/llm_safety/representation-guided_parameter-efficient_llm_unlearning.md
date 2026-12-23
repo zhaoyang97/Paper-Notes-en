@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae73d8264f4d9113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/representation-guided_parameter-efficient_llm_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/representation-guided_parameter-efficient_llm_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation-Guided Parameter-Efficient LLM Unlearning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17396](https://arxiv.org/abs/2604.17396)  
 **Code**: [https://github.com/sustech-nlp/ReGLU](https://github.com/sustech-nlp/ReGLU)  
 **Area**: Model Compression  
-**Keywords**: LLM Unlearning, Representation Space Geometry, LoRA Initialization, Orthogonal Regularization, Parameter Efficiency
+**Keywords**: LLM Unlearning, Representation Space Geometry, LoRA Initialization, Orthogonal Regularization, Parameter Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/representation-guided_parameter-efficient_llm_unlearning/](https://en.papernotes.org/ACL2026/llm_safety/representation-guided_parameter-efficient_llm_unlearning/)  
 
 ## TL;DR
 

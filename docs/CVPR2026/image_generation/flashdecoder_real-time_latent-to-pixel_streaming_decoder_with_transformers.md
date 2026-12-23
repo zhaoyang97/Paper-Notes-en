@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 05a1827fde512aab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashDecoder: Real-Time Latent-to-Pixel Streaming Decoder with Transformers
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 05a1827fde512aab
 **Code**: None  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Video decoder, latent-to-pixel, streaming generation, rolling KV cache, Transformer VAE  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/](https://en.papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/)  
 
 ## TL;DR
 Addressing the issue in real-time video generation where "denoising is fast enough, but convolutional decoders have become the bottleneck," FlashDecoder uses a pure Transformer decoder to decode latents into pixels **frame-by-frame**. By looking only at the recent $W_{\text{frm}}$ frames via a fixed-length rolling KV cache, it achieves constant latency and bounded memory regardless of video length. On 1080p, it matches convolutional decoder reconstruction quality (41.55 vs. 41.49 dB PSNR) while being 3.6×–4.7× faster in throughput and saving up to 11× memory.

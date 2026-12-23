@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3cd04e2c16ebcdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/) for clean math rendering, diagrams, and cross-venue search.
+
 # SenCache: Accelerating Diffusion Model Inference via Sensitivity-Aware Caching
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Haghighi_SenCache_Accelerating_Diffusion_Model_Inference_via_Sensitivity-Aware_Caching_CVPR_2026_paper.html)  
 **Code**: https://github.com/vita-epfl/SenCache  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion model acceleration, training-free caching, network sensitivity, video generation, adaptive caching
+**Keywords**: Diffusion model acceleration, training-free caching, network sensitivity, video generation, adaptive caching  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/](https://en.papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/)  
 
 ## TL;DR
 SenCache replaces empirical heuristics for cache reuse in diffusion models with a first-order estimate of the denoising network's **local sensitivity** (the Jacobian norm of the output with respect to latent and timestep perturbations). By reusing the cache only when the predicted output variation is below a tolerance $\varepsilon$, it skips redundant forward passes in a per-sample adaptive manner without retraining or architectural changes, achieving higher visual quality on Wan 2.1 / CogVideoX / LTX-Video for the same computational budget.

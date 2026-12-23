@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60ebe82e7c0f7d87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating Dimensionality of Neural Representations from Finite Samples
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iM4o9a83F7](https://openreview.net/forum?id=iM4o9a83F7)  
 **Code**: [github.com/badooki/dimensionality](https://github.com/badooki/dimensionality)  
 **Area**: interpretability (neural representation dimensionality estimation / neuroscience + LLM interpretability)  
-**Keywords**: dimensionality estimation, Participation Ratio, finite-sample bias, neural manifold, representation geometry
+**Keywords**: dimensionality estimation, Participation Ratio, finite-sample bias, neural manifold, representation geometry  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/](https://en.papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/)  
 
 ## TL;DR
 Addressing the long-standing issue where the Participation Ratio (PR), a global dimensionality metric, is severely biased under finite samples, this paper derives an unbiased estimator $\gamma_{\text{both}}$ that simultaneously debiases for **row sampling, column sampling, and noise**. This allows dimensionality estimates to remain nearly invariant as the number of samples changes and extends to sparse matrices and local dimensionality.

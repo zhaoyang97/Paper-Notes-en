@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36abbf8a7050d1a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Enhanced Memory-Refined Transformer for Online Action Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18359](https://arxiv.org/abs/2503.18359)  
 **Code**: [GitHub](https://github.com/pangzhan27/CMeRT)  
 **Area**: Video Understanding  
-**Keywords**: Online Action Detection, Action Anticipation, Transformer, Memory Mechanism, Training-Inference Discrepancy
+**Keywords**: Online Action Detection, Action Anticipation, Transformer, Memory Mechanism, Training-Inference Discrepancy  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/](https://en.papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/)  
 
 ## TL;DR
 This paper reveals the training-inference inconsistency problem in existing online action detection (OAD) methods—where unbalanced context exposure of short-term memory frames and non-causal information leakage introduced by pseudo-futures bias learning toward intermediate frames—and proposes CMeRT to address this issue through a near-past context-enhanced encoder and a near-future-based memory refinement decoder, achieving state-of-the-art performance on THUMOS'14, CrossTask, and EK100.

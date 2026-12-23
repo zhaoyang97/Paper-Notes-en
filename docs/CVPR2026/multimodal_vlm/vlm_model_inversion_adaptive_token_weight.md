@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7325238c1dfc05bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Vision-Language Models Leak What They Learn? Adaptive Token-Weighted Model Inversion Attacks
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7325238c1dfc05bb
 **Code**: [https://ngoc-nguyen-0.github.io/SMI_AW/](https://ngoc-nguyen-0.github.io/SMI_AW/)  
 **Area**: Multimodal VLM / AI Security  
 **Keywords**: Model Inversion Attack, VLM Privacy Leakage, Adaptive Token Weighting, Visual Attention Guidance, Training Data Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/)  
 
 ## TL;DR
 This paper presents the first systematic study of Model Inversion (MI) attacks on VLMs. It proposes a set of inversion strategies tailored for token generation characteristics (TMI/TMI-C/SMI) and the SMI-AW method, which dynamically weights token gradient contributions based on visual attention intensity. The approach achieves a human-evaluated attack accuracy of up to 61.21% across 4 VLMs and 3 datasets, revealing significant privacy risks regarding training data in VLMs.

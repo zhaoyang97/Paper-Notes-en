@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 74409577ef54f3b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoRemover: Removing Objects and Their Causal Visual Artifacts
 
 **Conference**: NeurIPS2025 Spotlight  
 **arXiv**: [2509.18538](https://arxiv.org/abs/2509.18538)  
 **Code**: [Project Page](https://buxiangzhiren.github.io/GeoRemover)  
 **Area**: Image Generation
-**Keywords**: Object Removal, Causal Visual Artifacts, Geometry-Awareness, Depth Maps, Diffusion Models, DPO
+**Keywords**: Object Removal, Causal Visual Artifacts, Geometry-Awareness, Depth Maps, Diffusion Models, DPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/](https://en.papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/)  
 
 ## TL;DR
 GeoRemover is a geometry-aware two-stage framework that decouples object removal into geometric removal (depth domain) and appearance rendering (RGB domain). By modifying the scene's geometric representation, it implicitly eliminates causal visual artifacts—such as shadows and reflections—left by the removed object.

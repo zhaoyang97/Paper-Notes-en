@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e263b877b4e75605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inferring the Invisible: Neuro-Symbolic Rule Discovery for Missing Value Imputation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e263b877b4e75605
 **Code**: [https://github.com/conniemessi/infer_missing](https://github.com/conniemessi/infer_missing)  
 **Area**: Interpretability / Neuro-Symbolic ILP  
 **Keywords**: Missing value imputation, neuro-symbolic reasoning, logic rule induction, forward chaining, block coordinate descent, interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/](https://en.papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/)  
 
 ## TL;DR
 Treat "missing table entries" as latent predicates to be inferred. A differentiable forward chaining reasoning engine allows **rule induction** and **missing value imputation** to serve as mutual evidence and reinforce each other, completing the data while learning human-readable logic rules.

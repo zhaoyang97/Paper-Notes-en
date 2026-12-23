@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7dc604e9ca69934
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/temporal_representation_enhancement_tre_learning_to_forget_dominant_patterns_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/temporal_representation_enhancement_tre_learning_to_forget_dominant_patterns_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Representation Enhancement (TRE): Learning to Forget Dominant Patterns for Enhanced Temporal Spiking Features
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Temporal_Representation_Enhancement_TRE_Learning_to_Forget_Dominant_Patterns_for_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Spiking Neural Networks / Temporal Representation Learning  
-**Keywords**: Spiking Neural Network (SNN), Temporal Redundancy, Learning to Forget, Channel Gating, Category Contribution Estimation
+**Keywords**: Spiking Neural Network (SNN), Temporal Redundancy, Learning to Forget, Channel Gating, Category Contribution Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/temporal_representation_enhancement_tre_learning_to_forget_dominant_patterns_for/](https://en.papernotes.org/CVPR2026/self_supervised/temporal_representation_enhancement_tre_learning_to_forget_dominant_patterns_for/)  
 
 ## TL;DR
 To address the issue of temporal redundancy in Spiking Neural Networks (SNNs), where the same set of dominant channels are repeatedly activated across multiple timesteps, this paper proposes TRE. TRE estimates the contribution of each channel per category during training and uses adaptive threshold gating to temporarily mask "overly dominant" channels, forcing subsequent timesteps to mine complementary semantics. At inference, no masking is applied, resulting in zero extra overhead while achieving stable performance gains on CIFAR-100/ImageNet/DVS-CIFAR10.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 529def5759a38b24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Feature Deformation Weights
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Deep_Feature_Deformation_Weights_CVPR_2026_paper.html)  
 **Code**: https://threedle.github.io/dfd (project page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: handle-based deformation, neural feature fields, linear blend weights, feature distillation, visual symmetry
+**Keywords**: handle-based deformation, neural feature fields, linear blend weights, feature distillation, visual symmetry  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/](https://en.papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/)  
 
 ## TL;DR
 This paper introduces DFD (Deep Feature Deformation) weights: by distilling the deep features of a pre-trained 2D vision model into a neural field on the mesh, and directly defining the linear blend weights of handles using "feature similarity", the weight calculation in classical handle-based mesh deformation—which traditionally requires iterative optimization—is transformed into a real-time computation of a single forward pass and feature distance. This preserves both the fine-grained control and speed of classical methods, while acquiring the semantic/symmetry-aware capabilities of data-driven approaches, enabling real-time deformation even for meshes with millions of faces.

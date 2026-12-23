@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 042a7667f83e8c47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Target-Aware Video Diffusion Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.18950](https://arxiv.org/abs/2503.18950)  
 **Code**: [taeksuu.github.io/tavid](https://taeksuu.github.io/tavid/)  
 **Area**: Video Generation / Human-Object Interaction  
-**Keywords**: Video Diffusion Models, Target-Aware, Cross-Attention Loss, Human Interaction, Action Planning
+**Keywords**: Video Diffusion Models, Target-Aware, Cross-Attention Loss, Human Interaction, Action Planning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/](https://en.papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/)  
 
 ## TL;DR
 A target-aware video diffusion model is proposed that generates videos of actors interacting with a specified target using only an input image and a segmentation mask of the target object. The core innovation involves introducing a special [TGT] token and designing a selective cross-attention loss to focus the model on the target's spatial location, outperforming baselines in both target alignment and video quality.

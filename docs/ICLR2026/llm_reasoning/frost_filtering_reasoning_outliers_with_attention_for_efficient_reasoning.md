@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7d1200faeaefd957
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FROST: Filtering Reasoning Outliers with Attention for Efficient Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7d1200faeaefd957
 **Code**: To be confirmed  
 **Area**: Efficient LLM Inference / LLM Reasoning  
 **Keywords**: Efficient inference, reasoning outliers, attention pruning, Softmax1, attention outliers, overthinking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/)  
 
 ## TL;DR
 Redundant sentences in reasoning chains with "low attention and low contribution" are defined as **reasoning outliers**. By replacing vanilla Softmax with Softmax₁ and performing lightweight SFT, large reasoning models can reduce reasoning tokens by approximately 70% while maintaining or even improving performance.

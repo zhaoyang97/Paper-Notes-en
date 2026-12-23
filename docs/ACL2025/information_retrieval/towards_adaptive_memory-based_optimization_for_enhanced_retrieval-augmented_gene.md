@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2e2355eadd05554
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/towards_adaptive_memory-based_optimization_for_enhanced_retrieval-augmented_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/towards_adaptive_memory-based_optimization_for_enhanced_retrieval-augmented_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Adaptive Memory-Based Optimization for Enhanced Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.05312](https://arxiv.org/abs/2504.05312)  
 **Code**: Yes ([https://anonymous.4open.science/r/Amber-B203/](https://anonymous.4open.science/r/Amber-B203/))  
 **Area**: NLP / Retrieval-Augmented Generation  
-**Keywords**: RAG, Adaptive Retrieval, Memory Update, Multi-Agent Collaboration, Multi-Granular Filtering
+**Keywords**: RAG, Adaptive Retrieval, Memory Update, Multi-Agent Collaboration, Multi-Granular Filtering  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/towards_adaptive_memory-based_optimization_for_enhanced_retrieval-augmented_gene/](https://en.papernotes.org/ACL2025/information_retrieval/towards_adaptive_memory-based_optimization_for_enhanced_retrieval-augmented_gene/)  
 
 ## TL;DR
 

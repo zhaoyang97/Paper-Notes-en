@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 9a7b6c5d4e3f2a1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PiCA: Pivot-Based Credit Assignment for Search Agentic Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 9a7b6c5d4e3f2a1b
 **OpenReview**: [https://openreview.net/forum?id=4CNCefRkpK](https://openreview.net/forum?id=4CNCefRkpK)  
 **Code**: [https://github.com/novdream/PiCA](https://github.com/novdream/PiCA)  
 **Area**: LLM Agent  
-**Keywords**: Search Agent, Reinforcement Learning, Credit Assignment, Potential-Based Reward Shaping (PBRS), Multi-Hop QA
+**Keywords**: Search Agent, Reinforcement Learning, Credit Assignment, Potential-Based Reward Shaping (PBRS), Multi-Hop QA  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/](https://en.papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/)  
 
 ## TL;DR
 PiCA addresses reward sparsity, isolated credit assignment, and distributional shift in search agent reinforcement learning by modeling trajectories as cumulative success gains under potential-based reward shaping, establishing new state-of-the-art results across seven QA benchmarks.

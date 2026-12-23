@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 489d03fadc35157b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/taming_preference_mode_collapse_via_directional_decoupling_alignment_in_diffusio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/taming_preference_mode_collapse_via_directional_decoupling_alignment_in_diffusio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Preference Mode Collapse via Directional Decoupling Alignment in Diffusion Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.24146](https://arxiv.org/abs/2512.24146)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Preference Mode Collapse, RLHF Alignment, Diffusion Models, Reward Correction, Generative Diversity
+**Keywords**: Preference Mode Collapse, RLHF Alignment, Diffusion Models, Reward Correction, Generative Diversity  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/taming_preference_mode_collapse_via_directional_decoupling_alignment_in_diffusio/](https://en.papernotes.org/CVPR2026/image_generation/taming_preference_mode_collapse_via_directional_decoupling_alignment_in_diffusio/)  
 
 ## TL;DR
 

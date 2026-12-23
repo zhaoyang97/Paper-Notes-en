@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a8f110a496b259a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inducing Lexicons of In-Group Language with Socio-Temporal Context
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.19257](https://arxiv.org/abs/2409.19257)  
 **Code**: [GitHub](https://github.com/unimelb-nlp/listn)  
 **Area**: Others  
-**Keywords**: Lexicon Induction, In-group Language, Dynamic Embeddings, Socio-temporal Modeling, Manosphere
+**Keywords**: Lexicon Induction, In-group Language, Dynamic Embeddings, Socio-temporal Modeling, Manosphere  
+**Web**: [https://en.papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/](https://en.papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/)  
 
 ## TL;DR
 

@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 7d29e045999fb9e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Infinite Horizon Markov Economies
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 7d29e045999fb9e2
 **Code**: Provided in the paper (GAPNet implementation)  
 **Area**: Learning Theory / Game Equilibrium Computation / Computational Economics  
 **Keywords**: Markov pseudo-game, Generalized Markov Perfect Equilibrium (GMPE), Recursive Radner Equilibrium, Incomplete markets, Policy gradient, Generative Adversarial Policy Network  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/](https://en.papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/)  
 
 ## TL;DR
 This paper proposes the **Markov Pseudo-Game (MPG)** as a unified framework that integrates "dynamic uncertainty" (Markov games) and "action-dependent feasibility" (pseudo-games). It proves the existence of equilibria and provides a polynomial-time first-order algorithm. Consequently, it establishes the existence of Recursive Radner Equilibrium in generalized infinite-horizon incomplete market economies for the first time and computes the equilibrium using Generative Adversarial Policy Networks (GAPNet).

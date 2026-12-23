@@ -12,12 +12,16 @@ tags:
 content_hash: 66a493c52f16bd9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors, not independently verified)  
 **arXiv**: [2612.11549](https://arxiv.org/abs/2612.11549)  
 **Area**: Optimization  
 **Keywords**: decentralized coordination, discrete combinatorial optimization, alternative refinement, hard constraints  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons/](https://en.papernotes.org/AAAI2027/optimization/decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons/)  
 
 ## TL;DR
 

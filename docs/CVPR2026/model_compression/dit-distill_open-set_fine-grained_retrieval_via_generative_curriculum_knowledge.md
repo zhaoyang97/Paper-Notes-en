@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1ebf2fb5200212f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiT-Distill: Open-Set Fine-Grained Retrieval via Generative Curriculum Knowledge
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1ebf2fb5200212f0
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: Knowledge Distillation, Open-Set Fine-Grained Retrieval, Diffusion Transformer, Curriculum Distillation, Attribute-Centric Representation  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/](https://en.papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/)  
 
 ## TL;DR
 This work refines and distills the "coarse-to-fine generative curriculum knowledge" encoded during the denoising process of a pre-trained text-to-image Diffusion Transformer (DiT) into a lightweight ViT retrieval backbone. This enables the small model to completely discard the DiT during inference while significantly improving R@1 in Open-Set Fine-Grained Retrieval (OSFR) (+9.8% on CUB, +18.6% on Stanford Cars).

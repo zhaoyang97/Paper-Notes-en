@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 411476e3c62ff12b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/tra-moe_learning_trajectory_prediction_model_from_multiple_domains_for_adaptive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/tra-moe_learning_trajectory_prediction_model_from_multiple_domains_for_adaptive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tra-MoE: Learning Trajectory Prediction Model from Multiple Domains for Adaptive Policy Conditioning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14519](https://arxiv.org/abs/2411.14519)  
 **Code**: [https://github.com/MCG-NJU/Tra-MoE](https://github.com/MCG-NJU/Tra-MoE)  
 **Area**: Autonomous Driving/Robotics  
-**Keywords**: Trajectory Prediction, Mixture of Experts, Cross-Domain Learning, Policy Conditioning, Robot Manipulation
+**Keywords**: Trajectory Prediction, Mixture of Experts, Cross-Domain Learning, Policy Conditioning, Robot Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/tra-moe_learning_trajectory_prediction_model_from_multiple_domains_for_adaptive_/](https://en.papernotes.org/CVPR2025/autonomous_driving/tra-moe_learning_trajectory_prediction_model_from_multiple_domains_for_adaptive_/)  
 
 ## TL;DR
 

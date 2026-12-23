@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b3ed43b280e9bde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/towards_test-time_efficient_visual_place_recognition_via_asymmetric_query_proces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/towards_test-time_efficient_visual_place_recognition_via_asymmetric_query_proces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Test-time Efficient Visual Place Recognition via Asymmetric Query Processing
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.13055](https://arxiv.org/abs/2512.13055)  
 **Code**: [github.com/jaeyoon1603/AsymVPR](https://github.com/jaeyoon1603/AsymVPR)  
 **Area**: Model Compression
-**Keywords**: Visual Place Recognition, Asymmetric Retrieval, Geographical Memory Bank, Implicit Embedding Augmentation, Lightweight Deployment
+**Keywords**: Visual Place Recognition, Asymmetric Retrieval, Geographical Memory Bank, Implicit Embedding Augmentation, Lightweight Deployment  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/towards_test-time_efficient_visual_place_recognition_via_asymmetric_query_proces/](https://en.papernotes.org/AAAI2026/model_compression/towards_test-time_efficient_visual_place_recognition_via_asymmetric_query_proces/)  
 
 ## TL;DR
 

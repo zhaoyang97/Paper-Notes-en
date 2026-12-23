@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8eff54e081b7309a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/knowledge_boundary_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/knowledge_boundary_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Boundary of Large Language Models: A Survey
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12472](https://arxiv.org/abs/2412.12472)  
 **Code**: [GitHub](https://github.com/li-moxin/knowledge_boundary_survey)  
 **Area**: LLM NLP  
-**Keywords**: Knowledge Boundary, Hallucination, Uncertainty Estimation, Calibration, Knowledge Categorization
+**Keywords**: Knowledge Boundary, Hallucination, Uncertainty Estimation, Calibration, Knowledge Categorization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/knowledge_boundary_survey/](https://en.papernotes.org/ACL2025/llm_nlp/knowledge_boundary_survey/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 767afe2411dfce1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/steerable_adversarial_scenario_generation_through_test-time_preference_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/steerable_adversarial_scenario_generation_through_test-time_preference_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steerable Adversarial Scenario Generation through Test-Time Preference Alignment (SAGE)
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 767afe2411dfce1c
 **Code**: [https://tongnie.github.io/SAGE/](https://tongnie.github.io/SAGE/)  
 **Area**: Autonomous Driving / AI Safety  
 **Keywords**: Adversarial scenario generation, preference alignment, multi-objective optimization, linear mode connectivity, closed-loop training  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/steerable_adversarial_scenario_generation_through_test-time_preference_alignment/](https://en.papernotes.org/ICLR2026/autonomous_driving/steerable_adversarial_scenario_generation_through_test-time_preference_alignment/)  
 
 ## TL;DR
 SAGE reformulates adversarial scenario generation for autonomous driving as a multi-objective preference alignment problem. By training two preference expert models and performing weight interpolation at inference time, it achieves a continuous and controllable trade-off between adversariality and realism. This allows for the generation of a full spectrum of scenarios from mild to aggressive without retraining, significantly enhancing closed-loop training performance.

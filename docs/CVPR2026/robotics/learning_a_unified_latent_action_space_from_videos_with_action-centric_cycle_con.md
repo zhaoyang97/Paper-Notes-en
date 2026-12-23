@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1d2b42c5d5987e75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning a Unified Latent Action Space from Videos with Action-centric Cycle Consistency
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1d2b42c5d5987e75
 **Code**: TBD  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Latent Action, Video Pre-training, Cycle Consistency, VLA, Cross-embodiment  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/](https://en.papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/)  
 
 ## TL;DR
 CycleMimic is proposed to learn a latent action tokenizer from unlabeled videos using "Action-centric Cycle Consistency (AC3)." By establishing a closed loop of "sampling latent actions → generating future frames → predicting the action back from the original and generated frames," the method enforces a semantically consistent and unified cross-embodiment latent action space. It improves performance over OpenVLA by 20.1% on LIBERO and increases the average completed tasks on CALVIN from 3.27 to 3.93.

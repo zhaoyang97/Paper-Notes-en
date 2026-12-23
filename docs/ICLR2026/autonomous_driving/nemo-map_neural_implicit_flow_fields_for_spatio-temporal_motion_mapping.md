@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 390e58ab6e297796
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/nemo-map_neural_implicit_flow_fields_for_spatio-temporal_motion_mapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/nemo-map_neural_implicit_flow_fields_for_spatio-temporal_motion_mapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeMo-map: Neural Implicit Flow Fields for Spatio-Temporal Motion Mapping
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 390e58ab6e297796
 **Code**: None  
 **Area**: Autonomous Driving  
 **Keywords**: Dynamic Maps, Neural Implicit Representation, Semi-Wrapped Gaussian Mixture, Human Motion Patterns, Spatio-Temporal Continuity  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/nemo-map_neural_implicit_flow_fields_for_spatio-temporal_motion_mapping/](https://en.papernotes.org/ICLR2026/autonomous_driving/nemo-map_neural_implicit_flow_fields_for_spatio-temporal_motion_mapping/)  
 
 ## TL;DR
 The paper proposes NeMo-map, a continuous spatio-temporal dynamic map based on neural implicit functions. By directly mapping spatio-temporal coordinates to Semi-Wrapped Gaussian Mixture Model (SWGMM) parameters, it eliminates the constraints of spatial discretization and temporal segmentation in traditional methods, achieving lower NLL and smoother velocity distributions on real human tracking datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb2ce73316a66a58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Early Decisions Matter: Proximity Bias and Initial Trajectory Shaping in Non-Autoregressive Diffusion Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.10567](https://arxiv.org/abs/2604.10567)  
 **Code**: None  
 **Area**: LLM Efficiency / Diffusion Language Models / Non-autoregressive Decoding  
-**Keywords**: dLLM, non-autoregressive decoding, proximity bias, EOS overflow, lightweight planner
+**Keywords**: dLLM, non-autoregressive decoding, proximity bias, EOS overflow, lightweight planner  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/](https://en.papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/)  
 
 ## TL;DR
 This paper systematically characterizes the failure mechanism of masked diffusion language models (dLLM) under **fully non-autoregressive (NAR) decoding**. It identifies that proximity bias causes confidence-based sampling to degenerate into reverse autoregrssion, which is prematurely saturated by EOS tokens. By using a 5M-parameter lightweight planner and EOS temperature annealing to intervene in unmasking positions **only at the first step**, the authors improve LLaDA 8B NAR decoding by 2.8–4.3 points on reasoning tasks like GSM8K with almost no additional overhead.

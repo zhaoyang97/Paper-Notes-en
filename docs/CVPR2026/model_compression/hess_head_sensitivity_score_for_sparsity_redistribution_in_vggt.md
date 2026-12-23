@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5e62547a4df97a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/hess_head_sensitivity_score_for_sparsity_redistribution_in_vggt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/hess_head_sensitivity_score_for_sparsity_redistribution_in_vggt/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeSS: Head Sensitivity Score for Sparsity Redistribution in VGGT
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25336](https://arxiv.org/abs/2603.25336)  
 **Code**: [https://github.com/libary753/HeSS](https://github.com/libary753/HeSS)  
 **Area**: Model Compression  
-**Keywords**: Attention Sparsification, VGGT, Head Sensitivity, Fisher Information Matrix, 3D Reconstruction Acceleration
+**Keywords**: Attention Sparsification, VGGT, Head Sensitivity, Fisher Information Matrix, 3D Reconstruction Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/hess_head_sensitivity_score_for_sparsity_redistribution_in_vggt/](https://en.papernotes.org/CVPR2026/model_compression/hess_head_sensitivity_score_for_sparsity_redistribution_in_vggt/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73ee68895eaaf4b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/distillation_of_large_language_models_via_concrete_score_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/distillation_of_large_language_models_via_concrete_score_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distillation of Large Language Models via Concrete Score Matching
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25837](https://arxiv.org/abs/2509.25837)  
 **Code**: [GitHub](https://github.com/aailab-kaist/CSD)  
 **Area**: Model Compression / Knowledge Distillation  
-**Keywords**: Knowledge Distillation, LLM Compression, Score Matching, Logit Distillation, Discrete Score Matching
+**Keywords**: Knowledge Distillation, LLM Compression, Score Matching, Logit Distillation, Discrete Score Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/distillation_of_large_language_models_via_concrete_score_matching/](https://en.papernotes.org/ICLR2026/model_compression/distillation_of_large_language_models_via_concrete_score_matching/)  
 
 ## TL;DR
 

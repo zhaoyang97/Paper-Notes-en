@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48552ce89e42176b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Balance: Improving Multi-Conditioning Trade-Offs in Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19853](https://arxiv.org/abs/2412.19853)  
 **Code**: [https://nadavc220.github.io/conditional-balance.github.io/](https://nadavc220.github.io/conditional-balance.github.io/)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Multi-Condition Generation, Style-Structure Balance, Layer-wise Sensitivity Analysis, Selective Conditioning Injection, Training-Free
+**Keywords**: Multi-Condition Generation, Style-Structure Balance, Layer-wise Sensitivity Analysis, Selective Conditioning Injection, Training-Free  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/)  
 
 ## TL;DR
 Analyzing the differences in style and structure sensitivity across self-attention layers of SDXL reveals that injecting conditional information only into the most sensitive subset of layers significantly improves the style-content trade-off in multi-conditional generation without extra training.

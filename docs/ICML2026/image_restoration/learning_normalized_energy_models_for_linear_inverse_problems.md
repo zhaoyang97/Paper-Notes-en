@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff2163b40ad306ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Normalized Energy Models for Linear Inverse Problems
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15487](https://arxiv.org/abs/2605.15487)  
 **Code**: https://github.com/nzilberstein/Anisotropic-energy-Model (Available)  
 **Area**: Image Restoration / Energy-Based Models / Diffusion Models / Linear Inverse Problems  
-**Keywords**: Anisotropic Denoising, Covariance Score Matching, Normalized Energy Models, Posterior Sampling, Blind Inverse Problems
+**Keywords**: Anisotropic Denoising, Covariance Score Matching, Normalized Energy Models, Posterior Sampling, Blind Inverse Problems  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/](https://en.papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/)  
 
 ## TL;DR
 The authors reformulate "linear inverse problems" as "anisotropic denoising" and propose Anisotropic Covariance Score Matching (A-CSM) to train a **normalized** energy model $U_\theta(\mathbf{y},\boldsymbol{\Sigma})\approx -\log p(\mathbf{y}|\boldsymbol{\Sigma})$. A single model can handle inpainting, deblurring, and super-resolution while unlocking three new capabilities: energy-guided adaptive scheduling, MALA unbiased correction, and blind inverse estimation.

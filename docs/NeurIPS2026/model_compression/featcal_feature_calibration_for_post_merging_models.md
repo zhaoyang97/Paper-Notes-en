@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: d3a1ef49543ed7a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FeatCal: Feature Calibration for Post-Merging Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.13030](https://arxiv.org/abs/2605.13030)  
 **Code**: [https://github.com/egangu/featcal](https://github.com/egangu/featcal)  
 **Area**: Model Compression  
-**Keywords**: Model Merging, Feature Drift, Feature Calibration, Closed-form Solution, Linear Module Update
+**Keywords**: Model Merging, Feature Drift, Feature Calibration, Closed-form Solution, Linear Module Update  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/](https://en.papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/)  
 
 ## TL;DR
 To bridge the persistent performance gap between merged models and task-specific experts, FeatCal theoretically decomposes layer-wise feature drift into upstream propagation and local mismatch, calibrating linear weights via closed-form ridge updates in forward order without gradient iterations or inference-time plugins.

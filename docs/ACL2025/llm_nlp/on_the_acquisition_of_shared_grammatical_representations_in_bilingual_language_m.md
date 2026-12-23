@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be190acb88d5acce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/on_the_acquisition_of_shared_grammatical_representations_in_bilingual_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/on_the_acquisition_of_shared_grammatical_representations_in_bilingual_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Acquisition of Shared Grammatical Representations in Bilingual Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.03962](https://arxiv.org/abs/2503.03962)  
 **Code**: None  
 **Area**: LLM / NLP Understanding  
-**Keywords**: Cross-lingual Transfer, Bilingual Models, Structural Priming, Shared Grammatical Representations, Linguistic Typology
+**Keywords**: Cross-lingual Transfer, Bilingual Models, Structural Priming, Shared Grammatical Representations, Linguistic Typology  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/on_the_acquisition_of_shared_grammatical_representations_in_bilingual_language_m/](https://en.papernotes.org/ACL2025/llm_nlp/on_the_acquisition_of_shared_grammatical_representations_in_bilingual_language_m/)  
 
 ## TL;DR
 

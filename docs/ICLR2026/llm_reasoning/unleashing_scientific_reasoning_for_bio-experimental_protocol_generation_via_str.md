@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc1a403915d3ec2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Scientific Reasoning for Bio-Experimental Protocol Generation via Structured Component-based Reward Mechanism
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5BRMteyNOp](https://openreview.net/forum?id=5BRMteyNOp)  
 **Code**: https://github.com/InternScience/Thoth  
 **Area**: LLM Reasoning / Scientific Reasoning / Reinforcement Learning  
-**Keywords**: Experimental Protocol Generation, Structured Reasoning, Component-based Reward, GRPO, Biomedicine
+**Keywords**: Experimental Protocol Generation, Structured Reasoning, Component-based Reward, GRPO, Biomedicine  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/](https://en.papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/)  
 
 ## TL;DR
 This paper reformulates "bio-experimental protocol generation" as a structured and verifiable reasoning task. It introduces the Sketch-and-Fill reasoning paradigm to decompose free-text into a three-stage output: "Thought → Atomic Steps → Natural Language." The authors propose SCORE, a rule-based component reward mechanism (Step granularity + Action sequence + Semantic fidelity) to replace expensive LLM-as-a-judge signals for RL. Combined with a three-stage Knowledge-to-Action training pipeline, the resulting 8B model, Thoth, outperforms larger models like GPT-4o and DeepSeek-V3 on protocol generation and multiple biomedical benchmarks.

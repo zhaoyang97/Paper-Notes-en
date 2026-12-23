@@ -12,6 +12,9 @@ tags:
 content_hash: 1ee73d672893e477
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 1ee73d672893e477
 **Code**: [https://github.com/JavisOS/TRUA-AAAI27](https://github.com/JavisOS/TRUA-AAAI27)  
 **Area**: Reasoning  
 **Keywords**: multi-step text reasoning, unit attention, goal conditioning, transition regularization, premise coverage  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/](https://en.papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/)  
 
 ## TL;DR
 

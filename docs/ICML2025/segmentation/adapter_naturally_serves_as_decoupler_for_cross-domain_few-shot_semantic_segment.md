@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bdf2c62de85abbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapter Naturally Serves as Decoupler for Cross-Domain Few-Shot Semantic Segmentation
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2506.07376](https://arxiv.org/abs/2506.07376)  
 **Code**: To be confirmed  
 **Area**: Image Segmentation  
-**Keywords**: Cross-domain few-shot segmentation, adapter, domain decoupling, SAM, singular value decomposition
+**Keywords**: Cross-domain few-shot segmentation, adapter, domain decoupling, SAM, singular value decomposition  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/](https://en.papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/)  
 
 ## TL;DR
 

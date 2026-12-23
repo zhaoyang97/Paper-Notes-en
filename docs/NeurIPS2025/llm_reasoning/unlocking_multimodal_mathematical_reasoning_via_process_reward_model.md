@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65dab6c94d9b09d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/unlocking_multimodal_mathematical_reasoning_via_process_reward_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/unlocking_multimodal_mathematical_reasoning_via_process_reward_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Multimodal Mathematical Reasoning via Process Reward Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.04686](https://arxiv.org/abs/2501.04686)  
 **Code**: [URSA-MATH](https://github.com/URSA-MATH)  
 **Area**: LLM Reasoning
-**Keywords**: process reward model, multimodal math, GRPO, test-time scaling, chain-of-thought
+**Keywords**: process reward model, multimodal math, GRPO, test-time scaling, chain-of-thought  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/unlocking_multimodal_mathematical_reasoning_via_process_reward_model/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/unlocking_multimodal_mathematical_reasoning_via_process_reward_model/)  
 
 ## TL;DR
 

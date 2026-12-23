@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a88154cd8b2d8354
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/basic_reading_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/basic_reading_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Basic Reading Distillation
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.19741](https://arxiv.org/abs/2507.19741)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation, Basic Reading Education, Named Entity Recognition, Question Answering, Small Model Enhancement
+**Keywords**: Knowledge Distillation, Basic Reading Education, Named Entity Recognition, Question Answering, Small Model Enhancement  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/basic_reading_distillation/](https://en.papernotes.org/ACL2025/model_compression/basic_reading_distillation/)  
 
 ## TL;DR
 This paper proposes Basic Reading Distillation (BRD). By having a teacher LLM generate basic reading behavior data (including NER and QA) on general corpora, a small student model is trained to mimic these behaviors. This allows a 564M-parameter small model to reach or exceed the performance of a teacher model 20 times its size across various NLP tasks, without being exposed to downstream task data.

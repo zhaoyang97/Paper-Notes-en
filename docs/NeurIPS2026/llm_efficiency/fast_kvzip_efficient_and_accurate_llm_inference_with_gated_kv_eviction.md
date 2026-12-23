@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 3c9b5e6780296040
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast KVzip: Efficient and Accurate LLM Inference with Gated KV Eviction
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.17668](https://arxiv.org/abs/2601.17668)  
 **OpenReview**: [https://openreview.net/forum?id=hbemMJsy3u](https://openreview.net/forum?id=hbemMJsy3u)  
 **Area**: LLM Efficiency  
-**Keywords**: KV cache compression, gated eviction, attention sinks, long-context inference, linear attention gating
+**Keywords**: KV cache compression, gated eviction, attention sinks, long-context inference, linear attention gating  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/)  
 
 ## TL;DR
 Addressing the severe trade-off between compression overhead and fidelity in existing KV cache eviction methods, Fast KVzip introduces lightweight sink-attention gating modules trained with frozen base LLM weights to directly predict KV importance from hidden states, enabling up to 70% KV cache eviction across prefill and decoding with near-lossless accuracy and minimal runtime overhead.

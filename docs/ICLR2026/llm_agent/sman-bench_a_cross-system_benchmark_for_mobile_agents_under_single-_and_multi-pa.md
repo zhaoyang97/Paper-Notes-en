@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5744aae2512bd5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMAN-Bench: A Cross-System Benchmark for Mobile Agents under Single- and Multi-path, Ambiguous, and Noisy Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IWDpCaSF9Q](https://openreview.net/forum?id=IWDpCaSF9Q)  
 **Code**: https://github.com/gezelligheid0314/SMAN-Bench  
 **Area**: Agent / Multimodal VLM / Benchmark  
-**Keywords**: Mobile GUI Agent, Multi-path Evaluation, Noise Robustness, Proactive Interaction, Slot Labeling
+**Keywords**: Mobile GUI Agent, Multi-path Evaluation, Noise Robustness, Proactive Interaction, Slot Labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/](https://en.papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/)  
 
 ## TL;DR
 SMAN-Bench transforms a 3-million-page graph-structured mobile operation corpus (Mobile3M) into a mobile agent benchmark. By using slot templates to automatically label multiple trajectories with the same instruction, it supports "offline multi-path" evaluation (where one instruction can have several correct solutions). It additionally constructs two subsets—one with advertising noise and one with ambiguous instructions—to systematically identify significant weaknesses in current VLM agents when facing real-world messy environments or requiring proactive clarification.

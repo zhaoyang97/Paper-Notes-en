@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09bcd67677f9c53b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/dag-math_graph-of-thought_guided_mathematical_reasoning_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/dag-math_graph-of-thought_guided_mathematical_reasoning_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAG-Math: Graph-of-Thought Guided Mathematical Reasoning in LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.19842](https://arxiv.org/abs/2510.19842)  
 **Code**: [https://github.com/YuanheZ/DAG-MATH](https://github.com/YuanheZ/DAG-MATH)  
 **Area**: LLM Reasoning  
-**Keywords**: mathematical reasoning, DAG, chain-of-thought, logical closeness, evaluation metric
+**Keywords**: mathematical reasoning, DAG, chain-of-thought, logical closeness, evaluation metric  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/dag-math_graph-of-thought_guided_mathematical_reasoning_in_llms/](https://en.papernotes.org/ICLR2026/llm_reasoning/dag-math_graph-of-thought_guided_mathematical_reasoning_in_llms/)  
 
 ## TL;DR
 This paper formalizes CoT reasoning in LLMs as a rule-based stochastic process on Directed Acyclic Graphs (DAGs) and proposes the "logical closeness" metric to assess whether a model reaches an answer through search or rigorous logical derivation. By constructing the DAG-MATH benchmark with 2,894 gold-standard DAGs, the authors find that even models with similar PASS@k exhibit significant differences in reasoning faithfulness.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 084a14fddcc00b85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/predicting_video_slot_attention_queries_from_random_slot-feature_pairs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/predicting_video_slot_attention_queries_from_random_slot-feature_pairs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting Video Slot Attention Queries from Random Slot-Feature Pairs
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01345](https://arxiv.org/abs/2508.01345)  
 **Code**: [https://github.com/Genera1Z/RandSF.Q](https://github.com/Genera1Z/RandSF.Q)  
 **Area**: Video Understanding
-**Keywords**: Object-centric learning, video object discovery, Slot Attention, temporal modeling, self-supervised learning
+**Keywords**: Object-centric learning, video object discovery, Slot Attention, temporal modeling, self-supervised learning  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/predicting_video_slot_attention_queries_from_random_slot-feature_pairs/](https://en.papernotes.org/AAAI2026/video_understanding/predicting_video_slot_attention_queries_from_random_slot-feature_pairs/)  
 
 ## TL;DR
 

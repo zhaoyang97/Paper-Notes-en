@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 477f15a17cf2f59f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Self-Evolving Synthetic Data to Verifiable-Reward RL: Post-Training Multi-turn Interactive Tool-Using Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22607](https://arxiv.org/abs/2601.22607)  
 **Code**: https://github.com/inclusionAI/AReaL/tree/main/examples/tau2 (Available)  
 **Area**: LLM Agent  
-**Keywords**: Multi-turn Tool Use, Verifiable Reward RL, Synthetic Data Self-Evolution, GRPO, User Simulator Fine-tuning
+**Keywords**: Multi-turn Tool Use, Verifiable Reward RL, Synthetic Data Self-Evolution, GRPO, User Simulator Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/](https://en.papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/)  
 
 ## TL;DR
 Addressing two major bottlenecks in post-training multi-turn interactive tool-using agents—expensive high-quality data and RL signal degradation from user simulation noise—the authors propose "AReaL-SEA," a self-evolving multi-agent data synthesis pipeline that generates executable verifiers as rewards. Combined with an RL recipe featuring user model SFT, large batches, and dynamic filtering GRPO, Qwen3-235B achieves a pass^1 of 73.0 in Airline and 98.3 in Telecom on τ²-bench, matching or exceeding Claude/Gemini/GPT-5.

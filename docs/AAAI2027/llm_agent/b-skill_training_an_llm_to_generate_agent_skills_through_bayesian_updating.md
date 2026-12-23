@@ -12,6 +12,10 @@ tags:
 date: 2026-12-09
 content_hash: 71538b0e0da10fad
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/b-skill_training_an_llm_to_generate_agent_skills_through_bayesian_updating/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/b-skill_training_an_llm_to_generate_agent_skills_through_bayesian_updating/) for clean math rendering, diagrams, and cross-venue search.
+
 # B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors, not independently verified)  
@@ -19,6 +23,7 @@ content_hash: 71538b0e0da10fad
 **Code**: [https://github.com/ViviqwerAsd/B-Skill](https://github.com/ViviqwerAsd/B-Skill)  
 **Area**: LLM Agent  
 **Keywords**: agent skills, trajectory distillation, generalized Bayesian updating, paired behavioral evidence  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/b-skill_training_an_llm_to_generate_agent_skills_through_bayesian_updating/](https://en.papernotes.org/AAAI2027/llm_agent/b-skill_training_an_llm_to_generate_agent_skills_through_bayesian_updating/)  
 
 ## TL;DR
 

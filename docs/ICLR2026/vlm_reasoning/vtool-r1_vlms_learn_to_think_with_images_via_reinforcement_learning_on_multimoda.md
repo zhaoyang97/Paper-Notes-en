@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 6d2fae662dbaec21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/) for clean math rendering, diagrams, and cross-venue search.
+
 # VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 6d2fae662dbaec21
 - **Code**: [https://github.com/VTOOL-R1/vtool-r1](https://github.com/VTOOL-R1/vtool-r1)
 - **Area**: Visual Language Models / RL Fine-tuning / Tool Use / Multimodal Reasoning
 - **Keywords**: RFT, VLM, Visual Reasoning, Tool Use, GRPO, Multimodal Chain-of-Thought
+- **Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/](https://en.papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/)
 
 ## TL;DR
 The study proposes VTool-R1, the first framework that trains VLMs via Reinforcement Learning Fine-tuning (RFT) to generate interleaved textual and visual intermediate reasoning steps, enabling models to "think with images."

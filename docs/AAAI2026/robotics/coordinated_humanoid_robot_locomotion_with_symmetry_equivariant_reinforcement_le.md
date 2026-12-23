@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dfcc0a39c7f7eac3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/coordinated_humanoid_robot_locomotion_with_symmetry_equivariant_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/coordinated_humanoid_robot_locomotion_with_symmetry_equivariant_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coordinated Humanoid Robot Locomotion with Symmetry Equivariant Reinforcement Learning Policy
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01247](https://arxiv.org/abs/2508.01247)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: Humanoid Robot, Symmetry Equivariance, Deep Reinforcement Learning, Motion Coordination, PPO, Sim-to-Real
+**Keywords**: Humanoid Robot, Symmetry Equivariance, Deep Reinforcement Learning, Motion Coordination, PPO, Sim-to-Real  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/coordinated_humanoid_robot_locomotion_with_symmetry_equivariant_reinforcement_le/](https://en.papernotes.org/AAAI2026/robotics/coordinated_humanoid_robot_locomotion_with_symmetry_equivariant_reinforcement_le/)  
 
 ## TL;DR
 

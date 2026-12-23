@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e95a55e1df495ac3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_efficiency/parallelvlm_lossless_video-llm_acceleration_with_visual_alignment_aware_parallel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_efficiency/parallelvlm_lossless_video-llm_acceleration_with_visual_alignment_aware_parallel/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParallelVLM: Lossless Video-LLM Acceleration with Visual Alignment Aware Parallel Speculative Decoding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kong_ParallelVLM_Lossless_Video-LLM_Acceleration_with_Visual_Alignment_Aware_Parallel_Speculative_CVPR_2026_paper.html)  
 **Code**: https://github.com/imKQv/ParallelVLM  
 **Area**: LLM Efficiency / Video Multimodal Inference Acceleration  
-**Keywords**: Speculative Decoding, Video-LLM, Visual Token Pruning, Parallel Pipeline, Lossless Acceleration
+**Keywords**: Speculative Decoding, Video-LLM, Visual Token Pruning, Parallel Pipeline, Lossless Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_efficiency/parallelvlm_lossless_video-llm_acceleration_with_visual_alignment_aware_parallel/](https://en.papernotes.org/CVPR2026/llm_efficiency/parallelvlm_lossless_video-llm_acceleration_with_visual_alignment_aware_parallel/)  
 
 ## TL;DR
 Addressing two major bottlenecks in Video-LLM speculative decoding—"draft and target models waiting for each other" and "trade-off between speedup ratio and model alignment"—ParallelVLM implements both prefilling and decoding as draft/target parallel pipelines. It employs UV-Prune, an unbiased pruning method based on visual-text similarity variations (rather than attention scores), to expand the draft window. This achieves $3.36\times$ and $2.42\times$ lossless acceleration on LLaVA-OneVision-72B and Qwen2.5-VL-32B, respectively, while being training-free and plug-and-play.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f722d2e7cbbe723f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/) for clean math rendering, diagrams, and cross-venue search.
+
 # BaSIC: BayesNet Structure Learning for Computational Scalable Neural Image Compression
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/worldlife123/cbench_BaSIC](https://github.com/worldlife123/cbench_BaSIC)  
 **Area**: Model Compression / Image Compression  
-**Keywords**: Neural Image Compression, Bayesian Network, Computational Scalability, Autoregressive Model, Structure Learning
+**Keywords**: Neural Image Compression, Bayesian Network, Computational Scalability, Autoregressive Model, Structure Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/](https://en.papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e06e479f95b31ad4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/global_and_local_entailment_learning_for_natural_world_imagery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/global_and_local_entailment_learning_for_natural_world_imagery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global and Local Entailment Learning for Natural World Imagery
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21476](https://arxiv.org/abs/2506.21476)  
 **Code**: [GitHub](https://vishu26.github.io/RCME/index.html)  
 **Area**: Multimodal VLM
-**Keywords**: Hierarchical Representation Learning, Entailment Learning, Vision-Language Models, Biological Taxonomy, Partial Order Relations
+**Keywords**: Hierarchical Representation Learning, Entailment Learning, Vision-Language Models, Biological Taxonomy, Partial Order Relations  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/global_and_local_entailment_learning_for_natural_world_imagery/](https://en.papernotes.org/ICCV2025/multimodal_vlm/global_and_local_entailment_learning_for_natural_world_imagery/)  
 
 ## TL;DR
 

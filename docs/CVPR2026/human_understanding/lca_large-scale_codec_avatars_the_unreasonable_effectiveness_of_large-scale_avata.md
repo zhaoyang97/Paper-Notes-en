@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2db0f1d19bc75917
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/) for clean math rendering, diagrams, and cross-venue search.
+
 # LCA: Large-scale Codec Avatars - The Unreasonable Effectiveness of Large-scale Avatar Pretraining
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02320](https://arxiv.org/abs/2604.02320)  
 **Code**: [https://junxuan-li.github.io/lca](https://junxuan-li.github.io/lca)  
 **Area**: Human Understanding / 3D Vision  
-**Keywords**: 3D Avatars, Large-scale Pretraining, Feed-forward Generation, Gaussian Splatting, Expression Control
+**Keywords**: 3D Avatars, Large-scale Pretraining, Feed-forward Generation, Gaussian Splatting, Expression Control  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/](https://en.papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/)  
 
 ## TL;DR
 

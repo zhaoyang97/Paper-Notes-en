@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6befe98ab02fd664
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Persistence: Learning Topological Constraints for Event-based Small Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Towards_Persistence_Learning_Topological_Constraints_for_Event_based_Small_Object_Detection_CVPR_2026_paper.html)  
 **Area**: Object Detection / Event Camera / Small Object Detection  
-**Keywords**: Event camera, small object detection, persistent homology, topological constraints, sparse convolution
+**Keywords**: Event camera, small object detection, persistent homology, topological constraints, sparse convolution  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/](https://en.papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/)  
 
 ## TL;DR
 To address the issue of fractured small object trajectories in event camera point clouds, this paper proposes SpTopoNet. It employs a "Topological Learning Module + Spatial Consistency Module" to implicitly encode trajectory connectivity within the network, and an EvTopoLoss based on persistent homology to explicitly constrain the trajectory topology. This approach improves the IoU from 55.18% to 66.62% on the EV-UAV benchmark.

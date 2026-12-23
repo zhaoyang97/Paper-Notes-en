@@ -13,6 +13,9 @@ tags:
   - "evolutionary archive search"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta$^n$: Recursive Self-Improvement through Emergent Depth
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=dbmUO9RPNq](https://openreview.net/forum?id=dbmUO9RPNq)  
 **Code**: [https://github.com/minnesotanlp/meta-n](https://github.com/minnesotanlp/meta-n)  
 **Area**: LLM Agent  
-**Keywords**: self-improving agents, recursive meta-optimization, emergent depth, code library injection, evolutionary archive search
+**Keywords**: self-improving agents, recursive meta-optimization, emergent depth, code library injection, evolutionary archive search  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/](https://en.papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/)  
 
 ## TL;DR
 By keeping a single universal meta-operation $\Omega$ fixed and recursing on its accumulated inputs (execution traces and code stacks), Metan breaks the stability-versus-depth dilemma that caps self-modifying agents at meta-depth ~2.5, delivering emergent layer specialization and state-of-the-art performance across 8 diverse benchmark families including ARC-AGI-2.

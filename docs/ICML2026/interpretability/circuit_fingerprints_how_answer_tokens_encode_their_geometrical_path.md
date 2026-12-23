@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c64f11606a211265
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/) for clean math rendering, diagrams, and cross-venue search.
+
 # Circuit Fingerprints: How Answer Tokens Encode Their Geometrical Path
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.09784](https://arxiv.org/abs/2602.09784)  
 **Code**: Not explicitly public  
 **Area**: Interpretability / Mechanistic Interpretability / Activation Steering  
-**Keywords**: Circuit Discovery, Activation Steering, Geometric Alignment, Answer Token Fingerprints, Shapley Decomposition
+**Keywords**: Circuit Discovery, Activation Steering, Geometric Alignment, Answer Token Fingerprints, Shapley Decomposition  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/](https://en.papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/)  
 
 ## TL;DR
 This paper proposes the "Circuit Fingerprint" hypothesis—feeding a standalone answer token into a Transformer leaves a directional signature in the latent space that corresponds exactly to the circuit path required to generate that answer. Based on this, it achieves circuit discovery through pure geometric alignment (without gradients or intervention). It further demonstrates that the same set of directions can perform activation steering, proving that "reading" and "writing" are two sides of the same geometric object.

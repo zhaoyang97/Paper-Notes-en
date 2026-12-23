@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec1f2eb4eb8b0318
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/stac_plug-and-play_spatio-temporal_aware_cache_compression_for_streaming_3d_reco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/stac_plug-and-play_spatio-temporal_aware_cache_compression_for_streaming_3d_reco/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAC: Plug-and-Play Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20284](https://arxiv.org/abs/2603.20284)  
 **Code**: [https://stac-3r.github.io/](https://stac-3r.github.io/) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Streaming 3D Reconstruction, KV Cache Compression, Spatio-Temporal Sparsity, Causal Transformer, Voxelized Storage
+**Keywords**: Streaming 3D Reconstruction, KV Cache Compression, Spatio-Temporal Sparsity, Causal Transformer, Voxelized Storage  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/stac_plug-and-play_spatio-temporal_aware_cache_compression_for_streaming_3d_reco/](https://en.papernotes.org/CVPR2026/3d_reconstruction/stac_plug-and-play_spatio-temporal_aware_cache_compression_for_streaming_3d_reco/)  
 
 ## TL;DR
 

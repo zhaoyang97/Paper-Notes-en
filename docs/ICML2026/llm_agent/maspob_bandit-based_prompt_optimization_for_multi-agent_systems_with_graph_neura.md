@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dd366b3d354245a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASPOB: Multi-Agent Prompt Optimization via GNN Surrogate + LinUCB + Coordinate Ascent
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2603.02630](https://arxiv.org/abs/2603.02630)  
 **Code**: https://github.com/HZ1008/MASPOB  
 **Area**: LLM Agent  
-**Keywords**: MAS, prompt optimization, GAT, LinUCB, coordinate ascent, black-box optimization
+**Keywords**: MAS, prompt optimization, GAT, LinUCB, coordinate ascent, black-box optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/](https://en.papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/)  
 
 ## TL;DR
 MASPOB reformulates multi-agent system prompt optimization as budget-constrained black-box optimization. It utilizes a GAT surrogate model to capture prompt coupling under workflow topologies, LinUCB in the embedding space to compute epistemic uncertainty, and coordinate ascent to decompose joint search into sequential individual problems. This reduces search complexity from $\mathcal{O}(\prod |\mathcal{P}_i|)$ to $\mathcal{O}(\sum |\mathcal{P}_i|)$. Across 6 benchmarks (QA/Code/Math), it achieves an average score of 80.58, surpassing MIPRO (78.87), AFlow (78.52), and IO (68.56).

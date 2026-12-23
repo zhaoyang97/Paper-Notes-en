@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d28fbed80262c08a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimized Text Embedding Models and Benchmarks for Amharic Passage Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19356](https://arxiv.org/abs/2505.19356)  
 **Code**: [Yes](https://github.com/kidist-amde/amharic-ir-benchmarks)  
 **Area**: NLP / Information Retrieval  
-**Keywords**: Low-resource languages, dense retrieval, text embedding, Amharic, ColBERT
+**Keywords**: Low-resource languages, dense retrieval, text embedding, Amharic, ColBERT  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/](https://en.papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/)  
 
 ## TL;DR
 

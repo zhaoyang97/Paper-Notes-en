@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bba410c0714e239e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLM4VLA: Revisiting Vision-Language-Models in Vision-Language-Action Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tc2UsBeODW](https://openreview.net/forum?id=tc2UsBeODW)  
 **Project Page**: [https://cladernyjorn.github.io/VLM4VLA.github.io](https://cladernyjorn.github.io/VLM4VLA.github.io)  
 **Area**: Robotics / Embodied AI / Multimodal VLM  
-**Keywords**: VLA, VLM Backbone, Embodied Control, Visual Encoder, Empirical Study
+**Keywords**: VLA, VLM Backbone, Embodied Control, Visual Encoder, Empirical Study  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/](https://en.papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/)  
 
 ## TL;DR
 This paper establishes a minimalist adaptation pipeline (VLM4VLA) that adds $<1\%$ parameters to fairly convert 17 general VLMs into VLA policies. It systematically investigates whether "VLM strength determines VLA performance," concluding that while VLM pre-training is necessary, neither general capabilities nor specialized embodied capabilities reliably predict downstream control performance; the true bottleneck lies in the visual encoder.

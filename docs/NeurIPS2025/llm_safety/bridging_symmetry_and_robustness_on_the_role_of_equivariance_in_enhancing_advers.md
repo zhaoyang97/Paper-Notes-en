@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6a51020604aa2355
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Symmetry and Robustness: On the Role of Equivariance in Enhancing Adversarial Robustness
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16171](https://arxiv.org/abs/2510.16171)  
 **Code**: [ifratmitul/Role-of-Equivariance](https://github.com/ifratmitul/Role-of-Equivariance)  
 **Area**: Safety  
-**Keywords**: adversarial robustness, equivariance, group-equivariant CNN, CLEVER bound, rotation equivariance, scale equivariance
+**Keywords**: adversarial robustness, equivariance, group-equivariant CNN, CLEVER bound, rotation equivariance, scale equivariance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/](https://en.papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/)  
 
 ## TL;DR
 

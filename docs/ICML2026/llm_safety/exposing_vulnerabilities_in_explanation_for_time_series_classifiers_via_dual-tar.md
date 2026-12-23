@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 130eb9c90e12bb73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposing Vulnerabilities in Explanation for Time Series Classifiers via Dual-Target Adversarial Attack
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 130eb9c90e12bb73
 **Code**: https://github.com/Bohan7/TSEF  
 **Area**: Safety  
 **Keywords**: Time Series Explainers, Adversarial Attack, Explanation Faithfulness, Frequency Domain Perturbation, Dual-Target Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/](https://en.papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/)  
 
 ## TL;DR
 This paper proposes TSEF—a dual-target attack framework for joint "Time Series Classifier + Explainer" systems. By learning a "Temporal Vulnerability Mask + Frequency Perturbation Filter," it simultaneously pushes model predictions to a target label and align explanations with a reference saliency map within an $\ell_\infty$ budget. It demonstrates that the common "stable explanation = trustworthy decision" assumption in existing time-series interpretability pipelines is fundamentally flawed.

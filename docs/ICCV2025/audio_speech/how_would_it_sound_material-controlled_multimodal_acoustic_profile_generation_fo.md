@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e00fadb3ed98dd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Would It Sound? Material-Controlled Multimodal Acoustic Profile Generation for Objects
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.02905](https://arxiv.org/abs/2508.02905)  
 **Code**: [Project Page](https://mahnoor-fatima-saad.github.io/m-capa.html)  
 **Area**: Audio & Speech
-**Keywords**: Room Impulse Response, Material Control, Audio-Visual Learning, RIR Generation, Acoustic Simulation
+**Keywords**: Room Impulse Response, Material Control, Audio-Visual Learning, RIR Generation, Acoustic Simulation  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/](https://en.papernotes.org/ICCV2025/audio_speech/how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/)  
 
 ## TL;DR
 

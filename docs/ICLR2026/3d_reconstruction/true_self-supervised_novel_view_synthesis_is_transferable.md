@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e722d6f2a7c3a9ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/) for clean math rendering, diagrams, and cross-venue search.
+
 # True Self-Supervised Novel View Synthesis is Transferable
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: e722d6f2a7c3a9ff
 **Paper**: [Project Page](https://www.mitchel.computer/xfactor/)  
 **Code**: None (Project page only)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Self-Supervised, Transferability, Camera Pose, geometry-free
+**Keywords**: Novel View Synthesis, Self-Supervised, Transferability, Camera Pose, geometry-free  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/](https://en.papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/)  
 
 ## TL;DR
 This paper proposes "transferability" as the core criterion for determining whether a model truly performs Novel View Synthesis (NVS). Based on this, it introduces XFactor—the first model capable of learning cross-scene transferable camera pose representations through pure self-supervision without relying on multi-view geometry. By utilizing two simple designs—a "stereo-monocular model" and a "pose-preserving transferable objective"—it significantly outperforms RayZer and RUST.

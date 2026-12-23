@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fa0ce066dd2f377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/) for clean math rendering, diagrams, and cross-venue search.
+
 # OGNI-DC: Robust Depth Completion with Optimization-Guided Neural Iterations
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.11711](https://arxiv.org/abs/2406.11711)  
 **Code**: [https://github.com/princeton-vl/OGNI-DC](https://github.com/princeton-vl/OGNI-DC)  
 **Area**: LLM Evaluation  
-**Keywords**: Depth Completion, Differentiable Optimization, Iterative Refinement, Generalization, Depth Gradients
+**Keywords**: Depth Completion, Differentiable Optimization, Iterative Refinement, Generalization, Depth Gradients  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/](https://en.papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/)  
 
 ## TL;DR
 

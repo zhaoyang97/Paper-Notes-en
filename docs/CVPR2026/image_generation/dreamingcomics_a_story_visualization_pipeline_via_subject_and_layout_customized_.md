@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0ac38a11c3c4834
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dreamingcomics_a_story_visualization_pipeline_via_subject_and_layout_customized_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dreamingcomics_a_story_visualization_pipeline_via_subject_and_layout_customized_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamingComics: A Story Visualization Pipeline via Subject and Layout Customized Generation using Video Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_DreamingComics_A_Story_Visualization_Pipeline_via_Subject_and_Layout_Customized_CVPR_2026_paper.html)  
 **Code**: Project Page https://yj7082126.github.io/dreamingcomics/  
 **Area**: Image Generation / Story Visualization  
-**Keywords**: Story Visualization, Comic Generation, Layout Control, Multi-subject Customization, Video Diffusion Models
+**Keywords**: Story Visualization, Comic Generation, Layout Control, Multi-subject Customization, Video Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dreamingcomics_a_story_visualization_pipeline_via_subject_and_layout_customized_/](https://en.papernotes.org/CVPR2026/image_generation/dreamingcomics_a_story_visualization_pipeline_via_subject_and_layout_customized_/)  
 
 ## TL;DR
 DreamingComics repurposes a pretrained **video DiT** (HunyuanVideo-I2V + FramePack) into a single-frame image customizer. It utilizes RegionalRoPE and masked condition loss to guide multiple character reference images into their designated layout boxes. Coupled with a fine-tuned VLM that automatically generates comic layouts from scripts, it enables controllable story/comic visualization while maintaining consistent character identities and artistic styles. It achieves a 29.2% improvement in character consistency and a 36.2% improvement in style similarity over the previous best method.

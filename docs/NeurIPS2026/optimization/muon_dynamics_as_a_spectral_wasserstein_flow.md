@@ -13,7 +13,12 @@ date: 2026-10-30
 content_hash: 11f0e30d292459ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Muon Dynamics as a Spectral Wasserstein Flow
+
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/](https://en.papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/)  
 
 > English edition. Translated from the original Chinese review, aligned with project glossary, and reviewed for technical precision.
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c46b8f14eacf4ba6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/cf-ipt_cross-modal_fusion_interactive_prompt_tuning_of_vision-language_pre-train/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/cf-ipt_cross-modal_fusion_interactive_prompt_tuning_of_vision-language_pre-train/) for clean math rendering, diagrams, and cross-venue search.
+
 # CF-IPT: Cross-Modal Fusion Interactive Prompt Tuning of Vision-Language Pre-Trained Model for Multisource Remote Sensing Data Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_CF-IPT_Cross-Modal_Fusion_Interactive_Prompt_Tuning_of_Vision-Language_Pre-Trained_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/Jiahuiqu/CF-IPT  
 **Area**: Multimodal VLM / Remote Sensing Classification / Prompt Tuning  
-**Keywords**: Prompt Tuning, CLIP, Multisource Remote Sensing Classification, Cross-modal Fusion, Mamba
+**Keywords**: Prompt Tuning, CLIP, Multisource Remote Sensing Classification, Cross-modal Fusion, Mamba  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/cf-ipt_cross-modal_fusion_interactive_prompt_tuning_of_vision-language_pre-train/](https://en.papernotes.org/CVPR2026/multimodal_vlm/cf-ipt_cross-modal_fusion_interactive_prompt_tuning_of_vision-language_pre-train/)  
 
 ## TL;DR
 CF-IPT proposes a prompt tuning framework that fuses Hyperspectral (HSI) and LiDAR/SAR data into a single image to generate spectral-spatial prompt matrices. These matrices guide the bidirectional interactive alignment between CLIP's vision and text prompts. By tuning only 0.76% of CLIP's parameters, it transfers the natural-image pre-trained model to multisource remote sensing classification, achieving OA gains of 1.38%/2.27%/1.38% over SOTA on Houston, MUUFL, and Augsburg datasets respectively.

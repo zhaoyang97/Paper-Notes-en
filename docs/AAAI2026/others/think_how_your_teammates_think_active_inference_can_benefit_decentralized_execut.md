@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: b3958c07276f930d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think How Your Teammates Think: Active Inference Can Benefit Decentralized Execution
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18761](https://arxiv.org/abs/2511.18761)  
 **Area**: LLM Evaluation
-**Keywords**: Multi-agent cooperation, active inference, teammate modeling, communication-free framework, decentralized execution
+**Keywords**: Multi-agent cooperation, active inference, teammate modeling, communication-free framework, decentralized execution  
+**Web**: [https://en.papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/](https://en.papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/)  
 
 ## TL;DR
 

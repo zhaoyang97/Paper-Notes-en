@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d92b6b8450683b92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIMIC-Bench: Exploring the User-Like Thinking and Mimicking Capabilities of Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d92b6b8450683b92
 **Code**: To be released (MIMIC-Data / MIMIC-Bench / MIMIC-Chat released post-publication)  
 **Area**: Multimodal Video Understanding / Human-aligned MLLM Benchmark  
 **Keywords**: Multimodal Large Language Models, Video Understanding, User Generated Content, Comment Mimicking, Human Alignment, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/](https://en.papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/)  
 
 ## TL;DR
 This paper crawls 150K+ user videos from real social platforms to construct MIMIC-Data, selects 4,000 high-interaction videos for MIMIC-Bench, and shifts MLLM evaluation from "what happens in the video" to "how humans think and comment." It also trains MIMIC-Chat, which can generate realistic human-like comments.

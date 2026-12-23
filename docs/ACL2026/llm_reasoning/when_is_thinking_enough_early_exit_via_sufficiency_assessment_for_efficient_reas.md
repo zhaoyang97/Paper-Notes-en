@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a5032b75907600e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/when_is_thinking_enough_early_exit_via_sufficiency_assessment_for_efficient_reas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/when_is_thinking_enough_early_exit_via_sufficiency_assessment_for_efficient_reas/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Is Thinking Enough? Early Exit via Sufficiency Assessment for Efficient Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.06787](https://arxiv.org/abs/2604.06787)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning efficiency, Early exit strategies, Overthinking, Metacognition, Chain-of-Thought
+**Keywords**: Reasoning efficiency, Early exit strategies, Overthinking, Metacognition, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/when_is_thinking_enough_early_exit_via_sufficiency_assessment_for_efficient_reas/](https://en.papernotes.org/ACL2026/llm_reasoning/when_is_thinking_enough_early_exit_via_sufficiency_assessment_for_efficient_reas/)  
 
 ## TL;DR
 

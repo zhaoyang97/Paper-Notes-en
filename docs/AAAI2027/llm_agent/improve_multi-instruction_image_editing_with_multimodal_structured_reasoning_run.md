@@ -12,12 +12,16 @@ tags:
 content_hash: ea1d6a5db52fef6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improve Multi-Instruction Image Editing with Multimodal Structured Reasoning Runtime Control
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2603.16967](https://arxiv.org/abs/2603.16967)  
 **Area**: LLM Agent  
 **Keywords**: multi-instruction image editing, agent runtime, structured reasoning, state backtracking, visual evaluation  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/](https://en.papernotes.org/AAAI2027/llm_agent/improve_multi-instruction_image_editing_with_multimodal_structured_reasoning_run/)  
 
 ## TL;DR
 

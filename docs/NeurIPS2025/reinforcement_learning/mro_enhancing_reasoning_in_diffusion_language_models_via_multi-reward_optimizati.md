@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 725592b48f0a06f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mro_enhancing_reasoning_in_diffusion_language_models_via_multi-reward_optimizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mro_enhancing_reasoning_in_diffusion_language_models_via_multi-reward_optimizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # MRO: Enhancing Reasoning in Diffusion Language Models via Multi-Reward Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21473](https://arxiv.org/abs/2510.21473)  
 **Code**: N/A  
 **Area**: Image Restoration
-**Keywords**: Diffusion language models, multi-reward optimization, token correlation, reinforcement learning, SGRO
+**Keywords**: Diffusion language models, multi-reward optimization, token correlation, reinforcement learning, SGRO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mro_enhancing_reasoning_in_diffusion_language_models_via_multi-reward_optimizati/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mro_enhancing_reasoning_in_diffusion_language_models_via_multi-reward_optimizati/)  
 
 ## TL;DR
 

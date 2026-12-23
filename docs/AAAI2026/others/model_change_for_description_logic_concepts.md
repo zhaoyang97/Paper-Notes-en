@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6cac910fdffc2888
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Change for Description Logic Concepts
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.05562](https://arxiv.org/abs/2603.05562)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Description Logic, Model Change, Belief Revision, EL/ALC, Satisfiability
+**Keywords**: Description Logic, Model Change, Belief Revision, EL/ALC, Satisfiability  
+**Web**: [https://en.papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/](https://en.papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/)  
 
 ## TL;DR
 This paper studies the problem of modifying description logic concepts in response to new model evidence represented as pointed interpretations. It defines three operations — eviction, reception, and revision — and establishes positive and negative compatibility results for the EL and ALC description logics.

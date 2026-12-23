@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 0b4661227350d397
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Hop Reasoning for Question Answering with Hyperbolic Representations
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 0b4661227350d397
 - **Code**: Closed-source (uses open-source [2WikiMultiHop evaluation code](https://github.com/Alab-NII/2wikimultihop) and Poincaré layer implementation)
 - **Area**: NLP Understanding / Multi-Hop Reasoning / Hyperbolic Representation Learning
 - **Keywords**: Multi-Hop Reasoning, Hyperbolic Space, Poincaré Ball, Knowledge Graphs, Question Answering, Curvature Initialization
+- **Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/](https://en.papernotes.org/ACL2025/llm_reasoning/multi-hop_reasoning_for_question_answering_with_hyperbolic_representations/)
 
 ## TL;DR
 

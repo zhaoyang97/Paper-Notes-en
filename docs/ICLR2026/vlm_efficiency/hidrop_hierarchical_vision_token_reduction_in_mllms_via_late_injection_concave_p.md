@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c01d890a0831ba29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiDrop: Hierarchical Vision Token Reduction in MLLMs via Late Injection, Concave Pyramid Pruning, and Early Exit
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c01d890a0831ba29
 **Code**: [https://github.com/EIT-NLP/HiDrop](https://github.com/EIT-NLP/HiDrop)  
 **Area**: Multimodal VLM  
 **Keywords**: Vision token compression, MLLM acceleration, progressive pruning, Late Injection, diffused attention  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p/](https://en.papernotes.org/ICLR2026/vlm_efficiency/hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p/)  
 
 ## TL;DR
 

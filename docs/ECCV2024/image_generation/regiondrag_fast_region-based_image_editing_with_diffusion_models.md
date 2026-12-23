@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b171e2567834bcb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/regiondrag_fast_region-based_image_editing_with_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/regiondrag_fast_region-based_image_editing_with_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegionDrag: Fast Region-Based Image Editing with Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.18247](https://arxiv.org/abs/2407.18247)  
 **Code**: Yes (Project Page)  
 **Area**: Image Generation  
-**Keywords**: Region-based drag editing, Diffusion models, Image editing, Attention swapping, Fast editing
+**Keywords**: Region-based drag editing, Diffusion models, Image editing, Attention swapping, Fast editing  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/regiondrag_fast_region-based_image_editing_with_diffusion_models/](https://en.papernotes.org/ECCV2024/image_generation/regiondrag_fast_region-based_image_editing_with_diffusion_models/)  
 
 ## TL;DR
 

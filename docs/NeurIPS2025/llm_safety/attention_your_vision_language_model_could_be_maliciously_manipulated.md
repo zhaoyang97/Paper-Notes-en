@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbcbc0650457d7c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/attention_your_vision_language_model_could_be_maliciously_manipulated/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/attention_your_vision_language_model_could_be_maliciously_manipulated/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention! Your Vision Language Model Could Be Maliciously Manipulated
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19911](https://arxiv.org/abs/2505.19911)  
 **Code**: [GitHub](https://github.com/Trustworthy-AI-Group/VMA)  
 **Area**: Multimodal VLM
-**Keywords**: Vision-Language Models, Adversarial Examples, VMA Attack, Jailbreaking, Watermarking
+**Keywords**: Vision-Language Models, Adversarial Examples, VMA Attack, Jailbreaking, Watermarking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/attention_your_vision_language_model_could_be_maliciously_manipulated/](https://en.papernotes.org/NeurIPS2025/llm_safety/attention_your_vision_language_model_could_be_maliciously_manipulated/)  
 
 ## TL;DR
 

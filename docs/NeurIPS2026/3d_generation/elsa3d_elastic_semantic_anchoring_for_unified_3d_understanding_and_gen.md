@@ -14,6 +14,9 @@ date: "2026-11-01"
 content_hash: ad6a74b7e52537b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELSA3D: Elastic Semantic Anchoring for Unified 3D Understanding and Generation
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: ad6a74b7e52537b4
 **Code**: [https://plan-lab.github.io/elsa3D](https://plan-lab.github.io/elsa3D)  
 **Area**: 3D Generation & Editing  
 **Keywords**: Unified 3D Models, Elastic Semantic Anchoring, Octree VQ-VAE, Adaptive Routing, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen/](https://en.papernotes.org/NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen/)  
 
 ## TL;DR
 

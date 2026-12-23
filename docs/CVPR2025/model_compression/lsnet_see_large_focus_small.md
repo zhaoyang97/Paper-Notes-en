@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8de1873935d2c64d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/lsnet_see_large_focus_small/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/lsnet_see_large_focus_small/) for clean math rendering, diagrams, and cross-venue search.
+
 # LSNet: See Large, Focus Small
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23135](https://arxiv.org/abs/2503.23135)  
 **Code**: [https://github.com/jameslahm/lsnet](https://github.com/jameslahm/lsnet)  
 **Area**: Model Compression  
-**Keywords**: lightweight network, LS convolution, large kernel, dynamic convolution, heteroscale vision, token mixing
+**Keywords**: lightweight network, LS convolution, large kernel, dynamic convolution, heteroscale vision, token mixing  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/lsnet_see_large_focus_small/](https://en.papernotes.org/CVPR2025/model_compression/lsnet_see_large_focus_small/)  
 
 ## TL;DR
 

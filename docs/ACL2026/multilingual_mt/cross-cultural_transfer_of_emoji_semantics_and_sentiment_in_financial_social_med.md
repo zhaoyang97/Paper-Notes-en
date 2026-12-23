@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c18aa92b6f8bd0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Cultural Transfer of Emoji Semantics and Sentiment in Financial Social Media
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.09414](https://arxiv.org/abs/2605.09414)  
 **Code**: None  
 **Area**: NLP / Multilingual / Financial Sentiment Analysis  
-**Keywords**: emoji semantics, cross-lingual transfer, financial social media, zero-shot sentiment analysis, cross-platform generalization
+**Keywords**: emoji semantics, cross-lingual transfer, financial social media, zero-shot sentiment analysis, cross-platform generalization  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/](https://en.papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/)  
 
 ## TL;DR
 By systematically comparing emoji frequency, semantics, and sentiment polarity across 100 million financial microblogs in 4 languages, 2 platforms, and 2 asset classes, this study finds that while emoji frequency varies significantly across languages/platforms, their semantics and polarity remain highly stable. Consequently, in zero-shot sentiment transfer, incorporating emojis into text consistently reduces the cross-platform transfer gap from as high as 21% to nearly 0%.

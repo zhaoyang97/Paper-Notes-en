@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c65fa07833278fce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention, Please! Revisiting Attentive Probing Through the Lens of Efficiency
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PXo0gtT7Al](https://openreview.net/forum?id=PXo0gtT7Al)  
 **Code**: https://vrg.fel.cvut.cz/ep/ (Project Page)  
 **Area**: Self-Supervised / Representation Learning Evaluation  
-**Keywords**: Attentive Probing, Representation Evaluation, Multi-Query Cross-Attention, Parameter Efficient, Frozen Backbone
+**Keywords**: Attentive Probing, Representation Evaluation, Multi-Query Cross-Attention, Parameter Efficient, Frozen Backbone  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/](https://en.papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/)  
 
 ## TL;DR
 Addressing the common parameter bloat in "attentive probing"—an increasingly popular evaluation protocol for frozen representations—this paper first unifies existing methods into a single framework. By leveraging the **mathematical equivalence** between Multi-Head Cross-Attention (MHCA) and Multi-Query Cross-Attention (MQCA), it removes redundant projection matrices to propose the extremely lightweight Efficient Probing (EP). On ImageNet-1K, EP achieves 75.6% accuracy for MAE ViT-B using less than 1.4M parameters (compared to 67.7% for linear probing) and consistently outperforms linear probing and existing attentive probes across diverse pre-training paradigms.

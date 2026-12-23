@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a47d601801a37ccc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlignPose: Generalizable 6D Pose Estimation via Multi-view Feature-metric Alignment
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.20538](https://arxiv.org/abs/2512.20538)  
 **Code**: https://mikestikova.github.io/alignpose/ (Project Page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Multi-view Pose Estimation, Feature-metric Refinement, Training-free Generalization, Industrial Inspection, BOP Benchmark
+**Keywords**: Multi-view Pose Estimation, Feature-metric Refinement, Training-free Generalization, Industrial Inspection, BOP Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/](https://en.papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/)  
 
 ## TL;DR
 AlignPose aggregates single-view object pose candidates from multiple calibrated RGB views into a single candidate using 3D NMS. It then employs a multi-view feature-metric refinement that simultaneously minimizes the discrepancy between online rendered features and observed image features across all views to solve for a globally consistent world-coordinate pose. The entire process requires no object-specific training or symmetry annotations and outperforms existing methods by over 14% on industrial datasets containing textureless, reflective, and transparent objects.

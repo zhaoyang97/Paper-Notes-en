@@ -12,12 +12,16 @@ tags:
 content_hash: 15d5a583c3fabc91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_efficiency/register_tokens_as_content-independent_references_for_visual_token_compression_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_efficiency/register_tokens_as_content-independent_references_for_visual_token_compression_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.08889](https://arxiv.org/abs/2612.08889)  
 **Area**: Multimodal Efficiency  
 **Keywords**: visual token compression, register tokens, per-token gating, adaptive budget  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_efficiency/register_tokens_as_content-independent_references_for_visual_token_compression_i/](https://en.papernotes.org/AAAI2027/vlm_efficiency/register_tokens_as_content-independent_references_for_visual_token_compression_i/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ff6c722f4ddef5e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/mastering_collaborative_multi-modal_data_selection_a_focus_on_informativeness_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/mastering_collaborative_multi-modal_data_selection_a_focus_on_informativeness_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mastering Collaborative Multi-modal Data Selection: A Focus on Informativeness, Uniqueness, and Representativeness
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.06293](https://arxiv.org/abs/2412.06293)  
 **Code**: Available (URL provided in the paper)  
 **Area**: Multimodal VLM
-**Keywords**: Data selection, instruction tuning, multimodal large language models, informativeness, uniqueness, representativeness
+**Keywords**: Data selection, instruction tuning, multimodal large language models, informativeness, uniqueness, representativeness  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/mastering_collaborative_multi-modal_data_selection_a_focus_on_informativeness_un/](https://en.papernotes.org/ICCV2025/multimodal_vlm/mastering_collaborative_multi-modal_data_selection_a_focus_on_informativeness_un/)  
 
 ## TL;DR
 

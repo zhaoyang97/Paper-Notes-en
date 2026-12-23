@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f70d982e1dc1d366
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/finpercep_rm_a_fine_grained_reward_model_and_co_evolutionary_curriculum_for_rl_ba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/finpercep_rm_a_fine_grained_reward_model_and_co_evolutionary_curriculum_for_rl_ba/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinPercep-RM: A Fine-grained Reward Model and Co-evolutionary Curriculum for RL-based Real-world Super-Resolution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.22647](https://arxiv.org/abs/2512.22647)  
 **Code**: [https://github.com/lyd-2022/FinPercep-RM](https://github.com/lyd-2022/FinPercep-RM)  
 **Area**: Image Restoration / Super-Resolution  
-**Keywords**: Image Super-Resolution, Reward Model, RLHF, Fine-grained Quality Assessment, Curriculum Learning
+**Keywords**: Image Super-Resolution, Reward Model, RLHF, Fine-grained Quality Assessment, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/finpercep_rm_a_fine_grained_reward_model_and_co_evolutionary_curriculum_for_rl_ba/](https://en.papernotes.org/CVPR2026/image_restoration/finpercep_rm_a_fine_grained_reward_model_and_co_evolutionary_curriculum_for_rl_ba/)  
 
 ## TL;DR
 

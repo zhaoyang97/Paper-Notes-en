@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 627f879b5241ba1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models Grow Less Humanlike beyond Phase Transition
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.18802](https://arxiv.org/abs/2502.18802)  
 **Code**: None  
 **Area**: LLM NLP / Cognitive Science  
-**Keywords**: Pre-training phase transition, psychometric predictive power, attention heads, human reading behavior, LM cognitive alignment
+**Keywords**: Pre-training phase transition, psychometric predictive power, attention heads, human reading behavior, LM cognitive alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/](https://en.papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/)  
 
 ## TL;DR
 

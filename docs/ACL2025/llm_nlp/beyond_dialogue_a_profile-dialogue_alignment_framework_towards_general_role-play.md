@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c91be9af0a0d6787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Dialogue: A Profile-Dialogue Alignment Framework Towards General Role-Playing Language Model
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.10903](https://arxiv.org/abs/2408.10903)  
 **Code**: [github.com/yuyouyu32/BeyondDialogue](https://github.com/yuyouyu32/BeyondDialogue)  
 **Area**: LLM/NLP  
-**Keywords**: Role-Playing, Profile-Dialogue Alignment, Fine-grained Alignment, Multi-task Training, Automated Evaluation
+**Keywords**: Role-Playing, Profile-Dialogue Alignment, Fine-grained Alignment, Multi-task Training, Automated Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/](https://en.papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/)  
 
 ## TL;DR
 

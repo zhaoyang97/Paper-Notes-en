@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b9c01f43a7f7fec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/logiconbench_benchmarking_logical_consistencies_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/logiconbench_benchmarking_logical_consistencies_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # LogiConBench: Benchmarking Logical Consistencies of LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ULEHJkolxB](https://openreview.net/forum?id=ULEHJkolxB)  
 **Code**: https://github.com/Bellafc/LogiConBench.git  
 **Area**: LLM Evaluation / Logical Reasoning / Benchmark  
-**Keywords**: Logical Consistency, Automated Data Generation, Logical Graph, Reasoning Path, Enumeration Task
+**Keywords**: Logical Consistency, Automated Data Generation, Logical Graph, Reasoning Path, Enumeration Task  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/logiconbench_benchmarking_logical_consistencies_of_llms/](https://en.papernotes.org/ICLR2026/llm_evaluation/logiconbench_benchmarking_logical_consistencies_of_llms/)  
 
 ## TL;DR
 LogiConBench utilizes a pipeline of "automated logical graph generation → proposition sampling and truth value propagation along reasoning paths → translation to natural language" to construct an infinitely scalable, depth-controllable logical consistency evaluation set of 280K samples with explicit reasoning paths. By designing three categories of tasks — discrimination, enumeration, and generation — the study reveals a critical weakness in frontier LLMs, with the highest exact accuracy on enumeration tasks reaching only 34%.

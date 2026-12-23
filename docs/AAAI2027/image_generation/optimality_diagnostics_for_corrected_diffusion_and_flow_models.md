@@ -12,12 +12,16 @@ tags:
 content_hash: 4baa39c3dcca96f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_generation/optimality_diagnostics_for_corrected_diffusion_and_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_generation/optimality_diagnostics_for_corrected_diffusion_and_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimality Diagnostics for Corrected Diffusion and Flow Models
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.07068](https://arxiv.org/abs/2612.07068)  
 **Area**: Image Generation  
 **Keywords**: diffusion model, flow matching, Schrödinger bridge, path diagnostics, action duality  
+**Web**: [https://en.papernotes.org/AAAI2027/image_generation/optimality_diagnostics_for_corrected_diffusion_and_flow_models/](https://en.papernotes.org/AAAI2027/image_generation/optimality_diagnostics_for_corrected_diffusion_and_flow_models/)  
 
 ## TL;DR
 

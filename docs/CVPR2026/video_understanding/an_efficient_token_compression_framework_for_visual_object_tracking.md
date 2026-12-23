@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fa4d92f475394aa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Efficient Token Compression Framework for Visual Object Tracking
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fa4d92f475394aa2
 **Code**: https://github.com/PJD-WJ/ETCTrack  
 **Area**: Video Understanding  
 **Keywords**: Visual Object Tracking, Token Compression, Multi-frame Template, Spatiotemporal Redundancy, Attention Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/)  
 
 ## TL;DR
 To address the visual token explosion and redundancy in multi-frame template tracking, ETCTrack utilizes a learnable Adaptive Token Compressor (ATC) to compress historical template frames into a refined subset. This is followed by a Hierarchical Interaction Block (HIBlock) for deep interaction with the search region. It sets new state-of-the-art accuracy across 7 benchmarks while reducing computation (template tokens reduced by 60%, MACs reduced by 21.4%, with only a 0.4% drop in accuracy).

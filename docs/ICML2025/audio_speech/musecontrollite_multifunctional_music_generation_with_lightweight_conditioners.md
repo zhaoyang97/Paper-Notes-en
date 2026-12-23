@@ -15,7 +15,12 @@ date: 2026-05-08
 content_hash: 97e6daf4ebbbe485
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuseControlLite: Multifunctional Music Generation with Lightweight Conditioners
+
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/](https://en.papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/)  
 
 ---
 

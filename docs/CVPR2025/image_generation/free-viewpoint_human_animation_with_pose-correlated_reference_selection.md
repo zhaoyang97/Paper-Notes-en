@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1c1b1a206cec714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free-viewpoint Human Animation with Pose-correlated Reference Selection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.17290](https://arxiv.org/abs/2412.17290)  
 **Code**: None (Project page provided, dataset to be released)  
 **Area**: Diffusion Models / Image Generation / Video Generation  
-**Keywords**: Free-viewpoint Human Animation, Multi-reference Images, Pose Correlation, Adaptive Reference Selection, Diffusion Models
+**Keywords**: Free-viewpoint Human Animation, Multi-reference Images, Pose Correlation, Adaptive Reference Selection, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/](https://en.papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/)  
 
 ## TL;DR
 Proposes a pose-correlated reference selection diffusion network that computes target-reference pose correlation maps via a pose-correlation module to adaptively select the most relevant reference features. It supports high-quality human animation generation under dramatic viewpoint changes (including camera zoom) and introduces the MSTed multi-camera TED video dataset.

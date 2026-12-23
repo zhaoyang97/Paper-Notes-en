@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4e59cfbefb549a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stratagem: Learning Transferable Reasoning via Trajectory-Modulated Game Self-Play
 
 **Conference**: ACL2026  
 **arXiv**: [2604.17696](https://arxiv.org/abs/2604.17696)  
 **Code**: https://github.com/ydyyyy/Stratagem  
 **Area**: Code Intelligence / LLM Reasoning / Self-play RL  
-**Keywords**: self-play, transferable reasoning, trajectory advantage modulation, mathematical reasoning, code generation
+**Keywords**: self-play, transferable reasoning, trajectory advantage modulation, mathematical reasoning, code generation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/](https://en.papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/)  
 
 ## TL;DR
 Instead of reinforcing models based solely on win/loss outcomes in text-style game self-play, Stratagem modulates the advantage signal using "abstract transferability" and "reasoning evolution." This ensures that policies learned from games transfer effectively to mathematics, general reasoning, and code generation tasks.

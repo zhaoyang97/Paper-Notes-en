@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 72cdc5316a563dd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # TestBED: An Open-Source Toolkit for Bayesian Experimental Design
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.06633](https://arxiv.org/abs/2611.06633)  
 **Code**: [https://github.com/testbed-benchmark/testbed](https://github.com/testbed-benchmark/testbed)  
 **Area**: Optimization & Theory  
-**Keywords**: Bayesian Experimental Design, Open-Source Toolkit, Amortized Policy Learning, Expected Information Gain, Benchmarking
+**Keywords**: Bayesian Experimental Design, Open-Source Toolkit, Amortized Policy Learning, Expected Information Gain, Benchmarking  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/](https://en.papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/)  
 
 ## TL;DR
 TestBED is a modular, PyTorch-based open-source toolkit for Bayesian experimental design (BED) that decouples tasks, designers, objectives, and optimization algorithms to unify contemporary methods and enable a large-scale controlled benchmark across eight tasks, showing that implementation choices such as time embeddings and estimator accuracy often matter as much as the method itself.

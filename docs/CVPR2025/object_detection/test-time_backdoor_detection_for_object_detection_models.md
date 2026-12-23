@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c58c58fd3dd06f73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Backdoor Detection for Object Detection Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15293](https://arxiv.org/abs/2503.15293)  
 **Code**: None  
 **Area**: Object Detection / AI Security  
-**Keywords**: Backdoor Attack Detection, Object Detection, Test-Time Defense, Transformation Consistency, Black-Box Detection
+**Keywords**: Backdoor Attack Detection, Object Detection, Test-Time Defense, Transformation Consistency, Black-Box Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/](https://en.papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/)  
 
 ## TL;DR
 TRACE (TRAnsformation Consistency Evaluation) proposes the first test-time backdoor sample detection method for object detection models. Based on two key observations—that poisoned samples yield more consistent detection results across different backgrounds, and clean samples are more consistent under different focus information—it detects poisoned samples by calculating the variance of object confidence after applying transformations to the foreground and background, achieving black-box general-purpose detection and improving AUROC by 30% compared to the SOTA.

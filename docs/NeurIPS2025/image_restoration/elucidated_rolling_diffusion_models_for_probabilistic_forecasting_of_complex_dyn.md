@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08fdb6692d60ff94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/elucidated_rolling_diffusion_models_for_probabilistic_forecasting_of_complex_dyn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/elucidated_rolling_diffusion_models_for_probabilistic_forecasting_of_complex_dyn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elucidated Rolling Diffusion Models for Probabilistic Forecasting of Complex Dynamics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.20024](https://arxiv.org/abs/2506.20024)  
 **Code**: [NVlabs/ERDM](https://github.com/NVlabs/ERDM)  
 **Area**: Image Generation
-**Keywords**: rolling diffusion, EDM, probabilistic forecasting, weather prediction, Navier-Stokes
+**Keywords**: rolling diffusion, EDM, probabilistic forecasting, weather prediction, Navier-Stokes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/elucidated_rolling_diffusion_models_for_probabilistic_forecasting_of_complex_dyn/](https://en.papernotes.org/NeurIPS2025/image_restoration/elucidated_rolling_diffusion_models_for_probabilistic_forecasting_of_complex_dyn/)  
 
 ## TL;DR
 

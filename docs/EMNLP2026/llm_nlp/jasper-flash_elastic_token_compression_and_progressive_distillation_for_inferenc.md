@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: db80472c35151a69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jasper-Flash: Elastic Token Compression and Progressive Distillation for Inference-Scalable Text Embedding Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1125/)  
 **Code**: [https://huggingface.co/infgrad/Jasper-Token-Compression-600M](https://huggingface.co/infgrad/Jasper-Token-Compression-600M)  
 **Area**: LLM/NLP  
-**Keywords**: text embedding models, elastic token compression, progressive distillation, multi-teacher distillation, inference acceleration
+**Keywords**: text embedding models, elastic token compression, progressive distillation, multi-teacher distillation, inference acceleration  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/](https://en.papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/)  
 
 ## TL;DR
 Jasper-Flash proposes an inference-scalable text embedding framework integrating Elastic Token Compression (ETC) and Compression-Adaptive Progressive Distillation (CAPD), enabling dynamic sequence reduction on the fly; its 600M model slashes 1024-token encoding latency from 24.24 ms to 4.48 ms (a 5.4x speedup) while achieving an MTEB score of 74.75, outperforming substantially larger 4B models.

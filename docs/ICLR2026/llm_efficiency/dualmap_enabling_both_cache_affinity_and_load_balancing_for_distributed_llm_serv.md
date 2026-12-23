@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24dbb8e4f52d32ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/dualmap_enabling_both_cache_affinity_and_load_balancing_for_distributed_llm_serv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/dualmap_enabling_both_cache_affinity_and_load_balancing_for_distributed_llm_serv/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualMap: Enabling Both Cache Affinity and Load Balancing for Distributed LLM Serving
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zCadrJ32Xn](https://openreview.net/forum?id=zCadrJ32Xn)  
 **Code**: https://github.com/ASISys/DualMap  
 **Area**: LLM Serving / Distributed Scheduling / KV Caching  
-**Keywords**: Prefix Caching, Cache Affinity, Load Balancing, Dual-Hash Mapping, Power of Two Choices
+**Keywords**: Prefix Caching, Cache Affinity, Load Balancing, Dual-Hash Mapping, Power of Two Choices  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/dualmap_enabling_both_cache_affinity_and_load_balancing_for_distributed_llm_serv/](https://en.papernotes.org/ICLR2026/llm_efficiency/dualmap_enabling_both_cache_affinity_and_load_balancing_for_distributed_llm_serv/)  
 
 ## TL;DR
 DualMap utilizes two independent hash functions to map each request to two candidate instances and selects the optimal one based on system status. By leveraging the "power of two choices" principle, it **simultaneously achieves cache affinity and load balancing** within a single scheduling framework, increasing effective request capacity by up to 2.25× under the same TTFT SLO.

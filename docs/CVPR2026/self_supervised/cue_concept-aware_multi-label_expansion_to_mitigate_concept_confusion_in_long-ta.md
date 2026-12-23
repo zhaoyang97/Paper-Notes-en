@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86ab9e8293e938e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/) for clean math rendering, diagrams, and cross-venue search.
+
 # CUE: Concept-Aware Multi-Label Expansion to Mitigate Concept Confusion in Long-Tailed Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01309](https://arxiv.org/abs/2605.01309)  
 **Code**: https://github.com/zhangruichi/CUE (Available)  
 **Area**: Long-Tailed Learning / Foundation Model Fine-tuning / Representation Learning  
-**Keywords**: Long-tailed distribution, concept confusion, multi-label expansion, CLIP zero-shot, LLM semantic neighbors
+**Keywords**: Long-tailed distribution, concept confusion, multi-label expansion, CLIP zero-shot, LLM semantic neighbors  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/](https://en.papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/)  
 
 ## TL;DR
 Addressing "concept confusion" (where tail samples are misclassified into semantically related classes) during foundation model fine-tuning for long-tailed recognition, CUE provides instance-level semantic cues via zero-shot CLIP and class-level cues via LLMs. By supervising these related classes as positive labels using two Binary Logit-Adjustment (BLA) auxiliary losses, CUE preserves the inter-class relationships learned during pre-training, yielding significant gains for tail classes across four long-tailed benchmarks.

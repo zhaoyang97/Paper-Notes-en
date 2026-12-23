@@ -12,13 +12,18 @@ tags:
 date: 2026-12-19
 content_hash: 430a6cc505582893
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning with Neural Cellular Automata
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36126](https://arxiv.org/abs/2609.36126)  
 **OpenReview**: [https://openreview.net/forum?id=WW3DRigdv3](https://openreview.net/forum?id=WW3DRigdv3)  
 **Area**: Others  
-**Keywords**: Neural Cellular Automata, Visual Reasoning, Test-Time Scaling, Self-Organizing Systems, Adaptive Compute
+**Keywords**: Neural Cellular Automata, Visual Reasoning, Test-Time Scaling, Self-Organizing Systems, Adaptive Compute  
+**Web**: [https://en.papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/](https://en.papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/)  
 
 ## TL;DR
 This paper demonstrates that strictly local, asynchronously updated Neural Cellular Automata (NCAs) can solve complex multi-step visual reasoning tasks—including large mazes, extreme Sudoku, ARC-AGI-1, and raw pixel-space Visual Sudoku—while achieving strong out-of-distribution generalization and self-repair through sample replay, stochastic perturbations, and three-axis test-time compute scaling.

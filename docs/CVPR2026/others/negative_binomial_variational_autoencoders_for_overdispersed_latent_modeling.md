@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f3624f0e2d07b77a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Negative Binomial Variational Autoencoders for Overdispersed Latent Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Negative_Binomial_Variational_Autoencoders_for_Overdispersed_Latent_Modeling_CVPR_2026_paper.html)  
 **Code**: https://github.com/co234/NegBio-VAE  
 **Area**: Probabilistic Generative Modeling / VAE  
-**Keywords**: Negative Binomial Distribution, Discrete Latent Variables, Overdispersion, VAE, Reparameterization Sampling
+**Keywords**: Negative Binomial Distribution, Discrete Latent Variables, Overdispersion, VAE, Reparameterization Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/](https://en.papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/)  
 
 ## TL;DR
 The Poisson distribution of discrete latent spike variables in VAE is replaced with a Negative Binomial distribution. By introducing a dispersion parameter, the model allows the variance to exceed the mean, capturing the "overdispersion" of real neural spikes. The framework includes a trainable KL estimation and reparameterization sampling, achieving reconstruction and generation quality superior to single-layer VAE baselines across four datasets.

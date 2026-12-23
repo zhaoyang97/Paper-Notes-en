@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 866734eed532cb6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/star-kvqa_structured_reasoning_traces_for_implicit-knowledge_visual_question_ans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/star-kvqa_structured_reasoning_traces_for_implicit-knowledge_visual_question_ans/) for clean math rendering, diagrams, and cross-venue search.
+
 # StaR-KVQA: Structured Reasoning Traces for Implicit-Knowledge Visual Question Answering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_StaR-KVQA_Structured_Reasoning_Traces_for_Implicit_Knowledge_Visual_Question_Answering_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Knowledge-based Visual Question Answering, Implicit Knowledge, Structured Reasoning Traces, Relational Paths, Self-distillation
+**Keywords**: Knowledge-based Visual Question Answering, Implicit Knowledge, Structured Reasoning Traces, Relational Paths, Self-distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/star-kvqa_structured_reasoning_traces_for_implicit-knowledge_visual_question_ans/](https://en.papernotes.org/CVPR2026/vlm_reasoning/star-kvqa_structured_reasoning_traces_for_implicit-knowledge_visual_question_ans/)  
 
 ## TL;DR
 StaR-KVQA utilizes a single open-source MLLM to autonomously generate "dual-path symbolic relational paths + path-anchored natural language explanations" as structured reasoning traces. It replaces answer-only supervised fine-tuning (SFT) with structure-aware self-distillation (supervising "reasoning trace + answer"). Without any external retrieval, it improves OK-VQA accuracy by +11.3% over the strongest baseline while providing auditable intermediate reasoning.

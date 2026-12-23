@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 257d358b647e1975
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Instruction-Based Video Editing with a High-Quality Synthetic Dataset
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_Scaling_Instruction-Based_Video_Editing_with_a_High-Quality_Synthetic_Dataset_CVPR_2026_paper.html)  
 **Code**: To be confirmed (the paper claims data/models/code are open-sourced on the project page)  
 **Area**: Video Generation / Instruction-based Video Editing / Synthetic Datasets  
-**Keywords**: Instruction-based video editing, synthetic data, in-context video generation, modality curriculum learning, VLM filtering
+**Keywords**: Instruction-based video editing, synthetic data, in-context video generation, modality curriculum learning, VLM filtering  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/](https://en.papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/)  
 
 ## TL;DR
 This paper proposes a data synthesis framework named **Ditto**, which drives an in-context video generator using "image editing priors + depth video" combined with distillation acceleration and VLM agent auto-quality control. Consuming 12k GPU-days, it constructs a million-scale instruction video editing dataset, **Ditto-1M**. It then utilizes "modality curriculum learning" to train **Editto**, a model capable of editing videos solely based on text instructions, refreshing the SOTA in instruction-based video editing across both automatic metrics and human evaluations.

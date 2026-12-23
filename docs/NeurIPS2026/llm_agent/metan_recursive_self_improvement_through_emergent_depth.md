@@ -15,6 +15,9 @@ tags:
 - cross-task transfer
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self_improvement_through_emergent_depth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self_improvement_through_emergent_depth/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaN: Recursive Self-Improvement through Emergent Depth
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ tags:
 **Code**: [https://github.com/minnesotanlp/meta-n](https://github.com/minnesotanlp/meta-n)  
 **Area**: LLM Agent  
 **Keywords**: recursive self-improvement, meta-reasoning, emergent depth, evolutionary archive search, cross-task transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self_improvement_through_emergent_depth/](https://en.papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self_improvement_through_emergent_depth/)  
 
 ## TL;DR
 

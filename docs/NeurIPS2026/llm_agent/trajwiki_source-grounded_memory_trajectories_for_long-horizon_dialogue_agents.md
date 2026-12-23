@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: fc6fce1e50c7c781
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_dialogue_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_dialogue_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrajWiki: Source-Grounded Memory Trajectories for Long-Horizon Dialogue Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.00967](https://arxiv.org/abs/2608.00967)  
 **Code**: [https://github.com/TrajWiki/TrajWiki](https://github.com/TrajWiki/TrajWiki)  
 **Area**: LLM Agent  
-**Keywords**: Long-term Dialogue Memory, Memory Trajectories, Provenance Tracking, Hierarchical Retrieval, Claim-Level Evolution
+**Keywords**: Long-term Dialogue Memory, Memory Trajectories, Provenance Tracking, Hierarchical Retrieval, Claim-Level Evolution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_dialogue_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_dialogue_agents/)  
 
 ## TL;DR
 To overcome state-overwriting, fragmented retrieval, and untraceable evidence in long-horizon dialogue agents, TrajWiki represents memory via immutable episodic snapshots with claim-level edit operations and introduces a persistent Memory Wiki layer for hierarchical, evidence-grounded answer generation.

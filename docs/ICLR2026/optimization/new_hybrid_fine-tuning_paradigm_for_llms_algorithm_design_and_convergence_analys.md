@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: fd5172d459c50667
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/) for clean math rendering, diagrams, and cross-venue search.
+
 # New Hybrid Fine-Tuning Paradigm for LLMs: Algorithm Design and Convergence Analysis Framework
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: fd5172d459c50667
 **Code**: TBD  
 **Area**: Optimization Theory / LLM Fine-Tuning  
 **Keywords**: Hybrid Fine-Tuning, Zeroth-Order Optimization, First-Order Optimization, PEFT, Generalized Smoothness, Random Reshuffling SGD, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/](https://en.papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/)  
 
 ## TL;DR
 Ours proposes a "Hybrid Fine-Tuning" paradigm that updates the massive base LLM using zeroth-order optimization and lightweight PEFT modules using first-order gradients. A "Mixed Smoothness Condition" is introduced to address the vast disparity in parameter smoothness, providing the first optimal convergence guarantee for Random Reshuffling SGD under generalized smoothness with multiple learning rates.

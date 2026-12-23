@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 301644528a7e590f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/establishing_a_scale_for_kullback-leibler_divergence_in_language_models_across_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/establishing_a_scale_for_kullback-leibler_divergence_in_language_models_across_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Establishing a Scale for Kullback–Leibler Divergence in Language Models Across Various Settings
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2505.15353](https://arxiv.org/abs/2505.15353)  
 **Code**: [GitHub](https://github.com/shimo-lab/modelmap)  
 **Area**: Model Analysis / Training Dynamics  
-**Keywords**: KL Divergence, Language Models, Pre-training Trajectory, Log-likelihood Vectors, Anomalous Diffusion
+**Keywords**: KL Divergence, Language Models, Pre-training Trajectory, Log-likelihood Vectors, Anomalous Diffusion  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/establishing_a_scale_for_kullback-leibler_divergence_in_language_models_across_v/](https://en.papernotes.org/ACL2026/model_compression/establishing_a_scale_for_kullback-leibler_divergence_in_language_models_across_v/)  
 
 ## TL;DR
 

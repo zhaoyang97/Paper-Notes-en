@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5999628066f953fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feel-Good Thompson Sampling for Contextual Bandits: a Markov Chain Monte Carlo Showdown
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.15290](https://arxiv.org/abs/2507.15290)  
 **Code**: [GitHub](https://github.com/SarahLiaw/ctx-bandits-mcmc-showdown)  
 **Area**: Reinforcement Learning
-**Keywords**: Thompson Sampling, Contextual Bandits, MCMC, Exploration-Exploitation, Posterior Sampling
+**Keywords**: Thompson Sampling, Contextual Bandits, MCMC, Exploration-Exploitation, Posterior Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/)  
 
 ## TL;DR
 This paper presents the first systematic empirical evaluation of Feel-Good Thompson Sampling (FG-TS) and its smoothed variant SFG-TS under approximate posteriors, spanning linear, logistic, and neural contextual bandit settings across fourteen benchmarks. The study finds that FG-TS outperforms standard TS when exact posteriors are available (linear/logistic), but degrades in neural bandits, revealing a critical trade-off between optimistic bias and sampling noise.

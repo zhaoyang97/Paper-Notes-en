@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d092ec891e028256
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tri-Bench: Stress-Testing VLM Reliability on Spatial Reasoning under Camera Tilt and Object Interference
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.08860](https://arxiv.org/abs/2512.08860)  
 **Code**: [https://github.com/Amiton7/Tri-Bench](https://github.com/Amiton7/Tri-Bench)  
 **Area**: Multimodal VLM
-**Keywords**: Spatial reasoning benchmark, geometric reasoning, camera pose robustness, majority-class bias, VLM reliability
+**Keywords**: Spatial reasoning benchmark, geometric reasoning, camera pose robustness, majority-class bias, VLM reliability  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/](https://en.papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/)  
 
 ## TL;DR
 Tri-Bench is a compact benchmark comprising 400 real-world photographs of triangles. By systematically controlling two factors — camera pose (planar vs. tilted) and object interference — it evaluates the spatial geometric reasoning capabilities of four leading VLMs. The results reveal that models default to 2D image-plane cues rather than genuine 3D geometry, even when explicit reference-frame guardrails are provided in the prompt, with accuracy on minority-class shapes dropping to near 0%.

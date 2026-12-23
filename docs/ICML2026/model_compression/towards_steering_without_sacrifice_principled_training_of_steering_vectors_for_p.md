@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 707bdaffe20cf491
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/towards_steering_without_sacrifice_principled_training_of_steering_vectors_for_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/towards_steering_without_sacrifice_principled_training_of_steering_vectors_for_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Steering without Sacrifice: Principled Training of Steering Vectors for Prompt-only Interventions
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05983](https://arxiv.org/abs/2605.05983)  
 **Code**: Not provided in the paper (None)  
 **Area**: LLM Control / Representation Engineering / Model Compression  
-**Keywords**: Steering Vectors, Joint Training, Scaling Theory, Prompt-only Intervention, Concept Guidance
+**Keywords**: Steering Vectors, Joint Training, Scaling Theory, Prompt-only Intervention, Concept Guidance  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/towards_steering_without_sacrifice_principled_training_of_steering_vectors_for_p/](https://en.papernotes.org/ICML2026/model_compression/towards_steering_without_sacrifice_principled_training_of_steering_vectors_for_p/)  
 
 ## TL;DR
 The authors derive a scaling constraint for the joint training of steering vector factors and directions, $\eta_{\mathbf{v}}\eta_{\alpha}=\Theta(1)$, using infinite-width neural network scaling theory, thereby eliminating manual $\alpha$ selection during inference. Simultaneously inspired by ReFT, they implement additive interventions only on the first 4 prompt tokens (PrOSV). This approach maintains model utility while consistently outperforming full-sequence FSSV across three scales of Gemma2 and Qwen2.5 models on AxBench.

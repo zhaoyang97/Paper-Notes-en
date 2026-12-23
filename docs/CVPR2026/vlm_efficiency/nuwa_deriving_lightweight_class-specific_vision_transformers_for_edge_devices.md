@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24667a814f9d0fd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/nuwa_deriving_lightweight_class-specific_vision_transformers_for_edge_devices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/nuwa_deriving_lightweight_class-specific_vision_transformers_for_edge_devices/) for clean math rendering, diagrams, and cross-venue search.
+
 # NuWa: Deriving Lightweight Class-Specific Vision Transformers for Edge Devices
 
 **Conference**: CVPR 2026  
 **arXiv**: [2504.03118](https://arxiv.org/abs/2504.03118)  
 **Code**: https://github.com/CGCL-codes/NuWa (Available)  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, Class-Specific Models, Closed-Form Solution, Training-Free Pruning, Edge Deployment
+**Keywords**: Structured Pruning, Class-Specific Models, Closed-Form Solution, Training-Free Pruning, Edge Deployment  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/nuwa_deriving_lightweight_class-specific_vision_transformers_for_edge_devices/](https://en.papernotes.org/CVPR2026/vlm_efficiency/nuwa_deriving_lightweight_class-specific_vision_transformers_for_edge_devices/)  
 
 ## TL;DR
 Addressing the overlooked scenario where "edge devices only focus on specific classes," NuWa first employs Self-Knowledge Purification (SKP) to learn binary masks that remove "class-harmful weights." Subsequently, it formulates MHA/MLP pruning as closed-form optimization problems, enabling the derivation of smaller ViTs from large ones **without retraining**. These derived models achieve **higher accuracy** than the original on target classes while being faster, with pruning speeds 33.69× faster than state-of-the-art training-dependent methods and costs reduced by up to 99.83%.

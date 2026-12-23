@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35533cdb6f6df129
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/big5-chat_shaping_llm_personalities_through_training_on_human-grounded_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/big5-chat_shaping_llm_personalities_through_training_on_human-grounded_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Big5-Chat: Shaping LLM Personalities Through Training on Human-Grounded Data
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.16491](https://arxiv.org/abs/2410.16491)  
 **Code**: [github](https://github.com/wenkai-li/Big5-Chat.git)  
 **Area**: LLM/NLP  
-**Keywords**: Personality traits, Big Five personality, SFT, DPO, psycholinguistics
+**Keywords**: Personality traits, Big Five personality, SFT, DPO, psycholinguistics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/big5-chat_shaping_llm_personalities_through_training_on_human-grounded_data/](https://en.papernotes.org/ACL2025/llm_nlp/big5-chat_shaping_llm_personalities_through_training_on_human-grounded_data/)  
 
 ## TL;DR
 

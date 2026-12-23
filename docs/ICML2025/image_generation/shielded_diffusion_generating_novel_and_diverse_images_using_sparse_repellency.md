@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfe60e549c50e14b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/shielded_diffusion_generating_novel_and_diverse_images_using_sparse_repellency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/shielded_diffusion_generating_novel_and_diverse_images_using_sparse_repellency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shielded Diffusion: Generating Novel and Diverse Images using Sparse Repellency
 
 **Conference**: ICML2025  
 **arXiv**: [2410.06025](https://arxiv.org/abs/2410.06025)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion model diversity, sparse repellency guidance, post-training guidance, image protection, de-duplicated generation
+**Keywords**: Diffusion model diversity, sparse repellency guidance, post-training guidance, image protection, de-duplicated generation  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/shielded_diffusion_generating_novel_and_diverse_images_using_sparse_repellency/](https://en.papernotes.org/ICML2025/image_generation/shielded_diffusion_generating_novel_and_diverse_images_using_sparse_repellency/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: da3b518dadd97329
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/) for clean math rendering, diagrams, and cross-venue search.
+
 # CPEP: Contrastive Pose-EMG Pre-training Enhances Gesture Generalization on EMG Signals
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.04699](https://arxiv.org/abs/2509.04699)  
 **Code**: None  
 **Area**: Human Understanding / Gesture Recognition
-**Keywords**: EMG signals, EMG, gesture recognition, contrastive learning, zero-shot classification, cross-modal alignment
+**Keywords**: EMG signals, EMG, gesture recognition, contrastive learning, zero-shot classification, cross-modal alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/](https://en.papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/)  
 
 ## TL;DR
 This paper proposes the CPEP framework, which employs contrastive learning to align low-quality EMG signal representations with high-quality hand pose representations, endowing the EMG encoder with pose-awareness. CPEP is the first to achieve zero-shot recognition of unseen gestures from EMG signals, yielding a 21% improvement on in-distribution gesture classification and a 72% improvement on unseen gesture classification.

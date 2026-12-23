@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40916f043907bc2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/a_theoretical_framework_for_grokking_interpolation_followed_by_riemannian_norm_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/a_theoretical_framework_for_grokking_interpolation_followed_by_riemannian_norm_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theoretical Framework for Grokking: Interpolation followed by Riemannian Norm Minimisation
 
 **Conference**: NEURIPS2025
 **arXiv**: [2505.20172](https://arxiv.org/abs/2505.20172)  
 **Code**: None  
 **Area**: Other
-**Keywords**: grokking, weight decay, gradient flow, Riemannian optimization, implicit regularization, two-timescale dynamics
+**Keywords**: grokking, weight decay, gradient flow, Riemannian optimization, implicit regularization, two-timescale dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/a_theoretical_framework_for_grokking_interpolation_followed_by_riemannian_norm_m/](https://en.papernotes.org/NeurIPS2025/others/a_theoretical_framework_for_grokking_interpolation_followed_by_riemannian_norm_m/)  
 
 ## TL;DR
 

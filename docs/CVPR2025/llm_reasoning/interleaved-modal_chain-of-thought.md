@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8596d4e214d9ac30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_reasoning/interleaved-modal_chain-of-thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_reasoning/interleaved-modal_chain-of-thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interleaved-Modal Chain-of-Thought
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19488](https://arxiv.org/abs/2411.19488)  
 **Code**: [https://github.com/jungao1106/ICoT](https://github.com/jungao1106/ICoT)  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought, Multimodal Reasoning, VLM, Interleaved Modality, Attention Selection, Plug-and-Play
+**Keywords**: Chain-of-Thought, Multimodal Reasoning, VLM, Interleaved Modality, Attention Selection, Plug-and-Play  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_reasoning/interleaved-modal_chain-of-thought/](https://en.papernotes.org/CVPR2025/llm_reasoning/interleaved-modal_chain-of-thought/)  
 
 ## TL;DR
 Proposes Interleaved-Modal Chain-of-Thought (ICoT), which interleaves image region crops as visual rationales within reasoning steps. By using a parameter-free Attention-driven Selection (ADS) to intelligently select and insert key regions from the input image into the generated sequence, it achieves up to a 14% improvement over existing multimodal CoTs on Chameleon and Qwen2-VL.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c37bc5cd78d7c16c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.15015](https://arxiv.org/abs/2601.15015)  
 **Code**: https://github.com/safe-autonomous-systems/fluidgym  
 **Area**: Reinforcement Learning / Benchmarking / Active Flow Control / Differentiable Simulation  
-**Keywords**: Active Flow Control (AFC), RL Benchmark, Differentiable Simulation, Multi-Agent RL, GPU CFD
+**Keywords**: Active Flow Control (AFC), RL Benchmark, Differentiable Simulation, Multi-Agent RL, GPU CFD  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/](https://en.papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/)  
 
 ## TL;DR
 This paper introduces FluidGym—the first RL benchmark for active flow control implemented entirely in PyTorch without external CFD solver dependencies. It is end-to-end differentiable, natively supports multi-agent and 3D flow fields, and provides standardized results from 25k+ GPU hours across 13 2D/3D environments using PPO/SAC/TD-MPC/DPC.

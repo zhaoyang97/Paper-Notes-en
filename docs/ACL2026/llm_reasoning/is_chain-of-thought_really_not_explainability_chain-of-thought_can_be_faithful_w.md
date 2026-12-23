@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ca447defd5cf144
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.23032](https://arxiv.org/abs/2512.23032)  
 **Code**: https://github.com/KeremZaman/IsCotExplainability (Available)  
 **Area**: LLM Reasoning / Explainability / CoT Faithfulness  
-**Keywords**: Chain-of-Thought, faithfulness evaluation, hint verbalization, causal mediation analysis, faithful@k
+**Keywords**: Chain-of-Thought, faithfulness evaluation, hint verbalization, causal mediation analysis, faithful@k  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/](https://en.papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/)  
 
 ## TL;DR
 This paper systematically refutes the popular recent conclusion that "CoT does not count as explainability." Using four complementary metrics—Filler Tokens, FUR, faithful@k, and Causal Mediation Analysis—it demonstrates that over half of CoT samples judged "unfaithful" by Biasing Features (hint verbalization) actually reflect model reasoning "in other ways." Unfaithfulness primarily stems from "incompleteness" due to lossy natural language compression rather than true divergence—increasing the sampling budget can raise hint verbalization probability to 90%, and even non-verbalized hints can causally transmit influence through the CoT.

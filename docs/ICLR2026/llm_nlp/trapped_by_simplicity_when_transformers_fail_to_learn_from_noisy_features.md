@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9f8850645bf8557
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trapped by simplicity: When Transformers fail to learn from noisy features
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.08695](https://arxiv.org/abs/2602.08695)  
 **Code**: [https://github.com/peterse/noise-robust-boolean-learning/](https://github.com/peterse/noise-robust-boolean-learning/)  
 **Area**: LLM NLP / Transformer Theoretical Analysis  
-**Keywords**: Noise-robust learning, simplicity bias, Boolean functions, Transformer, sensitivity
+**Keywords**: Noise-robust learning, simplicity bias, Boolean functions, Transformer, sensitivity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/](https://en.papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/)  
 
 ## TL;DR
 Research demonstrates that Transformers fail to learn Boolean functions from data containing feature noise—their simplicity bias (tendency to learn low-sensitivity functions) causes models to be trapped by optimal noise predictors that are simpler than the target function, preventing the recovery of the true noise-free target.

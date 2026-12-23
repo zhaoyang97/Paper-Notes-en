@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 12aba32555f93d5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/mixat_combining_continuous_and_discrete_adversarial_training_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/mixat_combining_continuous_and_discrete_adversarial_training_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MixAT: Combining Continuous and Discrete Adversarial Training for LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16947](https://arxiv.org/abs/2505.16947)  
 **Code**: [GitHub](https://github.com/insait-institute/MixAT)  
 **Area**: AI Safety
-**Keywords**: Adversarial Training, LLM Safety, Robustness, Jailbreak Attacks, Continuous Perturbation
+**Keywords**: Adversarial Training, LLM Safety, Robustness, Jailbreak Attacks, Continuous Perturbation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/mixat_combining_continuous_and_discrete_adversarial_training_for_llms/](https://en.papernotes.org/NeurIPS2025/llm_safety/mixat_combining_continuous_and_discrete_adversarial_training_for_llms/)  
 
 ## TL;DR
 

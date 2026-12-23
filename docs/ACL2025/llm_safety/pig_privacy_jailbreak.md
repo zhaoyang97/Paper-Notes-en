@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5c7ecc5e6a834e57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/pig_privacy_jailbreak/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/pig_privacy_jailbreak/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIG: Privacy Jailbreak Attack on LLMs via Gradient-based Iterative Prompts
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.09921](https://arxiv.org/abs/2505.09921)  
 **Code**: [https://github.com/redwyd/PrivacyJailbreak](https://github.com/redwyd/PrivacyJailbreak)  
 **Area**: AI Safety / Privacy Attacks  
-**Keywords**: privacy jailbreak, PII extraction, in-context learning, gradient-based optimization, LLM safety
+**Keywords**: privacy jailbreak, PII extraction, in-context learning, gradient-based optimization, LLM safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/pig_privacy_jailbreak/](https://en.papernotes.org/ACL2025/llm_safety/pig_privacy_jailbreak/)  
 
 ## TL;DR
 This paper proposes the PIG framework, which achieves efficient privacy jailbreak attacks on LLMs by identifying PII entity types in privacy queries, constructing privacy in-context demonstrations, and utilizing three gradient-based iterative optimization strategies to update the context. It achieves SOTA performance on both white-box and black-box models.

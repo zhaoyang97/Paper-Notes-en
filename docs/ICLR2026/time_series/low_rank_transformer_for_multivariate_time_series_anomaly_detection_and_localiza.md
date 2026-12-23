@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3a3e5ffa90797a0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/low_rank_transformer_for_multivariate_time_series_anomaly_detection_and_localiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/low_rank_transformer_for_multivariate_time_series_anomaly_detection_and_localiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low Rank Transformer for Multivariate Time Series Anomaly Detection and Localization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3a3e5ffa90797a0e
 **Code**: [https://github.com/CharisShimillas/ALoRa](https://github.com/CharisShimillas/ALoRa)  
 **Area**: Time Series  
 **Keywords**: Multivariate time series, anomaly detection, anomaly localization, low-rank regularization, self-attention, interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/low_rank_transformer_for_multivariate_time_series_anomaly_detection_and_localiza/](https://en.papernotes.org/ICLR2026/time_series/low_rank_transformer_for_multivariate_time_series_anomaly_detection_and_localiza/)  
 
 ## TL;DR
 This paper theoretically maps the learning process of Transformer encoders on multivariate time series to the classical STAR statistical model. It proposes ALoRa-T, which applies low-rank regularization to self-attention, using the "rank" of the attention matrix as an anomaly signal for detection and tracing anomalies back to specific variables for localization using interpretable contribution weights.

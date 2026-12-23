@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7368e34457a6799d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Synthesizable Chemical Space with Iterative Pathway Refinements
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7368e34457a6799d
 **Code**: [NVIDIA-Digital-Bio/ReaSyn](https://github.com/NVIDIA-Digital-Bio/ReaSyn)  
 **Area**: Computational Biology / Drug Discovery / Synthesizable Molecule Generation  
 **Keywords**: Synthesizable projection, synthesis pathway generation, bidirectional autoregressive, discrete flow editing, ReaSyn  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/](https://en.papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/)  
 
 ## TL;DR
 ReaSyn models "finding synthesizable analogs for a given molecule" as a search/inference problem. It utilizes a single autoregressive Transformer to support both bottom-up and top-down synthesis tree generation, overlaid with a global discrete flow editor (Edit Bridge). Through an iterative cycle of "bottom-up decoding $\rightarrow$ top-down decoding $\rightarrow$ global editing," it significantly improves the coverage and reconstruction rates within the synthesizable chemical space.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdc9425f03dd4bed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/) for clean math rendering, diagrams, and cross-venue search.
+
 # EngiBench: A Benchmark for Evaluating Large Language Models on Engineering Problem Solving
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2509.17677](https://arxiv.org/abs/2509.17677)  
 **Code**: https://github.com/AI4Engi/EngiBench  
 **Area**: LLM Evaluation / Engineering Problems / Reasoning Benchmark  
-**Keywords**: Engineering Reasoning, Hierarchical Evaluation, Controlled Variants, Open-ended Modeling, Perturbation Testing
+**Keywords**: Engineering Reasoning, Hierarchical Evaluation, Controlled Variants, Open-ended Modeling, Perturbation Testing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/](https://en.papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/)  
 
 ## TL;DR
 This paper proposes EngiBench—the first multi-level LLM evaluation benchmark for real-world engineering problem solving. Tasks are organized into three difficulty levels (Basic Knowledge Retrieval → Contextual Reasoning → Open-ended Modeling) and accompanied by three controlled variants (Perturbation / Knowledge Enhancement / Math Abstraction). Covering 1,760 problems across three engineering sub-domains, it reveals that even GPT-4.1 and Claude 3.7 Sonnet lag significantly behind human experts on Level 3 open-ended engineering tasks.

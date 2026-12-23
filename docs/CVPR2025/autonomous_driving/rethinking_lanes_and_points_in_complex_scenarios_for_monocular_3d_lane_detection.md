@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bedd5763259eaf08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/rethinking_lanes_and_points_in_complex_scenarios_for_monocular_3d_lane_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/rethinking_lanes_and_points_in_complex_scenarios_for_monocular_3d_lane_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Lanes and Points in Complex Scenarios for Monocular 3D Lane Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06237](https://arxiv.org/abs/2503.06237)  
 **Code**: Coming soon  
 **Area**: Autonomous Driving/Lane Detection  
-**Keywords**: 3D Lane Detection, Endpoint Patching, Sparse Representation, Geometric Prior Attention, Monocular Vision
+**Keywords**: 3D Lane Detection, Endpoint Patching, Sparse Representation, Geometric Prior Attention, Monocular Vision  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/rethinking_lanes_and_points_in_complex_scenarios_for_monocular_3d_lane_detection/](https://en.papernotes.org/CVPR2025/autonomous_driving/rethinking_lanes_and_points_in_complex_scenarios_for_monocular_3d_lane_detection/)  
 
 ## TL;DR
 

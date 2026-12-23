@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7c4e42306b31281
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/reinforcement_learning_with_semantic_rewards_enables_low-resource_language_expan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/reinforcement_learning_with_semantic_rewards_enables_low-resource_language_expan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning with Semantic Rewards Enables Low-Resource Language Expansion without Alignment Tax
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.14366](https://arxiv.org/abs/2605.14366)  
 **Code**: Not released  
 **Area**: Multilingual Translation  
-**Keywords**: Low-resource language, Semantic reward, GRPO, Alignment tax, Tibetan-Chinese translation
+**Keywords**: Low-resource language, Semantic reward, GRPO, Alignment tax, Tibetan-Chinese translation  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/reinforcement_learning_with_semantic_rewards_enables_low-resource_language_expan/](https://en.papernotes.org/ACL2026/multilingual_mt/reinforcement_learning_with_semantic_rewards_enables_low-resource_language_expan/)  
 
 ## TL;DR
 This paper redefines low-resource language expansion from token-level imitation to semantic space alignment. By employing GRPO and embedding-based semantic rewards to train Qwen3-4B, the authors achieve enhanced capabilities in Tibetan-Chinese translation and Tibetan headline generation. Crucially, this approach preserves dominant language performance (e.g., Chinese CMRC) significantly better than strong SFT.

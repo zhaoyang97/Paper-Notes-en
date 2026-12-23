@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a6edde2bbf28a2c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prior-Free Tabular Test-Time Adaptation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BgSDPE24pa](https://openreview.net/forum?id=BgSDPE24pa)  
 **Code**: https://github.com/rundohe/PFT3A  
 **Area**: Tabular Data / Test-Time Adaptation / Distribution Shift  
-**Keywords**: Tabular Data, Test-Time Adaptation, Label Shift, Feature Shift, prior-free
+**Keywords**: Tabular Data, Test-Time Adaptation, Label Shift, Feature Shift, prior-free  
+**Web**: [https://en.papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/](https://en.papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/)  
 
 ## TL;DR
 PFT3A addresses test-time adaptation for tabular data under the stringent setting of **no access to source data and no knowledge of any source domain priors**. By employing three modules (Class Prior Estimation, Robust Feature Learning, and Representative Subspace Exploration), it simultaneously mitigates label shift and feature shift, consistently outperforming existing SOTA methods across five TableShift datasets and three backbones.

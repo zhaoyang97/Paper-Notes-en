@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83438d13c05713d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonlinear Color Transfer via Learnable Bezier Flows
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Nonlinear_Color_Transfer_via_Learnable_Bezier_Flows_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Color Transfer  
-**Keywords**: Color Transfer, Flow Matching, Bezier Curves, Optimal Transport, Mixture of Experts
+**Keywords**: Color Transfer, Flow Matching, Bezier Curves, Optimal Transport, Mixture of Experts  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/](https://en.papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/)  
 
 ## TL;DR
 NCT replaces the default "linear transmission path" in flow-based color transfer with a quadratic Bezier curve with learnable control points, allowing the transmission from source to target colors in the RGB space to follow a smooth non-linear trajectory. It then utilizes an MoE encoder to predict these Bezier flow parameters, significantly reducing artifacts and improving reconstruction accuracy (reconstruction error from 71.9 $\to$ 30.6) while maintaining content structure.

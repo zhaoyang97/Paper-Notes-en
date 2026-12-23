@@ -14,7 +14,12 @@ date: 2026-05-08
 content_hash: 6c35d6aa9f0b24ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/structural_reasoning_improves_molecular_understanding_of_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/structural_reasoning_improves_molecular_understanding_of_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structural Reasoning Improves Molecular Understanding of LLM
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/structural_reasoning_improves_molecular_understanding_of_llm/](https://en.papernotes.org/ACL2025/llm_nlp/structural_reasoning_improves_molecular_understanding_of_llm/)  
 
 | Conference/Journal | Year | Paper Link | Code |
 |----------|------|---------|------|

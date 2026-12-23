@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e60f4d2b18696314
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/beyond_tie_points_satellite_image_block_adjustment_based_on_dense_feature_consis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/beyond_tie_points_satellite_image_block_adjustment_based_on_dense_feature_consis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Tie Points: Satellite Image Block Adjustment based on Dense Feature Consistency
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Tie_Points_Satellite_Image_Block_Adjustment_based_on_Dense_CVPR_2026_paper.html)  
 **Code**: https://github.com/YiLiu-AndyLau/BeyondTiePoints  
 **Area**: Remote Sensing / Satellite Image Block Adjustment  
-**Keywords**: Planar Block Adjustment, Dense Feature Consistency, Confidence Weighting, RPC Model, DINOv3
+**Keywords**: Planar Block Adjustment, Dense Feature Consistency, Confidence Weighting, RPC Model, DINOv3  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/beyond_tie_points_satellite_image_block_adjustment_based_on_dense_feature_consis/](https://en.papernotes.org/CVPR2026/remote_sensing/beyond_tie_points_satellite_image_block_adjustment_based_on_dense_feature_consis/)  
 
 ## TL;DR
 Addressing the long-standing limitation of Planar Block Adjustment (PBA) relying on sparse tie points and accumulating errors in high-disparity regions such as tall buildings, this paper proposes the "Beyond Tie Points" paradigm. It utilizes a pre-trained feature extractor to generate dense features and confidence maps, reformulating block adjustment as a self-supervised optimization problem to "minimize the dense feature distance of homologous object points." Combined with a grid-based coarse-to-fine solver, it reduces average errors by up to 75.43% on data from Beijing, Guangzhou, and San Jose.

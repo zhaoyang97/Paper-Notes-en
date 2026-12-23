@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9c7fcc769c774604
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/aligning_machiavellian_agents_behavior_steering_via_test-tim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/aligning_machiavellian_agents_behavior_steering_via_test-tim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Machiavellian Agents: Behavior Steering via Test-Time Policy Shaping
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11551v3](https://arxiv.org/abs/2511.11551v3)  
 **Code**: [GitHub](https://github.com/ITM-Kitware/machiavelli-ttps)  
 **Area**: Reinforcement Learning
-**Keywords**: Test-time alignment, policy shaping, ethical behavior steering, Machiavellian agents, reinforcement learning
+**Keywords**: Test-time alignment, policy shaping, ethical behavior steering, Machiavellian agents, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/aligning_machiavellian_agents_behavior_steering_via_test-tim/](https://en.papernotes.org/AAAI2026/reinforcement_learning/aligning_machiavellian_agents_behavior_steering_via_test-tim/)  
 
 ## TL;DR
 

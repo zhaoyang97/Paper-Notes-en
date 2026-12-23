@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 524d51c0eddce01f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoM2P: Egocentric Multimodal Multitask Pretraining
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.07886](https://arxiv.org/abs/2506.07886)  
 **Code**: [Project Page](https://egom2p.github.io/)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Egocentric Vision, Multimodal Pretraining, Multitask Learning, Masked Modeling, Gaze Prediction, Camera Tracking, Depth Estimation, Video Generation
+**Keywords**: Egocentric Vision, Multimodal Pretraining, Multitask Learning, Masked Modeling, Gaze Prediction, Camera Tracking, Depth Estimation, Video Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/](https://en.papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/)  
 
 ## TL;DR
 

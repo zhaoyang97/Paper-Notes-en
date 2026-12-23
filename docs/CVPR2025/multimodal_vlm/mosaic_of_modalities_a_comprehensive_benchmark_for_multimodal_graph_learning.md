@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0acce138ab6bfc77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/mosaic_of_modalities_a_comprehensive_benchmark_for_multimodal_graph_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/mosaic_of_modalities_a_comprehensive_benchmark_for_multimodal_graph_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mosaic of Modalities: A Comprehensive Benchmark for Multimodal Graph Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.16321](https://arxiv.org/abs/2406.16321)  
 **Code**: [https://mm-graph-benchmark.github.io/](https://mm-graph-benchmark.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Graph Learning, Benchmark, Graph Neural Networks, Knowledge Graph Completion, Feature Alignment
+**Keywords**: Multimodal Graph Learning, Benchmark, Graph Neural Networks, Knowledge Graph Completion, Feature Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/mosaic_of_modalities_a_comprehensive_benchmark_for_multimodal_graph_learning/](https://en.papernotes.org/CVPR2025/multimodal_vlm/mosaic_of_modalities_a_comprehensive_benchmark_for_multimodal_graph_learning/)  
 
 ## TL;DR
 

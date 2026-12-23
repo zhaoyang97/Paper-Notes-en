@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9ba7b38a3d9b925a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Jigsaw Post-Training Improves MLLMs
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 9ba7b38a3d9b925a
 **Project**: [Project Page](https://penghao-wu.github.io/visual_jigsaw/)  
 **Code**: See Project Page  
 **Area**: Multimodal VLM  
-**Keywords**: Self-supervised post-training, RLVR, Jigsaw tasks, Visual perception, MLLM
+**Keywords**: Self-supervised post-training, RLVR, Jigsaw tasks, Visual perception, MLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/)  
 
 ## TL;DR
 The classic "shuffle and sort" jigsaw task is integrated into the reinforcement learning post-training phase of MLLMs. Without changing the architecture, adding generation modules, or requiring any human annotation, this self-supervised verifiable reward approach significantly enhances fine-grained perception, temporal understanding, and spatial reasoning across image, video, and 3D modalities.

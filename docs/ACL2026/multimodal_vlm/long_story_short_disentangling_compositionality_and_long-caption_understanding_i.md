@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bb879ae6337289e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/long_story_short_disentangling_compositionality_and_long-caption_understanding_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/long_story_short_disentangling_compositionality_and_long-caption_understanding_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long Story Short: Disentangling Compositionality and Long-Caption Understanding in Contrastive VLMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2509.19207](https://arxiv.org/abs/2509.19207)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Evaluation  
-**Keywords**: CLIP, Compositional Reasoning, Long-Caption Understanding, Data Quality, Positional Encoding Freezing, Bidirectional Transfer
+**Keywords**: CLIP, Compositional Reasoning, Long-Caption Understanding, Data Quality, Positional Encoding Freezing, Bidirectional Transfer  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/long_story_short_disentangling_compositionality_and_long-caption_understanding_i/](https://en.papernotes.org/ACL2026/multimodal_vlm/long_story_short_disentangling_compositionality_and_long-caption_understanding_i/)  
 
 ## TL;DR
 This work systematically disentangles the relationship between "compositionality" and "long-caption understanding" in contrastive VLMs. It finds that these capabilities mutually promote each other in a bidirectional manner, yet this transfer is **highly sensitive to training data quality and optimization strategies**. Specifically, grounded long-caption data with high vocabulary coverage combined with full-parameter fine-tuning allows a model to excel in both capabilities simultaneously. Conversely, low-quality synthetic captions (e.g., DAC/DCI) or LoRA-based partial updates lead to failure in both. LongCLIP's strategy of freezing the first 20 positional embeddings, while intended to preserve general alignment, severely restricts compositional learning. The "control model" proposed in this work, LSS, outperforms LongCLIP within the original 77-token context window by fine-tuning on ShareGPT4V with full parameters.

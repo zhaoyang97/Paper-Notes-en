@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 610b620a2a182386
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProSafePrune: Projected Safety Pruning for Mitigating Over-Refusal in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QkHKaPfRAB](https://openreview.net/forum?id=QkHKaPfRAB)  
 **Code**: https://github.com/hfutml/PROSAFEPRUNE  
 **Area**: LLM Safety / Alignment / Over-refusal  
-**Keywords**: Over-refusal, Subspace Projection, Low-rank Pruning, Safety Alignment, Hidden State Probing
+**Keywords**: Over-refusal, Subspace Projection, Low-rank Pruning, Safety Alignment, Hidden State Probing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/](https://en.papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/)  
 
 ## TL;DR
 This paper attributes "over-refusal" in LLMs (refusing harmless instructions containing sensitive keywords) to a small set of "harmful-feature-amplifying" low-rank directions within parameters. By using SVD to decompose safety, harmful, and pseudo-harmful subspaces and designing an overlap operator to precisely locate amplified harmful components in pseudo-harmful instructions, it performs low-rank pruning in the row space of discriminative intermediate layers. This training-free method significantly reduces the over-refusal rate without increasing inference overhead, while slightly improving performance on general tasks.

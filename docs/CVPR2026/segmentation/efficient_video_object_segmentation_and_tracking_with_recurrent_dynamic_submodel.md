@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9761e53a2dc9aa05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Video Object Segmentation and Tracking with Recurrent Dynamic Submodel
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9761e53a2dc9aa05
 **Code**: TBD  
 **Area**: Video Object Segmentation  
 **Keywords**: Video Object Segmentation, Dynamic Networks, SAM2 Acceleration, Block Skipping, LoRA Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/](https://en.papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/)  
 
 ## TL;DR
 To address the slow inference speeds of large video segmentation models like SAM2, this paper introduces a "Predictive-Aware Router" (taking the previous segmentation mask and current visual features) to activate only a specific subset of blocks per frame. Combined with "Importance-Aware LoRA" that fine-tunes only critical blocks, it achieves a 1.3× real-world speedup on DAVIS 2017 with a performance drop of <0.4%, training only 3% of the parameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89142e700c338962
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-DPO: A Unified Paradigm for Dynamic Preference Optimization of LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.10054](https://arxiv.org/abs/2506.10054)  
 **Code**: [https://github.com/pspdada/Uni-DPO](https://github.com/pspdada/Uni-DPO)  
 **Area**: Alignment RLHF / DPO  
-**Keywords**: DPO improvement, dynamic weights, quality-aware, focal loss, preference optimization
+**Keywords**: DPO improvement, dynamic weights, quality-aware, focal loss, preference optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/)  
 
 ## TL;DR
 The paper proposes Uni-DPO, which introduces a unified adjustment of preference pair weights through quality-aware weighting (prioritizing pairs with high score differences), performance-aware weighting (utilizing focal loss to focus on underfit samples), and a calibrated NLL loss component. Uni-DPO consistently outperforms DPO and SimPO on text understanding and mathematical reasoning benchmarks. Notably, Gemma-2-9B achieves 67.1% on Arena-Hard, surpassing Claude 3 Opus (60.4%).

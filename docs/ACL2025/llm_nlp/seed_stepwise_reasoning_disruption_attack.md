@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 471e96bcfb5f8503
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stepwise Reasoning Disruption Attack of LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.11934](https://arxiv.org/abs/2412.11934)  
 **Code**: [https://github.com/Applied-Machine-Learning-Lab/SEED-Attack](https://github.com/Applied-Machine-Learning-Lab/SEED-Attack)  
 **Area**: LLM/NLP  
-**Keywords**: Adversarial Attack, Reasoning Security, Chain-of-Thought, Step Manipulation, Stealthiness
+**Keywords**: Adversarial Attack, Reasoning Security, Chain-of-Thought, Step Manipulation, Stealthiness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/](https://en.papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/)  
 
 ## TL;DR
 A stepwise reasoning error disruption (SEED) attack method is proposed, where subtle errors (e.g., slightly altered calculation numbers) are strategically injected into the early steps of an LLM's reasoning chain. This forces the model to naturally propagate the error in subsequent reasoning steps and output incorrect answers. It is compatible with both zero-shot and few-shot settings, achieves a detection rate as low as 0.8% on GPT-4o, and reveals a severe security vulnerability in the stepwise reasoning processes of LLMs.

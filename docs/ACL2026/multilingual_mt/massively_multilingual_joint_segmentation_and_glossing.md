@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fceb73aff0e7342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Massively Multilingual Joint Segmentation and Glossing
 
 **Conference**: ACL2026  
 **arXiv**: [2601.10925](https://arxiv.org/abs/2601.10925)  
 **Code**: https://github.com/lecs-lab/polygloss  
 **Area**: Multilingual NLP / Low-resource Language Documentation  
-**Keywords**: Interlinear Glossed Text (IGT), Morphological Segmentation, Glossing, Multilingual, Language Documentation
+**Keywords**: Interlinear Glossed Text (IGT), Morphological Segmentation, Glossing, Multilingual, Language Documentation  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/](https://en.papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/)  
 
 ## TL;DR
 This work addresses the "morphological segmentation + morpheme-by-morpheme glossing" joint prediction task for endangered language documentation. The authors expanded the GlossLM corpus to 340,000 examples covering 2,077 languages to train PolyGloss, a family of ByT5-based multilingual seq2seq models. PolyGloss simultaneously predicts morpheme boundaries and gloss tags from raw transcriptions, outperforming GlossLM in glossing and multiple open-source LLMs across segmentation, glossing, and alignment, while supporting rapid adaptation to new languages via LoRA.

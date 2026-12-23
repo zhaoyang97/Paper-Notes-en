@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 3e310017db748510
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mapping the Emergence of Regularization-Driven Dynamics in Grokking
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.25813](https://arxiv.org/abs/2608.25813)  
 **OpenReview**: [https://openreview.net/forum?id=1nK74FrfKK](https://openreview.net/forum?id=1nK74FrfKK)  
 **Area**: Optimization  
-**Keywords**: Grokking, Weight Decay, Implicit Bias, Linear Mode Connectivity, Training Dynamics
+**Keywords**: Grokking, Weight Decay, Implicit Bias, Linear Mode Connectivity, Training Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/](https://en.papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/)  
 
 ## TL;DR
 By sweeping short, fixed-duration weight-decay pulses across the pre-generalization plateau in grokking, this paper shows that models enter a regularization-driven regime well before visible generalization: timing shifts reorganize from unordered early responses into a stable, dose-ordered linear structure while test-loss barriers between perturbed and baseline generalization checkpoints collapse toward zero.

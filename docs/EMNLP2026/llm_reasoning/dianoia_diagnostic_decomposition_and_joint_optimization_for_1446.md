@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 64eb76c8875afbc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIANOIA: Diagnostic Decomposition and Joint Optimization for Multi-Agent Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1446/)  
 **Code**: [https://github.com/sachiel321/DIANOIA4MALLM](https://github.com/sachiel321/DIANOIA4MALLM)  
 **Area**: LLM Reasoning  
-**Keywords**: Multi-Agent Systems, Reasoning Gain Decomposition, Role Diversity, Execution Feedback, Potential Game Synthesis
+**Keywords**: Multi-Agent Systems, Reasoning Gain Decomposition, Role Diversity, Execution Feedback, Potential Game Synthesis  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/](https://en.papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/)  
 
 ## TL;DR
 DIANOIA formalizes multi-agent reasoning gain into three measurable channels—coverage, fidelity, and synthesis—and implements them via a four-phase architecture (role-diverse proposers, grounded execution/verification, cross-review, and closed-loop synthesis) that matches or exceeds state-of-the-art multi-agent baselines while requiring approximately 5× fewer tokens on code generation.

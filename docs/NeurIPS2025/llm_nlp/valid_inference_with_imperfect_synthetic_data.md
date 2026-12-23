@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40e89192c0360c30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/valid_inference_with_imperfect_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/valid_inference_with_imperfect_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Valid Inference with Imperfect Synthetic Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.06635](https://arxiv.org/abs/2508.06635)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: synthetic data, statistical inference, GMM, prediction-powered inference, computational social science
+**Keywords**: synthetic data, statistical inference, GMM, prediction-powered inference, computational social science  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/valid_inference_with_imperfect_synthetic_data/](https://en.papernotes.org/NeurIPS2025/llm_nlp/valid_inference_with_imperfect_synthetic_data/)  
 
 ## TL;DR
 

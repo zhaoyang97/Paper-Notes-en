@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7757117e285c2745
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Erasing Undesirable Influence in Diffusion Models (EraseDiff)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2401.05779](https://arxiv.org/abs/2401.05779)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: machine unlearning, diffusion models, constrained optimization, value function, NSFW content erasure
+**Keywords**: machine unlearning, diffusion models, constrained optimization, value function, NSFW content erasure  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/)  
 
 ## TL;DR
 This paper proposes EraseDiff, which formalizes the data unlearning problem in diffusion models as a constrained optimization problem based on a value function. It optimizes both model preservation and erasing effectiveness simultaneously using a natural first-order algorithm. It runs 11x faster than SA and 2x faster than SalUn on DDPM/Stable Diffusion, while achieving Pareto-optimality in the preservation-forgetting trade-off.

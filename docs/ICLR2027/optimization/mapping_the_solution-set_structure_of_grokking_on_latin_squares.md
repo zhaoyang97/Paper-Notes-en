@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 7fc22ccba5c2f289
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mapping the Solution-Set Structure of Grokking on Latin Squares
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.35036](https://arxiv.org/abs/2610.35036)  
 **OpenReview**: [https://openreview.net/forum?id=UqYarTBVar](https://openreview.net/forum?id=UqYarTBVar)  
 **Area**: Optimization & Theory  
-**Keywords**: Grokking, Latin Squares, Minimum-Norm Solution Set, Implicit Bias, Finite Abelian Groups
+**Keywords**: Grokking, Latin Squares, Minimum-Norm Solution Set, Implicit Bias, Finite Abelian Groups  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/](https://en.papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/)  
 
 ## TL;DR
 This paper reframes grokking from single-run training dynamics to a task-level classification of the entire minimum-norm solution set on Latin-square relabelling orbits, proving that every finite abelian group family is asymptotically all-good whereas uniformly random Latin squares defeat any observation-based learner, and showing empirically at composite order that networks recover coarse factor quotients before exact labels.

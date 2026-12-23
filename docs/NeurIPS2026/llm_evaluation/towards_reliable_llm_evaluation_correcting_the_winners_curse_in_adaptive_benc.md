@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2605059730000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reliable LLM Evaluation: Correcting the Winner’s Curse in Adaptive Benchmarking
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.05973](https://arxiv.org/abs/2605.05973)  
 **Code**: [https://github.com/jznmsl/siren](https://github.com/jznmsl/siren)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Evaluation, Adaptive Benchmarking, Winner's Curse, Selection-Aware Inference, Gaussian Multiplier Bootstrap
+**Keywords**: LLM Evaluation, Adaptive Benchmarking, Winner's Curse, Selection-Aware Inference, Gaussian Multiplier Bootstrap  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/)  
 
 ## TL;DR
 Addressing the severe optimistic bias known as the "winner's curse" caused by data reuse in adaptive prompt and program search, this paper introduces SIREN, a selection-aware repeated-split reporting protocol with an item-level Gaussian multiplier bootstrap that achieves unbiased procedure-level inference without rerunning the tuner.

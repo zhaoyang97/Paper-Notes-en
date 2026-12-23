@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ff286a447934d20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/concept-based_adversarial_attack_a_probabilistic_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/concept-based_adversarial_attack_a_probabilistic_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept-based Adversarial Attack: a Probabilistic Perspective
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SoVgrFEgWt](https://openreview.net/forum?id=SoVgrFEgWt)  
 **Code**: https://github.com/andiac/ConceptAdv  
 **Area**: Safety  
-**Keywords**: Adversarial Attack, Probabilistic Perspective, Concept Distribution, Diffusion Model, Unrestricted Attack
+**Keywords**: Adversarial Attack, Probabilistic Perspective, Concept Distribution, Diffusion Model, Unrestricted Attack  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/concept-based_adversarial_attack_a_probabilistic_perspective/](https://en.papernotes.org/ICLR2026/llm_safety/concept-based_adversarial_attack_a_probabilistic_perspective/)  
 
 ## TL;DR
 The adversarial attack is upgraded from "perturbing a single image" to "perturbing an entire concept distribution." A diffusion generative model is used to fit multi-pose and multi-view images of a specific identity (e.g., a specific Corgi) into a concept distribution. By sampling from the product of this concept distribution and the victim classifier's distribution, the method generates adversarial samples that retain the original concept identity while achieving a high success rate (white-box targeted attack success rate improved from 59% of ProbAttack to 98%).

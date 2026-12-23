@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f890514a6d75f123
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry Meets Light: Leveraging Geometric Priors for Universal Photometric Stereo under Limited Multi-Illumination Cues
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13015](https://arxiv.org/abs/2511.13015)  
 **Code**: [https://github.com/marcotam2002/geounips](https://github.com/marcotam2002/geounips)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Photometric Stereo, Geometric Priors, 3D Reconstruction Foundation Model, VGGT, Perspective Projection
+**Keywords**: Photometric Stereo, Geometric Priors, 3D Reconstruction Foundation Model, VGGT, Perspective Projection  
+**Web**: [https://en.papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/](https://en.papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/)  
 
 ## TL;DR
 

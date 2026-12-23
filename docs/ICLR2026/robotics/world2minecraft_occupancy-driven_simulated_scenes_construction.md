@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c3094f905777973
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # World2Minecraft: Occupancy-Driven Simulated Scenes Construction
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 4c3094f905777973
 **Paper**: [ICLR 2026 OpenReview](https://world2minecraft.github.io/)  
 **Code**: Project page https://world2minecraft.github.io/ (Available)  
 **Area**: Robotics  
-**Keywords**: Semantic occupancy prediction, real-to-sim, Minecraft, Vision-Language Navigation, dataset construction
+**Keywords**: Semantic occupancy prediction, real-to-sim, Minecraft, Vision-Language Navigation, dataset construction  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/](https://en.papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/)  
 
 ## TL;DR
 This work converts real-world indoor scenes into voxel-aligned editable Minecraft environments using "3D semantic occupancy prediction" and builds a simulation platform for Vision-Language Navigation (VLN). Simultaneously, it utilizes Minecraft to automatically generate 100,000 occupancy annotations (MinecraftOcc dataset), serving as both a challenging benchmark and an augmentation source for real-world datasets.

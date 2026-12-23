@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e961eed55dcbd47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/medlaybench-v_a_large-scale_benchmark_for_expert-lay_semantic_alignment_in_medic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/medlaybench-v_a_large-scale_benchmark_for_expert-lay_semantic_alignment_in_medic/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedLayBench-V: A Large-Scale Benchmark for Expert-Lay Semantic Alignment in Medical Vision Language Models
 
 **Conference**: ACL 2026 Oral Findings  
 **arXiv**: [2604.05738](https://arxiv.org/abs/2604.05738)  
 **Code**: [GitHub](https://github.com/) (Provided via Project Page)  
 **Area**: Multimodal VLM / Medical NLP  
-**Keywords**: Medical Vision-Language Models, Expert-Lay Semantic Alignment, Medical Text Simplification, UMLS, Multimodal Benchmark
+**Keywords**: Medical Vision-Language Models, Expert-Lay Semantic Alignment, Medical Text Simplification, UMLS, Multimodal Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/medlaybench-v_a_large-scale_benchmark_for_expert-lay_semantic_alignment_in_medic/](https://en.papernotes.org/ACL2026/multimodal_vlm/medlaybench-v_a_large-scale_benchmark_for_expert-lay_semantic_alignment_in_medic/)  
 
 ## TL;DR
 

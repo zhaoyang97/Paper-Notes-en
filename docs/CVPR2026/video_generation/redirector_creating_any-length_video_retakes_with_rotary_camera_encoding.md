@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03fbc37f60ed3419
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/redirector_creating_any-length_video_retakes_with_rotary_camera_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/redirector_creating_any-length_video_retakes_with_rotary_camera_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReDirector: Creating Any-Length Video Retakes with Rotary Camera Encoding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_ReDirector_Creating_Any-Length_Video_Retakes_with_Rotary_Camera_Encoding_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://byeongjun-park.github.io/ReDirector/) (no open-source code found)  
 **Area**: Video Generation / Camera-Controllable Video  
-**Keywords**: Video Retaking, Camera Control, Rotary Position Embedding, RoPE, Geometry-Aware Attention
+**Keywords**: Video Retaking, Camera Control, Rotary Position Embedding, RoPE, Geometry-Aware Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/redirector_creating_any-length_video_retakes_with_rotary_camera_encoding/](https://en.papernotes.org/CVPR2026/video_generation/redirector_creating_any-length_video_retakes_with_rotary_camera_encoding/)  
 
 ## TL;DR
 ReDirector injects camera parameters as phase shifts into the Rotary Position Embedding (RoPE) of video diffusion models. It shares a single 3D RoPE across both the input video and the target retake to align spatiotemporal coordinates, enabling camera-controlled video retakes of arbitrary lengths with drastic camera motions. It significantly outperforms prior warping-based and implicit conditioning methods in terms of geometric consistency, camera controllability, and generalization to long sequences.

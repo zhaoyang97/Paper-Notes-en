@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40df5a5232eb08e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # DINO Eats CLIP: Adapting Beyond Knowns for Open-set 3D Object Retrieval
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.19432](https://arxiv.org/abs/2604.19432)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-set 3D Object Retrieval, DINO Self-supervision, Multi-view Aggregation, CLIP Semantic Transfer, Virtual Feature Regularization
+**Keywords**: Open-set 3D Object Retrieval, DINO Self-supervision, Multi-view Aggregation, CLIP Semantic Transfer, Virtual Feature Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/](https://en.papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/)  
 
 ## TL;DR
 The view encoder for open-set 3D object retrieval (open-set 3DOR) is switched from CLIP to self-supervised DINO. A lightweight "chunked aggregation" adapter (CAM) is employed to integrate local multi-view relationships, while a Virtual Feature Synthesis (VFS) module utilizes CLIP text-visual alignment to generate unseen class virtual features for regularization. Using only uni-modal visual features, this approach outperforms bi-modal CLIP-based methods across four standard benchmarks.

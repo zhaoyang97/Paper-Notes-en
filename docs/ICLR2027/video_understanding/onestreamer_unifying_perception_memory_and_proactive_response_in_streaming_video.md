@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 7b832aff91b4cee8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 7b832aff91b4cee8
 **OpenReview**: [https://openreview.net/forum?id=K9GXRUMM70](https://openreview.net/forum?id=K9GXRUMM70)  
 **Paper**: [Project Page](https://mcg-nju.github.io/OneStreamer)  
 **Area**: Video Understanding  
-**Keywords**: streaming video LLM, proactive interaction, hierarchical caption memory, state transition learning, response-time calibration
+**Keywords**: streaming video LLM, proactive interaction, hierarchical caption memory, state transition learning, response-time calibration  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/](https://en.papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/)  
 
 ## TL;DR
 OneStreamer unifies query-independent evidence recording and task response through a shared proactive generation interface—combining Proactive Hierarchical Caption Memory (PHCM), Proactive State Transition Learning (PSTL), and the evidence-aligned OneStreamer-1M corpus—enabling a single 4B model to achieve the best results across all eight online video understanding and proactive-response benchmarks.

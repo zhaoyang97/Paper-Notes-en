@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3934b57c778444dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/native_active_perception_as_reasoning_for_omni-modal_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/native_active_perception_as_reasoning_for_omni-modal_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Native Active Perception as Reasoning for Omni-Modal Understanding
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.19341](https://arxiv.org/abs/2606.19341)  
 **Code**: https://github.com/harryhsing/OmniAgent  
 **Area**: Multimodal VLM / VLM Reasoning / Long Video Understanding / Agentic RL / test-time scaling  
-**Keywords**: Active Perception, POMDP, Long Video Understanding, Agentic RL, test-time scaling
+**Keywords**: Active Perception, POMDP, Long Video Understanding, Agentic RL, test-time scaling  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/native_active_perception_as_reasoning_for_omni-modal_understanding/](https://en.papernotes.org/ICML2026/vlm_reasoning/native_active_perception_as_reasoning_for_omni-modal_understanding/)  
 
 ## TL;DR
 OmniAgent shifts long video understanding from the passive "watch-it-all" paradigm to an active perception approach of "iterative look-as-needed." Using an Observation-Thought-Action (OTA) loop within a native omni-modal model, it distills audio-visual cues into persistent text memory and immediately discards raw media, thereby decoupling reasoning costs from video duration. Combined with Agentic SFT for cold-starting and Agentic RL with TAURA, the 7B model achieves 50.5% on LVBench, surpassing the 10x larger Qwen2.5-VL-72B (47.3%), and exhibits positive test-time scaling where performance improves with more reasoning turns.

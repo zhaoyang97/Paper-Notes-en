@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 856547e11a193724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/redefining_creative_in_dictionary_towards_an_enhanced_semantic_understanding_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/redefining_creative_in_dictionary_towards_an_enhanced_semantic_understanding_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Redefining <Creative> in Dictionary: Towards an Enhanced Semantic Understanding of Creative Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.24160](https://arxiv.org/abs/2410.24160)  
 **Code**: [https://github.com/fu-feng/CreTok](https://github.com/fu-feng/CreTok)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Creative Generation, Textual Concept Composition, Token Redefinition, Meta-Creativity, Diffusion Models
+**Keywords**: Creative Generation, Textual Concept Composition, Token Redefinition, Meta-Creativity, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/redefining_creative_in_dictionary_towards_an_enhanced_semantic_understanding_of_/](https://en.papernotes.org/CVPR2025/image_generation/redefining_creative_in_dictionary_towards_an_enhanced_semantic_understanding_of_/)  
 
 ## TL;DR
 

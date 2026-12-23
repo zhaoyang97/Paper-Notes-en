@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2b7681d8d2cc9ccd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExoPredicator: Learning Abstract Models of Dynamic Worlds for Robot Planning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2b7681d8d2cc9ccd
 **Code**: None  
 **Area**: Robot Planning / World Models  
 **Keywords**: Abstract World Models, Exogenous Causal Processes, Temporal Planning, Predicate Invention, Variational Inference, LLM-guided  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/](https://en.papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/)  
 
 ## TL;DR
 The ExoPredicator framework is proposed to jointly learn symbolic state abstractions and causal processes (comprising endogenous actions and exogenous mechanisms). By combining Variational Bayesian Inference with LLM proposals, it learns causal world models with stochastic delays from a minimal number of trajectories, enabling rapid generalized planning across five tabletop robotic environments.

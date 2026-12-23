@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f55ab22f03ff368
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/avat3r_large_animatable_gaussian_reconstruction_model_for_hi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/avat3r_large_animatable_gaussian_reconstruction_model_for_hi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Avat3r: Large Animatable Gaussian Reconstruction Model for High-fidelity 3D Head Avatars
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.20220](https://arxiv.org/abs/2502.20220)  
 **Code**: No public code  
 **Area**: Human Understanding
-**Keywords**: 3D Gaussian, head avatar reconstruction, facial animation, large reconstruction model, feed-forward inference
+**Keywords**: 3D Gaussian, head avatar reconstruction, facial animation, large reconstruction model, feed-forward inference  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/avat3r_large_animatable_gaussian_reconstruction_model_for_hi/](https://en.papernotes.org/ICCV2025/human_understanding/avat3r_large_animatable_gaussian_reconstruction_model_for_hi/)  
 
 ## TL;DR
 This paper presents Avat3r — the first animatable large reconstruction model (LRM) that regresses high-quality drivable 3D Gaussian head avatars from only 4 input images in a feed-forward manner. By integrating DUSt3R positional maps and Sapiens semantic features as priors, and modeling expression-driven animation via simple cross-attention, Avat3r substantially outperforms existing methods on the Ava256 and NeRSemble datasets.

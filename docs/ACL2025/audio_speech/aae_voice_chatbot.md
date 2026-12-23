@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb7a9f4c247b5aaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/aae_voice_chatbot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/aae_voice_chatbot/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding A Voice: Exploring the Potential of African American Dialect and Voice Generation for Chatbots
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.03441](https://arxiv.org/abs/2501.03441)  
 **Code**: [https://github.com/emorynlp/AAVE-Chat](https://github.com/emorynlp/AAVE-Chat)  
 **Area**: Audio & Speech / Dialogue Systems  
-**Keywords**: Speech Dialogue, Dialect Generation, Chatbots, Personalization, African American Vernacular English (AAVE)
+**Keywords**: Speech Dialogue, Dialect Generation, Chatbots, Personalization, African American Vernacular English (AAVE)  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/aae_voice_chatbot/](https://en.papernotes.org/ACL2025/audio_speech/aae_voice_chatbot/)  
 
 ## TL;DR
 This work presents a systematic study on integrating African American English (AAE) into chatbots across text and speech modalities. It reveals that while text-based AAE hurts the user experience, speech-based chatbots paired with an African American accent are favored by AAE speakers, highlighting the crucial role of modality choice in linguistic personalization.

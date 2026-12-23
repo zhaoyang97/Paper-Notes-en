@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fc96ee8ee016e4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Video Motion Editing with 3D Point Tracks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Generative_Video_Motion_Editing_with_3D_Point_Tracks_CVPR_2026_paper.html)  
 **Code**: https://edit-by-track.github.io (Project Page)  
 **Area**: Video Generation / Video Editing  
-**Keywords**: Video Motion Editing, 3D Point Tracks, Video Diffusion, Video-to-Video, Camera and Object Motion
+**Keywords**: Video Motion Editing, 3D Point Tracks, Video Diffusion, Video-to-Video, Camera and Object Motion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/](https://en.papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/)  
 
 ## TL;DR
 This paper proposes **Edit-by-Track**: a V2V video diffusion model conditioned on a "source video + a pair of source/target 3D point tracks." By using 3D tracks to establish sparse correspondences between source and target, it enables simultaneous editing of camera perspective and object motion (including occlusion, depth ordering, and non-rigid deformation), outperforming existing I2V/inpaint-based methods on DyCheck and in-the-wild videos.

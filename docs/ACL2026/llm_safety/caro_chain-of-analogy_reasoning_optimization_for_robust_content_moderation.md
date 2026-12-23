@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f5f04f3ece15ca1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CarO: Chain-of-Analogy Reasoning Optimization for Robust Content Moderation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.10504](https://arxiv.org/abs/2604.10504)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Content Moderation, Analogical Reasoning, Direct Preference Optimization, LLM Reasoning, Decision Shortcuts
+**Keywords**: Content Moderation, Analogical Reasoning, Direct Preference Optimization, LLM Reasoning, Decision Shortcuts  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/](https://en.papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/)  
 
 ## TL;DR
 This paper proposes CarO (Chain-of-Analogy Reasoning Optimization), a two-stage training framework. It uses RAG to guide the generation of analogy reasoning chains followed by SFT and customized DPO optimization. This allows LLMs to autonomously generate analogical reference cases for content moderation during inference. On ambiguous moderation benchmarks, it achieves an average F1 improvement of 24.9%, significantly surpassing reasoning models (DeepSeek R1) and specialized moderation models (LLaMA Guard).

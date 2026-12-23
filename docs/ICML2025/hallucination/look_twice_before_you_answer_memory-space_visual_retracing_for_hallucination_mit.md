@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da71f9101276a592
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Look Twice Before You Answer: Memory-Space Visual Retracing for Hallucination Mitigation in Multimodal Large Language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2410.03577](https://arxiv.org/abs/2410.03577)  
 **Code**: [GitHub](https://github.com/1zhou-Wang/MemVR)  
 **Area**: Hallucination Detection  
-**Keywords**: MLLM, hallucination, visual retracing, FFN key-value memory, decoding strategy
+**Keywords**: MLLM, hallucination, visual retracing, FFN key-value memory, decoding strategy  
+**Web**: [https://en.papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/](https://en.papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/)  
 
 ## TL;DR
 This paper proposes the MemVR decoding paradigm, which reinjects visual tokens as supplementary evidence into intermediate trigger layers through the key-value memory mechanism of FFNs. This "look-twice" mechanism mitigates hallucinations in MLLMs without introducing additional inference overhead.

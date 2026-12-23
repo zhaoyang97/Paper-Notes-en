@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0915d74f1e1a88d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffusionFF: A Diffusion-based Framework for Joint Face Forgery Detection and Fine-Grained Artifact Localization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b0915d74f1e1a88d
 **Code**: None (Not provided in the paper)  
 **Area**: Safety  
 **Keywords**: Face Forgery Detection, Artifact Localization, Diffusion Models, DSSIM map, Encoder-Decoder  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/](https://en.papernotes.org/CVPR2026/llm_safety/diffusionff_a_diffusion-based_framework_for_joint_face_forgery_detection_and_fin/)  
 
 ## TL;DR
 DiffusionFF repurposes a pre-trained forgery detector as an "artifact encoder" and a denoising diffusion model as an "artifact decoder." Using multi-scale forgery features as conditions, it progressively generates fine-grained DSSIM artifact localization maps, which are subsequently fused back into the detector for classification, achieving SOTA results in both detection and localization tasks.

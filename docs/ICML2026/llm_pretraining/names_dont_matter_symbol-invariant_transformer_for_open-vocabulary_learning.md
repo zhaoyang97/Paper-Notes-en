@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe641f3af407f71f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/names_dont_matter_symbol-invariant_transformer_for_open-vocabulary_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/names_dont_matter_symbol-invariant_transformer_for_open-vocabulary_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Names Don't Matter: Symbol-Invariant Transformer for Open-Vocabulary Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.23169](https://arxiv.org/abs/2601.23169)  
 **Code**: https://bu-depend-lab.github.io/Symbol-Invariant-Transformer/ (Project Page)  
 **Area**: LLM Pre-training / Transformer Architecture / Symbolic Reasoning / Open Vocabulary  
-**Keywords**: Symbol Invariance, alpha-equivalence, Parallel Embedding Streams, Open-Vocabulary Generalization, LTL
+**Keywords**: Symbol Invariance, alpha-equivalence, Parallel Embedding Streams, Open-Vocabulary Generalization, LTL  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/names_dont_matter_symbol-invariant_transformer_for_open-vocabulary_learning/](https://en.papernotes.org/ICML2026/llm_pretraining/names_dont_matter_symbol-invariant_transformer_for_open-vocabulary_learning/)  
 
 ## TL;DR
 The authors modify the Transformer into a structure with "a shared-weight parallel embedding stream for each interchangeable symbol + cross-stream aggregated attention." This architecture-level design guarantees identical outputs for variable renaming (alpha-equivalence) and allows the inclusion of new symbols not seen during training into the vocabulary during testing. It outperforms comparable baselines and even GPT-5.2 on propositional logic and LTL witness generation tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b5ab222f6235f28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIC: Maximizing Informational Capacity in Adaptive Representations via Isotropic Subspace Alignment
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29987](https://arxiv.org/abs/2605.29987)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Representation Learning / Matryoshka Embedding  
-**Keywords**: Matryoshka Representations, Embedding Compression, Subspace Alignment, Spectral Isotropy, Self-Distillation
+**Keywords**: Matryoshka Representations, Embedding Compression, Subspace Alignment, Spectral Isotropy, Self-Distillation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/](https://en.papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/)  
 
 ## TL;DR
 This paper proposes MIC, which adds two geometric regularizations—SCR (limiting correlation between prefix/residual subspaces) and SIR (enforcing uniform variance for prefixes + hyperspherical uniformity)—on top of Matryoshka Representation Learning (MRL). This allows the model to maintain high discriminativeness even when truncated to extremely low dimensions such as 16/32/64, on average surpassing baselines like MRL and ESE.

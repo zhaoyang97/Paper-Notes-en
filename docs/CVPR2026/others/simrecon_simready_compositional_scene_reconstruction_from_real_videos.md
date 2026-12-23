@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 66535ccb14080cc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/simrecon_simready_compositional_scene_reconstruction_from_real_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/simrecon_simready_compositional_scene_reconstruction_from_real_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimRecon: SimReady Compositional Scene Reconstruction from Real Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02133](https://arxiv.org/abs/2603.02133)  
 **Code**: [https://xiac20.github.io/SimRecon/](https://xiac20.github.io/SimRecon/)  
 **Area**: Others  
-**Keywords**: Compositional Scene Reconstruction, Sim-Ready, Scene Graph, Active View Optimization, Physical Assembly
+**Keywords**: Compositional Scene Reconstruction, Sim-Ready, Scene Graph, Active View Optimization, Physical Assembly  
+**Web**: [https://en.papernotes.org/CVPR2026/others/simrecon_simready_compositional_scene_reconstruction_from_real_videos/](https://en.papernotes.org/CVPR2026/others/simrecon_simready_compositional_scene_reconstruction_from_real_videos/)  
 
 ## TL;DR
 

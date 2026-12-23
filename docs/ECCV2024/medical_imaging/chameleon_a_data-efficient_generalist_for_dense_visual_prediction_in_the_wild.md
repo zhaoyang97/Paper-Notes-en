@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ae03247bb92d94f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chameleon: A Data-Efficient Generalist for Dense Visual Prediction in the Wild
 
 **Conference**: ECCV2024  
 **arXiv**: [2404.18459](https://arxiv.org/abs/2404.18459)  
 **Code**: [GitGyun/chameleon](https://github.com/GitGyun/chameleon)  
 **Area**: Medical Imaging  
-**Keywords**: vision generalist, low-shot learning, dense prediction, meta-learning, token matching
+**Keywords**: vision generalist, low-shot learning, dense prediction, meta-learning, token matching  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/](https://en.papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/)  
 
 ## TL;DR
 

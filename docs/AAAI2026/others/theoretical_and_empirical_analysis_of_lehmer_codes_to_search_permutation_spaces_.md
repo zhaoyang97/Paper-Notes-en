@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0f442a856b2863ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretical and Empirical Analysis of Lehmer Codes to Search Permutation Spaces with Evolutionary Algorithms
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19089](https://arxiv.org/abs/2511.19089)  
 **Code**: [https://github.com/TrendMYX/LehmerEA](https://github.com/TrendMYX/LehmerEA)  
 **Area**: Evolutionary Algorithms / Combinatorial Optimization
-**Keywords**: Lehmer Code, Permutation Space, Evolutionary Algorithms, Runtime Analysis, Combinatorial Optimization
+**Keywords**: Lehmer Code, Permutation Space, Evolutionary Algorithms, Runtime Analysis, Combinatorial Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/](https://en.papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ tags:
   - "numerical stability"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient, Accurate and Stable Gradients for Neural ODEs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2410.11648](https://arxiv.org/abs/2410.11648)  
 **Code**: [https://github.com/sammccallum/reversible-solvers](https://github.com/sammccallum/reversible-solvers)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Neural ODEs, algebraically reversible solvers, backpropagation, adjoint sensitivity, numerical stability
+**Keywords**: Neural ODEs, algebraically reversible solvers, backpropagation, adjoint sensitivity, numerical stability  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/](https://en.papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/)  
 
 ## TL;DR
 Introduces a general class of algebraically reversible single-step ODE solvers that achieve exact gradients, high-order convergence, and non-zero linear stability, training Neural ODEs in $\mathcal{O}(n)$ time and $\mathcal{O}(1)$ memory to strictly outperform recursive checkpointing.

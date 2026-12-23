@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 11a9551c36f97f33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # How NOT to benchmark your SITE metric: Beyond Static Leaderboards and Towards Realistic Evaluation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 11a9551c36f97f33
 **Code**: Provided with supplementary materials (including reproduction scripts and Jupyter notebooks)  
 **Area**: Transferability Evaluation / Model Selection / Benchmarking Methodology  
 **Keywords**: Transferability Estimation, SITE, Model Selection, Benchmark Critique, Weighted Kendall's Tau, Static Ranking  
+**Web**: [https://en.papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/](https://en.papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/)  
 
 ## TL;DR
 This paper empirically debunked three fundamental flaws in the standard benchmarks used in the "Source Independent Transferability Estimation (SITE)" field—unrealistic model spaces, leaderboards exploitable by static rankings, and score scales unrelated to real accuracy differences. It demonstrated that a static heuristic ranking, which ignores data entirely, outperforms all sophisticated SITE metrics. Consequently, the authors provided best practices for constructing more realistic benchmarks and introduced a new benchmark suite.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4601bcf04ccf9071
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/negmerge_sign-consensual_weight_merging_for_machine_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/negmerge_sign-consensual_weight_merging_for_machine_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # NegMerge: Sign-Consensual Weight Merging for Machine Unlearning
 
 **Conference**: ICML2025  
 **arXiv**: [2410.05583](https://arxiv.org/abs/2410.05583)  
 **Code**: [naver-ai/negmerge](https://github.com/naver-ai/negmerge)  
 **Area**: Machine Unlearning  
-**Keywords**: Machine Unlearning, Task Arithmetic, Model Merging, Weight Sign Agreement, CLIP
+**Keywords**: Machine Unlearning, Task Arithmetic, Model Merging, Weight Sign Agreement, CLIP  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/negmerge_sign-consensual_weight_merging_for_machine_unlearning/](https://en.papernotes.org/ICML2025/llm_safety/negmerge_sign-consensual_weight_merging_for_machine_unlearning/)  
 
 ## TL;DR
 

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 992c4a4ad609ad68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChildMandarin: A Comprehensive Mandarin Speech Dataset for Young Children Aged 3-5
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 992c4a4ad609ad68
 - **Code**: [https://github.com/flageval-baai/ChildMandarin](https://github.com/flageval-baai/ChildMandarin)
 - **Area**: Others (Speech)
 - **Keywords**: Child Speech Recognition, Mandarin Speech Dataset, 3-5 Years Old Children, ASR, Speaker Verification
+- **Web**: [https://en.papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/](https://en.papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/)
 
 ## TL;DR
 

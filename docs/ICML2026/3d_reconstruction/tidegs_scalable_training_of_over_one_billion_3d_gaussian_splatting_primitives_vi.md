@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a550b2f177849db4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # TideGS: Scalable Training of Over One Billion 3D Gaussian Splatting Primitives via Out-of-Core Optimization
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: a550b2f177849db4
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3DGS, out-of-core, SSD-CPU-GPU tiered storage, visibility sparsity, trajectory differential streaming  
+**Web**: [https://en.papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/](https://en.papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/)  
 
 ## TL;DR
 TideGS migrates the 3DGS parameter table to an SSD, virtualizing it into "blocks" while utilizing GPU VRAM as a cache for the view-frustum visibility working set. Coupled with a three-stage asynchronous pipeline and trajectory-adaptive differential streaming, it pushes the scale of trainable Gaussians from approximately 11M (native 3DGS) or 105M (CLM) to **over 1 billion** on a single 24 GB GPU, achieving large-scene reconstruction quality superior to all evaluated single-GPU baselines.

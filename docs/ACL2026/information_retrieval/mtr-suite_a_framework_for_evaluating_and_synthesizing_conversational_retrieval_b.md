@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ea610c23ac293318
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTR-Suite: A Framework for Evaluating and Synthesizing Conversational Retrieval Benchmarks
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: ea610c23ac293318
 **Code**: https://github.com/rangehow/mtr-suite  
 **Area**: Information Retrieval / Conversational Retrieval  
 **Keywords**: Conversational Retrieval, RAG Evaluation, Synthetic Benchmarks, LLM-as-a-Judge, Greedy Traversal Clustering  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/](https://en.papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/)  
 
 ## TL;DR
 MTR-Suite proposes a comprehensive framework spanning benchmark auditing, conversational data synthesis, and retrieval evaluation. It utilizes MTR-Eval to diagnose annotation quality and MTR-Pipeline to generate MTR-Bench—a challenging multi-turn retrieval benchmark—at approximately 1/400 of the cost of manual labor.

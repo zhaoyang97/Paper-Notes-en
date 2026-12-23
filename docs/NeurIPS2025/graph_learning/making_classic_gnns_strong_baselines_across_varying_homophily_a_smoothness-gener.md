@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62ecca21691a9a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making Classic GNNs Strong Baselines Across Varying Homophily: A Smoothness-Generalization Perspective
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.09805](https://arxiv.org/abs/2412.09805)  
 **Code**: [https://github.com/galogm/IGNN](https://github.com/galogm/IGNN)  
 **Area**: Graph Learning / Node Classification
-**Keywords**: GNN, Homophily, Heterophily, Smoothness-Generalization Dilemma, IGNN
+**Keywords**: GNN, Homophily, Heterophily, Smoothness-Generalization Dilemma, IGNN  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/](https://en.papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/)  
 
 ## TL;DR
 This paper theoretically reveals the smoothness-generalization dilemma inherent in GNN message passing, and proposes the IGNN framework with three minimal design principles — separative neighborhood transformation, inceptive aggregation, and neighborhood relationship learning — to systematically alleviate this dilemma. IGNN achieves top performance among 30 baselines and demonstrates universality across both homophilic and heterophilic graphs.

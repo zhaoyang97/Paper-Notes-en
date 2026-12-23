@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65a2ec0a85f864ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAG: Hierarchical Demographic Tree-based Agent Generation for Topic-Adaptive Simulation
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.05656](https://arxiv.org/abs/2601.05656)  
 **Code**: [https://github.com/Libra117/HAG](https://github.com/Libra117/HAG)  
 **Area**: LLM Agent  
-**Keywords**: Agent Generation, Population Simulation, Hierarchical Decision-making, Topic-Adaptive, Agent-Based Modeling
+**Keywords**: Agent Generation, Population Simulation, Hierarchical Decision-making, Topic-Adaptive, Agent-Based Modeling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/](https://en.papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/)  
 
 ## TL;DR
 The HAG framework is proposed, formalizing population Agent generation as a two-stage hierarchical decision process. It uses a world knowledge model to construct a topic-adaptive demographic distribution tree for macro-distribution alignment, followed by real data retrieval and Agent augmentation to ensure micro-level individual consistency. On multi-domain benchmarks, it reduces aggregate alignment error by an average of 37.7% and improves sociological consistency by 18.8%.

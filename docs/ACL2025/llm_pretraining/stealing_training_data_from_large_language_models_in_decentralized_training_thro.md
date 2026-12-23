@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 112cf377132c9d26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/stealing_training_data_from_large_language_models_in_decentralized_training_thro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/stealing_training_data_from_large_language_models_in_decentralized_training_thro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stealing Training Data from Large Language Models in Decentralized Training through Activation Inversion Attack
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.16086](https://arxiv.org/abs/2502.16086)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: decentralized training, activation inversion, privacy attack, pipeline parallelism, data leakage
+**Keywords**: decentralized training, activation inversion, privacy attack, pipeline parallelism, data leakage  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/stealing_training_data_from_large_language_models_in_decentralized_training_thro/](https://en.papernotes.org/ACL2025/llm_pretraining/stealing_training_data_from_large_language_models_in_decentralized_training_thro/)  
 
 ## TL;DR
 

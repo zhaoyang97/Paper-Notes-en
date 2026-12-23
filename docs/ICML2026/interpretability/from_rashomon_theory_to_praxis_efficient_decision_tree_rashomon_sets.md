@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb4894cdf8caf482
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Rashomon Theory to PRAXIS: Efficient Decision Tree Rashomon Sets
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00202](https://arxiv.org/abs/2606.00202)  
 **Code**: https://github.com/zakk-h/PRAXIS  
 **Area**: Explainable Machine Learning / Rashomon Sets / Sparse Decision Trees  
-**Keywords**: Rashomon Sets, Sparse Decision Trees, Approximation Algorithms, Proxy Optimization, Branch-and-Bound
+**Keywords**: Rashomon Sets, Sparse Decision Trees, Approximation Algorithms, Proxy Optimization, Branch-and-Bound  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/](https://en.papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/)  
 
 ## TL;DR
 PRAXIS utilizes a "fast but approximate" proxy algorithm (an improved version of LicketySPLIT) to estimate the optimal objective value of subproblems, enabling "expand-on-demand" pruning search for sparse decision tree Rashomon sets. This reduces runtime and memory complexity from being exponential in tree space to "polynomial time per output tree," successfully processing datasets with 11M samples and 472 features while maintaining recall $\ge 0.98$.

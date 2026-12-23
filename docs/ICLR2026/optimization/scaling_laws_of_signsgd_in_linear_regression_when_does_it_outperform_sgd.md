@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cccc6c3c1166344
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws of SignSGD in Linear Regression: When Does It Outperform SGD?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.02069](https://arxiv.org/abs/2603.02069)  
 **Code**: None  
 **Area**: Optimization Theory  
-**Keywords**: SignSGD, Scaling Laws, Linear Regression, Random Features, Learning Rate Scheduling
+**Keywords**: SignSGD, Scaling Laws, Linear Regression, Random Features, Learning Rate Scheduling  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd/](https://en.papernotes.org/ICLR2026/optimization/scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd/)  
 
 ## TL;DR
 

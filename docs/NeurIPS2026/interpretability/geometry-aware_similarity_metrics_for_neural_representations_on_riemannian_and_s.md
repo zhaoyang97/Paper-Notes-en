@@ -16,6 +16,9 @@ date: 2026-12-19
 content_hash: 5a1a1a798e7d57c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ content_hash: 5a1a1a798e7d57c4
 **OpenReview**: [https://openreview.net/forum?id=evbVz4WWXN](https://openreview.net/forum?id=evbVz4WWXN)  
 **Paper**: [https://arxiv.org/abs/2603.28764](https://arxiv.org/abs/2603.28764)  
 **Area**: Interpretability  
-**Keywords**: Neural Representation Similarity, Riemannian Geometry, Intrinsic Geometry, Pullback Metric, Spectral Ratio
+**Keywords**: Neural Representation Similarity, Riemannian Geometry, Intrinsic Geometry, Pullback Metric, Spectral Ratio  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/](https://en.papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/)  
 
 ## TL;DR
 This paper introduces Metric Similarity Analysis (MSA), a Riemannian framework that compares the intrinsic geometry of neural representations via pullback metrics, the Fisher-Rao information metric, and a bounded generalized eigenvalue spectral ratio distance, cleanly separating underlying computational mechanisms across rich/lazy MLPs, RNN/SSM dynamical systems, and StableDiffusionXL where extrinsic measures fail.

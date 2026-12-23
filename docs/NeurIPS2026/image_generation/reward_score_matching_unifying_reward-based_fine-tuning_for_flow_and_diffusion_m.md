@@ -16,6 +16,9 @@ tags:
 - Policy Gradient Alignment
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Score Matching: Unifying Reward-based Fine-tuning for Flow and Diffusion Models
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=1kkqc5AcDy](https://openreview.net/forum?id=1kkqc5AcDy)  
 **Code**: [https://github.com/jaylee2000/rsm](https://github.com/jaylee2000/rsm)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Flow Matching, Reward Fine-Tuning, Reward Score Matching, Policy Gradient Alignment
+**Keywords**: Diffusion Models, Flow Matching, Reward Fine-Tuning, Reward Score Matching, Policy Gradient Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/](https://en.papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/)  
 
 ## TL;DR
 The paper proposes Reward Score Matching (RSM), a unifying score-matching framework that reframes fragmented reward-based fine-tuning paradigms into regression against an optimal value-guided score target, explaining existing heuristics via bias-variance-compute tradeoffs and delivering redesigns that cut training cost by up to 5x.

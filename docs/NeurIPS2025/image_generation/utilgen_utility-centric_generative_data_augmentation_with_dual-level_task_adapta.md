@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abeaaa3e55e3f1a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/) for clean math rendering, diagrams, and cross-venue search.
+
 # UtilGen: Utility-Centric Generative Data Augmentation with Dual-Level Task Adaptation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24262](https://arxiv.org/abs/2510.24262)  
 **Code**: Not available  
 **Area**: Diffusion Models / Image Generation / Data Augmentation
-**Keywords**: Data Augmentation, Task Utility, Diffusion Models, Bi-level Optimization, DPO
+**Keywords**: Data Augmentation, Task Utility, Diffusion Models, Bi-level Optimization, DPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/](https://en.papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/)  
 
 ## TL;DR
 

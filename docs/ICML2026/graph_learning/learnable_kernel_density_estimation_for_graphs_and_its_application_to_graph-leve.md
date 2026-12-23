@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4fc47022544f0bc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnable Kernel Density Estimation for Graphs and Its Application to Graph-Level Anomaly Detection
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 4fc47022544f0bc0
 **Code**: To be confirmed  
 **Area**: Graph Learning / Graph Anomaly Detection  
 **Keywords**: Graph Density Estimation, Kernel Density Estimation, Deep MMD, Spectral Perturbation, Graph-Level Anomaly Detection  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/](https://en.papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/)  
 
 ## TL;DR
 LGKDE embeds each graph as a "node distribution" using a learnable deep MMD metric, overlays a multi-scale kernel density estimation (KDE) on this metric space, and trains end-to-end via a self-supervised contrastive signal where "normal graph density is higher than its structure-aware perturbed version." This provides the first unified framework for graph-level density estimation with theoretical guarantees—including consistency, convergence rates, robustness, and generalization bounds—while consistently outperforming strong GNN, contrastive, and one-class baselines across over ten graph anomaly detection benchmarks.

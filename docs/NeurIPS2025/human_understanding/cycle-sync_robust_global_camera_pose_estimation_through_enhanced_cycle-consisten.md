@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3932ccfa4467d945
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/cycle-sync_robust_global_camera_pose_estimation_through_enhanced_cycle-consisten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/cycle-sync_robust_global_camera_pose_estimation_through_enhanced_cycle-consisten/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cycle-Sync: Robust Global Camera Pose Estimation through Enhanced Cycle-Consistent Synchronization
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.02329](https://arxiv.org/abs/2511.02329)  
 **Code**: [GitHub](https://github.com/sli743/Cycle-Sync)  
 **Area**: Human Understanding
-**Keywords**: Structure-from-Motion, camera position estimation, cycle consistency, robust optimization, message passing
+**Keywords**: Structure-from-Motion, camera position estimation, cycle consistency, robust optimization, message passing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/cycle-sync_robust_global_camera_pose_estimation_through_enhanced_cycle-consisten/](https://en.papernotes.org/NeurIPS2025/human_understanding/cycle-sync_robust_global_camera_pose_estimation_through_enhanced_cycle-consisten/)  
 
 ## TL;DR
 Cycle-Sync is a global camera pose estimation framework that extends Message Passing Least Squares (MPLS) to camera position estimation, introduces a Welsch-type robust loss and cycle-consistency weighting, and surpasses all baselines—including complete SfM pipelines with bundle adjustment (BA)—without requiring BA.

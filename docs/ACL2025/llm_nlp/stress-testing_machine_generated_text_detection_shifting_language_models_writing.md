@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8bfb16cdc21c2cba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stress-testing Machine Generated Text Detection: Shifting Language Models Writing Style to Fool Detectors
 
 **Conference**: ACL2025  
 **arXiv**: [2505.24523](https://arxiv.org/abs/2505.24523)  
 **Code**: [gpucce/control_mgt](https://github.com/gpucce/control_mgt)  
 **Area**: LLM/NLP  
-**Keywords**: Machine-Generated Text Detection, Adversarial Attacks, DPO, Linguistic Style Transfer, Robustness Evaluation, Linguistic Feature Analysis
+**Keywords**: Machine-Generated Text Detection, Adversarial Attacks, DPO, Linguistic Style Transfer, Robustness Evaluation, Linguistic Feature Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/](https://en.papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/)  
 
 ## TL;DR
 Fine-tuning LLMs via DPO aligns their writing style with the linguistic feature distribution of human text, generating machine-generated text (MGT) that is significantly harder to detect, exposing the over-reliance of existing MGT detectors on shallow linguistic cues.

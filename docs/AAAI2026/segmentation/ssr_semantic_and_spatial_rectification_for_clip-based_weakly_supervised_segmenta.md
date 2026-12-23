@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb73a5ce8ce9a11d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/ssr_semantic_and_spatial_rectification_for_clip-based_weakly_supervised_segmenta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/ssr_semantic_and_spatial_rectification_for_clip-based_weakly_supervised_segmenta/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSR: Semantic and Spatial Rectification for CLIP-based Weakly Supervised Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.01701](https://arxiv.org/abs/2512.01701)  
 **Code**: None  
 **Area**: Segmentation
-**Keywords**: Weakly supervised semantic segmentation, CLIP, cross-modal prototype alignment, superpixel-guided correction, class activation map
+**Keywords**: Weakly supervised semantic segmentation, CLIP, cross-modal prototype alignment, superpixel-guided correction, class activation map  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/ssr_semantic_and_spatial_rectification_for_clip-based_weakly_supervised_segmenta/](https://en.papernotes.org/AAAI2026/segmentation/ssr_semantic_and_spatial_rectification_for_clip-based_weakly_supervised_segmenta/)  
 
 ## TL;DR
 

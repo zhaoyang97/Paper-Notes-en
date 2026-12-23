@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a542f386158f9861
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Complete Merger Identification at Cosmic Noon with Deep Learning
 
 **Conference**: NeurIPS 2025 (ML4PS Workshop)
 **arXiv**: [2511.15006](https://arxiv.org/abs/2511.15006)  
 **Code**: [https://github.com/alschechter/NeurIPSCosmicNoonMergerID](https://github.com/alschechter/NeurIPSCosmicNoonMergerID)  
 **Area**: Astrophysics / Deep Learning
-**Keywords**: Galaxy merger identification, ResNet18, Cosmic noon, IllustrisTNG, Grad-CAM
+**Keywords**: Galaxy merger identification, ResNet18, Cosmic noon, IllustrisTNG, Grad-CAM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/](https://en.papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/)  
 
 ## TL;DR
 A ResNet18 is trained on simulated HST CANDELS images generated from IllustrisTNG50, demonstrating for the first time that deep learning can successfully identify galaxy mergers at high redshift $1<z<1.5$, including minor mergers ($\mu \geq 1/10$) and low-mass galaxies ($M_\star > 10^8 M_\odot$), achieving an overall accuracy of ~73%. Model behavior is further analyzed through Grad-CAM and UMAP.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b670093358bef4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Missing Piece for Open-Source Reasoning Models: A Dataset to Mitigate Cold-Starting Short CoT LLMs in RL
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02338](https://arxiv.org/abs/2506.02338)  
 **Code**: Yes (code, dataset, and models are publicly released)  
 **Area**: LLM Reasoning  
-**Keywords**: Long Chain-of-Thought, Cold-Start, Reinforcement Learning, Reasoning Models, Thinking Budget Control
+**Keywords**: Long Chain-of-Thought, Cold-Start, Reinforcement Learning, Reasoning Models, Thinking Budget Control  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/](https://en.papernotes.org/ACL2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/)  
 
 ## TL;DR
 

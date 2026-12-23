@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17036b575bab1ae3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal 1/3 Time Scaling in Learning Spiked Distributions
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03685](https://arxiv.org/abs/2602.03685)  
 **Code**: https://github.com/liuyz0/TimeScaling  
 **Area**: Interpretability / Model Scaling Laws / Optimization Dynamics  
-**Keywords**: Neural scaling laws, time scaling exponent, power-law convergence, softmax-cross entropy, spiked distribution
+**Keywords**: Neural scaling laws, time scaling exponent, power-law convergence, softmax-cross entropy, spiked distribution  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/](https://en.papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/)  
 
 ## TL;DR
 By analyzing the mathematical properties of softmax and cross-entropy when learning spiked probability distributions, this paper reveals the fundamental cause of the universal 1/3 power-law decay in LLM training loss—an optimization bottleneck at the architectural level independent of data structure.

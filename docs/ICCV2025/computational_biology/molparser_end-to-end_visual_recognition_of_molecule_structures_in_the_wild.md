@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d676493b82c8fa83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # MolParser: End-to-end Visual Recognition of Molecule Structures in the Wild
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: d676493b82c8fa83
 - **Code/Data**: Publicly available on HuggingFace (MolParser-7M dataset)
 - **Area**: Multimodal VLM
 - **Keywords**: OCSR, molecular recognition, SMILES, end-to-end, active learning, Markush structure
+- **Web**: [https://en.papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/](https://en.papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/)
 
 ## TL;DR
 

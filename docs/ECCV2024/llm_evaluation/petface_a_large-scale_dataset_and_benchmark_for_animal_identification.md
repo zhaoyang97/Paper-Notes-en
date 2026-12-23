@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e30012cae170e86e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # PetFace: A Large-Scale Dataset and Benchmark for Animal Identification
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13555](https://arxiv.org/abs/2407.13555)  
 **Code**: Yes ([https://dahlian00.github.io/PetFacePage/](https://dahlian00.github.io/PetFacePage/))  
 **Area**: LLM Evaluation  
-**Keywords**: Animal Identification, Face Recognition, Large-Scale Dataset, Re-identification, Benchmark
+**Keywords**: Animal Identification, Face Recognition, Large-Scale Dataset, Re-identification, Benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/](https://en.papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/)  
 
 ## TL;DR
 

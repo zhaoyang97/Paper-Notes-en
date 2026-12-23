@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f5c92fb3e0a62df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/regret-guided_search_control_for_efficient_learning_in_alphazero/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/regret-guided_search_control_for_efficient_learning_in_alphazero/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regret-Guided Search Control for Efficient Learning in AlphaZero
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.20809](https://arxiv.org/abs/2602.20809)  
 **Code**: [Project Page](https://rlg.iis.sinica.edu.tw/papers/rgsc)  
 **Area**: Reinforcement Learning  
-**Keywords**: AlphaZero, search control, regret network, MCTS, board games
+**Keywords**: AlphaZero, search control, regret network, MCTS, board games  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/regret-guided_search_control_for_efficient_learning_in_alphazero/](https://en.papernotes.org/ICLR2026/reinforcement_learning/regret-guided_search_control_for_efficient_learning_in_alphazero/)  
 
 ## TL;DR
 

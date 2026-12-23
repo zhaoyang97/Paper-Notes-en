@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5f535e23aa903002
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiddenEcho: Mitigating Noise Amplification in Differentially Private LLMs with Hidden-State Correction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5f535e23aa903002
 **Code**: [https://github.com/liwh011/hidden-echo](https://github.com/liwh011/hidden-echo)  
 **Area**: LLM Privacy Protection / Differential Privacy / Model-as-a-Service  
 **Keywords**: Differential Privacy, Noise Amplification, Hidden-state Denoising, Split Learning, Information Bottleneck  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/](https://en.papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/)  
 
 ## TL;DR
 To address the issue of Differential Privacy (DP) noise amplifying layer-by-layer within LLM transformer blocks and degrading downstream task performance, HiddenEcho allows the server to return intermediate hidden states to the client. A lightweight denoising module performs end-to-end layer-wise noise correction based on clean embeddings without requiring pre-training. Meanwhile, communication overhead is reduced by over 85% through gradient-based layer selection and Information Bottleneck compression.

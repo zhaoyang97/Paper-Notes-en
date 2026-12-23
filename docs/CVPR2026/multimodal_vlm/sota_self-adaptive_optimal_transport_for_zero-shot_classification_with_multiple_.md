@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cd58ad4546dfb16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/sota_self-adaptive_optimal_transport_for_zero-shot_classification_with_multiple_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/sota_self-adaptive_optimal_transport_for_zero-shot_classification_with_multiple_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOTA: Self-adaptive Optimal Transport for Zero-Shot Classification with Multiple Foundation Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SOTA_Self-adaptive_Optimal_Transport_for_Zero-Shot_Classification_with_Multiple_Foundation_CVPR_2026_paper.html)  
 **Code**: https://github.com/Afleve/selfadaptive-Optimal-Transport  
 **Area**: Multi-modal VLM  
-**Keywords**: Zero-shot classification, Optimal Transport, Foundation model ensemble, Self-adaptive weighting, CLIP
+**Keywords**: Zero-shot classification, Optimal Transport, Foundation model ensemble, Self-adaptive weighting, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/sota_self-adaptive_optimal_transport_for_zero-shot_classification_with_multiple_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/sota_self-adaptive_optimal_transport_for_zero-shot_classification_with_multiple_/)  
 
 ## TL;DR
 SOTA converts classification outputs from various foundation models (VLMs like CLIP, VFMs like DINO) into cost matrices. It utilizes a self-adaptive Optimal Transport (OT) with a "squared inner product" objective to solve for a soft assignment transport plan. This training-free and prior-free approach automatically balances model contributions, achieving significant performance gains over the strongest single models across 26 benchmarks in natural, remote sensing, and medical domains.

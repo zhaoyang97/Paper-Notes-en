@@ -13,6 +13,9 @@ date: 2026-12-01
 content_hash: 2603168430000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Distillation: Internalizing Reflective Experience into LLM Agent
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 2603168430000000
 **OpenReview**: [https://openreview.net/forum?id=Eme3GC4jGU](https://openreview.net/forum?id=Eme3GC4jGU)  
 **Code**: [https://github.com/motigrez/Counterfactual-Distillation](https://github.com/motigrez/Counterfactual-Distillation)  
 **Area**: LLM Agent  
-**Keywords**: LLM agent, experience distillation, counterfactual learning, reinforcement learning with verifiable rewards, tree-structured exploration
+**Keywords**: LLM agent, experience distillation, counterfactual learning, reinforcement learning with verifiable rewards, tree-structured exploration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/](https://en.papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/)  
 
 ## TL;DR
 This paper introduces Counterfactual Distillation (CD), a framework that mines corrective decisions from rich environment feedback via tree-structured rollback exploration and distills them into policy weights under experience-free original contexts, significantly expanding exploration capacity and breaking the distribution sharpening ceiling of outcome-driven RLVR.

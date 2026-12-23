@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4454d5f03c796d0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/addressing_imbalanced_domain-incremental_learning_through_dual-balance_collabora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/addressing_imbalanced_domain-incremental_learning_through_dual-balance_collabora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Imbalanced Domain-Incremental Learning through Dual-Balance Collaborative Experts (DCE)
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.07100](https://arxiv.org/abs/2507.07100)  
 **Code**: [https://github.com/Lain810/DCE](https://github.com/Lain810/DCE)  
 **Area**: LLM Evaluation  
-**Keywords**: Domain-Incremental Learning, Class Imbalance, Mixture of Experts, Continual Learning, Pre-trained Models
+**Keywords**: Domain-Incremental Learning, Class Imbalance, Mixture of Experts, Continual Learning, Pre-trained Models  
+**Web**: [https://en.papernotes.org/ICML2025/others/addressing_imbalanced_domain-incremental_learning_through_dual-balance_collabora/](https://en.papernotes.org/ICML2025/others/addressing_imbalanced_domain-incremental_learning_through_dual-balance_collabora/)  
 
 ## TL;DR
 

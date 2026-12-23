@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfb6d43cebb1d1ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Deleuzian Representation Hypothesis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=10JEfJtiJM](https://openreview.net/forum?id=10JEfJtiJM)  
 **Code**: TBD  
 **Area**: Mechanistic Interpretability / Concept Extraction  
-**Keywords**: Concept Extraction, Sparse Autoencoder Alternative, Discriminant Analysis, Skewness-Weighted Clustering, Concept Steering
+**Keywords**: Concept Extraction, Sparse Autoencoder Alternative, Discriminant Analysis, Skewness-Weighted Clustering, Concept Steering  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/](https://en.papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/)  
 
 ## TL;DR
 This paper proposes using "clustering of pairwise differences in activation values" to extract interpretable concepts from neural networks in an unsupervised manner, serving as a simple alternative to Sparse Autoencoders (SAEs). It models concepts as "differences" (echoing the Deleuzian philosophical view of "concepts as difference"), provides a theoretical basis through discriminant analysis, and enhances concept diversity by weighting clusters with the inverse skewness of activation distributions. The concept quality exceeds existing unsupervised SAE variants and approaches supervised LDA across 5 models, 3 modalities, and 20 tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1702719747a2f72e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARD: Towards Conditional Design of Multi-agent Topological Structures
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01089](https://arxiv.org/abs/2603.01089)  
 **Code**: [https://github.com/Warma10032/CARD](https://github.com/Warma10032/CARD)  
 **Area**: Code Intelligence  
-**Keywords**: Multi-agent communication topology, conditional graph generation, graph neural networks, dynamic environmental signals, agent collaboration
+**Keywords**: Multi-agent communication topology, conditional graph generation, graph neural networks, dynamic environmental signals, agent collaboration  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/](https://en.papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/)  
 
 ## TL;DR
 CARD proposes a conditional graph generation framework (Conditional Agentic Graph Designer) that utilizes a conditional variational graph encoder and environment-aware optimization to adaptively design multi-agent communication topologies based on dynamic environmental signals—such as model capabilities, tool availability, and knowledge source changes—consistently outperforming static and prompt-based baselines on HumanEval, MATH, and MMLU.

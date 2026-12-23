@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 509d9b3893ec967a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/a_closer_look_at_knowledge_distillation_in_spiking_neural_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/a_closer_look_at_knowledge_distillation_in_spiking_neural_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Closer Look at Knowledge Distillation in Spiking Neural Network Training
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06902](https://arxiv.org/abs/2511.06902)  
 **Code**: [https://github.com/SinoLeu/CKDSNN](https://github.com/SinoLeu/CKDSNN)  
 **Area**: Interpretability
-**Keywords**: Knowledge Distillation, Spiking Neural Networks, Activation Map Alignment, Noise Smoothing, Energy-Efficient Training
+**Keywords**: Knowledge Distillation, Spiking Neural Networks, Activation Map Alignment, Noise Smoothing, Energy-Efficient Training  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/a_closer_look_at_knowledge_distillation_in_spiking_neural_ne/](https://en.papernotes.org/AAAI2026/model_compression/a_closer_look_at_knowledge_distillation_in_spiking_neural_ne/)  
 
 ## TL;DR
 

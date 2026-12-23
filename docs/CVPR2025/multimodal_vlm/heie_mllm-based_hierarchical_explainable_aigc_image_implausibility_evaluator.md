@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 338721ccafb2d5bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/) for clean math rendering, diagrams, and cross-venue search.
+
 # HEIE: MLLM-Based Hierarchical Explainable AIGC Image Implausibility Evaluator
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17261](https://arxiv.org/abs/2411.17261)  
 **Code**: [https://yfthu.github.io/HEIE/](https://yfthu.github.io/HEIE/) (project page)  
 **Area**: Multimodal VLM  
-**Keywords**: AIGC image evaluation, multimodal large language model, explainability, defect heatmap, Chain-of-Thought
+**Keywords**: AIGC image evaluation, multimodal large language model, explainability, defect heatmap, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/](https://en.papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/)  
 
 ## TL;DR
 

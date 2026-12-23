@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 816a8258e95114ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Direction-Aware Density Control for 3D Gaussian Splatting
 
 **Conference**: ICLR 2026  
 **Code**: https://github.com/zzcqz/GDAGS  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Adaptive Density Control, Gradient Direction, Over-reconstruction, Over-densification, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 GDAGS identifies that 3DGS density control considers only the "magnitude" of view-space gradients while ignoring the "direction." It proposes the Gradient Consistency Ratio (GCR) and a nonlinear dynamic weighting rule to prioritize splitting large Gaussians with direction conflicts and cloning small Gaussians with consistent directions. This simultaneously alleviates over-reconstruction and over-densification, achieving comparable or better rendering quality while significantly reducing memory consumption.

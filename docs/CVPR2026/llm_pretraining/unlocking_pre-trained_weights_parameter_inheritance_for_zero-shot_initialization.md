@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 835fdeb6d9caa59d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Pre-trained Weights: Parameter Inheritance for Zero-Shot Initialization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Unlocking_Pre-trained_Weights_Parameter_Inheritance_for_Zero-Shot_Initialization_CVPR_2026_paper.html)  
 **Code**: https://github.com/mathieuxu/PITH-ParameterInheriTance-HyperNetwork  
 **Area**: Model Initialization / HyperNetworks / Parameter Generation  
-**Keywords**: Graph HyperNetworks, Parameter Inheritance, Zero-Shot Initialization, Parameter Projection, ViT
+**Keywords**: Graph HyperNetworks, Parameter Inheritance, Zero-Shot Initialization, Parameter Projection, ViT  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/](https://en.papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/)  
 
 ## TL;DR
 PITH utilizes a Graph HyperNetwork to dynamically generate "projection matrices" that map internal weights of large pre-trained models directly onto target ViTs of arbitrary sizes for initialization. This enables the initialized networks to be used immediately without training—achieving a zero-shot accuracy of 53.35% for ViT-Base on ImageNet-1K, which is 6.54% higher than the previous SOTA (TAL).

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 46d745bb5315f378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/layerd_decomposing_raster_graphic_designs_into_layers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/layerd_decomposing_raster_graphic_designs_into_layers/) for clean math rendering, diagrams, and cross-venue search.
+
 # LayerD: Decomposing Raster Graphic Designs into Layers
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.25134](https://arxiv.org/abs/2509.25134)  
 **Code**: [https://cyberagentailab.github.io/LayerD/](https://cyberagentailab.github.io/LayerD/)  
 **Area**: Other (Graphic Design / Image Decomposition)
-**Keywords**: Layer decomposition, graphic design, iterative matting, palette optimization, evaluation protocol
+**Keywords**: Layer decomposition, graphic design, iterative matting, palette optimization, evaluation protocol  
+**Web**: [https://en.papernotes.org/ICCV2025/others/layerd_decomposing_raster_graphic_designs_into_layers/](https://en.papernotes.org/ICCV2025/others/layerd_decomposing_raster_graphic_designs_into_layers/)  
 
 ## TL;DR
 

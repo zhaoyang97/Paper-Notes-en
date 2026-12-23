@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49f0cf6ea7fd9553
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/sam-daq_segment_anything_model_with_depth-guided_adaptive_queries_for_rgb-d_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/sam-daq_segment_anything_model_with_depth-guided_adaptive_queries_for_rgb-d_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM-DAQ: Segment Anything Model with Depth-guided Adaptive Queries for RGB-D Video Salient Object Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09870](https://arxiv.org/abs/2511.09870)  
 **Code**: [https://github.com/LinJ0866/SAM-DAQ](https://github.com/LinJ0866/SAM-DAQ)  
 **Area**: Segmentation
-**Keywords**: SAM2, RGB-D Salient Object Detection, Video Understanding, Depth Guidance, Query-driven Memory
+**Keywords**: SAM2, RGB-D Salient Object Detection, Video Understanding, Depth Guidance, Query-driven Memory  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/sam-daq_segment_anything_model_with_depth-guided_adaptive_queries_for_rgb-d_vide/](https://en.papernotes.org/AAAI2026/segmentation/sam-daq_segment_anything_model_with_depth-guided_adaptive_queries_for_rgb-d_vide/)  
 
 ## TL;DR
 

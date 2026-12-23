@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c94cc21e9b0ad6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/triplets_better_than_pairs_towards_stable_and_effective_self-play_fine-tuning_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/triplets_better_than_pairs_towards_stable_and_effective_self-play_fine-tuning_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Triplets Better Than Pairs: Towards Stable and Effective Self-Play Fine-Tuning for LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.08198](https://arxiv.org/abs/2601.08198)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: self-play fine-tuning, triplet learning, LLM alignment, reference-free training, data scarcity
+**Keywords**: self-play fine-tuning, triplet learning, LLM alignment, reference-free training, data scarcity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/triplets_better_than_pairs_towards_stable_and_effective_self-play_fine-tuning_fo/](https://en.papernotes.org/NeurIPS2025/llm_nlp/triplets_better_than_pairs_towards_stable_and_effective_self-play_fine-tuning_fo/)  
 
 ## TL;DR
 

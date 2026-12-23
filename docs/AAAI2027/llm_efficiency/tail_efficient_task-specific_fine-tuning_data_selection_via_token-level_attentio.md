@@ -12,12 +12,16 @@ tags:
 content_hash: f3ec7231b292221b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.11042](https://arxiv.org/abs/2612.11042)  
 **Area**: LLM Efficiency  
-**Keywords**: fine-tuning data selection, in-context learning, teacher forcing, token-level attention
+**Keywords**: fine-tuning data selection, in-context learning, teacher forcing, token-level attention  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/](https://en.papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/)  
 
 ## TL;DR
 

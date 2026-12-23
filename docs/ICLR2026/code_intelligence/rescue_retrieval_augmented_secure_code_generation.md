@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cd9fe4e6e9b8d24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RESCUE: Retrieval Augmented Secure Code Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gbxhesw4UH](https://openreview.net/forum?id=gbxhesw4UH)  
 **Code**: https://github.com/steven1518/RESCUE  
 **Area**: Code Intelligence / Secure Code Generation / Retrieval-Augmented Generation  
-**Keywords**: Secure code generation, RAG, Program slicing, Multi-faceted retrieval, CWE
+**Keywords**: Secure code generation, RAG, Program slicing, Multi-faceted retrieval, CWE  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/](https://en.papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/)  
 
 ## TL;DR
 RESCUE proposes a novel RAG framework for "secure code generation": it offline distills messy vulnerability-fix data into a hierarchical security knowledge base using "clustering-summarization + program slicing," and online analyzes tasks from three security perspectives (vulnerability causes, API patterns, code) via "hierarchical multi-faceted retrieval." Across four benchmarks and six LLMs, it improves the SecurePass@1 metric (balancing security and functionality) by an average of 4.8 points, setting a new SOTA.

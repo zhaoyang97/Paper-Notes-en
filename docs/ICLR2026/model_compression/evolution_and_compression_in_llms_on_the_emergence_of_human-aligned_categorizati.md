@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c52bcb706b28cd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolution and compression in LLMs: On the emergence of human-aligned categorization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.08093](https://arxiv.org/abs/2509.08093)  
 **Code**: [infocoglab/evolution-compression-llms](https://infocoglab.github.io/evolution-compression-llms)  
 **Area**: Model Compression  
-**Keywords**: information bottleneck, color naming, iterated learning, semantic categories, LLM alignment
+**Keywords**: information bottleneck, color naming, iterated learning, semantic categories, LLM alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/](https://en.papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/)  
 
 ## TL;DR
 

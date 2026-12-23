@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7f1fb88be220289
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAH Dataset for Ambivalence/Hesitancy Recognition in Videos for Digital Behaviour Analysis
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.19328](https://arxiv.org/abs/2505.19328)  
 **Code**: [github.com/sbelharbi/bah-dataset](https://github.com/sbelharbi/bah-dataset)  
 **Area**: Human Behavior Understanding / Affective Computing  
-**Keywords**: Ambivalence/Hesitancy Recognition, Multimodal Video Dataset, Behavioral Change, Affective Computing, Domain Adaptation
+**Keywords**: Ambivalence/Hesitancy Recognition, Multimodal Video Dataset, Behavioral Change, Affective Computing, Domain Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/](https://en.papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/)  
 
 ## TL;DR
 

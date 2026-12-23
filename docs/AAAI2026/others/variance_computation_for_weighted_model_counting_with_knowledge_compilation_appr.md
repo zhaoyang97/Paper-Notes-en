@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c6d750cadd6d36f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variance Computation for Weighted Model Counting with Knowledge Compilation Approach
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.03523](https://arxiv.org/abs/2601.03523)  
 **Code**: [https://github.com/nttcslab/variance-wmc](https://github.com/nttcslab/variance-wmc)  
 **Area**: Knowledge Compilation / Probabilistic Inference / Weighted Model Counting
-**Keywords**: Weighted Model Counting, Knowledge Compilation, Variance Computation, Bayesian Networks, Structured d-DNNF
+**Keywords**: Weighted Model Counting, Knowledge Compilation, Variance Computation, Bayesian Networks, Structured d-DNNF  
+**Web**: [https://en.papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/](https://en.papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/)  
 
 ## TL;DR
 

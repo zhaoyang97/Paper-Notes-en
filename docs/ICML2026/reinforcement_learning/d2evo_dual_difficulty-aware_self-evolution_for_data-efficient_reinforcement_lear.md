@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7be191102091a4e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/d2evo_dual_difficulty-aware_self-evolution_for_data-efficient_reinforcement_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/d2evo_dual_difficulty-aware_self-evolution_for_data-efficient_reinforcement_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # D$^2$Evo: Dual Difficulty-Aware Self-Evolution for Data-Efficient Reinforcement Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7be191102091a4e0
 **Code**: No public link available  
 **Area**: LLM Reasoning / Reinforcement Learning / Self-Evolution Training  
 **Keywords**: GRPO, difficulty-aware, self-evolution, question generation, data-efficient RL  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/d2evo_dual_difficulty-aware_self-evolution_for_data-efficient_reinforcement_lear/](https://en.papernotes.org/ICML2026/reinforcement_learning/d2evo_dual_difficulty-aware_self-evolution_for_data-efficient_reinforcement_lear/)  
 
 ## TL;DR
 In each RL iteration, D$^2$Evo estimates difficulty using the current Solver, selects medium-difficulty real samples as anchors, and trains a Questioner to synthesize new problems of equivalent difficulty around these anchors. Consequently, it outperforms the GRPO baseline (trained on 19K real samples) in both mathematics and general reasoning using < 2K real math problems.

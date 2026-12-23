@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: ba4c8e8e3d6496c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reangle-A-Video: 4D Video Generation as Video-to-Video Translation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.09151](https://arxiv.org/abs/2503.09151)  
 **Area**: Video Generation · 4D Generation
-**Keywords**: Multi-view video, video translation, view transfer, camera control, diffusion models, LoRA, DUSt3R
+**Keywords**: Multi-view video, video translation, view transfer, camera control, diffusion models, LoRA, DUSt3R  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/](https://en.papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/)  
 
 ## TL;DR
 

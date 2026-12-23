@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1caafcf2aee214bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # RePoseD: Efficient Relative Pose Estimation with Known Depth Information
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.07742](https://arxiv.org/abs/2501.07742)  
 **Code**: Coming soon  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Relative pose estimation, monocular depth estimation, minimal solvers, RANSAC, multi-view geometry
+**Keywords**: Relative pose estimation, monocular depth estimation, minimal solvers, RANSAC, multi-view geometry  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/](https://en.papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/)  
 
 ## TL;DR
 This paper proposes a set of efficient minimal solvers for relative pose estimation that jointly estimate the scale and affine parameters of monocular depth estimation (MDE) alongside the relative pose. The proposed solvers outperform state-of-the-art depth-aware solvers across three camera configurations (calibrated / shared focal length / unknown individual focal lengths), and large-scale experiments provide a definitive answer to the question of whether MDE depth actually benefits relative pose estimation.

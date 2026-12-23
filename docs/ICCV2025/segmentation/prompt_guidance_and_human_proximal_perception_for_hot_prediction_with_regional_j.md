@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ab040dd265e855c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/prompt_guidance_and_human_proximal_perception_for_hot_prediction_with_regional_j/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/prompt_guidance_and_human_proximal_perception_for_hot_prediction_with_regional_j/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt Guidance and Human Proximal Perception for HOT Prediction with Regional Joint Loss
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.01630](https://arxiv.org/abs/2507.01630)  
 **Code**: [github.com/YuxiaoWang-AI/P3HOT](https://github.com/YuxiaoWang-AI/P3HOT)  
 **Area**: Image Segmentation
-**Keywords**: Human-Object Contact Detection, Text Guidance, Depth Perception, Regional Joint Loss, Semantic Segmentation
+**Keywords**: Human-Object Contact Detection, Text Guidance, Depth Perception, Regional Joint Loss, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/prompt_guidance_and_human_proximal_perception_for_hot_prediction_with_regional_j/](https://en.papernotes.org/ICCV2025/segmentation/prompt_guidance_and_human_proximal_perception_for_hot_prediction_with_regional_j/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84980b3db80f086c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAvatar: Soft Binding and Temporal Density Control for Monocular 3D Head Avatars Reconstruction
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.19854](https://arxiv.org/abs/2511.19854)  
 **Code**: [Project Page](https://jiankuozhao.github.io/STAvatar/)  
 **Area**: Human Understanding  
-**Keywords**: 3D Head Avatar, 3D Gaussian Splatting, Soft Binding, Adaptive Density Control, Monocular Reconstruction
+**Keywords**: 3D Head Avatar, 3D Gaussian Splatting, Soft Binding, Adaptive Density Control, Monocular Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/](https://en.papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/)  
 
 ## TL;DR
 

@@ -17,9 +17,13 @@ date: 2026-05-08
 content_hash: f757476a566b5e53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/gravity-bench-v1_a_benchmark_on_gravitational_physics_discovery_for_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/gravity-bench-v1_a_benchmark_on_gravitational_physics_discovery_for_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gravity-Bench-v1: A Benchmark on Gravitational Physics Discovery for Agents
 
-**Conference**: ICML 2025
+**Conference**: ICML 2025  
+**Web**: [https://en.papernotes.org/ICML2025/physics/gravity-bench-v1_a_benchmark_on_gravitational_physics_discovery_for_agents/](https://en.papernotes.org/ICML2025/physics/gravity-bench-v1_a_benchmark_on_gravitational_physics_discovery_for_agents/)  
 
 **arXiv**: [2501.18411](https://arxiv.org/abs/2501.18411)
 

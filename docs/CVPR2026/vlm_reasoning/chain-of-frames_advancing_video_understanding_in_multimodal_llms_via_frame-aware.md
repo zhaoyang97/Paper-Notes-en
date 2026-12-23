@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4d487ebfac1a78a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Frames: Advancing Video Understanding in Multimodal LLMs via Frame-Aware Reasoning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4d487ebfac1a78a6
 **Code**: Not public (⚠️ Repository link not provided in the paper)  
 **Area**: Multimodal VLM / Video Understanding  
 **Keywords**: Chain-of-Frames, Video Reasoning, Temporal Grounding, Synthetic Data, InternVL  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/](https://en.papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/)  
 
 ## TL;DR
 This paper proposes Chain-of-Frames (CoF), enabling video LLMs to directly reference keyframes using identifiers like "Frame-k" within single-stage reasoning, effectively embedding temporal grounding into the CoT text itself. Using a low-cost data pipeline to generate 164,000 training samples with frame citations to finetune InternVL, the method achieves an average performance gain of 3.8%–5.1% across five video understanding benchmarks. It further demonstrates that purely synthetic data can lead to significant improvements.

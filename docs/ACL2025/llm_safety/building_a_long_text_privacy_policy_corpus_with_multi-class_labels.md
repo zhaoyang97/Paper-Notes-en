@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eba5300e79af25b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/building_a_long_text_privacy_policy_corpus_with_multi-class_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/building_a_long_text_privacy_policy_corpus_with_multi-class_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building a Long Text Privacy Policy Corpus with Multi-Class Labels
 
 **Conference**: ACL 2025  
 **Link**: [ACL Anthology](https://aclanthology.org/2025.acl-long.401/)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Privacy Policy, Legal Text, Multi-Class Labeling, Long Text Classification, Corpus Construction
+**Keywords**: Privacy Policy, Legal Text, Multi-Class Labeling, Long Text Classification, Corpus Construction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/building_a_long_text_privacy_policy_corpus_with_multi-class_labels/](https://en.papernotes.org/ACL2025/llm_safety/building_a_long_text_privacy_policy_corpus_with_multi-class_labels/)  
 
 ## TL;DR
 

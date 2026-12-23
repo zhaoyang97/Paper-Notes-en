@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91bbe8289263e19f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # VQRAE: Representation Quantization Autoencoders for Multimodal Understanding, Generation and Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_VQRAE_Representation_Quantization_Autoencoders_for_Multimodal_Understanding_Generation_and_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://github.com/KlingAIResearch/VQRAE  
 **Area**: Multimodal VLM  
-**Keywords**: Unified tokenizer, vector quantization, representation autoencoder, multimodal unification, high-dimensional codebook
+**Keywords**: Unified tokenizer, vector quantization, representation autoencoder, multimodal unification, high-dimensional codebook  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/](https://en.papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/)  
 
 ## TL;DR
 VQRAE transforms RAE (a representation autoencoder using a pre-trained visual backbone as the encoder) into a vector-quantized version. **A single tokenizer simultaneously outputs continuous semantic features for understanding and discrete tokens for generation and reconstruction**. It demonstrates for the first time that quantizing semantic features requires **high dimensionality** (1536) for 100% utilization and to avoid collapse, completely moving away from dual-encoders and CNN pixel encoders.

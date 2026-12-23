@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a643150514664bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/contextnav_towards_agentic_multimodal_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/contextnav_towards_agentic_multimodal_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ContextNav: Towards Agentic Multimodal In-Context Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=k3DZzBl2EZ](https://openreview.net/forum?id=k3DZzBl2EZ)  
 **Code**: To be confirmed (Project page: https://contextnavpage.github.io/)  
 **Area**: Multimodal VLM / Multimodal In-Context Learning / Agent  
-**Keywords**: Multimodal ICL, agentic workflow, context denoising, retrieval, operational grammar graph
+**Keywords**: Multimodal ICL, agentic workflow, context denoising, retrieval, operational grammar graph  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/contextnav_towards_agentic_multimodal_in-context_learning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/contextnav_towards_agentic_multimodal_in-context_learning/)  
 
 ## TL;DR
 ContextNav transforms the task of "selecting and cleaning examples for multimodal in-context learning" into an MLLM-driven closed-loop agentic workflow. It first performs resource-aware embedding and candidate retrieval, followed by agent-based reasoning to eliminate semantic and structural noise. Finally, an Operational Grammar Graph (OGG) constrains the tool-calling sequence, while downstream ICL feedback continuously optimizes the strategy. Across 8 datasets, it improves the average ICL gain from the Prev. SOTA of 7.6% to 16.8%.

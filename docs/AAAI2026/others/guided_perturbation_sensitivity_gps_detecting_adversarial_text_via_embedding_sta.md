@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e0eecd758cf2e508
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/guided_perturbation_sensitivity_gps_detecting_adversarial_text_via_embedding_sta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/guided_perturbation_sensitivity_gps_detecting_adversarial_text_via_embedding_sta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guided Perturbation Sensitivity (GPS): Detecting Adversarial Text via Embedding Stability and Word Importance
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.11667](https://arxiv.org/abs/2508.11667)  
 **Code**: [GitHub](https://github.com/ReDASers/Guided-Perturbation-Sensitivity)  
 **Area**: Others
-**Keywords**: adversarial text detection, embedding stability, word importance, BiLSTM, perturbation sensitivity
+**Keywords**: adversarial text detection, embedding stability, word importance, BiLSTM, perturbation sensitivity  
+**Web**: [https://en.papernotes.org/AAAI2026/others/guided_perturbation_sensitivity_gps_detecting_adversarial_text_via_embedding_sta/](https://en.papernotes.org/AAAI2026/others/guided_perturbation_sensitivity_gps_detecting_adversarial_text_via_embedding_sta/)  
 
 ## TL;DR
 

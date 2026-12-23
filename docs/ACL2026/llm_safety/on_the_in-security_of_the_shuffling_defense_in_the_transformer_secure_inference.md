@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de19e47832f53013
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/on_the_in-security_of_the_shuffling_defense_in_the_transformer_secure_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/on_the_in-security_of_the_shuffling_defense_in_the_transformer_secure_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the (In-)Security of the Shuffling Defense in the Transformer Secure Inference
 
 **Conference**: ACL2026  
 **arXiv**: [2605.04901](https://arxiv.org/abs/2605.04901)  
 **Code**: No public code  
 **Area**: Safety  
-**Keywords**: Secure Inference, Linear Layer Encryption, Shuffling Defense, Model Extraction, Activation Alignment
+**Keywords**: Secure Inference, Linear Layer Encryption, Shuffling Defense, Model Extraction, Activation Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/on_the_in-security_of_the_shuffling_defense_in_the_transformer_secure_inference/](https://en.papernotes.org/ACL2026/llm_safety/on_the_in-security_of_the_shuffling_defense_in_the_transformer_secure_inference/)  
 
 ## TL;DR
 This paper demonstrates that the commonly used "expose intermediate activations after shuffling" defense in Transformer secure inference is insecure. It proposes an attack that first aligns activations under different random permutations and then solves linear equations to extract weights. The attack recovers approximately usable model weights for Pythia-70m and GPT-2 with a query cost of approximately $1.

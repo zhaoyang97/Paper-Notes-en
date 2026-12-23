@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: fc320d9fe9f77baf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit bias produces neural scaling laws in learning curves, from perceptrons to deep networks
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: fc320d9fe9f77baf
 **Code**: TBD  
 **Area**: learning_theory  
 **Keywords**: Neural Scaling Laws, Implicit Bias, Perceptron, Statistical Mechanics, Learning Curves, Spectral Complexity, Replica Method  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/](https://en.papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/)  
 
 ## TL;DR
 The authors propose a new perspective that plots learning curves throughout the training process as a function of the model norm $\lambda(t)$. Within a perceptron, two **dynamic scaling laws** are analytically derived using statistical mechanics, proving their product reproduces the classic "test error vs. dataset size" endpoint scaling law; these patterns also hold for CNN / ResNet / ViT, rooted in the implicit bias of gradient training.

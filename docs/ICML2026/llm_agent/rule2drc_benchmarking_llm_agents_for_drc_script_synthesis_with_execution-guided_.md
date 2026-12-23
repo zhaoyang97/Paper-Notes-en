@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 251a3f3d01a46672
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/rule2drc_benchmarking_llm_agents_for_drc_script_synthesis_with_execution-guided_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/rule2drc_benchmarking_llm_agents_for_drc_script_synthesis_with_execution-guided_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15669](https://arxiv.org/abs/2605.15669)  
 **Code**: https://github.com/snu-mllab/Rule2DRC (Available)  
 **Area**: LLM Agent / Code Generation / EDA / Test Generation  
-**Keywords**: DRC Script Synthesis, KLayout, Best-of-N Selection, Test-Driven Clustering, Electronic Design Automation
+**Keywords**: DRC Script Synthesis, KLayout, Best-of-N Selection, Test-Driven Clustering, Electronic Design Automation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/rule2drc_benchmarking_llm_agents_for_drc_script_synthesis_with_execution-guided_/](https://en.papernotes.org/ICML2026/llm_agent/rule2drc_benchmarking_llm_agents_for_drc_script_synthesis_with_execution-guided_/)  
 
 ## TL;DR
 The authors construct Rule2DRC, a large-scale EDA benchmark containing 1,000 natural language design rules and 13,921 evaluation layouts. Performance is measured via execution-level scoring using the KLayout engine rather than code similarity. They propose SplitTester: a method that clusters $N$ candidate DRC scripts based on execution consistency, iteratively generates new layouts to split the most "dangerous" cluster (defined by the product of score and cluster size), and finally utilizes a judge LLM to select the optimal script based on discriminative tests.

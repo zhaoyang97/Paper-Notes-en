@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fcc792a561ae6ee6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineGRAIN: Evaluating Failure Modes of Text-to-Image Models with Vision Language Model Judges
 
 **Conference**: NeurIPS 2025  
@@ -22,6 +25,7 @@ content_hash: fcc792a561ae6ee6
 **Code**: [finegrainbench.ai](https://finegrainbench.ai)  
 **Area**: Multimodal VLM  
 **Keywords**: T2I Evaluation, VLM Evaluation, Failure Mode Classification, Prompt Following, Joint Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/](https://en.papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/)  
 
 ## TL;DR
 FineGRAIN proposes a structured joint evaluation framework that defines 27 fine-grained failure modes and utilizes a VLM+LLM agentic pipeline to simultaneously evaluate the prompt following capability of text-to-image models and the image understanding capability of vision-language models, revealing the systematic deficiencies of both types of models on specific tasks.

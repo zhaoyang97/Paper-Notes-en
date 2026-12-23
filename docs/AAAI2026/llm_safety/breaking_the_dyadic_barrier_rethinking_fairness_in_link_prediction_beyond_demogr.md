@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: afcef0cdf90e7840
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/breaking_the_dyadic_barrier_rethinking_fairness_in_link_prediction_beyond_demogr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/breaking_the_dyadic_barrier_rethinking_fairness_in_link_prediction_beyond_demogr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Dyadic Barrier: Rethinking Fairness in Link Prediction Beyond Demographic Parity
 
 **Conference**: AAAI 2026  
@@ -23,6 +26,7 @@ content_hash: afcef0cdf90e7840
 **Code**: [joaopedromattos/MORAL](https://github.com/joaopedromattos/MORAL)  
 **Area**: Safety  
 **Keywords**: Link prediction, fairness, Demographic Parity, ranking fairness, graph neural networks, NDKL  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/breaking_the_dyadic_barrier_rethinking_fairness_in_link_prediction_beyond_demogr/](https://en.papernotes.org/AAAI2026/llm_safety/breaking_the_dyadic_barrier_rethinking_fairness_in_link_prediction_beyond_demogr/)  
 
 ## TL;DR
 

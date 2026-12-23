@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2eecaf22ac4f035
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/heavy-tailed_linear_bandits_huber_regression_with_one-pass_update/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/heavy-tailed_linear_bandits_huber_regression_with_one-pass_update/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heavy-Tailed Linear Bandits: Huber Regression with One-Pass Update
 
 **Conference**: ICML2025  
 **arXiv**: [2503.00419](https://arxiv.org/abs/2503.00419)  
 **Code**: None  
 **Area**: Others/Bandits  
-**Keywords**: heavy-tailed bandits, Huber regression, online mirror descent, linear bandits, one-pass algorithm
+**Keywords**: heavy-tailed bandits, Huber regression, online mirror descent, linear bandits, one-pass algorithm  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/heavy-tailed_linear_bandits_huber_regression_with_one-pass_update/](https://en.papernotes.org/ICML2025/learning_theory/heavy-tailed_linear_bandits_huber_regression_with_one-pass_update/)  
 
 ## TL;DR
 

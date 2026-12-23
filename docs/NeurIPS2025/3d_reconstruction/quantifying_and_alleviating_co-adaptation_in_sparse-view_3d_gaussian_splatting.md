@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 290ce5a16532e755
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/quantifying_and_alleviating_co-adaptation_in_sparse-view_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/quantifying_and_alleviating_co-adaptation_in_sparse-view_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying and Alleviating Co-Adaptation in Sparse-View 3D Gaussian Splatting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.12720](https://arxiv.org/abs/2508.12720)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, sparse-view, co-adaptation, Dropout, novel view synthesis
+**Keywords**: 3D Gaussian Splatting, sparse-view, co-adaptation, Dropout, novel view synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/quantifying_and_alleviating_co-adaptation_in_sparse-view_3d_gaussian_splatting/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/quantifying_and_alleviating_co-adaptation_in_sparse-view_3d_gaussian_splatting/)  
 
 ## TL;DR
 

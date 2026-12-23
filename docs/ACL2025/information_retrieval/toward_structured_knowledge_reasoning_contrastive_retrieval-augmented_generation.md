@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df9e9bbc98ce133f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/toward_structured_knowledge_reasoning_contrastive_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/toward_structured_knowledge_reasoning_contrastive_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Structured Knowledge Reasoning: Contrastive Retrieval-Augmented Generation on Experience
 
 **Conference**: ACL 2025 Findings  
 **arXiv**: [2506.00842](https://arxiv.org/abs/2506.00842)  
 **Code**: [GitHub](https://github.com/Kuvvius/CoRE)  
 **Area**: Information Retrieval  
-**Keywords**: Structured Knowledge Reasoning, Contrastive Retrieval-Augmented Generation, Experience Memory, Monte Carlo Tree Search, Text-to-SQL
+**Keywords**: Structured Knowledge Reasoning, Contrastive Retrieval-Augmented Generation, Experience Memory, Monte Carlo Tree Search, Text-to-SQL  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/toward_structured_knowledge_reasoning_contrastive_retrieval-augmented_generation/](https://en.papernotes.org/ACL2025/information_retrieval/toward_structured_knowledge_reasoning_contrastive_retrieval-augmented_generation/)  
 
 ## TL;DR
 

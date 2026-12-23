@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 463a5511b7fc56cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pose-Aware Self-Supervised Learning with Viewpoint Trajectory Regularization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14973](https://arxiv.org/abs/2403.14973)  
 **Code**: [http://pwang.pw/trajSSL/](http://pwang.pw/trajSSL/)  
 **Area**: Human Understanding  
-**Keywords**: Self-Supervised Learning, Pose Estimation, Viewpoint Trajectory Regularization, Geometric Representation, Contrastive Learning
+**Keywords**: Self-Supervised Learning, Pose Estimation, Viewpoint Trajectory Regularization, Geometric Representation, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/](https://en.papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/)  
 
 ## TL;DR
 

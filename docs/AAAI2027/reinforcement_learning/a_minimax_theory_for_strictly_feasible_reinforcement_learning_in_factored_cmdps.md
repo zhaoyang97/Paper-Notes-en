@@ -14,12 +14,16 @@ tags:
 content_hash: 198cf3edd57aa390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Minimax Theory for Strictly Feasible Reinforcement Learning in Factored CMDPs
 
 **Conference**: AAAI 2027 (acceptance as stated by the author)  
 **arXiv**: [2612.09261](https://arxiv.org/abs/2612.09261)  
 **Area**: Reinforcement Learning  
 **Keywords**: constrained reinforcement learning, factored CMDP, strict feasibility, Slater margin, sample complexity  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/](https://en.papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/)  
 
 ## TL;DR
 

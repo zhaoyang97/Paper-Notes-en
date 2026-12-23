@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: eacf9e274a05b5a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/occupancy_learning_with_spatiotemporal_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/occupancy_learning_with_spatiotemporal_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Occupancy Learning with Spatiotemporal Memory
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.04705](https://arxiv.org/abs/2508.04705)  
 **Code**: [https://github.com/matthew-leng/ST-Occ](https://github.com/matthew-leng/ST-Occ)  
 **Area**: Autonomous Driving
-**Keywords**: 3D occupancy prediction, temporal fusion, spatiotemporal memory, autonomous driving, uncertainty awareness
+**Keywords**: 3D occupancy prediction, temporal fusion, spatiotemporal memory, autonomous driving, uncertainty awareness  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/occupancy_learning_with_spatiotemporal_memory/](https://en.papernotes.org/ICCV2025/autonomous_driving/occupancy_learning_with_spatiotemporal_memory/)  
 
 ## TL;DR
 

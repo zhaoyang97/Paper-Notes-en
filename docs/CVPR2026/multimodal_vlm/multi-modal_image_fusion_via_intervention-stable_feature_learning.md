@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a98af9f0b033bac8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Modal Image Fusion via Intervention-Stable Feature Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23272](https://arxiv.org/abs/2603.23272)  
 **Code**: Coming soon  
 **Area**: Multi-modal VLM  
-**Keywords**: Multi-modal image fusion, causal inference, intervention learning, infrared and visible image fusion, feature stability
+**Keywords**: Multi-modal image fusion, causal inference, intervention learning, infrared and visible image fusion, feature stability  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/)  
 
 ## TL;DR
 

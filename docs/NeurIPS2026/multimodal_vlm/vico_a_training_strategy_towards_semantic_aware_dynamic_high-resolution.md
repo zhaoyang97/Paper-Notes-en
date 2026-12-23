@@ -13,12 +13,16 @@ tags:
   - "Efficient MLLM Inference"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vico_a_training_strategy_towards_semantic_aware_dynamic_high-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vico_a_training_strategy_towards_semantic_aware_dynamic_high-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViCO: A Training Strategy towards Semantic Aware Dynamic High-Resolution
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.12793](https://arxiv.org/abs/2510.12793)  
 **Area**: Multimodal VLM  
 **Keywords**: Dynamic High-Resolution, Visual Token Compression, Visual Consistency Learning, Semantic Aware Routing, Efficient MLLM Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vico_a_training_strategy_towards_semantic_aware_dynamic_high-resolution/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vico_a_training_strategy_towards_semantic_aware_dynamic_high-resolution/)  
 
 ## TL;DR
 

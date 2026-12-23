@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 140f13766ee7a0e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any-Order Flexible Length Masked Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ttuNnMRI6H](https://openreview.net/forum?id=ttuNnMRI6H)  
 **Code**: https://github.com/brianlck/FlexMDM  
 **Area**: Discrete Diffusion / Language Model Pre-training  
-**Keywords**: Masked Diffusion, Variable-length Generation, Any-order, Stochastic Interpolant, Continuous-time Markov Chain
+**Keywords**: Masked Diffusion, Variable-length Generation, Any-order, Stochastic Interpolant, Continuous-time Markov Chain  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/](https://en.papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/)  
 
 ## TL;DR
 This paper proposes FlexMDM, a masked diffusion model capable of **inserting new tokens to model variable-length sequences** during generation. It theoretically preserves the "any-order parallel decoding" capability of masked diffusion. While maintaining perplexity parity with fixed-length masked diffusion, FlexMDM achieves significantly better length distribution fitting. Furthermore, it requires only 16 H100 GPUs for three days to transform a pre-trained LLaDA-8B into a variable-length model, showing clear improvements on GSM8K (58%→67%) and code completion (52%→65%).

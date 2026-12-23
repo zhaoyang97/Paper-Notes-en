@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ffa62f0db6380f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # MV-Fashion: Towards Enabling Virtual Try-On and Size Estimation with Multi-View Paired Data
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Laczko_MV-Fashion_Towards_Enabling_Virtual_Try-On_and_Size_Estimation_with_Multi-View_CVPR_2026_paper.html)  
 **Code**: https://hunorlaczko.github.io/MV-Fashion (Project Page / Dataset Homepage)  
 **Area**: Dataset / Virtual Try-On / Size Estimation  
-**Keywords**: Multi-view dataset, Virtual Try-On (VTON), Size estimation, Garment dynamics, Novel View Synthesis
+**Keywords**: Multi-view dataset, Virtual Try-On (VTON), Size estimation, Garment dynamics, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/](https://en.papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/)  
 
 ## TL;DR
 MV-Fashion utilizes an "economical" multi-view synchronous capture rig consisting of 60 Raspberry Pi RGB cameras and 8 RGB-D cameras to record 3,273 synchronous videos (72.5M frames) of 80 subjects wearing 474 outfits (754 items). It provides multi-modal annotations for each garment, including **flat-lay catalogue ↔ in-the-wild worn** pairs, pixel-level segmentation, SMPL-X, point clouds, size charts, fabric elasticity, and styling. This marks the first time data required for virtual try-on, size estimation, and novel view synthesis are integrated into a single dataset, with baselines provided for all three tasks.

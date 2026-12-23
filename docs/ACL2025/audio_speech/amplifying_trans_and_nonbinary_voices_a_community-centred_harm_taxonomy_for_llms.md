@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 823cd88905196c37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Amplifying Trans and Nonbinary Voices: A Community-Centred Harm Taxonomy for LLMs
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Transgender, Non-binary, Harm Taxonomy, Community-centred, LLM Bias
+**Keywords**: Transgender, Non-binary, Harm Taxonomy, Community-centred, LLM Bias  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/](https://en.papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/)  
 
 ## TL;DR
 This paper adopts a community-centred research methodology, building a specialized harm taxonomy for LLM outputs affecting Trans and Nonbinary (TNB) individuals through deep collaboration with the TNB community, thereby uncovering unique harm categories unaddressed by existing LLM safety evaluations.

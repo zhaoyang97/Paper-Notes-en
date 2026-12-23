@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2c1ce1a32381247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/unsupervised_joint_learning_of_optical_flow_and_intensity_with_event_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/unsupervised_joint_learning_of_optical_flow_and_intensity_with_event_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Joint Learning of Optical Flow and Intensity with Event Cameras
 
 **Conference**: ICCV 2025  
 **arXiv**: [2503.17262](https://arxiv.org/abs/2503.17262)  
 **Code**: [GitHub](https://github.com/tub-rip/E2FAI)  
 **Area**: Video Understanding  
-**Keywords**: event cameras, optical flow estimation, image intensity reconstruction, unsupervised learning, joint estimation
+**Keywords**: event cameras, optical flow estimation, image intensity reconstruction, unsupervised learning, joint estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/unsupervised_joint_learning_of_optical_flow_and_intensity_with_event_cameras/](https://en.papernotes.org/ICCV2025/video_understanding/unsupervised_joint_learning_of_optical_flow_and_intensity_with_event_cameras/)  
 
 ## TL;DR
 

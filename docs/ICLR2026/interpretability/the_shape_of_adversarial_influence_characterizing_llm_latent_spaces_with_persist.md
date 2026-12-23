@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a9012e5a7479427
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v2PglvLLKT](https://openreview.net/forum?id=v2PglvLLKT)  
 **Code**: To be confirmed  
 **Area**: Interpretability / LLM Safety  
-**Keywords**: Persistent Homology, Topological Data Analysis, Adversarial Attacks, Representation Geometry, Prompt Injection
+**Keywords**: Persistent Homology, Topological Data Analysis, Adversarial Attacks, Representation Geometry, Prompt Injection  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/](https://en.papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/)  
 
 ## TL;DR
 This paper utilizes persistent homology (PH) to transform LLM activation point clouds into cross-model comparable topological fingerprints. It discovers that indirect prompt injection and backdoor fine-tuning—two fundamentally different attack mechanisms—leave the same "topological compression" signature in the latent space: the representation collapses from "small-and-many, compact-and-diverse" to "large-and-few, sparse-and-dominant." This phenomenon is consistent across six models from 3.8B to 70B, emerges early, and is highly discriminative across layers.

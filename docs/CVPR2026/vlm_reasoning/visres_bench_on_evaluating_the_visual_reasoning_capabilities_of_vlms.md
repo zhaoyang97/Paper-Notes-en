@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40bed5b5ff77c25a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/visres_bench_on_evaluating_the_visual_reasoning_capabilities_of_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/visres_bench_on_evaluating_the_visual_reasoning_capabilities_of_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisRes Bench: On Evaluating the Visual Reasoning Capabilities of VLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tortei_VisRes_Bench_On_Evaluating_the_Visual_Reasoning_Capabilities_of_VLMs_CVPR_2026_paper.html)  
 **Code**: https://visres-bench.github.io (Project page, available)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Reasoning, Evaluation Benchmark, De-lexicalized Priors, Perception-Reasoning Continuum, Compositional Reasoning
+**Keywords**: Visual Reasoning, Evaluation Benchmark, De-lexicalized Priors, Perception-Reasoning Continuum, Compositional Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/visres_bench_on_evaluating_the_visual_reasoning_capabilities_of_vlms/](https://en.papernotes.org/CVPR2026/vlm_reasoning/visres_bench_on_evaluating_the_visual_reasoning_capabilities_of_vlms/)  
 
 ## TL;DR
 VisRes is a visual reasoning benchmark constructed using pure images in a four-choice format, expanding tasks across three difficulty levels: "perception completion → single-attribute rules → multi-attribute composition." The study reveals that once linguistic prompts are removed, even frontier VLMs such as GPT-5 and Gemini-2.5 perform near random levels under subtle perturbations, exposing that their "reasoning" largely stems from language priors rather than true visual understanding.

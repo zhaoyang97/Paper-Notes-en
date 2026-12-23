@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd2eef0a28e89c7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/robotics/cheer-ekman_fine-grained_embodied_emotion_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/robotics/cheer-ekman_fine-grained_embodied_emotion_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHEER-Ekman: Fine-grained Embodied Emotion Classification
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01047](https://arxiv.org/abs/2506.01047)  
 **Code**: [https://github.com/menamerai/cheer-ekman](https://github.com/menamerai/cheer-ekman)  
 **Area**: Robotics  
-**Keywords**: Embodied Emotion Classification, Ekman Emotions, Best-Worst Scaling, Large Language Models, Prompt Engineering
+**Keywords**: Embodied Emotion Classification, Ekman Emotions, Best-Worst Scaling, Large Language Models, Prompt Engineering  
+**Web**: [https://en.papernotes.org/ACL2025/robotics/cheer-ekman_fine-grained_embodied_emotion_classification/](https://en.papernotes.org/ACL2025/robotics/cheer-ekman_fine-grained_embodied_emotion_classification/)  
 
 ## TL;DR
 

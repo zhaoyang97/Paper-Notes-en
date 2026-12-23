@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fd61bd0bc4c1fab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/structured_reinforcement_learning_for_combinatorial_decision-making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/structured_reinforcement_learning_for_combinatorial_decision-making/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Reinforcement Learning for Combinatorial Decision-Making
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19053](https://arxiv.org/abs/2505.19053)  
 **Code**: [GitHub](https://github.com/tumBAIS/Structured-RL)  
 **Area**: Reinforcement Learning / Combinatorial Optimization / Operations Research
-**Keywords**: combinatorial MDP, structured actor, Fenchel-Young loss, COAML pipeline, primal-dual algorithm
+**Keywords**: combinatorial MDP, structured actor, Fenchel-Young loss, COAML pipeline, primal-dual algorithm  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/structured_reinforcement_learning_for_combinatorial_decision-making/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/structured_reinforcement_learning_for_combinatorial_decision-making/)  
 
 ## TL;DR
 This paper proposes Structured Reinforcement Learning (SRL), which embeds a combinatorial optimization solver as a differentiable layer within the actor of an actor-critic framework. End-to-end gradient propagation is achieved via Fenchel-Young loss with Gaussian perturbations, enabling purely online learning without expert demonstrations. SRL matches imitation learning and outperforms unstructured RL by up to 92% across six industrial-scale combinatorial decision-making problems.

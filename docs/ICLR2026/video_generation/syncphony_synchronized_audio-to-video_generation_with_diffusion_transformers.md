@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a84e5baca48af8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Syncphony: Audio-to-Video Generation with Synchronized Visual Dynamics using Diffusion Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sG8dGZMaub](https://openreview.net/forum?id=sG8dGZMaub)  
 **Code**: Project Page [https://jibin86.github.io/syncphony_project_page](https://jibin86.github.io/syncphony_project_page) (Commitment to open-source code, models, and evaluation tools)  
 **Area**: Video Generation / Diffusion Models / Multimodal  
-**Keywords**: Audio-to-Video Generation, Audio-Visual Synchronization, Diffusion Transformer, Motion-aware Loss, Sampling Guidance
+**Keywords**: Audio-to-Video Generation, Audio-Visual Synchronization, Diffusion Transformer, Motion-aware Loss, Sampling Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/](https://en.papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/)  
 
 ## TL;DR
 Syncphony inserts audio cross-attention into a pre-trained DiT video backbone, utilizing a "Motion-aware Loss" to strengthen supervision in high-motion regions and "Audio Sync Guidance" to amplify audio influence during sampling. It generates 380×640, 24fps videos precisely synchronized with audio and proposes CycleSync, a synchronization metric based on back-inferring audio from video.

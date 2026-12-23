@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b98ef420cf639b04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_intractable_multimodal_policies_with_reparameterization_and_diversity_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_intractable_multimodal_policies_with_reparameterization_and_diversity_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Intractable Multimodal Policies with Reparameterization and Diversity Regularization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01374](https://arxiv.org/abs/2511.01374)  
 **Code**: [GitHub](https://github.com/PneuC/DrAC)  
 **Area**: Reinforcement Learning
-**Keywords**: multimodal policy, reparameterization, diversity regularization, diffusion policy, actor-critic
+**Keywords**: multimodal policy, reparameterization, diversity regularization, diffusion policy, actor-critic  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_intractable_multimodal_policies_with_reparameterization_and_diversity_r/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_intractable_multimodal_policies_with_reparameterization_and_diversity_r/)  
 
 ## TL;DR
 

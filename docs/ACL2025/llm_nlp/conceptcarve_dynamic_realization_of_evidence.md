@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f39344f729123ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConceptCarve: Dynamic Realization of Evidence
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.07228](https://arxiv.org/abs/2504.07228)  
 **Code**: Yes (dataset released on HuggingFace: ecaplan/conceptcarve)  
 **Area**: Information Retrieval / Social Computing  
-**Keywords**: Evidence Retrieval, Concept Trees, LLM Reasoning, Domain Adaptation, Moral Foundations Theory
+**Keywords**: Evidence Retrieval, Concept Trees, LLM Reasoning, Domain Adaptation, Moral Foundations Theory  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/](https://en.papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/)  
 
 ## TL;DR
 

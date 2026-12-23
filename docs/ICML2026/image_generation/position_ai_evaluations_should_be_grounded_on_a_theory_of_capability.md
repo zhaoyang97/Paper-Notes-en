@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c6dfe2d3ffd693d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: AI Evaluations Should be Grounded on a Theory of Capability
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.19590](https://arxiv.org/abs/2509.19590)  
 **Code**: https://github.com/nathanaj99/ai_stat_test (Available)  
 **Area**: LLM Evaluation / Psychometrics / Position Paper  
-**Keywords**: AI Evaluation, Capability Theory, Psychometrics, IRT, Perturbation Robustness
+**Keywords**: AI Evaluation, Capability Theory, Psychometrics, IRT, Perturbation Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/](https://en.papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/)  
 
 ## TL;DR
 The authors argue that "benchmark score = capability" is an **implicit inference** rather than a direct measurement. They advocate for explicitly modeling AI evaluation as a statistical inference task and suggest utilizing four psychometric capability theories (CTT/IRT/CDM/BNSM) as templates, introducing an "Evaluation Card" for evaluators to justify their modeling assumptions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f46c663362f7338
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/breaking_the_n15_additive_error_barrier_for_private_and_efficient_graph_sparsifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/breaking_the_n15_additive_error_barrier_for_private_and_efficient_graph_sparsifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the n^{1.5} Additive Error Barrier for Private and Efficient Graph Sparsification
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.01873](https://arxiv.org/abs/2507.01873)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: differential privacy, graph sparsification, expander decomposition, cut approximation, synthetic graph
+**Keywords**: differential privacy, graph sparsification, expander decomposition, cut approximation, synthetic graph  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/breaking_the_n15_additive_error_barrier_for_private_and_efficient_graph_sparsifi/](https://en.papernotes.org/ICML2025/llm_safety/breaking_the_n15_additive_error_barrier_for_private_and_efficient_graph_sparsifi/)  
 
 ## TL;DR
 This paper breaks the $n^{1.5}$ additive error barrier for differentially private graph cut sparsification by proposing a polynomial-time $(\varepsilon,\delta)$-DP algorithm that reduces the additive error to $n^{1.25+o(1)}$. The core technology is the first privacy-preserving expander decomposition algorithm.

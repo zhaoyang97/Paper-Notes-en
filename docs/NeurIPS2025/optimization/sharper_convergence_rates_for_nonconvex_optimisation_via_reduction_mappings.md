@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95bbb28be5510ecf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharper Convergence Rates for Nonconvex Optimisation via Reduction Mappings
 
 **Conference**: NeurIPS 2025 (**Spotlight**)  
 **arXiv**: [2506.08428](https://arxiv.org/abs/2506.08428)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: nonconvex optimization, reduction mapping, convergence rate, manifold structure, over-parameterization
+**Keywords**: nonconvex optimization, reduction mapping, convergence rate, manifold structure, over-parameterization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/](https://en.papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/)  
 
 ## TL;DR
 This paper proposes the Reduction Mapping framework, which exploits the manifold structure of the optimal solution set (arising from over-parameterization or symmetry) to reparameterize the optimization problem, and proves that this improves curvature properties and theoretically accelerates the convergence of gradient-based methods.

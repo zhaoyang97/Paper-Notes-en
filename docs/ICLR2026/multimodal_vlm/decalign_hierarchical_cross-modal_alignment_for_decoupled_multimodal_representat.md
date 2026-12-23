@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd54ba64dd49a8d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/) for clean math rendering, diagrams, and cross-venue search.
+
 # DecAlign: Hierarchical Cross-Modal Alignment for Decoupled Multimodal Representation Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LasUPe2UxG](https://openreview.net/forum?id=LasUPe2UxG)  
 **Code**: https://taco-group.github.io/DecAlign/ (Project Page)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal representation learning, cross-modal alignment, feature decoupling, optimal transport, Maximum Mean Discrepancy
+**Keywords**: Multimodal representation learning, cross-modal alignment, feature decoupling, optimal transport, Maximum Mean Discrepancy  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/](https://en.papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/)  
 
 ## TL;DR
 DecAlign decouples multimodal features into two streams: "modality-specific heterogeneous features" and "cross-modal shared homogeneous features." It aligns the heterogeneous part using prototype-guided multi-marginal optimal transport and the homogeneous part through latent space distribution matching with MMD. It consistently outperforms 13 SOTA methods across four sentiment analysis benchmarks.

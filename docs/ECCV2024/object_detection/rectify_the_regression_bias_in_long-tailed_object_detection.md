@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b90ee1eb9f49d0cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectify the Regression Bias in Long-Tailed Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.15885](https://arxiv.org/abs/2401.15885)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Long-Tailed Object Detection, Regression Bias, Class-Agnostic, LVIS, Bounding Box Regression
+**Keywords**: Long-Tailed Object Detection, Regression Bias, Class-Agnostic, LVIS, Bounding Box Regression  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/](https://en.papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/)  
 
 ## TL;DR
 

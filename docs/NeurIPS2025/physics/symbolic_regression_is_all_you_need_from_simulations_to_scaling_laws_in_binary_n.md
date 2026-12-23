@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b28be45d6f9ae2f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/symbolic_regression_is_all_you_need_from_simulations_to_scaling_laws_in_binary_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/symbolic_regression_is_all_you_need_from_simulations_to_scaling_laws_in_binary_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symbolic Regression Is All You Need: From Simulations to Scaling Laws in Binary Neutron Star Mergers
 
 **Conference**: NeurIPS 2025 (AI for Science Workshop)
 **arXiv**: [2511.08784](https://arxiv.org/abs/2511.08784)  
 **Code**: Implemented using open-source frameworks PySR and PyOperon  
 **Area**: Scientific Computing
-**Keywords**: Symbolic Regression, Binary Neutron Stars, Gravitational Waves, Kilonova, Equation of State
+**Keywords**: Symbolic Regression, Binary Neutron Stars, Gravitational Waves, Kilonova, Equation of State  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/symbolic_regression_is_all_you_need_from_simulations_to_scaling_laws_in_binary_n/](https://en.papernotes.org/NeurIPS2025/physics/symbolic_regression_is_all_you_need_from_simulations_to_scaling_laws_in_binary_n/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: 27c9c82c3a8f35d2
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Arbitrary-Accuracy Neural Approximation with Optimal Neuron Count and Optimal Bit Complexity
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35628](https://arxiv.org/abs/2609.35628)  
 **OpenReview**: [https://openreview.net/forum?id=KCMR4XvFWM](https://openreview.net/forum?id=KCMR4XvFWM)  
 **Area**: Learning Theory  
-**Keywords**: neural approximation theory, fixed-size universal approximators, optimal neuron count, bit complexity, superexpressive activation functions
+**Keywords**: neural approximation theory, fixed-size universal approximators, optimal neuron count, bit complexity, superexpressive activation functions  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/](https://en.papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/)  
 
 ## TL;DR
 This paper proves that for any dimension $d \ge 2$, the exact minimum number of hidden neurons needed by a standard feedforward network to uniformly approximate continuous functions on $[0,1]^d$ to arbitrary accuracy is $d+1$, providing two closed-form $(d,1)$ constructions (one achieving information-theoretically optimal $\Theta(\varepsilon^{-d/\alpha})$ bit complexity via spanning-tree differences) and a closed-form elementary floor-exponential construction with $d+3$ neurons ($d+2$ with one skip connection).

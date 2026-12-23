@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 824e07d427f02f64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/grokking_at_the_edge_of_linear_separability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/grokking_at_the_edge_of_linear_separability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grokking at the Edge of Linear Separability
 
 **Conference**: ICML2025  
 **arXiv**: [2410.04489](https://arxiv.org/abs/2410.04489)  
 **Code**: No public code  
 **Area**: Optimization  
-**Keywords**: grokking, delayed generalization, logistic regression, linear separability, critical phenomena, interpolation threshold, implicit bias of gradient descent
+**Keywords**: grokking, delayed generalization, logistic regression, linear separability, critical phenomena, interpolation threshold, implicit bias of gradient descent  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/grokking_at_the_edge_of_linear_separability/](https://en.papernotes.org/ICML2025/optimization/grokking_at_the_edge_of_linear_separability/)  
 
 ## TL;DR
 

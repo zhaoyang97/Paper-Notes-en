@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f21bf6028609dbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/errorradar_benchmarking_complex_mathematical_reasoning_of_multimodal_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/errorradar_benchmarking_complex_mathematical_reasoning_of_multimodal_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # ErrorRadar: Benchmarking Complex Mathematical Reasoning of Multimodal Large Language Models Via Error Detection
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2410.04509](https://arxiv.org/abs/2410.04509)  
 **Code**: None  
 **Area**: Multimodal VLM / Mathematical Reasoning Evaluation  
-**Keywords**: Multimodal Error Detection, Mathematical Reasoning Benchmark, K-12 Education, Error Step Localization, Error Classification
+**Keywords**: Multimodal Error Detection, Mathematical Reasoning Benchmark, K-12 Education, Error Step Localization, Error Classification  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/errorradar_benchmarking_complex_mathematical_reasoning_of_multimodal_large_langu/](https://en.papernotes.org/ACL2026/vlm_reasoning/errorradar_benchmarking_complex_mathematical_reasoning_of_multimodal_large_langu/)  
 
 ## TL;DR
 

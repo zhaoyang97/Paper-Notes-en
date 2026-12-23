@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1f5c6aba1dbaf724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIPS: Turn-Level Information-Potential Reward Shaping for Search-Augmented LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eBMOr6a84z](https://openreview.net/forum?id=eBMOr6a84z)  
 **Code**: https://github.com/ucsd-wang-lab-lm/tips  
 **Area**: Alignment RLHF / Agent / LLM Reasoning  
-**Keywords**: Reinforcement Learning, Reward Shaping, Search-Augmented LLM, Credit Assignment, Tool Use
+**Keywords**: Reinforcement Learning, Reward Shaping, Search-Augmented LLM, Credit Assignment, Tool Use  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/)  
 
 ## TL;DR
 TIPS utilizes a "lagged copy of the policy itself" as a teacher to provide a dense reward for each "reasoning + retrieval" turn based on the incremental log-likelihood of the answer. This is formulated as Potential-Based Reward Shaping (PBRS) injected into PPO to solve the sparse reward and credit assignment challenges in multi-turn tool-use RL without training an additional reward model—achieving an average EM 11.8% higher and F1 13.6% higher than PPO on 7B models while significantly mitigating training collapse.

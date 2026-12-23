@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 646a7c07d5353da0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/loss_landscape_diagnosis_for_gradient-based_gray-scott_system_inversion_disentan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/loss_landscape_diagnosis_for_gradient-based_gray-scott_system_inversion_disentan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Loss Landscape Diagnosis for Gradient-Based Gray-Scott System Inversion: Disentangling the Roles of PINN Components
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.11258](https://arxiv.org/abs/2606.11258)  
 **Code**: https://github.com/Yan-Yang-bot/bp_inversion  
 **Area**: Physics (Scientific Machine Learning / PINN)  
-**Keywords**: Physics-Informed Neural Networks, Reaction-Diffusion, Inverse Problems, Loss Landscape, Bifurcation, Gradient Optimization
+**Keywords**: Physics-Informed Neural Networks, Reaction-Diffusion, Inverse Problems, Loss Landscape, Bifurcation, Gradient Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/physics/loss_landscape_diagnosis_for_gradient-based_gray-scott_system_inversion_disentan/](https://en.papernotes.org/ICML2026/physics/loss_landscape_diagnosis_for_gradient-based_gray-scott_system_inversion_disentan/)  
 
 ## TL;DR
 The authors employ a minimalist approach—directly backpropagating steady-state losses through unrolled Gray-Scott simulations to invert PDE parameters without any surrogate models or neural networks—finding that optimization fails completely. By directly visualizing the loss landscape, they locate the pathology (**plateaus and cliffs, with cliffs precisely aligned with bifurcation boundaries**). Reinterpreting this minimalist probe as an **ablation of PINNs**, the study for the first time distinguishes the roles of PINN components: the **residual loss** independently smoothens the landscape (by implicitly encoding full PDE dynamics), while the **neural network** fails to fix the pathological parameter subspace and is only responsible for completing observed data.

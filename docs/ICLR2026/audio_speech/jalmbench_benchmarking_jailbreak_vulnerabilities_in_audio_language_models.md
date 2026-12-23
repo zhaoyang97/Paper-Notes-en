@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 562b3ed8a05357ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # JALMBench: Benchmarking Jailbreak Vulnerabilities in Audio Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 562b3ed8a05357ff
 **Code**: [https://github.com/sfofgalaxy/JALMBench](https://github.com/sfofgalaxy/JALMBench)  
 **Area**: Audio Language Model Security / Benchmark  
 **Keywords**: LALM, Jailbreak Attack, Audio Adversarial Examples, Safety Alignment, Modality Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/](https://en.papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/)  
 
 ## TL;DR
 JALMBench constructs the first large-scale, unified jailbreak evaluation benchmark for Large Audio Language Models (LALM)—comprising 245,000 audio samples, 1,000+ hours, 12 models, 8 attacks, and 5 defenses—systematically revealing security vulnerabilities of LALMs in the audio modality and their correlation with encoding architectures.

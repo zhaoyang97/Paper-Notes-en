@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8d99d114f062bdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/strumamba3d_exploring_structural_mamba_for_self-supervised_point_cloud_represent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/strumamba3d_exploring_structural_mamba_for_self-supervised_point_cloud_represent/) for clean math rendering, diagrams, and cross-venue search.
+
 # StruMamba3D: Exploring Structural Mamba for Self-supervised Point Cloud Representation Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21541](https://arxiv.org/abs/2506.21541)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point cloud representation learning, state space models, Mamba, self-supervised learning, structural modeling
+**Keywords**: Point cloud representation learning, state space models, Mamba, self-supervised learning, structural modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/strumamba3d_exploring_structural_mamba_for_self-supervised_point_cloud_represent/](https://en.papernotes.org/ICCV2025/3d_understanding/strumamba3d_exploring_structural_mamba_for_self-supervised_point_cloud_represent/)  
 
 ## TL;DR
 

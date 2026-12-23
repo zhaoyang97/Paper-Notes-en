@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7627b98c9127413b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniVCus: Feedforward Subject-driven Video Customization with Multimodal Control Conditions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.23361](https://arxiv.org/abs/2506.23361)  
 **Code**: [https://caiyuanhao1998.github.io/project/OmniVCus/](https://caiyuanhao1998.github.io/project/OmniVCus/) (project page)  
 **Area**: Diffusion Models / Video Customization Generation
-**Keywords**: Subject-driven video customization, multimodal control, DiT, multi-subject generation, feedforward generation
+**Keywords**: Subject-driven video customization, multimodal control, DiT, multi-subject generation, feedforward generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/](https://en.papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/)  
 
 ## TL;DR
 OmniVCus proposes a feedforward DiT framework that achieves multi-subject, multimodal-controlled video customization through a data construction pipeline called VideoCus-Factory and two novel embedding mechanisms (Lottery Embedding and Temporally Aligned Embedding), significantly surpassing prior SOTA in identity preservation and controllability.

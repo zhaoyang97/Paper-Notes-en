@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa2b0b85abc31be5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.00242](https://arxiv.org/abs/2512.00242)  
 **Code**: None  
 **Area**: Graph Neural Networks / Sheaf Neural Networks / Spectral Graph Filtering / Heterophilic Graphs  
-**Keywords**: Neural Sheaf Diffusion, Chebyshev Polynomial Filtering, Heterophilic Graphs, Oversmoothing, Diagonal Restriction Maps
+**Keywords**: Neural Sheaf Diffusion, Chebyshev Polynomial Filtering, Heterophilic Graphs, Oversmoothing, Diagonal Restriction Maps  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/](https://en.papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/)  
 
 ## TL;DR
 PolyNSD replaces the "single-step spatial diffusion" of Sheaf Neural Networks with a learnable $K$-th order polynomial spectral filter applied to the normalized sheaf Laplacian. Using Chebyshev three-term recurrence for stable computation, a single layer achieves a $K$-hop receptive field and controllable low/band/high-pass responses. A surprising finding is that using only diagonal restriction maps outperforms existing NSD models that require dense, high-dimensional stalks, significantly reducing parameters, memory, and runtime.

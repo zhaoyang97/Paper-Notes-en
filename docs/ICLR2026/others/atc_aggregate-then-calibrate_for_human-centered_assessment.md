@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: f27c86aa954021be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # AtC: Aggregate-then-Calibrate for Human-centered Assessment
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: f27c86aa954021be
 **Code**: To be confirmed  
 **Area**: Human-centered Assessment / Score Aggregation and Calibration  
 **Keywords**: Human-centered assessment, rank aggregation, isotonic regression, annotator heterogeneity, monotonic projection  
+**Web**: [https://en.papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/](https://en.papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/)  
 
 ## TL;DR
 AtC proposes a two-stage "Aggregate-then-Calibrate" framework: first, it aggregates human pairwise comparisons into a consensus ranking using a heterogeneous Thurstone model that accounts for annotator reliability; then, it aligns scores from any predictive model to this ranking via isotonic projection. This approach simultaneously achieves "reliable human-provided ordering" and "consistent model-provided scale" in the absence of verifiable ground truth.

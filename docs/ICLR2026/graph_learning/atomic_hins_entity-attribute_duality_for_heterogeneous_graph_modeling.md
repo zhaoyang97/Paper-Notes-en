@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b9ec57069c725ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/atomic_hins_entity-attribute_duality_for_heterogeneous_graph_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/atomic_hins_entity-attribute_duality_for_heterogeneous_graph_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Atomic HINs: Entity-Attribute Duality for Heterogeneous Graph Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AG7fjg5azU](https://openreview.net/forum?id=AG7fjg5azU)  
 **Code**: https://github.com/ntuidssplab/AtomHIN  
 **Area**: Graph Learning / Heterogeneous Graph Neural Networks  
-**Keywords**: Heterogeneous Information Networks, Schema Design, Entity-Attribute Duality, Graph Structure Learning, HGNN
+**Keywords**: Heterogeneous Information Networks, Schema Design, Entity-Attribute Duality, Graph Structure Learning, HGNN  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/atomic_hins_entity-attribute_duality_for_heterogeneous_graph_modeling/](https://en.papernotes.org/ICLR2026/graph_learning/atomic_hins_entity-attribute_duality_for_heterogeneous_graph_modeling/)  
 
 ## TL;DR
 This paper proposes the "entity-attribute duality" principle, atomizing all attributes in a Heterogeneous Information Network (HIN) into entity nodes to obtain an "Atomic HIN" as a canonical form with maximal expressiveness. By applying a genetic algorithm for binary selection (schema refinement) on node/edge types, a minimal version of RGCN (sRGCN) achieves SOTA performance on node classification and link prediction across 8 datasets.

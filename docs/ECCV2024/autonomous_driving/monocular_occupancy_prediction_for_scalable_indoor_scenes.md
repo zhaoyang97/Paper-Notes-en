@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f970a703b2ba2b16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monocular Occupancy Prediction for Scalable Indoor Scenes
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11730](https://arxiv.org/abs/2407.11730)  
 **Code**: [Yes](https://github.com/hongxiaoy/ISO.git)  
 **Area**: Autonomous Driving / Indoor Scene Understanding  
-**Keywords**: 3D Occupancy Prediction, Monocular Vision, Indoor Scenes, Depth Estimation, Semantic Scene Completion
+**Keywords**: 3D Occupancy Prediction, Monocular Vision, Indoor Scenes, Depth Estimation, Semantic Scene Completion  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/](https://en.papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51436db5fe7d724c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # DICArt: Advancing Category-level Articulated Object Pose Estimation in Discrete State-Spaces
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DICArt_Advancing_Category-level_Articulated_Object_Pose_Estimation_in_Discrete_State-Spaces_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://sites.google.com/view/dicartpub) (Project page only, source code not yet available)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Articulated object pose estimation, category-level 6D pose, discrete diffusion, kinematic constraints, embodied AI
+**Keywords**: Articulated object pose estimation, category-level 6D pose, discrete diffusion, kinematic constraints, embodied AI  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/](https://en.papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/)  
 
 ## TL;DR
 DICArt reformulates category-level 6D articulated object pose estimation as a **conditional discrete diffusion** process. Specifically, it discretizes rotation and translation into tokens, utilizes a "flow decider" for step-by-step denoising, and couples the estimation of each part according to the parent-child kinematic hierarchy. It significantly outperforms existing methods on synthetic, semi-synthetic, and real-world robotic arm data.

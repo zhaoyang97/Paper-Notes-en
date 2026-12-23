@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c59910773204a5b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/) for clean math rendering, diagrams, and cross-venue search.
+
 # FARTrack: Fast Autoregressive Visual Tracking with High Performance
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c59910773204a5b4
 **Code**: [https://github.com/MIV-XJTU/FARTrack](https://github.com/MIV-XJTU/FARTrack)  
 **Area**: Visual Object Tracking / Efficient Models  
 **Keywords**: Visual Tracking, Autoregressive, Self-distillation, Token Sparsification, Real-time Tracking, ViT  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/](https://en.papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/)  
 
 ## TL;DR
 FARTrack "slims down" the autoregressive generative tracking framework of the ARTrack series. It utilizes **Task-Specific Self-Distillation** to compress model depth layer-by-layer and **Inter-frame Autoregressive Sparsification** to prune redundant background tokens in templates. Achieving 70.6% AO on GOT-10k while reaching speeds of 343 FPS on GPU and 121 FPS on CPU, it balances high performance with real-time efficiency.

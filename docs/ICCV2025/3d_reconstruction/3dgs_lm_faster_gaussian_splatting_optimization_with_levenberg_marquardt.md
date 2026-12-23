@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 26f4f82450363c56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/3dgs_lm_faster_gaussian_splatting_optimization_with_levenberg_marquardt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/3dgs_lm_faster_gaussian_splatting_optimization_with_levenberg_marquardt/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DGS-LM: Faster Gaussian-Splatting Optimization with Levenberg-Marquardt
 
 **Conference**: ICCV 2025
 **Code**: [https://lukashoel.github.io/3DGS-LM/](https://lukashoel.github.io/3DGS-LM/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Levenberg-Marquardt, Optimization Acceleration, Novel View Synthesis, CUDA Parallelism
+**Keywords**: 3D Gaussian Splatting, Levenberg-Marquardt, Optimization Acceleration, Novel View Synthesis, CUDA Parallelism  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/3dgs_lm_faster_gaussian_splatting_optimization_with_levenberg_marquardt/](https://en.papernotes.org/ICCV2025/3d_reconstruction/3dgs_lm_faster_gaussian_splatting_optimization_with_levenberg_marquardt/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 552afe224773c224
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # x2-Fusion: Cross-Modality and Cross-Dimension Flow Estimation in Event Edge Space
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.16671](https://arxiv.org/abs/2603.16671)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Optical Flow, Scene Flow, Event Camera, Multi-modal Fusion, Edge Space
+**Keywords**: Optical Flow, Scene Flow, Event Camera, Multi-modal Fusion, Edge Space  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/](https://en.papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/)  
 
 ## TL;DR
 

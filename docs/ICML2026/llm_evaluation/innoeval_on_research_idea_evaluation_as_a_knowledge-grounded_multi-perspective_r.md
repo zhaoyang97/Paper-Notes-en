@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab3e0bed2b6e9980
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # InnoEval: On Research Idea Evaluation as a Knowledge-Grounded, Multi-Perspective Reasoning Problem
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.14367](https://arxiv.org/abs/2602.14367)  
 **Code**: https://github.com/zjunlp/InnoEval (Project page: innoeval.zjukg.cn)  
 **Area**: LLM Evaluation / Research Agent / Research Idea Evaluation  
-**Keywords**: Idea Evaluation, Heterogeneous Knowledge Retrieval, Multi-perspective Review, Personalized Reviewer, Meta-review
+**Keywords**: Idea Evaluation, Heterogeneous Knowledge Retrieval, Multi-perspective Review, Personalized Reviewer, Meta-review  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/](https://en.papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/)  
 
 ## TL;DR
 InnoEval redefines "evaluating a research idea" as a **knowledge-grounded + multi-perspective reasoning** problem: it first employs a heterogeneous deep search engine to retrieve live knowledge from papers, webpages, and code, aligning it at a fine-grained level to each component of the idea. Then, an "Innovation Review Committee" composed of diverse academic personae scores the idea across five dimensions, aggregating them into a decision-bearing meta-review. It consistently outperforms existing baselines and achieves high alignment with human experts across critique, pairwise comparison, and grouping tasks.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89d128dce75bca2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual VLA: Self-Reflective Vision-Language-Action Model with Adaptive Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Counterfactual_VLA_Self-Reflective_Vision-Language-Action_Model_with_Adaptive_Reasoning_CVPR_2026_paper.html)  
 **Code**: None (NVIDIA internal dataset, not open-sourced)  
 **Area**: Autonomous Driving / Vision-Language-Action  
-**Keywords**: VLA, Counterfactual Reasoning, Self-Reflection, Autonomous Driving, Adaptive Thinking
+**Keywords**: VLA, Counterfactual Reasoning, Self-Reflection, Autonomous Driving, Adaptive Thinking  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/](https://en.papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/)  
 
 ## TL;DR
 CF-VLA enables an autonomous driving VLA to first generate "time-segmented meta-actions" and then perform counterfactual reasoning on its own proposed actions ("What would happen if I follow this plan, and should I modify it?") to self-correct before outputting a trajectory. Coupled with a rollout–filter–label data pipeline that labels counterfactual traces only for difficult scenarios, the model learns "adaptive reasoning"—thinking only when necessary—improving trajectory accuracy by approximately 17.6% and safety metrics by roughly 20%.

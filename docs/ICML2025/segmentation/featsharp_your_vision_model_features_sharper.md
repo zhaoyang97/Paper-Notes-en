@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 608504a363d48a76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/) for clean math rendering, diagrams, and cross-venue search.
+
 # FeatSharp: Your Vision Model Features, Sharper
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.16025](https://arxiv.org/abs/2502.16025)  
 **Code**: [https://github.com/NVlabs/FeatSharp](https://github.com/NVlabs/FeatSharp)  
 **Area**: Segmentation  
-**Keywords**: Feature Upsampling, Vision Transformer, Multi-View Consistency, Joint Bilateral Upsampling, Tiling Fusion
+**Keywords**: Feature Upsampling, Vision Transformer, Multi-View Consistency, Joint Bilateral Upsampling, Tiling Fusion  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/](https://en.papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 69910dbf8e83882b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/alert-clip_abnormality-aware_latent-enhanced_representation_tuning_of_clip_for_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/alert-clip_abnormality-aware_latent-enhanced_representation_tuning_of_clip_for_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alert-CLIP: Abnormality-aware Latent-Enhanced Representation Tuning of CLIP for Video Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Area**: Video Understanding / Multimodal VLM  
 **Keywords**: Video Anomaly Detection, CLIP Fine-tuning, Cross-modal Alignment, Hard Negative Samples, Abnormality-aware  
-**Code**: https://github.com/ClarkZhu216/Alert-CLIP_dataset (Dataset VAGTA included)
+**Code**: https://github.com/ClarkZhu216/Alert-CLIP_dataset (Dataset VAGTA included)  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/alert-clip_abnormality-aware_latent-enhanced_representation_tuning_of_clip_for_v/](https://en.papernotes.org/CVPR2026/video_understanding/alert-clip_abnormality-aware_latent-enhanced_representation_tuning_of_clip_for_v/)  
 
 ## TL;DR
 To address the issue where CLIP's text space highly entangles "normal" and "abnormal" descriptions—causing near-identical similarity scores for both types of prompts—this paper reshapes CLIP's embedding geometry via three-level (Global/Regional/Hard Negative) cross-modal contrastive training using a self-built dataset (VAGTA). This transforms CLIP into a more abnormality-aware backbone, consistently outperforming original CLIP in weakly supervised, zero-shot, and open-vocabulary VAD settings.

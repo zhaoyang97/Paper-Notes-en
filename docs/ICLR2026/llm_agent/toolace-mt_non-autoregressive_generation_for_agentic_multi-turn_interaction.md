@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f578eb2c28b05234
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolACE-MT: Non-Autoregressive Generation for Agentic Multi-Turn Interaction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f578eb2c28b05234
 **Code**: None  
 **Area**: Agent / LLM Tool Calling / Data Synthesis  
 **Keywords**: Agent data synthesis, Multi-turn tool calling, Non-autoregressive generation, Mask-and-fill, Offline verification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/](https://en.papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/)  
 
 ## TL;DR
 ToolACE-MT replaces the "turn-by-turn autoregressive" paradigm of multi-agent simulation for multi-turn tool-calling data with a non-autoregressive pipeline: "building the skeleton first, iterative refinement, and finally offline verification." It generates agent dialogue data with higher coherence and diversity using fewer API calls. The 8B model trained via Ours improved its multi-turn accuracy on BFCL-v3 from 9.25% to 40.25%.

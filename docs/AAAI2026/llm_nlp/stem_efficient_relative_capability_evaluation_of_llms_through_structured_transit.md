@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 410e4c54339a4687
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/stem_efficient_relative_capability_evaluation_of_llms_through_structured_transit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/stem_efficient_relative_capability_evaluation_of_llms_through_structured_transit/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEM: Efficient Relative Capability Evaluation of LLMs through Structured Transitive Evaluation Model
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: 410e4c54339a4687
 - **Code**: Not released
 - **Area**: LLM Evaluation / Model Capability Localization
 - **Keywords**: LLM evaluation, significant transition samples, transition index, benchmark bias, data contamination, scaling laws
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/stem_efficient_relative_capability_evaluation_of_llms_through_structured_transit/](https://en.papernotes.org/AAAI2026/llm_nlp/stem_efficient_relative_capability_evaluation_of_llms_through_structured_transit/)
 
 ## TL;DR
 

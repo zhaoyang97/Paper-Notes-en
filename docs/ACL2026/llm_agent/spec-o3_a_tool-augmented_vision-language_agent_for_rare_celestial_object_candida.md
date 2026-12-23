@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 325c3bf603207129
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/spec-o3_a_tool-augmented_vision-language_agent_for_rare_celestial_object_candida/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/spec-o3_a_tool-augmented_vision-language_agent_for_rare_celestial_object_candida/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spec-o3: A Tool-Augmented Vision-Language Agent for Rare Celestial Object Candidate Identification
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.06498](https://arxiv.org/abs/2601.06498)  
 **Code**: [Project HomePage](https://github.com/jiaminghui/Spec-o3)  
 **Area**: LLM Agent  
-**Keywords**: Tool-Augmented Agent, Interleaved Multimodal Chain-of-Thought, Spectral Inspection, Reinforcement Learning, Domain VLM
+**Keywords**: Tool-Augmented Agent, Interleaved Multimodal Chain-of-Thought, Spectral Inspection, Reinforcement Learning, Domain VLM  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/spec-o3_a_tool-augmented_vision-language_agent_for_rare_celestial_object_candida/](https://en.papernotes.org/ACL2026/llm_agent/spec-o3_a_tool-augmented_vision-language_agent_for_rare_celestial_object_candida/)  
 
 ## TL;DR
 

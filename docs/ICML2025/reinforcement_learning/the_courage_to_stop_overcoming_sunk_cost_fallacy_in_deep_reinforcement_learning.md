@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6dfdb4d3bfd31c88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEAST: The Courage to Stop — Overcoming Sunk Cost Fallacy in Deep RL
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.13672](https://arxiv.org/abs/2506.13672)  
 **Code**: None  
 **Area**: Reinforcement Learning / Sample Efficiency  
-**Keywords**: Sunk Cost Fallacy, Early Stopping, Q-Value Threshold, Gradient Statistics, Replay Buffer
+**Keywords**: Sunk Cost Fallacy, Early Stopping, Q-Value Threshold, Gradient Statistics, Replay Buffer  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/)  
 
 ## TL;DR
 

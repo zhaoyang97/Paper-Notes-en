@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ebcba4ff2294ce0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/sfr-net_steering-fusion-refining_network_in_multi-label_zero-shot_sewer_defect_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/sfr-net_steering-fusion-refining_network_in_multi-label_zero-shot_sewer_defect_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # SFR-Net: Steering-Fusion-Refining Network in Multi-label Zero-Shot Sewer Defect Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SFR-Net_Steering-Fusion-Refining_Network_in_Multi-label_Zero-Shot_Sewer_Defect_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/infinitycan/SFR-Net (Available)  
 **Area**: Multi-label Zero-Shot / Industrial Defect Detection / Vision-Language Alignment  
-**Keywords**: Multi-label Zero-shot Learning, Sewer Defect Detection, CLIP Domain Adaptation, Graph Convolution, Parameter-Efficient Fine-Tuning
+**Keywords**: Multi-label Zero-shot Learning, Sewer Defect Detection, CLIP Domain Adaptation, Graph Convolution, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/sfr-net_steering-fusion-refining_network_in_multi-label_zero-shot_sewer_defect_d/](https://en.papernotes.org/CVPR2026/object_detection/sfr-net_steering-fusion-refining_network_in_multi-label_zero-shot_sewer_defect_d/)  
 
 ## TL;DR
 SFR-Net adapts CLIP to sewer defect scenarios using a three-stage "Steering (RS) $\rightarrow$ Fusion (MEF) $\rightarrow$ Refining (GR)" pipeline. It employs lightweight adapters to steer representations toward the pipe domain, fuses global and local evidence for initial scoring, and uses a GCN to learn a transferable "score refinement logic" from seen classes to unseen ones. It achieves SOTA on Sewer-ML and the self-collected WZ-Pipe datasets (e.g., 12.58% mAP on Sewer-ML ML-ZSL, approximately double the second-best method).

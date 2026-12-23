@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 2d41539f4fe4225a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/medbiorag_semantic_search_and_retrieval-augmented_generation_for_biomedical_lite/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/medbiorag_semantic_search_and_retrieval-augmented_generation_for_biomedical_lite/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedBioRAG: Semantic Search and Retrieval-Augmented Generation with Large Language Models for Medical and Biological QA
+
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/medbiorag_semantic_search_and_retrieval-augmented_generation_for_biomedical_lite/](https://en.papernotes.org/ACL2025/medical_nlp/medbiorag_semantic_search_and_retrieval-augmented_generation_for_biomedical_lite/)  
 
 | Project | Content |
 |------|------|

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00ee1ca1f575a441
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_generation/learning_conjugate_direction_fields_for_planar_quadrilateral_mesh_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_generation/learning_conjugate_direction_fields_for_planar_quadrilateral_mesh_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Conjugate Direction Fields for Planar Quadrilateral Mesh Generation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.11865](https://arxiv.org/abs/2511.11865)  
 **Code**: [https://github.com/jiongtj/Learning-CDF](https://github.com/jiongtj/Learning-CDF)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Planar Quadrilateral Mesh, Conjugate Direction Fields, Deep Learning, Architectural Design, Controllable Generation
+**Keywords**: Planar Quadrilateral Mesh, Conjugate Direction Fields, Deep Learning, Architectural Design, Controllable Generation  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_generation/learning_conjugate_direction_fields_for_planar_quadrilateral_mesh_generation/](https://en.papernotes.org/AAAI2026/3d_generation/learning_conjugate_direction_fields_for_planar_quadrilateral_mesh_generation/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-10-25
 content_hash: e56efcc6e1d20a98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # RaZeR: Pushing the Limits of NVFP4 Quantization with Redundant Zero Remapping
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2501.04052](https://arxiv.org/abs/2501.04052)  
 **Code**: [https://github.com/yc2367/NVFP4-RaZeR](https://github.com/yc2367/NVFP4-RaZeR)  
 **Area**: Model Compression  
-**Keywords**: NVFP4 Quantization, Redundant Zero Remapping, Low-Precision Arithmetic, Block-wise Scaling, LLM Compression
+**Keywords**: NVFP4 Quantization, Redundant Zero Remapping, Low-Precision Arithmetic, Block-wise Scaling, LLM Compression  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/](https://en.papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/)  
 
 ## TL;DR
 RaZeR uncovers unused sign and exponent bits within FP8 block scaling factors to repurpose the redundant FP4 negative zero into adaptive high-accuracy special quantization values, reducing perplexity degradation by 31%~35% under identical memory footprint and co-designing high-performance GPU kernels with lightweight Tensor Core microarchitecture.

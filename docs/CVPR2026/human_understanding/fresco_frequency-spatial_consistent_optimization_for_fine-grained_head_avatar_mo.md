@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f39a1ea577e19dbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fresco: Frequency-Spatial Consistent Optimization for Fine-Grained Head Avatar Modeling
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f39a1ea577e19dbc
 **Code**: https://github.com/saralkun/Fresco  
 **Area**: Human Understanding  
 **Keywords**: Head Avatar, Frequency Curriculum Learning, UV Space Consistency, Laplacian Pyramid, Cross-View Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/](https://en.papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/)  
 
 ## TL;DR
 Fresco does not modify the underlying representation of head avatars but focuses on training dynamics: it employs a Laplacian pyramid for a "low-to-high" frequency curriculum and incorporates differentiable UV-baking to align multi-view renderings to a shared texture atlas. This suppresses early pseudo high-frequency artifacts and eliminates cross-view drifting, achieving SOTA results in both novel-view and self-reenactment metrics (PSNR/LPIPS) on the NeRSemble dataset.

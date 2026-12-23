@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4693d64e8ca18d3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/hsic_bottleneck_for_cross-generator_and_domain-incremental_synthetic_image_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/hsic_bottleneck_for_cross-generator_and_domain-incremental_synthetic_image_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # HSIC Bottleneck for Cross-Generator and Domain-Incremental Synthetic Image Detection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4693d64e8ca18d3e
 **Code**: To be confirmed  
 **Area**: AIGC Detection / Synthetic Image Detection / Continual Learning  
 **Keywords**: Synthetic Image Detection, HSIC Information Bottleneck, CLIP, Cross-generator Generalization, Domain-incremental Continual Learning, 3DGS head avatar  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/hsic_bottleneck_for_cross-generator_and_domain-incremental_synthetic_image_detec/](https://en.papernotes.org/ICLR2026/aigc_detection/hsic_bottleneck_for_cross-generator_and_domain-incremental_synthetic_image_detec/)  
 
 ## TL;DR
 To address the challenges of synthetic image detectors failing to generalize across generators and the need to continuously expand with new generation paradigms, this paper introduces an HSIC Information Bottleneck loss on intermediate CLIP ViT features to suppress "authentication-irrelevant" vision-language alignment semantics. Combined with an HSIC-Guided Rehearsal sampling strategy (HGR), it achieves mutual transfer between diffusion↔GAN while incrementally adapting to 3DGS rendered faces.

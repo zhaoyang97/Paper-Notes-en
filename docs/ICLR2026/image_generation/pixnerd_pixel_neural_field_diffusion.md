@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e35ac5c80ad3ce9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/pixnerd_pixel_neural_field_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/pixnerd_pixel_neural_field_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixNerd: Pixel Neural Field Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BDnOrExHmt](https://openreview.net/forum?id=BDnOrExHmt)  
 **Code**: https://github.com/MCG-NJU/PixNerd (Available)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Pixel-space Diffusion, Neural Field, Diffusion Transformer, Large Patch, End-to-End
+**Keywords**: Pixel-space Diffusion, Neural Field, Diffusion Transformer, Large Patch, End-to-End  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/pixnerd_pixel_neural_field_diffusion/](https://en.papernotes.org/ICLR2026/image_generation/pixnerd_pixel_neural_field_diffusion/)  
 
 ## TL;DR
 PixNerd replaces the final linear projection of the Diffusion Transformer with a "per-patch implicit neural field head" that dynamically generates weights from Transformer features. This head decodes fine-grained pixels within large patches, enabling single-stage, end-to-end diffusion in the original pixel space without relying on VAEs or cascaded multi-scale architectures. It achieves a 1.93 FID on ImageNet $256 \times 256$ with nearly 8x lower latency than previous pixel-space diffusion models.

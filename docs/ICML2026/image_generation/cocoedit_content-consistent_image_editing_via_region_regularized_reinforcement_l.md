@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39c2c88b697ff5c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/cocoedit_content-consistent_image_editing_via_region_regularized_reinforcement_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/cocoedit_content-consistent_image_editing_via_region_regularized_reinforcement_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCoEdit: Content-Consistent Image Editing via Region Regularized Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.14068](https://arxiv.org/abs/2602.14068)  
 **Code**: https://github.com/CoCoEdit (Available)  
 **Area**: Image Generation / Instructed Image Editing / RL Post-training  
-**Keywords**: Content-consistent editing, pixel-level similarity reward, region regularization, DiffusionNFT, FLUX/Qwen-Image-Edit
+**Keywords**: Content-consistent editing, pixel-level similarity reward, region regularization, DiffusionNFT, FLUX/Qwen-Image-Edit  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/cocoedit_content-consistent_image_editing_via_region_regularized_reinforcement_l/](https://en.papernotes.org/ICML2026/image_generation/cocoedit_content-consistent_image_editing_via_region_regularized_reinforcement_l/)  
 
 ## TL;DR
 To address the issue where "editing models often make unintended changes in non-edited regions," this paper constructs the CoCoEdit-40K local editing dataset, proposes a pixel-level similarity reward to complement MLLM rewards, and designs a region-regularized RL objective (constraining consistency in non-edited regions for high-reward samples and forcing changes in edited regions for low-reward samples). This improves both FLUX.1 Kontext and Qwen-Image-Edit in edit scores and PSNR/SSIM, breaking the existing trade-off where "improving editing capability inevitably hurts consistency."

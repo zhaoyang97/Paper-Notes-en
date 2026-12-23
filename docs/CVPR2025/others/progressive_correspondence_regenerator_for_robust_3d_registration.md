@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bc30d719180b3baa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/progressive_correspondence_regenerator_for_robust_3d_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/progressive_correspondence_regenerator_for_robust_3d_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regor: Progressive Correspondence Regenerator for Robust 3D Registration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.02163](https://arxiv.org/abs/2502.02163)  
 **Code**: Coming soon  
 **Area**: Others (3D Registration)  
-**Keywords**: Point Cloud Registration, Correspondence Regeneration, Outlier Removal, Tri-Point Consistency, Progressive Iteration
+**Keywords**: Point Cloud Registration, Correspondence Regeneration, Outlier Removal, Tri-Point Consistency, Progressive Iteration  
+**Web**: [https://en.papernotes.org/CVPR2025/others/progressive_correspondence_regenerator_for_robust_3d_registration/](https://en.papernotes.org/CVPR2025/others/progressive_correspondence_regenerator_for_robust_3d_registration/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 73aafd7a915b8c85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/j1_incentivizing_thinking_in_llm-as-a-judge_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/j1_incentivizing_thinking_in_llm-as-a-judge_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # J1: Incentivizing Thinking in LLM-as-a-Judge via Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 73aafd7a915b8c85
 **Code**: TBD  
 **Area**: Reinforcement Learning / LLM-as-a-Judge / Reward Modeling  
 **Keywords**: LLM-as-a-Judge, Verifiable Reward RL, GRPO, Position Bias, Chain-of-Thought Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/j1_incentivizing_thinking_in_llm-as-a-judge_via_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/j1_incentivizing_thinking_in_llm-as-a-judge_via_reinforcement_learning/)  
 
 ## TL;DR
 J1 unifies "subjective/objective judgment tasks" into a format with verifiable rewards, using GRPO online RL to train LLM judges that "think before rendering a verdict." At a 32B scale, it surpasses o3 and DeepSeek-R1-671B on multiple reward benchmarks and eliminates position bias using purely synthetic data.

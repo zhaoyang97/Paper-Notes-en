@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 820de73a57692674
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRE: A Mixture of Low-Rank Experts for Adaptive Multi-Task Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22694](https://arxiv.org/abs/2505.22694)  
 **Code**: [GitHub](https://github.com/NLPfreshman0/MoRE)  
 **Area**: Others  
-**Keywords**: LoRA, Multi-Task Learning, Mixture of Experts, Adaptive Rank Selection, Parameter-Efficient Fine-Tuning
+**Keywords**: LoRA, Multi-Task Learning, Mixture of Experts, Adaptive Rank Selection, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/](https://en.papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/)  
 
 ## TL;DR
 

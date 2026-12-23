@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 79b667a9bf7344cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniGeoRS: A Unified Benchmark for Tri-view Geo-Localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_UniGeoRS_A_Unified_Benchmark_for_Tri-view_Geo-Localization_CVPR_2026_paper.html)  
 **Area**: Remote Sensing / Cross-View Geo-Localization  
-**Keywords**: Cross-View Geo-Localization, Tri-view Dataset, Satellite-UAV-Ground, Cross-Attention Re-ranking, Real+Synthetic data
+**Keywords**: Cross-View Geo-Localization, Tri-view Dataset, Satellite-UAV-Ground, Cross-Attention Re-ranking, Real+Synthetic data  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/](https://en.papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/)  
 
 ## TL;DR
 UniGeoRS constructs the first cross-view geo-localization (CVGL) benchmark (1154 targets, approximately 140,000 images) that unifies satellite, UAV, and ground views while mixing real and synthetic imagery. It further proposes CAME, a plug-and-play two-stage re-ranking module that utilizes Rank Distance and cross-attention to mine inter-platform and intra-platform relationships within candidate sets, providing stable Recall@1 and AP gains across multiple mainstream CVGL models.

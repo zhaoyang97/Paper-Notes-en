@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fd77f374c2a52829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchy Decoding: A Training-free Parallel Decoding Strategy for Diffusion Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fd77f374c2a52829
 **Code**: [https://github.com/inclusionAI/dInfer](https://github.com/inclusionAI/dInfer)  
 **Area**: LLM Inference Acceleration / Parallel Decoding for Diffusion Language Models  
 **Keywords**: diffusion LLM, parallel decoding, divide-and-conquer, training-free, inference acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/](https://en.papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/)  
 
 ## TL;DR
 Addressing the performance degradation issue in diffusion Large Language Models (dLLMs) when decoding multiple tokens per step, this paper proposes the training-free **Hierarchy-dLLM**. It employs a divide-and-conquer approach to recursively partition continuous masked regions into sparse sub-regions for parallel decoding. By maintaining a sparse distribution of undecoded tokens to suppress distribution drift, it achieves up to a 17× speedup (approximately 1.5× faster than Fast-dLLM) while maintaining or even slightly improving accuracy.

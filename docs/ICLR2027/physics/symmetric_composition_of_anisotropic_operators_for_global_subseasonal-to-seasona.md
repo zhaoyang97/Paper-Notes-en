@@ -14,6 +14,9 @@ content_hash: f73e91835d70591e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symmetric Composition of Anisotropic Operators for Global Subseasonal-to-Seasonal Climate Forecasting
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=tU0NdZmxRD](https://openreview.net/forum?id=tU0NdZmxRD)  
 **Code**: [https://github.com/zhouziyu02/AnisoCast](https://github.com/zhouziyu02/AnisoCast)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Subseasonal-to-Seasonal Forecasting, Anisotropic Dynamics, Operator Splitting, Spectral Mixing, Climate Forecasting
+**Keywords**: Subseasonal-to-Seasonal Forecasting, Anisotropic Dynamics, Operator Splitting, Spectral Mixing, Climate Forecasting  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/](https://en.papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/)  
 
 ## TL;DR
 To address the lack of explicit coordination between zonal and meridional dynamics in existing subseasonal-to-seasonal (S2S) climate models, this paper proposes AnisoCast, an attention-free architecture pairing latitudinal ring embedding with a Strang-splitting-inspired weight-shared symmetric composition ($\mathcal{Z} \circ \mathcal{M} \circ \mathcal{Z}$), setting a new state of the art on ERA5 S2S benchmarks with over 2x--5x faster inference.

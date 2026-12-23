@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f9fb37a16655dcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/on_the_value_of_cross-modal_misalignment_in_multimodal_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/on_the_value_of_cross-modal_misalignment_in_multimodal_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Value of Cross-Modal Misalignment in Multimodal Representation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.10143](https://arxiv.org/abs/2504.10143)  
 **Code**: [Project Page](https://yichaocai.com/misalignment.github.io)  
 **Area**: Multimodal VLM
-**Keywords**: multimodal contrastive learning, cross-modal misalignment, latent variable model, identifiability, invariant representation learning
+**Keywords**: multimodal contrastive learning, cross-modal misalignment, latent variable model, identifiability, invariant representation learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/on_the_value_of_cross-modal_misalignment_in_multimodal_representation_learning/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/on_the_value_of_cross-modal_misalignment_in_multimodal_representation_learning/)  
 
 ## TL;DR
 

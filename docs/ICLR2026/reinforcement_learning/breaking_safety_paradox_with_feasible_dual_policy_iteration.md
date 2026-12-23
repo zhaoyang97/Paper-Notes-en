@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01e9503367ae6055
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/breaking_safety_paradox_with_feasible_dual_policy_iteration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/breaking_safety_paradox_with_feasible_dual_policy_iteration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Safety Paradox with Feasible Dual Policy Iteration
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BHSSV1nHvU](https://openreview.net/forum?id=BHSSV1nHvU)  
 **Code**: To be confirmed  
 **Area**: Safe Reinforcement Learning  
-**Keywords**: Safe RL, Feasibility Function, Safety Paradox, Dual Policy, Importance Sampling
+**Keywords**: Safe RL, Feasibility Function, Safety Paradox, Dual Policy, Importance Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/breaking_safety_paradox_with_feasible_dual_policy_iteration/](https://en.papernotes.org/ICLR2026/reinforcement_learning/breaking_safety_paradox_with_feasible_dual_policy_iteration/)  
 
 ## TL;DR
 This paper identifies a counter-intuitive "Safety Paradox" in Safe RL: as a policy becomes safer, constraint-violating samples become sparser, causing the estimation of the feasibility function to deteriorate and ultimately undermining safety. The authors propose FDPI, which employs a dedicated "dual policy" to intentionally collect violation samples. Combined with importance sampling and KL constraints, FDPI achieves the lowest violations and near-highest returns on Safety-Gymnasium.

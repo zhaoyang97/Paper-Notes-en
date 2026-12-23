@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f686dbcb246be3b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/pase_leveraging_the_phonological_prior_of_wavlm_for_low-hallucination_generative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/pase_leveraging_the_phonological_prior_of_wavlm_for_low-hallucination_generative/) for clean math rendering, diagrams, and cross-venue search.
+
 # PASE: Leveraging the Phonological Prior of WavLM for Low-Hallucination Generative Speech Enhancement
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13300](https://arxiv.org/abs/2511.13300)  
 **Code**: [https://github.com/cisco-open/pase](https://github.com/cisco-open/pase)  
 **Area**: Hallucination Detection
-**Keywords**: Speech Enhancement, Hallucination Suppression, WavLM, Phonological Prior, Representation Distillation
+**Keywords**: Speech Enhancement, Hallucination Suppression, WavLM, Phonological Prior, Representation Distillation  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/pase_leveraging_the_phonological_prior_of_wavlm_for_low-hallucination_generative/](https://en.papernotes.org/AAAI2026/hallucination/pase_leveraging_the_phonological_prior_of_wavlm_for_low-hallucination_generative/)  
 
 ## TL;DR
 

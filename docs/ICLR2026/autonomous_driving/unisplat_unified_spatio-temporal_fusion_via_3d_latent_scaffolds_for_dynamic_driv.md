@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d0538f91c8914b30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSplat: Unified Spatio-Temporal Fusion via 3D Latent Scaffolds for Dynamic Driving Scene Reconstruction
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: d0538f91c8914b30
 **Paper**: [Project Page](https://chenshi3.github.io/unisplat.github.io/)  
 **Code**: https://chenshi3.github.io/unisplat.github.io/ (Available, Open Sourced)  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: Feed-forward reconstruction, 3D Gaussian Splatting, Spatio-temporal fusion, Dynamic scenes, Implicit voxel scaffolds
+**Keywords**: Feed-forward reconstruction, 3D Gaussian Splatting, Spatio-temporal fusion, Dynamic scenes, Implicit voxel scaffolds  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/](https://en.papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/)  
 
 ## TL;DR
 UniSplat performs multi-view spatial fusion and multi-frame temporal fusion simultaneously on a unified "3D implicit scaffold" (sparse voxel grid). It utilizes a point-voxel dual-branch decoder to generate Gaussians with dynamic attributes while maintaining a static Gaussian memory bank, achieving feed-forward SOTA new-view synthesis in sparse surround-view, highly dynamic driving scenarios like Waymo and nuScenes, and even completing blind spots outside the camera's field of view.

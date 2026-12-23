@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab0f639a60d363dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Aligned and Anomaly-Aware Reconstruction for 3D Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Geometry-Aligned_and_Anomaly-Aware_Reconstruction_for_3D_Anomaly_Detection_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Anomaly Detection, Point Cloud Reconstruction, Diffusion Model, Geometry-Aligned Noise, Anomaly-Aware Attention
+**Keywords**: 3D Anomaly Detection, Point Cloud Reconstruction, Diffusion Model, Geometry-Aligned Noise, Anomaly-Aware Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/](https://en.papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/)  
 
 ## TL;DR
 AARD addresses two systematic weaknesses in diffusion-based point cloud anomaly detection: geometric destruction by random noise and blurred details from unified references. It proposes "Geometry Rectification" to align noise with vertex normals and an "Anomaly-Aware Transformer" to route normal references to anomalous regions and input references to normal regions, setting new SOTA results on Real3D-AD (O-AUROC 0.82) and Anomaly-ShapeNet (O-AUROC 0.93).

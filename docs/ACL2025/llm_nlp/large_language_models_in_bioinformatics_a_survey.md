@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6b62f876c5e73473
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_in_bioinformatics_a_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_in_bioinformatics_a_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Models in Bioinformatics: A Survey
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.04490](https://arxiv.org/abs/2503.04490)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: survey, bioinformatics, DNA, RNA, protein, single-cell
+**Keywords**: survey, bioinformatics, DNA, RNA, protein, single-cell  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_in_bioinformatics_a_survey/](https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_in_bioinformatics_a_survey/)  
 
 ## TL;DR
 

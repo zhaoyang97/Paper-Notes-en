@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46f970a370a375cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/stable_mean_flow_lyapunov-inspired_one-step_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/stable_mean_flow_lyapunov-inspired_one-step_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Mean Flow: Lyapunov-Inspired One-Step Flow Matching
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Stable_Mean_Flow_Lyapunov-Inspired_One-Step_Flow_Matching_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Flow Matching / One-step Generation  
-**Keywords**: Flow Matching, Mean Flow, One-step Generation, Lyapunov Stability, Non-expansivity Regularization
+**Keywords**: Flow Matching, Mean Flow, One-step Generation, Lyapunov Stability, Non-expansivity Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/stable_mean_flow_lyapunov-inspired_one-step_flow_matching/](https://en.papernotes.org/CVPR2026/image_generation/stable_mean_flow_lyapunov-inspired_one-step_flow_matching/)  
 
 ## TL;DR
 Adds a "non-expansivity" regularization inspired by Lyapunov stability to Mean Flow, the current strongest one-step generation method. By forcing the one-step transport map not to amplify neighborhood perturbations, this eliminates the instability issue of JVP exploding to NaN/Inf during training, reducing the one-step FID from 2.92 to 2.86 on CIFAR-10 with significantly faster convergence.

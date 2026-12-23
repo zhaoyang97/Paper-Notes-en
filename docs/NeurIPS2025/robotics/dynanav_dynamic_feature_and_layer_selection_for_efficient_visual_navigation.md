@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f824724f31c465ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/dynanav_dynamic_feature_and_layer_selection_for_efficient_visual_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/dynanav_dynamic_feature_and_layer_selection_for_efficient_visual_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaNav: Dynamic Feature and Layer Selection for Efficient Visual Navigation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.21930](https://arxiv.org/abs/2509.21930)  
 **Code**: To be confirmed  
 **Area**: Robotics
-**Keywords**: visual navigation, dynamic inference, early exit, feature selection, efficient deployment
+**Keywords**: visual navigation, dynamic inference, early exit, feature selection, efficient deployment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/dynanav_dynamic_feature_and_layer_selection_for_efficient_visual_navigation/](https://en.papernotes.org/NeurIPS2025/robotics/dynanav_dynamic_feature_and_layer_selection_for_efficient_visual_navigation/)  
 
 ## TL;DR
 

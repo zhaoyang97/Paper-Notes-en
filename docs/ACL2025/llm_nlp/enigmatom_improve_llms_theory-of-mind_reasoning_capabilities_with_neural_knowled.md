@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7c7a6d4c5735e2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enigmatom_improve_llms_theory-of-mind_reasoning_capabilities_with_neural_knowled/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enigmatom_improve_llms_theory-of-mind_reasoning_capabilities_with_neural_knowled/) for clean math rendering, diagrams, and cross-venue search.
+
 # EnigmaToM: Improve LLMs' Theory-of-Mind Reasoning Capabilities with Neural Knowledge Base of Entity States
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2503.03340](https://arxiv.org/abs/2503.03340)  
 **Code**: [GitHub](https://github.com/seacowx/EnigmaToM)  
 **Area**: LLM/NLP  
-**Keywords**: Theory of Mind, neural knowledge base, entity state tracking, belief reasoning, neuro-symbolic framework
+**Keywords**: Theory of Mind, neural knowledge base, entity state tracking, belief reasoning, neuro-symbolic framework  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enigmatom_improve_llms_theory-of-mind_reasoning_capabilities_with_neural_knowled/](https://en.papernotes.org/ACL2025/llm_nlp/enigmatom_improve_llms_theory-of-mind_reasoning_capabilities_with_neural_knowled/)  
 
 ## TL;DR
 

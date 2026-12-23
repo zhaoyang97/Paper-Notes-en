@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53150dd4fa96f7d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # OctoMed: Data Recipes for State-of-the-Art Multimodal Medical Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ossowski_OctoMed_Data_Recipes_for_State-of-the-Art_Multimodal_Medical_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://huggingface.co/OctoMed (Data and Models)  
 **Area**: Medical Imaging / Multimodal VLM / LLM Reasoning  
-**Keywords**: Data Recipes, Supervised Fine-Tuning, Knowledge Distillation, Rejection Sampling, Multimodal Medical Reasoning
+**Keywords**: Data Recipes, Supervised Fine-Tuning, Knowledge Distillation, Rejection Sampling, Multimodal Medical Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/](https://en.papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/)  
 
 ## TL;DR
 Instead of relying on new architectures or larger backbones, this work systematically investigates "how to mix training data." By utilizing strong teacher distillation and rejection sampling, the authors filtered 8 million medical samples with structured reasoning chains (6.8 billion tokens). This process fine-tuned a 7B student model (Qwen2.5-VL-7B) into OctoMed, achieving open-source SOTA on multiple out-of-distribution (OOD) medical benchmarks. Notably, the model adaptively adjusts reasoning chain lengths without explicit supervision.

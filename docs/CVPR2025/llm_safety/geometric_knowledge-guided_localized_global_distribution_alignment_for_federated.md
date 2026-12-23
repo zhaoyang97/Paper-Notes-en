@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 033db46d8ac0535c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Knowledge-Guided Localized Global Distribution Alignment for Federated Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06457](https://arxiv.org/abs/2503.06457)  
 **Code**: [https://github.com/WeiDai-David/2025CVPR_GGEUR](https://github.com/WeiDai-David/2025CVPR_GGEUR)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Data Heterogeneity, Geometric Distribution Alignment, CLIP Embeddings, Covariance Reconstruction
+**Keywords**: Federated Learning, Data Heterogeneity, Geometric Distribution Alignment, CLIP Embeddings, Covariance Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/](https://en.papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/)  
 
 ## TL;DR
 Obtains the geometry of the global embedding distribution by accurately reconstructing the global covariance matrix from local covariance matrices in federated learning. It generates augmented samples along global principal directions to localize global distribution information, improving performance by 17 percentage points on CIFAR-100 under extreme heterogeneous scenarios ($\beta=0.01$).

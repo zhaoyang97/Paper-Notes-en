@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 940e60d256990192
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/esc_erasing_space_concept_for_knowledge_deletion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/esc_erasing_space_concept_for_knowledge_deletion/) for clean math rendering, diagrams, and cross-venue search.
+
 # ESC: Erasing Space Concept for Knowledge Deletion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02199](https://arxiv.org/abs/2504.02199)  
 **Code**: [https://github.com/KU-VGI/ESC](https://github.com/KU-VGI/ESC)  
 **Area**: Human Understanding  
-**Keywords**: Knowledge Deletion, Machine Unlearning, SVD Subspace, Feature-level Privacy, Training-free Method
+**Keywords**: Knowledge Deletion, Machine Unlearning, SVD Subspace, Feature-level Privacy, Training-free Method  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/esc_erasing_space_concept_for_knowledge_deletion/](https://en.papernotes.org/CVPR2025/human_understanding/esc_erasing_space_concept_for_knowledge_deletion/)  
 
 ## TL;DR
 

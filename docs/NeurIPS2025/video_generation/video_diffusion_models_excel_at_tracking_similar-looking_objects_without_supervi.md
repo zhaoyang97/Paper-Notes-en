@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 696b8b337baec208
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/video_diffusion_models_excel_at_tracking_similar-looking_objects_without_supervi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/video_diffusion_models_excel_at_tracking_similar-looking_objects_without_supervi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Diffusion Models Excel at Tracking Similar-Looking Objects Without Supervision
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.02339](https://arxiv.org/abs/2512.02339)  
 **Code**: None  
 **Area**: Video Generation
-**Keywords**: video diffusion models, self-supervised tracking, motion representation, similar-looking objects, label propagation
+**Keywords**: video diffusion models, self-supervised tracking, motion representation, similar-looking objects, label propagation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/video_diffusion_models_excel_at_tracking_similar-looking_objects_without_supervi/](https://en.papernotes.org/NeurIPS2025/video_generation/video_diffusion_models_excel_at_tracking_similar-looking_objects_without_supervi/)  
 
 ## TL;DR
 

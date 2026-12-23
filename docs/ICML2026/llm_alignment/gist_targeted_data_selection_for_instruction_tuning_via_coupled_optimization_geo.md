@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b434c7e9e011d144
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIST: Targeted Data Selection for Instruction Tuning with Gradient Subspace Projection
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.18584](https://arxiv.org/abs/2602.18584)  
 **Code**: https://github.com/GuanghuiMin/GIST  
 **Area**: Data Selection / LLM Instruction Tuning / Optimization Geometry  
-**Keywords**: targeted data selection, instruction tuning, LoRA, gradient subspace, SVD
+**Keywords**: targeted data selection, instruction tuning, LoRA, gradient subspace, SVD  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/](https://en.papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/)  
 
 ## TL;DR
 GIST frames "selecting instruction tuning data for a target task" as gradient subspace alignment. It demonstrates that methods like LESS, which use Adam states as a diagonal preconditioner, fail on LoRA due to cross-parameter coupling and low-rank task subspaces. Instead, GIST extracts a task-specific low-rank subspace via SVD of validation gradients and uses cosine similarity for sample selection. It matches or exceeds LESS on MMLU/TydiQA/BBH while requiring only 0.29% of the storage and 25% of the computation time.

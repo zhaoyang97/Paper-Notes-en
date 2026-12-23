@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5b5b0740d9b34e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/stratified_knowledge-density_super-network_for_scalable_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/stratified_knowledge-density_super-network_for_scalable_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stratified Knowledge-Density Super-Network for Scalable Vision Transformers
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11683](https://arxiv.org/abs/2511.11683)  
 **Code**: N/A  
 **Area**: Model Compression
-**Keywords**: Vision Transformer, Super-Network, Stratified Knowledge Density, PCA, Progressive Dropout
+**Keywords**: Vision Transformer, Super-Network, Stratified Knowledge Density, PCA, Progressive Dropout  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/stratified_knowledge-density_super-network_for_scalable_vision_transformers/](https://en.papernotes.org/AAAI2026/model_compression/stratified_knowledge-density_super-network_for_scalable_vision_transformers/)  
 
 ## TL;DR
 

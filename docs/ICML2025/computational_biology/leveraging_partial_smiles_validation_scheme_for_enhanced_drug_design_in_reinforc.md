@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 311187bc001d2c8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/leveraging_partial_smiles_validation_scheme_for_enhanced_drug_design_in_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/leveraging_partial_smiles_validation_scheme_for_enhanced_drug_design_in_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Partial SMILES Validation Scheme for Enhanced Drug Design in Reinforcement Learning Frameworks
 
 **Conference**: ICML2025  
 **arXiv**: [2505.00530](https://arxiv.org/abs/2505.00530)  
 **Code**: To be confirmed  
 **Area**: Computational Biology  
-**Keywords**: SMILES molecule generation, Reinforcement learning, PPO, Partial validation, Drug discovery, Catastrophic forgetting
+**Keywords**: SMILES molecule generation, Reinforcement learning, PPO, Partial validation, Drug discovery, Catastrophic forgetting  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/leveraging_partial_smiles_validation_scheme_for_enhanced_drug_design_in_reinforc/](https://en.papernotes.org/ICML2025/computational_biology/leveraging_partial_smiles_validation_scheme_for_enhanced_drug_design_in_reinforc/)  
 
 ## TL;DR
 

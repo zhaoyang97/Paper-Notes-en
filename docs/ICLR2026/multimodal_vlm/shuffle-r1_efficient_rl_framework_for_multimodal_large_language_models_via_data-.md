@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7e4d89dfff39cfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/shuffle-r1_efficient_rl_framework_for_multimodal_large_language_models_via_data-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/shuffle-r1_efficient_rl_framework_for_multimodal_large_language_models_via_data-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shuffle-R1: Efficient RL Framework for Multimodal Large Language Models via Data-centric Dynamic Shuffle
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.05612](https://arxiv.org/abs/2508.05612)  
 **Code**: [https://xenozlh.github.io/Shuffle-R1](https://xenozlh.github.io/Shuffle-R1)  
 **Area**: Multimodal VLM  
-**Keywords**: Reinforcement Learning, Multimodal Reasoning, Data-centric Optimization, Trajectory Sampling, GRPO
+**Keywords**: Reinforcement Learning, Multimodal Reasoning, Data-centric Optimization, Trajectory Sampling, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/shuffle-r1_efficient_rl_framework_for_multimodal_large_language_models_via_data-/](https://en.papernotes.org/ICLR2026/multimodal_vlm/shuffle-r1_efficient_rl_framework_for_multimodal_large_language_models_via_data-/)  
 
 ## TL;DR
 The Shuffle-R1 framework is proposed to address two key efficiency bottlenecks in RL training: Advantage Collapsing and Rollout Silencing. By implementing Pairwise Trajectory Sampling (selecting high-contrast trajectory pairs) and Advantage-based Batch Shuffle (reallocating training batches by advantage values), it achieves a 22% improvement over the baseline on Geo3K and surpasses GPT-4o on MathVerse.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 302ef65e18cbd712
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/timestep_embedding_tells_its_time_to_cache_for_video_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/timestep_embedding_tells_its_time_to_cache_for_video_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Timestep Embedding Tells: It's Time to Cache for Video Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19108](https://arxiv.org/abs/2411.19108)  
 **Code**: [https://liewfeng.github.io/TeaCache](https://liewfeng.github.io/TeaCache)  
 **Area**: Image/Video Generation / Diffusion Model Acceleration  
-**Keywords**: Video Diffusion Models, Cache Acceleration, Timestep Embedding, Training-free Acceleration, DiT
+**Keywords**: Video Diffusion Models, Cache Acceleration, Timestep Embedding, Training-free Acceleration, DiT  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/timestep_embedding_tells_its_time_to_cache_for_video_diffusion_model/](https://en.papernotes.org/CVPR2025/video_generation/timestep_embedding_tells_its_time_to_cache_for_video_diffusion_model/)  
 
 ## TL;DR
 

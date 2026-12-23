@@ -14,13 +14,17 @@ content_hash: 6507d1e02f855377
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learned Relay Representations for Forward-Thinking Discrete Diffusion Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.22967](https://arxiv.org/abs/2605.22967)  
 **OpenReview**: [https://openreview.net/forum?id=m2EFE8Uq8O](https://openreview.net/forum?id=m2EFE8Uq8O)  
 **Area**: LLM (Other)  
-**Keywords**: Discrete Diffusion, Masked Diffusion Models, Relay Representations, Truncated BPTT, Inference Acceleration
+**Keywords**: Discrete Diffusion, Masked Diffusion Models, Relay Representations, Truncated BPTT, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/](https://en.papernotes.org/ICLR2027/llm_nlp/learned_relay_representations_for_forward-thinking_discrete_diffusion_models/)  
 
 ## TL;DR
 This paper proposes Learned Relay Representations (Relay), which adds a differentiable per-token additive channel between masked diffusion denoising steps and trains it end-to-end with truncated BPTT to eliminate the inter-step hard reset, advancing the accuracy-latency Pareto frontier on Sudoku planning and Fast-dLLM v2 code generation (up to 32% fewer NFEs).

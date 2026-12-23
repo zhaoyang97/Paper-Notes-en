@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d14aa3b45ffd405e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/improving_sparse_imu-based_motion_capture_with_motion_label_smoothing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/improving_sparse_imu-based_motion_capture_with_motion_label_smoothing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Sparse IMU-based Motion Capture with Motion Label Smoothing
 
 **Conference**: AAAI 2026
@@ -22,7 +25,8 @@ content_hash: d14aa3b45ffd405e
 **Authors**: Zhaorui Meng, Lu Yin, Yangqing Hou, Anjun Chen, Shihui Guo, Yipeng Qin (Xiamen University, Cardiff University)
 **Code**: Not released  
 **Area**: Human Understanding
-**Keywords**: Sparse IMU, Human Motion Capture, Label Smoothing, Perlin Noise, Regularization
+**Keywords**: Sparse IMU, Human Motion Capture, Label Smoothing, Perlin Noise, Regularization  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/improving_sparse_imu-based_motion_capture_with_motion_label_smoothing/](https://en.papernotes.org/AAAI2026/human_understanding/improving_sparse_imu-based_motion_capture_with_motion_label_smoothing/)  
 
 ## TL;DR
 

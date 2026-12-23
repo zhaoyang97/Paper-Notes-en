@@ -13,13 +13,17 @@ date: 2026-05-08
 content_hash: 157bfa23968d457a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # iTryOn: Mastering Interactive Video Virtual Try-On with Spatial-Semantic Guidance
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21431](https://arxiv.org/abs/2605.21431)  
 **Code**: TBD  
 **Area**: Video Generation / Virtual Try-On  
-**Keywords**: Interactive Video Virtual Try-On, Video Generation, Diffusion Models, Multimodal Conditions
+**Keywords**: Interactive Video Virtual Try-On, Video Generation, Diffusion Models, Multimodal Conditions  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/](https://en.papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/)  
 
 ## TL;DR
 iTryOn defines the "Interactive Video Virtual Try-On" task for the first time—enabling individuals in videos to **actively manipulate garments** (zipping, lifting corners, stretching) rather than just passive display. By resolving spatial ambiguity through **3D hand priors**, strictly aligning timestamped action titles with corresponding frames using **Action-aware RoPE (A-RoPE)**, and amplifying learning signals in sparse interaction frames via **Action-aware Constraint Loss (AC Loss)**, it improves the ISR (Interaction Success Rate) on the self-built VVT-Interact from a baseline of 0.397 to 0.610 (+54%).

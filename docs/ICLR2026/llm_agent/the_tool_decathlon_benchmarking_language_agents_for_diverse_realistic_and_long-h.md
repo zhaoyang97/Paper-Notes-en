@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f43376bc6fd47089
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.25726](https://arxiv.org/abs/2510.25726)  
 **Code**: To be confirmed (Based on MCP servers)  
 **Area**: LLM Agent / Benchmark / Tool Use  
-**Keywords**: language agent, benchmark, MCP, tool calling, long-horizon, multi-app interaction, execution-based evaluation
+**Keywords**: language agent, benchmark, MCP, tool calling, long-horizon, multi-app interaction, execution-based evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/](https://en.papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/)  
 
 ## TL;DR
 This paper introduces Toolathlon, a language agent benchmark covering 32 software applications, 604 tools, and 108 tasks. It emphasizes realistic and diverse environment states and long-horizon multi-step interactions (averaging ~20 tool calls). The strongest model, Claude-4.5-Sonnet, achieves only a 38.6% success rate.

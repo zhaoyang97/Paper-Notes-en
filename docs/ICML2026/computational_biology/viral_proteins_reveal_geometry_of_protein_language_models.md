@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 674b9b73dbf9e3d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Viral Proteins Reveal Geometry of Protein Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.12609](https://arxiv.org/abs/2606.12609)  
 **Code**: Available (Authors provide open-source scripts for embedding extraction and reproduction)  
 **Area**: Computational Biology / Interpretability  
-**Keywords**: Protein Language Models, Viral Proteins, Nativeness Axis, Linear Probing, Representation Geometry
+**Keywords**: Protein Language Models, Viral Proteins, Nativeness Axis, Linear Probing, Representation Geometry  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/](https://en.papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/)  
 
 ## TL;DR
 Using viral proteins as probes, this paper discovers a "nativeness axis" (PC1) in the embedding space of ESM-series protein language models (pLMs), dominated by masked reconstruction perplexity. This axis ranks sequences from well-modeled cellular proteins, through viral proteins, to shuffled/random sequences. It further demonstrates that embeddings retain "residual viral signals" beyond perplexity—linear probes can distinguish viral from cellular proteins near performance ceilings, whereas perplexity alone cannot.

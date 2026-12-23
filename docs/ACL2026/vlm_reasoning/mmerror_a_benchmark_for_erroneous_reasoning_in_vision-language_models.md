@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f063f07a49e1280
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/mmerror_a_benchmark_for_erroneous_reasoning_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/mmerror_a_benchmark_for_erroneous_reasoning_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMErroR: A Benchmark for Erroneous Reasoning in Vision-Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03331](https://arxiv.org/abs/2601.03331)  
 **Code**: [https://mmerror-benchmark.github.io](https://mmerror-benchmark.github.io)  
 **Area**: Multi-modal VLM  
-**Keywords**: Error reasoning diagnosis, Vision-Language Model evaluation, process-level evaluation, error classification, multi-modal reasoning
+**Keywords**: Error reasoning diagnosis, Vision-Language Model evaluation, process-level evaluation, error classification, multi-modal reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/mmerror_a_benchmark_for_erroneous_reasoning_in_vision-language_models/](https://en.papernotes.org/ACL2026/vlm_reasoning/mmerror_a_benchmark_for_erroneous_reasoning_in_vision-language_models/)  
 
 ## TL;DR
 

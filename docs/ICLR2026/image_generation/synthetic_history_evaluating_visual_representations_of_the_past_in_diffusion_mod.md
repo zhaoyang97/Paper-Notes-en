@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b6958a177e4608a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic History: Evaluating Visual Representations of the Past in Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b6958a177e4608a8
 **Code**: Available (The paper claims open-source evaluation scripts, though the specific GitHub URL was not retained in the cache)  
 **Area**: Diffusion Model Evaluation / Datasets & Benchmarks  
 **Keywords**: Historical Representation, TTI Evaluation, Style Bias, Anachronism, Demographic Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/](https://en.papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/)  
 
 ## TL;DR
 This paper introduces the HistVis historical visual benchmark, generating 30,000 images of cross-era activities using three open-source text-to-image (TTI) diffusion models. It systematically reveals how models render the "past" as a synthetic history characterized by stereotypical associations, anachronisms, and distorted demographic distributions across three dimensions: implicit style associations, historical consistency, and demographic representation.

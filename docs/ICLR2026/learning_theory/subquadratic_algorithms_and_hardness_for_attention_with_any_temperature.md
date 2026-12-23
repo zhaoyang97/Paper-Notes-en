@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a4bd386d217491e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/) for clean math rendering, diagrams, and cross-venue search.
+
 # Subquadratic Algorithms and Hardness for Attention with Any Temperature
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSaJZktut7](https://openreview.net/forum?id=PSaJZktut7)  
 **Code**: None (Theoretical paper)  
 **Area**: Learning Theory / Attention Complexity  
-**Keywords**: Attention Mechanism, Subquadratic Algorithms, Fine-grained Complexity, Polynomial Method, SETH
+**Keywords**: Attention Mechanism, Subquadratic Algorithms, Fine-grained Complexity, Polynomial Method, SETH  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/](https://en.papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/)  
 
 ## TL;DR
 This paper answers the fundamental question of whether attention can be computed efficiently at any temperature. For head dimension $d=O(1)$, it provides the first true subquadratic algorithm $\tilde{O}(n^{2-1/d}\cdot\mathrm{polylog}(B/\varepsilon))$ with only logarithmic dependence on the entry bound $B$. Furthermore, it uses Max-IP / OV reductions to prove that the standard algorithm is essentially optimal in the ranges $d=2^{\Omega(\log^* n)}$ and $d=\mathrm{poly}(n)$, nearly completing the complexity landscape of attention computation.

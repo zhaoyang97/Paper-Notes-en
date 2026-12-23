@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6a7a7db491a7ad7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_language_models_reason_about_individualistic_human_values_and_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_language_models_reason_about_individualistic_human_values_and_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Language Models Reason about Individualistic Human Values and Preferences?
 
 **Conference**: ACL2025  
 **arXiv**: [2410.03868](https://arxiv.org/abs/2410.03868)  
 **Code**: [liweijiang/indievalue](https://github.com/liweijiang/indievalue)  
 **Area**: LLM/NLP  
-**Keywords**: individualistic alignment, value reasoning, World Values Survey, pluralistic alignment, Value Inequity Index
+**Keywords**: individualistic alignment, value reasoning, World Values Survey, pluralistic alignment, Value Inequity Index  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_language_models_reason_about_individualistic_human_values_and_preferences/](https://en.papernotes.org/ACL2025/llm_nlp/can_language_models_reason_about_individualistic_human_values_and_preferences/)  
 
 ## TL;DR
 

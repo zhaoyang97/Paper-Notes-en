@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: deb4c141013f6e4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/unsupervised_morphological_tree_tokenizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/unsupervised_morphological_tree_tokenizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Morphological Tree Tokenizer
 
 **Conference**: ACL2025  
 **arXiv**: [2406.15245](https://arxiv.org/abs/2406.15245)  
 **Code**: [GitHub](https://github.com/martianmartina/TreeTokenizer)  
 **Area**: LLM Pre-training  
-**Keywords**: tokenization, morphology, unsupervised parsing, composition model, BPE
+**Keywords**: tokenization, morphology, unsupervised parsing, composition model, BPE  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/unsupervised_morphological_tree_tokenizer/](https://en.papernotes.org/ACL2025/llm_pretraining/unsupervised_morphological_tree_tokenizer/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c0fc0e7e15f5c76b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/aaa_gaussians_anti_aliased_artifact_free_3d_gaussian_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/aaa_gaussians_anti_aliased_artifact_free_3d_gaussian_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # AAA-Gaussians: Anti-Aliased and Artifact-Free 3D Gaussian Rendering
 
 **Conference**: ICCV 2025
 **Code**: [https://github.com/DerThomy/AAA-Gaussians](https://github.com/DerThomy/AAA-Gaussians)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, anti-aliasing, artifact elimination, 3D evaluation, real-time rendering
+**Keywords**: 3D Gaussian Splatting, anti-aliasing, artifact elimination, 3D evaluation, real-time rendering  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/aaa_gaussians_anti_aliased_artifact_free_3d_gaussian_rendering/](https://en.papernotes.org/ICCV2025/3d_reconstruction/aaa_gaussians_anti_aliased_artifact_free_3d_gaussian_rendering/)  
 
 ## TL;DR
 

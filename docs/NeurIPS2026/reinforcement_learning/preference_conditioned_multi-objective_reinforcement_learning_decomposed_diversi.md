@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference Conditioned Multi-Objective Reinforcement Learning: Decomposed, Diversity-Driven Policy Optimization
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=ntjuLx6iMB](https://openreview.net/forum?id=ntjuLx6iMB)  
 **Paper**: [https://ambadkar.com/d3po](https://ambadkar.com/d3po)  
 **Area**: Reinforcement Learning  
-**Keywords**: multi-objective reinforcement learning, preference-conditioned policy, late-stage weighting, diversity regularization, Pareto front
+**Keywords**: multi-objective reinforcement learning, preference-conditioned policy, late-stage weighting, diversity regularization, Pareto front  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/)  
 
 ## TL;DR
 D3PO tackles destructive advantage cancellation and representational mode collapse in preference-conditioned multi-objective reinforcement learning by applying PPO clipping independently to per-objective advantages before preference weighting (Late-Stage Weighting) alongside a scaled diversity regularizer, discovering superior continuous Pareto fronts using a single deployable policy.

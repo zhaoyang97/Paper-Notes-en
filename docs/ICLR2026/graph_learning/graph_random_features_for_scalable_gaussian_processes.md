@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8b991e3d3f29ad99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Random Features for Scalable Gaussian Processes
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 8b991e3d3f29ad99
 **Code**: [https://github.com/MatthewZhang473/Graph-Random-Features-for-Scalable-Gaussian-Processes](https://github.com/MatthewZhang473/Graph-Random-Features-for-Scalable-Gaussian-Processes)  
 **Area**: Graph Learning / Probabilistic Methods (Gaussian Processes on Graphs)  
 **Keywords**: Graph Random Features, Gaussian Process, Graph Node Kernel, Random Walk, Conjugate Gradient, Bayesian Optimization, Scalable Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/](https://en.papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/)  
 
 ## TL;DR
 Sparse and unbiased graph node kernel estimates are constructed using random walk-based Graph Random Features (GRF), reducing Bayesian inference for Gaussian processes on graphs from $\mathcal{O}(N^3)$ to $\mathcal{O}(N^{3/2})$ with probabilistic accuracy guarantees, enabling Bayesian optimization on graphs exceeding 1 million nodes on a single GPU.

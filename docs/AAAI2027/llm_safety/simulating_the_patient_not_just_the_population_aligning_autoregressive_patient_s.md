@@ -12,6 +12,10 @@ tags:
 date: 2026-12-10
 content_hash: 74b537a170086064
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/simulating_the_patient_not_just_the_population_aligning_autoregressive_patient_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/simulating_the_patient_not_just_the_population_aligning_autoregressive_patient_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simulating the Patient, Not Just the Population: Aligning Autoregressive Patient Simulators for Clinical Faithfulness
 
 **Conference**: AAAI2027 (acceptance self-reported by the authors)  
@@ -19,6 +23,7 @@ content_hash: 74b537a170086064
 **Code**: [https://github.com/jameszhou-gl/CLiPS](https://github.com/jameszhou-gl/CLiPS)  
 **Area**: Safety  
 **Keywords**: autoregressive patient simulation, electronic health records, clinical faithfulness, constrained decoding  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/simulating_the_patient_not_just_the_population_aligning_autoregressive_patient_s/](https://en.papernotes.org/AAAI2027/llm_safety/simulating_the_patient_not_just_the_population_aligning_autoregressive_patient_s/)  
 
 ## TL;DR
 

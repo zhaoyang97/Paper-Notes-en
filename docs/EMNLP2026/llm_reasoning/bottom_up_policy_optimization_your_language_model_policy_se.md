@@ -16,6 +16,9 @@ tags:
   - "Mathematical Reasoning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bottom-up Policy Optimization: Your Language Model Policy Secretly Contains Internal Policies
 
 **Conference**: EMNLP 2026  
@@ -23,6 +26,7 @@ tags:
 **Code**: [https://github.com/Trae1ounG](https://github.com/Trae1ounG)  
 **Area**: LLM Reasoning  
 **Keywords**: reinforcement learning, internal policy decomposition, residual stream, bottom-up optimization, mathematical reasoning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/](https://en.papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_se/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e1fd94460a21945e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TableMaster: A Recipe to Advance Table Understanding with Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YyPZPrPjQD](https://openreview.net/forum?id=YyPZPrPjQD)  
 **Area**: NLP Understanding / Table Reasoning  
-**Keywords**: Table Understanding, Table-of-Focus, Table Verbalization, Adaptive Reasoning, Symbolic Reasoning
+**Keywords**: Table Understanding, Table-of-Focus, Table Verbalization, Adaptive Reasoning, Symbolic Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/](https://en.papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/)  
 
 ## TL;DR
 TableMaster systematically decomposes the "structural features" of tables into four categories of challenges. It then provides a "four-flavor recipe"—constructing a Table-of-Focus, verbalizing for semantic enrichment, adaptive switching between textual/symbolic reasoning, and text-guided symbolic reasoning—integrated into a training-free three-stage framework. This approach improves accuracy from 64.73% to 78.13% on WikiTQ using GPT-4o-mini.

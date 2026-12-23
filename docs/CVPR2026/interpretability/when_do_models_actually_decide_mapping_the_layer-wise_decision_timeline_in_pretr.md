@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12408aa059032784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Do Models Actually Decide? Mapping the Layer-Wise Decision Timeline in Pretrained Neural Networks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_When_Do_Models_Actually_Decide_Mapping_the_Layer-Wise_Decision_Timeline_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Representation Analysis  
-**Keywords**: Decision timeline, linear probing, early exit, semantic phase transition, ImageNet
+**Keywords**: Decision timeline, linear probing, early exit, semantic phase transition, ImageNet  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/](https://en.papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/)  
 
 ## TL;DR
 The authors train linear probes at each anchor layer of ResNet-18/50/101 (plus ViT-B/16 and ConvNeXt-Tiny) to track the specific layer where the prediction for each ImageNet image "settles." They discover a strong bimodal decision distribution and a "semantic phase transition" concentrated in the final residual stages. Based on these findings, they suggest that stability-based early exits provide negligible real-world speedup-accuracy gains.

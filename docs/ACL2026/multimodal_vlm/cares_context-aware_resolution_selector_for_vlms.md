@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e58c9bf55c62b54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARES: Context-Aware Resolution Selector for VLMs
 
 **Conference**: ACL2026 Oral  
 **arXiv**: [2510.19496](https://arxiv.org/abs/2510.19496)  
 **Code**: https://mkimhi.github.io/CARES/  
 **Area**: Multimodal VLM / Inference Efficiency / Adaptive Resolution  
-**Keywords**: Resolution Selection, Visual Token Compression, VLM Inference Acceleration, ANLS, Continuous Routing
+**Keywords**: Resolution Selection, Visual Token Compression, VLM Inference Acceleration, ANLS, Continuous Routing  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/](https://en.papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/)  
 
 ## TL;DR
 CARES adds a lightweight query-aware resolution selector before the target VLM. Using low-resolution images and text queries, it predicts the minimal input resolution "sufficient to answer." It maintains accuracy across 9 multimodal benchmarks while saving approximately 65–85% of prefill computational costs on average.

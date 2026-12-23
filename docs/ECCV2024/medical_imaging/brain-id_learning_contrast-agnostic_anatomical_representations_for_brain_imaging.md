@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d62cf1051136fd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brain-ID: Learning Contrast-agnostic Anatomical Representations for Brain Imaging
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.16914](https://arxiv.org/abs/2311.16914)  
 **Code**: [https://github.com/peirong26/Brain-ID](https://github.com/peirong26/Brain-ID)  
 **Area**: Medical Imaging / Brain Imaging  
-**Keywords**: Anatomical Representation Learning, Contrast-agnostic, Brain MRI, Synthetic Data Training, Multi-task Adaptation
+**Keywords**: Anatomical Representation Learning, Contrast-agnostic, Brain MRI, Synthetic Data Training, Multi-task Adaptation  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/](https://en.papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/)  
 
 ## TL;DR
 

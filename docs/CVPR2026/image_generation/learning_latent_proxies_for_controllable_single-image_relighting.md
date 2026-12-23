@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8ef990e05079ddd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Latent Proxies for Controllable Single-Image Relighting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.15555](https://arxiv.org/abs/2603.15555)  
 **Code**: None  
 **Area**: Image Relighting / Diffusion Models  
-**Keywords**: Single-image Relighting, PBR Priors, Latent Proxy Encoder, DPO Post-training, Lighting-aware Mask
+**Keywords**: Single-image Relighting, PBR Priors, Latent Proxy Encoder, DPO Post-training, Lighting-aware Mask  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/](https://en.papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/)  
 
 ## TL;DR
 

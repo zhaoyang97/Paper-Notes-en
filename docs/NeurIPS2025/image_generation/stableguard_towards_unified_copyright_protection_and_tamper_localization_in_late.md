@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f39408d28c938bd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/stableguard_towards_unified_copyright_protection_and_tamper_localization_in_late/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/stableguard_towards_unified_copyright_protection_and_tamper_localization_in_late/) for clean math rendering, diagrams, and cross-venue search.
+
 # StableGuard: Towards Unified Copyright Protection and Tamper Localization in Latent Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17993](https://arxiv.org/abs/2509.17993)  
 **Code**: [GitHub](https://github.com/Harxis/StableGuard)  
 **Area**: Image Generation
-**Keywords**: Latent Diffusion Models, Watermark Embedding, Tamper Localization, Mixture of Experts, Self-Supervised Learning
+**Keywords**: Latent Diffusion Models, Watermark Embedding, Tamper Localization, Mixture of Experts, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/stableguard_towards_unified_copyright_protection_and_tamper_localization_in_late/](https://en.papernotes.org/NeurIPS2025/image_generation/stableguard_towards_unified_copyright_protection_and_tamper_localization_in_late/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 2ba1b5e925bfd9e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/towards_adversarial_robustness_via_debiased_high-confidence_logit_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/towards_adversarial_robustness_via_debiased_high-confidence_logit_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Adversarial Robustness via Debiased High-Confidence Logit Alignment
 
 **Conference**: ICCV 2025
@@ -24,7 +27,8 @@ content_hash: 2ba1b5e925bfd9e9
 **Code**: [KejiaZhang-Robust/DHAT](https://github.com/KejiaZhang-Robust/DHAT)  
 **Authors**: Kejia Zhang, Juanjuan Weng, Shaozi Li, Zhiming Luo (Xiamen University, Jinan University)
 **Area**: Safety  
-**Keywords**: adversarial training, adversarial robustness, inverse adversarial attack, spurious correlations, logit alignment, debiasing, attention shift
+**Keywords**: adversarial training, adversarial robustness, inverse adversarial attack, spurious correlations, logit alignment, debiasing, attention shift  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/towards_adversarial_robustness_via_debiased_high-confidence_logit_alignment/](https://en.papernotes.org/ICCV2025/llm_safety/towards_adversarial_robustness_via_debiased_high-confidence_logit_alignment/)  
 
 ## TL;DR
 

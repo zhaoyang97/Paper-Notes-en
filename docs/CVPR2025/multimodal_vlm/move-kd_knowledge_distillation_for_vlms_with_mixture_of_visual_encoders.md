@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65437e0ce599ef77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/move-kd_knowledge_distillation_for_vlms_with_mixture_of_visual_encoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/move-kd_knowledge_distillation_for_vlms_with_mixture_of_visual_encoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoVE-KD: Knowledge Distillation for VLMs with Mixture of Visual Encoders
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.01709](https://arxiv.org/abs/2501.01709)  
 **Code**: [https://github.com/hey-cjj/MoVE-KD](https://github.com/hey-cjj/MoVE-KD)  
 **Area**: Multimodal VLM  
-**Keywords**: Knowledge Distillation, Visual Encoder Fusion, Mixture of Experts, LoRA, Attention Guidance
+**Keywords**: Knowledge Distillation, Visual Encoder Fusion, Mixture of Experts, LoRA, Attention Guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/move-kd_knowledge_distillation_for_vlms_with_mixture_of_visual_encoders/](https://en.papernotes.org/CVPR2025/multimodal_vlm/move-kd_knowledge_distillation_for_vlms_with_mixture_of_visual_encoders/)  
 
 ## TL;DR
 

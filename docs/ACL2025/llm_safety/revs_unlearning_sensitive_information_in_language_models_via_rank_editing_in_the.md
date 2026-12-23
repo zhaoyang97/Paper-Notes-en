@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 699472d7886e0f0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/revs_unlearning_sensitive_information_in_language_models_via_rank_editing_in_the/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/revs_unlearning_sensitive_information_in_language_models_via_rank_editing_in_the/) for clean math rendering, diagrams, and cross-venue search.
+
 # REVS: Unlearning Sensitive Information in Language Models via Rank Editing in the Vocabulary Space
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.09325](https://arxiv.org/abs/2406.09325)  
 **Code**: [https://github.com/tomerashuach/REVS](https://github.com/tomerashuach/REVS)  
 **Area**: LLM Safety / Machine Unlearning  
-**Keywords**: Machine Unlearning, Vocabulary Space Editing, Rank Manipulation, Gradient-Free, Sensitive Information Protection
+**Keywords**: Machine Unlearning, Vocabulary Space Editing, Rank Manipulation, Gradient-Free, Sensitive Information Protection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/revs_unlearning_sensitive_information_in_language_models_via_rank_editing_in_the/](https://en.papernotes.org/ACL2025/llm_safety/revs_unlearning_sensitive_information_in_language_models_via_rank_editing_in_the/)  
 
 ## TL;DR
 

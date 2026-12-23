@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3b4b02fb1c5de53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieve Only Relevant Tables Whether Few or Many: Adaptive Table Retrieval Method
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.18766](https://arxiv.org/abs/2605.18766)  
 **Code**: The paper states that code and data are provided (the cache does not contain a specific URL)  
 **Area**: Information Retrieval / Table Retrieval / Text-to-SQL  
-**Keywords**: adaptive retrieval, table retrieval, text-to-SQL, thresholding, sliding-window reranking
+**Keywords**: adaptive retrieval, table retrieval, text-to-SQL, thresholding, sliding-window reranking  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/](https://en.papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/)  
 
 ## TL;DR
 This paper proposes Adaptive Table Retrieval (ATR), which replaces fixed top-k table retrieval with a query-adaptive threshold. By combining relevance calibration, inter-table semantic grouping, and sliding-window reranking, it simultaneously improves retrieval recall, text-to-SQL execution accuracy, and inference efficiency on Spider, BIRD, and Spider 2.0.

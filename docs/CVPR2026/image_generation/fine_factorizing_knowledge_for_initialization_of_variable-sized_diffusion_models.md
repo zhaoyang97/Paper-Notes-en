@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 31c3fc9c1b35ba50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/fine_factorizing_knowledge_for_initialization_of_variable-sized_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/fine_factorizing_knowledge_for_initialization_of_variable-sized_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FINE: Factorizing Knowledge for Initialization of Variable-sized Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 31c3fc9c1b35ba50
 **Code**: None  
 **Area**: Diffusion Models / Image Generation / Model Initialization  
 **Keywords**: Diffusion model initialization, learngene, weight factorization, variable-sized models, DiT  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/fine_factorizing_knowledge_for_initialization_of_variable-sized_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/fine_factorizing_knowledge_for_initialization_of_variable-sized_diffusion_models/)  
 
 ## TL;DR
 FINE is a pre-training method for diffusion models: it formulates weights of each layer as $U_\star \Sigma^{(l)}_\star V_\star^\top$. The shared singular vectors $U_\star, V_\star$ (termed learngene) carry size-agnostic knowledge, while layer-specific singular values $\Sigma^{(l)}_\star$ adapt to each layer. For any target size, one can directly initialize by freezing the learngene and performing lightweight retraining of $\Sigma$ (approx. 0.3K steps vs. 300K steps for full pre-training). It reduces FID by up to 4.89 on ImageNet for variable-depth DiT models.

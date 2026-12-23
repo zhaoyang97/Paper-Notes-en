@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 807fd7651d90b598
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/reconstructing_humans_with_a_biomechanically_accurate_skeleton/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/reconstructing_humans_with_a_biomechanically_accurate_skeleton/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstructing Humans with a Biomechanically Accurate Skeleton
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21751](https://arxiv.org/abs/2503.21751)  
 **Code**: [https://isshikihugh.github.io/HSMR/](https://isshikihugh.github.io/HSMR/)  
 **Area**: Human Understanding  
-**Keywords**: Human pose estimation, biomechanical skeleton, SKEL model, parametric human model, pseudo-label refinement
+**Keywords**: Human pose estimation, biomechanical skeleton, SKEL model, parametric human model, pseudo-label refinement  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/reconstructing_humans_with_a_biomechanically_accurate_skeleton/](https://en.papernotes.org/CVPR2025/human_understanding/reconstructing_humans_with_a_biomechanically_accurate_skeleton/)  
 
 ## TL;DR
 

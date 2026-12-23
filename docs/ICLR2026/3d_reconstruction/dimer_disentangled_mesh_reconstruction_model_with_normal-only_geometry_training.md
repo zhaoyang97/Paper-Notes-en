@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c2faad66ceeee3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiMeR: Disentangled Mesh Reconstruction Model with Normal-only Geometry Training
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fK2pCgoavb](https://openreview.net/forum?id=fK2pCgoavb)  
 **Code**: Yes (Public on project page, noted as Project Page in the paper)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Mesh Reconstruction, Geometry-Texture Disentanglement, Normal Maps, Feed-forward LRM, 3D Supervision
+**Keywords**: Mesh Reconstruction, Geometry-Texture Disentanglement, Normal Maps, Feed-forward LRM, 3D Supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/](https://en.papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/)  
 
 ## TL;DR
 DiMeR decomposes feed-forward mesh reconstruction from sparse views into two non-interfering branches: geometry relies solely on normal maps, while texture relies solely on RGB images. By equipping the geometry branch with a streamlined FlexiCubes extractor and genuine 3D supervision (eikonal + GT SDF + PBR expectation loss), it reduces Chamfer Distance by over 30% on GSO and OmniObject3D.

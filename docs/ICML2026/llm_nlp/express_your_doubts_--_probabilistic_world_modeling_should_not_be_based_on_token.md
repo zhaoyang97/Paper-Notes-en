@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5472411b92b5f5a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/express_your_doubts_--_probabilistic_world_modeling_should_not_be_based_on_token/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/express_your_doubts_--_probabilistic_world_modeling_should_not_be_based_on_token/) for clean math rendering, diagrams, and cross-venue search.
+
 # Express Your Doubts: Probabilistic World Modeling Should Not Be Based on Token logprobs
 
 **Conference**: ICML 2026 (Position Paper)  
 **arXiv**: [2505.02072](https://arxiv.org/abs/2505.02072)  
 **Code**: None (position paper)  
 **Area**: NLP / LLM Probabilistic Semantics / Calibration  
-**Keywords**: token logprob, world modeling, second-order prediction, calibration, surface-form competition
+**Keywords**: token logprob, world modeling, second-order prediction, calibration, surface-form competition  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/express_your_doubts_--_probabilistic_world_modeling_should_not_be_based_on_token/](https://en.papernotes.org/ICML2026/llm_nlp/express_your_doubts_--_probabilistic_world_modeling_should_not_be_based_on_token/)  
 
 ## TL;DR
 This is a position paper arguing that **treating the token softmax probabilities (logprobs) of an LLM as "world event probabilities" is theoretically flawed**. This is because distribution estimation, response prediction, and target distribution estimation are three distinct tasks, each corresponding to a different ideal output distribution. The correct approach to obtaining world probabilities is **second-order prediction**—tasking the LLM to **explicitly output** its probability for an event (using numerical values or verbal qualifiers) rather than calculating "the probability of it generating X."

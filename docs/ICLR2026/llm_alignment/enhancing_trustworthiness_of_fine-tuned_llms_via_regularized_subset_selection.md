@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2383087eab96b10c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/enhancing_trustworthiness_of_fine-tuned_llms_via_regularized_subset_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/enhancing_trustworthiness_of_fine-tuned_llms_via_regularized_subset_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection
 
 **Conference**: ICLR 2026  
 **Code**: [kyrs/tracing-llm-trust](https://github.com/kyrs/tracing-llm-trust)  
 **Area**: LLM Alignment / Model Repair  
-**Keywords**: LLM Trustworthiness, SFT Repair, Data Attribution, DPP Subset Selection, Proximal Bregman Response Function
+**Keywords**: LLM Trustworthiness, SFT Repair, Data Attribution, DPP Subset Selection, Proximal Bregman Response Function  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/enhancing_trustworthiness_of_fine-tuned_llms_via_regularized_subset_selection/](https://en.papernotes.org/ICLR2026/llm_alignment/enhancing_trustworthiness_of_fine-tuned_llms_via_regularized_subset_selection/)  
 
 ## TL;DR
 

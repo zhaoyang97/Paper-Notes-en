@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d0d1c4e5eb9c0de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/gdfusion_temporal_fusion_occupancy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/gdfusion_temporal_fusion_occupancy/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDFusion: Rethinking Temporal Fusion with a Unified Gradient Descent View for 3D Semantic Occupancy Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.12959](https://arxiv.org/abs/2504.12959)  
 **Code**: [https://cdb342.github.io/GDFusion](https://cdb342.github.io/GDFusion)  
 **Area**: Autonomous Driving / Occupancy Prediction  
-**Keywords**: 3D Semantic Occupancy Prediction, Temporal Fusion, Gradient Descent RNN, Motion Compensation, Scene Adaptation
+**Keywords**: 3D Semantic Occupancy Prediction, Temporal Fusion, Gradient Descent RNN, Motion Compensation, Scene Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/gdfusion_temporal_fusion_occupancy/](https://en.papernotes.org/CVPR2025/autonomous_driving/gdfusion_temporal_fusion_occupancy/)  
 
 ## TL;DR
 

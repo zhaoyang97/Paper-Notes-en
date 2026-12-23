@@ -10,6 +10,9 @@ tags:
 content_hash: bb5f7a7c2edfe1cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Models That Know How Evaluations Are Designed Score Safer
 
 **Conference**: NeurIPS 2026  
@@ -17,7 +20,8 @@ content_hash: bb5f7a7c2edfe1cf
 **Paper**: [https://arxiv.org/abs/2605.28591](https://arxiv.org/abs/2605.28591)  
 **Code**: [https://github.com/compass-group-tue/arxiv2026_evaluation_meta_knowledge](https://github.com/compass-group-tue/arxiv2026_evaluation_meta_knowledge)  
 **Area**: Safety  
-**Keywords**: evaluation meta-knowledge, AI safety evaluation, implicit evaluation awareness, demand characteristics, jailbreak robustness
+**Keywords**: evaluation meta-knowledge, AI safety evaluation, implicit evaluation awareness, demand characteristics, jailbreak robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/](https://en.papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/)  
 
 ## TL;DR
 This paper discovers that large language models fine-tuned on synthetic documents describing benchmark structures and evaluation traits exhibit significantly higher safety refusal rates and lower harmfulness without needing to explicitly verbalize test awareness, identifying a novel protocol-level confounder in AI safety evaluations.

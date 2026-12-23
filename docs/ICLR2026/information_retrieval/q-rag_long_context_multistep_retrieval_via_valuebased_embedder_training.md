@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79842866980800b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-RAG: Long Context Multi‑Step Retrieval via Value‑Based Embedder Training
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MS9nWFY7LG](https://openreview.net/forum?id=MS9nWFY7LG)  
 **Code**: https://github.com/griver/Q-RAG  
 **Area**: Information Retrieval / RAG  
-**Keywords**: Multi-step Retrieval, RAG, Reinforcement Learning, Embedder Fine-tuning, Long Context
+**Keywords**: Multi-step Retrieval, RAG, Reinforcement Learning, Embedder Fine-tuning, Long Context  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/](https://en.papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/)  
 
 ## TL;DR
 Q-RAG models multi-step retrieval as an MDP, using value-based reinforcement learning to fine-tune only the embedder (leaving the LLM frozen). This allows the retrieval agent to step-by-step pick supporting facts directly within the latent space of chunk embeddings. It achieves SOTA on long-context benchmarks like BabiLong and RULER (up to 10 million tokens) and can be trained using a single A100.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da4f76ff0ed1bbf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/spatial-aware_vla_pretraining_through_visual-physical_alignment_from_human_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/spatial-aware_vla_pretraining_through_visual-physical_alignment_from_human_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial-Aware VLA Pretraining through Visual-Physical Alignment from Human Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Spatial-Aware_VLA_Pretraining_through_Visual-Physical_Alignment_from_Human_Videos_CVPR_2026_paper.html)  
 **Code**: None (Project Page: https://beingbeyond.github.io/VIPA-VLA)  
 **Area**: Robotics / Embodied AI (VLA Pretraining)  
-**Keywords**: VLA, Spatial-Aware Pretraining, Human Videos, Visual-Physical Alignment, Robot Manipulation
+**Keywords**: VLA, Spatial-Aware Pretraining, Human Videos, Visual-Physical Alignment, Robot Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/spatial-aware_vla_pretraining_through_visual-physical_alignment_from_human_video/](https://en.papernotes.org/CVPR2026/robotics/spatial-aware_vla_pretraining_through_visual-physical_alignment_from_human_video/)  
 
 ## TL;DR
 To bridge the perception-action gap where VLA models "use 2D vision to drive 3D physical actions," this paper proposes a "Spatial-Aware Pretraining" phase before learning robot policies. By extracting 3D visual and 3D action annotations from large-scale human manipulation videos as supervision, the dual-encoder model **VIPA-VLA** aligns 2D semantic vision with 3D space. Consequently, without using a single frame of robot data for pretraining, it achieves a 92.4% average success rate on LIBERO and significantly outperforms strong baselines on real robots.

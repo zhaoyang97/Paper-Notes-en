@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e021435f4fb8fbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten/) for clean math rendering, diagrams, and cross-venue search.
+
 # DistMLIP: A Distributed Inference Platform for Machine Learning Interatomic Potentials
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.02023](https://arxiv.org/abs/2506.02023)  
 **Code**: None (Platform project, supports multiple MLIPs)  
 **Area**: Computational Biology  
-**Keywords**: MLIP, distributed inference, graph neural networks, molecular dynamics, GPU parallelization
+**Keywords**: MLIP, distributed inference, graph neural networks, molecular dynamics, GPU parallelization  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten/](https://en.papernotes.org/ICLR2026/computational_biology/distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten/)  
 
 ## TL;DR
 

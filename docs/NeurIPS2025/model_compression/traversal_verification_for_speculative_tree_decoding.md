@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2741eff1a00d0fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/traversal_verification_for_speculative_tree_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/traversal_verification_for_speculative_tree_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Traversal Verification for Speculative Tree Decoding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12398](https://arxiv.org/abs/2505.12398)  
 **Code**: Unavailable  
 **Area**: Model Compression
-**Keywords**: Speculative Decoding, Tree Decoding, Verification Algorithm, Lossless Inference Acceleration, Sequence-Level Acceptance
+**Keywords**: Speculative Decoding, Tree Decoding, Verification Algorithm, Lossless Inference Acceleration, Sequence-Level Acceptance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/traversal_verification_for_speculative_tree_decoding/](https://en.papernotes.org/NeurIPS2025/model_compression/traversal_verification_for_speculative_tree_decoding/)  
 
 ## TL;DR
 

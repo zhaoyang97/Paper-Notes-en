@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43885c6f7ecaf58d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deciphering Genotype-Phenotype Mechanisms from High-Content Profiling via Knowledge-Guided Multi-modal Graph Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Deciphering_Genotype-Phenotype_Mechanisms_from_High-Content_Profiling_via_Knowledge-Guided_Multi-modal_Graph_CVPR_2026_paper.html)  
 **Code**: Paper not yet public  
 **Area**: Computational Biology / Multi-modal Graph Learning  
-**Keywords**: Genotype-Phenotype, High-Content Imaging, Knowledge Graph, Edge-Centric Enhancement, Heterogeneous Graph Neural Networks
+**Keywords**: Genotype-Phenotype, High-Content Imaging, Knowledge Graph, Edge-Centric Enhancement, Heterogeneous Graph Neural Networks  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/](https://en.papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/)  
 
 ## TL;DR
 KERNEL treats high-content cellular morphological imaging as "relational evidence" rather than node features. By using morphological similarity to dynamically augment "pseudo-edges" with learnable confidence on biological knowledge graphs, it performs Gene Regulatory Network (GRN) inference, Drug-Target Interaction (DTI) prediction, and disease subtype subnetwork discovery, achieving a Gain of up to 38.1% in AUPR for GRNs.

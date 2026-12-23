@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae9349aa4ab8b934
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/vista_enhancing_long-duration_and_high-resolution_video_understanding_by_video_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/vista_enhancing_long-duration_and_high-resolution_video_understanding_by_video_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # VISTA: Enhancing Long-Duration and High-Resolution Video Understanding by Video SpatioTemporal Augmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00927](https://arxiv.org/abs/2412.00927)  
 **Code**: [Project Page](https://tiger-ai-lab.github.io/VISTA/)  
 **Area**: Video Understanding  
-**Keywords**: Long Video Understanding, High-Resolution Video, Data Augmentation, Needle-in-a-Haystack, Video LMM
+**Keywords**: Long Video Understanding, High-Resolution Video, Data Augmentation, Needle-in-a-Haystack, Video LMM  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/vista_enhancing_long-duration_and_high-resolution_video_understanding_by_video_s/](https://en.papernotes.org/CVPR2025/video_understanding/vista_enhancing_long-duration_and_high-resolution_video_understanding_by_video_s/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e912e542fd5ef531
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/anomalyvfm_--_transforming_vision_foundation_models_into_zero-shot_anomaly_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/anomalyvfm_--_transforming_vision_foundation_models_into_zero-shot_anomaly_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnomalyVFM -- Transforming Vision Foundation Models into Zero-Shot Anomaly Detectors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.20524](https://arxiv.org/abs/2601.20524)  
 **Code**: [Project Page](https://AnomalyVFM.github.io/)  
 **Area**: Object Detection  
-**Keywords**: Zero-shot Anomaly Detection, Vision Foundation Models, Synthetic Data, Parameter-Efficient Fine-Tuning, LoRA
+**Keywords**: Zero-shot Anomaly Detection, Vision Foundation Models, Synthetic Data, Parameter-Efficient Fine-Tuning, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/anomalyvfm_--_transforming_vision_foundation_models_into_zero-shot_anomaly_detec/](https://en.papernotes.org/CVPR2026/object_detection/anomalyvfm_--_transforming_vision_foundation_models_into_zero-shot_anomaly_detec/)  
 
 ## TL;DR
 AnomalyVFM proposes a general framework that transforms any Vision Foundation Model (VFM) into a robust zero-shot anomaly detector through a three-stage synthetic data generation scheme and a parameter-efficient LoRA adaptation mechanism. Using RADIO as the backbone, it achieves 94.1% image-level AUROC on 9 industrial datasets, outperforming the SOTA by 3.3 percentage points.

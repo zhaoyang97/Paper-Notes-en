@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fdf5c4697ef7fc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcing Diffusion Models by Direct Group Preference Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jymuXl8GYi](https://openreview.net/forum?id=jymuXl8GYi)  
 **Code**: https://github.com/Luo-Yihong/DGPO  
 **Area**: Diffusion Models / Alignment RLHF  
-**Keywords**: Diffusion Models, Preference Optimization, GRPO, ODE Sampling, Post-training
+**Keywords**: Diffusion Models, Preference Optimization, GRPO, ODE Sampling, Post-training  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/](https://en.papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/)  
 
 ## TL;DR
 This paper proposes DGPO (Direct Group Preference Optimization), which decouples the "intra-group relative preference" concept of GRPO from the policy-gradient framework. This allows diffusion models to perform online RL post-training using efficient deterministic ODE samplers, improving SD3.5-M from 0.63 to 0.97 on GenEval while training approximately 20× faster than Flow-GRPO (nearly 30× on GenEval).

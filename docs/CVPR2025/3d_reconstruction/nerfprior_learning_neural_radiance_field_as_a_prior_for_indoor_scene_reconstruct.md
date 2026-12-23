@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c61acc8e986752cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/nerfprior_learning_neural_radiance_field_as_a_prior_for_indoor_scene_reconstruct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/nerfprior_learning_neural_radiance_field_as_a_prior_for_indoor_scene_reconstruct/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeRFPrior: Learning Neural Radiance Field as a Prior for Indoor Scene Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18361](https://arxiv.org/abs/2503.18361)  
 **Code**: [https://wen-yuan-zhang.github.io/NeRFPrior/](https://wen-yuan-zhang.github.io/NeRFPrior/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF prior, SDF reconstruction, multi-view consistency, depth prior, indoor scenes
+**Keywords**: NeRF prior, SDF reconstruction, multi-view consistency, depth prior, indoor scenes  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/nerfprior_learning_neural_radiance_field_as_a_prior_for_indoor_scene_reconstruct/](https://en.papernotes.org/CVPR2025/3d_reconstruction/nerfprior_learning_neural_radiance_field_as_a_prior_for_indoor_scene_reconstruct/)  
 
 ## TL;DR
 

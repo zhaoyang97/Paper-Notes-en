@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe8ff540100ce717
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TACO: Task-Aware Contrastive Learning for Joint LiDAR Localization and 3D Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xing_TACO_Task-Aware_Contrastive_Learning_for_Joint_LiDAR_Localization_and_3D_CVPR_2026_paper.html)  
 **Code**: https://github.com/xmuxly/OxfoLD  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: LiDAR Localization, 3D Object Detection, Multi-task Learning, Contrastive Learning, Feature Decoupling
+**Keywords**: LiDAR Localization, 3D Object Detection, Multi-task Learning, Contrastive Learning, Feature Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/](https://en.papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/)  
 
 ## TL;DR
 TACO utilizes a single shared backbone to simultaneously perform LiDAR localization and 3D object detection. Through three contrastive learning modules, it explicitly decouples and mutually complements "static geographic features" and "dynamic object features." On the self-constructed OxfoLD dataset, it reduces localization error from a 0.95m baseline to 0.72m, while achieving detection accuracy superior to single-task models.

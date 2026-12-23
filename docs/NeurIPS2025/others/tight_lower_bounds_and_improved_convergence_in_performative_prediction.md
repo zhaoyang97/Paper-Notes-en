@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1d268a110807840c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/tight_lower_bounds_and_improved_convergence_in_performative_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/tight_lower_bounds_and_improved_convergence_in_performative_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tight Lower Bounds and Improved Convergence in Performative Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.03671](https://arxiv.org/abs/2412.03671)  
 **Code**: Unavailable  
 **Area**: Machine Learning Theory / Decision-Dependent Learning
-**Keywords**: Performative Prediction, Convergence Rate, Lower Bounds, Repeated Risk Minimization, Decision-Dependent Distribution
+**Keywords**: Performative Prediction, Convergence Rate, Lower Bounds, Repeated Risk Minimization, Decision-Dependent Distribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/tight_lower_bounds_and_improved_convergence_in_performative_prediction/](https://en.papernotes.org/NeurIPS2025/others/tight_lower_bounds_and_improved_convergence_in_performative_prediction/)  
 
 ## TL;DR
 

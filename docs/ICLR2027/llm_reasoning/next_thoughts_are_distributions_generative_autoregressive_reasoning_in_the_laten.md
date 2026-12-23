@@ -15,13 +15,17 @@ content_hash: 1725534c825e6993
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/) for clean math rendering, diagrams, and cross-venue search.
+
 # Next Thoughts Are Distributions: Generative Autoregressive Reasoning in the Latent Space
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33271](https://arxiv.org/abs/2609.33271)  
 **OpenReview**: [https://openreview.net/forum?id=dPh6tE8IQm](https://openreview.net/forum?id=dPh6tE8IQm)  
 **Area**: Reasoning  
-**Keywords**: latent reasoning, autoregressive thought flow, diffusion head, Rectified Flow, reinforcement learning
+**Keywords**: latent reasoning, autoregressive thought flow, diffusion head, Rectified Flow, reinforcement learning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/](https://en.papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/)  
 
 ## TL;DR
 This paper introduces Autoregressive Thought Flow (ATF), which pairs a causal Transformer with a lightweight Rectified Flow diffusion head to model each next continuous thought as a multimodal distribution, preserving variable-length autoregressive reasoning and test-time exploration while improving OlympiadBench Pass@100 by 34.6 points over the strongest baseline and achieving up to 6.40x end-to-end speedup over text CoT.

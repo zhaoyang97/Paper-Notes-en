@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0981ce2e286fce23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional value gradients for stochastic environments
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6hZAo6fZvJ](https://openreview.net/forum?id=6hZAo6fZvJ)  
 **Code**: https://github.com/BaptisteDebes/Distributional-value-gradients (Available, JAX)  
 **Area**: Reinforcement Learning  
-**Keywords**: Distributional Reinforcement Learning, Value Gradients, Sobolev Training, World Models, Maximum Mean Discrepancy
+**Keywords**: Distributional Reinforcement Learning, Value Gradients, Sobolev Training, World Models, Maximum Mean Discrepancy  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/](https://en.papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/)  
 
 ## TL;DR
 Addressing the failure of "value gradient for credit assignment" methods like MAGE in stochastic/noisy environments, this paper extends distributional RL from "modeling return distributions" to "jointly modeling the return and its action-gradient distribution." It proposes a Sobolev distributional Bellman operator, a differentiable world model, and the max-sliced MMD metric, providing the first contraction proof for gradient-aware RL and demonstrating superior robustness over deterministic gradient methods on noisy MuJoCo tasks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 43ff9a02fc9bc1fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameters as Experts: Adapting Vision Models with Dynamic Parameter Routing
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 43ff9a02fc9bc1fd
 **Code**: https://github.com/LMMMEng/ParaX  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
 **Keywords**: PEFT, MoE Adapter, Shared Expert Center, Dynamic Parameter Routing, Dense Prediction  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/](https://en.papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/)  
 
 ## TL;DR
 The authors treat "parameters themselves as experts"—maintaining a per-stage shared trainable parameter reservoir (shared expert center). A lightweight router **dynamically synthesizes** weights for low-rank projections and multi-scale depthwise convolutions for each ParaX adapter based on the current input. This simultaneously addresses the "input-agnosticism" and "cross-layer redundancy" of traditional adapters, consistently surpassing full fine-tuning with <5% trainable parameters on dense prediction tasks.

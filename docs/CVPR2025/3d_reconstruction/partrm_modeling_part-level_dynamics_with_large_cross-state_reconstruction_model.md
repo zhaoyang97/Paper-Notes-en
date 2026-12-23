@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec6399dbb8e02ca3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/partrm_modeling_part-level_dynamics_with_large_cross-state_reconstruction_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/partrm_modeling_part-level_dynamics_with_large_cross-state_reconstruction_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # PartRM: Modeling Part-Level Dynamics with Large Cross-State Reconstruction Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19913](https://arxiv.org/abs/2503.19913)  
 **Code**: [https://PartRM.c7w.tech/](https://PartRM.c7w.tech/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: part-level dynamics, 4D reconstruction, 3D Gaussians, drag interaction, robot manipulation
+**Keywords**: part-level dynamics, 4D reconstruction, 3D Gaussians, drag interaction, robot manipulation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/partrm_modeling_part-level_dynamics_with_large_cross-state_reconstruction_model/](https://en.papernotes.org/CVPR2025/3d_reconstruction/partrm_modeling_part-level_dynamics_with_large_cross-state_reconstruction_model/)  
 
 ## TL;DR
 

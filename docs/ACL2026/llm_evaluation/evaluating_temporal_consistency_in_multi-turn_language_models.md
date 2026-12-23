@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 577754721bd26e57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_temporal_consistency_in_multi-turn_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_temporal_consistency_in_multi-turn_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Temporal Consistency in Multi-Turn Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.23051](https://arxiv.org/abs/2604.23051)  
 **Code**: <https://github.com/yashkumaratri/ChronoScope>  
 **Area**: LLM Evaluation / Temporal Reasoning / Multi-turn Dialogue  
-**Keywords**: Temporal Consistency, Multi-turn QA, ChronoScope, Wikidata, present-day bias
+**Keywords**: Temporal Consistency, Multi-turn QA, ChronoScope, Wikidata, present-day bias  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_temporal_consistency_in_multi-turn_language_models/](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_temporal_consistency_in_multi-turn_language_models/)  
 
 ## TL;DR
 This paper introduces ChronoScope, an evaluation suite containing 1.46 million automatically synthesized multi-turn QA chains based on Wikidata. It specifically tests whether LLMs can "maintain previously implied temporal scopes" during multi-turn interactions. The study finds that high-performing models, including GPT-4 and Gemini-2.5, systematically suffer from "present-day drift," which worsens as interactions lengthen and cannot be eliminated even with oracle context.

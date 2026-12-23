@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55ee0b4262873961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/interpretable_cross-domain_few-shot_learning_with_rectified_target-domain_local_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/interpretable_cross-domain_few-shot_learning_with_rectified_target-domain_local_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Cross-Domain Few-Shot Learning with Rectified Target-Domain Local Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17655](https://arxiv.org/abs/2603.17655)  
 **Code**: [CC-CDFSL](https://github.com/zyaz/CC-CDFSL)  
 **Area**: Medical Imaging  
-**Keywords**: Cross-Domain Few-Shot Learning, CLIP, Local Feature Alignment, Cycle Consistency, Interpretability
+**Keywords**: Cross-Domain Few-Shot Learning, CLIP, Local Feature Alignment, Cycle Consistency, Interpretability  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/interpretable_cross-domain_few-shot_learning_with_rectified_target-domain_local_/](https://en.papernotes.org/CVPR2026/medical_imaging/interpretable_cross-domain_few-shot_learning_with_rectified_target-domain_local_/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8cbd6ecffb0a3aab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedTreeLoRA: Reconciling Statistical and Functional Heterogeneity in Federated LoRA Fine-Tuning
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 8cbd6ecffb0a3aab
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Federated Learning, LoRA, Personalized Fine-Tuning, Hierarchical Clustering, Heterogeneity  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/](https://en.papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/)  
 
 ## TL;DR
 To address the disconnect in existing federated LoRA methods between "client statistical heterogeneity" and "LLM layer functional heterogeneity," FedTreeLoRA employs a global hierarchical clustering tree with layer-wise adaptive depth search. This allows shallow layers to prioritize sharing while deep layers differentiate progressively. On GLUE and FLAN, it improves average metrics from 91.19 / 61.77 to 92.36 / 63.19 with minimal parameter overhead.

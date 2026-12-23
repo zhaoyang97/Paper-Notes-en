@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d954d4c2480a1de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Escorted Protocols For Multistate Free-Energy Estimation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Da8PJXp0js](https://openreview.net/forum?id=Da8PJXp0js)  
 **Code**: To be confirmed  
 **Area**: Physical Science Applications / Molecular Simulation / Flow Matching  
-**Keywords**: Free-energy estimation, escorted protocols, conditional flow matching, Jarzynski equality, multistate MBAR
+**Keywords**: Free-energy estimation, escorted protocols, conditional flow matching, Jarzynski equality, multistate MBAR  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/](https://en.papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/)  
 
 ## TL;DR
 This paper employs Conditional Flow Matching (CFM) alongside a proposed Conditional Density Matching (CDM) to **learn** the escorted vector field $b$ and time-varying potential $U$ for Escorted Non-Equilibrium (E-NEQ) free-energy estimation. It utilizes Lie-Trotter splitting to reduce work calculation costs and an Escorted Protocol Flow Graph (EPFG) to compress the number of protocols for multistate estimation from $O(K^2)$ to $K-1$, achieving higher accuracy than TFEP on the alanine dipeptide (ADP) six-state system.

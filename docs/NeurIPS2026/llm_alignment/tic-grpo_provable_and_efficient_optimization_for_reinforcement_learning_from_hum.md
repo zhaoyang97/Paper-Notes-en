@@ -12,12 +12,16 @@ tags:
   - "Policy Optimization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIC-GRPO: Provable and Efficient Optimization for Reinforcement Learning from Human Feedback
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2508.02833](https://arxiv.org/abs/2508.02833)  
 **Area**: LLM Alignment  
 **Keywords**: Reinforcement Learning, GRPO, Trajectory-Level Importance Correction, Policy Optimization, LLM Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/](https://en.papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/)  
 
 ## TL;DR
 Addressing the failure of clipping on negative advantages and horizon variance explosion in Group Relative Policy Optimization (GRPO), TIC-GRPO introduces an up-only cap and full-trajectory importance correction to reduce response-level variance from $\mathcal{O}(1)$ to $\mathcal{O}(1/T)$, significantly improving optimization stability and performance across reasoning benchmarks.

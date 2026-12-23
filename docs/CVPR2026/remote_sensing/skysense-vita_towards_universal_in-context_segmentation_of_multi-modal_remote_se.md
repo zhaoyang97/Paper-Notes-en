@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5882c59207f9b233
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkySense-VITA: Towards Universal In-context Segmentation of Multi-modal Remote Sensing Imagery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html)  
 **Code**: https://kang-wu.github.io/SkySense-VITA (Project Page)  
 **Area**: Remote Sensing / Universal Segmentation  
-**Keywords**: Remote Sensing Segmentation, In-context Segmentation, Multi-modal Prompting, Optical-SAR, Semantic Hierarchy
+**Keywords**: Remote Sensing Segmentation, In-context Segmentation, Multi-modal Prompting, Optical-SAR, Semantic Hierarchy  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/](https://en.papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/)  
 
 ## TL;DR
 SkySense-VITA utilizes a "prompt-and-prediction decoupling" architecture to unify visual prompts, text prompts, and their fusion into a single tuning-free in-context segmentation model. It natively supports both optical and SAR imagery while employing a coarse-to-fine semantic granularity annealing pre-training strategy, leading to an average mIoU improvement of over 10% across 18 remote sensing datasets.

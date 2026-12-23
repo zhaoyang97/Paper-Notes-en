@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 839731458a5c4da0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/seeing_beyond_extrapolative_domain_adaptive_panoramic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/seeing_beyond_extrapolative_domain_adaptive_panoramic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Beyond: Extrapolative Domain Adaptive Panoramic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.15475](https://arxiv.org/abs/2603.15475)  
 **Code**: [Available](https://github.com/zyfone/EDA-PSeg)  
 **Area**: Semantic Segmentation  
-**Keywords**: Panoramic Semantic Segmentation, Open-Set Domain Adaptation, FoV Transfer, Graph Matching, Euler Attention
+**Keywords**: Panoramic Semantic Segmentation, Open-Set Domain Adaptation, FoV Transfer, Graph Matching, Euler Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/seeing_beyond_extrapolative_domain_adaptive_panoramic_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/seeing_beyond_extrapolative_domain_adaptive_panoramic_segmentation/)  
 
 ## TL;DR
 

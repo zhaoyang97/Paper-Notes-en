@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07e4c8cbab9849d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/redteamcua_adversarial_testing_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/redteamcua_adversarial_testing_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2505.21936](https://arxiv.org/abs/2505.21936)  
 **Code**: Available (RTC-Bench + RedTeamCUA framework)  
 **Area**: Audio and Speech  
-**Keywords**: computer-use agents, red teaming, indirect prompt injection, adversarial testing, CUA safety
+**Keywords**: computer-use agents, red teaming, indirect prompt injection, adversarial testing, CUA safety  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/redteamcua_adversarial_testing_agents/](https://en.papernotes.org/ICLR2026/audio_speech/redteamcua_adversarial_testing_agents/)  
 
 ## TL;DR
 The study constructs RedTeamCUA, the first red teaming framework for CUA in hybrid Web-OS environments, along with RTC-Bench containing 864 test cases. It systematically evaluates the vulnerability of 9+ frontier CUAs to indirect prompt injection, finding that all CUAs are attackable (highest ASR 83%). Furthermore, more capable models prove more dangerous—the fact that the Attempt Rate (AR) is significantly higher than the Attack Success Rate (ASR) implies that improvements in model capabilities will directly translate into higher attack success rates.

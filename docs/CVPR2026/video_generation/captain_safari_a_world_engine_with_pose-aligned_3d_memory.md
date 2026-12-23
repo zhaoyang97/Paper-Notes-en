@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc9f5d72ebbd6847
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Captain Safari: A World Engine with Pose-Aligned 3D Memory
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chou_Captain_Safari_A_World_Engine_with_Pose_Aligned_3D_Memory_CVPR_2026_paper.html)  
 **Code**: https://johnson111788.github.io/open-safari/ (Project Page)  
 **Area**: Video Generation / World Models  
-**Keywords**: World Engine, Camera-controlled video generation, Pose-aligned memory, Long-term 3D consistency, FPV drone dataset
+**Keywords**: World Engine, Camera-controlled video generation, Pose-aligned memory, Long-term 3D consistency, FPV drone dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/](https://en.papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/)  
 
 ## TL;DR
 Captain Safari is a "world engine" that maintains an implicit 3D geometric memory. Given an arbitrary camera trajectory, it retrieves world tokens aligned with the target pose to condition a DiT-based video generator. This ensures both precise trajectory following and long-term 3D consistency under aggressive 6-DoF motion. It is accompanied by the OpenSafari wild FPV drone dataset.

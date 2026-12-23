@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3096804ad0509f14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/integration_matters_for_learning_pdes_with_backward_sdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/integration_matters_for_learning_pdes_with_backward_sdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Integration Matters for Learning PDEs with Backward SDEs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.01078](https://arxiv.org/abs/2505.01078)  
 **Code**: [https://github.com/sungje-park/heunbsde](https://github.com/sungje-park/heunbsde)  
 **Area**: Scientific Computing / PDE Solving
-**Keywords**: BSDE, PDE solving, Stratonovich integration, Heun method, discretization bias
+**Keywords**: BSDE, PDE solving, Stratonovich integration, Heun method, discretization bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/integration_matters_for_learning_pdes_with_backward_sdes/](https://en.papernotes.org/NeurIPS2025/physics/integration_matters_for_learning_pdes_with_backward_sdes/)  
 
 ## TL;DR
 This paper identifies the root cause of why standard BSDE methods underperform PINNs — an irreducible discretization bias introduced by Euler-Maruyama integration — and proposes Heun-BSDE based on the Stratonovich formulation to fully eliminate this bias, achieving competitive performance against PINNs on high-dimensional PDEs.

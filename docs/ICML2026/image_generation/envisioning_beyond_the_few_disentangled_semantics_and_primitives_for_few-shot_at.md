@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 521ce42d23d549f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/) for clean math rendering, diagrams, and cross-venue search.
+
 # Envisioning Beyond the Few: Disentangled Semantics and Primitives for Few-Shot Atypical Layout-to-Image Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31266](https://arxiv.org/abs/2605.31266)  
 **Code**: https://github.com/iCVTEAM/DSP  
 **Area**: Diffusion Models / Image Generation / Few-Shot Learning  
-**Keywords**: layout-to-image, few-shot adaptation, representation disentanglement, visual primitives, diffusion models
+**Keywords**: layout-to-image, few-shot adaptation, representation disentanglement, visual primitives, diffusion models  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/](https://en.papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/)  
 
 ## TL;DR
 To address "representation fragmentation" in layout-to-image generation within 5-shot atypical domains (aerial / underwater / extreme dark), the authors explicitly decompose the conditional representation of each category into global semantic anchors and local recomposable primitives. By using a saliency-aware loss to enforce foreground consistency, they reduce the Bootstrap FID on DIOR from 82.5 to 74.3 and improve mAP to 26.1.

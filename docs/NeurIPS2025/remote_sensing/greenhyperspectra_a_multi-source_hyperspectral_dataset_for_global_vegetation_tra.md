@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c56cd2b72730ba18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/greenhyperspectra_a_multi-source_hyperspectral_dataset_for_global_vegetation_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/greenhyperspectra_a_multi-source_hyperspectral_dataset_for_global_vegetation_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # GreenHyperSpectra: A Multi-Source Hyperspectral Dataset for Global Vegetation Trait Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.06806](https://arxiv.org/abs/2507.06806)  
 **Code**: [https://huggingface.co/datasets/Avatarr05/GreenHyperSpectra](https://huggingface.co/datasets/Avatarr05/GreenHyperSpectra)  
 **Area**: Remote Sensing / Self-Supervised Learning
-**Keywords**: Hyperspectral dataset, vegetation trait prediction, semi-supervised learning, cross-sensor generalization, masked autoencoder
+**Keywords**: Hyperspectral dataset, vegetation trait prediction, semi-supervised learning, cross-sensor generalization, masked autoencoder  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/greenhyperspectra_a_multi-source_hyperspectral_dataset_for_global_vegetation_tra/](https://en.papernotes.org/NeurIPS2025/remote_sensing/greenhyperspectra_a_multi-source_hyperspectral_dataset_for_global_vegetation_tra/)  
 
 ## TL;DR
 

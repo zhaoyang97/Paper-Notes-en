@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 864abead87e16055
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Inverse Problems with Flow-based Models via Model Predictive Control
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.23231](https://arxiv.org/abs/2601.23231)  
 **Code**: https://github.com/alexdenker/MPCFlow  
 **Area**: Diffusion Models / Image Restoration / Inverse Problem Solving  
-**Keywords**: Flow Matching, Optimal Control, Model Predictive Control, Training-Free Guidance, Inverse Problems
+**Keywords**: Flow Matching, Optimal Control, Model Predictive Control, Training-Free Guidance, Inverse Problems  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/](https://en.papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/)  
 
 ## TL;DR
 This work reformulates "solving inverse problems with pre-trained flow models" as **Model Predictive Control (MPC)**—instead of optimizing the entire sampling trajectory at once, it solves a short-horizon subproblem at each time step, applies one step of control, and re-plans. This significantly reduces memory usage and leads to a variant that **requires no backpropagation through the flow model**, enabling the scaling of training-free guidance to quantized FLUX.2 (32B) models on consumer-grade 24GB GPUs.

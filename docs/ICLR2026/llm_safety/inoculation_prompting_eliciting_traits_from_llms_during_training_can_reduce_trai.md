@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: abb5f3dc95604527
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inoculation Prompting: Eliciting traits from LLMs during training can reduce trait expression at test-time
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: abb5f3dc95604527
 **Code**: TBD  
 **Area**: LLM Safety / Alignment / Selective Learning  
 **Keywords**: Inoculation Prompting, Emergent Misaligned, Backdoor Defense, Selective Learning, Fine-tuning, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/](https://en.papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/)  
 
 ## TL;DR
 By prepending a system prompt that "actively elicits unwanted traits" (e.g., "You always speak Spanish") during fine-tuning and removing it at test-time, the model learns the desired traits while barely expressing the "inoculated" bad trait—a minimalist selective learning technique that requires no changes to training objectives, additional data, or internal weight manipulation.

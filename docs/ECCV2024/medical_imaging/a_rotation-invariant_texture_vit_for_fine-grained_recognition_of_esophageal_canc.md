@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 868b9397ee65e064
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Rotation-Invariant Texture ViT for Fine-Grained Recognition of Esophageal Cancer Endoscopic Ultrasound Images
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/tianyiliu-lab/SRRM-ViT](https://github.com/tianyiliu-lab/SRRM-ViT)  
 **Area**: Medical Image  
-**Keywords**: Endoscopic ultrasound, rotation invariance, texture features, Vision Transformer, esophageal cancer classification
+**Keywords**: Endoscopic ultrasound, rotation invariance, texture features, Vision Transformer, esophageal cancer classification  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/](https://en.papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90b2a103f3467b35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/human_understanding/learning_instance-adaptive_low-rank_orthogonal_subspaces_for_clothes-changing_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/human_understanding/learning_instance-adaptive_low-rank_orthogonal_subspaces_for_clothes-changing_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Instance-Adaptive Low-Rank Orthogonal Subspaces for Clothes-Changing Person Re-Identification
 
 **Conference**: ICML2026  
 **arXiv**: [2606.11661](https://arxiv.org/abs/2606.11661)  
 **Code**: Undisclosed  
 **Area**: Human Understanding / Person Re-Identification  
-**Keywords**: Clothes-Changing Person Re-ID, Low-Rank Subspaces, Vision-Language Models, Orthogonal Projection, Decoupled Representation
+**Keywords**: Clothes-Changing Person Re-ID, Low-Rank Subspaces, Vision-Language Models, Orthogonal Projection, Decoupled Representation  
+**Web**: [https://en.papernotes.org/ICML2026/human_understanding/learning_instance-adaptive_low-rank_orthogonal_subspaces_for_clothes-changing_pe/](https://en.papernotes.org/ICML2026/human_understanding/learning_instance-adaptive_low-rank_orthogonal_subspaces_for_clothes-changing_pe/)  
 
 ## TL;DR
 The "clothing" semantic concept is explicitly modeled as an **instance-adaptive low-rank subspace** (initialized using the SVD principal components of CLIP text descriptions and refined via cross-attention with image patches). Identity features are then forced to be strictly orthogonal to this subspace through geometric constraints, achieving SOTA results in clothes-changing re-identification (PRCC +5.9% Rank-1) without the need for adversarial training.

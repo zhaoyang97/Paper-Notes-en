@@ -15,13 +15,17 @@ date: 2026-10-25
 content_hash: 01f0a2c32d2d2e5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.22190](https://arxiv.org/abs/2605.22190)  
 **Code**: [https://github.com/bralani/nopo4d_html](https://bralani.github.io/nopo4d_html/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, feed-forward reconstruction, pose-free, multi-view dynamic video, motion decomposition
+**Keywords**: 4D Gaussian Splatting, feed-forward reconstruction, pose-free, multi-view dynamic video, motion decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/)  
 
 ## TL;DR
 Addressing the unexplored quadrant of unposed multi-view dynamic video reconstruction, NoPo4D introduces the first feed-forward 4D Gaussian splatting framework that decomposes Gaussian motion into 2D image-plane shifts and depth displacements supervised directly by optical flow, enabling high-fidelity dynamic novel-view synthesis in seconds.

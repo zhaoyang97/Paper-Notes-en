@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d478831627e77ab9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/robust_or_suggestible_exploring_non-clinical_induction_in_llm_drug-safety_decisi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/robust_or_suggestible_exploring_non-clinical_induction_in_llm_drug-safety_decisi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust or Suggestible? Exploring Non-Clinical Induction in LLM Drug-Safety Decisions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.13931](https://arxiv.org/abs/2510.13931)  
 **Code**: Unavailable  
 **Area**: Medical Imaging
-**Keywords**: LLM fairness, drug safety, adverse event prediction, sociodemographic bias, persona bias
+**Keywords**: LLM fairness, drug safety, adverse event prediction, sociodemographic bias, persona bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/robust_or_suggestible_exploring_non-clinical_induction_in_llm_drug-safety_decisi/](https://en.papernotes.org/NeurIPS2025/llm_safety/robust_or_suggestible_exploring_non-clinical_induction_in_llm_drug-safety_decisi/)  
 
 ## TL;DR
 

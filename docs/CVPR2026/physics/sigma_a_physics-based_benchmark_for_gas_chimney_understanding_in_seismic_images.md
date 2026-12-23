@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 503134b053dd8a2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIGMA: A Physics-Based Benchmark for Gas Chimney Understanding in Seismic Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Truong_SIGMA_A_Physics-Based_Benchmark_for_Gas_Chimney_Understanding_in_Seismic_CVPR_2026_paper.html)  
 **Code**: https://airvlab.github.io/sigma  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Seismic Image Understanding, Gas Chimney Detection, Physics-based Synthetic Dataset, Reverse Time Migration, Image Enhancement
+**Keywords**: Seismic Image Understanding, Gas Chimney Detection, Physics-based Synthetic Dataset, Reverse Time Migration, Image Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/](https://en.papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/)  
 
 ## TL;DR
 This work proposes SIGMA, the first physics-based synthetic seismic image dataset with ground truth labels. By combining wave equation forward modeling and Reverse Time Migration (RTM), velocity models containing gas chimneys are converted into seismic images. The dataset provides pixel-level gas chimney masks (for detection) and paired "degraded-clean" images (for enhancement). Benchmarking multiple baselines reveals that existing methods collectively struggle on this data.

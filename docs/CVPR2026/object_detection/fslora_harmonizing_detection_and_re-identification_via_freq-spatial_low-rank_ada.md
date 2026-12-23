@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e0e829404f29266
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSLoRA: Harmonizing Detection and Re-Identification via Freq-Spatial Low-Rank Adapter for One-Stage Person Search
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_FSLoRA_Harmonizing_Detection_and_Re-Identification_via_Freq-Spatial_Low-Rank_Adapter_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/personsearch/FSLoRA.git  
 **Area**: Object Detection / Person Search  
-**Keywords**: Person Search, Detection-ReID Conflict, LoRA Adapter, Mixture of Experts, Frequency Domain Decoupling
+**Keywords**: Person Search, Detection-ReID Conflict, LoRA Adapter, Mixture of Experts, Frequency Domain Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/](https://en.papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/)  
 
 ## TL;DR
 FSLoRA utilizes LoRA as a "layer-wise feature decoupler" integrated into the entire backbone. By employing Spatial MoE Routing (SLM) and Frequency-domain decomposition (FLM), the model separates shared detection features and ReID identity features at the bottom layers. This plug-and-play approach achieves new SOTA performance across multiple one-stage person search frameworks with <2% additional parameters.

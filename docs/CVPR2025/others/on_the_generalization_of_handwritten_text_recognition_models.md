@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 99b18c153c28c09a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/on_the_generalization_of_handwritten_text_recognition_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/on_the_generalization_of_handwritten_text_recognition_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Generalization of Handwritten Text Recognition Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17332](https://arxiv.org/abs/2411.17332)  
 **Code**: [https://github.com/carlos10garrido/HTR-OOD](https://github.com/carlos10garrido/HTR-OOD)  
 **Area**: OCR/Text Recognition  
-**Keywords**: Handwritten Text Recognition, Domain Generalization, Out-of-Distribution Generalization, Cross-Lingual, Factor Analysis
+**Keywords**: Handwritten Text Recognition, Domain Generalization, Out-of-Distribution Generalization, Cross-Lingual, Factor Analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/others/on_the_generalization_of_handwritten_text_recognition_models/](https://en.papernotes.org/CVPR2025/others/on_the_generalization_of_handwritten_text_recognition_models/)  
 
 ## TL;DR
 

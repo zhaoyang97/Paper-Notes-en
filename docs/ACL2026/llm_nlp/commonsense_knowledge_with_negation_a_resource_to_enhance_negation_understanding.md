@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67da9344aa385e70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Commonsense Knowledge with Negation: A Resource to Enhance Negation Understanding
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19921](https://arxiv.org/abs/2604.19921)  
 **Code**: [https://github.com/wang-zijie/commonsense_with_negation](https://github.com/wang-zijie/commonsense_with_negation)  
 **Area**: LLM (Other)  
-**Keywords**: Commonsense Knowledge, Negation Understanding, Knowledge Base Enhancement, Negation Reasoning, Pretraining
+**Keywords**: Commonsense Knowledge, Negation Understanding, Knowledge Base Enhancement, Negation Reasoning, Pretraining  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/](https://en.papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: 8873a0f22a0d8343
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Tables: Doc2DB-Bench for Relationally Faithful Document-to-Database Construction
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=XOELT3GRtB](https://openreview.net/forum?id=XOELT3GRtB)  
 **Code**: [https://github.com/SetonLiang/Doc2DB-Bench](https://github.com/SetonLiang/Doc2DB-Bench)  
 **Area**: LLM Evaluation  
-**Keywords**: Document-to-Database Construction, Relational Information Extraction, Reverse Data Synthesis, Capability Taxonomy, Long-Document Benchmark
+**Keywords**: Document-to-Database Construction, Relational Information Extraction, Reverse Data Synthesis, Capability Taxonomy, Long-Document Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/](https://en.papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/)  
 
 ## TL;DR
 This paper introduces Doc2DB-Bench, a benchmark of 203 long documents across 7 domains and 42 schemas built via a two-pillar capability taxonomy and a controllable DB2Doc reverse-synthesis pipeline, showing that frontier LLMs still struggle with cross-table alignment, multi-hop structural reasoning, and relational integrity constraints despite strong localized entity extraction.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8dd7332def7e005a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/movies_motion-aware_4d_dynamic_view_synthesis_in_one_second/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/movies_motion-aware_4d_dynamic_view_synthesis_in_one_second/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoVieS: Motion-Aware 4D Dynamic View Synthesis in One Second
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8dd7332def7e005a
 **Code**: [Available](https://chenguolin.github.io/projects/MoVieS)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Dynamic View Synthesis, 4D Reconstruction, 3D Gaussian Splatting, Point Tracking, Feed-forward Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/movies_motion-aware_4d_dynamic_view_synthesis_in_one_second/](https://en.papernotes.org/CVPR2026/3d_reconstruction/movies_motion-aware_4d_dynamic_view_synthesis_in_one_second/)  
 
 ## TL;DR
 

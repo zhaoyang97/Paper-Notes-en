@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b0a7ed63cc466e61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/causal_inference/distill_gold_from_massive_ores_bi-level_data_pruning_towards_efficient_dataset_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/causal_inference/distill_gold_from_massive_ores_bi-level_data_pruning_towards_efficient_dataset_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distill Gold from Massive Ores: Bi-level Data Pruning towards Efficient Dataset Distillation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2305.18381](https://arxiv.org/abs/2305.18381)  
 **Code**: [silicx/GoldFromOres-BiLP](https://github.com/silicx/GoldFromOres-BiLP)  
 **Area**: Causal Inference  
-**Keywords**: Dataset Distillation, Data Pruning, Causal Inference, Individual Treatment Effect, Neural Tangent Kernel
+**Keywords**: Dataset Distillation, Data Pruning, Causal Inference, Individual Treatment Effect, Neural Tangent Kernel  
+**Web**: [https://en.papernotes.org/ECCV2024/causal_inference/distill_gold_from_massive_ores_bi-level_data_pruning_towards_efficient_dataset_d/](https://en.papernotes.org/ECCV2024/causal_inference/distill_gold_from_massive_ores_bi-level_data_pruning_towards_efficient_dataset_d/)  
 
 ## TL;DR
 

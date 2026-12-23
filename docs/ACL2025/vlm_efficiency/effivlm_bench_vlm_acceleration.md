@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adee340b18b7483c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_efficiency/effivlm_bench_vlm_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_efficiency/effivlm_bench_vlm_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # EffiVLM-Bench: A Comprehensive Benchmark for Evaluating Training-Free Acceleration in Large Vision-Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00479](https://arxiv.org/abs/2506.00479)  
 **Code**: [Project Page](https://effivlm-bench.github.io/)  
 **Area**: Multimodal VLMs / Model Acceleration  
-**Keywords**: VLM Acceleration, Training-Free Compression, Token Compression, Parameter Quantization, Pareto Optimality
+**Keywords**: VLM Acceleration, Training-Free Compression, Token Compression, Parameter Quantization, Pareto Optimality  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_efficiency/effivlm_bench_vlm_acceleration/](https://en.papernotes.org/ACL2025/vlm_efficiency/effivlm_bench_vlm_acceleration/)  
 
 ## TL;DR
 

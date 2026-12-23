@@ -13,6 +13,9 @@ date: 2026-12-18
 content_hash: 3abba69a085d23fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallel Decoding Distillation for Fast Image and Video Generation
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 3abba69a085d23fa
 **OpenReview**: [https://openreview.net/forum?id=mkncGn42Ir](https://openreview.net/forum?id=mkncGn42Ir)  
 **Paper**: [Project Page](https://research.nvidia.com/labs/genair/pdd)  
 **Area**: Video Generation  
-**Keywords**: parallel decoding distillation, flow matching, few-step video generation, trajectory distillation, data-free distillation
+**Keywords**: parallel decoding distillation, flow matching, few-step video generation, trajectory distillation, data-free distillation  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/](https://en.papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/)  
 
 ## TL;DR
 This paper introduces Parallel Decoding Distillation (PDD), a pure trajectory-based distillation method that augments a pretrained flow backbone with multiple linear heads to predict consecutive sub-interval mean velocities in a single pass, trained via an on-policy MSE regression against teacher Runge-Kutta steps without VSD, GAN losses, or JVPs, achieving SOTA 4-8 NFE generation with substantially higher diversity across Wan2.1, LTX-2.3, and Qwen-Image.

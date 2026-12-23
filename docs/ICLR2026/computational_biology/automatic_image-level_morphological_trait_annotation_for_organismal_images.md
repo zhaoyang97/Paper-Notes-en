@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 740be2ac18cca570
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Image-Level Morphological Trait Annotation for Organismal Images
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 740be2ac18cca570
 **Code**: [osu-nlp-group.github.io/sae-trait-annotation](https://osu-nlp-group.github.io/sae-trait-annotation/)  
 **Area**: Computational Biology / Morphological Trait Annotation / Sparse Autoencoders  
 **Keywords**: Sparse Autoencoders, Monosemantic Neurons, Morphological Traits, Multimodal Large Language Models (MLLMs), BIOSCAN, Dataset Construction  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/](https://en.papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/)  
 
 ## TL;DR
 Sparse Autoencoders (SAEs) trained on foundation model features are utilized as "interpretable part detectors" to automatically localize biologically significant morphological structures in insect images. These localized regions are then processed by Multimodal Large Language Models (MLLMs) to generate trait descriptions, eliminating the need for manual expert annotation and resulting in the BIOSCAN-TRAITS dataset containing 80,000 trait annotations.

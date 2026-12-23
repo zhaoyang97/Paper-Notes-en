@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ca85a7971ad2cfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prediction-Powered Semi-Supervised Learning with Online Power Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22586](https://arxiv.org/abs/2510.22586)  
 **Code**: [GitHub](https://github.com/noashoham/PP-SSL)  
 **Area**: Semi-Supervised Learning / Statistical Inference
-**Keywords**: Semi-supervised learning, prediction-powered inference, online learning, pseudo-label debiasing, AdaGrad
+**Keywords**: Semi-supervised learning, prediction-powered inference, online learning, pseudo-label debiasing, AdaGrad  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/](https://en.papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/)  
 
 ## TL;DR
 

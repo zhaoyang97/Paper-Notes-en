@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9012ee92479ffbf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/graph-theoretic_consistency_for_robust_and_topology-aware_semi-supervised_histop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/graph-theoretic_consistency_for_robust_and_topology-aware_semi-supervised_histop/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-Theoretic Consistency for Robust and Topology-Aware Semi-Supervised Histopathology Segmentation
 
 **Conference**: AAAI 2026 (Student Abstract)
 **arXiv**: [2509.22689](https://arxiv.org/abs/2509.22689)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: Semi-supervised segmentation, histopathology images, topological consistency, graph-theoretic constraints, pseudo-labels
+**Keywords**: Semi-supervised segmentation, histopathology images, topological consistency, graph-theoretic constraints, pseudo-labels  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/graph-theoretic_consistency_for_robust_and_topology-aware_semi-supervised_histop/](https://en.papernotes.org/AAAI2026/medical_imaging/graph-theoretic_consistency_for_robust_and_topology-aware_semi-supervised_histop/)  
 
 ## TL;DR
 

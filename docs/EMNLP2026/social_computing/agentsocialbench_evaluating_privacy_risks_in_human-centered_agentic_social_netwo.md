@@ -13,13 +13,17 @@ date: 2026-11-19
 content_hash: 1ccc0df7f523710c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentSocialBench: Evaluating Privacy Risks in Human-Centered Agentic Social Networks
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1789/)  
 **Code**: [https://github.com/kingofspace0wzz/agentsocialbench](https://github.com/kingofspace0wzz/agentsocialbench)  
 **Area**: Social Computing  
-**Keywords**: Agentic Social Networks, Privacy Leakage Evaluation, Contextual Integrity, Abstraction Paradox, Multi-Agent Coordination
+**Keywords**: Agentic Social Networks, Privacy Leakage Evaluation, Contextual Integrity, Abstraction Paradox, Multi-Agent Coordination  
+**Web**: [https://en.papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/](https://en.papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/)  
 
 ## TL;DR
 Addressing the absence of systematic privacy preservation benchmarks for personalized LLM agent teams representing real humans in multi-domain social networks, this paper introduces AgentSocialBench (comprising 352 scenarios across 7 categories), demonstrating persistent cross-domain leakage pressure and discovering the "abstraction paradox" where teaching agents privacy abstractions counterintuitively expands partial disclosure.

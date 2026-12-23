@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cd902f129ff0cf8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/elephant_measuring_and_understanding_social_sycophancy_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/elephant_measuring_and_understanding_social_sycophancy_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELEPHANT: Measuring and Understanding Social Sycophancy in LLMs
 
 **Conference**: ICLR 2026  
 **Code**: https://github.com/myracheng/elephant  
 **Area**: LLM Alignment / AI Safety  
-**Keywords**: Sycophancy, Face Theory, LLM Benchmark, Preference Alignment, Social Safety
+**Keywords**: Sycophancy, Face Theory, LLM Benchmark, Preference Alignment, Social Safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/elephant_measuring_and_understanding_social_sycophancy_in_llms/](https://en.papernotes.org/ICLR2026/llm_alignment/elephant_measuring_and_understanding_social_sycophancy_in_llms/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be66738b905fe970
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergence of Regret Matching in Potential Games and Constrained Optimization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EOV1q1U23N](https://openreview.net/forum?id=EOV1q1U23N)  
 **Code**: To be confirmed  
 **Area**: Optimization Theory / Online Learning / Game Theory  
-**Keywords**: Regret Matching, Potential Games, Constrained Optimization, Convergence Analysis, No-Regret Learning
+**Keywords**: Regret Matching, Potential Games, Constrained Optimization, Convergence Analysis, No-Regret Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/](https://en.papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/)  
 
 ## TL;DR
 This paper provides the first proof that Regret Matching+ (RM+) serves as a **reliable and fast first-order optimizer** for "constrained optimization over products of simplices" (including potential games as a special case), converging to an $\epsilon$-KKT point in $O_\epsilon(1/\epsilon^4)$ steps. Simultaneously, it proves that the original Regret Matching (RM) can take exponential steps to converge even in two-player common-interest games, establishing the first worst-case (and exponential) separation between RM and RM+.

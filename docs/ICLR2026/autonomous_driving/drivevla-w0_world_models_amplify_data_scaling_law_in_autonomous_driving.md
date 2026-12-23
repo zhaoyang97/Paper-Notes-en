@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 45fd0060aa3d8210
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveVLA-W0: World Models Amplify Data Scaling Law in Autonomous Driving
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/BraveGroup/DriveVLA-W0](https://github.com/BraveGroup/DriveVLA-W0)  
 **Area**: Autonomous Driving / End-to-End Planning / VLA  
 **Keywords**: Vision-Language-Action, World Models, Data Scaling Law, Self-supervised, Autonomous Driving, NAVSIM  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/](https://en.papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/)  
 
 ## TL;DR
 DriveVLA-W0 adds a "predict future images" world model task to autonomous driving VLA, using dense visual self-supervision signals to fill the "supervision deficit" left by sparse action supervision. This effectively "amplifies" the data scaling law across 70M frames, allowing the model to consistently improve rather than reaching early saturation.

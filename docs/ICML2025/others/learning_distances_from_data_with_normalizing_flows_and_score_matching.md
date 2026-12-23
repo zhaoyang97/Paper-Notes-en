@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: a88c4fd3577faf70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/learning_distances_from_data_with_normalizing_flows_and_score_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/learning_distances_from_data_with_normalizing_flows_and_score_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Distances from Data with Normalizing Flows and Score Matching
 
 **Conference**: ICML 2025  
@@ -21,6 +24,7 @@ content_hash: a88c4fd3577faf70
 **Code**: [GitHub](https://github.com/vislearn/Fermat-Distance)  
 **Area**: Metric Learning / Riemannian Geometry / Density Estimation  
 **Keywords**: Fermat Distance, Normalizing Flows, Score Matching, Geodesic, Density-Based Distance  
+**Web**: [https://en.papernotes.org/ICML2025/others/learning_distances_from_data_with_normalizing_flows_and_score_matching/](https://en.papernotes.org/ICML2025/others/learning_distances_from_data_with_normalizing_flows_and_score_matching/)  
 
 ## TL;DR
 

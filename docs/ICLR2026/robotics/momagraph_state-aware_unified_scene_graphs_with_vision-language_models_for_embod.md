@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: de3afcaa3ea4e369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/) for clean math rendering, diagrams, and cross-venue search.
+
 # MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: de3afcaa3ea4e369
 **Code**: TBD  
 **Area**: Robotics / Embodied AI, Scene Graphs, Vision-Language Models  
 **Keywords**: Scene Graphs, Embodied Task Planning, Mobile Manipulation, Spatial-Functional Relationships, Reinforcement Learning, Graph-then-Plan  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/](https://en.papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/)  
 
 ## TL;DR
 MomaGraph unifies spatial relationships, functional relationships, and part-level interaction nodes into a **task-oriented** scene graph. By training a 7B VLM with reinforcement learning to "graph then plan," it achieves a 71.6% accuracy on a self-built benchmark, surpassing the strongest baseline by 11.4 points.

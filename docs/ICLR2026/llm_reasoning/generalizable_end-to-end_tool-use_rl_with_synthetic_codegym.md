@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15953fc223782ab4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable End-to-End Tool-Use RL with Synthetic CodeGym
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.17325](https://arxiv.org/abs/2509.17325)  
 **Code**: [StigLidu/CodeGym](https://github.com/StigLidu/CodeGym)  
 **Area**: LLM Reasoning  
-**Keywords**: tool-use, reinforcement-learning, LLM agent, synthetic environment, code-based training
+**Keywords**: tool-use, reinforcement-learning, LLM agent, synthetic environment, code-based training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/](https://en.papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/)  
 
 ## TL;DR
 

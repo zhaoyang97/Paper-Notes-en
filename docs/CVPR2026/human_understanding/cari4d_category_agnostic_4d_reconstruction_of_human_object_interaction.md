@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82493f06829a8540
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/cari4d_category_agnostic_4d_reconstruction_of_human_object_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/cari4d_category_agnostic_4d_reconstruction_of_human_object_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARI4D: Category Agnostic 4D Reconstruction of Human-Object Interaction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.11988](https://arxiv.org/abs/2512.11988)  
 **Code**: [Project Page](https://nvlabs.github.io/CARI4D/)  
 **Area**: Human Understanding  
-**Keywords**: Human-object interaction reconstruction, category-agnostic, monocular video, 4D tracking, contact reasoning
+**Keywords**: Human-object interaction reconstruction, category-agnostic, monocular video, 4D tracking, contact reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/cari4d_category_agnostic_4d_reconstruction_of_human_object_interaction/](https://en.papernotes.org/CVPR2026/human_understanding/cari4d_category_agnostic_4d_reconstruction_of_human_object_interaction/)  
 
 ## TL;DR
 

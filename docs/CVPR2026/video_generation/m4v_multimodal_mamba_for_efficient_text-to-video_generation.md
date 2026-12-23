@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 628288d35c09ae11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # M4V: Multimodal Mamba for Efficient Text-to-Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_M4V_Multimodal_Mamba_for_Efficient_Text_to_Video_Generation_CVPR_2026_paper.html)  
 **Code**: Project Page https://huangjch526.github.io/M4V_project/ (Code TBD)  
 **Area**: Video Generation / Diffusion Models / Efficient Architecture (Mamba)  
-**Keywords**: Text-to-Video, Mamba/State Space Models, Multimodal Fusion, Linear Complexity, Diffusion Models
+**Keywords**: Text-to-Video, Mamba/State Space Models, Multimodal Fusion, Linear Complexity, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/](https://en.papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/)  
 
 ## TL;DR
 M4V replaces the quadratic complexity attention blocks in text-to-video diffusion models with linear complexity Mamba blocks (MM-DiM). Utilizing a "multimodal token re-composition" scheme, it enables unidirectional scanning SSMs to perform text-conditional fusion and spatio-temporal modeling. It reduces mixed-layer FLOPs by approximately 45% on 768×1280 long videos, maintaining quality comparable to the PyramidFlow baseline and even surpassing the original model when transferred to Wan2.1.

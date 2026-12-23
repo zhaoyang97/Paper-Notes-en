@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3517ca221159933
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Structure and Selective Text Jointly Facilitate Image Clustering
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3DOgmfZ2k6](https://openreview.net/forum?id=3DOgmfZ2k6)  
 **Code**: https://zizhjiu.github.io/SATC/ (Project Page)  
 **Area**: Self-supervised / Image Clustering / Representation Learning  
-**Keywords**: Image Clustering, CLIP, Graph Attention Network, Textual Feature Selection, Mutual Distillation
+**Keywords**: Image Clustering, CLIP, Graph Attention Network, Textual Feature Selection, Mutual Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/](https://en.papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/)  
 
 ## TL;DR
 SATC constructions a graph for each image using GAT to extract spatial structure features between patches, compensating for the missing local structure in CLIP. It employs a selector based on "textual compactness $\tau$" to automatically decide whether to introduce text features for a given dataset. Finally, it achieves clustering through mutual distillation across vision, spatial, and textual modalities, outperforming SOTAs like TAC across 18 benchmarks.

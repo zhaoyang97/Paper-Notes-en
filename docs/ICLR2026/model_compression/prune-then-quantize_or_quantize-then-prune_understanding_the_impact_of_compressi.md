@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fd58adc1e8210a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prune-then-Quantize or Quantize-then-Prune? Understanding the Impact of Compression Order in Joint Model Compression
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KWtOTMMvKU](https://openreview.net/forum?id=KWtOTMMvKU)  
 **Code**: https://github.com/snudatalab/PQQP  
 **Area**: Model Compression  
-**Keywords**: Joint Compression, Compression Order, Pruning, Quantization, Progressive Intensity Hypothesis
+**Keywords**: Joint Compression, Compression Order, Pruning, Quantization, Progressive Intensity Hypothesis  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/](https://en.papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/)  
 
 ## TL;DR
 When combining pruning and quantization into a single pipeline, the order of execution significantly impacts final accuracy. This paper formalizes the long-neglected problem of "compression order optimization," proposes the "Progressive Intensity Hypothesis" (weaker perturbations first, stronger perturbations later), and provides theoretical proof alongside extensive empirical support across language and vision models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9f5238255ab1528
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # MammAlps: A Multi-view Video Behavior Monitoring Dataset of Wild Mammals in the Swiss Alps
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18223](https://arxiv.org/abs/2503.18223)  
 **Code**: [https://github.com/eceo-epfl/MammAlps](https://github.com/eceo-epfl/MammAlps)  
 **Area**: Image Segmentation  
-**Keywords**: Camera traps, wildlife monitoring, multi-view video, hierarchical behavior recognition, multimodal
+**Keywords**: Camera traps, wildlife monitoring, multi-view video, hierarchical behavior recognition, multimodal  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/](https://en.papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/)  
 
 ## TL;DR
 This paper proposes MammAlps—a multimodal, multi-view dataset for monitoring the behavior of wild mammals in the Swiss National Park (8.5 hours of dense annotation, 5 species, 11 activities + 19 actions), along with two benchmark tasks: multimodal species + hierarchical behavior recognition (B1) and the first multi-view long-term event understanding (B2), filling the gap in wildlife video behavior analysis regarding hierarchical behavior annotation, multimodality, and multi-view.

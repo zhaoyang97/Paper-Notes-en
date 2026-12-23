@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d8d534ca1bf8b60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/quantization_error_propagation_revisiting_layer-wise_post-training_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/quantization_error_propagation_revisiting_layer-wise_post-training_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantization Error Propagation: Revisiting Layer-Wise Post-Training Quantization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.09629](https://arxiv.org/abs/2504.09629)  
 **Code**: [GitHub](https://github.com/FujitsuResearch/qep)  
 **Area**: Model Compression
-**Keywords**: post-training quantization, LLM compression, quantization error propagation, layer-wise quantization, low-bit
+**Keywords**: post-training quantization, LLM compression, quantization error propagation, layer-wise quantization, low-bit  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/quantization_error_propagation_revisiting_layer-wise_post-training_quantization/](https://en.papernotes.org/NeurIPS2025/model_compression/quantization_error_propagation_revisiting_layer-wise_post-training_quantization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d95300601e965d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mix, Don't Pick: Why Synthetic Corpus Composition Matters for Time Series Foundation Model Pretraining
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.09912](https://arxiv.org/abs/2606.09912)  
 **Code**: TBD  
 **Area**: Time Series / Foundation Model Pretraining  
-**Keywords**: Time Series Foundation Models, Synthetic Data, Corpus Composition, Pretraining, Zero-shot Forecasting
+**Keywords**: Time Series Foundation Models, Synthetic Data, Corpus Composition, Pretraining, Zero-shot Forecasting  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/](https://en.papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/)  
 
 ## TL;DR
 This paper performs a systematic comparative study using 11 synthetic time series generators and 2 time series foundation models trained from scratch. It finds that generator rankings are unstable across different architectures, and the forecasting error gap between the best and worst generators can be as large as 2. Rather than solving the difficult selection problem, simply mixing all generators with equal weights (Mixed11) can match or exceed the best single generator. Combining this with real data yields the strongest corpus. The study concludes that synthetic pretraining is a "corpus composition" problem rather than a "generator selection" problem, and composition strategies must be validated for each specific model architecture.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2e6982fea87dbfa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # O3N: Omnidirectional Open-Vocabulary Occupancy Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12144](https://arxiv.org/abs/2603.12144)  
 **Code**: Coming soon  
 **Area**: Autonomous Driving / 3D Occupancy Prediction  
-**Keywords**: Omnidirectional Vision, Open-Vocabulary, Occupancy Prediction, Mamba, Polar-spiral, Modality Alignment
+**Keywords**: Omnidirectional Vision, Open-Vocabulary, Occupancy Prediction, Mamba, Polar-spiral, Modality Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/](https://en.papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/)  
 
 ## TL;DR
 O3N is the first to propose a purely vision-based end-to-end omnidirectional open-vocabulary occupancy prediction framework. It models omnidirectional spatial continuity via Polar-spiral Mamba (PsM), unifies geometric and semantic supervision via Occupancy Cost Aggregation (OCA), and bridges the pixel-voxel-text modality gap via gradient-free Natural Modality Alignment (NMA), achieving SOTA performance on QuadOcc and Human360Occ.

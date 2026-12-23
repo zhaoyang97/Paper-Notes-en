@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aff48f3b2fea6184
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Answer Only as Precisely as Justified: Calibrated Claim-Level Specificity Control for Agentic Systems
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: aff48f3b2fea6184
 **Code**: Not provided in the cached text  
 **Area**: LLM Agent / Uncertainty Calibration  
 **Keywords**: claim-level fact-checking, specificity control, calibrated selection, over-commitment, long-form factuality  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/](https://en.papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/)  
 
 ## TL;DR
 This paper models the issue of "stating details without sufficient evidence" in agentic systems as a claim-level over-commitment problem. It proposes calibrated CSS: a calibrated selection for each atomic claim among precise expression, coarse-grained backoff, and omission. In LongFact full-scale experiments, it improves OAU from 0.8460 (without post-processing) to 0.9130 while retaining a specificity of 0.9381.

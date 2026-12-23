@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b2dc3444075a0cc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # COMAL: A Convergent Meta-Algorithm for Aligning LLMs with General Preferences
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: b2dc3444075a0cc8
 **Code**: To be confirmed  
 **Area**: Alignment RLHF  
 **Keywords**: General Preferences, Nash Equilibrium, Zero-sum Game, Last-iterate Convergence, Proximal Operator  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/](https://en.papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/)  
 
 ## TL;DR
 COMAL models "aligning to general human preferences" as an original (unregularized) two-player zero-sum game. Using the Conceptual Prox meta-algorithm derived from game theory—which solves a KL-regularized sub-game in each round and then advances the reference policy to the current solution—it proves for the first time that the algorithm achieves **last-iterate convergence to the exact Nash Equilibrium of the original game**. This guarantees a $\ge 50\%$ win rate against any opponent strategy. It can be implemented on top of existing methods like DPO/IPO/INPO with minimal changes, maintaining a $>60.2\%$ win rate against all baseline algorithms on Llama-3-8B-Instruct.

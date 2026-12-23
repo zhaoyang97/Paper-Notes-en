@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19bc834215249295
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/) for clean math rendering, diagrams, and cross-venue search.
+
 # AFreeCA: Annotation-Free Counting for All
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.04943](https://arxiv.org/abs/2403.04943)  
 **Code**: [https://github.com/adrian-dalessandro/AFreeCA](https://github.com/adrian-dalessandro/AFreeCA)  
 **Area**: Object Detection / Counting  
-**Keywords**: Object Counting, Unsupervised, diffusion model, synthetic data, Density Estimation
+**Keywords**: Object Counting, Unsupervised, diffusion model, synthetic data, Density Estimation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/](https://en.papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/)  
 
 ## TL;DR
 By leveraging Stable Diffusion to generate synthetic sorting/counting data, this work implements a two-stage strategy of learning sorting before anchoring counts, combined with density-guided image partitioning. This enables the first annotation-free counting method applicable to objects of arbitrary categories, outperforming existing unsupervised methods in crowd counting.

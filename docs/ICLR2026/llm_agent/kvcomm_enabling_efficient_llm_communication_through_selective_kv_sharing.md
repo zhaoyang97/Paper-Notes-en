@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c6c269f996a14357
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/) for clean math rendering, diagrams, and cross-venue search.
+
 # KVComm: Enabling Efficient LLM Communication through Selective KV Sharing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c6c269f996a14357
 **Code**: To be confirmed  
 **Area**: LLM Agent  
 **Keywords**: LLM communication, KV cache sharing, multi-agent LLM, selective layer, attention importance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/](https://en.papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/)  
 
 ## TL;DR
 The KVComm framework is proposed to enable efficient communication between LLMs through selective sharing of KV pairs. It identifies an "information concentration bias" in hidden states that makes them unsuitable for cross-model transmission and designs a layer selection strategy based on attention importance paired with a Gaussian prior. Transmitting only 30% of layers outperforms most baselines.

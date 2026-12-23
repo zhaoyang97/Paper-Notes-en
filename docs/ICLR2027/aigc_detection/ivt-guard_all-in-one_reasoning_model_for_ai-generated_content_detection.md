@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 570be658ce0b2630
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33585](https://arxiv.org/abs/2609.33585)  
 **OpenReview**: [https://openreview.net/forum?id=RafiZ0ikvb](https://openreview.net/forum?id=RafiZ0ikvb)  
 **Area**: AIGC Detection  
-**Keywords**: AIGC Detection, Multimodal LLM, Chain-of-Thought Reasoning, Artifact-Aware Injection, Reinforcement Learning
+**Keywords**: AIGC Detection, Multimodal LLM, Chain-of-Thought Reasoning, Artifact-Aware Injection, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection/](https://en.papernotes.org/ICLR2027/aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection/)  
 
 ## TL;DR
 This paper introduces IVT-Set, a 152K multimodal dataset spanning image, video, and text with multi-granularity CoT trajectories, and proposes IVT-Guard, a unified reasoning detector trained via a three-stage paradigm (AAP → A2E-SFT → EVC-GRPO) that achieves 92.66%, 86.82%, and 97.29% overall accuracy across image, video, and text while producing verdict-consistent forensic explanations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7357094ce9eed246
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpertAD: Enhancing Autonomous Driving Systems with Mixture of Experts
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.11740](https://arxiv.org/abs/2511.11740)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: End-to-end autonomous driving, Mixture of Experts, perception adaptation, sparse attention, inference efficiency
+**Keywords**: End-to-end autonomous driving, Mixture of Experts, perception adaptation, sparse attention, inference efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/](https://en.papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/)  
 
 ## TL;DR
 

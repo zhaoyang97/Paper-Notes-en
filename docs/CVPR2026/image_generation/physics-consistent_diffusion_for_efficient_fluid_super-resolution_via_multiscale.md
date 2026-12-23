@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 309782c167282ef7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Consistent Diffusion for Efficient Fluid Super-Resolution via Multiscale Residual Correction
 
 **Conference**: CVPR2026  
@@ -23,7 +26,8 @@ content_hash: 309782c167282ef7
 **Code**: [lizhihao2022/ReMD](https://github.com/lizhihao2022/ReMD)  
 **Authors**: Zhihao Li, Shengwei Dong, Chuang Yi, Junxuan Gao, Zhilu Lai, Zhiqiang Liu, Wei Wang, Guangtao Zhang  
 **Area**: Image Generation  
-**Keywords**: Fluid Super-Resolution, Diffusion Models, Multigrid Residual Correction, Multi-wavelet Basis, Physics Consistency, Equation-free
+**Keywords**: Fluid Super-Resolution, Diffusion Models, Multigrid Residual Correction, Multi-wavelet Basis, Physics Consistency, Equation-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/](https://en.papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/)  
 
 ## TL;DR
 

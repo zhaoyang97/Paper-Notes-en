@@ -14,13 +14,17 @@ date: 2026-10-29
 content_hash: 11207a3932349cec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-PACE: Dynamic Position-Aware Cross-Entropy for Parallel Speculative Drafting
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.18810](https://arxiv.org/abs/2605.18810)  
 **Code**: [https://github.com/Lucas-TY/D-PACE](https://github.com/Lucas-TY/D-PACE)  
 **Area**: LLM Efficiency  
-**Keywords**: speculative decoding, parallel drafting, dynamic position-aware cross-entropy, expected accepted length, inference acceleration
+**Keywords**: speculative decoding, parallel drafting, dynamic position-aware cross-entropy, expected accepted length, inference acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/)  
 
 ## TL;DR
 Addressing the failure of fixed position-decay schedules in block-diffusion parallel drafters to match dynamic acceptance bottlenecks during training, D-PACE derives closed-form position weights by differentiating a smooth surrogate of expected accepted draft length, boosting wall-clock speedup and emitted length across multiple models with only 2.3% training overhead and zero inference modifications.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8acf3aacc4448070
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Preference Poisoning Attack on Offline RLHF
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02495](https://arxiv.org/abs/2605.02495)  
 **Code**: None  
 **Area**: LLM Security / Preference Poisoning / RLHF Alignment  
-**Keywords**: Preference Poisoning, DPO, Label Flipping, Sparse Recovery, Lattice Basis Reduction
+**Keywords**: Preference Poisoning, DPO, Label Flipping, Sparse Recovery, Lattice Basis Reduction  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/](https://en.papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/)  
 
 ## TL;DR
 The paper proposes a key observation for log-linear DPO: "flipping a single preference label equals adding a fixed vector independent of the policy parameters to the loss gradient." Based on this, targeted poisoning attacks are reduced to a binary sparse approximation problem. Two algorithms are introduced: BAL-A (based on LLL lattice reduction) and BMP-A (based on matching pursuit), along with provable recovery and impossibility conditions.

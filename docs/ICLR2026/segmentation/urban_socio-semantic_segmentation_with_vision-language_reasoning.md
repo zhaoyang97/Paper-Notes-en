@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9993c3b66fdaa80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Urban Socio-Semantic Segmentation with Vision-Language Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sVN9K0BLQj](https://openreview.net/forum?id=sVN9K0BLQj)  
 **Code**: https://github.com/AMAP-ML/SocioReasoner  
 **Area**: Semantic Segmentation / Multimodal VLM / Remote Sensing / Reinforcement Learning  
-**Keywords**: Socio-semantic segmentation, Remote sensing imagery, Vision-language reasoning, SAM, GRPO
+**Keywords**: Socio-semantic segmentation, Remote sensing imagery, Vision-language reasoning, SAM, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/](https://en.papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/)  
 
 ## TL;DR
 This paper defines a new task, "Urban Socio-Semantic Segmentation" (segmenting entities like schools and parks defined by social attributes rather than visual appearance from satellite imagery), constructs the SocioSeg dataset (unifying heterogeneous geospatial data into a single rendered digital map layer), and proposes the SocioReasoner framework. SocioReasoner mimics the human annotator's two-stage reasoning process of "localization, rendering feedback, and refinement" using a VLM, and optimizes this non-differentiable prompt generation pipeline end-to-end via GRPO reinforcement learning, outperforming SOTA models across three-level hierarchical tasks while demonstrating strong zero-shot generalization.

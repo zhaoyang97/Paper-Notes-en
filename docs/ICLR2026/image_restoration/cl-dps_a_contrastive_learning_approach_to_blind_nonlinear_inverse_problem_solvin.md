@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35184e02d5a6f9c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/) for clean math rendering, diagrams, and cross-venue search.
+
 # CL-DPS: A Contrastive Learning Approach to Blind Nonlinear Inverse Problem Solving via Diffusion Posterior Sampling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KoLYNHJRBY](https://openreview.net/forum?id=KoLYNHJRBY)  
 **Code**: https://anonymous.4open.science/r/CL-DPS-4F5D (Anonymous Repo)  
 **Area**: Diffusion Models / Image Restoration / Inverse Problem Solving  
-**Keywords**: Blind Inverse Problems, Nonlinear Operators, Diffusion Posterior Sampling, Contrastive Learning, Deblurring
+**Keywords**: Blind Inverse Problems, Nonlinear Operators, Diffusion Posterior Sampling, Contrastive Learning, Deblurring  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/](https://en.papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/)  
 
 ## TL;DR
 CL-DPS utilizes an offline-trained contrastive learning encoder to approximate the intractable likelihood term $p(y\mid x_t)$ in diffusion posterior sampling (DPS). This enables diffusion models to solve blind **nonlinear** inverse problems (e.g., rotation blur, radial blur) for the first time without **knowing or estimating operator parameters**. It achieves clean restorations where existing methods fail, while remaining competitive on linear blind deblurring tasks.

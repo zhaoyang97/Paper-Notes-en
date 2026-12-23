@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: 8c7096f8734317fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/effective_participation_under_local_privacy_in_federated_offline_reinforcement_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/effective_participation_under_local_privacy_in_federated_offline_reinforcement_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Effective Participation under Local Privacy in Federated Offline Reinforcement Learning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.08804](https://arxiv.org/abs/2612.08804)  
 **Area**: Reinforcement Learning  
 **Keywords**: federated offline reinforcement learning, client-level local differential privacy, effective participation, pessimistic value iteration  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/effective_participation_under_local_privacy_in_federated_offline_reinforcement_l/](https://en.papernotes.org/AAAI2027/reinforcement_learning/effective_participation_under_local_privacy_in_federated_offline_reinforcement_l/)  
 
 ## TL;DR
 

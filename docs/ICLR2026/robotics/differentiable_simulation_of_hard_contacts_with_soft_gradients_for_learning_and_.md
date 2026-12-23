@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f9cfdfbf996afc45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Simulation of Hard Contacts with Soft Gradients for Learning and Control
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: f9cfdfbf996afc45
 **Code**: https://github.com/martius-lab/diffmjx  
 **Area**: Robotics / Differentiable Simulation / Gradient Optimization  
 **Keywords**: Differentiable simulation, hard contacts, adaptive integration, straight-through estimation, MuJoCo  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/](https://en.papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/)  
 
 ## TL;DR
 Addressing the long-standing issues in penalty-based simulators (MuJoCo) where automatic differentiation gradients distort under hard contact and gradients vanish when objects are not in contact, this paper introduces "Adaptive Step Integration (DiffMJX)" to correct discretization-induced gradient errors. It then uses "Distance Contact (CFD) + Straight-Through Trick" to inject informative gradients for non-contacting objects without compromising forward physical realism. This enables real-world cube parameter identification and control of high-dimensional musculoskeletal systems using first-order gradients directly.

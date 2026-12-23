@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8b47de0f4f052c64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Affine Perspective-Three-Point Problem
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8b47de0f4f052c64
 **Code**: None  
 **Area**: Geometric Matching & Localization  
 **Keywords**: P3P, Camera Pose, Affine Camera, Weak Perspective, Para-perspective  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/](https://en.papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/)  
 
 ## TL;DR
 This paper frames the classic P3P (Perspective-Three-Point) problem within weak-perspective and para-perspective affine camera models. It derives a closed-form minimal solver requiring only a **bi-quadratic equation**, followed by a lightweight iterative upgrade to "refine" the affine solution into an exact perspective solution. This two-step approach matches the accuracy of SOTA exact P3P solvers while being faster.

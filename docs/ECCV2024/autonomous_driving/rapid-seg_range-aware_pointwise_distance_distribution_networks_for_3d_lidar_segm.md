@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abc200896c4a6811
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAPiD-Seg: Range-Aware Pointwise Distance Distribution Networks for 3D LiDAR Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10159](https://arxiv.org/abs/2407.10159)  
 **Code**: [https://github.com/l1997i/rapid_seg](https://github.com/l1997i/rapid_seg)  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR Semantic Segmentation, Isometry Invariance, Distance Distribution Representation, Autoencoder Embedding, Attention Fusion
+**Keywords**: LiDAR Semantic Segmentation, Isometry Invariance, Distance Distribution Representation, Autoencoder Embedding, Attention Fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/](https://en.papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/)  
 
 ## TL;DR
 

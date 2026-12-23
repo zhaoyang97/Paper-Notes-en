@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 348764f51e50ead6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORCA: Orchestrated Reasoning with Collaborative Agents for Document Visual Question Answering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lassoued_ORCA_Orchestrated_Reasoning_with_Collaborative_Agents_for_Document_Visual_Question_CVPR_2026_paper.html)  
 **Code**: https://github.com/AymenLass/ORCA  
 **Area**: Agent / Multimodal Document Understanding  
-**Keywords**: DocVQA, Multi-agent, Reasoning-guided Routing, Adversarial Verification, Conditional Activation
+**Keywords**: DocVQA, Multi-agent, Reasoning-guided Routing, Adversarial Verification, Conditional Activation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/](https://en.papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/)  
 
 ## TL;DR
 ORCA transforms single-page Document Visual Question Answering (DocVQA) into a five-stage multi-agent pipeline. It uses a thinking agent to decompose questions into reasoning paths, routes them via content types to orchestrate nine specialized agents, and triggers pressure tests and adversarial debates only when expert answers conflict with the thinking agent. This approach surpasses single-model SOTA performance across three benchmarks while restricting heavy computation (debates) to only 8.3% of samples.

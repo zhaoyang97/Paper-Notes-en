@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65d68ac381567a8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamDiffusion: High-Quality EEG-to-Image Generation with Temporal Masked Signal Modeling and CLIP Alignment
 
 **Conference**: ECCV 2024  
 **arXiv**: [2306.16934](https://arxiv.org/abs/2306.16934)  
 **Code**: [https://github.com/bbaaii/DreamDiffusion](https://github.com/bbaaii/DreamDiffusion)  
 **Area**: Diffusion Models / Brain-Computer Interface  
-**Keywords**: EEG-to-image generation, brain signal decoding, temporal masked signal modeling, CLIP alignment, Stable Diffusion
+**Keywords**: EEG-to-image generation, brain signal decoding, temporal masked signal modeling, CLIP alignment, Stable Diffusion  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/](https://en.papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/)  
 
 ## TL;DR
 

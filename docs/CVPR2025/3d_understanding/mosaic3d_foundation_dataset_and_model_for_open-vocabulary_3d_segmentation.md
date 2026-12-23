@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e77c971cf6ecaa9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/mosaic3d_foundation_dataset_and_model_for_open-vocabulary_3d_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/mosaic3d_foundation_dataset_and_model_for_open-vocabulary_3d_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mosaic3D: Foundation Dataset and Model for Open-Vocabulary 3D Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.02548](https://arxiv.org/abs/2502.02548)  
 **Code**: [https://nvlabs.github.io/Mosaic3D/](https://nvlabs.github.io/Mosaic3D/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: open-vocabulary 3D segmentation, foundation model, contrastive learning, data engine, mask decoder
+**Keywords**: open-vocabulary 3D segmentation, foundation model, contrastive learning, data engine, mask decoder  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/mosaic3d_foundation_dataset_and_model_for_open-vocabulary_3d_segmentation/](https://en.papernotes.org/CVPR2025/3d_understanding/mosaic3d_foundation_dataset_and_model_for_open-vocabulary_3d_segmentation/)  
 
 ## TL;DR
 

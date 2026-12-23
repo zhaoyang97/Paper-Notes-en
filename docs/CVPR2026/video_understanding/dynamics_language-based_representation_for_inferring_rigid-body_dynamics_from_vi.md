@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1e621cb9adc3c92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamics: Language-Based Representation for Inferring Rigid-Body Dynamics From Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kao_Dynamics_Language-Based_Representation_for_Inferring_Rigid-Body_Dynamics_From_Videos_CVPR_2026_paper.html)  
 **Code**: https://iandrover.github.io/2026_dynamics/ (Project Page)  
 **Area**: Video Understanding / 3D Vision (Physics Inference video-to-simulation)  
-**Keywords**: Rigid-body dynamics, Vision-Language Models, Structured text representation, Optical flow, Test-time search
+**Keywords**: Rigid-body dynamics, Vision-Language Models, Structured text representation, Optical flow, Test-time search  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/](https://en.papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/)  
 
 ## TL;DR
 This paper redefines "inferring rigid-body physical states and parameters from monocular video" as a **text generation** problem: training a VLM (ΔYNAMICS, based on Qwen2.5-VL-3B) to directly output a YAML configuration describing the entire scene (geometry / initial velocity / material / camera / gravity). This is then passed to MuJoCo for re-simulation. Performance is enhanced by "reasoning about motion events in natural language before generating the configuration" and using "optical flow input." It achieves a segmentation IoU 7 times higher than mainstream VLMs on CLEVRER and successfully transfers to 235 real-world videos.

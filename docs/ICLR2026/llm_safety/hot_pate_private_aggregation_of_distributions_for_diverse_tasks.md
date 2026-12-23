@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 38d6ff330170b3c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/hot_pate_private_aggregation_of_distributions_for_diverse_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/hot_pate_private_aggregation_of_distributions_for_diverse_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hot PATE: Private Aggregation of Distributions for Diverse Tasks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 38d6ff330170b3c6
 **Code**: TBD  
 **Area**: LLM Privacy / Differential Privacy / PATE  
 **Keywords**: PATE, Differential Privacy, Diversity Preservation, Coordinated Sampling, Synthetic Data Generation, In-Context Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/hot_pate_private_aggregation_of_distributions_for_diverse_tasks/](https://en.papernotes.org/ICLR2026/llm_safety/hot_pate_private_aggregation_of_distributions_for_diverse_tasks/)  
 
 ## TL;DR
 This paper proposes Hot PATE, which utilizes "coordinated sampling" to let teacher ensembles vote under shared randomness. This makes the private histogram sharp and high-variance, allowing the output diversity of generative models to be losslessly transferred to the student without increasing the privacy cost. It fundamentally improves the privacy-utility tradeoff of Cold PATE in high-diversity scenarios.

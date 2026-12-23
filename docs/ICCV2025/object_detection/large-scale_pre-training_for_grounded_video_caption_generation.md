@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e12aa88530f29f8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/large-scale_pre-training_for_grounded_video_caption_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/large-scale_pre-training_for_grounded_video_caption_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large-scale Pre-training for Grounded Video Caption Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10781](https://arxiv.org/abs/2503.10781)  
 **Code**: [Project Page](https://ekazakos.github.io/grounded_video_caption_generation/)  
 **Area**: Object Detection
-**Keywords**: grounded video caption generation, large-scale pre-training, spatio-temporal grounding, automatic annotation, bounding box prediction
+**Keywords**: grounded video caption generation, large-scale pre-training, spatio-temporal grounding, automatic annotation, bounding box prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/large-scale_pre-training_for_grounded_video_caption_generation/](https://en.papernotes.org/ICCV2025/object_detection/large-scale_pre-training_for_grounded_video_caption_generation/)  
 
 ## TL;DR
 

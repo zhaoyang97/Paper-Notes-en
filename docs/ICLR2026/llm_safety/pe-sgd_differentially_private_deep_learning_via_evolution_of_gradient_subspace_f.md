@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad19483d888ede01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # PE-SGD: Differentially Private Deep Learning via Evolution of Gradient Subspace for Text
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=713ywmTZHv](https://openreview.net/forum?id=713ywmTZHv)  
 **Code**: https://github.com/LindaLydia/PE-SGD  
 **Area**: Safety  
-**Keywords**: Differential Privacy, DP-SGD, Gradient Projection, Synthetic Data Evolution, Long-tail Samples
+**Keywords**: Differential Privacy, DP-SGD, Gradient Projection, Synthetic Data Evolution, Long-tail Samples  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/](https://en.papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/)  
 
 ## TL;DR
 PE-SGD combines "gradient projection + private evolving synthetic data" for differentially private fine-tuning: it uses a synthetic dataset that **evolves continuously** during training to span the gradient projection subspace and injects DP noise into the optimal projection coefficients. It significantly outperforms DP-SGD and various projection-based baselines in scenarios with extremely limited private data ($M < 500$) and tight privacy budgets ($\epsilon = 1$).

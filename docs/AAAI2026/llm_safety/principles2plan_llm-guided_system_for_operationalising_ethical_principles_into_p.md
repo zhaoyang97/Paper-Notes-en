@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a455f8d03147698
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/principles2plan_llm-guided_system_for_operationalising_ethical_principles_into_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/principles2plan_llm-guided_system_for_operationalising_ethical_principles_into_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principles2Plan: LLM-Guided System for Operationalising Ethical Principles into Plans
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.08536](https://arxiv.org/abs/2512.08536)  
 **Code**: None  
 **Area**: AI Safety
-**Keywords**: Ethical Planning, LLM, Automated Planning, PDDL, Human-AI Collaboration
+**Keywords**: Ethical Planning, LLM, Automated Planning, PDDL, Human-AI Collaboration  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/principles2plan_llm-guided_system_for_operationalising_ethical_principles_into_p/](https://en.papernotes.org/AAAI2026/llm_safety/principles2plan_llm-guided_system_for_operationalising_ethical_principles_into_p/)  
 
 ## TL;DR
 

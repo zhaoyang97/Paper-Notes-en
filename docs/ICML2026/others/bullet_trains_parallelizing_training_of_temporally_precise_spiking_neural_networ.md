@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1577da14020fc9a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bullet Trains: Parallelizing Training of Temporally Precise Spiking Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.13283](https://arxiv.org/abs/2603.13283)  
 **Code**: https://github.com/ToddMorrill/snn-bullet-trains  
 **Area**: Spiking Neural Networks / Parallel Training  
-**Keywords**: Spiking Neural Networks, Parallel Associative Scan, Precise Spike Timing, Event-driven, Neuromorphic Computing
+**Keywords**: Spiking Neural Networks, Parallel Associative Scan, Precise Spike Timing, Event-driven, Neuromorphic Computing  
+**Web**: [https://en.papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/](https://en.papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/)  
 
 ## TL;DR
 

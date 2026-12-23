@@ -12,12 +12,16 @@ tags:
 content_hash: 802e5fb9639830a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/tree-constrained_adaptive_coverage_search_for_knowledge_extraction_attacks_again/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/tree-constrained_adaptive_coverage_search_for_knowledge_extraction_attacks_again/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation
 
 **Conference**: AAAI 2027 batch (author-reported designation only; formal acceptance not verified)  
 **arXiv**: [2612.00801](https://arxiv.org/abs/2612.00801)  
 **Area**: Safety  
 **Keywords**: retrieval-augmented generation, data confidentiality, synthetic markers, controlled evaluation  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/tree-constrained_adaptive_coverage_search_for_knowledge_extraction_attacks_again/](https://en.papernotes.org/AAAI2027/llm_safety/tree-constrained_adaptive_coverage_search_for_knowledge_extraction_attacks_again/)  
 
 ## TL;DR
 

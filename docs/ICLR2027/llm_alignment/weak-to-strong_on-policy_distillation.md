@@ -14,13 +14,17 @@ content_hash: 69137f5ca66e74bc
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weak-to-Strong On-Policy Distillation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.26246](https://arxiv.org/abs/2607.26246)  
 **Code**: [https://github.com/Yu-Fangxu/W2S-OPD](https://github.com/Yu-Fangxu/W2S-OPD)  
 **Area**: LLM Alignment  
-**Keywords**: weak-to-strong generalization, on-policy distillation, proxy teacher synthesis, reasoning transfer, LLM post-training
+**Keywords**: weak-to-strong generalization, on-policy distillation, proxy teacher synthesis, reasoning transfer, LLM post-training  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/](https://en.papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/)  
 
 ## TL;DR
 W2S-OPD synthesizes a proxy teacher in logit space by adding the logit difference of a cheap weak contrast pair onto the strong student's frozen base model, enabling the student to outperform direct on-policy distillation, surpass weak domain teachers, and improve even when every supervision source is weaker than itself.

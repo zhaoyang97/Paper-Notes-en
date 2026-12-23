@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6cdcdcdf2c44acb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapting Speech Language Model to Singing Voice Synthesis
 
 **Conference**: NeurIPS 2025 (Workshop)
 **arXiv**: [2512.14657](https://arxiv.org/abs/2512.14657)  
 **Code**: [https://tsukasane.github.io/SLMSVS/](https://tsukasane.github.io/SLMSVS/)  
 **Area**: Image Generation
-**Keywords**: Speech Language Model, SVS, Flow Matching, Codec, Singing Voice Synthesis
+**Keywords**: Speech Language Model, SVS, Flow Matching, Codec, Singing Voice Synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/](https://en.papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/)  
 
 ## TL;DR
 This paper adapts a 1.7B-parameter TTS-pretrained Speech Language Model to the Singing Voice Synthesis (SVS) task via score tokenization, multi-stream LM prediction, conditional flow matching refinement, and a vocoder. Using only 135 hours of synthesized singing data, the system achieves performance comparable to dedicated SVS systems.

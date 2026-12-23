@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fea036301f42cc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/vgent_graph-based_retrieval-reasoning-augmented_generation_for_long_video_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/vgent_graph-based_retrieval-reasoning-augmented_generation_for_long_video_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGEnt: Graph-Based Retrieval-Reasoning-Augmented Generation for Long Video Understanding
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.14032](https://arxiv.org/abs/2510.14032)  
 **Code**: [GitHub](https://xiaoqian-shen.github.io/Vgent)  
 **Area**: Video Understanding
-**Keywords**: long video understanding, graph RAG, structured reasoning, retrieval-augmented generation, video language model
+**Keywords**: long video understanding, graph RAG, structured reasoning, retrieval-augmented generation, video language model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/vgent_graph-based_retrieval-reasoning-augmented_generation_for_long_video_unders/](https://en.papernotes.org/NeurIPS2025/video_understanding/vgent_graph-based_retrieval-reasoning-augmented_generation_for_long_video_unders/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 136e03c9b68dfe06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/limoe_mixture_of_lidar_representation_learners_from_automotive_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/limoe_mixture_of_lidar_representation_learners_from_automotive_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiMoE: Mixture of LiDAR Representation Learners from Automotive Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.04004](https://arxiv.org/abs/2501.04004)  
 **Code**: [https://github.com/Xiangxu-0103/LiMoE](https://github.com/Xiangxu-0103/LiMoE)  
 **Area**: Autonomous Driving / Point Cloud Learning  
-**Keywords**: LiDAR Self-Supervised Learning, Mixture of Experts, Multi-Representation Fusion, Contrastive Learning, Point Cloud Segmentation
+**Keywords**: LiDAR Self-Supervised Learning, Mixture of Experts, Multi-Representation Fusion, Contrastive Learning, Point Cloud Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/limoe_mixture_of_lidar_representation_learners_from_automotive_scenes/](https://en.papernotes.org/CVPR2025/autonomous_driving/limoe_mixture_of_lidar_representation_learners_from_automotive_scenes/)  
 
 ## TL;DR
 

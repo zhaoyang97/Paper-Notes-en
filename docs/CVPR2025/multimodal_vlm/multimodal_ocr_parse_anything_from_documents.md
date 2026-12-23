@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11e4a7f87d561385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/multimodal_ocr_parse_anything_from_documents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/multimodal_ocr_parse_anything_from_documents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal OCR: Parse Anything from Documents
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13032](https://arxiv.org/abs/2603.13032)  
 **Code**: [https://github.com/rednote-hilab/dots.mocr](https://github.com/rednote-hilab/dots.mocr)  
 **Area**: Multimodal VLM  
-**Keywords**: Document Parsing, OCR, SVG, Graphical Reconstruction, Multimodal Pretraining
+**Keywords**: Document Parsing, OCR, SVG, Graphical Reconstruction, Multimodal Pretraining  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/multimodal_ocr_parse_anything_from_documents/](https://en.papernotes.org/CVPR2025/multimodal_vlm/multimodal_ocr_parse_anything_from_documents/)  
 
 ## TL;DR
 

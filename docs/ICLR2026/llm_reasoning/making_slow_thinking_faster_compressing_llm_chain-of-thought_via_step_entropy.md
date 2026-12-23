@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cd27420d86759e5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making Slow Thinking Faster: Compressing LLM Chain-of-Thought via Step Entropy
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cd27420d86759e5e
 **Code**: [https://github.com/staymylove/COT_Compresstion_via_Step_entropy](https://github.com/staymylove/COT_Compresstion_via_Step_entropy)  
 **Area**: LLM Reasoning / Efficient Inference  
 **Keywords**: Chain-of-Thought Compression, Step Entropy, Overthinking, GRPO, [SKIP] token  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/](https://en.papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/)  
 
 ## TL;DR
 This paper proposes using "step entropy" to quantify the information contribution of each reasoning step in CoT. It discovers that pruning 80% of the lowest-entropy steps results in almost no accuracy loss. A two-stage SFT+GRPO training pipeline is designed to enable models to autonomously insert [SKIP] tokens during inference, reducing token counts by 16–57% while maintaining or even improving accuracy.

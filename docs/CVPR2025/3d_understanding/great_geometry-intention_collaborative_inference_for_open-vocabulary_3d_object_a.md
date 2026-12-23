@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c0697711c54ca137
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/great_geometry-intention_collaborative_inference_for_open-vocabulary_3d_object_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/great_geometry-intention_collaborative_inference_for_open-vocabulary_3d_object_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # GREAT: Geometry-Intention Collaborative Inference for Open-Vocabulary 3D Object Affordance Grounding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19626](https://arxiv.org/abs/2411.19626)  
 **Code**: [Project Page](https://yawen-shao.github.io/GREAT/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: open-vocabulary affordance, chain-of-thought, MLLM (InternVL), point cloud, cross-modal fusion, PIADv2 dataset
+**Keywords**: open-vocabulary affordance, chain-of-thought, MLLM (InternVL), point cloud, cross-modal fusion, PIADv2 dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/great_geometry-intention_collaborative_inference_for_open-vocabulary_3d_object_a/](https://en.papernotes.org/CVPR2025/3d_understanding/great_geometry-intention_collaborative_inference_for_open-vocabulary_3d_object_a/)  
 
 ## TL;DR
 

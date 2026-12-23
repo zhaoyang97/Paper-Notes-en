@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a277e4d16d1cc3c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUI-Rise: Structured Reasoning and History Summarization for GUI Navigation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.27210](https://arxiv.org/abs/2510.27210)  
 **Code**: [leon022.github.io/GUI-Rise](https://leon022.github.io/GUI-Rise)  
 **Area**: Robotics
-**Keywords**: GUI Navigation, Structured Reasoning, History Summarization, GRPO, Chain-of-Thought
+**Keywords**: GUI Navigation, Structured Reasoning, History Summarization, GRPO, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/)  
 
 ## TL;DR
 

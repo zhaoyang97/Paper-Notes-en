@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70a5a8c19ba1fdcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/global_structure-from-motion_meets_feedforward_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/global_structure-from-motion_meets_feedforward_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Structure-from-Motion Meets Feedforward Reconstruction
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.26103](https://arxiv.org/abs/2605.26103)  
 **Code**: https://github.com/colmap/gluemap (Available)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Structure-from-Motion, Feedforward Reconstruction, Global Motion Averaging, Bundle Adjustment, Camera Pose Estimation
+**Keywords**: Structure-from-Motion, Feedforward Reconstruction, Global Motion Averaging, Bundle Adjustment, Camera Pose Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/global_structure-from-motion_meets_feedforward_reconstruction/](https://en.papernotes.org/CVPR2026/localization_slam/global_structure-from-motion_meets_feedforward_reconstruction/)  
 
 ## TL;DR
 GLUEMAP combines the scalability and global consistency of classical global SfM with the local robustness of feedforward multi-view reconstruction networks (π³). It restricts the feedforward network to local inference using a sparse view graph, integrates tens of thousands of local reconstructions into a global solution via global motion averaging, and enhances bundle adjustment with "virtual tracks." It outperforms both pure classical and pure feedforward methods on five diverse datasets and scales to tens of thousands of images on a single RTX 4090.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0f9543b2607dd73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lKEdGCoDNC](https://openreview.net/forum?id=lKEdGCoDNC)  
 **Code**: https://github.com/SakanaAI/ShinkaEvolve  
 **Area**: LLM Reasoning / Program Evolution / Automated Scientific Discovery  
-**Keywords**: LLM Program Evolution, Sample Efficiency, Rejection Sampling, Bandit Model Selection, Open-Ended Discovery
+**Keywords**: LLM Program Evolution, Sample Efficiency, Rejection Sampling, Bandit Model Selection, Open-Ended Discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/](https://en.papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/)  
 
 ## TL;DR
 ShinkaEvolve utilizes a "Parent Weighted Sampling + Code Novelty Rejection Sampling + Bandit-style LLM Ensemble Selection" triad to compress LLM-driven program evolution from thousands of evaluations to just 150. It achieves state-of-the-art results across four domains: circle packing, AIME agent scaffolding, ALE-Bench competitive programming, and MoE load-balancing loss.

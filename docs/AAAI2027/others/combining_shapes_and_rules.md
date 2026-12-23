@@ -12,6 +12,10 @@ tags:
 date: 2026-12-09
 content_hash: 359b4e001bbe64b5
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/others/combining_shapes_and_rules/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/others/combining_shapes_and_rules/) for clean math rendering, diagrams, and cross-venue search.
+
 # Combining Shapes and Rules
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +23,7 @@ content_hash: 359b4e001bbe64b5
 **Code**: [https://github.com/cem-okulmus/shawellRules](https://github.com/cem-okulmus/shawellRules)  
 **Area**: Others  
 **Keywords**: graph data validation, SHACL, stable models, semantic layering, computational complexity  
+**Web**: [https://en.papernotes.org/AAAI2027/others/combining_shapes_and_rules/](https://en.papernotes.org/AAAI2027/others/combining_shapes_and_rules/)  
 
 ## TL;DR
 

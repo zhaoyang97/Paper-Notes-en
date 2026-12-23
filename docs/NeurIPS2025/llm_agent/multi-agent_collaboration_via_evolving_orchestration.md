@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0409df2ff1b1d325
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/multi-agent_collaboration_via_evolving_orchestration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/multi-agent_collaboration_via_evolving_orchestration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Collaboration via Evolving Orchestration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19591](https://arxiv.org/abs/2505.19591)  
 **Code**: [https://github.com/OpenBMB/ChatDev/tree/puppeteer](https://github.com/OpenBMB/ChatDev/tree/puppeteer)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Collaboration, Dynamic Orchestration, Reinforcement Learning, Topology Evolution, Collective Reasoning
+**Keywords**: Multi-Agent Collaboration, Dynamic Orchestration, Reinforcement Learning, Topology Evolution, Collective Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/multi-agent_collaboration_via_evolving_orchestration/](https://en.papernotes.org/NeurIPS2025/llm_agent/multi-agent_collaboration_via_evolving_orchestration/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e429fc4a4588c8fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAPID$^3$: Tri-Level Reinforced Acceleration Policies for Diffusion Transformer
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sQ0g6EkpF7](https://openreview.net/forum?id=sQ0g6EkpF7)  
 **Code**: https://github.com/NUS-HPC-AI-Lab/RAPID3  
 **Area**: Model Compression / Diffusion Model Acceleration  
-**Keywords**: Diffusion Transformer, Inference Acceleration, Reinforcement Learning, GRPO, Adversarial Reward
+**Keywords**: Diffusion Transformer, Inference Acceleration, Reinforcement Learning, GRPO, Adversarial Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/](https://en.papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/)  
 
 ## TL;DR
 Three lightweight policy heads (Step-Skip / Cache-Reuse / Sparse-Attention) are attached to a frozen Diffusion Transformer. These heads are trained online via GRPO to decide acceleration strategies per-timestep and per-image. An adversarial discriminator is employed to prevent reward hacking, achieving approximately 3× speedup on SD3 and FLUX with almost no loss in image quality.

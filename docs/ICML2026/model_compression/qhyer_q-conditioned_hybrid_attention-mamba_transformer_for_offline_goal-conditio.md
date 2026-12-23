@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9eada493739cb9b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/qhyer_q-conditioned_hybrid_attention-mamba_transformer_for_offline_goal-conditio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/qhyer_q-conditioned_hybrid_attention-mamba_transformer_for_offline_goal-conditio/) for clean math rendering, diagrams, and cross-venue search.
+
 # QHyer: Q-conditioned Hybrid Attention-mamba Transformer for Offline Goal-conditioned RL
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01862](https://arxiv.org/abs/2605.01862)  
 **Code**: Not released  
 **Area**: Reinforcement Learning / Sequence Modeling / Offline Goal-conditioned RL  
-**Keywords**: Offline GCRL, Decision Transformer, Normalizing Flows, Mamba, Trajectory Stitching
+**Keywords**: Offline GCRL, Decision Transformer, Normalizing Flows, Mamba, Trajectory Stitching  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/qhyer_q-conditioned_hybrid_attention-mamba_transformer_for_offline_goal-conditio/](https://en.papernotes.org/ICML2026/model_compression/qhyer_q-conditioned_hybrid_attention-mamba_transformer_for_offline_goal-conditio/)  
 
 ## TL;DR
 QHyer replaces the trajectory-dependent RTG in Decision Transformers with state-dependent Q-values estimated via Normalizing Flows, and utilizes a gated Attention-Mamba hybrid backbone to achieve content-adaptive history compression, simultaneously setting a new SOTA on the non-Markovian and Markovian offline goal-conditioned RL datasets of OGBench/D4RL.

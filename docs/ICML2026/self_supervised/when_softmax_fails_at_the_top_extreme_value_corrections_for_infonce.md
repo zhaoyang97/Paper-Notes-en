@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f7102a2acc63f24c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/when_softmax_fails_at_the_top_extreme_value_corrections_for_infonce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/when_softmax_fails_at_the_top_extreme_value_corrections_for_infonce/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Softmax Fails at the Top: Extreme Value Corrections for InfoNCE
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: f7102a2acc63f24c
 **Code**: https://github.com/hsme98/weince  
 **Area**: Self-Supervised Learning / Contrastive Learning  
 **Keywords**: InfoNCE, Extreme Value Theory, hard negatives, Weibull tail, contrastive learning  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/when_softmax_fails_at_the_top_extreme_value_corrections_for_infonce/](https://en.papernotes.org/ICML2026/self_supervised/when_softmax_fails_at_the_top_extreme_value_corrections_for_infonce/)  
 
 ## TL;DR
 This paper interprets InfoNCE as a top-1 selection likelihood and points out that standard softmax implicitly assumes a Gumbel tail distribution. However, hard negatives with high similarity in normalized embeddings more frequently exhibit Weibull behavior with finite endpoints. The authors propose WEINCE, a parameter-free method that adaptively mixes softmax logits with endpoint shortfall logits using in-batch tail statistics to stably improve self-supervised representation quality.

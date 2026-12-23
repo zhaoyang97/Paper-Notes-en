@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87e4774c4a7cd99c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/probing_the_mid-level_vision_capabilities_of_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/probing_the_mid-level_vision_capabilities_of_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing the Mid-Level Vision Capabilities of Self-Supervised Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17474](https://arxiv.org/abs/2411.17474)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Self-Supervised Learning, Mid-Level Vision, Depth Estimation, 3D Perception, Representation Evaluation
+**Keywords**: Self-Supervised Learning, Mid-Level Vision, Depth Estimation, 3D Perception, Representation Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/probing_the_mid-level_vision_capabilities_of_self-supervised_learning/](https://en.papernotes.org/CVPR2025/interpretability/probing_the_mid-level_vision_capabilities_of_self-supervised_learning/)  
 
 ## TL;DR
 

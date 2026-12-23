@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c3ea6ecb0017c35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/a_simple_linear_patch_revives_layerpruned_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/a_simple_linear_patch_revives_layerpruned_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Simple Linear Patch Revives Layer-Pruned Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24680](https://arxiv.org/abs/2505.24680)  
 **Code**: [https://github.com/chenxinrui-tsinghua/LinearPatch](https://github.com/chenxinrui-tsinghua/LinearPatch)  
 **Area**: Model Compression
-**Keywords**: Layer Pruning, Activation Magnitude Alignment, Hadamard Transform, Channel Scaling, Knowledge Distillation
+**Keywords**: Layer Pruning, Activation Magnitude Alignment, Hadamard Transform, Channel Scaling, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/a_simple_linear_patch_revives_layerpruned_large_language_mod/](https://en.papernotes.org/NeurIPS2025/model_compression/a_simple_linear_patch_revives_layerpruned_large_language_mod/)  
 
 ## TL;DR
 

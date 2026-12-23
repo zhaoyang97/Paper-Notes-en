@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a0fd934920f82d1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Thinking-Optimal Scaling of Test-Time Compute for LLM Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.18080](https://arxiv.org/abs/2502.18080)  
 **Code**: [RUCBM/TOPS](https://github.com/RUCBM/TOPS)  
 **Area**: LLM Reasoning
-**Keywords**: Test-time compute, Chain-of-Thought, reasoning scaling, overthinking, self-improvement, optimal reasoning effort
+**Keywords**: Test-time compute, Chain-of-Thought, reasoning scaling, overthinking, self-improvement, optimal reasoning effort  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/)  
 
 ## TL;DR
 

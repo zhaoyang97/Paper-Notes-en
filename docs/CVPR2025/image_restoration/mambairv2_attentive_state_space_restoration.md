@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e41d96090e61f735
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/mambairv2_attentive_state_space_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/mambairv2_attentive_state_space_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaIRv2: Attentive State Space Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15269](https://arxiv.org/abs/2411.15269)  
 **Code**: [GitHub](https://github.com/csguoh/MambaIR)  
 **Area**: Image Restoration  
-**Keywords**: Mamba, state space model, attentive state-space equation, semantic guided neighboring, non-causal modeling, super-resolution, denoising
+**Keywords**: Mamba, state space model, attentive state-space equation, semantic guided neighboring, non-causal modeling, super-resolution, denoising  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/mambairv2_attentive_state_space_restoration/](https://en.papernotes.org/CVPR2025/image_restoration/mambairv2_attentive_state_space_restoration/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b5c2435405c780e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/pfgnet_a_fully_convolutional_frequency-guided_peripheral_gating_network_for_effi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/pfgnet_a_fully_convolutional_frequency-guided_peripheral_gating_network_for_effi/) for clean math rendering, diagrams, and cross-venue search.
+
 # PFGNet: A Fully Convolutional Frequency-Guided Peripheral Gating Network for Efficient Spatiotemporal Predictive Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b5c2435405c780e6
 **Code**: [fhjdqaq/PFGNet](https://github.com/fhjdqaq/PFGNet)  
 **Area**: Time Series  
 **Keywords**: Spatiotemporal predictive learning, Large kernel convolution, Frequency-guided gating, center-surround suppression, Pure convolutional architecture  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/pfgnet_a_fully_convolutional_frequency-guided_peripheral_gating_network_for_effi/](https://en.papernotes.org/CVPR2026/time_series/pfgnet_a_fully_convolutional_frequency-guided_peripheral_gating_network_for_effi/)  
 
 ## TL;DR
 

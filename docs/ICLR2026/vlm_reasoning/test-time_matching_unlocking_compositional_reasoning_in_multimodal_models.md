@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b9c88e06b36a656
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Matching: Unlocking Compositional Reasoning in Multimodal Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wWxdT6LB2D](https://openreview.net/forum?id=wWxdT6LB2D)  
 **Code**: https://github.com/yinglunz/test-time-matching (Available)  
 **Area**: Multimodal VLM / Compositional Reasoning / Test-time self-training  
-**Keywords**: Compositional Reasoning, Evaluation metric correction, Test-time matching, Pseudo-label self-training, GroupMatch
+**Keywords**: Compositional Reasoning, Evaluation metric correction, Test-time matching, Pseudo-label self-training, GroupMatch  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/](https://en.papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/)  
 
 ## TL;DR
 This paper points out that the "near-random guessing" performance of multimodal models on compositional reasoning benchmarks is largely an illusion created by **artificially depressed evaluation metrics**. It proposes a more faithful GroupMatch metric along with SimpleMatch to translate results back to standard metrics. Furthermore, it introduces Test-Time Matching (TTM), an iterative self-training algorithm without external supervision, which allows SigLIP-B16 to outperform GPT-4.1 on MMVP-VLM and enables GPT-4.1 to exceed estimated human performance on Winoground for the first time.

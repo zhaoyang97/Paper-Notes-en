@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a17fd67b3eb955f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Classifier and Feature Extractor Adaptation for Unsupervised Domain Adaptation on Point Clouds
 
 **Conference**: ECCV2024  
 **arXiv**: [2311.16474](https://arxiv.org/abs/2311.16474)  
 **Code**: [https://github.com/xiaoyao3302/PCFEA](https://github.com/xiaoyao3302/PCFEA)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Unsupervised Domain Adaptation, Point Cloud Classification, Progressive Training, Feature Augmentation, Intermediate Domain
+**Keywords**: Unsupervised Domain Adaptation, Point Cloud Classification, Progressive Training, Feature Augmentation, Intermediate Domain  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/](https://en.papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)  
 
 ## TL;DR
 The PCFEA method is proposed for unsupervised domain adaptation on point clouds. By progressively constructing intermediate domains from the source to the target domain, it trains the classifier using target-style feature augmentation at the macro-level (PTFA), and guides the feature extractor to align with the intermediate domains at the micro-level (IDFA). It achieves a mean accuracy of 76.5% on PointDA-10 (+2.9% over SOTA) and 87.6% on GraspNetPC-10 (+13.7% over SOTA).

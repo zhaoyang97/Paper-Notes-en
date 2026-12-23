@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c82a6f237974f0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/understanding_adam_requires_better_rotation_dependent_assumptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/understanding_adam_requires_better_rotation_dependent_assumptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Adam Requires Better Rotation Dependent Assumptions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.19964](https://arxiv.org/abs/2410.19964)  
 **Code**: Unavailable  
 **Area**: Optimization
-**Keywords**: Adam optimizer, rotation equivariance, parameter space rotation, orthogonality, adaptive optimization
+**Keywords**: Adam optimizer, rotation equivariance, parameter space rotation, orthogonality, adaptive optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/understanding_adam_requires_better_rotation_dependent_assumptions/](https://en.papernotes.org/NeurIPS2025/optimization/understanding_adam_requires_better_rotation_dependent_assumptions/)  
 
 ## TL;DR
 

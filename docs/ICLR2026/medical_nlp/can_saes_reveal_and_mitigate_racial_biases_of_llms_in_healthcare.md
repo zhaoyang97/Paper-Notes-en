@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdb93395ed85d189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can SAEs Reveal and Mitigate Racial Biases of LLMs in Healthcare?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.00177](https://arxiv.org/abs/2511.00177)  
 **Code**: [https://github.com/hibaahsan/sae_bias/](https://github.com/hibaahsan/sae_bias/)  
 **Area**: Medical NLP / AI Safety / LLM Alignment  
-**Keywords**: Sparse Autoencoders, Racial Bias, Healthcare AI, Interpretability, Causal Intervention
+**Keywords**: Sparse Autoencoders, Racial Bias, Healthcare AI, Interpretability, Causal Intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/](https://en.papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/)  
 
 ## TL;DR
 This paper investigates whether Sparse Autoencoders (SAEs) can reveal and mitigate racial biases in LLMs within healthcare contexts. It finds that SAEs can identify harmful racial associations (e.g., Black patients with violence), but the effectiveness of mitigating bias in complex clinical tasks is limited (FLDD < 3%), significantly underperforming simple prompting strategies (FLDD 8-15%).

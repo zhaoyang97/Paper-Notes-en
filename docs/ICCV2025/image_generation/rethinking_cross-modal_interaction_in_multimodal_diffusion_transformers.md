@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 603e7233ffdd9476
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Cross-Modal Interaction in Multimodal Diffusion Transformers
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.07986](https://arxiv.org/abs/2506.07986)  
 **Code**: [https://github.com/Vchitect/TACA](https://github.com/Vchitect/TACA)  
 **Area**: Image Generation / Diffusion Transformer / Text-Image Alignment
-**Keywords**: MM-DiT, Cross-Attention Suppression, Temperature Scaling, FLUX, SD3.5, Text-Image Alignment
+**Keywords**: MM-DiT, Cross-Attention Suppression, Temperature Scaling, FLUX, SD3.5, Text-Image Alignment  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/](https://en.papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/)  
 
 ## TL;DR
 This paper identifies two structural issues in MM-DiT architectures (FLUX, SD3.5): the token count asymmetry between visual and text modalities suppresses cross-modal attention, and attention weights are insensitive to timestep. To address these, the authors propose TACA (Temperature-Adjusted Cross-modal Attention), which rebalances multimodal interaction via temperature scaling and timestep-adaptive adjustment. Combined with LoRA fine-tuning, TACA achieves significant improvements in text-image alignment on T2I-CompBench (spatial relations +16.4%, shape +5.9%) with negligible additional computational overhead.

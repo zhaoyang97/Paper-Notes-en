@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6a94365a33949f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Compressed Sensing with Diffusion-Based Posterior Sampling
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08256](https://arxiv.org/abs/2407.08256)  
 **Code**: [https://github.com/noamelata/AdaSense](https://github.com/noamelata/AdaSense)  
 **Area**: Model Compression / Compressed Sensing  
-**Keywords**: Adaptive Compressed Sensing, Diffusion Models, Posterior Sampling, Medical Imaging, Active Measurement Acquisition
+**Keywords**: Adaptive Compressed Sensing, Diffusion Models, Posterior Sampling, Medical Imaging, Active Measurement Acquisition  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/](https://en.papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/)  
 
 ## TL;DR
 This paper proposes AdaSense, which leverages the zero-shot posterior sampling capability of pre-trained diffusion models to quantify reconstruction uncertainty, thereby adaptively selecting the optimal measurement matrix. It achieves training-free adaptive compressed sensation across multiple domains including face images, MRI, and CT, outperforming non-adaptive methods and even the optimal PCA-based non-adaptive scheme.

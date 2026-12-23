@@ -14,6 +14,9 @@ content_hash: b893afb002bd9f0d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/rrsi_regularized_recursive_self-improvement_of_agent_harnesses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/rrsi_regularized_recursive_self-improvement_of_agent_harnesses/) for clean math rendering, diagrams, and cross-venue search.
+
 # RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=75PPLZgaUM](https://openreview.net/forum?id=75PPLZgaUM)  
 **Code**: [https://github.com/google-research/rrsi](https://github.com/google-research/rrsi)  
 **Area**: LLM Agent  
-**Keywords**: Agent Harness, Recursive Self-Improvement, Regularization, Out-of-Distribution Generalization, Automated Agent Optimization
+**Keywords**: Agent Harness, Recursive Self-Improvement, Regularization, Out-of-Distribution Generalization, Automated Agent Optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/rrsi_regularized_recursive_self-improvement_of_agent_harnesses/](https://en.papernotes.org/ICLR2027/llm_agent/rrsi_regularized_recursive_self-improvement_of_agent_harnesses/)  
 
 ## TL;DR
 This paper introduces RRSI (Regularized Recursive Self-Improvement of Agent Harnesses), which constrains both candidate proposal (via annealed update sparsity, full-history credit assignment, and stall-triggered exploration) and candidate selection (via pre-evaluation leakage screening, a noise-calibrated floor, complexity-aware acceptance, and structural pruning) without restricting the harness edit space, achieving up to +6.0 points on evolve splits and +4.3 points on out-of-distribution benchmarks across three domains while using over 30% fewer policy tokens than unregularized evolution.

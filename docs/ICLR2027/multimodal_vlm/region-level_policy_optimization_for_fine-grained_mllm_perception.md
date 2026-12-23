@@ -14,6 +14,9 @@ content_hash: 7bf572cb4c5e4a96
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Region-Level Policy Optimization for Fine-grained MLLM Perception
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=YoY3Gk7Syu](https://openreview.net/forum?id=YoY3Gk7Syu)  
 **Code**: [https://github.com/YuHengsss/VisionRL2](https://github.com/YuHengsss/VisionRL2)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Fine-grained Visual Perception, Region-Level Reinforcement Learning, Sparse Visual Encoding, Visual Token Efficiency
+**Keywords**: Multimodal Large Language Models, Fine-grained Visual Perception, Region-Level Reinforcement Learning, Sparse Visual Encoding, Visual Token Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/](https://en.papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/)  
 
 ## TL;DR
 This paper introduces Vision-RL2, a region-level policy optimization framework that trains a lightweight RoI proposal network using a frozen MLLM reader's leave-one-out answer likelihood changes and pairs it with sparse visual encoding, surpassing full-budget base models and fully fine-tuned SOTA methods with roughly $4\times$ fewer visual tokens and no region annotations.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 231f9b557d7d7a7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domesticating SAM for Breast Ultrasound Image Segmentation via Spatial-Frequency Fusion and Uncertainty Correction
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/dodooo1/SFRecSAM](https://github.com/dodooo1/SFRecSAM)  
 **Area**: Medical Images  
-**Keywords**: Breast Ultrasound Segmentation, SAM Fine-tuning, Spatial-Frequency Fusion, Uncertainty Estimation, False Positive and False Negative Correction
+**Keywords**: Breast Ultrasound Segmentation, SAM Fine-tuning, Spatial-Frequency Fusion, Uncertainty Estimation, False Positive and False Negative Correction  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/](https://en.papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/)  
 
 ## TL;DR
 

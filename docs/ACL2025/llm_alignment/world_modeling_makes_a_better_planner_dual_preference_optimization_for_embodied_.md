@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e1af6031d60579c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/world_modeling_makes_a_better_planner_dual_preference_optimization_for_embodied_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/world_modeling_makes_a_better_planner_dual_preference_optimization_for_embodied_/) for clean math rendering, diagrams, and cross-venue search.
+
 # World Modeling Makes a Better Planner: Dual Preference Optimization for Embodied Task Planning
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.10480](https://arxiv.org/abs/2503.10480)  
 **Code**: None  
 **Area**: Embodied AI / LLM Alignment  
-**Keywords**: Embodied Task Planning, World Models, Preference Optimization, DPO, Vision-Language Models
+**Keywords**: Embodied Task Planning, World Models, Preference Optimization, DPO, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/world_modeling_makes_a_better_planner_dual_preference_optimization_for_embodied_/](https://en.papernotes.org/ACL2025/llm_alignment/world_modeling_makes_a_better_planner_dual_preference_optimization_for_embodied_/)  
 
 ## TL;DR
 

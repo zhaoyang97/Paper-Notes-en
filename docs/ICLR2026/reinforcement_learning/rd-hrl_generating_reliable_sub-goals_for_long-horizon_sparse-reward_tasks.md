@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7f797a3b34814a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # RD-HRL: Generating Reliable Sub-Goals for Long-Horizon Sparse-Reward Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5E5sd3TWGD](https://openreview.net/forum?id=5E5sd3TWGD)  
 **Code**: https://github.com/Looomo/RD-HRL-public  
 **Area**: Reinforcement Learning / Hierarchical Reinforcement Learning / Offline RL  
-**Keywords**: Hierarchical Reinforcement Learning, Sub-goal Planning, Offline Goal-Conditioned RL, Value Generalization Error, Long-Horizon Sparse Rewards
+**Keywords**: Hierarchical Reinforcement Learning, Sub-goal Planning, Offline Goal-Conditioned RL, Value Generalization Error, Long-Horizon Sparse Rewards  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/)  
 
 ## TL;DR
 Addressing the issue where high-level policies in offline hierarchical RL choose incorrect sub-goals due to value functions with generalization noise, this paper proposes RD-HRL. It extracts "transition regions" that connect multiple trajectories from offline data as a reliable decision space. A TI module then selects **decision-level targets** from these regions for the high-level policy, decoupling sub-goal selection from cross-trajectory value estimation. It achieves top-3% performance on 8 out of 9 long-horizon sparse-reward benchmarks including antmaze, Kitchen, and CALVIN.

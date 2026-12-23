@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 003ec86323637f82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/) for clean math rendering, diagrams, and cross-venue search.
+
 # Biased LLMs Can Influence Political Decision-Making
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.06415](https://arxiv.org/abs/2410.06415)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: political bias, LLM influence, decision-making experiment, partisan bias, human-computer interaction
+**Keywords**: political bias, LLM influence, decision-making experiment, partisan bias, human-computer interaction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/](https://en.papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/)  
 
 ## TL;DR
 Through two large-scale interactive experiments (N=299), this paper provides the first empirical evidence that LLMs with partisan biases can significantly influence human political opinions and budget allocation decisions. Crucially, this influence transcends partisan lines—Democrats can be persuaded by LLMs with conservative biases, and Republicans can likewise be influenced by LLMs with liberal biases.

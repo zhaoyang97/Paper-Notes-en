@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a433e1126fd736f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProteinAE: Protein Diffusion Autoencoders for Structure Encoding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tYLCkzHAM2](https://openreview.net/forum?id=tYLCkzHAM2)  
 **Code**: [https://github.com/OnlyLoveKFC/ProteinAE_v1](https://github.com/OnlyLoveKFC/ProteinAE_v1)  
 **Area**: Protein Structure Encoding / Diffusion Models / Representation Learning / AI for Science  
-**Keywords**: Protein Autoencoder, Flow Matching, Continuous Latent Space, Non-equivariant Transformer, Latent Diffusion Generation
+**Keywords**: Protein Autoencoder, Flow Matching, Continuous Latent Space, Non-equivariant Transformer, Latent Diffusion Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/](https://en.papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/)  
 
 ## TL;DR
 ProteinAE utilizes a non-equivariant Diffusion Transformer to compress protein backbone coordinates directly in $E(3)$ space into a continuous and compact latent representation. Trained end-to-end with only a single flow matching loss, its reconstruction accuracy ($C\alpha$ RMSD) significantly outperforms existing discrete tokenizers. Furthermore, a protein generative model built on this latent space rivals structural domain diffusion models while being nearly 10 times faster.

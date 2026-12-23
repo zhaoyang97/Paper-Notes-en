@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 910953840e34a2f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Voting and the Splitting of Cycles
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.00616](https://arxiv.org/abs/2512.00616)  
 **Code**: [https://github.com/chasenorman/ssv-sc](https://github.com/chasenorman/ssv-sc)  
 **Area**: LLM Reasoning / Social Choice Theory
-**Keywords**: Voting Theory, Condorcet Cycles, Split Cycle, SAT Solving, Computational Social Choice
+**Keywords**: Voting Theory, Condorcet Cycles, Split Cycle, SAT Solving, Computational Social Choice  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/](https://en.papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/)  
 
 ## TL;DR
 This paper investigates the conjecture that Simple Stable Voting (SSV)—a recursive voting rule already used in hundreds of real-world elections—always refines Split Cycle (SC). Through mathematical proof (≤5 candidates) and SAT solving (6–7 candidates), the paper establishes that the conjecture holds for ≤6 candidates, is refuted for ≥7 candidates, and generalizes the counterexample to arbitrarily many candidates via a constructive proof.

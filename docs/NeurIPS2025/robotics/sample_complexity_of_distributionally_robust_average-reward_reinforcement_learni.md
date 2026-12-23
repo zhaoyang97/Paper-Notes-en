@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ca467efa6e64f542
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/sample_complexity_of_distributionally_robust_average-reward_reinforcement_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/sample_complexity_of_distributionally_robust_average-reward_reinforcement_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample Complexity of Distributionally Robust Average-Reward Reinforcement Learning
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: ca467efa6e64f542
 **Authors**: Zijun Chen (HKUST), Shengbo Wang (USC), Nian Si (HKUST)
 **Code**: Not released  
 **Area**: Reinforcement Learning
-**Keywords**: Distributionally robust optimization, average-reward reinforcement learning, sample complexity, Markov decision processes, KL divergence
+**Keywords**: Distributionally robust optimization, average-reward reinforcement learning, sample complexity, Markov decision processes, KL divergence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/sample_complexity_of_distributionally_robust_average-reward_reinforcement_learni/](https://en.papernotes.org/NeurIPS2025/robotics/sample_complexity_of_distributionally_robust_average-reward_reinforcement_learni/)  
 
 ## TL;DR
 

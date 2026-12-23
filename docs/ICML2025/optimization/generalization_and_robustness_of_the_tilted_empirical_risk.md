@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8cc1cf1d3707a049
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/generalization_and_robustness_of_the_tilted_empirical_risk/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/generalization_and_robustness_of_the_tilted_empirical_risk/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization and Robustness of the Tilted Empirical Risk
 
 **Conference**: ICML2025  
 **arXiv**: [2409.19431](https://arxiv.org/abs/2409.19431)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: tilted empirical risk, generalization error, robustness, information-theoretic bounds, unbounded loss functions, KL regularization
+**Keywords**: tilted empirical risk, generalization error, robustness, information-theoretic bounds, unbounded loss functions, KL regularization  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/generalization_and_robustness_of_the_tilted_empirical_risk/](https://en.papernotes.org/ICML2025/optimization/generalization_and_robustness_of_the_tilted_empirical_risk/)  
 
 ## TL;DR
 

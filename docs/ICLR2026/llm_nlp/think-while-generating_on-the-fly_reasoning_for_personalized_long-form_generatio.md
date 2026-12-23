@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b764d0a731f3fed9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/think-while-generating_on-the-fly_reasoning_for_personalized_long-form_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/think-while-generating_on-the-fly_reasoning_for_personalized_long-form_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think-While-Generating: On-the-Fly Reasoning for Personalized Long-Form Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.06690](https://arxiv.org/abs/2512.06690)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Personalized generation, long-form generation, latent reasoning, think-while-generating, parallel reasoning
+**Keywords**: Personalized generation, long-form generation, latent reasoning, think-while-generating, parallel reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/think-while-generating_on-the-fly_reasoning_for_personalized_long-form_generatio/](https://en.papernotes.org/ICLR2026/llm_nlp/think-while-generating_on-the-fly_reasoning_for_personalized_long-form_generatio/)  
 
 ## TL;DR
 

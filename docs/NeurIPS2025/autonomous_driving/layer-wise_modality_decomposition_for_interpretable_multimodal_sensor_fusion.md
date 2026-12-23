@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4a6e1a26b0c483af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/layer-wise_modality_decomposition_for_interpretable_multimodal_sensor_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/layer-wise_modality_decomposition_for_interpretable_multimodal_sensor_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layer-wise Modality Decomposition for Interpretable Multimodal Sensor Fusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00859](https://arxiv.org/abs/2511.00859)  
 **Code**: N/A  
 **Area**: Autonomous Driving
-**Keywords**: interpretability, sensor fusion, autonomous driving, modality decomposition, LRP
+**Keywords**: interpretability, sensor fusion, autonomous driving, modality decomposition, LRP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/layer-wise_modality_decomposition_for_interpretable_multimodal_sensor_fusion/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/layer-wise_modality_decomposition_for_interpretable_multimodal_sensor_fusion/)  
 
 ## TL;DR
 

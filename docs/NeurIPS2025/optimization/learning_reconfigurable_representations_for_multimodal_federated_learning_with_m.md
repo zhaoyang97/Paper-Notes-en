@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 418eb9aa19625327
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_reconfigurable_representations_for_multimodal_federated_learning_with_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_reconfigurable_representations_for_multimodal_federated_learning_with_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Reconfigurable Representations for Multimodal Federated Learning with Missing Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22880](https://arxiv.org/abs/2510.22880)  
 **Code**: [GitHub](https://github.com/nmduonggg/PEPSY)  
 **Area**: Optimization
-**Keywords**: Federated Learning, Multimodal Learning, Missing Data, Reconfigurable Representations, Embedding Controls
+**Keywords**: Federated Learning, Multimodal Learning, Missing Data, Reconfigurable Representations, Embedding Controls  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_reconfigurable_representations_for_multimodal_federated_learning_with_m/](https://en.papernotes.org/NeurIPS2025/optimization/learning_reconfigurable_representations_for_multimodal_federated_learning_with_m/)  
 
 ## TL;DR
 

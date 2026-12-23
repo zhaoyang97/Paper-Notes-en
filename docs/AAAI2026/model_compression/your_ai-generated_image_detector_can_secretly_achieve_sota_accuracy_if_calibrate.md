@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3edee2939c3d7789
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/your_ai-generated_image_detector_can_secretly_achieve_sota_accuracy_if_calibrate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/your_ai-generated_image_detector_can_secretly_achieve_sota_accuracy_if_calibrate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your AI-Generated Image Detector Can Secretly Achieve SOTA Accuracy, If Calibrated
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.01973](https://arxiv.org/abs/2602.01973)  
 **Code**: [github.com/muliyangm/AIGI-Det-Calib](https://github.com/muliyangm/AIGI-Det-Calib)  
 **Area**: Model Compression
-**Keywords**: AI-generated image detection, post-hoc calibration, Bayesian decision theory, distribution shift, decision boundary
+**Keywords**: AI-generated image detection, post-hoc calibration, Bayesian decision theory, distribution shift, decision boundary  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/your_ai-generated_image_detector_can_secretly_achieve_sota_accuracy_if_calibrate/](https://en.papernotes.org/AAAI2026/model_compression/your_ai-generated_image_detector_can_secretly_achieve_sota_accuracy_if_calibrate/)  
 
 ## TL;DR
 

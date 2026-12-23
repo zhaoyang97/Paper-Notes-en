@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b03a13ea19bc1d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Inheritance to Saturation: Disentangling the Evolution of Visual Redundancy for Architecture-Aware MLLM Inference Acceleration
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16462](https://arxiv.org/abs/2604.16462)  
 **Code**: [https://github.com/civilizwa/HalfV](https://github.com/civilizwa/HalfV)  
 **Area**: Multimodal VLM / Inference Acceleration  
-**Keywords**: Visual Redundancy, MLLM Acceleration, Architecture-Aware, Token Pruning, Matrix Entropy
+**Keywords**: Visual Redundancy, MLLM Acceleration, Architecture-Aware, Token Pruning, Matrix Entropy  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/](https://en.papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/)  
 
 ## TL;DR
 

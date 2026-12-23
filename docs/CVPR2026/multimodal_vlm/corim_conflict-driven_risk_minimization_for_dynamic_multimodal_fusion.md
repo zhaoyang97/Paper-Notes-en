@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eb2d27606bd0d24f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoRiM: Conflict-driven Risk Minimization for Dynamic Multimodal Fusion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: eb2d27606bd0d24f
 **Code**: None  
 **Area**: Multimodal Fusion / Dynamic Multimodal Fusion  
 **Keywords**: Dynamic multimodal fusion, modality conflict, risk minimization, Frank-Wolfe, probability simplex  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/](https://en.papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/)  
 
 ## TL;DR
 This paper redefines dynamic multimodal fusion as a "per-sample optimization problem that directly minimizes conflict risk." It designs a differentiable modality conflict risk function $R(w)$ (comprising fusion uncertainty, modality confidence priors, and JS consistency) and employs the projection-free Frank-Wolfe algorithm to find optimal modality weights on the probability simplex. This approach significantly outperforms state-of-the-art methods like QMF and PDF in high-conflict and noisy scenarios.

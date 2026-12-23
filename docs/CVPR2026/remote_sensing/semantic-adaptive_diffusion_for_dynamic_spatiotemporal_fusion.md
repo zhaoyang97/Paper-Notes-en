@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01dadaab5e838bdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic-Adaptive Diffusion for Dynamic Spatiotemporal Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Semantic-Adaptive_Diffusion_for_Dynamic_Spatiotemporal_Fusion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Remote Sensing / Spatiotemporal Fusion / Diffusion Models  
-**Keywords**: Spatiotemporal Fusion, Residual Diffusion, Semantic Adaptation, Temporal Alignment, Remote Sensing Imagery
+**Keywords**: Spatiotemporal Fusion, Residual Diffusion, Semantic Adaptation, Temporal Alignment, Remote Sensing Imagery  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/](https://en.papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/)  
 
 ## TL;DR
 SA-STF utilizes a residual diffusion framework constrained by low-resolution observations and decoupled through Taylor expansion to separate residuals from noise. Combined with Temporal Feature Alignment (TFA) and Semantic-Adaptive Fusion (SAF) modules, it fuses multi-source satellite imagery (e.g., MODIS/Landsat) into high-spatiotemporal resolution images, particularly excelling at recovering semantic changes in dynamic land covers that traditional or data-driven methods fail to capture.

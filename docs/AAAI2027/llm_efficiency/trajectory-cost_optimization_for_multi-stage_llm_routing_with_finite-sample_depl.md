@@ -12,6 +12,9 @@ tags:
 content_hash: e548733a0202d717
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_efficiency/trajectory-cost_optimization_for_multi-stage_llm_routing_with_finite-sample_depl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_efficiency/trajectory-cost_optimization_for_multi-stage_llm_routing_with_finite-sample_depl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees
 
 **Conference**: AAAI 2027 (author-reported, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: e548733a0202d717
 **Code**: [https://github.com/XLIAaron/BABR](https://github.com/XLIAaron/BABR)  
 **Area**: LLM Efficiency  
 **Keywords**: multi-stage routing, trajectory cost, Bellman recursion, selective risk, automation coverage  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_efficiency/trajectory-cost_optimization_for_multi-stage_llm_routing_with_finite-sample_depl/](https://en.papernotes.org/AAAI2027/llm_efficiency/trajectory-cost_optimization_for_multi-stage_llm_routing_with_finite-sample_depl/)  
 
 ## TL;DR
 

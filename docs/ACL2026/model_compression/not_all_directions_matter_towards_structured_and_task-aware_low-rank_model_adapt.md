@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82ae42656acf7f61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.14228](https://arxiv.org/abs/2603.14228)  
 **Code**: https://xixiaouab.github.io/StructLoRA/  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning / LoRA / Structured Adaptation  
-**Keywords**: LoRA, PEFT, Information Bottleneck, Graph Neural Networks, Inter-layer Coordination
+**Keywords**: LoRA, PEFT, Information Bottleneck, Graph Neural Networks, Inter-layer Coordination  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/](https://en.papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/)  
 
 ## TL;DR
 Ours proposes StructLoRA: it utilizes an Information Bottleneck (IB) to filter out task-irrelevant directions in low-rank updates and employs a Graph Neural Network (GNN) during training to coordinate LoRA updates across different layers. It consistently outperforms LoRA, AdaLoRA, DoRA, and Sensitivity-LoRA across language, vision, and multimodal tasks while maintaining zero additional inference overhead.

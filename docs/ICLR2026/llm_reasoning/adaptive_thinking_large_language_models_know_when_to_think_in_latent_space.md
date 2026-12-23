@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f966ae3ecfc0a868
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Thinking: Large Language Models Know When to Think in Latent Space
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2i6Rp0gCq6](https://openreview.net/forum?id=2i6Rp0gCq6)  
 **Area**: LLM Reasoning  
-**Keywords**: Adaptive Thinking, Self-consistency, Latent Space Representation, Test-time Compute, Thinking Budget Allocation
+**Keywords**: Adaptive Thinking, Self-consistency, Latent Space Representation, Test-time Compute, Thinking Budget Allocation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/](https://en.papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/)  
 
 ## TL;DR
 This paper proposes Sonata: using a lightweight MLP adapter to directly predict "self-consistency" from the last-layer hidden states of a query during the prefilling stage. This allows the model to decide whether and how much to think before decoding, reducing thinking tokens by 20%–60% while maintaining accuracy.

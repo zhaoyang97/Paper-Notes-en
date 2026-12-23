@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef572395ecc8631f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/differentiable_convex_polyhedra_optimization_from_multi-view_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/differentiable_convex_polyhedra_optimization_from_multi-view_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Convex Polyhedra Optimization from Multi-view Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.15686](https://arxiv.org/abs/2407.15686)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Differentiable rendering, Convex polyhedra, Shape representation, Duality transform, Multi-view reconstruction
+**Keywords**: Differentiable rendering, Convex polyhedra, Shape representation, Duality transform, Multi-view reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/differentiable_convex_polyhedra_optimization_from_multi-view_images/](https://en.papernotes.org/ECCV2024/3d_reconstruction/differentiable_convex_polyhedra_optimization_from_multi-view_images/)  
 
 ## TL;DR
 

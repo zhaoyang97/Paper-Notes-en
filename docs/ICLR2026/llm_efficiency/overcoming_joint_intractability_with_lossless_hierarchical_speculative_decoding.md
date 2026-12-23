@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fddd63394303186d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LaVrNaBNwM](https://openreview.net/forum?id=LaVrNaBNwM)  
 **Code**: https://github.com/ZhouYuxuanYX/Hierarchical-Speculative-Decoding  
 **Area**: LLM Efficiency / Speculative Decoding  
-**Keywords**: Speculative Decoding, Lossless Verification, Joint Intractability, Hierarchical Resampling, Inference Acceleration
+**Keywords**: Speculative Decoding, Lossless Verification, Joint Intractability, Hierarchical Resampling, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/](https://en.papernotes.org/ICLR2026/llm_efficiency/overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/)  
 
 ## TL;DR
 This paper proposes Hierarchical Speculative Decoding (HSD), a novel verification strategy using "hierarchical branch resampling + capping." Without altering the target model distribution (provably lossless), it significantly improves the number of draft tokens accepted per step, increasing average decoding speed by 6.7%, with gains exceeding 12% when integrated into EAGLE-3.

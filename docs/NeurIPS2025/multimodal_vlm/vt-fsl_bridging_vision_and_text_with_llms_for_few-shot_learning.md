@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4593b8fc55b676f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vt-fsl_bridging_vision_and_text_with_llms_for_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vt-fsl_bridging_vision_and_text_with_llms_for_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VT-FSL: Bridging Vision and Text with LLMs for Few-Shot Learning
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 4593b8fc55b676f9
 **Authors**: Wenhao Li, Qiangchang Wang, Xianjing Meng, Zhibin Wu, Yilong Yin (Shandong University, Shenzhen Loop Area Research Institute, Shandong University of Finance and Economics)
 **Code**: [GitHub](https://github.com/peacelwh/VT-FSL)  
 **Area**: Multimodal VLM
-**Keywords**: Few-shot learning, large language models, cross-modal alignment, text prompting, visual synthesis, contrastive learning
+**Keywords**: Few-shot learning, large language models, cross-modal alignment, text prompting, visual synthesis, contrastive learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vt-fsl_bridging_vision_and_text_with_llms_for_few-shot_learning/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vt-fsl_bridging_vision_and_text_with_llms_for_few-shot_learning/)  
 
 ## TL;DR
 

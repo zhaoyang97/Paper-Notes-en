@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c64a11126baba5cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autalic: A Dataset for Anti-Autistic Ableist Language In Context
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: c64a11126baba5cf
 **Authors**: Naba Rizvi, Harper Strickland, Daniel Gitelman, Tristan Cooper, Alexis Morales-Flores, Michael Golden, Aekta Kallepalli, Akshat Alurkar, Haaset Owens, Saleha Ahmedi, Isha Khirwadkar, Imani Munyaka, Nedjma Ousidhoum
 **Institution**: UC San Diego, Cardiff University
 **Area**: Social Bias & Fairness / Hate Speech Detection  
-**Keywords**: Anti-autistic ableism, ableist language, contextual annotation, neurodiversity, Reddit dataset, LLM bias
+**Keywords**: Anti-autistic ableism, ableist language, contextual annotation, neurodiversity, Reddit dataset, LLM bias  
+**Web**: [https://en.papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/](https://en.papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/)  
 
 ## TL;DR
 

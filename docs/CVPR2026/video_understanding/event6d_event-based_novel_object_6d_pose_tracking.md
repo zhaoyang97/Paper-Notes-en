@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cb8ae7a89927445
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/event6d_event-based_novel_object_6d_pose_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/event6d_event-based_novel_object_6d_pose_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event6D: Event-based Novel Object 6D Pose Tracking
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28045](https://arxiv.org/abs/2603.28045)  
 **Code**: [https://chohoonhee.github.io/Event6D](https://chohoonhee.github.io/Event6D)  
 **Area**: Video Understanding  
-**Keywords**: Event camera, 6D pose tracking, Unseen object generalization, Dual-modality reconstruction, Sim-to-real transfer
+**Keywords**: Event camera, 6D pose tracking, Unseen object generalization, Dual-modality reconstruction, Sim-to-real transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/event6d_event-based_novel_object_6d_pose_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/event6d_event-based_novel_object_6d_pose_tracking/)  
 
 ## TL;DR
 

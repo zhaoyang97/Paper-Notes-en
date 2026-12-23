@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d25f886d9c9ea0d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/cgsa_class-guided_slot-aware_adaptation_for_source-free_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/cgsa_class-guided_slot-aware_adaptation_for_source-free_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # CGSA: Class-Guided Slot-Aware Adaptation for Source-Free Object Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.22621](https://arxiv.org/abs/2602.22621)  
 **Code**: [GitHub](https://github.com/Michael-McQueen/CGSA)  
 **Area**: Object Detection  
-**Keywords**: source-free domain adaptation, object-centric learning, slot attention, DETR, contrastive learning
+**Keywords**: source-free domain adaptation, object-centric learning, slot attention, DETR, contrastive learning  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/cgsa_class-guided_slot-aware_adaptation_for_source-free_object_detection/](https://en.papernotes.org/ICLR2026/object_detection/cgsa_class-guided_slot-aware_adaptation_for_source-free_object_detection/)  
 
 ## TL;DR
 

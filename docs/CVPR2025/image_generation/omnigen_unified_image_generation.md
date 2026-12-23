@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01c6d3a28e88247f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/omnigen_unified_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/omnigen_unified_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniGen: Unified Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.11340](https://arxiv.org/abs/2409.11340)  
 **Code**: [https://github.com/VectorSpaceLab/OmniGen](https://github.com/VectorSpaceLab/OmniGen)  
 **Area**: Image Generation / Unified Models  
-**Keywords**: Unified Image Generation, Diffusion Models, Multi-task, Knowledge Transfer, Rectified Flow
+**Keywords**: Unified Image Generation, Diffusion Models, Multi-task, Knowledge Transfer, Rectified Flow  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/omnigen_unified_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/omnigen_unified_image_generation/)  
 
 ## TL;DR
 

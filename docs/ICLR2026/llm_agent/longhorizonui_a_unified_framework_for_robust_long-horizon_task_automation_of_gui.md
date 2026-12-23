@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fb0e4f4cc37f48f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongHorizonUI: A Unified Framework for Robust Long-Horizon Task Automation of GUI Agent
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fb0e4f4cc37f48f6
 **Code**: [https://kane2kang.github.io/LongHorizonUI/](https://kane2kang.github.io/LongHorizonUI/)  
 **Area**: GUI Agent / LLM Agent / Long-Horizon Automation  
 **Keywords**: GUI Agent, Long-Horizon, MLLM, Enhanced Perception, Reflective Decision-making, Compensatory Execution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/](https://en.papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/)  
 
 ## TL;DR
 LongHorizonUI employs a "Enhanced Perception + Three-layer Closed-loop Reflective Decision-making + Multi-level Compensatory Execution" toolkit to enhance the success rate of training-free MLLM GUI agents in long-horizon tasks exceeding 15 steps, supplemented by the release of the LongGUIBench benchmark (averaging 22 steps).

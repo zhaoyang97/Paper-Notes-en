@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 583edc6124407794
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometrically-Constrained Agent for Spatial Reasoning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 583edc6124407794
 **Code**: https://gca-spatial-reasoning.github.io (Project Page)  
 **Area**: Multimodal VLM / Agent / Spatial Reasoning  
 **Keywords**: Spatial Reasoning, VLM Agent, Formal Constraints, Neuro-symbolic, Tool-use  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/)  
 
 ## TL;DR
 Addressing the "strong semantics, weak geometry" gap in VLMs for spatial reasoning, this paper proposes GCA, a training-free agent. It first utilizes the VLM as a "semantic analyst" to translate ambiguous queries into formal task constraints (reference frames + objectives), then as a "task solver" to invoke geometric tools within the deterministic boundaries of these constraints. GCA outperforms previous SOTA by approximately 27% on multiple spatial reasoning benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26680228706505e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weak-to-Strong Compositional Learning from Generative Models for Language-based Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.15296](https://arxiv.org/abs/2407.15296)  
 **Code**: None provided  
 **Area**: Object Detection / Vision-Language  
-**Keywords**: compositional understanding, language-based detection, synthetic data generation, contrastive learning, weak-to-strong
+**Keywords**: compositional understanding, language-based detection, synthetic data generation, contrastive learning, weak-to-strong  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/](https://en.papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/)  
 
 ## TL;DR
 Proposes the WSCL framework: leveraging LLMs to generate diverse text descriptions, diffusion models to generate corresponding images, and a weak detector to decompose phrases and generate pseudo bounding boxes, constructing dense synthetic triplets (image, description, bbox). Together with compositional contrastive learning, it significantly improves language-guided object detection performance, achieving a +5.0 AP improvement for GLIP-T on OmniLabel.

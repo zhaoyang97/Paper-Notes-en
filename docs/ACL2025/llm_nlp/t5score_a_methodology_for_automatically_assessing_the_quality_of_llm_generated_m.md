@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a1592659bec20ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # T5Score: A Methodology for Automatically Assessing the Quality of LLM Generated Multi-Document Topic Sets
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.17390](https://arxiv.org/abs/2407.17390)  
 **Code**: [GitHub](https://github.com/itamartrainin/Tpower5Score)  
 **Area**: LLM/NLP  
-**Keywords**: Topic Extraction Evaluation, Free-Text Topics, LLM-as-Judge, Inter-Annotator Agreement, Multi-Document Analysis
+**Keywords**: Topic Extraction Evaluation, Free-Text Topics, LLM-as-Judge, Inter-Annotator Agreement, Multi-Document Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/](https://en.papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/)  
 
 ## TL;DR
 

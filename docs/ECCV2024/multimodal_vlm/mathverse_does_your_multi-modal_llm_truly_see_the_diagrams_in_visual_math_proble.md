@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af58fcef836aa4f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/) for clean math rendering, diagrams, and cross-venue search.
+
 # MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14624](https://arxiv.org/abs/2403.14624)  
 **Code**: [Project Page](https://mathverse-cuhk.github.io)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Mathematical Reasoning, Multimodal Evaluation Benchmark, Diagram Understanding, CoT Evaluation, Text Redundancy
+**Keywords**: Visual Mathematical Reasoning, Multimodal Evaluation Benchmark, Diagram Understanding, CoT Evaluation, Text Redundancy  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/](https://en.papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/)  
 
 ## TL;DR
 

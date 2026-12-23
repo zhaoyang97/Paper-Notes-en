@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18633689fa6807e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/imperfectly_cooperative_human-ai_interactions_comparing_the_impacts_of_human_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/imperfectly_cooperative_human-ai_interactions_comparing_the_impacts_of_human_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Imperfectly Cooperative Human-AI Interactions: Comparing the Impacts of Human and AI Attributes in Simulated and User Studies
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.15607](https://arxiv.org/abs/2604.15607)  
 **Code**: None  
 **Area**: Human-Computer Interaction / AI Safety  
-**Keywords**: Human-AI Interaction, Imperfect Cooperation, Personality Traits, AI Transparency, Simulation vs. User Study
+**Keywords**: Human-AI Interaction, Imperfect Cooperation, Personality Traits, AI Transparency, Simulation vs. User Study  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/imperfectly_cooperative_human-ai_interactions_comparing_the_impacts_of_human_and/](https://en.papernotes.org/ACL2026/social_computing/imperfectly_cooperative_human-ai_interactions_comparing_the_impacts_of_human_and/)  
 
 ## TL;DR
 

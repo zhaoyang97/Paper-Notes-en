@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c93dd497e54daf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Spots to Pixels: Dense Spatial Gene Expression Prediction from Histology Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_From_Spots_to_Pixels_Dense_Spatial_Gene_Expression_Prediction_from_CVPR_2026_paper.html)  
 **Code**: https://github.com/wangzrk/From-Spots-to-Pixels  
 **Area**: Computational Biology / Medical Imaging  
-**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Dense Prediction, Histology Images, Multi-scale Decoding
+**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Dense Prediction, Histology Images, Multi-scale Decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/](https://en.papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/)  
 
 ## TL;DR
 This paper reframes the task of "predicting spatial gene expression from pathology slides" from a spot-wise regression task to a dense prediction task. It proposes PixNet: first, a pathology foundation model extracts pyramid features; then, a U-Net-style decoder progressively generates a full-image dense gene expression map; finally, expression values for spots of any position or radius are obtained through circular region aggregation. This approach outperforms existing SOTA methods across multiple spatial scales (from 2µm single-cell level to 100µm).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b75486c88f751823
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning in Structured Stackelberg Games
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: b75486c88f751823
 **Code**: Not released  
 **Area**: Multi-agent / Game Learning / Learning Theory  
 **Keywords**: Stackelberg game, online learning, Littlestone dimension, PAC learning, AI safety  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/)  
 
 ## TL;DR
 This paper introduces a structural assumption to "contextual Stackelberg games" (where the mapping context $\to$ follower type originates from a hypothesis class $\mathcal{H}$) and constructs two new types of learning-theoretic dimensions: the Stackelberg-Littlestone dimension (SLdim), which characterizes online regret bounds, and the $\gamma$-SG / $\gamma$-SN dimensions, which characterize lower and upper bounds for PAC sample complexity. The authors prove these dimensions strictly outperform various Littlestone / Natarajan dimensions and provide instance-optimal online algorithms (SSOA) and batch algorithms ($\mathfrak L^*$).

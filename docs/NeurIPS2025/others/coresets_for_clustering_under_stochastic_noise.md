@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: ae191575875580eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coresets for Clustering Under Stochastic Noise
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23438](https://arxiv.org/abs/2510.23438)  
 **Area**: Others
-**Keywords**: Coreset, Clustering, Stochastic Noise, k-Means, Surrogate Error Metric
+**Keywords**: Coreset, Clustering, Stochastic Noise, k-Means, Surrogate Error Metric  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/](https://en.papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/)  
 
 ## TL;DR
 This paper presents the first systematic study of $(k,z)$-clustering coreset construction under noisy data. It proposes a novel surrogate error metric $\mathsf{Err}_\alpha$ to replace the traditional $\mathsf{Err}$, achieving a $\text{poly}(k)$-fold reduction in coreset size and a $\text{poly}(k)$-fold tightening of quality guarantees under mild data assumptions, along with a noise-aware cluster-wise sampling algorithm.

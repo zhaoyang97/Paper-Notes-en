@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0f6b72495b2510a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/lora_subtraction_for_drift-resistant_space_in_exemplar-free_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/lora_subtraction_for_drift-resistant_space_in_exemplar-free_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRA Subtraction for Drift-Resistant Space in Exemplar-Free Continual Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18985](https://arxiv.org/abs/2503.18985)  
 **Code**: [https://github.com/scarlet0703/LoRA-Sub-DRS](https://github.com/scarlet0703/LoRA-Sub-DRS)  
 **Area**: Model Compression / Continual Learning  
-**Keywords**: Continual Learning, Feature Drift, LoRA, Exemplar-Free Continual Learning, Drift-Resistant Space
+**Keywords**: Continual Learning, Feature Drift, LoRA, Exemplar-Free Continual Learning, Drift-Resistant Space  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/lora_subtraction_for_drift-resistant_space_in_exemplar-free_continual_learning/](https://en.papernotes.org/CVPR2025/model_compression/lora_subtraction_for_drift-resistant_space_in_exemplar-free_continual_learning/)  
 
 ## TL;DR
 

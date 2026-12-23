@@ -12,12 +12,16 @@ tags:
 content_hash: 4f00572f931e7b5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
 
 **Conference**: AAAI 2027 (acceptance reported by the authors)  
 **arXiv**: [2612.05977](https://arxiv.org/abs/2612.05977)  
 **Area**: Robotics  
 **Keywords**: world action models, embodied navigation, visual–action consistency, diffusion models, trajectory alignment  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/](https://en.papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/)  
 
 ## TL;DR
 

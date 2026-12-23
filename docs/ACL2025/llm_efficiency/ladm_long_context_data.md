@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a22db300b44c42f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # LADM: Long-context Training Data Selection with Attention-based Dependency Measurement for LLMs
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: a22db300b44c42f9
 **Code**: [ZNLP/LADM](https://github.com/ZNLP/LADM)  
 **Area**: LLM Efficiency  
 **Keywords**: long-context modeling, data selection, attention mechanism, contextual dependency, continual pre-training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/](https://en.papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/)  
 
 ## TL;DR
 

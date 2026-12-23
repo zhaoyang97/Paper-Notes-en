@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 006d2eb7096034c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who can we trust? LLM-as-a-jury for Comparative Assessment
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 006d2eb7096034c3
 **Code**: No public code  
 **Area**: LLM Evaluation / Comparative Automated Evaluation  
 **Keywords**: LLM-as-a-jury, Bradley-Terry, Reviewer Reliability, Pairwise Comparison, Unsupervised Calibration  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/](https://en.papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/)  
 
 ## TL;DR
 This paper points out that the reliability of multiple LLM judges in pairwise comparisons varies significantly. It proposes the BT-$\sigma$ model with judge-specific discrimination parameters, which simultaneously learns the ranking of candidate outputs and the reliability of each LLM judge without human calibration labels, thereby aligning more closely with human rankings than simple averaging or standard Bradley-Terry aggregation.

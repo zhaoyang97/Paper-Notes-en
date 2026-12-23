@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ffbbd74ca9c5e7a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHeaP: Self-Supervised Head Geometry Predictor Learned via 2D Gaussians
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.12292](https://arxiv.org/abs/2504.12292)  
 **Institution**: Woven by Toyota, Toyota Motor Europe, TU Munich, Kyoto University
 **Area**: Human Understanding  
-**Keywords**: 3D head reconstruction, 2D Gaussian Splatting, 3DMM, self-supervised, face geometry, rigged avatar
+**Keywords**: 3D head reconstruction, 2D Gaussian Splatting, 3DMM, self-supervised, face geometry, rigged avatar  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/](https://en.papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/)  
 
 ## TL;DR
 SHeaP replaces traditional differentiable mesh rendering with 2D Gaussian Splatting for self-supervised 3DMM prediction training. By binding Gaussians to the 3DMM mesh for re-animation, and introducing a graph-convolution-based Gaussian regressor together with geometry consistency regularization, SHeaP surpasses all self-supervised methods on the NoW and Nersemble benchmarks.

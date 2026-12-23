@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a121e9fdd9cf649
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/bridging_the_language_gap_synthetic_voice_diversity_via_latent_mixup_for_equitab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/bridging_the_language_gap_synthetic_voice_diversity_via_latent_mixup_for_equitab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Language Gap: Synthetic Voice Diversity via Latent Mixup for Equitable Speech Recognition
 
 **Conference**: ICML 2025  
 **arXiv**: [2511.20534](https://arxiv.org/abs/2511.20534)  
 **Code**: None  
 **Area**: Speech Recognition / Data Augmentation  
-**Keywords**: ASR, Low-Resource Languages, Mixup, Voice Conversion, Fairness
+**Keywords**: ASR, Low-Resource Languages, Mixup, Voice Conversion, Fairness  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/bridging_the_language_gap_synthetic_voice_diversity_via_latent_mixup_for_equitab/](https://en.papernotes.org/ICML2025/audio_speech/bridging_the_language_gap_synthetic_voice_diversity_via_latent_mixup_for_equitab/)  
 
 ## TL;DR
 

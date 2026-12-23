@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: ebaf1bedc4f79416
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/vpo_aligning_text-to-video_generation_models_with_prompt_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/vpo_aligning_text-to-video_generation_models_with_prompt_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # VPO: Aligning Text-to-Video Generation Models with Prompt Optimization
 
 ## Metadata
@@ -18,6 +21,7 @@ content_hash: ebaf1bedc4f79416
 - **Code**: [GitHub](https://github.com/thu-coai/VPO)
 - **Area**: Video Understanding / Video Generation
 - **Keywords**: Prompt Optimization, Video Generation, Text Alignment, RLHF, DPO, Safety, CogVideoX
+- **Web**: [https://en.papernotes.org/ICCV2025/video_generation/vpo_aligning_text-to-video_generation_models_with_prompt_optimization/](https://en.papernotes.org/ICCV2025/video_generation/vpo_aligning_text-to-video_generation_models_with_prompt_optimization/)
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b2b67fd68e8384f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/learning_efficient_fuse-and-refine_for_feed-forward_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/learning_efficient_fuse-and-refine_for_feed-forward_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Efficient Fuse-and-Refine for Feed-Forward 3D Gaussian Splatting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.14698](https://arxiv.org/abs/2503.14698)  
 **Code**: [GitHub](https://19reborn.github.io/SplatVoxel/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3DGS, Splat-Voxel, feed-forward reconstruction, streaming dynamic scenes, sparse-view
+**Keywords**: 3DGS, Splat-Voxel, feed-forward reconstruction, streaming dynamic scenes, sparse-view  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/learning_efficient_fuse-and-refine_for_feed-forward_3d_gaussian_splatting/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/learning_efficient_fuse-and-refine_for_feed-forward_3d_gaussian_splatting/)  
 
 ## TL;DR
 

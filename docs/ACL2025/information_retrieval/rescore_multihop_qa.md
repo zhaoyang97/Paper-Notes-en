@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07d6745b677461f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/rescore_multihop_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/rescore_multihop_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReSCORE: Label-free Iterative Retriever Training for Multi-hop Question Answering with Relevance-Consistency Supervision
 
 **Conference**: ACL 2025 (Long Paper)  
 **arXiv**: [2505.21250](https://arxiv.org/abs/2505.21250)  
 **Code**: [Project Page](https://leeds1219.github.io/ReSCORE)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: multi-hop QA, dense retriever training, label-free supervision, iterative RAG, LLM distillation
+**Keywords**: multi-hop QA, dense retriever training, label-free supervision, iterative RAG, LLM distillation  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/rescore_multihop_qa/](https://en.papernotes.org/ACL2025/information_retrieval/rescore_multihop_qa/)  
 
 ## TL;DR
 

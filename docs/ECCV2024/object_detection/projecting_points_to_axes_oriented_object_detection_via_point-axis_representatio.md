@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34fd20ef73569f09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Projecting Points to Axes: Oriented Object Detection via Point-Axis Representation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08489](https://arxiv.org/abs/2407.08489)  
 **Code**: [https://PointAxis.github.io/](https://PointAxis.github.io/)  
 **Area**: Object Detection  
-**Keywords**: Oriented Object Detection, Point-Axis Representation, DETR, Aerial Imagery, Loss Inconsistency
+**Keywords**: Oriented Object Detection, Point-Axis Representation, DETR, Aerial Imagery, Loss Inconsistency  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/](https://en.papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/)  
 
 ## TL;DR
 

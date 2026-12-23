@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee5e491d990eb2da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # IVTP: Instruction-Guided Visual Token Pruning for Large Vision-Language Models
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **DOI**: [10.1007/978-3-031-72643-9_13](https://doi.org/10.1007/978-3-031-72643-9_13)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Token Pruning, Instruction-Guided, LVLM, Inference Acceleration, Attention Score
+**Keywords**: Visual Token Pruning, Instruction-Guided, LVLM, Inference Acceleration, Attention Score  
+**Web**: [https://en.papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/](https://en.papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/)  
 
 ## TL;DR
 

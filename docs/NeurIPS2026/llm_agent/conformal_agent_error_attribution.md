@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 00227591aa601ac5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Agent Error Attribution
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 00227591aa601ac5
 **OpenReview**: [https://openreview.net/forum?id=fvwWOlglCS](https://openreview.net/forum?id=fvwWOlglCS)  
 **Code**: [https://github.com/layer6ai-labs/conformal-agent-error-attribution](https://github.com/layer6ai-labs/conformal-agent-error-attribution)  
 **Area**: LLM Agent  
-**Keywords**: LLM agents, error attribution, conformal prediction, contiguous prediction sets, automated state rollback
+**Keywords**: LLM agents, error attribution, conformal prediction, contiguous prediction sets, automated state rollback  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/](https://en.papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/)  
 
 ## TL;DR
 Addressing the challenge of locating the root-cause failure in long multi-agent trajectories, this paper introduces a sequential filtration-based conformal prediction framework that guarantees finite-sample, distribution-free coverage of decisive error steps using contiguous prediction intervals to guide minimal-cost automated recovery.

@@ -14,13 +14,17 @@ content_hash: 595eb6af1ebb6a10
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33306](https://arxiv.org/abs/2609.33306)  
 **OpenReview**: [https://openreview.net/forum?id=IlRPpE9Npn](https://openreview.net/forum?id=IlRPpE9Npn)  
 **Area**: Model Compression  
-**Keywords**: parameter-efficient tracking, looped Transformer, weight sharing, visual object tracking, compact architecture
+**Keywords**: parameter-efficient tracking, looped Transformer, weight sharing, visual object tracking, compact architecture  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/](https://en.papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/)  
 
 ## TL;DR
 LoopTrack introduces a distillation-free, parameter-efficient Transformer tracking framework that repeatedly applies a small set of shared Transformer blocks in a recurrent loop with Target-Aware Looping (TAL) and Gated Target Memory (GTM), reaching 69.3% SUC on LaSOT with only 6.4M parameters (and 66.2% SUC with a single-block 3.4M variant) while outperforming comparable or larger efficient trackers.

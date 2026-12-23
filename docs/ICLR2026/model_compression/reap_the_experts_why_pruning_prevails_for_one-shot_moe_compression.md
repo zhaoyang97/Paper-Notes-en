@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15ce98a353eeaf7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # REAP the Experts: Why Pruning Prevails for One-Shot MoE Compression
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ukGxWd2aDG](https://openreview.net/forum?id=ukGxWd2aDG)  
 **Code**: https://github.com/CerebrasResearch/reap  
 **Area**: Model Compression  
-**Keywords**: MoE Compression, Expert Pruning, Expert Merging, Router, One-shot Compression
+**Keywords**: MoE Compression, Expert Pruning, Expert Merging, Router, One-shot Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/](https://en.papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/)  
 
 ## TL;DR
 This paper theoretically proves that "expert merging" introduces irreducible errors due to the loss of the router's independent, input-dependent modulation capability over experts. Consequently, it proposes REAP—a one-shot pruning criterion that simultaneously considers router gating values and expert activation norms. REAP significantly outperforms merging and other pruning methods across various SMoEs ranging from 20B to 1T, particularly in generative tasks and at a 50% compression rate, achieving near-lossless performance on Qwen3-Coder-480B and Kimi-K2 for code generation.

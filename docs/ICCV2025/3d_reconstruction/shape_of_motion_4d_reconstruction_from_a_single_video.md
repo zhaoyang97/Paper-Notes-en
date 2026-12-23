@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac5252a3f6a0fe0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/shape_of_motion_4d_reconstruction_from_a_single_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/shape_of_motion_4d_reconstruction_from_a_single_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shape of Motion: 4D Reconstruction from a Single Video
 
 **Conference**: ICCV 2025  
 **arXiv**: [2407.13764](https://arxiv.org/abs/2407.13764)  
 **Code**: [Project Page](https://shape-of-motion.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, dynamic scenes, 3D Gaussian splatting, SE(3) motion basis, monocular video
+**Keywords**: 4D reconstruction, dynamic scenes, 3D Gaussian splatting, SE(3) motion basis, monocular video  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/shape_of_motion_4d_reconstruction_from_a_single_video/](https://en.papernotes.org/ICCV2025/3d_reconstruction/shape_of_motion_4d_reconstruction_from_a_single_video/)  
 
 ## TL;DR
 

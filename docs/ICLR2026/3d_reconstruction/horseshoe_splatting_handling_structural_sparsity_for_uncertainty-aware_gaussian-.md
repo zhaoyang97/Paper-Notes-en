@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d5c660720eab242
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Horseshoe Splatting: Handling Structural Sparsity for Uncertainty-Aware Gaussian-Splatting Radiance Field Rendering
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2d5c660720eab242
 **Code**: [https://github.com/HKU-MedAI/Horseshoe-Splatting](https://github.com/HKU-MedAI/Horseshoe-Splatting)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Horseshoe Prior, Variational Inference, Uncertainty Estimation, Structural Sparsity  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/](https://en.papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/)  
 
 ## TL;DR
 Apply a global-local Horseshoe shrinkage prior to the covariance scale of each 3DGS Gaussian. Use variational inference to simultaneously solve "automatic pruning of noise directions + outputting pixel-level uncertainty," matching SOTA rendering quality while providing calibrated uncertainty maps.

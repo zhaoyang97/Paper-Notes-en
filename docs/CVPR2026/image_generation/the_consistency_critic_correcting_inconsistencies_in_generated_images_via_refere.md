@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1eacf300c98c87b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Consistency Critic: Correcting Inconsistencies in Generated Images via Reference-Guided Attentive Alignment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1eacf300c98c87b3
 **Code**: https://ouyangziheng.github.io/ImageCritic-Page/  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Reference-guided editing, consistency correction, attentive alignment, detail encoder, Agent  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/](https://en.papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/)  
 
 ## TL;DR
 ImageCritic formulates "fixing detail inconsistencies in customized generated images" as a reference-guided post-editing task. Specifically, it constructs 10k reference-degraded-target triplets using VLM screening and Flux-Fill active degradation. By introducing an attentive alignment loss and a detail encoder on Flux Kontext, the model precisely locates and aligns fine-grained details like text and logos. An Agent chain is further utilized to achieve automated multi-turn correction.

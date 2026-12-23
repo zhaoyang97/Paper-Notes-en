@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 83d357ce5d1365d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/structured_sparse_transition_matrices_to_enable_state_tracking_in_state-space_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/structured_sparse_transition_matrices_to_enable_state_tracking_in_state-space_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Sparse Transition Matrices to Enable State Tracking in State-Space Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.22284](https://arxiv.org/abs/2509.22284)  
 **Code**: [https://github.com/IBM/expressive-sparse-state-space-model](https://github.com/IBM/expressive-sparse-state-space-model)  
-**Area**: Video Understanding
+**Area**: Video Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/structured_sparse_transition_matrices_to_enable_state_tracking_in_state-space_mo/](https://en.papernotes.org/NeurIPS2025/time_series/structured_sparse_transition_matrices_to_enable_state_tracking_in_state-space_mo/)  
 
 ## TL;DR
 

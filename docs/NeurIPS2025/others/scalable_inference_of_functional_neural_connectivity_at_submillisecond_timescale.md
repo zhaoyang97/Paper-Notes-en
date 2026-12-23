@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 11fe8e96231fa6d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Inference of Functional Neural Connectivity at Submillisecond Timescales
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20966](https://arxiv.org/abs/2510.20966)  
 **Code**: [Available](https://github.com/macari216/poisson-process-glm.git)  
 **Area**: Computational Neuroscience
-**Keywords**: Functional connectivity, Poisson point process, GLM, Monte Carlo estimation, synaptic coupling filters
+**Keywords**: Functional connectivity, Poisson point process, GLM, Monte Carlo estimation, synaptic coupling filters  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/](https://en.papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/)  
 
 ## TL;DR
 This paper generalizes the conventional discrete-time Poisson GLM to a continuous-time Poisson point process framework. Two approaches—Monte Carlo sampling and second-order polynomial approximation—are proposed to bypass the intractable integral in the likelihood. Combined with orthogonal generalized Laguerre basis functions, the method achieves minute-scale training on recordings spanning hundreds of neurons and thousands of seconds, enabling synaptic connectivity inference at submillisecond resolution.

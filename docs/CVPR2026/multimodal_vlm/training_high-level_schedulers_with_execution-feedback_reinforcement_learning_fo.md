@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: aa96f91c66cb39da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/training_high-level_schedulers_with_execution-feedback_reinforcement_learning_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/training_high-level_schedulers_with_execution-feedback_reinforcement_learning_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training High-Level Schedulers with Execution-Feedback Reinforcement Learning for Long-Horizon GUI Automation
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.22235](https://arxiv.org/abs/2511.22235)  
 **Code**: [hehehahi4/CES](https://github.com/hehehahi4/CES)  
 **Area**: Multimodal VLM  
-**Keywords**: GUI Automation, Long-Horizon Tasks, Multi-Agent Framework, Reinforcement Learning, State Tracking, Task Scheduling
+**Keywords**: GUI Automation, Long-Horizon Tasks, Multi-Agent Framework, Reinforcement Learning, State Tracking, Task Scheduling  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/training_high-level_schedulers_with_execution-feedback_reinforcement_learning_fo/](https://en.papernotes.org/CVPR2026/multimodal_vlm/training_high-level_schedulers_with_execution-feedback_reinforcement_learning_fo/)  
 
 ## TL;DR
 

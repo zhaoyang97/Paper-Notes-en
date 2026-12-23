@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afff07aae0045a53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/spikingformer_a_key_foundation_model_for_spiking_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/spikingformer_a_key_foundation_model_for_spiking_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spikingformer: A Key Foundation Model for Spiking Neural Networks
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2304.11954](https://arxiv.org/abs/2304.11954)  
 **Code**: [GitHub](https://github.com/TheBrainLab/Spikingformer)  
 **Area**: Self-Supervised
-**Keywords**: Spiking Neural Networks, Transformer, spike-driven, residual connection, energy-efficient AI
+**Keywords**: Spiking Neural Networks, Transformer, spike-driven, residual connection, energy-efficient AI  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/spikingformer_a_key_foundation_model_for_spiking_neural_networks/](https://en.papernotes.org/AAAI2026/self_supervised/spikingformer_a_key_foundation_model_for_spiking_neural_networks/)  
 
 ## TL;DR
 

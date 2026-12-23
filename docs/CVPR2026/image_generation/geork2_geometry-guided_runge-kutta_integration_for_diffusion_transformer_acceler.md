@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b1ec6ff124131d42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoRK2: Geometry-Guided Runge-Kutta Integration for Diffusion Transformer Acceleration
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b1ec6ff124131d42
 **Code**: None  
 **Area**: Diffusion Models  
 **Keywords**: Diffusion Acceleration, Diffusion Transformer, Riemannian Manifold, Runge-Kutta Integration, Training-free Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/](https://en.papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/)  
 
 ## TL;DR
 GeoRK2 reformulates the few-step sampling of Diffusion Transformers as "second-order Runge-Kutta integration on a Riemannian manifold induced by feature covariance." It replaces the default numerical updates of existing samplers with a training-free, plug-and-play "Predictor-Corrector" module, achieving 4–5× acceleration on ImageNet/FLUX/HunyuanVideo with almost no quality loss ($\Delta$FID≈0.81).

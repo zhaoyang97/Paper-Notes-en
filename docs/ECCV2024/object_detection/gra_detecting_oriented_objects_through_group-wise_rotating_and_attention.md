@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 31c626082b739a2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRA: Detecting Oriented Objects Through Group-Wise Rotating and Attention
 
 **Conference**: ECCV2024  
@@ -21,7 +24,8 @@ content_hash: 31c626082b739a2a
 **Code**: [wangjiangshan0725/GRA](https://github.com/wangjiangshan0725/GRA)  
 **Area**: Object Detection  
 **Keywords**: Oriented Object Detection, Group-wise Rotating, Spatial Attention, Dynamic Neural Networks  
-**Institution**: Tsinghua University, DAMO Academy (Alibaba), ModelTC
+**Institution**: Tsinghua University, DAMO Academy (Alibaba), ModelTC  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/](https://en.papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/)  
 
 ## TL;DR
 

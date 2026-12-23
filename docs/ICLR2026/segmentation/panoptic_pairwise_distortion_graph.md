@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 60ebdd4ce6b1151c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/) for clean math rendering, diagrams, and cross-venue search.
+
 # Panoptic Pairwise Distortion Graph
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 60ebdd4ce6b1151c
 **Project Page**: [aismartperception.github.io/distortion-graph](https://aismartperception.github.io/distortion-graph/)  
 **Code**: TBD  
 **Area**: Panoptic Segmentation / Image Quality Assessment / Multimodal VLM  
-**Keywords**: Distortion Graph, Region-level Evaluation, Pairwise Comparison, Panoptic Segmentation, MLLM
+**Keywords**: Distortion Graph, Region-level Evaluation, Pairwise Comparison, Panoptic Segmentation, MLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/](https://en.papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/)  
 
 ## TL;DR
 This paper generalizes scene graphs from "intra-image" to "inter-image" by proposing the **Distortion Graph (DG)**—a structured representation using regions as atomic nodes. It introduces PANDASET (a region-level distortion dataset of 500k image pairs), PANDABENCH (a benchmark with three difficulty levels), and PANDA (a DETR-style lightweight architecture). Experiments demonstrate that frontier MLLMs perform near random chance in region-level distortion comparison, while PANDA leads across all difficulties. Furthermore, feeding predicted DGs to MLLMs as a Chain-of-Thought (CoT) triggers an emergent performance gain of approximately 15%.

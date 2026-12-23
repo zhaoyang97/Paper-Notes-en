@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11cb89aaff5ed193
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/videolucy_deep_memory_backtracking_for_long_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/videolucy_deep_memory_backtracking_for_long_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoLucy: Deep Memory Backtracking for Long Video Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12422](https://arxiv.org/abs/2510.12422)  
 **Code**: [https://videolucy.github.io](https://videolucy.github.io)  
 **Area**: Video Understanding
-**Keywords**: Long video understanding, hierarchical memory, agent system, memory backtracking, video question answering
+**Keywords**: Long video understanding, hierarchical memory, agent system, memory backtracking, video question answering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/videolucy_deep_memory_backtracking_for_long_video_understanding/](https://en.papernotes.org/NeurIPS2025/video_understanding/videolucy_deep_memory_backtracking_for_long_video_understanding/)  
 
 ## TL;DR
 

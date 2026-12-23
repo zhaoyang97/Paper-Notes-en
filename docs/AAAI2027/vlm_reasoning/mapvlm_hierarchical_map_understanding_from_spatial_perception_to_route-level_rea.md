@@ -12,12 +12,16 @@ tags:
 content_hash: 62c0c2a197536f88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_reasoning/mapvlm_hierarchical_map_understanding_from_spatial_perception_to_route-level_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_reasoning/mapvlm_hierarchical_map_understanding_from_spatial_perception_to_route-level_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapVLM: Hierarchical Map Understanding from Spatial Perception to Route-Level Reasoning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
 **arXiv**: [2612.10468](https://arxiv.org/abs/2612.10468)  
 **Area**: VLM Reasoning  
 **Keywords**: map understanding, spatial reasoning, route-level reasoning, multi-task learning  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_reasoning/mapvlm_hierarchical_map_understanding_from_spatial_perception_to_route-level_rea/](https://en.papernotes.org/AAAI2027/vlm_reasoning/mapvlm_hierarchical_map_understanding_from_spatial_perception_to_route-level_rea/)  
 
 ## TL;DR
 

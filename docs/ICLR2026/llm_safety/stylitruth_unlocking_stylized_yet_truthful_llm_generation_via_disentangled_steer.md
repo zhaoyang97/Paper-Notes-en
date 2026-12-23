@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43f28eab84ec41c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/stylitruth_unlocking_stylized_yet_truthful_llm_generation_via_disentangled_steer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/stylitruth_unlocking_stylized_yet_truthful_llm_generation_via_disentangled_steer/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyliTruth: Unlocking Stylized yet Truthful LLM Generation via Disentangled Steering
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GECUTH82ze](https://openreview.net/forum?id=GECUTH82ze)  
 **Code**: https://github.com/Starrylay/StyliTruth  
 **Area**: LLM Safety / Representation Editing / Controllable Generation  
-**Keywords**: Activation Editing, Style Transfer, Truthfulness, Subspace Disentanglement, Inference-time Intervention
+**Keywords**: Activation Editing, Style Transfer, Truthfulness, Subspace Disentanglement, Inference-time Intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/stylitruth_unlocking_stylized_yet_truthful_llm_generation_via_disentangled_steer/](https://en.papernotes.org/ICLR2026/llm_safety/stylitruth_unlocking_stylized_yet_truthful_llm_generation_via_disentangled_steer/)  
 
 ## TL;DR
 This paper discovers that representation editing to inject style into LLMs inadvertently undermines their truthfulness (termed "stylization-induced truthfulness collapse"). The root cause is the entanglement of style and truth directions within certain attention heads. StyliTruth employs orthogonal deflation to decouple these into mutually orthogonal subspaces and applies adaptive token-level editing within each, maintaining style while preserving answer correctness.

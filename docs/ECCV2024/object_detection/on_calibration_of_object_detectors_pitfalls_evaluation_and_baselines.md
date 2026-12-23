@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28c1b1e3da4a14dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Calibration of Object Detectors: Pitfalls, Evaluation and Baselines
 
 **Conference**: ECCV 2024 (Oral)  
 **arXiv**: [2405.20459](https://arxiv.org/abs/2405.20459)  
 **Code**: [https://github.com/fiveai/detection_calibration](https://github.com/fiveai/detection_calibration)  
 **Area**: Object Detection / Model Calibration  
-**Keywords**: Object Detection Calibration, Post-hoc Calibration, D-ECE, Platt Scaling, Isotonic Regression
+**Keywords**: Object Detection Calibration, Post-hoc Calibration, D-ECE, Platt Scaling, Isotonic Regression  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/](https://en.papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/)  
 
 ## TL;DR
 

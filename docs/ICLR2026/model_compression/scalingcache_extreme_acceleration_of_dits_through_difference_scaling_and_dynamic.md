@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc12b026719f6881
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/scalingcache_extreme_acceleration_of_dits_through_difference_scaling_and_dynamic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/scalingcache_extreme_acceleration_of_dits_through_difference_scaling_and_dynamic/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScalingCache: Extreme Acceleration of DiTs through Difference Scaling and Dynamic Interval Caching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uXmbrTlko7](https://openreview.net/forum?id=uXmbrTlko7)  
 **Code**: https://github.com/KlingAIResearch/ScalingCache  
 **Area**: Model Compression / Diffusion Model Acceleration  
-**Keywords**: Diffusion Transformer, Feature Caching, Training-free Acceleration, Difference Scaling, Dynamic Interval
+**Keywords**: Diffusion Transformer, Feature Caching, Training-free Acceleration, Difference Scaling, Dynamic Interval  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/scalingcache_extreme_acceleration_of_dits_through_difference_scaling_and_dynamic/](https://en.papernotes.org/ICLR2026/model_compression/scalingcache_extreme_acceleration_of_dits_through_difference_scaling_and_dynamic/)  
 
 ## TL;DR
 ScalingCache is a training-free DiT inference acceleration framework. By offline estimation of a "difference scaling coefficient $\alpha$", it adaptively fuses zero-order (direct reuse) and first-order (linear extrapolation) cached features. Combined with a runtime dynamic caching interval strategy, it achieves approximately 2.5× acceleration on Wan2.1 and HunyuanVideo with only a 0.5% drop in VBench, and 3.1× near-lossless acceleration on FLUX.

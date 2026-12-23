@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0622501de7ffe903
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/safeguarding_vision-language_models_mitigating_vulnerabilities_to_gaussian_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/safeguarding_vision-language_models_mitigating_vulnerabilities_to_gaussian_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safeguarding Vision-Language Models: Mitigating Vulnerabilities to Gaussian Noise in Perturbation-based Attacks
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.01308](https://arxiv.org/abs/2504.01308)  
 **Code**: [https://github.com/JarvisUSTC/DiffPure-RobustVLM](https://github.com/JarvisUSTC/DiffPure-RobustVLM)  
 **Area**: Multimodal VLM
-**Keywords**: VLM safety, Gaussian noise, adversarial defense, diffusion purification, safety fine-tuning
+**Keywords**: VLM safety, Gaussian noise, adversarial defense, diffusion purification, safety fine-tuning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/safeguarding_vision-language_models_mitigating_vulnerabilities_to_gaussian_noise/](https://en.papernotes.org/ICCV2025/multimodal_vlm/safeguarding_vision-language_models_mitigating_vulnerabilities_to_gaussian_noise/)  
 
 ## TL;DR
 This work identifies a pervasive vulnerability of mainstream VLMs to Gaussian noise, proposes the Robust-VLGuard safety dataset (covering both image-text aligned and misaligned scenarios) with noise-augmented fine-tuning to improve Gaussian noise robustness, and combines it with DiffPure to convert adversarial noise into Gaussian-like noise, forming the DiffPure-VLM general defense framework that effectively resists adversarial attacks of varying strengths.

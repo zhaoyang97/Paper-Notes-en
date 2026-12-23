@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 1f87bdad5626d550
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaborative LLM Numerical Reasoning with Local Data Protection
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.00299](https://arxiv.org/abs/2504.00299)  
 **Area**: LLM/NLP
-**Keywords**: privacy-preserving reasoning, numerical reasoning, model collaboration, topic shifting, code-as-tool
+**Keywords**: privacy-preserving reasoning, numerical reasoning, model collaboration, topic shifting, code-as-tool  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/](https://en.papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/)  
 
 ## TL;DR
 

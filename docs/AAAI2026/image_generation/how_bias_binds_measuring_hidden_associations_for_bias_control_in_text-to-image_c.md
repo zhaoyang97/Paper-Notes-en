@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d085426abc2a04b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/how_bias_binds_measuring_hidden_associations_for_bias_control_in_text-to-image_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/how_bias_binds_measuring_hidden_associations_for_bias_control_in_text-to-image_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Bias Binds: Measuring Hidden Associations for Bias Control in Text-to-Image Compositions
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07091](https://arxiv.org/abs/2511.07091)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Text-to-image generation, bias control, semantic binding, compositional generation, fairness
+**Keywords**: Text-to-image generation, bias control, semantic binding, compositional generation, fairness  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/how_bias_binds_measuring_hidden_associations_for_bias_control_in_text-to-image_c/](https://en.papernotes.org/AAAI2026/image_generation/how_bias_binds_measuring_hidden_associations_for_bias_control_in_text-to-image_c/)  
 
 ## TL;DR
 

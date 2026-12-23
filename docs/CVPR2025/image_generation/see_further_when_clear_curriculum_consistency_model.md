@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6f2d8f06a2f0a2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/see_further_when_clear_curriculum_consistency_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/see_further_when_clear_curriculum_consistency_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # See Further When Clear: Curriculum Consistency Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06295](https://arxiv.org/abs/2412.06295)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Consistency Models, Curriculum Learning, Diffusion Distillation, Few-step Generation, Flow Matching
+**Keywords**: Consistency Models, Curriculum Learning, Diffusion Distillation, Few-step Generation, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/see_further_when_clear_curriculum_consistency_model/](https://en.papernotes.org/CVPR2025/image_generation/see_further_when_clear_curriculum_consistency_model/)  
 
 ## TL;DR
 

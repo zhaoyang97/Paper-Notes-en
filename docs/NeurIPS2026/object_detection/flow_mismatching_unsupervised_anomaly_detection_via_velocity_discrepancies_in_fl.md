@@ -14,6 +14,9 @@ tags:
 content_hash: 4afdd751f2eb4eb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Mismatching: Unsupervised Anomaly Detection via Velocity Discrepancies in Flow Matching Models
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: 4afdd751f2eb4eb9
 **Code**: [https://github.com/chen-shengzhe/FlowMismatching](https://github.com/chen-shengzhe/FlowMismatching)  
 **Area**: Object Detection  
 **Keywords**: Anomaly Detection, Flow Matching, Velocity Discrepancy, Unsupervised Learning, No-Reconstruction Paradigm  
+**Web**: [https://en.papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/](https://en.papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1189054efb131252
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spiking Brain Compression: Post-Training Second-Order Compression for Spiking Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03996](https://arxiv.org/abs/2506.03996)  
 **Code**: Not available  
 **Area**: Model Compression
-**Keywords**: Spiking Neural Networks, Post-Training Compression, Hessian Matrix, Unstructured Pruning, Quantization
+**Keywords**: Spiking Neural Networks, Post-Training Compression, Hessian Matrix, Unstructured Pruning, Quantization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/](https://en.papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/)  
 
 ## TL;DR
 

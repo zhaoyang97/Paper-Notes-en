@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d399ac45358bf70b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Localizing and Mitigating Memorization in Image Autoregressive Models
 
 **Conference**: ICML2025  
@@ -23,6 +26,7 @@ content_hash: d399ac45358bf70b
 **Code**: Not publicly available  
 **Area**: Image Generation  
 **Keywords**: Image Autoregressive Models, Memorization Localization, Privacy Protection, UnitMem, Data Extraction Attacks  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/](https://en.papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/)  
 
 ## TL;DR
 

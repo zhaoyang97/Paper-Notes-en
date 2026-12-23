@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 762ba62bec698f97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/a_refined_generalization_analysis_for_extreme_multi-class_supervised_contrastive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/a_refined_generalization_analysis_for_extreme_multi-class_supervised_contrastive/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Refined Generalization Analysis for Extreme Multi-class Supervised Contrastive Representation Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07596](https://arxiv.org/abs/2605.07596)  
 **Code**: None  
 **Area**: Self-supervised learning / Representation learning / Theoretical analysis  
-**Keywords**: Contrastive learning, Generalization bounds, U-statistics, Extreme multi-class, Sample complexity
+**Keywords**: Contrastive learning, Generalization bounds, U-statistics, Extreme multi-class, Sample complexity  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/a_refined_generalization_analysis_for_extreme_multi-class_supervised_contrastive/](https://en.papernotes.org/ICML2026/self_supervised/a_refined_generalization_analysis_for_extreme_multi-class_supervised_contrastive/)  
 
 ## TL;DR
 This paper improves the sample complexity upper bound for supervised contrastive learning (where tuples are constructed from a finite labeled data pool). By employing two distinct U-statistic estimators, it achieves a breakthrough from bounds dependent on the minimum class probability to bounds that depend only on the number of classes or the sample scale in extreme multi-class scenarios.

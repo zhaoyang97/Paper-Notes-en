@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7779c138fca2a832
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/comfyui-copilot_an_intelligent_assistant_for_automated_workflow_development/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/comfyui-copilot_an_intelligent_assistant_for_automated_workflow_development/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComfyUI-Copilot: An Intelligent Assistant for Automated Workflow Development
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05010](https://arxiv.org/abs/2506.05010)  
 **Code**: [https://github.com/AIDC-AI/ComfyUI-Copilot](https://github.com/AIDC-AI/ComfyUI-Copilot)  
 **Area**: Others  
-**Keywords**: ComfyUI, Multi-Agent Framework, Workflow Generation, LLM Agent, AIGC
+**Keywords**: ComfyUI, Multi-Agent Framework, Workflow Generation, LLM Agent, AIGC  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/comfyui-copilot_an_intelligent_assistant_for_automated_workflow_development/](https://en.papernotes.org/ACL2025/llm_nlp/comfyui-copilot_an_intelligent_assistant_for_automated_workflow_development/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63c0f7af6861cae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-GEN: Automatic Distractor Generation and Evaluation for Reliable Assessment of Generative Models
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2504.13439](https://arxiv.org/abs/2504.13439)  
 **Code**: [GitHub](https://github.com/emorynlp/D-Gen)  
 **Area**: Image Generation  
-**Keywords**: distractor generation, multiple-choice evaluation, LLM benchmark, ranking alignment, entropy analysis
+**Keywords**: distractor generation, multiple-choice evaluation, LLM benchmark, ranking alignment, entropy analysis  
+**Web**: [https://en.papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/](https://en.papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/)  
 
 ## TL;DR
 Proposes D-GEN—the first open-source distractor generation model (fine-tuned LLaMA, 8B/70B) that automatically converts open-ended evaluation questions into multiple-choice formats, paired with two evaluation methods (ranking alignment and entropy analysis) to verify distractor quality, maintaining model ranking consistency with Spearman's ρ=0.99 on MMLU.

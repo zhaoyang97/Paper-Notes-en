@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccb29ee940a91f11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEAR: Dissecting Embodied Abilities in Multimodal Language Models through Skill-level Evaluation and Diagnosis
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.08759](https://arxiv.org/abs/2510.08759)  
 **Code**: https://bear-official66.github.io/ (Available, project homepage + evaluation data)  
 **Area**: Multimodal VLM / Embodied Intelligence / Evaluation Benchmark  
-**Keywords**: Embodied evaluation, MLLM diagnosis, Skill-level evaluation, Tool-augmented Agent, Long-horizon tasks
+**Keywords**: Embodied evaluation, MLLM diagnosis, Skill-level evaluation, Tool-augmented Agent, Long-horizon tasks  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/](https://en.papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/)  
 
 ## TL;DR
 BEAR decomposes embodied tasks into 14 atomic skills and constructs 4,469 interleaved image-video-text VQA pairs. By performing horizontal and vertical skill-level diagnosis on 20 MLLMs, it discovers that perception (rather than reasoning) is the primary bottleneck. Consequently, BEAR-Agent is developed using external visual/spatial tools—such as GroundingDINO, 3D scene graphs, and trajectory visualization—improving GPT-5 performance by 17.5% relative to the baseline and increasing real-robot grasping success by 20.17%.

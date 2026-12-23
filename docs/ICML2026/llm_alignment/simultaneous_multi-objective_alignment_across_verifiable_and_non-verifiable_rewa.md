@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 202b043f1143e011
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards
 
 **Conference**: ICML2026  
 **arXiv**: [2510.01167](https://arxiv.org/abs/2510.01167)  
 **Code**: https://github.com/pearls-lab/multiobj-align  
 **Area**: Alignment RLHF  
-**Keywords**: Multi-objective alignment, Multi-Action-Head DPO, PRM-guided decoding, Process Reward Model, Verifiable/Non-verifiable rewards
+**Keywords**: Multi-objective alignment, Multi-Action-Head DPO, PRM-guided decoding, Process Reward Model, Verifiable/Non-verifiable rewards  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/](https://en.papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/)  
 
 ## TL;DR
 MAHALO integrates "standardized PRM training + Multi-Action-Head DPO + PRM-guided decoding with KV-cache continuation" into a unified framework. This allows a single LLM to be simultaneously aligned across three categories: mathematics (verifiable), human values (non-verifiable), and Socratic tutoring (interactive), while enabling smooth preference switching during inference through head weights and PRM selection.

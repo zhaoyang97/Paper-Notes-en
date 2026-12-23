@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 29ffb9268719fe5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParalESN: Enabling Parallel Information Processing in Reservoir Computing
 
 **Conference**: ICML2026  
 **arXiv**: [2601.22296](https://arxiv.org/abs/2601.22296)  
 **Code**: https://github.com/nennomp/paralesn (Available)  
 **Area**: Sequence Modeling / Reservoir Computing / State Space Models  
-**Keywords**: Echo State Network, Linear Recurrence, Parallel Scan, Diagonal Complex Matrix, Fading Memory
+**Keywords**: Echo State Network, Linear Recurrence, Parallel Scan, Diagonal Complex Matrix, Fading Memory  
+**Web**: [https://en.papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/](https://en.papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/)  
 
 ## TL;DR
 ParalESN injects LRU-style complex diagonal linear recurrences into the "untrained reservoir" of Echo State Networks, allowing traditional RC to achieve temporal parallelization and scale to $10^5$ dimensions while strictly maintaining the Echo State Property and universal approximation properties of fading memory filters.

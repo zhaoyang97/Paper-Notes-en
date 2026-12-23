@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44a37ce956a75d98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision Language Models Cannot Reason About Physical Transformations
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.07109](https://arxiv.org/abs/2603.07109)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Physical Understanding / Visual Reasoning  
-**Keywords**: Vision Language Models, Physical Reasoning, Invariance, Conservation, Benchmark
+**Keywords**: Vision Language Models, Physical Reasoning, Invariance, Conservation, Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/](https://en.papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/)  
 
 ## TL;DR
 By introducing the ConservationBench benchmark, this paper reveals that while 112 VLMs claim powerful perception and reasoning capabilities, they systematically fail to judge conservation in physical transformations (e.g., constant liquid volume after pouring), relying on textual priors rather than genuine visual understanding.

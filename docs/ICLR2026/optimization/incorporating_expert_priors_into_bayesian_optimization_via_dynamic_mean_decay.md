@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 1459fa10b2c2b363
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incorporating Expert Priors into Bayesian Optimization via Dynamic Mean Decay
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/quchongqi/DynMeanBO](https://github.com/quchongqi/DynMeanBO)  
 **Area**: Bayesian Optimization / Black-box Optimization / Probabilistic Methods  
 **Keywords**: Bayesian Optimization, Expert Prior, Gaussian Process, Mean Function, Dynamic Decay, Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/](https://en.papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/)  
 
 ## TL;DR
 The proposed framework, DynMeanBO, directly incorporates expert priors (distribution of the optimum $\pi(x)$) into the **mean function** of a Gaussian Process, utilizing a weight that decays over iterations to prioritize the prior early and phase it out later. This results in a prior-informed Bayesian Optimization framework that is compatible with any acquisition function, incurs nearly zero additional overhead, and remains robust to poor priors.

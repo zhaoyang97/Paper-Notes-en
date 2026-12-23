@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fb3e4737dae104c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/omniarch_building_foundation_model_for_scientific_computing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/omniarch_building_foundation_model_for_scientific_computing/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniArch: Building Foundation Model For Scientific Computing
 
 **Conference**: ICML 2025  
 **arXiv**: [2402.16014](https://arxiv.org/abs/2402.16014)  
 **Code**: [https://openi.pcl.ac.cn/cty315/OmniArch](https://openi.pcl.ac.cn/cty315/OmniArch)  
 **Area**: Scientific Computing  
-**Keywords**: foundation model, PDE Solver, Fourier Neural Operator, Multi-scale, Physics-Informed
+**Keywords**: foundation model, PDE Solver, Fourier Neural Operator, Multi-scale, Physics-Informed  
+**Web**: [https://en.papernotes.org/ICML2025/physics/omniarch_building_foundation_model_for_scientific_computing/](https://en.papernotes.org/ICML2025/physics/omniarch_building_foundation_model_for_scientific_computing/)  
 
 ## TL;DR
 OmniArch is the first scientific computing foundation model uniformly pre-trained on 1D-2D-3D PDEs. It addresses multi-scale challenges via a Fourier encoder-decoder, handles multi-physical quantity couplings using a Temporal Mask mechanism, and aligns physical priors with a PDE-Aligner, achieving SOTA performance on 11 families of PDEs in PDEBench.

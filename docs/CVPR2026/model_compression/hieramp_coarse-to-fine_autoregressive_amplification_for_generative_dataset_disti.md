@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e643f0f4409fd3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/hieramp_coarse-to-fine_autoregressive_amplification_for_generative_dataset_disti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/hieramp_coarse-to-fine_autoregressive_amplification_for_generative_dataset_disti/) for clean math rendering, diagrams, and cross-venue search.
+
 # HierAmp: Coarse-to-Fine Autoregressive Amplification for Generative Dataset Distillation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.06932](https://arxiv.org/abs/2603.06932)  
 **Code**: [Oshikaka/HIERAMP](https://github.com/Oshikaka/HIERAMP)  
 **Area**: Model Compression / Dataset Distillation  
-**Keywords**: Dataset Distillation, Visual Autoregressive Models, Hierarchical Semantic Amplification, Coarse-to-fine generation, codebook token diversity
+**Keywords**: Dataset Distillation, Visual Autoregressive Models, Hierarchical Semantic Amplification, Coarse-to-fine generation, codebook token diversity  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/hieramp_coarse-to-fine_autoregressive_amplification_for_generative_dataset_disti/](https://en.papernotes.org/CVPR2026/model_compression/hieramp_coarse-to-fine_autoregressive_amplification_for_generative_dataset_disti/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdc707ef045e79a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/pb4u-gnet_resolution-adaptive_garment_simulation_via_propagation-before-update_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/pb4u-gnet_resolution-adaptive_garment_simulation_via_propagation-before-update_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pb4U-GNet: Resolution-Adaptive Garment Simulation via Propagation-before-Update Graph Network
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.15110](https://arxiv.org/abs/2601.15110)  
 **Code**: [github.com/adam-lau709/PB4U-GNet](https://github.com/adam-lau709/PB4U-GNet)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Garment Simulation, Graph Neural Networks, Cross-Resolution Generalization, Message Propagation, Resolution Adaptivity
+**Keywords**: Garment Simulation, Graph Neural Networks, Cross-Resolution Generalization, Message Propagation, Resolution Adaptivity  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/pb4u-gnet_resolution-adaptive_garment_simulation_via_propagation-before-update_g/](https://en.papernotes.org/AAAI2026/physics/pb4u-gnet_resolution-adaptive_garment_simulation_via_propagation-before-update_g/)  
 
 ## TL;DR
 

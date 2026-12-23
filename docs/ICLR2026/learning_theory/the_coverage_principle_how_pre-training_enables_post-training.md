@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: cbf4f0b9640bb9a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Coverage Principle: How Pre-Training Enables Post-Training
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AUXvYQlQLZ](https://openreview.net/forum?id=AUXvYQlQLZ)  
 **Code**: Provided in supplementary material (including reproduction scripts for Figure 1/2)  
 **Area**: Learning Theory / Pre-training / Test-time Scaling  
-**Keywords**: coverage profile, next-token prediction, maximum likelihood, Best-of-N, generalization analysis
+**Keywords**: coverage profile, next-token prediction, maximum likelihood, Best-of-N, generalization analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/](https://en.papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/)  
 
 ## TL;DR
 This paper theoretically answers "what pre-training actually leaves for post-training (RL / test-time scaling)"—the answer is not cross-entropy, but a quantity called **coverage profile**. The authors prove that next-token prediction **implicitly** optimizes coverage, and that coverage generalizes faster than cross-entropy without being hindered by sequence length, thereby explaining the anomaly of "why models with lower cross-entropy can have worse Best-of-N performance."

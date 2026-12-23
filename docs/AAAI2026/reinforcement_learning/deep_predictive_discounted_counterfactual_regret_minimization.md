@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1928cb92b8fddc8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/deep_predictive_discounted_counterfactual_regret_minimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/deep_predictive_discounted_counterfactual_regret_minimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep (Predictive) Discounted Counterfactual Regret Minimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08174](https://arxiv.org/abs/2511.08174)  
 **Code**: [rpSebastian/DeepPDCFR](https://github.com/rpSebastian/DeepPDCFR)  
 **Area**: Reinforcement Learning
-**Keywords**: Counterfactual Regret Minimization, Imperfect Information Games, Nash Equilibrium, Neural Network Approximation, Variance Reduction
+**Keywords**: Counterfactual Regret Minimization, Imperfect Information Games, Nash Equilibrium, Neural Network Approximation, Variance Reduction  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/deep_predictive_discounted_counterfactual_regret_minimization/](https://en.papernotes.org/AAAI2026/reinforcement_learning/deep_predictive_discounted_counterfactual_regret_minimization/)  
 
 ## TL;DR
 

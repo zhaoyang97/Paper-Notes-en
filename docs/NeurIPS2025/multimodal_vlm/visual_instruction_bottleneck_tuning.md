@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1cc231cb1e6e97b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/visual_instruction_bottleneck_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/visual_instruction_bottleneck_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Instruction Bottleneck Tuning
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 1cc231cb1e6e97b3
 **Authors**: Changdae Oh, Jiatong Li, Shawn Im, Sharon Li (University of Wisconsin–Madison)
 **Code**: [deeplearning-wisc/vittle](https://github.com/deeplearning-wisc/vittle)  
 **Area**: Multimodal VLM
-**Keywords**: Information Bottleneck, Multimodal Large Language Models, Distribution Shift Robustness, Instruction Tuning, Representation Learning
+**Keywords**: Information Bottleneck, Multimodal Large Language Models, Distribution Shift Robustness, Instruction Tuning, Representation Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/visual_instruction_bottleneck_tuning/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/visual_instruction_bottleneck_tuning/)  
 
 ## TL;DR
 

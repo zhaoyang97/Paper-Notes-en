@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 170668256f738ca5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Referring Atomic Video Action Recognition
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.01872](https://arxiv.org/abs/2407.01872)  
 **Code**: [https://ravar-dataset.github.io/](https://ravar-dataset.github.io/)  
 **Area**: Video Understanding / Human Understanding  
-**Keywords**: atomic action recognition, referring expression, multi-stream fusion, agent attention, video understanding
+**Keywords**: atomic action recognition, referring expression, multi-stream fusion, agent attention, video understanding  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/](https://en.papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/)  
 
 ## TL;DR
 This paper proposes a new task, "Referring Atomic Video Action Recognition" (RAVAR), and the RefAVA dataset (containing 36,630 instances). It also introduces RefAtomNet, which fuses visual, textual, and location-semantic tri-stream tokens through cross-stream agent attention, improving mAP by 3.85%/3.17% over the best baseline BLIPv2.

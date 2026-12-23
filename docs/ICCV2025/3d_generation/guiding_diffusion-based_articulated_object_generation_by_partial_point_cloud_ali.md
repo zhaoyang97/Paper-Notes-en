@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 719852837ee31f4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/guiding_diffusion-based_articulated_object_generation_by_partial_point_cloud_ali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/guiding_diffusion-based_articulated_object_generation_by_partial_point_cloud_ali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guiding Diffusion-Based Articulated Object Generation by Partial Point Cloud Alignment and Physical Plausibility Constraints
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00558](https://arxiv.org/abs/2508.00558)  
 **Code**: Not released  
 **Area**: 3D Generation & Editing  
-**Keywords**: Articulated object generation, diffusion models, point cloud alignment, physical constraints, SDF
+**Keywords**: Articulated object generation, diffusion models, point cloud alignment, physical constraints, SDF  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/guiding_diffusion-based_articulated_object_generation_by_partial_point_cloud_ali/](https://en.papernotes.org/ICCV2025/3d_generation/guiding_diffusion-based_articulated_object_generation_by_partial_point_cloud_ali/)  
 
 ## TL;DR
 

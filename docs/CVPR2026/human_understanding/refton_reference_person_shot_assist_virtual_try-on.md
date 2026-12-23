@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 229a1bc2c8f2e179
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefTon: Reference Person Shot Assist Virtual Try-on
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.00956](https://arxiv.org/abs/2511.00956)  
 **Code**: [https://github.com/360CVGroup/RefTon](https://github.com/360CVGroup/RefTon)  
 **Area**: Human Understanding  
-**Keywords**: Virtual try-on, reference image guidance, Flux-Kontext, mask-free try-on, diffusion models
+**Keywords**: Virtual try-on, reference image guidance, Flux-Kontext, mask-free try-on, diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/](https://en.papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/)  
 
 ## TL;DR
 This paper proposes RefTon, a human-to-human virtual try-on framework based on Flux-Kontext. It introduces additional reference images (photos of others wearing the target garment) to provide more accurate clothing details. Through a two-stage training strategy and a rescaled position indexing mechanism, it achieves end-to-end try-on without auxiliary conditions (e.g., DensePose, segmentation masks), reaching SOTA performance on VITON-HD and DressCode.

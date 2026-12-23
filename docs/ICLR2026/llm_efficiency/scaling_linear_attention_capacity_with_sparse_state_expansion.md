@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0ed732616f0325bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Linear Attention Capacity with Sparse State Expansion
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 0ed732616f0325bb
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Linear Attention / Long Context Modeling  
 **Keywords**: Linear Attention, Sparse State Expansion, Long Context Retrieval, Hybrid Architecture, Small Model Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/)  
 
 ## TL;DR
 This paper reinterprets state updates in linear attention as "information classification." Based on this, it proposes Sparse State Expansion (SSE): using row-sparse writes and partitioned expansion to significantly increase fixed state capacity, enhancing long-context retrieval and mathematical reasoning without substantially increasing the number of parameters.

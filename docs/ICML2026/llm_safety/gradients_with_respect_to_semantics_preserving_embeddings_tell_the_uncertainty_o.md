@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eead5fb220d7798c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/gradients_with_respect_to_semantics_preserving_embeddings_tell_the_uncertainty_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/gradients_with_respect_to_semantics_preserving_embeddings_tell_the_uncertainty_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemGrad: Gradients w.r.t. Semantics-Preserving Embeddings Tell LLM Uncertainty
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: eead5fb220d7798c
 **Code**: https://github.com/mingdali6717/SemGrad (Available)  
 **Area**: Safety  
 **Keywords**: Free-form generation UQ, Semantic Gradient, Semantics Preserving Score (SPS), Single forward+backward, Multiple valid answers  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/gradients_with_respect_to_semantics_preserving_embeddings_tell_the_uncertainty_o/](https://en.papernotes.org/ICML2026/llm_safety/gradients_with_respect_to_semantics_preserving_embeddings_tell_the_uncertainty_o/)  
 
 ## TL;DR
 SemGrad applies gradient-based uncertainty quantification to LLM free-form generation for the first time. By using the Semantics Preserving Score (SPS) to identify hidden states that encode input semantics, the method uses the gradient norm of the log-likelihood with respect to these states as a measure of LLM confidence. Without sampling and requiring only a single backward pass, it outperforms 11 SOTA baselines on 3 QA datasets, notably exceeding SAR by 3.27 AUROC on TruthfulQA, which contains multiple valid answers.

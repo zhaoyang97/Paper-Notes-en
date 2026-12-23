@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: 4f01f5d9a470fdc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracing Error Propagation in Reasoning Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1559/)  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Language Models, Error Propagation, Hidden State Probing, Counterfactual Resampling, Prefix Resampling
+**Keywords**: Reasoning Language Models, Error Propagation, Hidden State Probing, Counterfactual Resampling, Prefix Resampling  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/](https://en.papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/)  
 
 ## TL;DR
 This paper investigates the latent dynamics of error propagation in reasoning language models (RLMs), demonstrating that step errors diffuse into local neighboring states, final-step representations distinctly separate recoverable from unrecoverable failures, and the original persistent error can be retrospectively decoded from final states to guide token-efficient prefix resampling.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d76876ec6cb62f7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/) for clean math rendering, diagrams, and cross-venue search.
+
 # CASteer: Cross-Attention Steering for Controllable Concept Erasure
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6D5Odqol1B](https://openreview.net/forum?id=6D5Odqol1B)  
 **Code**: https://github.com/Atmyre/CASteer  
 **Area**: Diffusion Models / AI Safety  
-**Keywords**: Concept Erasure, Diffusion Models, Steering Vectors, Cross-Attention, Training-free
+**Keywords**: Concept Erasure, Diffusion Models, Steering Vectors, Cross-Attention, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/](https://en.papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/)  
 
 ## TL;DR
 CASteer is a **training-free** framework for concept erasure in diffusion models. It pre-calculates "steering vectors" in the cross-attention layers for each concept using paired positive/negative prompts. During inference, it dynamically subtracts this direction based on the projection size of the current activation onto the vector. This allows for precise erasure (of nudity, violence, specific characters/styles) only on patches where the concept truly appears, while leaving other content nearly untouched, outperforming all training-based SOTA methods on multiple benchmarks.

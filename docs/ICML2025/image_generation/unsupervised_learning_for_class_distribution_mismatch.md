@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81513ad51671e69c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/unsupervised_learning_for_class_distribution_mismatch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/unsupervised_learning_for_class_distribution_mismatch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Learning for Class Distribution Mismatch (UCDM)
 
 **Conference**: ICML2025  
 **arXiv**: [2505.06948](https://arxiv.org/abs/2505.06948)  
 **Code**: To be confirmed  
 **Area**: Distribution Shift  
-**Keywords**: Class Distribution Mismatch, Unsupervised Learning, Diffusion Models, Pseudo-labeling, Open-Set Recognition
+**Keywords**: Class Distribution Mismatch, Unsupervised Learning, Diffusion Models, Pseudo-labeling, Open-Set Recognition  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/unsupervised_learning_for_class_distribution_mismatch/](https://en.papernotes.org/ICML2025/image_generation/unsupervised_learning_for_class_distribution_mismatch/)  
 
 ## TL;DR
 

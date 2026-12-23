@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be53929c84bd2023
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/gaussmarker_robust_dual-domain_watermark_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/gaussmarker_robust_dual-domain_watermark_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussMarker: Robust Dual-Domain Watermark for Diffusion Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.11444](https://arxiv.org/abs/2506.11444)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: diffusion model watermark, dual-domain, Gaussian noise restorer, tuning-free, robustness
+**Keywords**: diffusion model watermark, dual-domain, Gaussian noise restorer, tuning-free, robustness  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/gaussmarker_robust_dual-domain_watermark_for_diffusion_models/](https://en.papernotes.org/ICML2025/image_generation/gaussmarker_robust_dual-domain_watermark_for_diffusion_models/)  
 
 ## TL;DR
 

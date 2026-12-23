@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cb6801e73ed9a08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Layer Relevance in Large Language Models Beyond Cosine Similarity
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mRLnS8jQWt](https://openreview.net/forum?id=mRLnS8jQWt)  
 **Code**: TBD  
 **Area**: Interpretability / Mechanistic Interpretability / LLM Layer Importance / Structured Pruning  
-**Keywords**: Layer Importance, Cosine Similarity, Mechanistic Interpretability, Snowball Effect, Accuracy-Driven Pruning
+**Keywords**: Layer Importance, Cosine Similarity, Mechanistic Interpretability, Snowball Effect, Accuracy-Driven Pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/](https://en.papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/)  
 
 ## TL;DR
 This paper demonstrates both theoretically and experimentally that "cosine similarity" is not a reliable proxy for measuring the importance of Transformer layers—a layer can have extremely low cosine similarity yet be critical to model performance. The authors advocate for using the "actual drop in model accuracy after removing the layer" as a more faithful measure of layer relevance. This approach revises several interpretability conclusions previously based on cosine similarity and yields superior structured pruning results.

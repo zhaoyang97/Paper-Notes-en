@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ac37195755aff61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Life to Learn: Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UQ36IrVCw2](https://openreview.net/forum?id=UQ36IrVCw2)  
 **Code**: https://onelife-worldmodel.github.io  
 **Area**: Reinforcement Learning / World Models / Program Synthesis  
-**Keywords**: Symbolic World Models, Probabilistic Programs, Single-episode Exploration, Credit Assignment, Crafter
+**Keywords**: Symbolic World Models, Probabilistic Programs, Single-episode Exploration, Credit Assignment, Crafter  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/](https://en.papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/)  
 
 ## TL;DR
 This paper proposes ONELIFE, which enables an agent to run a single unguided episode in a complex, dangerous, and stochastic open world and infer the environment's transition dynamics $p(s_{t+1}\mid s_t,a_t)$ as a set of executable probabilistic "law" programs from observations alone. By utilizing a "precondition-effect" structure to construct on-demand dynamic computation graphs, the method backpropagates gradients only to truly relevant laws, outperforming the strong baseline PoE-World in 16 out of 23 mechanisms in Crafter-OO.

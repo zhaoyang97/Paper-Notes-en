@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6420e526153af4df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPart: Part-Level 3D Generation with Unified 3D Geom-Seg Latents
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_UniPart_Part-Level_3D_Generation_with_Unified_3D_Geom-Seg_Latents_CVPR_2026_paper.html)  
 **Code**: Not publicly available  
 **Area**: 3D Generation & Editing  
-**Keywords**: Part-level 3D generation, joint geometry-segmentation latent space, VecSet, dual-space diffusion, implicit segmentation
+**Keywords**: Part-level 3D generation, joint geometry-segmentation latent space, VecSet, dual-space diffusion, implicit segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/](https://en.papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/)  
 
 ## TL;DR
 UniPart proposes Geom-Seg VecSet—a representation that unifies global geometry and part segmentation into the same latent space. Based on this, a two-stage implicit diffusion framework is proposed: the first stage jointly generates global geometry and part latent segmentations, while the second stage generates high-fidelity meshes part-by-part using dual-space diffusion ("Global Coordinate Space + Normalized Canonical Space"). This approach outperforms existing methods like X-Part and OmniPart in both part geometry quality and segmentation controllability.

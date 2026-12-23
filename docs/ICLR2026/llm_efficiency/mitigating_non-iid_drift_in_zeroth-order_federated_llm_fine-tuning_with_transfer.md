@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 85f77867e6d2b84b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/mitigating_non-iid_drift_in_zeroth-order_federated_llm_fine-tuning_with_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/mitigating_non-iid_drift_in_zeroth-order_federated_llm_fine-tuning_with_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Non-IID Drift in Zeroth-Order Federated LLM Fine-Tuning with Transferable Sparsity
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 85f77867e6d2b84b
 **Code**: To be confirmed  
 **Area**: Efficient LLM Fine-Tuning / Federated Learning / Zeroth-Order Optimization  
 **Keywords**: Federated Learning, Zeroth-Order Optimization, Sparse Fine-Tuning, Non-IID, LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/mitigating_non-iid_drift_in_zeroth-order_federated_llm_fine-tuning_with_transfer/](https://en.papernotes.org/ICLR2026/llm_efficiency/mitigating_non-iid_drift_in_zeroth-order_federated_llm_fine-tuning_with_transfer/)  
 
 ## TL;DR
 The paper proposes MEERKAT—a sparse zeroth-order federated fine-tuning method that updates only 0.1% of pre-trained sensitive parameters. It suppresses Non-IID drift through "extreme sparsity + high-frequency synchronization." Based on traceable virtual paths, the GradIP phenomenon is discovered, enabling MEERKAT-VP to identify and early-stop extreme Non-IID clients to improve global model quality.

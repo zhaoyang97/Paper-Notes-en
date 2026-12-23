@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e918a3df349d193
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/safer-clip_mitigating_nsfw_content_in_vision-language_models_while_preserving_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/safer-clip_mitigating_nsfw_content_in_vision-language_models_while_preserving_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeR-CLIP: Mitigating NSFW Content in Vision-Language Models While Preserving Pre-Trained Knowledge
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.16743](https://arxiv.org/abs/2511.16743)  
 **Code**: [Project Page](https://adeelyousaf.github.io/SC-Project-Page/)  
 **Area**: Multimodal VLM Safety  
-**Keywords**: CLIP safety fine-tuning, NSFW content filtering, nearest-neighbor alignment, representation space preservation, progressive training
+**Keywords**: CLIP safety fine-tuning, NSFW content filtering, nearest-neighbor alignment, representation space preservation, progressive training  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/safer-clip_mitigating_nsfw_content_in_vision-language_models_while_preserving_pr/](https://en.papernotes.org/AAAI2026/multimodal_vlm/safer-clip_mitigating_nsfw_content_in_vision-language_models_while_preserving_pr/)  
 
 ## TL;DR
 

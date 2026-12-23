@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e179513ac11f052b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direct Preference Optimization for Primitive-Enabled Hierarchical RL: A Bilevel Approach
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: e179513ac11f052b
 **Code**: To be released  
 **Area**: Hierarchical Reinforcement Learning / Preference Optimization / Robot Control  
 **Keywords**: Hierarchical Reinforcement Learning, DPO, Bilevel Optimization, Feasible Subgoals, Sparse Rewards  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/](https://en.papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/)  
 
 ## TL;DR
 DIPPER formulates goal-conditioned hierarchical reinforcement learning (HRL) as a bilevel optimization problem. It trains the high-level subgoal policy using DPO with primitive regularization based on the low-level value function. This simultaneously mitigates non-stationarity caused by low-level policy evolution and the generation of unreachable subgoals by the high-level policy. It significantly outperforms various HRL, DPO, and flat RL baselines on sparse-reward robot navigation and manipulation tasks.

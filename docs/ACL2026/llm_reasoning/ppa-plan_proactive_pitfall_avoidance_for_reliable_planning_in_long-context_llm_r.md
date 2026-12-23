@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdcedf4c37ba7ecc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # PPA-Plan: Proactive Pitfall Avoidance for Reliable Planning in Long-Context LLM Reasoning
 
 **Conference**: ACL2026  
 **arXiv**: [2601.11908](https://arxiv.org/abs/2601.11908)  
 **Code**: Public repository address not provided in the paper cache  
 **Area**: LLM Efficiency  
-**Keywords**: Long-context reasoning, plan generation, negative constraints, proactive pitfall avoidance, Plan-and-Execute
+**Keywords**: Long-context reasoning, plan generation, negative constraints, proactive pitfall avoidance, Plan-and-Execute  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/](https://en.papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/)  
 
 ## TL;DR
 PPA-Plan predicts potential logical pitfalls before generating reasoning plans for long contexts and converts these pitfalls into negative constraints to guide the planner. This allows LLMs to avoid superficial keyword matching and incorrect assumption paths, improving accuracy and NLI scores while significantly reducing plan execution failure rates across multiple long-context QA datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28490bdc8e007e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Scene Graph Generation via Sample-Level Bias Prediction
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.19259](https://arxiv.org/abs/2407.19259)  
 **Code**: [Zhuzi24/SBG](https://github.com/Zhuzi24/SBG)  
 **Area**: Graph Learning  
-**Keywords**: Scene Graph Generation, Long-Tailed Distribution, Bias Correction, GAN, Fine-Grained Relationships
+**Keywords**: Scene Graph Generation, Long-Tailed Distribution, Bias Correction, GAN, Fine-Grained Relationships  
+**Web**: [https://en.papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/](https://en.papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/)  
 
 ## TL;DR
 

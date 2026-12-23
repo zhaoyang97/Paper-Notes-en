@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 55bee7dec6354765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosted Trees on a Diet: Compact Models for Resource-Constrained Devices
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 55bee7dec6354765
 **Code**: [https://github.com/TinyAIoT/LightGBM-ToaD](https://github.com/TinyAIoT/LightGBM-ToaD)  
 **Area**: Model Compression / TinyML / Gradient Boosted Decision Trees  
 **Keywords**: Gradient Boosted Decision Trees, GBDT, Model Compression, TinyML, IoT, LightGBM, Feature Reuse, Bit-level Encoding  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/](https://en.papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/)  
 
 ## TL;DR
 ToaD (Trees on a Diet) introduces regularization terms during GBDT training that encourage "feature and threshold reuse." Combined with a pointer-less, bit-coded memory layout featuring globally shared thresholds and leaf values, it compresses LightGBM models by 4–16 times without accuracy loss, allowing boosted trees to fit within KB-level microcontrollers.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51a74ae66bd4fb4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/order-level_attention_similarity_across_language_models_a_latent_commonality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/order-level_attention_similarity_across_language_models_a_latent_commonality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Order-Level Attention Similarity Across Language Models: A Latent Commonality
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05064](https://arxiv.org/abs/2511.05064)  
 **Code**: [Available](https://github.com/jinglin-liang/OLAS)  
 **Area**: Model Analysis & Compression
-**Keywords**: Attention Mechanism, Language Model Similarity, Cross-Model Transfer, Syntactic Knowledge, Training-Free Adapter
+**Keywords**: Attention Mechanism, Language Model Similarity, Cross-Model Transfer, Syntactic Knowledge, Training-Free Adapter  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/order-level_attention_similarity_across_language_models_a_latent_commonality/](https://en.papernotes.org/NeurIPS2025/model_compression/order-level_attention_similarity_across_language_models_a_latent_commonality/)  
 
 ## TL;DR
 

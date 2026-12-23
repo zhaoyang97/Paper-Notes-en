@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 314c7e3709139a69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/leveraging_bev_paradigm_for_ground-to-aerial_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/leveraging_bev_paradigm_for_ground-to-aerial_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkyDiffusion: Leveraging BEV Paradigm for Ground-to-Aerial Image Synthesis
 
 **Conference**: ICCV 2025  
 **arXiv**: [2408.01812](https://arxiv.org/abs/2408.01812)  
 **Code**: [https://opendatalab.github.io/skydiffusion/](https://opendatalab.github.io/skydiffusion/)  
 **Area**: Autonomous Driving  
-**Keywords**: Cross-view image synthesis, Bird's-eye view transformation, Diffusion models, Ground-to-aerial generation, Street view to satellite imagery
+**Keywords**: Cross-view image synthesis, Bird's-eye view transformation, Diffusion models, Ground-to-aerial generation, Street view to satellite imagery  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/leveraging_bev_paradigm_for_ground-to-aerial_image_synthesis/](https://en.papernotes.org/ICCV2025/autonomous_driving/leveraging_bev_paradigm_for_ground-to-aerial_image_synthesis/)  
 
 ## TL;DR
 

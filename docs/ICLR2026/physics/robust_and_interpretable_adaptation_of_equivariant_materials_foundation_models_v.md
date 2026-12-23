@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4120fd7fcc75fda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust and Interpretable Adaptation of Equivariant Materials Foundation Models via Sparsity-promoting Fine-tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=moBqB1CUym](https://openreview.net/forum?id=moBqB1CUym)  
 **Code**: Available in Supplementary Materials  
 **Area**: Materials Foundation Models / Equivariant Graph Neural Networks / Parameter-Efficient Fine-Tuning / Interpretability  
-**Keywords**: Machine Learning Interatomic Potentials, E(3) Equivariance, Sparse Fine-tuning, STR, Magnetic Prediction
+**Keywords**: Machine Learning Interatomic Potentials, E(3) Equivariance, Sparse Fine-tuning, STR, Magnetic Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/](https://en.papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/)  
 
 ## TL;DR
 This paper proposes a **sparsity-promoting fine-tuning** method that, while strictly maintaining equivariance, updates only approximately 0.5–3% of path weight parameters in Materials Foundation Models (MLIPs). It achieves or exceeds the energy/force prediction accuracy of full fine-tuning and ELoRA on molecular, crystal, and magnetic systems, while the resulting sparse update patterns provide physical interpretability (e.g., d-orbital channels are specifically modified in transition metal systems).

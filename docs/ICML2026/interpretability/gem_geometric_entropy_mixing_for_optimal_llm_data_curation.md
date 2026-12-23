@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e9c535e389b8bd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEM: Geometric Entropy Mixing for Optimal LLM Data Curation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26121](https://arxiv.org/abs/2605.26121)  
 **Code**: TBD  
 **Area**: LLM Pre-training / Data Mixing  
-**Keywords**: Data Mixing, Hyperspherical Clustering, von Mises-Fisher, MM Algorithm, Balance Regularization
+**Keywords**: Data Mixing, Hyperspherical Clustering, von Mises-Fisher, MM Algorithm, Balance Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/](https://en.papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/)  
 
 ## TL;DR
 GEM reformulates the LLM pre-training data categorization problem as a variational objective involving vMF mixtures on a hypersphere combined with balance regularization. Solved via a provably monotonic Minorize-Maximize (MM) algorithm and distilled into a FastText classifier via a Teacher-Student setup, GEM achieves an average improvement of approximately 1.2% across DoReMi, Perf, and RegMix frameworks on 1.1B models.

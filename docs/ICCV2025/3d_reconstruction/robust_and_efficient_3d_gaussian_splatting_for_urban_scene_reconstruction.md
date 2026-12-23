@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bb3d461dd04a5b83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/robust_and_efficient_3d_gaussian_splatting_for_urban_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/robust_and_efficient_3d_gaussian_splatting_for_urban_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust and Efficient 3D Gaussian Splatting for Urban Scene Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23006](https://arxiv.org/abs/2507.23006)  
 **Code**: [https://yzslab.github.io/REUrbanGS](https://yzslab.github.io/REUrbanGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3DGS, urban scene reconstruction, LOD strategy, appearance transformation, partitioned training, real-time rendering
+**Keywords**: 3DGS, urban scene reconstruction, LOD strategy, appearance transformation, partitioned training, real-time rendering  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/robust_and_efficient_3d_gaussian_splatting_for_urban_scene_reconstruction/](https://en.papernotes.org/ICCV2025/3d_reconstruction/robust_and_efficient_3d_gaussian_splatting_for_urban_scene_reconstruction/)  
 
 ## TL;DR
 This paper proposes a robust and efficient 3DGS reconstruction framework for city-scale scenes. Through a visibility-based partitioning strategy, controllable LOD generation, a fine-grained appearance transformation module, and multiple regularization techniques, the framework achieves high-quality reconstruction and real-time rendering on urban data with large appearance variations and transient objects.

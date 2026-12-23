@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94ce28fab1def726
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/factorized_learning_for_temporally_grounded_video-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/factorized_learning_for_temporally_grounded_video-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factorized Learning for Temporally Grounded Video-Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2512.24097](https://arxiv.org/abs/2512.24097)  
 **Code**: [https://github.com/nusnlp/d2vlm](https://github.com/nusnlp/d2vlm)  
 **Area**: Video Understanding
-**Keywords**: video-language model, temporal grounding, preference optimization, evidence token, factorized learning
+**Keywords**: video-language model, temporal grounding, preference optimization, evidence token, factorized learning  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/factorized_learning_for_temporally_grounded_video-language_models/](https://en.papernotes.org/ICCV2025/video_understanding/factorized_learning_for_temporally_grounded_video-language_models/)  
 
 ## TL;DR
 

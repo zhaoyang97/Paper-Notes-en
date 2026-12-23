@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0163f34d0d38b4f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/laof_robust_latent_action_learning_with_optical_flow_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/laof_robust_latent_action_learning_with_optical_flow_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # LAOF: Robust Latent Action Learning with Optical Flow Constraints
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.16407](https://arxiv.org/abs/2511.16407)  
 **Code**: [GitHub](https://github.com/XizoB/LAOF)  
 **Area**: Video Understanding  
-**Keywords**: Latent action learning, optical flow constraints, embodied AI, imitation learning, video pre-training
+**Keywords**: Latent action learning, optical flow constraints, embodied AI, imitation learning, video pre-training  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/laof_robust_latent_action_learning_with_optical_flow_constraints/](https://en.papernotes.org/CVPR2026/video_understanding/laof_robust_latent_action_learning_with_optical_flow_constraints/)  
 
 ## TL;DR
 

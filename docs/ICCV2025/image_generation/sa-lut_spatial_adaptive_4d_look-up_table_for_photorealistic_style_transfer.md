@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b5ce5bbbf33593a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # SA-LUT: Spatial Adaptive 4D Look-Up Table for Photorealistic Style Transfer
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.13465](https://arxiv.org/abs/2506.13465)  
 **Code**: [https://github.com/Ry3nG/SA-LUT](https://github.com/Ry3nG/SA-LUT)  
 **Area**: Image Generation / Style Transfer
-**Keywords**: Photorealistic Style Transfer, 4D LUT, Spatial Adaptivity, Context Map, Real-Time Color Grading
+**Keywords**: Photorealistic Style Transfer, 4D LUT, Spatial Adaptivity, Context Map, Real-Time Color Grading  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/](https://en.papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/)  
 
 ## TL;DR
 

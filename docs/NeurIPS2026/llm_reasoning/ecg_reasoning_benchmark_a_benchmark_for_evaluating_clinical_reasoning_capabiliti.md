@@ -13,13 +13,17 @@ tags:
   - "Multi-Turn Verification Loop"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECG-Reasoning-Benchmark: A Benchmark for Evaluating Clinical Reasoning Capabilities in ECG Interpretation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.14326](https://arxiv.org/abs/2603.14326)  
 **Code**: [https://github.com/Jwoo5/ecg-reasoning-benchmark](https://github.com/Jwoo5/ecg-reasoning-benchmark)  
 **Area**: Reasoning  
-**Keywords**: Multimodal Large Language Models, ECG Interpretation, Clinical Reasoning Benchmark, Visual Signal Grounding, Multi-Turn Verification Loop
+**Keywords**: Multimodal Large Language Models, ECG Interpretation, Clinical Reasoning Benchmark, Visual Signal Grounding, Multi-Turn Verification Loop  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/)  
 
 ## TL;DR
 Addressing the hallucination and superficial pattern-matching flaws of Multimodal LLMs in electrocardiogram interpretation, this work introduces ECG-Reasoning-Benchmark—a multi-turn evaluation framework with over 6,400 samples across 17 core diagnoses—demonstrating that leading models achieve near-zero completion rates (<6%) in executing complete clinical deduction chains grounded in raw signals.

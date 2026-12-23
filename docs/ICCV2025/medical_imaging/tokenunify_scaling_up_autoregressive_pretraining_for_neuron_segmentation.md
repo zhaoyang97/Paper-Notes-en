@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab5087c6898490cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/tokenunify_scaling_up_autoregressive_pretraining_for_neuron_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/tokenunify_scaling_up_autoregressive_pretraining_for_neuron_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenUnify: Scaling Up Autoregressive Pretraining for Neuron Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2405.16847](https://arxiv.org/abs/2405.16847)  
 **Code**: [https://github.com/ydchen0806/TokenUnify](https://github.com/ydchen0806/TokenUnify)  
 **Area**: Medical Imaging  
-**Keywords**: Autoregressive pretraining, neuron segmentation, electron microscopy, Mamba architecture, hierarchical predictive coding
+**Keywords**: Autoregressive pretraining, neuron segmentation, electron microscopy, Mamba architecture, hierarchical predictive coding  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/tokenunify_scaling_up_autoregressive_pretraining_for_neuron_segmentation/](https://en.papernotes.org/ICCV2025/medical_imaging/tokenunify_scaling_up_autoregressive_pretraining_for_neuron_segmentation/)  
 
 ## TL;DR
 

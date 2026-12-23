@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 27512aa5bc5525fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/e3ad_an_emotion-aware_vision-language-action_model_for_human-centric_end-to-end_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/e3ad_an_emotion-aware_vision-language-action_model_for_human-centric_end-to-end_/) for clean math rendering, diagrams, and cross-venue search.
+
 # E3AD: An Emotion-Aware Vision-Language-Action Model for Human-Centric End-to-End Autonomous Driving
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 27512aa5bc5525fc
 **Code**: None  
 **Area**: Autonomous Driving / Vision-Language-Action  
 **Keywords**: Emotion Awareness, VLA, End-to-End Autonomous Driving, VAD Emotion Space, DPO Preference Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/e3ad_an_emotion-aware_vision-language-action_model_for_human-centric_end-to-end_/](https://en.papernotes.org/CVPR2026/autonomous_driving/e3ad_an_emotion-aware_vision-language-action_model_for_human-centric_end-to-end_/)  
 
 ## TL;DR
 E3AD integrates "passenger emotion" into the VLA framework for end-to-end autonomous driving. It extracts tone and urgency from natural language instructions using a continuous Valence-Arousal-Dominance (VAD) emotion space, incorporates dual-channel (egocentric + allocentric) spatial reasoning, and utilizes consistency-oriented three-stage training (including DPO emotion-action alignment). This enables the planned trajectory to comprehend both "what is said" and "how it is said", comprehensively outperforming SOTA models in visual grounding, emotion estimation, and trajectory planning.

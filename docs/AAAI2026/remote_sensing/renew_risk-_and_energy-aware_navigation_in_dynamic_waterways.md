@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3fb79c4e6aeb5951
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/) for clean math rendering, diagrams, and cross-venue search.
+
 # RENEW: Risk- and Energy-Aware Navigation in Dynamic Waterways
 
 **Conference**: AAAI 2026 (Oral)  
 **arXiv**: [2601.16424](https://arxiv.org/abs/2601.16424)  
 **Code**: [https://github.com/dartmouthrobotics/RENEW.git](https://github.com/dartmouthrobotics/RENEW.git)  
 **Area**: Remote Sensing  
-**Keywords**: ASV, path planning, adaptive safety constraints, homotopy classes, energy-awareness, No Go Zone
+**Keywords**: ASV, path planning, adaptive safety constraints, homotopy classes, energy-awareness, No Go Zone  
+**Web**: [https://en.papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/](https://en.papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/)  
 
 ## TL;DR
 

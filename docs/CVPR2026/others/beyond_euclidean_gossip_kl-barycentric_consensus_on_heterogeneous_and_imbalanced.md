@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: e2b12cd2f400c12e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Euclidean Gossip: KL-Barycentric Consensus on Heterogeneous and Imbalanced Images
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: e2b12cd2f400c12e
 **Code**: https://github.com/x-lu/Beyond-euclidean-gossip  
 **Area**: Distributed Optimization / Decentralized Learning  
 **Keywords**: Decentralized Learning, Variational Inference, Natural Gradient, KL-Barycenter, Information Geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/](https://en.papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/)  
 
 ## TL;DR
 Addressing the collapse of fully decentralized training under non-i.i.d. data and imbalanced client scales, this paper replaces the "Euclidean gossip" operation (averaging model parameters between neighbors) with linear mixing in the expectation parameter space of exponential families. This approach happens to be equivalent to a curvature-aware KL-Barycentric consensus (natural gradient step), reducing the per-round complexity from $O(d^3)$ to $O(d)$ without constructing or inverting the Fisher matrix. The authors provide an implementation called KL-consensus Adam, which has nearly the same overhead as Adam and achieves approximately 20% higher accuracy than the Euclidean consensus baseline on CIFAR-100.

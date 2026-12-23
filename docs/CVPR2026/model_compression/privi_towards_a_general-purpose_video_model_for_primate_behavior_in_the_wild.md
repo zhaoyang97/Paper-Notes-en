@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74abdc45570d4e82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # PriVi: Towards a General-Purpose Video Model for Primate Behavior in the Wild
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.09675](https://arxiv.org/abs/2511.09675)  
 **Code**: [https://privi.eckerlab.org](https://privi.eckerlab.org) (Data + Models + Code)  
 **Area**: Model Compression  
-**Keywords**: Primate behavior recognition, self-supervised pre-training, V-JEPA, domain-level pre-training, data curation pipeline
+**Keywords**: Primate behavior recognition, self-supervised pre-training, V-JEPA, domain-level pre-training, data curation pipeline  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/](https://en.papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/)  
 
 ## TL;DR
 PriVi constructs a large-scale primate video pre-training dataset of 424 hours and performs **domain-level pre-training** (non-target dataset level) on V-JEPA. It demonstrates for the first time that domain-level pre-training for video models can generalize across datasets, outperforming specialized models with full fine-tuning on four primate behavior recognition benchmarks using a frozen classifier with only 220K parameters.

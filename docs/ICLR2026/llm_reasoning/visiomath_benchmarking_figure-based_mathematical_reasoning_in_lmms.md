@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0e9b64b824e3a07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/visiomath_benchmarking_figure-based_mathematical_reasoning_in_lmms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/visiomath_benchmarking_figure-based_mathematical_reasoning_in_lmms/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisioMath: Benchmarking Figure-based Mathematical Reasoning in LMMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.06727](https://arxiv.org/abs/2506.06727)  
 **Code**: [GitHub](https://github.com/Nefefilibata/VisioMath)  
 **Area**: Multimodal VLM  
-**Keywords**: Mathematical reasoning benchmark, Multi-image reasoning, Visual similarity, Image-text alignment, LMM evaluation
+**Keywords**: Mathematical reasoning benchmark, Multi-image reasoning, Visual similarity, Image-text alignment, LMM evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/visiomath_benchmarking_figure-based_mathematical_reasoning_in_lmms/](https://en.papernotes.org/ICLR2026/llm_reasoning/visiomath_benchmarking_figure-based_mathematical_reasoning_in_lmms/)  
 
 ## TL;DR
 

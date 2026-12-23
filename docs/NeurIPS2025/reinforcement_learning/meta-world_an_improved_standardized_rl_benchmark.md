@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8047afffb4a60b89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/meta-world_an_improved_standardized_rl_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/meta-world_an_improved_standardized_rl_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-World+: An Improved, Standardized, RL Benchmark
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11289](https://arxiv.org/abs/2505.11289)  
 **Code**: [GitHub](https://github.com/Farama-Foundation/Metaworld/)  
 **Area**: Reinforcement Learning
-**Keywords**: multi-task reinforcement learning, meta-reinforcement learning, benchmark, reward function, reproducibility
+**Keywords**: multi-task reinforcement learning, meta-reinforcement learning, benchmark, reward function, reproducibility  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/meta-world_an_improved_standardized_rl_benchmark/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/meta-world_an_improved_standardized_rl_benchmark/)  
 
 ## TL;DR
 

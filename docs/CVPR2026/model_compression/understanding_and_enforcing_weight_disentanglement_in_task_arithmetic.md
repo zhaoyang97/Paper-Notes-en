@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a5729a2fe4f735a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/understanding_and_enforcing_weight_disentanglement_in_task_arithmetic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/understanding_and_enforcing_weight_disentanglement_in_task_arithmetic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Enforcing Weight Disentanglement in Task Arithmetic
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.17078](https://arxiv.org/abs/2604.17078)  
 **Code**: [GitHub](https://github.com/RL-MIND/OrthoReg)  
 **Area**: Model Compression  
-**Keywords**: Task Arithmetic, Model Merging, Weight Disentanglement, Orthogonal Regularization, Task Vectors
+**Keywords**: Task Arithmetic, Model Merging, Weight Disentanglement, Orthogonal Regularization, Task Vectors  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/understanding_and_enforcing_weight_disentanglement_in_task_arithmetic/](https://en.papernotes.org/CVPR2026/model_compression/understanding_and_enforcing_weight_disentanglement_in_task_arithmetic/)  
 
 ## TL;DR
 This work proposes Task Feature Specialization (TFS) as a sufficient condition for weight disentanglement, revealing that its geometric consequence is the orthogonality of weight vectors. Based on this, the OrthoReg regularization method is introduced. By enforcing orthogonality among the column vectors of the weight update matrix during fine-tuning, OrthoReg promotes task vector disentanglement and significantly enhances the performance of various task arithmetic methods.

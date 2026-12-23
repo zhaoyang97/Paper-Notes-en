@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8a8e60113e22fa5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/bridging_domain_expertise_and_generalization_for_performance_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/bridging_domain_expertise_and_generalization_for_performance_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Domain Expertise and Generalization for Performance Estimation
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 8a8e60113e22fa5f
 **Code**: None  
 **Area**: Model Evaluation / Performance Estimation  
 **Keywords**: Performance Estimation, Distribution Shift, Foundation Models, Test-Time Calibration, Confidence Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/others/bridging_domain_expertise_and_generalization_for_performance_estimation/](https://en.papernotes.org/CVPR2026/others/bridging_domain_expertise_and_generalization_for_performance_estimation/)  
 
 ## TL;DR
 To estimate model accuracy on unlabeled test sets under distribution shift, this paper moves beyond relying solely on the evaluated model's own outputs by introducing a foundation model (CLIP/SigLIP) as an "external reference." It first calibrates the foundation model's predictions to the same confidence scale as the evaluated model using JS divergence, then fuses them via confidence-weighted averaging into a "pseudo-ground-truth" distribution. Accuracy is estimated by the consistency between the base model's predictions and this fused distribution, reducing the average MAE from a sub-optimal 6.72% to 6.53%.

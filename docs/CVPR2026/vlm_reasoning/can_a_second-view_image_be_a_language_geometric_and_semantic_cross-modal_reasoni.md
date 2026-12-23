@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 812e6ff0911c4cb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can a Second-View Image Be a Language? Geometric and Semantic Cross-Modal Reasoning for X-ray Prohibited Item Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 812e6ff0911c4cb1
 **Code**: https://github.com/pengc-bjtu/GSR  
 **Area**: Multi-modal VLM / Cross-modal Reasoning / X-ray Security Inspection  
 **Keywords**: Dual-view X-ray, Cross-view Reasoning, Language-like Modality, Chain-of-Thought Supervision, Prohibited Item Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/](https://en.papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/)  
 
 ## TL;DR
 This paper proposes a paradigm that treats the "second-view image (side-view) as a language modality." It introduces the first dual-view multi-modal security benchmark, DualXrayBench, and the GSXray dataset featuring `<top>/<side>/<conclusion>` Chain-of-Thought (CoT) supervision. The resulting GSR model improves overall accuracy from 53.5 to 65.4 across eight cross-view reasoning tasks, nearly doubling the mIoU.

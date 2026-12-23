@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c55525bd439b626
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/hollowflow_efficient_sample_likelihood_evaluation_using_hollow_message_passing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/hollowflow_efficient_sample_likelihood_evaluation_using_hollow_message_passing/) for clean math rendering, diagrams, and cross-venue search.
+
 # HollowFlow: Efficient Sample Likelihood Evaluation using Hollow Message Passing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21542](https://arxiv.org/abs/2510.21542)  
 **Code**: Unavailable  
 **Area**: Flow Models / Scientific Computing
-**Keywords**: Continuous Normalizing Flows, Boltzmann Generators, Message Passing, Non-Backtracking Graph Neural Networks, Likelihood Computation
+**Keywords**: Continuous Normalizing Flows, Boltzmann Generators, Message Passing, Non-Backtracking Graph Neural Networks, Likelihood Computation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/hollowflow_efficient_sample_likelihood_evaluation_using_hollow_message_passing/](https://en.papernotes.org/NeurIPS2025/image_generation/hollowflow_efficient_sample_likelihood_evaluation_using_hollow_message_passing/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ tags:
   - "Soft Decoding"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiscoLoop: Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.00341](https://arxiv.org/abs/2607.00341)  
 **Area**: Reasoning  
-**Keywords**: Looped Transformer, Multi-hop Reasoning, Discrete Embedding, Representation Mismatch, Soft Decoding
+**Keywords**: Looped Transformer, Multi-hop Reasoning, Discrete Embedding, Representation Mismatch, Soft Decoding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/)  
 
 ## TL;DR
 To resolve the out-of-distribution generalization breakdown in looped Transformers caused by the geometric mismatch between continuous hidden states and discrete embeddings, DiscoLoop passes both a continuous hidden-state channel and a soft-decoded discrete-embedding channel across iterations, achieving near-perfect multi-hop composition and improving real-world language modeling.

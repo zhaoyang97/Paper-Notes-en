@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dc60b0659f4a0093
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/stable_matching_with_ties_approximation_ratios_and_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/stable_matching_with_ties_approximation_ratios_and_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Matching with Ties: Approximation Ratios and Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.03270](https://arxiv.org/abs/2411.03270)  
 **Code**: Unavailable  
 **Area**: Other
-**Keywords**: stable matching, preference ties, approximation ratio, OSS-ratio, multi-armed bandit
+**Keywords**: stable matching, preference ties, approximation ratio, OSS-ratio, multi-armed bandit  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/stable_matching_with_ties_approximation_ratios_and_learning/](https://en.papernotes.org/NeurIPS2025/others/stable_matching_with_ties_approximation_ratios_and_learning/)  
 
 ## TL;DR
 

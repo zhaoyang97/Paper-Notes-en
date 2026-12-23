@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52df3f530e96b00e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIPO: Text to Image with Text Pre-sampling for Prompt Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dDnw3Pp70x](https://openreview.net/forum?id=dDnw3Pp70x)  
 **Code**: https://github.com/KohakuBlueleaf/KGen  
 **Area**: Diffusion Models / Text-to-Image / Prompt Optimization  
-**Keywords**: prompt optimization, text pre-sampling, distribution alignment, lightweight language models, multi-task training
+**Keywords**: prompt optimization, text pre-sampling, distribution alignment, lightweight language models, multi-task training  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/](https://en.papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/)  
 
 ## TL;DR
 TIPO uses a 200M lightweight autoregressive language model to **expand (instead of rewrite)** simple user prompts into detailed prompts aligned with the text distribution of T2I model training. By leveraging a 30M image-text pair corpus and multi-task "text pre-sampling," it significantly enhances image quality, text alignment, and human preference while remaining faster and more efficient than RL or large-model solutions.

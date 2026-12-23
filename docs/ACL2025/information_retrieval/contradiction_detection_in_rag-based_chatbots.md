@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: d89156a0a4aca8ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/contradiction_detection_in_rag-based_chatbots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/contradiction_detection_in_rag-based_chatbots/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contradiction Detection in RAG-Based Chatbots
 
 **Conference**: ACL 2025  
 **Area**: Information Retrieval  
-**Keywords**: Contradiction Detection, Retrieval-Augmented Generation, Dialogue Systems, Factual Consistency, RAG Hallucination
+**Keywords**: Contradiction Detection, Retrieval-Augmented Generation, Dialogue Systems, Factual Consistency, RAG Hallucination  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/contradiction_detection_in_rag-based_chatbots/](https://en.papernotes.org/ACL2025/information_retrieval/contradiction_detection_in_rag-based_chatbots/)  
 
 ## TL;DR
 This paper addresses the contradiction between retrieved documents and generated responses in RAG dialogue systems by proposing a multi-granularity contradiction detection framework that identifies explicit, implicit, and partial contradictions while providing interpretable contradiction localization.

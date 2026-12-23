@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2696fe38ace2b47e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Activation Function Design Sustains Plasticity in Continual Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2696fe38ace2b47e
 **Code**: [https://github.com/lute47lillo/activations_plasticity](https://github.com/lute47lillo/activations_plasticity)  
 **Area**: Continual Learning / Plasticity / Optimization Training Dynamics  
 **Keywords**: Loss of Plasticity, Activation Functions, Continual Learning, Dead Neurons, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/](https://en.papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/)  
 
 ## TL;DR
 This paper repositions "activation functions" as the primary, architecture-agnostic lever for mitigating **loss of plasticity** in continual learning. Through an attribute-level analysis of negative slope and saturation behavior, three design principles are refined. Based on these, two plug-and-play non-linearities, Smooth-Leaky and Randomized Smooth-Leaky, are proposed, which consistently improve late-stage adaptation in supervised continual classification and non-stationary MuJoCo reinforcement learning.

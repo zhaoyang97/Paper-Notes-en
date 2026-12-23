@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ec4935b2b6a738a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Diffusion Models are Geometric Solvers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Goren_Visual_Diffusion_Models_are_Geometric_Solvers_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion models, geometric solving, pixel-space reasoning, inscribed squares, Steiner trees
+**Keywords**: Diffusion models, geometric solving, pixel-space reasoning, inscribed squares, Steiner trees  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/](https://en.papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/)  
 
 ## TL;DR
 The authors discover that a standard visual diffusion model (U-Net denoiser) can directly approximate a set of NP-hard geometric problems (Inscribed Square, Steiner Minimum Tree, Maximum Area Simple Polygon) in pixel space. By representing geometric challenges as images and treating diffusion sampling as the process of "generating a valid solution from noise," three distinct problems share the same architecture, differing only in training data.

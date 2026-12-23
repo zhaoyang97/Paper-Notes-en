@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b9f31723a1fe812
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Multi-Agent Framework for Mitigating Dialect Biases in Privacy Policy Question-Answering Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02998](https://arxiv.org/abs/2506.02998)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Collaboration, Dialect Bias, Privacy Policy QA, Fairness, Zero-Training
+**Keywords**: Multi-Agent Collaboration, Dialect Bias, Privacy Policy QA, Fairness, Zero-Training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/](https://en.papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/)  
 
 ## TL;DR
 A dual-agent iterative collaborative framework is constructed, comprising a Dialect Agent (for dialect translation + review) and a Privacy Policy Agent (for domain-specific answering). By injecting dialectological linguistic knowledge via prompt engineering, this framework simultaneously improves the overall accuracy of privacy policy QA and cross-dialect fairness without any retraining.

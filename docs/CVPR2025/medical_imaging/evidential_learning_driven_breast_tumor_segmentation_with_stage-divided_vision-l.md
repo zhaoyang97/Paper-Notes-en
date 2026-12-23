@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2acc309d324f583
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/evidential_learning_driven_breast_tumor_segmentation_with_stage-divided_vision-l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/evidential_learning_driven_breast_tumor_segmentation_with_stage-divided_vision-l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evidential learning driven Breast Tumor Segmentation with Stage-divided Vision-Language Interaction
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.11206](https://arxiv.org/abs/2603.11206)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: breast tumor segmentation, vision-language, evidential learning, cross-attention, DCE-MRI
+**Keywords**: breast tumor segmentation, vision-language, evidential learning, cross-attention, DCE-MRI  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/evidential_learning_driven_breast_tumor_segmentation_with_stage-divided_vision-l/](https://en.papernotes.org/CVPR2025/medical_imaging/evidential_learning_driven_breast_tumor_segmentation_with_stage-divided_vision-l/)  
 
 ## TL;DR
 

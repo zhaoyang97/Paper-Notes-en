@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e10548e5bfa4ccc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Privacy-Utility Trade-offs to Mitigate Memorization in Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.18032](https://arxiv.org/abs/2504.18032)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion model memorization, privacy protection, prompt re-anchoring, semantic prompt search, classifier-free guidance
+**Keywords**: Diffusion model memorization, privacy protection, prompt re-anchoring, semantic prompt search, classifier-free guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/](https://en.papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/)  
 
 ## TL;DR
 This paper proposes the PRSS method, which achieves the optimal privacy-utility trade-off in mitigating diffusion model memorization without modifying the model or requiring training data during inference. It accomplishes this by improving the CFG formulation through two strategies: Prompt Re-anchoring (reusing the memorized prompt as a CFG anchor to guide generation away from memorized content) and Semantic Prompt Search (using an LLM to search for semantically similar alternative prompts that do not trigger memorization).

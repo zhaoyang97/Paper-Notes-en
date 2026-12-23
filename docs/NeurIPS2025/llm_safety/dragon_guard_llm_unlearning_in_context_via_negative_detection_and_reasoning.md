@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e76d3777709b62ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05784](https://arxiv.org/abs/2511.05784)  
 **Code**: Not yet released  
 **Area**: Model Compression / LLM Safety
-**Keywords**: LLM Unlearning, In-Context Intervention, Chain-of-Thought, Black-Box Unlearning, Continual Unlearning
+**Keywords**: LLM Unlearning, In-Context Intervention, Chain-of-Thought, Black-Box Unlearning, Continual Unlearning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
 
 ## TL;DR
 DRAGON proposes a systematic LLM unlearning framework that requires no fine-tuning of the base model. It employs a two-layer detection module to identify prompts subject to unlearning, then uses a specially fine-tuned guard model to generate CoT reasoning instructions for in-context intervention, effectively removing private or harmful knowledge while preserving the model's general capabilities.

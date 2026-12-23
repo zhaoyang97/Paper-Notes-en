@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 675b6c064993928e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bregman Conditional Random Fields: Sequence Labeling with Parallelizable Inference
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00732](https://arxiv.org/abs/2506.00732)  
 **Code**: [GitHub](https://github.com/FilippoC/lightspeed-crf)  
 **Area**: Others  
-**Keywords**: CRF, sequence labeling, Bregman projection, parallel inference, structured prediction
+**Keywords**: CRF, sequence labeling, Bregman projection, parallel inference, structured prediction  
+**Web**: [https://en.papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/](https://en.papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/)  
 
 ## TL;DR
 Proposal of Bregman CRF (Bcrf), a novel discriminative model for sequence labeling based on mean regularization. It implements a parallelizable inference algorithm using iterative Bregman projection to replace the inherently sequential Viterbi/Forward algorithms in traditional CRFs. Bcrf achieves performance on par with standard CRFs on POS, NER, and word segmentation tasks while being faster, and outperforms Mean Field methods in scenarios with forbidden label transition constraints.

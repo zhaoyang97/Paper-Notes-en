@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e11716437ae0fc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/lightrr_a_lightweight_network_for_single_image_reflection_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/lightrr_a_lightweight_network_for_single_image_reflection_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightRR: A Lightweight Network for Single Image Reflection Removal
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_LightRR_A_Lightweight_Network_for_Single_Image_Reflection_Removal_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Reflection Removal / Lightweight  
-**Keywords**: Single Image Reflection Removal, Mamba State Space Model, Wavelet Transform, Knowledge Distillation, Lightweight
+**Keywords**: Single Image Reflection Removal, Mamba State Space Model, Wavelet Transform, Knowledge Distillation, Lightweight  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/lightrr_a_lightweight_network_for_single_image_reflection_removal/](https://en.papernotes.org/CVPR2026/image_restoration/lightrr_a_lightweight_network_for_single_image_reflection_removal/)  
 
 ## TL;DR
 To address the issues of excessive size and slow speed in Single Image Reflection Removal (SIRR) models, LightRR employs wavelet frequency division to process low-frequency components (where reflections are concentrated) using a Mamba State Space Model, while high-frequency components pass through a lightweight bypass. During training, a knowledge distillation strategy allows a small encoder to learn from large pre-trained models and then discard them for inference. LightRR achieves near-SOTA performance using only 3.01% of the parameters and 5.22% of the FLOPs compared to RDNet.

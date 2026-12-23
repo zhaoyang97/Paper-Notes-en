@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 457b376148cf783a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/re-po_robust_enhanced_policy_optimization_as_a_general_framework_for_llm_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/re-po_robust_enhanced_policy_optimization_as_a_general_framework_for_llm_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # RE-PO: Robust Enhanced Policy Optimization as a General Framework for LLM Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jDKpOvTCM8](https://openreview.net/forum?id=jDKpOvTCM8)  
 **Code**: https://repo-alignment.github.io  
 **Area**: Alignment RLHF  
-**Keywords**: Preference Alignment, Label Noise, EM Algorithm, Annotator Reliability, DPO
+**Keywords**: Preference Alignment, Label Noise, EM Algorithm, Annotator Reliability, DPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/re-po_robust_enhanced_policy_optimization_as_a_general_framework_for_llm_alignme/](https://en.papernotes.org/ICLR2026/llm_alignment/re-po_robust_enhanced_policy_optimization_as_a_general_framework_for_llm_alignme/)  
 
 ## TL;DR
 RE-PO treats the "correctness" of each preference label as a latent variable, utilizing the EM algorithm during training to update the policy while simultaneously inferring the confidence of each data point to perform adaptive downweighting of noisy preference data. It unifies a broad class of preference losses (DPO, IPO, SimPO, CPO, etc.) into the same probabilistic framework, enabling them to be "robustified," yielding improvements of up to 7.0 percentage points on AlpacaEval 2.

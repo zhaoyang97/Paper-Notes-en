@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b725c1056276cbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chessformer: A Unified Architecture for Chess Modeling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2ltBRzEHyd](https://openreview.net/forum?id=2ltBRzEHyd)  
 **Code**: https://github.com/CSSLab/maia3  
 **Area**: Reinforcement Learning / Game Modeling / Representation Learning  
-**Keywords**: Chess, Transformer Architecture, Positional Encoding, Human Behavior Modeling, Mechanistic Interpretability
+**Keywords**: Chess, Transformer Architecture, Positional Encoding, Human Behavior Modeling, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/](https://en.papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/)  
 
 ## TL;DR
 By treating the 64 board squares as tokens and adding a "Geometric Attention Bias" (GAB) dynamically generated per position to the self-attention mechanism, Chessformer utilizes a unified architecture to simultaneously push "engine strength," "human move prediction," and "interpretability"—three long-separated objectives—to SOTA. The 79M-parameter MAIA-3 improves human move matching to 57.1% with less than a quarter of the size of its competitors, while the version integrated into Leela Chess Zero gained 100+ Elo and defeated Stockfish in multiple top-tier engine tournaments.

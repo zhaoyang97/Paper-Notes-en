@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e2c08d6a02218052
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Noisy Latent Rewards for Trajectory Preference Optimization in Diffusion Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: e2c08d6a02218052
 **Code**: TAPO (The paper states it will be open-sourced; no accessible URL in cache)  
 **Area**: Diffusion Models / Video Generation / Preference Optimization  
 **Keywords**: Diffusion preference alignment, noisy latent reward model, trajectory-level preference optimization, T2I, T2V  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/](https://en.papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/)  
 
 ## TL;DR
 This paper proposes SLRM + TAPO: first, a score-based latent reward model that preserves diffusion score capabilities is used to stably evaluate intermediate sampling states; then, multi-timestep SDE exploration and filtering are employed to construct more consistent win-lose trajectory pairs, thereby improving preference alignment for text-to-image and text-to-video diffusion models.

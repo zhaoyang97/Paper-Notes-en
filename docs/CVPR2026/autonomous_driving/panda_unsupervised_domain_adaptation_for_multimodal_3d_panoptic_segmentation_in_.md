@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0c37c1d8a1dc14a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/panda_unsupervised_domain_adaptation_for_multimodal_3d_panoptic_segmentation_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/panda_unsupervised_domain_adaptation_for_multimodal_3d_panoptic_segmentation_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanDA: Unsupervised Domain Adaptation for Multimodal 3D Panoptic Segmentation in Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_PanDA_Unsupervised_Domain_Adaptation_for_Multimodal_3D_Panoptic_Segmentation_in_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: Unsupervised Domain Adaptation (UDA), Multimodal, 3D Panoptic Segmentation, Pseudo-label Refinement, Teacher-Student
+**Keywords**: Unsupervised Domain Adaptation (UDA), Multimodal, 3D Panoptic Segmentation, Pseudo-label Refinement, Teacher-Student  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/panda_unsupervised_domain_adaptation_for_multimodal_3d_panoptic_segmentation_in_/](https://en.papernotes.org/CVPR2026/autonomous_driving/panda_unsupervised_domain_adaptation_for_multimodal_3d_panoptic_segmentation_in_/)  
 
 ## TL;DR
 This paper presents the first study on "Unsupervised Domain Adaptation for Multimodal 3D Panoptic Segmentation (mm-3DPS)." It proposes PanDA: an asymmetric multimodal dropout (AMD) strategy within a mean-teacher framework to simulate single-modal degradation on the source domain for learning domain-invariant features, and a dual-expert pseudo-label refinement (DualRefine) mechanism utilizing 3D geometric superpoints and 2D vision foundation models (VFMs) to repair incomplete or misclassified target domain pseudo-labels. PanDA significantly outperforms 3D semantic segmentation UDA baselines across domain shifts in time, weather, location, and sensors.

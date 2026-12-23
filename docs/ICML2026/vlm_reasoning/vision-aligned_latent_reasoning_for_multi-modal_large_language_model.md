@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caec6fbe04ce583d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-aligned Latent Reasoning for Multi-modal Large Language Model
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04476](https://arxiv.org/abs/2602.04476)  
 **Code**: Project page available (provided at the end of the paper)  
 **Area**: Multi-modal VLM / Visual Reasoning / Test-time scaling  
-**Keywords**: Latent reasoning, Visual alignment, REPA, MLLM, Test-time scaling
+**Keywords**: Latent reasoning, Visual alignment, REPA, MLLM, Test-time scaling  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/](https://en.papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/)  
 
 ## TL;DR
 This paper proposes VaLR: a method that inserts several "latent tokens" before each step of CoT reasoning in MLLMs and performs representation alignment (REPA) between these tokens and the patch features of visual encoders like DINOv3, SigLIP, or $\pi^3$. This continuously "feeds" visual information back into the model during long-chain reasoning, improving the accuracy of Qwen2.5-VL on VSI-Bench from 33.0% to 52.9% and enabling MLLMs to demonstrate "longer reasoning leads to higher accuracy" test-time scaling behavior for the first time.

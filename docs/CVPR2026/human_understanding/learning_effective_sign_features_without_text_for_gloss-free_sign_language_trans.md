@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acafc1629130cbfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Effective Sign Features without Text for Gloss-free Sign Language Translation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gan_Learning_Effective_Sign_Features_without_Text_for_Gloss-free_Sign_Language_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Human Understanding / Sign Language Translation / Self-supervised Learning  
-**Keywords**: Text-free pre-training, Sign language translation, Self-distillation, DINO, Local discriminative cues
+**Keywords**: Text-free pre-training, Sign language translation, Self-distillation, DINO, Local discriminative cues  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/](https://en.papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/)  
 
 ## TL;DR
 This paper proposes SignDINO—a "sign-aware" pre-training strategy adapted from DINO self-distillation. By providing the teacher with only global frames and the student with local masked views of hands/faces, the model is forced to infer discriminative local cues from global frames alone. This enables pre-training of a sign language tokenizer **entirely without gloss or text annotations**, achieving or exceeding SOTA performance on four public GFSLT datasets that usually rely on text-based pre-training.

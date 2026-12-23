@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91edca3f87134f1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/generalizing_verifiable_instruction_following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/generalizing_verifiable_instruction_following/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizing Verifiable Instruction Following
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.02833](https://arxiv.org/abs/2507.02833)  
 **Code**: [Available](https://github.com/allenai/IFBench)  
 **Area**: Reinforcement Learning
-**Keywords**: Instruction Following, Verifiable Constraints, RLVR, GRPO, Generalization
+**Keywords**: Instruction Following, Verifiable Constraints, RLVR, GRPO, Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/generalizing_verifiable_instruction_following/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/generalizing_verifiable_instruction_following/)  
 
 ## TL;DR
 

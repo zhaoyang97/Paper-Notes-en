@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38cf01e86fa45d3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoIn: Coverage and Informativeness-Guided Token Reduction for Efficient Large Multimodal Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_CoIn_Coverage_and_Informativeness-Guided_Token_Reduction_for_Efficient_Large_Multimodal_CVPR_2026_paper.html)  
 **Code**: Not yet released  
 **Area**: Model Compression / Multimodal VLM  
-**Keywords**: Visual token reduction, training-free inference acceleration, subset selection, submodular optimization, cross-modal alignment
+**Keywords**: Visual token reduction, training-free inference acceleration, subset selection, submodular optimization, cross-modal alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/](https://en.papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/)  
 
 ## TL;DR
 This paper reformulates visual token reduction in large multimodal models (LMMs) as an "optimal subset selection" problem. It uses **informativeness** (visual saliency + cross-modal alignment) to score each token and **coverage** (log-det volume) to ensure the selected subset spans the feature space. A compact subset is then selected end-to-end via greedy submodular optimization—requiring no training, being independent of attention mechanisms, and compatible with FlashAttention/KV cache. On LLaVA-NeXT-7B, pruning 94.4% of visual tokens retains 86.7% performance with a 6.5× prefill speedup.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2b15554718b3bb21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/uniedit_a_unified_knowledge_editing_benchmark_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/uniedit_a_unified_knowledge_editing_benchmark_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniEdit: A Unified Knowledge Editing Benchmark for Large Language Models
 
 **Conference**: NeurIPS 2025 (Datasets & Benchmarks Track)  
 **arXiv**: [2505.12345](https://arxiv.org/abs/2505.12345)  
 **Code**: Available  
 **Area**: LLM (Other)  
-**Keywords**: knowledge editing, LLM benchmark, ripple effect, knowledge graph, multi-hop reasoning
+**Keywords**: knowledge editing, LLM benchmark, ripple effect, knowledge graph, multi-hop reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/uniedit_a_unified_knowledge_editing_benchmark_for_large_language_models/](https://en.papernotes.org/NeurIPS2025/llm_nlp/uniedit_a_unified_knowledge_editing_benchmark_for_large_language_models/)  
 
 ## TL;DR
 This paper presents UniEdit — the first unified LLM knowledge editing benchmark built upon an open-domain knowledge graph (Wikidata), covering 311K samples across 25 domains in 5 major categories. By introducing the Neighborhood Multi-hop Chain Sampling (NMCS) algorithm, UniEdit integrates diverse generalization and locality evaluation criteria into a single framework, systematically revealing the shortcomings of existing editing methods under complex ripple effect evaluations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee8cd252a1df8464
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Accuracy: Unveiling Inefficiency Patterns in Tool-Integrated Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05404](https://arxiv.org/abs/2604.05404)  
 **Code**: [https://github.com/sqs-ustc/tool-reasoning-framework-PTE](https://github.com/sqs-ustc/tool-reasoning-framework-PTE)  
 **Area**: Others  
-**Keywords**: Tool-integrated reasoning, efficiency metrics, KV-Cache, prefill-decode asymmetry, reasoning patterns
+**Keywords**: Tool-integrated reasoning, efficiency metrics, KV-Cache, prefill-decode asymmetry, reasoning patterns  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/](https://en.papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/)  
 
 ## TL;DR
 This paper proposes PTE (Prefill Token Equivalents), a hardware-aware efficiency metric for tool-integrated reasoning (TIR) that unifies the costs of internal reasoning and external tool usage. Through large-scale experiments, it reveals four inefficiency patterns in TIR: confirmatory tool use, tool mixing, lack of tool priors, and tool format collapse.

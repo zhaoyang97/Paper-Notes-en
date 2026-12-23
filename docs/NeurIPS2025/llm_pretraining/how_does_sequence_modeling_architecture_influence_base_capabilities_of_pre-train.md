@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: ba19c5263141f63a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Does Sequence Modeling Architecture Influence Base Capabilities of Pre-trained Language Models?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18522](https://arxiv.org/abs/2505.18522)  
 **Code**: [GitHub](https://github.com/luxinxyz/TSA)  
 **Area**: LLM Pre-training
-**Keywords**: sequence modeling, base capabilities, Transformer, Mamba, RWKV, attention, Top-1 selection
+**Keywords**: sequence modeling, base capabilities, Transformer, Mamba, RWKV, attention, Top-1 selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/)  
 
 ## TL;DR
 By introducing a "domain-restricted pre-training + OOD testing" evaluation framework, this paper reveals that stateful architectures such as Mamba and RWKV suffer from degraded base capabilities. It identifies the key design principle of "arbitrary selection over the full sequence" (full-sequence visibility + real relation calculation + non-uniform distribution), and validates this principle using a minimalist Top-1 Element/Chunk Selection architecture that recovers base capabilities to near-Transformer levels.

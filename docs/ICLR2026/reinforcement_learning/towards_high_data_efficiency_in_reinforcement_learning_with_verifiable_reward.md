@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d15e86be1ab4233b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards High Data Efficiency in Reinforcement Learning with Verifiable Reward
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sruA4AZmZI](https://openreview.net/forum?id=sruA4AZmZI)  
 **Code**: https://github.com/RUCAIBox/DEPO  
 **Area**: Reinforcement Learning / RLVR / LLM Reasoning  
-**Keywords**: RLVR, Data Efficiency, Data Selection, Explorability, GRPO
+**Keywords**: RLVR, Data Efficiency, Data Selection, Explorability, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/](https://en.papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/)  
 
 ## TL;DR
 DEPO integrates "offline data curation" and "online rollout pruning" into a unified RLVR workflow for the first time. Off-line, it employs PageRank-weighted DPP and difficulty-aware normal sampling to select a diverse, influential, and moderately difficult subset. Online, it utilizes a sample-level explorability metric to skip rollouts of low-potential samples and replay underexplored ones. Consequently, it achieves performance comparable to full GRPO on AIME24/25 using only 20% of the data and 40% of the rollouts, accelerating training by approximately 1.6–1.85 times.

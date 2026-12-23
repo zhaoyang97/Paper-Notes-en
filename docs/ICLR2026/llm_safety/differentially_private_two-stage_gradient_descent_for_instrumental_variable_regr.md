@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aadd525ba630c46f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private Two-Stage Gradient Descent for Instrumental Variable Regression
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XQDy4obYLZ](https://openreview.net/forum?id=XQDy4obYLZ)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Instrumental Variable Regression, Two-Stage Least Squares, Gradient Perturbation, Finite-Sample Convergence
+**Keywords**: Differential Privacy, Instrumental Variable Regression, Two-Stage Least Squares, Gradient Perturbation, Finite-Sample Convergence  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/](https://en.papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/)  
 
 ## TL;DR
 This paper proposes DP-2S-GD—the first differentially private algorithm for Instrumental Variable Regression (IVaR). It rewrites the classic Two-Stage Least Squares (2SLS) as a two-stage gradient descent process, performing per-sample clipping and injecting calibrated Gaussian noise in each gradient update step to satisfy $\rho$-zCDP. The authors provide finite-sample convergence rates that explicitly characterize the optimization-privacy-sampling trade-off.

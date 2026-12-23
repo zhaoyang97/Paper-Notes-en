@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f175c36f7664949e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/flashvggt_efficient_and_scalable_visual_geometry_transformers_with_compressed_descr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/flashvggt_efficient_and_scalable_visual_geometry_transformers_with_compressed_descr/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashVGGT: Efficient and Scalable Visual Geometry Transformers with Compressed Descriptor Attention
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.01540](https://arxiv.org/abs/2512.01540)  
 **Code**: [Project Page](https://wzpscott.github.io/flashvggt_page/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Reconstruction, Efficient Transformer, Descriptor Attention, Online Inference, Multi-view Geometry
+**Keywords**: 3D Reconstruction, Efficient Transformer, Descriptor Attention, Online Inference, Multi-view Geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/flashvggt_efficient_and_scalable_visual_geometry_transformers_with_compressed_descr/](https://en.papernotes.org/CVPR2026/3d_reconstruction/flashvggt_efficient_and_scalable_visual_geometry_transformers_with_compressed_descr/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 136617d9c1d5e94f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information Shapes Koopman Representation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13025](https://arxiv.org/abs/2510.13025)  
 **Code**: [https://github.com/Wenxuan52/InformationKoopman](https://github.com/Wenxuan52/InformationKoopman)  
 **Area**: Interpretability  
-**Keywords**: koopman operator, information bottleneck, dynamical systems, representation learning, von neumann entropy
+**Keywords**: koopman operator, information bottleneck, dynamical systems, representation learning, von neumann entropy  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/](https://en.papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/)  
 
 ## TL;DR
 

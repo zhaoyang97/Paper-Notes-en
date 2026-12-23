@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad2b79661d3debf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/beyond_surface-level_patterns_an_essence-driven_defense_framework_against_jailbr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/beyond_surface-level_patterns_an_essence-driven_defense_framework_against_jailbr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Surface-Level Patterns: An Essence-Driven Defense Framework Against Jailbreak Attacks in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19041](https://arxiv.org/abs/2502.19041)  
 **Code**: [https://github.com/ShiyuXiang77/EDDF](https://github.com/ShiyuXiang77/EDDF)  
 **Area**: LLM Alignment / AI Safety  
-**Keywords**: Jailbreak Defense, Attack Essence, Vector Retrieval, Input Filtering, Plug-and-Play
+**Keywords**: Jailbreak Defense, Attack Essence, Vector Retrieval, Input Filtering, Plug-and-Play  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/beyond_surface-level_patterns_an_essence-driven_defense_framework_against_jailbr/](https://en.papernotes.org/ACL2025/llm_alignment/beyond_surface-level_patterns_an_essence-driven_defense_framework_against_jailbr/)  
 
 ## TL;DR
 This paper proposes EDDF, a jailbreak defense framework based on "attack essence" rather than surface-level patterns. It offline extracts essential strategies of known attacks to store in a vector database, and online performs essence abstraction, retrieval, and fine-grained judgment on new queries. This reduces the attack success rate by at least 20% with a false positive rate of only 2.18%.

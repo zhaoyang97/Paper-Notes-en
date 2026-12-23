@@ -11,12 +11,16 @@ date: 2026-05-08
 content_hash: 783557a836a63b3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving General-Utility Markov Decision Processes in the Single-Trial Regime with Online Planning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2XSP20jV0T](https://openreview.net/forum?id=2XSP20jV0T)  
 **Area**: Reinforcement Learning / Sequential Decision Theory  
 **Keywords**: General-Utility MDP / Single-trial Evaluation / Occupancy MDP / Online Planning / Monte Carlo Tree Search  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/](https://en.papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/)  
 
 ## TL;DR
 This paper presents the first method for solving infinite-horizon discounted **General-Utility MDPs (GUMDP)** under "single-trial" evaluation. It first proves that history-dependent policies are necessary in this regime and reformulates the problem into a standard MDP that tracks "running occupancy" (occupancy MDP). The problem is then solved incrementally via Monte Carlo Tree Search (MCTS) online planning. The approach significantly outperforms infinite-trial optimal and random policies across three task types: entropy exploration, imitation learning, and adversarial MDPs.

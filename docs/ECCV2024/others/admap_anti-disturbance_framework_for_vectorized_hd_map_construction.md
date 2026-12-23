@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3dd25a1dc0efa547
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADMap: Anti-disturbance Framework for Vectorized HD Map Construction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.13172](https://arxiv.org/abs/2401.13172)  
 **Code**: [https://github.com/hht1996ok/ADMap](https://github.com/hht1996ok/ADMap)  
 **Area**: Other  
-**Keywords**: HD Map Construction, Vectorized Map, Point Sequence Jitter, Multi-scale Perception, Direction Difference Loss
+**Keywords**: HD Map Construction, Vectorized Map, Point Sequence Jitter, Multi-scale Perception, Direction Difference Loss  
+**Web**: [https://en.papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/](https://en.papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/)  
 
 ## TL;DR
 

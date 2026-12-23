@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47e89582c8b28e87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/) for clean math rendering, diagrams, and cross-venue search.
+
 # R2R2: Robust Representation for Intensive Experience Reuse via Redundancy Reduction in Self-Predictive Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14026](https://arxiv.org/abs/2605.14026)  
 **Code**: Yes (github.com/songsang7/R2R2)  
 **Area**: Reinforcement Learning / Self-Predictive Representation Learning / High UTD Training  
-**Keywords**: Self-Predictive Learning, Redundancy Reduction, VICReg, High UTD, Representation Collapse
+**Keywords**: Self-Predictive Learning, Redundancy Reduction, VICReg, High UTD, Representation Collapse  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/](https://en.papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/)  
 
 ## TL;DR
 R2R2 incorporates VICReg-style redundancy reduction constraints into Self-Predictive Learning (SPL) to stabilize high UTD training. A **key modification is the removal of zero-centering**—theoretically proving that zero-centering eliminates constant eigenmodes (i.e., global dynamics information) in SPL spectral decomposition. Experiments on TD7 with UTD=20 improved scores from 1.02 to 1.24 (+22%), and the newly proposed SimbaV2-SPL architecture achieved a new SOTA in continuous control.

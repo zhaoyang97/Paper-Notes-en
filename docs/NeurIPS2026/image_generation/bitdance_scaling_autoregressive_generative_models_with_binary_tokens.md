@@ -15,6 +15,9 @@ date: 2026-10-28
 content_hash: 40be631615c8b28a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # BitDance: Scaling Autoregressive Generative Models with Binary Tokens
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: 40be631615c8b28a
 **Code**: [https://github.com/shallowdream204/BitDance](https://github.com/shallowdream204/BitDance)  
 **Area**: Image Generation  
 **Keywords**: Autoregressive Image Generation, Binary Visual Tokenizer, Binary Diffusion Head, Next-Patch Diffusion, Text-to-Image Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/](https://en.papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/)  
 
 ## TL;DR
 BitDance introduces a scalable autoregressive (AR) image generation framework built on high-entropy binary visual tokens (with a vocabulary size up to $2^{256}$), combining a continuous-space Binary Diffusion Head with Next-Patch Diffusion parallel prediction to achieve a state-of-the-art 1.24 FID among AR models on ImageNet 256×256 and over 30× inference speedup in 1024×1024 text-to-image generation.

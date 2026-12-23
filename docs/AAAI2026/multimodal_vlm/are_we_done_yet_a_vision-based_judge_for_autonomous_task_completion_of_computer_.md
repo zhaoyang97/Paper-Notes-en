@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 420ebddbbf28352d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/are_we_done_yet_a_vision-based_judge_for_autonomous_task_completion_of_computer_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/are_we_done_yet_a_vision-based_judge_for_autonomous_task_completion_of_computer_/) for clean math rendering, diagrams, and cross-venue search.
+
 # "Are We Done Yet?": A Vision-Based Judge for Autonomous Task Completion of Computer Use Agents
 
 **Conference**: AAAI2026
 **arXiv**: [2511.20067](https://arxiv.org/abs/2511.20067)  
 **Code**: [martasumyk/vision-based-judge](https://github.com/martasumyk/vision-based-judge)  
 **Area**: Multimodal VLM
-**Keywords**: Computer Use Agent, Task Completion Evaluation, Vision-Language Model, Autonomous Feedback
+**Keywords**: Computer Use Agent, Task Completion Evaluation, Vision-Language Model, Autonomous Feedback  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/are_we_done_yet_a_vision-based_judge_for_autonomous_task_completion_of_computer_/](https://en.papernotes.org/AAAI2026/multimodal_vlm/are_we_done_yet_a_vision-based_judge_for_autonomous_task_completion_of_computer_/)  
 
 ## TL;DR
 

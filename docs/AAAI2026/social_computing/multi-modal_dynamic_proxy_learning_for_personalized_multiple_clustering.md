@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 633a5030e2c8e3fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/social_computing/multi-modal_dynamic_proxy_learning_for_personalized_multiple_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/social_computing/multi-modal_dynamic_proxy_learning_for_personalized_multiple_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-modal Dynamic Proxy Learning for Personalized Multiple Clustering
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07274](https://arxiv.org/abs/2511.07274)  
 **Code**: None (the paper mentions an anonymous code repository in the Supplementary Material)  
 **Area**: Social Computing
-**Keywords**: Multiple Clustering, Cross-modal Fusion, Proxy Learning, Dynamic Candidate Management, CLIP
+**Keywords**: Multiple Clustering, Cross-modal Fusion, Proxy Learning, Dynamic Candidate Management, CLIP  
+**Web**: [https://en.papernotes.org/AAAI2026/social_computing/multi-modal_dynamic_proxy_learning_for_personalized_multiple_clustering/](https://en.papernotes.org/AAAI2026/social_computing/multi-modal_dynamic_proxy_learning_for_personalized_multiple_clustering/)  
 
 ## TL;DR
 This paper proposes the Multi-DProxy framework, which leverages learnable textual proxies for personalized multiple clustering through three key innovations: gated cross-modal fusion, dual-constraint proxy optimization, and dynamic candidate management, achieving state-of-the-art performance on all public benchmarks.

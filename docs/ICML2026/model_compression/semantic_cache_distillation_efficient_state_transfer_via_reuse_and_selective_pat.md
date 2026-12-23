@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6d499804ca9455b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Cache Distillation: Efficient State Transfer via Reuse and Selective Patching
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07684](https://arxiv.org/abs/2606.07684)  
 **Code**: To be confirmed  
 **Area**: Model Compression / LLM Efficient Inference  
-**Keywords**: KV Cache Compression, Disaggregated Serving, Cross-model Cache Reuse, Low-rank Reconstruction, Semantic Alignment
+**Keywords**: KV Cache Compression, Disaggregated Serving, Cross-model Cache Reuse, Low-rank Reconstruction, Semantic Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/](https://en.papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/)  
 
 ## TL;DR
 Targeting the disaggregated LLM serving scenario where a "base model acts as the producer and a fine-tuned model acts as the consumer," this paper proposes SCD: replacing raw KV Cache transferred across devices with offline-learned low-rank semantic codes. Most layers use "Reuse" for bandwidth-saving low-rank reconstruction, while a few key layers use "Patch" to recompute pre-normalization inputs to truncate error accumulation. At 200 Gbps bandwidth, it achieves a 2.65× TTFT speedup relative to the Oracle with an F1 drop of less than 3%.

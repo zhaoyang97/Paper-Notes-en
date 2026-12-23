@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: 6853b3ea138c5c6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing is Believing: Benchmarking and Mitigating the Interference of Language Priors on Visual Perception in MLLMs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1512/)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Language Prior Interference, Visual Perception, Dynamic Prior Induction, Model-Aware Prior Softening
+**Keywords**: Multimodal Large Language Models, Language Prior Interference, Visual Perception, Dynamic Prior Induction, Model-Aware Prior Softening  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/)  
 
 ## TL;DR
 Addressing the critical flaw where multimodal LLMs favor internalized text priors over direct visual evidence ("believing rather than seeing"), this paper introduces ViSiP-Bench—a 4,500-sample rare-but-real benchmark with model-aware dynamic prior induction and continuous Visual Information Gain (VIG)—and proposes MAPS, a targeted knowledge-softening method that significantly boosts visual fidelity without degrading general reasoning capabilities.

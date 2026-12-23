@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a93394c264b8860
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Adapter for Cross-modal Similarity Representation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30968](https://arxiv.org/abs/2605.30968)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: Cross-modal Retrieval, Variational Autoencoder, Binary Labeling Problem, False Negatives, CLIP Fine-tuning
+**Keywords**: Cross-modal Retrieval, Variational Autoencoder, Binary Labeling Problem, False Negatives, CLIP Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/](https://en.papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/)  
 
 ## TL;DR
 Learning continuous cross-modal similarity distributions through a variational inference framework—mitigating false negative issues caused by binary labeling with adaptive uncertainty weights, significantly enhancing VLM performance in cross-modal retrieval and domain generalization tasks.

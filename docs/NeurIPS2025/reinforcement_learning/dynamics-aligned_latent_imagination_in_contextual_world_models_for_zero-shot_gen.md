@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37df0abb10cb19a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamics-Aligned Latent Imagination in Contextual World Models for Zero-Shot Generalization
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2508.20294](https://arxiv.org/abs/2508.20294)  
 **Code**: [github.com/frankroeder/DALI](https://github.com/frankroeder/DALI)  
 **Area**: Reinforcement Learning  
-**Keywords**: contextual MDP, world model, zero-shot generalization, DreamerV3, latent context
+**Keywords**: contextual MDP, world model, zero-shot generalization, DreamerV3, latent context  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/)  
 
 ## TL;DR
 DALI, a self-supervised context encoder, is introduced into the DreamerV3 architecture to infer latent environment parameters (e.g., gravity, friction) from interaction history. It achieves zero-shot generalization on cMDP benchmarks without retraining, outperforming ground-truth context-aware baselines by up to 96.4% on extrapolation tasks.

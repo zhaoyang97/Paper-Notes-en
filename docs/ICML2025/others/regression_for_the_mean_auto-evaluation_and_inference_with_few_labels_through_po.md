@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f6a14eeaa5ce3a5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/regression_for_the_mean_auto-evaluation_and_inference_with_few_labels_through_po/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/regression_for_the_mean_auto-evaluation_and_inference_with_few_labels_through_po/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regression for the Mean: Auto-Evaluation and Inference with Few Labels through Post-hoc Regression
 
 **Conference**: ICML2025  
 **arXiv**: [2411.12665](https://arxiv.org/abs/2411.12665)  
 **Code**: [ppi_py](https://github.com/aangelopoulos/ppi_py) (baseline implementation)  
 **Area**: Other  
-**Keywords**: Prediction Powered Inference, few-label evaluation, regression coefficients, variance reduction, LLM evaluation
+**Keywords**: Prediction Powered Inference, few-label evaluation, regression coefficients, variance reduction, LLM evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/others/regression_for_the_mean_auto-evaluation_and_inference_with_few_labels_through_po/](https://en.papernotes.org/ICML2025/others/regression_for_the_mean_auto-evaluation_and_inference_with_few_labels_through_po/)  
 
 ## TL;DR
 

@@ -11,12 +11,17 @@ tags:
   - Submodular Optimization
 content_hash: 7981982a9b171643
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/object_detection/beyond_class_balance_concept-aware_coreset_selection_for_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/object_detection/beyond_class_balance_concept-aware_coreset_selection_for_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Class Balance: Concept-Aware Coreset Selection for Object Detection
 
 **Conference**: AAAI 2027 (acceptance author-reported only)  
 **arXiv**: [2612.10905](https://arxiv.org/abs/2612.10905)  
 **Area**: Object Detection  
 **Keywords**: coreset selection, within-class visual concepts, concept coverage, miss rate, submodular optimization  
+**Web**: [https://en.papernotes.org/AAAI2027/object_detection/beyond_class_balance_concept-aware_coreset_selection_for_object_detection/](https://en.papernotes.org/AAAI2027/object_detection/beyond_class_balance_concept-aware_coreset_selection_for_object_detection/)  
 
 ## TL;DR
 

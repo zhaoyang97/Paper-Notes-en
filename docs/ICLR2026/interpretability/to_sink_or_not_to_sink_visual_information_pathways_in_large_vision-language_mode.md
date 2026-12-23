@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 681f56b2cbb3f921
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Sink or Not to Sink: Visual Information Pathways in Large Vision-Language Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 681f56b2cbb3f921
 **Code**: DIYSink Project page to be released  
 **Area**: Multimodal Interpretability / VLM Internal Mechanisms  
 **Keywords**: ViT attention sink, LVLM information flow, visual token interpretation, dynamic token selection, DIYSink  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/](https://en.papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/)  
 
 ## TL;DR
 This paper discovers that ViT sink tokens in Large Vision-Language Models (LVLMs) are not merely noise but propagate into the LLM, carrying coarse-grained high-level visual semantics. It proposes a training-free "sink-to-the-front" strategy and a trainable DIYSink framework to enable models to better utilize sink and non-sink visual information based on task requirements.

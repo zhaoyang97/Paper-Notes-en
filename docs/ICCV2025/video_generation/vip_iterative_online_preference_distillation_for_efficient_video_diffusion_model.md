@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: f25c524dbba4fc1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/vip_iterative_online_preference_distillation_for_efficient_video_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/vip_iterative_online_preference_distillation_for_efficient_video_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # V.I.P.: Iterative Online Preference Distillation for Efficient Video Diffusion Models
+
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/vip_iterative_online_preference_distillation_for_efficient_video_diffusion_model/](https://en.papernotes.org/ICCV2025/video_generation/vip_iterative_online_preference_distillation_for_efficient_video_diffusion_model/)  
 
 | Info | Content |
 |------|------|

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc7bad199399ed7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Chunks and Graphs: Retrieval-Augmented Generation through Triplet-Driven Thinking
 
 **Conference**: ACL2026  
 **arXiv**: [2508.02435](https://arxiv.org/abs/2508.02435)  
 **Code**: https://github.com/Emory-Melody/T2RAG  
 **Area**: Information Retrieval / RAG  
-**Keywords**: Retrieval-Augmented Generation, Atomic Triplets, Multi-hop QA, Iterative Retrieval, Graph-free Knowledge Base
+**Keywords**: Retrieval-Augmented Generation, Atomic Triplets, Multi-hop QA, Iterative Retrieval, Graph-free Knowledge Base  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/](https://en.papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/)  
 
 ## TL;DR
 T2RAG replaces the minimum retrieval unit of RAG from "text chunks/KG nodes" with **atomic triplets**. Off-line, the corpus is extracted into a collection of triplet propositions for indexing. On-line, the LLM decomposes the question into searchable triplets with `?` placeholders, iteratively retrieving evidence from the triplet library to fill in the blanks until all placeholders are resolved to generate the final answer. This achieves an average improvement of up to 11% across six datasets while reducing retrieval costs by up to 45%.

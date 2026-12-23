@@ -15,6 +15,9 @@ content_hash: d7cb824984f95843
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Training of Strong Stochastic Flow Maps
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=e972ELXH6t](https://openreview.net/forum?id=e972ELXH6t)  
 **Code**: [https://github.com/zblasingame/improved-strong-stochastic-flow-maps](https://github.com/zblasingame/improved-strong-stochastic-flow-maps)  
 **Area**: Image Generation  
-**Keywords**: strong stochastic flow maps, flow matching, shifted Legendre polynomials, Wong-Zakai objective, exponential integrators, few-step sampling
+**Keywords**: strong stochastic flow maps, flow matching, shifted Legendre polynomials, Wong-Zakai objective, exponential integrators, few-step sampling  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/](https://en.papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/)  
 
 ## TL;DR
 This paper introduces Improved Strong Stochastic Flow Maps (iSSFM), pairing a shifted Legendre polynomial representation of Brownian paths with a Wong-Zakai derivative-based Eulerian objective (iMF) and an exponentially lifted fine-tuning parameterization to distill pretrained flow models into strong stochastic flow maps, reducing ImageNet-256 $\text{FD}_{\text{DINOv2}}$ by roughly 3x over SSFM at 4 NFE (475.1 to 143.0).

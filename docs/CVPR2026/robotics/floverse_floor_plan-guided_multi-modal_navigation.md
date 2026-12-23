@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 365024b34d7bb204
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FloVerse: Floor Plan-Guided Multi-Modal Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_FloVerse_Floor_Plan-Guided_Multi-Modal_Navigation_CVPR_2026_paper.html)  
 **Code**: https://wikiahuang.github.io/floverse/ (Project Page)  
 **Area**: Embodied Navigation / Robotics  
-**Keywords**: Floor plan prior, Multi-modal navigation, Diffusion policy, Modality masking, Trajectory refinement
+**Keywords**: Floor plan prior, Multi-modal navigation, Diffusion policy, Modality masking, Trajectory refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/](https://en.papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/)  
 
 ## TL;DR
 FloVerse utilizes the floor plan as a unified spatial prior and proposes a navigation task and dataset that merges three target modalities—PointNav, ObjectNav, and ImageNav—into a single model. Using a two-stage diffusion strategy called ThreeDiff (a planner with modality masking + a depth-SDF-based refiner), the method achieves higher success rates and path efficiency across all three modalities compared to mapless approaches or single-modality expert models.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4a1e5a5271aea518
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # CL-LoRA: Continual Low-Rank Adaptation for Rehearsal-Free Class-Incremental Learning
 
 **Conference**: CVPR 2025  
@@ -22,7 +25,8 @@ content_hash: 4a1e5a5271aea518
 **Code**: [JiangpengHe/CL-LoRA](https://github.com/JiangpengHe/CL-LoRA)  
 **Institution**: MIT / Purdue University  
 **Area**: Continual Learning / Model Compression  
-**Keywords**: Class-Incremental Learning, LoRA, PEFT, knowledge distillation, catastrophic forgetting
+**Keywords**: Class-Incremental Learning, LoRA, PEFT, knowledge distillation, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/](https://en.papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/)  
 
 ## TL;DR
 This paper proposes CL-LoRA, which designs a dual-adapter architecture (task-shared + task-specific LoRA). By combining knowledge distillation, gradient reassignment, and learnable block-wise weights, CL-LoRA achieves SOTA continual learning performance with only 0.3% trainable parameters.

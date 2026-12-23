@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15547200f9bb1274
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Temporal and Content Co-Awareness Latent Diffusion for Controllable Hand Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_A_Temporal_and_Content_Co-Awareness_Latent_Diffusion_for_Controllable_Hand_CVPR_2026_paper.html)  
 **Code**: https://github.com/samukahs/TCCA  
 **Area**: Diffusion Models / Controllable Image Generation  
-**Keywords**: Controllable Hand Image Generation, Latent Diffusion, Adaptive Modulation, Pose-Appearance Decoupling, SVD Orthogonal Decomposition
+**Keywords**: Controllable Hand Image Generation, Latent Diffusion, Adaptive Modulation, Pose-Appearance Decoupling, SVD Orthogonal Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/](https://en.papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/)  
 
 ## TL;DR
 Addressing the limitation where pose/appearance control signals are injected with fixed intensity across all denoising steps in controllable hand generation, this paper proposes TCCA. It utilizes a set of learnable queries to align heterogeneous features—noisy latents, 3D pose, and appearance—into a unified space to **dynamically adjust** injection intensity **step-by-step**. Complementing this is a pose-invariant appearance encoder using SVD orthogonal decomposition to remove pose artifacts. The method outperforms FoundHand across FID/LPIPS/PCK metrics on datasets like InterHand2.6M.

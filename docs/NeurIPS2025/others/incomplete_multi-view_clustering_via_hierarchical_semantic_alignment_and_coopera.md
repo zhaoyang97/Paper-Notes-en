@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3979df8c685afca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/incomplete_multi-view_clustering_via_hierarchical_semantic_alignment_and_coopera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/incomplete_multi-view_clustering_via_hierarchical_semantic_alignment_and_coopera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incomplete Multi-view Clustering via Hierarchical Semantic Alignment and Cooperative Completion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.13887](https://arxiv.org/abs/2510.13887)  
 **Code**: [GitHub](https://github.com/XiaojianDing/2025-NeurIPS-HSACC)  
 **Area**: LLM Evaluation
-**Keywords**: Incomplete multi-view clustering, hierarchical semantic alignment, dynamic weighted fusion, MMD, cooperative completion
+**Keywords**: Incomplete multi-view clustering, hierarchical semantic alignment, dynamic weighted fusion, MMD, cooperative completion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/incomplete_multi-view_clustering_via_hierarchical_semantic_alignment_and_coopera/](https://en.papernotes.org/NeurIPS2025/others/incomplete_multi-view_clustering_via_hierarchical_semantic_alignment_and_coopera/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7b76d7d293a1eac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Length: Quantifying Long-Range Information for Long-Context LLM Pretraining Data
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=C9TDQ8Wwx7](https://openreview.net/forum?id=C9TDQ8Wwx7)  
 **Code**: To be confirmed  
 **Area**: LLM Pretraining / Long Context / Data Selection  
-**Keywords**: Long-context Pretraining, Data Selection, Information Gain, Conditional Mutual Information, KL Divergence
+**Keywords**: Long-context Pretraining, Data Selection, Information Gain, Conditional Mutual Information, KL Divergence  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/](https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/)  
 
 ## TL;DR
 Addressing the overlooked fact that "long text $\neq$ long-range dependency," this paper proposes LongFilter. It quantifies the "information gain from extended context" by comparing a language model's prediction distributions under long vs. short context for each token. Samples that are long but predictable using only local context are filtered out. Continuing pretraining LLaMA-3-8B (8K $\rightarrow$ 64K) with filtered data yields an average improvement of over 2 points on HELMET, LongBench, and RULER, achieving equivalent performance with approximately half the data.

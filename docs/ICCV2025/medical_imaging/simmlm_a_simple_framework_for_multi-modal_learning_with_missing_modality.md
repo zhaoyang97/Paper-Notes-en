@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04fe3994cd416c3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/simmlm_a_simple_framework_for_multi-modal_learning_with_missing_modality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/simmlm_a_simple_framework_for_multi-modal_learning_with_missing_modality/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimMLM: A Simple Framework for Multi-modal Learning with Missing Modality
 
 **Conference**: ICCV 2025  
 **arXiv**: [2507.19264](https://arxiv.org/abs/2507.19264)  
 **Code**: [https://github.com/LezJ/SimMLM](https://github.com/LezJ/SimMLM)  
 **Area**: Medical Imaging  
-**Keywords**: multi-modal learning, missing modality, mixture of experts, ranking loss, brain tumor segmentation
+**Keywords**: multi-modal learning, missing modality, mixture of experts, ranking loss, brain tumor segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/simmlm_a_simple_framework_for_multi-modal_learning_with_missing_modality/](https://en.papernotes.org/ICCV2025/medical_imaging/simmlm_a_simple_framework_for_multi-modal_learning_with_missing_modality/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 402f503cdf777910
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/simple_approximation_and_derivative_free_inference-time_scaling_for_diffusion_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/simple_approximation_and_derivative_free_inference-time_scaling_for_diffusion_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simple Approximation and Derivative Free Inference-Time Scaling for Diffusion Models via Sequential Monte Carlo on Path Measures
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 402f503cdf777910
 **Code**: Not released  
 **Area**: Diffusion Models / Inference-time Guidance / Sequential Monte Carlo  
 **Keywords**: Inference-time scaling, Girsanov Theorem, Path-space SMC, Derivative-free guidance, reward-tilted sampling  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/simple_approximation_and_derivative_free_inference-time_scaling_for_diffusion_mo/](https://en.papernotes.org/ICML2026/image_generation/simple_approximation_and_derivative_free_inference-time_scaling_for_diffusion_mo/)  
 
 ## TL;DR
 The authors upgrade inference-time reward guidance for diffusion models from "particle-space SMC + high-order derivatives" to "path-space SMC + Girsanov likelihood ratios," resulting in the URGE algorithm. Each trajectory only requires a first-order gradient of the guidance $G$ and an accumulated simple Itô term as weight, completely eliminating the need for derivatives of the reward $r$, the Hessian, or score estimation. It matches or exceeds FK-Corrector / AFDPS / FK-Steering on GMM, inverse problems, and text-to-image tasks.

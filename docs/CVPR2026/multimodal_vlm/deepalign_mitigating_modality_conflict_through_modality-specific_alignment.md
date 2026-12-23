@@ -11,6 +11,9 @@ date: 2026-05-08
 content_hash: b85effd3e1519f7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepAlign: Mitigating Modality Conflict through Modality-Specific Alignment
 
 **Conference**: CVPR 2026  
@@ -18,6 +21,7 @@ content_hash: b85effd3e1519f7f
 **Code**: None  
 **Area**: Multimodal VLM  
 **Keywords**: Modality Conflict / Representation Intervention / Structure-Induced Distillation / MLLM Post-training / DINOv2  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/)  
 
 ## TL;DR
 Addressing the "modality conflict" in MLLMs—where visual integration degrades linguistic performance and fails to capture fine-grained details—DeepAlign introduces a plug-and-play post-training framework. It uses classifier gradients to identify and push "modality-specific components" of visual representations toward the LLM's text embedding space, while distilling patch structural relationships from DINOv2 into the MLLM's visual hidden states. By training only an inserted adapter (200M parameters), DeepAlign achieves consistent gains across three major MLLMs on over ten benchmarks and activates emergent capabilities like multimodal in-context learning.

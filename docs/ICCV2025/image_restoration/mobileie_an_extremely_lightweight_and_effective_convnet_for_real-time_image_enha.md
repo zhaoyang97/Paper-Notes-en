@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71bd636a0441bbcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/mobileie_an_extremely_lightweight_and_effective_convnet_for_real-time_image_enha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/mobileie_an_extremely_lightweight_and_effective_convnet_for_real-time_image_enha/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.01838](https://arxiv.org/abs/2507.01838)  
 **Code**: [https://github.com/AVC2-UESTC/MobileIE.git](https://github.com/AVC2-UESTC/MobileIE.git)  
 **Area**: Image Enhancement / Image Restoration
-**Keywords**: Mobile image enhancement, re-parameterization, lightweight CNN, real-time inference, attention mechanism
+**Keywords**: Mobile image enhancement, re-parameterization, lightweight CNN, real-time inference, attention mechanism  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/mobileie_an_extremely_lightweight_and_effective_convnet_for_real-time_image_enha/](https://en.papernotes.org/ICCV2025/image_restoration/mobileie_an_extremely_lightweight_and_effective_convnet_for_real-time_image_enha/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fd7c592f5f65372
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bootstrapping Video Semantic Segmentation Model via Distillation-assisted Test-Time Adaptation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.10950](https://arxiv.org/abs/2604.10950)  
 **Code**: https://github.com/jihun1998/DiTTA (Available)  
 **Area**: Video Understanding / Semantic Segmentation / Test-Time Adaptation  
-**Keywords**: Video Semantic Segmentation, Test-Time Adaptation, SAM2 Distillation, Temporal Consistency, Unlabeled
+**Keywords**: Video Semantic Segmentation, Test-Time Adaptation, SAM2 Distillation, Temporal Consistency, Unlabeled  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/](https://en.papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/)  
 
 ## TL;DR
 DiTTA utilizes a lightweight temporal add-on to perform test-time adaptation (TTA) on the initial frames of a test video for an image semantic segmentation (ISS) model. By distilling the temporal propagation capabilities of SAM2, it "bootstraps" the model into a video-specific VSS model. The model is subsequently frozen for high-speed inference on the remaining frames without requiring video labels, outperforming fully supervised VSS methods on VSPW.

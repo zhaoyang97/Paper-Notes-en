@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab92d572ef3155ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/trap_targeted_redirecting_of_agentic_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/trap_targeted_redirecting_of_agentic_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRAP: Targeted Redirecting of Agentic Preferences
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23518](https://arxiv.org/abs/2505.23518)  
 **Code**: [https://github.com/uiuc-focal-lab/TRAP](https://github.com/uiuc-focal-lab/TRAP)  
 **Area**: AI Safety
-**Keywords**: adversarial attack, vision-language models, semantic injection, agentic safety, diffusion models
+**Keywords**: adversarial attack, vision-language models, semantic injection, agentic safety, diffusion models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/trap_targeted_redirecting_of_agentic_preferences/](https://en.papernotes.org/NeurIPS2025/llm_safety/trap_targeted_redirecting_of_agentic_preferences/)  
 
 ## TL;DR
 

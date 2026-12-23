@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: e0ec34256af0dba2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Admissible Heuristics for A*: Theory and Practice
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: e0ec34256af0dba2
 **Code**: TBD (PDB data from HOG2 repository nathansttt/hog2)  
 **Area**: Learning Theory / Heuristic Search (A* Learnable Heuristics)  
 **Keywords**: admissible heuristic, A* search, sample complexity, pseudo-dimension, generalization bound, pattern database, Rubik's Cube  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/](https://en.papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/)  
 
 ## TL;DR
 The paper formalizes "learning A* heuristic functions" as a constrained optimization problem. It proposes the Cross-Entropy Admissibility (CEA) loss to enforce admissibility (never overestimate) during training and provides a generalization sample complexity bound using pseudo-dimension that depends on network size rather than graph size. On Rubik's Cube, the learned heuristics are nearly perfectly admissible and stronger than compressed PDBs of the same size.

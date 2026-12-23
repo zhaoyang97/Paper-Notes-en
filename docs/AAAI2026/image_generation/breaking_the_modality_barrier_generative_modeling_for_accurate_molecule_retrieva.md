@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b8a1bd4fcadb5a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/breaking_the_modality_barrier_generative_modeling_for_accurate_molecule_retrieva/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/breaking_the_modality_barrier_generative_modeling_for_accurate_molecule_retrieva/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Modality Barrier: Generative Modeling for Accurate Molecule Retrieval from Mass Spectra
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06259](https://arxiv.org/abs/2511.06259)  
 **Code**: None  
 **Area**: Cross-modal Retrieval / Generative Language Models
-**Keywords**: Mass spectrometry, molecule retrieval, cross-modal alignment, generative retrieval, contrastive learning
+**Keywords**: Mass spectrometry, molecule retrieval, cross-modal alignment, generative retrieval, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/breaking_the_modality_barrier_generative_modeling_for_accurate_molecule_retrieva/](https://en.papernotes.org/AAAI2026/image_generation/breaking_the_modality_barrier_generative_modeling_for_accurate_molecule_retrieva/)  
 
 ## TL;DR
 

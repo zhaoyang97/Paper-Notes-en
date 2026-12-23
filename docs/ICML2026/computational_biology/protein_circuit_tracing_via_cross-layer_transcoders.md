@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 634e88fb392462b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protein Circuit Tracing via Cross-layer Transcoders
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.12026](https://arxiv.org/abs/2602.12026)  
 **Code**: https://github.com/amirgroup-codes/ProtoMech  
 **Area**: Protein Language Models / Mechanistic Interpretability / Circuit Discovery / Biological Foundation Models  
-**Keywords**: pLM, ESM2, cross-layer transcoder, circuit tracing, steering
+**Keywords**: pLM, ESM2, cross-layer transcoder, circuit tracing, steering  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/](https://en.papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/)  
 
 ## TL;DR
 The authors adapt cross-layer transcoders from NLP to the protein language model (pLM) ESM2, proposing the ProtoMech framework. This framework recovers 79% of downstream performance using sparse latent circuits composed of < 1% of total latents and enables designing high-fitness protein variants by steering along the discovered circuits, outperforming baselines in over 70% of cases.

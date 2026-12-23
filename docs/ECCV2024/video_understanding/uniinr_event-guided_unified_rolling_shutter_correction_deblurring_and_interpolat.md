@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e251181b3fa922a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniINR: Event-guided Unified Rolling Shutter Correction, Deblurring, and Interpolation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2305.15078](https://arxiv.org/abs/2305.15078)  
 **Code**: [Yes](https://github.com/yunfanLu/UniINR)  
 **Area**: Video Understanding  
-**Keywords**: Event Camera, Rolling Shutter Correction, Deblurring, Video Frame Interpolation, Implicit Neural Representation
+**Keywords**: Event Camera, Rolling Shutter Correction, Deblurring, Video Frame Interpolation, Implicit Neural Representation  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/](https://en.papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/)  
 
 ## TL;DR
 

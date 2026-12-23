@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a5baa515fb34860
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastFlow: Accelerating The Generative Flow Matching Models with Bandit Inference
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wWkyL8D9xd](https://openreview.net/forum?id=wWkyL8D9xd)  
 **Code**: https://github.com/Div290/FastFlow  
 **Area**: Diffusion/Flow Matching Generation · Inference Acceleration  
-**Keywords**: Flow Matching, Inference Acceleration, Multi-Armed Bandit, Finite Difference Extrapolation, Training-free
+**Keywords**: Flow Matching, Inference Acceleration, Multi-Armed Bandit, Finite Difference Extrapolation, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/](https://en.papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/)  
 
 ## TL;DR
 FastFlow is a training-free, plug-and-play inference acceleration framework for flow matching (FM). It approximates redundant denoising steps that are "nearly linear" at zero cost using finite difference extrapolation, and employs a Multi-Armed Bandit (MAB) to online decide the safe jump length at each step. It achieves over 2.6× acceleration on image/video generation and editing tasks with minimal quality degradation.

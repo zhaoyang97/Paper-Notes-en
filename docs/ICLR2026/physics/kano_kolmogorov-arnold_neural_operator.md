@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c33d5d0d44bfe6ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/) for clean math rendering, diagrams, and cross-venue search.
+
 # KANO: Kolmogorov–Arnold Neural Operator
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c33d5d0d44bfe6ee
 **Code**: TBD  
 **Area**: Applied to Physical Sciences / Neural Operators  
 **Keywords**: Neural Operators, KAN, Pseudo-differential operators, Symbolic Interpretability, Variable-coefficient PDEs, Quantum Hamiltonian Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/](https://en.papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/)  
 
 ## TL;DR
 KANO embeds KAN sub-networks into the pseudo-differential operator framework, jointly parameterizing the operator in both frequency and spatial bases. This breaks the pure spectral bottleneck of the Fourier Neural Operator (FNO), enabling robust generalization on variable-coefficient PDEs and allowing the learned operator to be read as closed-form symbolic formulas (coefficient accuracy up to four decimal places).

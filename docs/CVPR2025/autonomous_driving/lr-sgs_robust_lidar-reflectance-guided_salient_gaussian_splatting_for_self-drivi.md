@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ed58386c136108b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LR-SGS: Robust LiDAR-Reflectance-Guided Salient Gaussian Splatting for Self-Driving Scene Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12647](https://arxiv.org/abs/2603.12647)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Reconstruction  
-**Keywords**: 3D Gaussian Splatting, LiDAR Reflectance, Salient Gaussian, Autonomous Driving Scene Reconstruction, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, LiDAR Reflectance, Salient Gaussian, Autonomous Driving Scene Reconstruction, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/](https://en.papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/)  
 
 ## TL;DR
 LR-SGS proposes a robust LiDAR-reflectance-guided salient Gaussian splatting method, introducing structure-aware salient Gaussian representations (initialized by LiDAR geometry and reflectance feature points) and an illumination-invariant reflectance channel as extra constraints. On the challenging scenes (complex lighting) of the Waymo dataset, its PSNR outperforms OmniRe by 1.18 dB.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2eb3d577e5130406
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # PepTune: De Novo Generation of Therapeutic Peptides with Multi-Objective-Guided Discrete Diffusion
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.17780](https://arxiv.org/abs/2412.17780)  
 **Code**: [https://huggingface.co/ChatterjeeLab/PepTune](https://huggingface.co/ChatterjeeLab/PepTune)  
 **Area**: Computational Biology  
-**Keywords**: Therapeutic peptide design, discrete diffusion, multi-objective optimization, MCTS, SMILES
+**Keywords**: Therapeutic peptide design, discrete diffusion, multi-objective optimization, MCTS, SMILES  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/](https://en.papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/)  
 
 ## TL;DR
 PepTune combines a Masked Discrete Language Model (MDLM) with a Monte Carlo Tree Search (MCTS) multi-objective-guided strategy within the discrete peptide SMILES space to optimize multiple therapeutic properties (binding affinity, solubility, membrane permeability, etc.) simultaneously, enabling the de novo design of peptide drugs containing non-canonical amino acids and cyclization modifications.

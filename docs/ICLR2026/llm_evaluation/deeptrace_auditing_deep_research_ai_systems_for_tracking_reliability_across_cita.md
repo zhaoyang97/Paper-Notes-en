@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1beed3d2fc1bf5b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepTRACE: Auditing Deep Research AI Systems for Tracking Reliability Across Citations and Evidence
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QkaeTea16Y](https://openreview.net/forum?id=QkaeTea16Y)  
 **Code**: https://github.com/SalesforceAIResearch/answer-engine-eval  
 **Area**: LLM Evaluation / Agent Auditing  
-**Keywords**: Deep Research Agents, Generative Search Engines, Citation Reliability, Factual Support, Sociotechnical Evaluation
+**Keywords**: Deep Research Agents, Generative Search Engines, Citation Reliability, Factual Support, Sociotechnical Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/](https://en.papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/)  
 
 ## TL;DR
 DeepTRACE translates real-world failure modes identified by the community into 8 computable metrics to perform end-to-end auditing of Generative Search Engines (GSE) and Deep Research (DR) agents. It reveals that these systems generally suffer from one-sided expression, overconfidence, and a high volume of statements that "cite sources without actually being supported by them," with citation accuracy ranging only between 40–80%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b817353bde760ba6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/inference-time_reward_hacking_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/inference-time_reward_hacking_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Reward Hacking in Large Language Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.19248](https://arxiv.org/abs/2506.19248)  
 **Code**: None  
 **Area**: Recommender Systems
-**Keywords**: reward hacking, inference-time alignment, Best-of-N, winner's curse, hedging
+**Keywords**: reward hacking, inference-time alignment, Best-of-N, winner's curse, hedging  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/inference-time_reward_hacking_in_large_language_models/](https://en.papernotes.org/NeurIPS2025/recommender/inference-time_reward_hacking_in_large_language_models/)  
 
 ## TL;DR
 This paper mathematically proves that inference-time alignment methods (e.g., BoN) inevitably exhibit reward hacking (true reward first increases then decreases) when optimizing a proxy reward. It proposes Best-of-Poisson (BoP) sampling to approximate the optimal KL-reward trade-off distribution, and designs the HedgeTune algorithm to locate the optimal inference-time parameter via one-dimensional root-finding, effectively mitigating reward hacking in both mathematical reasoning and human preference settings.

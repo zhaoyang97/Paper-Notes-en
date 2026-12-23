@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b6ec308a2256627
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward is Enough: LLMs are In-Context Reinforcement Learners
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=keCXNHOe4W](https://openreview.net/forum?id=keCXNHOe4W)  
 **Code**: None  
 **Area**: Reinforcement Learning / Test-time Scaling / LLM Reasoning  
-**Keywords**: In-Context Reinforcement Learning, ICRL, Test-time Self-improvement, Scalar Reward, Multi-turn Prompting
+**Keywords**: In-Context Reinforcement Learning, ICRL, Test-time Self-improvement, Scalar Reward, Multi-turn Prompting  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/)  
 
 ## TL;DR
 This paper discovers that Reinforcement Learning behaviors emerge in LLMs during the inference phase (In-Context RL, ICRL). By concatenating past responses and corresponding scalar rewards into the context through multi-turn prompting, the model's response quality monotonically improves with context growth. It significantly outperforms Self-Refine and Reflexion on Game of 24, Creative Writing, ScienceWorld, and AIME/HMMT, remaining effective even when rewards are generated through self-evaluation.

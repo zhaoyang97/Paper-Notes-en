@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b55554a13a7b769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-Bridge: Bidirectional Diffusion Bridges for Low-Light Image Enhancement
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3b55554a13a7b769
 **Code**: Not available  
 **Area**: Image Restoration / Diffusion Models  
 **Keywords**: Low-light enhancement, Diffusion bridge, Bidirectional consistency, DDBM, Content fidelity  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/](https://en.papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/)  
 
 ## TL;DR
 This work integrates "low-light to normal-light" enhancement and "normal-light to low-light" degradation into a **single symmetric diffusion bridge**. By training a shared U-Net with a bidirectional consistency constraint as implicit regularization, the model significantly outperforms existing SOTA in fidelity (PSNR/LPIPS).

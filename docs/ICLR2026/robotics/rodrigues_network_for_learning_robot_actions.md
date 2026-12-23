@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f16d9e224478e2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rodrigues Network for Learning Robot Actions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IZHk6BXBST](https://openreview.net/forum?id=IZHk6BXBST)  
 **Code**: None  
 **Area**: Robotics / Embodied AI / Neural Network Architecture  
-**Keywords**: Articulated robots, forward kinematics, inductive bias, Rodrigues' rotation formula, imitation learning
+**Keywords**: Articulated robots, forward kinematics, inductive bias, Rodrigues' rotation formula, imitation learning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/](https://en.papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/)  
 
 ## TL;DR
 This paper transforms the classical Rodrigues' rotation formula into a learnable Neural Rodrigues Operator and constructs RodriNet, an architecture that explicitly encodes joint kinematic structures. RodriNet significantly outperforms general backbones like MLP, GCN, and Transformer across four categories of tasks: forward kinematics fitting, motion prediction, robot arm imitation learning, and single-image hand reconstruction.

@@ -15,13 +15,17 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/gui_pra_process_reward_agents_for_gui_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/gui_pra_process_reward_agents_for_gui_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUI-PRA: Process Reward Agents for GUI Tasks
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1304/)  
 **Code**: [https://github.com/YuanDaoze/GUI-PRA](https://github.com/YuanDaoze/GUI-PRA)  
 **Area**: LLM Agent  
-**Keywords**: GUI Agent, Process Reward Model, Experience Injection, Autoregressive Perception, Active Evidence Seeking
+**Keywords**: GUI Agent, Process Reward Model, Experience Injection, Autoregressive Perception, Active Evidence Seeking  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/gui_pra_process_reward_agents_for_gui_tasks/](https://en.papernotes.org/EMNLP2026/llm_agent/gui_pra_process_reward_agents_for_gui_tasks/)  
 
 ## TL;DR
 Addressing the evaluative knowledge gap and visual ambiguity inherent to static, single-pass scoring in standard Process Reward Models (PRMs), GUI-PRA decouples what to verify from how to verify via experience-injected criterion synthesis and criterion-guided autoregressive visual tool perception, turning verification into an active investigation that markedly boosts long-horizon GUI task success.

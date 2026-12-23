@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47550588aa398acf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/random_registers_for_cross-domain_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/random_registers_for_cross-domain_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Registers for Cross-Domain Few-Shot Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.02843](https://arxiv.org/abs/2506.02843)  
 **Code**: [shuaiyi308/REAP](https://github.com/shuaiyi308/REAP)  
 **Area**: LLM Evaluation  
-**Keywords**: Cross-Domain Few-Shot Learning, Vision Transformer, Random Registers, Attention Perturbation, Sharpness-Aware Minimization
+**Keywords**: Cross-Domain Few-Shot Learning, Vision Transformer, Random Registers, Attention Perturbation, Sharpness-Aware Minimization  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/random_registers_for_cross-domain_few-shot_learning/](https://en.papernotes.org/ICML2025/llm_nlp/random_registers_for_cross-domain_few-shot_learning/)  
 
 ## TL;DR
 

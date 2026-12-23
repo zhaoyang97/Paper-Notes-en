@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 0c0139629fa37a25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/) for clean math rendering, diagrams, and cross-venue search.
+
 # World4Drive: End-to-End Autonomous Driving via Intention-aware Physical Latent World Model
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 0c0139629fa37a25
 - **Code**: [GitHub](https://github.com/ucaszyp/World4Drive)
 - **Area**: Autonomous Driving
 - **Keywords**: End-to-end autonomous driving, world model, multimodal intention, visual foundation model, self-supervised learning
+- **Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/](https://en.papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/)
 
 ## TL;DR
 

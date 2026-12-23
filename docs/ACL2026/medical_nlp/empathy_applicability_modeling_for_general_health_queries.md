@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 565f30febd2aa9ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/empathy_applicability_modeling_for_general_health_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/empathy_applicability_modeling_for_general_health_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empathy Applicability Modeling for General Health Queries
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2601.09696](https://arxiv.org/abs/2601.09696)  
 **Code**: https://github.com/shanmrandhawa/Empathy-Applicability-Framework  
 **Area**: Medical NLP / Clinical Empathy Modeling  
-**Keywords**: clinical empathy, health queries, empathy applicability, annotation framework, RoBERTa classifier
+**Keywords**: clinical empathy, health queries, empathy applicability, annotation framework, RoBERTa classifier  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/empathy_applicability_modeling_for_general_health_queries/](https://en.papernotes.org/ACL2026/medical_nlp/empathy_applicability_modeling_for_general_health_queries/)  
 
 ## TL;DR
 This paper proposes the Empathy Applicability Framework (EAF) to determine whether it is "appropriate" to express emotional reactions or interpretive understanding in single-turn health queries. By constructing a benchmark with human and GPT-4o annotations and training classifiers, the study provides upstream signals for empathy requirement identification in medical LLMs before response generation.

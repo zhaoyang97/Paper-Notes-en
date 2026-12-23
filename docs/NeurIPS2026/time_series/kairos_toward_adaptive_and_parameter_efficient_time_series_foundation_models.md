@@ -14,6 +14,9 @@ tags:
 content_hash: 1e0bba93cd560e9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kairos: Toward Adaptive and Parameter-Efficient Time Series Foundation Models
 
 **Conference**: NeurIPS2026 (task-list placement; this note follows arXiv v4)  
@@ -21,6 +24,7 @@ content_hash: 1e0bba93cd560e9d
 **Paper**: [Project page](https://foundation-model-research.github.io/Kairos)  
 **Area**: Time Series  
 **Keywords**: adaptive patching, mixture-of-size encoding, dynamic rotary positional encoding, multi-patch prediction, zero-shot forecasting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/](https://en.papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/)  
 
 ## TL;DR
 

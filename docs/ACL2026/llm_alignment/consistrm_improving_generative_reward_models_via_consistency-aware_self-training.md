@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1f6abda1ff5b48a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/consistrm_improving_generative_reward_models_via_consistency-aware_self-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/consistrm_improving_generative_reward_models_via_consistency-aware_self-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConsistRM: Improving Generative Reward Models via Consistency-Aware Self-Training
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.07484](https://arxiv.org/abs/2604.07484)  
 **Code**: [GitHub](https://github.com/yuliangCarmelo/ConsistRM)  
 **Area**: RLHF Alignment / Reward Model  
-**Keywords**: Generative Reward Models, Self-training, Consistency-aware, Pseudo-labels, Position bias
+**Keywords**: Generative Reward Models, Self-training, Consistency-aware, Pseudo-labels, Position bias  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/consistrm_improving_generative_reward_models_via_consistency-aware_self-training/](https://en.papernotes.org/ACL2026/llm_alignment/consistrm_improving_generative_reward_models_via_consistency-aware_self-training/)  
 
 ## TL;DR
 

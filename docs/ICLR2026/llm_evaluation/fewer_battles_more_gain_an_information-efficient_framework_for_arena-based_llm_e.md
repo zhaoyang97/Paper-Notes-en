@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8d8a3cf990fd4853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fewer Battles, More Gain: An Information-Efficient Framework for Arena-based LLM Evaluation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8d8a3cf990fd4853
 **Code**: [https://github.com/Liuz-rui/Adaptive-Arena](https://github.com/Liuz-rui/Adaptive-Arena)  
 **Area**: LLM Evaluation / Arena Evaluation  
 **Keywords**: Arena Evaluation, ELO Rating, Fisher Information, Active Sampling, A/D-optimal Experimental Design, Labeling Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/](https://en.papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/)  
 
 ## TL;DR
 The selection of "which two models should battle" in an Arena is modeled as an optimal experimental design problem. By utilizing the A-optimal/D-optimal criteria of the Fisher Information Matrix to actively select battles with the highest information gain, the framework achieves more reliable rankings with the same amount of human labeling, effectively realizing "fewer battles, more gain."

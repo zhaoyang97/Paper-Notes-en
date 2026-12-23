@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d62f27efeb92bc66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Attention via Feature Sparsity
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UspMJlGusi](https://openreview.net/forum?id=UspMJlGusi)  
 **Code**: https://github.com/YannX1e/Sparse-Feature-Attention  
 **Area**: LLM Efficiency  
-**Keywords**: Efficient Attention, Feature Sparsity, Long Context, FlashAttention, KV-cache
+**Keywords**: Efficient Attention, Feature Sparsity, Long Context, FlashAttention, KV-cache  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/)  
 
 ## TL;DR
 This paper accelerates attention by exploring a neglected axis—instead of pruning tokens, it applies Top-$k$ feature sparsification to each $d$-dimensional query/key vector. This allows attention scores to be precisely calculated only on a few coordinates co-activated by queries and keys. Combined with an IO-aware FlashSFA kernel to avoid materializing the $n\times n$ score matrix, the computational complexity of $QK^\top$ is reduced from $\Theta(n^2d)$ to $\Theta(n^2k^2/d)$. It achieves up to 2.5× speedup and nearly 50% savings in both FLOPs and KV-cache while matching dense precision on GPT-2 / Qwen3.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17ccc1cddf6b0cc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # QAQ: Bidirectional Semantic Coherence for Selecting High-Quality Synthetic Code Instructions
 
 **Conference**: ACL2026  
 **arXiv**: [2603.12165](https://arxiv.org/abs/2603.12165)  
 **Code**: Not open-sourced  
 **Area**: Code Intelligence / Synthetic Data Selection  
-**Keywords**: Synthetic Code Instructions, Data Selection, Reverse Mutual Information, Hard Samples, Model Disagreement
+**Keywords**: Synthetic Code Instructions, Data Selection, Reverse Mutual Information, Hard Samples, Model Disagreement  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/](https://en.papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/)  
 
 ## TL;DR
 QAQ starts from the reverse semantic consistency of "whether the answer can infer the question," utilizing stratified RMI and disagreement between strong and weak models to filter synthetic code instructions. Using only 25% of WarriorCoder data, it approaches full-scale training performance and significantly outperforms traditional data selection metrics like IFD.

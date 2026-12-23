@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc75cd9bb6d2580b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reliable Detection of Empty Space: Conditional Marked Point Processes for Object Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M2KLWLHzX0](https://openreview.net/forum?id=M2KLWLHzX0)  
 **Code**: https://github.com/CMPPP-CV/cmpppnet  
 **Area**: Object Detection / Uncertainty Estimation / Autonomous Driving Perception  
-**Keywords**: Marked Point Processes, Spatial Statistics, Confidence Calibration, Empty Space Detection, Likelihood Training
+**Keywords**: Marked Point Processes, Spatial Statistics, Confidence Calibration, Empty Space Detection, Likelihood Training  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/](https://en.papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/)  
 
 ## TL;DR
 Object detection is reformulated as a "Conditional Marked Poisson Point Process" (CMPPP), where object centers are points and dimensions/classes are marks. Trained end-to-end via maximum likelihood, the model provides well-calibrated probability estimates for "whether a specific region is truly free of obstacles (passable)" while maintaining detection accuracy comparable to standard detectors.

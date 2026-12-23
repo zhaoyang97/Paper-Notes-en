@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 4d99db22a81e4e41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # WaterKron and FlipFlop Hessian: Information-Theoretically Grounded Quantization with Kronecker-Factored Hessians
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.14706](https://arxiv.org/abs/2609.14706)  
 **OpenReview**: [https://openreview.net/forum?id=khyAiOYkPl](https://openreview.net/forum?id=khyAiOYkPl)  
 **Area**: Model Compression  
-**Keywords**: Post-Training Quantization, Kronecker-Factored Hessian, Waterfilling Rate Allocation, FlipFlop Hessian, Rate-Distortion Theory
+**Keywords**: Post-Training Quantization, Kronecker-Factored Hessian, Waterfilling Rate Allocation, FlipFlop Hessian, Rate-Distortion Theory  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/](https://en.papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/)  
 
 ## TL;DR
 This paper extends high-rate waterfilling precision allocation to two-sided GPTQ (WaterKron), characterizes its full-Hessian distortion through an explicit Kronecker-Hessian mismatch factor $\Phi$, and derives the FlipFlop Hessian via Gaussian covariance fitting, consistently outperforming input-only, marginal, and Frobenius-based Hessians in 2-bit LLM quantization.

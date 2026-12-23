@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56398d654b5dafed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Will Multimodal Models Be Dazzled by Multi-Image Visual Puzzles?
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Will_Multimodal_Models_Be_Dazzled_by_Multi_Image_Visual_Puzzles_CVPR_2026_paper.html)  
 **Code**: https://huggingface.co/datasets/queyuecanyang/MIRACLE (Dataset)  
 **Area**: Multimodal VLM  
-**Keywords**: Multi-image Reasoning, Visual Puzzles, Benchmark, Cross-image Dependency, Sorting Tasks
+**Keywords**: Multi-image Reasoning, Visual Puzzles, Benchmark, Cross-image Dependency, Sorting Tasks  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/](https://en.papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/)  
 
 ## TL;DR
 This paper proposes the **MIRACLE** benchmark—an evaluation set containing 4,000 problems and 29,400 images, with an average of 7.35 images per problem (up to 14). It forces models to perform cross-image relational reasoning to arrive at correct answers. Results indicate that even the strongest model, Gemini-2.5-Pro, achieves only 55.91%. All models collapse on high visual density tasks like jigsaw puzzles and numerical constraint reasoning, exposing significant weaknesses in current MLLMs regarding structured and collaborative visual reasoning.

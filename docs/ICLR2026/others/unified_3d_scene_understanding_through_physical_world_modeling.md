@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa277705dd16ddc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified 3D Scene Understanding Through Physical World Modeling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NQq9JLMfNN](https://openreview.net/forum?id=NQq9JLMfNN)  
 **Code**: TBD  
 **Area**: Others  
-**Keywords**: 3D scene understanding, physical world model, optical flow control, novel view synthesis, depth estimation
+**Keywords**: 3D scene understanding, physical world model, optical flow control, novel view synthesis, depth estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/](https://en.papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/)  
 
 ## TL;DR
 3WM unifies RGB image patches, optical flow patches, and camera poses into a random-access probabilistic graphical model. Using GPT-style autoregressive prediction, it completes novel view synthesis (NVS), 3D object manipulation, and self-supervised depth estimation within a single prompt interface, outperforming specialized models on multiple real-world benchmarks.

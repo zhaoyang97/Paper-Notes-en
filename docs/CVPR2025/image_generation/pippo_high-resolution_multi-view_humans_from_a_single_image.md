@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6ef91b4dbc59d39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/pippo_high-resolution_multi-view_humans_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/pippo_high-resolution_multi-view_humans_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pippo: High-Resolution Multi-View Humans from a Single Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.07785](https://arxiv.org/abs/2502.07785)  
 **Code**: [Project Page](http://yashkant.github.io/pippo)  
 **Area**: Image Generation  
-**Keywords**: Multi-View Generation, Human Reconstruction, Diffusion Transformer, Attention Bias, 3D Consistency
+**Keywords**: Multi-View Generation, Human Reconstruction, Diffusion Transformer, Attention Bias, 3D Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/pippo_high-resolution_multi-view_humans_from_a_single_image/](https://en.papernotes.org/CVPR2025/image_generation/pippo_high-resolution_multi-view_humans_from_a_single_image/)  
 
 ## TL;DR
 

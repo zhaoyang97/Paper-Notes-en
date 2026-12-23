@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe97b5885cec2fd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointThinker: Point-Incentivized Parallel Thinking for Multimodal Large Language Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_PointThinker_Point-Incentivized_Parallel_Thinking_for_Multimodal_Large_Language_Model_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Repository address not provided; ⚠️ subject to the original text)  
 **Area**: Multimodal VLM  
-**Keywords**: Parallel Thinking, Multimodal Reasoning, Reinforcement Learning, Dense Reward, Credit Assignment
+**Keywords**: Parallel Thinking, Multimodal Reasoning, Reinforcement Learning, Dense Reward, Credit Assignment  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/)  
 
 ## TL;DR
 PointThinker enables Multimodal Large Language Models (MLLM) to explicitly list multiple "key points" in an image during inference and develop independent reasoning paths around each point, thereby amplifying the diversity of parallel thinking. It employs a point-level dense reward RL method, GPPO, which assigns different rewards to "useful points" and "ineffective points" within the same thinking chain. This method improves Qwen2.5-VL-7B by +4~6 points on difficult benchmarks such as HallusionBench.

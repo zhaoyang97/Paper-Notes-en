@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 743970ee62f3bce5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Region-Wise Correspondence Prediction between Manga Line Art Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Region-Wise_Correspondence_Prediction_between_Manga_Line_Art_Images_CVPR_2026_paper.html)  
 **Code**: https://github.com/liyingxuan1012/r2r-lineart-correspondence  
 **Area**: Line Art Understanding / Region Correspondence / Manga & Animation Processing  
-**Keywords**: Manga Line Art, Region Correspondence, Transformer, Patch Similarity, Edge-Aware Segmentation
+**Keywords**: Manga Line Art, Region Correspondence, Transformer, Patch Similarity, Edge-Aware Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/](https://en.papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/)  
 
 ## TL;DR
 This paper introduces the task of "directly predicting region-level correspondences from unlabeled raw manga line art pairs." It employs a combined ViT + Multiplex Transformer to jointly learn intra-image structural grouping and cross-image similarity. Combined with edge-aware post-processing to transform patch similarities into pixel-level region segmentation and matching, the method achieves 78.4–84.4% region-level accuracy on hand-drawn style line art.

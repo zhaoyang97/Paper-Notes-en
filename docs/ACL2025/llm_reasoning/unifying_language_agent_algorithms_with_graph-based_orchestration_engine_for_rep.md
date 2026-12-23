@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca3c1f48d81e41fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/unifying_language_agent_algorithms_with_graph-based_orchestration_engine_for_rep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/unifying_language_agent_algorithms_with_graph-based_orchestration_engine_for_rep/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Language Agent Algorithms with Graph-based Orchestration Engine for Reproducible Agent Research
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24354](https://arxiv.org/abs/2505.24354)  
 **Code**: Yes ([https://github.com/om-ai-lab/OmAgent](https://github.com/om-ai-lab/OmAgent))  
 **Area**: Others  
-**Keywords**: Language Agent Framework, Graph-based Orchestration Engine, Agent Reasoning Algorithms, Standardized Evaluation, Modular Architecture
+**Keywords**: Language Agent Framework, Graph-based Orchestration Engine, Agent Reasoning Algorithms, Standardized Evaluation, Modular Architecture  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/unifying_language_agent_algorithms_with_graph-based_orchestration_engine_for_rep/](https://en.papernotes.org/ACL2025/llm_reasoning/unifying_language_agent_algorithms_with_graph-based_orchestration_engine_for_rep/)  
 
 ## TL;DR
 

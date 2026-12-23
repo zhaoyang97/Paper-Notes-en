@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cfe9eb78a6bd3c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cs2K: Class-Specific and Class-Shared Knowledge Guidance for Incremental Semantic Segmentation
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.09047](https://arxiv.org/abs/2407.09047)  
 **Code**: To be confirmed  
 **Area**: Image Segmentation  
-**Keywords**: Incremental Semantic Segmentation, Class-specific Knowledge, Class-shared Knowledge, Prototype, catastrophic forgetting
+**Keywords**: Incremental Semantic Segmentation, Class-specific Knowledge, Class-shared Knowledge, Prototype, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/](https://en.papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/)  
 
 ## TL;DR
 Proposed the Cs2K framework, which synergistically mitigates catastrophic forgetting and underfitting of new categories in incremental semantic segmentation from two aspects: class-specific knowledge (prototype-guided pseudo-labeling + prototype-guided class adaptation) and class-shared knowledge (weight-guided selective consolidation).

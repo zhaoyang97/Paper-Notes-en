@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22c260bbef31dd43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # DropoutGS: Dropping Out Gaussians for Better Sparse-view Rendering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.09491](https://arxiv.org/abs/2504.09491)  
 **Code**: [https://xuyx55.github.io/DropoutGS/](https://xuyx55.github.io/DropoutGS/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view rendering, 3D Gaussian Splatting, Dropout regularization, Edge-guided splitting, Overfitting mitigation
+**Keywords**: Sparse-view rendering, 3D Gaussian Splatting, Dropout regularization, Edge-guided splitting, Overfitting mitigation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/](https://en.papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/)  
 
 ## TL;DR
 DropoutGS mitigates overfitting in sparse-view 3DGS through Random Dropout Regularization (RDR), and compensates for high-frequency details lost in low-complexity models using an Edge-guided Splitting Strategy (ESS). Serving as a plug-and-play module, it can be integrated with various 3DGS methods, achieving SOTA performance on LLFF, DTU, and Blender.

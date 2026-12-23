@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 3bcabdcb86ea9c28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniBioTransfer: A Unified Framework for Multiple Biometrics Transfer
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 3bcabdcb86ea9c28
 **OpenReview**: [https://openreview.net/forum?id=CSvwscsOjR](https://openreview.net/forum?id=CSvwscsOjR)  
 **Paper**: [Project Page](https://scy639.github.io/UniBioTransfer.github.io/)  
 **Area**: Image Generation  
-**Keywords**: DeepFace generation, biometrics transfer, mixture-of-experts, diffusion model, unified multi-task generation
+**Keywords**: DeepFace generation, biometrics transfer, mixture-of-experts, diffusion model, unified multi-task generation  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/](https://en.papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/)  
 
 ## TL;DR
 UniBioTransfer is the first unified diffusion framework to handle face swapping, motion reenactment, hair transfer, and full-head transfer within a single model, combining swapping-based attribute corruption, a landmark-guided BioMoE layer, and two-stage SVD-rank training to surpass both unified and specialized baselines while adapting to fine-grained part and compositional transfers with under 20% data and 10% training cost.

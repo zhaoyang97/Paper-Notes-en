@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae98f98b220dad63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/fluidnexus_3d_fluid_reconstruction_and_prediction_from_a_single_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/fluidnexus_3d_fluid_reconstruction_and_prediction_from_a_single_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # FluidNexus: 3D Fluid Reconstruction and Prediction from a Single Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04720](https://arxiv.org/abs/2503.04720)  
 **Code**: [https://yuegao.me/FluidNexus](https://yuegao.me/FluidNexus)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Fluid Reconstruction, Physical Simulation, Video Generation, 3D Gaussian Splatting, Differentiable Rendering
+**Keywords**: Fluid Reconstruction, Physical Simulation, Video Generation, 3D Gaussian Splatting, Differentiable Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/fluidnexus_3d_fluid_reconstruction_and_prediction_from_a_single_video/](https://en.papernotes.org/CVPR2025/3d_reconstruction/fluidnexus_3d_fluid_reconstruction_and_prediction_from_a_single_video/)  
 
 ## TL;DR
 FluidNexus is proposed to reconstruct 3D fluid appearance and velocity fields and predict future states from a single video for the first time. By synthesizing multi-view reference videos using a video generation model and bridging differentiable simulation and rendering via a coupled physical-visual particle representation, this method significantly outperforms existing multi-view approaches in novel view synthesis and future prediction.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 220af1f359223e4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MATRIX: Mask Track Alignment for Interaction-aware Video Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lhVrFEssk5](https://openreview.net/forum?id=lhVrFEssk5)  
 **Code**: TBD  
 **Area**: Video Generation  
-**Keywords**: Interaction-aware Video Generation, Video Diffusion Transformer, Attention Alignment, Instance Mask Track, Semantic Propagation
+**Keywords**: Interaction-aware Video Generation, Video Diffusion Transformer, Attention Alignment, Instance Mask Track, Semantic Propagation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/)  
 
 ## TL;DR
 MATRIX discovers that the relationships between subjects, objects, and actions in Video DiTs are primarily encoded within a few interaction-dominant attention layers. It employs multi-instance mask tracks to regularize the grounding and propagation attention of these layers, significantly enhancing interaction fidelity and temporal consistency in text-to-video generation.

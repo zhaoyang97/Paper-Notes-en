@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61253835742d86ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniRTL: Unified Code and Graph for Robust RTL Representation Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31040](https://arxiv.org/abs/2605.31040)  
 **Code**: https://github.com/cure-lab/UniRTL  
 **Area**: Code Intelligence / Hardware Design  
-**Keywords**: RTL Representation Learning, Multimodal Pre-training, CDFG, Performance Prediction, Code Retrieval
+**Keywords**: RTL Representation Learning, Multimodal Pre-training, CDFG, Performance Prediction, Code Retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/](https://en.papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/)  
 
 ## TL;DR
 This paper proposes UniRTL—a multimodal unified representation learning framework that jointly learns from RTL code and Control-Data Flow Graphs (CDFG). By employing a graph-aware tokenizer and a hierarchical training strategy, it significantly outperforms existing methods in hardware performance prediction and code retrieval tasks.

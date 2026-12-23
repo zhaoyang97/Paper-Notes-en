@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a32ab364d6e9e49b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance LLM-Based Multi-Agent Collaboration
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.18891](https://arxiv.org/abs/2503.18891)  
 **Code**: [https://github.com/wangzx1219/AgentDropout](https://github.com/wangzx1219/AgentDropout)  
 **Area**: LLM/NLP  
-**Keywords**: Multi-Agent Collaboration, Communication Topology Optimization, Node Pruning, Edge Pruning, Token Efficiency
+**Keywords**: Multi-Agent Collaboration, Communication Topology Optimization, Node Pruning, Edge Pruning, Token Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/](https://en.papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/)  
 
 ## TL;DR
 This paper proposes AgentDropout, which optimizes the communication topology of multi-agent systems by dynamically eliminating redundant agent nodes and communication edges in each communication round. Compared to state-of-the-art methods, it reduces prompt token consumption by an average of 21.6% and completion token consumption by 18.4%, while improving performance by 1.14 points.

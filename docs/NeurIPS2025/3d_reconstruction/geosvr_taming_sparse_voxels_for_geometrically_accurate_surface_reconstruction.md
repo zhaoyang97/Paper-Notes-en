@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c2336b5274a2bea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/geosvr_taming_sparse_voxels_for_geometrically_accurate_surface_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/geosvr_taming_sparse_voxels_for_geometrically_accurate_surface_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoSVR: Taming Sparse Voxels for Geometrically Accurate Surface Reconstruction
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.18090](https://arxiv.org/abs/2509.18090)  
 **Code**: [Fictionarry/GeoSVR](https://github.com/Fictionarry/GeoSVR)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: surface reconstruction, sparse voxels, depth constraint, voxel uncertainty, multi-view geometry
+**Keywords**: surface reconstruction, sparse voxels, depth constraint, voxel uncertainty, multi-view geometry  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/geosvr_taming_sparse_voxels_for_geometrically_accurate_surface_reconstruction/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/geosvr_taming_sparse_voxels_for_geometrically_accurate_surface_reconstruction/)  
 
 ## TL;DR
 

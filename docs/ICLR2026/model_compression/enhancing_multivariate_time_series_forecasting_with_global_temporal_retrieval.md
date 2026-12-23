@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d622c16ee18793f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/enhancing_multivariate_time_series_forecasting_with_global_temporal_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/enhancing_multivariate_time_series_forecasting_with_global_temporal_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Multivariate Time Series Forecasting with Global Temporal Retrieval
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.10847](https://arxiv.org/abs/2602.10847)  
 **Code**: [https://github.com/macovaseas/GTR](https://github.com/macovaseas/GTR)  
 **Area**: Video Understanding / Time Series Forecasting  
-**Keywords**: Time Series Forecasting, Global Periodicity, Retrieval Augmentation, Plug-and-play Module, 2D Convolution
+**Keywords**: Time Series Forecasting, Global Periodicity, Retrieval Augmentation, Plug-and-play Module, 2D Convolution  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/enhancing_multivariate_time_series_forecasting_with_global_temporal_retrieval/](https://en.papernotes.org/ICLR2026/model_compression/enhancing_multivariate_time_series_forecasting_with_global_temporal_retrieval/)  
 
 ## TL;DR
 

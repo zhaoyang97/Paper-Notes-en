@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 26b83d66fcbd6e20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/fastmcts_a_simple_sampling_strategy_for_data_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/fastmcts_a_simple_sampling_strategy_for_data_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastMCTS: A Simple Sampling Strategy for Data Synthesis
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11476](https://arxiv.org/abs/2502.11476)  
 **Code**: None (The paper states it will be released soon)  
 **Area**: Others  
-**Keywords**: Monte Carlo Tree Search, Data Synthesis, Reasoning Data, Rejection Sampling, Preference Optimization
+**Keywords**: Monte Carlo Tree Search, Data Synthesis, Reasoning Data, Rejection Sampling, Preference Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/others/fastmcts_a_simple_sampling_strategy_for_data_synthesis/](https://en.papernotes.org/ACL2025/others/fastmcts_a_simple_sampling_strategy_for_data_synthesis/)  
 
 ## TL;DR
 

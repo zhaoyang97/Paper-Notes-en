@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e267a3072b3f82a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/unicodec_unified_audio_codec_with_single_domain-adaptive_codebook/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/unicodec_unified_audio_codec_with_single_domain-adaptive_codebook/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniCodec: Unified Audio Codec with Single Domain-Adaptive Codebook
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.20067](https://arxiv.org/abs/2502.20067)  
 **Code**: [GitHub](https://github.com/Jiang-Yidi/UniCodec)  
 **Area**: Audio & Speech  
-**Keywords**: Audio Codec, Single Codebook, Domain-Adaptive, Mixture of Experts, Semantic Learning
+**Keywords**: Audio Codec, Single Codebook, Domain-Adaptive, Mixture of Experts, Semantic Learning  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/unicodec_unified_audio_codec_with_single_domain-adaptive_codebook/](https://en.papernotes.org/ACL2025/audio_speech/unicodec_unified_audio_codec_with_single_domain-adaptive_codebook/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ tags:
   - "large language models"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Interplay between Memorization and Learning in Large Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2507.14777](https://arxiv.org/abs/2507.14777)  
 **Code**: [https://github.com/bishwamittra/formaLLM](https://github.com/bishwamittra/formaLLM)  
 **Area**: Interpretability  
-**Keywords**: memorization vs learning, contextual memorization, formal languages, memorization-aware training, large language models
+**Keywords**: memorization vs learning, contextual memorization, formal languages, memorization-aware training, large language models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/](https://en.papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/)  
 
 ## TL;DR
 This paper introduces Contextual Memorization to disentangle rote memorization from generalizable contextual learning, proves through controlled formal-language testbeds that optimal language learning inevitably entails local memorization, and develops Memorization-Aware Training (MAT) to dynamically down-sample learned strings for more uniform and stable generalization.

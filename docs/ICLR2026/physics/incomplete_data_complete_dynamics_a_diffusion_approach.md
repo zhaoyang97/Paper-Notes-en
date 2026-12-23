@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bddeeeb3dd74d720
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incomplete Data, Complete Dynamics: A Diffusion Approach
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bddeeeb3dd74d720
 **Code**: To be confirmed  
 **Area**: Scientific Computing / Physical Dynamics / Diffusion Models  
 **Keywords**: Diffusion Models, Missing Data, Physical Dynamics, Data Imputation, Conditional Generation, Convergence Guarantees  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/](https://en.papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/)  
 
 ## TL;DR
 A conditional diffusion framework **trainable using only incomplete observations** is proposed. By employing a "context-query" partitioning strategy designed according to the observation distribution structure, the diffusion model approximates the conditional expectation of the true complete data without ever seeing full samples. Theoretical guarantees for asymptotic convergence are provided, and the method significantly outperforms existing imputation techniques on sparse physical observations such as fluids and meteorology.

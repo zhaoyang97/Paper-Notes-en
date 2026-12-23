@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f16d5750d11200f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSA: Improving Performance With a Better Scoring Function
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.14685](https://arxiv.org/abs/2508.14685)  
 **Code**: https://github.com/omyokun/SSA/  
 **Area**: Interpretability / Attention Mechanisms / In-Context Learning  
-**Keywords**: Softmax saturation, attention scoring function, SSA, distribution shift, ICL generalization
+**Keywords**: Softmax saturation, attention scoring function, SSA, distribution shift, ICL generalization  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/](https://en.papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/)  
 
 ## TL;DR
 This paper identifies that Softmax attention collapses into an approximate hardmax under distribution shifts due to high-magnitude tokens. It proposes Scaled Signed Averaging (SSA) as a trainable alternative scoring function, which demonstrates superior generalization performance over Softmax across synthetic ICL tasks, a 114M decoder-only language model, and BabyBERTa encoder probes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e06d70f4b1ca60d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSER: A Foundation Model for Unified Soft Effects Removal
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniSER_A_Foundation_Model_for_Unified_Soft_Effects_Removal_CVPR_2026_paper.html)  
 **Code**: https://github.com/Evergreen0929/UniSER-Datasets (dataset only)  
 **Area**: Image Restoration  
-**Keywords**: Soft effects removal, Diffusion Transformer, Data-driven foundation model, Controllable intensity, Zero-shot generalization
+**Keywords**: Soft effects removal, Diffusion Transformer, Data-driven foundation model, Controllable intensity, Zero-shot generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/](https://en.papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/)  
 
 ## TL;DR
 UniSER unifies four categories of "semi-transparent occlusions"—lens flare, haze, shadow, and reflection—into a single Soft Effects Removal (SER) task. By fine-tuning a Diffusion Transformer on 3.8 million pixel-aligned pairs, it achieves controllable (mask + intensity) and generalizable (zero-shot removal of unseen degradations) high-fidelity effects removal while preserving original scene identity, outperforming both specialized expert models and general large models like Nano Banana with a single unified model.

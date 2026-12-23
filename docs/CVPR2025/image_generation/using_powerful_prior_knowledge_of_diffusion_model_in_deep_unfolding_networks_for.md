@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0856cce03982f613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/using_powerful_prior_knowledge_of_diffusion_model_in_deep_unfolding_networks_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/using_powerful_prior_knowledge_of_diffusion_model_in_deep_unfolding_networks_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Using Powerful Prior Knowledge of Diffusion Model in Deep Unfolding Networks for Image Compressive Sensing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08429](https://arxiv.org/abs/2503.08429)  
 **Code**: [GitHub](https://github.com/FengodChen/DMP-DUN-CVPR2025)  
 **Area**: Image Generation  
-**Keywords**: Compressive Sensing, Deep Unfolding Networks, Diffusion Models, Image Reconstruction, Message Passing
+**Keywords**: Compressive Sensing, Deep Unfolding Networks, Diffusion Models, Image Reconstruction, Message Passing  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/using_powerful_prior_knowledge_of_diffusion_model_in_deep_unfolding_networks_for/](https://en.papernotes.org/CVPR2025/image_generation/using_powerful_prior_knowledge_of_diffusion_model_in_deep_unfolding_networks_for/)  
 
 ## TL;DR
 

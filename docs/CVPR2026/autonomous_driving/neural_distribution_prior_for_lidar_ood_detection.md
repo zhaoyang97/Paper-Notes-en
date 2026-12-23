@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a615caf908aa8dbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Distribution Prior for LiDAR Out-of-Distribution Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.09232](https://arxiv.org/abs/2604.09232)  
 **Code**: [https://cs-lzz.github.io/ndp-demo](https://cs-lzz.github.io/ndp-demo)  
 **Area**: Autonomous Driving/Safety Perception  
-**Keywords**: OOD Detection, LiDAR Perception, Class Imbalance, Perlin Noise, Distribution Prior
+**Keywords**: OOD Detection, LiDAR Perception, Class Imbalance, Perlin Noise, Distribution Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/)  
 
 ## TL;DR
 

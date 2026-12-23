@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8f27855a3f9f04c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/selfsplat_pose-free_and_3d_prior-free_generalizable_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/selfsplat_pose-free_and_3d_prior-free_generalizable_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SelfSplat: Pose-Free and 3D Prior-Free Generalizable 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17190](https://arxiv.org/abs/2411.17190)  
 **Code**: [https://gynjn.github.io/selfsplat/](https://gynjn.github.io/selfsplat/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Self-Supervised Learning, Pose-Free Reconstruction, Depth Estimation, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Self-Supervised Learning, Pose-Free Reconstruction, Depth Estimation, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/selfsplat_pose-free_and_3d_prior-free_generalizable_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/selfsplat_pose-free_and_3d_prior-free_generalizable_3d_gaussian_splatting/)  
 
 ## TL;DR
 

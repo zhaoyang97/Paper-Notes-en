@@ -13,12 +13,16 @@ date: 2026-10-25
 content_hash: f27b13400eecf251
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Baselines with Representation Autoencoders
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.18324](https://arxiv.org/abs/2605.18324)  
 **Area**: Image Generation  
 **Keywords**: Representation Autoencoders, Diffusion Transformers, Multi-layer Aggregation, Representation Alignment, Self-Guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders/](https://en.papernotes.org/NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders/)  
 
 ## TL;DR
 RAEv2 simplifies and supercharges Representation Autoencoders (RAE) by adopting parameter-free multi-layer feature addition, uncovering a complementary semantic-spatial mechanism between RAE and REPA, and repurposing the REPA head into a zero-overhead $x$-prediction self-guidance module, yielding over 10× faster convergence and a state-of-the-art 1.06 gFID in just 80 epochs on ImageNet-256.

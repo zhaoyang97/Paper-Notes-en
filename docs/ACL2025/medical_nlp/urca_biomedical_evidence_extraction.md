@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cfa3db842854924b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Query-driven Document-level Scientific Evidence Extraction from Biomedical Studies
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: cfa3db842854924b
 **Code**: To be released  
 **Area**: Biomedical NLP  
 **Keywords**: evidence extraction, systematic review, RAG, biomedical NLP, forest plot  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/](https://en.papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/)  
 
 ## TL;DR
 This paper proposes the URCA (Uniform Retrieval Clustered Augmentation) framework, which automatically extracts scientific evidence and conclusions related to clinical questions from the full texts of RCT studies using a RAG pipeline of uniform retrieval, clustering, and knowledge extraction. It achieves an 8.81% F1 improvement over the best baseline on the newly constructed CochraneForest dataset.

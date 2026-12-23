@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f88ff254e90cdbf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analysis of Approximate Linear Programming Solution to Markov Decision Problem with Log Barrier Function
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f88ff254e90cdbf5
 **Code**: TBD  
 **Area**: Reinforcement Learning / Theory  
 **Keywords**: Linear Programming MDP, Log-barrier function, Error bounds, Convex optimization, DQN, DDPG  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/](https://en.papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/)  
 
 ## TL;DR
 This paper uses a log-barrier function to rewrite the Linear Programming (LP) formulation of MDPs from an inequality-constrained problem into an unconstrained strongly convex objective $f_\eta$. The authors prove a linear error bound between the approximate optimal Q-function and the barrier parameter $\eta$, show exponential convergence for gradient descent, and design Log-barrier DQN / DDPG that eliminates the need for target networks.

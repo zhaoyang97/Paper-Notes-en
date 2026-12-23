@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa5665f667986ca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Full-Graph vs. Mini-Batch Training: Comprehensive Analysis from a Batch Size and Fan-Out Size Perspective
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZSfgsh43vT](https://openreview.net/forum?id=ZSfgsh43vT)  
 **Code**: https://github.com/LIUMENGFAN-gif/GNN_fullgraph_minibatch_training (Available)  
 **Area**: Graph Learning / GNN Training Analysis  
-**Keywords**: Full-graph training, mini-batch training, batch size, fan-out size, generalization bound
+**Keywords**: Full-graph training, mini-batch training, batch size, fan-out size, generalization bound  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/](https://en.papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/)  
 
 ## TL;DR
 This paper treats GNN full-graph training as a special case of mini-batch training where both batch size and fan-out size are maximized. By analyzing convergence, generalization, and computational efficiency from the perspective of these two hyperparameters, it reaches a counter-intuitive conclusion: full-graph training is not always superior to carefully tuned small-batch mini-batch training.

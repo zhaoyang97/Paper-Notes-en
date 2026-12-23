@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f59356c41a4e828
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Beyond the Support: Adversarial Training on Unsupervised Jailbroken Activation Simulation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24535](https://arxiv.org/abs/2605.24535)  
 **Code**: None  
 **Area**: LLM Safety / Jailbreak Defense / Activation Steering / Adversarial Training  
-**Keywords**: safety steering, jailbreak defense, unsupervised latent direction, bi-level adversarial training, optimal transport
+**Keywords**: safety steering, jailbreak defense, unsupervised latent direction, bi-level adversarial training, optimal transport  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/](https://en.papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/)  
 
 ## TL;DR
 This paper addresses the failure of supervised safety steering on unseen jailbreak attacks by proposing "unsupervised latent direction discovery + bi-level adversarial training" to simulate new jailbroken states in the activation space. These simulated states are used as adversarial samples to train an OT potential function (whose gradient forms a spatially varying steering field). The method reduces the attack success rate to under 5% across three LLMs and six classic jailbreak types while maintaining benign utility.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3aa05f798dbca79b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/tai3_testing_agent_integrity_in_interpreting_user_intent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/tai3_testing_agent_integrity_in_interpreting_user_intent/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAI3: Testing Agent Integrity in Interpreting User Intent
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07524](https://arxiv.org/abs/2506.07524)  
 **Code**: None  
 **Area**: LLM Agent / AI Safety
-**Keywords**: Agent Testing, Intent Integrity, Equivalence Class Partitioning, Stress Testing, API Calls
+**Keywords**: Agent Testing, Intent Integrity, Equivalence Class Partitioning, Stress Testing, API Calls  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/tai3_testing_agent_integrity_in_interpreting_user_intent/](https://en.papernotes.org/NeurIPS2025/llm_agent/tai3_testing_agent_integrity_in_interpreting_user_intent/)  
 
 ## TL;DR
 

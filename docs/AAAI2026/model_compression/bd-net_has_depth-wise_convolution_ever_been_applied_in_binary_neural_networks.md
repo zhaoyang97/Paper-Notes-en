@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 32aa3580a4589f95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/bd-net_has_depth-wise_convolution_ever_been_applied_in_binary_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/bd-net_has_depth-wise_convolution_ever_been_applied_in_binary_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # BD-Net: Has Depth-Wise Convolution Ever Been Applied in Binary Neural Networks?
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.17633](https://arxiv.org/abs/2511.17633)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Binary Neural Networks, Depth-wise Separable Convolution, Model Compression, Low-bit Quantization, Lightweight Networks
+**Keywords**: Binary Neural Networks, Depth-wise Separable Convolution, Model Compression, Low-bit Quantization, Lightweight Networks  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/bd-net_has_depth-wise_convolution_ever_been_applied_in_binary_neural_networks/](https://en.papernotes.org/AAAI2026/model_compression/bd-net_has_depth-wise_convolution_ever_been_applied_in_binary_neural_networks/)  
 
 ## TL;DR
 

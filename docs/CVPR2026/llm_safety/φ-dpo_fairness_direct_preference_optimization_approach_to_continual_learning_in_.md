@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a56bf2ee77e07bbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\varphi$-DPO: Fairness Direct Preference Optimization Approach to Continual Learning in Large Multimodal Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.22601](https://arxiv.org/abs/2602.22601)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Continual Learning, DPO, Fairness, Catastrophic Forgetting, large multimodal model, focal loss
+**Keywords**: Continual Learning, DPO, Fairness, Catastrophic Forgetting, large multimodal model, focal loss  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/](https://en.papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/)  
 
 ## TL;DR
 $\varphi$-DPO is proposed to frame DPO as a continual learning paradigm by using the model from the previous step as the reference policy. It introduces a fairness modulation factor $(1-p)^\gamma$, inspired by focal loss, to balance gradient contributions across different data groups. Theoretically, it is proven that the gradient bias approaches zero as $\gamma \to \infty$. The method achieves SOTA performance on CoIN and MLLM-CL benchmarks.

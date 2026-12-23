@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b01e164cacfb226
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/fractional_diffusion_bridge_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/fractional_diffusion_bridge_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fractional Diffusion Bridge Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01795](https://arxiv.org/abs/2511.01795)  
 **Code**: [GitHub-paired](https://github.com/GabrielNobis/FDBM_paired) / [GitHub-unpaired](https://github.com/mspringe/FDBM_unpaired) / [SBFlow](https://github.com/mspringe/Schroedinger-Bridge-Flow)  
 **Area**: Medical Imaging
-**Keywords**: Diffusion bridge models, fractional Brownian motion, protein conformation prediction, image translation, Schrödinger bridge
+**Keywords**: Diffusion bridge models, fractional Brownian motion, protein conformation prediction, image translation, Schrödinger bridge  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/fractional_diffusion_bridge_models/](https://en.papernotes.org/NeurIPS2025/computational_biology/fractional_diffusion_bridge_models/)  
 
 ## TL;DR
 

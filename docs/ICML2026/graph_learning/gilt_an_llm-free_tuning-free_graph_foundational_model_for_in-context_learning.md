@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddb0cb8880a4cbc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GILT: An LLM-Free, Tuning-Free Graph Foundational Model for In-Context Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.04567](https://arxiv.org/abs/2510.04567)  
 **Code**: https://github.com/yiming421/inductnode/ (Available)  
 **Area**: Graph Learning / Graph Foundation Models / In-Context Learning  
-**Keywords**: Graph Foundation Models, Graph ICL, Few-shot Graph Learning, Prototype Classification, Transformer
+**Keywords**: Graph Foundation Models, Graph ICL, Few-shot Graph Learning, Prototype Classification, Transformer  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/](https://en.papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/)  
 
 ## TL;DR
 GILT reformulates node, edge, and graph few-shot classification into a unified token-based in-context learning problem. By utilizing a pure numerical architecture consisting of "linear GCN for structural extraction + asymmetric prototype tokens + two-stage attention Transformer + prototype head," it achieves graph-native ICL without relying on LLMs or requiring any downstream tuning. In 5-shot settings, it outperforms both LLM-based and tuning-based GFMs while being 1 to 4 orders of magnitude faster.

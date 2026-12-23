@@ -13,12 +13,16 @@ date: 2026-10-30
 content_hash: 7d4a8e2b1c9f0a3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training a Predictive Coding Network on ImageNet using Equilibrium Propagation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.03584](https://arxiv.org/abs/2606.03584)  
 **Area**: Optimization  
 **Keywords**: Equilibrium Propagation, Predictive Coding Networks, Physical Learning Algorithms, Energy-Based Models, Neuromorphic Computing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/](https://en.papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/)  
 
 ## TL;DR
 This paper bridges Equilibrium Propagation (EP) and Predictive Coding Networks (PCNs) using a modified projected gradient descent (mod-PGD) scheme with asynchronous layer relaxation, successfully training a 10-layer convolutional PCN on full-scale ImageNet to achieve a 13.23% top-5 error rate, closely approaching backpropagation (12.20%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 686b14a95c897e82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaShadow: Object-Centered Shadow Detection, Removal, and Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02635](https://arxiv.org/abs/2412.02635)  
 **Code**: None  
 **Area**: Image Editing / Diffusion Models  
-**Keywords**: Shadow Detection, Shadow Removal, Shadow Synthesis, Hybrid GAN-Diffusion, Object-Centered
+**Keywords**: Shadow Detection, Shadow Removal, Shadow Synthesis, Hybrid GAN-Diffusion, Object-Centered  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/](https://en.papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/)  
 
 ## TL;DR
 MetaShadow proposes the first three-in-one framework that synergistically combines a GAN-based Shadow Analyzer (shadow detection + removal) with a diffusion-based Shadow Synthesizer (shadow synthesis). It transfers shadow knowledge by guiding the diffusion model with intermediate GAN features, achieving SOTA performance across all three shadow tasks.

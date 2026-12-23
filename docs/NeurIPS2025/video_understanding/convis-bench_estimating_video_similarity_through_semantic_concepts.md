@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30c77a1de0696fff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/convis-bench_estimating_video_similarity_through_semantic_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/convis-bench_estimating_video_similarity_through_semantic_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConViS-Bench: Estimating Video Similarity Through Semantic Concepts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19245](https://arxiv.org/abs/2509.19245)  
 **Code**: [GitHub](https://github.com/benedettaliberatori/convisbench)  
 **Area**: Video Understanding
-**Keywords**: video similarity, benchmark, semantic concepts, Large Multimodal Models, video retrieval
+**Keywords**: video similarity, benchmark, semantic concepts, Large Multimodal Models, video retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/convis-bench_estimating_video_similarity_through_semantic_concepts/](https://en.papernotes.org/NeurIPS2025/video_understanding/convis-bench_estimating_video_similarity_through_semantic_concepts/)  
 
 ## TL;DR
 

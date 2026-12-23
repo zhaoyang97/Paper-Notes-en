@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 4547dd1b46883895
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # KoopCell: Koopman-Based Generative Model for Learning Single-Cell Dynamics from Distribution Snapshots
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33350](https://arxiv.org/abs/2609.33350)  
 **OpenReview**: [https://openreview.net/forum?id=foEizau8LN](https://openreview.net/forum?id=foEizau8LN)  
 **Area**: Computational Biology  
-**Keywords**: Koopman operator, single-cell dynamics, Mori-Zwanzig formalism, distribution snapshots, developmental branching
+**Keywords**: Koopman operator, single-cell dynamics, Mori-Zwanzig formalism, distribution snapshots, developmental branching  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/](https://en.papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/)  
 
 ## TL;DR
 KoopCell and its memory-augmented extension KoopCell-M form a Koopman-Mori-Zwanzig generative framework that alternates closed-form linear generator estimation from unpaired single-cell snapshots with VAE representation learning while modeling lineage branching through non-Markovian memory, reducing average extrapolation $W_2$ error by 2.0%–7.3% over the strongest baselines on three scRNA-seq benchmarks.

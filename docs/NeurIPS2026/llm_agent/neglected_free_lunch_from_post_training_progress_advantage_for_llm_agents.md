@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 9028378bef736b91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post_training_progress_advantage_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post_training_progress_advantage_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neglected Free Lunch from Post-Training: Progress Advantage for LLM Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 9028378bef736b91
 **OpenReview**: [https://openreview.net/forum?id=Nd0oMzLk1y](https://openreview.net/forum?id=Nd0oMzLk1y)  
 **Area**: LLM Agent  
 **Keywords**: LLM agents, process reward models, advantage function, reinforcement learning post-training, stochastic MDP  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post_training_progress_advantage_for_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post_training_progress_advantage_for_llm_agents/)  
 
 ## TL;DR
 Reveals that the log-probability ratio between an RL-trained policy and its reference policy theoretically recovers the optimal advantage function under general stochastic interaction environments, serving as a plug-and-play, annotation-free, step-level progress signal without requiring dedicated process reward model training.

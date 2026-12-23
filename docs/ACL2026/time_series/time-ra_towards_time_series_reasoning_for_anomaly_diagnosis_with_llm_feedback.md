@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3a22d342c33cb7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/time_series/time-ra_towards_time_series_reasoning_for_anomaly_diagnosis_with_llm_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/time_series/time-ra_towards_time_series_reasoning_for_anomaly_diagnosis_with_llm_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-RA: Towards Time Series Reasoning for Anomaly Diagnosis with LLM Feedback
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2507.15066](https://arxiv.org/abs/2507.15066)  
 **Code**: [yyysjz1997/Time-RA](https://github.com/yyysjz1997/Time-RA)  
 **Area**: Time Series Analysis / LLM Reasoning  
-**Keywords**: Time Series Anomaly Detection, Anomaly Reasoning Diagnosis, Multimodal Benchmark, LLM Fine-tuning, AI Feedback Labeling
+**Keywords**: Time Series Anomaly Detection, Anomaly Reasoning Diagnosis, Multimodal Benchmark, LLM Fine-tuning, AI Feedback Labeling  
+**Web**: [https://en.papernotes.org/ACL2026/time_series/time-ra_towards_time_series_reasoning_for_anomaly_diagnosis_with_llm_feedback/](https://en.papernotes.org/ACL2026/time_series/time-ra_towards_time_series_reasoning_for_anomaly_diagnosis_with_llm_feedback/)  
 
 ## TL;DR
 

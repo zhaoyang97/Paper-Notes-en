@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: ffd96b1ee6f5ccc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: ffd96b1ee6f5ccc9
 **Code**: TBD  
 **Area**: learning theory / learning dynamics  
 **Keywords**: scaling laws, phase retrieval, anisotropic data, power-law spectrum, gradient flow, Volterra equation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/](https://en.papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/)  
 
 ## TL;DR
 This paper provides the first rigorous characterization of learning dynamics for **anisotropic (power-law covariance) non-linear regression** (phase retrieval). It proves that the training trajectory consists of three phases: "fast escape from mediocrity—slow convergence—learning the spectral tail," and explicitly derives the MSE scaling law from the spectral decay index $a$.

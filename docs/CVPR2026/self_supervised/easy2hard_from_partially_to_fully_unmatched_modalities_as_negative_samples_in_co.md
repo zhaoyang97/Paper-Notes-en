@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 24516e3619da4924
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Easy2Hard: From Partially to Fully Unmatched Modalities as Negative Samples in Contrastive Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 24516e3619da4924
 **Code**: None  
 **Area**: Contrastive Learning / Multimodal Representation  
 **Keywords**: Multimodal Contrastive Learning, Negative Sample Grading, Curriculum Learning, Cross-modal Retrieval, Total correlation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/](https://en.papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/)  
 
 ## TL;DR
 When the number of modalities $M>2$, in-batch negative samples naturally vary in difficulty based on how many non-anchor modalities they share with the positive sample. Easy2Hard explicitly splits negative samples into "partially unmatched (easy)" and "fully unmatched (hard)" categories. It uses a sigmoid curriculum curve to smoothly shift the training weight from easy negatives to hard negatives as training progresses. This method consistently outperforms Symile / CLIP-Pairwise in zero-shot retrieval across five multimodal datasets.

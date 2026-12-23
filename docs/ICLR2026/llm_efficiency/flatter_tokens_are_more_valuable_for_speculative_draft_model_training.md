@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f768b4d39f60e6ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/flatter_tokens_are_more_valuable_for_speculative_draft_model_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/flatter_tokens_are_more_valuable_for_speculative_draft_model_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flatter Tokens are More Valuable for Speculative Draft Model Training
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f768b4d39f60e6ab
 **Code**: [https://github.com/fjm9933/Flatness](https://github.com/fjm9933/Flatness)  
 **Area**: LLM Inference Acceleration / Speculative Decoding / Data-Efficient Training  
 **Keywords**: Speculative Decoding, Draft Model, Knowledge Distillation, Data Selection, Flatness, EAGLE  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/flatter_tokens_are_more_valuable_for_speculative_draft_model_training/](https://en.papernotes.org/ICLR2026/llm_efficiency/flatter_tokens_are_more_valuable_for_speculative_draft_model_training/)  
 
 ## TL;DR
 This paper discovers from a data-centric perspective that during speculative decoding draft model training, tokens with "flatter" (closer to uniform) target model prediction distributions are more valuable. Based on this, it proposes a target-model-only, offline-calculable flatness metric and the SFDD data distillation method, achieving over 2× training acceleration with 50% data while incurring less than a 4% loss in inference speedup.

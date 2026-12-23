@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 550134c9459c78ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/towards_llm_agents_for_earth_observation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/towards_llm_agents_for_earth_observation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards LLM Agents for Earth Observation
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.12110](https://arxiv.org/abs/2504.12110)  
 **Code**: None  
 **Area**: Agent  
-**Keywords**: Earth Observation, LLM agent, Google Earth Engine, benchmark, code generation
+**Keywords**: Earth Observation, LLM agent, Google Earth Engine, benchmark, code generation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/towards_llm_agents_for_earth_observation/](https://en.papernotes.org/ICML2025/llm_agent/towards_llm_agents_for_earth_observation/)  
 
 ## TL;DR
 

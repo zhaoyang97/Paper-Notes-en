@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23d622bb11c85487
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/deep_networks_learn_to_parse_uniform-depth_context-free_languages_from_local_sta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/deep_networks_learn_to_parse_uniform-depth_context-free_languages_from_local_sta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Networks Learn to Parse Uniform-Depth Context-Free Languages from Local Statistics
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.06065](https://arxiv.org/abs/2602.06065)  
 **Code**: https://github.com/jackparley/learn_to_parse  
 **Area**: NLP Theory / Interpretability / LM Learning Mechanisms  
-**Keywords**: PCFG, Syntactic Parsing, Sample Complexity, Hierarchical Representation, Local Statistics
+**Keywords**: PCFG, Syntactic Parsing, Sample Complexity, Hierarchical Representation, Local Statistics  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/deep_networks_learn_to_parse_uniform-depth_context-free_languages_from_local_sta/](https://en.papernotes.org/ICML2026/llm_nlp/deep_networks_learn_to_parse_uniform-depth_context-free_languages_from_local_sta/)  
 
 ## TL;DR
 The authors propose a "Varying-tree RHM" Probabilistic Context-Free Grammar (PCFG) with controllable ambiguity. They prove that using only low-order moments (root-to-pair and root-to-triple) combined with layer-wise clustering is sufficient to recover grammar rules and perform CYK-style parsing. The sample complexity is derived as $P^\star \asymp v\, m_3\, m_2^{L-1} (p_2^2/2)^{1-L}$, and experiments on CNNs and Transformers strictly follow this power law.

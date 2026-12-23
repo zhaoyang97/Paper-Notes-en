@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4cca93c4fabf6b40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/paq-detr_learning_pattern_and_quality-aware_dynamic_queries_for_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/paq-detr_learning_pattern_and_quality-aware_dynamic_queries_for_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaQ-DETR: Learning Pattern and Quality-Aware Dynamic Queries for Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.06917](https://arxiv.org/abs/2603.06917)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: DETR, Dynamic Queries, Pattern Learning, Quality-Aware Assignment, Object Detection
+**Keywords**: DETR, Dynamic Queries, Pattern Learning, Quality-Aware Assignment, Object Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/paq-detr_learning_pattern_and_quality-aware_dynamic_queries_for_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/paq-detr_learning_pattern_and_quality-aware_dynamic_queries_for_object_detection/)  
 
 ## TL;DR
 PaQ-DETR proposes dynamic query generation based on shared patterns (content-aware weighted combinations of shared base patterns) combined with quality-aware one-to-many assignment (adaptive positive sample selection based on localization-classification consistency). This uniformly addresses the imbalance in query representation and supervision in DETR, achieving stable gains of 1.5%-4.2% mAP across various backbones.

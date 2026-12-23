@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6bfab1ba3243f2bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining and Mitigating Crosslingual Tokenizer Inequities
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21909](https://arxiv.org/abs/2510.21909)  
 **Code**: [MonTok](https://huggingface.co/datasets/catherinearnett/montok)  
 **Area**: Robotics
-**Keywords**: Token Premium, Crosslingual Tokenization, BPE, Vocabulary Size, Pre-tokenization, Compression Rate
+**Keywords**: Token Premium, Crosslingual Tokenization, BPE, Vocabulary Size, Pre-tokenization, Compression Rate  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/](https://en.papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/)  
 
 ## TL;DR
 This work systematically trains approximately 7,000 monolingual tokenizers covering 97 languages, providing the first demonstration that significant token premium disparities persist across languages even after controlling for training data size, vocabulary size, and algorithm. It further identifies vocabulary size and pre-tokenization strategy as key contributing factors, and proposes two mitigation approaches: language-specific optimal vocabulary size and SuperBPE.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ab5aa72d0a5ad20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/scenescribe-1m_a_large-scale_video_dataset_with_comprehensive_geometric_and_sema/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/scenescribe-1m_a_large-scale_video_dataset_with_comprehensive_geometric_and_sema/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneScribe-1M: A Large-Scale Video Dataset with Comprehensive Geometric and Semantic Annotations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.07990](https://arxiv.org/abs/2604.07990)  
 **Code**: [https://wangyunnan.github.io/SceneScribe-1M](https://wangyunnan.github.io/SceneScribe-1M)  
 **Area**: Others  
-**Keywords**: Video Dataset, Geometric Annotation, Semantic Annotation, World Foundation Models, Depth Estimation
+**Keywords**: Video Dataset, Geometric Annotation, Semantic Annotation, World Foundation Models, Depth Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/scenescribe-1m_a_large-scale_video_dataset_with_comprehensive_geometric_and_sema/](https://en.papernotes.org/CVPR2026/others/scenescribe-1m_a_large-scale_video_dataset_with_comprehensive_geometric_and_sema/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b41a30aec7f87a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which Concepts to Forget and How to Refuse? Decomposing Concepts for Continual Unlearning in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21484](https://arxiv.org/abs/2603.21484)  
 **Code**: None  
 **Area**: Multimodal VLM / Machine Unlearning  
-**Keywords**: Continual Unlearning, Large Vision-Language Models, Concept Decomposition, Mixture of Refusers, Selective Knowledge Erasure
+**Keywords**: Continual Unlearning, Large Vision-Language Models, Concept Decomposition, Mixture of Refusers, Selective Knowledge Erasure  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/](https://en.papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/)  
 
 ## TL;DR
 Ours proposes CORE (COncept-aware REfuser), a framework for continual unlearning in Large Vision-Language Models (LVLMs). By decomposing vision-language pairs to be deleted into fine-grained visual attributes and textual intent concepts, it utilizes a concept modulator to identify required concept combinations for rejection. Subsequently, a Mixture of Refusers generates concept-aligned refusal responses. CORE achieves the best unlearning-retention trade-off with 90.67% CRR and 88.02% AR across 16 sequential tasks.

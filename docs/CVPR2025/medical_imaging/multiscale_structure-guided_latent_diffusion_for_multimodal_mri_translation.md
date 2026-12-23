@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74ff883af7bd2c8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/multiscale_structure-guided_latent_diffusion_for_multimodal_mri_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/multiscale_structure-guided_latent_diffusion_for_multimodal_mri_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiscale Structure-Guided Latent Diffusion for Multimodal MRI Translation
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12581](https://arxiv.org/abs/2603.12581)  
 **Code**: [GitHub](https://github.com/ziyi-start/MSG-LDM)  
 **Area**: Medical Imaging  
-**Keywords**: MRI Synthesis, Latent Diffusion Models, Multimodal Translation, Structure Guidance, Missing Modalities
+**Keywords**: MRI Synthesis, Latent Diffusion Models, Multimodal Translation, Structure Guidance, Missing Modalities  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/multiscale_structure-guided_latent_diffusion_for_multimodal_mri_translation/](https://en.papernotes.org/CVPR2025/medical_imaging/multiscale_structure-guided_latent_diffusion_for_multimodal_mri_translation/)  
 
 ## TL;DR
 

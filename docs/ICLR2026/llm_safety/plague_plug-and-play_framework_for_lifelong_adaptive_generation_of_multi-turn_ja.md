@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b63321233f56072b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/plague_plug-and-play_framework_for_lifelong_adaptive_generation_of_multi-turn_ja/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/plague_plug-and-play_framework_for_lifelong_adaptive_generation_of_multi-turn_ja/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLAGUE: A Plug-and-Play Framework for Multi-Turn Jailbreaking Driven by Lifelong Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b63321233f56072b
 **Code**: The paper promises to open-source (attack framework / prompts / evaluation code), specific repository link not provided.  
 **Area**: AI Security / LLM Red Teaming / Multi-turn Jailbreaking  
 **Keywords**: Multi-turn jailbreak, Red Teaming, Lifelong Learning, Context Construction, Reflection Scoring  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/plague_plug-and-play_framework_for_lifelong_adaptive_generation_of_multi-turn_ja/](https://en.papernotes.org/ICLR2026/llm_safety/plague_plug-and-play_framework_for_lifelong_adaptive_generation_of_multi-turn_ja/)  
 
 ## TL;DR
 PLAGUE decomposes the "lifecycle" of a multi-turn jailbreak attack into three plug-and-play stages: Planner, Primer, and Finisher. Combined with rubric-based reflection scoring, backtracking, and lifelong memory via goal-embedding retrieval, it enables red teaming agents to achieve a 30%+ relative increase in Attack Success Rate (ASR) under similar or lower query budgets. It achieves 81.4% and 67.3% on OpenAI o3 and Claude Opus 4.1, respectively—models previously considered extremely difficult to jailbreak.

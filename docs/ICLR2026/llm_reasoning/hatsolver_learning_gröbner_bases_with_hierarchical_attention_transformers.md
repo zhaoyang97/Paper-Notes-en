@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b664e9285967f0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # HATSolver: Learning Gröbner Bases with Hierarchical Attention Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5C3LljOEGC](https://openreview.net/forum?id=5C3LljOEGC)  
 **Code**: To be confirmed  
 **Area**: Neuro-symbolic Mathematics / Transformer Architecture / LLM Reasoning  
-**Keywords**: Gröbner Bases, Hierarchical Attention, Polynomial System Solving, Curriculum Learning, Computational Algebra
+**Keywords**: Gröbner Bases, Hierarchical Attention, Polynomial System Solving, Curriculum Learning, Computational Algebra  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/](https://en.papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/)  
 
 ## TL;DR
 The authors replace the expensive flat self-attention in a Transformer encoder with hierarchical attention consisting of "bottom-up local attention + top-down cross-layer attention." By leveraging the natural tree structure of polynomial systems, the $O(L^2)$ sequence cost is reduced to approximately $O(L^{1+1/n})$. This scales neural Gröbner base prediction from 5 variables to 13 variables with 100% density, outperforming classical symbolic tools like STD-FGLM and Msolve on hard instances.

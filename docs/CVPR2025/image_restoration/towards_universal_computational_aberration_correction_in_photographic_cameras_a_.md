@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 474dd191a3024ee1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/towards_universal_computational_aberration_correction_in_photographic_cameras_a_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/towards_universal_computational_aberration_correction_in_photographic_cameras_a_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OptiFusion: Towards Universal Computational Aberration Correction in Photographic Cameras
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12083](https://arxiv.org/abs/2603.12083)  
 **Code**: None  
 **Area**: Image Restoration / Optical Aberration Correction  
-**Keywords**: Computational Aberration Correction, Lens Design, Benchmark, CNN vs Transformer, Optical Aberration, Universal Correction
+**Keywords**: Computational Aberration Correction, Lens Design, Benchmark, CNN vs Transformer, Optical Aberration, Universal Correction  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/towards_universal_computational_aberration_correction_in_photographic_cameras_a_/](https://en.papernotes.org/CVPR2025/image_restoration/towards_universal_computational_aberration_correction_in_photographic_cameras_a_/)  
 
 ## TL;DR
 

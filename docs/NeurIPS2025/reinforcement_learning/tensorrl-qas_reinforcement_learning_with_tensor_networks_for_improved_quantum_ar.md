@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3b2f4ebf28d16fdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/tensorrl-qas_reinforcement_learning_with_tensor_networks_for_improved_quantum_ar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/tensorrl-qas_reinforcement_learning_with_tensor_networks_for_improved_quantum_ar/) for clean math rendering, diagrams, and cross-venue search.
+
 # TensorRL-QAS: Reinforcement Learning with Tensor Networks for Improved Quantum Architecture Search
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.09371](https://arxiv.org/abs/2505.09371)  
 **Code**: [https://github.com/Aqasch/TensorRL-QAS](https://github.com/Aqasch/TensorRL-QAS)  
 **Area**: Quantum Computing / Reinforcement Learning  
-**Keywords**: Quantum Architecture Search, Reinforcement Learning, Tensor Networks, DMRG, Variational Quantum Algorithms
+**Keywords**: Quantum Architecture Search, Reinforcement Learning, Tensor Networks, DMRG, Variational Quantum Algorithms  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/tensorrl-qas_reinforcement_learning_with_tensor_networks_for_improved_quantum_ar/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/tensorrl-qas_reinforcement_learning_with_tensor_networks_for_improved_quantum_ar/)  
 
 ## TL;DR
 

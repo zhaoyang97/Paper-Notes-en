@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b960278ed6b52c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/free-moref_instantly_multiplexing_context_perception_capabilities_of_video-mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/free-moref_instantly_multiplexing_context_perception_capabilities_of_video-mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free-MoRef: Instantly Multiplexing Context Perception Capabilities of Video-MLLMs within Single Inference
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.02134](https://arxiv.org/abs/2508.02134)  
 **Code**: [github.com/wkfdb/Free-MoRef](https://github.com/wkfdb/Free-MoRef)  
 **Area**: Video Understanding / Multimodal Large Language Models
-**Keywords**: Long Video Understanding, Video-MLLM, Training-Free Inference, MoE-Inspired, Attention Mechanism
+**Keywords**: Long Video Understanding, Video-MLLM, Training-Free Inference, MoE-Inspired, Attention Mechanism  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/free-moref_instantly_multiplexing_context_perception_capabilities_of_video-mllms/](https://en.papernotes.org/ICCV2025/multimodal_vlm/free-moref_instantly_multiplexing_context_perception_capabilities_of_video-mllms/)  
 
 ## TL;DR
 

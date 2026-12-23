@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ccb8931d1ce4e245
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLAP-CLIP: Continual Multimodal Learning with Prototype Adaptation and Difficulty-Aware Routing
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: ccb8931d1ce4e245
 **Code**: TBC  
 **Area**: Multimodal VLM / Continual Learning / CLIP  
 **Keywords**: CLIP Continual Learning, Prototype Optimization, Dual-modal Prompts, Difficulty-Aware Routing, Mixture of Experts (MoE)  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/](https://en.papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/)  
 
 ## TL;DR
 RLAP-CLIP addresses class-incremental multimodal continual learning for CLIP by replacing simple mean category prototypes with reinforcement learning-based weighted optimization. It utilizes vision-text dual-modal prompts and difficulty-aware MoE routing to process samples of varying complexity, consistently outperforming methods like PROOF and C-CLIP across eight classification datasets.

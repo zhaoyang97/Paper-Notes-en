@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 166b8ae73a9e5737
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/when_thinking_drifts_evidential_grounding_for_robust_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/when_thinking_drifts_evidential_grounding_for_robust_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Thinking Drifts: Evidential Grounding for Robust Video Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.06077](https://arxiv.org/abs/2510.06077)  
 **Code**: Not available  
 **Area**: Video Understanding
-**Keywords**: Video Reasoning, Chain-of-Thought, Visual Thinking Drift, Reinforcement Learning, Visual Evidence Reward
+**Keywords**: Video Reasoning, Chain-of-Thought, Visual Thinking Drift, Reinforcement Learning, Visual Evidence Reward  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/when_thinking_drifts_evidential_grounding_for_robust_video_reasoning/](https://en.papernotes.org/NeurIPS2025/video_understanding/when_thinking_drifts_evidential_grounding_for_robust_video_reasoning/)  
 
 ## TL;DR
 

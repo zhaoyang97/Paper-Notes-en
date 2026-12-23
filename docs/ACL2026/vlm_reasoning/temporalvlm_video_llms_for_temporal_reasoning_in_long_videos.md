@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4088c1f24a0039a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/temporalvlm_video_llms_for_temporal_reasoning_in_long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/temporalvlm_video_llms_for_temporal_reasoning_in_long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # TemporalVLM: Video LLMs for Temporal Reasoning in Long Videos
 
 **Conference**: ACL 2026  
 **arXiv**: [2412.02930](https://arxiv.org/abs/2412.02930)  
 **Code**: None  
 **Area**: Image Segmentation  
-**Keywords**: Video Large Language Models, Time-Aware Encoding, BiLSTM, Long Video Understanding, Industrial Assembly Dataset
+**Keywords**: Video Large Language Models, Time-Aware Encoding, BiLSTM, Long Video Understanding, Industrial Assembly Dataset  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/temporalvlm_video_llms_for_temporal_reasoning_in_long_videos/](https://en.papernotes.org/ACL2026/vlm_reasoning/temporalvlm_video_llms_for_temporal_reasoning_in_long_videos/)  
 
 ## TL;DR
 

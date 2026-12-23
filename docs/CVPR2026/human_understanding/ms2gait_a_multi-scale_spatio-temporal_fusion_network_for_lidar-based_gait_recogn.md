@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dcbc65c0d012426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/ms2gait_a_multi-scale_spatio-temporal_fusion_network_for_lidar-based_gait_recogn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/ms2gait_a_multi-scale_spatio-temporal_fusion_network_for_lidar-based_gait_recogn/) for clean math rendering, diagrams, and cross-venue search.
+
 # MS^2Gait: A Multi-Scale Spatio-Temporal Fusion Network for LiDAR-based Gait Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_MS2Gait_A_Multi-Scale_Spatio-Temporal_Fusion_Network_for_LiDAR-based_Gait_Recognition_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / Biometrics (Gait Recognition)  
-**Keywords**: Gait Recognition, LiDAR Point Clouds, Multi-Scale Spatio-Temporal Modeling, Cross-Part Semantic Interaction, Key Frame Selection
+**Keywords**: Gait Recognition, LiDAR Point Clouds, Multi-Scale Spatio-Temporal Modeling, Cross-Part Semantic Interaction, Key Frame Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/ms2gait_a_multi-scale_spatio-temporal_fusion_network_for_lidar-based_gait_recogn/](https://en.papernotes.org/CVPR2026/human_understanding/ms2gait_a_multi-scale_spatio-temporal_fusion_network_for_lidar-based_gait_recogn/)  
 
 ## TL;DR
 MS²Gait directly performs gait recognition on raw LiDAR point clouds. Leveraging "four complementary interaction strategies," it enables spatially distant yet semantically related body parts (e.g., contralateral arm and leg) to communicate. It then employs a "similarity-driven temporal-enhanced Transformer" to adaptively weight frames based on motion consistency, achieving 93.5% and 83.1% Rank-1 accuracy on SUSTech1K and FreeGait, respectively, setting a new SOTA for raw point cloud-based gait recognition.

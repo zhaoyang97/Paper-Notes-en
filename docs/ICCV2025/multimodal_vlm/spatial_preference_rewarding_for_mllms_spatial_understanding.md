@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b55e3b011574eda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/spatial_preference_rewarding_for_mllms_spatial_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/spatial_preference_rewarding_for_mllms_spatial_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Preference Rewarding for MLLMs Spatial Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.14374](https://arxiv.org/abs/2510.14374)  
 **Code**: [SPR](https://github.com/hanqiu-hq/SPR)  
 **Area**: Multimodal Large Language Models / Spatial Understanding
-**Keywords**: MLLM, spatial understanding, preference optimization, DPO, object grounding
+**Keywords**: MLLM, spatial understanding, preference optimization, DPO, object grounding  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/spatial_preference_rewarding_for_mllms_spatial_understanding/](https://en.papernotes.org/ICCV2025/multimodal_vlm/spatial_preference_rewarding_for_mllms_spatial_understanding/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b1de71c14dc977b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Stitch in Time Saves Nine: Proactive Self-Refinement for Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0GaCfBRFnf](https://openreview.net/forum?id=0GaCfBRFnf)  
 **Code**: https://github.com/JinyiHan99/Proactive-Self-Refine-in-LLMs/  
 **Area**: LLM Reasoning  
-**Keywords**: Self-Refinement, Reinforcement Learning, GRPO, In-process Refinement, Reward Design
+**Keywords**: Self-Refinement, Reinforcement Learning, GRPO, In-process Refinement, Reward Design  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/)  
 
 ## TL;DR
 PASR uses Reinforcement Learning (GRPO) to train LLMs to proactively decide "whether, when, and how" to refine their reasoning trajectories **during the generation process** (rather than post-hoc rework). By designing a "contrastive refinement reward" to encourage valuable corrections, it reduces average token consumption by 41.6% while improving accuracy by 8.2% on Qwen3-8B compared to standard generation.

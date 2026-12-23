@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc536c47e3d5d3c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Implicit Biases of Design Choices for Time Series Foundation Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5jkzTzV5Ao](https://openreview.net/forum?id=5jkzTzV5Ao)  
 **Code**: https://github.com/amazon-science/TSFM-Biases (Available)  
 **Area**: Time Series Foundation Models  
-**Keywords**: Time Series Foundation Models, Inductive Bias, patch size, Quantized Embedding, Loss Function
+**Keywords**: Time Series Foundation Models, Inductive Bias, patch size, Quantized Embedding, Loss Function  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/](https://en.papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/)  
 
 ## TL;DR
 This paper does not propose a new model or chase SOTA. Instead, it systematically maps three common design knobs of Time Series Foundation Models (TSFM)—patch size, embedding method (discrete quantization vs. continuous), and training loss (CE vs. L1/L2)—to three types of "implicit biases" (temporal, geometric, and regression-to-the-mean). Through theory and controlled experiments, it illustrates how each knob shapes the model's preference for frequency/periodicity, geometric structure, and predictive form under uncertainty, showing how these biases intertwine in scenarios like outlier handling.

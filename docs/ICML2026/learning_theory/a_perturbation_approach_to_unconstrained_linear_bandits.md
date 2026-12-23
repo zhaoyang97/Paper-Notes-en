@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 0abc1ebdd902559c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Perturbation Approach to Unconstrained Linear Bandits
 
 **Conference**: ICML2026  
@@ -24,6 +27,7 @@ content_hash: 0abc1ebdd902559c
 **Code**: No public code (Theoretical paper, no repository provided in cache)  
 **Area**: Optimization / Online Learning / Bandit Theory  
 **Keywords**: Unconstrained linear bandits, online linear optimization, perturbation estimation, dynamic regret, high-probability bounds  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/](https://en.papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/)  
 
 ## TL;DR
 This paper revisits the perturbation-based bandit linear optimization approach by Abernethy et al., proposing the PABLO reduction. This reduction transforms unconstrained linear bandits into a problem that can call any OLO subroutine, thereby obtaining comparator-adaptive static/dynamic regret, high-probability bounds, and discussions on various lower bounds.

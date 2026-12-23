@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f531f69a78034541
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harmonized Feature Conditioning and Frequency-Prompt Personalization for Multi-Rater Medical Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.08210](https://arxiv.org/abs/2605.08210)  
 **Code**: GitHub (Mentioned in the original text, link not provided)  
 **Area**: Medical Imaging / Probabilistic Segmentation / Multi-Rater Modeling  
-**Keywords**: Multi-rater segmentation, device artifact decoupling, frequency-domain personalization, GED regularization, uncertainty calibration
+**Keywords**: Multi-rater segmentation, device artifact decoupling, frequency-domain personalization, GED regularization, uncertainty calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/](https://en.papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/)  
 
 ## TL;DR
 Addressing the issue that "different doctors draw different contours for the same lesion," this paper employs a lightweight Harmonizer network to first "remove" scanning device noise/artifacts from features. It then uses a high-frequency prompt module in the wavelet frequency domain to capture the stylistic preferences of each doctor. Finally, it employs GED regularization to align the model’s predicted distribution with the ground truth annotation distribution, achieving superior population-level diversity and personalized segmentation on LIDC-IDRI and NPC-170 (GED 0.1048 vs. D-Persona 0.1358).

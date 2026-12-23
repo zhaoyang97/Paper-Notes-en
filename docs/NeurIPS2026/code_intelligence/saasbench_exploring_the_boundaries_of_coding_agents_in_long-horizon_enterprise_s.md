@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: cf116d32b1f83417
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # SaaSBench: Exploring the Boundaries of Coding Agents in Long-Horizon Enterprise SaaS Engineering
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: cf116d32b1f83417
 **OpenReview**: [https://openreview.net/forum?id=kL0sdKjzQO](https://openreview.net/forum?id=kL0sdKjzQO)  
 **Code**: [https://github.com/ShadeCloak/SaaSbench](https://github.com/ShadeCloak/SaaSbench)  
 **Area**: Code Intelligence  
-**Keywords**: Coding Agents, Software Engineering Benchmark, SaaS System Generation, Long-Horizon Interaction, Dependency-Aware Evaluation
+**Keywords**: Coding Agents, Software Engineering Benchmark, SaaS System Generation, Long-Horizon Interaction, Dependency-Aware Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/](https://en.papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/)  
 
 ## TL;DR
 Addressing the limitation that existing coding agent benchmarks focus on toy or single-stack projects without real enterprise constraints, this paper introduces SaaSBench, the first benchmark spanning 30 market-grounded enterprise SaaS systems built and deployed from scratch, revealing through a dependency-aware DAG hybrid evaluation that system integration rather than isolated business logic is the primary failure bottleneck.

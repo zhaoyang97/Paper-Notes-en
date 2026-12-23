@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06f06e34b64b65d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # StarVector: Generating Scalable Vector Graphics Code from Images and Text
 
 **Conference**: CVPR 2025  
 **arXiv**: [2312.11556](https://arxiv.org/abs/2312.11556)  
 **Code**: [https://github.com/joanrod/star-vector](https://github.com/joanrod/star-vector)  
 **Area**: Multimodal VLM  
-**Keywords**: SVG generation, image vectorization, multimodal large language models, code generation, vector graphics
+**Keywords**: SVG generation, image vectorization, multimodal large language models, code generation, vector graphics  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/](https://en.papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/)  
 
 ## TL;DR
 StarVector is proposed, a multimodal large language model-based SVG generation framework that reformulates image vectorization as an inverse rendering and code generation task. By leveraging visual semantic understanding, it directly generates compact SVG code comprising rich primitive types (circles, polygons, text, etc.), establishing a new state-of-the-art (SOTA) across 10 datasets on 3 tasks.

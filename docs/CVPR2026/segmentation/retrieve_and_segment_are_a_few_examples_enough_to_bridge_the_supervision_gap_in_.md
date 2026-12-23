@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44b165c19242eadf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieve and Segment: Are a Few Examples Enough to Bridge the Supervision Gap in Open-Vocabulary Segmentation?
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Aravanis_Retrieve_and_Segment_Are_a_Few_Examples_Enough_to_Bridge_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Segmentation / Open-Vocabulary Segmentation  
-**Keywords**: Open-vocabulary segmentation, retrieval augmentation, test-time adaptation, few-shot, modality fusion
+**Keywords**: Open-vocabulary segmentation, retrieval augmentation, test-time adaptation, few-shot, modality fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/](https://en.papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/)  
 
 ## TL;DR
 Addressing the gap where Open-Vocabulary Segmentation (OVS) lags behind fully-supervised models, this paper proposes RNS, a retrieval-augmented test-time adapter that complements text prompts with "a few pixel-annotated support images." By training a per-image lightweight linear classifier using "learned per-image fusion" of retrieved visual and text support features, RNS narrows the zero-shot to fully-supervised gap to 11.5 mIoU in less than 1 second on an A100.

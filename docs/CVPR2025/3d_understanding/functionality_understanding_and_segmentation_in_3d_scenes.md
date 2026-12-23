@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6069b26b78da45e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/functionality_understanding_and_segmentation_in_3d_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/functionality_understanding_and_segmentation_in_3d_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Functionality Understanding and Segmentation in 3D Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16310](https://arxiv.org/abs/2411.16310)  
 **Code**: [https://tev-fbk.github.io/fun3du/](https://tev-fbk.github.io/fun3du/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Functional Understanding, 3D Scene Segmentation, Vision-Language Models, Zero-shot Reasoning, Chain-of-Thought
+**Keywords**: Functional Understanding, 3D Scene Segmentation, Vision-Language Models, Zero-shot Reasoning, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/functionality_understanding_and_segmentation_in_3d_scenes/](https://en.papernotes.org/CVPR2025/3d_understanding/functionality_understanding_and_segmentation_in_3d_scenes/)  
 
 ## TL;DR
 Fun3DU introduces the first approach for functional understanding in 3D scenes. By leveraging LLM chain-of-thought to parse task descriptions, utilizing VLMs to localize and segment functional objects across multi-view images, and applying 2D-3D voting aggregation, it substantially outperforms open-vocabulary 3D segmentation baselines on SceneFun3D (mIoU +13.2).

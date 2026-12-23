@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18e39c37665b1b57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/) for clean math rendering, diagrams, and cross-venue search.
+
 # DoFlow: Flow-based Generative Models for Interventional and Counterfactual Forecasting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.02137](https://arxiv.org/abs/2511.02137)  
 **Code**: [Available](https://github.com/StatFusion/DoFlow_Causal_Time_Series)  
 **Area**: Image Generation  
-**Keywords**: Causal Inference, Continuous Normalizing Flows, Time Series Forecasting, Counterfactual Reasoning, Anomaly Detection
+**Keywords**: Causal Inference, Continuous Normalizing Flows, Time Series Forecasting, Counterfactual Reasoning, Anomaly Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/](https://en.papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/)  
 
 ## TL;DR
 

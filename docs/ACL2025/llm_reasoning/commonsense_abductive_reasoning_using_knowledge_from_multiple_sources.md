@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 2c391cf01ae123e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/commonsense_abductive_reasoning_using_knowledge_from_multiple_sources/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/commonsense_abductive_reasoning_using_knowledge_from_multiple_sources/) for clean math rendering, diagrams, and cross-venue search.
+
 # Commonsense Abductive Reasoning using Knowledge from Multiple Sources
 
 **Conference**: ACL 2025  
 **Area**: LLM Reasoning  
-**Keywords**: Abductive Reasoning, Commonsense Reasoning, Multi-Source Knowledge, Knowledge Fusion, Explainable Reasoning
+**Keywords**: Abductive Reasoning, Commonsense Reasoning, Multi-Source Knowledge, Knowledge Fusion, Explainable Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/commonsense_abductive_reasoning_using_knowledge_from_multiple_sources/](https://en.papernotes.org/ACL2025/llm_reasoning/commonsense_abductive_reasoning_using_knowledge_from_multiple_sources/)  
 
 ## TL;DR
 This paper proposes a commonsense abductive reasoning method that integrates multi-source knowledge (knowledge graphs, pre-trained language models, and rule bases). By jointly utilizing structured and unstructured knowledge to generate more accurate and explainable best explanations, the method achieves significant improvements on abductive reasoning benchmarks.

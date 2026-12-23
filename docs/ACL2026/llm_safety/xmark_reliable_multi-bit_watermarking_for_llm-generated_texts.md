@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ccdb28023803507
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/xmark_reliable_multi-bit_watermarking_for_llm-generated_texts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/xmark_reliable_multi-bit_watermarking_for_llm-generated_texts/) for clean math rendering, diagrams, and cross-venue search.
+
 # XMark: Reliable Multi-Bit Watermarking for LLM-Generated Texts
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05242](https://arxiv.org/abs/2604.05242)  
 **Code**: [https://github.com/JiiahaoXU/XMark](https://github.com/JiiahaoXU/XMark)  
 **Area**: Text Watermarking  
-**Keywords**: Multi-bit watermarking, LLM text detection, digital watermarking, text provenance, logit perturbation
+**Keywords**: Multi-bit watermarking, LLM text detection, digital watermarking, text provenance, logit perturbation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/xmark_reliable_multi-bit_watermarking_for_llm-generated_texts/](https://en.papernotes.org/ACL2026/llm_safety/xmark_reliable_multi-bit_watermarking_for_llm-generated_texts/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffcd9dcdc5a373dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coupled Diffusion Sampling for Training-Free Multi-View Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Alzayer_Coupled_Diffusion_Sampling_for_Training-Free_Multi-View_Image_Editing_CVPR_2026_paper.html)  
 **Code**: [Project Page coupled-diffusion.github.io](https://coupled-diffusion.github.io)  
 **Area**: Diffusion Models / Image Generation & Editing  
-**Keywords**: Multi-View Editing, Training-Free, Diffusion Sampling, Coupled Guidance, 3D Consistency
+**Keywords**: Multi-View Editing, Training-Free, Diffusion Sampling, Coupled Guidance, 3D Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/)  
 
 ## TL;DR
 To address the issues where editing 2D images individually leads to cross-view inconsistencies, while explicit 3D representation methods (such as NeRF/3DGS) are slow and blurry, this paper proposes **coupled diffusion sampling**: a pre-trained 2D editing model and a multi-view generation model run parallel sampling trajectories during the denoising process, coupled by an energy term that pulls the two trajectories closer. Consequently, **without training any new models**, the method yields results that satisfy both the editing objectives and multi-view consistency. It significantly outperforms baselines in user preference rates (80%/47%/46%) across three tasks: spatial editing, stylization, and relighting.

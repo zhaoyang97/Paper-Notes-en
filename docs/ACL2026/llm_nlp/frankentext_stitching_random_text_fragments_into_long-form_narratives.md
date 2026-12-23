@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bce18d591f9ac855
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frankentext: Stitching Random Text Fragments into Long-Form Narratives
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.18128](https://arxiv.org/abs/2505.18128)  
 **Code**: [GitHub](https://github.com/chtmp223/Frankentext)  
 **Area**: LLM (Other)  
-**Keywords**: AIGC detection, mixed authorship attribution, controllable text generation, AI text detectors, human-AI collaborative writing
+**Keywords**: AIGC detection, mixed authorship attribution, controllable text generation, AI text detectors, human-AI collaborative writing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/](https://en.papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/)  
 
 ## TL;DR
 

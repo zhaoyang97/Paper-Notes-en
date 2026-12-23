@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16685152e360986d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/) for clean math rendering, diagrams, and cross-venue search.
+
 # (Sparse) Attention to the Details: Preserving Spectral Fidelity in ML-based Weather Forecasting Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.16429](https://arxiv.org/abs/2604.16429)  
 **Code**: https://github.com/maxxxzdn/mosaic (Available)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Weather Forecasting, Sparse Attention, HEALPix mesh, Spectral Fidelity, Probabilistic Ensemble Forecasting
+**Keywords**: Weather Forecasting, Sparse Attention, HEALPix mesh, Spectral Fidelity, Probabilistic Ensemble Forecasting  
+**Web**: [https://en.papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/](https://en.papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/)  
 
 ## TL;DR
 MOSAIC addresses two types of spectral degradation in ML weather forecasting models (spectral damping from deterministic averaging and high-frequency aliasing from coarsened latent spaces) by combining "probabilistic perturbation + mesh-aligned block-sparse attention on HEALPix spherical grids." With only 214M parameters at 1.5° resolution, it matches or exceeds models with 6× higher resolution, generating a 24-member 10-day forecast in 12 seconds on a single H100.

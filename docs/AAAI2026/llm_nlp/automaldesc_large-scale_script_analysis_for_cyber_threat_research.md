@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb0331ed78ef6bc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoMalDesc: Large-Scale Script Analysis for Cyber Threat Research
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13333](https://arxiv.org/abs/2511.13333)  
 **Code**: [https://github.com/CrowdStrike/automaldesc](https://github.com/CrowdStrike/automaldesc)  
 **Area**: LLM (Other)  
-**Keywords**: Malware Analysis, Self-Improving LLM, Self-Paced Learning, Static Analysis, Script Security
+**Keywords**: Malware Analysis, Self-Improving LLM, Self-Paced Learning, Static Analysis, Script Security  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/](https://en.papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/)  
 
 ## TL;DR
 This paper proposes AutoMalDesc, an automated static analysis framework that employs an iterative self-paced learning pipeline — starting from 900 expert-annotated seed samples, fine-tuning Llama-3.3-70B via LoRA to generate pseudo-labels, applying multi-stage quality filtering to obtain 101K samples, and training a V2 model — to achieve automated malware classification and behavior description across five scripting languages, improving Batch script detection accuracy from 52.7% to 82.4%.

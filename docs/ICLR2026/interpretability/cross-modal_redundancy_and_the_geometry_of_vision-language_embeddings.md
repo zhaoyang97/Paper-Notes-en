@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 056f307198a739b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Modal Redundancy and the Geometry of Vision-Language Embeddings
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.06218](https://arxiv.org/abs/2602.06218)  
 **Code**: [https://github.com/Parabrele/IsoEnergy](https://github.com/Parabrele/IsoEnergy)  
 **Area**: Interpretability  
-**Keywords**: Modality Gap, Sparse Autoencoders, Cross-modal Redundancy, Iso-Energy Hypothesis, VLM Interpretability
+**Keywords**: Modality Gap, Sparse Autoencoders, Cross-modal Redundancy, Iso-Energy Hypothesis, VLM Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/](https://en.papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/)  
 
 ## TL;DR
 The authors propose the Iso-Energy hypothesis (stating that truly cross-modal shared concepts should have the same average activation energy across different modalities) and design Aligned SAE as an analytical tool. Their work reveals a geometric structure in VLM embedding space where bimodal atoms carry cross-modal alignment signals, while unimodal atoms fully account for the modality gap.

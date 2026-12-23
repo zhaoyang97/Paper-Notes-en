@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69e0b4e563ae181b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Outlier Gradient Analysis: Efficiently Identifying Detrimental Training Samples for Deep Learning Models
 
 **Conference**: ICML 2025 Oral  
 **arXiv**: [2405.03869](https://arxiv.org/abs/2405.03869)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Data-Centric Learning, Influence Functions, Gradient Space Outlier Detection, Detrimental Sample Identification, Noisy Label Correction
+**Keywords**: Data-Centric Learning, Influence Functions, Gradient Space Outlier Detection, Detrimental Sample Identification, Noisy Label Correction  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f/](https://en.papernotes.org/ICML2025/object_detection/outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f/)  
 
 ## TL;DR
 

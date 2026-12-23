@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 736a6385eea8e3c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/augmenting_perceptual_super-resolution_via_image_quality_predictors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/augmenting_perceptual_super-resolution_via_image_quality_predictors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Augmenting Perceptual Super-Resolution via Image Quality Predictors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.18524](https://arxiv.org/abs/2504.18524)  
 **Code**: None  
 **Area**: Image Restoration / Super-Resolution  
-**Keywords**: Super-Resolution, No-Reference Image Quality Assessment, Perceptual Quality, NR-IQA, Perception-Distortion Trade-off
+**Keywords**: Super-Resolution, No-Reference Image Quality Assessment, Perceptual Quality, NR-IQA, Perception-Distortion Trade-off  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/augmenting_perceptual_super-resolution_via_image_quality_predictors/](https://en.papernotes.org/CVPR2025/image_restoration/augmenting_perceptual_super-resolution_via_image_quality_predictors/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 089f4328cbea6ed7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2D: Selective Spectral Decay for Quantization-Friendly Conditioning of Neural Activations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chavan_S2D_Selective_Spectral_Decay_for_Quantization-Friendly_Conditioning_of_Neural_Activations_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Activation Outliers, Low-bit Quantization, Spectral Regularization, Singular Values, SigLIP
+**Keywords**: Activation Outliers, Low-bit Quantization, Spectral Regularization, Singular Values, SigLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/](https://en.papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/)  
 
 ## TL;DR
 S2D attributes the root cause of activation outliers to a few "bloated" principal singular values of the weight matrix. By applying selective spectral decay only to these largest singular values during the fine-tuning stage, the model is conditioned into a "quantization-friendly" state without requiring retraining from scratch. W4A4 PTQ on ImageNet achieves gains of up to 7%.

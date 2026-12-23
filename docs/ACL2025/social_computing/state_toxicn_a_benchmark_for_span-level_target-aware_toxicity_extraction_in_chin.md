@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7960136fb1a3bf3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/state_toxicn_a_benchmark_for_span-level_target-aware_toxicity_extraction_in_chin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/state_toxicn_a_benchmark_for_span-level_target-aware_toxicity_extraction_in_chin/) for clean math rendering, diagrams, and cross-venue search.
+
 # STATE ToxiCN: A Benchmark for Span-level Target-Aware Toxicity Extraction in Chinese Hate Speech Detection
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.15451](https://arxiv.org/abs/2501.15451)  
 **Code**: [Yes](https://github.com/shenmeyemeifashengguo/STATE-ToxiCN)  
 **Area**: NLP / Hate Speech Detection / Chinese NLP  
-**Keywords**: Hate speech, fine-grained annotation, Chinese, Target-Argument extraction, hateful slang
+**Keywords**: Hate speech, fine-grained annotation, Chinese, Target-Argument extraction, hateful slang  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/state_toxicn_a_benchmark_for_span-level_target-aware_toxicity_extraction_in_chin/](https://en.papernotes.org/ACL2025/social_computing/state_toxicn_a_benchmark_for_span-level_target-aware_toxicity_extraction_in_chin/)  
 
 ## TL;DR
 

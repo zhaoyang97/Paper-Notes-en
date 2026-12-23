@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 1f2aa632a2826606
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Reliable is Language Model Micro-Benchmarking?
 
 **Conference**: ICLR2026  
@@ -24,6 +27,7 @@ content_hash: 1f2aa632a2826606
 **Code**: [dill-lab/micro-benchmarking-reliability](https://github.com/dill-lab/micro-benchmarking-reliability)  
 **Area**: LLM Evaluation  
 **Keywords**: micro-benchmarking, evaluation reliability, MDAD, pairwise ranking, random sampling, MMLU-Pro, BIG-bench Hard  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/](https://en.papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffc2755d93ec24df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/longllada_unlocking_long_context_capabilities_in_diffusion_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/longllada_unlocking_long_context_capabilities_in_diffusion_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongLLaDA: Unlocking Long Context Capabilities in Diffusion LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.14429](https://arxiv.org/abs/2506.14429)  
 **Code**: [https://github.com/OpenMOSS/LongLLaDA](https://github.com/OpenMOSS/LongLLaDA)  
 **Area**: Image Generation
-**Keywords**: Diffusion Language Models, Long-Context Extension, RoPE, NTK Extrapolation, LLaDA
+**Keywords**: Diffusion Language Models, Long-Context Extension, RoPE, NTK Extrapolation, LLaDA  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/longllada_unlocking_long_context_capabilities_in_diffusion_llms/](https://en.papernotes.org/AAAI2026/image_generation/longllada_unlocking_long_context_capabilities_in_diffusion_llms/)  
 
 ## TL;DR
 

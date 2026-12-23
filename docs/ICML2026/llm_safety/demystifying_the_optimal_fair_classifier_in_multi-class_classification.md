@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a83acc8328f7d87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying the Optimal Fair Classifier in Multi-Class Classification
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00656](https://arxiv.org/abs/2606.00656)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Fair Classification, Multi-class Classification, Pareto Frontier, In-processing, Post-processing
+**Keywords**: Fair Classification, Multi-class Classification, Pareto Frontier, In-processing, Post-processing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/](https://en.papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/)  
 
 ## TL;DR
 This paper provides an analytically tractable form (a closed-form solution with entropy regularization) for the Bayes optimal classifier in multi-class fair classification problems. Based on this, it derives a unified framework, OptFair: the training phase utilizes a reduction to saddle-point optimization of cost-sensitive cross-entropy, while the deployment phase uses plug-in estimation to solve a convex proximal gradient problem. Both methods theoretically converge to the accuracy-fairness Pareto frontier.

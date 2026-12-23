@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: f2ac1e562b593bde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align-Pro: Align Protein Representations Through Multi-Modal Learning
 
 **Conference**: ACL 2025  
 **Area**: Computational Biology  
-**Keywords**: Protein representation learning, multi-modal alignment, sequence-structure-function, contrastive learning, pre-training
+**Keywords**: Protein representation learning, multi-modal alignment, sequence-structure-function, contrastive learning, pre-training  
+**Web**: [https://en.papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/](https://en.papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/)  
 
 ## TL;DR
 Align-Pro aligns the representations of three modalities of proteins—sequence, structure, and functional description—into a unified embedding space through a multi-modal contrastive learning framework, thereby enabling cross-modal protein retrieval, classification, and function prediction.

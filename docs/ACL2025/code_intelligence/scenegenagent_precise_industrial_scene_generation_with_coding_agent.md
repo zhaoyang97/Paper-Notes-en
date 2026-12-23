@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 03d0472a4e2e37bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/scenegenagent_precise_industrial_scene_generation_with_coding_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/scenegenagent_precise_industrial_scene_generation_with_coding_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneGenAgent: Precise Industrial Scene Generation with Coding Agent
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 03d0472a4e2e37bc
 **Code**: [https://github.com/THUDM/SceneGenAgent](https://github.com/THUDM/SceneGenAgent)  
 **Area**: Code Intelligence  
 **Keywords**: Industrial Scene Generation, LLM Code Generation, Layout Planning, Iterative Refinement, Scene Modeling  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/scenegenagent_precise_industrial_scene_generation_with_coding_agent/](https://en.papernotes.org/ACL2025/code_intelligence/scenegenagent_precise_industrial_scene_generation_with_coding_agent/)  
 
 ## TL;DR
 

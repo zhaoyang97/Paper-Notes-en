@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99c14593f634675a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # CamFreeDiff: Camera-free Image to Panorama Generation with Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.07174](https://arxiv.org/abs/2407.07174)  
 **Code**: None (not mentioned)  
 **Area**: Diffusion Models / 3D Vision  
-**Keywords**: Panorama generation, camera-free, homography estimation, multi-view diffusion, correspondence-aware attention
+**Keywords**: Panorama generation, camera-free, homography estimation, multi-view diffusion, correspondence-aware attention  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/](https://en.papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/)  
 
 ## TL;DR
 CamFreeDiff is proposed to achieve 360° panorama generation from a single camera-free image by integrating a lightweight 3-DoF homography estimator into a multi-view diffusion framework. This reduces the FID from 42.4 (MVDiffusion) to 27.0 and generalizes to out-of-domain data without fine-tuning.

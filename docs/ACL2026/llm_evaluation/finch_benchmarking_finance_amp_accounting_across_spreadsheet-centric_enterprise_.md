@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7819c26a929470e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/finch_benchmarking_finance_amp_accounting_across_spreadsheet-centric_enterprise_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/finch_benchmarking_finance_amp_accounting_across_spreadsheet-centric_enterprise_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finch: Benchmarking Finance & Accounting across Spreadsheet-Centric Enterprise Workflows
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2512.13168](https://arxiv.org/abs/2512.13168)  
 **Code**: [HuggingFace](https://huggingface.co/FinWorkBench)  
 **Area**: LLM Evaluation  
-**Keywords**: Finance & Accounting, Spreadsheets, Enterprise Workflows, Agent Evaluation, Long-horizon Tasks
+**Keywords**: Finance & Accounting, Spreadsheets, Enterprise Workflows, Agent Evaluation, Long-horizon Tasks  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/finch_benchmarking_finance_amp_accounting_across_spreadsheet-centric_enterprise_/](https://en.papernotes.org/ACL2026/llm_evaluation/finch_benchmarking_finance_amp_accounting_across_spreadsheet-centric_enterprise_/)  
 
 ## TL;DR
 

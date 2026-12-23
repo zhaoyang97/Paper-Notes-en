@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 3da42ffba24e3267
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2602.01914](https://arxiv.org/abs/2602.01914)  
 **Area**: Interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/](https://en.papernotes.org/ICML2025/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/)  
 
 ## TL;DR
 

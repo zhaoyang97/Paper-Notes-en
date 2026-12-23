@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 579a83fb904bff13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/data-free_group-wise_fully_quantized_winograd_convolution_via_learnable_scales/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/data-free_group-wise_fully_quantized_winograd_convolution_via_learnable_scales/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-Free Group-Wise Fully Quantized Winograd Convolution via Learnable Scales
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19867](https://arxiv.org/abs/2412.19867)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Winograd convolution, Group-wise quantization, Data-free fine-tuning, Diffusion model acceleration, Learnable scaling factors
+**Keywords**: Winograd convolution, Group-wise quantization, Data-free fine-tuning, Diffusion model acceleration, Learnable scaling factors  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/data-free_group-wise_fully_quantized_winograd_convolution_via_learnable_scales/](https://en.papernotes.org/CVPR2025/image_generation/data-free_group-wise_fully_quantized_winograd_convolution_via_learnable_scales/)  
 
 ## TL;DR
 This paper proposes to perform 8-bit quantization on the entire Winograd convolution pipeline using group-wise quantization, and resolves the issue of large dynamic ranges in the output transform via data-free fine-tuning of the scaling parameters of the Winograd transform matrix. It achieves near-lossless image generation quality and a 31.3% speedup of convolutions on diffusion models.

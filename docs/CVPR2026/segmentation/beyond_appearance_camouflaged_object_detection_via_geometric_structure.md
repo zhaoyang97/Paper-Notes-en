@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 113de1ab8948bf1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/beyond_appearance_camouflaged_object_detection_via_geometric_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/beyond_appearance_camouflaged_object_detection_via_geometric_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Appearance: Camouflaged Object Detection via Geometric Structure
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html)  
 **Code**: https://depthsam.github.io/ (Project Page)  
 **Area**: Semantic Segmentation / Camouflaged Object Detection  
-**Keywords**: Camouflaged Object Detection, Monocular Depth Estimation, Geometric Priors, Sparse Mixture-of-Experts Adapter, Frequency Domain Fusion
+**Keywords**: Camouflaged Object Detection, Monocular Depth Estimation, Geometric Priors, Sparse Mixture-of-Experts Adapter, Frequency Domain Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/beyond_appearance_camouflaged_object_detection_via_geometric_structure/](https://en.papernotes.org/CVPR2026/segmentation/beyond_appearance_camouflaged_object_detection_via_geometric_structure/)  
 
 ## TL;DR
 DepthSAM adapts the monocular depth estimation (MDE) foundation model, Depth Anything v2, for camouflaged object detection. By freezing the backbone and injecting Sparse Mixture-of-Experts Adapters (SMEA), it pivots the task from "reconstructing the entire scene geometry" to "highlighting camouflaged object geometry." A Geometric-Semantic Fusion Module (GSFM) is then used to align geometric cues with semantic information, achieving new SOTA results on COD10K, CAMO, and NC4K benchmarks (surpassing the runner-up by 3.0% $S_\alpha$ and 4.3% $F^\omega_\beta$ on COD10K).

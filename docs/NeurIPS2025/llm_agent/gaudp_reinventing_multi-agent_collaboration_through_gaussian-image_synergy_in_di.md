@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e079654a1614ef2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/gaudp_reinventing_multi-agent_collaboration_through_gaussian-image_synergy_in_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/gaudp_reinventing_multi-agent_collaboration_through_gaussian-image_synergy_in_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # GauDP: Reinventing Multi-Agent Collaboration through Gaussian-Image Synergy in Diffusion Policies
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00998](https://arxiv.org/abs/2511.00998)  
 **Code**: [Available](https://ziyeeee.github.io/gaudp.io/)  
 **Area**: LLM Agent  
-**Keywords**: 3D Gaussian Splatting, Multi-Agent Collaboration, Diffusion Policy, Imitation Learning, Robot Manipulation
+**Keywords**: 3D Gaussian Splatting, Multi-Agent Collaboration, Diffusion Policy, Imitation Learning, Robot Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/gaudp_reinventing_multi-agent_collaboration_through_gaussian-image_synergy_in_di/](https://en.papernotes.org/NeurIPS2025/llm_agent/gaudp_reinventing_multi-agent_collaboration_through_gaussian-image_synergy_in_di/)  
 
 ## TL;DR
 

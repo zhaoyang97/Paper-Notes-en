@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 67f2fd7655db3470
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/browsing_lost_unformed_recollections_a_benchmark_for_tip-of-the-tongue_search_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/browsing_lost_unformed_recollections_a_benchmark_for_tip-of-the-tongue_search_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Browsing Lost Unformed Recollections: A Benchmark for Tip-of-the-Tongue Search and Reasoning
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/browsing_lost_unformed_recollections_a_benchmark_for_tip-of-the-tongue_search_an/](https://en.papernotes.org/ACL2025/llm_evaluation/browsing_lost_unformed_recollections_a_benchmark_for_tip-of-the-tongue_search_an/)  
 
 | Info | Content |
 |------|------|

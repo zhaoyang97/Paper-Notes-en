@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa2a02d12100318a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAB-DQA: Addressing Query Aspect Importance in Document Question Answering with Multi-Armed Bandits
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08952](https://arxiv.org/abs/2604.08952)  
 **Code**: [GitHub](https://github.com/ElephantOH/MAB-DQA)  
 **Area**: Document Question Answering and Information Retrieval  
-**Keywords**: Document Visual Question Answering, Multi-Armed Bandits, Query Decomposition, Multimodal RAG, Hypergraph Reasoning
+**Keywords**: Document Visual Question Answering, Multi-Armed Bandits, Query Decomposition, Multimodal RAG, Hypergraph Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/](https://en.papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/)  
 
 ## TL;DR
 

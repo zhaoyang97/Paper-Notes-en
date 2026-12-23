@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 025615cd475b668d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # H2ST: Hierarchical Two-Sample Tests for Continual Out-of-Distribution Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14832](https://arxiv.org/abs/2503.14832)  
 **Code**: [https://github.com/YuhangLiuu/H2ST](https://github.com/YuhangLiuu/H2ST)  
 **Area**: Safety  
-**Keywords**: OOD detection, Continual learning, Two-sample test, Hierarchical architecture, Threshold-free
+**Keywords**: OOD detection, Continual learning, Two-sample test, Hierarchical architecture, Threshold-free  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/](https://en.papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/)  
 
 ## TL;DR
 Proposes the H2ST method, which utilizes a hierarchical two-sample test framework to achieve OOD detection in continual learning. Each task corresponds to a feature-level source-target binary classifier layer that automatically determines ID/OOD through Clopper-Pearson confidence interval hypothesis testing (requiring no manual threshold), while providing task ID prediction capabilities. It outperforms MSP, Energy, and ODIN across 7 benchmarks and improves computational efficiency by $(T+1)/2$ times.

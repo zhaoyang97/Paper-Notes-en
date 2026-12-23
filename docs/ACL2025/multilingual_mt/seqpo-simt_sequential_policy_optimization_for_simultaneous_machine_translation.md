@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 509ca7c1423f7839
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeqPO-SiMT: Sequential Policy Optimization for Simultaneous Machine Translation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20622](https://arxiv.org/abs/2505.20622)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Simultaneous Machine Translation, Policy Optimization, GRPO, Multi-step Decision Making, Delay-Quality Trade-off
+**Keywords**: Simultaneous Machine Translation, Policy Optimization, GRPO, Multi-step Decision Making, Delay-Quality Trade-off  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/](https://en.papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/)  
 
 ## TL;DR
 

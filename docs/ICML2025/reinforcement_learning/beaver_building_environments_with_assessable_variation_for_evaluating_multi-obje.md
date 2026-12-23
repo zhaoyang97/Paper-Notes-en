@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3f26888be22df803
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/beaver_building_environments_with_assessable_variation_for_evaluating_multi-obje/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/beaver_building_environments_with_assessable_variation_for_evaluating_multi-obje/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEAVER: Building Environments with Assessable Variation for Evaluating Multi-Objective Reinforcement Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.07769](https://arxiv.org/abs/2507.07769)  
 **Code**: [https://github.com/chennnnnyize/BEAVER](https://github.com/chennnnnyize/BEAVER)  
 **Area**: Reinforcement Learning  
-**Keywords**: Multi-objective RL, Building energy management, MOC-MDP, Generalization evaluation, Contextual MDP, Pareto frontier
+**Keywords**: Multi-objective RL, Building energy management, MOC-MDP, Generalization evaluation, Contextual MDP, Pareto frontier  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/beaver_building_environments_with_assessable_variation_for_evaluating_multi-obje/](https://en.papernotes.org/ICML2025/reinforcement_learning/beaver_building_environments_with_assessable_variation_for_evaluating_multi-obje/)  
 
 ## TL;DR
 

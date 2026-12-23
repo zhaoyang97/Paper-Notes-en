@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: d02cce7afcfe1fff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: d02cce7afcfe1fff
 **OpenReview**: [https://openreview.net/forum?id=XQ4fu2Go1z](https://openreview.net/forum?id=XQ4fu2Go1z)  
 **Code**: [https://zhanyisun.github.io/robot-policy-learning-dynamics/](https://zhanyisun.github.io/robot-policy-learning-dynamics/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Robot Policy Pretraining, Diffusion Policy, Coverage-Reliability Tradeoff, Offline Checkpoint Selection, Generative Data Augmentation
+**Keywords**: Robot Policy Pretraining, Diffusion Policy, Coverage-Reliability Tradeoff, Offline Checkpoint Selection, Generative Data Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/](https://en.papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/)  
 
 ## TL;DR
 Using fixed-start closed-loop `pass@k`, this paper uncovers a systematic coverage-reliability tradeoff during supervised pretraining of generative robot policies—where late finite-data fitting degrades high-$k$ reachability and downstream posttraining—and resolves it via an offline action-error quantile checkpoint selector and JointAug, a joint observation-action generative augmentation method.

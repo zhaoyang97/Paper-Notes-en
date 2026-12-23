@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3d63a5ac66f55242
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/modeling_others_minds_as_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/modeling_others_minds_as_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Others' Minds as Code
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3d63a5ac66f55242
 **Code**: Authors promise to open source (baselines / datasets / human evaluations)  
 **Area**: LLM Agent / Theory of Mind / Behavior Prediction  
 **Keywords**: Theory of Mind, Program Synthesis, Sequential Monte Carlo, Behavior Modeling, Embodied Agents  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/modeling_others_minds_as_code/](https://en.papernotes.org/ICLR2026/llm_agent/modeling_others_minds_as_code/)  
 
 ## TL;DR
 The paper reformulates "predicting others' next actions" as a **program synthesis problem**—using LLMs to generate a set of Python "behavior scripts" that explain observed trajectories, followed by Sequential Monte Carlo for Bayesian inference to filter the most likely programs. This approach enables efficient, interpretable, and generalizable prediction of human and AI agent behaviors.

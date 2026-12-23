@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d572e1088a43224
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rewind-to-Delete: Certified Machine Unlearning for Nonconvex Functions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2409.09778](https://arxiv.org/abs/2409.09778)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: machine unlearning, differential privacy, nonconvex optimization, certified unlearning, privacy protection
+**Keywords**: machine unlearning, differential privacy, nonconvex optimization, certified unlearning, privacy protection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/](https://en.papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/)  
 
 ## TL;DR
 This paper proposes R2D (Rewind-to-Delete), the first first-order, black-box certified machine unlearning algorithm for general nonconvex loss functions. It achieves data deletion by rewinding to an earlier checkpoint in the training trajectory and then performing gradient descent on the retained data, while providing $(ε, δ)$-certified unlearning guarantees and theoretical trade-offs among privacy, utility, and efficiency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c66259bba9375d45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Linearity to Non-Linearity: How Masked Autoencoders Capture Spatial Correlations
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.15404](https://arxiv.org/abs/2508.15404)  
 **Code**: None  
 **Area**: Self-Supervised Learning / Theory
-**Keywords**: Masked Autoencoder, spatial correlation, linear analysis, hyperparameter selection, ViT
+**Keywords**: Masked Autoencoder, spatial correlation, linear analysis, hyperparameter selection, ViT  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat/](https://en.papernotes.org/ICCV2025/self_supervised/from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat/)  
 
 ## TL;DR
 

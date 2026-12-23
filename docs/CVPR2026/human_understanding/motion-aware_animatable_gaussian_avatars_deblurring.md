@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 260d70c8d8feb8db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/motion-aware_animatable_gaussian_avatars_deblurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/motion-aware_animatable_gaussian_avatars_deblurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion-Aware Animatable Gaussian Avatars Deblurring
 
 **Conference**: CVPR 2026  
 **arXiv**: [2411.16758](https://arxiv.org/abs/2411.16758)  
 **Code**: [GitHub](https://github.com/MyNiuuu/MAD-Avatar)  
 **Area**: Human Understanding  
-**Keywords**: 3D Human Reconstruction, Motion Blur, 3D Gaussian Splatting, SMPL, Deblurring
+**Keywords**: 3D Human Reconstruction, Motion Blur, 3D Gaussian Splatting, SMPL, Deblurring  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/motion-aware_animatable_gaussian_avatars_deblurring/](https://en.papernotes.org/CVPR2026/human_understanding/motion-aware_animatable_gaussian_avatars_deblurring/)  
 
 ## TL;DR
 

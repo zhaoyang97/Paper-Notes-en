@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5d9672eb25464469
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/model_counting_for_dependency_quantified_boolean_formulas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/model_counting_for_dependency_quantified_boolean_formulas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Counting for Dependency Quantified Boolean Formulas
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07337](https://arxiv.org/abs/2511.07337)  
 **Code**: [GitHub](https://github.com/Sat-DQBF/sharp2DQR)  
 **Area**: Theoretical Computer Science / Formal Methods
-**Keywords**: DQBF, model counting, #EXP-completeness, BDD, symbolic reachability
+**Keywords**: DQBF, model counting, #EXP-completeness, BDD, symbolic reachability  
+**Web**: [https://en.papernotes.org/AAAI2026/others/model_counting_for_dependency_quantified_boolean_formulas/](https://en.papernotes.org/AAAI2026/others/model_counting_for_dependency_quantified_boolean_formulas/)  
 
 ## TL;DR
 

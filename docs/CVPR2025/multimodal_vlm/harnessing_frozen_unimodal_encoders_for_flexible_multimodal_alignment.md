@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b0633be2c406e7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/harnessing_frozen_unimodal_encoders_for_flexible_multimodal_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/harnessing_frozen_unimodal_encoders_for_flexible_multimodal_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Frozen Unimodal Encoders for Flexible Multimodal Alignment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.19425](https://arxiv.org/abs/2409.19425)  
 **Code**: [GitHub](https://github.com/mayug/freeze-align)  
 **Area**: Multilingual Translation  
-**Keywords**: Frozen Encoders, Projection Layer Alignment, CKA, Concept-Balanced Dataset, Multimodal Learning
+**Keywords**: Frozen Encoders, Projection Layer Alignment, CKA, Concept-Balanced Dataset, Multimodal Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/harnessing_frozen_unimodal_encoders_for_flexible_multimodal_alignment/](https://en.papernotes.org/CVPR2025/multimodal_vlm/harnessing_frozen_unimodal_encoders_for_flexible_multimodal_alignment/)  
 
 ## TL;DR
 

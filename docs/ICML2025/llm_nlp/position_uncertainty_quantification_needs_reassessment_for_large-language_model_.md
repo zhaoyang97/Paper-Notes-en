@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2168d4b69c834e68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/position_uncertainty_quantification_needs_reassessment_for_large-language_model_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/position_uncertainty_quantification_needs_reassessment_for_large-language_model_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Uncertainty Quantification Needs Reassessment for Large-language Model Agents
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: 2168d4b69c834e68
 **Code**: None  
 **Area**: LLM (Other)  
 **Keywords**: uncertainty quantification, aleatoric, epistemic, LLM agents, position paper  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/position_uncertainty_quantification_needs_reassessment_for_large-language_model_/](https://en.papernotes.org/ICML2025/llm_nlp/position_uncertainty_quantification_needs_reassessment_for_large-language_model_/)  
 
 ## TL;DR
 

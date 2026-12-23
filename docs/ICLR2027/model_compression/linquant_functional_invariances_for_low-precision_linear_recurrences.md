@@ -12,6 +12,10 @@ tags:
 date: 2026-12-19
 content_hash: bda6938c502f3f23
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/) for clean math rendering, diagrams, and cross-venue search.
+
 # LinQuant: Functional Invariances for Low-Precision Linear Recurrences
 
 **Conference**: ICLR 2027  
@@ -19,7 +23,8 @@ content_hash: bda6938c502f3f23
 **OpenReview**: [https://openreview.net/forum?id=6egpMpGwZE](https://openreview.net/forum?id=6egpMpGwZE)  
 **Code**: [https://github.com/ntumm120/LinQuant](https://github.com/ntumm120/LinQuant)  
 **Area**: Model Compression  
-**Keywords**: Linear Recurrence Quantization, Post-Training Quantization, Functional Invariances, INT8/INT4 Kernels, State Space Models
+**Keywords**: Linear Recurrence Quantization, Post-Training Quantization, Functional Invariances, INT8/INT4 Kernels, State Space Models  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/](https://en.papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/)  
 
 ## TL;DR
 LinQuant systematically characterizes seven full-precision functional invariances (four basis transformations and three decay/write factor absorptions) for linear, gated, and delta-rule recurrences, implementing fused INT8/INT4 chunkwise kernels that recover 65%–86% of naive INT8 perplexity degradation on Nemotron-H, Qwen3.5, and Kimi Linear while accelerating recurrent prefill by up to 2.0×.

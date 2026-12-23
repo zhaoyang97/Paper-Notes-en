@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ef9dd920c480714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/) for clean math rendering, diagrams, and cross-venue search.
+
 # XLSR-MamBo: Scaling the Hybrid Mamba-Attention Backbone for Audio Deepfake Detection
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.02944](https://arxiv.org/abs/2601.02944)  
 **Code**: [GitHub](https://github.com/saki-ciallo/XLSR-MamBo)  
 **Area**: AI Security / Audio Deepfake Detection  
-**Keywords**: Audio Deepfake Detection, Mamba, Hybrid Architecture, State Space Models, XLSR
+**Keywords**: Audio Deepfake Detection, Mamba, Hybrid Architecture, State Space Models, XLSR  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/](https://en.papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/)  
 
 ## TL;DR
 The XLSR-MamBo framework is proposed to systematically explore four topological designs and various SSM variants (Mamba2, Hydra, GDN) within hybrid Mamba-Attention architectures for audio deepfake detection. Among these, MamBo-3-Hydra utilizes the native bidirectional modeling of Hydra to achieve competitive performance across multiple benchmarks, while increasing backbone depth effectively mitigates the performance instability observed in shallow models.

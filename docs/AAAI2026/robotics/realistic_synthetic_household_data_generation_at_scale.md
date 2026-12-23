@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e42117aadab76d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/realistic_synthetic_household_data_generation_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/realistic_synthetic_household_data_generation_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Realistic Synthetic Household Data Generation at Scale
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.07243](https://arxiv.org/abs/2602.07243)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: synthetic data generation, household environment modeling, bidirectional coupling, LLM-driven, embodied AI
+**Keywords**: synthetic data generation, household environment modeling, bidirectional coupling, LLM-driven, embodied AI  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/realistic_synthetic_household_data_generation_at_scale/](https://en.papernotes.org/AAAI2026/robotics/realistic_synthetic_household_data_generation_at_scale/)  
 
 ## TL;DR
 

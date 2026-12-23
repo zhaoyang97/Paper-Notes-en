@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4977d5276d70482e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCLIP: Rethinking Self-Attention for Dense Vision-Language Inference
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.01597](https://arxiv.org/abs/2312.01597)  
 **Code**: [https://github.com/wangf3014/SCLIP](https://github.com/wangf3014/SCLIP)  
 **Area**: Semantic Segmentation / Vision-Language  
-**Keywords**: CLIP, self-attention, zero-shot segmentation, spatial covariance, training-free
+**Keywords**: CLIP, self-attention, zero-shot segmentation, spatial covariance, training-free  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/](https://en.papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/)  
 
 ## TL;DR
 This work discovers that the failure of CLIP in dense prediction stems from spatial misalignment caused by self-attention. It proposes the Correlative Self-Attention (CSA) mechanism, which modifies only the computation of the last self-attention layer (training-free). This improvement elevates CLIP's zero-shot semantic segmentation performance from 14.1% average mIoU to 38.2%, surpassing all existing methods.

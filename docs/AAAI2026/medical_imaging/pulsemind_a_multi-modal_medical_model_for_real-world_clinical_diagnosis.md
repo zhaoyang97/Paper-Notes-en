@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69e8052a77de8768
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/pulsemind_a_multi-modal_medical_model_for_real-world_clinical_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/pulsemind_a_multi-modal_medical_model_for_real-world_clinical_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # PulseMind: A Multi-Modal Medical Model for Real-World Clinical Diagnosis
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.07344](https://arxiv.org/abs/2601.07344)  
 **Code**: [GitHub](https://github.com/AQ-MedAI/PulseMind)  
 **Area**: Medical Imaging
-**Keywords**: Medical multimodal model, multi-turn diagnostic dialogue, reinforcement learning, comparative reward, clinical evaluation benchmark
+**Keywords**: Medical multimodal model, multi-turn diagnostic dialogue, reinforcement learning, comparative reward, clinical evaluation benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/pulsemind_a_multi-modal_medical_model_for_real-world_clinical_diagnosis/](https://en.papernotes.org/AAAI2026/medical_imaging/pulsemind_a_multi-modal_medical_model_for_real-world_clinical_diagnosis/)  
 
 ## TL;DR
 

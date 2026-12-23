@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3397b31f1de3e04b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Internal Sleuthing: Finding Lexical Identity and Inflectional Features in Modern Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.02132](https://arxiv.org/abs/2506.02132)  
 **Code**: [https://github.com/ml5885/model_internal_sleuthing](https://github.com/ml5885/model_internal_sleuthing)  
 **Area**: Model Compression / NLP Understanding  
-**Keywords**: Linguistic Probing, Lexical Identity, Inflectional Features, Representation Geometry, Cross-lingual Analysis
+**Keywords**: Linguistic Probing, Lexical Identity, Inflectional Features, Representation Geometry, Cross-lingual Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/](https://en.papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/)  
 
 ## TL;DR
 This paper systematically probes 25 Transformer language models (ranging from BERT Base to Qwen2.5-7B) and discovers that lexical identity (lexeme) is linearly decodable in early layers but decays with depth, whereas inflectional features remains stable and readable across all layers, occupying a compact and controllable subspace.

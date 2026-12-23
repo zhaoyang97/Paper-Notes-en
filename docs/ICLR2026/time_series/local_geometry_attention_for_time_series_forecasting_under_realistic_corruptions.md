@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7aea842544887ae5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Geometry Attention for Time Series Forecasting under Realistic Corruptions
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7aea842544887ae5
 **Code**: [https://github.com/dongbeank/LGA](https://github.com/dongbeank/LGA)  
 **Area**: Time Series Forecasting / Robust Attention / Gaussian Process  
 **Keywords**: Local Geometry Attention, Gaussian Process, Mahalanobis distance, Robustness benchmark, PatchTST  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/](https://en.papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/)  
 
 ## TL;DR
 By using local Gaussian Processes, the attention scoring is transformed from Euclidean dot-product to a "query-adaptive negative Mahalanobis distance." This prevents Transformers from being biased by outliers under realistic corruptions like spikes or level-shifts. Simultaneously, the first statistically grounded robustness benchmark for time series, TSRBench, is proposed.

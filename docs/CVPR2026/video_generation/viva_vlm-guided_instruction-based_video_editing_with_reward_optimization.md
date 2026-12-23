@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b832e5bcecd7012
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIVA: VLM-Guided Instruction-Based Video Editing with Reward Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cong_VIVA_VLM-Guided_Instruction-Based_Video_Editing_with_Reward_Optimization_CVPR_2026_paper.html)  
 **Code**: Project Page https://vivapaper.github.io/ (Code TBD)  
 **Area**: Video Generation / Instruction-Based Video Editing / Diffusion Models / Reinforcement Learning  
-**Keywords**: Instruction-Based Video Editing, VLM Conditional Encoding, GRPO, Reward Optimization, Data Synthesis
+**Keywords**: Instruction-Based Video Editing, VLM Conditional Encoding, GRPO, Reward Optimization, Data Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/](https://en.papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/)  
 
 ## TL;DR
 VIVA utilizes a VLM "instructor" to encode instructions, initial frames, and optional reference images into visually grounded multimodal conditions for a video DiT. It employs "Edit-GRPO" post-training (featuring triple rewards for instruction following, source fidelity, and human preference) for alignment. Combined with a self-constructed dataset of 1.5 million synthetic pairs, VIVA outperforms open-source SOTA and approaches commercial models like Runway Gen-4 Aleph on VIE-Bench in terms of instruction following and editing quality.

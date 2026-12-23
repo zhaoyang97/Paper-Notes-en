@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b1e83c58b2924cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-View Hierarchical Alignment Learning for Spatial Transcriptomics
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Multi-View_Hierarchical_Alignment_Learning_for_Spatial_Transcriptomics_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Computational Biology / Spatial Transcriptomics / Multi-View Clustering  
-**Keywords**: Spatial transcriptomics, spatial domain identification, multi-view contrastive clustering, prototype contrastive learning, optimal transport
+**Keywords**: Spatial transcriptomics, spatial domain identification, multi-view contrastive clustering, prototype contrastive learning, optimal transport  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/](https://en.papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/)  
 
 ## TL;DR
 MHAL performs two levels of alignment for the "spatial coordinate view" and "gene expression view" in spatial transcriptomics: at the sample level, it employs MSE to align the dual-view embeddings of the same spot; at the semantic level, it uses a set of learnable prototypes and optimal transport for swapped prediction contrastive learning. Together with adaptive graph fusion and a ZINB decoder, MHAL significantly outperforms 11 existing methods in spatial domain identification (ARI) across three datasets: DLPFC, human breast cancer, and mouse anterior brain.

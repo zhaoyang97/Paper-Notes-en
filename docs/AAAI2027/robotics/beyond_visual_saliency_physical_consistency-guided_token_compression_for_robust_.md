@@ -12,12 +12,16 @@ tags:
 content_hash: 92bbfc3c21b7c61e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/beyond_visual_saliency_physical_consistency-guided_token_compression_for_robust_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/beyond_visual_saliency_physical_consistency-guided_token_compression_for_robust_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.06518](https://arxiv.org/abs/2612.06518)  
 **Area**: Robotics  
 **Keywords**: Vision-language-action models, visual token pruning, closed-loop manipulation, physical consistency, observation robustness  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/beyond_visual_saliency_physical_consistency-guided_token_compression_for_robust_/](https://en.papernotes.org/AAAI2027/robotics/beyond_visual_saliency_physical_consistency-guided_token_compression_for_robust_/)  
 
 ## TL;DR
 

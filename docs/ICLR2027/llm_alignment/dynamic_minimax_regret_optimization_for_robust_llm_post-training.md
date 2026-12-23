@@ -14,13 +14,17 @@ content_hash: c641084b3d667817
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Minimax Regret Optimization for Robust LLM Post-Training
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.06329](https://arxiv.org/abs/2610.06329)  
 **OpenReview**: [https://openreview.net/forum?id=7T9SUoz1TF](https://openreview.net/forum?id=7T9SUoz1TF)  
 **Area**: LLM Alignment  
-**Keywords**: LLM Post-Training, Group DRO, Dynamic Minimax Regret, Discounted UCB, Adaptive Data Sampling
+**Keywords**: LLM Post-Training, Group DRO, Dynamic Minimax Regret, Discounted UCB, Adaptive Data Sampling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/](https://en.papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/)  
 
 ## TL;DR
 To address the shifting worst-performing data source during multi-source LLM post-training, this paper proposes DUCB-OGD, a replay-free algorithm using only instantaneous mini-batch feedback that achieves the optimal $\tilde{O}(K^{1/4}T^{3/4})$ undiscounted dynamic minimax regret and improves worst-source accuracy across SFT, DPO, and GRPO with negligible overhead.

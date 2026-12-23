@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab11fe10dd830b7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/exploring_landscapes_for_better_minima_along_valleys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/exploring_landscapes_for_better_minima_along_valleys/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Landscapes for Better Minima along Valleys
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.27153](https://arxiv.org/abs/2510.27153)  
 **Code**: [PyPI](https://pypi.org/project/alto-optimizer/)  
 **Area**: Optimization / Large-Batch Training
-**Keywords**: Loss landscape exploration, valley tracking, large-batch training, ALTO optimizer, gradient difference
+**Keywords**: Loss landscape exploration, valley tracking, large-batch training, ALTO optimizer, gradient difference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/exploring_landscapes_for_better_minima_along_valleys/](https://en.papernotes.org/NeurIPS2025/optimization/exploring_landscapes_for_better_minima_along_valleys/)  
 
 ## TL;DR
 This paper proposes an optimizer adapter "E" that incorporates an exponential moving average of gradient differences $\mathbf{a}_k = \text{EMA}(\mathbf{g}_k - \mathbf{g}_{k-1})$ into the gradient update, enabling optimizers to continue exploring "valleys" in the loss landscape for lower and flatter minima after reaching a local minimum. The resulting ALTO optimizer achieves an average improvement of 2.5% in test accuracy under large-batch training.

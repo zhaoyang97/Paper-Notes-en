@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a9971e253a4490d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnosing and Improving Diffusion Models by Estimating the Optimal Loss Value
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X7JfjLKKLQ](https://openreview.net/forum?id=X7JfjLKKLQ)  
 **Code**: The paper promises open-source release upon acceptance (not yet public)  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion models, Optimal loss, Training schedule, Scaling laws, Denoising conditional variance
+**Keywords**: Diffusion models, Optimal loss, Training schedule, Scaling laws, Denoising conditional variance  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/](https://en.papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/)  
 
 ## TL;DR
 This paper points out that the optimal loss value of diffusion models is not 0 but an unknown positive constant. Consequently, a "high loss" fails to distinguish between "intrinsically hard-to-fit data" and "insufficient model capacity." The authors derive a closed-form solution for this optimal loss, design a scalable estimator (cDOL) for large datasets, and utilize it to diagnose diffusion training, design superior training schedules (improving FID by 2%–25% on CIFAR-10/ImageNet), and make diffusion scaling laws more consistent with power laws.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f69f8462a6e9378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARC: Memory-Augmented RL Token Compression for Efficient Video Understanding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f69f8462a6e9378
 **Code**: Available (Project Web / Code / Model provided)  
 **Area**: Autonomous Driving  
 **Keywords**: Video token compression, RL distillation, visual memory retrieval, GRPO, efficient inference  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/](https://en.papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/)  
 
 ## TL;DR
 

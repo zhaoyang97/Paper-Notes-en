@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4fb7129cc635c3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/rewis3d_reconstruction_improves_weaklysupervised_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/rewis3d_reconstruction_improves_weaklysupervised_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rewis3d: Reconstruction Improves Weakly-Supervised Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.06374](https://arxiv.org/abs/2603.06374)  
 **Code**: Coming soon  
 **Area**: Segmentation  
-**Keywords**: Weakly-supervised segmentation, 3D reconstruction, Cross-modal consistency, Sparse annotation, Mean Teacher
+**Keywords**: Weakly-supervised segmentation, 3D reconstruction, Cross-modal consistency, Sparse annotation, Mean Teacher  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/rewis3d_reconstruction_improves_weaklysupervised_s/](https://en.papernotes.org/CVPR2026/segmentation/rewis3d_reconstruction_improves_weaklysupervised_s/)  
 
 ## TL;DR
 

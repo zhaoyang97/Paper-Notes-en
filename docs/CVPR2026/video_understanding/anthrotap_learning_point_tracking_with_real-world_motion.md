@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1945868b6867c395
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnthroTAP: Learning Point Tracking with Real-World Motion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2507.06233](https://arxiv.org/abs/2507.06233)  
 **Code**: [Project Page](https://cvlab-kaist.github.io/AnthroTAP/)  
 **Area**: Video Understanding  
-**Keywords**: Point Tracking, Human Motion, Pseudo-labeling, SMPL, Optical Flow Consistency
+**Keywords**: Point Tracking, Human Motion, Pseudo-labeling, SMPL, Optical Flow Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/](https://en.papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/)  
 
 ## TL;DR
 AnthroTAP proposes an automated pipeline to generate large-scale pseudo-labeled point tracking data from real-world human motion videos via SMPL fitting and optical flow filtering. Using only 1.4K videos and 4 GPUs for one day of training, it achieves SOTA performance on the TAP-Vid benchmark, surpassing BootsTAPIR which utilizes 15M videos.

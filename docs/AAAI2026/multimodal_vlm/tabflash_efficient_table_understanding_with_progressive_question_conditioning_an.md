@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c31ffcaefbea0157
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/tabflash_efficient_table_understanding_with_progressive_question_conditioning_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/tabflash_efficient_table_understanding_with_progressive_question_conditioning_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # TabFlash: Efficient Table Understanding with Progressive Question Conditioning and Token Focusing
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13283](https://arxiv.org/abs/2511.13283)  
 **Code**: [github](https://github.com/mlvlab/TabFlash)  
 **Area**: Multimodal VLM
-**Keywords**: table understanding, multimodal large language models, visual token pruning, question conditioning, computational efficiency
+**Keywords**: table understanding, multimodal large language models, visual token pruning, question conditioning, computational efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/tabflash_efficient_table_understanding_with_progressive_question_conditioning_an/](https://en.papernotes.org/AAAI2026/multimodal_vlm/tabflash_efficient_table_understanding_with_progressive_question_conditioning_an/)  
 
 ## TL;DR
 

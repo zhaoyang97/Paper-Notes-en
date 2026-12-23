@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77db0d384dc2449d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prototype-Based Semantic Consistency Alignment for Domain Adaptive Retrieval
 
 **Conference**: AAAI2026
 **arXiv**: [2512.04524](https://arxiv.org/abs/2512.04524)  
 **Code**: Not released  
 **Area**: Model Compression
-**Keywords**: domain adaptive retrieval, hashing, prototype learning, pseudo-label correction, semantic alignment
+**Keywords**: domain adaptive retrieval, hashing, prototype learning, pseudo-label correction, semantic alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/](https://en.papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/)  
 
 ## TL;DR
 This paper proposes PSCA, a two-stage framework that establishes class-level semantic connections via orthogonal prototypes, dynamically corrects pseudo-label reliability through geometric-semantic consistency alignment, and learns hash codes on reconstructed features, achieving substantial improvements over existing methods on multiple cross-domain retrieval benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7a591a088ca2799
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Some Optimizers are More Equal: Understanding the Role of Optimizers in Group Fairness
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.14882](https://arxiv.org/abs/2504.14882)  
 **Code**: [GitHub](https://github.com/Mkolahdoozi/Some-Optimizers-Are-More-Equal)  
 **Area**: Human Understanding
-**Keywords**: group fairness, optimizers, adaptive gradients, stochastic differential equations, fairness in deep learning
+**Keywords**: group fairness, optimizers, adaptive gradients, stochastic differential equations, fairness in deep learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/](https://en.papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/)  
 
 ## TL;DR
 

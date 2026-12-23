@@ -14,13 +14,17 @@ content_hash: 8dc3ff374fc08b21
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.18521](https://arxiv.org/abs/2608.18521)  
 **OpenReview**: [https://openreview.net/forum?id=l6yQeN0R8j](https://openreview.net/forum?id=l6yQeN0R8j)  
 **Area**: Multimodal VLM  
-**Keywords**: Dense-Caption Retrieval, Vision-Language Models, Adaptive Margin, Hard Negatives, Contrastive Learning
+**Keywords**: Dense-Caption Retrieval, Vision-Language Models, Adaptive Margin, Hard Negatives, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/](https://en.papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/)  
 
 ## TL;DR
 HN-CLIP converts a dual encoder's own detached caption-caption cosine similarity matrix into per-negative adaptive margins for InfoNCE, outperforming machinery-heavy dense-caption retrieval baselines by +2.5 to +4.0 R@1 while training 2.4x–5.4x faster with zero inference overhead.

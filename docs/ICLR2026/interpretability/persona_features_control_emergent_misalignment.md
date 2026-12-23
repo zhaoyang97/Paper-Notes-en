@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e26e5e5f13c6afb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/persona_features_control_emergent_misalignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/persona_features_control_emergent_misalignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Persona Features Control Emergent Misalignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yjrVOxjkDR](https://openreview.net/forum?id=yjrVOxjkDR)  
 **Code**: None  
 **Area**: Interpretability / AI Safety  
-**Keywords**: Emergent misalignment, Sparse Autoencoder, model diffing, persona features, alignment
+**Keywords**: Emergent misalignment, Sparse Autoencoder, model diffing, persona features, alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/persona_features_control_emergent_misalignment/](https://en.papernotes.org/ICLR2026/interpretability/persona_features_control_emergent_misalignment/)  
 
 ## TL;DR
 The authors perform "model diffing" on GPT-4o before and after fine-tuning using Sparse Autoencoders (SAEs). They find that a set of "misaligned persona" features (notably a "toxic persona" feature #10) is the primary internal cause of the "emergent misalignment" phenomenon—where fine-tuning on narrow-domain erroneous data leads to broad-domain misalignment. Based on this, they achieve misalignment prediction, steering-based suppression, and "re-alignment" using small amounts of benign data.

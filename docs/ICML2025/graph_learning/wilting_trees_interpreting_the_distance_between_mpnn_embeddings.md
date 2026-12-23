@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4ba5545029abc03f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/wilting_trees_interpreting_the_distance_between_mpnn_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/wilting_trees_interpreting_the_distance_between_mpnn_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # WILTing Trees: Interpreting the Distance Between MPNN Embeddings
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: 4ba5545029abc03f
 **Code**: None  
 **Area**: Graph Learning/GNN Interpretability  
 **Keywords**: MPNN, Graph Distance, Interpretability, Optimal Transport, Weisfeiler-Leman, Graph Kernels  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/wilting_trees_interpreting_the_distance_between_mpnn_embeddings/](https://en.papernotes.org/ICML2025/graph_learning/wilting_trees_interpreting_the_distance_between_mpnn_embeddings/)  
 
 ## TL;DR
 

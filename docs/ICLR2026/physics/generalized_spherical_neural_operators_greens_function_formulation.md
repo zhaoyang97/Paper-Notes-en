@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bbff87bda2a42174
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Spherical Neural Operators: Green's Function Formulation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: bbff87bda2a42174
 **Code**: [https://github.com/haot2025/GSNO](https://github.com/haot2025/GSNO)  
 **Area**: Neural Operators / Spherical PDE Solving / Scientific Machine Learning  
 **Keywords**: Green's function, Spherical Neural Operator, Spherical Harmonic Transform, Equivariance and Invariance, Multi-scale modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/](https://en.papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/)  
 
 ## TL;DR
 This paper reformulates spherical neural operators using "designable spherical Green's functions," interpreting the existing SFNO as a special case of relative-position Green's functions. By introducing absolute-position dependent terms, the authors derive the GSNO operator and the multi-scale SHNet, which flexible balance equivariance and invariance, significantly outperforming SOTA models in diffusion MRI, shallow water equations, and global weather forecasting.

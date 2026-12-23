@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4fcead7313c8c95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prototype-as-Prompt: Multimodal Sentiment Prototypes Endowing Large Language Models the Capability to Perform Multimodal Sentiment Analysis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Prototype-as-Prompt_Multimodal_Sentiment_Prototypes_Endowing_Large_Language_Models_the_Capability_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Sentiment Analysis, Sentiment Prototypes, Soft Prompting, Parameter-Efficient Fine-Tuning, Frozen LLM
+**Keywords**: Multimodal Sentiment Analysis, Sentiment Prototypes, Soft Prompting, Parameter-Efficient Fine-Tuning, Frozen LLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/](https://en.papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/)  
 
 ## TL;DR
 This paper proposes Prototype-as-Prompt (PaP), which compresses audio-visual modalities into a set of **sentiment prototypes with explicit semantics** as soft prompts for frozen LLMs in multimodal sentiment analysis. Through sentiment supervision, cross-modal alignment, and diversity constraints, these prototypes are forced to encode clear emotional meanings. With only 0.09%–0.26% trainable parameters, it outperforms previous SOTA across four datasets and three different LLM architectures.

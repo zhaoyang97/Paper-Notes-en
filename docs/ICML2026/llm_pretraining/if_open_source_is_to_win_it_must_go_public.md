@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a48c29d026b9174
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/if_open_source_is_to_win_it_must_go_public/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/if_open_source_is_to_win_it_must_go_public/) for clean math rendering, diagrams, and cross-venue search.
+
 # If open source is to win, it must go public
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2507.09296](https://arxiv.org/abs/2507.09296)  
 **Code**: None (Position paper)  
 **Area**: Others / AI Governance and Open Source Ecosystem  
-**Keywords**: Open-source AI, Public AI, Infrastructure, Governance, Digital Public Goods
+**Keywords**: Open-source AI, Public AI, Infrastructure, Governance, Digital Public Goods  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/if_open_source_is_to_win_it_must_go_public/](https://en.papernotes.org/ICML2026/llm_pretraining/if_open_source_is_to_win_it_must_go_public/)  
 
 ## TL;DR
 This ICML 2026 position paper argues that "open-source AI" in its current form cannot truly democratize AI access or provide public goods in the same way Linux or PyTorch did. It posits that open source can only succeed if embedded within "Public AI"—infrastructure for compute, inference, post-training, and data provided by governments, national labs, universities, and non-profit institutions.

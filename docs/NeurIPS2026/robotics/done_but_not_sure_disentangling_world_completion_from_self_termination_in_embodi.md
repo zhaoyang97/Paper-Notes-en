@@ -13,12 +13,16 @@ date: 2026-10-29
 content_hash: 3c6c34816c5c0605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Done, But Not Sure: Disentangling World Completion from Self-Termination in Embodied Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.08747](https://arxiv.org/abs/2605.08747)  
 **Area**: Robotics  
-**Keywords**: embodied evaluation, terminal commitment, decoupled assessment, semantic self-report, partial-observability interaction
+**Keywords**: embodied evaluation, terminal commitment, decoupled assessment, semantic self-report, partial-observability interaction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/](https://en.papernotes.org/NeurIPS2026/robotics/done_but_not_sure_disentangling_world_completion_from_self_termination_in_embodi/)  
 
 ## TL;DR
 Addressing standard embodied benchmarks that conflate execution failures with termination failures, this paper introduces Vigil, an evaluation framework under a strict no-feedback native-control protocol with mandatory semantic self-reports that disentangles world-state completion from benchmark success, exposing sharp behavioral divergence across embodied agents in terminal commitment.

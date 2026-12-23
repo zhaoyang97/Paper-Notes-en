@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33ead5ed5f06f16a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/) for clean math rendering, diagrams, and cross-venue search.
+
 # DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.24288](https://arxiv.org/abs/2602.24288)  
 **Code**: [https://github.com/Snowflake-Labs/dare-bench](https://github.com/Snowflake-Labs/dare-bench)  
 **Area**: LLM Evaluation  
-**Keywords**: data science benchmark, instruction following, ML modeling, RLVR, LLM agent
+**Keywords**: data science benchmark, instruction following, ML modeling, RLVR, LLM agent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/](https://en.papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/)  
 
 ## TL;DR
 DARE-bench is a large-scale verifiable benchmark for data science tasks, containing 6,300 Kaggle-derived tasks. it supports two evaluation categories: ML modeling and instruction following. It provides training sets to support SFT and RL—improving Qwen3-32B by 1.83$\times$ via SFT and Qwen3-4B by over 8$\times$ via RL.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 449fe4c4ea344231
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/optimal_regularization_for_performative_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/optimal_regularization_for_performative_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Regularization for Performative Learning
 
 **Conference**: ICML2026  
 **arXiv**: [2510.12249](https://arxiv.org/abs/2510.12249)  
 **Code**: https://github.com/totilas/regularization-vs-perf  
 **Area**: others (High-dimensional learning theory / Performative learning / Ridge regression)  
-**Keywords**: Performative learning, Ridge regularization, High-dimensional statistics, Repeated Risk Minimization, Spurious features
+**Keywords**: Performative learning, Ridge regularization, High-dimensional statistics, Repeated Risk Minimization, Spurious features  
+**Web**: [https://en.papernotes.org/ICML2026/others/optimal_regularization_for_performative_learning/](https://en.papernotes.org/ICML2026/others/optimal_regularization_for_performative_learning/)  
 
 ## TL;DR
 This paper systematically characterizes the scaling laws of optimal regularization strength within a high-dimensional ridge regression framework under "performativity," where model deployment drives data distribution shifts. The optimal $\lambda$ is found to be proportional to the performative strength $\bar b$, and in overparameterized regimes, appropriate regularization can even leverage performative effects to reduce risk.

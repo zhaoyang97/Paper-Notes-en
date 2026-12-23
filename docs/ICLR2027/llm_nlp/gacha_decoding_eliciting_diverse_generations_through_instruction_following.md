@@ -14,13 +14,17 @@ content_hash: 0527b54381c9807c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gacha Decoding: Eliciting Diverse Generations Through Instruction Following
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.01382](https://arxiv.org/abs/2610.01382)  
 **OpenReview**: [https://openreview.net/forum?id=MALCeMr8iJ](https://openreview.net/forum?id=MALCeMr8iJ)  
 **Area**: LLM (Other)  
-**Keywords**: diverse decoding, instruction following, inference-time planning, idea-space sampling, external RNG
+**Keywords**: diverse decoding, instruction following, inference-time planning, idea-space sampling, external RNG  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/](https://en.papernotes.org/ICLR2027/llm_nlp/gacha_decoding_eliciting_diverse_generations_through_instruction_following/)  
 
 ## TL;DR
 This paper introduces Gacha Decoding, a training-free inference-time framework that reframes language model diversity as an instruction-following problem by autoregressively planning semantic decisions with LM option enumeration and external RNG selection, achieving up to 2.4x higher Vendi diversity than the next-best prior method at matched quality while scaling positively with model capability.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07cd09aa3952cc94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplatFields: Neural Gaussian Splats for Sparse 3D and 4D Reconstruction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.11211](https://arxiv.org/abs/2409.11211)  
 **Code**: [https://github.com/markomih/SplatFields](https://github.com/markomih/SplatFields)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Sparse-view Reconstruction, Implicit Neural Field Regularization, Spatial Autocorrelation, Dynamic Reconstruction
+**Keywords**: 3D Gaussian Splatting, Sparse-view Reconstruction, Implicit Neural Field Regularization, Spatial Autocorrelation, Dynamic Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/](https://en.papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/)  
 
 ## TL;DR
 

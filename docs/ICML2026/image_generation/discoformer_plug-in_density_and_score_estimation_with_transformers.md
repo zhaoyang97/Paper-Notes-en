@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bca85c96ad0b9f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/discoformer_plug-in_density_and_score_estimation_with_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/discoformer_plug-in_density_and_score_estimation_with_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiScoFormer: Plug-In Density and Score Estimation with Transformers
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2511.05924](https://arxiv.org/abs/2511.05924)  
 **Code**: TBD  
 **Area**: Scientific Computing / Non-parametric Statistics / Density and Score Estimation  
-**Keywords**: Density estimation, score estimation, Transformer, Kernel Density Estimation, Equivariant networks
+**Keywords**: Density estimation, score estimation, Transformer, Kernel Density Estimation, Equivariant networks  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/discoformer_plug-in_density_and_score_estimation_with_transformers/](https://en.papernotes.org/ICML2026/image_generation/discoformer_plug-in_density_and_score_estimation_with_transformers/)  
 
 ## TL;DR
 This paper proposes DiScoFormer, a Transformer that is equivariant to sample permutation and coordinate affine transformations. It maps any i.i.d. sample set to corresponding densities $f$ and scores $\nabla\log f$ in a single forward pass. Theoretically, it proves that self-attention with appropriate parametrization can exactly replicate normalized Gaussian KDE. Experimentally, it outperforms classical KDE across various distributions (GMM, Laplace, Student-$t$), widespread sample sizes, and a range of dimensions. It serves as a plug-and-play score oracle for Fisher information, entropy estimation, and solving Fokker–Planck-type PDEs.

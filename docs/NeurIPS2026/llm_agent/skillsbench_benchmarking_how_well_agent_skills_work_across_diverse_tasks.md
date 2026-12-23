@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: b8d4a9c2e1f0735a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: b8d4a9c2e1f0735a
 **OpenReview**: [https://openreview.net/forum?id=Utmr8dZbrt](https://openreview.net/forum?id=Utmr8dZbrt)  
 **Code**: [https://github.com/benchflow-ai/skillsbench](https://github.com/benchflow-ai/skillsbench)  
 **Area**: LLM Agent  
-**Keywords**: agent skills, agent benchmark, paired evaluation, procedural knowledge, BenchFlow
+**Keywords**: agent skills, agent benchmark, paired evaluation, procedural knowledge, BenchFlow  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/](https://en.papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/)  
 
 ## TL;DR
 Presents SkillsBench, the first paired-evaluation benchmark treating Agent Skills as first-class evaluation artifacts across 87 tasks and 8 domains, demonstrating that expert-curated Skills improve agent resolution rates by +16.6 percentage points on average across 18 model–harness configurations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e987ddc13be65f5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Black-box Membership Inference Attacks on the Pre-training Data of Image-generation Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.27020](https://arxiv.org/abs/2605.27020)  
 **Code**: https://github.com/wanghl21/SD-MIA (Available)  
 **Area**: Diffusion Models / Membership Inference / Data Privacy  
-**Keywords**: Membership Inference Attack, Pre-training Data Auditing, Cross-modal Perturbation, Black-box Attack, Diffusion Models
+**Keywords**: Membership Inference Attack, Pre-training Data Auditing, Cross-modal Perturbation, Black-box Attack, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/](https://en.papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/)  
 
 ## TL;DR
 Focusing on closed-source text-to-image diffusion models, this paper proposes **SD-MIA**: instead of traditional methods that add noise to images and check denoising capabilities, it **perturbs text instructions** and monitors the stability of reconstructed images to determine whether an image was in the **pre-training data**. Under pure black-box constraints (text-in, image-out only), it achieves an AUC up to 10 points higher than gray-box baselines that access internal features.

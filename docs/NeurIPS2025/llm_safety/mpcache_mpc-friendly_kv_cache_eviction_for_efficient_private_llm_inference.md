@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87bae8ef6b9fa807
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.06807](https://arxiv.org/abs/2501.06807)  
 **Code**: [GitHub](https://github.com/zengwenxuan/MPCache)  
 **Area**: AI Security
-**Keywords**: Private inference, secure multi-party computation, KV cache eviction, LLM efficiency, sparse attention
+**Keywords**: Private inference, secure multi-party computation, KV cache eviction, LLM efficiency, sparse attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/](https://en.papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/)  
 
 ## TL;DR
 

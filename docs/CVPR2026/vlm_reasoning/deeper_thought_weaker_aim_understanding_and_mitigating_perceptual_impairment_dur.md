@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c00eefa949a9e64a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/deeper_thought_weaker_aim_understanding_and_mitigating_perceptual_impairment_dur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/deeper_thought_weaker_aim_understanding_and_mitigating_perceptual_impairment_dur/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deeper Thought, Weaker Aim: Understanding and Mitigating Perceptual Impairment during Reasoning in Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c00eefa949a9e64a
 **Code**: https://github.com/Ivine11/VRGA  
 **Area**: Multimodal VLM  
 **Keywords**: MLLM reasoning, attention dispersion, visual grounding, attention head selection, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/deeper_thought_weaker_aim_understanding_and_mitigating_perceptual_impairment_dur/](https://en.papernotes.org/CVPR2026/vlm_reasoning/deeper_thought_weaker_aim_understanding_and_mitigating_perceptual_impairment_dur/)  
 
 ## TL;DR
 This paper discovers that Multimodal Large Language Models (MLLMs) experience **spatial dispersion** of visual attention in "Chain-of-Thought" (CoT) reasoning modes, drifting away from task-relevant regions (the longer they think, the more they miss). Consequently, the authors propose the training-free VRGA framework: it uses an "Entropy-Focus" criterion to automatically identify attention heads that actually process visual information, locates task-relevant regions, and re-weights these regions during the generation phase. This restores visual grounding and reduces off-topic responses without retraining, improving VQA scores by 1–6 points across different model scales.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 3121d993ababbef6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Geometry of Deep Networks: Hyperbolic Representations of Training Dynamics for Intrinsic Explainability
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xq64xkQCak](https://openreview.net/forum?id=Xq64xkQCak)  
 **Area**: Interpretability / Meta-networks / Hyperbolic Geometry  
-**Keywords**: Intrinsic Explainability, Training Dynamics, Hyperbolic Embedding, Parameter Graphs, Meta-learning
+**Keywords**: Intrinsic Explainability, Training Dynamics, Hyperbolic Embedding, Parameter Graphs, Meta-learning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/](https://en.papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/)  
 
 ## TL;DR
 This paper treats the entire training trajectory of an MLP as a sequence of "parameter graph" snapshots and uses a permutation-symmetry-preserving hyperbolic graph attention meta-network (GTH-GMN) to embed them into the Poincaré ball. This approach reconstructs the self-organizing geometry of the network during training within a negative curvature space, matching strong baselines in tasks such as INR classification, generalization prediction, and sine regression, while allowing interpretable signals to be read directly from the radial and angular structures of the embeddings.

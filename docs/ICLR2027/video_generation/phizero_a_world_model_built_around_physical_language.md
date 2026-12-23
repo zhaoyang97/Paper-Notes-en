@@ -14,6 +14,9 @@ content_hash: d7422666014f7602
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhiZero: A World Model Built Around Physical Language
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=7kXAUvQqkf](https://openreview.net/forum?id=7kXAUvQqkf)  
 **Paper**: [Project Page](https://Phi-Zero.github.io/)  
 **Area**: Video Generation  
-**Keywords**: physical world model, physical language, reason-then-render, discrete state transitions, video generation
+**Keywords**: physical world model, physical language, reason-then-render, discrete state transitions, video generation  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/](https://en.papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/)  
 
 ## TL;DR
 PhiZero learns a compact discrete "physical language" of world-state transitions via self-supervised video reconstruction and adopts a reason-then-render paradigm (autoregressive VLM reasoning over physical language followed by diffusion decoding), surpassing strong baselines such as Wan2.2-14B and Cosmos3-Super on physical video generation and understanding benchmarks while enabling action-conditioned simulation and zero-shot cross-embodiment transfer.

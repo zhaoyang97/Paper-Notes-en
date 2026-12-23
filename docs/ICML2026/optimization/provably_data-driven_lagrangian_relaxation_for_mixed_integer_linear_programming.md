@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 519af8b1dba3f3cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Data-Driven Lagrangian Relaxation for Mixed Integer Linear Programming
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 519af8b1dba3f3cb
 **Code**: Not released  
 **Area**: Mathematical Optimization / Learn-to-Optimize / Data-Driven Algorithm Design  
 **Keywords**: Lagrangian relaxation, MILP, generalization bounds, minimax lower bounds, learning to warm-start  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/](https://en.papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/)  
 
 ## TL;DR
 This paper provides the first rigorous statistical learning theory for the empirical approach of "learning to predict Lagrangian multipliers to accelerate MILP": it derives an ERM generalization upper bound of $\mathcal{O}(s^{1.5}/\sqrt{N})$, a minimax lower bound of $\Omega(s/\sqrt{N})$, and constructively achieves the optimal rate of $\Theta(s/\sqrt{N})$ using an SGA averaging algorithm. Furthermore, it proves that the sample complexity can be improved to $\Theta(s/N)$ when the problem is reformulated as "learning a warm-start initial value."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d62166fda25f077
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Photon: Speedup Volume Understanding with Efficient Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xsSJw6jJBL](https://openreview.net/forum?id=xsSJw6jJBL)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / LLM Efficiency / Medical Imaging  
-**Keywords**: 3D Medical MLLM, Visual Token Pruning, Variable-length Tokens, Instruction-aware, Surrogate Gradients
+**Keywords**: 3D Medical MLLM, Visual Token Pruning, Variable-length Tokens, Instruction-aware, Surrogate Gradients  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod/](https://en.papernotes.org/ICLR2026/vlm_efficiency/photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod/)  
 
 ## TL;DR
 Photon is a multimodal large model that directly processes full 3D medical volume data (CT/MRI). It utilizes "Instruction-conditioned Token Scheduling (ITS)" to adaptively determine the number of visual tokens to retain for each question, and "Surrogate Gradient Propagation (SGP)" to ensure discrete token dropping remains differentiable during training. This approach achieves SOTA accuracy on medical VQA while providing approximately 5x training speedup and two-thirds memory savings.

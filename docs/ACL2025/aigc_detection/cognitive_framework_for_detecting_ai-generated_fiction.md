@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: cadcdbc8afc8d2dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/cognitive_framework_for_detecting_ai-generated_fiction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/cognitive_framework_for_detecting_ai-generated_fiction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cognitive Framework for Detecting AI-Generated Fiction
 
 **Conference**: ACL 2025  
 **Area**: AIGC Detection  
-**Keywords**: AI Text Detection, Fictional Text, Cognitive Features, Machine-Generated Text Detection, Writing Style Analysis
+**Keywords**: AI Text Detection, Fictional Text, Cognitive Features, Machine-Generated Text Detection, Writing Style Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/cognitive_framework_for_detecting_ai-generated_fiction/](https://en.papernotes.org/ACL2025/aigc_detection/cognitive_framework_for_detecting_ai-generated_fiction/)  
 
 ## TL;DR
 This paper proposes an AI-generated novel/fiction detection framework based on cognitive linguistic features. By modeling cognitive patterns in human creative writing (such as narrative rhythm, emotional arc, and metaphor density), the framework distinguishes between human-written and AI-generated fictional texts, significantly outperforming existing detection methods in long-text scenarios.

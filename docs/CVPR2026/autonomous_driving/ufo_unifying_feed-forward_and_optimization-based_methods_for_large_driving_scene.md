@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 986dcc2b645c4d2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # UFO: Unifying Feed-Forward and Optimization-based Methods for Large Driving Scene Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_UFO_Unifying_Feed-Forward_and_Optimization-based_Methods_for_Large_Driving_Scene_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / 3D Vision / Novel View Synthesis  
-**Keywords**: 4D Scene Reconstruction, Driving Scene, Recurrent Update, Feed-forward Gaussian, Long Sequence Modeling
+**Keywords**: 4D Scene Reconstruction, Driving Scene, Recurrent Update, Feed-forward Gaussian, Long Sequence Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/](https://en.papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/)  
 
 ## TL;DR
 UFO abstracts the "per-scene optimization" iterative process of render-compare-update into a feed-forward Transformer. It maintains a set of "scene tokens" that are progressively refined as new frames arrive, reduces complexity from quadratic to near-linear through visibility filtering, and models dynamic objects via 3D box-guided soft assignment and Gaussian lifespan modeling. It comprehensively outperforms both per-scene optimization and feed-forward baselines on the Waymo dataset for 2s/8s/16s (including 16s zero-shot) long-sequence driving scene reconstruction.

@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: f903fc5f3f166471
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/logical_expressiveness_of_graph_neural_networks_with_hierarchical_node_individua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/logical_expressiveness_of_graph_neural_networks_with_hierarchical_node_individua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Logical Expressiveness of Graph Neural Networks with Hierarchical Node Individualization
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/logical_expressiveness_of_graph_neural_networks_with_hierarchical_node_individua/](https://en.papernotes.org/NeurIPS2025/graph_learning/logical_expressiveness_of_graph_neural_networks_with_hierarchical_node_individua/)  
 
 **arXiv**: [2506.13911](https://arxiv.org/abs/2506.13911)
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1dc247191562adc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/optimism_without_regularization_constant_regret_in_zero-sum_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/optimism_without_regularization_constant_regret_in_zero-sum_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimism Without Regularization: Constant Regret in Zero-Sum Games
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.16736](https://arxiv.org/abs/2506.16736)  
 **Code**: Not available  
 **Area**: Other
-**Keywords**: Fictitious Play, Optimistic Learning, Zero-Sum Games, Regret Bounds, No Regularization
+**Keywords**: Fictitious Play, Optimistic Learning, Zero-Sum Games, Regret Bounds, No Regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/optimism_without_regularization_constant_regret_in_zero-sum_games/](https://en.papernotes.org/NeurIPS2025/learning_theory/optimism_without_regularization_constant_regret_in_zero-sum_games/)  
 
 ## TL;DR
 

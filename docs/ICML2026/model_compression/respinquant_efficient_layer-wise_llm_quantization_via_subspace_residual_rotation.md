@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c58fe88fc925473
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReSpinQuant: Efficient Layer-Wise LLM Quantization via Subspace Residual Rotation Approximation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 8c58fe88fc925473
 **Code**: TBD  
 **Area**: Model Compression  
 **Keywords**: LLM Quantization, Rotation-based Quantization, Inter-layer Rotation, Subspace Approximation, Residual Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/](https://en.papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/)  
 
 ## TL;DR
 ReSpinQuant preserves the dual advantages of low-bit LLM PTQ: "global rotations fused with weights" and "layer-wise rotations adaptable to outliers." It replaces the non-fusable rotation transition matrix $\mathbf{T}=\mathbf{R}_{out}\mathbf{R}_{in}^{\top}$ at residual connections with a subspace orthogonal approximation of rank $r\!\approx\!32$. This increases online overhead by only $\sim0.2\%$, while outperforming SpinQuant and FlatQuant on W4A4/W3A3 tasks.

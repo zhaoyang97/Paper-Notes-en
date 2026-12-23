@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0cbaa3bf64d2a410
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/) for clean math rendering, diagrams, and cross-venue search.
+
 # EuroSpeech: A Multilingual Speech Corpus
 
 **Conference**: NeurIPS2025
 **arXiv**: [2510.00514](https://arxiv.org/abs/2510.00514)  
 **Code**: [disco-eth/EuroSpeech](https://huggingface.co/datasets/disco-eth/EuroSpeech)  
 **Area**: Speech Processing / Multilingual Datasets
-**Keywords**: multilingual speech, parliamentary recordings, ASR, speech-text alignment, dataset construction, low-resource languages
+**Keywords**: multilingual speech, parliamentary recordings, ASR, speech-text alignment, dataset construction, low-resource languages  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/](https://en.papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/)  
 
 ## TL;DR
 

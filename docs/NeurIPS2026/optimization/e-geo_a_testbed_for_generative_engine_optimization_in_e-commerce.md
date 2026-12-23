@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: 0b24af65b92a5958
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/e-geo_a_testbed_for_generative_engine_optimization_in_e-commerce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/e-geo_a_testbed_for_generative_engine_optimization_in_e-commerce/) for clean math rendering, diagrams, and cross-venue search.
+
 # E-GEO: A Testbed for Generative Engine Optimization in E-Commerce
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.20867](https://arxiv.org/abs/2511.20867)  
 **Area**: Optimization  
-**Keywords**: Generative Engine Optimization, E-Commerce, LLM Re-ranking, Prompt Meta-Optimization, Adversarial Robustness
+**Keywords**: Generative Engine Optimization, E-Commerce, LLM Re-ranking, Prompt Meta-Optimization, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/e-geo_a_testbed_for_generative_engine_optimization_in_e-commerce/](https://en.papernotes.org/NeurIPS2026/optimization/e-geo_a_testbed_for_generative_engine_optimization_in_e-commerce/)  
 
 ## TL;DR
 This paper introduces E-GEO, the first benchmark dedicated to Generative Engine Optimization in e-commerce, and designs a reflection-driven prompt meta-optimizer that consistently improves cross-engine product rankings while converging toward factual, intent-aligned structure under an adversarial defense.

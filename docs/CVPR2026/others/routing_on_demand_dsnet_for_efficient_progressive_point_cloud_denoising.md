@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67cb4a8648de1e0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Routing on Demand: DSNet for Efficient Progressive Point Cloud Denoising
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Routing_on_Demand_DSNet_for_Efficient_Progressive_Point_Cloud_Denoising_CVPR_2026_paper.html)  
 **Code**: https://github.com/cz-61/DSNet  
 **Area**: Others  
-**Keywords**: Point cloud denoising, Progressive denoising, Dynamic routing, Normal similarity, Adaptive skip connections
+**Keywords**: Point cloud denoising, Progressive denoising, Dynamic routing, Normal similarity, Adaptive skip connections  
+**Web**: [https://en.papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/](https://en.papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/)  
 
 ## TL;DR
 DSNet (Dynamic Skip Net) is a "Routing on Demand" progressive point cloud denoising framework. It employs a normal similarity-based noise discriminator to quantify the noise intensity of each local patch, which is then mapped by an anti-monotonic decision function to an appropriate denoising module entry. This allows clean regions to skip redundant denoising while noisy regions receive sufficient refinement, achieving a superior balance between denoising quality and computational efficiency.

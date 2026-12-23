@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91523fb780d33c8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/resad_normalized_residual_trajectory_modeling_for_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/resad_normalized_residual_trajectory_modeling_for_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResAD: Normalized Residual Trajectory Modeling for End-to-End Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_ResAD_Normalized_Residual_Trajectory_Modeling_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.html)  
 **Code**: https://duckyee728.github.io/ResAD (Project Page)  
 **Area**: Autonomous Driving / End-to-End Planning  
-**Keywords**: End-to-End Autonomous Driving, Residual Trajectory Modeling, Inertial Reference, Diffusion Planning, NAVSIM
+**Keywords**: End-to-End Autonomous Driving, Residual Trajectory Modeling, Inertial Reference, Diffusion Planning, NAVSIM  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/resad_normalized_residual_trajectory_modeling_for_end-to-end_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/resad_normalized_residual_trajectory_modeling_for_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 ResAD reformulates trajectory prediction in end-to-end driving from "direct future trajectory prediction" to "predicting normalized residuals relative to an inertial reference trajectory." By using perturbed inertial references for multi-modal generation, diffusion decoding, and trajectory ranking, it achieves SOTA results on NAVSIM v1/v2 with 88.8 PDMS / 85.5 EPDMS using only 2 denoising steps.

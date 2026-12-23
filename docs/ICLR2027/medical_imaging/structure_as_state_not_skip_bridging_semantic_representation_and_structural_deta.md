@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: ff7310eed01a5bb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: ff7310eed01a5bb8
 **OpenReview**: [https://openreview.net/forum?id=U1IsCTzxjN](https://openreview.net/forum?id=U1IsCTzxjN)  
 **Code**: [https://github.com/Hooorace-S/Flumina](https://github.com/Hooorace-S/Flumina)  
 **Area**: Medical Imaging  
-**Keywords**: 3D medical image segmentation, Vision Transformer, multi-stream network, persistent states, skip connections
+**Keywords**: 3D medical image segmentation, Vision Transformer, multi-stream network, persistent states, skip connections  
+**Web**: [https://en.papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/](https://en.papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/)  
 
 ## TL;DR
 Flumina eliminates encoder-decoder skip connections and instead maintains multi-scale structural features as persistent states inside a shared Vision Transformer backbone using identity residual paths and asymmetric read-write gates, outperforming strong CNN and Transformer baselines across five 3D medical image segmentation benchmarks.

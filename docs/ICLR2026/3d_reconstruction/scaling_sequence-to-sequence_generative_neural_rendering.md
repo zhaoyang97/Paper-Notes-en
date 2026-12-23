@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 68a4f228b31e3d1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/scaling_sequence-to-sequence_generative_neural_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/scaling_sequence-to-sequence_generative_neural_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Sequence-to-Sequence Generative Neural Rendering
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04236](https://arxiv.org/abs/2510.04236)  
 **Code**: [Project Page](https://shikun.io/projects/kaleido)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural Rendering, Novel View Synthesis, Rectified Flow Transformer, Masked Autoregression, Unified Positional Encoding, Video-3D Unification
+**Keywords**: Neural Rendering, Novel View Synthesis, Rectified Flow Transformer, Masked Autoregression, Unified Positional Encoding, Video-3D Unification  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/scaling_sequence-to-sequence_generative_neural_rendering/](https://en.papernotes.org/ICLR2026/3d_reconstruction/scaling_sequence-to-sequence_generative_neural_rendering/)  
 
 ## TL;DR
 

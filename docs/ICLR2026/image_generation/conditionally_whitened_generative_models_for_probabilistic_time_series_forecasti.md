@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f500e7c27b56b2aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditionally Whitened Generative Models for Probabilistic Time Series Forecasting
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.20928](https://arxiv.org/abs/2509.20928)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: probabilistic forecasting, diffusion model, flow matching, conditional whitening, covariance estimation
+**Keywords**: probabilistic forecasting, diffusion model, flow matching, conditional whitening, covariance estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/](https://en.papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/)  
 
 ## TL;DR
 The authors propose CW-Gen (Conditionally Whitened Generative Models), which replaces the standard Gaussian terminal distribution in diffusion models/flow matching by jointly estimating the conditional mean and sliding window covariance matrix. They theoretically prove that sampling quality inevitably improves when the estimator satisfies sufficient conditions, consistently enhancing multivariate time series probabilistic forecasting performance across 5 datasets and 6 generative models.

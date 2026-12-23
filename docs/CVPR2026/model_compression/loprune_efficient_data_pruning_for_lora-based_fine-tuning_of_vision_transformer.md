@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 596642355c1ba32e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoPrune: Efficient Data Pruning for LoRA-Based Fine-Tuning of Vision Transformer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_LoPrune_Efficient_Data_Pruning_for_LoRA_Based_Fine_Tuning_of_Vision_Transformer_CVPR_2026_paper_html)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Efficient Fine-Tuning  
-**Keywords**: Data Pruning, LoRA Fine-Tuning, Influence Function, Trainable Subspace, K-FAC
+**Keywords**: Data Pruning, LoRA Fine-Tuning, Influence Function, Trainable Subspace, K-FAC  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/](https://en.papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/)  
 
 ## TL;DR
 Addressing the overlooked "data redundancy" bottleneck in on-device LoRA fine-tuning, LoPrune proposes projecting sample influence functions onto the LoRA trainable subspace to calculate the TSA Score. By utilizing K-FAC curvature approximation for efficient single-epoch scoring, it reduces fine-tuning overhead by up to 72.9% and accelerates training by up to 3.69× on models like ViT/DeiT/Swin/DETR, while achieving accuracy gains of up to 3.50%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcc95f0d3d7a54df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying Data Organization for Enhanced LLM Training
 
 **Conference**: ACL2026  
 **arXiv**: [2605.30334](https://arxiv.org/abs/2605.30334)  
 **Code**: None  
 **Area**: LLM Pre-training / Data Organization  
-**Keywords**: Data Ordering, Curriculum Learning, Pre-training Efficiency, STR, SAW
+**Keywords**: Data Ordering, Curriculum Learning, Pre-training Efficiency, STR, SAW  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/](https://en.papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/)  
 
 ## TL;DR
 This paper systematically investigates the impact of "sample appearance order" in LLM training. By reusing existing sample-level quality/difficulty scores, it proposes four data organization principles: boundary reinforcement, cyclic review, continuous curriculum, and local diversity. The proposed STR and SAW strategies consistently enhance performance in both pre-training and SFT.

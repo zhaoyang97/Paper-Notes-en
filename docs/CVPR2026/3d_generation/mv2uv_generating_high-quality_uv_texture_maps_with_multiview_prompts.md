@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9387f97d67b4cc87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # MV2UV: Generating High-quality UV Texture Maps with Multiview Prompts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MV2UV_Generating_High-quality_UV_Texture_Maps_with_Multiview_Prompts_CVPR_2026_paper.html)  
 **Code**: Not mentioned  
 **Area**: 3D Generation & Editing  
-**Keywords**: UV texture generation, multi-view diffusion, geometric positional encoding, reference attention, occlusion completion
+**Keywords**: UV texture generation, multi-view diffusion, geometric positional encoding, reference attention, occlusion completion  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/](https://en.papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/)  
 
 ## TL;DR
 MV2UV treats multi-view generated images as "semantic prompts" to directly generate texture maps in UV space using a fine-tuned SDXL diffusion model. By employing pixel-aligned 3D coordinates (XYZ) as cross-attention positional encodings, it simultaneously resolves multi-view inconsistencies and completes occluded regions, significantly reducing FID on GSO/DTC datasets.

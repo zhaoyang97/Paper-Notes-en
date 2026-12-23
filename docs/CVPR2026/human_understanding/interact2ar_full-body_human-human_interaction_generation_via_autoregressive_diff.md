@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27b49f982a4ca77c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interact2Ar: Full-Body Human-Human Interaction Generation via Autoregressive Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ruiz-Ponce_Interact2Ar_Full-Body_Human-Human_Interaction_Generation_via_Autoregressive_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: Project Page https://pabloruizponce.com/papers/Interact2Ar (Code repository not explicitly released)  
 **Area**: Human Understanding / Human Motion Generation / Diffusion Models  
-**Keywords**: Human-human interaction generation, autoregressive diffusion, full-body hand motion, mixed memory, text-driven motion
+**Keywords**: Human-human interaction generation, autoregressive diffusion, full-body hand motion, mixed memory, text-driven motion  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/](https://en.papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/)  
 
 ## TL;DR
 Interact2Ar is the first text-conditioned, end-to-end **autoregressive diffusion** model that generates full-body **two-person interactions** with detailed hand movements. It uses a "collaborative denoiser + body/hand/trajectory-specific heads" to generate motion, and then coordinates the step-by-step generation of the entire sequence via a "mixed memory" autoregressive pipeline. This approach achieves state-of-the-art results on the Inter-X benchmark and unlocks key downstream capabilities like temporal stitching, perturbation adaptation, and multi-person interaction.

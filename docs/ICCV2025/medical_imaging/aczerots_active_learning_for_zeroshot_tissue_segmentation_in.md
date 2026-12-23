@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a5cb4bc43a1c27cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/aczerots_active_learning_for_zeroshot_tissue_segmentation_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/aczerots_active_learning_for_zeroshot_tissue_segmentation_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # AcZeroTS: Active Learning for Zero-shot Tissue Segmentation in Pathology Images
 
 **Conference**: ICCV 2025 (pp. 23508-23518)  
@@ -23,6 +26,7 @@ content_hash: a5cb4bc43a1c27cc
 **Code**: Unavailable  
 **Area**: Semantic Segmentation / Pathology Image Analysis  
 **Keywords**: Zero-shot segmentation, active learning, pathology images, vision-language models, prototype-guided  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/aczerots_active_learning_for_zeroshot_tissue_segmentation_in/](https://en.papernotes.org/ICCV2025/medical_imaging/aczerots_active_learning_for_zeroshot_tissue_segmentation_in/)  
 
 ## TL;DR
 

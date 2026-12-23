@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ac1f102cccae32cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/revisiting_image_fusion_for_multi-illuminant_white-balance_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/revisiting_image_fusion_for_multi-illuminant_white-balance_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Image Fusion for Multi-Illuminant White-Balance Correction
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.14774](https://arxiv.org/abs/2503.14774)  
 **Code**: N/A  
 **Area**: Image Processing
-**Keywords**: White Balance, Multi-Illuminant, Image Fusion, Transformer, Dataset
+**Keywords**: White Balance, Multi-Illuminant, Image Fusion, Transformer, Dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/others/revisiting_image_fusion_for_multi-illuminant_white-balance_correction/](https://en.papernotes.org/ICCV2025/others/revisiting_image_fusion_for_multi-illuminant_white-balance_correction/)  
 
 ## TL;DR
 

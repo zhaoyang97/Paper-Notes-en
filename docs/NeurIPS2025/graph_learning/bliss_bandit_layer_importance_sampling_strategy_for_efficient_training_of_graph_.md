@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2e54e9976a623f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BLISS: Bandit Layer Importance Sampling Strategy for Efficient Training of Graph Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.22388](https://arxiv.org/abs/2512.22388)  
 **Code**: [https://github.com/linhthi/BLISS-GNN](https://github.com/linhthi/BLISS-GNN)  
 **Area**: Graph Neural Networks / Efficient Training
-**Keywords**: Graph Sampling, Layer-wise Importance Sampling, Multi-Armed Bandit, GNN Training, Scalability
+**Keywords**: Graph Sampling, Layer-wise Importance Sampling, Multi-Armed Bandit, GNN Training, Scalability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/](https://en.papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/)  
 
 ## TL;DR
 This paper proposes BLISS, which formulates layer-wise neighbor sampling in GNNs as a multi-armed bandit problem. Using the EXP3 algorithm, it dynamically adjusts per-edge sampling probabilities with the variance contribution of neighbors to node representations as the reward signal, achieving accuracy on par with or exceeding full-batch training on GCN and GAT.

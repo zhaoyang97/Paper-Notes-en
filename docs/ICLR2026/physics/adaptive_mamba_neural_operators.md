@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19a83c871523146c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/adaptive_mamba_neural_operators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/adaptive_mamba_neural_operators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Mamba Neural Operators
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OenyzvFZPs](https://openreview.net/forum?id=OenyzvFZPs)  
 **Code**: https://github.com/checlams/AMO  
 **Area**: applications to physical sciences (physics, chemistry, biology, etc.)  
-**Keywords**: neural operators, partial differential equations, state space models, adaptive Fourier decomposition, frequency-domain interpretability
+**Keywords**: neural operators, partial differential equations, state space models, adaptive Fourier decomposition, frequency-domain interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/adaptive_mamba_neural_operators/](https://en.papernotes.org/ICLR2026/physics/adaptive_mamba_neural_operators/)  
 
 ## TL;DR
 AMO explicitly parameterizes the transfer function of Mamba/SSM as orthogonal kernels of the Takenaka-Malmquist (TM) system within a Reproducing Kernel Hilbert Space (RKHS), making the entire network equivalent to an "Adaptive Fourier Decomposition" (AFD). This approach reduces the average relative L2 error by approximately 28% across regular grids, point clouds, irregular domains, and financial PDEs with singularities.

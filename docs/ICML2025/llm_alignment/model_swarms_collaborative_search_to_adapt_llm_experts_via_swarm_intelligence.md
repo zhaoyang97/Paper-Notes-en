@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c7d036620e54e22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Swarms: Collaborative Search to Adapt LLM Experts via Swarm Intelligence
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.11163](https://arxiv.org/abs/2410.11163)  
 **Code**: [BunsenFeng/model_swarm](https://github.com/BunsenFeng/model_swarm)  
 **Area**: LLM Alignment / Model Composition  
-**Keywords**: Swarm Intelligence, Model Fusing, Particle Swarm Optimization, LLM Expert Adaptation, Weak-to-Strong Generalization
+**Keywords**: Swarm Intelligence, Model Fusing, Particle Swarm Optimization, LLM Expert Adaptation, Weak-to-Strong Generalization  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/](https://en.papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/)  
 
 ## TL;DR
 

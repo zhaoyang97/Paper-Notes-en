@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73f4b65afbbf876f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # MisMatched: A Benchmark for Scientific Natural Language Inference
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04603](https://arxiv.org/abs/2506.04603)  
 **Code**: [https://github.com/fshaik8/MisMatched](https://github.com/fshaik8/MisMatched)  
 **Area**: NLI / Scientific Text Understanding  
-**Keywords**: scientific NLI, out-of-domain evaluation, cross-domain generalization, implicit relations, benchmark
+**Keywords**: scientific NLI, out-of-domain evaluation, cross-domain generalization, implicit relations, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/](https://en.papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/)  
 
 ## TL;DR
 Introduces MisMatched—the first scientific NLI evaluation benchmark covering non-CS fields (Psychology, Engineering, Public Health), consisting of 2,700 human-annotated sentence pairs. The best SLM baseline (SciBERT) achieves a Macro F1 of only 78.17%, while the best LLM baseline (Phi-3) scores only 57.16%. It also proves that training with implicit relation sentence pairs can improve model performance.

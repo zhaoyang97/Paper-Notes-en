@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 558ea4bb1dbe6829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/decloth_decomposable_3d_cloth_and_human_body_reconstruction_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/decloth_decomposable_3d_cloth_and_human_body_reconstruction_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeClotH: Decomposable 3D Cloth and Human Body Reconstruction from a Single Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19373](https://arxiv.org/abs/2503.19373)  
 **Code**: [https://hygenie1228.github.io/DeClotH/](https://hygenie1228.github.io/DeClotH/) (Project Page)  
 **Area**: Diffusion Models/3D Reconstruction  
-**Keywords**: 3D Garment Reconstruction, Human Reconstruction, Decomposable, Template Regularization, Garment Diffusion Models
+**Keywords**: 3D Garment Reconstruction, Human Reconstruction, Decomposable, Template Regularization, Garment Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/decloth_decomposable_3d_cloth_and_human_body_reconstruction_from_a_single_image/](https://en.papernotes.org/CVPR2025/image_generation/decloth_decomposable_3d_cloth_and_human_body_reconstruction_from_a_single_image/)  
 
 ## TL;DR
 

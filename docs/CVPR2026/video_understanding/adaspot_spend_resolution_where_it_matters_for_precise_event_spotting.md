@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 28db5de30d05fc58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaSpot: Spend Resolution Where It Matters for Precise Event Spotting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 28db5de30d05fc58
 **Code**: https://github.com/arturxe2/AdaSpot  
 **Area**: Video Understanding / Precise Event Spotting  
 **Keywords**: Precise Event Spotting (PES), spatial redundancy, adaptive resolution, saliency map RoI, unsupervised cropping  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/](https://en.papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/)  
 
 ## TL;DR
 AdaSpot utilizes low-resolution whole frames to capture global semantics, and leverages saliency maps to identify the most critical small region in each frame in a training-free manner, feeding it into a high-resolution branch to capture fine-grained details. Consequently, it allocates computational budget only where it matters in Precise Event Spotting (PES). It achieves state-of-the-art (SOTA) performance (+3.98 / +2.26 mAP) on the stringest mAP@0-frame metrics on Tennis and FineDiving while introducing negligible computational overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afe7da74a4439327
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/mtl-ue_learning_to_learn_nothing_for_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/mtl-ue_learning_to_learn_nothing_for_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTL-UE: Learning to Learn Nothing for Multi-Task Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05279](https://arxiv.org/abs/2505.05279)  
 **Code**: None  
 **Area**: Self-Supervised  
-**Keywords**: Unlearnable Examples, Multi-Task Learning, Data Poisoning, Privacy Protection, Class Embedding Regularization
+**Keywords**: Unlearnable Examples, Multi-Task Learning, Data Poisoning, Privacy Protection, Class Embedding Regularization  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/mtl-ue_learning_to_learn_nothing_for_multi-task_learning/](https://en.papernotes.org/ICML2025/self_supervised/mtl-ue_learning_to_learn_nothing_for_multi-task_learning/)  
 
 ## TL;DR
 

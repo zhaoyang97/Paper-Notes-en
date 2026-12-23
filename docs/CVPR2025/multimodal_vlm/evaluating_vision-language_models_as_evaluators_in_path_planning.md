@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adc78b5654ff1c52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/evaluating_vision-language_models_as_evaluators_in_path_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/evaluating_vision-language_models_as_evaluators_in_path_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Vision-Language Models as Evaluators in Path Planning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18711](https://arxiv.org/abs/2411.18711)  
 **Code**: [https://github.com/MohamedAghzal/PathEval](https://github.com/MohamedAghzal/PathEval)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, Path Planning, Benchmarking, Plan Evaluation, Visual Perception Bottleneck
+**Keywords**: Vision-Language Models, Path Planning, Benchmarking, Plan Evaluation, Visual Perception Bottleneck  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/evaluating_vision-language_models_as_evaluators_in_path_planning/](https://en.papernotes.org/CVPR2025/multimodal_vlm/evaluating_vision-language_models_as_evaluators_in_path_planning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72321e9807a2392f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.04398](https://arxiv.org/abs/2403.04398)  
 **Code**: [GitHub](https://github.com/ZhouKanglei/MAGR_CAQA)  
 **Area**: LLM Security  
-**Keywords**: Continual Learning, Action Quality Assessment, Feature Replay, Manifold Alignment, Graph Regularization
+**Keywords**: Continual Learning, Action Quality Assessment, Feature Replay, Manifold Alignment, Graph Regularization  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/](https://en.papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/)  
 
 ## TL;DR
 

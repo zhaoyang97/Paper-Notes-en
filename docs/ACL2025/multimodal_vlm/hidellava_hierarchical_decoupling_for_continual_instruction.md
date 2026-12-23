@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a83795b8df383c0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiDe-LLaVA: Hierarchical Decoupling for Continual Instruction Tuning of Multimodal Large Language Model
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.12941](https://arxiv.org/abs/2503.12941)  
 **Code**: [https://github.com/Ghy0501/HiDe-LLaVA](https://github.com/Ghy0501/HiDe-LLaVA)  
 **Area**: LLM / NLP / Multimodal  
-**Keywords**: Continual learning, MLLM, instruction tuning, catastrophic forgetting, hierarchical decoupling, LoRA fusion
+**Keywords**: Continual learning, MLLM, instruction tuning, catastrophic forgetting, hierarchical decoupling, LoRA fusion  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/](https://en.papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/)  
 
 ## TL;DR
 Through CKA analysis, it is discovered that the top layer of MLLM learns task-specific information while the remaining layers learn general knowledge. This paper proposes HiDe-LLaVA: MoE-style task-specific expansion for top-layer LoRA (using dual-modal anchor matching) paired with uniform merging for LoRA in the remaining layers. On the newly constructed UCIT benchmark (free of information leakage), it achieves a 5.8% improvement over the best baseline.

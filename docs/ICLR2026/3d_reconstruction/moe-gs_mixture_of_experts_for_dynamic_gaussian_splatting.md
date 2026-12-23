@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfa735da1a48290d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoE-GS: Mixture of Experts for Dynamic Gaussian Splatting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.19210](https://arxiv.org/abs/2510.19210)  
 **Code**: [https://cvsp-lab.github.io/MoE-GS](https://cvsp-lab.github.io/MoE-GS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, dynamic scene, mixture of experts, novel view synthesis, knowledge distillation
+**Keywords**: 3D Gaussian Splatting, dynamic scene, mixture of experts, novel view synthesis, knowledge distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/)  
 
 ## TL;DR
 MoE-GS is the first framework to introduce the Mixture of Experts architecture into dynamic Gaussian Splatting. By employing a Volume-aware Pixel Router to adaptively fuse heterogenous deformation priors (HexPlane, per-Gaussian, polynomial, and interpolation), it consistently outperforms SOTA on N3V and Technicolor datasets while maintaining efficiency through single-pass rendering, gate-aware pruning, and knowledge distillation.

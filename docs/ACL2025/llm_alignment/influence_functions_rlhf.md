@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c2a7f841d63142ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/influence_functions_rlhf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/influence_functions_rlhf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Impact of Human Feedback via Influence Functions
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.05790](https://arxiv.org/abs/2501.05790)  
 **Code**: [https://github.com/mintaywon/IF_RLHF](https://github.com/mintaywon/IF_RLHF)  
 **Area**: LLM Alignment / RLHF Data Analysis  
-**Keywords**: influence functions, RLHF, reward model, bias detection, data quality, OPORP
+**Keywords**: influence functions, RLHF, reward model, bias detection, data quality, OPORP  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/influence_functions_rlhf/](https://en.papernotes.org/ACL2025/llm_alignment/influence_functions_rlhf/)  
 
 ## TL;DR
 

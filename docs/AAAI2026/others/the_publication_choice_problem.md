@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8afc489088173750
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/the_publication_choice_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/the_publication_choice_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Publication Choice Problem
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13678](https://arxiv.org/abs/2511.13678)  
 **Code**: None  
 **Area**: Other
-**Keywords**: publication game, game-theoretic equilibrium, academic venue influence, Spotlight label, researcher strategy
+**Keywords**: publication game, game-theoretic equilibrium, academic venue influence, Spotlight label, researcher strategy  
+**Web**: [https://en.papernotes.org/AAAI2026/others/the_publication_choice_problem/](https://en.papernotes.org/AAAI2026/others/the_publication_choice_problem/)  
 
 ## TL;DR
 

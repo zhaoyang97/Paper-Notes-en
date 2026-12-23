@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd4629e513b9ddf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Good Embodied Reward Models Need Bad Behavior Data
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2606.01036](https://arxiv.org/abs/2606.01036)  
 **Code**: None  
 **Area**: Embodied AI / Robotics / Reward Modeling  
-**Keywords**: Embodied Reward Models, Failure Data, RoboArena, VLM Reward, Preference Alignment
+**Keywords**: Embodied Reward Models, Failure Data, RoboArena, VLM Reward, Preference Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/](https://en.papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/)  
 
 ## TL;DR
 This position paper utilizes human ratings from RoboArena to empirically demonstrate that three types of SOTA embodied reward models (ReWind, GVL, and Dopamine) systematically "overestimate" actual failed robot behaviors. The root cause is identified as the training data consisting almost exclusively of expert success demonstrations. By inserting real "bad" behavior videos and dense negative reward labels into GVL's in-context prompts, the authors prove that even a minimal amount of negative samples significantly corrects preference ranking, thus calling for the community to actively collect and release "bad" robot data.

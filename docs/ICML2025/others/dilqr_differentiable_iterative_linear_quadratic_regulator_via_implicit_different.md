@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e1d4245189eb3255
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/dilqr_differentiable_iterative_linear_quadratic_regulator_via_implicit_different/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/dilqr_differentiable_iterative_linear_quadratic_regulator_via_implicit_different/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiLQR: Differentiable Iterative Linear Quadratic Regulator via Implicit Differentiation
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.17473](https://arxiv.org/abs/2506.17473)  
 **Code**: [https://sites.google.com/view/dilqr/](https://sites.google.com/view/dilqr/) (Project Page)  
 **Area**: LLM Evaluation  
-**Keywords**: Differentiable control, iLQR, Implicit differentiation, Fixed-point differentiation, Imitation learning
+**Keywords**: Differentiable control, iLQR, Implicit differentiation, Fixed-point differentiation, Imitation learning  
+**Web**: [https://en.papernotes.org/ICML2025/others/dilqr_differentiable_iterative_linear_quadratic_regulator_via_implicit_different/](https://en.papernotes.org/ICML2025/others/dilqr_differentiable_iterative_linear_quadratic_regulator_via_implicit_different/)  
 
 ## TL;DR
 

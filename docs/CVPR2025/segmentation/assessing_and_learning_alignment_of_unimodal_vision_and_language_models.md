@@ -11,11 +11,16 @@ tags:
 date: 2026-05-08
 content_hash: 9883489077887e53
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAIL: Assessing and Learning Alignment of Unimodal Vision and Language Models
 
 **Conference**: CVPR 2025  
 **Institution**: Mila / Université de Montréal  
 **Keywords**: Vision-language alignment, Contrastive learning, DINOv2, NV-Embed  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_models/](https://en.papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_models/)  
 
 ## Background & Motivation
 

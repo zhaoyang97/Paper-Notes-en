@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d7bdb484b6bf39a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/pharmacophore-guided_generative_design_of_novel_drug-like_molecules/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/pharmacophore-guided_generative_design_of_novel_drug-like_molecules/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pharmacophore-Guided Generative Design of Novel Drug-Like Molecules
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.01480](https://arxiv.org/abs/2510.01480)  
 **Code**: Unavailable (to be released after camera-ready)  
 **Area**: Medical Imaging
-**Keywords**: Pharmacophore guidance, molecular generation, reinforcement learning, drug design, structural diversity
+**Keywords**: Pharmacophore guidance, molecular generation, reinforcement learning, drug design, structural diversity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/pharmacophore-guided_generative_design_of_novel_drug-like_molecules/](https://en.papernotes.org/NeurIPS2025/computational_biology/pharmacophore-guided_generative_design_of_novel_drug-like_molecules/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c05ed92c20d4e65f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/) for clean math rendering, diagrams, and cross-venue search.
+
 # FluoCLIP: Stain-Aware Focus Quality Assessment in Fluorescence Microscopy
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23791](https://arxiv.org/abs/2602.23791)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: Fluorescence microscopy, Focus quality assessment, CLIP, Ordinal regression, Stain-aware
+**Keywords**: Fluorescence microscopy, Focus quality assessment, CLIP, Ordinal regression, Stain-aware  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/](https://en.papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/)  
 
 ## TL;DR
 FluoCLIP is a two-stage vision-language framework: it first enables CLIP to learn the semantics of fluorescence stains through stain-grounding, and then achieves stain-aware focus quality assessment (FQA) via stain-guided ranking. It also introduces FluoMix, the first multi-stain tissue-level fluorescence microscopy dataset.

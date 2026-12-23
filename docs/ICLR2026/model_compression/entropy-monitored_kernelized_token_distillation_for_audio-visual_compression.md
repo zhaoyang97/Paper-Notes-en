@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8cc1241c91cd4d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropy-Monitored Kernelized Token Distillation for Audio-Visual Compression
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nspzrcvzcB](https://openreview.net/forum?id=nspzrcvzcB)  
 **Code**: TBD  
 **Area**: Model Compression / Knowledge Distillation  
-**Keywords**: Knowledge Distillation, Kernel Methods, Audio-Visual, Token Distillation, Entropy Adaptation
+**Keywords**: Knowledge Distillation, Kernel Methods, Audio-Visual, Token Distillation, Entropy Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/](https://en.papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/)  
 
 ## TL;DR
 Instead of directly distilling latent space features or outputs of the teacher, this work distills pairwise similarity relations between tokens using kernel functions (Gram matrices). It adaptively adjusts distillation weights based on the predicted entropy of each modality, achieving architecture-agnostic audio-visual model compression that retains ~97% performance with a 94% parameter reduction.

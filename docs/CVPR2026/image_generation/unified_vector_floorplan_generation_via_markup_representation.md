@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6f5fac1032d1963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/unified_vector_floorplan_generation_via_markup_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/unified_vector_floorplan_generation_via_markup_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Vector Floorplan Generation via Markup Representation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04859](https://arxiv.org/abs/2604.04859)  
 **Code**: [https://mapooon.github.io/FMLPage](https://mapooon.github.io/FMLPage)  
 **Area**: Image Generation  
-**Keywords**: Floorplan generation, markup language, autoregressive sequence model, constrained decoding, vectorized representation
+**Keywords**: Floorplan generation, markup language, autoregressive sequence model, constrained decoding, vectorized representation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/unified_vector_floorplan_generation_via_markup_representation/](https://en.papernotes.org/CVPR2026/image_generation/unified_vector_floorplan_generation_via_markup_representation/)  
 
 ## TL;DR
 

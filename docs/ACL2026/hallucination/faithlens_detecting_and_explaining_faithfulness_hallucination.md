@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1443262ffab46b42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/faithlens_detecting_and_explaining_faithfulness_hallucination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/faithlens_detecting_and_explaining_faithfulness_hallucination/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaithLens: Detecting and Explaining Faithfulness Hallucination
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2512.20182](https://arxiv.org/abs/2512.20182)  
 **Code**: [https://github.com/S1s-Z/FaithLens](https://github.com/S1s-Z/FaithLens)  
 **Area**: Hallucination Detection  
-**Keywords**: Faithfulness Hallucination, Interpretable Detection, Rule-based Reinforcement Learning, Data Filtering, Cross-task Generalization
+**Keywords**: Faithfulness Hallucination, Interpretable Detection, Rule-based Reinforcement Learning, Data Filtering, Cross-task Generalization  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/faithlens_detecting_and_explaining_faithfulness_hallucination/](https://en.papernotes.org/ACL2026/hallucination/faithlens_detecting_and_explaining_faithfulness_hallucination/)  
 
 ## TL;DR
 

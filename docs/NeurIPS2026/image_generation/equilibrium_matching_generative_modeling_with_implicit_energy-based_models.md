@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: 78f2f50ce666318f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/equilibrium_matching_generative_modeling_with_implicit_energy-based_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/equilibrium_matching_generative_modeling_with_implicit_energy-based_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Equilibrium Matching: Generative Modeling with Implicit Energy-Based Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 78f2f50ce666318f
 **Paper**: [https://arxiv.org/abs/2510.02300](https://arxiv.org/abs/2510.02300)  
 **Code**: [https://raywang4.github.io/equilibrium_matching/](https://raywang4.github.io/equilibrium_matching/)  
 **Area**: Image Generation  
-**Keywords**: Equilibrium Matching, Implicit Energy-Based Models, Optimization-Based Sampling, Flow Matching, Image Generation
+**Keywords**: Equilibrium Matching, Implicit Energy-Based Models, Optimization-Based Sampling, Flow Matching, Image Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/equilibrium_matching_generative_modeling_with_implicit_energy-based_models/](https://en.papernotes.org/NeurIPS2026/image_generation/equilibrium_matching_generative_modeling_with_implicit_energy-based_models/)  
 
 ## TL;DR
 Equilibrium Matching (EqM) replaces the time-conditional non-equilibrium dynamics of diffusion and flow models with a time-invariant equilibrium gradient field over an implicit energy landscape whose gradient vanishes on the data manifold, turning generative sampling into gradient descent optimization that achieves 1.90 FID on ImageNet 256×256 and natively handles partially noised denoising and OOD detection.

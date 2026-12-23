@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d58b37329368cd4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/videoagenttrek_computer-use_pretraining_from_unlabeled_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/videoagenttrek_computer-use_pretraining_from_unlabeled_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xxYPqm1qWz](https://openreview.net/forum?id=xxYPqm1qWz)  
 **Code**: https://videoagenttrek.github.io (SCREENFILTER and VIDEO2ACTION open-sourced)  
 **Area**: Agent  
-**Keywords**: Computer use agent, inverse dynamics, unsupervised pre-training, GUI video mining, long-horizon planning
+**Keywords**: Computer use agent, inverse dynamics, unsupervised pre-training, GUI video mining, long-horizon planning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/videoagenttrek_computer-use_pretraining_from_unlabeled_videos/](https://en.papernotes.org/ICLR2026/llm_agent/videoagenttrek_computer-use_pretraining_from_unlabeled_videos/)  
 
 ## TL;DR
 This paper proposes VideoAgentTrek, which employs an inverse dynamics module, VIDEO2ACTION, to automatically recover operation trajectories with precise action parameters (1.52 million steps) from 39,000 unlabeled YouTube screen-recorded tutorials. Through a two-stage process of "continual pre-training + supervised fine-tuning," the OSWorld-Verified success rate of computer use agents is increased from 9.3% to 15.8% (a 70% relative improvement).

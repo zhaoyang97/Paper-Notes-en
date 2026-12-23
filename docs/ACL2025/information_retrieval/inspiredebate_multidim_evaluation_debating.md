@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dbbaa749354f7f65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/inspiredebate_multidim_evaluation_debating/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/inspiredebate_multidim_evaluation_debating/) for clean math rendering, diagrams, and cross-venue search.
+
 # InspireDebate: Multi-Dimensional Evaluation-Guided Reasoning for Debating
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: dbbaa749354f7f65
 **Code**: [https://github.com/fywang12/InspireDebate](https://github.com/fywang12/InspireDebate)  
 **Area**: Others  
 **Keywords**: Debate optimization, multi-dimensional evaluation, DPO, CoT reasoning, fact verification  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/inspiredebate_multidim_evaluation_debating/](https://en.papernotes.org/ACL2025/information_retrieval/inspiredebate_multidim_evaluation_debating/)  
 
 ## TL;DR
 A two-component framework is proposed: InspireScore (a debate evaluation system integrating 4 subjective dimensions and 2 objective dimensions) and InspireDebate (a debate framework optimized through a three-stage process of CoT-SFT + multi-dimensional DPO + Web-RAG). This evaluation system improves correlation with expert judgment by 44%, and the debate performance surpasses the baseline by 57%.

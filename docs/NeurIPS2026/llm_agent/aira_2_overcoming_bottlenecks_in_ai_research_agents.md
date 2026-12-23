@@ -17,13 +17,17 @@ tags:
 - ReAct agents
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIRA 2: Overcoming Bottlenecks in AI Research Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.26499](https://arxiv.org/abs/2603.26499)  
 **OpenReview**: [https://openreview.net/forum?id=OtCjJw41aB](https://openreview.net/forum?id=OtCjJw41aB)  
 **Area**: LLM Agent  
-**Keywords**: AI research agents, automated machine learning, evolutionary search, hidden consistent evaluation, ReAct agents
+**Keywords**: AI research agents, automated machine learning, evolutionary search, hidden consistent evaluation, ReAct agents  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/)  
 
 ## TL;DR
 AIRA 2 overcomes the three structural bottlenecks of sample throughput, validation overfitting, and static operators in AI research agents via an asynchronous multi-GPU steady-state evolutionary pool, a Hidden Consistent Evaluation (HCE) protocol, and dynamically scoped ReAct operators, achieving a 24-hour mean Percentile Rank of 81.5% and a 72-hour rank of 83.1% on MLE-bench-30.

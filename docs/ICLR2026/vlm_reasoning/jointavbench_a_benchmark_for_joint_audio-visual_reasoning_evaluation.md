@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 386fcb10a4250525
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # JointAVBench: A Benchmark for Joint Audio-Visual Reasoning Evaluation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 386fcb10a4250525
 **Code**: [Project Page](https://roverx12345.github.io/jointavbench_webpage/)  
 **Area**: Multi-modal Evaluation / Joint Audio-Visual Reasoning / Omni-LLM Benchmark  
 **Keywords**: Audio-Visual Reasoning, Omni-LLM, Benchmark, Strong Audio-Visual Correlation, Multi-Scene Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/](https://en.papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/)  
 
 ## TL;DR
 JointAVBench is the first "audio-visual strongly correlated" joint reasoning benchmark for Omni-LLMs, covering 5 cognitive dimensions, 4 types of audio signals, and 3 scene spans for a total of 15 tasks. It utilizes a semi-automated pipeline to synthesize 2,853 multiple-choice questions from movies that require audio-visual synergy to solve; even the strongest model achieves only 65.3% accuracy.

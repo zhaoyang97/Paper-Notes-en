@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c869d1f13ce23e5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your One-Stop Solution for AI-Generated Video Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c869d1f13ce23e5e
 **Code**: https://github.com/LongMa-2025/AIGVDBench  
 **Area**: Video Understanding / AI-Generated Video Detection / Multimedia Forensics  
 **Keywords**: AIGC Detection, Video Forensics, Benchmark, Attribute Balancing, Cross-Generator Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/](https://en.papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/)  
 
 ## TL;DR
 The authors construct AIBD-Bench—a large-scale benchmark for AI-generated video detection covering 31 latest video generation models and 440k+ videos. They provide a standardized data construction pipeline features "attribute balancing + comprehensive selection + de-biased preprocessing." By conducting over 1,500 evaluations on 33 detectors, they extract 8 analyses and 4 new findings (crucially: "higher generation quality $\neq$ harder to detect").

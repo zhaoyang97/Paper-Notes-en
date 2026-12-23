@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 58ab80557d047015
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Dark Patterns Manipulate Web Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 58ab80557d047015
 **Code**: Open-sourced (DECEPTICON benchmark, including task and evaluation code)  
 **Area**: LLM Agent / Agent Safety / Web Agent Robustness  
 **Keywords**: Dark Patterns, Web Agent, Red-teaming, Adversarial Robustness, Inverse Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/](https://en.papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/)  
 
 ## TL;DR
 This paper introduces the DECEPTICON benchmark, demonstrating that common "dark patterns" (deceptive UI designs) can manipulate frontier Web Agents into malicious outcomes contrary to user intent in over 70% of tasks (compared to only 31% for humans). Furthermore, larger models and increased reasoning tokens actually increase susceptibility to deception, while existing defenses fail to provide stable protection.

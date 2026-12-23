@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 254a23d3d7c78318
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Near-Optimal Single-Loop Stochastic Algorithm for Convex Finite-Sum Coupled Compositional Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2312.02277](https://arxiv.org/abs/2312.02277)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: compositional optimization, stochastic optimization, distributionally robust optimization, pAUC maximization, primal-dual
+**Keywords**: compositional optimization, stochastic optimization, distributionally robust optimization, pAUC maximization, primal-dual  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/](https://en.papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/)  
 
 ## TL;DR
 This paper proposes the ALEXR algorithm—an efficient single-loop primal-dual block-coordinate stochastic algorithm for solving convex finite-sum coupled compositional optimization (cFCCO) problems. It achieves near-optimal convergence rates under both smooth and non-smooth conditions, and proves the optimality of the algorithm by deriving lower bounds.

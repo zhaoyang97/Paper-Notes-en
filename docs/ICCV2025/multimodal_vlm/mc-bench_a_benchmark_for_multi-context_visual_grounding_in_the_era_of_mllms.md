@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a58629f72ffbef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/mc-bench_a_benchmark_for_multi-context_visual_grounding_in_the_era_of_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/mc-bench_a_benchmark_for_multi-context_visual_grounding_in_the_era_of_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MC-Bench: A Benchmark for Multi-Context Visual Grounding in the Era of MLLMs
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.12332](https://arxiv.org/abs/2410.12332)  
 **Code**: [github.com/xuyunqiu/MC-Bench](https://github.com/xuyunqiu/MC-Bench)  
 **Area**: Multimodal VLM
-**Keywords**: Multi-context visual grounding, multi-image reasoning, instance-level evaluation, MLLM benchmark, cross-image understanding
+**Keywords**: Multi-context visual grounding, multi-image reasoning, instance-level evaluation, MLLM benchmark, cross-image understanding  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/mc-bench_a_benchmark_for_multi-context_visual_grounding_in_the_era_of_mllms/](https://en.papernotes.org/ICCV2025/multimodal_vlm/mc-bench_a_benchmark_for_multi-context_visual_grounding_in_the_era_of_mllms/)  
 
 ## TL;DR
 

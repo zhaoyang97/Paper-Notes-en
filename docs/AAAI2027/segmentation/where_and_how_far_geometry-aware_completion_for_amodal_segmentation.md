@@ -12,12 +12,16 @@ tags:
 content_hash: 511bf1e4cfa06635
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/segmentation/where_and_how_far_geometry-aware_completion_for_amodal_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/segmentation/where_and_how_far_geometry-aware_completion_for_amodal_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where and How Far: Geometry-Aware Completion for Amodal Segmentation
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.01731](https://arxiv.org/abs/2612.01731)  
 **Area**: Segmentation  
 **Keywords**: amodal segmentation, occlusion completion, signed distance fields, positive boundaries, latent diffusion  
+**Web**: [https://en.papernotes.org/AAAI2027/segmentation/where_and_how_far_geometry-aware_completion_for_amodal_segmentation/](https://en.papernotes.org/AAAI2027/segmentation/where_and_how_far_geometry-aware_completion_for_amodal_segmentation/)  
 
 ## TL;DR
 

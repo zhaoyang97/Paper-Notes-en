@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fe8be8732da63d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dive into the Scene: Breaking the Perceptual Bottleneck in Vision-Language Decision Making via Focus Plan Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04046](https://arxiv.org/abs/2606.04046)  
 **Code**: https://future-item.github.io/SceneDiver (Available)  
 **Area**: Embodied AI / Robotics / Multimodal VLM  
-**Keywords**: VLM, VLA, Visual Focus Planning, Scene Graph, Object Hallucination
+**Keywords**: VLM, VLA, Visual Focus Planning, Scene Graph, Object Hallucination  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/](https://en.papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/)  
 
 ## TL;DR
 SceneDiver mitigates visual hallucinations in both high-level planning and reactive control by filtering task-related objects before feeding them back into the model. It employs a two-stage focus plan—coarse-grained sub-scene decomposition via scene graphs followed by agentic VLM verification—and distills this explicit reasoning into VLA using a Slot Attention adapter.

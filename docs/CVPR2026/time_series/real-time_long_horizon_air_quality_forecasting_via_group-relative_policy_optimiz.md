@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0513c97741239f71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Long Horizon Air Quality Forecasting via Group-Relative Policy Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Real-Time_Long_Horizon_Air_Quality_Forecasting_via_Group-Relative_Policy_Optimization_CVPR_2026_paper.html)  
 **Code**: https://github.com/kaist-cvml/FAKER-Air  
 **Area**: Time-series Forecasting / Reinforcement Learning Alignment  
-**Keywords**: Air Quality Forecasting, GRPO, Long-horizon Spatiotemporal Prediction, Categorical Reward, Curriculum Rollout
+**Keywords**: Air Quality Forecasting, GRPO, Long-horizon Spatiotemporal Prediction, Categorical Reward, Curriculum Rollout  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/](https://en.papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/)  
 
 ## TL;DR
 This paper addresses long-horizon (48–120 hours) PM concentration forecasting in East Asia. It first releases CMAQ–OBS, a regional dataset aligned with observations, and then employs a two-stage training framework (FAKER-Air) consisting of "SFT with temporal accumulation loss + GRPO with categorical AQI rewards." This aligns the inherent "over-forecasting and high false alarm" issues of MSE training with actual operational costs, reducing the False Alarm Rate (FAR) by 47.3% relative to the SFT baseline while maintaining a competitive F1 score.

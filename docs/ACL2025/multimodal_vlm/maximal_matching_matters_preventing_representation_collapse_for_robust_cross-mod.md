@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38ab2217579375fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/maximal_matching_matters_preventing_representation_collapse_for_robust_cross-mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/maximal_matching_matters_preventing_representation_collapse_for_robust_cross-mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Maximal Matching Matters: Preventing Representation Collapse for Robust Cross-Modal Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.21538](https://arxiv.org/abs/2506.21538)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Cross-Modal Retrieval, Set Embeddings, Hungarian Algorithm, Representation Collapse, Image-Text Matching
+**Keywords**: Cross-Modal Retrieval, Set Embeddings, Hungarian Algorithm, Representation Collapse, Image-Text Matching  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/maximal_matching_matters_preventing_representation_collapse_for_robust_cross-mod/](https://en.papernotes.org/ACL2025/multimodal_vlm/maximal_matching_matters_preventing_representation_collapse_for_robust_cross-mod/)  
 
 ## TL;DR
 

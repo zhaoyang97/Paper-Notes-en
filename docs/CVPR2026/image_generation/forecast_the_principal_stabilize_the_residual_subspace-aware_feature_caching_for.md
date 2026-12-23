@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2c72ed66a6338075
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forecast the Principal, Stabilize the Residual: Subspace-Aware Feature Caching for Diffusion Transformers
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2c72ed66a6338075
 **Code**: https://github.com/BlackMaple1203/SVDCache  
 **Area**: Diffusion Models  
 **Keywords**: Feature Caching, Diffusion Acceleration, SVD Low-rank Decomposition, Subspace-Aware, DiT  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/](https://en.papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/)  
 
 ## TL;DR
 This work makes a key observation regarding training-free feature caching for Diffusion Transformers (DiT): in the feature space, only the low-rank principal subspace evolves smoothly and predictably over time, while the high-frequency residual subspace is jittery and hard to forecast. Consequently, SVD is employed to decompose features into two parts: EMA extrapolation is applied to the principal subspace, while the residual is directly reused. This achieves an nearly lossless 5.55× speedup on FLUX and HunyuanVideo.

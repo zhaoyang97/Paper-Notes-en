@@ -13,6 +13,9 @@ date: 2026-12-01
 content_hash: 2604259170000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recursive Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 2604259170000000
 **Paper**: [https://arxiv.org/abs/2604.25917](https://arxiv.org/abs/2604.25917)  
 **Code**: [https://recursivemas.github.io](https://recursivemas.github.io)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Recursive Language Models, Latent Space Collaboration, System Co-Optimization, Cross-Model Representation Transfer
+**Keywords**: Multi-Agent Systems, Recursive Language Models, Latent Space Collaboration, System Co-Optimization, Cross-Model Representation Transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/](https://en.papernotes.org/NeurIPS2026/llm_agent/recursive_multi-agent_systems/)  
 
 ## TL;DR
 RecursiveMAS casts multi-agent collaboration as a unified latent-space recursive computation loop, connecting heterogeneous agents via lightweight two-layer residual projection modules (RecursiveLink) and an inner-outer loop optimization algorithm to achieve stable end-to-end co-evolution while slashing token and runtime overhead.

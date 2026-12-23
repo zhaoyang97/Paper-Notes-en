@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb5f0c89b0f72d77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Strategic Reasoning: Agentic Study through Behavioral Game Theory
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.20432](https://arxiv.org/abs/2502.20432)  
 **Code**: None  
 **Area**: AI Safety / LLM Evaluation
-**Keywords**: Strategic Reasoning, Behavioral Game Theory, TQRE, Reasoning Depth, Demographic Bias
+**Keywords**: Strategic Reasoning, Behavioral Game Theory, TQRE, Reasoning Depth, Demographic Bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/](https://en.papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/)  
 
 ## TL;DR
 

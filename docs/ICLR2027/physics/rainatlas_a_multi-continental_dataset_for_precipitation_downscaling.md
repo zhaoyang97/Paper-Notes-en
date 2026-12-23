@@ -14,13 +14,17 @@ content_hash: 3edd92eb4a6f62a9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.39833](https://arxiv.org/abs/2609.39833)  
 **OpenReview**: [https://openreview.net/forum?id=zpBLtZDJlR](https://openreview.net/forum?id=zpBLtZDJlR)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Precipitation Downscaling, Earth Science Benchmark, Geographical Generalization, Diffusion Models, Climate Science
+**Keywords**: Precipitation Downscaling, Earth Science Benchmark, Geographical Generalization, Diffusion Models, Climate Science  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/](https://en.papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/)  
 
 ## TL;DR
 RainAtlas introduces the first ML-ready, multi-continental dataset and benchmark for hourly 2 km precipitation downscaling across North America, Europe, and East Asia (>1.2M samples), systematically evaluating deterministic and generative models on both in-domain skill and cross-continental geographical generalization.

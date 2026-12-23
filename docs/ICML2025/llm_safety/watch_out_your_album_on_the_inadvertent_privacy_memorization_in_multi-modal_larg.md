@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 37afc3623bc59c93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watch Out Your Album! On the Inadvertent Privacy Memorization in Multi-Modal Large Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.01208](https://arxiv.org/abs/2503.01208)  
 **Code**: [https://github.com/illusionhi/ProbingPrivacy](https://github.com/illusionhi/ProbingPrivacy)  
 **Area**: AI Safety  
-**Keywords**: MLLM Privacy, Inadvertent Memorization, Task-Irrelevant Content, Watermark Probing, Mini-batch Spurious Correlation, Layer-wise Probing
+**Keywords**: MLLM Privacy, Inadvertent Memorization, Task-Irrelevant Content, Watermark Probing, Mini-batch Spurious Correlation, Layer-wise Probing  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/](https://en.papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/)  
 
 ## TL;DR
 Reveals that Multi-Modal Large Language Models (MLLMs) inadvertently memorize sensitive private content (e.g., random watermarks) completely unrelated to the training task during fine-tuning. This memorization stems from spurious correlations within mini-batches. A layer-wise linear probing framework is proposed to demonstrate that such information is encoded within the model's internal representations even when not directly manifest in the generated outputs.

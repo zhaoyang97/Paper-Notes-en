@@ -14,13 +14,17 @@ tags:
 content_hash: 6286d36f051c29e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolvable_cognitive_memory_for_lon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolvable_cognitive_memory_for_lon/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Retrieval to Reconstruction: Constructing Evolvable Cognitive Memory for Long-term Dialogue
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1014/)  
 **Code**: [https://github.com/Silent-Rain02/CogMem](https://github.com/Silent-Rain02/CogMem)  
 **Area**: LLM Agent  
-**Keywords**: Cognitive Memory Graph, Semantic Collapse, Active Reconstruction, Theory of Mind, Memory Consolidation
+**Keywords**: Cognitive Memory Graph, Semantic Collapse, Active Reconstruction, Theory of Mind, Memory Consolidation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolvable_cognitive_memory_for_lon/](https://en.papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolvable_cognitive_memory_for_lon/)  
 
 ## TL;DR
 To tackle Semantic Collapse in long-term dialogue where vector retrieval conflates subjective opinions with factual records, CogMem introduces an evolvable PEC2F cognitive graph and an agentic active reconstruction framework inspired by Complementary Learning Systems.

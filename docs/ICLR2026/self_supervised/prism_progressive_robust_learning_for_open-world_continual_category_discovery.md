@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a0e50d60ebabb92b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Progressive Robust Learning for Open-World Continual Category Discovery
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5JwUWsewWH](https://openreview.net/forum?id=5JwUWsewWH)  
 **Area**: Self-Supervised / Category Discovery  
-**Keywords**: Continual Category Discovery, Open-world, Domain Shift, High-frequency Spectrum, Optimal Transport
+**Keywords**: Continual Category Discovery, Open-world, Domain Shift, High-frequency Spectrum, Optimal Transport  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/](https://en.papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/)  
 
 ## TL;DR
 PRISM proposes "Open-World Continual Category Discovery" (OW-CCD), a more realistic setting where data streams contain both new categories and domain shifts. By utilizing a "High-frequency Categorical Shunting + Sparse Assignment Matching + Invariant Knowledge Transfer" toolkit, it consistently achieves new CCD SOTA on SSB-C and DomainNet (with a 15.1% gain on the clean domain of CUB-C).

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 38514634ff93f07c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Stroke Planning with Dual Parameterization for Efficient and High-Fidelity Painting Creation
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 38514634ff93f07c
 **Code**: None  
 **Area**: Image Vectorization / Stroke-based Rendering  
 **Keywords**: Stroke rendering, Dual parameterization, Differentiable rendering, Gaussian Splatting initialization, Non-photorealistic rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/](https://en.papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/)  
 
 ## TL;DR
 This work represents a single stroke simultaneously as a "discrete polyline" and a "continuous Bézier curve," enabling differentiable bi-directional conversion. A residual-guided discrete search handles global structure while gradient optimization performs pixel-level refinement. Coupled with a Gaussian-style differentiable polyline renderer that optimizes thousands of strokes in parallel, the method improves PSNR by 4–5 dB on complex textures while using 30–50% fewer strokes and being 30–40% faster than existing methods.

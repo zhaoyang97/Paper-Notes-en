@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 260612058phase01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phase Transitions in Attention: A Bayesian Theory of Copy Head Emergence
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 260612058phase01
 **Paper**: [https://arxiv.org/abs/2606.12058](https://arxiv.org/abs/2606.12058)  
 **Area**: Others  
 **Keywords**: Attention Mechanism, Induction Heads, Phase Transitions, Bayesian Feature Learning, Interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/](https://en.papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/)  
 
 ## TL;DR
 This paper develops a statistical field theory of Bayesian feature learning in attention networks that reduces the attention posterior to a low-dimensional order parameter space, demonstrating from first principles that softmax attention undergoes a first-order phase transition leading to copy head emergence, while linear attention exhibits a second-order phase transition followed by a smooth crossover.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12f56d56b3675bc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding, Accelerating, and Improving MeanFlow Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Understanding_Accelerating_and_Improving_MeanFlow_Training_CVPR_2026_paper.html)  
 **Code**: https://github.com/seahl0119/ImprovedMeanFlow  
 **Area**: Image Generation / Few-step Generation / Flow Matching  
-**Keywords**: MeanFlow, Few-step Generation, Instantaneous Velocity, Average Velocity, Training Dynamics
+**Keywords**: MeanFlow, Few-step Generation, Instantaneous Velocity, Average Velocity, Training Dynamics  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/](https://en.papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/)  
 
 ## TL;DR
 This paper dissects the training dynamics of MeanFlow when simultaneously learning "instantaneous velocity $v$ and average velocity $u$" through controlled experiments. It discovers that $v$ must be established first, and that $u$ supervision at small time intervals $\Delta t$ is beneficial while large intervals are detrimental. Based on this, a training scheme featuring "accelerated $v$ formation + progressive $L_u$ weighting (prioritizing small intervals and gradually transitioning to interval balance)" is designed. Using the same DiT-XL backbone, it reduces the 1-NFE FID on ImageNet $256 \times 256$ from 3.43 to 2.87 and achieves approximately 2.5× convergence acceleration.

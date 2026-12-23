@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee89b00d7f7efa50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/to_lie_or_not_to_lie_investigating_the_biased_spread_of_global_lies_by_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/to_lie_or_not_to_lie_investigating_the_biased_spread_of_global_lies_by_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Lie or Not to Lie? Investigating The Biased Spread of Global Lies by LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.06552](https://arxiv.org/abs/2604.06552)  
 **Code**: [GitHub](https://github.com/zohaib-khan5040/globallies)  
 **Area**: AI Safety / Misinformation Generation  
-**Keywords**: Misinformation, Multilingual Safety, Global Bias, Safety Classifiers, Retrieval-Augmented Fact-checking
+**Keywords**: Misinformation, Multilingual Safety, Global Bias, Safety Classifiers, Retrieval-Augmented Fact-checking  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/to_lie_or_not_to_lie_investigating_the_biased_spread_of_global_lies_by_llms/](https://en.papernotes.org/ACL2026/social_computing/to_lie_or_not_to_lie_investigating_the_biased_spread_of_global_lies_by_llms/)  
 
 ## TL;DR
 

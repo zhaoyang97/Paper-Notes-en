@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4ee710b4fcfd7930
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the 2D-3D Gap: A Hierarchical Semantic-Geometric Map for Vision Language Navigation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4ee710b4fcfd7930
 **Code**: https://github.com/TeacherTom/HSGM_public (Available)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Vision-Language Navigation, Zero-shot VLN-CE, Semantic-Geometric Map, VLM High-level Planning, Decoupled Control  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/](https://en.papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/)  
 
 ## TL;DR
 This paper proposes HSGM—a hierarchical map that rasterizes 3D geometric information into multi-channel 2D top-down views readable by VLMs. This allows the VLM to focus on high-level semantic decisions ("picking the next waypoint on the map") while an A* algorithm handles low-level collision-free movement. In a completely training-free zero-shot setting, it achieves 47.9% / 41.8% SR on R2R-CE / RxR-CE, surpassing all zero-shot methods and even some supervised models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68df3c7ae6c66b7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrajFlow: Nationwide Pseudo GPS Trajectory Generation with Flow Matching Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BDOldEjwCE](https://openreview.net/forum?id=BDOldEjwCE)  
 **Code**: https://github.com/ZeroCSIS/TrajFlow  
 **Area**: Time Series / Spatiotemporal Data / Trajectory Generation / Flow Matching Generative Models  
-**Keywords**: Pseudo GPS Trajectory Generation, Flow Matching, Multi-scale, Trajectory Normalization, OD Condition
+**Keywords**: Pseudo GPS Trajectory Generation, Flow Matching, Multi-scale, Trajectory Normalization, OD Condition  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/](https://en.papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/)  
 
 ## TL;DR
 TrajFlow introduces Flow Matching to GPS trajectory generation for the first time. Combined with a "per-trajectory normalization + RDP compression + OD condition normalization" strategy, it stably generates pseudo GPS trajectories across city, metropolitan, and national scales using approximately 10 ODE integration steps. It outperforms diffusion and other deep generative baselines on a dataset covering millions of real trajectories in Japan, showing significant advantages at the national scale.

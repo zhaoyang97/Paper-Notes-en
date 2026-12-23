@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffe830737d537e54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/understanding_the_dark_side_of_llms_intrinsic_self-correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/understanding_the_dark_side_of_llms_intrinsic_self-correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Dark Side of LLMs' Intrinsic Self-Correction
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.14959](https://arxiv.org/abs/2412.14959)  
 **Code**: [https://x-isc.info/](https://x-isc.info/)  
 **Area**: LLM/NLP  
-**Keywords**: Intrinsic Self-Correction, Answer Wavering, Prompt Bias, Cognitive Bias, Interpretability
+**Keywords**: Intrinsic Self-Correction, Answer Wavering, Prompt Bias, Cognitive Bias, Interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/understanding_the_dark_side_of_llms_intrinsic_self-correction/](https://en.papernotes.org/ACL2025/llm_nlp/understanding_the_dark_side_of_llms_intrinsic_self-correction/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a0f62a5cd59b80b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/shortagesim_simulating_drug_shortages_under_information_asymmetry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/shortagesim_simulating_drug_shortages_under_information_asymmetry/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShortageSim: Simulating Drug Shortages under Information Asymmetry
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2509.01813](https://arxiv.org/abs/2509.01813)  
 **Code**: [https://github.com/Lemutisme/ShortageSim](https://github.com/Lemutisme/ShortageSim)  
 **Area**: Other
-**Keywords**: drug shortage, multi-agent simulation, large language models, information asymmetry, regulatory policy
+**Keywords**: drug shortage, multi-agent simulation, large language models, information asymmetry, regulatory policy  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/shortagesim_simulating_drug_shortages_under_information_asymmetry/](https://en.papernotes.org/AAAI2026/medical_nlp/shortagesim_simulating_drug_shortages_under_information_asymmetry/)  
 
 ## TL;DR
 

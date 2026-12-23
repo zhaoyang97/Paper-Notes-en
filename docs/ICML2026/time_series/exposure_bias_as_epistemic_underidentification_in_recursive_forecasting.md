@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b78b63e7c1a16d1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposure Bias as Epistemic Underidentification in Recursive Forecasting
 
 **Conference**: ICML2026 (EIML@ICML 2026 Workshop)  
@@ -22,6 +25,7 @@ content_hash: b78b63e7c1a16d1f
 **Code**: To be confirmed  
 **Area**: Time Series / Theory of Recursive Forecasting  
 **Keywords**: Exposure Bias, Recursive Forecasting, Epistemic Underidentification, Induced States, Provenance Information  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/](https://en.papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/)  
 
 ## TL;DR
 This paper provides a theoretical reinterpretation of "exposure bias" in recursive multi-step forecasting: it is not merely a **distribution shift** between training (teacher forcing) and deployment (self-feeding rollouts). Under partial observability or state truncation, it becomes a problem of **epistemic underidentification**. One-step supervision identifies model behavior only on the observed context, leaving it undetermined what the rollout should output on self-generated "induced states." The authors formalize this using "induced state $Z$ + provenance variable $P$," providing an error decomposition and experimental validation.

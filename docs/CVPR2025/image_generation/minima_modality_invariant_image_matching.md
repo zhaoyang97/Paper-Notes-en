@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecda9930c05531e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # MINIMA: Modality Invariant Image Matching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19412](https://arxiv.org/abs/2412.19412)  
 **Code**: [https://github.com/LSXI7/MINIMA](https://github.com/LSXI7/MINIMA)  
 **Area**: Image Matching / Multimodal Perception  
-**Keywords**: Cross-modal Image Matching, Data Engine, Synthetic Data, Modality Invariant, Feature Matching
+**Keywords**: Cross-modal Image Matching, Data Engine, Synthetic Data, Modality Invariant, Feature Matching  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/](https://en.papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/)  
 
 ## TL;DR
 MINIMA proposes a unified cross-modal image matching framework. By designing a data engine to generate a multimodal synthetic dataset MD-syn (480M pairs) from cheap RGB image pairs, any existing matching pipeline can obtain cross-modal matching capability through simple fine-tuning, significantly outperforming modality-specific methods across 19 cross-modal scenarios.

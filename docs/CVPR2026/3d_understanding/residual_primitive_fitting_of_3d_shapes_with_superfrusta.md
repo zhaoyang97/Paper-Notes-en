@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 596c4e148782db84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Residual Primitive Fitting of 3D Shapes with SuperFrusta
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ganeshan_Residual_Primitive_Fitting_of_3D_Shapes_with_SuperFrusta_CVPR_2026_paper.html)  
 **Code**: To be open-sourced (the paper states "Code will be open-sourced upon acceptance")  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Primitive Fitting, Shape Decomposition, Analytical SDF, Editable 3D Assets, Residual Fitting
+**Keywords**: Primitive Fitting, Shape Decomposition, Analytical SDF, Editable 3D Assets, Residual Fitting  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/](https://en.papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/)  
 
 ## TL;DR
 This paper converts a 3D shape into a "few but accurate" analytical primitive assembly. It proposes **SuperFrustum**, an 8-parameter unified analytical primitive that achieves expressiveness, editability, and optimizability simultaneously. It then utilizes **ResFit**, an unsupervised "analysis-optimization alternating, residual-fitting" pipeline, to fit the primitives sequentially. This achieves an IoU improvement of up to 9 points across multiple 3D benchmarks while using only about half the number of primitives compared to previous work.

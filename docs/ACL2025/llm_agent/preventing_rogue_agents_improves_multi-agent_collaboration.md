@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ebfc73ac35d1fbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/preventing_rogue_agents_improves_multi-agent_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/preventing_rogue_agents_improves_multi-agent_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preventing Rogue Agents Improves Multi-Agent Collaboration
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.05986](https://arxiv.org/abs/2502.05986)  
 **Code**: [Available](https://github.com/Ohav/rogue-agents)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Collaboration, Anomaly Detection, Uncertainty Estimation, Intervention Mechanism, WhoDunitEnv
+**Keywords**: Multi-Agent Collaboration, Anomaly Detection, Uncertainty Estimation, Intervention Mechanism, WhoDunitEnv  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/preventing_rogue_agents_improves_multi-agent_collaboration/](https://en.papernotes.org/ACL2025/llm_agent/preventing_rogue_agents_improves_multi-agent_collaboration/)  
 
 ## TL;DR
 

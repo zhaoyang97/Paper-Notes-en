@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5417da10f049a0e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/shining_yourself_high-fidelity_ornaments_virtual_try-on_with_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/shining_yourself_high-fidelity_ornaments_virtual_try-on_with_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shining Yourself: High-Fidelity Ornaments Virtual Try-on with Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16065](https://arxiv.org/abs/2503.16065)  
 **Code**: [Project Page](https://shiningyourself.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Virtual Try-on, Ornament Try-on, Diffusion Models, Pose Alignment, Attention Guidance
+**Keywords**: Virtual Try-on, Ornament Try-on, Diffusion Models, Pose Alignment, Attention Guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/shining_yourself_high-fidelity_ornaments_virtual_try-on_with_diffusion_model/](https://en.papernotes.org/CVPR2025/image_generation/shining_yourself_high-fidelity_ornaments_virtual_try-on_with_diffusion_model/)  
 
 ## TL;DR
 

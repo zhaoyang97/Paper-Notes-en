@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 20a4b71a4be7903d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cheaper and Better Diffusion Language Model via Task-Specific Training
 
 **Conference**: ACL 2025  
 **Area**: LLM/NLP  
-**Keywords**: Diffusion Language Models, Task-Specific Training, Text Generation, Denoising Efficiency, Inference Acceleration
+**Keywords**: Diffusion Language Models, Task-Specific Training, Text Generation, Denoising Efficiency, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/](https://en.papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/)  
 
 ## TL;DR
 This paper proposes to optimize diffusion language models through task-specific training strategies, significantly reducing training and inference costs while maintaining generation quality, making diffusion models more practical for text generation tasks.

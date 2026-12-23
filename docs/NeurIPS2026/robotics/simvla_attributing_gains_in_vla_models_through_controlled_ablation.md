@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2602182240000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimVLA: Attributing Gains in VLA Models Through Controlled Ablation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.18224](https://arxiv.org/abs/2602.18224)  
 **Project**: [https://frontierrobo.github.io/SimVLA/](https://frontierrobo.github.io/SimVLA/)  
 **Area**: 机器人 / Robotics  
-**Keywords**: Embodied AI, Vision-Language-Action Models, Controlled Ablation, Flow Matching, Robot Manipulation
+**Keywords**: Embodied AI, Vision-Language-Action Models, Controlled Ablation, Flow Matching, Robot Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/](https://en.papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/)  
 
 ## TL;DR
 SimVLA introduces an intentionally minimal Vision-Language-Action (VLA) baseline to perform controlled one-knob-at-a-time ablations across four benchmarks, revealing that training dynamics drive massive performance swings (54%–94%) that dwarf architectural changes and enabling a tiny 0.5B model to establish multiple state-of-the-art results without extensive robot-data pretraining.

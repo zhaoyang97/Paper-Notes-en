@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60e6cda1d09e88b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldGen: From Text to Traversable and Interactive 3D Worlds
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_WorldGen_From_Text_to_Traversable_and_Interactive_3D_Worlds_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Reality Labs, Meta)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D Worlds, Navigable Scenes, navmesh-conditioned generation, Compositional 3D Reconstruction, Game Assets
+**Keywords**: Text-to-3D Worlds, Navigable Scenes, navmesh-conditioned generation, Compositional 3D Reconstruction, Game Assets  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/](https://en.papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/)  
 
 ## TL;DR
 WorldGen decomposes the "Text → Traversable, Editable 3D World" process into a four-stage pipeline: "Procedural Layout → Navmesh-conditioned Global Reconstruction → Scene Decomposition → Per-object Enhancement." It utilizes an LLM-driven procedural generator to fix traversable structures first, then employs image generators and image-to-3D priors to complete appearance and details. It produces a $50\times50$ meter scene—directly importable into game engines with support for character climbing and jumping—in approximately 5 minutes.

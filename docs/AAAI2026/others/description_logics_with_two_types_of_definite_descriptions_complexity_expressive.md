@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d9a265ac4ef89ddd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/description_logics_with_two_types_of_definite_descriptions_complexity_expressive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/description_logics_with_two_types_of_definite_descriptions_complexity_expressive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Description Logics with Two Types of Definite Descriptions: Complexity, Expressiveness, and Automated Deduction
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.06604](https://arxiv.org/abs/2512.06604)  
 **Code**: [github.com/ExtenDD/two-types-of-DDs-AAAI-2026](https://github.com/ExtenDD/two-types-of-DDs-AAAI-2026)  
 **Area**: Other
-**Keywords**: Description Logics, Definite Descriptions, Computational Complexity, Expressiveness, Tableau Calculus
+**Keywords**: Description Logics, Definite Descriptions, Computational Complexity, Expressiveness, Tableau Calculus  
+**Web**: [https://en.papernotes.org/AAAI2026/others/description_logics_with_two_types_of_definite_descriptions_complexity_expressive/](https://en.papernotes.org/AAAI2026/others/description_logics_with_two_types_of_definite_descriptions_complexity_expressive/)  
 
 ## TL;DR
 

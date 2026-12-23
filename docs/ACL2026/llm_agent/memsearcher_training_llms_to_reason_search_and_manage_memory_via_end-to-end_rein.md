@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1d9786f3eb69d82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemSearcher: Training LLMs to Reason, Search and Manage Memory via End-to-End RL
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.02805](https://arxiv.org/abs/2511.02805)  
 **Code**: https://github.com/icip-cas/MemSearcher (Available)  
 **Area**: LLM Agent / RL / Search Agent  
-**Keywords**: Search Agent, Memory Management, GRPO, Multi-Context RL, ReAct Alternative
+**Keywords**: Search Agent, Memory Management, GRPO, Multi-Context RL, ReAct Alternative  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/](https://en.papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/)  
 
 ## TL;DR
 MemSearcher replaces the "history concatenation" of search agents with "LLM-managed compact memory"—where only the `(question, memory)` is processed each round instead of `(question, t₁, a₁, o₁, …)`. Utilizing multi-context GRPO, it propagates the advantage of the entire trajectory to each round for independent optimization. MemSearcher outperforms same-sized ReAct baselines across 3B/7B/14B scales on 7 QA benchmarks (the 7B model even surpasses the 32B ReSearch) while maintaining a constant context length of <4K tokens.

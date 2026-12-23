@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2a98c8f5d6e9ddd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShapeGen4D: Towards High Quality 4D Shape Generation from Videos
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r9AJisFLLo](https://openreview.net/forum?id=r9AJisFLLo)  
 **Project Page**: [https://shapegen4d.github.io/](https://shapegen4d.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Shape Generation, Video-conditioned Generation, Latent Diffusion Transformer, Temporal Consistency, Mesh Sequences
+**Keywords**: 4D Shape Generation, Video-conditioned Generation, Latent Diffusion Transformer, Temporal Consistency, Mesh Sequences  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/](https://en.papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/)  
 
 ## TL;DR
 ShapeGen4D adapts a large-scale pre-trained 3D shape diffusion model into a feed-forward "video-to-4D mesh sequence" generator. By employing temporally aligned latent codes, spatio-temporal attention, and cross-frame shared noise, it end-to-end generates geometrically consistent dynamic mesh sequences capable of handling topological changes and volumetric expansion/contraction, outperforming baselines like L4GM, V2M4, and GVFD in geometric accuracy.

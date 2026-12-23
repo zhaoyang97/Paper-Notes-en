@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 589b35f700d1bbff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALOcc: Adaptive Lifting-Based 3D Semantic Occupancy and Cost Volume-Based Flow Predictions
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.07725](https://arxiv.org/abs/2411.07725)  
 **Code**: [https://github.com/cdb342/ALOcc](https://github.com/cdb342/ALOcc)  
 **Area**: 3D Vision / Autonomous Driving
-**Keywords**: 3D Occupancy Prediction, 2D-to-3D View Transformation, Occlusion-Aware Lifting, Semantic Prototype, Occupancy Flow
+**Keywords**: 3D Occupancy Prediction, 2D-to-3D View Transformation, Occlusion-Aware Lifting, Semantic Prototype, Occupancy Flow  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/](https://en.papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/)  
 
 ## TL;DR
 

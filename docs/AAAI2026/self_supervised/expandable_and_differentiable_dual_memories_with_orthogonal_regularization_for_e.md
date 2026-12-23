@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f50f507c7c31e04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expandable and Differentiable Dual Memories with Orthogonal Regularization for Exemplar-free Continual Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09871](https://arxiv.org/abs/2511.09871)  
 **Code**: [https://github.com/axtabio/EDD](https://github.com/axtabio/EDD)  
 **Area**: Other
-**Keywords**: Continual Learning, Catastrophic Forgetting, Dual Memory System, Orthogonal Regularization, Exemplar-free Replay
+**Keywords**: Continual Learning, Catastrophic Forgetting, Dual Memory System, Orthogonal Regularization, Exemplar-free Replay  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e/](https://en.papernotes.org/AAAI2026/self_supervised/expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e/)  
 
 ## TL;DR
 

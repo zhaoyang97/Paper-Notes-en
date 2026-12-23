@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 57ac72763cab2f39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartCoder: Advancing Multimodal Large Language Model for Chart-to-Code Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 57ac72763cab2f39
 **Code**: [https://github.com/thunlp/ChartCoder](https://github.com/thunlp/ChartCoder)  
 **Area**: Multimodal VLM  
 **Keywords**: Chart understanding, Code generation, Chart-to-Code, Code LLM, Synthetic data  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/](https://en.papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/)  
 
 ## TL;DR
 Propses ChartCoder, the first dedicated chart-to-code MLLM. Using a Code LLM as the language backbone, combined with a 160K large-scale chart-to-code dataset and a "Snippet-of-Thought" step-by-step reasoning approach, the 7B model beats all open-source MLLMs across three benchmarks and approaches the performance of GPT-4o.

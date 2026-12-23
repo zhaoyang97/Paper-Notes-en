@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4880267a7ff39626
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/adaptive_volumetric_mechanical_property_fields_invariant_to_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/adaptive_volumetric_mechanical_property_fields_invariant_to_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Volumetric Mechanical Property Fields Invariant to Resolution
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 4880267a7ff39626
 **Code**: [Project Page](https://research.nvidia.com/labs/sil/projects/adavomp/)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Volumetric Material Fields, Sparse Adaptive Voxels, Autoregressive Generation, Physics Simulation, Sparse Transformer  
+**Web**: [https://en.papernotes.org/ICML2026/physics/adaptive_volumetric_mechanical_property_fields_invariant_to_resolution/](https://en.papernotes.org/ICML2026/physics/adaptive_volumetric_mechanical_property_fields_invariant_to_resolution/)  
 
 ## TL;DR
 AdaVoMP utilizes a "Sparse Adaptive Voxel Tree (SAV)" to simultaneously represent the input shape and output material field. A sparse Transformer encoder-decoder then autoregressively generates Young's modulus, Poisson's ratio, and density for each 3D object layer-by-layer. This approach scales the effective resolution of simulatable material fields from $64^3$ to $1024^3$ (a $16^3$ increase) while outperforming previous SOTA models with lower test-time compute.

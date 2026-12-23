@@ -12,6 +12,9 @@ tags:
 content_hash: d8ed74701b308867
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closing the Replay-Policy Loop: Adaptive Replay Curriculum and Future-Guided Policy Optimization for Online Goal-Conditioned Reinforcement Learning
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: d8ed74701b308867
 **Code**: [https://github.com/Xuerui-Wang-oss/ARCPO](https://github.com/Xuerui-Wang-oss/ARCPO)  
 **Area**: Reinforcement Learning  
 **Keywords**: goal-conditioned reinforcement learning, experience replay, contrastive learning, temporal difference, sparse rewards  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/](https://en.papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/)  
 
 ## TL;DR
 

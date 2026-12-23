@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71fec875cb9dd10a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Stochastic Coefficients for Accelerating Diffusion Sampling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23285](https://arxiv.org/abs/2510.23285)  
 **Code**: [GitHub](https://github.com/WLU-wry02/AdaSDE)  
 **Area**: Diffusion Models / Sampling Acceleration
-**Keywords**: diffusion sampling, SDE solver, ODE solver, adaptive noise injection, few-step generation
+**Keywords**: diffusion sampling, SDE solver, ODE solver, adaptive noise injection, few-step generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/](https://en.papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/)  
 
 ## TL;DR
 By theoretically analyzing the complementary weaknesses of ODE and SDE solvers (ODE solvers accumulate irreducible gradient errors; SDE solvers amplify discretization errors at large step sizes), this paper proposes AdaSDE—a method that introduces a learnable stochastic coefficient $\gamma_i$ at each denoising step to control noise injection intensity. Optimized via lightweight distillation, AdaSDE achieves state-of-the-art FID of 4.18 on CIFAR-10 and 8.05 on FFHQ at 5 NFE.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70ec8dbc52328554
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoJudge: Judge Decoding Without Manual Annotation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.20039](https://arxiv.org/abs/2504.20039)  
 **Code**: [https://github.com/garipovroma/autojudge](https://github.com/garipovroma/autojudge)  
 **Area**: Model Compression
-**Keywords**: Speculative Decoding, Judge Decoding, Critical Tokens, Automatic Annotation, Inference Acceleration
+**Keywords**: Speculative Decoding, Judge Decoding, Critical Tokens, Automatic Annotation, Inference Acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/](https://en.papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/)  
 
 ## TL;DR
 AutoJudge automates the annotation of "critical tokens" in Judge Decoding — by using a semi-greedy search to replace mismatched tokens and checking whether the final answer changes, it labels token importance, trains a logistic regression classifier to predict importance at inference time, enabling speculative decoding to accept 40+ tokens per round (vs. ~20 in standard methods), achieving 1.5× speedup on GSM8K with less than 1% accuracy loss.

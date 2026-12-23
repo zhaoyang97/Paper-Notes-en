@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4d020c174aa37b6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LENS: Multi-level Evaluation of Multimodal Reasoning with Large Language Models
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/Lens4MLLMs/lens](https://github.com/Lens4MLLMs/lens)  
 **Area**: Multimodal Reasoning / Evaluation Benchmark  
 **Keywords**: Multimodal Large Language Models, Evaluation Benchmark, Hierarchical Reasoning, Perception-Understanding-Reasoning, Multi-expert Collaboration  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/](https://en.papernotes.org/ICLR2026/vlm_reasoning/lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/)  
 
 ## TL;DR
 Lens constructs a unified distribution benchmark consisting of three levels and eight tasks ("Perception-Understanding-Reasoning") using the same set of 3.4K contemporary social media images paired with 60K+ human-annotated questions. It specifically quantifies the synergistic effect of low-level perception on high-level reasoning and proposes SMEC, a self-driven multi-expert collaboration framework without external tools, to improve complex reasoning performance.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3ea84f769998ebd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/posesyn_synthesizing_diverse_3d_pose_data_from_in-the-wild_2d_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/posesyn_synthesizing_diverse_3d_pose_data_from_in-the-wild_2d_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseSyn: Synthesizing Diverse 3D Pose Data from In-the-Wild 2D Data
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.13025](https://arxiv.org/abs/2503.13025)  
 **Code**: None  
 **Area**: Human Understanding
-**Keywords**: 3D human pose estimation, data synthesis, motion generation, hard sample mining, data augmentation
+**Keywords**: 3D human pose estimation, data synthesis, motion generation, hard sample mining, data augmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/posesyn_synthesizing_diverse_3d_pose_data_from_in-the-wild_2d_data/](https://en.papernotes.org/ICCV2025/human_understanding/posesyn_synthesizing_diverse_3d_pose_data_from_in-the-wild_2d_data/)  
 
 ## TL;DR
 

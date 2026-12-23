@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4f0687fa432da0cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Multi-prompt Contrastive Network for Few-shot Out-of-distribution Detection
 
 **Conference**: ICML2025  
 **arXiv**: [2506.17633](https://arxiv.org/abs/2506.17633)  
 **Code**: GitHub (authors claim open-source)  
 **Area**: Safety  
-**Keywords**: OOD detection, few-shot learning, prompt learning, CLIP, contrastive learning, adaptive threshold
+**Keywords**: OOD detection, few-shot learning, prompt learning, CLIP, contrastive learning, adaptive threshold  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/](https://en.papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/)  
 
 ## TL;DR
 

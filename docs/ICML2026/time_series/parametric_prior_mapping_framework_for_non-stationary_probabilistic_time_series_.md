@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b5da4e82172ab0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parametric Prior Mapping Framework for Non-stationary Probabilistic Time Series Forecasting
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23402](https://arxiv.org/abs/2605.23402)  
 **Code**: https://github.com/ljl8336/PPM (Available)  
 **Area**: Time Series  
-**Keywords**: Probabilistic Time Series Forecasting, Non-stationarity, Parametric Prior, Push-forward Mapping, KDE-NLL
+**Keywords**: Probabilistic Time Series Forecasting, Non-stationarity, Parametric Prior, Push-forward Mapping, KDE-NLL  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/](https://en.papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/)  
 
 ## TL;DR
 PPM utilizes a lightweight encoder to infer context-aware Gaussian priors from historical sequences, then "pushes forward" this prior into a comprehensive predictive distribution using a two-layer MLP. Trained jointly with KDE-NLL and mean MSE, PPM outperforms diffusion models like DeepAR and NsDiff across seven time-series benchmarks while achieving $2 \times$ to $100 \times$ faster inference.

@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 5772adb4a8287302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRAM: Global Trajectory and Motion of 3D Humans from in-the-wild Videos
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.17346](https://arxiv.org/abs/2403.17346)  
 **Code**: [Project Page](https://yufu-wang.github.io/tram4d/)  
 **Area**: Human Understanding  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/](https://en.papernotes.org/ECCV2024/human_understanding/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/)  
 
 ## TL;DR
 

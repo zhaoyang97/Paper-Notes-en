@@ -14,13 +14,17 @@ content_hash: 38d537cfbc6daf19
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMAE: A Massive Multitask Audio Editing Benchmark
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.07229](https://arxiv.org/abs/2606.07229)  
 **Code**: [https://github.com/ddlBoJack/MMAE](https://github.com/ddlBoJack/MMAE)  
 **Area**: Audio & Speech  
-**Keywords**: audio editing, multitask benchmark, rubric-based evaluation, instruction following, multimodal large language models
+**Keywords**: audio editing, multitask benchmark, rubric-based evaluation, instruction following, multimodal large language models  
+**Web**: [https://en.papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/](https://en.papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/)  
 
 ## TL;DR
 This paper introduces MMAE, the first universal benchmark for instruction-based audio editing spanning 7 audio modalities, 6 complexity levels, and 8 operation types, using 2,000 real-world samples and 17,741 atomic rubrics to expose that leading models achieve under 5% Exact Match Rate.

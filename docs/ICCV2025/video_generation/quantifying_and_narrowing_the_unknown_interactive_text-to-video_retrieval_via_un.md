@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ca58136a8c441e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying and Narrowing the Unknown: Interactive Text-to-Video Retrieval via Uncertainty Minimization
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15504](https://arxiv.org/abs/2507.15504)  
 **Code**: [GitHub](https://github.com/bingqingzhang/umivr)  
 **Area**: Video Generation
-**Keywords**: Text-to-video retrieval, uncertainty quantification, interactive retrieval, semantic entropy, frame quality sampling
+**Keywords**: Text-to-video retrieval, uncertainty quantification, interactive retrieval, semantic entropy, frame quality sampling  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/](https://en.papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/)  
 
 ## TL;DR
 This paper proposes UMIVR, a framework that explicitly quantifies three types of uncertainty in text-to-video retrieval—textual ambiguity (semantic entropy), mapping uncertainty (JS divergence), and frame uncertainty (temporal quality frame sampling)—and adaptively generates clarification questions based on the quantified uncertainty to iteratively refine queries, achieving 69.2% R@1 on MSR-VTT-1k after 10 interaction rounds.

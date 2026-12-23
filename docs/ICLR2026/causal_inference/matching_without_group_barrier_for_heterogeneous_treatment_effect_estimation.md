@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 33fec8d9b6cb349f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matching without Group Barrier for Heterogeneous Treatment Effect Estimation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 33fec8d9b6cb349f
 **Code**: Not released  
 **Area**: Causal Inference / Heterogeneous Treatment Effect Estimation / Optimal Transport  
 **Keywords**: matching, heterogeneous treatment effect, optimal transport, counterfactual prediction, distance learning  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/](https://en.papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/)  
 
 ## TL;DR
 MOGA breaks the matching barrier of "searching for neighbors only within the target treatment group" by including all samples in the candidate pool. It employs a self-optimal transport model to learn matching weights, utilizes random walks on manifolds to propagate factual outcomes for counterfactual prediction, and finds sufficiently close neighbors even under sample sparsity or distribution shifts, significantly improving the precision of heterogeneous treatment effect estimation.

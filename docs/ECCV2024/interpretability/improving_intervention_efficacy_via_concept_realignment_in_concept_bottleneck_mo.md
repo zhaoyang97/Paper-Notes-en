@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8ccf84db7d8a948d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Intervention Efficacy via Concept Realignment in Concept Bottleneck Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.01531](https://arxiv.org/abs/2405.01531)  
 **Code**: [GitHub](https://github.com/ExplainableML/concept_realignment)  
 **Area**: Interpretability  
-**Keywords**: concept bottleneck model, Human Intervention, Concept Realignment, interpretability, Human-AI Collaboration
+**Keywords**: concept bottleneck model, Human Intervention, Concept Realignment, interpretability, Human-AI Collaboration  
+**Web**: [https://en.papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/](https://en.papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/)  
 
 ## TL;DR
 

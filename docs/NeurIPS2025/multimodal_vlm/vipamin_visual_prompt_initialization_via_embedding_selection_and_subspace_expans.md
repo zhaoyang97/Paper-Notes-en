@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3384b35d1b4cae65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vipamin_visual_prompt_initialization_via_embedding_selection_and_subspace_expans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vipamin_visual_prompt_initialization_via_embedding_selection_and_subspace_expans/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIPAMIN: Visual Prompt Initialization via Embedding Selection and Subspace Expansion
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 3384b35d1b4cae65
 **Authors**: Jaekyun Park, Hye Won Chung (KAIST)
 **Code**: [iamjaekyun/vipamin](https://github.com/iamjaekyun/vipamin)  
 **Area**: Multimodal VLM
-**Keywords**: Visual Prompt Tuning, Parameter-Efficient Fine-Tuning, Self-Supervised Learning, Vision Transformer, Subspace Expansion
+**Keywords**: Visual Prompt Tuning, Parameter-Efficient Fine-Tuning, Self-Supervised Learning, Vision Transformer, Subspace Expansion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vipamin_visual_prompt_initialization_via_embedding_selection_and_subspace_expans/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vipamin_visual_prompt_initialization_via_embedding_selection_and_subspace_expans/)  
 
 ## TL;DR
 

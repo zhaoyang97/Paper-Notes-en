@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ed7a3f4232df240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/object-centric_world_models_for_causality-aware_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/object-centric_world_models_for_causality-aware_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-Centric World Models for Causality-Aware Reinforcement Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14262](https://arxiv.org/abs/2511.14262)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Object-centric world models, causal attention, model-based reinforcement learning, Slot Attention, Transformer
+**Keywords**: Object-centric world models, causal attention, model-based reinforcement learning, Slot Attention, Transformer  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/object-centric_world_models_for_causality-aware_reinforcement_learning/](https://en.papernotes.org/AAAI2026/reinforcement_learning/object-centric_world_models_for_causality-aware_reinforcement_learning/)  
 
 ## TL;DR
 

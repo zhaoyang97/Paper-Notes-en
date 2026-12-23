@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bec6fd33e681dc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAK-UCB: Diversity-Aware Prompt Routing for LLMs and Generative Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nnN2TKlS5C](https://openreview.net/forum?id=nnN2TKlS5C)  
 **Code**: https://github.com/Donya-Jafari/DAK-UCB  
 **Area**: Learning Theory / Contextual Bandits / Generative Model Selection  
-**Keywords**: Contextual Bandits, Kernelized UCB, Diversity Metrics, Prompt Routing, Generative Model Selection
+**Keywords**: Contextual Bandits, Kernelized UCB, Diversity Metrics, Prompt Routing, Generative Model Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/](https://en.papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/)  
 
 ## TL;DR
 This paper proposes DAK-UCB, an online model selection algorithm that explicitly incorporates "diversity" into Kernelized UCB contextual bandits. By using joint kernel scores (JKD / I-JRKE) that can be decomposed into two-sample expectations as diversity rewards, it balances fidelity and diversity when routing generative models for a stream of prompts, providing regret bound guarantees.

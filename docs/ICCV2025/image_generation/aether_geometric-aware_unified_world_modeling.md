@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49852324247b98c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/aether_geometric-aware_unified_world_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/aether_geometric-aware_unified_world_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aether: Geometric-Aware Unified World Modeling
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.18945](https://arxiv.org/abs/2503.18945)  
 **Code**: [https://github.com/AetherWorld](https://github.com/AetherWorld)  
 **Area**: World Models / Video Generation
-**Keywords**: World Model, 4D Reconstruction, Action-Conditioned Video Prediction, Visual Planning, Diffusion Model
+**Keywords**: World Model, 4D Reconstruction, Action-Conditioned Video Prediction, Visual Planning, Diffusion Model  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/aether_geometric-aware_unified_world_modeling/](https://en.papernotes.org/ICCV2025/image_generation/aether_geometric-aware_unified_world_modeling/)  
 
 ## TL;DR
 

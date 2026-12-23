@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 59a5f3d0e8dedd25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Shadow Generation and Relighting via Light-Geometry Interaction Maps
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 59a5f3d0e8dedd25
 **Code**: To be confirmed  
 **Area**: Image Generation  
 **Keywords**: shadow generation, relighting, light-geometry interaction, bridge matching, monocular depth  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/](https://en.papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/)  
 
 ## TL;DR
 

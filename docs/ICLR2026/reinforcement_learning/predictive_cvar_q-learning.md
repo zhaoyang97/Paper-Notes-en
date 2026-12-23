@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12a65d7629fca3af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/predictive_cvar_q-learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/predictive_cvar_q-learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive CVaR Q-Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B4SCegRJOA](https://openreview.net/forum?id=B4SCegRJOA)  
 **Code**: None  
 **Area**: Reinforcement Learning / Risk-Sensitive RL  
-**Keywords**: CVaR, Risk-Sensitive RL, Q-learning, Bellman equation, Sample efficiency
+**Keywords**: CVaR, Risk-Sensitive RL, Q-learning, Bellman equation, Sample efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/predictive_cvar_q-learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/predictive_cvar_q-learning/)  
 
 ## TL;DR
 This paper proposes Predictive CVaR Q-learning (PCVaR-Q), which reformulates the CVaR objective—originally only evaluable at the end of a trajectory—into a step-by-step recursive Bellman form by introducing a pair of "predictive tail value/probability functions." Combined with a "bi-directional exploration" strategy that simultaneously explores actions and risk budgets, it significantly improves the sample efficiency and training stability of risk-sensitive RL, approaching the CVaR-optimal policy in both decision trees and stochastic grid worlds.

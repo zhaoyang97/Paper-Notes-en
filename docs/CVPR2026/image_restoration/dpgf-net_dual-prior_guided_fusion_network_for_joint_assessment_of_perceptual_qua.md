@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 41bcd9cdd2e20315
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/dpgf-net_dual-prior_guided_fusion_network_for_joint_assessment_of_perceptual_qua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/dpgf-net_dual-prior_guided_fusion_network_for_joint_assessment_of_perceptual_qua/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPGF-Net: Dual-Prior Guided Fusion Network for Joint Assessment of Perceptual Quality and Semantic Consistency in AI-Generated Images
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 41bcd9cdd2e20315
 **Code**: https://github.com/leeto221/AGIQA (Available)  
 **Area**: Image Quality Assessment / Multimodal VLM  
 **Keywords**: AI-Generated Image Quality Assessment, AGIQA, Dual-prior Decoupling, Cross-modal Fusion, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/dpgf-net_dual-prior_guided_fusion_network_for_joint_assessment_of_perceptual_qua/](https://en.papernotes.org/CVPR2026/image_restoration/dpgf-net_dual-prior_guided_fusion_network_for_joint_assessment_of_perceptual_qua/)  
 
 ## TL;DR
 DPGF-Net utilizes the dual encoders of Re-IQA to extract a "distortion prior Qmap" and a "content prior Cmap" to decouple rendering distortions from semantic content. Combined with a single text template and a dual-path adaptive fusion of "local TCPGA + global FIM," the model assesses both "perceptual quality" and "text-image alignment" within a unified CLIP framework, achieving 11 first-place results across 12 metrics on three AGIQA datasets and cross-dataset benchmarks.

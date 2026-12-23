@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8c273cd30c047b22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jackpot: Align Actor-Policy Distribution for Scalable and Stable RL for LLM
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 8c273cd30c047b22
 **Code**: [https://infini-ai-lab.github.io/jpt_website/](https://infini-ai-lab.github.io/jpt_website/)  
 **Area**: Reinforcement Learning / LLM Post-training  
 **Keywords**: off-policy RL, distribution mismatch, rejection sampling, OBRS, importance sampling, PPO, large-batch training  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/](https://en.papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/)  
 
 ## TL;DR
 Jackpot utilizes "Optimal Budgeted Rejection Sampling (OBRS)" to directly align the actor (rollout) distribution with the policy (training) distribution. Combined with Top-K probability estimation and a stabilized Jackpot-PPO loss, it enables stable convergence for LLM reinforcement learning under extreme off-policy settings, including large-batch, asynchronous, and even "disparate model" rollout/training configurations.

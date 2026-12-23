@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25f7289f6273757b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Photometric Ambiguity for Accurate Gaussian-Splatting Surface Reconstruction
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12494](https://arxiv.org/abs/2605.12494)  
 **Code**: Project Page https://fictionarry.github.io/AmbiSuR-Proj/  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Photometric ambiguity, Gaussian truncation, Ray-color consistency, SH self-indication, Sparse regularization
+**Keywords**: Photometric ambiguity, Gaussian truncation, Ray-color consistency, SH self-indication, Sparse regularization  
+**Web**: [https://en.papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/](https://en.papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/)  
 
 ## TL;DR
 AmbiSuR explicitly models two types of endogenous photometric ambiguities in Gaussian Splatting (primitive edge overflow and pixel-mixing under-constraint) and disambiguates them using truncation and ray-color consistency. It further leverages high-order Spherical Harmonic (SH) coefficients as "self-indicators" to identify high-risk primitives, applying amorphous local prior regularization. AmbiSuR reduces the average Chamfer distance on DTU to 0.46, surpassing the previous state-of-the-art GeoSVR (0.47).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5425ea5ae2009d67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Geometric Relation of the Error Introduced by Sampling a Language Model's Output Distribution to its Internal State
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04899](https://arxiv.org/abs/2605.04899)  
 **Code**: See supplemental material  
 **Area**: LLM Interpretability / NLP  
-**Keywords**: Sampling error, differential geometry, parallel transport, world models, chess
+**Keywords**: Sampling error, differential geometry, parallel transport, world models, chess  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/](https://en.papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/)  
 
 ## TL;DR
 This paper characterizes the information loss introduced by sampling from high-entropy distributions in GPT-style LLMs from a differential geometry perspective. By constructing $\mathfrak{so}(n)$-valued 1-forms and parallel transport operators, it demonstrates through chess probe experiments that these geometric rotations align highly with the model’s learned world vectors.

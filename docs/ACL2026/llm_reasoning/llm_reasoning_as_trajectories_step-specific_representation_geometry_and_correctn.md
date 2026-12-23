@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d382ce4a019ced3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Reasoning as Trajectories: Step-Specific Representation Geometry and Correctness Signals
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05655](https://arxiv.org/abs/2604.05655)  
 **Code**: https://github.com/slhleosun/reasoning-trajectory  
 **Area**: LLM Reasoning / Interpretability / Representation Geometry  
-**Keywords**: chain-of-thought, representation trajectory, linear separability, correctness prediction, activation steering
+**Keywords**: chain-of-thought, representation trajectory, linear separability, correctness prediction, activation steering  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/](https://en.papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/)  
 
 ## TL;DR
 This paper models LLM chain-of-thought reasoning as geometric trajectories in the representation space. It discovers that (a) each reasoning step occupies a linearly separable subspace that becomes clearer in deeper layers, and (b) correct and incorrect solutions overlap in early stages but diverge systematically later. This allows predicting the final correctness with an ROC-AUC of 0.87 before the answer is output, leading to a proposed "trajectory steering" method for reasoning correction and length control.

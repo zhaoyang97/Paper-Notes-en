@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 60645d39e9107d1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/learning_randomized_reductions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/learning_randomized_reductions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Randomized Reductions
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: 60645d39e9107d1d
 **Code**: https://github.com/ferhaterata/learning-randomized-reductions (Available)  
 **Area**: Optimization / Neuro-symbolic Learning / Symbolic Regression  
 **Keywords**: Randomized Self-Reduction, Self-correcting programs, Neuro-symbolic, Symbolic Regression, LLM Agents  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/learning_randomized_reductions/](https://en.papernotes.org/ICML2026/optimization/learning_randomized_reductions/)  
 
 ## TL;DR
 This paper formalizes the manual task of "discovering a Randomized Self-Reduction (RSR) for a function $f$," which has been stagnant for forty years, into a learning problem based on correlated sampling. The authors construct the Bitween framework: it first utilizes sparse linear regression to mine RSRs within a fixed query set $\{x+r, x-r, x \cdot r, x, r\}$, and then employs an LLM agent to search in a larger query function space. Ultimately, it pushes RSR coverage from 54% to 80% on the RSR-Bench consisting of 80 mathematical/ML functions and provides the first known RSR expression for the sigmoid function.

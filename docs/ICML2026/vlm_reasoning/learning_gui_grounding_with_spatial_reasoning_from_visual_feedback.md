@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9bd981c09c9fd68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning GUI Grounding with Spatial Reasoning from Visual Feedback
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.21552](https://arxiv.org/abs/2509.21552)  
 **Code**: None  
 **Area**: LLM Agent / GUI Grounding / Multimodal VLM / Reinforcement Learning  
-**Keywords**: GUI grounding, virtual cursor, visual feedback, GRPO, spatial reasoning
+**Keywords**: GUI grounding, virtual cursor, visual feedback, GRPO, spatial reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/](https://en.papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/)  
 
 ## TL;DR
 Gui-Cursor reformulates GUI grounding from "one-shot coordinate prediction" into an interactive search of "moving the cursor on the screen to find the target." By training the VLM with GRPO using a dense reward with trajectory penalties, the model leverages visual feedback from rendered cursors to align numerical coordinates with screen positions. With only 8K samples, it improves GTA1's performance on ScreenSpot-Pro from 50.1% to 58.1%.

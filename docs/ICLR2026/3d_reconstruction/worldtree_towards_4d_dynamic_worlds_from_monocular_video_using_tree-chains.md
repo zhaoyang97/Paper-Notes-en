@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdb3a7f7a8a92e57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldTree: Towards 4D Dynamic Worlds from Monocular Video Using Tree-Chains
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview / ICLR 2026](https://openreview.net/) (Subject to the original text)  
 **Code**: https://github.com/iCVTEAM/WorldTree  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Monocular Dynamic Reconstruction, 4D Reconstruction, 3D Gaussian Splatting, Temporal Hierarchy, Tree Structure
+**Keywords**: Monocular Dynamic Reconstruction, 4D Reconstruction, 3D Gaussian Splatting, Temporal Hierarchy, Tree Structure  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/](https://en.papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/)  
 
 ## TL;DR
 WorldTree utilizes a "Temporal Partition Tree" to recursively bifurcate monocular videos into coarse-to-fine sub-intervals for layer-wise optimization. It combines this with "Spatial Ancestral Chains" to link each child node with its ancestors for spatial complementarity and motion representation specialization. This approach simultaneously addresses the issues of "global temporal optimization" and "hierarchical spatial coupling" in monocular dynamic reconstruction, reducing LPIPS on NVIDIA-LS by 8.26% and mLPIPS on DyCheck by 9.09% compared to the runner-up.

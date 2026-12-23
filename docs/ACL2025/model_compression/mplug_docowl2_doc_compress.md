@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b54c6768bd371e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/mplug_docowl2_doc_compress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/mplug_docowl2_doc_compress/) for clean math rendering, diagrams, and cross-venue search.
+
 # mPLUG-DocOwl2: High-resolution Compressing for OCR-free Multi-page Document Understanding
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.03420](https://arxiv.org/abs/2409.03420)  
 **Code**: [GitHub](https://github.com/X-PLUG/mPLUG-DocOwl/tree/main/DocOwl2)  
 **Area**: Model Compression / Multimodal VLM  
-**Keywords**: Document Understanding, Visual Token Compression, Layout-aware, Multi-page Document, OCR-free
+**Keywords**: Document Understanding, Visual Token Compression, Layout-aware, Multi-page Document, OCR-free  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/mplug_docowl2_doc_compress/](https://en.papernotes.org/ACL2025/model_compression/mplug_docowl2_doc_compress/)  
 
 ## TL;DR
 

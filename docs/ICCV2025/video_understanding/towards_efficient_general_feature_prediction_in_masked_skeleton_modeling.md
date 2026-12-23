@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5062614ee880ed1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Efficient General Feature Prediction in Masked Skeleton Modeling
 
 **Conference**: ICCV 2025  
 **arXiv**: [2509.03609](https://arxiv.org/abs/2509.03609)  
 **Code**: None  
 **Area**: Skeleton Action Recognition / Self-Supervised Learning  
-**Keywords**: masked skeleton modeling, high-level semantic prediction, target generation network, self-supervised learning, action recognition
+**Keywords**: masked skeleton modeling, high-level semantic prediction, target generation network, self-supervised learning, action recognition  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/](https://en.papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/)  
 
 ## TL;DR
 

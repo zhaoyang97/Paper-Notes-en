@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efab2d0981fd0e9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/wicked_a_simple_method_to_make_multiple_choice_benchmarks_more_challenging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/wicked_a_simple_method_to_make_multiple_choice_benchmarks_more_challenging/) for clean math rendering, diagrams, and cross-venue search.
+
 # WiCkeD: A Simple Method to Make Multiple Choice Benchmarks More Challenging
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.18316](https://arxiv.org/abs/2502.18316)  
 **Code**: [github.com/ahmedselhady/wicked-benchmarks](https://github.com/ahmedselhady/wicked-benchmarks)  
 **Area**: LLM Evaluation  
-**Keywords**: Multiple-Choice Benchmarks, None of the Above, Benchmark Saturation, Reasoning Evaluation, Wild-Card Distractor
+**Keywords**: Multiple-Choice Benchmarks, None of the Above, Benchmark Saturation, Reasoning Evaluation, Wild-Card Distractor  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/wicked_a_simple_method_to_make_multiple_choice_benchmarks_more_challenging/](https://en.papernotes.org/ACL2025/llm_evaluation/wicked_a_simple_method_to_make_multiple_choice_benchmarks_more_challenging/)  
 
 ## TL;DR
 

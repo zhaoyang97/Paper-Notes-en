@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 37749eda62798e9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/robotics/dice_idiomaticity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/robotics/dice_idiomaticity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rolling the DICE on Idiomaticity: How LLMs Fail to Grasp Context
+
+**Web**: [https://en.papernotes.org/ACL2025/robotics/dice_idiomaticity/](https://en.papernotes.org/ACL2025/robotics/dice_idiomaticity/)  
 
 | Information | Content |
 |------|------|

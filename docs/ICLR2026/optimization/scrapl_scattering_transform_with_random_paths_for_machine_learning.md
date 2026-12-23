@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e9ae24fbf5220de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/scrapl_scattering_transform_with_random_paths_for_machine_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/scrapl_scattering_transform_with_random_paths_for_machine_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCRAPL: Scattering Transform with Random Paths for Machine Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11145](https://arxiv.org/abs/2602.11145)  
 **Code**: Yes (Python package, [Project Website](https://christhetree.github.io/scrapl/))  
 **Area**: Signal Processing / Time Series  
-**Keywords**: Scattering Transform, Random Path Sampling, DDSP, Importance Sampling, Variance Reduction
+**Keywords**: Scattering Transform, Random Path Sampling, DDSP, Importance Sampling, Variance Reduction  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/scrapl_scattering_transform_with_random_paths_for_machine_learning/](https://en.papernotes.org/ICLR2026/optimization/scrapl_scattering_transform_with_random_paths_for_machine_learning/)  
 
 ## TL;DR
 

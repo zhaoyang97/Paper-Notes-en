@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 082fdf52df9544f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/wavelet_canonical_coherence_for_nonstationary_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/wavelet_canonical_coherence_for_nonstationary_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wavelet Canonical Coherence for Nonstationary Signals
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.14253](https://arxiv.org/abs/2505.14253)  
 **Code**: [Available](https://github.com/mhaibo/WaveCanCoh)  
 **Area**: Time Series Analysis / Signal Processing
-**Keywords**: Wavelet Analysis, Canonical Coherence, Nonstationary Signals, Multivariate Time Series, Neuroscience
+**Keywords**: Wavelet Analysis, Canonical Coherence, Nonstationary Signals, Multivariate Time Series, Neuroscience  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/wavelet_canonical_coherence_for_nonstationary_signals/](https://en.papernotes.org/NeurIPS2025/time_series/wavelet_canonical_coherence_for_nonstationary_signals/)  
 
 ## TL;DR
 

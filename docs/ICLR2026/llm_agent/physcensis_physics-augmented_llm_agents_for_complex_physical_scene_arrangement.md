@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fd0cc7d75785c22f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/physcensis_physics-augmented_llm_agents_for_complex_physical_scene_arrangement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/physcensis_physics-augmented_llm_agents_for_complex_physical_scene_arrangement/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.14968](https://arxiv.org/abs/2602.14968)  
 **Code**: [Project Page](https://physcensis.github.io)  
 **Area**: LLM Agent  
-**Keywords**: 3D scene generation, physics engine, LLM agent, physical plausibility, predicate-based placement, probabilistic programming, robotic manipulation
+**Keywords**: 3D scene generation, physics engine, LLM agent, physical plausibility, predicate-based placement, probabilistic programming, robotic manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/physcensis_physics-augmented_llm_agents_for_complex_physical_scene_arrangement/](https://en.papernotes.org/ICLR2026/llm_agent/physcensis_physics-augmented_llm_agents_for_complex_physical_scene_arrangement/)  
 
 ## TL;DR
 

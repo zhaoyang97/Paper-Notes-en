@@ -15,6 +15,9 @@ date: 2026-10-31
 content_hash: d6ba09a555f21d99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Features Are Created Equal: A Mechanistic Study of Vision-Language-Action Models
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: d6ba09a555f21d99
 **Code**: [https://github.com/CWRU-AISM/action-atlas](https://github.com/CWRU-AISM/action-atlas)  
 **Project**: [https://action-atlas.com](https://action-atlas.com)  
 **Area**: Robotics  
-**Keywords**: Vision-Language-Action Models, Mechanistic Interpretability, Sparse Autoencoders, Motor Programs, Coordinate Binding
+**Keywords**: Vision-Language-Action Models, Mechanistic Interpretability, Sparse Autoencoders, Motor Programs, Coordinate Binding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/](https://en.papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/)  
 
 ## TL;DR
 Through closed-loop causal interventions, sparse autoencoders, and physical robot experiments across six VLA architectures over 420,000+ rollouts, this work provides the first mechanistic proof that fine-tuned VLA policies execute coordinate-bound motor programs anchored to absolute workspace locations rather than tracking objects, while establishing a clear functional division between VLM goal selection and motor expert execution.

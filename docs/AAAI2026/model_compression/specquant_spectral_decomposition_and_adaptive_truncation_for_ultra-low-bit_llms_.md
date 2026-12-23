@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6730056e6e1d23cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpecQuant: Spectral Decomposition and Adaptive Truncation for Ultra-Low-Bit LLMs Quantization
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11663](https://arxiv.org/abs/2511.11663)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Quantization, Frequency-Domain Decomposition, Outlier Mitigation, Ultra-Low-Bit, Fourier Truncation
+**Keywords**: Quantization, Frequency-Domain Decomposition, Outlier Mitigation, Ultra-Low-Bit, Fourier Truncation  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/](https://en.papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/)  
 
 ## TL;DR
 SpecQuant proposes a two-stage quantization framework based on adaptive Fourier-domain decomposition: it first smoothly migrates activation outliers into weights, then suppresses high-frequency noise in the weights via channel-wise low-frequency Fourier truncation. On LLaMA-3 8B, W4A4 quantization achieves only 1.5% accuracy degradation, while delivering 2× speedup and 3× memory savings.

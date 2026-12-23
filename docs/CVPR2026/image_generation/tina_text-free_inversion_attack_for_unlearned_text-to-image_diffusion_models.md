@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b4038826c056be34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TINA: Text-Free Inversion Attack for Unlearned Text-to-Image Diffusion Models
 
 ## Basic Information
@@ -24,6 +27,7 @@ content_hash: b4038826c056be34
 **Code**: [GitHub](https://github.com/qianlong0502/TINA)  
 **Area**: Image Generation / AI Security / Concept Erasure Attack  
 **Keywords**: Concept Erasure, Machine Unlearning, DDIM Inversion, Text-to-Image Diffusion, Adversarial Attack  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/)  
 
 ## TL;DR
 

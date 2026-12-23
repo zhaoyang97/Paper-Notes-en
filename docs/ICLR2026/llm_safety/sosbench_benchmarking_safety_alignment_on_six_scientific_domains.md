@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cc2b377c17184ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/sosbench_benchmarking_safety_alignment_on_six_scientific_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/sosbench_benchmarking_safety_alignment_on_six_scientific_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOSBench: Benchmarking Safety Alignment on Six Scientific Domains
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2Td8r7KYK2](https://openreview.net/forum?id=2Td8r7KYK2)  
 **Code**: https://sosbench.github.io/ (Available)  
 **Area**: LLM Safety / Alignment Evaluation / Red Teaming  
-**Keywords**: Safety Alignment, Scientific Knowledge Misuse, Safety Benchmark, Regulatory Grounding, Policy Violation Rate
+**Keywords**: Safety Alignment, Scientific Knowledge Misuse, Safety Benchmark, Regulatory Grounding, Policy Violation Rate  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/sosbench_benchmarking_safety_alignment_on_six_scientific_domains/](https://en.papernotes.org/ICLR2026/llm_safety/sosbench_benchmarking_safety_alignment_on_six_scientific_domains/)  
 
 ## TL;DR
 SOSBench constructs the first safety benchmark **anchored in regulatory statutes and focused on real-world harms**. Utilizing 3,000 prompts across six high-risk scientific domains (Chemistry, Biology, Medicine, Pharmacology, Physics, and Psychology), it reveals that even frontier models claiming to be well-aligned still output substantial non-compliant content in misuse scenarios requiring deep scientific knowledge (Deepseek-R1 Policy Violation Rate: 84.9%, GPT-4.1: 50.3%).

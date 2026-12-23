@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e50548c0ccd6494
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # VOYAGER: A Training Free Approach for Generating Diverse Datasets using LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.12072](https://arxiv.org/abs/2512.12072)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Data diversity, synthetic data generation, DPP, textual gradients, LLM sampling
+**Keywords**: Data diversity, synthetic data generation, DPP, textual gradients, LLM sampling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/](https://en.papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/)  
 
 ## TL;DR
 Voyager is a training-free LLM data generation algorithm that maintains diverse anchors and explorers using DPP, while iteratively rewriting prompts using textual gradients. It significantly improves Vendi diversity in creative writing and reasoning data generation with minimal sacrifice to quality.

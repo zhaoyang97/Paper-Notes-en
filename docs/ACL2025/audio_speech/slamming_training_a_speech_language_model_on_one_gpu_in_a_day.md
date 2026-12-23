@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d49a26a80ab7abd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/) for clean math rendering, diagrams, and cross-venue search.
+
 # Slamming: Training a Speech Language Model on One GPU in a Day
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.15814](https://arxiv.org/abs/2502.15814)  
 **Code**: [https://pages.cs.huji.ac.il/adiyoss-lab/slamming](https://pages.cs.huji.ac.il/adiyoss-lab/slamming)  
 **Area**: Audio & Speech  
-**Keywords**: Speech Language Model, Efficient Training, Synthetic Data, DPO, Low-resource Training
+**Keywords**: Speech Language Model, Efficient Training, Synthetic Data, DPO, Low-resource Training  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/](https://en.papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/)  
 
 ## TL;DR
 This paper proposes the Slam training recipe, which systematically optimizes model initialization, architectural choices, synthetic data, and preference alignment to train a speech language model on a single A5000 GPU within 24 hours, achieving performance comparable to large-scale SLMs.

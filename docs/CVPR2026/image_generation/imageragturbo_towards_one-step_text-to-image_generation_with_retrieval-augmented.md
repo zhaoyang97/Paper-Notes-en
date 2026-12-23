@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14b37a5f8f94c5bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/imageragturbo_towards_one-step_text-to-image_generation_with_retrieval-augmented/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/imageragturbo_towards_one-step_text-to-image_generation_with_retrieval-augmented/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImageRAGTurbo: Towards One-step Text-to-Image Generation with Retrieval-Augmented Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_ImageRAGTurbo_Towards_One-step_Text-to-Image_Generation_with_Retrieval-Augmented_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Retrieval-Augmented Generation, Few-step Diffusion, One-step Text-to-Image, H-space, Adversarial Distillation
+**Keywords**: Retrieval-Augmented Generation, Few-step Diffusion, One-step Text-to-Image, H-space, Adversarial Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/imageragturbo_towards_one-step_text-to-image_generation_with_retrieval-augmented/](https://en.papernotes.org/CVPR2026/image_generation/imageragturbo_towards_one-step_text-to-image_generation_with_retrieval-augmented/)  
 
 ## TL;DR
 ImageRAGTurbo imports "Retrieval-Augmented Generation (RAG)" into **one-step diffusion models**: given a text prompt, it first retrieves relevant "text-image pairs" from a database, and then uses a lightweight H-space cross-attention adapter to fuse the retrieved content into the deep feature space of the UNet denoiser. Consequently, this elevates the text alignment of one-step generation (TIFA from 0.779 to 0.801, CLIP +1.37%) close to the level of a 50-step teacher model, with **almost zero additional latency** (116.7ms vs 113.8ms).

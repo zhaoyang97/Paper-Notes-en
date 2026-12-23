@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7c248995538094c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demo2Tutorial: From Human Experience to Multimodal Software Tutorials
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.03951](https://arxiv.org/abs/2606.03951)  
 **Code**: https://github.com/showlab/Demo2Tutorial (To be released)  
 **Area**: Multimodal VLM / GUI Agent / Computer Use  
-**Keywords**: Software Tutorial Generation, Screen Recording, GUI Agent, Multimodal Document, Actor-Critic
+**Keywords**: Software Tutorial Generation, Screen Recording, GUI Agent, Multimodal Document, Actor-Critic  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/](https://en.papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/)  
 
 ## TL;DR
 Demo2Tutorial is an agentic framework that automatically distills raw screen recordings and low-level operation logs of human software usage into structured, interleaved image-text tutorials. The generated tutorials outperform official human-authored tutorials in quality (86.2 vs. 79.1) on a self-built benchmark. They significantly improve the planning success rate of GUI Agents on OSWorld (GPT-5 on Chrome: 52.9% $\rightarrow$ 70.6%), speed up human software learning by 10.5%, and are preferred by 80% of users.

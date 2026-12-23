@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2202ebfc28b41569
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LogiStory: A Logic-Aware Framework for Multi-Image Story Visualization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OG1JMhoBKU](https://openreview.net/forum?id=OG1JMhoBKU)  
 **Code**: TBD  
 **Area**: Image Generation / Story Visualization  
-**Keywords**: Story Visualization, Visual Logic, Multi-Agent, Causal Reasoning, Multi-Image Sequence Generation
+**Keywords**: Story Visualization, Visual Logic, Multi-Agent, Causal Reasoning, Multi-Image Sequence Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/](https://en.papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/)  
 
 ## TL;DR
 This work proposes the concept of "visual logic" and introduces LogiStory, a framework combining multi-agent planning with causal verification. It transforms multi-image story visualization from generating "beautiful isolated pictures" into a reasoning problem that "explicitly models causal coherence between characters, actions, and scenes," accompanied by the LogicTale benchmark with causal annotations.

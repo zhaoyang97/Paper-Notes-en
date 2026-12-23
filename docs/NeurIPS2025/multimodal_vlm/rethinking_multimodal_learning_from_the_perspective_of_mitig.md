@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: c9810bae68b02f41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Multimodal Learning from the Perspective of Mitigating Classification Ability Disproportion
 
 **Conference**: NeurIPS 2025
@@ -21,7 +24,8 @@ content_hash: c9810bae68b02f41
 **Code**: [https://github.com/njustkmg/NeurIPS25-AUG](https://github.com/njustkmg/NeurIPS25-AUG)  
 **Authors**: Qing-Yuan Jiang, Longfei Huang, Yang Yang (Nanjing University of Science and Technology / Nanjing University)
 **Area**: Multimodal Learning · Modality Imbalance
-**Keywords**: modality imbalance, classification ability disproportion, sustained boosting, adaptive classifier assignment
+**Keywords**: modality imbalance, classification ability disproportion, sustained boosting, adaptive classifier assignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/)  
 
 ## TL;DR
 

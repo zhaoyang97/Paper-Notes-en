@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc5c6b496f5b12a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/modeling_spatiotemporal_neural_frames_for_high_resolution_brain_dynamic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/modeling_spatiotemporal_neural_frames_for_high_resolution_brain_dynamic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Spatiotemporal Neural Frames for High Resolution Brain Dynamics
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24176](https://arxiv.org/abs/2603.24176)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: EEG-to-fMRI, Diffusion Model, Spatiotemporal Modeling, Interim Frame Reconstruction, Visual Decoding
+**Keywords**: EEG-to-fMRI, Diffusion Model, Spatiotemporal Modeling, Interim Frame Reconstruction, Visual Decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/modeling_spatiotemporal_neural_frames_for_high_resolution_brain_dynamic/](https://en.papernotes.org/CVPR2026/medical_imaging/modeling_spatiotemporal_neural_frames_for_high_resolution_brain_dynamic/)  
 
 ## TL;DR
 

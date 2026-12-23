@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8852ffa883e78cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/) for clean math rendering, diagrams, and cross-venue search.
+
 # MFEN: Multi-Frequency Expert Network for Visible-Infrared Person Re-ID
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MFEN_Multi-Frequency_Expert_Network_for_Visible-Infrared_Person_Re-ID_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Human Understanding / Cross-modal Person Re-identification  
-**Keywords**: Visible-Infrared ReID, Frequency Domain Learning, Mixture-of-Experts, Data Augmentation, Cross-modal Alignment
+**Keywords**: Visible-Infrared ReID, Frequency Domain Learning, Mixture-of-Experts, Data Augmentation, Cross-modal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/](https://en.papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/)  
 
 ## TL;DR
 To address the challenge in visible-infrared person re-identification where "illumination differences span across multiple frequency bands and the optimal band varies by sample," MFEN utilizes a Mixture-of-Experts (MoE) structure with multiple frequency band experts and a gating mechanism to adaptively fuse frequency domain cues per sample. Complemented by image-level Random Frequency Augmentation (RFA) and optimization-level Frequency-assisted Optimization (FAO), it achieves or approaches SOTA performance on three VI-ReID datasets.

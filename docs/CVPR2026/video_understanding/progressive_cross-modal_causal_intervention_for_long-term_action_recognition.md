@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86f92cdbdbfd0427
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Cross-Modal Causal Intervention for Long-Term Action Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Progressive_Cross-Modal_Causal_Intervention_for_Long-Term_Action_Recognition_CVPR_2026_paper.html)  
 **Code**: https://github.com/xushaowu/PCMCI  
 **Area**: Video Understanding  
-**Keywords**: Long-term Action Recognition, Causal Intervention, Vision-Language Models, Optimal Transport, Front-door/Back-door Adjustment
+**Keywords**: Long-term Action Recognition, Causal Intervention, Vision-Language Models, Optimal Transport, Front-door/Back-door Adjustment  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/](https://en.papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/)  
 
 ## TL;DR
 PCMCI decomposes three types of "spurious correlations" relied upon by Vision-Language Models (VLMs) in long-term action recognition—co-occurrence hallucination, codependency illusion, and visual confounders—into a three-stage progressive causal intervention pipeline (OT-augmented backdoor adjustment → relation-aware backdoor adjustment → cross-modal front-door adjustment). By deconfounding step-by-step to obtain robust text/video representations, it significantly improves mAP on Breakfast, COIN, and Charades (e.g., Breakfast mAP from 76.32 to 90.51).

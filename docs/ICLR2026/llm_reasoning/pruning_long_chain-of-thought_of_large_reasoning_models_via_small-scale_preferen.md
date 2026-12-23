@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01560553b7ffa85a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pruning Long Chain-of-Thought of Large Reasoning Models via Small-Scale Preference Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8xSU8Oscvg](https://openreview.net/forum?id=8xSU8Oscvg)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Efficient Inference  
-**Keywords**: Efficient Inference, CoT Pruning, Preference Optimization, Length Control, Bradley-Terry
+**Keywords**: Efficient Inference, CoT Pruning, Preference Optimization, Length Control, Bradley-Terry  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/](https://en.papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/)  
 
 ## TL;DR
 This paper proposes LCPO (Length Controlled Preference Optimization), which uses only 0.8k preference samples and 50 training steps. By performing offline alignment using pure length preferences—selecting easy problems the model can already solve, treating the shortest response as "chosen" and the longest as "rejected"—it reduces the average output length of DeepSeek-R1-Distill reasoning models by over 50% with almost no loss in accuracy.

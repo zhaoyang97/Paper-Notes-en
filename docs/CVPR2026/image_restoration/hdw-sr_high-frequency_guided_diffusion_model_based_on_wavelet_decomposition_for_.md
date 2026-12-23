@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac3b12cafd302b0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/hdw-sr_high-frequency_guided_diffusion_model_based_on_wavelet_decomposition_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/hdw-sr_high-frequency_guided_diffusion_model_based_on_wavelet_decomposition_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HDW-SR: High-Frequency Guided Diffusion Model based on Wavelet Decomposition for Image Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_HDW-SR_High-Frequency_Guided_Diffusion_Model_based_on_Wavelet_Decomposition_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/Baty2023/HDW-SR  
 **Area**: Image Restoration / Diffusion Models / Image Super-Resolution  
-**Keywords**: Single Image Super-Resolution, Diffusion Models, Wavelet Decomposition, High-Frequency Guidance, Sparse Cross-Attention
+**Keywords**: Single Image Super-Resolution, Diffusion Models, Wavelet Decomposition, High-Frequency Guidance, Sparse Cross-Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/hdw-sr_high-frequency_guided_diffusion_model_based_on_wavelet_decomposition_for_/](https://en.papernotes.org/CVPR2026/image_restoration/hdw-sr_high-frequency_guided_diffusion_model_based_on_wavelet_decomposition_for_/)  
 
 ## TL;DR
 HDW-SR uses a combination of "residual-only diffusion + wavelet sampling replacing U-Net convolution + high/low frequency sparse cross-attention + dynamic thresholding selection" to explicitly inject the high-frequency prior of the pre-super-resolved image into the diffusion denoising process, achieving sharper and more natural detail restoration on both synthetic and real-world super-resolution datasets.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 43de3272b76bf2e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/flow_matching-based_autonomous_driving_planning_with_advanced_interactive_behavi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/flow_matching-based_autonomous_driving_planning_with_advanced_interactive_behavi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Matching-Based Autonomous Driving Planning with Advanced Interactive Behavior Modeling
 
 **Conference**: NeurIPS 2025  
@@ -22,6 +25,7 @@ content_hash: 43de3272b76bf2e2
 **Code**: [https://github.com/DiffusionAD/Flow-Planner](https://github.com/DiffusionAD/Flow-Planner)  
 **Area**: Autonomous Driving  
 **Keywords**: Autonomous Driving Planning, Flow Matching, Interactive Behavior Modeling, Classifier-Free Guidance, Trajectory Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/flow_matching-based_autonomous_driving_planning_with_advanced_interactive_behavi/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/flow_matching-based_autonomous_driving_planning_with_advanced_interactive_behavi/)  
 
 ## TL;DR
 This paper proposes Flow Planner—a system combining three synergistic innovations: fine-grained trajectory tokenization, an interaction-enhanced spatiotemporal fusion architecture, and flow matching with classifier-free guidance. It is the first purely learning-based method to surpass 90 points on nuPlan Val14 (90.43), and outperforms Diffusion Planner by 8.92 points on the interaction-intensive interPlan benchmark.

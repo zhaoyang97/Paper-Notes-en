@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbf36fa432fd97e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Large Action Sets with Hyperspherical Embeddings using von Mises-Fisher Sampling
 
 **Conference**: ICML2025  
 **arXiv**: [2507.00518](https://arxiv.org/abs/2507.00518)  
 **Code**: [deezer/vMF-exploration](https://github.com/deezer/vMF-exploration)  
 **Area**: Reinforcement Learning  
-**Keywords**: Large action space exploration, von Mises-Fisher distribution, Hyperspherical embeddings, Boltzmann exploration, Recommendation systems
+**Keywords**: Large action space exploration, von Mises-Fisher distribution, Hyperspherical embeddings, Boltzmann exploration, Recommendation systems  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/](https://en.papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/)  
 
 ## TL;DR
 

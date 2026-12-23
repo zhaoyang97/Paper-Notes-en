@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: d23a3c67c75cdaf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.14950](https://arxiv.org/abs/2605.14950)  
 **Code**: [https://github.com/MINT-SJTU/Evo-Depth](https://github.com/MINT-SJTU/Evo-Depth)  
 **Area**: Robotics  
-**Keywords**: Vision-Language-Action Model, Embodied AI, Implicit Depth, Spatial Feature Enhancement, Progressive Alignment Training
+**Keywords**: Vision-Language-Action Model, Embodied AI, Implicit Depth, Spatial Feature Enhancement, Progressive Alignment Training  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/](https://en.papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/)  
 
 ## TL;DR
 Addressing the spatial perception limitations of 2D visual representations in VLA models and the heavy deployment overhead of explicit 3D sensors or massive geometry models, Evo-Depth proposes a 0.9B lightweight framework that extracts multi-view implicit depth cues via IDEM and modulates vision-language representations via SEM, achieving state-of-the-art manipulation success rates with minimal GPU memory (3.2 GB) and high control frequency (12.3 Hz).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 04694a26f3397aa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # NatADiff: Adversarial Boundary Guidance for Natural Adversarial Diffusion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 04694a26f3397aa8
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Natural adversarial samples, adversarial boundary guidance, diffusion models, attack transferability, time-travel sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/](https://en.papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/)  
 
 ## TL;DR
 NatADiff utilizes diffusion models to guide sampling trajectories toward the "boundary between the true class and the adversarial class." Rather than producing constrained adversarial samples with perturbations, it generates "natural adversarial samples" that naturally blend adversarial semantic cues. This maintains white-box attack success rates while significantly enhancing cross-architecture transferability, producing a distribution closer to real-world test-time errors.

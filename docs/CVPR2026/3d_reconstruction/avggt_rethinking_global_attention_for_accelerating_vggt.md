@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5e5a11ca47e81342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVGGT: Rethinking Global Attention for Accelerating VGGT
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5e5a11ca47e81342
 **Code**: None (Repository not disclosed)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: VGGT acceleration, Global Attention, K/V subsampling, multi-view 3D reconstruction, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/](https://en.papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/)  
 
 ## TL;DR
 Through a layer-wise dissection of the actual role of global attention in VGGT/π³ (early layers being ineffective, middle layers performing cross-view alignment, and final layers doing fine-tuning), a training-free two-step acceleration scheme is proposed. It replaces early global layers with intra-frame attention and applies grid subsampling to K/V for the remaining global layers, achieving an 8–10× inference speedup for 800-frame inputs with almost no loss in accuracy.

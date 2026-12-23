@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c1c295a8a3bfcef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination
 
 **Conference**: ICML2026 Oral  
@@ -22,6 +25,7 @@ content_hash: 8c1c295a8a3bfcef
 **Code**: https://visualswap.github.io/  
 **Area**: Multimodal VLM  
 **Keywords**: Visual re-examination, multimodal reasoning, self-reflection, attention analysis, benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/](https://en.papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/)  
 
 ## TL;DR
 This paper introduces VisualSwap and VS-Bench to test real visual re-examination capabilities by replacing the image after a VLM claims to "take another look." The study finds that current reasoning-heavy VLMs often follow the inertia of previous text, with only explicit multi-turn user instructions or enhanced visual attention significantly restoring grounding.

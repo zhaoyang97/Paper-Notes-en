@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fe1c600ada7cb50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRAJECT-Bench: A Trajectory-Aware Evaluation Benchmark for Agent Tool Calling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TZWnWvsQ0X](https://openreview.net/forum?id=TZWnWvsQ0X)  
 **Code**: https://github.com/PengfeiHePower/TRAJECT-Bench  
 **Area**: Agent  
-**Keywords**: Tool Calling, Agent Evaluation, Trajectory Evaluation, RapidAPI, Tool Retrieval
+**Keywords**: Tool Calling, Agent Evaluation, Trajectory Evaluation, RapidAPI, Tool Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/](https://en.papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/)  
 
 ## TL;DR
 TRAJECT-Bench constructs 5,670 "parallel/serial" tool calling trajectories and "simple/hard" dual-difficulty queries using 1,228 executable real APIs. It refines evaluation from "whether the final answer is correct" to trajectory-level diagnostics focusing on "whether tools were selected correctly, parameters filled accurately, and sequence/dependencies met," thereby revealing specific failure modes of LLMs in tool calling (similarity confusion, parameter blind selection) and the scaling bottleneck from "short trajectories to medium-length trajectories."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d3614f0fcc493b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHAPE: Unifying Safety, Helpfulness and Pedagogy for Educational LLMs
 
 **Conference**: ACL2026  
 **arXiv**: [2604.22134](https://arxiv.org/abs/2604.22134)  
 **Code**: https://github.com/MAPS-research/SHaPE  
 **Area**: LLM Alignment / Educational Safety  
-**Keywords**: Educational LLM, Knowledge Mastery Graph, Pedagogical Safety, Answer Induction, Personalized Tutoring
+**Keywords**: Educational LLM, Knowledge Mastery Graph, Pedagogical Safety, Answer Induction, Personalized Tutoring  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/](https://en.papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/)  
 
 ## TL;DR
 This paper unifies the safety, helpfulness, and pedagogy of educational LLMs within a knowledge mastery graph. It proposes the SHAPE benchmark to evaluate whether models can choose between "scaffolding" or "direct answering" based on the student's mastery state under answer-inducing pressure, while introducing a graph-augmented gating pipeline to significantly improve robustness.

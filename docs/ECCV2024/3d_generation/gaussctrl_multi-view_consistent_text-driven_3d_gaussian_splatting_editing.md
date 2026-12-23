@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f29ba2445f203266
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussCtrl: Multi-View Consistent Text-Driven 3D Gaussian Splatting Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.08733](https://arxiv.org/abs/2403.08733)  
 **Code**: [https://gaussctrl.active.vision/](https://gaussctrl.active.vision/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Editing, 3D Gaussian Splatting, Diffusion Models, Multi-view Consistency, ControlNet
+**Keywords**: 3D Editing, 3D Gaussian Splatting, Diffusion Models, Multi-view Consistency, ControlNet  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/](https://en.papernotes.org/ECCV2024/3d_generation/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/)  
 
 ## TL;DR
 

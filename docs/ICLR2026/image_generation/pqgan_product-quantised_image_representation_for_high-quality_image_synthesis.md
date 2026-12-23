@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b620a28740b3a9c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # PQGAN: Product-Quantised Image Representation for High-Quality Image Synthesis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=D8oqcochgq](https://openreview.net/forum?id=D8oqcochgq)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Discrete Representation / Diffusion Models  
-**Keywords**: Product Quantisation, image tokenizer, VQGAN, latent space representation, Stable Diffusion
+**Keywords**: Product Quantisation, image tokenizer, VQGAN, latent space representation, Stable Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/](https://en.papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/)  
 
 ## TL;DR
 PQGAN integrates classic Product Quantisation (PQ) into the quantization module of VQGAN, partitioning each latent vector into $S$ subspaces for individual quantization. This constructs an exponentially large "virtual codebook" via combinations of small sub-codebooks. It improves ImageNet reconstruction PSNR from 27 dB to 37.4 dB and reduces FID to 0.036, outperforming even continuous VAEs. Furthermore, it can be directly integrated into pre-trained diffusion models to double resolution or achieve several-fold speedups.

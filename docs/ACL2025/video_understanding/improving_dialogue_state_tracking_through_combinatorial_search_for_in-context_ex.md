@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09eed516e95e6c4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_understanding/improving_dialogue_state_tracking_through_combinatorial_search_for_in-context_ex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_understanding/improving_dialogue_state_tracking_through_combinatorial_search_for_in-context_ex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Dialogue State Tracking through Combinatorial Search for In-Context Examples
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00622](https://arxiv.org/abs/2506.00622)  
 **Code**: [GitHub](https://github.com/holi-lab/combisearch)  
 **Area**: Video Understanding  
-**Keywords**: Dialogue State Tracking, In-Context Learning, Combinatorial Search, Retriever Training, Few-Shot Learning
+**Keywords**: Dialogue State Tracking, In-Context Learning, Combinatorial Search, Retriever Training, Few-Shot Learning  
+**Web**: [https://en.papernotes.org/ACL2025/video_understanding/improving_dialogue_state_tracking_through_combinatorial_search_for_in-context_ex/](https://en.papernotes.org/ACL2025/video_understanding/improving_dialogue_state_tracking_through_combinatorial_search_for_in-context_ex/)  
 
 ## TL;DR
 

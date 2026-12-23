@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bbe402fcae575d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Déjà Vu: Jailbreak Dictionary Learning for Stronger Generalization to Unseen Attacks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WFo8P1gQBh](https://openreview.net/forum?id=WFo8P1gQBh)  
 **Code**: [Project Homepage](https://mahavirdabas18.github.io/adversarial_deja_vu/)  
 **Area**: LLM Security / Jailbreak Defense / Adversarial Training  
-**Keywords**: Jailbreak, Adversarial Skills, Sparse Dictionary Learning, Compositional Generalization, Adversarial Training
+**Keywords**: Jailbreak, Adversarial Skills, Sparse Dictionary Learning, Compositional Generalization, Adversarial Training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/](https://en.papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/)  
 
 ## TL;DR
 The authors propose the "Adversarial Déjà Vu" hypothesis—that new jailbreaks are not entirely novel inventions but rather recombinations of adversarial skills from previous attacks. By using sparse dictionary learning to compress ~17,000 skills extracted from 32 attack papers into approximately 400 interpretable primitives (a jailbreak dictionary), they verify that "unseen attacks can be sparsely reconstructed from old skills." Based on this, they introduce ASCoT (Adversarial Skill Compositional Training), which trains models on combinations of skills rather than single attack instances, achieving the lowest harmful rate against unseen jailbreaks without excessive refusal.

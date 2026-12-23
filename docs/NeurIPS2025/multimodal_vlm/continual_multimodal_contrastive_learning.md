@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4dc8f5439ba462a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/continual_multimodal_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/continual_multimodal_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Multimodal Contrastive Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.14963](https://arxiv.org/abs/2503.14963)  
 **Code**: [https://github.com/Xiaohao-Liu/CMCL](https://github.com/Xiaohao-Liu/CMCL)  
 **Area**: Multimodal VLM
-**Keywords**: Continual Learning, Multimodal Contrastive Learning, Gradient Projection, Catastrophic Forgetting, Modality Binding
+**Keywords**: Continual Learning, Multimodal Contrastive Learning, Gradient Projection, Catastrophic Forgetting, Modality Binding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/continual_multimodal_contrastive_learning/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/continual_multimodal_contrastive_learning/)  
 
 ## TL;DR
 

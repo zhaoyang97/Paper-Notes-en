@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba5858d88005485f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/astra_general_interactive_world_model_with_autoregressive_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/astra_general_interactive_world_model_with_autoregressive_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Astra: General Interactive World Model with Autoregressive Denoising
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.08931](https://arxiv.org/abs/2512.08931)  
 **Code**: [https://github.com/EternalEvan/Astra](https://github.com/EternalEvan/Astra)  
 **Area**: Autonomous Driving / Video Generation  
-**Keywords**: world model, autoregressive denoising, action control, interactive video, mixture of experts
+**Keywords**: world model, autoregressive denoising, action control, interactive video, mixture of experts  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/astra_general_interactive_world_model_with_autoregressive_denoising/](https://en.papernotes.org/ICLR2026/autonomous_driving/astra_general_interactive_world_model_with_autoregressive_denoising/)  
 
 ## TL;DR
 Ours proposes Astra, a general interactive world model that enables action-conditioned long-range video prediction on pre-trained video diffusion models through an autoregressive denoising framework. It introduces ACT-Adapter (action injection), noise-enhanced historical memory (alleviating visual inertia), and Mixture of Action Experts (unifying heterogeneous action modalities), achieving SOTA fidelity and action-following capabilities across autonomous driving, robotic manipulation, and scene exploration.

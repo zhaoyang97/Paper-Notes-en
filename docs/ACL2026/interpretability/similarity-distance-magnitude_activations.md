@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d76f0d12a57fe250
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/similarity-distance-magnitude_activations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/similarity-distance-magnitude_activations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Similarity-Distance-Magnitude Activations
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2509.12760](https://arxiv.org/abs/2509.12760)  
 **Code**: None  
 **Area**: Interpretability / Uncertainty Estimation  
-**Keywords**: Activation functions, softmax alternative, selective classification, OOD detection, predictive uncertainty
+**Keywords**: Activation functions, softmax alternative, selective classification, OOD detection, predictive uncertainty  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/similarity-distance-magnitude_activations/](https://en.papernotes.org/ACL2026/interpretability/similarity-distance-magnitude_activations/)  
 
 ## TL;DR
 

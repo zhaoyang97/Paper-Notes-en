@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b020d793ae67b3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Improving Vision-Language-Action Models with Data Generation via Residual RL
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eUGoqrZ6Ea](https://openreview.net/forum?id=eUGoqrZ6Ea)  
 **Code**: Project Page https://www.wenlixiao.com/self-improve-VLA-PLD  
 **Area**: Robotics / Embodied AI / VLA / Reinforcement Learning  
-**Keywords**: Vision-Language-Action Models, Residual RL, Self-improvement, Data Generation, Supervised Fine-Tuning
+**Keywords**: Vision-Language-Action Models, Residual RL, Self-improvement, Data Generation, Supervised Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/](https://en.papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/)  
 
 ## TL;DR
 This paper proposes **PLD (Probe-Learn-Distill)**, a three-stage post-training framework: it freezes the VLA backbone, uses lightweight residual RL to "take over" and train experts on states where the base policy fails, collects distribution-aligned recovery data via hybrid rollouts ("base policy first, then residual expert"), and finally distills this knowledge back into the base model using standard SFT. Without any additional human demonstrations, it approaches a 99% success rate on LIBERO, achieves over 50% improvement in SimplerEnv, and attains 100% success on real-world Franka/YAM tasks with 1 hour of continuous autonomous operation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a9189b2fe3dd8aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finite Difference Flow Optimization for RL Post-Training of Text-to-Image Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12893](https://arxiv.org/abs/2603.12893)  
 **Code**: Yes (paper includes link to code)  
 **Area**: Diffusion Models  
-**Keywords**: RL Post-Training, Text-to-Image, Flow Matching, Finite Difference, Variance Reduction
+**Keywords**: RL Post-Training, Text-to-Image, Flow Matching, Finite Difference, Variance Reduction  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/](https://en.papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/)  
 
 ## TL;DR
 This paper proposes Finite Difference Flow Optimization (FDFO), an online RL variant. By sampling paired trajectories and shifting flow velocities towards those that generate superior images, FDFO optimizes diffusion/flow-matching T2I models. Treating the entire sampling process as a single action, FDFO achieves faster convergence, higher output quality, and better prompt alignment compared to existing RL post-training methods.

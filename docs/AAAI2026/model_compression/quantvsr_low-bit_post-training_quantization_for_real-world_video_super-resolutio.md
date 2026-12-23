@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3e0a6406140218a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/quantvsr_low-bit_post-training_quantization_for_real-world_video_super-resolutio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/quantvsr_low-bit_post-training_quantization_for_real-world_video_super-resolutio/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuantVSR: Low-Bit Post-Training Quantization for Real-World Video Super-Resolution
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04485](https://arxiv.org/abs/2508.04485)  
 **Code**: [https://github.com/bowenchai/QuantVSR](https://github.com/bowenchai/QuantVSR)  
 **Area**: Image Generation
-**Keywords**: Video Super-Resolution, Low-Bit Quantization, Post-Training Quantization, Diffusion Model Compression, Spatiotemporal Complexity
+**Keywords**: Video Super-Resolution, Low-Bit Quantization, Post-Training Quantization, Diffusion Model Compression, Spatiotemporal Complexity  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/quantvsr_low-bit_post-training_quantization_for_real-world_video_super-resolutio/](https://en.papernotes.org/AAAI2026/model_compression/quantvsr_low-bit_post-training_quantization_for_real-world_video_super-resolutio/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d0574012f14d0d1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Self-Supervised Learning via Representer Landmarks and Nyström Approximation
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.24467](https://arxiv.org/abs/2509.24467)  
 **Code**: TBD  
 **Area**: Interpretability / Self-Supervised Learning  
-**Keywords**: Self-Supervised Learning, Interpretability, Representer Theorem, eNTK, Nyström Approximation
+**Keywords**: Self-Supervised Learning, Interpretability, Representer Theorem, eNTK, Nyström Approximation  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/](https://en.papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/)  
 
 ## TL;DR
 KREPES utilizes eNTK to approximate arbitrary SSL models as kernel models, then leverages the Representer Theorem to express representations as kernel-weighted combinations of "landmark samples." By employing Nyström approximation and one-step GGN-Newton, it analytically solves the influence coefficients for non-convex objectives like SimCLR/BYOL/VICReg/Barlow Twins, enabling unsupervised auditing of SSL latent spaces at a scale of 1M+ samples.

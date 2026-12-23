@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9644209b19926e8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAR2Net: Learning Spatially Anchored Representations for Retrieval-Guided Cross-Stain Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_SAR2Net_Learning_Spatially_Anchored_Representations_for_Retrieval-Guided_Cross-Stain_Alignment_CVPR_2026_paper.html)  
 **Code**: https://github.com/Shentl/SAR2Net  
 **Area**: Medical Imaging  
-**Keywords**: Cross-stain alignment, Whole Slide Image (WSI), Pathological registration, Feature retrieval, Spatially anchored representations
+**Keywords**: Cross-stain alignment, Whole Slide Image (WSI), Pathological registration, Feature retrieval, Spatially anchored representations  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/](https://en.papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/)  
 
 ## TL;DR
 SAR2Net reformulates HE↔IHC Whole Slide Image (WSI) cross-stain alignment from "deformation transform estimation" to "region-level feature retrieval." By learning a "spatially anchored representation" for each point that depends only on coordinates and relative geometric encoding of anchors, it achieves robust region correspondence under severe tissue deformation and fragmentation without requiring any global coarse alignment. On a self-collected biopsy dataset, it improves mIoU from 0.691 (strongest baseline) to 0.899.

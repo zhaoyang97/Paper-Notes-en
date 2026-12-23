@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6699b2756e8fe8d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Weather: A Unified Multimodal Model for Weather Radar Understanding and Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3WnXsp72v6](https://openreview.net/forum?id=3WnXsp72v6)  
 **Code**: https://github.com/Zhouzone/OmniWeather  
 **Area**: Multimodal VLM  
-**Keywords**: Meteorological Foundation Model, Unified Generation and Understanding, Radar Nowcasting, Chain-of-Thought Reasoning, SEVIR
+**Keywords**: Meteorological Foundation Model, Unified Generation and Understanding, Radar Nowcasting, Chain-of-Thought Reasoning, SEVIR  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/](https://en.papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/)  
 
 ## TL;DR
 Omni-Weather is the first foundation model to unify "meteorological generation" (radar nowcasting, satellite-to-radar inversion) and "meteorological understanding" (diagnostic reports for radar images/sequences) within a single multimodal backbone. By employing a shared self-attention mechanism and modality-specific encoders, it expresses various tasks in a unified sequence-to-sequence format. Accompanied by a Chain-of-Thought (CoT) dataset for meteorological causal reasoning, the model enables generation tasks to "think while drawing," outperforming specialized SOTA models in both task categories and demonstrating that generation and understanding can mutually benefit each other.

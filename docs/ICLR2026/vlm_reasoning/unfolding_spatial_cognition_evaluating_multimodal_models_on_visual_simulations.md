@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2369587632ae4314
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unfolding Spatial Cognition: Evaluating Multimodal Models on Visual Simulations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fbGmSV6tUw](https://openreview.net/forum?id=fbGmSV6tUw)  
 **Area**: Multimodal VLM / Spatial Reasoning Evaluation  
-**Keywords**: Spatial Cognition, Visual Simulation, Multimodal Benchmark, Mental Rotation, MLLM
+**Keywords**: Spatial Cognition, Visual Simulation, Multimodal Benchmark, Mental Rotation, MLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/](https://en.papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/)  
 
 ## TL;DR
 The authors propose the STARE benchmark, which systematically evaluates Multimodal Large Language Models (MLLMs) using approximately 4,000 spatial problems requiring "multi-step visual simulation" (2D/3D transformations, cube folding, tangrams, viewpoint, and temporal reasoning). The study finds that while models perform near human levels on simple 2D transformations, their performance drops to near-random on tasks requiring step-by-step "mental imagery" such as folding or tangrams. Furthermore, models fail to consistently utilize intermediate visual steps—revealing a fundamental gap in current MLLMs regarding non-verbal, serialized visual simulation capabilities.

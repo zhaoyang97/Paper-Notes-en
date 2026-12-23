@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d37704491c1b09d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETAP: Event-based Tracking of Any Point
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00133](https://arxiv.org/abs/2412.00133)  
 **Code**: [https://github.com/tub-rip/ETAP](https://github.com/tub-rip/ETAP)  
 **Area**: Video Understanding  
-**Keywords**: Event-based Camera, Tracking Any Point, Contrastive Learning, Feature Alignment, Motion Robustness
+**Keywords**: Event-based Camera, Tracking Any Point, Contrastive Learning, Feature Alignment, Motion Robustness  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/](https://en.papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/)  
 
 ## TL;DR
 This paper proposes ETAP, the first tracking any point (TAP) approach designed purely for event-based cameras. It resolves the motion-dependency challenges inherent in event data via a novel feature-alignment contrastive loss. Trained on the newly constructed synthetic dataset EventKubric, ETAP significantly outperforms baseline methods, achieving a 136% improvement in the AJ metric across multiple benchmarks.

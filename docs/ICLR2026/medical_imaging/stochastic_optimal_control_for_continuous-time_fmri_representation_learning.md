@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2a908ee38ffc28df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Optimal Control for Continuous-Time fMRI Representation Learning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 2a908ee38ffc28df
 **Code**: Provided in supplementary materials; public repository TBD  
 **Area**: Medical Imaging / fMRI Representation Learning  
 **Keywords**: fMRI Representation Learning, Continuous-time Modeling, Stochastic Optimal Control, Self-supervised Learning, Brain Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/](https://en.papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/)  
 
 ## TL;DR
 BDO treats heterogeneous fMRI time series as continuous-time latent stochastic dynamical systems, utilizing stochastic optimal control to unify MAE reconstruction and JEPA latent variable prediction. This approach learns brain dynamic representations that are more robust to TR discrepancies and more computationally efficient across multiple datasets.

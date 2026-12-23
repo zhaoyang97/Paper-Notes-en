@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bcbc3a9ba3551ff3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sync from the Sea: Retrieving Alignable Videos from Large-Scale Datasets
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.01445](https://arxiv.org/abs/2409.01445)  
 **Code**: [Yes](https://daveishan.github.io/avr-webpage/)  
 **Area**: LLM Evaluation  
-**Keywords**: Video Alignment, Video Retrieval, Temporal Alignment, Dynamic Time Warping, Self-supervised Features
+**Keywords**: Video Alignment, Video Retrieval, Temporal Alignment, Dynamic Time Warping, Self-supervised Features  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/](https://en.papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/)  
 
 ## TL;DR
 

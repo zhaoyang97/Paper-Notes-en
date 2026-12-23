@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e7f52a6a25322d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/) for clean math rendering, diagrams, and cross-venue search.
+
 # Initialization is Half the Battle: Generating Diverse Images from a Guidance Potential Posterior
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2606.02453](https://arxiv.org/abs/2606.02453)  
 **Code**: https://github.com/South7X/divin (Available)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diversity Enhancement, Initial Noise, Langevin Dynamics, Mode Collapse, Guidance Potential
+**Keywords**: Diversity Enhancement, Initial Noise, Langevin Dynamics, Mode Collapse, Guidance Potential  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/](https://en.papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/)  
 
 ## TL;DR
 This paper views "initial noise" as a random variable to be sampled from a posterior defined by a conditional guidance potential. It proposes DivIn: a method using one-step Langevin dynamics to push standard Gaussian noise toward "low-potential, flat" regions. This significantly alleviates mode collapse in diffusion and flow matching models with almost no added inference overhead and is orthogonally compatible with existing trajectory-based diversity methods.

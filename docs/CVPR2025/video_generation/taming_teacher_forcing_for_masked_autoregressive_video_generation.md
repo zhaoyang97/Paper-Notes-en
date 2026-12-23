@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fe0c5e5df70f4917
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/taming_teacher_forcing_for_masked_autoregressive_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/taming_teacher_forcing_for_masked_autoregressive_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Teacher Forcing for Masked Autoregressive Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.12389](https://arxiv.org/abs/2501.12389)  
 **Code**: [Project Page](https://MAGI-Video-Generation.Github.Io)  
 **Area**: Video Understanding / Video Generation  
-**Keywords**: Video Generation, Autoregressive, Masked Modeling, Teacher Forcing, Exposure Bias
+**Keywords**: Video Generation, Autoregressive, Masked Modeling, Teacher Forcing, Exposure Bias  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/taming_teacher_forcing_for_masked_autoregressive_video_generation/](https://en.papernotes.org/CVPR2025/video_generation/taming_teacher_forcing_for_masked_autoregressive_video_generation/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ tags:
 content_hash: 8a2cf0d4c823e76e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/) for clean math rendering, diagrams, and cross-venue search.
+
 # XBridge: Entity-Grounded Latent Bridge for Heterogeneous LLM Communication
 
 **Conference**: NeurIPS2026  
@@ -21,6 +24,7 @@ content_hash: 8a2cf0d4c823e76e
 **Code**: [https://github.com/WooseongYang/XBridge](https://github.com/WooseongYang/XBridge)  
 **Area**: LLM Agent  
 **Keywords**: heterogeneous model communication, entity grounding, lexical anchor mapping, cross-attention, latent representation transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/](https://en.papernotes.org/NeurIPS2026/llm_agent/xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication/)  
 
 ## TL;DR
 

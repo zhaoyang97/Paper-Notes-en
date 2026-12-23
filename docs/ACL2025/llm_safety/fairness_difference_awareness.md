@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00e82ec2ba8c5f41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/fairness_difference_awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/fairness_difference_awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.01926](https://arxiv.org/abs/2502.01926)  
 **Code**: [GitHub](https://github.com/Angelina-Wang/difference_awareness)  
 **Area**: AI Fairness / LLM Evaluation  
-**Keywords**: Difference awareness, Fairness benchmark, Color-blindness, Debiasing, Context awareness
+**Keywords**: Difference awareness, Fairness benchmark, Color-blindness, Debiasing, Context awareness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/fairness_difference_awareness/](https://en.papernotes.org/ACL2025/llm_safety/fairness_difference_awareness/)  
 
 ## TL;DR
 

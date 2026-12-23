@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a220adf95fea153
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/orbit_--_open_recommendation_benchmark_for_reproducible_research_with_hidden_tes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/orbit_--_open_recommendation_benchmark_for_reproducible_research_with_hidden_tes/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORBIT -- Open Recommendation Benchmark for Reproducible Research with Hidden Tests
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26095](https://arxiv.org/abs/2510.26095)  
 **Code**: [Official Website](https://www.open-reco-bench.ai)  
 **Area**: AI Safety
-**Keywords**: Recommender Systems, Benchmark, Privacy-Preserving Dataset, Web Recommendation, LLM-based Recommendation
+**Keywords**: Recommender Systems, Benchmark, Privacy-Preserving Dataset, Web Recommendation, LLM-based Recommendation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/orbit_--_open_recommendation_benchmark_for_reproducible_research_with_hidden_tes/](https://en.papernotes.org/NeurIPS2025/llm_safety/orbit_--_open_recommendation_benchmark_for_reproducible_research_with_hidden_tes/)  
 
 ## TL;DR
 

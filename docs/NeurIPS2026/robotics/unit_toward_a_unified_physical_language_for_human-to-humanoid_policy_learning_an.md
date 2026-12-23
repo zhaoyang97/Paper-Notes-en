@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 7a82b94c3e10df2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 7a82b94c3e10df2a
 **Paper**: [https://arxiv.org/abs/2604.19734](https://arxiv.org/abs/2604.19734)  
 **Code**: [https://xpeng-robotics.github.io/unit/](https://xpeng-robotics.github.io/unit/)  
 **Area**: Others  
-**Keywords**: Embodied AI, Humanoid Robot, Latent Action Representation, Cross-Embodiment Transfer, World Model
+**Keywords**: Embodied AI, Humanoid Robot, Latent Action Representation, Cross-Embodiment Transfer, World Model  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/](https://en.papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/)  
 
 ## TL;DR
 UniT introduces a visually anchored, tri-branch cross-reconstruction latent action tokenizer that projects heterogeneous human and humanoid movements into a shared discrete physical intent space, powering state-of-the-art VLA policy generalization, zero-shot task transfer, and cross-embodiment world model control.

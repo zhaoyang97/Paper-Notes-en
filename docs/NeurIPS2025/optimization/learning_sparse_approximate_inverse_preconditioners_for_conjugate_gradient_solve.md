@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9726179f1950f729
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_sparse_approximate_inverse_preconditioners_for_conjugate_gradient_solve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_sparse_approximate_inverse_preconditioners_for_conjugate_gradient_solve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Sparse Approximate Inverse Preconditioners for Conjugate Gradient Solvers on GPUs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.27517](https://arxiv.org/abs/2510.27517)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: preconditioner, conjugate gradient method, graph neural network, GPU acceleration, sparse approximate inverse
+**Keywords**: preconditioner, conjugate gradient method, graph neural network, GPU acceleration, sparse approximate inverse  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_sparse_approximate_inverse_preconditioners_for_conjugate_gradient_solve/](https://en.papernotes.org/NeurIPS2025/optimization/learning_sparse_approximate_inverse_preconditioners_for_conjugate_gradient_solve/)  
 
 ## TL;DR
 

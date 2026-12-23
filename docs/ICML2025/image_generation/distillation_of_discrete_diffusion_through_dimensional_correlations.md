@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2931a5057632b80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/distillation_of_discrete_diffusion_through_dimensional_correlations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/distillation_of_discrete_diffusion_through_dimensional_correlations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distillation of Discrete Diffusion through Dimensional Correlations (Di4C)
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.08709](https://arxiv.org/abs/2410.08709)  
 **Code**: [sony/di4c](https://github.com/sony/di4c)  
 **Area**: Diffusion Models / Discrete Generative Models  
-**Keywords**: Discrete Diffusion Models, Knowledge Distillation, Dimensional Correlation, Mixture Models, Few-step Sampling
+**Keywords**: Discrete Diffusion Models, Knowledge Distillation, Dimensional Correlation, Mixture Models, Few-step Sampling  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/distillation_of_discrete_diffusion_through_dimensional_correlations/](https://en.papernotes.org/ICML2025/image_generation/distillation_of_discrete_diffusion_through_dimensional_correlations/)  
 
 ## TL;DR
 

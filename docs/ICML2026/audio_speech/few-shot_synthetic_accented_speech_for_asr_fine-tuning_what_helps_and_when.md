@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 52f2284e90e94c9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Synthetic Accented Speech for ASR Fine-Tuning: What Helps and When?
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 52f2284e90e94c9c
 **Code**: To be confirmed  
 **Area**: Speech Recognition / Synthetic Data / Data Augmentation  
 **Keywords**: Accented ASR, Synthetic Speech, Phoneme Perturbation, few-shot TTS, Real-Synthetic Mix  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/](https://en.papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/)  
 
 ## TL;DR
 Fine-tuning ASR with accented speech synthesized via few-shot TTS, the authors decompose the question of "why it works." They find that the gains primarily stem from **phoneme-level perturbation augmentation**—random phoneme replacement captures most of the benefits, while LLM-generated "target accent phoneme editing" or even oracle ground-truth phonemes/prosody offer only marginal improvements. Furthermore, while synthetic data significantly reduces training variance when real data is scarce, a fixed quota of synthetic data eventually dilutes real data; the real-to-synthetic ratio itself is the critical factor.

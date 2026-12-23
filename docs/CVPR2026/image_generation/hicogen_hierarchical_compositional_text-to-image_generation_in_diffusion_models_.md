@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6f702da480d3860a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/hicogen_hierarchical_compositional_text-to-image_generation_in_diffusion_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/hicogen_hierarchical_compositional_text-to-image_generation_in_diffusion_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiCoGen: Hierarchical Compositional Text-to-Image Generation in Diffusion Models via Reinforcement Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6f702da480d3860a
 **Code**: None (The paper states that the HiCoPrompt dataset will be open-sourced)  
 **Area**: Diffusion Models / Compositional Text-to-Image  
 **Keywords**: Compositional T2I, Chain of Synthesis, Diffusion RL, GRPO, Hierarchical Reward  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/hicogen_hierarchical_compositional_text-to-image_generation_in_diffusion_models_/](https://en.papernotes.org/CVPR2026/image_generation/hicogen_hierarchical_compositional_text-to-image_generation_in_diffusion_models_/)  
 
 ## TL;DR
 Addressing complex prompts with "multi-subject + hierarchical attributes," HiCoGen moves away from monolithic single-step generation. Instead, it utilizes an LLM to decompose prompts into minimal semantic units following a "Chain of Synthesis (CoS)," where each step generates a unit using previous images as visual context. Combined with Group Relative Policy Optimization (GRPO) featuring hierarchical rewards and a decaying stochasticity schedule, it significantly improves concept coverage (Acc$_{exist}$ 0.71) and compositional accuracy over existing T2I/subject-driven models.

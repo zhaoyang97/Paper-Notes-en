@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f75948cf99e7603e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/unsolvable_problem_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/unsolvable_problem_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsolvable Problem Detection: Evaluating Trustworthiness of Large Multimodal Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2403.20331](https://arxiv.org/abs/2403.20331)  
 **Code**: [https://github.com/AtsuMiyai/UPD](https://github.com/AtsuMiyai/UPD)  
 **Area**: Multimodal VLM  
-**Keywords**: unsolvable problem detection, trustworthiness, multimodal evaluation, answer refusal, MCQA
+**Keywords**: unsolvable problem detection, trustworthiness, multimodal evaluation, answer refusal, MCQA  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/unsolvable_problem_detection/](https://en.papernotes.org/ACL2025/multimodal_vlm/unsolvable_problem_detection/)  
 
 ## TL;DR
 

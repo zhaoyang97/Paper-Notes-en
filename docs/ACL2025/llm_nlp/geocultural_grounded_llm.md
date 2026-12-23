@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df42ea50a84e4491
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Geo-Culturally Grounded LLM Generations
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13497](https://arxiv.org/abs/2502.13497)  
 **Code**: None  
 **Area**: LLM / Cultural Consciousness and Fairness  
-**Keywords**: Cultural Awareness, RAG, Search Grounding, Stereotype, Multicultural LLMs
+**Keywords**: Cultural Awareness, RAG, Search Grounding, Stereotype, Multicultural LLMs  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/](https://en.papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/)  
 
 ## TL;DR
 

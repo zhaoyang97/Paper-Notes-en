@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a60f2d266bf3147e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RPG: A Repository Planning Graph for Unified and Scalable Codebase Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VAQq3Y8tIF](https://openreview.net/forum?id=VAQq3Y8tIF)  
 **Code**: https://github.com/microsoft/RPG-ZeroRepo  
 **Area**: Code Intelligence / Repository-level Code Generation / LLM Agent  
-**Keywords**: Repository-level code generation, planning graph, structured planning, ZeroRepo, test-driven development
+**Keywords**: Repository-level code generation, planning graph, structured planning, ZeroRepo, test-driven development  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/](https://en.papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/)  
 
 ## TL;DR
 This paper proposes the Repository Planning Graph (RPG), which encodes both "what features to build (proposal)" and "how to implement them (implementation)" into an explicit graph (nodes represent capabilities/files/functions, edges represent data flow and hierarchy). Based on this, the ZeroRepo framework is built, utilizing a three-stage process: "proposal-level mapping → implementation-level mapping → graph-guided code generation" to generate entire codebases from scratch. On the self-constructed RepoCraft benchmark, it achieves 81.5% coverage, a 69.7% pass rate, and an average of 36K lines of code, exceeding the strongest baseline (Claude Code) by 3.9× in scale.

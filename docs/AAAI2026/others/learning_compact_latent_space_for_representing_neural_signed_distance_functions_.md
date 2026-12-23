@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7429ef8f06e99f8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/learning_compact_latent_space_for_representing_neural_signed_distance_functions_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/learning_compact_latent_space_for_representing_neural_signed_distance_functions_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Compact Latent Space for Representing Neural Signed Distance Functions with High-fidelity Geometry Details
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14539](https://arxiv.org/abs/2511.14539)  
 **Code**: [GitHub](https://github.com/eoozbq/Compact-SDF)  
 **Area**: Other
-**Keywords**: Neural Signed Distance Function, Implicit Representation, Compact Latent Space, Volumetric Grid, Geometric Detail
+**Keywords**: Neural Signed Distance Function, Implicit Representation, Compact Latent Space, Volumetric Grid, Geometric Detail  
+**Web**: [https://en.papernotes.org/AAAI2026/others/learning_compact_latent_space_for_representing_neural_signed_distance_functions_/](https://en.papernotes.org/AAAI2026/others/learning_compact_latent_space_for_representing_neural_signed_distance_functions_/)  
 
 ## TL;DR
 

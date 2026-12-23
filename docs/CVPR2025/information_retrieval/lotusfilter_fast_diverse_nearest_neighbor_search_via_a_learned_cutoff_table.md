@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 343c1d0aef8e9962
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/) for clean math rendering, diagrams, and cross-venue search.
+
 # LotusFilter: Fast Diverse Nearest Neighbor Search via a Learned Cutoff Table
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.04790](https://arxiv.org/abs/2506.04790)  
 **Code**: [https://github.com/matsui528/lotf](https://github.com/matsui528/lotf)  
 **Area**: Vector Search / Diverse Search  
-**Keywords**: Diverse Nearest Neighbor Search, Cutoff Table, OrderedSet Data Structure, Hyperparameter Learning, RAG Retrieval Deduplication
+**Keywords**: Diverse Nearest Neighbor Search, Cutoff Table, OrderedSet Data Structure, Hyperparameter Learning, RAG Retrieval Deduplication  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/](https://en.papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/)  
 
 ## TL;DR
 This paper proposes LotusFilter, which constructs a cutoff table by precomputes neighbor relationships for each vector offline and performs diversity filtering using greedy set deletion during the online stage. This reduces the complexity of traditional diverse search from $O(DS^2)$ to $O(T+S+KL)$. The filtering process requires only 0.02 ms/query, utilizing only 1/40 of the memory compared to traditional methods.

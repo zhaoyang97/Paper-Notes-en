@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6bcce3d8dd65747
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/lotus_large-scale_machine_unlearning_with_a_taste_of_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/lotus_large-scale_machine_unlearning_with_a_taste_of_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoTUS: Large-Scale Machine Unlearning with a Taste of Uncertainty
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18314](https://arxiv.org/abs/2503.18314)  
 **Code**: [https://github.com/cspartalis/LoTUS](https://github.com/cspartalis/LoTUS)  
 **Area**: LLM Evaluation  
-**Keywords**: Machine Unlearning, Gumbel-Softmax, Dynamic Temperature, Large-Scale, Uncertainty
+**Keywords**: Machine Unlearning, Gumbel-Softmax, Dynamic Temperature, Large-Scale, Uncertainty  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/lotus_large-scale_machine_unlearning_with_a_taste_of_uncertainty/](https://en.papernotes.org/CVPR2025/llm_safety/lotus_large-scale_machine_unlearning_with_a_taste_of_uncertainty/)  
 
 ## TL;DR
 

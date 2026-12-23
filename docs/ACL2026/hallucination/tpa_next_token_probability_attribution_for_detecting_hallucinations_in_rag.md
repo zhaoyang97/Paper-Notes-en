@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f285d3f0b367bb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/tpa_next_token_probability_attribution_for_detecting_hallucinations_in_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/tpa_next_token_probability_attribution_for_detecting_hallucinations_in_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # TPA: Next Token Probability Attribution for Detecting Hallucinations in RAG
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.07515](https://arxiv.org/abs/2512.07515)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: RAG Hallucination Detection, Probability Attribution, Residual Flow Decomposition, POS Tagging, Attention Mechanism
+**Keywords**: RAG Hallucination Detection, Probability Attribution, Residual Flow Decomposition, POS Tagging, Attention Mechanism  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/tpa_next_token_probability_attribution_for_detecting_hallucinations_in_rag/](https://en.papernotes.org/ACL2026/hallucination/tpa_next_token_probability_attribution_for_detecting_hallucinations_in_rag/)  
 
 ## TL;DR
 

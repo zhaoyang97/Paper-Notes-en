@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 26c35e49edb0e924
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Cb794G8ZzP](https://openreview.net/forum?id=Cb794G8ZzP)  
 **Code**: [https://github.com/nubank/adamw4bit](https://github.com/nubank/adamw4bit)  
 **Area**: Optimization & Theory  
-**Keywords**: AdamW, optimizer-state quantization, preconditioner-space rounding, stochastic rounding, 4-bit quantization
+**Keywords**: AdamW, optimizer-state quantization, preconditioner-space rounding, stochastic rounding, 4-bit quantization  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/](https://en.papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/)  
 
 ## TL;DR
 This paper redesigns 4-bit AdamW optimizer-state quantization around the choice of rounding space—proposing zero-inclusive preconditioner-space stochastic rounding (ZIP-SR) and zero-excluding EDEN block calibration (ZE-EDEN), paired with NF4 first moments and targeted late-stage LM-head stochastic rounding—reducing TorchAO 4-bit AdamW's validation-loss gap to 32-bit AdamW by up to 70.1% across 130M–2.7B pretraining runs.

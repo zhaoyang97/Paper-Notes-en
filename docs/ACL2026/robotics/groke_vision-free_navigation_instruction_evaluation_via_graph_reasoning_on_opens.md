@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29eb43e1f26cbf7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/) for clean math rendering, diagrams, and cross-venue search.
+
 # GROKE: Vision-Free Navigation Instruction Evaluation via Graph Reasoning on OpenStreetMap
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.07375](https://arxiv.org/abs/2601.07375)  
 **Code**: https://anonymous.4open.science/r/groke (Anonymous)  
 **Area**: Robotics / VLN Instruction Evaluation  
-**Keywords**: Map2Seq, OpenStreetMap, LLM agent, graph reasoning, agent-as-judge
+**Keywords**: Map2Seq, OpenStreetMap, LLM agent, graph reasoning, agent-as-judge  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/](https://en.papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/)  
 
 ## TL;DR
 GROKE proposes evaluating navigation instructions **without any vision** by serializing OpenStreetMap (OSM) data into JSON and utilizing Gemini-3 Pro as a follower agent to execute instructions on the graph. Navigation metrics (Navigation Error / SR / SDTW) serve as proxies for instruction quality. Compared to heuristic baselines on Map2Seq, it reduces Navigation Error (NE) by 68.5%, and results show that NE is significantly correlated with human judgment of "instruction clarity" ($r = -0.31, p < 0.01$).

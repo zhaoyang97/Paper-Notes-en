@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 42e5f6dbbff5e655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-UCF: Unified Task-Conditioned LoRA Generation for Continual Learning in Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 42e5f6dbbff5e655
 **Code**: To be confirmed  
 **Area**: LLM Efficient Fine-tuning / Continual Learning  
 **Keywords**: LoRA, Continual Learning, Hypernetwork, Parameter-Efficient Fine-Tuning, Meta-learning, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/](https://en.papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/)  
 
 ## TL;DR
 The authors utilize a shared hypernetwork to instantly translate lightweight task embeddings into full-layer LoRA updates. By employing meta-contrastive and orthogonal objectives to push task embeddings toward near-orthogonality, they achieve continual learning without forgetting while maintaining constant memory (equivalent to the parameters of a single adapter).

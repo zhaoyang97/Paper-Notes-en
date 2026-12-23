@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9771d8316274bd79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dreamvideo-omni_omni-motion_controlled_multi-subject_video_customization_with_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dreamvideo-omni_omni-motion_controlled_multi-subject_video_customization_with_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamVideo-Omni: Omni-Motion Controlled Multi-Subject Video Customization with Latent Identity Reinforcement Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12257](https://arxiv.org/abs/2603.12257)  
 **Code**: [Project Homepage](https://dreamvideo-omni.github.io)  
 **Area**: Image Generation  
-**Keywords**: Multi-Subject Customization, Omni-Motion Control, Identity Preservation, Latent Reward Learning, Video DiT
+**Keywords**: Multi-Subject Customization, Omni-Motion Control, Identity Preservation, Latent Reward Learning, Video DiT  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dreamvideo-omni_omni-motion_controlled_multi-subject_video_customization_with_la/](https://en.papernotes.org/CVPR2025/image_generation/dreamvideo-omni_omni-motion_controlled_multi-subject_video_customization_with_la/)  
 
 ## TL;DR
 

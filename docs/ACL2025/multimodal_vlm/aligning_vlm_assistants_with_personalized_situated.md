@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd7bebd48dffa127
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning VLM Assistants with Personalized Situated Cognition
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00930](https://arxiv.org/abs/2506.00930)  
 **Code**: [https://github.com/NLPGM/PCogAlign](https://github.com/NLPGM/PCogAlign)  
 **Area**: Multimodal VLM  
-**Keywords**: personalized alignment, situated cognition, Role-Set, VLM assistant, reward model
+**Keywords**: personalized alignment, situated cognition, Role-Set, VLM assistant, reward model  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/](https://en.papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/)  
 
 ## TL;DR
 Based on the sociological concept of "Role-Set" to characterize user diversity, this paper proposes the PCogAlign framework. By utilizing a cognition-aware, action-oriented reward model to generate personalized responses for VLM assistants, the framework ensures that users with different roles receive advice tailored to their specific needs within the same visual scene.

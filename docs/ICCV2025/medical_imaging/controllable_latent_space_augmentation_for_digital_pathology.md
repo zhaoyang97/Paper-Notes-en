@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9c956c4df84ab9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Latent Space Augmentation for Digital Pathology
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.14588](https://arxiv.org/abs/2508.14588)  
 **Code**: [github.com/MICS-Lab/HistAug](https://github.com/MICS-Lab/HistAug)  
 **Area**: Medical Imaging / Digital Pathology
-**Keywords**: Data Augmentation, Latent Space, MIL, Digital Pathology, Foundation Models
+**Keywords**: Data Augmentation, Latent Space, MIL, Digital Pathology, Foundation Models  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/](https://en.papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/)  
 
 ## TL;DR
 

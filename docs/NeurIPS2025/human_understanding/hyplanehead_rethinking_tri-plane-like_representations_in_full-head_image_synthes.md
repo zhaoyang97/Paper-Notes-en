@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd9b73ccacb6b41c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/hyplanehead_rethinking_tri-plane-like_representations_in_full-head_image_synthes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/hyplanehead_rethinking_tri-plane-like_representations_in_full-head_image_synthes/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyPlaneHead: Rethinking Tri-plane-like Representations in Full-Head Image Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16748](https://arxiv.org/abs/2509.16748)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: 3D-aware GAN, tri-plane, full-head synthesis, feature entanglement, hybrid representation
+**Keywords**: 3D-aware GAN, tri-plane, full-head synthesis, feature entanglement, hybrid representation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/hyplanehead_rethinking_tri-plane-like_representations_in_full-head_image_synthes/](https://en.papernotes.org/NeurIPS2025/human_understanding/hyplanehead_rethinking_tri-plane-like_representations_in_full-head_image_synthes/)  
 
 ## TL;DR
 

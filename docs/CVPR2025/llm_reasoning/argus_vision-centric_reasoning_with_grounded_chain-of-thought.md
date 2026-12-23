@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff03f368ca6f3141
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_reasoning/argus_vision-centric_reasoning_with_grounded_chain-of-thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_reasoning/argus_vision-centric_reasoning_with_grounded_chain-of-thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # Argus: Vision-Centric Reasoning with Grounded Chain-of-Thought
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.23766](https://arxiv.org/abs/2505.23766)  
 **Code**: [https://yunzeman.github.io/argus/](https://yunzeman.github.io/argus/) (Project Page)  
 **Area**: LLM Reasoning  
-**Keywords**: Visual Chain-of-Thought, Visual Attention Grounding, Multimodal Reasoning, RoI Re-engagement, Mixture of Vision Experts
+**Keywords**: Visual Chain-of-Thought, Visual Attention Grounding, Multimodal Reasoning, RoI Re-engagement, Mixture of Vision Experts  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_reasoning/argus_vision-centric_reasoning_with_grounded_chain-of-thought/](https://en.papernotes.org/CVPR2025/llm_reasoning/argus_vision-centric_reasoning_with_grounded_chain-of-thought/)  
 
 ## TL;DR
 

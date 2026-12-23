@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 167c5cfc4cb12f6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution Matching Distillation without Fake Score Network
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.19256](https://arxiv.org/abs/2605.19256)  
 **OpenReview**: [https://openreview.net/forum?id=b7mPyu8rgW](https://openreview.net/forum?id=b7mPyu8rgW)  
 **Area**: Model Compression  
-**Keywords**: diffusion distillation, flow maps, distribution matching, fake velocity surrogate, tracker-free distillation
+**Keywords**: diffusion distillation, flow maps, distribution matching, fake velocity surrogate, tracker-free distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/](https://en.papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/)  
 
 ## TL;DR
 To address the severe memory and optimization overhead of auxiliary fake-score networks in Distribution Matching Distillation (DMD), FSF-DMD leverages the endpoint pseudo-velocity of flow-map generators as a direct analytical surrogate for fake velocity, achieving superior 2-step ImageNet synthesis with reduced training cost across both distillation and from-scratch settings.

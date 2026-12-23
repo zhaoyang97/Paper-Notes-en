@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ebd124b8666027eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallel-R1: Towards Parallel Thinking via Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wOmjeBN6hP](https://openreview.net/forum?id=wOmjeBN6hP)  
 **Code**: To be open-sourced (authors committed to release after cleaning)  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Parallel Thinking, Reinforcement Learning, Curriculum Training, Reward Design, Mathematical Reasoning
+**Keywords**: Parallel Thinking, Reinforcement Learning, Curriculum Training, Reward Design, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/)  
 
 ## TL;DR
 Parallel-R1 proposes the first framework to inject "parallel thinking" capabilities into real-world mathematical reasoning tasks via reinforcement learning (RL) rather than pure SFT. By employing a progressive curriculum—"cold-start data generation via simple task prompts → SFT for format learning → simple-task RL for format stabilization → difficult-task RL for performance enhancement"—the framework bypasses cold-start challenges. Combined with alternating rewards, it outperforms sequential RL baselines by an average of 8.4% on AIME/AMC/MATH. Furthermore, it identifies that parallel thinking acts as a "mid-training exploration scaffold," yielding Gains up to 42.9%.

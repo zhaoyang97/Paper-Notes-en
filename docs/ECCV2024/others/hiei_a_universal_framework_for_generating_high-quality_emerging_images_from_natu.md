@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 6a3f01d882ddd7cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiEI: A Universal Framework for Generating High-quality Emerging Images from Natural Images
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Emerging Images, Color Quantization, Perceptual Difficulty Control, CAPTCHA, Visual Stylization
+**Keywords**: Emerging Images, Color Quantization, Perceptual Difficulty Control, CAPTCHA, Visual Stylization  
+**Web**: [https://en.papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/](https://en.papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/)  
 
 ## TL;DR
 

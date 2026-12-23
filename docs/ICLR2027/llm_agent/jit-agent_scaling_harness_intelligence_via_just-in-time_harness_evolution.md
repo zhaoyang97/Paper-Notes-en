@@ -14,6 +14,9 @@ content_hash: da842bade1618222
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=K8auhusu7J](https://openreview.net/forum?id=K8auhusu7J)  
 **Code**: [https://github.com/bingreeky/JIT](https://github.com/bingreeky/JIT)  
 **Area**: LLM Agent  
-**Keywords**: Agent Harness, Just-in-Time Synthesis, Harness Intelligence, Online Evolution, Evo-GDPO
+**Keywords**: Agent Harness, Just-in-Time Synthesis, Harness Intelligence, Online Evolution, Evo-GDPO  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/](https://en.papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/)  
 
 ## TL;DR
 JIT-Agent introduces a dedicated meta-agent model trained over a fixed four-module executable protocol through customization, bounded repair, and Evo-GDPO to synthesize and evolve task-adaptive agent harnesses on the fly for frozen foundation models, improving GLM-5.2 by +7.7 and DeepSeek-V4-Flash by +8.8 across nine benchmarks while reducing API cost by 36.0% on average compared to mature fixed harnesses.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ef5569eaa7318dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # 2D-LFM: Lifting Foundation Model without 3D Supervision
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dabhi_2D-LFM_Lifting_Foundation_Model_without_3D_Supervision_CVPR_2026_paper.html)  
 **Code**: [2dlfm.github.io](https://2dlfm.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 2D-to-3D lifting, non-rigid structure recovery, positional encoding, foundation model, 3D-unsupervised
+**Keywords**: 2D-to-3D lifting, non-rigid structure recovery, positional encoding, foundation model, 3D-unsupervised  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/](https://en.papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/)  
 
 ## TL;DR
 By injecting "correspondence positional encodings" into **every layer** of a Transformer, this work trains the first cross-category 2D→3D lifting foundation model using only 2D keypoints (without any 3D ground truth). It outperforms large models like VGGT that rely on RGB depth in object-level geometry (Pascal3D+ 8.1mm vs. VGGT 89.4mm).

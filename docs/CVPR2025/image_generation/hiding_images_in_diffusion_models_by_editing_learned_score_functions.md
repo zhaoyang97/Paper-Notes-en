@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a323d3bf56c65caf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/hiding_images_in_diffusion_models_by_editing_learned_score_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/hiding_images_in_diffusion_models_by_editing_learned_score_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hiding Images in Diffusion Models by Editing Learned Score Functions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18459](https://arxiv.org/abs/2503.18459)  
 **Code**: [https://github.com/haoychen3/DMIH/](https://github.com/haoychen3/DMIH/)  
 **Area**: Diffusion Models  
-**Keywords**: Neural Steganography, Diffusion Models, Parameter-Efficient Fine-Tuning, Data Hiding, Score Function Editing
+**Keywords**: Neural Steganography, Diffusion Models, Parameter-Efficient Fine-Tuning, Data Hiding, Score Function Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/hiding_images_in_diffusion_models_by_editing_learned_score_functions/](https://en.papernotes.org/CVPR2025/image_generation/hiding_images_in_diffusion_models_by_editing_learned_score_functions/)  
 
 ## TL;DR
 

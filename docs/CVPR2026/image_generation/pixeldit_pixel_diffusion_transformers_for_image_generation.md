@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc8eaf50d0a9a4ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/pixeldit_pixel_diffusion_transformers_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/pixeldit_pixel_diffusion_transformers_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixelDiT: Pixel Diffusion Transformers for Image Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.20645](https://arxiv.org/abs/2511.20645)  
 **Code**: [https://github.com/](https://github.com/)  
 **Area**: Image Generation  
-**Keywords**: Pixel Diffusion, Dual-layer Transformer, End-to-end Generation, Pixel Modeling, Text-to-Image
+**Keywords**: Pixel Diffusion, Dual-layer Transformer, End-to-end Generation, Pixel Modeling, Text-to-Image  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/pixeldit_pixel_diffusion_transformers_for_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/pixeldit_pixel_diffusion_transformers_for_image_generation/)  
 
 ## TL;DR
 PixelDiT proposes a dual-layer pixel-space diffusion model based entirely on Transformers: a patch-level DiT captures global semantics and a pixel-level DiT refines texture details. Without a VAE, it achieves 1.61 FID on ImageNet and allows direct training of text-to-image models in 1024 resolution pixel space.

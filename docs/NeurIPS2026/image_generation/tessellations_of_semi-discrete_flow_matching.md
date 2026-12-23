@@ -17,12 +17,16 @@ tags:
 - Generative Modeling
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tessellations of Semi-Discrete Flow Matching
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07513](https://arxiv.org/abs/2605.07513)  
 **Area**: Image Generation  
-**Keywords**: Flow Matching, Semi-Discrete Optimal Transport, Tessellations, Laguerre Cells, Generative Modeling
+**Keywords**: Flow Matching, Semi-Discrete Optimal Transport, Tessellations, Laguerre Cells, Generative Modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/](https://en.papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/)  
 
 ## TL;DR
 With a standard Gaussian source, a uniform finite target, and independent coupling, exact semi-discrete flow matching yields open, simply connected assignment cells (homeomorphic to open balls if their inverse-flow centers lie inside them); a planar four-point counterexample shows that convexity, boundaries, boundedness, and adjacency can differ from quadratic-cost optimal transport, and that the terminal map can be non-monotone.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03dfb35093bf3e38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/autodebias_automated_framework_for_debiasing_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/autodebias_automated_framework_for_debiasing_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoDebias: An Automated Framework for Detecting and Mitigating Backdoor Biases in Text-to-Image Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.00445](https://arxiv.org/abs/2508.00445)  
 **Code**: None  
 **Area**: Text-to-Image Models / AI Safety  
-**Keywords**: Backdoor Biases, Text-to-Image, Bias Detection and Mitigation, CLIP-guided Alignment, VLM Detection
+**Keywords**: Backdoor Biases, Text-to-Image, Bias Detection and Mitigation, CLIP-guided Alignment, VLM Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/autodebias_automated_framework_for_debiasing_text-to-image_models/](https://en.papernotes.org/CVPR2026/llm_safety/autodebias_automated_framework_for_debiasing_text-to-image_models/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c7f0a8ad36f64f0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing but Not Believing: Probing the Disconnect Between Visual Attention and Answer Correctness in VLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c7f0a8ad36f64f0b
 **Code**: To be confirmed  
 **Area**: Multimodal VLM Interpretability / Visual Evidence Utilization  
 **Keywords**: VLM Interpretability, Visual Attention, Visual Evidence Augmentation, VQA, Test-time Intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans/](https://en.papernotes.org/ICLR2026/interpretability/seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans/)  
 
 ## TL;DR
 

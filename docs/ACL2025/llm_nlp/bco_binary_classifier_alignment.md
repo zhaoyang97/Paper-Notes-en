@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cbba5a96cc3823a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bco_binary_classifier_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bco_binary_classifier_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Binary Classifier Optimization for Large Language Model Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2404.04656](https://arxiv.org/abs/2404.04656)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: LLM alignment, binary feedback, DPO, binary classifier, reward shift
+**Keywords**: LLM alignment, binary feedback, DPO, binary classifier, reward shift  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bco_binary_classifier_alignment/](https://en.papernotes.org/ACL2025/llm_nlp/bco_binary_classifier_alignment/)  
 
 ## TL;DR
 Proposes Binary Classifier Optimization (BCO), mathematically proving that the binary cross-entropy (BCE) loss is an upper bound of the DPO loss. This theoretical link enables LLM alignment using only "thumbs-up/down" binary feedback instead of pairwise preference data. By introducing a novel reward shift technique to tighten the upper bound, BCO performs comparably to DPO on paired preference datasets and outperforms both DPO and KTO on real-world Likert-5 annotated data.

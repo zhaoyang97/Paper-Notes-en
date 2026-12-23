@@ -14,12 +14,16 @@ content_hash: 61336c12799b2156
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/cat-flow_curvature-adaptive_steps_for_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/cat-flow_curvature-adaptive_steps_for_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAT-Flow: Curvature-Adaptive sTeps for Flow Matching
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.01746](https://arxiv.org/abs/2609.01746)  
 **Area**: Image Generation  
 **Keywords**: Flow Matching, Adaptive Step Size, ODE Solver, Curvature-Aware Sampling, Text-to-Image Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/cat-flow_curvature-adaptive_steps_for_flow_matching/](https://en.papernotes.org/ICLR2027/image_generation/cat-flow_curvature-adaptive_steps_for_flow_matching/)  
 
 ## TL;DR
 By establishing a formal equivalence between straight-path Flow Matching and Euclidean gradient flow, CAT-Flow introduces two training-free, curvature-adaptive ODE step-size algorithms (CAT-OT and CAT-OV) that require zero additional neural function evaluations (NFEs) and reduce sampling steps by up to 40% across FLUX and SD-3.5 text-to-image models.

@@ -14,13 +14,17 @@ content_hash: 44a9ba88b4d54600
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/tapered_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/tapered_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tapered Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.23670](https://arxiv.org/abs/2606.23670)  
 **OpenReview**: [https://openreview.net/forum?id=6AW6w2aEoB](https://openreview.net/forum?id=6AW6w2aEoB)  
 **Area**: LLM Pretraining  
-**Keywords**: Tapered Language Models, Depth-Aware Capacity Allocation, MLP Width Scheduling, Residual Stream Analysis, Pretraining Architecture
+**Keywords**: Tapered Language Models, Depth-Aware Capacity Allocation, MLP Width Scheduling, Residual Stream Analysis, Pretraining Architecture  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/tapered_language_models/](https://en.papernotes.org/ICLR2027/llm_pretraining/tapered_language_models/)  
 
 ## TL;DR
 This paper introduces Tapered Language Models (TLMs), an architectural principle that monotonically tapers per-layer MLP intermediate width from wider early layers to narrower late layers via a cosine schedule under a fixed parameter and FLOP budget, consistently improving perplexity and commonsense reasoning across four LM architectures and three model scales.

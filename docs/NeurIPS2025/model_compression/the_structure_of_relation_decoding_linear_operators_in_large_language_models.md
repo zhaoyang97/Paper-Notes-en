@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a46066b810832efd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/the_structure_of_relation_decoding_linear_operators_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/the_structure_of_relation_decoding_linear_operators_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Structure of Relation Decoding Linear Operators in Large Language Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.26543](https://arxiv.org/abs/2510.26543)  
 **Code**: [GitHub](https://bit.ly/structure-of-relations)  
 **Area**: Model Compression
-**Keywords**: Linear relation decoding, tensor networks, knowledge compression, interpretability, semantic attributes
+**Keywords**: Linear relation decoding, tensor networks, knowledge compression, interpretability, semantic attributes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/the_structure_of_relation_decoding_linear_operators_in_large_language_models/](https://en.papernotes.org/NeurIPS2025/model_compression/the_structure_of_relation_decoding_linear_operators_in_large_language_models/)  
 
 ## TL;DR
 

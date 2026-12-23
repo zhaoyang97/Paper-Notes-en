@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02fb499b38b9647b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4Deform: Neural Surface Deformation for Robust Shape Interpolation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20208](https://arxiv.org/abs/2502.20208)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: neural implicit representation, shape interpolation, velocity field, level-set equation, deformation
+**Keywords**: neural implicit representation, shape interpolation, velocity field, level-set equation, deformation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/](https://en.papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/)  
 
 ## TL;DR
 This paper proposes the 4Deform framework, which achieves robust shape interpolation based on neural implicit representation and continuous velocity field learning. By linking the implicit field and the velocity field via a modified level-set equation, it achieves SOTA performance for the first time across scenarios involving noise, partial observations, topological changes, and non-isometric deformations, while supporting temporal super-resolution of real-world Kinect point cloud sequences.

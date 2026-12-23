@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 77f5f95f1adeb672
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/statistical_characteristic-guided_denoising_for_rapid_high-resolution_transmissi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/statistical_characteristic-guided_denoising_for_rapid_high-resolution_transmissi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical Characteristic-Guided Denoising for Rapid High-Resolution Transmission Electron Microscopy Imaging
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: 77f5f95f1adeb672
 **Authors**: Hesong Li, Ziqi Wu, Ruiwen Shao, Ying Fu
 **Code**: [HeasonLee/SCGN](https://github.com/HeasonLee/SCGN)  
 **Area**: Image Restoration  
-**Keywords**: HRTEM Denoising, Statistical Characteristic Guidance, Frequency Domain Denoising, Spatial Deviation Weighting, Noise Calibration
+**Keywords**: HRTEM Denoising, Statistical Characteristic Guidance, Frequency Domain Denoising, Spatial Deviation Weighting, Noise Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/statistical_characteristic-guided_denoising_for_rapid_high-resolution_transmissi/](https://en.papernotes.org/CVPR2026/image_restoration/statistical_characteristic-guided_denoising_for_rapid_high-resolution_transmissi/)  
 
 ## TL;DR
 

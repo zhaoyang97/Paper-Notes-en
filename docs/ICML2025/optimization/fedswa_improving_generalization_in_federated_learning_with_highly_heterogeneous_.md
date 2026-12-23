@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: eff6bcde1deb25f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/fedswa_improving_generalization_in_federated_learning_with_highly_heterogeneous_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/fedswa_improving_generalization_in_federated_learning_with_highly_heterogeneous_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedSWA: Improving Generalization in Federated Learning with Highly Heterogeneous Data via Momentum-Based Stochastic Controlled Weight Averaging
 
 **Conference**: ICML2025  
 **arXiv**: [2507.20016](https://arxiv.org/abs/2507.20016)  
 **Code**: [junkangLiu0/FedSWA](https://github.com/junkangLiu0/FedSWA)  
 **Area**: Optimization / Federated Learning  
-**Keywords**: Federated Learning, Generalization, Stochastic Weight Averaging, Data Heterogeneity, Variance Reduction, Loss Landscape Flatness
+**Keywords**: Federated Learning, Generalization, Stochastic Weight Averaging, Data Heterogeneity, Variance Reduction, Loss Landscape Flatness  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/fedswa_improving_generalization_in_federated_learning_with_highly_heterogeneous_/](https://en.papernotes.org/ICML2025/optimization/fedswa_improving_generalization_in_federated_learning_with_highly_heterogeneous_/)  
 
 ## TL;DR
 

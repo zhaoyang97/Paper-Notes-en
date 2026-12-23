@@ -12,12 +12,16 @@ tags:
 content_hash: 7fcad41ce3ef9b69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/) for clean math rendering, diagrams, and cross-venue search.
+
 # CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation
 
 **Conference**: AAAI 2027 (acceptance reported by the authors in arXiv v2; not verified against an official list)  
 **arXiv**: [2607.26789](https://arxiv.org/abs/2607.26789)  
 **Area**: Robotics  
 **Keywords**: mobile manipulation, vision-language-action models, action-conditioned world models, execution-time verification, suffix rewriting  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/](https://en.papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f9e358a806f3e7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldCache: Accelerating World Models for Free via Heterogeneous Token Caching
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 1f9e358a806f3e7a
 **Code**: https://github.com/FofGofx/WorldCache  
 **Area**: Video Generation / World Model Acceleration  
 **Keywords**: Diffusion World Models, Feature Caching, Heterogeneous Tokens, Adaptive Step Skipping, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/](https://en.papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/)  
 
 ## TL;DR
 WorldCache addresses the issue of non-uniform evolution of multimodal tokens (such as RGB and depth) in diffusion world models. By categorizing tokens into stable, linear, and chaotic types based on curvature and adaptively triggering full forward passes, it achieves up to 3.65x to 3.7x end-to-end acceleration on models like HunyuanVoyager and Aether, while substantially maintaining the quality of world generation and 3D reconstruction.

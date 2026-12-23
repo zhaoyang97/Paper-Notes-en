@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: adc9aceff0114b3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/fine-grained_spatiotemporal_grounding_on_egocentric_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/fine-grained_spatiotemporal_grounding_on_egocentric_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-grained Spatiotemporal Grounding on Egocentric Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00518](https://arxiv.org/abs/2508.00518)  
 **Code**: [https://github.com/LaVi-Lab/EgoMask](https://github.com/LaVi-Lab/EgoMask)  
 **Area**: Video Understanding
-**Keywords**: egocentric video, spatiotemporal grounding, pixel-level segmentation, benchmark, video understanding
+**Keywords**: egocentric video, spatiotemporal grounding, pixel-level segmentation, benchmark, video understanding  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/fine-grained_spatiotemporal_grounding_on_egocentric_videos/](https://en.papernotes.org/ICCV2025/video_understanding/fine-grained_spatiotemporal_grounding_on_egocentric_videos/)  
 
 ## TL;DR
 

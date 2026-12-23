@@ -14,6 +14,9 @@ content_hash: f169a2de3a955b34
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Gradients to Capabilities: Understanding Multi-Teacher On-Policy Distillation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=kqCLUujaMh](https://openreview.net/forum?id=kqCLUujaMh)  
 **Paper**: [arXiv](https://arxiv.org/abs/2610.02179) / [OpenReview PDF](https://openreview.net/pdf?id=kqCLUujaMh)  
 **Area**: Model Compression  
-**Keywords**: multi-teacher on-policy distillation, loss normalization, optimizer momentum, vocabulary truncation, parameter update analysis
+**Keywords**: multi-teacher on-policy distillation, loss normalization, optimizer momentum, vocabulary truncation, parameter update analysis  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/](https://en.papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/)  
 
 ## TL;DR
 This paper dissects the full chain from teacher supervision to student parameter updates and downstream capabilities in multi-teacher on-policy distillation (MOPD), revealing how loss averaging implicitly reweights responses, how Adam's first moment masks cross-teacher differences, how BF16 rounding creates an illusion of sparse updates, and why closer full-vocabulary gradient approximation does not consistently yield larger task gains.

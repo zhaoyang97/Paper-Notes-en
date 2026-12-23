@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30f64ed7e6d3cc00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/bridging_granularity_gaps_hierarchical_semantic_learning_for_cross-domain_few-sh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/bridging_granularity_gaps_hierarchical_semantic_learning_for_cross-domain_few-sh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Granularity Gaps: Hierarchical Semantic Learning for Cross-Domain Few-Shot Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12200](https://arxiv.org/abs/2511.12200)  
 **Code**: [Available](https://github.com/Sparkling-Water/HSLNet)  
 **Area**: Segmentation
-**Keywords**: Cross-domain few-shot segmentation, hierarchical semantic learning, style randomization, superpixel, prototype confidence
+**Keywords**: Cross-domain few-shot segmentation, hierarchical semantic learning, style randomization, superpixel, prototype confidence  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/bridging_granularity_gaps_hierarchical_semantic_learning_for_cross-domain_few-sh/](https://en.papernotes.org/AAAI2026/segmentation/bridging_granularity_gaps_hierarchical_semantic_learning_for_cross-domain_few-sh/)  
 
 ## TL;DR
 

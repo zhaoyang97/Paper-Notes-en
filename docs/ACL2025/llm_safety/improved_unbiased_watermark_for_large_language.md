@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c2e360ce89089adc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Unbiased Watermark for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11268](https://arxiv.org/abs/2502.11268)  
 **Code**: [https://github.com/RayRuiboChen/MCMark](https://github.com/RayRuiboChen/MCMark)  
 **Area**: AI Safety  
-**Keywords**: watermark, unbiased, LLM, MCmark, multi-channel, detectability
+**Keywords**: watermark, unbiased, LLM, MCmark, multi-channel, detectability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/](https://en.papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/)  
 
 ## TL;DR
 This paper proposes MCmark, a family of multi-channel unbiased watermarking algorithms. By dividing the vocabulary into $l$ segments and boosting token probabilities within the selected segment to embed statistical signals, MCmark preserves the original output distribution of the LLM while improving detectability by over 10% compared to existing unbiased watermarks.

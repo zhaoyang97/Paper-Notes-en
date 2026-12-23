@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f902d63048c1d935
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical and Computational Guarantees of Kernel Max-Sliced Wasserstein Distances
 
 **Conference**: ICML2025  
 **arXiv**: [2405.15441](https://arxiv.org/abs/2405.15441)  
 **Code**: Not released  
 **Area**: Optimization / Optimal Transport  
-**Keywords**: Wasserstein Distance, Kernel Methods, Semidefinite Relaxation, Sample Complexity, Non-parametric Hypothesis Testing, Curse of Dimensionality
+**Keywords**: Wasserstein Distance, Kernel Methods, Semidefinite Relaxation, Sample Complexity, Non-parametric Hypothesis Testing, Curse of Dimensionality  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/](https://en.papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/)  
 
 ## TL;DR
 

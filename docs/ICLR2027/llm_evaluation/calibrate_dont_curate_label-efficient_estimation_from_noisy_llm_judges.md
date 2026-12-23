@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: af6130f0dc204a4b
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrate, Don't Curate: Label-Efficient Estimation from Noisy LLM Judges
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.09702](https://arxiv.org/abs/2605.09702)  
 **OpenReview**: [https://openreview.net/forum?id=FLA6ijL5BE](https://openreview.net/forum?id=FLA6ijL5BE)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-as-a-Judge, Probability Calibration, Multi-Judge Aggregation, Beta Calibration, Conformal Prediction
+**Keywords**: LLM-as-a-Judge, Probability Calibration, Multi-Judge Aggregation, Beta Calibration, Conformal Prediction  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges/](https://en.papernotes.org/ICLR2027/llm_evaluation/calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges/)  
 
 ## TL;DR
 In labeled pairwise evaluation with multiple LLM or reward-model judges, aggregating the full judge panel and applying regularized beta calibration consistently beats accuracy-ranked top-k pruning—halving negative log-likelihood (NLL) on RewardBench 2 from 0.013 (Top-5) to 0.006—backed by oracle monotonicity, a Calibrated Jury Theorem, and calibration-set scope diagnostics.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9c6c8aea649fc29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuoGPT: Training-free Dual Sparsity through Activation-aware Pruning in LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.20194](https://arxiv.org/abs/2506.20194)  
 **Code**: [GitHub](https://github.com/) (mentioned in the paper)  
 **Area**: LLM Inference Efficiency / Model Compression
-**Keywords**: Dual Sparsity, Activation Sparsity, Unstructured Pruning, OBC Framework, LLM Acceleration
+**Keywords**: Dual Sparsity, Activation Sparsity, Unstructured Pruning, OBC Framework, LLM Acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/](https://en.papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/)  
 
 ## TL;DR
 This paper proposes DuoGPT, a dual-sparse framework that reinterprets activation sparsity as dynamic structured weight sparsity and combines it with unstructured weight pruning. By extending the OBC framework with activation-aware calibration and a dense-model output residual correction term, DuoGPT achieves significant speedup and memory savings during the LLM decoding phase without any retraining.

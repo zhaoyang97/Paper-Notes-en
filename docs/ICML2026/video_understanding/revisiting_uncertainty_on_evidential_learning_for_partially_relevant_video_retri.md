@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27e27b5fdbb83516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Uncertainty: On Evidential Learning for Partially Relevant Video Retrieval
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.06083](https://arxiv.org/abs/2605.06083)  
 **Code**: https://github.com/ICML26-Holmes (Available)  
 **Area**: Video Understanding / Cross-modal Retrieval / Uncertainty Modeling  
-**Keywords**: PRVR, Evidential Learning, Dirichlet Distribution, Optimal Transport, Query Ambiguity
+**Keywords**: PRVR, Evidential Learning, Dirichlet Distribution, Optimal Transport, Query Ambiguity  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/](https://en.papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/)  
 
 ## TL;DR
 To address query ambiguity and temporal sparse supervision caused by "short queries vs. long videos" in Partially Relevant Video Retrieval (PRVR), this paper proposes Holmes, a hierarchical evidential learning framework based on the Dirichlet distribution. It distinguishes precise, polysemous, and under-determined queries using a three-fold principle at the inter-video level for adaptive label calibration, and achieves dense alignment at the intra-video level via flexible optimal transport with a dustbin. Holmes achieves SOTA on ActivityNet, Charades, and TVR datasets.

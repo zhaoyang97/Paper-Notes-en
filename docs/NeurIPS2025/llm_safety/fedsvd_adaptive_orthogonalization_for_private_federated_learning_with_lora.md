@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4368887ed3100d34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedSVD: Adaptive Orthogonalization for Private Federated Learning with LoRA
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12805](https://arxiv.org/abs/2505.12805)  
 **Code**: [GitHub](https://github.com/seanie12/fed-svd)  
 **Area**: AI Safety
-**Keywords**: Federated Learning, Differential Privacy, LoRA, SVD, Noise Amplification
+**Keywords**: Federated Learning, Differential Privacy, LoRA, SVD, Noise Amplification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/](https://en.papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/)  
 
 ## TL;DR
 FedSVD proposes globally reparameterizing LoRA matrices via SVD, updating the $A$ matrix each communication round using the right singular vectors of the aggregated $BA$ product. This approach avoids the quadratic noise amplification under DP-SGD while preserving the adaptive capacity of $A$, consistently outperforming fixed-$A$ baselines across multiple NLU benchmarks.

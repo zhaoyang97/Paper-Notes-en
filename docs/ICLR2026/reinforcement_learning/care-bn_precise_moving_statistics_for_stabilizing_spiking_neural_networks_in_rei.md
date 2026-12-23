@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5a421534c165fc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/care-bn_precise_moving_statistics_for_stabilizing_spiking_neural_networks_in_rei/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/care-bn_precise_moving_statistics_for_stabilizing_spiking_neural_networks_in_rei/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaRe-BN: Precise Moving Statistics for Stabilizing Spiking Neural Networks in Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AaZVrbElhC](https://openreview.net/forum?id=AaZVrbElhC)  
 **Code**: https://github.com/xuzijie32/CaRe-BN  
 **Area**: Reinforcement Learning / Spiking Neural Networks / Batch Normalization  
-**Keywords**: Spiking Neural Networks, Online Reinforcement Learning, Batch Normalization, Moving Statistics, Confidence-aware Adaptation
+**Keywords**: Spiking Neural Networks, Online Reinforcement Learning, Batch Normalization, Moving Statistics, Confidence-aware Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/care-bn_precise_moving_statistics_for_stabilizing_spiking_neural_networks_in_rei/](https://en.papernotes.org/ICLR2026/reinforcement_learning/care-bn_precise_moving_statistics_for_stabilizing_spiking_neural_networks_in_rei/)  
 
 ## TL;DR
 To address the training instability in Spiking Neural Networks (SNNs) caused by inaccurate Batch Normalization (BN) moving statistics in online Reinforcement Learning (RL), this paper proposes CaRe-BN. The method utilizes "Confidence-aware Adaptation" (Kalman-style weighting) for real-time, low-variance estimation of BN statistics, and "Periodic Recalibration" (resampling large batches from the replay buffer) for bias correction. This improves SNN agent performance on Atari/MuJoCo by up to 22.6%, even surpassing corresponding ANNs by 5.9%, with zero additional inference overhead.

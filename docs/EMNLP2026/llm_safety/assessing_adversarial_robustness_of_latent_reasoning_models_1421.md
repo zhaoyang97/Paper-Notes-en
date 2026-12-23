@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 6596ab23b64d4d92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/) for clean math rendering, diagrams, and cross-venue search.
+
 # Assessing Adversarial Robustness of Latent Reasoning Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1421/)  
 **Code**: [https://github.com/PKU-ML/latent-reasoning-model-assessment](https://github.com/PKU-ML/latent-reasoning-model-assessment)  
 **Area**: LLM Safety  
-**Keywords**: Latent Reasoning Models, Adversarial Robustness, White-box Attacks, Black-box Perturbations, Cross-modal Analysis
+**Keywords**: Latent Reasoning Models, Adversarial Robustness, White-box Attacks, Black-box Perturbations, Cross-modal Analysis  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/](https://en.papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/)  
 
 ## TL;DR
 This work provides the first systematic adversarial robustness assessment of latent reasoning models across textual and vision-language domains, finding that implicit reasoners degrade substantially more than explicit CoT baselines, plagued by brittle latent representations in text and complete functional redundancy of latent tokens in multimodal models.

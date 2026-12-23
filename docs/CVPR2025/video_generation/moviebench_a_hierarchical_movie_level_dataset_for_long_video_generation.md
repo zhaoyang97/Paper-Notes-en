@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a683bde5f52b2398
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15262](https://arxiv.org/abs/2411.15262)  
 **Code**: [https://github.com/showlab/MovieBench](https://github.com/showlab/MovieBench)  
 **Area**: Video Generation  
-**Keywords**: Long Video Generation, Movie-level Dataset, Hierarchical Annotation, Character Consistency, Multi-scene Narrative
+**Keywords**: Long Video Generation, Movie-level Dataset, Hierarchical Annotation, Character Consistency, Multi-scene Narrative  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/](https://en.papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/)  
 
 ## TL;DR
 This paper introduces MovieBench, the first hierarchical dataset designed for movie-level long video generation. It provides a three-level annotation structure (movie-scene-shot) that includes character portraits, subtitles, and audio. Based on this, four benchmark tasks are defined (text-to-keyframe, identity-customized long video, keyframe-conditioned video, and audio-driven speaking head generation), which reveal significant challenges for existing models in multi-scene narrative consistency.

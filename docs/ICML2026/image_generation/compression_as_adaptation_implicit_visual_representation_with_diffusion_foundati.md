@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b181d6888d172d74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compression as Adaptation: Implicit Visual Representation with Diffusion Foundation Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b181d6888d172d74
 **Code**: Available (Official)  
 **Area**: Image Generation/Visual Compression  
 **Keywords**: Implicit Representation, Diffusion Models, Visual Compression, LoRA, Inference-time Scaling  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/](https://en.papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/)  
 
 ## TL;DR
 Visual signals are encoded as Low-Rank Adaptation (LoRA) parameters on a frozen diffusion foundation model and compressed into a single compact vector via hash mapping. This achieves high perceptual quality video compression at extremely low bitrates while supporting inference-time scaling and generative editing.

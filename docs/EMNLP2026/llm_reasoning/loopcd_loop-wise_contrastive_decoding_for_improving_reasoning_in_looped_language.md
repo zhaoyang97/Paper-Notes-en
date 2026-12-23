@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: 09731e07960663d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoopCD: Loop-wise Contrastive Decoding for Improving Reasoning in Looped Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1367/)  
 **Area**: LLM Reasoning  
 **Keywords**: Looped Language Models, Contrastive Decoding, Latent Reasoning, Hard Tokens, Training-Free Inference Optimization  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/](https://en.papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/)  
 
 ## TL;DR
 LoopCD addresses the non-monotonic loop instability and early overconfidence of Looped Language Models (LoopLMs) through a training-free loop-wise contrastive decoding objective that penalizes premature intermediate distributions against the final refined distribution, delivering substantial reasoning gains across math, code, and QA benchmarks with virtually zero extra overhead.

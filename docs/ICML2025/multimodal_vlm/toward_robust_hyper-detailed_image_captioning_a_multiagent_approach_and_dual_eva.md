@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09796e6a694aacce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/toward_robust_hyper-detailed_image_captioning_a_multiagent_approach_and_dual_eva/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/toward_robust_hyper-detailed_image_captioning_a_multiagent_approach_and_dual_eva/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Robust Hyper-Detailed Image Captioning: A Multiagent Approach and Dual Evaluation Metrics for Factuality and Coverage
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.15484](https://arxiv.org/abs/2412.15484)  
 **Code**: [github.com/adobe-research/CapMAS](https://github.com/adobe-research/CapMAS)  
 **Area**: Multimodal VLM  
-**Keywords**: Hyper-Detailed Captioning, Hallucination, Multiagent System, Factuality, Coverage Evaluation
+**Keywords**: Hyper-Detailed Captioning, Hallucination, Multiagent System, Factuality, Coverage Evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/toward_robust_hyper-detailed_image_captioning_a_multiagent_approach_and_dual_eva/](https://en.papernotes.org/ICML2025/multimodal_vlm/toward_robust_hyper-detailed_image_captioning_a_multiagent_approach_and_dual_eva/)  
 
 ## TL;DR
 

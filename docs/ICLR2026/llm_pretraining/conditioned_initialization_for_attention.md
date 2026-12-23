@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 988172da6d394756
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditioned Initialization for Attention
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cKNOCYPo2W](https://openreview.net/forum?id=cKNOCYPo2W)  
 **Code**: TBD  
 **Area**: Optimization / Initialization / Transformer  
-**Keywords**: Attention initialization, condition number, Jacobian, semi-orthogonal matrix, optimization stability
+**Keywords**: Attention initialization, condition number, Jacobian, semi-orthogonal matrix, optimization stability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/](https://en.papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/)  
 
 ## TL;DR
 This paper theoretically attributes the optimization stability of attention layers to the condition number of their Jacobian. It proposes "Conditioned Initialization"—initializing the value matrix as a rectangular identity matrix and the query/key matrices as semi-orthogonal matrices (both having a condition number of 1). This tightens the upper bound of the Jacobian condition number at the start of training, consistently accelerating convergence (by 20–30%) and improving generalization across various Transformer tasks including image classification, detection/segmentation, language modeling, and long sequences.

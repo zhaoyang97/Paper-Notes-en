@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64803408eca43212
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreaking? One Step Is Enough!
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12621](https://arxiv.org/abs/2412.12621)  
 **Code**: None  
 **Area**: Alignment RLHF  
-**Keywords**: Jailbreak Attack, LLM Safety, Reverse Embedded Defense, In-Context Learning, Cross-Model Attack
+**Keywords**: Jailbreak Attack, LLM Safety, Reverse Embedded Defense, In-Context Learning, Cross-Model Attack  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/](https://en.papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/)  
 
 ## TL;DR
 This paper proposes the Reverse Embedded Defense Attack (REDA) method, which disguises the attack intent as a task for "defending" harmful content. By integrating a reversed attack perspective, example-guided in-context learning (ICL) prompts, and query intent mitigation, REDA achieves a highly successful, single-step, and cross-model transferable jailbreak attack.

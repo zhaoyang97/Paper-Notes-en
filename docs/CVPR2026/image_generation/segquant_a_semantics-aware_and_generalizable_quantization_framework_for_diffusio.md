@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a26738cc8a4f31ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/segquant_a_semantics-aware_and_generalizable_quantization_framework_for_diffusio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/segquant_a_semantics-aware_and_generalizable_quantization_framework_for_diffusio/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegQuant: A Semantics-Aware and Generalizable Quantization Framework for Diffusion Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2507.14811](https://arxiv.org/abs/2507.14811)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Diffusion Model Quantization, Post-Training Quantization, Semantics-Aware Segmentation, Polarity-Preserving, Deployment-Friendly
+**Keywords**: Diffusion Model Quantization, Post-Training Quantization, Semantics-Aware Segmentation, Polarity-Preserving, Deployment-Friendly  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/segquant_a_semantics-aware_and_generalizable_quantization_framework_for_diffusio/](https://en.papernotes.org/CVPR2026/image_generation/segquant_a_semantics-aware_and_generalizable_quantization_framework_for_diffusio/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50cc1dc922c103ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/codial_interpretable_task-oriented_dialogue_systems_through_dialogue_flow_alignm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/codial_interpretable_task-oriented_dialogue_systems_through_dialogue_flow_alignm/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoDial: Interpretable Task-Oriented Dialogue Systems Through Dialogue Flow Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.02264](https://arxiv.org/abs/2506.02264)  
 **Code**: [https://github.com/radinshayanfar/CoDial](https://github.com/radinshayanfar/CoDial)  
 **Area**: LLM (Other)  
-**Keywords**: Task-Oriented Dialogue, LLM Guardrails, Interpretability, Dialogue Flow Alignment, Zero-shot Generalization
+**Keywords**: Task-Oriented Dialogue, LLM Guardrails, Interpretability, Dialogue Flow Alignment, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/codial_interpretable_task-oriented_dialogue_systems_through_dialogue_flow_alignm/](https://en.papernotes.org/ACL2026/llm_nlp/codial_interpretable_task-oriented_dialogue_systems_through_dialogue_flow_alignm/)  
 
 ## TL;DR
 

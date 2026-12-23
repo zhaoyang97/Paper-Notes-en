@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 7d6c8b3a1e4f5092
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quest: Training Frontier Deep Research Agents with Fully Synthetic Tasks
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 7d6c8b3a1e4f5092
 **OpenReview**: [https://openreview.net/forum?id=eKFW4EIOJx](https://openreview.net/forum?id=eKFW4EIOJx)  
 **Code**: [https://github.com/OSU-NLP-Group/Quest](https://github.com/OSU-NLP-Group/Quest)  
 **Area**: LLM Agent  
-**Keywords**: deep research agent, synthetic tasks, rubric tree, context management, reinforcement learning
+**Keywords**: deep research agent, synthetic tasks, rubric tree, context management, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/](https://en.papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/)  
 
 ## TL;DR
 Quest presents a fully open, reproducible recipe for frontier deep research agents that leverages only 8K fully synthetic rubric-tree tasks, structured three-bucket context condensation, and a three-stage training pipeline (MT+SFT+RL), matching or outperforming proprietary deep research agents across eight diverse benchmarks.

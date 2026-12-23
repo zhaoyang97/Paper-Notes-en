@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a05f2c3d96b713a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gemstones: A Model Suite for Multi-Faceted Scaling Laws
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.06857](https://arxiv.org/abs/2502.06857)  
 **Code**: [GitHub](https://github.com/mcleish7/gemstone-scaling-laws)  
 **Area**: Scaling Laws / Model Architecture
-**Keywords**: scaling laws, width-depth ratio, compute-optimality, model design, convex hull fitting
+**Keywords**: scaling laws, width-depth ratio, compute-optimality, model design, convex hull fitting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/)  
 
 ## TL;DR
 

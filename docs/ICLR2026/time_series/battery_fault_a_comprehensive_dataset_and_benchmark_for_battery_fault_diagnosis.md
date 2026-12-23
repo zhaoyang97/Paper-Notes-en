@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ae31fa5ac2c319a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Battery Fault: A Comprehensive Dataset and Benchmark for Battery Fault Diagnosis
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ae31fa5ac2c319a3
 **Code**: [https://github.com/CH-BatteryGen/dataset-warehouse](https://github.com/CH-BatteryGen/dataset-warehouse)  
 **Area**: Time Series / Datasets and Benchmarks / Battery Fault Diagnosis  
 **Keywords**: Battery Fault Diagnosis, Time Series, Generative Data Augmentation, Electric Vehicles, LFP/NCM, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/](https://en.papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/)  
 
 ## TL;DR
 This paper constructs CH-BatteryGen, the first battery system fault diagnosis dataset for electric vehicles (EVs) under real-world operating conditions. By combining "real vehicle data + mechanism-constrained generation models," it balances authenticity and scale, covering 1000 vehicles, two mainstream chemical systems, four fault labels, and three severity levels, accompanied by two benchmark tasks: fault classification and fault grading.

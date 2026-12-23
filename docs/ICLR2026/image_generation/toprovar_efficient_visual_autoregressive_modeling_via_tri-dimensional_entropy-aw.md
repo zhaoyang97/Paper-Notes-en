@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: cb8b8a58fbdc0634
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/toprovar_efficient_visual_autoregressive_modeling_via_tri-dimensional_entropy-aw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/toprovar_efficient_visual_autoregressive_modeling_via_tri-dimensional_entropy-aw/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToProVAR: Efficient Visual Autoregressive Modeling via Tri-Dimensional Entropy-Aware Semantic Analysis and Sparsity Optimization
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: cb8b8a58fbdc0634
 - **Code**: Coming soon
 - **Area**: Others
 - **Keywords**: VAR, attention entropy, token pruning, model acceleration, tri-dimensional sparsity optimization
+- **Web**: [https://en.papernotes.org/ICLR2026/image_generation/toprovar_efficient_visual_autoregressive_modeling_via_tri-dimensional_entropy-aw/](https://en.papernotes.org/ICLR2026/image_generation/toprovar_efficient_visual_autoregressive_modeling_via_tri-dimensional_entropy-aw/)
 
 ## TL;DR
 

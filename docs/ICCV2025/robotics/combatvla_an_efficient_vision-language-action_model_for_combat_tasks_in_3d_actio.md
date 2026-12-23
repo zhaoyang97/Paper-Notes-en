@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6557730e41aa14cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/combatvla_an_efficient_vision-language-action_model_for_combat_tasks_in_3d_actio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/combatvla_an_efficient_vision-language-action_model_for_combat_tasks_in_3d_actio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CombatVLA: An Efficient Vision-Language-Action Model for Combat Tasks in 3D Action Role-Playing Games
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.09527](https://arxiv.org/abs/2503.09527)  
 **Code**: [https://combatvla.github.io/](https://combatvla.github.io/)  
 **Area**: Robotics
-**Keywords**: Vision-Language-Action, 3D Games, Real-Time Decision Making, Action-of-Thought, Efficient Inference
+**Keywords**: Vision-Language-Action, 3D Games, Real-Time Decision Making, Action-of-Thought, Efficient Inference  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/combatvla_an_efficient_vision-language-action_model_for_combat_tasks_in_3d_actio/](https://en.papernotes.org/ICCV2025/robotics/combatvla_an_efficient_vision-language-action_model_for_combat_tasks_in_3d_actio/)  
 
 ## TL;DR
 

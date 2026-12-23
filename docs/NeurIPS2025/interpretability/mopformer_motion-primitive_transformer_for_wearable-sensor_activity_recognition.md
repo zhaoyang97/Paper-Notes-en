@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b35e3f28c95f30d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/mopformer_motion-primitive_transformer_for_wearable-sensor_activity_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/mopformer_motion-primitive_transformer_for_wearable-sensor_activity_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoPFormer: Motion-Primitive Transformer for Wearable-Sensor Activity Recognition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20744](https://arxiv.org/abs/2505.20744)  
 **Code**: Available  
 **Area**: Interpretability
-**Keywords**: Motion Primitives, Transformer, Wearable Sensors, Activity Recognition, Temporal Decomposition
+**Keywords**: Motion Primitives, Transformer, Wearable Sensors, Activity Recognition, Temporal Decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/mopformer_motion-primitive_transformer_for_wearable-sensor_activity_recognition/](https://en.papernotes.org/NeurIPS2025/interpretability/mopformer_motion-primitive_transformer_for_wearable-sensor_activity_recognition/)  
 
 ## TL;DR
 

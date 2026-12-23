@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 16f4f503d02b989b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/a_case_study_of_cross-lingual_zero-shot_generalization_for_classical_languages_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/a_case_study_of_cross-lingual_zero-shot_generalization_for_classical_languages_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Case Study of Cross-Lingual Zero-Shot Generalization for Classical Languages in LLMs
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: 16f4f503d02b989b
 **Code**: [GitHub](https://github.com/mahesh-ak/SktQA)  
 **Institution**: University of Tübingen, University of Lyon 1, Indian Institute of Technology Kanpur  
 **Area**: NLP / Multilingual & Machine Translation / Cross-Lingual Generalization  
-**Keywords**: Cross-Lingual Generalization, Classical Languages, Sanskrit, Zero-Shot, RAG, NER
+**Keywords**: Cross-Lingual Generalization, Classical Languages, Sanskrit, Zero-Shot, RAG, NER  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/a_case_study_of_cross-lingual_zero-shot_generalization_for_classical_languages_i/](https://en.papernotes.org/ACL2025/multilingual_mt/a_case_study_of_cross-lingual_zero-shot_generalization_for_classical_languages_i/)  
 
 ## TL;DR
 

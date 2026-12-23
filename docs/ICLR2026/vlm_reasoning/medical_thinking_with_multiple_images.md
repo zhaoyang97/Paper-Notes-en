@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 36fe4932a6b8874c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Medical Thinking with Multiple Images
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 36fe4932a6b8874c
 **Dataset**: [https://huggingface.co/datasets/bio-nlp-umass/MedThinkVQA](https://huggingface.co/datasets/bio-nlp-umass/MedThinkVQA)  
 **Area**: Multimodal Reasoning / Medical VLM / Benchmark  
 **Keywords**: Multi-image diagnostic reasoning, think-with-images, medical VQA, cross-view evidence fusion, beyond-accuracy evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/](https://en.papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/)  
 
 ## TL;DR
 This paper introduces MedThinkVQA—the first expert-annotated multi-image medical diagnostic reasoning benchmark, averaging 6.62 images per case. Through a three-step "Think-with-Images" supervision and beyond-accuracy step-level evaluation, it reveals that the true bottleneck for current top-tier multimodal large models is not the length of the reasoning chain, but the ability to "extract-align-compose" visual evidence across multiple views.

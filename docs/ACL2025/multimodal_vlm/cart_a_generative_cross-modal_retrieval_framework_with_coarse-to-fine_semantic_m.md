@@ -11,6 +11,10 @@ tags:
 date: 2026-05-08
 content_hash: 3da5480c3c04234b
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # CART: A Generative Cross-Modal Retrieval Framework with Coarse-To-Fine Semantic Modeling
 
 ## Basic Information
@@ -21,6 +25,7 @@ content_hash: 3da5480c3c04234b
 - **Area**: Information Retrieval
 - **Keywords**: Generative Retrieval, Cross-Modal Retrieval, Semantic Identifier, K-Means, RQ-VAE, Coarse-To-Fine
 - **TL;DR**: Proposes CART, the first generative cross-modal retrieval framework supporting text-to-image/audio/video, which constructs coarse-to-fine semantic identifiers via K-Means + RQ-VAE and combines feature fusion strategies to achieve an outstanding balance between retrieval performance and efficiency.
+- **Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/](https://en.papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/)
 
 ## TL;DR
 

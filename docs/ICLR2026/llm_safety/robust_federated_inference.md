@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad8d6f8b4c8e2c2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/robust_federated_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/robust_federated_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Federated Inference
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ad8d6f8b4c8e2c2d
 **Code**: https://github.com/sacs-epfl/robust-federated-inference  
 **Area**: Safety  
 **Keywords**: Federated Inference, Byzantine Robustness, Adversarial Training, DeepSet, Robust Aggregation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/robust_federated_inference/](https://en.papernotes.org/ICLR2026/llm_safety/robust_federated_inference/)  
 
 ## TL;DR
 Ours first formalizes the "Robust Federated Inference" problem—where predictions from multiple local models are aggregated at the server, but outputs from up to $f < n/2$ clients may be arbitrarily tampered with. It provides the first robustness analysis: deriving provable certifications for mean-based aggregators and transforming the problem into adversarial learning for non-linear neural network aggregators. By combining DeepSet, adversarial training, and inference-time robust averaging (DeepSet-TM), the worst-case accuracy is improved by 4.7–22.2 percentage points over existing robust aggregation methods.

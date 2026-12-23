@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bc219869ba46714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRGCD: Stability-Driven Region Growth Framework for 3D Change Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SRGCD_Stability-Driven_Region_Growth_Framework_for_3D_Change_Detection_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Change Detection, Point Cloud, Region Growth, Class Imbalance, Controlled Attention
+**Keywords**: 3D Change Detection, Point Cloud, Region Growth, Class Imbalance, Controlled Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/](https://en.papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/)  
 
 ## TL;DR
 This paper redefines 3D point cloud change detection from "point-wise binary segmentation" to a stability propagation process that "starts from high-confidence invariant seeds and grows layer-by-layer toward boundaries." It selects seeds using geometric consistency priors and diffuses stability from the core to the boundaries via unidirectional controlled attention, achieving SOTA results with 94.11% / 78.79% mIoU on Urb3DCD / HKCD, respectively.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a7ec50e07134ff6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/stackelberg_coupling_of_online_representation_learning_and_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/stackelberg_coupling_of_online_representation_learning_and_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stackelberg Coupling of Online Representation Learning and Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.07452](https://arxiv.org/abs/2508.07452)  
 **Code**: [https://github.com/fernando-ml/SCORER](https://github.com/fernando-ml/SCORER)  
 **Area**: Reinforcement Learning / Representation Learning  
-**Keywords**: Stackelberg Game, Representation Learning, Deep Q-Learning, Two-Time-Scale, Variance Minimization
+**Keywords**: Stackelberg Game, Representation Learning, Deep Q-Learning, Two-Time-Scale, Variance Minimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/stackelberg_coupling_of_online_representation_learning_and_reinforcement_learnin/](https://en.papernotes.org/ICLR2026/reinforcement_learning/stackelberg_coupling_of_online_representation_learning_and_reinforcement_learnin/)  
 
 ## TL;DR
 

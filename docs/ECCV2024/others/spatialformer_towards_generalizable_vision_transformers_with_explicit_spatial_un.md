@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cb23c0f1de3a7077
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialFormer: Towards Generalizable Vision Transformers with Explicit Spatial Understanding
 
 **Conference**: ECCV 2024  
 **Institution**: Tsinghua University  
 **Code**: [https://github.com/Euphoria16/SpatialFormer](https://github.com/Euphoria16/SpatialFormer)  
 **Area**: Vision Transformer  
-**Keywords**: Vision Transformer, Spatial Understanding, Spatial Token, Bilateral Cross-Attention, Transferable Representation Learning
+**Keywords**: Vision Transformer, Spatial Understanding, Spatial Token, Bilateral Cross-Attention, Transferable Representation Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/](https://en.papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/)  
 
 ## TL;DR
 

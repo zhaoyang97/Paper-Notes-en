@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6bd5a108e48dd63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/voxprivacy_a_benchmark_for_evaluating_interactional_privacy_of_speech_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/voxprivacy_a_benchmark_for_evaluating_interactional_privacy_of_speech_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoxPrivacy: A Benchmark for Evaluating Interactional Privacy of Speech Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GNo1qMqgPD](https://openreview.net/forum?id=GNo1qMqgPD)  
 **Code**: Demo Page https://myflashbarry.github.io/VoxPrivacy.github.io/ (Benchmark / training set / fine-tuned models promised to be open-sourced)  
 **Area**: Speech Language Models / AI Safety / Privacy Evaluation  
-**Keywords**: Speech Language Models, Interactional Privacy, Speaker Perception, Contextual Integrity, Privacy Benchmark
+**Keywords**: Speech Language Models, Interactional Privacy, Speaker Perception, Contextual Integrity, Privacy Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/voxprivacy_a_benchmark_for_evaluating_interactional_privacy_of_speech_language_m/](https://en.papernotes.org/ICLR2026/llm_safety/voxprivacy_a_benchmark_for_evaluating_interactional_privacy_of_speech_language_m/)  
 
 ## TL;DR
 VoxPrivacy is the first benchmark to evaluate the "interactional privacy" capabilities of Speech Language Models (SLMs)—the ability to withhold a secret shared privately by one user from other users in a multi-user shared environment. Utilizing a 32-hour bilingual audio dataset across three levels of increasing difficulty, it evaluates 9 SLMs and finds that most open-source models perform near random chance (approx. 50% accuracy) on conditional privacy judgments. Fine-tuning Kimi-Audio on a 4,000-hour training set demonstrates that this capability can be recovered.

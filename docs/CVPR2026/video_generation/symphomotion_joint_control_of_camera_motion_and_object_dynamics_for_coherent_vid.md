@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63a83ce8e86fe76d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # SymphoMotion: Joint Control of Camera Motion and Object Dynamics for Coherent Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03723](https://arxiv.org/abs/2604.03723)  
 **Code**: [Project Page](https://grenoble-zhang.github.io/SymphoMotion/)  
 **Area**: Video Generation / Motion Control  
-**Keywords**: Video Diffusion Models, Camera Control, Object Motion Control, 3D Perception, Motion Decoupling
+**Keywords**: Video Diffusion Models, Camera Control, Object Motion Control, 3D Perception, Motion Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/](https://en.papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/)  
 
 ## TL;DR
 

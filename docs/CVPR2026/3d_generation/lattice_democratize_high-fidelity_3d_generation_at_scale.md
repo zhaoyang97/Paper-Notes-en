@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfe8b3f3623bc286
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # LATTICE: Democratize High-Fidelity 3D Generation at Scale
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_LATTICE_Democratize_High-Fidelity_3D_Generation_at_Scale_CVPR_2026_paper.html)  
 **Code**: https://lattice3d.github.io (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Semi-structured latent, VecSet, Voxel queries, test-time scaling
+**Keywords**: 3D Generation, Semi-structured latent, VecSet, Voxel queries, test-time scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/](https://en.papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/)  
 
 ## TL;DR
 LATTICE proposes a semi-structured 3D latent representation called VoxSet, which anchors the compact latent tokens of VecSet onto a coarse voxel grid, thereby injecting positional information into the diffusion transformer. Combined with a two-stage "coarse-to-fine" pipeline that first generates coarse structures and then refines geometry, this pure transformer architecture scales the image-to-3D model to 4.5B parameters. At the same time, it achieves token-level test-time scaling, which is rare in 3D generation, outperforming prior SOTA in reconstruction and generation quality.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1dbcdae1ad913ff7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Discovery via Quantile Partial Effect
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 1dbcdae1ad913ff7
 **Code**: None  
 **Area**: Causal Discovery / Causal Inference  
 **Keywords**: Quantile Partial Effect, Bivariate Causal Discovery, Fisher Information, Causal Ordering, Observed Distribution  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/](https://en.papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/)  
 
 ## TL;DR
 This paper utilizes the Quantile Partial Effect (QPE) from conditional quantile regression as a shape statistic of the observed distribution. It establishes identifiability for bivariate causal directions under a finite basis function span assumption and further connects QPE with the score function and Fisher information to derive FICO, an efficient non-parametric algorithm for multivariate causal ordering.

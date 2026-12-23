@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dea59f46c9b699ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Pretty Isn't Useful: Investigating Why Modern Text-to-Image Models Fail as Reliable Training Data Generators
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Adamkiewicz_When_Pretty_Isnt_Useful_Investigating_Why_Modern_Text-to-Image_Models_Fail_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Image Generation / Synthetic Data  
-**Keywords**: Text-to-Image, Synthetic Training Data, Distribution Collapse, Spectral Analysis, density-coverage
+**Keywords**: Text-to-Image, Synthetic Training Data, Distribution Collapse, Spectral Analysis, density-coverage  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/](https://en.papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/)  
 
 ## TL;DR
 The authors evaluate over ten open-source T2I diffusion models released between 2022 and 2025 as "synthetic training data generators." By training classifiers on synthetic images and evaluating them on real test sets, they discover a counter-intuitive trend: newer models with better visual quality and prompt following produce less useful data. The Synth→Real accuracy has consistently declined over time because newer models collapse the distribution onto a narrow "aesthetic center" manifold, losing texture and high-frequency details while sacrificing diversity.

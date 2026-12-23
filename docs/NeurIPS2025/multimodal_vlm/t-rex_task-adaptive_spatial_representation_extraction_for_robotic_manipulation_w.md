@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dafcf5902c9bb41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/t-rex_task-adaptive_spatial_representation_extraction_for_robotic_manipulation_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/t-rex_task-adaptive_spatial_representation_extraction_for_robotic_manipulation_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-Rex: Task-Adaptive Spatial Representation Extraction for Robotic Manipulation with VLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.19498](https://arxiv.org/abs/2506.19498)  
 **Code**: [https://github.com/](https://github.com/) (not provided)  
 **Area**: Multimodal VLM / Robotic Manipulation
-**Keywords**: VLM, robotic manipulation, spatial representation, task-adaptive, Chain of Grounding
+**Keywords**: VLM, robotic manipulation, spatial representation, task-adaptive, Chain of Grounding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/t-rex_task-adaptive_spatial_representation_extraction_for_robotic_manipulation_w/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/t-rex_task-adaptive_spatial_representation_extraction_for_robotic_manipulation_w/)  
 
 ## TL;DR
 

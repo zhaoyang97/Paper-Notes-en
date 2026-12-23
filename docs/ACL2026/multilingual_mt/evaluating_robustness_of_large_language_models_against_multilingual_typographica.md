@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9d476aafe459d0b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Robustness of Large Language Models Against Multilingual Typographical Errors
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 9d476aafe459d0b2
 **Code**: <https://github.com/cisnlp/multypo>  
 **Area**: Multilingual / Robustness / LLM Evaluation  
 **Keywords**: Multilingual typo, keyboard layout, robustness evaluation, MulTypo, instruction tuning  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/](https://en.papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/)  
 
 ## TL;DR
 This paper proposes MulTypo—a multilingual typo generation algorithm based on language-specific keyboard layouts and 10-finger typing habits. It systematically evaluates the robustness of 18 open-source LLMs across 12 languages and 5 downstream tasks, demonstrating that typos significantly impact generation and reasoning tasks, instruction-tuned models are more fragile, and typo effects exhibit cross-lingual and directional asymmetry.

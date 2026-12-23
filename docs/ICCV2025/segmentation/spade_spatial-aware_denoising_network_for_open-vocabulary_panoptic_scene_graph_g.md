@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07cd48ea63fde054
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPADE: Spatial-Aware Denoising Network for Open-vocabulary Panoptic Scene Graph Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.05798](https://arxiv.org/abs/2507.05798)  
 **Code**: None (mentioned on project page)  
 **Area**: Image Segmentation
-**Keywords**: Panoptic Scene Graph Generation, Open-Vocabulary, Diffusion Models, Spatial Relation Reasoning, Graph Transformer
+**Keywords**: Panoptic Scene Graph Generation, Open-Vocabulary, Diffusion Models, Spatial Relation Reasoning, Graph Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/](https://en.papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d33779a44c319de6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boltzmann Attention Sampling for Image Analysis with Small Objects
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02841](https://arxiv.org/abs/2503.02841)  
 **Code**: [https://aka.ms/boltzformer](https://aka.ms/boltzformer)  
 **Area**: Medical Images / Small Object Segmentation  
-**Keywords**: Boltzmann Sampling, Sparse Attention, Small Object Detection and Segmentation, Annealing Temperature Schedule, Text-Prompted Segmentation
+**Keywords**: Boltzmann Sampling, Sparse Attention, Small Object Detection and Segmentation, Annealing Temperature Schedule, Text-Prompted Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/](https://en.papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/)  
 
 ## TL;DR
 

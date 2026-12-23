@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b1d45c28c001427
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/time_a_multilevel_benchmark_for_temporal_reasoning_of_llms_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/time_a_multilevel_benchmark_for_temporal_reasoning_of_llms_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimE: A Multi-level Benchmark for Temporal Reasoning of LLMs in Real-World Scenarios
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.12891](https://arxiv.org/abs/2505.12891)  
 **Code**: [GitHub](https://github.com/) / [HuggingFace Dataset](https://huggingface.co/)  
 **Area**: LLM Reasoning / Temporal Reasoning
-**Keywords**: Temporal Reasoning, Multi-level Benchmark, Real-World Scenarios, Knowledge-Intensive, Long Dialogue
+**Keywords**: Temporal Reasoning, Multi-level Benchmark, Real-World Scenarios, Knowledge-Intensive, Long Dialogue  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/time_a_multilevel_benchmark_for_temporal_reasoning_of_llms_i/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/time_a_multilevel_benchmark_for_temporal_reasoning_of_llms_i/)  
 
 ## TL;DR
 

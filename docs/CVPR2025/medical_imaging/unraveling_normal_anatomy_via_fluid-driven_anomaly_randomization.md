@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c05d479163f34b0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/unraveling_normal_anatomy_via_fluid-driven_anomaly_randomization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/unraveling_normal_anatomy_via_fluid-driven_anomaly_randomization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unraveling Normal Anatomy via Fluid-Driven Anomaly Randomization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.13370](https://arxiv.org/abs/2501.13370)  
 **Code**: [GitHub](https://github.com/peirong26/UNA)  
 **Area**: Medical Imaging / Brain Analysis  
-**Keywords**: Normal Anatomy Reconstruction, Anomaly Randomization, Fluid Dynamics, Contrast-agnostic, Stroke Detection
+**Keywords**: Normal Anatomy Reconstruction, Anomaly Randomization, Fluid Dynamics, Contrast-agnostic, Stroke Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/unraveling_normal_anatomy_via_fluid-driven_anomaly_randomization/](https://en.papernotes.org/CVPR2025/medical_imaging/unraveling_normal_anatomy_via_fluid-driven_anomaly_randomization/)  
 
 ## TL;DR
 

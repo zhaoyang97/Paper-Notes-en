@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b13f8f370e0170cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstructing KV Caches with Cross-Layer Fusion for Enhanced Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4pivvEJiCl](https://openreview.net/forum?id=4pivvEJiCl)  
 **Code**: https://github.com/LivingFutureLab/FusedKV  
 **Area**: LLM Efficiency  
-**Keywords**: KV Cache, Cross-layer Sharing, Key-Value Asymmetry, RoPE Compatibility, Long-Context Inference
+**Keywords**: KV Cache, Cross-layer Sharing, Key-Value Asymmetry, RoPE Compatibility, Long-Context Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/](https://en.papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/)  
 
 ## TL;DR
 Aiming at the issue that cross-layer KV cache sharing (e.g., YOCO, CLA) consistently performs worse than intra-layer methods (GQA), this paper discovers the "key-value asymmetry" phenomenon—top-layer values primarily originate from the bottom layers, while keys come from both bottom and middle layers. Based on this, the authors propose FusedKV (learnable channel-wise fusion on post-RoPE keys) and its lightweight version FusedKV-Lite (direct asymmetric reuse). On 332M–4B models, these methods reduce KV cache memory by 50% while achieving lower perplexity than standard full-cache Transformers.

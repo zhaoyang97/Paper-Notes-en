@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 42ed77197316f654
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/human_understanding/hope_hand_object_pressure_estimation_from_monocular_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/human_understanding/hope_hand_object_pressure_estimation_from_monocular_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOPE: Hand-Object Pressure Estimation from Monocular Videos
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.06192](https://arxiv.org/abs/2608.06192)  
 **Code**: [https://github.com/subin6/page-hope](https://github.com/subin6/page-hope)  
 **Area**: Human Understanding  
-**Keywords**: Hand-Object Interaction, Pressure Estimation, Contact Estimation, Video Transformer, Embodied AI
+**Keywords**: Hand-Object Interaction, Pressure Estimation, Contact Estimation, Video Transformer, Embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/human_understanding/hope_hand_object_pressure_estimation_from_monocular_videos/](https://en.papernotes.org/NeurIPS2026/human_understanding/hope_hand_object_pressure_estimation_from_monocular_videos/)  
 
 ## TL;DR
 HOPE formulates hand-object pressure estimation as predicting temporally evolving per-vertex normal pressure and contact directly on the MANO hand mesh from monocular RGB video, leveraging a unified multi-source supervision pipeline and a contact-gated vertex video transformer to achieve tactile-free physical interaction perception.

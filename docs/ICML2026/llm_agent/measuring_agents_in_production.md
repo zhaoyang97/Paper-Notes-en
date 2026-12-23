@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50c9edf7358e9025
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Agents in Production
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.04123](https://arxiv.org/abs/2512.04123)  
 **Code**: To be confirmed  
 **Area**: LLM Agent / Empirical Study / Production Deployment  
-**Keywords**: Production agents, empirical survey, deployment practices, reliability, system-level design
+**Keywords**: Production agents, empirical survey, deployment practices, reliability, system-level design  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/](https://en.papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/)  
 
 ## TL;DR
 This is the first systematic empirical study investigating "how LLM agents in production are actually built and evaluated." Through 20 in-depth case studies and 306 practitioner surveys (filtering 86 deployed/pilot systems) across 26 domains, the authors find that production agents generally follow a "simple and controllable" route ($68\%$ execute $\le 10$ steps before human intervention, $70\%$ directly prompt off-the-shelf models without weight fine-tuning, and $74\%$ rely primarily on human evaluation). **Reliability** is identified as the number one challenge, and practitioners primarily address it through system-level design rather than algorithmic or model-layer innovation.

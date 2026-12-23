@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5a9a060bb1f34207
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/onlinehmr_video-based_online_world-grounded_human_mesh_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/onlinehmr_video-based_online_world-grounded_human_mesh_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # OnlineHMR: Video-based Online World-Grounded Human Mesh Recovery
 
 **Conference**: CVPR 2026  
@@ -23,7 +26,8 @@ content_hash: 5a9a060bb1f34207
 **Code**: [GitHub](https://tsukasane.github.io/Video-OnlineHMR/)  
 **Affiliation**: Carnegie Mellon University, University of Pennsylvania
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Online Inference, SLAM, World Coordinates, Causal Reasoning, KV Cache
+**Keywords**: Human Mesh Recovery, Online Inference, SLAM, World Coordinates, Causal Reasoning, KV Cache  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/onlinehmr_video-based_online_world-grounded_human_mesh_recovery/](https://en.papernotes.org/CVPR2026/human_understanding/onlinehmr_video-based_online_world-grounded_human_mesh_recovery/)  
 
 ## TL;DR
 

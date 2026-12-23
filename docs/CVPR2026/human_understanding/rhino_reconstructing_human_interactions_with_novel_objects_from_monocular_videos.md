@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7813d3bfed309c8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # RHINO: Reconstructing Human Interactions with Novel Objects from Monocular Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.17014](https://arxiv.org/abs/2605.17014)  
 **Code**: https://lxxue.github.io/RHINO (Available)  
 **Area**: Human Understanding  
-**Keywords**: Human-Object Interaction (HOI) Reconstruction, Monocular Video, Neural SDF, Camera-Object Motion Decoupling, Contact Priors
+**Keywords**: Human-Object Interaction (HOI) Reconstruction, Monocular Video, Neural SDF, Camera-Object Motion Decoupling, Contact Priors  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/](https://en.papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/)  
 
 ## TL;DR
 From a single monocular RGB video with a moving perspective, RHINO reconstructs the "Human + Manipulated Unknown Object + Static Scene" into detailed 4D geometry within a unified world coordinate system. It leverages 3D foundation models to stabilize motion estimation for low-texture objects, decouples true object motion from "apparent motion" via camera motion subtraction, and performs joint optimization using per-component neural SDFs with a differentiable contact prior. It outperforms state-of-the-art baselines in both novel view synthesis and 4D reconstruction.

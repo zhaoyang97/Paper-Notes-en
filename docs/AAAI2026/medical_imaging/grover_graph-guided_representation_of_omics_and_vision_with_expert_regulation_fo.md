@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70c83287a9c81912
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/grover_graph-guided_representation_of_omics_and_vision_with_expert_regulation_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/grover_graph-guided_representation_of_omics_and_vision_with_expert_regulation_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # GROVER: Graph-guided Representation of Omics and Vision with Expert Regulation for Cancer Survival Prediction
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11730](https://arxiv.org/abs/2511.11730)  
 **Code**: [GitHub](https://github.com/Xubin-s-Lab/GROVER)  
 **Area**: Computational Biology / Spatial Multi-omics Integration
-**Keywords**: Spatial omics, multimodal fusion, graph convolutional network, mixture of experts, contrastive learning
+**Keywords**: Spatial omics, multimodal fusion, graph convolutional network, mixture of experts, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/grover_graph-guided_representation_of_omics_and_vision_with_expert_regulation_fo/](https://en.papernotes.org/AAAI2026/medical_imaging/grover_graph-guided_representation_of_omics_and_vision_with_expert_regulation_fo/)  
 
 ## TL;DR
 

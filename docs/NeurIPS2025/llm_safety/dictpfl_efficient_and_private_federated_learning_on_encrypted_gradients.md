@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0e4419e28f6ba94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/dictpfl_efficient_and_private_federated_learning_on_encrypted_gradients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/dictpfl_efficient_and_private_federated_learning_on_encrypted_gradients/) for clean math rendering, diagrams, and cross-venue search.
+
 # DictPFL: Efficient and Private Federated Learning on Encrypted Gradients
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21086](https://arxiv.org/abs/2510.21086)  
 **Code**: [UCF-ML-Research/DictPFL](https://github.com/UCF-ML-Research/DictPFL)  
 **Area**: Safety  
-**Keywords**: federated learning, Homomorphic Encryption, Privacy-Preserving, Gradient Pruning, Dictionary Decomposition
+**Keywords**: federated learning, Homomorphic Encryption, Privacy-Preserving, Gradient Pruning, Dictionary Decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/dictpfl_efficient_and_private_federated_learning_on_encrypted_gradients/](https://en.papernotes.org/NeurIPS2025/llm_safety/dictpfl_efficient_and_private_federated_learning_on_encrypted_gradients/)  
 
 ## TL;DR
 

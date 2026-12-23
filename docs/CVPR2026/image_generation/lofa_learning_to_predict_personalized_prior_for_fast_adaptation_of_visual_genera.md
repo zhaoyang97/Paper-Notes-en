@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 974832d70934b421
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoFA: Learning to Predict Personalized Prior for Fast Adaptation of Visual Generative Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html)  
 **Code**: Project Page https://jaeger416.github.io/lofa (Code and pre-trained models promised to be open-sourced)  
 **Area**: Diffusion Models / Image Generation / Personalization  
-**Keywords**: Hypernetwork, LoRA Prediction, Fast Adaptation, Personalized Generation, Video Generation
+**Keywords**: Hypernetwork, LoRA Prediction, Fast Adaptation, Personalized Generation, Video Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/](https://en.papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/)  
 
 ## TL;DR
 LoFA uses a hypernetwork to directly predict "full, uncompressed" personalized LoRA weights within seconds. It first identifies structured "response map" patterns in the changes of LoRA relative to base model weights. Then, it utilizes a two-stage hypernetwork to predict these response maps first, followed by utilizing them to guide the prediction of final LoRA weights. This allows it to meet or even exceed the performance of traditional LoRA, which requires hours of per-instance fine-tuning, across various conditions such as text, pose, style, and faces.

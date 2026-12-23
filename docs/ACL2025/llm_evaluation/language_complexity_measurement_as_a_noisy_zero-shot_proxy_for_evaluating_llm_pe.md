@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b788d8d46d5ea61d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/language_complexity_measurement_as_a_noisy_zero-shot_proxy_for_evaluating_llm_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/language_complexity_measurement_as_a_noisy_zero-shot_proxy_for_evaluating_llm_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Complexity Measurement as a Noisy Zero-Shot Proxy for Evaluating LLM Performance
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11578](https://arxiv.org/abs/2502.11578)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Language Complexity, LIX Readability, Dependency Distance, MMLU Proxy, Zero-Shot Evaluation
+**Keywords**: Language Complexity, LIX Readability, Dependency Distance, MMLU Proxy, Zero-Shot Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/language_complexity_measurement_as_a_noisy_zero-shot_proxy_for_evaluating_llm_pe/](https://en.papernotes.org/ACL2025/llm_evaluation/language_complexity_measurement_as_a_noisy_zero-shot_proxy_for_evaluating_llm_pe/)  
 
 ## TL;DR
 

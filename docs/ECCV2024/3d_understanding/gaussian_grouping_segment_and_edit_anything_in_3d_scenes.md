@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e591b269d0a13579
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Grouping: Segment and Edit Anything in 3D Scenes
 
 **Conference**: ECCV2024  
 **arXiv**: [2312.00732](https://arxiv.org/abs/2312.00732)  
 **Code**: [https://github.com/lkeab/gaussian-grouping](https://github.com/lkeab/gaussian-grouping)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, scene segmentation, 3D editing, SAM, instance grouping
+**Keywords**: 3D Gaussian Splatting, scene segmentation, 3D editing, SAM, instance grouping  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/](https://en.papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)  
 
 ## TL;DR
 Learns a 16-dimensional Identity Encoding for each Gaussian in 3D Gaussian Splatting to achieve instance-level grouping, utilizing SAM + DEVA video tracking to generate multi-view consistent 2D pseudo-labels for supervision. It achieves 69-77% mIoU on LERF-Mask open-vocabulary segmentation (outperforming LERF by over 2x) and outperforms Panoptic Lifting by 4.9% mIoU in panoptic segmentation while being 14x faster, while simultaneously supporting various editing operations such as 3D object removal, inpainting, colorization, and style transfer.

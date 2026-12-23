@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a71341bb0250351
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging 3D Anomaly Localization and Repair via High-Quality Continuous Geometric Representation
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.24431](https://arxiv.org/abs/2505.24431)  
 **Code**: [https://github.com/ZZZBBBZZZ/PASDF](https://github.com/ZZZBBBZZZ/PASDF)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D anomaly detection, signed distance function, pose alignment, anomaly repair, point cloud
+**Keywords**: 3D anomaly detection, signed distance function, pose alignment, anomaly repair, point cloud  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/](https://en.papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/)  
 
 ## TL;DR
 

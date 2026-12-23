@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6966c83ae5de041
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_gradient_barrier_unveiling_large_language_models_for_strategic_clas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_gradient_barrier_unveiling_large_language_models_for_strategic_clas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Gradient Barrier: Unveiling Large Language Models for Strategic Classification
 
 **Conference**: NEURIPS2025
 **arXiv**: [2511.06979](https://arxiv.org/abs/2511.06979)  
 **Code**: To be confirmed  
 **Area**: Robotics
-**Keywords**: Strategic Classification, in-context learning, Large Language Models, Bi-level Optimization, Gradient-free
+**Keywords**: Strategic Classification, in-context learning, Large Language Models, Bi-level Optimization, Gradient-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_gradient_barrier_unveiling_large_language_models_for_strategic_clas/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_gradient_barrier_unveiling_large_language_models_for_strategic_clas/)  
 
 ## TL;DR
 This paper proposes GLIM (Gradient-free Learning In-context Method), which for the first time leverages the In-Context Learning (ICL) mechanism of LLMs to implicitly simulate the bi-level optimization in strategic classification (feature manipulation + decision rule optimization), enabling efficient strategic classification on large-scale data without any fine-tuning.

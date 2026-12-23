@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e49bcda7bf2bb8fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/recast_reliability-aware_codebook_assisted_lightweight_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/recast_reliability-aware_codebook_assisted_lightweight_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCast: Reliability-aware Codebook Assisted Lightweight Time Series Forecasting
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.11991](https://arxiv.org/abs/2511.11991)  
 **Code**: N/A  
 **Area**: Time Series
-**Keywords**: Codebook quantization, lightweight forecasting, dual-path architecture, reliability-aware update, distributionally robust optimization
+**Keywords**: Codebook quantization, lightweight forecasting, dual-path architecture, reliability-aware update, distributionally robust optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/recast_reliability-aware_codebook_assisted_lightweight_time_series_forecasting/](https://en.papernotes.org/AAAI2026/time_series/recast_reliability-aware_codebook_assisted_lightweight_time_series_forecasting/)  
 
 ## TL;DR
 

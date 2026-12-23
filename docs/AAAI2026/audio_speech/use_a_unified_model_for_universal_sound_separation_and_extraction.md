@@ -9,6 +9,12 @@ tags:
 date: 2026-05-08
 content_hash: f92cac00f94b781b
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/) for clean math rendering, diagrams, and cross-venue search.
+
+**Web**: [https://en.papernotes.org/AAAI2026/](https://en.papernotes.org/AAAI2026/)  
+
 ## Related Papers
 
 - [\[ICML 2026\] A Semantically Consistent Dataset for Data-Efficient Query-Based Universal Sound Separation](../../ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound.md)

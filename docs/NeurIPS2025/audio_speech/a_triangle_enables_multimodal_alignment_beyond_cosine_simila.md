@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 954e222d1c1b37a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/a_triangle_enables_multimodal_alignment_beyond_cosine_simila/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/a_triangle_enables_multimodal_alignment_beyond_cosine_simila/) for clean math rendering, diagrams, and cross-venue search.
+
 # A TRIANGLE Enables Multimodal Alignment Beyond Cosine Similarity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.24734](https://arxiv.org/abs/2509.24734)  
 **Code**: [https://github.com/ispamm/TRIANGLE/](https://github.com/ispamm/TRIANGLE/)  
 **Area**: Multimodal VLM / Audio & Speech
-**Keywords**: Tri-modal alignment, cosine similarity alternative, triangle area similarity, contrastive learning, video-text retrieval
+**Keywords**: Tri-modal alignment, cosine similarity alternative, triangle area similarity, contrastive learning, video-text retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/a_triangle_enables_multimodal_alignment_beyond_cosine_simila/](https://en.papernotes.org/NeurIPS2025/audio_speech/a_triangle_enables_multimodal_alignment_beyond_cosine_simila/)  
 
 ## TL;DR
 

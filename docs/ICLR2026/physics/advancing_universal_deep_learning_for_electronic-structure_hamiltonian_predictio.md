@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 354cacdf793b8d7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Universal Deep Learning for Electronic-Structure Hamiltonian Prediction of Materials
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 354cacdf793b8d7b
 **Code**: [https://github.com/DavidYin94/NextHAM](https://github.com/DavidYin94/NextHAM)  
 **Area**: AI for Science / Electronic Structure Calculation / Equivariant Graph Neural Networks  
 **Keywords**: Hamiltonian Prediction, E(3)-equivariant, DFT, Spin-Orbit Coupling (SOC), Delta-learning, Ghost States  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/](https://en.papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/)  
 
 ## TL;DR
 NextHAM utilizes a "Step-0 Hamiltonian" as a physical-prior-informed input descriptor, combined with an E(3)-equivariant Transformer and a joint real-space + reciprocal-space training loss. It achieves DFT-level accuracy for electronic structure Hamiltonian prediction across 60+ elements (overall Gauge MAE 1.417 meV, SOC blocks at sub-µeV) and releases Materials-HAM-SOC, a benchmark containing 17,000 structures with spin-orbit coupling.

@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 02f1564917067d4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedPriv-Bench: Benchmarking the Privacy-Utility Trade-off of Large Language Models in Healthcare
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1157/)  
 **Code**: [https://github.com/SpidermanGUAN/MedPriv-Bench](https://github.com/SpidermanGUAN/MedPriv-Bench)  
 **Area**: Medical NLP  
-**Keywords**: Medical LLMs, Contextual Privacy Leakage, Privacy-Utility Trade-off, Retrieval-Augmented Generation (RAG), Natural Language Inference (NLI)
+**Keywords**: Medical LLMs, Contextual Privacy Leakage, Privacy-Utility Trade-off, Retrieval-Augmented Generation (RAG), Natural Language Inference (NLI)  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/](https://en.papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/)  
 
 ## TL;DR
 MedPriv-Bench is the first benchmark designed to jointly evaluate privacy preservation and clinical utility in medical open-ended question answering, establishing a multi-agent synthetic pipeline and a fine-tuned RoBERTa-NLI judge to reveal pervasive contextual leakage risks across nine major LLMs and demonstrating the superiority of supervised fine-tuning and brevity constraints.

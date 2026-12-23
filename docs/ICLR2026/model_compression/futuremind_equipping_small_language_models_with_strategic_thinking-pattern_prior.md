@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c74e46fba99b3e61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # FutureMind: Equipping Small Language Models with Strategic Thinking-Pattern Priors via Adaptive Knowledge Distillation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01222](https://arxiv.org/abs/2602.01222)  
 **Code**: None  
 **Area**: Knowledge Distillation/RAG  
-**Keywords**: Small Language Models, Thinking Pattern Distillation, Retrieval Strategy, Multi-hop QA, Modular Reasoning
+**Keywords**: Small Language Models, Thinking Pattern Distillation, Retrieval Strategy, Multi-hop QA, Modular Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/](https://en.papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/)  
 
 ## TL;DR
 Proposes FutureMind, a training-free framework that distills structured reasoning and retrieval strategies from LLMs into reusable thinking-pattern priors. Through a four-stage pipeline (problem analysis → logical reasoning → strategy planning → retrieval guidance) and three retrieval paradigms, it enables SLMs to achieve SOTA performance on multi-hop QA.

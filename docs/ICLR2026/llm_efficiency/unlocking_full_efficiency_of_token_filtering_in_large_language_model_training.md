@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f69f4d576b9163f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Full Efficiency of Token Filtering in Large Language Model Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eshXwEnENV](https://openreview.net/forum?id=eshXwEnENV)  
 **Code**: To be confirmed (Paper claims it is encapsulated as a one-line `centrifuge.ops.backward_filter` API)  
 **Area**: LLM Efficiency / Training Systems / Algorithm-System Co-design  
-**Keywords**: Token Filtering, Backward Sparsity, FlashAttention, Dimension-reduced GEMM, Computational Graph Rewriting
+**Keywords**: Token Filtering, Backward Sparsity, FlashAttention, Dimension-reduced GEMM, Computational Graph Rewriting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/](https://en.papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/)  
 
 ## TL;DR
 Addressing the paradox where "token filtering improves model performance but saves almost no training time," this paper proposes CENTRIFUGE. It further filters activations of discarded tokens within the attention backward kernel, propagating sparsity from the output layer through all preceding layers. By replacing inefficient sparse GEMMs with "dimension-reduced dense GEMMs," it enables real speedups at "intermediate" sparsity levels (30%–50%). It achieves up to 49.9% backward speedup and 34.7% end-to-end speedup when filtering 50% of tokens, fully preserving the accuracy gains of token filtering (up to +26.6%).

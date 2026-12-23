@@ -14,6 +14,9 @@ content_hash: 62bd8e00f33d7651
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=iLWD9TsyMO](https://openreview.net/forum?id=iLWD9TsyMO)  
 **Code**: [https://github.com/HorizonRobotics/CogWAM](https://github.com/HorizonRobotics/CogWAM)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: World-Action Model, Event-Triggered Semantic State, Long-Horizon Manipulation, Mixture-of-Transformers, Vision-Language-Action Model
+**Keywords**: World-Action Model, Event-Triggered Semantic State, Long-Horizon Manipulation, Mixture-of-Transformers, Vision-Language-Action Model  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/](https://en.papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/)  
 
 ## TL;DR
 CogWAM aligns high-level task cognition with low-level world-action learning through an event-triggered persistent Semantic State and progress-conditioned WORLD/ACTION queries, achieving 15.56/11.70% Score/SR on RoboDojo and 58.0/43.8% SSR/SR on BiCoord without prior robot-action pretraining while reducing real-world Semantic State regenerations by 16.4x.

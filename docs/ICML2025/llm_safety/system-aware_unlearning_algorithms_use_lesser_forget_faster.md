@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 76238d4d1a4a6c05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/system-aware_unlearning_algorithms_use_lesser_forget_faster/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/system-aware_unlearning_algorithms_use_lesser_forget_faster/) for clean math rendering, diagrams, and cross-venue search.
+
 # System-Aware Unlearning Algorithms: Use Lesser, Forget Faster
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06073](https://arxiv.org/abs/2506.06073)  
 **Code**: Not open-source  
 **Area**: Others/Machine Unlearning  
-**Keywords**: machine unlearning, system-aware, selective sampling, core set, linear classification, deletion capacity
+**Keywords**: machine unlearning, system-aware, selective sampling, core set, linear classification, deletion capacity  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/system-aware_unlearning_algorithms_use_lesser_forget_faster/](https://en.papernotes.org/ICML2025/llm_safety/system-aware_unlearning_algorithms_use_lesser_forget_faster/)  
 
 ## TL;DR
 

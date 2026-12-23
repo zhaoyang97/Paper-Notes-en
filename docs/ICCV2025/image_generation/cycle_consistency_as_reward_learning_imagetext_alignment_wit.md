@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 386ddbd07813c8b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cycle Consistency as Reward: Learning Image-Text Alignment without Human Preferences
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.02095](https://arxiv.org/abs/2506.02095)  
 **Code**: [https://cyclereward.github.io/](https://cyclereward.github.io/)  
 **Area**: Image Generation
-**Keywords**: cycle consistency, reward model, image-text alignment, preference learning, DPO, self-supervised
+**Keywords**: cycle consistency, reward model, image-text alignment, preference learning, DPO, self-supervised  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/](https://en.papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/)  
 
 ## TL;DR
 This paper proposes CycleReward, which leverages cycle consistency as a self-supervised signal to replace human preference annotations — captions are reconstructed into images via a T2I model and ranked by visual similarity, yielding the 866K preference-pair dataset CyclePrefDB. The trained reward model outperforms HPSv2/PickScore/ImageReward by 6%+ on detailed captioning, and DPO training with it improves VLM performance across multiple vision-language tasks, all without any human annotation.

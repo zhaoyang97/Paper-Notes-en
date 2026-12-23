@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 102e18afe7dd0189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Anomalies with Normality Prior for Unsupervised Video Anomaly Detection
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/shyern/LANP-UVAD](https://github.com/shyern/LANP-UVAD)  
 **Area**: Video Understanding / Anomaly Detection  
-**Keywords**: Unsupervised Video Anomaly Detection, Normality Prior, Label Propagation, Loss Re-weighting, Pseudo Label
+**Keywords**: Unsupervised Video Anomaly Detection, Normality Prior, Label Propagation, Loss Re-weighting, Pseudo Label  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/](https://en.papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/)  
 
 ## TL;DR
 

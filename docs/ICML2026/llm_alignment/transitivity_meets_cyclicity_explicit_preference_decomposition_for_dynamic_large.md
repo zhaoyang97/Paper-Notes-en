@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b78c77fb12507f05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # HRC + DSPPO: Separating Transitive and Cyclic Preferences via Game-Theoretic Decomposition
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.17342](https://arxiv.org/abs/2605.17342)  
 **Code**: https://github.com/lab-klc/Hybrid-Reward-Cyclic  
 **Area**: LLM Alignment / Preference Modeling / RLHF  
-**Keywords**: Preference Modeling, Bradley-Terry, GPM, Cyclic Preferences, Time-varying Games, Self-play
+**Keywords**: Preference Modeling, Bradley-Terry, GPM, Cyclic Preferences, Time-varying Games, Self-play  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/](https://en.papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/)  
 
 ## TL;DR
 HRC explicitly decomposes human preferences into orthogonal "transitive scalar components" (BT model) + "cyclic vector components" (GPM). Using game-theoretic decomposition theorems, it proves this hybrid form preserves dominant candidates while modeling Rock-Paper-Scissors (RPS) style cycles. Complemented by the time-varying game DSPPO, the alignment process transitions from "stabilizing the transitive backbone" to "learning cyclic details" to reach a Nash equilibrium—achieving a 1.23% average gain for Gemma-2B-it on RewardBench 2 and reaching a 44.75% LC win-rate on AlpacaEval 2.0.

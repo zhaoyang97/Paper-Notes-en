@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 32ca01b8d8acad7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Missing GAP: From Solving Square Jigsaw Puzzles to Handling Real World Archaeological Fragments
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shahar_The_Missing_GAP_From_Solving_Square_Jigsaw_Puzzles_to_Handling_CVPR_2026_paper.html)  
 **Code**: None (The paper states that the dataset, VAE model, and evaluation scripts will be released upon acceptance)  
 **Area**: Jigsaw Puzzle Assembly / Cultural Heritage Reconstruction  
-**Keywords**: Jigsaw Puzzle Solving, Archaeological Fragments, Discrete Flow Matching, ViT, Dataset Benchmark
+**Keywords**: Jigsaw Puzzle Solving, Archaeological Fragments, Discrete Flow Matching, ViT, Dataset Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/](https://en.papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/)  
 
 ## TL;DR
 Addressing the gap where existing puzzle solvers only handle square pieces and fail when applied to real archaeological fragments, this work proposes two contributions: GAP, an irregular fragment puzzle benchmark constructed by learning the shape distribution of real-world archaeological fragments using a VAE, and PuzzleFlow, a solving framework that performs permutation learning via ViTs and discrete flow matching. Relying on holistic visual relations of the pieces rather than boundary matching, PuzzleFlow significantly outperforms both classical and recent SOTA methods on GAP.

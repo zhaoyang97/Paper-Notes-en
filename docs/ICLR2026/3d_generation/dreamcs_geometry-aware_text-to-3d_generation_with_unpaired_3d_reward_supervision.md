@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20d990173a34dccb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamCS: Geometry-Aware Text-to-3D Generation with Unpaired 3D Reward Supervision
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PoU33ZdtCP](https://openreview.net/forum?id=PoU33ZdtCP)  
 **Code**: TBD  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D, Preference Alignment, 3D Reward Model, Unpaired Learning, Cauchy-Schwarz Divergence
+**Keywords**: Text-to-3D, Preference Alignment, 3D Reward Model, Unpaired Learning, Cauchy-Schwarz Divergence  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/](https://en.papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/)  
 
 ## TL;DR
 DreamCS proposes the first preference alignment framework that **directly provides supervision on 3D geometry**. It first constructs 3D-MeshPref, an unpaired 3D mesh preference dataset with 30,000 samples via LLMs and human annotation. It then trains RewardCS, a geometry-aware reward model that does not require paired samples, using Cauchy-Schwarz divergence. Finally, it integrates this into the SDS text-to-3D pipeline via differentiable meshization, adaptive mesh fusion, and progressive reward guidance, significantly alleviating Janus (multi-face) issues and geometric incompleteness.

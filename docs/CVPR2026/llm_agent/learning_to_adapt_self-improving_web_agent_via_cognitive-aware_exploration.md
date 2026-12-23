@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55d45f7f0f7f47af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Adapt: Self-Improving Web Agent via Cognitive-Aware Exploration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_to_Adapt_Self-Improving_Web_Agent_via_Cognitive-Aware_Exploration_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Agent / Multimodal VLM / Self-supervised  
-**Keywords**: Web Agent, Self-driven Exploration, Cognitive Boundary, Self-adversarial Learning, Self-improvement
+**Keywords**: Web Agent, Self-driven Exploration, Cognitive Boundary, Self-adversarial Learning, Self-improvement  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/](https://en.papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/)  
 
 ## TL;DR
 To address the issues of web agents relying on manual pipelines or expensive expert trajectories and struggling to adapt to dynamic web pages, the authors propose SCALE. This method enables a single MLLM to play three adversarial roles—Selector, Predictor, and Judger—to automatically discover and expand its own cognitive boundaries via "prediction errors." Combined with SCALE-Hop graph exploration for global planning, it achieves average task success rate improvements of 231.8% for InternVL2.5-8B and 176.3% for Qwen2.5-VL-7B, while generating the SCALE-20k dataset.

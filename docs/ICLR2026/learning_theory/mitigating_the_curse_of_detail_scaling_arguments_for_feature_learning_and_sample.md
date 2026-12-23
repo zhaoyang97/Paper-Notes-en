@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8169cd3fed2bba0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating the Curse of Detail: Scaling Arguments for Feature Learning and Sample Complexity
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8169cd3fed2bba0c
 **Code**: To be confirmed  
 **Area**: Learning Theory / Feature Learning  
 **Keywords**: Feature Learning, Sample Complexity, Bayesian Neural Networks, Scaling Laws, Large Deviation Theory, Variational Approximation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample/](https://en.papernotes.org/ICLR2026/learning_theory/mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample/)  
 
 ## TL;DR
 This paper employs the "scaling analysis" approach from statistical physics to approximate Bayesian Neural Networks (BNNs)—no longer solving exact high-dimensional nonlinear equations, but instead using pencil-and-paper level energy comparisons. It predicts what feature learning (FL) modes (Specialization, GFL, etc.) emerge at specific data/width scales and determines the scaling exponent of the minimum learnable sample size $P^*$.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a0613a5124367f8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/frequency_dynamic_convolution_for_dense_image_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/frequency_dynamic_convolution_for_dense_image_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency Dynamic Convolution for Dense Image Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18783](https://arxiv.org/abs/2503.18783)  
 **Code**: [https://github.com/Linwei-Chen/FDConv](https://github.com/Linwei-Chen/FDConv)  
 **Area**: Segmentation  
-**Keywords**: Dynamic Convolution, Frequency Domain, Dense Prediction, Segmentation, Object Detection
+**Keywords**: Dynamic Convolution, Frequency Domain, Dense Prediction, Segmentation, Object Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/frequency_dynamic_convolution_for_dense_image_prediction/](https://en.papernotes.org/CVPR2025/segmentation/frequency_dynamic_convolution_for_dense_image_prediction/)  
 
 ## TL;DR
 FDConv redesigns dynamic convolution from a frequency domain perspective. By leveraging Fourier Disjoint Weights (FDW), it constructs frequency-diverse convolutional kernels without increasing parameters. Combined with Kernel Spatial Modulation (KSM) and Frequency Band Modulation (FBM) for fine-grained frequency adaptation, FDConv outperforms existing dynamic convolution methods requiring 65-90M extra parameters while only introducing 3.6M parameters.

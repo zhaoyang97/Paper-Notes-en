@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0279536d88e8d0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/same_target_different_basins_hard_vs_soft_labels_for_annotator_distributions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/same_target_different_basins_hard_vs_soft_labels_for_annotator_distributions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Same Target, Different Basins: Hard vs. Soft Labels for Annotator Distributions
 
 **Conference**: ICML 2026 (EIML Workshop)  
 **arXiv**: [2605.20642](https://arxiv.org/abs/2605.20642)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Annotator distributions, Hard and soft labels, Loss landscape, OOD detection, Calibration
+**Keywords**: Annotator distributions, Hard and soft labels, Loss landscape, OOD detection, Calibration  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/same_target_different_basins_hard_vs_soft_labels_for_annotator_distributions/](https://en.papernotes.org/ICML2026/llm_safety/same_target_different_basins_hard_vs_soft_labels_for_annotator_distributions/)  
 
 ## TL;DR
 By feeding "annotator distributions" to models via hard labels on CIFAR-10H (multipass cycling by votes / SLS resampling per epoch), this work proves these methods are equivalent to the soft label cross-entropy expectation goal but converge to flatter basins, perform better under sparse annotations, and slightly excel in OOD detection.

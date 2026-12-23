@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f6ddc4604016a59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/blinktrack_feature_tracking_over_80_fps_via_events_and_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/blinktrack_feature_tracking_over_80_fps_via_events_and_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # BlinkTrack: Feature Tracking over 80 FPS via Events and Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2409.17981](https://arxiv.org/abs/2409.17981)  
 **Code**: [GitHub](https://github.com/ColieShen/BlinkTrack)  
 **Area**: Video Understanding
-**Keywords**: Event Camera, Feature Tracking, Kalman Filter, Multimodal Fusion, High Frame Rate Tracking
+**Keywords**: Event Camera, Feature Tracking, Kalman Filter, Multimodal Fusion, High Frame Rate Tracking  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/blinktrack_feature_tracking_over_80_fps_via_events_and_images/](https://en.papernotes.org/ICCV2025/video_understanding/blinktrack_feature_tracking_over_80_fps_via_events_and_images/)  
 
 ## TL;DR
 

@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: f4af082b10899620
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/orgaccess_a_benchmark_for_role_based_access_control_in_organization_scale_llms_1700/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/orgaccess_a_benchmark_for_role_based_access_control_in_organization_scale_llms_1700/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrgAccess: A Benchmark for Role-Based Access Control in Organization Scale LLMs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1700/)  
 **Area**: LLM Reasoning  
-**Keywords**: Role-based access control, Compositional reasoning, LLM evaluation, NIST framework, Safety-hedging bias
+**Keywords**: Role-based access control, Compositional reasoning, LLM evaluation, NIST framework, Safety-hedging bias  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/orgaccess_a_benchmark_for_role_based_access_control_in_organization_scale_llms_1700/](https://en.papernotes.org/EMNLP2026/llm_reasoning/orgaccess_a_benchmark_for_role_based_access_control_in_organization_scale_llms_1700/)  
 
 ## TL;DR
 

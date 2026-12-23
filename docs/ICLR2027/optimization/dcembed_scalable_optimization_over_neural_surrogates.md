@@ -14,13 +14,17 @@ content_hash: 092f7a55f3f0c9ab
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCEmbed: Scalable Optimization over Neural Surrogates
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33879](https://arxiv.org/abs/2609.33879)  
 **OpenReview**: [https://openreview.net/forum?id=UYTo08D2eN](https://openreview.net/forum?id=UYTo08D2eN)  
 **Area**: Optimization  
-**Keywords**: Neural Surrogates, Difference-of-Convex Programming, Convex-Concave Procedure, Mixed-Integer Optimization, Surrogate-Embedded Optimization
+**Keywords**: Neural Surrogates, Difference-of-Convex Programming, Convex-Concave Procedure, Mixed-Integer Optimization, Surrogate-Embedded Optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/](https://en.papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/)  
 
 ## TL;DR
 DCEmbed derives an exact, shared continuous epigraph formulation for the difference-of-convex (DC) components of a ReLU neural surrogate using only one continuous variable and two linear inequalities per hidden neuron, and embeds it in a penalty convex-concave procedure without activation binaries—achieving over 4× lower normalized primal integral on water-treatment resource allocation and reaching the Neur2SP surrogate global optimum ~5× faster than Gurobi ML.

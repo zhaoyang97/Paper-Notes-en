@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e5c8f4b849aebde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supervised Fine-Tuning or Contrastive Learning? Towards Better Multimodal LLM Reranking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Mh2q7L0eY](https://openreview.net/forum?id=1Mh2q7L0eY)  
 **Code**: https://hf.co/vec-ai/lychee-rerank-mm (Model open-sourced)  
 **Area**: Information Retrieval / Multimodal Reranking  
-**Keywords**: Reranking, Contrastive Learning, Supervised Fine-Tuning, Multimodal Retrieval, Loss Decomposition
+**Keywords**: Reranking, Contrastive Learning, Supervised Fine-Tuning, Multimodal Retrieval, Loss Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/](https://en.papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/)  
 
 ## TL;DR
 This paper systematically compares two mainstream routes for training LLM rerankers: Contrastive Learning (CL) and Supervised Fine-Tuning (SFT). By decomposing the gradients into "weight × direction" components, it proves that SFT's superiority stems primarily from the **weight** term (providing larger update steps for hard samples). Based on this, GMR-3B / GMR-7B are trained using pure SFT, achieving SOTA on the self-constructed 40-dataset MRB benchmark for general multimodal reranking.

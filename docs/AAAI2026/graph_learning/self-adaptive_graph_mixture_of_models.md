@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7ab5d603bea3f29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Adaptive Graph Mixture of Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13062](https://arxiv.org/abs/2511.13062)  
 **Code**: [SAGMM](https://github.com/ast-fri/SAGMM)  
 **Area**: Graph Learning
-**Keywords**: Graph Neural Networks, Mixture of Experts, Adaptive Gating, Expert Pruning, Topology-Aware Attention
+**Keywords**: Graph Neural Networks, Mixture of Experts, Adaptive Gating, Expert Pruning, Topology-Aware Attention  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/](https://en.papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/)  
 
 ## TL;DR
 

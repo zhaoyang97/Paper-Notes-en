@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 000622312a526f4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegEarth-R2: Towards Comprehensive Language-guided Segmentation for Remote Sensing Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xin_SegEarth-R2_Towards_Comprehensive_Language-guided_Segmentation_for_Remote_Sensing_Images_CVPR_2026_paper.html)  
 **Code**: https://github.com/earth-insights/SegEarth-R2  
 **Area**: Remote Sensing / Language-guided Segmentation / Multimodal VLM  
-**Keywords**: Remote Sensing Segmentation, Reasoning Segmentation, Language-guided, Multi-object Segmentation, Attention Supervision
+**Keywords**: Remote Sensing Segmentation, Reasoning Segmentation, Language-guided, Multi-object Segmentation, Attention Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/](https://en.papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/)  
 
 ## TL;DR
 Addressing four complex requirements in remote sensing (small objects, multi-granularity, multi-object, and implicit instructions), this work introduces LaSeRS, the first large-scale dataset systematically covering these dimensions (40k masks, 122 classes, 30k QA triplets). It proposes SegEarth-R2, a 3B-parameter MLLM segmentation model that surpasses 7B, 8B, and even 13B models across multiple benchmarks using spatial attention supervision and flexible segmentation queries.

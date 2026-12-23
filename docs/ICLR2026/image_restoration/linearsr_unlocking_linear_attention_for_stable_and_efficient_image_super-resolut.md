@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cf174fc2ed6dd34d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/) for clean math rendering, diagrams, and cross-venue search.
+
 # LinearSR: Unlocking Linear Attention for Stable and Efficient Image Super-Resolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=41Pdz4r5aB](https://openreview.net/forum?id=41Pdz4r5aB)  
 **Code**: TBD  
 **Area**: Image Restoration / Super-Resolution (Generative SR, Diffusion Models, Efficient Attention)  
-**Keywords**: Linear Attention, Image Super-Resolution, Diffusion Transformer, Flow Matching, Mixture-of-Experts, Training Stability
+**Keywords**: Linear Attention, Image Super-Resolution, Diffusion Transformer, Flow Matching, Mixture-of-Experts, Training Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/](https://en.papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/)  
 
 ## TL;DR
 LinearSR successfully applies $O(N)$ linear attention to photo-realistic diffusion super-resolution for the first time. By integrating "Early Stopping at the Knee-point Fine-tuning (ESGF), SNR-based Mixture-of-Experts (MoE), and Tag-based Guidance (TAG)", it simultaneously addresses training collapse, perception-distortion trade-offs, and guidance signal selection. The framework achieves SOTA 1-NFE efficiency (0.036s core diffusion forward pass for 1024×1024) while maintaining SOTA perceptual quality.

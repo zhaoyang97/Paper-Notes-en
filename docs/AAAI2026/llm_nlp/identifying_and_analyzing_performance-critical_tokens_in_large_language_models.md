@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b3fd6260431e457
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/identifying_and_analyzing_performance-critical_tokens_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/identifying_and_analyzing_performance-critical_tokens_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifying and Analyzing Performance-Critical Tokens in Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2401.11323](https://arxiv.org/abs/2401.11323)  
 **Code**: [https://github.com/ybai-nlp/PCT_ICL](https://github.com/ybai-nlp/PCT_ICL)  
 **Area**: LLM/NLP
-**Keywords**: In-context learning, performance-critical tokens, attention ablation, template tokens, information aggregation
+**Keywords**: In-context learning, performance-critical tokens, attention ablation, template tokens, information aggregation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/identifying_and_analyzing_performance-critical_tokens_in_large_language_models/](https://en.papernotes.org/AAAI2026/llm_nlp/identifying_and_analyzing_performance-critical_tokens_in_large_language_models/)  
 
 ## TL;DR
 Through representation-level and token-level ablation experiments, this paper identifies the "performance-critical tokens" that LLMs directly rely on during ICL as template and stopword tokens (e.g., "Answer:"), rather than the content tokens that humans would attend to (e.g., actual text). It further reveals that LLMs indirectly exploit content by aggregating content information into the representations of these critical tokens.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 155d58cfff2544ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generate Any Scene: Scene Graph Driven Data Synthesis for Visual Generation Training
 
 **Conference**: ICLR 2026  
 **arXiv**: [2412.08221](https://arxiv.org/abs/2412.08221)  
 **Code**: [GitHub](https://github.com/RAIVNLab/GenerateAnyScene)  
 **Area**: Image Generation / Data Synthesis  
-**Keywords**: Scene Graph, Compositional Generation, Data Engine, Self-improvement, Targeted Distillation, Reward Model
+**Keywords**: Scene Graph, Compositional Generation, Data Engine, Self-improvement, Targeted Distillation, Reward Model  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/](https://en.papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/)  
 
 ## TL;DR
 The Generate Any Scene data engine is proposed, which systematically enumerates scene graphs based on a visual element taxonomy of 28K objects × 1.5K attributes × 10K relations and translates them into caption-VQA pairs. It supports four applications: self-improvement (SD1.5 +4%), targeted distillation (TIFA +10% with <800 data points), scene graph reward models (DPG-Bench +5% vs CLIP), and content moderation enhancement.

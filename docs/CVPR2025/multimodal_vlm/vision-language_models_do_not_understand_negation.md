@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e7798201d3f1397
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Models Do Not Understand Negation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.09425](https://arxiv.org/abs/2501.09425)  
 **Code**: [https://NegBench.github.io](https://NegBench.github.io)  
 **Area**: Multimodal VLM  
-**Keywords**: Negation Understanding, Vision-Language Models, CLIP, Benchmarking, Data-driven Improvement
+**Keywords**: Negation Understanding, Vision-Language Models, CLIP, Benchmarking, Data-driven Improvement  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/](https://en.papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/)  
 
 ## TL;DR
 This paper proposes the NegBench benchmark to systematically reveal the severe deficiencies of vision-language models like CLIP in understanding negation (performing close to random-guess levels). By fine-tuning on a large-scale synthetic negation dataset, the retrieval recall of negation queries is improved by 10%, and the MCQ accuracy is boosted by up to 40%.

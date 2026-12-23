@@ -12,6 +12,9 @@ tags:
   - "vision-language models"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/principia_relational_physics_tests_for_video_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/principia_relational_physics_tests_for_video_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principia: Relational Physics Tests for Video Models
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=OeH6Ijqffz](https://openreview.net/forum?id=OeH6Ijqffz)  
 **Paper**: [https://arxiv.org/abs/2609.04200](https://arxiv.org/abs/2609.04200)  
 **Area**: Video Understanding  
-**Keywords**: video generation models, physical benchmark, relational invariants, Newtonian mechanics, vision-language models
+**Keywords**: video generation models, physical benchmark, relational invariants, Newtonian mechanics, vision-language models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/principia_relational_physics_tests_for_video_models/](https://en.papernotes.org/NeurIPS2026/video_understanding/principia_relational_physics_tests_for_video_models/)  
 
 ## TL;DR
 Principia introduces the first calibration-independent physical reasoning benchmark for video models based on intra-scene paired-object relational invariants across eight Newtonian phenomena, demonstrating that visual realism (VBench ~0.8) and physical consistency (scores under 0.42) are completely decoupled in modern video generators.

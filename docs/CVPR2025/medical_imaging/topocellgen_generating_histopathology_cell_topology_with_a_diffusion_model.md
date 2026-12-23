@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 083e39b52e175acf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # TopoCellGen: Generating Histopathology Cell Topology with a Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06011](https://arxiv.org/abs/2412.06011)  
 **Code**: [GitHub](https://github.com/Melon-Xu/TopoCellGen)  
 **Area**: Medical Imaging  
-**Keywords**: Digital Pathology, Topological Constraints, Diffusion Models, Cell Layout Generation, Persistent Homology
+**Keywords**: Digital Pathology, Topological Constraints, Diffusion Models, Cell Layout Generation, Persistent Homology  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/](https://en.papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/)  
 
 ## TL;DR
 

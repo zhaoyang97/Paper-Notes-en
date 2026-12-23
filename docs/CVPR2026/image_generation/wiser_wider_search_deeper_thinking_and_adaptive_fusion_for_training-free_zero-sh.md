@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 50b52d9e5977ed6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/) for clean math rendering, diagrams, and cross-venue search.
+
 # WISER: Wider Search, Deeper Thinking, and Adaptive Fusion for Training-Free Zero-Shot Composed Image Retrieval
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23029](https://arxiv.org/abs/2602.23029)  
 **Code**: [https://github.com/Physicsmile/WISER](https://github.com/Physicsmile/WISER)  
 **Area**: Image Generation  
-**Keywords**: Composed Image Retrieval, Zero-Shot, T2I+I2I Fusion, Self-Reflective Refinement, VLM Verifier, CLIP
+**Keywords**: Composed Image Retrieval, Zero-Shot, T2I+I2I Fusion, Self-Reflective Refinement, VLM Verifier, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/](https://en.papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/)  
 
 ## TL;DR
 

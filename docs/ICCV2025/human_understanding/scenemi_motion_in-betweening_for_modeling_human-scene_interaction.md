@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaa4c3d35038f5a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/scenemi_motion_in-betweening_for_modeling_human-scene_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/scenemi_motion_in-betweening_for_modeling_human-scene_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneMI: Motion In-betweening for Modeling Human-Scene Interactions
 
 **Conference**: ICCV 2025  
 **arXiv**: [2503.16289](https://arxiv.org/abs/2503.16289)  
 **Code**: [inwoohwang.me/SceneMI](http://inwoohwang.me/SceneMI)  
 **Area**: Human Understanding  
-**Keywords**: Human-scene interaction, motion in-betweening, diffusion models, scene encoding, keyframe animation
+**Keywords**: Human-scene interaction, motion in-betweening, diffusion models, scene encoding, keyframe animation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/scenemi_motion_in-betweening_for_modeling_human-scene_interaction/](https://en.papernotes.org/ICCV2025/human_understanding/scenemi_motion_in-betweening_for_modeling_human-scene_interaction/)  
 
 ## TL;DR
 

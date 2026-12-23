@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7b66185831059602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/hear_what_you_see_video-to-audio_generation_with_diffusion_transformer_and_seman/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/hear_what_you_see_video-to-audio_generation_with_diffusion_transformer_and_seman/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hear What You See: Video-to-Audio Generation with Diffusion Transformer and Semantic-Temporal Alignment-Ranked Direct Preference Optimization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7b66185831059602
 **Code**: [Project Page VisioSonic](https://kaiw7.github.io/VisioSonic/)  
 **Area**: Video-to-Audio Generation / Diffusion Models / Multi-modal Alignment  
 **Keywords**: Video-to-Audio Generation, Diffusion Transformer, Rectified Flow Matching, Direct Preference Optimization (DPO), Temporal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/hear_what_you_see_video-to-audio_generation_with_diffusion_transformer_and_seman/](https://en.papernotes.org/CVPR2026/audio_speech/hear_what_you_see_video-to-audio_generation_with_diffusion_transformer_and_seman/)  
 
 ## TL;DR
 VisioSonic utilizes a dual-stream condition of "CLIP low-frame-rate semantics + Synchformer high-frame-rate temporal" fed into a video-text-audio co-attention Diffusion Transformer for rectified flow matching to generate dubbing for silent videos. It further maximizes semantic and temporal alignment using STAR-DPO, a fully automated preference optimization requiring no human annotation. With only 151M trainable parameters (the fewest among similar works), it achieves the strongest distribution matching and audio-visual synchronization on VGGSound.

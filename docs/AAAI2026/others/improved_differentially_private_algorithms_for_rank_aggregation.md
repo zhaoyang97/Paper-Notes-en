@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e8e26c3b36a69466
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/improved_differentially_private_algorithms_for_rank_aggregation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/improved_differentially_private_algorithms_for_rank_aggregation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Differentially Private Algorithms for Rank Aggregation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11319](https://arxiv.org/abs/2511.11319)  
 **Code**: None  
 **Area**: Other
-**Keywords**: differential privacy, rank aggregation, Kemeny ranking, footrule distance, approximation algorithms
+**Keywords**: differential privacy, rank aggregation, Kemeny ranking, footrule distance, approximation algorithms  
+**Web**: [https://en.papernotes.org/AAAI2026/others/improved_differentially_private_algorithms_for_rank_aggregation/](https://en.papernotes.org/AAAI2026/others/improved_differentially_private_algorithms_for_rank_aggregation/)  
 
 ## TL;DR
 

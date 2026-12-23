@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e5821fde1dc0e876
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Empirical Study on LLM-based Agents for Automated Bug Fixing
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.10213](https://arxiv.org/abs/2411.10213)  
 **Code**: [github](https://github.com/ResearchOpenRepos/bug_fixing_agent_empirical_study)  
 **Area**: LLM Agent  
-**Keywords**: Automated Bug Fixing, LLM Agent, SWE-bench, Fault Localization, Bug Reproduction
+**Keywords**: Automated Bug Fixing, LLM Agent, SWE-bench, Fault Localization, Bug Reproduction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/](https://en.papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/)  
 
 ## TL;DR
 This paper systematically analyzes the top six LLM-based bug-fixing systems on SWE-bench Verified, revealing the capabilities and future directions of current agent systems across three dimensions: overall fixing effectiveness, fault localization accuracy, and the utility of bug reproduction.

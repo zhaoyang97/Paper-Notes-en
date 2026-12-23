@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 79efc19f9d3f5e49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisjunctiveNet: Neural Symbolic Learning via Differentiable Convexified Optimization Layers
 
 **Conference**: ICML2026  
 **arXiv**: [2605.30456](https://arxiv.org/abs/2605.30456)  
 **Code**: https://github.com/li-group/DisjunctiveNet.jl  
 **Area**: Neuro-symbolic Learning / Differentiable Optimization Layers  
-**Keywords**: Disjunctive Constraints, Convex Hull Relaxation, Differentiable LP Layers, Hard Constraint Satisfaction, Input-dependent Rules
+**Keywords**: Disjunctive Constraints, Convex Hull Relaxation, Differentiable LP Layers, Hard Constraint Satisfaction, Input-dependent Rules  
+**Web**: [https://en.papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/](https://en.papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/)  
 
 ## TL;DR
 The authors formulate "input-dependent if-then logical rules" as disjunctive constraints representing the union of polyhedra. By utilizing a sequence of basic steps to convexify Conjunctive Normal Form (CNF) into the convex hull of Disjunctive Normal Form (DNF), they derive a differentiable LP projection layer. Neural network outputs passing through this layer precisely satisfy the original MILP-level constraints during both training and inference.

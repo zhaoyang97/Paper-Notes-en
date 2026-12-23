@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a38ee359d146b74e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/citynav_a_large-scale_dataset_for_real-world_aerial_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/citynav_a_large-scale_dataset_for_real-world_aerial_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CityNav: A Large-Scale Dataset for Real-World Aerial Navigation
 
 **Conference**: ICCV 2025
 **arXiv**: [2406.14240](https://arxiv.org/abs/2406.14240)  
 **Code**: [Project Page](https://water-cookie.github.io/city-nav-proj/)  
 **Area**: Remote Sensing / Aerial Navigation
-**Keywords**: Vision-and-Language Navigation, UAV, Real World, Geo-Semantic Map, Large-Scale Dataset
+**Keywords**: Vision-and-Language Navigation, UAV, Real World, Geo-Semantic Map, Large-Scale Dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/citynav_a_large-scale_dataset_for_real-world_aerial_navigation/](https://en.papernotes.org/ICCV2025/remote_sensing/citynav_a_large-scale_dataset_for_real-world_aerial_navigation/)  
 
 ## TL;DR
 

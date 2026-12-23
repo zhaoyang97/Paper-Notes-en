@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3a0a62982774c0fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # KL-Regularized Reinforcement Learning for Generative Modelling is Designed to Mode Collapse
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3a0a62982774c0fe
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Generative Post-training  
 **Keywords**: KL-regularized RL, mode collapse, diversity, variational inference, RLHF, reward recalibration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/](https://en.papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/)  
 
 ## TL;DR
 This paper proves from a variational inference perspective that diversity collapse in KL-regularized RL is not an optimization failure but an inherent property of the target distribution being constructed as unimodal. Under common hyperparameters, even a perfect global optimum will collapse to a single high-reward mode. Based on this, the authors propose MARA (Mode-Anchored Reward Augmentation), which spreads the target distribution uniformly across all high-reward regions with just two lines of code change.

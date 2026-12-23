@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89f67ad4a0848b42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Loss-Guided Auxiliary Agents for Overcoming Mode Collapse in GFlowNets
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.15251](https://arxiv.org/abs/2505.15251)  
 **Code**: Available  
 **Area**: Generative Flow Networks / Exploration
-**Keywords**: GFlowNet, mode collapse, auxiliary agent, loss-guided, diversity sampling
+**Keywords**: GFlowNet, mode collapse, auxiliary agent, loss-guided, diversity sampling  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/](https://en.papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/)  
 
 ## TL;DR
 This paper proposes LGGFN (Loss-Guided GFlowNets), in which the exploration of an auxiliary GFlowNet is directly driven by the training loss of the primary GFlowNet. The auxiliary agent's reward is defined as $R_{aux}(x) = R(x) + \lambda \cdot L_{main}(x)$, prioritizing regions where the primary model is least well-understood. On grid, sequence generation, and Bayesian structure learning tasks, LGGFN discovers 40× more unique modes and reduces exploration error by 99%.

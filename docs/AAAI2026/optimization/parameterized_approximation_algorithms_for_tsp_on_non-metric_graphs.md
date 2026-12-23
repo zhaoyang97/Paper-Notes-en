@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 422a39d126e62b12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameterized Approximation Algorithms for TSP on Non-Metric Graphs
 
 **Conference**: AAAI 2026  
 **arXiv**: [2503.03642](https://arxiv.org/abs/2503.03642)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Traveling Salesman Problem, Parameterized Approximation Algorithm, Non-Metric Graphs, Fixed-Parameter Tractable, Triangle Inequality
+**Keywords**: Traveling Salesman Problem, Parameterized Approximation Algorithm, Non-Metric Graphs, Fixed-Parameter Tractable, Triangle Inequality  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/](https://en.papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/)  
 
 ## TL;DR
 

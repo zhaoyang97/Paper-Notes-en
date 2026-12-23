@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fc04554404e6868f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/from_infusion_to_assimilation_distillation_for_medical_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/from_infusion_to_assimilation_distillation_for_medical_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Infusion to Assimilation Distillation for Medical Image Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fc04554404e6868f
 **Code**: https://github.com/hjklearn/IAD  
 **Area**: Medical Imaging  
 **Keywords**: Knowledge Distillation, Medical Image Segmentation, SAM, Prototype Alignment, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/from_infusion_to_assimilation_distillation_for_medical_image_segmentation/](https://en.papernotes.org/CVPR2026/medical_imaging/from_infusion_to_assimilation_distillation_for_medical_image_segmentation/)  
 
 ## TL;DR
 Addressing the issue where existing Knowledge Distillation (KD) "simply pours knowledge in without allowing the student to digest it," leading to degraded generalization, this paper proposes a two-stage framework, IAD. It first "infuses" the semantic knowledge of a SAM teacher into a lightweight student via soft labels and class-weighted prototype alignment, then "assimilates" the knowledge through contrastive semantic self-optimization and reverse feature constraints to preserve the student's inherent advantages. It achieves DICE improvements of 4.32%, 1.85%, and 2.42% on Synapse, ACDC, and Polyp datasets, respectively, with an average cross-dataset generalization gain of 4.16%.

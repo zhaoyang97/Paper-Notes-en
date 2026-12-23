@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75f6f02e0b8aa19c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/rasp_revisiting_3d_anamorphic_art_for_shadow-guided_packing_of_irregular_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/rasp_revisiting_3d_anamorphic_art_for_shadow-guided_packing_of_irregular_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # RASP: Revisiting 3D Anamorphic Art for Shadow-Guided Packing of Irregular Objects
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02465](https://arxiv.org/abs/2504.02465)  
 **Code**: None (Project Page available)  
 **Area**: Others  
-**Keywords**: Irregular Object Packing, 3D Anamorphic Art, Differentiable Rendering, Shadow-Guided Optimization, SDF Collision Detection
+**Keywords**: Irregular Object Packing, 3D Anamorphic Art, Differentiable Rendering, Shadow-Guided Optimization, SDF Collision Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/others/rasp_revisiting_3d_anamorphic_art_for_shadow-guided_packing_of_irregular_objects/](https://en.papernotes.org/CVPR2025/others/rasp_revisiting_3d_anamorphic_art_for_shadow-guided_packing_of_irregular_objects/)  
 
 ## TL;DR
 

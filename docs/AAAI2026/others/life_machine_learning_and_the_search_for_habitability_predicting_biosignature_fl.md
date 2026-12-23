@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d05084fbec4e9b72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Life, Machine Learning, and the Search for Habitability: Predicting Biosignature Fluxes for the Habitable Worlds Observatory
 
 **Conference**: AAAI 2026 (IAAI Emerging Applications)  
 **arXiv**: [2601.12557](https://arxiv.org/abs/2601.12557)  
 **Code**: None  
 **Area**: Scientific Applications / Astronomy  
-**Keywords**: Exoplanets, Biosignatures, Spectral Analysis, Bayesian CNN, Attention Mechanism
+**Keywords**: Exoplanets, Biosignatures, Spectral Analysis, Bayesian CNN, Attention Mechanism  
+**Web**: [https://en.papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/](https://en.papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/)  
 
 ## TL;DR
 

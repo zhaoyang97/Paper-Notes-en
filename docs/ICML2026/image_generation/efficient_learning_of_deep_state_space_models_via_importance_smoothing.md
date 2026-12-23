@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3e6a390617cb6ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Learning of Deep State Space Models via Importance Smoothing
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21108](https://arxiv.org/abs/2605.21108)  
 **Code**: https://github.com/John-JoB/parallel-variational-sequential-monte-carlo (Available)  
 **Area**: Time Series / Probabilistic Deep Learning / State Space Models  
-**Keywords**: Deep State Space Models, Sequential Monte Carlo, Importance Smoothing, Parallel prefix scan, Variational Inference
+**Keywords**: Deep State Space Models, Sequential Monte Carlo, Importance Smoothing, Parallel prefix scan, Variational Inference  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/](https://en.papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/)  
 
 ## TL;DR
 This paper proposes Parallel Variational Monte Carlo (PVMC), which utilizes prefix/suffix associative scans to compute the importance-weighted marginal smoothing distributions of Deep State Space Models (DSSM) within an $\mathcal{O}(\log N \times \log T)$ span. Supporting both supervised state estimation and generative modeling, it achieves approximately 10× speedup over the fastest differentiable SMC baselines while providing higher accuracy.

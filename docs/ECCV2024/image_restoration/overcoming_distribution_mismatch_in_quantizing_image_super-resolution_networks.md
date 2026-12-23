@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8b2ad342ce8ce2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/overcoming_distribution_mismatch_in_quantizing_image_super-resolution_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/overcoming_distribution_mismatch_in_quantizing_image_super-resolution_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overcoming Distribution Mismatch in Quantizing Image Super-Resolution Networks
 
 **Conference**: ECCV 2024  
 **arXiv**: [2307.13337](https://arxiv.org/abs/2307.13337)  
 **Code**: [https://github.com/Cheeun/ODM](https://github.com/Cheeun/ODM)  
 **Area**: Image Restoration  
-**Keywords**: image super-resolution, network quantization, distribution mismatch, quantization-aware training, gradient conflict
+**Keywords**: image super-resolution, network quantization, distribution mismatch, quantization-aware training, gradient conflict  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/overcoming_distribution_mismatch_in_quantizing_image_super-resolution_networks/](https://en.papernotes.org/ECCV2024/image_restoration/overcoming_distribution_mismatch_in_quantizing_image_super-resolution_networks/)  
 
 ## TL;DR
 

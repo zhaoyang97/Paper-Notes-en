@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d245634b32c4b53a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging SFT and RL: Dynamic Policy Optimization for Robust Reasoning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.08926](https://arxiv.org/abs/2604.08926)  
 **Code**: [GitHub](https://github.com/Tocci-Zhu/DYPO)  
 **Area**: Reinforcement Learning  
-**Keywords**: SFT and RL integration, Bias-variance tradeoff, Dynamic difficulty grading, Multi-teacher distillation, Gradient variance reduction
+**Keywords**: SFT and RL integration, Bias-variance tradeoff, Dynamic difficulty grading, Multi-teacher distillation, Gradient variance reduction  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/](https://en.papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/)  
 
 ## TL;DR
 Ours proposes DYPO (Dynamic Policy Optimization), which routes samples to different optimization paths based on dynamic difficulty grading—Hard samples utilize multi-teacher distillation to reduce SFT bias, while Mid samples use Group Alignment Loss to reduce RL variance. This achieves an average gain of 4.8% on mathematical reasoning benchmarks and 13.3% on OOD tasks.

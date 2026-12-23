@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caae8f87c1418d0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # EarlyTom: Early Token Compression Completes Fast Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.30010](https://arxiv.org/abs/2605.30010)  
 **Code**: https://viridisgreen.github.io/EarlyTom (Project Homepage)  
 **Area**: Video Understanding / Video-LLM Inference Acceleration  
-**Keywords**: Visual token compression, Video large models, TTFT, Frame merging, Training-free
+**Keywords**: Visual token compression, Video large models, TTFT, Frame merging, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/)  
 
 ## TL;DR
 EarlyTom is a training-free video token compression framework that shifts the compression point from "after the visual encoder" to "inside the visual encoder" via intra-encoder frame merging, paired with a decoupled spatial token selection strategy. On LLaVA-OneVision-7B, it reduces Time-to-First-Token (TTFT) by up to $2.65\times$ and FLOPs by 61%, while maintaining over 96% of the full-token baseline accuracy.

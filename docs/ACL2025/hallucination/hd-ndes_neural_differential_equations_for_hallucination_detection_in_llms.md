@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cc32c7e50e22bfc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/hd-ndes_neural_differential_equations_for_hallucination_detection_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/hd-ndes_neural_differential_equations_for_hallucination_detection_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00088](https://arxiv.org/abs/2506.00088)  
 **Area**: Hallucination Detection  
 **Keywords**: Hallucination Detection, Neural ODE, Neural CDE, Neural SDE, Hidden State Trajectories, Classifiers  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/hd-ndes_neural_differential_equations_for_hallucination_detection_in_llms/](https://en.papernotes.org/ACL2025/hallucination/hd-ndes_neural_differential_equations_for_hallucination_detection_in_llms/)  
 
 ## TL;DR
 

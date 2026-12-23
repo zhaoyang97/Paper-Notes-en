@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8f9b398640489beb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MGGTalk: Monocular and Generalizable Gaussian Talking Head Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00665](https://arxiv.org/abs/2504.00665)  
 **Code**: [Project Homepage](https://scut-mmpr.github.io/MGGTalk-Homepage/)  
 **Area**: Human Understanding  
-**Keywords**: Talking head generation, 3D Gaussian Splatting, Monocular training, Facial symmetry prior, Depth estimation, Generalizable
+**Keywords**: Talking head generation, 3D Gaussian Splatting, Monocular training, Facial symmetry prior, Depth estimation, Generalizable  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/](https://en.papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/)  
 
 ## TL;DR
 

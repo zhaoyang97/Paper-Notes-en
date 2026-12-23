@@ -16,13 +16,17 @@ tags:
 - Red Teaming
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI Agents May Always Fall for Prompt Injections
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.17634](https://arxiv.org/abs/2605.17634)  
 **Paper**: [https://arxiv.org/abs/2605.17634](https://arxiv.org/abs/2605.17634)  
 **Area**: Safety  
-**Keywords**: Prompt Injection, Agent Security, Contextual Integrity, Delegation Norms, Red Teaming
+**Keywords**: Prompt Injection, Agent Security, Contextual Integrity, Delegation Norms, Red Teaming  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/](https://en.papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/)  
 
 ## TL;DR
 This paper demonstrates that the prevailing "data-instruction separation" defense paradigm fundamentally fails against contextual manipulation attacks, recasts prompt injection through the lens of Contextual Integrity (CI), and establishes an impossibility result showing that autonomous agents face an inherent tradeoff between over-compliance and under-compliance.

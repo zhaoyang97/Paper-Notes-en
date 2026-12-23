@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c71aa7bf66af7e11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improve Vision Language Model Chain-of-thought Reasoning
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: c71aa7bf66af7e11
 **Code**: [https://github.com/RifleZhang/LLaVA-Reasoner-DPO](https://github.com/RifleZhang/LLaVA-Reasoner-DPO)  
 **Area**: LLM Reasoning  
 **Keywords**: Chain-of-thought, CoT Reasoning, Knowledge Distillation, DPO, Reinforcement Learning, VLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/](https://en.papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/)  
 
 ## TL;DR
 By (1) performing SFT on 193K multi-task CoT reasoning data distilled from GPT-4o, and (2) utilizing model-self-generated reasoning chains to construct positive and negative sample pairs for DPO reinforcement learning, the chain-of-thought reasoning capability of VLMs is significantly enhanced, with an average improvement of +11.7% in CoT prediction, and +7.3% in direct answering.

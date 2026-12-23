@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9852497e730f0f61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Evolution Operator Learning for High-Dimensional Dynamical Systems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ku3kLJle7Q](https://openreview.net/forum?id=Ku3kLJle7Q)  
 **Code**: https://github.com/pietronvll/encoderops  
 **Area**: Dynamical Systems / Operator Learning / Self-Supervised Representation Learning  
-**Keywords**: Evolution operator, Koopman/Transfer operator, Spectral decomposition, Contrastive learning, Transferable representation
+**Keywords**: Evolution operator, Koopman/Transfer operator, Spectral decomposition, Contrastive learning, Transferable representation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/](https://en.papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/)  
 
 ## TL;DR
 This paper reformulates "learning evolution operators for high-dimensional dynamical systems" as an **encoder-only self-supervised contrastive learning problem**. By using bilinear similarity $\langle\phi(x_t), P\phi(x_{t+1})\rangle$ to model the density ratio of state transitions, the authors prove it is equivalent to least-squares operator estimation and negative VAMP-2 scores under an optimal predictor. The method automatically extracts interpretable slow modes across three large-scale scientific systems—protein folding, molecular binding, and global climate (ENSO)—enabling cross-system representation transfer.

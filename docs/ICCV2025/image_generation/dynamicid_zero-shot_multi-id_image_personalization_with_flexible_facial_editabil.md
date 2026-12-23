@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d563d0f22847ebcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynamicID: Zero-Shot Multi-ID Image Personalization with Flexible Facial Editability
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: d563d0f22847ebcb
 - **Code**: Not released
 - **Area**: Image Generation
 - **Keywords**: personalized image generation, multi-ID generation, facial editing, attention mechanism, diffusion models
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/](https://en.papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/)
 
 ## TL;DR
 

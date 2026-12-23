@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2528c3041538af4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Build Agent Advocates, Not Platform Agents
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.04345](https://arxiv.org/abs/2505.04345)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: LLM Agent, Platform Economy, User Autonomy, Digital Rights, Agent Advocates
+**Keywords**: LLM Agent, Platform Economy, User Autonomy, Digital Rights, Agent Advocates  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/](https://en.papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/)  
 
 ## TL;DR
 A position paper arguing that language model agents (LMAs), if controlled by platform companies, will become "platform agents" that exacerbate surveillance, lock-in, and attention manipulation. The authors propose developing user-controlled "agent advocates" to protect individual autonomy, recommending three key interventions: open models/compute, interoperability standards, and market regulation.

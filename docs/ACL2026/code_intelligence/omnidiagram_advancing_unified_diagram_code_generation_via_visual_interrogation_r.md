@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd439c27a77d50cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/omnidiagram_advancing_unified_diagram_code_generation_via_visual_interrogation_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/omnidiagram_advancing_unified_diagram_code_generation_via_visual_interrogation_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniDiagram: Advancing Unified Diagram Code Generation via Visual Interrogation Reward
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05514](https://arxiv.org/abs/2604.05514)  
 **Code**: [GitHub](https://github.com/Haoyue-Yang/OmniDiagram)  
 **Area**: Code Intelligence / Multimodal Code Generation  
-**Keywords**: Diagram code generation, VQA reward, Reinforcement Learning, Unified framework, Multimodal
+**Keywords**: Diagram code generation, VQA reward, Reinforcement Learning, Unified framework, Multimodal  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/omnidiagram_advancing_unified_diagram_code_generation_via_visual_interrogation_r/](https://en.papernotes.org/ACL2026/code_intelligence/omnidiagram_advancing_unified_diagram_code_generation_via_visual_interrogation_r/)  
 
 ## TL;DR
 

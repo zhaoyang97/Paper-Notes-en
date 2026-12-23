@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c3f9492ae74345e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # FrontierCO: Real-World and Large-Scale Evaluation of Machine Learning Solvers for Combinatorial Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.16952](https://arxiv.org/abs/2505.16952)  
 **Code**: [HuggingFace](https://huggingface.co/datasets/CO-Bench/FrontierCO)  
 **Area**: Agent / Combinatorial Optimization  
-**Keywords**: combinatorial optimization, ML solver, benchmark, real-world instances, LLM agent
+**Keywords**: combinatorial optimization, ML solver, benchmark, real-world instances, LLM agent  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/](https://en.papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/)  
 
 ## TL;DR
 FrontierCO is a large-scale real-world benchmark covering 8 categories of combinatorial optimization (CO) problems (TSP, MIS, CVRP, etc.). It evaluates 16 ML solvers (neural methods + LLM Agents) against SOTA traditional solvers, finding that ML methods still lag significantly behind traditional approaches on structurally complex and extreme-scale instances, despite showing potential in specific scenarios.

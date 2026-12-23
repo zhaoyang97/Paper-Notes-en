@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9741c7e28726adc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/blessing_of_multilinguality_a_systematic_analysis_of_multilingual_in-context_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/blessing_of_multilinguality_a_systematic_analysis_of_multilingual_in-context_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blessing of Multilinguality: A Systematic Analysis of Multilingual In-Context Learning
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2502.11364](https://arxiv.org/abs/2502.11364)  
 **Code**: [GitHub](https://github.com/yileitu/multilingual_icl)  
 **Area**: Multilingual Translation  
-**Keywords**: multilingual ICL, cross-lingual transfer, low-resource languages, in-context learning, prompting strategies
+**Keywords**: multilingual ICL, cross-lingual transfer, low-resource languages, in-context learning, prompting strategies  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/blessing_of_multilinguality_a_systematic_analysis_of_multilingual_in-context_lea/](https://en.papernotes.org/ACL2025/multilingual_mt/blessing_of_multilinguality_a_systematic_analysis_of_multilingual_in-context_lea/)  
 
 ## TL;DR
 

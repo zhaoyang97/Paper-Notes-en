@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f65df66631d3cc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Reasoning Framework for Holistic Zero-Shot Video Anomaly Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00962](https://arxiv.org/abs/2511.00962)  
 **Code**: [https://rathgrith.github.io/Unified_Frame_VAA/](https://rathgrith.github.io/Unified_Frame_VAA/)  
 **Area**: Interpretability
-**Keywords**: Video Anomaly Detection, Zero-Shot, Chain-of-Thought Reasoning, VLM, Anomaly Localization & Understanding
+**Keywords**: Video Anomaly Detection, Zero-Shot, Chain-of-Thought Reasoning, VLM, Anomaly Localization & Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/](https://en.papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/)  
 
 ## TL;DR
 A fully zero-shot, training-free video anomaly analysis framework that employs Intra-Task Reasoning (confidence-gated self-refinement) and Inter-Task Chaining (cascaded prompt passing from temporal detection to spatial localization to semantic understanding), achieving comprehensive improvements of 4–6% AUC over prior zero-shot methods across 4 benchmarks.

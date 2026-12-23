@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fbebcada426042aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/estimating_worst-case_frontier_risks_of_open-weight_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/estimating_worst-case_frontier_risks_of_open-weight_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating Worst-Case Frontier Risks of Open-Weight LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fbebcada426042aa
 **Code**: Not open-sourced (MFT model weights not released)  
 **Area**: LLM Safety / Frontier Risk Assessment  
 **Keywords**: Open-weight models, Malicious Fine-tuning, Bio-risks, Cybersecurity risks, Marginal risk, Preparedness Framework  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/estimating_worst-case_frontier_risks_of_open-weight_llms/](https://en.papernotes.org/ICLR2026/llm_safety/estimating_worst-case_frontier_risks_of_open-weight_llms/)  
 
 ## TL;DR
 Before releasing gpt-oss, OpenAI proactively utilized "Malicious Fine-Tuning (MFT)" to maximize the model's capabilities in the high-risk domains of biology and cybersecurity to estimate the worst-case risks of open-weight release. The conclusion is that even under the strongest adversarial pressure, gpt-oss does not outperform the closed-source o3 and does not substantially advance the existing open-source capability frontier, thereby resulting in limited net additional harm.

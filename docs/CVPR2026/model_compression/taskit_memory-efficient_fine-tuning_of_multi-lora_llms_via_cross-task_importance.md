@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1dd35048e1f101bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/taskit_memory-efficient_fine-tuning_of_multi-lora_llms_via_cross-task_importance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/taskit_memory-efficient_fine-tuning_of_multi-lora_llms_via_cross-task_importance/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaskIT: Memory-Efficient Fine-Tuning of Multi-LoRA LLMs via Cross-Task Importance Transfer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_TaskIT_Memory-Efficient_Fine-Tuning_of_Multi-LoRA_LLMs_via_Cross-Task_Importance_Transfer_CVPR_2026_paper.html)  
 **Code**: https://github.com/haojuns/TaskIT  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Multi-LoRA, Sparse Fine-Tuning, On-device Deployment, Cross-task Transfer, Memory Budget
+**Keywords**: Multi-LoRA, Sparse Fine-Tuning, On-device Deployment, Cross-task Transfer, Memory Budget  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/taskit_memory-efficient_fine-tuning_of_multi-lora_llms_via_cross-task_importance/](https://en.papernotes.org/CVPR2026/model_compression/taskit_memory-efficient_fine-tuning_of_multi-lora_llms_via_cross-task_importance/)  
 
 ## TL;DR
 TaskIT adapts Multi-LoRA LLMs to new tasks on memory-constrained edge devices: it predicts the importance of each candidate LoRA position using "Cross-Task Transfer" without training any new modules, accurately estimates activation memory on Transformers using a "Block-level Memory Predictor," and finally selects LoRA positions, quantities, and ranks within a memory budget using a dynamic programming scheduler, achieving a superior accuracy-memory trade-off compared to Zero-FT, non-LoRA, and existing LoRA fine-tuning methods.

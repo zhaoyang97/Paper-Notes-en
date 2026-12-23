@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 941e43fe9148a88b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/context_informs_pragmatic_interpretation_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/context_informs_pragmatic_interpretation_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context Informs Pragmatic Interpretation in Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03908](https://arxiv.org/abs/2511.03908)  
 **Code**: [GitHub](https://github.com/benpry/vlm-tg-context/tree/coginterp)  
 **Area**: Multimodal VLM
-**Keywords**: Pragmatic reasoning, reference games, context sensitivity, cognitive evaluation of VLMs, abstract visual reasoning
+**Keywords**: Pragmatic reasoning, reference games, context sensitivity, cognitive evaluation of VLMs, abstract visual reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/context_informs_pragmatic_interpretation_in_vision-language_models/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/context_informs_pragmatic_interpretation_in_vision-language_models/)  
 
 ## TL;DR
 

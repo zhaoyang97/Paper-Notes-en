@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76c966f0acab74f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # VITAL: Vision-Encoder-centered Pre-training for LMMs in Visual Quality Assessment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_VITAL_Vision-Encoder-centered_Pre-training_for_LMMs_in_Visual_Quality_Assessment_CVPR_2026_paper.html)  
 **Code**: https://github.com/jzhws/VITAL-Series (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Quality Assessment, Large Multimodal Models, Vision Encoder Pre-training, Machine Annotation, Structural Transfer
+**Keywords**: Visual Quality Assessment, Large Multimodal Models, Vision Encoder Pre-training, Machine Annotation, Structural Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/)  
 
 ## TL;DR
 VITAL automatically annotates 4.58 million vision-language pairs using six scoring models followed by multi-LMM cross-review. By **freezing the LLM and training only the vision encoder** via generative pre-training, it produces a foundation vision encoder for visual quality assessment that generalizes across image/video scoring and descriptions while being seamlessly transferable to arbitrary LLM decoders.

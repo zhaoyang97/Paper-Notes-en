@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 981b8aac4d790846
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Legal Reasoning Traces with Legal Issue Tree Rubrics
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.01020](https://arxiv.org/abs/2512.01020)  
 **Code**: Claimed fully open-source (GitHub repo)  
 **Area**: LLM Evaluation / Legal / Reasoning Chain Evaluation  
-**Keywords**: legal judgment prediction, issue tree, rubric-based judge, RAG, GRPO
+**Keywords**: legal judgment prediction, issue tree, rubric-based judge, RAG, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/](https://en.papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/)  
 
 ## TL;DR
 LEGIT automatically extracts "hierarchical issue trees" from Korean civil/administrative judgments to serve as rubrics. This allows LLM-as-a-judge to evaluate both "issue coverage" and "issue correctness." The study reveals complementary effects between RAG and RL in legal reasoning: RAG improves comprehensiveness, while RL sacrifices coverage for higher correctness.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6401db6ba32a860
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/mmpb_its_time_for_multi-modal_personalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/mmpb_its_time_for_multi-modal_personalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMPB: It's Time for Multi-Modal Personalization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.22820](https://arxiv.org/abs/2509.22820)  
 **Code**: [https://aidaslab.github.io/MMPB](https://aidaslab.github.io/MMPB) (project page)  
 **Area**: Recommender Systems
-**Keywords**: VLM, Personalization, benchmark, visual question answering, Cold-start
+**Keywords**: VLM, Personalization, benchmark, visual question answering, Cold-start  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/mmpb_its_time_for_multi-modal_personalization/](https://en.papernotes.org/NeurIPS2025/recommender/mmpb_its_time_for_multi-modal_personalization/)  
 
 ## TL;DR
 This paper introduces MMPB, the first VLM personalization evaluation benchmark, comprising 111 personalizable concepts, 10k+ image-text QA pairs, and 15 task types. Evaluation of 23 VLMs reveals that even the strongest model, GPT-4o, performs poorly on personalization tasks, exposing critical limitations in preference reasoning, visual cue utilization, and conflicts between safety alignment and personalization.

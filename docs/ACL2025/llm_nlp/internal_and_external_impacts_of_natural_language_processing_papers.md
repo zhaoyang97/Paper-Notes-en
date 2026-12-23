@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e2d8e9a1ea86e56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/internal_and_external_impacts_of_natural_language_processing_papers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/internal_and_external_impacts_of_natural_language_processing_papers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Internal and External Impacts of Natural Language Processing Papers
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.16061](https://arxiv.org/abs/2505.16061)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: scientometrics, impact measurement, NLP research, citation analysis, external impact
+**Keywords**: scientometrics, impact measurement, NLP research, citation analysis, external impact  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/internal_and_external_impacts_of_natural_language_processing_papers/](https://en.papernotes.org/ACL2025/llm_nlp/internal_and_external_impacts_of_natural_language_processing_papers/)  
 
 ## TL;DR
 

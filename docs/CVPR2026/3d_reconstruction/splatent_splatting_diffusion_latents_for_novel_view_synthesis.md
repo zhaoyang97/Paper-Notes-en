@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f8d3bb79a4b73ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splatent: Splatting Diffusion Latents for Novel View Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.09923](https://arxiv.org/abs/2512.09923)  
 **Code**: https://orhir.github.io/Splatent (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Latent Radiation Fields, 3D Gaussian Splatting, Multi-view Attention, One-step Diffusion, VAE Latent Space
+**Keywords**: Latent Radiation Fields, 3D Gaussian Splatting, Multi-view Attention, One-step Diffusion, VAE Latent Space  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/](https://en.papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/)  
 
 ## TL;DR
 Splatent performs 3DGS reconstruction within a frozen diffusion VAE latent space. It utilizes a one-step diffusion model combined with multi-view self-attention to inject high-frequency details—previously "averaged out" by 3D optimization—from neighboring reference views back into the rendered novel view latents. This approach achieves SOTA in latent-space novel view synthesis while preserving the reconstruction quality of the pre-trained VAE.

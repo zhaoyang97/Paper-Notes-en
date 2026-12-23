@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c42597988c6591e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.07327](https://arxiv.org/abs/2511.07327)  
 **Code**: Available  
 **Area**: LLM Efficiency  
-**Keywords**: Deep Research Agents, Iterative Workspace, MDP Framework, Interaction Scaling, Reinforcement Learning
+**Keywords**: Deep Research Agents, Iterative Workspace, MDP Framework, Interaction Scaling, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/](https://en.papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/)  
 
 ## TL;DR
 IterResearch proposes an MDP-based iterative deep research paradigm. By replacing linear context accumulation with periodic workspace reconstruction, the agent scales to 2048 interactions within a 40K context limit (improving performance from 3.5% to 42.5%), outperforming open-source agents by 14.5 percentage points on average across six benchmarks.

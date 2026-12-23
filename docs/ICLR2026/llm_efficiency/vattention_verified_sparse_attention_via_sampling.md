@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 634a58e11a72bc5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # vAttention: Verified Sparse Attention via Sampling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zzTDulLys0](https://openreview.net/forum?id=zzTDulLys0)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Sparse Attention  
-**Keywords**: Sparse Attention, KV Cache, Sampling Estimation, Approximation Guarantees, Long Context Decoding
+**Keywords**: Sparse Attention, KV Cache, Sampling Estimation, Approximation Guarantees, Long Context Decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/](https://en.papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/)  
 
 ## TL;DR
 vAttention unifies "deterministic top-k selection of key tokens" and "random sampling of the long tail" into a single attention calculation framework. By using the Central Limit Theorem to adaptively determine the sampling budget, it provides the first user-specified $(\epsilon, \delta)$ approximation guarantee for each attention head. On RULER-HARD at 10% sparsity, it outperforms HashAttention by approximately 4.5 percentage points.

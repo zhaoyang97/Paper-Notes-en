@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ce641d07e78a1e66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # PartCo: Part-Level Correspondence Priors Enhance Category Discovery
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.22769](https://arxiv.org/abs/2509.22769)  
 **Code**: To be confirmed  
 **Area**: Self-Supervised Learning / Open-World Vision  
-**Keywords**: Category Discovery, Part-Level Correspondence, ViT Features, Part-Level Contrastive Learning
+**Keywords**: Category Discovery, Part-Level Correspondence, ViT Features, Part-Level Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/](https://en.papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/)  
 
 ## TL;DR
 PartCo introduces a **plug-and-play** framework to enhance Generalized Category Discovery by explicitly leveraging **part-level feature correspondences** inherent in Vision Transformer patch tokens, improving baselines like SimGCD / SPTNet / FlipClass by 2-10% across multiple benchmarks including CUB, Stanford-Cars, and ImageNet-100.

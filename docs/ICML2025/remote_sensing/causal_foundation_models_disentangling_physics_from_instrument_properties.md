@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f065c9747286410
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Foundation Models: Disentangling Physics from Instrument Properties
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.05333](https://arxiv.org/abs/2507.05333)  
 **Code**: None  
 **Area**: Remote Sensing  
-**Keywords**: Causal Foundation Models, Physics-Instrument Disentangling, Contrastive Learning, Time Series, Astronomical Observations
+**Keywords**: Causal Foundation Models, Physics-Instrument Disentangling, Contrastive Learning, Time Series, Astronomical Observations  
+**Web**: [https://en.papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/](https://en.papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/)  
 
 ## TL;DR
 Introduces a causally-driven foundation model that disentangles physical signals and instrumental effects from astronomical time series using a dual-encoder architecture and structured contrastive learning. By leveraging naturally occurring observational triplets (the same target observed by different instruments, or different targets observed by the same instrument), the proposed model significantly outperforms single latent space approaches in low-data regimes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 377f17f4e269137f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Reasoning with Hidden Thinking
 
 **Conference**: ICML 2026  
 **arXiv**: [2501.19201](https://arxiv.org/abs/2501.19201)  
 **Code**: https://github.com/shawnricecake/Heima  
 **Area**: Multimodal VLM / Efficient Inference / Latent Space Reasoning / CoT Compression  
-**Keywords**: Heima, thinking tokens, progressive distillation, information-theoretic bound, interpreter
+**Keywords**: Heima, thinking tokens, progressive distillation, information-theoretic bound, interpreter  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/](https://en.papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/)  
 
 ## TL;DR
 Heima distills each stage (summary / caption / reasoning) of lengthy Multimodal LLM (MLLM) Chains-of-Thought (CoT) into **a single special thinking token**. This allows the model to "think" in latent space, reducing the token count from the 100-200 range to 13-16 while achieving zero-shot accuracy more stable than LLaVA-CoT. An accompanying LLM "interpreter" is trained to reconstruct the textual reasoning chain from the thinking token's hidden states, empirically validating the information-theoretic upper bound of compression loss.

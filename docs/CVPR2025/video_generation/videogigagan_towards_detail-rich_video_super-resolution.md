@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c193303e007b6e4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/videogigagan_towards_detail-rich_video_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/videogigagan_towards_detail-rich_video_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoGigaGAN: Towards Detail-rich Video Super-Resolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2404.12388](https://arxiv.org/abs/2404.12388)  
 **Code**: [Project Page](http://videogigagan.github.io)  
 **Area**: Video Generation  
-**Keywords**: Video Super-Resolution, GAN, Temporal Consistency, High-Frequency Details, Anti-Aliasing
+**Keywords**: Video Super-Resolution, GAN, Temporal Consistency, High-Frequency Details, Anti-Aliasing  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/videogigagan_towards_detail-rich_video_super-resolution/](https://en.papernotes.org/CVPR2025/video_generation/videogigagan_towards_detail-rich_video_super-resolution/)  
 
 ## TL;DR
 

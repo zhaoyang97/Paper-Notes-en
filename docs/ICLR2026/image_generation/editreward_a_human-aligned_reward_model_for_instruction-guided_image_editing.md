@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59e09ccbeb44e4ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/editreward_a_human-aligned_reward_model_for_instruction-guided_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/editreward_a_human-aligned_reward_model_for_instruction-guided_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # EditReward: A Human-Aligned Reward Model for Instruction-Guided Image Editing
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.26346](https://arxiv.org/abs/2509.26346)  
 **Code**: [GitHub](https://tiger-ai-lab.github.io/EditReward)  
 **Area**: Image Editing / Reward Models  
-**Keywords**: Image Editing, Reward Model, Human Preference, Data Filtering, VLM
+**Keywords**: Image Editing, Reward Model, Human Preference, Data Filtering, VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/editreward_a_human-aligned_reward_model_for_instruction-guided_image_editing/](https://en.papernotes.org/ICLR2026/image_generation/editreward_a_human-aligned_reward_model_for_instruction-guided_image_editing/)  
 
 ## TL;DR
 

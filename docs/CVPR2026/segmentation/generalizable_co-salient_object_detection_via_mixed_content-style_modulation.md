@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9eadd3f6deb80c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Co-Salient Object Detection via Mixed Content-Style Modulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Generalizable_Co_Salient_Object_Detection_via_Mixed_Content-Style_Modulation_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Co-salient Object Detection / Segmentation  
-**Keywords**: Co-salient object detection, Domain generalization, Content-style modulation, CLIP semantic embedding, Style augmentation
+**Keywords**: Co-salient object detection, Domain generalization, Content-style modulation, CLIP semantic embedding, Style augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/](https://en.papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/)  
 
 ## TL;DR
 The paper proposes CoMCS, which leverages a dual approach of "content modulation + style modulation" to enhance the generalization of Co-Salient Object Detection (CoSOD) in unseen domains. Specifically, it employs CLIP semantic embeddings to inject domain-invariant scene structure priors (MCM), synthesizes expanded training domain styles using feature statistics (MSM), and pushes prototypes apart on a hypersphere using a uniformity loss (SCM). CoMCS outperforms 17 SOTA methods across four benchmarks, including a self-constructed unseen domain dataset (UND).

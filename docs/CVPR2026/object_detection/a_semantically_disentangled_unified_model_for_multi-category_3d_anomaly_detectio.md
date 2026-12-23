@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9092123d04cd0b1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Semantically Disentangled Unified Model for Multi-category 3D Anomaly Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25159](https://arxiv.org/abs/2603.25159)  
 **Code**: [Project Page](https://spoiuy3.github.io/SeDiR/)  
 **Area**: Object Detection
-**Keywords**: 3D Anomaly Detection, Unified Model, Semantic Disentanglement, Inter-category Entanglement, Contrastive Learning
+**Keywords**: 3D Anomaly Detection, Unified Model, Semantic Disentanglement, Inter-category Entanglement, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/](https://en.papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/)  
 
 ## TL;DR
 The SeDiR framework is proposed to achieve semantically disentangled unified 3D anomaly detection through three modules: Coarse-to-Fine Global Tokenization (CFGT), Category-Conditional Contrastive Learning (C3L), and Geometric-Guided Decoder (GGD). It addresses the Inter-Category Entanglement (ICE) problem and outperforms SOTA by 2.8% and 9.1% AUROC on Real3D-AD and Anomaly-ShapeNet, respectively.

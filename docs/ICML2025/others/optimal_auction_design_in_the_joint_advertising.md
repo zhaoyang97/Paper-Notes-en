@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b0b16922d479f55b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Auction Design in the Joint Advertising
 
 **Conference**: ICML2025  
 **arXiv**: [2507.07418](https://arxiv.org/abs/2507.07418)  
 **Code**: Not released  
 **Area**: Auction Design / Automated Mechanism Design  
-**Keywords**: Joint Advertising, Optimal Auction, BundleNet, Incentive Compatibility, Neural Network Mechanism Design
+**Keywords**: Joint Advertising, Optimal Auction, BundleNet, Incentive Compatibility, Neural Network Mechanism Design  
+**Web**: [https://en.papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/](https://en.papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/)  
 
 ## TL;DR
 

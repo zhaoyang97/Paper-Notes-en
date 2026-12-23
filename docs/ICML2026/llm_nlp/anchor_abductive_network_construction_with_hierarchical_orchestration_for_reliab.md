@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 495e9495c84a31c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/) for clean math rendering, diagrams, and cross-venue search.
+
 # ANCHOR: Abductive Network Construction with Hierarchical Orchestration for Reliable Probability Inference in Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10328](https://arxiv.org/abs/2605.10328)  
 **Code**: Not disclosed  
 **Area**: LLM Reasoning / Probabilistic Inference / Causal Bayesian Networks  
-**Keywords**: abductive reasoning, Bayesian inference, LLM uncertainty, causal Bayesian network, hierarchical factor space
+**Keywords**: abductive reasoning, Bayesian inference, LLM uncertainty, causal Bayesian network, hierarchical factor space  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/](https://en.papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/)  
 
 ## TL;DR
 ANCHOR constructs a dense factor space using "bottom-up abduction + hierarchical clustering." For downstream conditions, it performs coarse-to-fine retrieval to obtain a sparse set of relevant factors. It then aggregates posteriors by combining Naïve Bayes with a dynamically constructed Causal Bayesian Network (CBN) featuring latent variables. In high-risk LLM decision-making scenarios, it significantly reduces "unknown" predictions and improves probability calibration.

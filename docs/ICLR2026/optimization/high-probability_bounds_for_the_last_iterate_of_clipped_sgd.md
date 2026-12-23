@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3586f13cf2ce78d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Probability Bounds for the Last Iterate of Clipped SGD
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3586f13cf2ce78d8
 **Code**: Not public (pure theory + numerical simulation)  
 **Area**: optimization  
 **Keywords**: Clipped-SGD, heavy-tailed noise, last iterate, high-probability convergence bound, stochastic optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/](https://en.papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/)  
 
 ## TL;DR
 This paper provides the first high-probability convergence rate for the **last iterate** of Clipped-SGD under convex and smooth objectives with heavy-tailed noise (only finite $\alpha$-th moments, $\alpha\in(1,2]$). It also introduces a general technique to convert high-probability bounds into expectation bounds.

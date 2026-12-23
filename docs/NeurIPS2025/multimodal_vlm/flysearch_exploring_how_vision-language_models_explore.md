@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4b77e2c6f1ff2dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/flysearch_exploring_how_vision-language_models_explore/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/flysearch_exploring_how_vision-language_models_explore/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlySearch: Exploring how vision-language models explore
 
 **Conference**: NeurIPS 2025 (Datasets and Benchmarks Track)
 **arXiv**: [2506.02896](https://arxiv.org/abs/2506.02896)  
 **Code**: Available (environment, scenes, and codebase publicly released)  
 **Area**: Multimodal VLM / Embodied Intelligence / Benchmarking
-**Keywords**: vision-language models, object navigation, exploration capability, 3D environments, UAV
+**Keywords**: vision-language models, object navigation, exploration capability, 3D environments, UAV  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/flysearch_exploring_how_vision-language_models_explore/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/flysearch_exploring_how_vision-language_models_explore/)  
 
 ## TL;DR
 

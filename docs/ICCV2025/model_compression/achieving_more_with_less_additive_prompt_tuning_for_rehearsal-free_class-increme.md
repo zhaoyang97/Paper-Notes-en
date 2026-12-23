@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c9ded1aec4eef677
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/achieving_more_with_less_additive_prompt_tuning_for_rehearsal-free_class-increme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/achieving_more_with_less_additive_prompt_tuning_for_rehearsal-free_class-increme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Achieving More with Less: Additive Prompt Tuning for Rehearsal-Free Class-Incremental Learning
 
 **Conference**: ICCV 2025
 **Code**: Unavailable  
 **Area**: Model Compression
-**Keywords**: Class-Incremental Learning, Prompt Learning, Parameter-Efficient Fine-Tuning, Catastrophic Forgetting, Vision Transformer
+**Keywords**: Class-Incremental Learning, Prompt Learning, Parameter-Efficient Fine-Tuning, Catastrophic Forgetting, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/achieving_more_with_less_additive_prompt_tuning_for_rehearsal-free_class-increme/](https://en.papernotes.org/ICCV2025/model_compression/achieving_more_with_less_additive_prompt_tuning_for_rehearsal-free_class-increme/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 139e4a836891f5a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D4D: An Interactive Editable 4D World Model via 3D Video Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08536](https://arxiv.org/abs/2511.08536)  
 **Code**: [Project Page](https://yunhonghe1021.github.io/NOVA/)  
 **Area**: 4D Scene Generation / Interactive Visualization
-**Keywords**: 4D scene, WebGL, Gaussian Splatting, foveated rendering, VLM-guided
+**Keywords**: 4D scene, WebGL, Gaussian Splatting, foveated rendering, VLM-guided  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/](https://en.papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/)  
 
 ## TL;DR
 

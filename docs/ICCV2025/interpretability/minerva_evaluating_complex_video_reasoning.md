@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4a1ad472149a63d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/minerva_evaluating_complex_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/minerva_evaluating_complex_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minerva: Evaluating Complex Video Reasoning
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.00681](https://arxiv.org/abs/2505.00681)  
 **Code**: [GitHub](https://github.com/google-deepmind/neptune?tab=readme-ov-file#minerva)  
 **Area**: Interpretability
-**Keywords**: video reasoning, reasoning trace evaluation, video QA, benchmark, reasoning error taxonomy
+**Keywords**: video reasoning, reasoning trace evaluation, video QA, benchmark, reasoning error taxonomy  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/minerva_evaluating_complex_video_reasoning/](https://en.papernotes.org/ICCV2025/interpretability/minerva_evaluating_complex_video_reasoning/)  
 
 ## TL;DR
 

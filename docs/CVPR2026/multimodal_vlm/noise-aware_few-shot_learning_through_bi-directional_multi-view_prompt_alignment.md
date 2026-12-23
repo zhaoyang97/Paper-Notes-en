@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fb2fbac223380ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/noise-aware_few-shot_learning_through_bi-directional_multi-view_prompt_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/noise-aware_few-shot_learning_through_bi-directional_multi-view_prompt_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise-Aware Few-Shot Learning through Bi-directional Multi-View Prompt Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11617](https://arxiv.org/abs/2603.11617)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Noisy labels, prompt learning, optimal transport, CLIP, few-shot learning
+**Keywords**: Noisy labels, prompt learning, optimal transport, CLIP, few-shot learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/noise-aware_few-shot_learning_through_bi-directional_multi-view_prompt_alignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/noise-aware_few-shot_learning_through_bi-directional_multi-view_prompt_alignment/)  
 
 ## TL;DR
 

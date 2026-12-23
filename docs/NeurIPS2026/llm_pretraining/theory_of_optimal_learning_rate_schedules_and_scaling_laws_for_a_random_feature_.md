@@ -13,12 +13,16 @@ date: 2026-10-30
 content_hash: 260204774optimal
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theory of Optimal Learning Rate Schedules and Scaling Laws for a Random Feature Model
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.04774](https://arxiv.org/abs/2602.04774)  
 **Area**: Pretraining  
-**Keywords**: learning rate schedule, scaling laws, random feature model, optimal control theory, bias-variance tradeoff
+**Keywords**: learning rate schedule, scaling laws, random feature model, optimal control theory, bias-variance tradeoff  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/)  
 
 ## TL;DR
 Using optimal control theory on a powerlaw random feature model trained with SGD, this paper analytically derives closed-form global optimal learning rate schedules, revealing an "easy phase" (polynomial decay) and a "hard phase" (warmup-stable-decay like annealing), and explaining empirical learning rate transfer disparities between ResNets and Transformers.

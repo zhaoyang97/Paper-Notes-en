@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22b5bad5cdfc4ea3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRAP: Hijacking CoT Reasoning of VLA for Targeted Behavior Attacks via Adversarial Patches
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.23117](https://arxiv.org/abs/2603.23117)  
 **Code**: TRAP-website (Project Page)  
 **Area**: VLA Safety / Adversarial Attacks / Embodied AI  
-**Keywords**: VLA, Chain-of-Thought, Adversarial Patch, Targeted Behavior Hijacking, Physical Attack
+**Keywords**: VLA, Chain-of-Thought, Adversarial Patch, Targeted Behavior Hijacking, Physical Attack  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/](https://en.papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/)  
 
 ## TL;DR
 TRAP is the first targeted behavior hijacking attack against reasoning VLAs. It hijacks the VLA's CoT reasoning (bounding boxes/trajectories/subtasks) through a tablecloth-sized physical adversarial patch. This forces the robot to perform an attacker-defined action (e.g., "give a knife to a person") while the user instruction remains "pick up the apple." Across MolmoAct, GraspVLA, and InstructVLA CoT paradigms, it achieves an average ASR of 52.54%. Real-world printed patches on GraspVLA achieve an 86.7% interference success rate and a 33.3% full control rate in occlusion-free deployments.

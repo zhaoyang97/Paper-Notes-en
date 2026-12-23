@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd6003683b33a198
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldReel: 4D Video Generation with Consistent Geometry and Motion Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_WorldReel_4D_Video_Generation_with_Consistent_Geometry_and_Motion_Modeling_CVPR_2026_paper.html)  
 **Code**: None (project page only: https://bshfang.github.io/worldreel/ )  
 **Area**: Video Generation / 4D Generation / World Models  
-**Keywords**: 4D Video Generation, Geometry-Motion Latent Space, Scene Flow, Video Diffusion, DPT Multi-task
+**Keywords**: 4D Video Generation, Geometry-Motion Latent Space, Scene Flow, Video Diffusion, DPT Multi-task  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/](https://en.papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/)  
 
 ## TL;DR
 WorldReel augments the latent space of video diffusion models with "depth + optical flow." This allows the model to directly generate per-frame point clouds, camera trajectories, 3D scene flow, and dynamic masks concurrently with RGB output. Utilizing precise 4D labels from synthetic data along with specific regularization terms, it decouples the supervision of static geometry and dynamic motion. Consequently, it produces spatio-temporally consistent videos even under large camera and non-rigid movements, reducing the depth log-RMSE from 0.353 to 0.287.

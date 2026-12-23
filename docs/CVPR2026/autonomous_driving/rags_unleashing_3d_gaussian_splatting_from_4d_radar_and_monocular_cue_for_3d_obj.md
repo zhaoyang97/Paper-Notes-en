@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47fcef32a7cdabc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/rags_unleashing_3d_gaussian_splatting_from_4d_radar_and_monocular_cue_for_3d_obj/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/rags_unleashing_3d_gaussian_splatting_from_4d_radar_and_monocular_cue_for_3d_obj/) for clean math rendering, diagrams, and cross-venue search.
+
 # RaGS: Unleashing 3D Gaussian Splatting from 4D Radar and Monocular Cue for 3D Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_RaGS_Unleashing_3D_Gaussian_Splatting_from_4D_Radar_and_Monocular_CVPR_2026_paper.html)  
 **Code**: https://github.com/shawnnnkb/RaGS  
 **Area**: Autonomous Driving  
-**Keywords**: 4D mmWave Radar, Camera Fusion, 3D Gaussian Splatting, 3D Object Detection, BEV
+**Keywords**: 4D mmWave Radar, Camera Fusion, 3D Gaussian Splatting, 3D Object Detection, BEV  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/rags_unleashing_3d_gaussian_splatting_from_4d_radar_and_monocular_cue_for_3d_obj/](https://en.papernotes.org/CVPR2026/autonomous_driving/rags_unleashing_3d_gaussian_splatting_from_4d_radar_and_monocular_cue_for_3d_obj/)  
 
 ## TL;DR
 RaGS models the scene as a continuous 3D Gaussian field. It initializes Gaussians using monocular foreground cues, iteratively absorbs radar geometry and image semantics to "move" Gaussians towards foreground objects, and finally renders multi-layer BEV features for detection. It achieves SOTA on three 4D radar-camera benchmarks: VoD, TJ4DRadSet, and OmniHD-Scenes.

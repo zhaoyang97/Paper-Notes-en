@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6867830424be92d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/duolora_cycle-consistent_and_rank-disentangled_content-style_personalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/duolora_cycle-consistent_and_rank-disentangled_content-style_personalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuoLoRA: Cycle-Consistent and Rank-Disentangled Content-Style Personalization
 
 **Conference**: ICCV 2025  
 **arXiv**: [2504.13206](https://arxiv.org/abs/2504.13206)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: LoRA merging, content-style personalization, cycle consistency, rank disentanglement, diffusion models
+**Keywords**: LoRA merging, content-style personalization, cycle consistency, rank disentanglement, diffusion models  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/duolora_cycle-consistent_and_rank-disentangled_content-style_personalization/](https://en.papernotes.org/ICCV2025/model_compression/duolora_cycle-consistent_and_rank-disentangled_content-style_personalization/)  
 
 ## TL;DR
 DuoLoRA introduces rank-dimension mask learning (ZipRank) for LoRA merging, combined with SDXL layer priors and a cycle-consistent merging loss (Constyle loss), enabling efficient content-style LoRA composition that surpasses ZipLoRA and other state-of-the-art methods across multiple benchmarks while reducing trainable parameters by 19×.

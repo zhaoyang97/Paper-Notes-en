@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c612a6cd52af70c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # HSCR: Hierarchical Self-Contrastive Rewarding for Aligning Medical Vision Language Models
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: 8c612a6cd52af70c
 **Code**: [GitHub](https://github.com/jiangsongtao/HSCR)  
 **Area**: Multimodal VLM / Medical Vision-Language Model Alignment  
 **Keywords**: Medical VLM, Preference Optimization, Self-Contrastive Rewarding, Modality Alignment, Hallucination  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/](https://en.papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/)  
 
 ## TL;DR
 

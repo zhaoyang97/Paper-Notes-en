@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6000bfcee94c72b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/style-grpo_semantic-aware_preference_optimization_for_image_style_transfer_guide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/style-grpo_semantic-aware_preference_optimization_for_image_style_transfer_guide/) for clean math rendering, diagrams, and cross-venue search.
+
 # Style-GRPO: Semantic-Aware Preference Optimization for Image Style Transfer Guided by Reward Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Style-GRPO_Semantic-Aware_Preference_Optimization_for_Image_Style_Transfer_Guided_by_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Style Transfer / Preference Optimization  
-**Keywords**: Style Transfer, GRPO, Reward Modeling, Style-Content Decoupling, Diffusion Post-training
+**Keywords**: Style Transfer, GRPO, Reward Modeling, Style-Content Decoupling, Diffusion Post-training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/style-grpo_semantic-aware_preference_optimization_for_image_style_transfer_guide/](https://en.papernotes.org/CVPR2026/image_generation/style-grpo_semantic-aware_preference_optimization_for_image_style_transfer_guide/)  
 
 ## TL;DR
 Addressing the persistent "style leakage + semantic drift" issue in diffusion-based editing models for style transfer, this work constructs a preference dataset, StyleReward-Dataset, containing 300,000 adversarial image pairs. A multimodal reward model, StyleScore, is trained to simultaneously evaluate style consistency and content fidelity. By employing a two-stage "SFT Domain Adaptation + GRPO Preference Optimization" pipeline, FLUX.1[Kontext] is fine-tuned to achieve SOTA performance. It leads in both style fidelity and content preservation on ImgEdit/AnyEdit benchmarks and was selected as the top choice by 87.5% of participants in a user study.

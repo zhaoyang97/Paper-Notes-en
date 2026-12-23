@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 0feb0ce7ada79e24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-parametric Sensor Noise Modeling and Synthesis
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Image Processing / Low-level Vision  
-**Keywords**: Sensor Noise Modeling, Non-parametric Model, Probability Mass Function, Noise Synthesis, Image Denoising
+**Keywords**: Sensor Noise Modeling, Non-parametric Model, Probability Mass Function, Noise Synthesis, Image Denoising  
+**Web**: [https://en.papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/](https://en.papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/)  
 
 ## TL;DR
 This paper proposes a non-parametric sensor noise model that models the real noise distribution by directly constructing a probability mass function (PMF) for each brightness level from real-world captured images, requiring no assumption of a specific noise distribution form. It also introduces ISO interpolation and noise synthesis methods on noisy images, significantly outperforming existing parametric noise models on downstream denoising tasks.

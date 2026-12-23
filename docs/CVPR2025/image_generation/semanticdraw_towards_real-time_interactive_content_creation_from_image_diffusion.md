@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 069218529f20b1af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/semanticdraw_towards_real-time_interactive_content_creation_from_image_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/semanticdraw_towards_real-time_interactive_content_creation_from_image_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemanticDraw: Towards Real-Time Interactive Content Creation from Image Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.09055](https://arxiv.org/abs/2403.09055)  
 **Code**: [https://github.com/ironjr/semantic-draw](https://github.com/ironjr/semantic-draw)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Real-Time Image Generation, Regional Control, Diffusion Model Acceleration, Multi-Prompt Generation, Interactive Content Creation
+**Keywords**: Real-Time Image Generation, Regional Control, Diffusion Model Acceleration, Multi-Prompt Generation, Interactive Content Creation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/semanticdraw_towards_real-time_interactive_content_creation_from_image_diffusion/](https://en.papernotes.org/CVPR2025/image_generation/semanticdraw_towards_real-time_interactive_content_creation_from_image_diffusion/)  
 
 ## TL;DR
 

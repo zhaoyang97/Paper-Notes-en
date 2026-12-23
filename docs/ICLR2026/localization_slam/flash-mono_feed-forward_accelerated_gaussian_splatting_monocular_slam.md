@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9f4d8d9b2b5283bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flash-Mono: Feed-Forward Accelerated Gaussian Splatting Monocular SLAM
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9f4d8d9b2b5283bd
 **Code**: [https://victkk.github.io/flash-mono](https://victkk.github.io/flash-mono)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Monocular SLAM, 2D Gaussian Splatting, Feed-Forward Reconstruction, Recurrent Transformer, Loop Closure Detection, Sim(3) Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/](https://en.papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/)  
 
 ## TL;DR
 Utilizing a recurrent feed-forward model, the system directly predicts camera poses and pixel-aligned 2D Gaussian primitives for each frame. By shifting the monocular GS-SLAM paradigm from "training Gaussians from scratch" to "prediction + lightweight refinement," it achieves approximately a 10$\times$ speedup while maintaining SOTA rendering and tracking quality.

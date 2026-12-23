@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79ad0c9c72e38157
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # LayoutAD: Exploring Semantic-Geometric Misalignment Reasoning for Scene Layout Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_LayoutAD_Exploring_Semantic-Geometric_Misalignment_Reasoning_for_Scene_Layout_Anomaly_Detection_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Scene layout anomaly, semantic-geometric misalignment, graph reasoning, unsupervised anomaly detection, object-level reasoning
+**Keywords**: Scene layout anomaly, semantic-geometric misalignment, graph reasoning, unsupervised anomaly detection, object-level reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/](https://en.papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/)  
 
 ## TL;DR
 LayoutAD proposes a new task "Scene Layout Anomaly Detection," which uses an unsupervised approach to generate object-level anomaly scores for each object in an image. By decomposing the scene into semantic and geometric graphs and reasoning the "misalignment" between them via cross-graph attention, it identifies layout-level hallucinations—such as "a five-legged dog" or "a car parked on a lake"—that are invisible to pixel-level detectors.

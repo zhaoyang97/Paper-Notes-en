@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4da0912214285c83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/mitigating_mismatch_within_reference-based_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/mitigating_mismatch_within_reference-based_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Mismatch within Reference-based Preference Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11902](https://arxiv.org/abs/2602.11902)  
 **Code**: None  
 **Area**: LLM Alignment / Preference Optimization  
-**Keywords**: DPO, reference policy, pessimistic bias, preference optimization, HyPO, premature satisfaction
+**Keywords**: DPO, reference policy, pessimistic bias, preference optimization, HyPO, premature satisfaction  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/mitigating_mismatch_within_reference-based_preference_optimization/](https://en.papernotes.org/ICLR2026/social_computing/mitigating_mismatch_within_reference-based_preference_optimization/)  
 
 ## TL;DR
 Reveals the "premature satisfaction" issue in DPO—where the gradient is unnecessarily decayed by pessimistic signals from the reference policy when it assigns a lower probability to the chosen response than the rejected one (~45% of pairs), even if the policy remains incorrect ($\Delta_\theta < 0$). Proposes HyPO (a one-line change: $\max(0, \Delta_{ref})$ to clip the reference margin), achieving a 41.2% relative improvement over DPO on AlpacaEval 2.0.

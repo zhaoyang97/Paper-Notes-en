@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9358436f796bd662
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/widget2code_from_visual_widgets_to_ui_code_via_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/widget2code_from_visual_widgets_to_ui_code_via_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Widget2Code: From Visual Widgets to UI Code via Multimodal LLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.19918](https://arxiv.org/abs/2512.19918)  
 **Code**: [https://djanghao.github.io/widget2code](https://djanghao.github.io/widget2code)  
 **Area**: Multimodal VLM  
-**Keywords**: UI code generation, Widget reconstruction, Multimodal Large Language Models, Domain-Specific Language, Visual perception
+**Keywords**: UI code generation, Widget reconstruction, Multimodal Large Language Models, Domain-Specific Language, Visual perception  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/widget2code_from_visual_widgets_to_ui_code_via_multimodal_llms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/widget2code_from_visual_widgets_to_ui_code_via_multimodal_llms/)  
 
 ## TL;DR
 This paper formally defines the Widget-to-Code task for the first time, constructs the first image-only widget dataset and a multi-dimensional evaluation system, and proposes a modular baseline based on Perception Agents and WidgetFactory infrastructure. It achieves high-fidelity widget reconstruction through component decomposition, icon retrieval, reusable visual templates, and adaptive rendering.

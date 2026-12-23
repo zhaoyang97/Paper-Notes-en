@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c1551525a742b24c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HLD: Approximate Hierarchical Linguistic Distribution Modeling for LLM-Generated Text Detection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c1551525a742b24c
 **Code**: [https://github.com/nefugr/HLD-Detector](https://github.com/nefugr/HLD-Detector)  
 **Area**: AIGC Detection / LLM Generated Text Detection  
 **Keywords**: LLM generated text detection, hierarchical linguistic distribution, n-gram, Bayesian likelihood ratio, zero-shot detection, XGBoost  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/](https://en.papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/)  
 
 ## TL;DR
 HLD uses n-grams to estimate the distributions of Human-Written Text (HWT) and Machine-Generated Text (MGT) across three linguistic levels: lexical, syntactic, and semantic. By feeding Bayesian log-likelihood ratios of these hierarchical differences into XGBoost for classification, the method avoids reliance on proxy LLMs to approximate the token distributions of black-box source models. It proves more robust than single-level methods and achieves SOTA results on the DetectRL benchmark.

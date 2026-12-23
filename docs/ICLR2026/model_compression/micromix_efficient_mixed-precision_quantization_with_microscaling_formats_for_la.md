@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cbbec2d92f70c883
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/micromix_efficient_mixed-precision_quantization_with_microscaling_formats_for_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/micromix_efficient_mixed-precision_quantization_with_microscaling_formats_for_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # MicroMix: Efficient Mixed-Precision Quantization with Microscaling Formats for Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cbbec2d92f70c883
 **Code**: [https://github.com/lwy2020/MicroMix](https://github.com/lwy2020/MicroMix)  
 **Area**: Model Compression / LLM Quantization  
 **Keywords**: Mixed-precision quantization, Microscaling (MX) formats, MXFP4/6/8, Blackwell FP4 Tensor Core, Hardware-algorithm co-design  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/micromix_efficient_mixed-precision_quantization_with_microscaling_formats_for_la/](https://en.papernotes.org/ICLR2026/model_compression/micromix_efficient_mixed-precision_quantization_with_microscaling_formats_for_la/)  
 
 ## TL;DR
 MicroMix implements weight-activation quantization for LLMs based on NVIDIA Blackwell's MXFP4/MXFP6/MXFP8 microscaling formats. It adaptively assigns 4/6/8 bits to activation channels based on a "quantization error threshold" per layer. Supported by a fused CUTLASS GEMM kernel that integrates reordering, quantization, and dequantization, it achieves near FP16 accuracy at an average precision of approximately 5 bits, while providing a 2.3–3.4x speedup over FP16.

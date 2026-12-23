@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5ec7159813acfb49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeBrain: Bridging Decoupled Tokenizer and Multi-Scale Architecture for EEG Foundation Model
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5ec7159813acfb49
 **Code**: [https://github.com/jingyingma01/CodeBrain](https://github.com/jingyingma01/CodeBrain)  
 **Area**: EEG Foundation Model / Neuroscience and Cognition / Time-series Representation Learning  
 **Keywords**: EEG foundation model, decoupled tokenizer, time-frequency discretization, state space model, small-world topology, self-supervised pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/](https://en.papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/)  
 
 ## TL;DR
 CodeBrain develops an EEG foundation model using a "time-frequency dual-codebook decoupled tokenizer + multi-scale architecture with parallel global structural convolutional SSM and sliding window attention." After pre-training on the largest public EEG corpus, it consistently outperforms existing EEG foundation models across 10 datasets in 8 task categories and provides codebook-level interpretability.

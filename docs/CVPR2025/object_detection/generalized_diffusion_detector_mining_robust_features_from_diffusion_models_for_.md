@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3be993ceac52a238
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/generalized_diffusion_detector_mining_robust_features_from_diffusion_models_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/generalized_diffusion_detector_mining_robust_features_from_diffusion_models_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Diffusion Detector: Mining Robust Features from Diffusion Models for Domain-Generalized Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02101](https://arxiv.org/abs/2503.02101)  
 **Code**: [https://github.com/heboyong/Generalized-Diffusion-Detector](https://github.com/heboyong/Generalized-Diffusion-Detector)  
 **Area**: Object Detection  
-**Keywords**: Domain Generalization, Diffusion Models, Knowledge Distillation, Domain-Invariant Features, Object Detection
+**Keywords**: Domain Generalization, Diffusion Models, Knowledge Distillation, Domain-Invariant Features, Object Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/generalized_diffusion_detector_mining_robust_features_from_diffusion_models_for_/](https://en.papernotes.org/CVPR2025/object_detection/generalized_diffusion_detector_mining_robust_features_from_diffusion_models_for_/)  
 
 ## TL;DR
 This paper introduces diffusion models to domain-generalized object detection for the first time. By extracting multi-timestep intermediate features from the diffusion process to build a domain-invariant detector, and designing a dual-level (feature-level and object-level) alignment knowledge transfer framework, the generalization capability is distilled into a lightweight common detector. It achieves an average improvement of 14.0% mAP across six DG benchmarks, even outperforming most domain adaptation methods.

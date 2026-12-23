@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 359a45beca578553
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/ock_unsupervised_dynamic_video_prediction_with_object-centric_kinematics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/ock_unsupervised_dynamic_video_prediction_with_object-centric_kinematics/) for clean math rendering, diagrams, and cross-venue search.
+
 # OCK: Unsupervised Dynamic Video Prediction with Object-Centric Kinematics
 
 **Conference**: ICCV 2025
 **arXiv**: [2404.18423](https://arxiv.org/abs/2404.18423)  
 **Code**: None  
 **Area**: Video Generation
-**Keywords**: Object-centric learning, video prediction, kinematic modeling, Slot Attention, autoregressive Transformer
+**Keywords**: Object-centric learning, video prediction, kinematic modeling, Slot Attention, autoregressive Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/ock_unsupervised_dynamic_video_prediction_with_object-centric_kinematics/](https://en.papernotes.org/ICCV2025/video_generation/ock_unsupervised_dynamic_video_prediction_with_object-centric_kinematics/)  
 
 ## TL;DR
 

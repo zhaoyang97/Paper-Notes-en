@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2903f4f146a503f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Lifting for Topological Neural Networks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eC89CbINIw](https://openreview.net/forum?id=eC89CbINIw)  
 **Code**: https://github.com/JorgeLuizFranco/difflifting  
 **Area**: Graph Learning / Topological Deep Learning  
-**Keywords**: Topological Neural Networks, Differentiable Lifting, High-order Structures, Straight-Through Estimator, Cell Complex
+**Keywords**: Topological Neural Networks, Differentiable Lifting, High-order Structures, Straight-Through Estimator, Cell Complex  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/](https://en.papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/)  
 
 ## TL;DR
 The authors propose ∂lift (DiffLift), an end-to-end learnable graph "lifting" framework. It uses GNN node embeddings to parameterize the "distribution of candidate high-order cells" and employs Bernoulli sampling combined with a Straight-Through Estimator (STE) to determine which cells enter the topological structure. This transforms hypergraph, simplicial, or cell complex structures—originally determined by prior heuristics—into structures learned under downstream task supervision. It achieves performance gains of up to 45% over static lifting across 12 datasets and 4 TNN architectures.

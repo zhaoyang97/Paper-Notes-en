@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: a8a5887b718683da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Next-Latent Prediction Transformers Learn Compact World Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.05963](https://arxiv.org/abs/2511.05963)  
 **Code**: [https://github.com/JaydenTeoh/NextLat](https://github.com/JaydenTeoh/NextLat)  
 **Area**: Model Compression  
-**Keywords**: Next-Latent Prediction, World Models, Belief States, Self-Speculative Decoding, Latent Compression
+**Keywords**: Next-Latent Prediction, World Models, Belief States, Self-Speculative Decoding, Latent Compression  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/](https://en.papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/)  
 
 ## TL;DR
 NextLat trains autoregressive transformers to predict their own next hidden states via a lightweight latent dynamics model and stop-gradient self-distillation, provably inducing compact belief-state world models that yield up to 3.3× variable-length self-speculative decoding speedups with zero architectural alterations.

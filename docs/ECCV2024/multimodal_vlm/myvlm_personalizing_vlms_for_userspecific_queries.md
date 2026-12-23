@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d82121da019638d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # MyVLM: Personalizing VLMs for User-Specific Queries
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14599](https://arxiv.org/abs/2403.14599)  
 **Code**: [https://snap-research.github.io/MyVLM/](https://snap-research.github.io/MyVLM/)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM personalization, concept embedding, BLIP-2, LLaVA, few-shot learning
+**Keywords**: VLM personalization, concept embedding, BLIP-2, LLaVA, few-shot learning  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/](https://en.papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)  
 
 ## TL;DR
 

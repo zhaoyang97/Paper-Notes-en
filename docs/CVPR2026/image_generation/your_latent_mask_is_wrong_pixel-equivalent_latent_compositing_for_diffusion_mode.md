@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 1e0932ca4bd75218
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/your_latent_mask_is_wrong_pixel-equivalent_latent_compositing_for_diffusion_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/your_latent_mask_is_wrong_pixel-equivalent_latent_compositing_for_diffusion_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Latent Mask is Wrong: Pixel-Equivalent Latent Compositing for Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bradbury_Your_Latent_Mask_is_Wrong_Pixel-Equivalent_Latent_Compositing_for_Diffusion_CVPR_2026_paper.html)  
-**Keywords**: Latent space composition, Diffusion inpainting, VAE, Soft mask, Plug-and-play
+**Keywords**: Latent space composition, Diffusion inpainting, VAE, Soft mask, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/your_latent_mask_is_wrong_pixel-equivalent_latent_compositing_for_diffusion_mode/](https://en.papernotes.org/CVPR2026/image_generation/your_latent_mask_is_wrong_pixel-equivalent_latent_compositing_for_diffusion_mode/)  
 
 ## TL;DR
 This paper demonstrates that the widely used heuristic of linearly interpolating two latents according to a mask in the VAE latent space is mathematically incorrect. It proposes the "Pixel-Equivalent" principle for latent composition and introduces DecFormer, a lightweight 7.7M-parameter transformer that learns this equivalent operator. DecFormer reduces mask boundary errors by up to 53% with only approximately 3.5% FLOPs overhead, without modifying the diffusion backbone.

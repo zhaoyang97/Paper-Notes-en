@@ -12,12 +12,16 @@ tags:
 content_hash: d984bf661c26d837
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/spare_learning_safety-aware_shared_control_of_quadrotors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/spare_learning_safety-aware_shared_control_of_quadrotors/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARE: Learning Safety-Aware Shared Control of Quadrotors
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2612.11025](https://arxiv.org/abs/2612.11025)  
 **Area**: Robotics  
 **Keywords**: quadrotors, shared control, simulated collision avoidance, residual learning  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/spare_learning_safety-aware_shared_control_of_quadrotors/](https://en.papernotes.org/AAAI2027/robotics/spare_learning_safety-aware_shared_control_of_quadrotors/)  
 
 ## TL;DR
 

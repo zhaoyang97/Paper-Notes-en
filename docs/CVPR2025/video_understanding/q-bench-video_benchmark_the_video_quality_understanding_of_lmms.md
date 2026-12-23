@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b082be3bb8d6e0ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-Bench-Video: Benchmark the Video Quality Understanding of LMMs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.20063](https://arxiv.org/abs/2409.20063)  
 **Code**: [https://github.com/Q-Future/Q-Bench-Video](https://github.com/Q-Future/Q-Bench-Video)  
 **Area**: Video Understanding / Quality Assessment  
-**Keywords**: Video Quality Assessment, LMM Benchmark, LMM, AIGC Distortion, Temporal Consistency
+**Keywords**: Video Quality Assessment, LMM Benchmark, LMM, AIGC Distortion, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/](https://en.papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/)  
 
 ## TL;DR
 

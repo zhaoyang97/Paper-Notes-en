@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56ce0a10e3bb7fc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dreamcache_finetuning-free_lightweight_personalized_image_generation_via_feature/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dreamcache_finetuning-free_lightweight_personalized_image_generation_via_feature/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamCache: Finetuning-Free Lightweight Personalized Image Generation via Feature Caching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17786](https://arxiv.org/abs/2411.17786)  
 **Code**: Yes (Project Page)  
 **Area**: Image Generation  
-**Keywords**: Personalized Generation, Feature Caching, Tuning-Free, Plug-and-Play, Lightweight Adaptation
+**Keywords**: Personalized Generation, Feature Caching, Tuning-Free, Plug-and-Play, Lightweight Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dreamcache_finetuning-free_lightweight_personalized_image_generation_via_feature/](https://en.papernotes.org/CVPR2025/image_generation/dreamcache_finetuning-free_lightweight_personalized_image_generation_via_feature/)  
 
 ## TL;DR
 DreamCache is proposed to achieve tuning-free, encoder-free, and plug-and-play personalized image generation by caching the intermediate U-Net features of the reference image at a single denoising step ($t=1$) and injecting these cached features during generation using a lightweight 25M-parameter conditional adapter.

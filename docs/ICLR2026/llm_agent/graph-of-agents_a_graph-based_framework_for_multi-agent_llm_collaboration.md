@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9e5870762916b0a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-of-Agents: A Graph-based Framework for Multi-Agent LLM Collaboration
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9e5870762916b0a4
 **Code**: [UNITES-Lab/GoA](https://github.com/UNITES-Lab/GoA)  
 **Area**: LLM Agent  
 **Keywords**: Multi-Agent LLMs, Graph Structure, Message Passing, Mixture-of-Agents, Test-time Reasoning, Agent Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/](https://en.papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/)  
 
 ## TL;DR
 GoA models multi-LLM collaboration as a dynamic directed graph—first selecting a small set of the most relevant agents as nodes using model cards, then constructing edges based on mutual scores for bidirectional message passing, and finally aggregating via graph pooling. Using only 3 agents, it outperforms baselines like Mixture-of-Agents that utilize a full set of 6 agents.

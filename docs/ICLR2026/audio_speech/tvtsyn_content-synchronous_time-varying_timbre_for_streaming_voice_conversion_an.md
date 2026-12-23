@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a405f76c2fea97c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/tvtsyn_content-synchronous_time-varying_timbre_for_streaming_voice_conversion_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/tvtsyn_content-synchronous_time-varying_timbre_for_streaming_voice_conversion_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # TVTSyn: Content-Synchronized Time-Varying Timbre for Streaming Voice Conversion and Anonymization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tf4Lfw85lS](https://openreview.net/forum?id=Tf4Lfw85lS)  
 **Code**: None (Audio samples only at [https://anonymized0826.github.io/TVTSyn/](https://anonymized0826.github.io/TVTSyn/))  
 **Area**: Voice Conversion / Streaming Synthesis  
-**Keywords**: Streaming Voice Conversion, Speaker Anonymization, Time-Varying Timbre, Vector Quantization, Low-Latency Synthesis
+**Keywords**: Streaming Voice Conversion, Speaker Anonymization, Time-Varying Timbre, Vector Quantization, Low-Latency Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/tvtsyn_content-synchronous_time-varying_timbre_for_streaming_voice_conversion_an/](https://en.papernotes.org/ICLR2026/audio_speech/tvtsyn_content-synchronous_time-varying_timbre_for_streaming_voice_conversion_an/)  
 
 ## TL;DR
 To address the representation mismatch in streaming voice conversion—where "content varies frame-by-frame while speaker identity is injected as a static global vector"—TVTSyn utilizes a retrievable Global Timbre Memory (GTM) to expand static timbre into multiple timbre facets. Frame-level content performs attention-based retrieval, followed by gating and spherical interpolation to generate content-synchronized Time-Varying Timbre (TVT). Combined with a factorized VQ bottleneck to remove residual speaker info, TVTSyn achieves superior naturalness, speaker transfer, and anonymization effects compared to existing streaming baselines, with a GPU latency of <80ms.

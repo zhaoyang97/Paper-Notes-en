@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59fc75ae78cbbac7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/) for clean math rendering, diagrams, and cross-venue search.
+
 # BideDPO: Conditional Image Generation with Simultaneous Text and Condition Alignment
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DNBlGOsIxn](https://openreview.net/forum?id=DNBlGOsIxn)  
 **Code**: [Project Page limuloo.github.io/BideDPO](https://limuloo.github.io/BideDPO/)  
 **Area**: Diffusion Models / Conditional Image Generation / Preference Optimization  
-**Keywords**: Conditional Image Generation, DPO, Gradient Decoupling, Adaptive Loss Balancing, Preference Data
+**Keywords**: Conditional Image Generation, DPO, Gradient Decoupling, Adaptive Loss Balancing, Preference Data  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/](https://en.papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/)  
 
 ## TL;DR
 When text prompts and structural conditions (depth/edges, etc.) conflict, existing controllable generation models often satisfy only one. This paper proposes BideDPO, a bidirectional decoupled DPO framework that splits "text alignment" and "condition alignment" into two independent preference pairs. It utilizes adaptive loss balancing for dynamic weighting and includes a pipeline to automatically construct "conflict-aware preference data" through an iterative self-enhancement loop. On the self-built DualAlign benchmark, it improves text alignment success rates by up to 35%+ while simultaneously enhancing condition fidelity.

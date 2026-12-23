@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc1b296e107b7437
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eliminating Feature Ambiguity for Few-Shot Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.09842](https://arxiv.org/abs/2407.09842)  
 **Code**: Yes ([https://github.com/Sam1224/AENet](https://github.com/Sam1224/AENet))  
 **Area**: Image Segmentation  
-**Keywords**: Few-Shot Segmentation, Feature Ambiguity, Cross-Attention, Discriminative Prior Mask, Plug-and-Play Network
+**Keywords**: Few-Shot Segmentation, Feature Ambiguity, Cross-Attention, Discriminative Prior Mask, Plug-and-Play Network  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/)  
 
 ## TL;DR
 

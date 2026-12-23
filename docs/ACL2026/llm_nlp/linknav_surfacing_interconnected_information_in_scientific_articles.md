@@ -9,13 +9,18 @@ tags:
 date: 2026-05-08
 content_hash: 9c6a1365132ea7c9
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # LinkNav: Surfacing Interconnected Information in Scientific Articles
 
 **Conference**: ACL2026  
 **arXiv**: [2606.06650](https://arxiv.org/abs/2606.06650)  
 **Code**: To be confirmed  
 **Area**: To be confirmed  
-**Keywords**: To be supplemented
+**Keywords**: To be supplemented  
+**Web**: [https://en.papernotes.org/ACL2026/](https://en.papernotes.org/ACL2026/)  
 
 ## TL;DR
 To be supplemented after deeper reading.

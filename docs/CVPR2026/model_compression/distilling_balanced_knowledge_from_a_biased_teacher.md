@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 605eab0b27657326
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Balanced Knowledge from a Biased Teacher
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.18496](https://arxiv.org/abs/2506.18496)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation, Long-tail Distribution, Model Compression, KL Divergence Decomposition, Class Imbalance
+**Keywords**: Knowledge Distillation, Long-tail Distribution, Model Compression, KL Divergence Decomposition, Class Imbalance  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/](https://en.papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/)  
 
 ## TL;DR
 

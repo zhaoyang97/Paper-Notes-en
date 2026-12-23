@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 83fbd8287dd42c85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 83fbd8287dd42c85
 **Code**: [https://github.com/Goedel-LM/Goedel-Prover-V2](https://github.com/Goedel-LM/Goedel-Prover-V2)  
 **Area**: Reinforcement Learning / Formal Theorem Proving / LLM Reasoning  
 **Keywords**: Automated Theorem Proving, Lean, Expert Iteration, Reinforcement Learning (GRPO/DAPO), Self-Correction, Data Synthesis, Model Averaging  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/](https://en.papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/)  
 
 ## TL;DR
 By integrating a trio of "Scaffolded Data Synthesis + Compiler Feedback-driven Self-Correction + Model Averaging," an open-source Lean theorem prover achieves a new SOTA. The 8B model outperforms the 671B DeepSeek-Prover-V2, and the 32B model reaches a 90.4% pass@32 on MiniF2F with 20x fewer parameters and a significantly lower computational budget.

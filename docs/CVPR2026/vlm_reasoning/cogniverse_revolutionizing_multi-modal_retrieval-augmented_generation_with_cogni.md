@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b001b036affdb8e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogniVerse: Revolutionizing Multi-Modal Retrieval-Augmented Generation with Cognitive Reflection and Geometric Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.29602](https://arxiv.org/abs/2605.29602)  
 **Code**: None (Not provided in the paper)  
 **Area**: Multimodal VLM / Retrieval-Augmented Generation (MMRAG) / Graph Learning  
-**Keywords**: Multimodal RAG, Adaptive Retrieval, Hyperbolic Embedding, Spectral Graph Refinement, Optimal Transport
+**Keywords**: Multimodal RAG, Adaptive Retrieval, Hyperbolic Embedding, Spectral Graph Refinement, Optimal Transport  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/](https://en.papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/)  
 
 ## TL;DR
 CogniVerse introduces a "brain-like reflection-retrieval-synthesis" three-step process into Multimodal RAG: first, a cognitive reflection module determines if external knowledge is needed and filters relevant content; second, image-text data and knowledge graphs are aligned in hyperbolic space with spectral-based subgraph pruning; finally, an optimal transport loss is used to generate answers that balance local accuracy and global coherence. It outperforms MuRAG/MMCoQA/GraphRAG across three MMQA datasets in accuracy, coherence, and retrieval precision while reducing latency.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 27f944a625e3dedf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise Tolerance of Distributionally Robust Learning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 27f944a625e3dedf
 **Code**: The paper claims it is open-sourced ("Code available" in text, link not provided)  
 **Area**: Learning Theory / Distributionally Robust Optimization / Noise-Robust Regression  
 **Keywords**: Wasserstein Distance, Distributionally Robust Learning (WDRL), Additive Noise Robustness, Operator Learning, Noise Scale Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/](https://en.papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/)  
 
 ## TL;DR
 This paper reveals that mainstream Wasserstein Distributionally Robust Learning (WDRL) provides no robustness gain against global additive noise when the regression function is non-convex or non-Lipschitz. Consequently, it proposes Wasserstein Batch Matching (WBM), which is independent of model architecture. WBM performs optimal transport matching between the predicted distribution and the response distribution within a batch. Theoretically, this suppresses the linear sensitivity of the loss to noise into cubic decay. Experiments on PDE operator learning and power grid time-series forecasting show that WBM outperforms MSE and various DRO methods with approximately 10x lower computational cost.

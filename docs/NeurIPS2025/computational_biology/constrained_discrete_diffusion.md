@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 635f203db7db0dae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Discrete Diffusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.09790](https://arxiv.org/abs/2503.09790)  
 **Code**: To be confirmed  
 **Area**: Image Generation
-**Keywords**: Discrete diffusion models, constrained optimization, augmented Lagrangian, controllable text generation, molecular generation, toxicity mitigation
+**Keywords**: Discrete diffusion models, constrained optimization, augmented Lagrangian, controllable text generation, molecular generation, toxicity mitigation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/](https://en.papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/)  
 
 ## TL;DR
 

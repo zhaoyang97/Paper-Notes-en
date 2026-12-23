@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 184ab88dac9722e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Mapping for Evolving Scenes
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 184ab88dac9722e5
 **Code**: https://vladimiryugay.github.io/game (Project page, open source)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, dense mapping, long-term dynamic scenes, online reconstruction, novel view synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/](https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/)  
 
 ## TL;DR
 GaME is the first dense mapping system supporting novel view synthesis (NVS) for "long-term dynamic scenes" (structural changes occurring *outside* the camera's field of view). By dynamically adapting to scene changes (via Add/Remove operators) to continuously incorporate incremental updates into a single global 3DGS, and leveraging keyframe partial masking to discard stale observations, it improves PSNR by approximately 29.7% and reduces depth L1 error to about 1/3 on both synthetic and real-world data.

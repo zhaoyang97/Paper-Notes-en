@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ca377ece880bc95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Cross-View Object Correspondence via Cycle-Consistent Mask Prediction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.18996](https://arxiv.org/abs/2602.18996)  
 **Code**: [GitHub](https://github.com/shannany0606/CCMP)  
 **Area**: Segmentation / Cross-view Correspondence  
-**Keywords**: Cross-view correspondence, Cycle consistency, Conditional segmentation, Test-time training, Egocentric vision
+**Keywords**: Cross-view correspondence, Cycle consistency, Conditional segmentation, Test-time training, Egocentric vision  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/](https://en.papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cfc4f9808d4a9b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARROW: Learning Spatial Precision and Temporal Referential Consistency in Pixel-Grounded Video MLLMs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12382](https://arxiv.org/abs/2603.12382)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Video Segmentation, Video MLLM, Temporal Consistency, Pixel-grounding, Dual-prompt Mechanism
+**Keywords**: Video Segmentation, Video MLLM, Temporal Consistency, Pixel-grounding, Dual-prompt Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/](https://en.papernotes.org/CVPR2025/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/)  
 
 ## TL;DR
 This paper proposes the SPARROW framework, which addresses the challenges of poor temporal referential consistency and unstable first-frame initialization in video MLLMs through Target-Specific Tracking Features (TSF) and a dual-prompt (BOX+SEG) mechanism, achieving consistent improvements across 3 mainstream video MLLMs on 6 benchmarks.

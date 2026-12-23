@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b478c911bf955ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two-Dimensional Quantization for Geometry-Aware Audio Coding
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.01537](https://arxiv.org/abs/2512.01537)  
 **Code**: https://github.com/tashQ/Q2D2 (Available)  
 **Area**: Neural Audio Coding / Quantization Methods / Speech Representation  
-**Keywords**: 2D Quantization, Geometry-Aware, Neural Audio Codec, FSQ, Implicit Codebook
+**Keywords**: 2D Quantization, Geometry-Aware, Neural Audio Codec, FSQ, Implicit Codebook  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/](https://en.papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/)  
 
 ## TL;DR
 The authors replace scalar quantizers in neural audio codecs with Q2D2, a geometric quantizer using "paired channels + structured 2D grids." By replacing learnable codebooks with fixed hexagonal, rectangular, or rhombic lattices, they achieve speech reconstruction quality that matches or surpasses RVQ, VQ, and FSQ using a single quantizer at extremely low token rates.

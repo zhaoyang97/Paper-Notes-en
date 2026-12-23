@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f334e28e4053cafd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composing Parts for Expressive Object Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.10197](https://arxiv.org/abs/2406.10197)  
 **Code**: None (uses standard SD 1.5/2.1/XL, no additional code required)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Part-level control, Training-free generation, Attention map segmentation, Regional diffusion, Rich-Text
+**Keywords**: Part-level control, Training-free generation, Attention map segmentation, Regional diffusion, Rich-Text  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/](https://en.papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/)  
 
 ## TL;DR
 Proposes PartComposer, a training-free method that localizes object parts from attention maps via parallel "part diffusion" and uses regional diffusion to independently generate user-specified fine-grained attributes (color, style, description) for each part, achieving part-level controllable image synthesis.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e66832b074828018
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/look-ahead_reasoning_on_learning_platforms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/look-ahead_reasoning_on_learning_platforms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Look-Ahead Reasoning on Learning Platforms
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.14745](https://arxiv.org/abs/2511.14745)  
 **Code**: None  
 **Area**: Other
-**Keywords**: level-k thinking, Stackelberg games, performative prediction, algorithmic collective action, strategic classification
+**Keywords**: level-k thinking, Stackelberg games, performative prediction, algorithmic collective action, strategic classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/look-ahead_reasoning_on_learning_platforms/](https://en.papernotes.org/NeurIPS2025/others/look-ahead_reasoning_on_learning_platforms/)  
 
 ## TL;DR
 This paper formalizes level-$k$ look-ahead reasoning in user–algorithm interactions on learning platforms. It proves that individually selfish higher-order reasoning only accelerates convergence without altering the equilibrium (i.e., no long-term gain), while the benefit of collective coordination is determined by the alignment between the learner's and users' utility functions. A theoretical framework is provided to characterize upper bounds on coordination gains.

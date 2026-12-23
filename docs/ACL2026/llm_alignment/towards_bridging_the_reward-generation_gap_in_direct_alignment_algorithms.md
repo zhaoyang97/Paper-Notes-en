@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00d98c0e927687a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Bridging the Reward-Generation Gap in Direct Alignment Algorithms
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2506.09457](https://arxiv.org/abs/2506.09457)  
 **Code**: [GitHub](https://github.com/sustech-nlp/POET)  
 **Area**: LLM Alignment / Preference Optimization  
-**Keywords**: Direct Alignment Algorithms, Prefix Importance, Equal-length Training, Reward-Generation Gap, DPO/SimPO
+**Keywords**: Direct Alignment Algorithms, Prefix Importance, Equal-length Training, Reward-Generation Gap, DPO/SimPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/](https://en.papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5f33757e449922e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/codepercept_code-grounded_visual_stem_perception_for_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/codepercept_code-grounded_visual_stem_perception_for_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodePercept: Code-Grounded Visual STEM Perception for MLLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.10757](https://arxiv.org/abs/2603.10757)  
 **Code**: [TongkunGuan/Qwen-CodePercept](https://github.com/TongkunGuan/Qwen-CodePercept)  
 **Area**: Multimodal VLM / STEM Perception  
-**Keywords**: STEM Visual Perception, Executable Code, Image Reconstruction, Code-Grounded Captioning, Multimodal Large Model, Perception Enhancement
+**Keywords**: STEM Visual Perception, Executable Code, Image Reconstruction, Code-Grounded Captioning, Multimodal Large Model, Perception Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/codepercept_code-grounded_visual_stem_perception_for_mllms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/codepercept_code-grounded_visual_stem_perception_for_mllms/)  
 
 ## TL;DR
 

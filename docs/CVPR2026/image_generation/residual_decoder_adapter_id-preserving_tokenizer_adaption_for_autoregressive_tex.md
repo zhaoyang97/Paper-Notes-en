@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e557a69a85f52912
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Residual Decoder Adapter: ID-Preserving Tokenizer Adaption for Autoregressive Text Rendering
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.01911](https://arxiv.org/abs/2606.01911)  
 **Code**: https://github.com/CSU-JPG/RDA (Available)  
 **Area**: Image Generation / Autoregressive Visual Generation  
-**Keywords**: Visual tokenizer, Autoregressive image generation, Text rendering, Residual decoding, Plug-and-play
+**Keywords**: Visual tokenizer, Autoregressive image generation, Text rendering, Residual decoding, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/](https://en.papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/)  
 
 ## TL;DR
 To address the issues of blurred strokes and distorted glyphs in autoregressive (AR) image generation during text rendering, this paper identifies the root cause as the insufficient reconstruction capability of the visual tokenizer. It proposes the **Residual Decoder Adapter (RDA)**: freezing the original tokenizer and AR model, while attaching a Shared-ID Hint codebook and a pixel-level residual decoding branch. This restores text reconstruction quality without changing the token space or retraining any models—boosting Janus-Pro 1B's OCR accuracy from 24.52% to 58.26%.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ae9203a071315e99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_of_multi-modal_llms_via_token_merging_and_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_of_multi-modal_llms_via_token_merging_and_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIM: Adaptive Inference of Multi-Modal LLMs via Token Merging and Pruning
 
 **Conference**: ICCV 2025
 **Code**: [https://github.com/LaVi-Lab/AIM](https://github.com/LaVi-Lab/AIM)  
 **Area**: Video Understanding
-**Keywords**: Multimodal Large Language Models, Adaptive Inference, Token Merging, Token Pruning, Visual Token Redundancy
+**Keywords**: Multimodal Large Language Models, Adaptive Inference, Token Merging, Token Pruning, Visual Token Redundancy  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_of_multi-modal_llms_via_token_merging_and_pruning/](https://en.papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_of_multi-modal_llms_via_token_merging_and_pruning/)  
 
 ## TL;DR
 

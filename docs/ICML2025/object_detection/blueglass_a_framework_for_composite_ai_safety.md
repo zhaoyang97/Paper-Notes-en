@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d230ff75b8acf8fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/blueglass_a_framework_for_composite_ai_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/blueglass_a_framework_for_composite_ai_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # BlueGlass: A Framework for Composite AI Safety
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.10106](https://arxiv.org/abs/2507.10106)  
 **Code**: [https://github.com/](https://github.com/) (open-source framework)  
 **Area**: AI Safety / Object Detection / Interpretability  
-**Keywords**: Composite AI Safety, Vision-Language Models, Sparse Autoencoders, Linear Probes, Object Detection
+**Keywords**: Composite AI Safety, Vision-Language Models, Sparse Autoencoders, Linear Probes, Object Detection  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/blueglass_a_framework_for_composite_ai_safety/](https://en.papernotes.org/ICML2025/object_detection/blueglass_a_framework_for_composite_ai_safety/)  
 
 ## TL;DR
 

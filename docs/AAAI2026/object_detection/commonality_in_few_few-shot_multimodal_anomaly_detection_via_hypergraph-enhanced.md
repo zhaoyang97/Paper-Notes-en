@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7194c7026f6d1ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/commonality_in_few_few-shot_multimodal_anomaly_detection_via_hypergraph-enhanced/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/commonality_in_few_few-shot_multimodal_anomaly_detection_via_hypergraph-enhanced/) for clean math rendering, diagrams, and cross-venue search.
+
 # Commonality in Few: Few-Shot Multimodal Anomaly Detection via Hypergraph-Enhanced Memory
 
 **Conference**: AAAI2026
 **arXiv**: [2511.05966](https://arxiv.org/abs/2511.05966)  
 **Code**: [Sunny5250/CIF](https://github.com/Sunny5250/CIF)  
 **Area**: Graph Learning
-**Keywords**: hypergraph learning, few-shot anomaly detection, multimodal industrial anomaly detection, memory bank, training-free message passing
+**Keywords**: hypergraph learning, few-shot anomaly detection, multimodal industrial anomaly detection, memory bank, training-free message passing  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/commonality_in_few_few-shot_multimodal_anomaly_detection_via_hypergraph-enhanced/](https://en.papernotes.org/AAAI2026/object_detection/commonality_in_few_few-shot_multimodal_anomaly_detection_via_hypergraph-enhanced/)  
 
 ## TL;DR
 

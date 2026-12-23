@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 6887d0a5f35f2cf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating AI-based Scientific Knowledge Synthesis with Epidemiological Systematic Reviews
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.22327](https://arxiv.org/abs/2603.22327)  
 **Code**: [https://github.com/oxrml/agent-slr](https://github.com/oxrml/agent-slr)  
 **Area**: Social Computing  
-**Keywords**: Systematic Literature Reviews, Epidemiology, LLM Evaluation, Structured Data Extraction, Bipartite Graph Matching
+**Keywords**: Systematic Literature Reviews, Epidemiology, LLM Evaluation, Structured Data Extraction, Bipartite Graph Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/](https://en.papernotes.org/NeurIPS2026/social_computing/evaluating_ai_based_scientific_knowledge_synthesis_with_epidemiological_systemat/)  
 
 ## TL;DR
 Collaborating with the Pathogen Epidemiology Review Group (PERG), this paper introduces AgentSLR, a large-scale benchmark of 16,248 expert-annotated articles on WHO priority pathogens that decouples retrieval, multi-stage screening, and schema-constrained tool-calling extraction to expose structured synthesis bottlenecks across frontier reasoning LLMs.

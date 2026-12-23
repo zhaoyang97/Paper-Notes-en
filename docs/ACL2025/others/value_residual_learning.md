@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6b8cfa57bba29e53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/value_residual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/value_residual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Value Residual Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.17897](https://arxiv.org/abs/2410.17897)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Value Residual Connections, Transformer Architecture, Information Propagation, KV Cache Compression, Over-smoothing
+**Keywords**: Value Residual Connections, Transformer Architecture, Information Propagation, KV Cache Compression, Over-smoothing  
+**Web**: [https://en.papernotes.org/ACL2025/others/value_residual_learning/](https://en.papernotes.org/ACL2025/others/value_residual_learning/)  
 
 ## TL;DR
 

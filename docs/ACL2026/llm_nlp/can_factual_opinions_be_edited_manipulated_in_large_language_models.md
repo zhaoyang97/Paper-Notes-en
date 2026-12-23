@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b3c41a5420fb2833
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Factual Opinions Be Edited (Manipulated) in Large Language Models?
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.03096](https://arxiv.org/abs/2606.03096)  
 **Code**: TBD  
 **Area**: LLM (Other)  
-**Keywords**: Factual Opinion Editing, Knowledge Editing, ROME, Opinion-Evidence Alignment, Misinformation Injection
+**Keywords**: Factual Opinion Editing, Knowledge Editing, ROME, Opinion-Evidence Alignment, Misinformation Injection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/](https://en.papernotes.org/ACL2026/llm_nlp/can_factual_opinions_be_edited_manipulated_in_large_language_models/)  
 
 ## TL;DR
 This paper points out that existing knowledge editing techniques can be used to manipulate the "documented stances of public figures" (factual opinions). To address this, the authors construct the FOE benchmark with evidence and find that current methods result in "surface-level opinion changes with contradictory evidence." They propose a two-stage Self-Generated Evidence-Aligned method, enabling edited models to provide self-consistent evidence for manipulated opinions without relying on explicit instructions.

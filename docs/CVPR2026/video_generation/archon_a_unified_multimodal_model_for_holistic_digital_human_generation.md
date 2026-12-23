@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86e95534f242e9dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Archon: A Unified Multimodal Model for Holistic Digital Human Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.30311](https://arxiv.org/abs/2605.30311)  
 **Code**: Project Page https://zju3dv.github.io/archon/ (No open source code yet)  
 **Area**: Video Generation / Multimodal VLM / Digital Human  
-**Keywords**: Digital Human Generation, Unified Multimodal Model, Autoregression, Semantic Video, Thinking in Modality
+**Keywords**: Digital Human Generation, Unified Multimodal Model, Autoregression, Semantic Video, Thinking in Modality  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/](https://en.papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/)  
 
 ## TL;DR
 Archon discretizes seven modalities involved in digital humans (description, text script, speech, 3DMM animation, semantic video, image, and video) into tokens. A single autoregressive large model is pre-trained on 72 tasks to achieve any-to-any modality generation, understanding, and editing. It addresses token explosion in high-frame-rate talking videos using a $4\times$ semantic video token compression and semantic-driven diffusion decoding. Furthermore, it stabilizes quality for high-ambiguity tasks like speech-to-video through "Thinking in Modality," which decomposes the process into modality-by-modality intermediate steps.

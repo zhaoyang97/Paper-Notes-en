@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: 0f89d306de11d5ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physically Based Neural Inverse Rendering for Reflectance-Aware Non-Line-of-Sight Reconstruction
 
 **Conference**: AAAI 2027 (acceptance author-reported only; not independently verified)  
 **arXiv**: [2612.03146](https://arxiv.org/abs/2612.03146)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: laboratory imaging, inverse rendering, surface reflectance, transient imaging, reconstruction evaluation  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/](https://en.papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/)  
 
 ## TL;DR
 The paper fits reflectance from indirect transient responses on fixed laboratory geometry. Its virtual-wave-domain variant improves structural similarity and transient overlap on a synthetic scene, but does not lead in peak signal-to-noise ratio.

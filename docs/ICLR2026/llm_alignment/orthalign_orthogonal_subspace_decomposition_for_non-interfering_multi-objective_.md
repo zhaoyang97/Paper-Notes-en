@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24b273b97dfe16fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/orthalign_orthogonal_subspace_decomposition_for_non-interfering_multi-objective_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/orthalign_orthogonal_subspace_decomposition_for_non-interfering_multi-objective_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrthAlign: Orthogonal Subspace Decomposition for Non-Interfering Multi-Objective Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rO2uXIP019](https://openreview.net/forum?id=rO2uXIP019)  
 **Code**: https://github.com/233liang/OrthAlign  
 **Area**: Alignment RLHF  
-**Keywords**: Multi-preference alignment, orthogonal subspace, SVD, spectral norm constraint, parameter-level conflict
+**Keywords**: Multi-preference alignment, orthogonal subspace, SVD, spectral norm constraint, parameter-level conflict  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/orthalign_orthogonal_subspace_decomposition_for_non-interfering_multi-objective_/](https://en.papernotes.org/ICLR2026/llm_alignment/orthalign_orthogonal_subspace_decomposition_for_non-interfering_multi-objective_/)  
 
 ## TL;DR
 Addressing the multi-objective alignment dilemma where "improving one preference harms another," OrthAlign constrains parameter updates of different preferences into mutually orthogonal subspaces. This ensures that optimization directions for each preference are mathematically non-interfering, achieving simultaneous alignment of helpful/harmless/truthful without sacrificing individual performance. It achieves a maximum single-item improvement of 50.89% and an average overall reward increase of 13.96%.

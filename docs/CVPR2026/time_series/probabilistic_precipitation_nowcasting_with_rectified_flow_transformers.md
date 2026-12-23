@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ed78282106f86d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/probabilistic_precipitation_nowcasting_with_rectified_flow_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/probabilistic_precipitation_nowcasting_with_rectified_flow_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Precipitation Nowcasting with Rectified Flow Transformers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.31204](https://arxiv.org/abs/2605.31204)  
 **Code**: https://github.com/CompVis/weather-rf (Available)  
 **Area**: Time-series Forecasting / Diffusion Models / Weather Nowcasting  
-**Keywords**: Precipitation Nowcasting, Rectified Flow, Probabilistic Compression, Uncertainty Quantification, Spatiotemporal Transformer
+**Keywords**: Precipitation Nowcasting, Rectified Flow, Probabilistic Compression, Uncertainty Quantification, Spatiotemporal Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/probabilistic_precipitation_nowcasting_with_rectified_flow_transformers/](https://en.papernotes.org/CVPR2026/time_series/probabilistic_precipitation_nowcasting_with_rectified_flow_transformers/)  
 
 ## TL;DR
 This work proposes FREUD—a framework utilizing a Rectified Flow Transformer as a "compressed first stage." It employs a frame-level encoder to independently encode each frame and a joint video decoder to reconstruct all frames simultaneously, replacing deterministic decoding with probabilistic decoding to quantify uncertainty during the compression stage. Combined with a latent-space rectified flow nowcasting model, it achieves SOTA CRPS (0.0190) and SSIM on the SEVIR precipitation nowcasting benchmark.

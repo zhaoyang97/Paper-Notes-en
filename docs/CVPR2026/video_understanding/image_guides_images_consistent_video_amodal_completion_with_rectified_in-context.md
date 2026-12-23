@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f95ee235ed056a84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Guides Images: Consistent Video Amodal Completion with Rectified In-Context Exemplar Guidance
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f95ee235ed056a84
 **Code**: https://github.com/xxyCSCV/IC-Amodal (Available)  
 **Area**: Video Understanding / Diffusion Models / Video Completion  
 **Keywords**: Video amodal completion, training-free, visual in-context, attention modulation, diffusion completion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/](https://en.papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/)  
 
 ## TL;DR
 IC-Amodal proposes a **training-free** framework for Video Amodal Completion (VAC). By leveraging a pre-trained image inpainting model (Flux.1-Fill), it reformulates VAC as "rectified in-context learning." It utilizes dual-frame collaboration to construct reliable exemplars to address the cold-start problem, followed by sub-region attention weight modulation to anchor the model's focus on the exemplars. This achieves both open-world generalization and temporal consistency without fine-tuning, outperforming state-of-the-art (SOTA) models fine-tuned on synthetic data.

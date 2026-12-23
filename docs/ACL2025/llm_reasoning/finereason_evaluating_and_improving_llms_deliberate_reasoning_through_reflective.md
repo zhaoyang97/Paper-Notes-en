@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5524d64ff2acf709
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/finereason_evaluating_and_improving_llms_deliberate_reasoning_through_reflective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/finereason_evaluating_and_improving_llms_deliberate_reasoning_through_reflective/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineReason: Evaluating and Improving LLMs' Deliberate Reasoning through Reflective Puzzle Solving
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 5524d64ff2acf709
 **Authors**: Guizhen Chen, Weiwen Xu, Hao Zhang, Hou Pong Chan, Chaoqun Liu, Lidong Bing, Deli Zhao, Anh Tuan Luu, Yu Rong  
 **Institutions**: Nanyang Technological University, DAMO Academy (Alibaba), Hupan Lab  
 **Area**: LLM Reasoning  
-**Keywords**: Deliberate Reasoning, Logical Puzzles, State Checking, State Transition, Backtracking, Intermediate Step Verification
+**Keywords**: Deliberate Reasoning, Logical Puzzles, State Checking, State Transition, Backtracking, Intermediate Step Verification  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/finereason_evaluating_and_improving_llms_deliberate_reasoning_through_reflective/](https://en.papernotes.org/ACL2025/llm_reasoning/finereason_evaluating_and_improving_llms_deliberate_reasoning_through_reflective/)  
 
 ## TL;DR
 

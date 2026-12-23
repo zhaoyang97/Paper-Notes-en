@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bb2eb81165b6b26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/) for clean math rendering, diagrams, and cross-venue search.
+
 # Raising the Bar: Investigating the Values of Large Language Models via Generative Evolving Testing
 
 **Conference**: ICML 2025  
 **arXiv**: [2406.14230](https://arxiv.org/abs/2406.14230)  
 **Code**: None  
 **Area**: Social Computing  
-**Keywords**: Value Alignment Evaluation, Adaptive Testing, Item Response Theory, Automatic Item Generation, Evaluation Chronoeffect
+**Keywords**: Value Alignment Evaluation, Adaptive Testing, Item Response Theory, Automatic Item Generation, Evaluation Chronoeffect  
+**Web**: [https://en.papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/](https://en.papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/)  
 
 ## TL;DR
 

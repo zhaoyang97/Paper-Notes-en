@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 68989ddfd9ff494e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoRegressive Generation with B-rep Holistic Token Sequence Representation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 68989ddfd9ff494e
 **Code**: https://github.com/123qiang06/BrepARG  
 **Area**: 3D Generation & Editing  
 **Keywords**: B-rep Generation, CAD, Autoregressive Generation, Token Serialization, VQ-VAE  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/](https://en.papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/)  
 
 ## TL;DR
 BrepARG encodes the geometry and topology of CAD Boundary Representation (B-rep) into a **unified token sequence** for the first time. This enables next-token autoregressive generation using a decoder-only Transformer. It achieves SOTA results on DeepCAD/ABC, with training completed in 1.2 days and inference for a single model taking approximately 1.5 seconds on a single 4090.

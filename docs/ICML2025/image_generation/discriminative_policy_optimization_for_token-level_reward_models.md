@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: fb01b7eb76a9176f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/discriminative_policy_optimization_for_token-level_reward_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/discriminative_policy_optimization_for_token-level_reward_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discriminative Policy Optimization for Token-Level Reward Models
 
 **Conference**: ICML2025  
 **arXiv**: [2505.23363](https://arxiv.org/abs/2505.23363)  
 **Code**: [homzer/Q-RM](https://github.com/homzer/Q-RM)  
 **Area**: Image Generation  
-**Keywords**: token-level reward model, process reward model, Q-function, discriminative policy, PPO, REINFORCE, LLM alignment
+**Keywords**: token-level reward model, process reward model, Q-function, discriminative policy, PPO, REINFORCE, LLM alignment  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/discriminative_policy_optimization_for_token-level_reward_models/](https://en.papernotes.org/ICML2025/image_generation/discriminative_policy_optimization_for_token-level_reward_models/)  
 
 ## TL;DR
 

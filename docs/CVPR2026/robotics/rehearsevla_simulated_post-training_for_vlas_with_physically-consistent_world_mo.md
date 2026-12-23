@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bbb9fa7e4b930a3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/rehearsevla_simulated_post-training_for_vlas_with_physically-consistent_world_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/rehearsevla_simulated_post-training_for_vlas_with_physically-consistent_world_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # RehearseVLA: Simulated Post-Training for VLAs with Physically-Consistent World Model
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: bbb9fa7e4b930a3c
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/amap-cvlab/world-env  
 **Area**: Robotics / Embodied AI  
-**Keywords**: VLA, World Model, RL Post-Training, Robotic Manipulation, Data Efficient
+**Keywords**: VLA, World Model, RL Post-Training, Robotic Manipulation, Data Efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/rehearsevla_simulated_post-training_for_vlas_with_physically-consistent_world_mo/](https://en.papernotes.org/CVPR2026/robotics/rehearsevla_simulated_post-training_for_vlas_with_physically-consistent_world_mo/)  
 
 > ⚠️ Naming Note: The framework name in the arXiv version (2509.24948) is **World-Env**, while the CVF-accepted version has been retitled to **RehearseVLA**. Both refer to the same paper, and the main text continues to use the framework name World-Env consistently used throughout the paper.
 

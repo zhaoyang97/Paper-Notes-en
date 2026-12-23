@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 4faa38e1f2d378c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics/) for clean math rendering, diagrams, and cross-venue search.
+
 # COMPASS: Robust Feature Conformal Prediction for Medical Segmentation Metrics
 
 - **Conference**: ICLR2026
@@ -16,6 +19,7 @@ content_hash: 4faa38e1f2d378c2
 - **Code**: [GitHub](https://github.com/matthewyccheung/compass)
 - **Area**: Medical Image Segmentation / Uncertainty Quantification
 - **Keywords**: conformal prediction, medical segmentation, uncertainty quantification, feature perturbation, covariate shift
+- **Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics/](https://en.papernotes.org/ICLR2026/medical_imaging/compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics/)
 
 ## TL;DR
 

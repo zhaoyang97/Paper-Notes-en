@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f0c37199495883d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gap-K%: Measuring Top-1 Prediction Gap for Detecting Pretraining Data
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 1f0c37199495883d
 **Code**: https://github.com/meaoww/gap-k  
 **Area**: LLM Security / Pretraining Data Detection / Membership Inference  
 **Keywords**: Pretraining data detection, Membership inference, Top-1 gap, Min-K%, Sequential smoothing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/](https://en.papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/)  
 
 ## TL;DR
 This paper proposes Gap-K%, which uses the normalized log probability gap between the target token and the model's top-1 prediction, combined with sequential sliding window smoothing, to detect whether text appeared in the LLM pretraining data. It outperforms baselines like Min-K%++ on WikiMIA, MIMIR, recent models, and under strong paraphrase attacks.

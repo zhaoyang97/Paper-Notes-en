@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c06859745c7ff77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/shreddingnet_coarse-to-fine_restoration_for_multi-source_shredded_manuscripts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/shreddingnet_coarse-to-fine_restoration_for_multi-source_shredded_manuscripts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShreddingNet: Coarse-to-Fine Restoration for Multi-Source Shredded Manuscripts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_ShreddingNet_Coarse-to-Fine_Restoration_for_Multi-Source_Shredded_Manuscripts_CVPR_2026_paper.html)  
 **Code**: https://github.com/tqychy/shreddingnet  
 **Area**: Image Restoration / Puzzle Assembly  
-**Keywords**: Artifact Restoration, Fragment Assembly, Multi-source, Coarse-to-fine Matching, Linear Complexity
+**Keywords**: Artifact Restoration, Fragment Assembly, Multi-source, Coarse-to-fine Matching, Linear Complexity  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/shreddingnet_coarse-to-fine_restoration_for_multi-source_shredded_manuscripts/](https://en.papernotes.org/CVPR2026/image_restoration/shreddingnet_coarse-to-fine_restoration_for_multi-source_shredded_manuscripts/)  
 
 ## TL;DR
 ShreddingNet utilizes a two-stage pipeline—"coarse matching for source-based clustering followed by fine-grained pair-wise scoring"—to solve the restoration problem where fragments from multiple paintings are mixed. It reduces model complexity from $O(n^2)$ to $O(n)$, achieving a global assembly F1-score of 98.37% on two datasets, outperforming the previous SOTA by 5.72%.

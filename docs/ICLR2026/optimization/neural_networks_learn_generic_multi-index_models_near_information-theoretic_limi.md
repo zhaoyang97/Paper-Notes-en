@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2022b3af534e62fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Networks Learn Generic Multi-Index Models Near Information-Theoretic Limit
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.15120](https://arxiv.org/abs/2511.15120)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Multi-Index model, Information-theoretic lower bound, Feature learning, Power iteration, Two-layer neural network
+**Keywords**: Multi-Index model, Information-theoretic lower bound, Feature learning, Power iteration, Two-layer neural network  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/](https://en.papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/)  
 
 ## TL;DR
 This paper proves that under generic non-degenerate assumptions, standard two-layer neural networks trained via layer-wise gradient descent can learn generic Gaussian Multi-Index models $f(\bm{x})=g(\bm{U}\bm{x})$ using $\tilde{O}(d)$ samples and $\tilde{O}(d^2)$ time. Both sample and time complexities reach information-theoretic optimality, providing the first proof that neural networks can efficiently learn hierarchical functions.

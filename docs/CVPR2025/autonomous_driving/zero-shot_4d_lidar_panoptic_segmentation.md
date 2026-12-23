@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6e8388e2c6bd5d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot 4D Lidar Panoptic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00848](https://arxiv.org/abs/2504.00848)  
 **Code**: None  
 **Area**: Autonomous Driving / Point Cloud Segmentation  
-**Keywords**: Zero-Shot Segmentation, 4D LiDAR, Panoptic Segmentation, Video Object Segmentation, Vision-Language Model Distillation
+**Keywords**: Zero-Shot Segmentation, 4D LiDAR, Panoptic Segmentation, Video Object Segmentation, Vision-Language Model Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/](https://en.papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/)  
 
 ## TL;DR
 This paper proposes SAL-4D (Segment Anything in Lidar-4D), which utilizes a multimodal sensor setup as a bridge to distill Video Object Segmentation (VOS) models and CLIP vision-language features into the LiDAR space. This achieves zero-shot 4D LiDAR panoptic segmentation, outperforming prior methods on 3D zero-shot LPS by over $5+$ PQ.

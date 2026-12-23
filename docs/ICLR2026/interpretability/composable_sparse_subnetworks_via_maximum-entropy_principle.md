@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3a46f93d971445f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composable Sparse Subnetworks via Maximum-Entropy Principle
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3a46f93d971445f5
 **Code**: https://github.com/FrancescoCaso/Composable-Sparse-Subnetworks-MaxEnt  
 **Area**: Mechanistic Interpretability / Modular Networks / Model Merging  
 **Keywords**: Maximum Entropy Principle, Functional Modules, Sparse Subnetworks, Iterative Magnitude Pruning, Model Merging  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/](https://en.papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/)  
 
 ## TL;DR
 The authors utilize a "Maximum-Entropy Loss" based on KL divergence to train neural networks into sparse subnetworks (functional modules) that recognize only specified classes while remaining deliberately uncertain about others via uniform distributions. These expert modules are then combined into a generalist model through weight summation or logit averaging, reversing the paradigm from "post-hoc probing of entangled representations" to "modular and interpretable by design."

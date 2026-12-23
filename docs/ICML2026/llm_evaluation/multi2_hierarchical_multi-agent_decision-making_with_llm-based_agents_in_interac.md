@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4c3df33d73d483f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/multi2_hierarchical_multi-agent_decision-making_with_llm-based_agents_in_interac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/multi2_hierarchical_multi-agent_decision-making_with_llm-based_agents_in_interac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi$^2$: Hierarchical Multi-Agent Decision-Making with LLM-Based Agents in Interactive Environments
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.03698](https://arxiv.org/abs/2606.03698)  
 **Code**: https://park-sangeun.github.io/Multi-Square/ (Project Page)  
 **Area**: LLM Agent / Multi-Agent / Offline-to-Online RL  
-**Keywords**: Hierarchical Agents, Objective Drift, Sub-goal Planning, Offline-to-Online RL, Long-horizon Interaction
+**Keywords**: Hierarchical Agents, Objective Drift, Sub-goal Planning, Offline-to-Online RL, Long-horizon Interaction  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/multi2_hierarchical_multi-agent_decision-making_with_llm-based_agents_in_interac/](https://en.papernotes.org/ICML2026/llm_evaluation/multi2_hierarchical_multi-agent_decision-making_with_llm-based_agents_in_interac/)  
 
 ## TL;DR
 This paper proposes the Multi$^2$ framework, which explicitly decouples the "planning" and "execution" of LLM agents into System 1 (an SFT-trained sub-goal planner) and System 2 (an offline-to-online RL-trained atomic action executor). By utilizing role-specific LoRA adapters and training objectives with policy-anchoring/KL-regularization, it significantly mitigates objective drift and improves token efficiency across three long-horizon interactive environments: ScienceWorld, ALFWorld, and TextCraft.

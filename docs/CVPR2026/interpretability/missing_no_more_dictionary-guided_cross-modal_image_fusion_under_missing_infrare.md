@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84df039f6eabb28c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/) for clean math rendering, diagrams, and cross-venue search.
+
 # Missing No More: Dictionary-Guided Cross-Modal Image Fusion under Missing Infrared
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.08018](https://arxiv.org/abs/2603.08018)  
 **Code**: [https://github.com/harukiv/DCMIF](https://github.com/harukiv/DCMIF)  
 **Area**: Interpretability  
-**Keywords**: Infrared-visible image fusion, missing modality, convolutional dictionary learning, coefficient domain reasoning, LLM prior
+**Keywords**: Infrared-visible image fusion, missing modality, convolutional dictionary learning, coefficient domain reasoning, LLM prior  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/](https://en.papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/)  
 
 ## TL;DR
 This paper proposes the first framework to perform cross-modal fusion under missing infrared conditions in the coefficient domain rather than the pixel domain. By establishing a unified IR-VIS atomic space via a shared convolutional dictionary, it completes VIS→IR reasoning and adaptive fusion within the coefficient domain. Combined with a frozen LLM providing weak semantic priors for thermal information completion, the method achieves performance close to dual-modal fusion methods using only visible light input.

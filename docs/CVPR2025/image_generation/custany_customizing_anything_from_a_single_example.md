@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bed771c1edf8ae5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/) for clean math rendering, diagrams, and cross-venue search.
+
 # CustAny: Customizing Anything from A Single Example
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.11643](https://arxiv.org/abs/2406.11643)  
 **Code**: [https://github.com/LingjieKong-fdu/CustAny](https://github.com/LingjieKong-fdu/CustAny)  
 **Area**: Image Generation / Customized Generation  
-**Keywords**: Zero-shot Customization, Identity Preservation, Diffusion Models, General Objects, Dual-Level Injection
+**Keywords**: Zero-shot Customization, Identity Preservation, Diffusion Models, General Objects, Dual-Level Injection  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/](https://en.papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/)  
 
 ## TL;DR
 This paper constructs the first large-scale generic object customization dataset MC-IDC (315K images, 10K+ categories) and proposes the CustAny framework. By utilizing multi-model ID extraction, global-local dual-level ID injection, and an ID-aware decoupling module, CustAny achieves zero-shot customized generation of arbitrary objects from a single reference image.

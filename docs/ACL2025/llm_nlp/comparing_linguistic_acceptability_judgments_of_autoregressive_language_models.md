@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c67746fb9b45464e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparing Linguistic Acceptability Judgments of Autoregressive Language Models
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Linguistic Acceptability, Autoregressive Language Models, Grammaticality Judgment, Linguistic Evaluation, Perplexity
+**Keywords**: Linguistic Acceptability, Autoregressive Language Models, Grammaticality Judgment, Linguistic Evaluation, Perplexity  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/)  
 
 ## TL;DR
 This paper compares the performance of various autoregressive language models (such as the GPT and Llama families) on linguistic acceptability judgment tasks. Through systematic experiments, it reveals the impact of model scale, training data, and architecture on grammatical judgment capabilities, and discusses whether the models' grammatical knowledge aligns with human linguistic intuition.

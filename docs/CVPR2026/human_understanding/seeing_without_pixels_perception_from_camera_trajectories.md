@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bacbe8ca57d91676
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/seeing_without_pixels_perception_from_camera_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/seeing_without_pixels_perception_from_camera_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing without Pixels: Perception from Camera Trajectories
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.21681](https://arxiv.org/abs/2511.21681)  
 **Code**: [https://sites.google.com/view/seeing-without-pixels](https://sites.google.com/view/seeing-without-pixels)  
 **Area**: Human Understanding / Multi-modal Learning  
-**Keywords**: Camera Trajectory, Contrastive Learning, Video Perception, Modality Fusion, Action Understanding
+**Keywords**: Camera Trajectory, Contrastive Learning, Video Perception, Modality Fusion, Action Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/seeing_without_pixels_perception_from_camera_trajectories/](https://en.papernotes.org/CVPR2026/human_understanding/seeing_without_pixels_perception_from_camera_trajectories/)  
 
 ## TL;DR
 

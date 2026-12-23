@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 523a4970ea84aa1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neologism Learning for Controllability and Self-Verbalization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 523a4970ea84aa1a
 **Code**: Core component code snippets provided in Appendix B  
 **Area**: LLM Controllability / Interpretability  
 **Keywords**: neologism learning, concept controllability, self-verbalization, machine-only synonym, word embedding training, AxBench  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/](https://en.papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/)  
 
 ## TL;DR
 By adding a "neologism" word embedding to a frozen LLM and training only this embedding to fit examples of a specific concept, one can precisely control model behavior (short, flattery, wrong answers, etc.). Conversely, the model can "self-verbalize" the meaning of this new word in natural language, revealing "machine-only synonyms"—terms that seem irrelevant to humans but stably manipulate machine behavior.

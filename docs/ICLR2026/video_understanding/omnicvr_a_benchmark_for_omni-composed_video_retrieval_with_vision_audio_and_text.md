@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 896d6bb81aba3fdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniCVR: A Benchmark for Omni-Composed Video Retrieval with Vision, Audio, and Text
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KxxR7emO5K](https://openreview.net/forum?id=KxxR7emO5K)  
 **Data**: https://huggingface.co/datasets/Jun-Yang/OmniCVR  
 **Area**: Video Understanding / Multimodal Retrieval / Benchmark  
-**Keywords**: Composed Video Retrieval, Audio-Visual Multimodal, Benchmark Construction, Audio Semantics, Contrastive Retrieval
+**Keywords**: Composed Video Retrieval, Audio-Visual Multimodal, Benchmark Construction, Audio Semantics, Contrastive Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/](https://en.papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/)  
 
 ## TL;DR
 To address the neglect of audio in existing "Composed Video Retrieval" (CoVR) benchmarks, this paper constructs OmniCVR—the first large-scale CoVR benchmark treating vision, audio, and text as first-class modalities (50K triplets / 5K gold standard test set). It proposes AudioVLM2Vec, which converts audio into textual descriptions for VLM embedding, boosting R@1 from 12.4 to 77.2 on audio-centric queries.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66a859fd730d1d1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Structure: Invariant Crystal Property Prediction with Pseudo-Particle Ray Diffraction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OfmurJrzlT](https://openreview.net/forum?id=OfmurJrzlT)  
 **Code**: https://github.com/Bin-Cao/PRDNet  
 **Area**: AI for Physical Sciences / Crystal Property Prediction / Materials Informatics  
-**Keywords**: Crystal Property Prediction, Reciprocal Space, Diffraction Characterization, Pseudo-Particle, Multi-modal Fusion
+**Keywords**: Crystal Property Prediction, Reciprocal Space, Diffraction Characterization, Pseudo-Particle, Multi-modal Fusion  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/](https://en.papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/)  
 
 ## TL;DR
 PRDNet introduces a **learnable "pseudo-particle"** to simulate crystal diffraction alongside traditional Graph Neural Networks. By synthesizing reciprocal space diffraction patterns using neural-network-generated form factors, it achieves modal-level fusion of graph representations (short-range) and diffraction representations (long-range). While strictly satisfying crystallographic symmetry invariance, it sets new SOTA benchmarks on Materials Project, JARVIS-DFT, and MatBench.

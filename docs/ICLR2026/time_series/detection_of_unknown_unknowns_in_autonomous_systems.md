@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 746bd1ac8d93a475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detection of Unknown Unknowns in Autonomous Systems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GrsofC2FqF](https://openreview.net/forum?id=GrsofC2FqF)  
 **Code**: https://github.com/ImpactLabASU/U2Recognition  
 **Area**: Multivariate Time Series Anomaly Detection / Autonomous System Safety  
-**Keywords**: Unknown Unknowns (U2), Zero-shot Anomaly Detection, Sparse Dynamics Modeling, Conformal Inference, Autonomous Systems
+**Keywords**: Unknown Unknowns (U2), Zero-shot Anomaly Detection, Sparse Dynamics Modeling, Conformal Inference, Autonomous Systems  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/](https://en.papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/)  
 
 ## TL;DR
 Addressing "unknown unknowns" (U2) scenarios that are only exposed after the deployment of autonomous systems (e.g., UAVs, autonomous driving, automated drug delivery), this paper notes that such risks **do not cause marginal distribution shifts**. Consequently, existing multivariate time series anomaly detection (MTAD) methods relying on "distribution shift" collectively fail. The authors propose SPIE-AD, which continuously recovers the underlying sparse dynamics model from signals and utilizes conformal inference to determine if the model deviates from the normal range. This achieves true zero-shot U2 detection, outperforming all baselines across 8 U2 benchmarks and 6 real-world datasets without any cheating tricks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b578c35b34f4791c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/human_cognition_inspired_rag_with_knowledge_graph_for_complex_problem_solving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/human_cognition_inspired_rag_with_knowledge_graph_for_complex_problem_solving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Cognition Inspired RAG with Knowledge Graph for Complex Problem Solving
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.06567](https://arxiv.org/abs/2503.06567)  
 **Code**: [https://github.com/cy623/RAG.git](https://github.com/cy623/RAG.git)  
 **Area**: Graph Learning
-**Keywords**: RAG, Knowledge Graph, Question Answering, Mind Map, Self-Verification
+**Keywords**: RAG, Knowledge Graph, Question Answering, Mind Map, Self-Verification  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/human_cognition_inspired_rag_with_knowledge_graph_for_complex_problem_solving/](https://en.papernotes.org/AAAI2026/graph_learning/human_cognition_inspired_rag_with_knowledge_graph_for_complex_problem_solving/)  
 
 ## TL;DR
 

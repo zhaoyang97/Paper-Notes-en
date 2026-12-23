@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cb901f05ad424c15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Better Chain-of-Thought: A Reflection on Effectiveness and Faithfulness
 
 **Conference**: ICML 2025  
 **arXiv**: [2405.18915](https://arxiv.org/abs/2405.18915)  
 **Code**: [BugMakerzzz/better_cot](https://github.com/BugMakerzzz/better_cot)  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought, Reasoning Effectiveness, Reasoning Faithfulness, Information Gain, Information Flow, Attribution Analysis
+**Keywords**: Chain-of-Thought, Reasoning Effectiveness, Reasoning Faithfulness, Information Gain, Information Flow, Attribution Analysis  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/](https://en.papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/)  
 
 ## TL;DR
 This paper systematically analyzes the factors influencing the performance of CoT from the two dimensions of effectiveness and faithfulness. It finds that problem difficulty, information gain, and information flow are key factors affecting CoT effectiveness. The root cause of unfaithful CoT is that the model directly recalls the correct information from the question while bypassing the CoT during answer prediction. Based on this, the QUIRE method is proposed to improve both CoT effectiveness and faithfulness.

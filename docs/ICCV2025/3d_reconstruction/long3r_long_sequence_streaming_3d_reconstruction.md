@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39fbc972ef5c2172
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # LONG3R: Long Sequence Streaming 3D Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.18255](https://arxiv.org/abs/2507.18255)  
 **Code**: [Project Page](https://zgchen33.github.io/LONG3R/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Streaming 3D reconstruction, pointmap regression, spatio-temporal memory, long-sequence reconstruction, real-time inference
+**Keywords**: Streaming 3D reconstruction, pointmap regression, spatio-temporal memory, long-sequence reconstruction, real-time inference  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/](https://en.papernotes.org/ICCV2025/3d_reconstruction/long3r_long_sequence_streaming_3d_reconstruction/)  
 
 ## TL;DR
 

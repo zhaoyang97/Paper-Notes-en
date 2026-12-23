@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 84efdb5614c96a45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/cant_see_the_forest_for_the/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/cant_see_the_forest_for_the/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMSafeAware: Can't See the Forest for the Trees: Benchmarking Multimodal Safety Awareness for Multimodal LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11184](https://arxiv.org/abs/2502.11184)  
 **Code**: [https://github.com/Jarviswang94/MMSafetyAwareness](https://github.com/Jarviswang94/MMSafetyAwareness)  
 **Area**: Multimodal Safety  
-**Keywords**: multimodal safety, safety awareness, over-sensitivity, benchmark, MLLM, helpfulness-harmlessness trade-off
+**Keywords**: multimodal safety, safety awareness, over-sensitivity, benchmark, MLLM, helpfulness-harmlessness trade-off  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/cant_see_the_forest_for_the/](https://en.papernotes.org/ACL2025/multimodal_vlm/cant_see_the_forest_for_the/)  
 
 ## TL;DR
 

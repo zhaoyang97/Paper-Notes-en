@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b2441f2fd216f883
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChuLo: Chunk-Level Key Information Representation for Long Document Understanding
 
 **Conference**: ACL2025  
 **arXiv**: [2410.11119](https://arxiv.org/abs/2410.11119)  
 **Code**: [adlnlp/Chulo](https://github.com/adlnlp/Chulo)  
 **Area**: Other  
-**Keywords**: Long Document Understanding, Chunk-Level Representation, Unsupervised Keyphrase Extraction, Document Classification, Named Entity Recognition
+**Keywords**: Long Document Understanding, Chunk-Level Representation, Unsupervised Keyphrase Extraction, Document Classification, Named Entity Recognition  
+**Web**: [https://en.papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/](https://en.papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/)  
 
 ## TL;DR
 The core of ChuLo is not simply partitioning long documents into smaller chunks, but rather identifying the most critical semantic phrases globally first, and then re-injecting this key information into each chunk's representation. This preserves both global semantics and fine-grained token information while using compact chunk representations.

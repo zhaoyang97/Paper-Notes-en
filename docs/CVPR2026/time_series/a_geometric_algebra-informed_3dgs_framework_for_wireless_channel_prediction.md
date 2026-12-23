@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 377f6d4249a89b61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAI-GS: A Wireless Channel Prediction Framework Injecting Ray-Object Interaction into 3DGS via Geometric Algebra Attention
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.19065](https://arxiv.org/abs/2605.19065)  
 **Code**: Dataset open-sourced at https://huggingface.co/datasets/NorahCS/GAT-series_Dataset (Code not explicitly released)  
 **Area**: Time Series  
-**Keywords**: Geometric Algebra, 3D Gaussian Splatting, Wireless Channel Prediction, Ray-Object Interaction, RSSI/Spatial Spectrum
+**Keywords**: Geometric Algebra, 3D Gaussian Splatting, Wireless Channel Prediction, Ray-Object Interaction, RSSI/Spatial Spectrum  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/](https://en.papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/)  
 
 ## TL;DR
 GAI-GS treats 3D Gaussian Splatting (3DGS) as a wireless radiation field. It utilizes a Geometric Algebra (GA)-based attention tokenizer to implicitly model physical ray-object interactions—such as reflection, diffraction, and transmission—within the scene. These interaction features are then injected as residuals into Gaussian attributes via a dual-branch scene mapping network, achieving SOTA performance in MAE and SSIM across several real-world indoor RSSI and spatial spectrum datasets.

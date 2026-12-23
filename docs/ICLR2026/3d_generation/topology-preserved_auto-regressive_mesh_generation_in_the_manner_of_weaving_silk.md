@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 4339ac7ebea9cb4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology-Preserved Auto-regressive Mesh Generation in the Manner of Weaving Silk
 
 - **Conference**: ICLR 2026
@@ -16,6 +19,7 @@ content_hash: 4339ac7ebea9cb4e
 - **Code**: [Project Page](https://gaochao-s.github.io/pages/MeshSilksong/)
 - **Area**: 3D Vision / Mesh Generation
 - **Keywords**: Mesh Generation, Auto-regressive, Topology Preservation, Mesh Tokenization, Manifold, Watertight
+- **Web**: [https://en.papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/](https://en.papernotes.org/ICLR2026/3d_generation/topology-preserved_auto-regressive_mesh_generation_in_the_manner_of_weaving_silk/)
 
 ## TL;DR
 

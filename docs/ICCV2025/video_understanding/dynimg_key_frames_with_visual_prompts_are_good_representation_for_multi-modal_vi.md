@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0aaea4520024225c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/dynimg_key_frames_with_visual_prompts_are_good_representation_for_multi-modal_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/dynimg_key_frames_with_visual_prompts_are_good_representation_for_multi-modal_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynImg: Key Frames with Visual Prompts are Good Representation for Multi-Modal Video Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15569](https://arxiv.org/abs/2507.15569)  
 **Code**: [https://dynimg.github.io/](https://dynimg.github.io/)  
 **Area**: Video Understanding / Multimodal Large Language Models
-**Keywords**: Video Representation, Spatiotemporal Interaction, Visual Prompts, Positional Encoding, Multimodal LLM
+**Keywords**: Video Representation, Spatiotemporal Interaction, Visual Prompts, Positional Encoding, Multimodal LLM  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/dynimg_key_frames_with_visual_prompts_are_good_representation_for_multi-modal_vi/](https://en.papernotes.org/ICCV2025/video_understanding/dynimg_key_frames_with_visual_prompts_are_good_representation_for_multi-modal_vi/)  
 
 ## TL;DR
 

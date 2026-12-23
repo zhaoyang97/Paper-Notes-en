@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6e8e3443e497321
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-Guided Diffusion Planner
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.21800](https://arxiv.org/abs/2508.21800)  
 **Code**: [Project Page](https://tree-diffusion-planner.github.io)  
 **Area**: Diffusion Models / Planning & Generation
-**Keywords**: Diffusion planning, tree search, test-time guidance, zero-shot planning, trajectory generation
+**Keywords**: Diffusion planning, tree search, test-time guidance, zero-shot planning, trajectory generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/](https://en.papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/)  
 
 ## TL;DR
 

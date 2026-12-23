@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64c904982fd1428e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/panonav_mapless_zero-shot_object_navigation_with_panoramic_scene_parsing_and_dyn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/panonav_mapless_zero-shot_object_navigation_with_panoramic_scene_parsing_and_dyn/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanoNav: Mapless Zero-Shot Object Navigation with Panoramic Scene Parsing and Dynamic Memory
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06840](https://arxiv.org/abs/2511.06840)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: Zero-shot object navigation, panoramic scene parsing, dynamic memory, mapless navigation, MLLM
+**Keywords**: Zero-shot object navigation, panoramic scene parsing, dynamic memory, mapless navigation, MLLM  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/panonav_mapless_zero-shot_object_navigation_with_panoramic_scene_parsing_and_dyn/](https://en.papernotes.org/AAAI2026/robotics/panonav_mapless_zero-shot_object_navigation_with_panoramic_scene_parsing_and_dyn/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04d5d7d151e17829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/synthesizing_visual_concepts_as_vision-language_programs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/synthesizing_visual_concepts_as_vision-language_programs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthesizing Visual Concepts as Vision-Language Programs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wust_Synthesizing_Visual_Concepts_as_Vision-Language_Programs_CVPR_2026_paper.html)  
 **Code**: None (Project page: ml-research.github.io/vision-language-programs)  
 **Area**: Multi-modal VLM / Neuro-symbolic  
-**Keywords**: Visual-Language Programs, neuro-symbolic reasoning, program synthesis, inductive visual reasoning, Probabilistic Context-Free Grammar (PCFG)
+**Keywords**: Visual-Language Programs, neuro-symbolic reasoning, program synthesis, inductive visual reasoning, Probabilistic Context-Free Grammar (PCFG)  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/synthesizing_visual_concepts_as_vision-language_programs/](https://en.papernotes.org/CVPR2026/multimodal_vlm/synthesizing_visual_concepts_as_vision-language_programs/)  
 
 ## TL;DR
 Treat the VLM as a "perception function" rather than a "reasoner" — let it extract structured symbolic descriptions from images, and then use program synthesis over a Domain-Specific Language (DSL) to search for an executable logical program that expresses visual rules. This approach consistently outperforms direct VLM prompting on inductive visual reasoning tasks, while producing programs that are naturally interpretable and manually correctable.

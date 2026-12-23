@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c7be29aaba4a009
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSapiens: A Foundation Model for Social Behavior Processing via Heterogeneity-Aware Relative Policy Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.10635](https://arxiv.org/abs/2602.10635)  
 **Code**: https://github.com/MIT-MI/human_behavior_atlas  
 **Area**: Human Understanding / Social Behavior Analysis / Multimodal Foundation Models / Reasoning Reinforcement Learning  
-**Keywords**: Social Intelligence, Behavior Foundation Model, Heterogeneous RL, GRPO Improvement, Advantage Reweighting
+**Keywords**: Social Intelligence, Behavior Foundation Model, Heterogeneous RL, GRPO Improvement, Advantage Reweighting  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/](https://en.papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/)  
 
 ## TL;DR
 Addressing the issue where GRPO-style reasoning RL is dominated by a few tasks due to the inherent heterogeneity of social behavior data (10 tasks across emotion/cognition/pathology/socializing, spanning speech/vision/text modalities), this paper proposes HARPO. By approximating the contribution of each sample and task to policy updates using advantage magnitudes, HARPO derives structured modulation factors via "geometric mean reference + reciprocal ratio" combined with inertial smoothing. Trained on Qwen 2.5-Omni-7B, OmniSapiens-7B 2.0 achieves the top average rank across multiple tasks, wins all 5 zero-shot tasks, improves reasoning consistency from 66.5% to 87.7%, and compresses token count to 19.86.

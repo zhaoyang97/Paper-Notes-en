@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8242573be973d5f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/towards_high-fidelity_3d_talking_avatar_with_personalized_dynamic_texture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/towards_high-fidelity_3d_talking_avatar_with_personalized_dynamic_texture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards High-fidelity 3D Talking Avatar with Personalized Dynamic Texture
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00495](https://arxiv.org/abs/2503.00495)  
 **Code**: [Project Page](https://xuanchenli.github.io/TexTalk/)  
 **Area**: Human Understanding  
-**Keywords**: Audio-driven facial animation, dynamic texture, 3D talking avatar, diffusion models, disentangled style control
+**Keywords**: Audio-driven facial animation, dynamic texture, 3D talking avatar, diffusion models, disentangled style control  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/towards_high-fidelity_3d_talking_avatar_with_personalized_dynamic_texture/](https://en.papernotes.org/CVPR2025/human_understanding/towards_high-fidelity_3d_talking_avatar_with_personalized_dynamic_texture/)  
 
 ## TL;DR
 

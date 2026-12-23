@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59f6302ffff46398
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Length-Generalizable Attention via Causal Retrieval for Long-Context Language Modeling
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.01651](https://arxiv.org/abs/2410.01651)  
 **Code**: [https://github.com/ant-research/long-context-modeling](https://github.com/ant-research/long-context-modeling)  
 **Area**: LLM Efficiency  
-**Keywords**: Length Generalization, Grouped Cross-Attention, Causal Retrieval, Long-Context Modeling, Differentiable Retrieval
+**Keywords**: Length Generalization, Grouped Cross-Attention, Causal Retrieval, Long-Context Modeling, Differentiable Retrieval  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/](https://en.papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/)  
 
 ## TL;DR
 This paper proposes the Grouped Cross-Attention (GCA) mechanism, which integrates chunk-level causal retrieval into the attention mechanism to achieve an end-to-end learnable retriever. The constructed Differentiable Retrieval-based Transformer (DRT) achieves near-perfect accuracy on the passkey retrieval test with a 16M context, achieving length generalization up to 1000 times the training length.

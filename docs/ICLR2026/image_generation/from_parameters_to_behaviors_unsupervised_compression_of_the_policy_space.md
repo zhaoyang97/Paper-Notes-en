@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bc18b0b772937ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/from_parameters_to_behaviors_unsupervised_compression_of_the_policy_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/from_parameters_to_behaviors_unsupervised_compression_of_the_policy_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Parameters to Behaviors: Unsupervised Compression of the Policy Space
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22566](https://arxiv.org/abs/2509.22566)  
 **Code**: [GitHub](https://github.com/DavideTenediniPoliMi/from-parameters-to-behaviors-unsupervised-compression-of-the-policy-space)  
 **Area**: Image Generation  
-**Keywords**: Policy space compression, behavior manifold, autoencoder, latent space optimization, unsupervised pre-training
+**Keywords**: Policy space compression, behavior manifold, autoencoder, latent space optimization, unsupervised pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/from_parameters_to_behaviors_unsupervised_compression_of_the_policy_space/](https://en.papernotes.org/ICLR2026/image_generation/from_parameters_to_behaviors_unsupervised_compression_of_the_policy_space/)  
 
 ## TL;DR
 

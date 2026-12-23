@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: af711ebe84410a6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/abstract_3d_perception_for_spatial_intelligence_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/abstract_3d_perception_for_spatial_intelligence_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Abstract 3D Perception for Spatial Intelligence in Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: af711ebe84410a6d
 **Code**: None  
 **Area**: Multimodal VLM / Spatial Intelligence  
 **Keywords**: Spatial Reasoning, Abstract Perception, 3D bounding box, Video Diffusion Prior, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/abstract_3d_perception_for_spatial_intelligence_in_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/abstract_3d_perception_for_spatial_intelligence_in_vision-language_models/)  
 
 ## TL;DR
 To address the deficiencies of VLMs in 3D spatial reasoning, this paper proposes the training-free SandboxVLM: it utilizes a video diffusion prior to generate multi-view sequences from a single 2D image, lifts key objects into sparse "abstract 3D bounding boxes," and renders them back to the VLM. This enables zero-shot understanding of 3D structures, achieving a 17.4% improvement over the baseline on SAT-Real.

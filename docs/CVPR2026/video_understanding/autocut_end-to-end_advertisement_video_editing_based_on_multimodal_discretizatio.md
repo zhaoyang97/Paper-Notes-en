@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2c21ed15c3f9a32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoCut: End-to-end Advertisement Video Editing Based on Multimodal Discretization and Controllable Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28366](https://arxiv.org/abs/2603.28366)  
 **Code**: [https://github.com/AdAutoCut/Autocut](https://github.com/AdAutoCut/Autocut)  
 **Area**: Video Understanding / Video Editing  
-**Keywords**: video editing, Multimodal LLM, Residual VQ, Advertisement, Controllable Generation
+**Keywords**: video editing, Multimodal LLM, Residual VQ, Advertisement, Controllable Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/](https://en.papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/)  
 
 ## TL;DR
 AutoCut proposes an end-to-end advertisement video editing framework that unifies video, audio, and text into a shared discrete token space via Residual Vector Quantization (RQVAE). By performing multimodal alignment and supervised fine-tuning on Qwen3-8B, it achieves unified processing of four tasks—video selection, ordering, script generation, and background music (BGM) selection—outperforming GPT-4o baselines on multiple metrics.

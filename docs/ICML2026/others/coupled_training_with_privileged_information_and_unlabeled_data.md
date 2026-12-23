@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3dd59be283b777b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coupled Training with Privileged Information and Unlabeled Data
 
 **Conference**: ICML2026  
 **arXiv**: [2605.23268](https://arxiv.org/abs/2605.23268)  
 **Code**: Not yet disclosed  
 **Area**: Semi-supervised learning / Privileged information / Statistical learning theory  
-**Keywords**: privileged information, semi-supervised learning, negative transfer, coupled training, greedy selection
+**Keywords**: privileged information, semi-supervised learning, negative transfer, coupled training, greedy selection  
+**Web**: [https://en.papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/](https://en.papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/)  
 
 ## TL;DR
 Addressing the "available during training, unavailable at deployment" privileged features $W$, the authors propose a framework for **joint training of a deployment model $f$ and a rich-view model $g$**. By explicitly constraining the fitting error of $g$ on labeled data to adaptively control the influence intensity of privileged information, this approach avoids the negative transfer phenomenon of traditional two-stage pseudo-labeling methods when $W$ signals are weak or noisy.

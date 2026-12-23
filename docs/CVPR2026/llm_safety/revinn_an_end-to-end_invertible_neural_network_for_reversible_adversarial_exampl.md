@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4798961d841aa5d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/) for clean math rendering, diagrams, and cross-venue search.
+
 # RevINN: An End-to-End Invertible Neural Network for Reversible Adversarial Examples Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_RevINN_An_End-to-End_Invertible_Neural_Network_for_Reversible_Adversarial_Examples_CVPR_2026_paper.html)  
 **Code**: https://github.com/WongJaylen/RevINN  
 **Area**: Safety  
-**Keywords**: Reversible Adversarial Examples, Invertible Neural Networks, Wavelet Domain Attacks, Frequency Modulation, Image IP Protection
+**Keywords**: Reversible Adversarial Examples, Invertible Neural Networks, Wavelet Domain Attacks, Frequency Modulation, Image IP Protection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/](https://en.papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/)  
 
 ## TL;DR
 RevINN utilizes an Invertible Neural Network (INN) to "exchange/perturb" the image's own high- and low-frequency discriminative information in the wavelet domain, generating Reversible Adversarial Examples (RAEs) in a single step. This approach both misleads unauthorized models and allows authorized users to recover the original image near-losslessly, completely bypassing the degradation in image quality and attack effectiveness caused by traditional "attack-then-embed" two-stage schemes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dff42e3f1abf4249
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/explicit_trait_inference_for_multi-agent_coordination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/explicit_trait_inference_for_multi-agent_coordination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explicit Trait Inference for Multi-Agent Coordination
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19278](https://arxiv.org/abs/2604.19278)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent coordination, trait inference, warmth-competence dimensions, social cognition, game theory
+**Keywords**: Multi-agent coordination, trait inference, warmth-competence dimensions, social cognition, game theory  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/explicit_trait_inference_for_multi-agent_coordination/](https://en.papernotes.org/ACL2026/llm_agent/explicit_trait_inference_for_multi-agent_coordination/)  
 
 ## TL;DR
 

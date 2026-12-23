@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72827dab7b5f2d8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATLAS: Autoformalizing Theorems through Lifting, Augmentation, and Synthesis of Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.05567](https://arxiv.org/abs/2502.05567)  
 **Code**: [GitHub](https://github.com/XiaoyangLiu-sjtu/ATLAS)  
 **Area**: Autoformalization / Theorem Proving
-**Keywords**: Autoformalization, Lean4, Knowledge Distillation, Expert Iteration, Data Augmentation
+**Keywords**: Autoformalization, Lean4, Knowledge Distillation, Expert Iteration, Data Augmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/](https://en.papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/)  
 
 ## TL;DR
 

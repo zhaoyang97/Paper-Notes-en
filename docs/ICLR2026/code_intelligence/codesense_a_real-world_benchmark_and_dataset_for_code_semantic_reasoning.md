@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9b690499c94b9eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeSense: a Real-World Benchmark and Dataset for Code Semantic Reasoning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ehXVDJm0PS](https://openreview.net/forum?id=ehXVDJm0PS)  
 **Code**: https://codesense-bench.github.io/  
 **Area**: Code Intelligence / Benchmark / Code Semantic Reasoning  
-**Keywords**: Code Reasoning, Real-World Code, Execution Tracing, Fine-grained Semantics, LLM Evaluation
+**Keywords**: Code Reasoning, Real-World Code, Execution Tracing, Fine-grained Semantics, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/](https://en.papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/)  
 
 ## TL;DR
 CodeSense is the first fine-grained code semantic reasoning benchmark oriented toward real-world software engineering. The authors performed testing and captured execution traces across 744 Python/C/Java GitHub projects to automatically construct ground truth for execution values and program properties (loops, pointer aliasing, branches) at statement, block, and function levels. Evaluating 14 SOTA LLMs across 4,483 samples reveals that they frequently fail to correctly calculate arithmetic and API calls even for individual real-world statements.

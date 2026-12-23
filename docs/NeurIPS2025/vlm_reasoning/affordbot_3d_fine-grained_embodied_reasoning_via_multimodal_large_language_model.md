@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a778da03af5fb254
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # AffordBot: 3D Fine-grained Embodied Reasoning via Multimodal Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10017](https://arxiv.org/abs/2511.10017)  
 **Code**: To be confirmed  
 **Area**: 3D Vision / Embodied Intelligence / Multimodal VLM
-**Keywords**: Affordance, 3D Reasoning, Chain-of-Thought, MLLM, Motion Estimation
+**Keywords**: Affordance, 3D Reasoning, Chain-of-Thought, MLLM, Motion Estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/)  
 
 ## TL;DR
 This paper introduces a fine-grained 3D embodied reasoning task—jointly predicting the spatial location, motion type, and motion axis of actionable elements—and proposes rendering 3D point clouds into panoramic views with projected affordance candidates, guided by a customized Chain-of-Thought (CoT) reasoning paradigm for MLLMs, achieving state-of-the-art performance with AP25 of 23.3%.

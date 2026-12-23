@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2af8d0f847f6858c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/legalreasoner_step-wised_verification-correction_for_legal_judgment_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/legalreasoner_step-wised_verification-correction_for_legal_judgment_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LegalReasoner: Step-wised Verification-Correction for Legal Judgment Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.07443](https://arxiv.org/abs/2506.07443)  
 **Code**: [LegalHK Dataset](https://huggingface.co/datasets/weijiezz/LegalHK)  
 **Area**: Other  
-**Keywords**: Legal Judgment Prediction, Step-by-step Verification, Reasoning Correction, Process Verifier, Dispute Points
+**Keywords**: Legal Judgment Prediction, Step-by-step Verification, Reasoning Correction, Process Verifier, Dispute Points  
+**Web**: [https://en.papernotes.org/ACL2025/others/legalreasoner_step-wised_verification-correction_for_legal_judgment_reasoning/](https://en.papernotes.org/ACL2025/others/legalreasoner_step-wised_verification-correction_for_legal_judgment_reasoning/)  
 
 ## TL;DR
 

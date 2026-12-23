@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7a172bddc38c3206
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scale-invariant Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17083](https://arxiv.org/abs/2505.17083)  
 **Code**: None  
 **Area**: LLM Efficiency / Attention Mechanism / Long Context
-**Keywords**: scale invariance, long context, attention logits, zero-shot length generalization, pp-RoPE, entropy control
+**Keywords**: scale invariance, long context, attention logits, zero-shot length generalization, pp-RoPE, entropy control  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/)  
 
 ## TL;DR
 Drawing inspiration from the scale invariance of natural images, this paper proposes a position-dependent affine transformation on attention logits—comprising a multiplicative scaling and an additive shift—such that the total attention weight and sparsity over any token range satisfy scale invariance. This enables zero-shot generalization from short-context training to long-context inference (4k→64k) with a single hyperparameter $\tau$.

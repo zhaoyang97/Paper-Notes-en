@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8d78e1f66eee0b69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Learning for Decision Trees with Provable Guarantees
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 8d78e1f66eee0b69
 **Code**: None  
 **Area**: Active Learning / Theory  
 **Keywords**: Active Learning, Decision Trees, Label Complexity, Disagreement Coefficient, Multiplicative Error  
+**Web**: [https://en.papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/](https://en.papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/)  
 
 ## TL;DR
 Provides the first theoretical guarantees for active learning of decision trees: (1) Conducts the first analysis of the disagreement coefficient for decision trees and derives an $O(\ln^{OPT}(n))$ upper bound; (2) Proposes the first binary active learning algorithm achieving a $(1+\epsilon)$ multiplicative error guarantee; combining these results achieves polylogarithmic label complexity relative to the dataset size.

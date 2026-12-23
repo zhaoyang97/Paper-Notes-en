@@ -14,13 +14,17 @@ tags:
   - "benchmark"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.11633](https://arxiv.org/abs/2605.11633)  
 **Code**: [https://github.com/Junjue-Wang/DORA](https://github.com/Junjue-Wang/DORA)  
 **Area**: LLM Agent  
-**Keywords**: disaster response, LLM agents, geospatial reasoning, remote sensing, benchmark
+**Keywords**: disaster response, LLM agents, geospatial reasoning, remote sensing, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/](https://en.papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/)  
 
 ## TL;DR
 Introduces DORA, the first agentic benchmark for end-to-end operational disaster response, comprising 515 expert-designed tasks across 45 real-world disaster events and a 108-tool MCP library, revealing severe compositional fragility and domain grounding bottlenecks in 13 frontier LLMs.

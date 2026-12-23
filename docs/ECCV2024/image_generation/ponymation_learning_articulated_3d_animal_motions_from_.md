@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebf6d9dff461a2d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ponymation: Learning Articulated 3D Animal Motions from Unlabeled Online Videos
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.13604](https://arxiv.org/abs/2312.13604)  
 **Code**: [https://keqiangsun.github.io/projects/ponymation](https://keqiangsun.github.io/projects/ponymation)  
 **Area**: Image Generation  
-**Keywords**: 3D animal motion, unlabeled learning, video autoencoding, motion VAE, differentiable rendering
+**Keywords**: 3D animal motion, unlabeled learning, video autoencoding, motion VAE, differentiable rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/](https://en.papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)  
 
 ## TL;DR
 This paper proposes a method for learning articulated 3D animal motion generative models from unlabeled internet videos. By decomposing videos into static shape, appearance, and motion latent codes via a video photo-geometric autoencoding framework, the method enables the generation of diverse 4D animations from a single image during inference without requiring any pose annotations or parametric shape models.

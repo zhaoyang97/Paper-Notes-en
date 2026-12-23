@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4dd4dbd23e8546d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAG-TP: A General Framework for Vehicle Trajectory Prediction via Retrieval-Augmented Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RAG-TP_A_General_Framework_for_Vehicle_Trajectory_Prediction_via_Retrieval-Augmented_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Autonomous Driving / Trajectory Prediction  
-**Keywords**: Trajectory Prediction, Retrieval-Augmented Generation, Mixture of Experts, Cross-domain Generalization, Knowledge Base
+**Keywords**: Trajectory Prediction, Retrieval-Augmented Generation, Mixture of Experts, Cross-domain Generalization, Knowledge Base  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/](https://en.papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/)  
 
 ## TL;DR
 This work reformulates vehicle trajectory prediction from "dependency on online perception priors" to a Retrieval-Augmented Generation (RAG) problem that retrieves historical experiences from large-scale offline knowledge bases. By dynamically fusing retrieved priors into the decoder using a retrieval-driven MoE, RAG-TP matches map-based SOTA, outperforms map-free methods on Argoverse/WOMD, and demonstrates significant advantages in zero-shot cross-domain transfer.

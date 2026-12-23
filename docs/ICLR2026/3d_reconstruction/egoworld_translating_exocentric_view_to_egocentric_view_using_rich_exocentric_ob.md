@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e67d693e77005369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoWorld: Translating Exocentric View to Egocentric View using Rich Exocentric Observations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.17896](https://arxiv.org/abs/2506.17896)  
 **Code**: [Available](https://redorangeyellowy.github.io/EgoWorld/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: View Synthesis, Exocentric-to-Egocentric, Diffusion Models, Hand-Object Interaction, Point Cloud Projection
+**Keywords**: View Synthesis, Exocentric-to-Egocentric, Diffusion Models, Hand-Object Interaction, Point Cloud Projection  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/](https://en.papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/)  
 
 ## TL;DR
 

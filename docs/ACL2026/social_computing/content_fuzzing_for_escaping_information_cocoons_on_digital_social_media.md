@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3ccd1a46bde32a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/) for clean math rendering, diagrams, and cross-venue search.
+
 # Content Fuzzing for Escaping Information Cocoons on Social Media
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05461](https://arxiv.org/abs/2604.05461)  
 **Code**: None  
 **Area**: Social Computing / Adversarial Learning  
-**Keywords**: Information Cocoon, Stance Detection, Fuzzing, Content Rewriting, Recommender Systems
+**Keywords**: Information Cocoon, Stance Detection, Fuzzing, Content Rewriting, Recommender Systems  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/](https://en.papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/)  
 
 ## TL;DR
 Proposes ContentFuzz, a confidence-guided fuzzing framework from the content creator's perspective. It uses LLMs to rewrite posts to flip machine-inferred stance labels while keeping human-interpreted meaning unchanged, thereby breaking social media information cocoons.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a85e04813b90f94d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnosing and Remedying Knowledge Deficiencies in LLMs via Label-free Curricular Meaningful Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qVadFFSfrI](https://openreview.net/forum?id=qVadFFSfrI)  
 **Code**: https://github.com/Waste-Wood/LaMer  
 **Area**: LLM Reasoning / Knowledge Deficiency Diagnosis / Data Synthesis / Curriculum Learning  
-**Keywords**: Relative Entropy, Label-free Diagnosis, Curriculum Learning, Meaningful Learning, Knowledge Augmentation
+**Keywords**: Relative Entropy, Label-free Diagnosis, Curriculum Learning, Meaningful Learning, Knowledge Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/](https://en.papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/)  
 
 ## TL;DR
 LaMer utilizes the "relative entropy of model output distributions before and after incorporating external knowledge" as a **label-free** probe to locate and quantify knowledge deficiencies in LLMs. It then adaptively synthesizes data based on deficiency severity and repairs them through easy-to-hard curriculum fine-tuning, matching or exceeding label-dependent methods with only 40% of the training data.

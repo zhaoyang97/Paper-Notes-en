@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 917d0d980d9fc4d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/expert_evaluation_of_llm_world_models_a_high-t_c_superconductivity_case_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/expert_evaluation_of_llm_world_models_a_high-t_c_superconductivity_case_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expert Evaluation of LLM World Models: A High-Tc Superconductivity Case Study
 
 **Conference**: ICML 2025  
 **arXiv**: [2511.03782](https://arxiv.org/abs/2511.03782)  
 **Code**: None  
 **Area**: LLM Evaluation / Scientific Reasoning  
-**Keywords**: LLM World Model Evaluation, Retrieval-Augmented Generation (RAG), High-Tc Superconductivity, Expert Evaluation, Scientific Literature QA
+**Keywords**: LLM World Model Evaluation, Retrieval-Augmented Generation (RAG), High-Tc Superconductivity, Expert Evaluation, Scientific Literature QA  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/expert_evaluation_of_llm_world_models_a_high-t_c_superconductivity_case_study/](https://en.papernotes.org/ICML2025/llm_nlp/expert_evaluation_of_llm_world_models_a_high-t_c_superconductivity_case_study/)  
 
 ## TL;DR
 

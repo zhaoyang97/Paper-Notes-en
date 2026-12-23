@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ef9c808f8e3d4cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/omnisync_towards_universal_lip_synchronization_via_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/omnisync_towards_universal_lip_synchronization_via_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSync: Towards Universal Lip Synchronization via Diffusion Transformers
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2505.21448](https://arxiv.org/abs/2505.21448)  
 **Code**: [https://ziqiaopeng.github.io/OmniSync/](https://ziqiaopeng.github.io/OmniSync/) (Project Page)  
 **Area**: Image Generation
-**Keywords**: Lip Synchronization, Diffusion Transformer, Flow Matching, Classifier-Free Guidance, AIGC Video
+**Keywords**: Lip Synchronization, Diffusion Transformer, Flow Matching, Classifier-Free Guidance, AIGC Video  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/omnisync_towards_universal_lip_synchronization_via_diffusion/](https://en.papernotes.org/NeurIPS2025/image_generation/omnisync_towards_universal_lip_synchronization_via_diffusion/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13e03ade21b97779
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Unlearning on Diffusion Models: Preventing Relearning Unlearned Concepts
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.12777](https://arxiv.org/abs/2410.12777)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Machine Unlearning, Diffusion Models, Malicious Fine-tuning Defense, Meta-Learning, Concept Erasure
+**Keywords**: Machine Unlearning, Diffusion Models, Malicious Fine-tuning Defense, Meta-Learning, Concept Erasure  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/](https://en.papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/)  
 
 ## TL;DR
 

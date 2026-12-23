@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b90bf0aefce396ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Descent with Large Step Sizes: Chaos and Fractal Convergence Region
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b90bf0aefce396ff
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: large learning rate, matrix factorization, chaotic dynamics, fractal convergence region, implicit bias, topological entropy  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/](https://en.papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/)  
 
 ## TL;DR
 This paper provides a rigorous proof for matrix factorization problems: when gradient descent uses large step sizes close to the critical threshold, fractal convergence boundaries and chaotic dynamics emerge in the parameter space. The final minimum reached (or even whether convergence occurs) becomes extremely sensitive to initialization, causing commonly assumed implicit biases—such as "flatness/minimum norm/balance"—to fail completely.

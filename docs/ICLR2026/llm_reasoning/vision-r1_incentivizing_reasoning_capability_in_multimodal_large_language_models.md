@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f009586d87f5e37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/vision-r1_incentivizing_reasoning_capability_in_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/vision-r1_incentivizing_reasoning_capability_in_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-R1: Incentivizing Reasoning Capability in Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.06749](https://arxiv.org/abs/2503.06749)  
 **Code**: [GitHub](https://github.com/Osilly/Vision-R1)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Reasoning, Reinforcement Learning, Chain-of-Thought, GRPO, Cold-start Initialization
+**Keywords**: Multimodal Reasoning, Reinforcement Learning, Chain-of-Thought, GRPO, Cold-start Initialization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/vision-r1_incentivizing_reasoning_capability_in_multimodal_large_language_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/vision-r1_incentivizing_reasoning_capability_in_multimodal_large_language_models/)  
 
 ## TL;DR
 

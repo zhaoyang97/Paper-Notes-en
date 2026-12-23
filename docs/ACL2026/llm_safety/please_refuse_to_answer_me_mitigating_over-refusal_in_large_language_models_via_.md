@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e19b03909c0b9c30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Please Refuse to Answer Me: Mitigating Over-Refusal in LLMs via Adaptive Contrastive Decoding
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17132](https://arxiv.org/abs/2604.17132)  
 **Code**: [GitHub](https://github.com/OutdoorManofML/AdaCD)  
 **Area**: LLM Evaluation / Safety  
-**Keywords**: Over-refusal, Contrastive Decoding, Safety Alignment, Test-time Intervention, Adaptive Decoding
+**Keywords**: Over-refusal, Contrastive Decoding, Safety Alignment, Test-time Intervention, Adaptive Decoding  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/](https://en.papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/)  
 
 ## TL;DR
 

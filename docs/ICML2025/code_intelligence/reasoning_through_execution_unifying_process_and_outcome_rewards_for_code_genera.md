@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 295c430c75d3f4df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/code_intelligence/reasoning_through_execution_unifying_process_and_outcome_rewards_for_code_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/code_intelligence/reasoning_through_execution_unifying_process_and_outcome_rewards_for_code_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Through Execution: Unifying Process and Outcome Rewards for Code Generation
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.15118](https://arxiv.org/abs/2412.15118)  
 **Code**: [github.com/zhuohaoyu/ORPS](https://github.com/zhuohaoyu/ORPS)  
 **Area**: Code Intelligence  
-**Keywords**: Process Supervision, Outcome Supervision, Code Generation, Reward Models, Tree Search
+**Keywords**: Process Supervision, Outcome Supervision, Code Generation, Reward Models, Tree Search  
+**Web**: [https://en.papernotes.org/ICML2025/code_intelligence/reasoning_through_execution_unifying_process_and_outcome_rewards_for_code_genera/](https://en.papernotes.org/ICML2025/code_intelligence/reasoning_through_execution_unifying_process_and_outcome_rewards_for_code_genera/)  
 
 ## TL;DR
 

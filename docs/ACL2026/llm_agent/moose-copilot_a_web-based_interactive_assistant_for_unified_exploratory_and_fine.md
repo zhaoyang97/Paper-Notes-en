@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fd5471d704b8112c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOOSE-Copilot: A Web-Based Interactive Assistant for Unified Exploratory and Fine-Grained Scientific Hypothesis Discovery
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: fd5471d704b8112c
 **Code**: https://moosedemo.com (Demo website; GitHub link not provided in the cache)  
 **Area**: LLM Agent / Scientific Discovery  
 **Keywords**: Scientific Hypothesis Discovery, Human-AI Collaboration, Exploration-Exploitation, Interactive Agents, MOOSE-Chem  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/](https://en.papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/)  
 
 ## TL;DR
 MOOSE-Copilot unifies divergent exploration of scientific ideas and convergent refinement of fine-grained hypotheses into a visual human-AI collaborative system, significantly enhancing hypothesis discovery through three explicit human signals: initial blueprints, stage routing, and feedback.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94f3f4ddf96b1500
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/margin-adaptive_confidence_ranking_for_reliable_llm_judgement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/margin-adaptive_confidence_ranking_for_reliable_llm_judgement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Margin-Adaptive Confidence Ranking for Reliable LLM Judgement
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15416](https://arxiv.org/abs/2605.15416)  
 **Code**: Not yet public  
 **Area**: LLM Evaluation / Selective Prediction / PAC-Bayes Generalization  
-**Keywords**: LLM-as-a-judge, confidence estimation, margin ranking, PAC-Bayesian bound, selective evaluation
+**Keywords**: LLM-as-a-judge, confidence estimation, margin ranking, PAC-Bayesian bound, selective evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/margin-adaptive_confidence_ranking_for_reliable_llm_judgement/](https://en.papernotes.org/ICML2026/llm_evaluation/margin-adaptive_confidence_ranking_for_reliable_llm_judgement/)  
 
 ## TL;DR
 Addressing the frequently violated monotonicity assumption in LLM-as-a-judge—where high confidence does not necessarily imply reliability—this paper proposes using a small MLP to map multiple in-context prediction probabilities to confidence scores. By deriving a margin-adaptive training strategy via margin-based ranking loss and PAC-Bayes generalization bounds, the learned confidence achieves lower ranking loss, higher AUROC, and significantly improves target consistency in fixed-sequence testing across four datasets and six judge models.

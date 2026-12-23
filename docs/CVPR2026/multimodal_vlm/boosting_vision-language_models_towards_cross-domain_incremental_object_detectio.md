@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff72547babbee776
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Vision-Language Models Towards Cross-Domain Incremental Object Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ff72547babbee776
 **Code**: https://github.com/Never-wx/dgs  
 **Area**: Multi-modal VLM  
 **Keywords**: Incremental Object Detection, Cross-domain Continual Learning, VLM, LoRA adapters, Task Grouping  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/](https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/)  
 
 ## TL;DR
 To address the more realistic "Cross-Domain Incremental Object Detection" scenario, this paper establishes a CDIOD benchmark (involving sequential sub-tasks across natural, underwater, and remote sensing domains) and proposes the DGS framework. DGS dynamically groups tasks based on distribution similarity, shares subspaces via expandable LoRA adapters within groups, and performs inference with group-level routing. It achieves SOTA on CDIOD with +11.4 AP using only +1.2% additional parameters.

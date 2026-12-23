@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 106eb002b9840374
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALLNet: Multi-task Dense Prediction for Degraded Images
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 106eb002b9840374
 **Code**: Not yet released  
 **Area**: Multi-task Dense Prediction / Image Restoration  
 **Keywords**: Multi-task Dense Prediction, Image Restoration, Degraded Images, Mixture of Experts (MoE), Cross-task Synergy  
+**Web**: [https://en.papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/](https://en.papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/)  
 
 ## TL;DR
 ALLNet dismantles the two-stage cascaded "restoration-then-prediction" pipeline. Using a dual-decoder U-Net, it enables mutual feature feeding between the restoration and prediction streams at every scale. By employing a degradation-adaptive Mixture-of-Experts (MaE) module for de-degradation and a Task Collaborative Refinement (TCR) module for bidirectional semantic alignment, it outperforms existing SOTA methods across four tasks on degraded versions of NYUD-v2 and PASCAL-Context.

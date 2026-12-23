@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 251f2ac8e92316dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/sklep_a_slovak_general_language_understanding_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/sklep_a_slovak_general_language_understanding_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # skLEP: A Slovak General Language Understanding Benchmark
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2506.21508](https://arxiv.org/abs/2506.21508)  
 **Code**: [github.com/slovak-nlp/sklep](https://github.com/slovak-nlp/sklep)  
 **Area**: NLP Understanding / Benchmark Evaluation  
-**Keywords**: Slovak, NLU benchmark, language understanding evaluation, multilingual models, low-resource languages
+**Keywords**: Slovak, NLU benchmark, language understanding evaluation, multilingual models, low-resource languages  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/sklep_a_slovak_general_language_understanding_benchmark/](https://en.papernotes.org/ACL2025/llm_evaluation/sklep_a_slovak_general_language_understanding_benchmark/)  
 
 ## TL;DR
 

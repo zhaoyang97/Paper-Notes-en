@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 426404557bc0f87b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/epiagent_agent_centric_system_for_ancient_inscription_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/epiagent_agent_centric_system_for_ancient_inscription_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # EpiAgent: An Agent-Centric System for Ancient Inscription Restoration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.09367](https://arxiv.org/abs/2604.09367)  
 **Code**: [https://github.com/blackprotoss/EpiAgent](https://github.com/blackprotoss/EpiAgent)  
 **Area**: LLM Agent/Digital Humanities  
-**Keywords**: Ancient Inscription Restoration, LLM Agent, Multimodal Analysis, Iterative Optimization, Cultural Heritage Protection
+**Keywords**: Ancient Inscription Restoration, LLM Agent, Multimodal Analysis, Iterative Optimization, Cultural Heritage Protection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/epiagent_agent_centric_system_for_ancient_inscription_restoration/](https://en.papernotes.org/CVPR2026/llm_agent/epiagent_agent_centric_system_for_ancient_inscription_restoration/)  
 
 ## TL;DR
 

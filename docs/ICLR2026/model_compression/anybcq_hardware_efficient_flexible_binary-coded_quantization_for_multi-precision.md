@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d5e9999c07b0cada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/anybcq_hardware_efficient_flexible_binary-coded_quantization_for_multi-precision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/anybcq_hardware_efficient_flexible_binary-coded_quantization_for_multi-precision/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyBCQ: Hardware Efficient Flexible Binary-Coded Quantization for Multi-Precision LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d5e9999c07b0cada
 **Code**: [https://github.com/naver-aics/anybcq](https://github.com/naver-aics/anybcq)  
 **Area**: Model Compression / LLM Quantization  
 **Keywords**: Binary-coded quantization, multi-precision inference, bit-plane operations, LLM deployment, CUDA kernel  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/anybcq_hardware_efficient_flexible_binary-coded_quantization_for_multi-precision/](https://en.papernotes.org/ICLR2026/model_compression/anybcq_hardware_efficient_flexible_binary-coded_quantization_for_multi-precision/)  
 
 ## TL;DR
 The authors propose AnyBCQ, a multi-precision LLM quantization framework based on binary-coded quantization (BCQ). By employing progressive precision expansion (freezing existing bit-planes and adding residual bit-planes), it supports dynamic switching between 2-4 bits for a single model. Dedicated CUDA kernels perform computations directly at the bit-plane level to avoid lookup table (LUT) and transposition overhead. In 2-bit settings, accuracy significantly outperforms Any-Precision LLM (35.3% vs 24.7% MMLU), with throughput reaching up to 3.0x that of FP16.

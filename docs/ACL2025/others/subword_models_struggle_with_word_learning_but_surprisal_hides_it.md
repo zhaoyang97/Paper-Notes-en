@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 286b281a257a16a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/) for clean math rendering, diagrams, and cross-venue search.
+
 # Subword Models Struggle with Word Learning, but Surprisal Hides It
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12835](https://arxiv.org/abs/2502.12835)  
 **Code**: Yes  
 **Area**: NLP / Cognitive Linguistics  
-**Keywords**: Word learning, subword tokenization, character-level models, lexical decision, surprisal
+**Keywords**: Word learning, subword tokenization, character-level models, lexical decision, surprisal  
+**Web**: [https://en.papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/](https://en.papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/)  
 
 ## TL;DR
 

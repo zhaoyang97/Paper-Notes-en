@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25b0957d399df759
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/) for clean math rendering, diagrams, and cross-venue search.
+
 # FGM-HD: Boosting Generation Diversity of Fractal Generative Models through Hausdorff Dimension Induction
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08945](https://arxiv.org/abs/2511.08945)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Fractal Generative Model, Hausdorff Dimension, Generation Diversity, Momentum-driven Scheduling Strategy, Rejection Sampling
+**Keywords**: Fractal Generative Model, Hausdorff Dimension, Generation Diversity, Momentum-driven Scheduling Strategy, Rejection Sampling  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/](https://en.papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/)  
 
 ## TL;DR
 This paper is the first to introduce Hausdorff Dimension (HD) into Fractal Generative Models (FGM), proposing a learnable HD estimation module, a Monotonic Momentum-Driven Scheduling strategy (MMDS), and HD-guided rejection sampling. The method achieves a 39% improvement in generation diversity (Recall) on ImageNet while maintaining image quality.

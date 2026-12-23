@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 648ea1704095ec45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/evowiki_evaluating_llms_on_evolving_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/evowiki_evaluating_llms_on_evolving_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoWiki: Evaluating LLMs on Evolving Knowledge
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 648ea1704095ec45
 **Code**: [GitHub](https://github.com/wtangdev/EvoWiki)  
 **Area**: LLM Evaluation / Knowledge Utilization  
 **Keywords**: Knowledge Evolution, Dynamic Benchmark, RAG, Continual Learning, Wikidata, Multi-hop Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/evowiki_evaluating_llms_on_evolving_knowledge/](https://en.papernotes.org/ACL2025/llm_evaluation/evowiki_evaluating_llms_on_evolving_knowledge/)  
 
 ## TL;DR
 

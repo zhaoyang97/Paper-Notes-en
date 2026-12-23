@@ -12,6 +12,9 @@ tags:
 content_hash: fea04e6a4e6d867e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: fea04e6a4e6d867e
 **Code**: [https://github.com/vnht/uncommit](https://github.com/vnht/uncommit)  
 **Area**: Safety  
 **Keywords**: factual hallucination, selective answering, behavioral unlearning, representation subspace, LoRA  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo/](https://en.papernotes.org/AAAI2027/llm_safety/uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo/)  
 
 ## TL;DR
 

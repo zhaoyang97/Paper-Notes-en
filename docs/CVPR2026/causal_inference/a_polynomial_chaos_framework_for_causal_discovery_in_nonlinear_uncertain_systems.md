@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 22bddb5d89f31a5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/causal_inference/a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/causal_inference/a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Polynomial Chaos Framework for Causal Discovery in Nonlinear Uncertain Systems
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 22bddb5d89f31a5b
 **Code**: TBD  
 **Area**: Causal Discovery  
 **Keywords**: Causal Discovery, Polynomial Chaos Expansion, LiNGAM, Uncertainty Quantification, Industrial Processes  
+**Web**: [https://en.papernotes.org/CVPR2026/causal_inference/a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems/](https://en.papernotes.org/CVPR2026/causal_inference/a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems/)  
 
 ## TL;DR
 This paper embeds noise terms into structural equations using Polynomial Chaos Expansion (PCE) to develop PCE-LiNGAM. It proves that causal Directed Acyclic Graphs (DAGs) are uniquely identifiable under mild sparsity conditions. Using a polynomial-time algorithm involving "PCE signature contamination testing + recursive sink finding," the method improves average F1 scores from 0.50 to 0.756 on extreme non-Gaussian industrial data while providing uncertainty quantification based on Sobol indices.

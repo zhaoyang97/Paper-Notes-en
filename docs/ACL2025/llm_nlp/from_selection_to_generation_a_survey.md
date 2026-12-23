@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08d799791a02a8ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/from_selection_to_generation_a_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/from_selection_to_generation_a_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Selection to Generation: A Survey of LLM-based Active Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11767](https://arxiv.org/abs/2502.11767)  
 **Code**: None  
 **Area**: LLM / NLP  
-**Keywords**: Active Learning, Large Language Models, Data Selection, Data Generation, Annotation Strategy
+**Keywords**: Active Learning, Large Language Models, Data Selection, Data Generation, Annotation Strategy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/from_selection_to_generation_a_survey/](https://en.papernotes.org/ACL2025/llm_nlp/from_selection_to_generation_a_survey/)  
 
 ## TL;DR
 

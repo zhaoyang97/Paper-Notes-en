@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ea67e4fc36e2aa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # CadLLM: Improving the Throughput of Diffusion-based LLMs via Training-Free Confidence-Aware Calibration
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2512.07173](https://arxiv.org/abs/2512.07173)  
 **Code**: Available  
 **Area**: Model Compression  
-**Keywords**: Diffusion Language Models, Inference Acceleration, Adaptive Decoding, Confidence Calibration, Training-free method
+**Keywords**: Diffusion Language Models, Inference Acceleration, Adaptive Decoding, Confidence Calibration, Training-free method  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/](https://en.papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/)  
 
 ## TL;DR
 CadLLM is proposed as a training-free adaptive inference acceleration method that utilizes token decoding confidence signals from diffusion language models (dLLMs) to dynamically adjust four dimensions: block size, step count, vocabulary sampling range, and submission threshold. It achieves 1.1-2.28× throughput gains on LLaDA and DREAM while maintaining competitive accuracy.

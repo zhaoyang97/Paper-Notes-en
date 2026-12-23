@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d92e8f760416c67b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/exploring_neural_granger_causality_with_xlstms_unveiling_temporal_dependencies_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/exploring_neural_granger_causality_with_xlstms_unveiling_temporal_dependencies_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Neural Granger Causality with xLSTMs: Unveiling Temporal Dependencies in Complex Data
 
 **Conference**: NEURIPS2025
 **arXiv**: [2502.09981](https://arxiv.org/abs/2502.09981)  
 **Code**: [github.com/harpoonix/GC-xLSTM](https://github.com/harpoonix/GC-xLSTM)  
 **Area**: Time Series
-**Keywords**: Granger Causality, xLSTM, Sparsity, Time Series, Causal Discovery
+**Keywords**: Granger Causality, xLSTM, Sparsity, Time Series, Causal Discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/exploring_neural_granger_causality_with_xlstms_unveiling_temporal_dependencies_i/](https://en.papernotes.org/NeurIPS2025/time_series/exploring_neural_granger_causality_with_xlstms_unveiling_temporal_dependencies_i/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 5ff7219530da1f1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/from_token_to_rhythm_a_multi-scale_approach_for_ecg-language_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/from_token_to_rhythm_a_multi-scale_approach_for_ecg-language_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Token to Rhythm: A Multi-Scale Approach for ECG-Language Pretraining
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.21803](https://arxiv.org/abs/2506.21803)  
 **Code**: [https://github.com/HKU-MedAI/MELP](https://github.com/HKU-MedAI/MELP)  
 **Area**: Medical AI / ECG Analysis  
-**Keywords**: ECG Pretraining, Multimodal Learning, Multi-scale Representation, Contrastive Learning, ECG-Text Alignment, Zero-shot Classification, Self-Supervised Learning
+**Keywords**: ECG Pretraining, Multimodal Learning, Multi-scale Representation, Contrastive Learning, ECG-Text Alignment, Zero-shot Classification, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/from_token_to_rhythm_a_multi-scale_approach_for_ecg-language_pretraining/](https://en.papernotes.org/ICML2025/medical_imaging/from_token_to_rhythm_a_multi-scale_approach_for_ecg-language_pretraining/)  
 
 ## TL;DR
 

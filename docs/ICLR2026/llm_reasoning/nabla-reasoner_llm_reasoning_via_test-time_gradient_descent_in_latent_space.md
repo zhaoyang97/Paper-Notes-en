@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66a55d21c27292e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\nabla$-Reasoner: LLM Reasoning via Test-Time Gradient Descent in Latent Space
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.04948](https://arxiv.org/abs/2603.04948)  
 **Code**: [https://github.com/VITA-Group/Nabla-Reasoner](https://github.com/VITA-Group/Nabla-Reasoner)  
 **Area**: Optimization  
-**Keywords**: test-time scaling, gradient-based optimization, differentiable optimization, reward model, inference-time reasoning
+**Keywords**: test-time scaling, gradient-based optimization, differentiable optimization, reward model, inference-time reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/](https://en.papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/)  
 
 ## TL;DR
 $\nabla$-Reasoner is proposed to upgrade inference-time search from zeroth-order (sampling + evaluation) to first-order (gradient descent). By using Differentiable Text Optimization (DTO) on token logits, it iteratively improves decoding strategies by combining reward gradients with LLM likelihood. It achieves 10-40% accuracy improvements on mathematical reasoning tasks while reducing model calls by 10-40%.

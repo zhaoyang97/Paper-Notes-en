@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41be8acf04fd808b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\textbf{Re}^{2}$: Unlocking LLM Reasoning via Reinforcement Learning with Re-solving
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.07197](https://arxiv.org/abs/2603.07197)  
 **Code**: [PinzhengWang322/rl-resolving](https://github.com/PinzhengWang322/rl-resolving)  
 **Area**: Reinforcement Learning  
-**Keywords**: RLVR, LLM Reasoning, Chain-of-Thought Optimization, Re-solving, Overthinking
+**Keywords**: RLVR, LLM Reasoning, Chain-of-Thought Optimization, Re-solving, Overthinking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/](https://en.papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/)  
 
 ## TL;DR
 This paper proposes the Re² method, which utilizes pure reinforcement learning to train LLMs to actively abandon invalid reasoning chains and restart the solving process. This approach increases the occurrence of rare "redo" behaviors from 0.5% to over 30%, significantly outperforming standard RLVR methods under the same training computation budget.

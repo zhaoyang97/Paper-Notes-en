@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: b2fe65002581ccfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Poisson Midpoint Method for Log-Concave Sampling: Beyond the Strong Error Lower Bounds
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j2wEu2ycTg](https://openreview.net/forum?id=j2wEu2ycTg)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Sampling Algorithms / Langevin Monte Carlo  
-**Keywords**: Strongly log-concave sampling, Poisson Midpoint Method, Langevin Dynamics, Wasserstein-2, oracle complexity
+**Keywords**: Strongly log-concave sampling, Poisson Midpoint Method, Langevin Dynamics, Wasserstein-2, oracle complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/](https://en.papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/)  
 
 ## TL;DR
 This paper provides a sharp $W_2$ convergence analysis for Poisson Midpoint Discretization (PLMC) in strongly log-concave sampling. It proves that PLMC further compresses the precision $\epsilon$ dependency from $\tilde O(\epsilon^{-2/3})$ to $\tilde O(\epsilon^{-1/3})$ under both overdamped and underdamped Langevin dynamics—an order of magnitude faster than the previously assumed optimal randomized midpoint method. This work also signifies the first proof that $W_2$ weak error complexity can be **lower** than the $L^2$ strong error complexity lower bound established in the literature.

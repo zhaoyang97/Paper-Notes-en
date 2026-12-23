@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 84b8560172abcd5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/rocoft_efficient_finetuning_of_large_language_models_with_row-column_updates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/rocoft_efficient_finetuning_of_large_language_models_with_row-column_updates/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoCoFT: Efficient Finetuning of Large Language Models with Row-Column Updates
 
 ## Basic Information
@@ -24,6 +27,7 @@ content_hash: 84b8560172abcd5e
 **Institution**: Nokia Bell Labs / UCF / UIC  
 **Area**: Parameter-Efficient Fine-Tuning / LLM  
 **Keywords**: PEFT, LoRA, row-column updates, NTK, parameter-efficient finetuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/rocoft_efficient_finetuning_of_large_language_models_with_row-column_updates/](https://en.papernotes.org/ACL2025/llm_nlp/rocoft_efficient_finetuning_of_large_language_models_with_row-column_updates/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 80bca9edd7d388bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashLips: 100-FPS Mask-Free Latent Lip-Sync using Reconstruction Instead of Diffusion or GANs
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 80bca9edd7d388bf
 **Code**: Not disclosed  
 **Area**: Video Generation  
 **Keywords**: Lip-sync, Mask-free editing, Latent space reconstruction, Flow matching, Real-time generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/](https://en.papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/)  
 
 ## TL;DR
 FlashLips reformulates lip-sync as a "deterministic image editing" problem rather than a generation problem. By replacing diffusion/GANs with a single-step latent editor trained purely on reconstruction and driving it via a Flow Matching "audio-to-lip-pose" Transformer, the U-Net version achieves 109 FPS on a single H100. Simultaneously, it outperforms larger and slower diffusion baselines in FID/FVD and lip-sync precision.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 43efe91dec935276
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/) for clean math rendering, diagrams, and cross-venue search.
+
 # A3GS: Arbitrary Artistic Style into Arbitrary 3D Gaussian Splatting
 
 **Conference**: ICCV 2025
 **Code**: N/A  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3DGS style transfer, zero-shot, feed-forward network, graph convolutional network, AdaIN
+**Keywords**: 3DGS style transfer, zero-shot, feed-forward network, graph convolutional network, AdaIN  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/](https://en.papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/)  
 
 ## TL;DR
 A3GS is proposed as the first feed-forward zero-shot 3DGS style transfer framework. It encodes 3DGS scenes into a latent space via a GCN-based autoencoder and injects arbitrary style features using AdaIN, completing style transfer from any style to any 3D scene in approximately 10 seconds — two orders of magnitude faster than optimization-based methods.

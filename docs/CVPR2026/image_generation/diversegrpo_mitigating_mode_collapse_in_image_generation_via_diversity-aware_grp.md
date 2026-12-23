@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 51415487f4330a6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiverseGRPO: Mitigating Mode Collapse in Image Generation via Diversity-Aware GRPO
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 51415487f4330a6b
 **Code**: The paper only provides a Project Page; no specific repository link is public (to be confirmed)  
 **Area**: Diffusion Models / Alignment RLHF  
 **Keywords**: GRPO, mode collapse, image diversity, spectral clustering reward, Wasserstein regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/](https://en.papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/)  
 
 ## TL;DR
 Addressing the "mode collapse" (uniform faces and compositions) that occurs after applying GRPO to diffusion models for RLHF, DiverseGRPO tackles the issue from both reward modeling and denoising dynamics. It groups samples of the same caption using spectral clustering to issue "exploration rewards" inversely proportional to cluster size, and replaces the late-stage uniform KL regularization with a Wasserstein constraint applied only to early denoising steps. This improves semantic diversity by 13%–18% while maintaining quality, establishing a new Pareto frontier for quality-diversity.

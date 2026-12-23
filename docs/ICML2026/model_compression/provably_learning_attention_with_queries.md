@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1459b63f8a7f9117
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Learning Attention with Queries
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.16873](https://arxiv.org/abs/2601.16873)  
 **Code**: None  
 **Area**: Learning Theory / Model Stealing / Transformer Learnability  
-**Keywords**: model stealing, value query, single-head attention, parameter recovery, compressed sensing
+**Keywords**: model stealing, value query, single-head attention, parameter recovery, compressed sensing  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/](https://en.papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/)  
 
 ## TL;DR
 The authors prove that single-head softmax attention can be precisely recovered with surprising simplicity under value-query access—requiring only $O(d^2)$ queries, which is significantly easier than ReLU MLPs of equivalent structure. When the head dimension $r \ll d$, the complexity can be reduced to $O(rd)$ using compressed sensing. The findings are extended to noisy oracles, membership queries, and multi-head unidentifiability.

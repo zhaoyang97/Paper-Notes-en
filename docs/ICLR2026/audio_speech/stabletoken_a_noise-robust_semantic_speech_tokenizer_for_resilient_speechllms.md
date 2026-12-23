@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d19259b074d76dac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # StableToken: A Noise-Robust Semantic Speech Tokenizer for Resilient SpeechLLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=17DNmdQ9aU](https://openreview.net/forum?id=17DNmdQ9aU)  
 **Code**: https://github.com/Tencent/StableToken  
 **Area**: Speech / Audio  
-**Keywords**: Semantic speech tokenizer, noise robustness, bit-level voting, consensus training, SpeechLLM
+**Keywords**: Semantic speech tokenizer, noise robustness, bit-level voting, consensus training, SpeechLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/](https://en.papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/)  
 
 ## TL;DR
 Addressing the fragility of semantic speech tokenizers where bit-level noise causes dramatic token sequence jumps, StableToken introduces the Voting-LFQ architecture with "multi-branch quantization + differentiable bit-level majority voting" alongside "noise-aware consensus training." This reduces the Unit Edit Distance under noise from 26.17% to 10.17% (a 60%+ relative reduction) and significantly boosts the robustness of downstream SpeechLLMs in ASR/SER/TTS tasks.

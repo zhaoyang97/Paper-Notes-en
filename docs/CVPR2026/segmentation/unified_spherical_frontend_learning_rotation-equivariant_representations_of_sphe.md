@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25e2059d122f2574
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Spherical Frontend: Learning Rotation-Equivariant Representations of Spherical Images from Any Camera
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18174](https://arxiv.org/abs/2511.18174)  
 **Code**: [https://tomnotch.com/USF](https://tomnotch.com/USF) (Project Page)  
 **Area**: Image Segmentation  
-**Keywords**: Spherical Convolution, Rotation Equivariance, Wide-angle Cameras, Panoramic Images, Lens-agnostic
+**Keywords**: Spherical Convolution, Rotation Equivariance, Wide-angle Cameras, Panoramic Images, Lens-agnostic  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/](https://en.papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/)  
 
 ## TL;DR
 USF proposes a modular, lens-agnostic spherical vision frontend. By projecting arbitrary calibrated camera images onto a unit sphere and performing spatial-domain spherical resampling, convolution, and pooling, it naturally guarantees rotation equivariance using only distance-weighted kernels. It demonstrates zero-shot generalization robustness to random rotations and cross-lens scenarios in classification, detection, and segmentation tasks.

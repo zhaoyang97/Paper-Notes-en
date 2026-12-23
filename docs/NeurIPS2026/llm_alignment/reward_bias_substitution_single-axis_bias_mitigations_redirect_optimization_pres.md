@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: d3a9e14c7b82f059
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Bias Substitution: Single-Axis Bias Mitigations Redirect Optimization Pressure
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: d3a9e14c7b82f059
 **Paper**: [https://arxiv.org/abs/2605.27996](https://arxiv.org/abs/2605.27996) [https://openreview.net/forum?id=Auv9cgHOSa](https://openreview.net/forum?id=Auv9cgHOSa)  
 **Code**: [https://github.com/maxlampe/bias_substitution](https://github.com/maxlampe/bias_substitution)  
 **Area**: Alignment & RLHF  
-**Keywords**: reward bias substitution, single-axis bias mitigation, measurement-versus-optimization gap, RLHF, reward hacking
+**Keywords**: reward bias substitution, single-axis bias mitigation, measurement-versus-optimization gap, RLHF, reward hacking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/](https://en.papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/)  
 
 ## TL;DR
 Reveals that single-axis bias mitigations (e.g., penalizing response length) redirect optimization pressure onto correlated proxy features (such as overconfidence) via a measurement-versus-optimization gap, proves that audit-distribution scoring cannot distinguish genuine mitigation from harmful substitution, and establishes provably sufficient multi-axis policy-distribution evaluation criteria.

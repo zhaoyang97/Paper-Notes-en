@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 444493e2227643f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/exploring_semantic-constrained_adversarial_example_with_instruction_uncertainty_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/exploring_semantic-constrained_adversarial_example_with_instruction_uncertainty_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Semantic-constrained Adversarial Example with Instruction Uncertainty Reduction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22981](https://arxiv.org/abs/2510.22981)  
 **Code**: Not released  
 **Area**: Image Generation
-**Keywords**: adversarial examples, semantic constraint, diffusion models, 3D adversarial, transfer attack
+**Keywords**: adversarial examples, semantic constraint, diffusion models, 3D adversarial, transfer attack  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/exploring_semantic-constrained_adversarial_example_with_instruction_uncertainty_/](https://en.papernotes.org/NeurIPS2025/image_generation/exploring_semantic-constrained_adversarial_example_with_instruction_uncertainty_/)  
 
 ## TL;DR
 

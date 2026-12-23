@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 973d3ade9fa45643
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/learning_unified_representation_of_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/learning_unified_representation_of_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Unified Representation of 3D Gaussian Splatting
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 973d3ade9fa45643
 **Code**: [GitHub](https://github.com/cilix-ai/gs-embedding)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Submanifold Field Representation, Representation Uniqueness, VAE, Optimal Transport  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/learning_unified_representation_of_3d_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/learning_unified_representation_of_3d_gaussian_splatting/)  
 
 ## TL;DR
 

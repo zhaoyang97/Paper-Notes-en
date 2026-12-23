@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 750ffaa4bf2fa3e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/univg_a_generalist_diffusion_model_for_unified_image_generation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/univg_a_generalist_diffusion_model_for_unified_image_generation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniVG: A Generalist Diffusion Model for Unified Image Generation and Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12652](https://arxiv.org/abs/2503.12652)  
 **Code**: Unavailable  
 **Area**: 3D Vision
-**Keywords**: Unified generative model, MM-DiT, multi-task training, instruction-based editing, Flow Matching
+**Keywords**: Unified generative model, MM-DiT, multi-task training, instruction-based editing, Flow Matching  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/univg_a_generalist_diffusion_model_for_unified_image_generation_and_editing/](https://en.papernotes.org/ICCV2025/image_generation/univg_a_generalist_diffusion_model_for_unified_image_generation_and_editing/)  
 
 ## TL;DR
 

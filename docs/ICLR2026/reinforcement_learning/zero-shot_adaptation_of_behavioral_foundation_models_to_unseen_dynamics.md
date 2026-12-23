@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48f97a786434fd81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Adaptation of Behavioral Foundation Models to Unseen Dynamics
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dBDBg4WF4F](https://openreview.net/forum?id=dBDBg4WF4F)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Behavioral Foundation Models / Zero-Shot Adaptation  
-**Keywords**: Behavioral Foundation Models, Zero-Shot Reinforcement Learning, Forward-Backward Representations, Latent Dynamics, Contextual Belief Estimation
+**Keywords**: Behavioral Foundation Models, Zero-Shot Reinforcement Learning, Forward-Backward Representations, Latent Dynamics, Contextual Belief Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/](https://en.papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/)  
 
 ## TL;DR
 

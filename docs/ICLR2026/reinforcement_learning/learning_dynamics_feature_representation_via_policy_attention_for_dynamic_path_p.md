@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 37938927bd08385f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Dynamics Feature Representation via Policy Attention for Dynamic Path Planning in Urban Road Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 37938927bd08385f
 **Code**: [https://anonymous.4open.science/r/UrbanDynamicPathPlanning-A59E](https://anonymous.4open.science/r/UrbanDynamicPathPlanning-A59E)  
 **Area**: Reinforcement Learning / Dynamic Path Planning  
 **Keywords**: Dynamic Path Planning, State Representation, Policy Attention, n-hop Neighborhood, Urban Road Networks, DQN/PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/)  
 
 ## TL;DR
 To address the dilemma in RL-based dynamic path planning where "global dynamic information is complete but expensive, while local dynamic information is efficient but misses key information," this paper proposes a hierarchical distillation approach. By using "Policy Attention to filter task-related subgraphs + n-hop neighborhoods to extract node-level local features," high-dimensional global dynamics are compressed into compact, approximately Markovian states, improving both speed and quality for any RL backbone.

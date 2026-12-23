@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cdf09bb24108482
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/ultrahr-100k_enhancing_uhr_image_synthesis_with_a_large-scale_high-quality_datas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/ultrahr-100k_enhancing_uhr_image_synthesis_with_a_large-scale_high-quality_datas/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20661](https://arxiv.org/abs/2510.20661)  
 **Code**: Available (marked in paper)  
 **Area**: Ultra-High-Resolution Image Generation / Diffusion Models
-**Keywords**: Ultra-High-Resolution, Dataset, Frequency-Aware, Detail Generation, Post-Training
+**Keywords**: Ultra-High-Resolution, Dataset, Frequency-Aware, Detail Generation, Post-Training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/ultrahr-100k_enhancing_uhr_image_synthesis_with_a_large-scale_high-quality_datas/](https://en.papernotes.org/NeurIPS2025/image_generation/ultrahr-100k_enhancing_uhr_image_synthesis_with_a_large-scale_high-quality_datas/)  
 
 ## TL;DR
 

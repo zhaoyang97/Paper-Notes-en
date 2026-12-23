@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f409530899875a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/accelerated_co-design_of_robots_through_morphological_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/accelerated_co-design_of_robots_through_morphological_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerated co-design of robots through morphological pretraining
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WVliGyFwZv](https://openreview.net/forum?id=WVliGyFwZv)  
 **Code**: Project website provides videos and code (link on the final page of the paper)  
 **Area**: Robotics / Morphological-Control Co-design  
-**Keywords**: Co-design, Differentiable Simulation, Morphological Pretraining, Universal Controller, Evolutionary Algorithms
+**Keywords**: Co-design, Differentiable Simulation, Morphological Pretraining, Universal Controller, Evolutionary Algorithms  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/accelerated_co-design_of_robots_through_morphological_pretraining/](https://en.papernotes.org/ICLR2026/robotics/accelerated_co-design_of_robots_through_morphological_pretraining/)  
 
 ## TL;DR
 This paper introduces "morphological pretraining": a morphology-agnostic universal controller is pretrained once across tens of millions of robot bodies using differentiable simulation. This frozen (or slightly fine-tuned) controller then enables zero-shot evaluation of arbitrary morphological changes, accelerating robot "body+brain" co-design by an order of magnitude and demonstrating, for the first time, that evolutionary "crossover" can produce offspring superior to their parents.

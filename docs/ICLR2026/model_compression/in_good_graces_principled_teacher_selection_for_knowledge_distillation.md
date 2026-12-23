@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5c155b8edc3bac2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # In Good GRACES: Principled Teacher Selection for Knowledge Distillation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5c155b8edc3bac2a
 **Code**: [https://github.com/abhishekpanigrahi1996/GRACE](https://github.com/abhishekpanigrahi1996/GRACE)  
 **Area**: Knowledge Distillation / Model Compression / Data Selection  
 **Keywords**: Knowledge Distillation, Teacher Selection, Gradient Cross-validation, Data Diversity, Conditional Mutual Information  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/](https://en.papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/)  
 
 ## TL;DR
 The authors propose **GRACE**, a lightweight scoring metric that predicts which teacher is most compatible with a specific student and task before distillation. By analyzing the student's gradient distribution on teacher-generated data—without requiring verifiers, teacher logits, internal states, or test data—it achieves up to 86% Spearman correlation with post-distillation performance on GSM8K/MATH.

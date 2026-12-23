@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caf840401d182196
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/deep_value_benchmark_measuring_whether_models_generalize_deep_values_or_shallow_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/deep_value_benchmark_measuring_whether_models_generalize_deep_values_or_shallow_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Value Benchmark: Measuring Whether Models Generalize Deep Values or Shallow Preferences
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.02109](https://arxiv.org/abs/2511.02109)  
 **Code**: [GitHub](https://github.com/josh-ashkinaze/deep-value-benchmark-neurips)  
 **Area**: Interpretability
-**Keywords**: AI alignment, deep values, shallow preferences, benchmark, value generalization
+**Keywords**: AI alignment, deep values, shallow preferences, benchmark, value generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/deep_value_benchmark_measuring_whether_models_generalize_deep_values_or_shallow_/](https://en.papernotes.org/NeurIPS2025/interpretability/deep_value_benchmark_measuring_whether_models_generalize_deep_values_or_shallow_/)  
 
 ## TL;DR
 This paper proposes the Deep Value Benchmark (DVB), which employs a confound-then-deconfound experimental design to measure whether LLMs learn deep human values or merely memorize shallow preference patterns. Results show that the Deep Value Generalization Rate (DVGR) of all evaluated models averages only 0.30, far below chance level.

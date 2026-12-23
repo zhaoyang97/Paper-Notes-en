@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c0e847c09d66c289
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/order-one_rolling_shutter_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/order-one_rolling_shutter_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Order-One Rolling Shutter Cameras
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.11295](https://arxiv.org/abs/2403.11295)  
 **Code**: None  
 **Area**: Computer Vision / Camera Geometry  
-**Keywords**: Rolling shutter, multi-view geometry, camera model, minimal problems, algebraic geometry
+**Keywords**: Rolling shutter, multi-view geometry, camera model, minimal problems, algebraic geometry  
+**Web**: [https://en.papernotes.org/CVPR2025/others/order-one_rolling_shutter_cameras/](https://en.papernotes.org/CVPR2025/others/order-one_rolling_shutter_cameras/)  
 
 ## TL;DR
 A unified theory of Order-One Rolling Shutter (RS1) cameras is proposed, proving the mathematical characterization of rolling shutter camera classes that map a spatial point to exactly one image point, constructing explicit parametrizations, and providing a complete classification of the 31 relative pose minimal problems for linear RS1 cameras.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd6581fedc374141
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/are_llms_effective_psychological_assessors_leveraging_adaptive_rag_for_interpret/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/are_llms_effective_psychological_assessors_leveraging_adaptive_rag_for_interpret/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are LLMs Effective Psychological Assessors? Leveraging Adaptive RAG for Interpretable Mental Health Screening through Psychometric Practice
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.00982](https://arxiv.org/abs/2501.00982)  
 **Code**: [https://github.com/Fede-stack/Adaptive-RAG-for-Psychological-Assessment](https://github.com/Fede-stack/Adaptive-RAG-for-Psychological-Assessment)  
 **Area**: Medical NLP  
-**Keywords**: Mental health screening, Adaptive RAG, Psychometric scales, Depression detection, Interpretable AI
+**Keywords**: Mental health screening, Adaptive RAG, Psychometric scales, Depression detection, Interpretable AI  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/are_llms_effective_psychological_assessors_leveraging_adaptive_rag_for_interpret/](https://en.papernotes.org/ACL2025/medical_nlp/are_llms_effective_psychological_assessors_leveraging_adaptive_rag_for_interpret/)  
 
 ## TL;DR
 This paper proposes a questionnaire-guided mental health screening framework. By leveraging adaptive RAG to retrieve relevant content from users' Reddit posts, LLMs are used to fill out standardized psychometric scales (such as BDI-II) on behalf of users. It matches or outperforms supervised methods without requiring training data, while providing clinically interpretable assessment results.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ddc89e3619896334
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Knowledge Editing via Minimal Precomputation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04226](https://arxiv.org/abs/2506.04226)  
 **Code**: [https://github.com/scalable-model-editing/efficient-model-editing](https://github.com/scalable-model-editing/efficient-model-editing)  
 **Area**: LLM (Other)  
-**Keywords**: knowledge editing, MEMIT, precomputation, covariance matrix, locate-then-edit
+**Keywords**: knowledge editing, MEMIT, precomputation, covariance matrix, locate-then-edit  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/](https://en.papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/)  
 
 ## TL;DR
 Demonstrates that the precomputation step (caching 44 million hidden vectors) for knowledge editing methods like MEMIT/ROME/EMMET can be reduced to 2-10 times the theoretical minimum (less than 0.3% of the original size), reducing precomputation time from dozens of hours to minutes with virtually no loss in editing performance.

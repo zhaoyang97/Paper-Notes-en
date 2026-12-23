@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c7253771b8d49c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Depth Through Frequency and Motion: A Progressive Training Paradigm for Monocular Depth Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Seeing_Depth_Through_Frequency_and_Motion_A_Progressive_Training_Paradigm_CVPR_2026_paper.html)  
 **Code**: https://github.com/ACoTAI/FGDepth  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Self-supervised monocular depth, frequency aliasing, frequency-guided sampling, pose estimation, progressive training
+**Keywords**: Self-supervised monocular depth, frequency aliasing, frequency-guided sampling, pose estimation, progressive training  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/](https://en.papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/)  
 
 ## TL;DR
 Addressing the issues where blurred boundaries stem from downsampling frequency aliasing and PoseNets lack sufficient cross-frame motion modeling, this paper proposes the plug-and-play Frequency-Guided Sampling (FGS) module to preserve high-frequency details and the PoseQuery Network (PQNet) using channel-aligned attention for cross-frame motion modeling. Combined with a progressive three-stage decoupled training paradigm to maximize the complementarity between depth and pose, the method achieves a 4.1% reduction in Sq Rel compared to a strong baseline on KITTI.

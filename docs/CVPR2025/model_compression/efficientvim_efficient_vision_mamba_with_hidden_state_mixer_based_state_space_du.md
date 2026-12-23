@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d116fa0d7777cf0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/) for clean math rendering, diagrams, and cross-venue search.
+
 # EfficientViM: Efficient Vision Mamba with Hidden State Mixer based State Space Duality
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15241](https://arxiv.org/abs/2411.15241)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Vision Mamba, SSM, Lightweight Models, Hidden State Mixer, Efficient Inference
+**Keywords**: Vision Mamba, SSM, Lightweight Models, Hidden State Mixer, Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/](https://en.papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/)  
 
 ## TL;DR
 EfficientViM is proposed, which shifts the channel mixing operations in the SSD layer from the token space ($O(LD^2)$) to the compressed hidden state space ($O(ND^2)$, $N \ll L$). This achieves a 2x to 4x faster inference speed compared to existing Vision Mamba models while maintaining competitive accuracy (77.9% with 11,952 img/s for the M3 model on ImageNet-1K).

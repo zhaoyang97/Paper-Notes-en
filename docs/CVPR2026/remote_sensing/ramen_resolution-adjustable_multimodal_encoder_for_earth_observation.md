@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b39c7cad7cdf1d61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAMEN: Resolution-Adjustable Multimodal Encoder for Earth Observation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Houdre_RAMEN_Resolution-Adjustable_Multimodal_Encoder_for_Earth_Observation_CVPR_2026_paper.html)  
 **Code**: https://github.com/nicolashoudre/RAMEN (Available)  
 **Area**: Remote Sensing / Multimodal Foundation Models for Earth Observation  
-**Keywords**: Earth Observation, Resolution-Adjustable, Multimodal Encoder, Sensor-Agnostic, Masked Self-Supervised Learning
+**Keywords**: Earth Observation, Resolution-Adjustable, Multimodal Encoder, Sensor-Agnostic, Masked Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/](https://en.papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/)  
 
 ## TL;DR
 RAMEN is a "sensor-agnostic, resolution-adjustable" unified Transformer encoder: it explicitly encodes modality, spatial resolution (GSD), and temporal resolution as input features into a shared latent space. It **treats spatial resolution as a controllable output parameter during inference**, allowing users to balance precision and computation. Pre-trained on heterogeneous Earth Observation (EO) corpora using masked reconstruction, it outperforms larger state-of-the-art (SOTA) models like TerraMind-L on 8 downstream tasks in the PANGAEA benchmark using a frozen ViT-Base backbone.

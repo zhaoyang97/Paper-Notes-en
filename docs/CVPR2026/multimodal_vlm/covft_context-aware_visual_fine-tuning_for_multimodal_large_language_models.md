@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13f95bcb1504f19c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/covft_context-aware_visual_fine-tuning_for_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/covft_context-aware_visual_fine-tuning_for_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoVFT: Context-aware Visual Fine-tuning for Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21077](https://arxiv.org/abs/2603.21077)  
 **Code**: [https://github.com/weeknan/CoVFT](https://github.com/weeknan/CoVFT)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Visual Fine-tuning, Mixture-of-Experts, Context-aware, Visual Preference Conflict
+**Keywords**: Multimodal Large Language Models, Visual Fine-tuning, Mixture-of-Experts, Context-aware, Visual Preference Conflict  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/covft_context-aware_visual_fine-tuning_for_multimodal_large_language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/covft_context-aware_visual_fine-tuning_for_multimodal_large_language_models/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cdcc0af238dd8691
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/unistainnet_foundation-model-guided_virtual_staining_of_he_to_ihc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/unistainnet_foundation-model-guided_virtual_staining_of_he_to_ihc/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNIStainNet: Foundation-Model-Guided Virtual Staining of H&E to IHC
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12716](https://arxiv.org/abs/2603.12716)  
 **Code**: [GitHub](https://github.com/facevoid/UNIStainNet)  
 **Area**: Medical Imaging  
-**Keywords**: virtual staining, computational pathology, foundation model, SPADE, GAN, immunohistochemistry
+**Keywords**: virtual staining, computational pathology, foundation model, SPADE, GAN, immunohistochemistry  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/unistainnet_foundation-model-guided_virtual_staining_of_he_to_ihc/](https://en.papernotes.org/CVPR2025/medical_imaging/unistainnet_foundation-model-guided_virtual_staining_of_he_to_ihc/)  
 
 ## TL;DR
 

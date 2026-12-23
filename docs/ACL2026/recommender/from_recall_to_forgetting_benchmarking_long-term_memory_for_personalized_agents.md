@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9d5cbb634ce34aec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.20006](https://arxiv.org/abs/2604.20006)  
 **Code**: [GitHub](https://github.com/geniesinc/Memora)  
 **Area**: Long-Term Memory / Personalized Agents  
-**Keywords**: Long-term memory benchmark, memory consolidation, memory mutation, forgetting-aware evaluation, personalized agent, Memora, FAMA
+**Keywords**: Long-term memory benchmark, memory consolidation, memory mutation, forgetting-aware evaluation, personalized agent, Memora, FAMA  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/](https://en.papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/)  
 
 ## TL;DR
 

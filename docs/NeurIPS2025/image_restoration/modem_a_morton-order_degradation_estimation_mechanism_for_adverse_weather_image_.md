@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2acde7db03d3b77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/modem_a_morton-order_degradation_estimation_mechanism_for_adverse_weather_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/modem_a_morton-order_degradation_estimation_mechanism_for_adverse_weather_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoDEM: A Morton-Order Degradation Estimation Mechanism for Adverse Weather Image Restoration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17581](https://arxiv.org/abs/2505.17581)  
 **Code**: Coming soon  
 **Area**: Image Restoration
-**Keywords**: Adverse Weather Restoration, State Space Model, Morton Order, Degradation Estimation, Mamba
+**Keywords**: Adverse Weather Restoration, State Space Model, Morton Order, Degradation Estimation, Mamba  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/modem_a_morton-order_degradation_estimation_mechanism_for_adverse_weather_image_/](https://en.papernotes.org/NeurIPS2025/image_restoration/modem_a_morton-order_degradation_estimation_mechanism_for_adverse_weather_image_/)  
 
 ## TL;DR
 

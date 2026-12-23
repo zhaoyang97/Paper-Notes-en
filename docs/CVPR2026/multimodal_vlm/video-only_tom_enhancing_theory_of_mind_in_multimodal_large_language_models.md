@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 304c7d1db3ab1320
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-Only ToM: Enhancing Theory of Mind in Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24484](https://arxiv.org/abs/2603.24484)  
 **Code**: None (Project page: [https://founce.github.io/VisionToM](https://founce.github.io/VisionToM))  
 **Area**: Multimodal VLM / Theory of Mind  
-**Keywords**: Theory of Mind, Multimodal Large Language Models, Attention Intervention, Visual Reasoning, Hallucination Mitigation
+**Keywords**: Theory of Mind, Multimodal Large Language Models, Attention Intervention, Visual Reasoning, Hallucination Mitigation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/)  
 
 ## TL;DR
 

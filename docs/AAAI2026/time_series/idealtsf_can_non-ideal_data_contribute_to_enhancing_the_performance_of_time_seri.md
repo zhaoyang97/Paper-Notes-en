@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc2ac2cabc92752a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/) for clean math rendering, diagrams, and cross-venue search.
+
 # IdealTSF: Can Non-Ideal Data Contribute to Enhancing Time Series Forecasting?
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.05442](https://arxiv.org/abs/2512.05442)  
 **Code**: [GitHub](https://github.com/LuckyLJH/IdealTSF)  
 **Area**: Time Series Forecasting
-**Keywords**: time series forecasting, negative sample pre-training, adversarial training, data robustness, non-ideal data
+**Keywords**: time series forecasting, negative sample pre-training, adversarial training, data robustness, non-ideal data  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/](https://en.papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/)  
 
 ## TL;DR
 IdealTSF is a three-stage progressive framework that (1) uses negative sample pre-training on synthetic non-ideal data to enhance robustness, (2) trains on repaired positive samples to learn underlying trends, and (3) applies the ECOS optimizer to guide parameters toward flat minima — achieving approximately 10% MSE improvement on time series data containing noise and missing values.

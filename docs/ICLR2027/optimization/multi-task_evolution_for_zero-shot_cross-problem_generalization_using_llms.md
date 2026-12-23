@@ -15,13 +15,17 @@ content_hash: 8e497c2dc9671b1a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Task Evolution for Zero-Shot Cross-Problem Generalization using LLMs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.03316](https://arxiv.org/abs/2610.03316)  
 **OpenReview**: [https://openreview.net/forum?id=LaiNhIg1kA](https://openreview.net/forum?id=LaiNhIg1kA)  
 **Area**: Optimization & Theory  
-**Keywords**: Combinatorial Optimization, Automated Heuristic Design, Multi-Task Evolution, Zero-Shot Cross-Problem Generalization, Large Language Models
+**Keywords**: Combinatorial Optimization, Automated Heuristic Design, Multi-Task Evolution, Zero-Shot Cross-Problem Generalization, Large Language Models  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/](https://en.papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/)  
 
 ## TL;DR
 This paper introduces MECo, an LLM-driven multi-task evolutionary framework that relies solely on single-constraint source-task feedback—via transfer-gap-guided task pairing and complementary set selection—to outperform eight automated heuristic design baselines in zero-shot generalization across 32 VRP and FJSP problem variants.

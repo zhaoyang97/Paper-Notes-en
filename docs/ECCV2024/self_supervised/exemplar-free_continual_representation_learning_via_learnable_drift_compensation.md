@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d66b2a9d03d43fc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exemplar-Free Continual Representation Learning via Learnable Drift Compensation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08536](https://arxiv.org/abs/2407.08536)  
 **Code**: [https://github.com/alviur/ldc](https://github.com/alviur/ldc)  
 **Area**: Self-Supervised  
-**Keywords**: Continual Learning, Class Prototypes, Semantic Drift Compensation, Exemplar-Free, Semi-Supervised Learning
+**Keywords**: Continual Learning, Class Prototypes, Semantic Drift Compensation, Exemplar-Free, Semi-Supervised Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/](https://en.papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/)  
 
 ## TL;DR
 

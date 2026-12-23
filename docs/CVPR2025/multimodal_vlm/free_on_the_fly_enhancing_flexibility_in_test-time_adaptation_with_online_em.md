@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 901416067e108413
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free on the Fly: Enhancing Flexibility in Test-Time Adaptation with Online EM
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.06973](https://arxiv.org/abs/2507.06973)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Test-Time Adaptation, Vision-Language Models, Online EM Algorithm, Gaussian Mixture Model, Training-free
+**Keywords**: Test-Time Adaptation, Vision-Language Models, Online EM Algorithm, Gaussian Mixture Model, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/](https://en.papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 04118e683d584d6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/wavelet-based_frame_selection_by_detecting_semantic_boundary_for_long_video_unde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/wavelet-based_frame_selection_by_detecting_semantic_boundary_for_long_video_unde/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wavelet-based Frame Selection by Detecting Semantic Boundary for Long Video Understanding
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.00512](https://arxiv.org/abs/2603.00512)  
 **Code**: [MAC-AutoML/WFS-SB](https://github.com/MAC-AutoML/WFS-SB)  
 **Area**: Video Understanding  
-**Keywords**: Frame Selection, Long Video Understanding, Wavelet Transform, Semantic Boundary Detection, Large Vision-Language Models, Training-free
+**Keywords**: Frame Selection, Long Video Understanding, Wavelet Transform, Semantic Boundary Detection, Large Vision-Language Models, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/wavelet-based_frame_selection_by_detecting_semantic_boundary_for_long_video_unde/](https://en.papernotes.org/CVPR2026/video_understanding/wavelet-based_frame_selection_by_detecting_semantic_boundary_for_long_video_unde/)  
 
 ## TL;DR
 

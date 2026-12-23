@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e1d87399698972e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChinaTravel: An Open-Ended Travel Planning Benchmark with Compositional Constraint Validation for Language Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0e1d87399698972e
 **Code**: Yes (Project Page / Codebase / Dataset are open, Nanjing University LAMDA + Huawei Noah)  
 **Area**: LLM Agent / Travel Planning Benchmark / Neuro-Symbolic Planning  
 **Keywords**: Language Agent, Travel Planning, Compositional Constraint, Domain-Specific Language, Neuro-Symbolic  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/](https://en.papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/)  
 
 ## TL;DR
 ChinaTravel utilizes a compositional Domain-Specific Language (DSL) to automatically translate "open-ended natural language travel requirements" into verifiable logical constraints and preference objectives. Combined with 1154 real-world Chinese user queries, it constructs the first truly open multi-day multi-POI travel planning benchmark that requires contextual grounding and generalization to unseen constraint combinations. Empirical results show that neuro-symbolic agents achieve a 10x higher constraint satisfaction rate than pure LLMs ($37.0\%$ vs $2.60\%$), yet the task remains far from solved.

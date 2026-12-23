@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: c7b4d189ef32a184
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/recommender/self-evolverec_self-evolving_recommender_systems_with_llm-based_directional_feed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/recommender/self-evolverec_self-evolving_recommender_systems_with_llm-based_directional_feed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-EvolveRec: Self-Evolving Recommender Systems with LLM-based Directional Feedback
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: c7b4d189ef32a184
 **OpenReview**: [https://openreview.net/forum?id=OBBrMRbMXq](https://openreview.net/forum?id=OBBrMRbMXq)  
 **Code**: [https://github.com/Sein-Kim/self_evolverec](https://github.com/Sein-Kim/self_evolverec)  
 **Area**: Recommender Systems  
-**Keywords**: Recommender Systems, Code Evolution, LLM Agents, User Simulator, Model Diagnosis
+**Keywords**: Recommender Systems, Code Evolution, LLM Agents, User Simulator, Model Diagnosis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/recommender/self-evolverec_self-evolving_recommender_systems_with_llm-based_directional_feed/](https://en.papernotes.org/NeurIPS2026/recommender/self-evolverec_self-evolving_recommender_systems_with_llm-based_directional_feed/)  
 
 ## TL;DR
 

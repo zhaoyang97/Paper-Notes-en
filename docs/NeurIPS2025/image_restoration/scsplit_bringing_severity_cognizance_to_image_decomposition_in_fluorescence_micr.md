@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 39572dd06d688bee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/) for clean math rendering, diagrams, and cross-venue search.
+
 # scSplit: Bringing Severity Cognizance to Image Decomposition in Fluorescence Microscopy
 
 **Conference**: NEURIPS2025  
@@ -22,6 +25,7 @@ content_hash: 39572dd06d688bee
 **Code**: [juglab/scSplit](https://github.com/juglab/scSplit/)  
 **Area**: Image Restoration  
 **Keywords**: fluorescence microscopy, image decomposition, severity cognizance, mixing ratio, bleedthrough removal  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/](https://en.papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/)  
 
 ## TL;DR
 This paper proposes scSplit, which introduces a severity-cognizant input normalization module (SCIN) and a regression network (Reg) to endow an InDI-based iterative image decomposition framework with awareness of the mixing severity of two overlapping structures in fluorescence microscopy images. The method unifies image splitting and bleedthrough removal across five public datasets under a single framework.

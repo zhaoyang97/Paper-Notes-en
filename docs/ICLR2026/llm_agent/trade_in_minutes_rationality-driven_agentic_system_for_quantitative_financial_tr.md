@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 332616417d8a1c42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trade in Minutes! Rationality-driven Agentic System for Quantitative Financial Trading
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ROEwZAxqyS](https://openreview.net/forum?id=ROEwZAxqyS)  
 **Code**: None  
 **Area**: Agent / Quantitative Finance  
-**Keywords**: Multi-Agent System, Quantitative Trading, Analysis-Deployment Decoupling, Mathematical Reflection Optimization, Minute-level Trading
+**Keywords**: Multi-Agent System, Quantitative Trading, Analysis-Deployment Decoupling, Mathematical Reflection Optimization, Minute-level Trading  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/](https://en.papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/)  
 
 ## TL;DR
 TiMi (Trade in Minutes) is a "rationality-driven" multi-agent quantitative trading system. It utilizes three specialized LLMs (semantic analysis, programming, and mathematical reasoning) to offline refine trading strategies into standalone programmable trading bots. These bots are then deployed for minute-level live trading, completely decoupling "heavy reasoning" from "fast execution." It achieves stable returns, low latency, and superior risk control across 200+ stock indices and crypto pairs.

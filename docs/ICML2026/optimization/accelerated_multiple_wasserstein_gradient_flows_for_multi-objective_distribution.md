@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6507277bc46c6103
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerated Multiple Wasserstein Gradient Flows for Multi-objective Distributional Optimization
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 6507277bc46c6103
 **Code**: No public code / unconfirmed  
 **Area**: Optimization  
 **Keywords**: Wasserstein gradient flow, multi-objective optimization, distributional optimization, Nesterov acceleration, particle sampling  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/](https://en.papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/)  
 
 ## TL;DR
 This paper generalizes Multiple Wasserstein Gradient Descent into continuous-time gradient flows and introduces Nesterov-style momentum acceleration to obtain A-MWGraD. Theoretically, it improves the convergence rate to the weak Pareto optimum from $O(1/t)$ to $O(1/t^2)$ in geodesically convex scenarios. Empirically, it accelerates convergence in multi-target sampling and Bayesian multi-task learning.

@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 1acacc8313aeac27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evidence-RL: Towards Evidence-Intensive Visual Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.08021](https://arxiv.org/abs/2608.08021)  
 **Code**: [https://evidencerl.github.io](https://evidencerl.github.io)  
 **Area**: VLM Reasoning  
-**Keywords**: Multimodal RL, Counterfactual Intervention, Visual Grounding, GRPO, Hallucination Mitigation
+**Keywords**: Multimodal RL, Counterfactual Intervention, Visual Grounding, GRPO, Hallucination Mitigation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/)  
 
 ## TL;DR
 Proposes Counterfactual Evidence Disentanglement (CED), a post-training audit that measures candidate answer support drop under feature-space mean replacement of object-centric evidence regions versus matched non-evidence regions, integrating the resulting causal evidence margin into GRPO to eliminate language-prior shortcuts with zero inference overhead.

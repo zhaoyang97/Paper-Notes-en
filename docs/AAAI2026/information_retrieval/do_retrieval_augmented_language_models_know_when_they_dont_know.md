@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19786d6342635711
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/do_retrieval_augmented_language_models_know_when_they_dont_know/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/do_retrieval_augmented_language_models_know_when_they_dont_know/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Retrieval Augmented Language Models Know When They Don't Know?
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.01476](https://arxiv.org/abs/2509.01476)  
 **Code**: [GitHub](https://github.com/zuochao912/refusal-ability-of-retrieval-augmented-LLMs)  
 **Area**: Information Retrieval
-**Keywords**: RAG, Calibration, Over-Refusal, Uncertainty Estimation, Retrieval Augmentation
+**Keywords**: RAG, Calibration, Over-Refusal, Uncertainty Estimation, Retrieval Augmentation  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/do_retrieval_augmented_language_models_know_when_they_dont_know/](https://en.papernotes.org/AAAI2026/information_retrieval/do_retrieval_augmented_language_models_know_when_they_dont_know/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bda9a22c296bcb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skullptor: High Fidelity 3D Head Reconstruction in Seconds with Multi-View Normal Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Artru_Skullptor_High_Fidelity_3D_Head_Reconstruction_in_Seconds_with_Multi-View_CVPR_2026_paper.html)  
 **Code**: Project page https://skullptor.github.io (The paper states that the code and models will be open-sourced)  
 **Area**: Human Understanding  
-**Keywords**: 3D head reconstruction, multi-view normal prediction, inverse rendering, cross-view attention, sparse views
+**Keywords**: 3D head reconstruction, multi-view normal prediction, inverse rendering, cross-view attention, sparse views  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/](https://en.papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/)  
 
 ## TL;DR
 Skullptor combines "data-driven multi-view normal prediction" and "inverse rendering mesh optimization" into a two-stage pipeline: first, a normal estimation model with cross-view attention predicts geometrically consistent surface normals from fewer than 10 sparse images; then, these normals are leveraged as strong geometric priors to optimize the mesh. Consequently, a 3D human head is reconstructed within 30 seconds using only 10 cameras, achieving quality comparable to traditional photogrammetry with dozens to hundreds of views while successfully recovering high-frequency details such as wrinkles and skin folds.

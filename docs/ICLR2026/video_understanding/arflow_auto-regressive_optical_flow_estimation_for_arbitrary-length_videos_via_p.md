@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d002e697a9ae2866
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARFlow: Auto-regressive Optical Flow Estimation for Arbitrary-Length Videos via Progressive Next-Frame Forecasting
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d002e697a9ae2866
 **Code**: Not yet confirmed  
 **Area**: Video Understanding / Optical Flow Estimation  
 **Keywords**: Auto-regressive optical flow, multi-frame optical flow, long-video modeling, temporal Transformer, motion prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/](https://en.papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/)  
 
 ## TL;DR
 ARFlow transforms multi-frame optical flow estimation from "one-time estimation within a fixed-length clip" to "step-by-step auto-regressive prediction of next-frame flow." By using historical flow to initialize current estimates and fusing short-term and long-term motion cues through multi-stride temporal forecasting, it improves accuracy on benchmarks like Sintel, KITTI, and Spring with nearly constant memory usage.

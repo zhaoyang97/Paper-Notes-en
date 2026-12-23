@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b75d492ddc571f64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/irisfp_adversarial-example-based_model_fingerprinting_with_enhanced_uniqueness_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/irisfp_adversarial-example-based_model_fingerprinting_with_enhanced_uniqueness_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # IrisFP: Adversarial-Example-based Model Fingerprinting with Enhanced Uniqueness and Robustness
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24996](https://arxiv.org/abs/2603.24996)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Model fingerprinting, adversarial examples, IP protection, ownership verification, decision boundary
+**Keywords**: Model fingerprinting, adversarial examples, IP protection, ownership verification, decision boundary  
+**Web**: [https://en.papernotes.org/CVPR2026/others/irisfp_adversarial-example-based_model_fingerprinting_with_enhanced_uniqueness_a/](https://en.papernotes.org/CVPR2026/others/irisfp_adversarial-example-based_model_fingerprinting_with_enhanced_uniqueness_a/)  
 
 ## TL;DR
 

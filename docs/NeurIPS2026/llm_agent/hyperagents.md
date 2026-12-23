@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 48ce3fc426dece5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/hyperagents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/hyperagents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperagents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.19461](https://arxiv.org/abs/2603.19461)  
 **Code**: [https://github.com/facebookresearch/Hyperagents](https://github.com/facebookresearch/Hyperagents)  
 **Area**: LLM Agent  
-**Keywords**: self-improving agents, metacognitive self-modification, open-ended evolution, Darwin Gödel Machine, cross-domain transfer
+**Keywords**: self-improving agents, metacognitive self-modification, open-ended evolution, Darwin Gödel Machine, cross-domain transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/hyperagents/](https://en.papernotes.org/NeurIPS2026/llm_agent/hyperagents/)  
 
 ## TL;DR
 Hyperagents integrate task execution and meta-level modification into a unified self-referential program, enabling open-ended metacognitive self-improvement that breaks domain-specific task alignment and compounds capabilities across diverse benchmarks.

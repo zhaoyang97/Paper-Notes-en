@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3ea35c370007380
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoFrGeNet: Continued Fraction Architectures for Language Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21766](https://arxiv.org/abs/2601.21766)  
 **Code**: Not publicly available (IBM Research)  
 **Area**: Efficient LLM Architectures / Language Generation / Transformer Alternatives  
-**Keywords**: Continued Fractions, CoFrNet, Attention Substitutes, FFN Substitutes, Parameter-efficient
+**Keywords**: Continued Fractions, CoFrNet, Attention Substitutes, FFN Substitutes, Parameter-efficient  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/](https://en.papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/)  
 
 ## TL;DR
 This paper introduces "continued fractions," a class of functions known for optimal rational approximation, into generative Transformers. The authors design CoFrNet replacement modules (CAttnU/CAttnM/Cffn) for multi-head attention and FFN. By utilizing "continuants" in a closed-form derivation, they reduce $d$ divisions to 1, achieving comparable or superior downstream performance on GPT2-xl and Llama-3.2B using only $\frac{2}{3}\sim\frac{1}{2}$ of the parameters.

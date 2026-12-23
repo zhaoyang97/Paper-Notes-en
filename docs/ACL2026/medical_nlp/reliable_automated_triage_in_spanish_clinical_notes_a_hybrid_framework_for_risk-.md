@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ffaddc7efe31fb5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Automated Triage in Spanish Clinical Notes: A Hybrid Framework for Risk-Aware HIV Suspicion Identification
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: ffaddc7efe31fb5e
 **Code**: https://github.com/romorale/mil_uq_public  
 **Area**: Clinical NLP / Medical Text Triage  
 **Keywords**: Clinical NLP, Selective Classification, Uncertainty Quantification, HIV Suspicion Identification, Spanish EHRs  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/](https://en.papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/)  
 
 ## TL;DR
 This paper proposes a dual-validation selective triage framework for early HIV suspicion identification in Spanish clinical notes, utilizing MCP to handle aleatoric uncertainty and MCMD geometric veto to handle epistemic uncertainty. The system automatically processes 67.7% of cases while achieving a 0.982 Clear $F_2$ under strict safety constraints.

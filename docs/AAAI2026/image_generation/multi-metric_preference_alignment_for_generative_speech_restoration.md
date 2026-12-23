@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76de3cfd3dcfd593
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/multi-metric_preference_alignment_for_generative_speech_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/multi-metric_preference_alignment_for_generative_speech_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Metric Preference Alignment for Generative Speech Restoration
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.17229](https://arxiv.org/abs/2508.17229)  
 **Code**: To be confirmed  
 **Area**: Image Generation
-**Keywords**: Preference alignment, DPO, speech restoration, multi-metric, generative models
+**Keywords**: Preference alignment, DPO, speech restoration, multi-metric, generative models  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/multi-metric_preference_alignment_for_generative_speech_restoration/](https://en.papernotes.org/AAAI2026/image_generation/multi-metric_preference_alignment_for_generative_speech_restoration/)  
 
 ## TL;DR
 

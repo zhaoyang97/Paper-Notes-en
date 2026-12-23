@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ebab2e72e24408f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMoES: Soft Modality-Guided Expert Specialization in MoE-VLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.23996](https://arxiv.org/abs/2604.23996)  
 **Code**: None  
 **Area**: Multimodal VLM / MoE Routing / Inference Efficiency  
-**Keywords**: MoE-VLM, Modality Specialization, Soft Modality Scores, Expert Binning, Mutual Information Regularization, Expert Parallelism
+**Keywords**: MoE-VLM, Modality Specialization, Soft Modality Scores, Expert Binning, Mutual Information Regularization, Expert Parallelism  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/)  
 
 ## TL;DR
 Addressing the overlooked issue of "whether and how experts should specialize by modality" in MoE-VLMs, this paper proposes SMoES. It uses layer-wise dynamic **soft modality scores** to characterize the actual vision/text fusion degree of tokens, **bins** experts into groups aligned with deployment devices, and drives specialization through **inter-bin mutual information regularization**. Across 4 MoE-VLMs and 16 benchmarks, it achieves average gains of 0.9%/4.2% on multimodal/language tasks while reducing expert parallelism (EP) communication overhead by 56.1% and increasing throughput by 12.3%.

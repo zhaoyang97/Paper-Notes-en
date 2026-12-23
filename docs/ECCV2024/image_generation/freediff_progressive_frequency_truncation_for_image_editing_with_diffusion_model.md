@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc5981c6e08dfe16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeDiff: Progressive Frequency Truncation for Image Editing with Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.11895](https://arxiv.org/abs/2404.11895)  
 **Code**: [GitHub](https://github.com/Thermal-Dynamics/FreeDiff)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Image Editing, Frequency Truncation, Guidance Refinement, Tuning-free
+**Keywords**: Diffusion Models, Image Editing, Frequency Truncation, Guidance Refinement, Tuning-free  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/](https://en.papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/)  
 
 ## TL;DR
 

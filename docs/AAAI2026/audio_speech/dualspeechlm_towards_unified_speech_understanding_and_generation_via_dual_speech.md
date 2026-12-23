@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c188c5290edbf6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/dualspeechlm_towards_unified_speech_understanding_and_generation_via_dual_speech/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/dualspeechlm_towards_unified_speech_understanding_and_generation_via_dual_speech/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualSpeechLM: Towards Unified Speech Understanding and Generation via Dual Speech Token Modeling
 
 **Conference**: AAAI 2026  
 **arXiv**: [2508.08961](https://arxiv.org/abs/2508.08961)  
 **Code**: [https://github.com/lavendery/UUG](https://github.com/lavendery/UUG)  
 **Area**: Audio & Speech / Speech Large Language Models  
-**Keywords**: Speech Large Language Models, Dual Speech Token Modeling, Speech Understanding and Generation, Speech Tokenizer, Unified Framework
+**Keywords**: Speech Large Language Models, Dual Speech Token Modeling, Speech Understanding and Generation, Speech Tokenizer, Unified Framework  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/dualspeechlm_towards_unified_speech_understanding_and_generation_via_dual_speech/](https://en.papernotes.org/AAAI2026/audio_speech/dualspeechlm_towards_unified_speech_understanding_and_generation_via_dual_speech/)  
 
 ## TL;DR
 

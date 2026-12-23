@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9fd0922e8d7d0a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ultra Diffusion Poser: Diffusion-Based Human Motion Tracking From Sparse Inertial Sensors and Ranging-Based Between-Sensor Distances
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.02153](https://arxiv.org/abs/2606.02153)  
 **Code**: https://github.com/eth-siplab/UltraDiffusionPoser (Available)  
 **Area**: Human Pose Estimation / Wearable MoCap / Diffusion Models  
-**Keywords**: Sparse Inertial MoCap, UWB Ranging, Diffusion Models, Multidimensional Scaling, Classifier Guidance
+**Keywords**: Sparse Inertial MoCap, UWB Ranging, Diffusion Models, Multidimensional Scaling, Classifier Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/](https://en.papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/)  
 
 ## TL;DR
 This work upgrades UWB ranging between 6 IMUs from "extra features" to "geometric constraints." It first uses Multidimensional Scaling (MDS) to reconstruct 3D sensor layouts from pairwise distances as diffusion conditions, then employs forward kinematics during denoising sampling to align predicted poses with sensor distances via guidance, reducing joint position error in sparse inertial pose estimation by up to 22%.

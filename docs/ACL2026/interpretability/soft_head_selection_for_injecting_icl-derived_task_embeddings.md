@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 740116c15c3a8c50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # SITE: Soft Head Selection for Injecting ICL-Derived Task Embeddings
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2507.20906](https://arxiv.org/abs/2507.20906)  
 **Code**: [https://github.com/SNU-DRL/Soft_Injection](https://github.com/SNU-DRL/Soft_Injection)  
 **Area**: Interpretability / Parameter-Efficient Adaptation  
-**Keywords**: Attention Head Selection, Task Embedding, In-Context Learning, Activation Patching, Parameter-Efficient
+**Keywords**: Attention Head Selection, Task Embedding, In-Context Learning, Activation Patching, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/](https://en.papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/)  
 
 ## TL;DR
 

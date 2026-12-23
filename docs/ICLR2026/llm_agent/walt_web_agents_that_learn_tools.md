@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dbff39028bd25bee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/) for clean math rendering, diagrams, and cross-venue search.
+
 # WALT: Web Agents that Learn Tools
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cgIDqcJcoI](https://openreview.net/forum?id=cgIDqcJcoI)  
 **Code**: https://github.com/SalesforceAIResearch/WALT  
 **Area**: Agent  
-**Keywords**: Web Agent, Tool Learning, Browser Automation, Reverse Engineering, URL Promotion
+**Keywords**: Web Agent, Tool Learning, Browser Automation, Reverse Engineering, URL Promotion  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/](https://en.papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/)  
 
 ## TL;DR
 WALT reverse-engineers functions already designed into websites (search, filter, sort, post, CRUD) into a set of deterministically callable tools. This shifts web agents from "reasoning step-by-step how to click and fill" to "directly calling `search(query)`," achieving SOTA on VisualWebArena (52.9%) and WebArena (50.1%) with fewer steps and lower reliance on LLM inference.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b7f0b8309fa6f965
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Model and Data Sparsification via the Marginal Likelihood
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29107](https://arxiv.org/abs/2605.29107)  
 **Code**: To be confirmed  
 **Area**: Image Restoration  
-**Keywords**: Joint Sparsification, Marginal Likelihood, Laplace Approximation, Neural Tangent Kernel
+**Keywords**: Joint Sparsification, Marginal Likelihood, Laplace Approximation, Neural Tangent Kernel  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/](https://en.papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/)  
 
 ## TL;DR
 JMDS achieves simultaneous model and data sparsification through a unified objective of **maximizing marginal likelihood**. By avoiding the sub-optimality of multi-stage pipes, it maintains performance superior to independent sparsification across CIFAR, ImageNet, and WikiText at 5-10× joint compression ratios.

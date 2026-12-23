@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9741fc051dfeff36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Orient Anything V2: Unifying Orientation and Rotation Understanding
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2601.05573](https://arxiv.org/abs/2601.05573)  
 **Code**: Available ([https://orient-anythingv2.github.io/](https://orient-anythingv2.github.io/))  
 **Area**: Computer Vision / 3D Understanding
-**Keywords**: orientation estimation, rotational symmetry, 6DoF pose estimation, synthetic data, foundation model
+**Keywords**: orientation estimation, rotational symmetry, 6DoF pose estimation, synthetic data, foundation model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/](https://en.papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/)  
 
 ## TL;DR
 

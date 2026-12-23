@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9d13227e28448e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trace Anything: Representing Any Video in 4D via Trajectory Fields
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BqaChqppVh](https://openreview.net/forum?id=BqaChqppVh)  
 **Code**: To be released (the paper states that code and model weights will be made available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D video representation, trajectory fields, dynamic scene reconstruction, 3D point tracking, feed-forward geometric models
+**Keywords**: 4D video representation, trajectory fields, dynamic scene reconstruction, 3D point tracking, feed-forward geometric models  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/](https://en.papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/)  
 
 ## TL;DR
 Trace Anything represents every pixel in a video as a continuous 3D trajectory and directly predicts the trajectory field of the entire video through a single feed-forward inference. This achieves efficient 4D dynamic scene representation without requiring depth, optical flow, 2D trackers, or per-scene optimization.

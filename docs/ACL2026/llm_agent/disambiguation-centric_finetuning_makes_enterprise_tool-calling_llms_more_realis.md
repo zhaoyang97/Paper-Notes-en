@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8f73e73bde8e73f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disambiguation-Centric Finetuning Makes Enterprise Tool-Calling LLMs More Realistic and Less Risky
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2507.03336](https://arxiv.org/abs/2507.03336)  
 **Code**: [HuggingFace](https://huggingface.co/SAP/diaforge-utc-r-0725)  
 **Area**: LLM Agent  
-**Keywords**: Tool-calling, Disambiguation, Multi-turn Dialogue, Enterprise API, Finetuning
+**Keywords**: Tool-calling, Disambiguation, Multi-turn Dialogue, Enterprise API, Finetuning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/](https://en.papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/)  
 
 ## TL;DR
 

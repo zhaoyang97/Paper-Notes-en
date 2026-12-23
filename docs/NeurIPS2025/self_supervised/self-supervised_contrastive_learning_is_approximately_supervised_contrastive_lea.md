@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1138a378249f1a08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Contrastive Learning is Approximately Supervised Contrastive Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04411](https://arxiv.org/abs/2506.04411)  
 **Code**: Available (project page)  
 **Area**: Interpretability
-**Keywords**: Contrastive Learning, Self-Supervised Learning, Supervised Contrastive Loss, Neural Collapse, Few-Shot Learning
+**Keywords**: Contrastive Learning, Self-Supervised Learning, Supervised Contrastive Loss, Neural Collapse, Few-Shot Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/](https://en.papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/)  
 
 ## TL;DR
 This paper theoretically proves that self-supervised contrastive learning (DCL) is approximately equivalent to a supervised contrastive loss (NSCL), with the gap vanishing at rate $O(1/C)$ as the number of classes increases. It further proves that the global optimum of NSCL satisfies Neural Collapse (augmentation collapse + within-class collapse + Simplex ETF), and proposes a tighter few-shot error bound based on directional CDNV.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c0081795cdf9419e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/sufficient_invariant_learning_for_distribution_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/sufficient_invariant_learning_for_distribution_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sufficient Invariant Learning for Distribution Shift
 
 **Conference**: CVPR 2025  
 **arXiv**: [2210.13533](https://arxiv.org/abs/2210.13533)  
 **Code**: [https://github.com/MLAI-Yonsei/SIL-ASGDRO](https://github.com/MLAI-Yonsei/SIL-ASGDRO)  
 **Area**: LLM Evaluation  
-**Keywords**: Distribution Shift, Invariant Feature Learning, Robust Optimization, Flat Minima, Domain Generalization
+**Keywords**: Distribution Shift, Invariant Feature Learning, Robust Optimization, Flat Minima, Domain Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/others/sufficient_invariant_learning_for_distribution_shift/](https://en.papernotes.org/CVPR2025/others/sufficient_invariant_learning_for_distribution_shift/)  
 
 ## TL;DR
 

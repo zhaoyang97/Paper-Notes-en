@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cd2da70ca36a0f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/analyzing_and_mitigating_inconsistency_in_discrete_speech_tokens_for_neural_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/analyzing_and_mitigating_inconsistency_in_discrete_speech_tokens_for_neural_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analyzing and Mitigating Inconsistency in Discrete Speech Tokens for Neural Codec Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.19283](https://arxiv.org/abs/2409.19283)  
 **Code**: [https://consistencyinneuralcodec.github.io](https://consistencyinneuralcodec.github.io)  
 **Area**: LLM/NLP  
-**Keywords**: discrete speech tokens, neural audio codecs, representation inconsistency, VALL-E, speech generation
+**Keywords**: discrete speech tokens, neural audio codecs, representation inconsistency, VALL-E, speech generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/analyzing_and_mitigating_inconsistency_in_discrete_speech_tokens_for_neural_code/](https://en.papernotes.org/ACL2025/llm_nlp/analyzing_and_mitigating_inconsistency_in_discrete_speech_tokens_for_neural_code/)  
 
 ## TL;DR
 This paper reveals the phenomenon of Discrete Representation Inconsistency (DRI) in neural audio codecs (such as EnCodec)—where the same audio segment is encoded into different token sequences depending on the presence of context. It proposes two constraint methods: slice consistency and perturbation consistency, improving representation consistency by 21-36%, which leads to a 3.72% reduction in Word Error Rate (WER) and a 5.68% improvement in speaker similarity in VALL-E speech generation.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b30368da7bceb2de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/infosam_fine-tuning_the_segment_anything_model_from_an_information-theoretic_per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/infosam_fine-tuning_the_segment_anything_model_from_an_information-theoretic_per/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoSAM: Fine-Tuning the Segment Anything Model from An Information-Theoretic Perspective
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2505.21920](https://arxiv.org/abs/2505.21920)  
 **Code**: [InfoSAM project page](https://github.com/zhangyuanhong/InfoSAM)  
 **Area**: Image Segmentation  
-**Keywords**: SAM Fine-Tuning, Information Bottleneck, Knowledge Distillation, Parameter-Efficient Fine-Tuning, Rényi Mutual Information, Domain-Invariant Relations
+**Keywords**: SAM Fine-Tuning, Information Bottleneck, Knowledge Distillation, Parameter-Efficient Fine-Tuning, Rényi Mutual Information, Domain-Invariant Relations  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/infosam_fine-tuning_the_segment_anything_model_from_an_information-theoretic_per/](https://en.papernotes.org/ICML2025/segmentation/infosam_fine-tuning_the_segment_anything_model_from_an_information-theoretic_per/)  
 
 ## TL;DR
 This paper proposes InfoSAM, which designs a relationship compression and distillation framework based on Rényi mutual information for the Parameter-Efficient Fine-Tuning (PEFT) of SAM from an information-theoretic perspective, enhancing fine-tuning performance by compressing pseudo-invariant information and preserving domain-invariant relationships.

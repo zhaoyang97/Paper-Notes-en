@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f29e47a01ea31e77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/alignment_of_large_language_models_with_constrained_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/alignment_of_large_language_models_with_constrained_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment of Large Language Models with Constrained Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19387](https://arxiv.org/abs/2505.19387)  
 **Code**: None  
 **Area**: Alignment / RLHF
-**Keywords**: Constrained Alignment, Lagrangian Duality, Multi-objective Optimization, Safe RLHF, DPO
+**Keywords**: Constrained Alignment, Lagrangian Duality, Multi-objective Optimization, Safe RLHF, DPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/alignment_of_large_language_models_with_constrained_learning/](https://en.papernotes.org/NeurIPS2025/llm_alignment/alignment_of_large_language_models_with_constrained_learning/)  
 
 ## TL;DR
 

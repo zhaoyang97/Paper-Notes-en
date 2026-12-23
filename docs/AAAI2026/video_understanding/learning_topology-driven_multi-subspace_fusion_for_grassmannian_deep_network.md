@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a46e18604758eb61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/learning_topology-driven_multi-subspace_fusion_for_grassmannian_deep_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/learning_topology-driven_multi-subspace_fusion_for_grassmannian_deep_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Topology-Driven Multi-Subspace Fusion for Grassmannian Deep Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08628](https://arxiv.org/abs/2511.08628)  
 **Code**: [GitHub](https://github.com/Xua-Yu/GMSF-Net)  
 **Area**: Video Understanding / Manifold Learning
-**Keywords**: Grassmannian, manifold learning, subspace fusion, 3D action recognition, Riemannian neural networks
+**Keywords**: Grassmannian, manifold learning, subspace fusion, 3D action recognition, Riemannian neural networks  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/learning_topology-driven_multi-subspace_fusion_for_grassmannian_deep_network/](https://en.papernotes.org/AAAI2026/video_understanding/learning_topology-driven_multi-subspace_fusion_for_grassmannian_deep_network/)  
 
 ## TL;DR
 

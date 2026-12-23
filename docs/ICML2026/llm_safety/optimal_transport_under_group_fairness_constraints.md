@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c4a8613d2b0f80d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Transport under Group Fairness Constraints
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: 8c4a8613d2b0f80d
 **Code**: https://github.com/LinusBleistein/fair_ot (Available)  
 **Area**: Safety  
 **Keywords**: Group Fairness, Optimal Transport, Sinkhorn, Bi-level Optimization, Cost Learning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/](https://en.papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/)  
 
 ## TL;DR
 This paper explicitly encodes "group fairness" as a $K_s \times K_w$ inter-group matching probability target $\mathbf{F}$. It proposes three solutions: **FairSinkhorn** for exact solving, **Penalized OT** for convex relaxation, and **Bi-level Cost Learning**. It provides finite sample complexity $O(1/\sqrt{n})$ and fairness bias bounds $O(\exp(5R_\Theta/\varepsilon)/\sqrt{n})$, outlining the "cost-fairness" trade-off frontier on synthetic and semi-synthetic (dating app) datasets.

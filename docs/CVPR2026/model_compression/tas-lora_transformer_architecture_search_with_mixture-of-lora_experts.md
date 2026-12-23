@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d735b3845c618bae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/tas-lora_transformer_architecture_search_with_mixture-of-lora_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/tas-lora_transformer_architecture_search_with_mixture-of-lora_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.07256](https://arxiv.org/abs/2605.07256)  
 **Code**: https://cvlab.yonsei.ac.kr/projects/TAS-LoRA/ (Project Page)  
 **Area**: Model Compression / Neural Architecture Search / Parameter-Efficient Fine-Tuning  
-**Keywords**: Transformer Architecture Search, weight-entangled supernet, feature collapse, LoRA Mixture-of-Experts, Router
+**Keywords**: Transformer Architecture Search, weight-entangled supernet, feature collapse, LoRA Mixture-of-Experts, Router  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/tas-lora_transformer_architecture_search_with_mixture-of-lora_experts/](https://en.papernotes.org/CVPR2026/model_compression/tas-lora_transformer_architecture_search_with_mixture-of-lora_experts/)  
 
 ## TL;DR
 Addressing the persistent "feature collapse caused by shared weights" issue in one-shot Transformer Architecture Search (TAS), TAS-LoRA attaches a set of LoRA experts to a frozen supernet. An LSTM router, taking "architecture configurations" as input, dynamically combines experts for each subnet to learn subnet-specific features. Group-wise router initialization forces experts to differentiate from the early training stages. This approach consistently improves AutoFormer search results on ImageNet by 0.2~1.0 points across various scales with zero additional inference overhead.

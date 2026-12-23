@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f00fb03a9dac3926
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/lidar-rt_gaussian-based_ray_tracing_for_dynamic_lidar_re-simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/lidar-rt_gaussian-based_ray_tracing_for_dynamic_lidar_re-simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiDAR-RT: Gaussian-based Ray Tracing for Dynamic LiDAR Re-Simulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15199](https://arxiv.org/abs/2412.15199)  
 **Code**: [zju3dv/LiDAR-RT](https://github.com/zju3dv/LiDAR-RT)  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR simulation, 3D Gaussian, Ray Tracing, Dynamic Scene, Novel View Synthesis, OptiX
+**Keywords**: LiDAR simulation, 3D Gaussian, Ray Tracing, Dynamic Scene, Novel View Synthesis, OptiX  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/lidar-rt_gaussian-based_ray_tracing_for_dynamic_lidar_re-simulation/](https://en.papernotes.org/CVPR2025/autonomous_driving/lidar-rt_gaussian-based_ray_tracing_for_dynamic_lidar_re-simulation/)  
 
 ## TL;DR
 

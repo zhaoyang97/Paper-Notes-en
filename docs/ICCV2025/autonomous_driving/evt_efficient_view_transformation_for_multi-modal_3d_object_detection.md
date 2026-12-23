@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8855ad0e467b5503
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/evt_efficient_view_transformation_for_multi-modal_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/evt_efficient_view_transformation_for_multi-modal_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVT: Efficient View Transformation for Multi-Modal 3D Object Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.10715](https://arxiv.org/abs/2411.10715)  
 **Code**: N/A  
 **Area**: Autonomous Driving / 3D Object Detection
-**Keywords**: BEV representation, LiDAR-Camera fusion, view transformation, multi-modal 3D detection, real-time inference
+**Keywords**: BEV representation, LiDAR-Camera fusion, view transformation, multi-modal 3D detection, real-time inference  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/evt_efficient_view_transformation_for_multi-modal_3d_object_detection/](https://en.papernotes.org/ICCV2025/autonomous_driving/evt_efficient_view_transformation_for_multi-modal_3d_object_detection/)  
 
 ## TL;DR
 

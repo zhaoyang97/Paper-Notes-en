@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ef04515c2013e1d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # DrivePTS: A Progressive Learning Framework with Textual and Structural Enhancement for Driving Scene Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ef04515c2013e1d4
 **Code**: None  
 **Area**: Autonomous Driving / Diffusion Models  
 **Keywords**: Driving scene generation, progressive learning, geometric condition decoupling, multi-view fine-grained description, frequency-domain structural loss  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/](https://en.papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/)  
 
 ## TL;DR
 DrivePTS addresses three major pain points in controllable autonomous driving scene generation: the coupling of maps and 3D boxes, coarse textual descriptions, and blurred foreground structures. It proposes a progressive training strategy that learns roads before objects (with mutual information constraints for decoupling), VLM-generated 6D multi-view descriptions, and frequency-guided structural loss. On nuScenes, it reduces FID to 11.45, increases road mIoU to 63.95, and successfully generates rare road conditions where previous methods failed.

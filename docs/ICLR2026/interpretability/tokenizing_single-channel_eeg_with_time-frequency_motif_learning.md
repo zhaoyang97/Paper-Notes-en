@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5aef2fdde7f7c85a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/tokenizing_single-channel_eeg_with_time-frequency_motif_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/tokenizing_single-channel_eeg_with_time-frequency_motif_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tokenizing Single-Channel EEG with Time-Frequency Motif Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.16060](https://arxiv.org/abs/2502.16060)  
 **Code**: [https://github.com/Jathurshan0330/TFM-Tokenizer](https://github.com/Jathurshan0330/TFM-Tokenizer)  
 **Area**: Interpretability  
-**Keywords**: EEG signal analysis, discrete tokenization, time-frequency motif, vector quantization, foundation models
+**Keywords**: EEG signal analysis, discrete tokenization, time-frequency motif, vector quantization, foundation models  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/tokenizing_single-channel_eeg_with_time-frequency_motif_learning/](https://en.papernotes.org/ICLR2026/interpretability/tokenizing_single-channel_eeg_with_time-frequency_motif_learning/)  
 
 ## TL;DR
 

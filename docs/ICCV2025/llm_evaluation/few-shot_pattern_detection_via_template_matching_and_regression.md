@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14fc1f063ac4ae24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Pattern Detection via Template Matching and Regression
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.17636](https://arxiv.org/abs/2508.17636)  
 **Code**: [https://cvlab.postech.ac.kr/research/TMR](https://cvlab.postech.ac.kr/research/TMR)  
 **Area**: LLM Evaluation
-**Keywords**: few-shot detection, template matching, pattern detection, repetitive patterns, anchor-free detection
+**Keywords**: few-shot detection, template matching, pattern detection, repetitive patterns, anchor-free detection  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/](https://en.papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/)  
 
 ## TL;DR
 This paper proposes TMR, a method that combines classical template matching with support-conditioned bounding box regression to achieve few-shot detection of arbitrary patterns—including non-object-level patterns. The authors also introduce the RPINE dataset to cover a broader range of repetitive patterns. TMR surpasses existing FSCD methods on multiple benchmarks and demonstrates strong cross-dataset generalization.

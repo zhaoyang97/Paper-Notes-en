@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5468bb5f95a1fc7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Code Better Than Language for Algorithmic Reasoning?
 
 **Conference**: ICML2026  
 **arXiv**: [2606.15589](https://arxiv.org/abs/2606.15589)  
 **Code**: https://github.com/TerryTong-Git/ToolProj  
 **Area**: LLM Reasoning / Neuro-symbolic / Tool Use  
-**Keywords**: Algorithmic Reasoning, Tool Use, Code Generation, Decision Theory, Representation vs. Execution
+**Keywords**: Algorithmic Reasoning, Tool Use, Code Generation, Decision Theory, Representation vs. Execution  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/)  
 
 ## TL;DR
 The authors utilize a "three-route" framework to disentangle two confounded factors in tool-augmented LLMs: reasoning representation (code vs. natural language) and execution mechanism (LLM simulation vs. real interpreter). Across 40 verifiable algorithmic tasks, results show that code representation itself provides negligible gains (+0.15pp), while "reliable external execution" significantly elevates accuracy from 17% to 49% (+31.47pp). A linear decision-theoretic model further proves that "code representation is non-inferior to natural language."

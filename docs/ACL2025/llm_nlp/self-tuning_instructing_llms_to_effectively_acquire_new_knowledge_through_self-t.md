@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb6a742f2454c788
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Tuning: Instructing LLMs to Effectively Acquire New Knowledge through Self-Teaching
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.06326](https://arxiv.org/abs/2406.06326)  
 **Code**: [https://github.com/zhangxy-2019/Effective-Knowledge-Injection](https://github.com/zhangxy-2019/Effective-Knowledge-Injection)  
 **Area**: LLM NLP / Knowledge Injection  
-**Keywords**: Knowledge Injection, Self-Teaching, Feynman Technique, continual learning, Knowledge Acquisition
+**Keywords**: Knowledge Injection, Self-Teaching, Feynman Technique, continual learning, Knowledge Acquisition  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/](https://en.papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/)  
 
 ## TL;DR
 Inspired by the Feynman technique, a Self-Tuning framework is proposed. Through a three-layer self-teaching strategy of memorization, comprehension, and self-reflection, it significantly enhances the ability of LLMs to effectively acquire and recall knowledge from new documents.

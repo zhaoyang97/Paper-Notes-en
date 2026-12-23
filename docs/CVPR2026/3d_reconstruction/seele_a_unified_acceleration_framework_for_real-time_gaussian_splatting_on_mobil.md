@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8aacad7935d6f828
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seele: A Unified Acceleration Framework for Real-Time Gaussian Splatting on Mobile Devices
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Seele_A_Unified_Acceleration_Framework_for_Real-Time_Gaussian_Splatting_on_CVPR_2026_paper.html)  
 **Code**: Project Page http://seele-project.netlify.app (Code to be open-sourced after publication)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, real-time rendering, mobile acceleration, rasterization optimization, GPU parallelism
+**Keywords**: 3D Gaussian Splatting, real-time rendering, mobile acceleration, rasterization optimization, GPU parallelism  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/](https://en.papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/)  
 
 ## TL;DR
 SEELE is a mobile-oriented 3DGS rendering acceleration framework that reduces the number of rendered Gaussians through "view-dependent scene representation + online filtering + asynchronous prefetching" and concentrates computing power on a few Gaussians that truly affect pixels via "contribution-aware rasterization." It is plug-and-play across four mainstream 3DGS algorithms, achieving up to 6.3× speedup and 39.1% runtime model reduction, with rendering quality often slightly improved.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bc75f15924fe7f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing is Believing? Mitigating OCR Hallucinations in Multimodal Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.20168](https://arxiv.org/abs/2506.20168)  
 **Code**: [https://huggingface.co/datasets/bytedance-research/KIE-HVQA](https://huggingface.co/datasets/bytedance-research/KIE-HVQA) (dataset publicly available)  
 **Area**: Hallucination Detection
-**Keywords**: OCR hallucination, document understanding, reinforcement learning, GRPO, visual degradation
+**Keywords**: OCR hallucination, document understanding, reinforcement learning, GRPO, visual degradation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/](https://en.papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/)  
 
 ## TL;DR
 This paper addresses OCR hallucinations in MLLMs under degraded document conditions. It introduces KIE-HVQA, the first benchmark for evaluating hallucinations in degraded document scenarios, and proposes a multi-objective reward reinforcement learning framework based on GRPO. The resulting 7B-parameter model achieves approximately 28% higher hallucination-suppression accuracy than GPT-4o.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f67d5cbebb223e95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTF-VLA: Temporal Token Fusion via Pixel-Attention Integration for Vision-Language-Action Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.19257](https://arxiv.org/abs/2508.19257)  
 **Code**: [https://github.com/PKU-XLab/TTF-VLA](https://github.com/PKU-XLab/TTF-VLA)  
 **Area**: Robotic Manipulation / VLA Models
-**Keywords**: VLA, Temporal Token Fusion, Training-Free Inference Enhancement, Dual-Dimension Detection, Keyframe Mechanism
+**Keywords**: VLA, Temporal Token Fusion, Training-Free Inference Enhancement, Dual-Dimension Detection, Keyframe Mechanism  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/](https://en.papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/)  
 
 ## TL;DR
 TTF-VLA proposes a training-free temporal token fusion method that selectively reuses visual tokens from historical frames via a dual-dimension mechanism combining grayscale pixel difference and attention-based semantic detection, improving inference quality of VLA models on robotic manipulation tasks with an average gain of 4.0 percentage points on LIBERO.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93d79e6b8969452d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/aviasafe_a_physics-informed_data-driven_model_for_aviation_safety-critical_cloud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/aviasafe_a_physics-informed_data-driven_model_for_aviation_safety-critical_cloud/) for clean math rendering, diagrams, and cross-venue search.
+
 # AviaSafe: A Physics-Informed Data-Driven Model for Aviation Safety-Critical Cloud Forecasts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_AviaSafe_A_Physics-Informed_Data-Driven_Model_for_Aviation_Safety-Critical_Cloud_Forecasts_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Physics-Informed Neural Networks / Meteorological Forecasting / Spatiotemporal Prediction  
-**Keywords**: PINN, Cloud Microphysics Forecasting, Aviation Safety, Hierarchical Architecture, Icing Condition Index
+**Keywords**: PINN, Cloud Microphysics Forecasting, Aviation Safety, Hierarchical Architecture, Icing Condition Index  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/aviasafe_a_physics-informed_data-driven_model_for_aviation_safety-critical_cloud/](https://en.papernotes.org/CVPR2026/physics/aviasafe_a_physics-informed_data-driven_model_for_aviation_safety-critical_cloud/)  
 
 ## TL;DR
 AviaSafe embeds the "localization before quantification" hierarchical strategy and the long-validated "Icing Condition (IC) index" into a Swin Transformer backbone. It achieves the first global, 6-hourly, phase-separable (ice/liquid/rain/snow) cloud microphysics forecast, outperforming the FuXi baseline on 93.7% of variable-lead time combinations and matching or exceeding the operational NWP ECMWF HRES on key background variables up to a 7-day lead time.

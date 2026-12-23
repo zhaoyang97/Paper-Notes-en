@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74ef758623b531aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Model Fine-Tuning on Scaled Survey Data for Predicting Distributions of Public Opinions
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.16761](https://arxiv.org/abs/2502.16761)  
 **Code**: [GitHub](https://github.com/JosephJeesungSuh/subpop)  
 **Area**: Public Opinion Prediction / LLM Fine-Tuning  
-**Keywords**: Public Opinion, Distribution Prediction, Survey Data, LoRA Fine-Tuning, Wasserstein Distance
+**Keywords**: Public Opinion, Distribution Prediction, Survey Data, LoRA Fine-Tuning, Wasserstein Distance  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/](https://en.papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/)  
 
 ## TL;DR
 

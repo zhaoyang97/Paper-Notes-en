@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cba0d8a7413ee3ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VMDT: Decoding the Trustworthiness of Video Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05682](https://arxiv.org/abs/2511.05682)  
 **Code**: [Available](https://sunblaze-ucb.github.io/VMDT-page/)  
 **Area**: Video Generation
-**Keywords**: Video foundation models, trustworthiness evaluation, safety, fairness, adversarial robustness
+**Keywords**: Video foundation models, trustworthiness evaluation, safety, fairness, adversarial robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/](https://en.papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/)  
 
 ## TL;DR
 This paper introduces VMDT (Video-Modal DecodingTrust), the first unified benchmark platform for evaluating the trustworthiness of T2V and V2T video foundation models across five dimensions—safety, hallucination, fairness, privacy, and adversarial robustness—covering large-scale assessments of 7 T2V and 19 V2T models, and revealing the complex relationship between model scale and trustworthiness.

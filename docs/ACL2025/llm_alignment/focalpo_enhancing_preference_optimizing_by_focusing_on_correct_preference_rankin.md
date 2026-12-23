@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a7a2d0fb84b0dd36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/) for clean math rendering, diagrams, and cross-venue search.
+
 # FocalPO: Enhancing Preference Optimizing by Focusing on Correct Preference Rankings
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.06645](https://arxiv.org/abs/2501.06645)  
 **Code**: None  
 **Area**: Alignment RLHF  
-**Keywords**: Preference Optimization, Direct Preference Optimization, Focal Loss, LLM Alignment, Learning to Rank
+**Keywords**: Preference Optimization, Direct Preference Optimization, Focal Loss, LLM Alignment, Learning to Rank  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/](https://en.papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/)  
 
 ## TL;DR
 

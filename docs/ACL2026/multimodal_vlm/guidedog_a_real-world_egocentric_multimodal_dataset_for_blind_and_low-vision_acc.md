@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec83c58fd1014d28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/guidedog_a_real-world_egocentric_multimodal_dataset_for_blind_and_low-vision_acc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/guidedog_a_real-world_egocentric_multimodal_dataset_for_blind_and_low-vision_acc/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuideDog: A Real-World Egocentric Multimodal Dataset for Blind and Low-Vision Accessibility-Aware Guidance
 
 **Conference**: ACL 2026  
 **arXiv**: [2503.12844](https://arxiv.org/abs/2503.12844)  
 **Code**: https://jun297.github.io/GuideDog/  
 **Area**: Multimodal VLM / Accessibility / Dataset  
-**Keywords**: BLV Navigation, Egocentric, MLLM Evaluation, Depth Perception, Human-AI Collaborative Annotation
+**Keywords**: BLV Navigation, Egocentric, MLLM Evaluation, Depth Perception, Human-AI Collaborative Annotation  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/guidedog_a_real-world_egocentric_multimodal_dataset_for_blind_and_low-vision_acc/](https://en.papernotes.org/ACL2026/multimodal_vlm/guidedog_a_real-world_egocentric_multimodal_dataset_for_blind_and_low-vision_acc/)  
 
 ## TL;DR
 GuideDog utilizes an "expert-norm-driven silver-label generation + manual verification for gold labels" pipeline to construct 22K egocentric pedestrian scene image-text pairs (including an 818-question QA benchmark) from 269 global walking videos. This provides the first scaled, geographically diverse, and standardized training and evaluation data for MLLMs in BLV (Blind and Low-Vision) navigation tasks.

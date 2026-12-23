@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 47d5985d6e268c2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theory of Platonic Representations in Language Models
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 47d5985d6e268c2c
 **OpenReview**: [https://openreview.net/forum?id=fxtLdanc2R](https://openreview.net/forum?id=fxtLdanc2R)  
 **Code**: [https://github.com/d-doshi/platonic.git](https://github.com/d-doshi/platonic.git)  
 **Area**: Interpretability  
-**Keywords**: Platonic Representation Hypothesis, Multilingual LLMs, Belief Propagation, Random Hierarchy Model, Layerwise Novelty
+**Keywords**: Platonic Representation Hypothesis, Multilingual LLMs, Belief Propagation, Random Hierarchy Model, Layerwise Novelty  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/](https://en.papernotes.org/ICLR2027/interpretability/a_theory_of_platonic_representations_in_language_models/)  
 
 ## TL;DR
 This paper introduces a Multilingual Random Hierarchy Model (MRHM) and maps exact and depth-limited belief propagation (BP) onto layerwise theoretical networks, unifying five empirical laws of multilingual LLM representations—including middle-layer similarity peaks and code-switching alignment scaling—and predicting a layerwise novelty residual that enhances cross-lingual similarity in pretrained 7B–9B LLMs.

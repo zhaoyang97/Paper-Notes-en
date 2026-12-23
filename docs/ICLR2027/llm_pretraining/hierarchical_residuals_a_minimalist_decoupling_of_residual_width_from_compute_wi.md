@@ -14,13 +14,17 @@ content_hash: aa78ec76b8da17ca
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.41711](https://arxiv.org/abs/2610.41711)  
 **OpenReview**: [https://openreview.net/forum?id=LNuSGjmfwK](https://openreview.net/forum?id=LNuSGjmfwK)  
 **Area**: Pretraining  
-**Keywords**: Hierarchical Residuals, Residual Width Decoupling, Pretraining Architecture, Scaling Laws, Boundary PostNorm
+**Keywords**: Hierarchical Residuals, Residual Width Decoupling, Pretraining Architecture, Scaling Laws, Boundary PostNorm  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/](https://en.papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/)  
 
 ## TL;DR
 This paper introduces Hierarchical Residuals (HiRes), a minimalist Transformer architecture that groups layers into blocks with standard $d$-dimensional PreNorm inner layers and a wider $D$-dimensional PostNorm outer residual connected via learned dense projections, delivering 1.30x pretraining FLOPs efficiency and 0.0208 lower loss / +1.14-point higher downstream accuracy on 500B-token OLMoE-1B-7B pretraining using only standard operators.

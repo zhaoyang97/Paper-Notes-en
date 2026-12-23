@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdd0e183d710c61f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factuality Matters: When Image Generation and Editing Meet Structured Visuals
 
 **Conference**: ICLR2026  
 **arXiv**: [2510.05091](https://arxiv.org/abs/2510.05091)  
 **Code**: [structvisuals.github.io](https://structvisuals.github.io)  
 **Area**: Image Generation  
-**Keywords**: structured image generation, image editing, chain-of-thought reasoning, benchmark, diffusion transformer
+**Keywords**: structured image generation, image editing, chain-of-thought reasoning, benchmark, diffusion transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/](https://en.papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/)  
 
 ## TL;DR
 The first systematic study on structured visual content (charts, math formulas, diagrams, etc.) generation and editing. This work constructs a 1.3 million code-aligned training dataset (including CoT reasoning annotations), a unified VLM+Diffusion architecture, and a StructBench benchmark containing 1700+ samples, revealing that reasoning capability is the key bottleneck for current models handling structured visuals.

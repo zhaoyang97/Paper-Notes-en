@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 413901b89cc414b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/) for clean math rendering, diagrams, and cross-venue search.
+
 # LINR-PCGC: Lossless Implicit Neural Representations for Point Cloud Geometry Compression
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15686](https://arxiv.org/abs/2507.15686)  
 **Code**: [https://huangwenjie2023.github.io/LINR-PCGC/](https://huangwenjie2023.github.io/LINR-PCGC/)  
 **Area**: Others  
-**Keywords**: Lossless point cloud compression, implicit neural representations, multi-scale sparse convolution, GoP coding, model compression
+**Keywords**: Lossless point cloud compression, implicit neural representations, multi-scale sparse convolution, GoP coding, model compression  
+**Web**: [https://en.papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/](https://en.papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/)  
 
 ## TL;DR
 

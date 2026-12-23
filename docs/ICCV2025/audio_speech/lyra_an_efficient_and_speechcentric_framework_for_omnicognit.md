@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4394ba509a184876
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lyra: An Efficient and Speech-Centric Framework for Omni-Cognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.09501](https://arxiv.org/abs/2412.09501)  
 **Code**: [https://github.com/dvlab-research/Lyra](https://github.com/dvlab-research/Lyra)  
 **Area**: Multimodal VLM / Omni-Modal Understanding / Speech Modality
-**Keywords**: omni-cognition, speech-centric, multi-modality LoRA, latent cross-modality regularizer, long speech, token extraction
+**Keywords**: omni-cognition, speech-centric, multi-modality LoRA, latent cross-modality regularizer, long speech, token extraction  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/](https://en.papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/)  
 
 ## TL;DR
 This paper proposes Lyra, a speech-centric omni-modal MLLM framework consisting of three core components — a DTW-based cross-modality regularizer, multi-modality LoRA, and a latent multi-modality extractor — along with the first 12K long-speech SFT dataset. Using only 2.7M training samples and modest compute, Lyra achieves state-of-the-art performance simultaneously on vision-language, vision-speech, and speech-language benchmarks, while supporting speech inputs of up to 2 hours in length.

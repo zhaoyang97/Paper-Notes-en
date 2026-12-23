@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 019c261dad1a68de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/brighter_bridging_the_gap_in_human-annotated_textual_emotion_recognition_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/brighter_bridging_the_gap_in_human-annotated_textual_emotion_recognition_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages
 
 **Conference**: ACL 2025 (Best Resource Paper)  
 **Link**: [ACL Anthology](https://aclanthology.org/2025.acl-long.436/)
 **Code**: Yes (dataset publicly released)  
 **Area**: NLP Understanding / Emotion Recognition / Multilingual NLP  
-**Keywords**: Emotion Recognition, Multilingual Dataset, Low-resource Languages, Multi-label Annotation, Cross-lingual Transfer
+**Keywords**: Emotion Recognition, Multilingual Dataset, Low-resource Languages, Multi-label Annotation, Cross-lingual Transfer  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/brighter_bridging_the_gap_in_human-annotated_textual_emotion_recognition_dataset/](https://en.papernotes.org/ACL2025/llm_nlp/brighter_bridging_the_gap_in_human-annotated_textual_emotion_recognition_dataset/)  
 
 ## TL;DR
 

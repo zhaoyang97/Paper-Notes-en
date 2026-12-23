@@ -14,13 +14,17 @@ content_hash: bdad331c9ef77a2c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.28543](https://arxiv.org/abs/2610.28543)  
 **OpenReview**: [https://openreview.net/forum?id=HT2l0P1E04](https://openreview.net/forum?id=HT2l0P1E04)  
 **Area**: Reasoning  
-**Keywords**: Discrete Diffusion, Candidate-Set Diffusion, Binary Symmetric Diffusion, Logic and Planning, Confidence-Guided Sampling
+**Keywords**: Discrete Diffusion, Candidate-Set Diffusion, Binary Symmetric Diffusion, Logic and Planning, Confidence-Guided Sampling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/](https://en.papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/)  
 
 ## TL;DR
 This paper introduces Binary Discrete Diffusion, a continuous-time discrete diffusion family whose noisy state at each position is a candidate token set encoded as a binary membership vector, achieving $O(V)$ training and sampling complexity while consistently outperforming masked and uniform baselines on Sudoku-Extreme, Boxoban, and graph coloring and remaining competitive on language modeling.

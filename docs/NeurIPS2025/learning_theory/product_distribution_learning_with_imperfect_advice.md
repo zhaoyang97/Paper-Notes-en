@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4b59363ec974de6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/product_distribution_learning_with_imperfect_advice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/product_distribution_learning_with_imperfect_advice/) for clean math rendering, diagrams, and cross-venue search.
+
 # Product Distribution Learning with Imperfect Advice
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10366](https://arxiv.org/abs/2511.10366)  
 **Code**: None  
 **Area**: Learning Theory / Distribution Learning
-**Keywords**: distribution learning, algorithms with predictions, product distributions, sample complexity, tolerant testing
+**Keywords**: distribution learning, algorithms with predictions, product distributions, sample complexity, tolerant testing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/product_distribution_learning_with_imperfect_advice/](https://en.papernotes.org/NeurIPS2025/learning_theory/product_distribution_learning_with_imperfect_advice/)  
 
 ## TL;DR
 

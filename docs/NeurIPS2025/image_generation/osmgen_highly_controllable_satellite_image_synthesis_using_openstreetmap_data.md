@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 634e05bbd032753d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/osmgen_highly_controllable_satellite_image_synthesis_using_openstreetmap_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/osmgen_highly_controllable_satellite_image_synthesis_using_openstreetmap_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSMGen: Highly Controllable Satellite Image Synthesis using OpenStreetMap Data
 
 **Conference**: NeurIPS 2025 (Workshop: UrbanAI 2025)  
 **arXiv**: [2511.00345](https://arxiv.org/abs/2511.00345)  
 **Code**: Available ([https://github.com/amir-zsh/OSMGen](https://github.com/amir-zsh/OSMGen))  
 **Area**: Image Generation / Remote Sensing  
-**Keywords**: Satellite image synthesis, OpenStreetMap, ControlNet, DDIM inversion, change detection
+**Keywords**: Satellite image synthesis, OpenStreetMap, ControlNet, DDIM inversion, change detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/osmgen_highly_controllable_satellite_image_synthesis_using_openstreetmap_data/](https://en.papernotes.org/NeurIPS2025/image_generation/osmgen_highly_controllable_satellite_image_synthesis_using_openstreetmap_data/)  
 
 ## TL;DR
 

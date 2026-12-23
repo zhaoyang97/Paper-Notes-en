@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2ed59fedb7b958db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Fast Heuristic Search Approach for Energy-Optimal Profile Routing for Electric Vehicles
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.01331](https://arxiv.org/abs/2512.01331)  
 **Code**: The paper states code is publicly available (footnote 3); no link is attached on the arXiv page  
 **Area**: Other
-**Keywords**: Electric vehicle routing, energy-optimal search, A* search, energy profile, multi-objective search
+**Keywords**: Electric vehicle routing, energy-optimal search, A* search, energy profile, multi-objective search  
+**Web**: [https://en.papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/](https://en.papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/)  
 
 ## TL;DR
 This paper proposes Pr-A*, a label-setting method based on multi-objective A* search for efficiently solving energy-optimal profile routing for electric vehicles (EVs) when the initial state of charge (SoC) is unknown. By using profile dominance pruning, the method avoids the complex profile merge operations required by traditional approaches, achieving performance close to standard A* with known initial SoC on large-scale road networks.

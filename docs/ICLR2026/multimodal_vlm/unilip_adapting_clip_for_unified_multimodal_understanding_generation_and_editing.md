@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afd2cf251b60929c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniLIP: Revamping CLIP to Unify Multimodal Understanding, Generation, and Editing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6tx4BGjwJP](https://openreview.net/forum?id=6tx4BGjwJP)  
 **Code**: https://github.com/nnnth/UniLIP  
 **Area**: Multimodal VLM  
-**Keywords**: Unified Multimodal Models, CLIP, Image Reconstruction, Self-distillation, Image Editing
+**Keywords**: Unified Multimodal Models, CLIP, Image Reconstruction, Self-distillation, Image Editing  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/](https://en.papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/)  
 
 ## TL;DR
 UniLIP utilizes "two-stage + self-distillation" training to transform CLIP, originally proficient only in understanding, into a unified visual encoder capable of high-fidelity pixel reconstruction while preserving semantic integrity. Coupled with a "multimodal hidden states + query embeddings" dual-condition architecture bridging MLLMs and Diffusion models, the 1B/3B small models outperform larger unified models such as BAGEL (7B) and UniWorld-V1 (12B) on GenEval (0.90), WISE (0.63), and ImgEdit (3.94).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d011982424dbd12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private Preference Data Synthesis for Large Language Model Alignment
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30808](https://arxiv.org/abs/2605.30808)  
 **Code**: https://github.com/gfengyu/Differentially-Private-Preference-Data-Synthesis  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Preference Data Synthesis, Bradley-Terry, DP-PCA, DPO/RLHF
+**Keywords**: Differential Privacy, Preference Data Synthesis, Bradley-Terry, DP-PCA, DPO/RLHF  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/](https://en.papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/)  
 
 ## TL;DR
 DPPrefSyn replaces "DP fine-tuning on private preference data" with "learning a distribution of DP preference reward models and synthesizing DP preference data using public prompts." By leveraging the geometric structure of Bradley-Terry linear rewards, DP-PCA, and DP-KMeans clustering to capture user preference heterogeneity, it achieves a 56.5% GPT-4o win-rate on Anthropic-HH at $\varepsilon=2$, outperforming both non-private fine-tuning (55.95%) and DP-FT (37.0%).

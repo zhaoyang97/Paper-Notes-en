@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: b1671c00639b81e3
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # From Isolation to Entanglement: When Do Interpretability Methods Identify and Disentangle Known Concepts?
 
@@ -16,7 +20,8 @@ content_hash: b1671c00639b81e3
 **arXiv**: [2512.15134](https://arxiv.org/abs/2512.15134)  
 **Code**: TBD  
 **Area**: TBD  
-**Keywords**: TBD
+**Keywords**: TBD  
+**Web**: [https://en.papernotes.org/ACL2026/](https://en.papernotes.org/ACL2026/)  
 
 ## TL;DR
 To be added after in-depth reading.

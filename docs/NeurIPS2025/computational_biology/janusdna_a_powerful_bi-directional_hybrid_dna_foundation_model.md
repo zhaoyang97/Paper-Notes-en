@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b26e4b3a0b383b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/janusdna_a_powerful_bi-directional_hybrid_dna_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/janusdna_a_powerful_bi-directional_hybrid_dna_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # JanusDNA: A Powerful Bi-directional Hybrid DNA Foundation Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17257](https://arxiv.org/abs/2505.17257)  
 **Code**: [GitHub](https://github.com/Qihao-Duan/JanusDNA)  
 **Area**: Medical Imaging
-**Keywords**: DNA foundation model, bidirectional modeling, Mamba-Attention, Mixture-of-Experts, genomics
+**Keywords**: DNA foundation model, bidirectional modeling, Mamba-Attention, Mixture-of-Experts, genomics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/janusdna_a_powerful_bi-directional_hybrid_dna_foundation_model/](https://en.papernotes.org/NeurIPS2025/computational_biology/janusdna_a_powerful_bi-directional_hybrid_dna_foundation_model/)  
 
 ## TL;DR
 

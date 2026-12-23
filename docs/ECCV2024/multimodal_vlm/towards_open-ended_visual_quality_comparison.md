@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caa420ca39fddf9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Open-ended Visual Quality Comparison
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.16641](https://arxiv.org/abs/2402.16641)  
 **Code**: [https://huggingface.co/q-future/co-instruct](https://huggingface.co/q-future/co-instruct)  
 **Area**: Multimodal VLMs  
-**Keywords**: Image Quality Assessment, Multi-image Comparison, Large Multimodal Models, Instruction Tuning, Visual Quality
+**Keywords**: Image Quality Assessment, Multi-image Comparison, Large Multimodal Models, Instruction Tuning, Visual Quality  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/)  
 
 ## TL;DR
 

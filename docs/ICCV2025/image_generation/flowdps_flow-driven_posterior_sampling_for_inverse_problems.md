@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af90392b5d8f77ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowDPS: Flow-Driven Posterior Sampling for Inverse Problems
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08136](https://arxiv.org/abs/2503.08136)  
 **Code**: [GitHub](https://github.com/FlowDPS-Inverse/FlowDPS)  
 **Area**: Diffusion Models / Inverse Problem Solving
-**Keywords**: Flow Matching, Posterior Sampling, Inverse Problems, Tweedie Formula, Stable Diffusion 3.0
+**Keywords**: Flow Matching, Posterior Sampling, Inverse Problems, Tweedie Formula, Stable Diffusion 3.0  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/](https://en.papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/)  
 
 ## TL;DR
 FlowDPS derives a Tweedie formula for flow models to decompose the Flow ODE into a clean image estimation component and a noise estimation component. Likelihood gradients are injected into the clean image component while stochastic noise is introduced into the noise component, enabling principled posterior sampling for inverse problems under the flow matching framework. FlowDPS surpasses all prior methods on four linear inverse problems using SD3.0.

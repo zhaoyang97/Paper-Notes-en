@@ -16,6 +16,9 @@ tags:
 - inference-time scaling
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Your Reasoning Models Reasoning or Guessing? A Mechanistic Analysis of Hierarchical Reasoning Models
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=GL0HgZuYCW](https://openreview.net/forum?id=GL0HgZuYCW)  
 **Code**: [https://github.com/renrua52/hrm-mechanistic-analysis](https://github.com/renrua52/hrm-mechanistic-analysis)  
 **Area**: Reasoning  
-**Keywords**: latent-space reasoning, mechanistic interpretability, fixed point property, spurious attractors, inference-time scaling
+**Keywords**: latent-space reasoning, mechanistic interpretability, fixed point property, spurious attractors, inference-time scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/)  
 
 ## TL;DR
 Through a mechanistic analysis of latent-space trajectories in Hierarchical Reasoning Models (HRM), this paper reveals that HRM operates by "guessing" fixed points rather than continuous reasoning, and introduces data mixing, input perturbations, and model bootstrapping to elevate Sudoku-Extreme accuracy from 55.0% to 96.9%.

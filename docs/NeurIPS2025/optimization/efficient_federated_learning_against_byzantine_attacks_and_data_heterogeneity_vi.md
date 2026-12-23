@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ed51898dc667451
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/efficient_federated_learning_against_byzantine_attacks_and_data_heterogeneity_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/efficient_federated_learning_against_byzantine_attacks_and_data_heterogeneity_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Federated Learning against Byzantine Attacks and Data Heterogeneity via Aggregating Normalized Gradients
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2408.09539](https://arxiv.org/abs/2408.09539)  
 **Code**: Not provided  
 **Area**: Optimization
-**Keywords**: federated learning, Byzantine Robustness, Gradient Normalization, Non-IID Data, Non-Convex Optimization
+**Keywords**: federated learning, Byzantine Robustness, Gradient Normalization, Non-IID Data, Non-Convex Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/efficient_federated_learning_against_byzantine_attacks_and_data_heterogeneity_vi/](https://en.papernotes.org/NeurIPS2025/optimization/efficient_federated_learning_against_byzantine_attacks_and_data_heterogeneity_vi/)  
 
 ## TL;DR
 

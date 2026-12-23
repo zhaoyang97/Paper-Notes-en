@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 683418266bc78aed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # OAPT: Offset-Aware Partition Transformer for Double JPEG Artifacts Removal
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.11480](https://arxiv.org/abs/2408.11480)  
 **Code**: [https://github.com/QMoQ/OAPT.git](https://github.com/QMoQ/OAPT.git)  
 **Area**: Image Restoration  
-**Keywords**: JPEG artifact removal, Double JPEG compression, Transformer, Offset-aware, Pattern clustering
+**Keywords**: JPEG artifact removal, Double JPEG compression, Transformer, Offset-aware, Pattern clustering  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/](https://en.papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/)  
 
 ## TL;DR
 

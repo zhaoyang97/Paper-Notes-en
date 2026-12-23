@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2f67af2400031140
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/towards_self-supervised_foundation_models_for_critical_care_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/towards_self-supervised_foundation_models_for_critical_care_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Self-Supervised Foundation Models for Critical Care Time Series
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19885](https://arxiv.org/abs/2509.19885)  
 **Code**: [GitHub](https://github.com/Katja-Jagd/YAIB)  
 **Area**: Medical Imaging
-**Keywords**: Self-Supervised Learning, Foundation Models, Critical Care, Time Series, Transfer Learning
+**Keywords**: Self-Supervised Learning, Foundation Models, Critical Care, Time Series, Transfer Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/towards_self-supervised_foundation_models_for_critical_care_time_series/](https://en.papernotes.org/NeurIPS2025/time_series/towards_self-supervised_foundation_models_for_critical_care_time_series/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 63599ede02ab1475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Language Models for Inference Time Objectives using Reinforcement Learning
 
 **Conference**: ICML2025  
@@ -25,7 +28,8 @@ content_hash: 63599ede02ab1475
 **Institutions**: Meta (FAIR)  
 **Code**: Not open-sourced  
 **Area**: Reinforcement Learning  
-**Keywords**: inference-time compute, pass@k, majority voting, policy gradient, leave-one-out, REINFORCE, inference-time objective optimization
+**Keywords**: inference-time compute, pass@k, majority voting, policy gradient, leave-one-out, REINFORCE, inference-time objective optimization  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/](https://en.papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/)  
 
 ## TL;DR
 

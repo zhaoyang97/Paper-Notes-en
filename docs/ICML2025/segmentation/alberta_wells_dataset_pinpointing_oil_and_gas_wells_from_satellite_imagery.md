@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb7ed66e4f522ced
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/alberta_wells_dataset_pinpointing_oil_and_gas_wells_from_satellite_imagery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/alberta_wells_dataset_pinpointing_oil_and_gas_wells_from_satellite_imagery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alberta Wells Dataset: Pinpointing Oil and Gas Wells from Satellite Imagery
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.09032](https://arxiv.org/abs/2410.09032)  
 **Code**: [GitHub](https://github.com/RolnickLab/Alberta_Wells_Dataset)  
 **Area**: Segmentation  
-**Keywords**: Remote sensing, oil and gas well detection, binary segmentation, object detection, satellite imagery
+**Keywords**: Remote sensing, oil and gas well detection, binary segmentation, object detection, satellite imagery  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/alberta_wells_dataset_pinpointing_oil_and_gas_wells_from_satellite_imagery/](https://en.papernotes.org/ICML2025/segmentation/alberta_wells_dataset_pinpointing_oil_and_gas_wells_from_satellite_imagery/)  
 
 ## TL;DR
 

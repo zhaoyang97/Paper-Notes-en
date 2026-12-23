@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: d98bcf0d5c27a6b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/localdygs_multi-view_global_dynamic_scene_modeling_via_adaptive_local_implicit_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/localdygs_multi-view_global_dynamic_scene_modeling_via_adaptive_local_implicit_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # LocalDyGS: Multi-view Global Dynamic Scene Modeling via Adaptive Local Implicit Feature Decoupling
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.02363](https://arxiv.org/abs/2507.02363)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, dynamic scene reconstruction, multi-view, local spatial modeling, static-dynamic decoupling, temporal Gaussians
+**Keywords**: 3D Gaussian Splatting, dynamic scene reconstruction, multi-view, local spatial modeling, static-dynamic decoupling, temporal Gaussians  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/localdygs_multi-view_global_dynamic_scene_modeling_via_adaptive_local_implicit_f/](https://en.papernotes.org/ICCV2025/3d_reconstruction/localdygs_multi-view_global_dynamic_scene_modeling_via_adaptive_local_implicit_f/)  
 
 ## TL;DR
 

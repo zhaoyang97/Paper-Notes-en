@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d516acb904076fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/perturb-and-revise_flexible_3d_editing_with_generative_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/perturb-and-revise_flexible_3d_editing_with_generative_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perturb-and-Revise: Flexible 3D Editing with Generative Trajectories
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.05279](https://arxiv.org/abs/2412.05279)  
 **Code**: [https://susunghong.github.io/Perturb-and-Revise](https://susunghong.github.io/Perturb-and-Revise)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Editing, NeRF Editing, Score Distillation, Parameter Perturbation, Multi-view Consistency
+**Keywords**: 3D Editing, NeRF Editing, Score Distillation, Parameter Perturbation, Multi-view Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/perturb-and-revise_flexible_3d_editing_with_generative_trajectories/](https://en.papernotes.org/CVPR2025/3d_generation/perturb-and-revise_flexible_3d_editing_with_generative_trajectories/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ca579b1157c24f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Lower Bound: Bridging Regret Minimization and Best Arm Identification in Lexicographic Bandits
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.05802](https://arxiv.org/abs/2511.05802)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Multi-objective bandits, lexicographic preference, regret minimization, best arm identification, elimination algorithm
+**Keywords**: Multi-objective bandits, lexicographic preference, regret minimization, best arm identification, elimination algorithm  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/](https://en.papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/)  
 
 ## TL;DR
 

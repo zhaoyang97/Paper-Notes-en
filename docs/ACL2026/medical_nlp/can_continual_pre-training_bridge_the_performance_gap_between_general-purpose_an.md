@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5419029aefea94e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/can_continual_pre-training_bridge_the_performance_gap_between_general-purpose_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/can_continual_pre-training_bridge_the_performance_gap_between_general-purpose_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Continual Pre-training Bridge the Performance Gap between General-purpose and Specialized Language Models in the Medical Domain?
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19394](https://arxiv.org/abs/2604.19394)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: Continual Pre-training, Domain Adaptation, German Medical LLM, Model Merging, Data Filtering
+**Keywords**: Continual Pre-training, Domain Adaptation, German Medical LLM, Model Merging, Data Filtering  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/can_continual_pre-training_bridge_the_performance_gap_between_general-purpose_an/](https://en.papernotes.org/ACL2026/medical_nlp/can_continual_pre-training_bridge_the_performance_gap_between_general-purpose_an/)  
 
 ## TL;DR
 

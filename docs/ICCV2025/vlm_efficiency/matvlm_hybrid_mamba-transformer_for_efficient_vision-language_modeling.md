@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 8289c86bf07b1997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaTVLM: Hybrid Mamba-Transformer for Efficient Vision-Language Modeling
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 8289c86bf07b1997
 - **Code**: [https://github.com/hustvl/MaTVLM](https://github.com/hustvl/MaTVLM)
 - **Area**: Multimodal VLM
 - **Keywords**: Mamba-Transformer hybrid architecture, knowledge distillation, efficient VLM, linear complexity, inference acceleration
+- **Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling/](https://en.papernotes.org/ICCV2025/vlm_efficiency/matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling/)
 
 ## TL;DR
 

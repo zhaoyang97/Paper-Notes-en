@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 416a6e082d3e46a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/sproutbench_a_benchmark_for_safe_and_ethical_large_language_models_for_youth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/sproutbench_a_benchmark_for_safe_and_ethical_large_language_models_for_youth/) for clean math rendering, diagrams, and cross-venue search.
+
 # SproutBench: A Benchmark for Safe and Ethical Large Language Models for Youth
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.11009](https://arxiv.org/abs/2508.11009)  
 **Code**: None  
 **Area**: AI Safety
-**Keywords**: LLM safety evaluation, child AI safety, developmental psychology, age-stratified benchmark, youth protection
+**Keywords**: LLM safety evaluation, child AI safety, developmental psychology, age-stratified benchmark, youth protection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/sproutbench_a_benchmark_for_safe_and_ethical_large_language_models_for_youth/](https://en.papernotes.org/AAAI2026/llm_safety/sproutbench_a_benchmark_for_safe_and_ethical_large_language_models_for_youth/)  
 
 ## TL;DR
 

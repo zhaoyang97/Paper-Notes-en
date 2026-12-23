@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77f4c21c84ecd06a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sounding that Object: Interactive Object-Aware Image to Audio Generation
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.04214](https://arxiv.org/abs/2506.04214)  
 **Code**: [Project Page](https://tinglok.netlify.app/files/avobject/)  
 **Area**: Segmentation/Multimodal  
-**Keywords**: Object-aware audio generation, conditional latent diffusion model, segmentation mask, visual-audio learning, object-centric learning
+**Keywords**: Object-aware audio generation, conditional latent diffusion model, segmentation mask, visual-audio learning, object-centric learning  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/](https://en.papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/)  
 
 ## TL;DR
 

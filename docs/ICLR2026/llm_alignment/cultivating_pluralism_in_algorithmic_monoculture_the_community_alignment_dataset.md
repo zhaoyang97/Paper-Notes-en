@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8fdaf7d8d386953
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cultivating Pluralism In Algorithmic Monoculture: The Community Alignment Dataset
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4NtoAVqfhA](https://openreview.net/forum?id=4NtoAVqfhA)  
 **Code**: [facebook/community-alignment-dataset](https://huggingface.co/datasets/facebook/community-alignment-dataset)  
 **Area**: Alignment RLHF / Preference Datasets / Pluralistic Alignment  
-**Keywords**: Algorithmic Monoculture, Pluralistic Alignment, Negative Correlation Sampling, Preference Datasets, Global Values
+**Keywords**: Algorithmic Monoculture, Pluralistic Alignment, Negative Correlation Sampling, Preference Datasets, Global Values  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/](https://en.papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/)  
 
 ## TL;DR
 Based on representative human surveys of 15,000 individuals across 5 countries, the authors demonstrate that 21 SOTA LLM responses align with only 41% of human preferences ("algorithmic monoculture"). Existing preference datasets fail to learn this diversity because candidate responses are too homogeneous. To address this, "Negative Correlation (NC) sampling" is proposed—using a single prompt to generate four **deliberately divergent** responses at once. This significantly improves the ability of alignment methods to learn heterogeneous preferences. Consequently, the authors open-source Community Alignment, the largest and most representative multilingual multi-turn preference dataset to date (233,319 comparisons).

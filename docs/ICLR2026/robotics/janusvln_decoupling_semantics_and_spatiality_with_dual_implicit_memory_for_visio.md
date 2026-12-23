@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2059bcc69e28e556
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/janusvln_decoupling_semantics_and_spatiality_with_dual_implicit_memory_for_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/janusvln_decoupling_semantics_and_spatiality_with_dual_implicit_memory_for_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 2059bcc69e28e556
 **Code**: [Project Homepage](https://miv-xjtu.github.io/JanusVLN.github.io/)  
 **Area**: Robotics  
 **Keywords**: Vision-Language Navigation, Dual Implicit Memory, Spatial-Geometric Encoding, KV Cache, Embodied AI  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/janusvln_decoupling_semantics_and_spatiality_with_dual_implicit_memory_for_visio/](https://en.papernotes.org/ICLR2026/robotics/janusvln_decoupling_semantics_and_spatiality_with_dual_implicit_memory_for_visio/)  
 
 ## TL;DR
 Inspired by the human brain's left-hemisphere semantic understanding and right-hemisphere spatial cognition, this paper proposes JanusVLN—the first dual implicit neural memory framework designed for VLN. It models spatial-geometric and visual-semantic memories as fixed-size KV Caches, achieving efficient spatial reasoning using only RGB video and reaching SOTA performance on the VLN-CE benchmark.

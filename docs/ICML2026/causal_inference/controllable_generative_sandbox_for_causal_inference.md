@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68bb93d35e7a6ae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/controllable_generative_sandbox_for_causal_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/controllable_generative_sandbox_for_causal_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Generative Sandbox for Causal Inference
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.03587](https://arxiv.org/abs/2603.03587)  
 **Code**: https://github.com/zhangqiecho/causalmix  
 **Area**: Causal Inference / Medical Statistics; Generative Models for Methodology Validation; Synthetic Data Benchmark  
-**Keywords**: CausalMix, conditional VAE, Bayesian GMM prior, overlap regularizer, CATE benchmarking
+**Keywords**: CausalMix, conditional VAE, Bayesian GMM prior, overlap regularizer, CATE benchmarking  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/controllable_generative_sandbox_for_causal_inference/](https://en.papernotes.org/ICML2026/causal_inference/controllable_generative_sandbox_for_causal_inference/)  
 
 ## TL;DR
 This paper proposes CausalMix, a variational generative framework that jointly optimizes a type-specific multi-head decoder and a Bayesian Gaussian Mixture Model (GMM) latent prior with three independently adjustable causal "knobs" (overlap $\alpha(X)$, CATE function $\tau(X)$, and unobserved confounding $\kappa(X,T)$). While maintaining the fidelity of real-world data distributions, CausalMix allows users to design counterfactual benchmarks. Validated on real metastatic castration-resistant prostate cancer (mCRPC) patient records, CausalMix high-fidelity reproduces mixed-type tables and stably injects overlap, confounding, and heterogeneous effects as needed for controllable stress-testing of CATE estimators.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5eb094fb1aca303a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-supervised Co-salient Object Detection via Feature Correspondences at Multiple Scales
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11107](https://arxiv.org/abs/2403.11107)  
 **Code**: [https://github.com/sourachakra/SCoSPARC](https://github.com/sourachakra/SCoSPARC)  
 **Area**: Image Segmentation  
-**Keywords**: Co-salient Object Detection, Self-supervised, Feature Correspondence, Vision Transformer, Adaptive Thresholding
+**Keywords**: Co-salient Object Detection, Self-supervised, Feature Correspondence, Vision Transformer, Adaptive Thresholding  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/](https://en.papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fa984e67107244d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextualized Visual Personalization in Vision-Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2602.03454](https://arxiv.org/abs/2602.03454)  
 **Code**: https://oyt9306.github.io/covip.github.io/ (Project Page)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Personalization, Personalized Captioning, Reinforcement Learning Post-training, Contextual Memory, Multimodal Dialogue
+**Keywords**: Visual Personalization, Personalized Captioning, Reinforcement Learning Post-training, Contextual Memory, Multimodal Dialogue  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/](https://en.papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/)  
 
 ## TL;DR
 CoViP converges the open-ended task of "visual personalization based on user history" into a shared underlying process of "personalized image captioning." By employing RL post-training with verifiable rewards and inference-time Caption-Augmented Generation (CAG), it enables VLMs to "generate human-like grounded descriptions" within interleaved vision-language contexts, complemented by an MCQA diagnostic benchmark designed to exclude textual shortcuts.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0ab79171d228e8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/understanding_dynamic_scenes_in_ego_centric_4d_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/understanding_dynamic_scenes_in_ego_centric_4d_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Dynamic Scenes in Egocentric 4D Point Clouds
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.07251](https://arxiv.org/abs/2508.07251)  
 **Code**: N/A  
 **Area**: Autonomous Driving / 4D Scene Understanding
-**Keywords**: Egocentric View, 4D Point Clouds, Spatiotemporal Reasoning, Dynamic Scene QA, Chain-of-Thought
+**Keywords**: Egocentric View, 4D Point Clouds, Spatiotemporal Reasoning, Dynamic Scene QA, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/understanding_dynamic_scenes_in_ego_centric_4d_point_clouds/](https://en.papernotes.org/AAAI2026/autonomous_driving/understanding_dynamic_scenes_in_ego_centric_4d_point_clouds/)  
 
 ## TL;DR
 

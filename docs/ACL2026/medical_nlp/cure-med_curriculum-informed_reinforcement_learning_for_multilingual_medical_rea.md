@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e7a2f0e14670426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # CURE-Med: Curriculum-Informed Reinforcement Learning for Multilingual Medical Reasoning
 
 **Conference**: ACL 2026 Oral  
 **arXiv**: [2601.13262](https://arxiv.org/abs/2601.13262)  
 **Code**: cure_med (Paper link provided, repository address not explicitly in cache)  
 **Area**: Medical NLP / Multilingual LLM / Reinforcement Learning  
-**Keywords**: Multilingual Medical Reasoning, GRPO, Curriculum Learning, Code-switching SFT, Low-resource Languages
+**Keywords**: Multilingual Medical Reasoning, GRPO, Curriculum Learning, Code-switching SFT, Low-resource Languages  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/](https://en.papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/)  
 
 ## TL;DR
 The authors construct CureMed-Bench, a medical reasoning dataset covering 13 languages (including low-resource languages like Amharic, Yoruba, and Swahili) with 15,774 open-ended questions. They propose Cure-Med: a two-stage "code-switching aware SFT + curriculum GRPO" framework that jointly optimizes reasoning correctness and language consistency. At 7B, it achieves a language consistency/logical accuracy of 85.21% / 54.35%, and at 32B, it reaches 94.96% / 70.04%.

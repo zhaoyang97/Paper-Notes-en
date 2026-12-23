@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2c575e40c1e49b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/nerve_nonlinear_eigenspectrum_dynamics_in_llm_feed-forward_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/nerve_nonlinear_eigenspectrum_dynamics_in_llm_feed-forward_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # NerVE: Nonlinear Eigenspectrum Dynamics in LLM Feed-Forward Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.06922](https://arxiv.org/abs/2603.06922)  
 **Code**: [Project Homepage](https://nerve-eigenspectrum.github.io/)  
 **Area**: Model Compression / FFN Analysis  
-**Keywords**: FFN analysis, Eigenspectrum Dynamics, Variance Reinjection, Optimizer Geometry, Spectral Diagnostics
+**Keywords**: FFN analysis, Eigenspectrum Dynamics, Variance Reinjection, Optimizer Geometry, Spectral Diagnostics  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/nerve_nonlinear_eigenspectrum_dynamics_in_llm_feed-forward_networks/](https://en.papernotes.org/ICLR2026/model_compression/nerve_nonlinear_eigenspectrum_dynamics_in_llm_feed-forward_networks/)  
 
 ## TL;DR
 

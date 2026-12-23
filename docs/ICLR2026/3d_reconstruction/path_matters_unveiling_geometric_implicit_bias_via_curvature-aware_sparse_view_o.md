@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b281fd95124eebc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Path Matters: Unveiling Geometric Implicit Bias via Curvature-Aware Sparse View Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=egE7czf8qg](https://openreview.net/forum?id=egE7czf8qg)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse view reconstruction, 3D Gaussian Splatting, Camera trajectory optimization, Curvature coverage, Implicit bias
+**Keywords**: Sparse view reconstruction, 3D Gaussian Splatting, Camera trajectory optimization, Curvature coverage, Implicit bias  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/](https://en.papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/)  
 
 ## TL;DR
 This paper reveals two types of geometric implicit biases in 3DGS under sparse views—stronger supervision requirements for high-curvature regions and sensitivity to the smoothness of input view trajectories. Accordingly, it proposes a "Curvature-aware Camera Trajectory Optimization + Synthetic View Generation" framework. This approach ensures that pseudo-label views cover more surface details while maintaining smoothness, pushing rendering quality and geometric accuracy to SOTA on datasets such as DTU, Mip-NeRF 360, and Tanks & Temples.

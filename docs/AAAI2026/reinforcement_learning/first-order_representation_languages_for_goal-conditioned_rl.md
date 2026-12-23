@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ea5dfb58e45805d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/first-order_representation_languages_for_goal-conditioned_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/first-order_representation_languages_for_goal-conditioned_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # First-Order Representation Languages for Goal-Conditioned RL
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.19355](https://arxiv.org/abs/2512.19355)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Goal-conditioned reinforcement learning, first-order representation languages, Hindsight Experience Replay, generalized planning, curriculum learning
+**Keywords**: Goal-conditioned reinforcement learning, first-order representation languages, Hindsight Experience Replay, generalized planning, curriculum learning  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/first-order_representation_languages_for_goal-conditioned_rl/](https://en.papernotes.org/AAAI2026/reinforcement_learning/first-order_representation_languages_for_goal-conditioned_rl/)  
 
 ## TL;DR
 

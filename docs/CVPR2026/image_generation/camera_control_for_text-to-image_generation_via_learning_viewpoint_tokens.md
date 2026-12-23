@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2c9baf2d491aae9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Camera Control for Text-to-Image Generation via Learning Viewpoint Tokens
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2c9baf2d491aae9b
 **Code**: [Project Page](https://randdl.github.io/viewtoken_control/)  
 **Area**: Image Generation / Controllable Generation / Text-to-Image  
 **Keywords**: Camera viewpoint control, Viewpoint token, Text-to-image, Geometric decoupling, Dataset design  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/](https://en.papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/)  
 
 ## TL;DR
 This paper adds a lightweight MLP to encode 5D camera parameters into a viewpoint token for text-to-image models. This token is concatenated with text tokens for joint fine-tuning. Combined with a two-stage dataset consisting of "3D renders (geometric supervision) + photorealism-enhanced images (appearance diversity)," the method enables fine-grained camera control over azimuth, elevation, radius, pitch, and yaw, while generalizing to unseen object categories.

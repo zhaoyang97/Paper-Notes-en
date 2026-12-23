@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b24ea1a8377d929
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/same_attention_different_truths_put_logit-lens_over_visual_attention_to_detect_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/same_attention_different_truths_put_logit-lens_over_visual_attention_to_detect_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Same Attention, Different Truths: Put Logit-Lens over Visual Attention to Detect and Mitigate LVLM Object Hallucination
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2b24ea1a8377d929
 **Code**: https://github.com/wzczc/SADT  
 **Area**: Multimodal VLM  
 **Keywords**: Object Hallucination, LVLM, Logit Lens, Attention Analysis, Training-free Decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/same_attention_different_truths_put_logit-lens_over_visual_attention_to_detect_a/](https://en.papernotes.org/CVPR2026/hallucination/same_attention_different_truths_put_logit-lens_over_visual_attention_to_detect_a/)  
 
 ## TL;DR
 This paper revisits LVLM object hallucination using Logit-Lens and discovers that the "attention intensity" for real and hallucinated objects is nearly identical in mid-to-late layers. The key issue is not "how much" the model looks, but whether the high-attention regions decode into the target token. Based on this, hallucinations are categorized into "Visual Uncertainty" and "Contextual Prior." A training-free "Detect-and-Mitigate" framework (LLCC detection + HARM masking + VEED decoding enhancement) is proposed, achieving SOTA on multiple hallucination benchmarks.

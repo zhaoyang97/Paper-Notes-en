@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c4dd2a17a966a8bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/lipschitz_bandits_with_stochastic_delayed_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/lipschitz_bandits_with_stochastic_delayed_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lipschitz Bandits with Stochastic Delayed Feedback
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00309](https://arxiv.org/abs/2510.00309)  
 **Code**: None  
 **Area**: Online Learning / Bandit Algorithms  
-**Keywords**: Lipschitz bandit, delayed feedback, zooming algorithm, phased pruning, regret lower bounds, quantiles
+**Keywords**: Lipschitz bandit, delayed feedback, zooming algorithm, phased pruning, regret lower bounds, quantiles  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/lipschitz_bandits_with_stochastic_delayed_feedback/](https://en.papernotes.org/ICLR2026/learning_theory/lipschitz_bandits_with_stochastic_delayed_feedback/)  
 
 ## TL;DR
 

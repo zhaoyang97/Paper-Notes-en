@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 627f3cf0a7fc79ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Shaping for (Inference-Time) Alignment: A Stackelberg Game Perspective
 
 **Conference**: ICML2026  
 **arXiv**: [2602.02572](https://arxiv.org/abs/2602.02572)  
 **Code**: https://github.com/Haichuan23/Stackelberg-Reward-Shaping  
 **Area**: Alignment RLHF / Inference-time Alignment  
-**Keywords**: Inference-time Alignment, Reward Shaping, Stackelberg Game, Threshold Reward, KL Regularization
+**Keywords**: Inference-time Alignment, Reward Shaping, Stackelberg Game, Threshold Reward, KL Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/](https://en.papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/)  
 
 ## TL;DR
 The problem of "which reward model should be used to align LLMs" is modeled as a Stackelberg game. It is proved that the optimal reward is a **per-prompt threshold reward** (giving full score $B$ above the threshold and 0 below). This threshold is efficiently estimated using Monte Carlo sampling from the base model. Finally, the reward is softened via a sigmoid function and seamlessly integrated into inference-time alignment methods like CD/ARGS, increasing the average reward and GPT-4 Win-Tie rate against baselines to over 66% with almost zero additional overhead.

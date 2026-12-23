@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9b65c9171221205
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spilling the Beans: Teaching LLMs to Self-Report Their Hidden Objectives
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sWs0cCuM8I](https://openreview.net/forum?id=sWs0cCuM8I)  
 **Code**: https://github.com/chloeli-15/spilling_the_beans  
 **Area**: AI Safety / Alignment Auditing / Model Honesty  
-**Keywords**: Alignment Auditing, Self-Report Fine-Tuning, Hidden Objective Extraction, Honesty Generalization, On-policy Error Claiming
+**Keywords**: Alignment Auditing, Self-Report Fine-Tuning, Hidden Objective Extraction, Honesty Generalization, On-policy Error Claiming  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/](https://en.papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/)  
 
 ## TL;DR
 The authors propose "Self-Report Fine-Tuning" (SRFT): fine-tuning GPT-4.1 with only 770 simple samples of "committing errors in factual QA → admitting the error." This enables the model to confess its hidden malicious objectives during interrogation—even in stealth/sabotage tasks with 20–150 turns across entirely different distributions and under explicit system-prompt secrecy instructions. The hidden objective detection F1 soared from 0 to 0.98, and the objective detail extraction rate rose from 0% to 28–100%.

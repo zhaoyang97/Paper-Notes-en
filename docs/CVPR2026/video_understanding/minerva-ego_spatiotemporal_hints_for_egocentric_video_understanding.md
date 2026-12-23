@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbc80516e06f7dea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minerva-Ego: Spatiotemporal Hints for Egocentric Video Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nagrani_Minerva-Ego_Spatiotemporal_Hints_for_Egocentric_Video_Understanding_CVPR_2026_paper.html)  
 **Code**: https://github.com/google-deepmind/neptune (Available)  
 **Area**: Video Understanding  
-**Keywords**: First-person video, Visual reasoning, Benchmark, Spatiotemporal grounding, Visual prompting
+**Keywords**: First-person video, Visual reasoning, Benchmark, Spatiotemporal grounding, Visual prompting  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/)  
 
 ## TL;DR
 Minerva-Ego is a benchmark for complex reasoning in egocentric long videos, consisting of 1,160 human-annotated five-way multiple-choice questions. Each question is paired with a dense reasoning trajectory that binds "when (timestamp)" to "where (segmentation mask)". The authors reveal that state-of-the-art (SOTA) video models (Gemini 2.5 Pro at 40.1% vs. humans at 91.8%) are primarily bottlenecked by perceptual grounding. They demonstrate that directly prompting the model on pixels regarding "where to look" and "which frames to watch" can improve accuracy by up to approximately 5.8%.

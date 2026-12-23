@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 869acfed9764b662
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guiding a Diffusion Transformer with the Internal Dynamics of Itself
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.24176](https://arxiv.org/abs/2512.24176)  
 **Code**: [https://github.com/xy-chou/Internal-Guidance](https://github.com/xy-chou/Internal-Guidance) (Project Page)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Internal Guidance, intermediate layer supervision, Diffusion Transformer, sampling guidance, training acceleration
+**Keywords**: Internal Guidance, intermediate layer supervision, Diffusion Transformer, sampling guidance, training acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/](https://en.papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/)  
 
 ## TL;DR
 This paper proposes Internal Guidance (IG), which adds auxiliary supervision losses to the intermediate layers of a Diffusion Transformer to produce weaker generative outputs. During sampling, it extrapolates the difference between intermediate and deep layer outputs to achieve guidance effects similar to Autoguidance without extra sampling steps or external model training. On ImageNet 256×256, it pushes the FID of LightningDiT-XL/1 to 1.34 (w/o CFG) and 1.19 (+CFG), reaching the current SOTA.

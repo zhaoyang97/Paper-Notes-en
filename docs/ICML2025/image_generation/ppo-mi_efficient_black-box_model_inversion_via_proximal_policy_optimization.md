@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 958334cf7593305f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/ppo-mi_efficient_black-box_model_inversion_via_proximal_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/ppo-mi_efficient_black-box_model_inversion_via_proximal_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # PPO-MI: Efficient Black-Box Model Inversion via Proximal Policy Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.14370](https://arxiv.org/abs/2502.14370)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Model Inversion Attack, Black-Box Attack, Reinforcement Learning, PPO, Privacy and Security
+**Keywords**: Model Inversion Attack, Black-Box Attack, Reinforcement Learning, PPO, Privacy and Security  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/ppo-mi_efficient_black-box_model_inversion_via_proximal_policy_optimization/](https://en.papernotes.org/ICML2025/image_generation/ppo-mi_efficient_black-box_model_inversion_via_proximal_policy_optimization/)  
 
 ## TL;DR
 Formulating black-box model inversion attack as an MDP, PPO-MI uses PPO reinforcement learning to navigate and search the latent space of a generative model. Relying solely on the target model's prediction probabilities, it reconstructs training samples efficiently, achieving state-of-the-art attack success rates with fewer queries and less class data.

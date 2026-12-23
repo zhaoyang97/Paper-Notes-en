@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95a2c8c4b92a863f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCHM: Depth-Consistent Human Modeling for Multiview Detection
 
 **Conference**: ICCV 2025  
 **arXiv**: [2507.14505](https://arxiv.org/abs/2507.14505)  
 **Code**: [Project Page](https://github.com/)  
 **Area**: Autonomous Driving  
-**Keywords**: multiview pedestrian detection, depth consistency, Gaussian splatting, monocular depth estimation, label-free method
+**Keywords**: multiview pedestrian detection, depth consistency, Gaussian splatting, monocular depth estimation, label-free method  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/](https://en.papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/)  
 
 ## TL;DR
 This paper proposes DCHM, a depth-consistent human modeling framework that requires no 3D annotations. It generates pseudo depth labels via superpixel-level Gaussian splatting to fine-tune a monocular depth estimation network, and combines multiview label matching to achieve high-accuracy pedestrian detection under sparse-view and heavily occluded scenarios. DCHM achieves 84.2% MODA on Wildtrack and improves MODP by 31.2% over UMPD.

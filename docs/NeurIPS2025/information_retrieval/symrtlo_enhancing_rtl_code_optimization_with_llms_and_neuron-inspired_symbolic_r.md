@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26c8895c20274da2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/symrtlo_enhancing_rtl_code_optimization_with_llms_and_neuron-inspired_symbolic_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/symrtlo_enhancing_rtl_code_optimization_with_llms_and_neuron-inspired_symbolic_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # SymRTLO: Enhancing RTL Code Optimization with LLMs and Neuron-Inspired Symbolic Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.10369](https://arxiv.org/abs/2504.10369)  
 **Code**: Not available  
 **Area**: Information Retrieval
-**Keywords**: RTL code optimization, neurosymbolic reasoning, LLM, finite state machine, hardware design automation
+**Keywords**: RTL code optimization, neurosymbolic reasoning, LLM, finite state machine, hardware design automation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/symrtlo_enhancing_rtl_code_optimization_with_llms_and_neuron-inspired_symbolic_r/](https://en.papernotes.org/NeurIPS2025/information_retrieval/symrtlo_enhancing_rtl_code_optimization_with_llms_and_neuron-inspired_symbolic_r/)  
 
 ## TL;DR
 

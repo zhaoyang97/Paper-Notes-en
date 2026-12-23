@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8eae1586539481c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/streaming_video_crime_anticipation_with_spatio-temporal_causal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/streaming_video_crime_anticipation_with_spatio-temporal_causal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Video Crime Anticipation with Spatio-Temporal Causal Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Streaming_Video_Crime_Anticipation_with_Spatio-Temporal_Causal_Reasoning_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Crime anticipation, streaming video understanding, spatio-temporal causality, hypergraph, Vision-Language Model
+**Keywords**: Crime anticipation, streaming video understanding, spatio-temporal causality, hypergraph, Vision-Language Model  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/streaming_video_crime_anticipation_with_spatio-temporal_causal_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/streaming_video_crime_anticipation_with_spatio-temporal_causal_reasoning/)  
 
 ## TL;DR
 To address the issue where "existing surveillance systems only provide post-event/mid-event alerts and cannot anticipate crimes before they occur," this paper makes two contributions: constructing the STCRC dataset with spatio-temporal causal annotations (73K samples, 5 progressive causal reasoning tasks) and designing a streaming co-processor STCH that converts implicit entity dynamics into explicit causal hypergraphs for VLMs. This achieves a 70.7% relative improvement in crime classification, a 10.1% improvement in detection, and a 3.7% reduction in time prediction error.

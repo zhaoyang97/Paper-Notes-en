@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7b90ffe9e75a962
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doc-PP: Document Policy Preservation Benchmark for Large Vision-Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.03926](https://arxiv.org/abs/2601.03926)  
 **Code**: [Project Page](https://hwanchang00.github.io/docpp_project_page)  
 **Area**: Multimodal VLM / Document Security  
-**Keywords**: Document QA, Information Leakage, Policy Preservation, Multimodal Reasoning, Safety Alignment
+**Keywords**: Document QA, Information Leakage, Policy Preservation, Multimodal Reasoning, Safety Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/](https://en.papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/)  
 
 ## TL;DR
 

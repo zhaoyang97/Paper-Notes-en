@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45117a019d363c79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Physics-Based Full-Body Human Reaching and Grasping from Brief Walking References
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.07481](https://arxiv.org/abs/2503.07481)  
 **Code**: [https://liyitang22.github.io/phys-reach-grasp/](https://liyitang22.github.io/phys-reach-grasp/)  
 **Area**: Robotics  
-**Keywords**: Physical Simulation, Full-Body Grasping, Walking Transfer, Active Data Augmentation, Shallow Feature Alignment
+**Keywords**: Physical Simulation, Full-Body Grasping, Walking Transfer, Active Data Augmentation, Shallow Feature Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/](https://en.papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/)  
 
 ## TL;DR
 By utilizing only approximately 30 seconds of walking MoCap data and combining transferable movement patterns from walking (shallow network feature alignment) with kinematic-method-generated grasping poses (active data augmentation strategy), this work achieves physically feasible and natural full-body human reach-and-grasp motion generation, achieving a 99.8% grasp success rate in simple scenarios.

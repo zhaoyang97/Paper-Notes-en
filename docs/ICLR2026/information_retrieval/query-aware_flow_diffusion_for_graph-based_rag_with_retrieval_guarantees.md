@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 948d6f40e837041e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n28wnc2QTc](https://openreview.net/forum?id=n28wnc2QTc)  
 **Code**: TBD (Project Page only)  
 **Area**: Information Retrieval / Graph Learning / Graph RAG  
-**Keywords**: Graph-based RAG, Flow Diffusion, Query-Aware Traversal, Subgraph Retrieval Guarantees, Text-to-SQL
+**Keywords**: Graph-based RAG, Flow Diffusion, Query-Aware Traversal, Subgraph Retrieval Guarantees, Text-to-SQL  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/](https://en.papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/)  
 
 ## TL;DR
 QAFD-RAG introduces "flow diffusion" into graph-based RAG by dynamically re-weighting edges based on query semantics. This ensures information flows only along paths aligned with the query, enabling the training-free extraction of compact, interpretable reasoning subgraphs. It provides the first statistical guarantee for "recalling relevant subgraphs with high probability" and consistently outperforms baselines like GraphRAG and LightRAG in QA and Text-to-SQL tasks.

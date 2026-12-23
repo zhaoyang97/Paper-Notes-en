@@ -16,12 +16,16 @@ tags:
 - Parameter Stability
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Avoiding Obfuscation with Prover-Estimator Debate
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2506.13609](https://arxiv.org/abs/2506.13609)  
 **Area**: LLM Alignment  
-**Keywords**: Scalable Oversight, AI Debate, Obfuscated Arguments Problem, Prover-Estimator Debate, Parameter Stability
+**Keywords**: Scalable Oversight, AI Debate, Obfuscated Arguments Problem, Prover-Estimator Debate, Parameter Stability  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/](https://en.papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/)  
 
 ## TL;DR
 To overcome the foundational vulnerability where dishonest debaters construct intractable subclaims to trigger the "obfuscated arguments problem" in recursive debate, this paper proposes an asymmetric Prover-Estimator Debate protocol equipped with a $\rho$-stability condition, theoretically proving that an honest debater can win in approximate Stackelberg equilibria without requiring computational superiority over dishonest opponents.

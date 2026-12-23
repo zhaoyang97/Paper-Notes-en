@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aecadec141c56eb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/mindpower_enabling_theoryofmind_reasoning_in_vlmba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/mindpower_enabling_theoryofmind_reasoning_in_vlmba/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindPower: Enabling Theory-of-Mind Reasoning in VLM-based Embodied Agents
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.23055](https://arxiv.org/abs/2511.23055)  
 **Code**: [zhangdaxia22.github.io/MindPower/](https://zhangdaxia22.github.io/MindPower/) (Benchmark)  
 **Area**: Multimodal VLM  
-**Keywords**: Theory of Mind, BDI Reasoning, Embodied Agent, Mind-Reward, GRPO
+**Keywords**: Theory of Mind, BDI Reasoning, Embodied Agent, Mind-Reward, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/mindpower_enabling_theoryofmind_reasoning_in_vlmba/](https://en.papernotes.org/CVPR2026/vlm_reasoning/mindpower_enabling_theoryofmind_reasoning_in_vlmba/)  
 
 ## TL;DR
 

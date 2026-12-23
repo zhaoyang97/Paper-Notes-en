@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4f3e04f7258fbbec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Potential of Diffusion Large Language Model in Controllable Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4f3e04f7258fbbec
 **Code**: See project page  
 **Area**: LLM (Other)  
 **Keywords**: Diffusion Large Language Model, Controllable Generation, Structured Output, Schema Scaffolding, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/](https://en.papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/)  
 
 ## TL;DR
 This paper proposes **Self-adaptive Schema Scaffolding (S3)**—a training-free method that injects a structure template (schema) as a "semi-denoised initial state" directly into the output context of a Diffusion Large Language Model (dLLM). Augmented with `null` placeholders for adaptive length, S3 allows dLLMs to stably generate valid structured outputs like JSON with fewer denoising steps. It improves structure compliance from the 30%–80% baseline range to over 99%, while maintaining a lower hallucination rate.

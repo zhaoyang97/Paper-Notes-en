@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df877cb78cd36301
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/looking_beyond_the_window_global-local_aligned_clip_for_training-free_open-vocab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/looking_beyond_the_window_global-local_aligned_clip_for_training-free_open-vocab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Looking Beyond the Window: Global-Local Aligned CLIP for Training-free Open-Vocabulary Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23030](https://arxiv.org/abs/2603.23030)  
 **Code**: [https://github.com/2btlFe/GLA-CLIP](https://github.com/2btlFe/GLA-CLIP)  
 **Area**: Segmentation / Multi-modal VLM  
-**Keywords**: Open-vocabulary semantic segmentation, CLIP, Sliding window, Training-free, Global-local alignment
+**Keywords**: Open-vocabulary semantic segmentation, CLIP, Sliding window, Training-free, Global-local alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/looking_beyond_the_window_global-local_aligned_clip_for_training-free_open-vocab/](https://en.papernotes.org/CVPR2026/segmentation/looking_beyond_the_window_global-local_aligned_clip_for_training-free_open-vocab/)  
 
 ## TL;DR
 

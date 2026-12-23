@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 1179653c5d4cc6b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 1179653c5d4cc6b2
 **OpenReview**: [https://openreview.net/forum?id=2RuXSrvuem](https://openreview.net/forum?id=2RuXSrvuem)  
 **Code**: [https://github.com/junsoo424/Integral-DeltaNet](https://github.com/junsoo424/Integral-DeltaNet)  
 **Area**: LLM Efficiency  
-**Keywords**: Linear Attention, DeltaNet, Dual-Timescale Memory, Adaptive Readout, Long-Context Modeling
+**Keywords**: Linear Attention, DeltaNet, Dual-Timescale Memory, Adaptive Readout, Long-Context Modeling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/](https://en.papernotes.org/ICLR2027/llm_efficiency/integral_deltanet_improved_linear_attention_with_adaptive_memory_integration/)  
 
 ## TL;DR
 Integral DeltaNet augments fast-updating delta-rule linear attention with a slower integral state that maintains a channel-wise weighted history of past delta states and combines both through an input-dependent readout, delivering consistent gains over KDA and GDN-2 in language modeling, long-context retrieval, and length extrapolation at 340M and 1.3B scales while retaining hardware-efficient chunkwise parallel training.

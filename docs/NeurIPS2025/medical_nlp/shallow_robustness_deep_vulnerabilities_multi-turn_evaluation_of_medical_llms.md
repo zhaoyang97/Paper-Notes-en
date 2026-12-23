@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 97edeacd0b15cd94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/shallow_robustness_deep_vulnerabilities_multi-turn_evaluation_of_medical_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/shallow_robustness_deep_vulnerabilities_multi-turn_evaluation_of_medical_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shallow Robustness, Deep Vulnerabilities: Multi-Turn Evaluation of Medical LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12255](https://arxiv.org/abs/2510.12255)  
 **Code**: [GitHub](https://github.com) / [HuggingFace](https://huggingface.co)  
 **Area**: Medical Imaging
-**Keywords**: Medical LLM, Multi-Turn Dialogue Robustness, Cognitive Bias, MedQA, Clinical Safety
+**Keywords**: Medical LLM, Multi-Turn Dialogue Robustness, Cognitive Bias, MedQA, Clinical Safety  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/shallow_robustness_deep_vulnerabilities_multi-turn_evaluation_of_medical_llms/](https://en.papernotes.org/NeurIPS2025/medical_nlp/shallow_robustness_deep_vulnerabilities_multi-turn_evaluation_of_medical_llms/)  
 
 ## TL;DR
 

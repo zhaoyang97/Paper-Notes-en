@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34b1eb0fb45a38fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Modular Memory is the Key to Continual Learning Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.01761](https://arxiv.org/abs/2603.01761)  
 **Code**: None (Position/Roadmap paper)  
 **Area**: Continual Learning Agent / Memory Architecture  
-**Keywords**: Continual Learning, Modular Memory, In-Context Learning, In-Weight Learning, Consolidation
+**Keywords**: Continual Learning, Modular Memory, In-Context Learning, In-Weight Learning, Consolidation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/](https://en.papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/)  
 
 ## TL;DR
 This is a position paper from the Dagstuhl Continual Learning workshop arguing that relying solely on In-Weight Learning (IWL) leads to catastrophic forgetting, while relying solely on In-Context Learning (ICL) causes computational explosion and rigid foundations. The missing piece for "continual learning agents" is a **modular memory** that integrates the fast adaptation of ICL with the slow consolidation of IWL (Core Model + Working Memory + Long-term Memory, plus sleep-like offline consolidation).

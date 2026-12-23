@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: df4c562d415d5e9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Exposure-Time Modeling for Realistic Atmospheric Turbulence Synthesis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: df4c562d415d5e9f
 **Code**: [Available](https://github.com/Jun-Wei-Zeng/ET-Turb)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Atmospheric Turbulence Synthesis, Exposure-Time Modeling, Modulation Transfer Function (MTF), Point Spread Function (PSF), Turbulence Image Restoration  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/](https://en.papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/)  
 
 ## TL;DR
 

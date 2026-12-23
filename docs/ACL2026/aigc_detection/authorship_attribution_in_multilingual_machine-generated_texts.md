@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7101d4d2fabb886f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/authorship_attribution_in_multilingual_machine-generated_texts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/authorship_attribution_in_multilingual_machine-generated_texts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Authorship Attribution in Multilingual Machine-Generated Texts
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.01656](https://arxiv.org/abs/2508.01656)  
 **Code**: To be confirmed  
 **Area**: AIGC Detection  
-**Keywords**: Machine-generated text detection, Authorship attribution, Multilingual, Cross-lingual transfer, MULTITuDE
+**Keywords**: Machine-generated text detection, Authorship attribution, Multilingual, Cross-lingual transfer, MULTITuDE  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/authorship_attribution_in_multilingual_machine-generated_texts/](https://en.papernotes.org/ACL2026/aigc_detection/authorship_attribution_in_multilingual_machine-generated_texts/)  
 
 ## TL;DR
 Existing research on machine-generated text authorship attribution (identifying which specific LLM or human produced a text) is almost entirely monolingual (primarily English). This paper is the first to formally define **Multilingual Authorship Attribution (ML-MGT)** and **Cross-Lingual Authorship Attribution (CL-MGT)**. Through a systematic evaluation of 18 languages $\times$ 8 generators (7 LLMs + human) using statistical methods, fine-tuned encoders, contrastive learning, and fine-tuned decoders, it finds that while fine-tuned/contrastive methods adapt well to multiple languages (best macro-F1 > 0.9), they **degrade severely when transferring across different language families or writing systems**, revealing the challenges of real-world multilingual scenarios.

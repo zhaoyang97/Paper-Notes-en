@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 7a36cb76bd2202f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/quantvla_scale-calibrated_post-training_quantization_for_vision-language-action_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/quantvla_scale-calibrated_post-training_quantization_for_vision-language-action_/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuantVLA: Scale-Calibrated Post-Training Quantization for Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20309](https://arxiv.org/abs/2602.20309)  
 **Code**: None  
 **Area**: Robotics  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/quantvla_scale-calibrated_post-training_quantization_for_vision-language-action_/](https://en.papernotes.org/CVPR2026/robotics/quantvla_scale-calibrated_post-training_quantization_for_vision-language-action_/)  
 
 ## TL;DR
 

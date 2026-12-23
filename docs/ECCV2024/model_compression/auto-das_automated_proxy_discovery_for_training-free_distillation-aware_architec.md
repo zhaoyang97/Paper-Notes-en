@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 13973406363a13b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-DAS: Automated Proxy Discovery for Training-free Distillation-aware Architecture Search
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/lliai/Auto-DAS](https://github.com/lliai/Auto-DAS)  
 **Area**: Model Compression / Neural Architecture Search  
-**Keywords**: Knowledge Distillation, Architecture Search, Training-free Proxy, Evolutionary Algorithms, Automated Proxy Discovery
+**Keywords**: Knowledge Distillation, Architecture Search, Training-free Proxy, Evolutionary Algorithms, Automated Proxy Discovery  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/](https://en.papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2564035e9fd1e273
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composer: A Search Framework for Hybrid Neural Architecture Design
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=m00gjQfpCc](https://openreview.net/forum?id=m00gjQfpCc)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Neural Architecture Search  
-**Keywords**: Hybrid Architecture, Neural Architecture Search, Computational Primitive Interleaving, Small-scale Search Extrapolation, Bayesian Optimization
+**Keywords**: Hybrid Architecture, Neural Architecture Search, Computational Primitive Interleaving, Small-scale Search Extrapolation, Bayesian Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/](https://en.papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/)  
 
 ## TL;DR
 Composer transforms the manual design process of "how to interleave computational primitives like Attention and MLP into superior LLMs" into an automated search framework. By employing Bayesian optimization on million-parameter small models to discover optimal interleaving patterns and extrapolating them ~1000× to 3B/8B scales, the resulting Composite architectures consistently outperform Llama 3.2 across the 350M–8B range. This achieves an average downstream accuracy gain of 2–2.1% while providing 1.25× training throughput and a 1.69× reduction in KV cache size.

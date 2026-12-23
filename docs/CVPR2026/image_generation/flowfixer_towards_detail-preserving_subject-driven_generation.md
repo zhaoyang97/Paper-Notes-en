@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c23de7e6333f6c08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowFixer: Towards Detail-Preserving Subject-Driven Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jun_FlowFixer_Towards_Detail-Preserving_Subject-Driven_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Subject-Driven Generation  
-**Keywords**: Subject-Driven Generation, Detail Fidelity, Self-Supervised Pseudo-Pairs, One-Step Denoising, Keypoint Matching Evaluation
+**Keywords**: Subject-Driven Generation, Detail Fidelity, Self-Supervised Pseudo-Pairs, One-Step Denoising, Keypoint Matching Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/](https://en.papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/)  
 
 ## TL;DR
 FlowFixer is a model-agnostic, prompt-free refiner. It does not re-generate the scene; instead, it takes images from any Subject-Driven Generation (SDG) model as input alongside the original subject image as a reference. Using a pure image-to-image dual-stream diffusion process, it restores high-frequency details such as lost logos, text, and textures. Training data is synthesized via "one-step denoising" to create self-supervised pseudo-pairs where only details are degraded while layouts remain intact. Coupled with ground-truth-free metrics (AKI / KGain) based on keypoint matching, it achieves new SOTA subject fidelity across three mainstream SDG backbones (average KGain 77.3%, dominating competitors in human preference).

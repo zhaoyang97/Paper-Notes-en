@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8330e1e5f43a061a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/physho_physics-based_dynamic_3d_gaussian_human_and_object_from_monocular_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/physho_physics-based_dynamic_3d_gaussian_human_and_object_from_monocular_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysHO: Physics-Based Dynamic 3D Gaussian Human and Object from Monocular Video
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_PhysHO_Physics-Based_Dynamic_3D_Gaussian_Human_and_Object_from_Monocular_CVPR_2026_paper.html)  
 **Code**: Project Page https://suezjiang.github.io/physho/  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Physics Reconstruction, 3D Gaussian, Human-Object Interaction, Material Point Method (MPM), Monocular Video
+**Keywords**: Physics Reconstruction, 3D Gaussian, Human-Object Interaction, Material Point Method (MPM), Monocular Video  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/physho_physics-based_dynamic_3d_gaussian_human_and_object_from_monocular_video/](https://en.papernotes.org/CVPR2026/3d_reconstruction/physho_physics-based_dynamic_3d_gaussian_human_and_object_from_monocular_video/)  
 
 ## TL;DR
 PhysHO treats SMPL-driven Linear Blend Skinning (LBS) as an "internal driving force prior" for the human body and uses the Material Point Method (MPM) as a physics engine to propagate these forces to objects through contact. Combined with per-particle residual neural constitutive laws, it reconstructs physically plausible "human push/pull object" dynamics from monocular videos and enables extrapolation for unseen motions.

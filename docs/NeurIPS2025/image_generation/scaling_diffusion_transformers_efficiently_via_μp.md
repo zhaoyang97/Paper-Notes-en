@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1e2333d2b7f70e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/scaling_diffusion_transformers_efficiently_via_μp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/scaling_diffusion_transformers_efficiently_via_μp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Diffusion Transformers Efficiently via μP
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15270](https://arxiv.org/abs/2505.15270)  
 **Code**: [Available](https://github.com/ML-GSAI/Scaling-Diffusion-Transformers-muP)  
 **Area**: Image Generation
-**Keywords**: Diffusion Transformer, μP, hyperparameter transfer, model scaling, efficient training
+**Keywords**: Diffusion Transformer, μP, hyperparameter transfer, model scaling, efficient training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/scaling_diffusion_transformers_efficiently_via_μp/](https://en.papernotes.org/NeurIPS2025/image_generation/scaling_diffusion_transformers_efficiently_via_μp/)  
 
 ## TL;DR
 

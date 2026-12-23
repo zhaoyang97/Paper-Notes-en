@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: b9e56c093b2c15dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/vista3d_unravel_the_3d_darkside_of_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/vista3d_unravel_the_3d_darkside_of_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vista3D: Unravel the 3D Darkside of a Single Image
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.12193](https://arxiv.org/abs/2409.12193)  
 **Code**: [GitHub](https://github.com/florinshen/Vista3D)  
 **Area**: 3D Reconstruction & Rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/vista3d_unravel_the_3d_darkside_of_a_single_image/](https://en.papernotes.org/ECCV2024/3d_reconstruction/vista3d_unravel_the_3d_darkside_of_a_single_image/)  
 
 ## TL;DR
 

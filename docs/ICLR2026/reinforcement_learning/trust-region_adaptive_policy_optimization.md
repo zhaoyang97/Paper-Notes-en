@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cce376425cdade2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/trust-region_adaptive_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/trust-region_adaptive_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRAPO: Trust-Region Adaptive Policy Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oXlSEcxD6N](https://openreview.net/forum?id=oXlSEcxD6N)  
 **Code**: https://github.com/Su-my/TRAPO  
 **Area**: LLM Reasoning / Reinforcement Learning / Post-training  
-**Keywords**: Post-training, SFT-RL Fusion, Trust Region, Adaptive Expert Guidance, Mathematical Reasoning
+**Keywords**: Post-training, SFT-RL Fusion, Trust Region, Adaptive Expert Guidance, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/trust-region_adaptive_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/trust-region_adaptive_policy_optimization/)  
 
 ## TL;DR
 TRAPO decouples the traditional "SFT followed by RL" two-stage serial pipeline into an interleaved process **within each individual sample**. Expert trajectory prefixes are learned via SFT, while the model-generated continuations are learned via RL. By utilizing a Trust-Region version of SFT (TrSFT) to shift forward KL toward reverse KL for stable training, and employing adaptive prefix lengths to provide guidance based on problem difficulty, TRAPO achieves an average score of 56.6 across five mathematical reasoning benchmarks, outperforming SFT, pure RL, and SFT-then-RL.

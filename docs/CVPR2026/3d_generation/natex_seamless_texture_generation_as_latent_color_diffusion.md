@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41d885b1836cef0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # NaTex: Seamless Texture Generation as Latent Color Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_NaTex_Seamless_Texture_Generation_as_Latent_Color_Diffusion_CVPR_2026_paper.html)  
 **Code**: Project page https://natex-ldm.github.io (Code TBD)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Texture Generation, Color Point Cloud, Latent Diffusion, Geometric Control, DiT
+**Keywords**: 3D Texture Generation, Color Point Cloud, Latent Diffusion, Geometric Control, DiT  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/](https://en.papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/)  
 
 ## TL;DR
 NaTex redefines "coloring 3D meshes" as predicting a color field directly in 3D space. By using a geometry-aware color point cloud VAE to compress textures into an ordered latent set and applying a multi-control DiT for latent color diffusion, it completely bypasses the inherent defects of the multi-view diffusion (MVD) baking route regarding occlusion, alignment, and cross-view consistency. It significantly outperforms previous methods in texture coherence and alignment.

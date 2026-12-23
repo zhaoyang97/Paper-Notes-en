@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bfbcea5f0d8739b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/hyperbolic_defect_feature_synthesis_for_few-shot_defect_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/hyperbolic_defect_feature_synthesis_for_few-shot_defect_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Defect Feature Synthesis for Few-Shot Defect Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Industrial Defect Classification / Few-Shot Learning / Hyperbolic Representation Learning  
-**Keywords**: Hyperbolic Space, Defect Feature Synthesis, Few-Shot Classification, Prototype Modeling, Contrastive Learning
+**Keywords**: Hyperbolic Space, Defect Feature Synthesis, Few-Shot Classification, Prototype Modeling, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/others/hyperbolic_defect_feature_synthesis_for_few-shot_defect_classification/](https://en.papernotes.org/CVPR2026/others/hyperbolic_defect_feature_synthesis_for_few-shot_defect_classification/)  
 
 ## TL;DR
 This paper proposes HypDFS, which shifts defect feature synthesis from Euclidean space to **hyperbolic space**. By modeling defect distributions with sparse hyperbolic prototypes, sampling synthetic features, and employing a residual adapter with hierarchical defect contrastive losses, HypDFS leverages the inherent "tree-like hierarchy" of industrial defects. It significantly outperforms Euclidean baselines on MVTec-FS and MTD few-shot benchmarks.

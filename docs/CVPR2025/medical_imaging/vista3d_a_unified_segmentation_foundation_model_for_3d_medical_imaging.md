@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ebc8f5a07a42062
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/vista3d_a_unified_segmentation_foundation_model_for_3d_medical_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/vista3d_a_unified_segmentation_foundation_model_for_3d_medical_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # VISTA3D: A Unified Segmentation Foundation Model For 3D Medical Imaging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.05285](https://arxiv.org/abs/2406.05285)  
 **Code**: [github](https://github.com/Project-MONAI/VISTA)  
 **Area**: Medical Imaging / Segmentation  
-**Keywords**: 3D Medical Segmentation, Foundation Model, Interactive Segmentation, Zero-Shot Segmentation, Supervoxel Distillation
+**Keywords**: 3D Medical Segmentation, Foundation Model, Interactive Segmentation, Zero-Shot Segmentation, Supervoxel Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/vista3d_a_unified_segmentation_foundation_model_for_3d_medical_imaging/](https://en.papernotes.org/CVPR2025/medical_imaging/vista3d_a_unified_segmentation_foundation_model_for_3d_medical_imaging/)  
 
 ## TL;DR
 

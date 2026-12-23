@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da0a36bdb9763a79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # MineAnyBuild: Benchmarking Spatial Planning for Open-world AI Agents
 
 **Conference**: NeurIPS 2025 (Datasets & Benchmarks)  
 **arXiv**: [2505.20148](https://arxiv.org/abs/2505.20148)  
 **Code**: [Project Page](https://mineanybuild.github.io/)  
 **Area**: Robotics  
-**Keywords**: spatial planning, Minecraft, open-world agent, MLLM benchmark, spatial intelligence
+**Keywords**: spatial planning, Minecraft, open-world agent, MLLM benchmark, spatial intelligence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/](https://en.papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/)  
 
 ## TL;DR
 

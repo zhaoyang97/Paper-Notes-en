@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aaabdddc3d484596
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adjacent Words, Divergent Intents: Jailbreaking Large Language Models via Task Concurrency
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21189](https://arxiv.org/abs/2510.21189)  
 **Code**: None  
 **Area**: LLM Alignment
-**Keywords**: Jailbreak Attack, Task Concurrency, LLM Safety, Guardrail Bypass, Adversarial Robustness
+**Keywords**: Jailbreak Attack, Task Concurrency, LLM Safety, Guardrail Bypass, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/](https://en.papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/)  
 
 ## TL;DR
 

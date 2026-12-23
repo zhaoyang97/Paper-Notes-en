@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6401bfec982a183a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/learning_from_litigation_graphs_and_llms_for_retrieval_and_reasoning_in_ediscove/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/learning_from_litigation_graphs_and_llms_for_retrieval_and_reasoning_in_ediscove/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Litigation: Graphs and LLMs for Retrieval and Reasoning in eDiscovery
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.19164](https://arxiv.org/abs/2405.19164)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: eDiscovery, Knowledge Graphs, Document Retrieval, Legal Reasoning, LLM Enhancement
+**Keywords**: eDiscovery, Knowledge Graphs, Document Retrieval, Legal Reasoning, LLM Enhancement  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/learning_from_litigation_graphs_and_llms_for_retrieval_and_reasoning_in_ediscove/](https://en.papernotes.org/ACL2025/llm_nlp/learning_from_litigation_graphs_and_llms_for_retrieval_and_reasoning_in_ediscove/)  
 
 ## TL;DR
 

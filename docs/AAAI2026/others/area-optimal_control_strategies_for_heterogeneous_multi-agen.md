@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0c771da637ffc234
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Area-Optimal Control Strategies for Heterogeneous Multi-Agent Pursuit
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.15036v2](https://arxiv.org/abs/2511.15036v2)  
 **Code**: None  
 **Area**: Other
-**Keywords**: pursuit-evasion game, heterogeneous multi-agent, Apollonius circle, area-optimal, closed-form control law, safe reachable set, zero-sum game
+**Keywords**: pursuit-evasion game, heterogeneous multi-agent, Apollonius circle, area-optimal, closed-form control law, safe reachable set, zero-sum game  
+**Web**: [https://en.papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/](https://en.papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/)  
 
 ## TL;DR
 

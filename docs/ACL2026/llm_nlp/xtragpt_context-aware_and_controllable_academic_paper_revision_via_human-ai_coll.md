@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 092b746cf2ca3017
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/) for clean math rendering, diagrams, and cross-venue search.
+
 # XtraGPT: Context-Aware and Controllable Academic Paper Revision via Human-AI Collaboration
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.11336](https://arxiv.org/abs/2505.11336)  
 **Code**: [GitHub](https://github.com/Xtra-Computing/XtraGPT)  
 **Area**: LLM (Other)  
-**Keywords**: Paper Revision, Human-AI Collaboration, Context-Awareness, Controllable Generation, Academic Writing
+**Keywords**: Paper Revision, Human-AI Collaboration, Context-Awareness, Controllable Generation, Academic Writing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/](https://en.papernotes.org/ACL2026/llm_nlp/xtragpt_context-aware_and_controllable_academic_paper_revision_via_human-ai_coll/)  
 
 ## TL;DR
 

@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: a3778c7b91747b29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-task Linear Regression without Eigenvalue Lower Bounds: Adaptivity, Robustness and Safety
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.17126](https://arxiv.org/abs/2605.17126)  
 **Code**: https://github.com/seokjinkim0428/Multi-task-Linear-Regression  
 **Area**: Statistical Learning Theory / Multi-task Learning / Robust Regression  
-**Keywords**: Multi-task Linear Regression, Matrix-weighted Regularization, Minimum Eigenvalue, Balance Constant, Outlier Tasks, Safety Guarantee
+**Keywords**: Multi-task Linear Regression, Matrix-weighted Regularization, Minimum Eigenvalue, Balance Constant, Outlier Tasks, Safety Guarantee  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/](https://en.papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/)  
 
 ## TL;DR
 This paper proposes a robust multi-task linear regression estimator using $\|\theta_j-\beta\|_{\bm\Sigma_j}$ (matrix-weighted norm) as a regularization term. It replaces the rigid "minimum eigenvalue $\Omega(1)$ of the second moment for each task" assumption found in prior work with a relative "balance constant" $B$. This provides minimax rates, adaptivity, and safety guarantees that fall back to Independent Task Learning (ITL) in high-dimensional scenarios involving ill-conditioned, low-rank, or outlier-contaminated tasks.

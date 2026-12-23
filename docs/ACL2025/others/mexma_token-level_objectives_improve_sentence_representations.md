@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 65917d054e375ff3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEXMA: Token-level Objectives Improve Sentence Representations
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.12737](https://arxiv.org/abs/2409.12737)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Cross-lingual sentence encoder, token-level objectives, sentence representations, multilingual alignment, masked language model
+**Keywords**: Cross-lingual sentence encoder, token-level objectives, sentence representations, multilingual alignment, masked language model  
+**Web**: [https://en.papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/](https://en.papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/)  
 
 ## TL;DR
 

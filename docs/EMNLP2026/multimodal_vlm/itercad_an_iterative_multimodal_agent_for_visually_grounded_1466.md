@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 51833d3d1e1c91a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/) for clean math rendering, diagrams, and cross-venue search.
+
 # IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1466/)  
 **Code**: [https://github.com/KnowledgeXLab/IterCAD](https://github.com/KnowledgeXLab/IterCAD)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Agent, Parametric CAD Generation, Closed-Loop Self-Correction, Reinforcement Learning, Survivor Bias Elimination
+**Keywords**: Multimodal Agent, Parametric CAD Generation, Closed-Loop Self-Correction, Reinforcement Learning, Survivor Bias Elimination  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/)  
 
 ## TL;DR
 IterCAD reframes parametric CAD synthesis and editing as a multi-turn closed-loop interaction between an MLLM agent and an executable CAD sandbox, combining progressive cold-start SFT, geometry-aware RL (GSPO) with Geometry-Viable Prefix Masking (GVPM), and a survivor-bias-free CD-TR metric to achieve superior code executability and geometric precision across complex industrial drawing and editing tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94ed1075ff01dddc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/saferoute_adaptive_model_selection_for_efficient_and_accurate_safety_guardrails_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/saferoute_adaptive_model_selection_for_efficient_and_accurate_safety_guardrails_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeRoute: Adaptive Model Selection for Efficient and Accurate Safety Guardrails in Large Language Models
 
 **Conference**: ACL2025  
 **arXiv**: [2502.12464](https://arxiv.org/abs/2502.12464)  
 **Code**: Not released  
 **Area**: LLM Safety  
-**Keywords**: LLM Safety, Safety Guardrails, Model Routing, Adaptive Selection, Efficiency-Accuracy Trade-off, Bayesian Neural Networks
+**Keywords**: LLM Safety, Safety Guardrails, Model Routing, Adaptive Selection, Efficiency-Accuracy Trade-off, Bayesian Neural Networks  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/saferoute_adaptive_model_selection_for_efficient_and_accurate_safety_guardrails_/](https://en.papernotes.org/ACL2025/llm_safety/saferoute_adaptive_model_selection_for_efficient_and_accurate_safety_guardrails_/)  
 
 ## TL;DR
 

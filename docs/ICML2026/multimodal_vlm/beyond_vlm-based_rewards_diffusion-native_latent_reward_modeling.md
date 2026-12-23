@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1552b9743dc2625
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond VLM-Based Rewards: Diffusion-Native Latent Reward Modeling
 
 **Conference**: ICML2026  
 **arXiv**: [2602.11146](https://arxiv.org/abs/2602.11146)  
 **Code**: https://github.com/HKUST-C4G/diffusion-rm  
 **Area**: Image Generation  
-**Keywords**: Diffusion Reward Modeling, Preference Alignment, Noise-Calibrated Thurstone, Latent Reward, Test-Time Noise Ensemble
+**Keywords**: Diffusion Reward Modeling, Preference Alignment, Noise-Calibrated Thurstone, Latent Reward, Test-Time Noise Ensemble  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/](https://en.papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/)  
 
 ## TL;DR
 DiNa-LRM is proposed to establish preference learning directly on the noisy latent space of diffusion models. Through noise-calibrated Thurstone likelihood and inference-time multi-noise ensembles, it achieves preference prediction accuracy close to SOTA with significantly lower computational overhead than VLM-based reward models.

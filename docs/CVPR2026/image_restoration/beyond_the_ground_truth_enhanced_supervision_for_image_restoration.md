@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a7d92368ea7e3f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Ground Truth: Enhanced Supervision for Image Restoration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.03932](https://arxiv.org/abs/2512.03932)  
 **Code**: [Project Page](https://hij1112.github.io/beyond-the-ground-truth/)  
 **Area**: Image Restoration  
-**Keywords**: Supervision Enhancement, Frequency Domain Mixing, Super-resolution, Output Refinement Network, Perceptual Quality
+**Keywords**: Supervision Enhancement, Frequency Domain Mixing, Super-resolution, Output Refinement Network, Perceptual Quality  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/](https://en.papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/)  
 
 ## TL;DR
 This paper proposes enhancing the perceptual quality of sub-optimal GT images in existing datasets through super-resolution combined with frequency-adaptive mixing. It introduces a lightweight ORNet refinement module that can be trained to improve the perceptual quality of outputs from pre-trained restoration models without architectural modifications.

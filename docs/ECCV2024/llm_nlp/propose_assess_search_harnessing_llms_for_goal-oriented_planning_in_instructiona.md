@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b55656b115ee48ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/) for clean math rendering, diagrams, and cross-venue search.
+
 # Propose, Assess, Search: Harnessing LLMs for Goal-Oriented Planning in Instructional Videos
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.20557](https://arxiv.org/abs/2409.20557)  
 **Code**: [Project Homepage](https://sites.google.com/view/vidassist)  
 **Area**: NLP Understanding / LLM Planning  
-**Keywords**: Goal-Oriented Planning, Instructional Videos, Large Language Models, Zero-shot/Few-shot, Search Algorithms
+**Keywords**: Goal-Oriented Planning, Instructional Videos, Large Language Models, Zero-shot/Few-shot, Search Algorithms  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/](https://en.papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/)  
 
 ## TL;DR
 

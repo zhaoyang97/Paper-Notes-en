@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 833d35bc2013b5e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/nanosd_edge_efficient_foundation_model_for_real_time_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/nanosd_edge_efficient_foundation_model_for_real_time_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # NanoSD: Edge Efficient Foundation Model for Real Time Image Restoration
 
 **Conference**: CVPR2026  
 **arXiv**: [2601.09823](https://arxiv.org/abs/2601.09823)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: Diffusion model distillation, edge deployment, image restoration, super-resolution, model compression, multi-objective optimization, Stable Diffusion
+**Keywords**: Diffusion model distillation, edge deployment, image restoration, super-resolution, model compression, multi-objective optimization, Stable Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/nanosd_edge_efficient_foundation_model_for_real_time_image_restoration/](https://en.papernotes.org/CVPR2026/model_compression/nanosd_edge_efficient_foundation_model_for_real_time_image_restoration/)  
 
 ## TL;DR
 

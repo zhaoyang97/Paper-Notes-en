@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 89228f0375c899ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/integrating_intermediate_layer_optimization_and_projected_gradient_descent_for_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/integrating_intermediate_layer_optimization_and_projected_gradient_descent_for_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Integrating Intermediate Layer Optimization and Projected Gradient Descent for Solving Inverse Problems with Diffusion Models
 
 **Conference**: ICML2025  
 **arXiv**: [2505.20789](https://arxiv.org/abs/2505.20789)  
 **Code**: [StarNextDay/DMILO](https://github.com/StarNextDay/DMILO)  
 **Area**: Inverse Problem Solving / Diffusion Models  
-**Keywords**: Inverse Problems, Diffusion Models, Intermediate Layer Optimization, Projected Gradient Descent, Image Reconstruction, ILO, PGD
+**Keywords**: Inverse Problems, Diffusion Models, Intermediate Layer Optimization, Projected Gradient Descent, Image Reconstruction, ILO, PGD  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/integrating_intermediate_layer_optimization_and_projected_gradient_descent_for_s/](https://en.papernotes.org/ICML2025/image_generation/integrating_intermediate_layer_optimization_and_projected_gradient_descent_for_s/)  
 
 ## TL;DR
 

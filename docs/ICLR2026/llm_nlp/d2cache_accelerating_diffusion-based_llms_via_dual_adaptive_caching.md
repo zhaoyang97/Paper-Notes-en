@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e19e1e871388bc3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/) for clean math rendering, diagrams, and cross-venue search.
+
 # d²Cache: Accelerating Diffusion-Based LLMs via Dual Adaptive Caching
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23094](https://arxiv.org/abs/2509.23094)  
 **Code**: [https://github.com/Kamichanw/d2Cache](https://github.com/Kamichanw/d2Cache)  
 **Area**: LLM/NLP  
-**Keywords**: Diffusion LLM, KV Cache, Inference Acceleration, dLLM, Attention Pruning
+**Keywords**: Diffusion LLM, KV Cache, Inference Acceleration, dLLM, Attention Pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/](https://en.papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/)  
 
 ## TL;DR
 Proposed d²Cache, a training-free approximate KV caching framework for Diffusion-based LLMs (dLLMs). It achieves a $4.1\times$ inference speedup while improving generation quality through a two-stage strategy: deterministic-prior-guided masked token selection combined with attention-aware non-masked token selection.

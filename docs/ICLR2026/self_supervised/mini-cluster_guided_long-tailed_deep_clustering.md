@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 542af91972863a8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/mini-cluster_guided_long-tailed_deep_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/mini-cluster_guided_long-tailed_deep_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mini-cluster Guided Long-tailed Deep Clustering
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 542af91972863a8f
 **Code**: [https://github.com/LZX-001/MiniClustering](https://github.com/LZX-001/MiniClustering)  
 **Area**: Self-Supervised / Deep Clustering / Long-tailed Learning  
 **Keywords**: Deep Clustering, Long-tailed Distribution, Unsupervised Re-weighting, mini-cluster, Self-labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/mini-cluster_guided_long-tailed_deep_clustering/](https://en.papernotes.org/ICLR2026/self_supervised/mini-cluster_guided_long-tailed_deep_clustering/)  
 
 ## TL;DR
 This paper proposes MiniClustering, which utilizes an auxiliary "fine-grained over-clustering" head to estimate how many mini-clusters each target cluster occupies. Under **purely unsupervised** conditions, it infers head/tail attributes for each class to re-weight the self-training loss, systematically introducing the re-weighting concept from supervised long-tailed learning into deep clustering for the first time.

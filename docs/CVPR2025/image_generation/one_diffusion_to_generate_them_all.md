@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09280f65643da86f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/one_diffusion_to_generate_them_all/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/one_diffusion_to_generate_them_all/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Diffusion to Generate Them All
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16318](https://arxiv.org/abs/2411.16318)  
 **Code**: [GitHub](https://github.com/lehduong/OneDiffusion)  
 **Area**: Image Generation  
-**Keywords**: Unified Diffusion Models, Multi-task Generation, Flow Matching, Multi-view Generation, Conditional Image Generation
+**Keywords**: Unified Diffusion Models, Multi-task Generation, Flow Matching, Multi-view Generation, Conditional Image Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/one_diffusion_to_generate_them_all/](https://en.papernotes.org/CVPR2025/image_generation/one_diffusion_to_generate_them_all/)  
 
 ## TL;DR
 

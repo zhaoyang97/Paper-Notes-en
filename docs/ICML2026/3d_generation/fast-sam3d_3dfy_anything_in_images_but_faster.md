@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5df829ebb04447f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast-SAM3D: 3Dfy Anything in Images but Faster
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.05293](https://arxiv.org/abs/2602.05293)  
 **Code**: https://github.com/wlfeng0509/Fast-SAM3D  
 **Area**: 3D Generation & Editing  
-**Keywords**: SAM3D Acceleration, Single-view 3D Reconstruction, Training-free Inference Optimization, Diffusion Step Caching, Token Pruning
+**Keywords**: SAM3D Acceleration, Single-view 3D Reconstruction, Training-free Inference Optimization, Diffusion Step Caching, Token Pruning  
+**Web**: [https://en.papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/](https://en.papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/)  
 
 ## TL;DR
 To address the slow inference speed of the SAM3D single-view 3D reconstruction model, this paper provides the first module-level latency profiling. Identifying performance bottlenecks caused by three types of heterogeneity (shape/layout dynamics, texture sparsity, and geometric spectral differences), the authors propose Fast-SAM3D. This training-free framework utilizes modality-aware step caching, spatiotemporal token carving, and spectral-aware token aggregation to achieve a 2.67× speedup at the object level with negligible quality loss, even slightly improving the reconstruction F-Score from 92.34 to 92.59.

@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 260525535neurips
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-Horizon Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260525535neurips
 **OpenReview**: [https://openreview.net/forum?id=3wV4ePxWe2](https://openreview.net/forum?id=3wV4ePxWe2)  
 **Code**: [https://github.com/yeonjun-in/PerMemBench](https://github.com/yeonjun-in/PerMemBench)  
 **Area**: Others  
-**Keywords**: Agent Memory Systems, Personalized Memory, Storage Gating, Long-Horizon Interactions, Evaluation Benchmark
+**Keywords**: Agent Memory Systems, Personalized Memory, Storage Gating, Long-Horizon Interactions, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/](https://en.papernotes.org/NeurIPS2026/llm_agent/personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho/)  
 
 ## TL;DR
 This paper introduces PerMem-Bench, the first personalized memory benchmark capturing multi-year, multi-domain interactions with dynamic user persona shifts, alongside a session-level storage gating framework that selectively skips transient sessions to boost long-term memory retention under constrained budgets.

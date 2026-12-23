@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f119fc2186778e59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/echoless_label-based_pre-computation_for_memory-efficient_heterogeneous_graph_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/echoless_label-based_pre-computation_for_memory-efficient_heterogeneous_graph_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoLess: Label-Based Pre-Computation for Memory-Efficient Heterogeneous Graph Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11081](https://arxiv.org/abs/2511.11081)  
 **Code**: [Available](https://github.com/CrawlScript/Echoless-LP)  
 **Area**: Graph Learning / Heterogeneous Graph Neural Networks
-**Keywords**: Heterogeneous graph learning, label pre-computation, training label leakage, echo effect, memory efficiency
+**Keywords**: Heterogeneous graph learning, label pre-computation, training label leakage, echo effect, memory efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/echoless_label-based_pre-computation_for_memory-efficient_heterogeneous_graph_le/](https://en.papernotes.org/AAAI2026/graph_learning/echoless_label-based_pre-computation_for_memory-efficient_heterogeneous_graph_le/)  
 
 ## TL;DR
 

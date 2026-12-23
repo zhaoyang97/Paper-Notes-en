@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d8c9000d4d5f1f7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/morpheus_text-driven_3d_gaussian_splat_shape_and_color_stylization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/morpheus_text-driven_3d_gaussian_splat_shape_and_color_stylization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Morpheus: Text-Driven 3D Gaussian Splat Shape and Color Stylization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02009](https://arxiv.org/abs/2503.02009)  
 **Code**: [Project Page](https://nianticlabs.github.io/morpheus/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, stylization, RGBD diffusion model, shape editing, multi-view consistency, ControlNet
+**Keywords**: 3D Gaussian Splatting, stylization, RGBD diffusion model, shape editing, multi-view consistency, ControlNet  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/morpheus_text-driven_3d_gaussian_splat_shape_and_color_stylization/](https://en.papernotes.org/CVPR2025/3d_reconstruction/morpheus_text-driven_3d_gaussian_splat_shape_and_color_stylization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 875332850fb1aab8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/avg-llava_an_efficient_large_multimodal_model_with_adaptive_visual_granularity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/avg-llava_an_efficient_large_multimodal_model_with_adaptive_visual_granularity/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVG-LLaVA: An Efficient Large Multimodal Model with Adaptive Visual Granularity
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.02745](https://arxiv.org/abs/2410.02745)  
 **Code**: [GitHub](https://github.com/DeepLearnXMU/AVG-LLaVA)  
 **Area**: Multimodal VLM  
-**Keywords**: Adaptive Visual Granularity, Visual Token Compression, MoE Routing, RGLF Training, LLaVA-NeXT
+**Keywords**: Adaptive Visual Granularity, Visual Token Compression, MoE Routing, RGLF Training, LLaVA-NeXT  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/avg-llava_an_efficient_large_multimodal_model_with_adaptive_visual_granularity/](https://en.papernotes.org/ACL2025/multimodal_vlm/avg-llava_an_efficient_large_multimodal_model_with_adaptive_visual_granularity/)  
 
 ## TL;DR
 

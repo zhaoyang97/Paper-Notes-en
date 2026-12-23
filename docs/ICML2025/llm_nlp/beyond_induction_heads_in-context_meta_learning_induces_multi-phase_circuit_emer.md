@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ccc6d31e75c11afe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/beyond_induction_heads_in-context_meta_learning_induces_multi-phase_circuit_emer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/beyond_induction_heads_in-context_meta_learning_induces_multi-phase_circuit_emer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Induction Heads: In-Context Meta Learning Induces Multi-Phase Circuit Emergence
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: ccc6d31e75c11afe
 **Code**: [gouki510/In-Context-Meta-Learning](https://github.com/gouki510/In-Context-Meta-Learning)  
 **Area**: LLM/NLP · Mechanistic Interpretability · In-Context Learning  
 **Keywords**: In-Context Learning, Induction Head, Multi-Phase Circuit, Meta-Learning, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/beyond_induction_heads_in-context_meta_learning_induces_multi-phase_circuit_emer/](https://en.papernotes.org/ICML2025/llm_nlp/beyond_induction_heads_in-context_meta_learning_induces_multi-phase_circuit_emer/)  
 
 ## TL;DR
 

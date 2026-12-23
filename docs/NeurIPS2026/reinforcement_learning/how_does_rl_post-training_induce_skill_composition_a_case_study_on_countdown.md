@@ -14,13 +14,17 @@ date: 2026-10-26
 content_hash: 1449b51e3d6158ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Does RL Post-training Induce Skill Composition? A Case Study on Countdown
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.01775](https://arxiv.org/abs/2512.01775)  
 **Code**: [https://github.com/princeton-pli/rl-skill-composition](https://github.com/princeton-pli/rl-skill-composition)  
 **Area**: Reinforcement Learning  
-**Keywords**: RL Post-training, Skill Composition, Compositional Generalization, Countdown Task, Lookahead Bottleneck
+**Keywords**: RL Post-training, Skill Composition, Compositional Generalization, Countdown Task, Lookahead Bottleneck  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/)  
 
 ## TL;DR
 By formalizing Countdown arithmetic solutions as canonical binary expression trees and eliminating dataset simplicity biases, this paper disentangles length generalization from compositional generalization in RL post-training, demonstrating that computational structure (balanced trees are vastly easier than right-heavy ones) rather than sequence length governs learning difficulty and induces an autoregressive lookahead bottleneck.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1ec2035d5f073c13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Attention Heads and Task Vectors via Hidden State Geometry in In-Context Learning
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.18752](https://arxiv.org/abs/2505.18752)  
 **Code**: [https://github.com/HLYang2001/ICL_Hidden_Geometry](https://github.com/HLYang2001/ICL_Hidden_Geometry)  
 **Area**: LLM/NLP  
-**Keywords**: in-context learning, attention heads, task vectors, hidden state geometry, separability, alignment
+**Keywords**: in-context learning, attention heads, task vectors, hidden state geometry, separability, alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/](https://en.papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/)  
 
 ## TL;DR
 This paper proposes a unified framework based on hidden state geometry (separability + alignment) that bridges the two major explanatory lines of ICL — attention heads (PTH/IH) and task vectors — revealing a two-phase mechanism in classification tasks: early layers establish separability via PTH, while later layers improve alignment with label unembedding directions via IH.

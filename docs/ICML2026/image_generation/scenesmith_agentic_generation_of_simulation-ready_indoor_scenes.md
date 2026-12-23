@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cdd9b82d981f3e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2602.09153](https://arxiv.org/abs/2602.09153)  
 **Code**: https://scenesmith.github.io/ (Project Homepage)  
 **Area**: 3D Vision / Indoor Scene Generation / Agentic AI / Robotics Simulation  
-**Keywords**: Indoor Scene Synthesis, VLM Agent, Robotics Simulation, Text-to-3D, Hierarchical Generation
+**Keywords**: Indoor Scene Synthesis, VLM Agent, Robotics Simulation, Text-to-3D, Hierarchical Generation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/](https://en.papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/)  
 
 ## TL;DR
 SceneSmith utilizes a designer-critic-orchestrator VLM agent triangle to construct indoor scenes layer-by-layer on a hierarchical tree of "layout $\rightarrow$ furniture $\rightarrow$ small objects." It deeply couples text-to-3D generation, articulated object retrieval, and physical property estimation into the agent toolchain. Generating directly from a single natural language prompt, it produces dense, actionable environments ready for physical simulators. Each room averages 71 objects (compared to 11–23 in baselines), with an inter-object collision rate $< 2\%$ and a gravity-based stability rate of $96\%$, significantly outperforming all prior methods.

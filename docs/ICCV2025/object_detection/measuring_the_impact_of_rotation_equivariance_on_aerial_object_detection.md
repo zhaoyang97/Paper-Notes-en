@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87721ae0a1bbd9ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/measuring_the_impact_of_rotation_equivariance_on_aerial_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/measuring_the_impact_of_rotation_equivariance_on_aerial_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring the Impact of Rotation Equivariance on Aerial Object Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09896](https://arxiv.org/abs/2507.09896)  
 **Code**: [GitHub](https://github.com/Nu1sance/MessDet)  
 **Area**: Object Detection
-**Keywords**: Aerial image detection, rotation equivariance, group equivariant networks, channel attention, multi-branch detection head
+**Keywords**: Aerial image detection, rotation equivariance, group equivariant networks, channel attention, multi-branch detection head  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/measuring_the_impact_of_rotation_equivariance_on_aerial_object_detection/](https://en.papernotes.org/ICCV2025/object_detection/measuring_the_impact_of_rotation_equivariance_on_aerial_object_detection/)  
 
 ## TL;DR
 

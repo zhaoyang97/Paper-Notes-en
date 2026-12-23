@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2689333c4cc76199
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/) for clean math rendering, diagrams, and cross-venue search.
+
 # InsideOut: Integrated RGB-Radiative Gaussian Splatting for Comprehensive 3D Object Representation
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.17864](https://arxiv.org/abs/2510.17864)  
 **Code**: Unavailable  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, X-ray Imaging, Multimodal Fusion, 3D Reconstruction, Non-Destructive Testing
+**Keywords**: 3D Gaussian Splatting, X-ray Imaging, Multimodal Fusion, 3D Reconstruction, Non-Destructive Testing  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/](https://en.papernotes.org/ICCV2025/3d_reconstruction/insideout_integrated_rgb-radiative_gaussian_splatting_for_comprehensive_3d_objec/)  
 
 ## TL;DR
 

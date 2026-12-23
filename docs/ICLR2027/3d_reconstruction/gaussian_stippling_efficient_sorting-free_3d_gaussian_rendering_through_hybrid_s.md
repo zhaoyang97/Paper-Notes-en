@@ -14,13 +14,17 @@ content_hash: 7c4da47029334081
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38488](https://arxiv.org/abs/2609.38488)  
 **OpenReview**: [https://openreview.net/forum?id=QeRq8zo3fu](https://openreview.net/forum?id=QeRq8zo3fu)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, sorting-free rendering, stochastic transparency, spatiotemporal neural reconstruction, mobile rendering
+**Keywords**: 3D Gaussian Splatting, sorting-free rendering, stochastic transparency, spatiotemporal neural reconstruction, mobile rendering  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/](https://en.papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/)  
 
 ## TL;DR
 Gaussian Stippling enables sorting-free rendering of unmodified 3DGS assets by combining cost-aware hybrid stochastic visibility sampling (7.2–9.2× renderer speedup over 3DGS at 1080p) with a lightweight Gaussian-aware spatiotemporal U-Net, delivering 2.3–2.7× end-to-end 1080p speedup at 1 spp and 73.2 FPS interactive rendering on mobile hardware.

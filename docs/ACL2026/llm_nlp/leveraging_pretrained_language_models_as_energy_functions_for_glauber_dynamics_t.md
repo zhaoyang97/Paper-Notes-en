@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b72f5263caa62db6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Pretrained Language Models as Energy Functions for Glauber Dynamics Text Diffusion
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.04291](https://arxiv.org/abs/2605.04291)  
 **Code**: TBD  
 **Area**: Energy-Based Models / Text Generation / Discrete Diffusion  
-**Keywords**: Glauber Dynamics, Discrete Diffusion Language Models, UL2, score entropy loss, energy functions
+**Keywords**: Glauber Dynamics, Discrete Diffusion Language Models, UL2, score entropy loss, energy functions  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/](https://en.papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/)  
 
 ## TL;DR
 This paper constructs discrete text diffusion using Glauber dynamics from statistical physics. By treating the pretrained UL2 model as the "energy function/noise distribution" and using mask infilling as the Markov transition kernel, the trained Glauber-UL2 **matches the generation perplexity of same-sized GPT-2-M/L AR models for the first time**. It outperforms MDLM in search and planning tasks like Sudoku/Zebra and surpasses AR in best-of-N results under iso-compute constraints.

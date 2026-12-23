@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de46029b95eefb84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetricHMSR: Metric Human Mesh and Scene Recovery from Monocular Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MetricHMSR_Metric_Human_Mesh_and_Scene_Recovery_from_Monocular_Images_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://Metaverse-AI-Lab-THU.github.com/MetricHMSR) (Provided in paper, ⚠️ subject to original link)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Metric Scale, Monocular Depth, Mixture-of-Experts, Camera Ray Map
+**Keywords**: Human Mesh Recovery, Metric Scale, Monocular Depth, Mixture-of-Experts, Camera Ray Map  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/](https://en.papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/)  
 
 ## TL;DR
 MetricHMSR simultaneously recovers human SMPL meshes and 3D scenes with real physical scales (metric) from a single monocular image. The core involves explicitly encoding camera intrinsics and cropping information into the network using a "boundary camera ray map," decoupling local pose from global position via HumanMoE, and calibrating monocular depth using the recovered metric human as a geometric anchor to achieve SOTA in both human mesh recovery and metric human-scene reconstruction tasks.

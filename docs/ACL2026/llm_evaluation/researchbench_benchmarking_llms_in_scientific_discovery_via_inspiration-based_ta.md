@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 079427697285a82b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/researchbench_benchmarking_llms_in_scientific_discovery_via_inspiration-based_ta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/researchbench_benchmarking_llms_in_scientific_discovery_via_inspiration-based_ta/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2503.21248](https://arxiv.org/abs/2503.21248)  
 **Code**: None  
 **Area**: Scientific Discovery  
-**Keywords**: Scientific discovery, inspiration retrieval, hypothesis generation, LLM benchmark, interdisciplinary
+**Keywords**: Scientific discovery, inspiration retrieval, hypothesis generation, LLM benchmark, interdisciplinary  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/researchbench_benchmarking_llms_in_scientific_discovery_via_inspiration-based_ta/](https://en.papernotes.org/ACL2026/llm_evaluation/researchbench_benchmarking_llms_in_scientific_discovery_via_inspiration-based_ta/)  
 
 ## TL;DR
 

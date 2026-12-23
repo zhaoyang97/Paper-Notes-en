@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7c84769a640f19b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVGenMaster: Scaling Multi-View Generation from Any Image via 3D Priors Enhanced Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16157](https://arxiv.org/abs/2411.16157)  
 **Code**: [https://ewrfcas.github.io/MVGenMaster](https://ewrfcas.github.io/MVGenMaster) (includes code, models, and data)  
 **Area**: Image Generation  
-**Keywords**: Novel View Synthesis, Multi-view Diffusion Model, 3D Priors, Metric Depth, Large-scale Dataset
+**Keywords**: Novel View Synthesis, Multi-view Diffusion Model, 3D Priors, Metric Depth, Large-scale Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/](https://en.papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/)  
 
 ## TL;DR
 MVGenMaster proposes a multi-view diffusion model that integrates metric depth geometric priors. Combined with the MvD-1M dataset containing 1.6 million scenes and a training-free key-rescaling technique, it can generate up to 100 novel views from an arbitrary reference view in a single forward pass, comprehensively outperforming CAT3D and ViewCrafter on both in-distribution and out-of-distribution NVS benchmarks.

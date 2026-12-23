@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a8bb6384951dac7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Visual Foundation Encoders to Tokenizers for Diffusion Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ajnBafpqmE](https://openreview.net/forum?id=ajnBafpqmE)  
 **Code**: [aligntok.github.io](https://aligntok.github.io)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Visual tokenizer, pre-trained encoder alignment, latent diffusion, DINOv2, semantic preservation
+**Keywords**: Visual tokenizer, pre-trained encoder alignment, latent diffusion, DINOv2, semantic preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/)  
 
 ## TL;DR
 Ours proposes AlignTok—instead of training a VAE from scratch or forcing it to learn semantics via "semantic regularization," it transforms a semantically-rich pre-trained visual foundation encoder (DINOv2) into a continuous tokenizer through a three-stage progressive alignment. This yields a latent space that is both semantically well-structured and capable of precise reconstruction; on ImageNet 256×256, it allows the diffusion model to reach a gFID of 1.90 in just 64 epochs, achieving a convergence speed approximately 5× faster than VA-VAE.

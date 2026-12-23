@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 82478741815abaf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/where_to_start_alignment_diffusion_large_language_model_may_demand_a_distinct_po/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/where_to_start_alignment_diffusion_large_language_model_may_demand_a_distinct_po/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where to Start Alignment? Diffusion Large Language Model May Demand a Distinct Position
 
 **Conference**: AAAI 2026 (Oral)  
 **arXiv**: [2508.12398](https://arxiv.org/abs/2508.12398)  
 **Code**: None  
 **Area**: AI Safety / Large Language Model Alignment  
-**Keywords**: Diffusion language model, safety alignment, middle tokens, jailbreak defense, reinforcement learning
+**Keywords**: Diffusion language model, safety alignment, middle tokens, jailbreak defense, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/where_to_start_alignment_diffusion_large_language_model_may_demand_a_distinct_po/](https://en.papernotes.org/AAAI2026/reinforcement_learning/where_to_start_alignment_diffusion_large_language_model_may_demand_a_distinct_po/)  
 
 ## TL;DR
 

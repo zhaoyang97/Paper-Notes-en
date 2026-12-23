@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ca8880eb6b1d1a7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/personalized_generation_in_large_model_era_a_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/personalized_generation_in_large_model_era_a_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized Generation In Large Model Era: A Survey
 
 **Conference**: ACL 2025 (Findings)  
@@ -23,6 +26,7 @@ content_hash: ca8880eb6b1d1a7e
 **Code**: Unreleased  
 **Area**: Other  
 **Keywords**: Personalized Generation, Survey, User Modeling, LLM, Diffusion Model, Multimodal  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/personalized_generation_in_large_model_era_a_survey/](https://en.papernotes.org/ACL2025/llm_nlp/personalized_generation_in_large_model_era_a_survey/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e2be09dd550e5621
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/representations_of_fact_fiction_and_forecast_in_large_language_models_epistemics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/representations_of_fact_fiction_and_forecast_in_large_language_models_epistemics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representations of Fact, Fiction and Forecast in Large Language Models: Epistemics and Attitudes
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01512](https://arxiv.org/abs/2506.01512)  
 **Code**: [https://github.com/limengnlp/llm-fff](https://github.com/limengnlp/llm-fff)  
 **Area**: LLM/NLP  
-**Keywords**: epistemic modality, modal auxiliaries, attitude verbs, uncertainty expression, Theory of Mind, linguistic knowledge
+**Keywords**: epistemic modality, modal auxiliaries, attitude verbs, uncertainty expression, Theory of Mind, linguistic knowledge  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/representations_of_fact_fiction_and_forecast_in_large_language_models_epistemics/](https://en.papernotes.org/ACL2025/llm_nlp/representations_of_fact_fiction_and_forecast_in_large_language_models_epistemics/)  
 
 ## TL;DR
 By evaluating the semantic knowledge of epistemic modality (such as *may*/*must*, *know*/*believe*/*doubt*) in 8 open-source LLMs through a controlled storyboard task, this paper reveals that LLMs exhibit limited and non-robust capabilities in generating appropriate epistemic expressions—necessity (*must*) consistently outperforms possibility (*may*), and factual statements outperform belief statements.

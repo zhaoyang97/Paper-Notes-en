@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b250257be6ba734c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/discovering_heterogeneous_synaptic_plasticity_rules_via_large-scale_neural_evolu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/discovering_heterogeneous_synaptic_plasticity_rules_via_large-scale_neural_evolu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering heterogeneous synaptic plasticity rules via large-scale neural evolution
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: b250257be6ba734c
 **Code**: None  
 **Area**: Computational Neuroscience / Synaptic Plasticity  
 **Keywords**: Heterogeneous synaptic plasticity, evolutionary search, Mouse V1, working memory, biological plausibility  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/discovering_heterogeneous_synaptic_plasticity_rules_via_large-scale_neural_evolu/](https://en.papernotes.org/ICLR2026/computational_biology/discovering_heterogeneous_synaptic_plasticity_rules_via_large-scale_neural_evolu/)  
 
 ## TL;DR
 

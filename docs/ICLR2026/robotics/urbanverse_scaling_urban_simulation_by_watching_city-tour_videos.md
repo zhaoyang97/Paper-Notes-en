@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f81d6498d3bded8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # UrbanVerse: Scaling Urban Simulation by Watching City-Tour Videos
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.15018](https://arxiv.org/abs/2510.15018)  
 **Code**: [urbanverseproject.github.io](https://urbanverseproject.github.io/)  
 **Area**: Robotics / Simulation  
-**Keywords**: Urban Simulation, real-to-sim, Embodied AI, 3D Asset Library, Navigation Policy
+**Keywords**: Urban Simulation, real-to-sim, Embodied AI, 3D Asset Library, Navigation Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/](https://en.papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/)  
 
 ## TL;DR
 UrbanVerse is a data-driven real-to-sim system that transforms crowdsourced city-tour videos into physically-aware interactive simulation scenes. This system comprises a library of 100K+ annotated 3D assets and an automated scene construction pipeline. It generates 160 high-quality scenes in IsaacSim, where trained PPO navigation policies achieve an 89.7% success rate in zero-shot real-world transfer, completing 337m long-distance tasks with only two human interventions.

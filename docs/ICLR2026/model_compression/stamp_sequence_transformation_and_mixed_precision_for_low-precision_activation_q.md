@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6af9ebf52404bd1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # STaMP: Sequence Transformation and Mixed Precision for Low-Precision Activation Quantization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=suB4wYViDt](https://openreview.net/forum?id=suB4wYViDt)  
 **Code**: https://github.com/Qualcomm-AI-research/stamp-quantization  
 **Area**: Model Compression / Quantization  
-**Keywords**: Activation Quantization, Post-Training Quantization, Sequence Transformation, Mixed Precision, Energy Compaction
+**Keywords**: Activation Quantization, Post-Training Quantization, Sequence Transformation, Mixed Precision, Energy Compaction  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/](https://en.papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/)  
 
 ## TL;DR
 STaMP proposes a reversible linear transformation along the **sequence dimension** (utilizing DCT/wavelets to compact activation energy into a few tokens) and سپس allocating higher bits to these high-energy tokens. This significantly reduces activation quantization errors under a fixed average bit budget. It is orthogonally complementary to existing feature-dimension transformations (Hadamard/QuaRot), providing plug-and-play improvements for W4A4 quantization in LLMs and LVMs.

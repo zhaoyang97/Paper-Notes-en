@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260522535terminal
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # TerminalWorld: Benchmarking Agents on Real-World Terminal Tasks
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260522535terminal
 **OpenReview**: [https://openreview.net/forum?id=dtdZBik7WV](https://openreview.net/forum?id=dtdZBik7WV)  
 **Code**: [https://github.com/EuniAI/TerminalWorld](https://github.com/EuniAI/TerminalWorld)  
 **Area**: Others  
-**Keywords**: terminal agent benchmark, reverse engineering, Docker environment reproduction, execution feedback calibration, efficiency paradox
+**Keywords**: terminal agent benchmark, reverse engineering, Docker environment reproduction, execution feedback calibration, efficiency paradox  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/](https://en.papernotes.org/NeurIPS2026/llm_agent/terminalworld_benchmarking_agents_on_real-world_terminal_tasks/)  
 
 ## TL;DR
 TerminalWorld introduces a scalable data engine that automatically reverse-engineers 80,870 raw asciinema terminal recordings into 1,530 verified terminal tasks (with a 200-task human-vetted Verified core subset), revealing that state-of-the-art LLMs plateau at a 62.5% pass rate and suffer an efficiency paradox where failed trials consume 3.3× more tokens.

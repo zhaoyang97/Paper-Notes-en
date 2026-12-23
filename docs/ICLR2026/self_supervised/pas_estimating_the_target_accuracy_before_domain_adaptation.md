@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac9318e4d3c159d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAS: Estimating the Target Accuracy Before Domain Adaptation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0Z2l4XtTdz](https://openreview.net/forum?id=0Z2l4XtTdz)  
 **Code**: TBD  
 **Area**: Representation Learning / Transfer Learning / Domain Adaptation  
-**Keywords**: Transferability Estimation, Unsupervised Domain Adaptation, Pre-trained Features, Source Selection, Silhouette Coefficient
+**Keywords**: Transferability Estimation, Unsupervised Domain Adaptation, Pre-trained Features, Source Selection, Silhouette Coefficient  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/](https://en.papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/)  
 
 ## TL;DR
 This paper proposes **PAS (Potential Adaptability Score)**—an asymmetric score computed **before actual domain adaptation training** using only pre-trained model embeddings. It measures the transferability of a source domain and a pre-trained model to an unlabeled target task by evaluating the "relative margin between the nearest and second-nearest distances" from target samples to source class centroids. This allows for selecting the optimal "source domain + pre-trained model" combination that yields the highest post-adaptation target accuracy, avoiding the heavy overhead of exhaustive training.

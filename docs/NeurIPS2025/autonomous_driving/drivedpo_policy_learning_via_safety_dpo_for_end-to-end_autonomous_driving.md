@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4707c5c23c358e15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/drivedpo_policy_learning_via_safety_dpo_for_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/drivedpo_policy_learning_via_safety_dpo_for_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveDPO: Policy Learning via Safety DPO For End-to-End Autonomous Driving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17940](https://arxiv.org/abs/2509.17940)  
 **Code**: None  
 **Area**: Autonomous Driving
-**Keywords**: End-to-end autonomous driving, Safety DPO, preference optimization, trajectory planning, NAVSIM
+**Keywords**: End-to-end autonomous driving, Safety DPO, preference optimization, trajectory planning, NAVSIM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/drivedpo_policy_learning_via_safety_dpo_for_end-to-end_autonomous_driving/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/drivedpo_policy_learning_via_safety_dpo_for_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 DriveDPO is a two-stage framework that first fuses human-imitation similarity and rule-based safety scores into a single supervised distribution via unified policy distillation, then applies Safety DPO to construct trajectory preference pairs of the form "human-like but unsafe vs. human-like and safe" for policy fine-tuning — achieving a new state-of-the-art PDMS of 90.0 on NAVSIM.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e498165c2de7750d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/tell2adapt_a_unified_framework_for_source_free_unsupervised_domain_adaptation_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/tell2adapt_a_unified_framework_for_source_free_unsupervised_domain_adaptation_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tell2Adapt: A Unified Framework for Source Free Unsupervised Domain Adaptation via Vision Foundation Model
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: e498165c2de7750d
 **Authors**: Yulong Shi, Shijie Li, Ziyi Li, Lin Qi
 **Code**: [derekshiii/Tell2Adapt](https://github.com/derekshiii/Tell2Adapt)  
 **Area**: Medical Imaging  
-**Keywords**: source-free domain adaptation, vision foundation model, medical image segmentation, pseudo label, prompt regularization
+**Keywords**: source-free domain adaptation, vision foundation model, medical image segmentation, pseudo label, prompt regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/tell2adapt_a_unified_framework_for_source_free_unsupervised_domain_adaptation_vi/](https://en.papernotes.org/CVPR2026/medical_imaging/tell2adapt_a_unified_framework_for_source_free_unsupervised_domain_adaptation_vi/)  
 
 ## TL;DR
 

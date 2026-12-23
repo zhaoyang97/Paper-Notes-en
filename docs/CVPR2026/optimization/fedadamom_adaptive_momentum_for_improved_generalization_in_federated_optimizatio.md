@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 16a7f2ce47fc130b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/fedadamom_adaptive_momentum_for_improved_generalization_in_federated_optimizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/fedadamom_adaptive_momentum_for_improved_generalization_in_federated_optimizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedAdamom: Adaptive Momentum for Improved Generalization in Federated Optimization
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 16a7f2ce47fc130b
 **Code**: https://github.com/Tenshawn/FedAdamom  
 **Area**: Optimization  
 **Keywords**: Federated Learning, Adaptive Optimization, Adaptive Momentum, Flat Minima, Diffusion Theory  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/fedadamom_adaptive_momentum_for_improved_generalization_in_federated_optimizatio/](https://en.papernotes.org/CVPR2026/optimization/fedadamom_adaptive_momentum_for_improved_generalization_in_federated_optimizatio/)  
 
 ## TL;DR
 This paper uses diffusion theory to explain the root cause of why "FedAdam converges fast but generalizes poorly"—the adaptive learning rate weakens the preference for flat minima. Based on this, FedAdamom is proposed: shifting the adaptive mechanism from the learning rate to the **momentum coefficient**. This preserves the ability to quickly escape saddle points while restoring the selection of flat minima, simultaneously achieving faster convergence and higher accuracy on CIFAR-10/100, Tiny-ImageNet, and LEAF.

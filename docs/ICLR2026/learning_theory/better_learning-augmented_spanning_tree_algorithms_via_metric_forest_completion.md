@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c978df742ab6ab71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Better Learning-Augmented Spanning Tree Algorithms via Metric Forest Completion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TWmS4o41oA](https://openreview.net/forum?id=TWmS4o41oA)  
 **Code**: TBD (Extended based on the open-source C++ implementation of the predecessor MFC-Approx)  
 **Area**: Learning-Augmented Algorithms / Graphs and Metric Spaces  
-**Keywords**: Metric Minimum Spanning Tree, Learning-Augmented Algorithms, Metric Forest Completion, k-center, Approximation Algorithms
+**Keywords**: Metric Minimum Spanning Tree, Learning-Augmented Algorithms, Metric Forest Completion, k-center, Approximation Algorithms  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/](https://en.papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/)  
 
 ## TL;DR
 This paper generalizes the previous "one representative per component" Metric Forest Completion (MFC) approximation algorithm into MultiRepMFC, which selects "a set of representatives per component." It provides an instance-specific $\alpha$-approximation bound using a cheaply computable cost function, while tightening worst-case approximation ratios from $2.62$ (MFC) and $2\gamma+1$ (Metric MST) to $2$ and $2\gamma$. The tightness of these bounds is proven, and the algorithm is shown to approach optimal spanning tree quality with minimal extra computation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c51f25283f88324
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEF-CLGC at SemEval-2026 Task 11: Logical Notation Impact on Language Model Performance
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.09157](https://arxiv.org/abs/2606.09157)  
 **Code**: Model weights open-sourced (HuggingFace: HannaAbiAkl/LOGIC-NL-CLIF-Flan-T5-Large etc.)  
 **Area**: NLP Understanding / Neuro-symbolic Reasoning  
-**Keywords**: Syllogism validation, Small Language Models, Formal logic notation, Neuro-symbolic, Content bias
+**Keywords**: Syllogism validation, Small Language Models, Formal logic notation, Neuro-symbolic, Content bias  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/](https://en.papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/)  
 
 ## TL;DR
 This SemEval-2026 Task 11 system paper translates natural language syllogisms into various formal logic notations (FOL, CLIF, CLINGO, etc.) and performs supervised fine-tuning (SFT) on Small Language Models (SLMs) with <1B parameters (Flan-T5). It demonstrates that pairing natural language with "pre-trained" formal notations like FOL significantly reduces content bias during reasoning while maintaining extremely low computational requirements.

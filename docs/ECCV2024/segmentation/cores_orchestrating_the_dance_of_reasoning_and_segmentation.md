@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae933df2fc4526fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoReS: Orchestrating the Dance of Reasoning and Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.05673](https://arxiv.org/abs/2404.05673)  
 **Code**: [https://chain-of-reasoning-and-segmentation.github.io](https://chain-of-reasoning-and-segmentation.github.io)  
 **Area**: Image Segmentation  
-**Keywords**: reasoning segmentation, chain-of-thought, MLLM, multi-modal reasoning, SAM
+**Keywords**: reasoning segmentation, chain-of-thought, MLLM, multi-modal reasoning, SAM  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/)  
 
 ## TL;DR
 This paper proposes CoReS (Chains of Reasoning and Segmenting), a multimodal Chain-of-Thought framework with a dual-chain structure. Through the hierarchical collaboration of the reasoning chain and the segmenting chain, combined with an in-context guidance strategy, it achieves progressive and precise segmentation of target objects in complex reasoning text, outperforming LISA by 6.5% on the ReasonSeg dataset.

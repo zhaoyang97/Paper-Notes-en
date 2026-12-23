@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08bf22161b06a566
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # PC-Talk: Precise Facial Animation Control for Audio-Driven Talking Face Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PC-Talk_Precise_Facial_Animation_Control_for_Audio-Driven_Talking_Face_Generation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://bq-wang0511.github.io/PC-Talk/)  
 **Area**: Digital Human / Talking Face Generation  
-**Keywords**: Audio-driven talking face, implicit keypoints, lip-audio alignment, emotion control, speaking style
+**Keywords**: Audio-driven talking face, implicit keypoints, lip-audio alignment, emotion control, speaking style  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/](https://en.papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/)  
 
 ## TL;DR
 PC-Talk performs "additive deformation" on the intermediate representation of implicit keypoints. It employs a LAC module to control lip-audio alignment with speaking styles and an EMC module to decouple pure emotional deformation by "subtracting neutral expressions." This enables fine-grained, controllable, real-time (30 FPS) talking face generation for speaking styles, lip-motion amplitude, emotional intensity, and even multi-region composite emotions, achieving SOTA on HDTF and MEAD.

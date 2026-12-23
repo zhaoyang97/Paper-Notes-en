@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 882e5a2310ef2880
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReWind: Understanding Long Videos with Instructed Learnable Memory
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15556](https://arxiv.org/abs/2411.15556)  
 **Code**: None  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Long Video Understanding, Learnable Memory, Visual-Language Models, Dynamic Frame Selection, Video Question Answering
+**Keywords**: Long Video Understanding, Learnable Memory, Visual-Language Models, Dynamic Frame Selection, Video Question Answering  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/](https://en.papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/)  
 
 ## TL;DR
 

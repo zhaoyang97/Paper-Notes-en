@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ccb0d1de98766582
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/evalearn_quantifying_the_learning_capability_and_efficiency_of_llms_via_sequenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/evalearn_quantifying_the_learning_capability_and_efficiency_of_llms_via_sequenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvaLearn: Quantifying the Learning Capability and Efficiency of LLMs via Sequential Problem Solving
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.02672](https://arxiv.org/abs/2506.02672)  
 **Code**: [github.com/ByteDance-Seed/EvaLearn](https://github.com/ByteDance-Seed/EvaLearn)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM evaluation, sequential learning, learning capability, benchmark, dynamic evaluation
+**Keywords**: LLM evaluation, sequential learning, learning capability, benchmark, dynamic evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/evalearn_quantifying_the_learning_capability_and_efficiency_of_llms_via_sequenti/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/evalearn_quantifying_the_learning_capability_and_efficiency_of_llms_via_sequenti/)  
 
 ## TL;DR
 

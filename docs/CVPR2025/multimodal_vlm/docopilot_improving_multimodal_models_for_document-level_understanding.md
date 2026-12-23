@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7e0edafc1034f16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/docopilot_improving_multimodal_models_for_document-level_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/docopilot_improving_multimodal_models_for_document-level_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # DocoPilot: Improving Multimodal Models for Document-Level Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.14675](https://arxiv.org/abs/2507.14675)  
 **Code**: [https://github.com/OpenGVLab/Docopilot](https://github.com/OpenGVLab/Docopilot)  
 **Area**: Information Retrieval  
-**Keywords**: Document Understanding, Long Context, Multimodal Dataset, Native Document Model, Multi-page Reasoning
+**Keywords**: Document Understanding, Long Context, Multimodal Dataset, Native Document Model, Multi-page Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/docopilot_improving_multimodal_models_for_document-level_understanding/](https://en.papernotes.org/CVPR2025/multimodal_vlm/docopilot_improving_multimodal_models_for_document-level_understanding/)  
 
 ## TL;DR
 

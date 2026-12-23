@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b164c20640e21e79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Simple "Motivation" Can Enhance Reinforcement Finetuning of Large Reasoning Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b164c20640e21e79
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Reinforcement Learning  
 **Keywords**: RLVR, In-context Learning, Reward Function Description, GRPO, Verifiable Reward, Exploration Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/](https://en.papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/)  
 
 ## TL;DR
 MeRF writes verifiable reward functions into prompts as a "rulebook" in natural language. By explicitly informing the model of optimization goals during RL training, it moves away from blind trial-and-error, significantly outperforming RLVR baselines in logic and mathematical reasoning tasks.

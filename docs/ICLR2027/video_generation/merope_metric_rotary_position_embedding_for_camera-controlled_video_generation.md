@@ -14,6 +14,9 @@ content_hash: 7fab7cb50eb711d9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeRoPE: Metric Rotary Position Embedding for Camera-Controlled Video Generation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=RAEvAORlmQ](https://openreview.net/forum?id=RAEvAORlmQ)  
 **Paper**: [Project Page](https://qiaozhijian.github.io/merope)  
 **Area**: Video Generation  
-**Keywords**: camera-controlled video generation, rotary position embedding, metric pose, epipolar disparity, video diffusion models
+**Keywords**: camera-controlled video generation, rotary position embedding, metric pose, epipolar disparity, video diffusion models  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/](https://en.papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/)  
 
 ## TL;DR
 This paper introduces MeRoPE, a strictly norm-preserving relative camera positional encoding that uses query-camera grouping to combine orthogonal ray-local rotations, multi-frequency metric translation RoPE, and spherical epipolar disparity anchors, eliminating baseline-dependent logit explosion and achieving the best joint rotation-translation consistency on nuScenes and PanShot.

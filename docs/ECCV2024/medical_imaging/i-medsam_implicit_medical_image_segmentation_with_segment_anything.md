@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa7624a868da2d3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/i-medsam_implicit_medical_image_segmentation_with_segment_anything/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/i-medsam_implicit_medical_image_segmentation_with_segment_anything/) for clean math rendering, diagrams, and cross-venue search.
+
 # I-MedSAM: Implicit Medical Image Segmentation with Segment Anything
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.17081](https://arxiv.org/abs/2311.17081)  
 **Code**: [Yes](https://github.com/ucwxb/I-MedSAM)  
 **Area**: Medical Image Segmentation  
-**Keywords**: Medical Image Segmentation, Implicit Neural Representation, Segment Anything, Frequency Adapter, Uncertainty Guided Sampling
+**Keywords**: Medical Image Segmentation, Implicit Neural Representation, Segment Anything, Frequency Adapter, Uncertainty Guided Sampling  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/i-medsam_implicit_medical_image_segmentation_with_segment_anything/](https://en.papernotes.org/ECCV2024/medical_imaging/i-medsam_implicit_medical_image_segmentation_with_segment_anything/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6249e6a2d7128b44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/why_is_attention_sparse_in_particle_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/why_is_attention_sparse_in_particle_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Is Attention Sparse in Particle Transformer?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00210](https://arxiv.org/abs/2512.00210)  
 **Code**: [Available](https://github.com/)  
 **Area**: Interpretability / Physics AI / Transformer
-**Keywords**: Particle Transformer, sparse attention, jet tagging, interaction matrix, interpretability
+**Keywords**: Particle Transformer, sparse attention, jet tagging, interaction matrix, interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/why_is_attention_sparse_in_particle_transformer/](https://en.papernotes.org/NeurIPS2025/physics/why_is_attention_sparse_in_particle_transformer/)  
 
 ## TL;DR
 

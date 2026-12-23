@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e0764ad868a4438
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text2VDM: Text to Vector Displacement Maps for Expressive and Interactive 3D Sculpting
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.20045](https://arxiv.org/abs/2502.20045)  
 **Code**: N/A  
 **Area**: 3D Generation & Editing  
-**Keywords**: VDM brush generation, Score Distillation, semantic enhancement, mesh deformation, 3D modeling
+**Keywords**: VDM brush generation, Score Distillation, semantic enhancement, mesh deformation, 3D modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/](https://en.papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/)  
 
 ## TL;DR
 

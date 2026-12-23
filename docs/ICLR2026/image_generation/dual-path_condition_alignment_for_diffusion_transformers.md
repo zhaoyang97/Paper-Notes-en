@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdc2df21b6b3fc84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Path Condition Alignment for Diffusion Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ALpn1nQj5R](https://openreview.net/forum?id=ALpn1nQj5R)  
 **Code**: https://github.com/PCH-gg/DUPA  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion Transformer, Representation Alignment, Unsupervised, Self-alignment, Decoupled Architecture
+**Keywords**: Diffusion Transformer, Representation Alignment, Unsupervised, Self-alignment, Decoupled Architecture  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/](https://en.papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/)  
 
 ## TL;DR
 DUPA replaces the representation alignment in REPA (which uses external vision encoders to label noisy images) with an unsupervised self-alignment mechanism. By independently noising the same image twice and aligning the two sets of conditional features extracted by the model itself, it requires no external images, parameters, or additional compute. On ImageNet 256×256, it achieves FID=1.46 in only 400 epochs, outperforming all methods that do not rely on external supervision.

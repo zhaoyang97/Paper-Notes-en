@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c5dd5e14ab32dd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Translation? Exploring the Shift in Grammatical Gender from Latin to Occitan
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.09156](https://arxiv.org/abs/2605.09156)  
 **Code**: https://github.com/ahan-2000/Lost-in-Translation- (Available)  
 **Area**: Computational Linguistics / Historical Linguistics / Low-resource NLP  
-**Keywords**: Medieval Occitan, Grammatical Gender, Latin Neuter, Explainable NLP, Hybrid Tokenization
+**Keywords**: Medieval Occitan, Grammatical Gender, Latin Neuter, Explainable NLP, Hybrid Tokenization  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/](https://en.papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/)  
 
 ## TL;DR
 For Medieval Occitan, a low-resource historical language, the authors established an explainable framework using mBERT + Hybrid Tokenization + Domain-adapted MLM. By decomposing the problem of "whether original Latin neuter nouns became masculine or feminine in Occitan" into morphological cues versus syntactic context, they quantified the evidence and found that suffix morphology serves as the largest single signal, while context (especially articles and adjectives) pushes the Macro-F1 from 0.665 to 0.929.

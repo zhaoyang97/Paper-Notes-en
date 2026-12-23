@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00970e86a208b164
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/moesd_unveil_speculative_decodings_potential_for_accelerating_sparse_moe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/moesd_unveil_speculative_decodings_potential_for_accelerating_sparse_moe/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoESD: Revealing the Potential of Speculative Decoding to Accelerate Sparse MoE
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.19645](https://arxiv.org/abs/2505.19645)  
 **Code**: N/A  
 **Area**: LLM Efficiency
-**Keywords**: Speculative Decoding, MoE Inference, Sparsity Analysis, Target Efficiency, Performance Modeling
+**Keywords**: Speculative Decoding, MoE Inference, Sparsity Analysis, Target Efficiency, Performance Modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/moesd_unveil_speculative_decodings_potential_for_accelerating_sparse_moe/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/moesd_unveil_speculative_decodings_potential_for_accelerating_sparse_moe/)  
 
 ## TL;DR
 

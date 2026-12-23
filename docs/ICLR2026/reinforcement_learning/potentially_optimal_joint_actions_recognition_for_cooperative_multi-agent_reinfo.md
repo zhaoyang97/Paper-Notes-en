@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b35dd434238c687
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Potentially Optimal Joint Actions Recognition for Cooperative Multi-Agent Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YQ1muQBDV4](https://openreview.net/forum?id=YQ1muQBDV4)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Multi-Agent  
-**Keywords**: Cooperative MARL, Value Decomposition, Weighted Training, Optimal Joint Actions, QMIX
+**Keywords**: Cooperative MARL, Value Decomposition, Weighted Training, Optimal Joint Actions, QMIX  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/](https://en.papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/)  
 
 ## TL;DR
 Ours proposes POW (Potentially Optimal Joint Actions Weighting), which uses an explicit joint-action-conditioned recognition module $Q_r$ to iteratively "identify" a set of potentially optimal joint actions and assign them higher training weights. This theoretically guarantees the recovery of the true optimal policy, bridging the gap between the "theoretical promise" and "heuristic approximation" of the WQMIX series. It consistently outperforms value-based SOTA in tasks such as Matrix Games, Predator-Prey, SMAC/SMACv2, and highway-env.

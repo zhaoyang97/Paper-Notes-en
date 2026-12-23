@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1de78d9a5115fd42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/boxdreamer_dreaming_box_corners_for_generalizable_object_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/boxdreamer_dreaming_box_corners_for_generalizable_object_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoxDreamer: Dreaming Box Corners for Generalizable Object Pose Estimation
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.07955](https://arxiv.org/abs/2504.07955)  
 **Code**: [https://zju3dv.github.io/boxdreamer](https://zju3dv.github.io/boxdreamer)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Object Pose Estimation, Sparse-View, 3D Bounding Box, Occlusion Handling, Generalizable
+**Keywords**: Object Pose Estimation, Sparse-View, 3D Bounding Box, Occlusion Handling, Generalizable  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/boxdreamer_dreaming_box_corners_for_generalizable_object_pose_estimation/](https://en.papernotes.org/ICCV2025/localization_slam/boxdreamer_dreaming_box_corners_for_generalizable_object_pose_estimation/)  
 
 ## TL;DR
 

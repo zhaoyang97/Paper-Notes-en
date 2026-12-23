@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2405cd92239c6b1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/causality_matters_how_temporal_information_emerges_in_video_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/causality_matters_how_temporal_information_emerges_in_video_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causality Matters: How Temporal Information Emerges in Video Language Models
 
 **Conference**: AAAI 2026
@@ -23,7 +26,8 @@ content_hash: 2405cd92239c6b1b
 **Authors**: Yumeng Shi, Quanyu Long, Yin Wu, Wenya Wang (NTU)
 **Code**: [github.com/ANDgate99/Causality-Matters](https://github.com/ANDgate99/Causality-Matters)  
 **Area**: Video Understanding
-**Keywords**: Video Language Models, Temporal Understanding, Causal Attention, Positional Encoding, Model Interpretability, Inference Acceleration
+**Keywords**: Video Language Models, Temporal Understanding, Causal Attention, Positional Encoding, Model Interpretability, Inference Acceleration  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/causality_matters_how_temporal_information_emerges_in_video_language_models/](https://en.papernotes.org/AAAI2026/video_understanding/causality_matters_how_temporal_information_emerges_in_video_language_models/)  
 
 ## TL;DR
 

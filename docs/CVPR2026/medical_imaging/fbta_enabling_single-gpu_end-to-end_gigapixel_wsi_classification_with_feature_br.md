@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2ad007fdd4ff2a63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/) for clean math rendering, diagrams, and cross-venue search.
+
 # FBTA: Enabling Single-GPU End-to-End Gigapixel WSI Classification with Feature Bridging and Translation Alignment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2ad007fdd4ff2a63
 **Code**: To be open-sourced (the paper states "The code will be available")  
 **Area**: Medical Imaging  
 **Keywords**: Computational Pathology, Whole Slide Image (WSI), Multiple Instance Learning (MIL), End-to-End Training, Feature Translation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/](https://en.papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/)  
 
 ## TL;DR
 FBTA employs "pseudo-bag proxy + feature translation + three-view consistency constraint" to compress Multiple Instance Learning (MIL) of gigapixel Whole Slide Images (WSI) into a single 24GB GPU for true end-to-end training. Compared to direct full-image end-to-end approaches, it achieves a speedup of over 100$\times$ and provides plug-and-play performance gains across three MIL architectures and two feature extractors (e.g., ABMIL accuracy +15.8% on STAD).

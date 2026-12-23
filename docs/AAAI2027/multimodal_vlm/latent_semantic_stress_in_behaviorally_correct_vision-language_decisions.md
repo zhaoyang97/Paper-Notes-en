@@ -12,12 +12,16 @@ tags:
 content_hash: ad8def01ff25f2db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/latent_semantic_stress_in_behaviorally_correct_vision-language_decisions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/latent_semantic_stress_in_behaviorally_correct_vision-language_decisions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Semantic Stress in Behaviorally Correct Vision-Language Decisions
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.01531](https://arxiv.org/abs/2612.01531)  
 **Area**: Multimodal VLM  
 **Keywords**: latent semantic stress, vision-language models, representation analysis, option order, activation intervention  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/latent_semantic_stress_in_behaviorally_correct_vision-language_decisions/](https://en.papernotes.org/AAAI2027/multimodal_vlm/latent_semantic_stress_in_behaviorally_correct_vision-language_decisions/)  
 
 ## TL;DR
 

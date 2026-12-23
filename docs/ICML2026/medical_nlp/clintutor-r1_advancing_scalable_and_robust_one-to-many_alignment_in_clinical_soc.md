@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bedaa3c9779bf298
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_nlp/clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_nlp/clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: bedaa3c9779bf298
 **Code**: https://github.com/Zhitao-He/ClinTutor-R1  
 **Area**: Medical NLP  
 **Keywords**: Clinical Education, One-to-Many Alignment, Socratic Teaching, Multi-Agent Simulation, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ICML2026/medical_nlp/clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/](https://en.papernotes.org/ICML2026/medical_nlp/clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/)  
 
 ## TL;DR
 

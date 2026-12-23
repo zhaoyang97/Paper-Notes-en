@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d5e2375698eeafa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_EcoAlign_An_Economically_Rational_Framework_for_Efficient_LVLM_Alignment_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: RLHF Alignment  
-**Keywords**: LVLM Alignment, Inference-time Safety, Graph-of-Thought Search, Economic Rationality, Weakest-link Safety
+**Keywords**: LVLM Alignment, Inference-time Safety, Graph-of-Thought Search, Economic Rationality, Weakest-link Safety  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/](https://en.papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/)  
 
 ## TL;DR
 EcoAlign reframes the inference-time alignment of Large Vision-Language Models (LVLMs) as an "optimal path search problem under a limited compute budget." It utilizes a Net Present Value (NPV)-like look-ahead function to score candidate actions on a dynamically constructed Graph-of-Thought, balancing safety, utility, and cost while defining path safety via the "weakest link" principle to achieve superior safety and utility at lower compute costs.

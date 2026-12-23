@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34d0560c28f2452d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/quantifying_task-relevant_representational_similarity_using_decision_variable_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/quantifying_task-relevant_representational_similarity_using_decision_variable_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Task-Relevant Representational Similarity Using Decision Variable Correlation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.02164](https://arxiv.org/abs/2506.02164)  
 **Code**: [github.com/wei-bbc-lab/DVC](https://github.com/wei-bbc-lab/DVC)  
 **Area**: Computational Neuroscience / Representational Similarity Analysis
-**Keywords**: Decision Variable Correlation, Brain-Model Alignment, Representational Similarity, Signal Detection Theory, Visual Cortex
+**Keywords**: Decision Variable Correlation, Brain-Model Alignment, Representational Similarity, Signal Detection Theory, Visual Cortex  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/quantifying_task-relevant_representational_similarity_using_decision_variable_co/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/quantifying_task-relevant_representational_similarity_using_decision_variable_co/)  
 
 ## TL;DR
 

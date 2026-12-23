@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8af32e992ef133a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/head_pursuit_probing_attention_specialization_in_multimodal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/head_pursuit_probing_attention_specialization_in_multimodal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Head Pursuit: Probing Attention Specialization in Multimodal Transformers
 
 **Conference**: NeurIPS2025 Spotlight  
 **arXiv**: [2510.21518](https://arxiv.org/abs/2510.21518)  
 **Code**: [GitHub](https://github.com/lorenzobasile/HeadPursuit)  
 **Area**: Image Generation
-**Keywords**: [attention head specialization, Matching Pursuit, Logit Lens, model editing, vision-language model]
+**Keywords**: [attention head specialization, Matching Pursuit, Logit Lens, model editing, vision-language model]  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/head_pursuit_probing_attention_specialization_in_multimodal/](https://en.papernotes.org/NeurIPS2025/image_generation/head_pursuit_probing_attention_specialization_in_multimodal/)  
 
 ## TL;DR
 

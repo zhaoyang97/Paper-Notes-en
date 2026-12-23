@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dd4c3f54d3a9322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/computational_biology/aroma_augmented_reasoning_over_a_multimodal_architecture_for_virtual_cell_geneti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/computational_biology/aroma_augmented_reasoning_over_a_multimodal_architecture_for_virtual_cell_geneti/) for clean math rendering, diagrams, and cross-venue search.
+
 # AROMA: Augmented Reasoning Over a Multimodal Architecture for Virtual Cell Genetic Perturbation Modeling
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.20263](https://arxiv.org/abs/2604.20263)  
 **Code**: [github](https://github.com/blazerye/AROMA)  
 **Area**: Medical Imaging / Bioinformatics  
-**Keywords**: Virtual cell modeling, genetic perturbation prediction, multimodal fusion, knowledge graph, reinforcement learning reasoning
+**Keywords**: Virtual cell modeling, genetic perturbation prediction, multimodal fusion, knowledge graph, reinforcement learning reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/computational_biology/aroma_augmented_reasoning_over_a_multimodal_architecture_for_virtual_cell_geneti/](https://en.papernotes.org/ACL2026/computational_biology/aroma_augmented_reasoning_over_a_multimodal_architecture_for_virtual_cell_geneti/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1d2d2ab92f6d012d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Epistemic Uncertainty Quantification To Improve Decisions From Black-Box Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JfiwaTxhI8](https://openreview.net/forum?id=JfiwaTxhI8)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Uncertainty Quantification  
-**Keywords**: Epistemic uncertainty, grouping loss, calibration, decision risk, LLM cascade
+**Keywords**: Epistemic uncertainty, grouping loss, calibration, decision risk, LLM cascade  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/](https://en.papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/)  
 
 ## TL;DR
 This paper proposes a set of **bin-free, asymptotically consistent, and sample-efficient** estimators to quantify the epistemic uncertainty remaining beyond black-box model calibration—specifically grouping loss and per-sample excess decision risk. These estimators are used to audit the confidence reliability of 27 open-source LLMs and to construct LLM cascades triggered by epistemic risk, achieving higher accuracy at a lower cost.

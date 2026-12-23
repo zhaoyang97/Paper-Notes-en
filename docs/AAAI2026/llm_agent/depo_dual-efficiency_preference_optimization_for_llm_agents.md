@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b593aa150f92ae0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEPO: Dual-Efficiency Preference Optimization for LLM Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.15392](https://arxiv.org/abs/2511.15392)  
 **Code**: [https://opencausalab.github.io/DEPO](https://opencausalab.github.io/DEPO)  
 **Area**: Agent / LLM
-**Keywords**: LLM Agent efficiency optimization, preference optimization, KTO, dual-efficiency, reinforcement learning
+**Keywords**: LLM Agent efficiency optimization, preference optimization, KTO, dual-efficiency, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/](https://en.papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/)  
 
 ## TL;DR
 

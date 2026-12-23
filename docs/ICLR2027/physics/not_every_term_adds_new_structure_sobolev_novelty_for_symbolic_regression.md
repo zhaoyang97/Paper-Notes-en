@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: d9fe985e352a8300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.32597](https://arxiv.org/abs/2609.32597)  
 **OpenReview**: [https://openreview.net/forum?id=ZHTY2bR0ee](https://openreview.net/forum?id=ZHTY2bR0ee)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Symbolic Regression, Sobolev Space, Structural Independence, Scientific Discovery, Turbulence Modeling
+**Keywords**: Symbolic Regression, Sobolev Space, Structural Independence, Scientific Discovery, Turbulence Modeling  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/](https://en.papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/)  
 
 ## TL;DR
 This paper introduces **Sobolev Novelty**, a candidate-internal measure of term-level structural independence based on leave-one-term-out reconstruction residuals over function values and exact first-order derivatives, along with a tuning-free threshold $\tau_{\mathrm{id}}=1/\sqrt{10}$ that acts as a lightweight plug-in to boost GP, MCTS, LLM-guided search, generative pretraining, and coupled turbulence closure discovery.

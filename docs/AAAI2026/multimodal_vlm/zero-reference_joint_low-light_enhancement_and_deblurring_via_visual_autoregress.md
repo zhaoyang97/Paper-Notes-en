@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8d1950345f3de64b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/zero-reference_joint_low-light_enhancement_and_deblurring_via_visual_autoregress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/zero-reference_joint_low-light_enhancement_and_deblurring_via_visual_autoregress/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Reference Joint Low-Light Enhancement and Deblurring via Visual Autoregressive Modeling with VLM-Derived Modulation
 
 **Conference**: AAAI 2026  
@@ -23,7 +26,8 @@ content_hash: 8d1950345f3de64b
 **Authors**: Wei Dong, Han Zhou, Junwei Lin, Jun Chen  
 **Code**: [LowLevelAI/VAR-LIDE](https://github.com/LowLevelAI/VAR-LIDE)  
 **Area**: Multimodal VLM  
-**Keywords**: Low-light enhancement, deblurring, visual autoregressive model, VLM perceptual prior, unsupervised, frequency-domain phase modulation
+**Keywords**: Low-light enhancement, deblurring, visual autoregressive model, VLM perceptual prior, unsupervised, frequency-domain phase modulation  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/zero-reference_joint_low-light_enhancement_and_deblurring_via_visual_autoregress/](https://en.papernotes.org/AAAI2026/multimodal_vlm/zero-reference_joint_low-light_enhancement_and_deblurring_via_visual_autoregress/)  
 
 ## TL;DR
 

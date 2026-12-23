@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f89b58629e072ee5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/spiketrack_high-performance_and_energy-efficient_event-based_object_tracking_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/spiketrack_high-performance_and_energy-efficient_event-based_object_tracking_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpikeTrack: High-performance and Energy-efficient Event-Based Object Tracking with Spiking Neural Network
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SpikeTrack_High-performance_and_Energy-efficient_Event-Based_Object_Tracking_with_Spiking_Neural_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding (Event-based Object Tracking / Spiking Neural Networks)  
-**Keywords**: Event Camera, Single Object Tracking, Spiking Neural Network, Spiking Transformer, Energy Efficiency
+**Keywords**: Event Camera, Single Object Tracking, Spiking Neural Network, Spiking Transformer, Energy Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/spiketrack_high-performance_and_energy-efficient_event-based_object_tracking_wit/](https://en.papernotes.org/CVPR2026/video_understanding/spiketrack_high-performance_and_energy-efficient_event-based_object_tracking_wit/)  
 
 ## TL;DR
 SpikeTrack utilizes a **pure spike-driven** Spiking Transformer for event-based single object tracking. By employing a "Multi-Search-Single-Template (MSST)" training paradigm, it feeds the inherent temporal continuity of tracking into the membrane potential accumulation of the SNN. Furthermore, "Dynamic Integer LIF (DI-LIF)" neurons adaptively adjust the spike firing upper limit based on input sparsity. It achieves SOTA accuracy on FE108, FELT, and VisEvent benchmarks, while consuming only 6.6% of the energy and 25.8% of the parameters compared to the second-best method.

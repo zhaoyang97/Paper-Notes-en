@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccf795a847990ef8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Parameter Sharing for LLM Fine-Tuning with Multiple LoRAs
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2509.25414](https://arxiv.org/abs/2509.25414)  
 **Code**: https://github.com/OptMN-Lab/ALoRA  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning / Federated Fine-Tuning  
-**Keywords**: LoRA, Parameter Sharing, Multi-task Fine-Tuning, Federated Learning, Communication Compression
+**Keywords**: LoRA, Parameter Sharing, Multi-task Fine-Tuning, Federated Learning, Communication Compression  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/](https://en.papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/)  
 
 ## TL;DR
 This paper overturns the common assumption that "multiple LoRAs should share the A matrix" by demonstrating that the similarity of A primarily stems from identical initialization rather than shared knowledge. It proposes ALoRA and Fed-ALoRA, which share the B matrix, achieving a balance between performance, fairness, and communication efficiency in multi-task and federated fine-tuning scenarios.

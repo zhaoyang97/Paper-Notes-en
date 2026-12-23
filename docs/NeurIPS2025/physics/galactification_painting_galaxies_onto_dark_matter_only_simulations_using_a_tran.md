@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26dfd33c0f11b8ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/) for clean math rendering, diagrams, and cross-venue search.
+
 # Galactification: Painting Galaxies onto Dark Matter Only Simulations Using a Transformer-Based Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.08438](https://arxiv.org/abs/2511.08438)  
 **Code**: None  
 **Area**: Physics & Scientific Computing  
-**Keywords**: cosmological simulation, Transformer, dark matter, galaxy generation, conditional generative model
+**Keywords**: cosmological simulation, Transformer, dark matter, galaxy generation, conditional generative model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/](https://en.papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/)  
 
 ## TL;DR
 This paper proposes a multimodal Transformer encoder–decoder framework that takes density and velocity fields from inexpensive dark matter N-body simulations as input and autoregressively generates galaxy catalogs (positions + physical properties). The model faithfully reproduces hydrodynamical simulation results across multiple statistical metrics while achieving approximately 100× computational speedup.

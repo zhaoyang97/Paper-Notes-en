@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: b15c81e041993236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Entropy of Context Length Scaling in LLMs
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: b15c81e041993236
 **Code**: [https://github.com/JingzheShi/NLPCtlScalingAndBounds](https://github.com/JingzheShi/NLPCtlScalingAndBounds)  
 **Area**: Language Modeling Theory / Context Length Scaling / Physics Perspective  
 **Keywords**: Long Context, Intrinsic Entropy, Bayes Risk, Approximation Loss, Optimal Context Length, Scaling Law  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/](https://en.papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/)  
 
 ## TL;DR
 This paper decomposes the total loss of language modeling into two terms: "Bayes risk, which decreases as context length increases" and "approximation loss, which increases as context length increases." By introducing **Intrinsic Entropy**, the Bayes risk is strictly linked to context length, explaining the counter-intuitive phenomenon that "longer context is not necessarily better" and deriving an **optimal context length** determined by the training data volume.

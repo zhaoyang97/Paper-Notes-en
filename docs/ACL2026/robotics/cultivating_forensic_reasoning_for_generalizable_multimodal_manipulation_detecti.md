@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa14db8c54c1721d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cultivating Forensic Reasoning for Generalizable Multimodal Manipulation Detection
 
 **Conference**: ACL2026  
 **arXiv**: [2603.01993](https://arxiv.org/abs/2603.01993)  
 **Code**: https://github.com/YcZhangSing/REFORM  
 **Area**: Multimodal Forensics / AIGC Detection  
-**Keywords**: Multimodal Forgery Detection, Forensic Reasoning, GRPO, Forgery Localization, ROM Dataset
+**Keywords**: Multimodal Forgery Detection, Forensic Reasoning, GRPO, Forgery Localization, ROM Dataset  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/](https://en.papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/)  
 
 ## TL;DR
 This paper proposes REFORM, shifting multimodal forgery detection from "direct label fitting" to "learning a verifiable forensic reasoning process." Through the ROM reasoning-annotated dataset, dual decoders, and GRPO training, REFORM achieves superior cross-domain generalization and interpretable detection results on ROM, DGM4, and MMFakeBench.

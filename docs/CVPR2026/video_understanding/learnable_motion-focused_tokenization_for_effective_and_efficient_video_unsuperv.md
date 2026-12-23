@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8502cd7ea034f50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnable Motion-Focused Tokenization for Effective and Efficient Video Unsupervised Domain Adaptation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Learnable_Motion-Focused_Tokenization_for_Effective_and_Efficient_Video_Unsupervised_Domain_CVPR_2026_paper.html)  
 **Code**: Not provided in the paper (⚠️ subject to the original text)  
 **Area**: Video Understanding / Action Recognition / Unsupervised Domain Adaptation  
-**Keywords**: Video Domain Adaptation, Action Recognition, Token Pruning, Motion-Focused, RL-based Thresholding
+**Keywords**: Video Domain Adaptation, Action Recognition, Token Pruning, Motion-Focused, RL-based Thresholding  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/](https://en.papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/)  
 
 ## TL;DR
 LMFT quantifies the motion intensity of each patch using the "L1 motion difference of tokens from adjacent frames" in video domain adaptation. It then utilizes reinforcement learning to learn a fine-tunable motion threshold to discard low-motion (background) tokens, feeding only action-related tokens into the ViT. This simultaneously mitigates domain shift caused by labels/backgrounds and reduces training time by 10–20 times.

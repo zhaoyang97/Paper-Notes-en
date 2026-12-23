@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 71ad7ad2f60b1377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Knowledge-and-Data-Driven Organic Reaction Prediction: RAG-Enhanced and Reasoning-Powered Hybrid System with LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gmHCxj1fYI](https://openreview.net/forum?id=gmHCxj1fYI)  
 **Area**: Computational Biology & Chemistry / LLM Reasoning / Retrieval-Augmented Generation  
-**Keywords**: Organic Reaction Prediction, RAG, Chain-of-Thought, GRPO, Retrosynthetic Verification
+**Keywords**: Organic Reaction Prediction, RAG, Chain-of-Thought, GRPO, Retrosynthetic Verification  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/](https://en.papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/)  
 
 ## TL;DR
 This paper proposes **Reaction-Thinker**, a hybrid organic reaction prediction system driven by both knowledge and data. It utilizes a classifier and a similarity-based retrieval library to divert samples: those with similar cases follow a RAG path (injecting reaction types and analogous cases into prompts), while those without follow a "CoT Reasoning + GRPO Reinforcement Learning" path. The system achieves an Exact Match of 89.86%, surpassing all compared LLMs and even traditional specialized models (Chemformer 88.13%).

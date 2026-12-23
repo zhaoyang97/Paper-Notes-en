@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0ce6e9eddb491fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inpaint4Drag: Repurposing Inpainting Models for Drag-Based Image Editing via Bidirectional Warping
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.04582](https://arxiv.org/abs/2509.04582)  
 **Code**: [Project Page](https://visual-ai.github.io/inpaint4drag)  
 **Area**: Image Generation / Image Editing
-**Keywords**: Drag-based editing, image inpainting, bidirectional warping, real-time preview, pixel-space deformation
+**Keywords**: Drag-based editing, image inpainting, bidirectional warping, real-time preview, pixel-space deformation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/](https://en.papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/)  
 
 ## TL;DR
 

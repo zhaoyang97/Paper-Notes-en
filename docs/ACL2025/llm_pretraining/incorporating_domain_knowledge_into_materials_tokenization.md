@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a5f64ccf12ac9ade
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incorporating Domain Knowledge into Materials Tokenization
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: a5f64ccf12ac9ade
 **Authors**: Yerim Oh, Jun-Hyung Park, Junho Kim, SungHo Kim, SangKeun Lee  
 **Institutions**: Korea University, Hankuk University of Foreign Studies  
 **Area**: LLM Pre-training  
-**Keywords**: Materials Science, Tokenization, Domain Knowledge, BPE/WordPiece, Concept Detection, MatDetector
+**Keywords**: Materials Science, Tokenization, Domain Knowledge, BPE/WordPiece, Concept Detection, MatDetector  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/](https://en.papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85ea59504f8f5a14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ghosts in the Point Clouds: De-glaring LiDAR in the Transient Domain
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.24753](https://arxiv.org/abs/2605.24753)  
 **Code**: None (Project page wisionlab.com/project/deglaring-LiDAR)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Internal Multipath Glare, Transient Domain, Glare Spread Function (GSF), Photon Pileup, Training-free De-glaring
+**Keywords**: Internal Multipath Glare, Transient Domain, Glare Spread Function (GSF), Photon Pileup, Training-free De-glaring  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/](https://en.papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/)  
 
 ## TL;DR
 Addressing internal multipath glare in new-generation solid-state single-photon LiDAR—which creates "ghost" objects and obscures real ones—this paper models glare as a **linear, scene-independent Glare Spread Function (GSF)**. The method processes low-level echoes per pixel before point cloud formation: it uses the method of moments to correct photon pileup distortion, predicts glare contributions with the GSF, and applies a binomial likelihood confidence measure to distinguish true signals from glare. It is training-free and deployable on unmodified commercial sensors.

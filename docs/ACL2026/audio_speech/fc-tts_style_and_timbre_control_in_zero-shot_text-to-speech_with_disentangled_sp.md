@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4d54553fcc916b43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # FC-TTS: Style and Timbre Control in Zero-Shot Text-to-Speech with Disentangled Speech Representations
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 4d54553fcc916b43
 **Code**: Audio demo: https://qualcomm-ai-research.github.io/fc-tts  
 **Area**: Speech Synthesis / Controllable TTS  
 **Keywords**: Zero-shot TTS, Timbre control, Style control, FACodec, flow matching  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/](https://en.papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/)  
 
 ## TL;DR
 FC-TTS utilizes disentangled speech representations from FACodec as conditioning sources. Through two-stage spectrogram generation, a VQ-VAE style encoder, and a conditional consistency loss, it separates timbre and speaking style—originally entangled within a single reference in zero-shot TTS—into two independently controllable inputs.

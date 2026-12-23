@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 06162dfe5efaca95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/designing_affine-invariant_neural_networks_for_photometric_corruption_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/designing_affine-invariant_neural_networks_for_photometric_corruption_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing Affine-Invariant Neural Networks for Photometric Corruption Robustness and Generalization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 06162dfe5efaca95
 **Code**: https://github.com/MounirMessaoudi/SEqSi  
 **Area**: Safety  
 **Keywords**: Photometric Robustness, Affine Invariance, Equivariant Neural Networks, Biological Image Analysis, Out-of-Distribution Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/designing_affine-invariant_neural_networks_for_photometric_corruption_robustness/](https://en.papernotes.org/ICLR2026/llm_safety/designing_affine-invariant_neural_networks_for_photometric_corruption_robustness/)  
 
 ## TL;DR
 

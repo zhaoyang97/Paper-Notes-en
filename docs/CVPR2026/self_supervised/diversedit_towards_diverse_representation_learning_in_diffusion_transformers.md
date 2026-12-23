@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 212645ecfbcfce4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiverseDiT: Towards Diverse Representation Learning in Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04239](https://arxiv.org/abs/2603.04239)  
 **Code**: [Available](https://github.com/kobeshegu/DiverseDiT)  
 **Area**: Self-Supervised/Representation Learning  
-**Keywords**: Diffusion Transformer, Representation Diversity, Long Residual Connection, Diversity Loss, Image Generation
+**Keywords**: Diffusion Transformer, Representation Diversity, Long Residual Connection, Diversity Loss, Image Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/](https://en.papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/)  
 
 ## TL;DR
 

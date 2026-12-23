@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8344e98bfa65d0ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboTron-Sim: Improving Real-World Driving via Simulated Hard-Case
 
 **Conference**: ICCV2025
 **arXiv**: [2508.04642](https://arxiv.org/abs/2508.04642)  
 **Code**: [Project Page](https://stars79689.github.io/RoboTron-Sim)  
 **Area**: Autonomous Driving / Sim2Real
-**Keywords**: End-to-end autonomous driving, Sim2Real transfer, multimodal large language models, simulation data augmentation, hard-case scenarios
+**Keywords**: End-to-end autonomous driving, Sim2Real transfer, multimodal large language models, simulation data augmentation, hard-case scenarios  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/](https://en.papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/)  
 
 ## TL;DR
 This paper proposes RoboTron-Sim, a framework that constructs a hard-case simulation dataset (HASS), introduces Scenario-aware Prompt Engineering (SPE) and an Image-to-Ego encoder (I2E), enabling MLLMs to effectively leverage simulated hard cases to improve real-world driving performance. On nuScenes hard scenarios, it achieves ~48% reduction in L2 distance and ~46% reduction in collision rate, establishing state-of-the-art open-loop planning performance.

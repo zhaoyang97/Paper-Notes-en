@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c728f8cf20dbdda5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Information Thresholding for Sufficient and Necessary Circuits
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cho_Global_Information_Thresholding_for_Sufficient_and_Necessary_Circuits_CVPR_2026_paper.html)  
 **Code**: None (Not provided by authors)  
 **Area**: Mechanistic Interpretability / AI Safety  
-**Keywords**: Mechanistic interpretability, circuit discovery, sufficiency and necessity, global threshold, retention-calibrated performance
+**Keywords**: Mechanistic interpretability, circuit discovery, sufficiency and necessity, global threshold, retention-calibrated performance  
+**Web**: [https://en.papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/](https://en.papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/)  
 
 ## TL;DR
 Addressing the common pain point where automatic circuit discovery relies on "manual fixed budgets" (fixed top-k), this paper moves away from pre-defining circuit size. Instead, it scores edges (using signed integrated gradients) and automatically searches for a single global threshold $\tau$ based on a "model behavior retention" target. This makes the circuit size a result of "retaining behavior" rather than a hyperparameter. Ours achieves optimal or near-optimal CPR/CMD on the MIB benchmark and improves both sufficiency and necessity diagnostics on GPT-2 IOI.

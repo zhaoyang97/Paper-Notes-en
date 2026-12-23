@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 777124c42c851749
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic-Guided Global-Local Collaborative Prompt Learning for Few-Shot Class Incremental Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Semantic-Guided_Global-Local_Collaborative_Prompt_Learning_for_Few-Shot_Class_Incremental_Learning_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Few-Shot Class-Incremental Learning / Prompt Learning / Vision-Language Models  
-**Keywords**: FSCIL, Prompt Learning, CLIP, Optimal Transport, LLM Semantic Distillation
+**Keywords**: FSCIL, Prompt Learning, CLIP, Optimal Transport, LLM Semantic Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/](https://en.papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/)  
 
 ## TL;DR
 SGLC utilizes a frozen CLIP as a backbone and adapts to FSCIL using a dual-layer prompt learning approach consisting of "global vision-text prototype alignment + local attribute-multiview optimal transport alignment." LLM-generated semantic descriptions serve as teachers via knowledge distillation for both prompt layers, leading to comprehensive improvements over previous SOTA on miniImageNet, CIFAR-100, and CUB200 benchmarks.

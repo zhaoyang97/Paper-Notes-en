@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21bd0a1932604772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/test-time_iterative_error_correction_for_efficient_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/test-time_iterative_error_correction_for_efficient_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Iterative Error Correction for Efficient Diffusion Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.06250](https://arxiv.org/abs/2511.06250)  
 **Code**: [GitHub](https://github.com/zysxmu/IEC)  
 **Area**: Diffusion Models / Model Efficiency / Test-Time Optimization  
-**Keywords**: Iterative Error Correction, Test-Time Augmentation, Quantized Diffusion, Feature Caching, Error Propagation
+**Keywords**: Iterative Error Correction, Test-Time Augmentation, Quantized Diffusion, Feature Caching, Error Propagation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/test-time_iterative_error_correction_for_efficient_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/test-time_iterative_error_correction_for_efficient_diffusion_models/)  
 
 ## TL;DR
 

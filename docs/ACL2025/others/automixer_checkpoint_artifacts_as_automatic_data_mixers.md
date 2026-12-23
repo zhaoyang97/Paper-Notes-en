@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fac550dd63d32750
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoMixer: Checkpoint Artifacts as Automatic Data Mixers
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.21910](https://arxiv.org/abs/2506.21910)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Data Mixing, Checkpoint Utilization, Influence Functions, Pre-training, Reasoning Benchmarks
+**Keywords**: Data Mixing, Checkpoint Utilization, Influence Functions, Pre-training, Reasoning Benchmarks  
+**Web**: [https://en.papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/](https://en.papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/)  
 
 ## TL;DR
 

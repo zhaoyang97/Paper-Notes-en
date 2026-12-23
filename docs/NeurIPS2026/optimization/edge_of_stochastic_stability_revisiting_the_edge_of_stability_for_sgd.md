@@ -13,13 +13,17 @@ tags:
   - "Catapult Mechanism"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edge of Stochastic Stability: Revisiting the Edge of Stability for SGD
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2412.20553](https://arxiv.org/abs/2412.20553)  
 **Code**: [https://github.com/arseniqum/edge-of-stochastic-stability](https://github.com/arseniqum/edge-of-stochastic-stability)  
 **Area**: Optimization  
-**Keywords**: Edge of Stochastic Stability, Batch Sharpness, SGD Dynamics, Progressive Sharpening, Catapult Mechanism
+**Keywords**: Edge of Stochastic Stability, Batch Sharpness, SGD Dynamics, Progressive Sharpening, Catapult Mechanism  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/](https://en.papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/)  
 
 ## TL;DR
 Reveals that mini-batch SGD under MSE loss does not stabilize at the full-batch Hessian top eigenvalue $\lambda_{\max} \approx 2/\eta$, but instead enters an "Edge of Stochastic Stability" (EoSS) governed by Batch Sharpness (the expected Rayleigh quotient of mini-batch Hessians along their gradients) saturating at $2/\eta$, explaining why smaller batch sizes intrinsically select flatter minima.

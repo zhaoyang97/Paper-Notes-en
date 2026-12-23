@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4af7c4aa0275efde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/evograph-r1_self-evolving_multimodal_knowledge_hypergraphs_for_agentic_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/evograph-r1_self-evolving_multimodal_knowledge_hypergraphs_for_agentic_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoGraph-R1: Self-Evolving Multimodal Knowledge Hypergraphs for Agentic Retrieval
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4af7c4aa0275efde
 **Code**: To be confirmed (No repository link provided in the paper)  
 **Area**: Multimodal VLM / Agentic Retrieval  
 **Keywords**: Multimodal GraphRAG, Self-evolving Knowledge Graph, Hypergraph, MDP/Reinforcement Learning, Agentic Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/evograph-r1_self-evolving_multimodal_knowledge_hypergraphs_for_agentic_retrieval/](https://en.papernotes.org/CVPR2026/multimodal_vlm/evograph-r1_self-evolving_multimodal_knowledge_hypergraphs_for_agentic_retrieval/)  
 
 ## TL;DR
 EvoGraph-R1 redefines the knowledge hypergraph in multimodal GraphRAG from a static data structure—"built offline, queried once"—into an MDP environment that co-evolves with the reasoning process. Agents continuously perform four actions: "Query Graph / Web Search / Edit Graph / Answer" to insert, refine, and prune the hypergraph. Optimized end-to-end with GRPO, the system achieves SOTA performance on both multimodal VQA and text-only QA benchmarks.

@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 33997cc4cb857243
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoETok: Sparse Expert Routing for 1D Visual Tokenizers
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=iDTOFa9PjK](https://openreview.net/forum?id=iDTOFa9PjK)  
 **Paper**: [Project Page](https://gjhhust.github.io/moetok-project)  
 **Area**: Image Generation  
-**Keywords**: 1D visual tokenization, sparse expert routing, mixture of experts, autoregressive image generation, unified multimodal modeling
+**Keywords**: 1D visual tokenization, sparse expert routing, mixture of experts, autoregressive image generation, unified multimodal modeling  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/](https://en.papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/)  
 
 ## TL;DR
 This paper reveals that semantically supervised 1D visual tokenizers spontaneously differentiate learnable queries into semantic Content queries and fine-grained Detail queries, and introduces MoETok with sparse encoder MoE routing to achieve 0.76 rFID, 80.4% zero-shot accuracy, and 1.39 gFID on ImageNet under matched active compute, while reaching 87.61 on DPG-Bench and 40.04 GM on GenEval2 in a unified 4B autoregressive model.

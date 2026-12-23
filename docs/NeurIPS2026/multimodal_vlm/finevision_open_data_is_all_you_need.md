@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: b540fd8786dcf1d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineVision: Open Data Is All You Need
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.17269](https://arxiv.org/abs/2510.17269)  
 **Code**: [https://github.com/huggingface/large-scale-image-deduplication](https://github.com/huggingface/large-scale-image-deduplication)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Dataset, Data Curation, Decontamination, GUI Action Space, Vision-Language Models
+**Keywords**: Multimodal Dataset, Data Curation, Decontamination, GUI Action Space, Vision-Language Models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/)  
 
 ## TL;DR
 FineVision curates and unifies over 200 public multimodal sources into an open 24.3M-sample, 88.9M-turn instruction dataset with a standardized GUI action space and rigorous SSCD-based decontamination, consistently outperforming existing open-data mixtures across 11 standard benchmarks.

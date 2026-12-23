@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac741d26d7cbeb21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/macp_minimal_yet_mighty_adaptation_via_hierarchical_cosine_projection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/macp_minimal_yet_mighty_adaptation_via_hierarchical_cosine_projection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaCP: Minimal yet Mighty Adaptation via Hierarchical Cosine Projection
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.09103](https://arxiv.org/abs/2410.09103)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Parameter-Efficient Fine-Tuning, Discrete Cosine Transform, Frequency Domain Learning, LoRA, Model Adaptation
+**Keywords**: Parameter-Efficient Fine-Tuning, Discrete Cosine Transform, Frequency Domain Learning, LoRA, Model Adaptation  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/macp_minimal_yet_mighty_adaptation_via_hierarchical_cosine_projection/](https://en.papernotes.org/ACL2025/model_compression/macp_minimal_yet_mighty_adaptation_via_hierarchical_cosine_projection/)  
 
 ## TL;DR
 

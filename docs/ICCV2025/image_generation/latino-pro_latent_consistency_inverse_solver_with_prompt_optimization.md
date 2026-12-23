@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 257623cb17c74df1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LATINO-PRO: LAtent consisTency INverse sOlver with PRompt Optimization
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12615](https://arxiv.org/abs/2503.12615)  
 **Code**: Available  
 **Area**: Diffusion Models / Image Restoration
-**Keywords**: Inverse problem solving, latent consistency models, plug-and-play, prompt optimization, image reconstruction
+**Keywords**: Inverse problem solving, latent consistency models, plug-and-play, prompt optimization, image reconstruction  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/](https://en.papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/)  
 
 ## TL;DR
 

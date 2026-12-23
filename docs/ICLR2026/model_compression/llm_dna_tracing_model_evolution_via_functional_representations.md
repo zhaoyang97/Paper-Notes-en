@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ac7e85ff4f51ddc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM DNA: Tracing Model Evolution via Functional Representations
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2509.24496](https://arxiv.org/abs/2509.24496)  
 **Code**: [GitHub](https://github.com/Xtra-Computing/LLM-DNA)  
 **Area**: Model Compression  
-**Keywords**: LLM DNA, model phylogenetic tree, functional representations, phylogenetic analysis, model provenance
+**Keywords**: LLM DNA, model phylogenetic tree, functional representations, phylogenetic analysis, model provenance  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/](https://en.papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/)  
 
 ## TL;DR
 Starting from a biological DNA analogy, this paper mathematically defines LLM DNA as a low-dimensional bi-Lipschitz representation of model functional behavior. It proves that this representation satisfies heredity and genetic determinism properties, and designs a training-free RepTrace pipeline to extract DNA and construct phylogenetic trees for 305 LLMs.

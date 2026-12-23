@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f0cdc79b1707f813
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/formalizing_the_binding_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/formalizing_the_binding_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Formalizing the Binding Problem
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.03976](https://arxiv.org/abs/2606.03976)  
 **Code**: https://github.com/KordingLab/formalizing-the-binding-problem  
 **Area**: Interpretability / Representation Analysis / Vision Transformer  
-**Keywords**: Binding Problem, Information-theoretic Probing, ViT Representations, Spatial tokens
+**Keywords**: Binding Problem, Information-theoretic Probing, ViT Representations, Spatial tokens  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/formalizing_the_binding_problem/](https://en.papernotes.org/ICML2026/interpretability/formalizing_the_binding_problem/)  
 
 ## TL;DR
 This paper formalizes the "binding problem in neural networks" as the mutual information $I(O;Z)$ regarding the object code $O$ within the representation $Z$. By designing autoregressive probabilistic probes to measure binding information in ViTs such as DINOv2 and CLIP, the study finds that the `[CLS]` token encodes <50% of binding information with a structure approximating a quadratic form, while an attention probe on the full set of spatial tokens recovers ~92% of the binding information.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da1c8ceba4a261f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/learning_occlusion-robust_vision_transformers_for_real-time_uav_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/learning_occlusion-robust_vision_transformers_for_real-time_uav_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Occlusion-Robust Vision Transformers for Real-Time UAV Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.09228](https://arxiv.org/abs/2504.09228)  
 **Code**: [https://github.com/wuyou3474/ORTrack](https://github.com/wuyou3474/ORTrack)  
 **Area**: Video Understanding / Object Tracking  
-**Keywords**: UAV tracking, occlusion robustness, Vision Transformer, knowledge distillation, spatial Cox process
+**Keywords**: UAV tracking, occlusion robustness, Vision Transformer, knowledge distillation, spatial Cox process  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/learning_occlusion-robust_vision_transformers_for_real-time_uav_tracking/](https://en.papernotes.org/CVPR2025/remote_sensing/learning_occlusion-robust_vision_transformers_for_real-time_uav_tracking/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 418a3b1cdce0197f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards True Speech-to-Speech Models Without Text Guidance
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zjaV5zmlkl](https://openreview.net/forum?id=zjaV5zmlkl)  
 **Code**: To be open-sourced (authors stated that code and models will be released)  
 **Area**: Speech Dialogue / Speech LLM / Multimodal Alignment  
-**Keywords**: Speech-to-speech, end-to-end speech LLM, modality-based layer split, frozen pre-training, streaming tokenizer
+**Keywords**: Speech-to-speech, end-to-end speech LLM, modality-based layer split, frozen pre-training, streaming tokenizer  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/](https://en.papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/)  
 
 ## TL;DR
 This paper proposes a **true speech-to-speech large model**: starting from a pre-trained text LLM (Qwen3-8B), it utilizes "modality-based layer split" and "frozen pre-training" to directly understand and generate speech without relying on intermediate text. It achieves SOTA performance in speech QA while almost completely recovering from the text capability degradation commonly seen when extending to new modalities.

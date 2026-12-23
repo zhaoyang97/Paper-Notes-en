@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cfd772bfbabaeeb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Latent Space for Understanding and Generation via Semantic Auto-encoder
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Unified_Latent_Space_for_Understanding_and_Generation_via_Semantic_Auto-encoder_CVPR_2026_paper.html)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Semantic Auto-encoder, Unified Latent Space, DINOv3, Latent Diffusion, Semantic Regularization
+**Keywords**: Semantic Auto-encoder, Unified Latent Space, DINOv3, Latent Diffusion, Semantic Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/](https://en.papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/)  
 
 ## TL;DR
 Addressing the fundamental trade-off where "semantic encoder latent spaces possess semantics but lose geometry, while reconstruction VAE latent spaces possess geometry but lack semantics," this paper utilizes a frozen DINOv3 as the encoder, combined with two-stage progressive training and a semantic regularization loss that aligns the student encoder with teacher features. The result is a unified latent space, the Semantic Auto-encoder (S-AE), which simultaneously supports high-fidelity reconstruction (rFID 0.06) and linear probing classification (ImageNet 81.9%).

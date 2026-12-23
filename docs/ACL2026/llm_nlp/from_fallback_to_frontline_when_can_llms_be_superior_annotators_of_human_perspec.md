@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 538fe4ec7d5f3c52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Fallback to Frontline: When Can LLMs be Superior Annotators of Human Perspectives?
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17968](https://arxiv.org/abs/2604.17968)  
 **Code**: https://github.com/shasanamin/llm-perspective-taking  
 **Area**: LLM Data Annotation / Perspective-Taking / Subjective Judgment / Bias-Variance Analysis  
-**Keywords**: Perspective-Taking, LLM as Annotator, Bias-Variance Decomposition, Subjective Annotation, Counter-intuitive Findings
+**Keywords**: Perspective-Taking, LLM as Annotator, Bias-Variance Decomposition, Subjective Annotation, Counter-intuitive Findings  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/](https://en.papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/)  
 
 ## TL;DR
 This paper reformulates "perspective-taking (PT)," a subjective annotation task long considered human-exclusive, as a "statistical estimation problem of the latent group mean $f^*(x,g)$." Using a tripartite decomposition of bias, variance, and correlation, it proves that in low-budget, broad-group, or out-group scenarios, LLMs are not merely cheap substitutes but **superior estimators** compared to in-group human annotators. It further identifies a "reasoning paradox" where enabling reasoning actually degrades performance.

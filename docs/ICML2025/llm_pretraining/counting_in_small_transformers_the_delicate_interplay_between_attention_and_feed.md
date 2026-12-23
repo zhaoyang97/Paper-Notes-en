@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f278400d7a42e798
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counting in Small Transformers: The Delicate Interplay between Attention and Feed-Forward Layers
 
 **Conference**: ICML2025  
 **arXiv**: [2407.11542](https://arxiv.org/abs/2407.11542)  
 **Code**: [GitHub](https://github.com/SPOC-group/counting-attention)  
 **Area**: Transformer Theory  
-**Keywords**: Transformer mechanistic analysis, counting task, attention-FFN interaction, embedding orthogonality, mechanistic interpretability
+**Keywords**: Transformer mechanistic analysis, counting task, attention-FFN interaction, embedding orthogonality, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/](https://en.papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/)  
 
 ## TL;DR
 

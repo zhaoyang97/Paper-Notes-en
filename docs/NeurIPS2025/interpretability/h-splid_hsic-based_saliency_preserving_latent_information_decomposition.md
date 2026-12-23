@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5308ecff3e873dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # H-SPLID: HSIC-based Saliency Preserving Latent Information Decomposition
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.20627](https://arxiv.org/abs/2510.20627)  
 **Code**: [GitHub](https://github.com/neu-spiral/H-SPLID)  
 **Area**: Representation Learning / Robustness  
-**Keywords**: Saliency feature learning, Latent space decomposition, HSIC, Adversarial robustness, Dimensionality compression
+**Keywords**: Saliency feature learning, Latent space decomposition, HSIC, Adversarial robustness, Dimensionality compression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/](https://en.papernotes.org/NeurIPS2025/interpretability/h-splid_hsic-based_saliency_preserving_latent_information_decomposition/)  
 
 ## TL;DR
 

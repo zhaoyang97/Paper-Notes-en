@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c4212b2894fce6bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mathmo_automated_mathematical_modeling_through_adaptive_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mathmo_automated_mathematical_modeling_through_adaptive_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # MATHMO: Automated Mathematical Modeling Through Adaptive Search
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c4212b2894fce6bf
 **Code**: TBD  
 **Area**: LLM Agent / Automated Mathematical Modeling / Multi-objective Search  
 **Keywords**: Mathematical Modeling Automation, Bi-level Adaptive Search, LLM Search Operator, Pareto Frontier, Surrogate Model Evaluation, Subjective Preference Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mathmo_automated_mathematical_modeling_through_adaptive_search/](https://en.papernotes.org/ICLR2026/llm_agent/mathmo_automated_mathematical_modeling_through_adaptive_search/)  
 
 ## TL;DR
 Mathematical modeling is formalized as a sequential decision-making problem under uncertainty. Using an LLM as a generation operator and surrogate evaluator, combined with a bi-level adaptive search that selects frameworks at the upper level and tunes models at the lower level, the system automatically produces a set of mathematical models forming a Pareto frontier across multiple (including subjective) objectives.

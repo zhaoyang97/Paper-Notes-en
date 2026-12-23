@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c66f07af29289ad8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/d-treerpo_towards_more_reliable_policy_optimization_for_diffusion_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/d-treerpo_towards_more_reliable_policy_optimization_for_diffusion_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # d-TreeRPO: Towards More Reliable Policy Optimization for Diffusion Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.09675](https://arxiv.org/abs/2512.09675)  
 **Code**: https://github.com/THU-BPM/d-TreeRPO (Available)  
 **Area**: Reinforcement Learning / Diffusion Language Models / Reasoning LLMs  
-**Keywords**: dLLM, GRPO, Tree-structured Rollout, Step-wise Advantage, Self-distillation
+**Keywords**: dLLM, GRPO, Tree-structured Rollout, Step-wise Advantage, Self-distillation  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/d-treerpo_towards_more_reliable_policy_optimization_for_diffusion_language_model/](https://en.papernotes.org/ACL2026/reinforcement_learning/d-treerpo_towards_more_reliable_policy_optimization_for_diffusion_language_model/)  
 
 ## TL;DR
 To address two major reliability bottlenecks in RL for Diffusion Language Models (dLLM)—sparse rewards and probability estimation bias—the authors propose d-TreeRPO. It organizes rollouts into a tree structure, calculating step-wise advantages bottom-up using verifiable rewards from leaf nodes. Simultaneously, it provides a theoretical proof that "higher model confidence leads to more accurate single-step forward probability estimation," and designs a time-scheduled self-distillation loss to sharpen the policy in later training stages. Tested on LLaDA-8B-Instruct, it achieves gains of +86.2% on Sudoku, +51.6% on Countdown, +4.5% on GSM8K, and +5.3% on Math500.

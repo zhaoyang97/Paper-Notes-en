@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6ada3c7d6cfe9464
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/lfq_logit-aware_final-block_quantization_for_boosting_the_generation_quality_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/lfq_logit-aware_final-block_quantization_for_boosting_the_generation_quality_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LFQ: Logit-aware Final-block Quantization for Boosting the Generation Quality of Low-Bit Quantized LLMs
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 6ada3c7d6cfe9464
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: Low-bit quantization, post-training quantization, cross-entropy alignment, generation quality, block-wise PTQ  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/lfq_logit-aware_final-block_quantization_for_boosting_the_generation_quality_of_/](https://en.papernotes.org/ICML2026/model_compression/lfq_logit-aware_final-block_quantization_for_boosting_the_generation_quality_of_/)  
 
 ## TL;DR
 Addressing the quality degradation of block-wise PTQ in generation tasks, LFQ replaces the quantization objective of the final Transformer block from MSE to logit-level cross-entropy loss. This aligns the token distribution of the quantized model with the full-precision model, consistently improving accuracy across generation benchmarks such as IFEval, GSM8K, MATH500, and AIME.

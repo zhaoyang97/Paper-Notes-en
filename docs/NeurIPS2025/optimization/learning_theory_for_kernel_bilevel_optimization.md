@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8fca62e9bc9db7c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_theory_for_kernel_bilevel_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_theory_for_kernel_bilevel_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Theory for Kernel Bilevel Optimization
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: 8fca62e9bc9db7c1
 **Authors**: Fares El Khoury (INRIA/Université Grenoble Alpes), Edouard Pauwels (Toulouse School of Economics), Samuel Vaiter (CNRS/Université Côte d'Azur), Michael Arbel (INRIA/Université Grenoble Alpes)
 **Code**: [fareselkhoury/KBO](https://github.com/fareselkhoury/KBO)  
 **Area**: Optimization
-**Keywords**: Bilevel Optimization, Kernel Methods, Generalization Theory, RKHS, Empirical Processes, U-processes, Implicit Differentiation
+**Keywords**: Bilevel Optimization, Kernel Methods, Generalization Theory, RKHS, Empirical Processes, U-processes, Implicit Differentiation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_theory_for_kernel_bilevel_optimization/](https://en.papernotes.org/NeurIPS2025/optimization/learning_theory_for_kernel_bilevel_optimization/)  
 
 ## TL;DR
 

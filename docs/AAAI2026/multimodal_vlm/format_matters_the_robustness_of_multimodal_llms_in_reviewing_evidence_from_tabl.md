@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b559a9acbf933ace
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/format_matters_the_robustness_of_multimodal_llms_in_reviewing_evidence_from_tabl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/format_matters_the_robustness_of_multimodal_llms_in_reviewing_evidence_from_tabl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Format Matters: The Robustness of Multimodal LLMs in Reviewing Evidence from Tables and Charts
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10075](https://arxiv.org/abs/2511.10075)  
 **Code**: [https://github.com/Alab-NII/tables-vs-charts](https://github.com/Alab-NII/tables-vs-charts)  
 **Area**: Multimodal VLM
-**Keywords**: Scientific claim verification, tables vs. charts, multimodal robustness, format sensitivity, evidence format
+**Keywords**: Scientific claim verification, tables vs. charts, multimodal robustness, format sensitivity, evidence format  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/format_matters_the_robustness_of_multimodal_llms_in_reviewing_evidence_from_tabl/](https://en.papernotes.org/AAAI2026/multimodal_vlm/format_matters_the_robustness_of_multimodal_llms_in_reviewing_evidence_from_tabl/)  
 
 ## TL;DR
 This paper systematically investigates the robustness of multimodal LLMs in verifying scientific claims using tables and charts as evidence. By extending SciTabAlign and ChartMimic into a table–chart aligned evaluation benchmark, the authors find that all 12 evaluated multimodal LLMs consistently perform better on table-based evidence than chart-based evidence, while human annotators perform consistently across both formats — revealing a critical weakness in current models' chart comprehension capabilities.

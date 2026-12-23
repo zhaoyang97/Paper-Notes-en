@@ -12,12 +12,16 @@ tags:
   - "Causal Ablation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Localization in Mixture-of-Experts LLMs Using Cross-Lingual Inconsistency
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.17102](https://arxiv.org/abs/2603.17102)  
 **Area**: Interpretability  
-**Keywords**: Mixture-of-Experts (MoE), Knowledge Localization, Cross-Lingual Inconsistency, Interpretability, Causal Ablation
+**Keywords**: Mixture-of-Experts (MoE), Knowledge Localization, Cross-Lingual Inconsistency, Interpretability, Causal Ablation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/](https://en.papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/)  
 
 ## TL;DR
 By turning the natural cross-lingual inconsistency of LLMs into a contrastive diagnostic tool, the proposed XICI framework isolates factual knowledge experts via statistical routing analysis, disabling over 40% of factual recall capabilities while ablating only ~0.3% of experts.

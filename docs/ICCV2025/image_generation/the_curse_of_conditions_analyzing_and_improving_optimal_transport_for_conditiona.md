@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2704b82a262c43ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/the_curse_of_conditions_analyzing_and_improving_optimal_transport_for_conditiona/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/the_curse_of_conditions_analyzing_and_improving_optimal_transport_for_conditiona/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Curse of Conditions: Analyzing and Improving Optimal Transport for Conditional Flow-Based Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10636](https://arxiv.org/abs/2503.10636)  
 **Code**: [https://github.com/hkchengrex/C2OT](https://github.com/hkchengrex/C2OT)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Optimal Transport, Conditional Generation, Flow Matching, Conditionally Skewed Prior, ODE Solving
+**Keywords**: Optimal Transport, Conditional Generation, Flow Matching, Conditionally Skewed Prior, ODE Solving  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/the_curse_of_conditions_analyzing_and_improving_optimal_transport_for_conditiona/](https://en.papernotes.org/ICCV2025/image_generation/the_curse_of_conditions_analyzing_and_improving_optimal_transport_for_conditiona/)  
 
 ## TL;DR
 

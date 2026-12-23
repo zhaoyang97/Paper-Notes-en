@@ -12,6 +12,9 @@ tags:
 content_hash: 80483702660603d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position-Aware Machine-Generated Text Detection via Contrastive Likelihood Trajectories
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 80483702660603d3
 **Code**: [https://github.com/UESTC1010/ContraDetect](https://github.com/UESTC1010/ContraDetect)  
 **Area**: AIGC Detection  
 **Keywords**: machine-generated text detection, contrastive likelihood, positional weighting, paired fine-tuning  
+**Web**: [https://en.papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/](https://en.papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/)  
 
 ## TL;DR
 ContraDetect compares token likelihoods under two writing priors using the same language model and weights the retained machine-oriented evidence by position, reaching 0.7679 macro-AUROC on full MIRAGE with a frozen scorer and 0.9897 after out-of-domain fine-tuning.

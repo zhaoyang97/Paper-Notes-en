@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c5705ce3ed7ed4d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_efficiency/hierarchical_safety_realignment_lightweight_restoration_of_safety_in_pruned_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_efficiency/hierarchical_safety_realignment_lightweight_restoration_of_safety_in_pruned_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Safety Realignment: Lightweight Restoration of Safety in Pruned Large Vision-Language Models
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: c5705ce3ed7ed4d0
 **Authors**: Yue Li, Xin Yi, Dongsheng Shi, Gerard de Melo, Xiaoling Wang, Linlin Wang (East China Normal University, HPI/University of Potsdam)
 **Code**: [TheShineyue/HSR](https://github.com/TheShineyue/HSR)  
 **Area**: Multimodal VLM  
-**Keywords**: Model Pruning, Safety Alignment, Large Vision-Language Models, Attention Heads, Neuron Restoration
+**Keywords**: Model Pruning, Safety Alignment, Large Vision-Language Models, Attention Heads, Neuron Restoration  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_efficiency/hierarchical_safety_realignment_lightweight_restoration_of_safety_in_pruned_larg/](https://en.papernotes.org/ACL2025/vlm_efficiency/hierarchical_safety_realignment_lightweight_restoration_of_safety_in_pruned_larg/)  
 
 ## TL;DR
 

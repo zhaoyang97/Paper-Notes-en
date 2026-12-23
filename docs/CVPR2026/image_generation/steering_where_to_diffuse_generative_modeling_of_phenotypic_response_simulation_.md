@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75438e5ad84a80fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/steering_where_to_diffuse_generative_modeling_of_phenotypic_response_simulation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/steering_where_to_diffuse_generative_modeling_of_phenotypic_response_simulation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Where to Diffuse: Generative Modeling of Phenotypic Response Simulation with Steered Diffusion Bridge
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Steering_Where_to_Diffuse_Generative_Modeling_of_Phenotypic_Response_Simulation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Generative Modeling / Cellular Phenotypic Simulation  
-**Keywords**: Diffusion Bridge, Brownian Bridge, Stochastic Optimal Control, Phenotypic Response Simulation, Cell Morphological Generation
+**Keywords**: Diffusion Bridge, Brownian Bridge, Stochastic Optimal Control, Phenotypic Response Simulation, Cell Morphological Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/steering_where_to_diffuse_generative_modeling_of_phenotypic_response_simulation_/](https://en.papernotes.org/CVPR2026/image_generation/steering_where_to_diffuse_generative_modeling_of_phenotypic_response_simulation_/)  
 
 ## TL;DR
 SimuSDB models the task of "predicting the morphological change of an unperturbed cell image under specific chemical/genetic perturbations" as a **stochastic diffusion bridge** from the source cell distribution to the perturbed distribution. By using a conditional Brownian bridge, trajectories are allowed to diverge around a deterministic backbone to capture phenotypic diversity. The constraint that "generative results must match a specific perturbed phenotype" is reformulated as a **stochastic optimal control problem** to steer the drift term. SimuSDB outperforms diffusion, flow matching, and GAN baselines in FID/KID across BBBC021, RxRx1, and JUMP benchmarks.

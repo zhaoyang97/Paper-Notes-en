@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 52b79c6a234d00c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth over Fidelity in Fixed-Budget Noisy Evolution Strategies
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.06555](https://arxiv.org/abs/2606.06555)  
 **Code**: https://github.com/sichen-wang/Depth-over-Fidelity_ICML2026  
 **Area**: Black-box Optimization / Evolution Strategies  
-**Keywords**: Evolution Strategies, Noisy Optimization, Fixed Budget, CMA-ES, Rao–Blackwell, Zeroth-order Optimization
+**Keywords**: Evolution Strategies, Noisy Optimization, Fixed Budget, CMA-ES, Rao–Blackwell, Zeroth-order Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/](https://en.papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/)  
 
 ## TL;DR
 In noisy black-box optimization where the number of evaluations is strictly limited (fixed budget), instead of spending budget on repeated measurements to "clean" intra-generational rankings (fidelity), it is more effective to save that budget to perform more distribution updates (depth). This paper introduces **PEM (Probabilistic Elite Membership)** to replace hard ranking weights with "expected weights over ranking uncertainty" and utilizes **Residual Bootstrap (RB-PEM)** to estimate it with near-zero additional overhead. This approach consistently outperforms the mainstream "denoise then rank" paradigm in high-misranking, budget-constrained scenarios.

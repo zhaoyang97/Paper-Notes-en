@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2fa5e36769b7b02a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Predictor-Corrector: Solving Homotopy Problems with Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2fa5e36769b7b02a
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Learned Numerical Solvers  
 **Keywords**: Homotopy, Predictor-Corrector, Reinforcement Learning, Amortized Training, Robust Optimization, Polynomial Root-finding, Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/)  
 
 ## TL;DR
 This paper unifies four seemingly unrelated challenges—robust optimization, global optimization, polynomial root-finding, and sampling—into a "homotopy" paradigm. It demonstrates that their solvers share a "predictor-corrector (PC)" structure and introduces NPC, a universal neural solver that replaces hand-designed step-size and termination heuristics with reinforcement learning to achieve cross-instance generalization and plug-and-play capability.

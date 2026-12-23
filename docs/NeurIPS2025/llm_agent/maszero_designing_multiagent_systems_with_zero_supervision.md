@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5df9855ba94f487
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAS-ZERO: Designing Multi-Agent Systems with Zero Supervision
 
 **Conference**: NeurIPS 2025 (SEA Workshop, Oral)
 **arXiv**: [2505.14996](https://arxiv.org/abs/2505.14996)  
 **Code**: [https://github.com/SalesforceAIResearch/MAS-Zero](https://github.com/SalesforceAIResearch/MAS-Zero)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent system, automatic MAS design, meta-agent, zero supervision, inference-time optimization
+**Keywords**: multi-agent system, automatic MAS design, meta-agent, zero supervision, inference-time optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/](https://en.papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/)  
 
 ## TL;DR
 MAS-ZERO is the first inference-time automatic MAS design framework. Through a meta-agent that iteratively designs, critiques, and refines MAS configurations (including task decomposition and sub-MAS assignment), it requires no validation set or training, and outperforms both manual and automatic MAS baselines on reasoning (+16.69%), programming (+16.66%), and search agent (+5.45%) tasks while maintaining a Pareto-optimal accuracy–cost trade-off.

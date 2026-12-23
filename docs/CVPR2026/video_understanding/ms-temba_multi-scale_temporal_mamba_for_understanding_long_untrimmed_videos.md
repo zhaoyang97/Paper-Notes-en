@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 82c154e9297a0cf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/ms-temba_multi-scale_temporal_mamba_for_understanding_long_untrimmed_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/ms-temba_multi-scale_temporal_mamba_for_understanding_long_untrimmed_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # MS-Temba: Multi-Scale Temporal Mamba for Understanding Long Untrimmed Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sinha_MS-Temba_Multi-Scale_Temporal_Mamba_for_Understanding_Long_Untrimmed_Videos_CVPR_2026_paper.html)  
-**Code**: https://mstemba.github.io (Project Page)
+**Code**: https://mstemba.github.io (Project Page)  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/ms-temba_multi-scale_temporal_mamba_for_understanding_long_untrimmed_videos/](https://en.papernotes.org/CVPR2026/video_understanding/ms-temba_multi-scale_temporal_mamba_for_understanding_long_untrimmed_videos/)  
 
 **Area**: Video Understanding  
 **Keywords**: Temporal Action Detection, State Space Models, Mamba, Multi-scale Modeling, Long Video

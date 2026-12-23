@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f68a7d3a9309fa73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/wavy_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/wavy_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wavy Transformer
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: f68a7d3a9309fa73
 **Authors**: Satoshi Noguchi (JAMSTEC/RIKEN), Yoshinobu Kawahara (Osaka Univ/RIKEN)
 **Code**: [GitHub](https://github.com/noguchisatoshi/Wavy-Transformer)  
 **Area**: Graph Learning
-**Keywords**: Transformer, over-smoothing, wave equation, graph neural diffusion, attention mechanism, physics-inspired
+**Keywords**: Transformer, over-smoothing, wave equation, graph neural diffusion, attention mechanism, physics-inspired  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/wavy_transformer/](https://en.papernotes.org/NeurIPS2025/graph_learning/wavy_transformer/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ea92fa9ead9cf69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let the Void Be Void: Robust Open-Set Semi-Supervised Learning via Selective Non-Alignment
 
 **Conference**: AAAI 2026  
 **arXiv**: [2504.12569](https://arxiv.org/abs/2504.12569)  
 **Code**: None  
 **Area**: Self-supervised / Semi-supervised Learning / OOD Detection  
-**Keywords**: Open-set semi-supervised learning, contrastive learning, OOD detection, selective non-alignment, prototype learning
+**Keywords**: Open-set semi-supervised learning, contrastive learning, OOD detection, selective non-alignment, prototype learning  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/](https://en.papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/)  
 
 ## TL;DR
 This paper proposes SkipAlign, a framework that introduces a third "skip" operation alongside the conventional pull/push operations in contrastive learning. Low-confidence samples are selectively excluded from alignment and subjected only to mild repulsion, allowing in-distribution (ID) classes to form compact "galaxies" while OOD samples naturally disperse into the "interstellar void." The approach achieves an average AUC improvement of +3.1 on unseen OOD detection, with a maximum gain of +7.1.

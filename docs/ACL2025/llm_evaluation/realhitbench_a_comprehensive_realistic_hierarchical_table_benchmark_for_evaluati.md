@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7cd3754fda2a727d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/realhitbench_a_comprehensive_realistic_hierarchical_table_benchmark_for_evaluati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/realhitbench_a_comprehensive_realistic_hierarchical_table_benchmark_for_evaluati/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealHiTBench: A Comprehensive Realistic Hierarchical Table Benchmark for Evaluating LLM-Based Table Analysis
 
 **Conference**: ACL2025  
 **arXiv**: [2506.13405](https://arxiv.org/abs/2506.13405)  
 **Code**: [cspzyy/RealHiTBench](https://github.com/cspzyy/RealHiTBench)  
 **Area**: LLM Evaluation  
-**Keywords**: benchmark, hierarchical table, table reasoning, LLM evaluation, TreeThinker
+**Keywords**: benchmark, hierarchical table, table reasoning, LLM evaluation, TreeThinker  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/realhitbench_a_comprehensive_realistic_hierarchical_table_benchmark_for_evaluati/](https://en.papernotes.org/ACL2025/llm_evaluation/realhitbench_a_comprehensive_realistic_hierarchical_table_benchmark_for_evaluati/)  
 
 ## TL;DR
 

@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: 4b99b3c28f45f132
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/conference/gen_openreview_stubs.py -->
 # IC-Custom: Diverse Image Customization via In-Context Learning
 
@@ -17,7 +21,8 @@ content_hash: 4b99b3c28f45f132
 **Full-Text Cache**: paper_cache/ICLR2026/or-ic-custom_diverse_image_customization_via_in-context_learning.txt  
 **Code**: To be confirmed  
 **Area**: generative models  
-**Keywords**: TBD
+**Keywords**: TBD  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 TBD after in-depth reading

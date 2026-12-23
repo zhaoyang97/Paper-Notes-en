@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 263475ccaf36d1fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Light-X: Generative 4D Video Rendering with Camera and Illumination Control
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 263475ccaf36d1fb
 **Code**: TBD  
 **Area**: Video Generation / Controllable Video Rendering  
 **Keywords**: Video relighting, camera trajectory control, 4D video generation, video diffusion model, geometry-illumination decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/](https://en.papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/)  
 
 ## TL;DR
 Light-X unifies two previously separate research paths of controllable video generation—"camera viewpoint" and "scene illumination"—into a single diffusion model for the first time. By projecting geometry/motion and illumination into two sets of point clouds as fine-grained conditions, it achieves decoupling. Furthermore, it introduces "Light-Syn," a "degradation + inverse mapping" data synthesis pipeline to create "multi-view × multi-light" paired training data, which is virtually impossible to collect in the real world.

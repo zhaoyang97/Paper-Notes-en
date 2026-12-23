@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1036d16208b2bfb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_anchor_learning_for_multi-view_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_anchor_learning_for_multi-view_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cluster-aware Anchor Learning for Multi-View Clustering
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: 1036d16208b2bfb3
 **Code**: Not available  
 **Area**: Multi-view Clustering  
 **Keywords**: anchor learning, multi-view subspace clustering, $\ell_{2,1}$ column sparsity, cluster-aware anchors, orthogonal decorrelation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_anchor_learning_for_multi-view_clustering/](https://en.papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_anchor_learning_for_multi-view_clustering/)  
 
 ## TL;DR
 To address the drawbacks of "globally fixed anchor counts and treating every cluster equally" in anchor-based multi-view clustering, CAL partitions the consensus anchor matrix into $k$ groups by cluster. It applies column-sparsity penalties to each group to automatically determine the number of anchors per cluster and pulls anchors of different clusters apart via inter-cluster orthogonal regularization. It outperforms 10 SOTAs in ACC/NMI across 8 benchmarks.

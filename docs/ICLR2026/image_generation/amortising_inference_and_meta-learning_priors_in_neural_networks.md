@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78fff7923190ba1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Amortising Inference and Meta-Learning Priors in Neural Networks (BNNP)
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.08782](https://arxiv.org/abs/2602.08782)  
 **Code**: Yes  
 **Area**: Bayesian Deep Learning  
-**Keywords**: Bayesian neural network, neural process, meta-learning, amortised inference, prior learning
+**Keywords**: Bayesian neural network, neural process, meta-learning, amortised inference, prior learning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/](https://en.papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/)  
 
 ## TL;DR
 Proposes BNNP (Bayesian Neural Network Process), a neural process that treats BNN weights as latent variables and the BNN itself as the decoder. By performing layer-wise amortised variational inference to jointly learn BNN priors and inference networks across multiple datasets, it addresses for the first time whether approximate inference still matters under a good prior—the answer is "yes," there is no free lunch.

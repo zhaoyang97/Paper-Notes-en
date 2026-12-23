@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8be97b76a07f1c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Relevance to Authority: Authority-aware Generative Retrieval in Web Search Engines
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.13468](https://arxiv.org/abs/2604.13468)  
 **Code**: None  
 **Area**: Information Retrieval / Search Engines  
-**Keywords**: Generative Retrieval, Authority, GRPO, Multimodal Scoring, Web Search
+**Keywords**: Generative Retrieval, Authority, GRPO, Multimodal Scoring, Web Search  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/](https://en.papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/)  
 
 ## TL;DR
 This paper proposes AuthGR, the first framework to systematically integrate document authority into generative retrieval. By utilizing VLM multimodal authority scoring, a three-stage progressive training pipeline (CPT→SFT→GRPO), and a hybrid ensemble deployment pipeline, it validated significant user engagement improvements in large-scale A/B tests on the Naver commercial search engine.

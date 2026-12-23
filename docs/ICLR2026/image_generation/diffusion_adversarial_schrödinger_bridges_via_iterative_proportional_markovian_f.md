@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2ca7adb04d13917c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion & Adversarial Schrödinger Bridges via Iterative Proportional Markovian Fitting
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2ca7adb04d13917c
 **Code**: [https://github.com/gregkseno/ipmf](https://github.com/gregkseno/ipmf)  
 **Area**: Generative Models / Schrödinger Bridge / Optimal Transport  
 **Keywords**: Schrödinger Bridge, Iterative Markovian Fitting, Iterative Proportional Fitting, Entropic Optimal Transport, Unpaired Image Translation, Diffusion Bridge  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/](https://en.papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/)  
 
 ## TL;DR
 This paper reveals that the "alternating forward-backward" heuristic used in practice to stabilize IMF training implicitly involves IPF iterations. By unifying IMF and IPF into **IPMF (Iterative Proportional Markovian Fitting)**, the authors provide the first convergence proof for bidirectional IMF and transform the "initial coupling" into a tunable knob to navigate the trade-off between generation quality and input-output similarity.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5755ab350a689154
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/) for clean math rendering, diagrams, and cross-venue search.
+
 # VPD-100K: Towards Generalizable and Fine-grained Visual Privacy Protection
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10229](https://arxiv.org/abs/2605.10229)  
 **Code**: https://vpd-100k.github.io/  
 **Area**: Safety  
-**Keywords**: Privacy Detection, Dataset, Frequency Domain Attention, YOLO, Live Streaming
+**Keywords**: Privacy Detection, Dataset, Frequency Domain Attention, YOLO, Live Streaming  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/](https://en.papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/)  
 
 ## TL;DR
 The authors constructed VPD-100K, a large-scale visual privacy dataset containing 100,000 images, 33 fine-grained categories, and over 190,000 instances (covering four domains: faces, on-screen PII, physical documents, and location markers). They proposed a three-part frequency-domain enhancement module (FDAF + Adaptive Spectral Gating + Frequency Consistency Loss) inserted into the Neck of YOLOv10. This achieved an AP increase from 53.8 to 58.6 (+4.8) for YOLOv10-L on VPD-100K, while maintaining stable performance on live streams with a latency of 7.51ms.

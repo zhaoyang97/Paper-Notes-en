@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d94f22833fc2498f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Hand Pose Estimation in Everyday Egocentric Images
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: d94f22833fc2498f
 **Code**: [https://github.com/ap229997/wild-hands](https://github.com/ap229997/wild-hands)  
 **Area**: 3D Vision / Hand Pose Estimation  
 **Keywords**: 3D Hand Pose, Egocentric Vision, Perspective Distortion, Auxiliary Supervision, Zero-Shot Generalization  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/](https://en.papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/)  
 
 ## TL;DR
 By systematically investigating four practices—cropped inputs, Intrinsics-aware Positional Encoding (KPE), auxiliary supervision (hand segmentation + grasp labels), and multi-dataset joint training—this work proposes the WildHands system. Under the constraint of using only a ResNet50 backbone and a small amount of data, WildHands achieves robust 3D hand pose estimation in in-the-wild egocentric images. Its zero-shot generalization outperforms FrankMocap across all metrics and competes closely with HaMeR, which is $10\times$ larger.

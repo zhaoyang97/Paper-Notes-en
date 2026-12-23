@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 4ee3fd5c35c827ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPAD: Discriminative Perception via Anchored Description for Reasoning Segmentation
 
 **Conference**: CVPR 2026  
@@ -24,6 +27,7 @@ content_hash: 4ee3fd5c35c827ba
 **Code**: [https://github.com/mrazhou/DPAD](https://github.com/mrazhou/DPAD)  
 **Area**: Reasoning Segmentation  
 **Keywords**: [Reasoning Segmentation, Reinforcement Learning, GRPO, Discriminative Perception, CLIP, Anchored Description, Reward Design]  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/](https://en.papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/)  
 
 ## TL;DR
 Aiming at the issue where geometric rewards in RL+GRPO training for Reasoning Segmentation (RS) fail to constrain whether the reasoning chain focuses on unique attributes of the target, the DPAD method is proposed. It generates a reasoning chain + geometric localization + anchored description. By introducing a CLIP-based Discriminative Perception Reward to compare similarity differences between the description and ROI/AOI, it forces descriptions to be more discriminative, thereby indirectly constraining the reasoning chain to focus on the target. On ReasonSeg, cIoU improves by 3.09%, and reasoning chain length is reduced by 42%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6229716667e53f9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/stronger-mas_multi-agent_reinforcement_learning_for_collaborative_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/stronger-mas_multi-agent_reinforcement_learning_for_collaborative_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stronger-MAS: Multi-Agent Reinforcement Learning for Collaborative LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IdF6JqXWzx](https://openreview.net/forum?id=IdF6JqXWzx)  
 **Code**: https://github.com/pettingllms-ai/PettingLLMs  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, on-policy RL, GRPO, role specialization, LLM collaboration
+**Keywords**: Multi-agent systems, on-policy RL, GRPO, role specialization, LLM collaboration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/stronger-mas_multi-agent_reinforcement_learning_for_collaborative_llms/](https://en.papernotes.org/ICLR2026/llm_agent/stronger-mas_multi-agent_reinforcement_learning_for_collaborative_llms/)  
 
 ## TL;DR
 To address the gap in applying on-policy RL to Multi-Agent Systems (MAS), this paper proposes AT-GRPO—a group-relative RL algorithm grouped by "agent + turn" (featuring tree-based sampling and hybrid global/local rewards) alongside a system supporting concurrent multi-policy on-policy training. It achieves consistent improvements across game, planning, code, and math tasks, specifically increasing the success rate of long-horizon planning tasks from 14–47% in single-agent RL to 96.0–99.5%.

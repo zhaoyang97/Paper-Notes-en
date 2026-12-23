@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eb5108619a580f8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Affordance-First Decomposition for Continual Learning in Video–Language Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: eb5108619a580f8d
 **Code**: None  
 **Area**: Video Understanding  
 **Keywords**: Continual Learning, Video Question Answering, affordance, parameter-efficient routing, anti-forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/](https://en.papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/)  
 
 ## TL;DR
 Addressing the blurred boundary of "what to stabilize and what to plasticize" in video-language continual learning, this paper proposes Affordance-First Decomposition (AFD). It maps videos to slowly-varying affordance tokens as a shared, stable "evidence foundation" across tasks, while concentrating plasticity into a LoRA scheduler that utilizes query-based routing and conflict-triggered rank expansion. Combined with question-only replay distillation (storing no videos) for anti-forgetting, AFD achieves higher accuracy and lower forgetting on ViLCo-Bench and domain/time-incremental VideoQA.

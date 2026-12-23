@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 2ab78bed5c2380c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Weight Regularization for Low-Rank Continual Learning
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 2ab78bed5c2380c2
 - **Code**: [GitHub](https://github.com/yaoyz96/low-rank-cl)
 - **Area**: Continual Learning / Model Compression
 - **Keywords**: Continual Learning, EWC, LoRA, Fisher Information, Parameter-Efficient Learning
+- **Web**: [https://en.papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/](https://en.papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/)
 
 ## TL;DR
 

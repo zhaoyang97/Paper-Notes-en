@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5553d495019ebf97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think Before You Drive: World Model-Inspired Multimodal Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Think_Before_You_Drive_World_Model-Inspired_Multimodal_Grounding_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Autonomous Driving / Visual Grounding / World Models  
-**Keywords**: Autonomous Driving, Visual Grounding, World Models, Depth Prior, Hypergraph
+**Keywords**: Autonomous Driving, Visual Grounding, World Models, Depth Prior, Hypergraph  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/](https://en.papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/)  
 
 ## TL;DR
 ThinkDeeper introduces "world models" into autonomous driving visual grounding. It first distills the current scene and instruction into an instruction-aware latent state $z_0$, rolls out future latent states $z_1,\dots,z_N$ in the latent space, and finally fuses these forward-looking states using a cross-modal hypergraph decoder for localization. Alongside, the authors release the DrivePilot dataset automatically annotated with RAG and CoT, achieving SOTA on six benchmarks with a 38ms/39ms inference time that meets real-time in-vehicle requirements.

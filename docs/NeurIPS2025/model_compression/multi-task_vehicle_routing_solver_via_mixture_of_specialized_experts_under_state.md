@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7c3a42c3e59c3e8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Task Vehicle Routing Solver via Mixture of Specialized Experts under State-Decomposable MDP
 
 **Conference**: NeurIPS 2025  
@@ -25,6 +28,7 @@ content_hash: 7c3a42c3e59c3e8b
 **arXiv**: [2510.21453](https://arxiv.org/abs/2510.21453)  
 **Code**: None  
 **Area**: Model Compression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/](https://en.papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/)  
 
 ## TL;DR
 

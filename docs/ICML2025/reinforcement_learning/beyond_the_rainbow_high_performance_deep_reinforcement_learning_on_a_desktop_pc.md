@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 066544cb17ab91e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond The Rainbow: High Performance Deep Reinforcement Learning on a Desktop PC
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.03820](https://arxiv.org/abs/2411.03820)  
 **Code**: [https://github.com/VIPTankz/BTR](https://github.com/VIPTankz/BTR)  
 **Area**: Reinforcement Learning  
-**Keywords**: Deep Reinforcement Learning, Rainbow DQN, Atari, Computational Efficiency, 3D Games
+**Keywords**: Deep Reinforcement Learning, Rainbow DQN, Atari, Computational Efficiency, 3D Games  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/](https://en.papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/)  
 
 ## TL;DR
 BTR (Beyond The Rainbow) is proposed—integrating 6 RL improvements into Rainbow DQN to train on Atari-60 to an IQM of 7.4 (compared to 1.9 for Rainbow) within 12 hours on a single desktop PC, and successfully training agents to play 3D games like Super Mario Galaxy, Mario Kart, and Mortal Kombat for the first time.

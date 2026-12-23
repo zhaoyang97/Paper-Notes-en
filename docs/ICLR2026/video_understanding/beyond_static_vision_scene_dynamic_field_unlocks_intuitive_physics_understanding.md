@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee48058ca4c3b47a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Static Vision: Scene Dynamic Field Unlocks Intuitive Physics Understanding in Multi-modal Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Ax02eR2c3d](https://openreview.net/forum?id=Ax02eR2c3d)  
 **Code**: https://github.com/andylinx/Scene-Dynamic-Field  
 **Area**: Video Understanding / Multi-modal VLM  
-**Keywords**: Intuitive Physics, Multi-modal Large Language Models, Physics Simulator, Visual Prompt, Multi-task Fine-tuning
+**Keywords**: Intuitive Physics, Multi-modal Large Language Models, Physics Simulator, Visual Prompt, Multi-task Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/](https://en.papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/)  
 
 ## TL;DR
 This paper first reveals that current MLLMs fail to understand intuitive physics dynamics for continua (such as fluids) using two "low-level" diagnostic tasks: Next Frame Selection (NFS) and Temporal Coherence Verification (TCV). It then proposes Scene Dynamic Field (SDF)—mapping particle velocities calculated by a physics simulator into blue gradient maps as visual prompts. Combined with multi-task fine-tuning, this improves Qwen2-VL / GLM-4.1V performance on fluid tasks by up to 20.7%, with successful transfer to unseen physical domains like cloth, sand, and smoke.

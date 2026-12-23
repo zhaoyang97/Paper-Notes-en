@@ -15,6 +15,10 @@ date: 2026-12-19
 content_hash: 79101f44d249fb64
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoPress: Query-Agnostic KV Cache Pruning via Virtual Context Reconstruction
 
 **Conference**: ICLR 2027  
@@ -22,7 +26,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=kmxFD1i4br](https://openreview.net/forum?id=kmxFD1i4br)  
 **Code**: [https://github.com/ljwljwljwljw/kvpress](https://github.com/ljwljwljwljw/kvpress)  
 **Area**: LLM Efficiency  
-**Keywords**: KV cache pruning, query-agnostic compression, virtual context reconstruction, RoPE, long-context inference
+**Keywords**: KV cache pruning, query-agnostic compression, virtual context reconstruction, RoPE, long-context inference  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/](https://en.papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/)  
 
 ## TL;DR
 EchoPress is a training-free, query-agnostic KV cache pruning method that approximates KVzip's context reconstruction scores directly from RoPE-shifted prefill queries and keys, then performs a single exact first-chunk reconstruction to build per-request, per-layer, per-KV-head quantile calibration maps—matching or exceeding KVzip accuracy at 50%–90% eviction while reducing compression overhead by 1.7–19.6× across 4K–128K contexts.

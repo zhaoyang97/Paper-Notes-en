@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d8417ac947decfd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # FIction: 4D Future Interaction Prediction from Video
 
 **Conference**: CVPR 2025 (Highlight)  
 **arXiv**: [2412.00932](https://arxiv.org/abs/2412.00932)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: 4D interaction prediction, future prediction, human pose, egocentric video, EgoExo4D
+**Keywords**: 4D interaction prediction, future prediction, human pose, egocentric video, EgoExo4D  
+**Web**: [https://en.papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/](https://en.papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/)  
 
 ## TL;DR
 This paper proposes FIction, the first model for 4D future interaction prediction from video. Given an input video, it predicts which objects in the environment a person will interact with, at what 3D locations the interaction will occur, and how the interaction will be executed (3D human pose), achieving over 30%+ relative gain compared to prior methods on the EgoExo4D dataset.

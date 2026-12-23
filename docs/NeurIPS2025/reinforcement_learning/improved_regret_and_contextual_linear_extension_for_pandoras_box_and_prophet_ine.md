@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d967464da5792de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Regret and Contextual Linear Extension for Pandora's Box and Prophet Inequality
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18828](https://arxiv.org/abs/2505.18828)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Pandora's Box, prophet inequality, online learning, regret bound, contextual linear bandits
+**Keywords**: Pandora's Box, prophet inequality, online learning, regret bound, contextual linear bandits  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/)  
 
 ## TL;DR
 This paper proposes new algorithms for the online Pandora's Box problem, improving regret from $\widetilde{O}(n\sqrt{T})$ to $\widetilde{O}(\sqrt{nT})$ (matching the lower bound), and introduces the first contextual linear extension achieving $\widetilde{O}(nd\sqrt{T})$ regret.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 475fd49a1801b347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frustratingly Simple Retrieval Improves Challenging, Reasoning-Intensive Benchmarks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 475fd49a1801b347
 **Code**: [CompactDS-102GB / compactds-retrieval](https://huggingface.co/datasets/alrope/CompactDS-102GB)  
 **Area**: Information Retrieval / Retrieval-Augmented Generation (RAG)  
 **Keywords**: Retrieval-Augmented Generation, Reasoning-Intensive Benchmarks, Web-scale Datastore, Two-stage Dense Retrieval, ANN + Exact Search  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/](https://en.papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/)  
 
 ## TL;DR
 The authors construct COMPACTDS, a high-quality datastore with 380B tokens that enables sub-second retrieval using 456GB of memory on a single machine. They demonstrate that a "frustratingly simple" minimal RAG pipeline consistently delivers significant gains (up to 33% relative improvement) on reasoning-intensive benchmarks such as MMLU, MMLU Pro, GPQA, and MATH, rivaling or exceeding Google Search and complex agentic RAG systems.

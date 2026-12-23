@@ -14,13 +14,17 @@ content_hash: 3a688b67243dcfb3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTEdit: Packed Trajectories Beat Rollouts for Multi-Turn Image Editing
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.23751](https://arxiv.org/abs/2610.23751)  
 **OpenReview**: [https://openreview.net/forum?id=qd37WgGvOq](https://openreview.net/forum?id=qd37WgGvOq)  
 **Area**: Image Generation  
-**Keywords**: Multi-Turn Image Editing, Packed Trajectory Canvas, Visual Quality Drift, Context-Aware Editing, Multi-Turn Benchmark
+**Keywords**: Multi-Turn Image Editing, Packed Trajectory Canvas, Visual Quality Drift, Context-Aware Editing, Multi-Turn Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/](https://en.papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/)  
 
 ## TL;DR
 This paper introduces a packed trajectory canvas (PTC) data synthesis pipeline that jointly generates multiple editing states in one pass, producing the 500K-trajectory MTEdit dataset (up to 8 turns), MTEdit-Bench, and Qwen-Image-MTEdit, which achieves the best performance among evaluated open-source multi-turn image editing models.

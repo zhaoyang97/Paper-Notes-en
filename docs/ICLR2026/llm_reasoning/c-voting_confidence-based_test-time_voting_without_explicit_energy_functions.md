@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d3f16988d76fd20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # C-Voting: Confidence-Based Test-Time Voting without Explicit Energy Functions
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 2d3f16988d76fd20
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Test-Time Scaling  
 **Keywords**: Test-time scaling, recurrent models, voting strategy, confidence calibration, Sudoku solving  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/](https://en.papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/)  
 
 ## TL;DR
 For "recurrent" reasoning models that repeatedly apply the same layer, this paper proposes C-voting—a test-time voting strategy that requires no explicit energy function. By sampling multiple trajectories from random initial hidden states and selecting the one with the "highest average top-1 probability" (i.e., the most confident), it outperforms energy-based voting (E-voting) on AKOrN by 4.9% in Sudoku-hard. Furthermore, combined with a lightweight model ItrSA++ (3M parameters), it improves the HRM benchmark from 55.0% to 95.2% on Sudoku-extreme.

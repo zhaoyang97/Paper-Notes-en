@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 0f9c6a769fd5d3ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Barriers for Learning in an Evolving World: Mathematical Understanding of Loss of Plasticity
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=g6kof5fSba](https://openreview.net/forum?id=g6kof5fSba)  
 **Code**: https://github.com/ajoudaki/loss-of-plasticity  
 **Area**: Learning Theory / Continual Learning / Optimization Dynamics  
-**Keywords**: Loss of Plasticity, Invariant Manifold, Gradient Dynamics, Effective Rank, Neural Collapse
+**Keywords**: Loss of Plasticity, Invariant Manifold, Gradient Dynamics, Effective Rank, Neural Collapse  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/](https://en.papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/)  
 
 ## TL;DR
 This paper redefines "Loss of Plasticity (LoP)" from a dynamical systems perspective as gradient trajectories being trapped within **invariant submanifolds** of the parameter space. It proves that frozen and cloned units form such "trap manifolds" and presents a counter-intuitive conclusion: the very low-rank compression mechanisms that promote generalization in static tasks are what drive the network into these plasticity-depleted manifolds.

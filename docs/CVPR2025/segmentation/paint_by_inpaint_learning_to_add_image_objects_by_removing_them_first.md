@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0b71db2f2aca796
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/paint_by_inpaint_learning_to_add_image_objects_by_removing_them_first/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/paint_by_inpaint_learning_to_add_image_objects_by_removing_them_first/) for clean math rendering, diagrams, and cross-venue search.
+
 # Paint by Inpaint: Learning to Add Image Objects by Removing Them First
 
 **Conference**: CVPR 2025  
 **arXiv**: [2404.18212](https://arxiv.org/abs/2404.18212)  
 **Code**: [Project Page](https://rotsteinnoam.github.io/Paint-by-Inpaint/)  
 **Area**: Image Segmentation  
-**Keywords**: Image Editing, Object Adding, Diffusion Models, Image Inpainting, Dataset Construction
+**Keywords**: Image Editing, Object Adding, Diffusion Models, Image Inpainting, Dataset Construction  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/paint_by_inpaint_learning_to_add_image_objects_by_removing_them_first/](https://en.papernotes.org/CVPR2025/segmentation/paint_by_inpaint_learning_to_add_image_objects_by_removing_them_first/)  
 
 ## TL;DR
 

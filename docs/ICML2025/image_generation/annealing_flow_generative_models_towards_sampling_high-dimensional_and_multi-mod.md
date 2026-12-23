@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cbe40656759bc86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Annealing Flow Generative Models Towards Sampling High-Dimensional and Multi-Modal Distributions
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.20547](https://arxiv.org/abs/2409.20547)  
 **Code**: None  
 **Area**: Image Generation/Sampling  
-**Keywords**: Annealing Flow, Continuous Normalizing Flows, Optimal Transport, Multi-modal Distribution, High-dimensional Sampling
+**Keywords**: Annealing Flow, Continuous Normalizing Flows, Optimal Transport, Multi-modal Distribution, High-dimensional Sampling  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/](https://en.papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/)  
 
 ## TL;DR
 Proposes Annealing Flow (AF)—a Continuous Normalizing Flow (CNF) based method for sampling high-dimensional multi-modal distributions. It trains with a dynamic Optimal Transport (OT) objective combined with Wasserstein regularization to guide mode exploration through an annealing process, significantly outperforming existing NF and MCMC methods in high-dimensional multi-modal settings.

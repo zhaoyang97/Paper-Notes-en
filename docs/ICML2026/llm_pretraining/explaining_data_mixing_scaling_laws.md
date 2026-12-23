@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a24c5487f18ce51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining Data Mixing Scaling Laws
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08167](https://arxiv.org/abs/2606.08167)  
 **Code**: https://github.com/meiqwq/Explaining-Data-Mixing-Scaling-Laws  
 **Area**: LLM Pre-training / Data Mixing / Scaling Laws  
-**Keywords**: Data Mixing, Scaling Laws, Capacity Competition, Quantization Model, Bilevel Optimization
+**Keywords**: Data Mixing, Scaling Laws, Capacity Competition, Quantization Model, Bilevel Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/](https://en.papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/)  
 
 ## TL;DR
 This paper provides the long-missing theoretical explanation for "multi-domain data mixing scaling laws." By extending two classic theories of single-domain scaling laws (the quantization model and the projection linear regression model) to multiple domains, it proposes a "shared head, disjoint tail" distribution hypothesis. It identifies two mechanisms governing the loss of each domain: **capacity competition** (limited model capacity is contested by domain-specific skills, globally coupling all domain losses) and **data quantity noise** (losses in harder-to-learn domains decrease more slowly, biasing the optimal ratio toward them). The resulting model achieves lower fitting errors using fewer parameters and enables cross-scale extrapolation, using small-scale fitted parameters to predict optimal ratios for large models.

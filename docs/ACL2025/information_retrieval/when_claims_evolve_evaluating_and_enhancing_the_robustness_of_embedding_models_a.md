@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 671c44e62c74c54c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/when_claims_evolve_evaluating_and_enhancing_the_robustness_of_embedding_models_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/when_claims_evolve_evaluating_and_enhancing_the_robustness_of_embedding_models_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Claims Evolve: Evaluating and Enhancing the Robustness of Embedding Models Against Misinformation Edits
 
 **Conference**: ACL 2025 Findings  
 **arXiv**: [2503.03417](https://arxiv.org/abs/2503.03417)  
 **Code**: [https://github.com/JabezNzomo99/claim-matching-robustness](https://github.com/JabezNzomo99/claim-matching-robustness)  
 **Area**: Information Retrieval  
-**Keywords**: Fact-checking, claim matching, embedding model robustness, misinformation variants, retrieval systems
+**Keywords**: Fact-checking, claim matching, embedding model robustness, misinformation variants, retrieval systems  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/when_claims_evolve_evaluating_and_enhancing_the_robustness_of_embedding_models_a/](https://en.papernotes.org/ACL2025/information_retrieval/when_claims_evolve_evaluating_and_enhancing_the_robustness_of_embedding_models_a/)  
 
 ## TL;DR
 

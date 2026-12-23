@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a048bd166b87fbe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Effective SAM Combination for Open-Vocabulary Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14723](https://arxiv.org/abs/2411.14723)  
 **Code**: None  
 **Area**: Semantic Segmentation / Open-Vocabulary Segmentation  
-**Keywords**: Open-vocabulary semantic segmentation, SAM, CLIP, Pseudo prompts, vision-language fusion
+**Keywords**: Open-vocabulary semantic segmentation, SAM, CLIP, Pseudo prompts, vision-language fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/)  
 
 ## TL;DR
 This paper proposes ESC-Net, a single-stage open-vocabulary semantic segmentation model. By generating pseudo prompts from CLIP image-text correlation maps and embedding them into pre-trained SAM decoder blocks, the model efficiently leverages SAM's class-agnostic segmentation capability to enhance spatial aggregation. Coupled with a Vision-Language Fusion (VLF) module to achieve precise mask prediction, ESC-Net achieves SOTA performance on ADE20K, PASCAL-VOC, and PASCAL-Context.

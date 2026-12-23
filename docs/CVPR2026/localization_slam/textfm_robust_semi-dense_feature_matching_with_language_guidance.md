@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 728f4d858c5245c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/textfm_robust_semi-dense_feature_matching_with_language_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/textfm_robust_semi-dense_feature_matching_with_language_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # TextFM: Robust Semi-dense Feature Matching with Language Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_TextFM_Robust_Semi-dense_Feature_Matching_with_Language_Guidance_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Feature Matching, Visual Language Models, Domain Generalization, LoRA, Illumination Invariant Priors
+**Keywords**: Feature Matching, Visual Language Models, Domain Generalization, LoRA, Illumination Invariant Priors  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/textfm_robust_semi-dense_feature_matching_with_language_guidance/](https://en.papernotes.org/CVPR2026/localization_slam/textfm_robust_semi-dense_feature_matching_with_language_guidance/)  
 
 ## TL;DR
 TextFM is the first framework to introduce text semantics from Visual-Language Models (VLM) into semi-dense feature matching. It utilizes text embeddings to generate instance-level queries that inject domain-invariant semantics into coarse matching, employs LoRA for efficient fine-tuning of Visual Foundation Models (VFM), and overlays illumination-invariant physical priors, significantly outperforming existing methods like EfficientLoFTR under cross-domain and day-night variations.

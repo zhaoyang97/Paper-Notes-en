@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aecfa08b06c4d505
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Temporal Contextualization for Video Action Recognition
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.09490](https://arxiv.org/abs/2404.09490)  
 **Code**: [GitHub](https://github.com/naver-ai/tc-clip)  
 **Area**: Video Action Recognition  
-**Keywords**: Video Action Recognition, CLIP, Temporal Modeling, Token Aggregation, Video-conditional Prompting
+**Keywords**: Video Action Recognition, CLIP, Temporal Modeling, Token Aggregation, Video-conditional Prompting  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/](https://en.papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/)  
 
 ## TL;DR
 

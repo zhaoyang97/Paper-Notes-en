@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 905e1e5f1e6c5d5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the $O(1/T)$ Convergence of Alternating Gradient Descent-Ascent in Bilinear Games
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03855](https://arxiv.org/abs/2510.03855)  
 **Code**: None  
 **Area**: Reinforcement Learning / Game Theory / Optimization  
-**Keywords**: Alternating Gradient Descent-Ascent, Bilinear Games, Nash Equilibrium, Convergence Rate, Performance Estimation Programming
+**Keywords**: Alternating Gradient Descent-Ascent, Bilinear Games, Nash Equilibrium, Convergence Rate, Performance Estimation Programming  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/)  
 
 ## TL;DR
 This paper provides the first proof that Alternating Gradient Descent-Ascent (AltGDA) converges to the Nash Equilibrium (NE) at an $O(1/T)$ rate in constrained bilinear zero-sum games (when an interior NE exists). This is faster than the $O(1/\sqrt{T})$ rate of Simultaneous GDA. The study characterizes the "friction" effect during boundary collisions using energy function decay and further optimizes step sizes via Performance Estimation Programming (PEP).

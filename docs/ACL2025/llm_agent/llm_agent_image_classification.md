@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0ff5b7702534a34d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/llm_agent_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/llm_agent_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Interpretable Image Classification Through LLM Agents and Conditional Concept Bottleneck Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01334](https://arxiv.org/abs/2506.01334)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: concept bottleneck model, LLM Agent, Interpretable Classification, Dynamic Concept Bank, CLIP
+**Keywords**: concept bottleneck model, LLM Agent, Interpretable Classification, Dynamic Concept Bank, CLIP  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/llm_agent_image_classification/](https://en.papernotes.org/ACL2025/llm_agent/llm_agent_image_classification/)  
 
 ## TL;DR
 

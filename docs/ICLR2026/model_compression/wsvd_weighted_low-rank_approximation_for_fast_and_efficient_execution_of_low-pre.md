@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92a08b2e8b542450
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/) for clean math rendering, diagrams, and cross-venue search.
+
 # WSVD: Weighted Low-Rank Approximation for Fast and Efficient Execution of Low-Precision Vision-Learning Models
 
 **Conference**: ICLR 2026  
 **Paper**: Published as a conference paper at ICLR 2026  
 **Code**: https://github.com/SAI-Lab-NYU/WSVD (Available)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Low-Rank Approximation, SVD, Weighted Fine-tuning, Quantization-Aware Training, VLM Decoding Acceleration
+**Keywords**: Low-Rank Approximation, SVD, Weighted Fine-tuning, Quantization-Aware Training, VLM Decoding Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/](https://en.papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/)  
 
 ## TL;DR
 WSVD replaces traditional SVD performed on the entire K/V projection matrix with a "per-head" SVD approach, restores precision through Fisher importance-weighted fine-tuning, layers W8A8 quantization, and implements a Triton operator that fuses low-rank reconstruction directly into Flash Decoding. This achieves a real-world decoding speedup of over 1.8× compared to Flash Decoding for Vision-Language Models (VLMs) with almost no loss in accuracy.

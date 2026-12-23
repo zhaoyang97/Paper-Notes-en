@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37eefbf34a21c0d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Neural Video Compression with Unified Intra and Inter Coding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_Real-Time_Neural_Video_Compression_with_Unified_Intra_and_Inter_Coding_CVPR_2026_paper.html)  
 **Code**: https://github.com/ihuixiang/UIIC  
 **Area**: Image and Video Restoration  
-**Keywords**: Neural Video Compression, Unified Intra/Inter Coding, Dual-frame Compression, Error Propagation, Real-time Codec
+**Keywords**: Neural Video Compression, Unified Intra/Inter Coding, Dual-frame Compression, Error Propagation, Real-time Codec  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/](https://en.papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/)  
 
 ## TL;DR
 To address the weak intra-coding capability of real-time neural video compression (e.g., DCVC-RT) during scene cuts or new content—which typically causes quality drops, bitrate spikes, and error propagation due to "periodic refresh" mechanisms—this paper proposes a single-model unified intra/inter coding approach. By using dual-frame compression and mixed reference training, the model adaptively switches between intra and inter modes based on reference reliability. It achieves an average bitrate saving of 12.1% (BD-rate) over DCVC-RT while maintaining real-time speed, a smaller model size, and eliminating the need for periodic refresh.

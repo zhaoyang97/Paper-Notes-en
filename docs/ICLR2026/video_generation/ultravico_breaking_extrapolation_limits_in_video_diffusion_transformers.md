@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 04c8d8d11877d7f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltraViCo: Breaking Extrapolation Limits in Video Diffusion Transformers
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 04c8d8d11877d7f6
 **Project Page**: [https://thu-ml.github.io/UltraViCo.github.io/](https://thu-ml.github.io/UltraViCo.github.io/)  
 **Code**: See Project Page  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Video length extrapolation, attention dissipation, RoPE, training-free, Diffusion Transformer
+**Keywords**: Video length extrapolation, attention dissipation, RoPE, training-free, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/](https://en.papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/)  
 
 ## TL;DR
 This paper identifies that two failure modes—"periodic repetition" and "general quality degradation"—occurring in Video Diffusion Transformers during out-of-distribution length generation both stem from a single mechanism: **attention dissipation** (out-of-window tokens dilute the attention distribution learned within the training window). Based on this, it proposes UltraViCo, a training-free and plug-and-play method: it applies a constant decay factor to the attention logits of out-of-window tokens, pushing the extrapolation limit from 2× to 4× (at 4×, dynamic degree and imaging quality are 233% and 40.5% higher than previous state-of-the-art methods, respectively).

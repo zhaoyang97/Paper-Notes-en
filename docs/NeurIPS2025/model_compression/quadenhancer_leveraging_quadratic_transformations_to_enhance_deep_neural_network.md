@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03df65ee40461310
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuadEnhancer: Leveraging Quadratic Transformations to Enhance Deep Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.03276](https://arxiv.org/abs/2510.03276)  
 **Code**: [GitHub](https://github.com/chitar/QuadEnhancer)  
 **Area**: Model Compression
-**Keywords**: quadratic transformation, nonlinearity enhancement, lightweight module, LoRA fine-tuning, weight sharing
+**Keywords**: quadratic transformation, nonlinearity enhancement, lightweight module, LoRA fine-tuning, weight sharing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/](https://en.papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/)  
 
 ## TL;DR
 

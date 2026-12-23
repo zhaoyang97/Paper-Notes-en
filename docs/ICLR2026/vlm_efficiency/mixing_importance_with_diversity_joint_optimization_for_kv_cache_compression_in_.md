@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd9da38635584c23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixing Importance with Diversity: Joint Optimization for KV Cache Compression in Large Vision-Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.20707](https://arxiv.org/abs/2510.20707)  
 **Code**: [GitHub](https://github.com/xuyang-liu16/MixKV)  
 **Area**: Multimodal VLM/Inference Efficiency  
-**Keywords**: KV Cache Compression, Semantic Redundancy, Diversity, Attention Head, Vision-Language Model
+**Keywords**: KV Cache Compression, Semantic Redundancy, Diversity, Attention Head, Vision-Language Model  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/](https://en.papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/)  
 
 ## TL;DR
 It is observed that KV Cache in LVLMs exhibits modal-specific and head-specific semantic redundancy. Since selection based solely on importance leads to a loss of semantic coverage, MixKV is proposed to adaptively mix importance and diversity scores per head for KV Cache compression, achieving an average improvement of 5.1% under extreme compression.

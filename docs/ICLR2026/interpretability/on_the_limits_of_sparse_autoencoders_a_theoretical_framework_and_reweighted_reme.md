@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bf44404b75f72aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DSOTgzeH3w](https://openreview.net/forum?id=DSOTgzeH3w)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: Sparse Autoencoders, Superposition Hypothesis, Feature Identifiability, Monosemanticity, Reweighting
+**Keywords**: Sparse Autoencoders, Superposition Hypothesis, Feature Identifiability, Monosemanticity, Reweighting  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/](https://en.papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/)  
 
 ## TL;DR
 This paper derives the first closed-form optimal solution for Sparse Autoencoders (SAEs), theoretically proving that SAEs generally fail to fully recover true monosemantic features from superimposed polysemantic features (resulting in feature shrinking and vanishing), except under conditions of extreme sparsity. For general sparsity levels, the authors propose WSAE, which adaptively reweights dimensions based on their degree of polysemanticity, and provide a weighting principle verified to improve monosemanticity and interpretability in both synthetic data and real-world language/vision models.

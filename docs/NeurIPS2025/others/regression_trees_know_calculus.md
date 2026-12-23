@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 909283e835cb0fb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/regression_trees_know_calculus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/regression_trees_know_calculus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regression Trees Know Calculus
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2405.13846](https://arxiv.org/abs/2405.13846)  
 **Code**: Unavailable  
 **Area**: Other
-**Keywords**: regression trees, gradient estimation, active subspace, integrated gradients, interpretability
+**Keywords**: regression trees, gradient estimation, active subspace, integrated gradients, interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/regression_trees_know_calculus/](https://en.papernotes.org/NeurIPS2025/others/regression_trees_know_calculus/)  
 
 ## TL;DR
 

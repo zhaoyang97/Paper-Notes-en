@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9c1e90beb45f93ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/problem-solving_logic_guided_curriculum_in-context_learning_for_llms_complex_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/problem-solving_logic_guided_curriculum_in-context_learning_for_llms_complex_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Problem-Solving Logic Guided Curriculum In-Context Learning for LLMs Complex Reasoning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 9c1e90beb45f93ec
 **Code**: [https://github.com/maxuetao/CurriculumICL](https://github.com/maxuetao/CurriculumICL)  
 **Area**: LLM / In-Context Learning / Complex Reasoning  
 **Keywords**: in-context learning, curriculum learning, problem-solving logic, demonstration selection, chain-of-thought  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/problem-solving_logic_guided_curriculum_in-context_learning_for_llms_complex_rea/](https://en.papernotes.org/ACL2025/llm_nlp/problem-solving_logic_guided_curriculum_in-context_learning_for_llms_complex_rea/)  
 
 ## TL;DR
 

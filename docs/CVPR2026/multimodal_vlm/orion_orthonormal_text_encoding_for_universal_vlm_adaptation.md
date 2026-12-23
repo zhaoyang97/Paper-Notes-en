@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1c535b1241ce1b86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORION: ORthonormal Text Encoding for Universal VLM Adaptation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1c535b1241ce1b86
 **Code**: https://github.com/ORION ⚠️ Prototype link as per the original text  
 **Area**: Multi-modal VLM  
 **Keywords**: CLIP, Text Encoder Fine-tuning, Orthogonal Regularization, LoRA, Plug-and-play Classifier  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/](https://en.papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/)  
 
 ## TL;DR
 ORION performs LoRA fine-tuning on the CLIP text encoder using only category names (without accessing any images). By adding a Frobenius penalty to the loss to push various text prototypes toward pairwise orthonormality while constraining them from deviating from the original zero-shot prototypes, it creates a set of "universal text classifiers" with more dispersed angles and stronger discriminative power. This serves as a plug-and-play replacement, yielding consistent performance gains across zero-shot, few-shot, and test-time adaptation settings on 11 datasets and 3 backbones.

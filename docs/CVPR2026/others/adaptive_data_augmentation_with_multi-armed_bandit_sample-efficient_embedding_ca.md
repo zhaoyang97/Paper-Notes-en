@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fa1bd964ed958346
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/adaptive_data_augmentation_with_multi-armed_bandit_sample-efficient_embedding_ca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/adaptive_data_augmentation_with_multi-armed_bandit_sample-efficient_embedding_ca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Data Augmentation with Multi-armed Bandit: Sample-Efficient Embedding Calibration for Implicit Pattern Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Adaptive_Data_Augmentation_with_Multi-armed_Bandit_Sample-Efficient_Embedding_Calibration_for_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Few-shot Learning / Data Augmentation / Embedding Calibration  
-**Keywords**: Embedding Calibration, Multi-armed Bandit, Adaptive Data Augmentation, Few-shot, Long-tail Recognition
+**Keywords**: Embedding Calibration, Multi-armed Bandit, Adaptive Data Augmentation, Few-shot, Long-tail Recognition  
+**Web**: [https://en.papernotes.org/CVPR2026/others/adaptive_data_augmentation_with_multi-armed_bandit_sample-efficient_embedding_ca/](https://en.papernotes.org/CVPR2026/others/adaptive_data_augmentation_with_multi-armed_bandit_sample-efficient_embedding_ca/)  
 
 ## TL;DR
 ADAMAB trains a lightweight "calibrator" on top of frozen pre-trained embedding models and utilizes a modified Upper Confidence Bound (UCB) algorithm to adaptively determine which data to synthesize for augmentation on a **per-class** basis. This approach improves accuracy by up to approximately 40% on few-shot long-tail recognition tasks with only 2–5 initial samples per class, providing theoretical guarantees for convergence.

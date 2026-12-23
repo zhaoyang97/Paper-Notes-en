@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d38ee549e03461b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Frame is Worth One Token: Efficient Generative World Modeling with Delta Tokens
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04913](https://arxiv.org/abs/2604.04913)  
 **Code**: [deltatok.github.io](https://deltatok.github.io)  
 **Area**: Video Generation  
-**Keywords**: World models, Delta token, video prediction, frame-difference compression, Best-of-Many training
+**Keywords**: World models, Delta token, video prediction, frame-difference compression, Best-of-Many training  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/](https://en.papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/)  
 
 ## TL;DR
 The paper introduces DeltaTok, which compresses the VFM feature differences between consecutive frames into a single delta token. Combined with Best-of-Many training, DeltaWorld efficiently generates diverse future predictions in a single forward pass. With only 1/35 the parameters and 1/2000 the FLOPs of Cosmos, it outperforms existing models in dense prediction tasks.

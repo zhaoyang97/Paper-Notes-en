@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af14166ee7d704b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empower Structure-Based Molecule Optimization with Gradient Guided Bayesian Flow Networks
 
 **Conference**: ICML2025  
 **arXiv**: [2411.13280](https://arxiv.org/abs/2411.13280)  
 **Code**: [AlgoMole/MolCRAFT](https://github.com/AlgoMole/MolCRAFT)  
 **Area**: Computational Biology  
-**Keywords**: Bayesian Flow Network, Structure-Aware Molecule Optimization, Gradient Guidance, Joint Continuous-Discrete Optimization, SE(3)-Equivariance
+**Keywords**: Bayesian Flow Network, Structure-Aware Molecule Optimization, Gradient Guidance, Joint Continuous-Discrete Optimization, SE(3)-Equivariance  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/](https://en.papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/)  
 
 ## TL;DR
 

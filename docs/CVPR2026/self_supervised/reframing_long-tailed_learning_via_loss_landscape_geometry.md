@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cd8ec7b9626fef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/reframing_long-tailed_learning_via_loss_landscape_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/reframing_long-tailed_learning_via_loss_landscape_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reframing Long-Tailed Learning via Loss Landscape Geometry
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21217](https://arxiv.org/abs/2603.21217)  
 **Code**: [https://gkp-gsa.github.io/](https://gkp-gsa.github.io/)  
 **Area**: Self-supervised  
-**Keywords**: Long-tailed learning, loss landscape, tail class degradation, continual learning, sharpness-aware minimization
+**Keywords**: Long-tailed learning, loss landscape, tail class degradation, continual learning, sharpness-aware minimization  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/reframing_long-tailed_learning_via_loss_landscape_geometry/](https://en.papernotes.org/CVPR2026/self_supervised/reframing_long-tailed_learning_via_loss_landscape_geometry/)  
 
 ## TL;DR
 This paper revisits the head-tail seesaw dilemma in long-tailed learning from the perspective of loss landscape geometry. It reveals that the root cause of tail class degradation is optimization convergence to sharp regions far from the tail-class optima. A dual-module framework comprising Grouped Knowledge Preservation (GKP) and Grouped Sharpness Awareness (GSA), inspired by continual learning, is proposed. The method achieves SOTA on CIFAR-LT, ImageNet-LT, and iNat2018 without requiring external data.

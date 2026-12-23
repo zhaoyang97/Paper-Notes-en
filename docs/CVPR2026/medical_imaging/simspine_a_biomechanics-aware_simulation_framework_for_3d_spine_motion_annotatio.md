@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b13f5a98ea263660
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/simspine_a_biomechanics-aware_simulation_framework_for_3d_spine_motion_annotatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/simspine_a_biomechanics-aware_simulation_framework_for_3d_spine_motion_annotatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIMSPINE: A Biomechanics-Aware Simulation Framework for 3D Spine Motion Annotation and Benchmarking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Khan_SIMSPINE_A_Biomechanics-Aware_Simulation_Framework_for_3D_Spine_Motion_Annotation_CVPR_2026_paper.html)  
 **Code**: https://saifkhichi96.github.io/research/simspine/ (Project page, claimed to be open-sourced)  
 **Area**: Medical Imaging / 3D Vision / Human Pose  
-**Keywords**: Spine motion, Biomechanics, Musculoskeletal modeling, 3D keypoints, Dataset
+**Keywords**: Spine motion, Biomechanics, Musculoskeletal modeling, 3D keypoints, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/simspine_a_biomechanics-aware_simulation_framework_for_3d_spine_motion_annotatio/](https://en.papernotes.org/CVPR2026/medical_imaging/simspine_a_biomechanics-aware_simulation_framework_for_3d_spine_motion_annotatio/)  
 
 ## TL;DR
 The authors construct a "biomechanics-aware" simulation annotation pipeline by concatenating off-the-shelf 2D spine detectors, multi-view geometric triangulation, and OpenSim musculoskeletal inverse kinematics. This pipeline automatically supplements the Human3.6M dataset with 15 anatomically consistent vertebral-level 3D keypoints and per-vertebra rotations, creating SIMSPINE—the first open 3D spine motion dataset (2.14 million frames). With accompanying 2D/3D baselines, the framework improves the AUC for indoor spine tracking from 0.63 to 0.80.

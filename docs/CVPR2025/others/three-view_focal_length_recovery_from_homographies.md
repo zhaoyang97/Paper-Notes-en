@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b38dc5c60d8631ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/three-view_focal_length_recovery_from_homographies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/three-view_focal_length_recovery_from_homographies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Three-View Focal Length Recovery From Homographies
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.07499](https://arxiv.org/abs/2501.07499)  
 **Code**: [GitHub](https://github.com/kocurvik/hf)  
 **Area**: Other  
-**Keywords**: Focal length recovery, three-view homography, self-calibration, polynomial solvers, planar scenes
+**Keywords**: Focal length recovery, three-view homography, self-calibration, polynomial solvers, planar scenes  
+**Web**: [https://en.papernotes.org/CVPR2025/others/three-view_focal_length_recovery_from_homographies/](https://en.papernotes.org/CVPR2025/others/three-view_focal_length_recovery_from_homographies/)  
 
 ## TL;DR
 

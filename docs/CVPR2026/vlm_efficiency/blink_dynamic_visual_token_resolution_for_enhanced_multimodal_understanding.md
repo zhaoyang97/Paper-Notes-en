@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba6afcd39615db88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blink: Dynamic Visual Token Resolution for Enhanced Multimodal Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10548](https://arxiv.org/abs/2512.10548)  
 **Code**: None  
 **Area**: Multimodal Large Language Models / Image Restoration (Perception Enhancement)  
-**Keywords**: Visual token resolution, dynamic attention, Multimodal Large Language Models, saliency-guided, token super-resolution
+**Keywords**: Visual token resolution, dynamic attention, Multimodal Large Language Models, saliency-guided, token super-resolution  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/](https://en.papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/)  
 
 ## TL;DR
 The Blink framework is proposed to adaptively enhance visual perception in a single forward pass by dynamically expanding and discarding visual tokens across different Transformer layers of MLLMs (mimicking human "rapid-blink" scanning), improving LLaVA-1.5 performance across multiple multimodal benchmarks.

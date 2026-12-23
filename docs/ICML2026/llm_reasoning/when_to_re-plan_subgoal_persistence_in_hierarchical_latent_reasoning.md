@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 87ca43184164347c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # When to Re-Plan: Subgoal Persistence in Hierarchical Latent Reasoning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 87ca43184164347c
 **Code**: No public code  
 **Area**: LLM Reasoning / Latent Reasoning Architecture  
 **Keywords**: Hierarchical Reasoning, Latent Computation, Subgoal Persistence, HRM, Planning Stability  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/)  
 
 ## TL;DR
 This paper introduces manager-worker style persistent subgoals into Hierarchical Reasoning Models (HRM). It find that the key in latent reasoning is not simply injecting subgoals, but ensuring that subgoals persist for $P=3$ to $6$ low-level update steps. Rapid re-planning disrupts compositional structure, while excessive alignment interferes with task learning.

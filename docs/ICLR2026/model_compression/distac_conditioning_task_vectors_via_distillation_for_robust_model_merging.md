@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ff0e9036c3873487
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisTaC: Conditioning Task Vectors via Distillation for Robust Model Merging
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ff0e9036c3873487
 **Code**: [https://github.com/katoro8989/DisTaC](https://github.com/katoro8989/DisTaC)  
 **Area**: Model Merging  
 **Keywords**: task vector, model merging, knowledge distillation, robustness, task vector norm, model confidence  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/](https://en.papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/)  
 
 ## TL;DR
 This paper reveals two hidden failure modes of model merging—task vector norm discrepancy and low source model confidence—and proposes DisTaC: "pre-conditioning" task vectors via knowledge distillation (rescaling norms + boosting confidence) before merging, enabling existing SOTA merging methods to function in realistic scenarios where they would otherwise fail.

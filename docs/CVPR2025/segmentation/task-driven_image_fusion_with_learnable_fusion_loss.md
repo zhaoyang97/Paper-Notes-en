@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f43564209cbc7e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/task-driven_image_fusion_with_learnable_fusion_loss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/task-driven_image_fusion_with_learnable_fusion_loss/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-driven Image Fusion with Learnable Fusion Loss
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03240](https://arxiv.org/abs/2412.03240)  
 **Code**: [https://github.com/HaowenBai/TDFusion](https://github.com/HaowenBai/TDFusion)  
 **Area**: Segmentation/Image Fusion  
-**Keywords**: Multimodal Image Fusion, Meta-learning, Learnable Loss Function, Semantic Segmentation, Object Detection
+**Keywords**: Multimodal Image Fusion, Meta-learning, Learnable Loss Function, Semantic Segmentation, Object Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/task-driven_image_fusion_with_learnable_fusion_loss/](https://en.papernotes.org/CVPR2025/segmentation/task-driven_image_fusion_with_learnable_fusion_loss/)  
 
 ## TL;DR
 

@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: f1abc3c81ca1a11a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # OLATverse: A Large-scale Real-world Object Dataset with Precise Lighting Control
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_OLATverse_A_Large-scale_Real-world_Object_Dataset_with_Precise_Lighting_Control_CVPR_2026_paper.html)  
 **Area**: 3D Reconstruction & Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/](https://en.papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/)  
 
 ## TL;DR
 OLATverse utilizes a lightstage with 35 cameras and 331 controllable light sources to capture 765 real-world objects in a one-light-at-a-time (OLAT) manner. The resulting large-scale dataset contains approximately 9 million images with precise single-light control, accompanied by camera parameters, object masks, photometric normals, and diffuse albedo. It provides the first real-world benchmark for inverse rendering, novel view synthesis, and normal estimation that combines both large scale and precise lighting control.

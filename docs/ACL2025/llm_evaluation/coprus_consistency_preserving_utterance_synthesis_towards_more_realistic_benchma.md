@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 7f95a76a4816de63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoPrUS: Consistency Preserving Utterance Synthesis Towards More Realistic Benchmark
 
 **Conference**: ACL 2025  
 **Area**: LLM Evaluation  
-**Keywords**: Dialogue Synthesis, Consistency Preservation, Benchmark Construction, Data Augmentation, Dialogue Benchmarking
+**Keywords**: Dialogue Synthesis, Consistency Preservation, Benchmark Construction, Data Augmentation, Dialogue Benchmarking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/](https://en.papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/)  
 
 ## TL;DR
 This paper proposes the CoPrUS framework, a consistency-preserving utterance synthesis method for dialogue benchmark construction. By explicitly maintaining consistency constraints across personas, knowledge, and dialogue history during dialogue data generation, it produces more realistic dialogue benchmark data than existing methods.

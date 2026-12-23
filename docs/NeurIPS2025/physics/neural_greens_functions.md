@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d709723d96c74154
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/neural_greens_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/neural_greens_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Green's Functions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01924](https://arxiv.org/abs/2511.01924)  
 **Code**: None  
 **Area**: 3D Vision
-**Keywords**: Green's functions, neural operators, PDE solving, eigendecomposition, domain generalization
+**Keywords**: Green's functions, neural operators, PDE solving, eigendecomposition, domain generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/neural_greens_functions/](https://en.papernotes.org/NeurIPS2025/physics/neural_greens_functions/)  
 
 ## TL;DR
 This paper proposes Neural Green's Functions, a learnable linear PDE solution operator based on eigendecomposition: pointwise geometric features are extracted from the domain geometry to predict the eigendecomposition of the Green's function, enabling one-time training to solve for arbitrary source functions and boundary conditions via numerical integration. On mechanical part thermal analysis, the method reduces error by 13.9% over the state-of-the-art neural operator while running 350× faster than numerical solvers.

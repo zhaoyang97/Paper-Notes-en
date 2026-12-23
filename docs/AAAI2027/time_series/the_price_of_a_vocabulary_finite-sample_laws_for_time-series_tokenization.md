@@ -13,6 +13,9 @@ date: 2026-12-10
 content_hash: 9079417c16d86f56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
@@ -20,6 +23,7 @@ content_hash: 9079417c16d86f56
 **Code**: [https://github.com/Ringhu/price-of-a-vocabulary](https://github.com/Ringhu/price-of-a-vocabulary)  
 **Area**: Time Series  
 **Keywords**: probabilistic forecasting, tokenization, context occupancy, Wasserstein distance, finite samples  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/](https://en.papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/)  
 
 ## TL;DR
 

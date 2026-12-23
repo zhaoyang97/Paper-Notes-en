@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3109da02737e341c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Transport-Induced Samples against Out-of-Distribution Overconfidence
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21320](https://arxiv.org/abs/2601.21320)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: optimal transport, OOD overconfidence, singularity boundaries, confidence calibration, OTIS
+**Keywords**: optimal transport, OOD overconfidence, singularity boundaries, confidence calibration, OTIS  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/](https://en.papernotes.org/ICLR2026/llm_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ tags:
 content_hash: a4635268bc011df6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # LifeMem: Enabling Lifelong Experience Reuse for LLM Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1024/)  
 **Code**: [https://github.com/BITHLP/LifeMem](https://github.com/BITHLP/LifeMem)  
 **Area**: LLM Agent  
-**Keywords**: LLM agent, lifelong learning, experience reuse, workflow clustering, skill distillation
+**Keywords**: LLM agent, lifelong learning, experience reuse, workflow clustering, skill distillation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents/](https://en.papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents/)  
 
 ## TL;DR
 LifeMem introduces a lifelong learning framework for LLM agents across heterogeneous environments, which partitions interaction trajectories into structured workflow clusters via directional statistics, distills environment-invariant skills, and employs a dual-tier retrieval mechanism to mitigate catastrophic forgetting and achieve superior zero-shot cross-task transfer.

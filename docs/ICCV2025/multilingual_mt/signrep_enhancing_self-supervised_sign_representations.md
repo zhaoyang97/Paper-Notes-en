@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: e3d4ca0721ae22af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # SignRep: Enhancing Self-Supervised Sign Representations
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08529](https://arxiv.org/abs/2503.08529)  
 **Area**: Sign Language Understanding / Self-Supervised Learning
-**Keywords**: sign language representation learning, self-supervised learning, masked autoencoder, skeleton priors, adversarial style loss, dictionary retrieval
+**Keywords**: sign language representation learning, self-supervised learning, masked autoencoder, skeleton priors, adversarial style loss, dictionary retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/](https://en.papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa4577d323f2bc75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/kvq_boosting_video_quality_assessment_via_saliency-guided_local_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/kvq_boosting_video_quality_assessment_via_saliency-guided_local_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # KVQ: Boosting Video Quality Assessment via Saliency-Guided Local Perception
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10259](https://arxiv.org/abs/2503.10259)  
 **Code**: [https://github.com/qyp2000/KVQ](https://github.com/qyp2000/KVQ)  
 **Area**: Interpretability  
-**Keywords**: Video Quality Assessment, Visual Saliency, Local Texture Perception, Fusion-Window Attention, Human Visual System
+**Keywords**: Video Quality Assessment, Visual Saliency, Local Texture Perception, Fusion-Window Attention, Human Visual System  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/kvq_boosting_video_quality_assessment_via_saliency-guided_local_perception/](https://en.papernotes.org/CVPR2025/interpretability/kvq_boosting_video_quality_assessment_via_saliency-guided_local_perception/)  
 
 ## TL;DR
 

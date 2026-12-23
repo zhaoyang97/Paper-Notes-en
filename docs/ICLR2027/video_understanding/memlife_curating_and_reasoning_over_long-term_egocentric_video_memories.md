@@ -14,6 +14,9 @@ content_hash: abf71de920ee01e4
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemLife: Curating and Reasoning over Long-Term Egocentric Video Memories
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=gxtzawi49a](https://openreview.net/forum?id=gxtzawi49a)  
 **Code**: [https://github.com/facebookresearch/MemLife](https://github.com/facebookresearch/MemLife)  
 **Area**: Video Understanding  
-**Keywords**: Long-Term Egocentric Video, Memory Systems, Multimodal Agents, Reinforcement Learning, Video QA
+**Keywords**: Long-Term Egocentric Video, Memory Systems, Multimodal Agents, Reinforcement Learning, Video QA  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/](https://en.papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/)  
 
 ## TL;DR
 This paper introduces MemLife, a multimodal memory system that compacts long-term egocentric video into time- and entity-grounded first-person text episodes read by a time-indexed agentic reader, together with MemOpt, a reinforcement learning framework that optimizes only the memory writer via multi-granular FIRM rewards—outperforming the strongest prior baselines by 8.4–17.0% across four long-horizon benchmarks without query-time video access while keeping storage at 0.67–0.68 MB/h.

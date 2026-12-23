@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81c8a12601f7a3b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # PortraitDirector: A Hierarchical Disentanglement Framework for Controllable and Real-time Facial Reenactment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_PortraitDirector_A_Hierarchical_Disentanglement_Framework_for_Controllable_and_Real-time_Facial_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Image Generation / Facial Reenactment  
-**Keywords**: Facial Reenactment, Motion Disentanglement, Information Bottleneck, Diffusion Distillation, Real-time Generation
+**Keywords**: Facial Reenactment, Motion Disentanglement, Information Bottleneck, Diffusion Distillation, Real-time Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/](https://en.papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/)  
 
 ## TL;DR
 PortraitDirector reformulates facial reenactment from "driving an entangled holistic motion signal" to a "hierarchical composition task." It disentangles head pose, local expressions (eyes/mouth), and global emotions through spatial, semantic, and composite layers before recombining them. A global emotion filtering module based on the Information Bottleneck principle is introduced to remove residual emotions from local motions. Combined with diffusion distillation, causal attention, and a lightweight VAE, it achieves controllable real-time reenactment at 512×512 resolution, 20 FPS, and 800 ms latency on a single NVIDIA 5090.

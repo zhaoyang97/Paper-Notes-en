@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7c1429822172e2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/taxpraben_a_scalable_benchmark_for_structured_evaluation_of_llms_in_chinese_real/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/taxpraben_a_scalable_benchmark_for_structured_evaluation_of_llms_in_chinese_real/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaxPraBen: A Scalable Benchmark for Structured Evaluation of LLMs in Chinese Real-World Tax Practice
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08948](https://arxiv.org/abs/2604.08948)  
 **Code**: [https://github.com/Yating-Chen/TaxPraBen](https://github.com/Yating-Chen/TaxPraBen)  
 **Area**: Information Retrieval  
-**Keywords**: Tax Practice, LLM Evaluation Benchmark, Structured Evaluation, Chinese Taxation, Bloom’s Taxonomy
+**Keywords**: Tax Practice, LLM Evaluation Benchmark, Structured Evaluation, Chinese Taxation, Bloom’s Taxonomy  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/taxpraben_a_scalable_benchmark_for_structured_evaluation_of_llms_in_chinese_real/](https://en.papernotes.org/ACL2026/llm_evaluation/taxpraben_a_scalable_benchmark_for_structured_evaluation_of_llms_in_chinese_real/)  
 
 ## TL;DR
 

@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 939f59c75270773c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/dualtalk_dual-speaker_interaction_for_3d_talking_head_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/dualtalk_dual-speaker_interaction_for_3d_talking_head_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualTalk: Dual-Speaker Interaction for 3D Talking Head Conversations
+
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/dualtalk_dual-speaker_interaction_for_3d_talking_head_conversations/](https://en.papernotes.org/CVPR2025/audio_speech/dualtalk_dual-speaker_interaction_for_3d_talking_head_conversations/)  
 
 | Attribute | Value |
 |------|------|

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eda6dd2734d3b3dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/roboagent_chaining_basic_capabilities_for_embodied_task_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/roboagent_chaining_basic_capabilities_for_embodied_task_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboAgent: Chaining Basic Capabilities for Embodied Task Planning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: eda6dd2734d3b3dd
 **Code**: [https://github.com/woyut/RoboAgent_CVPR26](https://github.com/woyut/RoboAgent_CVPR26)  
 **Area**: Robotics  
 **Keywords**: Embodied Task Planning, Capability Chaining, Vision-Language Models, Reinforcement Learning, Multi-stage Training  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/roboagent_chaining_basic_capabilities_for_embodied_task_planning/](https://en.papernotes.org/CVPR2026/robotics/roboagent_chaining_basic_capabilities_for_embodied_task_planning/)  
 
 ## TL;DR
 

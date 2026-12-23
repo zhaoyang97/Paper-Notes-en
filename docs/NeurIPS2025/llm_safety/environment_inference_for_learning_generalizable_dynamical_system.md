@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 342a2344203241fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/environment_inference_for_learning_generalizable_dynamical_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/environment_inference_for_learning_generalizable_dynamical_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # Environment Inference for Learning Generalizable Dynamical System
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.19784](https://arxiv.org/abs/2510.19784)  
 **Code**: [GitHub](https://github.com/shixuanliu-andy/DynaInfer)  
 **Area**: Safety  
-**Keywords**: dynamical systems, environment inference, OOD generalization, multi-environment learning, K-means analogy
+**Keywords**: dynamical systems, environment inference, OOD generalization, multi-environment learning, K-means analogy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/environment_inference_for_learning_generalizable_dynamical_system/](https://en.papernotes.org/NeurIPS2025/llm_safety/environment_inference_for_learning_generalizable_dynamical_system/)  
 
 ## TL;DR
 This paper proposes DynaInfer, a framework that infers environment labels for unlabeled trajectories by analyzing the prediction errors of a fixed neural network, enabling generalizable dynamical system learning without environment annotations. DynaInfer matches or surpasses Oracle (known-label) performance on ODE/PDE systems.

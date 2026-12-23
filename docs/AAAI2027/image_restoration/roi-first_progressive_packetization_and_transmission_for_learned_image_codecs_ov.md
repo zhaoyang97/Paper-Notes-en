@@ -13,6 +13,9 @@ date: 2026-12-10
 content_hash: eb088bcf6f794d48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROI-First Progressive Packetization and Transmission for Learned Image Codecs over Erasure Channels
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -20,6 +23,7 @@ content_hash: eb088bcf6f794d48
 **Code**: [https://github.com/aalance/PASG](https://github.com/aalance/PASG)  
 **Area**: Image Restoration  
 **Keywords**: learned image compression, region of interest, progressive transmission, deterministic replay, unequal error protection  
+**Web**: [https://en.papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/](https://en.papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/)  
 
 ## TL;DR
 

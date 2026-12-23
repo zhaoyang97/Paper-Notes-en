@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f17e520d6e4cdda1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/sharpness-aware_machine_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/sharpness-aware_machine_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharpness-Aware Machine Unlearning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.13715](https://arxiv.org/abs/2506.13715)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: machine unlearning, Sharpness-Aware Minimization, SAM, Signal-Noise Decomposition, Sharp MinMax
+**Keywords**: machine unlearning, Sharpness-Aware Minimization, SAM, Signal-Noise Decomposition, Sharp MinMax  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/sharpness-aware_machine_unlearning/](https://en.papernotes.org/ICLR2026/image_restoration/sharpness-aware_machine_unlearning/)  
 
 ## TL;DR
 

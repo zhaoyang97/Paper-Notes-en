@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 89c08a80124b5b25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformative or Conservative? Conservation Laws for ResNets and Transformers
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06194](https://arxiv.org/abs/2506.06194)  
 **Code**: To be confirmed  
 **Area**: Optimization  
-**Keywords**: conservation laws, gradient flow, ResNet, Transformer, training dynamics, implicit bias, Lie algebra
+**Keywords**: conservation laws, gradient flow, ResNet, Transformer, training dynamics, implicit bias, Lie algebra  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/](https://en.papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/)  
 
 ## TL;DR
 This work systematically derives and proves conservation laws under gradient flow training dynamics for modern architectures such as convolutional ResNets and Transformers. It reveals that residual connections do not alter conservation laws, block-level conservation laws are equivalent to those of isolated blocks, and the conservation error under discrete SGD is $O(\text{step-size}^2)$.

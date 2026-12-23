@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccd52fc9d3a873ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proxy-GS: Unified Occlusion Priors for Training and Inference in Structured 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Proxy-GS_Unified_Occlusion_Priors_for_Training_and_Inference_in_Structured_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Occlusion Culling, Proxy Mesh, Level of Detail (LOD), Large-scale Rendering
+**Keywords**: Gaussian Splatting, Occlusion Culling, Proxy Mesh, Level of Detail (LOD), Large-scale Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/](https://en.papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/)  
 
 ## TL;DR
 Proxy-GS utilizes a "lightweight proxy mesh + hardware rasterization" to generate an occlusion depth map in under 1 ms. This depth map is used both during inference to cull occluded anchors/Gaussians for accelerated rendering and during training to guide anchor densification onto visible surfaces. Compared to Octree-GS, it achieves a 3×+ FPS improvement in heavily occluded large-scale urban scenes while simultaneously enhancing rendering quality.

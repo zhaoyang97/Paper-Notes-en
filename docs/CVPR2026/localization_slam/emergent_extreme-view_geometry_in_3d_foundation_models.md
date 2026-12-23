@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0c28c6b1f05fb920
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/emergent_extreme-view_geometry_in_3d_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/emergent_extreme-view_geometry_in_3d_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Extreme-View Geometry in 3D Foundation Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0c28c6b1f05fb920
 **Code**: None (Project page https://ext-3dfms.github.io/ )  
 **Area**: Geometric Matching & Localization  
 **Keywords**: 3D Foundation Models, Extreme Views, Relative Pose Estimation, Bias Fine-tuning, Attention Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/emergent_extreme-view_geometry_in_3d_foundation_models/](https://en.papernotes.org/CVPR2026/localization_slam/emergent_extreme-view_geometry_in_3d_foundation_models/)  
 
 ## TL;DR
 The authors discover that although 3D foundation models (3DFMs) like VGGT are trained solely on overlapping images, they exhibit "emergent" geometric understanding of extreme/non-overlapping views. Based on this, they propose a lightweight alignment scheme that fine-tunes only ~80k bias parameters in the backbone (freezing all decoding heads) to align the internal representations. This reduces the median rotation error for non-overlapping image pairs from 42.4° to 13.1° without degrading the quality of depth maps and pointmaps.

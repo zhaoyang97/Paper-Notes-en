@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a51d7d3a5792586a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Completion: A Foundation Model for General Knowledge Graph Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.21926](https://arxiv.org/abs/2505.21926)  
 **Code**: [https://github.com/zjukg/MERRY](https://github.com/zjukg/MERRY)  
 **Area**: Graph Learning / Knowledge Graphs  
-**Keywords**: Knowledge Graph Foundation Model, KGC, KGQA, Conditional Message Passing, Text-Structure Fusion
+**Keywords**: Knowledge Graph Foundation Model, KGC, KGQA, Conditional Message Passing, Text-Structure Fusion  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/](https://en.papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/)  
 
 ## TL;DR
 This paper proposes MERRY, a foundation model for knowledge graphs (KGs) that unifiedly handles both in-KG (zero-shot KGC) and out-of-KG (KGQA) reasoning tasks. By fusing textual and structural information via multi-view conditional message passing (CMP), MERRY outperforms existing methods across 28 datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a360b9fcbfe87d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Powered Test Case Generation for Detecting Bugs in Plausible Programs
 
 **Conference**: ACL 2025  
 **arXiv**: [2404.10304](https://arxiv.org/abs/2404.10304)  
 **Code**: [https://github.com/RinCloud/TrickCatcher](https://github.com/RinCloud/TrickCatcher)  
 **Area**: LLM NLP  
-**Keywords**: test case generation, bug detection, plausible programs, differential testing, LLM
+**Keywords**: test case generation, bug detection, plausible programs, differential testing, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/](https://en.papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/)  
 
 ## TL;DR
 This paper proposes TrickCatcher, which utilizes LLMs to generate program variants and test input generators, combined with a diversity-driven differential testing mechanism to detect "plausible programs" that pass existing test suites but still contain hidden bugs (tricky bugs). TrickCatcher achieves SOTA gains of 1.80× / 2.65× / 1.66× in Recall, Precision, and F1 score, respectively.

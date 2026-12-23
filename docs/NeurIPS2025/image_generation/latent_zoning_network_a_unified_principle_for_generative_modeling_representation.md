@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 492a0778cefa0643
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Zoning Network: A Unified Principle for Generative Modeling, Representation Learning, and Classification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15591](https://arxiv.org/abs/2509.15591)  
 **Code**: [GitHub](https://github.com/microsoft/latent-zoning-networks)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Unified Framework, Latent Space Zoning, Flow Matching, Representation Learning, Joint Generation-Classification
+**Keywords**: Unified Framework, Latent Space Zoning, Flow Matching, Representation Learning, Joint Generation-Classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/](https://en.papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/)  
 
 ## TL;DR
 This paper proposes the Latent Zoning Network (LZN)—a framework that unifies generative modeling, representation learning, and classification within a shared Gaussian latent space. Each data type is equipped with an encoder-decoder pair that maps samples to disjoint latent zones. Only two atomic operations—*latent computation* and *latent alignment*—are required to support diverse ML tasks. LZN reduces unconditional generation FID on CIFAR10 from 2.76 to 2.59 and surpasses SimCLR on ImageNet linear classification.

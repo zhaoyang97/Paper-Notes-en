@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07d9a348842f0fb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/flatquant_flatness_matters_for_llm_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/flatquant_flatness_matters_for_llm_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlatQuant: Flatness Matters for LLM Quantization
 
 **Conference**: ICML2025  
 **arXiv**: [2410.09426](https://arxiv.org/abs/2410.09426)  
 **Code**: [ruikangliu/FlatQuant](https://github.com/ruikangliu/FlatQuant)  
 **Area**: LLM Quantization / Model Compression  
-**Keywords**: post-training quantization, affine transformation, Kronecker product, W4A4, flatness
+**Keywords**: post-training quantization, affine transformation, Kronecker product, W4A4, flatness  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/flatquant_flatness_matters_for_llm_quantization/](https://en.papernotes.org/ICML2025/model_compression/flatquant_flatness_matters_for_llm_quantization/)  
 
 ## TL;DR
 

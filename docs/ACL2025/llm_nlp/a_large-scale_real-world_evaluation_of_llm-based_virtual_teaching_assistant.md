@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd9e555b90ea15c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_large-scale_real-world_evaluation_of_llm-based_virtual_teaching_assistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_large-scale_real-world_evaluation_of_llm-based_virtual_teaching_assistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Large-Scale Real-World Evaluation of an LLM-Based Virtual Teaching Assistant
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.17363](https://arxiv.org/abs/2506.17363)  
 **Code**: [GitHub](https://github.com/sean0042/VTA)  
 **Area**: LLM Applications / AI in Education  
-**Keywords**: Virtual Teaching Assistant, RAG, Educational Technology, User Study, LLM Deployment
+**Keywords**: Virtual Teaching Assistant, RAG, Educational Technology, User Study, LLM Deployment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_large-scale_real-world_evaluation_of_llm-based_virtual_teaching_assistant/](https://en.papernotes.org/ACL2025/llm_nlp/a_large-scale_real-world_evaluation_of_llm-based_virtual_teaching_assistant/)  
 
 ## TL;DR
 

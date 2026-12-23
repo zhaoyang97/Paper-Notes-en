@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea16aa268b832f02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simulation-Augmented Multi-Step Split Conformal Prediction for Aggregated Forecasts
 
 **Conference**: ICML2026  
 **arXiv**: [2606.16356](https://arxiv.org/abs/2606.16356)  
 **Code**: To be confirmed  
 **Area**: Time Series / Conformal Prediction / Uncertainty Quantification  
-**Keywords**: Conformal Prediction, Aggregated Forecasts, Block Bootstrap, Multi-step Prediction Intervals, Year-over-Year Growth
+**Keywords**: Conformal Prediction, Aggregated Forecasts, Block Bootstrap, Multi-step Prediction Intervals, Year-over-Year Growth  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/](https://en.papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/)  
 
 ## TL;DR
 Addressing aggregated forecast targets such as "annual totals" and "Year-over-Year (Y-o-Y) growth rates," this paper proposes SA-MSCP. The method collects residuals via expanding window cross-validation and simulates numerous future paths using block bootstrap. Prediction intervals are then constructed from the empirical quantiles of the aggregated trajectories. On M4 and a private dataset, this approach significantly improves empirical coverage for aggregated targets, albeit with a noticeable increase in interval width.

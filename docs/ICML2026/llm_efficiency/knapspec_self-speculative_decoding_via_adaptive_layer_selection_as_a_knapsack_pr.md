@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eff41b28b4fff13a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # KnapSpec: Self-Speculative Decoding via Adaptive Layer Selection as a Knapsack Problem
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.20217](https://arxiv.org/abs/2602.20217)  
 **Code**: https://github.com/kaist-flexml-lab/knapspec (Available)  
 **Area**: LLM Efficiency  
-**Keywords**: Self-Speculative Decoding, Layer Selection, Knapsack Problem, Long-Context Inference, Dynamic Programming
+**Keywords**: Self-Speculative Decoding, Layer Selection, Knapsack Problem, Long-Context Inference, Dynamic Programming  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/](https://en.papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/)  
 
 ## TL;DR
 KnapSpec reformulates draft layer selection in Self-Speculative Decoding (SSD) as a 0/1 knapsack problem. By decoupling Attention and MLP modules, using context-length-dependent hardware latency as "weight" and hidden state cosine similarity (with the first rigorous proof provided) as "value," it adaptively identifies the subnetwork that maximizes Tokens-per-Time via parallel DP at each step. It achieves up to 1.47× wall-clock speedup on Qwen3 / Llama3 in long-context scenarios without additional training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36e94f54caf81273
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAVAE: A VAE with Adaptable Priors Explains Contextual Modulation in the Visual Cortex
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11956](https://arxiv.org/abs/2602.11956)  
 **Code**: [https://github.com/CSNLWigner/mouse-V1-task-priors](https://github.com/CSNLWigner/mouse-V1-task-priors)  
 **Area**: Computational Neuroscience / Visual Cortex Modeling  
-**Keywords**: Variational Autoencoders, Task Priors, V1, Contextual Modulation, Probabilistic Inference
+**Keywords**: Variational Autoencoders, Task Priors, V1, Contextual Modulation, Probabilistic Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/](https://en.papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/)  
 
 ## TL;DR
 A Task-Amortized VAE (TAVAE) is proposed by extending the VAE formalism to explain contextual modulation in mouse V1 by flexibly learning task-specific priors over learned representations. This explains the bimodal population responses observed during orientation discrimination tasks when training stimuli and test stimuli are mismatched.

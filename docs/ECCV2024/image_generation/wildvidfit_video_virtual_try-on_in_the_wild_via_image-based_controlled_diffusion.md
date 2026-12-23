@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: ed58cd7d0208326d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildVidFit: Video Virtual Try-On in the Wild via Image-Based Controlled Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10625](https://arxiv.org/abs/2407.10625)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/](https://en.papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/)  
 
 ## TL;DR
 

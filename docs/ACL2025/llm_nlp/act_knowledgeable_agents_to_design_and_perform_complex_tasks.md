@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 1a441474f2dca308
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/act_knowledgeable_agents_to_design_and_perform_complex_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/act_knowledgeable_agents_to_design_and_perform_complex_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACT: Knowledgeable Agents to Design and Perform Complex Tasks
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Multi-Agent Collaboration, Knowledge Sharing, Complex Task Decomposition, LLM Agent, Structured Knowledge
+**Keywords**: Multi-Agent Collaboration, Knowledge Sharing, Complex Task Decomposition, LLM Agent, Structured Knowledge  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/act_knowledgeable_agents_to_design_and_perform_complex_tasks/](https://en.papernotes.org/ACL2025/llm_nlp/act_knowledgeable_agents_to_design_and_perform_complex_tasks/)  
 
 ## TL;DR
 

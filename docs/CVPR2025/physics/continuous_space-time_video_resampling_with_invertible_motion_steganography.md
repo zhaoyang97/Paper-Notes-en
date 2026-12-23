@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 00838a9ad76da8b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Space-Time Video Resampling with Invertible Motion Steganography
 
 **Conference**: CVPR 2025  
 **Code**: Unreleased  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Space-Time Video Resampling, Invertible Steganography, Motion Preservation, Continuous Resampling Factors, Video Frame Interpolation
+**Keywords**: Space-Time Video Resampling, Invertible Steganography, Motion Preservation, Continuous Resampling Factors, Video Frame Interpolation  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/](https://en.papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/)  
 
 ## TL;DR
 An Invertible Motion Steganography Module (IMSM) is proposed to embed motion information into low-frame-rate frames during video temporal downsampling, and accurately restore motion details via inverse transformation during upsampling. It supports continuous (non-integer) space-time resampling factors, significantly improving reconstruction quality while preserving the visual quality of downsampled frames.

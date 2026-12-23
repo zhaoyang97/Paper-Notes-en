@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fe173d77573de1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/starformer_semi-supervised_task-informed_representation_learning_via_dynamic_att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/starformer_semi-supervised_task-informed_representation_learning_via_dynamic_att/) for clean math rendering, diagrams, and cross-venue search.
+
 # STaRFormer: Semi-Supervised Task-Informed Representation Learning via Dynamic Attention-Based Regional Masking
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2504.10097](https://arxiv.org/abs/2504.10097)  
 **Code**: [https://star-former.github.io](https://star-former.github.io)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Time-series classification, contrastive learning, dynamic masking, non-stationarity, irregular sampling
+**Keywords**: Time-series classification, contrastive learning, dynamic masking, non-stationarity, irregular sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/starformer_semi-supervised_task-informed_representation_learning_via_dynamic_att/](https://en.papernotes.org/NeurIPS2025/self_supervised/starformer_semi-supervised_task-informed_representation_learning_via_dynamic_att/)  
 
 ## TL;DR
 STaRFormer is proposed, which employs Dynamic Attention-based Regional Masking (DAReM) to identify task-critical regions and apply masking perturbations, coupled with intra-batch and intra-class semi-supervised contrastive learning to embed task information into latent representations. The method comprehensively outperforms state-of-the-art baselines across 56 datasets spanning non-stationary, irregularly sampled, classification, anomaly detection, and regression settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2384b02d319bfc63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Analysis of Shared Syntactic Mechanisms in Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.22166](https://arxiv.org/abs/2604.22166)  
 **Code**: https://github.com/ynklab/shared_syntactic_mechanism (Available)  
 **Area**: Interpretability / Linguistics / Causal Analysis / Mechanistic Interpretability  
-**Keywords**: Activation Patching, DAS, Filler-Gap Dependency, NPI, Pythia
+**Keywords**: Activation Patching, DAS, Filler-Gap Dependency, NPI, Pythia  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/](https://en.papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/)  
 
 ## TL;DR
 The paper employs activation patching at the attention head granularity to demonstrate that Pythia and Gemma share a unified mechanism involving three attention heads in early-to-mid layers for processing seven types of English filler-gap dependencies (FGD). Scaling the activations of these specific heads by $1.5 \times$ improves performance on the BLiMP benchmark. Conversely, Negative Polarity Item (NPI) licensing lacks such a unified mechanism, and supervised "DAS directions" learned during training fail entirely on Out-of-Distribution (OOD) data, suggesting that unsupervised patching is more reliable than supervised DAS.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97cc62101fae5ab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast and Robust: Task Sampling with Posterior and Diversity Synergies for Adaptive Decision-Makers in Randomized Environments
 
 **Conference**: ICML2025  
 **arXiv**: [2504.19139](https://arxiv.org/abs/2504.19139)  
 **Code**: [Project Page](https://thu-rllab.github.io/PDTS_project_page)  
 **Area**: Meta-Learning / Reinforcement Learning (Meta-RL, Domain Randomization)  
-**Keywords**: Robust Active Task Sampling (RATS), posterior sampling, diversity regularization, CVaR, infinite-armed bandit
+**Keywords**: Robust Active Task Sampling (RATS), posterior sampling, diversity regularization, CVaR, infinite-armed bandit  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/](https://en.papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/)  
 
 ## TL;DR
 Proposes PDTS (Posterior and Diversity Synergized Task Sampling), modeling robust active task sampling as an infinite-armed bandit problem. By replacing UCB with posterior sampling and introducing diversity regularization, it minimalistly achieves near-worst-case robust adaptation performance in Domain Randomization and Meta-RL.

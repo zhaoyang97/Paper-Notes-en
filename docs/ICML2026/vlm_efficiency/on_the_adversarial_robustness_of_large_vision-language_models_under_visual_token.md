@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e172337811fff680
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21531](https://arxiv.org/abs/2601.21531)  
 **Code**: https://github.com/XinweiZhang1998/CAGE (Yes)  
 **Area**: Multimodal VLM / AI Safety / Adversarial Robustness  
-**Keywords**: Visual Token Compression, Adversarial Attack, Robustness Evaluation, LVLM, Encoder Attack
+**Keywords**: Visual Token Compression, Adversarial Attack, Robustness Evaluation, LVLM, Encoder Attack  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/](https://en.papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/)  
 
 ## TL;DR
 This paper presents the first systematic study of the adversarial robustness of Large Vision-Language Models (LVLMs) under visual token compression. It identifies an "optimization-inference space mismatch" in existing encoder attacks and proposes the CAGE attack. By utilizing Expected Feature Distortion (EFD) and Ranking-Distortion Alignment (RDA), CAGE significantly reduces the robust accuracy of compressed LVLMs under conditions where the compression mechanism and token budget are unknown.

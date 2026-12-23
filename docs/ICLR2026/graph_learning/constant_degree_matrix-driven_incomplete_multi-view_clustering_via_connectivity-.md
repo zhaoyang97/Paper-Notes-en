@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8aa4280c0ca7862a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/constant_degree_matrix-driven_incomplete_multi-view_clustering_via_connectivity-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/constant_degree_matrix-driven_incomplete_multi-view_clustering_via_connectivity-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constant Degree Matrix-Driven Incomplete Multi-View Clustering via Connectivity-Structure and Embedding Tensor Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yMMb3rCuNM](https://openreview.net/forum?id=yMMb3rCuNM)  
 **Code**: To be confirmed  
 **Area**: Multi-view Clustering / Graph Learning / Low-rank Tensors  
-**Keywords**: Incomplete Multi-view Clustering, Constant Degree Matrix, Connectivity Constraint, Embedding Tensor, ADMM
+**Keywords**: Incomplete Multi-view Clustering, Constant Degree Matrix, Connectivity Constraint, Embedding Tensor, ADMM  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/constant_degree_matrix-driven_incomplete_multi-view_clustering_via_connectivity-/](https://en.papernotes.org/ICLR2026/graph_learning/constant_degree_matrix-driven_incomplete_multi-view_clustering_via_connectivity-/)  
 
 ## TL;DR
 CAMEL unifies graph connectivity constraints and low-rank constraints of latent embedding tensors into a single objective. By replacing the data-dependent degree matrix in the Laplacian with a constant degree matrix $D=\beta I$, it reduces the degree matrix construction complexity from $O(n^2)$ to $O(1)$. It performs k-means directly on latent embeddings without SVD post-processing, achieving high speed and accuracy across nine incomplete multi-view datasets.

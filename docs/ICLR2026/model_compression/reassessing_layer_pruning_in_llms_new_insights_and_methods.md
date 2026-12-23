@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a127b99debc4754
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reassessing Layer Pruning in LLMs: New Insights and Methods
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=04Tfwy3LLC](https://openreview.net/forum?id=04Tfwy3LLC)  
 **Code**: https://github.com/yaolu-zjut/Navigation_LLM_layer_pruning  
 **Area**: Model Compression  
-**Keywords**: Layer Pruning, LLM Compression, Reverse-order Pruning, Partial Layer Fine-tuning, Pre-LN Gradient Flow
+**Keywords**: Layer Pruning, LLM Compression, Reverse-order Pruning, Partial Layer Fine-tuning, Pre-LN Gradient Flow  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/](https://en.papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/)  
 
 ## TL;DR
 This paper invests thousands of GPU hours to systematically reassess "layer selection metrics" and "post-pruning fine-tuning methods" for LLM layer pruning. It reaches two counter-intuitive conclusions: the simplest "reverse-order pruning of the last few layers" outperforms various complex metrics, and "partial layer fine-tuning of only the lm head + last 3 layers" exceeds the standard LoRA. The authors provide a theoretical explanation using Pre-LN gradient flow, ultimately outperforming existing SOTA pruning methods by 2.36%–19.45% on Llama-3.1-8B, Llama-3-8B, and Llama-3-70B.

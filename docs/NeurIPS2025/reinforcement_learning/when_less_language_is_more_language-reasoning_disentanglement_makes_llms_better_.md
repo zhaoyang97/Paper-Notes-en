@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4945ba79f22be369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/when_less_language_is_more_language-reasoning_disentanglement_makes_llms_better_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/when_less_language_is_more_language-reasoning_disentanglement_makes_llms_better_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Less Language is More: Language-Reasoning Disentanglement Makes LLMs Better Multilingual Reasoners
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15257](https://arxiv.org/abs/2505.15257)  
 **Code**: [GitHub](https://github.com/MuyuenLP/Language-Reasoning-Disentangle)  
 **Area**: Reinforcement Learning
-**Keywords**: Multilingual Reasoning, Language-Reasoning Disentanglement, Causal Intervention, Activation Space, Training-Free
+**Keywords**: Multilingual Reasoning, Language-Reasoning Disentanglement, Causal Intervention, Activation Space, Training-Free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/when_less_language_is_more_language-reasoning_disentanglement_makes_llms_better_/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/when_less_language_is_more_language-reasoning_disentanglement_makes_llms_better_/)  
 
 ## TL;DR
 

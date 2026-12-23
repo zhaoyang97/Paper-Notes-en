@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fae10a61c8a4b09f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/balancing_the_budget_understanding_trade-offs_between_supervised_and_preference-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/balancing_the_budget_understanding_trade-offs_between_supervised_and_preference-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing the Budget: Understanding Trade-offs Between Supervised and Preference-Based Finetuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11284](https://arxiv.org/abs/2502.11284)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Supervised Finetuning, Preference Optimization, Data Budget Allocation, Cold Start Problem, DPO
+**Keywords**: Supervised Finetuning, Preference Optimization, Data Budget Allocation, Cold Start Problem, DPO  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/balancing_the_budget_understanding_trade-offs_between_supervised_and_preference-/](https://en.papernotes.org/ACL2025/llm_alignment/balancing_the_budget_understanding_trade-offs_between_supervised_and_preference-/)  
 
 ## TL;DR
 

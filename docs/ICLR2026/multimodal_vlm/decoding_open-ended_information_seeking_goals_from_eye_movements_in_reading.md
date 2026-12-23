@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14fba131be07ee81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoding Open-Ended Information Seeking Goals from Eye Movements in Reading
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 14fba131be07ee81
 **Code**: TBD  
 **Area**: Video Understanding  
 **Keywords**: Eye-tracking, Reading Comprehension, Information Seeking Goal Decoding, Multimodal LLM, Cognitive State Decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/](https://en.papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/)  
 
 ## TL;DR
 This paper proposes a new task of decoding open-ended information retrieval goals from eye-tracking trajectories during reading. Using the OneStop eye-tracking dataset (360 subjects, 486 questions, 162 paragraphs), the authors develop discriminative and generative multimodal models. RoBERTEye-Fixations achieves 49.3% accuracy in a 3-choice target selection task (random baseline 33%) and 70.9% across different critical spans. DalEye-Llama/GPT also significantly outperforms non-eye-movement baselines in goal reconstruction.

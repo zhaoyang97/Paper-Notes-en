@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f88f3b2f642f8197
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # VER: Vision Expert Transformer for Robot Learning via Foundation Distillation and Dynamic Routing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aoorNQFpM6](https://openreview.net/forum?id=aoorNQFpM6)  
 **Code**: https://yixiaowang7.github.io/ver_page/  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Vision foundation model distillation, Mixture-of-Experts (MoE), dynamic routing, visuomotor policy, curriculum Top-K annealing
+**Keywords**: Vision foundation model distillation, Mixture-of-Experts (MoE), dynamic routing, visuomotor policy, curriculum Top-K annealing  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/](https://en.papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/)  
 
 ## TL;DR
 VER distills multiple vision foundation models (DINOv2 / ViT / CLIP) into an MoE-style "Vision Expert Library." For downstream robot tasks, only a lightweight router (less than 0.4% parameters) is fine-tuned to dynamically select task-relevant experts per patch. Combined with curriculum Top-K annealing to prevent early routing collapse, VER achieves SOTA performance across 17 robot tasks and various policy heads.

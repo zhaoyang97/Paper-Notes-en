@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bd342ae97377bd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaVA-Critic: Learning to Evaluate Multimodal Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.02712](https://arxiv.org/abs/2410.02712)  
 **Code**: [https://github.com/LLaVA-VL/LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Evaluator, LMM-as-a-Judge, Preference Learning, Evaluation Instruction Data, Reward Signal
+**Keywords**: Multimodal Evaluator, LMM-as-a-Judge, Preference Learning, Evaluation Instruction Data, Reward Signal  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/)  
 
 ## TL;DR
 

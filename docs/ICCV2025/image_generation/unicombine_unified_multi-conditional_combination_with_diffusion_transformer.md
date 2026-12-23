@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6832b2839f322ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniCombine: Unified Multi-Conditional Combination with Diffusion Transformer
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.09277](https://arxiv.org/abs/2503.09277)  
 **Code**: [https://github.com/Xuan-World/UniCombine](https://github.com/Xuan-World/UniCombine)  
 **Area**: Diffusion Models / Controllable Generation
-**Keywords**: Multi-condition generation, Diffusion Transformer, LoRA, Subject-driven generation, Spatial control
+**Keywords**: Multi-condition generation, Diffusion Transformer, LoRA, Subject-driven generation, Spatial control  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/](https://en.papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/)  
 
 ## TL;DR
 UniCombine proposes a DiT-based multi-condition controllable generation framework that achieves unified generation under arbitrary condition combinations (text + spatial map + subject image) via a Conditional MMDiT Attention mechanism and a LoRA Switching module. It supports both training-free and training-based modes, and introduces SubjectSpatial200K, the first dataset for multi-condition generation.

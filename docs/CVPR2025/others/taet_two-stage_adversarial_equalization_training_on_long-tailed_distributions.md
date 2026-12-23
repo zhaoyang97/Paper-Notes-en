@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 85739c0866ded3e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/taet_two-stage_adversarial_equalization_training_on_long-tailed_distributions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/taet_two-stage_adversarial_equalization_training_on_long-tailed_distributions/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAET: Two-Stage Adversarial Equalization Training on Long-Tailed Distributions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01924](https://arxiv.org/abs/2503.01924)  
 **Code**: [GitHub](https://github.com/BuhuiOK/TAET-Two-Stage-Adversarial-Equalization-Training-on-Long-Tailed-Distributions)  
 **Area**: Other  
-**Keywords**: Long-Tailed Distributions, Adversarial Training, Equalization Loss, Robust Overfitting, Balanced Robustness Metrics
+**Keywords**: Long-Tailed Distributions, Adversarial Training, Equalization Loss, Robust Overfitting, Balanced Robustness Metrics  
+**Web**: [https://en.papernotes.org/CVPR2025/others/taet_two-stage_adversarial_equalization_training_on_long-tailed_distributions/](https://en.papernotes.org/CVPR2025/others/taet_two-stage_adversarial_equalization_training_on_long-tailed_distributions/)  
 
 ## TL;DR
 

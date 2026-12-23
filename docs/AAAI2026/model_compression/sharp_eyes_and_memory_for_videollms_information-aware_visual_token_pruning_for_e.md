@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ee4bf1d00030711
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharp Eyes and Memory for VideoLLMs: Information-Aware Visual Token Pruning for Efficient and Reliable VideoLLM Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08003](https://arxiv.org/abs/2511.08003)  
 **Code**: N/A  
 **Area**: Model Compression
-**Keywords**: Visual Token Pruning, VideoLLM, KV Cache, Adaptive Pruning, Flash Attention
+**Keywords**: Visual Token Pruning, VideoLLM, KV Cache, Adaptive Pruning, Flash Attention  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/](https://en.papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/)  
 
 ## TL;DR
 SharpV proposes a two-stage training-free visual token pruning framework. In the Pre-LLM stage, it adaptively adjusts the pruning ratio per frame based on spatiotemporal information; in the Intra-LLM stage, it prunes the KV Cache based on a visual information degradation hypothesis. SharpV is the first method to achieve full compatibility with Flash Attention, retaining approximately 12% of tokens while matching or surpassing dense model performance across multiple video understanding benchmarks.

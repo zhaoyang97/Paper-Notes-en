@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 572e234868cb2533
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # HFSTI-Net: Hierarchical Frequency-spatial-temporal Interactions for Video Polyp Segmentation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 572e234868cb2533
 **Code**: [https://github.com/Yuanqin-He/HFSTI-Net](https://github.com/Yuanqin-He/HFSTI-Net)  
 **Area**: Medical Image Segmentation / Video Polyp Segmentation  
 **Keywords**: Video Polyp Segmentation, Frequency Learning, Spatiotemporal Modeling, Memory Bank, Colonoscopy  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/](https://en.papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/)  
 
 ## TL;DR
 HFSTI-Net integrates "frequency-spatial" dual-path interaction and "mask-guided recurrent memory propagation" into a single network. It addresses two persistent challenges in colonoscopy video polyp segmentation: **shape collapse** caused by low contrast in single frames and **episodic amnesia** due to target fluctuations in long sequences. It achieves SOTA performance on SUN-SEG and CVC-612 while maintaining real-time inference at 31 FPS.

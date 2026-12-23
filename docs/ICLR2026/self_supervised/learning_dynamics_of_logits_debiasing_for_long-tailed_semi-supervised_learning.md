@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7d513c48c605a605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Dynamics of Logits Debiasing for Long-Tailed Semi-Supervised Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7d513c48c605a605
 **Code**: [https://jiajun0425.github.io/DyTrim](https://jiajun0425.github.io/DyTrim)  
 **Area**: Semi-supervised Learning / Long-tailed Recognition / Representation Learning  
 **Keywords**: Long-tailed semi-supervised learning, learning dynamics, logits debiasing, dynamic pruning, baseline image, eNTK  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/](https://en.papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/)  
 
 ## TL;DR
 This paper provides a unified explanation of various debiasing methods in Long-Tailed Semi-Supervised Learning (LTSSL) from the perspective of "learning dynamics"—demonstrating that they all essentially reshape gradient flows. Based on this, it proposes DyTrim, a training-efficient dynamic pruning framework that performs class-aware hard pruning for labeled data and confidence-based soft pruning for unlabeled data to reallocate the gradient budget toward samples that actually rectify bias.

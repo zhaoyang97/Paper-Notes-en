@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 35c31b4ee1f6a2a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/design_choices_for_extending_the_context_length_of_visual_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/design_choices_for_extending_the_context_length_of_visual_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Giraffe: Design Choices for Extending the Context Length of Visual Language Models
 
 **Conference**: ACL2025  
@@ -23,6 +26,7 @@ content_hash: 35c31b4ee1f6a2a7
 **Code**: [GitHub](https://github.com/kiaia/GIRAFFE)  
 **Area**: LLM Efficiency / Long-Context Visual Language Models  
 **Keywords**: VLM, Long Context, M-RoPE++, Hybrid-Resolution, Context Extension, Video Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/design_choices_for_extending_the_context_length_of_visual_language_models/](https://en.papernotes.org/ACL2025/llm_efficiency/design_choices_for_extending_the_context_length_of_visual_language_models/)  
 
 ## TL;DR
 

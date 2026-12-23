@@ -13,13 +13,17 @@ tags:
   - "Markov Decision Process"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # TGPO: Temporal Grounded Policy Optimization for Signal Temporal Logic Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.00225](https://arxiv.org/abs/2510.00225)  
 **Code**: [https://github.com/mengyuest/TGPO](https://github.com/mengyuest/TGPO)  
 **Area**: Robotics  
-**Keywords**: Signal Temporal Logic, Reinforcement Learning, Temporal Grounding, Hierarchical Policy Optimization, Markov Decision Process
+**Keywords**: Signal Temporal Logic, Reinforcement Learning, Temporal Grounding, Hierarchical Policy Optimization, Markov Decision Process  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/](https://en.papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/)  
 
 ## TL;DR
 TGPO proposes a hierarchical reinforcement learning framework that decomposes Signal Temporal Logic (STL) specifications into sequenced subgoals with invariant constraints, grounds temporal variables via critic-guided Metropolis-Hastings Bayesian sampling, and trains low-level time-conditioned policies with dense stage-wise rewards, outperforming existing RL baselines by an average of 31.6% in success rate across diverse high-dimensional robotic tasks.

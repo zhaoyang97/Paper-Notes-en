@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96c62b1d98a93016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Information Bottleneck Fusion: Towards Robust and Generalizable Multi-Modal Brain Tumor Segmentation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tmV2sOZ8TV](https://openreview.net/forum?id=tmV2sOZ8TV)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: Brain Tumor Segmentation, Missing Modality, Information Bottleneck, Sequential Fusion, Multi-modal MRI
+**Keywords**: Brain Tumor Segmentation, Missing Modality, Information Bottleneck, Sequential Fusion, Multi-modal MRI  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/](https://en.papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/)  
 
 ## TL;DR
 Addressing the common "missing modality" issue in multi-modal MRI brain tumor segmentation, this paper proposes **Sequential Information Bottleneck Fusion** to progressively compress information from various modalities into a shared latent representation. From an information-theoretic perspective, it is demonstrated that this approach is more robust and provides a tighter generalization upper bound than mainstream parallel fusion. Based on this, the SMSN network is designed, which comprehensively outperforms parallel fusion baselines on BRATS18/20 and generalizes from glioma to brain metastasis without fine-tuning.

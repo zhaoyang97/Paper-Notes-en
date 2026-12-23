@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fe7f0c8ea399c4ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/semantic_surgery_zero-shot_concept_erasure_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/semantic_surgery_zero-shot_concept_erasure_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Surgery: Zero-Shot Concept Erasure in Diffusion Models
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: fe7f0c8ea399c4ff
 **Authors**: Lexiang Xiong, Chengyu Liu, Jingwen Ye, Yan Liu, Yuecong Xu (NUS, Sichuan University)
 **Code**: [GitHub](https://github.com/Lexiang-Xiong/Semantic-Surgery)  
 **Area**: Image Generation
-**Keywords**: Concept Erasure, Diffusion Models, Text Embedding Manipulation, Zero-Shot, Inference-Time Method, Safe Generation
+**Keywords**: Concept Erasure, Diffusion Models, Text Embedding Manipulation, Zero-Shot, Inference-Time Method, Safe Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/semantic_surgery_zero-shot_concept_erasure_in_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/semantic_surgery_zero-shot_concept_erasure_in_diffusion_models/)  
 
 ## TL;DR
 

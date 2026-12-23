@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7db1b0d96d54082
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/instant_video_models_universal_adapters_for_stabilizing_image-based_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/instant_video_models_universal_adapters_for_stabilizing_image-based_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instant Video Models: Universal Adapters for Stabilizing Image-Based Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.03014](https://arxiv.org/abs/2512.03014)  
 **Code**: None (but method is reproducible)  
 **Area**: 3D Vision / Video Processing / Temporal Consistency
-**Keywords**: Temporal Stability, Stabilization Adapters, Video Consistency, Corruption Robustness, EMA
+**Keywords**: Temporal Stability, Stabilization Adapters, Video Consistency, Corruption Robustness, EMA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/instant_video_models_universal_adapters_for_stabilizing_image-based_networks/](https://en.papernotes.org/NeurIPS2025/segmentation/instant_video_models_universal_adapters_for_stabilizing_image-based_networks/)  
 
 ## TL;DR
 

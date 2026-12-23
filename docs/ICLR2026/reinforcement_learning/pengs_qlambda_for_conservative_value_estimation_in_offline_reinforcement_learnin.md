@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0063dc23be0f9245
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/pengs_qlambda_for_conservative_value_estimation_in_offline_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/pengs_qlambda_for_conservative_value_estimation_in_offline_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Peng's Q($\lambda$) for Conservative Value Estimation in Offline Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0063dc23be0f9245
 **Code**: https://github.com/oh-lab/CPQL  
 **Area**: Reinforcement Learning / Offline RL  
 **Keywords**: Offline Reinforcement Learning, Multi-step Operators, Conservative Value Estimation, Peng's Q(λ), Offline-to-Online  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/pengs_qlambda_for_conservative_value_estimation_in_offline_reinforcement_learnin/](https://en.papernotes.org/ICLR2026/reinforcement_learning/pengs_qlambda_for_conservative_value_estimation_in_offline_reinforcement_learnin/)  
 
 ## TL;DR
 CPQL introduces the multi-step operator Peng's Q($\lambda$) from online RL into offline RL for the first time, replacing the single-step Bellman operator in CQL for conservative value estimation. By leveraging the property that the PQL fixed point naturally aligns with the behavioral policy value, it mitigates over-pessimism, consistently outperforms various single-step baselines on D4RL, and enables seamless offline-to-online finetuning.

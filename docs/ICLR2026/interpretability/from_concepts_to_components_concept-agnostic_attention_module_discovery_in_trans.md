@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3ce03e778af69cef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Concepts to Components: Concept-Agnostic Attention Module Discovery in Transformers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3ce03e778af69cef
 **Code**: [facebookresearch/Concept-Agnostic-Attention-Module-Discovery-in-Transformers](https://github.com/facebookresearch/Concept-Agnostic-Attention-Module-Discovery-in-Transformers)  
 **Area**: Mechanistic Interpretability / Model Attribution  
 **Keywords**: attention head attribution, concept localization, residual stream, scalar intervention, jailbreak, multilingualism  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/](https://en.papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/)  
 
 ## TL;DR
 By abstracting any complex "concept" into a vector and using its cosine similarity with the output of each attention head to identify TopK heads as a "concept module," the authors demonstrate that scaling the output intensity of these modules with a single scalar can localize and amplify/suppress concepts like safety, reasoning, multilingualism, and image recognition in language and vision Transformers.

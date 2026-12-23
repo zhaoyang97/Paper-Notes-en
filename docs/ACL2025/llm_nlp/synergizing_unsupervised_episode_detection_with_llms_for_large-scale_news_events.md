@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5cd34154eab6e040
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/synergizing_unsupervised_episode_detection_with_llms_for_large-scale_news_events/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/synergizing_unsupervised_episode_detection_with_llms_for_large-scale_news_events/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synergizing Unsupervised Episode Detection with LLMs for Large-Scale News Events
 
 **Conference**: ACL2025  
 **arXiv**: [2408.04873](https://arxiv.org/abs/2408.04873)  
 **Code**: [pkargupta/epimine](https://github.com/pkargupta/epimine)  
 **Area**: LLM/NLP  
-**Keywords**: Event Detection, Episode Detection, Unsupervised, Discriminative Co-occurrence, News Events, LLM
+**Keywords**: Event Detection, Episode Detection, Unsupervised, Discriminative Co-occurrence, News Events, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/synergizing_unsupervised_episode_detection_with_llms_for_large-scale_news_events/](https://en.papernotes.org/ACL2025/llm_nlp/synergizing_unsupervised_episode_detection_with_llms_for_large-scale_news_events/)  
 
 ## TL;DR
 

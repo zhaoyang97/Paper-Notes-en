@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6336ef28369f8a0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuideFlow3D: Optimization-Guided Rectified Flow For Appearance Transfer
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16136](https://arxiv.org/abs/2510.16136)  
 **Code**: [Project Page](https://sayands.github.io/guideflow3d)  
 **Area**: Image Generation
-**Keywords**: 3D appearance transfer, rectified flow, universal guidance, structured latent, part-aware loss
+**Keywords**: 3D appearance transfer, rectified flow, universal guidance, structured latent, part-aware loss  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/](https://en.papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/)  
 
 ## TL;DR
 This paper proposes GuideFlow3D, a training-free 3D appearance transfer framework that alternately injects differentiable guidance losses (part-aware appearance loss + self-similarity loss) into the sampling process of a pretrained rectified flow model, enabling robust texture and geometric detail transfer between objects with significant geometric discrepancies.

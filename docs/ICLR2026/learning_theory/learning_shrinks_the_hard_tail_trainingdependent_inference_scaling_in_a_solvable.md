@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bd4683262c375aa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Shrinks the Hard Tail: Training-Dependent Inference Scaling in a Solvable Linear Model
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bd4683262c375aa0
 **Code**: To be confirmed  
 **Area**: learning theory  
 **Keywords**: neural scaling laws, inference-time compute, pass@k, instance difficulty heterogeneity, solvable linear model, compute allocation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/](https://en.papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/)  
 
 ## TL;DR
 This paper uses an analytically solvable "Latent Instance Difficulty (LID)" linear fine-tuning model to prove that the power-law exponent $\beta_{\text{eff}}(N)$ of the pass@k failure rate is **training-dependent**. It increases with the training sample size $N$ and eventually saturates at an intrinsic upper bound $\beta$ determined by the tail of the difficulty distribution, thereby unifying training-side and inference-side scaling laws within a closed-form framework.

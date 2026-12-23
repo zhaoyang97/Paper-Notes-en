@@ -14,6 +14,9 @@ date: 2026-11-10
 content_hash: e283e0d6b1243c4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trip+: Benchmarking Agents in Personalized Interactive Travel Planning
 
 **Conference**: EMNLP 2026  
@@ -21,6 +24,7 @@ content_hash: e283e0d6b1243c4a
 **Code**: [https://github.com/junle-chen/trip-plus](https://github.com/junle-chen/trip-plus)  
 **Area**: LLM Reasoning  
 **Keywords**: Interactive Planning, Agent Benchmark, Dynamic Replanning, User Simulation, Personalization Alignment  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/](https://en.papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/)  
 
 ## TL;DR
 This paper introduces Trip+, a comprehensive benchmark for evaluating LLM agents in personalized, multi-turn travel planning across a 40-city sandbox with 11 traveler profiles and stateful simulation, revealing that state-of-the-art models systematically generate technically feasible yet physically exhausting itineraries with weak profile alignment.

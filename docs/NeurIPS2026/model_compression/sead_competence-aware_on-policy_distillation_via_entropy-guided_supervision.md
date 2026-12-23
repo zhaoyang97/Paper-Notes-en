@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 58e1c39029a73e1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/sead_competence-aware_on-policy_distillation_via_entropy-guided_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/sead_competence-aware_on-policy_distillation_via_entropy-guided_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEAD: Competence-Aware On-Policy Distillation via Entropy-Guided Supervision
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.28562](https://arxiv.org/abs/2606.28562)  
 **OpenReview**: [https://openreview.net/forum?id=4cZVcqbvw1](https://openreview.net/forum?id=4cZVcqbvw1)  
 **Area**: Model Compression  
-**Keywords**: knowledge distillation, on-policy distillation, LLM reasoning, entropy-guided supervision, curriculum learning
+**Keywords**: knowledge distillation, on-policy distillation, LLM reasoning, entropy-guided supervision, curriculum learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/sead_competence-aware_on-policy_distillation_via_entropy-guided_supervision/](https://en.papernotes.org/NeurIPS2026/model_compression/sead_competence-aware_on-policy_distillation_via_entropy-guided_supervision/)  
 
 ## TL;DR
 Addressing the fundamental vulnerability in on-policy distillation where teacher supervision quality degrades on student incoherence, SEAD leverages joint teacher-student entropy as a unified probe across token, temporal, and prompt scales, skipping ~50% of redundant tokens while significantly outperforming vanilla OPD by +4.8 points across mathematical reasoning benchmarks.

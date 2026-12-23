@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05d458ecc963bd99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/sparta_scalable_and_principled_benchmark_of_tree-structured_multi-hop_qa_over_te/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/sparta_scalable_and_principled_benchmark_of_tree-structured_multi-hop_qa_over_te/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARTA: Scalable and Principled Benchmark of Tree-Structured Multi-hop QA over Text and Tables
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.23286](https://arxiv.org/abs/2602.23286)  
 **Code**: [github.com/pshlego/SPARTA](https://github.com/pshlego/SPARTA)  
 **Area**: Audio and Speech  
-**Keywords**: Multi-hop Reasoning, Table-Text QA, Benchmark Construction, SQL, Cross-modal Reasoning
+**Keywords**: Multi-hop Reasoning, Table-Text QA, Benchmark Construction, SQL, Cross-modal Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/sparta_scalable_and_principled_benchmark_of_tree-structured_multi-hop_qa_over_te/](https://en.papernotes.org/ICLR2026/model_compression/sparta_scalable_and_principled_benchmark_of_tree-structured_multi-hop_qa_over_te/)  
 
 ## TL;DR
 

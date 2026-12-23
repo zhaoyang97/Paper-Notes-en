@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ad43489f637f896
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/material_anything_generating_materials_for_any_3d_object_via_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/material_anything_generating_materials_for_any_3d_object_via_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Material Anything: Generating Materials for Any 3D Object via Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15138](https://arxiv.org/abs/2411.15138)  
 **Code**: Not open-sourced  
 **Area**: 3D Generation & Editing  
-**Keywords**: PBR material generation, diffusion models, confidence mask, triple-head U-Net, UV space refinement
+**Keywords**: PBR material generation, diffusion models, confidence mask, triple-head U-Net, UV space refinement  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/material_anything_generating_materials_for_any_3d_object_via_diffusion/](https://en.papernotes.org/CVPR2025/3d_generation/material_anything_generating_materials_for_any_3d_object_via_diffusion/)  
 
 ## TL;DR
 

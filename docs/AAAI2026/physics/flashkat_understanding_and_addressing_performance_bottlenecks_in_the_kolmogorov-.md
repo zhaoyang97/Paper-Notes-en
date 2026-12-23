@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b449d058b7da4fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashKAT: Understanding and Addressing Performance Bottlenecks in the Kolmogorov-Arnold Transformer
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.13813](https://arxiv.org/abs/2505.13813)  
 **Code**: [github](https://github.com/OSU-STARLAB/FlashKAT)  
 **Area**: Interpretability
-**Keywords**: Kolmogorov-Arnold Network, KAN, Transformer, GPU Optimization, Memory Bottleneck
+**Keywords**: Kolmogorov-Arnold Network, KAN, Transformer, GPU Optimization, Memory Bottleneck  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/](https://en.papernotes.org/AAAI2026/physics/flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/)  
 
 ## TL;DR
 

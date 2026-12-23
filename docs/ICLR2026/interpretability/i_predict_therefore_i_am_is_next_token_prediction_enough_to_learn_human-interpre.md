@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 748135eb6a368c67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/i_predict_therefore_i_am_is_next_token_prediction_enough_to_learn_human-interpre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/i_predict_therefore_i_am_is_next_token_prediction_enough_to_learn_human-interpre/) for clean math rendering, diagrams, and cross-venue search.
+
 # I Predict Therefore I Am: Is Next Token Prediction Enough to Learn Human-Interpretable Concepts from Data?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vVYD74U5KE](https://openreview.net/forum?id=vVYD74U5KE)  
 **Code**: [Project Page](https://sites.google.com/view/yuhangliu/projects/ntp)  
 **Area**: Interpretability / Representation Learning Theory  
-**Keywords**: Next-token prediction, Identifiability, Linear Representation Hypothesis, Latent Variable Models, Sparse Autoencoders (SAE)
+**Keywords**: Next-token prediction, Identifiability, Linear Representation Hypothesis, Latent Variable Models, Sparse Autoencoders (SAE)  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/i_predict_therefore_i_am_is_next_token_prediction_enough_to_learn_human-interpre/](https://en.papernotes.org/ICLR2026/interpretability/i_predict_therefore_i_am_is_next_token_prediction_enough_to_learn_human-interpre/)  
 
 ## TL;DR
 This paper constructs a text generation model that formalizes "human-interpretable concepts" as discrete latent variables and rigorously proves that LLM representations trained solely via next-token prediction are, under mild conditions, approximately equivalent to a linear transformation of the posterior log-probabilities $\log p(c\mid x)$ of these latent concepts. This provides a unified theoretical foundation for the linear representation hypothesis, steering vectors, linear probing, and Sparse Autoencoder (SAE) evaluation.

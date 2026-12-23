@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc411adacc5a58f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # EA-Agent: A Structured Multi-Step Reasoning Agent for Entity Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11686](https://arxiv.org/abs/2604.11686)  
 **Code**: [GitHub](https://github.com/YXNan0110/EA-Agent)  
 **Area**: LLM Agent  
-**Keywords**: Entity Alignment, Knowledge Graph, Multi-step Reasoning, Tool Planning, Reward-guided Optimization
+**Keywords**: Entity Alignment, Knowledge Graph, Multi-step Reasoning, Tool Planning, Reward-guided Optimization  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/](https://en.papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/)  
 
 ## TL;DR
 This paper proposes EA-Agent, which decomposes Entity Alignment (EA) into a structured multi-step reasoning process. By planning and executing a tool pool (triplet selector + alignment tool + reflector), it achieves interpretable alignment decisions. Combined with reward-guided offline policy optimization to continuously improve planning capabilities, it achieves a Hits@1 improvement of up to 3.17% on DBP15K while mitigating efficiency issues caused by redundant triplets.

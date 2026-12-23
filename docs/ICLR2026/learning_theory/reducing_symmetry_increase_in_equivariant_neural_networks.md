@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 091c7bd9611a66eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reducing Symmetry Increase in Equivariant Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dUgq4bLY4X](https://openreview.net/forum?id=dUgq4bLY4X)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Equivariant Neural Networks / Geometric Deep Learning  
-**Keywords**: Equivariant networks, symmetry increase, orbit types, symmetry infimum, equivariant maps
+**Keywords**: Equivariant networks, symmetry increase, orbit types, symmetry infimum, equivariant maps  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/](https://en.papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/)  
 
 ## TL;DR
 This paper systematically characterizes the degenerative phenomenon where the "output symmetry is amplified and directional information is lost" when equivariant neural networks process symmetric inputs. It proves that the amplified symmetry has a symmetry infimum uniquely determined by the feature space structure and provides a computable algorithm and feature design guidelines to predict and avoid harmful symmetry increase.

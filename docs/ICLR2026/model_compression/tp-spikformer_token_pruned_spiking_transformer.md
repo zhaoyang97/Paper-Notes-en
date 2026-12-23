@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd8ffacb30f05a66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # TP-Spikformer: Token Pruned Spiking Transformer
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L5llQD0nMf](https://openreview.net/forum?id=L5llQD0nMf)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Spiking Neural Networks, Spiking Transformer, Token Pruning, Training-free, Spatiotemporal Saliency
+**Keywords**: Spiking Neural Networks, Spiking Transformer, Token Pruning, Training-free, Spatiotemporal Saliency  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/](https://en.papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/)  
 
 ## TL;DR
 To address the high deployment overhead of Spiking Transformers, this paper proposes TP-Spikformer, a **training-free and architecture-invariant** token pruning method. It employs a neuroscience-inspired "Information Retention-driven Token Pruning" (IRToP) criterion to score tokens and a "Block-level Early-stopping Architecture" (IR-Arc) that allows unimportant tokens to skip subsequent computations instead of being deleted. Without fine-tuning, it achieves up to a 48% reduction in computational cost on ImageNet across multiple architectures and tasks, with only a 0.5–1.5% decrease in accuracy.

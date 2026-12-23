@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3e173af2c10a329a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/dont_miss_the_forest_for_the_trees_attentional_vision_calibration_for_large_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/dont_miss_the_forest_for_the_trees_attentional_vision_calibration_for_large_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Miss the Forest for the Trees: Attentional Vision Calibration for Large Vision Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 3e173af2c10a329a
 **Code**: [Project Page](https://sangminwoo.github.io/AvisC/)  
 **Area**: Multimodal VLM  
 **Keywords**: Visual Hallucination, Attention Calibration, Contrastive Decoding, Blind Token, Training-Free Method  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/dont_miss_the_forest_for_the_trees_attentional_vision_calibration_for_large_visi/](https://en.papernotes.org/ACL2025/multimodal_vlm/dont_miss_the_forest_for_the_trees_attentional_vision_calibration_for_large_visi/)  
 
 ## TL;DR
 

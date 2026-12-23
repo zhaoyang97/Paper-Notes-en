@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f31f378856a7a9c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuroFlow: Toward Unified Visual Encoding and Decoding from Neural Activity
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.09817](https://arxiv.org/abs/2604.09817)  
 **Code**: https://michaelmaiii.github.io/NeuroFlow-S (Project Page)  
 **Area**: Medical Imaging / Brain-Computer Interface / fMRI Visual Decoding  
-**Keywords**: Visual Encoding & Decoding, fMRI, Flow Matching, Cross-modal Alignment, Variational Autoencoder
+**Keywords**: Visual Encoding & Decoding, fMRI, Flow Matching, Cross-modal Alignment, Variational Autoencoder  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/](https://en.papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/)  
 
 ## TL;DR
 NeuroFlow unifies "image-to-brain" (encoding) and "brain-to-image" (decoding) into a single flow model. It utilizes a variational backbone, NeuroVAE, to compress fMRI into a semantically structured latent space, followed by Cross-modal Flow Matching (XFM) to learn a reversible continuous flow between visual and neural latent distributions. By integrating forward (encoding) and backward (decoding) paths, it achieves SOTA or comparable performance on both tasks with only approximately 25% of the parameters of MindEye2.

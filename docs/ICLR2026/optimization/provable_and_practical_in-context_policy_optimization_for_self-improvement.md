@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d57ecc146e0068f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/provable_and_practical_in-context_policy_optimization_for_self-improvement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/provable_and_practical_in-context_policy_optimization_for_self-improvement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable and Practical In-Context Policy Optimization for Self-Improvement
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01335](https://arxiv.org/abs/2603.01335)  
 **Code**: [https://github.com/UNCSciML/ICPO](https://github.com/UNCSciML/ICPO)  
 **Area**: Optimization  
-**Keywords**: In-Context Learning, policy optimization, test-time scaling, self-reflection, mathematical reasoning
+**Keywords**: In-Context Learning, policy optimization, test-time scaling, self-reflection, mathematical reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/provable_and_practical_in-context_policy_optimization_for_self-improvement/](https://en.papernotes.org/ICLR2026/optimization/provable_and_practical_in-context_policy_optimization_for_self-improvement/)  
 
 ## TL;DR
 This paper proposes the In-Context Policy Optimization (ICPO) framework, theoretically proving that a single-layer Linear Self-Attention Transformer, after sufficient pre-training, can simulate policy optimization algorithms in-context. It designs a practical ME-ICPO algorithm that achieves multi-round self-reflection at test-time through minimum-entropy selection and self-evaluated rewards, yielding significant improvements in mathematical reasoning tasks (e.g., Qwen2.5-Math-7B improved from 11% to 30% on AIME 2024).

@@ -11,6 +11,10 @@ tags:
   - Rank Adaptation
 content_hash: a23768dca9a0f655
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/rank-adaptive_bayesian_tensor_decomposition_via_row-wise_approximate_message_pas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/rank-adaptive_bayesian_tensor_decomposition_via_row-wise_approximate_message_pas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rank-Adaptive Bayesian Tensor Decomposition via Row-Wise Approximate Message Passing
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: a23768dca9a0f655
 **Code**: [https://github.com/BingyangCheng/CP-RAMP](https://github.com/BingyangCheng/CP-RAMP)  
 **Area**: Optimization  
 **Keywords**: tensor completion, approximate message passing, automatic relevance determination, rank adaptation, state evolution  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/rank-adaptive_bayesian_tensor_decomposition_via_row-wise_approximate_message_pas/](https://en.papernotes.org/AAAI2027/optimization/rank-adaptive_bayesian_tensor_decomposition_via_row-wise_approximate_message_pas/)  
 
 ## TL;DR
 

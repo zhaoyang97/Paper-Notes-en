@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b7603ea561ec6840
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b7603ea561ec6840
 **Code**: [https://github.com/ace-agent/ace](https://github.com/ace-agent/ace)  
 **Area**: Agent  
 **Keywords**: context engineering, self-improving agent, prompt optimization, evolving memory, playbook  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/](https://en.papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/)  
 
 ## TL;DR
 The ACE (Agentic Context Engineering) framework proposes treating context as a continuously evolving "playbook." By utilizing a division of labor among Generator-Reflector-Curator roles and incremental delta updates, it continuously accumulates and refines strategies. This addresses brevity bias and context collapse in existing prompt optimization methods, achieving an average improvement of 10.6% on agent tasks and 8.6% on financial tasks, while reducing adaptation latency by 86.9%.

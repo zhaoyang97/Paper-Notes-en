@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bab18993bd67d41f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/is_meta-learning_out_rethinking_unsupervised_few-shot_classification_with_limite/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/is_meta-learning_out_rethinking_unsupervised_few-shot_classification_with_limite/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Meta-Learning Out? Rethinking Unsupervised Few-Shot Classification with Limited Entropy
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.13185](https://arxiv.org/abs/2509.13185)  
 **Code**: None  
 **Area**: Other
-**Keywords**: meta-learning, few-shot classification, unsupervised learning, generalization bound, label noise robustness
+**Keywords**: meta-learning, few-shot classification, unsupervised learning, generalization bound, label noise robustness  
+**Web**: [https://en.papernotes.org/ICCV2025/others/is_meta-learning_out_rethinking_unsupervised_few-shot_classification_with_limite/](https://en.papernotes.org/ICCV2025/others/is_meta-learning_out_rethinking_unsupervised_few-shot_classification_with_limite/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1f6be1075d4b2c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenCape: Structure-Inductive Generative Modeling for Category-Agnostic Pose Estimation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IVjs6vNDhV](https://openreview.net/forum?id=IVjs6vNDhV)  
 **Code**: None  
 **Area**: Human Understanding / Category-Agnostic Pose Estimation  
-**Keywords**: Category-Agnostic Pose Estimation, Variational Graph Auto-Encoder, Latent Skeleton Structure, Bayesian Fusion, Few-shot
+**Keywords**: Category-Agnostic Pose Estimation, Variational Graph Auto-Encoder, Latent Skeleton Structure, Bayesian Fusion, Few-shot  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/](https://en.papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/)  
 
 ## TL;DR
 GenCape treats the keypoint skeleton structure in Category-Agnostic Pose Estimation (CAPE) as a **latent variable** to be generated. It employs an iterative structure-aware variational auto-encoder (i-SVAE) to infer instance-specific soft adjacency matrices from support images. A Combined Graph Transfer (CGT) module then performs Bayesian fusion of multiple sampled graphs based on uncertainty and query relevance. This approach **completely eliminates the need for pre-defined skeletons and text priors**, achieving new SOTA results on MP-100 for both 1-shot and 5-shot settings (mPCK +1.59% over FMMP).

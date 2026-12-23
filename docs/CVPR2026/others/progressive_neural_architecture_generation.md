@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 86a5106b36de49bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/progressive_neural_architecture_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/progressive_neural_architecture_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Neural Architecture Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Progressive_Neural_Architecture_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Neural Architecture Search / AutoML  
-**Keywords**: Neural Architecture Generation, Autoregressive Generation, Vector Quantization, Coarse-to-fine, Stepwise Constraints
+**Keywords**: Neural Architecture Generation, Autoregressive Generation, Vector Quantization, Coarse-to-fine, Stepwise Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/others/progressive_neural_architecture_generation/](https://en.papernotes.org/CVPR2026/others/progressive_neural_architecture_generation/)  
 
 ## TL;DR
 PNAG remodels neural architecture "generation" as a coarse-to-fine autoregressive process—each step decodes a **fully functional sub-architecture** using vector quantization, gradually increasing in scale until the target architecture is reached. By applying consistency constraints at every step to ensure validity, it compresses single-generation time by 1300× compared to diffusion-based methods while achieving higher architectural accuracy.

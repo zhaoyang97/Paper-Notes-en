@@ -12,6 +12,9 @@ tags:
 content_hash: a9d2d7237a803c76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: a9d2d7237a803c76
 **Code**: [https://github.com/HyeonGyu-Kang/LPR-Diff.git](https://github.com/HyeonGyu-Kang/LPR-Diff.git)  
 **Area**: Recommender Systems  
 **Keywords**: learning path recommendation, discrete diffusion, knowledge tracing, prerequisites, zone of proximal development  
+**Web**: [https://en.papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/](https://en.papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/)  
 
 ## TL;DR
 

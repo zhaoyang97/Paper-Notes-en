@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd68cc23431f0c3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/) for clean math rendering, diagrams, and cross-venue search.
+
 # PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21057](https://arxiv.org/abs/2509.21057)  
 **Code**: Coming soon  
 **Area**: AI Safety / Watermarking  
-**Keywords**: LLM Watermarking, Semantic-level Watermarking, Distortion-free, Multi-channel Constraints, Robustness Theory
+**Keywords**: LLM Watermarking, Semantic-level Watermarking, Distortion-free, Multi-channel Constraints, Robustness Theory  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/](https://en.papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/)  
 
 ## TL;DR
 The authors propose PMark, a theoretically distortion-free and paraphrase-robust semantic-level watermarking method for LLMs. By performing cascaded binary filtering on candidate sentences through multi-channel orthogonal pivot vectors combined with median sampling, it ensures zero distortion while increasing watermark evidence density for enhanced robustness. It achieves a TP@FP1% of 95%+ under paraphrase attacks, a 14.8% improvement over previous SWM methods.

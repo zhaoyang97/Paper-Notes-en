@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9cea2b0d16c1d39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Limited Linguistic Diversity in Embodied AI Datasets
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03136](https://arxiv.org/abs/2601.03136)  
 **Code**: To be confirmed  
 **Area**: Embodied AI / Data Analysis / VLA / Linguistic Diversity  
-**Keywords**: VLA Dataset Audit, Lexical Diversity, Semantic Diversity, Syntactic Diversity, Open X-Embodiment
+**Keywords**: VLA Dataset Audit, Lexical Diversity, Semantic Diversity, Syntactic Diversity, Open X-Embodiment  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/](https://en.papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/)  
 
 ## TL;DR
 This paper performs a systematic "linguistic diversity audit" on mainstream VLA training corpora (RT-1, BRIDGE, TacoPlay, Language Table, LIBERO). By quantifying lexical, semantic, and syntactic dimensions, it reveals that VLA data contains **< 2% unique instructions, RT-1 has only 49 unique words in the entire corpus, and negation/conditional sentences account for < 1%**. This "template-based poverty" compared to instruction-tuning corpora (OASST2 93%, Alpaca 99.8% unique) may be the root cause of VLA models' vulnerability to paraphrasing and generalization failures.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c84f564dc96572d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-view Gaze Target Estimation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.05857](https://arxiv.org/abs/2508.05857)  
 **Code**: [https://www3.cs.stonybrook.edu/~cvl/multiview_gte.html](https://www3.cs.stonybrook.edu/~cvl/multiview_gte.html)  
 **Area**: Human Understanding
-**Keywords**: Gaze Target Estimation, Multi-view, Cross-view, Epipolar Attention, Uncertainty
+**Keywords**: Gaze Target Estimation, Multi-view, Cross-view, Epipolar Attention, Uncertainty  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/](https://en.papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/)  
 
 ## TL;DR
 This paper is the first to extend Gaze Target Estimation (GTE) from single-view to multi-view settings. By integrating three modules — Head Information Aggregation (HIA), Uncertainty-based Gaze Selection (UGS), and Epipolar-based Scene Attention (ESA) — the method fuses information across multiple cameras. It significantly outperforms single-view state-of-the-art methods on the newly introduced MVGT dataset and enables cross-view estimation that single-view methods cannot handle.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3c6fa39f80fd0b4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/cot-icl_lab_a_synthetic_framework_for_studying_chain-of-thought_learning_from_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/cot-icl_lab_a_synthetic_framework_for_studying_chain-of-thought_learning_from_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoT-ICL Lab: A Synthetic Framework for Studying Chain-of-Thought Learning from In-Context Demonstrations
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 3c6fa39f80fd0b4d
 **Authors**: Vignesh Kothapalli, Hamed Firooz, Maziar Sanjabi  
 **Institutions**: New York University  
 **Area**: LLM Reasoning / In-Context Learning  
-**Keywords**: Chain-of-Thought, In-Context Learning, Synthetic Dataset, DAG Causal Structure, Transformer Phase Transition, Attention Map Analysis
+**Keywords**: Chain-of-Thought, In-Context Learning, Synthetic Dataset, DAG Causal Structure, Transformer Phase Transition, Attention Map Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/cot-icl_lab_a_synthetic_framework_for_studying_chain-of-thought_learning_from_in/](https://en.papernotes.org/ACL2025/llm_reasoning/cot-icl_lab_a_synthetic_framework_for_studying_chain-of-thought_learning_from_in/)  
 
 ## TL;DR
 

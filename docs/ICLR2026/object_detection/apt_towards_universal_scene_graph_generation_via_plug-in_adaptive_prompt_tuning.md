@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d1e6b1c34cedb352
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # APT: Towards Universal Scene Graph Generation via Plug-in Adaptive Prompt Tuning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d1e6b1c34cedb352
 **Code**: [https://github.com/CGCL-codes/APT](https://github.com/CGCL-codes/APT)  
 **Area**: Scene Graph Generation / Visual Relationship Detection / Prompt Tuning  
 **Keywords**: Scene Graph Generation, Prompt Tuning, Semantic Representation, Open-Vocabulary, Plug-in Module  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/](https://en.papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/)  
 
 ## TL;DR
 APT replaces the long-standing "frozen word vector semantic prior" in Scene Graph Generation (SGG) with a set of lightweight learnable prompts. It dynamically modulates static semantic features into representations dependent on visual context. As a plug-and-play module, it can be integrated into any one-stage, two-stage, or open-vocabulary SGG framework, achieving comprehensive performance gains with <0.5M parameters and shorter training times.

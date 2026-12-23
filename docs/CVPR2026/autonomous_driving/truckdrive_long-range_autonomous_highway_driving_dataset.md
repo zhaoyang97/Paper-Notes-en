@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b94cea9df14e82aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # TruckDrive: Long-Range Autonomous Highway Driving Dataset
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghilotti_TruckDrive_Long-Range_Autonomous_Highway_Driving_Dataset_CVPR_2026_paper.html)  
 **Code**: light.princeton.edu/TruckDrive (dataset homepage + devkit, not GitHub code)  
 **Area**: Autonomous Driving / Multimodal Perception Dataset  
-**Keywords**: Long-Range Perception, Highway Autonomous Driving, Heavy-Duty Trucks, FMCW LiDAR, Multimodal Benchmark
+**Keywords**: Long-Range Perception, Highway Autonomous Driving, Heavy-Duty Trucks, FMCW LiDAR, Multimodal Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/](https://en.papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/)  
 
 ## TL;DR
 TruckDrive is the first large-scale multimodal dataset designed for long-range perception in heavy-duty truck highway scenarios—using 7-channel 400m FMCW LiDAR + 10-channel 4D radar + 8MP surround cameras to collect 475k synchronized frames (165k human annotations). It extends 3D annotations to 400m and 2D annotations to 1km, empirically demonstrating that existing SOTAs collapse beyond 150m (3D task performance drops by 31%–99%), exposing a systemic gap where architectures trained on urban datasets fail to transfer to long-range highway scenarios.

@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 43f6fa1bf3307c6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/multi-resolution_pathology-language_pre-training_model_with_text-guided_visual_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/multi-resolution_pathology-language_pre-training_model_with_text-guided_visual_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation
+
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/multi-resolution_pathology-language_pre-training_model_with_text-guided_visual_r/](https://en.papernotes.org/CVPR2025/medical_imaging/multi-resolution_pathology-language_pre-training_model_with_text-guided_visual_r/)  
 
 ## TL;DR
 

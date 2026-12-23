@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ffd8f8063f77427
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICEdit: Enabling Instructional Image Editing with In-Context Generation in Large Scale Diffusion Transformer
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.20690](https://arxiv.org/abs/2504.20690)  
 **Code**: [Project Page](https://river-zhang.github.io/ICEdit-gh-pages)  
 **Area**: Image Generation
-**Keywords**: Instruction-based image editing, Diffusion Transformer, in-context learning, LoRA-MoE, inference-time scaling
+**Keywords**: Instruction-based image editing, Diffusion Transformer, in-context learning, LoRA-MoE, inference-time scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/](https://en.papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/)  
 
 ## TL;DR
 

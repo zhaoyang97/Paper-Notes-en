@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 49161bbaeb059b56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/the_model_agreed_but_didn39t_learn_diagnosing_surface_compliance_in_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/the_model_agreed_but_didn39t_learn_diagnosing_surface_compliance_in_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Model Agreed, But Didn't Learn: Diagnosing Surface Compliance in Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05995](https://arxiv.org/abs/2604.05995)  
 **Code**: [XiaojieGu/SA-MCQ](https://github.com/XiaojieGu/SA-MCQ)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Surface Compliance, Self-Assessment, Parametric Memory, In-Context Learning
+**Keywords**: Knowledge Editing, Surface Compliance, Self-Assessment, Parametric Memory, In-Context Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/the_model_agreed_but_didn39t_learn_diagnosing_surface_compliance_in_large_langua/](https://en.papernotes.org/ACL2026/llm_nlp/the_model_agreed_but_didn39t_learn_diagnosing_surface_compliance_in_large_langua/)  
 
 ## TL;DR
 

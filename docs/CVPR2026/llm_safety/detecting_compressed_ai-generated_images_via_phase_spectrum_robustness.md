@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4932314f6e58734c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Compressed AI-Generated Images via Phase Spectrum Robustness
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4932314f6e58734c
 **Code**: Undisclosed  
 **Area**: Safety  
 **Keywords**: AI-generated image detection, Phase spectrum robustness, JPEG compression, Cross-modal interaction, Difficulty-aware loss  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/](https://en.papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/)  
 
 ## TL;DR
 To address the failure of AI-generated image detectors caused by JPEG compression on social networks destroying forgery traces, this paper starts from the signal processing observation that "phase spectra are more robust to compression than magnitude spectra." It proposes CPTFormer, which uses phase features to guide RGB representations through bidirectional cross-modal fusion, followed by fine-tuning via spatial and wavelet-frequency dual-branch adapters. By employing a difficulty-aware loss to focus on hard samples with limited compression labels, the model improves accuracy by up to 6.7% across four compression benchmarks for GAN/Diffusion models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bc87be91f5161f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/graph_learning/nn-former_rethinking_graph_structure_in_neural_architecture_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/graph_learning/nn-former_rethinking_graph_structure_in_neural_architecture_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # NN-Former: Rethinking Graph Structure in Neural Architecture Representation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.00880](https://arxiv.org/abs/2507.00880)  
 **Code**: [https://github.com/XuRuihan/NNFormer](https://github.com/XuRuihan/NNFormer)  
 **Area**: Graph Learning  
-**Keywords**: Architecture Prediction, NAS, Graph Transformer, Sibling Nodes, Latency Prediction
+**Keywords**: Architecture Prediction, NAS, Graph Transformer, Sibling Nodes, Latency Prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/graph_learning/nn-former_rethinking_graph_structure_in_neural_architecture_representation/](https://en.papernotes.org/CVPR2025/graph_learning/nn-former_rethinking_graph_structure_in_neural_architecture_representation/)  
 
 ## TL;DR
 

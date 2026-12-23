@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21bd9418efd9e621
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/self-foveate_enhancing_diversity_and_difficulty_of_synthesized_instructions_from/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/self-foveate_enhancing_diversity_and_difficulty_of_synthesized_instructions_from/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Foveate: Enhancing Diversity and Difficulty of Synthesized Instructions from Unsupervised Text via Multi-Level Foveation
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.23440](https://arxiv.org/abs/2507.23440)  
 **Code**: [Yes](https://github.com/Mubuky/Self-Foveate)  
 **Area**: Others  
-**Keywords**: Instruction Synthesis, Unsupervised Text, Multi-Granularity Information Extraction, Data Diversity, Data Difficulty
+**Keywords**: Instruction Synthesis, Unsupervised Text, Multi-Granularity Information Extraction, Data Diversity, Data Difficulty  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/self-foveate_enhancing_diversity_and_difficulty_of_synthesized_instructions_from/](https://en.papernotes.org/ACL2025/llm_nlp/self-foveate_enhancing_diversity_and_difficulty_of_synthesized_instructions_from/)  
 
 ## TL;DR
 

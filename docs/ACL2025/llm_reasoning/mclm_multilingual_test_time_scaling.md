@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd58db035d8eecec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linguistic Generalizability of Test-Time Scaling in Mathematical Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.17407](https://arxiv.org/abs/2502.17407)  
 **Code**: [https://github.com/gauss5930/MCLM](https://github.com/gauss5930/MCLM)  
 **Area**: LLM Reasoning  
-**Keywords**: Test-Time Scaling, Multilingual Reasoning, Mathematical Reasoning, Budget Forcing, Reward Model
+**Keywords**: Test-Time Scaling, Multilingual Reasoning, Mathematical Reasoning, Budget Forcing, Reward Model  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/](https://en.papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/)  
 
 ## TL;DR
 This work proposes MCLM (a competition-level mathematical benchmark in 55 languages) and reveals that while three test-time scaling methods (ORM/PRM/Budget Forcing) yield significant improvements in English (e.g., +20 points on AIME), they yield an average gain of only 1.94 points in other languages, demonstrating a severe bottleneck in the multilingual generalization capability of test-time scaling.

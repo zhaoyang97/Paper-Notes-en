@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 841f4d412d79b1fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta_learning_agentic_memory_designs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta_learning_agentic_memory_designs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Continually Learn via Meta-Learning Agentic Memory Designs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.07755](https://arxiv.org/abs/2602.07755)  
 **Code**: [https://github.com/zksha/alma.git](https://github.com/zksha/alma.git)  
 **Area**: LLM Agent  
-**Keywords**: continual learning, agentic memory, meta-learning, open-ended exploration, sequential decision-making
+**Keywords**: continual learning, agentic memory, meta-learning, open-ended exploration, sequential decision-making  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta_learning_agentic_memory_designs/](https://en.papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta_learning_agentic_memory_designs/)  
 
 ## TL;DR
 ALMA introduces an open-ended meta-learning framework that searches over executable code to automatically evolve domain-specialized agentic memory designs and retrieval-update mechanisms, outperforming state-of-the-art human-crafted memory systems across diverse sequential decision-making benchmarks.

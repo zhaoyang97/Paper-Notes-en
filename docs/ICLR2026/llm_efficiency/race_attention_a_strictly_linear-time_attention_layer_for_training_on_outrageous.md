@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21c0af5e4f88b33c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous/) for clean math rendering, diagrams, and cross-venue search.
+
 # RACE Attention: A Strictly Linear-Time Attention Layer for Training on Outrageously Large Contexts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RR8Lh8RHgA](https://openreview.net/forum?id=RR8Lh8RHgA)  
 **Code**: https://github.com/sahiljoshi515/RACE_Attention  
 **Area**: LLM Efficiency  
-**Keywords**: Linear Attention, Locality Sensitive Hashing, RACE sketch, Long Context, Angular Kernel
+**Keywords**: Linear Attention, Locality Sensitive Hashing, RACE sketch, Long Context, Angular Kernel  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous/](https://en.papernotes.org/ICLR2026/llm_efficiency/race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous/)  
 
 ## TL;DR
 This paper replaces Softmax attention with a "sharpened angular kernel + differentiable LSH sketch (RACE)," turning attention into an operator that is **strictly linear** in both sequence length and embedding dimension. This pushes the manageable context for a single-layer attention from FlashAttention's ~4 million tokens to 12 million on GPU and 75 million on CPU, while maintaining parity or better accuracy on real-world tasks within 64K.

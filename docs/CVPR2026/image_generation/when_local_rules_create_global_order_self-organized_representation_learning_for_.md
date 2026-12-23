@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e149bdb2636d8c4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Local Rules Create Global Order: Self-Organized Representation Learning for Latent Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lian_When_Local_Rules_Create_Global_Order_Self-Organized_Representation_Learning_for_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Representation Learning  
-**Keywords**: Latent Diffusion Models, Self-Organization, Representation Learning, Local Attraction and Repulsion, VAE Latent Space
+**Keywords**: Latent Diffusion Models, Self-Organization, Representation Learning, Local Attraction and Repulsion, VAE Latent Space  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/](https://en.papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/)  
 
 ## TL;DR
 This paper points out that the quality of Latent Diffusion Models (LDM) depends on whether the VAE latent space simultaneously satisfies "local smoothness" and "global dispersion." It proposes SORL—a bottom-up training paradigm that utilizes two simple local rules, "local attraction" and "local repulsion," to allow these two global structures to emerge spontaneously, thereby simultaneously improving reconstruction fidelity and generation diversity.

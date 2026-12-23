@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a21b8b475f60988
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/data_augmentation_of_contrastive_learning_is_estimating_positive-incentive_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/data_augmentation_of_contrastive_learning_is_estimating_positive-incentive_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Augmentation of Contrastive Learning is Estimating Positive-incentive Noise
 
 **Conference**: ICML 2026  
 **arXiv**: [2408.09929](https://arxiv.org/abs/2408.09929)  
 **Code**: https://github.com/hyzhang98/PiNDA  
 **Area**: Self-supervised / Contrastive Learning / Noise Learning  
-**Keywords**: Positive-incentive Noise, Data Augmentation, Task Entropy, Learnable Noise Generator, Information Theory
+**Keywords**: Positive-incentive Noise, Data Augmentation, Task Entropy, Learnable Noise Generator, Information Theory  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/data_augmentation_of_contrastive_learning_is_estimating_positive-incentive_noise/](https://en.papernotes.org/ICML2026/self_supervised/data_augmentation_of_contrastive_learning_is_estimating_positive-incentive_noise/)  
 
 ## TL;DR
 The authors prove that "predefined data augmentation (rotation/cropping/flipping)" in contrastive learning is equivalent to a point estimation of Positive-incentive Noise (π-noise). They then upgrade π-noise from "point estimation" to a learnable distribution by training a π-noise generator (PiNDA) to add learnable noise as augmentation. This leads to consistent gains for SimCLR / BYOL / SimSiam / MoCo / DINO in vision and is naturally compatible with non-visual data without manual augmentation, such as HAR / Reuters / Epsilon.

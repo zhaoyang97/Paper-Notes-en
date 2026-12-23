@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a469ec65404b9171
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient and Accurate Prompt Optimization: the Benefit of Memory in Exemplar-Guided Reflection
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: a469ec65404b9171
 **Code**: None  
 **Area**: LLM/NLP  
 **Keywords**: prompt optimization, feedback memory, exemplar retrieval, automatic prompt engineering, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/](https://en.papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/)  
 
 ## TL;DR
 Proposes the ERM method, which enhances feedback quality by generating exemplars with detailed problem-solving processes guided by meta-prompts, and introduces Feedback Memory and Exemplar Factory as two long-term memory mechanisms to efficiently store and reuse historical feedback and exemplars, surpassing SOTA prompt optimization methods on multiple tasks with approximately half the optimization steps.

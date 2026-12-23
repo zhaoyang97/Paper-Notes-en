@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d487438dc7297d7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Hierarchical Dialogue Policy Learning for Legal Inquisitive Conversational Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.14057](https://arxiv.org/abs/2605.14057)  
 **Code**: The paper footnote mentions a Git repository, but no public link is provided.  
 **Area**: LLM (Other)  
-**Keywords**: Inquisitive Conversational Agent, Dual Hierarchical RL, Appraisal Agent, Poincaré Embedding, Offline DDQN
+**Keywords**: Inquisitive Conversational Agent, Dual Hierarchical RL, Appraisal Agent, Poincaré Embedding, Offline DDQN  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/](https://en.papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/)  
 
 ## TL;DR
 The authors define "Inquisitive Dialogue"—where an AI actively questions an uncooperative interlocutor, exemplified by U.S. Supreme Court justices questioning attorneys—and propose a Dual Hierarchical RL framework. This framework consists of an Appraisal Agent that scores attorney responses in real-time across 9 appraisal categories, and a Hierarchical Dialogue Agent that performs DDQN in a three-layer (act/subtype/utterance) Poincaré action space. Combined with triple rewards (goal-relevance, novelty, and conciseness) and a conservative regularization term, the method improves Probing Effectiveness (PES) from a baseline of 4.22 to 4.47 on the Oyez Supreme Court dataset, achieving the highest Coverage and MR in multi-turn scenarios.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bb98a538b692772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/show3d_capturing_scenes_of_3d_hands_and_objects_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/show3d_capturing_scenes_of_3d_hands_and_objects_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHOW3D: Capturing Scenes of 3D Hands and Objects in the Wild
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28760](https://arxiv.org/abs/2603.28760)  
 **Code**: [https://show3d-dataset.github.io/](https://show3d-dataset.github.io/)  
 **Area**: Video Understanding  
-**Keywords**: Hand-object interaction dataset, in-the-wild 3D annotation, multi-camera acquisition, egocentric vision, hand pose estimation
+**Keywords**: Hand-object interaction dataset, in-the-wild 3D annotation, multi-camera acquisition, egocentric vision, hand pose estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/show3d_capturing_scenes_of_3d_hands_and_objects_in_the_wild/](https://en.papernotes.org/CVPR2026/video_understanding/show3d_capturing_scenes_of_3d_hands_and_objects_in_the_wild/)  
 
 ## TL;DR
 

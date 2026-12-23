@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f85fa4931ac30503
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/direct_reward_fine-tuning_on_poses_for_single_image_to_3d_human_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/direct_reward_fine-tuning_on_poses_for_single_image_to_3d_human_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direct Reward Fine-Tuning on Poses for Single Image to 3D Human in the Wild
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f85fa4931ac30503
 **Code**: [Project Page](https://seunguk-do.github.io/drpose)  
 **Area**: Image Generation  
 **Keywords**: single-view 3D human reconstruction, multi-view diffusion, direct reward fine-tuning, pose alignment, PoseScore  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/direct_reward_fine-tuning_on_poses_for_single_image_to_3d_human_in_the_wild/](https://en.papernotes.org/ICLR2026/image_generation/direct_reward_fine-tuning_on_poses_for_single_image_to_3d_human_in_the_wild/)  
 
 ## TL;DR
 The paper proposes DrPose, which enhances 3D human reconstruction quality in challenging/acrobatic poses by maximizing PoseScore (joint consistency between multi-view latent images and GT 3D poses) via direct reward fine-tuning and KL regularization. It utilizes the DrPose15K dataset (synthesized from Motion-X poses and the MIMO video generator) to bridge the gap in 3D human data diversity.

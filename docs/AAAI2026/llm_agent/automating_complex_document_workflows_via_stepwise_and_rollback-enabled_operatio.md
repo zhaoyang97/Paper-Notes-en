@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d847fd28b398c83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/automating_complex_document_workflows_via_stepwise_and_rollback-enabled_operatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/automating_complex_document_workflows_via_stepwise_and_rollback-enabled_operatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automating Complex Document Workflows via Stepwise and Rollback-Enabled Operations
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.04445](https://arxiv.org/abs/2512.04445)  
 **Code**: None  
 **Area**: LLM Agents
-**Keywords**: document workflows, multi-step operations, rollback mechanism, error recovery, AutoDW
+**Keywords**: document workflows, multi-step operations, rollback mechanism, error recovery, AutoDW  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/automating_complex_document_workflows_via_stepwise_and_rollback-enabled_operatio/](https://en.papernotes.org/AAAI2026/llm_agent/automating_complex_document_workflows_via_stepwise_and_rollback-enabled_operatio/)  
 
 ## TL;DR
 

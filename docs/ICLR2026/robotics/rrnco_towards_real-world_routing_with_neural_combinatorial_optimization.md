@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2965ea793b12372d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # RRNCO: Towards Real-World Routing with Neural Combinatorial Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.16159](https://arxiv.org/abs/2503.16159)  
 **Code**: [https://github.com/ai4co/real-routing-nco](https://github.com/ai4co/real-routing-nco)  
 **Area**: Combinatorial Optimization / Neural Routing  
-**Keywords**: Neural Combinatorial Optimization, Vehicle Routing Problem, Asymmetric Routing, Sim-to-Real Gap, Attention-Free Module
+**Keywords**: Neural Combinatorial Optimization, Vehicle Routing Problem, Asymmetric Routing, Sim-to-Real Gap, Attention-Free Module  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/](https://en.papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/)  
 
 ## TL;DR
 

@@ -18,9 +18,13 @@ date: 2026-05-08
 content_hash: 5aa9c79a07e3613b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/teaching_llms_to_speak_spectroscopy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/teaching_llms_to_speak_spectroscopy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching LLMs to Speak Spectroscopy
 
-**Conference**: ICML 2025 (ML4Astro Workshop)
+**Conference**: ICML 2025 (ML4Astro Workshop)  
+**Web**: [https://en.papernotes.org/ICML2025/physics/teaching_llms_to_speak_spectroscopy/](https://en.papernotes.org/ICML2025/physics/teaching_llms_to_speak_spectroscopy/)  
 
 **arXiv**: [2508.10075](https://arxiv.org/abs/2508.10075)
 

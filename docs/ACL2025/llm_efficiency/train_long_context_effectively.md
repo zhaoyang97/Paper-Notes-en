@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a437ca91d059f42c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/train_long_context_effectively/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/train_long_context_effectively/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Train Long-Context Language Models (Effectively)
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.02660](https://arxiv.org/abs/2410.02660)  
 **Area**: LLM Efficiency  
-**Keywords**: Long-context training, Continual pre-training, Data mixing, Supervised fine-tuning, Positional extrapolation
+**Keywords**: Long-context training, Continual pre-training, Data mixing, Supervised fine-tuning, Positional extrapolation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/train_long_context_effectively/](https://en.papernotes.org/ACL2025/llm_efficiency/train_long_context_effectively/)  
 
 ## TL;DR
 

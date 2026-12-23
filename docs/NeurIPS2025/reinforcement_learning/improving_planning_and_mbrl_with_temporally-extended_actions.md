@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d381ba97e5e336e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improving_planning_and_mbrl_with_temporally-extended_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improving_planning_and_mbrl_with_temporally-extended_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Planning and MBRL with Temporally-Extended Actions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15754](https://arxiv.org/abs/2505.15754)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: temporally-extended actions, model-based RL, planning, action duration, multi-armed bandit
+**Keywords**: temporally-extended actions, model-based RL, planning, action duration, multi-armed bandit  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improving_planning_and_mbrl_with_temporally-extended_actions/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improving_planning_and_mbrl_with_temporally-extended_actions/)  
 
 ## TL;DR
 This paper proposes treating action duration as an additional optimization variable in shooting-based planning and MBRL, combined with a multi-armed bandit (MAB) mechanism for automatic duration range selection. The approach significantly accelerates planning across multiple environments and solves challenging tasks that standard methods fail to handle.

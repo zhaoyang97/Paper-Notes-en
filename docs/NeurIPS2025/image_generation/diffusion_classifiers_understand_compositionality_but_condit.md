@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd522a8cee25b94d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_classifiers_understand_compositionality_but_condit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_classifiers_understand_compositionality_but_condit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Classifiers Understand Compositionality, but Conditions Apply
 
 **Conference**: NeurIPS 2025 (Datasets & Benchmarks)  
 **arXiv**: [2505.17955](https://arxiv.org/abs/2505.17955)  
 **Code**: [https://github.com/eugene6923/Diffusion-Classifiers-Compositionality](https://github.com/eugene6923/Diffusion-Classifiers-Compositionality)  
 **Area**: Image Generation / Diffusion Models / Compositional Understanding  
-**Keywords**: diffusion classifier, compositionality, zero-shot classification, benchmark, timestep weighting
+**Keywords**: diffusion classifier, compositionality, zero-shot classification, benchmark, timestep weighting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_classifiers_understand_compositionality_but_condit/](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_classifiers_understand_compositionality_but_condit/)  
 
 ## TL;DR
 

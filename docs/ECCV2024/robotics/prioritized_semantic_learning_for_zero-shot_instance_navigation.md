@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 159e7c705f7732f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prioritized Semantic Learning for Zero-shot Instance Navigation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11650](https://arxiv.org/abs/2403.11650)  
 **Code**: [https://github.com/XinyuSun/PSL-InstanceNav](https://github.com/XinyuSun/PSL-InstanceNav)  
 **Area**: Robotics (Embodied Navigation)  
-**Keywords**: Zero-shot navigation, instance navigation, semantic learning, CLIP, embodied AI
+**Keywords**: Zero-shot navigation, instance navigation, semantic learning, CLIP, embodied AI  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/](https://en.papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/)  
 
 ## TL;DR
 

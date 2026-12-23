@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d03e51e062d1ae07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/sound_logical_explanations_for_mean_aggregation_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/sound_logical_explanations_for_mean_aggregation_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sound Logical Explanations for Mean Aggregation Graph Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.11593](https://arxiv.org/abs/2511.11593)  
 **Code**: None  
 **Area**: graph_neural_networks / AI_theory
-**Keywords**: graph neural networks, explainability, logical rules, mean aggregation, knowledge graph completion
+**Keywords**: graph neural networks, explainability, logical rules, mean aggregation, knowledge graph completion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/sound_logical_explanations_for_mean_aggregation_graph_neural_networks/](https://en.papernotes.org/NeurIPS2025/graph_learning/sound_logical_explanations_for_mean_aggregation_graph_neural_networks/)  
 
 ## TL;DR
 For GNNs using mean aggregation (MAGNN, i.e., mean-GNNs with non-negative weights), this work precisely characterizes the class of monotone logical rules that can serve as sound explanations, constructs a restricted fragment of first-order logic to explain arbitrary MAGNN predictions, and empirically demonstrates that restricting to non-negative weights does not significantly hurt performance while enabling effective extraction of sound rules.

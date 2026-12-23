@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a06bd4d450a7a21e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Chameleons: Irrelevant Context Hallucinations Reveal Class-Based (Mis)Generalization in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22630](https://arxiv.org/abs/2505.22630)  
 **Code**: [GitHub](https://github.com/ziling-cheng/Irrelevant-Context-Hallucination)  
 **Area**: Hallucination Detection  
-**Keywords**: hallucination, irrelevant context, class-based generalization, mechanistic interpretability, competing circuits
+**Keywords**: hallucination, irrelevant context, class-based generalization, mechanistic interpretability, competing circuits  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/](https://en.papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/)  
 
 ## TL;DR
 Explains the internal mechanisms of irrelevant context hallucinations in LLMs using behavioral analysis and mechanistic interpretability experiments: models construct abstract class representations (e.g., "language") in the early layers, followed by a competition for feature selection between two competing circuits (query-based vs. context-based), where their relative activation strength determines whether the model generalizes correctly or hallucinates.

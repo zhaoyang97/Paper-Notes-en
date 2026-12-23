@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4188ef59583e21c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/meta-adaptive_prompt_distillation_for_few-shot_visual_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/meta-adaptive_prompt_distillation_for_few-shot_visual_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Adaptive Prompt Distillation for Few-Shot Visual Question Answering
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.06905](https://arxiv.org/abs/2506.06905)  
 **Code**: None  
 **Area**: Multimodal Learning / Few-Shot Learning  
-**Keywords**: Meta-Learning, Prompt Distillation, Few-Shot VQA, LMM, MAML
+**Keywords**: Meta-Learning, Prompt Distillation, Few-Shot VQA, LMM, MAML  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/meta-adaptive_prompt_distillation_for_few-shot_visual_question_answering/](https://en.papernotes.org/ICLR2026/multimodal_vlm/meta-adaptive_prompt_distillation_for_few-shot_visual_question_answering/)  
 
 ## TL;DR
 

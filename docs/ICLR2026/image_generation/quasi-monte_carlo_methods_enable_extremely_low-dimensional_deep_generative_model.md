@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a6d71c87a66b3cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quasi-Monte Carlo Methods Enable Extremely Low-Dimensional Deep Generative Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fdLU72nQdr](https://openreview.net/forum?id=fdLU72nQdr)  
 **Code**: To be confirmed  
 **Area**: Deep Generative Models / Latent Variable Models / Interpretable Representation Learning  
-**Keywords**: Quasi-Monte Carlo, Latent Variable Models, Low-dimensional Embedding, VAE, Marginal Likelihood
+**Keywords**: Quasi-Monte Carlo, Latent Variable Models, Low-dimensional Embedding, VAE, Marginal Likelihood  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/](https://en.papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/)  
 
 ## TL;DR
 This paper proposes QLVM (Quasi-Monte Carlo Latent Variable Model): by discarding the VAE encoder and the variational lower bound, it directly approximates the marginal likelihood using randomized Quasi-Monte Carlo (QMC) lattice integration to train a decoder. This enables training deep generative models in extremely low-dimensional latent spaces (1/2/3D) that outperform VAEs/IWAEs of the same dimensionality and are inherently visualizable.

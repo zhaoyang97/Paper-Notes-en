@@ -14,12 +14,16 @@ tags:
   - Long-Horizon Planning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/jarvisgui_towards_cross-device_gui_agents_with_dynamic_task_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/jarvisgui_towards_cross-device_gui_agents_with_dynamic_task_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # JARVISGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1346/)  
 **Area**: LLM Reasoning / GUI Agents  
 **Keywords**: Cross-Device Coordination, GUI Agents, Type System, Dynamic Task Composition, Long-Horizon Planning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/jarvisgui_towards_cross-device_gui_agents_with_dynamic_task_composition/](https://en.papernotes.org/EMNLP2026/llm_reasoning/jarvisgui_towards_cross-device_gui_agents_with_dynamic_task_composition/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: fd586342ce11b513
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Queue Length Regret Bounds for Contextual Queueing Bandits
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bBPOcj5dOg](https://openreview.net/forum?id=bBPOcj5dOg)  
 **Code**: TBD  
 **Area**: Learning Theory / Online Learning / Queueing Bandits  
-**Keywords**: Contextual Queueing Bandits, Queue Length Regret, Policy-Switching Queues, Coupling Argument, Logistic Bandits
+**Keywords**: Contextual Queueing Bandits, Queue Length Regret, Policy-Switching Queues, Coupling Argument, Logistic Bandits  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/](https://en.papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/)  
 
 ## TL;DR
 This paper proposes the "Contextual Queueing Bandits" framework—scheduling tasks with heterogeneous contextual features while learning unknown service rates online. By employing a "policy-switching queue + coupling" argument, it decomposes queue length regret and proves that the algorithm CQB-ε achieves a decaying regret of $\tilde{O}(T^{-1/4})$ under stochastic contexts, while CQB-Opt achieves polylogarithmic regret of $O(\log^2 T)$ under adversarial contexts.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 90decee121b03b98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/higs_history-guided_sampling_for_plug-and-play_enhancement_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/higs_history-guided_sampling_for_plug-and-play_enhancement_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiGS: History-Guided Sampling for Plug-and-Play Enhancement of Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 90decee121b03b98
 **Code**: Unconfirmed  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: History-Guided Sampling, Diffusion Model Acceleration, CFG, Low-step Generation, Frequency Domain Filtering  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/higs_history-guided_sampling_for_plug-and-play_enhancement_of_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/higs_history-guided_sampling_for_plug-and-play_enhancement_of_diffusion_models/)  
 
 ## TL;DR
 HiGS is a training-free, additional-forward-free sampling plugin for diffusion models. It corrects the sampling direction using the difference between current model predictions and the EMA of historical predictions, significantly improving image clarity, structure, and detail under low NFE or low CFG scales.

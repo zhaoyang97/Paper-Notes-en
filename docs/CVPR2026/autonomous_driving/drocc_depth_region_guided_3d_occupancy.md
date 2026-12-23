@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f3530113aaa55c7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dr.Occ: Depth- and Region-Guided 3D Occupancy from Surround-View Cameras for Autonomous Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01007](https://arxiv.org/abs/2603.01007)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Occupancy Prediction  
-**Keywords**: occupancy prediction, depth guidance, MoGe-2, Mixture-of-Experts, region-guided, view transformation
+**Keywords**: occupancy prediction, depth guidance, MoGe-2, Mixture-of-Experts, region-guided, view transformation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/](https://en.papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/)  
 
 ## TL;DR
 

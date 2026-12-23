@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b310694e7000201f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Stage Lighting Control: Is it a Rule-Driven Process or Generative Task?
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=a4Got6azjF](https://openreview.net/forum?id=a4Got6azjF)  
 **Code**: https://github.com/RS2002/Skip-BART  
 **Area**: Audio / Music Information Retrieval / Sequence Generation  
-**Keywords**: Stage Lighting Control, Music-to-Light Generation, BART, Skip Connection, Transfer Learning
+**Keywords**: Stage Lighting Control, Music-to-Light Generation, BART, Skip Connection, Transfer Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/](https://en.papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/)  
 
 ## TL;DR
 This paper redefines "Automatic Stage Lighting Control (ASLC)" from the long-standing paradigm of "music classification → table lookup" to a **generative task**. It proposes Skip-BART, an end-to-end model that takes music audio as input and autoregressively generates hue and value for lighting frame-by-frame. A novel skip connection explicitly aligns music and lighting frames. Supported by a self-built dataset, pre-training, and transfer learning, the model outperforms rule-based methods across quantitative metrics and a 38-person subjective evaluation, showing no significant difference from professional lighting designers (p=0.72).

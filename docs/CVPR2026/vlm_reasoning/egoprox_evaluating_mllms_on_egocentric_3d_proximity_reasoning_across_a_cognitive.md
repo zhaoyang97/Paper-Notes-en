@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f55aef6f7990cc4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoProx: Evaluating MLLMs on Egocentric 3D Proximity Reasoning Across a Cognitive Hierarchy
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.24456](https://arxiv.org/abs/2605.24456)  
 **Code**: https://lijinzhao30.github.io/Egoprox/ (Project Page)  
 **Area**: Multimodal VLM / First-person Video / Spatial Intelligence / Benchmark  
-**Keywords**: First-person perspective, 3D Proximity Reasoning, Cognitive Hierarchy, Agent Data Engine, Spatial VQA
+**Keywords**: First-person perspective, 3D Proximity Reasoning, Cognitive Hierarchy, Agent Data Engine, Spatial VQA  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/](https://en.papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/)  
 
 ## TL;DR
 EgoProx is the first benchmark to evaluate whether Multimodal Large Language Models (MLLMs) can perform "body-object" 3D proximity reasoning from a first-person perspective. It organizes tasks into four categories based on the human cognitive hierarchy: Intention, Exploration, Exploitation, and Chain-of-Actions. Utilizing an agent-based data engine with Gemini-2.5-Pro as the controller to orchestrate various 3D tools, it automatically generates 2,405 high-quality QAs. Results show that even GPT-5 and Gemini-2.5-Pro perform far below human levels, yet minimal instruction tuning significantly unlocks "dormant" spatial knowledge within the models' pre-training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72ace06b8d4b7a02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/referring_expression_comprehension_for_small_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/referring_expression_comprehension_for_small_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Referring Expression Comprehension for Small Objects
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.03701](https://arxiv.org/abs/2510.03701)  
 **Code**: [GitHub](https://github.com/mmaiLab/sorec)  
 **Area**: Autonomous Driving
-**Keywords**: Referring Expression Comprehension, Small Object Detection, Parameter-Efficient Fine-Tuning, Progressive Zooming, GroundingDINO
+**Keywords**: Referring Expression Comprehension, Small Object Detection, Parameter-Efficient Fine-Tuning, Progressive Zooming, GroundingDINO  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/referring_expression_comprehension_for_small_objects/](https://en.papernotes.org/ICCV2025/autonomous_driving/referring_expression_comprehension_for_small_objects/)  
 
 ## TL;DR
 

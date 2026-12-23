@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa6fd0f6a0fe146d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/grokking_from_abstraction_to_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/grokking_from_abstraction_to_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grokking: From Abstraction to Intelligence
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.29262](https://arxiv.org/abs/2603.29262)  
 **Code**: None  
 **Area**: Interpretability / Emergent Mechanisms  
-**Keywords**: grokking, Occam's Razor, Singular Learning Theory, Kolmogorov complexity, modular arithmetic
+**Keywords**: grokking, Occam's Razor, Singular Learning Theory, Kolmogorov complexity, modular arithmetic  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/grokking_from_abstraction_to_intelligence/](https://en.papernotes.org/ICML2026/interpretability/grokking_from_abstraction_to_intelligence/)  
 
 ## TL;DR
 This paper provides a unified explanation of the grokking phenomenon through the lens of structural simplification (Occam's Razor). It demonstrates that during training, models undergo four synchronized "internal consolidations": causal mediation degradation, manifold collapse to a $\mathbb{Z}_{97}$ circle, spectral energy concentration into sparse Fourier modes, and a sharp drop in BDM algorithmic complexity. Using an analytically tractable Singular Feature Machine (SFM), the authors prove this is equivalent to a phase transition driven by free energy.

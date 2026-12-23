@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0449355bd71d8919
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/selfhvd_self-supervised_handheld_video_deblurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/selfhvd_self-supervised_handheld_video_deblurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # SelfHVD: Self-Supervised Handheld Video Deblurring
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.08605](https://arxiv.org/abs/2508.08605)  
 **Code**: [https://cshonglei.github.io/SelfHVD](https://cshonglei.github.io/SelfHVD)  
 **Area**: Image Restoration  
-**Keywords**: Video deblurring, self-supervised learning, handheld devices, OIS, self-augmented training
+**Keywords**: Video deblurring, self-supervised learning, handheld devices, OIS, self-augmented training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/selfhvd_self-supervised_handheld_video_deblurring/](https://en.papernotes.org/CVPR2026/image_restoration/selfhvd_self-supervised_handheld_video_deblurring/)  
 
 ## TL;DR
 SelfHVD utilizes naturally existing sharp frames in handheld videos as supervisory signals. Through Self-Enriched Video Deblurring (SEVD) for constructing high-quality training pairs and Self-Constrained Spatial Consistency Maintenance (SCSCM) to prevent displacement shifts, it achieves handheld video deblurring without paired data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aff5ca876f6b7843
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/picd_versatile_perceptual_image_compression_with_diffusion_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/picd_versatile_perceptual_image_compression_with_diffusion_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # PICD: Versatile Perceptual Image Compression with Diffusion Rendering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.05853](https://arxiv.org/abs/2505.05853)  
 **Code**: None  
 **Area**: Diffusion Models / Image Compression  
-**Keywords**: Perceptual Image Compression, Diffusion Model Rendering, Screen Content Compression, Text Accuracy, Image Codec
+**Keywords**: Perceptual Image Compression, Diffusion Model Rendering, Screen Content Compression, Text Accuracy, Image Codec  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/picd_versatile_perceptual_image_compression_with_diffusion_rendering/](https://en.papernotes.org/CVPR2025/image_generation/picd_versatile_perceptual_image_compression_with_diffusion_rendering/)  
 
 ## TL;DR
 

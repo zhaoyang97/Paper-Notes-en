@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dfd988bacd02ac9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/basis-oriented_low-rank_transfer_for_few-shot_and_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/basis-oriented_low-rank_transfer_for_few-shot_and_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Basis-Oriented Low-rank Transfer for Few-Shot and Test-Time Adaptation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_Basis-Oriented_Low-rank_Transfer_for_Few-Shot_and_Test-Time_Adaptation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Transfer Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: Low-rank transfer, task vectors, spectral bases, few-shot, test-time adaptation
+**Keywords**: Low-rank transfer, task vectors, spectral bases, few-shot, test-time adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/basis-oriented_low-rank_transfer_for_few-shot_and_test-time_adaptation/](https://en.papernotes.org/CVPR2026/others/basis-oriented_low-rank_transfer_for_few-shot_and_test-time_adaptation/)  
 
 ## TL;DR
 BOLT performs layer-wise SVD and orthogonalization on the "task vectors" of a set of fine-tuned source models to obtain a shared set of orthogonal spectral bases. For entirely new tasks, these bases are frozen, and only a tiny number of diagonal coefficients per layer (approx. 8k parameters) are trained. This provides a strong initialization and parameter-efficient fine-tuning path for few-shot, OOD, and unlabeled test-time adaptation, without requiring any meta-training.

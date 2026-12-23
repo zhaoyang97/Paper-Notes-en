@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2014a1fdd78520e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianUDF: Inferring Unsigned Distance Functions through 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19458](https://arxiv.org/abs/2503.19458)  
 **Code**: [https://lisj575.github.io/GaussianUDF/](https://lisj575.github.io/GaussianUDF/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Unsigned Distance Function, 3D Gaussian Splatting, Open Surface Reconstruction, 2D Gaussian, Self-supervision
+**Keywords**: Unsigned Distance Function, 3D Gaussian Splatting, Open Surface Reconstruction, 2D Gaussian, Self-supervision  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/)  
 
 ## TL;DR
 This paper proposes GaussianUDF, which fits 2D Gaussian planes to surfaces and leverages self-supervision and gradient inference to provide unsigned distance supervision for near-field and far-field regions respectively. This achieves efficient continuous UDF inference within the 3DGS framework for the first time, enabling high-quality open surface reconstruction.

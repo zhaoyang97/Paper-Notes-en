@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1c151001a26a605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniTraj: A Unified Framework for Scalable Vehicle Trajectory Prediction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.15098](https://arxiv.org/abs/2403.15098)  
 **Code**: [https://github.com/vita-epfl/UniTraj](https://github.com/vita-epfl/UniTraj)  
 **Area**: Autonomous Driving  
-**Keywords**: Trajectory Prediction, Unified Framework, Cross-Dataset Generalization, Data Scaling, Multi-Dataset Training
+**Keywords**: Trajectory Prediction, Unified Framework, Cross-Dataset Generalization, Data Scaling, Multi-Dataset Training  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/](https://en.papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/)  
 
 ## TL;DR
 UniTraj establishes a unified framework for vehicle trajectory prediction by standardizing multiple datasets (nuScenes, Argoverse 2, WOMD), models (AutoBot, MTR, Wayformer), and evaluation strategies. The study reveals a significant drop in cross-dataset generalization for individual models, but demonstrates that scaling up training data volume and diversity substantially boosts performance, achieving 1st place on the nuScenes leaderboard via joint training.

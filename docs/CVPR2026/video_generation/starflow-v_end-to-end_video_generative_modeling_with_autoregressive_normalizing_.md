@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 07f7f63edfa90c2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/) for clean math rendering, diagrams, and cross-venue search.
+
 # STARFlow-V: End-to-End Video Generative Modeling with Autoregressive Normalizing Flows
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_STARFlow-V_End-to-End_Video_Generative_Modeling_with_Autoregressive_Normalizing_Flows_CVPR_2026_paper.html)  
 **Code**: https://github.com/apple/ml-starflow  
 **Area**: Video Generation  
-**Keywords**: Normalizing Flows, Autoregressive Generation, Video Generation, Causal Modeling, Flow-Score Matching
+**Keywords**: Normalizing Flows, Autoregressive Generation, Video Generation, Causal Modeling, Flow-Score Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/](https://en.papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/)  
 
 ## TL;DR
 STARFlow-V introduces Normalizing Flows (NF) to the field of video generation. By employing a "global-local" invertible architecture for end-to-end maximum likelihood training and causal autoregressive inference, combined with a lightweight causal denoiser (flow-score matching) and video-aware Jacobi parallel solving, it demonstrates for the first time that NF can achieve quality comparable to causal diffusion baselines on 480p video while naturally unifying T2V, I2V, and V2V tasks.

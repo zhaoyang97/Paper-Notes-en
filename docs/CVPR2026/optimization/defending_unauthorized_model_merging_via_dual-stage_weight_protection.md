@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d40ff139631ba5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Defending Unauthorized Model Merging via Dual-Stage Weight Protection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.11851](https://arxiv.org/abs/2511.11851)  
 **Code**: None (Not yet open-sourced)  
 **Area**: Optimization  
-**Keywords**: Model Merging Defense, Intellectual Property Protection, Weight Protection, Adversarial Perturbation, Model Security
+**Keywords**: Model Merging Defense, Intellectual Property Protection, Weight Protection, Adversarial Perturbation, Model Security  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/](https://en.papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/)  
 
 ## TL;DR
 Ours proposes MergeGuard, an active dual-stage weight protection framework: Stage 1 disperses task-critical weights through L2 regularization, and Stage 2 injects structured perturbations to disrupt merging compatibility. It maintains <1.5% original performance loss for the protected model while causing up to 90% accuracy degradation in merged models.

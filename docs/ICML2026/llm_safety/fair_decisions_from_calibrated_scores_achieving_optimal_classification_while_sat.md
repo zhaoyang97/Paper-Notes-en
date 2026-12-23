@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e01721179a747a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Decisions from Calibrated Scores: Achieving Optimal Classification While Satisfying Sufficiency
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07285](https://arxiv.org/abs/2602.07285)  
 **Code**: https://github.com/etambenger/fair-decisions-from-calibrated-scores (Paper promises to release)  
 **Area**: Safety  
-**Keywords**: Algorithmic Fairness, Sufficiency, Predictive Parity, Calibrated Scores, Post-processing
+**Keywords**: Algorithmic Fairness, Sufficiency, Predictive Parity, Calibrated Scores, Post-processing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/](https://en.papernotes.org/ICML2026/llm_safety/fair_decisions_from_calibrated_scores_achieving_optimal_classification_while_sat/)  
 
 ## TL;DR
 This paper addresses a long-neglected pain point: "even if scores are fully group-calibrated across populations, applying a single threshold to them will violate sufficiency (predictive parity)." The authors provide an **exact solution** for the optimal binary classifier under sufficiency constraints with finite discrete scores. By geometrically characterizing the $(\mathrm{PPV}, \mathrm{FOR})$ feasible region, they derive a post-processing algorithm that depends only on scores and group labels. They prove this algorithm simultaneously solves two types of objectives: "loss minimization" and "minimizing deviation from separation under sufficiency."

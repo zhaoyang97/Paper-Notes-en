@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb47dce56fd2b23b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense Dispersed Structured Light for Hyperspectral 3D Imaging of Dynamic Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01140](https://arxiv.org/abs/2412.01140)  
 **Code**: —  
 **Area**: Remote Sensing / Computational Imaging  
-**Keywords**: hyperspectral 3D imaging, structured light, diffraction grating, stereo cameras, dynamic scenes
+**Keywords**: hyperspectral 3D imaging, structured light, diffraction grating, stereo cameras, dynamic scenes  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/](https://en.papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/)  
 
 ## TL;DR
 This paper proposes the Dense Dispersed Structured Light (DDSL) method, which utilizes an inexpensive diffraction grating film (<\$20), a stereo RGB camera, and an RGB projector. By designing spectrally multiplexed DDSL patterns, the required number of projection frames is significantly reduced, achieving real-time hyperspectral 3D imaging at 6.6 fps with a spectral resolution of 15.5 nm FWHM and a depth error of 4 mm.

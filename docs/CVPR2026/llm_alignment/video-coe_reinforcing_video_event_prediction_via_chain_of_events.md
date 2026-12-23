@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: d64af4625aea91c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-CoE: Reinforcing Video Event Prediction via Chain of Events
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_Video-CoE_Reinforcing_Video_Event_Prediction_via_Chain_of_Events_CVPR_2026_paper.html)  
-**Keywords**: Video Event Prediction, Multi-modal Large Language Models, Chain of Events, GRPO, Temporal Modeling
+**Keywords**: Video Event Prediction, Multi-modal Large Language Models, Chain of Events, GRPO, Temporal Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/](https://en.papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/)  
 
 ## TL;DR
 Addressing the issues where Multi-modal Large Language Models (MLLMs) lack logical reasoning and ignore visual content in Video Event Prediction (VEP), this paper proposes the Chain of Events (CoE) paradigm. It requires the model to segment videos into timestamped historical event chains and perform causal reasoning based on them. Through a two-stage training process (CoE-SFT for reasoning injection + CoE-GRPO for reinforcing event chain construction via dense rewards), Qwen2.5-VL-7B was improved from 52.9% to 75.0% on FutureBench, setting a new VEP SOTA.

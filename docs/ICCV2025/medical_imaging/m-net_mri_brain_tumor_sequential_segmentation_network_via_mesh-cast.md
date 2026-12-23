@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bddd061c0c503eb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/m-net_mri_brain_tumor_sequential_segmentation_network_via_mesh-cast/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/m-net_mri_brain_tumor_sequential_segmentation_network_via_mesh-cast/) for clean math rendering, diagrams, and cross-venue search.
+
 # M-Net: MRI Brain Tumor Sequential Segmentation Network via Mesh-Cast
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20582](https://arxiv.org/abs/2507.20582)  
 **Code**: N/A  
 **Area**: Medical Imaging
-**Keywords**: MRI brain tumor segmentation, sequential modeling, Mesh-Cast mechanism, spatiotemporal correlation, two-phase training
+**Keywords**: MRI brain tumor segmentation, sequential modeling, Mesh-Cast mechanism, spatiotemporal correlation, two-phase training  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/m-net_mri_brain_tumor_sequential_segmentation_network_via_mesh-cast/](https://en.papernotes.org/ICCV2025/medical_imaging/m-net_mri_brain_tumor_sequential_segmentation_network_via_mesh-cast/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b37d3a5ad191abe8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast-ThinkAct: Efficient Vision-Language-Action Reasoning via Verbalizable Latent Planning
 
 **Conference**: CVPR2026  
 **arXiv**: [2601.09708](https://arxiv.org/abs/2601.09708)  
 **Code**: [Project Page](https://jasper0314-huang.github.io/fast-thinkact/)  
 **Area**: Robotics  
-**Keywords**: VLA, Reasoning, latent CoT, Knowledge Distillation, Preference Learning, Robotic Manipulation
+**Keywords**: VLA, Reasoning, latent CoT, Knowledge Distillation, Preference Learning, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/](https://en.papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/)  
 
 ## TL;DR
 

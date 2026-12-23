@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 547d303478bb4cfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/mta_multimodal_task_alignment_for_bev_perception_and_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/mta_multimodal_task_alignment_for_bev_perception_and_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTA: Multimodal Task Alignment for BEV Perception and Captioning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 547d303478bb4cfe
 **Code**: None (Not provided by the authors)  
 **Area**: Autonomous Driving / Multimodal VLM / BEV Perception  
 **Keywords**: BEV Perception, 3D Dense Captioning, Multimodal Alignment, Cross-modal Prompting, Alignment at Training Time  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/mta_multimodal_task_alignment_for_bev_perception_and_captioning/](https://en.papernotes.org/CVPR2026/autonomous_driving/mta_multimodal_task_alignment_for_bev_perception_and_captioning/)  
 
 ## TL;DR
 MTA builds two alignment bridges for the "BEV 3D detection + 3D dense captioning" task pair, which were previously optimized independently. BLA supervises the BEV object queries of the Q-Former using text representations of GT captions, while DCA maps detection and captioning outputs into a shared space via learnable prompts for contrastive alignment. Both modules are active only during training, incurring zero inference overhead while improving detection mAP by 4.9% and captioning CIDEr by 9.2%.

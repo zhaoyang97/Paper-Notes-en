@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 7f0c5b091556bd54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/kazmmlu_evaluating_language_models_on_kazakh_russian_and_regional_knowledge_of_k/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/kazmmlu_evaluating_language_models_on_kazakh_russian_and_regional_knowledge_of_k/) for clean math rendering, diagrams, and cross-venue search.
+
 # KazMMLU: Evaluating Language Models on Kazakh, Russian, and Regional Knowledge of Kazakhstan
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 7f0c5b091556bd54
 - **Code**: [https://huggingface.co/datasets/MBZUAI/KazMMLU](https://huggingface.co/datasets/MBZUAI/KazMMLU)
 - **Area**: LLM NLP
 - **Keywords**: Kazakh, MMLU, Multilingual Evaluation, Low-Resource Languages, Bilingual Benchmark
+- **Web**: [https://en.papernotes.org/ACL2025/llm_nlp/kazmmlu_evaluating_language_models_on_kazakh_russian_and_regional_knowledge_of_k/](https://en.papernotes.org/ACL2025/llm_nlp/kazmmlu_evaluating_language_models_on_kazakh_russian_and_regional_knowledge_of_k/)
 
 ## TL;DR
 

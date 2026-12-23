@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc9e7bb8d78e9433
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # VarSplat: Uncertainty-aware 3D Gaussian Splatting for Robust RGB-D SLAM
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.09673](https://arxiv.org/abs/2603.09673)  
 **Code**: [Project Page](https://anhthuan1999.github.io/varsplat/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, SLAM, uncertainty modeling, RGB-D, alpha blending
+**Keywords**: 3D Gaussian Splatting, SLAM, uncertainty modeling, RGB-D, alpha blending  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/](https://en.papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/)  
 
 ## TL;DR
 

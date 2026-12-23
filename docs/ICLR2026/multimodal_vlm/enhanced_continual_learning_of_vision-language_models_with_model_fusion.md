@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfb40acb0f921c32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhanced Continual Learning of Vision-Language Models with Model Fusion
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.10705](https://arxiv.org/abs/2503.10705)  
 **Code**: [GitHub](https://github.com/zhangzicong518/ConDU)  
 **Area**: Multi-modal VLM  
-**Keywords**: Continual Learning, Model Fusion, Catastrophic Forgetting, CLIP, Zero-shot capability preservation
+**Keywords**: Continual Learning, Model Fusion, Catastrophic Forgetting, CLIP, Zero-shot capability preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/](https://en.papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/)  
 
 ## TL;DR
 This paper proposes the Continual Decoupling-Unifying (ConDU) framework, introducing model fusion into VLM continual learning for the first time. By maintaining a unified model combined with task triggers for iterative decoupling-unifying operations, it outperforms SOTA by an average of 2% on MTIL benchmarks while simultaneously enhancing zero-shot capabilities.

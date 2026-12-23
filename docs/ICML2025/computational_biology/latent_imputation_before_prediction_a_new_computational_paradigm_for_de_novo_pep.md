@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9d4e11ae2e20a9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Imputation before Prediction: A New Computational Paradigm for De Novo Peptide Sequencing
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.17524](https://arxiv.org/abs/2505.17524)  
 **Code**: [https://github.com/usr922/LIPNovo](https://github.com/usr922/LIPNovo)  
 **Area**: Bioinformatics / Proteomics  
-**Keywords**: De Novo Peptide Sequencing, Missing Fragmentation, Latent Imputation, Bipartite Matching, Mass Spectrometry
+**Keywords**: De Novo Peptide Sequencing, Missing Fragmentation, Latent Imputation, Bipartite Matching, Mass Spectrometry  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/](https://en.papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/)  
 
 ## TL;DR
 LIPNovo proposes a new paradigm of performing latent imputation before peptide prediction to address missing fragmentation information in mass spectrometry. By utilizing learnable peak queries and bipartite matching to impute latent representations of theoretical peaks, it significantly outperforms state-of-the-art models like CasaNovo across three benchmarks (improving amino acid precision by 5.6%-20%).

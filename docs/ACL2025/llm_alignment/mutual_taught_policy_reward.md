@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17172a525e407cd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/mutual_taught_policy_reward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/mutual_taught_policy_reward/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mutual-Taught for Co-adapting Policy and Reward Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.06292](https://arxiv.org/abs/2506.06292)  
 **Code**: [https://github.com/Stycoo/Mutual-Taught](https://github.com/Stycoo/Mutual-Taught)  
 **Area**: Alignment RLHF  
-**Keywords**: Reward tampering, distribution shift, EM algorithm, iterative DPO, self-training
+**Keywords**: Reward tampering, distribution shift, EM algorithm, iterative DPO, self-training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/mutual_taught_policy_reward/](https://en.papernotes.org/ACL2025/llm_alignment/mutual_taught_policy_reward/)  
 
 ## TL;DR
 Mutual-Taught proposes a self-training framework based on the EM algorithm to iteratively update both the policy model (PM) and the reward model (RM) during the preference optimization process: the E-step optimizes the PM using the current RM, while the M-step updates the RM using pseudo-preference pairs constructed from the output differences of the PM before and after the update. This resolves the reward hacking issue caused by distribution shift, achieving a 54.1% LC win rate on AlpacaEval-2 with an 8B model.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c55a2e100b1774f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/molmo_and_pixmo_open_weights_and_open_data_for_state-of-the-art_vision-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/molmo_and_pixmo_open_weights_and_open_data_for_state-of-the-art_vision-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.17146](https://arxiv.org/abs/2409.17146)  
 **Code**: [https://github.com/allenai/molmo](https://github.com/allenai/molmo)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, Open Data, Pointing Capability, Image Captioning, Multimodal Pre-training
+**Keywords**: Vision-Language Models, Open Data, Pointing Capability, Image Captioning, Multimodal Pre-training  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/molmo_and_pixmo_open_weights_and_open_data_for_state-of-the-art_vision-language_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/molmo_and_pixmo_open_weights_and_open_data_for_state-of-the-art_vision-language_/)  
 
 ## TL;DR
 

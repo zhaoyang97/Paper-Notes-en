@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 651fe8773064e4a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/sonicmoe_accelerating_moe_with_io_and_tile-aware_optimizations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/sonicmoe_accelerating_moe_with_io_and_tile-aware_optimizations/) for clean math rendering, diagrams, and cross-venue search.
+
 # SonicMoE: Accelerating MoE with IO and Tile-aware Optimizations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KzTJ1raEgB](https://openreview.net/forum?id=KzTJ1raEgB)  
 **Code**: https://github.com/Dao-AILab/sonic-moe  
 **Area**: LLM Efficiency  
-**Keywords**: MoE Training Acceleration, GPU Operators, Activation Memory, Grouped GEMM, Tile Quantization
+**Keywords**: MoE Training Acceleration, GPU Operators, Activation Memory, Grouped GEMM, Tile Quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/sonicmoe_accelerating_moe_with_io_and_tile-aware_optimizations/](https://en.papernotes.org/ICLR2026/llm_efficiency/sonicmoe_accelerating_moe_with_io_and_tile-aware_optimizations/)  
 
 ## TL;DR
 Addressing the increasing memory-bound issues of "fine-grained + high-sparsity" MoE on modern hardware, SonicMoE employs three strategies: rewriting the backward computational graph to minimize activation buffering, utilizing fused kernels that overlap IO with computation, and implementing token rounding routing that aligns tokens per expert with hardware tiles. On Hopper, it increases operator throughput for 7B fine-grained MoE by 1.86× and reduces activation memory by 45% compared to ScatterMoE, while providing an additional 1.16× speedup under high sparsity.

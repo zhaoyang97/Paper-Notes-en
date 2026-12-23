@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13ac3da6b7fc3592
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/perceiving_the_near_reasoning_the_distant_coherent_long-horizon_trajectory_predi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/perceiving_the_near_reasoning_the_distant_coherent_long-horizon_trajectory_predi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perceiving the Near, Reasoning the Distant: Coherent Long-Horizon Trajectory Prediction for Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long_Horizon_Trajectory_Prediction_CVPR_2026_paper.html)  
 **Code**: https://github.com/HuaHu-yizhou/NDPNet.git  
 **Area**: Autonomous Driving / Trajectory Prediction  
-**Keywords**: Long-horizon Trajectory Prediction, Two-stage Decoding, Kinematic Consistency, Multi-modal Prediction, Waymo/Argoverse
+**Keywords**: Long-horizon Trajectory Prediction, Two-stage Decoding, Kinematic Consistency, Multi-modal Prediction, Waymo/Argoverse  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/perceiving_the_near_reasoning_the_distant_coherent_long-horizon_trajectory_predi/](https://en.papernotes.org/CVPR2026/autonomous_driving/perceiving_the_near_reasoning_the_distant_coherent_long-horizon_trajectory_predi/)  
 
 ## TL;DR
 NDPNet decouples long-horizon trajectory prediction into two specialized decoding paths: "inertia-based near" and "semantic-based distant." These paths are smoothly connected via a temporal bridge module, further enhanced by a Motion-Aware Consistency (MAC) loss that incorporates kinematic priors into training targets. It achieves SOTA on Argoverse 2 and WOMD, marking the first time minFDE6 has been reduced below 1.75 for 8-second predictions.

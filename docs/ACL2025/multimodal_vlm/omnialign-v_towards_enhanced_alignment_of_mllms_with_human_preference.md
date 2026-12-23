@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: a64b9795e5452587
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/omnialign-v_towards_enhanced_alignment_of_mllms_with_human_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/omnialign-v_towards_enhanced_alignment_of_mllms_with_human_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniAlign-V: Towards Enhanced Alignment of MLLMs with Human Preference
 
 **Conference**: ACL 2025  
 **Code**: [https://github.com/PhoenixZ810/OmniAlign-V](https://github.com/PhoenixZ810/OmniAlign-V)  
 **Area**: Multimodal VLM  
 **Keywords**: MLLM alignment, human preference, instruction tuning, DPO, multi-modal dataset, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/omnialign-v_towards_enhanced_alignment_of_mllms_with_human_preference/](https://en.papernotes.org/ACL2025/multimodal_vlm/omnialign-v_towards_enhanced_alignment_of_mllms_with_human_preference/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9677daf8fdf52a3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/why_prompt_design_matters_and_works_a_complexity_analysis_of_prompt_search_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/why_prompt_design_matters_and_works_a_complexity_analysis_of_prompt_search_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Prompt Design Matters and Works: A Complexity Analysis of Prompt Search Space in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.10084](https://arxiv.org/abs/2503.10084)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Prompt Engineering, Theoretical Analysis, Search Space Complexity, Chain-of-Thought Reasoning, Transformer
+**Keywords**: Prompt Engineering, Theoretical Analysis, Search Space Complexity, Chain-of-Thought Reasoning, Transformer  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/why_prompt_design_matters_and_works_a_complexity_analysis_of_prompt_search_space/](https://en.papernotes.org/ACL2025/llm_nlp/why_prompt_design_matters_and_works_a_complexity_analysis_of_prompt_search_space/)  
 
 ## TL;DR
 

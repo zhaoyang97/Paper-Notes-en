@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0347ba78150a5db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAME: Sparse and Anchored Model Editing for Heterogeneous Incremental Learning under Limited Data
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_SAME_Sparse_and_Anchored_Model_Editing_for_Heterogeneous_Incremental_Learning_CVPR_2026_paper.html)  
 **Code**: The original text mentions a Project Page, but no explicit repository is provided ⚠️  
 **Area**: LLM (Other)  
-**Keywords**: Model Editing, Heterogeneous Incremental Learning, Vision-Language Models, Few-shot, Dual-Anchor Constraints
+**Keywords**: Model Editing, Heterogeneous Incremental Learning, Vision-Language Models, Few-shot, Dual-Anchor Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/](https://en.papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/)  
 
 ## TL;DR
 This work adapts the "locate-then-edit FFN key-value pairs" paradigm from Large Language Models (LLMs) to Vision-Language Models (VLMs) like CLIP. Under a newly proposed "Heterogeneous Incremental Learning (HIL)" setting—characterized by no task identities, cross-domain shifts, and few-shot data—the authors propose sparse fine-tuning, dual-anchor constraints, and closed-form solutions to directly "write" new task knowledge into the FFN output projection matrices. The method requires no additional parameters, achieves 6.8% higher average accuracy than existing continual learning methods, and retains 95.8% of oracle performance.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd11eb9bd4e0b18a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Different from the Past? Spatio-Temporal Time Series Forecasting with Self-Supervised Deviation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04908](https://arxiv.org/abs/2510.04908)  
 **Code**: [GitHub](https://github.com/Jimmy-7664/ST-SSDL)  
 **Area**: Autonomous Driving
-**Keywords**: spatio-temporal forecasting, self-supervised learning, deviation modeling, prototype learning, contrastive learning
+**Keywords**: spatio-temporal forecasting, self-supervised learning, deviation modeling, prototype learning, contrastive learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/)  
 
 ## TL;DR
 

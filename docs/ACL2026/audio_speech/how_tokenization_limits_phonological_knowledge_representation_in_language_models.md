@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f797f080e616b03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/how_tokenization_limits_phonological_knowledge_representation_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/how_tokenization_limits_phonological_knowledge_representation_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Tokenization Limits Phonological Knowledge Representation in Language Models and How to Improve Them
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17105](https://arxiv.org/abs/2604.17105)  
 **Code**: https://github.com/liaodisen/Tokenization-Phonology (Available)  
 **Area**: Audio & Speech / Tokenization / Representation Probing  
-**Keywords**: subword tokenization, phonological knowledge, STAD, IPA fine-tuning, cognates
+**Keywords**: subword tokenization, phonological knowledge, STAD, IPA fine-tuning, cognates  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/how_tokenization_limits_phonological_knowledge_representation_in_language_models/](https://en.papernotes.org/ACL2026/audio_speech/how_tokenization_limits_phonological_knowledge_representation_in_language_models/)  
 
 ## TL;DR
 This paper employs three phonology probing tasks (rhyme / G2P / syllable count) to demonstrate that BPE-style subword tokenization is both "too coarse" to capture local phonology and "misaligned" in its boundaries to capture prosodic structures. The authors propose the STAD metric and a lightweight IPA-augmented fine-tuning method, enabling Llama3.1-8B to achieve comprehensive improvements across all three tasks while experiencing only a 1.1% and 0.9% drop in GSM8K and MMLU performance, respectively.

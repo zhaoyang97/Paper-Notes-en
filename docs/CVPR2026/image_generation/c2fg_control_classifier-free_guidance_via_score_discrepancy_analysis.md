@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0cd33a578b27f022
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # C$^2$FG: Control Classifier-Free Guidance via Score Discrepancy Analysis
 
 **Conference**: CVPR2026  
@@ -22,6 +25,7 @@ content_hash: 0cd33a578b27f022
 **Code**: TBD  
 **Area**: Image Generation  
 **Keywords**: Classifier-Free Guidance, Diffusion Models, score discrepancy, time-varying guidance weight, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/](https://en.papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/)  
 
 ## TL;DR
 This paper utilizes a rigorous upper bound on score discrepancy to prove that "conditional and unconditional distributions converge at an exponential rate during forward diffusion." Based on this, the fixed guidance weight $\omega$ in CFG is replaced with an exponentially decaying time-varying control function $\omega(t)$. This training-free, plug-and-play method further improves FID/IS to SOTA levels across various frameworks including DiT, SiT, Stable Diffusion, and EDM2.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0df88fba396e0d62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/gasp_gaussian_avatars_with_synthetic_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/gasp_gaussian_avatars_with_synthetic_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # GASP: Gaussian Avatars with Synthetic Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07739](https://arxiv.org/abs/2412.07739)  
 **Code**: [https://microsoft.github.io/GASP/](https://microsoft.github.io/GASP/) (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: Gaussian Avatars, Synthetic Data Priors, Monocular Reconstruction, 360-degree Rendering, Real-time Animation
+**Keywords**: Gaussian Avatars, Synthetic Data Priors, Monocular Reconstruction, 360-degree Rendering, Real-time Animation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/gasp_gaussian_avatars_with_synthetic_priors/](https://en.papernotes.org/CVPR2025/human_understanding/gasp_gaussian_avatars_with_synthetic_priors/)  
 
 ## TL;DR
 This paper proposes GASP, which utilizes synthetic data to train a generative prior model (auto-decoder) for Gaussian Avatars. It bridges the synthetic-to-real domain gap through a three-stage fitting process and learned per-Gaussian semantic feature correlations, enabling the creation of high-quality, real-time animatable avatars (at 70 fps) supporting 360° rendering from only a single image or a short video.

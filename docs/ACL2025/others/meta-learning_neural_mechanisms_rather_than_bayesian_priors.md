@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cf4dfb419a402649
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/meta-learning_neural_mechanisms_rather_than_bayesian_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/meta-learning_neural_mechanisms_rather_than_bayesian_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Learning Neural Mechanisms rather than Bayesian Priors
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.16048](https://arxiv.org/abs/2503.16048)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Meta-learning, MAML, Formal languages, Neural mechanisms, Chomsky hierarchy
+**Keywords**: Meta-learning, MAML, Formal languages, Neural mechanisms, Chomsky hierarchy  
+**Web**: [https://en.papernotes.org/ACL2025/others/meta-learning_neural_mechanisms_rather_than_bayesian_priors/](https://en.papernotes.org/ACL2025/others/meta-learning_neural_mechanisms_rather_than_bayesian_priors/)  
 
 ## TL;DR
 

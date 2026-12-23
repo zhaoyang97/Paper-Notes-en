@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4590d66e280923ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Illuminating Visual Identity in Universal Multimodal Embeddings
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Illuminating_Visual_Identity_in_Universal_Multimodal_Embeddings_CVPR_2026_paper.html)  
 **Code**: The paper claims data / models / code will be open-sourced (URL not provided)  
 **Area**: Multimodal VLM  
-**Keywords**: Universal Multimodal Embeddings, Visual Identity Discrimination, Contrastive Learning, Identity-aware Sampling, Benchmark Construction
+**Keywords**: Universal Multimodal Embeddings, Visual Identity Discrimination, Contrastive Learning, Identity-aware Sampling, Benchmark Construction  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/](https://en.papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/)  
 
 ## TL;DR
 Addressing the "visual identity discrimination" capability long overlooked by Universal Multimodal Embeddings (UME), this paper formalizes it into 4 meta-tasks, constructs the MVEB benchmark with 522K samples, and introduces a simple framework of "identity-aware sampling + unified contrastive loss." This allows a 7B model to achieve an average score of 78.8 on identity benchmarks (significantly outperforming existing UMEs) while maintaining universal retrieval performance.

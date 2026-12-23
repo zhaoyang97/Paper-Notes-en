@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 594e02402b5d2229
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/) for clean math rendering, diagrams, and cross-venue search.
+
 # Late-to-Early Training: Enabling LLMs to Learn Late-Stage Knowledge Earlier for Faster and Better Training
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 594e02402b5d2229
 **Code**: To be confirmed  
 **Area**: LLM Pre-training / Training Acceleration  
 **Keywords**: Pre-training acceleration, representation alignment, knowledge distillation, model growth, convergence acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/](https://en.papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/)  
 
 ## TL;DR
 LET uses the **final-layer representations** of a significantly smaller (up to 10×) open-source pre-trained model to align with the **early-layer representations of the target large model during early training steps**. This allows the large model to "prematurely" acquire knowledge that would otherwise only form in later stages, achieving approximately 1.6× acceleration and nearly a 5% improvement in downstream accuracy on 1.4B/7B scales.

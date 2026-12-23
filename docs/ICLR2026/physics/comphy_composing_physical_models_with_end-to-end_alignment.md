@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c42480e5f5971a55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComPhy: Composing Physical Models with end-to-end Alignment
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c42480e5f5971a55
 **Code**: [https://github.com/AlexThirty/ComPhy](https://github.com/AlexThirty/ComPhy)  
 **Area**: AI for Science / Physical Modeling / PDE Solving  
 **Keywords**: PDE systems, Physics-Informed Neural Networks, Neural Conservation Laws, Modularity, Alignment Loss, Knowledge Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/](https://en.papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/)  
 
 ## TL;DR
 ComPhy decomposes "system-level PDE solving" into "one dedicated module per equation," and links modules sharing physical variables via an end-to-end alignment loss based on derivatives (Jacobian). This transforms the ill-conditioned optimization of single models with multiple losses into a collaborative optimization of simple sub-problems, consistently outperforming PINNs and NCLs on various real physical systems with 2, 3, or 5 equations.

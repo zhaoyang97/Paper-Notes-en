@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfaf6d6a5cad24f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyLift: Scaling Motion Reconstruction from Internet Videos via 2D Diffusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.17818](https://arxiv.org/abs/2604.17818)  
 **Code**: Project page contains video results (no explicit repo link provided in the paper)  
 **Area**: Human Understanding  
-**Keywords**: Motion Reconstruction, Human-Object Interaction (HOI), 2D Diffusion Prior, Dynamic Camera, Multi-view Synthesis
+**Keywords**: Motion Reconstruction, Human-Object Interaction (HOI), 2D Diffusion Prior, Dynamic Camera, Multi-view Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/](https://en.papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/)  
 
 ## TL;DR
 AnyLift introduces a two-stage framework—synthesizing multi-view 2D motion data followed by training a camera-conditioned multi-view 2D diffusion model—to lift 2D keypoints from monocular dynamic-camera internet videos into 3D human motion and Human-Object Interaction (HOI) in world coordinates. Without any 3D supervision, it reconstructs rare actions (e.g., gymnastics, martial arts) seldom found in MoCap datasets.

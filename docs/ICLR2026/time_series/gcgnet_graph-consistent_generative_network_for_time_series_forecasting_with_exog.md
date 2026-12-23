@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 634f44e96ffb128a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/gcgnet_graph-consistent_generative_network_for_time_series_forecasting_with_exog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/gcgnet_graph-consistent_generative_network_for_time_series_forecasting_with_exog/) for clean math rendering, diagrams, and cross-venue search.
+
 # GCGNet: Graph-Consistent Generative Network for Time Series Forecasting with Exogenous Variables
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 634f44e96ffb128a
 **Paper**: OpenReview  
 **Code**: https://github.com/decisionintelligence/GCGNet  
 **Area**: Time Series Forecasting  
-**Keywords**: Exogenous variable forecasting, graph consistency, generative time series, Graph VAE, robust forecasting
+**Keywords**: Exogenous variable forecasting, graph consistency, generative time series, Graph VAE, robust forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/gcgnet_graph-consistent_generative_network_for_time_series_forecasting_with_exog/](https://en.papernotes.org/ICLR2026/time_series/gcgnet_graph-consistent_generative_network_for_time_series_forecasting_with_exog/)  
 
 ## TL;DR
 GCGNet addresses time series forecasting with exogenous variables by converting both generated and ground-truth complete sequences into patch-level graph structures. It constrains the generator with graph consistency and refines predictions using sparse graph convolutions. It achieves top performance across most metrics on 12 real-world datasets and maintains strong robustness when future exogenous variables are missing or masked.

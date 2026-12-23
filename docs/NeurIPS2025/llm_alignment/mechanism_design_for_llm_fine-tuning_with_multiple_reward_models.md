@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: daef81970e0a105b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanism Design for LLM Fine-tuning with Multiple Reward Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2405.16276](https://arxiv.org/abs/2405.16276)  
 **Code**: None  
 **Area**: Alignment RLHF / Mechanism Design
-**Keywords**: mechanism design, RLHF, preference aggregation, VCG payment, incentive compatibility
+**Keywords**: mechanism design, RLHF, preference aggregation, VCG payment, incentive compatibility  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/](https://en.papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/)  
 
 ## TL;DR
 This paper formulates multi-party preference aggregation in RLHF fine-tuning as a mechanism design problem. It proves that under social-welfare-maximizing training rules, participants have incentives to misreport their preferences, and achieves dominant-strategy incentive compatibility (DSIC) via an extended VCG payment mechanism that ensures truthful reporting.

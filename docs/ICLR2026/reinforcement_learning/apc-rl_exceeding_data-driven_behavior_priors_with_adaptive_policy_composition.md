@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8fe104552fa373df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # APC-RL: Exceeding Data-Driven Behavior Priors with Adaptive Policy Composition
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8fe104552fa373df
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Imitation Learning / Demonstration Data  
 **Keywords**: Demonstration data, behavior prior, Normalizing Flow, hierarchical reinforcement learning, policy composition, demonstration misalignment  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/](https://en.papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/)  
 
 ## TL;DR
 APC employs a "learning-free arbitrator selector" to adaptively switch between multiple Normalizing Flow data priors and a prior-free actor. This approach accelerates learning when demonstrations are aligned and bypasses priors when they are suboptimal or misaligned, thereby "exceeding" the performance upper bound of the demonstration data itself.

@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: 396d3ea716143d31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems
 
 **Conference**: AAAI2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.09804](https://arxiv.org/abs/2612.09804)  
 **Area**: LLM Agent  
 **Keywords**: multi-agent systems, fact verification, verification-target drift, evidence certificates, adaptive routing  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/](https://en.papernotes.org/AAAI2027/llm_agent/freeze_the_claim_adapt_the_evidence_workflow_fine-grained_fact_verification_with/)  
 
 ## TL;DR
 

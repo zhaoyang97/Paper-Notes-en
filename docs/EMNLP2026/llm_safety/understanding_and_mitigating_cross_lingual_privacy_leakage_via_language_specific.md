@@ -19,12 +19,16 @@ date: 2026-11-09
 content_hash: 7d64f3ba7d7fa1c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Mitigating Cross-lingual Privacy Leakage via Language-specific and Universal Privacy Neurons
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.560/)  
 **Area**: LLM Safety  
 **Keywords**: Cross-lingual Privacy Leakage, Privacy Neurons, Mechanistic Interpretability, Personally Identifiable Information (PII), Neuron Intervention  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/](https://en.papernotes.org/EMNLP2026/llm_safety/understanding_and_mitigating_cross_lingual_privacy_leakage_via_language_specific/)  
 
 ## TL;DR
 This paper demonstrates that LLMs fine-tuned on monolingual datasets leak sensitive personally identifiable information (PII) when queried in other languages due to shared middle-layer representations and language-specific late layers, and introduces Multilingual Privacy Neuron Control (MPNC) to decouple and deactivate both universal and language-specific privacy neurons, reducing cross-lingual leakage risk by 23.3%–31.6% with minimal utility overhead.

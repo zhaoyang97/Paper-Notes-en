@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c72764fcb235aca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/) for clean math rendering, diagrams, and cross-venue search.
+
 # PECCAVI: Overcoming the Brittleness of AI Image Watermarking Under Visual Paraphrasing Attacks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dixit_PECCVAI_Overcoming_the_Brittleness_of_AI_Image_Watermarking_Under_Visual_CVPR_2026_paper.html)  
 **Code**: Yes (declared open-source in original paper footnote)  
 **Area**: Safety  
-**Keywords**: AI Image Watermarking, Visual Paraphrasing Attack, Frequency Domain Watermarking, Robustness, Generative Content Provenance
+**Keywords**: AI Image Watermarking, Visual Paraphrasing Attack, Frequency Domain Watermarking, Robustness, Generative Content Provenance  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/](https://en.papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/)  
 
 ## TL;DR
 This paper first proposes a "Visual Paraphrasing Attack" (VPA) that can easily remove existing AI image watermarks (by captioning the image and then using a diffusion model to redraw it based on the text, creating a semantically identical but watermark-free image). It then designs PECCAVI, which embeds multi-channel watermarks into the frequency domain of "Non-Melting Points" (NMP)—saliency regions that remain stable after paraphrasing—significantly improving survival rates against paraphrasing attacks while maintaining PSNR > 30dB.

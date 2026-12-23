@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a05bac1319affd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/overlock_an_overview-first-look-closely-next_convnet_with_context-mixing_dynamic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/overlock_an_overview-first-look-closely-next_convnet_with_context-mixing_dynamic/) for clean math rendering, diagrams, and cross-venue search.
+
 # OverLoCK: An Overview-first-Look-Closely-next ConvNet with Context-Mixing Dynamic Kernels
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20087](https://arxiv.org/abs/2502.20087)  
 **Code**: [https://bit.ly/OverLoCK](https://bit.ly/OverLoCK)  
 **Area**: Segmentation/Vision Backbone  
-**Keywords**: Convolutional Neural Networks, Top-Down Attention, Dynamic Convolution, Long-Range Dependencies, Backbone
+**Keywords**: Convolutional Neural Networks, Top-Down Attention, Dynamic Convolution, Long-Range Dependencies, Backbone  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/overlock_an_overview-first-look-closely-next_convnet_with_context-mixing_dynamic/](https://en.papernotes.org/CVPR2025/segmentation/overlock_an_overview-first-look-closely-next_convnet_with_context-mixing_dynamic/)  
 
 ## TL;DR
 

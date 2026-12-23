@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54f3d5b7449419d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Token, Two Fates: A Unified Framework via Vision Token Manipulation Against MLLMs Hallucination
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fa_One_Token_Two_Fates_A_Unified_Framework_via_Vision_Token_CVPR_2026_paper.html)  
 **Code**: https://github.com/Fazhan-cs/OTT  
 **Area**: Multimodal VLM / MLLM Hallucination Mitigation  
-**Keywords**: MLLM Hallucination, Training-free, Vision Token Manipulation, Latent Space Calibration, Contrastive Decoding
+**Keywords**: MLLM Hallucination, Training-free, Vision Token Manipulation, Latent Space Calibration, Contrastive Decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/](https://en.papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/)  
 
 ## TL;DR
 This paper redefines MLLM object hallucination as a "vision-language imbalance" problem and proposes a training-free framework that **manipulates vision tokens solely in the intermediate representation layer**. It enhances visual signals using vision tokens from augmented images (SVC) while constructing negative samples in the latent space using pruned vision tokens to purify internal model bias (CRC). On LLaVA-1.5, it improves the average absolute accuracy of POPE by approximately 2%, with only a 1.06× latency overhead during inference.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eeec6f081d476cac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Assignment-Driven Hash Learning in a Hyper-Semantic Space for On-the-Fly Category Discovery
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: eeec6f081d476cac
 **Code**: The paper claims to be open source (marked as Code on the CVF page, though no specific repository link is provided; ⚠️ refer to the original text)  
 **Area**: Self-Supervised / Representation Learning (On-the-fly Category Discovery + Hashing)  
 **Keywords**: On-the-fly Category Discovery, Hash Learning, Soft Prototype Assignment, Hyper-Semantic Space, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/](https://en.papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/)  
 
 ## TL;DR
 To address the critical issues of "feature-to-hash cascade degradation" and "known-class monopoly in the representation space" in On-the-fly Category Discovery (OCD), this paper constructs a hyper-semantic space comprising "derived subspaces" and "calibrated subspaces" to simultaneously characterize intra-class diversity and reserve space for new categories. Assignment-driven hash learning, featuring "soft prototype assignment + binary hash regularization," is then performed within this space. As a plug-and-play module for SMILE/PHE, it achieves an average All accuracy improvement of approximately 12.78% on six fine-grained datasets (based on SMILE).

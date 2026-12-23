@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e5d461667b2532e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring What Matters Beyond Text: Evaluating Multimodal Summaries by Quality, Alignment, and Diversity (MM-Eval)
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.11693](https://arxiv.org/abs/2605.11693)  
 **Code**: https://github.com/abidmeeraj/MM-Eval  
 **Area**: Multimodal Evaluation / Summarization / Explainable Evaluation  
-**Keywords**: Multimodal Summarization, Evaluation Framework, OpenFActScore, MLLM-as-Judge, Truncated CLIP Entropy
+**Keywords**: Multimodal Summarization, Evaluation Framework, OpenFActScore, MLLM-as-Judge, Truncated CLIP Entropy  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/](https://en.papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/)  
 
 ## TL;DR
 Proposed the MM-Eval evaluation framework for the "Multimodal Summarization with Multimodal Output (MSMO)" task. It aggregates three sub-scores—text quality (OpenFActScore + G-Eval), cross-modal alignment (MLLM-as-Judge), and visual diversity (Truncated CLIP Entropy)—into a single score using weights learned via Ridge regression. On the mLLM-EVAL news benchmark, it improves the Kendall $\tau$ relative to human preferences from the 0.041 of an equal-weight baseline to 0.374.

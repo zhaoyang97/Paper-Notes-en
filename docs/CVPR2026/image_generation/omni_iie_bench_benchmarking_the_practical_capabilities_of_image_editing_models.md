@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b633174fc1179995
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni IIE Bench: Benchmarking the Practical Capabilities of Image Editing Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Omni_IIE_Bench_Benchmarking_the_Practical_Capabilities_of_Image_Editing_CVPR_2026_paper.html)  
 **Code**: https://github.com/Young-2000/OmniIIEBench  
 **Area**: Image Generation / Instruction-based Image Editing / Evaluation Benchmarks  
-**Keywords**: Image Editing, Diagnostic Benchmark, Semantic Scale, Multi-turn Editing, Decoupled Evaluation
+**Keywords**: Image Editing, Diagnostic Benchmark, Semantic Scale, Multi-turn Editing, Decoupled Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/](https://en.papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/)  
 
 ## TL;DR
 Omni IIE Bench is a high-quality human-annotated benchmark **specifically designed to diagnose the "consistency of instruction-based image editing models across semantic scales."** Using a dual-track design consisting of "single-turn consistency + multi-turn coordination (up to 16 turns)," 2856 samples were constructed from 12 data sources through a three-stage process (auto-generation → auto-masking → multi-pass rigorous human review). A decoupled evaluation framework (global quality + foreground/background fidelity + instruction compliance) was proposed, quantifying for the first time a universal failure mode: almost all mainstream editing models suffer significant performance degradation when switching from low to high semantic scales, which further collapses in multi-turn scenarios due to error accumulation.

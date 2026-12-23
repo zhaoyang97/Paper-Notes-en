@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 72ddb9bd0384d7b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/shap_meets_tensor_networks_provably_tractable_explanations_with_parallelism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/shap_meets_tensor_networks_provably_tractable_explanations_with_parallelism/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHAP Meets Tensor Networks: Provably Tractable Explanations with Parallelism
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21599](https://arxiv.org/abs/2510.21599)  
 **Code**: To be confirmed  
 **Area**: Audio & Speech
-**Keywords**: SHAP, Tensor Networks, Tensor Train, Explainability, Parallel Computation, Binarized Neural Networks, Parameterized Complexity
+**Keywords**: SHAP, Tensor Networks, Tensor Train, Explainability, Parallel Computation, Binarized Neural Networks, Parameterized Complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/shap_meets_tensor_networks_provably_tractable_explanations_with_parallelism/](https://en.papernotes.org/NeurIPS2025/audio_speech/shap_meets_tensor_networks_provably_tractable_explanations_with_parallelism/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64ccb51059f0ce4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/power_lines_scaling_laws_for_weight_decay_and_batch_size_in_llm_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/power_lines_scaling_laws_for_weight_decay_and_batch_size_in_llm_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13738](https://arxiv.org/abs/2505.13738)  
 **Code**: To be confirmed  
 **Area**: LLM Pre-training
-**Keywords**: scaling laws, weight decay, batch size, LLM pre-training, AdamW
+**Keywords**: scaling laws, weight decay, batch size, LLM pre-training, AdamW  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/power_lines_scaling_laws_for_weight_decay_and_batch_size_in_llm_pre-training/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/power_lines_scaling_laws_for_weight_decay_and_batch_size_in_llm_pre-training/)  
 
 ## TL;DR
 

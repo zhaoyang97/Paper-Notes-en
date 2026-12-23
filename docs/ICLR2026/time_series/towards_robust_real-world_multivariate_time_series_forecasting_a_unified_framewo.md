@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c73acc1d0ef639cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust Real-World Multivariate Time Series Forecasting: A Unified Framework
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.08660](https://arxiv.org/abs/2506.08660)  
 **Code**: Available  
 **Area**: Time Series / Robust Forecasting  
-**Keywords**: multivariate time series, asynchronous sampling, block-wise missingness, channel dependency, ChannelTokenFormer
+**Keywords**: multivariate time series, asynchronous sampling, block-wise missingness, channel dependency, ChannelTokenFormer  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/](https://en.papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/)  
 
 ## TL;DR
 

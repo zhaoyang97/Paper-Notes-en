@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 544f37af4988ec81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: Your Diffusion Model is Secretly an Instance Edge Detector
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2503.07982](https://arxiv.org/abs/2503.07982)  
 **Code**: [Project Page](https://shjo-april.github.io/TRACE)  
 **Area**: Instance Segmentation / Panoptic Segmentation  
-**Keywords**: Diffusion Models, Instance Edges, Self-Attention, IEP, Unsupervised Segmentation
+**Keywords**: Diffusion Models, Instance Edges, Self-Attention, IEP, Unsupervised Segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/](https://en.papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/)  
 
 ## TL;DR
 

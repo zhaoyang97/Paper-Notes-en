@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6d0cb6e542d25941
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaze Target Estimation Anywhere with Concepts
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6d0cb6e542d25941
 **Code**: https://github.com/IrohXu/GazeAnywhere (Available)  
 **Area**: Human Understanding / Gaze Target Estimation  
 **Keywords**: Gaze Target Estimation, Promptable Perception, Concept-driven, End-to-end, Visual Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/](https://en.papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/)  
 
 ## TL;DR
 This paper introduces "Promptable Gaze Estimation (PGE)," a new task where a specific individual in a scene is designated via natural language or a coordinate, and the model directly produces a heatmap of their gaze location end-to-end. The authors provide the Gaze-Co dataset with 120K concept annotations and the first PGE model, GazeAnywhere, achieving SOTA across multiple benchmarks.

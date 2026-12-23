@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 97bfe6b94af17891
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Adversarial Patch Defenses on Object Detectors: Unified Evaluation, Large-Scale Dataset, and New Insights
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00649](https://arxiv.org/abs/2508.00649)  
 **Code**: [https://github.com/Gandolfczjh/APDE](https://github.com/Gandolfczjh/APDE)  
 **Area**: Adversarial Robustness / Object Detection
-**Keywords**: Adversarial Patch Defense, Object Detection, Benchmark Evaluation, Large-Scale Dataset, Adaptive Attack
+**Keywords**: Adversarial Patch Defense, Object Detection, Benchmark Evaluation, Large-Scale Dataset, Adaptive Attack  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/](https://en.papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/)  
 
 ## TL;DR
 

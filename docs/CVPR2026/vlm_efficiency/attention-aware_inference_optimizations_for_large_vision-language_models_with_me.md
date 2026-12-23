@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e95edba227f42bcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention-aware Inference Optimizations for Large Vision-Language Models with Memory-efficient Decoding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e95edba227f42bcf
 **Code**: To be confirmed  
 **Area**: Model Compression  
 **Keywords**: KV cache compression, low-rank decomposition, vision tokens, inference acceleration, vision-language models  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/](https://en.papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/)  
 
 ## TL;DR
 AttentionPack leverages the inherent low-rank observation of LVLM KV caches (especially vision tokens). It compresses the cache along the hidden dimension using SVD via "multi-head concatenation + modality separation" and employs an "attention-aware partial decompression" strategy based on cumulative attention scores to select ranks on-demand. Without significant performance loss, it reduces memory consumption to 1/5–1/8 of the original, supporting larger batches/longer contexts and achieving up to a 74% increase in decoding throughput.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d263fa8a003be264
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/gs-clip_zero-shot_3d_anomaly_detection_by_geometry-aware_prompt_and_synergistic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/gs-clip_zero-shot_3d_anomaly_detection_by_geometry-aware_prompt_and_synergistic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GS-CLIP: Zero-shot 3D Anomaly Detection by Geometry-Aware Prompt and Synergistic View Representation Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19206](https://arxiv.org/abs/2602.19206)  
 **Code**: [GitHub](https://github.com/zhushengxinyue/GS-CLIP)  
 **Area**: Object Detection  
-**Keywords**: Zero-shot 3D Anomaly Detection, CLIP, Geometry-Aware Prompt, Multi-view Fusion, Point Cloud
+**Keywords**: Zero-shot 3D Anomaly Detection, CLIP, Geometry-Aware Prompt, Multi-view Fusion, Point Cloud  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/gs-clip_zero-shot_3d_anomaly_detection_by_geometry-aware_prompt_and_synergistic_/](https://en.papernotes.org/CVPR2026/object_detection/gs-clip_zero-shot_3d_anomaly_detection_by_geometry-aware_prompt_and_synergistic_/)  
 
 ## TL;DR
 

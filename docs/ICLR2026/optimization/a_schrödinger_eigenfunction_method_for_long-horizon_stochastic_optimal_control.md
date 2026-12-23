@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3075ebbbf421e046
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Schrödinger Eigenfunction Method for Long-Horizon Stochastic Optimal Control
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lcEw5NcSij](https://openreview.net/forum?id=lcEw5NcSij)  
 **Code**: TBD  
 **Area**: Optimization / Stochastic Optimal Control / Spectral Methods  
-**Keywords**: Stochastic Optimal Control, HJB Equation, Schrödinger Operator, Eigenfunction Learning, Long-Horizon Planning
+**Keywords**: Stochastic Optimal Control, HJB Equation, Schrödinger Operator, Eigenfunction Learning, Long-Horizon Planning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/](https://en.papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/)  
 
 ## TL;DR
 For a class of stochastic optimal control (SOC) problems where the "uncontrolled drift is the gradient of a potential function," this paper proves that the linearized HJB operator is unitarily equivalent to a Schrödinger operator with a purely discrete spectrum. Consequently, long-horizon optimal control can be directly determined by the **principal eigenfunction** of this operator (with correction terms decaying exponentially over the time horizon). Based on this, closed-form solutions for symmetric LQR are provided, and a relative eigenfunction loss is proposed to eliminate "implicit reweighting" bias, reducing the memory/time complexity of long-horizon SOC from $O(Td)$ to $O(d)$ while improving control accuracy by approximately one order of magnitude.

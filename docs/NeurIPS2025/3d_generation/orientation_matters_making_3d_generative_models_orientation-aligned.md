@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09bb1a1d07f412a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/orientation_matters_making_3d_generative_models_orientation-aligned/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/orientation_matters_making_3d_generative_models_orientation-aligned/) for clean math rendering, diagrams, and cross-venue search.
+
 # Orientation Matters: Making 3D Generative Models Orientation-Aligned
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08640](https://arxiv.org/abs/2506.08640)  
 **Code**: [Project Page](https://xdimlab.github.io/Orientation_Matters)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D generation, orientation alignment, dataset construction, Objaverse, pose estimation
+**Keywords**: 3D generation, orientation alignment, dataset construction, Objaverse, pose estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/orientation_matters_making_3d_generative_models_orientation-aligned/](https://en.papernotes.org/NeurIPS2025/3d_generation/orientation_matters_making_3d_generative_models_orientation-aligned/)  
 
 ## TL;DR
 

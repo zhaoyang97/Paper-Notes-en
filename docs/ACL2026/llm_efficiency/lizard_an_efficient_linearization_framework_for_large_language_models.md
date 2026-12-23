@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23d44d5c77d6eee3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lizard: An Efficient Linearization Framework for Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2507.09025](https://arxiv.org/abs/2507.09025)  
 **Code**: TBD (Adobe Research × University of Oregon)  
 **Area**: LLM Efficiency / Linear Attention / Model Compression  
-**Keywords**: Linearization, Gated Linear Attention, Long-context Extrapolation, Teacher-student, Tensor Core
+**Keywords**: Linearization, Gated Linear Attention, Long-context Extrapolation, Teacher-student, Tensor Core  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/](https://en.papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/)  
 
 ## TL;DR
 Lizard replaces the softmax attention of pretrained Transformers with a hybrid subquadratic attention module (Gated Linear Attention for global compression + Anchor Window Attention for local precision + learnable gates replacing RoPE). Using only 0.04B tokens for distillation, it outperforms existing linearization methods by 9.4–24.5 points on 5-shot MMLU and achieves a 32% throughput increase via a tensor-core-friendly training algorithm.

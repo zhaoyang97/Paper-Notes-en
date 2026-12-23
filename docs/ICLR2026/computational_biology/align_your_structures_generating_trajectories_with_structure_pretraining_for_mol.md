@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c15c0c22b307f0f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align Your Structures: Generating Trajectories with Structure Pretraining for Molecular Dynamics
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OKQYMeWlGa](https://openreview.net/forum?id=OKQYMeWlGa)  
 **Code**: https://github.com/ani11452/Align_Your_Structures  
 **Area**: Computational Biology / Molecular Dynamics  
-**Keywords**: Molecular Dynamics Generation, Structure Pretraining, Equivariant Diffusion Model, Temporal Interpolator, Conformation Generation
+**Keywords**: Molecular Dynamics Generation, Structure Pretraining, Equivariant Diffusion Model, Temporal Interpolator, Conformation Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/](https://en.papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/)  
 
 ## TL;DR
 This paper proposes EGINTERPOLATOR: it first trains an equivariant diffusion structure model on large-scale static molecular conformation data, and then learns inter-frame correlations on a small amount of MD trajectories using a temporal interpolator, generating trajectories for small molecules, drug molecules, tetrapeptides, and protein monomers that more closely resemble real molecular dynamics.

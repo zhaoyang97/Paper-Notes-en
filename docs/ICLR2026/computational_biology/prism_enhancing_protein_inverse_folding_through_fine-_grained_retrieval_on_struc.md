@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f47ed4ae9b9d7e81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Enhancing Protein Inverse Folding through Fine-Grained Retrieval on Structure-Sequence Multimodal Representations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qsthLLlCtl](https://openreview.net/forum?id=qsthLLlCtl)  
 **Code**: None  
 **Area**: Computational Biology / Protein Design / Retrieval-Augmented Generation  
-**Keywords**: Inverse Folding, Retrieval Augmentation, Latent Variable Model, Multimodal Representation, Protein motif
+**Keywords**: Inverse Folding, Retrieval Augmentation, Latent Variable Model, Multimodal Representation, Protein motif  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/](https://en.papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/)  
 
 ## TL;DR
 PRISM introduces "Retrieval-Augmented Generation (RAG)" into protein inverse folding: it retrieves fine-grained structure-sequence motif representations for each residue from a database of known proteins, then utilizes a hybrid self/cross-attention decoder to integrate these local fragments into the backbone context. This pushes SoTA perplexity and amino acid recovery rates higher with minimal additional inference overhead (+14%).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b4b33ca8dde8ade5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # VQ-Transplant: Efficient VQ-Module Integration for Pre-trained Visual Tokenizers
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: b4b33ca8dde8ade5
 **Code**: To be released  
 **Area**: VLM Efficiency / Visual Tokenizer / Vector Quantization  
 **Keywords**: Visual Tokenizer, Vector Quantization, VQ Module Replacement, MMD-VQ, Efficient Training  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/](https://en.papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/)  
 
 ## TL;DR
 VQ-Transplant freezes the encoder-decoder of a pre-trained visual tokenizer and only replaces and adapts the VQ module with lightweight adjustments. This allows new quantization algorithms to be integrated into strong tokenizers like VAR with a training cost of approximately 22 hours. Using MMD-VQ, it achieves an r-FID of 0.81 on ImageNet-1K, surpassing the 0.92 r-FID of the original VAR tokenizer.

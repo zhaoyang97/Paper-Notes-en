@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c480b960fee0b85c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/) for clean math rendering, diagrams, and cross-venue search.
+
 # SiameseNorm: Breaking the Barrier to Reconciling Pre/Post-Norm
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.08064](https://arxiv.org/abs/2602.08064)  
 **Code**: https://github.com/Qwen-Applications/SiameseNorm  
 **Area**: LLM Efficiency / Transformer Architecture / Normalization  
-**Keywords**: SiameseNorm, Pre-Norm, Post-Norm, Dual-stream Residual, Training Stability
+**Keywords**: SiameseNorm, Pre-Norm, Post-Norm, Dual-stream Residual, Training Stability  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/](https://en.papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/)  
 
 ## TL;DR
 To address the structural conflict where Pre-Norm and Post-Norm cannot coexist within a single-stream architecture, the authors propose SiameseNorm, a dual-stream residual architecture. It maintains an unnormalized stream as an identity gradient highway (Pre-Norm) and a normalized stream for main-path representation control (Post-Norm). By coupling these two streams via shared residual blocks, SiameseNorm consistently outperforms Pre-Norm baselines across 400M~15B dense/MoE language models, ViT, and DiT with negligible overhead.

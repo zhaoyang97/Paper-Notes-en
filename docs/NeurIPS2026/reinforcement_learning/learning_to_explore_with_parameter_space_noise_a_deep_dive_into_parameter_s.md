@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 169e3c0b58198918
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Explore with Parameter-Space Noise: A Deep Dive into Parameter-Space Noise for Reinforcement Learning with Verifiable Rewards
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.02555](https://arxiv.org/abs/2602.02555)  
 **Code**: [https://github.com/hkust-nlp/simpleRL-reason](https://github.com/hkust-nlp/simpleRL-reason)  
 **Area**: Reinforcement Learning  
-**Keywords**: reinforcement learning, parameter-space noise, verifiable rewards, long-horizon reasoning, exploration boundary
+**Keywords**: reinforcement learning, parameter-space noise, verifiable rewards, long-horizon reasoning, exploration boundary  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/)  
 
 ## TL;DR
 Addressing the exploration ceiling and diversity collapse of Reinforcement Learning with Verifiable Rewards (RLVR) in long-horizon reasoning, this paper introduces parameter-space noise (PSN) injected into Transformer MLP blocks prior to rollout sampling, paired with truncated importance sampling (TIS) and a lightweight real-time adaptive noise scheduler driven by semantic diversity and self-certainty, substantially expanding the high-budget reasoning boundary without disrupting multi-step chain-of-thought coherence.

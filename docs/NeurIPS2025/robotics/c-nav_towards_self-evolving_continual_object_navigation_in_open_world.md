@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 41778a5c92171648
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # C-NAV: Towards Self-Evolving Continual Object Navigation in Open World
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.20685](https://arxiv.org/abs/2510.20685)  
 **Code**: [https://bigtree765.github.io/C-Nav-project](https://bigtree765.github.io/C-Nav-project)  
 **Area**: Robotics  
-**Keywords**: continual learning, object navigation, catastrophic forgetting, feature distillation, feature replay, LOF
+**Keywords**: continual learning, object navigation, catastrophic forgetting, feature distillation, feature replay, LOF  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/](https://en.papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/)  
 
 ## TL;DR
 

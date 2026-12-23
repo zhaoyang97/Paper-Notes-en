@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f7f1cada17891d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Autoregressive Pre-training of Large Vision Encoders
 
 **Conference**: CVPR 2025 (Highlight)  
 **arXiv**: [2411.14402](https://arxiv.org/abs/2411.14402)  
 **Code**: [https://github.com/apple/ml-aim](https://github.com/apple/ml-aim)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision Encoders, Autoregressive Pre-training, Multimodal Pre-training, AIMV2, Large-scale Vision Models
+**Keywords**: Vision Encoders, Autoregressive Pre-training, Multimodal Pre-training, AIMV2, Large-scale Vision Models  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/](https://en.papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/)  
 
 ## TL;DR
 Apple proposes the AIMV2 series of vision encoders, which pairs a ViT encoder with a multimodal autoregressive decoder—simultaneously generating raw image patches and text tokens as pre-training objectives. While maintaining a simple training pipeline, it achieves general-purpose performance across diverse tasks. AIMV2-3B reaches 89.5% on ImageNet frozen trunk evaluation and comprehensively outperforms CLIP and SigLIP on multimodal understanding benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50c53023827528f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShowTable: Unlocking Creative Table Visualization with Collaborative Reflection and Refinement
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.13303](https://arxiv.org/abs/2512.13303)  
 **Code**: [https://lntzm.github.io/showtable-page/](https://lntzm.github.io/showtable-page/)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Table Visualization, Self-correction, MLLM Reasoning, Diffusion Models, Reinforcement Learning
+**Keywords**: Table Visualization, Self-correction, MLLM Reasoning, Diffusion Models, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/](https://en.papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/)  
 
 ## TL;DR
 ShowTable introduces the new task of "Creative Table Visualization" (converting data tables into infographics) and designs a progressive self-correction pipeline coordinating MLLM (reasoning + reflection) with Diffusion models (generation + refinement). Through a specifically trained rewriting module and a refinement module optimized via RL, it significantly enhances the visualization quality of all baseline models on the self-constructed TableVisBench benchmark.

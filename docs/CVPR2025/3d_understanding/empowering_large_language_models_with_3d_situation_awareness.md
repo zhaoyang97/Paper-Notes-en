@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bd8644ace75603b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empowering Large Language Models with 3D Situation Awareness
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23024](https://arxiv.org/abs/2503.23024)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Scene Understanding, Situation Awareness, LLM, Point Cloud, Ego-centric Perspective
+**Keywords**: 3D Scene Understanding, Situation Awareness, LLM, Point Cloud, Ego-centric Perspective  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/](https://en.papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/)  
 
 ## TL;DR
 

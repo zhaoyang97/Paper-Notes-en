@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 69d9457dd3d82fec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_optimization_for_language_transfer_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_optimization_for_language_transfer_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Lingual Optimization for Language Transfer in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.14297](https://arxiv.org/abs/2505.14297)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: cross-lingual transfer, DPO, multilingual, low-resource language, language adaptation, attention-only tuning
+**Keywords**: cross-lingual transfer, DPO, multilingual, low-resource language, language adaptation, attention-only tuning  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_optimization_for_language_transfer_in_large_language_models/](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_optimization_for_language_transfer_in_large_language_models/)  
 
 ## TL;DR
 

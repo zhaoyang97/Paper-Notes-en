@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 835b1c9ffe7fb012
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaTo: Landmark-tokenized Diffusion Transformer for Fine-grained Human Face Editing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7bv3jLhlYZ](https://openreview.net/forum?id=7bv3jLhlYZ)  
 **Code**: [https://github.com/alibaba/landmark-tokenized-dit](https://github.com/alibaba/landmark-tokenized-dit)  
 **Area**: Image Generation / Face Editing  
-**Keywords**: Face Editing, Landmark Tokenization, Diffusion Transformer, Identity Preservation, Instruction-based Editing
+**Keywords**: Face Editing, Landmark Tokenization, Diffusion Transformer, Identity Preservation, Instruction-based Editing  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/](https://en.papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/)  
 
 ## TL;DR
 LaTo quantizes facial landmark coordinates directly into discrete tokens using VQ-VAE for injection into a DiT (rather than rendering them as images for a VAE). Combined with position-mapped embeddings and landmark-aware CFG, it achieves instruction-driven, fine-grained controllable face editing with strong identity preservation.

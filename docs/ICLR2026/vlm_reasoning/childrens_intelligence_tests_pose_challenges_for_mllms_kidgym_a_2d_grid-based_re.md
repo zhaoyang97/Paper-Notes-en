@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c9b0384d99ee0905
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Children's Intelligence Tests Pose Challenges for MLLMs? KidGym: A 2D Grid-Based Reasoning Benchmark for MLLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c9b0384d99ee0905
 **Code**: [https://kidgym.github.io/KidGym-Website/](https://kidgym.github.io/KidGym-Website/)  
 **Area**: MLLM Evaluation / Cognitive Ability Benchmark / Interactive Reasoning  
 **Keywords**: MLLM Benchmark, Wechsler Intelligence Scale, 2D Grid Interaction, Cognitive Ability Assessment, Dynamic Tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/](https://en.papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/)  
 
 ## TL;DR
 Inspired by the Wechsler Intelligence Scale for Children, "General Intelligence" is decomposed into five measurable abilities: Execution, Perceptual Reasoning, Learning, Memory, and Planning. KidGym is constructed with 12 2D grid interaction tasks, three difficulty levels, and a customizable dynamic benchmark. It systematically reveals significant shortcomings of current top MMLMs in non-semantic abstract vision, quantity perception, and composite ability tasks.

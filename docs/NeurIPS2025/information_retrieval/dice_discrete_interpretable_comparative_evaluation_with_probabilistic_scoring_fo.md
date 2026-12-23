@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec9ef3e580b55241
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # DICE: Discrete Interpretable Comparative Evaluation with Probabilistic Scoring for RAG
 
 **Conference**: NeurIPS 2025 (ResponsibleFM Workshop)
 **arXiv**: [2512.22629](https://arxiv.org/abs/2512.22629)  
 **Code**: [GitHub](https://github.com/shiyan-liu/DICE)  
 **Area**: LLM Efficiency / RAG Evaluation
-**Keywords**: RAG evaluation, LLM-as-judge, pairwise comparison, Swiss tournament, probabilistic scoring
+**Keywords**: RAG evaluation, LLM-as-judge, pairwise comparison, Swiss tournament, probabilistic scoring  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/](https://en.papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/)  
 
 ## TL;DR
 This paper proposes the DICE framework, which achieves interpretable, robust, and efficient evaluation of RAG systems through a two-stage assessment pipeline (evidence-coupled deep analysis + probabilistic {A, B, Tie} scoring) combined with a Swiss-system tournament. On a Chinese financial QA dataset, DICE attains 85.7% agreement with human experts, substantially outperforming RAGAS (45.7%).

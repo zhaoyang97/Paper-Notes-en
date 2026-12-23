@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b418b64edd984a79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stability Analysis of Sharpness-Aware Minimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2301.06308](https://arxiv.org/abs/2301.06308)  
 **Code**: None  
 **Area**: Optimization / Training Dynamics  
-**Keywords**: SAM, saddle point escape, dynamical systems, diffusion equations, momentum and batch size
+**Keywords**: SAM, saddle point escape, dynamical systems, diffusion equations, momentum and batch size  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/](https://en.papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/)  
 
 ## TL;DR
 This paper analyzes the convergence instability of SAM near saddle points from a dynamical systems perspective. It first proves under deterministic gradient flow that a saddle point becomes an attractor for SAM as long as the neighborhood radius $\rho > -1/\lambda_1$. Subsequently, within a stochastic diffusion framework, it demonstrates that the mean square displacement for saddle point escape in SAM is smaller than that of SGD by $2\eta t^2|\lambda_j|^3\rho/B$. Finally, the SAM diffusion formula is utilized to explain why momentum and batch size are the true hidden drivers behind SAM achieving SOTA generalization performance.

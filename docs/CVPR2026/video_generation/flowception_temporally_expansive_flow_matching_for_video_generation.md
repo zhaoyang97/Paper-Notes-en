@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1b2f0f38fa88c805
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/flowception_temporally_expansive_flow_matching_for_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/flowception_temporally_expansive_flow_matching_for_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flowception: Temporally Expansive Flow Matching for Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ifriqi_Flowception_Temporally_Expansive_Flow_Matching_for_Video_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Flow Matching  
-**Keywords**: Flow Matching, Video Generation, Non-autoregressive, Variable-length Generation, Frame Insertion
+**Keywords**: Flow Matching, Video Generation, Non-autoregressive, Variable-length Generation, Frame Insertion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/flowception_temporally_expansive_flow_matching_for_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/flowception_temporally_expansive_flow_matching_for_video_generation/)  
 
 ## TL;DR
 Flowception weaves continuous flow matching denoising and discrete frame insertion into a unified probabilistic path. This allows a non-autoregressive model to insert frames into a sequence in an arbitrary order while simultaneously denoising existing frames step-by-step during sampling. This mechanism achieves variable-length video generation, outperforming both full-sequence and autoregressive baselines on FVD and VBench, while saving training FLOPs by approximately 3x.

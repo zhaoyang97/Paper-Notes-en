@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 278cd23dfcfbd6fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Dense Subset Index for Collective Query Coverage
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cUdODCFjUM](https://openreview.net/forum?id=cUdODCFjUM)  
 **Code**: https://github.com/structlearning/DISCo  
 **Area**: Information Retrieval / Dense Retrieval / Submodular Optimization / Approximate Nearest Neighbor  
-**Keywords**: Set Coverage Retrieval, Submodular Maximization, Multi-vector Retrieval, Random Projection, ANN Indexing
+**Keywords**: Set Coverage Retrieval, Submodular Maximization, Multi-vector Retrieval, Random Projection, ANN Indexing  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/](https://en.papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/)  
 
 ## TL;DR
 DISCO models "multiple documents collaboratively covering a complex query" as a monotonic submodular coverage objective. Through vector augmentation and random projection, it rewrites the marginal gain of each greedy iteration into an indexable inner product form. This enables a modified multi-vector IVF index to approximate greedy solutions in sublinear time, achieving over $100\times$ speedup compared to standard greedy algorithms while providing higher coverage than traditional IR indices.

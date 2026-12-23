@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df25caa14cb58bd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/cross-sample_augmented_test-time_adaptation_for_personalized_intraoperative_hypo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/cross-sample_augmented_test-time_adaptation_for_personalized_intraoperative_hypo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Sample Augmented Test-Time Adaptation for Personalized Intraoperative Hypotension Prediction
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.15762](https://arxiv.org/abs/2512.15762)  
 **Code**: [GitHub](https://github.com/kanxueli/CSA-TTA)  
 **Area**: Medical Imaging
-**Keywords**: intraoperative hypotension prediction, test-time adaptation, cross-sample retrieval, time series forecasting, personalized medicine
+**Keywords**: intraoperative hypotension prediction, test-time adaptation, cross-sample retrieval, time series forecasting, personalized medicine  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/cross-sample_augmented_test-time_adaptation_for_personalized_intraoperative_hypo/](https://en.papernotes.org/AAAI2026/medical_imaging/cross-sample_augmented_test-time_adaptation_for_personalized_intraoperative_hypo/)  
 
 ## TL;DR
 

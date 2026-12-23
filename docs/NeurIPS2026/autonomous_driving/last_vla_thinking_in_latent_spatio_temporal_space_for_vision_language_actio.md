@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 49615088579c88fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.01928](https://arxiv.org/abs/2603.01928)  
 **Code**: [https://github.com/xxxx/LaST-VLA](https://github.com/xxxx/LaST-VLA)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Driving, Vision-Language-Action Models, Latent Chain-of-Thought, Spatio-Temporal Representations, Reinforcement Learning
+**Keywords**: Autonomous Driving, Vision-Language-Action Models, Latent Chain-of-Thought, Spatio-Temporal Representations, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/)  
 
 ## TL;DR
 LaST-VLA shifts autonomous driving reasoning from discrete textual chains to a continuous latent spatio-temporal space, distilling 3D geometric and world model dynamic priors via dual adapters coupled with progressive two-stage SFT and GRPO, achieving new state-of-the-art performance on NAVSIM benchmarks.

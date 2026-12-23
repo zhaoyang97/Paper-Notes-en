@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0151cb1e64a2ade4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/) for clean math rendering, diagrams, and cross-venue search.
+
 # Authorize-on-Demand: Dynamic Authorization with Legality-Aware Intellectual Property Protection for VLMs
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0151cb1e64a2ade4
 **Code**: https://github.com/LyWang12/AoD-IP  
 **Area**: Multi-modal VLM / Model IP Protection / Usability Authorization  
 **Keywords**: Model IP Protection, VLM, Dynamic Authorization, Credential Token, Non-transferable Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/](https://en.papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/)  
 
 ## TL;DR
 AoD-IP adds three lightweight projectors to a frozen CLIP and uses a "credential token" to lock authorized domains so they can only be activated with a specific key. This allows on-demand hot-swapping of new authorized domains after deployment without retraining the backbone, while outputting a "legality signal" during each inference to detect unauthorized access. It achieves near-zero loss on authorized domains and significant accuracy collapse on unauthorized domains across multiple cross-domain benchmarks.

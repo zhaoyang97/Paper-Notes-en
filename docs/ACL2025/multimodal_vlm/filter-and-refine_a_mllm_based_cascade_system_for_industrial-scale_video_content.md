@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15123ca66925acd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/) for clean math rendering, diagrams, and cross-venue search.
+
 # Filter-And-Refine: A MLLM Based Cascade System for Industrial-Scale Video Content Moderation
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.17204](https://arxiv.org/abs/2507.17204)  
 **Code**: None  
 **Area**: Multimodal VLM / Content Moderation  
-**Keywords**: MLLM, Content Moderation, Cascade System, Video Classification, Industrial Deployment
+**Keywords**: MLLM, Content Moderation, Cascade System, Video Classification, Industrial Deployment  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/](https://en.papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/)  
 
 ## TL;DR
 TikTok proposes a two-stage cascade content moderation system based on MLLM (Router-Ranker). By filtering 97.5% of compliant traffic using a lightweight embedding retrieval router, only high-risk videos are routed to a fine-tuned LLaVA for fine-grained classification. This improves F1 by 66.5% while reducing deployment costs to 1.5% of full direct deployment.

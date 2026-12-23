@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adfa771b2ab909c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/fast_3d_surrogate_modeling_for_data_center_thermal_management/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/fast_3d_surrogate_modeling_for_data_center_thermal_management/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast 3D Surrogate Modeling for Data Center Thermal Management
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11722](https://arxiv.org/abs/2511.11722)  
 **Code**: None  
 **Area**: 3D Vision / Scientific Computing
-**Keywords**: Surrogate modeling, data center thermal management, 3D voxelization, Fourier neural operator, temperature prediction
+**Keywords**: Surrogate modeling, data center thermal management, 3D voxelization, Fourier neural operator, temperature prediction  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/fast_3d_surrogate_modeling_for_data_center_thermal_management/](https://en.papernotes.org/AAAI2026/physics/fast_3d_surrogate_modeling_for_data_center_thermal_management/)  
 
 ## TL;DR
 

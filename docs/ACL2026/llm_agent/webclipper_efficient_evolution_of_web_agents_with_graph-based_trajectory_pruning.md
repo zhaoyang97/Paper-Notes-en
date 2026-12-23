@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01b4a56d45fcc858
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebClipper: Efficient Evolution of Web Agents with Graph-based Trajectory Pruning
 
 **Conference**: ACL2026  
 **arXiv**: [2602.12852](https://arxiv.org/abs/2602.12852)  
 **Code**: https://github.com/AQ-MedAI/AntAFu-DeepResearch  
 **Area**: LLM Agent  
-**Keywords**: Web Agent, Trajectory Pruning, State Graph, Tool Call Efficiency, Agent Training
+**Keywords**: Web Agent, Trajectory Pruning, State Graph, Tool Call Efficiency, Agent Training  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/](https://en.papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/)  
 
 ## TL;DR
 WebClipper models long tool-call trajectories of Web Agents as "Action Node-Information Node" state graphs and mines the minimum necessary DAG to prune cyclic searches and invalid branches. This reduces the average tool rounds by approximately 21% and tokens by 19.4% for Deep Research agents while maintaining or even improving accuracy.

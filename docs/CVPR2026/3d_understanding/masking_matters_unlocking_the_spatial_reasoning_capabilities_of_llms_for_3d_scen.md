@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8676fae5ff31fea6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masking Matters: Unlocking the Spatial Reasoning Capabilities of LLMs for 3D Scene-Language Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.02487](https://arxiv.org/abs/2512.02487)  
 **Code**: [https://github.com/Jyerim/3D-SLIM](https://github.com/Jyerim/3D-SLIM)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Scene Understanding, Attention Mask, Spatial Reasoning, LLM Decoder, Object-Centric Representation
+**Keywords**: 3D Scene Understanding, Attention Mask, Spatial Reasoning, LLM Decoder, Object-Centric Representation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/](https://en.papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/)  
 
 ## TL;DR
 This work identifies two fundamental conflicts (order bias and instruction isolation) between causal masks in LLM decoders and 3D scene understanding. It proposes the 3D-SLIM masking strategy (Geometry-adaptive Mask + Instruction-aware Mask) to replace the causal mask, achieving significant improvements across multiple 3D scene-language tasks without architectural modifications or additional parameters.

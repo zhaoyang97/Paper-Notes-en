@@ -13,13 +13,17 @@ tags:
   - "discrete optimization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.24511](https://arxiv.org/abs/2603.24511)  
 **Code**: [https://github.com/romovpa/claudini](https://github.com/romovpa/claudini)  
 **Area**: Safety  
-**Keywords**: autoresearch, adversarial attacks, jailbreaking, prompt injection, discrete optimization
+**Keywords**: autoresearch, adversarial attacks, jailbreaking, prompt injection, discrete optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/](https://en.papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/)  
 
 ## TL;DR
 This paper introduces Claudini, an autonomous research loop powered by frontier LLM agents that iteratively designs, implements, and evaluates discrete token-forcing optimizers on a GPU cluster, discovering novel adversarial attack algorithms that outperform 30+ human-designed baselines and generalize seamlessly across models and tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a23a6c73e8d1eb1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # DP-LLM: Runtime Model Adaptation with Dynamic Layer-wise Precision Assignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.06041](https://arxiv.org/abs/2508.06041)  
 **Code**: [github.com/SNU-ARC/DP-LLM](https://github.com/SNU-ARC/DP-LLM)  
 **Area**: Model Compression / Quantization
-**Keywords**: Dynamic mixed precision, runtime adaptation, layer-wise quantization sensitivity, on-device LLM inference, relative error
+**Keywords**: Dynamic mixed precision, runtime adaptation, layer-wise quantization sensitivity, on-device LLM inference, relative error  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/](https://en.papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/)  
 
 ## TL;DR
 DP-LLM identifies that per-layer quantization sensitivity varies dynamically across decoding steps, and proposes a dynamic layer-wise precision selection mechanism based on relative error. At runtime, each layer is assigned a precision (h-bit or l-bit) conditioned on the current input, achieving a better performance–latency trade-off than static mixed-precision methods.

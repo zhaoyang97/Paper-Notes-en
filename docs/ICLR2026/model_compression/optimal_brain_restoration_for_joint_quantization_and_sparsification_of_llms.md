@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8c895d942147e9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/optimal_brain_restoration_for_joint_quantization_and_sparsification_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/optimal_brain_restoration_for_joint_quantization_and_sparsification_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Brain Restoration for Joint Quantization and Sparsification of LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VQIvBpL5ag](https://openreview.net/forum?id=VQIvBpL5ag)  
 **Code**: https://github.com/csguoh/OBR  
 **Area**: Model Compression  
-**Keywords**: LLM Compression, Joint Quantization and Pruning, Second-order Hessian, Error Compensation, Training-free
+**Keywords**: LLM Compression, Joint Quantization and Pruning, Second-order Hessian, Error Compensation, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/optimal_brain_restoration_for_joint_quantization_and_sparsification_of_llms/](https://en.papernotes.org/ICLR2026/model_compression/optimal_brain_restoration_for_joint_quantization_and_sparsification_of_llms/)  
 
 ## TL;DR
 This paper proposes OBR (Optimal Brain Restoration), a training-free framework that utilizes a closed-form solution for group error compensation based on second-order Hessian information. It reconciles the conflicting weight distribution requirements of pruning and quantization, achieving the first W4A4KV4 + 50% sparse LLM. On Llama2-7B, it incurs only a 1.4 perplexity drop compared to the FP16 dense baseline while delivering up to 4.72× speedup and 6.4× memory compression.

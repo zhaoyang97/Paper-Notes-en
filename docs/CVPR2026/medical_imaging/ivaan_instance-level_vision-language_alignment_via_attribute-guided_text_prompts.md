@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76a08fe5b6dedb3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/ivaan_instance-level_vision-language_alignment_via_attribute-guided_text_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/ivaan_instance-level_vision-language_alignment_via_attribute-guided_text_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # IVAAN: Instance-level Vision-Language Alignment via Attribute-Guided Text Prompts Generation for Nuclei Analysis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_IVAAN_Instance-level_Vision-Language_Alignment_via_Attribute-Guided_Text_Prompts_Generation_for_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: Nuclei segmentation, pathological images, instance-level vision-language alignment, attribute-guided text, category prototypes
+**Keywords**: Nuclei segmentation, pathological images, instance-level vision-language alignment, attribute-guided text, category prototypes  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/ivaan_instance-level_vision-language_alignment_via_attribute-guided_text_prompts/](https://en.papernotes.org/CVPR2026/medical_imaging/ivaan_instance-level_vision-language_alignment_via_attribute-guided_text_prompts/)  
 
 ## TL;DR
 To address class imbalance and organ/stain variations in nuclei "instance-level segmentation + classification" within pathological images, this paper proposes automatically generating attribute-guided pseudo-text prompts from ground truth masks. It performs instance-level vision-language contrastive alignment and models intra-class multi-modality using multiple learnable "category tokens" per class and a semantic interaction module, improving both segmentation and classification without manual text labels.

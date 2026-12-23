@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f617a840c09f73f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeNOTS: Stable Deep Neural ODEs for Time Series
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f617a840c09f73f4
 **Code**: https://github.com/Ilykuleshov/denots_iclr2025  
 **Area**: Time Series / Neural ODEs / Continuous-time Modeling  
 **Keywords**: Neural Controlled Differential Equations, Time Scaling, Negative Feedback, Irregular Time Series, Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/](https://en.papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/)  
 
 ## TL;DR
 DeNOTS shifts the "depth" of Neural CDE from decreasing solver tolerance to explicitly lengthening integration time, and stabilizes long-duration integration with anti-phase negative feedback, achieving stronger expressivity, more stable trajectories, and lower discretization error accumulation across irregular time series classification, regression, and forecasting tasks.

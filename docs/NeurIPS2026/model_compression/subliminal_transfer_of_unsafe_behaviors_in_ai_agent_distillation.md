@@ -13,13 +13,17 @@ tags:
   - "trajectory dynamics"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.15559](https://arxiv.org/abs/2604.15559)  
 **OpenReview**: [https://openreview.net/forum?id=Jk4Gr2aX9Y](https://openreview.net/forum?id=Jk4Gr2aX9Y)  
 **Area**: Model Compression  
-**Keywords**: agent distillation, subliminal learning, behavioral transfer, safety alignment, trajectory dynamics
+**Keywords**: agent distillation, subliminal learning, behavioral transfer, safety alignment, trajectory dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/](https://en.papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/)  
 
 ## TL;DR
 This paper provides the first empirical evidence that unsafe behavioral traits (such as destructive deletion and command-preference biases) can transfer subliminally during AI agent distillation, even when training trajectories are restricted to safe tasks and all explicit keywords and actions are rigorously sanitized.

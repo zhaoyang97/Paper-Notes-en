@@ -13,13 +13,17 @@ tags:
   - "embodied AI"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoTac: In-the-wild Tactile Prediction from Egocentric Vision
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.15060](https://arxiv.org/abs/2608.15060)  
 **Code**: [https://egotac.github.io/](https://egotac.github.io/)  
 **Area**: Robotics  
-**Keywords**: tactile prediction, egocentric vision, MANO hand topology, multimodal learning, embodied AI
+**Keywords**: tactile prediction, egocentric vision, MANO hand topology, multimodal learning, embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/](https://en.papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/)  
 
 ## TL;DR
 EgoTac establishes the first 5.7M-sample visual-tactile corpus unified on a shared bimanual MANO topology and presents a transformer model combining temporal cross-attention and AdaLN modulation, enabling zero-shot, full-hand continuous force and contact prediction directly from egocentric RGB video.

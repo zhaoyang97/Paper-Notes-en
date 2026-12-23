@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: dd52af4750acc86c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/reform_reflective_autoformalization_with_prospective_bounded_sequence_optimizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/reform_reflective_autoformalization_with_prospective_bounded_sequence_optimizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReForm: Reflective Autoformalization with Prospective Bounded Sequence Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.24592](https://arxiv.org/abs/2510.24592)  
 **Code**: [GitHub](https://github.com/RUCAIBox/ReForm) (with models and benchmarks)  
 **Area**: LLM Reasoning  
-**Keywords**: autoformalization, Lean, semantic consistency, self-correction, reinforcement-learning, heterogeneous reward, PBSO
+**Keywords**: autoformalization, Lean, semantic consistency, self-correction, reinforcement-learning, heterogeneous reward, PBSO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/reform_reflective_autoformalization_with_prospective_bounded_sequence_optimizati/](https://en.papernotes.org/ICLR2026/llm_reasoning/reform_reflective_autoformalization_with_prospective_bounded_sequence_optimizati/)  
 
 ## TL;DR
 

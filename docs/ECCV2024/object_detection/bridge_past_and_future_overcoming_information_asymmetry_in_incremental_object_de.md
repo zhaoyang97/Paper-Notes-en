@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a67bcc93e791de81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridge Past and Future: Overcoming Information Asymmetry in Incremental Object Detection
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.11499](https://arxiv.org/abs/2407.11499)  
 **Code**: [iSEE-Laboratory/BPF](https://github.com/iSEE-Laboratory/BPF)  
 **Area**: Object Detection  
-**Keywords**: incremental object detection, knowledge distillation, information asymmetry, catastrophic forgetting, pseudo labeling
+**Keywords**: incremental object detection, knowledge distillation, information asymmetry, catastrophic forgetting, pseudo labeling  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/](https://en.papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/)  
 
 ## TL;DR
 

@@ -9,13 +9,18 @@ tags:
 date: 2026-05-08
 content_hash: 9cc1819b0a4a8164
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # FiDeSR: High-Fidelity and Detail-Preserving One-Step Diffusion Super-Resolution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02692](https://arxiv.org/abs/2603.02692)  
 **Code**: [GitHub](https://github.com/Ar0Kim/FiDeSR)  
 **Area**: Image Super-Resolution  
-**Keywords**: One-Step Diffusion Super-Resolution, Frequency-Aware, Residual Refinement, Detail Weighting, High Fidelity
+**Keywords**: One-Step Diffusion Super-Resolution, Frequency-Aware, Residual Refinement, Detail Weighting, High Fidelity  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/](https://en.papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/)  
 
 ## TL;DR
 

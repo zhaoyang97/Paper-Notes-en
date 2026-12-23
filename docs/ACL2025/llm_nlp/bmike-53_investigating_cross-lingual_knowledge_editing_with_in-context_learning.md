@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0efa079b0858ab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bmike-53_investigating_cross-lingual_knowledge_editing_with_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bmike-53_investigating_cross-lingual_knowledge_editing_with_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # BMIKE-53: Investigating Cross-Lingual Knowledge Editing with In-Context Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.17764](https://arxiv.org/abs/2406.17764)  
 **Code**: [GitHub](https://github.com/ercong21/MultiKnow/)  
 **Area**: LLM (Other)  
-**Keywords**: cross-lingual knowledge editing, in-context learning, multilingual benchmark, script type, language confusion
+**Keywords**: cross-lingual knowledge editing, in-context learning, multilingual benchmark, script type, language confusion  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bmike-53_investigating_cross-lingual_knowledge_editing_with_in-context_learning/](https://en.papernotes.org/ACL2025/llm_nlp/bmike-53_investigating_cross-lingual_knowledge_editing_with_in-context_learning/)  
 
 ## TL;DR
 

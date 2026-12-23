@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ed9e28d3c40bef4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptDepth: Efficient and Promptable Geometric 3D Vision Model for Embodied Intelligence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PromptDepth_Efficient_and_Promptable_Geometric_3D_Vision_Model_for_Embodied_CVPR_2026_paper.html)  
 **Code**: https://promptdepth.github.io (Project page, committed to open source)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Geometric 3D Perception, Depth Estimation, Promptable Model, Embodied Intelligence, Instance-aware
+**Keywords**: Geometric 3D Perception, Depth Estimation, Promptable Model, Embodied Intelligence, Instance-aware  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/](https://en.papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/)  
 
 ## TL;DR
 PromptDepth unifies "panoptic depth, instance depth, tracking depth, and stereo depth" into a single **promptable** dense prediction task. A feed-forward network learns geometric representations, switching outputs via different task tokens/points/mask prompts. Combined with ILDS loss and Gram Anchoring to resolve training conflicts between panoptic and instance depth, the model achieves SOTA on multiple benchmarks using only synthetic data. It doubles inference speed and is designed for real-time 3D understanding in embodied agents.

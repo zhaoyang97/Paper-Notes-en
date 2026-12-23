@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5535ec4365479ccc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Say No: Jailbreaking LLM by Suppressing Refusal
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2404.16369](https://arxiv.org/abs/2404.16369)  
 **Code**: None  
 **Area**: LLM Alignment / AI Safety  
-**Keywords**: Jailbreak Attack, Refusal Suppression, Safety Alignment, Attack Success Rate, Adversarial Optimization
+**Keywords**: Jailbreak Attack, Refusal Suppression, Safety Alignment, Attack Success Rate, Adversarial Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/](https://en.papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/)  
 
 ## TL;DR
 

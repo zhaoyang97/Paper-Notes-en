@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a6c7236687319b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEGA: Masked Generative Autoencoder for Human Mesh Recovery
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.18839](https://arxiv.org/abs/2405.18839)  
 **Code**: [https://g-fiche.github.io/research-pages/mega/](https://g-fiche.github.io/research-pages/mega/) (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Masked Generative Modeling, Multi-output Prediction, Self-supervised Pre-training, VQ-VAE
+**Keywords**: Human Mesh Recovery, Masked Generative Modeling, Multi-output Prediction, Self-supervised Pre-training, VQ-VAE  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/](https://en.papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/)  
 
 ## TL;DR
 MEGA proposes a human mesh recovery method based on masked generative modeling. By discretizing the human mesh into a token sequence, the model performs image-conditioned generation after self-supervised pre-training. It supports both deterministic single-shot prediction and stochastic multi-output generation modes, achieving SOTA performance in both.

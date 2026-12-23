@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e67129ff2a8f6a39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-MAE: Temporal Masked Autoencoders for Point Cloud Representation Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.10217](https://arxiv.org/abs/2312.10217)  
 **Code**: [https://github.com/weijie-wei/T-MAE](https://github.com/weijie-wei/T-MAE)  
 **Area**: Autonomous Driving  
-**Keywords**: Self-Supervised Learning, Point Cloud Representation Learning, Masked Autoencoders, Temporal Modeling, 3D Object Detection
+**Keywords**: Self-Supervised Learning, Point Cloud Representation Learning, Masked Autoencoders, Temporal Modeling, 3D Object Detection  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/](https://en.papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/)  
 
 ## TL;DR
 T-MAE proposes a temporal masked autoencoder pre-training strategy that takes two temporally adjacent frames as input and learns temporal dependencies by masking the current frame and reconstructing it with the help of historical frame information. Equipped with the proposed SiamWCA (Siamese encoder + Windowed Cross-Attention) architecture, it outperforms SOTA self-supervised methods on the Waymo and ONCE datasets with fewer labeled data and fewer training iterations.

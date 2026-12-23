@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97da1e6b26c6549a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/exploring_probabilistic_modeling_beyond_domain_generalization_for_semantic_segme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/exploring_probabilistic_modeling_beyond_domain_generalization_for_semantic_segme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Probabilistic Modeling Beyond Domain Generalization for Semantic Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.21367](https://arxiv.org/abs/2507.21367)  
 **Code**: [https://pdaf-iccv.github.io](https://pdaf-iccv.github.io)  
 **Area**: Image Segmentation
-**Keywords**: domain generalization, semantic segmentation, diffusion models, latent domain prior, probabilistic modeling
+**Keywords**: domain generalization, semantic segmentation, diffusion models, latent domain prior, probabilistic modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/exploring_probabilistic_modeling_beyond_domain_generalization_for_semantic_segme/](https://en.papernotes.org/ICCV2025/segmentation/exploring_probabilistic_modeling_beyond_domain_generalization_for_semantic_segme/)  
 
 ## TL;DR
 

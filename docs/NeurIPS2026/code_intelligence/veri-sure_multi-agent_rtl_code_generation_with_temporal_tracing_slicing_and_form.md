@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 7a611cbe776c1c5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/) for clean math rendering, diagrams, and cross-venue search.
+
 # Veri-Sure: Multi-Agent RTL Code Generation with Temporal Tracing, Slicing and Formal Verification
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7a611cbe776c1c5f
 **OpenReview**: [https://openreview.net/forum?id=b570WrnLlN](https://openreview.net/forum?id=b570WrnLlN)  
 **Code**: [https://github.com/Veri-Sure/Veri-Sure](https://github.com/Veri-Sure/Veri-Sure)  
 **Area**: Code Intelligence  
-**Keywords**: RTL Code Generation, Multi-Agent System, Temporal Waveform Tracing, Static Program Slicing, Formal Verification
+**Keywords**: RTL Code Generation, Multi-Agent System, Temporal Waveform Tracing, Static Program Slicing, Formal Verification  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/](https://en.papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/)  
 
 ## TL;DR
 Addressing sparse simulation feedback, whole-file regression, and cross-turn semantic drift in LLM-based RTL synthesis, Veri-Sure establishes a multi-agent closed loop featuring structured design contracts, waveform temporal tracing, static dependency slicing for localized patching, and dual formal verification, achieving a state-of-the-art 93.30% functional Pass@1 on VerilogEval-v2-EXT.

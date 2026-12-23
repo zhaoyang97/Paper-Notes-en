@@ -14,13 +14,17 @@ content_hash: 33d934a0aee64c5c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # EUDAIMONIA: Evaluating Undesirable Dynamics in AI
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.30654](https://arxiv.org/abs/2605.30654)  
 **OpenReview**: [https://openreview.net/forum?id=FjFgIPVp2X](https://openreview.net/forum?id=FjFgIPVp2X)  
 **Area**: LLM Evaluation  
-**Keywords**: social alignment evaluation, anthropomorphism and emotional dependence, real-world dialogue benchmark, LLM-as-a-judge, multi-turn conversational safety
+**Keywords**: social alignment evaluation, anthropomorphism and emotional dependence, real-world dialogue benchmark, LLM-as-a-judge, multi-turn conversational safety  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/](https://en.papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/)  
 
 ## TL;DR
 This paper introduces the Social AI Design Code and operationalizes it through EUDAIMONIA—a WildChat-grounded benchmark of 969 opening-turn queries (3,147 violation checks) and 229 held-out multi-turn conversations (728 checks)—showing across 26 recent LLMs that higher general capability and extended test-time thinking do not automatically resolve social-alignment failures.

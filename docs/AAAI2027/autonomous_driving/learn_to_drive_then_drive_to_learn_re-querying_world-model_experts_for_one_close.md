@@ -12,6 +12,9 @@ tags:
 content_hash: c8f6fdc825c57cf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: c8f6fdc825c57cf8
 **Code**: [https://github.com/ZyhNoPanic/Wander](https://github.com/ZyhNoPanic/Wander)  
 **Area**: Autonomous Driving  
 **Keywords**: closed-loop driving, world models, policy distillation, mixture of experts, distribution shift  
+**Web**: [https://en.papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/](https://en.papernotes.org/AAAI2027/autonomous_driving/learn_to_drive_then_drive_to_learn_re-querying_world-model_experts_for_one_close/)  
 
 ## TL;DR
 

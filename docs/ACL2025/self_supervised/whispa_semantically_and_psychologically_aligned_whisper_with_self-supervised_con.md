@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d6d429f4623c225
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # WhiSPA: Semantically and Psychologically Aligned Whisper with Self-Supervised Contrastive and Student-Teacher Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.16344](https://arxiv.org/abs/2501.16344)  
 **Code**: [https://github.com/humanlab/WhiSPA](https://github.com/humanlab/WhiSPA)  
 **Area**: Self-Supervised Learning / Speech Understanding  
-**Keywords**: Speech-Text Alignment, Whisper, Contrastive Learning, Psychological Representation, Sentiment Analysis
+**Keywords**: Speech-Text Alignment, Whisper, Contrastive Learning, Psychological Representation, Sentiment Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/](https://en.papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/)  
 
 ## TL;DR
 Proposes WhiSPA, which aligns the latent space of the Whisper audio encoder with SBERT semantic representations and psychological dimensions (emotion, personality) through contrastive learning, eliminating the dependency on an additional text LM in speech processing and reducing error by 73-84% on psychological evaluation tasks.

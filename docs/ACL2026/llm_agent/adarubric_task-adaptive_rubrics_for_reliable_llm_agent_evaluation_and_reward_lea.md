@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87889ca2efb06dd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/adarubric_task-adaptive_rubrics_for_reliable_llm_agent_evaluation_and_reward_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/adarubric_task-adaptive_rubrics_for_reliable_llm_agent_evaluation_and_reward_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaRubric: Task-Adaptive Rubrics for Reliable LLM Agent Evaluation and Reward Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.21362](https://arxiv.org/abs/2603.21362)  
 **Code**: https://github.com/alphadl/AdaRubrics  
 **Area**: LLM Agent / Evaluation / Reinforcement Learning  
-**Keywords**: LLM-as-Judge, Agent Trajectory Evaluation, Adaptive Rubric, DPO Preference Pairs, Process Reward
+**Keywords**: LLM-as-Judge, Agent Trajectory Evaluation, Adaptive Rubric, DPO Preference Pairs, Process Reward  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/adarubric_task-adaptive_rubrics_for_reliable_llm_agent_evaluation_and_reward_lea/](https://en.papernotes.org/ACL2026/llm_agent/adarubric_task-adaptive_rubrics_for_reliable_llm_agent_evaluation_and_reward_lea/)  
 
 ## TL;DR
 This paper identifies that "LLM-as-Judge + Fixed Rubrics" (Helpfulness/Safety/Fluency) are poorly matched for evaluating goal-oriented agent trajectories. It proposes AdaRubric—where an LLM automatically generates task-specific N-dimensional evaluation rubrics based on task descriptions, followed by confidence-weighted step-by-step evaluations to produce dense reward signals. A DimensionAwareFilter is designed for DPO data construction to prevent "dimension masking." Evaluated on WebArena/ToolBench/AgentBench, it achieves a Pearson $r=0.79$ and brings a $+6.8$ to $+8.5\%$ task success rate improvement through DPO training.

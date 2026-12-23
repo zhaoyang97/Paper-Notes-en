@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 311f1b64aa63f4af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/roompainter_view-integrated_diffusion_for_consistent_indoor_scene_texturing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/roompainter_view-integrated_diffusion_for_consistent_indoor_scene_texturing/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoomPainter: View-Integrated Diffusion for Consistent Indoor Scene Texturing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.16778](https://arxiv.org/abs/2412.16778)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Indoor scene texturing, Diffusion models, Multi-view consistency, Zero-shot texture synthesis, Occlusion inpainting
+**Keywords**: Indoor scene texturing, Diffusion models, Multi-view consistency, Zero-shot texture synthesis, Occlusion inpainting  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/roompainter_view-integrated_diffusion_for_consistent_indoor_scene_texturing/](https://en.papernotes.org/CVPR2025/image_generation/roompainter_view-integrated_diffusion_for_consistent_indoor_scene_texturing/)  
 
 ## TL;DR
 

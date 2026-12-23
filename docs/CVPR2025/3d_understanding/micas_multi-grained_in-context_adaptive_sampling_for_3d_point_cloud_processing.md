@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3dfdf62908028ef4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MICAS: Multi-grained In-Context Adaptive Sampling for 3D Point Cloud Processing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16773](https://arxiv.org/abs/2411.16773)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Processing, In-Context Learning, Adaptive Sampling, Gumbel-softmax, Multi-task
+**Keywords**: Point Cloud Processing, In-Context Learning, Adaptive Sampling, Gumbel-softmax, Multi-task  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/](https://en.papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/)  
 
 ## TL;DR
 To address inter-task and intra-task sampling sensitivity in 3D point cloud in-context learning, MICAS proposes a multi-grained adaptive sampling mechanism consisting of task-adaptive point sampling (Gumbel-softmax differentiable sampling) and query-specific prompt sampling (probability ranking-based optimal prompt selection), boosting part segmentation by 4.1% on the ShapeNet benchmark.

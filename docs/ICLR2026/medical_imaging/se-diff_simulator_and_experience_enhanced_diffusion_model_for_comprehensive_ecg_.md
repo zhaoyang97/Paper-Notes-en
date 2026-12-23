@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59880203681ee38d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SE-Diff: Simulator and Experience Enhanced Diffusion Model for Comprehensive ECG Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=95ZV35sBDm](https://openreview.net/forum?id=95ZV35sBDm)  
 **Code**: https://github.com/ignite-abd/SE-Diff  
 **Area**: Medical Imaging / Diffusion Models / Time Series Generation  
-**Keywords**: ECG Generation, Text-to-ECG, Diffusion Model, ODE Physics Simulation, Retrieval Augmented
+**Keywords**: ECG Generation, Text-to-ECG, Diffusion Model, ODE Physics Simulation, Retrieval Augmented  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/](https://en.papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/)  
 
 ## TL;DR
 SE-Diff integrates a lightweight ODE ECG simulator and an LLM-based retrieval enhancement based on EHR case experience into a conditional latent diffusion model. This allows for the generation of 12-lead, 10-second ECGs from clinical text that conform to both the physical mechanisms of cardiac electrical activity and real-world clinical experience, outperforming previous text-to-ECG methods in signal fidelity, text alignment, and downstream classification tasks.

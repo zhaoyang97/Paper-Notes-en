@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: 8b46d697328fd565
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Mind's Transformer: Computational Neuroanatomy of LLM-Brain Alignment
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: 8b46d697328fd565
 **Full-text Cache**: paper_cache/ICLR2026/or-the_minds_transformer_computational_neuroanatomy_of_llm-brain_alignment.txt
 **Code**: To be confirmed  
 **Area**: applications to neuroscience & cognitive science  
-**Keywords**: To be added
+**Keywords**: To be added  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 Pending further reading of the paper.

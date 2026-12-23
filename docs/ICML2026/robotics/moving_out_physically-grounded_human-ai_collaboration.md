@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddcdb2cb2b8eaf49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/moving_out_physically-grounded_human-ai_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/moving_out_physically-grounded_human-ai_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moving Out: Physically-grounded Human-AI Collaboration
 
 **Conference**: ICML 2026  
 **arXiv**: [2507.18623](https://arxiv.org/abs/2507.18623)  
 **Code**: https://live-robotics-uva.github.io/movingout_ai/ (Project Page)  
 **Area**: Robotics / Embodied AI / Human-AI Collaboration  
-**Keywords**: Human-AI Collaboration, Embodied AI, Behavior Augmentation, World Models, Imitation Learning
+**Keywords**: Human-AI Collaboration, Embodied AI, Behavior Augmentation, World Models, Imitation Learning  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/moving_out_physically-grounded_human-ai_collaboration/](https://en.papernotes.org/ICML2026/robotics/moving_out_physically-grounded_human-ai_collaboration/)  
 
 ## TL;DR
 To address the lack of "physics-grounded constraints" in existing discrete/symbolic benchmarks, this paper introduces **Moving Out**, a collaborative environment based on a 2D rigid-body physics engine with continuous state-action spaces (e.g., two agents carrying heavy objects around corners). It proposes **BASS** (Behavior Augmentation, Simulation, and Selection), which enables the AI to collaborate stably when facing unseen human behaviors and object properties, nearly doubling the task completion rate in real human-AI trials.

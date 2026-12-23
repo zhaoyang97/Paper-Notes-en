@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26a1fc48109887d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/language_models_over_canonical_byte-pair_encodings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/language_models_over_canonical_byte-pair_encodings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models over Canonical Byte-Pair Encodings
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.07956](https://arxiv.org/abs/2506.07956)  
 **Code**: [GitHub](https://github.com/genlm/canonical-icml-2025)  
 **Area**: LLM Pretraining  
-**Keywords**: BPE tokenization, canonical encoding, language modeling, probability mass, FSA
+**Keywords**: BPE tokenization, canonical encoding, language modeling, probability mass, FSA  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/language_models_over_canonical_byte-pair_encodings/](https://en.papernotes.org/ICML2025/llm_pretraining/language_models_over_canonical_byte-pair_encodings/)  
 
 ## TL;DR
 

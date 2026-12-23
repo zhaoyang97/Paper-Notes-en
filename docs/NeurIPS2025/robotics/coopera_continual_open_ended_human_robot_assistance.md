@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8df449b9d7079347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/) for clean math rendering, diagrams, and cross-venue search.
+
 # COOPERA: Continual Open-Ended Human-Robot Assistance
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.23495](https://arxiv.org/abs/2510.23495)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: human-robot collaboration, continual learning, open-ended tasks, LLM-driven human simulation, personalized robot assistant
+**Keywords**: human-robot collaboration, continual learning, open-ended tasks, LLM-driven human simulation, personalized robot assistant  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/](https://en.papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/)  
 
 ## TL;DR
 This paper proposes the COOPERA framework, the first to enable continual, open-ended human-robot collaboration research. LLM-driven simulated humans with psychological traits and long-term intentions interact with robots over multiple days in a 3D environment. The robot progressively improves its personalized assistance by learning human characteristics and contextual intentions.

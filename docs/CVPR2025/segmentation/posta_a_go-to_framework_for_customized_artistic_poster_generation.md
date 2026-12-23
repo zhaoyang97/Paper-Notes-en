@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a56c96814ed8fe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/posta_a_go-to_framework_for_customized_artistic_poster_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/posta_a_go-to_framework_for_customized_artistic_poster_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # POSTA: A Go-to Framework for Customized Artistic Poster Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14908](https://arxiv.org/abs/2503.14908)  
 **Code**: [Project Page](https://haoyuchen.com/POSTA)  
 **Area**: Image Segmentation / Image Generation  
-**Keywords**: Poster Generation, Diffusion Models, Multimodal Large Language Models, Artistic Text, Typography Design
+**Keywords**: Poster Generation, Diffusion Models, Multimodal Large Language Models, Artistic Text, Typography Design  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/posta_a_go-to_framework_for_customized_artistic_poster_generation/](https://en.papernotes.org/CVPR2025/segmentation/posta_a_go-to_framework_for_customized_artistic_poster_generation/)  
 
 ## TL;DR
 

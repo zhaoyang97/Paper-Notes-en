@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 400a80a8a6bc7b08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTA1: GUI Test-time Scaling Agent
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 400a80a8a6bc7b08
 **Code**: To be confirmed (Salesforce AI Research)  
 **Area**: GUI Agent / Computer Use / Multimodal Reinforcement Learning  
 **Keywords**: GUI Agent, Test-time Scaling, GUI Grounding, GRPO, Two-stage Agent, OSWorld  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/](https://en.papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/)  
 
 ## TL;DR
 GTA1 addresses the issue of planning cascade failures through test-time scaling—sampling multiple action proposals per step and selecting the best via a multimodal judge. It further achieves precise localization using a pure RL grounding model (without CoT thinking) that directly predicts coordinates with binary "hit-or-miss" rewards. This two-stage agent reaches SOTA on both grounding and task execution benchmarks.

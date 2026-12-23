@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c080b7e3724d8f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Literature Meets Data: A Synergistic Approach to Hypothesis Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 6c080b7e3724d8f8
 **Code**: [https://github.com/ChicagoHAI/hypothesis-generation](https://github.com/ChicagoHAI/hypothesis-generation)  
 **Area**: Other  
 **Keywords**: hypothesis generation, LLM, literature-based, data-driven, human evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/](https://en.papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/)  
 
 ## TL;DR
 This work proposes the first method that synergistically integrates literature-driven and data-driven hypothesis generation. Through Refinement and Union strategies, LLMs are enabled to jointly generate more generalizable hypotheses from paper abstracts and observational data. The proposed approach achieves an average improvement of 3.37% over purely data-driven methods across OOD datasets for five social science classification tasks. Furthermore, human experiments demonstrate for the first time that LLM-generated hypotheses can significantly improve human decision-making accuracy (+7.44% / +14.19%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 485984101aa28095
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # DLWM: Dual Latent World Models enable Holistic Gaussian-centric Pre-training in Autonomous Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.00969](https://arxiv.org/abs/2604.00969)  
 **Code**: Yes  
 **Area**: Autonomous Driving / 3D Scene Understanding  
-**Keywords**: World Models, 3D Gaussian Splatting, Self-supervised Pre-training, Occupancy Prediction, Motion Planning
+**Keywords**: World Models, 3D Gaussian Splatting, Self-supervised Pre-training, Occupancy Prediction, Motion Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/](https://en.papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/)  
 
 ## TL;DR
 DLWM is proposed as a holistic Gaussian-centric pre-training paradigm for autonomous driving via dual latent world models. Stage 1 involves self-supervised learning of 3D Gaussian scene representations (rendering multi-view semantics and depth maps). Stage 2 trains dual latent world models: a Gaussian-flow-guided model for downstream occupancy perception/prediction (+1.02/+2.68 mIoU), and an ego-trajectory-guided model for motion planning (-16% L2 error). This architecture addresses the permutation invariance challenge of Gaussian queries across frames, which previously prevented direct supervision.

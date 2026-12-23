@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a0956e3faafbadf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Membership Privacy Risks of Sharpness Aware Minimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2310.00488](https://arxiv.org/abs/2310.00488)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Sharpness-Aware Minimization, Membership Inference Attacks, Privacy Leakage, Memorization, Variance Contraction
+**Keywords**: Sharpness-Aware Minimization, Membership Inference Attacks, Privacy Leakage, Memorization, Variance Contraction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/](https://en.papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/)  
 
 ## TL;DR
 

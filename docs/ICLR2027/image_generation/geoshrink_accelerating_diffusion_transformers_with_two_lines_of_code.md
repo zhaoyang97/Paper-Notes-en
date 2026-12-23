@@ -14,13 +14,17 @@ content_hash: 98b351e94c2bdc0f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33723](https://arxiv.org/abs/2609.33723)  
 **OpenReview**: [https://openreview.net/forum?id=JPPvmnym2h](https://openreview.net/forum?id=JPPvmnym2h)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Transformers, Training-Free Acceleration, Solver-Interface Prediction, Geometric Shrinkage, Geometric Anchoring
+**Keywords**: Diffusion Transformers, Training-Free Acceleration, Solver-Interface Prediction, Geometric Shrinkage, Geometric Anchoring  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/](https://en.papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/)  
 
 ## TL;DR
 GeoShrink is a training-free Diffusion Transformer acceleration method operating entirely at the solver interface: it preserves the original dense sampling grid, evaluates the model only at geometrically spaced anchor steps, and fills skipped steps by adding an adaptively shrunk fraction of the latest observed output innovation, achieving +3.10 dB PSNR on FLUX.1-dev and +5.44 dB PSNR on HunyuanVideo over the strongest fidelity baselines at roughly $5\times$ speedup.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c6bef442585caec7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tuning the burn-in phase in training recurrent neural networks improves their performance
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.10911](https://arxiv.org/abs/2602.10911)  
 **Area**: Time Series  
-**Keywords**: Recurrent Neural Networks, Truncated Backpropagation, Burn-in Phase, Time Series Prediction, System Identification
+**Keywords**: Recurrent Neural Networks, Truncated Backpropagation, Burn-in Phase, Time Series Prediction, System Identification  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/](https://en.papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/)  
 
 ## TL;DR
 

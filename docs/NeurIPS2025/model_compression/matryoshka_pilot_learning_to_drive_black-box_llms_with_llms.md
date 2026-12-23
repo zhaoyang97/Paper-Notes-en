@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a2da24ab53097d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/matryoshka_pilot_learning_to_drive_black-box_llms_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/matryoshka_pilot_learning_to_drive_black-box_llms_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matryoshka Pilot: Learning to Drive Black-Box LLMs with LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.20749](https://arxiv.org/abs/2410.20749)  
 **Code**: [GitHub](https://github.com/lichangh20/Matryoshka)  
 **Area**: Model Compression / LLM Control
-**Keywords**: Black-Box LLM, White-Box Controller, Iterative DPO, Intermediate Guidance, Multi-Turn Interaction
+**Keywords**: Black-Box LLM, White-Box Controller, Iterative DPO, Intermediate Guidance, Multi-Turn Interaction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/matryoshka_pilot_learning_to_drive_black-box_llms_with_llms/](https://en.papernotes.org/NeurIPS2025/model_compression/matryoshka_pilot_learning_to_drive_black-box_llms_with_llms/)  
 
 ## TL;DR
 

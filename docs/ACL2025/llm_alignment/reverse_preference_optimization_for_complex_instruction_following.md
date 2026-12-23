@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d701e3a2d8eed9d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/reverse_preference_optimization_for_complex_instruction_following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/reverse_preference_optimization_for_complex_instruction_following/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reverse Preference Optimization for Complex Instruction Following
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22172](https://arxiv.org/abs/2505.22172)  
 **Code**: Not released  
 **Area**: LLM Alignment  
-**Keywords**: Instruction Following, Preference Optimization, DPO, Multi-constraint Alignment, Noise Elimination
+**Keywords**: Instruction Following, Preference Optimization, DPO, Multi-constraint Alignment, Noise Elimination  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/reverse_preference_optimization_for_complex_instruction_following/](https://en.papernotes.org/ACL2025/llm_alignment/reverse_preference_optimization_for_complex_instruction_following/)  
 
 ## TL;DR
 

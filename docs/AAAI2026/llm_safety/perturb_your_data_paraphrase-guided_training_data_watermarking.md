@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 70dcb9e40c589a34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/perturb_your_data_paraphrase-guided_training_data_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/perturb_your_data_paraphrase-guided_training_data_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perturb Your Data: Paraphrase-Guided Training Data Watermarking
 
 **Conference**: AAAI2026
@@ -23,7 +26,8 @@ content_hash: 70dcb9e40c589a34
 **Authors**: Pranav Shetty, Mirazul Haque, Petr Babkin, Zhiqiang Ma, Xiaomo Liu, Manuela Veloso (JPMorgan AI Research)
 **Code**: Not available  
 **Area**: AI Safety
-**Keywords**: Training data watermarking, membership inference attack, data copyright protection, LLM, paraphrasing, Min-K%++
+**Keywords**: Training data watermarking, membership inference attack, data copyright protection, LLM, paraphrasing, Min-K%++  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/perturb_your_data_paraphrase-guided_training_data_watermarking/](https://en.papernotes.org/AAAI2026/llm_safety/perturb_your_data_paraphrase-guided_training_data_watermarking/)  
 
 ## TL;DR
 

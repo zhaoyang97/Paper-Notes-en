@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8d51b7ead37cee93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Mode Connectivity in Krylov Subspace for Domain Generalization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8d51b7ead37cee93
 **Code**: To be confirmed  
 **Area**: Optimization / Domain Generalization  
 **Keywords**: mode connectivity, Krylov subspace, domain generalization, loss landscape, sharpness-aware minimization, billiard dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/](https://en.papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/)  
 
 ## TL;DR
 This paper moves beyond the mainstream approach of "finding flat minima" and instead exploits the **global geometric property of the loss surface—mode connectivity**. It proposes the Billiard Optimization Algorithm (BOA), which simulates billiard dynamics within a low-dimensional Krylov subspace to "walk" from a standard minimum along low-loss tunnels to a solution with stronger generalization, outperforming sharpness-aware methods like SAM on DomainBed.

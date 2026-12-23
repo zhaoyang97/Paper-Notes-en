@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 473a259f6fc501c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiT-IC: Aligned Diffusion Transformer for Efficient Image Compression
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.13162](https://arxiv.org/abs/2603.13162)  
 **Code**: [Project Page](https://njuvision.github.io/DiT-IC/)  
 **Area**: Image Compression / Generative Models  
-**Keywords**: diffusion transformer, image compression, one-step diffusion, flow matching, latent alignment, variance-guided
+**Keywords**: diffusion transformer, image compression, one-step diffusion, flow matching, latent alignment, variance-guided  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/](https://en.papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/)  
 
 ## TL;DR
 

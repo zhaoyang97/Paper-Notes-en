@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2b7d1fae1532836
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/sift-50m_a_large-scale_multilingual_dataset_for_speech_instruction_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/sift-50m_a_large-scale_multilingual_dataset_for_speech_instruction_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIFT-50M: A Large-Scale Multilingual Dataset for Speech Instruction Fine-Tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.09081](https://arxiv.org/abs/2504.09081)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: speech instruction fine-tuning, multilingual dataset, speech-text LLM, instruction-following, data construction
+**Keywords**: speech instruction fine-tuning, multilingual dataset, speech-text LLM, instruction-following, data construction  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/sift-50m_a_large-scale_multilingual_dataset_for_speech_instruction_fine-tuning/](https://en.papernotes.org/ACL2025/multilingual_mt/sift-50m_a_large-scale_multilingual_dataset_for_speech_instruction_fine-tuning/)  
 
 ## TL;DR
 

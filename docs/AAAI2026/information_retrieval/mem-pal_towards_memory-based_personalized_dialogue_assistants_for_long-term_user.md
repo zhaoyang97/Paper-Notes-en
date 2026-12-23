@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 199a63a8d268b1f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13410](https://arxiv.org/abs/2511.13410)  
 **Code**: [GitHub](https://github.com/hzp3517/Mem-PAL)  
 **Area**: Information Retrieval
-**Keywords**: Personalized Dialogue, Long-term Memory, Hierarchical Memory, User Modeling, Dialogue Assistant
+**Keywords**: Personalized Dialogue, Long-term Memory, Hierarchical Memory, User Modeling, Dialogue Assistant  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/](https://en.papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/)  
 
 ## TL;DR
 This paper proposes H2Memory, a four-layer hierarchical heterogeneous memory structure (Log Graphs / Background Memory / Topic Outlines / Principles), validated on the PAL-Set dataset (100 users × 8.4 months of interaction), improving BLEU-1 on demand paraphrasing and solution recommendation tasks from 13.59 to 26.67.

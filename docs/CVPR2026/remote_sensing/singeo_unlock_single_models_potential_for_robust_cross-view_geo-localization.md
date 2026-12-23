@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f80c66d6edfadc30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SinGeo: Unlock Single Model's Potential for Robust Cross-View Geo-Localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SinGeo_Unlock_Single_Models_Potential_for_Robust_Cross-View_Geo-Localization_CVPR_2026_paper.html)  
 **Code**: https://github.com/Yangchen-nudt/SinGeo  
 **Area**: Remote Sensing / Cross-View Geo-Localization  
-**Keywords**: Cross-View Geo-Localization, Robustness, Curriculum Learning, Contrastive Learning, Self-Supervised
+**Keywords**: Cross-View Geo-Localization, Robustness, Curriculum Learning, Contrastive Learning, Self-Supervised  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/](https://en.papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/)  
 
 ## TL;DR
 SinGeo utilizes "Dual Discriminative Learning + Curriculum Learning" to enable a **single model** to simultaneously adapt to cross-view geo-localization with arbitrary orientations and FoVs, eliminating the need to train separate models for different FoVs. It pushes R@1 past 70%/50% for extreme narrow fields (FoV=90°/70°) on CVUSA for the first time and provides plug-and-play robustness improvements for ViT/CNN/hybrid architectures.

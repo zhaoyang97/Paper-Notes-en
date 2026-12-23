@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 6a88f702cb443a49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flower: A Flow-Matching Solver for Inverse Problems
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 6a88f702cb443a49
 **Code**: https://github.com/mehrsapo/Flower  
 **Area**: Image Inverse Problems / Image Restoration  
 **Keywords**: flow matching, inverse problems, image restoration, posterior sampling, plug-and-play  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/](https://en.papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/)  
 
 ## TL;DR
 Flower transforms a pre-trained flow-matching generative model into a linear inverse problem solver. At each time step, it predicts the clean destination, applies a proximal projection for data consistency using the observation operator, and then advances along the flow trajectory. It achieves superior results compared to existing flow-based solvers on image restoration tasks such as denoising, deblurring, super-resolution, and inpainting.

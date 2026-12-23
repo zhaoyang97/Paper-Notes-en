@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b1473535b77deb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prune4Web: DOM Tree Pruning Programming for Web Agent
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.21398](https://arxiv.org/abs/2511.21398)  
 **Code**: N/A  
 **Area**: LLM Agent / Web Agent / DOM Processing
-**Keywords**: DOM tree pruning, programmatic filtering, Web Agent, element grounding, scoring function generation
+**Keywords**: DOM tree pruning, programmatic filtering, Web Agent, element grounding, scoring function generation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/](https://en.papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/)  
 
 ## TL;DR
 This paper proposes Prune4Web, a programmatic DOM pruning approach that achieves 25–50× candidate element reduction via "LLM-generated scoring function parameters + fixed heuristic template execution." The three-stage pipeline (Planner decomposes subtasks → Programmatic Filter generates scoring functions to prune DOM → Grounder executes actions) enables a 3B model to achieve 52.4% Step SR on Multimodal-Mind2Web, surpassing all baselines of the same parameter scale and even some 9.6B/32B models, while improving low-level grounding accuracy from 46.8% to 88.28%.

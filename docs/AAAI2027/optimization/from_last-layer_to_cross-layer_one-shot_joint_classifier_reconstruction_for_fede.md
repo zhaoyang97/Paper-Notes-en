@@ -12,12 +12,16 @@ tags:
 content_hash: b8f7a964a1ad2232
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning
 
 **Conference**: AAAI 2027 (acceptance attributed to the author manuscript; not independently verified)  
 **arXiv**: [2610.26953](https://arxiv.org/abs/2610.26953)  
 **Area**: Optimization  
 **Keywords**: federated learning, classifier calibration, secure aggregation, privacy evaluation  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/](https://en.papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/)  
 
 ## TL;DR
 

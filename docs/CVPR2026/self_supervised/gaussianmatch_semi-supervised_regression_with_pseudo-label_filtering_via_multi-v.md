@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f2a43104bf63837f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/gaussianmatch_semi-supervised_regression_with_pseudo-label_filtering_via_multi-v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/gaussianmatch_semi-supervised_regression_with_pseudo-label_filtering_via_multi-v/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianMatch: Semi-Supervised Regression with Pseudo-Label Filtering via Multi-View Gaussian Consistency
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f2a43104bf63837f
 **Code**: https://github.com/pywin/GaussianMatch  
 **Area**: Self-supervised / Semi-supervised Learning  
 **Keywords**: Semi-supervised regression, pseudo-label filtering, multi-view consistency, Gaussian similarity, curriculum learning  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/gaussianmatch_semi-supervised_regression_with_pseudo-label_filtering_via_multi-v/](https://en.papernotes.org/CVPR2026/self_supervised/gaussianmatch_semi-supervised_regression_with_pseudo-label_filtering_via_multi-v/)  
 
 ## TL;DR
 Addressing the challenge in semi-supervised regression (SSR) where continuous outputs lack confidence scores and low-quality pseudo-labels contaminate training, GaussianMatch utilizes the **Gaussian consistency** of predictions from multiple weakly-augmented views of the same sample as a proxy for pseudo-label reliability. It retains only those samples where all views fall within a confidence interval and employs Bayesian variance smoothing to prevent over-filtering. Under the extreme scarcity of 30 labels on UTKFace, it reduces MAE by 15.36% and improves $R^2$ by 50.21%.

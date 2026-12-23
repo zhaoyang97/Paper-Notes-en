@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61566214773cb0ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Facial-R1: Aligning Reasoning and Recognition for Facial Emotion Analysis
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10254](https://arxiv.org/abs/2511.10254)  
 **Code**: [https://github.com/RobitsG/Facial-R1](https://github.com/RobitsG/Facial-R1)  
 **Area**: Human Understanding
-**Keywords**: Facial Emotion Analysis, Reinforcement Learning, Action Unit, Vision-Language Model, GRPO
+**Keywords**: Facial Emotion Analysis, Reinforcement Learning, Action Unit, Vision-Language Model, GRPO  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/](https://en.papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/)  
 
 ## TL;DR
 This paper proposes Facial-R1, a three-stage alignment training framework (SFT → RL → Data Synthesis) that aligns the reasoning process of VLMs with emotion recognition outcomes by treating AU and emotion labels as verifiable reward signals. The framework achieves state-of-the-art performance on 8 benchmarks and introduces the FEA-20K dataset.

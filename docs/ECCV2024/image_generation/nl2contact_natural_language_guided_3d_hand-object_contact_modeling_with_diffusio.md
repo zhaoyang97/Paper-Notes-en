@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 8acd561de0e8b00a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/) for clean math rendering, diagrams, and cross-venue search.
+
 # NL2Contact: Natural Language Guided 3D Hand-Object Contact Modeling with Diffusion Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12727](https://arxiv.org/abs/2407.12727)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/](https://en.papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/)  
 
 ## TL;DR
 

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 35e250988b359879
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diff-ICMH: Harmonizing Machine and Human Vision in Image Compression with Generative Prior
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 35e250988b359879
 - **Authors**: Ruoyu Feng, Yunpeng Qi, Jinming Liu, Yixin Gao, Xin Li, Xin Jin, Zhibo Chen
 - **Affiliation**: USTC, Eastern Institute of Technology (Ningbo)
 - **Code**: https://github.com/RuoyuFeng/Diff-ICMH
+- **Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/](https://en.papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/)
 
 ## TL;DR
 This paper proposes Diff-ICMH, a diffusion-based generative image compression framework that preserves semantic integrity via a Semantic Consistency (SC) loss and activates generative priors via a Tag Guidance Module (TGM). Using a single encoder-decoder and a single bitstream, the framework simultaneously serves 10+ machine intelligence tasks and human visual perception without any task-specific adaptation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96ec63e53a20fc19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cZFgsLq8Gs](https://openreview.net/forum?id=cZFgsLq8Gs)  
 **Code**: https://github.com/ResearAI/DeepScientist  
 **Area**: LLM Agent / Automated Scientific Discovery / Bayesian Optimization  
-**Keywords**: Automated Research, Goal-Oriented Discovery, Bayesian Optimization, Findings Memory, AI Scientist
+**Keywords**: Automated Research, Goal-Oriented Discovery, Bayesian Optimization, Findings Memory, AI Scientist  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/](https://en.papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/)  
 
 ## TL;DR
 DeepScientist models "automated scientific discovery" as a goal-oriented Bayesian optimization problem. Using a continuously accumulating Findings Memory, it iteratively "hypothesizes—implements/verifies—analyzes/generalizes" over a month-level timescale. After consuming over 20,000 GPU hours, generating approximately 5,000 ideas, and verifying about 1,100 of them, it surpassed human 2025 SOTA on three frontier AI tasks by 183.7%, 1.9%, and 7.9% respectively, achieved through the autonomous redesign of core methodologies rather than simple combinations of existing techniques.

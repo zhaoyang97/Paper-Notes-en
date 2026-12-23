@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 69a54656cf7453c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing Pattern Matching and Its Limits on Compositional Task Structures
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VCjlm003WL](https://openreview.net/forum?id=VCjlm003WL)  
 **Code**: https://github.com/kaistAI/coverage-principle  
 **Area**: Learning Theory / Compositional Generalization  
-**Keywords**: Pattern Matching, Functional Equivalence, Coverage Boundary, Sample Complexity, Path Ambiguity
+**Keywords**: Pattern Matching, Functional Equivalence, Coverage Boundary, Sample Complexity, Path Ambiguity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/](https://en.papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/)  
 
 ## TL;DR
 This paper strictly formalizes "pattern matching" in LLMs as **functional equivalence**—where a model safely substitutes between two input fragments only if they are repeatedly observed to produce identical outputs in the same context. Based on this, it defines a decidable and falsifiable **coverage boundary**. It proves data scaling laws for compositional tasks and reveals a structural failure mode called "path ambiguity," drawing a precise line between what pattern matching can and cannot achieve.

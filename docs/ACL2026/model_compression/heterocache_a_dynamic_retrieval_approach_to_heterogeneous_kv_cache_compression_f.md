@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f23496e51255155d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/heterocache_a_dynamic_retrieval_approach_to_heterogeneous_kv_cache_compression_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/heterocache_a_dynamic_retrieval_approach_to_heterogeneous_kv_cache_compression_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeteroCache: A Dynamic Retrieval Approach to Heterogeneous KV Cache Compression for Long-Context LLM Inference
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.13684](https://arxiv.org/abs/2601.13684)  
 **Code**: [GitHub](https://github.com/ponytaill/HeteroCache)  
 **Area**: Model Compression  
-**Keywords**: KV Cache Compression, Attention Head Heterogeneity, Dynamic Retrieval, Intra-layer Redundancy, Asynchronous Prefetching
+**Keywords**: KV Cache Compression, Attention Head Heterogeneity, Dynamic Retrieval, Intra-layer Redundancy, Asynchronous Prefetching  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/heterocache_a_dynamic_retrieval_approach_to_heterogeneous_kv_cache_compression_f/](https://en.papernotes.org/ACL2026/model_compression/heterocache_a_dynamic_retrieval_approach_to_heterogeneous_kv_cache_compression_f/)  
 
 ## TL;DR
 

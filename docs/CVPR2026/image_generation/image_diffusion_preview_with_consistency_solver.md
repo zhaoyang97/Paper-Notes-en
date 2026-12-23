@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 711eb61c3f77c982
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/image_diffusion_preview_with_consistency_solver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/image_diffusion_preview_with_consistency_solver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Diffusion Preview with Consistency Solver
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.13592](https://arxiv.org/abs/2512.13592)  
 **Code**: [https://github.com/G-U-N/consolver](https://github.com/G-U-N/consolver)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion Model Acceleration, ODE Solver, Reinforcement Learning, Preview-and-Refine, Sampling Efficiency
+**Keywords**: Diffusion Model Acceleration, ODE Solver, Reinforcement Learning, Preview-and-Refine, Sampling Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/image_diffusion_preview_with_consistency_solver/](https://en.papernotes.org/CVPR2026/image_generation/image_diffusion_preview_with_consistency_solver/)  
 
 ## TL;DR
 

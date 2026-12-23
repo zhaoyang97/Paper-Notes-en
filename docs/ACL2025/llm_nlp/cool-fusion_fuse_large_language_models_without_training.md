@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13275ea7792581eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cool-Fusion: Fuse Large Language Models without Training
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.19807](https://arxiv.org/abs/2407.19807)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: LLM Fusion, training-free ensemble, perplexity reranking, heterogeneous models, text segment alignment
+**Keywords**: LLM Fusion, training-free ensemble, perplexity reranking, heterogeneous models, text segment alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/](https://en.papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/)  
 
 ## TL;DR
 

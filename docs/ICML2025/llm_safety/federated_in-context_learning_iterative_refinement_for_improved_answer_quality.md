@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d693aea58297c66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated In-Context Learning: Iterative Refinement for Improved Answer Quality
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.07440](https://arxiv.org/abs/2506.07440)  
 **Code**: None  
 **Area**: AI Safety  
-**Keywords**: Federated Learning, In-Context Learning, Question Answering, Iterative Optimization, Communication Efficiency
+**Keywords**: Federated Learning, In-Context Learning, Question Answering, Iterative Optimization, Communication Efficiency  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/](https://en.papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/)  
 
 ## TL;DR
 This paper proposes Fed-ICL, a federated In-Context Learning framework. By leveraging multi-round iterative collaboration between clients and the server, it progressively improves answer quality using high-quality examples scattered across clients without transmitting model parameters, while establishing theoretical convergence guarantees.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf131cce809aebd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/stability_implies_redundancy_delta_attention_selective_halting_for_efficient_lon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/stability_implies_redundancy_delta_attention_selective_halting_for_efficient_lon/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stability Implies Redundancy: Delta Attention Selective Halting for Efficient Long-Context Prefilling
 
 **Conference**: ACL2026  
 **arXiv**: [2604.18103](https://arxiv.org/abs/2604.18103)  
 **Code**: [GitHub](https://github.com/verach3n/DASH)  
 **Area**: Multimodal VLM  
-**Keywords**: Long-context inference, Prefill acceleration, Token pruning, Attention redundancy, Vision-language models
+**Keywords**: Long-context inference, Prefill acceleration, Token pruning, Attention redundancy, Vision-language models  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/stability_implies_redundancy_delta_attention_selective_halting_for_efficient_lon/](https://en.papernotes.org/ACL2026/multimodal_vlm/stability_implies_redundancy_delta_attention_selective_halting_for_efficient_lon/)  
 
 ## TL;DR
 

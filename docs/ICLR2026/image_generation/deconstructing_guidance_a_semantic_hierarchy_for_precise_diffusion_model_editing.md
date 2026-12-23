@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67bfc12d4e703fa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deconstructing Guidance: A Semantic Hierarchy for Precise Diffusion Model Editing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nLikuHmC98](https://openreview.net/forum?id=nLikuHmC98)  
 **Code**: To be open-sourced (source code included in supplementary materials, public after paper publication)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Text-guided image editing, Classifier-Free Guidance, Semantic Scale, Fisher Information, Training-free
+**Keywords**: Text-guided image editing, Classifier-Free Guidance, Semantic Scale, Fisher Information, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/](https://en.papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/)  
 
 ## TL;DR
 This paper discovers that the **magnitude** of the "guidance difference vector" $\Delta\epsilon$ in CFG encodes the semantic scale of editing (objects = large magnitude, background = small magnitude). Using the Tweedie formula, this is proven to be an inevitable consequence of Fisher information density. Based on this, the training-free, plug-and-play Prism-Edit is proposed. By hierarchically deconstructing guidance signals and **directionally amplifying** suppressed background signals, it makes the long-standing challenge of "background modification" stable and controllable for the first time.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9b45e057eca4dabb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Limitations and Power of NP-Oracle-Based Functional Synthesis Techniques
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.20572](https://arxiv.org/abs/2512.20572)  
 **Code**: None  
 **Area**: Theoretical Computer Science / Formal Methods
-**Keywords**: Functional Synthesis, Skolem Functions, NP Oracle, Computational Complexity, Interpolation Methods
+**Keywords**: Functional Synthesis, Skolem Functions, NP Oracle, Computational Complexity, Interpolation Methods  
+**Web**: [https://en.papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/](https://en.papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c4150fcb6bb2bd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/projflow_projection_sampling_with_flow_matching_for_zero-shot_exact_spatial_moti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/projflow_projection_sampling_with_flow_matching_for_zero-shot_exact_spatial_moti/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProjFlow: Projection Sampling with Flow Matching for Zero-Shot Exact Spatial Motion Control
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Watanabe_ProjFlow_Projection_Sampling_with_Flow_Matching_for_Zero_Shot_Exact_Spatial_CVPR_20_26_paper.html)  
 **Code**: Not provided (No public link in the paper) ⚠️ Subject to original text  
 **Area**: Human Motion Generation / 3D Vision / Diffusion & Flow Matching  
-**Keywords**: Flow Matching, Spatial Motion Control, Linear Inverse Problems, Projection Sampling, Kinematic Metric
+**Keywords**: Flow Matching, Spatial Motion Control, Linear Inverse Problems, Projection Sampling, Kinematic Metric  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/projflow_projection_sampling_with_flow_matching_for_zero-shot_exact_spatial_moti/](https://en.papernotes.org/CVPR2026/image_generation/projflow_projection_sampling_with_flow_matching_for_zero-shot_exact_spatial_moti/)  
 
 ## TL;DR
 The authors unify a broad category of human motion control tasks (trajectory following, 2D→3D lifting, motion completion, cyclic actions, etc.) into linear inverse problems. They propose ProjFlow—a training-free flow matching sampler that utilizes closed-form projections at each denoising step to pull "clean motion estimates" onto the constraint set. By incorporating a "kinematic-aware metric" that encodes skeleton topology, corrections are propagated coordinately along the bones, achieving **exact** satisfaction of hard constraints under zero-shot conditions without inner-loop optimization while maintaining motion naturalness.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c3bfd4602560d495
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond RLHF and NLHF: Population-Proportional Alignment under an Axiomatic Framework
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c3bfd4602560d495
 **Code**: Experimental code included in supplementary materials  
 **Area**: AI Alignment / Social Choice Theory  
 **Keywords**: RLHF, NLHF, Preference Learning, Social Choice Theory, Population-Proportional Alignment, Axiomatic Framework  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/](https://en.papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/)  
 
 ## TL;DR
 This paper proposes a preference learning framework based on social choice theory axioms. It infers a feasibility set of evaluator population distributions from pairwise comparison data and constructs policies satisfying Population-Proportional Alignment (PPA) and Population Bounded Manipulability (PBM) axioms.

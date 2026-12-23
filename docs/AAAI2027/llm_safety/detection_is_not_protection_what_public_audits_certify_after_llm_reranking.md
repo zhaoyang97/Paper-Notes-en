@@ -14,12 +14,16 @@ tags:
 content_hash: 9f50a67a644912e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/detection_is_not_protection_what_public_audits_certify_after_llm_reranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/detection_is_not_protection_what_public_audits_certify_after_llm_reranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detection Is Not Protection: What Public Audits Certify After LLM Reranking
 
 **Conference**: AAAI2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.11532](https://arxiv.org/abs/2612.11532)  
 **Area**: Safety  
 **Keywords**: LLM reranking, public auditing, partial identification, correctness floor, batch commitment  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/detection_is_not_protection_what_public_audits_certify_after_llm_reranking/](https://en.papernotes.org/AAAI2027/llm_safety/detection_is_not_protection_what_public_audits_certify_after_llm_reranking/)  
 
 ## TL;DR
 

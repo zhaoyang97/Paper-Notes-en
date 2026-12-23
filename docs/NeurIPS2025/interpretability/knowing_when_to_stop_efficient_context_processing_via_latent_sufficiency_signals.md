@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46364aa61c898cba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.01025](https://arxiv.org/abs/2502.01025)  
 **Code**: [GitHub](https://github.com/ruoyuxie/when-to-stop)  
 **Area**: Interpretability
-**Keywords**: Dynamic context cutoff, attention head probing, information sufficiency, inference efficiency, KV cache
+**Keywords**: Dynamic context cutoff, attention head probing, information sufficiency, inference efficiency, KV cache  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/](https://en.papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/)  
 
 ## TL;DR
 This paper proposes dynamic context cutoff, which trains lightweight classifiers to detect "information sufficiency signals" encoded in specific Transformer attention heads, enabling the model to determine when sufficient context has been gathered and terminate processing early. On 6 QA datasets, the method achieves an average accuracy improvement of 3.4% while reducing token consumption by 1.33×.

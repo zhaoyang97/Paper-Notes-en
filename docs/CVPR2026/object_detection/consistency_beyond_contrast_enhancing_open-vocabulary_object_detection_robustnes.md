@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7da52dbae03001ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistency Beyond Contrast: Enhancing Open-Vocabulary Object Detection Robustness via Contextual Consistency Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7da52dbae03001ae
 **Code**: https://github.com/bozhao-li/CCL  
 **Area**: Open-Vocabulary Object Detection  
 **Keywords**: Open-vocabulary detection, contextual consistency, data generation, background robustness, cross-modal alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/](https://en.papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/)  
 
 ## TL;DR
 This paper discovers that open-vocabulary detectors output features that drift significantly when the same object appears in different backgrounds (background overfitting). It proposes the CCL framework, which utilizes diffusion models to generate paired "same-object-different-background" samples (CBDG) and enforces background invariance through an intra-class contrastive consistency loss (CCLoss). This approach achieves gains of +16.3 AP on OmniLabel and +14.9 AP on D3 with zero additional inference overhead and model-agnostic properties.

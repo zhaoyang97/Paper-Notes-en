@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: 0b2c1da8107dc13a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Auction: Generative Auction towards LLM-Native Advertising
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.10551](https://arxiv.org/abs/2512.10551)  
 **Area**: AIGC Detection  
 **Keywords**: LLM-native advertising, generative auction, preference alignment, mechanism design, first-price auction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/](https://en.papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/)  
 
 ## TL;DR
 LLM-Auction introduces the first learning-based generative auction mechanism that unifies auction allocation and text generation into a single preference alignment framework, internalizing response-level externalities in a single forward pass while achieving state-of-the-art allocation efficiency and provable incentive guarantees.

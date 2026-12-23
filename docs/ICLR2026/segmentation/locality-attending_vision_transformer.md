@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a2238b301fb8955b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locality-Attending Vision Transformer
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.04892](https://arxiv.org/abs/2603.04892)  
 **Code**: [GitHub](https://github.com/sinahmr/LocAtViT/)  
 **Area**: Segmentation  
-**Keywords**: Vision Transformer, Local Attention, Gaussian Kernel, Patch Representation Refinement, Dense Prediction, Segmentation Improvement
+**Keywords**: Vision Transformer, Local Attention, Gaussian Kernel, Patch Representation Refinement, Dense Prediction, Segmentation Improvement  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/](https://en.papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/)  
 
 ## TL;DR
 

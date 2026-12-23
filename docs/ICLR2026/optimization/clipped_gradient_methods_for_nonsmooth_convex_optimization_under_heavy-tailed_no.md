@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d26619322070d62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clipped Gradient Methods for Nonsmooth Convex Optimization under Heavy-Tailed Noise: A Refined Analysis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2dbLeXDe39](https://openreview.net/forum?id=2dbLeXDe39)  
 **Code**: None (Pure theoretical paper)  
 **Area**: optimization  
-**Keywords**: heavy-tailed noise, gradient clipping, high-probability convergence, nonsmooth convex optimization, effective dimension
+**Keywords**: heavy-tailed noise, gradient clipping, high-probability convergence, nonsmooth convex optimization, effective dimension  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/](https://en.papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/)  
 
 ## TL;DR
 This paper provides a more refined convergence analysis for Clipped SGD under heavy-tailed noise. By utilizing Freedman’s inequality more effectively and providing tighter clipping error bounds, the authors accelerate the known optimal high-probability convergence rates by a factor of $\mathrm{poly}(1/d_{\mathrm{eff}})$ ($d_{\mathrm{eff}}$ is the "generalized effective dimension" defined by the authors). Furthermore, the results for expected convergence **break existing lower bounds** and perfectly match (i.e., are optimal) the newly proven lower bounds.

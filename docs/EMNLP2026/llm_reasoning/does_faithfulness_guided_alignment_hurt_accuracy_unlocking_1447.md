@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 3814b0691365d4c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Faithfulness-Guided Alignment Hurt Accuracy? Unlocking Accurate and Faithful Post-Retrieval Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1447/)  
 **Code**: [https://github.com/Ameame1/CRAFT](https://github.com/Ameame1/CRAFT)  
 **Area**: LLM Reasoning  
-**Keywords**: Retrieval-Augmented Generation, Multi-hop QA, Faithfulness Alignment, Reinforcement Learning, Process Supervision
+**Keywords**: Retrieval-Augmented Generation, Multi-hop QA, Faithfulness Alignment, Reinforcement Learning, Process Supervision  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/](https://en.papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/)  
 
 ## TL;DR
 Addressing the "right-answer-wrong-reason" shortcut dilemma in multi-hop retrieval-augmented generation (RAG), this paper presents CRAFT, a reinforcement learning framework that couples structured, machine-auditable reasoning traces with a dual-reward design (deterministic rules plus decoupled LLM semantic judge auditing), demonstrating that faithfulness alignment promotes rather than sacrifices task accuracy from 1.5B parameters upward.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7b1441d01ff43b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Reasoning: Towards Unified Mathematical Reasoning in Large Language Models via a Multi-Paradigm Perspective
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.11110](https://arxiv.org/abs/2501.11110)  
 **Code**: [https://github.com/microsoft/CoR](https://github.com/microsoft/CoR)  
 **Area**: LLM Reasoning  
-**Keywords**: Mathematical Reasoning, Multi-Paradigm Reasoning, Theorem Proving, Arithmetic Calculation, Progressive Training
+**Keywords**: Mathematical Reasoning, Multi-Paradigm Reasoning, Theorem Proving, Arithmetic Calculation, Progressive Training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/](https://en.papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/)  
 
 ## TL;DR
 Proposed the Chain-of-Reasoning (CoR) framework, which unifies three paradigms—Natural Language Reasoning (NLR), Algorithmic Reasoning (AR), and Symbolic Reasoning (SR)—into a single reasoning chain. Guided by a Progressive Paradigm Training (PPT) strategy, a 7B model (CoR-Math-7B) achieves a 41% accuracy improvement over GPT-4o on theorem proving under zero-shot settings, and outperforms reinforcement learning (RL) methods by 15% on the MATH benchmark.

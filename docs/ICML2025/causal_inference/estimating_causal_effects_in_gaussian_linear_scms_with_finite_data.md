@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35c744835fb69d8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/estimating_causal_effects_in_gaussian_linear_scms_with_finite_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/estimating_causal_effects_in_gaussian_linear_scms_with_finite_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating Causal Effects in Gaussian Linear SCMs with Finite Data
 
 **Conference**: ICML 2025  
 **arXiv**: [2601.04673](https://arxiv.org/abs/2601.04673)  
 **Code**: None  
 **Area**: Causal Inference  
-**Keywords**: Structural Causal Models, Gaussian Linear SCMs, EM Algorithm, Causal Effect Estimation, Latent Confounders
+**Keywords**: Structural Causal Models, Gaussian Linear SCMs, EM Algorithm, Causal Effect Estimation, Latent Confounders  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/estimating_causal_effects_in_gaussian_linear_scms_with_finite_data/](https://en.papernotes.org/ICML2025/causal_inference/estimating_causal_effects_in_gaussian_linear_scms_with_finite_data/)  
 
 ## TL;DR
 

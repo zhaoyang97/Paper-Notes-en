@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1aea46f0aa48720c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/one_filters_all_a_generalist_filter_for_state_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/one_filters_all_a_generalist_filter_for_state_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Filters All: A Generalist Filter for State Estimation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20051](https://arxiv.org/abs/2509.20051)  
 **Code**: Available  
 **Area**: Self-Supervised Learning / State Estimation
-**Keywords**: LLM reprogramming, state estimation, Bayesian filtering, System-as-Prompt, generalist filter
+**Keywords**: LLM reprogramming, state estimation, Bayesian filtering, System-as-Prompt, generalist filter  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/one_filters_all_a_generalist_filter_for_state_estimation/](https://en.papernotes.org/NeurIPS2025/self_supervised/one_filters_all_a_generalist_filter_for_state_estimation/)  
 
 ## TL;DR
 

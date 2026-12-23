@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 028181f6853e5b4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTOM: Test-Time Optimization and Memorization for Compositional Video Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.07940](https://arxiv.org/abs/2510.07940)  
 **Code**: [https://ttom-t2v.github.io/](https://ttom-t2v.github.io/)  
 **Area**: Video Generation / Compositional Reasoning  
-**Keywords**: Test-time Optimization, Compositional Video Generation, Parameter Memorization, Spatio-temporal Layout, Attention Alignment
+**Keywords**: Test-time Optimization, Compositional Video Generation, Parameter Memorization, Spatio-temporal Layout, Attention Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/)  
 
 ## TL;DR
 The TTOM framework is proposed to align the attention of video generation models with LLM-generated spatio-temporal layouts during inference by optimizing newly added parameters. A parameter memorization mechanism is utilized to store historical optimization contexts for reuse, achieving relative improvements of 34% (CogVideoX) and 14% (Wan2.1) on T2V-CompBench.

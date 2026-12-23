@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7eef36a8960b212
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/cad-vae_leveraging_correlation-aware_latents_for_comprehensive_fair_disentanglem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/cad-vae_leveraging_correlation-aware_latents_for_comprehensive_fair_disentanglem/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAD-VAE: Leveraging Correlation-Aware Latents for Comprehensive Fair Disentanglement
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.07938](https://arxiv.org/abs/2503.07938)  
 **Code**: None  
 **Area**: Image Generation / Fairness
-**Keywords**: fair disentanglement, VAE, conditional mutual information, correlation-aware, counterfactual fairness
+**Keywords**: fair disentanglement, VAE, conditional mutual information, correlation-aware, counterfactual fairness  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/cad-vae_leveraging_correlation-aware_latents_for_comprehensive_fair_disentanglem/](https://en.papernotes.org/AAAI2026/image_generation/cad-vae_leveraging_correlation-aware_latents_for_comprehensive_fair_disentanglem/)  
 
 ## TL;DR
 CAD-VAE introduces a correlation-aware latent code to capture shared information between target and sensitive attributes, achieves disentanglement by directly minimizing conditional mutual information, and employs a relevance-driven optimization strategy to precisely regulate the shared code, attaining state-of-the-art performance on fair representation learning, counterfactual generation, and fair image editing.

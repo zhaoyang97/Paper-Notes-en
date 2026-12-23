@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b46521d2a4f885c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/evaluating_visual_and_cultural_interpretation_the_k-viscuit_benchmark_with_human/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/evaluating_visual_and_cultural_interpretation_the_k-viscuit_benchmark_with_human/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Visual and Cultural Interpretation: The K-Viscuit Benchmark with Human-VLM Collaboration
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.16469](https://arxiv.org/abs/2406.16469)  
 **Code**: [Yes](https://huggingface.co/datasets/ddehun/k-viscuit) (Dataset)  
 **Area**: Multimodal VLMs  
-**Keywords**: Cultural Understanding, VLM Benchmark, Korean Culture, Human-VLM Collaboration, Multiple-Choice Visual Question Answering
+**Keywords**: Cultural Understanding, VLM Benchmark, Korean Culture, Human-VLM Collaboration, Multiple-Choice Visual Question Answering  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/evaluating_visual_and_cultural_interpretation_the_k-viscuit_benchmark_with_human/](https://en.papernotes.org/ACL2025/multimodal_vlm/evaluating_visual_and_cultural_interpretation_the_k-viscuit_benchmark_with_human/)  
 
 ## TL;DR
 

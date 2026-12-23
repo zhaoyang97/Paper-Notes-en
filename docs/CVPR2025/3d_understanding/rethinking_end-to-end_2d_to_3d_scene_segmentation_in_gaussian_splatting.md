@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72751038680d506b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/rethinking_end-to-end_2d_to_3d_scene_segmentation_in_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/rethinking_end-to-end_2d_to_3d_scene_segmentation_in_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking End-to-End 2D to 3D Scene Segmentation in Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14029](https://arxiv.org/abs/2503.14029)  
 **Code**: [GitHub](https://github.com/Runsong123/Unified-Lift)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Scene Segmentation, Gaussian Splatting, 2D-to-3D Lifting, Object-level Codebook, End-to-End Segmentation
+**Keywords**: 3D Scene Segmentation, Gaussian Splatting, 2D-to-3D Lifting, Object-level Codebook, End-to-End Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/rethinking_end-to-end_2d_to_3d_scene_segmentation_in_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_understanding/rethinking_end-to-end_2d_to_3d_scene_segmentation_in_gaussian_splatting/)  
 
 ## TL;DR
 

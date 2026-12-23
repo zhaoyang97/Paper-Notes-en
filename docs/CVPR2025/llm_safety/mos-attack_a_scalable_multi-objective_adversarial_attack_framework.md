@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 747e6a6944a0be8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/mos-attack_a_scalable_multi-objective_adversarial_attack_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/mos-attack_a_scalable_multi-objective_adversarial_attack_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOS-Attack: A Scalable Multi-Objective Adversarial Attack Framework
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.07251](https://arxiv.org/abs/2501.07251)  
 **Code**: [GitHub](https://github.com/pgg3/MOS-Attack)  
 **Area**: Safety  
-**Keywords**: Adversarial Attack, Multi-Objective Optimization, Loss Function Synergy, Set-based Optimization, Robustness Evaluation
+**Keywords**: Adversarial Attack, Multi-Objective Optimization, Loss Function Synergy, Set-based Optimization, Robustness Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/mos-attack_a_scalable_multi-objective_adversarial_attack_framework/](https://en.papernotes.org/CVPR2025/llm_safety/mos-attack_a_scalable_multi-objective_adversarial_attack_framework/)  
 
 ## TL;DR
 

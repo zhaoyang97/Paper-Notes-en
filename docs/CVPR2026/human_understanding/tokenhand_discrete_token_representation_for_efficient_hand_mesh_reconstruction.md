@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d8eae445fa37de3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenHand: Discrete Token Representation for Efficient Hand Mesh Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_TokenHand_Discrete_Token_Representation_for_Efficient_Hand_Mesh_Reconstruction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Hand mesh reconstruction, discrete tokens, vector quantization, classification-based reconstruction, real-time inference
+**Keywords**: Hand mesh reconstruction, discrete tokens, vector quantization, classification-based reconstruction, real-time inference  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/](https://en.papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/)  
 
 ## TL;DR
 TokenHand encodes a 3D hand into $M$ discrete tokens within a shared codebook and reframes "single-image hand mesh reconstruction" from a regression problem to a token classification problem. The classifier predicts the category of each token, while a pre-trained lightweight decoder restores the 778-vertex mesh without post-processing. It achieves a PA-MPJPE of 5.7mm at 65 FPS with only 3.0M parameters on FreiHAND.

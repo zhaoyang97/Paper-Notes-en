@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26eb2c677aec16d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/psbd_prediction_shift_uncertainty_unlocks_backdoor_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/psbd_prediction_shift_uncertainty_unlocks_backdoor_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSBD: Prediction Shift Uncertainty Unlocks Backdoor Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.05826](https://arxiv.org/abs/2406.05826)  
 **Code**: [GitHub](https://github.com/WL-619/PSBD)  
 **Area**: Safety  
-**Keywords**: Backdoor Detection, Prediction Shift, Dropout Uncertainty, Neuron Bias, Adversarial Robustness
+**Keywords**: Backdoor Detection, Prediction Shift, Dropout Uncertainty, Neuron Bias, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/psbd_prediction_shift_uncertainty_unlocks_backdoor_detection/](https://en.papernotes.org/CVPR2025/llm_safety/psbd_prediction_shift_uncertainty_unlocks_backdoor_detection/)  
 
 ## TL;DR
 

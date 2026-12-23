@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7ed297ba85006af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/aligning_agents_via_planning_a_benchmark_for_trajectory-level_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/aligning_agents_via_planning_a_benchmark_for_trajectory-level_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Agents via Planning: A Benchmark for Trajectory-Level Reward Modeling
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08178](https://arxiv.org/abs/2604.08178)  
 **Code**: None (To be released after corporate approval)  
 **Area**: LLM Alignment  
-**Keywords**: Reward Models, Agent Evaluation, Trajectory-Level Preferences, Tool Calling, Planning Benchmark
+**Keywords**: Reward Models, Agent Evaluation, Trajectory-Level Preferences, Tool Calling, Planning Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/aligning_agents_via_planning_a_benchmark_for_trajectory-level_reward_modeling/](https://en.papernotes.org/ACL2026/llm_alignment/aligning_agents_via_planning_a_benchmark_for_trajectory-level_reward_modeling/)  
 
 ## TL;DR
 

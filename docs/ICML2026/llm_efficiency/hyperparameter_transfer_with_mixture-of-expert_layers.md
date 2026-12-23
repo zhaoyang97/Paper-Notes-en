@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b07c9fa539b571bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperparameter Transfer with Mixture-of-Experts Layers
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.20205](https://arxiv.org/abs/2601.20205)  
 **Code**: None  
 **Area**: LLM Efficiency / MoE / Hyperparameter Transfer  
-**Keywords**: μP, CompleteP, MoE scaling, DMFT, Zero-shot hyperparameter transfer
+**Keywords**: μP, CompleteP, MoE scaling, DMFT, Zero-shot hyperparameter transfer  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/](https://en.papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/)  
 
 ## TL;DR
 This paper extends the maximal update parametrization (μP/CompleteP) to sparse MoE Transformers. It defines initialization and learning rate (LR) scaling rules for routers, expert up/down projections, and expert biases when model width, depth, number of experts, and expert width are simultaneously scaled. Using a three-level Mean-Field Dynamical Mean Field Theory (DMFT), the authors prove that this parametrization possesses a scale-invariant limit as $n_{\text{embd}}, n_{\text{exp}}, n_{\text{hid}}, L \to \infty$ (at fixed activation sparsity $\kappa$). Optimal LRs and initializations can be directly reused from 38M active parameter base models to 2B parameter MoEs. MoEs trained with zero-shot hyperparameters achieve performance comparable to or better than dense GPT2 speedrun models at equivalent active parameter counts.

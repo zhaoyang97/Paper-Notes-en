@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87115c4bd7aeab9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADVICE: Answer-Dependent Verbalized Confidence Estimation
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.10913](https://arxiv.org/abs/2510.10913)  
 **Code**: None  
 **Area**: LLM Evaluation / Confidence Calibration  
-**Keywords**: verbalized confidence, calibration, answer-grounded, contrastive fine-tuning, overconfidence
+**Keywords**: verbalized confidence, calibration, answer-grounded, contrastive fine-tuning, overconfidence  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/](https://en.papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/)  
 
 ## TL;DR
 This paper diagnoses the root cause of LLM verbalized overconfidence as "confidence hardly depends on the generated answer" through JSD and attribution analysis. It proposes ADVICE, a lightweight contrastive fine-tuning framework using answer pairs, which employs JSD/Margin/Sum losses to force the confidence distribution for correct answers to be significantly higher than for incorrect ones. This reduces Gemma2-9b's ECE on TriviaQA from 21.9% to 6.2% while maintaining task accuracy.

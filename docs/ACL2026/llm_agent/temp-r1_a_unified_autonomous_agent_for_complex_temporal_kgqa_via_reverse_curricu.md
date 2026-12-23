@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e134a59f7ebc7a32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temp-R1: A Unified Autonomous Agent for Complex Temporal KGQA via Reverse Curriculum Reinforcement Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.18296](https://arxiv.org/abs/2601.18296)  
 **Code**: https://github.com/zjukg/Temp-R1  
 **Area**: LLM Agent / Temporal Knowledge Graph Question Answering  
-**Keywords**: Temporal KGQA, Autonomous Agent, GRPO, Reverse Curriculum, Tool Calling
+**Keywords**: Temporal KGQA, Autonomous Agent, GRPO, Reverse Curriculum, Tool Calling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/](https://en.papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/)  
 
 ## TL;DR
 Temp-R1 transforms Temporal Knowledge Graph Question Answering (TKGQA) from manually designed fixed prompt workflows into an autonomous agent trainable via reinforcement learning. By employing explicit internal actions, SFT cold start, GRPO, and a "hard-first" reverse curriculum, it outperforms strong baselines driven by GPT-4o/DeepSeek-V3 using an 8B open-source model.

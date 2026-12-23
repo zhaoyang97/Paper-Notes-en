@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f81fbcdf38ca5229
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/towards_self-robust_llms_intrinsic_prompt_noise_resistance_via_coipo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/towards_self-robust_llms_intrinsic_prompt_noise_resistance_via_coipo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Self-Robust LLMs: Intrinsic Prompt Noise Resistance via CoIPO
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TUd3c7Vr1z](https://openreview.net/forum?id=TUd3c7Vr1z)  
 **Code**: https://github.com/vegetable-yx/CoIPO  
 **Area**: Alignment RLHF / LLM Robustness  
-**Keywords**: Prompt Noise Robustness, Inverse DPO, Contrastive Learning, Preference Optimization, Mutual Information
+**Keywords**: Prompt Noise Robustness, Inverse DPO, Contrastive Learning, Preference Optimization, Mutual Information  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/towards_self-robust_llms_intrinsic_prompt_noise_resistance_via_coipo/](https://en.papernotes.org/ICLR2026/llm_alignment/towards_self-robust_llms_intrinsic_prompt_noise_resistance_via_coipo/)  
 
 ## TL;DR
 This paper proposes CoIPO (Contrastive Learning + Inverse DPO) to ensure LLMs produce outputs consistent with clean prompts when facing noisy prompts (typos, word substitutions, syntactic perturbations). Without relying on external pre-processing tools, it embeds intrinsic robustness into the model during training, outperforming the current SOTA (CoIN) by an average accuracy of 3.64% on the self-constructed NoisyPromptBench.

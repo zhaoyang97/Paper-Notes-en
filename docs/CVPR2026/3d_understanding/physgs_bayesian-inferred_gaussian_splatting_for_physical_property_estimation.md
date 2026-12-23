@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef94ac9471aff7bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/physgs_bayesian-inferred_gaussian_splatting_for_physical_property_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/physgs_bayesian-inferred_gaussian_splatting_for_physical_property_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysGS: Bayesian-Inferred Gaussian Splatting for Physical Property Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18570](https://arxiv.org/abs/2511.18570)  
 **Code**: [Project Home](https://samchopra2003.github.io/physgs)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Physical property estimation, Bayesian inference, 3D Gaussian Splatting, Uncertainty quantification, Vision-language models
+**Keywords**: Physical property estimation, Bayesian inference, 3D Gaussian Splatting, Uncertainty quantification, Vision-language models  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/physgs_bayesian-inferred_gaussian_splatting_for_physical_property_estimation/](https://en.papernotes.org/CVPR2026/3d_understanding/physgs_bayesian-inferred_gaussian_splatting_for_physical_property_estimation/)  
 
 ## TL;DR
 PhysGS is proposed to embed Bayesian inference into the 3D Gaussian Splatting pipeline, utilizing Vision-Language Model (VLM) priors and multi-view confidence-weighted updates to achieve point-wise probabilistic estimation and uncertainty quantification of physical properties (friction, hardness, density, stiffness). It achieves a 22.8% improvement in Absolute Percentage Error (APE) for mass estimation and a 61.2% reduction in Shore hardness error compared to NeRF2Physics.

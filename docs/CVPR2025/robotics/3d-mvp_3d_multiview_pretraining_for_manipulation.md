@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ab7da4a3a4cb8c64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/3d-mvp_3d_multiview_pretraining_for_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/3d-mvp_3d_multiview_pretraining_for_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-MVP: 3D Multiview Pretraining for Robotic Manipulation
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: ab7da4a3a4cb8c64
 **Code**: [https://jasonqsy.github.io/3DMVP](https://jasonqsy.github.io/3DMVP)  
 **Area**: Robotics / Self-Supervised Learning / 3D Vision Pretraining  
 **Keywords**: Masked Autoencoder, Multiview Pretraining, Robotic Manipulation, RVT, Objaverse  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/3d-mvp_3d_multiview_pretraining_for_manipulation/](https://en.papernotes.org/CVPR2025/robotics/3d-mvp_3d_multiview_pretraining_for_manipulation/)  
 
 ## TL;DR
 This paper proposes 3D-MVP, which extends Masked Autoencoder pretraining from 2D to a 3D multiview setting. By pretraining the multiview Transformer encoder of RVT on 200K 3D objects from Objaverse, downstream fine-tuning improves the average success rate on RLBench from 62.9% to 67.5% and significantly enhances robustness against environmental variations (such as texture, size, and lighting) on COLOSSEUM.

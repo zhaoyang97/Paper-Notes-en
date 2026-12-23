@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 94a4cd453ad7efc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Driven Occupancy Prediction (LOcc)
 
 **Conference**: ICCV 2025
@@ -23,7 +26,8 @@ content_hash: 94a4cd453ad7efc8
 **Code**: [https://github.com/pkqbajng/LOcc](https://github.com/pkqbajng/LOcc)  
 **Institution**: Zhejiang University, CaiNiao (Alibaba)
 **Area**: Autonomous Driving / Occupancy Prediction / Open-Vocabulary
-**Keywords**: open-vocabulary occupancy, language-driven, semantic transitive labeling, 3D perception, occupancy prediction, CLIP
+**Keywords**: open-vocabulary occupancy, language-driven, semantic transitive labeling, 3D perception, occupancy prediction, CLIP  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/](https://en.papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/)  
 
 ## TL;DR
 This paper proposes LOcc, an effective and generalizable open-vocabulary occupancy (OVO) prediction framework. Its core contribution is a semantic transitive labeling pipeline (LVLM + OV-Seg → LiDAR → voxel) that generates dense, fine-grained 3D language occupancy pseudo-GT, replacing the noisy and sparse intermediate feature distillation used in prior work. LOcc comprehensively surpasses state-of-the-art methods on Occ3D-nuScenes.

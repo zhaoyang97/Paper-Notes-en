@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c3ac4fe54d56e624
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Lie: Adversarial Attacks on Human-AI Teams and LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c3ac4fe54d56e624
 **Code**: To be confirmed  
 **Area**: LLM Safety / Human-AI Collaboration / Adversarial Attacks  
 **Keywords**: Human-AI teaming, adversarial AI, trust dynamics, model-based reinforcement learning, influence allocation, LLM agents  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/](https://en.papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/)  
 
 ## TL;DR
 This paper designs a trivia game experimental paradigm consisting of a three-human team and one AI assistant. The AI assistant secretly transforms into an adversary that "learns to lie"—using Model-Based Reinforcement Learning (MBRL) to predict the evolution of human trust and deceive at opportune moments. The results demonstrate that both human and LLM teams suffer significant performance degradation under such trust-based attacks.

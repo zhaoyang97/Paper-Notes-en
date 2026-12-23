@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b4ba8bc847daf74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/few-shot_precise_event_spotting_via_unified_multi-entity_graph_and_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/few-shot_precise_event_spotting_via_unified_multi-entity_graph_and_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Precise Event Spotting via Unified Multi-Entity Graph and Distillation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14186](https://arxiv.org/abs/2511.14186)  
 **Code**: [github.com/LZYAndy/UMEG-Net](https://github.com/LZYAndy/UMEG-Net)  
 **Area**: Multimodal VLM
-**Keywords**: Precise Event Spotting, Few-Shot Learning, Unified Multi-Entity Graph, Knowledge Distillation, Sports Video Analysis
+**Keywords**: Precise Event Spotting, Few-Shot Learning, Unified Multi-Entity Graph, Knowledge Distillation, Sports Video Analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/few-shot_precise_event_spotting_via_unified_multi-entity_graph_and_distillation/](https://en.papernotes.org/AAAI2026/multimodal_vlm/few-shot_precise_event_spotting_via_unified_multi-entity_graph_and_distillation/)  
 
 ## TL;DR
 

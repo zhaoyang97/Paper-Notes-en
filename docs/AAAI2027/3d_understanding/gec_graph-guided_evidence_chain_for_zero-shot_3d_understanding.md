@@ -11,6 +11,10 @@ tags:
   - Evidence Chains
 content_hash: dd56e8bb20938f8d
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -18,6 +22,7 @@ content_hash: dd56e8bb20938f8d
 **Paper**: [Project page](https://yjw1805.github.io/GEC-Chain/)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: zero-shot 3D understanding, 3D visual grounding, spatial relations, geometric view graph, evidence chain  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding/](https://en.papernotes.org/AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding/)  
 
 ## TL;DR
 

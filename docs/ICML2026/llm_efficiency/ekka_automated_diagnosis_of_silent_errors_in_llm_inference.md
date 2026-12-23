@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23a4018700afcce9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/ekka_automated_diagnosis_of_silent_errors_in_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/ekka_automated_diagnosis_of_silent_errors_in_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ekka: Automated Diagnosis of Silent Errors in LLM Inference
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04594](https://arxiv.org/abs/2606.04594)  
 **Code**: TBD  
 **Area**: LLM Efficiency / LLM Serving Systems / Automated Debugging  
-**Keywords**: Silent Errors, Differential Debugging, LLM Inference Frameworks, Agentic Debugging, Activation Alignment
+**Keywords**: Silent Errors, Differential Debugging, LLM Inference Frameworks, Agentic Debugging, Activation Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/ekka_automated_diagnosis_of_silent_errors_in_llm_inference/](https://en.papernotes.org/ICML2026/llm_efficiency/ekka_automated_diagnosis_of_silent_errors_in_llm_inference/)  
 
 ## TL;DR
 Ekka models the diagnosis of silent errors in LLM serving frameworks—where outputs degrade without explicit errors—as a differential debugging task using reference implementations like HuggingFace as an oracle. By employing an agentic pipeline of "component mapping $\rightarrow$ activation alignment $\rightarrow$ change-point analysis," it automatically localizes problematic modules. Ekka achieves a diagnosis accuracy of 80% pass@1 / 88% pass@5 across 17 real-world vLLM/SGLang issues and discovered 4 hidden bugs confirmed by developers.

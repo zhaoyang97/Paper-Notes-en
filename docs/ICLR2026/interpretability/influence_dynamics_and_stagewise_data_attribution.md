@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 91612a6d29bf15ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Influence Dynamics and Stagewise Data Attribution
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 91612a6d29bf15ef
 **Code**: To be confirmed  
 **Area**: Interpretability / Developmental Interpretability  
 **Keywords**: Training data attribution, influence functions, singular learning theory, stagewise learning, Bayesian influence functions, phase transitions  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/](https://en.papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/)  
 
 ## TL;DR
 This paper uses Singular Learning Theory (SLT) to upgrade "training data attribution" from a static perspective to a **stagewise perspective**: it proves that the influence of one sample on another is not fixed but undergoes **sign flips** and **peaks** at phase transition points of model development, verifying this prediction using Bayesian Influence Functions (BIF) on both toy models and real language models.

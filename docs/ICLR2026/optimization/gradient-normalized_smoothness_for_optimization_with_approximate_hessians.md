@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 60448c7609b3c8c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Normalized Smoothness for Optimization with Approximate Hessians
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 60448c7609b3c8c9
 **Code**: [https://github.com/epfml/grad-norm-smooth](https://github.com/epfml/grad-norm-smooth)  
 **Area**: optimization  
 **Keywords**: second-order optimization, approximate Hessian, gradient-regularized Newton method, global convergence, adaptive step size, Fisher/Gauss-Newton  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/](https://en.papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/)  
 
 ## TL;DR
 This paper proposes "Gradient-Normalized Smoothness," a problem-agnostic local characterization that enables gradient-regularized Newton-type methods using approximate Hessians to automatically adapt to the correct smoothness class, recovering optimal global convergence rates of exact Newton methods on both convex and non-convex objectives.

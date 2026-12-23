@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1b9fe848da02a27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuCNet: Quantum Deep Learning Driven Multi-Circuit Network for Remote Sensing Image Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Komal_QuCNet_Quantum_Deep_Learning_Driven_Multi-Circuit_Network_for_Remote_Sensing_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Remote Sensing Image Classification / Quantum Deep Learning  
-**Keywords**: Hybrid Quantum-Classical Networks, Trainable Quantum Circuits, Expressibility Analysis, Weight Sharing, Remote Sensing Scene Classification
+**Keywords**: Hybrid Quantum-Classical Networks, Trainable Quantum Circuits, Expressibility Analysis, Weight Sharing, Remote Sensing Scene Classification  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/](https://en.papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/)  
 
 ## TL;DR
 QuCNet integrates an ultra-lightweight convolutional encoder with 16 parallel 4-qubit Trainable Quantum Circuits (TQCs). It employs "Hybrid Cyclic Weight Sharing (HCWS)" to manage 16 circuits with only 64 independent parameters and utilizes KL divergence expressibility analysis to select gate sequences that avoid barren plateaus. Ultimately, it achieves higher accuracy than classical CNNs on 7 remote sensing benchmarks using only 87k parameters (85× smaller than similar hybrid models) and completes hardware inference on real IBM quantum processors.

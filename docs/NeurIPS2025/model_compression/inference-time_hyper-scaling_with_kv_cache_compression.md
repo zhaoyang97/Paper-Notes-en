@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f53f5e4bd1abf40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/inference-time_hyper-scaling_with_kv_cache_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/inference-time_hyper-scaling_with_kv_cache_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Hyper-Scaling with KV Cache Compression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05345](https://arxiv.org/abs/2506.05345)  
 **Code**: [HuggingFace Models](https://huggingface.co/nvidia/Qwen3-8B-DMS-8x) (NVIDIA Open Source)  
 **Area**: Model Compression / Inference Acceleration
-**Keywords**: KV Cache Compression, Inference-Time Scaling, Sparse Attention, Dynamic Memory Sparsification, Long-Sequence Reasoning
+**Keywords**: KV Cache Compression, Inference-Time Scaling, Sparse Attention, Dynamic Memory Sparsification, Long-Sequence Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/inference-time_hyper-scaling_with_kv_cache_compression/](https://en.papernotes.org/NeurIPS2025/model_compression/inference-time_hyper-scaling_with_kv_cache_compression/)  
 
 ## TL;DR
 

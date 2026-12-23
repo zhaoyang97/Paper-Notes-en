@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 1e6fd1f0687f6c46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/evolution_of_concepts_in_language_model_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/evolution_of_concepts_in_language_model_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolution of Concepts in Language Model Pre-Training
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.17196](https://arxiv.org/abs/2509.17196)  
 **Code**: [GitHub](https://github.com/OpenMOSS/Language-Model-SAEs)  
 **Area**: Interpretability  
-**Keywords**: Mechanistic Interpretability, crosscoders, sparse autoencoders, training dynamics, feature evolution, pre-training, Pythia
+**Keywords**: Mechanistic Interpretability, crosscoders, sparse autoencoders, training dynamics, feature evolution, pre-training, Pythia  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/evolution_of_concepts_in_language_model_pre-training/](https://en.papernotes.org/ICLR2026/interpretability/evolution_of_concepts_in_language_model_pre-training/)  
 
 ## TL;DR
 

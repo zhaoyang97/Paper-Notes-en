@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c69b3c8ec2a8fa37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OracleFusion: Assisting the Decipherment of Oracle Bone Script with Structurally Constrained Semantic Typography
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21101](https://arxiv.org/abs/2506.21101)  
 **Code**: [GitHub](https://github.com/lcs0215/OracleFusion)  
 **Area**: Multimodal VLM / Oracle Bone Script Decipherment / Semantic Typography
-**Keywords**: oracle bone script, semantic typography, MLLM, vector graphics generation, spatial awareness reasoning, score distillation
+**Keywords**: oracle bone script, semantic typography, MLLM, vector graphics generation, spatial awareness reasoning, score distillation  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/](https://en.papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/)  
 
 ## TL;DR
 This paper proposes OracleFusion, a two-stage semantic typography framework. Stage 1 employs MLLM-enhanced Spatial Awareness Reasoning (SAR) to analyze the glyph structure of oracle bone script (OBS) and localize key components. Stage 2 introduces Structural Oracle Vector Fusion (SOVF), which generates semantically enriched vector glyphs through glyph structure constraints and skeleton-preserving losses, conveying semantic meaning while preserving original glyph integrity to assist expert decipherment of undeciphered OBS characters.

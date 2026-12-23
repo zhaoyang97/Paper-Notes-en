@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1a6a177c6f34f7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/) for clean math rendering, diagrams, and cross-venue search.
+
 # TPV: Parameter Perturbations Through the Lens of Test Prediction Variance
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: a1a6a177c6f34f7f
 **Code**: Marked as "Code Available Here" in the paper (specific repository on the arXiv page)  
 **Area**: Optimization  
 **Keywords**: Prediction Variance, Parameter Perturbations, Benign Overfitting, Wide Minima, Training Set Model Selection  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/](https://en.papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/)  
 
 ## TL;DR
 The authors formalize the "local prediction sensitivity of a trained model to parameter perturbations" as Test Prediction Variance (TPV). They prove that under a first-order approximation, TPV reduces to a trace form $\mathrm{Tr}(H_{\mathrm{eff}}C)$, unifying SGD noise, label noise, quantization, and pruning within a curvature-covariance framework. A stability theorem is provided to estimate TPV using only the training set, leading to the label-free pruning criterion JBR and model selection signals that do not require test labels.

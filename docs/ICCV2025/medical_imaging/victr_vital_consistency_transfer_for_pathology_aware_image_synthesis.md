@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d4fe964a285bcd94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/victr_vital_consistency_transfer_for_pathology_aware_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/victr_vital_consistency_transfer_for_pathology_aware_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViCTr: Vital Consistency Transfer for Pathology Aware Image Synthesis
 
 ## Metadata
@@ -18,6 +21,7 @@ content_hash: d4fe964a285bcd94
 - **Code**: [GitHub](https://github.com/Onkarsus13/ViCTr-2D) / [Weights](https://huggingface.co/onkarsus13/ViCTr-2D)
 - **Area**: Medical Imaging / Medical Image Synthesis
 - **Keywords**: Medical image synthesis, Rectified Flow, Tweedie's Formula, pathology-aware, liver cirrhosis, data augmentation, LoRA
+- **Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/victr_vital_consistency_transfer_for_pathology_aware_image_synthesis/](https://en.papernotes.org/ICCV2025/medical_imaging/victr_vital_consistency_transfer_for_pathology_aware_image_synthesis/)
 
 ## TL;DR
 

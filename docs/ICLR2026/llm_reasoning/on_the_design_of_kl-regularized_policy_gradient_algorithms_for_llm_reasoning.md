@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d1dc1865a4aadfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Design of KL-Regularized Policy Gradient Algorithms for LLM Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.17508](https://arxiv.org/abs/2505.17508)  
 **Code**: [https://github.com/complex-reasoning/RPG](https://github.com/complex-reasoning/RPG)  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: KL Regularization, Policy Gradient, LLM Reasoning, GRPO, REINFORCE
+**Keywords**: KL Regularization, Policy Gradient, LLM Reasoning, GRPO, REINFORCE  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/)  
 
 ## TL;DR
 

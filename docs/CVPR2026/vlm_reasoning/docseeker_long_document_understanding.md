@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5614db628e8e2e5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/docseeker_long_document_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/docseeker_long_document_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # DocSeeker: Structured Visual Reasoning with Evidence Grounding for Long Document Understanding
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.12812](https://arxiv.org/abs/2604.12812)  
 **Code**: [https://github.com/yh-hust/DocSeeker](https://github.com/yh-hust/DocSeeker)  
 **Area**: Multimodal VLM / Document Understanding  
-**Keywords**: Long document understanding, evidence grounding, structured reasoning, reinforcement learning, visual RAG
+**Keywords**: Long document understanding, evidence grounding, structured reasoning, reinforcement learning, visual RAG  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/docseeker_long_document_understanding/](https://en.papernotes.org/CVPR2026/vlm_reasoning/docseeker_long_document_understanding/)  
 
 ## TL;DR
 

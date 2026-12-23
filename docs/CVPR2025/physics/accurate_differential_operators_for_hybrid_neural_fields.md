@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23cf3dae189b4eac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accurate Differential Operators for Hybrid Neural Fields
 
 **Conference**: CVPR 2025  
 **arXiv**: [2312.05984](https://arxiv.org/abs/2312.05984)  
 **Code**: [https://justachetan.github.io/hnf-derivatives/](https://justachetan.github.io/hnf-derivatives/)  
 **Area**: Scientific Computing / 3D Vision  
-**Keywords**: Hybrid Neural Fields, Differential Operators, Local Polynomial Fitting, High-frequency Noise, SDF
+**Keywords**: Hybrid Neural Fields, Differential Operators, Local Polynomial Fitting, High-frequency Noise, SDF  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/](https://en.papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/)  
 
 ## TL;DR
 

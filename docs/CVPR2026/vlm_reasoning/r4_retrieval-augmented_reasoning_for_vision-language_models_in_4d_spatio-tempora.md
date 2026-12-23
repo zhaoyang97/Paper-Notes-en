@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db26ec7596e2d594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/) for clean math rendering, diagrams, and cross-venue search.
+
 # R4: Retrieval-Augmented Reasoning for Vision-Language Models in 4D Spatio-Temporal Space
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sohn_R4_Retrieval-Augmented_Reasoning_for_Vision-Language_Models_in_4D_Spatio-Temporal_Space_CVPR_2026_paper.html)  
 **Code**: To be open-sourced (Authors declare availability upon publication)  
 **Area**: Multimodal VLM / Embodied Reasoning  
-**Keywords**: Retrieval-Augmented Reasoning, 4D Spatio-Temporal Memory, Embodied QA, Training-free, Multi-agent Collaboration
+**Keywords**: Retrieval-Augmented Reasoning, 4D Spatio-Temporal Memory, Embodied QA, Training-free, Multi-agent Collaboration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/](https://en.papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/)  
 
 ## TL;DR
 R4 attaches a continuously growing "4D Spatio-Temporal Knowledge Base" (semantics + 3D space + time) to frozen Vision-Language Models. During reasoning, it decomposes natural language queries into three keys—semantic, spatial, and temporal—to retrieve evidence from this memory and iteratively inject it into the VLM. Without training any parameters, R4 enables VLMs to recall objects seen minutes ago, reason about occluded or disappeared entities, and coordinate across multiple agents, significantly outperforming strong baselines like GPT-5 and o3 on embodied QA and navigation benchmarks.

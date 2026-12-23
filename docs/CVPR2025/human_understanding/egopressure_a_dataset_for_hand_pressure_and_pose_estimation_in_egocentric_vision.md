@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99d1eef66d8e8d61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/egopressure_a_dataset_for_hand_pressure_and_pose_estimation_in_egocentric_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/egopressure_a_dataset_for_hand_pressure_and_pose_estimation_in_egocentric_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoPressure: A Dataset for Hand Pressure and Pose Estimation in Egocentric Vision
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.02224](https://arxiv.org/abs/2409.02224)  
 **Code**: [https://yiming-zhao.github.io/EgoPressure/](https://yiming-zhao.github.io/EgoPressure/)  
 **Area**: Human Understanding  
-**Keywords**: Hand Pose Estimation, Pressure Sensing, Egocentric Vision, Multi-view Annotation, Hand-Object Interaction
+**Keywords**: Hand Pose Estimation, Pressure Sensing, Egocentric Vision, Multi-view Annotation, Hand-Object Interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/egopressure_a_dataset_for_hand_pressure_and_pose_estimation_in_egocentric_vision/](https://en.papernotes.org/CVPR2025/human_understanding/egopressure_a_dataset_for_hand_pressure_and_pose_estimation_in_egocentric_vision/)  
 
 ## TL;DR
 

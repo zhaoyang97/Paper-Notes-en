@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8174f68a152961f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/adios_antibody_development_via_opponent_shaping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/adios_antibody_development_via_opponent_shaping/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADIOS: Antibody Development via Opponent Shaping
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.10588](https://arxiv.org/abs/2409.10588)  
 **Code**: [github.com/olakalisz/adios](https://github.com/olakalisz/adios)  
 **Area**: Computational Biology / Antibody Design  
-**Keywords**: Opponent Shaping, Antibody Design, Viral Escape, Meta-Learning, Game Theory
+**Keywords**: Opponent Shaping, Antibody Design, Viral Escape, Meta-Learning, Game Theory  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/adios_antibody_development_via_opponent_shaping/](https://en.papernotes.org/ICML2025/computational_biology/adios_antibody_development_via_opponent_shaping/)  
 
 ## TL;DR
 

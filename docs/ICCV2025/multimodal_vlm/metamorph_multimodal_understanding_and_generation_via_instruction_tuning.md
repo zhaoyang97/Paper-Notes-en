@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6fd8eec20778aaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaMorph: Multimodal Understanding and Generation via Instruction Tuning
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.14164](https://arxiv.org/abs/2412.14164)  
 **Code**: [Project Page](https://tsb0601.github.io/metamorph)  
 **Area**: Multimodal / Vision-Language Model
-**Keywords**: [VPiT, Unified Multimodal Model, Visual Generation, Instruction Tuning, Continuous Visual Tokens]
+**Keywords**: [VPiT, Unified Multimodal Model, Visual Generation, Instruction Tuning, Continuous Visual Tokens]  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/](https://en.papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/)  
 
 ## TL;DR
 

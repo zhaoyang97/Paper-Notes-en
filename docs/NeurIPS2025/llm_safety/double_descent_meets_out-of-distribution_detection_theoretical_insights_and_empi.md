@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0d8b54c7c163076
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Double Descent Meets Out-of-Distribution Detection: Theoretical Insights and Empirical Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.02184](https://arxiv.org/abs/2411.02184)  
 **Code**: Available (link provided in paper)  
 **Area**: Safety  
-**Keywords**: double descent, OOD detection, model complexity, random matrix theory, Neural Collapse
+**Keywords**: double descent, OOD detection, model complexity, random matrix theory, Neural Collapse  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/](https://en.papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/)  
 
 ## TL;DR
 This paper is the first to reveal a double descent phenomenon in post-hoc OOD detection—OOD detection performance exhibits a valley near the interpolation threshold as model width increases, then recovers—provides a theoretical explanation via random matrix theory, and proposes an NC1 criterion based on Neural Collapse to identify the optimal model complexity regime.

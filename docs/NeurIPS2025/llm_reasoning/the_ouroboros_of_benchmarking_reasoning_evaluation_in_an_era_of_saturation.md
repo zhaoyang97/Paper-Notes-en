@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf28e45f9086d0e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_ouroboros_of_benchmarking_reasoning_evaluation_in_an_era_of_saturation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_ouroboros_of_benchmarking_reasoning_evaluation_in_an_era_of_saturation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Ouroboros of Benchmarking: Reasoning Evaluation in an Era of Saturation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01365](https://arxiv.org/abs/2511.01365)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: benchmark saturation, reasoning evaluation, large language models, leaderboards, ouroboros cycle, benchmark saturation
+**Keywords**: benchmark saturation, reasoning evaluation, large language models, leaderboards, ouroboros cycle, benchmark saturation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_ouroboros_of_benchmarking_reasoning_evaluation_in_an_era_of_saturation/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_ouroboros_of_benchmarking_reasoning_evaluation_in_an_era_of_saturation/)  
 
 ## TL;DR
 

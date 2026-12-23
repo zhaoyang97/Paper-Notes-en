@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22d6264baa404b2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Embed-Audio: Leveraging Multimodal LLMs for Robust Audio-Text Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18360](https://arxiv.org/abs/2604.18360)  
 **Code**: [Web Demo](https://omni-embed-audio.github.io)  
 **Area**: Multimodal VLM / Audio Retrieval  
-**Keywords**: Audio-text retrieval, CLAP, Multimodal LLM, User-Intent Queries, Hard negative discrimination
+**Keywords**: Audio-text retrieval, CLAP, Multimodal LLM, User-Intent Queries, Hard negative discrimination  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/](https://en.papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/)  
 
 ## TL;DR
 This paper proposes OEA (Omni-Embed-Audio), which leverages multimodal LLMs as a unified encoder to construct a retrieval-oriented audio-text embedding space. It introduces the User-Intent Queries (UIQ) benchmark and hard negative discrimination metrics (HNSR/TFR). The study finds that the LLM backbone significantly outperforms the CLAP series in T2T retrieval (+22%) and hard negative discrimination (+4.3%p HNSR@10).

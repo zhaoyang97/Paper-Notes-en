@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 9ad8ba46f690fc98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniFlow: A Unified Pixel Flow Tokenizer for Visual Understanding and Generation
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 9ad8ba46f690fc98
 - **Code**: Not released
 - **Area**: Visual Understanding & Generation / Unified Tokenizer
 - **Keywords**: Unified tokenizer, visual encoder, flow matching, self-distillation, image reconstruction and generation
+- **Web**: [https://en.papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/](https://en.papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/)
 
 ## TL;DR
 

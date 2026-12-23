@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6417bed5b3c6d612
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-evolving LLM agents with in-distribution Optimization
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07367](https://arxiv.org/abs/2606.07367)  
 **Code**: [qevolve.github.io](https://qevolve.github.io/)  
 **Area**: LLM Agent / Reinforcement Learning / Process Reward  
-**Keywords**: Self-evolving agents, Process reward, Implicit Q-learning, Credit assignment, In-distribution optimization
+**Keywords**: Self-evolving agents, Process reward, Implicit Q-learning, Credit assignment, In-distribution optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/](https://en.papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/)  
 
 ## TL;DR
 Q-Evolve enables LLM agents to learn an "in-distribution critic" on a fixed hybrid offline dataset. It automatically assigns process rewards to each step using advantage estimation and updates via a behavior-proximal policy optimization. The entire process remains within the data distribution, achieving stable self-evolution on AlfWorld, WebShop, and ScienceWorld with significantly fewer environment interactions.

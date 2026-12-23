@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e8dfbf0b0d65dc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/bugsweeper_function-level_detection_of_smart_contract_vulnerabilities_using_grap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/bugsweeper_function-level_detection_of_smart_contract_vulnerabilities_using_grap/) for clean math rendering, diagrams, and cross-venue search.
+
 # BugSweeper: Function-Level Detection of Smart Contract Vulnerabilities Using Graph Neural Networks
 
 **Conference**: AAAI2026  
 **arXiv**: [2512.09385](https://arxiv.org/abs/2512.09385)  
 **Code**: To be confirmed  
 **Area**: Graph Learning  
-**Keywords**: Smart Contract, Vulnerability Detection, graph neural network, Abstract Syntax Tree, Pooling
+**Keywords**: Smart Contract, Vulnerability Detection, graph neural network, Abstract Syntax Tree, Pooling  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/bugsweeper_function-level_detection_of_smart_contract_vulnerabilities_using_grap/](https://en.papernotes.org/AAAI2026/graph_learning/bugsweeper_function-level_detection_of_smart_contract_vulnerabilities_using_grap/)  
 
 ## TL;DR
 

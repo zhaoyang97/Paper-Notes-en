@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0f4ac3780a19a59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/) for clean math rendering, diagrams, and cross-venue search.
+
 # DenseNets Reloaded: Paradigm Shift Beyond ResNets and ViTs
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: b0f4ac3780a19a59
 **Code**: [https://github.com/naver-ai/rdnet](https://github.com/naver-ai/rdnet)  
 **Area**: Network Architecture Design  
 **Keywords**: DenseNet, Dense connection, Feature concatenation, ConvNeXt, Modernization  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/](https://en.papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/)  
 
 ## TL;DR
 Revisiting the dense concatenation shortcut of DenseNet, this paper proposes RDNet (Revitalized DenseNet) through a systematic modernization (wider and shallower architecture, modernized blocks, enlarged intermediate dimensions, more transition layers, etc.). RDNet outperforms Swin Transformer, ConvNeXt, and DeiT-III on ImageNet-1K, proving the powerful potential of concatenation as an underestimated paradigm.

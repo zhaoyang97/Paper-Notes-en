@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0424ec952d6158a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # VSF: Simple, Efficient, and Effective Negative Guidance in Few-Step Image Generation Models By Value Sign Flip
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W2NINfoVtN](https://openreview.net/forum?id=W2NINfoVtN)  
 **Code**: https://github.com/weathon/VSF  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Negative Guidance, Few-step Diffusion, Attention Modulation, Value Sign Flip, MMDiT
+**Keywords**: Negative Guidance, Few-step Diffusion, Attention Modulation, Value Sign Flip, MMDiT  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/](https://en.papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/)  
 
 ## TL;DR
 To address the inability of distilled few-step (1-8 steps) diffusion/flow-matching models to utilize CFG for negative prompts, this paper proposes Value Sign Flip (VSF). By flipping the sign of negative prompt values within the attention mechanism, VSF achieves token-level, adaptive cancellation of undesirable content across layers, steps, and regions. With nearly zero extra overhead, it improves negative compliance from 0.32–0.38 to 0.42–0.55, even outperforming CFG in non-few-step models.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f3c27eef42c5bd85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/intra-view_and_inter-view_correlation_guided_multi-view_novel_class_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/intra-view_and_inter-view_correlation_guided_multi-view_novel_class_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intra-view and Inter-view Correlation Guided Multi-view Novel Class Discovery
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.12029](https://arxiv.org/abs/2507.12029)  
 **Code**: N/A  
 **Area**: Other
-**Keywords**: Novel Class Discovery, Multi-view Learning, Matrix Factorization, View Weighting, Clustering
+**Keywords**: Novel Class Discovery, Multi-view Learning, Matrix Factorization, View Weighting, Clustering  
+**Web**: [https://en.papernotes.org/ICCV2025/others/intra-view_and_inter-view_correlation_guided_multi-view_novel_class_discovery/](https://en.papernotes.org/ICCV2025/others/intra-view_and_inter-view_correlation_guided_multi-view_novel_class_discovery/)  
 
 ## TL;DR
 

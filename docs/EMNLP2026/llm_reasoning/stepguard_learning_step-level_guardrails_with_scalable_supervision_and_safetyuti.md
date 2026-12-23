@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 5b87291e2b62a7b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/) for clean math rendering, diagrams, and cross-venue search.
+
 # StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety–Utility Balancing
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1073/)  
 **Code**: [https://zheng977.github.io/StepGuard/](https://zheng977.github.io/StepGuard/)  
 **Area**: LLM Reasoning  
-**Keywords**: Agent Guardrails, Step-Level Monitoring, Synthetic Data Engine, Reinforcement Learning Calibration, Safety–Utility Balance
+**Keywords**: Agent Guardrails, Step-Level Monitoring, Synthetic Data Engine, Reinforcement Learning Calibration, Safety–Utility Balance  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/](https://en.papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/)  
 
 ## TL;DR
 Addressing tool execution vulnerabilities and defense bias in autonomous LLM agents, StepGuard combines a prefix-aligned synthetic data engine (StepGen) with accuracy-gap-driven on-policy reinforcement learning (Balance-GRPO) to build a proactive 4B step-level guardrail, cutting attack success rates by 77.3% with only a 2.8-point sacrifice in benign task utility.

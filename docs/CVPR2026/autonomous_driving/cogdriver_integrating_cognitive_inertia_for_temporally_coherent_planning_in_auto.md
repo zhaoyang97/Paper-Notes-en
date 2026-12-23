@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f19b95ab1d2b39f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogDriver: Integrating Cognitive Inertia for Temporally Coherent Planning in Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_CogDriver_Integrating_Cognitive_Inertia_for_Temporally_Coherent_Planning_in_Autonomous_CVPR_2026_paper.html)  
 **Code**: None (The paper provides a Project link "CogDriver", but the specific repository URL is not public; ⚠️ refer to the original text)  
 **Area**: Autonomous Driving / Multi-modal VLM  
-**Keywords**: End-to-end Planning, Cognitive Inertia, Temporal Coherence, Vision-Language-Action, Knowledge Distillation
+**Keywords**: End-to-end Planning, Cognitive Inertia, Temporal Coherence, Vision-Language-Action, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/](https://en.papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/)  
 
 ## TL;DR
 CogDriver explicitly injects "cognitive inertia"—the natural persistence of human intent—into end-to-end driving systems. It utilizes a multi-view spatiotemporal MLLM to automatically label VLA datasets with continuous narratives while integrating a Sparse Temporal Consistency Module (TCM) within the agent to maintain stable internal states. This prevents decision jitter; it achieves a 22% increase in Driving Score on Bench2Drive and a 21% reduction in L2 error on nuScenes, sets a new SOTA.

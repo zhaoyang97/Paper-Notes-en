@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: aeab0360dc6fdd66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # EigenScore: OOD Detection using Posterior Covariance in Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dq64kthckN](https://openreview.net/forum?id=Dq64kthckN)  
 **Area**: Safety  
-**Keywords**: OOD Detection, Diffusion Models, Posterior Covariance, Eigenvalue Spectrum, Denoising Uncertainty
+**Keywords**: OOD Detection, Diffusion Models, Posterior Covariance, Eigenvalue Spectrum, Denoising Uncertainty  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/](https://en.papernotes.org/ICLR2026/llm_safety/eigenscore_ood_detection_using_posterior_covariance_in_diffusion_models/)  
 
 ## TL;DR
 This paper proposes **EigenScore**: when a diffusion model trained on InD data is applied to OOD samples, the denoising posterior covariance systematically expands along principal directions. By using the **eigenvalue spectrum** (sum of top-K eigenvalues) as a distribution shift signal—estimated efficiently using Jacobian-free subspace iteration—the method achieves SOTA average AUROC on standard OOD benchmarks (approximately 2% higher than the best baseline), remaining robust even in near-OOD scenarios such as CIFAR-10 vs CIFAR-100.

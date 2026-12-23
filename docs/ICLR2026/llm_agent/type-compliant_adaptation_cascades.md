@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e4a49a36a096f201
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/) for clean math rendering, diagrams, and cross-venue search.
+
 # Type-Compliant Adaptation Cascades: Adapting Programmatic LM Workflows to Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aJmXct3igl](https://openreview.net/forum?id=aJmXct3igl)  
 **Area**: Agent / LLM Workflows  
-**Keywords**: Typed Probabilistic Programs, LM Workflow Adaptation, PEFT, MC-EM, Unnormalized Likelihood
+**Keywords**: Typed Probabilistic Programs, LM Workflow Adaptation, PEFT, MC-EM, Unnormalized Likelihood  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/](https://en.papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/)  
 
 ## TL;DR
 This paper recasts workflows composed of multiple LLM calls and deterministic logic as "typed unnormalized probabilistic programs." By using lightweight PEFT adapters as learnable parameters and a TACSTaR (MC-EM) training algorithm—proven unbiased even when dropping the partition function gradient—the entire pipeline can be trained end-to-end via gradients. This approach significantly outperforms discrete prompt optimization baselines like DSPy on structured reasoning tasks such as FinQA and MGSM-SymPy.

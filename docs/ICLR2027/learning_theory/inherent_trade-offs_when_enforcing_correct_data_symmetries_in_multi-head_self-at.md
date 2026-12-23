@@ -14,13 +14,17 @@ date: 2026-12-18
 content_hash: 8ce01d2681eb6b7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.30417](https://arxiv.org/abs/2608.30417)  
 **OpenReview**: [https://openreview.net/forum?id=rGUbthevD0](https://openreview.net/forum?id=rGUbthevD0)  
 **Area**: Learning Theory  
-**Keywords**: equivariant multi-head self-attention, expressivity trade-off, neuroalgebraic geometry, group representation theory, mechanistic interpretability
+**Keywords**: equivariant multi-head self-attention, expressivity trade-off, neuroalgebraic geometry, group representation theory, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/](https://en.papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/)  
 
 ## TL;DR
 This paper gives a complete structural characterization of group-equivariant multi-head self-attention (MHSA), proves via algebraic geometry that any fixed same-size polynomial parameterization enforcing exact equivariance covers at most one of combinatorially many Zariski-irreducible components and therefore sacrifices expressivity, and demonstrates that the predicted head-cluster orbits emerge naturally in modular addition and vision transformer experiments.

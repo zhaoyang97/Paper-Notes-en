@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fdf6224f6556dbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Copresheaf Topological Neural Networks: A Generalized Deep Learning Framework
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21251](https://arxiv.org/abs/2505.21251)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Topological Neural Networks, Copresheaf, Combinatorial Complex, Message Passing, Anisotropic Representation Learning
+**Keywords**: Topological Neural Networks, Copresheaf, Combinatorial Complex, Message Passing, Anisotropic Representation Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/](https://en.papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/)  
 
 ## TL;DR
 This paper proposes Copresheaf Topological Neural Networks (CTNNs), which leverage the algebraic-topological notion of copresheaves to define directional, heterogeneous message passing on combinatorial complexes. The framework unifies CNNs, GNNs, Transformers, Sheaf Neural Networks, and Topological Neural Networks as special cases, and surpasses conventional baselines on physics simulation, graph classification, and higher-order complex classification tasks.

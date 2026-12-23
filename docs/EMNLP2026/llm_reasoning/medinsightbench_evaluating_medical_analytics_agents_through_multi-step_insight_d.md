@@ -15,12 +15,16 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/medinsightbench_evaluating_medical_analytics_agents_through_multi-step_insight_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/medinsightbench_evaluating_medical_analytics_agents_through_multi-step_insight_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedInsightBench: Evaluating Medical Analytics Agents Through Multi-Step Insight Discovery in Multi-modal Medical Data
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1272/)  
 **Area**: LLM Reasoning  
 **Keywords**: Multimodal Medical Insights, Agentic Collaborative Reasoning, Visual Root Finding, Adaptive Follow-Up Questioning, Knowledge Routing  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/medinsightbench_evaluating_medical_analytics_agents_through_multi-step_insight_d/](https://en.papernotes.org/EMNLP2026/llm_reasoning/medinsightbench_evaluating_medical_analytics_agents_through_multi-step_insight_d/)  
 
 ## TL;DR
 To tackle the widespread failure of Large Multimodal Models in complex pathological reasoning—where models stagnate at surface-level descriptions and ungrounded hallucinations—this paper establishes MedInsightBench (332 cases, 3,933 insights) and proposes MedInsightAgent, a multi-agent framework combining visual root finding, grounded insight analysis, and adaptive follow-up questioning, boosting Qwen3-VL-32B to 0.5242 G-Eval F1 and 0.4995 Novelty.

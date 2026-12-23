@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 583c00371ad64fda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/autotraces_autoregressive_trajectory_forecasting_via_multimodal_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/autotraces_autoregressive_trajectory_forecasting_via_multimodal_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoTraces: Autoregressive Trajectory Forecasting via Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 583c00371ad64fda
 **Code**: Not disclosed  
 **Area**: Multimodal VLM  
 **Keywords**: Trajectory prediction, Multimodal LLM, Autoregressive generation, Trajectory tokenization, Social navigation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/autotraces_autoregressive_trajectory_forecasting_via_multimodal_large_language_m/](https://en.papernotes.org/CVPR2026/multimodal_vlm/autotraces_autoregressive_trajectory_forecasting_via_multimodal_large_language_m/)  
 
 ## TL;DR
 AutoTraces extends a multimodal LLM (LLaVA-Video) by introducing a `<point>` token with a corresponding Point Encoder/Head representation. This maps 2D waypoints into the LLM latent space, allowing the model to predict future robotic trajectories point-by-point through native autoregressive mechanisms. Combined with automatically generated Chain-of-Thought (CoT) reasoning and two-stage training, it outperforms SOTA models on the SCAND dataset in long-horizon, cross-scenario, and variable-length forecasting.

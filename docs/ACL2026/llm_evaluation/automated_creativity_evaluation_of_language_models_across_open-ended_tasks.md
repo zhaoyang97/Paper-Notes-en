@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77c1ed9423b230d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/automated_creativity_evaluation_of_language_models_across_open-ended_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/automated_creativity_evaluation_of_language_models_across_open-ended_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Creativity Evaluation of Language Models Across Open-Ended Tasks
 
 **Conference**: ACL 2024  
 **arXiv**: [2606.11762](https://arxiv.org/abs/2606.11762)  
 **Code**: https://github.com/tanminsen/creativity-eval  
 **Area**: LLM Evaluation / Creativity Assessment  
-**Keywords**: Creativity Evaluation, Semantic Entropy, Multi-agent Judging, Divergent Thinking, Convergent Thinking
+**Keywords**: Creativity Evaluation, Semantic Entropy, Multi-agent Judging, Divergent Thinking, Convergent Thinking  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/automated_creativity_evaluation_of_language_models_across_open-ended_tasks/](https://en.papernotes.org/ACL2026/llm_evaluation/automated_creativity_evaluation_of_language_models_across_open-ended_tasks/)  
 
 ## TL;DR
 This paper proposes an **automated, task-decoupled, and reference-free** framework to quantify LLM creativity. "Semantic Entropy" is employed to measure divergent creativity (novelty and diversity of ideas), while "Retrieval-based Multi-agent Judging" measures convergent creativity (whether the solution effectively addresses the problem). The study systematically uncovers the impact of model scale, temperature, and reasoning capabilities on creativity across three domains: problem-solving, scientific hypothesis generation, and creative writing.

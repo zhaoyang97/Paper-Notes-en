@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: b61b6d7db5cb1a64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/) for clean math rendering, diagrams, and cross-venue search.
+
 # TUMIX: Multi-Agent Test-Time Scaling with Tool-Use Mixture
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HBm3MFtszH](https://openreview.net/forum?id=HBm3MFtszH)  
 **Area**: LLM Reasoning / Multi-Agent / Test-Time Scaling  
-**Keywords**: Tool-Augmentation, Test-Time Scaling, Multi-Agent Ensemble, Code Interpreter, Web Search, LLM-as-Judge
+**Keywords**: Tool-Augmentation, Test-Time Scaling, Multi-Agent Ensemble, Code Interpreter, Web Search, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/](https://en.papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/)  
 
 ## TL;DR
 TUMIX enables a single LLM to derive 15 agents with distinct tool-use strategies (pure text / code / search / code+search, etc.), letting them answer in parallel and refine answers across rounds via sharing. It uses LLM-as-Judge for adaptive early stopping plus majority voting to select the final answer. On HLE, GPQA, and AIME, it achieves an average improvement of 3.55% over the strongest tool-augmented test-time scaling baselines with nearly identical inference costs.

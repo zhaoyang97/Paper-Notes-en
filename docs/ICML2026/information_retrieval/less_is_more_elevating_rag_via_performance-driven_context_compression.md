@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b83b09b18cf2889
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less Is More: Elevating RAG via Performance-Driven Context Compression
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.19282](https://arxiv.org/abs/2508.19282)  
 **Code**: https://github.com/ziqiangcui/CORE-RAG-ICML26 (Available)  
 **Area**: Information Retrieval / RAG / Context Compression  
-**Keywords**: RAG, Context Compression, GRPO, Knowledge Distillation, Performance-driven
+**Keywords**: RAG, Context Compression, GRPO, Knowledge Distillation, Performance-driven  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/](https://en.papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/)  
 
 ## TL;DR
 CORE-RAG trains a 1.5B small compressor using GRPO reinforcement learning with "performance-as-reward," compressing retrieved top-k documents into summaries of ~3% original length. It not only avoids performance degradation but also achieves an average improvement of 3.3 EM over full-context RAG across four QA benchmarks.

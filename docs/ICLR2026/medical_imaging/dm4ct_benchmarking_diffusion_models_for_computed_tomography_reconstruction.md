@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 013017ccc1556d7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DM4CT: Benchmarking Diffusion Models for Computed Tomography Reconstruction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.18589](https://arxiv.org/abs/2602.18589)  
 **Code**: [Available](https://github.com/DM4CT/DM4CT)  
 **Area**: Medical Imaging  
-**Keywords**: CT reconstruction, Diffusion models, benchmark, inverse problems, sparse-view reconstruction
+**Keywords**: CT reconstruction, Diffusion models, benchmark, inverse problems, sparse-view reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction/](https://en.papernotes.org/ICLR2026/medical_imaging/dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction/)  
 
 ## TL;DR
 

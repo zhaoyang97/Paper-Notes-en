@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9259ee45db9ee4c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Transferable Targeted Attacks with Feature Tuning Mixup
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15553](https://arxiv.org/abs/2411.15553)  
 **Code**: [https://github.com/uhiu/feature-tuning-mixup](https://github.com/uhiu/feature-tuning-mixup)  
 **Area**: Others  
-**Keywords**: Adversarial Attack, Transferable Attack, Feature Perturbation, Mixup, Black-box Attack
+**Keywords**: Adversarial Attack, Transferable Attack, Feature Perturbation, Mixup, Black-box Attack  
+**Web**: [https://en.papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/](https://en.papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/)  
 
 ## TL;DR
 Proposed FTM (Feature Tuning Mixup) to improve the transferability of targeted adversarial attacks by mixing optimized attack-specific perturbations and random clean perturbations in the feature space of the surrogate model. Using a momentum-based stochastic update strategy to maintain computational efficiency, the average success rate across 14 black-box models is improved from 74.6% to 77.4%.

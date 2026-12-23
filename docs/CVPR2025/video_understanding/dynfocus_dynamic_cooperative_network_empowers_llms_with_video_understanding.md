@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 357c26f4dbbc8242
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/dynfocus_dynamic_cooperative_network_empowers_llms_with_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/dynfocus_dynamic_cooperative_network_empowers_llms_with_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynFocus: Dynamic Cooperative Network Empowers LLMs with Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.12355](https://arxiv.org/abs/2411.12355)  
 **Code**: [https://github.com/Simon98-AI/DynFocus](https://github.com/Simon98-AI/DynFocus)  
 **Area**: Video Understanding  
-**Keywords**: Video Understanding, Dynamic Encoding, Memory-Efficient, Large Language Models, Token Compression
+**Keywords**: Video Understanding, Dynamic Encoding, Memory-Efficient, Large Language Models, Token Compression  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/dynfocus_dynamic_cooperative_network_empowers_llms_with_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/dynfocus_dynamic_cooperative_network_empowers_llms_with_video_understanding/)  
 
 ## TL;DR
 

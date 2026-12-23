@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c43c316010024fdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoDecom: Decomposing Information for Defending Against Privacy Leakage in Split Inference
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.13365](https://arxiv.org/abs/2511.13365)  
 **Code**: [github.com/SASA-cloud/InfoDecom](https://github.com/SASA-cloud/InfoDecom)  
 **Area**: Safety  
-**Keywords**: Split Inference, Data Reconstruction Attacks, Privacy Protection, Information Decomposition, Frequency-domain Transformation
+**Keywords**: Split Inference, Data Reconstruction Attacks, Privacy Protection, Information Decomposition, Frequency-domain Transformation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/](https://en.papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/)  
 
 ## TL;DR
 

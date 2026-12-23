@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ccebb6de0aa97af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/language_model_distillation_a_temporal_difference_imitation_learning_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/language_model_distillation_a_temporal_difference_imitation_learning_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Model Distillation: A Temporal Difference Imitation Learning Perspective
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.20335](https://arxiv.org/abs/2505.20335)  
 **Code**: N/A  
 **Area**: Reinforcement Learning
-**Keywords**: knowledge distillation, imitation learning, temporal difference learning, top-p action space, inverse reinforcement learning
+**Keywords**: knowledge distillation, imitation learning, temporal difference learning, top-p action space, inverse reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/language_model_distillation_a_temporal_difference_imitation_learning_perspective/](https://en.papernotes.org/AAAI2026/reinforcement_learning/language_model_distillation_a_temporal_difference_imitation_learning_perspective/)  
 
 ## TL;DR
 

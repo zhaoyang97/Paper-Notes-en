@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dc4361e3643d32ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/sliding_windows_full_ranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/sliding_windows_full_ranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sliding Windows Are Not the End: Exploring Full Ranking with Long-Context Large Language Models
 
 **Conference**: ACL 2025 (Long Paper)  
@@ -22,6 +25,7 @@ content_hash: dc4361e3643d32ec
 **Code**: [https://github.com/8421BCD/fullrank](https://github.com/8421BCD/fullrank)  
 **Area**: LLM Efficiency  
 **Keywords**: LLM Reranking, Passage Ranking, Long-Context LLM, Listwise Ranking, Importance-Aware Loss  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/sliding_windows_full_ranking/](https://en.papernotes.org/ACL2025/llm_efficiency/sliding_windows_full_ranking/)  
 
 ## TL;DR
 This paper systematically investigates the application of long-context LLMs in passage ranking, proposing the use of full ranking (ranking all passages at once) to replace traditional sliding window strategies. By designing a multi-pass sliding window label construction method and an importance-aware loss function to fine-tune the full ranking model, this approach achieves comprehensive improvements in ranking performance while enhancing efficiency by approximately 30-65%.

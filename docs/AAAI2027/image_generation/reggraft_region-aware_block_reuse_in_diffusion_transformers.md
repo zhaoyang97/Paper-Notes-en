@@ -11,12 +11,17 @@ tags:
   - Parameter Initialization
 content_hash: 6d967671f0d80c60
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegGraft: Region-Aware Block Reuse in Diffusion Transformers
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors, not independently verified)  
 **arXiv**: [2612.10774](https://arxiv.org/abs/2612.10774)  
 **Area**: Image Generation  
 **Keywords**: diffusion Transformers, block reuse, centered kernel alignment, parameter initialization, cross-domain transfer  
+**Web**: [https://en.papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/](https://en.papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/)  
 
 ## TL;DR
 RegGraft uses representation similarity within a donor to select a contiguous middle region, then initializes a target diffusion Transformer by copying whole blocks or overlapping tensor slices, reducing ImageNet FID for SiT-XL/2 from 17.97 to 10.47 at 80 target epochs, excluding donor pretraining.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bffe231a2e20fc41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Efficient and Expressive Offline RL via Flow-Anchored Noise-conditioned Q-Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01663](https://arxiv.org/abs/2605.01663)  
 **Code**: https://github.com/brianlsy98/FAN (Available)  
 **Area**: Reinforcement Learning / Offline RL / Generative Policy  
-**Keywords**: Offline RL, Flow Matching Policy, Distributional Critic, Noise-conditioned Q-learning, Behavior Regularization
+**Keywords**: Offline RL, Flow Matching Policy, Distributional Critic, Noise-conditioned Q-learning, Behavior Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/](https://en.papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/)  
 
 ## TL;DR
 This paper proposes FAN, which compresses "expensive generative policies + distributional critics" into "single-step flow anchoring + single noise sample critic." By using Flow Anchoring to perform behavior regularization within a single flow evaluation and a noise-conditioned critic to replace multi-quantile samples with a single Gaussian noise sample, FAN achieves SOTA performance on D4RL/OGBench while being 5-14× faster to train than similar distributional methods.

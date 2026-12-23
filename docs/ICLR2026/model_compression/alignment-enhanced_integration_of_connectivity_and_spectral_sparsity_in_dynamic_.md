@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 965b4fc0b7a2b50e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment-Enhanced Integration of Connectivity and Spectral Sparsity in Dynamic Sparse Training of LLM
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 965b4fc0b7a2b50e
 **Code**: Provided in supplementary materials (repository not public)  
 **Area**: Model Compression / Parameter-Efficient Pre-training  
 **Keywords**: Dynamic Sparse Training, Low-rank Decomposition, Connectivity Sparsity, Spectral Sparsity, Cancellation Effect, Alignment Loss  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/](https://en.papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/)  
 
 ## TL;DR
 This work for the first time integrates **dynamic connectivity sparsity** (CHTs) and **dynamic low-rank spectral sparsity** into a unified sparse pre-training framework. It discovers that a naive summation of the two branches leads to an output "cancellation" effect and introduces a simple alignment loss to synchronize them. The resulting CHTsL approaches dense performance on LLaMA-60M/130M while retaining only 10%–30% of the parameters.

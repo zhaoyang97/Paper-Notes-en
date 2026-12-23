@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5fe049d6621b5537
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # InstructPart: Task-Oriented Part Segmentation with Instruction Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.18291](https://arxiv.org/abs/2505.18291)  
 **Code**: [https://zifuwan.github.io/InstructPart/](https://zifuwan.github.io/InstructPart/)  
 **Area**: Segmentation / Vision-Language Models  
-**Keywords**: Part Segmentation, Task-Oriented, Instruction Reasoning, VLM, Affordance, Benchmark
+**Keywords**: Part Segmentation, Task-Oriented, Instruction Reasoning, VLM, Affordance, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/](https://en.papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/)  
 
 ## TL;DR
 This work proposes InstructPart, the first real-world benchmark that combines task-oriented instructions with part-level segmentation, comprising 2,400 images, 48 object categories, 44 part categories, and 9,600 human-annotated task instructions. Evaluation shows that current VLMs are severely inadequate in instruction-driven part segmentation, while a baseline fine-tuned on LISA+DINOv2 achieves an approximate 100% performance gain.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d8bd5463b722300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Query Circuits: Explaining How Language Models Answer User Prompts
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.24808](https://arxiv.org/abs/2509.24808)  
 **Code**: https://tony10101105.github.io/query-circuit/ (Project Page)  
 **Area**: Interpretability / Mechanistic Interpretability / Circuit Discovery  
-**Keywords**: Query Circuits, Mechanistic Interpretability, Circuit Discovery, BoN Sampling, Normalized Deviation Faithfulness
+**Keywords**: Query Circuits, Mechanistic Interpretability, Circuit Discovery, BoN Sampling, Normalized Deviation Faithfulness  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/](https://en.papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/)  
 
 ## TL;DR
 This paper proposes the **query circuit discovery** task—directly tracing sparse subnetworks within the original LLM to explain "why the model produced a specific output for a specific input." It introduces a more robust fidelity metric, NDF, and a Best-of-N (BoN) sampling algorithm, enabling circuits comprising only 1.3% of the model's edges to recover approximately 60% of single-instance behavior on MMLU.

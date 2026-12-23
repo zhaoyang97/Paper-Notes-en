@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f24b65b74b4cd144
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/uniegomotion_a_unified_model_for_egocentric_motion_reconstruction_forecasting_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/uniegomotion_a_unified_model_for_egocentric_motion_reconstruction_forecasting_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniEgoMotion: A Unified Model for Egocentric Motion Reconstruction, Forecasting, and Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01126](https://arxiv.org/abs/2508.01126)  
 **Code**: [UniEgoMotion](https://chaitanya100100.github.io/UniEgoMotion/)  
 **Area**: Human Understanding  
-**Keywords**: egocentric motion, diffusion model, motion reconstruction, motion forecasting, motion generation, head-centric representation
+**Keywords**: egocentric motion, diffusion model, motion reconstruction, motion forecasting, motion generation, head-centric representation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/uniegomotion_a_unified_model_for_egocentric_motion_reconstruction_forecasting_an/](https://en.papernotes.org/ICCV2025/human_understanding/uniegomotion_a_unified_model_for_egocentric_motion_reconstruction_forecasting_an/)  
 
 ## TL;DR
 

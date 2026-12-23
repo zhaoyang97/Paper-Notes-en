@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d39813774eb9deb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/) for clean math rendering, diagrams, and cross-venue search.
+
 # BarbieGait: An Identity-Consistent Synthetic Human Dataset with Versatile Cloth-Changing for Gait Recognition
 
 **Conference**: CVPR2026  
 **arXiv**: [2604.12221](https://arxiv.org/abs/2604.12221)  
 **Code**: https://github.com/BarbieGait/BarbieGait  
 **Area**: Human Understanding / Gait Recognition / Synthetic Dataset  
-**Keywords**: Gait recognition, cloth-changing, synthetic dataset, identity consistency, clothing-invariant features
+**Keywords**: Gait recognition, cloth-changing, synthetic dataset, identity consistency, clothing-invariant features  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/](https://en.papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/)  
 
 ## TL;DR
 Addressing the pain point that real-world collection of gait data for "one person wearing hundreds of outfits" is nearly impossible, this paper maps 521 real subjects into a virtual engine. By randomly generating 100 outfits per person, the authors construct an identity-consistent synthetic gait dataset, BarbieGait. A companion clothing-invariant baseline, GaitCLIF, is proposed, achieving SOTA results on BarbieGait and real-world datasets including CCPG, SUSTech1K, Gait3D, and GREW.

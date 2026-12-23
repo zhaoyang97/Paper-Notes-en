@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11dd964c9053b3fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Theoretical Understanding of In-Context Learning: Stability and Non-i.i.d. Generalisation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Y8oiuzaAxl](https://openreview.net/forum?id=Y8oiuzaAxl)  
 **Code**: None  
 **Area**: Learning Theory / In-Context Learning  
-**Keywords**: In-Context Learning, Algorithmic Stability, Distribution Shift, Generalization Bounds, Error Accumulation
+**Keywords**: In-Context Learning, Algorithmic Stability, Distribution Shift, Generalization Bounds, Error Accumulation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/](https://en.papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/)  
 
 ## TL;DR
 Under realistic conditions without assuming token orthogonality or i.i.d. sampling, this paper employs "algorithmic stability + discrepancy measure" to derive generalization error bounds for non-linear Transformers in the context of ICL next-token prediction. It reveals how optimization configurations and loss smoothness collectively determine stability, how training/test distribution alignment dictates generalizability, and proves that unconstrained autoregressive prediction length leads to error accumulation and generalization collapse.

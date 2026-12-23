@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 742b7971e9e7110a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can We Trust Item Response Theory for AI Evaluation?
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 742b7971e9e7110a
 **OpenReview**: [https://openreview.net/forum?id=ZKNcOHJwjy](https://openreview.net/forum?id=ZKNcOHJwjy)  
 **Code**: [https://github.com/Salomeeeee/IRT-Simulation](https://github.com/Salomeeeee/IRT-Simulation)  
 **Area**: LLM Evaluation  
-**Keywords**: Item Response Theory, LLM Evaluation, Simulation Study, Estimator Reliability, Benchmark Compression
+**Keywords**: Item Response Theory, LLM Evaluation, Simulation Study, Estimator Reliability, Benchmark Compression  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/)  
 
 ## TL;DR
 This paper investigates the fundamental regime mismatch between psychometric item response theory (IRT) and LLM benchmarking through 18,000 simulation runs across six benchmarks, demonstrating that while aggregate scores remain stable, reliable item diagnostics strictly require $N \ge 100$ models and model ranking recovery is governed primarily by item difficulty coverage.

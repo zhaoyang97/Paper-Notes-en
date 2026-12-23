@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 598afc55c4ba5605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Adaptive Parallel Execution for Efficient Code Localization
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 598afc55c4ba5605
 **Code**: No public code link found in cache  
 **Area**: Code Intelligence / LLM Agent  
 **Keywords**: Code Localization, Parallel Tool Calling, GRPO, Tool Efficiency, SWE-bench Verified  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/](https://en.papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/)  
 
 ## TL;DR
 FuseSearch models parallel tool calling in code localization as a joint quality-efficiency optimization problem. By using SFT+RL, the model learns to adaptively adjust search width according to task stages, achieving high F1 scores and significantly lower time/token costs on SWE-bench Verified using a compact model.

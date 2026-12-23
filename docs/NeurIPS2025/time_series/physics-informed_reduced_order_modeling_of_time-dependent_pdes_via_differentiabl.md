@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f44b7098a2fd7614
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-informed Reduced Order Modeling of Time-dependent PDEs via Differentiable Solvers
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: f44b7098a2fd7614
 **Authors**: Nima Hosseini Dashtbayaz (UWO), Hesam Salehipour (Autodesk Research), Adrian Butscher (Autodesk Research), Nigel Morris (Autodesk Research)
 **Code**: [phi-rom.github.io](https://phi-rom.github.io)  
 **Area**: Time Series
-**Keywords**: Reduced Order Modeling, Differentiable Solvers, Physics-Informed Neural Networks, Implicit Neural Representations, Partial Differential Equations
+**Keywords**: Reduced Order Modeling, Differentiable Solvers, Physics-Informed Neural Networks, Implicit Neural Representations, Partial Differential Equations  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/](https://en.papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/)  
 
 ## TL;DR
 

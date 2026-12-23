@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 81f4fea99b8bde4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning in Space via Grounding in the World
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 81f4fea99b8bde4d
 **Code**: Available (Project Page / GitHub / HuggingFace)  
 **Area**: Multimodal VLM / 3D Vision / Spatial Reasoning  
 **Keywords**: 3D Visual Grounding, Spatial Reasoning, 3D Large Models, Semantic-Geometric Fusion, Grounded CoT  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/](https://en.papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/)  
 
 ## TL;DR
 This paper proposes GS-Reasoner, which utilizes a "dual-path pooling" mechanism to align geometric features with image patch-level semantic and positional features, constructing a unified semantic-geometric hybrid 3D representation. This allows a 3D LLM to perform autoregressive 3D visual grounding **without relying on any external detectors or decoders** for the first time. By using grounding results as intermediate Chain-of-Thought (CoT) steps to enhance spatial reasoning, the model achieves SOTA performance on benchmarks like VSI-Bench.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30e7b8ff1121404f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/simplevqa_multimodal_factuality_evaluation_for_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/simplevqa_multimodal_factuality_evaluation_for_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimpleVQA: Multimodal Factuality Evaluation for Multimodal Large Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.13059](https://arxiv.org/abs/2502.13059)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: factuality evaluation, multimodal benchmark, visual question answering, large language models, hallucination detection
+**Keywords**: factuality evaluation, multimodal benchmark, visual question answering, large language models, hallucination detection  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/simplevqa_multimodal_factuality_evaluation_for_multimodal_large_language_models/](https://en.papernotes.org/ICCV2025/multimodal_vlm/simplevqa_multimodal_factuality_evaluation_for_multimodal_large_language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85eb4b2f0a3a27d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Submodular Function Minimization with Dueling Oracle
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BeMtzSH1d7](https://openreview.net/forum?id=BeMtzSH1d7)  
 **Code**: Included in supplementary materials (no public repository link provided)  
 **Area**: Optimization / Submodular Optimization / Learning Theory  
-**Keywords**: Submodular function minimization, dueling oracle, Lovász extension, stochastic gradient descent, upper and lower bounds
+**Keywords**: Submodular function minimization, dueling oracle, Lovász extension, stochastic gradient descent, upper and lower bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/](https://en.papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/)  
 
 ## TL;DR
 This paper investigates submodular function minimization (SFM) in a setting where only noisy pairwise comparison feedback ("which of the two sets has a larger function value") is available (dueling oracle), without any access to direct function values. The authors construct subgradient estimators using the Lovász extension and SGD. For linear transfer functions, they provide an $O(n^{3/2}/\sqrt{T})$ error bound with a matching lower bound (optimal within a restricted algorithm class). For sigmoid transfer functions, they utilize Firth bias correction to achieve an $O(n^{7/5}/T^{2/5})$ error bound.

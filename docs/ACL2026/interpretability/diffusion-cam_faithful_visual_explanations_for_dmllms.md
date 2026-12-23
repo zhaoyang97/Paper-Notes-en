@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9494c789d81cf22a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-CAM: Faithful Visual Explanations for dMLLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11005](https://arxiv.org/abs/2604.11005)  
 **Code**: [GitHub](https://github.com/ZzzzzZhhmm/Diffusion-CAM)  
 **Area**: Image Restoration  
-**Keywords**: Diffusion Multimodal Large Language Models, Class Activation Mapping, Visual Explanation, Explainable AI, Parallel Generation
+**Keywords**: Diffusion Multimodal Large Language Models, Class Activation Mapping, Visual Explanation, Explainable AI, Parallel Generation  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/](https://en.papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/)  
 
 ## TL;DR
 Diffusion-CAM is proposed as the first interpretability method specifically designed for diffusion-based Multimodal Large Language Models (dMLLMs). By extracting structurally valid intermediate representations from denoising trajectories and employing four post-processing modules (Adaptive Kernel Denoising, Distribution-aware Confidence Gating, Contextual Background Attenuation, and Single-instance Causal Debiasing), it significantly outperforms autoregressive CAM baselines on COCO Caption and GranDf.

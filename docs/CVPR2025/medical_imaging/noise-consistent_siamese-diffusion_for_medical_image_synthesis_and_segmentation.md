@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53999bca8fe175ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/noise-consistent_siamese-diffusion_for_medical_image_synthesis_and_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/noise-consistent_siamese-diffusion_for_medical_image_synthesis_and_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise-Consistent Siamese-Diffusion for Medical Image Synthesis and Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.06068](https://arxiv.org/abs/2505.06068)  
 **Code**: None  
 **Area**: Medical Image / Diffusion Models  
-**Keywords**: medical image synthesis, diffusion model, Siamese architecture, noise consistency, segmentation
+**Keywords**: medical image synthesis, diffusion model, Siamese architecture, noise consistency, segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/noise-consistent_siamese-diffusion_for_medical_image_synthesis_and_segmentation/](https://en.papernotes.org/CVPR2025/medical_imaging/noise-consistent_siamese-diffusion_for_medical_image_synthesis_and_segmentation/)  
 
 ## TL;DR
 A Siamese-Diffusion dual-component model (Mask-Diffusion + Image-Diffusion) is proposed, wherein the noise consistency loss allows the predicted noise from the Image-Diffusion to guide the Mask-Diffusion toward high morphological fidelity. During inference, only the Mask-Diffusion is used to maintain diversity, improving SANet's mDice by 3.6 and mIoU by 4.4 on Polyps.

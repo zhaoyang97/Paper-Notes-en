@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 0ba4742547268254
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Look is Enough: Seamless Patchwise Refinement for Zero-Shot Monocular Depth Estimation on High-Resolution Images
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 0ba4742547268254
 - **Code**: [https://kaist-viclab.github.io/One-Look-is-Enough_site](https://kaist-viclab.github.io/One-Look-is-Enough_site)
 - **Area**: 3D Vision / Depth Estimation
 - **Keywords**: High-Resolution Depth Estimation, Zero-Shot, Patch-Based Refinement, Depth Consistency, DepthAnything
+- **Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/](https://en.papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/)
 
 ## TL;DR
 This paper proposes PRO (Patch Refine Once), which achieves seamless patchwise depth refinement on high-resolution images through Grouped Patch Consistency Training (GPCT) and a Bias-Free Mask (BFM) strategy. PRO eliminates boundary artifacts with only a single refinement pass per patch and achieves a 12× inference speedup over PatchRefiner.

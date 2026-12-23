@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: ae710a6a5f8fe2fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edit-R2: Context-Aware Reinforcement Learning for Multi-Turn Image Editing
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: ae710a6a5f8fe2fb
 **OpenReview**: [https://openreview.net/forum?id=kbEhNKUbYG](https://openreview.net/forum?id=kbEhNKUbYG)  
 **Code**: [https://github.com/yuxiaooye/Edit-R2](https://github.com/yuxiaooye/Edit-R2)  
 **Area**: Image Generation  
-**Keywords**: multi-turn image editing, context-aware reinforcement learning, IC-CoT, trajectory filtering, MICE-Bench
+**Keywords**: multi-turn image editing, context-aware reinforcement learning, IC-CoT, trajectory filtering, MICE-Bench  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/](https://en.papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/)  
 
 ## TL;DR
 To tackle long-context intent dilution and state contamination in multi-turn image editing, Edit-R2 reconstructs session intent via in-context chain-of-thought and jointly optimizes discrete text reasoning with continuous latent flow matching under trajectory-level RL and prefix-valid advantage refinement.

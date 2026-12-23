@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 240eb563c7dc2d5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Isolated Causal Effects of Natural Language
 
 **Conference**: ICML2025  
 **arXiv**: [2410.14812](https://arxiv.org/abs/2410.14812)  
 **Code**: [GitHub](https://github.com/torylin/isolated-text-effects)  
 **Area**: Causal Inference / Natural Language Processing  
-**Keywords**: Isolated Causal Effect, Omitted Variable Bias, Doubly Robust Estimation, Text Causal Inference, Non-focal Language Approximation
+**Keywords**: Isolated Causal Effect, Omitted Variable Bias, Doubly Robust Estimation, Text Causal Inference, Non-focal Language Approximation  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/](https://en.papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/)  
 
 ## TL;DR
 

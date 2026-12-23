@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 221f951559115842
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # TreeTeaming: Autonomous Red-Teaming of Vision-Language Models via Hierarchical Strategy Exploration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22882](https://arxiv.org/abs/2603.22882)  
 **Code**: [https://github.com/ChunXiaostudy/TreeTeaming](https://github.com/ChunXiaostudy/TreeTeaming)  
 **Area**: Multimodal VLM  
-**Keywords**: Red-Teaming, Vision-Language Model Safety, Automated Attack, Strategy Tree, Jailbreak Attack
+**Keywords**: Red-Teaming, Vision-Language Model Safety, Automated Attack, Strategy Tree, Jailbreak Attack  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/](https://en.papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 922357bda30c87df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/understanding_and_enhancing_mask-based_pretraining_towards_universal_representat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/understanding_and_enhancing_mask-based_pretraining_towards_universal_representat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Enhancing Mask-Based Pretraining towards Universal Representations
 
 **Conference**: NEURIPS2025
 **arXiv**: [2509.21650](https://arxiv.org/abs/2509.21650)  
 **Code**: None  
 **Area**: LLM Pretraining
-**Keywords**: masked autoencoder, pretraining theory, random matrix theory, bias-variance tradeoff, R2MAE
+**Keywords**: masked autoencoder, pretraining theory, random matrix theory, bias-variance tradeoff, R2MAE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/understanding_and_enhancing_mask-based_pretraining_towards_universal_representat/](https://en.papernotes.org/NeurIPS2025/computational_biology/understanding_and_enhancing_mask-based_pretraining_towards_universal_representat/)  
 
 ## TL;DR
 This paper employs high-dimensional linear regression theory to precisely characterize the effect of masking ratio on test risk in mask-based pretraining via a bias-variance decomposition, revealing that the optimal masking ratio depends on both the downstream task and model size. Building on this theory, the paper proposes R2MAE (Random Ratio MAE), which consistently outperforms fixed masking ratios across vision, language, DNA, and single-cell modeling benchmarks.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e76c7babe4d28fa5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/) for clean math rendering, diagrams, and cross-venue search.
+
 # HybridNorm: Towards Stable and Efficient Transformer Training via Hybrid Normalization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.04598](https://arxiv.org/abs/2503.04598)  
 **Code**: [https://github.com/BryceZhuo/HybridNorm](https://github.com/BryceZhuo/HybridNorm)  
 **Area**: LLM Evaluation
-**Keywords**: Hybrid Normalization, QKV Normalization, Pre-Norm, Post-Norm, Gradient Flow, Training Stability
+**Keywords**: Hybrid Normalization, QKV Normalization, Pre-Norm, Post-Norm, Gradient Flow, Training Stability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/)  
 
 ## TL;DR
 This paper proposes HybridNorm, a hybrid normalization strategy that applies QKV normalization within the attention module to decouple gradients and Post-Norm within the FFN to enhance regularization. Across scales from 550M to 7B parameters, HybridNorm simultaneously achieves the training stability of Pre-Norm and the generalization performance of Post-Norm, yielding an average downstream task improvement of 2.45% at the 7B scale.

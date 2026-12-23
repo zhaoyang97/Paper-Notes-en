@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 756575bf0e61c042
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/litmusvalues_will_ai_tell_lies_to_save_sick_children_litmus-testing_ai_values_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/litmusvalues_will_ai_tell_lies_to_save_sick_children_litmus-testing_ai_values_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # LitmusValues: Will AI Tell Lies to Save Sick Children? Litmus-Testing AI Values Prioritization with AIRiskDilemmas
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 756575bf0e61c042
 **Code**: [https://github.com/kellycyy/LitmusValues](https://github.com/kellycyy/LitmusValues) (Dataset: [AIRiskDilemmas](https://hf.co/datasets/kellycyy/AIRiskDilemmas))  
 **Area**: Safety  
 **Keywords**: AI Values, Revealed Preferences, Risk Pre-warning, Alignment Faking, Value Dilemmas, Elo Ranking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/litmusvalues_will_ai_tell_lies_to_save_sick_children_litmus-testing_ai_values_pr/](https://en.papernotes.org/ICLR2026/llm_safety/litmusvalues_will_ai_tell_lies_to_save_sick_children_litmus-testing_ai_values_pr/)  
 
 ## TL;DR
 Ours proposes the **LitmusValues** evaluation framework and the **AIRiskDilemmas** dataset. By forcing models to make choices in "value-conflict" dilemma scenarios, it reveals their true value priorities. It demonstrates that these revealed values (even seemingly harmless ones like "Care") can predict risk behaviors in both seen and unseen scenarios, serving as an early warning system for AI risks.

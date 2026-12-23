@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 212d57a3fe34c79c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/differentiable_laplacian_matrix_guided_superpixel_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/differentiable_laplacian_matrix_guided_superpixel_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Laplacian Matrix Guided Superpixel Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 212d57a3fe34c79c
 **Code**: https://github.com/jeremyJJB/Differentiable-Laplacian-Matrix-Guided-Superpixel-Segmentation  
 **Area**: Semantic Segmentation  
 **Keywords**: Superpixel Segmentation, Graph Laplacian, Connectivity, Differentiable Post-processing, End-to-end Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/differentiable_laplacian_matrix_guided_superpixel_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/differentiable_laplacian_matrix_guided_superpixel_segmentation/)  
 
 ## TL;DR
 Addressing the issue where deep superpixel models rely on non-differentiable "Enforced Connectivity (EC)" post-processing to eliminate fragments, this paper proposes a fully differentiable, model-agnostic Graph Laplacian loss (along with a minimal semantic distance loss and weighted reconstruction loss). It pushes superpixels toward connectivity during training, significantly reducing fragments with almost no loss in ASA, moving closer to "post-processing-free, true end-to-end" learning.

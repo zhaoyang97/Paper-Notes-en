@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0fe49467ac4db528
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Ideas Should be the Center of Machine Learning Research
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 0fe49467ac4db528
 **Code**: None  
 **Area**: Position Paper / ML Research Methodology / Philosophy of Science  
 **Keywords**: Ideas First, signature, tailored experiments, benchmark myths, computational fairness  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/](https://en.papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/)  
 
 ## TL;DR
 The authors propose the "Ideas First" stance: treating "idea → observable signature → tailored experiment" as the core evaluation unit of machine learning research. This approach opposes treating leaderboard gains or idealized theorems as ends in themselves, aiming to bridge the theory-practice gap while lowering the participation threshold for researchers with limited compute resources.

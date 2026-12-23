@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6fd35f199b2180c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lafite: A Generative Latent Field for 3D Native Texturing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6fd35f199b2180c4
 **Code**: None  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D texture generation, sparse latent space, variational autoencoder, rectified flow, PBR materials  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/](https://en.papernotes.org/CVPR2026/3d_generation/lafite_a_generative_latent_field_for_3d_native_texturing/)  
 
 ## TL;DR
 Lafite models 3D textures as a "sparse implicit color field." It first uses a VAE to compress colored point clouds sampled from the mesh surface into surface-aligned sparse voxel latent codes, which are then decoded into a continuous color field queryable at any arbitrary point (achieving a reconstruction PSNR over 10 dB higher than previous SOTA). Subsequently, a rectified flow model is employed to generate new textures within this latent space conditioned on "pure geometric latent codes," completely sidestepping the seam and distortion issues associated with multi-view projection and UV unwrapping.

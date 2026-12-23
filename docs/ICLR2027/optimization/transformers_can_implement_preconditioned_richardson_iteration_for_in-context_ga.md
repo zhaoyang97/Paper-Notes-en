@@ -14,13 +14,17 @@ content_hash: b15427eeaaa24294
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformers Can Implement Preconditioned Richardson Iteration for In-Context Gaussian Kernel Regression
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.08475](https://arxiv.org/abs/2605.08475)  
 **OpenReview**: [https://openreview.net/forum?id=q8pW2J584L](https://openreview.net/forum?id=q8pW2J584L)  
 **Area**: Optimization & Theory  
-**Keywords**: in-context learning, Gaussian kernel ridge regression, preconditioned Richardson iteration, softmax attention, ReLU spline approximation
+**Keywords**: in-context learning, Gaussian kernel ridge regression, preconditioned Richardson iteration, softmax attention, ReLU spline approximation  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/](https://en.papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/)  
 
 ## TL;DR
 This paper explicitly constructs a standard single-head softmax-attention transformer with ReLU MLPs whose forward pass approximately executes row-sum preconditioned Richardson iteration on the dual Gaussian kernel linear system with $\mathcal{O}(\log(1/\epsilon))$ depth and $\mathcal{O}(\sqrt{N/\epsilon})$ MLP width, and empirically demonstrates via layerwise probing that GPT-2-style transformers pretrained on Gaussian-process regression progressively align with the exact Gaussian KRR estimator across depth.

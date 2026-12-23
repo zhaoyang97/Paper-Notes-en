@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4f46eecc3c252a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining CLIP Zero-shot Predictions Through Concepts
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28211](https://arxiv.org/abs/2603.28211)  
 **Code**: [https://github.com/oonat/ezpc](https://github.com/oonat/ezpc)  
 **Area**: Information Retrieval  
-**Keywords**: CLIP, Zero-shot Classification, Concept Bottleneck Models, Interpretability, Vision-Language Models
+**Keywords**: CLIP, Zero-shot Classification, Concept Bottleneck Models, Interpretability, Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/](https://en.papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/)  
 
 ## TL;DR
 This paper proposes EZPC, which maps CLIP image-text embeddings into an interpretable concept space by learning a linear projection matrix. While maintaining almost no loss in zero-shot classification accuracy (H-mean gap of only ~1% on CIFAR-100/CUB/ImageNet-100), it provides faithful explanations based on human-understandable concepts for CLIP predictions with a negligible inference overhead increase of about 0.1ms.

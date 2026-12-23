@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3d3fb137541b626a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sherlock: Self-Correcting Reasoning in Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22651](https://arxiv.org/abs/2505.22651)  
 **Code**: [https://dripnowhy.github.io/Sherlock/](https://dripnowhy.github.io/Sherlock/)  
 **Area**: Multimodal VLM / Self-Correction / Visual Reasoning
-**Keywords**: self-correction, preference learning, trajectory-level, VLM reasoning, self-improvement
+**Keywords**: self-correction, preference learning, trajectory-level, VLM reasoning, self-improvement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/)  
 
 ## TL;DR
 The first systematic study of self-correction capabilities in reasoning VLMs: existing reasoning VLMs are found to be nearly incapable of self-correction (<10% exhibit an aha moment). The paper proposes Sherlock, a three-stage training framework (SFT cold-start → offline trajectory-level preference learning → online self-iterative improvement) that surpasses LLaVA-CoT/Mulberry/LlamaV-o1 (which use 100K–260K annotations) using only 20K labeled samples.

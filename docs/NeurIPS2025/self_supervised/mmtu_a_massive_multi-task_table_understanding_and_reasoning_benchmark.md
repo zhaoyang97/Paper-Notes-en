@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b79e4ab5cd77fd1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/mmtu_a_massive_multi-task_table_understanding_and_reasoning_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/mmtu_a_massive_multi-task_table_understanding_and_reasoning_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMTU: A Massive Multi-Task Table Understanding and Reasoning Benchmark
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05587](https://arxiv.org/abs/2506.05587)  
 **Code**: [Available](https://github.com/MMTU-Benchmark/MMTU)  
 **Area**: Robotics
-**Keywords**: table understanding, benchmark, LLM evaluation, multi-task reasoning, structured data
+**Keywords**: table understanding, benchmark, LLM evaluation, multi-task reasoning, structured data  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/mmtu_a_massive_multi-task_table_understanding_and_reasoning_benchmark/](https://en.papernotes.org/NeurIPS2025/self_supervised/mmtu_a_massive_multi-task_table_understanding_and_reasoning_benchmark/)  
 
 ## TL;DR
 

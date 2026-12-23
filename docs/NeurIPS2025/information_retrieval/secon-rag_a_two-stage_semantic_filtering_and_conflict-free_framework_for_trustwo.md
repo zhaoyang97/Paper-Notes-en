@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ffd7f81b3dcea4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeCon-RAG: A Two-Stage Semantic Filtering and Conflict-Free Framework for Trustworthy RAG
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.09710](https://arxiv.org/abs/2510.09710)  
 **Code**: [GitHub](https://github.com/) (mentioned in paper)  
 **Area**: NLP Understanding / RAG Security / Adversarial Robustness
-**Keywords**: RAG, corpus poisoning defense, semantic filtering, conflict-aware reasoning, entity-intent-relation
+**Keywords**: RAG, corpus poisoning defense, semantic filtering, conflict-aware reasoning, entity-intent-relation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/](https://en.papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/)  
 
 ## TL;DR
 This paper proposes SeCon-RAG, a two-stage defense framework. The first stage employs clustering combined with semantic graph filtering to remove poisoned documents, while the second stage performs conflict-aware filtering at inference time. SeCon-RAG comprehensively outperforms existing RAG defense methods across 5 LLMs and 3 QA datasets, maintaining high accuracy and near-zero attack success rates even under 100% poisoning rates.

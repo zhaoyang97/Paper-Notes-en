@@ -12,6 +12,9 @@ tags:
 content_hash: f14c4fdc0a0e69b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Next Forcing: Causal World Modeling with Multi-Chunk Prediction
 
 **Conference**: NeurIPS 2026  
@@ -19,6 +22,7 @@ content_hash: f14c4fdc0a0e69b2
 **Code**: [https://gangweix.github.io/next-forcing/](https://gangweix.github.io/next-forcing/)  
 **Area**: Robotics  
 **Keywords**: world models, autoregressive video generation, multi-chunk prediction, causal chain, embodied manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/](https://en.papernotes.org/NeurIPS2026/robotics/next_forcing_causal_world_modeling_with_multi_chunk_prediction/)  
 
 ## TL;DR
 

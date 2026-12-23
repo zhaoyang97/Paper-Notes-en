@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6fabaafcb880f4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Minimization of Polarization and Disagreement via Low-Rank Matrix Bandits
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00803](https://arxiv.org/abs/2510.00803)  
 **Code**: [GitHub](https://github.com/FedericoCinus/online-min-pol)  
 **Area**: online learning, social network  
-**Keywords**: opinion polarization, Friedkin-Johnsen model, low-rank matrix bandit, regret minimization, social network intervention
+**Keywords**: opinion polarization, Friedkin-Johnsen model, low-rank matrix bandit, regret minimization, social network intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/](https://en.papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/)  
 
 ## TL;DR
 

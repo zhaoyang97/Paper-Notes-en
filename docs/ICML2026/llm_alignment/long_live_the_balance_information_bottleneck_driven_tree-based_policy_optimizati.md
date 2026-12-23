@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be8de0b198b98ad5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long Live The Balance: Information Bottleneck Driven Tree-based Policy Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28109](https://arxiv.org/abs/2605.28109)  
 **Code**: https://github.com/ (The paper claims it is open-sourced, but the repository URL is not provided in the text)  
 **Area**: Alignment RLHF / LLM Reasoning / Online Reinforcement Learning  
-**Keywords**: Information Bottleneck, GRPO, Tree Search, Exploration-Exploitation Balance, Step-level Advantage
+**Keywords**: Information Bottleneck, GRPO, Tree Search, Exploration-Exploitation Balance, Step-level Advantage  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/](https://en.papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/)  
 
 ## TL;DR
 This paper utilizes Information Bottleneck (IB) theory to propose IB-Score, a step-level metric for quantifying the "exploration-exploitation balance." Based on this, it designs IB-guided tree sampling (IBTree) combined with step-level local/global advantages. On Qwen3-1.7B/8B, it achieves an average improvement of 2.9–3.6% over GRPO while sampling 50% more trajectories under the same token budget.

@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 8c2692e4d2c44e05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/iam_efficient_inference_through_attention_mapping_between_different-scale_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/iam_efficient_inference_through_attention_mapping_between_different-scale_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # IAM: Efficient Inference through Attention Mapping between Different-scale LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.11953](https://arxiv.org/abs/2507.11953)  
 **Code**: None  
 **Area**: Model Compression  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/iam_efficient_inference_through_attention_mapping_between_different-scale_llms/](https://en.papernotes.org/ACL2025/model_compression/iam_efficient_inference_through_attention_mapping_between_different-scale_llms/)  
 
 ## TL;DR
 

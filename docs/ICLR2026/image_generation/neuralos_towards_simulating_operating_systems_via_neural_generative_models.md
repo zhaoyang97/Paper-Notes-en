@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84fe519410d6b041
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/neuralos_towards_simulating_operating_systems_via_neural_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/neuralos_towards_simulating_operating_systems_via_neural_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuralOS: Towards Simulating Operating Systems via Neural Generative Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.08800](https://arxiv.org/abs/2507.08800)  
 **Code**: [neural-os.com](https://neural-os.com)  
 **Area**: Image Generation / Interactive World Models  
-**Keywords**: operating system simulation, world model, diffusion rendering, GUI generation, interactive systems
+**Keywords**: operating system simulation, world model, diffusion rendering, GUI generation, interactive systems  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/neuralos_towards_simulating_operating_systems_via_neural_generative_models/](https://en.papernotes.org/ICLR2026/image_generation/neuralos_towards_simulating_operating_systems_via_neural_generative_models/)  
 
 ## TL;DR
 

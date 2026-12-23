@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46e0b361c5419121
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/crow_eliminating_backdoors_from_large_language_models_via_internal_consistency_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/crow_eliminating_backdoors_from_large_language_models_via_internal_consistency_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # CROW: Eliminating Backdoors from Large Language Models via Internal Consistency Regularization
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.12768](https://arxiv.org/abs/2411.12768)  
 **Code**: [GitHub](https://github.com/NayMyatMin/CROW)  
 **Area**: AI Safety  
-**Keywords**: Backdoor Defense, Internal Consistency Regularization, Adversarial Perturbation, Large Language Model Security, Inter-layer Consistency
+**Keywords**: Backdoor Defense, Internal Consistency Regularization, Adversarial Perturbation, Large Language Model Security, Inter-layer Consistency  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/crow_eliminating_backdoors_from_large_language_models_via_internal_consistency_r/](https://en.papernotes.org/ICML2025/llm_safety/crow_eliminating_backdoors_from_large_language_models_via_internal_consistency_r/)  
 
 ## TL;DR
 

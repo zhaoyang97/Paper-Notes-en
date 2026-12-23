@@ -15,6 +15,9 @@ date: 2026-11-08
 content_hash: a5341d5ea6187faa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching LLMs to Abstain via Fine-Grained Semantic Confidence Reward
 
 **Conference**: EMNLP 2026  
@@ -22,6 +25,7 @@ content_hash: a5341d5ea6187faa
 **Code**: [https://github.com/Notbesidemoon/FiSCoRe](https://github.com/Notbesidemoon/FiSCoRe)  
 **Area**: Hallucination Detection  
 **Keywords**: hallucination mitigation, selective abstention, semantic confidence, GRPO, knowledge boundary  
+**Web**: [https://en.papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/](https://en.papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/)  
 
 ## TL;DR
 Addressing the ambiguous knowledge boundary caused by coarse-grained global signals in LLM abstention alignment, this paper proposes FISCORE, an RL framework that derives sample-specific semantic confidence rewards from clustering cluster sizes via GRPO, and introduces the monotonically sound F1rel reliability metric.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4caeb325da5c495
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeCLIP: Decoupled Learning for Open-Vocabulary Dense Perception
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.04410](https://arxiv.org/abs/2505.04410)  
 **Code**: [https://github.com/xiaomoguhz/DeCLIP](https://github.com/xiaomoguhz/DeCLIP)  
 **Area**: Image Segmentation  
-**Keywords**: Open-Vocabulary Segmentation, CLIP, Decoupled Attention, Knowledge Distillation, Dense Prediction
+**Keywords**: Open-Vocabulary Segmentation, CLIP, Decoupled Attention, Knowledge Distillation, Dense Prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/](https://en.papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/)  
 
 ## TL;DR
 DeCLIP identifies the "proxy token" phenomenon in CLIP's self-attention, which prevents image tokens from aggregating spatial correlation information. It proposes a framework that decouples the self-attention module into "content" and "context" features, optimizing them respectively through CLIP self-distillation and Vision Foundation Model (VFM) distillation. It out-performs existing methods across open-vocabulary object detection and semantic segmentation.

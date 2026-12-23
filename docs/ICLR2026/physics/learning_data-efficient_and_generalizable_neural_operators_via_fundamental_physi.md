@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bf13504e1cf92ace
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/learning_data-efficient_and_generalizable_neural_operators_via_fundamental_physi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/learning_data-efficient_and_generalizable_neural_operators_via_fundamental_physi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Data-Efficient and Generalizable Neural Operators via Fundamental Physics Knowledge
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bf13504e1cf92ace
 **Code**: [https://sites.google.com/view/sciml-fundemental-pde](https://sites.google.com/view/sciml-fundemental-pde)  
 **Area**: AI for Science / Neural Operators / PDE Solving  
 **Keywords**: Neural Operators, PDE Surrogate Models, Multi-physics training, Data efficiency, OOD Generalization, FNO  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/learning_data-efficient_and_generalizable_neural_operators_via_fundamental_physi/](https://en.papernotes.org/ICLR2026/physics/learning_data-efficient_and_generalizable_neural_operators_via_fundamental_physi/)  
 
 ## TL;DR
 Complex PDEs are decomposed into "basic forms" (e.g., pure diffusion or pure convection terms). By training neural operators to simultaneously learn the original PDE and its low-cost basic forms, the model achieves lower error, stable long-term extrapolation, and stronger OOD/sim-to-real generalization using significantly less simulation data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44259410c2e19057
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/geometry-to-image_synthesis-driven_generative_point_cloud_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/geometry-to-image_synthesis-driven_generative_point_cloud_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-to-Image Synthesis-Driven Generative Point Cloud Registration
 
 **Conference**: ICML 2025  
 **arXiv**: [2512.09407](https://arxiv.org/abs/2512.09407)  
 **Code**: None (Not released)  
 **Area**: Autonomous Driving  
-**Keywords**: Point Cloud Registration, Generative Registration, ControlNet, Cross-view Consistency, Geometry-Color Fusion
+**Keywords**: Point Cloud Registration, Generative Registration, ControlNet, Cross-view Consistency, Geometry-Color Fusion  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/geometry-to-image_synthesis-driven_generative_point_cloud_registration/](https://en.papernotes.org/ICML2025/autonomous_driving/geometry-to-image_synthesis-driven_generative_point_cloud_registration/)  
 
 ## TL;DR
 

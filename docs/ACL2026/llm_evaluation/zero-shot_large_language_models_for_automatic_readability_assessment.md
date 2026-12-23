@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a737016f858d3996
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/zero-shot_large_language_models_for_automatic_readability_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/zero-shot_large_language_models_for_automatic_readability_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-shot Large Language Models for Automatic Readability Assessment
 
 **Conference**: ACL2026  
 **arXiv**: [2604.24470](https://arxiv.org/abs/2604.24470)  
 **Code**: https://github.com/rag24/LAURAE  
 **Area**: Automatic Readability Assessment / Medical Text Readability / NLP Evaluation  
-**Keywords**: Readability Assessment, Zero-shot LLM, LAURAE, Confidence Ensemble, Medical Text
+**Keywords**: Readability Assessment, Zero-shot LLM, LAURAE, Confidence Ensemble, Medical Text  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/zero-shot_large_language_models_for_automatic_readability_assessment/](https://en.papernotes.org/ACL2026/llm_evaluation/zero-shot_large_language_models_for_automatic_readability_assessment/)  
 
 ## TL;DR
 This paper systematically evaluates the zero-shot ARA capabilities of 10 open-source LLMs across 14 multilingual readability datasets and proposes LAURAE: an ensemble method that weights the LLM's expected readability score against traditional formulas using verbal confidence, outperforming existing unsupervised methods on 13/14 datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c19da34331ad1a1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pano3DComposer: Feed-Forward Compositional 3D Scene Generation from Single Panoramic Image
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05908](https://arxiv.org/abs/2603.05908)  
 **Code**: Yes (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Panoramic 3D reconstruction, compositional scene generation, feed-forward transformation prediction, VGGT, 3D Gaussian Splatting
+**Keywords**: Panoramic 3D reconstruction, compositional scene generation, feed-forward transformation prediction, VGGT, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/](https://en.papernotes.org/CVPR2026/3d_generation/pano3dcomposer_feed-forward_compositional_3d_scene_generation_from_single_panora/)  
 
 ## TL;DR
 Pano3DComposer is proposed as a modular feed-forward framework for compositional 3D scene generation from a single panorama. Through a plug-and-play Object-World Transformation Predictor based on Alignment-VGGT, generated 3D objects are transformed from local to world coordinates, accomplishing high-fidelity 3D scene generation in approximately 20 seconds on an RTX 4090.

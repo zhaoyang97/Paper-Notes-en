@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f04ebf92bbf4ec7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/revisiting_end-to-end_learning_with_slide-level_supervision_in_computational_pat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/revisiting_end-to-end_learning_with_slide-level_supervision_in_computational_pat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting End-to-End Learning with Slide-level Supervision in Computational Pathology
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.02408](https://arxiv.org/abs/2506.02408)  
 **Code**: Unavailable  
 **Area**: Medical Imaging
-**Keywords**: Computational Pathology, End-to-End Learning, Multiple Instance Learning, Sparse Attention, ABMILX
+**Keywords**: Computational Pathology, End-to-End Learning, Multiple Instance Learning, Sparse Attention, ABMILX  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/revisiting_end-to-end_learning_with_slide-level_supervision_in_computational_pat/](https://en.papernotes.org/NeurIPS2025/medical_imaging/revisiting_end-to-end_learning_with_slide-level_supervision_in_computational_pat/)  
 
 ## TL;DR
 

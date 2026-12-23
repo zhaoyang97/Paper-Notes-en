@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae51e4de3cdf22bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/ld-rps_zero-shot_unified_image_restoration_via_latent_diffusion_recurrent_poster/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/ld-rps_zero-shot_unified_image_restoration_via_latent_diffusion_recurrent_poster/) for clean math rendering, diagrams, and cross-venue search.
+
 # LD-RPS: Zero-Shot Unified Image Restoration via Latent Diffusion Recurrent Posterior Sampling
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.00790](https://arxiv.org/abs/2507.00790)  
 **Code**: [https://github.com/AMAP-ML/LD-RPS](https://github.com/AMAP-ML/LD-RPS)  
 **Area**: Image Generation
-**Keywords**: Zero-shot image restoration, posterior sampling, latent diffusion, recurrent refinement, multimodal prior
+**Keywords**: Zero-shot image restoration, posterior sampling, latent diffusion, recurrent refinement, multimodal prior  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/ld-rps_zero-shot_unified_image_restoration_via_latent_diffusion_recurrent_poster/](https://en.papernotes.org/ICCV2025/image_generation/ld-rps_zero-shot_unified_image_restoration_via_latent_diffusion_recurrent_poster/)  
 
 ## TL;DR
 

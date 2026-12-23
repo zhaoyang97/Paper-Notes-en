@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b0939b5ce09d587
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMEGO: Active Memory from Long EGOcentric Videos
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.10917](https://arxiv.org/abs/2409.10917)  
 **Code**: [https://gabrielegoletto.github.io/AMEGO/](https://gabrielegoletto.github.io/AMEGO/)  
 **Area**: Video Understanding / Egocentric Vision  
-**Keywords**: Egocentric Video, Long Video Understanding, Episodic Memory, Hand-Object Interaction, Structured Representation
+**Keywords**: Egocentric Video, Long Video Understanding, Episodic Memory, Hand-Object Interaction, Structured Representation  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/](https://en.papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/)  
 
 ## TL;DR
 Proposes AMEGO, a method for online construction of structured "active memory" from long egocentric videos. By combining HOI tracklets, location segments, and semantic-free visual queries, it outperforms Video QA baselines by 12.7% on the newly proposed AMB benchmark.

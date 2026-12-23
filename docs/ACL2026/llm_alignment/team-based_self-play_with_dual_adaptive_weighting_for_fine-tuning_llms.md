@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 28cbaf1fcc83c36e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Team-Based Self-Play With Dual Adaptive Weighting for Fine-Tuning LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.09922](https://arxiv.org/abs/2605.09922)  
 **Code**: https://github.com/lab-klc/TPAW  
 **Area**: Self-Supervised / LLM Alignment  
-**Keywords**: Self-play fine-tuning, historical checkpoints, preference optimization, adaptive weighting, LLM alignment
+**Keywords**: Self-play fine-tuning, historical checkpoints, preference optimization, adaptive weighting, LLM alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/](https://en.papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/)  
 
 ## TL;DR
 TPAW transforms LLM self-training into an alignment process of "teaming up current and historical models for competition." It stabilizes preference optimization through two adaptive mechanisms—target response weighting and main player weighting—improving performance on the Open LLM Leaderboard and GSM8K without additional human preference annotations.

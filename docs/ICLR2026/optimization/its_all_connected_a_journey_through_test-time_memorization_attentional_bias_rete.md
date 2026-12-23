@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 90983c752edc1d95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/its_all_connected_a_journey_through_test-time_memorization_attentional_bias_rete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/its_all_connected_a_journey_through_test-time_memorization_attentional_bias_rete/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's All Connected: A Journey Through Test-Time Memorization, Attentional Bias, Retention, and Online Optimization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 90983c752edc1d95
 **Code**: To be confirmed  
 **Area**: Optimization / Sequence Models / Test-Time Memorization  
 **Keywords**: Online Optimization, Associative Memory, Attentional Bias, Memory Retention, Linear RNN  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/its_all_connected_a_journey_through_test-time_memorization_attentional_bias_rete/](https://en.papernotes.org/ICLR2026/optimization/its_all_connected_a_journey_through_test-time_memorization_attentional_bias_rete/)  
 
 ## TL;DR
 

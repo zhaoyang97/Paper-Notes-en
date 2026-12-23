@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc4b28199322a94d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/swiltra-bench_the_swiss_legal_translation_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/swiltra-bench_the_swiss_legal_translation_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwiLTra-Bench: The Swiss Legal Translation Benchmark
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.01372](https://arxiv.org/abs/2503.01372)  
 **Code**: Yes (The paper provides links to Datasets and Code)  
 **Area**: LLM Evaluation  
-**Keywords**: Legal Translation, Multilingual Benchmark, Swiss Law, LLM Translation Evaluation, Fine-Tuning
+**Keywords**: Legal Translation, Multilingual Benchmark, Swiss Law, LLM Translation Evaluation, Fine-Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/swiltra-bench_the_swiss_legal_translation_benchmark/](https://en.papernotes.org/ACL2025/llm_evaluation/swiltra-bench_the_swiss_legal_translation_benchmark/)  
 
 ## TL;DR
 

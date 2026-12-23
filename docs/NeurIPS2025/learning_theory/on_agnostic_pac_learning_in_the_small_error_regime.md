@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 63116e69d9afcf5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/on_agnostic_pac_learning_in_the_small_error_regime/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/on_agnostic_pac_learning_in_the_small_error_regime/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Agnostic PAC Learning in the Small Error Regime
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 63116e69d9afcf5c
 **Authors**: Julian Asilis, Mikael Møller Høgsgaard, Grigoris Velegkas
 **Code**: None  
 **Area**: Learning Theory / Computational Learning Theory
-**Keywords**: PAC learning, agnostic learning, ERM, sample complexity, VC dimension
+**Keywords**: PAC learning, agnostic learning, ERM, sample complexity, VC dimension  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/on_agnostic_pac_learning_in_the_small_error_regime/](https://en.papernotes.org/NeurIPS2025/learning_theory/on_agnostic_pac_learning_in_the_small_error_regime/)  
 
 ## TL;DR
 

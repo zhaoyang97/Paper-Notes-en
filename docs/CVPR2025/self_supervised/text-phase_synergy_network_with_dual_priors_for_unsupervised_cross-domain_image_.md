@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 5849701d917c94d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/text-phase_synergy_network_with_dual_priors_for_unsupervised_cross-domain_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/text-phase_synergy_network_with_dual_priors_for_unsupervised_cross-domain_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-Phase Synergy Network with Dual Priors for Unsupervised Cross-Domain Image Retrieval
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12711](https://arxiv.org/abs/2603.12711)  
 **Code**: To be confirmed  
 **Area**: Self-Supervised  
-**Keywords**: Unsupervised Cross-Domain Image Retrieval, CLIP, Text Prior, Phase Prior, Frequency Domain Alignment, Domain Prompt, Pseudo-label Noise
+**Keywords**: Unsupervised Cross-Domain Image Retrieval, CLIP, Text Prior, Phase Prior, Frequency Domain Alignment, Domain Prompt, Pseudo-label Noise  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/text-phase_synergy_network_with_dual_priors_for_unsupervised_cross-domain_image_/](https://en.papernotes.org/CVPR2025/self_supervised/text-phase_synergy_network_with_dual_priors_for_unsupervised_cross-domain_image_/)  
 
 ## TL;DR
 TPSNet is proposed to address unsupervised cross-domain image retrieval using dual text-phase priors: domain prompts (text prior) provide more precise semantic supervision than pseudo-labels, while phase features (phase prior) achieve semantic-preserving domain-invariant alignment, with both synergistically fused through cross-attention.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a9a4cca60930ec87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: a9a4cca60930ec87
 **Authors**: Chuang Ma, Tomoyuki Obuchi, Toshiyuki Tanaka (Kyoto University, RIKEN AIP)
 **Code**: Not available  
 **Area**: Other
-**Keywords**: Neural Collapse, ordinal regression, cumulative link models, unconstrained feature model, regularization, threshold models
+**Keywords**: Neural Collapse, ordinal regression, cumulative link models, unconstrained feature model, regularization, threshold models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/](https://en.papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/)  
 
 ## TL;DR
 

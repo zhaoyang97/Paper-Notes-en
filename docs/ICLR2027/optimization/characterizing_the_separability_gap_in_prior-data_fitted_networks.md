@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 069d6d8c9ec8dbec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing the Separability Gap in Prior-Data Fitted Networks
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.14989](https://arxiv.org/abs/2610.14989)  
 **OpenReview**: [https://openreview.net/forum?id=m51bD7lgjx](https://openreview.net/forum?id=m51bD7lgjx)  
 **Area**: Optimization & Theory  
-**Keywords**: prior-data fitted networks, separability gap, non-separable priors, semi-supervised in-context learning, Bayesian posterior predictive
+**Keywords**: prior-data fitted networks, separability gap, non-separable priors, semi-supervised in-context learning, Bayesian posterior predictive  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/](https://en.papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/)  
 
 ## TL;DR
 This paper proves that standard pretraining of prior-data fitted networks (PFNs) under common non-separable priors targets a query-updated posterior predictive distribution rather than the context-only predictive assumed in the literature, characterizes both the finite-sample predictive gap and the misspecification optimality gap, and demonstrates with SemiTabICL that explicitly incorporating unlabeled context rows improves real-world tabular classification over a matched supervised baseline.

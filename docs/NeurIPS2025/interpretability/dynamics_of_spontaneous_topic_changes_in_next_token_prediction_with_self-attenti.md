@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8192d31d5b522f3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamics of Spontaneous Topic Changes in Next Token Prediction with Self-Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.06382](https://arxiv.org/abs/2501.06382)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: spontaneous thought, topic change, self-attention theory, token priority graph, cognitive gap
+**Keywords**: spontaneous thought, topic change, self-attention theory, token priority graph, cognitive gap  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/](https://en.papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/)  
 
 ## TL;DR
 This paper investigates, both theoretically and empirically, the dynamics of spontaneous topic changes in self-attention models. For a single-layer self-attention model, it establishes three results: (1) training on mixed topics preserves the token priority ordering of the original topic; (2) topic changes occur only when the number of low-priority tokens exceeds that of high-priority tokens; and (3) longer inputs and more ambiguous topics do not increase the probability of topic change — contrary to human cognition.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8d1f640a62acd0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/videokr_towards_knowledge-_and_reasoning-intensive_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/videokr_towards_knowledge-_and_reasoning-intensive_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoKR: Towards Knowledge- and Reasoning-Intensive Video Understanding
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.05259](https://arxiv.org/abs/2606.05259)  
 **Code**: To be confirmed (The paper declares open-sourcing the corpus and benchmark)  
 **Area**: Multimodal VLM / Video Reasoning  
-**Keywords**: Video Understanding, Knowledge-Intensive Reasoning, Post-training Corpus, Skill-oriented QA Synthesis, CoT Supervision
+**Keywords**: Video Understanding, Knowledge-Intensive Reasoning, Post-training Corpus, Skill-oriented QA Synthesis, CoT Supervision  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/videokr_towards_knowledge-_and_reasoning-intensive_video_understanding/](https://en.papernotes.org/ICML2026/vlm_reasoning/videokr_towards_knowledge-_and_reasoning-intensive_video_understanding/)  
 
 ## TL;DR
 VideoKR is the first large-scale post-training corpus specifically oriented towards "knowledge- and reasoning-intensive video understanding." It features 145,000 newly collected CC-licensed professional domain long videos and 315,000 synthesized QAs with Chain-of-Thought (CoT) reasoning. The "human-in-the-loop + skill-oriented" synthesis pipeline ensures difficulty, diversity, and reliability. Additionally, the VideoKR-Eval benchmark is constructed by removing "single-frame answerable" shortcuts. Under a standard SFT→GRPO workflow, data design alone allowed a 7/8B model to outperform previous post-training methods in knowledge-intensive video reasoning.

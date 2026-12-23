@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 73ee11f577469c57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Private Learning with Public Feature Conditioning
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 73ee11f577469c57
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Differential Privacy, DP-SGD, Public Features, Conditioning, Label DP, Regression  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/](https://en.papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/)  
 
 ## TL;DR
 Addressing the differential privacy (DP) regression problem with public (non-sensitive) features, this paper proposes Cond-DP. It utilizes a conditioning matrix $\bm{C}=\bm{V}\Sigma^{-1}\bm{V}^T$ constructed from the public feature matrix to reshape the geometry of the embedding parameter space before DP-SGD. This amplifies the signal-to-noise ratio in low-spectrum directions without additional privacy overhead, significantly outperforming existing label DP regression methods in high-privacy (small $\epsilon$) scenarios.

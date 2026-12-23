@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7d6c5a2e8f1b4a90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/) for clean math rendering, diagrams, and cross-venue search.
+
 # When and Why SignSGD Outperforms SGD: A Theoretical Study Based on $\ell_1$-norm Lower Bounds
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 7d6c5a2e8f1b4a90
 **Code**: [https://github.com/Dingzhen230/SignSGD_Outperforms_SGD](https://github.com/Dingzhen230/SignSGD_Outperforms_SGD)  
 **Area**: Optimization & Theory  
 **Keywords**: SignSGD, stochastic optimization, complexity lower bounds, $\ell_1$-norm stationarity, sparse noise, Muon optimizer  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/](https://en.papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/)  
 
 ## TL;DR
 The paper circumvents the classical obstacle of SGD's minimax optimality in $\ell_2$ Euclidean geometry by establishing an $\ell_\infty$-smoothness and separable noise theoretical framework, proving that SignSGD achieves up to a $d$-fold dimension complexity speedup over SGD under sparse noise, and seamlessly extending this tight bound to the matrix Muon optimizer via SVD dynamical isomorphism.

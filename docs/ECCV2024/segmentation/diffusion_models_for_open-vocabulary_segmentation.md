@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bab768d86e274c2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/diffusion_models_for_open-vocabulary_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/diffusion_models_for_open-vocabulary_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Models for Open-Vocabulary Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2306.09316](https://arxiv.org/abs/2306.09316)  
 **Code**: None  
 **Area**: Segmentation / Open-Vocabulary Segmentation  
-**Keywords**: Open-Vocabulary Segmentation, Diffusion Models, Prototype Learning, Training-Free Segmentation, Text-to-Image Generation
+**Keywords**: Open-Vocabulary Segmentation, Diffusion Models, Prototype Learning, Training-Free Segmentation, Text-to-Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/diffusion_models_for_open-vocabulary_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/diffusion_models_for_open-vocabulary_segmentation/)  
 
 ## TL;DR
 

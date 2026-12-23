@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b286069b9f5d72ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompassNav: Steering From Path Imitation to Decision Understanding In Navigation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b286069b9f5d72ff
 **Code**: [https://linengcs.github.io/CompassNav](https://linengcs.github.io/CompassNav)  
 **Area**: Embodied Navigation / Vision-Language Models / Reinforcement Fine-Tuning  
 **Keywords**: Goal Navigation, LVLM, Decision Understanding, GRPO, Reward Design, Object-Goal  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/](https://en.papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/)  
 
 ## TL;DR
 CompassNav shifts the goal navigation training paradigm from "imitating a single expert trajectory" to "decision understanding." By scoring all candidate actions at each step using A\* geodesic distances to construct dense supervision, and combining it with a gap-aware hybrid reward for GRPO fine-tuning, the 7B Qwen2.5-VL learns to evaluate the "relative merits of each move," outperforming GPT-4o and even o4-mini on HM3D/MP3D.

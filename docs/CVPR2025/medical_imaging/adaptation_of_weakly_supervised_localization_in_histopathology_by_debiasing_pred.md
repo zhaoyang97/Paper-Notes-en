@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b80f11267cd6bb45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/adaptation_of_weakly_supervised_localization_in_histopathology_by_debiasing_pred/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/adaptation_of_weakly_supervised_localization_in_histopathology_by_debiasing_pred/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptation of Weakly Supervised Localization in Histopathology by Debiasing Predictions
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12468](https://arxiv.org/abs/2603.12468)  
 **Code**: [anonymous.4open.science/r/SFDA-DeP-1797](https://anonymous.4open.science/r/SFDA-DeP-1797/)  
 **Area**: Medical Image  
-**Keywords**: Source-Free Domain Adaptation, Weakly Supervised Localization, Histopathology, machine unlearning, Prediction Bias
+**Keywords**: Source-Free Domain Adaptation, Weakly Supervised Localization, Histopathology, machine unlearning, Prediction Bias  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/adaptation_of_weakly_supervised_localization_in_histopathology_by_debiasing_pred/](https://en.papernotes.org/CVPR2025/medical_imaging/adaptation_of_weakly_supervised_localization_in_histopathology_by_debiasing_pred/)  
 
 ## TL;DR
 

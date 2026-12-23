@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ec1273d33542ff4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Upper-Body Hierarchical Graph for Skeleton Based Emotion Recognition in Assistive Driving
 
 **Conference**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03697.pdf)
 **Code**: [https://github.com/jerry-wjh/UbH-GCN](https://github.com/jerry-wjh/UbH-GCN)  
 **Area**: Human Understanding  
-**Keywords**: Emotion Recognition, Skeleton Sequences, Graph Convolutional Networks, Assistive Driving, Hierarchical Graph Structure
+**Keywords**: Emotion Recognition, Skeleton Sequences, Graph Convolutional Networks, Assistive Driving, Hierarchical Graph Structure  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/](https://en.papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/)  
 
 ## TL;DR
 

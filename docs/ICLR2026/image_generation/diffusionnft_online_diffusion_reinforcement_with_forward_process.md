@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 98f81105a914988a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffusionNFT: Online Diffusion Reinforcement with Forward Process
 
 **Conference**: ICLR 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: 98f81105a914988a
 **Code**: [https://research.nvidia.com/labs/dir/DiffusionNFT](https://research.nvidia.com/labs/dir/DiffusionNFT)  
 **Area**: Diffusion Models / RL Alignment  
 **Keywords**: online RL, forward process, negative-aware finetuning, flow matching, CFG-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/](https://en.papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/)  
 
 ## TL;DR
 DiffusionNFT proposes a novel online RL paradigm for diffusion models: instead of performing policy optimization on the reverse sampling process (e.g., GRPO), it utilizes a contrastive training approach on the forward process via a flow matching objective for positive and negative samples. This defines an implicit policy improvement direction, achieving 3-25× speedups over FlowGRPO while eliminating the need for CFG.

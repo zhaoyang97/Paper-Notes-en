@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1a03614a24c7f07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangled Robot Learning via Separate Forward and Inverse Dynamics Pretraining
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DdrsHWobR1](https://openreview.net/forum?id=DdrsHWobR1)  
 **Code**: Available (GitHub link provided in paper, repository to be confirmed)  
 **Area**: Robotics / Embodied AI / VLA  
-**Keywords**: VLA, Forward Dynamics, Inverse Dynamics, Action-less Video, Disentangled Pretraining
+**Keywords**: VLA, Forward Dynamics, Inverse Dynamics, Action-less Video, Disentangled Pretraining  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/](https://en.papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/)  
 
 ## TL;DR
 DeFI decomposes robot policy learning into two independent modules—"predicting future frames" and "inferring latent actions." These are pretrained separately on large-scale human and robot videos and then coupled for end-to-end fine-tuning. This allows massive action-less videos to be utilized for VLA, achieving SOTA results on CALVIN ABC-D (Avg. length 4.51), SimplerEnv-Fractal (51.2%), and real-world robots (81.3%).

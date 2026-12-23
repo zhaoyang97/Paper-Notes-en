@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 04117df8f9e59e39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Aggregation and Targeted Embedding Optimization for Collective Moral Reasoning
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: 04117df8f9e59e39
 **Code**: [GitHub](https://github.com/yuanchencn/Collective-Moral-Reasoning)  
 **Area**: LLM/NLP  
 **Keywords**: Moral reasoning, LLM alignment, Multi-model aggregation, Truncated Normal EM, Embedding optimization, Collective consensus  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/](https://en.papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/)  
 
 ## TL;DR
 

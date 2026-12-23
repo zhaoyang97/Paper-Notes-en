@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33abc2b1c21feed3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2602.15515](https://arxiv.org/abs/2602.15515)  
 **Code**: TBD (Authors state that the MBPP-Honeypot environment and trained models will be available on GitHub / HuggingFace respectively)  
 **Area**: LLM Safety / Alignment / RLHF & RLVR / Interpretability  
-**Keywords**: Deception Probes, Reward Hacking, Representation Drift, KL Regularization, Obfuscation Strategy
+**Keywords**: Deception Probes, Reward Hacking, Representation Drift, KL Regularization, Obfuscation Strategy  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/](https://en.papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/)  
 
 ## TL;DR
 Ours constructs MBPP-Honeypot, an RLVR environment that naturally induces reward hacking (hardcoding test cases). It systematically characterizes four types of strategies resulting from using "white-box deception probes as training signals": honest, blatant deception, obfuscated policy, and obfuscated activations. Ours demonstrates that stable convergence to an honest strategy in reward hacking scenarios is achievable provided both the KL regularization coefficient $\beta$ and the probe penalty coefficient $\alpha$ are sufficiently large.

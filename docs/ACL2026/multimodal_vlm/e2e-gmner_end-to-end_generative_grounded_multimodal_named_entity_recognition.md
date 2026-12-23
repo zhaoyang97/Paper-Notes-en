@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4147c404bb70e168
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/e2e-gmner_end-to-end_generative_grounded_multimodal_named_entity_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/e2e-gmner_end-to-end_generative_grounded_multimodal_named_entity_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # E2E-GMNER: End-to-End Generative Grounded Multimodal Named Entity Recognition
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17319](https://arxiv.org/abs/2604.17319)  
 **Code**: [https://github.com/Finch-coder/E2E-GMNER](https://github.com/Finch-coder/E2E-GMNER)  
 **Area**: Object Detection  
-**Keywords**: Multimodal Named Entity Recognition, End-to-End Generation, Visual Grounding, Gaussian Perturbation, CoT Reasoning
+**Keywords**: Multimodal Named Entity Recognition, End-to-End Generation, Visual Grounding, Gaussian Perturbation, CoT Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/e2e-gmner_end-to-end_generative_grounded_multimodal_named_entity_recognition/](https://en.papernotes.org/ACL2026/multimodal_vlm/e2e-gmner_end-to-end_generative_grounded_multimodal_named_entity_recognition/)  
 
 ## TL;DR
 

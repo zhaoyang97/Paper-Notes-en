@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a9abf12e8d2773e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Batch Pruning by Activation Stability
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TUADW7db5n](https://openreview.net/forum?id=TUADW7db5n)  
 **Code**: https://github.com/mustakinalam/Batch-Pruning-by-Activation-Stability  
 **Area**: Model Compression / Efficient Training  
-**Keywords**: Data Pruning, Activation Stability, Dynamic Batch Pruning, Training Acceleration, Neural Collapse
+**Keywords**: Data Pruning, Activation Stability, Dynamic Batch Pruning, Training Acceleration, Neural Collapse  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/](https://en.papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/)  
 
 ## TL;DR
 The paper proposes B-PAS—a method that monitors the variance of ReLU activations for each batch across epochs during training. It dynamically discards entire batches whose "activations have stabilized and no longer contribute to effective learning." On ResNet, CvT, and GPT-2, it achieves up to 57% data savings and 61% GPU node-hour reduction with maintained or slightly improved accuracy.

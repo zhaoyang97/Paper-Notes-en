@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e55394286da5daa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/chameleon_a_flexible_data-mixing_framework_for_language_model_pretraining_and_fi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/chameleon_a_flexible_data-mixing_framework_for_language_model_pretraining_and_fi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chameleon: A Flexible Data-mixing Framework for Language Model Pretraining and Finetuning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.24844](https://arxiv.org/abs/2505.24844)  
 **Code**: [GitHub - Chameleon](https://github.com/LIONS-EPFL/Chameleon)  
 **Area**: LLM Pretraining / Data Mixing  
-**Keywords**: data mixing, domain reweighting, kernel ridge leverage scores, pretraining, finetuning
+**Keywords**: data mixing, domain reweighting, kernel ridge leverage scores, pretraining, finetuning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/chameleon_a_flexible_data-mixing_framework_for_language_model_pretraining_and_fi/](https://en.papernotes.org/ICML2025/llm_pretraining/chameleon_a_flexible_data-mixing_framework_for_language_model_pretraining_and_fi/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9642912562f62bbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doctor Approved: Generating Medically Accurate Skin Disease Images through AI-Expert Feedback
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.12323](https://arxiv.org/abs/2506.12323)  
 **Code**: [https://github.com/janet-sw/MAGIC.git](https://github.com/janet-sw/MAGIC.git)  
 **Area**: Medical Imaging
-**Keywords**: Medical image generation, diffusion models, DPO, AI feedback, skin disease diagnosis
+**Keywords**: Medical image generation, diffusion models, DPO, AI feedback, skin disease diagnosis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/](https://en.papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/)  
 
 ## TL;DR
 This paper proposes MAGIC, a framework that encodes dermatologist-defined clinical checklists into structured evaluation prompts executable by MLLMs (e.g., GPT-4o), and uses the resulting feedback to fine-tune diffusion models via DPO or reward-based fine-tuning (RFT), generating clinically accurate skin disease images for data augmentation. MAGIC achieves +9.02% improvement on a 20-class skin disease classification task and +13.89% in few-shot settings.

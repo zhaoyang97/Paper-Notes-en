@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a343fdc92d862da8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/tabledart_dynamic_adaptive_multi-modal_routing_for_table_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/tabledart_dynamic_adaptive_multi-modal_routing_for_table_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # TableDART: Dynamic Adaptive Multi-Modal Routing for Table Understanding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.14671](https://arxiv.org/abs/2509.14671)  
 **Code**: [GitHub](https://github.com/xiaobo-xing/TableDART)  
 **Area**: Multimodal VLM  
-**Keywords**: Table Understanding, Dynamic Routing, Multi-modal Fusion, Gating Network, LLM Agent
+**Keywords**: Table Understanding, Dynamic Routing, Multi-modal Fusion, Gating Network, LLM Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/tabledart_dynamic_adaptive_multi-modal_routing_for_table_understanding/](https://en.papernotes.org/ICLR2026/multimodal_vlm/tabledart_dynamic_adaptive_multi-modal_routing_for_table_understanding/)  
 
 ## TL;DR
 

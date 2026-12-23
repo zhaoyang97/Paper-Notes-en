@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4cb23853ddd3704
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/somethings_fishy_in_the_data_lake_a_critical_re-evaluation_of_table_union_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/somethings_fishy_in_the_data_lake_a_critical_re-evaluation_of_table_union_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Something's Fishy In The Data Lake: A Critical Re-evaluation of Table Union Search Benchmarks
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.21329](https://arxiv.org/abs/2505.21329)  
 **Code**: [Available](https://github.com/Allaa-boutaleb/fishy-tus)  
 **Area**: NLP / Data Discovery / Benchmark Evaluation  
-**Keywords**: Table Union Search, Benchmark, Data Lake, Representation Learning, Semantic Understanding
+**Keywords**: Table Union Search, Benchmark, Data Lake, Representation Learning, Semantic Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/somethings_fishy_in_the_data_lake_a_critical_re-evaluation_of_table_union_search/](https://en.papernotes.org/ACL2025/llm_evaluation/somethings_fishy_in_the_data_lake_a_critical_re-evaluation_of_table_union_search/)  
 
 ## TL;DR
 

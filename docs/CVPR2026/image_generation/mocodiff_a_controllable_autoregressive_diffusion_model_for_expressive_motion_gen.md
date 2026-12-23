@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 648e1f1b76df8159
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoCoDiff: A Controllable Autoregressive Diffusion Model for Expressive Motion Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MoCoDiff_A_Controllable_Autoregressive_Diffusion_Model_for_Expressive_Motion_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/Xuehan0530/MoCoDiff-code  
 **Area**: Image Generation / Human Motion Generation / Diffusion Models  
-**Keywords**: Motion generation, stylization, autoregressive diffusion, multi-condition decoupling, long-sequence consistency
+**Keywords**: Motion generation, stylization, autoregressive diffusion, multi-condition decoupling, long-sequence consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/](https://en.papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/)  
 
 ## TL;DR
 To address the issue in diffusion-based human motion generation where "semantics, style, and history are entangled in a single conditional pathway, leading to long-sequence drift and loss of style control," MoCoDiff uses three lightweight "Injection Modulation Controllers (IMC)" to separately inject text, style, and history into a frozen backbone. By treating history as a "time-varying correction signal that directly rewrites diffusion transition dynamics," a Temporal IMC drives controlled autoregressive diffusion. This achieves the highest style accuracy, lowest jitter, and approximately 4.8× to an order of magnitude inference acceleration for long-sequence stylized motions.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 10a4b65f2b56cf23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/com2_causal_commonsense/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/com2_causal_commonsense/) for clean math rendering, diagrams, and cross-venue search.
+
 # Com2: A Causal-Guided Benchmark for Exploring Complex Commonsense Reasoning in Large Language Models
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 10a4b65f2b56cf23
 **Code**: [GitHub](https://github.com/HIT-SCIR/Com2)  
 **Area**: LLM Evaluation / Commonsense Reasoning  
 **Keywords**: Complex Commonsense Reasoning, Causal Graph, Causal Theory, Intervention, Counterfactual, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/com2_causal_commonsense/](https://en.papernotes.org/ACL2025/llm_evaluation/com2_causal_commonsense/)  
 
 ## TL;DR
 

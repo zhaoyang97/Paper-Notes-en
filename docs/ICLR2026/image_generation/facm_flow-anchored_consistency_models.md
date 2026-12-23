@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8e9e9335b1d56742
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FACM: Flow-Anchored Consistency Models
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 8e9e9335b1d56742
 **Code**: [https://github.com/ali-vilab/FACM](https://github.com/ali-vilab/FACM)  
 **Area**: Image Generation / Few-step Sampling / Consistency Models  
 **Keywords**: Consistency Models, Flow Matching, Few-step Generation, Distillation, Training Stability, JVP, FSDP  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/](https://en.papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/)  
 
 ## TL;DR
 FACM jointly trains Flow Matching (as an "anchor") and Consistency Models (as a "shortcut" goal) within a single model. By employing an "extended time interval" technique to decouple the two tasks into different time domains, it fundamentally resolves the training collapse issue in continuous-time consistency models. It achieves FID scores of 1.70/1.32 with NFE=1/2 on ImageNet $256 \times 256$, respectively, and scales effectively to 14B text-to-image models.

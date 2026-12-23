@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afeadccc7911cb06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/) for clean math rendering, diagrams, and cross-venue search.
+
 # AtlasGS: Atlanta-world Guided Surface Reconstruction with Implicit Structured Gaussians
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25129](https://arxiv.org/abs/2510.25129)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, surface reconstruction, Atlanta-world assumption, implicit representation, indoor/urban scenes
+**Keywords**: 3D Gaussian Splatting, surface reconstruction, Atlanta-world assumption, implicit representation, indoor/urban scenes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/)  
 
 ## TL;DR
 

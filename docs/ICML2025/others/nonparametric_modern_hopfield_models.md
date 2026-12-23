@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9ef2e82aa7597a39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/nonparametric_modern_hopfield_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/nonparametric_modern_hopfield_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonparametric Modern Hopfield Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2404.03900](https://arxiv.org/abs/2404.03900)  
 **Code**: None  
 **Area**: Theoretical Machine Learning / Associative Memory  
-**Keywords**: Hopfield models, attention mechanism, nonparametric regression, sparse attention, memory capacity
+**Keywords**: Hopfield models, attention mechanism, nonparametric regression, sparse attention, memory capacity  
+**Web**: [https://en.papernotes.org/ICML2025/others/nonparametric_modern_hopfield_models/](https://en.papernotes.org/ICML2025/others/nonparametric_modern_hopfield_models/)  
 
 ## TL;DR
 This paper proposes a nonparametric framework for modern Hopfield models, modeling the memory storage and retrieval process as a nonparametric regression problem. This formulation derives the first efficient sparse-structure modern Hopfield model with sub-quadratic complexity, backed by comprehensive theoretical analysis (retrieval error bounds, noise robustness, and exponential memory capacity).

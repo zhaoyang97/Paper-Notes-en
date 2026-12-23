@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acefeafaf33d89db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamOmni2: Multimodal Instruction-based Generation and Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DreamOmni2_Multimodal_Instruction-based_Generation_and_Editing_CVPR_2026_paper.html)  
 **Code**: https://github.com/dvlab-research/DreamOmni2 (Available)  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Multimodal Instruction Editing, Subject-driven Generation, Abstract Attributes, Feature Mixing Data Synthesis, Unified Generation and Editing Model
+**Keywords**: Multimodal Instruction Editing, Subject-driven Generation, Abstract Attributes, Feature Mixing Data Synthesis, Unified Generation and Editing Model  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/](https://en.papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/)  
 
 ## TL;DR
 DreamOmni2 upgrades "instruction-based editing" and "subject-driven generation" into **multimodal instruction tasks with reference images**, capable of referencing both specific objects and abstract attributes (e.g., texture, pose, hairstyle, style). It generates training pairs via a three-stage synthetic data pipeline and equips the unified editing model Flux Kontext with index encoding, positional encoding offsets, and joint VLM training. This allows the model to ingest multiple reference images and understand complex colloquial instructions, outperforming GPT-4o and Nano Banana in human evaluations on its self-constructed benchmark.

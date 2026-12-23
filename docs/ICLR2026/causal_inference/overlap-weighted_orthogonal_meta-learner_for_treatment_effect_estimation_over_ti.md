@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae198a2582243b68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overlap-Weighted Orthogonal Meta-Learner for Treatment Effect Estimation over Time
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0Xi3WDwd5w](https://openreview.net/forum?id=0Xi3WDwd5w)  
 **Code**: https://github.com/konstantinhess/wo_learner_timeseries  
 **Area**: Causal Inference / Time-series Treatment Effect Estimation  
-**Keywords**: Heterogeneous Treatment Effects, Neyman Orthogonality, Overlap Weights, Meta-Learner, Time-Varying Confounding
+**Keywords**: Heterogeneous Treatment Effects, Neyman Orthogonality, Overlap Weights, Meta-Learner, Time-Varying Confounding  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/](https://en.papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/)  
 
 ## TL;DR
 This paper proposes the WO-learner (overlap-weighted orthogonal meta-learner), which focuses estimation on samples that are truly likely to receive the target intervention sequences by applying an "overlap weight" to training samples. Combined with a Neyman-orthogonal weighted population risk function, it maintains stability in low-overlap scenarios where "overlap probability decays exponentially with the prediction horizon." It outperforms existing meta-learners across synthetic, semi-synthetic, and real-world datasets.

@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: ed1aaa7e572a5672
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeSense: Decoupling Modality Learning for Robust Time Series Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1216/)  
 **Code**: [https://github.com/NetManAIOps/TimeSense](https://github.com/NetManAIOps/TimeSense)  
 **Area**: Multimodal VLM  
-**Keywords**: multimodal large language models, time series reasoning, modality decoupling, temporal reconstruction, diagnostic benchmark
+**Keywords**: multimodal large language models, time series reasoning, modality decoupling, temporal reconstruction, diagnostic benchmark  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/)  
 
 ## TL;DR
 

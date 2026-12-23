@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42bd3f9043bda15f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2505.11765](https://arxiv.org/abs/2505.11765)  
 **Code**: https://github.com/xiwenchao/OMAC  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, collaborative optimization, contrastive reasoning, prompt evolution, supervised optimization
+**Keywords**: Multi-agent systems, collaborative optimization, contrastive reasoning, prompt evolution, supervised optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/](https://en.papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/)  
 
 ## TL;DR
 This paper formalizes the optimization space of multi-agent systems (MAS) into five dimensions (two functional + three structural). It utilizes a dual-actor algorithm comprising a "Semantic Initializer" for generation and a "Contrastive Comparator" for iterative improvement to perform supervised optimization across each dimension. By iteratively and jointly optimizing multiple dimensions, it consistently outperforms baselines such as DyLAN, ADAS, and AFlow on HumanEval, MMLU, and MATH.

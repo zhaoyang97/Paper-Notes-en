@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1098d70617b42b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dta_llama_parallel_tool_invocation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dta_llama_parallel_tool_invocation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide-Then-Aggregate: An Efficient Tool Learning Method via Parallel Tool Invocation
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.12432](https://arxiv.org/abs/2501.12432)  
 **Code**: [https://corn0205.github.io/](https://corn0205.github.io/)  
 **Area**: Others  
-**Keywords**: Tool learning, Parallel tool invocation, DAG structure, Process/Thread inference, LLM Agent
+**Keywords**: Tool learning, Parallel tool invocation, DAG structure, Process/Thread inference, LLM Agent  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dta_llama_parallel_tool_invocation/](https://en.papernotes.org/ACL2025/llm_nlp/dta_llama_parallel_tool_invocation/)  
 
 ## TL;DR
 Proposed DTA-Llama, which transforms sequential tool invocation paths of traditional tree search into Directed Acyclic Graph (DAG) structures to achieve parallel invocation. A Process/Thread inference framework is designed to enable the LLM to decompose tasks and execute multiple tools in parallel in each turn, allowing Llama2-7B to match the performance of GPT-3.5 Parallel Function Calling on StableToolBench.

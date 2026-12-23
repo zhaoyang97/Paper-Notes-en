@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eaf61a347a0fad3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # PA3FF: Part-Aware Dense 3D Feature Fields for Generalizable Articulated Object Manipulation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: eaf61a347a0fad3f
 **Paper**: [Project Page](https://pa3ff.github.io/)  
 **Code**: https://pa3ff.github.io/ (Project Page)  
 **Area**: Robotics / Embodied AI / 3D Vision / Imitation Learning  
-**Keywords**: Articulated Object Manipulation, 3D Feature Fields, Part-Aware, Contrastive Learning, Diffusion Policy
+**Keywords**: Articulated Object Manipulation, 3D Feature Fields, Part-Aware, Contrastive Learning, Diffusion Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/](https://en.papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/)  
 
 ## TL;DR
 This paper proposes PA3FF—a dense 3D feature field predicted feed-forwardly from point clouds where feature distances reflect whether points belong to the same functional part. Building upon this, the Part-Aware Diffusion Policy (PADP) is introduced, enabling robots to generalize across various articulated objects (door handles, knobs, lids) with minimal demonstrations, significantly outperforming 2D/3D representations like CLIP, DINOv2, and Grounded-SAM in PartInstruct simulations and 8 real-world tasks.

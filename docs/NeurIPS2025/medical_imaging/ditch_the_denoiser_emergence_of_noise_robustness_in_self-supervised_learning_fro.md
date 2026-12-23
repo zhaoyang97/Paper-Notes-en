@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30e530eb719b2897
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ditch the Denoiser: Emergence of Noise Robustness in Self-Supervised Learning from Data Curriculum
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12191](https://arxiv.org/abs/2505.12191)  
 **Code**: [https://github.com/wenquanlu/noisy_dinov2](https://github.com/wenquanlu/noisy_dinov2)  
 **Area**: Medical Imaging
-**Keywords**: Self-Supervised Learning, Noise Robustness, Curriculum Learning, DINOv2, Denoiser-Free
+**Keywords**: Self-Supervised Learning, Noise Robustness, Curriculum Learning, DINOv2, Denoiser-Free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/](https://en.papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/)  
 
 ## TL;DR
 A fully self-supervised noise-robust representation learning framework is proposed, leveraging a "denoised→noisy" data curriculum strategy combined with denoised-teacher regularization. This enables SSL models such as DINOv2 to directly process noisy inputs at inference time without any denoiser, achieving a 4.8% improvement in linear probing accuracy under extreme Gaussian noise on ImageNet-1k.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 814ffc39eb0e430e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/proactivellm_learning_active_interaction_for_streaming_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/proactivellm_learning_active_interaction_for_streaming_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProactiveLLM: Learning Active Interaction for Streaming Large Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 814ffc39eb0e430e
 **Code**: The paper claims it is open-source; the repository link is available at the end of the text.  
 **Area**: LLM Efficiency / Streaming Generation  
 **Keywords**: Streaming LLM, active interaction, masked streaming modeling, self-distillation, endogenous signals  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/proactivellm_learning_active_interaction_for_streaming_large_language_models/](https://en.papernotes.org/ICML2026/llm_efficiency/proactivellm_learning_active_interaction_for_streaming_large_language_models/)  
 
 ## TL;DR
 ProactiveLLM enables streaming LLMs to decide "when to speak" using their own internal states (attention or prediction entropy). By leveraging masked streaming modeling and synchronous privileged self-distillation, the model learns to perceive whether the "semantics are sufficient" without relying on any external alignment labels, significantly compressing interaction latency while maintaining performance.

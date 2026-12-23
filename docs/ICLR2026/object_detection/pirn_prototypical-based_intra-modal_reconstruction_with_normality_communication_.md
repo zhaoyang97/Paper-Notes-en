@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67a22ab6bc704193
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIRN: Prototypical-based Intra-modal Reconstruction with Normality Communication for Multi-modal Anomaly Detection.
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7L7kmHHfgf](https://openreview.net/forum?id=7L7kmHHfgf)  
 **Code**: Not public (Code link not provided in the cached content)  
 **Area**: Object Detection  
-**Keywords**: Multimodal anomaly detection, few-shot learning, prototypical reconstruction, optimal transport, RGB-3D fusion
+**Keywords**: Multimodal anomaly detection, few-shot learning, prototypical reconstruction, optimal transport, RGB-3D fusion  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/](https://en.papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/)  
 
 ## TL;DR
 PIRN targets few-shot multimodal industrial anomaly detection for RGB images and 3D surface normals. It reconstructs normal features of each modality using adaptive prototype codebooks and enhances texture and geometric cues through cross-modal normality communication, achieving superior detection and localization performance on MVTec 3D-AD, Eyecandies, and Real-IAD D3.

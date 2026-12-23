@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74aef97bcea3e910
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Combinatorial Bandit Bayesian Optimization for Tensor Outputs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BgX4s1d2d0](https://openreview.net/forum?id=BgX4s1d2d0)  
 **Code**: To be confirmed  
 **Area**: Bayesian Optimization / Combinatorial Multi-Armed Bandit / Gaussian Process / Tensor Learning / Learning Theory  
-**Keywords**: Tensor outputs, Bayesian optimization, Combinatorial bandits, Tensor Gaussian Process, regret bounds
+**Keywords**: Tensor outputs, Bayesian optimization, Combinatorial bandits, Tensor Gaussian Process, regret bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/](https://en.papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/)  
 
 ## TL;DR
 Addressing expensive black-box systems where the output is a multi-modal tensor, this paper proposes a Tensor Output Bayesian Optimization framework (TOBO). It utilizes a Tensor Gaussian Process (TOGP) as a surrogate model to capture cross-modal dependencies and employs Upper Confidence Bound (UCB) sampling. The framework is further extended to a Combinatorial Bandit Bayesian Optimization (CBBO) setting where only a subset of tensor elements contributes to the objective. A CMAB-UCB2 criterion is designed to jointly select input points and subsets, both of which are proven to achieve sublinear regret of $\tilde{O}(\sqrt{T})$.

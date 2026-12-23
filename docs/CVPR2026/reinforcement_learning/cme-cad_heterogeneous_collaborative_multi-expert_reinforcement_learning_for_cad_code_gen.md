@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29fa28740cdce483
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/cme-cad_heterogeneous_collaborative_multi-expert_reinforcement_learning_for_cad_code_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/cme-cad_heterogeneous_collaborative_multi-expert_reinforcement_learning_for_cad_code_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # CME-CAD: Heterogeneous Collaborative Multi-Expert Reinforcement Learning for CAD Code Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Niu_CME-CAD_Heterogeneous_Collaborative_Multi-Expert_Reinforcement_Learning_for_CAD_Code_Generation_CVPR_2026_paper.html)  
 **Code**: Dataset open-sourced at https://modelscope.cn/datasets/zhuofanChen/CADExpert  
 **Area**: Reinforcement Learning / CAD Code Generation / Vision-Language Models  
-**Keywords**: Multi-expert Reinforcement Learning, GRPO, Triple-view, CADQuery, Knowledge Distillation
+**Keywords**: Multi-expert Reinforcement Learning, GRPO, Triple-view, CADQuery, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/cme-cad_heterogeneous_collaborative_multi-expert_reinforcement_learning_for_cad_code_gen/](https://en.papernotes.org/CVPR2026/reinforcement_learning/cme-cad_heterogeneous_collaborative_multi-expert_reinforcement_learning_for_cad_code_gen/)  
 
 ## TL;DR
 Aiming at the industrial scenario of "directly generating executable and editable CAD code from 2D engineering triple-views," CME-CAD enables multiple heterogeneous pre-trained large models to act as "experts" with distinct styles. It first employs Multi-Expert Fine-Tuning (MEFT) using their respective reasoning styles, followed by a Multi-Expert Reinforcement Learning (MERL) stage. In MERL, strong experts transfer superior strategies to weak experts via KL distillation, and a Hard Sample Buffer mechanism is used to repeatedly tackle the most difficult samples. Ultimately, on the self-built industrial-grade benchmark CADExpert, the IoU is improved from 71.84% to 80.71%, and the code execution rate reaches 98.25%.

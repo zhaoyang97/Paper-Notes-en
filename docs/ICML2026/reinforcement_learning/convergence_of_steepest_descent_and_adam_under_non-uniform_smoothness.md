@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 642ab5f650d33cd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/convergence_of_steepest_descent_and_adam_under_non-uniform_smoothness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/convergence_of_steepest_descent_and_adam_under_non-uniform_smoothness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergence of Steepest Descent and Adam under Non-Uniform Smoothness
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30648](https://arxiv.org/abs/2605.30648)  
 **Code**: None  
 **Area**: Optimization Theory  
-**Keywords**: Non-uniform smoothness, Steepest Descent, Adam, RMSProp, Łojasiewicz condition
+**Keywords**: Non-uniform smoothness, Steepest Descent, Adam, RMSProp, Łojasiewicz condition  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/convergence_of_steepest_descent_and_adam_under_non-uniform_smoothness/](https://en.papernotes.org/ICML2026/reinforcement_learning/convergence_of_steepest_descent_and_adam_under_non-uniform_smoothness/)  
 
 ## TL;DR
 This paper proposes $(H_0,H_1)$-NS, a broader non-uniform smoothness than $(L_0,L_1)$-NS by Zhang et al. Under this assumption and the (non-uniform) Łojasiewicz condition, it provides the first unified convergence rates for deterministic diagonal RMSProp / Adam and general Normalized Steepest Descent (Sign GD, Norm.GD, Sign CD-GS). It proves they are strictly faster than GD / AdaGrad / heavy-ball for logistic regression on separable data and softmax policy gradients.

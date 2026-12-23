@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70a1bdb868f08a05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/genepheno_interpretable_gene_knockout-induced_phenotype_abnormality_prediction_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/genepheno_interpretable_gene_knockout-induced_phenotype_abnormality_prediction_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenePheno: Interpretable Gene Knockout-Induced Phenotype Abnormality Prediction Framework
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.09512](https://arxiv.org/abs/2511.09512)  
 **Code**: None  
 **Area**: Bioinformatics / Multi-label Classification
-**Keywords**: Gene sequence, phenotype abnormality prediction, contrastive learning, exclusivity regularization, gene ontology bottleneck layer
+**Keywords**: Gene sequence, phenotype abnormality prediction, contrastive learning, exclusivity regularization, gene ontology bottleneck layer  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/genepheno_interpretable_gene_knockout-induced_phenotype_abnormality_prediction_f/](https://en.papernotes.org/AAAI2026/interpretability/genepheno_interpretable_gene_knockout-induced_phenotype_abnormality_prediction_f/)  
 
 ## TL;DR
 

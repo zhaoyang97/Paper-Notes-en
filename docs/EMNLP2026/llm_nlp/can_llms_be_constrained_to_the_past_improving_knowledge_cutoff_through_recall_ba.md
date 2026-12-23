@@ -15,13 +15,17 @@ date: 2026-12-01
 content_hash: c5c806c6c4f283a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Be Constrained to the Past? Improving Knowledge Cutoff through Recall-Based Prompting
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.895/)  
 **Code**: [https://github.com/isct-lrlab/MHEB](https://github.com/isct-lrlab/MHEB)  
 **Area**: LLM (Other)  
-**Keywords**: knowledge cutoff, temporal alignment, large language models, prompt engineering, machine unlearning
+**Keywords**: knowledge cutoff, temporal alignment, large language models, prompt engineering, machine unlearning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/](https://en.papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/)  
 
 ## TL;DR
 Addressing the failure of direct-answer prompting and the severe future knowledge leakage caused by step-by-step reasoning in temporal counterfactual tasks, this paper proposes Self-Recall (SR) and Question-Recall (QR) prompting to effectively enforce knowledge cutoff constraints on black-box LLMs.

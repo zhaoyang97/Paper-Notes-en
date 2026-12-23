@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 54b9e5df035a861e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Schedule Optimization for Fast and Robust Diffusion Model Sampling
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 54b9e5df035a861e
 - **Code**: [https://github.com/chappy0/HSO.git](https://github.com/chappy0/HSO.git)
 - **Area**: Diffusion Model Acceleration / Sampling Schedule Optimization
 - **Keywords**: Diffusion models, sampling acceleration, schedule optimization, bilevel optimization, training-free, FID, low NFE
+- **Web**: [https://en.papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/](https://en.papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/)
 
 ## TL;DR
 

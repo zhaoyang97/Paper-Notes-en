@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cdf57b45202c85a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/self-evolving_vision-language_models_for_image_quality_assessment_via_voting_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/self-evolving_vision-language_models_for_image_quality_assessment_via_voting_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Evolving Vision-Language Models for Image Quality Assessment via Voting and Ranking
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25787](https://arxiv.org/abs/2509.25787)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: VLM, Image Quality Assessment, Self-supervised, GRPO, Voting and Ranking
+**Keywords**: VLM, Image Quality Assessment, Self-supervised, GRPO, Voting and Ranking  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/self-evolving_vision-language_models_for_image_quality_assessment_via_voting_and/](https://en.papernotes.org/ICLR2026/multimodal_vlm/self-evolving_vision-language_models_for_image_quality_assessment_via_voting_and/)  
 
 ## TL;DR
 

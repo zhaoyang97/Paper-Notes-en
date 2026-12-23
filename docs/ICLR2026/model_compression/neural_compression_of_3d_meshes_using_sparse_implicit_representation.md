@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7b2080a84b358e96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/neural_compression_of_3d_meshes_using_sparse_implicit_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/neural_compression_of_3d_meshes_using_sparse_implicit_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Compression of 3D Meshes using Sparse Implicit Representation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7b2080a84b358e96
 **Code**: [https://github.com/yydlmzyz1/SIR-SNC](https://github.com/yydlmzyz1/SIR-SNC)  
 **Area**: Model Compression  
 **Keywords**: 3D Mesh Compression, Sparse Implicit Representation, Signed Distance Field, Sparse Convolutional Autoencoder, Rate-Distortion Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/neural_compression_of_3d_meshes_using_sparse_implicit_representation/](https://en.papernotes.org/ICLR2026/model_compression/neural_compression_of_3d_meshes_using_sparse_implicit_representation/)  
 
 ## TL;DR
 The mesh is converted into a "Sparse Implicit Tensor" (SIR) that stores SDF solely near the surface. A 0.42 MB Sparse Convolutional Autoencoder (SNC) performs end-to-end rate-distortion compression, achieving 30%–90% bit rate savings over Draco / V-DMC / G-PCC / NeCGS at near real-time speeds.

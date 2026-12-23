@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e14fed7213d334a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegFormer: Transferable Relational Grounding for Efficient Weakly-Supervised HOI Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_RegFormer_Transferable_Relational_Grounding_for_Efficient_Weakly-Supervised_Human-Object_Interaction_Detection_CVPR_2026_paper.html)  
 **Code**: [https://github.com/mlvlab/RegFormer](https://github.com/mlvlab/RegFormer)  
 **Area**: Human Understanding / Human-Object Interaction Detection (HOI) / Weakly-Supervised  
-**Keywords**: Human-Object Interaction Detection, Weakly-Supervised, Spatial Grounding Query, Interactiveness Scoring, Zero-shot Transfer
+**Keywords**: Human-Object Interaction Detection, Weakly-Supervised, Spatial Grounding Query, Interactiveness Scoring, Zero-shot Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/](https://en.papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/)  
 
 ## TL;DR
 RegFormer transforms weakly-supervised HOI detection from "enumerating all human-object pairs and cropping regions for classification" to "grounding human-object relations as queries on CLIP spatial feature maps and gating non-interacting pairs with interactiveness scores." Trained only with image-level annotations, it transfers directly to instance-level detection with a single backbone forward pass, achieving 38.14 mAP on HICO-DET with H-DETR, surpassing fully-supervised methods.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b934177db48be95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # SECRET: Semi-supervised Clinical Trial Document Similarity Search
 
 **Conference**: ACL2025  
@@ -23,7 +26,8 @@ content_hash: 2b934177db48be95
 **Institution**: University of Illinois Urbana-Champaign, Medidata Solutions  
 **Code**: Not open-sourced  
 **Area**: Medical NLP  
-**Keywords**: clinical trial, document similarity, contrastive learning, semi-supervised, information retrieval
+**Keywords**: clinical trial, document similarity, contrastive learning, semi-supervised, information retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/](https://en.papernotes.org/ACL2025/medical_nlp/secret_semi-supervised_clinical_trial_document_similarity_search/)  
 
 ## TL;DR
 

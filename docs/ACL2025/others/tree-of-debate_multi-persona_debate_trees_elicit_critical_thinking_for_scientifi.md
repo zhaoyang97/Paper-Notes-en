@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 5ca965cce5ab9f6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/tree-of-debate_multi-persona_debate_trees_elicit_critical_thinking_for_scientifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/tree-of-debate_multi-persona_debate_trees_elicit_critical_thinking_for_scientifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-of-Debate: Multi-Persona Debate Trees Elicit Critical Thinking for Scientific Comparative Analysis
 
 **Conference**: ACL 2025  
@@ -21,7 +24,8 @@ content_hash: 5ca965cce5ab9f6d
 **Authors**: Priyanka Kargupta, Ishika Agarwal, Tal August, Jiawei Han (UIUC)
 **Code**: [GitHub](https://github.com/pkargupta/tree-of-debate)  
 **Area**: Others  
-**Keywords**: Multi-agent debate, paper comparative analysis, tree-structured reasoning, retrieval-augmented generation, scientific literature summarization
+**Keywords**: Multi-agent debate, paper comparative analysis, tree-structured reasoning, retrieval-augmented generation, scientific literature summarization  
+**Web**: [https://en.papernotes.org/ACL2025/others/tree-of-debate_multi-persona_debate_trees_elicit_critical_thinking_for_scientifi/](https://en.papernotes.org/ACL2025/others/tree-of-debate_multi-persona_debate_trees_elicit_critical_thinking_for_scientifi/)  
 
 ## TL;DR
 

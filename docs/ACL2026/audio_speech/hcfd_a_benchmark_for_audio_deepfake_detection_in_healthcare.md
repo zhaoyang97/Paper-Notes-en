@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 179f7b00ff739497
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/hcfd_a_benchmark_for_audio_deepfake_detection_in_healthcare/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/hcfd_a_benchmark_for_audio_deepfake_detection_in_healthcare/) for clean math rendering, diagrams, and cross-venue search.
+
 # HCFD: A Benchmark for Audio Deepfake Detection in Healthcare
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17642](https://arxiv.org/abs/2604.17642)  
 **Code**: [GitHub](https://helixometry.github.io/HCFD/)  
 **Area**: Audio & Speech  
-**Keywords**: Audio Deepfake Detection, Pathological Speech, Neural Audio Codec, Hyperbolic Prototypes, Healthcare Security
+**Keywords**: Audio Deepfake Detection, Pathological Speech, Neural Audio Codec, Hyperbolic Prototypes, Healthcare Security  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/hcfd_a_benchmark_for_audio_deepfake_detection_in_healthcare/](https://en.papernotes.org/ACL2026/audio_speech/hcfd_a_benchmark_for_audio_deepfake_detection_in_healthcare/)  
 
 ## TL;DR
 

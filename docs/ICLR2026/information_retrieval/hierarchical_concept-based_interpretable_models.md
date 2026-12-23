@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6de1a42cb91d4a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/hierarchical_concept-based_interpretable_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/hierarchical_concept-based_interpretable_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Concept-based Interpretable Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.23947](https://arxiv.org/abs/2602.23947)  
 **Code**: None  
 **Area**: Explainable AI / Concept Models  
-**Keywords**: Concept Embedding Models, Hierarchical Concepts, Concept Splitting, Sub-concept Discovery, Concept Intervention
+**Keywords**: Concept Embedding Models, Hierarchical Concepts, Concept Splitting, Sub-concept Discovery, Concept Intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/hierarchical_concept-based_interpretable_models/](https://en.papernotes.org/ICLR2026/information_retrieval/hierarchical_concept-based_interpretable_models/)  
 
 ## TL;DR
 HiCEMs introduces hierarchical concept embedding models. Through the Concept Splitting method, it automatically discovers fine-grained sub-concepts in the embedding space of pre-trained CEMs (without additional annotations) to construct a hierarchical concept structure. This allows the model to perform test-time concept interventions at different levels of granularity to improve task performance.

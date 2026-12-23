@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a3aef0a672a6568
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Inference-Time Scaling for Continuous Space Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.12167](https://arxiv.org/abs/2510.12167)  
 **Code**: To be released  
 **Area**: Information Retrieval
-**Keywords**: inference-time scaling, continuous reasoning, COCONUT, geometric homogeneity, process reward model
+**Keywords**: inference-time scaling, continuous reasoning, COCONUT, geometric homogeneity, process reward model  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/](https://en.papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/)  
 
 ## TL;DR
 This work presents the first systematic investigation of whether inference-time scaling techniques from discrete text reasoning can transfer to continuous latent-space reasoning models (COCONUT). It finds that dropout sampling can generate diverse reasoning paths (Pass@32 reaching 44.43%), but PRM/ORM yields less than 2.3% improvement, with the root cause being that continuous thought representations lack the geometric inductive bias needed to distinguish correct from incorrect reasoning.

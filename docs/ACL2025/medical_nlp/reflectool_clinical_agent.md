@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 20752e177fb3d2b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReflecTool: Towards Reflection-Aware Tool-Augmented Clinical Agents
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 20752e177fb3d2b1
 **Code**: [https://github.com/BlueZeros/ReflecTool](https://github.com/BlueZeros/ReflecTool)  
 **Area**: Medical NLP  
 **Keywords**: Tool-Augmented Agent, Clinical Agent, Reflective Learning, Long-term Memory, Medical AI  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/](https://en.papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/)  
 
 ## TL;DR
 ReflecTool proposes a reflection-aware tool-augmented clinical Agent framework. By accumulating successful trajectories and tool-level experience in the optimization stage, and retrieving similar cases while refining tool usage with a validator in the inference stage, it outperforms pure LLMs by 10+ points and existing Agent methods by 3 points on ClinicalAgent Bench across 18 tasks.

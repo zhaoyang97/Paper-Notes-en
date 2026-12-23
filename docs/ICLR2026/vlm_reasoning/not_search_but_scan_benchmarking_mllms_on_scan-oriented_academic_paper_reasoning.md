@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ea12b1f394d3121f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: ea12b1f394d3121f
 **Code**: https://github.com/BUPT-Reasoning-Lab/ScholScan  
 **Data**: https://huggingface.co/datasets/BUPT-Reasoning-Lab/ScholScan  
 **Area**: Multimodal VLM / LLM Reasoning / Benchmark  
-**Keywords**: Scan-oriented reasoning, academic paper understanding, scientific error detection, MLLM evaluation, process-aware assessment
+**Keywords**: Scan-oriented reasoning, academic paper understanding, scientific error detection, MLLM evaluation, process-aware assessment  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/)  
 
 ## TL;DR
 ScholScan proposes a new "scan-oriented" paradigm for academic paper reasoning—moving away from pre-defined retrieval targets and instead tasking models to read an entire paper like a reviewer to actively discover internal scientific inconsistencies. Based on 715 real-world papers, 9 error categories, and 1,800 tasks, this multimodal benchmark evaluated 15 models under 24 input configurations. The findings reveal that even the strongest MLLMs score below 60 across all error categories, and RAG provides almost no assistance, exposing systematic shortcomings in the existing "search-oriented" paradigm.

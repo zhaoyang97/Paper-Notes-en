@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: ad801127b115af3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/sketch-plan-generalize_learning_and_planning_with_neuro-symbolic_programmatic_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/sketch-plan-generalize_learning_and_planning_with_neuro-symbolic_programmatic_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sketch-Plan-Generalize: Learning and Planning with Neuro-Symbolic Programmatic Representations for Inductive Spatial Concepts
 
 **Conference**: ICML2025  
 **arXiv**: [2404.07774](https://arxiv.org/abs/2404.07774)  
 **Area**: Neuro-Symbolic Learning / Embodied Concept Learning  
-**Keywords**: Neuro-Symbolic, Program Synthesis, MCTS, Inductive Generalization, Concept Learning, Embodied AI
+**Keywords**: Neuro-Symbolic, Program Synthesis, MCTS, Inductive Generalization, Concept Learning, Embodied AI  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/sketch-plan-generalize_learning_and_planning_with_neuro-symbolic_programmatic_re/](https://en.papernotes.org/ICML2025/robotics/sketch-plan-generalize_learning_and_planning_with_neuro-symbolic_programmatic_re/)  
 
 ## TL;DR
 

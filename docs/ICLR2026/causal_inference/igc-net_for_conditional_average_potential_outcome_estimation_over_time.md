@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: dc3a5d38a1988441
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # IGC-Net for Conditional Average Potential Outcome Estimation Over Time
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: dc3a5d38a1988441
 **Code**: [https://github.com/konstantinhess/IGC_net](https://github.com/konstantinhess/IGC_net)  
 **Area**: Causal Inference / Temporal Potential Outcome Estimation / Medical Decision Making  
 **Keywords**: Time-varying confounding, G-computation, Conditional Average Potential Outcome (CAPO), Iterative regression, Counterfactual prediction, MIMIC-III  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/](https://en.papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/)  
 
 ## TL;DR
 This paper proposes **IGC-Net**: the first neural network to estimate temporal Conditional Average Potential Outcomes (CAPO) through pure regression-based iterative G-computation end-to-end. It correctly adjusts for time-varying confounding while bypassing the zero-division instability of Inverse Probability Weighting (IPW) and the high-dimensional full distribution estimation of G-Net.

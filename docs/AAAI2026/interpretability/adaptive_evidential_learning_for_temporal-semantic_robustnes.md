@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d19e3a2bd5a5235a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/adaptive_evidential_learning_for_temporal-semantic_robustnes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/adaptive_evidential_learning_for_temporal-semantic_robustnes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Evidential Learning for Temporal-Semantic Robustness in Moment Retrieval
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.00953v1](https://arxiv.org/abs/2512.00953v1)  
 **Code**: [https://github.com/KaijingOfficial/DEMR](https://github.com/KaijingOfficial/DEMR)  
 **Area**: Interpretability
-**Keywords**: Moment Retrieval, Evidential Learning, Uncertainty Estimation, Cross-Modal Alignment, Debiasing
+**Keywords**: Moment Retrieval, Evidential Learning, Uncertainty Estimation, Cross-Modal Alignment, Debiasing  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/adaptive_evidential_learning_for_temporal-semantic_robustnes/](https://en.papernotes.org/AAAI2026/interpretability/adaptive_evidential_learning_for_temporal-semantic_robustnes/)  
 
 ## TL;DR
 This paper proposes DEMR, a framework that introduces Deep Evidential Regression (DER) into video moment retrieval. It mitigates modal imbalance via a Reflective Flipped Fusion (RFF) module and corrects the counter-intuitive uncertainty estimation bias in vanilla DER via a Geom-regularizer, achieving significant improvements on both standard and debiased benchmarks.

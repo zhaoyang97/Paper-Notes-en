@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 282a486f376f3724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/skip_a_layer_or_loop_it_learning_program-of-layers_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/skip_a_layer_or_loop_it_learning_program-of-layers_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skip a Layer or Loop It? Learning Program-of-Layers in LLMs
 
 **Conference**: ICML2026  
 **arXiv**: [2606.06574](https://arxiv.org/abs/2606.06574)  
 **Code**: https://github.com/tianyi-lab/PoLar  
 **Area**: LLM Efficiency / Dynamic Depth Inference / Test-time Compute  
-**Keywords**: Program-of-Layers, Layer Skipping and Looping, Dynamic Depth, Test-time Scaling, Latent Reasoning
+**Keywords**: Program-of-Layers, Layer Skipping and Looping, Dynamic Depth, Test-time Scaling, Latent Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/skip_a_layer_or_loop_it_learning_program-of-layers_in_llms/](https://en.papernotes.org/ICML2026/llm_efficiency/skip_a_layer_or_loop_it_learning_program-of-layers_in_llms/)  
 
 ## TL;DR
 This paper treats each layer of a pre-trained LLM as an "atomic function" that can be arbitrarily invoked. It proposes "Program-of-Layers" (PoLar)—customizing an execution program for each input that can **skip or loop** layers. The authors first empirically demonstrate via MCTS that such optimal programs exist training-free for almost every input. They then train a lightweight predictor to produce the execution program in a single shot. On mathematical reasoning benchmarks, PoLar achieves higher accuracy than standard forward passes and existing dynamic depth methods, often while executing fewer layers.

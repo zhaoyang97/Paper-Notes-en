@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 56c4ca3e3cf28174
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/best-route_adaptive_llm_routing_with_test-time_optimal_compute/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/best-route_adaptive_llm_routing_with_test-time_optimal_compute/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEST-Route: Adaptive LLM Routing with Test-Time Optimal Compute
 
 **Conference**: ICML 2025  
@@ -22,7 +25,8 @@ content_hash: 56c4ca3e3cf28174
 **Authors**: Dujian Ding (UBC/Microsoft), Ankur Mallick (Microsoft), Shaokun Zhang (Penn State), Chi Wang (Google DeepMind), Victor Rühle (Microsoft) et al.
 **Affiliations**: University of British Columbia, Microsoft, Pennsylvania State University, Google DeepMind, AG2AI
 **Area**: LLM/NLP  
-**Keywords**: LLM routing, best-of-n sampling, test-time compute, cost optimization, adaptive inference
+**Keywords**: LLM routing, best-of-n sampling, test-time compute, cost optimization, adaptive inference  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/best-route_adaptive_llm_routing_with_test-time_optimal_compute/](https://en.papernotes.org/ICML2025/llm_nlp/best-route_adaptive_llm_routing_with_test-time_optimal_compute/)  
 
 ## TL;DR
 

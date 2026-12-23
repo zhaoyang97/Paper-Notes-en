@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 172b79a58b1adfe9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/calibrated_multi-preference_optimization_for_aligning_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/calibrated_multi-preference_optimization_for_aligning_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrated Multi-Preference Optimization for Aligning Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.02588](https://arxiv.org/abs/2502.02588)  
 **Code**: [https://kyungmnlee.github.io/capo.github.io/](https://kyungmnlee.github.io/capo.github.io/)  
 **Area**: RLHF Alignment / Diffusion Models  
-**Keywords**: Calibrated Preference Optimization, Multi-Reward Alignment, Pareto Frontier, Diffusion Model Fine-tuning, Win-rate Calibration
+**Keywords**: Calibrated Preference Optimization, Multi-Reward Alignment, Pareto Frontier, Diffusion Model Fine-tuning, Win-rate Calibration  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/calibrated_multi-preference_optimization_for_aligning_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/calibrated_multi-preference_optimization_for_aligning_diffusion_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bba90d62ffa1248
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/spectral_perturbation_bounds_for_low-rank_approximation_with_applications_to_pri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/spectral_perturbation_bounds_for_low-rank_approximation_with_applications_to_pri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Perturbation Bounds for Low-Rank Approximation with Applications to Privacy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25670](https://arxiv.org/abs/2510.25670)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: low-rank approximation, spectral norm perturbation bounds, differentially private PCA, contour bootstrapping, matrix perturbation theory
+**Keywords**: low-rank approximation, spectral norm perturbation bounds, differentially private PCA, contour bootstrapping, matrix perturbation theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/spectral_perturbation_bounds_for_low-rank_approximation_with_applications_to_pri/](https://en.papernotes.org/NeurIPS2025/llm_safety/spectral_perturbation_bounds_for_low-rank_approximation_with_applications_to_pri/)  
 
 ## TL;DR
 

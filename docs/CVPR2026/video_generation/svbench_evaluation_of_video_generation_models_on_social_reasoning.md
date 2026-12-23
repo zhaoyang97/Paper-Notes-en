@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16087163cf090ef9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVBench: Evaluation of Video Generation Models on Social Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_SVBench_Evaluation_of_Video_Generation_Models_on_Social_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://github.com/Gloria2tt/SVBench-Evaluation  
 **Area**: Video Generation / Benchmark / Social Reasoning Evaluation  
-**Keywords**: Text-to-Video, Social Reasoning, Theory of Mind, Multi-Agent Pipeline, VLM Evaluator
+**Keywords**: Text-to-Video, Social Reasoning, Theory of Mind, Multi-Agent Pipeline, VLM Evaluator  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/](https://en.papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/)  
 
 ## TL;DR
 SVBench is the first evaluation benchmark targeting the "social reasoning capabilities of video generation models." The authors distill 30 classic experimental paradigms from developmental and social psychology into 7 social cognitive dimensions. Using a training-free, four-agent pipeline, they automatically convert abstract paradigms into video prompts with controllable difficulty and zero answer leakage. Then, a highly capable VLM evaluates the generated videos along 5 binary dimensions to conduct the first systematic evaluation of 8 mainstream text-to-video models. They find that while the models "look correct visually, they generally lack social logic."

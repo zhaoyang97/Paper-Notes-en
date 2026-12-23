@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87fe3600eb17f0c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unifying_vision-language_latents_for_zero-label_image_caption_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unifying_vision-language_latents_for_zero-label_image_caption_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Vision-Language Latents for Zero-Label Image Caption Enhancement
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12931](https://arxiv.org/abs/2510.12931)  
 **Code**: Unavailable  
 **Area**: Multimodal VLM
-**Keywords**: Zero-label learning, image captioning, vision-language alignment, joint embedding, self-supervised
+**Keywords**: Zero-label learning, image captioning, vision-language alignment, joint embedding, self-supervised  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unifying_vision-language_latents_for_zero-label_image_caption_enhancement/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unifying_vision-language_latents_for_zero-label_image_caption_enhancement/)  
 
 ## TL;DR
 This paper proposes the ViZer framework, which improves the image captioning capability of VLMs through a unified vision-language latent space alignment training paradigm—requiring no text annotations whatsoever. Using only raw image data, the model learns to generate more grounded and descriptive captions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ef10435f720e024
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # EasyInv: Toward Fast and Better DDIM Inversion
 
 **Conference**: ICML 2025  
 **arXiv**: [2408.05159](https://arxiv.org/abs/2408.05159)  
 **Code**: [potato-kitty/EasyInv](https://github.com/potato-kitty/EasyInv)  
 **Area**: Diffusion Models / Image Inversion  
-**Keywords**: DDIM Inversion, Diffusion Models, Image Editing, Kalman Filter, Inference Acceleration
+**Keywords**: DDIM Inversion, Diffusion Models, Image Editing, Kalman Filter, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/](https://en.papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/)  
 
 ## TL;DR
 

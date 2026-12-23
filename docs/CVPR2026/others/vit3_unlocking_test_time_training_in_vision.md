@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 271304a9279dca99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViT3: Unlocking Test-Time Training in Vision
 
 **Conference**: CVPR 2026 Oral  
 **arXiv**: [2512.01643](https://arxiv.org/abs/2512.01643)  
 **Code**: [GitHub](https://github.com/LeapLabTHU/ViTTT)  
 **Area**: Efficient Architecture / Vision Sequence Modeling  
-**Keywords**: Test-Time Training, Linear Complexity, Internal Model, Vision Transformer, Convolution
+**Keywords**: Test-Time Training, Linear Complexity, Internal Model, Vision Transformer, Convolution  
+**Web**: [https://en.papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/](https://en.papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/)  
 
 ## TL;DR
 

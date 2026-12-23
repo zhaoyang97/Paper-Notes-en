@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3e50e062445beb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hypergraph-State Collaborative Reasoning for Multi-Object Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Hypergraph-State_Collaborative_Reasoning_for_Multi-Object_Tracking_CVPR_2026_paper.html)  
 **Code**: https://github.com/SkyeSong38/HyperMOT (Available)  
 **Area**: Video Understanding / Multi-Object Tracking  
-**Keywords**: Multi-Object Tracking, Motion Estimation, Hypergraph, State Space Model, Collaborative Reasoning
+**Keywords**: Multi-Object Tracking, Motion Estimation, Hypergraph, State Space Model, Collaborative Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/)  
 
 ## TL;DR
 Addressing the long-standing issues of independent prediction, jitter, and fragmentation under occlusion in motion estimation for multi-object tracking, this paper proposes HyperSSM. It utilizes hypergraphs to connect targets with similar motion states into hyperedges to achieve "group consensus," and embeds hypergraph convolutions directly into the state transitions of a State Space Model (SSM) to maintain temporal smoothness. This allows correlated targets to mutually constrain and complement each other's motion. HyperSSM achieves SOTA performance across four linear and non-linear benchmarks: MOT17, MOT20, DanceTrack, and SportsMOT.

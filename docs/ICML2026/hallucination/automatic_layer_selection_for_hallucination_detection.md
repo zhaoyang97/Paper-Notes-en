@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f883156acff86338
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/automatic_layer_selection_for_hallucination_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/automatic_layer_selection_for_hallucination_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Layer Selection for Hallucination Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26366](https://arxiv.org/abs/2605.26366)  
 **Code**: https://github.com/DesoloYw/Automatic-Layer-Selection-for-Hallucination-Detection  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Detection, Intermediate Layer Selection, Intrinsic Dimension, Hidden-state Probing, Large Language Models
+**Keywords**: Hallucination Detection, Intermediate Layer Selection, Intrinsic Dimension, Hidden-state Probing, Large Language Models  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/automatic_layer_selection_for_hallucination_detection/](https://en.papernotes.org/ICML2026/hallucination/automatic_layer_selection_for_hallucination_detection/)  
 
 ## TL;DR
 FEPoID (First Effective Peak of Intrinsic Dimension) is proposed as a training-free automatic layer selection criterion. Combined with the First Sentence Truncation (FST) strategy, it consistently selects near-optimal intermediate layers across various QA and summarization hallucination detection benchmarks, significantly outperformed existing baseline methods.

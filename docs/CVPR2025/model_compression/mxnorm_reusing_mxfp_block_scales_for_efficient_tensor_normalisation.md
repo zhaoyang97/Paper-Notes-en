@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 04e831d7f0324192
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MXNorm: Reusing MXFP block scales for efficient tensor normalisation
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13180](https://arxiv.org/abs/2603.13180)  
 **Code**: No public code (Graphcore internal implementation, PyTorch pseudocode in appendix)  
 **Area**: Efficient Training / Quantization  
-**Keywords**: RMSNorm, MXFP8, Low-precision Training, Quantization-aware Training, LLM Pre-training, Normalization Acceleration
+**Keywords**: RMSNorm, MXFP8, Low-precision Training, Quantization-aware Training, LLM Pre-training, Normalization Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/](https://en.papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/)  
 
 ## TL;DR
 MXNorm proposes to reuse the block absmax already computed during MXFP quantization to approximate RMS, fusing normalization and MX quantization into a single statistics gathering operation. This achieves a drop-in replacement for RMSNorm, obtaining up to a 2.4× kernel speedup while maintaining training accuracy in Llama 3 8B pre-training.

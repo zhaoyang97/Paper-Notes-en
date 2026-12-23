@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de5f42dabc54cc62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/mama-memeia_multi-aspect_multi-agent_collaboration_for_depressive_symptoms_ident/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/mama-memeia_multi-aspect_multi-agent_collaboration_for_depressive_symptoms_ident/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAMA-Memeia! Multi-Aspect Multi-Agent Collaboration for Depressive Symptoms Identification in Memes
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.25015](https://arxiv.org/abs/2512.25015)  
 **Code**: N/A  
 **Area**: LLM Agent  
-**Keywords**: Depression detection, meme analysis, multi-agent collaboration, Cognitive Analytic Therapy, large language models
+**Keywords**: Depression detection, meme analysis, multi-agent collaboration, Cognitive Analytic Therapy, large language models  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/mama-memeia_multi-aspect_multi-agent_collaboration_for_depressive_symptoms_ident/](https://en.papernotes.org/AAAI2026/llm_agent/mama-memeia_multi-aspect_multi-agent_collaboration_for_depressive_symptoms_ident/)  
 
 ## TL;DR
 

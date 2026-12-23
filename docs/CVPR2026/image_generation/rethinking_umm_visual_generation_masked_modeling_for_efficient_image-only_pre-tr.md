@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a39e01b48ebc7e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking UMM Visual Generation: Masked Modeling for Efficient Image-Only Pre-training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Rethinking_UMM_Visual_Generation_Masked_Modeling_for_Efficient_Image_Only_Pre_training_CVPR_2026_paper.html)  
 **Code**: https://github.com/LINs-lab/IOMM  
 **Area**: Image Generation / Unified Multimodal Models  
-**Keywords**: Unified Multimodal Models (UMM), Image-Only Pre-training, Masked Image Modeling, Self-Supervised Conditioning, Flow Matching
+**Keywords**: Unified Multimodal Models (UMM), Image-Only Pre-training, Masked Image Modeling, Self-Supervised Conditioning, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/](https://en.papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/)  
 
 ## TL;DR
 Addressing the bottlenecks of "scarcity of image-text pairs" and "inefficient training" in the visual generation components of Unified Multimodal Models (UMM), this paper proposes IOMM, a two-stage framework. It first pre-trains on massive unlabeled images using image semantics as self-conditions via masked reconstruction, followed by hybrid fine-tuning with limited high-quality image-text pairs. Using only ~1050 H800 GPU hours, a 3.6B model trained from scratch achieves 0.89 on GenEval and 0.55 on WISE, surpassing strong baselines like BAGEL-7B and BLIP3-o.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d873a8b401db88ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/selectkd_selective_token-weighted_knowledge_distillation_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/selectkd_selective_token-weighted_knowledge_distillation_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SelecTKD: Selective Token-Weighted Knowledge Distillation for LLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SelecTKD_Selective_Token_Weighted_Knowledge_Distillation_for_LLMs_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Model Compression / LLM Knowledge Distillation  
-**Keywords**: Knowledge Distillation, token weighting, speculative decoding, implicit curriculum, small language models
+**Keywords**: Knowledge Distillation, token weighting, speculative decoding, implicit curriculum, small language models  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/selectkd_selective_token-weighted_knowledge_distillation_for_llms/](https://en.papernotes.org/CVPR2026/model_compression/selectkd_selective_token-weighted_knowledge_distillation_for_llms/)  
 
 ## TL;DR
 SelecTKD shifts the focus of LLM distillation from "what divergence to measure the teacher-student gap" to "on which tokens to apply supervision." Borrowing the "propose-verify" mechanism from speculative decoding, it assigns weights $\{0, \beta, 1\}$ to each token, applying full loss only on tokens where the teacher is highly confident and consistent with the student. It achieves plug-and-play SOTA across instruction following, mathematics, code, and VLM tasks.

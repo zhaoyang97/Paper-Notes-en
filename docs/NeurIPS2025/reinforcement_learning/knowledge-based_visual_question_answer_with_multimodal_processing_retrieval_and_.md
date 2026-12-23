@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f017a608a8a78332
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge-based Visual Question Answer with Multimodal Processing, Retrieval and Filtering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.14605](https://arxiv.org/abs/2510.14605)  
 **Code**: [GitHub](https://github.com/cqu-student/Wiki-PRF)  
 **Area**: Reinforcement Learning / Visual Question Answering / Retrieval-Augmented Generation
-**Keywords**: KB-VQA, RAG, Multimodal Retrieval, Reinforcement Learning, Tool Calling
+**Keywords**: KB-VQA, RAG, Multimodal Retrieval, Reinforcement Learning, Tool Calling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e3895a62abcf290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/) for clean math rendering, diagrams, and cross-venue search.
+
 # NDAD: Negative-Direction Aware Decoding for Large Language Models via Controllable Hallucination Signal Injection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 9e3895a62abcf290
 **Code**: TBD  
 **Area**: Hallucination Mitigation / Inference-time Intervention Decoding  
 **Keywords**: hallucination, intervention decoding, attention head masking, contrastive decoding, factuality  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/](https://en.papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/)  
 
 ## TL;DR
 NDAD takes an unconventional approach: instead of "mining" factual signals from early layers to boost, it actively masks important attention heads to **induce hallucination signals**. These signals are then used as a "negative direction" and subtracted from the final output distribution, enhancing the factual reliability of LLMs without retraining or external knowledge.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 760f7d8705b4cdd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/mars_a_meta-adaptive_reinforcement_learning_framework_for_risk-aware_multi-agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/mars_a_meta-adaptive_reinforcement_learning_framework_for_risk-aware_multi-agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARS: A Meta-Adaptive Reinforcement Learning Framework for Risk-Aware Multi-Agent Portfolio Management
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01173](https://arxiv.org/abs/2508.01173)  
 **Code**: N/A  
 **Area**: Reinforcement Learning
-**Keywords**: Portfolio Management, Multi-Agent Reinforcement Learning, Risk Management, Meta-Learning, Safety Critic
+**Keywords**: Portfolio Management, Multi-Agent Reinforcement Learning, Risk Management, Meta-Learning, Safety Critic  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/mars_a_meta-adaptive_reinforcement_learning_framework_for_risk-aware_multi-agent/](https://en.papernotes.org/AAAI2026/reinforcement_learning/mars_a_meta-adaptive_reinforcement_learning_framework_for_risk-aware_multi-agent/)  
 
 ## TL;DR
 

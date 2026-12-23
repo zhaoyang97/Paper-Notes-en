@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff3d5cfb56457799
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Underperform Graph-Based Parsers on Supervised Relation Extraction for Complex Graphs
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08752](https://arxiv.org/abs/2604.08752)  
 **Code**: None  
 **Area**: Information Extraction / Relation Extraction  
-**Keywords**: Relation Extraction, Graph Parsers, LLM Limitations, Linguistic Graph Complexity, Supervised Learning
+**Keywords**: Relation Extraction, Graph Parsers, LLM Limitations, Linguistic Graph Complexity, Supervised Learning  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp/](https://en.papernotes.org/ACL2026/graph_learning/llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp/)  
 
 ## TL;DR
 

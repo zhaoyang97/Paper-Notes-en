@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05b77cffca9fde3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/) for clean math rendering, diagrams, and cross-venue search.
+
 # SlideTailor: Personalized Presentation Slide Generation for Scientific Papers
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.20292](https://arxiv.org/abs/2512.20292)  
 **Code**: [SlideTailor](https://github.com/nusnlp/SlideTailor)  
 **Area**: Document-to-Presentation Generation
-**Keywords**: Personalized slide generation, preference distillation, chain-of-speech, agent framework, academic paper presentation
+**Keywords**: Personalized slide generation, preference distillation, chain-of-speech, agent framework, academic paper presentation  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/](https://en.papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/)  
 
 ## TL;DR
 

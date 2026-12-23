@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4bd94ca5cffd619
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/caricharmony_contrastive_diffusion_paths_for_identity-preserving_caricature_synt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/caricharmony_contrastive_diffusion_paths_for_identity-preserving_caricature_synt/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaricHarmony: Contrastive Diffusion Paths for Identity-Preserving Caricature Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CaricHarmony_Contrastive_Diffusion_Paths_for_Identity-Preserving_Caricature_Synthesis_CVPR_2026_paper.html)  
 **Code**: https://dongyuuw.github.io/CaricHarmony/ (Project Page)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Caricature Synthesis, Identity Preservation, Sketch Guidance, Energy Function Guidance, Training-Free Diffusion
+**Keywords**: Caricature Synthesis, Identity Preservation, Sketch Guidance, Energy Function Guidance, Training-Free Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/caricharmony_contrastive_diffusion_paths_for_identity-preserving_caricature_synt/](https://en.papernotes.org/CVPR2026/image_generation/caricharmony_contrastive_diffusion_paths_for_identity-preserving_caricature_synt/)  
 
 ## TL;DR
 CaricHarmony reformulates the long-standing trilemma of "exaggerated deformation vs. identity preservation" as a **condition signal contamination** issue in the diffusion denoising trajectory. It proposes a **training-free** framework: during inference, three denoising paths (pure identity, pure sketch, and fused output) are run in parallel. An energy function operating on cross-attention features is used to pull the fused path back to the balance zone between identity and shape. Without fine-tuning any parameters and generating an image in 16 seconds, it improves the shape CLIP to 0.8615 (compared to DemoCaricature's 0.8450) and achieves a user preference score of 7.81 (vs. 6.06).

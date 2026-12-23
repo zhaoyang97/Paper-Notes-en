@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e6a79813f909cf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Self-Pruning Intrinsic Selection Method for Training-Free Multimodal Data Selection
 
 **Conference**: ACL2026 Best Paper  
@@ -22,6 +25,7 @@ content_hash: 7e6a79813f909cf8
 **Code**: Yes, URL not explicitly provided yet  
 **Area**: Multimodal VLM / Data Selection  
 **Keywords**: Multimodal data selection, visual instruction tuning, representation anisotropy, training-free selection, redundancy pruning  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/](https://en.papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/)  
 
 ## TL;DR
 PRISM discovers that the non-zero mean of MLLM visual features causes Global Semantic Drift, which contaminates similarity-based data selection. By using training-free mean re-centering and low-correlation sample selection, it achieves 101.7% relative performance while retaining only approximately 30% of visual samples, reducing end-to-end GPU time by about 70%.

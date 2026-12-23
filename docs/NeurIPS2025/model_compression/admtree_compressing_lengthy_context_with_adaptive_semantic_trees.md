@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0397741b05902d7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdmTree: Compressing Lengthy Context with Adaptive Semantic Trees
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.04550](https://arxiv.org/abs/2512.04550)  
 **Code**: None (no link provided in the paper)  
 **Area**: LLM Efficiency / Model Compression
-**Keywords**: Context Compression, Semantic Tree, Gist Token, Hierarchical Compression, Long Context
+**Keywords**: Context Compression, Semantic Tree, Gist Token, Hierarchical Compression, Long Context  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/](https://en.papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/)  
 
 ## TL;DR
 This paper proposes AdmTree — an adaptive hierarchical context compression framework that constructs leaf gist tokens via information-density-driven dynamic segmentation, then aggregates them bottom-up into a binary semantic tree to achieve multi-granularity semantic preservation. It addresses two fundamental challenges: local detail loss in explicit methods and positional bias in implicit methods, outperforming the SOTA baseline Activation Beacon by over 10% on LongBench.

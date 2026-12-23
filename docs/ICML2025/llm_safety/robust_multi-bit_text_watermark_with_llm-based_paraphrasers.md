@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2694c45b2faee1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Multi-bit Text Watermark with LLM-based Paraphrasers
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.03123](https://arxiv.org/abs/2412.03123)  
 **Code**: [github.com/xiaojunxu/multi-bit-text-watermark](https://github.com/xiaojunxu/multi-bit-text-watermark)  
 **Area**: AI Safety / Text Watermarking  
-**Keywords**: text watermark, multi-bit, paraphrasing, PPO, co-training
+**Keywords**: text watermark, multi-bit, paraphrasing, PPO, co-training  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/](https://en.papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/)  
 
 ## TL;DR
 

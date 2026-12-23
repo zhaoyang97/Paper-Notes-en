@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 201cc58e899de299
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining Decentralized Multi-Agent Reinforcement Learning Policies
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10409](https://arxiv.org/abs/2511.10409)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Explainable AI, Multi-Agent Reinforcement Learning, Decentralized Policies, Hasse Diagram, Policy Summarization
+**Keywords**: Explainable AI, Multi-Agent Reinforcement Learning, Decentralized Policies, Hasse Diagram, Policy Summarization  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/](https://en.papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/)  
 
 ## TL;DR
 

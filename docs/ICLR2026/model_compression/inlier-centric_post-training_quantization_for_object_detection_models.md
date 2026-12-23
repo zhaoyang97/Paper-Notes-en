@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5518a225879acf9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inlier-Centric Post-Training Quantization for Object Detection Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5518a225879acf9c
 **Code**: To be confirmed  
 **Area**: Model Compression / Post-Training Quantization  
 **Keywords**: Post-Training Quantization, Object Detection, Inlier-Anomaly Separation, EM, Heatmap Saliency  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/](https://en.papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/)  
 
 ## TL;DR
 InlierQ decomposes object detection activations into "task-relevant inliers" and "anomalies caused by background clutter or sensor noise." It separates the two using gradient-aware voxel saliency scores combined with EM fitting for posterior probabilities. Quantization error minimization is performed exclusively on the inlier set, significantly improving 2D/3D camera and LiDAR detection accuracy under low-bit (W4A4) settings.

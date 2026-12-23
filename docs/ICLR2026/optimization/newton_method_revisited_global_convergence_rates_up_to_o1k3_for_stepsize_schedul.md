@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8e22b938f68ca38b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Newton Method Revisited: Global Convergence Rates up to $O(1/k^3)$ for Stepsize Schedules and Linesearch Procedures
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 8e22b938f68ca38b
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Newton Method, Second-order Optimization, Global Convergence Rate, Stepsize Schedule, Linesearch, Hölder Continuity, Local Hessian Norm  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/](https://en.papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/)  
 
 ## TL;DR
 This paper re-analyzes Newton's method with stepsize from the unconventional perspective of "Hölder continuity of the third derivative." It proposes a family of explicitly computable stepsize schedules (RN), pushing the global convergence rate of the classical Newton method from $O(1/k^2)$ to $O(1/k^3)$. It also provides linesearch/backtracking versions (GRLS, UN) that do not require prior knowledge of smoothness constants and, for the first time, proves convergence guarantees for the practically common Greedy Newton linesearch.

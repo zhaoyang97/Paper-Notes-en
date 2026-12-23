@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63c1d19dc3a7b6dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SyMerge: From Non-Interference to Synergistic Merging via Single-Layer Adaptation
 
 **Conference**: ICML 2026  
 **arXiv**: [2412.19098](https://arxiv.org/abs/2412.19098)  
 **Code**: https://aim-skku.github.io/SyMerge (Available)  
 **Area**: Model Compression / Model Merging  
-**Keywords**: Model Merging, Task Synergy, Test-Time Adaptation, Single-Layer Adaptation, Expert Self-Labeling
+**Keywords**: Model Merging, Task Synergy, Test-Time Adaptation, Single-Layer Adaptation, Expert Self-Labeling  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/](https://en.papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/)  
 
 ## TL;DR
 This paper redefines the objective of "model merging" from "avoiding task interference" to "promoting task synergy." It proposes SyMerge: jointly optimizing only one task-specific layer per task and the layer-wise merging coefficients of the encoder, while employing fine-tuned expert models as soft-label teachers to prevent test-time drift caused by entropy minimization. This approach elevates merged models to performance levels near single-task upper bounds across vision, dense prediction, and NLP benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10e3dfca50eac224
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/think_small_act_big_primitive_prompt_learning_for_lifelong_robot_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/think_small_act_big_primitive_prompt_learning_for_lifelong_robot_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00420](https://arxiv.org/abs/2504.00420)  
 **Code**: None  
 **Area**: Robot Manipulation / Lifelong Learning  
-**Keywords**: Primitive Prompt Learning, Lifelong Learning, Optical Flow, Diffusion Policy, Catastrophic Forgetting
+**Keywords**: Primitive Prompt Learning, Lifelong Learning, Optical Flow, Diffusion Policy, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/think_small_act_big_primitive_prompt_learning_for_lifelong_robot_manipulation/](https://en.papernotes.org/CVPR2025/robotics/think_small_act_big_primitive_prompt_learning_for_lifelong_robot_manipulation/)  
 
 ## TL;DR
 

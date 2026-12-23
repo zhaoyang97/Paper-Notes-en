@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 28c76d6d8b2db4ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/mib_a_mechanistic_interpretability_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/mib_a_mechanistic_interpretability_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIB: A Mechanistic Interpretability Benchmark
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.13151](https://arxiv.org/abs/2504.13151)  
 **Code**: [Available](https://github.com/)  
 **Area**: Interpretability  
-**Keywords**: Mechanistic Interpretability, benchmark, circuit discovery, causal variables, SAE, attribution patching
+**Keywords**: Mechanistic Interpretability, benchmark, circuit discovery, causal variables, SAE, attribution patching  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/mib_a_mechanistic_interpretability_benchmark/](https://en.papernotes.org/ICML2025/interpretability/mib_a_mechanistic_interpretability_benchmark/)  
 
 ## TL;DR
 

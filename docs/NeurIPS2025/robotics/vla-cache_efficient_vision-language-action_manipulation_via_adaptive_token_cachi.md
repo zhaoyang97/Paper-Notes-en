@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b09d240f07162b4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/vla-cache_efficient_vision-language-action_manipulation_via_adaptive_token_cachi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/vla-cache_efficient_vision-language-action_manipulation_via_adaptive_token_cachi/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.02175](https://arxiv.org/abs/2502.02175)  
 **Code**: [Project Page](https://vla-cache.github.io)  
 **Area**: Multimodal VLM
-**Keywords**: VLA acceleration, token caching, inference speedup, training-free, robotic manipulation
+**Keywords**: VLA acceleration, token caching, inference speedup, training-free, robotic manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/vla-cache_efficient_vision-language-action_manipulation_via_adaptive_token_cachi/](https://en.papernotes.org/NeurIPS2025/robotics/vla-cache_efficient_vision-language-action_manipulation_via_adaptive_token_cachi/)  
 
 ## TL;DR
 

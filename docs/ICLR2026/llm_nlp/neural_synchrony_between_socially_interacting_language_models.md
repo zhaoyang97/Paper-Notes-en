@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f9c52ea4255cac20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/neural_synchrony_between_socially_interacting_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/neural_synchrony_between_socially_interacting_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Synchrony Between Socially Interacting Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.17815](https://arxiv.org/abs/2602.17815)  
 **Code**: [zzn-nzz/LM_neural_synchrony](https://github.com/zzn-nzz/LM_neural_synchrony)  
 **Area**: LLM/NLP  
-**Keywords**: Neural Synchrony, Social Interaction, LLM Representation Analysis, Multi-Agent Systems, Inter-Brain Synchrony Analogy, Predictability
+**Keywords**: Neural Synchrony, Social Interaction, LLM Representation Analysis, Multi-Agent Systems, Inter-Brain Synchrony Analogy, Predictability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/neural_synchrony_between_socially_interacting_language_models/](https://en.papernotes.org/ICLR2026/llm_nlp/neural_synchrony_between_socially_interacting_language_models/)  
 
 ## TL;DR
 

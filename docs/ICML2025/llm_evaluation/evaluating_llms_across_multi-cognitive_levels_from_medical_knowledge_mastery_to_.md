@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 81c7f33994c8852f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/evaluating_llms_across_multi-cognitive_levels_from_medical_knowledge_mastery_to_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/evaluating_llms_across_multi-cognitive_levels_from_medical_knowledge_mastery_to_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiCogEval: Evaluating LLMs Across Multi-Cognitive Levels
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08349](https://arxiv.org/abs/2506.08349)  
 **Code**: [https://github.com/THUMLP/MultiCogEval](https://github.com/THUMLP/MultiCogEval)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Evaluation, Multi-Cognitive Levels, Bloom's Taxonomy, Medical AI, Clinical Reasoning
+**Keywords**: LLM Evaluation, Multi-Cognitive Levels, Bloom's Taxonomy, Medical AI, Clinical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/evaluating_llms_across_multi-cognitive_levels_from_medical_knowledge_mastery_to_/](https://en.papernotes.org/ICML2025/llm_evaluation/evaluating_llms_across_multi-cognitive_levels_from_medical_knowledge_mastery_to_/)  
 
 ## TL;DR
 

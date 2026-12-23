@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e2f42f5c14f4071
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2506.03863](https://arxiv.org/abs/2506.03863)  
 **Code**: [Available](https://STAR.github.io)  
 **Area**: Robotics  
-**Keywords**: Skill Abstraction, Vector Quantization, Codebook Collapse, Residual Quantization, Imitation Learning
+**Keywords**: Skill Abstraction, Vector Quantization, Codebook Collapse, Residual Quantization, Imitation Learning  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector/](https://en.papernotes.org/ICML2025/robotics/star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector/)  
 
 ## TL;DR
 

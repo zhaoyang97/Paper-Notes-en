@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6df79b2ba3bcf76d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_world_is_bigger_a_computationally-embedded_perspective_on_the_big_world_hypo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_world_is_bigger_a_computationally-embedded_perspective_on_the_big_world_hypo/) for clean math rendering, diagrams, and cross-venue search.
+
 # The World Is Bigger! A Computationally-Embedded Perspective on the Big World Hypothesis
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2512.23419](https://arxiv.org/abs/2512.23419)  
 **Code**: [GitHub](https://github.com/AlexLewandowski/bigger-world-interactivity)  
 **Area**: Reinforcement Learning
-**Keywords**: Continual Learning, Big World Hypothesis, Embedded Agents, Algorithmic Information Theory, Interactivity
+**Keywords**: Continual Learning, Big World Hypothesis, Embedded Agents, Algorithmic Information Theory, Interactivity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_world_is_bigger_a_computationally-embedded_perspective_on_the_big_world_hypo/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_world_is_bigger_a_computationally-embedded_perspective_on_the_big_world_hypo/)  
 
 ## TL;DR
 

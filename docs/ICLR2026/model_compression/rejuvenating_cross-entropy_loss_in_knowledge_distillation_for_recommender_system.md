@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 934676b1c3151107
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/rejuvenating_cross-entropy_loss_in_knowledge_distillation_for_recommender_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/rejuvenating_cross-entropy_loss_in_knowledge_distillation_for_recommender_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rejuvenating Cross-Entropy Loss in Knowledge Distillation for Recommender Systems
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.20989](https://arxiv.org/abs/2509.20989)  
 **Code**: [GitHub](https://github.com/BDML-lab/RCE-KD)  
 **Area**: Recommender Systems / Knowledge Distillation / Model Compression  
-**Keywords**: knowledge distillation, cross-entropy, NDCG, recommender system, ranking, partial NDCG
+**Keywords**: knowledge distillation, cross-entropy, NDCG, recommender system, ranking, partial NDCG  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/rejuvenating_cross-entropy_loss_in_knowledge_distillation_for_recommender_system/](https://en.papernotes.org/ICLR2026/model_compression/rejuvenating_cross-entropy_loss_in_knowledge_distillation_for_recommender_system/)  
 
 ## TL;DR
 Theory proves that maximizing the NDCG lower bound via CE loss in RecSys KD requires the "Closure Assumption" (the subset must contain the student's top items). However, the actual goal is to distill the ranking of the teacher's top items—this conflict causes vanilla CE to perform poorly. Accordingly, RCE-KD is proposed: it splits the teacher's top-K items into two groups based on whether they are in the student's top-K, applying exact CE and sampled approximate closure CE respectively, with adaptive fusion weights that adjust dynamically during training.

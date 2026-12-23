@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecb4b3e1fdd7e9b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/fira_can_we_achieve_full-rank_training_of_llms_under_low-rank_constraint/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/fira_can_we_achieve_full-rank_training_of_llms_under_low-rank_constraint/) for clean math rendering, diagrams, and cross-venue search.
+
 # FiRA: Can We Achieve Full-Rank Training of LLMs Under Low-Rank Constraint?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.01623](https://arxiv.org/abs/2410.01623)  
 **Code**: Available (github.com/xichen-fy/Fira)  
 **Area**: Model Compression / LLM Efficiency
-**Keywords**: low-rank training, memory-efficient, full-rank gradient, Adam optimizer, gradient projection
+**Keywords**: low-rank training, memory-efficient, full-rank gradient, Adam optimizer, gradient projection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/fira_can_we_achieve_full-rank_training_of_llms_under_low-rank_constraint/](https://en.papernotes.org/NeurIPS2025/model_compression/fira_can_we_achieve_full-rank_training_of_llms_under_low-rank_constraint/)  
 
 ## TL;DR
 

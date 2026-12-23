@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a047743bcc52ee47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/mind_the_cost_of_scaffold_benign_clients_may_even_become_accomplices_of_backdoor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/mind_the_cost_of_scaffold_benign_clients_may_even_become_accomplices_of_backdoor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Cost of Scaffold! Benign Clients May Even Become Accomplices of Backdoor Attack
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.16167](https://arxiv.org/abs/2411.16167)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: federated learning, backdoor attack, Scaffold, control variate, Non-IID
+**Keywords**: federated learning, backdoor attack, Scaffold, control variate, Non-IID  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/mind_the_cost_of_scaffold_benign_clients_may_even_become_accomplices_of_backdoor/](https://en.papernotes.org/ICCV2025/llm_safety/mind_the_cost_of_scaffold_benign_clients_may_even_become_accomplices_of_backdoor/)  
 
 ## TL;DR
 

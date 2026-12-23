@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1485cfc5289ac535
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Interpretation of Neural Network Computations with Contribution Decomposition
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.06557](https://arxiv.org/abs/2603.06557)  
 **Code**: [https://github.com/baccuslab/CODEC_ICLR_2026](https://github.com/baccuslab/CODEC_ICLR_2026)  
 **Area**: Interpretability  
-**Keywords**: neural network interpretability, contribution decomposition, sparse autoencoder, causal analysis, retinal modeling
+**Keywords**: neural network interpretability, contribution decomposition, sparse autoencoder, causal analysis, retinal modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/](https://en.papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/)  
 
 ## TL;DR
 The authors propose CODEC (Contribution Decomposition), which utilizes Integrated Gradients to calculate the contributions of hidden layer neurons toward the output (rather than merely analyzing activations). These contributions are then decomposed into sparse modes using a Sparse Autoencoder (SAE). This approach achieves stronger causal interpretability and network control capabilities compared to activation analysis and is successfully applied to ResNet-50 and biological retinal neural network models.

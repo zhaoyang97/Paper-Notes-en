@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ce017d0fba6509e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fairness under Competition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16291](https://arxiv.org/abs/2505.16291)  
 **Code**: [GitHub](https://github.com/eilamshapira/FairnessUnderCompetition)  
 **Area**: Safety  
-**Keywords**: Algorithmic Fairness, Competitive Ecosystems, Equal Opportunity, Multi-Classifier Fairness, Ecosystem Fairness
+**Keywords**: Algorithmic Fairness, Competitive Ecosystems, Equal Opportunity, Multi-Classifier Fairness, Ecosystem Fairness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/](https://en.papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/)  
 
 ## TL;DR
 This paper is the first to study the joint fairness of multiple fair classifiers operating in a competitive environment. It theoretically demonstrates that even when each individual classifier satisfies Equal Opportunity (EO), the ecosystem as a whole may remain unfair, and that applying fairness adjustments to a biased classifier can paradoxically reduce ecosystem-level fairness.

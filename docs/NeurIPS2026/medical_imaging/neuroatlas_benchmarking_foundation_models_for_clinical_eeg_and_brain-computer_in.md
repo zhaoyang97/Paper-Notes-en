@@ -13,12 +13,16 @@ tags:
   - "Brain-Computer Interfaces"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.14698](https://arxiv.org/abs/2605.14698)  
 **Area**: Medical Imaging  
-**Keywords**: EEG Foundation Models, Clinical Benchmarking, Seizure Detection, Sleep Staging, Brain-Computer Interfaces
+**Keywords**: EEG Foundation Models, Clinical Benchmarking, Seizure Detection, Sleep Staging, Brain-Computer Interfaces  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/](https://en.papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/)  
 
 ## TL;DR
 NeuroAtlas establishes a comprehensive benchmark of 42 datasets and ~260k hours of EEG across clinical neurology and BCIs, evaluating 20 foundation and supervised models under a unified frozen-probe protocol to expose substantial intra-domain rank shifts, marginal gains over general time-series models, and susceptibility to non-neural confounds.

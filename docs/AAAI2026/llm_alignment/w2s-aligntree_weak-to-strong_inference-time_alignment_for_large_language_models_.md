@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b738ba9da28e8390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/w2s-aligntree_weak-to-strong_inference-time_alignment_for_large_language_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/w2s-aligntree_weak-to-strong_inference-time_alignment_for_large_language_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # W2S-AlignTree: Weak-to-Strong Inference-Time Alignment for Large Language Models via Monte Carlo Tree Search
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.11518](https://arxiv.org/abs/2511.11518)  
 **Code**: [Available](https://github.com/alexzdy/W2S-AlignTree)  
 **Area**: LLM Alignment  
-**Keywords**: LLM alignment, inference-time alignment, weak-to-strong generalization, Monte Carlo tree search, preference optimization
+**Keywords**: LLM alignment, inference-time alignment, weak-to-strong generalization, Monte Carlo tree search, preference optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/w2s-aligntree_weak-to-strong_inference-time_alignment_for_large_language_models_/](https://en.papernotes.org/AAAI2026/llm_alignment/w2s-aligntree_weak-to-strong_inference-time_alignment_for_large_language_models_/)  
 
 ## TL;DR
 

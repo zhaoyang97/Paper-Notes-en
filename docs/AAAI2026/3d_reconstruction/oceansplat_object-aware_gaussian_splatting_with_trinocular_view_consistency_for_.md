@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e4ad75b2dd2b67a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/oceansplat_object-aware_gaussian_splatting_with_trinocular_view_consistency_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/oceansplat_object-aware_gaussian_splatting_with_trinocular_view_consistency_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OceanSplat: Object-aware Gaussian Splatting with Trinocular View Consistency for Underwater Scene Reconstruction
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.04984](https://arxiv.org/abs/2601.04984)  
 **Code**: [oceansplat.github.io](https://oceansplat.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Underwater Scene Reconstruction, Trinocular Stereo Consistency, Depth Regularization, Scattering Media
+**Keywords**: 3D Gaussian Splatting, Underwater Scene Reconstruction, Trinocular Stereo Consistency, Depth Regularization, Scattering Media  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/oceansplat_object-aware_gaussian_splatting_with_trinocular_view_consistency_for_/](https://en.papernotes.org/AAAI2026/3d_reconstruction/oceansplat_object-aware_gaussian_splatting_with_trinocular_view_consistency_for_/)  
 
 ## TL;DR
 

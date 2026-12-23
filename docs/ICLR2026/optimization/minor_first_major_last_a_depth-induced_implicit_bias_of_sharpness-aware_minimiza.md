@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef5c7c6e4e2c7d1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minor First, Major Last: A Depth-Induced Implicit Bias of Sharpness-Aware Minimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.08290](https://arxiv.org/abs/2603.08290)  
 **Code**: None  
 **Area**: Optimization Theory  
-**Keywords**: Sharpness-Aware Minimization, Implicit Bias, Linear Diagonal Networks, Feature Amplification, Depth-Induced
+**Keywords**: Sharpness-Aware Minimization, Implicit Bias, Linear Diagonal Networks, Feature Amplification, Depth-Induced  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/](https://en.papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/)  
 
 ## TL;DR
 

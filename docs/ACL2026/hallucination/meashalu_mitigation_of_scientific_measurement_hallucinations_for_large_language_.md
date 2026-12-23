@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c96161d4118b32b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/meashalu_mitigation_of_scientific_measurement_hallucinations_for_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/meashalu_mitigation_of_scientific_measurement_hallucinations_for_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeasHalu: Mitigation of Scientific Measurement Hallucinations for LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16929](https://arxiv.org/abs/2604.16929)  
 **Code**: [GitHub](https://github.com/CAS-SIAT-XinHai/MeasHalu)  
 **Area**: Hallucination Detection  
-**Keywords**: Scientific Measurement Hallucination, Information Extraction, Reasoning-Enhanced Fine-Tuning, GRPO Reinforcement Learning, MeasEval
+**Keywords**: Scientific Measurement Hallucination, Information Extraction, Reasoning-Enhanced Fine-Tuning, GRPO Reinforcement Learning, MeasEval  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/meashalu_mitigation_of_scientific_measurement_hallucinations_for_large_language_/](https://en.papernotes.org/ACL2026/hallucination/meashalu_mitigation_of_scientific_measurement_hallucinations_for_large_language_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eee49c18ed4c41a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/flagevalmm_a_flexible_framework_for_comprehensive_multimodal_model_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/flagevalmm_a_flexible_framework_for_comprehensive_multimodal_model_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlagEvalMM: A Flexible Framework for Comprehensive Multimodal Model Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.09081](https://arxiv.org/abs/2506.09081)  
 **Code**: [https://github.com/flageval-baai/FlagEvalMM](https://github.com/flageval-baai/FlagEvalMM)  
 **Area**: Multimodal / VLM Evaluation  
-**Keywords**: Multimodal Evaluation, Vision-Language Models, Text-to-Image Evaluation, Evaluation Framework, Decoupled Architecture
+**Keywords**: Multimodal Evaluation, Vision-Language Models, Text-to-Image Evaluation, Evaluation Framework, Decoupled Architecture  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/flagevalmm_a_flexible_framework_for_comprehensive_multimodal_model_evaluation/](https://en.papernotes.org/ACL2025/multimodal_vlm/flagevalmm_a_flexible_framework_for_comprehensive_multimodal_model_evaluation/)  
 
 ## TL;DR
 

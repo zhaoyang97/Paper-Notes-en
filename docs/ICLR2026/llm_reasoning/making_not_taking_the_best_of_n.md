@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fedda99ca40bc963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making, Not Taking, the Best of N
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fedda99ca40bc963
 **Code**: TBD  
 **Area**: LLM Inference / Test-time Scaling  
 **Keywords**: Best-of-N, Generation Fusion, Test-time Scaling, Synthetic Data Generation, Multilingual, LLM-as-judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/](https://en.papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/)  
 
 ## TL;DR
 The authors shift the paradigm of LLM output aggregation from "selecting the best one from N candidates" (Best-of-N selection) to "using a fusor model to synthesize the merits of N candidates into a superior answer" (Fusion-of-N synthesis). This approach consistently outperforms BON in both test-time scaling and synthetic data generation, even surpassing the oracle upper bound.

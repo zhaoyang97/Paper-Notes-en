@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 63a35c025a481231
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/graf_graph_retrieval_augmented_by_facts_for_romanian_legal_multi-choice_question/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/graf_graph_retrieval_augmented_by_facts_for_romanian_legal_multi-choice_question/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRAF: Graph Retrieval Augmented by Facts for Romanian Legal Multi-Choice Question Answering
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 63a35c025a481231
 **Code**: [github.com/craciuncg/GRAF](https://github.com/craciuncg/GRAF)  
 **Area**: Information Retrieval  
 **Keywords**: Legal Question Answering, Knowledge Graph, Graph Attention Network, Romanian, Low-resource NLP  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/graf_graph_retrieval_augmented_by_facts_for_romanian_legal_multi-choice_question/](https://en.papernotes.org/ACL2025/information_retrieval/graf_graph_retrieval_augmented_by_facts_for_romanian_legal_multi-choice_question/)  
 
 ## TL;DR
 

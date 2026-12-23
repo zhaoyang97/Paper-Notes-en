@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a20ff2ea0602d840
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bad Students Make Great Teachers: Active Learning Accelerates Large-Scale Visual Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.05328](https://arxiv.org/abs/2312.05328)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Active Learning, Data Selection, Scaling Laws, CLIP, Learnability Score
+**Keywords**: Active Learning, Data Selection, Scaling Laws, CLIP, Learnability Score  
+**Web**: [https://en.papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/](https://en.papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/)  
 
 ## TL;DR
 

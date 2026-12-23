@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65b9b85f060000da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/rethinking_circuit_completeness_in_language_models_and_or_and_adder_gates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/rethinking_circuit_completeness_in_language_models_and_or_and_adder_gates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Circuit Completeness in Language Models: AND, OR, and ADDER Gates
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.10039](https://arxiv.org/abs/2505.10039)  
 **Code**: None  
 **Area**: LLM Interpretability (Note: original category image_restoration is incorrect)
-**Keywords**: circuit discovery, mechanistic interpretability, logic gates, completeness, faithfulness
+**Keywords**: circuit discovery, mechanistic interpretability, logic gates, completeness, faithfulness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/rethinking_circuit_completeness_in_language_models_and_or_and_adder_gates/](https://en.papernotes.org/NeurIPS2025/image_restoration/rethinking_circuit_completeness_in_language_models_and_or_and_adder_gates/)  
 
 ## TL;DR
 This paper systematically introduces AND, OR, and ADDER gates to decompose language model circuits, reveals that circuit incompleteness primarily stems from the omission of OR gates, and proposes a framework combining noising and denoising interventions to fully recover all three gate types while guaranteeing both faithfulness and completeness.

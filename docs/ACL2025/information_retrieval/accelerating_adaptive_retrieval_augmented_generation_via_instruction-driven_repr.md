@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 159bb4a3c5a17772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Adaptive Retrieval Augmented Generation via Instruction-Driven Representation Reduction of Retrieval Overlaps
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12731](https://arxiv.org/abs/2505.12731)  
 **Code**: None  
 **Area**: Information Retrieval / RAG Acceleration  
-**Keywords**: Adaptive-RAG, KV Cache Sharing, Inference Acceleration, Speculative Decoding, Retrieval-Augmented Generation
+**Keywords**: Adaptive-RAG, KV Cache Sharing, Inference Acceleration, Speculative Decoding, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/](https://en.papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/)  
 
 ## TL;DR
 

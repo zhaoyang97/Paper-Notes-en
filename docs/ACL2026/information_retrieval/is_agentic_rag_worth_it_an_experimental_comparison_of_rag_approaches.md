@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56f91e158dbd92c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/is_agentic_rag_worth_it_an_experimental_comparison_of_rag_approaches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/is_agentic_rag_worth_it_an_experimental_comparison_of_rag_approaches/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Agentic RAG Worth It? An Experimental Comparison of RAG Approaches
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.07711](https://arxiv.org/abs/2601.07711)  
 **Code**: None  
 **Area**: Information Retrieval / RAG  
-**Keywords**: Retrieval-Augmented Generation, Agentic RAG, Enhanced RAG, Query Rewriting, Cost Analysis
+**Keywords**: Retrieval-Augmented Generation, Agentic RAG, Enhanced RAG, Query Rewriting, Cost Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/is_agentic_rag_worth_it_an_experimental_comparison_of_rag_approaches/](https://en.papernotes.org/ACL2026/information_retrieval/is_agentic_rag_worth_it_an_experimental_comparison_of_rag_approaches/)  
 
 ## TL;DR
 

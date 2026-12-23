@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 506cb74aabc94093
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneTwoVLA: A Unified Vision-Language-Action Model with Adaptive Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tWMfhoP3as](https://openreview.net/forum?id=tWMfhoP3as)  
 **Code**: Not yet released  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Vision-Language-Action (VLA) Model, Adaptive Reasoning, Long-horizon Manipulation, Human-Robot Interaction, Visual Grounding
+**Keywords**: Vision-Language-Action (VLA) Model, Adaptive Reasoning, Long-horizon Manipulation, Human-Robot Interaction, Visual Grounding  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/](https://en.papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/)  
 
 ## TL;DR
 OneTwoVLA unifies fast action execution and slow language reasoning within a single VLA. The model adaptively triggers reasoning using `[BOR]` during critical moments and outputs actions directly via `[BOA]` otherwise, significantly outperforming non-reasoning VLAs and dual-system approaches in long-horizon manipulation, error recovery, human-robot interaction, and open-vocabulary visual grounding.

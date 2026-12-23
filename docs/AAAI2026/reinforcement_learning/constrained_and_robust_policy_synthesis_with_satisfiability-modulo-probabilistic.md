@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0063c7ee85999385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/constrained_and_robust_policy_synthesis_with_satisfiability-modulo-probabilistic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/constrained_and_robust_policy_synthesis_with_satisfiability-modulo-probabilistic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained and Robust Policy Synthesis with Satisfiability-Modulo-Probabilistic-Model-Checking
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08078](https://arxiv.org/abs/2511.08078)  
 **Code**: None  
 **Area**: Reinforcement Learning / Formal Verification
-**Keywords**: Markov Decision Processes, Robust Policy, Constraint Satisfaction, Probabilistic Model Checking, SAT Solving
+**Keywords**: Markov Decision Processes, Robust Policy, Constraint Satisfaction, Probabilistic Model Checking, SAT Solving  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/constrained_and_robust_policy_synthesis_with_satisfiability-modulo-probabilistic/](https://en.papernotes.org/AAAI2026/reinforcement_learning/constrained_and_robust_policy_synthesis_with_satisfiability-modulo-probabilistic/)  
 
 ## TL;DR
 

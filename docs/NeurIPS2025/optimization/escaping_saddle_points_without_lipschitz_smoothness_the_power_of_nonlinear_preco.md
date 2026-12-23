@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c2cadc6fa9d5d549
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Escaping Saddle Points without Lipschitz Smoothness: The Power of Nonlinear Preconditioning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15817](https://arxiv.org/abs/2509.15817)  
 **Code**: None  
 **Area**: Optimization Theory
-**Keywords**: nonlinear preconditioning, saddle point escaping, anisotropic smoothness, $(L_0,L_1)$-smoothness, gradient clipping
+**Keywords**: nonlinear preconditioning, saddle point escaping, anisotropic smoothness, $(L_0,L_1)$-smoothness, gradient clipping  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/](https://en.papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/)  
 
 ## TL;DR
 This paper proposes a unified sufficient condition connecting the $(L_0,L_1)$-smoothness and anisotropic smoothness frameworks, proves that nonlinear preconditioned gradient methods (including gradient clipping variants) retain saddle-point avoidance under these relaxed conditions, and establishes that a perturbed variant achieves second-order stationary points with polylogarithmic dimension dependence.

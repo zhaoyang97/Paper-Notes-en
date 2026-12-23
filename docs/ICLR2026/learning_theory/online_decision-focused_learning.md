@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ec167cbe305cad4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Decision-Focused Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FJhtHBphCt](https://openreview.net/forum?id=FJhtHBphCt)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Online Learning / Decision-Focused Learning  
-**Keywords**: Decision-focused learning, Online learning, Static/Dynamic regret, Bi-level optimization, Perturbed leader
+**Keywords**: Decision-focused learning, Online learning, Static/Dynamic regret, Bi-level optimization, Perturbed leader  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/](https://en.papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/)  
 
 ## TL;DR
 This paper generalizes Decision-Focused Learning (DFL) from the i.i.d. batch setting to an online setting where objective functions vary over time. By employing two strategies—regularizing the inner problem for differentiability and utilizing approximate oracles with perturbations to handle non-convexity—the authors propose DF-FTPL and DF-OGD algorithms, providing provable static and dynamic regret upper bounds, respectively.

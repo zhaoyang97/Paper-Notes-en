@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49f6a04a389e24c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/docagent_a_multi-agent_system_for_automated_code_documentation_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/docagent_a_multi-agent_system_for_automated_code_documentation_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DocAgent: A Multi-Agent System for Automated Code Documentation Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.08725](https://arxiv.org/abs/2504.08725)  
 **Code**: [Yes](https://github.com/facebookresearch/DocAgent)  
 **Area**: LLM Agent  
-**Keywords**: Code documentation generation, multi-agent system, topological sorting, LLM-as-judge, code understanding
+**Keywords**: Code documentation generation, multi-agent system, topological sorting, LLM-as-judge, code understanding  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/docagent_a_multi-agent_system_for_automated_code_documentation_generation/](https://en.papernotes.org/ACL2025/llm_agent/docagent_a_multi-agent_system_for_automated_code_documentation_generation/)  
 
 ## TL;DR
 

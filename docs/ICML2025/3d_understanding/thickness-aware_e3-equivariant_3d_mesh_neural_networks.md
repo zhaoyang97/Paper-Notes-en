@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56c942ac8127724d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/3d_understanding/thickness-aware_e3-equivariant_3d_mesh_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/3d_understanding/thickness-aware_e3-equivariant_3d_mesh_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thickness-aware E(3)-Equivariant 3D Mesh Neural Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.21572](https://arxiv.org/abs/2505.21572)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Mesh, E(3)-Equivariance, Thickness-aware, Static Analysis, Deformation Prediction
+**Keywords**: 3D Mesh, E(3)-Equivariance, Thickness-aware, Static Analysis, Deformation Prediction  
+**Web**: [https://en.papernotes.org/ICML2025/3d_understanding/thickness-aware_e3-equivariant_3d_mesh_neural_networks/](https://en.papernotes.org/ICML2025/3d_understanding/thickness-aware_e3-equivariant_3d_mesh_neural_networks/)  
 
 ## TL;DR
 

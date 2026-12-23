@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 486c68c5851a17d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/efficient_diffusion_models_for_symmetric_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/efficient_diffusion_models_for_symmetric_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Diffusion Models for Symmetric Manifolds
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.21640](https://arxiv.org/abs/2505.21640)  
 **Code**: None  
 **Area**: Diffusion Models / Manifold Generative Models  
-**Keywords**: Symmetric Manifolds, Riemannian Diffusion Models, Heat Kernel Bypassing, Itô's Lemma, Sampling Guarantees
+**Keywords**: Symmetric Manifolds, Riemannian Diffusion Models, Heat Kernel Bypassing, Itô's Lemma, Sampling Guarantees  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/efficient_diffusion_models_for_symmetric_manifolds/](https://en.papernotes.org/ICML2025/image_generation/efficient_diffusion_models_for_symmetric_manifolds/)  
 
 ## TL;DR
 

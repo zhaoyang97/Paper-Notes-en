@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 279597b2ff4dc0ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/dual-agent_reinforcement_learning_for_adaptive_and_cost-aware_visual-inertial_od/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/dual-agent_reinforcement_learning_for_adaptive_and_cost-aware_visual-inertial_od/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Agent Reinforcement Learning for Adaptive and Cost-Aware Visual-Inertial Odometry
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.21083](https://arxiv.org/abs/2511.21083)  
 **Code**: TBD  
 **Area**: Video Understanding / Visual Odometry  
-**Keywords**: Visual-Inertial Odometry, Reinforcement Learning, Adaptive Fusion, Computational Scheduling, IMU Bias Estimation, PPO
+**Keywords**: Visual-Inertial Odometry, Reinforcement Learning, Adaptive Fusion, Computational Scheduling, IMU Bias Estimation, PPO  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/dual-agent_reinforcement_learning_for_adaptive_and_cost-aware_visual-inertial_od/](https://en.papernotes.org/CVPR2026/video_understanding/dual-agent_reinforcement_learning_for_adaptive_and_cost-aware_visual-inertial_od/)  
 
 ## TL;DR
 

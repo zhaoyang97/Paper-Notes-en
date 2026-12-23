@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f13d537398abbb5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f13d537398abbb5e
 **Code**: To be confirmed  
 **Area**: Video Understanding / Online Streaming Video / Multi-modal Large Language Models  
 **Keywords**: Streaming video, proactive interaction, dynamic memory, long-term memory, vision-language models  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/](https://en.papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/)  
 
 ## TL;DR
 Memento utilizes "Dynamic Memory + Query-related Memory Selection + Step-Aware Memory Attention" to liberate online video LLMs from the predicament where "tokens accumulate until OOM within minutes." It achieves bounded memory usage and all-day proactive assistant capabilities on ultra-long video streams of up to 7 hours.

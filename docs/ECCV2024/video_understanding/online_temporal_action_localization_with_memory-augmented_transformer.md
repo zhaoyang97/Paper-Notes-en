@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b06ea893bdeda68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Temporal Action Localization with Memory-Augmented Transformer
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.02957](https://arxiv.org/abs/2408.02957)  
 **Code**: [https://cvlab.postech.ac.kr/research/MATR/](https://cvlab.postech.ac.kr/research/MATR/)  
 **Area**: Others (Video Understanding)  
-**Keywords**: Online Temporal Action Localization, Memory-Augmented Transformer, Long-term Context Modeling, End-to-end Detection, Sliding Window
+**Keywords**: Online Temporal Action Localization, Memory-Augmented Transformer, Long-term Context Modeling, End-to-end Detection, Sliding Window  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/](https://en.papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/)  
 
 ## TL;DR
 This paper proposes MATR (Memory-Augmented Transformer), which models long-term context by selectively storing historical segment features in a memory queue, and employs a dual Transformer decoder to locate the end and start times of actions respectively. It achieves new state-of-the-art results on two online temporal action localization benchmarks, THUMOS14 and MUSES, even comparable to some offline methods.

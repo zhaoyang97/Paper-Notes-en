@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b6340f572f125e7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning From the Past with Cascading Eligibility Traces
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yQ7ssakeKM](https://openreview.net/forum?id=yQ7ssakeKM)  
 **Code**: https://github.com/avecplezir/CET  
 **Area**: Reinforcement Learning / Biologically Plausible Credit Assignment  
-**Keywords**: [Eligibility Traces, Delayed Credit Assignment, Reinforcement Learning, Biologically Plausible Learning, State-Space Models]
+**Keywords**: [Eligibility Traces, Delayed Credit Assignment, Reinforcement Learning, Biologically Plausible Learning, State-Space Models]  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/)  
 
 ## TL;DR
 This paper generalizes traditional exponentially decaying eligibility traces into cascading eligibility traces (CET) composed of multiple stages connected in series. This allows synaptic memory to peak near a specified delay $T$, thereby more accurately attributing error signals to past activity in scenarios involving second-scale behavioral feedback and minute-scale retrograde axonal signals.

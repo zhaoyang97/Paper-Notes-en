@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f168d27fb2ecce5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/branched_schrödinger_bridge_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/branched_schrödinger_bridge_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Branched Schrödinger Bridge Matching
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.09007](https://arxiv.org/abs/2506.09007)  
 **Code**: [HuggingFace](https://huggingface.co/ChatterjeeLab/BranchSBM)  
 **Area**: Image Generation / Generative Model Theory  
-**Keywords**: Schrödinger Bridge, Branched Trajectories, Flow Matching, Cell Fate Differentiation, Optimal Transport
+**Keywords**: Schrödinger Bridge, Branched Trajectories, Flow Matching, Cell Fate Differentiation, Optimal Transport  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/branched_schrödinger_bridge_matching/](https://en.papernotes.org/ICLR2026/image_generation/branched_schrödinger_bridge_matching/)  
 
 ## TL;DR
 The authors propose the BranchSBM framework, which extends Schrödinger Bridge Matching to branching scenarios by parameterizing multiple time-dependent velocity fields and growth processes. This approach models bifurcating dynamic trajectories from a single initial distribution to multiple target distributions, significantly outperforming single-branch methods in tasks such as LiDAR surface navigation and single-cell perturbation modeling.

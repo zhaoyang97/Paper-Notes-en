@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a3837b63b999343
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/position_bridge_the_gaps_between_machine_unlearning_and_ai_regulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/position_bridge_the_gaps_between_machine_unlearning_and_ai_regulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Bridge the Gaps between Machine Unlearning and AI Regulation
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2502.12430](https://arxiv.org/abs/2502.12430)  
 **Code**: Unavailable  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, AI Regulation, EU AI Act, Data Privacy, Compliance
+**Keywords**: Machine Unlearning, AI Regulation, EU AI Act, Data Privacy, Compliance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/position_bridge_the_gaps_between_machine_unlearning_and_ai_regulation/](https://en.papernotes.org/NeurIPS2025/llm_safety/position_bridge_the_gaps_between_machine_unlearning_and_ai_regulation/)  
 
 ## TL;DR
 

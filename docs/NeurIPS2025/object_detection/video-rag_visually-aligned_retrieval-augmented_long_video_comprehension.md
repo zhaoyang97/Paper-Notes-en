@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4aebbf1e88ee5d57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/video-rag_visually-aligned_retrieval-augmented_long_video_comprehension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/video-rag_visually-aligned_retrieval-augmented_long_video_comprehension/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-RAG: Visually-aligned Retrieval-Augmented Long Video Comprehension
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.13093](https://arxiv.org/abs/2411.13093)  
 **Code**: [https://github.com/Leon1207/Video-RAG-master](https://github.com/Leon1207/Video-RAG-master)  
 **Area**: Object Detection
-**Keywords**: Retrieval-Augmented Generation, Long Video Understanding, Auxiliary Text, Plug-and-Play, Multimodal Alignment
+**Keywords**: Retrieval-Augmented Generation, Long Video Understanding, Auxiliary Text, Plug-and-Play, Multimodal Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/video-rag_visually-aligned_retrieval-augmented_long_video_comprehension/](https://en.papernotes.org/NeurIPS2025/object_detection/video-rag_visually-aligned_retrieval-augmented_long_video_comprehension/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec12e5ccd37a6211
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Economic Framework for 6-DoF Grasp Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08366](https://arxiv.org/abs/2407.08366)  
 **Code**: [https://github.com/iSEE-Laboratory/EconomicGrasp](https://github.com/iSEE-Laboratory/EconomicGrasp)  
 **Area**: Robotics  
-**Keywords**: 6-DoF Grasp Detection, Economic Supervision, Ambiguity Problem, Focus Representation, Resource-Efficient
+**Keywords**: 6-DoF Grasp Detection, Economic Supervision, Ambiguity Problem, Focus Representation, Resource-Efficient  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/](https://en.papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/)  
 
 ## TL;DR
 

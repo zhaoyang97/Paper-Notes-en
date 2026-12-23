@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 831051797a4bd607
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Features Emerge as Discrete States: The First Application of SAEs to 3D Representations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 831051797a4bd607
 **Code**: [https://feature3d.github.io/Dora-SAE/](https://feature3d.github.io/Dora-SAE/)  
 **Area**: Interpretability / Mechanistic Interpretability / 3D Representations  
 **Keywords**: Sparse Autoencoder, Feature Decomposition, 3D VAE, Discrete State Space, Phase Transition, Superposition Interference  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/](https://en.papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/)  
 
 ## TL;DR
 The first application of Sparse Autoencoders (SAEs) to the latent space of 3D reconstruction VAEs reveals that 3D models encode continuous positions into "discrete states + phase transitions." A proposed framework based on gradient dynamics provides a unified explanation for positional encoding preferences, S-shaped ablation-loss curves, and the bimodal distribution of phase transition points.

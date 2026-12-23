@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 813a96212e409732
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/semi-supervised_deep_transfer_for_regression_without_domain_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/semi-supervised_deep_transfer_for_regression_without_domain_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-supervised Deep Transfer for Regression without Domain Alignment
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.05092](https://arxiv.org/abs/2509.05092)  
 **Code**: Available (see Appendix E.2)  
 **Area**: Medical Imaging
-**Keywords**: Source-free domain adaptation, semi-supervised transfer learning, regression, EEG decoding, brain age prediction
+**Keywords**: Source-free domain adaptation, semi-supervised transfer learning, regression, EEG decoding, brain age prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/semi-supervised_deep_transfer_for_regression_without_domain_alignment/](https://en.papernotes.org/ICCV2025/medical_imaging/semi-supervised_deep_transfer_for_regression_without_domain_alignment/)  
 
 ## TL;DR
 

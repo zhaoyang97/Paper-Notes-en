@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9be4c87da2511c34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOOSE-Star: Unlocking Tractable Training for Scientific Discovery by Breaking the Complexity Barrier
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.03756](https://arxiv.org/abs/2603.03756)  
 **Code**: https://github.com/ZonglinY/MOOSE-Star (Available)  
 **Area**: LLM Reasoning / Scientific Discovery / Decomposed Training  
-**Keywords**: Hypothesis Generation, Inspiration Retrieval, Hierarchical Search, Tractable Training, TOMATO-Star
+**Keywords**: Hypothesis Generation, Inspiration Retrieval, Hierarchical Search, Tractable Training, TOMATO-Star  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/](https://en.papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/)  
 
 ## TL;DR
 MOOSE-Star decomposes the problem of "training an LLM to directly generate scientific hypotheses"—originally an $\mathcal{O}(N^k)$ combinatorial search—into two sequential subtasks: "Inspiration Retrieval + Hypothesis Synthesis." By integrating hierarchical tree retrieval, bounded composition, and motivation planning, it reduces optimal complexity from exponential to $\mathcal{O}(\log N)$ and releases the TOMATO-Star dataset containing 108,717 papers with decomposition annotations.

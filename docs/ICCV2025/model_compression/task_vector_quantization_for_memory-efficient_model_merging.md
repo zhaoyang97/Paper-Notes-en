@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0672c5ed88aaa0b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task Vector Quantization for Memory-Efficient Model Merging
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06921](https://arxiv.org/abs/2503.06921)  
 **Code**: [https://aim-skku.github.io/TVQ/](https://aim-skku.github.io/TVQ/)  
 **Area**: Model Compression
-**Keywords**: Model Merging, Task Vector Quantization, Low-Bit Storage, Residual Quantization, Multi-Task Learning
+**Keywords**: Model Merging, Task Vector Quantization, Low-Bit Storage, Residual Quantization, Multi-Task Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/](https://en.papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/)  
 
 ## TL;DR
 This paper proposes quantizing task vectors (the difference between fine-tuned and pre-trained weights) rather than the fine-tuned weights themselves. By exploiting the narrower numerical range of task vectors, the method achieves quantization down to 3-bit without accuracy loss. The paper further proposes Residual Task Vector Quantization (RTVQ), which decomposes task vectors into a shared high-precision base vector and low-precision per-task offsets, maintaining or even improving model merging performance while using only 8% of the original storage.

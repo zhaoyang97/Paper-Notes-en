@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ab95384045c4453
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-view Pyramid Transformer: Look Coarser to See Broader
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Multi-view_Pyramid_Transformer_Look_Coarser_to_See_Broader_CVPR_2026_paper.html)  
 **Code**: Project Page https://gynjn.github.io/MVP/  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward 3D reconstruction, Multi-view Transformer, 3D Gaussian Splatting, Pyramid Attention, Scalability
+**Keywords**: Feed-forward 3D reconstruction, Multi-view Transformer, 3D Gaussian Splatting, Pyramid Attention, Scalability  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/](https://en.papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/)  
 
 ## TL;DR
 MVP utilizes a "dual attention hierarchy" (relaxing the view dimension from intra-frame → intra-group → global, while merging spatial tokens from fine → coarse) to enable feed-forward Transformers to process dozens to hundreds of images. It reconstructs large-scene 3D Gaussians within 0.1–2 seconds, achieving state-of-the-art quality and speed across the 16–256 view range.

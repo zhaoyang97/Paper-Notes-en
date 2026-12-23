@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6f6752c4e873e16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/blazebvd_make_scale-time_equalization_great_again_for_blind_video_deflickering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/blazebvd_make_scale-time_equalization_great_again_for_blind_video_deflickering/) for clean math rendering, diagrams, and cross-venue search.
+
 # BlazeBVD: Make Scale-Time Equalization Great Again for Blind Video Deflickering
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.06243](https://arxiv.org/abs/2403.06243)  
 **Code**: To be confirmed  
 **Area**: Video Generation  
-**Keywords**: blind video deflickering, histogram, scale-time equalization, temporal consistency, exposure correction
+**Keywords**: blind video deflickering, histogram, scale-time equalization, temporal consistency, exposure correction  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/blazebvd_make_scale-time_equalization_great_again_for_blind_video_deflickering/](https://en.papernotes.org/ECCV2024/video_generation/blazebvd_make_scale-time_equalization_great_again_for_blind_video_deflickering/)  
 
 ## TL;DR
 

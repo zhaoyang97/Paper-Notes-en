@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a4ee97231f1ea86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoeGlass: Simple In-Context Learning Is Enough for Red Teaming Audio Deepfake Detectors
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.05101](https://arxiv.org/abs/2606.05101)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Audio Deepfake Detection, Red Teaming, In-Context Learning, TTS Attack, Diversity Feedback
+**Keywords**: Audio Deepfake Detection, Red Teaming, In-Context Learning, TTS Attack, Diversity Feedback  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/](https://en.papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/)  
 
 ## TL;DR
 FoeGlass transplants the "LLM red-teaming LLM" paradigm to Audio Deepfake Detection (ADD). Without fine-tuning, it utilizes in-context learning combined with realness and diversity feedback to guide a black-box reasoning LLM in generating TTS prompts that deceive detectors. Starting from a cold start, it increases the False Negative Rate (FNR) of existing detectors from 0% to up to 96%, showing high transferability across eight different ADD models.

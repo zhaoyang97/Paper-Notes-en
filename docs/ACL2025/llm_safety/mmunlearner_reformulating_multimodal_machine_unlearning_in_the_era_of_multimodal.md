@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30ad199273e27aa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/mmunlearner_reformulating_multimodal_machine_unlearning_in_the_era_of_multimodal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/mmunlearner_reformulating_multimodal_machine_unlearning_in_the_era_of_multimodal/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMUnlearner: Reformulating Multimodal Machine Unlearning in the Era of Multimodal Large Language Models
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2502.11051](https://arxiv.org/abs/2502.11051)  
 **Code**: [https://github.com/Z1zs/MMUnlearner](https://github.com/Z1zs/MMUnlearner)  
 **Area**: Multimodal VLM  
-**Keywords**: Machine Unlearning, Multimodal Large Language Models, Gradient Ascent, Weight Saliency, Privacy Protection
+**Keywords**: Machine Unlearning, Multimodal Large Language Models, Gradient Ascent, Weight Saliency, Privacy Protection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/mmunlearner_reformulating_multimodal_machine_unlearning_in_the_era_of_multimodal/](https://en.papernotes.org/ACL2025/llm_safety/mmunlearner_reformulating_multimodal_machine_unlearning_in_the_era_of_multimodal/)  
 
 ## TL;DR
 

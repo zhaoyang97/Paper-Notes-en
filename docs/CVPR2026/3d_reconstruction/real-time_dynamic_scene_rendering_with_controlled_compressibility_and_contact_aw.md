@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0e464145eb4cd28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Dynamic Scene Rendering with Controlled Compressibility and Contact Awareness
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Real-Time_Dynamic_Scene_Rendering_with_Controlled_Compressibility_and_Contact_Awareness_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic Scene Rendering, 4D Gaussian Splatting, Compressible Flow, Contact Constraints, Physical Priors
+**Keywords**: Dynamic Scene Rendering, 4D Gaussian Splatting, Compressible Flow, Contact Constraints, Physical Priors  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/](https://en.papernotes.org/CVPR2026/3d_reconstruction/real-time_dynamic_scene_rendering_with_controlled_compressibility_and_contact_aw/)  
 
 ## TL;DR
 Addressing artifacts at contact/occlusion boundaries caused by the common "incompressible, source-free" motion assumption in dynamic 3D Gaussian Splatting, this paper introduces a projection framework utilizing a "source-aware continuity equation + implicit surface contact constraints." By projecting network-predicted velocity fields onto a physically feasible set for supervised training, it achieves higher fidelity and real-time speeds on Plenoptic Video (33.84 dB PSNR, 120 FPS) and D-NeRF (35.24 dB PSNR, 300 FPS).

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a1224bac9f0ba475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradual Transition from Bellman Optimality Operator to Bellman Operator in Online Reinforcement Learning
 
 **Conference**: ICML2025  
@@ -23,7 +26,8 @@ content_hash: a1224bac9f0ba475
 **Authors**: Motoki Omura, Kazuki Ota, Takayuki Osa, Yusuke Mukuta, Tatsuya Harada (The University of Tokyo)  
 **Code**: [GitHub](https://github.com/motokiomura/annealed-q-learning)  
 **Area**: Reinforcement Learning  
-**Keywords**: Bellman operators, overestimation bias, Actor-Critic, annealing strategy, expectile loss, continuous action spaces
+**Keywords**: Bellman operators, overestimation bias, Actor-Critic, annealing strategy, expectile loss, continuous action spaces  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/](https://en.papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/)  
 
 ## TL;DR
 

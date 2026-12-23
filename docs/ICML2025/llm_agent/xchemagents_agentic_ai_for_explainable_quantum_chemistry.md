@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98f69840bac70dde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/) for clean math rendering, diagrams, and cross-venue search.
+
 # xChemAgents: Agentic AI for Explainable Quantum Chemistry
 
 **Conference**: ICML2025  
 **arXiv**: [2505.20574](https://arxiv.org/abs/2505.20574)  
 **Code**: [GitHub - xChemAgents](https://github.com/KurbanIntelligenceLab/xChemAgents)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Collaboration, Quantum Chemistry, Explainability, Molecular Descriptor Selection, GNN
+**Keywords**: Multi-Agent Collaboration, Quantum Chemistry, Explainability, Molecular Descriptor Selection, GNN  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/](https://en.papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/)  
 
 ## TL;DR
 xChemAgents proposes a Selector-Validator dual-agent collaborative framework that injects physics-aware reasoning into multimodal molecular property prediction: the Selector Agent adaptively selects a sparsely weighted subset of descriptors with natural language explanations, while the Validator Agent iteratively verifies them through dimensional consistency and scaling law checks, achieving up to a 22% reduction in MAE on the QM9 benchmark.

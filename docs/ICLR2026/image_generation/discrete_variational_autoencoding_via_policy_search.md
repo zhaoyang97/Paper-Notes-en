@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 28201beb9ecc3f05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Variational Autoencoding via Policy Search
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 28201beb9ecc3f05
 **Code**: [drolet.io/daps](https://drolet.io/daps)  
 **Area**: Image Generation / Discrete Representation Learning / Autoencoders  
 **Keywords**: Discrete VAE, Policy Search, ELBO, Autoregressive Encoder, Trust Region, Effective Sample Size, ImageNet Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/](https://en.papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/)  
 
 ## TL;DR
 The training of discrete VAE encoders is reformulated as a KL-regularized policy search problem. By using natural gradients of a non-parametric target distribution to update the parametric encoder through weighted maximum likelihood, this approach completely bypasses Gumbel-Softmax, straight-through estimators, and backpropagation through sampling paths. This allows autoregressive discrete encoders to train stably on high-dimensional data like ImageNet, outperforming quantization-based methods.

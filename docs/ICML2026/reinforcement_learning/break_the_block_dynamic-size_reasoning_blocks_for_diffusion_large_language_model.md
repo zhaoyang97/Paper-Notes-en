@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02f9b6e1394acde7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Break the Block: Dynamic-size Reasoning Blocks for Diffusion Large Language Models via Monotonic Entropy Descent with Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02263](https://arxiv.org/abs/2605.02263)  
 **Code**: https://github.com/YanJiangJerry/Block-R1 (Available)  
 **Area**: LLM Reasoning / Diffusion Language Models / Reinforcement Learning  
-**Keywords**: dLLM, GRPO, dynamic block size, Monotonic Entropy Descent, inference consistency
+**Keywords**: dLLM, GRPO, dynamic block size, Monotonic Entropy Descent, inference consistency  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/](https://en.papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/)  
 
 ## TL;DR
 Addressing the issue where "fixed block sizes" break the logical chain of thought during semi-autoregressive generation in Diffusion Large Language Models (dLLM), this paper proposes b1. It learns a block-end indicator token via RL to generate dynamic-length blocks and employs a "block-level Monotonic Entropy Descent (MED) reward" to drive coherent reasoning. As a plug-and-play reward term integrated into existing dLLM RL frameworks (Diffu-GRPO/GDPO/d1/wd1), it improves wd1 performance on Countdown from 39.45 to 58.98.

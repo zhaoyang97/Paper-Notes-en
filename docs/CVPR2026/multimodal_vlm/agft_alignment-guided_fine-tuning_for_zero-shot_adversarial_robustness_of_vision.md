@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21173e61a4ba4039
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/agft_alignment-guided_fine-tuning_for_zero-shot_adversarial_robustness_of_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/agft_alignment-guided_fine-tuning_for_zero-shot_adversarial_robustness_of_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29410](https://arxiv.org/abs/2603.29410)  
 **Code**: [GitHub](https://github.com/YuboCui/AGFT)  
 **Area**: Multimodal VLM / Adversarial Robustness  
-**Keywords**: Adversarial Robustness, Vision-Language Models, Zero-Shot Generalization, Alignment Guidance, Distribution Consistency Calibration
+**Keywords**: Adversarial Robustness, Vision-Language Models, Zero-Shot Generalization, Alignment Guidance, Distribution Consistency Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/agft_alignment-guided_fine-tuning_for_zero-shot_adversarial_robustness_of_vision/](https://en.papernotes.org/CVPR2026/multimodal_vlm/agft_alignment-guided_fine-tuning_for_zero-shot_adversarial_robustness_of_vision/)  
 
 ## TL;DR
 AGFT proposes an alignment-guided fine-tuning framework that enhances zero-shot adversarial robustness of VLMs through text-guided adversarial training and distribution consistency calibration. By preserving the pre-trained cross-modal semantic structure, it achieves an average robust accuracy of 46.57% across 15 zero-shot benchmarks, surpassing SOTA by 3.1 percentage points.

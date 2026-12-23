@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 617ecf25e22b61b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AskQE: Question Answering as Automatic Evaluation for Machine Translation
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2504.11582](https://arxiv.org/abs/2504.11582)  
 **Code**: [GitHub](https://github.com/dayeonki/askqe)  
 **Area**: NLP Understanding/Machine Translation  
-**Keywords**: machine translation evaluation, quality estimation, question answering, QA-based evaluation, error detection
+**Keywords**: machine translation evaluation, quality estimation, question answering, QA-based evaluation, error detection  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/](https://en.papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/)  
 
 ## TL;DR
 This paper proposes AskQE, a question answering-based quality estimation framework for machine translation. By generating questions from the source text, answering them based on both the source text and the back-translation output, and comparing the answers to detect translation errors, it helps users who do not understand the target language determine the acceptability of translations. On the BioMQM dataset, its Kendall's $\tau$ correlation and decision accuracy outperform existing QE metrics.

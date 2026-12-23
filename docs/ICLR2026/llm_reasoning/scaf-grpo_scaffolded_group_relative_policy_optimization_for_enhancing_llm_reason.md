@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1512c81eb5e7385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/scaf-grpo_scaffolded_group_relative_policy_optimization_for_enhancing_llm_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/scaf-grpo_scaffolded_group_relative_policy_optimization_for_enhancing_llm_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaf-GRPO: Scaffolded Group Relative Policy Optimization for Enhancing LLM Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.19807](https://arxiv.org/abs/2510.19807)  
 **Code**: None  
 **Area**: Optimization / LLM Reasoning Enhancement  
-**Keywords**: GRPO, Reinforcement Learning, Learning Cliff, Progressive Guidance, Scaffolded Teaching
+**Keywords**: GRPO, Reinforcement Learning, Learning Cliff, Progressive Guidance, Scaffolded Teaching  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/scaf-grpo_scaffolded_group_relative_policy_optimization_for_enhancing_llm_reason/](https://en.papernotes.org/ICLR2026/llm_reasoning/scaf-grpo_scaffolded_group_relative_policy_optimization_for_enhancing_llm_reason/)  
 
 ## TL;DR
 

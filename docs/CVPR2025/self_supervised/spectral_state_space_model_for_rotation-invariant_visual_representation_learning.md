@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d038c7b511a1b85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/spectral_state_space_model_for_rotation-invariant_visual_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/spectral_state_space_model_for_rotation-invariant_visual_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral State Space Model for Rotation-Invariant Visual Representation Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06369](https://arxiv.org/abs/2503.06369)  
 **Code**: Yes  
 **Area**: Self-Supervised Learning / Vision Architectures  
-**Keywords**: State Space Models, Rotation Invariance, Spectral Graph Traversal, VMamba, Graph Laplacian
+**Keywords**: State Space Models, Rotation Invariance, Spectral Graph Traversal, VMamba, Graph Laplacian  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/spectral_state_space_model_for_rotation-invariant_visual_representation_learning/](https://en.papernotes.org/CVPR2025/self_supervised/spectral_state_space_model_for_rotation-invariant_visual_representation_learning/)  
 
 ## TL;DR
 

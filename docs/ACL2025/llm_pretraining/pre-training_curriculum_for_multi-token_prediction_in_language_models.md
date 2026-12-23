@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66c04414225ebeec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pre-Training Curriculum for Multi-Token Prediction in Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22757](https://arxiv.org/abs/2505.22757)  
 **Code**: [https://github.com/aynetdia/mtp_curriculum](https://github.com/aynetdia/mtp_curriculum)  
 **Area**: LLM Pre-training  
-**Keywords**: multi-token prediction, curriculum learning, pre-training strategies, inference acceleration, small language models
+**Keywords**: multi-token prediction, curriculum learning, pre-training strategies, inference acceleration, small language models  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/](https://en.papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/)  
 
 ## TL;DR
 To address the issue where small language models (SLMs) struggle to directly benefit from the multi-token prediction (MTP) objective, forward and reverse curriculum learning strategies are proposed. The forward curriculum (NTP→MTP) allows SLMs to improve generation quality while maintaining self-speculative decoding acceleration, whereas the reverse curriculum (MTP→NTP) achieves better NTP performance but loses the inference acceleration advantage.

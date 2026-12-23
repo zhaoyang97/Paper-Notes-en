@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7525ddff31e95765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/) for clean math rendering, diagrams, and cross-venue search.
+
 # VERICOT: Neuro-Symbolic Chain-of-Thought Validation via Logical Consistency Checks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zHuV3Vatov](https://openreview.net/forum?id=zHuV3Vatov)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: CoT Validation, Neuro-Symbolic, First-Order Logic, Auto-formalization, SMT Solver
+**Keywords**: CoT Validation, Neuro-Symbolic, First-Order Logic, Auto-formalization, SMT Solver  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/](https://en.papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/)  
 
 ## TL;DR
 VERICOT translates each step of an LLM's Chain-of-Thought (CoT) into First-Order Logic (FOL) formulas and uses an SMT solver to check if each step is entailed by "established premises." This process localizes "ungrounded / contradictory / untranslatable" reasoning steps; these validation signals predict final answer correctness and drive self-reflection, SFT, and DPO to generate more verifiable reasoning.

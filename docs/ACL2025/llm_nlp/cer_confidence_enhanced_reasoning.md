@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aa78d3aca24151ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CER: Confidence Enhanced Reasoning in LLMs
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: aa78d3aca24151ed
 **Code**: [https://github.com/sharif-ml-lab/CER](https://github.com/sharif-ml-lab/CER)  
 **Area**: LLM Reasoning  
 **Keywords**: Uncertainty reasoning, confidence aggregation, multi-step reasoning, self-consistency improvement, key tokens  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/](https://en.papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/)  
 
 ## TL;DR
 Proposes the Confidence Enhanced Reasoning (CER) framework, which quantifies the confidence of key tokens (numerical values in math tasks or proper nouns in open-domain tasks) in each intermediate step of CoT reasoning. It evaluates the reliability of the entire reasoning chain using the product of step-wise confidence and replaces simple majority voting with confidence-weighted aggregation, achieving improvements over self-consistency by up to 7.4% on math and 5.8% on open-domain tasks.

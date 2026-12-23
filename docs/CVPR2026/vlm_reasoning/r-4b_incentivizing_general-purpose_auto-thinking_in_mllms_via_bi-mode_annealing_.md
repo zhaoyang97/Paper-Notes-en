@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c97e4743c35bf3ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/r-4b_incentivizing_general-purpose_auto-thinking_in_mllms_via_bi-mode_annealing_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/r-4b_incentivizing_general-purpose_auto-thinking_in_mllms_via_bi-mode_annealing_/) for clean math rendering, diagrams, and cross-venue search.
+
 # R-4B: Incentivizing General-Purpose Auto-Thinking in MLLMs via Bi-Mode Annealing and Reinforce Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_R-4B_Incentivizing_General-Purpose_Auto-Thinking_in_MLLMs_via_Bi-Mode_Annealing_and_CVPR_2026_paper.html)  
 **Code**: https://github.com/yannqi/R-4B  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Models, Adaptive Reasoning, auto-thinking, Reinforcement Learning, GRPO
+**Keywords**: Multimodal Large Models, Adaptive Reasoning, auto-thinking, Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/r-4b_incentivizing_general-purpose_auto-thinking_in_mllms_via_bi-mode_annealing_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/r-4b_incentivizing_general-purpose_auto-thinking_in_mllms_via_bi-mode_annealing_/)  
 
 ## TL;DR
 R-4B teaches a 4B Multimodal Large Language Model (MLLM) to "think only when necessary." By first using **bi-mode annealing** to train a single backbone to master both "reasoning" and "direct-answering" modes, and then applying **Bi-mode Policy Optimization (BPO)**—which forces simultaneous sampling of thinking and non-thinking response pairs for joint optimization—it achieves SOTA performance across 25 benchmarks using simple rule-based mathematical rewards. It matches or exceeds larger models on reasoning tasks while significantly reducing redundant inference tokens.

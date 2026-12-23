@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 43c3c1f95efb6828
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Interpretability for Visual Prompt Tuning with Cross-layer Concepts
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.06084](https://arxiv.org/abs/2503.06084)  
 **Code**: [github.com/ThomasWangY/IVPT](https://github.com/ThomasWangY/IVPT)  
 **Area**: Interpretability  
-**Keywords**: Visual Prompt Tuning, Interpretability, Concept Prototypes, Cross-layer Fusion, Fine-grained Classification
+**Keywords**: Visual Prompt Tuning, Interpretability, Concept Prototypes, Cross-layer Fusion, Fine-grained Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/](https://en.papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/)  
 
 ## TL;DR
 Proposed IVPT (Interpretable Visual Prompt Tuning), which links abstract visual prompts to human-understandable semantic regions through cross-layer class-agnostic concept prototypes. While maintaining the advantages of parameter-efficient fine-tuning, it realizes visual prompt interpretability for the first time, simultaneously improving explanation consistency (+8.4%) and accuracy on fine-grained classification benchmarks like CUB-200.

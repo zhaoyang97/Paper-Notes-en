@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 3bf73d87158fb469
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Practical Equilibrium Propagation: Brain-Inspired Recurrent Neural Network with Feedback Regulation and Residual Connections
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e5l1sD0nk2](https://openreview.net/forum?id=e5l1sD0nk2)  
 **Area**: Brain-inspired Learning / Biologically Plausible Learning Algorithms  
-**Keywords**: Equilibrium Propagation, Biologically Plausible Learning, Feedback Regulation, Residual Connections, Convergence
+**Keywords**: Equilibrium Propagation, Biologically Plausible Learning, Feedback Regulation, Residual Connections, Convergence  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/](https://en.papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/)  
 
 ## TL;DR
 Addressing the long-standing issues of slow training and instability in Equilibrium Propagation (EP), this paper proposes FRE-RNN, a brain-inspired recurrent network with feedback regulation and residual connections. By scaling only the feedback path intensity with a small coefficient $\beta_i$, the RNN convergence is accelerated, while residual connections mitigate the resulting vanishing gradients. This approach makes EP training one to two orders of magnitude faster than existing implementations while achieving accuracy comparable to Backpropagation (BP) on MNIST/CIFAR-10.

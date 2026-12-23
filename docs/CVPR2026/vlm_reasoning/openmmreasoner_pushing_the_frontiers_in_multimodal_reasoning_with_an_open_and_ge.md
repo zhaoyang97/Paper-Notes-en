@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43cdbc4e308f4fd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenMMReasoner: Pushing the Frontiers in Multimodal Reasoning with an Open and General Recipe
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_OpenMMReasoner_Pushing_the_Frontiers_in_Multimodal_Reasoning_with_an_Open_CVPR_2026_paper.html)  
 **Code**: https://github.com/EvolvingLMMsLab/OpenMMReasoner  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Reasoning, SFT Cold Start, Reinforcement Learning, Data Distillation, GSPO
+**Keywords**: Multimodal Reasoning, SFT Cold Start, Reinforcement Learning, Data Distillation, GSPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/](https://en.papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/)  
 
 ## TL;DR
 OpenMMReasoner provide a **fully transparent and reproducible two-stage recipe** for training open-source multimodal large models into strong reasoning models: starting with an SFT cold start using 874k high-quality distilled data, followed by RL (GSPO) refinement with 74k data. Based on Qwen2.5-VL-7B, it achieves an average improvement of 11.6% across nine multimodal reasoning benchmarks.

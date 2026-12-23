@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41ae4868da1d0253
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualFocus: Depth from Focus with Spatio-Focal Dual Variational Constraints
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.21992](https://arxiv.org/abs/2509.21992)  
 **Code**: Not released  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Depth from Focus, Variational Constraints, Focal Stack, Depth Estimation, Spatio-Focal Dual Constraints
+**Keywords**: Depth from Focus, Variational Constraints, Focal Stack, Depth Estimation, Spatio-Focal Dual Constraints  
+**Web**: [https://en.papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/](https://en.papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/)  
 
 ## TL;DR
 

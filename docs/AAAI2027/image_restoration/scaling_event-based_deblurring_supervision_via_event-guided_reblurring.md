@@ -12,12 +12,16 @@ tags:
 content_hash: b4500cc7965b6006
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_restoration/scaling_event-based_deblurring_supervision_via_event-guided_reblurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_restoration/scaling_event-based_deblurring_supervision_via_event-guided_reblurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.10575](https://arxiv.org/abs/2612.10575)  
 **Area**: Image Restoration  
 **Keywords**: event cameras, motion deblurring, conditional diffusion, cross-domain reblurring, data augmentation  
+**Web**: [https://en.papernotes.org/AAAI2027/image_restoration/scaling_event-based_deblurring_supervision_via_event-guided_reblurring/](https://en.papernotes.org/AAAI2027/image_restoration/scaling_event-based_deblurring_supervision_via_event-guided_reblurring/)  
 
 ## TL;DR
 

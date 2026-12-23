@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e2b8363581c6672
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/opening_a_comprehensive_benchmark_for_judging_open-ended_interleaved_image-text_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/opening_a_comprehensive_benchmark_for_judging_open-ended_interleaved_image-text_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenING: A Comprehensive Benchmark for Judging Open-ended Interleaved Image-Text Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18499](https://arxiv.org/abs/2411.18499)  
 **Code**: [https://opening-benchmark.github.io](https://opening-benchmark.github.io)  
 **Area**: Multimodal VLM  
-**Keywords**: Interleaved Image-Text Generation, Benchmark Evaluation, Judge Model, Multimodal Generation, Human Alignment
+**Keywords**: Interleaved Image-Text Generation, Benchmark Evaluation, Judge Model, Multimodal Generation, Human Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/opening_a_comprehensive_benchmark_for_judging_open-ended_interleaved_image-text_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/opening_a_comprehensive_benchmark_for_judging_open-ended_interleaved_image-text_/)  
 
 ## TL;DR
 

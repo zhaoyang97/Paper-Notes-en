@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc7f010620560370
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeRI: Gradient-Free Sensitive Region Identification in Decision-Based Black-Box Attacks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OQOmOIIX9F](https://openreview.net/forum?id=OQOmOIIX9F)  
 **Code**: https://github.com/BUPTAIOC/SeRI  
 **Area**: Safety  
-**Keywords**: Decision-based black-box attacks, sensitive regions, continuous sensitivity, decision boundary, perturbation optimization
+**Keywords**: Decision-based black-box attacks, sensitive regions, continuous sensitivity, decision boundary, perturbation optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/](https://en.papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/)  
 
 ## TL;DR
 In decision-based black-box attack scenarios where only top-1 labels are available under tight query budgets, SeRI proposes a continuous pixel sensitivity definition based on the "decision boundary." By utilizing recursive region subdivision and local perturbation adjustment to estimate sensitivity weights for each pixel, it serves as a plug-and-play perturbation optimizer. It further reduces $\ell_2$ perturbations of mainstream attacks such as HSJA, CGBA, RayS, and ADBA by approximately 15%~30% under identical query constraints.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9194643f42788d95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/towards_storage-efficient_visual_document_retrieval_an_empirical_study_on_reduci/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/towards_storage-efficient_visual_document_retrieval_an_empirical_study_on_reduci/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Storage-Efficient Visual Document Retrieval: An Empirical Study on Reducing Patch-Level Embeddings
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04997](https://arxiv.org/abs/2506.04997)  
 **Code**: None (mentioned but not explicitly linked)  
 **Area**: Information Retrieval  
-**Keywords**: Visual Document Retrieval, ColPali, Token Merging, Token Pruning, Storage Efficiency
+**Keywords**: Visual Document Retrieval, ColPali, Token Merging, Token Pruning, Storage Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/towards_storage-efficient_visual_document_retrieval_an_empirical_study_on_reduci/](https://en.papernotes.org/ACL2025/multimodal_vlm/towards_storage-efficient_visual_document_retrieval_an_empirical_study_on_reduci/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b2af0ded482cab10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/not_just_text_uncovering_vision_modality_typographic_threats_in_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/not_just_text_uncovering_vision_modality_typographic_threats_in_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not Just Text: Uncovering Vision Modality Typographic Threats in Image Generation Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.05538](https://arxiv.org/abs/2412.05538)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Typographic Attacks, Vision Modality Safety, Image Generation, Adversarial Attacks, Safety Defense Evaluation
+**Keywords**: Typographic Attacks, Vision Modality Safety, Image Generation, Adversarial Attacks, Safety Defense Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/not_just_text_uncovering_vision_modality_typographic_threats_in_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/not_just_text_uncovering_vision_modality_typographic_threats_in_image_generation/)  
 
 ## TL;DR
 This paper exposes a "typographic attack" vulnerability in the vision modality of image generation models—where attackers can manipulate generation results by embedding text into input images. It systematically evaluates the ineffectiveness of existing defenses against such vision modality threats and proposes the VMT-IGMs dataset as an evaluation benchmark.

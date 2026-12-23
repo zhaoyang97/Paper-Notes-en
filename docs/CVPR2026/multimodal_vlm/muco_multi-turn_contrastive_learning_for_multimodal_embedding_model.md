@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36a6f1168a6baa76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/muco_multi-turn_contrastive_learning_for_multimodal_embedding_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/muco_multi-turn_contrastive_learning_for_multimodal_embedding_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuCo: Multi-turn Contrastive Learning for Multimodal Embedding Model
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.06393](https://arxiv.org/abs/2602.06393)  
 **Code**: [https://github.com/naver-ai/muco](https://github.com/naver-ai/muco)  
 **Area**: Information Retrieval  
-**Keywords**: Multimodal Embedding, Contrastive Learning, Multi-turn Dialogue, Retrieval, Multimodal Large Language Models
+**Keywords**: Multimodal Embedding, Contrastive Learning, Multi-turn Dialogue, Retrieval, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/muco_multi-turn_contrastive_learning_for_multimodal_embedding_model/](https://en.papernotes.org/CVPR2026/multimodal_vlm/muco_multi-turn_contrastive_learning_for_multimodal_embedding_model/)  
 
 ## TL;DR
 

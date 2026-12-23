@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e5bc3ebd52f80817
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foster Adaptivity and Balance in Learning with Noisy Labels
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.02778](https://arxiv.org/abs/2407.02778)  
 **Code**: [GitHub](https://github.com/NUST-Machine-Intelligence-Laboratory/SED)  
 **Area**: Others  
-**Keywords**: noisy labels, sample selection, sample re-weighting, class balance, self-adaptive
+**Keywords**: noisy labels, sample selection, sample re-weighting, class balance, self-adaptive  
+**Web**: [https://en.papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/](https://en.papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/)  
 
 ## TL;DR
 Proposes the SED method, which addresses the label noise problem through an adaptive and class-balanced sample selection and re-weighting mechanism. It achieves SOTA performance on both synthetic and real-world noisy datasets without requiring prior knowledge such as predefined thresholds.

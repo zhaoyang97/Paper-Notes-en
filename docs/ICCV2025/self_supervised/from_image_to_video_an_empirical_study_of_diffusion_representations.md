@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 322c9de673807b15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/from_image_to_video_an_empirical_study_of_diffusion_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/from_image_to_video_an_empirical_study_of_diffusion_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Image to Video: An Empirical Study of Diffusion Representations
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.07001](https://arxiv.org/abs/2502.07001)  
 **Code**: No public code  
 **Area**: Self-Supervised Learning  
-**Keywords**: Diffusion Models, Video Representation Learning, Image vs. Video Diffusion, Motion Understanding, WALT
+**Keywords**: Diffusion Models, Video Representation Learning, Image vs. Video Diffusion, Motion Understanding, WALT  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/from_image_to_video_an_empirical_study_of_diffusion_representations/](https://en.papernotes.org/ICCV2025/self_supervised/from_image_to_video_an_empirical_study_of_diffusion_representations/)  
 
 ## TL;DR
 

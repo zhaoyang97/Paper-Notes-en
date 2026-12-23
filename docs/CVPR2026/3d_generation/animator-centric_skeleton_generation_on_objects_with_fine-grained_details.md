@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c3f5b6236f11b7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/) for clean math rendering, diagrams, and cross-venue search.
+
 # Animator-Centric Skeleton Generation on Objects with Fine-Grained Details
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Animator-Centric_Skeleton_Generation_on_Objects_with_Fine-Grained_Details_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: Skeleton Generation, Auto-rigging, Autoregressive Modeling, Semantic Tokenization, Controllable Generation
+**Keywords**: Skeleton Generation, Auto-rigging, Autoregressive Modeling, Semantic Tokenization, Controllable Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/](https://en.papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/)  
 
 ## TL;DR
 Addressing the two major pain points of existing automatic skeleton generation (rigging)—inability to handle complex structures and lack of controllability—this work constructs a large-scale dataset of 82,633 rigged meshes and proposes two mechanisms: "semantic-aware tokenization" and "learnable density intervals." This enables an OPT-350M-based decoder-only autoregressive model to generate complete skeletons for fine-grained structures like dresses, long sleeves, and reins, while allowing animators to directly control bone density and complete auxiliary bones given the primary bones.

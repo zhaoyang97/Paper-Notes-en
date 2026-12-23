@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e56e938c6105f0c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/sparse_logit_sampling_accelerating_knowledge_distillation_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/sparse_logit_sampling_accelerating_knowledge_distillation_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Logit Sampling: Accelerating Knowledge Distillation in LLMs
 
 **Conference**: ACL 2025 (Oral)  
@@ -22,6 +25,7 @@ content_hash: e56e938c6105f0c2
 **Code**: [GitHub](https://github.com/SamsungLabs/RSKD)  
 **Area**: Model Compression  
 **Keywords**: Knowledge Distillation, Sparse logits, Importance Sampling, LLM Pre-training, Unbiased Estimation  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/sparse_logit_sampling_accelerating_knowledge_distillation_in_llms/](https://en.papernotes.org/ACL2025/model_compression/sparse_logit_sampling_accelerating_knowledge_distillation_in_llms/)  
 
 ## TL;DR
 

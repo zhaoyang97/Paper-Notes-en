@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 513e791fcd2eb78f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Diffusion Transformer for Conditional 4D fMRI Synthesis
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 513e791fcd2eb78f
 - **Code**: Not yet available
 - **Area**: 3D Vision
 - **Keywords**: Diffusion Models, Transformer, fMRI Generation, Conditional Generation, Brain Imaging
+- **Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/](https://en.papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/)
 
 ## TL;DR
 This paper proposes the first diffusion Transformer for voxel-level whole-brain 4D fMRI conditional generation, combining 3D VQ-GAN latent space compression, a CNN-Transformer hybrid backbone, and strong conditioning via AdaLN-Zero and cross-attention. The model achieves a task activation map correlation of 0.83, RSA of 0.98, and perfect condition specificity across seven cognitive tasks from the HCP dataset.

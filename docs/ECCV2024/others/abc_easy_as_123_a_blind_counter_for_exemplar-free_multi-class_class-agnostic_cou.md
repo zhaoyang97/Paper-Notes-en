@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 323fd337ef1f5144
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/) for clean math rendering, diagrams, and cross-venue search.
+
 # ABC Easy as 123: A Blind Counter for Exemplar-Free Multi-Class Class-Agnostic Counting
 
 **Conference**: ECCV 2024  
@@ -21,6 +24,7 @@ content_hash: 323fd337ef1f5144
 **Code**: [https://ABC123.active.vision](https://ABC123.active.vision)  
 **Area**: Object Counting / Class-Agnostic Counting  
 **Keywords**: class-agnostic counting, exemplar-free, multi-class, density map regression, Hungarian matching  
+**Web**: [https://en.papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/](https://en.papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/)  
 
 ## TL;DR
 Proposes ABC123, the first exemplar-free method capable of concurrently counting multiple classes of unknown objects in an image. By combining a ViT for multi-channel density map regression, Hungarian-matching-based training, and a SAM-based example discovery mechanism, this approach significantly outperforms exemplar-based methods on the self-created synthetic MCAC dataset while demonstrating strong generalization on the real-world FSC-147 dataset.

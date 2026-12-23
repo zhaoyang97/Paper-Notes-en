@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6436e2615b418312
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/open_source_planning_control_system_with_language_agents_for_autonomous_scientif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/open_source_planning_control_system_with_language_agents_for_autonomous_scientif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open Source Planning & Control System with Language Agents for Autonomous Scientific Discovery
 
 **Conference**: ICML 2025 (Workshop on Machine Learning for Astrophysics)  
 **arXiv**: [2507.07257](https://arxiv.org/abs/2507.07257)  
 **Code**: [https://github.com/CMBAgents/cmbagent](https://github.com/CMBAgents/cmbagent) (Open Source)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Scientific Discovery Automation, Planning & Control, Cosmology, LLM Agent, Autonomous Scientific Discovery
+**Keywords**: Multi-Agent Systems, Scientific Discovery Automation, Planning & Control, Cosmology, LLM Agent, Autonomous Scientific Discovery  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/open_source_planning_control_system_with_language_agents_for_autonomous_scientif/](https://en.papernotes.org/ICML2025/llm_agent/open_source_planning_control_system_with_language_agents_for_autonomous_scientif/)  
 
 ## TL;DR
 

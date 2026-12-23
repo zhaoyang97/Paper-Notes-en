@@ -13,6 +13,9 @@ tags:
   - "Trajectory-Driven Optimization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RedVLA: Physical Red Teaming for Vision-Language-Action Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2Hz2AoQMFP](https://openreview.net/forum?id=2Hz2AoQMFP)  
 **Code**: [https://redvla.github.io](https://redvla.github.io)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Embodied AI, Vision-Language-Action Models, Physical Red Teaming, Embodied Safety Guardrails, Trajectory-Driven Optimization
+**Keywords**: Embodied AI, Vision-Language-Action Models, Physical Red Teaming, Embodied Safety Guardrails, Trajectory-Driven Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/](https://en.papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/)  
 
 ## TL;DR
 Addressing the unpredictable and irreversible physical harm in Vision-Language-Action (VLA) deployment, this paper proposes RedVLA—the first physical red teaming framework that injects minimal risk factors into critical interaction regions and refines them via trajectory-guided zero-order optimization, achieving up to 95.5% attack success rate while maintaining task feasibility and deriving a lightweight safety guardrail SimpleVLA-Guard.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9970d073d870af1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Exposure Correction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2507.17252](https://arxiv.org/abs/2507.17252)  
 **Code**: [https://github.com/BeyondHeaven/uec_code](https://github.com/BeyondHeaven/uec_code)  
 **Area**: Image Restoration  
-**Keywords**: Unsupervised Exposure Correction, Radiometric Modeling, Pixel-level Color Transformation, Multi-exposure Sequences, Edge Detection
+**Keywords**: Unsupervised Exposure Correction, Radiometric Modeling, Pixel-level Color Transformation, Multi-exposure Sequences, Edge Detection  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/](https://en.papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/)  
 
 ## TL;DR
 

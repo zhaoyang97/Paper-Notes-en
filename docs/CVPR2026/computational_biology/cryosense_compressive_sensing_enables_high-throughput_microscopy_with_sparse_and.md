@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 911f2d5942a367c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # cryoSENSE: Compressive Sensing Enables High-throughput Microscopy with Sparse and Generative Priors on the Protein Cryo-EM Image Manifold
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.12931](https://arxiv.org/abs/2511.12931)  
 **Code**: [https://cryosense.github.io](https://cryosense.github.io)  
 **Area**: Medical Image Analysis / Cryo-EM  
-**Keywords**: Cryo-EM, Compressive Sensing, Diffusion Models, Sparse Priors, High-throughput Microscopy
+**Keywords**: Cryo-EM, Compressive Sensing, Diffusion Models, Sparse Priors, High-throughput Microscopy  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/](https://en.papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/)  
 
 ## TL;DR
 Ours proposes cryoSENSE, the first computational framework for compressive imaging in cryo-EM. It demonstrates that protein cryo-EM images can be reconstructed with high fidelity from undersampled measurements using both sparse priors (DCT/Wavelet/TV) and generative priors (Diffusion Models), achieving up to 2.5× throughput gain while maintaining 3D reconstruction resolution.

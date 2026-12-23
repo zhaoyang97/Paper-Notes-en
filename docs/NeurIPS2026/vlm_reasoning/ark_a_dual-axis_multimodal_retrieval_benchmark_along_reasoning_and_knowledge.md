@@ -15,6 +15,9 @@ tags:
 - Retrieval-Augmented Generation
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARK: A Dual-Axis Multimodal Retrieval Benchmark along Reasoning and Knowledge
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=3BQmlx6S58](https://openreview.net/forum?id=3BQmlx6S58)  
 **Code**: [https://huggingface.co/datasets/XLearning-SCU/ARK-Bench](https://huggingface.co/datasets/XLearning-SCU/ARK-Bench)  
 **Area**: VLM Reasoning  
-**Keywords**: Multimodal Retrieval, Dual-Axis Benchmark, Visual Reasoning, Hard Negatives, Retrieval-Augmented Generation
+**Keywords**: Multimodal Retrieval, Dual-Axis Benchmark, Visual Reasoning, Hard Negatives, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/)  
 
 ## TL;DR
 Presents ARK, the first multimodal retrieval benchmark that explicitly decouples knowledge domains from reasoning skills across 17 subtypes and 6 reasoning dimensions, revealing severe bottlenecks of current retrievers in fine-grained visual and spatial reasoning.

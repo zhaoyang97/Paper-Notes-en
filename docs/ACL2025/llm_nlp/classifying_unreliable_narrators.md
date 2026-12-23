@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 3a8084e726d3840f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/classifying_unreliable_narrators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/classifying_unreliable_narrators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Classifying Unreliable Narrators with Large Language Models
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/classifying_unreliable_narrators/](https://en.papernotes.org/ACL2025/llm_nlp/classifying_unreliable_narrators/)  
 
 | Metadata | Content |
 |------|------|

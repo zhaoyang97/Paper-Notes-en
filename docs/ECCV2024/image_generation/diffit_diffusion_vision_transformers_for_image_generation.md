@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1cbbfbb2d1b97481
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffiT: Diffusion Vision Transformers for Image Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.02139](https://arxiv.org/abs/2312.02139)  
 **Code**: [https://github.com/NVlabs/DiffiT](https://github.com/NVlabs/DiffiT)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Vision Transformer, Time-dependent Self-Attention, Diffusion Models, Image Generation, Parameter-Efficient
+**Keywords**: Vision Transformer, Time-dependent Self-Attention, Diffusion Models, Image Generation, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/](https://en.papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/)  
 
 ## TL;DR
 

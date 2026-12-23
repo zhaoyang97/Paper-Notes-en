@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5262ff4deab43ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/talk_judge_cooperate_gossip-driven_indirect_reciprocity_in_self-interested_llm_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/talk_judge_cooperate_gossip-driven_indirect_reciprocity_in_self-interested_llm_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Talk, Judge, Cooperate: Gossip-Driven Indirect Reciprocity in Self-Interested LLM Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07777](https://arxiv.org/abs/2602.07777)  
 **Code**: https://github.com/shuhui-zhu/ALIGN  
 **Area**: Multi-agent / LLM Agent / Cooperative Games  
-**Keywords**: Indirect reciprocity, Gossip protocol, Multi-agent cooperation, Reputation mechanism, Self-interested LLM
+**Keywords**: Indirect reciprocity, Gossip protocol, Multi-agent cooperation, Reputation mechanism, Self-interested LLM  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/talk_judge_cooperate_gossip-driven_indirect_reciprocity_in_self-interested_llm_a/](https://en.papernotes.org/ICML2026/llm_agent/talk_judge_cooperate_gossip-driven_indirect_reciprocity_in_self-interested_llm_a/)  
 
 ## TL;DR
 This paper proposes ALIGN, which enables a group of fully self-interested, decentralized LLM agents to evaluate each other via public "gossip" messages with five levels of sentiment. This allows them to form reputations and punish defection, thereby stably establishing indirect reciprocity in donation games, investment games, and e-commerce markets without central oversight. The study finds that reasoning-based LLMs are more capable than chat-based LLMs at following game-theoretic incentives—cooperating only when it is strategically optimal to do so.

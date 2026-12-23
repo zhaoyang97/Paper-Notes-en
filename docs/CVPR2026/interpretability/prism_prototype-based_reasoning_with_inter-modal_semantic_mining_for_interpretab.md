@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2f2569d9ef13db5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/prism_prototype-based_reasoning_with_inter-modal_semantic_mining_for_interpretab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/prism_prototype-based_reasoning_with_inter-modal_semantic_mining_for_interpretab/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Prototype-based Reasoning with Inter-modal Semantic Mining for Interpretable Image Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_PRISM_Prototype-based_Reasoning_with_Inter-modal_Semantic_Mining_for_Interpretable_Image_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Prototype Networks  
-**Keywords**: Prototype Networks, Interpretable Image Recognition, Information Bottleneck, CLIP, Cross-modal Alignment
+**Keywords**: Prototype Networks, Interpretable Image Recognition, Information Bottleneck, CLIP, Cross-modal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/prism_prototype-based_reasoning_with_inter-modal_semantic_mining_for_interpretab/](https://en.papernotes.org/CVPR2026/interpretability/prism_prototype-based_reasoning_with_inter-modal_semantic_mining_for_interpretab/)  
 
 ## TL;DR
 PRISM augments traditional vision-only prototype networks (ProtoPNet series) with linguistic supervision. It utilizes CLIP and the Information Bottleneck principle to generate "text-conditioned attribution maps" as soft labels, implicitly anchoring visual prototypes to semantically meaningful image regions. By incorporating an entropy-based spatial compactness constraint to ensure non-overlapping prototypes, PRISM improves both accuracy and prototype interpretability on fine-grained classification tasks like CUB and Stanford Dogs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 976e0d893f764ba5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlignFlow: Improving Flow-based Generative Models with Semi-Discrete Optimal Transport
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nTCF3QNsIN](https://openreview.net/forum?id=nTCF3QNsIN)  
 **Code**: https://github.com/konglk1203/AlignFlow  
 **Area**: Diffusion Models / Flow Generative Models  
-**Keywords**: Flow Generative Models, Optimal Transport, Semi-Discrete Optimal Transport, Noise-Data Alignment, Trajectory Straightening
+**Keywords**: Flow Generative Models, Optimal Transport, Semi-Discrete Optimal Transport, Noise-Data Alignment, Trajectory Straightening  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/](https://en.papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/)  
 
 ## TL;DR
 AlignFlow utilizes Semi-Discrete Optimal Transport (SDOT) to pre-calculate a deterministic "noise distribution $\rightarrow$ full dataset" alignment mapping before training. This serves as a plug-and-play coupling for various flow generative models, achieving straighter trajectories, faster convergence, and comprehensive FID reductions with less than 1% additional overhead.

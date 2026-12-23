@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79a08b2bce38fd19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/fairsteer_inference_time_debiasing_for_llms_with_dynamic_activation_steering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/fairsteer_inference_time_debiasing_for_llms_with_dynamic_activation_steering/) for clean math rendering, diagrams, and cross-venue search.
+
 # FairSteer: Inference Time Debiasing for LLMs with Dynamic Activation Steering
 
 **Conference**: ACL2025  
 **arXiv**: [2504.14492](https://arxiv.org/abs/2504.14492)  
 **Code**: [GitHub](https://github.com/LiYichen99/FairSteer)  
 **Area**: Social Computing  
-**Keywords**: debiasing, fairness, activation steering, linear representation, inference-time
+**Keywords**: debiasing, fairness, activation steering, linear representation, inference-time  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/fairsteer_inference_time_debiasing_for_llms_with_dynamic_activation_steering/](https://en.papernotes.org/ACL2025/social_computing/fairsteer_inference_time_debiasing_for_llms_with_dynamic_activation_steering/)  
 
 ## TL;DR
 

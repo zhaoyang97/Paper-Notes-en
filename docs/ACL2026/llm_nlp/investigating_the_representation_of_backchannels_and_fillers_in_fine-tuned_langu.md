@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cd95125c97ed096
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating the Representation of Backchannels and Fillers in Fine-tuned Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.20237](https://arxiv.org/abs/2509.20237)  
 **Code**: https://github.com/colalao/discourse_markers (Available)  
 **Area**: LLM (Other)  
-**Keywords**: backchannel, filler, fine-tuning, silhouette clustering, dialogue language models
+**Keywords**: backchannel, filler, fine-tuning, silhouette clustering, dialogue language models  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/](https://en.papernotes.org/ACL2026/llm_nlp/investigating_the_representation_of_backchannels_and_fillers_in_fine-tuned_langu/)  
 
 ## TL;DR
 This paper trains BERT, GPT-2, TurnGPT, LLaMA-3 8B, and Qwen-3 8B on English and Japanese spoken dialogue corpora using three fine-tuning tasks: MASK, NTP, and TTP. It utilizes t-SNE visualization and silhouette clustering to quantify the representation quality of "backchannels" (e.g., *uh-huh*) and "fillers" (e.g., *um*). The study finds that fine-tuning significantly distinguishes these "semantically bleached" functional words within the embedding space and enables models to naturally generate diverse backchannels/fillers during NLG, marking a quantifiable step toward "human-like conversational LMs."

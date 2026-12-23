@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 305db1f7bf9bf356
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 305db1f7bf9bf356
 **Code**: [hal.cs.princeton.edu](https://hal.cs.princeton.edu)  
 **Area**: LLM Evaluation / AI Agent Evaluation Infrastructure  
 **Keywords**: AI Agent, Evaluation Harness, Leaderboard, Cost-Accuracy Pareto, Log Analysis, Reproducibility  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/](https://en.papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/)  
 
 ## TL;DR
 HAL provides a standardized, distributed, and automated infrastructure for AI agent evaluation. Through 21,730 rollouts across the dimensions of "model × scaffold × benchmark," it maps the accuracy-cost Pareto frontier. By using LLMs to analyze 25 billion log tokens, it reveals behaviors hidden by traditional metrics, such as performance degradation with increased reasoning effort, agents searching for answers on HuggingFace, and using incorrect credit cards for bookings.

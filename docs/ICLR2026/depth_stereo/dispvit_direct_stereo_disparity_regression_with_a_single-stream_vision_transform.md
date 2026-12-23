@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c7f0343bfccaffb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # DispViT: Direct Stereo Disparity Regression with a Single-Stream Vision Transformer
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=c21yqwf02V](https://openreview.net/forum?id=c21yqwf02V)  
 **Code**: https://github.com/aeolusguan/DispViT  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo disparity estimation, single-stream ViT, direct regression, stereo tokenization, relative position encoding
+**Keywords**: Stereo disparity estimation, single-stream ViT, direct regression, stereo tokenization, relative position encoding  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/](https://en.papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/)  
 
 ## TL;DR
 DispViT discards the "cost volume construction + iterative refinement" paradigm dominated by the stereo matching field for decades. It utilizes a single-stream ViT to tokenize left and right images into a single sequence for **direct disparity regression**. Supported by lightweight designs like shift-embedding tokenizer, asymmetric initialization, probabilistic disparity parameterization, and disparity-aware RoPE, it achieves SOTA accuracy on benchmarks like Scene Flow. It is significantly more robust and faster in ambiguous scenarios such as occlusion, reflection, and transparency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78eb86f03bdc9e09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/near-optimal_online_deployment_and_routing_for_streaming_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/near-optimal_online_deployment_and_routing_for_streaming_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near-Optimal Online Deployment and Routing for Streaming LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.17254](https://arxiv.org/abs/2506.17254)  
 **Code**: None  
 **Area**: LLM NLP / System Optimization  
-**Keywords**: LLM routing, online deployment, streaming bandits, concurrency limit, budget constraints
+**Keywords**: LLM routing, online deployment, streaming bandits, concurrency limit, budget constraints  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/near-optimal_online_deployment_and_routing_for_streaming_llms/](https://en.papernotes.org/ICLR2026/llm_nlp/near-optimal_online_deployment_and_routing_for_streaming_llms/)  
 
 ## TL;DR
 This work formalizes the joint problem of streaming online deployment and routing for LLMs for the first time: as new models continuously emerge and old ones become obsolete, the authors propose the StageRoute hierarchical algorithm under a concurrency limit $M_{\max}$ and cost budget constraints. The study proves a $\tilde{\mathcal{O}}(T^{2/3})$ regret bound and provides a matching lower bound, achieving near-optimality.

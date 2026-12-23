@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ead3e06e5f20ea07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two-Stage Regularization-Based Structured Pruning for LLMs
 
 **Conference**: ACL2026  
 **arXiv**: [2505.18232](https://arxiv.org/abs/2505.18232)  
 **Code**: https://github.com/fmk345/TRSP  
 **Area**: Model Compression / Structured Pruning / LLM Efficiency  
-**Keywords**: Structured Pruning, Layer Pruning, Two-Stage Regularization, LLM Acceleration, Retraining-Free Compression
+**Keywords**: Structured Pruning, Layer Pruning, Two-Stage Regularization, LLM Acceleration, Retraining-Free Compression  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/](https://en.papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/)  
 
 ## TL;DR
 TRSP employs a first-stage regularization to learn the importance of each Transformer layer and a second-stage regularization to minimize the distance between the input and output of candidate layers. This facilitates the transfer of knowledge to retained layers, enabling layer-wise structured pruning and actual inference acceleration for LLMs without requiring retraining.

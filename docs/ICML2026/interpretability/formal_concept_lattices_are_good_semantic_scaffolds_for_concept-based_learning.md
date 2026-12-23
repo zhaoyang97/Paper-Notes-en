@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: ba25a12431c6173b
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # Formal Concept Lattices are Good Semantic Scaffolds for Concept-Based Learning
 
@@ -16,7 +20,8 @@ content_hash: ba25a12431c6173b
 **arXiv**: [2606.05471](https://arxiv.org/abs/2606.05471)  
 **Code**: To be confirmed  
 **Area**: To be confirmed  
-**Keywords**: To be added
+**Keywords**: To be added  
+**Web**: [https://en.papernotes.org/ICML2026/](https://en.papernotes.org/ICML2026/)  
 
 ## TL;DR
 To be added after in-depth reading.

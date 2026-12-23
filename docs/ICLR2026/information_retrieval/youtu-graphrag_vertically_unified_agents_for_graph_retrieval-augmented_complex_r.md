@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 049c432b173e2f51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Youtu-GraphRAG: Vertically Unified Agents for Graph Retrieval-Augmented Complex Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yCtgZ2G39E](https://openreview.net/forum?id=yCtgZ2G39E)  
 **Code**: https://github.com/TencentCloudADP/Youtu-GraphRAG  
 **Area**: Retrieval-Augmented Generation / GraphRAG / Agent  
-**Keywords**: GraphRAG, Graph Construction, Community Detection, Agent-based Retrieval, Knowledge Leaking
+**Keywords**: GraphRAG, Graph Construction, Community Detection, Agent-based Retrieval, Knowledge Leaking  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/](https://en.papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/)  
 
 ## TL;DR
 Youtu-GraphRAG utilizes a "graph schema" to vertically integrate traditionally isolated graph construction and retrieval. The construction end uses the schema to constrain extraction and perform automatic expansion; the indexing end builds a four-layer knowledge tree via "topology + semantic" dual-perception community detection; the retrieval end uses the same schema to decompose complex questions into atomic sub-queries with iterative reflection. It saves up to 33.60% tokens and improves accuracy by 16.62% across 6 benchmarks compared to SOTA.

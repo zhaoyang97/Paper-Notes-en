@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04f820deb953fcaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/) for clean math rendering, diagrams, and cross-venue search.
+
 # UMAMI: Unifying Masked Autoregressive Models and Deterministic Rendering for View Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.20107](https://arxiv.org/abs/2512.20107)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Masked Autoregressive, Diffusion Models, Deterministic Rendering, Hybrid Framework
+**Keywords**: Novel View Synthesis, Masked Autoregressive, Diffusion Models, Deterministic Rendering, Hybrid Framework  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/)  
 
 ## TL;DR
 This paper proposes UMAMI, a hybrid framework that unifies Masked Autoregressive Models (MAR) and deterministic rendering for sparse-view novel view synthesis. A bidirectional Transformer encodes multi-view image tokens and Plücker ray embeddings; two lightweight MLP heads handle visible regions (deterministic regression) and occluded regions (MAR diffusion generation) respectively. The rendering speed is an order of magnitude faster than fully generative baselines.

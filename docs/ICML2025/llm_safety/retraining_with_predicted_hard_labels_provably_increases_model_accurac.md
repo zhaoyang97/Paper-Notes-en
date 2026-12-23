@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: da9fe7936715be39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accurac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accurac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retraining with Predicted Hard Labels Provably Increases Model Accuracy
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: da9fe7936715be39
 **Code**: None  
 **Area**: Safety  
 **Keywords**: label noise, label differential privacy, retraining, noisy labels, self-training, theoretical analysis  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accurac/](https://en.papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accurac/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8afd949ce5b0a90b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPR: Unified Object-level Real-to-Sim Perception and Reconstruction from a Single Stereo Pair
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniPR_Unified_Object-level_Real-to-Sim_Perception_and_Reconstruction_from_a_Single_CVPR_2026_paper.html)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Stereo Vision, real-to-sim, End-to-end Reconstruction, Pose-Aware Shape Representation, Robotic Grasping
+**Keywords**: Stereo Vision, real-to-sim, End-to-end Reconstruction, Pose-Aware Shape Representation, Robotic Grasping  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/](https://en.papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/)  
 
 ## TL;DR
 UniPR uses a single stereo image pair and a single forward pass to simultaneously detect and reconstruct all objects in a scene with true physical scale. It eliminates scale ambiguity via stereo geometric constraints and abandons "per-category pre-defined canonical spaces" through Pose-Aware Shape Representation (PASR), achieving 100× faster scene reconstruction and approximately 3× higher shape proportion accuracy compared to image-to-3D models.

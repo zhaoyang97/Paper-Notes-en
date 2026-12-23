@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cae95942cd61152c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/policy-as-prompt_turning_ai_governance_rules_into_guardrails_for_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/policy-as-prompt_turning_ai_governance_rules_into_guardrails_for_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Policy-as-Prompt: Turning AI Governance Rules into Guardrails for AI Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23994](https://arxiv.org/abs/2509.23994)  
 **Code**: None  
 **Area**: Social Computing
-**Keywords**: AI governance, guardrail policy, prompt injection defense, least privilege principle, policy-as-code
+**Keywords**: AI governance, guardrail policy, prompt injection defense, least privilege principle, policy-as-code  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/policy-as-prompt_turning_ai_governance_rules_into_guardrails_for_ai_agents/](https://en.papernotes.org/NeurIPS2025/social_computing/policy-as-prompt_turning_ai_governance_rules_into_guardrails_for_ai_agents/)  
 
 ## TL;DR
 

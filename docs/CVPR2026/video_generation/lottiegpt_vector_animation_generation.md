@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 067d966963706578
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/lottiegpt_vector_animation_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/lottiegpt_vector_animation_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LottieGPT: Tokenizing Vector Animation for Autoregressive Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.11792](https://arxiv.org/abs/2604.11792)  
 **Code**: [https://lottiegpt.github.io/](https://lottiegpt.github.io/)  
 **Area**: Video Generation  
-**Keywords**: Vector Animation, Lottie, Autoregressive Generation, Tokenizer, Multimodal
+**Keywords**: Vector Animation, Lottie, Autoregressive Generation, Tokenizer, Multimodal  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/lottiegpt_vector_animation_generation/](https://en.papernotes.org/CVPR2026/video_generation/lottiegpt_vector_animation_generation/)  
 
 ## TL;DR
 

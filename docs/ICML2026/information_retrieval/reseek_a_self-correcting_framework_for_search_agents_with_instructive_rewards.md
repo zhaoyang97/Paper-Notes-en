@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 595089ca9de589cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReSeek: A Self-Correcting Framework for Search Agents with Instructive Rewards
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.00568](https://arxiv.org/abs/2510.00568)  
 **Code**: https://github.com/TencentBAC/ReSeek (Available)  
 **Area**: Information Retrieval / Search Agent / Reinforcement Learning  
-**Keywords**: Search Agent, Self-correction, JUDGE action, Process rewards, Data contamination evaluation
+**Keywords**: Search Agent, Self-correction, JUDGE action, Process rewards, Data contamination evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/](https://en.papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/)  
 
 ## TL;DR
 ReSeek adds a JUDGE action to RL-trained search agents and utilizes BGE-reranker to calculate "ideal judgments" as process rewards. This enables agents to "soft-mask" invalid information and re-query after each retrieval. It also proposes FictionalHot, an anti-contamination benchmark based on fictional entities, achieving an average EM of 0.377 on Qwen2.5-7B, outperforming ZeroSearch by +3.1.

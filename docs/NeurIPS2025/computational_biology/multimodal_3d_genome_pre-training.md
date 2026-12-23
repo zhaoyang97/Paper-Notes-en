@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87847d646fdc4eee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal 3D Genome Pre-training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.09060](https://arxiv.org/abs/2504.09060)  
 **Code**: [github.com/myang998/MIX-HIC](https://github.com/myang998/MIX-HIC)  
 **Area**: Medical Imaging
-**Keywords**: 3D genome, Hi-C, epigenomics, multimodal pre-training, foundation model
+**Keywords**: 3D genome, Hi-C, epigenomics, multimodal pre-training, foundation model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/](https://en.papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/)  
 
 ## TL;DR
 This paper proposes MIX-HIC — the first multimodal foundation model for 3D genomics — which integrates Hi-C contact maps and epigenomic signals via cross-modal interaction blocks and cross-modal mapping blocks. Pre-trained on over 1.27 million paired samples, MIX-HIC achieves state-of-the-art performance across three downstream tasks: Hi-C prediction, chromatin loop detection, and CAGE-seq expression prediction.

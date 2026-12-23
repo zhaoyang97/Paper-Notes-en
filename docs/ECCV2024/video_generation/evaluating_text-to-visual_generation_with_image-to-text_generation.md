@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 197cb182ab52a7e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Text-to-Visual Generation with Image-to-Text Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.01291](https://arxiv.org/abs/2404.01291)  
 **Code**: Yes (Open-source data, models, and code)  
 **Area**: Video Generation  
-**Keywords**: Text-to-Visual Generation Evaluation, VQAScore, Image-Text Alignment, Compositional Prompting, GenAI-Bench
+**Keywords**: Text-to-Visual Generation Evaluation, VQAScore, Image-Text Alignment, Compositional Prompting, GenAI-Bench  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/](https://en.papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/)  
 
 ## TL;DR
 

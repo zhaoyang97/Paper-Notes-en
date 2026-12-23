@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 7424ee78bc521315
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Black Box to Biomarker: Sparse Autoencoders for Interpreting Speech Models of Parkinson's Disease
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.16836](https://arxiv.org/abs/2507.16836)  
 **Code**: Not provided  
 **Area**: Medical Imaging
-**Keywords**: Sparse Autoencoders, Parkinson's Disease, Speech Detection, Mechanistic Interpretability, Whisper, Spectral Flux, Putamen
+**Keywords**: Sparse Autoencoders, Parkinson's Disease, Speech Detection, Mechanistic Interpretability, Whisper, Spectral Flux, Putamen  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/](https://en.papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/)  
 
 ## TL;DR
 

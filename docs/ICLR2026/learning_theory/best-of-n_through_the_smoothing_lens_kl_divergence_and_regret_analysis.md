@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: afae1a3f7feaaba5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Best-of-N through the Smoothing Lens: KL Divergence and Regret Analysis
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: afae1a3f7feaaba5
 **Code**: To be confirmed  
 **Area**: Learning Theory / LLM Alignment  
 **Keywords**: Best-of-N, Inference-time Alignment, KL Divergence, Regret Bound, Reward Overoptimization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/](https://en.papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/)  
 
 ## TL;DR
 This paper analyzes the commonly used Best-of-N (BoN) inference-time alignment through a "softened" framework, Soft Best-of-N (SBoN). It provides KL divergence upper bounds relative to the reference policy and upper/lower regret bounds relative to the optimal policy. The authors prove that when the proxy reward model quality is poor and overoptimization occurs, a finite inverse temperature $\beta$ makes the regret bound for SBoN tighter than that for BoN, thereby mitigating reward hacking.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: ffe90544aa460fdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/lm_graph_search_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/lm_graph_search_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models, Graph Searching, and Supervision Adulteration: When More Supervision is Less and How to Make More More
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: ffe90544aa460fdc
 **Code**: None  
 **Area**: LLM/NLP  
 **Keywords**: graph search, supervision adulteration, next-token prediction, subtask decomposition, shortcut learning, Clever Hans Cheat, planning capabilities  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/lm_graph_search_supervision/](https://en.papernotes.org/ACL2025/llm_nlp/lm_graph_search_supervision/)  
 
 ## TL;DR
 

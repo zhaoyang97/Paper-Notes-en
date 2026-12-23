@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5aae7d95192464f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/normalcrafter_learning_temporally_consistent_normals_from_video_diffusion_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/normalcrafter_learning_temporally_consistent_normals_from_video_diffusion_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # NormalCrafter: Learning Temporally Consistent Normals from Video Diffusion Priors
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.11427](https://arxiv.org/abs/2504.11427)  
 **Code**: [https://github.com/NormalCrafter](https://github.com/NormalCrafter)  
 **Area**: Surface Normal Estimation / Video Understanding
-**Keywords**: surface normal estimation, temporal consistency, video diffusion model, semantic feature regularization, SVD
+**Keywords**: surface normal estimation, temporal consistency, video diffusion model, semantic feature regularization, SVD  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/normalcrafter_learning_temporally_consistent_normals_from_video_diffusion_priors/](https://en.papernotes.org/ICCV2025/video_generation/normalcrafter_learning_temporally_consistent_normals_from_video_diffusion_priors/)  
 
 ## TL;DR
 

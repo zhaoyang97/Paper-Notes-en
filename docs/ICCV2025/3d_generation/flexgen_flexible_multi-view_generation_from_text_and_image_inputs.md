@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88bc48deafd9e00f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/flexgen_flexible_multi-view_generation_from_text_and_image_inputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/flexgen_flexible_multi-view_generation_from_text_and_image_inputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexGen: Flexible Multi-View Generation from Text and Image Inputs
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.10745](https://arxiv.org/abs/2410.10745)  
 **Code**: [https://xxu068.github.io/flexgen.github.io/](https://xxu068.github.io/flexgen.github.io/) (project page available)  
 **Area**: 3D Generation & Editing  
-**Keywords**: multi-view generation, 3D-aware text annotation, controllable generation, diffusion models, material editing
+**Keywords**: multi-view generation, 3D-aware text annotation, controllable generation, diffusion models, material editing  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/flexgen_flexible_multi-view_generation_from_text_and_image_inputs/](https://en.papernotes.org/ICCV2025/3d_generation/flexgen_flexible_multi-view_generation_from_text_and_image_inputs/)  
 
 ## TL;DR
 

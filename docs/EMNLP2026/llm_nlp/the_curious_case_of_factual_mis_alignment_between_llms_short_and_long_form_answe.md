@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: 3286e8cd17060410
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answe/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Curious Case of Factual (Mis)Alignment between LLMs’ Short- and Long-Form Answers
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.143/)  
 **Code**: [https://github.com/WorldHellow/SLAQ](https://github.com/WorldHellow/SLAQ)  
 **Area**: LLM (Other)  
-**Keywords**: factual consistency, long-form question answering, momentum effect, mechanistic interpretability, zero-ablation
+**Keywords**: factual consistency, long-form question answering, momentum effect, mechanistic interpretability, zero-ablation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answe/](https://en.papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answe/)  
 
 ## TL;DR
 This paper introduces the SLAQ benchmark to evaluate factual consistency in LLMs between isolated short questions and multi-fact long queries, discovering that high raw alignment is paradoxically driven by shared incorrect answers and compounding momentum dynamics, while mechanistic analysis demonstrates that attention head importance rank correlation reliably predicts answer alignment.

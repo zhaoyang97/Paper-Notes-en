@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3550c1054945c93d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/remote_sensing/neural_augmented_kalman_filters_for_road_network_assisted_gnss_positioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/remote_sensing/neural_augmented_kalman_filters_for_road_network_assisted_gnss_positioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Augmented Kalman Filters for Road Network Assisted GNSS Positioning
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.00654](https://arxiv.org/abs/2507.00654)  
 **Code**: To be confirmed  
 **Area**: Remote Sensing  
-**Keywords**: GNSS positioning, Kalman filter, road network, temporal graph neural network, urban localization
+**Keywords**: GNSS positioning, Kalman filter, road network, temporal graph neural network, urban localization  
+**Web**: [https://en.papernotes.org/ICML2025/remote_sensing/neural_augmented_kalman_filters_for_road_network_assisted_gnss_positioning/](https://en.papernotes.org/ICML2025/remote_sensing/neural_augmented_kalman_filters_for_road_network_assisted_gnss_positioning/)  
 
 ## TL;DR
 

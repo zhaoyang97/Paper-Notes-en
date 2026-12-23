@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2630a2313be62f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamAvatar: Streaming Diffusion Models for Real-Time Interactive Human Avatars
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.22065](https://arxiv.org/abs/2512.22065)  
 **Code**: [https://streamavatar.github.io](https://streamavatar.github.io)  
 **Area**: Image Generation  
-**Keywords**: Real-time digital human, streaming video generation, autoregressive distillation, talk-listen interaction, diffusion models
+**Keywords**: Real-time digital human, streaming video generation, autoregressive distillation, talk-listen interaction, diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/](https://en.papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/)  
 
 ## TL;DR
 A two-stage autoregressive adaptation framework (autoregressive distillation + adversarial refinement) is proposed to transform bidirectional human video diffusion models into real-time streaming generators. By utilizing Reference Sink, RAPR positional re-encoding, and a consistency-aware discriminator to ensure long-video stability, it achieves the first full-body real-time digital human supporting both talking and listening interactions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d1767c05c56e70b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes a Desired Graph for Relational Deep Learning?
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.08491](https://arxiv.org/abs/2606.08491)  
 **Code**: https://github.com/cy623/Structural_Optimizer_RDL.git  
 **Area**: Graph Learning / GNN / Relational Deep Learning  
-**Keywords**: Relational Deep Learning, Heterogeneous Graphs, Graph Structure Learning, Information Bottleneck, Structural Injection
+**Keywords**: Relational Deep Learning, Heterogeneous Graphs, Graph Structure Learning, Information Bottleneck, Structural Injection  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/](https://en.papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/)  
 
 ## TL;DR
 This paper points out that "mechanically converting database schemas into graphs" is not what GNNs desire, as such graphs systematically suffer from **information overload** and **semantic fragmentation**. The authors propose an end-to-end "Structural Optimizer" that uses learnable gating for **information filtering** and templated **structural injection** to recover task-related edges. Across 26 tasks in RELBench, this approach improves accuracy while frequently reducing inference overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dec962c290bedd17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/) for clean math rendering, diagrams, and cross-venue search.
+
 # HouseTour: A Virtual Real Estate A(I)gent
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.18054](https://arxiv.org/abs/2510.18054)  
 **Code**: [https://house-tour.github.io/](https://house-tour.github.io/)  
 **Area**: Video Generation  
-**Keywords**: Camera Trajectory Generation, Real Estate, Diffusion, VLM, 3D Gaussian Splatting
+**Keywords**: Camera Trajectory Generation, Real Estate, Diffusion, VLM, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/](https://en.papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/)  
 
 ## TL;DR
 HouseTour is proposed to jointly generate human-like 3D camera trajectories and real estate textual descriptions given a set of indoor images with known poses. The system employs a Residual Diffuser for diffusion-based trajectory planning and integrates spatial features into Qwen2-VL-3D to produce 3D-grounded text summaries.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 07f4d86628f95c32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/always_skip_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/always_skip_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Always Skip Attention
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.01996](https://arxiv.org/abs/2505.01996)  
 **Code**: Not yet publicly available  
 **Area**: Self-Supervised Learning / Vision Transformer / Theoretical Analysis
-**Keywords**: self-attention, skip connection, condition number, ill-conditioning, token graying, Vision Transformer
+**Keywords**: self-attention, skip connection, condition number, ill-conditioning, token graying, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/always_skip_attention/](https://en.papernotes.org/ICCV2025/self_supervised/always_skip_attention/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f6d32ac062d96811
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Rationale-Answer Alignment of LVLMs via Self-Rationale Calibration
 
 **Conference**: ICML2025  
@@ -23,6 +26,7 @@ content_hash: f6d32ac062d96811
 **Code**: Not publicly available  
 **Area**: Multimodal VLM  
 **Keywords**: Large Vision-Language Models, Rationale Alignment, Preference Optimization, Self-Calibration, Rationale Generation  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/](https://en.papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/)  
 
 ## TL;DR
 

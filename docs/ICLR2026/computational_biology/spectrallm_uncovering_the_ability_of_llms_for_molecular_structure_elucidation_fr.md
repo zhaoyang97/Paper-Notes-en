@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85754ecd231baf0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpectraLLM: Uncovering the Ability of LLMs for Molecular Structure Elucidation from Multi-Spectral Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J5XUzUW8o3](https://openreview.net/forum?id=J5XUzUW8o3)  
 **Code**: https://github.com/OPilgrim/SpectraLLM  
 **Area**: Computational Biology / AI for Science / LLM Reasoning  
-**Keywords**: Molecular Structure Elucidation, Multi-modal Spectra, Large Language Models, LoRA, SMILES Generation
+**Keywords**: Molecular Structure Elucidation, Multi-modal Spectra, Large Language Models, LoRA, SMILES Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/](https://en.papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/)  
 
 ## TL;DR
 SpectraLLM unifies heterogeneous spectral data (IR, Raman, UV-Vis, NMR, MS) into natural language prompts for a LoRA-finetuned Qwen3, enabling end-to-end autoregressive molecular SMILES generation. It significantly outperforms modality-specific baselines across four public benchmarks, demonstrating that predictive accuracy increases with the number of joint spectral inputs.

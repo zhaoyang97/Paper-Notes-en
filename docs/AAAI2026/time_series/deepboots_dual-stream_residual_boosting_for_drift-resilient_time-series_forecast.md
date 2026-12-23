@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0ee072138645f2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/deepboots_dual-stream_residual_boosting_for_drift-resilient_time-series_forecast/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/deepboots_dual-stream_residual_boosting_for_drift-resilient_time-series_forecast/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepBooTS: Dual-Stream Residual Boosting for Drift-Resilient Time-Series Forecasting
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06893](https://arxiv.org/abs/2511.06893)  
 **Code**: [https://github.com/Anoise/DeepBooTS](https://github.com/Anoise/DeepBooTS)  
 **Area**: Time Series Forecasting
-**Keywords**: time series forecasting, concept drift, ensemble learning, residual boosting, bias-variance decomposition
+**Keywords**: time series forecasting, concept drift, ensemble learning, residual boosting, bias-variance decomposition  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/deepboots_dual-stream_residual_boosting_for_drift-resilient_time-series_forecast/](https://en.papernotes.org/AAAI2026/time_series/deepboots_dual-stream_residual_boosting_for_drift-resilient_time-series_forecast/)  
 
 ## TL;DR
 This paper proposes DeepBooTS, which leverages bias-variance decomposition theory to demonstrate that weighted ensembling reduces variance and thereby mitigates concept drift. The method introduces a dual-stream residual-decreasing boosting architecture in which each block corrects the residual of the preceding block, achieving an average improvement of 15.8% across multiple datasets.

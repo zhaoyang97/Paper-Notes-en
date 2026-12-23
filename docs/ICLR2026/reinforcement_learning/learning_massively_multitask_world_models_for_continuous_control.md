@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3b6dc970318362db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_massively_multitask_world_models_for_continuous_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_massively_multitask_world_models_for_continuous_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Massively Multitask World Models for Continuous Control
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3b6dc970318362db
 **Code**: [https://www.nicklashansen.com/NewtWM](https://www.nicklashansen.com/NewtWM)  
 **Area**: reinforcement learning  
 **Keywords**: multi-task reinforcement learning, world models, online RL, TD-MPC2, continuous control, language-conditioned policy  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_massively_multitask_world_models_for_continuous_control/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_massively_multitask_world_models_for_continuous_control/)  
 
 ## TL;DR
 The authors propose MMBench (200 tasks across 10 domains), the first benchmark for "massively multi-task online RL," and Newt, a language-conditioned world model based on TD-MPC2. By following a foundation model paradigm of "pre-training with demonstrations followed by joint online interactive optimization across all tasks," they demonstrate that a single agent can indeed learn hundreds of continuous control tasks simultaneously using online RL.

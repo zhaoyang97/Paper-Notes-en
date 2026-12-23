@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 006b47773c67e4fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/anydoc_enhancing_document_generation_via_large-scale_htmlcss_data_synthesis_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/anydoc_enhancing_document_generation_via_large-scale_htmlcss_data_synthesis_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyDoc: Enhancing Document Generation via Large-Scale HTML/CSS Data Synthesis and Height-Aware Reinforcement Optimization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25118](https://arxiv.org/abs/2603.25118)  
 **Code**: None  
 **Area**: Reinforcement Learning / Document Generation  
-**Keywords**: Document Generation, HTML/CSS, Data Synthesis, Reinforcement Learning, Multimodal Large Language Models
+**Keywords**: Document Generation, HTML/CSS, Data Synthesis, Reinforcement Learning, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/anydoc_enhancing_document_generation_via_large-scale_htmlcss_data_synthesis_and_/](https://en.papernotes.org/CVPR2026/reinforcement_learning/anydoc_enhancing_document_generation_via_large-scale_htmlcss_data_synthesis_and_/)  
 
 ## TL;DR
 AnyDoc proposes a general document generation framework based on a unified HTML/CSS representation. Through an automated data synthesis pipeline, it constructs the DocHTML dataset containing 265K documents. By combining SFT and Height-Aware Reinforcement Learning (HARL) to fine-tune MLLMs, it outperforms baselines such as GPT-4o on intention-to-document, document derendering, and element-to-document tasks.

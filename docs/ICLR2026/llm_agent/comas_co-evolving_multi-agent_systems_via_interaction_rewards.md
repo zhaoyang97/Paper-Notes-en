@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e0ce72c543db63e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMAS: Co-Evolving Multi-Agent Systems via Interaction Rewards
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ihwAzktmWc](https://openreview.net/forum?id=ihwAzktmWc)  
 **Code**: https://github.com/xxyQwQ/CoMAS  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Self-Evolution, Interaction Rewards, LLM-as-a-judge, REINFORCE++
+**Keywords**: Multi-Agent Systems, Self-Evolution, Interaction Rewards, LLM-as-a-judge, REINFORCE++  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/](https://en.papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/)  
 
 ## TL;DR
 CoMAS enables multiple LLM agents to propose solutions, critique, and score each other within a forum-like discussion environment. These discussion dynamics are converted into intrinsic reward signals via LLM-as-a-judge, which are then used to update individual policies through RL, achieving decentralized and scalable collaborative self-evolution without relying on external verifiers or reward models.

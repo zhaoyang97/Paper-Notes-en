@@ -13,12 +13,16 @@ date: 2026-10-30
 content_hash: 9e154eb75032e9c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Agentic Evolution
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.13821](https://arxiv.org/abs/2605.13821)  
 **Area**: LLM Agent  
-**Keywords**: agentic evolution, meta-editing framework, process-level interactive environment, evaluation isolation, open-ended optimization
+**Keywords**: agentic evolution, meta-editing framework, process-level interactive environment, evaluation isolation, open-ended optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/](https://en.papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/)  
 
 ## TL;DR
 AEvo formulates agentic evolution as an interactive environment with accumulated context as state, utilizing an external protected harness where a meta-agent edits the underlying evolution mechanism or operating context to enable robust, long-horizon search.

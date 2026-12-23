@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e76465682e4f731
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompileAgent: Automated Real-World Repo-Level Compilation with Tool-Integrated LLM-based Agent System
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.04254](https://arxiv.org/abs/2505.04254)  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: Automated Compilation, LLM Agent, Repository-Level Compilation, Tool Integration, Multi-Agent Discussion
+**Keywords**: Automated Compilation, LLM Agent, Repository-Level Compilation, Tool Integration, Multi-Agent Discussion  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/](https://en.papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/)  
 
 ## TL;DR
 Proposes CompileAgent, the first LLM agent framework designed for repository-level code compilation. By integrating five specialized tools and a flow-based agent strategy, it improves the compilation success rate by up to 71% on CompileAgentBench (consisting of 100 real-world C/C++ projects), costing only $0.22 per project on average.

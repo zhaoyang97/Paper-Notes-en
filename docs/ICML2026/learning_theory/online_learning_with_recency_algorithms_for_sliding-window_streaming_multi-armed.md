@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: eb1d28b7cfb51c28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Learning with Recency: Algorithms for Sliding-window Streaming Multi-armed Bandits
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.08977](https://arxiv.org/abs/2606.08977)  
 **Code**: https://github.com/jhwjhw0123/sliding-window-streaming-MABs  
 **Area**: Learning Theory / Online Learning / Streaming Algorithms  
-**Keywords**: Multi-armed Bandits, Sliding Window, Streaming Algorithms, Memory-Regret Trade-off, Pure Exploration
+**Keywords**: Multi-armed Bandits, Sliding Window, Streaming Algorithms, Memory-Regret Trade-off, Pure Exploration  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/](https://en.papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/)  
 
 ## TL;DR
 This paper introduces the "recency effect" into streaming multi-armed bandits (MABs) by proposing a **sliding-window streaming MAB** model—where only the most recent $W$ arms are valid. It systematically characterizes the memory complexity bounds for pure exploration and regret minimization: exact identification of the optimal arm requires $\Omega(W)$ memory (essentially storing the entire window), while findig an $\varepsilon$-optimal arm requires only $O(1/\varepsilon)$ memory. Furthermore, regret minimization exhibits a sharp phase transition at $\Theta(W)$ memory.

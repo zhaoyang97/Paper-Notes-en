@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34d1af0147c66b47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # VULCA-Bench: A Multicultural Vision-Language Benchmark for Evaluating Cultural Understanding
 
 **Conference**: ACL2026  
 **arXiv**: [2601.07986](https://arxiv.org/abs/2601.07986)  
 **Code**: https://github.com/yha9806/VULCA-Bench  
 **Area**: Multimodal VLM  
-**Keywords**: Multicultural evaluation, Vision-Language Models, Art criticism, Cultural understanding, Cross-cultural fairness
+**Keywords**: Multicultural evaluation, Vision-Language Models, Art criticism, Cultural understanding, Cross-cultural fairness  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/](https://en.papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/)  
 
 ## TL;DR
 VULCA-Bench utilizes 8 cultural traditions, 7,410 image-bilingual expert critique pairs, and an L1-L5 five-layer cultural understanding framework to advance VLM evaluation from "seeing objects" to "understanding symbols, history, and aesthetic philosophy," revealing that existing models typically drop 31-40 percentage points on high-level cultural reasoning.

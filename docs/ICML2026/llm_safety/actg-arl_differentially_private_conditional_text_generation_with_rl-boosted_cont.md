@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2a1ca01c6e3243a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACTG-ARL: Differentially Private Conditional Text Generation with RL-Boosted Control
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.18232](https://arxiv.org/abs/2510.18232)  
 **Code**: https://github.com/actg-arl/ACTG-ARL  
 **Area**: Safety  
-**Keywords**: Private Synthetic Data, Conditional Text Generation, Attribute Control, Instruction Following, Reward Hacking
+**Keywords**: Private Synthetic Data, Conditional Text Generation, Attribute Control, Instruction Following, Reward Hacking  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/](https://en.papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/)  
 
 ## TL;DR
 This paper proposes ACTG, a hierarchical framework that decomposes private text generation into two sub-tasks: feature learning and conditional text generation. It further introduces Anchored RL, which enhances the instruction-following capabilities of the conditional generator through a hybrid reinforcement learning objective and SFT anchors based on best-of-N sampling, achieving a 20% improvement in MAUVE on biomedical data compared to prior work while maintaining text fidelity.

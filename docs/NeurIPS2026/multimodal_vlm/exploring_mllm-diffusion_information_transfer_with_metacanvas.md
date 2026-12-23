@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: ccb6a34d030efe75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring MLLM-Diffusion Information Transfer with MetaCanvas
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: ccb6a34d030efe75
 **Code**: [https://metacanvas.github.io](https://metacanvas.github.io)  
 **Area**: Multimodal VLM  
 **Keywords**: MLLM-Diffusion Bridge, Latent Space Planning, Implicit Visual Sketches, Learnable Canvas Tokens, Video Generation & Editing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/exploring_mllm-diffusion_information_transfer_with_metacanvas/)  
 
 ## TL;DR
 MetaCanvas introduces learnable multidimensional canvas tokens appended to MLLM inputs, enabling multimodal LLMs to draft spatial and spatiotemporal visual plans directly in latent space and inject them patch-wise into diffusion noisy latents via a lightweight two-block connector, substantially improving structured visual control and editing accuracy across images and videos.

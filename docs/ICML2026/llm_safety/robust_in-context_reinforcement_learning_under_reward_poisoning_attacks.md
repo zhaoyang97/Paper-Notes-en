@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 681f951f186129bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust In-Context Reinforcement Learning Under Reward Poisoning Attacks
 
 **Conference**: ICML2026  
 **arXiv**: [2506.06891](https://arxiv.org/abs/2506.06891)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: In-Context Reinforcement Learning (ICRL), Reward Poisoning, Adversarial Training, Decision-Pretrained Transformer (DPT), Meta-RL
+**Keywords**: In-Context Reinforcement Learning (ICRL), Reward Poisoning, Adversarial Training, Decision-Pretrained Transformer (DPT), Meta-RL  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/](https://en.papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/)  
 
 ## TL;DR
 This paper is the first to formalize "test-time reward poisoning" as a new attack surface for In-Context Reinforcement Learning (ICRL). It proposes an adversarial training framework, AT-DPT, which employs a population of attackers to continuously poison rewards during training, enabling the Decision-Pretrained Transformer (DPT) to learn an "in-context learning algorithm" that is inherently robust to contaminated context.

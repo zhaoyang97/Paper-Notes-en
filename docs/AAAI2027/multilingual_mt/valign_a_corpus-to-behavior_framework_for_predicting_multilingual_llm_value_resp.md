@@ -12,6 +12,9 @@ tags:
 content_hash: ad7538cc6954b38a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multilingual_mt/valign_a_corpus-to-behavior_framework_for_predicting_multilingual_llm_value_resp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multilingual_mt/valign_a_corpus-to-behavior_framework_for_predicting_multilingual_llm_value_resp/) for clean math rendering, diagrams, and cross-venue search.
+
 # VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: ad7538cc6954b38a
 **Code**: [https://github.com/KongLongGeFDU/VALIGN](https://github.com/KongLongGeFDU/VALIGN)  
 **Area**: Multilingual & Machine Translation  
 **Keywords**: multilingual large language models, corpus stance, value judgments, reservoir sampling, behavioral prediction  
+**Web**: [https://en.papernotes.org/AAAI2027/multilingual_mt/valign_a_corpus-to-behavior_framework_for_predicting_multilingual_llm_value_resp/](https://en.papernotes.org/AAAI2027/multilingual_mt/valign_a_corpus-to-behavior_framework_for_predicting_multilingual_llm_value_resp/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4c7c65621b63c83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sql-of-thought_multi-agentic_text-to-sql_with_guided_error_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sql-of-thought_multi-agentic_text-to-sql_with_guided_error_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SQL-of-Thought: Multi-agentic Text-to-SQL with Guided Error Correction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.00581](https://arxiv.org/abs/2509.00581)  
 **Code**: None  
 **Area**: LLM Reasoning / NLP
-**Keywords**: text-to-SQL, multi-agent, error taxonomy, chain-of-thought, Spider benchmark
+**Keywords**: text-to-SQL, multi-agent, error taxonomy, chain-of-thought, Spider benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/sql-of-thought_multi-agentic_text-to-sql_with_guided_error_correction/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sql-of-thought_multi-agentic_text-to-sql_with_guided_error_correction/)  
 
 ## TL;DR
 This paper proposes SQL-of-Thought, a multi-agent Text-to-SQL framework that decomposes the task into schema linking → subproblem identification → CoT query plan generation → SQL generation → guided correction loop based on a 31-category error taxonomy. Using Claude 3 Opus on the Spider benchmark, it achieves 91.59% execution accuracy, outperforming the previous best Chase SQL (87.6%) by nearly 4 percentage points.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 38ce823f3da96972
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/improving_set_function_approximation_with_quasi-arithmetic_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/improving_set_function_approximation_with_quasi-arithmetic_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Set Function Approximation with Quasi-Arithmetic Neural Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.04941](https://arxiv.org/abs/2602.04941)  
 **Code**: None  
 **Area**: Deep Learning Theory/Set Functions  
-**Keywords**: Set Functions, Kolmogorov Mean, Invertible Networks, Learnable Pooling, Permutation Invariance
+**Keywords**: Set Functions, Kolmogorov Mean, Invertible Networks, Learnable Pooling, Permutation Invariance  
+**Web**: [https://en.papernotes.org/ICLR2026/others/improving_set_function_approximation_with_quasi-arithmetic_neural_networks/](https://en.papernotes.org/ICLR2026/others/improving_set_function_approximation_with_quasi-arithmetic_neural_networks/)  
 
 ## TL;DR
 The authors propose QUANN (Quasi-Arithmetic Neural Networks), which utilizes invertible neural networks to implement learnable Kolmogorov means as pooling operations. This represents the first machine learning realization of generalized central tendency measures. QUANN serves as a universal approximator for mean-decomposable set functions, and its learned embeddings exhibit significantly stronger transferability across tasks.

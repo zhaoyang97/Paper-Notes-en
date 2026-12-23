@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42e594ec71115d2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # LagerNVS: Latent Geometry for Fully Neural Real-time Novel View Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Szymanowicz_LagerNVS_Latent_Geometry_for_Fully_Neural_Real-time_Novel_View_Synthesis_CVPR_2026_paper.html)  
 **Code**: https://szymanowiczs.github.io/lagernvs (project page, including code/models)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, feed-forward rendering, implicit geometry, VGGT, real-time rendering
+**Keywords**: Novel View Synthesis, feed-forward rendering, implicit geometry, VGGT, real-time rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/](https://en.papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/)  
 
 ## TL;DR
 LagerNVS avoids explicit 3D reconstruction and instead uses a pre-trained network for 3D reconstruction (VGGT) as an encoder to extract "3D-aware" latent features, coupled with a lightweight decoder for end-to-end fine-tuning to perform novel view synthesis directly using neural networks. It achieves a 31.4 PSNR on RealEstate10k (an improvement of +1.7dB over the previous SOTA LVSM) and runs in real-time (30FPS+) on a single H100 GPU at $512\times512$ resolution. It is applicable regardless of whether camera poses are provided and can be integrated with a diffusion decoder for generative extrapolation.

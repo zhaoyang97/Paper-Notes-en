@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bc4abc4e4a3110c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/variational_regularized_unbalanced_optimal_transport_single_network_least_action/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/variational_regularized_unbalanced_optimal_transport_single_network_least_action/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Regularized Unbalanced Optimal Transport: Single Network, Least Action
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11823](https://arxiv.org/abs/2505.11823)  
 **Code**: [GitHub](https://github.com/ZerooVector/VarRUOT)  
 **Area**: Other
-**Keywords**: Regularized unbalanced optimal transport, variational methods, least action principle, single scalar field, single-cell trajectory inference
+**Keywords**: Regularized unbalanced optimal transport, variational methods, least action principle, single scalar field, single-cell trajectory inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/variational_regularized_unbalanced_optimal_transport_single_network_least_action/](https://en.papernotes.org/NeurIPS2025/computational_biology/variational_regularized_unbalanced_optimal_transport_single_network_least_action/)  
 
 ## TL;DR
 

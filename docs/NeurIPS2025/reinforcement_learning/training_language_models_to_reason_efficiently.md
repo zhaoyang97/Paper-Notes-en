@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6049649e5f785a7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Language Models to Reason Efficiently
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.04463](https://arxiv.org/abs/2502.04463)  
 **Code**: [github.com/Zanette-Labs/efficient-reasoning](https://github.com/Zanette-Labs/efficient-reasoning)  
 **Area**: Reinforcement Learning
-**Keywords**: Efficient Reasoning, CoT Compression, Length Penalty, Reinforcement Learning, Test-Time Compute
+**Keywords**: Efficient Reasoning, CoT Compression, Length Penalty, Reinforcement Learning, Test-Time Compute  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/)  
 
 ## TL;DR
 By incorporating a length penalty term into the RL reward—multiplying the correctness reward by $(1 - \alpha \cdot \sigma(\text{norm\_len}))$—and using a single hyperparameter $\alpha$ to control the token–accuracy trade-off curve, this work achieves a 50% reduction in token usage with less than 5% accuracy degradation on 7B reasoning models after only 100 RL training steps.

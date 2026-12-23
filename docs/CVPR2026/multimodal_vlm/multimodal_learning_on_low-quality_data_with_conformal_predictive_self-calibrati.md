@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 137389bf3ffb5331
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_learning_on_low-quality_data_with_conformal_predictive_self-calibrati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_learning_on_low-quality_data_with_conformal_predictive_self-calibrati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Learning on Low-Quality Data with Conformal Predictive Self-Calibration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.03820](https://arxiv.org/abs/2605.03820)  
 **Code**: https://github.com/XunCHN/CPSC (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Learning, Conformal Prediction, Modality Imbalance, Noise Robustness, Self-calibrated Training
+**Keywords**: Multimodal Learning, Conformal Prediction, Modality Imbalance, Noise Robustness, Self-calibrated Training  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_learning_on_low-quality_data_with_conformal_predictive_self-calibrati/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_learning_on_low-quality_data_with_conformal_predictive_self-calibrati/)  
 
 ## TL;DR
 This paper proposes CPSC (Conformal Predictive Self-Calibration), which attributes the seemingly independent "low-quality data" issues of modality imbalance and noise pollution to a single root cause—predictive uncertainty regarding the reliability of modalities or samples. It utilizes Conformal Prediction (CP) to generate real-time reliability scores during training, performing self-calibration at both the **feature level** (recomposing reliable feature components) and the **gradient level** (reweighting gradients by sample reliability), achieving new SOTA results across 6 datasets under imbalance and noise settings.

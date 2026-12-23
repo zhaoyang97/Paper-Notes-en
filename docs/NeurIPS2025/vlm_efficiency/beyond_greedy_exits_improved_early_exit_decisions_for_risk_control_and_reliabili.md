@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6c7db6f5077c90c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Greedy Exits: Improved Early Exit Decisions for Risk Control and Reliability
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23666](https://arxiv.org/abs/2509.23666)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM
-**Keywords**: Early exit mechanism, risk control, multi-armed bandit, reliability function, adaptive thresholding
+**Keywords**: Early exit mechanism, risk control, multi-armed bandit, reliability function, adaptive thresholding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/)  
 
 ## TL;DR
 UAT (Unsupervised Adaptive Thresholding) designs a reliability function for early-exit DNNs to assess the quality of intermediate layer outputs, and employs a multi-armed bandit (MAB) algorithm to dynamically learn optimal exit thresholds at inference time, achieving 1.7–2.1× speedup with less than 2% performance degradation while remaining robust to distribution shift.

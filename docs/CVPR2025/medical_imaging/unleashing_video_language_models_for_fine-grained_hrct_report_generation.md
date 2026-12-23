@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8f2410cf5d25070e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/unleashing_video_language_models_for_fine-grained_hrct_report_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/unleashing_video_language_models_for_fine-grained_hrct_report_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Video Language Models for Fine-grained HRCT Report Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12469](https://arxiv.org/abs/2603.12469)  
 **Code**: [GitHub](https://anonymous.4open.science/r/hrct-report-generation-video-vlm-728C/)  
 **Area**: Medical Imaging  
-**Keywords**: HRCT report generation, video language models, Chain-of-Thought, DPO, abnormality detection, 3D medical imaging
+**Keywords**: HRCT report generation, video language models, Chain-of-Thought, DPO, abnormality detection, 3D medical imaging  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/unleashing_video_language_models_for_fine-grained_hrct_report_generation/](https://en.papernotes.org/CVPR2025/medical_imaging/unleashing_video_language_models_for_fine-grained_hrct_report_generation/)  
 
 ## TL;DR
 

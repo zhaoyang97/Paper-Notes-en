@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55c44c9c6508d3f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARTA Alignment: Collectively Aligning Multiple Language Models through Combat
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04721](https://arxiv.org/abs/2506.04721)  
 **Code**: [https://github.com/yurujiang2003/sparta](https://github.com/yurujiang2003/sparta)  
 **Area**: LLM Efficiency
-**Keywords**: Collective Alignment, Multi-Model Combat, Reputation System, DPO, Self-Alignment
+**Keywords**: Collective Alignment, Multi-Model Combat, Reputation System, DPO, Self-Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/)  
 
 ## TL;DR
 Multiple LLMs form a "Spartan tribe" to engage in mutual competition and peer evaluation. Preference pairs are generated via reputation-weighted judgment aggregation, and all models are iteratively trained with DPO. The approach surpasses self-alignment baselines such as Self-Rewarding on 10 out of 12 tasks, with an average improvement of 7%.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 59825d676aa42583
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ray-Distance Volume Rendering for Neural Scene Reconstruction
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 59825d676aa42583
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Indoor Scene Reconstruction, Neural Implicit Surfaces, SRDF, Volume Rendering, Visibility Prediction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/](https://en.papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/)  
 
 ## TL;DR
 

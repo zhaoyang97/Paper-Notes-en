@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3c4729930cf302b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolVQA: A Dataset for Multi-step Reasoning VQA with External Tools
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.03284](https://arxiv.org/abs/2508.03284)  
 **Code**: [GitHub](https://github.com/Fugtemypt123/ToolVQA-release)  
 **Area**: Multimodal VLM
-**Keywords**: Visual Question Answering, Tool Use, Multi-step Reasoning, Dataset, Large Models, Tool Agent
+**Keywords**: Visual Question Answering, Tool Use, Multi-step Reasoning, Dataset, Large Models, Tool Agent  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/](https://en.papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/)  
 
 ## TL;DR
 

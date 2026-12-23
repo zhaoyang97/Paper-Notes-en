@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ecab1b79fb92478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information-Bottleneck Driven Binary Neural Network for Change Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.03504](https://arxiv.org/abs/2507.03504)  
 **Code**: N/A  
 **Area**: Remote Sensing / Change Detection
-**Keywords**: Binary Neural Network, Information Bottleneck, Change Detection, Model Compression, Auxiliary Objective
+**Keywords**: Binary Neural Network, Information Bottleneck, Change Detection, Model Compression, Auxiliary Objective  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/](https://en.papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/)  
 
 ## TL;DR
 

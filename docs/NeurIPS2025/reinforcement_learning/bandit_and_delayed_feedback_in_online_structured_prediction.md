@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11219a8b1cd2c94e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/bandit_and_delayed_feedback_in_online_structured_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/bandit_and_delayed_feedback_in_online_structured_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bandit and Delayed Feedback in Online Structured Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.18709](https://arxiv.org/abs/2502.18709)  
 **Code**: None  
 **Area**: Online Learning / Structured Prediction
-**Keywords**: Online Structured Prediction, Bandit Feedback, Delayed Feedback, Surrogate Regret, Fenchel-Young Loss
+**Keywords**: Online Structured Prediction, Bandit Feedback, Delayed Feedback, Surrogate Regret, Fenchel-Young Loss  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/bandit_and_delayed_feedback_in_online_structured_prediction/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/bandit_and_delayed_feedback_in_online_structured_prediction/)  
 
 ## TL;DR
 

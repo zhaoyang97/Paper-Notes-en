@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95f6854eb766d554
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vision_function_layer_in_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vision_function_layer_in_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision Function Layer in Multimodal LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.24791](https://arxiv.org/abs/2509.24791)  
 **Code**: [GitHub](https://github.com/ChengShiest/Vision-Function-Layer)  
 **Area**: Multimodal Large Language Models / Interpretability
-**Keywords**: MLLM Internal Mechanism, Vision Function Layer, Token Swapping, LoRA, Data Selection
+**Keywords**: MLLM Internal Mechanism, Vision Function Layer, Token Swapping, LoRA, Data Selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vision_function_layer_in_multimodal_llms/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vision_function_layer_in_multimodal_llms/)  
 
 ## TL;DR
 

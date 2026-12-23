@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: b374a20e83ae5ff1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hubble: A Model Suite to Advance the Study of LLM Memorization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZfdnZhOP0k](https://openreview.net/forum?id=ZfdnZhOP0k)  
 **Code**: [https://allegro-lab.github.io/hubble/](https://allegro-lab.github.io/hubble/)  
 **Area**: LLM Safety / Privacy & Memorization  
-**Keywords**: LLM Memorization, Open-source Model Suite, Copyright, Privacy, Test Set Contamination, Membership Inference, Machine Unlearning
+**Keywords**: LLM Memorization, Open-source Model Suite, Copyright, Privacy, Test Set Contamination, Membership Inference, Machine Unlearning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/](https://en.papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/)  
 
 ## TL;DR
 HUBBLE is a suite of fully open-source LLMs (1B/8B, 100B/500B tokens) that bridges controlled causal experiments and commercial-scale modeling. By **controlled insertion** of "sensitive perturbation texts" (copyrighted passages, biographies, test sets) into the pre-training corpus with randomized repetition counts, it systematically quantifies memorization risks and provides best practices for mitigation.

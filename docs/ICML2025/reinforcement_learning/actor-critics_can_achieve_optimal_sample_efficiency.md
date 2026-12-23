@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ac035d643e09e80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Actor-Critics Can Achieve Optimal Sample Efficiency
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.03710](https://arxiv.org/abs/2505.03710)  
 **Code**: None  
 **Area**: Reinforcement Learning Theory  
-**Keywords**: Actor-Critic, Sample Complexity, Bellman Eluder Dimension, Hybrid RL, General Function Approximation
+**Keywords**: Actor-Critic, Sample Complexity, Bellman Eluder Dimension, Hybrid RL, General Function Approximation  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/](https://en.papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/)  
 
 ## TL;DR
 

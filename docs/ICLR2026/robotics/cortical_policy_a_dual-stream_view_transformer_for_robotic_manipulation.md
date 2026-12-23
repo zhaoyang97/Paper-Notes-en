@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5119a31e364ab702
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cortical Policy: A Dual-Stream View Transformer for Robotic Manipulation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eWe8zqGvs5](https://openreview.net/forum?id=eWe8zqGvs5)  
 **Code**: To be confirmed (anonymous source code in supplementary materials)  
 **Area**: Robotics / Embodied Manipulation  
-**Keywords**: View Transformer, Dual-Stream Architecture, Imitation Learning, Cross-View Geometric Consistency, Egocentric Gaze Estimation
+**Keywords**: View Transformer, Dual-Stream Architecture, Imitation Learning, Cross-View Geometric Consistency, Egocentric Gaze Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/](https://en.papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/)  
 
 ## TL;DR
 Inspired by the division of labor in the human visual cortex—where the "ventral stream" perceives static scenes and the "dorsal stream" observes dynamic motion—this paper proposes Cortical Policy. It features a dual-stream View Transformer consisting of a static stream (using VGGT to supervise cross-view geometric consistency for 3D spatial reasoning) and a dynamic stream (using a pre-trained gaze estimation model to predict end-effector positions from an egocentric dynamic perspective). Cortical Policy significantly outperforms SOTA models like RVT-2 on RLBench, COLOSSEUM, and real-world tasks (RLBench success rate 81.0% vs. 77.5%, COLOSSEUM +9.4%, and 80% success under dynamic disturbances on real robots vs. 0% for static methods).

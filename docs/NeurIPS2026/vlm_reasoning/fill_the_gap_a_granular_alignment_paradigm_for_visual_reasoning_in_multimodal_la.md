@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: e73208ec89708a4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/fill_the_gap_a_granular_alignment_paradigm_for_visual_reasoning_in_multimodal_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/fill_the_gap_a_granular_alignment_paradigm_for_visual_reasoning_in_multimodal_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fill the GAP: A Granular Alignment Paradigm for Visual Reasoning in Multimodal Large Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.12374](https://arxiv.org/abs/2605.12374)  
 **OpenReview**: [https://openreview.net/forum?id=sITfxatJtF](https://openreview.net/forum?id=sITfxatJtF)  
 **Area**: VLM Reasoning  
-**Keywords**: multimodal large language models, visual latent reasoning, feature-space alignment, PCA projection, difficulty-aware supervision
+**Keywords**: multimodal large language models, visual latent reasoning, feature-space alignment, PCA projection, difficulty-aware supervision  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/fill_the_gap_a_granular_alignment_paradigm_for_visual_reasoning_in_multimodal_la/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/fill_the_gap_a_granular_alignment_paradigm_for_visual_reasoning_in_multimodal_la/)  
 
 ## TL;DR
 Addressing the severe norm mismatch and subspace shift between decoder hidden states and input vision embeddings in pre-norm MLLMs, GAP introduces a granular alignment paradigm spanning a PCA-aligned latent head, auxiliary visual context supervision, and difficulty-aware assignment, delivering robust perception and multi-hop visual reasoning gains without external tools.

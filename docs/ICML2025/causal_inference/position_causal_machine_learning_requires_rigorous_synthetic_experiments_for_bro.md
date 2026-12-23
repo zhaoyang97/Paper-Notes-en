@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1a4edb0bc4af93b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/position_causal_machine_learning_requires_rigorous_synthetic_experiments_for_bro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/position_causal_machine_learning_requires_rigorous_synthetic_experiments_for_bro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Causal Machine Learning Requires Rigorous Synthetic Experiments for Broader Adoption
 
 **Conference**: ICML2025  
 **arXiv**: [2508.08883](https://arxiv.org/abs/2508.08883)  
 **Code**: [GitHub](https://github.com/panispani/causalml-needs-synth-eval)  
 **Area**: Causal Inference  
-**Keywords**: Causal Inference, Synthetic Data, Experimental Evaluation, Benchmark Bias, Position Paper
+**Keywords**: Causal Inference, Synthetic Data, Experimental Evaluation, Benchmark Bias, Position Paper  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/position_causal_machine_learning_requires_rigorous_synthetic_experiments_for_bro/](https://en.papernotes.org/ICML2025/causal_inference/position_causal_machine_learning_requires_rigorous_synthetic_experiments_for_bro/)  
 
 ## TL;DR
 

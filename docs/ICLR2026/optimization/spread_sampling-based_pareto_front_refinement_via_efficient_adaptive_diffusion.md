@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d04ef47247d83717
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPREAD: Efficient Sampling-based Adaptive Diffusion Pareto Frontier Refinement
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4731mIqv89](https://openreview.net/forum?id=4731mIqv89)  
 **Code**: https://github.com/safe-autonomous-systems/moo-spread  
 **Area**: Multi-Objective Optimization / Diffusion Models / Pareto Frontier  
-**Keywords**: Multi-objective optimization, conditional diffusion models, multi-gradient descent, Pareto frontier, diversity
+**Keywords**: Multi-objective optimization, conditional diffusion models, multi-gradient descent, Pareto frontier, diversity  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/](https://en.papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/)  
 
 ## TL;DR
 SPREAD treats the conditional DDPM as a multi-objective optimization (MOO) solver: it first trains a Diffusion Transformer conditioned on "objective values," then injects a guidance term consisting of a "multi-gradient descent direction + Gaussian RBF repulsion" into each reverse diffusion step. This enables a batch of candidate points to converge rapidly to the Pareto optimality while spreading uniformly to cover the entire Pareto frontier, matching or exceeding specialized SOTA methods in online, offline, and Bayesian settings.

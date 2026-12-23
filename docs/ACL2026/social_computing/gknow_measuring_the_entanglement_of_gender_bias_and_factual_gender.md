@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 491861881a000bbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/) for clean math rendering, diagrams, and cross-venue search.
+
 # GKnow: Measuring the Entanglement of Gender Bias and Factual Gender
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.12299](https://arxiv.org/abs/2605.12299)  
 **Code**: https://github.com/leonorv/gknow  
 **Area**: Fairness / Gender Bias / Mechanistic Interpretability  
-**Keywords**: Gender Bias, Factual Gender, Circuit Analysis, Neuron Ablation, EAP-IG
+**Keywords**: Gender Bias, Factual Gender, Circuit Analysis, Neuron Ablation, EAP-IG  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/](https://en.papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/)  
 
 ## TL;DR
 This paper introduces the **GKnow** benchmark and a suite of circuit-neuron dual-level mechanistic analyses. It demonstrates that "stereotypical gender" and "factual gender" in LLMs exhibit significantly overlapping IoU and high cross-task faithfulness at the circuit level, while sharing the same high-IG neurons at the neuron level. Consequently, simple "ablation of bias neurons" simultaneously weakens factual gender capabilities. While this appears as "successful debiasing" on bias-only benchmarks, it warns that such debiasing is unreliable.

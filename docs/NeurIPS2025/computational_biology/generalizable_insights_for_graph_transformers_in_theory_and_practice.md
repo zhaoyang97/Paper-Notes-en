@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4a67a870b3639d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Insights for Graph Transformers in Theory and Practice
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.08028](https://arxiv.org/abs/2511.08028)  
 **Code**: Available  
 **Area**: Object Detection
-**Keywords**: Graph Transformer, GD-WL, positional encoding expressiveness, few-shot transfer, large-scale evaluation
+**Keywords**: Graph Transformer, GD-WL, positional encoding expressiveness, few-shot transfer, large-scale evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/](https://en.papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/)  
 
 ## TL;DR
 This paper proposes the Generalized-Distance Transformer (GDT), a graph Transformer architecture based on standard attention (requiring no modifications to the attention mechanism). It theoretically proves that GDT's expressiveness is equivalent to the GD-WL algorithm, and through large-scale experiments covering 8 million graphs and 270 million tokens, establishes for the first time a fine-grained empirical hierarchy of positional encoding (PE) expressiveness. Under a few-shot transfer setting, GDT surpasses state-of-the-art methods without any fine-tuning.

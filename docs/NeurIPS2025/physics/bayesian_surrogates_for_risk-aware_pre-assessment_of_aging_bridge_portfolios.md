@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41a4ac047f30e617
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/bayesian_surrogates_for_risk-aware_pre-assessment_of_aging_bridge_portfolios/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/bayesian_surrogates_for_risk-aware_pre-assessment_of_aging_bridge_portfolios/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Surrogates for Risk-Aware Pre-Assessment of Aging Bridge Portfolios
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.25031](https://arxiv.org/abs/2509.25031)  
 **Code**: None  
 **Area**: Scientific Computing / Bayesian Deep Learning  
-**Keywords**: Bayesian Neural Networks, Structural Engineering, Uncertainty Quantification, Surrogate Models, Infrastructure Assessment
+**Keywords**: Bayesian Neural Networks, Structural Engineering, Uncertainty Quantification, Surrogate Models, Infrastructure Assessment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/bayesian_surrogates_for_risk-aware_pre-assessment_of_aging_bridge_portfolios/](https://en.papernotes.org/NeurIPS2025/physics/bayesian_surrogates_for_risk-aware_pre-assessment_of_aging_bridge_portfolios/)  
 
 ## TL;DR
 A Bayesian neural network (BNN)-based surrogate model is proposed to replace expensive nonlinear finite element analysis (NLFEA), enabling rapid, uncertainty-aware structural safety pre-assessment of aging bridge portfolios. In a real-world railway case study, the approach saves approximately $370,000 per bridge.

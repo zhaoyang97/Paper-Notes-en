@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6407eb6289f97d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMAIA: Interactive Maps AI Assistant for Travel Planning and Geo-Spatial Intelligence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_IMAIA_Interactive_Maps_AI_Assistant_for_Travel_Planning_and_Geo-Spatial_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multi-Agent / Geo-Spatial Intelligence / Multimodal VLM  
-**Keywords**: Interactive Maps, Multi-Agent Orchestration, Visual Prompting, Place Grounding, Model Distillation
+**Keywords**: Interactive Maps, Multi-Agent Orchestration, Visual Prompting, Place Grounding, Model Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/](https://en.papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/)  
 
 ## TL;DR
 IMAIA unifies "desktop map viewing" and "real-scene navigation for the last 100 meters to the destination" into a framework coordinated by a lightweight multi-agent orchestrator: on the map side, a quadkey grid converts the viewport into structured visual prompts to enable viewpoint-conditioned reasoning for the VLM (improving place detection from <43% to ~90%); on the real-scene side, the orchestrator schedules three specialized agents for "Location Intelligence", "Interactive Navigation", and "Spatial Understanding", among which the distilled Florence-2 spatial reasoning module achieves an 84% accuracy while yielding a 7.3× speedup compared to the agent pipeline.

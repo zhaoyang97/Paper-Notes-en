@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aec3349c6980153c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow-Disentangled Feature Importance
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: aec3349c6980153c
 **Code**: To be confirmed  
 **Area**: Interpretable Machine Learning / Feature Importance  
 **Keywords**: Feature Importance, Flow Matching, Disentangled Representation, Semiparametric Inference, Correlation Distortion  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/](https://en.papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/)  
 
 ## TL;DR
 FDFI utilizes flow matching to learn an invertible mapping that disentangles correlated features into independent latent variables. It calculates the importance of each direction in the latent space and "returns" the scores to original features using squared Jacobian weights. This generalizes DFI, which is restricted to $\ell_2$ loss, to any differentiable loss (including classification) and provides semiparametrically efficient estimation with valid confidence intervals and hypothesis testing.

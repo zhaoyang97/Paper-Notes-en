@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07cfd182bc15f17b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/joint_and_streamwise_distributed_mimo_satellite_communications_with_multi-antenn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/joint_and_streamwise_distributed_mimo_satellite_communications_with_multi-antenn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint and Streamwise Distributed MIMO Satellite Communications with Multi-Antenna Ground Users
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12914](https://arxiv.org/abs/2603.12914)  
 **Code**: None  
 **Area**: Remote Sensing  
-**Keywords**: LEO Satellite Communications, Distributed MIMO, Multi-stream Transmission, Beamforming, Non-coherent Transmission
+**Keywords**: LEO Satellite Communications, Distributed MIMO, Multi-stream Transmission, Beamforming, Non-coherent Transmission  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/joint_and_streamwise_distributed_mimo_satellite_communications_with_multi-antenn/](https://en.papernotes.org/CVPR2025/remote_sensing/joint_and_streamwise_distributed_mimo_satellite_communications_with_multi-antenn/)  
 
 ## TL;DR
 

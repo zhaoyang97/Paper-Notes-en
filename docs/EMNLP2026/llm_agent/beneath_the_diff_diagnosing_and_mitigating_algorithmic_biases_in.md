@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 06069d185c473ed6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1029/)  
 **Code**: [https://github.com/bowei-he/DAPS](https://github.com/bowei-he/DAPS)  
 **Area**: LLM Agent  
-**Keywords**: Autonomous Research Loops, Algorithmic Mode Collapse, Diversity-Aware Proposal Sampling, Goodharting, Multi-Axis Diversity Instrumentation
+**Keywords**: Autonomous Research Loops, Algorithmic Mode Collapse, Diversity-Aware Proposal Sampling, Goodharting, Multi-Axis Diversity Instrumentation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/](https://en.papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/)  
 
 ## TL;DR
 This paper diagnoses the phenomenon of algorithmic mode collapse in code-level autonomous research loops (ARLs)—where surface edit diversity remains stable while underlying mechanism diversity drops by 50–70% and in-loop gains overstate true generalization by 2.0–2.6×—and introduces Diversity-Aware Proposal Sampling (DAPS) to curb semantic cluster decay by 69.1% and boost blind relative faithfulness by 83.7%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d57d5ee14118db7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/post-hoc_probabilistic_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/post-hoc_probabilistic_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post-hoc Probabilistic Vision-Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2412.06014](https://arxiv.org/abs/2412.06014)  
 **Code**: Available (Project page)  
 **Area**: Multimodal VLM / Uncertainty Quantification  
-**Keywords**: Vision-Language Models, Uncertainty Quantification, Bayesian Inference, Laplace Approximation, Active Learning
+**Keywords**: Vision-Language Models, Uncertainty Quantification, Bayesian Inference, Laplace Approximation, Active Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/post-hoc_probabilistic_vision-language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/post-hoc_probabilistic_vision-language_models/)  
 
 ## TL;DR
 

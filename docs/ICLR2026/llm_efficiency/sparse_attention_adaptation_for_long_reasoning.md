@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 472d151c5b21bd4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Attention Adaptation for Long Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c5BOcHM6J8](https://openreview.net/forum?id=c5BOcHM6J8)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Sparse Attention / Speedup  
-**Keywords**: Sparse Attention, Long-chain Reasoning, Self-distillation Gating, KV Cache, Decoding Acceleration
+**Keywords**: Sparse Attention, Long-chain Reasoning, Self-distillation Gating, KV Cache, Decoding Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/](https://en.papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/)  
 
 ## TL;DR
 Ours proposes SeerAttention-R—a sparse attention framework specifically designed for the "long decoding" phase of reasoning models. By using a lightweight, plug-and-play self-distillation attention gate (AttnGate) to learn which KV blocks to activate at each step, it maintains near-lossless reasoning accuracy on benchmarks like AIME with only a 4K token budget. Trained on 0.4B tokens without freezing original model weights, it achieves up to a 9× speedup compared to FlashAttention-3 on H100 using a companion TileLang block-sparse decoding kernel.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35daf3a48cff0c36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnReflectAnything: RGB-Only Highlight Removal by Rendering Synthetic Specular Supervision
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rota_UnReflectAnything_RGB-Only_Highlight_Removal_by_Rendering_Synthetic_Specular_Supervision_CVPR_2026_paper.html)  
 **Code**: https://alberto-rota.github.io/UnReflectAnything (Project Page)  
 **Area**: Image Restoration / Highlight Removal  
-**Keywords**: Highlight Removal, Specular Reflection, Synthetic Supervision, Token-space Inpainting, Endoscopic Images
+**Keywords**: Highlight Removal, Specular Reflection, Synthetic Supervision, Token-space Inpainting, Endoscopic Images  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/](https://en.papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/)  
 
 ## TL;DR
 By rendering physically plausible synthetic specular highlights on arbitrary RGB images "out of thin air" using monocular geometry + Blinn-Phong/Fresnel shading, this method trains models without paired data. The model reconstructs specular-occluded tokens in the DINOv3 feature space back to their diffuse reflection states via inpainting, then decodes them into highlight-free images. It achieves competitive to SOTA performance across multiple natural and surgical (endoscopic) datasets.

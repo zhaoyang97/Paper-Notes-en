@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4496771dd923b152
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/scalebox_enabling_high-fidelity_and_scalable_code_verification_for_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/scalebox_enabling_high-fidelity_and_scalable_code_verification_for_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaleBox: Enabling High-Fidelity and Scalable Code Verification for Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2604.27467](https://arxiv.org/abs/2604.27467)  
 **Code**: https://github.com/icip-cas/ScaleBox  
 **Area**: LLM Evaluation / Code Verification / RLVR Infrastructure  
-**Keywords**: Code Sandbox, special judge, RLVR, reward noise, distributed evaluation
+**Keywords**: Code Sandbox, special judge, RLVR, reward noise, distributed evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/scalebox_enabling_high-fidelity_and_scalable_code_verification_for_large_languag/](https://en.papernotes.org/ACL2026/llm_evaluation/scalebox_enabling_high-fidelity_and_scalable_code_verification_for_large_languag/)  
 
 ## TL;DR
 ScaleBox improves verification accuracy and throughput in LLM code training and evaluation through automated special judge synthesis, unified verification workflows, and distributed fine-grained parallelism, yielding more stable Pass@1 gains in LiveCodeBench RLVR experiments.

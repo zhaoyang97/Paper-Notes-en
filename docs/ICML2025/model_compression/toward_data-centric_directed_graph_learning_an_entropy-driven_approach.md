@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf95ff21e920f5bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/toward_data-centric_directed_graph_learning_an_entropy-driven_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/toward_data-centric_directed_graph_learning_an_entropy-driven_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Data-centric Directed Graph Learning: An Entropy-driven Approach
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.00983](https://arxiv.org/abs/2505.00983)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: Directed Graph Learning, Data-centric ML, Knowledge Distillation, Information Entropy, Hierarchical Coding
+**Keywords**: Directed Graph Learning, Data-centric ML, Knowledge Distillation, Information Entropy, Hierarchical Coding  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/toward_data-centric_directed_graph_learning_an_entropy-driven_approach/](https://en.papernotes.org/ICML2025/model_compression/toward_data-centric_directed_graph_learning_an_entropy-driven_approach/)  
 
 ## TL;DR
 

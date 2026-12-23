@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 56c6109fe361478b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/f2-assist_multi-phase_fetal_growth_forecast_and_report_generation_from_ultrasoun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/f2-assist_multi-phase_fetal_growth_forecast_and_report_generation_from_ultrasoun/) for clean math rendering, diagrams, and cross-venue search.
+
 # F$^2$-Assist: Multi-Phase Fetal Growth Forecast and Report Generation from Ultrasound Examination
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 56c6109fe361478b
 **Code**: Not released (GrowthFetus dataset not yet public)  
 **Area**: Medical Imaging  
 **Keywords**: Fetal ultrasound, longitudinal growth prediction, report generation, multimodal LLM, continuous biometry  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/f2-assist_multi-phase_fetal_growth_forecast_and_report_generation_from_ultrasoun/](https://en.papernotes.org/CVPR2026/medical_imaging/f2-assist_multi-phase_fetal_growth_forecast_and_report_generation_from_ultrasoun/)  
 
 ## TL;DR
 F$^2$-Assist feeds multi-organ ultrasound images and continuous biometry (HC/AC/BPD/FL) from multiple prenatal examinations into a unified multimodal LLM. By employing "Cross-Phase Organ Alignment," "History-Aware Temporal Encoding," and "Growth Parameter Adapter," it predicts the **next-phase** fetal growth parameters and generates ultrasound reports simultaneously, improving the numerical prediction R² from the previous SOTA of 0.59 up to 0.78.

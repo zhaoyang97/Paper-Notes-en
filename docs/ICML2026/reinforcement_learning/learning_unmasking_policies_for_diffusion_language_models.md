@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c6d964927ec496ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_unmasking_policies_for_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_unmasking_policies_for_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Unmasking Policies for Diffusion Language Models
 
 **Conference**: ICML 2026 Oral Spotlight  
@@ -22,6 +25,7 @@ content_hash: c6d964927ec496ce
 **Code**: https://github.com/apple/ml-rl-dllm  
 **Area**: Reinforcement Learning / Diffusion Language Models / GRPO  
 **Keywords**: dLLM Sampling, Unmasking Policy, GRPO, Adaptive Computation, Bernoulli Policy  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/learning_unmasking_policies_for_diffusion_language_models/](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_unmasking_policies_for_diffusion_language_models/)  
 
 ## TL;DR
 This paper explicitly models the decoding process of masked diffusion language models (dLLMs) as an MDP. Using GRPO, it trains a single-layer Transformer policy—comprising less than 0.01% of the base model's parameters and taking only token confidence as input—to adaptively decide which positions to unmask at each step. In the semi-AR setting, it matches manual heuristics like Fast-dLLM; in the full-diffusion setting, it significantly outperforms them and demonstrates transferability across models, tasks, and sequence lengths.

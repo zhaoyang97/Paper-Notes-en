@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f30c3f1275fab6d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/) for clean math rendering, diagrams, and cross-venue search.
+
 # SlotLifter: Slot-guided Feature Lifting for Learning Object-centric Radiance Fields
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.06697](https://arxiv.org/abs/2408.06697)  
 **Code**: [Project Page](https://slotlifter.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Object-centric learning, Radiance fields, Slot Attention, Scene decomposition, Novel view synthesis
+**Keywords**: Object-centric learning, Radiance fields, Slot Attention, Scene decomposition, Novel view synthesis  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/](https://en.papernotes.org/ECCV2024/3d_reconstruction/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/)  
 
 ## TL;DR
 

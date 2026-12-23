@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 814c80a84d1d7a60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/depth-synergized_mamba_meets_memory_experts_for_all-day_image_reflection_separat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/depth-synergized_mamba_meets_memory_experts_for_all-day_image_reflection_separat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth-Synergized Mamba Meets Memory Experts for All-Day Image Reflection Separation
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.00322](https://arxiv.org/abs/2601.00322)  
 **Code**: [github.com/fashyon/DMDNet](https://github.com/fashyon/DMDNet)  
 **Area**: Others
-**Keywords**: Image Reflection Separation, Mamba, Depth Awareness, Memory Experts, Nighttime Imaging
+**Keywords**: Image Reflection Separation, Mamba, Depth Awareness, Memory Experts, Nighttime Imaging  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/depth-synergized_mamba_meets_memory_experts_for_all-day_image_reflection_separat/](https://en.papernotes.org/AAAI2026/image_restoration/depth-synergized_mamba_meets_memory_experts_for_all-day_image_reflection_separat/)  
 
 ## TL;DR
 

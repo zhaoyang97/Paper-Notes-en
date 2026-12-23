@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8fee7fa7144bc118
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/gspn-2_efficient_parallel_sequence_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/gspn-2_efficient_parallel_sequence_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # GSPN-2: Efficient Parallel Sequence Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.07884](https://arxiv.org/abs/2512.07884)  
 **Code**: [Project Page](https://whj363636.github.io/GSPN2/)  
 **Area**: Image Generation
-**Keywords**: efficient attention, spatial propagation, CUDA optimization, vision transformer, image generation
+**Keywords**: efficient attention, spatial propagation, CUDA optimization, vision transformer, image generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/gspn-2_efficient_parallel_sequence_modeling/](https://en.papernotes.org/NeurIPS2025/image_generation/gspn-2_efficient_parallel_sequence_modeling/)  
 
 ## TL;DR
 

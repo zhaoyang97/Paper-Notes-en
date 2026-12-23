@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9c6e8c5612975a43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretical Analysis of Contrastive Learning under Imbalanced Data: From Training Dynamics to a Pruning Solution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DUXG9E8dEO](https://openreview.net/forum?id=DUXG9E8dEO)  
 **Code**: TBD  
 **Area**: Contrastive Learning Theory / Representation Learning / Feature Learning  
-**Keywords**: Contrastive Learning, Data Imbalance, Training Dynamics, Feature Learning, Magnitude Pruning
+**Keywords**: Contrastive Learning, Data Imbalance, Training Dynamics, Feature Learning, Magnitude Pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/](https://en.papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/)  
 
 ## TL;DR
 This paper provides a training dynamics theory for contrastive learning under **imbalanced data**. Analyzing a "Transformer-MLP + sparse coding data model," the authors prove that neuron weights undergo a three-stage evolution where minority features are learned more weakly and with more interference due to low frequency. The study theoretically demonstrates that **magnitude pruning** amplifies gradient updates in minority feature directions, thereby restoring representation quality compromised by imbalance (validated by linear probe experiments on CIFAR-LT / ImageNet-LT).

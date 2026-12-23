@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: febebaf86f06383c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeHOR: Text-Guided 3D Human and Object Reconstruction with Textures
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: febebaf86f06383c
 - **Code**: [Project Page](https://hygenie1228.github.io/TeHOR/)
 - **Area**: 3D Vision / Human-Object Reconstruction
 - **Keywords**: 3D Human-Object Reconstruction, Text-Guided Optimization, Score Distillation Sampling, 3D Gaussian Splatting, Human-Object Interaction
+- **Web**: [https://en.papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/](https://en.papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/)
 
 ## TL;DR
 

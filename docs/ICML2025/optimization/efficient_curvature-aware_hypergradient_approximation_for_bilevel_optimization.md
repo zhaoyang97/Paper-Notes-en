@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 298193e22b1957e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/efficient_curvature-aware_hypergradient_approximation_for_bilevel_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/efficient_curvature-aware_hypergradient_approximation_for_bilevel_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Curvature-Aware Hypergradient Approximation for Bilevel Optimization
 
 **Conference**: ICML2025  
 **arXiv**: [2505.02101](https://arxiv.org/abs/2505.02101)  
 **Code**: To be confirmed  
 **Area**: Optimization  
-**Keywords**: bilevel optimization, hypergradient, inexact Newton, curvature information, meta-learning
+**Keywords**: bilevel optimization, hypergradient, inexact Newton, curvature information, meta-learning  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/efficient_curvature-aware_hypergradient_approximation_for_bilevel_optimization/](https://en.papernotes.org/ICML2025/optimization/efficient_curvature-aware_hypergradient_approximation_for_bilevel_optimization/)  
 
 ## TL;DR
 Proposes the NBO framework, which exploits the inherent structure of hypergradients in bilevel optimization (where solving the lower-level problem and the Hessian-inverse-vector product share the same Hessian). By efficiently integrating curvature information via inexact Newton methods to approximate the hypergradient, it improves the gradient computational complexity by a factor of $\kappa \log \kappa$ compared to the SOTA in deterministic settings.

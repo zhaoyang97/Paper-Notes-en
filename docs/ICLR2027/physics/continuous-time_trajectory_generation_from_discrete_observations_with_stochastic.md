@@ -14,6 +14,9 @@ content_hash: 3d2500053b3b781f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous-Time Trajectory Generation from Discrete Observations with Stochasticity
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=2xgXkok1NY](https://openreview.net/forum?id=2xgXkok1NY)  
 **Code**: [https://github.com/R1fe/PhiBE-Flow](https://github.com/R1fe/PhiBE-Flow)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: continuous-time trajectory generation, stochastic differential equations, probability flow, PhiBE, score-free variational objective
+**Keywords**: continuous-time trajectory generation, stochastic differential equations, probability flow, PhiBE, score-free variational objective  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/](https://en.papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/)  
 
 ## TL;DR
 This paper proposes PhiBE-Flow, a model-free and score-free framework that combines Fokker–Planck integration by parts with short-time increment estimates to learn SDE-induced probability velocity fields directly from discrete observations, establishing time-discretization and finite-sample convergence bounds while outperforming MCVD and PFI on 2D stochastic Navier–Stokes dynamics and KTH video generation (reducing standard FVD from 280.1 to 227.5).

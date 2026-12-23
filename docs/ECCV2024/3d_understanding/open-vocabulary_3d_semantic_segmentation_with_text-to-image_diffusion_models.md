@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 045c6da07dd0293c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-Vocabulary 3D Semantic Segmentation with Text-to-Image Diffusion Models
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 045c6da07dd0293c
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Open-vocabulary 3D semantic segmentation, Diffusion models, Mask distillation, Mask2Former, Stable Diffusion  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/](https://en.papernotes.org/ECCV2024/3d_understanding/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/)  
 
 ## TL;DR
 

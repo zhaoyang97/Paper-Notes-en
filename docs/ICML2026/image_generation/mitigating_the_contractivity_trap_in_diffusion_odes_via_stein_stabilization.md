@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c2ce8e2641d5b3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating the Contractivity Trap in Diffusion ODEs via Stein Stabilization
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07835](https://arxiv.org/abs/2606.07835)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Probability Flow ODE, Few-step Sampling, Stein Correction, Contractivity Trap
+**Keywords**: Diffusion Models, Probability Flow ODE, Few-step Sampling, Stein Correction, Contractivity Trap  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/](https://en.papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/)  
 
 ## TL;DR
 To address the issue in diffusion model Probability Flow ODE (PF-ODE) where "high-expressivity denoisers + aggressive step sizes destroy the contractivity stability certificate, leading to amplified errors and trajectory divergence" (named the **contractivity trap** by the authors), SteinDiff utilizes Stein's identity to transform the uncomputable "alignment with clean target" term into a computable divergence term. It derives a closed-form, reference-free, and training-free step-wise correction coefficient $\gamma_k$ for geometry-aware residual correction of solver candidates. SteinDiff significantly reduces the FID of large-step sampling on CIFAR-10 / ImageNet-64 / LSUN-Bedrooms (up to a 45.8% reduction).

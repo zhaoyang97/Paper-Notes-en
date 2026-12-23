@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0eeb585bb68562e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/stochastok_improving_fine-grained_subword_understanding_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/stochastok_improving_fine-grained_subword_understanding_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # StochasTok: Improving Fine-Grained Subword Understanding in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gqCh1k0CEX](https://openreview.net/forum?id=gqCh1k0CEX)  
 **Code**: https://github.com/anyasims/stochastok (Available)  
 **Area**: LLM Pre-training / Tokenization  
-**Keywords**: Stochastic tokenization, subword understanding, pre-training, character-level tasks, BPE
+**Keywords**: Stochastic tokenization, subword understanding, pre-training, character-level tasks, BPE  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/stochastok_improving_fine-grained_subword_understanding_in_llms/](https://en.papernotes.org/ICLR2026/llm_pretraining/stochastok_improving_fine-grained_subword_understanding_in_llms/)  
 
 ## TL;DR
 StochasTok adds a lightweight post-processing step after tokenization—randomly splitting tokens into equivalent smaller token pairs from the vocabulary based on probability. This allows LLMs to "see" the internal structure of tokens during pre-training, significantly outperforming deterministic tokenization and BPE-dropout on fine-grained subword tasks like letter counting, substring search, and multi-digit addition. It is hot-pluggable to any training stage.

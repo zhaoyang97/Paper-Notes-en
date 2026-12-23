@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c5f622df32d570b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrITTI: Primitive-based Generation of Controllable and Editable 3D Semantic Urban Scenes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.19117](https://arxiv.org/abs/2506.19117)  
 **Code**: https://raniatze.github.io/pritti/ (Available; source code on project homepage)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D semantic scene generation, primitive representation, latent space diffusion, editability, autonomous driving simulation
+**Keywords**: 3D semantic scene generation, primitive representation, latent space diffusion, editability, autonomous driving simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/](https://en.papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/)  
 
 ## TL;DR
 PrITTI replaces voxels with a hybrid representation of "vectorized object primitives (cuboid/ellipsoid) + rasterized ground." It first utilizes a Layout VAE to compress 3D urban semantic layouts into a structured 2D latent space, then trains a Latent Diffusion Transformer (DiT) for controllable generation. It achieves SOTA on KITTI-360 with lower memory requirements, faster inference, and superior editability, naturally supporting downstream tasks such as scene editing, inpainting, outpainting, and street-view synthesis.

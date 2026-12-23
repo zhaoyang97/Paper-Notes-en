@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8c437db42cef4e23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Self-Denoising Model for Robust Few-Shot Relation Extraction
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: Few-Shot Relation Extraction, Noisy Labels, Prototypical Networks, Label Correction, Self-Denoising
+**Keywords**: Few-Shot Relation Extraction, Noisy Labels, Prototypical Networks, Label Correction, Self-Denoising  
+**Web**: [https://en.papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/](https://en.papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/)  
 
 ## TL;DR
 This paper proposes a Self-Denoising Model (SDM) to address the issue of support set label noise in few-shot relation extraction. Through the co-training of a label correction module and a relation classification module, SDM automatically corrects noisy labels and achieves more robust relation prediction, significantly outperforming baselines even in noise-free scenarios.

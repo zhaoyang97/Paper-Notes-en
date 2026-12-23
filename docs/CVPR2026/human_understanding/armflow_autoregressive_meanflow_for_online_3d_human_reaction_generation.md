@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd751b7e4d586301
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARMFlow: AutoRegressive MeanFlow for Online 3D Human Reaction Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_ARMFlow_AutoRegressive_MeanFlow_for_Online_3D_Human_Reaction_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZenGengChin/armflow_official  
 **Area**: Human Understanding  
-**Keywords**: 3D human reaction generation, MeanFlow, autoregressive generation, single-step inference, real-time motion synthesis
+**Keywords**: 3D human reaction generation, MeanFlow, autoregressive generation, single-step inference, real-time motion synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/](https://en.papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/)  
 
 ## TL;DR
 This work introduces the "single-step generation" MeanFlow paradigm to the human motion domain for the first time. By utilizing an autoregressive structure consisting of a "causal context encoder + lightweight MLP velocity predictor" combined with Bootstrapped Causal Encoding (BSCE) to suppress error accumulation, online 3D human reaction generation is achieved within a single inference step. The method reduces FID by approximately 30% compared to existing online methods while maintaining the fastest speed.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 787311f594e760e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/towards_a_universal_image_degradation_model_via_content-degradation_disentanglem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/towards_a_universal_image_degradation_model_via_content-degradation_disentanglem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Universal Image Degradation Model via Content-Degradation Disentanglement
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.12860](https://arxiv.org/abs/2505.12860)  
 **Code**: Unavailable (to be released on the authors' GitHub)  
 **Area**: Image Restoration
-**Keywords**: Image degradation modeling, degradation disentanglement, inhomogeneous degradation, blind image restoration, film grain simulation
+**Keywords**: Image degradation modeling, degradation disentanglement, inhomogeneous degradation, blind image restoration, film grain simulation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/towards_a_universal_image_degradation_model_via_content-degradation_disentanglem/](https://en.papernotes.org/ICCV2025/image_restoration/towards_a_universal_image_degradation_model_via_content-degradation_disentanglem/)  
 
 ## TL;DR
 

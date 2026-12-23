@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 056a7a544b89881d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partially Shared Concept Bottleneck Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.22170](https://arxiv.org/abs/2511.22170)  
 **Code**: [github.com/7494zdl/PS-CBM](https://github.com/7494zdl/PS-CBM)  
 **Area**: Interpretability
-**Keywords**: Concept Bottleneck Models, Interpretability, Vision-Language Models, Concept Efficiency, Image Classification
+**Keywords**: Concept Bottleneck Models, Interpretability, Vision-Language Models, Concept Efficiency, Image Classification  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/](https://en.papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/)  
 
 ## TL;DR
 

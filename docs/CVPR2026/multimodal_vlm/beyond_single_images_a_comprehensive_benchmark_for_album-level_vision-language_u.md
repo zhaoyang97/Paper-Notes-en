@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0d9dbfcab20b331
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Single Images: A Comprehensive Benchmark for Album-Level Vision-Language Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b0d9dbfcab20b331
 **Code**: https://byu-vision.github.io/albumbench/ (Project Page)  
 **Area**: Multimodal VLM  
 **Keywords**: Album understanding, Multi-image VLM benchmark, User intent, Image grouping, Long context  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/)  
 
 ## TL;DR
 This paper introduces AlbumBench, the first comprehensive benchmark for "album organization." It decomposes album operations into four tasks: intent selection, intent rating, group labeling, and group clustering. Evaluating 20 mainstream VLM configurations on 27,051 images across 641 albums reveals a significant gap between open-source and closed-source models. While "thinking" modes significantly improve grouping tasks at a high cost, VLMs perform marginally better than baselines that use only a single-sentence album description.

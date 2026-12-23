@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 886874328f611d10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/10_open_challenges_steering_the_future_of_vision-language-ac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/10_open_challenges_steering_the_future_of_vision-language-ac/) for clean math rendering, diagrams, and cross-venue search.
+
 # 10 Open Challenges Steering the Future of Vision-Language-Action Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.05936](https://arxiv.org/abs/2511.05936)  
 **Area**: Embodied AI / Robot Learning
-**Keywords**: VLA models, robot manipulation, imitation learning, multimodal perception, cross-robot generalization, world models, post-training
+**Keywords**: VLA models, robot manipulation, imitation learning, multimodal perception, cross-robot generalization, world models, post-training  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/10_open_challenges_steering_the_future_of_vision-language-ac/](https://en.papernotes.org/AAAI2026/robotics/10_open_challenges_steering_the_future_of_vision-language-ac/)  
 
 ## TL;DR
 

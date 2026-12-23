@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a21dccfa77c45cb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldRFT: Latent World Model Planning with Reinforcement Fine-Tuning for Autonomous Driving
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.19133](https://arxiv.org/abs/2512.19133)  
 **Code**: [pengxuanyang/WorldRFT](https://github.com/pengxuanyang/WorldRFT)  
 **Area**: Autonomous Driving / End-to-End Planning / World Models  
-**Keywords**: Latent World Model, Reinforcement Fine-Tuning, GRPO, Hierarchical Planning, VGGT, Collision Awareness
+**Keywords**: Latent World Model, Reinforcement Fine-Tuning, GRPO, Hierarchical Planning, VGGT, Collision Awareness  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/](https://en.papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/)  
 
 ## TL;DR
 WorldRFT is a planning-oriented latent world model framework that integrates VGGT-based spatial encoding, hierarchical planning decomposition with local-aware iterative refinement, and GRPO-based collision-aware reinforcement fine-tuning. It reduces collision rate by 83% on nuScenes (0.30% → 0.05%) and achieves near-LiDAR SOTA performance using camera only on NavSim (87.8 vs. 88.1 PDMS).

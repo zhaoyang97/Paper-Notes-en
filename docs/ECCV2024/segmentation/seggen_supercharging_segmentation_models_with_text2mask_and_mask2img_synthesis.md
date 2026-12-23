@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 74f2e72481e9fe3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegGen: Supercharging Segmentation Models with Text2Mask and Mask2Img Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.03355](https://arxiv.org/abs/2311.03355)  
 **Code**: Not explicitly mentioned  
 **Area**: Semantic Segmentation / Data Generation  
-**Keywords**: data generation, Text2Mask, Mask2Img, diffusion model, segmentation
+**Keywords**: data generation, Text2Mask, Mask2Img, diffusion model, segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/](https://en.papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/)  
 
 ## TL;DR
 Presents the SegGen data generation framework, reversing the conventional "generate image then label" pipeline to "generate segmentation mask from text first, then generate image from mask," breaking the "chicken-and-egg" bottleneck of segmentation data synthesis, and improving the mIoU of Mask2Former R50 on ADE20K from 47.2 to 49.9 (+2.7).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1910226c06c81055
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/darkir_robust_low-light_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/darkir_robust_low-light_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # DarkIR: Robust Low-Light Image Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.13443](https://arxiv.org/abs/2412.13443)  
 **Code**: [https://github.com/cidautai/DarkIR](https://github.com/cidautai/DarkIR)  
 **Area**: Image Restoration  
-**Keywords**: Low-light restoration, multi-task, frequency MLP, dilated attention, efficient CNN
+**Keywords**: Low-light restoration, multi-task, frequency MLP, dilated attention, efficient CNN  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/darkir_robust_low-light_image_restoration/](https://en.papernotes.org/CVPR2025/image_restoration/darkir_robust_low-light_image_restoration/)  
 
 ## TL;DR
 

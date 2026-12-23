@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fae67d76796e110e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenApps: Simulating Environment Variations to Measure UI Agent Reliability
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cj1MAx7lKs](https://openreview.net/forum?id=cj1MAx7lKs)  
 **Code**: https://facebookresearch.github.io/OpenApps/  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: UI Agent, Reliability Evaluation, Environment Variations, Multimodal Evaluation, Lightweight Simulation
+**Keywords**: UI Agent, Reliability Evaluation, Environment Variations, Multimodal Evaluation, Lightweight Simulation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/](https://en.papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/)  
 
 ## TL;DR
 This paper proposes OpenApps—a lightweight UI Agent simulation ecosystem (comprising six configurable apps including Calendar, Maps, and Shop) that is pure Python and runnable on a single CPU. By procedurally morphing the appearance and content of the same app into thousands of versions, it introduces the dimension of "reliability across app variants," which is ignored by existing fixed cloned environments. Across over 10,000 evaluations of seven mainstream multimodal agents, the study finds that agents appearing stable in fixed environments can experience success rate fluctuations of over 50% when app variants are changed (e.g., Kimi-VL dropping from 63% to 4%).

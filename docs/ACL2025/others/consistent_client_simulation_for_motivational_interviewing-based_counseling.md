@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cebd3b7019d98285
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/consistent_client_simulation_for_motivational_interviewing-based_counseling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/consistent_client_simulation_for_motivational_interviewing-based_counseling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Client Simulation for Motivational Interviewing-based Counseling
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: cebd3b7019d98285
 **Authors**: Yizhe Yang, Palakorn Achananuparp, Heyan Huang, Jing Jiang, John Pinto, Jenny Giam, Kit Phey Leng, Nicholas Gabriel Lim, Cameron Tan Shi Ern, Ee-peng Lim  
 **Affiliations**: Beijing Institute of Technology, Singapore Management University, Australian National University, etc.  
 **Area**: Other  
-**Keywords**: Client Simulation, Motivational Interviewing, Consistency, State Tracking, Action Selection, LLM Agent
+**Keywords**: Client Simulation, Motivational Interviewing, Consistency, State Tracking, Action Selection, LLM Agent  
+**Web**: [https://en.papernotes.org/ACL2025/others/consistent_client_simulation_for_motivational_interviewing-based_counseling/](https://en.papernotes.org/ACL2025/others/consistent_client_simulation_for_motivational_interviewing-based_counseling/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5c60c61fad333064
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Bayesian Model Selection Criterion for Selecting Pretraining Checkpoints
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.05612](https://arxiv.org/abs/2410.05612)  
 **Code**: None  
 **Area**: Transfer Learning Theory  
-**Keywords**: Bayesian Model Selection, Free Energy, Pretraining Checkpoints, Transfer Learning, Loss Landscape, Implicit Regularization
+**Keywords**: Bayesian Model Selection, Free Energy, Pretraining Checkpoints, Transfer Learning, Loss Landscape, Implicit Regularization  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/](https://en.papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/)  
 
 ## TL;DR
 

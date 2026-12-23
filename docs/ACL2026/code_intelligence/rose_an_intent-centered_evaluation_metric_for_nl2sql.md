@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4d0116a3c94fdde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROSE: An Intent-Centered Evaluation Metric for NL2SQL
 
 **Conference**: ACL2026  
 **arXiv**: [2604.12988](https://arxiv.org/abs/2604.12988)  
 **Code**: https://github.com/CedricPei/ROSE  
 **Area**: NL2SQL / Evaluation Metrics / Text-to-SQL  
-**Keywords**: Intent-centered execution, Text-to-SQL, Prover-Refuter, Execution Accuracy, Dataset Diagnosis
+**Keywords**: Intent-centered execution, Text-to-SQL, Prover-Refuter, Execution Accuracy, Dataset Diagnosis  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/](https://en.papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/)  
 
 ## TL;DR
 ROSE shifts NL2SQL evaluation from "predicting whether SQL matches a single reference SQL" to "predicting whether SQL satisfies user intent." Through a two-stage reasoning process involving a SQL Prover and an Adversarial Refuter, it achieves a Cohen's Kappa nearly 24 percentage points higher than existing top metrics on ROSE-VEC, and exposes evaluation crises caused by reference errors and question ambiguities in benchmarks like BIRD.

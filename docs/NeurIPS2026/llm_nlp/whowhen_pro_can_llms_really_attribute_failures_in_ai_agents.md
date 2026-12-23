@@ -13,6 +13,9 @@ tags:
   - "self-evolving agents"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ot6saieu5V](https://openreview.net/forum?id=ot6saieu5V)  
 **Code**: [https://whowhenpro.github.io](https://whowhenpro.github.io)  
 **Area**: LLM Agent  
-**Keywords**: agent failure attribution, error injection, multimodal agents, benchmark evaluation, self-evolving agents
+**Keywords**: agent failure attribution, error injection, multimodal agents, benchmark evaluation, self-evolving agents  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/](https://en.papernotes.org/NeurIPS2026/llm_nlp/whowhen_pro_can_llms_really_attribute_failures_in_ai_agents/)  
 
 ## TL;DR
 Introduces Who&When Pro, a large-scale failure attribution benchmark for AI agents built via deterministic warm-start prefix replay and controlled error injection, delivering 12,326 multimodal golden failure traces and benchmarking ten frontier LLMs across localization protocols.

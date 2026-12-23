@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 998cd0cd6ac0ceb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # VQ-VA World: Towards High-Quality Visual Question-Visual Answering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gou_VQ-VA_World_Towards_High-Quality_Visual_Question_Visual_Answering_CVPR_2026_paper.html)  
 **Code**: https://github.com/chenhuigou/VQ-VA-World  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Question Answering, Image Generation, Data Construction, Agent Pipeline, World Knowledge
+**Keywords**: Visual Question Answering, Image Generation, Data Construction, Agent Pipeline, World Knowledge  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/)  
 
 ## TL;DR
 This paper brings the capability of "visual question-visual answering" (VQ-VA)—originally exclusive to closed-source systems like GPT-Image or NanoBanana—to open-source models. It utilizes a five-agent pipeline to extract approximately 1.8 million training samples from web-based interleaved documents that "require world knowledge and reasoning to complete image transformations," accompanied by the manually annotated IntelligentBench. After fine-tuning LightFusion on this data, the IntelligentBench score surged from 7.78 to 53.06, surpassing all open-source models and significantly narrowing the gap with closed-source systems.

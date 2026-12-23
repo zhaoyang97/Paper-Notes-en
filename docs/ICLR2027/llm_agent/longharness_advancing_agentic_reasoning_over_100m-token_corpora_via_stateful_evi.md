@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: b3e6a3f1f33111ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongHarness: Advancing Agentic Reasoning over 100M-Token Corpora via Stateful Evidence Management
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.13075](https://arxiv.org/abs/2610.13075)  
 **OpenReview**: [https://openreview.net/forum?id=6BgHc3SjtG](https://openreview.net/forum?id=6BgHc3SjtG)  
 **Area**: LLM Agent  
-**Keywords**: Long-Context Reasoning, Agent Harness, Evidence Lifecycle Management, Stateful Reasoning, Corpus-Level QA
+**Keywords**: Long-Context Reasoning, Agent Harness, Evidence Lifecycle Management, Stateful Reasoning, Corpus-Level QA  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi/](https://en.papernotes.org/ICLR2027/llm_agent/longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi/)  
 
 ## TL;DR
 LongHarness is a training-free, model-agnostic agent harness that separates source-linked evidence from evolving conclusions as coupled persistent states, outperforming Claude Code by 12.0 percentage points on OfficeQA Pro V1 and Codex by 18.9 points on V2 across 100M-token document corpora.

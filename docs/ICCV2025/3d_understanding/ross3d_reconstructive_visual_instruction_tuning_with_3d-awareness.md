@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9b269ac0c0274ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/ross3d_reconstructive_visual_instruction_tuning_with_3d-awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/ross3d_reconstructive_visual_instruction_tuning_with_3d-awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ross3D: Reconstructive Visual Instruction Tuning with 3D-Awareness
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.01901](https://arxiv.org/abs/2504.01901)  
 **Code**: [https://haochen-wang409.github.io/ross3d](https://haochen-wang409.github.io/ross3d) (Project Page)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D scene understanding, large multimodal models, visual reconstruction supervision, cross-view reconstruction, bird's-eye-view reconstruction
+**Keywords**: 3D scene understanding, large multimodal models, visual reconstruction supervision, cross-view reconstruction, bird's-eye-view reconstruction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/ross3d_reconstructive_visual_instruction_tuning_with_3d-awareness/](https://en.papernotes.org/ICCV2025/3d_understanding/ross3d_reconstructive_visual_instruction_tuning_with_3d-awareness/)  
 
 ## TL;DR
 

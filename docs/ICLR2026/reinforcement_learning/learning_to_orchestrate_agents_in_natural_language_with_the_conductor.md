@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d41b4c96ff610b95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_orchestrate_agents_in_natural_language_with_the_conductor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_orchestrate_agents_in_natural_language_with_the_conductor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Orchestrate Agents in Natural Language with the Conductor
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.04388](https://arxiv.org/abs/2512.04388)  
 **Code**: Yes (submitted with paper)  
 **Area**: Reinforcement Learning  
-**Keywords**: multi-agent coordination, reinforcement-learning, workflow orchestration, test-time scaling, collective intelligence
+**Keywords**: multi-agent coordination, reinforcement-learning, workflow orchestration, test-time scaling, collective intelligence  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_orchestrate_agents_in_natural_language_with_the_conductor/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_orchestrate_agents_in_natural_language_with_the_conductor/)  
 
 ## TL;DR
 A 7B Qwen2.5 model is trained as a "Conductor" using GRPO to output complete Agent workflows (subtask instructions + worker assignment + communication topology access lists) in natural language. Coordinating frontier models like GPT-5/Claude Sonnet 4/Gemini 2.5 Pro, it achieves an average of 77.27% across 7 reasoning benchmarks with only 960 questions × 200 training iterations, surpassing all single models (GPT-5 at 74.78%) and multi-agent baselines.

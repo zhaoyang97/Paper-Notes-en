@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: b72648eb0d68425a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rulereasoner_reinforced_rule-based_reasoning_via_domain-aware_dynamic_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rulereasoner_reinforced_rule-based_reasoning_via_domain-aware_dynamic_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # RuleReasoner: Reinforced Rule-based Reasoning via Domain-aware Dynamic Sampling
 
 - **Conference**: ICLR2026
@@ -16,6 +19,7 @@ content_hash: b72648eb0d68425a
 - **Code**: To be released
 - **Area**: LLM Reasoning / Reinforcement Learning
 - **Keywords**: rule-based reasoning, RLVR, dynamic sampling, GRPO, domain reweighting, OOD generalization
+- **Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rulereasoner_reinforced_rule-based_reasoning_via_domain-aware_dynamic_sampling/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rulereasoner_reinforced_rule-based_reasoning_via_domain-aware_dynamic_sampling/)
 
 ## TL;DR
 

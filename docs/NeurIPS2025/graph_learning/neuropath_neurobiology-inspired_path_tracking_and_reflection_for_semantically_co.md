@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e44c024853964e8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/neuropath_neurobiology-inspired_path_tracking_and_reflection_for_semantically_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/neuropath_neurobiology-inspired_path_tracking_and_reflection_for_semantically_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuroPath: Neurobiology-Inspired Path Tracking and Reflection for Semantically Coherent Retrieval
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.14096](https://arxiv.org/abs/2511.14096)  
 **Code**: [GitHub](https://github.com/KennyCaty/NeuroPath)  
 **Area**: Video Understanding / RAG
-**Keywords**: RAG, multi-hop QA, knowledge graph, place cells, semantic path tracking
+**Keywords**: RAG, multi-hop QA, knowledge graph, place cells, semantic path tracking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/neuropath_neurobiology-inspired_path_tracking_and_reflection_for_semantically_co/](https://en.papernotes.org/NeurIPS2025/graph_learning/neuropath_neurobiology-inspired_path_tracking_and_reflection_for_semantically_co/)  
 
 ## TL;DR
 

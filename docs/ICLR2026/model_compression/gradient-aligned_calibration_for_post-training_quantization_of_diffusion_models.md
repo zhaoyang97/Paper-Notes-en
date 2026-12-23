@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1ea977dd80c4732a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/gradient-aligned_calibration_for_post-training_quantization_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/gradient-aligned_calibration_for_post-training_quantization_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Aligned Calibration for Post-Training Quantization of Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1ea977dd80c4732a
 **Code**: TBD  
 **Area**: Model Compression / Diffusion Model Quantization  
 **Keywords**: Post-Training Quantization, Diffusion Models, Gradient Conflict, Sample Reweighting, Meta-Learning, Bi-level Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/gradient-aligned_calibration_for_post-training_quantization_of_diffusion_models/](https://en.papernotes.org/ICLR2026/model_compression/gradient-aligned_calibration_for_post-training_quantization_of_diffusion_models/)  
 
 ## TL;DR
 This paper improves Post-Training Quantization (PTQ) for diffusion models by learning a set of importance weights for calibration samples across different timesteps via meta-learning. This aligns gradient directions and mitigates gradient conflicts across timesteps in the quantized model.

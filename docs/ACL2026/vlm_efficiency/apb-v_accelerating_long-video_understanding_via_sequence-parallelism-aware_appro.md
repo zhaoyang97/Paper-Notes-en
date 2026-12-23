@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0b90b3a82360a407
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_efficiency/apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_efficiency/apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/) for clean math rendering, diagrams, and cross-venue search.
+
 # APB-V: Accelerating Long-Video Understanding via Sequence-Parallelism-aware Approximate Attention
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 0b90b3a82360a407
 **Code**: https://github.com/thunlp/APB  
 **Area**: Video Understanding / Multimodal Reasoning Acceleration  
 **Keywords**: Long-video understanding, Sequence Parallelism, Approximate Attention, Multi-GPU Inference, KV Compression  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_efficiency/apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/](https://en.papernotes.org/ACL2026/vlm_efficiency/apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/)  
 
 ## TL;DR
 APB-V accelerates long-video LMM inference using sequence-parallelism-aware approximate attention and system-level load balancing. While preserving full visual embeddings, it achieves speedups of 12.72×, 1.70×, and 1.18× compared to FlashAttn, ZigZagRing, and APB, respectively, under a 64-frame 1440p setting without significant performance loss.

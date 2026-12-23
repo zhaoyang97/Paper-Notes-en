@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8eff941247755c41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALGEN: Few-Shot Inversion Attacks on Textual Embeddings via Cross-Model Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11308](https://arxiv.org/abs/2502.11308)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Textual embedding inversion attacks, few-shot attacks, cross-model alignment, vector database security, privacy leakage
+**Keywords**: Textual embedding inversion attacks, few-shot attacks, cross-model alignment, vector database security, privacy leakage  
+**Web**: [https://en.papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/](https://en.papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/)  
 
 ## TL;DR
 This paper proposes ALGEN, a few-shot textual embedding inversion attack method. By linearly aligning the victim's embedding space with the attacker's embedding space and then using a trained embedding-to-text generator to reconstruct the original text, a partially successful attack can be launched with only 1 leaked sample, achieving a Rouge-L of 45.75 with 1,000 samples.

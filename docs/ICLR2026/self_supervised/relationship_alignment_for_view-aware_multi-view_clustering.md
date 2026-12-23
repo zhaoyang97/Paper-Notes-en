@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61977e05f45e9a0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relationship Alignment for View-aware Multi-view Clustering
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uRA9cT4MK6](https://openreview.net/forum?id=uRA9cT4MK6)  
 **Code**: https://github.com/chenzhe207/RAV  
 **Area**: Self-supervised / Multi-view Clustering  
-**Keywords**: Multi-view clustering, contrastive learning, relationship alignment, view-aware weighting, Wasserstein distance
+**Keywords**: Multi-view clustering, contrastive learning, relationship alignment, view-aware weighting, Wasserstein distance  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/](https://en.papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/)  
 
 ## TL;DR
 RAV preserves the neighborhood structure of each view through "cross-view sample relationship alignment" and dynamically adjusts the intensity of cluster-level label contrastive learning using "view-aware adaptive weighting" based on Wasserstein distance. This ensures strong alignment for similar views and weak alignment for dissimilar views, overall surpassing existing SOTA on ten multi-view clustering benchmarks.

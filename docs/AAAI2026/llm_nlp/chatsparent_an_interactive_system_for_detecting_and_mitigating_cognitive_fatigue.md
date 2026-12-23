@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04170a2737f06780
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/chatsparent_an_interactive_system_for_detecting_and_mitigating_cognitive_fatigue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/chatsparent_an_interactive_system_for_detecting_and_mitigating_cognitive_fatigue/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chatsparent: An Interactive System for Detecting and Mitigating Cognitive Fatigue in LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.11526](https://arxiv.org/abs/2601.11526)  
 **Code**: N/A  
 **Area**: LLM (Other)  
-**Keywords**: cognitive fatigue, large language models, attention decay, entropy collapse, interpretability
+**Keywords**: cognitive fatigue, large language models, attention decay, entropy collapse, interpretability  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/chatsparent_an_interactive_system_for_detecting_and_mitigating_cognitive_fatigue/](https://en.papernotes.org/AAAI2026/llm_nlp/chatsparent_an_interactive_system_for_detecting_and_mitigating_cognitive_fatigue/)  
 
 ## TL;DR
 

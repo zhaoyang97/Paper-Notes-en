@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c213a2e487f84f99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/s2gaussian_sparse-view_super-resolution_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/s2gaussian_sparse-view_super-resolution_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2Gaussian: Sparse-View Super-Resolution 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04314](https://arxiv.org/abs/2503.04314)  
 **Code**: [Project Page](https://jeasco.github.io/S2Gaussian/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Sparse-View, Super-Resolution, Novel View Synthesis, Depth Regularization
+**Keywords**: 3D Gaussian Splatting, Sparse-View, Super-Resolution, Novel View Synthesis, Depth Regularization  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/s2gaussian_sparse-view_super-resolution_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/s2gaussian_sparse-view_super-resolution_3d_gaussian_splatting/)  
 
 ## TL;DR
 

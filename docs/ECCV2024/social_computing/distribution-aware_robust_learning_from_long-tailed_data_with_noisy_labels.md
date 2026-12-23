@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e7f8daa68a4ba58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution-Aware Robust Learning from Long-Tailed Data with Noisy Labels
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.16802](https://arxiv.org/abs/2407.16802)  
 **Code**: [GitHub](https://github.com/JaesoonBaik1213/DaSC)  
 **Area**: Social Computing  
-**Keywords**: noisy label, long-tailed learning, contrastive learning, sample selection, semi-supervised learning
+**Keywords**: noisy label, long-tailed learning, contrastive learning, sample selection, semi-supervised learning  
+**Web**: [https://en.papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/](https://en.papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/)  
 
 ## TL;DR
 Proposes the DaSC framework, which simultaneously addresses the joint problem of long-tailed distribution and noisy labels through distribution-aware class centroid estimation (DaCC) and confidence-aware contrastive learning (SBCL + MIDL), achieving SOTA results on CIFAR and real-world noisy datasets.

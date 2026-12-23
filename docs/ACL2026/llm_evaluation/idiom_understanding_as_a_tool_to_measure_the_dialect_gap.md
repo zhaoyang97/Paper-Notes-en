@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adda9b9e6d9d3b73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/idiom_understanding_as_a_tool_to_measure_the_dialect_gap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/idiom_understanding_as_a_tool_to_measure_the_dialect_gap/) for clean math rendering, diagrams, and cross-venue search.
+
 # Idiom Understanding as a Tool to Measure the Dialect Gap
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.05026](https://arxiv.org/abs/2510.05026)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Dialect Gap, Idiom Understanding, Quebec French, Benchmark Datasets, Multilingual Evaluation
+**Keywords**: Dialect Gap, Idiom Understanding, Quebec French, Benchmark Datasets, Multilingual Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/idiom_understanding_as_a_tool_to_measure_the_dialect_gap/](https://en.papernotes.org/ACL2026/llm_evaluation/idiom_understanding_as_a_tool_to_measure_the_dialect_gap/)  
 
 ## TL;DR
 This paper proposes three new French idiom understanding benchmark datasets (Quebec French QFrCoRE/QFrCoRT and Standard French MFrCoE). Evaluation of 111 LLMs reveals that 65.77% of models perform significantly worse on dialectal idioms than on standard French, quantifying the dialect gap phenomenon.

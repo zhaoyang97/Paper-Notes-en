@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ac6593385cfab54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/search_and_detect_training-free_long_tail_object_detection_via_web-image_retriev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/search_and_detect_training-free_long_tail_object_detection_via_web-image_retriev/) for clean math rendering, diagrams, and cross-venue search.
+
 # Search and Detect: Training-Free Long Tail Object Detection via Web-Image Retrieval
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.18733](https://arxiv.org/abs/2409.18733)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Open-vocabulary detection, long-tail detection, web-image retrieval, training-free, SAM
+**Keywords**: Open-vocabulary detection, long-tail detection, web-image retrieval, training-free, SAM  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/search_and_detect_training-free_long_tail_object_detection_via_web-image_retriev/](https://en.papernotes.org/CVPR2025/object_detection/search_and_detect_training-free_long_tail_object_detection_via_web-image_retriev/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1ff7721e2e22ed7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/shiftlut_spatial_shift_enhanced_look-up_tables_for_efficient_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/shiftlut_spatial_shift_enhanced_look-up_tables_for_efficient_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShiftLUT: Spatial Shift Enhanced Look-Up Tables for Efficient Image Restoration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00906](https://arxiv.org/abs/2603.00906)  
 **Code**: [GitHub](https://github.com/Sailor-t/ShiftLUT)  
 **Area**: Efficient Image Restoration  
-**Keywords**: Look-Up Tables, Efficient Super-Resolution, Spatial Shift, Asymmetric Architecture, Adaptive Sampling
+**Keywords**: Look-Up Tables, Efficient Super-Resolution, Spatial Shift, Asymmetric Architecture, Adaptive Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/shiftlut_spatial_shift_enhanced_look-up_tables_for_efficient_image_restoration/](https://en.papernotes.org/CVPR2026/image_restoration/shiftlut_spatial_shift_enhanced_look-up_tables_for_efficient_image_restoration/)  
 
 ## TL;DR
 

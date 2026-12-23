@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1589aeccfa65fcdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/folder_accelerating_multi-modal_large_language_models_with_enhanced_performance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/folder_accelerating_multi-modal_large_language_models_with_enhanced_performance/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOLDER: Accelerating Multi-modal Large Language Models with Enhanced Performance
 
 **Conference**: ICCV 2025  
 **arXiv**: [2501.02430](https://arxiv.org/abs/2501.02430)  
 **Code**: [GitHub](https://github.com/anakin-skywalker-Joseph/Folder)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Token Compression, MLLM Acceleration, Plug-and-Play, Token Merging, Inference Acceleration
+**Keywords**: Visual Token Compression, MLLM Acceleration, Plug-and-Play, Token Merging, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/folder_accelerating_multi-modal_large_language_models_with_enhanced_performance/](https://en.papernotes.org/ICCV2025/vlm_efficiency/folder_accelerating_multi-modal_large_language_models_with_enhanced_performance/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fde5996296e6057
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # PackUV: Packed Gaussian UV Maps for 4D Volumetric Video
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rai_PackUV_Packed_Gaussian_UV_Maps_for_4D_Volumetric_Video_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://ivl.cs.brown.edu/packuv)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Volumetric Video, 3D Gaussians, UV Atlas, Video Coding, Temporal Consistency
+**Keywords**: Volumetric Video, 3D Gaussians, UV Atlas, Video Coding, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/](https://en.papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/)  
 
 ## TL;DR
 PackUV "packs" all attributes of 4D Gaussians (3DGS sequences) into a structured multi-scale 2D UV atlas. Combined with PackUV-GS—a method that performs fitting directly in the UV domain using optical flow keyframes and motion-static separation—it enables volumetric video to be stored and streamed losslessly using standard video codecs like HEVC or FFV1 for the first time. It outperforms all existing baselines in rendering quality for sequences up to 30 minutes with large motion and frequent disocclusions.

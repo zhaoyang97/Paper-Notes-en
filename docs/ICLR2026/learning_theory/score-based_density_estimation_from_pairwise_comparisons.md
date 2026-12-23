@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9622cb44d708cfeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/) for clean math rendering, diagrams, and cross-venue search.
+
 # Score-Based Density Estimation from Pairwise Comparisons
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hYojmwkXwQ](https://openreview.net/forum?id=hYojmwkXwQ)  
 **Code**: https://github.com/petrus-mikkola/pairwise2diffusion  
 **Area**: Learning Theory / Probabilistic Methods / Score Matching / Expert Knowledge Acquisition  
-**Keywords**: Pairwise comparisons, Score matching, Diffusion models, Tempering fields, Random utility models
+**Keywords**: Pairwise comparisons, Score matching, Diffusion models, Tempering fields, Random utility models  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/](https://en.papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/)  
 
 ## TL;DR
 This paper proves an exact **pointwise collinear** relationship between the "score of the target belief density" and the "score of the observable winner marginal density." They are connected by a position-dependent "tempering field" $\tau(x)$. This transforms the difficult problem of learning density from sparse pairwise comparisons $x \succ x'$ into a solvable workflow: learning the winner density with a score model, estimating a tempering field, and "de-tempering." The method learns complex multi-modal belief densities using only hundreds to thousands of pairwise comparisons.

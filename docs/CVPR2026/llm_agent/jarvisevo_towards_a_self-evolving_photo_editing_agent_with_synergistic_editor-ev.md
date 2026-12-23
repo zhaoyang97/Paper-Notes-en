@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 924cc61924dc9e75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/jarvisevo_towards_a_self-evolving_photo_editing_agent_with_synergistic_editor-ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/jarvisevo_towards_a_self-evolving_photo_editing_agent_with_synergistic_editor-ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # JarvisEvo: Towards a Self-Evolving Photo Editing Agent with Synergistic Editor-Evaluator Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_JarvisEvo_Towards_a_Self-Evolving_Photo_Editing_Agent_with_Synergistic_Editor-Evaluator_CVPR_2026_paper.html)  
 **Code**: [Project Page jarvisevo.vercel.app](https://jarvisevo.vercel.app/)  
 **Area**: Agent / Image Editing / Reinforcement Learning  
-**Keywords**: Image Editing Agent, Interleaved Multimodal CoT, Self-Rewarding RL, Reward Hacking, Editor-Evaluator Synergy
+**Keywords**: Image Editing Agent, Interleaved Multimodal CoT, Self-Rewarding RL, Reward Hacking, Editor-Evaluator Synergy  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/jarvisevo_towards_a_self-evolving_photo_editing_agent_with_synergistic_editor-ev/](https://en.papernotes.org/CVPR2026/llm_agent/jarvisevo_towards_a_self-evolving_photo_editing_agent_with_synergistic_editor-ev/)  
 
 ## TL;DR
 JarvisEvo integrates a professional retouching designer into a single-model Agent. It iteratively edits photos by invoking Lightroom tools while performing visual self-evaluation on intermediate results to reflect and correct errors. Powered by a dual-loop RL framework (SEPO) combining "editor self-rewarding" and "evaluator human-label calibration," it achieves **self-evolution without relying on external reward models**, outperforming Nano-Banana by 44.96% in pixel fidelity on ArtEdit-Bench.

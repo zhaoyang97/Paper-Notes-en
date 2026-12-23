@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cc85cbb318a26f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/) for clean math rendering, diagrams, and cross-venue search.
+
 # WOD-E2E: Waymo Open Dataset for End-to-End Driving in Challenging Long-tail Scenarios
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WOD-E2E_Waymo_Open_Dataset_for_End-to-End_Driving_in_Challenging_Long-tail_CVPR_2026_paper.html)  
 **Code**: TBD (Dataset released with the 2025 WOD-E2E Challenge)  
 **Area**: Autonomous Driving  
-**Keywords**: End-to-End Driving, Long-Tail Scenarios, Evaluation Benchmark, Human Preference Scoring, Multimodal Trajectories
+**Keywords**: End-to-End Driving, Long-Tail Scenarios, Evaluation Benchmark, Human Preference Scoring, Multimodal Trajectories  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/](https://en.papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/)  
 
 ## TL;DR
 Waymo extracted 4,021 long-tail driving segments (approx. 12 hours) with an occurrence frequency below 0.03% from 6.4 million miles of real-world road tests to create the WOD-E2E dataset. It proposes the RFS (Rater Feedback Score), an open-loop metric based on human expert preference scores, to replace ADE (which only measures distance error against a single future trajectory). This allows for a fair evaluation of vision-based end-to-end models in safety-critical scenarios where "multiple reasonable trajectories coexist."

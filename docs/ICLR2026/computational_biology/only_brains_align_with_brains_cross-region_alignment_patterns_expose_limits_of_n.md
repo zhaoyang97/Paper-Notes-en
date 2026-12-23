@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: db867915dc714fb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # Only Brains Align with Brains: Cross-Region Alignment Patterns Expose Limits of Normative Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: db867915dc714fb0
 **Code**: https://github.com/bethgelab/alignment-pattern-analysis  
 **Area**: Computational Neuroscience / NeuroAI / Model-Brain Alignment  
 **Keywords**: Brain alignment benchmarks, Visual cortex, fMRI, Representational similarity, Discriminability  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/](https://en.papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/)  
 
 ## TL;DR
 The authors point out that existing "model-brain alignment" benchmarks only perform pointwise (ROI-layer) scoring and suffer from extremely low discriminability (where many architecturally diverse visual models have indistinguishable scores). They propose **Alignment Pattern Analysis (APA)**—mapping the alignment of each brain region relative to all other brain regions as a "fingerprint" curve. This requires models not only to achieve high scores on individual ROIs but also to replicate this cross-regional relationship curve. Results reveal that even top-ranked models like V-JEPA 2 fail to match these patterns, highlighting that "high alignment scores $\neq$ truly brain-like."

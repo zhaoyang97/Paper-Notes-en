@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0afef65bf1791ceb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation
 
 **Conference**: ACL 2026  
 **arXiv**: [2507.21934](https://arxiv.org/abs/2507.21934)  
 **Code**: <https://github.com/TenneyHu/CARRIAGE>  
 **Area**: Recommendation / RAG / Cross-cultural Generation  
-**Keywords**: Cross-cultural recipe adaptation, RAG, diversity, MMR, contrastive context, CultureScore
+**Keywords**: Cross-cultural recipe adaptation, RAG, diversity, MMR, contrastive context, CultureScore  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/](https://en.papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/)  
 
 ## TL;DR
 Authors observe that standard RAG "produces non-diverse outputs even when given diverse contexts" in creative tasks. They design CARRIAGE, a plug-and-play framework featuring query rewriting, diversity-aware MMR re-ranking, sliding-window dynamic context, and contrastive context injection. This framework effectively transfers "contextual diversity" to "output diversity," improving lexical/semantic/ingredient diversity and CultureScore in Spanish cross-national recipe adaptation, achieving Pareto efficiency compared to closed-book LLMs.

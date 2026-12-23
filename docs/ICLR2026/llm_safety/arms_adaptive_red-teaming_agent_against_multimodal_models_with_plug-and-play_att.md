@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d96de0af7d1482e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARMS: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wQ4OykcxaV](https://openreview.net/forum?id=wQ4OykcxaV)  
 **Code**: To be confirmed (Authors promise to open source on GitHub + HuggingFace)  
 **Area**: Multimodal Security / Red-Teaming / VLM Jailbreaking  
-**Keywords**: Multimodal Red-teaming, VLM Security, Adaptive Attack, Hierarchical Memory, MCP Plug-and-Play
+**Keywords**: Multimodal Red-teaming, VLM Security, Adaptive Attack, Hierarchical Memory, MCP Plug-and-Play  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/](https://en.papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/)  
 
 ## TL;DR
 ARMS is the first adaptive red-teaming agent for Vision-Language Models (VLMs) capable of controllable generation of attack samples based on "risk definitions." It encapsulates 17 multimodal attacks into MCP servers for plug-and-play orchestration, utilizes a "Risk Category × Attack Strategy" two-dimensional hierarchical memory coupled with $\epsilon$-greedy exploration to counter mode collapse and maximize attack diversity. It improves the Attack Success Rate (ASR) by an average of 52.1 percentage points over the strongest baseline across 6 evaluations, even breaking the robust Claude-4-Sonnet with 90%+ ASR.

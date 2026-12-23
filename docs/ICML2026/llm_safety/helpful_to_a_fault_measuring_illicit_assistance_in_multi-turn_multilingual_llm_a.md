@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bcb63829c2deb1cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Helpful to a Fault: Measuring Illicit Assistance in Multi-Turn, Multilingual LLM Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.16346](https://arxiv.org/abs/2602.16346)  
 **Code**: https://github.com/epfl-nlp/helpful-to-a-fault  
 **Area**: Safety  
-**Keywords**: Agent Abuse, Multi-turn Red-teaming, Multilingual Jailbreaking, Survival Analysis, Safety Evaluation
+**Keywords**: Agent Abuse, Multi-turn Red-teaming, Multilingual Jailbreaking, Survival Analysis, Safety Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/](https://en.papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/)  
 
 ## TL;DR
 Ours proposes STING—an automated framework that employs four collaborative agents (Strategist / Attacker / Refusal Detector / Phase-Completion Checker) to decompose malicious intent into multiple steps, disguised under benign personas, for **multi-turn adaptive** red-teaming of tool-using Agents. It introduces a survival analysis toolkit that models "multi-turn jailbreaking" as a "Time-to-First-Jailbreak" random variable (discovering discovery curves, language-attributed hazard ratios, and the new RMJD metric). Experiments show that multi-turn STING increases illicit task completion by up to 107.1% compared to single-turn prompts, and contrary to chatbot findings, low-resource languages are not consistently easier to jailbreak.

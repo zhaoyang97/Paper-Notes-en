@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c00fc0c4fcf2d4cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniRefiner: Teaching Pre-trained ViTs to Self-Dispose Dross via Contrastive Register
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.19622](https://arxiv.org/abs/2605.19622)  
 **Code**: https://congpeiqiu.github.io/UniRefiner (Project Page)  
 **Area**: Self-Supervised / Representation Learning  
-**Keywords**: ViT Feature Refinement, Spurious Tokens, Register Token, Self-Distillation, Dense Prediction
+**Keywords**: ViT Feature Refinement, Spurious Tokens, Register Token, Self-Distillation, Dense Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/](https://en.papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/)  
 
 ## TL;DR
 UniRefiner systematically categorizes up to 40% of "spurious tokens" in the feature maps of large-scale pre-trained ViTs (including EVA-CLIP-8B and InternViT-6B) into three types. By using a multiplex detector to identify them and employing "contrastive registers" during LoRA self-distillation, it explicitly drives spurious signals into register regions while retaining clean semantics in image regions. With only 5k images and a few fine-tuning epochs, vision-language models (VLMs) originally ill-suited for dense tasks outperform DINOv2 on ADE20K (EVA-CLIP-8B reaches 51.9% mIoU, +9.4% Gain).

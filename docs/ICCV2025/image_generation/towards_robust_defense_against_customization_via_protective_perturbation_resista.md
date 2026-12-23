@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0c3924ea59f8e11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust Defense against Customization via Protective Perturbation Resistant to Diffusion-based Purification
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.13922](https://arxiv.org/abs/2509.13922)  
 **Code**: N/A (not mentioned)  
 **Area**: Image Generation / Adversarial Defense / Diffusion Model Security
-**Keywords**: Protective Perturbation, Anti-Purification, DreamBooth, Diffusion Purification, adversarial attack
+**Keywords**: Protective Perturbation, Anti-Purification, DreamBooth, Diffusion Purification, adversarial attack  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/](https://en.papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/)  
 
 ## TL;DR
 This paper proposes AntiPure, an adversarial perturbation method that directly attacks the diffusion-based purification process through two guidance mechanisms—Patch-wise Frequency Guidance (PFG) and Erroneous Timestep Guidance (ETG)—to generate protective perturbations that continue to disrupt customization fine-tuning even after purification, outperforming all existing protection methods under the purification-customization (P-C) workflow.

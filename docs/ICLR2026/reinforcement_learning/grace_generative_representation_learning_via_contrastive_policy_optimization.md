@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cc5552d86f786c3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRACE: Generative Representation Learning via Contrastive Policy Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cc5552d86f786c3d
 **Code**: [https://github.com/GasolSun36/GRACE](https://github.com/GasolSun36/GRACE)  
 **Area**: Reinforcement Learning / Representation Learning / Text Embedding  
 **Keywords**: Text embedding, contrastive learning, policy optimization, GRPO, interpretable representation, LLM encoder  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/)  
 
 ## TL;DR
 GRACE reinterprets contrastive learning signals from "losses to be minimized" as "rewards guiding a generative policy." It requires the LLM to first write readable "understanding rationales" for input text before performing mean-pooling on hidden states to obtain embeddings. Using GRPO-style policy gradients to maximize query–positive similarity and minimize query–negative similarity, it significantly improves embedding quality on MTEB while preserving the model's generation and reasoning capabilities.

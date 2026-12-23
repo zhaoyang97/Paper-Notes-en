@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 7352e8cdbb538484
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/hints_of_prompt_enhancing_visual_representation_for_multimodal_llms_in_autonomou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/hints_of_prompt_enhancing_visual_representation_for_multimodal_llms_in_autonomou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hints of Prompt: Enhancing Visual Representation for Multimodal LLMs in Autonomous Driving
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 7352e8cdbb538484
 - **Code**: Not released
 - **Area**: Multimodal VLM / Autonomous Driving
 - **Keywords**: Multimodal large language models, autonomous driving VQA, visual representation enhancement, prompt fusion, domain adaptation
+- **Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/hints_of_prompt_enhancing_visual_representation_for_multimodal_llms_in_autonomou/](https://en.papernotes.org/ICCV2025/multimodal_vlm/hints_of_prompt_enhancing_visual_representation_for_multimodal_llms_in_autonomou/)
 
 ## TL;DR
 

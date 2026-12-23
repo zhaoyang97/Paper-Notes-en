@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0819f006ca41a8b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/mass_concept_erasure_in_diffusion_models_with_concept_hierarchy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/mass_concept_erasure_in_diffusion_models_with_concept_hierarchy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mass Concept Erasure in Diffusion Models with Concept Hierarchy
 
 **Conference**: AAAI2026
@@ -22,7 +25,8 @@ content_hash: 0819f006ca41a8b8
 **Authors**: Jiahang Tu, Ye Li, Yiming Wu, Hanbin Zhao, Chao Zhang, Hui Qian (Zhejiang University)
 **Code**: [GitHub](https://github.com/TtuHamg/SuPLoRA)  
 **Area**: Image Generation
-**Keywords**: Concept Erasure, Diffusion Models, LoRA, Concept Hierarchy, Safe Generation
+**Keywords**: Concept Erasure, Diffusion Models, LoRA, Concept Hierarchy, Safe Generation  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/mass_concept_erasure_in_diffusion_models_with_concept_hierarchy/](https://en.papernotes.org/AAAI2026/image_generation/mass_concept_erasure_in_diffusion_models_with_concept_hierarchy/)  
 
 ## TL;DR
 

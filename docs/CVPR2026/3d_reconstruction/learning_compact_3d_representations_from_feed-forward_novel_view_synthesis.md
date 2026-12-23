@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c3b92383c196d87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Compact 3D Representations from Feed-Forward Novel View Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_Learning_Compact_3D_Representations_from_Feed-Forward_Novel_View_Synthesis_CVPR_2026_paper.html)  
 **Code**: https://cvlab-kaist.github.io/C3G (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, feed-forward reconstruction, compact representation, learnable queries, feature lifting
+**Keywords**: 3D Gaussian Splatting, feed-forward reconstruction, compact representation, learnable queries, feature lifting  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/](https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_compact_3d_representations_from_feed-forward_novel_view_synthesis/)  
 
 ## TL;DR
 C3G utilizes a small set of learnable query tokens to "discover and decode" approximately 2K compact 3D Gaussians placed at key spatial locations from unposed multi-view images using self-attention. Compared to pixel-wise methods, it maintains comparable novel view synthesis quality with ~65× fewer Gaussians. It further reuses emergent attention maps from the query decoder to lift arbitrary 2D features to 3D without additional training, significantly enhancing tasks like 3D open-vocabulary segmentation while reducing memory consumption and increasing rendering speed.

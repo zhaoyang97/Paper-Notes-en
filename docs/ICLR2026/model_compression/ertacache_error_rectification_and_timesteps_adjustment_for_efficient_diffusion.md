@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 781bfd48812d58fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # ERTACache: Error Rectification and Timesteps Adjustment for Efficient Diffusion
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 781bfd48812d58fd
 **Code**: TBD  
 **Area**: Diffusion Model Acceleration / Feature Caching  
 **Keywords**: Diffusion models, feature caching, inference acceleration, video generation, error rectification, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/](https://en.papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/)  
 
 ## TL;DR
 ERTACache formalizes "quality degradation caused by cache acceleration" into two categories: **feature shift error** and **step amplification error**. It employs a "three-piece set" consisting of offline strategy calibration, trajectory-aware step adjustment, and closed-form residual linearization correction to suppress these errors simultaneously, achieving over 2× acceleration with near-lossless quality on video and image diffusion models.

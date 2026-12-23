@@ -14,13 +14,17 @@ content_hash: 9bb81cf1ce682d29
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Recurrent Reasoners at Inference Time with Readout Feedback
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.24136](https://arxiv.org/abs/2608.24136)  
 **OpenReview**: [https://openreview.net/forum?id=uGG2zuJPp4](https://openreview.net/forum?id=uGG2zuJPp4)  
 **Area**: LLM Reasoning  
-**Keywords**: recurrent reasoning models, inference-time control, readout feedback, latent space clustering, test-time compute
+**Keywords**: recurrent reasoning models, inference-time control, readout feedback, latent space clustering, test-time compute  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/](https://en.papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/)  
 
 ## TL;DR
 This paper introduces Readout Feedback (RoFB), a training-free closed-loop test-time intervention that converts intermediate readout probability disagreements into pairwise repulsive coupling forces on the latent manifold, achieving accuracy gains beyond longer rollouts and multi-trajectory voting in four of six model-task pairs across AKOrN, ItrSA++, and TRM on Sudoku and Maze.

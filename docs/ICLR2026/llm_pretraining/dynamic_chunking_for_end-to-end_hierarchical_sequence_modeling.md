@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e196f6aeac9fa947
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Chunking for End-to-End Hierarchical Sequence Modeling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZbfLR9NbNF](https://openreview.net/forum?id=ZbfLR9NbNF)  
 **Code**: To be confirmed  
 **Area**: LLM Pre-training / Foundation Model Architecture  
-**Keywords**: Dynamic Chunking, tokenizer-free, hierarchical sequence modeling, H-Net, end-to-end
+**Keywords**: Dynamic Chunking, tokenizer-free, hierarchical sequence modeling, H-Net, end-to-end  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/](https://en.papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/)  
 
 ## TL;DR
 This paper proposes H-Net, a hierarchical sequence model that replaces BPE tokenization with a learnable "Dynamic Chunking (DC)" mechanism. The network automatically learns where to split chunks and the granularity of compression on byte-level inputs in an end-to-end differentiable manner. Under compute and data alignment, a single-stage H-Net outperforms BPE-based Transformers, while a two-stage H-Net matches the performance of token-level models twice its size.

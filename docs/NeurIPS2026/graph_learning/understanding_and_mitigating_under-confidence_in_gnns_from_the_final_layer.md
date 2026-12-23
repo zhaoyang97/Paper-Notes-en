@@ -14,6 +14,9 @@ tags:
 content_hash: f2f63880cca27a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/graph_learning/understanding_and_mitigating_under-confidence_in_gnns_from_the_final_layer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/graph_learning/understanding_and_mitigating_under-confidence_in_gnns_from_the_final_layer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Mitigating Under-Confidence in GNNs from the Final Layer
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: f2f63880cca27a35
 **Code**: [https://github.com/huangJC0429/SCAR](https://github.com/huangJC0429/SCAR)  
 **Area**: Graph Learning  
 **Keywords**: confidence calibration, under-confidence, final-layer weight decay, class prototypes, node-level calibration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/graph_learning/understanding_and_mitigating_under-confidence_in_gnns_from_the_final_layer/](https://en.papernotes.org/NeurIPS2026/graph_learning/understanding_and_mitigating_under-confidence_in_gnns_from_the_final_layer/)  
 
 ## TL;DR
 

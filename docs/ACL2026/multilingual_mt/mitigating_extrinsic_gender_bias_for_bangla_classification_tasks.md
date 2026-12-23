@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 996ccf63c6220e88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/mitigating_extrinsic_gender_bias_for_bangla_classification_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/mitigating_extrinsic_gender_bias_for_bangla_classification_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Extrinsic Gender Bias for Bangla Classification Tasks
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2411.10636](https://arxiv.org/abs/2411.10636)  
 **Code**: [GitHub](https://github.com/sajib-kumar/Mitigating-Bangla-Extrinsic-Gender-Bias)  
 **Area**: Multilingual / Fairness  
-**Keywords**: Gender bias mitigation, Bangla NLP, KL divergence regularization, Counterfactual data augmentation, Classification fairness
+**Keywords**: Gender bias mitigation, Bangla NLP, KL divergence regularization, Counterfactual data augmentation, Classification fairness  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/mitigating_extrinsic_gender_bias_for_bangla_classification_tasks/](https://en.papernotes.org/ACL2026/multilingual_mt/mitigating_extrinsic_gender_bias_for_bangla_classification_tasks/)  
 
 ## TL;DR
 Addressing extrinsic gender bias in Bangla pre-trained models for downstream classification tasks, the authors propose RandSymKL. This method employs joint optimization of randomized cross-entropy loss and symmetric KL divergence to effectively reduce predictive disparities between genders while maintaining classification accuracy.

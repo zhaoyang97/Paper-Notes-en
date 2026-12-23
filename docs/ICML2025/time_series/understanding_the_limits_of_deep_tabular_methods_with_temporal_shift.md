@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31e3a026c9a622c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/understanding_the_limits_of_deep_tabular_methods_with_temporal_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/understanding_the_limits_of_deep_tabular_methods_with_temporal_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Limits of Deep Tabular Methods with Temporal Shift
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.20260](https://arxiv.org/abs/2502.20260)  
 **Code**: [Available](https://github.com/LAMDA-Tabular/Tabular-Temporal-Shift)  
 **Area**: Time Series  
-**Keywords**: Tabular Data, Temporal Distribution Shift, Data Splitting Strategy, Temporal Embedding, Fourier Series
+**Keywords**: Tabular Data, Temporal Distribution Shift, Data Splitting Strategy, Temporal Embedding, Fourier Series  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/understanding_the_limits_of_deep_tabular_methods_with_temporal_shift/](https://en.papernotes.org/ICML2025/time_series/understanding_the_limits_of_deep_tabular_methods_with_temporal_shift/)  
 
 ## TL;DR
 

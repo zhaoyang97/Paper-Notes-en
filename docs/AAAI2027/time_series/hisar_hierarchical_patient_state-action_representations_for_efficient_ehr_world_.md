@@ -11,6 +11,10 @@ tags:
   - Time Series
 content_hash: 7277bb41dd84fc00
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 7277bb41dd84fc00
 **Code**: [https://github.com/jameszhou-gl/HiSAR](https://github.com/jameszhou-gl/HiSAR)  
 **Area**: Time Series  
 **Keywords**: electronic health records, world models, hierarchical representations, action-conditioned forecasting, time series  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/](https://en.papernotes.org/AAAI2027/time_series/hisar_hierarchical_patient_state-action_representations_for_efficient_ehr_world_/)  
 
 ## TL;DR
 

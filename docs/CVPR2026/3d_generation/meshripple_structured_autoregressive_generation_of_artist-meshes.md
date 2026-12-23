@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afe1ed6185cf85d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshRipple: Structured Autoregressive Generation of Artist-Meshes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_MeshRipple_Structured_Autoregressive_Generation_of_Artist-Meshes_CVPR_2026_paper.html)  
 **Code**: None (Project page https://maymhappy.github.io/MeshRipple/ )  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D mesh generation, autoregressive, mesh tokenization, topological alignment, sparse attention
+**Keywords**: 3D mesh generation, autoregressive, mesh tokenization, topological alignment, sparse attention  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/](https://en.papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/)  
 
 ## TL;DR
 MeshRipple enables autoregressive mesh generation to propagate outward from an "active generation frontier" like ripples on water: through a "frontier-aware BFS tokenization," the relevant context of the next face is locked at the end of the sequence, ensuring that the truncated training window naturally covers the necessary local neighborhood. Combined with an expansive decoding scheme of "jointly predicting the face and the next root face" and a sparse global memory module, it fundamentally alleviates frequent holes and fragments common in existing mesh generation methods, thoroughly outperforming recent strong baselines on artist-mesh generation.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d80ee9d0a7f5089c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoadMapper: A Multi-Agent System for Roadmap Generation of Solving Complex Research Problems
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.27616](https://arxiv.org/abs/2604.27616)  
 **Code**: https://github.com/BUPT-Reasoning-Lab/RoadMapper  
 **Area**: LLM Agent  
-**Keywords**: Research Roadmap Generation, Multi-Agent, DPO Evaluator, Structured Content Generation, RoadMap Benchmark
+**Keywords**: Research Roadmap Generation, Multi-Agent, DPO Evaluator, Structured Content Generation, RoadMap Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/](https://en.papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/)  
 
 ## TL;DR
 This paper proposes the RoadMap research roadmap generation benchmark and the RoadMapper multi-agent system, which forms a closed loop consisting of knowledge retrieval, logic/granularity critiques, revision, and a DPO evaluator. On complex Chinese and English research problems, it improves performance by an average of 7-9 points compared to direct prompting and significantly reduces the time cost for experts to design roadmaps.

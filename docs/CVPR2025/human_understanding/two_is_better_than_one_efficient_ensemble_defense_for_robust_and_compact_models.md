@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59315d93c44dbfaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two is Better than One: Efficient Ensemble Defense for Robust and Compact Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.04747](https://arxiv.org/abs/2504.04747)  
 **Code**: None  
 **Area**: Human Understanding / Adversarial Robustness  
-**Keywords**: Ensemble Defense, Model Pruning, Adversarial Robustness, Robust Diversity, Compression
+**Keywords**: Ensemble Defense, Model Pruning, Adversarial Robustness, Robust Diversity, Compression  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/](https://en.papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/)  
 
 ## TL;DR
 

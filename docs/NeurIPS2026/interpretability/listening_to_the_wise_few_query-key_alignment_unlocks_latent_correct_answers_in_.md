@@ -14,12 +14,16 @@ tags:
 content_hash: 51e5b581c465ab11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_query-key_alignment_unlocks_latent_correct_answers_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_query-key_alignment_unlocks_latent_correct_answers_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Listening to the Wise Few: Query-Key Alignment Unlocks Latent Correct Answers in Large Language Models
 
 **Conference**: NeurIPS2026 (task-list placement; this note uses arXiv v2)  
 **arXiv**: [2410.02343v2](https://arxiv.org/abs/2410.02343v2)  
 **Area**: Interpretability  
 **Keywords**: query–key alignment, select-and-copy heads, latent correct answers, multiple-choice question answering, attention-head calibration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_query-key_alignment_unlocks_latent_correct_answers_in_/](https://en.papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_query-key_alignment_unlocks_latent_correct_answers_in_/)  
 
 ## TL;DR
 

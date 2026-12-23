@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f1ad00392f84a369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debiased Sample Selection for Learning with Noisy Labels
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Debiased_Sample_Selection_for_Learning_with_Noisy_Labels_CVPR_2026_paper.html)  
 **Code**: https://github.com/Aliinton/DSS  
 **Area**: Noise Label Learning  
-**Keywords**: Noise Label Learning, Sample Selection, small-loss trick, confirmation bias, plug-and-play module
+**Keywords**: Noise Label Learning, Sample Selection, small-loss trick, confirmation bias, plug-and-play module  
+**Web**: [https://en.papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/](https://en.papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/)  
 
 ## TL;DR
 This paper identifies two types of confirmation bias inherent in the "small-loss-is-clean" sample selection strategy dominant in noisy label learning: class-level bias (easy-to-learn classes are over-selected while hard-to-learn classes are neglected) and instance-level bias (mislabeled samples with pseudo-low losses are memorized as clean samples). It proposes two plug-and-play modules, MDA (Marginal Distribution Adjustment) and CCS (Candidate Class Selection), to eliminate these biases. Combined as DSS, the approach consistently improves various selectors and SOTA pipelines on CIFAR-10/100 synthetic noise and real-world noise datasets including CIFAR-N, Clothing1M, and WebVision.

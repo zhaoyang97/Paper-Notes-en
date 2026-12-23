@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2a1482cd8a31fad7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/length-adaptive_interest_network_for_balancing_long_and_short_sequence_modeling_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/length-adaptive_interest_network_for_balancing_long_and_short_sequence_modeling_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Length-Adaptive Interest Network for Balancing Long and Short Sequence Modeling in CTR Prediction
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.19142](https://arxiv.org/abs/2601.19142)  
 **Code**: [FuxiCTR](https://github.com/reczoo/FuxiCTR)  
 **Area**: Recommender Systems
-**Keywords**: CTR prediction, sequence length adaptation, attention polarization, long/short sequence modeling, recommender systems
+**Keywords**: CTR prediction, sequence length adaptation, attention polarization, long/short sequence modeling, recommender systems  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/length-adaptive_interest_network_for_balancing_long_and_short_sequence_modeling_/](https://en.papernotes.org/AAAI2026/recommender/length-adaptive_interest_network_for_balancing_long_and_short_sequence_modeling_/)  
 
 ## TL;DR
 

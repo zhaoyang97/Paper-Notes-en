@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a09d7dfa17994ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/tokensqueeze_performance-preserving_compression_for_reasoning_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/tokensqueeze_performance-preserving_compression_for_reasoning_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenSqueeze: Performance-Preserving Compression for Reasoning LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.13223](https://arxiv.org/abs/2511.13223)  
 **Code**: [GitHub](https://github.com/zhangyx1122/TokenSqueeze)  
 **Area**: Model Compression
-**Keywords**: Reasoning Compression, Chain-of-Thought, Preference Learning, Long2Short, Large Language Models
+**Keywords**: Reasoning Compression, Chain-of-Thought, Preference Learning, Long2Short, Large Language Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/tokensqueeze_performance-preserving_compression_for_reasoning_llms/](https://en.papernotes.org/NeurIPS2025/model_compression/tokensqueeze_performance-preserving_compression_for_reasoning_llms/)  
 
 ## TL;DR
 

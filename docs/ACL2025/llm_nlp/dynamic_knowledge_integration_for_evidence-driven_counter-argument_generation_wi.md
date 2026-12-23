@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a46cf5750120eaa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Knowledge Integration for Evidence-Driven Counter-Argument Generation with Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.05328](https://arxiv.org/abs/2503.05328)  
 **Code**: [https://github.com/anaryegen/counter-argument-generation](https://github.com/anaryegen/counter-argument-generation)  
 **Area**: LLM/NLP - Counter-Argument Generation  
-**Keywords**: counter-argument, dynamic knowledge retrieval, LLM-as-Judge, argumentation, evidence-driven
+**Keywords**: counter-argument, dynamic knowledge retrieval, LLM-as-Judge, argumentation, evidence-driven  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/](https://en.papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/)  
 
 ## TL;DR
 A dynamic web knowledge retrieval framework is proposed to enhance the quality of LLM-generated counter-arguments. A new, moderately sized evaluation dataset (150 pairs) is constructed, and an LLM-as-a-Judge evaluation methodology is used to replace traditional reference-based metrics. Experimental results demonstrate that integrating external knowledge significantly improves the relevance, persuasiveness, and factuality of the generated content.

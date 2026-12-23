@@ -15,13 +15,17 @@ tags:
 - Planner Architecture
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/securing_ai_agents_with_information-flow_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/securing_ai_agents_with_information-flow_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Securing AI Agents with Information-Flow Control
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.23643](https://arxiv.org/abs/2505.23643)  
 **Code**: [https://github.com/microsoft/fides](https://github.com/microsoft/fides)  
 **Area**: Safety  
-**Keywords**: Agent Security, Indirect Prompt Injection, Information-Flow Control, Dynamic Taint Tracking, Planner Architecture
+**Keywords**: Agent Security, Indirect Prompt Injection, Information-Flow Control, Dynamic Taint Tracking, Planner Architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/securing_ai_agents_with_information-flow_control/](https://en.papernotes.org/NeurIPS2026/llm_safety/securing_ai_agents_with_information-flow_control/)  
 
 ## TL;DR
 Microsoft proposes Fides, the first dynamic Information-Flow Control (IFC) planning system for autonomous AI agents, which completely neutralizes indirect prompt injection attacks via deterministic policy checks, selective variable hiding, and quarantined constrained decoding while maintaining high multi-step task completion utility.

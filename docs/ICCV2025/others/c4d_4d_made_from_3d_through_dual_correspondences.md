@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5c2e9f158aeba281
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/c4d_4d_made_from_3d_through_dual_correspondences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/c4d_4d_made_from_3d_through_dual_correspondences/) for clean math rendering, diagrams, and cross-venue search.
+
 # C4D: 4D Made from 3D through Dual Correspondences
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.14960](https://arxiv.org/abs/2510.14960)  
 **Code**: [https://littlepure2333.github.io/C4D](https://littlepure2333.github.io/C4D)  
 **Area**: Other
-**Keywords**: 4D reconstruction, temporal correspondence, point tracking, motion segmentation, DUSt3R
+**Keywords**: 4D reconstruction, temporal correspondence, point tracking, motion segmentation, DUSt3R  
+**Web**: [https://en.papernotes.org/ICCV2025/others/c4d_4d_made_from_3d_through_dual_correspondences/](https://en.papernotes.org/ICCV2025/others/c4d_4d_made_from_3d_through_dual_correspondences/)  
 
 ## TL;DR
 This paper proposes C4D, a framework that upgrades existing 3D reconstruction paradigms to full 4D reconstruction by jointly capturing dual temporal correspondences — short-term optical flow and dynamic-aware long-term point tracking (DynPT) — on top of DUSt3R's 3D pointmap predictions. Motion masks are generated to separate static and dynamic regions. Three optimization objectives are introduced: camera motion alignment, camera trajectory smoothing, and point trajectory smoothing. The resulting system produces per-frame point clouds, camera parameters, and 2D/3D trajectories, achieving competitive performance across depth estimation, pose estimation, and point tracking tasks.

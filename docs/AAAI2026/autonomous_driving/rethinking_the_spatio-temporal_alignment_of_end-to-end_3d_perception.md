@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 5f03f602635442dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/rethinking_the_spatio-temporal_alignment_of_end-to-end_3d_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/rethinking_the_spatio-temporal_alignment_of_end-to-end_3d_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking the Spatio-Temporal Alignment of End-to-End 3D Perception
 
 **Conference**: AAAI2026  
@@ -22,6 +25,7 @@ content_hash: 5f03f602635442dd
 **Authors**: Xiaoyu Li, Peidong Li, Xian Wu et al.  
 **Area**: Autonomous Driving  
 **Keywords**: Spatio-temporal alignment, end-to-end 3D perception, multiple hypothesis motion models, autonomous driving, multi-object tracking  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/rethinking_the_spatio-temporal_alignment_of_end-to-end_3d_perception/](https://en.papernotes.org/AAAI2026/autonomous_driving/rethinking_the_spatio-temporal_alignment_of_end-to-end_3d_perception/)  
 
 ## TL;DR
 

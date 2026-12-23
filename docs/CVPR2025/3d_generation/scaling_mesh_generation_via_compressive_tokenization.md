@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8937a44b3364fb2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/scaling_mesh_generation_via_compressive_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/scaling_mesh_generation_via_compressive_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Mesh Generation via Compressive Tokenization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.07025](https://arxiv.org/abs/2411.07025)  
 **Code**: [https://whaohan.github.io/bpt](https://whaohan.github.io/bpt)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Mesh Generation, Compressive Representation, Autoregressive Transformer, High-polygon Mesh, Block Indexing
+**Keywords**: Mesh Generation, Compressive Representation, Autoregressive Transformer, High-polygon Mesh, Block Indexing  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/scaling_mesh_generation_via_compressive_tokenization/](https://en.papernotes.org/CVPR2025/3d_generation/scaling_mesh_generation_via_compressive_tokenization/)  
 
 ## TL;DR
 

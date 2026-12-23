@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 033a8c8f69af35ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuroNCAP: Photorealistic Closed-Loop Safety Testing for Autonomous Driving
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.07762](https://arxiv.org/abs/2404.07762)  
 **Code**: [https://github.com/atonderski/neuro-ncap](https://github.com/atonderski/neuro-ncap)  
 **Area**: Autonomous Driving  
-**Keywords**: closed-loop simulation, NeRF, safety testing, end-to-end planning, Euro NCAP
+**Keywords**: closed-loop simulation, NeRF, safety testing, end-to-end planning, Euro NCAP  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/](https://en.papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/)  
 
 ## TL;DR
 

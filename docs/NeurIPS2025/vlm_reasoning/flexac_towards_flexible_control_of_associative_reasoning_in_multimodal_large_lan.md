@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 932312525b09ddec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/flexac_towards_flexible_control_of_associative_reasoning_in_multimodal_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/flexac_towards_flexible_control_of_associative_reasoning_in_multimodal_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexAC: Towards Flexible Control of Associative Reasoning in Multimodal Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11190](https://arxiv.org/abs/2510.11190)  
 **Code**: [github.com/ylhz/FlexAC](https://github.com/ylhz/FlexAC)  
 **Area**: Multimodal VLM
-**Keywords**: hallucination control, creativity enhancement, associative reasoning, intermediate-layer intervention, steering vectors
+**Keywords**: hallucination control, creativity enhancement, associative reasoning, intermediate-layer intervention, steering vectors  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/flexac_towards_flexible_control_of_associative_reasoning_in_multimodal_large_lan/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/flexac_towards_flexible_control_of_associative_reasoning_in_multimodal_large_lan/)  
 
 ## TL;DR
 FlexAC identifies that associative reasoning in MLLMs is primarily encoded in intermediate layers. By extracting steering vectors from hallucinated responses and injecting them into intermediate-layer representations at inference time, it enables flexible control over faithfulness and creativity—reducing hallucination rate by 29% (CHAIR) and improving creativity by 5.8× (Creation-MMBench), all without any training.

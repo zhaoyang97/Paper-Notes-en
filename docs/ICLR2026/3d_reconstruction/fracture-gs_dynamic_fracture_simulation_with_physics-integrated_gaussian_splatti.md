@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1a711acb0ec80b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fracture-GS: Dynamic Fracture Simulation with Physics-Integrated Gaussian Splatting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zcAwK50ft0](https://openreview.net/forum?id=zcAwK50ft0)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Material Point Method, Dynamic Fracture, Collision Simulation, Physical Rendering
+**Keywords**: Gaussian Splatting, Material Point Method, Dynamic Fracture, Collision Simulation, Physical Rendering  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/](https://en.papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/)  
 
 ## TL;DR
 Fracture-GS unifies an "enhanced Collision-MPM" and a "fracture-aware 3D Gaussian continuum representation" into a pipeline from multi-view images to rendering. It specifically handles brittle fractures under extreme mechanical collisions. By using momentum-conserving interface forces to eliminate non-physical adhesion and MVEE Gaussian reconstruction to fill rendering holes at fracture interfaces, it significantly exceeds PhysGaussian and GIC in PSNR/LPIPS/FID and human-evaluated fracture fidelity.

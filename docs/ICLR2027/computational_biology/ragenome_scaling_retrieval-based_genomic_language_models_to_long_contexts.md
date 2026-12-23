@@ -14,6 +14,9 @@ content_hash: 6b4a39e0e16a31e9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAGenome: Scaling Retrieval-Based Genomic Language Models to Long Contexts
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=jIYf5Wz8b4](https://openreview.net/forum?id=jIYf5Wz8b4)  
 **Code**: [https://github.com/PanosAntoniadis/RAGenome](https://github.com/PanosAntoniadis/RAGenome)  
 **Area**: Computational Biology  
-**Keywords**: genomic language model, retrieval-augmented pretraining, long context, whole-genome alignment, variant effect prediction
+**Keywords**: genomic language model, retrieval-augmented pretraining, long context, whole-genome alignment, variant effect prediction  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/](https://en.papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/)  
 
 ## TL;DR
 RAGenome is the first retrieval-based genomic language model (gLM) that removes gap tokens from 100-vertebrate whole-genome alignments and combines alignment-column RoPE, phylogenetic budget sampling, and alternating local/cross-attention to scale explicit evolutionary pretraining 100x to 13,312 nt, improving BEND gene finding MCC from GPN-Star's 0.45 to 0.60 while retaining 0.87 AUROC on ClinVar pathogenic variant prioritization using only 168M parameters and 16,032 GPU hours.

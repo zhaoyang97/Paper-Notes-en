@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: dea1a5ec8227478b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/emergent_dexterity_via_diverse_resets_and_large-scale_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/emergent_dexterity_via_diverse_resets_and_large-scale_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Dexterity via Diverse Resets and Large-Scale Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **Code**: https://omnireset.github.io  
 **Area**: Robotic Dexterous Manipulation / Reinforcement Learning  
-**Keywords**: Dexterous manipulation, diverse resets, large-scale RL, sim-to-real, emergent behavior
+**Keywords**: Dexterous manipulation, diverse resets, large-scale RL, sim-to-real, emergent behavior  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/emergent_dexterity_via_diverse_resets_and_large-scale_reinforcement_learning/](https://en.papernotes.org/ICLR2026/robotics/emergent_dexterity_via_diverse_resets_and_large-scale_reinforcement_learning/)  
 
 ## TL;DR
 OmniReset enables the emergence of complex multi-stage dexterous manipulation strategies by automatically generating four types of diverse initial state distributions. Using Large-scale PPO in massively parallel simulations, it requires no human demonstrations, curricula, or task-specific rewards, and achieves zero-shot transfer to real robots.

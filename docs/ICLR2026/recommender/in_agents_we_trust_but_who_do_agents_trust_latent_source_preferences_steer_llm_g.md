@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 62afda37f99a610c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/in_agents_we_trust_but_who_do_agents_trust_latent_source_preferences_steer_llm_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/in_agents_we_trust_but_who_do_agents_trust_latent_source_preferences_steer_llm_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # In Agents We Trust, but Who Do Agents Trust? Latent Source Preferences Steer LLM Generations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.15456](https://arxiv.org/abs/2602.15456)  
 **Area**: Recommender Systems / LLM Bias Analysis  
-**Keywords**: LLM Agent, Information Source Preference, Trust Bias, Brand Perception, Recommender Systems
+**Keywords**: LLM Agent, Information Source Preference, Trust Bias, Brand Perception, Recommender Systems  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/in_agents_we_trust_but_who_do_agents_trust_latent_source_preferences_steer_llm_g/](https://en.papernotes.org/ICLR2026/recommender/in_agents_we_trust_but_who_do_agents_trust_latent_source_preferences_steer_llm_g/)  
 
 ## TL;DR
 

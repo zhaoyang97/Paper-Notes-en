@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7a029c8b92f15c4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/neural_graph_matching_improves_retrieval_augmented_generation_in_molecular_machi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/neural_graph_matching_improves_retrieval_augmented_generation_in_molecular_machi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Graph Matching Improves Retrieval Augmented Generation in Molecular Machine Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2502.17874](https://arxiv.org/abs/2502.17874)  
 **Code**: [coleygroup/ms-pred](https://github.com/coleygroup/ms-pred)  
 **Area**: Molecular Machine Learning / Graph Matching / Retrieval-Augmented Generation  
-**Keywords**: Neural Graph Matching, RAG, Mass Spectrometry Simulation, Molecular Fragment DAG, GNN, MARASON
+**Keywords**: Neural Graph Matching, RAG, Mass Spectrometry Simulation, Molecular Fragment DAG, GNN, MARASON  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/neural_graph_matching_improves_retrieval_augmented_generation_in_molecular_machi/](https://en.papernotes.org/ICML2025/computational_biology/neural_graph_matching_improves_retrieval_augmented_generation_in_molecular_machi/)  
 
 ## TL;DR
 

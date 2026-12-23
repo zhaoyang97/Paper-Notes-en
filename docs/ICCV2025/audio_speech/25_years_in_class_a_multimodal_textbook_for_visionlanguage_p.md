@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1e38f433e4d629c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # 2.5 Years in Class: A Multimodal Textbook for Vision-Language Pretraining
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: 1e38f433e4d629c7
 **Code**: [GitHub](https://github.com/DAMO-NLP-SG/multimodal_textbook) (open-sourced)  
 **Authors**: Wenqi Zhang, Hang Zhang, Xin Li, Jiashuo Sun, Yongliang Shen, Weiming Lu, Deli Zhao, Yueting Zhuang, Lidong Bing (Zhejiang University & Alibaba DAMO Academy)
 **Area**: Audio & Speech
-**Keywords**: multimodal textbook, interleaved image-text corpus, instructional videos, VLM pretraining, in-context learning
+**Keywords**: multimodal textbook, interleaved image-text corpus, instructional videos, VLM pretraining, in-context learning  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/](https://en.papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/)  
 
 ## TL;DR
 

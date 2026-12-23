@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5f2344ff6b5830e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/modular_sentence_encoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/modular_sentence_encoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modular Sentence Encoders: Separating Language Specialization from Cross-Lingual Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.14878](https://arxiv.org/abs/2407.14878)  
 **Area**: Multilingual Translation  
 **Keywords**: multilingual sentence encoders, modular training, curse of multilinguality, cross-lingual alignment, adapters  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/modular_sentence_encoders/](https://en.papernotes.org/ACL2025/multilingual_mt/modular_sentence_encoders/)  
 
 ## TL;DR
 

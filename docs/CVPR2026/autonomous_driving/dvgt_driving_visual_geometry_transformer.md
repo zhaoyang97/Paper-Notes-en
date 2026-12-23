@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7f02c3c3b6a096c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/dvgt_driving_visual_geometry_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/dvgt_driving_visual_geometry_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # DVGT: Driving Visual Geometry Transformer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7f02c3c3b6a096c0
 **Code**: https://github.com/wzzheng/DVGT  
 **Area**: Autonomous Driving  
 **Keywords**: Visual Geometry, Dense Point Cloud Reconstruction, Autonomous Perception, Spatio-temporal Attention, Ego-pose  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/dvgt_driving_visual_geometry_transformer/](https://en.papernotes.org/CVPR2026/autonomous_driving/dvgt_driving_visual_geometry_transformer/)  
 
 ## TL;DR
 DVGT is a visual geometry Transformer designed for autonomous driving. It takes a sequence of multi-frame multi-view images without pose information as input and end-to-end directly predicts **metric-scale** global dense 3D point cloud maps relative to the first frame's ego-coordinate system along with per-frame ego-poses. It requires no camera intrinsics/extrinsics and no post-hoc LiDAR-based scale alignment, outperforming both general geometry models (VGGT, CUT3R, MapAnything) and driving-specific models (Driv3R) across five driving datasets.

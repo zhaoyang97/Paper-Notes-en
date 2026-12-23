@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 22de8f856b449672
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/talklora_communication-aware_mixture_of_low-rank_adaptation_for_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/talklora_communication-aware_mixture_of_low-rank_adaptation_for_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # TalkLoRA: Communication-Aware Mixture of Low-Rank Adaptation for Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2604.06291](https://arxiv.org/abs/2604.06291)  
 **Code**: [GitHub](https://github.com/why0129/TalkLoRA)  
 **Area**: Model Compression  
-**Keywords**: LoRA, MoE, Parameter-Efficient Fine-Tuning, Expert Communication, Routing Equilibrium, Talking Module
+**Keywords**: LoRA, MoE, Parameter-Efficient Fine-Tuning, Expert Communication, Routing Equilibrium, Talking Module  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/talklora_communication-aware_mixture_of_low-rank_adaptation_for_large_language_m/](https://en.papernotes.org/ACL2026/model_compression/talklora_communication-aware_mixture_of_low-rank_adaptation_for_large_language_m/)  
 
 ## TL;DR
 

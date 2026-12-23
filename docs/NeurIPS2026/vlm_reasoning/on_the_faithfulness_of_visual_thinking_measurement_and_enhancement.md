@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: b992439d36d22018
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Faithfulness of Visual Thinking: Measurement and Enhancement
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.23482](https://arxiv.org/abs/2510.23482)  
 **Code**: [https://github.com/EugeneLiu01/Faithful_Thinking_with_Image](https://github.com/EugeneLiu01/Faithful_Thinking_with_Image)  
 **Area**: VLM Reasoning  
-**Keywords**: Multimodal Chain-of-Thought, Visual Faithfulness, Causal Intervention, Sufficient-Component Cause Model, Reinforcement Fine-Tuning
+**Keywords**: Multimodal Chain-of-Thought, Visual Faithfulness, Causal Intervention, Sufficient-Component Cause Model, Reinforcement Fine-Tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/)  
 
 ## TL;DR
 Addressing the widespread unfaithfulness in multimodal chain-of-thought (MCoT) where models generate flawed visual evidence yet yield correct answers, this paper establishes a causal intervention and automated reliability/sufficiency evaluation pipeline, and introduces Sufficient-Component Cause Model (SCCM) learning to enforce minimal yet sufficient visual components via multiplicative gated RL rewards.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 50fe54c22a6f278c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/pvp_an_image_dataset_for_personalized/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/pvp_an_image_dataset_for_personalized/) for clean math rendering, diagrams, and cross-venue search.
+
 # PVP: An Image Dataset for Personalized Visual Persuasion with Persuasion Strategies, Viewer Characteristics, and Persuasiveness Ratings
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00481](https://arxiv.org/abs/2506.00481)  
 **Code**: [https://github.com/holi-lab/PVP_Personalized_Visual_Persuasion](https://github.com/holi-lab/PVP_Personalized_Visual_Persuasion)  
 **Area**: Others  
-**Keywords**: Visual Persuasion, Personalization, Persuasion Strategies, Psychological Traits, Dataset
+**Keywords**: Visual Persuasion, Personalization, Persuasion Strategies, Psychological Traits, Dataset  
+**Web**: [https://en.papernotes.org/ACL2025/others/pvp_an_image_dataset_for_personalized/](https://en.papernotes.org/ACL2025/others/pvp_an_image_dataset_for_personalized/)  
 
 ## TL;DR
 

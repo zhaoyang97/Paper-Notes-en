@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 677ee2152ea114a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dit360_high-fidelity_panoramic_image_generation_via_hybrid_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dit360_high-fidelity_panoramic_image_generation_via_hybrid_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiT360: High-Fidelity Panoramic Image Generation via Hybrid Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_DiT360_High-Fidelity_Panoramic_Image_Generation_via_Hybrid_Training_CVPR_2026_paper.html)  
 **Code**: https://github.com/Insta360-Research-Team/DiT360  
 **Area**: Diffusion Models / Panoramic Image Generation  
-**Keywords**: Panorama Generation, DiT/Flux, Hybrid Training, Equirectangular Projection (ERP), Cubemap Supervision
+**Keywords**: Panorama Generation, DiT/Flux, Hybrid Training, Equirectangular Projection (ERP), Cubemap Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dit360_high-fidelity_panoramic_image_generation_via_hybrid_training/](https://en.papernotes.org/CVPR2026/image_generation/dit360_high-fidelity_panoramic_image_generation_via_hybrid_training/)  
 
 ## TL;DR
 DiT360 does not focus on model architecture but instead uses "perspective + panoramic hybrid training" to address the scarcity of high-quality real-world panoramic data. It injects cross-domain knowledge via perspective guidance and panoramic refinement at the image level (pre-VAE) and enforces geometric consistency via circular padding, yaw loss, and cube loss at the token level (post-VAE). It achieves state-of-the-art performance on Matterport3D across 11 metrics (notably FID 42.88).

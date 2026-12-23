@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 28d815a7c87b63ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Differentiation in Deep Networks: A Theoretical Framework for Expressivity and Representational Diversity
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Neural_Differentiation_in_Deep_Networks_A_Theoretical_Framework_for_Expressivity_CVPR_2026_paper.html)  
 **Area**: Model Compression / Network Pruning / Expressivity Theory  
-**Keywords**: Neural Differentiation, Channel Importance, Structured Pruning, Representational Diversity, Provable Error Bounds
+**Keywords**: Neural Differentiation, Channel Importance, Structured Pruning, Representational Diversity, Provable Error Bounds  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/](https://en.papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/)  
 
 ## TL;DR
 This paper proposes a mathematical framework for "neural differentiation," utilizing a unified **Neural Differentiation Index (NDI)** (integrating spectral diversity, entropy information, and second-order curvature sensitivity) to quantify the functional uniqueness of each neuron/channel. It provides provable error bounds for pruning; the resulting algorithm, NDP, achieves accuracies comparable to or exceeding the Prev. SOTA on MNIST, CIFAR-10, Tiny-ImageNet, and ImageNet at higher sparsity rates.

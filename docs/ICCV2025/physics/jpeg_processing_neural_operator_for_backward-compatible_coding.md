@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 875855548890b48c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/physics/jpeg_processing_neural_operator_for_backward-compatible_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/physics/jpeg_processing_neural_operator_for_backward-compatible_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # JPEG Processing Neural Operator for Backward-Compatible Coding
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23521](https://arxiv.org/abs/2507.23521)  
 **Code**: [github.com/WooKyoungHan/JPNeO](https://github.com/WooKyoungHan/JPNeO)  
 **Area**: Scientific Computing
-**Keywords**: JPEG, Neural Operator, Backward Compatibility, Image Compression, Chroma Preservation
+**Keywords**: JPEG, Neural Operator, Backward Compatibility, Image Compression, Chroma Preservation  
+**Web**: [https://en.papernotes.org/ICCV2025/physics/jpeg_processing_neural_operator_for_backward-compatible_coding/](https://en.papernotes.org/ICCV2025/physics/jpeg_processing_neural_operator_for_backward-compatible_coding/)  
 
 ## TL;DR
 

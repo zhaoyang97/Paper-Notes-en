@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cf2caed6e589f9c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/can_dpo_learn_diverse_human_values_a_theoretical_scaling_law/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/can_dpo_learn_diverse_human_values_a_theoretical_scaling_law/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can DPO Learn Diverse Human Values? A Theoretical Scaling Law
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2408.03459](https://arxiv.org/abs/2408.03459)  
 **Code**: [https://github.com/shawn-im/dpo-diverse](https://github.com/shawn-im/dpo-diverse)  
 **Area**: LLM Alignment Theory / DPO
-**Keywords**: DPO, value diversity, scaling law, generalization error, reward margin, preference learning theory
+**Keywords**: DPO, value diversity, scaling law, generalization error, reward margin, preference learning theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/can_dpo_learn_diverse_human_values_a_theoretical_scaling_law/](https://en.papernotes.org/NeurIPS2025/llm_alignment/can_dpo_learn_diverse_human_values_a_theoretical_scaling_law/)  
 
 ## TL;DR
 This paper establishes a theoretical generalization framework for DPO under diverse human value settings. By analyzing the dynamic trajectory of reward margins after a finite number of gradient steps, it proves that the number of samples required per value must grow logarithmically with the number of value categories $K$ (i.e., $Q = \Theta(\log K)$) to maintain generalization performance, thereby revealing the statistical cost of aligning with diverse societal values.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0ae08e566b9815f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Cylindrical Representation Hypothesis for Language Model Steering
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01844](https://arxiv.org/abs/2605.01844)  
 **Code**: https://github.com/mbzuai-nlp/CRH  
 **Area**: LLM/NLP / Representation Geometry / Interpretability  
-**Keywords**: Activation Steering, Linear Representation Hypothesis, Representation Geometry, Controllability, Concept Vectors
+**Keywords**: Activation Steering, Linear Representation Hypothesis, Representation Geometry, Controllability, Concept Vectors  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/](https://en.papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/)  
 
 ## TL;DR
 This paper proposes the Cylindrical Representation Hypothesis (CRH). By maintaining "concept linearity" while abandoning the orthogonality assumption of LRH, it demonstrates that the superposition of concept vectors naturally induces a cylindrical geometry consisting of an "axis + normal plane + sensitive sector." This provides the first geometric explanation for why activation steering is unpredictable at the sample level but observable at the group level.

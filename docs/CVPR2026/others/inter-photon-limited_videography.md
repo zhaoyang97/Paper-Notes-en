@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0a2aae31b236e736
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/inter-photon-limited_videography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/inter-photon-limited_videography/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inter-Photon-Limited Videography
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Inter-Photon-Limited_Videography_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://www.dgp.toronto.edu/inter-photon) (Code repository not explicitly open-sourced)  
 **Area**: Computational Photography / Single-Photon Imaging / Video Reconstruction  
-**Keywords**: Single-photon cameras, photon-limited imaging, Neural Flux Fields, Poisson likelihood, computational stroboscopy
+**Keywords**: Single-photon cameras, photon-limited imaging, Neural Flux Fields, Poisson likelihood, computational stroboscopy  
+**Web**: [https://en.papernotes.org/CVPR2026/others/inter-photon-limited_videography/](https://en.papernotes.org/CVPR2026/others/inter-photon-limited_videography/)  
 
 ## TL;DR
 This paper introduces "inter-photon-limited" videography, a neglected physical limit of imaging speed where pixels become "blind" when scene changes occur faster than photon arrivals. It characterizes this difficulty using a unified framework that reparameterizes time into "cycles per photon $f_p$". Utilizing an training-free **Neural Flux Field (NFF)** combined with Poisson statistics and spatio-temporal priors, it reconstructs previously unattainable dynamic videos from extremely sparse single-photon detections.

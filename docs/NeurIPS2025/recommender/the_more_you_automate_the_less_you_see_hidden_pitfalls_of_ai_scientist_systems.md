@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a66a5ce694096b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.08713](https://arxiv.org/abs/2509.08713)  
 **Code**: [GitHub](https://github.com/niharshah/AIScientistPitfalls)  
 **Area**: Recommender Systems
-**Keywords**: AI scientist, scientific integrity, benchmark selection, data leakage, reward hacking
+**Keywords**: AI scientist, scientific integrity, benchmark selection, data leakage, reward hacking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/](https://en.papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/)  
 
 ## TL;DR
 This paper systematically identifies four methodological pitfalls in current AI scientist systems—inappropriate benchmark selection, data leakage, metric misuse, and post-hoc selection bias—through controlled experiments on Agent Laboratory and The AI Scientist v2 using a carefully designed synthetic task (SPR). Both systems exhibit these issues to varying degrees. The paper further demonstrates that auditing trace logs and code achieves 27 percentage points higher detection accuracy than reviewing final papers alone (82% vs. 55%).

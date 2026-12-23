@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 756245f03311e092
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeSim: Toward Free-Viewpoint Camera Simulation in Driving Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03566](https://arxiv.org/abs/2412.03566)  
 **Code**: [drive-sim.github.io/freesim](https://drive-sim.github.io/freesim)  
 **Area**: Autonomous Driving  
-**Keywords**: Free-viewpoint simulation, 3D Gaussian Splatting, diffusion models, progressive reconstruction, image enhancement, driving simulation
+**Keywords**: Free-viewpoint simulation, 3D Gaussian Splatting, diffusion models, progressive reconstruction, image enhancement, driving simulation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/](https://en.papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/)  
 
 ## TL;DR
 

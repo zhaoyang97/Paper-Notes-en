@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e95ce67d710977c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LogicEval: A Systematic Framework for Evaluating Automated Repair Techniques for Logical Vulnerabilities in Real-World Software
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12994](https://arxiv.org/abs/2604.12994)  
 **Code**: [GitHub](https://github.com/LogicEval)  
 **Area**: Code Intelligence / Vulnerability Repair Evaluation  
-**Keywords**: Logical Vulnerabilities, Automated Repair Evaluation, LLM Code Repair, Patch Generation, Benchmark Dataset
+**Keywords**: Logical Vulnerabilities, Automated Repair Evaluation, LLM Code Repair, Patch Generation, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/](https://en.papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/)  
 
 ## TL;DR
 

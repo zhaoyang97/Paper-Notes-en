@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53ef1b76d136867d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/from_static_benchmarks_to_dynamic_protocol_agent-centric_text_anomaly_detection_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/from_static_benchmarks_to_dynamic_protocol_agent-centric_text_anomaly_detection_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Static Benchmarks to Dynamic Protocol: Agent-Centric Text Anomaly Detection for Evaluating LLM Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.23729](https://arxiv.org/abs/2602.23729)  
 **Code**: To be released  
 **Area**: AI Safety / Evaluation Methodology  
-**Keywords**: dynamic benchmark, text anomaly detection, agent-centric evaluation, LLM reasoning, teacher-student
+**Keywords**: dynamic benchmark, text anomaly detection, agent-centric evaluation, LLM reasoning, teacher-student  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/from_static_benchmarks_to_dynamic_protocol_agent-centric_text_anomaly_detection_/](https://en.papernotes.org/ICLR2026/llm_safety/from_static_benchmarks_to_dynamic_protocol_agent-centric_text_anomaly_detection_/)  
 
 ## TL;DR
 

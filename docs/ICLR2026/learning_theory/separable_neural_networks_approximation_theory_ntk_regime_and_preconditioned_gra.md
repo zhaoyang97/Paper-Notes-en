@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 9652365992cdfa55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Separable Neural Networks: Approximation Theory, NTK Regime, and Preconditioned Gradient Descent
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 9652365992cdfa55
 **Code**: https://github.com/YisiLuo/SepPGD  
 **Area**: Learning Theory / NTK / Optimization  
 **Keywords**: Separable Neural Networks, Universal Approximation, Neural Tangent Kernel, Spectral Bias, Preconditioned Gradient Descent  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/](https://en.papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/)  
 
 ## TL;DR
 The paper systematically establishes the theoretical foundation for Separable Neural Networks (SepNN): it proves that CP/TT/Tucker-type SepNNs possess universal approximation capabilities, derives their NTK regimes under infinite-width/infinite-rank and fixed-rank settings, and proposes SepPGD. This method utilizes low-dimensional separable preconditioning matrices to adjust the NTK spectrum, accelerating training convergence in grid-coordinate tasks such as Implicit Neural Representations (INR) and Physics-Informed Neural Networks (PINN).

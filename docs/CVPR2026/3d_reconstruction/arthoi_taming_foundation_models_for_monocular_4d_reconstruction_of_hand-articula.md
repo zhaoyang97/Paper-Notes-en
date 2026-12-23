@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6a621d5efcb9f00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArtHOI: Taming Foundation Models for Monocular 4D Reconstruction of Hand-Articulated-Object Interactions
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25791](https://arxiv.org/abs/2603.25791)  
 **Code**: [https://arthoi-reconstruction.github.io](https://arthoi-reconstruction.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Hand-Object Interaction, Articulated Object, 4D Reconstruction, Foundation Models, MLLM
+**Keywords**: Hand-Object Interaction, Articulated Object, 4D Reconstruction, Foundation Models, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/](https://en.papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/)  
 
 ## TL;DR
 ArtHOI introduces the first complete pipeline for reconstructing 4D interactions between hands and articulated objects (e.g., scissors, eyeglasses, laptops) from monocular RGB videos. By utilizing Adaptive Sampling Refinement (ASR) to optimize object metric scale and pose, alongside an MLLM-guided hand-object alignment method, it outperforms the RSRD baseline—which requires pre-scanned object geometry—across multiple datasets.

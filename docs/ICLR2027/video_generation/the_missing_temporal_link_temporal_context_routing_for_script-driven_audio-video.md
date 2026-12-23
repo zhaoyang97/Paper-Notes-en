@@ -14,13 +14,17 @@ content_hash: b409dd4761169d77
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.02367](https://arxiv.org/abs/2609.02367)  
 **OpenReview**: [https://openreview.net/forum?id=c0FkT35ydc](https://openreview.net/forum?id=c0FkT35ydc)  
 **Area**: Video Generation  
-**Keywords**: joint audio-video generation, script-driven generation, temporal context routing, multi-shot generation, cross-attention bias
+**Keywords**: joint audio-video generation, script-driven generation, temporal context routing, multi-shot generation, cross-attention bias  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/](https://en.papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/)  
 
 ## TL;DR
 This paper introduces Temporal Context Routing (TCR), a parameter-free, duration-normalized additive cross-attention bias paired with a coarse-to-fine 0.1 s script-refinement pipeline, mapping shot and dialogue timestamps directly onto the shared audio-video timeline to reduce Shot Boundary MAE by 96% (from 1.11 s to 0.042 s) and raise Dialogue Acc@0.5s from 28.3% to 84.1% over LTX-2.3 on 200 test scripts.

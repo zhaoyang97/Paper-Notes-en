@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c34e5cd5bc608a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/exploring_the_limits_of_strong_membership_inference_attacks_on_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/exploring_the_limits_of_strong_membership_inference_attacks_on_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring the Limits of Strong Membership Inference Attacks on Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18773](https://arxiv.org/abs/2505.18773)  
 **Code**: None (Internal experiments at Google DeepMind)  
 **Area**: AI Security
-**Keywords**: Membership Inference Attack, LLM Privacy, LiRA, Differential Privacy, Pre-trained Language Models
+**Keywords**: Membership Inference Attack, LLM Privacy, LiRA, Differential Privacy, Pre-trained Language Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/exploring_the_limits_of_strong_membership_inference_attacks_on_large_language_mo/](https://en.papernotes.org/NeurIPS2025/llm_safety/exploring_the_limits_of_strong_membership_inference_attacks_on_large_language_mo/)  
 
 ## TL;DR
 

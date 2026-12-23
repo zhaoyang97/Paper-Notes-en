@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e842f2f1fbf75df3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Equation Structure Learning with Adaptive Refinement (RESTART)
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z9TKJhLVKj](https://openreview.net/forum?id=z9TKJhLVKj)  
 **Code**: https://github.com/Liyunlun/RESTART  
 **Area**: Symbolic Regression / AI for Science / LLM Scientific Discovery  
-**Keywords**: Symbolic Regression, Equation Discovery, Boosting Residuals, Structure Library, LLM
+**Keywords**: Symbolic Regression, Equation Discovery, Boosting Residuals, Structure Library, LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/](https://en.papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/)  
 
 ## TL;DR
 RESTART fully integrates the scientific discovery closed loop of "Hypothesis—Experiment—Analysis" into symbolic regression. It employs a Transformer to provide a strong initial equation, explicitly models "unexplained" components of the current equation as boosting-style "exploration functions" for short-term targeted feedback, and distills successful refinements into a reusable code-based structure library for long-term knowledge. This approach outperforms existing SOTA on LLM-SRBench with lower error and higher recovery rates, approaching ground-truth forms on OOD data.

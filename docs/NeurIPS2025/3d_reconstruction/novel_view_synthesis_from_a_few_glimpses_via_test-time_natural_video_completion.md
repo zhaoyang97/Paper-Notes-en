@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e596105366b9e49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/novel_view_synthesis_from_a_few_glimpses_via_test-time_natural_video_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/novel_view_synthesis_from_a_few_glimpses_via_test-time_natural_video_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Novel View Synthesis from A Few Glimpses via Test-Time Natural Video Completion
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 7e596105366b9e49
 **Authors**: Yan Xu, Yixing Wang, Stella X. Yu
 **Code**: N/A  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Video Diffusion Models, 3D Gaussian Splatting, Sparse Input, Test-Time Inference
+**Keywords**: Novel View Synthesis, Video Diffusion Models, 3D Gaussian Splatting, Sparse Input, Test-Time Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/novel_view_synthesis_from_a_few_glimpses_via_test-time_natural_video_completion/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/novel_view_synthesis_from_a_few_glimpses_via_test-time_natural_video_completion/)  
 
 ## TL;DR
 

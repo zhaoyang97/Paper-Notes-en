@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8968daff2be84211
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/principlismqa_a_philosophy-grounded_approach_to_assessing_llm-human_clinical_med/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/principlismqa_a_philosophy-grounded_approach_to_assessing_llm-human_clinical_med/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrinciplismQA: A Philosophy-Grounded Approach to Assessing LLM-Human Clinical Medical Ethics Alignment
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2508.05132](https://arxiv.org/abs/2508.05132)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: Medical Ethics, Principlism, Clinical Decision Alignment, LLM Ethical Reasoning, Benchmark Evaluation
+**Keywords**: Medical Ethics, Principlism, Clinical Decision Alignment, LLM Ethical Reasoning, Benchmark Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/principlismqa_a_philosophy-grounded_approach_to_assessing_llm-human_clinical_med/](https://en.papernotes.org/ACL2026/medical_nlp/principlismqa_a_philosophy-grounded_approach_to_assessing_llm-human_clinical_med/)  
 
 ## TL;DR
 

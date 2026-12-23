@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 7f05116ea0519c9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # TextDiffuser-2: Unleashing the Power of Language Models for Text Rendering
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.16465](https://arxiv.org/abs/2311.16465)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/](https://en.papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/)  
 
 ## TL;DR
 

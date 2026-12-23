@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 218d50d5e68e2b32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Imperfective Paradox in Large Language Models
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 218d50d5e68e2b32
 **Code**: https://github.com/boleima/ImperfectiveParadox  
 **Area**: LLM (Other)  
 **Keywords**: Imperfective paradox, event semantics, teleological bias, Natural Language Inference, ImperfectiveNLI  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/](https://en.papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/)  
 
 ## TL;DR
 This paper evaluates whether LLMs understand that "doing something" does not necessarily imply "having finished something" using the newly constructed ImperfectiveNLI diagnostic set. It finds that open-source LLMs generally misjudge telic events as completed; prompt engineering merely oscillates between reducing completion hallucinations and preserving legitimate entailments, suggesting the core issue is the dominance of teleological priors during the reasoning phase.

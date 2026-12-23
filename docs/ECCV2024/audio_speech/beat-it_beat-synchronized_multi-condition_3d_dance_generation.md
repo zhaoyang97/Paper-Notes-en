@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bce5f7cb30e57d1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beat-It: Beat-Synchronized Multi-Condition 3D Dance Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07554](https://arxiv.org/abs/2407.07554)  
 **Code**: [Project Page](https://zikaihuangscut.github.io/Beat-It/)  
 **Area**: Audio & Speech  
-**Keywords**: Dance Generation, Beat Synchronization, Multi-Condition Diffusion, Keyframe Control, 3D Motion
+**Keywords**: Dance Generation, Beat Synchronization, Multi-Condition Diffusion, Keyframe Control, 3D Motion  
+**Web**: [https://en.papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/](https://en.papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/)  
 
 ## TL;DR
 

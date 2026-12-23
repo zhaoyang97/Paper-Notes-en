@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b6f8041fc94e4b7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmoDiffTalk: Emotion-aware Diffusion for Editable 3D Gaussian Talking Head
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b6f8041fc94e4b7c
 **Code**: https://liuchang883.github.io/EmoDiffTalk/ (Project Page)  
 **Area**: Human Understanding  
 **Keywords**: 3D Gaussian Splatting, Talking Head, Emotion Editing, Action Unit, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/](https://en.papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/)  
 
 ## TL;DR
 EmoDiffTalk maps the "emotion-to-expression" transformation onto the explainable Action Unit (AU) encoding space. It utilizes AU-prompted Gaussian diffusion to drive speech into fine-grained dynamic 3D Gaussian talking heads and implements "one-sentence emotion editing" via a text-to-AU controller. It surpasses Prev. SOTA in rendering fidelity, lip synchronization, and emotional controllability on EmoTalk3D and RenderMe-360.

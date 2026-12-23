@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 776b0f35e1125763
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffOP: Reinforcement Learning of Optimization-Based Control Policies via Implicit Policy Gradients
 
 **Conference**: AAAI2026
 **arXiv**: [2411.07484](https://arxiv.org/abs/2411.07484)  
 **Code**: [alwaysbyx/DiffOP](https://github.com/alwaysbyx/DiffOP)  
 **Area**: Reinforcement Learning
-**Keywords**: optimization-based control, implicit differentiation, policy gradient, model predictive control, bilevel optimization
+**Keywords**: optimization-based control, implicit differentiation, policy gradient, model predictive control, bilevel optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici/](https://en.papernotes.org/AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici/)  
 
 ## TL;DR
 

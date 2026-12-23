@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1de65c757149370
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/thermal-det_language-guided_cross-modal_distillation_for_open-vocabulary_thermal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/thermal-det_language-guided_cross-modal_distillation_for_open-vocabulary_thermal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thermal-Det: Language-Guided Cross-Modal Distillation for Open-Vocabulary Thermal Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ranasinghe_Thermal-Det_Language-Guided_Cross-Modal_Distillation_for_Open-Vocabulary_Thermal_Object_Detection_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Object Detection / Open-Vocabulary Detection / Cross-Modal Distillation  
-**Keywords**: Thermal Infrared Detection, Open-Vocabulary, Cross-Modal Distillation, Zero-Shot, Synthetic Data
+**Keywords**: Thermal Infrared Detection, Open-Vocabulary, Cross-Modal Distillation, Zero-Shot, Synthetic Data  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/thermal-det_language-guided_cross-modal_distillation_for_open-vocabulary_thermal/](https://en.papernotes.org/CVPR2026/object_detection/thermal-det_language-guided_cross-modal_distillation_for_open-vocabulary_thermal/)  
 
 ## TL;DR
 Thermal-Det utilizes "RGB-to-Thermal" translation to synthesize million-scale thermal data with text annotations for pre-training. It then employs a frozen RGB open-vocabulary detector as a teacher, transferring open-vocabulary capabilities to a thermal student through triple-path distillation (box/semantics/confidence). By combining a Thermal Text Alignment Head (TTAH) and thermal LLM caption supervision to calibrate the CLIP text space, it achieves **zero-shot open-vocabulary thermal detection without any thermal annotations**, outperforming RGB open-vocabulary detectors by 2–4% AP across 7 thermal benchmarks.

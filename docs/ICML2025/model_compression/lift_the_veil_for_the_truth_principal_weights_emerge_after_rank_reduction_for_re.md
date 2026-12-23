@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bc244cc8e191de9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIFT the Veil for the Truth: Principal Weights Emerge after Rank Reduction for Reliable Model Merging
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.00772](https://arxiv.org/abs/2506.00772)  
 **Code**: [github.com/zihanghliu/LIFT](https://github.com/zihanghliu/LIFT)  
 **Area**: Model Compression / Fine-tuning  
-**Keywords**: sparse fine-tuning, rank reduction, principal weights, LoRA, reasoning
+**Keywords**: sparse fine-tuning, rank reduction, principal weights, LoRA, reasoning  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/](https://en.papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/)  
 
 ## TL;DR
 It is discovered that the weights with the largest magnitude after low-rank approximation (Principal Weights) are the critical parameters for fine-tuning. LIFT is proposed, which updates only the top 5% of Principal Weights to outperform full-parameter fine-tuning on reasoning tasks while maintaining LoRA-level memory efficiency.

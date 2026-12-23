@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3d005974d1a8fc3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understand and Accelerate Memory Processing Pipeline for Large Language Model Inference
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3d005974d1a8fc3d
 **Code**: https://github.com/OswaldHe/HeteroLLM (Available)  
 **Area**: Information Retrieval / LLM Inference Acceleration / Heterogeneous Systems  
 **Keywords**: Long Context, Sparse Attention, RAG, Memory Processing Pipeline, GPU-FPGA  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer/](https://en.papernotes.org/ICML2026/information_retrieval/understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer/)  
 
 ## TL;DR
 This paper unifies optimizations for modern long-context LLM inference—such as sparse attention, RAG, and compressed context memory—into a four-stage "Prepare Memory → Compute Relevancy → Retrieval → Apply to Inference" memory processing pipeline. It quantitatively demonstrates that this pipeline accounts for 22%-97% of total latency and exhibits highly heterogeneous computational characteristics across stages. Based on these insights, a GPU-FPGA heterogeneous system is proposed: compute-intensive/regular operations remain on the GPU, while memory-intensive/sparse/irregular operations are offloaded to the FPGA. Evaluated on MI210 + Alveo U55C, the system achieves up to 2.2× end-to-end acceleration and a 4.7× reduction in energy consumption.

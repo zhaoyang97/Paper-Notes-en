@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45c941a1fb363e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/multi-modal_contrastive_masked_autoencoders_a_two-stage_progressive_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/multi-modal_contrastive_masked_autoencoders_a_two-stage_progressive_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Two-Stage Progressive Pre-training using Multi-Modal Contrastive Masked Autoencoders
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.02245](https://arxiv.org/abs/2408.02245)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: RGB-D pre-training, contrastive learning, masked autoencoders, denoising diffusion, knowledge distillation
+**Keywords**: RGB-D pre-training, contrastive learning, masked autoencoders, denoising diffusion, knowledge distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/multi-modal_contrastive_masked_autoencoders_a_two-stage_progressive_pre-training/](https://en.papernotes.org/CVPR2025/multimodal_vlm/multi-modal_contrastive_masked_autoencoders_a_two-stage_progressive_pre-training/)  
 
 ## TL;DR
 This paper proposes a progressive two-stage pre-training strategy. In the first stage, patch-level contrastive learning is used to align cross-modal representations of RGB and depth modalities. In the second stage, joint training of masked autoencoding, diffusion-inspired denoising, and feature distillation is conducted. This achieves a +1.3% mIoU improvement over Mask3D on ScanNet semantic segmentation and reaches SOTA performance on multiple RGB-D downstream tasks.

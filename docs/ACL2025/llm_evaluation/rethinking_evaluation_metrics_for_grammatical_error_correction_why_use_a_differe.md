@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f11d69b079f35d47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Evaluation Metrics for Grammatical Error Correction: Why Use a Different Evaluation Process than Human?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.09416](https://arxiv.org/abs/2502.09416)  
 **Code**: [gotutiyan/gec-metrics](https://github.com/gotutiyan/gec-metrics)  
 **Area**: LLM Evaluation  
-**Keywords**: Grammatical Error Correction Evaluation, TrueSkill, Meta-Evaluation, Sentence-level Comparison, Rank Aggregation
+**Keywords**: Grammatical Error Correction Evaluation, TrueSkill, Meta-Evaluation, Sentence-level Comparison, Rank Aggregation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/](https://en.papernotes.org/ACL2025/llm_evaluation/rethinking_evaluation_metrics_for_grammatical_error_correction_why_use_a_differe/)  
 
 ## TL;DR
 

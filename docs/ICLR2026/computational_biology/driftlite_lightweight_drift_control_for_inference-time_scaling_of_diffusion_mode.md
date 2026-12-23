@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96421b94816d5405
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriftLite: Lightweight Drift Control for Inference-Time Scaling of Diffusion Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21655](https://arxiv.org/abs/2509.21655)  
 **Code**: [https://github.com/yinuoren/DriftLite](https://github.com/yinuoren/DriftLite)  
 **Area**: Computational Biology  
-**Keywords**: Diffusion model inference adaptation, particle methods, drift control, Fokker-Planck equation, variance reduction
+**Keywords**: Diffusion model inference adaptation, particle methods, drift control, Fokker-Planck equation, variance reduction  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode/](https://en.papernotes.org/ICLR2026/computational_biology/driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode/)  
 
 ## TL;DR
 DriftLite proposes leveraging the degree of freedom between the drift and potential functions in the Fokker-Planck equation. By solving for an optimal control drift via a lightweight linear system to proactively stabilize particle weights, it addresses weight degradation in Sequential Monte Carlo with minimal cost, significantly outperforming Guidance-SMC baselines in Gaussian mixture, molecular system, and protein-ligand co-folding tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fa4bf7c949d7edf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel-Perfect Puppetry: Precision-Guided Enhancement for Face Image and Video Editing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8mHZWTeF3z](https://openreview.net/forum?id=8mHZWTeF3z)  
 **Code**: https://github.com/yl4467/flow_edit  
 **Area**: Video Generation  
-**Keywords**: Face Editing, Video Editing, Diffusion Models, Latent Geometry, Identity Preservation
+**Keywords**: Face Editing, Video Editing, Diffusion Models, Latent Geometry, Identity Preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/](https://en.papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/)  
 
 ## TL;DR
 FlowGuide explicitly extracts semantic directions induced by editing conditions in the diffusion UNet bottleneck as orthogonal bases, then uses the geometric alignment between the reconstruction and editing paths to dynamically correct the denoising noise. This enables more precise attribute modification in facial images and videos while preserving identity, background, and temporal consistency.

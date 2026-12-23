@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c65ec4fd1d5f49a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_pretraining/make_your_training_flexible_towards_deployment-efficient_video_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_pretraining/make_your_training_flexible_towards_deployment-efficient_video_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Make Your Training Flexible: Towards Deployment-Efficient Video Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.14237](https://arxiv.org/abs/2503.14237)  
 **Code**: [https://github.com/OpenGVLab/FluxViT](https://github.com/OpenGVLab/FluxViT)  
 **Area**: LLM Pretraining
-**Keywords**: Flexible Training, Token Optimization, Video Pretraining, Deployment Efficiency, Data Augmentation
+**Keywords**: Flexible Training, Token Optimization, Video Pretraining, Deployment Efficiency, Data Augmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_pretraining/make_your_training_flexible_towards_deployment-efficient_video_models/](https://en.papernotes.org/ICCV2025/llm_pretraining/make_your_training_flexible_towards_deployment-efficient_video_models/)  
 
 ## TL;DR
 This paper proposes Flux — a data augmentation tool that enables flexible video model training through flexible sampling grids and group-dynamic token selection, allowing a single model to operate efficiently across varying computational budgets. The paper further introduces a Token Optimization test-time paradigm that matches previous SOTA performance using only 1/4 of the tokens, saving approximately 90% of computation.

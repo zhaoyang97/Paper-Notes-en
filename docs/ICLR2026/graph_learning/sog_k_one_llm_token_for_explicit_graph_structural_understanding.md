@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b5a2074eaa0d8970
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # <SOG$_k$>: One LLM Token for Explicit Graph Structural Understanding
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: b5a2074eaa0d8970
 **Code**: https://github.com/Jingyao-Wu/SOG  
 **Area**: Graph Learning / GraphLLM  
 **Keywords**: structural token, graph structure understanding, GraphLLM, discrete topology encoding, structural hallucination  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/](https://en.papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/)  
 
 ## TL;DR
 This paper compresses the topology of an entire graph or target node into a single discrete structural token `<SOG$_k$>` that coexists with the native vocabulary of the LLM. By aligning this token with text tokens through structural QA, the method significantly enhances the graph structural understanding of LLMs in molecular graph and node classification tasks with minimal token overhead.

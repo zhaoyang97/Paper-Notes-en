@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5dfddf81dde18dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/benchmarking_long-context_language_models_on_long_code_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/benchmarking_long-context_language_models_on_long_code_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongCodeU: Benchmarking Long-Context Language Models on Long Code Understanding
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.04359](https://arxiv.org/abs/2503.04359)  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: long-context, code understanding, benchmark, code unit, dependency analysis
+**Keywords**: long-context, code understanding, benchmark, code unit, dependency analysis  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/benchmarking_long-context_language_models_on_long_code_understanding/](https://en.papernotes.org/ACL2025/code_intelligence/benchmarking_long-context_language_models_on_long_code_understanding/)  
 
 ## TL;DR
 

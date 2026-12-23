@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 186b616995839cef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Diffusion Model for Language Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.11564](https://arxiv.org/abs/2502.11564)  
 **Code**: [GitHub](https://github.com/harryjo97/RDLM)  
 **Area**: Generative Models / Language Modeling
-**Keywords**: [Riemannian diffusion, statistical manifold, discrete data, sphere, language model]
+**Keywords**: [Riemannian diffusion, statistical manifold, discrete data, sphere, language model]  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/](https://en.papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/)  
 
 ## TL;DR
 

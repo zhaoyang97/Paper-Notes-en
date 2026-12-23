@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac5e5d7c6af40388
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-CoT: Enhancing Granularity and Generalization in Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Meta-CoT_Enhancing_Granularity_and_Generalization_in_Image_Editing_CVPR_2026_paper.html)  
 **Code**: Open-sourced (Paper states code/benchmark/model released, specific URL TBD)  
 **Area**: Image Generation / Image Editing / Multimodal Reasoning  
-**Keywords**: Instruct-guided Image Editing, Chain-of-Thought, Task Decomposition, Meta-task, Reinforcement Learning Alignment
+**Keywords**: Instruct-guided Image Editing, Chain-of-Thought, Task Decomposition, Meta-task, Reinforcement Learning Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/)  
 
 ## TL;DR
 Addressing the dilemma where CoT in unified multimodal models for image editing is either "too vague" or "too specialized," Meta-CoT explicitly decomposes any single-image editing task into a triplet of "(Task, Target, Required Understanding)." It further breaks tasks down into 5 combinable "meta-task" bases and employs a "CoT-Editing Consistency" reward for RL alignment. This achieves a 15.8% overall improvement on a 21-category editing benchmark compared to a non-CoT baseline with the same data/parameters, generalizing to numerous unseen tasks by training on only 5 meta-tasks.

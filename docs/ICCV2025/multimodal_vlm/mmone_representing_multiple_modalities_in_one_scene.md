@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a5abf76aa077233
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/mmone_representing_multiple_modalities_in_one_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/mmone_representing_multiple_modalities_in_one_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMOne: Representing Multiple Modalities in One Scene
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.11129](https://arxiv.org/abs/2507.11129)  
 **Code**: [MMOne](https://github.com/Neal2020GitHub/MMOne)  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal scene representation, 3D Gaussian splatting, modality conflict, modality decomposition, thermal imaging
+**Keywords**: Multimodal scene representation, 3D Gaussian splatting, modality conflict, modality decomposition, thermal imaging  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/mmone_representing_multiple_modalities_in_one_scene/](https://en.papernotes.org/ICCV2025/multimodal_vlm/mmone_representing_multiple_modalities_in_one_scene/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8297ee4d5b173d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/rhcnet_residual-guided_hierarchical_calibration_network_for_robust_underwater_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/rhcnet_residual-guided_hierarchical_calibration_network_for_robust_underwater_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # RHCNet: Residual-Guided Hierarchical Calibration Network for Robust Underwater Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RHCNet_Residual-Guided_Hierarchical_Calibration_Network_for_Robust_Underwater_Object_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/YitengGuo/RHCNet  
 **Area**: Object Detection / Underwater Vision  
-**Keywords**: Underwater Object Detection, Residual Guidance, Feature Calibration, Clustering Prototype, Quality Focal Loss
+**Keywords**: Underwater Object Detection, Residual Guidance, Feature Calibration, Clustering Prototype, Quality Focal Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/rhcnet_residual-guided_hierarchical_calibration_network_for_robust_underwater_ob/](https://en.papernotes.org/CVPR2026/object_detection/rhcnet_residual-guided_hierarchical_calibration_network_for_robust_underwater_ob/)  
 
 ## TL;DR
 To address the three major challenges of underwater images—difficult foreground-background distinction, loss of structural details, and low contrast—this paper embeds a Residual-Guided Feature Enhancement module (RGFE) into ResNet-50 to retrieve edge textures in blurred areas. It then utilizes a Hierarchical Feature Calibration Pyramid (HFCP) to perform cross-scale alignment via a "calibrate-then-fuse" approach, and employs K-means clustering prototypes to segregate the foreground from chaotic backgrounds. Ultimately, it achieves AP scores of 70.53% and 53.35% on the DUO and UTDAC underwater benchmarks respectively, soundly outperforming previous state-of-the-art methods.

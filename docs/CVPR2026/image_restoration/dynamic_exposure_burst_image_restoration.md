@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83756107f9f97429
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Exposure Burst Image Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Dynamic_Exposure_Burst_Image_Restoration_CVPR_2026_paper.html)  
 **Code**: None (Only reuses [Burstormer](https://github.com/akshaydudhane16/Burstormer) as the restoration backbone)  
 **Area**: Image Restoration / Computational Photography  
-**Keywords**: Burst Image Restoration, Auto-exposure, Differentiable Simulation, Low-light Imaging, Non-uniform Exposure
+**Keywords**: Burst Image Restoration, Auto-exposure, Differentiable Simulation, Low-light Imaging, Non-uniform Exposure  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/](https://en.papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/)  
 
 ## TL;DR
 DEBIR integrates "predicting optimal exposure time for each burst frame" as a learnable module into the burst restoration pipeline for the first time. BAENet predicts the exposure time for each frame based on preview images, gain, and motion magnitude. A burst simulator differentiable with respect to exposure time connects it with the restoration network for end-to-end training. In low-light scenarios, the restoration PSNR is 0.28 dB higher than that of fixed exposure settings, and the effectiveness is validated on a real dual-camera system.

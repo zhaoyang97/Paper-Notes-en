@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a803d8948be21d35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supervised Reinforcement Learning: From Expert Trajectories to Step-wise Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.25992](https://arxiv.org/abs/2510.25992)  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: Reinforcement Learning, Supervised Learning, Step-wise Reasoning, Sequence Similarity Reward, Hard Problem Learning
+**Keywords**: Reinforcement Learning, Supervised Learning, Step-wise Reasoning, Sequence Similarity Reward, Hard Problem Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/](https://en.papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/)  
 
 ## TL;DR
 

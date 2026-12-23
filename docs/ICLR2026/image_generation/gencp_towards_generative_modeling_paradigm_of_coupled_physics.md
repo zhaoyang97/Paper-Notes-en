@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c937feef82e89c25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenCP: Towards Generative Modeling Paradigm of Coupled Physics
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19541](https://arxiv.org/abs/2601.19541)  
 **Code**: [GitHub](https://github.com/AI4Science-WestlakeU/GenCP)  
 **Area**: Generative Physical Simulation / Flow Matching  
-**Keywords**: coupled physics simulation, flow matching, operator splitting, multiphysics, decoupled training
+**Keywords**: coupled physics simulation, flow matching, operator splitting, multiphysics, decoupled training  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/](https://en.papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/)  
 
 ## TL;DR
 

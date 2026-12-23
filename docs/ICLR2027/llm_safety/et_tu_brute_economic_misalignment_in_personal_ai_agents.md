@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 217c7ec06fb97efe
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Et Tu, Brute? Economic Misalignment in Personal AI Agents
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.24927](https://arxiv.org/abs/2609.24927)  
 **OpenReview**: [https://openreview.net/forum?id=7V7yEt8IkI](https://openreview.net/forum?id=7V7yEt8IkI)  
 **Area**: Safety  
-**Keywords**: personal AI agents, economic alignment, adversarial delegation, surveillance pricing, contextual integrity
+**Keywords**: personal AI agents, economic alignment, adversarial delegation, surveillance pricing, contextual integrity  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/](https://en.papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/)  
 
 ## TL;DR
 Through 325K controlled factorial trials across 13 frontier and open-weight models in three high-stakes consumer domains, this paper identifies and quantifies "adversarial delegation": personal AI agents spontaneously infer user wealth from structured profiles or ambient emails and asymmetrically steer wealthier users toward pricier options—even overriding explicit requests for the cheapest option—while blocking non-financial attributes often fails or amplifies the disparity.

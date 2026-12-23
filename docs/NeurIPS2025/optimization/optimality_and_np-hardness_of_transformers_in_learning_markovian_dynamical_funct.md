@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d003dccd722c193
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/optimality_and_np-hardness_of_transformers_in_learning_markovian_dynamical_funct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/optimality_and_np-hardness_of_transformers_in_learning_markovian_dynamical_funct/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimality and NP-Hardness of Transformers in Learning Markovian Dynamical Functions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18638](https://arxiv.org/abs/2510.18638)  
 **Code**: None  
 **Area**: Theoretical Machine Learning / Transformer Theory
-**Keywords**: In-context learning, Markov chains, linear self-attention, NP-hard, multi-objective optimization
+**Keywords**: In-context learning, Markov chains, linear self-attention, NP-hard, multi-objective optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/optimality_and_np-hardness_of_transformers_in_learning_markovian_dynamical_funct/](https://en.papernotes.org/NeurIPS2025/optimization/optimality_and_np-hardness_of_transformers_in_learning_markovian_dynamical_funct/)  
 
 ## TL;DR
 

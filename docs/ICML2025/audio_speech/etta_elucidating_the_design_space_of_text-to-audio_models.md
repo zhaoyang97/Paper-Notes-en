@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22e831cadfa47ccd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETTA: Elucidating the Design Space of Text-to-Audio Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.19351](https://arxiv.org/abs/2412.19351)  
 **Code**: [https://github.com/NVIDIA/BigVGAN](https://github.com/NVIDIA/BigVGAN)  
 **Area**: Image Generation (Audio Generation)  
-**Keywords**: Text-to-Audio, Diffusion Models, Flow Matching, Design Space, Synthetic Data
+**Keywords**: Text-to-Audio, Diffusion Models, Flow Matching, Design Space, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/](https://en.papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/)  
 
 ## TL;DR
 ETTA systematically elucidates the design space (data, architecture, training objectives, and sampling strategies) of text-to-audio (TTA) models through large-scale experiments, and constructs the current state-of-the-art TTA model under public data based on these findings.

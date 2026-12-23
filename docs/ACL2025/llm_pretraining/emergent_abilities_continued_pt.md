@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: a1ef6d4a385b74ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/emergent_abilities_continued_pt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/emergent_abilities_continued_pt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Abilities of Large Language Models under Continued Pretraining for Language Adaptation
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: a1ef6d4a385b74ca
 **Code**: None  
 **Area**: LLM Pre-training  
 **Keywords**: Continued Pre-training, Language Adaptation, Emergent Abilities, Catastrophic Forgetting, In-Context Learning, Curriculum Learning, EMA  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/emergent_abilities_continued_pt/](https://en.papernotes.org/ACL2025/llm_pretraining/emergent_abilities_continued_pt/)  
 
 ## TL;DR
 

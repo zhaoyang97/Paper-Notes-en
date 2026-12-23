@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: 825035b4e10299db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Convergence Analysis of DDPM for General Distributions
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.27562](https://arxiv.org/abs/2510.27562)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, DDPM, Convergence Analysis, Non-uniform Lipschitz, Optimal Dimension Dependence
+**Keywords**: Diffusion Models, DDPM, Convergence Analysis, Non-uniform Lipschitz, Optimal Dimension Dependence  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/](https://en.papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/)  
 
 ## TL;DR
 This paper establishes a sharp convergence theory for the DDPM sampler under a relaxed non-uniform Lipschitz condition, proving a total variation convergence rate of $\widetilde{O}(\frac{\sqrt{d}\min\{L,\sqrt{d}\}}{T})$ (which reaches $\widetilde{O}(\frac{\sqrt{d}}{T})$ for common distributions where $L \le \mathrm{poly}(\log(dT))$), demonstrating for the first time that DDPM achieves the same $\sqrt{d}$ dimension dependence as deterministic DDIM alongside matching theoretical lower bounds.

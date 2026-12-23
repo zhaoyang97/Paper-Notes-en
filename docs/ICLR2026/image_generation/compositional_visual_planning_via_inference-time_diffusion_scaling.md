@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a9081d5391aa9274
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Visual Planning via Inference-Time Diffusion Scaling
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: a9081d5391aa9274
 **Project Page**: https://comp-visual-planning.github.io/  
 **Code**: Committed to open source (Reproducibility statement in Paper, including algorithms and benchmark)  
 **Area**: Robotics / Diffusion Planning / Inference-time Scaling  
-**Keywords**: Visual Planning, Compositional Diffusion, Factor Graphs, Message Passing, Inference-time Guidance
+**Keywords**: Visual Planning, Compositional Diffusion, Factor Graphs, Message Passing, Inference-time Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/](https://en.papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/)  
 
 ## TL;DR
 The authors freeze a pre-trained short-horizon video diffusion model and, at **inference time**, reformulate long-horizon planning as a chain-like factor graph of overlapping video segments. By performing synchronous and asynchronous message passing on **Tweedie clean estimates** (rather than noisy intermediate states) to enforce boundary consistency, they stitch short segments into globally coherent robotic manipulation plans without additional training, generalizing to start-goal combinations never seen during training.

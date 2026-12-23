@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b26129fa615cb904
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/opinion_maximization_in_social_networks_by_modifying_internal_opinions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/opinion_maximization_in_social_networks_by_modifying_internal_opinions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Opinion Maximization in Social Networks by Modifying Internal Opinions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17226](https://arxiv.org/abs/2510.17226)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: opinion dynamics, social networks, opinion maximization, random walk, asynchronous algorithm, structural centrality
+**Keywords**: opinion dynamics, social networks, opinion maximization, random walk, asynchronous algorithm, structural centrality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/opinion_maximization_in_social_networks_by_modifying_internal_opinions/](https://en.papernotes.org/NeurIPS2025/llm_nlp/opinion_maximization_in_social_networks_by_modifying_internal_opinions/)  
 
 ## TL;DR
 

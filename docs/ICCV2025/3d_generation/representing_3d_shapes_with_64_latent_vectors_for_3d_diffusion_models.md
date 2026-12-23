@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac9a461ae0d6f441
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/representing_3d_shapes_with_64_latent_vectors_for_3d_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/representing_3d_shapes_with_64_latent_vectors_for_3d_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representing 3D Shapes with 64 Latent Vectors for 3D Diffusion Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08737](https://arxiv.org/abs/2503.08737)  
 **Code**: [GitHub](https://github.com/join16/COD-VAE)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D VAE, Compact Latent Space, 3D Diffusion Models, Triplane Decoding, Token Pruning
+**Keywords**: 3D VAE, Compact Latent Space, 3D Diffusion Models, Triplane Decoding, Token Pruning  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/representing_3d_shapes_with_64_latent_vectors_for_3d_diffusion_models/](https://en.papernotes.org/ICCV2025/3d_generation/representing_3d_shapes_with_64_latent_vectors_for_3d_diffusion_models/)  
 
 ## TL;DR
 

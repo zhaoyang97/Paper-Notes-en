@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1af3b1451ec8221e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/dual_band_thermal_videography_separating_time-varying_reflection_and_emission_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/dual_band_thermal_videography_separating_time-varying_reflection_and_emission_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Band Thermal Videography: Separating Time-Varying Reflection and Emission Near Ambient Conditions
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.11334](https://arxiv.org/abs/2509.11334)  
 **Code**: [dual-band-thermal.github.io](https://dual-band-thermal.github.io)  
 **Area**: Others (Computational Imaging)  
-**Keywords**: Thermal imaging, Dual-band, Reflection-emission separation, Thermal radiation, Emissivity estimation
+**Keywords**: Thermal imaging, Dual-band, Reflection-emission separation, Thermal radiation, Emissivity estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/dual_band_thermal_videography_separating_time-varying_reflection_and_emission_ne/](https://en.papernotes.org/CVPR2026/others/dual_band_thermal_videography_separating_time-varying_reflection_and_emission_ne/)  
 
 ## TL;DR
 

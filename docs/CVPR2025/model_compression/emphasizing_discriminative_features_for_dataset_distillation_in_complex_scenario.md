@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34c23e6a70bfd8f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/emphasizing_discriminative_features_for_dataset_distillation_in_complex_scenario/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/emphasizing_discriminative_features_for_dataset_distillation_in_complex_scenario/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emphasizing Discriminative Features for Dataset Distillation in Complex Scenarios
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.17193](https://arxiv.org/abs/2410.17193)  
 **Code**: [https://github.com/NUS-HPC-AI-Lab/EDF](https://github.com/NUS-HPC-AI-Lab/EDF)  
 **Area**: Model Compression  
-**Keywords**: Dataset Distillation, Discriminative Features, Grad-CAM, Complex Scenarios, Common Pattern Dropout
+**Keywords**: Dataset Distillation, Discriminative Features, Grad-CAM, Complex Scenarios, Common Pattern Dropout  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/emphasizing_discriminative_features_for_dataset_distillation_in_complex_scenario/](https://en.papernotes.org/CVPR2025/model_compression/emphasizing_discriminative_features_for_dataset_distillation_in_complex_scenario/)  
 
 ## TL;DR
 Proposes the EDF method to address the performance degradation of dataset distillation in complex scenarios (ImageNet subsets). It introduces Common Pattern Dropout (discarding parameter gradients of low-loss common patterns in trajectory matching) and Discriminative Area Enhancement (utilizing Grad-CAM to scale up gradients of discriminative regions), achieving lossless compression on datasets such as ImageMeow/ImageYellow with only 23% of the data.

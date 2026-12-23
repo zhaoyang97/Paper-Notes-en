@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 252351ec6f708a61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Image-Dense Annotation Generation Model for Underwater Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21771](https://arxiv.org/abs/2503.21771)  
 **Code**: [https://github.com/HongkLin/TIDE](https://github.com/HongkLin/TIDE)  
 **Area**: Image Generation  
-**Keywords**: Underwater scenes, data synthesis, diffusion models, depth estimation, semantic segmentation
+**Keywords**: Underwater scenes, data synthesis, diffusion models, depth estimation, semantic segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/](https://en.papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/)  
 
 ## TL;DR
 This paper proposes TIDE, a unified text-to-image and dense annotation generation method. Relying solely on text as input, it simultaneously generates highly consistent underwater images, depth maps, and semantic masks. By ensuring consistency across multimodal outputs through Implicit Layout Sharing (ILS) and Time Adaptive Normalization (TAN) mechanisms, the synthesized SynTIDE dataset significantly enhances the performance of underwater depth estimation and semantic segmentation.

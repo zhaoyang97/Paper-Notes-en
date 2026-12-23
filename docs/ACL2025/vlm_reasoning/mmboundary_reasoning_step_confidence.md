@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 257ad4ccbfd3807e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMBoundary: Advancing MLLM Knowledge Boundary Awareness through Reasoning Step Confidence Calibration
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23224](https://arxiv.org/abs/2505.23224)  
 **Code**: [https://github.com/Zhitao-He/MMBoundary](https://github.com/Zhitao-He/MMBoundary)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal LLMs, Confidence Calibration, Reasoning Steps, Knowledge Boundary, Reinforcement Learning
+**Keywords**: Multimodal LLMs, Confidence Calibration, Reasoning Steps, Knowledge Boundary, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/](https://en.papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/)  
 
 ## TL;DR
 This paper proposes the MMBoundary framework, which inserts natural language confidence statements at each step of the reasoning chain (rather than offering confidence only after the final answer). It combines textual and cross-modal self-reward signals to estimate confidence, and utilizes a two-stage training paradigm of SFT and RL to achieve step-level confidence calibration, reducing the calibration error by an average of 7.5% and improving task accuracy by 8.3%.

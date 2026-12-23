@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a82793557a2aae08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/matched_crisp_edge_detection_using_end-to-end_matching-based_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/matched_crisp_edge_detection_using_end-to-end_matching-based_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatchED: Crisp Edge Detection Using End-to-End, Matching-based Supervision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20689](https://arxiv.org/abs/2602.20689)  
 **Code**: [https://cvpr26-matched.github.io](https://cvpr26-matched.github.io)  
 **Area**: Human Understanding / Edge Detection  
-**Keywords**: Edge detection, crisp edges, bipartite matching, plug-and-play, end-to-end training
+**Keywords**: Edge detection, crisp edges, bipartite matching, plug-and-play, end-to-end training  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/matched_crisp_edge_detection_using_end-to-end_matching-based_supervision/](https://en.papernotes.org/CVPR2026/human_understanding/matched_crisp_edge_detection_using_end-to-end_matching-based_supervision/)  
 
 ## TL;DR
 

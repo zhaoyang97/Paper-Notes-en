@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19073161d6a2b29d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/visual_generation_without_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/visual_generation_without_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Generation Without Guidance
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.15420](https://arxiv.org/abs/2501.15420)  
 **Code**: [https://github.com/thu-ml/GFT](https://github.com/thu-ml/GFT)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Classifier-Free Guidance, guidance-free generation, sampling efficiency, pseudo-temperature parameterization, distillation alternative
+**Keywords**: Classifier-Free Guidance, guidance-free generation, sampling efficiency, pseudo-temperature parameterization, distillation alternative  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/visual_generation_without_guidance/](https://en.papernotes.org/ICML2025/image_generation/visual_generation_without_guidance/)  
 
 ## TL;DR
 This work proposes Guidance-Free Training (GFT), which parameterizes the conditional model as a linear interpolation between a sampling network and an unconditional network. This enables direct training of guidance-free visual generative models from data, halving the sampling computation while matching the performance of CFG on five models (DiT, VAR, LlamaGen, MAR, and LDM).

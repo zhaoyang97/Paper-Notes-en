@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6aaa411f25e02e83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # PPLLaVA: Varied Video Sequence Understanding With Prompt Guidance
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LOLhTA51tr](https://openreview.net/forum?id=LOLhTA51tr)  
 **Code**: TBC  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Video LLM, Visual token compression, Prompt-guided pooling, CLIP, Long video understanding
+**Keywords**: Video LLM, Visual token compression, Prompt-guided pooling, CLIP, Long video understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/](https://en.papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/)  
 
 ## TL;DR
 To address the inefficiency caused by excessive visual tokens in Video LLMs, PPLLaVA utilizes a "prompt-video relevance map" calculated by CLIP as a dynamic 3D convolution kernel to compress tokens. This approach reduces visual sequences by up to 1/18 while preserving key information relevant to user instructions, achieving both speedup and performance gains across seven video understanding benchmarks.

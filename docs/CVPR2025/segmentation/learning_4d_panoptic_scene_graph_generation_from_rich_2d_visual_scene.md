@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7f5b5d5d763a0c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning 4D Panoptic Scene Graph Generation from Rich 2D Visual Scene
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15019](https://arxiv.org/abs/2503.15019)  
 **Code**: None  
 **Area**: Image Segmentation  
-**Keywords**: 4D Panoptic Scene Graph, Scene Graph Generation, Transfer Learning, Large Language Models, 3D Scene Understanding
+**Keywords**: 4D Panoptic Scene Graph, Scene Graph Generation, Transfer Learning, Large Language Models, 3D Scene Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/](https://en.papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/)  
 
 ## TL;DR
 This paper proposes a 4D panoptic scene graph generation framework based on 4D-LLMs and 2D-to-4D transfer learning. By utilizing chained scene graph inference, it leverages the open-vocabulary capabilities of LLMs and transfers dimension-invariant features from abundant 2D scene annotations to 4D scenes, significantly mitigating issues of data scarcity and limited vocabulary.

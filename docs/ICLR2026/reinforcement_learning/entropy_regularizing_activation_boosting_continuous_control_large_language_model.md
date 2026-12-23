@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 81dd8c9b6d7e9003
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/entropy_regularizing_activation_boosting_continuous_control_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/entropy_regularizing_activation_boosting_continuous_control_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropy Regularizing Activation: Boosting Continuous Control, Large Language Models, and Image Classification with Activation as Entropy Constraints
 
 **Conference**: ICLR 2026  
 **Code**: https://nothingbutbut.github.io/era  
 **Area**: Reinforcement Learning  
 **Keywords**: Entropy Regularization, Activation Function, Maximum Entropy Reinforcement Learning, Policy Entropy Constraint, LLM Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/entropy_regularizing_activation_boosting_continuous_control_large_language_model/](https://en.papernotes.org/ICLR2026/reinforcement_learning/entropy_regularizing_activation_boosting_continuous_control_large_language_model/)  
 
 ## TL;DR
 

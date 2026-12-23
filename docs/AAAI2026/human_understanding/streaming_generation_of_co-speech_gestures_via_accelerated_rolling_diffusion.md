@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 66bb19b4e894630b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Generation of Co-Speech Gestures via Accelerated Rolling Diffusion
 
 **Conference**: AAAI2026
 **arXiv**: [2503.10488](https://arxiv.org/abs/2503.10488)  
 **Code**: [GitHub](https://github.com/andrewbo29/co-speech-gestures-rolling-diffusion)  
 **Area**: Human Understanding
-**Keywords**: co-speech gestures, rolling diffusion, streaming generation, real-time, noise scheduling, motion synthesis
+**Keywords**: co-speech gestures, rolling diffusion, streaming generation, real-time, noise scheduling, motion synthesis  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/](https://en.papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/)  
 
 ## TL;DR
 This paper proposes a streaming co-speech gesture generation framework based on Rolling Diffusion, which converts arbitrary diffusion models into streaming gesture generators via a structured progressive noise schedule. It further introduces Rolling Diffusion Ladder Acceleration (RDLA) to achieve up to 4× speedup (200 FPS), comprehensively outperforming baselines on the ZEGGS and BEAT benchmarks.

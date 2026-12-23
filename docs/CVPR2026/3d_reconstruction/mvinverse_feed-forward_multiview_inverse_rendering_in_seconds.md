@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f292d5b5be02af0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVInverse: Feed-forward Multiview Inverse Rendering in Seconds
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MVInverse_Feed-forward_Multiview_Inverse_Rendering_in_Seconds_CVPR_2026_paper.html)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multiview Inverse Rendering, Feed-forward Prediction, Alternating Attention, SVBRDF, Consistency Fine-tuning
+**Keywords**: Multiview Inverse Rendering, Feed-forward Prediction, Alternating Attention, SVBRDF, Consistency Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/](https://en.papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/)  
 
 ## TL;DR
 MVInverse utilizes a VGGT-style alternating attention Transformer to simultaneously predict per-view consistent albedo, metallic, roughness, normal, and diffuse shading from multiview RGB sequences in a single feed-forward pass. This compresses multiview inverse rendering—which previously required minutes to hours of per-scene optimization—into seconds, while leveraging self-supervised consistency fine-tuning to ensure stable, flicker-free results on real-world videos.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 099821a99827928e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAPT: Test-Time Adversarial Prompt Tuning for Robust Inference in Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.13136](https://arxiv.org/abs/2411.13136)  
 **Code**: None  
 **Area**: Multimodal VLMs  
-**Keywords**: Adversarial Robustness, Test-time Defense, Prompt Tuning, VLM Safety, Zero-shot Inference
+**Keywords**: Adversarial Robustness, Test-time Defense, Prompt Tuning, VLM Safety, Zero-shot Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/](https://en.papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/)  
 
 ## TL;DR
 The first test-time adversarial defense method for VLMs. By minimizing the entropy consistency of multi-view augmentations and aligning adversarial-clean embedding statistics, it learns a defensive prompt for each test sample. With only a single optimization step, it improves the robustness of CLIP against AutoAttack from 0.1% to 48.9%.

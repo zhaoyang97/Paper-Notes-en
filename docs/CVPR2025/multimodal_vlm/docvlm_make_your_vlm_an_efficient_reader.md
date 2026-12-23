@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a73e049f86c890c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/) for clean math rendering, diagrams, and cross-venue search.
+
 # DocVLM: Make Your VLM an Efficient Reader
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08746](https://arxiv.org/abs/2412.08746)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Document Understanding, OCR Encoder, Token Compression, Model-Agnostic, Multi-Page Documents
+**Keywords**: Document Understanding, OCR Encoder, Token Compression, Model-Agnostic, Multi-Page Documents  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/](https://en.papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/)  
 
 ## TL;DR
 Proposes a model-agnostic OCR encoding module that compresses OCR-extracted text and layout information into 64 learned query tokens and injects them into a frozen VLM, significantly improving document understanding capabilities under extremely low visual token counts (up to +30.6 points on DocVQA) and generalizing zero-shot to multi-page documents.

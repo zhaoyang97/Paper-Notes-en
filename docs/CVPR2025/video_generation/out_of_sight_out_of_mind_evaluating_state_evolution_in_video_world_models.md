@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 01da6571118b8bb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/out_of_sight_out_of_mind_evaluating_state_evolution_in_video_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/out_of_sight_out_of_mind_evaluating_state_evolution_in_video_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13215](https://arxiv.org/abs/2603.13215)  
 **Code**: To be confirmed  
 **Area**: Video World Models  
-**Keywords**: World Model Evaluation, State Evolution, Physical Reasoning, Video Generation, Benchmark
+**Keywords**: World Model Evaluation, State Evolution, Physical Reasoning, Video Generation, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/out_of_sight_out_of_mind_evaluating_state_evolution_in_video_world_models/](https://en.papernotes.org/CVPR2025/video_generation/out_of_sight_out_of_mind_evaluating_state_evolution_in_video_world_models/)  
 
 ## TL;DR
 StEvo-Bench proposes a benchmark to evaluate the capabilities of video world models in "unobserved state evolution"—testing whether world models can continue to correctly reason about state changes when physical processes are unobserved (due to camera movement, occlusion, or turning off lights). The results reveal a severe "out of sight, out of mind" deficiency, with all current frontier models (e.g., Veo 3, Sora 2 Pro) achieving task success rates of less than 10%.

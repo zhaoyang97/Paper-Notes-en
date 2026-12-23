@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41a0cf588cb24c2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReasonEdit: Towards Reasoning-Enhanced Image Editing Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_ReasonEdit_Towards_Reasoning-Enhanced_Image_Editing_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/stepfun-ai/Step1X-Edit  
 **Area**: Diffusion Models / Image Editing / Multimodal VLM  
-**Keywords**: Instruction-based Image Editing, Reasoning Enhancement, Think-Edit-Reflect, Test-time Scaling, Multi-stage Training
+**Keywords**: Instruction-based Image Editing, Reasoning Enhancement, Think-Edit-Reflect, Test-time Scaling, Multi-stage Training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/](https://en.papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/)  
 
 ## TL;DR
 Existing instruction editing models based on "MLLM Encoder + Diffusion Decoder" often freeze the MLLM, leaving its reasoning capabilities underutilized. ReasonEdit unlocks the MLLM's "Thinking" (translating abstract instructions into concrete executable steps) and "Reflection" (multi-round self-inspection and deciding when to stop) through joint optimization. This forms a thinking–editing–reflection closed loop, delivering consistent performance gains across ImgEdit, GEdit, and Kris benchmarks on both Step1X-Edit and Qwen-Image-Edit backbones.

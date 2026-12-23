@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74296930446bf2f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPAMming Labels: Efficient Annotations for the Trackers of Tomorrow
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.11426](https://arxiv.org/abs/2404.11426)  
 **Code**: [https://research.nvidia.com/labs/dvl/projects/spam](https://research.nvidia.com/labs/dvl/projects/spam)  
 **Area**: Video Understanding (Multiple Object Tracking / Efficient Annotation)  
-**Keywords**: Multiple Object Tracking, Video Annotation Engine, Pseudo-labels, Active Learning, Graph Neural Networks
+**Keywords**: Multiple Object Tracking, Video Annotation Engine, Pseudo-labels, Active Learning, Graph Neural Networks  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/](https://en.papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/)  
 
 ## TL;DR
 

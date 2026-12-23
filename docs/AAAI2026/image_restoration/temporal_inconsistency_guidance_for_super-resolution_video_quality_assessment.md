@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87daecce211c8520
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/temporal_inconsistency_guidance_for_super-resolution_video_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/temporal_inconsistency_guidance_for_super-resolution_video_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Inconsistency Guidance for Super-resolution Video Quality Assessment
 
 **Conference**: AAAI 2026
 **arXiv**: [2412.18933](https://arxiv.org/abs/2412.18933)  
 **Code**: [Lighting-YXLI/TIG-SVQA-main](https://github.com/Lighting-YXLI/TIG-SVQA-main)  
 **Area**: Image Restoration
-**Keywords**: Video Quality Assessment, Super-Resolution, Temporal Inconsistency, Transformer, Visual Working Memory
+**Keywords**: Video Quality Assessment, Super-Resolution, Temporal Inconsistency, Transformer, Visual Working Memory  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/temporal_inconsistency_guidance_for_super-resolution_video_quality_assessment/](https://en.papernotes.org/AAAI2026/image_restoration/temporal_inconsistency_guidance_for_super-resolution_video_quality_assessment/)  
 
 ## TL;DR
 

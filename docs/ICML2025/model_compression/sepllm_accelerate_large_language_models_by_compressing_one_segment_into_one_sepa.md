@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f508c3ee794f654e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/) for clean math rendering, diagrams, and cross-venue search.
+
 # SepLLM: Accelerate Large Language Models by Compressing One Segment into One Separator
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.12094](https://arxiv.org/abs/2412.12094)  
 **Code**: [Project Homepage](https://sepllm.github.io)  
 **Area**: Signal Communication  
-**Keywords**: Sparse Attention, Separator Compression, KV Cache, Streaming Inference, Large Language Models
+**Keywords**: Sparse Attention, Separator Compression, KV Cache, Streaming Inference, Large Language Models  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/](https://en.papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/)  
 
 ## TL;DR
 

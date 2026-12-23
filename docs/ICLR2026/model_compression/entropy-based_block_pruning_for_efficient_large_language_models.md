@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8ade6fc65205436
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropy-Based Block Pruning for Efficient Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bzQvL797PS](https://openreview.net/forum?id=bzQvL797PS)  
 **Code**: https://github.com/SalesforceAIResearch/EntroDrop  
 **Area**: Model Compression  
-**Keywords**: Block-level Pruning, Entropy Increase Criterion, Efficient LLM Inference, Redundancy Analysis, Calibration Dataset
+**Keywords**: Block-level Pruning, Entropy Increase Criterion, Efficient LLM Inference, Redundancy Analysis, Calibration Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/](https://en.papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/)  
 
 ## TL;DR
 This paper proposes EntroDrop, which utilizes the "entropy increase" of hidden states instead of traditional cosine similarity to measure the redundancy of Transformer calculation blocks. It identifies a two-stage pattern in LLM hidden state entropy—"compression followed by expansion." By pruning blocks with the minimum entropy increase only during the expansion stage, the method removes 37.5% of attention layers in Llama3.1-8B while retaining 95%+ performance, consistently outperforming cosine similarity-based pruning methods.

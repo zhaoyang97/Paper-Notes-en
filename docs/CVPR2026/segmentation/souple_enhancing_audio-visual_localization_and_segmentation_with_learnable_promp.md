@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de1598bd9623bb50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/) for clean math rendering, diagrams, and cross-venue search.
+
 # SouPLe: Enhancing Audio-Visual Localization and Segmentation with Learnable Prompt Contexts
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22732](https://arxiv.org/abs/2603.22732)  
 **Code**: None  
 **Area**: Segmentation / Audio-Visual Localization  
-**Keywords**: Audio-visual localization, prompt learning, CLIP adaptation, sound source segmentation, contrastive learning
+**Keywords**: Audio-visual localization, prompt learning, CLIP adaptation, sound source segmentation, contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/](https://en.papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ content_hash: a86993ec463f62bd
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.34457](https://arxiv.org/abs/2609.34457)  
 **OpenReview**: [https://openreview.net/forum?id=AV3WQu1TNa](https://openreview.net/forum?id=AV3WQu1TNa)  
 **Area**: LLM Safety  
-**Keywords**: Neural Network Verification, Abstract Domain, Structured Zonotope, GPT-2, Certified Robustness
+**Keywords**: Neural Network Verification, Abstract Domain, Structured Zonotope, GPT-2, Certified Robustness  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models/](https://en.papernotes.org/ICLR2027/llm_safety/zonogpt_towards_an_abstract_domain_for_verifying_large_gpt_models/)  
 
 ## TL;DR
 ZonoGPT introduces a structured zonotope abstract domain for large GPT models that combines shared/local generator decomposition, post-block generator reduction, and fused Attention and LayerNorm transforms to maintain depth-independent memory, becoming the first verifier to scale to standard HuggingFace GPT-2 Medium (24 blocks, 300M+ parameters) and certifying 1,339 of 2,880 text and vision instances (46.5%) while all baselines certify none.

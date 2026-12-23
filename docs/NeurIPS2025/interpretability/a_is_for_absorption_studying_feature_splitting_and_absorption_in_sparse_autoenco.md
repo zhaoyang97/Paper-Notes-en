@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f771ec6cc9b53e0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/) for clean math rendering, diagrams, and cross-venue search.
+
 # A is for Absorption: Studying Feature Splitting and Absorption in Sparse Autoencoders
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2409.14507](https://arxiv.org/abs/2409.14507)  
 **Code**: [https://github.com/lasr-spelling/sae-spelling](https://github.com/lasr-spelling/sae-spelling)  
 **Area**: AI Safety / Interpretability / Mechanistic Interpretability
-**Keywords**: Sparse Autoencoder, Feature Absorption, Feature Splitting, Mechanistic Interpretability, LLM Internal Representations
+**Keywords**: Sparse Autoencoder, Feature Absorption, Feature Splitting, Mechanistic Interpretability, LLM Internal Representations  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/](https://en.papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/)  
 
 ## TL;DR
 This paper identifies and systematically studies the phenomenon of "feature absorption" in SAEs: apparently monosemantic SAE latents fail to activate on certain tokens because their feature directions are "absorbed" by more specific sub-latents. This is shown to be an inevitable consequence of hierarchical features combined with sparsity loss, posing a fundamental challenge to using SAEs for reliable LLM interpretation.

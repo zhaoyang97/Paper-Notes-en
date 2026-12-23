@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98f611c0f4b3161a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/tstm_temporal_segmentation_for_task-relevant_mask_in_visual_reinforcement_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/tstm_temporal_segmentation_for_task-relevant_mask_in_visual_reinforcement_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSTM: Temporal Segmentation for Task-relevant Mask in Visual Reinforcement Learning Generalization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_TSTM_Temporal_Segmentation_for_Task-relevant_Mask_in_Visual_Reinforcement_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/sduwcdd/tstm  
 **Area**: Reinforcement Learning / Visual Generalization  
-**Keywords**: Visual Reinforcement Learning, Generalization, Task-relevant Mask, Temporal Segmentation, Invariant Representation Learning
+**Keywords**: Visual Reinforcement Learning, Generalization, Task-relevant Mask, Temporal Segmentation, Invariant Representation Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/tstm_temporal_segmentation_for_task-relevant_mask_in_visual_reinforcement_learni/](https://en.papernotes.org/CVPR2026/reinforcement_learning/tstm_temporal_segmentation_for_task-relevant_mask_in_visual_reinforcement_learni/)  
 
 ## TL;DR
 TSTM utilizes an "encoder-temporal-decoder" segmentation network with ConvLSTM to extract task-relevant regions (masks) from continuous multi-frame observations. Combined with VICReg-style invariant representation learning and policy consistency constraints for SAC training, it achieves SOTA generalization performance on the DMC-GB video easy/hard benchmarks.

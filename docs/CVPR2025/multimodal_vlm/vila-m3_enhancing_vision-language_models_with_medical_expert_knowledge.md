@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15c755effc350fc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/vila-m3_enhancing_vision-language_models_with_medical_expert_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/vila-m3_enhancing_vision-language_models_with_medical_expert_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # VILA-M3: Enhancing Vision-Language Models with Medical Expert Knowledge
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.12915](https://arxiv.org/abs/2411.12915)  
 **Code**: [https://github.com/Project-MONAI/VLM](https://github.com/Project-MONAI/VLM)  
 **Area**: Multimodal VLM  
-**Keywords**: Medical VLM, Expert Model Integration, Instruction Fine-Tuning, Multi-Task Medical AI, Domain Knowledge Fusion
+**Keywords**: Medical VLM, Expert Model Integration, Instruction Fine-Tuning, Multi-Task Medical AI, Domain Knowledge Fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/vila-m3_enhancing_vision-language_models_with_medical_expert_knowledge/](https://en.papernotes.org/CVPR2025/multimodal_vlm/vila-m3_enhancing_vision-language_models_with_medical_expert_knowledge/)  
 
 ## TL;DR
 

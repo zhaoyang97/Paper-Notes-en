@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b664d8682fce45e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expert Heads: Robust Evidence Identification for Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1b664d8682fce45e
 **Code**: [Xuan-Van/ExpertHead](https://github.com/Xuan-Van/ExpertHead)  
 **Area**: Information Retrieval / Attention Interpretability  
 **Keywords**: Attention Heads, Evidence Identification, Position Sensitivity, Document Ranking, Hallucination Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/](https://en.papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/)  
 
 ## TL;DR
 By analyzing attention distributions under document permutation perturbations, the authors identify a small subset of "Expert Heads" that consistently focus on gold documents regardless of their position. Using these heads' votes as a zero-shot signal for document retrieval and ranking significantly outperforms dense retrievers on HotpotQA, 2Wiki, and MuSiQue.

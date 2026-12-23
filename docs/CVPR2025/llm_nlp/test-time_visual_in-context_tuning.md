@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 101a631aa3bb1e9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/test-time_visual_in-context_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/test-time_visual_in-context_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Visual In-Context Tuning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21777](https://arxiv.org/abs/2503.21777)  
 **Code**: [https://github.com/Jiahao000/VICT](https://github.com/Jiahao000/VICT)  
 **Area**: LLM/NLP  
-**Keywords**: In-context learning, Test-time training, Cycle consistency, Distribution shift, Painter
+**Keywords**: In-context learning, Test-time training, Cycle consistency, Distribution shift, Painter  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/test-time_visual_in-context_tuning/](https://en.papernotes.org/CVPR2025/llm_nlp/test-time_visual_in-context_tuning/)  
 
 ## TL;DR
 This paper proposes Visual In-Context Tuning (VICT), which performs one-shot adaptation of visual in-context learning models (e.g., Painter) at test time by flipping the roles of task prompts and test samples and utilizing cycle consistency loss, significantly improving generalization under distribution shifts.

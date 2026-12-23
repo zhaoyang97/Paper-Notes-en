@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c11998874f2a35da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenKnowSub: Improving Modularity and Reusability of LLMs through General Knowledge Subtraction
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.10939](https://arxiv.org/abs/2505.10939)  
 **Code**: [https://github.com/saharsamr/Modular-LLM](https://github.com/saharsamr/Modular-LLM)  
 **Area**: Modular LLMs / Parameter-Efficient Transfer Learning  
-**Keywords**: LoRA, General Knowledge Subtraction, Arrow Routing, Zero-Shot Transfer, Modularity
+**Keywords**: LoRA, General Knowledge Subtraction, Arrow Routing, Zero-Shot Transfer, Modularity  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/](https://en.papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/)  
 
 ## TL;DR
 

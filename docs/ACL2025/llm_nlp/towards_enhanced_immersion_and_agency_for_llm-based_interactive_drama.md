@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bdbf90abe0112ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/towards_enhanced_immersion_and_agency_for_llm-based_interactive_drama/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/towards_enhanced_immersion_and_agency_for_llm-based_interactive_drama/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Enhanced Immersion and Agency for LLM-based Interactive Drama
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.17878](https://arxiv.org/abs/2502.17878)  
 **Code**: [GitHub](https://github.com/gingasan/interactive-drama)  
 **Area**: LLM NLP  
-**Keywords**: Interactive Drama, Immersion, Agency, Script Generation, Role-Playing Agent
+**Keywords**: Interactive Drama, Immersion, Agency, Script Generation, Role-Playing Agent  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/towards_enhanced_immersion_and_agency_for_llm-based_interactive_drama/](https://en.papernotes.org/ACL2025/llm_nlp/towards_enhanced_immersion_and_agency_for_llm-based_interactive_drama/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94f973c653ee8d59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/kh_symmetry_understanding_of_3d_shapes_via_chirality_disentanglement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/kh_symmetry_understanding_of_3d_shapes_via_chirality_disentanglement/) for clean math rendering, diagrams, and cross-venue search.
+
 # χ: Symmetry Understanding of 3D Shapes via Chirality Disentanglement
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.05505](https://arxiv.org/abs/2508.05505)  
 **Code**: [Project Page](https://wei-kang-wang.github.io/chirality/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Chirality features, symmetry, shape matching, left-right disambiguation, 2D foundation model distillation
+**Keywords**: Chirality features, symmetry, shape matching, left-right disambiguation, 2D foundation model distillation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/kh_symmetry_understanding_of_3d_shapes_via_chirality_disentanglement/](https://en.papernotes.org/ICCV2025/3d_understanding/kh_symmetry_understanding_of_3d_shapes_via_chirality_disentanglement/)  
 
 ## TL;DR
 

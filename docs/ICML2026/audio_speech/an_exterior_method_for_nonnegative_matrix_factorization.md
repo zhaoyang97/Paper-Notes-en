@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e2c1fbd1915c743
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/an_exterior_method_for_nonnegative_matrix_factorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/an_exterior_method_for_nonnegative_matrix_factorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Exterior Method for Nonnegative Matrix Factorization
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 7e2c1fbd1915c743
 **Code**: https://github.com/roychowdhuryresearch/eNMF  
 **Area**: Optimization  
 **Keywords**: Nonnegative Matrix Factorization, Exterior Point Method, ADMM, Orthogonal Rotation, HALS  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/an_exterior_method_for_nonnegative_matrix_factorization/](https://en.papernotes.org/ICML2026/audio_speech/an_exterior_method_for_nonnegative_matrix_factorization/)  
 
 ## TL;DR
 This paper proposes eNMF, which transforms NMF from "always staying inside the nonnegative orthogonal cone" to "approximating the nonnegative cone from the exterior of the rotation equivalence class of the unconstrained SVD optimal solution, followed by feasibility attainment and descent." It reaches lower reconstruction errors faster than 9 classes of NMF baselines on synthetic, text, audio, image, and recommendation data.

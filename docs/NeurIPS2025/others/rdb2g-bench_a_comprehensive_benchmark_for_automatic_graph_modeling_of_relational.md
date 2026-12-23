@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cfaee2d84846176f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/rdb2g-bench_a_comprehensive_benchmark_for_automatic_graph_modeling_of_relational/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/rdb2g-bench_a_comprehensive_benchmark_for_automatic_graph_modeling_of_relational/) for clean math rendering, diagrams, and cross-venue search.
+
 # RDB2G-Bench: A Comprehensive Benchmark for Automatic Graph Modeling of Relational Databases
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01360](https://arxiv.org/abs/2506.01360)  
 **Code**: [github.com/chlehdwon/RDB2G-Bench](https://github.com/chlehdwon/RDB2G-Bench)  
 **Area**: LLM Evaluation
-**Keywords**: relational databases, graph modeling, benchmark, graph neural networks, automatic modeling
+**Keywords**: relational databases, graph modeling, benchmark, graph neural networks, automatic modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/rdb2g-bench_a_comprehensive_benchmark_for_automatic_graph_modeling_of_relational/](https://en.papernotes.org/NeurIPS2025/others/rdb2g-bench_a_comprehensive_benchmark_for_automatic_graph_modeling_of_relational/)  
 
 ## TL;DR
 

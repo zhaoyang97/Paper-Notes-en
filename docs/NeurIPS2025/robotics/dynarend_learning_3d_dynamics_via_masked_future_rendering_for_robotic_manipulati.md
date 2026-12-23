@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 64486f95853c38ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/dynarend_learning_3d_dynamics_via_masked_future_rendering_for_robotic_manipulati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/dynarend_learning_3d_dynamics_via_masked_future_rendering_for_robotic_manipulati/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaRend: Learning 3D Dynamics via Masked Future Rendering for Robotic Manipulation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24261](https://arxiv.org/abs/2510.24261)  
 **Code**: Not released  
 **Area**: Robotics  
-**Keywords**: Representation Learning, Robotic Manipulation, Differentiable Rendering, Triplane, Dynamics Prediction, Pre-training
+**Keywords**: Representation Learning, Robotic Manipulation, Differentiable Rendering, Triplane, Dynamics Prediction, Pre-training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/dynarend_learning_3d_dynamics_via_masked_future_rendering_for_robotic_manipulati/](https://en.papernotes.org/NeurIPS2025/robotics/dynarend_learning_3d_dynamics_via_masked_future_rendering_for_robotic_manipulati/)  
 
 ## TL;DR
 

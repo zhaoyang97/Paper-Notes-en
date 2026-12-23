@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7447bb2c1a4fc605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # DTKG: Dual-Track Knowledge Graph-Verified Reasoning Framework for Multi-Hop QA
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.16302](https://arxiv.org/abs/2510.16302)  
 **Code**: https://anonymous.4open.science/r/DTKG-621F  
 **Area**: Graph Learning / Knowledge Graph / Multi-Hop QA / RAG  
-**Keywords**: Knowledge Graph, Multi-Hop Reasoning, Dual-Process Theory, Fact Verification, Path Pruning
+**Keywords**: Knowledge Graph, Multi-Hop Reasoning, Dual-Process Theory, Fact Verification, Path Pruning  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/](https://en.papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/)  
 
 ## TL;DR
 DTKG bisects multi-hop QA into "parallel fact verification vs. chain reasoning." It first routes questions to the appropriate branch using a few-shot classifier. The parallel branch verifies atomic facts using KG triples, while the chain branch performs DFS path expansion with scoring-based pruning on Wikidata. Combined with "task-aware" denoising, it achieves a performance gain of 5%–29.5% over single-strategy baselines like KGR and ToG across six datasets.

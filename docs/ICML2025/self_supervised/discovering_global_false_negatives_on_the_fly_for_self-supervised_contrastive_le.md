@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebcf03491892cc84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/discovering_global_false_negatives_on_the_fly_for_self-supervised_contrastive_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/discovering_global_false_negatives_on_the_fly_for_self-supervised_contrastive_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering Global False Negatives On the Fly for Self-supervised Contrastive Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2502.20612](https://arxiv.org/abs/2502.20612)  
 **Code**: [vibalcam/GloFND](https://github.com/vibalcam/GloFND)  
 **Area**: Contrastive Learning / Self-Supervised Learning  
-**Keywords**: Contrastive Learning, False Negative Discovery, Self-supervised Representation Learning, Global Threshold Optimization, SogCLR
+**Keywords**: Contrastive Learning, False Negative Discovery, Self-supervised Representation Learning, Global Threshold Optimization, SogCLR  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/discovering_global_false_negatives_on_the_fly_for_self-supervised_contrastive_le/](https://en.papernotes.org/ICML2025/self_supervised/discovering_global_false_negatives_on_the_fly_for_self-supervised_contrastive_le/)  
 
 ## TL;DR
 

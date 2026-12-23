@@ -14,13 +14,17 @@ content_hash: 82be228e5decdfc2
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private Mixing of Public Datasets Improves Private Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.06636](https://arxiv.org/abs/2610.06636)  
 **OpenReview**: [https://openreview.net/forum?id=7CCTaMlmaj](https://openreview.net/forum?id=7CCTaMlmaj)  
 **Area**: LLM Safety  
-**Keywords**: Differential Privacy, Public Pretraining, Data Mixing, DP-SGD, Convex Optimization
+**Keywords**: Differential Privacy, Public Pretraining, Data Mixing, DP-SGD, Convex Optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/](https://en.papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/)  
 
 ## TL;DR
 This paper introduces DP-MixMin, the first end-to-end differentially private pipeline for learning pretraining mixtures over multiple public datasets via low-dimensional private convex optimization, outperforming uniform pretraining and random search on medical X-ray classification (up to +0.037 macro AUC on NIH ChestX-ray14) and language modeling (up to 16% lower test perplexity on Enron under user-level DP).

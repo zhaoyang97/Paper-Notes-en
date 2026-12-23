@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4d825024f0c3302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Flat Facts to Sharp Hallucinations: Detecting Stubborn Errors via Gradient Sensitivity
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00939](https://arxiv.org/abs/2605.00939)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: stubborn hallucination, loss landscape, Hessian, gradient sensitivity, embedding perturbation
+**Keywords**: stubborn hallucination, loss landscape, Hessian, gradient sensitivity, embedding perturbation  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/](https://en.papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/)  
 
 ## TL;DR
 Ours shifts LLM hallucination detection from "analyzing output probabilities" to "analyzing loss landscape curvature"—measuring perturbations in gradient direction and magnitude by adding Gaussian noise to embeddings. Serving as a cheap proxy for the Hessian spectral radius, this method outperforms baselines like Entropy, Semantic Entropy, and EigenScore in AUROC across 12 model-dataset combinations.

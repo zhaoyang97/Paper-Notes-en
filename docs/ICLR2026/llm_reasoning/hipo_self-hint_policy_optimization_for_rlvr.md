@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7b80eb8b5c4748b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiPO: Self-Hint Policy Optimization for RLVR
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7b80eb8b5c4748b4
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Reinforcement Learning with Verifiable Rewards (RLVR)  
 **Keywords**: RLVR, GRPO, Sparse Reward, Self-hint, Exploration Stagnation, Tool-integrated Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/](https://en.papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/)  
 
 ## TL;DR
 HiPO extracts "prefixes" from accidentally successful trajectories within a training batch to serve as on-policy self-hints for resampling. This transforms sparse 0/1 rewards into dense contrastive learning signals, specifically addressing the "near-miss" problem and exploration stagnation in RLVR.

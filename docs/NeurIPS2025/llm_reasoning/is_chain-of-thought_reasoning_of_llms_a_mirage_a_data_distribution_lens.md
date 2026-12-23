@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecba1d05caa1d985
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Note 1: Is CoT a Hallucination? A Data Distribution Perspective
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.01191](https://arxiv.org/abs/2508.01191)  
 **Code**: [GitHub](https://github.com/ChengshuaiZhao0/DataAlchemy)  
 **Area**: LLM Reasoning
-**Keywords**: Chain-of-Thought, Data Distribution, Distribution Shift, DataAlchemy, Reasoning Capability
+**Keywords**: Chain-of-Thought, Data Distribution, Distribution Shift, DataAlchemy, Reasoning Capability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/)  
 
 ## TL;DR
 By constructing a fully controlled abstract environment DataAlchemy, this paper reveals that CoT reasoning is a form of hallucination — its effectiveness is entirely governed by training data distribution and proves extremely fragile under out-of-distribution scenarios.

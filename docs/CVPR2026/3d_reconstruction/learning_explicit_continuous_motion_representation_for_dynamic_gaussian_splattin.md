@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1be00d2854447680
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_explicit_continuous_motion_representation_for_dynamic_gaussian_splattin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_explicit_continuous_motion_representation_for_dynamic_gaussian_splattin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Explicit Continuous Motion Representation for Dynamic Gaussian Splatting from Monocular Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25058](https://arxiv.org/abs/2603.25058)  
 **Code**: [https://github.com/hhhddddddd/se3bsplinegs](https://github.com/hhhddddddd/se3bsplinegs)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic Gaussian Splatting, Monocular Video, SE(3) B-splines, Motion Representation, Novel View Synthesis
+**Keywords**: Dynamic Gaussian Splatting, Monocular Video, SE(3) B-splines, Motion Representation, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_explicit_continuous_motion_representation_for_dynamic_gaussian_splattin/](https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_explicit_continuous_motion_representation_for_dynamic_gaussian_splattin/)  
 
 ## TL;DR
 

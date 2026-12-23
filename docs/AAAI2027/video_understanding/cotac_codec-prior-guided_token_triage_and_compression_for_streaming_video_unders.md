@@ -12,6 +12,9 @@ tags:
 content_hash: d809b9caada2c73d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding
 
 **Conference**: AAAI 2027 (acceptance reported by the authors)  
@@ -19,6 +22,7 @@ content_hash: d809b9caada2c73d
 **Code**: [https://github.com/Yinghao-Pro/CoTAC](https://github.com/Yinghao-Pro/CoTAC)  
 **Area**: Video Understanding  
 **Keywords**: Streaming video understanding, codec priors, non-uniform sampling, visual tokens, KV cache  
+**Web**: [https://en.papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/](https://en.papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/)  
 
 ## TL;DR
 

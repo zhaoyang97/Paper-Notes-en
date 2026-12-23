@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3dea088a0964bff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformed Latent Variable Multi-Output Gaussian Processes
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05133](https://arxiv.org/abs/2605.05133)  
 **Code**: The paper does not provide an explicit repository address in the main text  
 **Area**: Computational Biology  
-**Keywords**: Multi-Output Gaussian Processes, Deep Kernels, Lipschitz Regularization, SVGP, Spectral Normalization
+**Keywords**: Multi-Output Gaussian Processes, Deep Kernels, Lipschitz Regularization, SVGP, Spectral Normalization  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/](https://en.papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/)  
 
 ## TL;DR
 This paper proposes T-LVMOGP: it transforms the core modeling problem of Multi-Output Gaussian Processes (MOGP)—the construction of cross-output covariance $k_{p,p'}(x, x')$—into "computing an inner product with a single scalar base kernel in a Lipschitz-regularized RCNN embedding space." Fully integrated into the SVGP framework, it enables MOGP to handle $P > 10,000$ outputs (including spatial transcriptomics data with ZINB likelihoods) with high scalability and expressivity for the first time, while comprehensively outperforming baselines such as SV-LMC, OILMM, and GS-LVMOGP.

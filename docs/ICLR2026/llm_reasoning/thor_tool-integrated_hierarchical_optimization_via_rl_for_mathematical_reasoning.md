@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f67ca6ef5a8e9feb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/thor_tool-integrated_hierarchical_optimization_via_rl_for_mathematical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/thor_tool-integrated_hierarchical_optimization_via_rl_for_mathematical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # THOR: Tool-Integrated Hierarchical Optimization via RL for Mathematical Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.13761](https://arxiv.org/abs/2509.13761)  
 **Code**: [GitHub](https://github.com/JingMog/THOR)  
 **Area**: LLM Reasoning  
-**Keywords**: tool-integrated reasoning, hierarchical RL, GRPO, code generation, self-correction, mathematical reasoning
+**Keywords**: tool-integrated reasoning, hierarchical RL, GRPO, code generation, self-correction, mathematical reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/thor_tool-integrated_hierarchical_optimization_via_rl_for_mathematical_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/thor_tool-integrated_hierarchical_optimization_via_rl_for_mathematical_reasoning/)  
 
 ## TL;DR
 

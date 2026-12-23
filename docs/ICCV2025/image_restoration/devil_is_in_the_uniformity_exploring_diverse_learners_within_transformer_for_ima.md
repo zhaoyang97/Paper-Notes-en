@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8b8313f7e6997e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Devil is in the Uniformity: Exploring Diverse Learners within Transformer for Image Restoration
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.20174](https://arxiv.org/abs/2503.20174)  
 **Code**: [https://github.com/joshyZhou/HINT](https://github.com/joshyZhou/HINT)  
 **Area**: Image Restoration
-**Keywords**: Image Restoration, Multi-Head Attention, Transformer, Low-Light Enhancement, Dehazing, Desnowing
+**Keywords**: Image Restoration, Multi-Head Attention, Transformer, Low-Light Enhancement, Dehazing, Desnowing  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/](https://en.papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/)  
 
 ## TL;DR
 Targeting the redundancy caused by uniform subspace allocation across heads in standard Multi-Head Attention (MHA), this paper proposes HINT, which introduces Hierarchical Multi-Head Attention (HMHA) and Query-Key Cache Updating (QKCU) to enhance inter-head diversity and interaction, achieving state-of-the-art results on 12 benchmarks across 5 image restoration tasks.

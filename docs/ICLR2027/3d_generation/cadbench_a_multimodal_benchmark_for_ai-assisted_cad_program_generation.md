@@ -14,6 +14,9 @@ content_hash: 62a3eed87bd39ffb
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=sl18wlwHr6](https://openreview.net/forum?id=sl18wlwHr6)  
 **Code**: [https://github.com/anniedoris/CADBench](https://github.com/anniedoris/CADBench)  
 **Area**: 3D Generation & Editing  
-**Keywords**: CAD program generation, multimodal benchmark, B-rep complexity stratification, modality shift robustness, geometric fidelity evaluation
+**Keywords**: CAD program generation, multimodal benchmark, B-rep complexity stratification, modality shift robustness, geometric fidelity evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/](https://en.papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/)  
 
 ## TL;DR
 CADBench introduces a unified multimodal benchmark for AI-assisted CAD program generation spanning six source families, 18,000 complexity-stratified and diversity-sampled parts, five clean and shifted 2D/3D input modalities, and six complementary metrics, benchmarking eleven specialized and general-purpose models across more than 1.4 million generated programs to expose failure modes in geometric complexity, modality shift, and metric-dependent rankings.

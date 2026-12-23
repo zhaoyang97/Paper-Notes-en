@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3af935f65c9f7eda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forget-It-All: Multi-Concept Machine Unlearning via Concept-Aware Neuron Masking
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.06163](https://arxiv.org/abs/2601.06163)  
 **Code**: https://github.com/kaiyuan02415/Forget-It-All (Available)  
 **Area**: AI Safety / Diffusion Model Unlearning / Model Sparsity  
-**Keywords**: Multi-concept machine unlearning, Text-to-image diffusion, Concept-sensitive neurons, Neuron masking, Training-free
+**Keywords**: Multi-concept machine unlearning, Text-to-image diffusion, Concept-sensitive neurons, Neuron masking, Training-free  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/](https://en.papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/)  
 
 ## TL;DR
 This paper proposes FIA, a training-free multi-concept unlearning framework. By utilizing "contrastive concept saliency + spatio-temporal sparse selection," it locates concept-sensitive neurons for each target concept. When fusing multi-concept masks, it explicitly preserves "concept-agnostic neurons" that respond to multiple concepts simultaneously, pruning only concept-exclusive connections. On SD v1.5/v1.4, with a total sparsity rate of <0.3%, it achieves simultaneous unlearning of ten Imagenette classes (average forget accuracy 1.9%, overall score 86%), as well as multiple artistic styles and inappropriate content.

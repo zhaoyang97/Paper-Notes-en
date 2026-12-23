@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: a1c4b79e28f3d610
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/) for clean math rendering, diagrams, and cross-venue search.
+
 # VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.17467](https://arxiv.org/abs/2605.17467)  
 **Code**: [https://github.com/](https://github.com/)  
 **Area**: LLM Agent  
-**Keywords**: LLM multi-agent systems, failure attribution, hypothesis verification, trajectory-level diagnosis, error-first paradigm
+**Keywords**: LLM multi-agent systems, failure attribution, hypothesis verification, trajectory-level diagnosis, error-first paradigm  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/](https://en.papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/)  
 
 ## TL;DR
 Addressing the bottleneck where local agent logs fail to detect cross-step inconsistencies and coordination breakdowns, this paper presents VerifyMAS, an error-first hypothesis verification framework that decouples multi-agent failure attribution into trajectory-level three-way error validation and fine-grained agent localization, achieving substantial diagnostic gains across multiple benchmarks.

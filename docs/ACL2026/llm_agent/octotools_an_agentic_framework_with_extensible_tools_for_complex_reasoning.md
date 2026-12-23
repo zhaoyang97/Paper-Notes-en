@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aad1420847c44316
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/octotools_an_agentic_framework_with_extensible_tools_for_complex_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/octotools_an_agentic_framework_with_extensible_tools_for_complex_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # OctoTools: An Agentic Framework with Extensible Tools for Complex Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2502.11271](https://arxiv.org/abs/2502.11271)  
 **Code**: [https://github.com/octotools/octotools](https://github.com/octotools/octotools)  
 **Area**: LLM Reasoning  
-**Keywords**: Agent framework, tool-augmented reasoning, multi-step planning, tool cards, extensibility
+**Keywords**: Agent framework, tool-augmented reasoning, multi-step planning, tool cards, extensibility  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/octotools_an_agentic_framework_with_extensible_tools_for_complex_reasoning/](https://en.papernotes.org/ACL2026/llm_agent/octotools_an_agentic_framework_with_extensible_tools_for_complex_reasoning/)  
 
 ## TL;DR
 

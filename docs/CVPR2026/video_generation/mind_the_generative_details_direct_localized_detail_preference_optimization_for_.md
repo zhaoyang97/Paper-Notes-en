@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 558090f9d4f7a8fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LocalDPO: Direct Localized Detail Preference Optimization for Video Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.04068](https://arxiv.org/abs/2601.04068)  
 **Code**: Yes  
 **Area**: Video Generation  
-**Keywords**: Video Diffusion Models, DPO Preference Optimization, Local Corruption, Region-Aware Loss, Spatio-Temporal Mask
+**Keywords**: Video Diffusion Models, DPO Preference Optimization, Local Corruption, Region-Aware Loss, Spatio-Temporal Mask  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/](https://en.papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/)  
 
 ## TL;DR
 LocalDPO is proposed, which generates negative samples by locally corrupting real high-quality videos using random spatio-temporal Bézier masks (single inference, no external ranking). Combined with a region-aware DPO loss for preference alignment at the local detail level, it consistently surpasses traditional DPO and SFT in video quality on Wan2.1 and CogVideoX.

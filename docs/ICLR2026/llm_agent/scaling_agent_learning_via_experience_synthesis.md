@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5f045c213b0afbdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Agent Learning via Experience Synthesis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cf7qpBwttr](https://openreview.net/forum?id=cf7qpBwttr)  
 **Area**: LLM Agent / Reinforcement Learning / Experience Synthesis  
-**Keywords**: Experience Model, Synthetic Experience, Curriculum Learning, RL, sim-to-real
+**Keywords**: Experience Model, Synthetic Experience, Curriculum Learning, RL, sim-to-real  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/](https://en.papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/)  
 
 ## TL;DR
 DreamGym utilizes a "reasoning-based experience model" to synthesize agent-environment interactions (state transitions + rewards) within an abstract textual state space. Combined with an experience replay buffer and a reward-entropy-based curriculum task generator, it enables LLM agents to execute RL training with almost no real-world rollouts. It outperforms all baselines by 30%+ on the non-RL-ready WebArena and matches GRPO/PPO performance on RL-ready environments using purely synthetic data.

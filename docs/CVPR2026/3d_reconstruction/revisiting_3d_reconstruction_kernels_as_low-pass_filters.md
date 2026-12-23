@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f70853075453bcbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting 3D Reconstruction Kernels as Low-Pass Filters
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Revisiting_3D_Reconstruction_Kernels_as_Low-Pass_Filters_CVPR_2026_paper.html)  
 **Code**: Not provided in cache  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Signal Processing, Ideal Low-pass Filter, Jinc Kernel, Modulated Kernel, Anti-aliasing
+**Keywords**: Signal Processing, Ideal Low-pass Filter, Jinc Kernel, Modulated Kernel, Anti-aliasing  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/](https://en.papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/)  
 
 ## TL;DR
 This paper reinterprets the "reconstruction kernel" in 3D Gaussian Splatting (3DGS) as a "low-pass filter" in signal reconstruction. It demonstrates that Gaussian, Exponential, and Student’s t kernels are non-ideal low-pass filters (causing aliasing via high-frequency leakage). Accordingly, it proposes the **Jinc kernel**, derived from the ideal low-pass filter, and introduces a **modulated kernel** to balance frequency fidelity with fast spatial decay, outperforming both 3DGS and SSS in low- and high-resolution new view synthesis.

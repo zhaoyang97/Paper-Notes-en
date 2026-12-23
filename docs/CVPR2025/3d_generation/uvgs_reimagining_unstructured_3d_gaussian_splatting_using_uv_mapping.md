@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0f03f6a7d32dfd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/uvgs_reimagining_unstructured_3d_gaussian_splatting_using_uv_mapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/uvgs_reimagining_unstructured_3d_gaussian_splatting_using_uv_mapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # UVGS: Reimagining Unstructured 3D Gaussian Splatting using UV Mapping
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.01846](https://arxiv.org/abs/2502.01846)  
 **Code**: [Project Page](https://ivl.cs.brown.edu/uvgs)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Gaussian Splatting, UV Mapping, Structured Representation, Diffusion Models, 3D Generation
+**Keywords**: 3D Gaussian Splatting, UV Mapping, Structured Representation, Diffusion Models, 3D Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/uvgs_reimagining_unstructured_3d_gaussian_splatting_using_uv_mapping/](https://en.papernotes.org/CVPR2025/3d_generation/uvgs_reimagining_unstructured_3d_gaussian_splatting_using_uv_mapping/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e4e45e7162f67bca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedMC: Federated Manifold Calibration
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e4e45e7162f67bca
 **Code**: TBD  
 **Area**: Federated Learning / Data Heterogeneity / Manifold Learning  
 **Keywords**: Federated Learning, Data Heterogeneity, Manifold Calibration, Kernel PCA, Federated Prompt Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/](https://en.papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/)  
 
 ## TL;DR
 Addressing the issue where local calibration using global linear geometric priors (points/ellipsoids) pushes samples off the manifold and generates OOD pseudo-samples in Federated Learning, FedMC utilizes local Kernel PCA on clients to learn non-linear manifold geometry. These are aggregated into a privacy-secure "Geometry Dictionary" on the server, allowing clients to perform **manifold-aligned calibration** via table lookups. This serves as a plug-and-play module that consistently enhances various FL and FPL methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecde30844f772889
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/long-tailed_test-time_adaptation_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/long-tailed_test-time_adaptation_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-tailed Test-Time Adaptation for Vision-Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jLO4pSi5Pt](https://openreview.net/forum?id=jLO4pSi5Pt)  
 **Code**: https://github.com/xuc865/LTTA  
 **Area**: Multimodal VLM  
-**Keywords**: Long-tailed Test-Time Adaptation, Vision-Language Models, Prototype Cache, Class Rebalancing, Entropy Minimization
+**Keywords**: Long-tailed Test-Time Adaptation, Vision-Language Models, Prototype Cache, Class Rebalancing, Entropy Minimization  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/long-tailed_test-time_adaptation_for_vision-language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/long-tailed_test-time_adaptation_for_vision-language_models/)  
 
 ## TL;DR
 

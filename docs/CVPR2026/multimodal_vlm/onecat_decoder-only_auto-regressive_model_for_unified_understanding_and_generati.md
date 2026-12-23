@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b5ec7269e38f90a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneCAT: Decoder-Only Auto-Regressive Model for Unified Understanding and Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_OneCAT_Decoder-Only_Auto-Regressive_Model_for_Unified_Understanding_and_Generation_CVPR_2026_paper.html)  
 **Code**: https://onecat-ai.github.io/ (Project Page)  
 **Area**: Multimodal VLM / Unified Understanding and Generation  
-**Keywords**: Unified Multimodality, Decoder-only, Auto-regressive Generation, Modality-MoE, Next-Scale Prediction
+**Keywords**: Unified Multimodality, Decoder-only, Auto-regressive Generation, Modality-MoE, Next-Scale Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/](https://en.papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/)  
 
 ## TL;DR
 OneCAT integrates "understanding + generation + editing" into **the same decoder-only Transformer**. By utilizing a Modality-MoE with hard routing (text, understanding, and generation specialists), it achieves encoder-free inference. It also introduces **multi-scale auto-regressive generation** into LLMs via a Scale-Aware Adapter, attaining SOTA performance in a unified model while delivering approximately 10× faster generation speeds than diffusion models.

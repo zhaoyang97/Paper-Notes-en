@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a5fc3c12c53aade
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/rewardflow_generate_images_by_optimizing_what_you_reward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/rewardflow_generate_images_by_optimizing_what_you_reward/) for clean math rendering, diagrams, and cross-venue search.
+
 # RewardFlow: Generate Images by Optimizing What You Reward
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08536](https://arxiv.org/abs/2604.08536)  
 **Code**: [https://huggingface.co/onkarsus13/RewardFlow](https://huggingface.co/onkarsus13/RewardFlow)  
 **Area**: Image Generation/Editing  
-**Keywords**: Reward-guided generation, Diffusion models, Langevin dynamics, Image editing, Compositional generation
+**Keywords**: Reward-guided generation, Diffusion models, Langevin dynamics, Image editing, Compositional generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/rewardflow_generate_images_by_optimizing_what_you_reward/](https://en.papernotes.org/CVPR2026/image_generation/rewardflow_generate_images_by_optimizing_what_you_reward/)  
 
 ## TL;DR
 

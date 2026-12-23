@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9dcf470ab24518c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPIR: Dual Prompting Image Restoration with Diffusion Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.17825](https://arxiv.org/abs/2504.17825)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: Image Restoration, Diffusion Transformer, Dual Prompting, Visual Prompting, SD3
+**Keywords**: Image Restoration, Diffusion Transformer, Dual Prompting, Visual Prompting, SD3  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/](https://en.papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/)  
 
 ## TL;DR
 

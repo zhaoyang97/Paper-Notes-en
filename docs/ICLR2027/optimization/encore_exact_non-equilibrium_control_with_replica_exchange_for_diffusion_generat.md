@@ -14,13 +14,17 @@ content_hash: ede068fff1280a2d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # ENCORE: Exact Non-equilibrium COntrol with Replica Exchange for Diffusion Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.02538](https://arxiv.org/abs/2610.02538)  
 **OpenReview**: [https://openreview.net/forum?id=VfF8pxLQ8f](https://openreview.net/forum?id=VfF8pxLQ8f)  
 **Area**: Optimization  
-**Keywords**: diffusion inference-time control, replica exchange, path-space sampling, non-equilibrium Monte Carlo, Doob transform
+**Keywords**: diffusion inference-time control, replica exchange, path-space sampling, non-equilibrium Monte Carlo, Doob transform  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/](https://en.papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/)  
 
 ## TL;DR
 This paper proposes ENCORE, the first exact parallel inference-time control method for diffusion models, which stores each replica's partial generation trajectory so upward exchanges reduce to truncation without simulating an intractable time reversal, achieving unbiased, diverse tilted sampling across synthetic, biomolecular, and distilled text-to-image benchmarks.

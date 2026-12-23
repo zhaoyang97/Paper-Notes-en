@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 928873b972ca3fdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCapture: Generative Video Camera Controls for User-Provided Videos Using Masked Video Fine-Tuning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.05003](https://arxiv.org/abs/2411.05003)  
 **Code**: [https://generative-video-camera-controls.github.io](https://generative-video-camera-controls.github.io)  
 **Area**: 3D Vision / Video Generation  
-**Keywords**: Video Camera Control, Novel View Synthesis, Diffusion Model Fine-tuning, LoRA, Point Cloud Rendering
+**Keywords**: Video Camera Control, Novel View Synthesis, Diffusion Model Fine-tuning, LoRA, Point Cloud Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/](https://en.papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/)  
 
 ## TL;DR
 

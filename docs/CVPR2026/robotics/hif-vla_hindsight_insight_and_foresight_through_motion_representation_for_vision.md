@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 993b2d2c8d21b364
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/hif-vla_hindsight_insight_and_foresight_through_motion_representation_for_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/hif-vla_hindsight_insight_and_foresight_through_motion_representation_for_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiF-VLA: Hindsight, Insight and Foresight through Motion Representation for Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.09928](https://arxiv.org/abs/2512.09928)  
 **Code**: [GitHub](https://github.com/OpenHelix-Team/HiF-VLA)  
 **Area**: Robotics  
-**Keywords**: VLA Model, Motion Representation, Temporal Reasoning, Long-horizon Manipulation, World Model
+**Keywords**: VLA Model, Motion Representation, Temporal Reasoning, Long-horizon Manipulation, World Model  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/hif-vla_hindsight_insight_and_foresight_through_motion_representation_for_vision/](https://en.papernotes.org/CVPR2026/robotics/hif-vla_hindsight_insight_and_foresight_through_motion_representation_for_vision/)  
 
 ## TL;DR
 

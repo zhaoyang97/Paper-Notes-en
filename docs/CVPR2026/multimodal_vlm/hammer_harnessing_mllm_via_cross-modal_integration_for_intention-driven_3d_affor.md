@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dad9f59a4bf4358e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/hammer_harnessing_mllm_via_cross-modal_integration_for_intention-driven_3d_affor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/hammer_harnessing_mllm_via_cross-modal_integration_for_intention-driven_3d_affor/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAMMER: Harnessing MLLM via Cross-Modal Integration for Intention-Driven 3D Affordance Grounding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02329](https://arxiv.org/abs/2603.02329)  
 **Code**: [https://rayyoh.github.io/Hammer/](https://rayyoh.github.io/Hammer/)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D Affordance, MLLM, Cross-modal Fusion, Point Cloud, Intention Understanding
+**Keywords**: 3D Affordance, MLLM, Cross-modal Fusion, Point Cloud, Intention Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/hammer_harnessing_mllm_via_cross-modal_integration_for_intention-driven_3d_affor/](https://en.papernotes.org/CVPR2026/multimodal_vlm/hammer_harnessing_mllm_via_cross-modal_integration_for_intention-driven_3d_affor/)  
 
 ## TL;DR
 HAMMER is proposed to achieve interaction-image-based 3D affordance grounding by extracting contact-aware intention embeddings from MLLMs, enhancing point cloud features via hierarchical cross-modal fusion, and injecting 3D spatial information into intention embeddings through a multi-granularity geometry lifting module, significantly outperforming existing methods on the PIAD benchmark.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8539d66bacf97d7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatiotemporal Imputation with Graph-Informed Flow Matching
 
 **Conference**: ICML2026  
 **arXiv**: [2606.06682](https://arxiv.org/abs/2606.06682)  
 **Code**: [github.com/zepengzhang/GiFlow](https://github.com/zepengzhang/GiFlow)  
 **Area**: Time Series / Spatiotemporal Data / Imputation / Generative Models  
-**Keywords**: Spatiotemporal Imputation, Flow Matching, Graph Prior, Spatiotemporal Filtering, Graph Neural Networks
+**Keywords**: Spatiotemporal Imputation, Flow Matching, Graph Prior, Spatiotemporal Filtering, Graph Neural Networks  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/](https://en.papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/)  
 
 ## TL;DR
 To address the issues of "error accumulation in iterative RNN/GNN propagation" and "problem-agnostic Gaussian priors and slow sampling in diffusion models" for spatiotemporal imputation, this paper proposes GiFlow. By constructing a "Graph Prior" through spatiotemporal filtering of observed signals to replace the Gaussian prior, the starting point of Flow Matching is moved closer to the target distribution with a shorter transport path. Combined with a hybrid vector field integrating spatial/temporal attention and spatiotemporal propagation, GiFlow consistently outperforms SOTA on synthetic and real-world datasets (air quality, traffic).

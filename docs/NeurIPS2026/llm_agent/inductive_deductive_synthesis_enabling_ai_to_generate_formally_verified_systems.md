@@ -14,6 +14,9 @@ tags:
   - "LLM agents"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inductive Deductive Synthesis: Enabling AI to Generate Formally Verified Systems
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=jp8UqwXlAw](https://openreview.net/forum?id=jp8UqwXlAw)  
 **Code**: [https://github.com/skydiscover-ai/skydiscover](https://github.com/skydiscover-ai/skydiscover)  
 **Area**: LLM Agent  
-**Keywords**: formal verification, inductive deductive synthesis, distributed systems, neuro-symbolic systems, LLM agents
+**Keywords**: formal verification, inductive deductive synthesis, distributed systems, neuro-symbolic systems, LLM agents  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/](https://en.papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/)  
 
 ## TL;DR
 Inductive Deductive Synthesis (IDS) uses proof-checker feedback to build implementations and proofs together and benchmarks to select efficient candidates: it passed 7/7 distributed key-value store consistency specifications, versus 2/7 for each of two general-purpose coding agents.

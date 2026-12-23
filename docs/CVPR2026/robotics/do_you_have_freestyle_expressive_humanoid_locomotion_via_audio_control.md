@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ee80637150bd1908
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ee80637150bd1908
 **Code**: None (Not released)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Humanoid robot, audio-driven motion, diffusion policy, Mixture of Experts, motion tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/](https://en.papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/)  
 
 ## TL;DR
 RoboPerform establishes an end-to-end, retargeting-free generative framework for "audio-to-humanoid motion." It aligns audio latents with the motion latent space via contrastive learning, trains a teacher policy using Residual Mixture of Experts ($\Delta$MoE), and distills a diffusion student policy that decouples "content" (text-specified task) and "style" (audio rhythm/prosody). This enables the Unitree G1 to directly dance to music or perform co-speech gestures with latency significantly lower than conventional cascaded pipelines that rely on intermediate human motion reconstruction.

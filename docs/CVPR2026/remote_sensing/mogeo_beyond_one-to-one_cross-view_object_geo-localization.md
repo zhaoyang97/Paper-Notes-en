@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3a0d23d888a6f3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOGeo: Beyond One-to-One Cross-View Object Geo-localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_MOGeo_Beyond_One-to-One_Cross-View_Object_Geo-localization_CVPR_2026_paper.html)  
 **Code**: https://github.com/LV-BO001/MOGeo (Committed to open source)  
 **Area**: Remote Sensing / Cross-View Geo-localization  
-**Keywords**: Cross-View Localization, Multi-Object, Impulse Position Encoding, Satellite-Ground Matching, Attention
+**Keywords**: Cross-View Localization, Multi-Object, Impulse Position Encoding, Satellite-Ground Matching, Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/](https://en.papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/)  
 
 ## TL;DR
 Addressing the unrealistic assumption that existing Cross-View Object Geo-localization (CVOGL) can only locate a single target per image, this paper proposes a new multi-target task CVMOGL and the accompanying CMLocation benchmark (25,520 image pairs, 63,888 instances). It designs MOGeo, an end-to-end method whose core is to ground each query target into sharp attention peaks using Dirac-like one-hot position encoding, combined with cross-view multi-feature fusion and inter-object similarity loss, significantly surpassing DetGeo/VAGeo in multi-target scenarios.

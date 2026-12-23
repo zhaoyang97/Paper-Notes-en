@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a957d202ba6f42c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/learning_a_zeroth-order_optimizer_for_fine-tuning_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/learning_a_zeroth-order_optimizer_for_fine-tuning_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning a Zeroth-Order Optimizer for Fine-Tuning LLMs
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: a957d202ba6f42c6
 **Code**: https://github.com/ASTRAL-Group/ZO_Fine_tuner (Available)  
 **Area**: Optimization Algorithms / Efficient Fine-Tuning of LLMs / Learning to Learn  
 **Keywords**: Zeroth-Order Optimization, MeZO, L2L, Block-Diagonal Perturbation, Memory-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/learning_a_zeroth-order_optimizer_for_fine-tuning_llms/](https://en.papernotes.org/ICML2026/optimization/learning_a_zeroth-order_optimizer_for_fine-tuning_llms/)  
 
 ## TL;DR
 This paper proposes ZO Fine-tuner: using a "per-block lightweight neural network PertNN" to automatically learn the perturbation variance for each parameter block of an LLM. It upgrades the fixed $\mathcal{N}(0,I)$ perturbation in MeZO to a block-adaptive non-uniform distribution. On OPT-30B, the auxiliary network occupies <2MB yet outperforms existing zeroth-order (ZO) baselines in 82.1% of 28 experiment pairs (4 LLMs × 7 datasets), achieving "train once, reuse across tasks and derived models."

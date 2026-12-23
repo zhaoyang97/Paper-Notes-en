@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10b9ce182dcb79e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Fine-Grained and Multi-Granular Contrastive Language-Speech Pre-training
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03065](https://arxiv.org/abs/2601.03065)  
 **Code**: [GitHub](https://github.com/yfyeung/CLSP)  
 **Area**: Audio Speech  
-**Keywords**: Speaking style modeling, contrastive learning pre-training, fine-grained annotation, speech-text alignment, paralinguistics
+**Keywords**: Speaking style modeling, contrastive learning pre-training, fine-grained annotation, speech-text alignment, paralinguistics  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/](https://en.papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/)  
 
 ## TL;DR
 

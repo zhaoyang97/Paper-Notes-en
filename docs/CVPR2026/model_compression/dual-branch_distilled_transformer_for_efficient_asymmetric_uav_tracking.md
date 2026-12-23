@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a36f33f82c65dbbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/dual-branch_distilled_transformer_for_efficient_asymmetric_uav_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/dual-branch_distilled_transformer_for_efficient_asymmetric_uav_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-branch Distilled Transformer for Efficient Asymmetric UAV Tracking
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a36f33f82c65dbbf
 **Code**: Undisclosed  
 **Area**: Model Compression / Knowledge Distillation / Visual Tracking  
 **Keywords**: UAV Tracking, Knowledge Distillation, Lightweight Transformer, Asymmetric Inference, Real-time Tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/dual-branch_distilled_transformer_for_efficient_asymmetric_uav_tracking/](https://en.papernotes.org/CVPR2026/model_compression/dual-branch_distilled_transformer_for_efficient_asymmetric_uav_tracking/)  
 
 ## TL;DR
 EATrack utilizes a full-scale 12-layer ViT teacher to distill target representation and localization capabilities into an 8-layer lightweight student through "feature-level + prediction-level" dual-branch distillation focused solely on target regions. Combined with asymmetric inference and temporal adaptation, it achieves a 1.2% higher average success rate than previous SOTA methods on five UAV benchmarks while running at 241.9 FPS.

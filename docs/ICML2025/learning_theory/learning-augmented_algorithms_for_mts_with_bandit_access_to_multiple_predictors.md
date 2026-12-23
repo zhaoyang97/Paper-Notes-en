@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d2cebf3551a87d7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/learning-augmented_algorithms_for_mts_with_bandit_access_to_multiple_predictors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/learning-augmented_algorithms_for_mts_with_bandit_access_to_multiple_predictors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning-Augmented Algorithms for MTS with Bandit Access to Multiple Predictors
 
 **Conference**: ICML2025  
 **arXiv**: [2506.05479](https://arxiv.org/abs/2506.05479)  
 **Code**: None  
 **Area**: Others/Online Algorithms  
-**Keywords**: Metrical Task Systems, Learning-Augmented Algorithms, Bandit Feedback, Combining Heuristics, Competitive Ratio, Regret Bound
+**Keywords**: Metrical Task Systems, Learning-Augmented Algorithms, Bandit Feedback, Combining Heuristics, Competitive Ratio, Regret Bound  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/learning-augmented_algorithms_for_mts_with_bandit_access_to_multiple_predictors/](https://en.papernotes.org/ICML2025/learning_theory/learning-augmented_algorithms_for_mts_with_bandit_access_to_multiple_predictors/)  
 
 ## TL;DR
 

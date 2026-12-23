@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 389317d58078a036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intent-Driven Semantic ID Generation for Grounded Conversational News Recommendation
 
 **Conference**: ACL 2026 Oral  
 **arXiv**: [2605.07613](https://arxiv.org/abs/2605.07613)  
 **Code**: To be confirmed  
 **Area**: Recommendation / Conversation / Generative Recommendation / Semantic ID  
-**Keywords**: Semantic ID, Conversational Recommendation, Generative Recommendation, Cold Start, RQ-VAE
+**Keywords**: Semantic ID, Conversational Recommendation, Generative Recommendation, Cold Start, RQ-VAE  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/](https://en.papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/)  
 
 ## TL;DR
 This paper proposes NewsRec-Chat, which inverts conversational news recommendation from a "retrieve-then-generate" paradigm to "generate SID then fuzzy match." By utilizing two-stage SID alignment and GPT-4 CoT distillation, a 7B model directly generates hierarchical Semantic ID prefixes and performs fuzzy matching against the daily news pool. It achieves an L1 of 12.4% (4× random) in a 152K open generation space on the Tencent News platform with 0% hallucinations, while its Profile-Aware Dual-Signal Reasoning enables cold-start users (zero history) to reach 18.0% L1 (where other baselines fail).

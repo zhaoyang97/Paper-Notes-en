@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 386920994abe018e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/geochemad_benchmarking_unsupervised_geochemical_anomaly_detection_for_mineral_ex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/geochemad_benchmarking_unsupervised_geochemical_anomaly_detection_for_mineral_ex/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoChemAD: Benchmarking Unsupervised Geochemical Anomaly Detection for Mineral Exploration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13068](https://arxiv.org/abs/2603.13068)  
 **Code**: [GitHub](https://github.com/yihaoding/geochemad)  
 **Area**: Remote Sensing  
-**Keywords**: Geochemical anomaly detection, unsupervised learning, Transformer, benchmark dataset, mineral exploration, self-supervised pre-training
+**Keywords**: Geochemical anomaly detection, unsupervised learning, Transformer, benchmark dataset, mineral exploration, self-supervised pre-training  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/geochemad_benchmarking_unsupervised_geochemical_anomaly_detection_for_mineral_ex/](https://en.papernotes.org/CVPR2025/remote_sensing/geochemad_benchmarking_unsupervised_geochemical_anomaly_detection_for_mineral_ex/)  
 
 ## TL;DR
 

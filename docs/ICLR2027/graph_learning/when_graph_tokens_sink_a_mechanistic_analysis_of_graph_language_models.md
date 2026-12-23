@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: a4315105d923e081
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Graph Tokens Sink: A Mechanistic Analysis of Graph Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.03712](https://arxiv.org/abs/2606.03712)  
 **OpenReview**: [https://openreview.net/forum?id=iT6uf1KolE](https://openreview.net/forum?id=iT6uf1KolE)  
 **Area**: Graph Learning  
-**Keywords**: Graph Language Models, Attention Sinks, Mechanistic Interpretability, Massive Activations, Logit Lens
+**Keywords**: Graph Language Models, Attention Sinks, Mechanistic Interpretability, Massive Activations, Logit Lens  
+**Web**: [https://en.papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/](https://en.papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/)  
 
 ## TL;DR
 This paper conducts a mechanistic audit of representative Graph Language Models (LLaGA and TEA-GLM), showing that graph sink tokens emerge as sparse, early-position activation outliers that neither dominate query-to-graph attention nor carry critical graph semantics, exposing a fundamental decoupling between activation saliency and structural utility.

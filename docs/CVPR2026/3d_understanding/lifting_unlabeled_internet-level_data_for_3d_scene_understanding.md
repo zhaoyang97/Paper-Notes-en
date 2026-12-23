@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1a2e8488e012f96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/lifting_unlabeled_internet-level_data_for_3d_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/lifting_unlabeled_internet-level_data_for_3d_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lifting Unlabeled Internet-level Data for 3D Scene Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01907](https://arxiv.org/abs/2604.01907)  
 **Code**: [Project Page](https://sv-pp.github.io/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Scene Understanding, Internet Videos, Automatic Data Engine, Vision-Language Navigation, Spatial Reasoning
+**Keywords**: 3D Scene Understanding, Internet Videos, Automatic Data Engine, Vision-Language Navigation, Spatial Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/lifting_unlabeled_internet-level_data_for_3d_scene_understanding/](https://en.papernotes.org/CVPR2026/3d_understanding/lifting_unlabeled_internet-level_data_for_3d_scene_understanding/)  
 
 ## TL;DR
 

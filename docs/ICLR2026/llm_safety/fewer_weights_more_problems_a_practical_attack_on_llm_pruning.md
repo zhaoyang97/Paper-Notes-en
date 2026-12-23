@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b843d44e198437c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fewer Weights, More Problems: A Practical Attack on LLM Pruning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YRwe9fP7j5](https://openreview.net/forum?id=YRwe9fP7j5)  
 **Code**: https://github.com/eth-sri/llm-pruning-attack  
 **Area**: LLM Security  
-**Keywords**: Pruning Attack, Post-processing Trigger, Jailbreaking, Deployment Security, Model Sharing Platforms
+**Keywords**: Pruning Attack, Post-processing Trigger, Jailbreaking, Deployment Security, Model Sharing Platforms  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/](https://en.papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/)  
 
 ## TL;DR
 This paper demonstrates for the first time that LLM pruning can be maliciously exploited. Attackers inject toxic behaviors into "parameters unlikely to be pruned" and mask them with "parameters likely to be pruned." This results in a model that appears benign upon upload but activates malicious behaviors once compressed by any pruning algorithm in vLLM. Attack Success Rates (ASR) reach up to 95.7%, 98.7%, and 99.5% for jailbreaking, over-refusal, and content injection, respectively.

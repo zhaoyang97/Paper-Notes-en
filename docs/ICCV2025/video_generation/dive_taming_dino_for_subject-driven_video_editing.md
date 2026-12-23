@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 3e367f52c762aa95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/dive_taming_dino_for_subject-driven_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/dive_taming_dino_for_subject-driven_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIVE: Taming DINO for Subject-Driven Video Editing
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 3e367f52c762aa95
 - **Code**: Not released
 - **Area**: Image/Video Generation / Video Editing
 - **Keywords**: Video editing, DINO features, subject-driven, motion consistency, LoRA, diffusion models
+- **Web**: [https://en.papernotes.org/ICCV2025/video_generation/dive_taming_dino_for_subject-driven_video_editing/](https://en.papernotes.org/ICCV2025/video_generation/dive_taming_dino_for_subject-driven_video_editing/)
 
 ## TL;DR
 

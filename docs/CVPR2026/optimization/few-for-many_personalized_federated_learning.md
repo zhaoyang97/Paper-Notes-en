@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 15e5a680097ee89a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-for-Many Personalized Federated Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 15e5a680097ee89a
 **Code**: https://github.com/pgg3/FedFew  
 **Area**: Personalized Federated Learning / Multi-Objective Optimization  
 **Keywords**: Personalized Federated Learning, Multi-Objective Optimization, Pareto Optimality, Tchebycheff Set Scalarization, Model Diversity  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/](https://en.papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/)  
 
 ## TL;DR
 The study reformulates Personalized Federated Learning (PFL) as a "few-for-many" ($K \ll M$) multi-objective optimization problem, where $K$ shared models serve $M$ clients. By employing differentiable Smooth Tchebycheff Set Scalarization (STCH-Set) for joint training, the method stably outperforms existing approaches across vision, NLP, and medical imaging datasets using as few as 3 models.

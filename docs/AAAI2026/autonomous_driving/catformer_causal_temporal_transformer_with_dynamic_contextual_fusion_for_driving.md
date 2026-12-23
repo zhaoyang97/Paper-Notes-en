@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b2dd0cf028a8cb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/catformer_causal_temporal_transformer_with_dynamic_contextual_fusion_for_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/catformer_causal_temporal_transformer_with_dynamic_contextual_fusion_for_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaTFormer: Causal Temporal Transformer with Dynamic Contextual Fusion for Driving Intention Prediction
 
 **Conference**: AAAI2026  
 **arXiv**: [2507.13425](https://arxiv.org/abs/2507.13425)  
 **Code**: [srwang0506/CaTFormer](https://github.com/srwang0506/CaTFormer)  
 **Area**: Autonomous Driving  
-**Keywords**: driving intention prediction, causal inference, Transformer, dual-stream fusion, counterfactual reasoning
+**Keywords**: driving intention prediction, causal inference, Transformer, dual-stream fusion, counterfactual reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/catformer_causal_temporal_transformer_with_dynamic_contextual_fusion_for_driving/](https://en.papernotes.org/AAAI2026/autonomous_driving/catformer_causal_temporal_transformer_with_dynamic_contextual_fusion_for_driving/)  
 
 ## TL;DR
 

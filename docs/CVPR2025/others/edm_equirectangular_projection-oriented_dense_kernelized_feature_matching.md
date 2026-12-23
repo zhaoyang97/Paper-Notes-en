@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 97edc40b8ac210e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDM: Equirectangular Projection-Oriented Dense Kernelized Feature Matching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20685](https://arxiv.org/abs/2502.20685)  
 **Code**: [https://jdk9405.github.io/EDM](https://jdk9405.github.io/EDM)  
 **Area**: Other  
-**Keywords**: panoramic images, equirectangular projection, dense matching, spherical alignment, geodesic refinement
+**Keywords**: panoramic images, equirectangular projection, dense matching, spherical alignment, geodesic refinement  
+**Web**: [https://en.papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/](https://en.papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/)  
 
 ## TL;DR
 EDM is proposed as the first learning-based dense feature matching method for Equirectangular Projection (ERP) panoramic images. It addresses the polar distortion of ERP through a Spherical Space Alignment Module (SSAM, utilizing spherical positional encoding with 3D Cartesian coordinates + Gaussian Process regression) and geodesic flow refinement. On Matterport3D, it outperforms DKM by 26.72% in AUC@5°, and on Stanford2D3D by 42.62%.

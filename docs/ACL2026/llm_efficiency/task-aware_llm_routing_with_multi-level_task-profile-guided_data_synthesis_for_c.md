@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9c7f2bbf56bb925
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Aware LLM Routing with Multi-Level Task-Profile-Guided Data Synthesis for Cold-Start Scenarios
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.09377](https://arxiv.org/abs/2604.09377)  
 **Code**: [GitHub](https://github.com/less-and-less-bugs/ColdStartLLMRouter)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Routing, Cold-Start, Data Synthesis, Task-Aware, Cost-Performance Trade-off
+**Keywords**: LLM Routing, Cold-Start, Data Synthesis, Task-Aware, Cost-Performance Trade-off  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/](https://en.papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/)  
 
 ## TL;DR
 A multi-level task-profile-guided data synthesis framework is proposed to address the cold-start problem in LLM routing. TRouter, a routing method using task types as latent variables, is designed to model the query-cost-performance relationship via variational inference, achieving effective routing in both cold-start and in-domain settings.

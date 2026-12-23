@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5e1a8dfea9e23bc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TerraFM: A Scalable Foundation Model for Unified Multisensor Earth Observation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 5e1a8dfea9e23bc0
 **Code**: https://github.com/mbzuai-oryx/TerraFM  
 **Area**: Remote Sensing / Earth Observation Foundation Models  
 **Keywords**: Remote Sensing Foundation Models, Multisensor Fusion, Sentinel-1/2, Self-supervised Learning, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/](https://en.papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/)  
 
 ## TL;DR
 TerraFM is designed for multisensor Earth observation data, treating Sentinel-1 SAR and Sentinel-2 optical imagery as natural augmented views of the same location. Through modality-specific patch embedding, per-position cross-attention fusion, and dual-centering DINO training for long-tail land cover, it achieves strong generalization on classification and segmentation tasks in GEO-Bench and Copernicus-Bench.

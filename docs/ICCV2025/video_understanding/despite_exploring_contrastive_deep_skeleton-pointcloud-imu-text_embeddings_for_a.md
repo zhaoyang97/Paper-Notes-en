@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aaf9214c4e262459
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/despite_exploring_contrastive_deep_skeleton-pointcloud-imu-text_embeddings_for_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/despite_exploring_contrastive_deep_skeleton-pointcloud-imu-text_embeddings_for_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeSPITE: Exploring Contrastive Deep Skeleton-PointCloud-IMU-Text Embeddings for Action Recognition
 
 **Conference**: ICCV 2025  
 **arXiv**: [2506.13897](https://arxiv.org/abs/2506.13897)  
 **Code**: Coming soon  
 **Area**: Video Understanding  
-**Keywords**: Multimodal contrastive learning, LiDAR point cloud, IMU, skeleton pose, joint embedding space
+**Keywords**: Multimodal contrastive learning, LiDAR point cloud, IMU, skeleton pose, joint embedding space  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/despite_exploring_contrastive_deep_skeleton-pointcloud-imu-text_embeddings_for_a/](https://en.papernotes.org/ICCV2025/video_understanding/despite_exploring_contrastive_deep_skeleton-pointcloud-imu-text_embeddings_for_a/)  
 
 ## TL;DR
 

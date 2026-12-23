@@ -14,13 +14,17 @@ content_hash: 6e7d6dee3cd2f758
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LETHE: Defending against Unauthorized Image-to-Video Generation via Value Diversity Collapse
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.13333](https://arxiv.org/abs/2610.13333)  
 **OpenReview**: [https://openreview.net/forum?id=Lp8CoFiT2L](https://openreview.net/forum?id=Lp8CoFiT2L)  
 **Area**: Safety  
-**Keywords**: Image-to-Video Generation, Protective Perturbation, Adversarial Defense, Attention Mechanism, Value Diversity Collapse
+**Keywords**: Image-to-Video Generation, Protective Perturbation, Adversarial Defense, Attention Mechanism, Value Diversity Collapse  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/](https://en.papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/)  
 
 ## TL;DR
 This paper reveals via a convex geometric analysis that the spread of reference value vectors bounds what subsequent frames can read in modern DiT-based image-to-video (I2V) diffusion models, and proposes LETHE—a protective perturbation method pairing a value collapse loss with an attention attraction loss that substantially outperforms existing defenses on Wan2.1 and CogVideoX.

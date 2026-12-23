@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 6b65ad5319ad3fa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-Aware NIR-to-Visible Translation
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/Yiiclass/Sherry](https://github.com/Yiiclass/Sherry)  
 **Area**: Others  
-**Keywords**: Near-Infrared Image Translation, Image Decomposition, Semantic Segmentation Prior, Reflectance Estimation, Paired Dataset
+**Keywords**: Near-Infrared Image Translation, Image Decomposition, Semantic Segmentation Prior, Reflectance Estimation, Paired Dataset  
+**Web**: [https://en.papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/](https://en.papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/)  
 
 ## TL;DR
 This paper proposes an object-aware near-infrared (NIR) to visible image translation framework. By decomposing visible images into object-independent illumination components and object-specific reflectance components for separate processing, combined with segmentation prior knowledge, high-quality NIR colorization is achieved under the condition of lacking large-scale paired data. In addition, the first fully aligned large-scale paired NIR-visible dataset is constructed.

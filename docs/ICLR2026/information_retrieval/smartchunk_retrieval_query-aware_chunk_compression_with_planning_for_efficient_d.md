@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: daaa6092b23258f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # SmartChunk Retrieval: Query-Aware Chunk Compression with Planning for Efficient Document RAG
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: daaa6092b23258f6
 **Code**: None  
 **Area**: Information Retrieval / Document RAG / LLM Efficiency  
 **Keywords**: Query-adaptive retrieval, chunk compression, document RAG, reinforcement learning planner, long-document Q&A  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/](https://en.papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/)  
 
 ## TL;DR
 SmartChunk Retrieval utilizes a low-latency planner to select the appropriate chunk granularity range for each query and directly generates high-level chunk embeddings using a lightweight compression encoder. This achieves Q&A performance close to or exceeding tree/graph-based RAG in long-document scenarios at a significantly lower cost.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 121c9acc0f4ba97f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/) for clean math rendering, diagrams, and cross-venue search.
+
 # U-MARVEL: Unveiling Key Factors for Universal Multimodal Retrieval via Embedding Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.14902](https://arxiv.org/abs/2507.14902)  
 **Code**: [GitHub](https://github.com/chaxjli/U-MARVEL)  
 **Area**: Multimodal VLM  
-**Keywords**: Universal Multimodal Retrieval, MLLM Embedding Learning, Contrastive Learning, Progressive Training, Reranking Distillation
+**Keywords**: Universal Multimodal Retrieval, MLLM Embedding Learning, Contrastive Learning, Progressive Training, Reranking Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/](https://en.papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/)  
 
 ## TL;DR
 

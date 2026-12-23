@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56850e9094fcef28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/it_takes_two_a_duet_of_periodicity_and_directionality_for_burst_flicker_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/it_takes_two_a_duet_of_periodicity_and_directionality_for_burst_flicker_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flickerformer: A Duet of Periodicity and Directionality for Burst Flicker Removal
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22794](https://arxiv.org/abs/2603.22794)  
 **Code**: [GitHub](https://github.com/qulishen/Flickerformer)  
 **Area**: Image Restoration  
-**Keywords**: Burst Flicker Removal, Phase Correlation, Autocorrelation, Wavelet Attention, Transformer
+**Keywords**: Burst Flicker Removal, Phase Correlation, Autocorrelation, Wavelet Attention, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/it_takes_two_a_duet_of_periodicity_and_directionality_for_burst_flicker_removal/](https://en.papernotes.org/CVPR2026/image_restoration/it_takes_two_a_duet_of_periodicity_and_directionality_for_burst_flicker_removal/)  
 
 ## TL;DR
 

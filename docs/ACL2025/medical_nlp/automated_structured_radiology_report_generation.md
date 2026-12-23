@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78dd5888834a20f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/automated_structured_radiology_report_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/automated_structured_radiology_report_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Structured Radiology Report Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24223](https://arxiv.org/abs/2505.24223)  
 **Code**: [huggingface.co/StanfordAIMI](https://huggingface.co/StanfordAIMI)  
 **Area**: Medical NLP  
-**Keywords**: Radiology report generation, structured reporting, disease classification, chest X-ray, evaluation metrics
+**Keywords**: Radiology report generation, structured reporting, disease classification, chest X-ray, evaluation metrics  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/automated_structured_radiology_report_generation/](https://en.papernotes.org/ACL2025/medical_nlp/automated_structured_radiology_report_generation/)  
 
 ## TL;DR
 

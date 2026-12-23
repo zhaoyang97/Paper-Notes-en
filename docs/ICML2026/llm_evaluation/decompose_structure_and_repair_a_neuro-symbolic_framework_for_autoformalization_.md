@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c018b80bebc113dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decompose, Structure, and Repair: A Neuro-Symbolic Framework for Autoformalization via Operator Trees
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: c018b80bebc113dd
 **Code**: https://github.com/XiaoyangLiu-sjtu/DSR  
 **Area**: LLM Reasoning / Formal Mathematics / Neuro-Symbolic  
 **Keywords**: Autoformalization, Lean 4, Operator Tree, Curriculum Learning, Tree-Guided Repair  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/](https://en.papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/)  
 
 ## TL;DR
 This paper proposes the DSR (Decompose-Structure-Repair) neuro-symbolic framework, which decomposes the formalization of natural language theorems into three stages: "decomposing NL components → joint generation of FL components and Operator Trees (OPT) → hierarchical repair based on subtree localization." Using a 7B model, it sets new SOTAs on ProverBench / ProofNet / PRIME and releases PRIME, a graduate-level Lean 4 benchmark consisting of 156 problems.

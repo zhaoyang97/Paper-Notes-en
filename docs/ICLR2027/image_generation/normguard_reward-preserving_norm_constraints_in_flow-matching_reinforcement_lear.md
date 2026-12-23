@@ -14,13 +14,17 @@ content_hash: c6ce2cf7dde0907b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.27771](https://arxiv.org/abs/2606.27771)  
 **OpenReview**: [https://openreview.net/forum?id=lrpwOygf1b](https://openreview.net/forum?id=lrpwOygf1b)  
 **Area**: Image Generation  
-**Keywords**: Flow Matching, RL Post-Training, Reward Over-optimization, Velocity-Norm Regularization, Image Realism
+**Keywords**: Flow Matching, RL Post-Training, Reward Over-optimization, Velocity-Norm Regularization, Image Realism  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/](https://en.papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/)  
 
 ## TL;DR
 This paper identifies a consistent 5%–15% velocity-norm inflation during RL post-training of flow-matching image generators that drives over-sharpening and color distortion, shows that CFG-style inference-time renormalization fails to fix it, and proposes NormGuard—a one-sided training-time hinge penalty that consistently improves perceptual quality and realism while preserving reward.

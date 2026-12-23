@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e15871189e46bea0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VAUQ: Vision-Aware Uncertainty Quantification for LVLM Self-Evaluation
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: e15871189e46bea0
 **Code**: https://github.com/deeplearning-wisc/vauq  
 **Area**: Multimodal VLM  
 **Keywords**: LVLM Self-Evaluation, Uncertainty Quantification, Hallucination Detection, Visual Evidence, Attention Masking  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/](https://en.papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/)  
 
 ## TL;DR
 This paper proposes VAUQ, which measures whether LVLM responses truly rely on visual evidence using image information scores and attention-driven core region masking. This enables more reliable multimodal self-evaluation and hallucination detection without requiring training or external evaluators.

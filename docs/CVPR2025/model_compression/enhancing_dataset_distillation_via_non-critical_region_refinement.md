@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d702bdfe1103621
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Dataset Distillation via Non-Critical Region Refinement
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18267](https://arxiv.org/abs/2503.18267)  
 **Code**: [https://github.com/tmtuan1307/NRR-DD](https://github.com/tmtuan1307/NRR-DD)  
 **Area**: Model Compression  
-**Keywords**: Dataset Distillation, Non-Critical Region Optimization, Class Activation Mapping, Soft Label Compression, Distance Representation
+**Keywords**: Dataset Distillation, Non-Critical Region Optimization, Class Activation Mapping, Soft Label Compression, Distance Representation  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/](https://en.papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/)  
 
 ## TL;DR
 This paper proposes a three-stage framework, NRR-DD: using CAM to select low-confidence patches to initialize synthetic images, freezing critical regions while optimizing only non-critical regions to improve information density, and replacing 1000-dimensional soft labels with 2 distance values to achieve 500x storage compression. It achieves 46.1% accuracy on ImageNet-1K with IPC=10 (outperforming RDED by 25.7%), reducing soft label storage from 120GB to 0.2GB.

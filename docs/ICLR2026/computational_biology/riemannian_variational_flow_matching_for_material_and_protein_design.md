@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3925704eebba9cb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Variational Flow Matching for Material and Protein Design
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NlnDselrtl](https://openreview.net/forum?id=NlnDselrtl)  
 **Code**: None  
 **Area**: Generative Models / AI4Science / Flow Matching on Manifolds  
-**Keywords**: Variational Flow Matching, Riemannian Manifolds, Endpoint Prediction, Jacobi Fields, Material and Protein Generation
+**Keywords**: Variational Flow Matching, Riemannian Manifolds, Endpoint Prediction, Jacobi Fields, Material and Protein Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/](https://en.papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/)  
 
 ## TL;DR
 This paper proposes Riemannian Gaussian Variational Flow Matching (RG-VFM), which extends "endpoint prediction" Variational Flow Matching (VFM) to curved manifolds using the Riemannian Gaussian distribution. Using Jacobi fields, it is proved that RG-VFM naturally incorporates a curvature-related penalty compared to velocity-predicting Riemannian Flow Matching (RFM), providing a stronger supervision signal. RG-VFM consistently outperforms Euclidean and velocity-based baselines across synthetic spherical/hyperbolic data, MOF materials, and protein backbone generation tasks.

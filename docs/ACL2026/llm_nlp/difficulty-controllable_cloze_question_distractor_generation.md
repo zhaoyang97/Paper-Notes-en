@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd940b3b70a306fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Difficulty-Controllable Cloze Question Distractor Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2511.01526](https://arxiv.org/abs/2511.01526)  
 **Code**: https://github.com/ksh108405/DCDG  
 **Area**: LLM (Other)  
-**Keywords**: Cloze test, distractor generation, difficulty control, data augmentation, multi-task learning
+**Keywords**: Cloze test, distractor generation, difficulty control, data augmentation, multi-task learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/](https://en.papernotes.org/ACL2026/llm_nlp/difficulty-controllable_cloze_question_distractor_generation/)  
 
 ## TL;DR
 This paper proposes DCDG, which enables easy/hard difficulty control for cloze distractor generation via dual-path data augmentation, QA ensemble difficulty clustering, and multi-task seq2seq training, significantly outperforming GPT-4o in both automatic and human evaluations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d44af79caf0b0c6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A universal compression theory for lottery ticket hypothesis and neural scaling laws
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00504](https://arxiv.org/abs/2510.00504)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Lottery Ticket Hypothesis, Neural Scaling Laws, Data Compression, Permutation Invariant Functions, Theoretical Proof
+**Keywords**: Lottery Ticket Hypothesis, Neural Scaling Laws, Data Compression, Permutation Invariant Functions, Theoretical Proof  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/](https://en.papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/)  
 
 ## TL;DR
 The paper proves a universal compression theorem: any permutation-invariant function can be asymptotically compressed to a $\text{polylog}(d)$ scale with error approaching zero (which is the optimal compression rate). This directly leads to the proof of the dynamic lottery ticket hypothesis—any network can be compressed to polylogarithmic width while maintaining invariant learning dynamics—as well as dataset compression to polylogarithmic size while maintaining the loss landscape, and the acceleration of power-law scaling laws to arbitrarily fast decay rates.

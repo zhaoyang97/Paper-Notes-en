@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81ea9c4330202d2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnchorFlow: Training-Free 3D Editing via Latent Anchor-Aligned Flows
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_AnchorFlow_Training-Free_3D_Editing_via_Latent_Anchor-Aligned_Flows_CVPR_2026_paper.html)  
 **Code**: None (Project page only <https://zhenglinzhou.github.io/AnchorFlow/>)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Editing, Training-Free, Flow Matching, Latent Anchors, Mask-Free
+**Keywords**: 3D Editing, Training-Free, Flow Matching, Latent Anchors, Mask-Free  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/](https://en.papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/)  
 
 ## TL;DR
 AnchorFlow attributes the failure of "inversion-free 3D editing" to the drift of latent anchors caused by re-sampling Gaussian noise at each timestep. To address this, it introduces a **global latent anchor** shared by both source and target trajectories, anchoring them to a single reference via a relaxed anchor-alignment loss. This enables effective 3D shape editing without fine-tuning or masks, while preserving geometry-level characteristics.

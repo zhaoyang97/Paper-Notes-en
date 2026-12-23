@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0c62975b9dd4d12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/can_llms_reason_over_non-text_modalities_in_a_training-free_manner_a_case_study_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/can_llms_reason_over_non-text_modalities_in_a_training-free_manner_a_case_study_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Reason Over Non-Text Modalities in a Training-Free Manner? A Case Study with In-Context Representation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17552](https://arxiv.org/abs/2509.17552)  
 **Code**: [GitHub](https://github.com/ztlmememe/LLMxFM_ICRL)  
 **Area**: Multimodal VLM
-**Keywords**: In-context representation learning, training-free multimodal reasoning, optimal transport alignment, foundation models, few-shot learning
+**Keywords**: In-context representation learning, training-free multimodal reasoning, optimal transport alignment, foundation models, few-shot learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/can_llms_reason_over_non-text_modalities_in_a_training-free_manner_a_case_study_/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/can_llms_reason_over_non-text_modalities_in_a_training-free_manner_a_case_study_/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4a31f942d5a36abb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cut Out the Middleman: Revisiting Pose-Based Gait Recognition
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/BNU-IVC/FastPoseGait](https://github.com/BNU-IVC/FastPoseGait)  
 **Area**: Human Understanding / Gait Recognition  
-**Keywords**: Gait Recognition, Heatmap Representation, Pose Estimation, Cross-Dataset Generalization, Global-Local Network
+**Keywords**: Gait Recognition, Heatmap Representation, Pose Estimation, Cross-Dataset Generalization, Global-Local Network  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/](https://en.papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/)  
 
 ## TL;DR
 

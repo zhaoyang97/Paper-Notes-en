@@ -13,13 +13,17 @@ date: 2026-11-30
 content_hash: 7f3b8c4d2e1a9056
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterLV-Search: Benchmarking Interleaved Multimodal Agentic Search
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07510](https://arxiv.org/abs/2605.07510)  
 **Code**: [https://github.com/hbhalpha/InterLV-Search-Bench](https://github.com/hbhalpha/InterLV-Search-Bench)  
 **Area**: LLM Agent  
-**Keywords**: Multimodal Agentic Search, Interleaved Multimodal Search, Visual Evidence Seeking, Agent Benchmark, Open-Web Search
+**Keywords**: Multimodal Agentic Search, Interleaved Multimodal Search, Visual Evidence Seeking, Agent Benchmark, Open-Web Search  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/](https://en.papernotes.org/NeurIPS2026/llm_agent/interlv-search_benchmarking_interleaved_multimodal_agentic_search/)  
 
 ## TL;DR
 Introduces InterLV-Search, the first benchmark for interleaved language-vision agentic search that redefines intermediate visual evidence from an answer endpoint to a search-controlling pivot, encompassing 2,061 examples across active seeking, controlled offline multi-hop, and open-web single-chain/multi-branch exploration.

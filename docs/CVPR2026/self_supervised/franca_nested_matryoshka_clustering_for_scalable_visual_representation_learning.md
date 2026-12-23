@@ -14,11 +14,15 @@ date: 2026-05-08
 content_hash: eee2d14f1bb5327d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Franca: Nested Matryoshka Clustering for Scalable Visual Representation Learning
 
 **Conference**: CVPR 2026  
 **Area**: Self-supervised representation learning  
 **Keywords**: Visual Foundation Models, Self-Supervised Learning, Matryoshka Representation, Clustering SSL, Fully Open Source  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/](https://en.papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/)  
 
 ## TL;DR
 Franca is the first fully open-source (data + code + weights + intermediate checkpoints) visual foundation model. Built on the DINOv2 framework, it introduces "nested Matryoshka multi-head clustering" to refine semantics layer-by-layer along feature dimensions, utilizes CyclicMask to balance mask spatial distribution, and employs RASA post-training to decouple absolute position information from dense features. Using only public data, it matches or surpasses closed-source models like DINOv2 and SigLIP 2 in segmentation, OOD detection, and 3D understanding.

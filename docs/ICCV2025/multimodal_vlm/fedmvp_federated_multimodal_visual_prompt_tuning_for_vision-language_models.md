@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcdf210bbb0dda8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedMVP: Federated Multimodal Visual Prompt Tuning for Vision-Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.20860](https://arxiv.org/abs/2504.20860)  
 **Code**: [https://github.com/mainaksingha01/FedMVP](https://github.com/mainaksingha01/FedMVP)  
 **Area**: Multimodal VLM
-**Keywords**: Federated Learning, CLIP Prompt Learning, Multimodal Prompting, Visual Prompt Tuning, Cross-Domain Generalization
+**Keywords**: Federated Learning, CLIP Prompt Learning, Multimodal Prompting, Visual Prompt Tuning, Cross-Domain Generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/](https://en.papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/)  
 
 ## TL;DR
 This paper proposes FedMVP, which, under a federated learning setting, employs a PromptFormer network to fuse image visual features with LLM-generated category attribute text features, generating dynamic multimodal visual prompts injected into CLIP's visual encoder. FedMVP achieves substantial improvements of 1.57%–2.26% over existing federated prompt learning methods across 20 datasets and three generalization settings.

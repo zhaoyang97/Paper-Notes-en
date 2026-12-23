@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82b7d9fe6837c601
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Foundation Model-Agnostic Slide-Level Representation Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.13623](https://arxiv.org/abs/2411.13623)  
 **Code**: [github](https://github.com/KatherLab/COBRA)  
 **Area**: Medical Imaging  
-**Keywords**: Whole Slide Image representation learning, self-supervised learning, contrastive learning, foundation model-agnostic, Mamba-2
+**Keywords**: Whole Slide Image representation learning, self-supervised learning, contrastive learning, foundation model-agnostic, Mamba-2  
+**Web**: [https://en.papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/](https://en.papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/)  
 
 ## TL;DR
 

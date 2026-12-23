@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f41f86e357ab77d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/grim_task-oriented_grasping_with_conditioning_on_generative_examples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/grim_task-oriented_grasping_with_conditioning_on_generative_examples/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRIM: Task-Oriented Grasping with Conditioning on Generative Examples
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.15607](https://arxiv.org/abs/2506.15607)  
 **Code**: [Project Page](https://grim-tog.github.io/)  
 **Area**: Robotics
-**Keywords**: Task-oriented grasping, training-free, video generation model, semantic alignment, grasp transfer
+**Keywords**: Task-oriented grasping, training-free, video generation model, semantic alignment, grasp transfer  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/grim_task-oriented_grasping_with_conditioning_on_generative_examples/](https://en.papernotes.org/AAAI2026/robotics/grim_task-oriented_grasping_with_conditioning_on_generative_examples/)  
 
 ## TL;DR
 

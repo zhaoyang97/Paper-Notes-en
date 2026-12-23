@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc8e5213ff9ea9b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Random: Automatic Inner-Loop Optimization in Dataset Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04838](https://arxiv.org/abs/2510.04838)  
 **Code**: Available  
 **Area**: Dataset Distillation / Efficient Training
-**Keywords**: Dataset Distillation, BPTT Truncation, Adaptive Truncation, Low-Rank Hessian Approximation, Patch-wise Semantic Preservation
+**Keywords**: Dataset Distillation, BPTT Truncation, Adaptive Truncation, Low-Rank Hessian Approximation, Patch-wise Semantic Preservation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/](https://en.papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/)  
 
 ## TL;DR
 This paper proposes AT-BPTT (Adaptive Truncation BPTT), which partitions DNN training into early/middle/late stages and adaptively adjusts truncation strategies and window sizes accordingly. The method achieves average accuracy gains of 3–17% on CIFAR-10/100/Tiny-ImageNet/ImageNet-1K, while delivering 3.9× speedup and 63% memory reduction.

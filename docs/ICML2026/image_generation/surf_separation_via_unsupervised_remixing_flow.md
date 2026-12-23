@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b949898d42a02fbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # SURF: Separation via Unsupervised Remixing Flow
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04921](https://arxiv.org/abs/2606.04921)  
 **Code**: To be confirmed  
 **Area**: Audio & Speech / Source Separation / Generative Models  
-**Keywords**: Single-channel source separation, Flow matching, Unsupervised learning, Teacher-student distillation, Wake-Sleep
+**Keywords**: Single-channel source separation, Flow matching, Unsupervised learning, Teacher-student distillation, Wake-Sleep  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/](https://en.papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/)  
 
 ## TL;DR
 SURF combines the supervised flow matching framework FLOSS with the unsupervised ReMixIT / Self-Remixing teacher-student remixing training strategy. This allows a generative flow matching separator to be trained **entirely from mixture observations** (without any clean source samples). It nearly matches the performance of supervised flows on MNIST/CIFAR10 image separation and LibriSpeech / FUSS audio separation, establishing a new unsupervised SOTA.

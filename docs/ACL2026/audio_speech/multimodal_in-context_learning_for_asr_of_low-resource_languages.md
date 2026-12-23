@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48e8d18ea65cb1fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/multimodal_in-context_learning_for_asr_of_low-resource_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/multimodal_in-context_learning_for_asr_of_low-resource_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal In-Context Learning for ASR of Low-Resource Languages
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.05707](https://arxiv.org/abs/2601.05707)  
 **Code**: [github](https://github.com/ZL-KA/MICL)  
 **Area**: Audio & Speech / Low-resource ASR  
-**Keywords**: Multimodal Contextual Learning, Low-resource ASR, Speech Large Language Models, Cross-lingual Transfer, Hypothesis Selection
+**Keywords**: Multimodal Contextual Learning, Low-resource ASR, Speech Large Language Models, Cross-lingual Transfer, Hypothesis Selection  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/multimodal_in-context_learning_for_asr_of_low-resource_languages/](https://en.papernotes.org/ACL2026/audio_speech/multimodal_in-context_learning_for_asr_of_low-resource_languages/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e91c950250363a48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/its_lit_reliability-optimized_llms_with_inspectable_tools/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/its_lit_reliability-optimized_llms_with_inspectable_tools/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's LIT! Reliability-Optimized LLMs with Inspectable Tools
 
 **Conference**: NeurIPS 2025 (Workshop on Multi-Turn Interactions in LLMs)  
 **arXiv**: [2511.14903](https://arxiv.org/abs/2511.14903)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: tool reliability, inspectability, cost function, tool selection, trustworthy AI, multi-step tool calling
+**Keywords**: tool reliability, inspectability, cost function, tool selection, trustworthy AI, multi-step tool calling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/its_lit_reliability-optimized_llms_with_inspectable_tools/](https://en.papernotes.org/NeurIPS2025/llm_agent/its_lit_reliability-optimized_llms_with_inspectable_tools/)  
 
 ## TL;DR
 

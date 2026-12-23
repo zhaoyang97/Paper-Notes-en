@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c06036cf7cfab336
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/hash-rag_bridging_deep_hashing_with_retriever_for_efficient_fine_retrieval_and_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/hash-rag_bridging_deep_hashing_with_retriever_for_efficient_fine_retrieval_and_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # HASH-RAG: Bridging Deep Hashing with Retriever for Efficient, Fine Retrieval and Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.16133](https://arxiv.org/abs/2505.16133)  
 **Code**: Yes ([https://github.com/ratSquealer/HASH-RAG](https://github.com/ratSquealer/HASH-RAG))  
 **Area**: NLP / Information Retrieval / RAG  
-**Keywords**: Deep Hashing, RAG, Proposition-level Chunking, Hash-based Retrieval, Prompt Optimization
+**Keywords**: Deep Hashing, RAG, Proposition-level Chunking, Hash-based Retrieval, Prompt Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/hash-rag_bridging_deep_hashing_with_retriever_for_efficient_fine_retrieval_and_a/](https://en.papernotes.org/ACL2025/information_retrieval/hash-rag_bridging_deep_hashing_with_retriever_for_efficient_fine_retrieval_and_a/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: f8a3678ba30d25dc
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPose9D: Universal Category-Agnostic Object Pose Estimation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=e7s283zt6q](https://openreview.net/forum?id=e7s283zt6q)  
 **Code**: [https://github.com/qq456cvb/UniPose9D](https://github.com/qq456cvb/UniPose9D)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 9D Object Pose Estimation, Category-Agnostic Pose, Point-Pair NOCS Prediction, Gaussian Mixture Flow Matching, N-hop Kabsch-Umeyama
+**Keywords**: 9D Object Pose Estimation, Category-Agnostic Pose, Point-Pair NOCS Prediction, Gaussian Mixture Flow Matching, N-hop Kabsch-Umeyama  
+**Web**: [https://en.papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/](https://en.papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/)  
 
 ## TL;DR
 UniPose9D introduces a single category-agnostic model for 9D object pose estimation without category labels, CAD models, mean-shape priors, or reference views, combining point-pair Gaussian-mixture flow matching for joint NOCS and size prediction with a scale-decoupled adaptive N-hop Kabsch-Umeyama solver to achieve competitive in-domain accuracy and strong cross-category generalization across eight datasets.

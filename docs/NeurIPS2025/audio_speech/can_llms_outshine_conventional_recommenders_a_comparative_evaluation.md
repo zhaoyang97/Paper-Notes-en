@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 91ff809bf1bf20f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/can_llms_outshine_conventional_recommenders_a_comparative_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/can_llms_outshine_conventional_recommenders_a_comparative_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Outshine Conventional Recommenders? A Comparative Evaluation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.05493](https://arxiv.org/abs/2503.05493)  
 **Code**: [RecBench](https://recbench.github.io)  
 **Area**: Audio & Speech
-**Keywords**: LLM-as-RS, RecBench, CTR prediction, sequential recommendation, item representation, inference efficiency
+**Keywords**: LLM-as-RS, RecBench, CTR prediction, sequential recommendation, item representation, inference efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/can_llms_outshine_conventional_recommenders_a_comparative_evaluation/](https://en.papernotes.org/NeurIPS2025/audio_speech/can_llms_outshine_conventional_recommenders_a_comparative_evaluation/)  
 
 ## TL;DR
 

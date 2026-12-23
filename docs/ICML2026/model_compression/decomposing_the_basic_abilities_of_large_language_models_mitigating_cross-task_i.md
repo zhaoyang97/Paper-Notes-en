@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a020fb2bb6dbf120
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomposing the Basic Abilities of Large Language Models: Mitigating Cross-Task Interference in Multi-Task Instruct-Tuning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05676](https://arxiv.org/abs/2605.05676)  
 **Code**: https://github.com/wangbing1416/BADIT  
 **Area**: LLM Efficiency / Multi-Task Fine-Tuning / LoRA / MoE  
-**Keywords**: Multi-task Instruction Fine-tuning, Cross-task Interference, SVD-LoRA, Spherical Clustering, Orthogonal Basic Abilities
+**Keywords**: Multi-task Instruction Fine-tuning, Cross-task Interference, SVD-LoRA, Spherical Clustering, Orthogonal Basic Abilities  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/](https://en.papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/)  
 
 ## TL;DR
 This paper addresses the cross-task gradient conflict in multi-task instruction fine-tuning by proposing Badit. It first uses SVD to decompose pre-trained weights into naturally orthogonal high-singular-value LoRA "basic ability" experts. During training, it applies spherical K-means to dynamically group rank-1 components orthogonally. This shifts the focus from "isolating parameters by task" to "decoupling by basic abilities," achieving an average improvement of 2.68 Rouge over GainLoRA across six LLMs.

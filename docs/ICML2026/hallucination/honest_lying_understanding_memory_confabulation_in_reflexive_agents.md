@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3e61cc1ca97ecf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/honest_lying_understanding_memory_confabulation_in_reflexive_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/honest_lying_understanding_memory_confabulation_in_reflexive_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Honest Lying: Understanding Memory Confabulation in Reflexive Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29463](https://arxiv.org/abs/2605.29463)  
 **Code**: None (Log repository only)  
 **Area**: Hallucination Detection  
-**Keywords**: Reflexion, Memory Confabulation, RRR, Grounded Feedback, Self-diagnosis Failure
+**Keywords**: Reflexion, Memory Confabulation, RRR, Grounded Feedback, Self-diagnosis Failure  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/honest_lying_understanding_memory_confabulation_in_reflexive_agents/](https://en.papernotes.org/ICML2026/hallucination/honest_lying_understanding_memory_confabulation_in_reflexive_agents/)  
 
 ## TL;DR
 This paper uncovers a systematic failure mode in Reflexion-style agents termed "memory confabulation": agents write incorrect task understandings into reflective memory and reuse them across trials. The authors quantify this phenomenon using the Reflection Repetition Rate (RRR) and replace open-ended self-diagnosis with programmatic feedback extraction, which increases the correct object mention rate from 0% to 86% and reduces RRR from 0.64 to 0.10 on ALFWorld.

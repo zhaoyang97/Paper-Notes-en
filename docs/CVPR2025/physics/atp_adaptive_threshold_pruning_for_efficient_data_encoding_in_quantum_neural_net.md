@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e39ecc8f832351d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/atp_adaptive_threshold_pruning_for_efficient_data_encoding_in_quantum_neural_net/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/atp_adaptive_threshold_pruning_for_efficient_data_encoding_in_quantum_neural_net/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATP: Adaptive Threshold Pruning for Efficient Data Encoding in Quantum Neural Networks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21815](https://arxiv.org/abs/2503.21815)  
 **Code**: None  
 **Area**: Quantum Computing / Physics  
-**Keywords**: Quantum Neural Networks, Adaptive Pruning, Data Encoding, Entanglement Entropy, Quantum Machine Learning
+**Keywords**: Quantum Neural Networks, Adaptive Pruning, Data Encoding, Entanglement Entropy, Quantum Machine Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/atp_adaptive_threshold_pruning_for_efficient_data_encoding_in_quantum_neural_net/](https://en.papernotes.org/CVPR2025/physics/atp_adaptive_threshold_pruning_for_efficient_data_encoding_in_quantum_neural_net/)  
 
 ## TL;DR
 

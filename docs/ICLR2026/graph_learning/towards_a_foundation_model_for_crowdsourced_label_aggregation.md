@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c9895fbeb96e92f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Foundation Model for Crowdsourced Label Aggregation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FF9QVQduAu](https://openreview.net/forum?id=FF9QVQduAu)  
 **Code**: https://github.com/liiuhaao/CrowdFM (Available)  
 **Area**: Graph Learning / Crowdsourced Label Aggregation / Foundation Models  
-**Keywords**: Label aggregation, crowdsourcing, bipartite graph neural networks, synthetic data pre-training, zero-shot generalization
+**Keywords**: Label aggregation, crowdsourcing, bipartite graph neural networks, synthetic data pre-training, zero-shot generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/](https://en.papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/)  
 
 ## TL;DR
 CrowdFM upgrades the task of "inferring ground truth from noisy crowdsourced labels" from "estimating parameters per individual dataset" to "a single pre-trained bipartite graph neural network that handles everything zero-shot." By pre-training an attention-based GNN that explicitly models workers, tasks, and options on domain-randomized synthetic crowdsourced data, it matches or even surpasses dataset-specific customized methods across 22 real-world datasets without any retraining, with an inference time of only 0.53 seconds per dataset.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 156e575dfa599e25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/knowledge_tracing_in_programming_education_integrating_students_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/knowledge_tracing_in_programming_education_integrating_students_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Tracing in Programming Education Integrating Students' Questions
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.10408](https://arxiv.org/abs/2502.10408)  
 **Code**: None (to be released after paper publication)  
 **Area**: Others (AI in Education / Knowledge Tracing)  
-**Keywords**: Knowledge Tracing, Programming Education, Student Questions, Skill Extraction, Adaptive Learning
+**Keywords**: Knowledge Tracing, Programming Education, Student Questions, Skill Extraction, Adaptive Learning  
+**Web**: [https://en.papernotes.org/ACL2025/others/knowledge_tracing_in_programming_education_integrating_students_questions/](https://en.papernotes.org/ACL2025/others/knowledge_tracing_in_programming_education_integrating_students_questions/)  
 
 ## TL;DR
 

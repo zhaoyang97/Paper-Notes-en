@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe667a99bc67b86c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/step_a_unified_spiking_transformer_evaluation_platform_for_fair_and_reproducible/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/step_a_unified_spiking_transformer_evaluation_platform_for_fair_and_reproducible/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEP: A Unified Spiking Transformer Evaluation Platform for Fair and Reproducible Benchmarking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11151](https://arxiv.org/abs/2505.11151)  
 **Code**: [GitHub](https://github.com/Fancyssc/STEP)  
 **Area**: Image Segmentation
-**Keywords**: Spiking Transformer, unified benchmark, energy consumption modeling, spiking neural networks, reproducible evaluation
+**Keywords**: Spiking Transformer, unified benchmark, energy consumption modeling, spiking neural networks, reproducible evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/step_a_unified_spiking_transformer_evaluation_platform_for_fair_and_reproducible/](https://en.papernotes.org/NeurIPS2025/segmentation/step_a_unified_spiking_transformer_evaluation_platform_for_fair_and_reproducible/)  
 
 ## TL;DR
 

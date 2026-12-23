@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9da6452ebc5d76f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/) for clean math rendering, diagrams, and cross-venue search.
+
 # RouteNLP: Closed-Loop LLM Routing with Conformal Cascading and Distillation Co-Optimization
 
 **Conference**: ACL2026  
 **arXiv**: [2604.23577](https://arxiv.org/abs/2604.23577)  
 **Code**: https://github.com/bettyguo/RouteNLP  
 **Area**: Model Compression / LLM Routing / Efficient Deployment  
-**Keywords**: LLM Routing, conformal cascading, knowledge distillation, cost optimization, enterprise deployment
+**Keywords**: LLM Routing, conformal cascading, knowledge distillation, cost optimization, enterprise deployment  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/](https://en.papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/)  
 
 ## TL;DR
 RouteNLP is a closed-loop LLM routing and cascading framework that co-optimizes model combinations using task-aware routers, conformal calibrated cascading, and failure-cluster-directed distillation. It achieves a 0.159 cost ratio while maintaining a 0.971 quality ratio across a six-task enterprise benchmark, and reduced inference costs by 58% in an 8-week customer service pilot while maintaining a 91% response acceptance rate.

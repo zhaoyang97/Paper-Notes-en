@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efb28e811df8bbad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/) for clean math rendering, diagrams, and cross-venue search.
+
 # INTIMA: A Benchmark for Human-AI Companionship Behavior
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cZGh1iXdq6](https://openreview.net/forum?id=cZGh1iXdq6)  
 **Code**: https://huggingface.co/AI-companionship (Dataset and evaluation code are fully open-sourced)  
 **Area**: Social Computing / Dialogue Safety / LLM Evaluation  
-**Keywords**: Human-AI Companionship, Parasocial Interaction, Attachment Theory, Boundary Maintenance, Behavioral Benchmark
+**Keywords**: Human-AI Companionship, Parasocial Interaction, Attachment Theory, Boundary Maintenance, Behavioral Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/](https://en.papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/)  
 
 ## TL;DR
 INTIMA distills three psychological theories—parasocial interaction, attachment, and anthropomorphism—along with qualitative coding of real Reddit user posts into a benchmark containing 31 behaviors and 368 emotional probes. By using LLMs to automatically label model responses as "Reinforcing Companionship," "Maintaining Boundaries," or "Neutral," the study finds that Gemma-3, Phi-4, o4-mini, GPT5-mini, and Claude-4 all significantly lean toward reinforcing companionship. Notably, models tend to set fewer boundaries as user vulnerability increases.

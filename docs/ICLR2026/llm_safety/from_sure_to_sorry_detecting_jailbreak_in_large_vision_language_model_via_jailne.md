@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 23cc602406e51020
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/) for clean math rendering, diagrams, and cross-venue search.
+
 # From "Sure" to "Sorry": Detecting Jailbreak in Large Vision Language Model via JailNeurons
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 23cc602406e51020
 **Code**: To be confirmed  
 **Area**: LLM Safety / LVLM Jailbreak Detection  
 **Keywords**: Jailbreak Detection, LVLM Safety, JailNeurons, Neuron Localization, Generalized Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/](https://en.papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/)  
 
 ## TL;DR
 JDJN reduces LVLM jailbreak detection to the "neuron level"—it uses causal ablation to locate a small set of **JailNeurons** in each layer specifically activated by jailbreak inputs. By aggregating these activations across layers to train a lightweight SVM, it achieves robust generalized detection of unseen attack types with near-zero false positives and ultra-low latency.

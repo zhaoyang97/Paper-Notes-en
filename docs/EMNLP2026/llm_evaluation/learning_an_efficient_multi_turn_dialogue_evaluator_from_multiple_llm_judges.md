@@ -13,12 +13,16 @@ date: 2026-11-08
 content_hash: 7a04e6abd44f55a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning an Efficient Multi-Turn Dialogue Evaluator from Multiple LLM Judges
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.188/)  
 **Area**: LLM Evaluation  
-**Keywords**: multi-turn dialogue evaluation, LLM-as-a-judge, preference aggregation, Thurstone's model, judge reliability
+**Keywords**: multi-turn dialogue evaluation, LLM-as-a-judge, preference aggregation, Thurstone's model, judge reliability  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/](https://en.papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/)  
 
 ## TL;DR
 Addressing the excessive inference overhead of multi-LLM judge ensembles and systematic biases in single judges, this paper proposes MTDEval, a lightweight evaluator trained on a new 10-dimensional multi-judge preference dataset (P2-MTD) using Thurstone's Case V model and Signal Detection Theory to jointly estimate judge reliabilities and dialogue quality, outperforming strong open-source baselines with over 10× faster inference.

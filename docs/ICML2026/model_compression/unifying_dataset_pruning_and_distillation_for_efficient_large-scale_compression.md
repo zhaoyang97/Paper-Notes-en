@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f1800f0c2fd6250
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/unifying_dataset_pruning_and_distillation_for_efficient_large-scale_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/unifying_dataset_pruning_and_distillation_for_efficient_large-scale_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Dataset Pruning and Distillation for Efficient Large-scale Compression
 
 **Conference**: ICML 2026  
 **arXiv**: [2502.06434](https://arxiv.org/abs/2502.06434)  
 **Code**: Available (Open-sourced on GitHub according to the paper)  
 **Area**: Model Compression / Dataset Compression  
-**Keywords**: Dataset Distillation, Dataset Pruning, Soft Labels, Hard Labels, ImageNet Compression
+**Keywords**: Dataset Distillation, Dataset Pruning, Soft Labels, Hard Labels, ImageNet Compression  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/unifying_dataset_pruning_and_distillation_for_efficient_large-scale_compression/](https://en.papernotes.org/ICML2026/model_compression/unifying_dataset_pruning_and_distillation_for_efficient_large-scale_compression/)  
 
 ## TL;DR
 This paper first exposes the illusion that "Dataset Distillation (DD) outperforms Pruning" using a unified dataset compression benchmark—revealing that DD's gains primarily stem from soft labels rather than synthetic images. It then proposes the **hard-label-only** PCA (Prune-Combine-Augment) framework, which significantly outperforms existing DD and DP methods under extreme compression ratios on ImageNet-1K while eliminating soft labels that occupy 40x the storage of images.

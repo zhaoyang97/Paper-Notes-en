@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afca21a43f3eefc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/representation-steered_incremental_adapter-tuning_for_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/representation-steered_incremental_adapter-tuning_for_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation-Steered Incremental Adapter-Tuning for Class-Incremental Learning with Pre-Trained Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Representation-Steered_Incremental_Adapter-Tuning_for_Class-Incremental_Learning_with_Pre-Trained_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/zjrzjrz/RSIAT  
 **Area**: Continual Learning / Class-Incremental Learning  
-**Keywords**: Class-Incremental Learning, Pre-Trained Models, Shared Adapter, Representation Steering, Prototype Drift
+**Keywords**: Class-Incremental Learning, Pre-Trained Models, Shared Adapter, Representation Steering, Prototype Drift  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/representation-steered_incremental_adapter-tuning_for_class-incremental_learning/](https://en.papernotes.org/CVPR2026/self_supervised/representation-steered_incremental_adapter-tuning_for_class-incremental_learning/)  
 
 ## TL;DR
 RSIAT employs a **single shared adapter** (with parameters remaining constant regardless of task growth) for PTM-based class-incremental learning. It first shapes features to be intra-class compact and inter-class separable using a "Representation-Steered Loss" in the base task. Then, in incremental tasks, it utilizes "Residual AutoEncoder Projection + Orthogonal Loss" to align new and old feature spaces and suppress prototype drift. It achieves a superior stability-plasticity trade-off across six CIL benchmarks with fewer parameters.

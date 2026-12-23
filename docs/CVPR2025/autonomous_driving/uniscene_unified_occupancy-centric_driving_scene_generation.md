@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 799433fca6122aa5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/uniscene_unified_occupancy-centric_driving_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/uniscene_unified_occupancy-centric_driving_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniScene: Unified Occupancy-centric Driving Scene Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.05435](https://arxiv.org/abs/2412.05435)  
 **Code**: [https://arlo0o.github.io/uniscene/](https://arlo0o.github.io/uniscene/) (Project Page)  
 **Area**: Autonomous Driving / Scene Generation  
-**Keywords**: Occupancy Grid Generation, Gaussian Rendering, Video Generation, LiDAR Generation, Diffusion Transformer
+**Keywords**: Occupancy Grid Generation, Gaussian Rendering, Video Generation, LiDAR Generation, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/uniscene_unified_occupancy-centric_driving_scene_generation/](https://en.papernotes.org/CVPR2025/autonomous_driving/uniscene_unified_occupancy-centric_driving_scene_generation/)  
 
 ## TL;DR
 

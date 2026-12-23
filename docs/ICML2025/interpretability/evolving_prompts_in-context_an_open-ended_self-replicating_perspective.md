@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 191c784b0e9cc44e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/evolving_prompts_in-context_an_open-ended_self-replicating_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/evolving_prompts_in-context_an_open-ended_self-replicating_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolving Prompts In-Context: An Open-ended, Self-replicating Perspective
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 191c784b0e9cc44e
 **Code**: -  
 **Area**: Interpretability  
 **Keywords**: prompt pruning, evolutionary search, in-context learning, PromptQuine, open-endedness  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/evolving_prompts_in-context_an_open-ended_self-replicating_perspective/](https://en.papernotes.org/ICML2025/interpretability/evolving_prompts_in-context_an_open-ended_self-replicating_perspective/)  
 
 ## TL;DR
 

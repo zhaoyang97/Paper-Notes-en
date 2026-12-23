@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aca6b2e7a2648083
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/lidar-gsimproving_lidar_gaussian_reconstruction_via_diffusion_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/lidar-gsimproving_lidar_gaussian_reconstruction_via_diffusion_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiDAR-GS++: Improving LiDAR Gaussian Reconstruction via Diffusion Priors
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12304](https://arxiv.org/abs/2511.12304)  
 **Code**: [github](https://github.com/CN-ADLab/LiDAR_GS_plus)  
 **Area**: Autonomous Driving
-**Keywords**: LiDAR reconstruction, Gaussian splatting, diffusion priors, novel view synthesis, autonomous driving simulation
+**Keywords**: LiDAR reconstruction, Gaussian splatting, diffusion priors, novel view synthesis, autonomous driving simulation  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/lidar-gsimproving_lidar_gaussian_reconstruction_via_diffusion_priors/](https://en.papernotes.org/AAAI2026/autonomous_driving/lidar-gsimproving_lidar_gaussian_reconstruction_via_diffusion_priors/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bb0546ecce46c1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reusing Pre-training Data at Test Time is a Compute Multiplier
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xUS8SBL5iM](https://openreview.net/forum?id=xUS8SBL5iM)  
 **Code**: None  
 **Area**: Information Retrieval / Retrieval Augmentation / Test-time Compute  
-**Keywords**: Retrieval-Augmented Generation, Pre-training Data Reuse, Test-time Compute, Compute Multiplier, Self-consistency
+**Keywords**: Retrieval-Augmented Generation, Pre-training Data Reuse, Test-time Compute, Compute Multiplier, Self-consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/](https://en.papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/)  
 
 ## TL;DR
 The authors reuse the "exact same corpus used for pre-training" for retrieval augmentation at test time. They find this acts as a compute multiplier that yields performance equivalent to ~5x pre-training compute on MMLU, indicating that current pre-training does not fully extract knowledge from the data. By layering test-time compute techniques like self-consistency, re-ranking, and variance reduction, LLaMA 3.1 8B achieves an additional 10-point gain on MMLU.

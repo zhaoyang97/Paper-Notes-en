@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78c06c6ca3096b2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/federated_learning_with_domain_shift_eraser/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/federated_learning_with_domain_shift_eraser/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Learning with Domain Shift Eraser
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13063](https://arxiv.org/abs/2503.13063)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Federated Learning, Domain Shift, Layer Decomposition, Consistency Regularization, Dual Aggregation
+**Keywords**: Federated Learning, Domain Shift, Layer Decomposition, Consistency Regularization, Dual Aggregation  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/federated_learning_with_domain_shift_eraser/](https://en.papernotes.org/CVPR2025/optimization/federated_learning_with_domain_shift_eraser/)  
 
 ## TL;DR
 This paper proposes the FDSE method, which decomposes each network layer into a domain-free feature extractor (DFE, globally aggregated to enhance consensus) and a domain-specific shift eraser (DSE, personalized aggregated to retain local characteristics). Combined with BN consistency regularization, it achieves 76.77% on DomainNet (outperforming Ditto by 1.6%) and 91.58% on Office-Caltech10 (outperforming FedBN by 4.6%).

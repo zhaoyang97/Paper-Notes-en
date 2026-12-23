@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b484a65ffd5f33c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualMirage: Hunting Stealthy Multimodal LLM Agents via CAPTCHAs with Contour and Adversarial Illusions
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3b484a65ffd5f33c
 **Code**: None  
 **Area**: Safety  
 **Keywords**: CAPTCHA, MLLM Agent Detection, Illusory Contours, Adversarial Perturbation, Identity Exposure  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/](https://en.papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/)  
 
 ## TL;DR
 DualMirage embeds two types of "illusions" in a single image: colored illusory contours (Colored Abutting Grating) that humans can perceive but machines cannot, combined with adversarial perturbations that machines "see" but humans do not. This system blocks malicious multimodal agents disguised as humans (up to 100% interception rate) and actively induces them to reveal their model names (58.8% white-box, 21.9% black-box), upgrading traditional CAPTCHAs from "capability testing" to "identity hunting."

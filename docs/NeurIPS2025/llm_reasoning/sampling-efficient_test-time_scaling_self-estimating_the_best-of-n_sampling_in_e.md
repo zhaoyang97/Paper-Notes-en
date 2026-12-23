@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c60ec61113fe97c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sampling-Efficient Test-Time Scaling: Self-Estimating the Best-of-N Sampling in Early Decoding
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.01422](https://arxiv.org/abs/2503.01422)  
 **Code**: [https://github.com/Alsace08/ST-BoN](https://github.com/Alsace08/ST-BoN)  
 **Area**: LLM Reasoning / Test-Time Computation
-**Keywords**: Best-of-N, test-time scaling, early truncation, latent consistency, token efficiency
+**Keywords**: Best-of-N, test-time scaling, early truncation, latent consistency, token efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/)  
 
 ## TL;DR
 This paper proposes Self-Truncation Best-of-N (ST-BoN), a decoding method that leverages a theoretical guarantee showing early hidden-state consistency predicts final consistency, enabling identification and truncation of suboptimal samples at early decoding steps. ST-BoN reduces memory usage by over 80% and latency by ~50% while preserving standard BoN performance.

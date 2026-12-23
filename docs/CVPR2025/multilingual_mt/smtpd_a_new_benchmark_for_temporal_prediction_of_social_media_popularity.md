@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 559c228c6f043cc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multilingual_mt/smtpd_a_new_benchmark_for_temporal_prediction_of_social_media_popularity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multilingual_mt/smtpd_a_new_benchmark_for_temporal_prediction_of_social_media_popularity/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMTPD: A New Benchmark for Temporal Prediction of Social Media Popularity
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04446](https://arxiv.org/abs/2503.04446)  
 **Code**: [https://github.com/zhuwei321/SMTPD](https://github.com/zhuwei321/SMTPD)  
 **Area**: Multilingual Translation  
-**Keywords**: Social Media Popularity Prediction, Temporal Prediction, Multi-Modal Features, Multilingual, Benchmark Dataset
+**Keywords**: Social Media Popularity Prediction, Temporal Prediction, Multi-Modal Features, Multilingual, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/multilingual_mt/smtpd_a_new_benchmark_for_temporal_prediction_of_social_media_popularity/](https://en.papernotes.org/CVPR2025/multilingual_mt/smtpd_a_new_benchmark_for_temporal_prediction_of_social_media_popularity/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b413f78836a4739
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unique Lives, Shared World: Learning from Single-Life Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Unique_Lives_Shared_World_Learning_from_Single-Life_Videos_CVPR_2026_paper.html)  
 **Code**: None (Project page: https://sites.google.com/view/learn-from-single-life)  
 **Area**: Self-Supervision / Representation Learning  
-**Keywords**: Single-life learning, Egocentric video, Cross-view completion, Geometric representation, Representation alignment
+**Keywords**: Single-life learning, Egocentric video, Cross-view completion, Geometric representation, Representation alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/](https://en.papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/)  
 
 ## TL;DR
 A geometry-aware visual encoder can be trained via self-supervision using only "a single person's lifetime of egocentric video" (effectively 38 hours). The study further discovers that models independently trained on different individuals converge to highly consistent geometric representations. These "single-life" representations can transfer to downstream tasks like depth estimation, achieving performance comparable to models trained on diverse internet videos of equal duration.

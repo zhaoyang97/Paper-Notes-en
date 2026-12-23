@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bd035a3295e7d77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/dartquant_efficient_rotational_distribution_calibration_for_llm_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/dartquant_efficient_rotational_distribution_calibration_for_llm_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DartQuant: Efficient Rotational Distribution Calibration for LLM Quantization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04063](https://arxiv.org/abs/2511.04063)  
 **Code**: [https://github.com/CAS-CLab/DartQuant](https://github.com/CAS-CLab/DartQuant)  
 **Area**: Optimization
-**Keywords**: LLM quantization, rotation matrix, distribution calibration, orthogonal optimization, post-training quantization
+**Keywords**: LLM quantization, rotation matrix, distribution calibration, orthogonal optimization, post-training quantization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/dartquant_efficient_rotational_distribution_calibration_for_llm_quantization/](https://en.papernotes.org/NeurIPS2025/optimization/dartquant_efficient_rotational_distribution_calibration_for_llm_quantization/)  
 
 ## TL;DR
 DartQuant proposes a distribution-calibration-based rotation matrix optimization method that drives activation distributions toward uniformity via a Whip loss to reduce quantization error, and replaces expensive manifold optimizers with QR-Orth, achieving 47× speedup and 10× memory reduction on 70B models — enabling large-model rotation calibration on a single RTX 3090 for the first time.

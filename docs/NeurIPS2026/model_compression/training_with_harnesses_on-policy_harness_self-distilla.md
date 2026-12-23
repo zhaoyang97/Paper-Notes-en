@@ -19,6 +19,9 @@ description: '[NeurIPS 2026][Model Compression][on-policy distillation] Introduc
   achieving superior standalone reasoning performance.'
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning
 
 **Conference**: NeurIPS 2026  
@@ -26,6 +29,7 @@ description: '[NeurIPS 2026][Model Compression][on-policy distillation] Introduc
 **Code**: [https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation](https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation)  
 **Area**: Model Compression  
 **Keywords**: on-policy distillation, self-distillation, inference-time harness, complex reasoning, knowledge distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/](https://en.papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/)  
 
 ## TL;DR
 Introduces On-Policy Harness Self-Distillation (OPHSD), internalizing the procedural reasoning and verification signals of external inference harnesses into model weights via reverse-KL distillation, eliminating the need for complex runtime scaffolds while achieving superior standalone reasoning performance.

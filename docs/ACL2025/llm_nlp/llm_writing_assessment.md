@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 557ccffa0d941dc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llm_writing_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llm_writing_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs can Perform Multi-Dimensional Analytic Writing Assessments
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 557ccffa0d941dc6
 **Code**: [GitHub](https://github.com/jaaack-wang/multi-dimensional-analytic-writing-assessments)  
 **Area**: LLM/NLP  
 **Keywords**: Automated Writing Evaluation, Multi-Dimensional Analytic Scoring, Feedback Comment Generation, L2 Academic Writing, LLM-as-judge  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llm_writing_assessment/](https://en.papernotes.org/ACL2025/llm_nlp/llm_writing_assessment/)  
 
 ## TL;DR
 

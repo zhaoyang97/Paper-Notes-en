@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 362bc1a1fbfa076a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARM-FM: Automated Reward Machines via Foundation Models for Compositional Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 362bc1a1fbfa076a
 **Code**: See paper  
 **Area**: Reinforcement Learning / LLM Agent  
 **Keywords**: Reward Machines, Foundation Models, Compositional RL, Language-Aligned Automata, Zero-Shot Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor/](https://en.papernotes.org/ICLR2026/reinforcement_learning/arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor/)  
 
 ## TL;DR
 The ARM-FM framework is proposed to automatically generate Language-Aligned Reward Machines (LARM) from natural language task descriptions using foundation models (e.g., GPT-4o). These include automata structures, executable label functions, and natural language descriptions for each state. This provides compositional dense reward signals for RL agents, solving sparse-reward long-horizon tasks in environments like MiniGrid, Craftium (3D Minecraft), and Meta-World where standard RL fails, while achieving zero-shot task generalization.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d88994a4f61b8ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Culturally Aligned LLMs through Ontology-Guided Multi-Agent Reasoning
 
 **Conference**: ICML2026  
 **arXiv**: [2601.21700](https://arxiv.org/abs/2601.21700)  
 **Code**: TBD  
 **Area**: LLM Agent  
-**Keywords**: Cultural Alignment, Ontology-Guided, Multi-Agent Reasoning, World Values Survey, Persona Simulation
+**Keywords**: Cultural Alignment, Ontology-Guided, Multi-Agent Reasoning, World Values Survey, Persona Simulation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/](https://en.papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/)  
 
 ## TL;DR
 OG-MAR organizes raw World Values Survey (WVS) data into a "cultural ontology with structural relations + individual value personas." During inference, it retrieves ontology triples relevant to the target population alongside demographically similar real-world respondents to instantiate multiple "Value Persona Agents." A judge agent then synthesizes a final answer following an "evidence-first, ontology-consistent" protocol, improving cultural alignment and providing explainable reasoning trajectories across six regional social survey benchmarks.

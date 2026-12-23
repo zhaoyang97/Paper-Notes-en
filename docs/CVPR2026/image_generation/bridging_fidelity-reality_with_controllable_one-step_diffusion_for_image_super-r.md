@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5a53d89a1a7ed04f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Fidelity-Reality with Controllable One-Step Diffusion for Image Super-Resolution
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5a53d89a1a7ed04f
 **Code**: https://github.com/Chanson94/CODSR  
 **Area**: Diffusion Models / Image Super-Resolution  
 **Keywords**: One-step Diffusion, Real-world Image Super-Resolution, Generative Prior Activation, Feature Modulation, Textual Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/](https://en.papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/)  
 
 ## TL;DR
 CODSR performs real-world image super-resolution via one-step diffusion: it first utilizes "local noise injection" based on gradient maps to activate generative priors in textured regions, then employs uncompressed LQ features to modulate U-Net intermediate layers for fidelity restoration, and finally constrains cross-attention with noun masks from Grounded-SAM2 for textual alignment. It achieves superior perceptual quality and competitive fidelity across four real-world datasets.

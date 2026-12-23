@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a395ec963cfbdbe7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/the_sharpness_disparity_principle_in_transformers_for_accelerating_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/the_sharpness_disparity_principle_in_transformers_for_accelerating_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Sharpness Disparity Principle in Transformers for Accelerating Language Model Pre-Training
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.19002](https://arxiv.org/abs/2502.19002)  
 **Code**: [GitHub](https://github.com/Wongboo/BlockwiseLearningRate)  
 **Area**: LLM Pretraining  
-**Keywords**: Transformer optimization, Learning rate scheduling, Hessian analysis, Pre-training acceleration, Blockwise sharpness
+**Keywords**: Transformer optimization, Learning rate scheduling, Hessian analysis, Pre-training acceleration, Blockwise sharpness  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/the_sharpness_disparity_principle_in_transformers_for_accelerating_language_mode/](https://en.papernotes.org/ICML2025/llm_pretraining/the_sharpness_disparity_principle_in_transformers_for_accelerating_language_mode/)  
 
 ## TL;DR
 

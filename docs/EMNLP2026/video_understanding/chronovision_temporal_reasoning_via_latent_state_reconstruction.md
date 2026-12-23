@@ -14,13 +14,17 @@ tags:
 content_hash: 523126aa91a3ca7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChronoVision: Temporal Reasoning via Latent State Reconstruction
 
 **Conference**: EMNLP 2026  
 **Paper**: [https://aclanthology.org/2026.emnlp-main.791/](https://aclanthology.org/2026.emnlp-main.791/)  
 **Code**: [https://pediamedai.com/Cognition-MLLM/ChronoVision/](https://pediamedai.com/Cognition-MLLM/ChronoVision/)  
 **Area**: Video Understanding  
-**Keywords**: multimodal large language models, visual temporal reasoning, latent state reconstruction, reinforcement learning, video question answering
+**Keywords**: multimodal large language models, visual temporal reasoning, latent state reconstruction, reinforcement learning, video question answering  
+**Web**: [https://en.papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/](https://en.papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/)  
 
 ## TL;DR
 ChronoVision addresses the bottleneck in continuous temporal reasoning caused by text-based ambiguity by reconstructing the final state representation in the latent space and focusing attention on dynamic regions, combined with implicit process-grounded GRPO reinforcement learning to achieve state-of-the-art results on Vbvr-VQA and IntPhys 2.

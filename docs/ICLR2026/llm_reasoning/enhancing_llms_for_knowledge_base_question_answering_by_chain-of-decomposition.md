@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b825fc60e6d8a6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing LLMs for Knowledge Base Question Answering by Chain-of-Decomposition
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4vfEo07rmv](https://openreview.net/forum?id=4vfEo07rmv)  
 **Code**: https://github.com/YonggangZhang9412/KBQA-CoD  
 **Area**: LLM Reasoning  
-**Keywords**: Knowledge Base Question Answering, Task Decomposition, Causal Graph Factorization, Retrieval-Augmentation, Reasoning Path
+**Keywords**: Knowledge Base Question Answering, Task Decomposition, Causal Graph Factorization, Retrieval-Augmentation, Reasoning Path  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/](https://en.papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/)  
 
 ## TL;DR
 This paper proposes Chain-of-Decomposition (CoD), which factorizes the answer generation distribution of Knowledge Base Question Answering (KBQA) into three subtasks—"Retrieval → Reformulation → Reasoning"—using a causal graph. Retrieval is handled by a small model and reformulation by rules (both independent of the LLM), leaving only a lightweight binary classification task of "whether the reasoning path is valid" for a fine-tuned LLM. Consequently, Llama-2 7B achieves SOTA performance on WebQSP/CWQ, surpassing GPT-4 with retrieved knowledge.

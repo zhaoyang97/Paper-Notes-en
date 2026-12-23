@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2dbe42211e47258
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/end-to-end_multi-modal_diffusion_mamba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/end-to-end_multi-modal_diffusion_mamba/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End Multi-Modal Diffusion Mamba
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.13253](https://arxiv.org/abs/2510.13253)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Multimodal Models, Mamba, Diffusion Models, End-to-End Generation, State Space Models
+**Keywords**: Multimodal Models, Mamba, Diffusion Models, End-to-End Generation, State Space Models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/end-to-end_multi-modal_diffusion_mamba/](https://en.papernotes.org/ICCV2025/image_generation/end-to-end_multi-modal_diffusion_mamba/)  
 
 ## TL;DR
 

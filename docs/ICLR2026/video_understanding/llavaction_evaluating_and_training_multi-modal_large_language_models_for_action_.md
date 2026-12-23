@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2007544d31d7a270
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaVAction: Evaluating and Training Multi-modal Large Language Models for Action Understanding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2007544d31d7a270
 **Code**: [https://github.com/AdaptiveMotorControlLab/LLaVAction](https://github.com/AdaptiveMotorControlLab/LLaVAction)  
 **Area**: Video Understanding / Multi-modal Large Language Models / Fine-grained Action Recognition  
 **Keywords**: MLLM, Action Understanding, EPIC-KITCHENS-100, Hard Negative Mining, Action Token, First-person Video  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/](https://en.papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/)  
 
 ## TL;DR
 This paper reconstructs EPIC-KITCHENS-100 into a benchmark that rigorously tests fine-grained action discrimination (EPIC-KITCHENS-100-MQA) by using "expert action recognition models to select hard distractors." It proposes LLaVAction—which strengthens visual information utilization via action tokens and a two-stage structured output—enabling general video MLLMs to outperform GPT-4o by 21 points in egocentric action recognition and achieve multiple new SOTA results.

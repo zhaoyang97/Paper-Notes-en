@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37727122a9b8778c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/if-bench_benchmarking_and_enhancing_mllms_for_infrared_images_with_generative_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/if-bench_benchmarking_and_enhancing_mllms_for_infrared_images_with_generative_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # IF-Bench: Benchmarking and Enhancing MLLMs for Infrared Images with Generative Visual Prompting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_IF-Bench_Benchmarking_and_Enhancing_MLLMs_for_Infrared_Images_with_Generative_CVPR_2026_paper.html)  
 **Code**: https://github.com/casiatao/IF-Bench  
 **Area**: Multimodal VLM  
-**Keywords**: Infrared image understanding, MLLM benchmarking, generative visual prompting, domain shift, training-free
+**Keywords**: Infrared image understanding, MLLM benchmarking, generative visual prompting, domain shift, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/if-bench_benchmarking_and_enhancing_mllms_for_infrared_images_with_generative_vi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/if-bench_benchmarking_and_enhancing_mllms_for_infrared_images_with_generative_vi/)  
 
 ## TL;DR
 This work constructs IF-Bench, the first high-quality benchmark (499 images / 680 VQA / 10 dimensions) for systematically evaluating the infrared image understanding capabilities of Multimodal Large Language Models (MLLMs). After evaluating 40+ models, the authors propose GenViP, a training-free generative visual prompting method. By using an image editing model to translate infrared images into aligned RGB images and feeding them alongside the original infrared images into MLLMs, GenViP alleviates domain shift and achieves up to a 7% relative improvement without any fine-tuning.

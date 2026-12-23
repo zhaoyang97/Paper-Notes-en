@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4c95a49eef83bff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/clue_conflict-guided_localization_for_llm_unlearning_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/clue_conflict-guided_localization_for_llm_unlearning_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLUE: Conflict-guided Localization for LLM Unlearning Framework
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jtRYvazBWv](https://openreview.net/forum?id=jtRYvazBWv)  
 **Code**: https://github.com/Zodiark-ch/CLUE  
 **Area**: LLM Security / Machine Unlearning / Mechanistic Interpretability  
-**Keywords**: LLM unlearning, circuit discovery, CNF satisfiability, neuron localization, conflict nodes
+**Keywords**: LLM unlearning, circuit discovery, CNF satisfiability, neuron localization, conflict nodes  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/clue_conflict-guided_localization_for_llm_unlearning_framework/](https://en.papernotes.org/ICLR2026/llm_safety/clue_conflict-guided_localization_for_llm_unlearning_framework/)  
 
 ## TL;DR
 Utilizing "circuit discovery" from mechanistic interpretability, CLUE extracts logic circuits for the forget and retain sets, converts them into Conjunctive Normal Form (CNF), and employs a SAT solver to categorize each node as forget, retain, or conflict. By applying specific fine-tuning objectives to different node categories, the framework achieves stronger unlearning and utility retention with significantly fewer parameter modifications.

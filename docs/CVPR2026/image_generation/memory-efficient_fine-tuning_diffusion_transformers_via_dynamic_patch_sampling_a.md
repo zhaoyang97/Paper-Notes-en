@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fb51d148401b53b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/memory-efficient_fine-tuning_diffusion_transformers_via_dynamic_patch_sampling_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/memory-efficient_fine-tuning_diffusion_transformers_via_dynamic_patch_sampling_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Efficient Fine-Tuning Diffusion Transformers via Dynamic Patch Sampling and Block Skipping
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20755](https://arxiv.org/abs/2603.20755)  
 **Code**: None  
 **Area**: Diffusion Models / Efficient Fine-Tuning  
-**Keywords**: Diffusion Transformer, Efficient Fine-Tuning, Dynamic Patch Sampling, Block Skipping, Personalized Generation
+**Keywords**: Diffusion Transformer, Efficient Fine-Tuning, Dynamic Patch Sampling, Block Skipping, Personalized Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/memory-efficient_fine-tuning_diffusion_transformers_via_dynamic_patch_sampling_a/](https://en.papernotes.org/CVPR2026/image_generation/memory-efficient_fine-tuning_diffusion_transformers_via_dynamic_patch_sampling_a/)  
 
 ## TL;DR
 

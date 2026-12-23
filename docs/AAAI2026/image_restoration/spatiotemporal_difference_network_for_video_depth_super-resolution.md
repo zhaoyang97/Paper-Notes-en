@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b50379a86279e0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/spatiotemporal_difference_network_for_video_depth_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/spatiotemporal_difference_network_for_video_depth_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatioTemporal Difference Network for Video Depth Super-Resolution
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01259](https://arxiv.org/abs/2508.01259)  
 **Code**: [yanzq95/STDNet](https://github.com/yanzq95/STDNet)  
 **Area**: Image Restoration
-**Keywords**: Video Depth Super-Resolution, Long-tail Distribution, Spatial Difference, Temporal Difference, Deformable Convolution
+**Keywords**: Video Depth Super-Resolution, Long-tail Distribution, Spatial Difference, Temporal Difference, Deformable Convolution  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/spatiotemporal_difference_network_for_video_depth_super-resolution/](https://en.papernotes.org/AAAI2026/image_restoration/spatiotemporal_difference_network_for_video_depth_super-resolution/)  
 
 ## TL;DR
 

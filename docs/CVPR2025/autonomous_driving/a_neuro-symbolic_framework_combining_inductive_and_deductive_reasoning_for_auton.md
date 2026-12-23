@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a58e88ee6bc78420
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Neuro-Symbolic Framework Combining Inductive and Deductive Reasoning for Autonomous Driving Planning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12421](https://arxiv.org/abs/2603.12421)  
 **Code**: None  
 **Area**: Autonomous Driving / Neuro-Symbolic Systems  
-**Keywords**: Neuro-Symbolic Systems, LLM Reasoning, ASP Logic Programming, Kinematic Bicycle Model, Interpretable Planning
+**Keywords**: Neuro-Symbolic Systems, LLM Reasoning, ASP Logic Programming, Kinematic Bicycle Model, Interpretable Planning  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/](https://en.papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/)  
 
 ## TL;DR
 This paper proposes the first neuro-symbolic framework that directly embeds ASP symbolic reasoning decisions as learnable embeddings into the trajectory decoding of an end-to-end planner. It dynamically extracts scene rules using LLMs, performs logical arbitration via the Clingo solver, generates physically feasible trajectories via a differentiable KBM, and refines them with neural residuals. On nuScenes, it comprehensively outperforms MomAD with an L₂ error of 0.57m, a collision rate of 0.075%, and a TPC of 0.47m.

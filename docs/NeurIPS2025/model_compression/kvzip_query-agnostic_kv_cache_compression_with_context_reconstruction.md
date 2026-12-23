@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 291dbbd9dc4b2311
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/kvzip_query-agnostic_kv_cache_compression_with_context_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/kvzip_query-agnostic_kv_cache_compression_with_context_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction
 
-**Conference**: NeurIPS 2025 (Oral)
+**Conference**: NeurIPS 2025 (Oral)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/kvzip_query-agnostic_kv_cache_compression_with_context_reconstruction/](https://en.papernotes.org/NeurIPS2025/model_compression/kvzip_query-agnostic_kv_cache_compression_with_context_reconstruction/)  
 
 **arXiv**: [2505.23416](https://arxiv.org/abs/2505.23416)
 

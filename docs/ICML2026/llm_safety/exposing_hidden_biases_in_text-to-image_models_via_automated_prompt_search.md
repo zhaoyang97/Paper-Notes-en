@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fce8c8b5fd50808e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposing Hidden Biases in Text-to-Image Models via Automated Prompt Search
 
 **Conference**: ICML2026  
 **arXiv**: [2512.08724](https://arxiv.org/abs/2512.08724)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Text-to-Image Bias, Automated Prompt Search, Gradient-free Decoding, Fairness Auditing, Diffusion Models
+**Keywords**: Text-to-Image Bias, Automated Prompt Search, Gradient-free Decoding, Fairness Auditing, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/](https://en.papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/)  
 
 ## TL;DR
 This paper proposes BGPS (Bias-Guided Prompt Search), which utilizes a lightweight attribute classifier trained on internal activations of a diffusion model to guide the beam search decoding of an LLM. It automatically generates prompts that are naturally readable yet steer generated images significantly toward specific genders/ethnicities, exposing hidden biases in text-to-image models (including debiased ones) that are difficult for humans to conceive.

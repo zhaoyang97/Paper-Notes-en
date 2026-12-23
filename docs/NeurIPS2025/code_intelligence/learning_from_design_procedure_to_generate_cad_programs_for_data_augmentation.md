@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6bd02bd38b48c52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning From Design Procedure To Generate CAD Programs for Data Augmentation
 
 **Conference**: NeurIPS 2025 (Workshop: Deep Learning for Code in the Agentic Era)
 **arXiv**: [2603.06894](https://arxiv.org/abs/2603.06894)  
 **Code**: None  
 **Area**: Code Intelligence
-**Keywords**: CAD program generation, data augmentation, LLM prompting strategy, B-Spline geometry, industrial design
+**Keywords**: CAD program generation, data augmentation, LLM prompting strategy, B-Spline geometry, industrial design  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/](https://en.papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/)  
 
 ## TL;DR
 This paper proposes a CAD program data augmentation paradigm inspired by industrial design workflows. By providing reference surface programs and design procedure descriptions as LLM prompts, the method guides the generation of CAD programs containing B-Spline organic shapes, substantially narrowing the geometric complexity gap between public CAD datasets and industrial-grade designs.

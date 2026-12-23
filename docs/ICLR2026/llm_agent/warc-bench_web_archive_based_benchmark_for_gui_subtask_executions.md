@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe70b9a7b084be4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/) for clean math rendering, diagrams, and cross-venue search.
+
 # WARC-Bench: Web Archive based Benchmark for GUI Subtask Executions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hgw56DUFzD](https://openreview.net/forum?id=Hgw56DUFzD)  
 **Code**: https://sanjari-orb.github.io/warc-bench/ (Project Page)  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: GUI Agent, Subtask Execution, Web Archive, Verifiable Reward, RLVR
+**Keywords**: GUI Agent, Subtask Execution, Web Archive, Verifiable Reward, RLVR  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/](https://en.papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/)  
 
 ## TL;DR
 This paper introduces WARC-Bench, which uses Web Archive files to "freeze" real websites into sandbox-replayable interactive environments. It constructs an evaluation set of 438 tasks focusing on "medium-granularity subtasks" (e.g., date selection, slider dragging, scrolling containers to extract info) with automated scoring via programmatic verifiable rewards. Experiments show that even the strongest closed-source models achieve only 64.8% success, while an open-source 72B model trained by the authors via SFT + RLVR reaches 52.3%, surpassing most frontier models.

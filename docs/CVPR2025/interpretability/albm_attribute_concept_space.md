@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 758609199ebe581d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/albm_attribute_concept_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/albm_attribute_concept_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attribute-formed Class-specific Concept Space: Endowing Language Bottleneck Model with Better Interpretability and Scalability
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20301](https://arxiv.org/abs/2503.20301)  
 **Code**: [https://github.com/tiggers23/ALBM](https://github.com/tiggers23/ALBM)  
 **Area**: Interpretability  
-**Keywords**: concept bottleneck models, interpretable classification, attribute space, visual prompt learning, VLM
+**Keywords**: concept bottleneck models, interpretable classification, attribute space, visual prompt learning, VLM  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/albm_attribute_concept_space/](https://en.papernotes.org/CVPR2025/interpretability/albm_attribute_concept_space/)  
 
 ## TL;DR
 This paper proposes ALBM (Attribute-formed Language Bottleneck Model), which avoids spurious correlation reasoning by constructing an attribute-guided class-specific concept space, extracts fine-grained attribute features using visual attribute prompt learning, and automatically generates high-quality concept sets through a Description-Summary-Supplement (DSS) strategy, achieving better interpretability and scalability across 9 benchmarks.

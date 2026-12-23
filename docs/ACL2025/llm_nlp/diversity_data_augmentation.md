@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d338502fef76b369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/diversity_data_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/diversity_data_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity-oriented Data Augmentation with Large Language Models
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: d338502fef76b369
 **Code**: [https://github.com/CNICDS/DoAug](https://github.com/CNICDS/DoAug)  
 **Area**: LLM/NLP  
 **Keywords**: Data Augmentation, Diversity, Paraphrase Generation, DPO, Coreset Selection, Text Classification  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/diversity_data_augmentation/](https://en.papernotes.org/ACL2025/llm_nlp/diversity_data_augmentation/)  
 
 ## TL;DR
 

@@ -12,6 +12,10 @@ tags:
 date: 2026-12-19
 content_hash: 830e916f9598e8c0
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Reasoning Framework for World Knowledge-Aligned Image Generation and Editing
 
 **Conference**: ICLR 2027  
@@ -19,7 +23,8 @@ content_hash: 830e916f9598e8c0
 **OpenReview**: [https://openreview.net/forum?id=IlAkJHa45w](https://openreview.net/forum?id=IlAkJHa45w)  
 **Code**: [https://github.com/AlenjandroWang/UniReason](https://github.com/AlenjandroWang/UniReason)  
 **Area**: Image Generation  
-**Keywords**: Unified Multimodal Models, Image Generation, Image Editing, World Knowledge Reasoning, Visual Refinement
+**Keywords**: Unified Multimodal Models, Image Generation, Image Editing, World Knowledge Reasoning, Visual Refinement  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/](https://en.papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/)  
 
 ## TL;DR
 This paper introduces UniReason, a unified multimodal reasoning framework that jointly trains text-to-image generation and image editing through pre-synthesis world knowledge textual reasoning and post-synthesis editing-like visual refinement, setting new open-source records on WISE (0.78), KrisBench (68.23), and UniREditBench (70.06) while preserving top general synthesis performance.

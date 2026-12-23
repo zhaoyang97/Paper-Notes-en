@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e15913c3f94014e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/i2moe_interpretable_multimodal_interaction-aware_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/i2moe_interpretable_multimodal_interaction-aware_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # I2MoE: Interpretable Multimodal Interaction-aware Mixture-of-Experts
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.19190](https://arxiv.org/abs/2505.19190)  
 **Code**: [https://github.com/Raina-Xin/I2MoE](https://github.com/Raina-Xin/I2MoE)  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: multimodal fusion, mixture-of-experts, interpretability, partial information decomposition, modality interaction
+**Keywords**: multimodal fusion, mixture-of-experts, interpretability, partial information decomposition, modality interaction  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/i2moe_interpretable_multimodal_interaction-aware_mixture-of-experts/](https://en.papernotes.org/ICML2025/medical_imaging/i2moe_interpretable_multimodal_interaction-aware_mixture-of-experts/)  
 
 ## TL;DR
 

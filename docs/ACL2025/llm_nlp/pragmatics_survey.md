@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 02fab52642ae4a96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/pragmatics_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/pragmatics_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pragmatics in the Era of Large Language Models: A Survey on Datasets, Evaluation, Opportunities and Challenges
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12378](https://arxiv.org/abs/2502.12378)  
 **Area**: Natural Language Processing / Pragmatics  
-**Keywords**: Pragmatics, LLM Evaluation, Implicature, Speech Acts, Discourse Coherence, Dataset Survey
+**Keywords**: Pragmatics, LLM Evaluation, Implicature, Speech Acts, Discourse Coherence, Dataset Survey  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/pragmatics_survey/](https://en.papernotes.org/ACL2025/llm_nlp/pragmatics_survey/)  
 
 ## TL;DR
 

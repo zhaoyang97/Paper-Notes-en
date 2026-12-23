@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 437e3b3ae8a62fa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Scalable Constant-Factor Approximation Algorithm for $W_p$ Optimal Transport
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RPQKJxrEPs](https://openreview.net/forum?id=RPQKJxrEPs)  
 **Code**: https://anonymous.4open.science/r/anon_matching-2B3B/ (Anonymous repository, proof-of-concept Python implementation)  
 **Area**: optimization  
-**Keywords**: Optimal Transport, Approximation Algorithms, $W_p$ Distance, Directed Spanner, Bichromatic Closest Pair
+**Keywords**: Optimal Transport, Approximation Algorithms, $W_p$ Distance, Directed Spanner, Bichromatic Closest Pair  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/](https://en.papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/)  
 
 ## TL;DR
 This paper provides the first truly quadratic-time constant-factor approximation algorithm for **all** $p \in [1, \infty]$ (including $p = \infty$): on any metric space, it computes a $(4+\varepsilon)$-approximation for $W_p$ optimal transport in $O(n^2+(n^{3/2}\varepsilon^{-1}\log n\log\Delta)^{1+o(1)}\log U)$ time, reducing the previous $O(\log n)$ approximation ratio to a constant.

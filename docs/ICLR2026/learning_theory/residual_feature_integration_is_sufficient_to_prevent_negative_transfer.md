@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d31f0da8bbedc9f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Residual Feature Integration is Sufficient to Prevent Negative Transfer
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b1ITgc4J4M](https://openreview.net/forum?id=b1ITgc4J4M)  
 **Code**: TBD  
 **Area**: Transfer Learning Theory / Representation Learning  
-**Keywords**: Negative Transfer, Residual Connections, Transfer Learning, Non-parametric Regression, Convergence Rates
+**Keywords**: Negative Transfer, Residual Connections, Transfer Learning, Non-parametric Regression, Convergence Rates  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/](https://en.papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/)  
 
 ## TL;DR
 This paper proposes REFINE: concatenating frozen pre-trained source features $f_{rep}(x)$ with a residual encoder $h(x)$ trained on the target domain, followed by a shallow adapter. Theoretically analyzed through non-parametric regression, this minimalist architecture **provably prevents negative transfer**—the worst-case performance is no worse than training from scratch, while the convergence rate smoothly approaches near-parametric rates when source features are useful. Its robustness is validated on image, text, and tabular benchmarks, as well as cross-modal tasks in single-cell spatial omics.

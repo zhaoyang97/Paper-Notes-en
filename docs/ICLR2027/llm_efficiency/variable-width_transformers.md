@@ -14,6 +14,9 @@ date: 2026-12-18
 content_hash: 990b681cde981095
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variable-Width Transformers
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: 990b681cde981095
 **OpenReview**: [https://openreview.net/forum?id=6pbC57phxh](https://openreview.net/forum?id=6pbC57phxh)  
 **Code**: [https://github.com/ZhaofengWu/variable-width-transformers](https://github.com/ZhaofengWu/variable-width-transformers)  
 **Area**: LLM Efficiency  
-**Keywords**: variable-width transformer, nonuniform capacity allocation, residual stream resizing, scaling laws, KV cache efficiency
+**Keywords**: variable-width transformer, nonuniform capacity allocation, residual stream resizing, scaling laws, KV cache efficiency  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/](https://en.papernotes.org/ICLR2027/llm_efficiency/variable-width_transformers/)  
 
 ## TL;DR
 This paper challenges the constant-width assumption in Transformer language models by proposing an $\times$-shaped variable-width architecture (`><former`) with parameter-free residual carry-forward, consistently beating parameter-matched uniform baselines from 200M dense to 3B/1B MoE models while reducing loss-matched FLOPs by 22% and KV cache memory/I/O by 15%.

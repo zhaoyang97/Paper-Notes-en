@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 31773627c6ca9399
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning What Vision-Language Models See and Perceive with Adaptive Information Flow
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 31773627c6ca9399
 **Code**: [https://cxliu0.github.io/AIF/](https://cxliu0.github.io/AIF/)  
 **Area**: Multimodal VLM  
 **Keywords**: Vision-Language Models, Information Flow Regulation, Token Dynamics, Causal Mask, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/](https://en.papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/)  
 
 ## TL;DR
 

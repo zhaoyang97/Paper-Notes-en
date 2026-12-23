@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bb9ef9d1881e22b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llm_meets_scene_graph_can_large_language_models_understand_and_generate_scene_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llm_meets_scene_graph_can_large_language_models_understand_and_generate_scene_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Meets Scene Graph: Can Large Language Models Understand and Generate Scene Graphs?
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19510](https://arxiv.org/abs/2505.19510)  
 **Code**: [GitHub](https://github.com/docworlds/tsg-bench)  
 **Area**: LLM/NLP  
-**Keywords**: Scene Graph, Benchmarking, Large Language Models, Structured Representation, Multimodal Reasoning
+**Keywords**: Scene Graph, Benchmarking, Large Language Models, Structured Representation, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llm_meets_scene_graph_can_large_language_models_understand_and_generate_scene_gr/](https://en.papernotes.org/ACL2025/llm_nlp/llm_meets_scene_graph_can_large_language_models_understand_and_generate_scene_gr/)  
 
 ## TL;DR
 

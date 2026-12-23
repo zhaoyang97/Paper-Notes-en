@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b6100d361f493137
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Autoregressive-Diffusion Model for Real-Time Sign Language Production
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: b6100d361f493137
 **Code**: Not found in cache  
 **Area**: Human Understanding / Sign Language Production / Motion Generation  
 **Keywords**: Sign Language Production, autoregressive diffusion, HybridSign, confidence-aware attention, low latency  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/](https://en.papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/)  
 
 ## TL;DR
 This paper proposes HybridSign, which combines autoregressive frame-by-frame generation with flow-based diffusion refinement, incorporating a three-expert multi-scale pose representation and confidence-aware causal attention to achieve a superior quality-latency trade-off on PHOENIX14T and How2Sign.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b641b271c3a9370
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/) for clean math rendering, diagrams, and cross-venue search.
+
 # A²TG: Adaptive Anisotropic Textured Gaussians for Efficient 3D Scene Representation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EPN5MU4liR](https://openreview.net/forum?id=EPN5MU4liR)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Textured Gaussians, Anisotropic Texture, Adaptive Resolution, Memory Efficiency
+**Keywords**: Gaussian Splatting, Textured Gaussians, Anisotropic Texture, Adaptive Resolution, Memory Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/](https://en.papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/)  
 
 ## TL;DR
 A²TG assigns an "anisotropic texture" with adaptive resolution and aspect ratio to each 2D Gaussian. By utilizing gradient-driven selection and upsampling rules, texture parameters are allocated only to Gaussians that truly require high-frequency details, achieving higher rendering quality and lower VRAM consumption than fixed-square textured Gaussian Splatting under the same memory budget.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 891f880affcc51fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/editing_away_the_evidence_diffusion-based_image_manipulation_and_the_failure_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/editing_away_the_evidence_diffusion-based_image_manipulation_and_the_failure_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Editing Away the Evidence: Diffusion-Based Image Manipulation and the Failure Modes of Robust Watermarking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12949](https://arxiv.org/abs/2603.12949)  
 **Code**: None  
 **Area**: Image Generation / Digital Watermarking  
-**Keywords**: Diffusion-based Image Editing, Robust Watermarking, Watermark Removal, Information-theoretic Analysis, Content Provenance
+**Keywords**: Diffusion-based Image Editing, Robust Watermarking, Watermark Removal, Information-theoretic Analysis, Content Provenance  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/editing_away_the_evidence_diffusion-based_image_manipulation_and_the_failure_mod/](https://en.papernotes.org/CVPR2025/image_generation/editing_away_the_evidence_diffusion-based_image_manipulation_and_the_failure_mod/)  
 
 ## TL;DR
 

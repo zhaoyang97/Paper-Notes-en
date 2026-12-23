@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ff3a1b9431a3c63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThinkOmni: Lifting Textual Reasoning to Omni-modal Scenarios via Guidance Decoding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.23306](https://arxiv.org/abs/2602.23306)  
 **Code**: [https://1ranguan.github.io/thinkomni](https://1ranguan.github.io/thinkomni)  
 **Area**: Multi-modal VLM  
-**Keywords**: Omni-modal Reasoning, Guidance Decoding, LRM, Training-free, Contrastive Scaling
+**Keywords**: Omni-modal Reasoning, Guidance Decoding, LRM, Training-free, Contrastive Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/](https://en.papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/)  
 
 ## TL;DR
 The ThinkOmni training-free framework is proposed, which utilizes Large Reasoning Models (LRM) to guide Omni-modal LLMs (OLLM) during decoding. By employing Stepwise Contrastive Scaling to adaptively balance perception and reasoning signals, it achieves 70.2% on MathVista and 75.5% on MMAU, matching or surpassing reinforcement fine-tuning (RFT) methods.

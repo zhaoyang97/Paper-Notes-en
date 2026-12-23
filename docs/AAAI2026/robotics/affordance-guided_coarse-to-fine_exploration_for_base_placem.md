@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8130541f105556a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/affordance-guided_coarse-to-fine_exploration_for_base_placem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/affordance-guided_coarse-to-fine_exploration_for_base_placem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06240](https://arxiv.org/abs/2511.06240)  
 **Code**: None  
 **Area**: Robot Manipulation / Mobile Manipulation / Embodied Intelligence
-**Keywords**: open-vocabulary mobile manipulation, base placement, affordance reasoning, VLM visual prompting, coarse-to-fine optimization
+**Keywords**: open-vocabulary mobile manipulation, base placement, affordance reasoning, VLM visual prompting, coarse-to-fine optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/affordance-guided_coarse-to-fine_exploration_for_base_placem/](https://en.papernotes.org/AAAI2026/robotics/affordance-guided_coarse-to-fine_exploration_for_base_placem/)  
 
 ## TL;DR
 

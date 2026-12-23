@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ced2fd62031ca972
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/learning_robust_stereo_matching_in_the_wild_with_selective_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/learning_robust_stereo_matching_in_the_wild_with_selective_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Robust Stereo Matching in the Wild with Selective Mixture-of-Experts
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04631](https://arxiv.org/abs/2507.04631)  
 **Code**: [GitHub](https://github.com/cocowy1/SMoE-Stereo)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Matching, Visual Foundation Model, Mixture-of-Experts, LoRA, Cross-Domain Generalization
+**Keywords**: Stereo Matching, Visual Foundation Model, Mixture-of-Experts, LoRA, Cross-Domain Generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/learning_robust_stereo_matching_in_the_wild_with_selective_mixture-of-experts/](https://en.papernotes.org/ICCV2025/depth_stereo/learning_robust_stereo_matching_in_the_wild_with_selective_mixture-of-experts/)  
 
 ## TL;DR
 

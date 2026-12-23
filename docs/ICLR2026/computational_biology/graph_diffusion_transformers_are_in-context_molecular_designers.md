@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 51a6bb52d1d1f773
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Diffusion Transformers are In-Context Molecular Designers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 51a6bb52d1d1f773
 **Code**: TBD  
 **Area**: Computational Biology / Molecular Design / Generative Models  
 **Keywords**: In-Context Learning, Graph Diffusion Models, Molecular Design, Molecular Foundation Models, motif tokenizer, Node Pair Encoding  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/](https://en.papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/)  
 
 ## TL;DR
 By using "molecule-score" demonstration pairs as surrogates for text prompts to define task context, this work trains a 0.7B molecular foundation model, DemoDiff, based on a Graph Diffusion Transformer. It matches or exceeds the performance of Large Language Models (LLMs) that are 100–1000× larger across 33 design tasks using only a few dozen in-context examples.

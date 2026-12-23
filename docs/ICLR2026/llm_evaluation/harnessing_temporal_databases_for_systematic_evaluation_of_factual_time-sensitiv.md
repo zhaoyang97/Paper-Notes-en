@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: dab31b67faad39f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Temporal Databases for Systematic Evaluation of Factual Time-Sensitive Question-Answering in LLMs
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/ssoy0701/tdbench](https://github.com/ssoy0701/tdbench)  
 **Area**: LLM Evaluation / Time-Sensitive Question Answering (TSQA)  
 **Keywords**: Time-Sensitive QA, Temporal Databases, Temporal Functional Dependencies, Allen’s Interval Algebra, Temporal Hallucination  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/](https://en.papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/)  
 
 ## TL;DR
 This paper introduces TDBench, which utilizes temporal databases and database technologies (Temporal Functional Dependencies, Temporal SQL, and temporal joins) as an automated engine for constructing TSQA datasets. It generates questions covering 13 types of temporal constraints without manual intervention and introduces a "time accuracy" metric, revealing that LLMs often hallucinate incorrect temporal references in their explanations (21.7% on average) even when providing the correct answer.

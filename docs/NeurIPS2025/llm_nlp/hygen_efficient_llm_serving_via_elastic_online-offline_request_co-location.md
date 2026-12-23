@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2b1a19079ff0b78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/hygen_efficient_llm_serving_via_elastic_online-offline_request_co-location/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/hygen_efficient_llm_serving_via_elastic_online-offline_request_co-location/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyGen: Efficient LLM Serving via Elastic Online-Offline Request Co-location
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.14808](https://arxiv.org/abs/2501.14808)  
 **Code**: [https://github.com/UIUC-MLSys/HyGen](https://github.com/UIUC-MLSys/HyGen)  
 **Area**: LLM (Other)  
-**Keywords**: online-offline co-location, latency prediction, SLO guarantee, prefix sharing, elastic scheduling
+**Keywords**: online-offline co-location, latency prediction, SLO guarantee, prefix sharing, elastic scheduling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/hygen_efficient_llm_serving_via_elastic_online-offline_request_co-location/](https://en.papernotes.org/NeurIPS2025/llm_nlp/hygen_efficient_llm_serving_via_elastic_online-offline_request_co-location/)  
 
 ## TL;DR
 This paper proposes HyGen, an interference-aware LLM inference system that achieves elastic co-location of online and offline workloads through an accurate batch latency predictor, an SLO-aware performance profiler, and a prefix-sharing-maximization scheduling strategy, delivering 3.87–5.84× throughput gains while strictly guaranteeing SLO compliance.

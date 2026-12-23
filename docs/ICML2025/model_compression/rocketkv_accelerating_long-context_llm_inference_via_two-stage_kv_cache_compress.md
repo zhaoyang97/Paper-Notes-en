@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0435675e4a34be4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/rocketkv_accelerating_long-context_llm_inference_via_two-stage_kv_cache_compress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/rocketkv_accelerating_long-context_llm_inference_via_two-stage_kv_cache_compress/) for clean math rendering, diagrams, and cross-venue search.
+
 # RocketKV: Accelerating Long-Context LLM Inference via Two-Stage KV Cache Compression
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.14051](https://arxiv.org/abs/2502.14051)  
 **Code**: [https://github.com/NVlabs/RocketKV](https://github.com/NVlabs/RocketKV)  
 **Area**: Model Compression  
-**Keywords**: KV cache compression, long-context inference, sparse attention, inference acceleration, SnapKV
+**Keywords**: KV cache compression, long-context inference, sparse attention, inference acceleration, SnapKV  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/rocketkv_accelerating_long-context_llm_inference_via_two-stage_kv_cache_compress/](https://en.papernotes.org/ICML2025/model_compression/rocketkv_accelerating_long-context_llm_inference_via_two-stage_kv_cache_compress/)  
 
 ## TL;DR
 

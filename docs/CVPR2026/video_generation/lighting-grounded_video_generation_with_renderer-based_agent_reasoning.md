@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a264d2b3ae9ed02b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/lighting-grounded_video_generation_with_renderer-based_agent_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/lighting-grounded_video_generation_with_renderer-based_agent_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lighting-grounded Video Generation with Renderer-based Agent Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.07966](https://arxiv.org/abs/2604.07966)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Lighting controllable video generation, 3D scene proxy, physical rendering, diffusion model, scene agent
+**Keywords**: Lighting controllable video generation, 3D scene proxy, physical rendering, diffusion model, scene agent  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/lighting-grounded_video_generation_with_renderer-based_agent_reasoning/](https://en.papernotes.org/CVPR2026/video_generation/lighting-grounded_video_generation_with_renderer-based_agent_reasoning/)  
 
 ## TL;DR
 

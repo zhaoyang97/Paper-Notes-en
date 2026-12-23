@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 372de9e0adb4ba9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Volume to Value: Preference-Aligned Memory Construction for On-Device RAG
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.18271](https://arxiv.org/abs/2605.18271)  
 **Code**: https://github.com/UbiquitousAILab/EPIC (Available)  
 **Area**: Safety  
-**Keywords**: on-device RAG, user preference, memory constraint, instruction-based indexing, query steering
+**Keywords**: on-device RAG, user preference, memory constraint, instruction-based indexing, query steering  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/](https://en.papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/)  
 
 ## TL;DR
 EPIC shifts the core bottleneck of on-device RAG from "how to use preferences during retrieval" forward to "what to store during indexing." It utilizes a three-stage pipeline involving "coarse filtering + fine verification + query steering" to retain only data aligned with user preferences and generates "instruction-item" pairs as indexing units. It reduces storage by 2404× while achieving an absolute improvement of 20.17 percentage points in preference alignment accuracy across four preference benchmarks.

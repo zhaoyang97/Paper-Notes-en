@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35b9f2ccb54be895
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Perturbation Robustness to Enhance Out-of-Distribution Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18784](https://arxiv.org/abs/2503.18784)  
 **Code**: [https://github.com/wenxichen2746/Perturbation-Rectified-OOD-Detection](https://github.com/wenxichen2746/Perturbation-Rectified-OOD-Detection)  
 **Area**: Safety  
-**Keywords**: Out-of-Distribution Detection, Perturbation Robustness, Adversarial Training, Post-Processing Method, Score Function
+**Keywords**: Out-of-Distribution Detection, Perturbation Robustness, Adversarial Training, Post-Processing Method, Score Function  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/](https://en.papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3634d678239d113d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/trapo_a_semi-supervised_reinforcement_learning_framework_for_boosting_llm_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/trapo_a_semi-supervised_reinforcement_learning_framework_for_boosting_llm_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRAPO: Enhancing LLM Reasoning with Semi-supervised Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3K1y4KbWAx](https://openreview.net/forum?id=3K1y4KbWAx)  
 **Code**: https://github.com/ShenzhiYang2000/TRAPO  
 **Area**: LLM Reasoning  
-**Keywords**: RLVR, Semi-supervised Learning, Pass Rate Trajectory, Pseudo-label, Data Efficiency
+**Keywords**: RLVR, Semi-supervised Learning, Pass Rate Trajectory, Pseudo-label, Data Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/trapo_a_semi-supervised_reinforcement_learning_framework_for_boosting_llm_reason/](https://en.papernotes.org/ICLR2026/llm_reasoning/trapo_a_semi-supervised_reinforcement_learning_framework_for_boosting_llm_reason/)  
 
 ## TL;DR
 TRAPO proposes a semi-supervised RLVR paradigm that uses a small set of labeled samples to "anchor" the consistency rewards of unlabeled samples. By comparing the similarity of "pass rate trajectories" between labeled and unlabeled samples, it selects reliable unlabeled data. With only 1K labeled and 3K unlabeled samples, it achieves a 42.6% average accuracy, surpassing the strongest unsupervised method trained on 45K unlabeled samples (38.3%), and matches fully supervised performance using only 10% of the labeling volume.

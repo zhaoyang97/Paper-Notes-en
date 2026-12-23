@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b23259b59e71875e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accessible Machine Translation Evaluation For Low-Resource Languages
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Machine Translation Evaluation, Low-Resource Languages, Accessibility Evaluation, Translation Quality Estimation, Multilingual NLP
+**Keywords**: Machine Translation Evaluation, Low-Resource Languages, Accessibility Evaluation, Translation Quality Estimation, Multilingual NLP  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/](https://en.papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/)  
 
 ## TL;DR
 To address the evaluation dilemma of machine translation in low-resource languages, this paper proposes an accessible evaluation framework that does not rely on high-quality reference translations or large-scale annotated data, enabling effective translation quality assessment for resource-constrained languages.

@@ -14,13 +14,17 @@ date: 2026-10-26
 content_hash: d803335280f13b47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FMMI: Flow Matching Mutual Information Estimation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.08552](https://arxiv.org/abs/2511.08552)  
 **Code**: [https://github.com/pytorch-fmmi](https://github.com/pytorch-fmmi)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Mutual Information Estimation, Flow Matching, Continuous Normalizing Flows, O-Information, High-Dimensional Statistical Dependence
+**Keywords**: Mutual Information Estimation, Flow Matching, Continuous Normalizing Flows, O-Information, High-Dimensional Statistical Dependence  
+**Web**: [https://en.papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/](https://en.papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/)  
 
 ## TL;DR
 FMMI learns a velocity field between the product of marginals and the joint distribution, then estimates mutual information from expected divergence without integrating individual ODE trajectories. A related estimator applies the same idea to multivariate O-information.

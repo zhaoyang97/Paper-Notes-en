@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02924eecacd0d5e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/quantification_of_large_language_model_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/quantification_of_large_language_model_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantification of Large Language Model Distillation
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.12619](https://arxiv.org/abs/2501.12619)  
 **Code**: [https://github.com/Aegis1863/LLMs-Distillation-Quantification](https://github.com/Aegis1863/LLMs-Distillation-Quantification)  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation Quantification, Identity Consistency, Response Similarity, LLM Homogenization, Jailbreak Attack
+**Keywords**: Knowledge Distillation Quantification, Identity Consistency, Response Similarity, LLM Homogenization, Jailbreak Attack  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/quantification_of_large_language_model_distillation/](https://en.papernotes.org/ACL2025/model_compression/quantification_of_large_language_model_distillation/)  
 
 ## TL;DR
 This paper proposes two complementary LLM distillation quantification methods: Identity Consistency Evaluation (ICE) and Response Similarity Evaluation (RSE). By utilizing jailbreak attacks to uncover identity leakage and multi-granular response similarity, these methods measure the degree of model distillation. The results show that most well-known LLMs (except Claude, Doubao, and Gemini) exhibit a high degree of distillation.

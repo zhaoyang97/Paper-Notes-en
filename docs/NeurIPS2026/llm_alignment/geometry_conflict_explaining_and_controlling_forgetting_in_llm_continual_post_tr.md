@@ -12,6 +12,9 @@ tags:
 content_hash: d1d4665af8f95bba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training
 
 **Conference**: NeurIPS 2026  
@@ -19,6 +22,7 @@ content_hash: d1d4665af8f95bba
 **Code**: [https://github.com/wyy-code/GCWM](https://github.com/wyy-code/GCWM)  
 **Area**: LLM Alignment  
 **Keywords**: continual post-training, catastrophic forgetting, task geometry, geometry conflict, model merging, Wasserstein barycenter  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/](https://en.papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/)  
 
 ## TL;DR
 

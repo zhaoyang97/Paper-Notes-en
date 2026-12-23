@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52089f9ed2dba217
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi/) for clean math rendering, diagrams, and cross-venue search.
+
 # FGFP: A Fractional Gaussian Filter and Pruning for Deep Neural Networks Compression
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.22527](https://arxiv.org/abs/2507.22527)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: Network Compression, Fractional Gaussian Filter, Unstructured Pruning, CNN, Edge Deployment
+**Keywords**: Network Compression, Fractional Gaussian Filter, Unstructured Pruning, CNN, Edge Deployment  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi/](https://en.papernotes.org/ICML2025/model_compression/fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi/)  
 
 ## TL;DR
 

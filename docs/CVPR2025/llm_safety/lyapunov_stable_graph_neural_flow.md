@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f2d19f64afe77a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/lyapunov_stable_graph_neural_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/lyapunov_stable_graph_neural_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lyapunov Stable Graph Neural Flow
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12557](https://arxiv.org/abs/2603.12557)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Graph Neural Networks, Adversarial Robustness, Lyapunov Stability, Fractional-order Differential Equations, Control Theory
+**Keywords**: Graph Neural Networks, Adversarial Robustness, Lyapunov Stability, Fractional-order Differential Equations, Control Theory  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/lyapunov_stable_graph_neural_flow/](https://en.papernotes.org/CVPR2025/llm_safety/lyapunov_stable_graph_neural_flow/)  
 
 ## TL;DR
 Integrates Lyapunov stability theory (integer-order and fractional-order) with graph neural flows. By utilizing a learnable Lyapunov function and a projection mechanism, it dynamically constrains GNN feature trajectories within a stable space. This provides the first provable adversarial robustness guarantee for graph neural flows and is orthogonally stackable with adversarial training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 307f5876b9d09175
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reducing Semantic Mismatch in Brain-to-Text Decoding Through Personalized Multimodal Masking
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ya00JrKTjp](https://openreview.net/forum?id=ya00JrKTjp)  
 **Code**: None  
 **Area**: Medical Imaging / Neuroimaging Decoding  
-**Keywords**: fMRI Brain Decoding, Brain-to-Text Generation, Semantic Mismatch, Optimal Transport, Multimodal Semantic Masking
+**Keywords**: fMRI Brain Decoding, Brain-to-Text Generation, Semantic Mismatch, Optimal Transport, Multimodal Semantic Masking  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/](https://en.papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/)  
 
 ## TL;DR
 This paper proposes Yo'Mind, which employs personalized multimodal semantic masking driven by Optimal Transport (OT). It identifies visual and textual semantics actually encoded by each subject's brain signals during image viewing and uses them for brain-to-text decoding, thereby alleviating semantic mismatch between brain and machine representations and achieving superior results in cross-subject brain-to-text reconstruction on the Natural Scenes Dataset (NSD).

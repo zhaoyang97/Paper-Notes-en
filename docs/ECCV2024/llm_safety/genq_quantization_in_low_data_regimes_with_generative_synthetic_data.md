@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15a6b289ea92d60b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event Trojan: Asynchronous Event-based Backdoor Attacks
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.06838](https://arxiv.org/abs/2407.06838)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: backdoor attack, event camera, event data, immutable trigger, mutable trigger, AI safety
+**Keywords**: backdoor attack, event camera, event data, immutable trigger, mutable trigger, AI safety  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/](https://en.papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)  
 
 ## TL;DR
 

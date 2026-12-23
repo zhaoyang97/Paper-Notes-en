@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7b3e1c9d2a4f8e05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tadpole: Autoencoders as Foundation Models for 3D PDEs with Online Learning
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7b3e1c9d2a4f8e05
 **OpenReview**: [https://openreview.net/forum?id=sfkDy7Tri4](https://openreview.net/forum?id=sfkDy7Tri4)  
 **Code**: [https://github.com/tum-pbs/tadpole](https://github.com/tum-pbs/tadpole)  
 **Area**: Self-Supervised Learning  
-**Keywords**: PDE foundation models, self-supervised autoencoders, online data generation, parameter-efficient fine-tuning, 3D physical fields
+**Keywords**: PDE foundation models, self-supervised autoencoders, online data generation, parameter-efficient fine-tuning, 3D physical fields  
+**Web**: [https://en.papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/](https://en.papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/)  
 
 ## TL;DR
 Tadpole introduces a self-supervised 3D PDE foundation model pre-trained as an autoencoder via an online GPU pseudo-spectral simulation pipeline that completely bypasses storage and I/O bottlenecks; combined with Tadpole-DFT (re-introduced skip connections, latent transformation, and LoRA), it outperforms massive dynamics-pre-trained foundation models in temporal rollout with a fraction of trainable parameters.

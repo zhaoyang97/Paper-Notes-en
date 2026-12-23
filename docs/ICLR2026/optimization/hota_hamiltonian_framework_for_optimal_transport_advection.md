@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 60aefded8a70813c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOTA: Hamiltonian Framework for Optimal Transport Advection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 60aefded8a70813c
 **Code**: [https://github.com/nazarblch/HOTA](https://github.com/nazarblch/HOTA)  
 **Area**: Optimization / Optimal Transport / Dynamic Generative Modeling  
 **Keywords**: Generalized Schrödinger Bridge, Hamilton-Jacobi-Bellman, Optimal Transport, Kantorovich Potential, Non-smooth Potential Functions  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/](https://en.papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/)  
 
 ## TL;DR
 HOTA reformulates the dual problem of the Generalized Schrödinger Bridge (GSB) as a joint optimization of "Kantorovich potential + HJB value function." By employing RL-style replay buffers, target networks, and adaptive gradient balancing, it achieves stable training without modeling intermediate densities, handles non-smooth potential functions, and strictly guarantees terminal distribution matching.

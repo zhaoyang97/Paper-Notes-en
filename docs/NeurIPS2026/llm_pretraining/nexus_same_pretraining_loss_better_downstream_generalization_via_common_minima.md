@@ -13,13 +13,17 @@ date: 2026-10-31
 content_hash: 6508b6ac9426edec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.09258](https://arxiv.org/abs/2604.09258)  
 **OpenReview**: [https://openreview.net/forum?id=gEYdmlnR5G](https://openreview.net/forum?id=gEYdmlnR5G)  
 **Area**: LLM Pretraining  
-**Keywords**: Pretraining Optimizer, Implicit Bias, Common Minima, Gradient Similarity, Downstream Generalization
+**Keywords**: Pretraining Optimizer, Implicit Bias, Common Minima, Gradient Similarity, Downstream Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/)  
 
 ## TL;DR
 Addressing the issue where standard optimizers converge to average-type minimizers that harm downstream transfer, this paper proposes Nexus—a plug-and-play second-order gradient approximator that maximizes gradient cosine similarity across heterogeneous data sources, driving models toward tightly clustered common minima and dramatically boosting downstream performance under identical pretraining loss.

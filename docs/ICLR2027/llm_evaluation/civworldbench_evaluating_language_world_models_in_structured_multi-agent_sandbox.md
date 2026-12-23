@@ -14,6 +14,9 @@ content_hash: c5f5b7b5c1b0a6ae
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/) for clean math rendering, diagrams, and cross-venue search.
+
 # CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ZMiccB7An1](https://openreview.net/forum?id=ZMiccB7An1)  
 **Code**: [https://github.com/Leon-Francis/CivWorldBench](https://github.com/Leon-Francis/CivWorldBench)  
 **Area**: LLM Evaluation  
-**Keywords**: Language World Model, Multi-Agent Sandbox, Intervention Prediction, Hidden-State Inference, Evaluation Benchmark
+**Keywords**: Language World Model, Multi-Agent Sandbox, Intervention Prediction, Hidden-State Inference, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/](https://en.papernotes.org/ICLR2027/llm_evaluation/civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox/)  
 
 ## TL;DR
 CivWorldBench builds a multi-agent language world-model benchmark on the open-source Freeciv strategy engine (475 worlds, 1,900 decision points, 18,499 prompts) that jointly evaluates association forecasting, hidden-state belief inference, and paired intervention prediction, showing that frontier models extrapolate observable trends well yet remain poorly calibrated causal simulators.

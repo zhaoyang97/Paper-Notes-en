@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5f07663b413c17e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagicFuse: Single Image Fusion for Visual and Semantic Reinforcement
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.01760](https://arxiv.org/abs/2602.01760)  
 **Code**: https://github.com/zhayanping/MagicFuse (Available)  
 **Area**: Diffusion Models / Image Fusion / Multi-modal  
-**Keywords**: Single Image Fusion, Infrared-Visible Fusion, Latent Diffusion Models, Cross-spectral Knowledge Generation, Semantic Segmentation
+**Keywords**: Single Image Fusion, Infrared-Visible Fusion, Latent Diffusion Models, Cross-spectral Knowledge Generation, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/](https://en.papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/)  
 
 ## TL;DR
 Addressing the pain point that real-world scenarios often possess visible cameras but lack infrared cameras, this paper proposes the "Single Image Fusion (SIF)" paradigm. Two diffusion streams are utilized to **reinforce intra-spectral knowledge** and **generate infrared knowledge** from a single low-quality visible image. These are fused at the noise level to obtain "MagImg," which balances human perception and downstream semantic decision-making. Using only a single degraded visible image, visual/semantic metrics achieve performance comparable to or exceeding SOTA fusion methods that require paired infrared-visible inputs.

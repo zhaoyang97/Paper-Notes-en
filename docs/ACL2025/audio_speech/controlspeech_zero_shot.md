@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 06369845b8010c54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/controlspeech_zero_shot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/controlspeech_zero_shot/) for clean math rendering, diagrams, and cross-venue search.
+
 # ControlSpeech: Towards Simultaneous and Independent Zero-shot Speaker Cloning and Zero-shot Language Style Control
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.01205](https://arxiv.org/abs/2406.01205)  
 **Area**: LLM NLP / Speech Synthesis  
-**Keywords**: Zero-shot Speech Synthesis, Style-Controllable TTS, Speaker Cloning, Discrete Codec Decoupling, Gaussian Mixture Density Network
+**Keywords**: Zero-shot Speech Synthesis, Style-Controllable TTS, Speaker Cloning, Discrete Codec Decoupling, Gaussian Mixture Density Network  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/controlspeech_zero_shot/](https://en.papernotes.org/ACL2025/audio_speech/controlspeech_zero_shot/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2605261770000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RepoMirage: Probing Repository Context Reasoning in Code Agents with Perturbations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.26177](https://arxiv.org/abs/2605.26177)  
 **Code**: [https://anonymous.4open.science/r/RepoMirage](https://anonymous.4open.science/r/RepoMirage)  
 **Area**: LLM Agent  
-**Keywords**: Code Agents, Repository Context Reasoning, Semantics-Preserving Perturbations, Exploration Drift, Structural Scaffolding
+**Keywords**: Code Agents, Repository Context Reasoning, Semantics-Preserving Perturbations, Exploration Drift, Structural Scaffolding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/](https://en.papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/)  
 
 ## TL;DR
 This paper introduces RepoMirage, a two-stage perturbation-based benchmark built on SWE-Bench Verified that exposes code agents' reliance on localized cues rather than true repository context reasoning, and proposes RepoAnchor to alleviate the diagnosed exploration drift through structure-first scaffolding.

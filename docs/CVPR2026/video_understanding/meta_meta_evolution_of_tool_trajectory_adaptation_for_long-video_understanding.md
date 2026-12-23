@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0446871b63dc7069
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/meta_meta_evolution_of_tool_trajectory_adaptation_for_long-video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/meta_meta_evolution_of_tool_trajectory_adaptation_for_long-video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # META: Meta Evolution of Tool Trajectory Adaptation for Long-Video Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_META_Meta_Evolution_of_Tool_Trajectory_Adaptation_for_Long_Video_Understanding_CVPR_2026_paper.html)  
 **Area**: Video Understanding / Agent  
 **Keywords**: Long-video understanding, Tool agent, Macro-tool evolution, Tool trajectory, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/meta_meta_evolution_of_tool_trajectory_adaptation_for_long-video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/meta_meta_evolution_of_tool_trajectory_adaptation_for_long-video_understanding/)  
 
 ## TL;DR
 META enables a training-free video understanding agent to "self-evolve its toolbox" through iterative problem-solving. It condenses recurring multi-step tool combinations from successful trajectories into reusable macro-tools and distills failure trajectories into tool usage constraints. Without updating any parameters, it improves strong VLMs by 4.6%–7.6% across three long-video benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90e2c1dd1ed2ade9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/) for clean math rendering, diagrams, and cross-venue search.
+
 # HO-SFL: Hybrid-Order Split Federated Learning with Backprop-Free Clients and Dimension-Free Aggregation
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.14773](https://arxiv.org/abs/2603.14773)  
 **Code**: Not released  
 **Area**: Optimization / Federated Learning / Distributed Training  
-**Keywords**: Split Federated Learning, Zeroth-Order Optimization, Backprop-Free, Dimension-Free Aggregation, Edge Fine-tuning
+**Keywords**: Split Federated Learning, Zeroth-Order Optimization, Backprop-Free, Dimension-Free Aggregation, Edge Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/](https://en.papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/)  
 
 ## TL;DR
 HO-SFL decouples the client and server in Split Federated Learning (SFL) through Lagrangian variable lifting. The server continues to execute first-order backpropagation (BP), while clients perform only zeroth-order (ZO) perturbed forward passes. By leveraging shared random seeds, the uplink communication per round is compressed to $\mathcal{O}(P)$ scalars. This reduces the VRAM requirement for fine-tuning large models on edge devices to inference-level while maintaining a convergence rate of $\mathcal{O}(\sqrt{d_c/PT})$.

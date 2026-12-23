@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 56b90836395579bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rewis3d: Reconstruction Improves Weakly-Supervised Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.06374](https://arxiv.org/abs/2603.06374)  
 **Code**: To be released  
 **Area**: Segmentation  
-**Keywords**: Weakly-Supervised Semantic Segmentation, 3D Reconstruction, Cross-Modal Consistency, Point Annotation, Scribble Annotation, Mean Teacher
+**Keywords**: Weakly-Supervised Semantic Segmentation, 3D Reconstruction, Cross-Modal Consistency, Point Annotation, Scribble Annotation, Mean Teacher  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/)  
 
 ## TL;DR
 Rewis3d leverages feed-forward 3D reconstruction (MapAnything) to obtain 3D point clouds from 2D videos as auxiliary supervision signals. Utilizing a dual Student-Teacher architecture and weighted cross-modal consistency (CMC) loss, it improves weakly-supervised 2D semantic segmentation performance by 2-7% mIoU under sparse annotations (points/scribbles/coarse labels), while remaining purely 2D during inference.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f97112a591dea73a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/skillfactory_self-distillation_for_learning_cognitive_behaviors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/skillfactory_self-distillation_for_learning_cognitive_behaviors/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillFactory: Self-Distillation for Learning Cognitive Behaviors
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ttMLNXBWKY](https://openreview.net/forum?id=ttMLNXBWKY)  
 **Code**: https://github.com/Zayne-sprague/SkillFactory (Available)  
 **Area**: LLM Reasoning  
-**Keywords**: Cognitive Skills, Self-Distillation, Cold-start SFT, GRPO, Reasoning Generalization
+**Keywords**: Cognitive Skills, Self-Distillation, Cold-start SFT, GRPO, Reasoning Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/skillfactory_self-distillation_for_learning_cognitive_behaviors/](https://en.papernotes.org/ICLR2026/llm_reasoning/skillfactory_self-distillation_for_learning_cognitive_behaviors/)  
 
 ## TL;DR
 SkillFactory utilizes correct and incorrect solutions sampled from the base model itself, combined with self-reflection, to rearrange them into "silver" trajectories with labels such as `<sample>`, `<reflect>`, and `<verdict>` for SFT. This pre-installs cognitive skills like "verification-retry" into the model before applying GRPO reinforcement. Without relying on a stronger teacher model, the post-RL model demonstrates enhanced performance on difficult task variants and cross-domain tasks, while exhibiting greater resistance to catastrophic forgetting.

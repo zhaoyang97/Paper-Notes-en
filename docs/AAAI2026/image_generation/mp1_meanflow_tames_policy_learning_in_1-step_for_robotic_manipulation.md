@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa6c7d1d5586553e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MP1: MeanFlow Tames Policy Learning in 1-step for Robotic Manipulation
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.10543](https://arxiv.org/abs/2507.10543)  
 **Code**: [github.com/LogSSim/MP1](https://github.com/LogSSim/MP1)  
 **Area**: Image Generation / Robotic Manipulation
-**Keywords**: Robotic Manipulation, MeanFlow, Single-Step Inference, Flow Matching, Dispersive Loss
+**Keywords**: Robotic Manipulation, MeanFlow, Single-Step Inference, Flow Matching, Dispersive Loss  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/](https://en.papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/)  
 
 ## TL;DR
 

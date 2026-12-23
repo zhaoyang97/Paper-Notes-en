@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7622400ec8b53a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/bootstrapping_code_translation_with_weighted_multilanguage_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/bootstrapping_code_translation_with_weighted_multilanguage_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bootstrapping Code Translation with Weighted Multilanguage Exploration
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03512](https://arxiv.org/abs/2601.03512)  
 **Code**: [https://github.com/nju-websoft/BootTrans/](https://github.com/nju-websoft/BootTrans/)  
 **Area**: Code Translation/Reinforcement Learning  
-**Keywords**: Code Translation, Bootstrapping Exploration, Language-aware Weighting, RLVR, Multilingual Optimization
+**Keywords**: Code Translation, Bootstrapping Exploration, Language-aware Weighting, RLVR, Multilingual Optimization  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/bootstrapping_code_translation_with_weighted_multilanguage_exploration/](https://en.papernotes.org/ACL2026/code_intelligence/bootstrapping_code_translation_with_weighted_multilanguage_exploration/)  
 
 ## TL;DR
 

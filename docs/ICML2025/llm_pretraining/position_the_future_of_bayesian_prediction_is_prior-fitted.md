@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 65e07fb374b43760
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/position_the_future_of_bayesian_prediction_is_prior-fitted/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/position_the_future_of_bayesian_prediction_is_prior-fitted/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: The Future of Bayesian Prediction Is Prior-Fitted
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23947](https://arxiv.org/abs/2505.23947)  
 **Code**: None (Position Paper)  
 **Area**: LLM Pre-training  
-**Keywords**: Prior-Data Fitted Networks, PFN, Bayesian Prediction, Synthetic Data Pre-training, TabPFN, Amortized Inference
+**Keywords**: Prior-Data Fitted Networks, PFN, Bayesian Prediction, Synthetic Data Pre-training, TabPFN, Amortized Inference  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/position_the_future_of_bayesian_prediction_is_prior-fitted/](https://en.papernotes.org/ICML2025/llm_pretraining/position_the_future_of_bayesian_prediction_is_prior-fitted/)  
 
 ## TL;DR
 

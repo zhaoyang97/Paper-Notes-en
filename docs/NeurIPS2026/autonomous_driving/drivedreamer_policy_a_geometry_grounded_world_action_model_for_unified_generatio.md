@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 2db56c9235a73bcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveDreamer-Policy: A Geometry-Grounded World–Action Model for Unified Generation and Planning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.01765](https://arxiv.org/abs/2604.01765)  
 **Code**: [https://drivedreamer-policy.github.io/](https://drivedreamer-policy.github.io/)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Driving, World-Action Model, Depth Generation, Video Diffusion, End-to-End Planning
+**Keywords**: Autonomous Driving, World-Action Model, Depth Generation, Video Diffusion, End-to-End Planning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/)  
 
 ## TL;DR
 DriveDreamer-Policy unifies multimodal LLM reasoning with lightweight generative experts by introducing explicit monocular depth generation as a 3D geometric scaffold, orchestrating a causal "depth → video → action" information flow to achieve high-fidelity future imagination and robust end-to-end motion planning.

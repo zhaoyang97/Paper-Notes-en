@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 57c0a265f5e1bf16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/holdout-loss-based_data_selection_for_llm_finetuning_via_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/holdout-loss-based_data_selection_for_llm_finetuning_via_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Holdout-Loss-Based Data Selection for LLM Finetuning via In-Context Learning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 57c0a265f5e1bf16
 **Code**: [https://github.com/microsoft/HeurAgenix/tree/dpo](https://github.com/microsoft/HeurAgenix/tree/dpo)  
 **Area**: LLM Alignment / Data Selection / Fine-tuning  
 **Keywords**: data selection, holdout loss, in-context learning, gradient reweighting, SFT, DPO, SimPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/holdout-loss-based_data_selection_for_llm_finetuning_via_in-context_learning/](https://en.papernotes.org/ICLR2026/llm_alignment/holdout-loss-based_data_selection_for_llm_finetuning_via_in-context_learning/)  
 
 ## TL;DR
 By using In-Context Learning (treating the holdout set as in-context examples) to approximate "the holdout loss brought by training on a specific sample," the proposed method scores and dynamically reweights each fine-tuning sample without needing a reference model or retraining. This consistently improves alignment for SFT/DPO/SimPO with an additional overhead of only approximately 1.5%.

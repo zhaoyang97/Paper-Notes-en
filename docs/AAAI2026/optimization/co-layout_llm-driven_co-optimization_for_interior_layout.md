@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cbc05acc2d072149
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-Layout: LLM-driven Co-optimization for Interior Layout
 
 **Conference**: AAAI 2026
@@ -22,7 +25,8 @@ content_hash: cbc05acc2d072149
 **Code**: None  
 **Project Page**: [https://xccelephant.github.io/paper/co-layout/](https://xccelephant.github.io/paper/co-layout/)
 **Area**: Optimization / Interior Design
-**Keywords**: Interior layout, integer programming, large language models, co-optimization, coarse-to-fine strategy
+**Keywords**: Interior layout, integer programming, large language models, co-optimization, coarse-to-fine strategy  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/](https://en.papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/)  
 
 ## TL;DR
 This paper proposes Co-Layout, a framework that leverages LLMs to extract structured constraints from natural language descriptions, then jointly optimizes room layout and furniture placement via a grid-based integer programming (IP) formulation augmented with a coarse-to-fine solving strategy, substantially outperforming existing two-stage approaches.

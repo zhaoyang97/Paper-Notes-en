@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4ed0f64f012c942
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlphaBench: Benchmarking Large Language Models in Formulaic Alpha Factor Mining
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=d97Q8r7ZKZ](https://openreview.net/forum?id=d97Q8r7ZKZ)  
 **Code**: https://alphabench.cc/  
 **Area**: LLM Evaluation / Quantitative Finance / Formulaic Alpha Factor Mining  
-**Keywords**: Alpha Factor Mining, LLM Benchmark, Factor Generation, Factor Evaluation, Factor Searching
+**Keywords**: Alpha Factor Mining, LLM Benchmark, Factor Generation, Factor Evaluation, Factor Searching  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/](https://en.papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/)  
 
 ## TL;DR
 AlphaBench is the first benchmark to systematically evaluate Large Language Models (LLMs) in "Formulaic Alpha Factor Mining" (FAFM). It decomposes the real workflow of quantitative researchers into three major tasks: factor generation, factor evaluation, and factor searching. By cross-evaluating over ten open-source and closed-source models in a real-world backtesting environment (Qlib + CSI300), the study finds that LLMs can reliably generate valid factors but perform close to random guessing when judging factor quality (evaluation task).

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: ed71a9d0b4c3fe65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/stochasticsplats_stochastic_rasterization_for_sorting-free_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/stochasticsplats_stochastic_rasterization_for_sorting-free_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # StochasticSplats: Stochastic Rasterization for Sorting-Free 3D Gaussian Splatting
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: ed71a9d0b4c3fe65
 - **Code**: Not released (OpenGL + CUDA dual implementation)
 - **Area**: 3D Vision
 - **Keywords**: 3D Gaussian Splatting, Stochastic Transparency, Sorting-Free Rendering, Monte Carlo Estimation, Volume Rendering, OpenGL Hardware Acceleration
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/stochasticsplats_stochastic_rasterization_for_sorting-free_3d_gaussian_splatting/](https://en.papernotes.org/ICCV2025/3d_reconstruction/stochasticsplats_stochastic_rasterization_for_sorting-free_3d_gaussian_splatting/)
 
 ## TL;DR
 StochasticSplats introduces Stochastic Transparency into 3DGS, replacing depth-sorted alpha blending with an unbiased Monte Carlo estimator to achieve sorting-free, popping-free rendering. At 1 SPP, it is 4× faster than standard CUDA 3DGS, and the number of samples provides a flexible quality–speed trade-off.

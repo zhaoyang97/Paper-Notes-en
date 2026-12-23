@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3165c48c0046c852
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/sql_injection_jailbreak_a_structural_disaster_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/sql_injection_jailbreak_a_structural_disaster_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SQL Injection Jailbreak: A Structural Disaster of Large Language Models
 
 **Conference**: ACL 2025 (Findings)  
@@ -22,6 +25,7 @@ content_hash: 3165c48c0046c852
 **Code**: [GitHub](https://github.com/weiyezhimeng/SQL-Injection-Jailbreak)  
 **Area**: LLM Security/Alignment  
 **Keywords**: Jailbreak attack, SQL injection, prompt injection, structural vulnerability, LLM safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/sql_injection_jailbreak_a_structural_disaster_of_large_language_models/](https://en.papernotes.org/ACL2025/llm_alignment/sql_injection_jailbreak_a_structural_disaster_of_large_language_models/)  
 
 ## TL;DR
 

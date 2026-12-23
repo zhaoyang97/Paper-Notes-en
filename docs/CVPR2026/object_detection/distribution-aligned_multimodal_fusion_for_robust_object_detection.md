@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 86a5ef32900592cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/distribution-aligned_multimodal_fusion_for_robust_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/distribution-aligned_multimodal_fusion_for_robust_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution-Aligned Multimodal Fusion for Robust Object Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 86a5ef32900592cc
 **Code**: Not released  
 **Area**: Object Detection / Multimodal Fusion  
 **Keywords**: RGB-IR Detection, Distribution Alignment, Cross-Degradation Generalization, Parameter-Efficient Fusion, Gaussian Mixture Model  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/distribution-aligned_multimodal_fusion_for_robust_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/distribution-aligned_multimodal_fusion_for_robust_object_detection/)  
 
 ## TL;DR
 To address the poor generalization of RGB-Infrared multimodal detection in "unseen degradation scenarios," this paper freezes the pretrained detector and trains only a lightweight fusion module. It explicitly pulls fused features back to the "normal feature distribution $P_\text{normal}$" (where the pretrained detector performs best) using complementary information from infrared data, rather than adapting to the degradation distributions seen during training. This achieves SOTA on three benchmarks with a $4 \times$ training speedup.

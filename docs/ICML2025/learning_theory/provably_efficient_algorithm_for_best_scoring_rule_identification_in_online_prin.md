@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 73e3c1bc7750818f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/provably_efficient_algorithm_for_best_scoring_rule_identification_in_online_prin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/provably_efficient_algorithm_for_best_scoring_rule_identification_in_online_prin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Efficient Algorithm for Best Scoring Rule Identification in Online Principal-Agent Information Acquisition
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.17379](https://arxiv.org/abs/2505.17379)  
 **Code**: None  
 **Area**: Others (Online Learning / Mechanism Design / Game Theory)  
-**Keywords**: Online Information Acquisition, Best Scoring Rule, Principal-Agent Game, Multi-Armed Bandit, Best Arm Identification, Sample Complexity
+**Keywords**: Online Information Acquisition, Best Scoring Rule, Principal-Agent Game, Multi-Armed Bandit, Best Arm Identification, Sample Complexity  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/provably_efficient_algorithm_for_best_scoring_rule_identification_in_online_prin/](https://en.papernotes.org/ICML2025/learning_theory/provably_efficient_algorithm_for_best_scoring_rule_identification_in_online_prin/)  
 
 ## TL;DR
 

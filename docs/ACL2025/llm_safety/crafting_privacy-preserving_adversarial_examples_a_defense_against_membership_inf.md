@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: ee252d197ac8ef81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Crafting Privacy-Preserving Adversarial Examples: A Defense Against Membership Inference
 
 **Conference**: ACL 2025  
 **Area**: Safety  
-**Keywords**: Privacy Protection, Adversarial Examples, Membership Inference Attack, Differential Privacy, Defense Mechanisms
+**Keywords**: Privacy Protection, Adversarial Examples, Membership Inference Attack, Differential Privacy, Defense Mechanisms  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/](https://en.papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/)  
 
 ## TL;DR
 This paper proposes a method to defend against Membership Inference Attacks (MIA) by constructing privacy-preserving adversarial examples. It injects carefully designed perturbations into the model's prediction outputs, preventing attackers from determining whether a specific data point belongs to the training set, while maintaining service quality for normal users.

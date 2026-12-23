@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7537a5e5373762fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/unistd_towards_unified_spatio-temporal_learning_across_diverse_disciplines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/unistd_towards_unified_spatio-temporal_learning_across_diverse_disciplines/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSTD: Towards Unified Spatio-Temporal Learning Across Diverse Disciplines
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20748](https://arxiv.org/abs/2503.20748)  
 **Code**: [https://github.com/1hunters/UniSTD](https://github.com/1hunters/UniSTD)  
 **Area**: Spatiotemporal Predictive Learning / Self-Supervised/Unified Learning  
-**Keywords**: Unified Spatiotemporal Learning, Mixture-of-Experts, Low-Rank Adaptation, Multi-Task Learning, Transformer
+**Keywords**: Unified Spatiotemporal Learning, Mixture-of-Experts, Low-Rank Adaptation, Multi-Task Learning, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/unistd_towards_unified_spatio-temporal_learning_across_diverse_disciplines/](https://en.papernotes.org/CVPR2025/self_supervised/unistd_towards_unified_spatio-temporal_learning_across_diverse_disciplines/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 66a683d23f69f4c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/in-context_learning_of_stochastic_differential_equations_with_foundation_inferen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/in-context_learning_of_stochastic_differential_equations_with_foundation_inferen/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Learning of Stochastic Differential Equations with Foundation Inference Models
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 66a683d23f69f4c4
 **Authors**: Patrick Seifner, Kostadin Cvejoski, David Berghaus, Cesar Ojeda, Ramses J. Sanchez
 **Code**: Available  
 **Area**: Time Series / Stochastic Differential Equations
-**Keywords**: stochastic differential equations, in-context learning, foundation inference models, drift function estimation, diffusion function estimation
+**Keywords**: stochastic differential equations, in-context learning, foundation inference models, drift function estimation, diffusion function estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/in-context_learning_of_stochastic_differential_equations_with_foundation_inferen/](https://en.papernotes.org/NeurIPS2025/time_series/in-context_learning_of_stochastic_differential_equations_with_foundation_inferen/)  
 
 ## TL;DR
 

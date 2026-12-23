@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2cf50ceae0f882e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fed-Duet: Dual Expert-Orchestrated Framework for Continual Federated Vision-Language Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jk8g1OxyZY](https://openreview.net/forum?id=Jk8g1OxyZY)  
 **Code**: Open-sourced (labeled as FedDuet in paper)  
 **Area**: Multimodal VLM / Federated Continual Learning  
-**Keywords**: Federated Continual Learning, CLIP, Vision-Language Models, Mixture-of-Experts, Parameter-Efficient Fine-Tuning, Catastrophic Forgetting
+**Keywords**: Federated Continual Learning, CLIP, Vision-Language Models, Mixture-of-Experts, Parameter-Efficient Fine-Tuning, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/](https://en.papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/)  
 
 ## TL;DR
 Fed-Duet decouples VLM adaptation in federated continual learning into two complementary pathways: "semantic experts (prompts) + parameter experts (adapters)". It utilizes a server-side knowledge orchestrator for adaptive distribution of shared semantic experts and client-side cross-attention gating to fuse local/shared experts. Combined with routing consistency and expert stability losses, the framework mitigates forgetting while preserving cross-modal alignment in non-IID and streaming task scenarios.

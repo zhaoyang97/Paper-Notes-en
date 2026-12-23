@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8b6ba7ffbce6b7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Speech LLMs Think while Listening?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dFVenZdVbX](https://openreview.net/forum?id=dFVenZdVbX)  
 **Code**: None  
 **Area**: Speech LLM / Reasoning / Multi-stream Architecture  
-**Keywords**: Speech LLM, Chain-of-Thought, Streaming ASR, Thinking while Listening, Preference Fine-tuning
+**Keywords**: Speech LLM, Chain-of-Thought, Streaming ASR, Thinking while Listening, Preference Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/](https://en.papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/)  
 
 ## TL;DR
 This paper inserts text Chain-of-Thought (CoT) into the text monologue stream of a multi-stream speech LLM (Moshi), enabling reasoning in the text space and improving accuracy by an average of 2.4x. It further proposes a "question completeness" metric based on KL divergence, allowing the model to "think while listening" and initiate reasoning before the user finishes speaking. Combined with DPO preference fine-tuning, this reduces additional reasoning latency by approximately 70% without sacrificing accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d6cde89a0b2b976
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/contribution_of_task-irrelevant_stimuli_to_drift_of_neural_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/contribution_of_task-irrelevant_stimuli_to_drift_of_neural_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contribution of Task-Irrelevant Stimuli to Drift of Neural Representations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21588](https://arxiv.org/abs/2510.21588)  
 **Code**: None  
 **Area**: Neuroscience / Representation Learning / Optimization Theory
-**Keywords**: representational drift, task-irrelevant noise, online learning, Hebbian learning, SGD noise
+**Keywords**: representational drift, task-irrelevant noise, online learning, Hebbian learning, SGD noise  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/contribution_of_task-irrelevant_stimuli_to_drift_of_neural_representations/](https://en.papernotes.org/NeurIPS2025/optimization/contribution_of_task-irrelevant_stimuli_to_drift_of_neural_representations/)  
 
 ## TL;DR
 This work theoretically demonstrates that the statistical properties (variance and dimensionality) of task-irrelevant stimuli are key drivers of representational drift in online learning. Across Oja's rule, Similarity Matching, autoencoders, and supervised two-layer networks, a drift rate of $D \propto \lambda_\perp^2 (n-m)$ is consistently observed. Furthermore, learning-noise-induced drift exhibits anisotropic geometric structure, qualitatively distinct from the isotropic drift induced by Gaussian synaptic noise.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efdf4f5f2f3eaad8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTVQA: Benchmarking Multilingual Text-Centric Visual Question Answering
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.11985](https://arxiv.org/abs/2405.11985)  
 **Code**: [Available](https://github.com/bytedance/MTVQA)  
 **Area**: Multilingual Translation  
-**Keywords**: Multilingual VQA, Text-Centric Visual Question Answering, MLLM Evaluation, Low-Resource Languages, Benchmark Dataset
+**Keywords**: Multilingual VQA, Text-Centric Visual Question Answering, MLLM Evaluation, Low-Resource Languages, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/](https://en.papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/)  
 
 ## TL;DR
 

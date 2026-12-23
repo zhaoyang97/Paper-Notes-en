@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1aed5d07497a9db7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/wilor_end-to-end_3d_hand_localization_and_reconstruction_in-the-wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/wilor_end-to-end_3d_hand_localization_and_reconstruction_in-the-wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # WiLoR: End-to-end 3D Hand Localization and Reconstruction in-the-wild
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.12259](https://arxiv.org/abs/2409.12259)  
 **Code**: Yes (provided on project page)  
 **Area**: Video Understanding / Hand Reconstruction  
-**Keywords**: Hand Detection, 3D Hand Reconstruction, MANO, ViT, In-the-wild
+**Keywords**: Hand Detection, 3D Hand Reconstruction, MANO, ViT, In-the-wild  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/wilor_end-to-end_3d_hand_localization_and_reconstruction_in-the-wild/](https://en.papernotes.org/CVPR2025/human_understanding/wilor_end-to-end_3d_hand_localization_and_reconstruction_in-the-wild/)  
 
 ## TL;DR
 

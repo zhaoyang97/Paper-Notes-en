@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d174942bdb34eca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoDA-Bench: Can Code Agents Handle Data-Intensive Tasks?
 
 **Conference**: ICML2026  
 **arXiv**: [2606.15300](https://arxiv.org/abs/2606.15300)  
 **Code**: https://github.com/ruc-datalab/CoDA-Bench (Data: https://huggingface.co/datasets/RUC-DataLab/CoDA-Bench, Homepage: https://coda-bench.github.io/)  
 **Area**: LLM Agent / Code Agent / Evaluation Benchmark  
-**Keywords**: Code Agents, Data-Intensive Environments, Evaluation Benchmark, Data Discovery, Kaggle
+**Keywords**: Code Agents, Data-Intensive Environments, Evaluation Benchmark, Data Discovery, Kaggle  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/](https://en.papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/)  
 
 ## TL;DR
 CoDA-Bench is the first benchmark to jointly evaluate "code intelligence" and "data intelligence" within a data-intensive Linux sandbox. Agents are deployed into a Kaggle-based environment containing an average of 980 files, where they must autonomously discover correct data from semantically similar distractors before writing code to compute answers. Results show that even the most powerful Mini-SWE-Agent (GPT-5.5) achieves only 61.1% execution accuracy, exposing a severe lack of autonomous data discovery capabilities in current code agents.

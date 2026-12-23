@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8756632c5093d85e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonparametric Identification of Latent Concepts
 
 **Conference**: ICML2025  
 **arXiv**: [2510.00136](https://arxiv.org/abs/2510.00136)  
 **Code**: To be confirmed  
 **Area**: Concept learning  
-**Keywords**: Concept learning, Identifiability, Nonparametric, Latent variables, Disentangled representation learning
+**Keywords**: Concept learning, Identifiability, Nonparametric, Latent variables, Disentangled representation learning  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/](https://en.papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/)  
 
 ## TL;DR
 This work proposes the first theoretical framework for nonparametric concept identifiability. It proves that hidden concepts can be identified (up to component-wise transformation and permutation uncertainty) purely through the diversity of multi-class observations, without assuming concept types, functional relationships, or parametric generative models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b062451de8186f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/when_one_moment_isnt_enough_multi-moment_retrieval_with_cross-moment_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/when_one_moment_isnt_enough_multi-moment_retrieval_with_cross-moment_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # When One Moment Isn't Enough: Multi-Moment Retrieval with Cross-Moment Interactions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17218](https://arxiv.org/abs/2510.17218)  
 **Code**: [GitHub](https://github.com/Zhuo-Cao/QV-M2)  
 **Area**: Video Understanding
-**Keywords**: Multi-Moment Retrieval, Video Temporal Grounding, Dataset, Post-Verification Module, Moment Retrieval
+**Keywords**: Multi-Moment Retrieval, Video Temporal Grounding, Dataset, Post-Verification Module, Moment Retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/when_one_moment_isnt_enough_multi-moment_retrieval_with_cross-moment_interaction/](https://en.papernotes.org/NeurIPS2025/video_understanding/when_one_moment_isnt_enough_multi-moment_retrieval_with_cross-moment_interaction/)  
 
 ## TL;DR
 

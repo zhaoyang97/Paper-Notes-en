@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9e8c4dbfa3a8132
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.13647](https://arxiv.org/abs/2606.13647)  
 **Code**: https://github.com/slovak-nlp/skmteb (includes HuggingFace collection of models and datasets)  
 **Area**: Information Retrieval / Text Embeddings / Low-resource Multilingualism  
-**Keywords**: Slovak, Text Embeddings, MTEB, Vocabulary Trimming, Low-resource NLP
+**Keywords**: Slovak, Text Embeddings, MTEB, Vocabulary Trimming, Low-resource NLP  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/](https://en.papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/)  
 
 ## TL;DR
 This paper establishes the first comprehensive MTEB-style text embedding benchmark for Slovak (a low-resource West Slavic language with ~5 million speakers), named SkMTEB (31 datasets, 7 task categories, approximately 4x the depth of existing multilingual coverage). The study evaluates 31 embedding models and utilizes **vocabulary trimming + targeted fine-tuning** to compress Multilingual E5 into locally deployable Slovak embedding models (45M/365M). These models reduce size by up to 62% while matching the performance of commercial APIs.

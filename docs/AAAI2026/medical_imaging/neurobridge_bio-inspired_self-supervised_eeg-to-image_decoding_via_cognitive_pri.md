@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0b3b557a13eeb5bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuroBridge: Bio-Inspired Self-Supervised EEG-to-Image Decoding via Cognitive Priors and Bidirectional Semantic Alignment
 
 **Conference**: AAAI 2026
@@ -23,7 +26,8 @@ content_hash: 0b3b557a13eeb5bd
 **Authors**: Wenjiang Zhang, Sifeng Wang, Yuwei Su, Xinyu Li, Chen Zhang, Suyu Zhong
 **Code**: [GitHub](https://github.com/feroooooo/NeuroBridge)  
 **Area**: Self-Supervised
-**Keywords**: EEG decoding, cross-modal contrastive learning, cognitive prior augmentation, shared semantic projection, zero-shot retrieval, brain-computer interface
+**Keywords**: EEG decoding, cross-modal contrastive learning, cognitive prior augmentation, shared semantic projection, zero-shot retrieval, brain-computer interface  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/](https://en.papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/)  
 
 ## TL;DR
 

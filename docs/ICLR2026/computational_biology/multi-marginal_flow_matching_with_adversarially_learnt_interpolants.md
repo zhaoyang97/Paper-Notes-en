@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: aea981b4c8f8b952
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/multi-marginal_flow_matching_with_adversarially_learnt_interpolants/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/multi-marginal_flow_matching_with_adversarially_learnt_interpolants/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Marginal Flow Matching with Adversarially Learnt Interpolants
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: aea981b4c8f8b952
 **Code**: [github.com/mmacosha/adversarially-learned-interpolants](https://github.com/mmacosha/adversarially-learned-interpolants)  
 **Area**: Computational Biology / Trajectory Inference / Flow Matching Generative Models  
 **Keywords**: Multi-marginal flow matching, Adversarially learned interpolants, GAN, Single-cell trajectory inference, Spatial transcriptomics, Cell tracking  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/multi-marginal_flow_matching_with_adversarially_learnt_interpolants/](https://en.papernotes.org/ICLR2026/computational_biology/multi-marginal_flow_matching_with_adversarially_learnt_interpolants/)  
 
 ## TL;DR
 This paper uses a GAN-style adversarial loss to learn "neural interpolant curves," forcing the marginal distributions of the curves at intermediate time points to approximate the observed snapshot distributions (rather than passing through samples point-wise). These smooth interpolants are then marginalized into a vector field via Flow Matching to infer continuous dynamics from discrete time snapshots lacking ground-truth trajectories in scientific data.

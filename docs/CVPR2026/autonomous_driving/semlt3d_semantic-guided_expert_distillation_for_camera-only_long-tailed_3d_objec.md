@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb948c7cbda334dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemLT3D: Semantic-Guided Expert Distillation for Camera-only Long-Tailed 3D Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.18476](https://arxiv.org/abs/2604.18476)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Camera-only 3D detection, Long-tailed distribution, Language-guided MoE, CLIP distillation, nuScenes
+**Keywords**: Camera-only 3D detection, Long-tailed distribution, Language-guided MoE, CLIP distillation, nuScenes  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/](https://en.papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/)  
 
 ## TL;DR
 Addressing the "rare but safety-critical" categories (children, emergency vehicles, strollers) in camera-only multi-view 3D detection characterized by extreme data scarcity, intra-class diversity, and inter-class ambiguity, SemLT3D leverages language/visual priors from CLIP for two purposes—routing 3D queries to experts based on semantic similarity (Language-guided MoE) and distilling 2D semantics from CLIP into 3D tokens (Semantic Projection Distillation). As a plug-and-play module for StreamPETR/Far3D, it significantly improves tail-class mAP and overall mAP/NDS under the 18-class nuScenes setting.

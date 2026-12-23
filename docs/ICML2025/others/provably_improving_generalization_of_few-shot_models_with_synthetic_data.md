@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d533e5a3603493d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/provably_improving_generalization_of_few-shot_models_with_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/provably_improving_generalization_of_few-shot_models_with_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Improving Generalization of Few-Shot Models with Synthetic Data
 
 **Conference**: ICML2025  
 **arXiv**: [2505.24190](https://arxiv.org/abs/2505.24190)  
 **Code**: To be confirmed  
 **Area**: Few-Shot Learning  
-**Keywords**: few-shot learning, synthetic data, Generalization Bound, Prototype Learning, Distribution Matching, CLIP
+**Keywords**: few-shot learning, synthetic data, Generalization Bound, Prototype Learning, Distribution Matching, CLIP  
+**Web**: [https://en.papernotes.org/ICML2025/others/provably_improving_generalization_of_few-shot_models_with_synthetic_data/](https://en.papernotes.org/ICML2025/others/provably_improving_generalization_of_few-shot_models_with_synthetic_data/)  
 
 ## TL;DR
 

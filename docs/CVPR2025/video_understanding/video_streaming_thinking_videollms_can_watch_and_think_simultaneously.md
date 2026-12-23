@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77b274181bb88a04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/video_streaming_thinking_videollms_can_watch_and_think_simultaneously/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/video_streaming_thinking_videollms_can_watch_and_think_simultaneously/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Streaming Thinking: VideoLLMs Can Watch and Think Simultaneously
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12262](https://arxiv.org/abs/2603.12262)  
 **Code**: [https://github.com/1ranGuan/VST](https://github.com/1ranGuan/VST)  
 **Area**: Video Understanding  
-**Keywords**: Streaming Video Understanding, Chain of Thought, Reinforcement Learning, Knowledge Graph, Online Inference
+**Keywords**: Streaming Video Understanding, Chain of Thought, Reinforcement Learning, Knowledge Graph, Online Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/video_streaming_thinking_videollms_can_watch_and_think_simultaneously/](https://en.papernotes.org/CVPR2025/video_understanding/video_streaming_thinking_videollms_can_watch_and_think_simultaneously/)  
 
 ## TL;DR
 

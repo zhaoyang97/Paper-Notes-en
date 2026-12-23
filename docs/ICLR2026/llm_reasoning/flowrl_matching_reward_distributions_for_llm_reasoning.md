@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3faf554edd8c38af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowRL: Matching Reward Distributions for LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3faf554edd8c38af
 **Code**: [https://github.com/Xuekai-Zhu/FlowRL](https://github.com/Xuekai-Zhu/FlowRL)  
 **Area**: LLM Reasoning / Reinforcement Learning  
 **Keywords**: Reward distribution matching, GFlowNets, Trajectory balance, Mode collapse, Exploration diversity, RLHF  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/)  
 
 ## TL;DR
 FlowRL transforms LLM reasoning RL from "maximizing scalar rewards" to "matching complete reward distributions"—using a learnable partition function to normalize scalar rewards into a target distribution, and leveraging the Trajectory Balance loss of GFlowNets to minimize the reverse KL between the policy and the target distribution. This preserves multiple valid reasoning modes and alleviates mode collapse, achieving an average improvement of 10.0%/5.1% over GRPO/PPO in mathematics.

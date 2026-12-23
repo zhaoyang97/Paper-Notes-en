@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e7b1a99302b8d6bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/optimizing_pre-training_data_mixtures_with_mixtures_of_data_expert_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/optimizing_pre-training_data_mixtures_with_mixtures_of_data_expert_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Pre-Training Data Mixtures with Mixtures of Data Expert Models
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: e7b1a99302b8d6bb
 **Code**: Not released  
 **Area**: LLM Pre-training / Data Mixture Optimization  
 **Keywords**: Data Mixture, Mixture of Data Experts, Proxy Model, Regression, Pretraining  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/optimizing_pre-training_data_mixtures_with_mixtures_of_data_expert_models/](https://en.papernotes.org/ACL2025/llm_pretraining/optimizing_pre-training_data_mixtures_with_mixtures_of_data_expert_models/)  
 
 ## TL;DR
 

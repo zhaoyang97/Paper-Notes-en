@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 756d30530b8da5ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/syncsde_a_probabilistic_framework_for_diffusion_synchronization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/syncsde_a_probabilistic_framework_for_diffusion_synchronization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SyncSDE: A Probabilistic Framework for Diffusion Synchronization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21555](https://arxiv.org/abs/2503.21555)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion model synchronization, collaborative generation, SDE framework, probabilistic modeling, multi-trajectory conditional generation
+**Keywords**: Diffusion model synchronization, collaborative generation, SDE framework, probabilistic modeling, multi-trajectory conditional generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/syncsde_a_probabilistic_framework_for_diffusion_synchronization/](https://en.papernotes.org/CVPR2025/image_generation/syncsde_a_probabilistic_framework_for_diffusion_synchronization/)  
 
 ## TL;DR
 

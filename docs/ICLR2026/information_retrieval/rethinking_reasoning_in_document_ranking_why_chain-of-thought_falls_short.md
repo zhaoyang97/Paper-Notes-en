@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 522393bd861876b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Reasoning in Document Ranking: Why Chain-of-Thought Falls Short
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=txmqENuRcc](https://openreview.net/forum?id=txmqENuRcc)  
 **Code**: https://github.com/EIT-NLP/Direct-Rank  
 **Area**: Information Retrieval / LLM Reasoning  
-**Keywords**: Document Reranking, Chain-of-Thought, Calibration, Pointwise/Listwise, Reinforcement Learning
+**Keywords**: Document Reranking, Chain-of-Thought, Calibration, Pointwise/Listwise, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/](https://en.papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/)  
 
 ## TL;DR
 This paper presents the first systematic and fair controlled experiment proving that explicit Chain-of-Thought (CoT) reasoning **does not yield benefits** in LLM document reranking tasks. Regardless of pointwise or listwise approaches, SFT or RL training, direct rerankers consistently outperform reasoning-based rerankers while requiring significantly less inference computation.

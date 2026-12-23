@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 680a82060a792ff4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/democratizing_llm_efficiency_from_hyperscale_optimizations_to_universal_deployab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/democratizing_llm_efficiency_from_hyperscale_optimizations_to_universal_deployab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Democratizing LLM Efficiency: From Hyperscale Optimizations to Universal Deployability
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.20662](https://arxiv.org/abs/2511.20662)  
 **Code**: None  
 **Area**: AI Safety
-**Keywords**: LLM efficiency, democratized deployment, hyperscale optimization, overhead-aware efficiency, position paper
+**Keywords**: LLM efficiency, democratized deployment, hyperscale optimization, overhead-aware efficiency, position paper  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/democratizing_llm_efficiency_from_hyperscale_optimizations_to_universal_deployab/](https://en.papernotes.org/AAAI2026/llm_safety/democratizing_llm_efficiency_from_hyperscale_optimizations_to_universal_deployab/)  
 
 ## TL;DR
 

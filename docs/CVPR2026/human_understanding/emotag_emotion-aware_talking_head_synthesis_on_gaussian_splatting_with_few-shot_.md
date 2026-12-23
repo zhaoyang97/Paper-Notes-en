@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5832842de1e8a8c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/emotag_emotion-aware_talking_head_synthesis_on_gaussian_splatting_with_few-shot_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/emotag_emotion-aware_talking_head_synthesis_on_gaussian_splatting_with_few-shot_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmoTaG: Emotion-Aware Talking Head Synthesis on Gaussian Splatting with Few-Shot Personalization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21332](https://arxiv.org/abs/2603.21332)  
 **Code**: Yes (Project page)  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, Talking Head, Emotion-Aware, Few-Shot, FLAME
+**Keywords**: 3D Gaussian Splatting, Talking Head, Emotion-Aware, Few-Shot, FLAME  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/emotag_emotion-aware_talking_head_synthesis_on_gaussian_splatting_with_few-shot_/](https://en.papernotes.org/CVPR2026/human_understanding/emotag_emotion-aware_talking_head_synthesis_on_gaussian_splatting_with_few-shot_/)  
 
 ## TL;DR
 

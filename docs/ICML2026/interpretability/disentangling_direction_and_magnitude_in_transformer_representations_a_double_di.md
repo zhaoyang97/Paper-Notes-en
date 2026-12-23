@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fb43b3e12e2f3a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Direction and Magnitude in Transformer Representations: A Double Dissociation Through L2-Matched Perturbation Analysis
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11169](https://arxiv.org/abs/2602.11169)  
 **Code**: Not released  
 **Area**: Interpretability / Representation Geometry / Causal Intervention  
-**Keywords**: Linear Representation Hypothesis, Direction vs Magnitude, L2-Matched Perturbation, LayerNorm, Attention Pathways
+**Keywords**: Linear Representation Hypothesis, Direction vs Magnitude, L2-Matched Perturbation, LayerNorm, Attention Pathways  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/](https://en.papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/)  
 
 ## TL;DR
 This paper employs an L2-matched perturbation protocol to demonstrate that in the Pythia series, angular (direction) perturbations are 42.9 times more destructive to language modeling loss than magnitude perturbations of equal displacement. Conversely, magnitude perturbations damage syntax (subject-verb agreement) significantly more than angular ones. This constitutes a "double dissociation" in the cognitive neuroscience sense, corresponding to attention pathways for direction and LayerNorm pathways for magnitude.

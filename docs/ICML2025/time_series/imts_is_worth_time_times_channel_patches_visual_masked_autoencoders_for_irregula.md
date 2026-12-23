@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef7381923b1edf39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMTS is Worth Time × Channel Patches: Visual Masked Autoencoders for Irregular Multivariate Time Series Prediction
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.22815](https://arxiv.org/abs/2505.22815)  
 **Code**: [https://github.com/WHU-HZY/VIMTS](https://github.com/WHU-HZY/VIMTS)  
 **Area**: Time Series Analysis  
-**Keywords**: Irregular Multivariate Time Series, Visual Masked Autoencoder, Self-Supervised Learning, Graph Convolutional Network, Coarse-to-Fine Prediction
+**Keywords**: Irregular Multivariate Time Series, Visual Masked Autoencoder, Self-Supervised Learning, Graph Convolutional Network, Coarse-to-Fine Prediction  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/](https://en.papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/)  
 
 ## TL;DR
 

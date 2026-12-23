@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9f16789fa1fa8c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/clothe_and_pose/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/clothe_and_pose/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clothe and Pose
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sharma_Clothe_and_Pose_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Human Understanding / Virtual Try-On / Image Generation  
-**Keywords**: Virtual Try-On, Pose Transfer, Multi-Stream Attention, Latent Diffusion, Joint Modeling
+**Keywords**: Virtual Try-On, Pose Transfer, Multi-Stream Attention, Latent Diffusion, Joint Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/clothe_and_pose/](https://en.papernotes.org/CVPR2026/human_understanding/clothe_and_pose/)  
 
 ## TL;DR
 This paper integrates "virtual try-on" and "pose transfer" (originally decoupled into two sequential pipeline stages) into a single unified task (Clothe and Pose). Implementing an SDXL-based multi-stream diffusion model, the approach simultaneously processes the user image, front/back garment views, and target pose skeletons to generate the "designated person wearing designated clothes in a designated pose" in a single step. Furthermore, an evaluation protocol utilizing ground-truth triplets is introduced. The method comprehensively outperforms the "try-on + reposing" sequential baselines and the 20B Qwen-Image-Edit across four pose transformation configurations.

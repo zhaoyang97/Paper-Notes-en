@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fcf3c13e4698c63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # MergeDNA: Context-aware Genome Modeling with Dynamic Tokenization through Token Merging
 
 **Conference**: AAAI2026 Oral  
 **arXiv**: [2511.14806](https://arxiv.org/abs/2511.14806)  
 **Code**: N/A  
 **Area**: Medical Imaging
-**Keywords**: DNA foundation model, token merging, dynamic tokenization, genome modeling, masked language modeling
+**Keywords**: DNA foundation model, token merging, dynamic tokenization, genome modeling, masked language modeling  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/](https://en.papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/)  
 
 ## TL;DR
 MergeDNA is proposed to achieve context-aware dynamic DNA tokenization via differentiable Token Merging, combined with a hierarchical autoencoder and adaptive masked token modeling for pretraining. With 380M parameters, it surpasses GENERator at 1.3B.

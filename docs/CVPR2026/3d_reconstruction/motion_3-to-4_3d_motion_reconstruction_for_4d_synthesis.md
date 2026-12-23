@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b1698fb615f3022d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion 3-to-4: 3D Motion Reconstruction for 4D Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Motion_3-to-4_3D_Motion_Reconstruction_for_4D_Synthesis_CVPR_2026_paper.html)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Synthesis, Motion Reconstruction, Feed-forward Framework, Scene Flow, Transformer
+**Keywords**: 4D Synthesis, Motion Reconstruction, Feed-forward Framework, Scene Flow, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/](https://en.papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/)  
 
 ## TL;DR
 Motion 3-to-4 decomposes the ill-posed problem of "generating 4D dynamic objects from monocular video" into two steps: **static 3D shape generation + dynamic motion reconstruction**. By using a (generatable) static reference mesh as an anchor, it performs feed-forward prediction of per-frame vertex motion flow relative to the reference frame. Leveraging DINOv2 video features for "surface point-to-pixel" alignment, it ensures geometric completeness and temporal consistency while compressing inference to seconds, significantly outperforming L4GM / GVFD / V2M4 on the self-built Motion-80 benchmark with ground-truth geometry.

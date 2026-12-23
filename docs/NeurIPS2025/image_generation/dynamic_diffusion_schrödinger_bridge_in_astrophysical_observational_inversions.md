@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c25c0a08f4099b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Diffusion Schrödinger Bridge in Astrophysical Observational Inversions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08065](https://arxiv.org/abs/2506.08065)  
 **Code**: [Available](https://github.com/L-YeZhu/AstroDSB)  
 **Area**: Physics
-**Keywords**: Schrödinger Bridge, Astrophysical Inverse Problems, Giant Molecular Clouds, Probabilistic Generative Models, Out-of-Distribution Generalization
+**Keywords**: Schrödinger Bridge, Astrophysical Inverse Problems, Giant Molecular Clouds, Probabilistic Generative Models, Out-of-Distribution Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/](https://en.papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/)  
 
 ## TL;DR
 

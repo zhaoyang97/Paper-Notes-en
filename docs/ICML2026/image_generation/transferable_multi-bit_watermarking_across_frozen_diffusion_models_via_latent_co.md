@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f75023f0e96e5f28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/transferable_multi-bit_watermarking_across_frozen_diffusion_models_via_latent_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/transferable_multi-bit_watermarking_across_frozen_diffusion_models_via_latent_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transferable Multi-Bit Watermarking Across Frozen Diffusion Models via Latent Consistency Bridges
 
 **Conference**: ICML2026  
 **arXiv**: [2603.20304](https://arxiv.org/abs/2603.20304)  
 **Code**: To be confirmed  
 **Area**: AI Safety / Diffusion Model Watermarking  
-**Keywords**: Multi-bit Watermarking, Frozen Diffusion Models, Latent Space Perturbation, LCM Differentiable Bridge, Cross-Model Transferability
+**Keywords**: Multi-bit Watermarking, Frozen Diffusion Models, Latent Space Perturbation, LCM Differentiable Bridge, Cross-Model Transferability  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/transferable_multi-bit_watermarking_across_frozen_diffusion_models_via_latent_co/](https://en.papernotes.org/ICML2026/image_generation/transferable_multi-bit_watermarking_across_frozen_diffusion_models_via_latent_co/)  
 
 ## TL;DR
 DiffMark continuously injects a learned latent space perturbation $\delta$ into each denoising step of a frozen diffusion model, allowing the watermark signal to accumulate in the final latent variable $z_0$. By utilizing a Latent Consistency Model (LCM) as a differentiable training bridge to bypass the backpropagation of 50 DDIM steps, the scheme achieves a 64-bit decoding in 16.4 ms via a single forward pass, while remaining plug-and-play across models without retraining.

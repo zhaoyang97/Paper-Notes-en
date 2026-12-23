@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dea394465a55c3c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/real-time_multimodal_fingertip_contact_detection_via_depth_and_motion_fusion_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/real-time_multimodal_fingertip_contact_detection_via_depth_and_motion_fusion_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Multimodal Fingertip Contact Detection via Depth and Motion Fusion for Vision-Based Human-Computer Interaction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Toshpulatov_Real-Time_Multimodal_Fingertip_Contact_Detection_via_Depth_and_Motion_Fusion_CVPR_2026_paper.html)  
 **Code**: https://muxiddin19.github.io/Multimodal-Fingertip-Contact-Detection-via-Depth-and-Motion-Fusion  
 **Area**: Human Understanding / Monocular Depth Estimation / Human-Computer Interaction  
-**Keywords**: Fingertip contact detection, Monocular depth estimation, Domain fine-tuning, Depth-motion fusion, VR text entry
+**Keywords**: Fingertip contact detection, Monocular depth estimation, Domain fine-tuning, Depth-motion fusion, VR text entry  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/real-time_multimodal_fingertip_contact_detection_via_depth_and_motion_fusion_for/](https://en.papernotes.org/CVPR2026/human_understanding/real-time_multimodal_fingertip_contact_detection_via_depth_and_motion_fusion_for/)  
 
 ## TL;DR
 This paper does not invent a new network but utilizes a specifically collected dataset of 53,300 millimeter-level RGB-depth pairs to fine-tune existing monocular depth models for near-field fingertip scenarios. By layering a "depth + motion" fusion velocity-gated state machine, the system reduces depth error from 12.3 mm to 3.84 mm (a 68% reduction) using only a standard RGB camera. It achieves a 94.4% F1-score for contact detection, enabling "blind typing" on a tabletop at 45.6 WPM with a 3.1% character error rate, approaching the performance of specialized depth hardware and commercial VR input.

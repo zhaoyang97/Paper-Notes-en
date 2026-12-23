@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: af2747fcbf4e9341
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mergeprint_fingerprint_ownership/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mergeprint_fingerprint_ownership/) for clean math rendering, diagrams, and cross-venue search.
+
 # MergePrint: Merge-Resistant Fingerprints for Robust Black-box Ownership Verification of Large Language Models
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: af2747fcbf4e9341
 **Code**: None (supplementary code attached to the paper, to be released upon acceptance)  
 **Area**: LLM/NLP  
 **Keywords**: Model fingerprinting, ownership verification, model merging, intellectual property protection, black-box verification, adversarial robustness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mergeprint_fingerprint_ownership/](https://en.papernotes.org/ACL2025/llm_nlp/mergeprint_fingerprint_ownership/)  
 
 ## TL;DR
 

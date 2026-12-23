@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 741e7c786fea664d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eliminate Distance Differences Induced by Backdoor Attacks: Layer-Selective Training and Clipping to Mask Backdoor Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 741e7c786fea664d
 **Code**: Not released  
 **Area**: Safety  
 **Keywords**: Federated Learning, Backdoor Attack, Stealthy Attack, Layer Sensitivity, Distance Defense Bypass  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/](https://en.papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/)  
 
 ## TL;DR
 LaySelFL is a stealthy backdoor attack designed for Federated Learning (FL). It evaluates the "sensitivity" of each layer to the backdoor goal, poisons only a few most sensitive layers, uses a constraint loss to pull the poisoned layers closer to the server model, and performs element-wise clipping on the remaining normal layers. This approach eliminates the distance difference between the backdoor model and clean models, improving overall attack effectiveness by 25% and reducing the interception rate of five SOTA distance/similarity-based defenses from 26.6% to 4%.

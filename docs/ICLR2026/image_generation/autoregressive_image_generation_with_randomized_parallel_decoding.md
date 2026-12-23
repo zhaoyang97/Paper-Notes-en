@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acf364bd34a98cee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoregressive Image Generation with Randomized Parallel Decoding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.10568](https://arxiv.org/abs/2503.10568)  
 **Code**: [https://github.com/hp-l33/ARPG](https://github.com/hp-l33/ARPG)  
 **Area**: Image Generation  
-**Keywords**: Autoregressive image generation, randomized order modeling, parallel decoding, KV cache, controllable generation
+**Keywords**: Autoregressive image generation, randomized order modeling, parallel decoding, KV cache, controllable generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/](https://en.papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/)  
 
 ## TL;DR
 This paper proposes ARPG, a visual autoregressive model based on the "guided decoding" framework. By decoupling position guidance (query) from content representation (key-value), it achieves fully randomized order training and generation while supporting efficient parallel decoding. On ImageNet-1K 256×256, it achieves a 1.94 FID in 64 steps, with over 20× throughput improvement and over 75% reduction in memory consumption.

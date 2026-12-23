@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4619270bb39c78a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter-Efficient Adaptation for MLLMs via Implicit Modality Decomposition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Parameter-Efficient_Adaptation_for_MLLMs_via_Implicit_Modality_Decomposition_CVPR_2026_paper.html)  
 **Code**: https://github.com/mmffzzz/IMoD.git  
 **Area**: Multimodal VLM / LLM Efficiency  
-**Keywords**: PEFT, LoRA, Multimodal Large Language Model, Modality Imbalance, Gradient-level Constraint
+**Keywords**: PEFT, LoRA, Multimodal Large Language Model, Modality Imbalance, Gradient-level Constraint  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/](https://en.papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/)  
 
 ## TL;DR
 To address the imbalance issue where the "text modality excessively dominates parameter updates" when fine-tuning Multimodal Large Language Models (MLLMs) with LoRA, this paper proposes IMoD. It implicitly partitions a single LoRA matrix into text-exclusive, non-text-exclusive, and shared blocks, and guides them via two gradient-level constraints directly injected into backpropagation. This achieves an average improvement of approximately 3.3% across audio-visual-text tasks without adding any trainable parameters or compromising weight mergeability.

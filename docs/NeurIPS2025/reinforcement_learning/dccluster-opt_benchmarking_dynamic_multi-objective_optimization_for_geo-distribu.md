@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 515573a680502c10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCcluster-Opt: Benchmarking Dynamic Multi-Objective Optimization for Geo-Distributed Data Center Workloads
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00117](https://arxiv.org/abs/2511.00117)  
 **Code**: [GitHub (dc-rl)](https://github.com/HewlettPackard/dc-rl)  
 **Area**: Reinforcement Learning / Sustainable Computing
-**Keywords**: Data Center Optimization, Multi-Objective Optimization, Reinforcement Learning, Carbon Emissions, Workload Scheduling
+**Keywords**: Data Center Optimization, Multi-Objective Optimization, Reinforcement Learning, Carbon Emissions, Workload Scheduling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/)  
 
 ## TL;DR
 

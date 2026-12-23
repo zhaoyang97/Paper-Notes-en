@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b1b9f9ca267b7cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/poet-x_memory-efficient_llm_training_by_scaling_orthogonal_transformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/poet-x_memory-efficient_llm_training_by_scaling_orthogonal_transformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # POET-X: Memory-efficient LLM Training by Scaling Orthogonal Transformation
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 3b1b9f9ca267b7cb
 **Code**: spherelab.ai/poetx (Project Page)  
 **Area**: LLM Pre-training / LLM Efficiency  
 **Keywords**: Memory-efficient training, Orthogonal Equivalence Transformation, Spectral Preservation, Sparse training, CUDA kernels  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/poet-x_memory-efficient_llm_training_by_scaling_orthogonal_transformation/](https://en.papernotes.org/ICML2026/llm_pretraining/poet-x_memory-efficient_llm_training_by_scaling_orthogonal_transformation/)  
 
 ## TL;DR
 POET-X implements a system-level acceleration and memory optimization for POET (reParameterized Orthogonal Equivalence Training), which is training-stable but slow and memory-intensive. By combining input-centric reconstruction, permutation kernel acceleration, block-diagonal batch parallelism, half-storage CNP, and Triton fusion, it achieves a 3× memory reduction and 8× speedup compared to the original POET. This allows for pre-training 8B~13B LLMs on a single H100, while AdamW triggers OOM under identical settings.

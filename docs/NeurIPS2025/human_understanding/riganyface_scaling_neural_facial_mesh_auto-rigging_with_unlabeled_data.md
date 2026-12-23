@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e74be10c7c831be2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/riganyface_scaling_neural_facial_mesh_auto-rigging_with_unlabeled_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/riganyface_scaling_neural_facial_mesh_auto-rigging_with_unlabeled_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # RigAnyFace: Scaling Neural Facial Mesh Auto-Rigging with Unlabeled Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.18601](https://arxiv.org/abs/2511.18601)  
 **Code**: [GitHub](https://wenchao-m.github.io/RigAnyFace.github.io)  
 **Area**: Human Understanding  
-**Keywords**: Facial Rigging, Auto-Rigging, FACS, Blendshapes, 2D Supervision
+**Keywords**: Facial Rigging, Auto-Rigging, FACS, Blendshapes, 2D Supervision  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/riganyface_scaling_neural_facial_mesh_auto-rigging_with_unlabeled_data/](https://en.papernotes.org/NeurIPS2025/human_understanding/riganyface_scaling_neural_facial_mesh_auto-rigging_with_unlabeled_data/)  
 
 ## TL;DR
 

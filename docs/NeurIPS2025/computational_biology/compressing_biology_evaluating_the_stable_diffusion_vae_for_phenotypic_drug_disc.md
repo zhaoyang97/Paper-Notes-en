@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 962615cc5849da3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compressing Biology: Evaluating the Stable Diffusion VAE for Phenotypic Drug Discovery
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.19887](https://arxiv.org/abs/2510.19887)  
 **Code**: [GitHub](https://github.com/cropsal/compressing-biology)  
 **Area**: Medical Imaging  
-**Keywords**: Cell Painting, Stable Diffusion VAE, phenotypic drug discovery, image reconstruction, biological signal preservation
+**Keywords**: Cell Painting, Stable Diffusion VAE, phenotypic drug discovery, image reconstruction, biological signal preservation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/](https://en.papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/)  
 
 ## TL;DR
 This work presents the first systematic evaluation of the Stable Diffusion VAE (SD-VAE) for reconstructing Cell Painting fluorescence microscopy images. Results show that SD-VAE preserves phenotypic information well at both the pixel level and the biological signal level (with negligible drop in Fraction Retrieved), and that the general-purpose feature extractor InceptionV3 matches or outperforms the domain-specific model OpenPhenom on retrieval tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bfb491d53f928fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/) for clean math rendering, diagrams, and cross-venue search.
+
 # StPR: Space-Time Preserving and Routing for Exemplar-Free Video Class-Incremental Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VAn2YVMuZC](https://openreview.net/forum?id=VAn2YVMuZC)  
 **Code**: None  
 **Area**: Video Understanding / Class-Incremental Learning  
-**Keywords**: Video Class-Incremental Learning, Catastrophic Forgetting, Exemplar-Free, Temporal Decomposition, Mixture of Experts
+**Keywords**: Video Class-Incremental Learning, Catastrophic Forgetting, Exemplar-Free, Temporal Decomposition, Mixture of Experts  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/](https://en.papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/)  
 
 ## TL;DR
 StPR explicitly decomposes video features into two branches: "inter-frame shared semantics" and "temporal dynamics." It utilizes Frame-Shared Semantic Distillation (FSSD) to lock important semantic channels to prevent forgetting and a Temporal Decomposition-based Mixture of Experts (TD-MoE) to weight task-specific experts during inference based on temporal dynamics. Without storing any old exemplars, StPR performs video class-incremental learning and outperforms all previous methods (including those requiring exemplars) on UCF101, HMDB51, SSv2, and Kinetics400.

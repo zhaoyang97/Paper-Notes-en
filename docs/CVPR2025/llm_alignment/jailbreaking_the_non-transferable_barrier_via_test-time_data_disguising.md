@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 710f464078fefac4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreaking the Non-Transferable Barrier via Test-Time Data Disguising
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17198](https://arxiv.org/abs/2503.17198)  
 **Code**: [https://github.com/tmllab/2025_CVPR_JailNTL](https://github.com/tmllab/2025_CVPR_JailNTL)  
 **Area**: LLM Alignment  
-**Keywords**: non-transferable learning, model IP protection, adversarial attack, domain adaptation, data disguising
+**Keywords**: non-transferable learning, model IP protection, adversarial attack, domain adaptation, data disguising  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/](https://en.papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/)  
 
 ## TL;DR
 This paper proposes JailNTL, the first black-box attack method against Non-Transferable Learning (NTL) models. By utilizing test-time data disguising to transform unauthorized domain data into the style of the authorized domain, it improves unauthorized domain accuracy by up to 55.7% using only 1% authorized samples, without requiring any model modifications.

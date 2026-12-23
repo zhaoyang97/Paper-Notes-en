@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c89aab8c1f20e765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/directedit_step-level_accurate_inversion_for_flow-based_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/directedit_step-level_accurate_inversion_for_flow-based_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DirectEdit: Step-Level Accurate Inversion for Flow-Based Image Editing
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02417](https://arxiv.org/abs/2605.02417)  
 **Code**: https://desongyang.github.io/Directedit (Available)  
 **Area**: Diffusion Models / Image Editing / Rectified Flow  
-**Keywords**: Flow-model inversion, training-free image editing, step-level accurate reconstruction, feature injection, mask-guided blending
+**Keywords**: Flow-model inversion, training-free image editing, step-level accurate reconstruction, feature injection, mask-guided blending  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/directedit_step-level_accurate_inversion_for_flow-based_image_editing/](https://en.papernotes.org/ICML2026/image_generation/directedit_step-level_accurate_inversion_for_flow-based_image_editing/)  
 
 ## TL;DR
 DirectEdit achieves "step-level accurate reconstruction" without increasing NFE by recording the latent residual $\Delta\mathbf{Z}_t$ for each step during Rectified Flow inversion and injecting it ahead of time in the forward path. This strictly aligns the reconstruction path with the inversion trajectory. Combined with MLLM+SAM multi-branch mask noise blending and attention Value injection, it significantly outperforms all existing training-free methods such as RF-Inversion, FireFlow, FTEdit, and DNAEdit, with comprehensive rankings of 4.0 (FLUX) / 2.43 (SD3.5) on PIE-Bench.

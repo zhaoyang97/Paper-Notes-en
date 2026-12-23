@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6733422e6ff2d372
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResearchTown: Simulator of Human Research Community
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.17767](https://arxiv.org/abs/2412.17767)  
 **Code**: [ulab-uiuc/research-town](https://github.com/ulab-uiuc/research-town)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Simulation, Graph Neural Networks, Scientific Community Simulation, Text-Space Message Passing, Autonomous Research
+**Keywords**: Multi-Agent Simulation, Graph Neural Networks, Scientific Community Simulation, Text-Space Message Passing, Autonomous Research  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/](https://en.papernotes.org/ICML2025/llm_agent/researchtown_simulator_of_human_research_community/)  
 
 ## TL;DR
 

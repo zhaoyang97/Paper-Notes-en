@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4439d1c9edc76843
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/quadgpt_native_quadrilateral_mesh_generation_with_autoregressive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/quadgpt_native_quadrilateral_mesh_generation_with_autoregressive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuadGPT: Native Quadrilateral Mesh Generation with Autoregressive Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21420](https://arxiv.org/abs/2509.21420)  
 **Code**: None (API release planned)  
 **Area**: 3D Generation & Editing  
-**Keywords**: quad mesh generation, autoregressive model, mixed topology, tDPO, Hourglass Transformer
+**Keywords**: quad mesh generation, autoregressive model, mixed topology, tDPO, Hourglass Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/quadgpt_native_quadrilateral_mesh_generation_with_autoregressive_models/](https://en.papernotes.org/ICLR2026/3d_generation/quadgpt_native_quadrilateral_mesh_generation_with_autoregressive_models/)  
 
 ## TL;DR
 

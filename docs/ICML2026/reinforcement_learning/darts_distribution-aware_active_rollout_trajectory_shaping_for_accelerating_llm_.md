@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5ca2c618d5f0bd53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DARTS: Distribution-Aware Active Rollout Trajectory Shaping for Accelerating LLM Reinforcement Learning
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 5ca2c618d5f0bd53
 **Code**: Paper abstract notes "Source code available at: URL" (placeholder, to be confirmed after open source)  
 **Area**: Reinforcement Learning / LLM Reasoning Training / System Optimization  
 **Keywords**: GRPO, rollout acceleration, long-tail distribution, active shaping, dual-end sampling, adaptive redundancy allocation  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/](https://en.papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/)  
 
 ## TL;DR
 DARTS redefines the long-tail bottleneck of LLM RL training rollouts from "scheduling circumvention" to "active distribution shaping." Through intra-prompt redundancy sampling + dual-end length sampling + variance-driven redundancy budget allocation, it explicitly shortens and tightens the rollout length distribution. Compared to VeRL, it achieves up to a 1.77× speedup on Qwen series 3B–32B models without sacrificing downstream accuracy.

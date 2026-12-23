@@ -15,13 +15,17 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/information_retrieval/repair_resolving_long_tail_confusion_in_scientific_retrievers_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/information_retrieval/repair_resolving_long_tail_confusion_in_scientific_retrievers_/) for clean math rendering, diagrams, and cross-venue search.
+
 # REPAIR: Resolving Long-Tail Confusion in Scientific Retrievers via Fact-Verified Iterative Refinement
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1204/)  
 **Code**: [https://github.com/yerimoh/REPAIR](https://github.com/yerimoh/REPAIR)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Scientific Information Retrieval, Long-Tail Concept Confusion, Fact-Verified Data Augmentation, Hard Negative Mining, Iterative Contrastive Self-Evolution
+**Keywords**: Scientific Information Retrieval, Long-Tail Concept Confusion, Fact-Verified Data Augmentation, Hard Negative Mining, Iterative Contrastive Self-Evolution  
+**Web**: [https://en.papernotes.org/EMNLP2026/information_retrieval/repair_resolving_long_tail_confusion_in_scientific_retrievers_/](https://en.papernotes.org/EMNLP2026/information_retrieval/repair_resolving_long_tail_confusion_in_scientific_retrievers_/)  
 
 ## TL;DR
 Addressing structural hallucinations and catastrophic semantic collapse caused by heavy-tailed entities and extreme fact-sensitivity in scientific corpora, REPAIR introduces a three-stage self-evolving framework—diagnosing low-margin confused queries, expanding fact-verified evidence via external scientific APIs, and differentiating model-aware hard negatives—outperforming 19 competitive baselines across nine materials science and biomedical benchmarks using only 4M training pairs.

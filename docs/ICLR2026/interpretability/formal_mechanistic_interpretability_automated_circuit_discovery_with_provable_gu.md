@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7a5d258d73ace8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Formal Mechanistic Interpretability: Automated Circuit Discovery with Provable Guarantees
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.16823](https://arxiv.org/abs/2602.16823)  
 **Code**: None  
 **Area**: AI Safety / Interpretability  
-**Keywords**: Mechanistic Interpretability, Circuit Discovery, Neural Network Verification, Provable Guarantees, Minimality
+**Keywords**: Mechanistic Interpretability, Circuit Discovery, Neural Network Verification, Provable Guarantees, Minimality  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu/](https://en.papernotes.org/ICLR2026/interpretability/formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu/)  
 
 ## TL;DR
 This work introduces neural network (NN) verification into mechanistic interpretability, proposing the first circuit discovery framework with provable guarantees. It ensures circuit faithfulness across continuous input domains (input robustness) and continuous patching domains (patching robustness), and formalizes a hierarchy of four minimality levels (quasi → local → subset → cardinal), unifying these guarantees through monotonicity theory.

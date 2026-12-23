@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b950b9eaa99c10f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting Training Re-evaluation Curves Enables Effective Data Curriculums
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25380](https://arxiv.org/abs/2509.25380)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Training Re-evaluation Curve, Data Curriculum Learning, AdamW Time Scale, High-quality Data Placement, Continued Pre-training
+**Keywords**: Training Re-evaluation Curve, Data Curriculum Learning, AdamW Time Scale, High-quality Data Placement, Continued Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/](https://en.papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/)  
 
 ## TL;DR
 

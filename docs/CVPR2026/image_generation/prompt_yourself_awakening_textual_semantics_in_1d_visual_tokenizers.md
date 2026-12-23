@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e027c0b3ff334568
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/prompt_yourself_awakening_textual_semantics_in_1d_visual_tokenizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/prompt_yourself_awakening_textual_semantics_in_1d_visual_tokenizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt Yourself: Awakening Textual Semantics in 1D Visual Tokenizers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Prompt_Yourself_Awakening_Textual_Semantics_in_1D_Visual_Tokenizers_CVPR_2026_paper.html)  
 **Code**: No repository link provided  
 **Area**: Image Generation  
-**Keywords**: 1D visual tokenizer, hybrid tokens, self-prompted alignment, image reconstruction, image generation
+**Keywords**: 1D visual tokenizer, hybrid tokens, self-prompted alignment, image reconstruction, image generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/prompt_yourself_awakening_textual_semantics_in_1d_visual_tokenizers/](https://en.papernotes.org/CVPR2026/image_generation/prompt_yourself_awakening_textual_semantics_in_1d_visual_tokenizers/)  
 
 ## TL;DR
 VLTok functionally splits 1D visual token sequences into "visual tokens + text tokens." During training, Self-Prompted Alignment (SPA) distills fine-grained semantics from a pretrained text encoder into text tokens; during inference, the text encoder is discarded to maintain a vision-only workflow. On ImageNet, VLTok reduces rFID by 11.1% and gFID by 18.7% compared to GigaTok with the same parameter count.

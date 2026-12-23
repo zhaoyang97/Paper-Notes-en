@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74b8647811322d7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/) for clean math rendering, diagrams, and cross-venue search.
+
 # TGSFormer: Scalable Temporal Gaussian Splatting for Embodied Semantic Scene Completion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_TGSFormer_Scalable_Temporal_Gaussian_Splatting_for_Embodied_Semantic_Scene_Completion_CVPR_2026_paper.html)  
 **Code**: https://github.com/Made-Gpt/TGSFormer (The paper claims "Code will be released", but it might not be available yet)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Semantic Scene Completion, 3D Gaussian Splatting, Embodied Perception, Temporal Fusion, Online Mapping
+**Keywords**: Semantic Scene Completion, 3D Gaussian Splatting, Embodied Perception, Temporal Fusion, Online Mapping  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/](https://en.papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/)  
 
 ## TL;DR
 TGSFormer utilizes a persistent Gaussian memory combined with confidence-aware temporal fusion to cast embodied semantic scene completion (embodied SSC) into a feed-forward framework that "expands boundlessly with exploration while keeping the number of primitives strictly bounded." It achieves state-of-the-art (SOTA) performance on both monocular and embodied benchmarks while utilizing over 20% fewer Gaussian primitives than competitors.

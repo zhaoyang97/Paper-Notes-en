@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e0f138e38438888
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Model-Based Clustering
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2602.21509](https://arxiv.org/abs/2602.21509)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Fair Clustering, Finite Mixture Models, EM Algorithm, Mini-batch Learning, Scalability
+**Keywords**: Fair Clustering, Finite Mixture Models, EM Algorithm, Mini-batch Learning, Scalability  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/](https://en.papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/)  
 
 ## TL;DR
 This paper proposes FMC, a fair clustering algorithm based on finite mixture models. By exerting fairness constraints on model parameters (instead of sample-level assignments), it achieves scalable fair clustering where the number of parameters is independent of the sample size. FMC supports mini-batch learning and categorical data, significantly outperforming existing methods on large-scale datasets.

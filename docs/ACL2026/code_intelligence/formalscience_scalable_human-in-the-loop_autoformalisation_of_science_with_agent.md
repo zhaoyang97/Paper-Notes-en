@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d768cd423b979bf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # FormalScience: Scalable Human-in-the-Loop Autoformalisation of Science with Agentic Code Generation in Lean
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.23002](https://arxiv.org/abs/2604.23002)  
 **Code**: https://github.com/jmeadows17/formal-science  
 **Area**: Code Intelligence / Formalization / Lean4 / Auto-formalization  
-**Keywords**: Auto-formalization, Lean4, Physics Formalization, Agent, Human-in-the-loop, Semantic Drift
+**Keywords**: Auto-formalization, Lean4, Physics Formalization, Agent, Human-in-the-loop, Semantic Drift  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/](https://en.papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/)  
 
 ## TL;DR
 FormalScience proposes a domain-agnostic Human-in-the-Loop (HITL) agent pipeline, enabling a single domain expert without Lean proficiency to translate informal scientific reasoning (specifically physics) into 100% compilable Lean4 code. It constructs FormalPhysics, the first benchmark of 200 university-level physics problems, and systematically characterizes the phenomenon where code is "compiled" but "semantically drifted."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f8490ca0936b3ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/tv-rec_time-variant_convolutional_filter_for_sequential_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/tv-rec_time-variant_convolutional_filter_for_sequential_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TV-Rec: Time-Variant Convolutional Filter for Sequential Recommendation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25259](https://arxiv.org/abs/2510.25259)  
 **Code**: N/A  
 **Area**: Recommender Systems
-**Keywords**: Sequential recommendation, time-variant convolutional filter, graph signal processing, attention replacement, user behavior modeling
+**Keywords**: Sequential recommendation, time-variant convolutional filter, graph signal processing, attention replacement, user behavior modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/tv-rec_time-variant_convolutional_filter_for_sequential_recommendation/](https://en.papernotes.org/NeurIPS2025/recommender/tv-rec_time-variant_convolutional_filter_for_sequential_recommendation/)  
 
 ## TL;DR
 

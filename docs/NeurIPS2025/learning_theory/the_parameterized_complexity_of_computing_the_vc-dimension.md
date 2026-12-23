@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 668a073003214d58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/the_parameterized_complexity_of_computing_the_vc-dimension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/the_parameterized_complexity_of_computing_the_vc-dimension/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Parameterized Complexity of Computing the VC-Dimension
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17451](https://arxiv.org/abs/2510.17451)  
 **Code**: None (purely theoretical work)  
 **Area**: Computational Complexity Theory, Machine Learning Theory
-**Keywords**: VC dimension, parameterized complexity, treewidth, fixed-parameter tractability, ETH lower bounds, hypergraphs
+**Keywords**: VC dimension, parameterized complexity, treewidth, fixed-parameter tractability, ETH lower bounds, hypergraphs  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/the_parameterized_complexity_of_computing_the_vc-dimension/](https://en.papernotes.org/NeurIPS2025/learning_theory/the_parameterized_complexity_of_computing_the_vc-dimension/)  
 
 ## TL;DR
 

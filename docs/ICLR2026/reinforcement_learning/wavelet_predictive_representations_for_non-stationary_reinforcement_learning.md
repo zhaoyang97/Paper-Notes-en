@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f386cb7019871da6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/wavelet_predictive_representations_for_non-stationary_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/wavelet_predictive_representations_for_non-stationary_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wavelet Predictive Representations for Non-Stationary Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UPEwYJn2mm](https://openreview.net/forum?id=UPEwYJn2mm)  
 **Code**: https://github.com/MinWangcs/WISDOM  
 **Area**: Reinforcement Learning  
-**Keywords**: Non-Stationary Reinforcement Learning, Wavelets, Task Representation, Temporal Difference, Meta-RL
+**Keywords**: Non-Stationary Reinforcement Learning, Wavelets, Task Representation, Temporal Difference, Meta-RL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/wavelet_predictive_representations_for_non-stationary_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/wavelet_predictive_representations_for_non-stationary_reinforcement_learning/)  
 
 ## TL;DR
 WISDOM treats the sequence of "evolving tasks" in non-stationary RL as a non-stationary signal. It uses a learnable wavelet representation network to transform task representation sequences into the wavelet domain, combined with a wavelet TD update operator and an autoregressive loss to capture multi-scale evolutionary trends. This enables the policy to adapt rapidly in environments with random periods and sharp transitions, significantly outperforming baselines in sample efficiency and final performance.

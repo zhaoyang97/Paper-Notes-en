@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 453339c6cfca77ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_at_the_speed_of_physics_equilibrium_propagation_on_oscillator_ising_mac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_at_the_speed_of_physics_equilibrium_propagation_on_oscillator_ising_mac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning at the Speed of Physics: Equilibrium Propagation on Oscillator Ising Machines
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12934](https://arxiv.org/abs/2510.12934)  
 **Code**: [alexgower/OIM-Equilibrium-Propagation](https://github.com/alexgower/OIM-Equilibrium-Propagation)  
 **Area**: Optimization
-**Keywords**: equilibrium propagation, oscillator Ising machine, neuromorphic computing, energy-based model, local learning rule
+**Keywords**: equilibrium propagation, oscillator Ising machine, neuromorphic computing, energy-based model, local learning rule  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_at_the_speed_of_physics_equilibrium_propagation_on_oscillator_ising_mac/](https://en.papernotes.org/NeurIPS2025/optimization/learning_at_the_speed_of_physics_equilibrium_propagation_on_oscillator_ising_mac/)  
 
 ## TL;DR
 This work presents the first complete mapping of Equilibrium Propagation (EP) onto Oscillator Ising Machine (OIM) hardware, leveraging GHz-scale physical dynamics to enable backpropagation-free local learning. The approach achieves 97.2%/88.0% accuracy on MNIST/Fashion-MNIST and demonstrates robustness under parameter quantization and noise.

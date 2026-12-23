@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2f57aff2725b437
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/) for clean math rendering, diagrams, and cross-venue search.
+
 # DISCO: Densely-overlapping Cell Instance Segmentation via Adjacency-aware Collaborative Coloring
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.05420](https://arxiv.org/abs/2602.05420)  
 **Code**: [https://github.com/SR0920/Disco](https://github.com/SR0920/Disco)   
 **Area**: Medical Imaging / Segmentation  
-**Keywords**: Cell Instance Segmentation, Graph Coloring, Dense Overlapping, Adjacency Constraints, Pathological Images
+**Keywords**: Cell Instance Segmentation, Graph Coloring, Dense Overlapping, Adjacency Constraints, Pathological Images  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/](https://en.papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/)  
 
 ## TL;DR
 

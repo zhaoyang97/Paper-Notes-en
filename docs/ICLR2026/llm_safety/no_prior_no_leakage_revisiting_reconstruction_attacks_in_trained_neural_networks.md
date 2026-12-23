@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 61dad258281a3fbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/no_prior_no_leakage_revisiting_reconstruction_attacks_in_trained_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/no_prior_no_leakage_revisiting_reconstruction_attacks_in_trained_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Prior, No Leakage: Revisiting Reconstruction Attacks in Trained Neural Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 61dad258281a3fbd
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Reconstruction Attacks, Privacy Leakage, Implicit Bias, Max-margin, KKT Conditions, Homogeneous ReLU Networks  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/no_prior_no_leakage_revisiting_reconstruction_attacks_in_trained_neural_networks/](https://en.papernotes.org/ICLR2026/llm_safety/no_prior_no_leakage_revisiting_reconstruction_attacks_in_trained_neural_networks/)  
 
 ## TL;DR
 This paper revisits training data reconstruction attacks based on implicit bias from a "defensive" perspective, **strictly proving that in the absence of data prior knowledge, the attack objective function possesses infinite indistinguishable global optima that can be arbitrarily far from the real training set**, thereby demonstrating that the "success" of such attacks fundamentally relies on external priors rather than the information leaked by the implicit bias itself.

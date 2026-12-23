@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e0401e0ea375292d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Weak-to-Strong Generalization: Reverse KL vs. Forward KL
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2502.11107](https://arxiv.org/abs/2502.11107)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Weak-to-strong generalization, reverse KL, superalignment, knowledge distillation, loss function
+**Keywords**: Weak-to-strong generalization, reverse KL, superalignment, knowledge distillation, loss function  
+**Web**: [https://en.papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/](https://en.papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/)  
 
 ## TL;DR
 In the Weak-to-Strong Generalization (W2SG) framework, this paper proposes replacing forward KL with reverse KL as the loss function. It is theoretically proven that the mode-seeking property of reverse KL ensures the strong model outperforms the weak supervisor by at least the magnitude of the "disagreement". Experiments on the GPT-2, Pythia, and Qwen2.5 series validate that reverse KL/CE outperforms forward KL in 12 out of 12 settings, demonstrating superior noise robustness.

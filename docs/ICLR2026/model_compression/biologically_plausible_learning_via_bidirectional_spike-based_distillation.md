@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0aaf535319714e26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Biologically Plausible Learning via Bidirectional Spike-Based Distillation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MmWZ2xVJ7z](https://openreview.net/forum?id=MmWZ2xVJ7z)  
 **Code**: https://github.com/alden199/Bidirectional-Spike-Based-Distillation  
 **Area**: Model Compression / Spiking Neural Networks / Brain-inspired Learning  
-**Keywords**: Spiking Neural Networks, Biologically Plausible Learning, Bidirectional Distillation, Local Learning, Contrastive Loss
+**Keywords**: Spiking Neural Networks, Biologically Plausible Learning, Bidirectional Distillation, Local Learning, Contrastive Loss  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/](https://en.papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/)  
 
 ## TL;DR
 This paper proposes BSD (Bidirectional Spike-based Distillation), which trains a feedforward spiking network (stimulus → concept for perception) and a feedback spiking network (concept → stimulus for memory recall) by distilling spike features between them. The entire process uses only discrete binary spikes and unsigned error signals, achieving accuracy comparable to backpropagation across image classification/generation, text prediction, and temporal regression while satisfying five biological plasticity criteria.

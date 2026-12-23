@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8f48892a0db8cd45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/honeybee_data_recipes_for_vision-language_reasoners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/honeybee_data_recipes_for_vision-language_reasoners/) for clean math rendering, diagrams, and cross-venue search.
+
 # HoneyBee: Data Recipes for Vision-Language Reasoners
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: 8f48892a0db8cd45
 **Code**: [facebookresearch/HoneyBee_VLM](https://github.com/facebookresearch/HoneyBee_VLM)  
 **Data**: [facebook/HoneyBee](https://huggingface.co/datasets/facebook/HoneyBee)
 **Area**: Multimodal VLM  
-**Keywords**: VLM reasoning, data curation, chain-of-thought, test-time scaling, data recipes
+**Keywords**: VLM reasoning, data curation, chain-of-thought, test-time scaling, data recipes  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/honeybee_data_recipes_for_vision-language_reasoners/](https://en.papernotes.org/CVPR2026/vlm_reasoning/honeybee_data_recipes_for_vision-language_reasoners/)  
 
 ## TL;DR
 

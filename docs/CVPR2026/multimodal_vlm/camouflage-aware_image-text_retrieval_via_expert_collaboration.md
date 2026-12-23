@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a0840fc771e681b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Camouflage-aware Image-Text Retrieval via Expert Collaboration
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a0840fc771e681b7
 **Code**: https://github.com/jiangyao-scu/CA-ITR  
 **Area**: Multimodal VLM  
 **Keywords**: Camouflaged Scene Understanding, Image-Text Retrieval, Cross-modal Alignment, Confidence-conditioned Graph Attention, Expert Collaboration  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/](https://en.papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/)  
 
 ## TL;DR
 This paper introduces "Image-Text Retrieval" (ITR) to camouflaged scenes for the first time, constructing the CamoIT dataset with 10.5k samples. It proposes CECNet, featuring a dual-branch architecture and Confidence-conditioned Graph Attention (C2GA). By utilizing a Camouflaged Object Detection (COD) expert to "extract" and independently encode camouflaged targets before selectively fusing them back into global representations, CECNet improves retrieval accuracy by approximately 29%, outperforming seven mainstream models in Camouflage-aware ITR (CA-ITR).

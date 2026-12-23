@@ -13,13 +13,17 @@ tags:
 content_hash: d5cc300d80a24a0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_understanding/alignment-gated_cross-view_learning_for_reference-guided_skill_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_understanding/alignment-gated_cross-view_learning_for_reference-guided_skill_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only; not independently verified)  
 **arXiv**: [2612.03213](https://arxiv.org/abs/2612.03213)  
 **Code**: [https://github.com/wd113846-ship-it/FollowThePro](https://github.com/wd113846-ship-it/FollowThePro)  
 **Area**: Video Understanding  
-**Keywords**: action quality assessment, egocentric video, stage alignment, cross-view contrastive learning
+**Keywords**: action quality assessment, egocentric video, stage alignment, cross-view contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2027/video_understanding/alignment-gated_cross-view_learning_for_reference-guided_skill_assessment/](https://en.papernotes.org/AAAI2027/video_understanding/alignment-gated_cross-view_learning_for_reference-guided_skill_assessment/)  
 
 ## TL;DR
 

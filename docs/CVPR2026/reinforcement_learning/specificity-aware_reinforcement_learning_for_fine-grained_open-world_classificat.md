@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60a9cbddd9d98ba3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/specificity-aware_reinforcement_learning_for_fine-grained_open-world_classificat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/specificity-aware_reinforcement_learning_for_fine-grained_open-world_classificat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Specificity-aware Reinforcement Learning for Fine-grained Open-world Classification
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.03197](https://arxiv.org/abs/2603.03197)  
 **Code**: [s-angheben/SpeciaRL](https://github.com/s-angheben/SpeciaRL)  
 **Area**: Reinforcement Learning  
-**Keywords**: Open-world Classification, Fine-grained Recognition, Reinforcement Learning, Large Multimodal Models, GRPO, Specificity-aware Reward
+**Keywords**: Open-world Classification, Fine-grained Recognition, Reinforcement Learning, Large Multimodal Models, GRPO, Specificity-aware Reward  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/specificity-aware_reinforcement_learning_for_fine-grained_open-world_classificat/](https://en.papernotes.org/CVPR2026/reinforcement_learning/specificity-aware_reinforcement_learning_for_fine-grained_open-world_classificat/)  
 
 ## TL;DR
 

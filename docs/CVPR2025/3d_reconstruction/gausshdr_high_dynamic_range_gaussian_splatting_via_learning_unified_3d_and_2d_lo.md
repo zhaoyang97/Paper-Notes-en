@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8821d4a7750fc29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussHDR: High Dynamic Range Gaussian Splatting via Learning Unified 3D and 2D Local Tone Mapping
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10143](https://arxiv.org/abs/2503.10143)  
 **Code**: [https://liujf1226.github.io/GaussHDR](https://liujf1226.github.io/GaussHDR) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: HDR Novel View Synthesis, Gaussian Splatting, Tone Mapping, Uncertainty Learning, Local Tone Mapping
+**Keywords**: HDR Novel View Synthesis, Gaussian Splatting, Tone Mapping, Uncertainty Learning, Local Tone Mapping  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/](https://en.papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/)  
 
 ## TL;DR
 This paper proposes GaussHDR, which improves HDR Gaussian Splatting by unifying 3D and 2D local tone mapping. By designing a residual local tone mapper and an uncertainty-adaptive modulation mechanism, it simultaneously enhances HDR reconstruction stability and LDR fitting quality, significantly outperforming existing methods on both synthetic and real-world scenes.

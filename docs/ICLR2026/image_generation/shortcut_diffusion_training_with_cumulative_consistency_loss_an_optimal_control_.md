@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50c974fed20b71ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shortcut Diffusion Training with Cumulative Consistency Loss: An Optimal Control View
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 50c974fed20b71ba
 **Code**: https://github.com/paribeshregmi/Shortcut-CSL  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Few-step Generation, Shortcut Model, Flow Matching, Cumulative Consistency Loss, Optimal Control  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/](https://en.papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/)  
 
 ## TL;DR
 This paper interprets the few-step generation training of shortcut diffusion as a controlled flow-matching process. It points out that the original self-consistency loss only penalizes the current step error and proposes the Cumulative Self-Consistency Loss, which accumulates future misalignments along the trajectory. This significantly improves image generation quality for one to four steps with almost the same training budget.

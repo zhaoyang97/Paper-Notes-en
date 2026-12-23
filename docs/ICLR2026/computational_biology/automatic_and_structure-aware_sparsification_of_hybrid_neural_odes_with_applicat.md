@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2afb16e938c9c60a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic and Structure-Aware Sparsification of Hybrid Neural ODEs with Application to Glucose Prediction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QBzFrjEF59](https://openreview.net/forum?id=QBzFrjEF59)  
 **Code**: To be confirmed (the paper states it was submitted with supplementary materials)  
 **Area**: Computational Biology / Hybrid Neural ODEs / Model Reduction / Time-Series Prediction  
-**Keywords**: Mechanistic Neural ODEs, Graph Sparsification, L1/L2 Regularization, Glucose Prediction, Model Reduction
+**Keywords**: Mechanistic Neural ODEs, Graph Sparsification, L1/L2 Regularization, Glucose Prediction, Model Reduction  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/](https://en.papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/)  
 
 ## TL;DR
 Addressing the pain points of "excessive latent variables and overfitting on small datasets" when embedding mechanistic models into neural ODEs, this paper proposes a three-step hybrid graph sparsification algorithm, HGS (Merging Strongly Connected Components → Adding Shortcuts → L1/L2 Regularization for edge pruning). It automatically selects subgraphs that are both sparse and maintain mechanistic interpretability, achieving better and more robust predictions with fewer parameters on synthetic data and real-world T1D glucose prediction.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a7e84a73210bbe74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Navigating the Latent Space Dynamics of Neural Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Zunww3FHPU](https://openreview.net/forum?id=Zunww3FHPU)  
 **Code**: Not open-sourced (committed to release after acceptance)  
 **Area**: Learning Theory / Representation Learning Analysis  
-**Keywords**: Latent Space Dynamics, Autoencoders, Attractors, Memorization and Generalization, Out-of-Distribution Detection
+**Keywords**: Latent Space Dynamics, Autoencoders, Attractors, Memorization and Generalization, Out-of-Distribution Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/](https://en.papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/)  
 
 ## TL;DR
 

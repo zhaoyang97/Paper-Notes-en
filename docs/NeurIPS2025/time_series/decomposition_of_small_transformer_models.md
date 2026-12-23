@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05724d08427aab3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/decomposition_of_small_transformer_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/decomposition_of_small_transformer_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomposition of Small Transformer Models
 
 **Conference**: NeurIPS 2025 (Workshop: Mechanistic Interpretability)
 **arXiv**: [2511.08854](https://arxiv.org/abs/2511.08854)  
 **Code**: None (built on the SPD open-source framework)  
 **Area**: Time Series
-**Keywords**: Parameter space decomposition, Stochastic Parameter Decomposition, Induction Head, GPT-2, Causal importance
+**Keywords**: Parameter space decomposition, Stochastic Parameter Decomposition, Induction Head, GPT-2, Causal importance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/decomposition_of_small_transformer_models/](https://en.papernotes.org/NeurIPS2025/time_series/decomposition_of_small_transformer_models/)  
 
 ## TL;DR
 This paper extends Stochastic Parameter Decomposition (SPD) to Transformers by designing a sequence-aware causal importance function and a novel partial reconstruction loss. On a toy induction head task, the method recovers the expected two-step circuit; on GPT-2-small, it localizes rank-1 parameter subspaces corresponding to interpretable concepts such as "golf" and "basketball."

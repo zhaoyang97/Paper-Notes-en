@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65487953c66b1615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/words_of_warmth_trust_and_sociability_norms_for_over_26k_english_words/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/words_of_warmth_trust_and_sociability_norms_for_over_26k_english_words/) for clean math rendering, diagrams, and cross-venue search.
+
 # Words of Warmth: Trust and Sociability Norms for over 26k English Words
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03993](https://arxiv.org/abs/2506.03993)  
 **Code**: [http://saifmohammad.com/warmth.html](http://saifmohammad.com/warmth.html)  
 **Area**: Other  
-**Keywords**: warmth, trust, sociability, lexicon, stereotypes, social cognition
+**Keywords**: warmth, trust, sociability, lexicon, stereotypes, social cognition  
+**Web**: [https://en.papernotes.org/ACL2025/others/words_of_warmth_trust_and_sociability_norms_for_over_26k_english_words/](https://en.papernotes.org/ACL2025/others/words_of_warmth_trust_and_sociability_norms_for_over_26k_english_words/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da7f191f00c3ad5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/mastering_massive_multi-task_reinforcement_learning_via_mixture-of-expert_decisi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/mastering_massive_multi-task_reinforcement_learning_via_mixture-of-expert_decisi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mastering Massive Multi-Task Reinforcement Learning via Mixture-of-Expert Decision Transformer
 
 **Conference**: ICML2025  
 **arXiv**: [2505.24378](https://arxiv.org/abs/2505.24378)  
 **Code**: TBD  
 **Area**: Reinforcement Learning  
-**Keywords**: Multi-Task Reinforcement Learning, Decision Transformer, Mixture-of-Experts, Task Scalability, Parameter Scalability
+**Keywords**: Multi-Task Reinforcement Learning, Decision Transformer, Mixture-of-Experts, Task Scalability, Parameter Scalability  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/mastering_massive_multi-task_reinforcement_learning_via_mixture-of-expert_decisi/](https://en.papernotes.org/ICML2025/reinforcement_learning/mastering_massive_multi-task_reinforcement_learning_via_mixture-of-expert_decisi/)  
 
 ## TL;DR
 

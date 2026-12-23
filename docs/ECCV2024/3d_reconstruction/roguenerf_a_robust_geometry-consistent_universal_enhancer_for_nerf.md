@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25f7b2de470cf21a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoGUENeRF: A Robust Geometry-Consistent Universal Enhancer for NeRF
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11909](https://arxiv.org/abs/2403.11909)  
 **Code**: [https://sib1.github.io/projects/roguenerf/](https://sib1.github.io/projects/roguenerf/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF enhancement, geometry-consistent, 3D alignment, optical flow refinement, universal enhancer
+**Keywords**: NeRF enhancement, geometry-consistent, 3D alignment, optical flow refinement, universal enhancer  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/](https://en.papernotes.org/ECCV2024/3d_reconstruction/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/)  
 
 ## TL;DR
 This paper proposes RoGUENeRF, a post-processing enhancer for NeRF that combines 3D reprojection alignment, non-rigid optical flow refinement, and geometry-aware attention. It significantly improves the rendering quality of various NeRF methods while maintaining view consistency, demonstrating robustness to camera calibration errors.

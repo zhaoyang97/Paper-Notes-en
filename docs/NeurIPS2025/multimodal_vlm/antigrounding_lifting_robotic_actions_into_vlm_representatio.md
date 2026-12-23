@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f8f085e1b3e3b5bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/antigrounding_lifting_robotic_actions_into_vlm_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/antigrounding_lifting_robotic_actions_into_vlm_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # AntiGrounding: Lifting Robotic Actions into VLM Representation Space for Decision Making
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.12374](https://arxiv.org/abs/2506.12374)  
 **Code**: None  
 **Area**: Multimodal VLM / Robotic Manipulation
-**Keywords**: VLM, Anti-Grounding, Robotic Manipulation, MPC, Structured VQA, Real2Sim2Real
+**Keywords**: VLM, Anti-Grounding, Robotic Manipulation, MPC, Structured VQA, Real2Sim2Real  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/antigrounding_lifting_robotic_actions_into_vlm_representatio/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/antigrounding_lifting_robotic_actions_into_vlm_representatio/)  
 
 ## TL;DR
 

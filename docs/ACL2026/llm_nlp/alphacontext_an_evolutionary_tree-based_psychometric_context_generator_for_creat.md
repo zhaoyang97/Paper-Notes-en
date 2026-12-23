@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f31864d9504b3c7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/alphacontext_an_evolutionary_tree-based_psychometric_context_generator_for_creat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/alphacontext_an_evolutionary_tree-based_psychometric_context_generator_for_creat/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlphaContext: An Evolutionary Tree-based Psychometric Context Generator for Creativity Assessment
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18398](https://arxiv.org/abs/2604.18398)  
 **Code**: [https://github.com/yxwang19/AlphaContext](https://github.com/yxwang19/AlphaContext)  
 **Area**: LLM/NLP  
-**Keywords**: Creativity assessment, psychometrics, evolutionary algorithms, MCTS text generation, MAP-Elites
+**Keywords**: Creativity assessment, psychometrics, evolutionary algorithms, MCTS text generation, MAP-Elites  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/alphacontext_an_evolutionary_tree-based_psychometric_context_generator_for_creat/](https://en.papernotes.org/ACL2026/llm_nlp/alphacontext_an_evolutionary_tree-based_psychometric_context_generator_for_creat/)  
 
 ## TL;DR
 AlphaContext is proposed as an evolutionary tree-based psychometric context generator. Through four modules—HyperTree outline planning, MCTS sentence-by-sentence generation, MAP-Elites diversity optimization, and assessment-guided iterative refinement—it automatically generates high-quality long-text contexts for creativity assessment, outperforming baseline methods by an average of 8% across seven evaluation dimensions.

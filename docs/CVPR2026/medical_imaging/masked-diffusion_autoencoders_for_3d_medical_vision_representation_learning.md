@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4b9df5eb2ba2272
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked-Diffusion Autoencoders for 3D Medical Vision Representation Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_Masked-Diffusion_Autoencoders_for_3D_Medical_Vision_Representation_Learning_CVPR_2026_paper.html)  
 **Code**: Project Page https://jiachentu.github.io/MDAE/ (Subject to original text)  
 **Area**: Medical Imaging / Self-Supervised Representation Learning  
-**Keywords**: 3D Medical Imaging, Self-Supervised Learning, Masked Autoencoding, Diffusion Denoising, Representation Learning
+**Keywords**: 3D Medical Imaging, Self-Supervised Learning, Masked Autoencoding, Diffusion Denoising, Representation Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/](https://en.papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/)  
 
 ## TL;DR
 MDAE applies dual corruptions—spatial masking and diffusion noise—simultaneously to 3D brain MRI volumes. This allows a time-conditioned network to concurrently learn to reconstruct masked regions (capturing holistic anatomical structures) and denoise visible regions (capturing fine-grained tissue textures). It achieves an average AUROC of 73.6% in-domain and 78.6% cross-modality across 16 clinical benchmarks for self-supervised pre-training.

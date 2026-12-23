@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: db7d6b29bf8e4a3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/from_sketch_to_fresco_efficient_diffusion_transformer_with_progressive_resolutio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/from_sketch_to_fresco_efficient_diffusion_transformer_with_progressive_resolutio/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Sketch to Fresco: Efficient Diffusion Transformer with Progressive Resolution
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: db7d6b29bf8e4a3c
 **Code**: https://github.com/DarrenZheng303/Fresco  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Dynamic Resolution Sampling, Diffusion Acceleration, Unified Noise Field, Progressive Upsampling, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/from_sketch_to_fresco_efficient_diffusion_transformer_with_progressive_resolutio/](https://en.papernotes.org/CVPR2026/image_generation/from_sketch_to_fresco_efficient_diffusion_transformer_with_progressive_resolutio/)  
 
 ## TL;DR
 Fresco replaces the fragmented stage-by-stage re-noising in traditional dynamic resolution sampling with a "coordinate-bound unified noise field" + "token variance-adaptive progressive upsampling." This ensures that low-resolution sketches and high-resolution refinements converge toward the same target. It is training-free and accelerates FLUX by 10× and HunyuanVideo by 5×. It is orthogonal to distillation/feature caching, reaching up to 22× speedup when combined.

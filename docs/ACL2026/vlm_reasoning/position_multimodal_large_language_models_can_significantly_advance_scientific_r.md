@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25bd1372cf30612d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/position_multimodal_large_language_models_can_significantly_advance_scientific_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/position_multimodal_large_language_models_can_significantly_advance_scientific_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Multimodal Large Language Models Can Significantly Advance Scientific Reasoning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2502.02871](https://arxiv.org/abs/2502.02871)  
 **Code**: None  
 **Area**: Multimodal VLM / Scientific Reasoning  
-**Keywords**: Multimodal Large Language Models, Scientific Reasoning, Research Roadmap, STEM, AGI
+**Keywords**: Multimodal Large Language Models, Scientific Reasoning, Research Roadmap, STEM, AGI  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/position_multimodal_large_language_models_can_significantly_advance_scientific_r/](https://en.papernotes.org/ACL2026/vlm_reasoning/position_multimodal_large_language_models_can_significantly_advance_scientific_r/)  
 
 ## TL;DR
 

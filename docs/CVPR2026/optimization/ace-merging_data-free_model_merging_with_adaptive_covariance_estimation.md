@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9a4f0bdb094780e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/ace-merging_data-free_model_merging_with_adaptive_covariance_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/ace-merging_data-free_model_merging_with_adaptive_covariance_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACE-Merging: Data-Free Model Merging with Adaptive Covariance Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02945](https://arxiv.org/abs/2603.02945)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Model merging, data-free, covariance estimation, spectral refinement, closed-form solution
+**Keywords**: Model merging, data-free, covariance estimation, spectral refinement, closed-form solution  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/ace-merging_data-free_model_merging_with_adaptive_covariance_estimation/](https://en.papernotes.org/CVPR2026/optimization/ace-merging_data-free_model_merging_with_adaptive_covariance_estimation/)  
 
 ## TL;DR
 This paper theoretically proves that fine-tuned parameter differences contain input covariance information. Accordingly, it proposes ACE-Merging, which achieves data-free closed-form model merging through a three-step process: adaptive covariance estimation, collective structure priors, and spectral refinement. It achieves an average improvement of 4% on GPT-2 and 5% on RoBERTa-Base compared to previous methods.

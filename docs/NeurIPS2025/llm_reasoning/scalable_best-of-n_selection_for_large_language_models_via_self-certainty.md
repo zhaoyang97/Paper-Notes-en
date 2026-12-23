@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3532307de1353131
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Best-of-N Selection for Large Language Models via Self-Certainty
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.18581](https://arxiv.org/abs/2502.18581)  
 **Code**: [GitHub](https://github.com/backprop07/Self-Certainty)  
 **Area**: LLM Inference & Selection Strategies
-**Keywords**: Best-of-N, self-certainty, distributional quantification, reward-model-free, inference scaling
+**Keywords**: Best-of-N, self-certainty, distributional quantification, reward-model-free, inference scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/)  
 
 ## TL;DR
 This paper proposes Self-Certainty, a metric that quantifies model confidence via the token probability distribution of LLM outputs, enabling scalable Best-of-N selection without any auxiliary reward model. The approach achieves performance comparable to or exceeding reward-model-based methods.

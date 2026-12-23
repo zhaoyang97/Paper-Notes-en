@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8f649f7673167489
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Sorting Algorithms to Scalable Kernels: Bayesian Optimization in High-Dimensional Permutation Spaces
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8f649f7673167489
 **Code**: [https://github.com/XieZikai/MergeBO](https://github.com/XieZikai/MergeBO)  
 **Area**: Bayesian Optimization / Permutation Space Optimization / Gaussian Process Kernel Design  
 **Keywords**: Bayesian Optimization, Permutation Space, Mallows Kernel, Merge Sort, Gaussian Process, High-Dimensional  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/](https://en.papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/)  
 
 ## TL;DR
 The paper reinterprets "comparison-based sorting algorithms" as feature generators for permutations. This perspective unifies the SOTA Mallows kernel as a special case of enumeration sort and derives the **Merge Kernel** with a length of only $\Theta(n\log n)$ using merge sort. It significantly outperforms Mallows kernels in high-dimensional permutation Bayesian Optimization due to its orders of magnitude smaller feature dimensionality.

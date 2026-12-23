@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b05778542ade1fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPC: Training-Free Text-to-SQL Candidate Selection via Dual-Paradigm Consistency
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15163](https://arxiv.org/abs/2604.15163)  
 **Code**: [GitHub](https://github.com/HKUSTDial/DPC)  
 **Area**: LLM Reasoning  
-**Keywords**: SQL Selection, Dual-Paradigm Consistency, Minimum Discriminating Database, Training-Free, Adversarial Environment Synthesis
+**Keywords**: SQL Selection, Dual-Paradigm Consistency, Minimum Discriminating Database, Training-Free, Adversarial Environment Synthesis  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/](https://en.papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/)  
 
 ## TL;DR
 DPC transforms Text-to-SQL candidate selection from "guessing on hidden data" to "deterministic verification on visible data": it constructs a Minimum Discriminating Database (MDD) to force conflicting SQLs to produce different results, and then uses a Python/Pandas solution as a reference anchor to select the correct candidate through cross-paradigm consistency, outperforming Self-Consistency by up to 2.2% on BIRD and Spider.

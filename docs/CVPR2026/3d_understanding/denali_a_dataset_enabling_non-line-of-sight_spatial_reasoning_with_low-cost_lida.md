@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 192756581e2dfcb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/) for clean math rendering, diagrams, and cross-venue search.
+
 # DENALI: A Dataset Enabling Non-Line-of-Sight Spatial Reasoning with Low-Cost LiDARs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Behari_DENALI_A_Dataset_Enabling_Non-Line-of-Sight_Spatial_Reasoning_with_Low-Cost_LiDARs_CVPR_2026_paper.html)  
 **Code**: Not explicitly open-sourced yet (Project page https://nikhilbehari.github.io/denali )  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Non-line-of-sight perception, low-cost LiDAR, transient imaging, three-bounce reflection, digital twin
+**Keywords**: Non-line-of-sight perception, low-cost LiDAR, transient imaging, three-bounce reflection, digital twin  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/](https://en.papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/)  
 
 ## TL;DR
 DENALI is the first large-scale real-world "spatiotemporal histogram" dataset captured using a consumer-grade flash LiDAR costing approximately \$10 (ams TMF8828). It features 72,000 hidden object scenes, each paired with a physically rendered digital twin. The dataset demonstrates that multi-bounce photon signals discarded by consumer LiDARs are sufficient to support data-driven non-line-of-sight (NLOS) object localization, shape classification, and size estimation (achieving a localization RMSE of 0.046m and a size estimation accuracy of 0.95).

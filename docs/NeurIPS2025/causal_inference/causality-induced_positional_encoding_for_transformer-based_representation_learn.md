@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb72fbdf9b2b571e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causality-Induced Positional Encoding for Transformer-Based Representation Learning of Non-Sequential Features
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16629](https://arxiv.org/abs/2509.16629)  
 **Code**: [https://github.com/Catchxu/CAPE](https://github.com/Catchxu/CAPE)  
 **Area**: Causal Inference / Transformer
-**Keywords**: positional encoding, causal structure learning, hyperbolic embedding, rotary position encoding, multi-omics
+**Keywords**: positional encoding, causal structure learning, hyperbolic embedding, rotary position encoding, multi-omics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/](https://en.papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/)  
 
 ## TL;DR
 CAPE learns the causal DAG structure among features from tabular data, embeds it into hyperbolic space to generate causality-aware rotary positional encodings (RoPE), enabling Transformers to process non-sequential yet causally structured feature data, with significant performance gains on downstream multi-omics tasks.

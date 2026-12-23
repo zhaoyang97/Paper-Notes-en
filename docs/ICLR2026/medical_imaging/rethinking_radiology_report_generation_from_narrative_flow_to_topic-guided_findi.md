@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a346aa5c7fc0fc22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Radiology Report Generation: From Narrative Flow to Topic-Guided Findings
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nV3SAjFlyv](https://openreview.net/forum?id=nV3SAjFlyv)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: Radiology Report Generation, Visual Grounding, Topic Decomposition, Anatomical Segmentation, Hallucination Suppression
+**Keywords**: Radiology Report Generation, Visual Grounding, Topic Decomposition, Anatomical Segmentation, Hallucination Suppression  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/](https://en.papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/)  
 
 ## TL;DR
 This paper points out that the "narrative flow imitation" paradigm in report generation causes VLMs to over-rely on language priors and weakens visual grounding. The authors propose LLaVA-TA: decomposing the report into independent topics organized by anatomical regions, where each topic generates a single finding sentence based on the full image and a corresponding anatomical mask. This approach significantly improves RadGraph F1 (report-level 29.4→34.3, topic-level up to 44.0) and CheXpert F1 on MIMIC-CXR.

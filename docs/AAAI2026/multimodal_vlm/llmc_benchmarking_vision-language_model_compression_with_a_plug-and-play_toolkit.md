@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c3d10a43a28a0b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMC+: Benchmarking Vision-Language Model Compression with a Plug-and-play Toolkit
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.09981](https://arxiv.org/abs/2508.09981)  
 **Code**: [GitHub](https://github.com/ModelTC/LightCompress)  
 **Area**: Multimodal VLM / Model Compression
-**Keywords**: Vision-language models, model compression, token pruning, quantization, benchmarking
+**Keywords**: Vision-language models, model compression, token pruning, quantization, benchmarking  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/](https://en.papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6a949a0d102dbed5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/efficient_image_pre-training_with_siamese_cropped_masked_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/efficient_image_pre-training_with_siamese_cropped_masked_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Image Pre-Training with Siamese Cropped Masked Autoencoders
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.17823](https://arxiv.org/abs/2403.17823)  
 **Code**: [https://github.com/alexandre-eymael/CropMAE](https://github.com/alexandre-eymael/CropMAE)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Self-Supervised Learning, Masked Autoencoders, Siamese Networks, Video Segmentation, Label Propagation
+**Keywords**: Self-Supervised Learning, Masked Autoencoders, Siamese Networks, Video Segmentation, Label Propagation  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/efficient_image_pre-training_with_siamese_cropped_masked_autoencoders/](https://en.papernotes.org/ECCV2024/self_supervised/efficient_image_pre-training_with_siamese_cropped_masked_autoencoders/)  
 
 ## TL;DR
 

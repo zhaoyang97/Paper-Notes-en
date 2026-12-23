@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 35667a36a15994ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAP Estimation with Denoisers: Convergence Rates and Guarantees
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.15397](https://arxiv.org/abs/2507.15397)  
 **Code**: To be confirmed  
 **Area**: Image Restoration
-**Keywords**: MAP estimation, proximal operator, denoiser, convergence rates, inverse problems, plug-and-play
+**Keywords**: MAP estimation, proximal operator, denoiser, convergence rates, inverse problems, plug-and-play  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/](https://en.papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/)  
 
 ## TL;DR
 This paper proves that a simple iterative averaging algorithm based on MMSE denoisers—closely related to practical methods such as Cold Diffusion—provably converges to the proximal operator of the negative log-prior under log-concave prior assumptions, achieving a convergence rate of $\tilde{O}(1/k)$. The work provides rigorous theoretical foundations for a class of denoising methods that have demonstrated empirical success but lacked theoretical guarantees, and embeds the approach within a proximal gradient descent framework for MAP estimation.

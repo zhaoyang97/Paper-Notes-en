@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 733abd36664c371b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/blind_noisy_image_deblurring_using_residual_guidance_strateg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/blind_noisy_image_deblurring_using_residual_guidance_strateg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blind Noisy Image Deblurring Using Residual Guidance Strategy
 
 **Conference**: ICCV 2025
@@ -23,7 +26,8 @@ content_hash: 733abd36664c371b
 **Authors**: Heyan Liu, Jianing Sun, Jun Liu (Corresponding), Xi-Le Zhao, Tingting Wu, Tieyong Zeng
 **Affiliations**: Northeast Normal University, University of Electronic Science and Technology of China, Nanjing University of Posts and Telecommunications, BNU-HKBU United International College
 **Area**: Image Restoration
-**Keywords**: Blind Deblurring, Noise Robustness, Residual Guidance, Image Pyramid, Blur Kernel Estimation
+**Keywords**: Blind Deblurring, Noise Robustness, Residual Guidance, Image Pyramid, Blur Kernel Estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/blind_noisy_image_deblurring_using_residual_guidance_strateg/](https://en.papernotes.org/ICCV2025/image_restoration/blind_noisy_image_deblurring_using_residual_guidance_strateg/)  
 
 ## TL;DR
 

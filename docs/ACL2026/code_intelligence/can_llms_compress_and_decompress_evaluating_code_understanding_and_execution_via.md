@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89ab55bfac6752ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Compress (and Decompress)? Evaluating Code Understanding and Execution via Invertibility
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.13398](https://arxiv.org/abs/2601.13398)  
 **Code**: https://github.com/Nickil21/round-trip-code-compression  
 **Area**: Code Intelligence  
-**Keywords**: Code reasoning, bidirectional execution, compression algorithms, self-consistency, evaluation
+**Keywords**: Code reasoning, bidirectional execution, compression algorithms, self-consistency, evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/](https://en.papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/)  
 
 ## TL;DR
 This paper proposes RoundTripCodeEval (RTCE): a code reasoning benchmark using 4 lossless compression algorithms (LZW/AE/RLE/Huffman) to construct 250 inputs × 4 subtasks = 1000 strict round-trip (encode→decode must restore bit-exact data) tasks. Results show that even QwQ-32B achieves 0% EM on Huffman encoding, a failure that cannot be addressed by SFT or self-reflection.

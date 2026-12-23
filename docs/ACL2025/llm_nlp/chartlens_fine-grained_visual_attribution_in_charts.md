@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c62478e80334ba7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/chartlens_fine-grained_visual_attribution_in_charts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/chartlens_fine-grained_visual_attribution_in_charts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartLens: Fine-Grained Visual Attribution in Charts
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19360](https://arxiv.org/abs/2505.19360)  
 **Code**: Yes  
 **Area**: Others  
-**Keywords**: Chart Attribution, Visual Grounding, Multimodal LLM, Hallucination Detection, Set-of-Marks
+**Keywords**: Chart Attribution, Visual Grounding, Multimodal LLM, Hallucination Detection, Set-of-Marks  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/chartlens_fine-grained_visual_attribution_in_charts/](https://en.papernotes.org/ACL2025/llm_nlp/chartlens_fine-grained_visual_attribution_in_charts/)  
 
 ## TL;DR
 

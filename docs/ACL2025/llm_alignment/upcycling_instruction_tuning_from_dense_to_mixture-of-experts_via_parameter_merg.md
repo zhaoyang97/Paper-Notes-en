@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e42301cf669c9b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Upcycling Instruction Tuning from Dense to Mixture-of-Experts via Parameter Merging
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.01610](https://arxiv.org/abs/2410.01610)  
 **Code**: None  
 **Area**: RLHF Alignment  
-**Keywords**: Mixture-of-Experts, Upcycling, Parameter Merging, Expert Diversity, Router Initialization
+**Keywords**: Mixture-of-Experts, Upcycling, Parameter Merging, Expert Diversity, Router Initialization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/](https://en.papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/)  
 
 ## TL;DR
 This paper proposes UpIT (Upcycling Instruction Tuning), which leverages intermediate checkpoints from the instruction tuning process of a dense model as specialized experts, and achieves data-efficient and flexible dense-to-MoE upcycling through genetic algorithm-based expert expansion and router pre-optimization.

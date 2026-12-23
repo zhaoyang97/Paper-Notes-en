@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 171d7ff334c22a21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/rethinking_reasoning-intensive_retrieval_evaluating_and_advancing_retrievers_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/rethinking_reasoning-intensive_retrieval_evaluating_and_advancing_retrievers_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Reasoning-Intensive Retrieval: Evaluating and Advancing Retrievers in Agentic Search Systems
 
 **Conference**: ACL2026  
 **arXiv**: [2605.04018](https://arxiv.org/abs/2605.04018)  
 **Code**: No public code  
 **Area**: LLM Agent / Information Retrieval / Agentic Search  
-**Keywords**: reasoning-intensive retrieval, agentic search, BRIGHT-PRO, RTriever, evidence coverage
+**Keywords**: reasoning-intensive retrieval, agentic search, BRIGHT-PRO, RTriever, evidence coverage  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/rethinking_reasoning-intensive_retrieval_evaluating_and_advancing_retrievers_in_/](https://en.papernotes.org/ACL2026/llm_agent/rethinking_reasoning-intensive_retrieval_evaluating_and_advancing_retrievers_in_/)  
 
 ## TL;DR
 The paper proposes BRIGHT-PRO, which re-evaluates reasoning-intensive retrievers using multi-aspect evidence annotation and agentic search protocols. It also introduces RTriever-Synth to train RTriever-4B, demonstrating that retrievers should optimize for "evidence portfolio coverage" rather than single-passage relevance.

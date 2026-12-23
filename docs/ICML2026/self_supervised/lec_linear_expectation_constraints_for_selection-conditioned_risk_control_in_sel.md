@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 116e2fa49154ea2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEC: Linear Expectation Constraints for Selection-Conditioned Risk Control in Selective Prediction and Routing Systems
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.01556](https://arxiv.org/abs/2512.01556)  
 **Code**: The caption of Figure 1 notes "Code is available here" (open-source link not provided in the main text)  
 **Area**: AI Safety / Selective Prediction / Uncertainty Quantification  
-**Keywords**: Selective prediction, Risk control, Conformal prediction, Model routing, Uncertainty quantification
+**Keywords**: Selective prediction, Risk control, Conformal prediction, Model routing, Uncertainty quantification  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/](https://en.papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/)  
 
 ## TL;DR
 Addressing the long-standing issue in LLM selective prediction where "UCB risk bounds are too conservative and offer few usable thresholds," the authors rewrite the objective "post-selection error rate $\le \alpha$" as a **linear expectation constraint** involving indicator functions for selection and error. This leads to a finite-sample sufficient condition (Eq. 5) that depends only on the calibration set. This approach maintains strict finite-sample guarantees while being significantly tighter than UCB. The framework naturally extends to two-model routing systems for joint threshold calibration, achieving consistent power gains across CommonsenseQA, TriviaQA, ScienceQA, and MM-Vet v2, and accepting 9.5% more samples than Clopper-Pearson UCB on TriviaQA.

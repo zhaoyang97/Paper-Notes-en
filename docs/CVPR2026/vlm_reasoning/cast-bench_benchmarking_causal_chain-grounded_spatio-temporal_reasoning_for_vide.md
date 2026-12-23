@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d864b38701d77b70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaST-Bench: Benchmarking Causal Chain-Grounded Spatio-Temporal Reasoning for Video Question Answering
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.23216](https://arxiv.org/abs/2605.23216)  
 **Code**: None  
 **Area**: Video Understanding / Multimodal VLM / Video QA / Causal Reasoning / Benchmark  
-**Keywords**: Causal Chain, Spatio-Temporal Grounding, Video Question Answering, VLM Evaluation, Faithfulness
+**Keywords**: Causal Chain, Spatio-Temporal Grounding, Video Question Answering, VLM Evaluation, Faithfulness  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/](https://en.papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/)  
 
 ## TL;DR
 CaST-Bench introduces a new task—"Causal Chain-Grounded Spatio-Temporal Video Question Answering"—where models must not only provide correct answers but also ground them in a causal evidence chain consisting of time segments and bounding boxes. Through a human-machine collaborative pipeline, a high-quality dataset of 1,015 videos and 2,066 questions was constructed. Evaluation metrics were designed to assess both answer accuracy and evidence grounding. Testing on 15 mainstream VLMs showed performance significantly lower than humans (best 50.34% vs. human 91.89%).

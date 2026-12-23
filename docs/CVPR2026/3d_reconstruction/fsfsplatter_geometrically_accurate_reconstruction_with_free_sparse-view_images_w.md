@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4768003a4771fba8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSFSplatter: Geometrically Accurate Reconstruction with Free Sparse-view Images within 2 minutes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FSFSplatter_Geometrically_Accurate_Reconstruction_with_Free_Sparse-view_Images_within_2_CVPR_2026_paper.html)  
 **Code**: https://github.com/Zhaoyibinn/FSFSplatter  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view reconstruction, 3D Gaussian Splatting, Surface reconstruction, Pose-free reconstruction, Feed-forward initialization
+**Keywords**: Sparse-view reconstruction, 3D Gaussian Splatting, Surface reconstruction, Pose-free reconstruction, Feed-forward initialization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/](https://en.papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/)  
 
 ## TL;DR
 FSFSplatter utilizes a large multi-view Transformer to convert 3 uncalibrated sparse images into a dense, geometrically consistent 2D Gaussian scene via a single feed-forward pass while simultaneously estimating camera parameters. This is followed by contribution-based pruning to remove floaters and geometry-enhanced optimization supervised by depth and multi-view features, resulting in accurate, renderable surfaces within 2 minutes. Surface error is reduced by at least 28% and NVS error by at least 46% on DTU/Replica/BlendedMVS.

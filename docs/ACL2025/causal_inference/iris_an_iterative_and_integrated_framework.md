@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5fe49cb447c60862
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/causal_inference/iris_an_iterative_and_integrated_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/causal_inference/iris_an_iterative_and_integrated_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # IRIS: An Iterative and Integrated Framework for Verifiable Causal Discovery
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: 5fe49cb447c60862
 **Code**: [https://github.com/WilliamsToTo/iris](https://github.com/WilliamsToTo/iris)  
 **Institution**: Monash University, Microsoft Research India  
 **Area**: Causal Inference  
-**Keywords**: causal discovery, LLM, hybrid method, missing variable proposal, iterative framework, value extraction
+**Keywords**: causal discovery, LLM, hybrid method, missing variable proposal, iterative framework, value extraction  
+**Web**: [https://en.papernotes.org/ACL2025/causal_inference/iris_an_iterative_and_integrated_framework/](https://en.papernotes.org/ACL2025/causal_inference/iris_an_iterative_and_integrated_framework/)  
 
 ## TL;DR
 

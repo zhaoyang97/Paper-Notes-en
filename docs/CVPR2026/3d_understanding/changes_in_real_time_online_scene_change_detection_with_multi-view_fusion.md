@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb984af0097ae0bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/changes_in_real_time_online_scene_change_detection_with_multi-view_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/changes_in_real_time_online_scene_change_detection_with_multi-view_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Changes in Real Time: Online Scene Change Detection with Multi-View Fusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.12370](https://arxiv.org/abs/2511.12370)  
 **Code**: [https://chumsy0725.github.io/O-SCD/](https://chumsy0725.github.io/O-SCD/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Scene Change Detection, 3D Gaussian Splatting, Online Inference, Self-supervised Fusion, Scene Update
+**Keywords**: Scene Change Detection, 3D Gaussian Splatting, Online Inference, Self-supervised Fusion, Scene Update  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/changes_in_real_time_online_scene_change_detection_with_multi-view_fusion/](https://en.papernotes.org/CVPR2026/3d_understanding/changes_in_real_time_online_scene_change_detection_with_multi-view_fusion/)  
 
 ## TL;DR
 

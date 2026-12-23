@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 91a97757e12d89c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/do_llms_forget_what_they_should_evaluating_in-context_forgetting_in_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/do_llms_forget_what_they_should_evaluating_in-context_forgetting_in_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do LLMs Forget What They Should? Evaluating In-Context Forgetting in Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 91a97757e12d89c4
 **Code**: [https://github.com/qianyuli123/ICF-Bench](https://github.com/qianyuli123/ICF-Bench)  
 **Area**: LLM Safety / Evaluation Benchmark  
 **Keywords**: In-Context Forgetting, Selective Forgetting, Privacy Protection, Multi-turn Dialogue Evaluation, ICF-Bench  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/do_llms_forget_what_they_should_evaluating_in-context_forgetting_in_large_langua/](https://en.papernotes.org/ICLR2026/llm_safety/do_llms_forget_what_they_should_evaluating_in-context_forgetting_in_large_langua/)  
 
 ## TL;DR
 This paper introduces ICF-Bench—the first benchmark to systematically evaluate the "in-context selective forgetting" capabilities of LLMs. Using paired NoForget/Forget tasks and the SFRR metric, it reveals a counter-intuitive fact: models can remember but fail to forget, and stronger memory capability does not necessarily imply stronger forgetting capability.

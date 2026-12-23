@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4880e17f7dc79f2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/customizing_the_inductive_biases_of_softmax_attention_using_structured_matrices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/customizing_the_inductive_biases_of_softmax_attention_using_structured_matrices/) for clean math rendering, diagrams, and cross-venue search.
+
 # Customizing the Inductive Biases of Softmax Attention using Structured Matrices
 
 **Conference**: ICML 2025  
 **arXiv**: [2509.07963](https://arxiv.org/abs/2509.07963)  
 **Code**: [YilunKuang/structured-attention](https://github.com/YilunKuang/structured-attention)  
 **Area**: Time Series Analysis  
-**Keywords**: Structured matrices, Attention mechanism, Inductive bias, Multi-level low-rank matrices, Time series forecasting
+**Keywords**: Structured matrices, Attention mechanism, Inductive bias, Multi-level low-rank matrices, Time series forecasting  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/customizing_the_inductive_biases_of_softmax_attention_using_structured_matrices/](https://en.papernotes.org/ICML2025/time_series/customizing_the_inductive_biases_of_softmax_attention_using_structured_matrices/)  
 
 ## TL;DR
 

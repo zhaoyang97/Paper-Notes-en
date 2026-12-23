@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 599e10a75a124348
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/blm-guard_explainable_multimodal_ad_moderation_with_chain-of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/blm-guard_explainable_multimodal_ad_moderation_with_chain-of/) for clean math rendering, diagrams, and cross-venue search.
+
 # BLM-Guard: Explainable Multimodal Ad Moderation with Chain-of-Thought and Policy-Aligned Rewards
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.18193](https://arxiv.org/abs/2602.18193)  
 **Code**: None  
 **Area**: LLM Reasoning
-**Keywords**: Ad moderation, multimodal CoT reasoning, policy-aligned RL, GRPO, cross-modal inconsistency detection
+**Keywords**: Ad moderation, multimodal CoT reasoning, policy-aligned RL, GRPO, cross-modal inconsistency detection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/blm-guard_explainable_multimodal_ad_moderation_with_chain-of/](https://en.papernotes.org/AAAI2026/llm_reasoning/blm-guard_explainable_multimodal_ad_moderation_with_chain-of/)  
 
 ## TL;DR
 This paper proposes BLM-Guard, an explainable multimodal moderation framework for short-video commercial advertisements. It first establishes structured reasoning capability via rule-driven ICoT data synthesis and SFT cold-start, then applies Self-Adaptive GRPO reinforcement learning (combining rule correctness rewards and a self-adaptive consistency reward SCA-R) to optimize policy alignment, achieving 91.4% strict accuracy and 0.845 reasoning consistency score on a real-world ad benchmark.

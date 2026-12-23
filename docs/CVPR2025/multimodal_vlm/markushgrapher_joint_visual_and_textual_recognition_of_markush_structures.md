@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15ab7c710fa58518
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/) for clean math rendering, diagrams, and cross-venue search.
+
 # MarkushGrapher: Joint Visual and Textual Recognition of Markush Structures
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16096](https://arxiv.org/abs/2503.16096)  
 **Code**: Yes (to be released)  
 **Area**: Multimodal VLM / Document Understanding  
-**Keywords**: Markush structures, chemical structure recognition, multimodal encoding, synthetic data, document analysis
+**Keywords**: Markush structures, chemical structure recognition, multimodal encoding, synthetic data, document analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/](https://en.papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/)  
 
 ## TL;DR
 This paper proposes MarkushGrapher, a multimodal approach that recognizes Markush structures (chemical structure templates) in patent documents by jointly encoding text, image, and layout information. It also constructs M2S, the first real-world annotated benchmark for Markush structures, outperforming SOTA chemical-specific and general vision-language models under most evaluation settings.

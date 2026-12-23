@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4d4076275006dc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing What Matters: Empowering CLIP with Patch Generation-to-Selection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17080](https://arxiv.org/abs/2503.17080)  
 **Code**: [GitHub](https://github.com/NUST-Machine-Intelligence-Laboratory/CLIP-PGS)  
 **Area**: LLM Evaluation  
-**Keywords**: CLIP training efficiency, patch masking strategy, edge detection, optimal transport regularization, semantic preservation
+**Keywords**: CLIP training efficiency, patch masking strategy, edge detection, optimal transport regularization, semantic preservation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/](https://en.papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/)  
 
 ## TL;DR
 

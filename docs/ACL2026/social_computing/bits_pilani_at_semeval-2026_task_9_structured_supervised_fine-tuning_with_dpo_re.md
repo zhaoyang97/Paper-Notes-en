@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e79777b256e9e56e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # BITS Pilani at SemEval-2026 Task 9: Structured Supervised Fine-Tuning with DPO Refinement for Polarization Detection
 
 **Conference**: ACL 2026 (SemEval workshop)  
 **arXiv**: [2604.11121](https://arxiv.org/abs/2604.11121)  
 **Code**: https://github.com/atharva7-g/POLAR-SemEval-Submission  
 **Area**: Multilingual NLP / SemEval shared task / Polarization Detection  
-**Keywords**: Polarization detection, structured SFT, DPO, SemEval-2026, Qwen2.5 / Mistral-Nemo
+**Keywords**: Polarization detection, structured SFT, DPO, SemEval-2026, Qwen2.5 / Mistral-Nemo  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/](https://en.papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/)  
 
 ## TL;DR
 This paper proposes a two-stage pipeline consisting of "structured slot-filling SFT + DPO preference optimization" for the SemEval-2026 POLAR polarization detection task (English subset). The Qwen2.5-7B system submitted during the competition achieved a Macro-F1 of 0.7664. Post-competition, replacing the base model with Mistral-Nemo-12B and using preference pairs filtered by an LLM-judge improved the Macro-F1 to 0.8162, surpassing the organiser baseline (0.7802).

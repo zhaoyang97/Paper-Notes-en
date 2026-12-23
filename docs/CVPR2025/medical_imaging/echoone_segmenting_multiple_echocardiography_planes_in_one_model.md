@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b42ee26180b8da09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/echoone_segmenting_multiple_echocardiography_planes_in_one_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/echoone_segmenting_multiple_echocardiography_planes_in_one_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoONE: Segmenting Multiple Echocardiography Planes in One Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02993](https://arxiv.org/abs/2412.02993)  
 **Code**: [https://github.com/a2502503/EchoONE](https://github.com/a2502503/EchoONE)  
 **Area**: Medical Imaging  
-**Keywords**: Echocardiography segmentation, Multi-plane segmentation, SAM adaptation, Prior Composable Mask, Unified model
+**Keywords**: Echocardiography segmentation, Multi-plane segmentation, SAM adaptation, Prior Composable Mask, Unified model  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/echoone_segmenting_multiple_echocardiography_planes_in_one_model/](https://en.papernotes.org/CVPR2025/medical_imaging/echoone_segmenting_multiple_echocardiography_planes_in_one_model/)  
 
 ## TL;DR
 

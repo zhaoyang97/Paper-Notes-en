@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 494a5ed3409cba3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safeguarding Multimodal Knowledge Copyright in the RAG-as-a-Service Environment
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eWBu4tY9ta](https://openreview.net/forum?id=eWBu4tY9ta)  
 **Code**: https://github.com/tychenn/AQUA  
 **Area**: LLM Security  
-**Keywords**: Multimodal RAG, Data Copyright, Image Watermarking, RAG-as-a-Service, Black-box Auditing
+**Keywords**: Multimodal RAG, Data Copyright, Image Watermarking, RAG-as-a-Service, Black-box Auditing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/](https://en.papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/)  
 
 ## TL;DR
 AQUA targets multimodal image knowledge bases unauthorizedly integrated by platforms in RAG-as-a-Service environments. It designs two types of semantic watermark images that are retrievable and manifest in textual responses without significantly disrupting normal services. Using a small number of probe queries, it statistically determines whether a black-box multimodal RAG utilizes the copyright owner's data.

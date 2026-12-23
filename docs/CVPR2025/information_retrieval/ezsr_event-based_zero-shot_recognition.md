@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 290aa5c01901af1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # EZSR: Event-based Zero-Shot Recognition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.21616](https://arxiv.org/abs/2407.21616)  
 **Code**: [https://yan98.github.io/EZSR/](https://yan98.github.io/EZSR/)  
 **Area**: Information Retrieval  
-**Keywords**: Event camera, Zero-shot recognition, CLIP distillation, Scalar modulation, Data synthesis
+**Keywords**: Event camera, Zero-shot recognition, CLIP distillation, Scalar modulation, Data synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/](https://en.papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/)  
 
 ## TL;DR
 This paper proposes the EZSR framework for zero-shot object recognition in event camera data. By utilizing a scalar-wise modulation strategy, it addresses the semantic misalignment between event embeddings and CLIP text embeddings. It overcomes training data scarcity through large-scale event data synthesis from static RGB images, achieving a 47.84% zero-shot accuracy on N-ImageNet with a ViT-B/16 backbone.

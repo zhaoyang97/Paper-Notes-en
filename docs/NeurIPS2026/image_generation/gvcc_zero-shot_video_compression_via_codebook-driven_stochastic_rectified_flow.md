@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: ddd6ba2d859a4150
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # GVCC: Zero-Shot Video Compression via Codebook-Driven Stochastic Rectified Flow
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: ddd6ba2d859a4150
 **OpenReview**: [https://openreview.net/forum?id=uATPoYzBvE](https://openreview.net/forum?id=uATPoYzBvE)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Video Compression, Rectified Flow, Codebook-Driven, Stochastic Differential Equation (SDE), Zero-Shot Generation
+**Keywords**: Video Compression, Rectified Flow, Codebook-Driven, Stochastic Differential Equation (SDE), Zero-Shot Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/](https://en.papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/)  
 
 ## TL;DR
 By converting pretrained rectified-flow video generative models into marginal-preserving stochastic differential equations, GVCC transmits per-step codebook atom indices and signs to directly steer the decoder's generation trajectory, achieving training-free zero-shot video compression at ultra-low bitrates.

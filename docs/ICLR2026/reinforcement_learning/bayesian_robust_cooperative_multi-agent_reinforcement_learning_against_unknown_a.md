@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9d5d4f101d07ee2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Robust Cooperative Multi-Agent Reinforcement Learning Against Unknown Adversaries
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G3gm7QBeMc](https://openreview.net/forum?id=G3gm7QBeMc)  
 **Code**: https://github.com/kiarashkaz/BATPAL  
 **Area**: Reinforcement Learning / Multi-Agent / Robustness  
-**Keywords**: Cooperative Multi-Agent RL, Adversarial Robustness, Bayesian Games, Perfect Bayesian Equilibrium, Belief Estimation
+**Keywords**: Cooperative Multi-Agent RL, Adversarial Robustness, Bayesian Games, Perfect Bayesian Equilibrium, Belief Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/](https://en.papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/)  
 
 ## TL;DR
 To address "unknown goal" adversaries in cooperative multi-agent reinforcement learning (c-MARL) deployment, this paper moves beyond learning a single worst-case max–min policy. Instead, it discretizes an infinite variety of adversarial strategies into finite types based on their "disruption severity." Representative worst-case adversaries are learned for each type, and a robust adaptive policy, BATPAL, is trained using a belief network and simultaneous gradient updates. BATPAL consistently outperforms existing SOTA against both seen and unseen attacks across four benchmarks.

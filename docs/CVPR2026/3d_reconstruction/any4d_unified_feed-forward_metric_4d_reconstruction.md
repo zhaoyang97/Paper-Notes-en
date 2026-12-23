@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04b887aacd196cf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any4D: Unified Feed-Forward Metric 4D Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Karhade_Any4D_Unified_Feed-Forward_Metric_4D_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://any-4d.github.io (project page, open-source pending)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, scene flow, feed-forward Transformer, multimodal, metric scale
+**Keywords**: 4D reconstruction, scene flow, feed-forward Transformer, multimodal, metric scale  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/)  
 
 ## TL;DR
 Any4D directly regresses dense, metric-scale geometry and motion (depth, camera poses, and 3D scene flow) in a **single feed-forward pass** using a multi-view Transformer. By employing a factored representation of "egocentric/allocentric factorization + global scale factor," it enables training on mixed datasets with incomplete annotations. It can also optionally incorporate extra sensors like RGB-D, IMU, and radar Doppler, running 15× faster with 2–3× lower errors compared to previous state-of-the-art methods.

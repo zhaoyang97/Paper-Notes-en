@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d66b9cb4412aafe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Preference Alignment for Human Image Animation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07545](https://arxiv.org/abs/2605.07545)  
 **Code**: https://github.com/mdswyz/IPA (Available)  
 **Area**: Alignment RLHF / Video Generation / Human Animation  
-**Keywords**: Preference Alignment, DPO, Flow Matching, Human Animation, Hand Generation
+**Keywords**: Preference Alignment, DPO, Flow Matching, Human Animation, Hand Generation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/](https://en.papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/)  
 
 ## TL;DR
 The authors propose Implicit Preference Alignment (IPA): a post-training method that requires only "good samples" without constructing positive/negative pairs. By maximizing the KL interval relative to a pre-trained reference model, the method equivalently maximizes implicit rewards. Combined with a HALO module that integrates hand-mask weighting into the loss, it enables a large-scale video DiT to significantly improve hand fidelity in human animation using only 93 selected samples.

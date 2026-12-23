@@ -14,6 +14,9 @@ content_hash: 174933b0ce0b8feb
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision as Unified Multimodal Generation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=4lMpdQ0xnO](https://openreview.net/forum?id=4lMpdQ0xnO)  
 **Code**: [https://github.com/OpenSenseNova/SenseNova-Vision](https://github.com/OpenSenseNova/SenseNova-Vision)  
 **Area**: Multimodal VLM  
-**Keywords**: unified multimodal generation, generalist vision model, vision instruction protocol, dense geometric prediction, multi-view visual geometry
+**Keywords**: unified multimodal generation, generalist vision model, vision instruction protocol, dense geometric prediction, multi-view visual geometry  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/](https://en.papernotes.org/ICLR2027/multimodal_vlm/vision_as_unified_multimodal_generation/)  
 
 ## TL;DR
 This paper formulates heterogeneous computer vision tasks—spanning detection, OCR, segmentation, depth/normal estimation, and multi-view 3D reconstruction and camera pose—as native text, image, and mixed text-image generation within a single unified multimodal model (UMM) without task-specific heads, training SenseNova-Vision on the curated SN-VC corpus (including the 50M-example SN-VC-50M release) to match specialist baselines and unlock zero-shot language-defined vision variants.

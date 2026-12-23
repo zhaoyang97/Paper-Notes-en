@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 087bdd2a8d0c048b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # LAPRAS: Learning-Augmented PRivate Answering for Linear Query Streams
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01960](https://arxiv.org/abs/2605.01960)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Linear Queries, Matrix Mechanism, Prediction Augmentation, Budget Allocation
+**Keywords**: Differential Privacy, Linear Queries, Matrix Mechanism, Prediction Augmentation, Budget Allocation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/](https://en.papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/)  
 
 ## TL;DR
 LAPRAS utilizes a predictor of "which queries will arrive" to categorize an online DP query stream into predicted and unpredicted queries. Predicted queries are released with low noise through the offline optimal Matrix Mechanism, while unpredicted queries use Smooth Allocation to estimate the total count online based on the observed arrival positions of "unpredicted queries" and distribute the budget smoothly. It nearly matches offline optimal performance when predictions are accurate and degrades to online baseline levels when predictions are poor.

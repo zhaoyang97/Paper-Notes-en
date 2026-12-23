@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b96b00008abb3e26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Convergence of Adaptive Sensing for Principal Eigenvector Estimation
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.10882](https://arxiv.org/abs/2505.10882)  
 **Code**: To be confirmed  
 **Area**: Optimization Theory / Streaming PCA  
-**Keywords**: Principal Component Analysis, Adaptive Sensing, Streaming Learning, Compressed Measurements, Convergence Analysis
+**Keywords**: Principal Component Analysis, Adaptive Sensing, Streaming Learning, Compressed Measurements, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/](https://en.papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/)  
 
 ## TL;DR
 This paper establishes the optimal convergence rate for compressed streaming PCA. The upper bound for the Oja algorithm using two **adaptive** measurements per step under noisy observations matches the information-theoretic lower bound ($\Theta(\lambda_1 \lambda_2 d^2 / (\Delta^2 t))$). It reveals for the first time that the fundamental cost of compression relative to full observation is an extra factor of $d$, while adaptivity saves a factor of $d$ compared to non-adaptive sensing.

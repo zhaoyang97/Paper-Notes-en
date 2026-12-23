@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a84ecdb3cb8e07f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AWM: Accurate Weight-Matrix Fingerprint for Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a84ecdb3cb8e07f2
 **Code**: [https://github.com/LUMIA-Group/AWM](https://github.com/LUMIA-Group/AWM)  
 **Area**: Reinforcement Learning  
 **Keywords**: model fingerprinting, intellectual property, weight manipulation, CKA, linear assignment problem  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/)  
 
 ## TL;DR
 The paper proposes AWM, a training-free LLM weight matrix fingerprinting method. It utilizes the Linear Assignment Problem (LAP) to recover permutations and sign flips of the embedding layer, followed by unbiased CKA to eliminate the impact of orthogonal transformations on Q/K matrices. It achieves a perfect AUC (1.0) across 150 LLM pairs and remains robust against six types of post-training—including SFT, continued pre-training (5.5T tokens), RL, multi-modal expansion, pruning, and upcycling—within 30 seconds.

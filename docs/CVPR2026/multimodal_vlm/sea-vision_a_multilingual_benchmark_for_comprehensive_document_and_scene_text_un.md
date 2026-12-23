@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 70af5840eab7aacc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/sea-vision_a_multilingual_benchmark_for_comprehensive_document_and_scene_text_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/sea-vision_a_multilingual_benchmark_for_comprehensive_document_and_scene_text_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEA-Vision: A Multilingual Benchmark for Document and Scene Text Understanding in Southeast Asia
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.15409](https://arxiv.org/abs/2603.15409)  
 **Code**: None  
 **Area**: Multilingual Document Understanding  
-**Keywords**: Multilingual Benchmark, Southeast Asia, Document Parsing, Text VQA, Low-resource Languages, MLLM Evaluation
+**Keywords**: Multilingual Benchmark, Southeast Asia, Document Parsing, Text VQA, Low-resource Languages, MLLM Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/sea-vision_a_multilingual_benchmark_for_comprehensive_document_and_scene_text_un/](https://en.papernotes.org/CVPR2026/multimodal_vlm/sea-vision_a_multilingual_benchmark_for_comprehensive_document_and_scene_text_un/)  
 
 ## TL;DR
 

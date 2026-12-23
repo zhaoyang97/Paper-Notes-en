@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3c6111efd50395d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/) for clean math rendering, diagrams, and cross-venue search.
+
 # MooCap: A Multi-View Benchmark for Cow-Object-Human Interaction and Behavior Dynamics
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Noronha_MooCap_A_Multi-View_Benchmark_for_Cow-Object-Human_Interaction_and_Behavior_Dynamics_CVPR_2026_paper.html)  
 **Code**: https://github.com/IannoIITR/MooCap (Available)  
 **Area**: Animal Behavior Understanding / Multi-View Video Benchmark / Temporal Action Segmentation  
-**Keywords**: Animal behavior, Multi-view benchmark, Temporal action segmentation, Skeleton action recognition, Longitudinal phenotypic inference
+**Keywords**: Animal behavior, Multi-view benchmark, Temporal action segmentation, Skeleton action recognition, Longitudinal phenotypic inference  
+**Web**: [https://en.papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/](https://en.papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/)  
 
 ## TL;DR
 MooCap integrates classic ethological "controlled stimulus experiments" into computer vision. Utilizing 43 cows, 7 standardized interaction scenarios, 42 hours of synchronized multi-view video, and dense annotations (23 fine-grained behaviors + 39 keypoints + 4 spatial zones + three longitudinal rearing labels), it establishes three benchmarks: temporal action segmentation, skeleton action recognition, and longitudinal phenotypic classification. SOTA models achieve only $66.4\%$ frame accuracy and $0.39$ mean F1, highlighting the vast potential for research in animal behavior understanding.

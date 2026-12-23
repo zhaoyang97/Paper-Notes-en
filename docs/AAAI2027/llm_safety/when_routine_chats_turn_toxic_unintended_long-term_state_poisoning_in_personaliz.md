@@ -12,12 +12,16 @@ tags:
 content_hash: 9330ee83fefbf05b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Routine Chats Turn Toxic: Unintended Long-Term State Poisoning in Personalized Agents
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2605.06731](https://arxiv.org/abs/2605.06731)  
 **Area**: Safety  
 **Keywords**: personalized agents, persistent state, authorization drift, writeback auditing  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/](https://en.papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/)  
 
 ## TL;DR
 

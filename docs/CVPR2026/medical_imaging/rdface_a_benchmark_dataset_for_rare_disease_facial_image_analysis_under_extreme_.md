@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f3e88ee5514fb2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/rdface_a_benchmark_dataset_for_rare_disease_facial_image_analysis_under_extreme_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/rdface_a_benchmark_dataset_for_rare_disease_facial_image_analysis_under_extreme_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RDFace: A Benchmark Dataset for Rare Disease Facial Image Analysis under Extreme Data Scarcity and Phenotype-Aware Synthetic Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03454](https://arxiv.org/abs/2604.03454)  
 **Code**: [GitHub](https://github.com/Kkathyf/RDFace)  
 **Area**: Medical Imaging / Facial Analysis / Rare Disease Diagnosis  
-**Keywords**: Rare disease facial recognition, Extreme data scarcity, Synthetic data augmentation, Phenotype alignment, DreamBooth
+**Keywords**: Rare disease facial recognition, Extreme data scarcity, Synthetic data augmentation, Phenotype alignment, DreamBooth  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/rdface_a_benchmark_dataset_for_rare_disease_facial_image_analysis_under_extreme_/](https://en.papernotes.org/CVPR2026/medical_imaging/rdface_a_benchmark_dataset_for_rare_disease_facial_image_analysis_under_extreme_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a21ac1a1c432a930
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/binary_quadratic_quantization_beyond_first-order_quantization_for_real-valued_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/binary_quadratic_quantization_beyond_first-order_quantization_for_real-valued_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Binary Quadratic Quantization: Beyond First-Order Quantization for Real-Valued Matrix Compression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18650](https://arxiv.org/abs/2510.18650)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Quantization
-**Keywords**: Binary quantization, quadratic coding, mixed-integer programming, ViT compression, ultra-low bitwidth
+**Keywords**: Binary quantization, quadratic coding, mixed-integer programming, ViT compression, ultra-low bitwidth  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/binary_quadratic_quantization_beyond_first-order_quantization_for_real-valued_ma/](https://en.papernotes.org/NeurIPS2025/model_compression/binary_quadratic_quantization_beyond_first-order_quantization_for_real-valued_ma/)  
 
 ## TL;DR
 BQQ proposes quadratic binary quantization—representing weight matrices as products (rather than linear combinations) of binary matrices—thereby surpassing the expressive capacity of conventional first-order quantization. By extending AMFD (Annealed Mean-Field Descent) to PUBO problems for mixed-integer optimization, BQQ achieves a dramatic accuracy leap from 10.83% to 58.25% on 2-bit data-free ViT quantization.

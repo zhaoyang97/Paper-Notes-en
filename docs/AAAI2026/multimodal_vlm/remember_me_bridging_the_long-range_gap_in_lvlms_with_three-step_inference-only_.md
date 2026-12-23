@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b31593710e85131
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Remember Me: Bridging the Long-Range Gap in LVLMs with Three-Step Inference-Only Decay Resilience Strategies
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09868](https://arxiv.org/abs/2511.09868)  
 **Code**: [https://github.com/labixiaoq-qq/Remember-me](https://github.com/labixiaoq-qq/Remember-me)  
 **Area**: Multimodal VLM
-**Keywords**: Large Vision-Language Models, Positional Encoding, RoPE, Long-Range Attention Decay, Inference-Time Optimization
+**Keywords**: Large Vision-Language Models, Positional Encoding, RoPE, Long-Range Attention Decay, Inference-Time Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/](https://en.papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc53262d34e1e112
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Product of Experts with LLMs: Boosting Performance on ARC Is a Matter of Perspective
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.07859](https://arxiv.org/abs/2505.07859)  
 **Code**: [GitHub](https://github.com/da-fr/Product-of-Experts-ARC-Paper)  
 **Area**: LLM/NLP  
-**Keywords**: Product-of-Experts, ARC-AGI, Depth-First Search, Data Augmentation, Test-Time Training
+**Keywords**: Product-of-Experts, ARC-AGI, Depth-First Search, Data Augmentation, Test-Time Training  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/](https://en.papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf2204fcaf124056
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # LWGANet: Addressing Spatial and Channel Redundancy in Remote Sensing Visual Tasks with Light-Weight Grouped Attention
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2501.10040](https://arxiv.org/abs/2501.10040)  
 **Code**: [GitHub](https://github.com/AeroVILab-AHU/LWGANet)  
 **Area**: Image Segmentation
-**Keywords**: lightweight backbone, remote sensing, grouped attention, spatial redundancy, channel redundancy
+**Keywords**: lightweight backbone, remote sensing, grouped attention, spatial redundancy, channel redundancy  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/](https://en.papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/)  
 
 ## TL;DR
 To address spatial redundancy (large homogeneous backgrounds) and channel redundancy (inefficient single feature space under extreme scale variation) in remote sensing imagery, LWGANet is proposed as a lightweight backbone that achieves efficient multi-scale feature representation via Top-K sparse global feature interaction (TGFI) and heterogeneous grouped attention (LWGA) modules, achieving SOTA across 4 remote sensing task categories on 12 datasets.

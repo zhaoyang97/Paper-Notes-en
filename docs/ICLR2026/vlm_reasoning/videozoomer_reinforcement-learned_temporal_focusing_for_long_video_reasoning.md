@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 590423f92c7509ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/videozoomer_reinforcement-learned_temporal_focusing_for_long_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/videozoomer_reinforcement-learned_temporal_focusing_for_long_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoZoomer: Reinforcement-Learned Temporal Focusing for Long Video Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ARHCFvgx6G](https://openreview.net/forum?id=ARHCFvgx6G)  
 **Code**: https://github.com/zsgvivo/VideoZoomer (Available)  
 **Area**: Multimodal VLM / Long Video Reasoning / Reinforcement Learning  
-**Keywords**: Long Video Understanding, Agentic Reasoning, Temporal Zooming, Multi-turn Tool Calling, GRPO
+**Keywords**: Long Video Understanding, Agentic Reasoning, Temporal Zooming, Multi-turn Tool Calling, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/videozoomer_reinforcement-learned_temporal_focusing_for_long_video_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/videozoomer_reinforcement-learned_temporal_focusing_for_long_video_reasoning/)  
 
 ## TL;DR
 VideoZoomer reformulates long video reasoning as a multi-turn tool-calling task of "glance then zoom." A 7B MLLM autonomously decides **when and where** to invoke the `<video_zoom>` tool to capture high-frame-rate clips. Using a two-stage training process of "cold-start SFT + GRPO reinforcement learning," it outperforms open-source models on multiple long video benchmarks with a smaller frame budget and even matches closed-source systems on specific tasks.

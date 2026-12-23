@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 09811f70a6184687
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/human_nlp_cooperation_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/human_nlp_cooperation_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Enable Effective Cooperation Between Humans and NLP Models: A Survey of Principles, Formalizations, and Beyond
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 09811f70a6184687
 **Code**: None  
 **Area**: LLM/NLP / Human-AI Cooperation  
 **Keywords**: Human-AI Cooperation, Cooperation Paradigm Taxonomy, Sequential Cooperation, Triage-based Cooperation, Joint Cooperation, Cooperation Principles  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/human_nlp_cooperation_survey/](https://en.papernotes.org/ACL2025/llm_nlp/human_nlp_cooperation_survey/)  
 
 ## TL;DR
 

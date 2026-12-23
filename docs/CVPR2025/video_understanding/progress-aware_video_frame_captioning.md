@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 805b6f13d7e16d5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/progress-aware_video_frame_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/progress-aware_video_frame_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progress-Aware Video Frame Captioning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02071](https://arxiv.org/abs/2412.02071)  
 **Code**: [https://vision.cs.utexas.edu/projects/ProgressCaptioner](https://vision.cs.utexas.edu/projects/ProgressCaptioner)  
 **Area**: Video Understanding  
-**Keywords**: Frame-level captioning, action progress awareness, temporal fine-grainedness, vision-language models, preference learning
+**Keywords**: Frame-level captioning, action progress awareness, temporal fine-grainedness, vision-language models, preference learning  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/progress-aware_video_frame_captioning/](https://en.papernotes.org/CVPR2025/video_understanding/progress-aware_video_frame_captioning/)  
 
 ## TL;DR
 

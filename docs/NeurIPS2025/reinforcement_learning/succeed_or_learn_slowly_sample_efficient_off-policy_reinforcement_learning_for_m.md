@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 66778d2210c013c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/succeed_or_learn_slowly_sample_efficient_off-policy_reinforcement_learning_for_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/succeed_or_learn_slowly_sample_efficient_off-policy_reinforcement_learning_for_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Succeed or Learn Slowly: Sample Efficient Off-Policy Reinforcement Learning for Mobile App Control
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.01720](https://arxiv.org/abs/2509.01720)  
 **Code**: Not yet available  
 **Area**: Reinforcement Learning
-**Keywords**: reinforcement learning, mobile app control, off-policy learning, foundation model fine-tuning, sample efficiency
+**Keywords**: reinforcement learning, mobile app control, off-policy learning, foundation model fine-tuning, sample efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/succeed_or_learn_slowly_sample_efficient_off-policy_reinforcement_learning_for_m/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/succeed_or_learn_slowly_sample_efficient_off-policy_reinforcement_learning_for_m/)  
 
 ## TL;DR
 

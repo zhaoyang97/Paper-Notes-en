@@ -13,6 +13,9 @@ tags:
   - "Relative Semantic RoPE"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Baton: Explicit Semantic Blueprints for Joint Video-Audio Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=JMIXvPCjrz](https://openreview.net/forum?id=JMIXvPCjrz)  
 **Code**: [https://francis-rings.github.io/Baton](https://francis-rings.github.io/Baton)  
 **Area**: Audio & Speech
-**Keywords**: Joint Video-Audio Generation, Semantic Blueprint Planning, Multimodal Language Model, Diffusion Transformer, Relative Semantic RoPE
+**Keywords**: Joint Video-Audio Generation, Semantic Blueprint Planning, Multimodal Language Model, Diffusion Transformer, Relative Semantic RoPE  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/](https://en.papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/)  
 
 ## TL;DR
 Baton introduces explicit semantic planning to joint video-audio generation by utilizing an MLLM planner (VA-Planner) to synthesize mutually aligned, keyframe-level perceptual blueprints prior to denoising, combined with Relative Semantic RoPE to bridge asymmetric spatio-temporal grids and prevent cross-modal trajectory drift.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e46b7064a51654a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # VDRP: Visual Diversity and Region-aware Prompt Learning for Zero-shot HOI Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25094](https://arxiv.org/abs/2510.25094)  
 **Code**: [https://github.com/mlvlab/VDRP](https://github.com/mlvlab/VDRP)  
 **Area**: Video/Image Understanding
-**Keywords**: HOI Detection, Zero-shot Learning, Prompt Learning, CLIP, Visual Diversity
+**Keywords**: HOI Detection, Zero-shot Learning, Prompt Learning, CLIP, Visual Diversity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/](https://en.papernotes.org/NeurIPS2025/social_computing/visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/)  
 
 ## TL;DR
 This paper proposes the VDRP framework, which addresses two core challenges in zero-shot HOI detection — intra-class visual diversity and inter-class visual entanglement — through visual diversity-aware prompt learning (via group-level variance injection and Gaussian perturbation) and region-aware prompt augmentation (via LLM-generated regional concept retrieval).

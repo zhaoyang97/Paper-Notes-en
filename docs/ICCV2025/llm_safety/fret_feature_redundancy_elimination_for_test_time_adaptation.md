@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 823436f39633e01a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FRET: Feature Redundancy Elimination for Test Time Adaptation
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.10641](https://arxiv.org/abs/2505.10641)  
 **Code**: [GitHub](https://anonymous.4open.science/r/fret-21BD)  
 **Area**: Safety  
-**Keywords**: Test-time adaptation, feature redundancy elimination, distribution shift, graph convolutional network, contrastive learning
+**Keywords**: Test-time adaptation, feature redundancy elimination, distribution shift, graph convolutional network, contrastive learning  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/](https://en.papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/)  
 
 ## TL;DR
 This paper proposes Feature Redundancy Elimination (FRET) as a novel perspective for test-time adaptation (TTA), observing that embedding feature redundancy increases significantly under distribution shift. Two methods are designed: S-FRET (direct minimization of the redundancy score) and G-FRET (GCN-based attention-redundancy decomposition with bi-level optimization). G-FRET achieves state-of-the-art performance across multiple architectures and datasets.

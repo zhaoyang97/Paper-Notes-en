@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaf4fc05f410422f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/flexavatar_flexible_large_reconstruction_model_for_animatable_gaussian_head_avat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/flexavatar_flexible_large_reconstruction_model_for_animatable_gaussian_head_avat/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexAvatar: Flexible Large Reconstruction Model for Animatable Gaussian Head Avatars with Detailed Deformation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_FlexAvatar_Flexible_Large_Reconstruction_Model_for_Animatable_Gaussian_Head_Avatars_CVPR_2026_paper.html)  
 **Code**: Project Page pengc02.github.io/flexavatar (Open-source repository not yet available)  
 **Area**: Human Understanding  
-**Keywords**: Gaussian Head Avatar, Large Reconstruction Model, Animatable Avatar, FLAME, Test-time Refinement
+**Keywords**: Gaussian Head Avatar, Large Reconstruction Model, Animatable Avatar, FLAME, Test-time Refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/flexavatar_flexible_large_reconstruction_model_for_animatable_gaussian_head_avat/](https://en.papernotes.org/CVPR2026/human_understanding/flexavatar_flexible_large_reconstruction_model_for_animatable_gaussian_head_avat/)  
 
 ## TL;DR
 FlexAvatar utilizes a transformer-based Large Reconstruction Model (LRM) combined with Structured Head Query tokens to aggregate an arbitrary number of single or sparse input images—without camera poses or expression labels—into a unified UV-space Gaussian avatar. A lightweight UNet driven by UV position maps decodes expression-related deformations in real-time. Together with data distribution adjustment and a 10-second test-time refinement, it achieves SOTA 3D consistency and dynamic detail realism.

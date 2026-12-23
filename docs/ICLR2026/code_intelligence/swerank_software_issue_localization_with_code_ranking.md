@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8aa1df31bb55b6a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # SweRank: Software Issue Localization via Code Ranking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OnkRqbNhe3](https://openreview.net/forum?id=OnkRqbNhe3)  
 **Code**: https://github.com/SalesforceAIResearch/SweRank  
 **Area**: Code Intelligence / Information Retrieval  
-**Keywords**: Software Issue Localization, Code Ranking, Retrieve-and-Rerank, Contrastive Learning, Listwise Reranking
+**Keywords**: Software Issue Localization, Code Ranking, Retrieve-and-Rerank, Contrastive Learning, Listwise Reranking  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/](https://en.papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/)  
 
 ## TL;DR
 SweRank reframes "finding functions to be modified based on bug reports" from expensive multi-step LLM agent reasoning into a one-time "retrieve-and-rerank" problem. By training a bi-encoder retriever (SweRankEmbed) and a listwise LLM reranker (SweRankLLM) on a self-constructed large-scale dataset, SweLoc, it achieves SOTA localization accuracy across file, module, and function granularities on SWE-Bench-Lite and LocBench at a significantly lower cost than Claude-3.5 agents.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4fe6a0872ddeff09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/) for clean math rendering, diagrams, and cross-venue search.
+
 # E$^2$-SCI: Elastic Edge-Cloud Speculative Decoding via Credit Inertia
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4fe6a0872ddeff09
 **Code**: None  
 **Area**: LLM Efficiency / Speculative Decoding  
 **Keywords**: Speculative Decoding, Edge-Cloud Collaboration, Adaptive Threshold, Credit Inertia, Asynchronous Pipeline  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/](https://en.papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/)  
 
 ## TL;DR
 This paper identifies strong temporal consistency in token acceptance rates across adjacent windows in edge-cloud speculative decoding (termed "Credit Inertia"). Based on this, it dynamically adjusts verification thresholds using historical acceptance rates. Combined with an Asynchronous Pipeline (PLC) that parallelizes draft generation and cloud verification, it achieves 9.4+ tokens/s on DeepSeek-R1-Distill-Qwen (1.5B/32B), representing an 88.5% speedup over the FSD baseline without compromising accuracy.

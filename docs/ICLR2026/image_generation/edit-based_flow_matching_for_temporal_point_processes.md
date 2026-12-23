@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6a8be07622d09c53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edit-Based Flow Matching for Temporal Point Processes
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6a8be07622d09c53
 **Code**: Mentioned in the text as `cs.cit.tum.de/daml/editpp` (subject to official release)  
 **Area**: time_series / learning_theory (Currently in `image_generation`, should be reclassified)  
 **Keywords**: Temporal Point Processes, Flow Matching, Edit Operations, Conditional Generation, Non-autoregressive Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/](https://en.papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/)  
 
 ## TL;DR
 The paper proposes EDITPP, which models the generation of Temporal Point Processes (TPP) as an edit flow on a Continuous-Time Markov Chain (CTMC). By using three types of atomic edits—insertion, deletion, and substitution—it transports noise sequences to target event sequences. It achieves or approaches SOTA performance in both unconditional generation and conditional forecasting tasks while reducing edit steps and significantly accelerating sampling.

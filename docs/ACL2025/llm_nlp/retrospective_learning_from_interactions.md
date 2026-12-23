@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7593cb2f4a9cd113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/retrospective_learning_from_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/retrospective_learning_from_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrospective Learning from Interactions
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.13852](https://arxiv.org/abs/2410.13852)  
 **Code**: [https://lil-lab.github.io/respect](https://lil-lab.github.io/respect)  
 **Area**: Other  
-**Keywords**: Implicit feedback, interactive learning, continual learning, multimodal LLM, reference games
+**Keywords**: Implicit feedback, interactive learning, continual learning, multimodal LLM, reference games  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/retrospective_learning_from_interactions/](https://en.papernotes.org/ACL2025/llm_nlp/retrospective_learning_from_interactions/)  
 
 ## TL;DR
 

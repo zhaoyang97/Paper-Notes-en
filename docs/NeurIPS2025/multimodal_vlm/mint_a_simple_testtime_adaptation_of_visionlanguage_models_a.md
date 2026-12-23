@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 4c9a02d31f1d45ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mint: A Simple Test-Time Adaptation of Vision-Language Models against Common Corruptions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22127](https://arxiv.org/abs/2510.22127)  
 **Code**: [https://github.com/baowenxuan/Mint](https://github.com/baowenxuan/Mint)  
 **Area**: Multimodal VLM
-**Keywords**: test-time adaptation, CLIP, corruption robustness, embedding variance collapse, inter-class variance, pseudo-label, LayerNorm
+**Keywords**: test-time adaptation, CLIP, corruption robustness, embedding variance collapse, inter-class variance, pseudo-label, LayerNorm  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/)  
 
 ## TL;DR
 This work identifies **embedding variance collapse**—the simultaneous shrinkage of intra- and inter-class variance that erodes discriminability in the embedding space—as the root cause of CLIP's performance degradation under image corruptions. It proposes Mint, which restores embedding geometry online by maximizing pseudo-label inter-class variance (PL-inter) using only two lightweight components: a mean accumulator and a gradient accumulator. Mint consistently improves CLIP's classification accuracy across multiple corruption benchmarks even at BS=1, while running 45× faster than the strongest baseline.

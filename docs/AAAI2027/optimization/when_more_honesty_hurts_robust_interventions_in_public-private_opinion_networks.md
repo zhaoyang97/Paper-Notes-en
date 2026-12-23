@@ -14,6 +14,9 @@ tags:
 content_hash: b5cd3ff0d49a870e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # When More Honesty Hurts: Robust Interventions in Public-Private Opinion Networks
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -21,6 +24,7 @@ content_hash: b5cd3ff0d49a870e
 **Code**: [https://doi.org/10.5281/zenodo.24867469](https://doi.org/10.5281/zenodo.24867469)  
 **Area**: Optimization  
 **Keywords**: graphical games, pure Nash equilibrium, threshold cascades, robust optimization, tree dynamic programming  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/](https://en.papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/)  
 
 ## TL;DR
 

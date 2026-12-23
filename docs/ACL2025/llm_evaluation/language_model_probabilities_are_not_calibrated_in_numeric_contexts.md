@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c52aaee7f5de324e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Model Probabilities are Not Calibrated in Numeric Contexts
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: c52aaee7f5de324e
 **Authors**: Charles J. Lovering, Michael Krumdick, Viet Dac Lai, Varshini Reddy, Seth Ebner, Nilesh Kumar, Rik Koncel-Kedziorski, Chris Tanner  
 **Affiliations**: Kensho Technologies, Adobe, RIT, Apple  
 **Area**: LLM Evaluation  
-**Keywords**: Probability calibration, numerical reasoning, language model bias, mode collapse, systematic bias
+**Keywords**: Probability calibration, numerical reasoning, language model bias, mode collapse, systematic bias  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/](https://en.papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/)  
 
 ## TL;DR
 

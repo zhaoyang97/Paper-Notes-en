@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 94ff5243fae3cedb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time Optimal Execution of Action Chunk Policies Beyond Demonstration Speed
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 94ff5243fae3cedb
 **Project Page**: [https://clvrai.github.io/RACE/](https://clvrai.github.io/RACE/)  
 **Code**: To be open-sourced (Paper promises release of full code and configurations)  
 **Area**: Robotics / Imitation Learning / Action Chunking Acceleration  
-**Keywords**: Imitation Learning, Action Chunking, Time-Optimal Path Parameterization, Asynchronous Inference, Test-time Search
+**Keywords**: Imitation Learning, Action Chunking, Time-Optimal Path Parameterization, Asynchronous Inference, Test-time Search  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/](https://en.papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/)  
 
 ## TL;DR
 Addressing the issue where imitation learning (including VLA) execution speed is bottlenecked by demonstration speed, this paper proposes RACE: it redefines "actions" as desired states, performs reachability-aware time-optimal re-timing for each action chunk, and utilizes test-time search to select the smoothest and most controllable future chunks. It doubles execution speed compared to demonstrations and quadruples it compared to original policies without sacrificing success rates.

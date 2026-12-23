@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82497ac21e594b7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Social Choice: The Next Generation
 
 **Conference**: ICML2025  
 **arXiv**: [2505.22939](https://arxiv.org/abs/2505.22939)  
 **Code**: [github.com/sara-fish/gen-soc-choice-next-gen](https://github.com/sara-fish/gen-soc-choice-next-gen)  
 **Area**: Social Choice / AI & Democracy  
-**Keywords**: Generative Social Choice, Proportional Representation, Participatory Budgeting, LLM Queries, Approximation Guarantees
+**Keywords**: Generative Social Choice, Proportional Representation, Participatory Budgeting, LLM Queries, Approximation Guarantees  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/](https://en.papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/)  
 
 ## TL;DR
 Extends the generative social choice framework to scenarios with cost/budget constraints and approximate queries, proposes the DemocraticProcess algorithm with near-optimal approximate proportional representation guarantees, and implements a practical system PROSE (based on GPT-4o) validated on drug review and urban governance datasets.

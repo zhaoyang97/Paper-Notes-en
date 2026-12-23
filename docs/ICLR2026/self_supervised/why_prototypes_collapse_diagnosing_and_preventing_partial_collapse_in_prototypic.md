@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 782f945e53593774
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Prototypes Collapse: Diagnosing and Preventing Partial Collapse in Prototypical Self-Supervised Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.20108](https://arxiv.org/abs/2510.20108)  
 **Code**: [GitHub](https://dsb-ifi.github.com/proto-decoupling)  
 **Area**: Self-Supervised Learning / Prototypical Learning / Representation Collapse  
-**Keywords**: prototype collapse, self-supervised learning, DINO, decoupling, Gaussian mixture
+**Keywords**: prototype collapse, self-supervised learning, DINO, decoupling, Gaussian mixture  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/](https://en.papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/)  
 
 ## TL;DR
 This work diagnoses the root cause of partial prototype collapse in prototypical self-supervised learning (SSL) as shortcut learning induced by the joint optimization of the encoder and prototypes. It proposes a fully decoupled training strategy—using an online GMM to independently estimate prototypes—to eliminate collapse and improve downstream performance.

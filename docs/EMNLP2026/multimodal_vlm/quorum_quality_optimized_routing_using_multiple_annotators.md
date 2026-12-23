@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 5e5decaa5ea86bd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/quorum_quality_optimized_routing_using_multiple_annotators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/quorum_quality_optimized_routing_using_multiple_annotators/) for clean math rendering, diagrams, and cross-venue search.
+
 # QUORUM: QUality-Optimized Routing Using Multiple annotators
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1172/)  
 **Code**: [https://github.com/amazon-science/QUORUM](https://github.com/amazon-science/QUORUM)  
 **Area**: Multimodal VLM  
-**Keywords**: Data Annotation Routing, Multi-Annotator Consensus, Contextual Bandits, Budget-Aware Optimization, Feature-Based Difficulty Estimation
+**Keywords**: Data Annotation Routing, Multi-Annotator Consensus, Contextual Bandits, Budget-Aware Optimization, Feature-Based Difficulty Estimation  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/quorum_quality_optimized_routing_using_multiple_annotators/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/quorum_quality_optimized_routing_using_multiple_annotators/)  
 
 ## TL;DR
 QUORUM discards the expensive model-derived uncertainty estimation paradigm, employing lightweight linguistic and embedding-based distance features with Gaussian posterior updates to dynamically allocate heterogeneous annotators and trigger multi-annotator consensus under strict budget constraints.

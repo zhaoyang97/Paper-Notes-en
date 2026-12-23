@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ce3889b32d1b6a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/lattice_boltzmann_model_for_learning_real-world_pixel_dynamicity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/lattice_boltzmann_model_for_learning_real-world_pixel_dynamicity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lattice Boltzmann Model for Learning Real-World Pixel Dynamicity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16527](https://arxiv.org/abs/2509.16527)  
 **Code**: [Project Page](https://george-zhuang.github.io/lbm)  
 **Area**: Video Understanding
-**Keywords**: point tracking, online tracking, lattice Boltzmann, real-time, object tracking
+**Keywords**: point tracking, online tracking, lattice Boltzmann, real-time, object tracking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/lattice_boltzmann_model_for_learning_real-world_pixel_dynamicity/](https://en.papernotes.org/NeurIPS2025/video_understanding/lattice_boltzmann_model_for_learning_real-world_pixel_dynamicity/)  
 
 ## TL;DR
 

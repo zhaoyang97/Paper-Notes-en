@@ -12,6 +12,9 @@ tags:
 content_hash: c1467f5a19f2bd45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection
 
 **Conference**: AAAI 2027 (acceptance reported by the authors)  
@@ -19,6 +22,7 @@ content_hash: c1467f5a19f2bd45
 **Code**: [https://github.com/learning-curve-research/CTX-LC-PFN](https://github.com/learning-curve-research/CTX-LC-PFN)  
 **Area**: Time Series  
 **Keywords**: Learning curve extrapolation, in-context learning, empirical prior, uncertainty calibration, data collection  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll/](https://en.papernotes.org/AAAI2027/time_series/beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll/)  
 
 ## TL;DR
 

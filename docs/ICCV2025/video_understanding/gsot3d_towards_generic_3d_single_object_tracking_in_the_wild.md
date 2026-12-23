@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c61828f677286290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # GSOT3D: Towards Generic 3D Single Object Tracking in the Wild
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.02129](https://arxiv.org/abs/2412.02129)  
 **Code**: [ailovejinx/GSOT3D](https://github.com/ailovejinx/GSOT3D)  
 **Area**: Video Understanding  
-**Keywords**: 3D single object tracking, generic tracking, point cloud, multimodal, benchmark dataset, 9DoF
+**Keywords**: 3D single object tracking, generic tracking, point cloud, multimodal, benchmark dataset, 9DoF  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/](https://en.papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/)  
 
 ## TL;DR
 

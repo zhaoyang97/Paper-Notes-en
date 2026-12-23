@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f64faab98501d861
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plasticity as the Mirror of Empowerment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.10361](https://arxiv.org/abs/2505.10361)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Plasticity, Empowerment, Information Theory, Generalized Directed Information, Agent Design
+**Keywords**: Plasticity, Empowerment, Information Theory, Generalized Directed Information, Agent Design  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/](https://en.papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/)  
 
 ## TL;DR
 This paper proposes **Generalized Directed Information (GDI)** as an information-theoretic tool for measuring agent plasticity, revealing that plasticity is the "mirror" of empowerment — both use the same measure but in opposite directions — and proves a strict tension bound between the two.

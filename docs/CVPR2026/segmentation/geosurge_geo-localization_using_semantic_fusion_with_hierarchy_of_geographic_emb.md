@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2a0953fdc19dd2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoSURGE: Geo-localization using Semantic Fusion with Hierarchy of Geographic Embeddings
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.01448](https://arxiv.org/abs/2510.01448)  
 **Code**: None  
 **Area**: Image Retrieval and Localization  
-**Keywords**: Visual Geo-localization, Semantic Fusion, Hierarchical Geographic Embeddings, Contrastive Learning, Cross-attention
+**Keywords**: Visual Geo-localization, Semantic Fusion, Hierarchical Geographic Embeddings, Contrastive Learning, Cross-attention  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/](https://en.papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/)  
 
 ## TL;DR
 GeoSURGE proposes hierarchical geographic embeddings and a semantic fusion module, modeling the global image geo-localization problem as a matching task between visual representations and learned geographic representations. It achieves SOTA on 22 out of 25 metrics across 5 benchmarks.

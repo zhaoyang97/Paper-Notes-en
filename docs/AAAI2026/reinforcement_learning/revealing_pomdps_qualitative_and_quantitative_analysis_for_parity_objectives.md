@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ae5754bbd0b6c0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/revealing_pomdps_qualitative_and_quantitative_analysis_for_parity_objectives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/revealing_pomdps_qualitative_and_quantitative_analysis_for_parity_objectives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revealing POMDPs: Qualitative and Quantitative Analysis for Parity Objectives
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13134](https://arxiv.org/abs/2511.13134)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: POMDP, Revealing POMDP, Parity Objectives, Computational Complexity, Quantitative Analysis
+**Keywords**: POMDP, Revealing POMDP, Parity Objectives, Computational Complexity, Quantitative Analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/revealing_pomdps_qualitative_and_quantitative_analysis_for_parity_objectives/](https://en.papernotes.org/AAAI2026/reinforcement_learning/revealing_pomdps_qualitative_and_quantitative_analysis_for_parity_objectives/)  
 
 ## TL;DR
 

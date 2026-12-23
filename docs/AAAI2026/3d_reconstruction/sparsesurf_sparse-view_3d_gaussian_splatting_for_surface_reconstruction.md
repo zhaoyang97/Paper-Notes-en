@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37a63ad50e032701
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/sparsesurf_sparse-view_3d_gaussian_splatting_for_surface_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/sparsesurf_sparse-view_3d_gaussian_splatting_for_surface_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseSurf: Sparse-View 3D Gaussian Splatting for Surface Reconstruction
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.14633](https://arxiv.org/abs/2511.14633)  
 **Code**: [Project Page](https://miya-oi.github.io/SparseSurf-project)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view, Surface reconstruction, Gaussian Splatting, Stereo matching, Multi-view consistency
+**Keywords**: Sparse-view, Surface reconstruction, Gaussian Splatting, Stereo matching, Multi-view consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/sparsesurf_sparse-view_3d_gaussian_splatting_for_surface_reconstruction/](https://en.papernotes.org/AAAI2026/3d_reconstruction/sparsesurf_sparse-view_3d_gaussian_splatting_for_surface_reconstruction/)  
 
 ## TL;DR
 

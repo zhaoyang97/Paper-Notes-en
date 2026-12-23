@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 336df73b17ea4a34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Math Blind: Failures in Diagram Understanding Undermine Reasoning in MLLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 336df73b17ea4a34
 **Code**: viocean/MATHEMETRIC (Project Homepage)  
 **Area**: Multimodal VLM / Mathematical Visual Reasoning  
 **Keywords**: Mathematical diagram perception, MLLM, Geometric perception, Visual grounding, Perception-reasoning transfer, Structured diagrams  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/](https://en.papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/)  
 
 ## TL;DR
 This paper introduces the diagnostic benchmark MATHEMETRIC to decouple "perception" from "reasoning," revealing that current MLLMs exhibit extremely poor foundational perception (shape/counting/relationships/grounding) on mathematical diagrams—specifically, fine-grained grounding is near zero, leading to "blindly trusting text" (Math Blind). Furthermore, after training on the graph-structured geometric perception dataset GEOMETRIC, grounding tasks improve by $+79\%$. This perception gain transfers to reasoning tasks without additional CoT data, resulting in a $+3\text{--}4\%$ improvement across four public benchmarks.

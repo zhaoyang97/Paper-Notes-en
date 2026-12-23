@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0cb473e0f0571177
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/more_than_meets_the_eye_a_unified_image_fusion_framework_via_semantic-pixel_entr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/more_than_meets_the_eye_a_unified_image_fusion_framework_via_semantic-pixel_entr/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Than Meets the Eye: A Unified Image Fusion Framework via Semantic-Pixel Entropy Trade-off for Zero-Shot Generalization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_More_Than_Meets_the_Eye_A_Unified_Image_Fusion_Framework_CVPR_2026_paper.html)  
 **Code**: https://github.com/XiaoW-Liu/DECC  
 **Area**: Image Fusion / Image Restoration  
-**Keywords**: Image Fusion, Free Energy Principle, Semantic-Pixel Entropy Trade-off, Zero-Shot Generalization, Frequency Domain Feature Decoupling
+**Keywords**: Image Fusion, Free Energy Principle, Semantic-Pixel Entropy Trade-off, Zero-Shot Generalization, Frequency Domain Feature Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/others/more_than_meets_the_eye_a_unified_image_fusion_framework_via_semantic-pixel_entr/](https://en.papernotes.org/CVPR2026/others/more_than_meets_the_eye_a_unified_image_fusion_framework_via_semantic-pixel_entr/)  
 
 ## TL;DR
 Image fusion is reformulated as a free energy minimization problem—where the perception path suppresses "semantic entropy" and the reconstruction path elevates "pixel entropy." By training on only infrared-visible data, the model generalizes zero-shot to unseen fusion tasks such as medical, multi-focus, and multi-exposure imaging, while significantly improving downstream detection/segmentation performance.

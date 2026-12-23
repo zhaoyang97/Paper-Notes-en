@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f54d74ebff829647
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/private_frequency_estimation_via_residue_number_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/private_frequency_estimation_via_residue_number_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Private Frequency Estimation via Residue Number Systems
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11569](https://arxiv.org/abs/2511.11569)  
 **Code**: [GitHub](https://github.com/hharcolezi/private-frequency-oracle-rns)  
 **Area**: Other
-**Keywords**: Local Differential Privacy, Frequency Estimation, Residue Number Systems, Communication Efficiency, Data Reconstruction Attack
+**Keywords**: Local Differential Privacy, Frequency Estimation, Residue Number Systems, Communication Efficiency, Data Reconstruction Attack  
+**Web**: [https://en.papernotes.org/AAAI2026/others/private_frequency_estimation_via_residue_number_systems/](https://en.papernotes.org/AAAI2026/others/private_frequency_estimation_via_residue_number_systems/)  
 
 ## TL;DR
 

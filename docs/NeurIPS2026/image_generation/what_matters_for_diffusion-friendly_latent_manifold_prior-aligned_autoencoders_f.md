@@ -12,13 +12,17 @@ tags:
   - "vision foundation models"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Matters for Diffusion-Friendly Latent Manifold? Prior-Aligned Autoencoders for Latent Diffusion
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07915](https://arxiv.org/abs/2605.07915)  
 **Paper**: [https://arxiv.org/abs/2605.07915](https://arxiv.org/abs/2605.07915)  
 **Area**: Image Generation  
-**Keywords**: latent diffusion models, visual tokenizer, prior-aligned autoencoder, latent manifold geometry, vision foundation models
+**Keywords**: latent diffusion models, visual tokenizer, prior-aligned autoencoder, latent manifold geometry, vision foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/](https://en.papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/)  
 
 ## TL;DR
 The paper investigates diffusion-friendly latent spaces through the lens of manifold geometry, proposing the Prior-Aligned Autoencoder (PAE) that actively shapes spatial structure, local continuity, and global semantics via targeted prior regularizations, yielding up to 13× faster convergence on ImageNet 256×256 and setting a new state-of-the-art 1.03 gFID.

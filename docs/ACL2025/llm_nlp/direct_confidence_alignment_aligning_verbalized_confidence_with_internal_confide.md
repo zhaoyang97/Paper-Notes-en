@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5e3bcbbd7c6ffe55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direct Confidence Alignment: Aligning Verbalized Confidence with Internal Confidence In Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 5e3bcbbd7c6ffe55
 **Code**: Not publicly available  
 **Area**: LLM/NLP  
 **Keywords**: Confidence calibration, DPO, Internal confidence, Verbalized confidence, LLM reliability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/](https://en.papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/)  
 
 ## TL;DR
 

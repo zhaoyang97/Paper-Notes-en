@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0356bf0abc80fbd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/towards_scalable_spatial_intelligence_via_2d-to-3d_data_lifting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/towards_scalable_spatial_intelligence_via_2d-to-3d_data_lifting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Scalable Spatial Intelligence via 2D-to-3D Data Lifting
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.18678](https://arxiv.org/abs/2507.18678)  
 **Code**: [Project Page](https://ZhangGongjie.github.io/TowardsSSI-page/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Spatial Intelligence, 2D-to-3D, Depth Estimation, Scale Calibration, Point Cloud Dataset
+**Keywords**: Spatial Intelligence, 2D-to-3D, Depth Estimation, Scale Calibration, Point Cloud Dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/towards_scalable_spatial_intelligence_via_2d-to-3d_data_lifting/](https://en.papernotes.org/ICCV2025/3d_reconstruction/towards_scalable_spatial_intelligence_via_2d-to-3d_data_lifting/)  
 
 ## TL;DR
 

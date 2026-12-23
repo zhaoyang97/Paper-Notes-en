@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a430ba33bcf95720
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/video-bench_human-aligned_video_generation_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/video-bench_human-aligned_video_generation_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-Bench: Human-Aligned Video Generation Benchmark
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.04907](https://arxiv.org/abs/2504.04907)  
 **Code**: [https://github.com/Video-Bench/Video-Bench.git](https://github.com/Video-Bench/Video-Bench.git)  
 **Area**: Diffusion Models  
-**Keywords**: Video Generation Evaluation, Benchmark, MLLM Evaluation, Human Preference Alignment, Chain-of-Query
+**Keywords**: Video Generation Evaluation, Benchmark, MLLM Evaluation, Human Preference Alignment, Chain-of-Query  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/video-bench_human-aligned_video_generation_benchmark/](https://en.papernotes.org/CVPR2025/video_generation/video-bench_human-aligned_video_generation_benchmark/)  
 
 ## TL;DR
 

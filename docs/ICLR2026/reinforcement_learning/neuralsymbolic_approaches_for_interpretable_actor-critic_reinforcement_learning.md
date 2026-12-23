@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 06b7ed6d932795a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/neuralsymbolic_approaches_for_interpretable_actor-critic_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/neuralsymbolic_approaches_for_interpretable_actor-critic_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural+Symbolic Approaches for Interpretable Actor-Critic Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 06b7ed6d932795a7
 **Code**: TBD  
 **Area**: Interpretable Reinforcement Learning / Neuro-Symbolic  
 **Keywords**: Actor-Critic, Rule Ensembles, Interpretability, A2C, Orthogonal Gradient Boosting, Neuro-Symbolic  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/neuralsymbolic_approaches_for_interpretable_actor-critic_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/neuralsymbolic_approaches_for_interpretable_actor-critic_reinforcement_learning/)  
 
 ## TL;DR
 NSAC replaces the black-box actor in A2C with "additive rule ensembles." It uses a neural network critic for value estimation, while a set of IF-THEN rules directly handles decision-making. Rules are learned online via policy gradients and Orthogonal Gradient Boosting (OGB), achieving performance comparable to black-box methods like DQN, PPO, and A2C while maintaining intrinsic interpretability.

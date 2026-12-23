@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f4df059353e818dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Value Alignment and Assignment in Cross-Domain Offline Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24862](https://arxiv.org/abs/2605.24862)  
 **Code**: https://github.com/zq2r/V2A.git  
 **Area**: Reinforcement Learning / Cross-Domain Learning  
-**Keywords**: Offline Reinforcement Learning, Cross-Domain Transfer, Value Alignment, Heterogeneous Datasets
+**Keywords**: Offline Reinforcement Learning, Cross-Domain Transfer, Value Alignment, Heterogeneous Datasets  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/](https://en.papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/)  
 
 ## TL;DR
 This paper reveals the "value misassignment" problem under heterogeneous cross-domain offline RL settings—where source data originates from multiple domains and policies, leading to inaccurate advantage evaluations that cause data filtering failure. The proposed V2A framework addresses value alignment and assignment issues through time-consistent modal representation learning and modal-aware advantage learning, outperforming DVDF by 21.4%.

@@ -13,6 +13,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeClaw: A Time-Series AI Agent with Exploratory Execution Learning
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=MK0e2fxdTl](https://openreview.net/forum?id=MK0e2fxdTl)  
 **Area**: Time Series  
 **Keywords**: Time Series Agent, Exploratory Execution Learning, Tool-Prior Collapse, Hierarchical Distilled Experience, Task-Aware Tool Dropout  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/](https://en.papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/)  
 
 ## TL;DR
 TimeClaw addresses the dual bottlenecks of completion-only supervision and tool-prior collapse in time series agents via an "Explore-Compare-Distill-Reinject" loop, leveraging verifiable metric supervision and hierarchical external experience to outperform strong baselines across 17 finance and weather tasks while keeping the base LLM frozen.

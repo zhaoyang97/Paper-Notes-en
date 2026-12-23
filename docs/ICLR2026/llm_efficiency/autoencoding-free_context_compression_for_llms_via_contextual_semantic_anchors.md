@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a0287bcb73e1e1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoencoding-Free Context Compression for LLMs via Contextual Semantic Anchors
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8Pi6Du0n7F](https://openreview.net/forum?id=8Pi6Du0n7F)  
 **Code**: https://github.com/lx-Meteors/SAC  
 **Area**: LLM Efficiency / Context Compression  
-**Keywords**: Context Compression, Semantic Anchors, KV Representation, Bidirectional Attention, Autoencoding-free
+**Keywords**: Context Compression, Semantic Anchors, KV Representation, Bidirectional Attention, Autoencoding-free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/](https://en.papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/)  
 
 ## TL;DR
 Instead of appending randomly initialized "compression tokens" and relying on autoencoding pre-training for context reconstruction like ICAE, SAC directly selects several "anchor tokens" from the original text. It adds a learnable anchor embedding to these tokens and employs bidirectional attention to aggregate global information into the anchors' KV caches. By completely discarding the autoencoding task, SAC consistently outperforms current compression methods in question answering and long-document summarization.

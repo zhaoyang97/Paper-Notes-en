@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7c9e04d1ffd79d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/aigc_detection/can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/aigc_detection/can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Write Faithfully? An Agent-Based Evaluation of LLM-generated Islamic Content
 
 **Conference**: NEURIPS2025 (MusIML Workshop)
 **arXiv**: [2510.24438](https://arxiv.org/abs/2510.24438)  
 **Code**: To be confirmed  
 **Area**: AIGC Detection
-**Keywords**: LLM Evaluation, Islamic Content Generation, Dual-Agent Framework, Citation Verification, High-Stakes Domain Generation
+**Keywords**: LLM Evaluation, Islamic Content Generation, Dual-Agent Framework, Citation Verification, High-Stakes Domain Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/aigc_detection/can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/](https://en.papernotes.org/NeurIPS2025/aigc_detection/can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/)  
 
 ## TL;DR
 

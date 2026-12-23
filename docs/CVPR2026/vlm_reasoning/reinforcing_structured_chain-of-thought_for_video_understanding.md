@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44137bdcf04ea75f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforcing_structured_chain-of-thought_for_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforcing_structured_chain-of-thought_for_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcing Structured Chain-of-Thought for Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25942](https://arxiv.org/abs/2603.25942)  
 **Code**: None  
 **Area**: Video Understanding / Video Reasoning  
-**Keywords**: VideoQA, Reinforcement Learning, Structured CoT, GRPO, Temporal Reasoning
+**Keywords**: VideoQA, Reinforcement Learning, Structured CoT, GRPO, Temporal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforcing_structured_chain-of-thought_for_video_understanding/](https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforcing_structured_chain-of-thought_for_video_understanding/)  
 
 ## TL;DR
 

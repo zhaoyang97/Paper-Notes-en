@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8384d0047cc11098
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/aligning_what_llms_do_and_say_towards_self-consistent_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/aligning_what_llms_do_and_say_towards_self-consistent_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning What LLMs Do and Say: Towards Self-Consistent Explanations
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2506.07523](https://arxiv.org/abs/2506.07523)  
 **Code**: [GitHub](https://github.com/saharad1/ConstLLM)  
 **Area**: Interpretability  
-**Keywords**: Self-consistency, Feature attribution, Explanation faithfulness, DPO optimization, Attribution alignment
+**Keywords**: Self-consistency, Feature attribution, Explanation faithfulness, DPO optimization, Attribution alignment  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/aligning_what_llms_do_and_say_towards_self-consistent_explanations/](https://en.papernotes.org/ACL2026/interpretability/aligning_what_llms_do_and_say_towards_self-consistent_explanations/)  
 
 ## TL;DR
 

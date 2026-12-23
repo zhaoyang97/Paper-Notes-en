@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0741c51e480d2be7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/grasp2grasp_vision-based_dexterous_grasp_translation_via_schrödinger_bridges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/grasp2grasp_vision-based_dexterous_grasp_translation_via_schrödinger_bridges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grasp2Grasp: Vision-Based Dexterous Grasp Translation via Schrödinger Bridges
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.02489](https://arxiv.org/abs/2506.02489)  
 **Code**: [grasp2grasp.github.io](https://grasp2grasp.github.io)  
 **Area**: Robotics
-**Keywords**: Dexterous Grasp Transfer, Schrödinger Bridge, Optimal Transport, Score and Flow Matching, Physics-Guided Cost Function
+**Keywords**: Dexterous Grasp Transfer, Schrödinger Bridge, Optimal Transport, Score and Flow Matching, Physics-Guided Cost Function  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/grasp2grasp_vision-based_dexterous_grasp_translation_via_schrödinger_bridges/](https://en.papernotes.org/NeurIPS2025/image_generation/grasp2grasp_vision-based_dexterous_grasp_translation_via_schrödinger_bridges/)  
 
 ## TL;DR
 

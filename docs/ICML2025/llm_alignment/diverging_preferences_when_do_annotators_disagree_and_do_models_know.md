@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7e8e21bbfdff290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diverging Preferences: When do Annotators Disagree and do Models Know?
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.14632](https://arxiv.org/abs/2410.14632)  
 **Code**: None  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: Preference Divergence, Reward Modeling, Pluralistic Alignment, LLM-as-Judge, Distributional Reward Models
+**Keywords**: Preference Divergence, Reward Modeling, Pluralistic Alignment, LLM-as-Judge, Distributional Reward Models  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/](https://en.papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/)  
 
 ## TL;DR
 This paper systematically analyzes the reasons behind annotator disagreement in RLHF preference datasets by taxonomizing them into 10 categories. It reveals that over 75% of disagreements stem from personal preference rather than annotation noise. To address this, the paper proposes a Mean-Var Reward Model to effectively differentiate between diverging and high-consensus preferences, and uncovers systematic biases in LLM-as-Judge evaluation methodologies when facing disagreement.

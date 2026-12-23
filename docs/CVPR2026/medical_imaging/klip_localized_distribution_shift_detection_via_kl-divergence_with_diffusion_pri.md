@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88ffcd80182d1aa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/) for clean math rendering, diagrams, and cross-venue search.
+
 # KLIP: localized distribution shift detection via KL-divergence with diffusion priors in Inverse Problems
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.31596](https://arxiv.org/abs/2605.31596)  
 **Code**: https://github.com/voilalab/KLIP (Available)  
 **Area**: Medical Imaging / Diffusion Models / Inverse Problems / OOD Detection  
-**Keywords**: Distribution Shift Detection, KL-Divergence, Diffusion Priors, Posterior Sampling, Localized Abnormality Localization
+**Keywords**: Distribution Shift Detection, KL-Divergence, Diffusion Priors, Posterior Sampling, Localized Abnormality Localization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/](https://en.papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/)  
 
 ## TL;DR
 In the process of solving inverse problems (e.g., sparse-view CT, Gaussian deblurring) using diffusion priors, the "KL divergence between the prior distribution $p(x)$ and the posterior distribution $p(x|y)$" is utilized as an OOD signal. By restricting this signal to spatial blocks and specific sampling time windows, the method detects and **localizes** subtle, local, yet diagnostically significant distribution shifts (such as tumors in healthy liver CT scans) without requiring any OOD calibration data.

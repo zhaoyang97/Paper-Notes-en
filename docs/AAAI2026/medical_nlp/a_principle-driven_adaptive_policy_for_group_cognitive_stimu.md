@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27964d2dd1462e18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Principle-Driven Adaptive Policy for Group Cognitive Stimulation Dialogue for Elderly with Cognitive Impairment
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.10034](https://arxiv.org/abs/2603.10034)  
 **Code**: None  
 **Area**: Dialogue Systems / Medical AI / LLM Applications
-**Keywords**: Cognitive Stimulation Therapy, Multi-party Dialogue, Dynamic User Modeling, Principle-Driven Policy, Reinforcement Learning
+**Keywords**: Cognitive Stimulation Therapy, Multi-party Dialogue, Dynamic User Modeling, Principle-Driven Policy, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/](https://en.papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/)  
 
 ## TL;DR
 This paper proposes the GCSD system for group Cognitive Stimulation Therapy (CST) targeting elderly individuals with cognitive impairment. The system integrates four modules — multi-speaker context control, dynamic participant state modeling (soft prompt), a cognitive stimulation attention loss, and a multi-dimensional reward policy optimization — built on a fine-tuned Qwen-2.5-3B backbone. Training is conducted on 500+ hours of real Cantonese CST dialogues and 10,000+ simulated conversations. The system achieves a BLEU-4 of 27.93, surpassing GPT-4o and other large models, with an A/B test win rate of 50% versus GPT-4o's 39%.

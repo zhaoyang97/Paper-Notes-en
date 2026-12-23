@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dcb1368279ecacf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/tacodepth_towards_efficient_radar-camera_depth_estimation_with_one-stage_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/tacodepth_towards_efficient_radar-camera_depth_estimation_with_one-stage_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # TacoDepth: Towards Efficient Radar-Camera Depth Estimation with One-Stage Fusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.11773](https://arxiv.org/abs/2504.11773)  
 **Code**: [https://github.com/RaymondWang987/TacoDepth](https://github.com/RaymondWang987/TacoDepth)  
 **Area**: Autonomous Driving  
-**Keywords**: Depth Estimation, Radar-Camera Fusion, One-Stage Fusion, Graph Neural Networks, Real-Time Processing
+**Keywords**: Depth Estimation, Radar-Camera Fusion, One-Stage Fusion, Graph Neural Networks, Real-Time Processing  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/tacodepth_towards_efficient_radar-camera_depth_estimation_with_one-stage_fusion/](https://en.papernotes.org/CVPR2025/autonomous_driving/tacodepth_towards_efficient_radar-camera_depth_estimation_with_one-stage_fusion/)  
 
 ## TL;DR
 

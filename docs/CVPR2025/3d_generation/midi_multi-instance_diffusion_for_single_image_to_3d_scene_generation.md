@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a591f0fb53ece56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/midi_multi-instance_diffusion_for_single_image_to_3d_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/midi_multi-instance_diffusion_for_single_image_to_3d_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIDI: Multi-Instance Diffusion for Single Image to 3D Scene Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03558](https://arxiv.org/abs/2412.03558)  
 **Code**: [https://github.com/huanngzh/MIDI-Page](https://github.com/huanngzh/MIDI-Page) (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Scene Generation, Multi-Instance Diffusion, Single Image 3D Reconstruction, Spatial Relations, Attention Mechanism
+**Keywords**: 3D Scene Generation, Multi-Instance Diffusion, Single Image 3D Reconstruction, Spatial Relations, Attention Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/midi_multi-instance_diffusion_for_single_image_to_3d_scene_generation/](https://en.papernotes.org/CVPR2025/3d_generation/midi_multi-instance_diffusion_for_single_image_to_3d_scene_generation/)  
 
 ## TL;DR
 MIDI extends the pre-trained image-to-3D single-object generation model into a multi-instance diffusion model. Through a novel multi-instance attention mechanism, it directly captures spatial interaction relationships between objects during the 3D generation process. It simultaneously generates multiple 3D instances with correct spatial layouts from a single image, significantly outperforming existing methods on both synthetic and real datasets.

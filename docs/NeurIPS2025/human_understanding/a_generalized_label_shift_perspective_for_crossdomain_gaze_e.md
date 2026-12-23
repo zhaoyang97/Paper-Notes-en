@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6fb02219ec32a32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Generalized Label Shift Perspective for Cross-Domain Gaze Estimation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13043](https://arxiv.org/abs/2505.13043)  
 **Code**: None  
 **Area**: Other
-**Keywords**: cross-domain gaze estimation, generalized label shift, importance reweighting, conditional distribution alignment, kernel embedding
+**Keywords**: cross-domain gaze estimation, generalized label shift, importance reweighting, conditional distribution alignment, kernel embedding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/](https://en.papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/)  
 
 ## TL;DR
 This paper formulates cross-domain gaze estimation (CDGE) as a generalized label shift (GLS) problem, demonstrating that existing domain-invariant representation learning methods are theoretically insufficient under label shift. It proposes continuous importance reweighting based on truncated Gaussian distributions and a Probability-aware Conditional Operator Discrepancy (PCOD) to jointly correct label shift and conditional shift, achieving an average error reduction of 12%–27% across multiple backbones.

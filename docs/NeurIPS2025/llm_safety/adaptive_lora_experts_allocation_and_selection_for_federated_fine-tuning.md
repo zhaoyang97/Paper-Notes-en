@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60e3c95ba98f6b05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/adaptive_lora_experts_allocation_and_selection_for_federated_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/adaptive_lora_experts_allocation_and_selection_for_federated_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive LoRA Experts Allocation and Selection for Federated Fine-Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15087](https://arxiv.org/abs/2509.15087)  
 **Code**: N/A  
 **Area**: AI Safety
-**Keywords**: Federated Learning, LoRA, Mixture of Experts, Adaptive Clustering, Parameter-Efficient Fine-Tuning
+**Keywords**: Federated Learning, LoRA, Mixture of Experts, Adaptive Clustering, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/adaptive_lora_experts_allocation_and_selection_for_federated_fine-tuning/](https://en.papernotes.org/NeurIPS2025/llm_safety/adaptive_lora_experts_allocation_and_selection_for_federated_fine-tuning/)  
 
 ## TL;DR
 This paper proposes FedLEASE, which addresses two critical challenges in federated LoRA fine-tuning: (1) automatically determining the optimal number of experts and their assignment via LoRA B-matrix similarity clustering, and (2) enabling adaptive top-M expert selection through an expanded routing space of $2M-1$ dimensions, allowing each client to determine how many experts to use. FedLEASE achieves an average improvement of 5.53% over the strongest baseline on GLUE.

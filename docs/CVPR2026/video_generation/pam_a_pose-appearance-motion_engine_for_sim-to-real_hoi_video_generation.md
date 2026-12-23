@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c666aad2de3dda4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/pam_a_pose-appearance-motion_engine_for_sim-to-real_hoi_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/pam_a_pose-appearance-motion_engine_for_sim-to-real_hoi_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAM: A Pose-Appearance-Motion Engine for Sim-to-Real HOI Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22193](https://arxiv.org/abs/2603.22193)  
 **Code**: [https://gasaiyu.github.io/PAM.github.io/](https://gasaiyu.github.io/PAM.github.io/)  
 **Area**: Video Generation  
-**Keywords**: Hand-Object Interaction, sim-to-real, controllable video generation, diffusion models, data augmentation
+**Keywords**: Hand-Object Interaction, sim-to-real, controllable video generation, diffusion models, data augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/pam_a_pose-appearance-motion_engine_for_sim-to-real_hoi_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/pam_a_pose-appearance-motion_engine_for_sim-to-real_hoi_video_generation/)  
 
 ## TL;DR
 PAM is proposed as the first engine to generate realistic hand-object interaction (HOI) videos using only initial/target hand poses and object geometry. By decoupling the process into three stages—pose, appearance, and motion generation—it achieves an FVD of 29.13 (vs. InterDyn's 38.83) and an MPJPE of 19.37mm (vs. CosHand's 30.05mm) on DexYCB. The generated synthetic data also effectively augments downstream hand pose estimation tasks.

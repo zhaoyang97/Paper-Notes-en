@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a29357bbc72b74fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/synonymous_variational_inference_for_perceptual_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/synonymous_variational_inference_for_perceptual_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synonymous Variational Inference for Perceptual Image Compression
 
 **Conference**: ICML2025  
 **arXiv**: [2505.22438](https://arxiv.org/abs/2505.22438)  
 **Code**: TBD  
 **Area**: Image Compression / Perceptual Quality Optimization  
-**Keywords**: Synonymous Variational Inference, Perceptual Image Compression, Semantic Information Theory, Rate-Distortion-Perception Trade-off, Progressive Codec
+**Keywords**: Synonymous Variational Inference, Perceptual Image Compression, Semantic Information Theory, Rate-Distortion-Perception Trade-off, Progressive Codec  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/synonymous_variational_inference_for_perceptual_image_compression/](https://en.papernotes.org/ICML2025/optimization/synonymous_variational_inference_for_perceptual_image_compression/)  
 
 ## TL;DR
 

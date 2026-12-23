@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ebe2b4aed9fad52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reward-aware_proto-representations_in_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reward-aware_proto-representations_in_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward-Aware Proto-Representations in Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16217](https://arxiv.org/abs/2505.16217)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Successor Representation, Default Representation, Reward-Aware Representation, Option Discovery, Transfer Learning
+**Keywords**: Successor Representation, Default Representation, Reward-Aware Representation, Option Discovery, Transfer Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reward-aware_proto-representations_in_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reward-aware_proto-representations_in_reinforcement_learning/)  
 
 ## TL;DR
 This paper systematically develops the theoretical foundations of the Default Representation (DR)—deriving DP and TD learning algorithms, analyzing the feature space structure, and proposing default features for function approximation—and demonstrates DR's reward-aware advantages over the Successor Representation (SR) across four settings: reward shaping, option discovery, exploration, and transfer learning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82cd5f17f843a477
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/latent-condensed_transformer_for_efficient_long_context_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/latent-condensed_transformer_for_efficient_long_context_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent-Condensed Transformer for Efficient Long Context Modeling
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12452](https://arxiv.org/abs/2604.12452)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Long-context modeling, KV cache compression, MLA, Latent space compression, Efficient attention
+**Keywords**: Long-context modeling, KV cache compression, MLA, Latent space compression, Efficient attention  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/latent-condensed_transformer_for_efficient_long_context_modeling/](https://en.papernotes.org/ACL2026/model_compression/latent-condensed_transformer_for_efficient_long_context_modeling/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59f0eec6a505ea9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLGF: Reinforcement Learning with Geometric Feedback for Autonomous Driving Video Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16500](https://arxiv.org/abs/2509.16500)  
 **Code**: None  
 **Area**: Autonomous Driving / Video Generation
-**Keywords**: Geometric Consistency, Reinforcement Learning, Video Diffusion Models, Autonomous Driving Data Generation, 3D Perception
+**Keywords**: Geometric Consistency, Reinforcement Learning, Video Diffusion Models, Autonomous Driving Data Generation, 3D Perception  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video/](https://en.papernotes.org/NeurIPS2025/video_generation/rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 92e38fb6d99f873e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrivCode++: Latent-Conditioned Differentially Private Code Generation for Comprehensive Guarantees
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 92e38fb6d99f873e
 **Code**: Available [github.com/Liuzzyg/PrivCode_Plus](https://github.com/Liuzzyg/PrivCode_Plus)  
 **Area**: Code Intelligence / Differential Privacy  
 **Keywords**: Differential Privacy, Code Generation, Latent-Conditioned, Prompt Privacy, Synthetic Data Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/](https://en.papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/)  
 
 ## TL;DR
 The first work to address differentially private code generation in a "jointly sensitive" scenario where both prompts and code are sensitive. By replacing explicit prompt conditions with a **Privacy-Free Latent Conditioning (PrivLC) module**, combined with a two-stage pipeline of "DP Purification + non-DP Gain," the method achieves utility close to relaxed-privacy approaches at $\epsilon=4$, while maintaining 0% leakage in canary tests.

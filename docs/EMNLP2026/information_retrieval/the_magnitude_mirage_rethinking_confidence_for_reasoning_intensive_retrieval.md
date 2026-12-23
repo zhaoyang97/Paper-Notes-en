@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: 8c262f070783ec26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Magnitude Mirage: Rethinking Confidence for Reasoning-Intensive Retrieval
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.517/)  
 **Code**: [https://github.com/JamieHoldcroft/the-magnitude-mirage](https://github.com/JamieHoldcroft/the-magnitude-mirage)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Retrieval Abstention, Query Performance Prediction (QPP), Reasoning-Intensive Retrieval, Confidence Calibration, Hallucination Mitigation
+**Keywords**: Retrieval Abstention, Query Performance Prediction (QPP), Reasoning-Intensive Retrieval, Confidence Calibration, Hallucination Mitigation  
+**Web**: [https://en.papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/](https://en.papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/)  
 
 ## TL;DR
 The paper reveals that the standard industry practice of thresholding raw similarity score magnitude for retrieval abstention in RAG systems systematically collapses on reasoning-intensive queries ("Magnitude Mirage"), and demonstrates that zero-cost score-distribution metrics (specifically Score Gap and LSMV) restore confidence calibration without extra inference or retraining, improving downstream answer accuracy by an average of 8.3 percentage points at 10% coverage on BRIGHT.

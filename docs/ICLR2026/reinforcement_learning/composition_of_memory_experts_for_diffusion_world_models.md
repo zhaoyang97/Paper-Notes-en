@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f19e46ee6c0bb77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composition of Memory Experts for Diffusion World Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sUEdpZCHdp](https://openreview.net/forum?id=sUEdpZCHdp)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / World Models  
-**Keywords**: World Models, Diffusion Models, Memory Mechanism, Product of Experts, Test-time Fine-tuning
+**Keywords**: World Models, Diffusion Models, Memory Mechanism, Product of Experts, Test-time Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/)  
 
 ## TL;DR
 Addressing the structural contradiction where "longer context improves world model accuracy but explodes computational cost," this paper shifts the memory burden from a single backbone to three independent diffusion experts (short-term, long-term, and spatial long-term). These are fused during sampling via a "Product of Contrastive Experts" (PoCE), maintaining temporal and spatial consistency over 500+ frames at a cost significantly lower than scaling attention.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7c767803a92cae33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentanglement-wise Image Dehazing through Cross-Domain Manifold Consensus
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7c767803a92cae33
 **Code**: Not open-sourced (no link provided in the paper)  
 **Area**: Image Restoration  
 **Keywords**: Image Dehazing, Cross-domain Manifold, Contrastive Learning, HSV Disentanglement, Physical Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/](https://en.papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/)  
 
 ## TL;DR
 This paper operationalizes the hypothesis that "hazy image features across different perceptual domains (spatial, frequency, non-local, diffusion, compressive sensing) share the same scattering semantic core" into a **Cross-domain Invariant Manifold (CIM)**. Using contrastive learning driven by consensus density, multi-domain features are aligned into a unified latent space. Additionally, a **physically-guided HSV disentanglement network** is integrated to specifically decouple color channel interference caused by haze. This approach simultaneously addresses "haze feature misjudgment" and "color distortion," achieving SOTA performance on multiple real/synthetic benchmarks with the fastest inference speed (0.062s).

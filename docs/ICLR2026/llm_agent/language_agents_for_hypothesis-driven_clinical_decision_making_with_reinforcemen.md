@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8e0bd919380a0a05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Agents for Hypothesis-driven Clinical Decision Making with Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8e0bd919380a0a05
 **Code**: [https://github.com/dharouni/LA-CDM](https://github.com/dharouni/LA-CDM)  
 **Area**: LLM Agent / Clinical Decision Making  
 **Keywords**: Clinical decision making, differential diagnosis, hypothesis-driven, uncertainty calibration, GRPO, multi-agent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/](https://en.papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/)  
 
 ## TL;DR
 Clinical differential diagnosis is modeled as a two-agent cyclic system consisting of a "Hypothesis Agent + Decision Agent." A hybrid paradigm of supervised and reinforcement learning is employed to simultaneously train accurate hypothesis generation, confidence calibration, and efficient test selection. This enables the LLM to perform iterative reasoning and information gathering like a physician, approaching the correct diagnosis at the minimum testing cost.

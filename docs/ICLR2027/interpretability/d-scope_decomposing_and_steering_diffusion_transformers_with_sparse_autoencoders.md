@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 4795c5897726be3c
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.39625](https://arxiv.org/abs/2609.39625)  
 **OpenReview**: [https://openreview.net/forum?id=GXJlfZBXPl](https://openreview.net/forum?id=GXJlfZBXPl)  
 **Area**: Interpretability  
-**Keywords**: sparse autoencoder, diffusion transformer, visual-evidence index, contrastive retrieval, single-feature steering
+**Keywords**: sparse autoencoder, diffusion transformer, visual-evidence index, contrastive retrieval, single-feature steering  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/](https://en.papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/)  
 
 ## TL;DR
 D-Scope aggregates the highly activating image patches of each diffusion transformer (DiT) sparse autoencoder (SAE) feature into an activation-weighted SigLIP 2 visual centroid, enabling text queries to retrieve single decoder directions for spatially masked steering without per-feature text annotations or target-generation activations and recovering up to 86% of Oracle Dense regional target-alignment gain across 1,000 fine-grained cases.

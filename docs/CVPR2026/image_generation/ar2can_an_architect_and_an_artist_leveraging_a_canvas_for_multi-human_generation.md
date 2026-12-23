@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f13ed08524d364f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ar2Can: An Architect and an Artist Leveraging a Canvas for Multi-Human Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22690](https://arxiv.org/abs/2511.22690)  
 **Code**: [https://qualcomm-ai-research.github.io/ar2can/](https://qualcomm-ai-research.github.io/ar2can/)  
 **Area**: Image Generation / Multi-Human Image Generation  
-**Keywords**: Multi-Human Generation, Identity Preservation, Spatial Planning, GRPO, Reinforcement Learning
+**Keywords**: Multi-Human Generation, Identity Preservation, Spatial Planning, GRPO, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/](https://en.papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/)  
 
 ## TL;DR
 Ar2Can proposes decomposing multi-human image generation into two stages: spatial planning (Architect) and identity-preserving rendering (Artist). By utilizing GRPO reinforcement learning combined with a spatial-anchored face reward function based on Hungarian matching to train the Artist model, it achieves an identity preservation score of 68.2 and a count accuracy of 90.2 on the MultiHuman-Testbench, significantly surpassing all baselines.

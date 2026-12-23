@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f1360c1326fd19b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/q-dit_accurate_post-training_quantization_for_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/q-dit_accurate_post-training_quantization_for_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-DiT: Accurate Post-Training Quantization for Diffusion Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.17343](https://arxiv.org/abs/2406.17343)  
 **Code**: [GitHub](https://github.com/Juanerx/Q-DiT)  
 **Area**: Image Generation / Model Compression  
-**Keywords**: Diffusion Transformer Quantization, Post-Training Quantization, Dynamic Activation Quantization, Group-grain Allocation, DiT Acceleration
+**Keywords**: Diffusion Transformer Quantization, Post-Training Quantization, Dynamic Activation Quantization, Group-grain Allocation, DiT Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/q-dit_accurate_post-training_quantization_for_diffusion_transformers/](https://en.papernotes.org/CVPR2025/model_compression/q-dit_accurate_post-training_quantization_for_diffusion_transformers/)  
 
 ## TL;DR
 

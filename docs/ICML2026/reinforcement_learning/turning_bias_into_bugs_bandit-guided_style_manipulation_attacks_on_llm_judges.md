@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8744b685d525184a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turning Bias into Bugs: Bandit-Guided Style Manipulation Attacks on LLM Judges
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26156](https://arxiv.org/abs/2605.26156)  
 **Code**: https://github.com/xianglinyang/llm-as-a-judge-attack  
 **Area**: AI Safety / LLM Evaluation / Adversarial Attacks  
-**Keywords**: LLM-as-a-Judge, Style Bias, Contextual Bandit, LinUCB, Black-box Attack
+**Keywords**: LLM-as-a-Judge, Style Bias, Contextual Bandit, LinUCB, Black-box Attack  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/](https://en.papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/)  
 
 ## TL;DR
 Treating known style preferences of LLM judges (verbosity, lists, emojis, etc.) as an attack surface that can be systematically exploited, the authors model the attack as a contextual bandit. Using LinUCB, they adaptively select from 8 semantic-preserving style rewriting actions within a 25-query budget, achieving an attack success rate of $>65\%$ and score inflation of $+1 \sim 2$ points (on a 9-point scale) across 5 mainstream judges while bypassing style control defenses.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74e20e16f8aad3c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/efficient_transfer_learning_for_video-language_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/efficient_transfer_learning_for_video-language_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Transfer Learning for Video-language Foundation Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.11223](https://arxiv.org/abs/2411.11223)  
 **Code**: [https://github.com/chenhaoxing/ETL4Video](https://github.com/chenhaoxing/ETL4Video)  
 **Area**: Video Understanding  
-**Keywords**: Parameter-Efficient Fine-Tuning, Video Action Recognition, Multimodal Adapter, Transfer Learning, Generalization Ability
+**Keywords**: Parameter-Efficient Fine-Tuning, Video Action Recognition, Multimodal Adapter, Transfer Learning, Generalization Ability  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/efficient_transfer_learning_for_video-language_foundation_models/](https://en.papernotes.org/CVPR2025/video_understanding/efficient_transfer_learning_for_video-language_foundation_models/)  
 
 ## TL;DR
 

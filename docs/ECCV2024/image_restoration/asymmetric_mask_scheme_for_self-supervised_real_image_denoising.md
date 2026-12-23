@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb9f1bbb0c4b830b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asymmetric Mask Scheme for Self-supervised Real Image Denoising
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.06514](https://arxiv.org/abs/2407.06514)  
 **Code**: [lll143653/amsnet](https://github.com/lll143653/amsnet)  
 **Area**: Image Restoration  
-**Keywords**: self-supervised denoising, blind spot network, mask strategy, real image denoising, asymmetric scheme
+**Keywords**: self-supervised denoising, blind spot network, mask strategy, real image denoising, asymmetric scheme  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/](https://en.papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/)  
 
 ## TL;DR
 

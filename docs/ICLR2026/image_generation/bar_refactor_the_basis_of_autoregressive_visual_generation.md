@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0c10cbb833e2e4d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAR: Refactor the Basis of Autoregressive Visual Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0c10cbb833e2e4d8
 **Code**: TBD  
 **Area**: Image Generation / Autoregressive Visual Generation  
 **Keywords**: Autoregressive Generation, Basis Transform, Next-Basis Prediction, Learnable Token Order, ImageNet  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/](https://en.papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/)  
 
 ## TL;DR
 BAR abstracts the concept of "token sequences" in autoregressive image generation as "projections of image vectors onto a set of basis vectors." By utilizing an end-to-end learnable linear transformation matrix $A$, it unifies various manually designed prediction units and orders (such as VAR/xAR/RAR/PAR/FAR). The model learns the optimal basis automatically, achieving an FID of 1.15 on ImageNet-256.

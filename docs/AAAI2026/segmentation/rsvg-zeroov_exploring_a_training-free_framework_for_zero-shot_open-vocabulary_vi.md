@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80b76b798fc3a7b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/rsvg-zeroov_exploring_a_training-free_framework_for_zero-shot_open-vocabulary_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/rsvg-zeroov_exploring_a_training-free_framework_for_zero-shot_open-vocabulary_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # RSVG-ZeroOV: Exploring a Training-Free Framework for Zero-Shot Open-Vocabulary Visual Grounding in Remote Sensing Images
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.18711](https://arxiv.org/abs/2509.18711)  
 **Code**: N/A  
 **Area**: Segmentation
-**Keywords**: Remote sensing visual grounding, zero-shot, open-vocabulary, diffusion model, training-free
+**Keywords**: Remote sensing visual grounding, zero-shot, open-vocabulary, diffusion model, training-free  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/rsvg-zeroov_exploring_a_training-free_framework_for_zero-shot_open-vocabulary_vi/](https://en.papernotes.org/AAAI2026/segmentation/rsvg-zeroov_exploring_a_training-free_framework_for_zero-shot_open-vocabulary_vi/)  
 
 ## TL;DR
 

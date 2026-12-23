@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5215dd5f0da70fd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_reproduction_a_paired-task_framework_for_assessing_llm_comprehension_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_reproduction_a_paired-task_framework_for_assessing_llm_comprehension_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Reproduction: A Paired-Task Framework for Assessing LLM Comprehension and Creativity in Literary Translation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18169](https://arxiv.org/abs/2604.18169)  
 **Code**: [github](https://github.com/NL2G/Beyond-Reproduction)  
 **Area**: LLM Evaluation  
-**Keywords**: Literary Translation, Translational Creativity, Source Text Comprehension, LLM Evaluation, Paired-Task Framework
+**Keywords**: Literary Translation, Translational Creativity, Source Text Comprehension, LLM Evaluation, Paired-Task Framework  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/beyond_reproduction_a_paired-task_framework_for_assessing_llm_comprehension_and_/](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_reproduction_a_paired-task_framework_for_assessing_llm_comprehension_and_/)  
 
 ## TL;DR
 

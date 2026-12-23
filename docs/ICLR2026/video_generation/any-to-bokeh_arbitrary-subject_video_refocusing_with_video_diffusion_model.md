@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51bc301dd0fc24a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any-to-Bokeh: Arbitrary-Subject Video Refocusing with Video Diffusion Model
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=h05AulYT7g](https://openreview.net/forum?id=h05AulYT7g)  
 **Code**: TBD (Project page provided in paper)  
 **Area**: Video Generation / Diffusion Models / Computational Photography  
-**Keywords**: Video Refocusing, Multi-Plane Image (MPI), Single-step Diffusion, Focal Plane Control, Temporal Consistency
+**Keywords**: Video Refocusing, Multi-Plane Image (MPI), Single-step Diffusion, Focal Plane Control, Temporal Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/](https://en.papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/)  
 
 ## TL;DR
 Any-to-Bokeh models video refocusing/bokeh rendering as a **single-step** video diffusion process guided by a focal-plane adaptive MPI geometric prior. It allows users to freely specify the focal plane and blur intensity for any input video, addressing temporal flickering via three-stage progressive training and weighted overlapping inference, outperforming previous image/MPI bokeh methods on both synthetic and real-world data.

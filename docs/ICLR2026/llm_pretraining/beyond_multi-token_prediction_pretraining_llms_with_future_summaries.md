@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41395cd8a7f14f9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_multi-token_prediction_pretraining_llms_with_future_summaries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_multi-token_prediction_pretraining_llms_with_future_summaries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Multi-Token Prediction: Pretraining LLMs with Future Summaries
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aeYIFVn4vb](https://openreview.net/forum?id=aeYIFVn4vb)  
 **Code**: To be confirmed  
 **Area**: LLM Pretraining / Pretraining Objectives  
-**Keywords**: Pretraining objectives, multi-token prediction, teacher forcing, reverse language model, future summaries
+**Keywords**: Pretraining objectives, multi-token prediction, teacher forcing, reverse language model, future summaries  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_multi-token_prediction_pretraining_llms_with_future_summaries/](https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_multi-token_prediction_pretraining_llms_with_future_summaries/)  
 
 ## TL;DR
 This paper proposes **Future Summary Prediction (FSP)**: adding an auxiliary head to the standard next-token prediction to predict a **compact summary of a long-range future sequence** (instead of predicting future tokens one by one). Two summary construction methods are provided: a manual bag-of-words summary (FSP-BoW) and a learned summary distilled from a reverse language model (FSP-RevLM). Large-scale pretraining experiments at the 3B/8B scale demonstrate that FSP consistently outperforms Next-Token Prediction (NTP) and Multi-Token Prediction (MTP) on mathematical, reasoning, and coding tasks, with improvements up to 4–5 percentage points in mathematics.

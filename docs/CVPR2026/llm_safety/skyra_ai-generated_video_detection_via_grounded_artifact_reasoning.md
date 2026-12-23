@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dee4968d8750eb9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/skyra_ai-generated_video_detection_via_grounded_artifact_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/skyra_ai-generated_video_detection_via_grounded_artifact_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skyra: AI-Generated Video Detection via Grounded Artifact Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Skyra_AI-Generated_Video_Detection_via_Grounded_Artifact_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://joeleelyf.github.io/Skyra  
 **Area**: Safety  
-**Keywords**: AIGC Video Detection, Artifact Reasoning, MLLM, Reinforcement Learning, Interpretable Forensics
+**Keywords**: AIGC Video Detection, Artifact Reasoning, MLLM, Reinforcement Learning, Interpretable Forensics  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/skyra_ai-generated_video_detection_via_grounded_artifact_reasoning/](https://en.papernotes.org/CVPR2026/llm_safety/skyra_ai-generated_video_detection_via_grounded_artifact_reasoning/)  
 
 ## TL;DR
 Skyra transforms AI-generated video detection from black-box binary classification into interpretable artifact reasoning. It utilizes a cold-start SFT phase on the manually annotated ViF-CoT-4K dataset to teach MLLMs to spatio-temporally locate and explain artifacts. This is followed by GRPO reinforcement learning with asymmetric rewards to encourage active artifact discovery, achieving a 26.73% absolute accuracy improvement over the second-best method on the ViF-Bench.

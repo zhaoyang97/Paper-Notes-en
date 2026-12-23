@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8da5a3cf5c67fcd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Choice of Divergence: A Neglected Key to Mitigating Diversity Collapse in Reinforcement Learning with Verifiable Reward
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xPEsxcO7F7](https://openreview.net/forum?id=xPEsxcO7F7)  
 **Code**: https://github.com/seamoke/DPH-RL (Available)  
 **Area**: LLM Reasoning / Reinforcement Learning / RLVR  
-**Keywords**: RLVR, Diversity Collapse, f-divergence, Pass@k, Catastrophic Forgetting
+**Keywords**: RLVR, Diversity Collapse, f-divergence, Pass@k, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/)  
 
 ## TL;DR
 This paper identifies that the commonly used reverse-KL (mode-seeking) regularization in RLVR is the primary cause of Pass@k diversity collapse and catastrophic forgetting. It proposes using mass-covering f-divergences (forward-KL / JS) as a "review mechanism," combined with dataset partitioning and generator-based implementations, to simultaneously improve Pass@1 and Pass@k while preserving cross-domain capabilities in mathematics and SQL tasks.

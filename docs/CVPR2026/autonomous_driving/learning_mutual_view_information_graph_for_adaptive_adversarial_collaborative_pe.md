@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f0af58b16a9dfda1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_mutual_view_information_graph_for_adaptive_adversarial_collaborative_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_mutual_view_information_graph_for_adaptive_adversarial_collaborative_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Mutual View Information Graph for Adaptive Adversarial Collaborative Perception
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19596](https://arxiv.org/abs/2602.19596)  
 **Code**: [Available](https://github.com/yihangtao/MVIG)  
 **Area**: Autonomous Driving  
-**Keywords**: Collaborative Perception Security, Adversarial Attacks, Graph Neural Networks, Temporal Modeling, Autonomous Driving
+**Keywords**: Collaborative Perception Security, Adversarial Attacks, Graph Neural Networks, Temporal Modeling, Autonomous Driving  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/learning_mutual_view_information_graph_for_adaptive_adversarial_collaborative_pe/](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_mutual_view_information_graph_for_adaptive_adversarial_collaborative_pe/)  
 
 ## TL;DR
 

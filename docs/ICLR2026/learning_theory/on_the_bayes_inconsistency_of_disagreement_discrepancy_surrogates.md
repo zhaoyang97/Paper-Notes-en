@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b855dc9cd41ab61f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Bayes Inconsistency of Disagreement Discrepancy Surrogates
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VwCyRQJ51H](https://openreview.net/forum?id=VwCyRQJ51H)  
 **Code**: Reuses experimental code from Rosenfeld & Garg (2023); no independent repository provided.  
 **Area**: Learning Theory / Distribution Shift Generalization  
-**Keywords**: Disagreement discrepancy, surrogate loss, Bayes consistency, distribution shift, error bounds
+**Keywords**: Disagreement discrepancy, surrogate loss, Bayes consistency, distribution shift, error bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/](https://en.papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/)  
 
 ## TL;DR
 This paper proves that existing surrogate losses used for "disagreement discrepancy" are **not Bayes consistent** in multiclass ($K>2$) settings—optimizing the surrogate does not necessarily optimize the true objective. Accordingly, it designs a new disagreement loss $-\log(1-\sigma(s)_y)$, which, combined with cross-entropy, yields the **first provably Bayes consistent** surrogate. This surrogate is more reliable for downstream tasks like error bound estimation and harmful shift detection.

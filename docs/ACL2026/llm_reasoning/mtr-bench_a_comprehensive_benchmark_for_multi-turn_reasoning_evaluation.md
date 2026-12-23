@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b551da4c98c91821
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTR-Bench: A Comprehensive Benchmark for Multi-Turn Reasoning Evaluation
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: b551da4c98c91821
 **Code**: https://github.com/LittleCirc1e/mtr_bench  
 **Area**: LLM Reasoning / Multi-turn Interactive Evaluation  
 **Keywords**: Multi-turn reasoning, automatic evaluation, interactive environment, difficulty stratification, reasoning pattern analysis  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/](https://en.papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/)  
 
 ## TL;DR
 MTR-Bench constructs an automated multi-turn reasoning evaluation framework comprising 4 categories, 40 tasks, and 3,600 instances, demonstrating that current frontier reasoning models remain unreliable in interactive and dynamic feedback environments.

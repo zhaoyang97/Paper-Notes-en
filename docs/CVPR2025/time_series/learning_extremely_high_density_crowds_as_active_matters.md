@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5c0b729e6eaa2a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Extremely High Density Crowds as Active Matters
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12168](https://arxiv.org/abs/2503.12168)  
 **Code**: None  
 **Area**: Time-series Analysis / Crowd Dynamics  
-**Keywords**: High-density crowd, active matter, Material Point Method, Neural Stochastic Differential Equations, optical flow prediction
+**Keywords**: High-density crowd, active matter, Material Point Method, Neural Stochastic Differential Equations, optical flow prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/](https://en.papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/)  
 
 ## TL;DR
 This paper models extremely high-density crowds ($\ge 5 \text{ people/m}^2$) as active matter, proposing a neural stochastic differential equation system that combines a novel "crowd material" stress model with Toner-Tu active forces. The system learns and predicts crowd dynamics directly from in-the-wild video optical flow using a hybrid Eulerian-Lagrangian CrowdMPM framework.

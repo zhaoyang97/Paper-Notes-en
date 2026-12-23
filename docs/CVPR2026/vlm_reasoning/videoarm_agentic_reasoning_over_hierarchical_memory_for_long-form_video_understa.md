@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12f3842feefcf6e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoARM: Agentic Reasoning over Hierarchical Memory for Long-Form Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.12360](https://arxiv.org/abs/2512.12360)  
 **Code**: [https://milvlg.github.io/videoarm/](https://milvlg.github.io/videoarm/)  
 **Area**: Video Understanding / LLM Agent  
-**Keywords**: Long-form Video Understanding, Agentic Reasoning, Hierarchical Memory, Coarse-to-Fine Reasoning, Token Efficiency
+**Keywords**: Long-form Video Understanding, Agentic Reasoning, Hierarchical Memory, Coarse-to-Fine Reasoning, Token Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/](https://en.papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/)  
 
 ## TL;DR
 VideoARM proposes an agentic reasoning paradigm based on Hierarchical Multimodal Memory (HM3). Through an adaptive cycle of "observe-think-act-memorize" and a coarse-to-fine tool-use strategy, it surpasses SOTA on long-video understanding benchmarks while reducing token consumption to 1/34 of DVD.

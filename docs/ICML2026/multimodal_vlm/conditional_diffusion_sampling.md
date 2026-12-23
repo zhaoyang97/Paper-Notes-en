@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4436073f8b46f63d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/conditional_diffusion_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/conditional_diffusion_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Diffusion Sampling
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04013](https://arxiv.org/abs/2605.04013)  
 **Code**: https://github.com/Franblueee/conditional_diffusion_sampling  
 **Area**: Sampling algorithms / Diffusion models; MCMC; Bayesian inference  
-**Keywords**: Parallel Tempering, Conditional Interpolants, closed-form SDE, multimodal sampling, training-free
+**Keywords**: Parallel Tempering, Conditional Interpolants, closed-form SDE, multimodal sampling, training-free  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/conditional_diffusion_sampling/](https://en.papernotes.org/ICML2026/multimodal_vlm/conditional_diffusion_sampling/)  
 
 ## TL;DR
 This paper proposes Conditional Diffusion Sampling (CDS): by deriving a class of conditional interpolants, an **exact closed-form SDE** for unnormalized target distributions is obtained (without needing neural network approximation). Parallel Tempering (PT) is then used to efficiently sample the initial distribution of this SDE—combining PT's global exploration capability with the diffusion process's local refinement ability. Across 8 target distributions and 4 task categories, it outperforms traditional MCMC, training-free MCMC, and neural samplers with fewer density evaluations.

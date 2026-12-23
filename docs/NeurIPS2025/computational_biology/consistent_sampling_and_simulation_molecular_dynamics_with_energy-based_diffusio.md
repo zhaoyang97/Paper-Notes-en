@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ceb422021d81958
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/consistent_sampling_and_simulation_molecular_dynamics_with_energy-based_diffusio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/consistent_sampling_and_simulation_molecular_dynamics_with_energy-based_diffusio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Sampling and Simulation: Molecular Dynamics with Energy-Based Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.17139](https://arxiv.org/abs/2506.17139)  
 **Code**: [https://github.com/noegroup/ScoreMD](https://github.com/noegroup/ScoreMD)  
 **Area**: Molecular Dynamics / Diffusion Models
-**Keywords**: Diffusion Models, Molecular Dynamics Simulation, Fokker-Planck Equation, Energy-Based Models, Coarse-Graining
+**Keywords**: Diffusion Models, Molecular Dynamics Simulation, Fokker-Planck Equation, Energy-Based Models, Coarse-Graining  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/consistent_sampling_and_simulation_molecular_dynamics_with_energy-based_diffusio/](https://en.papernotes.org/NeurIPS2025/computational_biology/consistent_sampling_and_simulation_molecular_dynamics_with_energy-based_diffusio/)  
 
 ## TL;DR
 

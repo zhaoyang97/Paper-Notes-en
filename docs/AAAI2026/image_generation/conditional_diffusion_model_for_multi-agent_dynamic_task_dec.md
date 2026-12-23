@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8302f30ff91c36ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Diffusion Model for Multi-Agent Dynamic Task Decomposition
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13137](https://arxiv.org/abs/2511.13137)  
 **Code**: None (based on PyMARL)  
 **Area**: Image Generation
-**Keywords**: Task Decomposition, Conditional Diffusion Model, Action Semantic Representation, Value Decomposition, CTDE
+**Keywords**: Task Decomposition, Conditional Diffusion Model, Action Semantic Representation, Value Decomposition, CTDE  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/](https://en.papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/)  
 
 ## TL;DR
 This paper proposes CD3T, a two-level hierarchical MARL framework that employs a conditional diffusion model to learn action semantic representations $z_a^i$ (conditioned on observations and other agents' actions to predict next observations and rewards), obtains subtask partitions via k-means clustering, and uses a high-level subtask selector combined with a low-level policy operating over a restricted action space. CD3T significantly outperforms all baselines on Super Hard scenarios in SMAC.

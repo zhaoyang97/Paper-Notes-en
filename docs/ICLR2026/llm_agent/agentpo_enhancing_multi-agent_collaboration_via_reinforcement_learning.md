@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 443f28adf0d39ff9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/agentpo_enhancing_multi-agent_collaboration_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/agentpo_enhancing_multi-agent_collaboration_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentPO: Enhancing Multi-Agent Collaboration via Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5L8uyzjn2l](https://openreview.net/forum?id=5L8uyzjn2l)  
 **Code**: https://github.com/sunlin-ai/agentpo  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent collaboration, GRPO, Collaborative optimization, Fixed topology, Mathematical reasoning
+**Keywords**: Multi-agent collaboration, GRPO, Collaborative optimization, Fixed topology, Mathematical reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/agentpo_enhancing_multi-agent_collaboration_via_reinforcement_learning/](https://en.papernotes.org/ICLR2026/llm_agent/agentpo_enhancing_multi-agent_collaboration_via_reinforcement_learning/)  
 
 ## TL;DR
 Instead of searching for multi-agent topologies, AgentPO freezes a powerful Actor within a fixed topology and uses Reinforcement Learning (GRPO) to train a lightweight Collaborator to learn "how to assist teammates." With only 500 training samples and 7.8% of the inference overhead of EvoAgent, it consistently outperforms strong baselines like Role Assignment and EvoAgent across multiple mathematical reasoning benchmarks.

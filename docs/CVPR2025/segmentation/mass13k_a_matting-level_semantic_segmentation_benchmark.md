@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8226e863b517277d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/mass13k_a_matting-level_semantic_segmentation_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/mass13k_a_matting-level_semantic_segmentation_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaSS13K: A Matting-level Semantic Segmentation Benchmark
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18364](https://arxiv.org/abs/2503.18364)  
 **Code**: [https://github.com/xiechenxi99/MaSS13K](https://github.com/xiechenxi99/MaSS13K)  
 **Area**: Semantic Segmentation  
-**Keywords**: High-Resolution Segmentation, Matting-Level Annotation, Semantic Segmentation Benchmark, Boundary Quality, Pixel Decoder
+**Keywords**: High-Resolution Segmentation, Matting-Level Annotation, Semantic Segmentation Benchmark, Boundary Quality, Pixel Decoder  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/mass13k_a_matting-level_semantic_segmentation_benchmark/](https://en.papernotes.org/CVPR2025/segmentation/mass13k_a_matting-level_semantic_segmentation_benchmark/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-12-18
 content_hash: fd9015810665a47e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/) for clean math rendering, diagrams, and cross-venue search.
+
 # Isomorphism Is Not Enough: An Agentic Audit of Verified Code Generation in Lean
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: fd9015810665a47e
 **OpenReview**: [https://openreview.net/forum?id=vpeBqISgks](https://openreview.net/forum?id=vpeBqISgks)  
 **Code**: [https://github.com/barabbs/IsomorphismNotEnough](https://github.com/barabbs/IsomorphismNotEnough)  
 **Area**: Code Intelligence  
-**Keywords**: verified code generation, Lean 4, agentic audit, autoformalization evaluation, isomorphism scoring
+**Keywords**: verified code generation, Lean 4, agentic audit, autoformalization evaluation, isomorphism scoring  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/](https://en.papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/)  
 
 ## TL;DR
 Using three independent agentic stacks (Claude Opus 4.6, GPT-5.4, and Kimi K2.5), this paper audits all 161 entries of the Clever Lean 4 verified code generation benchmark, uncovering arguably erroneous reference specifications in 80 entries, fixed-component infeasibilities in 4, and valid semantic divergences in 13, while showing that frontier agents already achieve up to 96.2% end-to-end success on sound premises and exposing fundamental limitations of single-reference isomorphism scoring.

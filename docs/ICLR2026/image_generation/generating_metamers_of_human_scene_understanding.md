@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 59fb42305582a311
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/generating_metamers_of_human_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/generating_metamers_of_human_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Metamers of Human Scene Understanding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 59fb42305582a311
 **Code**: [https://rainarit.github.io/metamergen/](https://rainarit.github.io/metamergen/)  
 **Area**: Image Generation / Computational Cognitive Science  
 **Keywords**: Scene Metamer, Gaze-guided Generation, Latent Diffusion, DINOv2, Foveal-peripheral Vision, Behavioral Experiment  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/generating_metamers_of_human_scene_understanding/](https://en.papernotes.org/ICLR2026/image_generation/generating_metamers_of_human_scene_understanding/)  
 
 ## TL;DR
 MetamerGen utilizes a dual-stream (foveal + peripheral) conditioned latent diffusion model to synthesize "scenes as understood by the human brain" from a small number of fixation points during free viewing. Through "same/different" behavioral experiments, the authors identify **scene metamers**—images judged as "identical" by human observers—to decompose which levels of visual features determine human scene understanding.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fda109bd3495d6f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/red-teaming_llm_multi-agent_systems_via_communication_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/red-teaming_llm_multi-agent_systems_via_communication_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Red-Teaming LLM Multi-Agent Systems via Communication Attacks
 
 **Conference**: ACL2025  
 **arXiv**: [2502.14847](https://arxiv.org/abs/2502.14847)  
 **Code**: To be released  
 **Area**: LLM/NLP  
-**Keywords**: multi-agent systems, red teaming, communication attack, man-in-the-middle, LLM safety
+**Keywords**: multi-agent systems, red teaming, communication attack, man-in-the-middle, LLM safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/red-teaming_llm_multi-agent_systems_via_communication_attacks/](https://en.papernotes.org/ACL2025/llm_nlp/red-teaming_llm_multi-agent_systems_via_communication_attacks/)  
 
 ## TL;DR
 

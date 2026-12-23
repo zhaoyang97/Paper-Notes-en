@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaa58e0769410435
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/svagent_storyline_guided_long_video_understanding_via_cross_modal_multi_agent_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/svagent_storyline_guided_long_video_understanding_via_cross_modal_multi_agent_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVAgent: Storyline-Guided Long Video Understanding via Cross-Modal Multi-Agent Collaboration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.05079](https://arxiv.org/abs/2604.05079)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: long video QA, multi-agent, storyline, cross-modal reasoning, DPP
+**Keywords**: long video QA, multi-agent, storyline, cross-modal reasoning, DPP  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/svagent_storyline_guided_long_video_understanding_via_cross_modal_multi_agent_collaboration/](https://en.papernotes.org/CVPR2026/video_understanding/svagent_storyline_guided_long_video_understanding_via_cross_modal_multi_agent_collaboration/)  
 
 ## TL;DR
 

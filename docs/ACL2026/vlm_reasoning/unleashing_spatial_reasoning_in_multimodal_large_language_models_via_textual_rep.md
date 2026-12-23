@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e421117660416b69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: Unleashing Spatial Reasoning in Multimodal Large Language Models via Textual Representation Guided Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.23404](https://arxiv.org/abs/2603.23404)  
 **Code**: [https://trace-reasoning.github.io](https://trace-reasoning.github.io)  
 **Area**: Multimodal VLM / Spatial Reasoning  
-**Keywords**: Spatial Reasoning, Multimodal Large Language Models, Textual Representation, Egocentric Video, Prompt Engineering
+**Keywords**: Spatial Reasoning, Multimodal Large Language Models, Textual Representation, Egocentric Video, Prompt Engineering  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/](https://en.papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4119524f7a6a1749
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Digitizing Nepal's Written Heritage: A Comprehensive HTR Pipeline for Old Nepali Manuscripts
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.17111](https://arxiv.org/abs/2512.17111)  
 **Code**: https://github.com/anjalisarawgi/nepOCR/ (Available)  
 **Area**: Multilingual / OCR / Low-Resource Document Recognition  
-**Keywords**: HTR, Devanagari, Low-resource, TrOCR, Three-stage Transfer Learning, Data Augmentation
+**Keywords**: HTR, Devanagari, Low-resource, TrOCR, Three-stage Transfer Learning, Data Augmentation  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/](https://en.papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/)  
 
 ## TL;DR
 This is the first end-to-end **Handwritten Text Recognition (HTR)** pipeline for Old Nepali. By employing a "Synthetic Devanagari → Printed Nagari → Old Nepali Manuscripts" three-stage transfer learning curriculum, $8\times$ data augmentation with 20 techniques, byte-level BPE, and a script-aware decoder, the CER is reduced from a fine-tuned TrOCR baseline of $9.6\%$ to **$4.9\%$**. The code, models, and a Streamlit web application are open-sourced.

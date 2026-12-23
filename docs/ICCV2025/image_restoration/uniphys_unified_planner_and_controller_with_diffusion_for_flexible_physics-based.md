@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82b8920771af4360
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPhys: Unified Planner and Controller with Diffusion for Flexible Physics-Based Character Control
 
 **Conference**: ICCV 2025  
 **arXiv**: [2504.12540](https://arxiv.org/abs/2504.12540)  
 **Code**: [Project Page](https://wuyan01.github.io/uniphys-project/)  
 **Area**: Image Restoration (Note: This paper actually belongs to the physics-based character control domain; the categorization under image restoration may be erroneous.)  
-**Keywords**: Physics-based character control, diffusion model, behavior cloning, Diffusion Forcing, text-driven control
+**Keywords**: Physics-based character control, diffusion model, behavior cloning, Diffusion Forcing, text-driven control  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/](https://en.papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/)  
 
 ## TL;DR
 

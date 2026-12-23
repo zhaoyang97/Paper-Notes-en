@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90109890a76cea8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # RNED: Rotary Number Encoding and Decoding for Medical VLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RNED_Rotary_Number_Encoding_and_Decoding_for_Medical_VLMs_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Medical VLM, Numerical Encoding, Rotary Encoding, Score-Matching, Quantitative Prediction
+**Keywords**: Medical VLM, Numerical Encoding, Rotary Encoding, Score-Matching, Quantitative Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/)  
 
 ## TL;DR
 To address the inherent weakness of medical VLMs in "numerical prediction," this paper proposes RNED: the encoding side follows the RoPE paradigm by using a "value-dependent rotary matrix" to rotate a scalar into a dedicated `[NUM]` token (norm-preserving, order-preserving, wide range), while the decoding side employs score-matching to retrieve continuous values from hidden states. It consistently outperforms existing VLM baselines on radiology measurement estimation and medical visual grounding tasks.

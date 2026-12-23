@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b634112d13ece431
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/imanip_skill-incremental_learning_for_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/imanip_skill-incremental_learning_for_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # iManip: Skill-Incremental Learning for Robotic Manipulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07087](https://arxiv.org/abs/2503.07087)  
 **Code**: Coming soon  
 **Area**: Robotics
-**Keywords**: Incremental learning, robotic manipulation, catastrophic forgetting, temporal replay, scalable Transformer
+**Keywords**: Incremental learning, robotic manipulation, catastrophic forgetting, temporal replay, scalable Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/imanip_skill-incremental_learning_for_robotic_manipulation/](https://en.papernotes.org/ICCV2025/robotics/imanip_skill-incremental_learning_for_robotic_manipulation/)  
 
 ## TL;DR
 

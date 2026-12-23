@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5999504449d9399
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/graph_learning/universal_scene_graph_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/graph_learning/universal_scene_graph_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Scene Graph Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15005](https://arxiv.org/abs/2503.15005)  
 **Code**: None  
 **Area**: Graph Learning / Scene Graph Generation  
-**Keywords**: Universal Scene Graph, Cross-Modal Alignment, Multimodal Scene Understanding, Scene Graph Parsing, Text-Centric Contrastive Learning
+**Keywords**: Universal Scene Graph, Cross-Modal Alignment, Multimodal Scene Understanding, Scene Graph Parsing, Text-Centric Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/graph_learning/universal_scene_graph_generation/](https://en.papernotes.org/CVPR2025/graph_learning/universal_scene_graph_generation/)  
 
 ## TL;DR
 This paper proposes the Universal Scene Graph (USG) representation and its parser USG-Par, which generates a unified scene graph from arbitrary combinations of modalities (images, text, video, 3D) using a cross-modal object associator and text-centric scene contrastive learning, capturing both modality-invariant and modality-specific scene semantics.

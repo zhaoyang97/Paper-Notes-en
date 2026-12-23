@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed3c1ae230ee4cf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ellipsoidal Time Series Forecasting
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.17370](https://arxiv.org/abs/2505.17370)  
 **Code**: None  
 **Area**: Time Series Forecasting / Optimal Transport / Dynamical Systems  
-**Keywords**: Long-term Forecasting, SPD Jacobian, Brenier’s Theorem, Ellipsoidal Transport, Non-stationary Robustness
+**Keywords**: Long-term Forecasting, SPD Jacobian, Brenier’s Theorem, Ellipsoidal Transport, Non-stationary Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/](https://en.papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/)  
 
 ## TL;DR
 Fern reformulates long-term time series forecasting (LTSF) as "optimal transport from a fixed Gaussian source to a data-dependent ellipsoid." By leveraging Brenier’s Theorem, it restricts the search space to the Symmetric Positive Definite (SPD) Jacobian class. Utilizing low-rank spectral decomposition via Householder reflections, it reduces computational complexity from $O(n^3)$ to $O(Rn)$ and achieves up to a 790× stability improvement over baselines like DLinear and Koopa in non-stationary shock scenarios.

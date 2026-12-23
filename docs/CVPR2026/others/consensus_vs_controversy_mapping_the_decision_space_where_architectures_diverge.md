@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 405faa8f1289dd49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consensus vs. Controversy: Mapping the Decision Space Where Architectures Diverge
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Consensus_vs._Controversy_Mapping_the_Decision_Space_Where_Architectures_Diverge_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Model Analysis / Architectural Inductive Bias  
-**Keywords**: Architectural Discrepancy Analysis, Controversy Space, Ensemble Construction, Inductive Bias, ImageNet
+**Keywords**: Architectural Discrepancy Analysis, Controversy Space, Ensemble Construction, Inductive Bias, ImageNet  
+**Web**: [https://en.papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/](https://en.papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/)  
 
 ## TL;DR
 The authors perform "disagreement forensics" on ImageNet using 12 pre-trained models from three major families (CNN, ViT, and MLP-Mixer). They find that while overall accuracies are nearly identical (mean 79.9%), architectural differences are concentrated in the most controversial 10% of images. This "controversial subset" exhibits ~4.5x higher disagreement than the "consensus subset," and intra-family consistency is significantly higher than inter-family, providing actionable guidance for model selection and ensemble construction.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 575dd8fe55cc31eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/guiding_noisy_label_conditional_diffusion_models_with_score-based_discriminator_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/guiding_noisy_label_conditional_diffusion_models_with_score-based_discriminator_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guiding Noisy Label Conditional Diffusion Models with Score-based Discriminator Correction
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.19581](https://arxiv.org/abs/2508.19581)  
 **Code**: N/A  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Noisy Labels, Discriminator Guidance, Inference-time Correction, Conditional Diffusion Models, Score-based Correction
+**Keywords**: Noisy Labels, Discriminator Guidance, Inference-time Correction, Conditional Diffusion Models, Score-based Correction  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/guiding_noisy_label_conditional_diffusion_models_with_score-based_discriminator_/](https://en.papernotes.org/ICCV2025/image_generation/guiding_noisy_label_conditional_diffusion_models_with_score-based_discriminator_/)  
 
 ## TL;DR
 

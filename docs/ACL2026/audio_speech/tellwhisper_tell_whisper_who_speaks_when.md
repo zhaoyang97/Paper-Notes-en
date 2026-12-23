@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6df2bcfd19e4da4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/tellwhisper_tell_whisper_who_speaks_when/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/tellwhisper_tell_whisper_who_speaks_when/) for clean math rendering, diagrams, and cross-venue search.
+
 # TellWhisper: Tell Whisper Who Speaks When
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03712](https://arxiv.org/abs/2601.03712)  
 **Code**: [Project Homepage](https://walker-hyf.github.io/TellWhisper)  
 **Area**: Audio & Speech  
-**Keywords**: Multi-speaker Speech Recognition, Speaker Diarization, Rotary Positional Embedding, Hyperbolic Space Classification, Whisper
+**Keywords**: Multi-speaker Speech Recognition, Speaker Diarization, Rotary Positional Embedding, Hyperbolic Space Classification, Whisper  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/tellwhisper_tell_whisper_who_speaks_when/](https://en.papernotes.org/ACL2026/audio_speech/tellwhisper_tell_whisper_who_speaks_when/)  
 
 ## TL;DR
 

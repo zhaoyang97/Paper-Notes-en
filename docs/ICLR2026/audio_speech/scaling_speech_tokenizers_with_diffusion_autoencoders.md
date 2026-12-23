@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc671f076edc8e8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/scaling_speech_tokenizers_with_diffusion_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/scaling_speech_tokenizers_with_diffusion_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Speech Tokenizers with Diffusion Autoencoders
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.06602](https://arxiv.org/abs/2602.06602)  
 **Code**: None (Demo: [https://sitok-demo.github.io/](https://sitok-demo.github.io/))  
 **Area**: Speech / Tokenization  
-**Keywords**: Speech Tokenizer, Diffusion Autoencoder, Semantic Regularization, Low Bitrate, CTC Loss
+**Keywords**: Speech Tokenizer, Diffusion Autoencoder, Semantic Regularization, Low Bitrate, CTC Loss  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/scaling_speech_tokenizers_with_diffusion_autoencoders/](https://en.papernotes.org/ICLR2026/audio_speech/scaling_speech_tokenizers_with_diffusion_autoencoders/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3c4cc09397d3f31e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/feedback-driven_recurrent_quantum_neural_network_universality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/feedback-driven_recurrent_quantum_neural_network_universality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feedback-driven Recurrent Quantum Neural Network Universality
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3c4cc09397d3f31e
 **Code**: None  
 **Area**: Physics  
 **Keywords**: quantum reservoir computing, recurrent quantum neural network, universal approximation, fading memory filter, NISQ  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/feedback-driven_recurrent_quantum_neural_network_universality/](https://en.papernotes.org/ICLR2026/physics/feedback-driven_recurrent_quantum_neural_network_universality/)  
 
 ## TL;DR
 

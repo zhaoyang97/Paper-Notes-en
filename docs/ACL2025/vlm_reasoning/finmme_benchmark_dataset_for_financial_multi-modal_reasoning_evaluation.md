@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 840bb719ac2da930
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/finmme_benchmark_dataset_for_financial_multi-modal_reasoning_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/finmme_benchmark_dataset_for_financial_multi-modal_reasoning_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinMME: Benchmark Dataset for Financial Multi-Modal Reasoning Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24714](https://arxiv.org/abs/2505.24714)  
 **Code**: [https://github.com/luo-junyu/FinMME](https://github.com/luo-junyu/FinMME)  
 **Area**: Multimodal Large Language Model Evaluation / Financial NLP  
-**Keywords**: Multimodal Evaluation, Financial Benchmark, Hallucination Penalty, Chart Understanding, MLLM
+**Keywords**: Multimodal Evaluation, Financial Benchmark, Hallucination Penalty, Chart Understanding, MLLM  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/finmme_benchmark_dataset_for_financial_multi-modal_reasoning_evaluation/](https://en.papernotes.org/ACL2025/vlm_reasoning/finmme_benchmark_dataset_for_financial_multi-modal_reasoning_evaluation/)  
 
 ## TL;DR
 

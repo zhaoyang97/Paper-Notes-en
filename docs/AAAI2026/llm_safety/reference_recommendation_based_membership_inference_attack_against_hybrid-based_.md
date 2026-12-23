@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68133bf2feaee0cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/reference_recommendation_based_membership_inference_attack_against_hybrid-based_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/reference_recommendation_based_membership_inference_attack_against_hybrid-based_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reference Recommendation based Membership Inference Attack against Hybrid-based Recommender Systems
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.09442](https://arxiv.org/abs/2512.09442)  
 **Code**: None (implementation code is provided in the appendix)  
 **Area**: Safety  
-**Keywords**: Membership Inference Attack, Hybrid-based Recommender Systems, Reference Recommendation, Relative Membership Metric, Privacy Attacks
+**Keywords**: Membership Inference Attack, Hybrid-based Recommender Systems, Reference Recommendation, Relative Membership Metric, Privacy Attacks  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/reference_recommendation_based_membership_inference_attack_against_hybrid-based_/](https://en.papernotes.org/AAAI2026/llm_safety/reference_recommendation_based_membership_inference_attack_against_hybrid-based_/)  
 
 ## TL;DR
 

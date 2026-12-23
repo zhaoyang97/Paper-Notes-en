@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17756394c5924fe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing the Arrow of Time in Large Multimodal Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03340](https://arxiv.org/abs/2506.03340)  
 **Code**: [Project Page](https://vision.cs.utexas.edu/projects/SeeAoT)  
 **Area**: Video Understanding / Multimodal Temporal Perception
-**Keywords**: Arrow of Time, Temporal Awareness in LMMs, Reinforcement Learning Fine-tuning, Video Understanding Benchmark, GRPO
+**Keywords**: Arrow of Time, Temporal Awareness in LMMs, Reinforcement Learning Fine-tuning, Video Understanding Benchmark, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/](https://en.papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/)  
 
 ## TL;DR
 

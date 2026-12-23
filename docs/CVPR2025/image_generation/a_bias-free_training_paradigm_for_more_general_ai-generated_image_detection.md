@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c8cae9976c8307e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/a_bias-free_training_paradigm_for_more_general_ai-generated_image_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/a_bias-free_training_paradigm_for_more_general_ai-generated_image_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Bias-Free Training Paradigm for More General AI-generated Image Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.17671](https://arxiv.org/abs/2412.17671)  
 **Code**: [https://grip-unina.github.io/B-Free/](https://grip-unina.github.io/B-Free/)  
 **Area**: Image Generation  
-**Keywords**: AI-generated image detection, bias elimination, self-conditioned generation, content augmentation, CLIP fine-tuning
+**Keywords**: AI-generated image detection, bias elimination, self-conditioned generation, content augmentation, CLIP fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/a_bias-free_training_paradigm_for_more_general_ai-generated_image_detection/](https://en.papernotes.org/CVPR2025/image_generation/a_bias-free_training_paradigm_for_more_general_ai-generated_image_detection/)  
 
 ## TL;DR
 

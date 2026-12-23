@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 9d2ed15dda84b571
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/inter-passage_verification_for_multi-evidence_multi-answer_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/inter-passage_verification_for_multi-evidence_multi-answer_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inter-Passage Verification for Multi-evidence Multi-answer QA
 
 **Conference**: ACL 2025 Findings  
@@ -21,6 +24,7 @@ content_hash: 9d2ed15dda84b571
 **Code**: None  
 **Area**: Others  
 **Keywords**: Multi-answer QA, Inter-passage verification, Retrieval-augmented generation, Evidence synthesis, Fact-checking  
+**Web**: [https://en.papernotes.org/ACL2025/others/inter-passage_verification_for_multi-evidence_multi-answer_qa/](https://en.papernotes.org/ACL2025/others/inter-passage_verification_for_multi-evidence_multi-answer_qa/)  
 
 ## TL;DR
 

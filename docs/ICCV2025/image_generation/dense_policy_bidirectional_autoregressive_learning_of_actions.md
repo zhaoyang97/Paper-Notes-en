@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0050884bcf6a1f5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dense_policy_bidirectional_autoregressive_learning_of_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dense_policy_bidirectional_autoregressive_learning_of_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense Policy: Bidirectional Autoregressive Learning of Actions
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.13217](https://arxiv.org/abs/2503.13217)  
 **Code**: [https://selen-suyue.github.io/DspNet/](https://selen-suyue.github.io/DspNet/)  
 **Area**: Image Generation
-**Keywords**: autoregressive policy, bidirectional expansion, coarse-to-fine generation, diffusion policy, imitation learning
+**Keywords**: autoregressive policy, bidirectional expansion, coarse-to-fine generation, diffusion policy, imitation learning  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/dense_policy_bidirectional_autoregressive_learning_of_actions/](https://en.papernotes.org/ICCV2025/image_generation/dense_policy_bidirectional_autoregressive_learning_of_actions/)  
 
 ## TL;DR
 

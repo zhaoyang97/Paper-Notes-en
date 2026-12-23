@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87d42db8ab7f91a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/just_a_scratch_enhancing_llm_capabilities_for_self-harm_detection_through_intent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/just_a_scratch_enhancing_llm_capabilities_for_self-harm_detection_through_intent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Just a Scratch: Enhancing LLM Capabilities for Self-Harm Detection through Intent Refinement
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05073](https://arxiv.org/abs/2506.05073)  
 **Code**: [Resource Page](https://www.iitp.ac.in/%7eai-nlp-ml/resources.html#SHINES)  
 **Area**: LLM/NLP  
-**Keywords**: self-harm detection, intent classification, emoji interpretation, mental health, multitask learning
+**Keywords**: self-harm detection, intent classification, emoji interpretation, mental health, multitask learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/just_a_scratch_enhancing_llm_capabilities_for_self-harm_detection_through_intent/](https://en.papernotes.org/ACL2025/llm_nlp/just_a_scratch_enhancing_llm_capabilities_for_self-harm_detection_through_intent/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 026769cf857c58f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMSurgeon: Diagnosing Data Mixture of Large Language Models
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 026769cf857c58f7
 **Code**: Paper labels Code & Data: LLMSurgeon; specific URL not provided in the cache.  
 **Area**: LLM Transparency / Training Data Auditing / Model Governance  
 **Keywords**: Data mixture auditing, training corpus composition, label shift, confusion matrix, black-box auditing  
+**Web**: [https://en.papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/](https://en.papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/)  
 
 ## TL;DR
 LLMSurgeon formalizes the question "what data was this LLM trained on" as Data Mixture Surgery. By using the soft confusion matrix of a proxy classifier to invert the domain distribution within generated text, it estimates pre-training data mixture proportions while only requiring access to model outputs.

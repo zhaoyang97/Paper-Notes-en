@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9d4420378b283cf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/hilora_hierarchical_low-rank_adaptation_for_personalized_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/hilora_hierarchical_low-rank_adaptation_for_personalized_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_HiLoRA_Hierarchical_Low-Rank_Adaptation_for_Personalized_Federated_Learning_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Optimization  
-**Keywords**: Federated Learning, LoRA, Personalization, Hierarchical Adaptation, Subspace Clustering
+**Keywords**: Federated Learning, LoRA, Personalization, Hierarchical Adaptation, Subspace Clustering  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/hilora_hierarchical_low-rank_adaptation_for_personalized_federated_learning/](https://en.papernotes.org/CVPR2026/optimization/hilora_hierarchical_low-rank_adaptation_for_personalized_federated_learning/)  
 
 ## TL;DR
 HiLoRA decomposes the LoRA update of each client into a three-layer orthogonal subspace structure consisting of "root-cluster-leaf," which respectively capture global consensus, subgroup commonalities, and client personalization. Combined with an adaptive clustering mechanism based on LoRA subspace similarity, it achieves SOTA performance in both personalization and generalization to new clients on CIFAR-100 and DomainNet.

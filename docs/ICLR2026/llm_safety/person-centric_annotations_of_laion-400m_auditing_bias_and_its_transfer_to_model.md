@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: baad735d5dce9cf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Person-Centric Annotations of LAION-400M: Auditing Bias and Its Transfer to Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t3ZMiHhqXm](https://openreview.net/forum?id=t3ZMiHhqXm)  
 **Code**: Available (The paper states Code is available here; access to data with demographic attributes requires an application)  
 **Area**: Safety  
-**Keywords**: Dataset Bias, LAION-400M, Demographic Annotation, Bias Transfer, Sparse Autoencoders
+**Keywords**: Dataset Bias, LAION-400M, Demographic Annotation, Bias Transfer, Sparse Autoencoders  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/](https://en.papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/)  
 
 ## TL;DR
 The authors generated 276 million person bounding boxes with perceived gender/race labels and person-centric captions for the entire LAION-400M dataset. Using this first full-scale web data annotation, they audited systematic biases where "men, Black, and Middle Eastern individuals are over-associated with crime and negative content." Furthermore, they demonstrated that 60–70% of the gender bias in CLIP and Stable Diffusion can be directly predicted by a linear fit of the "gender-concept co-occurrence frequency" in the training data.

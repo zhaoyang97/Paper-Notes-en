@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15fb48abbcddc67c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaCX-MAE: Physiology-Augmented Chest X-Ray Masked Autoencoder
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01537](https://arxiv.org/abs/2606.01537)  
 **Code**: https://github.com/Lyce24/PACX-MAE (Available)  
 **Area**: Medical Imaging / Self-supervised Representation / Cross-modal Distillation  
-**Keywords**: Chest X-ray, MAE, Physiological Signal Distillation, ECG, Cross-modal Alignment
+**Keywords**: Chest X-ray, MAE, Physiological Signal Distillation, ECG, Cross-modal Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/](https://en.papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/)  
 
 ## TL;DR
 PaCX-MAE builds upon an MAE pre-trained chest X-ray ViT, using LoRA fine-tuning to treat ECG and laboratory test encoders as frozen teachers. Through dual distillation involving InfoNCE contrastive loss and cosine regression, "invisible physiological context" is injected into the image-only encoder. During inference, the model requires only chest X-rays to outperform the same-architecture MAE baseline across 9 downstream benchmarks, with significant gains on physiology-dependent tasks (MedMod +2.7 AUROC, VinDr +6.5 F1).

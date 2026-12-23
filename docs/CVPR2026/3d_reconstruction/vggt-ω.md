@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 34a8ef115c5769c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGGT-$\Omega$
 
 **Conference**: CVPR 2026 (Oral)  
 **arXiv**: [2605.15195](https://arxiv.org/abs/2605.15195)  
 **Code**: Project Page http://vggt-omega.github.io/ (Code Pending)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward Reconstruction, Register Attention, scene tokens, Dynamic Scenes, Data Scaling, Self-supervised Distillation
+**Keywords**: Feed-forward Reconstruction, Register Attention, scene tokens, Dynamic Scenes, Data Scaling, Self-supervised Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/](https://en.papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/)  
 
 ## TL;DR
 This work systematically "scales up" feed-forward 3D reconstruction models like VGGT. By utilizing register attention, lightweight dense heads, and single-head multi-task supervision, the training memory is reduced to approximately 30% of the original. Combined with a large-scale data pipeline capable of labeling dynamic videos and DINO-style self-supervised distillation, the model is scaled from 0.2B to 10B parameters using 15× more data. It achieves a new SOTA across six static and dynamic benchmarks (e.g., Sintel camera pose AUC@3° increased from 22.5 to 40.0, a 77% relative gain, while being 50× faster than MegaSaM).

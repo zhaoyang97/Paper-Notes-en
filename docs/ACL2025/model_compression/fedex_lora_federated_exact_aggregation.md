@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57a4848c390e33fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedEx-LoRA: Exact Aggregation for Federated and Efficient Fine-Tuning of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.09432](https://arxiv.org/abs/2410.09432)  
 **Code**: [https://github.com/RaghavSinghal10/fedex-lora](https://github.com/RaghavSinghal10/fedex-lora)  
 **Area**: Model Compression  
-**Keywords**: LoRA, Federated Learning, Exact Aggregation, Parameter-Efficient Fine-Tuning, Residual Correction
+**Keywords**: LoRA, Federated Learning, Exact Aggregation, Parameter-Efficient Fine-Tuning, Residual Correction  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/](https://en.papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/)  
 
 ## TL;DR
 FedEx-LoRA identifies that independently averaging the A and B matrices of LoRA in federated learning yields inaccurate global updates ("the mean of products $\neq$ the product of means"). By incorporating a residual error term into the frozen weight matrix to achieve exact aggregation, FedEx-LoRA consistently outperforms FedIT and FFA-LoRA across multiple reasoning and NLU tasks.

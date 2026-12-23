@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ba767d7af8bc808e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Unified Human Perception and Machine Understanding: Token Flow Guided Compression Framework
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Towards_Unified_Human_Perception_and_Machine_Understanding_Token_Flow_Guided_CVPR_2026_paper.html)  
 **Area**: Model Compression / Image Compression  
-**Keywords**: Image Compression, Coding for Machine Vision, 1D token, Variable Bitrate, LVLM
+**Keywords**: Image Compression, Coding for Machine Vision, 1D token, Variable Bitrate, LVLM  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/](https://en.papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/)  
 
 ## TL;DR
 TFGC compresses images into 1D token sequences and utilizes the "token flow" phenomenon for variable bitrate masking combined with conditional Gaussian prediction to reconstruct missing tokens. Through a semantic guidance module, Large Vision-Language Models (LVLMs) directly consume the compressed tokens without decoding back to pixels, achieving superior human perception and machine understanding (caption/grounding/VQA) at ultra-low bitrates (0.02–0.06 bpp).

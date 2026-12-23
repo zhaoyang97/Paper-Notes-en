@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bee1754d0a702a3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Attribute: Open-vocabulary Attribute Encoder for Visual Concept Personalization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10955](https://arxiv.org/abs/2512.10955)  
 **Code**: https://snap-research.github.io/omni-attribute (Project Page)  
 **Area**: Diffusion Models / Image Personalization  
-**Keywords**: Attribute Decoupling, Open-vocabulary Encoder, Visual Concept Personalization, Contrastive Learning, Composable Generation
+**Keywords**: Attribute Decoupling, Open-vocabulary Encoder, Visual Concept Personalization, Contrastive Learning, Composable Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/](https://en.papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/)  
 
 ## TL;DR
 Addressing the issue where holistic embeddings extracted by generic image encoders (CLIP/DINOv2/VAE) in existing personalization methods are "entangled," often carrying over irrelevant information like lighting and clothing (copy-and-paste artifacts), Omni-Attribute allows the encoder to ingest both an "image + a textual attribute description." It specifically learns to encode open-vocabulary embeddings for designated attributes only (identity/expression/lighting/style, etc.). Through "positive/negative attribute paired data + a dual-objective training of generative and contrastive losses," it achieves SOTA results in attribute retrieval, personalization, and multi-attribute composition.

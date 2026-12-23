@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 79742c08f6bc4a76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/predict_and_resist_long-term_accident_anticipation_under_sensor_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/predict_and_resist_long-term_accident_anticipation_under_sensor_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predict and Resist: Long-Term Accident Anticipation under Sensor Noise
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08640](https://arxiv.org/abs/2511.08640)  
 **Code**: None  
 **Area**: Other
-**Keywords**: accident anticipation, diffusion denoising, Actor-Critic reinforcement learning, sensor noise, long-term temporal reasoning
+**Keywords**: accident anticipation, diffusion denoising, Actor-Critic reinforcement learning, sensor noise, long-term temporal reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/predict_and_resist_long-term_accident_anticipation_under_sensor_noise/](https://en.papernotes.org/AAAI2026/others/predict_and_resist_long-term_accident_anticipation_under_sensor_noise/)  
 
 ## TL;DR
 

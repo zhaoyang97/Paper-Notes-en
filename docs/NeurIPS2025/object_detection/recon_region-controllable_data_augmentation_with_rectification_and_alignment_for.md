@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8b4b1e4aacd5990c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/recon_region-controllable_data_augmentation_with_rectification_and_alignment_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/recon_region-controllable_data_augmentation_with_rectification_and_alignment_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCon: Region-Controllable Data Augmentation with Rectification and Alignment for Object Detection
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.15783](https://arxiv.org/abs/2510.15783)  
 **Code**: [https://github.com/haoweiz23/ReCon](https://github.com/haoweiz23/ReCon)  
 **Area**: Object Detection / Data Augmentation
-**Keywords**: Data Augmentation, Object Detection, Diffusion Models, Region Control, ControlNet
+**Keywords**: Data Augmentation, Object Detection, Diffusion Models, Region Control, ControlNet  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/recon_region-controllable_data_augmentation_with_rectification_and_alignment_for/](https://en.papernotes.org/NeurIPS2025/object_detection/recon_region-controllable_data_augmentation_with_rectification_and_alignment_for/)  
 
 ## TL;DR
 

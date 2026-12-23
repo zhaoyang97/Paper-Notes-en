@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 38b53556d8fb656f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/towards_comprehensive_argument_analysis_in_education_dataset_tasks_and_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/towards_comprehensive_argument_analysis_in_education_dataset_tasks_and_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Comprehensive Argument Analysis in Education: Dataset, Tasks, and Method
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12028](https://arxiv.org/abs/2505.12028)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Argument Mining, Argumentation Relations, Educational Evaluation, Argumentative Essay Analysis, Fine-grained Annotation
+**Keywords**: Argument Mining, Argumentation Relations, Educational Evaluation, Argumentative Essay Analysis, Fine-grained Annotation  
+**Web**: [https://en.papernotes.org/ACL2025/others/towards_comprehensive_argument_analysis_in_education_dataset_tasks_and_method/](https://en.papernotes.org/ACL2025/others/towards_comprehensive_argument_analysis_in_education_dataset_tasks_and_method/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 948faa59a0020852
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenDoP: Auto-regressive Camera Trajectory Generation as a Director of Photography
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.07083](https://arxiv.org/abs/2504.07083)  
 **Code**: [Project Page](https://kszpxxzmc.github.io/GenDoP/)  
 **Area**: Multimodal VLM
-**Keywords**: camera trajectory generation, auto-regressive model, cinematography, multimodal conditional generation, dataset construction
+**Keywords**: camera trajectory generation, auto-regressive model, cinematography, multimodal conditional generation, dataset construction  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/](https://en.papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/)  
 
 ## TL;DR
 

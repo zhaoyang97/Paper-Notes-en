@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8f34af0b1997ed1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdvPrompter: Fast Adaptive Adversarial Prompting for LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2404.16873](https://arxiv.org/abs/2404.16873)  
 **Code**: [https://github.com/facebookresearch/advprompter](https://github.com/facebookresearch/advprompter)  
 **Area**: Optimization/AI Safety  
-**Keywords**: Adversarial prompting, LLM jailbreaking, Red-teaming, Adaptive attack, Adversarial training
+**Keywords**: Adversarial prompting, LLM jailbreaking, Red-teaming, Adaptive attack, Adversarial training  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/](https://en.papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/)  
 
 ## TL;DR
 Proposed AdvPrompter, which uses an LLM (AdvPrompter) to generate human-readable adversarial prompt suffixes for target LLMs in seconds. Trained via an alternating optimization algorithm, it achieves high attack success rates on AdvBench and HarmBench and transfers to closed-source black-box LLMs, while presenting a strategy for adversarial training using generated adversarial suffixes to enhance target LLM robustness.

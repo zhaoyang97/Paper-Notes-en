@@ -12,13 +12,18 @@ tags:
 date: 2026-12-19
 content_hash: 66da528807e6839a
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/dion3_full-stack_orthogonal_updates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/dion3_full-stack_orthogonal_updates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dion3: Full-Stack Orthogonal Updates
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.11612](https://arxiv.org/abs/2608.11612)  
 **Code**: [https://github.com/microsoft/dion](https://github.com/microsoft/dion), [https://github.com/Dao-AILab/gram-newton-schulz](https://github.com/Dao-AILab/gram-newton-schulz)  
 **Area**: Optimization & Theory  
-**Keywords**: Orthogonal Optimizer, Muon, Gram Newton-Schulz, Symmetric GEMM Kernel, Distributed Training
+**Keywords**: Orthogonal Optimizer, Muon, Gram Newton-Schulz, Symmetric GEMM Kernel, Distributed Training  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/dion3_full-stack_orthogonal_updates/](https://en.papernotes.org/ICLR2027/optimization/dion3_full-stack_orthogonal_updates/)  
 
 ## TL;DR
 Dion3 accelerates Muon across every layer of the training stack—combining Gram Newton-Schulz, CuteDSL symmetric GEMM kernels, fractional row subselection with error feedback, and megabatched FSDP communication—to reduce optimizer step time by up to 6× while matching or outperforming well-tuned NorMuon on 1B–14B LLM pretraining.

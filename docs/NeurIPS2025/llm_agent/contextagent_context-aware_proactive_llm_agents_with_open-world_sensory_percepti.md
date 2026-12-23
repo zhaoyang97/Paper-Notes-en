@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e0840cb408e274e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/) for clean math rendering, diagrams, and cross-venue search.
+
 # ContextAgent: Context-Aware Proactive LLM Agents with Open-World Sensory Perceptions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.14668](https://arxiv.org/abs/2505.14668)  
 **Code**: [https://github.com/openaiotlab/ContextAgent](https://github.com/openaiotlab/ContextAgent)  
 **Area**: Agent
-**Keywords**: Proactive Agent, context awareness, wearable sensors, tool invocation, benchmark
+**Keywords**: Proactive Agent, context awareness, wearable sensors, tool invocation, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/](https://en.papernotes.org/NeurIPS2025/llm_agent/contextagent_context-aware_proactive_llm_agents_with_open-world_sensory_percepti/)  
 
 ## TL;DR
 This paper proposes ContextAgent, the first LLM agent framework that leverages multimodal sensory perception from wearable devices (video + audio + notifications) to understand user intent and proactively deliver tool-augmented services. It also introduces ContextAgentBench, a benchmark of 1,000 samples, achieving improvements of 8.5% in proactive prediction accuracy and 6.0% in tool invocation accuracy.

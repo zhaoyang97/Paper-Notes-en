@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ede264dc8fbf0f77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/controllable_feature_whitening_for_hyperparameter-free_bias_mitigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/controllable_feature_whitening_for_hyperparameter-free_bias_mitigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Feature Whitening for Hyperparameter-Free Bias Mitigation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20284](https://arxiv.org/abs/2507.20284)  
 **Code**: N/A  
 **Area**: Safety  
-**Keywords**: bias mitigation, feature whitening, fairness, demographic parity, equalized odds
+**Keywords**: bias mitigation, feature whitening, fairness, demographic parity, equalized odds  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/controllable_feature_whitening_for_hyperparameter-free_bias_mitigation/](https://en.papernotes.org/ICCV2025/llm_safety/controllable_feature_whitening_for_hyperparameter-free_bias_mitigation/)  
 
 ## TL;DR
 

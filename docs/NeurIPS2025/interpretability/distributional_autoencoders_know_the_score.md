@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbb76c7389f960d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional Autoencoders Know the Score
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.11583](https://arxiv.org/abs/2502.11583)  
 **Code**: [https://github.com/andleb/DistributionalAutoencodersScore](https://github.com/andleb/DistributionalAutoencodersScore)  
 **Area**: Interpretability
-**Keywords**: Autoencoders, Distributional Reconstruction, Score Function, Manifold Learning, Intrinsic Dimensionality
+**Keywords**: Autoencoders, Distributional Reconstruction, Score Function, Manifold Learning, Intrinsic Dimensionality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/](https://en.papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/)  
 
 ## TL;DR
 This paper establishes rigorous theoretical guarantees for the Distributional Principal Autoencoder (DPA): it derives a closed-form relationship between the level-set geometry of the optimal encoder and the score function of the data distribution, and proves that latent components beyond the manifold dimensionality are conditionally independent of the data—thereby unifying distributional learning and intrinsic dimension discovery within a single framework.

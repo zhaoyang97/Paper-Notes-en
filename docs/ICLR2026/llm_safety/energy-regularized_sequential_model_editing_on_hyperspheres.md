@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 589140126bb2d0ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/energy-regularized_sequential_model_editing_on_hyperspheres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/energy-regularized_sequential_model_editing_on_hyperspheres/) for clean math rendering, diagrams, and cross-venue search.
+
 # Energy-Regularized Sequential Model Editing on Hyperspheres
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01172](https://arxiv.org/abs/2510.01172)  
 **Code**: [GitHub](https://github.com/) (Link provided in paper)  
 **Area**: Safety  
-**Keywords**: model editing, hyperspherical energy, sequential editing, catastrophic forgetting, knowledge preservation
+**Keywords**: model editing, hyperspherical energy, sequential editing, catastrophic forgetting, knowledge preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/energy-regularized_sequential_model_editing_on_hyperspheres/](https://en.papernotes.org/ICLR2026/llm_safety/energy-regularized_sequential_model_editing_on_hyperspheres/)  
 
 ## TL;DR
 

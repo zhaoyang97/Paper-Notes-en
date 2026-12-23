@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c57b6c055415aa89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/persona_dynamic_and_compositional_inference-time_personality_control_via_activat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/persona_dynamic_and_compositional_inference-time_personality_control_via_activat/) for clean math rendering, diagrams, and cross-venue search.
+
 # PERSONA: Dynamic and Compositional Inference-Time Personality Control via Activation Vector Algebra
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.15669](https://arxiv.org/abs/2602.15669)  
 **Code**: [GitHub](https://github.com/) (Publicly declared in the paper)  
 **Area**: Robotics  
-**Keywords**: personality control, activation steering, vector algebra, inference-time, Big Five
+**Keywords**: personality control, activation steering, vector algebra, inference-time, Big Five  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/persona_dynamic_and_compositional_inference-time_personality_control_via_activat/](https://en.papernotes.org/ICLR2026/interpretability/persona_dynamic_and_compositional_inference-time_personality_control_via_activat/)  
 
 ## TL;DR
 

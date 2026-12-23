@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 321b09916dfe5619
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Visual Large Language Model for Multi-granular Versatile Perception
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.16213](https://arxiv.org/abs/2507.16213)  
 **Code**: None (the paper states "The code will be available here" but no link is provided)  
 **Area**: Segmentation / Object Detection
-**Keywords**: VLLM, multi-granular perception, unified framework, CoT data curation, panoptic segmentation
+**Keywords**: VLLM, multi-granular perception, unified framework, CoT data curation, panoptic segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/](https://en.papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/)  
 
 ## TL;DR
 This paper proposes MVP-LM, a multi-granular versatile perception framework built upon a visual large language model. Through a novel multi-granular decoder and a CoT-inspired data unification strategy, MVP-LM is the first single model to simultaneously support all four perception combinations—box and mask predictions under both word-level and sentence-level instructions—achieving competitive performance on panoptic segmentation, object detection, visual grounding, and referring expression segmentation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da15d407aa3cf8f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/molmo2_open_weights_and_data_for_vision-language_models_with_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/molmo2_open_weights_and_data_for_vision-language_models_with_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Clark_Molmo2_Open_Weights_and_Data_for_Vision-Language_Models_with_Video_CVPR_2026_paper.html)  
 **Code**: https://allenai.org/blog/molmo2  
 **Area**: Multimodal VLM  
-**Keywords**: Video-Language Model, Open Weights and Data, Video Grounding, Point Localization and Tracking, No-distillation Data
+**Keywords**: Video-Language Model, Open Weights and Data, Video Grounding, Point Localization and Tracking, No-distillation Data  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/molmo2_open_weights_and_data_for_vision-language_models_with_video_understanding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/molmo2_open_weights_and_data_for_vision-language_models_with_video_understanding/)  
 
 ## TL;DR
 Molmo2 is a **fully open** family of Video-Language Models (weights, data, code, and training recipes are all open, with no data distilled from closed-source VLMs). By building 9 new datasets and utilizing a three-stage training strategy, it fills the missing capability of "video grounding using points and trajectories" even found in closed-source models. The 8B model significantly outperforms comparable open-source models in video counting, pointing, and tracking, even surpassing Gemini 3 Pro in certain tasks.

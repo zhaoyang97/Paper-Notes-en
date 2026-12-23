@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5d021f977909fc3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/beyond_generative_priors_minority_sampling_with_jepa-guided_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/beyond_generative_priors_minority_sampling_with_jepa-guided_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Generative Priors: Minority Sampling with JEPA-Guided Diffusion
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 5d021f977909fc3a
 **Code**: https://github.com/soobin-um/jepa-guidance  
 **Area**: Image Generation  
 **Keywords**: Minority sampling, Diffusion models, JEPA, World model prior, Randomized SVD  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/beyond_generative_priors_minority_sampling_with_jepa-guided_diffusion/](https://en.papernotes.org/ICML2026/image_generation/beyond_generative_priors_minority_sampling_with_jepa-guided_diffusion/)  
 
 ## TL;DR
 

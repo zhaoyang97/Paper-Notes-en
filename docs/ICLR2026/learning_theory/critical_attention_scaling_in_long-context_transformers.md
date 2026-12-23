@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2506f16222264045
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/critical_attention_scaling_in_long-context_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/critical_attention_scaling_in_long-context_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critical Attention Scaling in Long-Context Transformers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2506f16222264045
 **Code**: None  
 **Area**: Learning Theory / Attention Mechanism Theory  
 **Keywords**: Attention Scaling, Long Context, Phase Transition, Rank Collapse, Critical Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/critical_attention_scaling_in_long-context_transformers/](https://en.papernotes.org/ICLR2026/learning_theory/critical_attention_scaling_in_long-context_transformers/)  
 
 ## TL;DR
 This paper demonstrates, using an analytically simplified attention model, that attention behavior undergoes a **phase transition** as the context length $n$ increases, driven by the scaling factor $\beta_n = \gamma \log n$. The critical point occurs precisely at $\beta_n \asymp \log n$ (specifically $\gamma_c = \tfrac{1}{1-\rho}$), providing the first rigorous theoretical justification for the logarithmic scaling used in methods like YaRN and Qwen.

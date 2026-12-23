@@ -14,6 +14,9 @@ content_hash: c52c434af5e19389
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/) for clean math rendering, diagrams, and cross-venue search.
+
 # WOMBAT: Whitebox Oracle for Molecular Benchmarking and Attribution Testing
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=fPyMZ3IrSf](https://openreview.net/forum?id=fPyMZ3IrSf)  
 **Code**: [https://github.com/gmum/wombat/](https://github.com/gmum/wombat/)  
 **Area**: Interpretability  
-**Keywords**: GNN Explainability, Whitebox Oracle, Molecular Attribution, Integrated Gradients, PGExplainer
+**Keywords**: GNN Explainability, Whitebox Oracle, Molecular Attribution, Integrated Gradients, PGExplainer  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/](https://en.papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/)  
 
 ## TL;DR
 WOMBAT introduces 14 hand-crafted whitebox message-passing neural networks (MPNNs) empirically validated at 100% accuracy across millions of real PubChem molecules to detect acyclic SMARTS motifs, eliminating model-explainer ambiguity to isolate and amplify concrete failure modes in Integrated Gradients, PGExplainer, and other post-hoc GNN explainers.

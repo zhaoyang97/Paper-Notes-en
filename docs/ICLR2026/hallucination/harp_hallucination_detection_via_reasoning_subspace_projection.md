@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 2c2acac916890b0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/) for clean math rendering, diagrams, and cross-venue search.
+
 # HARP: Hallucination Detection via Reasoning Subspace Projection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ShEDWasmDG](https://openreview.net/forum?id=ShEDWasmDG)  
 **Area**: LLM Hallucination Detection / Mechanistic Interpretability  
 **Keywords**: Hallucination detection, Reasoning subspace, SVD, Hidden state decomposition, Unembedding layer  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/](https://en.papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/)  
 
 ## TL;DR
 HARP decomposes the LLM hidden state space into "Semantic Subspace ⊕ Reasoning Subspace." By performing SVD on the Unembedding layer to identify basis vectors for the reasoning subspace and projecting hidden states onto this subspace (occupying only ~5% of dimensions) as a hallucination detection feature, it pushes AUROC to 92.8% on TriviaQA (7.5 percentage points higher than the previous best).

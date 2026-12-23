@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 564646abf69ea050
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/mmpred_radar-based_human_motion_prediction_in_the_dark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/mmpred_radar-based_human_motion_prediction_in_the_dark/) for clean math rendering, diagrams, and cross-venue search.
+
 # mmPred: Radar-based Human Motion Prediction in the Dark
 
 **Conference**: AAAI2026
@@ -22,7 +25,8 @@ content_hash: 564646abf69ea050
 **Authors**: Junqiao Fan, Haocong Rao, Jiarui Zhang, Jianfei Yang, Lihua Xie (Nanyang Technological University)
 **Code**: Not released  
 **Area**: Human Understanding
-**Keywords**: millimeter-wave radar, human motion prediction, diffusion model, frequency-domain representation, dual-domain fusion
+**Keywords**: millimeter-wave radar, human motion prediction, diffusion model, frequency-domain representation, dual-domain fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/mmpred_radar-based_human_motion_prediction_in_the_dark/](https://en.papernotes.org/AAAI2026/human_understanding/mmpred_radar-based_human_motion_prediction_in_the_dark/)  
 
 ## TL;DR
 

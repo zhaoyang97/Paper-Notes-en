@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6f9f3616c6fb55b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/univad_a_training-free_unified_model_for_few-shot_visual_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/univad_a_training-free_unified_model_for_few-shot_visual_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniVAD: A Training-free Unified Model for Few-shot Visual Anomaly Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03342](https://arxiv.org/abs/2412.03342)  
 **Code**: [https://github.com/FantasticGNU/UniVAD](https://github.com/FantasticGNU/UniVAD)  
 **Area**: Medical Images  
-**Keywords**: Visual Anomaly Detection, Training-free, Few-shot, Cross-domain Unified Model, Component Segmentation
+**Keywords**: Visual Anomaly Detection, Training-free, Few-shot, Cross-domain Unified Model, Component Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/univad_a_training-free_unified_model_for_few-shot_visual_anomaly_detection/](https://en.papernotes.org/CVPR2025/object_detection/univad_a_training-free_unified_model_for_few-shot_visual_anomaly_detection/)  
 
 ## TL;DR
 

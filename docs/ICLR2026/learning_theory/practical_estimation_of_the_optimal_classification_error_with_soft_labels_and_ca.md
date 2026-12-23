@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 6a672103d6ba0855
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Practical Estimation of the Optimal Classification Error with Soft Labels and Calibration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Q85tfZaOa](https://openreview.net/forum?id=1Q85tfZaOa)  
 **Code**: https://github.com/RyotaUshio/bayes-error-estimation  
 **Area**: Learning Theory / Bayes Error Estimation / Statistical Consistency  
-**Keywords**: Bayes Error, Soft Labels, Calibration, Isotonic Regression, Bias Analysis
+**Keywords**: Bayes Error, Soft Labels, Calibration, Isotonic Regression, Bias Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/](https://en.papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/)  
 
 ## TL;DR
 This paper makes two contributions to binary Bayes error (optimal error rate) estimation: first, it provides a much tighter bias bound that adaptively accelerates based on the "separability" of the two class distributions; second, it proposes applying isotonic calibration before the estimation formula when soft labels are contaminated, achieving statistical consistency as long as the "order" of soft labels remains intact.

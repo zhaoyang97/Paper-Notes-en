@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 56890eeecd762344
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/fore-mamba3d_mamba-based_foreground-enhanced_encoding_for_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/fore-mamba3d_mamba-based_foreground-enhanced_encoding_for_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fore-Mamba3D: Mamba-based Foreground-Enhanced Encoding for 3D Object Detection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 56890eeecd762344
 **Code**: [https://github.com/pami-zwning/ForeMamba3D](https://github.com/pami-zwning/ForeMamba3D)  
 **Area**: Autonomous Driving  
 **Keywords**: Mamba, Foreground Encoding, State Space Models, LiDAR 3D Detection, Linear Modeling, Hilbert Curve  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/fore-mamba3d_mamba-based_foreground-enhanced_encoding_for_3d_object_detection/](https://en.papernotes.org/ICLR2026/autonomous_driving/fore-mamba3d_mamba-based_foreground-enhanced_encoding_for_3d_object_detection/)  
 
 ## TL;DR
 The Mamba encoder is shifted from "scanning all scene voxels" to "encoding only foreground voxels." Through two mechanisms—sliding window propagation and semantic/geometric fusion—long-range dependencies and context lost due to foreground sparsity are recovered, achieving SOTA performance on nuScenes/KITTI/Waymo with lower FLOPs.

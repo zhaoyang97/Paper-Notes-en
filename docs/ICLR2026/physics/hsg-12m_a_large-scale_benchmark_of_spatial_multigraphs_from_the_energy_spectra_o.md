@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ee22b2dce0af70fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # HSG-12M: A Large-Scale Benchmark of Spatial Multigraphs from the Energy Spectra of Non-Hermitian Crystals
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ee22b2dce0af70fa
 **Code**: [Poly2Graph](https://github.com/sarinstein-yan/Poly2Graph) / [HSG-12M](https://github.com/sarinstein-yan/HSG-12M)  
 **Area**: Scientific Computing / Graph Representation Learning / Datasets & Benchmarks  
 **Keywords**: spatial multigraph, non-Hermitian physics, Hamiltonian spectral graph, graph benchmark, GNN, condensed matter physics  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/](https://en.papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/)  
 
 ## TL;DR
 This paper "draws" the energy spectra of non-Hermitian crystals as graphs, proposing the automated pipeline Poly2Graph to map 1D crystalline Hamiltonians to spectral graphs on the complex energy plane. Based on this, HSG-12M is constructed: the first large-scale "spatial multigraph" benchmark (11.6M static + 5.1M dynamic graphs across 1401 classes), exposing new challenges for existing GNNs in learning from multigraph edges that preserve geometric information.

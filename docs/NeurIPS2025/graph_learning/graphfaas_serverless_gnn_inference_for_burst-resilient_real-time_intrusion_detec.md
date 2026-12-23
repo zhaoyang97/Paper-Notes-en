@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37635d8bf48d521a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/graphfaas_serverless_gnn_inference_for_burst-resilient_real-time_intrusion_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/graphfaas_serverless_gnn_inference_for_burst-resilient_real-time_intrusion_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphFaaS: Serverless GNN Inference for Burst-Resilient, Real-Time Intrusion Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10554](https://arxiv.org/abs/2511.10554)  
 **Code**: None  
 **Area**: Graph Neural Networks / Systems
-**Keywords**: GNN Inference, Serverless, Intrusion Detection, Burst Traffic, Graph Partitioning
+**Keywords**: GNN Inference, Serverless, Intrusion Detection, Burst Traffic, Graph Partitioning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/graphfaas_serverless_gnn_inference_for_burst-resilient_real-time_intrusion_detec/](https://en.papernotes.org/NeurIPS2025/graph_learning/graphfaas_serverless_gnn_inference_for_burst-resilient_real-time_intrusion_detec/)  
 
 ## TL;DR
 

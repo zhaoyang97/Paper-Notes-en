@@ -14,13 +14,17 @@ content_hash: 1e59638f488ca4d9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent World Models in Grid Walkers: An Exactly Solvable Case Study
 
 **Conference**: ICLR 2027  
 **arXiv**: [2603.16689](https://arxiv.org/abs/2603.16689)  
 **OpenReview**: [https://openreview.net/forum?id=tZVMivkWpv](https://openreview.net/forum?id=tZVMivkWpv)  
 **Area**: Interpretability  
-**Keywords**: Emergent World Models, Mechanistic Interpretability, Predictive Statistics, Uniform Attention Circuit, Causal Subspace Intervention
+**Keywords**: Emergent World Models, Mechanistic Interpretability, Predictive Statistics, Uniform Attention Circuit, Causal Subspace Intervention  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study/](https://en.papernotes.org/ICLR2027/interpretability/emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study/)  
 
 ## TL;DR
 Using a family of exactly solvable 2D constrained random walks, this paper shows that decoder-only transformers trained solely on next-token prediction form a task-shared post-attention coordinate system $(x_t/t, y_t/t, \log t)$ via uniform averaging and use it causally for prediction, cleanly separating what sufficient statistic the task requires from how architecture and tokenization determine its geometric form.

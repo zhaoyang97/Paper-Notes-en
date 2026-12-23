@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85427f002631eb63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_All_Roads_Lead_to_Rome_Incentivizing_Divergent_Thinking_in_Vision-Language_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / RL Reasoning  
-**Keywords**: GRPO, Divergent Thinking, Diversity Collapse, Multi-group Policy Optimization, Test-time Scaling
+**Keywords**: GRPO, Divergent Thinking, Diversity Collapse, Multi-group Policy Optimization, Test-time Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/](https://en.papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/)  
 
 ## TL;DR
 The authors observe that VLMs trained with GRPO, while achieving deeper reasoning in single trials, suffer from "diversity collapse" early in training—degenerating into a single dominant strategy. They propose MUPO (Multi-group Policy Optimization), which clusters sampled responses into multiple groups based on reasoning patterns, estimates local advantages within groups, and applies inter-group diversity rewards. This allows the model to maintain multiple problem-solving strategies while preserving depth, achieving an average improvement of 2-7% in acc@1/acc@4 across nine reasoning benchmarks.

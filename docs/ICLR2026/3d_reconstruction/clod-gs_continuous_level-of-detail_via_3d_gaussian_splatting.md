@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 11db249535e20c41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLoD-GS: Continuous Level-of-Detail via 3D Gaussian Splatting
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 11db249535e20c41
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Continuous Level-of-Detail, Real-time Rendering, Distance-Adaptive Opacity, LoD  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/)  
 
 ## TL;DR
 CLoD-GS assigns a learnable "distance decay factor" to each 3D Gaussian, allowing primitive opacity to decrease smoothly with viewing distance. This achieves Continuous Level-of-Detail (CLoD) within a **single model**, eliminating the multi-version storage and "popping" artifacts of traditional discrete LoD while simultaneously reducing primitive counts and VRAM usage.

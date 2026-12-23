@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b52ebf57994052c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Image Denoising via Hybrid Prior-Guided Pseudo Sample Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Zero-Shot_Image_Denoising_via_Hybrid_Prior-Guided_Pseudo_Sample_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed (the paper claims it will be open-sourced)  
 **Area**: Image Restoration / Zero-Shot Denoising  
-**Keywords**: Zero-Shot Denoising, Pseudo Sample Generation, Spatial Locality, Non-Local Self-Similarity, Frequency Domain Loss
+**Keywords**: Zero-Shot Denoising, Pseudo Sample Generation, Spatial Locality, Non-Local Self-Similarity, Frequency Domain Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/](https://en.papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/)  
 
 ## TL;DR
 ZS-HPD trains a denoising network using training pairs generated from a single noisy image. It utilizes a "gradient-sorted grouping" downsampler to capture local priors and a "Gaussian-constrained global random sampler" to capture non-local self-similarity priors. Combined with a frequency-domain loss that weights high-frequency components, ZS-HPD outperforms existing methods like Pixel2Pixel in both performance and efficiency.

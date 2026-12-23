@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bbfa8f90a7f1f85d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instilling an Active Mind in Avatars via Cognitive Simulation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bbfa8f90a7f1f85d
 **Code**: Project Page (Link provided in the paper, repository to be confirmed)  
 **Area**: Digital Human / Audio-Driven Video Generation / Multimodal Diffusion  
 **Keywords**: Video Avatar, Audio-Driven Animation, MLLM Agent, System 1/System 2, MMDiT, Pseudo Last Frame  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/](https://en.papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/)  
 
 ## TL;DR
 This paper attributes the "monotonous lip-syncing and movements" of digital humans to the exclusive simulation of human "System 1 (Fast Thinking)." It proposes using an MLLM agent as "System 2 (Slow Thinking)" to generate high-level semantic plans. Furthermore, a symmetric MMDiT with a Pseudo Last Frame is designed to integrate text, audio, and image modalities without conflict, enabling avatars to achieve accurate lip-syncing alongside context-aware and emotional performances.

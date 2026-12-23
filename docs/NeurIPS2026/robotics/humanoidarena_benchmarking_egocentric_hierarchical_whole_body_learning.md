@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 41090e043b60f66e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumanoidArena: Benchmarking Egocentric Hierarchical Whole-Body Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.17833](https://arxiv.org/abs/2606.17833)  
 **Code**: [https://humanoidarena.github.io](https://humanoidarena.github.io)  
 **Area**: Robotics  
-**Keywords**: Humanoid Robots, Hierarchical Whole-Body Control, Egocentric Vision, General Motion Tracker, Benchmarking
+**Keywords**: Humanoid Robots, Hierarchical Whole-Body Control, Egocentric Vision, General Motion Tracker, Benchmarking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/](https://en.papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/)  
 
 ## TL;DR
 Introduces HumanoidArena, a simulation-first benchmark for egocentric hierarchical whole-body humanoid learning that unifies high-level visual decisions and low-level dynamic execution via a compact 40D canonical intermediate action interface across 7 leg-critical HOI/HSI tasks, revealing severe tracker conditioning and asymmetric cross-GMT transfer failures.

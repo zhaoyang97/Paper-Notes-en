@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: f66728cd53f626da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/) for clean math rendering, diagrams, and cross-venue search.
+
 # InFi-Check: Interpretable and Fine-Grained Fact-Checking of LLMs on Grounding Documents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1136/)  
 **Code**: [https://github.com/Phosphor-Bai/InFi-Check](https://github.com/Phosphor-Bai/InFi-Check)  
 **Area**: LLM (Other)  
-**Keywords**: Fact-Checking, LLM Hallucination, Fine-Grained Error Classification, Interpretable Diagnostics, Synthetic Data Pipeline
+**Keywords**: Fact-Checking, LLM Hallucination, Fine-Grained Error Classification, Interpretable Diagnostics, Synthetic Data Pipeline  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/](https://en.papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/)  
 
 ## TL;DR
 InFi-Check introduces a controlled synthesis pipeline and a structured diagnostic framework that unifies sentence-level evidence extraction, 6 fine-grained error categories, natural language justifications, and direct corrections, training the InFi-Checker model to surpass frontier LLMs by 27.65% in balanced accuracy.

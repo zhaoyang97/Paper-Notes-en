@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cb2d9cce20e8a833
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conflict-Aware Adaptive Cross-Reconstruction for Multimodal Sentiment Analysis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: cb2d9cce20e8a833
 **Code**: None (Repository not disclosed)  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal sentiment analysis, Decoupled representation, Sentiment conflict, Cross-reconstruction, Adaptive weighting  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/](https://en.papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/)  
 
 ## TL;DR
 Addressing the overlooked pain point where "linguistic, visual, and acoustic sentiment polarities contradict each other within the same sample," CACR first quantifies sentiment conflict scores in a shared subspace, then employs a **conflict-weighted cross-reconstruction module** to implicitly align shared semantics and suppress conflicting modalities. By supplementing textual semantics with fine-grained sentiment refinement, it outperforms existing SOTA on three standard datasets.

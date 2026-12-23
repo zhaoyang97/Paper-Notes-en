@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab48acfef7e6b7e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Moments are Surprisingly Effective for Plug-and-Play Diffusion Sampling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qYDObsHldZ](https://openreview.net/forum?id=qYDObsHldZ)  
 **Code**: https://github.com/christianbelardi/adam-guidance  
 **Area**: Diffusion Models / Image Restoration  
-**Keywords**: Plug-and-play guidance, diffusion sampling, likelihood score, Adam, inverse problems
+**Keywords**: Plug-and-play guidance, diffusion sampling, likelihood score, Adam, inverse problems  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/](https://en.papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/)  
 
 ## TL;DR
 The Adam adaptive moment estimation from standard optimizers is directly applied to the guidance gradients of diffusion sampling. By maintaining the exponential moving average (EMA) of the first and second moments of likelihood score estimates across sampling steps, the noisy gradients of plug-and-play methods like DPS and CG are stabilized at almost zero extra cost. This approach outperforms several more complex and slower methods in image restoration (super-resolution, deblurring, inpainting) and class-conditional generation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19af85465fde5c76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoMe: A Realistic Benchmark for LLM-based Social Media Agents
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.14720](https://arxiv.org/abs/2512.14720)  
 **Code**: [https://github.com/LivXue/SoMe](https://github.com/LivXue/SoMe)  
 **Area**: LLM Agent  
-**Keywords**: social media agent, LLM benchmark, tool-use, agent evaluation, social media analysis
+**Keywords**: social media agent, LLM benchmark, tool-use, agent evaluation, social media analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents/](https://en.papernotes.org/AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents/)  
 
 ## TL;DR
 

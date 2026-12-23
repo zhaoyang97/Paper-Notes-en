@@ -12,13 +12,18 @@ tags:
 date: 2026-12-19
 content_hash: 458f2ccfcb557116
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Light Field Primitive for Novel View Synthesis
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.31198](https://arxiv.org/abs/2609.31198)  
 **OpenReview**: [https://openreview.net/forum?id=86vBQaO1Gs](https://openreview.net/forum?id=86vBQaO1Gs)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Light Field Primitives, Novel View Synthesis, 4D Ray Space, Real-Time Rasterization, Unified Optical Rendering
+**Keywords**: Light Field Primitives, Novel View Synthesis, 4D Ray Space, Real-Time Rasterization, Unified Optical Rendering  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/](https://en.papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/)  
 
 ## TL;DR
 This paper introduces Light Field Primitives (LFP), a compact set of differentiable primitives natively defined in 4D two-plane ray space that achieves real-time rendering and state-of-the-art standard NVS quality while unifying multi-scale anti-aliasing, defocus deblurring/refocusing, fisheye rendering, and transparent-object reconstruction within a single shared renderer.

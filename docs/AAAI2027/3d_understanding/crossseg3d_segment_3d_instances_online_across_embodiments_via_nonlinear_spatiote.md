@@ -12,12 +12,16 @@ tags:
 content_hash: b3a40b5ce34027c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2612.10305](https://arxiv.org/abs/2612.10305)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: online 3D instance segmentation, cross-embodiment perception, scale calibration, spatiotemporal state estimation  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote/](https://en.papernotes.org/AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote/)  
 
 ## TL;DR
 

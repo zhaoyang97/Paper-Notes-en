@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: decbf2d2b5a3bf4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Fusion for Parameter-Efficient Cross-lingual Transfer (FLARE)
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.06892](https://arxiv.org/abs/2501.06892)  
 **Code**: [https://github.com/pnborchert/FLARE](https://github.com/pnborchert/FLARE)  
 **Area**: Multilingual Translation  
-**Keywords**: cross-lingual transfer, LoRA, language fusion, adapter bottleneck, multilingual NLU
+**Keywords**: cross-lingual transfer, LoRA, language fusion, adapter bottleneck, multilingual NLU  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/](https://en.papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/)  
 
 ## TL;DR
 FLARE fuses layer-wise representations of the source (English) and target languages via lightweight linear/non-linear transformations within the low-rank bottleneck of LoRA adapters. It achieves parameter-efficient cross-lingual transfer without requiring extra parameters, improving QA exact match by 4.9% on Llama 3.1.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5828cfb067464ec2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extending Embodied Question Answering from Perception to Decision
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5828cfb067464ec2
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Embodied Question Answering (EQA), Multi-modal Large Language Models (MLLMs), Decision Reasoning, GRPO, Dataset and Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/](https://en.papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/)  
 
 ## TL;DR
 This work constructs EQA-Decision, a 4-million-scale embodied question answering dataset (covering nine sub-tasks across four modules: static scenes, spatial understanding, task dynamics, and instant decision-making). Based on Qwen3-VL-8B, the authors train a strong baseline model, RoboDecision, through a three-stage "SFT → CoT-SFT → GRPO + Mixed Reward" pipeline. This advances embodied QA from "what is seen" to "what should be done now," improving the overall score from 48.84 to 68.06 across six task categories in the self-built benchmark.

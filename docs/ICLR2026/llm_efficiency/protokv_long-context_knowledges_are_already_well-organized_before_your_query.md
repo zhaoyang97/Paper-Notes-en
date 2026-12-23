@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b199602cbaf4d421
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/protokv_long-context_knowledges_are_already_well-organized_before_your_query/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/protokv_long-context_knowledges_are_already_well-organized_before_your_query/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProtoKV: Knowledge in Long Context is Already Organized Before You Query
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kXhPkDaFbJ](https://openreview.net/forum?id=kXhPkDaFbJ)  
 **Code**: https://github.com/yyy0959/ProtoKV  
 **Area**: LLM Efficiency / KV Cache Compression  
-**Keywords**: KV Cache Compression, Semantic Anchors, Local Deviation, Semantic Prototypes, Long Context Inference
+**Keywords**: KV Cache Compression, Semantic Anchors, Local Deviation, Semantic Prototypes, Long Context Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/protokv_long-context_knowledges_are_already_well-organized_before_your_query/](https://en.papernotes.org/ICLR2026/llm_efficiency/protokv_long-context_knowledges_are_already_well-organized_before_your_query/)  
 
 ## TL;DR
 ProtoKV discovers that LLMs spontaneously categorize tokens into "Position-Determined Tokens" (PDT) and "Semantic-Anchored Tokens" (SAT) during the prefilling stage. Based on this, it constructs semantic prototypes, clusters tokens into groups based on these prototypes, and retains/evicts entire clusters. This approach improves average LongBench accuracy by 2.11% over SOTA under the same memory budget, with computational overhead comparable to SnapKV.

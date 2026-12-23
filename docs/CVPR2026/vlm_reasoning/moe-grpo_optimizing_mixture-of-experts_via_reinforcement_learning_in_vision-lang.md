@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76cdd9307e08f7e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/moe-grpo_optimizing_mixture-of-experts_via_reinforcement_learning_in_vision-lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/moe-grpo_optimizing_mixture-of-experts_via_reinforcement_learning_in_vision-lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoE-GRPO: Optimizing Mixture-of-Experts via Reinforcement Learning in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24984](https://arxiv.org/abs/2603.24984)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Mixture-of-Experts, Reinforcement Learning, Routing Policy Optimization, Vision-Language Models, GRPO
+**Keywords**: Mixture-of-Experts, Reinforcement Learning, Routing Policy Optimization, Vision-Language Models, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/moe-grpo_optimizing_mixture-of-experts_via_reinforcement_learning_in_vision-lang/](https://en.papernotes.org/CVPR2026/vlm_reasoning/moe-grpo_optimizing_mixture-of-experts_via_reinforcement_learning_in_vision-lang/)  
 
 ## TL;DR
 

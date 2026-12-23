@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45b693f91edcfd2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/alignment_data_map_for_efficient_preference_data_selection_and_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/alignment_data_map_for_efficient_preference_data_selection_and_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment Data Map for Efficient Preference Data Selection and Diagnosis
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2505.23114](https://arxiv.org/abs/2505.23114)  
 **Code**: [GitHub](https://github.com/01choco/Alignment-Data-Map)  
 **Area**: LLM Alignment / Data Selection  
-**Keywords**: Preference Learning, Data Selection, Alignment Data Map, Annotation Quality Diagnosis, DPO
+**Keywords**: Preference Learning, Data Selection, Alignment Data Map, Annotation Quality Diagnosis, DPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/alignment_data_map_for_efficient_preference_data_selection_and_diagnosis/](https://en.papernotes.org/ACL2026/llm_alignment/alignment_data_map_for_efficient_preference_data_selection_and_diagnosis/)  
 
 ## TL;DR
 

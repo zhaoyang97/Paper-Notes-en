@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6616d95cb114e295
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # PERSIST: Persistent Instability in LLM's Personality Measurements
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04826](https://arxiv.org/abs/2508.04826)  
 **Code**: [https://github.com/tosatot/PERSIST](https://github.com/tosatot/PERSIST)  
 **Area**: NLP Generation / LLM Evaluation
-**Keywords**: LLM personality measurement, behavioral consistency, reasoning mode, alignment evaluation, psychometrics
+**Keywords**: LLM personality measurement, behavioral consistency, reasoning mode, alignment evaluation, psychometrics  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/](https://en.papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/)  
 
 ## TL;DR
 The PERSIST framework systematically evaluates personality measurement stability across 29 LLMs (1B–685B) on over 2 million responses, revealing a "reasoning paradox" in which CoT reasoning increases variability while reducing perplexity, as well as a scale-dependent effect whereby conversational history exerts opposite influences on large versus small models—collectively indicating that current LLMs lack the architectural foundation for behavioral consistency.

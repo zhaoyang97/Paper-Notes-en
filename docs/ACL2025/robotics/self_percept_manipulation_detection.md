@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d495c9c4a7386c19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/robotics/self_percept_manipulation_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/robotics/self_percept_manipulation_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SELF-PERCEPT: Introspection Improves LLMs' Detection of Multi-Person Mental Manipulation in Conversations
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20679](https://arxiv.org/abs/2505.20679)  
 **Code**: [https://github.com/danushkhanna/self-percept](https://github.com/danushkhanna/self-percept)  
 **Area**: Robotics  
-**Keywords**: mental manipulation detection, multi-turn dialogue, multi-person conversation, prompting framework, Self-Perception Theory
+**Keywords**: mental manipulation detection, multi-turn dialogue, multi-person conversation, prompting framework, Self-Perception Theory  
+**Web**: [https://en.papernotes.org/ACL2025/robotics/self_percept_manipulation_detection/](https://en.papernotes.org/ACL2025/robotics/self_percept_manipulation_detection/)  
 
 ## TL;DR
 

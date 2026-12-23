@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2727cccb8ce748f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaliTex: Geometry-Calibrated Attention for View-Coherent 3D Texture Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_CaliTex_Geometry-Calibrated_Attention_for_View-Coherent_3D_Texture_Generation_CVPR_2026_paper.html)  
 **Code**: Project Page <https://calitex-project.github.io> (Open-source repo not yet available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D texture generation, multi-view diffusion, attention mechanism, geometric consistency, part priors
+**Keywords**: 3D texture generation, multi-view diffusion, attention mechanism, geometric consistency, part priors  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/](https://en.papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/)  
 
 ## TL;DR
 CaliTex diagnoses the root cause of "cross-view texture inconsistency" as **attention ambiguity caused by undiscriminated full attention** in multi-view diffusion. It proposes two types of geometry-calibrated attention: Part-Aligned Attention (calculating cross-view attention grouped by 3D semantic parts) and Condition-Routed Attention (routing reference appearance through geometric conditions before injecting into noise). Implemented on a two-stage DiT, it transforms geometric consistency into an inherent behavior of the network, with texture fidelity and cross-view consistency significantly outperforming open-source and commercial baselines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a90eb38a86b5fea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/self-refining_video_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/self-refining_video_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Refining Video Sampling
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.18577](https://arxiv.org/abs/2601.18577)  
 **Code**: https://agwmon.github.io/self-refine-video/ (Project Page)  
 **Area**: Video Generation / Diffusion Models / Inference-time Sampling  
-**Keywords**: Video Diffusion, Flow Matching, Self-Refining Sampling, Denoising Autoencoder, Physical Consistency
+**Keywords**: Video Diffusion, Flow Matching, Self-Refining Sampling, Denoising Autoencoder, Physical Consistency  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/self-refining_video_sampling/](https://en.papernotes.org/ICML2026/video_generation/self-refining_video_sampling/)  
 
 ## TL;DR
 The pretrained flow matching video generator is reinterpreted as a "denoising autoencoder." During inference, a Predict-and-Perturb inner loop iteratively corrects latent deviations within the same noise level. An uncertainty mask derived from model self-consistency is applied to refine only dynamic regions. This approach significantly enhances motion coherence and physical plausibility without any external verifier or additional training, achieving a human preference rate exceeding 70%.

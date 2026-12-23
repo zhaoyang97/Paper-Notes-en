@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2f94897bc1add5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/compositional_consistency-guided_decoding_for_three-way_logical_question_answeri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/compositional_consistency-guided_decoding_for_three-way_logical_question_answeri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Consistency-Guided Decoding for Three-Way Logical Question Answering
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.06196](https://arxiv.org/abs/2604.06196)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Logical Reasoning, Consistency Decoding, Three-way QA, Test-time Reasoning, Negation Mapping
+**Keywords**: Logical Reasoning, Consistency Decoding, Three-way QA, Test-time Reasoning, Negation Mapping  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/compositional_consistency-guided_decoding_for_three-way_logical_question_answeri/](https://en.papernotes.org/ICML2026/model_compression/compositional_consistency-guided_decoding_for_three-way_logical_question_answeri/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd5796d4e03966d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to See Inside Opaque Liquid Containers using Speckle Vibrometry
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20757](https://arxiv.org/abs/2507.20757)  
 **Code**: [Project Page](https://matankic.github.io/see_inside_containers)  
 **Area**: Computational Imaging / Vibration Sensing
-**Keywords**: Speckle vibrometry, liquid level inference, Transformer, 2D grid sensing, non-contact detection
+**Keywords**: Speckle vibrometry, liquid level inference, Transformer, 2D grid sensing, non-contact detection  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry/](https://en.papernotes.org/ICCV2025/audio_speech/learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry/)  
 
 ## TL;DR
 

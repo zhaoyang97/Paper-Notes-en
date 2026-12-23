@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f15b699cad78390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/hawor_world-space_hand_motion_reconstruction_from_egocentric_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/hawor_world-space_hand_motion_reconstruction_from_egocentric_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # HaWoR: World-Space Hand Motion Reconstruction from Egocentric Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.02973](https://arxiv.org/abs/2501.02973)  
 **Code**: [https://github.com/ZJHTerry18/HaWoR](https://github.com/ZJHTerry18/HaWoR)  
 **Area**: Human Understanding  
-**Keywords**: hand motion reconstruction, world coordinate system, egocentric video, SLAM, motion infilling
+**Keywords**: hand motion reconstruction, world coordinate system, egocentric video, SLAM, motion infilling  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/hawor_world-space_hand_motion_reconstruction_from_egocentric_videos/](https://en.papernotes.org/CVPR2025/human_understanding/hawor_world-space_hand_motion_reconstruction_from_egocentric_videos/)  
 
 ## TL;DR
 HaWoR achieves the first reconstruction of 3D hand motion in the world coordinate system from egocentric videos. By decoupling the task into camera-space hand reconstruction and adaptive SLAM camera trajectory estimation, and introducing a motion infilling network to handle out-of-view hand scenarios, it achieves state-of-the-art global trajectory accuracy (ATE 3.36mm) and hand reconstruction quality (PA-MPJPE 4.79mm) on the HOT3D dataset.

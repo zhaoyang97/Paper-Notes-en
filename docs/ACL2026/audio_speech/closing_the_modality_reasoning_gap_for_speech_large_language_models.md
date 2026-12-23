@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4e0503a2eb0e273
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/closing_the_modality_reasoning_gap_for_speech_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/closing_the_modality_reasoning_gap_for_speech_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closing the Modality Reasoning Gap for Speech Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.05543](https://arxiv.org/abs/2601.05543)  
 **Code**: [https://github.com/AmphionTeam/TARS](https://github.com/AmphionTeam/TARS)  
 **Area**: LLM Evaluation  
-**Keywords**: Speech LLM, Modality Reasoning Gap, Reinforcement Learning, Representation Alignment, Trajectory Alignment
+**Keywords**: Speech LLM, Modality Reasoning Gap, Reinforcement Learning, Representation Alignment, Trajectory Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/closing_the_modality_reasoning_gap_for_speech_large_language_models/](https://en.papernotes.org/ACL2026/audio_speech/closing_the_modality_reasoning_gap_for_speech_large_language_models/)  
 
 ## TL;DR
 

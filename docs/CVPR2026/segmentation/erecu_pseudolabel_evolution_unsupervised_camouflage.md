@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1c70d80697b929a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/erecu_pseudolabel_evolution_unsupervised_camouflage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/erecu_pseudolabel_evolution_unsupervised_camouflage/) for clean math rendering, diagrams, and cross-venue search.
+
 # EReCu: Pseudo-label Evolution Fusion and Refinement with Multi-Cue Learning for Unsupervised Camouflage Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11521](https://arxiv.org/abs/2603.11521)  
 **Code**: [GitHub](https://github.com/JSLiam94/EReCu)  
 **Area**: Unsupervised camouflaged object detection / Image segmentation  
-**Keywords**: unsupervised camouflaged object detection, pseudo-label evolution, multi-cue perception, teacher-student, spectral attention fusion
+**Keywords**: unsupervised camouflaged object detection, pseudo-label evolution, multi-cue perception, teacher-student, spectral attention fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/erecu_pseudolabel_evolution_unsupervised_camouflage/](https://en.papernotes.org/CVPR2026/segmentation/erecu_pseudolabel_evolution_unsupervised_camouflage/)  
 
 ## TL;DR
 

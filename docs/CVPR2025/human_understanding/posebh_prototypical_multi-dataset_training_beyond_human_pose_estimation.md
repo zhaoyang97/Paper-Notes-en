@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15f1a740a52ee49b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseBH: Prototypical Multi-Dataset Training Beyond Human Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.17475](https://arxiv.org/abs/2505.17475)  
 **Code**: [https://github.com/uyoung-jeong/PoseBH](https://github.com/uyoung-jeong/PoseBH)  
 **Area**: Human Understanding / Pose Estimation  
-**Keywords**: Multi-Dataset Training, Keypoint Prototype, Cross-Skeleton Transfer, Sinkhorn Clustering, Self-Supervised Learning
+**Keywords**: Multi-Dataset Training, Keypoint Prototype, Cross-Skeleton Transfer, Sinkhorn Clustering, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/](https://en.papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/)  
 
 ## TL;DR
 

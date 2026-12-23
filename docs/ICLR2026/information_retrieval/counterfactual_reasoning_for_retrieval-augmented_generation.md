@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c8b732ac69fa4315
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Reasoning for Retrieval-Augmented Generation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: c8b732ac69fa4315
 **Code**: https://github.com/CF-RAG/CF-RAG  
 **Area**: Information Retrieval / RAG  
 **Keywords**: Counterfactual Reasoning, Retrieval-Augmented Generation, Evidence Arbitration, Correlation Trap, Robust QA  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/](https://en.papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/)  
 
 ## TL;DR
 CF-RAG embeds counterfactual query generation, dialectical evidence retrieval, and parallel evidence arbitration into the RAG inference process. It distinguishes between evidence that truly determines an answer and merely highly correlated distracting evidence by testing whether the evidence supports only the original query and not similar counterfactual ones, significantly enhancing RAG robustness in multi-hop QA, long-tail entity, and noisy retrieval scenarios.

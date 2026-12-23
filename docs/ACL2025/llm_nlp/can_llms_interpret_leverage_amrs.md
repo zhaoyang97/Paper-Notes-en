@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 933e0a0d15ea2a1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Interpret and Leverage Structured Linguistic Representations? A Case Study with AMRs
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.04745](https://arxiv.org/abs/2504.04745)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: AMR, structured semantic representation, LLM, long-context understanding, zero-shot/few-shot prompting
+**Keywords**: AMR, structured semantic representation, LLM, long-context understanding, zero-shot/few-shot prompting  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/)  
 
 ## TL;DR
 Systematically evaluates the capability of LLMs to interpret and leverage Abstract Meaning Representation (AMR), finding that AMR-augmented prompting significantly improves performance in long-context tasks such as dialogue summarization (e.g., Llama 3.1 zero-shot cosine similarity increases from 66% to 76%), though it typically degrades performance in short-context tasks.

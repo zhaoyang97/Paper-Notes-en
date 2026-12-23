@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 593cd1484a07f653
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable Separations between Memorization and Generalization in Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=42gfTZzyvV](https://openreview.net/forum?id=42gfTZzyvV)  
 **Code**: TBD  
 **Area**: Diffusion Models / Learning Theory  
-**Keywords**: Diffusion Models, Memorization, Denoising Score Matching, Fisher Divergence, Network Approximation
+**Keywords**: Diffusion Models, Memorization, Denoising Score Matching, Fisher Divergence, Network Approximation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/](https://en.papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/)  
 
 ## TL;DR
 This paper proves from two complementary perspectives, "statistical estimation" and "network approximation," that memorization in diffusion models (reproducing training samples rather than generalizing) fundamentally stems from two provable "separations" between the true score function and the empirical score function: the true score does not minimize the denoising score matching loss, and the empirical score requires a network that scales with the number of samples to approximate. Based on this, a pruning mitigation method for DiT is proposed.

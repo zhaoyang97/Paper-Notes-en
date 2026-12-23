@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43544c0a9a51c9e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/enhancing_multilingual_rag_systems_with_debiased_language_preference-guided_quer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/enhancing_multilingual_rag_systems_with_debiased_language_preference-guided_quer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Multilingual RAG Systems with Debiased Language Preference-Guided Query Fusion
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.02956](https://arxiv.org/abs/2601.02956)  
 **Code**: [GitHub](https://github.com/jeonghyunpark2002/DELTA)  
 **Area**: Information Retrieval / Multilingual RAG  
-**Keywords**: Multilingual RAG, English-centric bias, Language preference, Query fusion, Debiased calibration
+**Keywords**: Multilingual RAG, English-centric bias, Language preference, Query fusion, Debiased calibration  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/enhancing_multilingual_rag_systems_with_debiased_language_preference-guided_quer/](https://en.papernotes.org/ACL2026/information_retrieval/enhancing_multilingual_rag_systems_with_debiased_language_preference-guided_quer/)  
 
 ## TL;DR
 

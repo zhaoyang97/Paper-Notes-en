@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb4f3bef50b081b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/causal_inference/counterfactual-consistency_prompting_for_relative_temporal_understanding_in_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/causal_inference/counterfactual-consistency_prompting_for_relative_temporal_understanding_in_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual-Consistency Prompting for Relative Temporal Understanding in Large Language Models
 
 **Conference**: ACL 2025 (Short)  
 **arXiv**: [2502.11425](https://arxiv.org/abs/2502.11425)  
 **Code**: None  
 **Area**: Causal Reasoning / Temporal Reasoning  
-**Keywords**: Counterfactual Prompting, Temporal Consistency, Event Ordering, Large Language Models, Temporal Reasoning
+**Keywords**: Counterfactual Prompting, Temporal Consistency, Event Ordering, Large Language Models, Temporal Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/causal_inference/counterfactual-consistency_prompting_for_relative_temporal_understanding_in_larg/](https://en.papernotes.org/ACL2025/causal_inference/counterfactual-consistency_prompting_for_relative_temporal_understanding_in_larg/)  
 
 ## TL;DR
 

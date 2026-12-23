@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0606cf1bf72e016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/the_devil_is_in_the_details_tackling_unimodal_spurious_correlations_for_generali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/the_devil_is_in_the_details_tackling_unimodal_spurious_correlations_for_generali/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Devil Is in the Details: Tackling Unimodal Spurious Correlations for Generalizable Multimodal Reward Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.03122](https://arxiv.org/abs/2503.03122)  
 **Code**: [github.com/alignrm/Generalizable-MM-RM](https://github.com/alignrm/Generalizable-MM-RM)  
 **Area**: Multimodal Reward Models, LLM Alignment, Robust Learning  
-**Keywords**: Multimodal Reward Model, Spurious Correlations, Shortcut Learning, Generalization, Preference Alignment
+**Keywords**: Multimodal Reward Model, Spurious Correlations, Shortcut Learning, Generalization, Preference Alignment  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/the_devil_is_in_the_details_tackling_unimodal_spurious_correlations_for_generali/](https://en.papernotes.org/ICML2025/multimodal_vlm/the_devil_is_in_the_details_tackling_unimodal_spurious_correlations_for_generali/)  
 
 ## TL;DR
 

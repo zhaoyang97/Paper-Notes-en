@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9eadf74e3fb6cc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/3d_generation/freemesh_boosting_mesh_generation_with_coordinates_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/3d_generation/freemesh_boosting_mesh_generation_with_coordinates_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeMesh: Boosting Mesh Generation with Coordinates Merging
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.13573](https://arxiv.org/abs/2505.13573)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: Mesh Generation, PTME, Coordinates Merging, BPE, Autoregressive Transformer
+**Keywords**: Mesh Generation, PTME, Coordinates Merging, BPE, Autoregressive Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/3d_generation/freemesh_boosting_mesh_generation_with_coordinates_merging/](https://en.papernotes.org/ICML2025/3d_generation/freemesh_boosting_mesh_generation_with_coordinates_merging/)  
 
 ## TL;DR
 

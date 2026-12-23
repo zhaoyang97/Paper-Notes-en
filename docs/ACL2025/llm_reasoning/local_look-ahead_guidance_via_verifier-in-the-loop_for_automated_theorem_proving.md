@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1503fe80eb181f59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Look-Ahead Guidance via Verifier-in-the-Loop for Automated Theorem Proving
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.09730](https://arxiv.org/abs/2503.09730)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Automated Theorem Proving, Verifier Feedback, GRPO, DPO, Lean
+**Keywords**: Automated Theorem Proving, Verifier Feedback, GRPO, DPO, Lean  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/](https://en.papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/)  
 
 ## TL;DR
 This paper proposes LeanListener, which introduces a verifier-in-the-loop design in automated theorem proving (ATP). By using the Lean verifier to provide step-level intermediate feedback (changes in the number of sub-goals) rather than merely trajectory-level rewards, the tactic validity rate and proving rate of ReProver are both improved via online GRPO training, achieving a 20% faster proving speed.

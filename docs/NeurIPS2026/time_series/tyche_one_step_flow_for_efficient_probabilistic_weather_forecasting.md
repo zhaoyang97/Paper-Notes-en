@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tyche: One Step Flow for Efficient Probabilistic Weather Forecasting
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ date: 2026-10-30
 **Code**: [https://github.com/Sunxkissed/Tyche](https://github.com/Sunxkissed/Tyche)  
 **Area**: Time Series  
 **Keywords**: Probabilistic Weather Forecasting, One-Step Flow Matching, Average-Velocity Field, Jacobian-Vector Product, Curriculum CRPS Calibration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/](https://en.papernotes.org/NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting/)  
 
 ## TL;DR
 To tackle the severe inference bottleneck of multi-step generative weather forecasters, Tyche models the conditional predictive distribution via a destination-aware average-velocity flow with Jacobian-vector product (JVP) rectification for distillation-free 1-NFE sampling, combined with curriculum CRPS rollouts to mitigate autoregressive error accumulation, matching multi-step diffusion quality while running 12x–45x faster.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4e5332178cb6b17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any2Any 3D Diffusion Models with Knowledge Transfer: A Radiotherapy Planning Study
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.09622](https://arxiv.org/abs/2605.09622)  
 **Code**: None (Code not public)  
 **Area**: Medical Imaging / Diffusion Models  
-**Keywords**: Radiotherapy Dose Prediction, 3D Diffusion Prior Transfer, Any2Any Conditional Generation, Reinforcement Learning Post-training, Clinical Scorecard
+**Keywords**: Radiotherapy Dose Prediction, 3D Diffusion Prior Transfer, Any2Any Conditional Generation, Reinforcement Learning Post-training, Clinical Scorecard  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/](https://en.papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/)  
 
 ## TL;DR
 This work transfers 3D diffusion models pre-trained on natural videos (Wan 2.1) or public CT datasets (MAISI) to radiotherapy dose prediction. It introduces an "Any2Any" modality conditioning paradigm allowing any modality to serve as a generation target, followed by reinforcement learning post-training aligned with clinical Scorecards to match institutional preferences. It achieved a new SOTA on the GDP-HMM challenge, reducing voxel-level MAE from 2.07 to 1.93.

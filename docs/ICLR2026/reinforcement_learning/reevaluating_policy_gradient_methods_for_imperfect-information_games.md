@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfe9f5c75263a55e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reevaluating Policy Gradient Methods for Imperfect-Information Games
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vClBDezZUo](https://openreview.net/forum?id=vClBDezZUo)  
 **Code**: [IIG-RL-Benchmark](https://github.com/nathanlct/IIG-RL-Benchmark) / [exp-a-spiel](https://github.com/gabrfarina/exp-a-spiel)  
 **Area**: Reinforcement Learning / Game Theory  
-**Keywords**: Imperfect-information games, Policy Gradient, Exploitability, Self-play, PPO
+**Keywords**: Imperfect-information games, Policy Gradient, Exploitability, Self-play, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/)  
 
 ## TL;DR
 The authors propose the "Policy Gradient Hypothesis" – given proper hyperparameter tuning, general policy gradient methods such as PPO and PPG are not inferior (and often superior) to specialized game-theoretic algorithms based on Fictitious Play, Double Oracle, or Counterfactual Regret Minimization in two-player zero-sum imperfect-information games. To verify this, they open-sourced tools for calculating exact exploitability in five large games for the first time and conducted the largest-scale comparative experiment to date (7000+ runs), with results overwhelmingly supporting the hypothesis.

@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: aa91938aa07e460c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # What MLLMs Learn about When they Learn about Multimodal Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.01719](https://arxiv.org/abs/2510.01719)  
 **Area**: VLM Reasoning  
-**Keywords**: Multimodal Reasoning, Geometry Problem Solving, Reinforcement Learning, Perception-Reasoning Decomposition, MathLens
+**Keywords**: Multimodal Reasoning, Geometry Problem Solving, Reinforcement Learning, Perception-Reasoning Decomposition, MathLens  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/)  
 
 ## TL;DR
 Introduces MathLens, a formally grounded geometry reasoning benchmark that operationally decomposes multimodal reasoning into perception, text-only reasoning, and multimodal-specific coordination, showing that reinforcement learning primarily drives perceptual grounding while textual SFT indirectly benefits perception through reflective reasoning.

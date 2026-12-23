@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f1c655f4731b5d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/joint-aligned_latent_action_towards_scalable_vla_pretraining_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/joint-aligned_latent_action_towards_scalable_vla_pretraining_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint-Aligned Latent Action: Towards Scalable VLA Pretraining in the Wild
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21736](https://arxiv.org/abs/2602.21736)  
 **Code**: [https://research.beingbeyond.com/jala](https://research.beingbeyond.com/jala)  
 **Area**: Multimodal VLM  
-**Keywords**: VLA Pretraining, Latent Action, Human Video, Hand Motion, Robot Manipulation
+**Keywords**: VLA Pretraining, Latent Action, Human Video, Hand Motion, Robot Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/joint-aligned_latent_action_towards_scalable_vla_pretraining_in_the_wild/](https://en.papernotes.org/CVPR2026/multimodal_vlm/joint-aligned_latent_action_towards_scalable_vla_pretraining_in_the_wild/)  
 
 ## TL;DR
 The JALA framework is proposed to construct a unified latent action space by jointly aligning predicted embeddings with latent actions generated via inverse dynamics. This allows Vision-Language-Action (VLA) models to learn from both annotated data and unlabeled in-the-wild human videos. Combined with the UniHand-Mix dataset containing 7.5M samples, it significantly improves the generalization of robot manipulation.

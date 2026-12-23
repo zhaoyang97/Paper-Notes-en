@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e492d6c4e31bbf81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposing Weaknesses of Large Reasoning Models through Graph Algorithm Problems
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/Bklight999/GrAlgoBench](https://github.com/Bklight999/GrAlgoBench)  
 **Area**: LLM Reasoning / Evaluation Benchmarks  
 **Keywords**: Large Reasoning Models, Graph Algorithms, Long-context Reasoning, Over-thinking, Self-verification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/](https://en.papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/)  
 
 ## TL;DR
 This paper proposes GRALGOBENCH—a benchmark evaluating Large Reasoning Models (LRMs) using graph algorithm problems (8–160 nodes, three reasoning paradigms, nine tasks). Leveraging programmatic verification, controllable difficulty, and intrinsic long-context features, it systematically exposes two major weaknesses of LRMs: a sharp drop in accuracy as context length increases and "over-thinking" driven by excessive but inefficient self-verification.

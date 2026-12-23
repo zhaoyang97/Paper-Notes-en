@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e040819fb588989
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # BrushNet: A Plug-and-Play Image Inpainting Model with Decomposed Dual-Branch Diffusion
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.06976](https://arxiv.org/abs/2403.06976)  
 **Code**: [TencentARC/BrushNet](https://github.com/TencentARC/BrushNet)  
 **Area**: Image Generation  
-**Keywords**: image inpainting, diffusion models, dual-branch, plug-and-play, masked image feature
+**Keywords**: image inpainting, diffusion models, dual-branch, plug-and-play, masked image feature  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/](https://en.papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f9a4efdf3402abd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/mesh_field_theory_port-hamiltonian_formulation_of_mesh-based_physics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/mesh_field_theory_port-hamiltonian_formulation_of_mesh-based_physics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mesh Field Theory: Port–Hamiltonian Formulation of Mesh-Based Physics
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00394](https://arxiv.org/abs/2605.00394)  
 **Code**: None  
 **Area**: 3D Physical Simulation / Structure-Preserving Neural Networks / Mesh Learning  
-**Keywords**: Mesh Physics, port-Hamiltonian, Topology–Metric Separation, Energy Conservation, MeshGraphNet
+**Keywords**: Mesh Physics, port-Hamiltonian, Topology–Metric Separation, Energy Conservation, MeshGraphNet  
+**Web**: [https://en.papernotes.org/ICML2026/physics/mesh_field_theory_port-hamiltonian_formulation_of_mesh-based_physics/](https://en.papernotes.org/ICML2026/physics/mesh_field_theory_port-hamiltonian_formulation_of_mesh-based_physics/)  
 
 ## TL;DR
 Starting from four physical principles—"Locality + Permutation Equivariance + Orientation Covariance + Energy Conservation/Dissipation Inequality"—it is proven that any mesh physics dynamics satisfying these axioms can be locally reduced to a port-Hamiltonian form at the Jacobian level. In this formulation, the conservative interconnection structure $J$ is fixed by the mesh topology (signed incidence matrix $D_k$), while metric and dissipation enter through learnable $G$ and $R$. The resulting MeshFT-Net achieves near-zero energy drift on long rollouts, preserves correct dispersion and momentum, and significantly outperforms MGN and HNN.

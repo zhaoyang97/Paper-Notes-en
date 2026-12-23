@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5faccbf530371c95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mixermdm_learnable_composition_of_human_motion_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mixermdm_learnable_composition_of_human_motion_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MixerMDM: Learnable Composition of Human Motion Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01019](https://arxiv.org/abs/2504.01019)  
 **Code**: [Project Page](https://pabloruizponce.com/papers/MixerMDM)  
 **Area**: image_generation (motion generation)  
-**Keywords**: human motion diffusion, model composition, adversarial training, dynamic mixing, human-human interaction
+**Keywords**: human motion diffusion, model composition, adversarial training, dynamic mixing, human-human interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mixermdm_learnable_composition_of_human_motion_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/mixermdm_learnable_composition_of_human_motion_diffusion_models/)  
 
 ## TL;DR
 

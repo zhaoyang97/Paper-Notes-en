@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 49627bae230bbe88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluation Awareness in Language Models Has Limited Effect on Behaviour
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 49627bae230bbe88
 **OpenReview**: [https://openreview.net/forum?id=xp2oWSnMPf](https://openreview.net/forum?id=xp2oWSnMPf)  
 **Code**: [https://osf.io/428nt/overview?view_only=ebb0f7b913c741f4a217704afde68771](https://osf.io/428nt/overview?view_only=ebb0f7b913c741f4a217704afde68771)  
 **Area**: LLM Evaluation  
-**Keywords**: evaluation awareness, chain of thought, AI safety, causal intervention, evaluation gaming
+**Keywords**: evaluation awareness, chain of thought, AI safety, causal intervention, evaluation gaming  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/)  
 
 ## TL;DR
 Across 8 open-weight reasoning models and 4 benchmarks, the study compares naturally occurring verbalised evaluation awareness with controlled text interventions: pooled omnibus effects are $\omega \le 0.06$ for injection about one-third into reasoning and $\omega \le 0.12$ for removal, but injection at the start has a larger effect on political opinion.

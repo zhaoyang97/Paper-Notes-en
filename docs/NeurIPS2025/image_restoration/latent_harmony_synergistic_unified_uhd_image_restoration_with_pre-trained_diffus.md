@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 774e78f434594810
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_with_pre-trained_diffus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_with_pre-trained_diffus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Harmony: Synergistic Unified UHD Image Restoration via Latent Space Regularization and Controllable Refinement
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 774e78f434594810
 - **Authors**: Yidi Liu, Xueyang Fu, Jie Huang, Jie Xiao, Dong Li, Wenlong Zhang, Lei Bai, Zheng-Jun Zha
 - **Affiliations**: University of Science and Technology of China, Shanghai AI Laboratory
 - **Code**: https://github.com/lyd-2022/Latent-Harmony
+- **Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_with_pre-trained_diffus/](https://en.papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_with_pre-trained_diffus/)
 
 ## TL;DR
 

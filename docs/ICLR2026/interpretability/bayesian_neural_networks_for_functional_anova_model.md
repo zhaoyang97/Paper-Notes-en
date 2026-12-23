@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 49abb3cd4e8a3390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Neural Networks for Functional ANOVA Model
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 49abb3cd4e8a3390
 **Code**: Provided in supplementary materials  
 **Area**: Interpretable Machine Learning / functional ANOVA / Bayesian Neural Networks  
 **Keywords**: Functional ANOVA, Tensor Product Neural Network, Bayesian Neural Network, High-order Interaction, MCMC, Posterior Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/](https://en.papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/)  
 
 ## TL;DR
 The model treats the selection of components to be estimated within the functional ANOVA framework as learnable parameters. It utilizes an MCMC algorithm with stepwise proposals to automatically search for and estimate high-order interaction components in high-dimensional inputs. This approach circumvents the computational bottleneck of ANOVA-TPNN, where the number of components grows exponentially with the interaction order due to the requirement of pre-enumerating all components.

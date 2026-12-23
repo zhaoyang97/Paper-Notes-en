@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28630f6a443729d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Depth Estimation for Unstable Stereo Camera Systems on AR Glasses
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.10013](https://arxiv.org/abs/2411.10013)  
 **Code**: [https://github.com/UCI-ISA-Lab/MultiHeadDepth-HomoDepth](https://github.com/UCI-ISA-Lab/MultiHeadDepth-HomoDepth)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Depth Estimation, AR Glasses, Cost Volume Optimization, Homography Estimation, Rectified Positional Encoding
+**Keywords**: Stereo Depth Estimation, AR Glasses, Cost Volume Optimization, Homography Estimation, Rectified Positional Encoding  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/](https://en.papernotes.org/CVPR2025/depth_stereo/efficient_depth_estimation_for_unstable_stereo_camera_systems_on_ar_glasses/)  
 
 ## TL;DR
 

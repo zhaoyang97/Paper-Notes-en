@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ccebb8b33091b5bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Personalized Understanding, Generating and Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Unified_Personalized_Understanding_Generating_and_Editing_CVPR_2026_paper.html)  
 **Area**: Multimodal VLM  
 **Keywords**: Personalization, Unified Multimodal Model, Concept Token Decoupling, Knowledge Recaptioning, Personalized Image Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/](https://en.papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/)  
 
 ## TL;DR
 OmniPersona achieves "personalized understanding, generation, and editing" within a single unified Large Multimodal Model (LMM). By using structurally decoupled concept tokens, the model routes the same concept to different expert subspaces according to the task to reduce mutual interference. It further employs an inference-time "explicit knowledge recaptioning" mechanism to extract concept attributes through QA before feeding them into generation. This framework integrates personalized image editing into a unified model for the first time and introduces the OmniPBench evaluation benchmark.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5367a80c53335c18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Singular: Revealing the Value of Multiple Generations in Benchmark Evaluation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.08943](https://arxiv.org/abs/2502.08943)  
 **Authors**: Wenbo Zhang, Hengrui Cai (UC Irvine), Wenyu Chen (Meta)
 **Area**: LLM Evaluation
-**Keywords**: hierarchical statistical model, multiple generations, benchmark variance analysis, prompt difficulty quantification, label error detection, data maps
+**Keywords**: hierarchical statistical model, multiple generations, benchmark variance analysis, prompt difficulty quantification, label error detection, data maps  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/)  
 
 ## TL;DR
 This paper formalizes LLM benchmark evaluation as a hierarchical statistical model, theoretically demonstrates that multiple stochastic generations ($k>1$) reduce the variance of benchmark score estimates, and introduces a prompt-level difficulty metric $\mathbb{P}(\text{correct})$ along with data maps for benchmark quality control.

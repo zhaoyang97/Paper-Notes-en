@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0840076cbcdcd330
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/air-bench_automated_heterogeneous_information_retrieval_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/air-bench_automated_heterogeneous_information_retrieval_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIR-Bench: Automated Heterogeneous Information Retrieval Benchmark
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.13102](https://arxiv.org/abs/2412.13102)  
 **Code**: [GitHub](https://github.com/AIR-Bench/AIR-Bench)  
 **Area**: Information Retrieval / Benchmark Evaluation  
-**Keywords**: Information Retrieval, Automated Benchmark, LLM Data Generation, Multilingual Retrieval, RAG Evaluation
+**Keywords**: Information Retrieval, Automated Benchmark, LLM Data Generation, Multilingual Retrieval, RAG Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/air-bench_automated_heterogeneous_information_retrieval_benchmark/](https://en.papernotes.org/ACL2025/information_retrieval/air-bench_automated_heterogeneous_information_retrieval_benchmark/)  
 
 ## TL;DR
 

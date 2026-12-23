@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 374da635c0d98a9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/laion-c_an_out-of-distribution_benchmark_for_web-scale_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/laion-c_an_out-of-distribution_benchmark_for_web-scale_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LAION-C: An Out-of-Distribution Benchmark for Web-Scale Vision Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.16950](https://arxiv.org/abs/2506.16950)  
 **Code**: [GitHub](https://github.com/FanfeiLi/LAION-C)  
 **Area**: Multimodal VLM / Robustness Evaluation  
-**Keywords**: OOD robustness, benchmark, ImageNet-C, LAION, human-machine comparison
+**Keywords**: OOD robustness, benchmark, ImageNet-C, LAION, human-machine comparison  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/laion-c_an_out-of-distribution_benchmark_for_web-scale_vision_models/](https://en.papernotes.org/ICML2025/multimodal_vlm/laion-c_an_out-of-distribution_benchmark_for_web-scale_vision_models/)  
 
 ## TL;DR
 

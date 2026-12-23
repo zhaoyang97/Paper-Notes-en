@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb4f3ed40c538701
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Matters in Practical Learned Image Compression
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tatwawadi_What_Matters_in_Practical_Learned_Image_Compression_CVPR_2026_paper.html)  
 **Code**: None (Apple, implementation not publicly released)  
 **Area**: Model Compression  
-**Keywords**: Learned Image Compression, Perceptual Quality, On-Device Deployment, Neural Architecture Search, Cross-Platform Determinism
+**Keywords**: Learned Image Compression, Perceptual Quality, On-Device Deployment, Neural Architecture Search, Cross-Platform Determinism  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/](https://en.papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/)  
 
 ## TL;DR
 Apple systematically ablates every modeling choice in a learned image codec demanding "both high perceptual quality and fast on-device speed," and then performs performance-aware NAS over millions of backbone configurations. This yields PICO—encoding in 230ms and decoding in 150ms for a 12MP image on an iPhone 17 Pro Max, while saving 2.3–3x bitrate compared to AV1/VVC/JPEG-AI and 20–40% compared to the strongest learned codecs in subjective user studies.

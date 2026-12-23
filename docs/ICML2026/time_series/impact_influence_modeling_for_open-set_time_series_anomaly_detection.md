@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2ca12130371349aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMPACT: Influence Modeling for Open-Set Time Series Anomaly Detection
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2ca12130371349aa
 **Code**: https://github.com/mala-lab/IMPACT  
 **Area**: Time Series Anomaly Detection / Open-Set Anomaly Detection  
 **Keywords**: Influence functions, pseudo-anomaly generation, label flipping, contamination correction, open-set time series detection  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/](https://en.papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/)  
 
 ## TL;DR
 IMPACT utilizes "influence functions" simultaneously as a searchlight and a scalpel—first training an initial model with a multi-channel deviation loss to calculate the influence score of each training sample on validation risk. Under theoretical guarantees of risk reduction, it flips high-influence contaminated unlabeled samples into labeled anomalies and perturbs "boundary normal samples" (those with minimal risk contribution) along the gradient direction to generate "unseen pseudo-anomalies." Finally, a dual-head network learns both seen and unseen anomaly categories, consistently surpassing over ten unsupervised and open-set baselines across 8 real-world time-series benchmarks.

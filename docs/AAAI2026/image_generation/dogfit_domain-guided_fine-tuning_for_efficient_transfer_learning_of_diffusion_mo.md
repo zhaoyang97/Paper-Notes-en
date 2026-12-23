@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4aaa2b4cd0c0a3c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # DogFit: Domain-guided Fine-tuning for Efficient Transfer Learning of Diffusion Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.05685](https://arxiv.org/abs/2508.05685)  
 **Code**: [GitHub](https://github.com/yaramohamadi/DogFit)  
 **Area**: Image Generation
-**Keywords**: Diffusion Models, Transfer Learning, Guidance Mechanism, Domain Adaptation, Efficient Inference
+**Keywords**: Diffusion Models, Transfer Learning, Guidance Mechanism, Domain Adaptation, Efficient Inference  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/](https://en.papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/)  
 
 ## TL;DR
 This paper proposes DogFit, which internalizes Domain Guidance (DoG) into the fine-tuning loss of diffusion models, enabling the model to learn the guidance direction during training. At inference time, a controllable fidelity–diversity trade-off is achieved without double forward passes, surpassing the state-of-the-art guidance methods on 6 target domains with half the sampling TFLOPS.

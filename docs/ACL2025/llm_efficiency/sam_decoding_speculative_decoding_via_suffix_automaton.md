@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65ad16b96768304d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/sam_decoding_speculative_decoding_via_suffix_automaton/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/sam_decoding_speculative_decoding_via_suffix_automaton/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM Decoding: Speculative Decoding via Suffix Automaton
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.10666](https://arxiv.org/abs/2411.10666)  
 **Code**: [GitHub Repository](https://github.com/hyx1999/SAM-Decoding)  
 **Area**: LLM Efficiency  
-**Keywords**: Speculative Decoding, Suffix Automaton, Lossless Acceleration, LLM Inference Optimization, Retrieval-based Draft Generation
+**Keywords**: Speculative Decoding, Suffix Automaton, Lossless Acceleration, LLM Inference Optimization, Retrieval-based Draft Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/sam_decoding_speculative_decoding_via_suffix_automaton/](https://en.papernotes.org/ACL2025/llm_efficiency/sam_decoding_speculative_decoding_via_suffix_automaton/)  
 
 ## TL;DR
 This paper proposes SAM-Decoding, which utilizes a Suffix Automaton (SAM) to perform longest suffix matching on general text corpora and the current text sequence for efficient draft generation in speculative decoding. Achieving an average $O(1)$ time complexity, it outperforms existing retrieval-based methods on Spec-Bench by over 18%, and can be combined complementarily with methods like EAGLE-2 to yield a further speedup of 3.28%–11.13%.

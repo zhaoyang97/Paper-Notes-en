@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6f5151ad8fd3a1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.14234](https://arxiv.org/abs/2509.14234)  
 **Code**: None (No public repository provided in the paper)  
 **Area**: LLM / NLP; RLHF alternatives; reference-free supervised RL  
-**Keywords**: GRPO, self-synthesized reference, self-proposed rubric, non-verifiable reward, HealthBench
+**Keywords**: GRPO, self-synthesized reference, self-proposed rubric, non-verifiable reward, HealthBench  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/](https://en.papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/)  
 
 ## TL;DR
 This paper proposes Compute as Teacher (CaT): it "synthesizes" a pseudo-reference answer from $G$ rollouts already sampled by GRPO using a frozen anchor model. In non-verifiable domains, the model uses binary rubrics self-derived from this pseudo-reference to score each rollout as an RL reward. This directly converts inference compute into supervision signals without any human annotation, achieving up to a 30% improvement over baselines on HealthBench and matching or exceeding inference-time aggregation with 9× lower test-time compute.

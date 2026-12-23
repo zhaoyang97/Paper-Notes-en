@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d641ca4c535bab34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/generalization_analysis_for_supervised_contrastive_representation_learning_under/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/generalization_analysis_for_supervised_contrastive_representation_learning_under/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization Analysis for Supervised Contrastive Representation Learning under Non-IID Settings
 
 **Conference**: ICML2025  
 **arXiv**: [2505.04937](https://arxiv.org/abs/2505.04937)  
 **Code**: Not provided  
 **Area**: Self-Supervised  
-**Keywords**: Contrastive Learning, Generalization Bounds, U-Statistics, Non-IID, Representation Learning
+**Keywords**: Contrastive Learning, Generalization Bounds, U-Statistics, Non-IID, Representation Learning  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/generalization_analysis_for_supervised_contrastive_representation_learning_under/](https://en.papernotes.org/ICML2025/self_supervised/generalization_analysis_for_supervised_contrastive_representation_learning_under/)  
 
 ## TL;DR
 

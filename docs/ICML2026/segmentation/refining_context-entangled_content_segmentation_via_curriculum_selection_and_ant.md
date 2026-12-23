@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2826f47f8fbc5fae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/refining_context-entangled_content_segmentation_via_curriculum_selection_and_ant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/refining_context-entangled_content_segmentation_via_curriculum_selection_and_ant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refining Context-Entangled Content Segmentation via Curriculum Selection and Anti-Curriculum Promotion
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01183](https://arxiv.org/abs/2602.01183)  
 **Code**: https://github.com/ChunmingHe/CurriSeg  
 **Area**: Image Segmentation / Camouflaged Object Detection / Curriculum Learning  
-**Keywords**: Camouflaged Object Segmentation, Curriculum Learning, Anti-Curriculum Learning, Frequency Domain Fine-tuning, Sample Reliability
+**Keywords**: Camouflaged Object Segmentation, Curriculum Learning, Anti-Curriculum Learning, Frequency Domain Fine-tuning, Sample Reliability  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/refining_context-entangled_content_segmentation_via_curriculum_selection_and_ant/](https://en.papernotes.org/ICML2026/segmentation/refining_context-entangled_content_segmentation_via_curriculum_selection_and_ant/)  
 
 ## TL;DR
 CurriSeg keeps the segmentation network architecture unchanged and modifies only the training schedule: it first pushes the model to a stable state using a robust curriculum based on "temporal loss statistics + pixel entropy weighting," and then performs anti-curriculum "spectral blindness" fine-tuning (removing high frequencies to force the model to capture structural semantics). This approach consistently improves FEDER / FSEL / RUN by 2–4% on camouflaged/polyp segmentation benchmarks such as CHAMELEON / CAMO / COD10K / NC4K with zero additional parameters and shorter training time.

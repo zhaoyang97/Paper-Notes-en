@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 71387767d94e80e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiMuon: Light and Fast Muon Optimizer for Large Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.14562](https://arxiv.org/abs/2509.14562)  
 **Code**: To be confirmed  
 **Area**: LLM Optimizers / Variance Reduction / Randomized SVD  
-**Keywords**: Muon, STORM Variance Reduction, Randomized SVD, Low-rank Momentum, Generalized Smoothness, Newton-Schulz
+**Keywords**: Muon, STORM Variance Reduction, Randomized SVD, Low-rank Momentum, Generalized Smoothness, Newton-Schulz  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/](https://en.papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/)  
 
 ## TL;DR
 LiMuon integrates STORM-style momentum variance reduction with Randomized SVD (RSVD) into the Muon optimizer. It compresses matrix parameter momentum from $m \times n$ to $(m+n)\hat{r}$ while reducing the SFO complexity for finding $\epsilon$-stationary points from $\mathcal{O}(\epsilon^{-4})$ to $\mathcal{O}(\epsilon^{-3})$. It simultaneously achieves lower perplexity/higher accuracy and reduced GPU memory on Mamba-130M / Qwen2.5-0.5B / ViT.

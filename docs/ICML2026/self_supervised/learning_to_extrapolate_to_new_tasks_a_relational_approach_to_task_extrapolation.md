@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82c090fa5abd7e9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Extrapolate to New Tasks: A Relational Approach to Task Extrapolation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30132](https://arxiv.org/abs/2605.30132)  
 **Code**: GitHub repository mentioned in the paper (specific link not provided in the text)  
 **Area**: Meta-Learning / Task Extrapolation / Self-Supervised Representation  
-**Keywords**: Task Extrapolation, Transductive Learning, Anchor-Transform Decomposition, Task2Vec, Relational Operator
+**Keywords**: Task Extrapolation, Transductive Learning, Anchor-Transform Decomposition, Task2Vec, Relational Operator  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/](https://en.papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/)  
 
 ## TL;DR
 This paper proposes the Relational Task Extrapolator (RTE), which reinterprets "new tasks outside the training support" as a compositional problem of "known anchor tasks + seen inter-task transformations." It trains a relational operator $\Psi$ to assemble these anchor-transform pairs at test time to predict the outputs of unseen tasks.

@@ -14,13 +14,17 @@ content_hash: 23a837191f5d4861
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.30866](https://arxiv.org/abs/2610.30866)  
 **OpenReview**: [https://openreview.net/forum?id=vBotEFNJy9](https://openreview.net/forum?id=vBotEFNJy9)  
 **Area**: AIGC Detection  
-**Keywords**: AI-Generated Video Detection, Explainable Artifact Detection, Multimodal LLM, Reinforcement Learning, Benchmark
+**Keywords**: AI-Generated Video Detection, Explainable Artifact Detection, Multimodal LLM, Reinforcement Learning, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/](https://en.papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/)  
 
 ## TL;DR
 This paper decomposes AI-generated video artifact detection into Inspection Planning, Evidence Verification, and Evidence Aggregation, introducing Verus-Insight (trained with human-anchored full-process supervision and progressive three-stage training) and the fine-grained benchmark Verus-Bench, achieving 94.79% Balanced Accuracy and 35.42% Finding F1 on RewardData (surpassing all evaluated open- and closed-source models) and 89.06% Balanced Accuracy with 15.97% Finding F1 on Verus-Bench.

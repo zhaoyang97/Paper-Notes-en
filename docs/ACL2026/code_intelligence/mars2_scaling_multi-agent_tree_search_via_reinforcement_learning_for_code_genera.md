@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33b56a903bdfd027
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/mars2_scaling_multi-agent_tree_search_via_reinforcement_learning_for_code_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/mars2_scaling_multi-agent_tree_search_via_reinforcement_learning_for_code_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARS2: Scaling Multi-Agent Tree Search via Reinforcement Learning for Code Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14564](https://arxiv.org/abs/2604.14564)  
 **Code**: [https://github.com/TsinghuaC3I/MARTI](https://github.com/TsinghuaC3I/MARTI)  
 **Area**: Code Intelligence  
-**Keywords**: Multi-Agent, Tree Search, Reinforcement Learning, Code Generation, GRPO
+**Keywords**: Multi-Agent, Tree Search, Reinforcement Learning, Code Generation, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/mars2_scaling_multi-agent_tree_search_via_reinforcement_learning_for_code_genera/](https://en.papernotes.org/ACL2026/code_intelligence/mars2_scaling_multi-agent_tree_search_via_reinforcement_learning_for_code_genera/)  
 
 ## TL;DR
 

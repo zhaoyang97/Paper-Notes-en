@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: fb3df72f74eb509b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/toolforge_a_data_synthesis_pipeline_for_multi-hop_multi-turn_and_self-reflective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/toolforge_a_data_synthesis_pipeline_for_multi-hop_multi-turn_and_self-reflective/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolForge: A Data Synthesis Pipeline for Multi-Hop, Multi-Turn, and Self-Reflective Tool-Use Data
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1250/)  
 **Code**: [https://github.com/Buycar-arb/ToolForge](https://github.com/Buycar-arb/ToolForge)  
 **Area**: LLM Reasoning  
-**Keywords**: Tool Learning, Data Synthesis, Multi-Hop Reasoning, Self-Reflection, Multi-Turn Interaction
+**Keywords**: Tool Learning, Data Synthesis, Multi-Hop Reasoning, Self-Reflection, Multi-Turn Interaction  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/toolforge_a_data_synthesis_pipeline_for_multi-hop_multi-turn_and_self-reflective/](https://en.papernotes.org/EMNLP2026/llm_reasoning/toolforge_a_data_synthesis_pipeline_for_multi-hop_multi-turn_and_self-reflective/)  
 
 ## TL;DR
 

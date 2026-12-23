@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c767c09d3b29b4df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Urban-GS: A Unified 3D Gaussian Splatting Framework for Compact and High-Fidelity Aerial-to-Street Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Urban-GS_A_Unified_3D_Gaussian_Splatting_Framework_for_Compact_and_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, urban reconstruction, aerial-street joint, adaptive densification, anchor pruning
+**Keywords**: 3D Gaussian Splatting, urban reconstruction, aerial-street joint, adaptive densification, anchor pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/](https://en.papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/)  
 
 ## TL;DR
 Urban-GS unifies drone aerial viewpoints and street-level viewpoints into a single 3D Gaussian Splatting framework. It employs "projected area weighted densification + contribution weighted anchor pruning + global-to-local two-stage optimization" to simultaneously address cross-view scale conflicts, memory explosion, and under-optimized regions. It outperforms the SOTA Horizon-GS in rendering quality across multiple urban scenes while reducing anchor storage by an average of 41%.

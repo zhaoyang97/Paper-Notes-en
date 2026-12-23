@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bade26b0ac36af7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Shelf Life of Fine-Tuned LLM-Judges: Future-Proofing, Backward-Compatibility, and Question Generalization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fVTqNpny5r](https://openreview.net/forum?id=fVTqNpny5r)  
 **Code**: https://github.com/iamjanvijay/judge-training-analysis  
 **Area**: Alignment RLHF / LLM-as-judge Evaluation  
-**Keywords**: LLM Judge, Distribution Shift, Future-proofing, Backward-compatibility, Continual Learning
+**Keywords**: LLM Judge, Distribution Shift, Future-proofing, Backward-compatibility, Continual Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/](https://en.papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/)  
 
 ## TL;DR
 This paper formalizes the problem of "how long a fine-tuned LLM judge remains effective" as a **dual-distribution (question distribution $\times$ response distribution) shift** problem. Through systematic experiments on two reasoning datasets, three training recipes, and three backbones, it finds that judges struggle with "future-proofing" (significant performance drop on responses from stronger new models) but achieve "backward-compatibility" relatively easily (minimal drop on weaker legacy responses). Continual learning achieves a more balanced adaptation between old and new distributions, whereas all judges generalize poorly to new questions unseen during training.

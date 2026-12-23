@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 40b3d71c14903ea9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diverse Video Generation with Determinantal Point Process-Guided Policy Optimization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 40b3d71c14903ea9
 **Code**: https://diverse-video.github.io (Project page, authors declared open-source code + 30K prompt benchmark)  
 **Area**: Video Generation / Diffusion Models / Reinforcement Learning Alignment  
 **Keywords**: Text-to-Video, Diverse Generation, Determinantal Point Process (DPP), GRPO, set-level policy optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/](https://en.papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/)  
 
 ## TL;DR
 To address the diversity collapse issue where Text-to-Video (T2V) models produce highly similar results for the same prompt, this paper models "generating a set of diverse videos" as a set-level policy optimization. It uses the marginal gain of a Determinantal Point Process (DPP) to provide a "diminishing returns" diversity reward for each new sample, combined with a relevance reward. A **prompt-rewriting policy model** (rather than the video generator itself) is trained using GRPO, providing a plug-and-play enhancement for Wan2.1 / CogVideoX / Veo3 that significantly improves diversity in camera movement, scenes, and motion without sacrificing fidelity.

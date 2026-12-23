@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 920bc89259452d96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/smartwilds_multimodal_wildlife_monitoring_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/smartwilds_multimodal_wildlife_monitoring_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # SmartWilds: Multimodal Wildlife Monitoring Dataset
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18894](https://arxiv.org/abs/2509.18894)  
 **Code**: N/A (Dataset available on HuggingFace under CC0-1.0 license)  
 **Area**: Dataset, Multimodal Learning, Wildlife Monitoring, Conservation Ecology
-**Keywords**: Multimodal dataset, sensor fusion, drone imagery, camera traps, bioacoustics, wildlife monitoring
+**Keywords**: Multimodal dataset, sensor fusion, drone imagery, camera traps, bioacoustics, wildlife monitoring  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/smartwilds_multimodal_wildlife_monitoring_dataset/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/smartwilds_multimodal_wildlife_monitoring_dataset/)  
 
 ## TL;DR
 

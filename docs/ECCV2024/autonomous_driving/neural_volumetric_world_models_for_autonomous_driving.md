@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 58a1cfca5b0994aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Volumetric World Models for Autonomous Driving
 
 **Conference**: ECCV 2024  
@@ -21,6 +24,7 @@ content_hash: 58a1cfca5b0994aa
 **Code**: None  
 **Area**: Autonomous Driving / 3D World Models  
 **Keywords**: Voxel World Models, Autonomous Driving, Motion Flow Estimation, End-to-End Planning, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/](https://en.papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ tags:
 - instruction anchor
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruction Anchor: Dissecting the Mechanistic Dynamics of Modality Arbitration
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.03677](https://arxiv.org/abs/2602.03677)  
 **OpenReview**: [https://openreview.net/forum?id=i55gKixTsv](https://openreview.net/forum?id=i55gKixTsv)  
 **Area**: Multimodal VLM  
-**Keywords**: multimodal instruction following, mechanistic interpretability, modality arbitration, attention knockout analysis, instruction anchor
+**Keywords**: multimodal instruction following, mechanistic interpretability, modality arbitration, attention knockout analysis, instruction anchor  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/)  
 
 ## TL;DR
 This paper investigates multimodal instruction following from an information flow perspective, discovering that instruction tokens serve as structural anchors where modality arbitration crystallizes—transitioning from undifferentiated shallow-layer buffering to sparse, deep-layer attention head arbitration.

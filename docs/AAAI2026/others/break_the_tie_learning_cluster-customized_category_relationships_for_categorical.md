@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9101bb0c6a6e75ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/break_the_tie_learning_cluster-customized_category_relationships_for_categorical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/break_the_tie_learning_cluster-customized_category_relationships_for_categorical/) for clean math rendering, diagrams, and cross-venue search.
+
 # Break the Tie: Learning Cluster-Customized Category Relationships for Categorical Data Clustering
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09049](https://arxiv.org/abs/2511.09049)  
 **Code**: [GitHub - ZHAO-Mingjie/SCOF](https://github.com/ZHAO-Mingjie/SCOF)  
 **Area**: LLM Evaluation
-**Keywords**: categorical data clustering, distance metric learning, subspace clustering, category relationship, minimum spanning tree
+**Keywords**: categorical data clustering, distance metric learning, subspace clustering, category relationship, minimum spanning tree  
+**Web**: [https://en.papernotes.org/AAAI2026/others/break_the_tie_learning_cluster-customized_category_relationships_for_categorical/](https://en.papernotes.org/AAAI2026/others/break_the_tie_learning_cluster-customized_category_relationships_for_categorical/)  
 
 ## TL;DR
 

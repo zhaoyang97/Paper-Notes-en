@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3404ba6f0e2b7cea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/) for clean math rendering, diagrams, and cross-venue search.
+
 # STRIDE-ED: A Strategy-Grounded Stepwise Reasoning Framework for Empathetic Dialogue Systems
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.07100](https://arxiv.org/abs/2604.07100)  
 **Code**: [https://github.com/jicoder-nwpu/STRIDE-ED](https://github.com/jicoder-nwpu/STRIDE-ED)  
 **Area**: LLM (Other)  
-**Keywords**: Empathetic Dialogue, Strategy-Grounded Reasoning, Chain-of-Thought, Multi-Objective Reinforcement Learning, Data Refinement
+**Keywords**: Empathetic Dialogue, Strategy-Grounded Reasoning, Chain-of-Thought, Multi-Objective Reinforcement Learning, Data Refinement  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/](https://en.papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/)  
 
 ## TL;DR
 This paper proposes the STRIDE-ED framework, which constructs a comprehensive empathetic strategy system covering positive/neutral/negative emotions. By designing task-aligned multi-stage cognitive CoT reasoning combined with strategy-aware data refinement and a two-stage SFT+PPO training paradigm, it achieves SOTA performance in empathetic dialogue across multiple open-source LLMs, reaching an emotion accuracy of 57.25% and a BLEU-4 of 4.67.

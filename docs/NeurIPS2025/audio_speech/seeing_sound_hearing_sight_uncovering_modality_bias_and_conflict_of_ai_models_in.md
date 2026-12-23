@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 810421ac56893ebc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/seeing_sound_hearing_sight_uncovering_modality_bias_and_conflict_of_ai_models_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/seeing_sound_hearing_sight_uncovering_modality_bias_and_conflict_of_ai_models_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Sound, Hearing Sight: Uncovering Modality Bias and Conflict of AI Models in Sound Localization
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.11217](https://arxiv.org/abs/2505.11217)  
 **Code**: [GitHub](https://github.com/) (publicly available as declared in the paper)  
 **Area**: audio_speech / multimodal
-**Keywords**: Sound Source Localization, Modality Bias, Cross-modal Conflict, Neuroscience-Inspired, HRTF, Cochleagram
+**Keywords**: Sound Source Localization, Modality Bias, Cross-modal Conflict, Neuroscience-Inspired, HRTF, Cochleagram  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/seeing_sound_hearing_sight_uncovering_modality_bias_and_conflict_of_ai_models_in/](https://en.papernotes.org/NeurIPS2025/audio_speech/seeing_sound_hearing_sight_uncovering_modality_bias_and_conflict_of_ai_models_in/)  
 
 ## TL;DR
 This work systematically reveals that AI SSL models suffer from severe visual bias—degrading to near-random performance under audio-visual conflict—and proposes EchoPin, a neuroscience-inspired model (HRTF filtering + cochleagram + stereo audio) that substantially outperforms prior methods on AudioCOCO and exhibits a human-like horizontal-over-vertical localization accuracy asymmetry.

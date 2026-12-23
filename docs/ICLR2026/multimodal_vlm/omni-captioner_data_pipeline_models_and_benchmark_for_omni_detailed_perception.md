@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f74c129613859879
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Captioner: Data Pipeline, Models, and Benchmark for Omni Detailed Perception
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f74c129613859879
 **Code**: https://github.com/ddlBoJack/Omni-Captioner  
 **Area**: Multimodal VLM  
 **Keywords**: Omni-modality perception, detailed captioning, agentic data synthesis, hallucination suppression, cloze evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/](https://en.papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/)  
 
 ## TL;DR
 Addressing the symbiotic problem of "the more detailed the description, the more hallucinations" in omni-modal language models, this paper proposes an agentic "detective" data pipeline (Omni-Detective) that calls various tools to automatically produce high-detail, low-hallucination audio-visual captions. Through two-stage curriculum training, the authors develop Audio-Captioner and Omni-Captioner, and design a cloze-style benchmark, Omni-Cloze. The models achieve open-source SOTA on multiple benchmarks including VDC, MMAU, and Omni-Cloze, rivaling Gemini 2.5 Pro.

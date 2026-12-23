@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04a4a98fdc40b1f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/generative_adaptation_of_dynamics_to_environmental_shifts_via_weight-space_diffu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/generative_adaptation_of_dynamics_to_environmental_shifts_via_weight-space_diffu/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaDiff: Generative Adaptation of Dynamics to Environmental Shifts via Weight-space Diffusion
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.13919](https://arxiv.org/abs/2505.13919)  
 **Code**: https://github.com/tsinghua-fib-lab/DynaDiff (Available)  
 **Area**: Diffusion Models / Scientific Machine Learning / Meta-learning  
-**Keywords**: Weight-space Diffusion, Dynamics Prediction, Cross-environment Generalization, Schrödinger-bridge Alternative, Meta-learning
+**Keywords**: Weight-space Diffusion, Dynamics Prediction, Cross-environment Generalization, Schrödinger-bridge Alternative, Meta-learning  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/generative_adaptation_of_dynamics_to_environmental_shifts_via_weight-space_diffu/](https://en.papernotes.org/ICML2026/image_generation/generative_adaptation_of_dynamics_to_environmental_shifts_via_weight-space_diffu/)  
 
 ## TL;DR
 DynaDiff reformulates the meta-learning problem of "training a predictor for a new environment" into a conditional sampling problem of "directly generating full network weights using a diffusion model." By utilizing a weight graph, functional consistency loss, and a dynamics-aware prompter, it achieves a 10.78% average RMSE reduction over strong baselines across four PDE systems.

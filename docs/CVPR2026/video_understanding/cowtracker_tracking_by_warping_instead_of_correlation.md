@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01436eadebe8b4db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoWTracker: Tracking by Warping instead of Correlation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_CoWTracker_Tracking_by_Warping_instead_of_Correlation_CVPR_2026_paper.html)  
 **Code**: Project Page https://cowtracker.github.io (Code TBD)  
 **Area**: Video Understanding  
-**Keywords**: Point tracking, optical flow, feature warping, spatio-temporal Transformer, dense correspondence
+**Keywords**: Point tracking, optical flow, feature warping, spatio-temporal Transformer, dense correspondence  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/](https://en.papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/)  
 
 ## TL;DR
 CoWTracker replaces the "cost volume calculation for matching" in dense point tracking with "warping target frame features back to the reference frame based on current trajectory estimates + global reasoning via spatio-temporal Transformer." By removing the cost volume, which grows quadratically with resolution, it achieves SOTA results on TAP-Vid / RoboTAP. Furthermore, the same model outperforms specialized optical flow methods when zero-shot transferred to optical flow tasks.

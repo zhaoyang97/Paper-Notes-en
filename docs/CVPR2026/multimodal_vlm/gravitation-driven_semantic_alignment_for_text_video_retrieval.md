@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 95d9bf9ade7ac2d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gravitation-Driven Semantic Alignment for Text Video Retrieval
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 95d9bf9ade7ac2d2
 **Code**: TBD  
 **Area**: Multimodal VLM  
 **Keywords**: Text-Video Retrieval, Probabilistic Embedding, Gaussian Distribution, Semantic Gravitation, Uncertainty Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/](https://en.papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/)  
 
 ## TL;DR
 GraviAlign analogies cross-modal semantic alignment to universal gravitation. It decomposes the alignment score between Gaussian embeddings of text/video into two orthogonal, closed-form factors: "Semantic Gravitation (Attraction)" and "Geometric Overlap." Each factor possesses independent veto power, consistently outperforming the CLIP-ViP baseline by 1.6%~2.6% R@1 across three text-video retrieval benchmarks.

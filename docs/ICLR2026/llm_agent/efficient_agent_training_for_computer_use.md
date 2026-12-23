@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86dba16047ee05bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Agent Training for Computer Use
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.13909](https://arxiv.org/abs/2505.13909)  
 **Code**: [https://github.com/GAIR-NLP/PC-Agent-E](https://github.com/GAIR-NLP/PC-Agent-E)  
 **Area**: Agent  
-**Keywords**: computer use agent, trajectory augmentation, data efficiency, GUI agent, SFT
+**Keywords**: computer use agent, trajectory augmentation, data efficiency, GUI agent, SFT  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/](https://en.papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/)  
 
 ## TL;DR
 PC Agent-E utilizes only 312 human-annotated Windows operation trajectories. Through the Trajectory Boost method, it prompts Claude 3.7 Sonnet to synthesize diverse alternative action decisions at each time step. The trained Qwen2.5-VL-72B achieves a 141% relative improvement on WindowsAgentArena-V2, even surpassing the teacher model Claude 3.7 Sonnet by 10%.

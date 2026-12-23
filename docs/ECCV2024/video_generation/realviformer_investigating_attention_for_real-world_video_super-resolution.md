@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2232b11aacfd048
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealViformer: Investigating Attention for Real-World Video Super-Resolution
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13987](https://arxiv.org/abs/2407.13987)  
 **Code**: [https://github.com/Yuehan717/RealViformer](https://github.com/Yuehan717/RealViformer)  
 **Area**: Video Generation  
-**Keywords**: real-world video super-resolution, channel attention, artifact propagation, Transformer, covariance
+**Keywords**: real-world video super-resolution, channel attention, artifact propagation, Transformer, covariance  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/](https://en.papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/)  
 
 ## TL;DR
 

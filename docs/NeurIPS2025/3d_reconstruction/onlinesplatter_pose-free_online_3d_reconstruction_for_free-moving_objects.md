@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fe479dc2863a629
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/onlinesplatter_pose-free_online_3d_reconstruction_for_free-moving_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/onlinesplatter_pose-free_online_3d_reconstruction_for_free-moving_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # OnlineSplatter: Pose-Free Online 3D Reconstruction for Free-Moving Objects
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.20605](https://arxiv.org/abs/2510.20605)  
 **Code**: [https://markhh.com/OnlineSplatter](https://markhh.com/OnlineSplatter)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Online 3D Reconstruction, 3D Gaussian Splatting, Pose-Free Reconstruction, Free-Moving Objects, Memory Module
+**Keywords**: Online 3D Reconstruction, 3D Gaussian Splatting, Pose-Free Reconstruction, Free-Moving Objects, Memory Module  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/onlinesplatter_pose-free_online_3d_reconstruction_for_free-moving_objects/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/onlinesplatter_pose-free_online_3d_reconstruction_for_free-moving_objects/)  
 
 ## TL;DR
 This paper proposes OnlineSplatter, a feed-forward online 3D reconstruction framework that requires no camera poses, depth priors, or global optimization. It achieves constant-time incremental reconstruction of free-moving objects via a dual-key memory module combining appearance-geometry latent keys and orientation keys.

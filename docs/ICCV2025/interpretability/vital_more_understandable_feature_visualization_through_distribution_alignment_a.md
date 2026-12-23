@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55722202ad769dff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/vital_more_understandable_feature_visualization_through_distribution_alignment_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/vital_more_understandable_feature_visualization_through_distribution_alignment_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # VITAL: More Understandable Feature Visualization through Distribution Alignment and Relevant Information Flow
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.22399](https://arxiv.org/abs/2503.22399)  
 **Code**: [GitHub](https://github.com/VITAL-Framework)  
 **Area**: Interpretability
-**Keywords**: Feature Visualization, Explainable AI, Distribution Matching, Layer-wise Relevance Propagation, Mechanistic Interpretability
+**Keywords**: Feature Visualization, Explainable AI, Distribution Matching, Layer-wise Relevance Propagation, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/vital_more_understandable_feature_visualization_through_distribution_alignment_a/](https://en.papernotes.org/ICCV2025/interpretability/vital_more_understandable_feature_visualization_through_distribution_alignment_a/)  
 
 ## TL;DR
 

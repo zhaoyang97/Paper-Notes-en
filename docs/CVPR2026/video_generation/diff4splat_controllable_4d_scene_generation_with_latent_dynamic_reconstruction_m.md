@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e444109900735075
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/diff4splat_controllable_4d_scene_generation_with_latent_dynamic_reconstruction_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/diff4splat_controllable_4d_scene_generation_with_latent_dynamic_reconstruction_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diff4Splat: Repurposing Video Diffusion Models for Dynamic Scene Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.00503](https://arxiv.org/abs/2511.00503)  
 **Code**: [Project Page](https://paulpanwang.github.io/Diff4Splat)  
 **Area**: Video Generation  
-**Keywords**: 4D Generation, 3D Gaussian Splatting, Video Diffusion Models, Deformable Gaussian Fields, Feed-forward Generation
+**Keywords**: 4D Generation, 3D Gaussian Splatting, Video Diffusion Models, Deformable Gaussian Fields, Feed-forward Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/diff4splat_controllable_4d_scene_generation_with_latent_dynamic_reconstruction_m/](https://en.papernotes.org/CVPR2026/video_generation/diff4splat_controllable_4d_scene_generation_with_latent_dynamic_reconstruction_m/)  
 
 ## TL;DR
 

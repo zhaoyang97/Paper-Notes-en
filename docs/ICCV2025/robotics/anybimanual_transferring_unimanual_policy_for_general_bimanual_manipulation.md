@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 293f6c57613ee163
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/anybimanual_transferring_unimanual_policy_for_general_bimanual_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/anybimanual_transferring_unimanual_policy_for_general_bimanual_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyBimanual: Transferring Unimanual Policy for General Bimanual Manipulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.06779](https://arxiv.org/abs/2412.06779)  
 **Code**: [https://anybimanual.github.io/](https://anybimanual.github.io/)  
 **Area**: Robotic Manipulation
-**Keywords**: bimanual manipulation, policy transfer, skill primitives, visual alignment, behavior cloning
+**Keywords**: bimanual manipulation, policy transfer, skill primitives, visual alignment, behavior cloning  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/anybimanual_transferring_unimanual_policy_for_general_bimanual_manipulation/](https://en.papernotes.org/ICCV2025/robotics/anybimanual_transferring_unimanual_policy_for_general_bimanual_manipulation/)  
 
 ## TL;DR
 

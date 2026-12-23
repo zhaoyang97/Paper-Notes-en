@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 576e9f897ccc8ea3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/center-outward_q-dominance_a_sample-computable_proxy_for_strong_stochastic_domin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/center-outward_q-dominance_a_sample-computable_proxy_for_strong_stochastic_domin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Center-Outward q-Dominance: A Sample-Computable Proxy for Strong Stochastic Dominance in Multi-Objective Optimisation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12545](https://arxiv.org/abs/2511.12545)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Stochastic multi-objective optimisation, stochastic dominance, optimal transport, hyperparameter tuning, center-outward quantiles
+**Keywords**: Stochastic multi-objective optimisation, stochastic dominance, optimal transport, hyperparameter tuning, center-outward quantiles  
+**Web**: [https://en.papernotes.org/AAAI2026/others/center-outward_q-dominance_a_sample-computable_proxy_for_strong_stochastic_domin/](https://en.papernotes.org/AAAI2026/others/center-outward_q-dominance_a_sample-computable_proxy_for_strong_stochastic_domin/)  
 
 ## TL;DR
 

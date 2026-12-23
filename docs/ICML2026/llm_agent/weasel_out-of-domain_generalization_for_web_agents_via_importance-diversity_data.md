@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a035d838d5009eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weasel: Achieving Out-of-Distribution Generalization for Web Agents via Importance-Diversity Data Selection
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.20291](https://arxiv.org/abs/2605.20291)  
 **Code**: https://github.com/fatemehpesaran310/weasel  
 **Area**: LLM Agent / Web Agent  
-**Keywords**: Data Selection, Web Agent, OOD Generalization, Trajectory Curation, Training Efficiency
+**Keywords**: Data Selection, Web Agent, OOD Generalization, Trajectory Curation, Training Efficiency  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/](https://en.papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/)  
 
 ## TL;DR
 By combining goal-relevance and diversity in a trajectory step selection method, Weasel reduces training data to 20% of the original, achieving 9.7-12.5x training speedup and significantly improving Web Agent generalization on unseen domains.

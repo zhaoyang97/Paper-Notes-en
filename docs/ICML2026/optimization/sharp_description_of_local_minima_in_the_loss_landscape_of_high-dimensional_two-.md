@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 05767ab453fe7628
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharp Description of Local Minima in the Loss Landscape of High-Dimensional Two-Layer ReLU Networks
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 05767ab453fe7628
 **Code**: To be confirmed  
 **Area**: Optimization Theory / Neural Network Landscape / Mean-Field Analysis  
 **Keywords**: Loss Landscape, ReLU two-layer networks, Summary statistics, Over-parameterization, Fixed point  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/](https://en.papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/)  
 
 ## TL;DR
 Under the high-dimensional Gaussian input setting for teacher-student two-layer ReLU networks, this paper provides a hierarchical classification of all local minima of the population loss using a set of exact low-dimensional summary statistics equations regarding weight overlaps $(Q,R)$. It characterizes how over-parameterization transforms low-order spurious minima into saddle points while retaining high-order minima, thereby reconciling Safran–Shamir’s existence results, Arjevani–Field’s group-theoretic classification, and Safran et al.’s Hessian instability theory for the first time.

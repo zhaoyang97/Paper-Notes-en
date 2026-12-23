@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ba8573e243c849f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Paradigm Shift of GNN Explainer from Label Space to Prototypical Representation Space
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X7eYISNf01](https://openreview.net/forum?id=X7eYISNf01)  
 **Code**: https://github.com/Esperanto-mega/IDEA  
 **Area**: Explainable AI / Graph Neural Networks / Graph Representation Learning  
-**Keywords**: GNN Explainer, Prototypical Representation Space, Structural Decoupling, Vector Quantization, Wasserstein Distance
+**Keywords**: GNN Explainer, Prototypical Representation Space, Structural Decoupling, Vector Quantization, Wasserstein Distance  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/](https://en.papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/)  
 
 ## TL;DR
 To address the issue of insufficient utilization of structural information caused by long-term alignment in the "graph label space" by post-hoc instance-level GNN explainers, IDEA migrates explainer optimization from the label space to the "prototypical representation space" for the first time. It uses a hierarchical graph tokenizer to decouple explanatory substructures and aligns the prototypical assignment distributions of the input and explanatory subgraphs using Wasserstein distance. This improves ROC-AUC by an average of 4.45% and precision by 48.71%, while providing plug-and-play enhancement for various existing explainers.

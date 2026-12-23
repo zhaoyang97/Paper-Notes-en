@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10d0625f8ff27156
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/designer_design-logic-guided_multidisciplinary_data_synthesis_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/designer_design-logic-guided_multidisciplinary_data_synthesis_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DESIGNER: Design-Logic-Guided Multidisciplinary Data Synthesis for LLM Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.12726](https://arxiv.org/abs/2508.12726)  
 **Code**: [https://attention-is-all-i-need.github.io/Design-Logic-Reasoning](https://attention-is-all-i-need.github.io/Design-Logic-Reasoning)  
 **Area**: LLM Reasoning  
-**Keywords**: data synthesis, design logic, multidisciplinary reasoning, question generation, SFT
+**Keywords**: data synthesis, design logic, multidisciplinary reasoning, question generation, SFT  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/designer_design-logic-guided_multidisciplinary_data_synthesis_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/designer_design-logic-guided_multidisciplinary_data_synthesis_for_llm_reasoning/)  
 
 ## TL;DR
 This paper proposes Design Logic—reusable meta-knowledge reverse-engineered from authentic exam questions—to guide the synthesis of multidisciplinary reasoning problems from raw text. The authors constructed 4.7 million reasoning questions across 75 disciplines; base models fine-tuned on this data (SFT) even surpass official models that underwent full post-training.

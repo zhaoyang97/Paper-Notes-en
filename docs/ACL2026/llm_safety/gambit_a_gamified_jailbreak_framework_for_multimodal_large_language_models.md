@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 727004f7d2ec5564
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/gambit_a_gamified_jailbreak_framework_for_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/gambit_a_gamified_jailbreak_framework_for_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAMBIT: A Gamified Jailbreak Framework for Multimodal Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03416](https://arxiv.org/abs/2601.03416)  
 **Code**: None  
 **Area**: AI Safety / Multimodal Jailbreak  
-**Keywords**: Multimodal Jailbreak, Gamified Attack, Cognitive Load, Reasoning Chain Safety, MLLM Adversarial
+**Keywords**: Multimodal Jailbreak, Gamified Attack, Cognitive Load, Reasoning Chain Safety, MLLM Adversarial  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/gambit_a_gamified_jailbreak_framework_for_multimodal_large_language_models/](https://en.papernotes.org/ACL2026/llm_safety/gambit_a_gamified_jailbreak_framework_for_multimodal_large_language_models/)  
 
 ## TL;DR
 

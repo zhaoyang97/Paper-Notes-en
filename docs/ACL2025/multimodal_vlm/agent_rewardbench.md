@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 659e63704be12c2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/agent_rewardbench/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/agent_rewardbench/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent-RewardBench: Towards a Unified Benchmark for Reward Modeling across Perception, Planning, and Safety in Real-World Multimodal Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.21252](https://arxiv.org/abs/2506.21252)  
 **Code**: Yes (GitHub)  
 **Area**: Multimodal VLM  
-**Keywords**: reward modeling, multimodal agent, benchmark, safety, planning
+**Keywords**: reward modeling, multimodal agent, benchmark, safety, planning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/agent_rewardbench/](https://en.papernotes.org/ACL2025/multimodal_vlm/agent_rewardbench/)  
 
 ## TL;DR
 This paper proposes Agent-RewardBench, the first benchmark to evaluate the capability of multimodal LLMs as agent reward models. It covers three dimensions (perception, planning, and safety) across seven real-world scenarios, containing 1,136 high-quality step-level samples. Experiments reveal that even the strongest model, GPT-4o, achieves only 61.4% accuracy, and stronger models surprisingly perform worse in the safety dimension.

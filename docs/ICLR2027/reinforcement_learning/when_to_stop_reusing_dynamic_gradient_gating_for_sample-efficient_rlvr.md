@@ -14,13 +14,17 @@ content_hash: fc1d05e528e5f87b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.19425](https://arxiv.org/abs/2605.19425)  
 **OpenReview**: [https://openreview.net/forum?id=KuoHhKvV9P](https://openreview.net/forum?id=KuoHhKvV9P)  
 **Area**: Reinforcement Learning  
-**Keywords**: RLVR, sample reuse, dynamic gradient gating, policy shift, GRPO
+**Keywords**: RLVR, sample reuse, dynamic gradient gating, policy shift, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/](https://en.papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/)  
 
 ## TL;DR
 This paper identifies the Disproportionate Weight Divergence (DWD) phenomenon during sample reuse in RLVR, proves that the `lm_head` gradient norm lower-bounds policy divergence, and proposes lightweight Dynamic Gradient Gating (DGG) to intercept anomalous gradients pre-optimizer, achieving up to 2.93x sample efficiency and 2.14x wall-clock speedup across mathematical reasoning and agentic tasks.

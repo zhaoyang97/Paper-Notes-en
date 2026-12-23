@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa7f3618dacf8677
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Fine-Grained Robustness: Attention-Guided Test-Time Prompt Tuning for Vision-Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.19956](https://arxiv.org/abs/2605.19956)  
 **Code**: https://github.com/SEU-VIPGroup/A-TPT (Available)  
 **Area**: Safety  
-**Keywords**: CLIP, Test-time prompt tuning, Adversarial robustness, Attention rollout, Fine-grained classification
+**Keywords**: CLIP, Test-time prompt tuning, Adversarial robustness, Attention rollout, Fine-grained classification  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/](https://en.papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/)  
 
 ## TL;DR
 A-TPT utilizes an adversarial-hardened Gradient Attention Rollout to extract "semantic anchors" from the CLIP vision end. These focus maps guide spatially non-uniform multi-view augmentations and weighted ensemble based on the Total Variation of attention, simultaneously improving adversarial and clean accuracy across 9 datasets in fine-grained scenarios.

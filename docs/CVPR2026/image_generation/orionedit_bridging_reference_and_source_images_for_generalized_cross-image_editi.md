@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ce0610f9547af66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_OrionEdit_Bridging_Reference_and_Source_Images_for_Generalized_Cross-Image_Editing_CVPR_2026_paper.html)  
 **Code**: https://github.com/cityuhkai/OrionEdit  
 **Area**: Image Generation / Diffusion Models / Cross-Image Editing  
-**Keywords**: Cross-image editing, orthogonal subspace decoupling, reverse-causal attention, multi-reference editing, zero-shot
+**Keywords**: Cross-image editing, orthogonal subspace decoupling, reverse-causal attention, multi-reference editing, zero-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/](https://en.papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/)  
 
 ## TL;DR
 OrionEdit reformulates the task of "editing an image using another image" as a unified **Cross-Image Editing** paradigm. Given a source image and one or more reference images, it selectively transfers the reference visual attributes (identity, texture, style) to the source image while preserving the layout and structure of the source. It introduces **symmetric orthogonal subspace decoupling** to allocate different branches (source, reference, synthesis) into mutually non-interfering low-rank "rooms," and utilizes a **reverse-causal information flow mask** to force information to flow unidirectionally (Reference → Source → Synthesis). This enables zero-shot multi-reference editing on standard diffusion backbones, achieving open-source metrics that closely challenge closed-source models like GPT-4o.

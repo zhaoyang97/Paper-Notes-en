@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 909a2ea77db135c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/exploring_contextual_attribute_density_in_referring_expression_counting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/exploring_contextual_attribute_density_in_referring_expression_counting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Contextual Attribute Density in Referring Expression Counting (CAD-GD)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12460](https://arxiv.org/abs/2503.12460)  
 **Code**: [github.com/Xu3XiWang/CAD-GD](https://github.com/Xu3XiWang/CAD-GD)  
 **Area**: Other  
-**Keywords**: Referring Expression Counting, Contextual Attribute Density, Open-World Detection, GroundingDINO, Density Map
+**Keywords**: Referring Expression Counting, Contextual Attribute Density, Open-World Detection, GroundingDINO, Density Map  
+**Web**: [https://en.papernotes.org/CVPR2025/others/exploring_contextual_attribute_density_in_referring_expression_counting/](https://en.papernotes.org/CVPR2025/others/exploring_contextual_attribute_density_in_referring_expression_counting/)  
 
 ## TL;DR
 

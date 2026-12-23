@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bc9a40b4ecab95f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Blend: Inference-Time Multi-Preference Alignment for Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: bc9a40b4ecab95f2
 **Code**: Yes (GitHub)  
 **Area**: Diffusion Models / Multi-Objective Alignment  
 **Keywords**: multi-preference alignment, inference-time, backward SDE blending, KL regularization control, Pareto-optimal  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/)  
 
 ## TL;DR
 Diffusion Blend is proposed to achieve multi-preference alignment by blending the backward diffusion processes of multiple reward-finetuned models at inference time. DB-MPA supports arbitrary linear combinations of rewards; DB-KLA enables dynamic KL regularization control; and DB-MPA-LS eliminates inference overhead through stochastic LoRA sampling. The method theoretically proves error bounds for the blending approximation and approaches the MORL oracle upper bound in experiments.

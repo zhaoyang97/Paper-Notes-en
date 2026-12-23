@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3153f67334eb4c99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Continual Learning to 300+ Tasks with Bi-Level Routing Mixture-of-Experts
 
 **Conference**: ICML 2024  
 **arXiv**: [2602.03473](https://arxiv.org/abs/2602.03473)  
 **Code**: https://github.com/LMMMEng/CaRE (Available)  
 **Area**: Continual Learning / Class-Incremental Learning / MoE / Parameter-Efficient Fine-Tuning  
-**Keywords**: Class-Incremental Learning, Bi-Level Routing, Mixture-of-Experts, Long Task Sequences, OmniBenchmark-1K
+**Keywords**: Class-Incremental Learning, Bi-Level Routing, Mixture-of-Experts, Long Task Sequences, OmniBenchmark-1K  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/](https://en.papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/)  
 
 ## TL;DR
 The authors propose CaRE: inserting a **Bi-Level Routing MoE (BR-MoE)** into each ViT block. It first uses a "class-perceiver" to select Top-M relevant task routes based on entropy, then each route activates Top-K task experts while adding a shared EMA expert. This allows the model to retain old knowledge while absorbing new classes even in sequences exceeding 300 tasks. The work also introduces the 1000-class OmniBenchmark-1K to fill the gap in long-sequence CIL evaluation.

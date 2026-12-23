@@ -15,7 +15,12 @@ date: 2026-05-08
 content_hash: 1476c0e0c3c24891
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/incremental_gradient_descent_with_small_epoch_counts_is_surprisingly_slow_on_ill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/incremental_gradient_descent_with_small_epoch_counts_is_surprisingly_slow_on_ill/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incremental Gradient Descent with Small Epoch Counts is Surprisingly Slow on Ill-Conditioned Problems
+
+**Web**: [https://en.papernotes.org/ICML2025/optimization/incremental_gradient_descent_with_small_epoch_counts_is_surprisingly_slow_on_ill/](https://en.papernotes.org/ICML2025/optimization/incremental_gradient_descent_with_small_epoch_counts_is_surprisingly_slow_on_ill/)  
 
 ---
 

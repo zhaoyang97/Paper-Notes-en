@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfa403492de5504f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/common_to_whom_regional_cultural_commonsense_and_llm_bias_in_india/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/common_to_whom_regional_cultural_commonsense_and_llm_bias_in_india/) for clean math rendering, diagrams, and cross-venue search.
+
 # Common to Whom? Regional Cultural Commonsense and LLM Bias in India
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.15550](https://arxiv.org/abs/2601.15550)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Cultural Commonsense, Regional Bias, Indian Cultural Diversity, Benchmark Construction, LLM Bias
+**Keywords**: Cultural Commonsense, Regional Bias, Indian Cultural Diversity, Benchmark Construction, LLM Bias  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/common_to_whom_regional_cultural_commonsense_and_llm_bias_in_india/](https://en.papernotes.org/ACL2026/llm_evaluation/common_to_whom_regional_cultural_commonsense_and_llm_bias_in_india/)  
 
 ## TL;DR
 

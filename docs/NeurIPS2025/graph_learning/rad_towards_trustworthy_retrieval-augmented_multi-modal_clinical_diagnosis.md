@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cb7d4aac761c560
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/rad_towards_trustworthy_retrieval-augmented_multi-modal_clinical_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/rad_towards_trustworthy_retrieval-augmented_multi-modal_clinical_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAD: Towards Trustworthy Retrieval-Augmented Multi-modal Clinical Diagnosis
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.19980](https://arxiv.org/abs/2509.19980)  
 **Code**: Unavailable  
 **Area**: Medical Imaging  
-**Keywords**: Retrieval-augmented diagnosis, multimodal fusion, knowledge injection, explainability, clinical guidelines
+**Keywords**: Retrieval-augmented diagnosis, multimodal fusion, knowledge injection, explainability, clinical guidelines  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/rad_towards_trustworthy_retrieval-augmented_multi-modal_clinical_diagnosis/](https://en.papernotes.org/NeurIPS2025/graph_learning/rad_towards_trustworthy_retrieval-augmented_multi-modal_clinical_diagnosis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cd53532546eb9a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/parameter-free_fine-tuning_via_redundancy_elimination_for_vision_foundation_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/parameter-free_fine-tuning_via_redundancy_elimination_for_vision_foundation_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter-Free Fine-tuning via Redundancy Elimination for Vision Foundation Models
 
 **Conference**: AAAI 2026  
 **arXiv**: [2504.08915](https://arxiv.org/abs/2504.08915)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Vision Foundation Models, Parameter-Free Fine-Tuning, Channel Redundancy, SAM, Feature Selection
+**Keywords**: Vision Foundation Models, Parameter-Free Fine-Tuning, Channel Redundancy, SAM, Feature Selection  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/parameter-free_fine-tuning_via_redundancy_elimination_for_vision_foundation_mode/](https://en.papernotes.org/AAAI2026/model_compression/parameter-free_fine-tuning_via_redundancy_elimination_for_vision_foundation_mode/)  
 
 ## TL;DR
 

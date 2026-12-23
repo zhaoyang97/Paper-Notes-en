@@ -15,6 +15,9 @@ date: 2026-11-10
 content_hash: 357ebcee39e3bc13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/the_cost_of_sounding_different_accent_bias_in_audio_language_models_1612/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/the_cost_of_sounding_different_accent_bias_in_audio_language_models_1612/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Cost of Sounding Different: Accent Bias in Audio Language Models
 
 **Conference**: EMNLP 2026  
@@ -22,7 +25,8 @@ content_hash: 357ebcee39e3bc13
 **Code**: [https://github.com/arunasrivastava/ImplicitAccentBias](https://github.com/arunasrivastava/ImplicitAccentBias)  
 **Data**: [https://huggingface.co/multispeak](https://huggingface.co/multispeak)  
 **Area**: LLM Reasoning  
-**Keywords**: Audio Language Models, Accent Bias, Acoustic Distance, High-Stakes Evaluation, Algorithmic Fairness
+**Keywords**: Audio Language Models, Accent Bias, Acoustic Distance, High-Stakes Evaluation, Algorithmic Fairness  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/the_cost_of_sounding_different_accent_bias_in_audio_language_models_1612/](https://en.papernotes.org/EMNLP2026/llm_reasoning/the_cost_of_sounding_different_accent_bias_in_audio_language_models_1612/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cf4cc760fc9f6f4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/the_illusion_of_diminishing_returns_measuring_long_horizon_execution_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/the_illusion_of_diminishing_returns_measuring_long_horizon_execution_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cf4cc760fc9f6f4c
 **Code**: Yes  
 **Area**: LLM Reasoning  
 **Keywords**: Long-horizon execution, self-conditioning, Chain-of-Thought, scaling, diminishing returns  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/the_illusion_of_diminishing_returns_measuring_long_horizon_execution_in_llms/](https://en.papernotes.org/ICLR2026/llm_reasoning/the_illusion_of_diminishing_returns_measuring_long_horizon_execution_in_llms/)  
 
 ## TL;DR
 The paper reveals that short-task benchmarks provide an illusion of "diminishing returns"—marginal gains in single-step accuracy are amplified exponentially in long-horizon tasks. It identifies the "self-conditioning effect" (where a model's own errors increase the probability of subsequent errors), which thinking models can mitigate. Notably, GPT-5 thinking can execute tasks exceeding 2100 steps.

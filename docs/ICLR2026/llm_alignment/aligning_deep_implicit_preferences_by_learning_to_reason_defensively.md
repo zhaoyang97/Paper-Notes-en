@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b41e73ad5c1d788c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Deep Implicit Preferences by Learning to Reason Defensively
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZA7i5Otjqd](https://openreview.net/forum?id=ZA7i5Otjqd)  
 **Code**: https://DeepPref.github.io/ (Dataset)  
 **Area**: Alignment RLHF / Personalized Alignment / Process Reward Models  
-**Keywords**: Personalized Alignment, Implicit Preferences, Process Reward Models, Defensive Reasoning, Online Reinforcement Learning
+**Keywords**: Personalized Alignment, Implicit Preferences, Process Reward Models, Defensive Reasoning, Online Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/](https://en.papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/)  
 
 ## TL;DR
 Addressing the problem in LLM personalization where models "merely parrot explicit user preferences while failing to infer deep intentions or proactively avoid risks," this paper reformulates alignment from scalar reward matching into a structured reasoning process. It first constructs DeepPref, a reasoning chain dataset with step-by-step critique annotations using a "Multi-role Cognitive Committee." Then, it trains Pers-GenPRM, a generative process reward model that "critiques before scoring." Finally, a token-level online RL strategy (CDPA) is employed to integrate numerical and natural language feedback, achieving SOTA results in both deep preference understanding and defensive reasoning.

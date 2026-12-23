@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf8aa0b0d70111bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/capellm_support-free_category-agnostic_pose_estimation_with_multimodal_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/capellm_support-free_category-agnostic_pose_estimation_with_multimodal_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # CapeLLM: Support-Free Category-Agnostic Pose Estimation with Multimodal Large Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.06869](https://arxiv.org/abs/2411.06869)  
 **Code**: Available (link provided in paper)  
 **Area**: Multimodal VLM
-**Keywords**: Category-agnostic pose estimation, MLLM, support-free, keypoint detection, distribution modeling
+**Keywords**: Category-agnostic pose estimation, MLLM, support-free, keypoint detection, distribution modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/capellm_support-free_category-agnostic_pose_estimation_with_multimodal_large_lan/](https://en.papernotes.org/ICCV2025/multimodal_vlm/capellm_support-free_category-agnostic_pose_estimation_with_multimodal_large_lan/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a93745c1bef65baf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniMoMo: Unified Generative Modeling of 3D Molecules for De Novo Binder Design
 
 **Conference**: ICML2025  
 **arXiv**: [2503.19300](https://arxiv.org/abs/2503.19300)  
 **Code**: None  
 **Area**: Biomolecular Design / Drug Discovery  
-**Keywords**: Unified Molecule Generation, Small Molecules, Peptides, Antibodies, Geometric Latent Space Diffusion, Autoencoders, Block-based Representation
+**Keywords**: Unified Molecule Generation, Small Molecules, Peptides, Antibodies, Geometric Latent Space Diffusion, Autoencoders, Block-based Representation  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/](https://en.papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/)  
 
 ## TL;DR
 

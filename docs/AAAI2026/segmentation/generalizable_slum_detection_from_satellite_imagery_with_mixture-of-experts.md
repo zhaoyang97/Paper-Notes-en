@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33fe00c6d14c48d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/generalizable_slum_detection_from_satellite_imagery_with_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/generalizable_slum_detection_from_satellite_imagery_with_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Slum Detection from Satellite Imagery with Mixture-of-Experts
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10300](https://arxiv.org/abs/2511.10300)  
 **Code**: [GitHub](https://github.com/DS4H-GIS/GRAM)  
 **Area**: Segmentation
-**Keywords**: slum detection, satellite image segmentation, mixture-of-experts, test-time adaptation, domain generalization
+**Keywords**: slum detection, satellite image segmentation, mixture-of-experts, test-time adaptation, domain generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/generalizable_slum_detection_from_satellite_imagery_with_mixture-of-experts/](https://en.papernotes.org/AAAI2026/segmentation/generalizable_slum_detection_from_satellite_imagery_with_mixture-of-experts/)  
 
 ## TL;DR
 

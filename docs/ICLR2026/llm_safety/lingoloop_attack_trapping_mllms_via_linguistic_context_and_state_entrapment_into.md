@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e8ee0efc41b82347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/) for clean math rendering, diagrams, and cross-venue search.
+
 # LingoLoop Attack: Trapping MLLMs via Linguistic Context and State Entrapment into Endless Loops
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e8ee0efc41b82347
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: energy-latency attack, sponge attack, MLLM, EOS suppression, repetitive generation, DoS  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/](https://en.papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/)  
 
 ## TL;DR
 LingoLoop injects subtle adversarial perturbations into input images to trap Multimodal Large Language Models (MLLMs) into infinite repetitive generation. By utilizing "POS-prior-based EOS suppression" and "hidden state contraction-induced loops," it produces up to 367× more tokens than normal inputs when generation limits are relaxed, causing compute/energy-exhaustion Denial-of-Service (DoS).

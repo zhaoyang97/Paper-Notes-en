@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 652edc5b037c78eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # EW-DETR: Evolving World Object Detection via Incremental Low-Rank DEtection TRansformer
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.20985](https://arxiv.org/abs/2602.20985)  
 **Code**: To be confirmed  
 **Area**: Object Detection  
-**Keywords**: Open World Object Detection, Incremental Learning, Domain Adaptation, Unknown Object Detection, LoRA, DETR
+**Keywords**: Open World Object Detection, Incremental Learning, Domain Adaptation, Unknown Object Detection, LoRA, DETR  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/](https://en.papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/)  
 
 ## TL;DR
 

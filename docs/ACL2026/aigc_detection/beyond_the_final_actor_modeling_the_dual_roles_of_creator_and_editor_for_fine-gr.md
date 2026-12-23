@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 459d9210c3849073
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.04932](https://arxiv.org/abs/2604.04932)  
 **Code**: [https://race.yang-li.cn](https://race.yang-li.cn)  
 **Area**: AIGC Detection  
-**Keywords**: LLM-generated text detection, Rhetorical Structure Theory, Creator-Editor modeling, Fine-grained classification, Discourse analysis
+**Keywords**: LLM-generated text detection, Rhetorical Structure Theory, Creator-Editor modeling, Fine-grained classification, Discourse analysis  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/](https://en.papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/)  
 
 ## TL;DR
 Ours proposes RACE (Rhetorical Analysis for Creator-Editor Modeling), which utilizes Rhetorical Structure Theory (RST) to construct logic graphs for modeling the thought architecture of the "Creator," while extracting discourse unit-level features to capture the linguistic style of the "Editor." This enables four-way fine-grained LLM-generated text detection (Human-written / LLM-generated / LLM-polished Human / Human-rewritten LLM).

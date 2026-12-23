@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a588d9333d201a23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs as Rules Oracles: Exploring Real-World Multimodal Reasoning in Tabletop Strategy Game Environments
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a588d9333d201a23
 **Code**: [https://huggingface.co/spaces/launch/LudoBench](https://huggingface.co/spaces/launch/LudoBench)  
 **Area**: Multimodal Reasoning / Vision-Language Model Evaluation / Benchmark  
 **Keywords**: LudoBench, Tabletop game reasoning, situated game comprehension, multimodal rulebooks, visual grounding, short-term optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/](https://en.papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/)  
 
 ## TL;DR
 This paper introduces **LudoBench**—a multimodal game comprehension benchmark that pairs "real tabletop game photos + complete rulebooks + situated questions." It finds that leading vision-language models fail significantly on the most basic task of "understanding a new tabletop game" for novice players (Perception 63%, Rule Integration 36%, Short-term Optimization only 8%), exposing fundamental defects in cross-modal rule grounding and lightweight forward simulation capabilities.

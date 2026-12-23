@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5e6fb2193b6dd98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/adaptive_fidelity_estimation_for_quantum_programs_with_graph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/adaptive_fidelity_estimation_for_quantum_programs_with_graph/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Fidelity Estimation for Quantum Programs with Graph-Guided Noise Awareness
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.14713v1](https://arxiv.org/abs/2601.14713v1)  
 **Code**: None  
 **Area**: Quantum Computing / Quantum Program Testing
-**Keywords**: Quantum fidelity estimation, noise awareness, graph structure analysis, adaptive measurement, spectral complexity
+**Keywords**: Quantum fidelity estimation, noise awareness, graph structure analysis, adaptive measurement, spectral complexity  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/adaptive_fidelity_estimation_for_quantum_programs_with_graph/](https://en.papernotes.org/AAAI2026/physics/adaptive_fidelity_estimation_for_quantum_programs_with_graph/)  
 
 ## TL;DR
 

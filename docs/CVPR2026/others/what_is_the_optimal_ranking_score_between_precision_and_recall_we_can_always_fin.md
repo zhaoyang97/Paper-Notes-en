@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e9674b3bafe4e726
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/what_is_the_optimal_ranking_score_between_precision_and_recall_we_can_always_fin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/what_is_the_optimal_ranking_score_between_precision_and_recall_we_can_always_fin/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Is the Optimal Ranking Score Between Precision and Recall? We Can Always Find It and It Is Rarely $F_1$
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22442](https://arxiv.org/abs/2511.22442)  
 **Code**: [https://github.com/pierard/cvpr-2026-optimal-tradeoff-precision-recall](https://github.com/pierard/cvpr-2026-optimal-tradeoff-precision-recall)  
 **Area**: Others  
-**Keywords**: F-score, ranking optimization, Kendall distance, Precision-Recall tradeoff, performance evaluation theory
+**Keywords**: F-score, ranking optimization, Kendall distance, Precision-Recall tradeoff, performance evaluation theory  
+**Web**: [https://en.papernotes.org/CVPR2026/others/what_is_the_optimal_ranking_score_between_precision_and_recall_we_can_always_fin/](https://en.papernotes.org/CVPR2026/others/what_is_the_optimal_ranking_score_between_precision_and_recall_we_can_always_fin/)  
 
 ## TL;DR
 

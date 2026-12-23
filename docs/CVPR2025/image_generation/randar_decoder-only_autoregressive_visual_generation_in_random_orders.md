@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b98ababa2529a217
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/randar_decoder-only_autoregressive_visual_generation_in_random_orders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/randar_decoder-only_autoregressive_visual_generation_in_random_orders/) for clean math rendering, diagrams, and cross-venue search.
+
 # RandAR: Decoder-only Autoregressive Visual Generation in Random Orders
 
 **Conference**: CVPR 2025 (Oral)  
 **arXiv**: [2412.01827](https://arxiv.org/abs/2412.01827)  
 **Code**: [https://github.com/ziqipang/RandAR](https://github.com/ziqipang/RandAR)  
 **Area**: Other  
-**Keywords**: Autoregressive generation, random order, decoder-only, position instruction token, parallel decoding
+**Keywords**: Autoregressive generation, random order, decoder-only, position instruction token, parallel decoding  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/randar_decoder-only_autoregressive_visual_generation_in_random_orders/](https://en.papernotes.org/CVPR2025/image_generation/randar_decoder-only_autoregressive_visual_generation_in_random_orders/)  
 
 ## TL;DR
 

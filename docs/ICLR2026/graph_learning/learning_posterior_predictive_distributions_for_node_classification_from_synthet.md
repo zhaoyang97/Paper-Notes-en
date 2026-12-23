@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8858518fbe19f863
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Posterior Predictive Distributions for Node Classification from Synthetic Graph Priors
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8858518fbe19f863
 **Code**: [https://github.com/jeongwhanchoi/NodePFN](https://github.com/jeongwhanchoi/NodePFN)  
 **Area**: Graph Learning / Graph Foundation Models / Node Classification  
 **Keywords**: Prior-Fitted Networks, Node Classification, Synthetic Graph Priors, In-Context Learning, Posterior Predictive Distribution, Graph Foundation Models  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/](https://en.papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/)  
 
 ## TL;DR
 By migrating the Prior-Fitted Network (PFN) paradigm from tabular data to graphs, the authors pre-train NodePFN on thousands of synthetic graphs generated from controllable priors. This allows for training-free, single-forward-pass general node classification on arbitrary real-world graphs, achieving a 71.27% average accuracy across 23 benchmarks.

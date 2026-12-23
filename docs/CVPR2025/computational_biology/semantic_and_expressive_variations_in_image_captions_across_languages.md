@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fb486e75fb67b72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/computational_biology/semantic_and_expressive_variations_in_image_captions_across_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/computational_biology/semantic_and_expressive_variations_in_image_captions_across_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic and Expressive Variation in Image Captions Across Languages
 
 **Conference**: CVPR 2025  
 **arXiv**: [2310.14356](https://arxiv.org/abs/2310.14356)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Multilingual Image Captioning, Semantic Variation, Multilingual VLM Training, Scene Graph Analysis, Cross-cultural Visual Perception
+**Keywords**: Multilingual Image Captioning, Semantic Variation, Multilingual VLM Training, Scene Graph Analysis, Cross-cultural Visual Perception  
+**Web**: [https://en.papernotes.org/CVPR2025/computational_biology/semantic_and_expressive_variations_in_image_captions_across_languages/](https://en.papernotes.org/CVPR2025/computational_biology/semantic_and_expressive_variations_in_image_captions_across_languages/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-12-19
 content_hash: 8c0098d26ccda990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPECTOR: Spectral Tree Operator Realization for Time-Series Priors
 
 **Conference**: ICLR 2027  
 **arXiv**: [2612.08457](https://arxiv.org/abs/2612.08457)  
 **OpenReview**: [https://openreview.net/forum?id=0C0MWB7O7c](https://openreview.net/forum?id=0C0MWB7O7c)  
 **Area**: Time Series  
-**Keywords**: time-series foundation models, synthetic pretraining, compositional kernel priors, spectral tree sampling, zero-shot forecasting
+**Keywords**: time-series foundation models, synthetic pretraining, compositional kernel priors, spectral tree sampling, zero-shot forecasting  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/](https://en.papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/)  
 
 ## TL;DR
 SPECTOR is a realization compiler for compositional time-series priors that compiles sum-product kernel expression trees directly into linear-time spectral, feature-space, and time-domain samplers without materializing covariance matrices, achieving 74-91% pairwise win rates across 6 forecasting architectures and 210 zero-shot univariate tasks while enabling bottleneck-free in-situ pretraining.

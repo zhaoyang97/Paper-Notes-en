@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb5c48dfde043854
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/videomind_a_chain-of-lora_agent_for_temporal-grounded_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/videomind_a_chain-of-lora_agent_for_temporal-grounded_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.13444](https://arxiv.org/abs/2503.13444)  
 **Code**: [https://github.com/yeliudev/VideoMind](https://videomind.github.io/)  
 **Area**: LLM Agent  
-**Keywords**: Video Reasoning, Temporal Grounding, LoRA, Multimodal Agent, Video Question Answering
+**Keywords**: Video Reasoning, Temporal Grounding, LoRA, Multimodal Agent, Video Question Answering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/videomind_a_chain-of-lora_agent_for_temporal-grounded_video_reasoning/](https://en.papernotes.org/ICLR2026/llm_agent/videomind_a_chain-of-lora_agent_for_temporal-grounded_video_reasoning/)  
 
 ## TL;DR
 

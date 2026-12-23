@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37320a9f01324aa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/teaching_physical_awareness_to_llms_through_sounds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/teaching_physical_awareness_to_llms_through_sounds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching Physical Awareness to LLMs through Sounds
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08524](https://arxiv.org/abs/2506.08524)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Physical awareness, Acoustic channel, LLM audio understanding, Doppler effect, Acoustic simulation
+**Keywords**: Physical awareness, Acoustic channel, LLM audio understanding, Doppler effect, Acoustic simulation  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/teaching_physical_awareness_to_llms_through_sounds/](https://en.papernotes.org/ICML2025/audio_speech/teaching_physical_awareness_to_llms_through_sounds/)  
 
 ## TL;DR
 

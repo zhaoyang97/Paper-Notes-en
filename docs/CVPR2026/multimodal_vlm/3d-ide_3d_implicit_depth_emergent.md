@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa410d01aa1f6b21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/3d-ide_3d_implicit_depth_emergent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/3d-ide_3d_implicit_depth_emergent/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-IDE: 3D Implicit Depth Emergent
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03296](https://arxiv.org/abs/2604.03296)  
 **Code**: [GitHub](https://github.com/ChushanZhang/3D-IDE)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D Scene Understanding, Multimodal Large Language Model, Implicit Geometric Emergence, Depth Estimation, Zero Inference Latency
+**Keywords**: 3D Scene Understanding, Multimodal Large Language Model, Implicit Geometric Emergence, Depth Estimation, Zero Inference Latency  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/3d-ide_3d_implicit_depth_emergent/](https://en.papernotes.org/CVPR2026/multimodal_vlm/3d-ide_3d_implicit_depth_emergent/)  
 
 ## TL;DR
 The "Implicit Geometric Emergence Principle" (IGEP) is proposed. By utilizing a lightweight geometric verifier and a global 3D teacher for privileged supervision during training, the visual encoder develops 3D perception capabilities using only RGB video input. This achieves zero latency overhead during inference and outperforms comparable methods on several 3D scene understanding benchmarks.

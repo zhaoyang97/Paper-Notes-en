@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22b827b52e9b06d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/sdtagnet_leveraging_text-annotated_navigation_maps_for_online_hd_map_constructio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/sdtagnet_leveraging_text-annotated_navigation_maps_for_online_hd_map_constructio/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDTagNet: Leveraging Text-Annotated Navigation Maps for Online HD Map Construction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08997](https://arxiv.org/abs/2506.08997)  
 **Code**: [GitHub](https://github.com/immel-f/SDTagNet)  
 **Area**: Autonomous Driving / Online HD Map Construction
-**Keywords**: HD map, OpenStreetMap, NLP tag embedding, graph transformer, SD map prior
+**Keywords**: HD map, OpenStreetMap, NLP tag embedding, graph transformer, SD map prior  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/sdtagnet_leveraging_text-annotated_navigation_maps_for_online_hd_map_constructio/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/sdtagnet_leveraging_text-annotated_navigation_maps_for_online_hd_map_constructio/)  
 
 ## TL;DR
 This paper proposes SDTagNet, the first method to encode OpenStreetMap text annotations (road names, lane counts, one-way indicators, etc.) via BERT and to unify all SD map elements (points, polylines, and relations) through a point-level graph Transformer. On long-range HD map construction, SDTagNet achieves +5.9 mAP (+45%) over prior-free baselines and +3.2 mAP (+20%) over existing SD map prior methods.

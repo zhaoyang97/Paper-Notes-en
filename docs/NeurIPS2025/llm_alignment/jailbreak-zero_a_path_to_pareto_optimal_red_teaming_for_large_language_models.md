@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1fec6ecb1271e6ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/jailbreak-zero_a_path_to_pareto_optimal_red_teaming_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/jailbreak-zero_a_path_to_pareto_optimal_red_teaming_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreak-Zero: A Path to Pareto Optimal Red Teaming for Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.03265](https://arxiv.org/abs/2601.03265)  
 **Code**: Not released  
 **Area**: LLM Alignment
-**Keywords**: Red teaming, LLM safety, jailbreak attacks, Pareto optimization, policy-based evaluation, automated red teaming
+**Keywords**: Red teaming, LLM safety, jailbreak attacks, Pareto optimization, policy-based evaluation, automated red teaming  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/jailbreak-zero_a_path_to_pareto_optimal_red_teaming_for_large_language_models/](https://en.papernotes.org/NeurIPS2025/llm_alignment/jailbreak-zero_a_path_to_pareto_optimal_red_teaming_for_large_language_models/)  
 
 ## TL;DR
 

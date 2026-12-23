@@ -14,12 +14,16 @@ tags:
   - "Isoperimetric Inequalities"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the depth of monotone ReLU neural networks and ICNNs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.06169](https://arxiv.org/abs/2505.06169)  
 **Area**: Learning Theory  
-**Keywords**: Depth Lower Bounds, Monotone Neural Networks, Input Convex Neural Networks (ICNN), Newton Polytopes, Isoperimetric Inequalities
+**Keywords**: Depth Lower Bounds, Monotone Neural Networks, Input Convex Neural Networks (ICNN), Newton Polytopes, Isoperimetric Inequalities  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/](https://en.papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/)  
 
 ## TL;DR
 The paper uses isotonic subdifferentials to rule out arbitrarily close approximation of the maximum by monotone ReLU networks, and uses Newton polytopes to construct witnesses that depth-2 unrestricted ReLU can represent exactly but ICNNs cannot at any prescribed depth budget.

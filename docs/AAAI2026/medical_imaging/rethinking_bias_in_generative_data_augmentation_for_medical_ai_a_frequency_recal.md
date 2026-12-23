@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e409004cc9eecc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/rethinking_bias_in_generative_data_augmentation_for_medical_ai_a_frequency_recal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/rethinking_bias_in_generative_data_augmentation_for_medical_ai_a_frequency_recal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Bias in Generative Data Augmentation for Medical AI: a Frequency Recalibration Approach
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12301](https://arxiv.org/abs/2511.12301)  
 **Code**: None  
 **Area**: Medical Imaging / Data Augmentation / Frequency Domain Analysis
-**Keywords**: Generative data augmentation, frequency bias, medical image classification, denoising autoencoder, frequency recalibration
+**Keywords**: Generative data augmentation, frequency bias, medical image classification, denoising autoencoder, frequency recalibration  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/rethinking_bias_in_generative_data_augmentation_for_medical_ai_a_frequency_recal/](https://en.papernotes.org/AAAI2026/medical_imaging/rethinking_bias_in_generative_data_augmentation_for_medical_ai_a_frequency_recal/)  
 
 ## TL;DR
 

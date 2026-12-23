@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1d68647ab9bdbffe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # LABO: LLM-Accelerated Bayesian Optimization through Broad Exploration and Selective Experimentation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 1d68647ab9bdbffe
 **Code**: Not disclosed  
 **Area**: Bayesian Optimization / LLM Acceleration / Multi-fidelity / Scientific Discovery  
 **Keywords**: Bayesian Optimization, LLM Prior, Multi-fidelity, KOH Model, Gating Criterion  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/](https://en.papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/)  
 
 ## TL;DR
 This paper proposes LABO, which integrates LLMs as "low-fidelity" evaluation sources into the Bayesian Optimization loop. It decomposes the ground-truth experiment $f_R$ using a Kennedy–O'Hagan joint Gaussian Process into a scaled LLM prediction $\rho f_L$ plus a residual process $\delta$. A "Difference Dominance Ratio" $p_\Delta = \sigma_\delta^2/(\rho^2\sigma_L^2 + \sigma_\delta^2)$ is used as a gating mechanism to decide whether each candidate warrants an expensive real-world experiment. This allows broad exploration via nearly free LLM queries while concentrating expensive experiments in regions where the LLM is untrustworthy. LABO significantly outperforms vanilla BO, LLAMBO, BOPRO, and CAKE across 6 scientific optimization tasks (e.g., COF, Fullerene) under the same real-world budget.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76fc2dfb29516ed7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Power of Critical Factors for 3D Visual Geometry Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.21713](https://arxiv.org/abs/2604.21713)  
 **Code**: https://github.com/aim-uofa/CARVE (Available)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Feed-forward visual geometry estimation, point cloud reconstruction, video depth, camera pose, ablation study
+**Keywords**: Feed-forward visual geometry estimation, point cloud reconstruction, video depth, camera pose, ablation study  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/](https://en.papernotes.org/CVPR2026/localization_slam/unlocking_the_power_of_critical_factors_for_3d_visual_geometry_estimation/)  
 
 ## TL;DR
 This paper uses a rigorous set of ablations to uncover which training factors truly determine performance in feed-forward multi-frame visual geometry estimation (represented by VGGT). It discovers that commonly used learnable confidence losses and spatial gradient losses actually hinder performance, and local region alignment causes accuracy drops. Based on these findings, it proposes a consistency loss combined with an efficient high-resolution adaptation module, integrated into the CARVE model, achieving leading and robust results across 7 benchmarks for point cloud reconstruction, video depth, and camera pose estimation.

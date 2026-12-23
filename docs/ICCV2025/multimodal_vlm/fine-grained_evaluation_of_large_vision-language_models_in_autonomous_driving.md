@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59aa98a70c8e27ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/fine-grained_evaluation_of_large_vision-language_models_in_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/fine-grained_evaluation_of_large_vision-language_models_in_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Evaluation of Large Vision-Language Models in Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.21505](https://arxiv.org/abs/2503.21505)  
 **Code**: None  
 **Area**: Multimodal VLM / Autonomous Driving
-**Keywords**: vision-language model evaluation, autonomous driving benchmark, fine-grained assessment, visual question answering, driving scene understanding
+**Keywords**: vision-language model evaluation, autonomous driving benchmark, fine-grained assessment, visual question answering, driving scene understanding  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/fine-grained_evaluation_of_large_vision-language_models_in_autonomous_driving/](https://en.papernotes.org/ICCV2025/multimodal_vlm/fine-grained_evaluation_of_large_vision-language_models_in_autonomous_driving/)  
 
 ## TL;DR
 

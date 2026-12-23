@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5258e29dc65628f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/ontology-guided_reverse_thinking_makes_large_language_models_stronger_on_knowled/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/ontology-guided_reverse_thinking_makes_large_language_models_stronger_on_knowled/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ontology-Guided Reverse Thinking Makes Large Language Models Stronger on Knowledge Graph Question Answering
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11491](https://arxiv.org/abs/2502.11491)  
 **Code**: None  
 **Area**: Graph Learning  
-**Keywords**: Knowledge Graph Question Answering, Ontology-Guided, Reverse Reasoning, LLM, Label Reasoning Path
+**Keywords**: Knowledge Graph Question Answering, Ontology-Guided, Reverse Reasoning, LLM, Label Reasoning Path  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/ontology-guided_reverse_thinking_makes_large_language_models_stronger_on_knowled/](https://en.papernotes.org/ACL2025/graph_learning/ontology-guided_reverse_thinking_makes_large_language_models_stronger_on_knowled/)  
 
 ## TL;DR
 

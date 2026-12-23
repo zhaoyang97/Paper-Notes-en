@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: a38f03abb8feb26d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uniform Discrete Diffusion with Metric Path for Video Generation
 
 **Conference**: ICLR 2026  
@@ -21,7 +24,8 @@ content_hash: a38f03abb8feb26d
 **Paper**: OpenReview  
 **Code**: https://github.com/baaivision/URSA  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Discrete Diffusion, Video Generation, metric path, Long Video, Asynchronous Timestep Scheduling
+**Keywords**: Discrete Diffusion, Video Generation, metric path, Long Video, Asynchronous Timestep Scheduling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/)  
 
 ## TL;DR
 URSA reformulates image and video generation as a global iterative refinement process on discrete visual tokens. By utilizing a linearized metric path based on token embedding distances, resolution-dependent timestep shifting, and frame-wise asynchronous noise scheduling, it enables discrete diffusion to approach or even match the performance of continuous diffusion models in text-to-video, image-to-video, and high-resolution image generation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ad59abd9fef0a70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossPL: Systematic Evaluation of Large Language Models for Cross Programming Language Interoperating Code Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p4ERSIzHdL](https://openreview.net/forum?id=p4ERSIzHdL)  
 **Code**: https://github.com/newxzh/crosspl (Available)  
 **Area**: Code Intelligence / LLM Evaluation / Benchmark  
-**Keywords**: Cross-language interoperability, IPC, FFI, Finite State Machine, Code generation evaluation
+**Keywords**: Cross-language interoperability, IPC, FFI, Finite State Machine, Code generation evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/](https://en.papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/)  
 
 ## TL;DR
 CrossPL is the first benchmark to systematically evaluate the "cross-programming-language (CPL) interoperating code" generation capabilities of LLMs. By using 156 finite state machines (FSM) to mine 1,982 IPC tasks from 19,000 multi-language GitHub repositories and constructing 522 Python–C FFI tasks using the GSL library, evaluations of 20 mainstream models reveal a critical weakness: models achieving 90%+ Pass@1 on single-language generation score at most 19.5% Pass@1 on FFI interoperability.

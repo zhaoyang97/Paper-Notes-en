@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 600f26b892413719
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Physical Basis of Prediction: World Model Formation in Neural Organoids via an LLM-Generated Curriculum
 
 **Conference**: NeurIPS 2025 (Workshop: Scaling Environments for Agents / Embodied World Models)
 **arXiv**: [2509.04633](https://arxiv.org/abs/2509.04633)  
 **Code**: Unavailable  
 **Area**: Reinforcement Learning
-**Keywords**: Neural organoids, world models, curriculum learning, LLM-generated environments, synaptic plasticity
+**Keywords**: Neural organoids, world models, curriculum learning, LLM-generated environments, synaptic plasticity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a/](https://en.papernotes.org/NeurIPS2025/medical_nlp/the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a/)  
 
 ## TL;DR
 

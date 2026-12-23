@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d6f82011ff83824
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sim2Real VLA: Zero-Shot Generalization of Synthesized Skills to Realistic Manipulation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H4SyKHjd4c](https://openreview.net/forum?id=H4SyKHjd4c)  
 **Code**: https://github.com/DexForce/EmbodiChain  
 **Area**: Robotics / VLA Manipulation  
-**Keywords**: Sim2Real, Vision-Language-Action, Robot Manipulation, affordance, synthetic data
+**Keywords**: Sim2Real, Vision-Language-Action, Robot Manipulation, affordance, synthetic data  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/](https://en.papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/)  
 
 ## TL;DR
 Sim2Real-VLA employs a dual-system VLA architecture consisting of "high-level affordance chain planning + low-level tokenized action execution" to transfer manipulation skills generated purely in simulation to real robots in a zero-shot manner, significantly narrowing the Sim2Real gap in bimanual, dexterous, and long-horizon tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b645dc6f52e491f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asymptotic Optimality of the High-Dimensional Gaussian Mechanism and Improved Low-Dimensional Mechanisms for Differential Privacy
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08681](https://arxiv.org/abs/2606.08681)  
 **Code**: None (Theory + numerical algorithms; no code link provided in the paper)  
 **Area**: Learning Theory / Differential Privacy  
-**Keywords**: Differential Privacy, Gaussian Mechanism, Additive Noise, Spherical Symmetry, Tight Composition
+**Keywords**: Differential Privacy, Gaussian Mechanism, Additive Noise, Spherical Symmetry, Tight Composition  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/](https://en.papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/)  
 
 ## TL;DR
 This theoretical paper answers two long-standing open questions: whether the Gaussian mechanism is the optimal choice for additive noise differential privacy in high dimensions (Ans: as the dimension $T\to\infty$, no additive noise can asymptotically outperform the Gaussian at a fixed mean squared error), and whether there exist mechanisms superior to both Gaussian and $\ell_2$ mechanisms in low dimensions (Ans: yes—the authors propose a three-parameter family of Spherical Generalized Gamma noise, which reduces MSE by up to 15% in certain low-dimensional settings, and they provide tight composition guarantees for this family, resolving an open question by Joseph et al. regarding the $\ell_2$ mechanism).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3900e578a829f43c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/) for clean math rendering, diagrams, and cross-venue search.
+
 # UI-Lens: Assessing General MLLMs' Potential to Automate UI Display Quality Assurance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_UI-Lens_Assessing_General_MLLMs_Potential_to_Automate_UI_Display_Quality_CVPR_2026_paper.html)  
 **Code**: Dataset available (paper states both Chinese and English versions will be open-sourced; check the original text for links)  
 **Area**: Multimodal VLM  
-**Keywords**: UI defect detection, MLLM benchmark, fine-grained boundary awareness, cross-interface semantic consistency, commercial App interfaces
+**Keywords**: UI defect detection, MLLM benchmark, fine-grained boundary awareness, cross-interface semantic consistency, commercial App interfaces  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/](https://en.papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/)  
 
 ## TL;DR
 UI-Lens constructs a multilingual UI display defect detection benchmark for real-world commercial Apps (4,759 Chinese interfaces + 3,392 English interfaces, with 6 defect categories and expert naming). Systematic evaluation of 9 mainstream MLLMs/VLMs reveals that they perform nearly identically to random guessing on fine-grained boundary defects (Text Overflow F1 only 22.19%) and cross-interface semantic consistency (F1 only 11.44%), exposing a fundamental shortcoming: current models "recognize what the object is but ignore how it is presented."

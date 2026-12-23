@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38d7f61902f7d767
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/certifying_stability_of_reinforcement_learning_policies_using_generalized_lyapun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/certifying_stability_of_reinforcement_learning_policies_using_generalized_lyapun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Certifying Stability of Reinforcement Learning Policies using Generalized Lyapunov Functions
 
 **Conference**: NEURIPS2025
 **arXiv**: [2505.10947](https://arxiv.org/abs/2505.10947)  
 **Code**: [GitHub](https://github.com/ExistentialRobotics/Generalized_Policy_Stability)  
 **Area**: Reinforcement Learning
-**Keywords**: Lyapunov stability, reinforcement-learning, stability certification, value function, region of attraction
+**Keywords**: Lyapunov stability, reinforcement-learning, stability certification, value function, region of attraction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/certifying_stability_of_reinforcement_learning_policies_using_generalized_lyapun/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/certifying_stability_of_reinforcement_learning_policies_using_generalized_lyapun/)  
 
 ## TL;DR
 

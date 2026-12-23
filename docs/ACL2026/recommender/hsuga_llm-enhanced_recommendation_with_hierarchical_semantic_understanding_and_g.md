@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a108404f8af9c6a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # HSUGA: LLM-Enhanced Recommendation with Hierarchical Semantic Understanding and Group-Aware Alignment
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: a108404f8af9c6a1
 **Code**: HSUGA (GitHub, name provided but link not provided in the original PDF)  
 **Area**: Recommender Systems / LLM-Enhanced Sequential Recommendation / Long-tail Users  
 **Keywords**: Sequential Recommendation, LLM Semantic Embedding, Staged Preference Evolution, Edit Operations, Grouped Self-Distillation  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/](https://en.papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/)  
 
 ## TL;DR
 HSUGA decouples and enhances the two core stages of LLM-enhanced sequential recommendation. It adopts the HSU module, which uses "staged processing + four atomic edits (Add/Delete/Update/Retain)," to stabilize semantic extraction from long sequences. It also introduces GAA self-distillation alignment, which groups users by activity (top 20% active / 80% long-tail) to address under-supervision for long-tail users and over-alignment for active users. As a plug-and-play solution, it yields performance gains across Steam/Fashion/Beauty datasets using GRU4Rec/BERT4Rec/SASRec backbones.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71f7aad057b9877d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/prompt-free_universal_region_proposal_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/prompt-free_universal_region_proposal_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-Free Universal Region Proposal Network
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17554](https://arxiv.org/abs/2603.17554)  
 **Code**: [GitHub](https://github.com/tangqh03/PF-RPN)  
 **Area**: Object Detection  
-**Keywords**: Region Proposal, Prompt-Free Detection, Zero-Shot Generalization, Learnable Embeddings, Open World
+**Keywords**: Region Proposal, Prompt-Free Detection, Zero-Shot Generalization, Learnable Embeddings, Open World  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/prompt-free_universal_region_proposal_network/](https://en.papernotes.org/CVPR2026/object_detection/prompt-free_universal_region_proposal_network/)  
 
 ## TL;DR
 

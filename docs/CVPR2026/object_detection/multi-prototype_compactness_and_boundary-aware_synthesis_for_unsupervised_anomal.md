@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de253c028960d9b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Prototype Compactness and Boundary-Aware Synthesis for Unsupervised Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Multi-Prototype_Compactness_and_Boundary-Aware_Synthesis_for_Unsupervised_Anomaly_Detection_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Object Detection  
-**Keywords**: Unsupervised Anomaly Detection, Multi-prototype, Boundary-aware Synthesis, Feature-level Pseudo-anomalies, Industrial Inspection
+**Keywords**: Unsupervised Anomaly Detection, Multi-prototype, Boundary-aware Synthesis, Feature-level Pseudo-anomalies, Industrial Inspection  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/](https://en.papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/)  
 
 ## TL;DR
 Addressing the issue where the single-prototype hypothesis results in overly loose decision boundaries under high intra-class variance, this paper proposes the PGBL framework. It structures normal features into multiple compact sub-clusters using Multi-Prototype Compactness Constraints (MPCC), synthesizes pseudo-anomalies at the topological boundaries of these sub-clusters (BAAS), and refines the decision surface with a discriminator (DBR). PGBL outperforms previous methods in detection and localization on MVTec-AD, VisA, and Real-IAD.

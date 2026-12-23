@@ -13,12 +13,16 @@ date: 2026-11-08
 content_hash: dc4b56cb75b86438
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/) for clean math rendering, diagrams, and cross-venue search.
+
 # TempCore: Are Video QA Benchmarks Temporally Grounded?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.125/)  
 **Area**: Video Understanding  
 **Keywords**: Video Question Answering, Temporal Grounding, Frame Selection Sensitivity, Benchmark Evaluation, Vision-Language Models  
+**Web**: [https://en.papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/](https://en.papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/)  
 
 ## TL;DR
 The paper introduces Frame Selection Sensitivity (FSS) based on the contrast between most and least relevant frames and the Language Independence Score (LIS), auditing six popular Video QA benchmarks to reveal that merely 5.5%–31% of samples genuinely demand temporal frame selection, and constructs the compact, temporally grounded benchmark subset TEMPCORE without manual re-annotation.

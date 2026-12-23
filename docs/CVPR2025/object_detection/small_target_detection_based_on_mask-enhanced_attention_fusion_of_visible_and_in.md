@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08c768e0979be478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small Target Detection Based on Mask-Enhanced Attention Fusion of Visible and Infrared Remote Sensing Images
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.06925](https://arxiv.org/abs/2603.06925)  
 **Code**: Pending confirmation  
 **Area**: Object Detection  
-**Keywords**: Visible-Infrared Fusion, Small Object Detection, Spatial Mask, Lightweight Network, Training-time Super-Resolution
+**Keywords**: Visible-Infrared Fusion, Small Object Detection, Spatial Mask, Lightweight Network, Training-time Super-Resolution  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/](https://en.papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/)  
 
 ## TL;DR
 This paper proposes ESM-YOLO+, a lightweight visible-infrared fusion network. By incorporating the MEAF module (pixel-level fusion with learnable spatial masks and spatial attention) and structural representation enhancement (SR, a super-resolution auxiliary supervision with zero inference overhead), it achieves 84.71% mAP on VEDAI with only 5.1M parameters (a 93.6% reduction).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c90f61ec34258d2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/) for clean math rendering, diagrams, and cross-venue search.
+
 # High Resolution Neural Video Coding with Bi-directional Confidence-Guided Reference Information Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_High_Resolution_Neural_Video_Coding_with_Bi-directional_Confidence-Guided_Reference_Information_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Neural Video Coding  
-**Keywords**: Neural Video Coding, B-frame Compression, Bi-directional Reference, Confidence-guided Fusion, 4K Video
+**Keywords**: Neural Video Coding, B-frame Compression, Bi-directional Reference, Confidence-guided Fusion, 4K Video  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/](https://en.papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/)  
 
 ## TL;DR
 HR-NVC reorganizes bi-directional (B-frame) neural video compression into three tasks of "reference information modeling"—namely, motion representation, context translation, and cross-direction harmonization. By employing spatial/temporal anchors to stabilize optical flow estimation under large displacements, utilizing hierarchical motion representation to simultaneously encode multi-scale optical flow and pixel-wise confidence maps, and applying confidence-guided asymmetric fusion to suppress unreliable references, HR-NVC becomes the first end-to-end neural video codec evaluated on 4K sequences, achieving state-of-the-art (SOTA) performance in neural B-frame coding.

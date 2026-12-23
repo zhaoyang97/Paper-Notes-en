@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae61ea4f2c3dae01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/mllm-hwsi_a_multimodal_large_language_model_for_hierarchical_whole_slide_image_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/mllm-hwsi_a_multimodal_large_language_model_for_hierarchical_whole_slide_image_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLLM-HWSI: A Multimodal Large Language Model for Hierarchical Whole Slide Image Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Alawode_MLLM-HWSI_A_Multimodal_Large_Language_Model_for_Hierarchical_Whole_Slide_CVPR_2026_paper.html)  
 **Code**: Available (GitHub, full link not provided in paper)  
 **Area**: Medical Imaging / Computational Pathology / Multimodal VLM  
-**Keywords**: Whole Slide Images, Computational Pathology, Hierarchical Multi-scale Alignment, Cross-scale Consistency, Pathology MLLM
+**Keywords**: Whole Slide Images, Computational Pathology, Hierarchical Multi-scale Alignment, Cross-scale Consistency, Pathology MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/mllm-hwsi_a_multimodal_large_language_model_for_hierarchical_whole_slide_image_u/](https://en.papernotes.org/CVPR2026/medical_imaging/mllm-hwsi_a_multimodal_large_language_model_for_hierarchical_whole_slide_image_u/)  
 
 ## TL;DR
 To address the issue where existing computational pathology MLLMs compress entire Whole Slide Images (WSI) into a single vector—losing fine-grained spatial semantics—this paper proposes MLLM-HWSI. It decomposes the WSI into visual tokens across four scales: "cell = word, patch = phrase, region = sentence, WSI = paragraph." Using hierarchical contrastive alignment loss and cross-scale consistency loss, it aligns each scale with pathology reports before feeding them into an instruction-tuned LLM, achieving new SOTA results across 6 pathology tasks and 13 WSI-level benchmarks.

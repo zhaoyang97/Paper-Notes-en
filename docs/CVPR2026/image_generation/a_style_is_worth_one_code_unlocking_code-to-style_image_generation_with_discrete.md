@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b3b2c598707e39a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Style is Worth One Code: Unlocking Code-to-Style Image Generation with Discrete Style Space
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2b3b2c598707e39a
 **Code**: https://kwai-kolors.github.io/CoTyle/ (Project Page)  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Style Generation, Discrete Codebook, Autoregressive Generation, Code-to-Style, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/](https://en.papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/)  
 
 ## TL;DR
 CoTyle conjures novel and reproducible visual styles using a single numeric code. It accomplishes "one number = one style" for the first time in the open-source community by training a discrete style codebook to compress images into style indices, a T2I diffusion model to generate images conditioned on these indices, and an autoregressive generator to create new style index sequences from scratch.

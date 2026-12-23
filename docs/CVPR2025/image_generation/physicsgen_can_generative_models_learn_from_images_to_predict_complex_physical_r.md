@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b714694f25a368a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/physicsgen_can_generative_models_learn_from_images_to_predict_complex_physical_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/physicsgen_can_generative_models_learn_from_images_to_predict_complex_physical_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysicsGen: Can Generative Models Learn from Images to Predict Complex Physical Relations?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.05333](https://arxiv.org/abs/2503.05333)  
 **Code**: [Project Page](http://www.physics-gen.org)  
 **Area**: Image Generation/Physical Simulation  
-**Keywords**: Physical Simulation, Generative Models, Image-to-Image, Benchmark, Acoustic Wave Propagation
+**Keywords**: Physical Simulation, Generative Models, Image-to-Image, Benchmark, Acoustic Wave Propagation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/physicsgen_can_generative_models_learn_from_images_to_predict_complex_physical_r/](https://en.papernotes.org/CVPR2025/image_generation/physicsgen_can_generative_models_learn_from_images_to_predict_complex_physical_r/)  
 
 ## TL;DR
 

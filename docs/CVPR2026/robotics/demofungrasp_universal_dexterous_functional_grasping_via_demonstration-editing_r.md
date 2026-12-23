@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fda0777274454a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # DemoFunGrasp: Universal Dexterous Functional Grasping via Demonstration-Editing Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_DemoFunGrasp_Universal_Dexterous_Functional_Grasping_via_Demonstration-Editing_Reinforcement_Learning_CVPR_2026_paper.html)  
 **Code**: See the project page in the paper (GitHub was not provided in the CVF version, ⚠️ refer to the official project page)  
 **Area**: Robotics / Embodied AI (Dexterous Functional Grasping)  
-**Keywords**: Functional Grasping, Dexterous Hands, Reinforcement Learning, Demonstration Editing, Sim-to-Real
+**Keywords**: Functional Grasping, Dexterous Hands, Reinforcement Learning, Demonstration Editing, Sim-to-Real  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/](https://en.papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/)  
 
 ## TL;DR
 This work decomposes "functional grasping" into two conditions: affordance (where to grasp) and grasping style (how to grasp). By employing "Single-step Demonstration-Editing RL"—which collects only one demonstration and requires the policy to output residual corrections—it bypasses the multi-step, multi-task exploration challenges of high-DOF dexterous hands. A universal functional grasping policy is trained on 3,200 objects and achieves zero-shot transfer to real-world robots (64.4% success rate under VLM guidance).

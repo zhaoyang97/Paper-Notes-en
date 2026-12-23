@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b34d2bc9ac198fb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/lavca_llm-assisted_visual_cortex_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/lavca_llm-assisted_visual_cortex_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaVCa: LLM-assisted Visual Cortex Captioning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.13606](https://arxiv.org/abs/2502.13606)  
 **Code**: [https://github.com/suyamat/LaVCa](https://github.com/suyamat/LaVCa)  
 **Area**: 3D Vision / Neuroscience  
-**Keywords**: Visual cortex, voxel selectivity, LLM, fMRI encoding model, brain activity prediction
+**Keywords**: Visual cortex, voxel selectivity, LLM, fMRI encoding model, brain activity prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/lavca_llm-assisted_visual_cortex_captioning/](https://en.papernotes.org/ICLR2026/medical_imaging/lavca_llm-assisted_visual_cortex_captioning/)  
 
 ## TL;DR
 

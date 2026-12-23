@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d81bd3ceb171a8df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/interphys_physics-aware_human_motion_synthesis_in_a_dynamic_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/interphys_physics-aware_human_motion_synthesis_in_a_dynamic_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterPhys: Physics-aware Human Motion Synthesis in a Dynamic Scene
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xing_InterPhys_Physics-aware_Human_Motion_Synthesis_in_a_Dynamic_Scene_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / Human Motion Generation  
-**Keywords**: Human Motion Synthesis, Human-Object Interaction, Differentiable Contact Force Modeling, Physics Consistency, Diffusion Models
+**Keywords**: Human Motion Synthesis, Human-Object Interaction, Differentiable Contact Force Modeling, Physics Consistency, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/interphys_physics-aware_human_motion_synthesis_in_a_dynamic_scene/](https://en.papernotes.org/CVPR2026/human_understanding/interphys_physics-aware_human_motion_synthesis_in_a_dynamic_scene/)  
 
 ## TL;DR
 InterPhys proposes a differentiable continuous contact force model that integrates human-object, human-scene, and internal dynamics into the Euler-Lagrange equations. By employing a two-stage diffusion pipeline to first predict physical parameters and subsequently generate human motion, it significantly enhances the physical plausibility of human motion in dynamic scenes involving moving objects.

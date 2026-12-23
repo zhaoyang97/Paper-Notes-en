@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3ee67666f537aa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/motionv2v_editing_motion_in_a_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/motionv2v_editing_motion_in_a_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionV2V: Editing Motion in a Video
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Burgert_MotionV2V_Editing_Motion_in_a_Video_CVPR_2026_paper.html)  
 **Code**: Project page ryanndagreat.github.io/MotionV2V (provided in the paper, open-source repository unconfirmed)  
 **Area**: Video Generation / Video Editing  
-**Keywords**: Video Motion Editing, Sparse Trajectories, Counterfactual Data, Video Diffusion, ControlNet Control Branch
+**Keywords**: Video Motion Editing, Sparse Trajectories, Counterfactual Data, Video Diffusion, ControlNet Control Branch  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/motionv2v_editing_motion_in_a_video/](https://en.papernotes.org/CVPR2026/video_generation/motionv2v_editing_motion_in_a_video/)  
 
 ## TL;DR
 MotionV2V redefines "video motion editing" as "directly editing sparse trajectories extracted from the input video". The deviation between the source and target trajectories is defined as a "motion edit". By fine-tuning a video diffusion model with a control branch using self-constructed "motion counterfactual" video pairs, the method enables editing object motion, camera paths, and temporal timing starting from any arbitrary frame, while strictly preserving the unedited content of the original video. It achieves a preference rate exceeding 65% in a 4-way user study.

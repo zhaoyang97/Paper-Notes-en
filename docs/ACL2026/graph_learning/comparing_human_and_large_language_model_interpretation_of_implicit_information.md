@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58b1ea2508948de6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparing Human and Large Language Model Interpretation of Implicit Information
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17085](https://arxiv.org/abs/2604.17085)  
 **Code**: Yes (Link provided in the paper)  
 **Area**: Knowledge Graphs / Implicit Information Understanding  
-**Keywords**: Implicit information extraction, Knowledge graphs, Human-LLM comparison, Reasoning verification, Temporal analysis
+**Keywords**: Implicit information extraction, Knowledge graphs, Human-LLM comparison, Reasoning verification, Temporal analysis  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/](https://en.papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/)  
 
 ## TL;DR
 

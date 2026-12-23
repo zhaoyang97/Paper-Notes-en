@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c724cd727aaeff3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/scale_selective_resource_allocation_for_overcoming_performance_bottlenecks_in_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/scale_selective_resource_allocation_for_overcoming_performance_bottlenecks_in_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCALE: Selective Resource Allocation for Overcoming Performance Bottlenecks in Mathematical Test-time Scaling
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.00466](https://arxiv.org/abs/2512.00466)  
 **Code**: [https://github.com/XiaoYang66/DualThinking](https://github.com/XiaoYang66/DualThinking)  
 **Area**: LLM Reasoning
-**Keywords**: Test-time compute, dual-process theory, mathematical reasoning, resource allocation, sub-problem decomposition
+**Keywords**: Test-time compute, dual-process theory, mathematical reasoning, resource allocation, sub-problem decomposition  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/scale_selective_resource_allocation_for_overcoming_performance_bottlenecks_in_ma/](https://en.papernotes.org/AAAI2026/llm_reasoning/scale_selective_resource_allocation_for_overcoming_performance_bottlenecks_in_ma/)  
 
 ## TL;DR
 Grounded in the dual-process theory from cognitive science, SCALE decomposes mathematical problems into sub-problems and allocates compute resources according to difficulty (System 1 for fast computation vs. System 2 for deep reasoning). On AIME25, it improves Qwen3-32B from 57.50% to 71.25% while reducing token consumption by 33–53% compared to InftyThink.

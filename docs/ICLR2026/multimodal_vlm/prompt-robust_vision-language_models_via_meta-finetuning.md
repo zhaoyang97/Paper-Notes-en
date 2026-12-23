@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e12892aa1a0653b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-Robust Vision-Language Models via Meta-Finetuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3wZ6IIwPJq](https://openreview.net/forum?id=3wZ6IIwPJq)  
 **Code**: To be confirmed (Authors state code will be open-sourced)  
 **Area**: Multimodal VLM  
-**Keywords**: Prompt robustness, Meta-learning, Bi-level loop, Prompt weighting, Token-level learning rate
+**Keywords**: Prompt robustness, Meta-learning, Bi-level loop, Prompt weighting, Token-level learning rate  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/)  
 
 ## TL;DR
 Addressing the fragility where CLIP-like vision-language models exhibit significant performance fluctuations with different prompt wordings, this paper proposes Promise. It treats various semantically equivalent prompt templates as "tasks" within a meta-learning framework. By employing an inner-outer bi-level loop, adaptive prompt weighting, and token-level learning rates, the model learns a set of prompt tokens insensitive to wording. It reduces prompt sensitivity while enhancing generalization across 15 benchmarks (achieving a +1.13 gain in the harmonic mean for base-to-new on 11 datasets).

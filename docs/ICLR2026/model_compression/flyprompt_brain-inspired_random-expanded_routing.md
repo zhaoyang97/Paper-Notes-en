@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 884f28488bc57848
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/flyprompt_brain-inspired_random-expanded_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/flyprompt_brain-inspired_random-expanded_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlyPrompt: Brain-Inspired Random-Expanded Routing with Temporal-Ensemble Experts for General Continual Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 884f28488bc57848
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: continual learning, prompt tuning, brain-inspired, expert routing, temporal ensemble  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/flyprompt_brain-inspired_random-expanded_routing/](https://en.papernotes.org/ICLR2026/model_compression/flyprompt_brain-inspired_random-expanded_routing/)  
 
 ## TL;DR
 

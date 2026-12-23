@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bf4b81593afebe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # S5: Scalable Semi-Supervised Semantic Segmentation in Remote Sensing
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.12409](https://arxiv.org/abs/2508.12409)  
 **Code**: [S5](https://github.com/lianglyu/S5)  
 **Area**: Remote Sensing Image Segmentation
-**Keywords**: semi-supervised learning, remote sensing, foundation model, semantic segmentation, mixture of experts
+**Keywords**: semi-supervised learning, remote sensing, foundation model, semantic segmentation, mixture of experts  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/](https://en.papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/)  
 
 ## TL;DR
 

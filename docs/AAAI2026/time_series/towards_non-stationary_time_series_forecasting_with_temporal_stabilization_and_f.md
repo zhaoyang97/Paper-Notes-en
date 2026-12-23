@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d561d118ef555bb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Non-Stationary Time Series Forecasting with Temporal Stabilization and Frequency Differencing
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08229](https://arxiv.org/abs/2511.08229)  
 **Code**: [https://github.com/decisionintelligence/DTAF](https://github.com/decisionintelligence/DTAF)  
 **Area**: Time Series
-**Keywords**: Non-stationary time series, mixture of experts, frequency differencing, dual-branch modeling, time series forecasting
+**Keywords**: Non-stationary time series, mixture of experts, frequency differencing, dual-branch modeling, time series forecasting  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/](https://en.papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/)  
 
 ## TL;DR
 

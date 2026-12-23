@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e1c010bb7fb1173
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/openscan_a_benchmark_for_generalized_open-vocabulary_3d_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/openscan_a_benchmark_for_generalized_open-vocabulary_3d_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenScan: A Benchmark for Generalized Open-Vocabulary 3D Scene Understanding
 
 **Conference**: AAAI 2026  
 **arXiv**: [2408.11030](https://arxiv.org/abs/2408.11030)  
 **Code**: [https://youjunzhao.github.io/OpenScan/](https://youjunzhao.github.io/OpenScan/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-Vocabulary 3D, Property Understanding, 3D Scene Segmentation, benchmark, Knowledge Graph
+**Keywords**: Open-Vocabulary 3D, Property Understanding, 3D Scene Segmentation, benchmark, Knowledge Graph  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/openscan_a_benchmark_for_generalized_open-vocabulary_3d_scene_understanding/](https://en.papernotes.org/AAAI2026/3d_understanding/openscan_a_benchmark_for_generalized_open-vocabulary_3d_scene_understanding/)  
 
 ## TL;DR
 

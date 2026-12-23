@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3c5ec792fe778c03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Morphology-Control Co-Design via Stackelberg Proximal Policy Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3c5ec792fe778c03
 **Code**: [https://yanningdai.github.io/stackelberg-ppo-co-design](https://yanningdai.github.io/stackelberg-ppo-co-design)  
 **Area**: reinforcement learning  
 **Keywords**: morphology-control co-design, Stackelberg Game, implicit differentiation, PPO, bi-level optimization, embodied AI  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/)  
 
 ## TL;DR
 The study reformulates the joint optimization of "robot morphology design + control policy" as a **Phase-Separated Stackelberg Game** (where morphology acts as the leader and control as the follower). It derives Stackelberg policy gradients capable of propagating through "non-differentiable morphology editing interfaces," encapsulated into Stackelberg PPO. This allows morphology updates to actively anticipate how control policies will adapt, resulting in stable training and an average performance improvement of 20.66% over the strongest baseline.

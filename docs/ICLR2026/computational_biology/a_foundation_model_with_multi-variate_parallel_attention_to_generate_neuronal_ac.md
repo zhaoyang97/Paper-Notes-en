@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 682c8e1b1c0c1c18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Foundation Model with Multi-Variate Parallel Attention to Generate Neuronal Activity
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 682c8e1b1c0c1c18
 **Code**: [https://github.com/IBM/multi-variate-parallel-transformer](https://github.com/IBM/multi-variate-parallel-transformer)  
 **Area**: Computational Neuroscience / Multivariate Time Series Foundation Models  
 **Keywords**: iEEG, EEG Foundation Model, Multivariate Attention, Channel Heterogeneity, Epilepsy Detection, Generative Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/](https://en.papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/)  
 
 ## TL;DR
 This paper proposes Multi-Variate Parallel Attention (MVPA), which decouples attention into content, time, and channel parallel components to ignore differences in channel quantity and arrangement. Using this, the authors build MVPFormer, the first open-source, open-weight, and open-data intracranial EEG (iEEG) foundation model, achieving expert-level SOTA in epilepsy detection and brain activity decoding.

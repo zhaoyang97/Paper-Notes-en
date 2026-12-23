@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5d1a8ecc298f556
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/information_locality_as_an_inductive_bias_for_neural_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/information_locality_as_an_inductive_bias_for_neural_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information Locality as an Inductive Bias for Neural Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: e5d1a8ecc298f556
 **Code**: None  
 **Area**: LLM/NLP  
 **Keywords**: Inductive Bias, Information Locality, Language Models, Information Theory, Probabilistic Finite-State Automata  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/information_locality_as_an_inductive_bias_for_neural_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/information_locality_as_an_inductive_bias_for_neural_language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32f8ca31123fa462
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Community Forensics: Using Thousands of Generators to Train Fake Image Detectors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.04125](https://arxiv.org/abs/2411.04125)  
 **Code**: [https://jespark.net/projects/2024/community_forensics](https://jespark.net/projects/2024/community_forensics) (Dataset)  
 **Area**: Image Generation  
-**Keywords**: AI-generated image detection, data diversity, community models, generalization detection, large-scale dataset
+**Keywords**: AI-generated image detection, data diversity, community models, generalization detection, large-scale dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/](https://en.papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/)  
 
 ## TL;DR
 This work constructs the Community Forensics dataset containing 4,803 generative models and 2.7 million images. It reveals that scaling up the number of models, even those with similar architectures, significantly enhances the generalization of fake image detection, achieving a state-of-the-art average mAP of 0.966 across multiple benchmarks.

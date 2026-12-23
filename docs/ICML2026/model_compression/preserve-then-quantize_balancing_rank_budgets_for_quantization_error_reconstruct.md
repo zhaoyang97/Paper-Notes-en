@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da0f8586a29bf968
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preserve-Then-Quantize: Balancing Rank Budgets for Quantization Error Reconstruction in LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02001](https://arxiv.org/abs/2602.02001)  
 **Code**: https://ai-isl.github.io/srr (Project Page)  
 **Area**: Model Compression / LLM Low-bit Quantization  
-**Keywords**: PTQ, Quantization Error Reconstruction, Low-rank Compensation, QPEFT, Rank Budget Allocation
+**Keywords**: PTQ, Quantization Error Reconstruction, Low-rank Compensation, QPEFT, Rank Budget Allocation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/](https://en.papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/)  
 
 ## TL;DR
 The authors propose SRR (Structured Residual Reconstruction), which explicitly splits the fixed low-rank budget $r$ in Quantization Error Reconstruction (QER) into two parts: "preserving $k$ principal singular directions before quantization" and "fitting the residual with the remaining $r-k$ rank". Using a closed-form criterion based on a one-shot random probe to select $k^\star$ per layer, SRR consistently outperforms LQER/QERA in 2/3-bit PTQ and QPEFT.

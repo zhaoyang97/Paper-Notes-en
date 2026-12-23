@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 11e56620dc8e1fae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focused Omni-Modal GUI Agents
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.26203](https://arxiv.org/abs/2610.26203)  
 **OpenReview**: [https://openreview.net/forum?id=LaOUMzqRa7](https://openreview.net/forum?id=LaOUMzqRa7)  
 **Area**: LLM Agent  
-**Keywords**: GUI Agents, Omni-Modal Perception, Step-Adaptive Prioritization, Sequential Distraction, Residual Adapter
+**Keywords**: GUI Agents, Omni-Modal Perception, Step-Adaptive Prioritization, Sequential Distraction, Residual Adapter  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/](https://en.papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/)  
 
 ## TL;DR
 To prevent compounding trajectory drift in multi-step omni-modal GUI interaction, this paper introduces FocusGUI, a lightweight zero-initialized residual adapter that dynamically prioritizes multimodal channels at each step without altering frozen backbone weights or pruning inputs, boosting average Type Match by +33.2 points and Exact Match by 3.0x across four omni-modal backbones.

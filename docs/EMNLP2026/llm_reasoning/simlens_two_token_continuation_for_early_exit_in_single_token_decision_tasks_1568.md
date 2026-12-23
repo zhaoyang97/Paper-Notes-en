@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: 2286d396ec62395c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimLens: Two-Token Continuation for Early Exit in Single-Token Decision Tasks
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1568/)  
 **Area**: LLM Reasoning / Early Exit & Intermediate Representation Decoding  
 **Keywords**: Early Exit, Intermediate Layer Readout, Two-Token Continuation, Candidate Scoring, Inference Acceleration  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/](https://en.papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/)  
 
 ## TL;DR
 For single-token decision workloads like multiple-choice QA and boolean verification, SimLens introduces a training-free readout that forwards only the start token and candidate answer token through remaining upper layers to faithfully elicit latent predictions, which combines with a distilled linear entropy monitor in SimExit to deliver up to a 1.40× speedup under fair-compute accounting.

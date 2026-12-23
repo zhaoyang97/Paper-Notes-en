@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c9d0b3f6d20d18e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/cogmoe_signal-qualityguided_multimodal_moe_for_cognitive_load_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/cogmoe_signal-qualityguided_multimodal_moe_for_cognitive_load_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogMoE: Signal-Quality–Guided Multimodal MoE for Cognitive Load Prediction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UtbSWdWv0F](https://openreview.net/forum?id=UtbSWdWv0F)  
 **Code**: https://github.com/shahaamirbader/CogMoE  
 **Area**: Multimodal Time-Series / Physiological Signals / Mixture of Experts / Cognitive Load Prediction  
-**Keywords**: Cognitive Load, Signal Quality, Mixture of Experts, EEG/ECG/EDA/Gaze, Quality-Aware Gating
+**Keywords**: Cognitive Load, Signal Quality, Mixture of Experts, EEG/ECG/EDA/Gaze, Quality-Aware Gating  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/cogmoe_signal-qualityguided_multimodal_moe_for_cognitive_load_prediction/](https://en.papernotes.org/ICLR2026/multimodal_vlm/cogmoe_signal-qualityguided_multimodal_moe_for_cognitive_load_prediction/)  
 
 ## TL;DR
 CogMoE reframes cognitive load prediction from multimodal physiological signals (EEG/ECG/EDA/Gaze) from "modality-based fusion" to "quality-based fusion." It first cleans noise, missing segments, and misalignments using wavelet synchronization and cross-modal recovery. Then, it utilizes three experts specialized in clean, noisy, and recovered signals, respectively, with adaptive routing via a quality-aware gate. Combined with the CORTEX multi-objective loss, it improves performance on CL-Drive and ADABase by up to 13 percentage points over strong baselines.

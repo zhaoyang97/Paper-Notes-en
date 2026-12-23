@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c6b354381af66412
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Float8@2bits: Entropy Coding Enables Data-Free Model Compression
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: c6b354381af66412
 **Code**: https://github.com/merantix-momentum/entquant  
 **Area**: Model Compression  
 **Keywords**: Post-Training Quantization, Entropy Coding, ANS, Data-free Compression, Extreme Low-bit  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/](https://en.papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/)  
 
 ## TL;DR
 EntQuant preserves weights with Float8/Int8 precision but adds an additional $\ell_1$ regularization during the quantization phase to "align" weights toward a low-entropy distribution. These are then losslessly compressed to approximately 2 bits using parallelized ANS entropy coding on the GPU. This achieves over 8× compression for 70B LLMs in under 10 minutes without requiring calibration data or recovery training, while inference is only 1.5–2× slower.

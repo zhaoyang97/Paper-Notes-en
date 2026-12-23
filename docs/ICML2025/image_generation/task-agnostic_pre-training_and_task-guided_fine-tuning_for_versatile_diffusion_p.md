@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5dbf49cac65c8b79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Agnostic Pre-training and Task-Guided Fine-tuning for Versatile Diffusion Planner
 
 **Conference**: ICML2025  
 **arXiv**: [2409.19949](https://arxiv.org/abs/2409.19949)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Reinforcement Learning / Multi-Task Planning  
-**Keywords**: Diffusion Models, Multi-Task RL, Pre-training and Fine-tuning, Sub-optimal Data, Policy Gradient, Behavior Cloning Regularization
+**Keywords**: Diffusion Models, Multi-Task RL, Pre-training and Fine-tuning, Sub-optimal Data, Policy Gradient, Behavior Cloning Regularization  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/](https://en.papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/)  
 
 ## TL;DR
 Proposes the SODP framework: first pre-trains a diffusion planner with a large dataset of sub-optimal multi-task trajectories without reward labels, then quickly adapts to downstream tasks using policy-gradient-based RL fine-tuning, and introduces BC regularization to prevent performance collapse, achieving a 60.56% success rate (SOTA) on Meta-World 50 tasks.

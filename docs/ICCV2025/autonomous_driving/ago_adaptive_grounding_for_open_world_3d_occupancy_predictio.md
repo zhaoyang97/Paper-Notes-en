@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dfba7f6bf7a4570
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGO: Adaptive Grounding for Open World 3D Occupancy Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.10117](https://arxiv.org/abs/2504.10117)  
 **Code**: [https://github.com/EdwardLeeLPZ/AGO](https://github.com/EdwardLeeLPZ/AGO)  
 **Area**: Autonomous Driving / 3D Occupancy Prediction / Open World
-**Keywords**: 3D occupancy prediction, open world, VLM knowledge distillation, self-supervised, adaptive alignment
+**Keywords**: 3D occupancy prediction, open world, VLM knowledge distillation, self-supervised, adaptive alignment  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/](https://en.papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/)  
 
 ## TL;DR
 This paper proposes the AGO framework, which handles known categories via noise-augmented grounding training and unknown categories via a modality adapter for adaptive alignment. An information entropy-based open-world recognizer dynamically selects the optimal features at inference time. AGO surpasses VEON by 4.09 mIoU on the Occ3D-nuScenes self-supervised benchmark while exhibiting open-world zero-shot/few-shot transfer capability.

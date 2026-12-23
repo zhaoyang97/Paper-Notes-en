@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a030fbc85da511c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/one-stage_prompt-based_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/one-stage_prompt-based_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-stage Prompt-based Continual Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.16189](https://arxiv.org/abs/2402.16189)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Prompt-based Continual Learning, Vision Transformer, Computational Efficiency, Query-Pool Regularization, Class-Incremental Learning
+**Keywords**: Prompt-based Continual Learning, Vision Transformer, Computational Efficiency, Query-Pool Regularization, Class-Incremental Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/one-stage_prompt-based_continual_learning/](https://en.papernotes.org/ECCV2024/llm_safety/one-stage_prompt-based_continual_learning/)  
 
 ## TL;DR
 

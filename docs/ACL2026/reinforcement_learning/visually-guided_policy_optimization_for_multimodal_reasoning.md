@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bce034b1229f22e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/visually-guided_policy_optimization_for_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/visually-guided_policy_optimization_for_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visually-Guided Policy Optimization for Multimodal Reasoning
 
 **Conference**: ACL2026  
 **arXiv**: [2604.09349](https://arxiv.org/abs/2604.09349)  
 **Code**: https://github.com/wzb-bupt/VGPO  
 **Area**: Reinforcement Learning  
-**Keywords**: Multimodal Reasoning, Reinforcement Learning, GRPO, Visual Attention, Visual Forgetting
+**Keywords**: Multimodal Reasoning, Reinforcement Learning, GRPO, Visual Attention, Visual Forgetting  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/visually-guided_policy_optimization_for_multimodal_reasoning/](https://en.papernotes.org/ACL2026/reinforcement_learning/visually-guided_policy_optimization_for_multimodal_reasoning/)  
 
 ## TL;DR
 VGPO utilizes hidden-state similarity to locate vision-related tokens during RLVR training. By applying late-stage visual compensation and dual-grained advantage re-weighting (intra- and inter-trajectory), it strengthens visual focus. Qwen2.5-VL-7B equipped with VGPO outperforms GRPO/DAPO and existing vision-enhanced RL methods in mathematical multimodal reasoning and vision-dependent tasks.

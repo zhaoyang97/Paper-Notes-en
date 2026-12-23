@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8186f66c8e5b0dcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/tabrag_improving_tabular_document_question_answering_for_retrieval_augmented_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/tabrag_improving_tabular_document_question_answering_for_retrieval_augmented_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # TabRAG: Improving Tabular Document Question Answering for Retrieval Augmented Generation via Structured Representations
 
 **Conference**: NeurIPS 2025 (AI4Tab Workshop)  
 **arXiv**: [2511.06582](https://arxiv.org/abs/2511.06582)  
 **Code**: [Available](https://github.com/jacobyhsi/TabRAG)  
 **Area**: Image Segmentation  
-**Keywords**: Table QA, RAG, Structured Representation, Vision-Language Models, Document Parsing
+**Keywords**: Table QA, RAG, Structured Representation, Vision-Language Models, Document Parsing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/tabrag_improving_tabular_document_question_answering_for_retrieval_augmented_gen/](https://en.papernotes.org/NeurIPS2025/segmentation/tabrag_improving_tabular_document_question_answering_for_retrieval_augmented_gen/)  
 
 ## TL;DR
 

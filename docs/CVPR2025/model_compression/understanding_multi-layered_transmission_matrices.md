@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 998247c54a088c66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/understanding_multi-layered_transmission_matrices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/understanding_multi-layered_transmission_matrices/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Multi-layered Transmission Matrices
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.23864](https://arxiv.org/abs/2410.23864)  
 **Code**: None  
 **Area**: Computational Optics / Wavefront Shaping  
-**Keywords**: Transmission matrix, multi-layer correction, wavefront shaping, scattering imaging, missing cone
+**Keywords**: Transmission matrix, multi-layer correction, wavefront shaping, scattering imaging, missing cone  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/understanding_multi-layered_transmission_matrices/](https://en.papernotes.org/CVPR2025/model_compression/understanding_multi-layered_transmission_matrices/)  
 
 ## TL;DR
 This work analyzes the theoretical foundation of multi-layered transmission matrix approximation from a frequency domain perspective. It reveals that the "missing cone" problem in microscopy unexpectedly becomes an advantage in wavefront shaping scenarios, proving that a small number of SLM layers can achieve effective scattering correction within a limited field of view.

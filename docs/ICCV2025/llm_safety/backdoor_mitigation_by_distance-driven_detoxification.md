@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef221e1ebced2364
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/backdoor_mitigation_by_distance-driven_detoxification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/backdoor_mitigation_by_distance-driven_detoxification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Backdoor Mitigation by Distance-Driven Detoxification
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.09585](https://arxiv.org/abs/2411.09585)  
 **Code**: None (evaluated on the BackdoorBench platform)  
 **Area**: Safety  
-**Keywords**: backdoor defense, fine-tuning, distance-driven, constrained optimization, model purification
+**Keywords**: backdoor defense, fine-tuning, distance-driven, constrained optimization, model purification  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/backdoor_mitigation_by_distance-driven_detoxification/](https://en.papernotes.org/ICCV2025/llm_safety/backdoor_mitigation_by_distance-driven_detoxification/)  
 
 ## TL;DR
 

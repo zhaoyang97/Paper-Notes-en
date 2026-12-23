@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 799afe0b484b3543
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/sparse_spectral_training_and_inference_on_euclidean_and_hyperbolic_neural_networ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/sparse_spectral_training_and_inference_on_euclidean_and_hyperbolic_neural_networ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Spectral Training and Inference on Euclidean and Hyperbolic Neural Networks
 
 **Conference**: ICML2025  
 **arXiv**: [2405.15481](https://arxiv.org/abs/2405.15481)  
 **Code**: [GitHub](https://github.com/biomedical-cybernetics/sparse-spectral-training)  
 **Area**: Sparse Training / Parameter-Efficient Pre-training  
-**Keywords**: Sparse Spectral Training, SVD, Low-Rank Adaptation, Pre-training, Hyperbolic Neural Networks
+**Keywords**: Sparse Spectral Training, SVD, Low-Rank Adaptation, Pre-training, Hyperbolic Neural Networks  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/sparse_spectral_training_and_inference_on_euclidean_and_hyperbolic_neural_networ/](https://en.papernotes.org/ICML2025/model_compression/sparse_spectral_training_and_inference_on_euclidean_and_hyperbolic_neural_networ/)  
 
 ## TL;DR
 

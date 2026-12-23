@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b203c5b9ce1bfc78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Principled Flexible Scaling for Self-Gated Neural Activation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XGODWn7HeJ](https://openreview.net/forum?id=XGODWn7HeJ)  
 **Code**: https://github.com/SudongCAI/FleS  
 **Area**: Optimization / Activation Functions  
-**Keywords**: Self-gated activation, non-local tension, convergence limitation, flexible scaling, decision-making perspective
+**Keywords**: Self-gated activation, non-local tension, convergence limitation, flexible scaling, decision-making perspective  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/](https://en.papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/)  
 
 ## TL;DR
 From a decision-making (multi-criteria scoring) perspective, this paper reveals the root cause of why self-gated activation functions underperform in layers already modeling fine-grained context (e.g., Transformers): gating function saturation leads to "trivially discriminative gating weights" for important features. The authors propose FleS, which uses sign-sensitive channel statistics via a small MLP to generate adaptive "vertical + horizontal" scaling coefficients. These coefficients dynamically adjust the upper bound and steepness of the gating curve. FleS consistently outperforms SOTA activation functions on Swin/PoolFormer/ResNet (e.g., 71.4% vs. 68.7% for GELU on Swin-Min).

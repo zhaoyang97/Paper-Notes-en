@@ -11,6 +11,10 @@ tags:
   - KV Cache
 content_hash: 499e47e616341498
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 499e47e616341498
 **Code**: [https://github.com/ShuaiLyu0110/PLD-Prune](https://github.com/ShuaiLyu0110/PLD-Prune)  
 **Area**: Multimodal Efficiency  
 **Keywords**: visual token pruning, training-free inference, pseudo-label, logit decomposition, KV cache  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/](https://en.papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/)  
 
 ## TL;DR
 

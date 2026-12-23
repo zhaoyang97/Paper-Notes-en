@@ -14,12 +14,16 @@ date: 2026-10-26
 content_hash: cfa9ab4664be7497
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # LOTION: Smoothing the Optimization Landscape for Quantized Training
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.08757](https://arxiv.org/abs/2510.08757)  
 **Area**: Model Compression  
-**Keywords**: Neural Network Quantization, Quantization-Aware Training, Randomized Rounding, Loss Smoothing, Curvature Regularization
+**Keywords**: Neural Network Quantization, Quantization-Aware Training, Randomized Rounding, Loss Smoothing, Curvature Regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/](https://en.papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/)  
 
 ## TL;DR
 Addressing vanishing gradients and straight-through estimator (STE) instability caused by piecewise-constant quantizers in low-bit training, LOTION directly smooths the quantized loss surface using the expectation under unbiased randomized-rounding noise, preserving original global minima and yielding an equivalent diagonal Gauss-Newton curvature regularizer that significantly outperforms conventional QAT on 150M/300M language models in INT4 and FP4 precision.

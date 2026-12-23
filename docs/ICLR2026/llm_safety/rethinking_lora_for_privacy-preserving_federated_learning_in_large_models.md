@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 88d787da1be4564e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 88d787da1be4564e
 **Code**: https://github.com/junkangLiu0/LA-LORA  
 **Area**: Safety  
 **Keywords**: Differentially Private Federated Learning, LoRA, Gradient Decoupling, Noise Amplification, Flat Minima  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/)  
 
 ## TL;DR
 Aiming at the performance collapse of directly applying LoRA in Differentially Private Federated Learning (DPFL), this paper identifies three root causes—gradient coupling, noise multiplicative amplification, and entrapment in sharp minima after aggregation. It proposes LA-LoRA, which alternately updates two low-rank matrices within each local round and smooths noisy gradients using a fixed Gaussian low-pass filter. It achieves SOTA on Swin Transformer and RoBERTa (outperforming the best baseline RoLoRA by 16.83% on Swin-B / Tiny-ImageNet / $\epsilon=1$).

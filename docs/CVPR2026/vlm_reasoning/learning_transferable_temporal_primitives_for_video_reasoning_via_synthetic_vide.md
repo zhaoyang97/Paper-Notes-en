@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23eb941f2dbc511c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Transferable Temporal Primitives for Video Reasoning via Synthetic Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Learning_Transferable_Temporal_Primitives_for_Video_Reasoning_via_Synthetic_Videos_CVPR_2026_paper.html)  
 **Code**: https://github.com/jiangsongtao/Synthetic-Video  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Temporal Reasoning, Synthetic Video, Temporal Primitives, Data-efficient, GRPO
+**Keywords**: Temporal Reasoning, Synthetic Video, Temporal Primitives, Data-efficient, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide/](https://en.papernotes.org/CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide/)  
 
 ## TL;DR
 This paper proposes SynRL: a method to teach VLMs "temporal primitives" (direction, speed, state tracking, etc.) using synthetic videos (geometric movements/state changes) generated entirely via code. The core finding is that basic temporal skills learned from abstract synthetic videos can be **directly transferred** to real-world videos. Using only ~7.7K synthetic CoT samples, the model achieves comprehensive improvements across 15 benchmarks, even outperforming Video-R1 which uses 165K real samples (approximately 21× data efficiency).

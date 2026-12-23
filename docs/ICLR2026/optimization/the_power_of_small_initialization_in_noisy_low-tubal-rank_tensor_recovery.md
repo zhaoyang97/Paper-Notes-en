@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c44827b8e26d543e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Power of Small Initialization in Noisy Low-Tubal-Rank Tensor Recovery
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6lobo2PXdl](https://openreview.net/forum?id=6lobo2PXdl)  
 **Code**: To be confirmed  
 **Area**: Optimization Theory / Low-Rank Tensor Recovery / Implicit Regularization  
-**Keywords**: Low tubal-rank tensor recovery, factorized gradient descent, small initialization, over-parameterization, minimax optimal, early stopping
+**Keywords**: Low tubal-rank tensor recovery, factorized gradient descent, small initialization, over-parameterization, minimax optimal, early stopping  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/](https://en.papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/)  
 
 ## TL;DR
 In noisy low-rank tensor recovery with an over-estimated tubal-rank, this paper proves that setting the initialization scale of Factorized Gradient Descent (FGD) close to zero (small initialization) allows the final recovery error to depend only on the true tubal-rank $r$ rather than the over-estimated rank $R$. This approaches the information-theoretic minimax lower bound and can be achieved without any prior knowledge by using early stopping on a validation set.

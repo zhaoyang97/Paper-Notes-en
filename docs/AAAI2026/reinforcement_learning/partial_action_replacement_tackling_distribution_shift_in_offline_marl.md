@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d1415a0fcf2dc91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/partial_action_replacement_tackling_distribution_shift_in_offline_marl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/partial_action_replacement_tackling_distribution_shift_in_offline_marl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partial Action Replacement: Tackling Distribution Shift in Offline MARL
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07629](https://arxiv.org/abs/2511.07629)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Offline Multi-Agent Reinforcement Learning, Distribution Shift, Partial Action Replacement, Conservative Q-Learning, Uncertainty Estimation
+**Keywords**: Offline Multi-Agent Reinforcement Learning, Distribution Shift, Partial Action Replacement, Conservative Q-Learning, Uncertainty Estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/partial_action_replacement_tackling_distribution_shift_in_offline_marl/](https://en.papernotes.org/AAAI2026/reinforcement_learning/partial_action_replacement_tackling_distribution_shift_in_offline_marl/)  
 
 ## TL;DR
 

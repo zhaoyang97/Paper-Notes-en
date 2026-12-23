@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2eba0b4f64dff9c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindForge: Empowering Embodied Agents with Theory of Mind for Lifelong Cultural Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.12977](https://arxiv.org/abs/2411.12977)  
 **Code**: [https://github.com/tapri-lab/mindforge](https://github.com/tapri-lab/mindforge)  
 **Area**: LLM Agent / Embodied Intelligence
-**Keywords**: Theory of Mind, Cultural Learning, Multi-Agent Collaboration, Minecraft, Knowledge Distillation
+**Keywords**: Theory of Mind, Cultural Learning, Multi-Agent Collaboration, Minecraft, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/](https://en.papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/)  
 
 ## TL;DR
 MindForge introduces explicit Theory of Mind (ToM) representations, natural language communication, and a multi-component memory system into LLM-driven embodied agents, enabling open-source LLM agents to substantially improve task completion rates through collaborative dialogue with expert agents (without gradient updates), achieving 3× more tech-tree milestones and 2.3× more unique items than Voyager in Minecraft.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae2415bfee16b0ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Compensator: Altering Inference Cost of Vision Transformer without Re-Tuning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.06798](https://arxiv.org/abs/2408.06798)  
 **Code**: [Yes](https://github.com/JieShibo/ToCom)  
 **Area**: Model Compression  
-**Keywords**: Token Compression, Vision Transformer, Model Arithmetic, Knowledge Distillation, Inference Efficiency
+**Keywords**: Token Compression, Vision Transformer, Model Arithmetic, Knowledge Distillation, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/](https://en.papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/)  
 
 ## TL;DR
 

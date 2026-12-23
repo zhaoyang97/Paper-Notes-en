@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49d88bd587a70689
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/learning_to_edit_knowledge_via_instruction-based_chain-of-thought_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/learning_to_edit_knowledge_via_instruction-based_chain-of-thought_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Edit Knowledge via Instruction-based Chain-of-Thought Prompting
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05540](https://arxiv.org/abs/2604.05540)  
 **Code**: [https://github.com/FredJDean/CoT2Edit](https://github.com/FredJDean/CoT2Edit)  
 **Area**: LLM Reasoning / Knowledge Editing  
-**Keywords**: Knowledge Editing, Chain-of-Thought, GRPO, RAG, Multi-hop Reasoning
+**Keywords**: Knowledge Editing, Chain-of-Thought, GRPO, RAG, Multi-hop Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/learning_to_edit_knowledge_via_instruction-based_chain-of-thought_prompting/](https://en.papernotes.org/ACL2026/llm_reasoning/learning_to_edit_knowledge_via_instruction-based_chain-of-thought_prompting/)  
 
 ## TL;DR
 

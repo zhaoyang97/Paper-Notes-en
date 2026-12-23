@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: d910f0186796a3d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group of Skills: Group-Structured Skill Retrieval for Agent Skill Libraries
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06978](https://arxiv.org/abs/2605.06978)  
 **Code**: [https://anonymous.4open.science/r/Group-of-Skills-E861](https://anonymous.4open.science/r/Group-of-Skills-E861)  
 **Area**: LLM Agent  
-**Keywords**: Agent skill libraries, Skill retrieval, Group-structured retrieval, Execution contract, Coverage debt
+**Keywords**: Agent skill libraries, Skill retrieval, Group-structured retrieval, Execution contract, Coverage debt  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/](https://en.papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/)  
 
 ## TL;DR
 GoSkills is an inference-time group-structured skill retrieval method that replaces flat atomic skill lists or implicit dependency bundles with role-labeled execution contracts, achieving substantial gains in task success and execution efficiency under strict context budgets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffd0474b5d8371a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Easy, the Hard, and the Learnable: Confidence and Difficulty-Adaptive Policy Optimization for LLM Reasoning
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07950](https://arxiv.org/abs/2606.07950)  
 **Code**: https://github.com/tmlr-group/CoDaPO  
 **Area**: LLM Reasoning  
-**Keywords**: GRPO, Verifiable Reward RL, Compute Allocation, Difficulty Adaptation, Confidence
+**Keywords**: GRPO, Verifiable Reward RL, Compute Allocation, Difficulty Adaptation, Confidence  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/](https://en.papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/)  
 
 ## TL;DR
 This paper decomposes the training dynamics of GRPO and discovers that treating easy, hard, and learnable problems uniformly leads to compute mismatch. It proposes CoDaPO, which calculates a bounded value based on "confidence × difficulty" for each question. this value is used both to weight gradient updates and to resample high-value questions, concentrating updates on the "learnable zone" within a fixed compute budget. CoDaPO consistently outperforms methods like GRPO across 12 reasoning benchmarks.

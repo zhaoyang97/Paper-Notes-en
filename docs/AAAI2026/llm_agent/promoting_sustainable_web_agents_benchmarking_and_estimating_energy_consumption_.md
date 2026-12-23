@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42188196a8350e7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/promoting_sustainable_web_agents_benchmarking_and_estimating_energy_consumption_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/promoting_sustainable_web_agents_benchmarking_and_estimating_energy_consumption_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Promoting Sustainable Web Agents: Benchmarking and Estimating Energy Consumption Through Empirical and Theoretical Analysis
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.04481](https://arxiv.org/abs/2511.04481)  
 **Code**: [GitHub](https://github.com/DFKIEI/WebAgentEnergy)  
 **Area**: LLM Agent / Sustainable AI
-**Keywords**: Web Agent, Energy Consumption Benchmarking, Carbon Emission Estimation, Green AI, Sustainable Deployment
+**Keywords**: Web Agent, Energy Consumption Benchmarking, Carbon Emission Estimation, Green AI, Sustainable Deployment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/promoting_sustainable_web_agents_benchmarking_and_estimating_energy_consumption_/](https://en.papernotes.org/AAAI2026/llm_agent/promoting_sustainable_web_agents_benchmarking_and_estimating_energy_consumption_/)  
 
 ## TL;DR
 

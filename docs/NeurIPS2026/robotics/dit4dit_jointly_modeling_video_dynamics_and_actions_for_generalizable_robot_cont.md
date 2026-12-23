@@ -13,6 +13,9 @@ tags:
   - "embodied AI"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=KG3sjtKCP6](https://openreview.net/forum?id=KG3sjtKCP6)  
 **Code**: [https://dit4dit.github.io/](https://dit4dit.github.io/)  
 **Area**: Robotics  
-**Keywords**: robot control, video diffusion models, flow matching, inverse dynamics, embodied AI
+**Keywords**: robot control, video diffusion models, flow matching, inverse dynamics, embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/](https://en.papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/)  
 
 ## TL;DR
 DiT4DiT introduces an end-to-end dual Diffusion Transformer architecture that jointly optimizes video dynamics and continuous action prediction via an asymmetric tri-timestep dual flow-matching objective, achieving state-of-the-art success rates on LIBERO (98.6%) and RoboCasa-GR1 (50.8%) while delivering a 10x sample efficiency boost.

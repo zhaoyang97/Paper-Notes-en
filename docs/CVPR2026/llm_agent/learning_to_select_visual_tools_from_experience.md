@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9917986d5c7919b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Select Visual Tools from Experience
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Learning_to_Select_Visual_Tools_from_Experience_CVPR_2026_paper.html)  
 **Code**: https://oodbag.github.io/vista_web/ (Project Page)  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: Tool Selection, Reinforcement Learning, Verifiable Reward, Visual Reasoning, GRPO
+**Keywords**: Tool Selection, Reinforcement Learning, Verifiable Reward, Visual Reasoning, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/](https://en.papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/)  
 
 ## TL;DR
 This paper proposes VisTA (VisualToolAgent), which trains an agent using reinforcement learning to autonomously select the most useful combinations from 23 heterogeneous visual tools based solely on "correctness" feedback. These tools are provided to a **frozen** VLM reasoner. VisTA significantly outperforms training-free and fine-tuned baselines on ChartQA, Geometry3K, MathVerse, and BlindTest. Furthermore, the learned selection strategy can be directly transferred to stronger reasoners (e.g., GPT-4o) without retraining.

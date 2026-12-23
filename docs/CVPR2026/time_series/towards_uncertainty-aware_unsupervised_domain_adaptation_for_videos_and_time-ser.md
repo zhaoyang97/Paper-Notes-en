@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc497c0541dae9d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/towards_uncertainty-aware_unsupervised_domain_adaptation_for_videos_and_time-ser/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/towards_uncertainty-aware_unsupervised_domain_adaptation_for_videos_and_time-ser/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Uncertainty-aware Unsupervised Domain Adaptation for Videos and Time-Series with Causal Optimal Transport
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mishra_Towards_Uncertainty-aware_Unsupervised_Domain_Adaptation_for_Videos_and_Time-Series_with_CVPR_2026_paper.html)  
 **Code**: TBD (Paper mentions CausalOT/README.md, no public repository provided)  
 **Area**: Time-Series / Video Unsupervised Domain Adaptation  
-**Keywords**: Unsupervised Domain Adaptation, Optimal Transport, Granger Causality, Pseudo-labeling, Uncertainty Calibration
+**Keywords**: Unsupervised Domain Adaptation, Optimal Transport, Granger Causality, Pseudo-labeling, Uncertainty Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/towards_uncertainty-aware_unsupervised_domain_adaptation_for_videos_and_time-ser/](https://en.papernotes.org/CVPR2026/time_series/towards_uncertainty-aware_unsupervised_domain_adaptation_for_videos_and_time-ser/)  
 
 ## TL;DR
 This paper proposes Causal-OT, which embeds inter-channel Granger causality graphs into the Optimal Transport (OT) cost matrix for cross-domain alignment. It simultaneously employs entropy-based uncertainty filtering for pseudo-labels to ensure that time-series and video domain adaptation preserves temporal-causal structures without being biased by overconfident pseudo-labels. It achieves an average accuracy improvement of 4.5% across 6 time-series benchmarks and 2.5% across 4 video benchmarks.

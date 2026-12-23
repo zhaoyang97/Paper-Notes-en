@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebcf3372b4462962
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/towards_open-world_generation_of_stereo_images_and_unsupervised_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/towards_open-world_generation_of_stereo_images_and_unsupervised_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Open-World Generation of Stereo Images and Unsupervised Matching
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12720](https://arxiv.org/abs/2503.12720)  
 **Code**: [Project Page](https://qjizhi.github.io/genstereo)  
 **Area**: Autonomous Driving
-**Keywords**: Stereo image generation, diffusion models, unsupervised stereo matching, disparity-aware, adaptive fusion
+**Keywords**: Stereo image generation, diffusion models, unsupervised stereo matching, disparity-aware, adaptive fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/towards_open-world_generation_of_stereo_images_and_unsupervised_matching/](https://en.papernotes.org/ICCV2025/autonomous_driving/towards_open-world_generation_of_stereo_images_and_unsupervised_matching/)  
 
 ## TL;DR
 

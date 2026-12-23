@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e8312a7b1645d35a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # FullPart: Generating Each 3D Part at Full Resolution
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: e8312a7b1645d35a
 **Paper**: [Project Page](https://fullpart3d.github.io)  
 **Code**: https://github.com/ (see https://fullpart3d.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Part-based 3D Generation, Voxel Representation, Layout Generation, Diffusion Models, 3D Datasets
+**Keywords**: Part-based 3D Generation, Voxel Representation, Layout Generation, Diffusion Models, 3D Datasets  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/](https://en.papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/)  
 
 ## TL;DR
 FullPart integrates two paradigms: generating bounding box layouts using implicit vecset diffusion, followed by generating details for each part within its own independent, full-resolution voxel grid. It employs center-corner encoding to resolve scale mismatches during assembly and introduces PartVerse-XL—the largest manually annotated 3D part dataset to date (40K objects / 320K parts)—achieving SOTA performance in part-based 3D generation.

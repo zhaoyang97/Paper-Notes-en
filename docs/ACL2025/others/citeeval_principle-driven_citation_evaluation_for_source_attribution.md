@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 905478bce129428e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/citeeval_principle-driven_citation_evaluation_for_source_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/citeeval_principle-driven_citation_evaluation_for_source_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # CiteEval: Principle-Driven Citation Evaluation for Source Attribution
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01829](https://arxiv.org/abs/2506.01829)  
 **Code**: [https://github.com/amazon-science/CiteEval](https://github.com/amazon-science/CiteEval)  
 **Area**: Others  
-**Keywords**: Citation evaluation, RAG, source attribution, NLI, automatic evaluation metrics
+**Keywords**: Citation evaluation, RAG, source attribution, NLI, automatic evaluation metrics  
+**Web**: [https://en.papernotes.org/ACL2025/others/citeeval_principle-driven_citation_evaluation_for_source_attribution/](https://en.papernotes.org/ACL2025/others/citeeval_principle-driven_citation_evaluation_for_source_attribution/)  
 
 ## TL;DR
 This paper proposes CiteEval, a principle-driven framework for citation evaluation. By considering the entire retrieval context, multiple contexts beyond retrieval, and fine-grained evaluation criteria, the authors construct the CiteBench benchmark and the CiteEval-Auto automatic metric, which significantly outperform existing NLI-based methods in citation quality evaluation.

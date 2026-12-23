@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99d12981847311e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/adm-v2_pursuing_full-horizon_roll-out_in_dynamics_models_for_offline_policy_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/adm-v2_pursuing_full-horizon_roll-out_in_dynamics_models_for_offline_policy_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADM-v2: Pursuing Full-Horizon Roll-out in Dynamics Models for Offline Policy Learning and Evaluation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ICbXEwqpga](https://openreview.net/forum?id=ICbXEwqpga)  
 **Code**: https://github.com/LAMDA-RL/adm2  
 **Area**: reinforcement learning  
-**Keywords**: Offline Reinforcement Learning, Model-based RL, Dynamics Models, Full-horizon roll-out, Uncertainty Estimation
+**Keywords**: Offline Reinforcement Learning, Model-based RL, Dynamics Models, Full-horizon roll-out, Uncertainty Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/adm-v2_pursuing_full-horizon_roll-out_in_dynamics_models_for_offline_policy_lear/](https://en.papernotes.org/ICLR2026/reinforcement_learning/adm-v2_pursuing_full-horizon_roll-out_in_dynamics_models_for_offline_policy_lear/)  
 
 ## TL;DR
 ADM-v2 structurally decouples the starting state of the "Any-step Dynamics Model" from the GRU loop. Combined with the parallel any-step roll-out algorithm PARoll, it enables dynamics models to reliably execute full-horizon roll-outs, achieving SOTA results in both offline policy evaluation (OPE) and offline policy optimization on D4RL and NeoRL.

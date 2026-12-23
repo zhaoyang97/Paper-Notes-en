@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 584eb8b93918832c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/enc-bench_a_benchmark_for_evaluating_multimodal_large_language_models_in_electro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/enc-bench_a_benchmark_for_evaluating_multimodal_large_language_models_in_electro/) for clean math rendering, diagrams, and cross-venue search.
+
 # ENC-Bench: A Benchmark for Evaluating MLLMs in Electronic Navigational Chart Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22763](https://arxiv.org/abs/2603.22763)  
 **Code**: None  
 **Area**: Multimodal / VLM Benchmark  
-**Keywords**: Chart understanding, Multimodal benchmark, Spatial reasoning, Safety-critical AI, Symbol grounding
+**Keywords**: Chart understanding, Multimodal benchmark, Spatial reasoning, Safety-critical AI, Symbol grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/enc-bench_a_benchmark_for_evaluating_multimodal_large_language_models_in_electro/](https://en.papernotes.org/CVPR2026/multimodal_vlm/enc-bench_a_benchmark_for_evaluating_multimodal_large_language_models_in_electro/)  
 
 ## TL;DR
 

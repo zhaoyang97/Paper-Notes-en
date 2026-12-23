@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a9c53c3a61d8829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/domain-adaptive_video_deblurring_via_test-time_blurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/domain-adaptive_video_deblurring_via_test-time_blurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain-Adaptive Video Deblurring via Test-Time Blurring
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.09059](https://arxiv.org/abs/2407.09059)  
 **Code**: [Yes (GitHub)](https://github.com/Jin-Ting-He/DADeblur)  
 **Area**: Image Restoration / Video Deblurring  
-**Keywords**: Video Deblurring, Domain Adaptation, Test-Time Fine-Tuning, Diffusion Model, Blur-Conditional Generation
+**Keywords**: Video Deblurring, Domain Adaptation, Test-Time Fine-Tuning, Diffusion Model, Blur-Conditional Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/domain-adaptive_video_deblurring_via_test-time_blurring/](https://en.papernotes.org/ECCV2024/image_restoration/domain-adaptive_video_deblurring_via_test-time_blurring/)  
 
 ## TL;DR
 

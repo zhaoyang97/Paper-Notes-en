@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4b258066b3f87367
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/tabswift_an_efficient_tabular_foundation_model_with_row-wise_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/tabswift_an_efficient_tabular_foundation_model_with_row-wise_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # TabSwift: An Efficient Tabular Foundation Model with Row-Wise Attention
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.07345](https://arxiv.org/abs/2606.07345)  
 **Code**: https://github.com/LAMDA-Tabular/TabSwift  
 **Area**: Tabular Foundation Models / Efficient Inference / In-Context Learning  
-**Keywords**: Tabular Foundation Model, Row-wise Attention, Gated Attention, Register Token, Adaptive Early Exit
+**Keywords**: Tabular Foundation Model, Row-wise Attention, Gated Attention, Register Token, Adaptive Early Exit  
+**Web**: [https://en.papernotes.org/ICML2026/others/tabswift_an_efficient_tabular_foundation_model_with_row-wise_attention/](https://en.papernotes.org/ICML2026/others/tabswift_an_efficient_tabular_foundation_model_with_row-wise_attention/)  
 
 ## TL;DR
 The authors demonstrate that the minimalist backbone of TabPFN, which employs "row-wise attention only," is not outdated. By incorporating gated attention to stabilize training, a small set of learnable register tokens to aggregate global information, and a per-sample adaptive early exit head, the model achieves accuracy comparable to heavier column-aware models like TabPFN v2 and TabICL while significantly accelerating inference.

@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 7f99fe6f22e59f4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/taxomfm_a_taxonomy-aware_foundation_model_for_the_human_gut_microbiome/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/taxomfm_a_taxonomy-aware_foundation_model_for_the_human_gut_microbiome/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaxoMFM: A Taxonomy-Aware Foundation Model for the Human Gut Microbiome
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.39316](https://arxiv.org/abs/2610.39316)  
 **OpenReview**: [https://openreview.net/forum?id=Azyz6klPCa](https://openreview.net/forum?id=Azyz6klPCa)  
 **Area**: Computational Biology  
-**Keywords**: Gut Microbiome Foundation Model, Taxonomic Hierarchy, Compositional Data, Self-Supervised Pretraining, Cross-Cohort Transfer
+**Keywords**: Gut Microbiome Foundation Model, Taxonomic Hierarchy, Compositional Data, Self-Supervised Pretraining, Cross-Cohort Transfer  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/taxomfm_a_taxonomy-aware_foundation_model_for_the_human_gut_microbiome/](https://en.papernotes.org/ICLR2027/computational_biology/taxomfm_a_taxonomy-aware_foundation_model_for_the_human_gut_microbiome/)  
 
 ## TL;DR
 TaxoMFM incorporates the species-to-order taxonomic hierarchy into both a relation-biased encoder and a top-down hierarchical compositional decoder, outperforming existing microbiome foundation models across the newly curated 100,806-profile TaxoGut-HPP benchmark and achieving zero-shot cross-cohort AUROCs of 0.838 (CRC), 0.736 (T2D), and 0.722 (IBD).

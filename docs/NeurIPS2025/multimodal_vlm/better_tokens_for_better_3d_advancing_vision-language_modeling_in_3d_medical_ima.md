@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8d157aa99ee2f6af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/better_tokens_for_better_3d_advancing_vision-language_modeling_in_3d_medical_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/better_tokens_for_better_3d_advancing_vision-language_modeling_in_3d_medical_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Better Tokens for Better 3D: Advancing Vision-Language Modeling in 3D Medical Imaging
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20639](https://arxiv.org/abs/2510.20639)  
 **Code**: [ibrahimethemhamamci/BTB3D](https://github.com/ibrahimethemhamamci/BTB3D)  
 **Area**: Multimodal VLM
-**Keywords**: 3D medical VLM, CT tokenization, causal convolution, wavelet transform, report generation, text-to-CT synthesis
+**Keywords**: 3D medical VLM, CT tokenization, causal convolution, wavelet transform, report generation, text-to-CT synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/better_tokens_for_better_3d_advancing_vision-language_modeling_in_3d_medical_ima/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/better_tokens_for_better_3d_advancing_vision-language_modeling_in_3d_medical_ima/)  
 
 ## TL;DR
 

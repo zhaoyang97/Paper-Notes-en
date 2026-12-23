@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df7925bed16a2425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Information Self-Locking in Reinforcement Learning for Active Reasoning of LLM Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.12109](https://arxiv.org/abs/2603.12109)  
 **Code**: https://github.com/unimpor/T3 (Available)  
 **Area**: LLM Reasoning / Agent / Reinforcement Learning  
-**Keywords**: Active Reasoning, Agentic RL, Credit Assignment, Self-Locking Failure, Advantage Reweighting
+**Keywords**: Active Reasoning, Agentic RL, Credit Assignment, Self-Locking Failure, Advantage Reweighting  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/](https://en.papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/)  
 
 ## TL;DR
 Addressing the failure mode where "Action Selection (AS)" and "Belief Tracking (BT)" hinder each other in multi-turn active reasoning for LLM agents—causing outcome-only RL to fall into Low Information Self-Locking (SeL)—this paper provides a coupled gradient analysis and formal definition of the "self-locking region" from a POMDP perspective. It proposes AReW: using directional critiques (obtainable from environments or readout layers) to perform additive reweighting on stepwise advantages, yielding up to a 60-point performance gain across 9 active reasoning tasks.

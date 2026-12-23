@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6627c5ab45738c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/parrot_multilingual_visual_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/parrot_multilingual_visual_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parrot: Multilingual Visual Instruction Tuning
 
 **Conference**: ICML2025  
 **arXiv**: [2406.02539](https://arxiv.org/abs/2406.02539)  
 **Code**: [AIDC-AI/Parrot](https://github.com/AIDC-AI/Parrot)  
 **Area**: Multimodal VLM  
-**Keywords**: Multilingual, Multimodal Large Language Models, Mixture-of-Experts, Visual Instruction Tuning, Language Alignment
+**Keywords**: Multilingual, Multimodal Large Language Models, Mixture-of-Experts, Visual Instruction Tuning, Language Alignment  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/parrot_multilingual_visual_instruction_tuning/](https://en.papernotes.org/ICML2025/multimodal_vlm/parrot_multilingual_visual_instruction_tuning/)  
 
 ## TL;DR
 

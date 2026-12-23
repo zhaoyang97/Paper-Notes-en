@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e3d12e396381386
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # STream3R: Scalable Sequential 3D Reconstruction with Causal Transformer
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 7e3d12e396381386
 **Paper**: [Project Page](https://nirvanalan.github.io/projects/stream3r)  
 **Code**: https://github.com/ (See project page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Streaming 3D Reconstruction, Causal Transformer, Pointmap Regression, KVCache, Dynamic Scenes
+**Keywords**: Streaming 3D Reconstruction, Causal Transformer, Pointmap Regression, KVCache, Dynamic Scenes  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/](https://en.papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/)  
 
 ## TL;DR
 STREAM3R reformulates dense 3D reconstruction as a "frame-by-frame causal attention problem in a decoder-only Transformer." Whenever a new image arrives, it performs causal cross-attention with the cached historical frame features to regress pointmaps. This enables incremental online reconstruction using KVCache and sliding window attention similar to LLMs, achieving performance superior to or comparable with existing streaming methods in depth estimation and 3D reconstruction for both static and dynamic scenes, while offering faster inference.

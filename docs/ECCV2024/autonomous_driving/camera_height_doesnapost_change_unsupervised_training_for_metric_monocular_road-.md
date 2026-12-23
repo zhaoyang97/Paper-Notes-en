@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7ef26b3bab88b69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Camera Height Doesn't Change: Unsupervised Training for Metric Monocular Road-Scene Depth Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.04530](https://arxiv.org/abs/2312.04530)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Monocular depth estimation, metric scale, self-supervised learning, camera height invariance, vehicle size prior
+**Keywords**: Monocular depth estimation, metric scale, self-supervised learning, camera height invariance, vehicle size prior  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/](https://en.papernotes.org/ECCV2024/autonomous_driving/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: e1178c228a937f6c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=NDlFU2MnU9](https://openreview.net/forum?id=NDlFU2MnU9)  
 **Code**: [https://github.com/OpenBMB/SPARK](https://github.com/OpenBMB/SPARK)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Retrieval-Augmented Generation, Knowledge Conflict, Parametric Knowledge Control, Reinforcement Learning, Faithful Generation
+**Keywords**: Retrieval-Augmented Generation, Knowledge Conflict, Parametric Knowledge Control, Reinforcement Learning, Faithful Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/](https://en.papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/)  
 
 ## TL;DR
 SPARK freezes the backbone LLM and introduces fewer than 0.01% additional trainable parameters as layer-wise feed-forward network (FFN) participation gates trained with faithfulness-oriented GRPO, dynamically attenuating or amplifying parametric knowledge to outperform strong baselines by up to 3.49% F1 on MRQA while preserving general capabilities on MMLU.

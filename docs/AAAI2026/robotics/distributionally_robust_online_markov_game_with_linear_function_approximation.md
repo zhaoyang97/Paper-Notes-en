@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2fdce3f19053beb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributionally Robust Online Markov Game with Linear Function Approximation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07831](https://arxiv.org/abs/2511.07831)  
 **Code**: None  
 **Area**: Multi-Agent Reinforcement Learning / Robust Game Theory
-**Keywords**: Markov Game, Distributional Robustness, Linear Function Approximation, Coarse Correlated Equilibrium, Sample Complexity
+**Keywords**: Markov Game, Distributional Robustness, Linear Function Approximation, Coarse Correlated Equilibrium, Sample Complexity  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/](https://en.papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/)  
 
 ## TL;DR
 

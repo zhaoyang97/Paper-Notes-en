@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d29f3b5ef37c939f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/) for clean math rendering, diagrams, and cross-venue search.
+
 # MANIKIN: Biomechanically Accurate Neural Inverse Kinematics for Human Motion Estimation
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Human Understanding / Motion Estimation  
-**Keywords**: Inverse Kinematics, Biomechanical Constraints, Full-body Motion Tracking, Mixed Reality, SMPL Model
+**Keywords**: Inverse Kinematics, Biomechanical Constraints, Full-body Motion Tracking, Mixed Reality, SMPL Model  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/](https://en.papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/)  
 
 ## TL;DR
 This paper proposes MANIKIN, which accurately estimates full-body motion from sparse end-effector poses of the head and hands while ensuring biomechanical plausibility and ground non-penetration. This is achieved by embedding anatomical constraints within the SMPL parametric model and designing a neural inverse kinematics solver based on swivel angle prediction.

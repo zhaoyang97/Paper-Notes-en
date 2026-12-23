@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 62af67d0b28ede6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-ReduNet: Interpretable Class-Wise Decomposition of ReduNet
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 62af67d0b28ede6c
 **Code**: To be confirmed  
 **Area**: Interpretability / White-box Networks  
 **Keywords**: ReduNet, MCR², White-box Networks, Class-wise Decomposition, Undersampling, Woodbury Identity  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/](https://en.papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/)  
 
 ## TL;DR
 The global MCR² objective of ReduNet is theoretically decomposed into $K$ independent "class-wise subproblems." Combined with the Woodbury identity, the complexity of per-layer matrix inversion is reduced from $O(d^3)$ to $O(m_j^3)$. In high-dimensional undersampled scenarios ($m \ll d$), this approach achieves higher accuracy, approximately 2× training acceleration, and nearly an order of magnitude improvement in learning rate robustness while maintaining white-box interpretability.

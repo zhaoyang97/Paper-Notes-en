@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b04be5d7bcbb8c1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memba: Membrane-driven Parameter-Efficient Fine-Tuning for Mamba
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.18184](https://arxiv.org/abs/2506.18184)  
 **Code**: [GitHub](https://github.com/Intelligent-Computing-Lab-Panda/Memba)  
 **Area**: Model Compression  
-**Keywords**: Mamba, PEFT, Membrane Potential, Leaky Integrate, State Space Models
+**Keywords**: Mamba, PEFT, Membrane Potential, Leaky Integrate, State Space Models  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/](https://en.papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/)  
 
 ## TL;DR
 Memba is proposed as a parameter-efficient fine-tuning method inspired by biological neuron membrane potentials. By introducing Leaky Integrate Membrane (LIM) neurons into the Mamba gating branch to achieve temporal adaptation, combined with LoRA placement optimization and cross-layer membrane transmission, it outperforms existing Mamba PEFT methods on language and vision tasks with minimal parameters.

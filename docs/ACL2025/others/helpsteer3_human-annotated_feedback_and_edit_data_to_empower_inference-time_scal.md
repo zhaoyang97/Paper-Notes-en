@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a318e215f158c7a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/) for clean math rendering, diagrams, and cross-venue search.
+
 # HelpSteer3: Human-Annotated Feedback and Edit Data to Empower Inference-Time Scaling
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: a318e215f158c7a9
 **Code**: [Available](https://huggingface.co/datasets/nvidia/HelpSteer3)  
 **Institution**: NVIDIA
 **Area**: Others  
-**Keywords**: Inference-time scaling, human feedback, feedback-edit model, open-domain tasks, RLHF, dataset
+**Keywords**: Inference-time scaling, human feedback, feedback-edit model, open-domain tasks, RLHF, dataset  
+**Web**: [https://en.papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/](https://en.papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/)  
 
 ## TL;DR
 

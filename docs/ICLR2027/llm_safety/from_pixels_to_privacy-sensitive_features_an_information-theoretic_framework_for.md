@@ -13,6 +13,10 @@ tags:
 date: 2026-12-19
 content_hash: 844cc63c43b032ac
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Pixels to Privacy-Sensitive Features: An Information-Theoretic Framework for Reconstruction Bounds
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ content_hash: 844cc63c43b032ac
 **OpenReview**: [https://openreview.net/forum?id=SRoOGSmAlw](https://openreview.net/forum?id=SRoOGSmAlw)  
 **Code**: [https://github.com/h-0-0/info_reconstruction_bound](https://github.com/h-0-0/info_reconstruction_bound)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Reconstruction Lower Bounds, Rate-Distortion Theory, Conditional Mutual Information, LPIPS Perceptual Privacy
+**Keywords**: Differential Privacy, Reconstruction Lower Bounds, Rate-Distortion Theory, Conditional Mutual Information, LPIPS Perceptual Privacy  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/](https://en.papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/)  
 
 ## TL;DR
 This paper introduces a modular information-theoretic framework that combines an a priori DP-SGD trajectory leakage bound with a finite-sample lower confidence bound on representation entropy via rate-distortion theory, yielding expected reconstruction distortion lower bounds in both pixel space and LPIPS feature space that hold against arbitrary biased attacks and remain non-trivial even at $\varepsilon > 10$.

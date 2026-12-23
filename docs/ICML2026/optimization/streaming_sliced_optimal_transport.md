@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d5b95c3dd4b1d54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Sliced Optimal Transport
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.06835](https://arxiv.org/abs/2505.06835)  
 **Code**: https://github.com/khainb/StreamSW  
 **Area**: Optimization  
-**Keywords**: Streaming OT, Quantile Sketch, Stream-SW, Single-pass, Low Memory
+**Keywords**: Streaming OT, Quantile Sketch, Stream-SW, Single-pass, Low Memory  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/](https://en.papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/)  
 
 ## TL;DR
 Stream-SW is the first algorithm capable of estimating Sliced Wasserstein (SW) distance on a "sample stream": it utilizes KLL/quantile sketches on each 1D projection to maintain an approximate quantile function, transforming the closed-form 1D Wasserstein integral into a streamable estimator. The space complexity is only logarithmic relative to the number of samples, bringing SOT to "one-look-and-discard" scenarios such as IoT and edge devices.

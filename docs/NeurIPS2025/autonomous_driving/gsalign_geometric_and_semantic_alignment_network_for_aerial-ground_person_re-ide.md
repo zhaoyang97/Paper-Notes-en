@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b25303089dc0416
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/) for clean math rendering, diagrams, and cross-venue search.
+
 # GSAlign: Geometric and Semantic Alignment Network for Aerial-Ground Person Re-Identification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22268](https://arxiv.org/abs/2510.22268)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving
-**Keywords**: Aerial-Ground Person Re-Identification, Thin Plate Spline, Geometric Alignment, Semantic Masking, Vision Transformer
+**Keywords**: Aerial-Ground Person Re-Identification, Thin Plate Spline, Geometric Alignment, Semantic Masking, Vision Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/)  
 
 ## TL;DR
 

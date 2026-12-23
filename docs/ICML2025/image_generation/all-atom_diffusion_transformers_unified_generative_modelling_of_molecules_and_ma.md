@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5f33b9f276259a82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # All-atom Diffusion Transformers: Unified Generative Modelling of Molecules and Materials
 
 **Conference**: ICML2025  
@@ -23,7 +26,8 @@ content_hash: 5f33b9f276259a82
 **Authors**: Chaitanya K. Joshi, Xiang Fu, Yi-Lun Liao, Vahe Gharakhanyan, Benjamin Kurt Miller, Anuroop Sriram, Zachary W. Ulissi (Meta FAIR, Cambridge, MIT)  
 **Code**: [facebookresearch/all-atom-diffusion-transformer](https://github.com/facebookresearch/all-atom-diffusion-transformer)  
 **Area**: Image Generation  
-**Keywords**: latent diffusion, diffusion transformer, molecular generation, crystal generation, unified model, scaling law
+**Keywords**: latent diffusion, diffusion transformer, molecular generation, crystal generation, unified model, scaling law  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/](https://en.papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/)  
 
 ## TL;DR
 

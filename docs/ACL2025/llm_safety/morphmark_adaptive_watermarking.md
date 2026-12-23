@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fd55d7191900e91a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/morphmark_adaptive_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/morphmark_adaptive_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # MorphMark: Flexible Adaptive Watermarking for Large Language Models
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: fd55d7191900e91a
 **Code**: None  
 **Institution**: Tsinghua University & The Chinese University of Hong Kong, Shenzhen  
 **Area**: AI Safety  
-**Keywords**: LLM watermarking, red-green list, adaptive watermark strength, multi-objective optimization, text quality, model-agnostic
+**Keywords**: LLM watermarking, red-green list, adaptive watermark strength, multi-objective optimization, text quality, model-agnostic  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/morphmark_adaptive_watermarking/](https://en.papernotes.org/ACL2025/llm_safety/morphmark_adaptive_watermarking/)  
 
 ## TL;DR
 

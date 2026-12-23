@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5f66ca03d048599
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/comorag_a_cognitive-inspired_memory-organized_rag_for_stateful_long_narrative_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/comorag_a_cognitive-inspired_memory-organized_rag_for_stateful_long_narrative_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComoRAG: A Cognitive-Inspired Memory-Organized RAG for Stateful Long Narrative Reasoning
 
 **Conference**: AAAI2026
 **arXiv**: [2508.10419](https://arxiv.org/abs/2508.10419)  
 **Code**: [EternityJune25/ComoRAG](https://github.com/EternityJune25/ComoRAG)  
 **Area**: Information Retrieval
-**Keywords**: RAG, Long Narrative Reasoning, Memory-Organized, Metacognitive Regulation, Stateful Reasoning
+**Keywords**: RAG, Long Narrative Reasoning, Memory-Organized, Metacognitive Regulation, Stateful Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/comorag_a_cognitive-inspired_memory-organized_rag_for_stateful_long_narrative_re/](https://en.papernotes.org/AAAI2026/information_retrieval/comorag_a_cognitive-inspired_memory-organized_rag_for_stateful_long_narrative_re/)  
 
 ## TL;DR
 

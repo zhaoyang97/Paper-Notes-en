@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6e9f656b88f058d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.23267](https://arxiv.org/abs/2604.23267)  
 **Code**: https://github.com/bishwamittra/formallm  
 **Area**: LLM Evaluation / ICL vs SFT / Inductive Bias  
-**Keywords**: Formal Languages, Fine-tuning, In-context Learning, Discriminative Evaluation, Probabilistic Context-Free Grammar
+**Keywords**: Formal Languages, Fine-tuning, In-context Learning, Discriminative Evaluation, Probabilistic Context-Free Grammar  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/](https://en.papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/)  
 
 ## TL;DR
 The authors utilize Probabilistic Hierarchical Context-Free Grammar (HPCFG) to construct a set of "contamination-free, bounded, and precisely samplable" formal languages as controlled testbeds. They propose the "Discriminative AUC Test" as a unified metric to systematically compare FT and ICL across 18 LLMs from 6 families on 6 languages. The study finds that FT consistently outperforms ICL in-distribution, but both perform equally on out-of-distribution data; ICL shares a similar inductive bias with FT but exhibits significantly higher sensitivity to specific tokens.

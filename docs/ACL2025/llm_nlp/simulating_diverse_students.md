@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5911c2a2ec9c25c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embracing Imperfection: Simulating Students with Diverse Cognitive Levels Using LLM-based Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19997](https://arxiv.org/abs/2505.19997)  
 **Code**: [https://mccartney01.github.io/student_sim](https://mccartney01.github.io/student_sim)  
 **Area**: LLM NLP / AI in Education  
-**Keywords**: student simulation, cognitive prototype, knowledge graph, beam search refinement, LLM agent
+**Keywords**: student simulation, cognitive prototype, knowledge graph, beam search refinement, LLM agent  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/](https://en.papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/)  
 
 ## TL;DR
 To address the difficulty of LLMs in simulating the erroneous behaviors of low-performing students, this paper proposes a training-free framework based on knowledge graph cognitive prototypes. By utilizing a three-stage process—cognitive state modeling $\to$ behavior prediction $\to$ beam search self-refinement—the framework generates realistic student responses, achieving a 100% improvement in simulation accuracy on the Student_100 dataset.

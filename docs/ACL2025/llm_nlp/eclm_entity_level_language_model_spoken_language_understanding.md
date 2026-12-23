@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 090a3667f78f4c5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/eclm_entity_level_language_model_spoken_language_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/eclm_entity_level_language_model_spoken_language_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECLM: Entity Level Language Model for Spoken Language Understanding with Chain of Intent
 
 **Conference**: ACL 2025  
 **arXiv**: [2403.04481](https://arxiv.org/abs/2403.04481)  
 **Area**: LLM / Spoken Language Understanding  
-**Keywords**: Multi-intent spoken language understanding, entity-level slot filling, Chain of Intent, large language models, dialogue systems
+**Keywords**: Multi-intent spoken language understanding, entity-level slot filling, Chain of Intent, large language models, dialogue systems  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/eclm_entity_level_language_model_spoken_language_understanding/](https://en.papernotes.org/ACL2025/llm_nlp/eclm_entity_level_language_model_spoken_language_understanding/)  
 
 ## TL;DR
 

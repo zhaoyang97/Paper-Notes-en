@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ac9b5789a90180ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Stream Diffusion for World-Model Augmented Vision-Language-Action Model
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ac9b5789a90180ce
 **Code**: Project page is public (presented as "Project page here" in the paper)  
 **Area**: Robotics  
 **Keywords**: VLA, World Model, Multi-modal Diffusion, flow matching, asynchronous sampling  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/](https://en.papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/)  
 
 ## TL;DR
 DUST utilizes a "dual-stream" multi-modal diffusion Transformer (MMDiT) to process action flows and future visual embedding flows in parallel. By employing shared attention for cross-modal fusion, combined with independent noise scheduling and asynchronous action-vision sampling, it enables the VLA to simultaneously learn "what actions to perform" and "what consequences those actions produce." It consistently outperforms GR00T-N1.5+FLARE on RoboCasa, GR-1, and real-world Franka robots.

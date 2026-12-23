@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 262139fc97b1ea8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Buffer Matters: Unleashing the Power of Off-Policy Reinforcement Learning in Large Language Model Reasoning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RduOiisl1S](https://openreview.net/forum?id=RduOiisl1S)  
 **Code**: Yes (The original text provides a link "The code is available in Here")  
 **Area**: LLM Reasoning / Reinforcement Learning / RLVR / Off-policy RL  
-**Keywords**: Off-policy RLVR, Experience Replay, Hard Samples, GRPO, Adaptive Batch Construction
+**Keywords**: Off-policy RLVR, Experience Replay, Hard Samples, GRPO, Adaptive Batch Construction  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/](https://en.papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/)  
 
 ## TL;DR
 Addressing two major wastes in online (on-policy) RLVR training—"inability to learn from hard samples" and "sampled data discarded after one use"—this paper proposes the off-policy framework **BAPO (Batch Adaptation Policy Optimization)**. It utilizes a "difficulty-aware experience replay + adaptive batch construction" mechanism to bring historical hard problems and high-quality trajectories back into training batches. It theoretically proves that the adapted batches still satisfy the lower bound for policy improvement. Ultimately, BAPO achieves an average 12.5% improvement over GRPO across math, planning, and visual geometry tasks, solving 40.7% of hard problems that the base model consistently failed.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc1799cbb7b00708
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/vipact_visual-perception_enhancement_via_specialized_vlm_age/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/vipact_visual-perception_enhancement_via_specialized_vlm_age/) for clean math rendering, diagrams, and cross-venue search.
+
 # VipAct: Visual-Perception Enhancement via Specialized VLM Agent Collaboration and Tool-use
 
 **Conference**: AAAI 2026
 **arXiv**: [2410.16400](https://arxiv.org/abs/2410.16400)  
 **Code**: None  
 **Area**: Multimodal VLM / Agent
-**Keywords**: VLM Agent, Multi-Agent Collaboration, Tool Use, Fine-Grained Visual Perception, System-2 Reasoning
+**Keywords**: VLM Agent, Multi-Agent Collaboration, Tool Use, Fine-Grained Visual Perception, System-2 Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/vipact_visual-perception_enhancement_via_specialized_vlm_age/](https://en.papernotes.org/AAAI2026/multimodal_vlm/vipact_visual-perception_enhancement_via_specialized_vlm_age/)  
 
 ## TL;DR
 VipAct proposes a multi-agent collaboration framework that significantly improves VLM performance on fine-grained visual perception tasks through three-tier collaboration: an Orchestrator Agent (task analysis, planning, and coordination), specialized agents (captioning, comparison, and visual prompt interpretation), and vision expert models (depth estimation, object detection, segmentation, etc.). The framework improves accuracy on Blink from 63.74% (zero-shot GPT-4o) to 73.79%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a156df93e149729
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Spoken Discourse Modeling in Language Models Using Gestural Cues
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.03474](https://arxiv.org/abs/2503.03474)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: gesture modeling, spoken discourse, VQ-VAE tokenization, multimodal language model, discourse markers
+**Keywords**: gesture modeling, spoken discourse, VQ-VAE tokenization, multimodal language model, discourse markers  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/)  
 
 ## TL;DR
 This paper proposes encoding gesture sequence data (3D human motion data) into discrete gesture tokens via a VQ-VAE, and then mapping them to the input space of a language model through feature alignment to enhance spoken discourse modeling. The complementary value of gesture information on spoken discourse understanding is validated through text-filling tasks across three types of discourse markers (discourse connectives, quantifiers, and stance markers).

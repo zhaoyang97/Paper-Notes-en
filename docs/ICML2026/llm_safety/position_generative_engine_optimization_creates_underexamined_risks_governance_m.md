@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f3a18de4f9585c31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: f3a18de4f9585c31
 **Code**: None (Position Paper)  
 **Area**: Safety  
 **Keywords**: Generative Engine Optimization, Answer-level Governance, Implicit Commercial Influence, Black-box Auditing, RAG Manipulation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/](https://en.papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/)  
 
 ## TL;DR
 This position paper argues that as users transition from "viewing ranked lists" to "viewing LLM-synthesized answers," Search Engine Optimization (SEO) evolves into **Generative Engine Optimization (GEO)**, exerting influence within the evidence pool and generation stages of RAG-based answer engines. The authors formalize a universal GEO pipeline, identify three overlooked risks (concentration of influence, implicit commercial impact, and academic-industrial blind spots), and call for "answer-level governance": enhanced contestability, high-precision disclosure, black-box auditing of substantive impacts, and exposure persistence metrics aligned with deployment.

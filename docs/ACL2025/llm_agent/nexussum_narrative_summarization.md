@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2970609c1a214c02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # NexusSum: Hierarchical LLM Agents for Long-Form Narrative Summarization
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 2970609c1a214c02
 **Code**: None  
 **Area**: LLM Agent  
 **Keywords**: Long-Form Summarization, Narrative Understanding, Multi-Agent Framework, Dialogue Transformation, Iterative Compression  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/](https://en.papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/)  
 
 ## TL;DR
 Proposes NexusSum, a three-stage multi-agent LLM framework (dialogue-to-description $\to$ hierarchical summarization $\to$ iterative compression) that generates summaries for long narrative texts like books, movies, and TV series without fine-tuning, achieving up to a 30% BERTScore improvement on BookSum.

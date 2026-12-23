@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a6447e8902dcb22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoSS: Modeling Long-Range Dependencies and Multimodal Uncertainty in Trajectory Prediction via Fourier–State Space Integration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01284](https://arxiv.org/abs/2603.01284)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Trajectory Prediction, Fourier Transform, State Space Model, Dual-branch Architecture, Multimodal Prediction
+**Keywords**: Trajectory Prediction, Fourier Transform, State Space Model, Dual-branch Architecture, Multimodal Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/](https://en.papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/)  
 
 ## TL;DR
 FoSS introduces a frequency-time dual-branch framework that organizes Fourier spectra via Progressive Helix Reordering (HelixSort) for processing by a Selective State Space Model (SSM). Combined with a time-domain dynamic SSM and cross-attention fusion, it achieves SOTA trajectory prediction accuracy on Argoverse 1/2 while reducing parameters by over 40% and inference latency by 22%.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c907177a6f851e5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expert Merging: Model Merging with Unsupervised Expert Alignment and Importance-Guided Layer Chunking
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c907177a6f851e5d
 **Code**: [github.com/Littleor/ExpertMerging](https://github.com/Littleor/ExpertMerging)  
 **Area**: Model Merging / Model Compression  
 **Keywords**: Model Merging, Task Arithmetic, Representation Alignment, Logit Distillation, Layer Importance, MLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/](https://en.papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/)  
 
 ## TL;DR
 Using 5–10 **unlabeled** calibration samples, this work learns a set of **layer-wise coefficients** to align the hidden states and logits of the merged model with domain-specific experts. It further introduces **importance-guided chunking** (Expert Merging++), outperforming both training-free and training-based merging baselines on LLMs/MLLMs, and even surpassing supervised mixture training.

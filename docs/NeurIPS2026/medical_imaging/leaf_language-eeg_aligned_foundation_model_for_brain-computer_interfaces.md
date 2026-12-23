@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: aef1e664c1510739
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.24302](https://arxiv.org/abs/2509.24302)  
 **Area**: Medical Imaging  
-**Keywords**: Brain-Computer Interface, EEG Foundation Model, Language Alignment, Semantic Task Instruction, Spectral-Temporal Reconstruction
+**Keywords**: Brain-Computer Interface, EEG Foundation Model, Language Alignment, Semantic Task Instruction, Spectral-Temporal Reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/](https://en.papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/)  
 
 ## TL;DR
 LEAF proposes a foundation model for EEG–language alignment that unifies self-supervised joint spectral-temporal reconstruction (STR) with an instruction-conditioned Q-Former (IQF), achieving state-of-the-art decoding performance across 16 downstream BCI benchmarks spanning five distinct task paradigms.

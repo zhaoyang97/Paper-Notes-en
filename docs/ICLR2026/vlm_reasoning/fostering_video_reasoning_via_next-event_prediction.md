@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 49451e861190d935
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/fostering_video_reasoning_via_next-event_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/fostering_video_reasoning_via_next-event_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fostering Video Reasoning via Next-Event Prediction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 49451e861190d935
 **Code**: To be confirmed  
 **Area**: Multi-modal Video Understanding / Temporal Reasoning  
 **Keywords**: Next-Event Prediction, Video Temporal Reasoning, MLLM, Self-supervised Learning, FutureBench  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/fostering_video_reasoning_via_next-event_prediction/](https://en.papernotes.org/ICLR2026/vlm_reasoning/fostering_video_reasoning_via_next-event_prediction/)  
 
 ## TL;DR
 This paper proposes **Next-Event Prediction (NEP)**, a learning task that splits video into "past" and "future" segments. It requires MLLMs to predict textual descriptions of future events based solely on past frames, leveraging the video's inherent future content as a self-supervised signal to elicit temporal reasoning capabilities. The work also introduces the V1-33K training set and the FutureBench evaluation benchmark.

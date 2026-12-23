@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1eb23fafa9e1ca4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretically Optimal Attention/FFN Ratios in Disaggregated LLM Serving
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21351](https://arxiv.org/abs/2601.21351)  
 **Code**: Yes ([anonymous.4open.science/r/AF-release-1C11](https://anonymous.4open.science/r/AF-release-1C11))  
 **Area**: LLM Efficiency / Inference Systems / Attention-FFN Disaggregation  
-**Keywords**: AFD, A/F ratio, Bilevel optimization, Geometric distribution, roofline model
+**Keywords**: AFD, A/F ratio, Bilevel optimization, Geometric distribution, roofline model  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/](https://en.papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/)  
 
 ## TL;DR
 This paper provides the first theoretical framework for the emerging Attention-FFN Disaggregation (AFD) inference architecture. Based on a probabilistic workload model where "prefill length has a finite mean and decode length follows a geometric distribution," it derives a closed-form solution for the optimal A/F ratio in an rA-1F topology: $r^*=\max\{r_A, r_C, r_{\text{peak}}\}$. The theory is validated using a trace-calibrated simulator, showing a deviation of <10% from measured optimal values.

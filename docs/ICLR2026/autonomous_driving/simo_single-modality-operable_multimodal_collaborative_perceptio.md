@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ee32ae8025811dab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/simo_single-modality-operable_multimodal_collaborative_perceptio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/simo_single-modality-operable_multimodal_collaborative_perceptio/) for clean math rendering, diagrams, and cross-venue search.
+
 # SiMO: Single-Modality-Operable Multimodal Collaborative Perception
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ee32ae8025811dab
 **Code**: [dempsey-wen/SiMO](https://github.com/dempsey-wen/SiMO)  
 **Area**: Collaborative Perception / Multimodal Fusion / Autonomous Driving  
 **Keywords**: collaborative perception, multimodal fusion, modality failure, BEV, 3D detection  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/simo_single-modality-operable_multimodal_collaborative_perceptio/](https://en.papernotes.org/ICLR2026/autonomous_driving/simo_single-modality-operable_multimodal_collaborative_perceptio/)  
 
 ## TL;DR
 

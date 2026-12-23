@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 811abb50b82c5099
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/localizing_structuring_and_rendering_bridging_3d_and_2d_vision-language-action_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/localizing_structuring_and_rendering_bridging_3d_and_2d_vision-language-action_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Localizing, Structuring, and Rendering: Bridging 3D and 2D Vision-Language-Action Models for Robotic Manipulation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 811abb50b82c5099
 **Code**: https://github.com/zyl123456aB/DIFFVLA  
 **Area**: Robotics / Embodied AI / Vision-Language-Action  
 **Keywords**: VLA, Differentiable Rendering, Robotic Manipulation, Spatial Reasoning, 3D-2D Bridge  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/localizing_structuring_and_rendering_bridging_3d_and_2d_vision-language-action_m/](https://en.papernotes.org/CVPR2026/robotics/localizing_structuring_and_rendering_bridging_3d_and_2d_vision-language-action_m/)  
 
 ## TL;DR
 DiffRender-VLA utilizes "differentiable rendering" as a bridge to encode 3D spatial relations in point clouds into differentiable images with colored light beams, which are then fed into a 2D VLA. This allows the action loss of the 2D VLA to backpropagate to the 3D representation to optimize object localization and viewpoint, thereby achieving an average success rate improvement of +12.1% on occluded, cluttered, and complex spatial manipulation tasks.

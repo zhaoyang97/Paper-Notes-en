@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5452fa398a45e32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Generative Image Modeling via Joint Image-Feature Synthesis
 
 **Conference**: NeurIPS 2025 **Spotlight**
 **arXiv**: [2504.16064](https://arxiv.org/abs/2504.16064)  
 **Code**: [GitHub](https://representationdiffusion.github.io/)  
 **Area**: Image Generation
-**Keywords**: Joint Image-Feature Generation, Diffusion Model, DINOv2, Representation Guidance, DiT
+**Keywords**: Joint Image-Feature Generation, Diffusion Model, DINOv2, Representation Guidance, DiT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/](https://en.papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/)  
 
 ## TL;DR
 

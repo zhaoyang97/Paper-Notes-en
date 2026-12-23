@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bd5bef40de717a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs as Noisy Channels: A Shannon Perspective on Model Capacity and Scaling Laws
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23901](https://arxiv.org/abs/2605.23901)  
 **Code**: TBD  
 **Area**: Model Compression / Scaling Laws / Information Theory  
-**Keywords**: Shannon Capacity, Scaling Laws, U-shaped Loss, Catastrophic Overtraining, Quantization Degradation
+**Keywords**: Shannon Capacity, Scaling Laws, U-shaped Loss, Catastrophic Overtraining, Quantization Degradation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/](https://en.papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/)  
 
 ## TL;DR
 This paper reinterprets LLM training as a Shannon-Hartley noisy channel—where parameter count corresponds to bandwidth, training tokens to signal power, and data/model noise to channel noise. From this framework, it derives the Shannon Scaling Law $C_{\text{LLM}} = aN^\alpha \log_2(1 + bD^\beta / (c(DN)^\gamma + dD^\delta + e))$, which unifies the explanation of classical monotonic scaling and recently discovered U-shaped degradation (catastrophic overtraining, quantization-induced degradation). It achieves an extrapolation $R^2 = 0.847$ on a 12B model with 307B tokens using data from Pythia/OLMo2 models $\le 6.9\text{B}$.

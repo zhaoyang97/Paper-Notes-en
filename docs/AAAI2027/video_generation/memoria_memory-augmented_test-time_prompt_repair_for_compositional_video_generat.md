@@ -11,12 +11,17 @@ tags:
   - Repair Memory
 content_hash: 13db8b610a1dd2ff
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_generation/memoria_memory-augmented_test-time_prompt_repair_for_compositional_video_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_generation/memoria_memory-augmented_test-time_prompt_repair_for_compositional_video_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.01465](https://arxiv.org/abs/2612.01465)  
 **Area**: Video Generation  
 **Keywords**: compositional video generation, test-time prompt repair, temporal diagnosis, repair memory  
+**Web**: [https://en.papernotes.org/AAAI2027/video_generation/memoria_memory-augmented_test-time_prompt_repair_for_compositional_video_generat/](https://en.papernotes.org/AAAI2027/video_generation/memoria_memory-augmented_test-time_prompt_repair_for_compositional_video_generat/)  
 
 ## TL;DR
 

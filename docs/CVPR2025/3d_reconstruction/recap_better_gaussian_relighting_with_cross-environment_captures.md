@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c8e07d5c954cd0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/recap_better_gaussian_relighting_with_cross-environment_captures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/recap_better_gaussian_relighting_with_cross-environment_captures/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCap: Better Gaussian Relighting with Cross-Environment Captures
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07534](https://arxiv.org/abs/2412.07534)  
 **Code**: [GitHub](https://github.com/TRI-ML/recap)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian, Relighting, Inverse Rendering, Cross-environment Captures, Material-lighting Decoupling
+**Keywords**: 3D Gaussian, Relighting, Inverse Rendering, Cross-environment Captures, Material-lighting Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/recap_better_gaussian_relighting_with_cross-environment_captures/](https://en.papernotes.org/CVPR2025/3d_reconstruction/recap_better_gaussian_relighting_with_cross-environment_captures/)  
 
 ## TL;DR
 

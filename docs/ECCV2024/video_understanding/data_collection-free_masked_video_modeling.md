@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0942f73af253c82f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Collection-Free Masked Video Modeling
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.06665](https://arxiv.org/abs/2409.06665)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Self-Supervised Learning, Masked Video Modeling, Pseudo-Motion Video, Synthetic Data, VideoMAE
+**Keywords**: Self-Supervised Learning, Masked Video Modeling, Pseudo-Motion Video, Synthetic Data, VideoMAE  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/](https://en.papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/)  
 
 ## TL;DR
 

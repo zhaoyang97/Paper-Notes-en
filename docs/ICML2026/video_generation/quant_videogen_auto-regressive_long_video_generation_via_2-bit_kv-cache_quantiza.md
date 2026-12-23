@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5c95f82f63951a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quant VideoGen: Auto-Regressive Long Video Generation via 2-Bit KV-Cache Quantization
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02958](https://arxiv.org/abs/2602.02958)  
 **Code**: Yes (Website + GitHub specified in paper)  
 **Area**: Video Generation / KV-Cache Quantization / Model Compression  
-**Keywords**: Autoregressive Video Diffusion, KV-Cache, 2-bit Quantization, Spatial-Temporal Redundancy, Residual Quantization
+**Keywords**: Autoregressive Video Diffusion, KV-Cache, 2-bit Quantization, Spatial-Temporal Redundancy, Residual Quantization  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/](https://en.papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/)  
 
 ## TL;DR
 QVG is a training-free KV-cache quantization framework for autoregressive video diffusion. By employing semantic-aware clustering for token smoothing and progressive residual multi-stage compression, it reduces KV memory footprint to 1/7 of the original on LongCat-Video/HY-WorldPlay/Self-Forcing with <4% end-to-end latency overhead. At 2-bit, its quality significantly outperforms LLM quantization baselines like KIVI and QuaRot.

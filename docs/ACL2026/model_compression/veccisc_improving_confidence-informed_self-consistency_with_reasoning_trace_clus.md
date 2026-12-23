@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf506a92f43253fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/) for clean math rendering, diagrams, and cross-venue search.
+
 # VecCISC: Improving Confidence-Informed Self-Consistency with Reasoning Trace Clustering and Candidate Answer Selection
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: bf506a92f43253fa
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: Inference-time Computation, Self-Consistency, Confidence-weighted Voting, Trace Clustering, Cost Compression  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/](https://en.papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/)  
 
 ## TL;DR
 VecCISC introduces "reasoning trace embedding clustering grouped by answer" prior to the confidence-weighted self-consistency of CISC. By submitting only the representative traces of each semantic cluster to the critic for scoring, it significantly reduces critic calls and token costs while maintaining or slightly improving accuracy.

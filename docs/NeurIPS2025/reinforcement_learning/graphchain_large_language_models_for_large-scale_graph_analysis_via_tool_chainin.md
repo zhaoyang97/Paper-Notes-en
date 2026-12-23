@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f984e7e0187dc37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphChain: Large Language Models for Large-scale Graph Analysis via Tool Chaining
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00457](https://arxiv.org/abs/2511.00457)  
 **Code**: [GitHub](https://github.com/wuanjunruc/GraphChain)  
 **Area**: Reinforcement Learning
-**Keywords**: large-scale graph analysis, tool chaining, reinforcement learning, information bottleneck, test-time adaptation, graph analysis
+**Keywords**: large-scale graph analysis, tool chaining, reinforcement learning, information bottleneck, test-time adaptation, graph analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/)  
 
 ## TL;DR
 This paper proposes GraphChain, a framework that enables LLMs to analyze large-scale graphs in a progressive, human-like exploratory manner through two key components: progressive graph distillation (RL-driven tool-chain sequence generation) and structure-aware test-time adaptation (lightweight adapters conditioned on graph topology fingerprints). GraphChain achieves an average accuracy of 84.7%, surpassing the best baseline by 20.7%, and scales to graphs with up to 200,000 nodes.

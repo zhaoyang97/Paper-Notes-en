@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d476a321aea9897
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests/) for clean math rendering, diagrams, and cross-venue search.
+
 # SocialHarmBench: Revealing LLM Vulnerabilities to Socially Harmful Requests
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04891](https://arxiv.org/abs/2510.04891)  
 **Code**: [huggingface.co/datasets/psyonp/SocialHarmBench](https://huggingface.co/datasets/psyonp/SocialHarmBench)  
 **Area**: Social Computing  
-**Keywords**: LLM Safety, Socio-political Harm, Adversarial Attacks, Jailbreak Attacks, Safety Benchmark
+**Keywords**: LLM Safety, Socio-political Harm, Adversarial Attacks, Jailbreak Attacks, Safety Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests/](https://en.papernotes.org/ICLR2026/social_computing/socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests/)  
 
 ## TL;DR
 

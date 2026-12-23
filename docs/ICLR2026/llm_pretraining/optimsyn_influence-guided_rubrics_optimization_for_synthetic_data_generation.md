@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 394ab8024ed30acb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/optimsyn_influence-guided_rubrics_optimization_for_synthetic_data_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/optimsyn_influence-guided_rubrics_optimization_for_synthetic_data_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OptimSyn: Influence-Guided Rubrics Optimization for Synthetic Data Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vFcm5sOitq](https://openreview.net/forum?id=vFcm5sOitq)  
 **Code**: None  
 **Area**: LLM Pre-training / Synthetic Data / Reinforcement Learning  
-**Keywords**: Synthetic Data, Influence Function, Rubric Optimization, GRPO, SFT
+**Keywords**: Synthetic Data, Influence Function, Rubric Optimization, GRPO, SFT  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/optimsyn_influence-guided_rubrics_optimization_for_synthetic_data_generation/](https://en.papernotes.org/ICLR2026/llm_pretraining/optimsyn_influence-guided_rubrics_optimization_for_synthetic_data_generation/)  
 
 ## TL;DR
 OptimSyn transforms the manual task of "writing rubrics for synthetic data" into a learnable policy. It utilizes gradient-based influence scores to measure the actual contribution of each synthetic QA pair to target model training. These scores serve as rewards to train a rubric generator via GRPO, consistently achieving higher downstream accuracy in knowledge-intensive fields like humanities, social sciences (HSS), and medicine compared to mainstream open-source SFT corpora.

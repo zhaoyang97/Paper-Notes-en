@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddd5a35faa304161
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # EPHAD: An Evidence-Based Post-Hoc Adjustment Framework for Anomaly Detection Under Data Contamination
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.21296](https://arxiv.org/abs/2510.21296)  
 **Code**: [GitHub](https://github.com/sukanyapatra1997/EPHAD)  
 **Area**: Others  
-**Keywords**: anomaly detection, data contamination, test-time adaptation, CLIP, post-hoc adjustment
+**Keywords**: anomaly detection, data contamination, test-time adaptation, CLIP, post-hoc adjustment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/](https://en.papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/)  
 
 ## TL;DR
 EPHAD proposes a test-time post-processing framework that corrects the output of anomaly detection models trained on contaminated data via Bayesian-style fusion with external evidence (e.g., CLIP, LOF) through exponential tilting. The framework requires no access to the training pipeline and consistently improves detection performance of contaminated models across 8 visual and 26 tabular AD datasets.

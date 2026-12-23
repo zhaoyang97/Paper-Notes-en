@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cc52d55c96a9dbe0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/truly_self-improving_agents_require_intrinsic_metacognitive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/truly_self-improving_agents_require_intrinsic_metacognitive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Truly Self-Improving Agents Require Intrinsic Metacognitive Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.05109](https://arxiv.org/abs/2506.05109)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: self-improving agents, metacognition, intrinsic learning, agent framework, scalability
+**Keywords**: self-improving agents, metacognition, intrinsic learning, agent framework, scalability  
+**Web**: [https://en.papernotes.org/ICML2025/others/truly_self-improving_agents_require_intrinsic_metacognitive_learning/](https://en.papernotes.org/ICML2025/others/truly_self-improving_agents_require_intrinsic_metacognitive_learning/)  
 
 ## TL;DR
 This paper proposes a formal framework demonstrating that truly self-improving agents require intrinsic metacognitive learning capabilities (rather than extrinsic, human-designed fixed loops). The framework comprises three components: metacognitive knowledge, metacognitive planning, and metacognitive evaluation. It also analyzes the limitations of existing self-improving agents and outlines paths toward achieving intrinsic metacognition.

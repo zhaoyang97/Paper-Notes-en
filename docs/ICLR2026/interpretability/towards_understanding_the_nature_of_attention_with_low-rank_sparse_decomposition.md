@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 572bd46e0d0ba16e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding the Nature of Attention with Low-Rank Sparse Decomposition
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9A2etpDFIB](https://openreview.net/forum?id=9A2etpDFIB)  
 **Code**: https://github.com/OpenMOSS/Language-Model-SAEs  
 **Area**: Mechanistic Interpretability / Attention Analysis  
-**Keywords**: Attention Superposition, Sparse Dictionary Learning, Low-rank OV Circuit, Induction Head, Surrogate Model
+**Keywords**: Attention Superposition, Sparse Dictionary Learning, Low-rank OV Circuit, Induction Head, Surrogate Model  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/](https://en.papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/)  
 
 ## TL;DR
 This paper proposes Low-Rank Sparse Attention (Lorsa), which approximates the output of original Multi-Head Self-Attention (MHSA) using thousands of sparsely activated, single-dimensional output attention heads. This approach disentangles atomic attention units from "attention superposition," allowing for the independent and clean identification of induction heads, successor heads, attention sinks, and even novel sub-word level induction heads.

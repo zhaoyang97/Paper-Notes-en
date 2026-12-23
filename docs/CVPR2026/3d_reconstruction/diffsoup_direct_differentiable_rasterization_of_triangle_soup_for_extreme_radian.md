@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c7cd06d867aa6491
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffSoup: Direct Differentiable Rasterization of Triangle Soup for Extreme Radiance Field Simplification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c7cd06d867aa6491
 **Code**: https://github.com/kenjitojo/diffsoup  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Radiance field simplification, Differentiable rasterization, Triangle soup, Stochastic opacity mask, Cross-platform rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/](https://en.papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/)  
 
 ## TL;DR
 DiffSoup represents radiance fields as an unstructured triangle soup (fewer than 20,000 primitives) with neural textures and binary opacity. It introduces a "stochastic opacity mask" to make opaque triangle rasterization directly differentiable, enabling real-time rendering on laptops and mobile devices using standard depth-testing pipelines with quality exceeding 3DGS or triangle splatting under equivalent budgets.

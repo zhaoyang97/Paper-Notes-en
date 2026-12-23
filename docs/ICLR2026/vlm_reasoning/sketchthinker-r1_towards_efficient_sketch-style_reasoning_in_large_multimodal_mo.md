@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 84813c49fac2dc75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SketchThinker-R1: Towards Efficient Sketch-Style Reasoning in Large Multimodal Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 84813c49fac2dc75
 **Code**: https://github.com/Ruiyang-061X/SketchThinker-R1  
 **Area**: VLM Reasoning / Efficient Inference / Large Multimodal Models  
 **Keywords**: Sketch-style reasoning, Multimodal reasoning, Reinforcement Learning, Inference efficiency, Reward model  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/](https://en.papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/)  
 
 ## TL;DR
 SketchThinker-R1 introduces a three-stage pipeline—compressing long reasoning into sketches, training a SketchJudge reward model, and applying GRPO reinforcement learning—enabling Large Multimodal Models (LMMs) to significantly reduce intermediate reasoning tokens in visual question answering and logic/math/physics tasks while maintaining or improving accuracy.

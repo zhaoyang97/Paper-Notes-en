@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59fbd63ae1a69854
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/from_black-box_to_causal-box_towards_building_more_interpretable_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/from_black-box_to_causal-box_towards_building_more_interpretable_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Black-box to Causal-box: Towards Building More Interpretable Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21998](https://arxiv.org/abs/2510.21998)  
 **Code**: To be confirmed  
 **Area**: Causal Inference / Explainable AI
-**Keywords**: causal interpretability, counterfactual reasoning, concept-based models, structural causal models, interpretability-accuracy tradeoff
+**Keywords**: causal interpretability, counterfactual reasoning, concept-based models, structural causal models, interpretability-accuracy tradeoff  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/from_black-box_to_causal-box_towards_building_more_interpretable_models/](https://en.papernotes.org/NeurIPS2025/causal_inference/from_black-box_to_causal-box_towards_building_more_interpretable_models/)  
 
 ## TL;DR
 This paper proposes a formal definition of *causal interpretability*, proves that both black-box models and concept bottleneck models fail to satisfy this property, establishes a complete graphical criterion for identifying which model architectures can consistently answer counterfactual queries, and reveals a fundamental tradeoff between causal interpretability and predictive accuracy.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a14173108e150a42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/ptq161_low_bit_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/ptq161_low_bit_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # PTQ1.61: Push the Real Limit of Extremely Low-Bit Post-Training Quantization Methods for Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: a14173108e150a42
 **Code**: [zjq0455/PTQ1.61](https://github.com/zjq0455/PTQ1.61)  
 **Area**: Model Compression  
 **Keywords**: post-training quantization, low-bit, LLM compression, binarization, structured mask  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/ptq161_low_bit_quantization/](https://en.papernotes.org/ACL2025/model_compression/ptq161_low_bit_quantization/)  
 
 ## TL;DR
 

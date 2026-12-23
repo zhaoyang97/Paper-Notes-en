@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 07bcee586899fc81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compact and Compressible Representations for LLMs Using Structured Sparse Decomposition
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Structured Sparse Decomposition, LLM Compression, Weight Matrix Decomposition, Low-Rank Approximation, Sparse Representation
+**Keywords**: Structured Sparse Decomposition, LLM Compression, Weight Matrix Decomposition, Low-Rank Approximation, Sparse Representation  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/](https://en.papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/)  
 
 ## TL;DR
 This paper proposes a structured sparse decomposition method that decomposes the LLM weight matrix into a combination of a low-rank component and a structured sparse component. This achieves high compression ratios while maintaining model performance, enabling efficient deployment of large language models in resource-constrained environments.

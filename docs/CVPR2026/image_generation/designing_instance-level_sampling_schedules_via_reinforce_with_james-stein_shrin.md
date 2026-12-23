@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 514dcf8078c50fe1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing Instance-Level Sampling Schedules via REINFORCE with James-Stein Shrinkage
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.22177](https://arxiv.org/abs/2511.22177)  
 **Code**: TBD  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Sampling Schedule, REINFORCE, James-Stein Shrinkage, Dirichlet Policy, T2I Post-training
+**Keywords**: Sampling Schedule, REINFORCE, James-Stein Shrinkage, Dirichlet Policy, T2I Post-training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/](https://en.papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/)  
 
 ## TL;DR
 The authors propose learning a "per-prompt and per-noise customized sampling schedule" for frozen text-to-image samplers without modifying model weights. By using a one-shot Dirichlet policy to output the entire schedule in a single forward pass and employing James-Stein shrinkage as a REINFORCE reward baseline to reduce gradient variance, the method improves text-image alignment for SD/Flux at the same step counts. Specifically, it enables Flux to approach distilled Flux-Schnell performance in just 5 steps.

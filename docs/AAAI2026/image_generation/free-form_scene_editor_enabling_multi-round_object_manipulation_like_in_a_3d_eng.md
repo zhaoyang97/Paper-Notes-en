@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65a133ff9b7f5f2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/free-form_scene_editor_enabling_multi-round_object_manipulation_like_in_a_3d_eng/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/free-form_scene_editor_enabling_multi-round_object_manipulation_like_in_a_3d_eng/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free-Form Scene Editor: Enabling Multi-Round Object Manipulation like in a 3D Engine
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.13713](https://arxiv.org/abs/2511.13713)  
 **Code**: [https://github.com/FudanCVL/FFSE](https://github.com/FudanCVL/FFSE)  
 **Area**: Image Generation  
-**Keywords**: 3D-aware image editing, multi-round editing, autoregressive generation, diffusion models, object manipulation
+**Keywords**: 3D-aware image editing, multi-round editing, autoregressive generation, diffusion models, object manipulation  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/free-form_scene_editor_enabling_multi-round_object_manipulation_like_in_a_3d_eng/](https://en.papernotes.org/AAAI2026/image_generation/free-form_scene_editor_enabling_multi-round_object_manipulation_like_in_a_3d_eng/)  
 
 ## TL;DR
 FFSE is proposed—an autoregressive 3D-aware image editing framework based on video diffusion models. Combined with a hybrid dataset 3DObjectEditor (real + synthetic), it enables multi-round object translation, scaling, and rotation on real images, similar to a 3D engine. It simultaneously generates realistic background effects such as shadows, reflections, and occlusions, maintaining consistency across editing rounds. It significantly outperforms existing methods in both single-round and multi-round editing.

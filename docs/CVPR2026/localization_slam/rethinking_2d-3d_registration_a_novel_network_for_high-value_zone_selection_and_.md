@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4c8bfeb0c40bc09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking 2D-3D Registration: A Novel Network for High-Value Zone Selection and Representation Consistency Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Rethinking_2D-3D_Registration_A_Novel_Network_for_High-Value_Zone_Selection_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Image-to-point cloud registration, cross-modal matching, reinforcement learning zone selection, representation consistency, cluster alignment
+**Keywords**: Image-to-point cloud registration, cross-modal matching, reinforcement learning zone selection, representation consistency, cluster alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/](https://en.papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/)  
 
 ## TL;DR
 R23Net employs reinforcement learning to first select "high-value" regions on images and point clouds that are capable of producing high-quality matches and are suitable for dense matching (HZRS module). It then aligns the cross-modal representations of these regions using three sets of consistency constraints (ZRCA module). This elevates the registration recall (RR) from 68.4% to 77.0% on RGB-D Scenes v2, setting a new SOTA for image-to-point cloud registration.

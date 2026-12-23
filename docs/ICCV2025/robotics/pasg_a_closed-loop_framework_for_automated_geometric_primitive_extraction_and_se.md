@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6a16760ca0af11b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/pasg_a_closed-loop_framework_for_automated_geometric_primitive_extraction_and_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/pasg_a_closed-loop_framework_for_automated_geometric_primitive_extraction_and_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # PASG: A Closed-Loop Framework for Automated Geometric Primitive Extraction and Semantic Anchoring in Robotic Manipulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.05976](https://arxiv.org/abs/2508.05976)  
 **Code**: None  
 **Area**: Robotic Manipulation / Object Detection
-**Keywords**: Geometric Primitive Extraction, Semantic Anchoring, Robotic Manipulation, VLM, Closed-Loop Framework
+**Keywords**: Geometric Primitive Extraction, Semantic Anchoring, Robotic Manipulation, VLM, Closed-Loop Framework  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/pasg_a_closed-loop_framework_for_automated_geometric_primitive_extraction_and_se/](https://en.papernotes.org/ICCV2025/robotics/pasg_a_closed-loop_framework_for_automated_geometric_primitive_extraction_and_se/)  
 
 ## TL;DR
 

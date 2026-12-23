@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 69a70b4239b26878
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/shift-and-sum_quantization_for_visual_autoregressive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/shift-and-sum_quantization_for_visual_autoregressive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shift-and-Sum Quantization for Visual Autoregressive Models
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 69a70b4239b26878
 **Code**: Not disclosed (Project Page: http://cvlab.yonsei.ac.kr/projects/Shift-and-Sum/)  
 **Area**: Model Compression / Visual Autoregressive Models / Post-Training Quantization  
 **Keywords**: Post-Training Quantization, Visual Autoregressive Models, Shift-and-Sum, Calibration Data Resampling, Attention Quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/shift-and-sum_quantization_for_visual_autoregressive_models/](https://en.papernotes.org/ICLR2026/model_compression/shift-and-sum_quantization_for_visual_autoregressive_models/)  
 
 ## TL;DR
 

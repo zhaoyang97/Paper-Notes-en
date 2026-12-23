@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8256fa9199d0a18e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/flow_matching_for_multimodal_distributions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/flow_matching_for_multimodal_distributions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Matching for Multimodal Distributions
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8256fa9199d0a18e
 **Code**: https://mm-flow.github.io  
 **Area**: Image Generation / Flow Matching  
 **Keywords**: Flow Matching, Multimodal Distributions, Gaussian Mixture Source, Mode Coupling, DINOv2 Latent Space  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/flow_matching_for_multimodal_distributions/](https://en.papernotes.org/CVPR2026/image_generation/flow_matching_for_multimodal_distributions/)  
 
 ## TL;DR
 When adopting a vision foundation model (DINOv2-B) as a tokenizer, the latent space naturally exhibits a multimodal "union of manifolds" structure. This paper uses a Gaussian Mixture Model (GMM) fitted to the target distribution as the source distribution and performs data pairing based on the "nearest mode" (mode coupling). This ensures that probability mass is transported locally, accelerating flow matching training convergence by 30×, reducing sampling steps to 1/5, and achieving FID=2.74 on unconditional ImageNet256 generation (80 epochs).

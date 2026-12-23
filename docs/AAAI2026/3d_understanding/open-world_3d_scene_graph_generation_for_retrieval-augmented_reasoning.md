@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 106f23a20c75badd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/open-world_3d_scene_graph_generation_for_retrieval-augmented_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/open-world_3d_scene_graph_generation_for_retrieval-augmented_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-World 3D Scene Graph Generation for Retrieval-Augmented Reasoning
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.05894](https://arxiv.org/abs/2511.05894)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Scene Graph, Open-World, Retrieval-Augmented Reasoning, Vision-Language Models, Embodied Interaction
+**Keywords**: 3D Scene Graph, Open-World, Retrieval-Augmented Reasoning, Vision-Language Models, Embodied Interaction  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/open-world_3d_scene_graph_generation_for_retrieval-augmented_reasoning/](https://en.papernotes.org/AAAI2026/3d_understanding/open-world_3d_scene_graph_generation_for_retrieval-augmented_reasoning/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e7f48cf04ac45d7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/omnivggt_omni-modality_driven_visual_geometry_grounded_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/omnivggt_omni-modality_driven_visual_geometry_grounded_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniVGGT: Omni-Modality Driven Visual Geometry Grounded Transformer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e7f48cf04ac45d7e
 **Code**: https://livioni.github.io/OmniVGGT-official/ (Project Page)  
 **Area**: Others  
 **Keywords**: 3D Foundation Model, Multi-modal Geometric Priors, Zero-Convolution Injection, Random Modality Fusion, VLA  
+**Web**: [https://en.papernotes.org/CVPR2026/others/omnivggt_omni-modality_driven_visual_geometry_grounded_transformer/](https://en.papernotes.org/CVPR2026/others/omnivggt_omni-modality_driven_visual_geometry_grounded_transformer/)  
 
 ## TL;DR
 OmniVGGT introduces a lightweight GeoAdapter to feed-forward 3D foundation models like VGGT, enabling the model to flexibly incorporate an **arbitrary number** of auxiliary geometric modalities (depth, camera intrinsics/poses) during both training and inference. Even with RGB-only input, Ours outperforms VGGT; with auxiliary information, performance gains are substantial, and its integration into VLA models enhances robotic manipulation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43d3df134a18b686
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAlignDiff: Automatic Tooth Alignment assisted by Diffusion-based Transformation Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TAlignDiff_Automatic_Tooth_Alignment_assisted_by_Diffusion-based_Transformation_Learning_CVPR_2026_paper.html)  
 **Code**: None (claimed to be open-sourced after acceptance)  
 **Area**: Medical Imaging / 3D Vision  
-**Keywords**: Automatic tooth alignment, orthodontics, point cloud regression, diffusion models, transformation matrix
+**Keywords**: Automatic tooth alignment, orthodontics, point cloud regression, diffusion models, transformation matrix  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/](https://en.papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/)  
 
 ## TL;DR
 TAlignDiff utilizes a Point Cloud Regression Network (PRN) to directly predict a $4\times4$ transformation matrix for each tooth from preoperative point clouds. Simultaneously, a lightweight Diffusion Transformation Model Denoising (DTMD) module learns the latent distribution of "clinically valid transformation matrices." By employing a contrastive denoising loss to pull the regression output toward this distribution, the model constrains the statistical properties of the transformation matrices beyond mere geometric alignment, achieving TRE/AAE errors superior to existing methods.

@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 01f05241a45ac88e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # P$^{3}$: Joint Program-and-Proof Planning for Verified Code Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 01f05241a45ac88e
 **OpenReview**: [https://openreview.net/forum?id=hIC9ua4c4q](https://openreview.net/forum?id=hIC9ua4c4q)  
 **Code**: [https://figshare.com/s/2ab7020cacaffcf0d258](https://figshare.com/s/2ab7020cacaffcf0d258)  
 **Area**: Code Intelligence  
-**Keywords**: formal verification, code generation, joint planning, Lean 4, proof guidance
+**Keywords**: formal verification, code generation, joint planning, Lean 4, proof guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/](https://en.papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/)  
 
 ## TL;DR
 Addressing the structural mismatch in decoupled "program-then-proof" pipelines, $P^3$ introduces joint program-and-proof planning that co-derives computational decomposition and bridging predicates prior to elaboration, achieving superior solve rates and efficiency across Lean 4 benchmarks including the new repository-grounded Lean4Commit0.

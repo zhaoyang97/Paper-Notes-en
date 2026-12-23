@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4c948db8d8fa095
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/memoir_lifelong_model_editing_with_minimal_overwrite_and_informed_retention_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/memoir_lifelong_model_editing_with_minimal_overwrite_and_informed_retention_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEMOIR: Lifelong Model Editing with Minimal Overwrite and Informed Retention for LLMs
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.07899](https://arxiv.org/abs/2506.07899)  
 **Code**: [https://github.com/qym7/MEMOIR](https://github.com/qym7/MEMOIR)  
 **Area**: LLM Pretraining  
-**Keywords**: Model Editing, Lifelong Learning, Sparse Masking, Residual Memory, Catastrophic Forgetting
+**Keywords**: Model Editing, Lifelong Learning, Sparse Masking, Residual Memory, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/memoir_lifelong_model_editing_with_minimal_overwrite_and_informed_retention_for_/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/memoir_lifelong_model_editing_with_minimal_overwrite_and_informed_retention_for_/)  
 
 ## TL;DR
 MEMOIR introduces a framework that incorporates zero-initialized residual memory matrices into FFN layers, employs TopHash-based sparse masks to confine each edit to a distinct subset of memory parameters, and at inference time conditionally activates stored knowledge by measuring mask overlap. The approach achieves an optimal balance among reliability, generalization, and locality across 15,000 sequential edits.

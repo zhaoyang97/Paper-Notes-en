@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7639f4f13f69baf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/) for clean math rendering, diagrams, and cross-venue search.
+
 # XTransfer: Modality-Agnostic Few-Shot Model Transfer for Human Sensing at the Edge
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 7639f4f13f69baf6
 **Code**: https://github.com/zhangy10/XTransfer  
 **Area**: Human Understanding / Human Sensing / Edge Intelligence  
 **Keywords**: human sensing, few-shot transfer, cross-modality, edge deployment, layer recombining  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/](https://en.papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/)  
 
 ## TL;DR
 XTransfer targets human sensing tasks on edge devices by transferring pre-trained models from any modality (image, text, audio, or sensors) using limited target sensor data. It mitigates cross-modality feature misalignment through layer-wise model repairing and resource-constrained layer recombining, simultaneously improving few-shot accuracy and edge deployment efficiency.

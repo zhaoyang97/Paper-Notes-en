@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71a660e797740617
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniMRSeg: Unified Modality-Relax Segmentation via Hierarchical Self-Supervised Compensation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16170](https://arxiv.org/abs/2509.16170)  
 **Code**: [GitHub](https://github.com/Xiaoqi-Zhao-DLUT/UniMRSeg)  
 **Area**: Medical Imaging / Multimodal Segmentation
-**Keywords**: Missing modality segmentation, self-supervised compensation, contrastive learning, reverse attention adapter, unified parameters
+**Keywords**: Missing modality segmentation, self-supervised compensation, contrastive learning, reverse attention adapter, unified parameters  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/](https://en.papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/)  
 
 ## TL;DR
 

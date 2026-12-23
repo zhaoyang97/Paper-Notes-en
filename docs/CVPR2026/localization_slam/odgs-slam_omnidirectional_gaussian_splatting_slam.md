@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 907ae3fca6293795
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODGS-SLAM: Omnidirectional Gaussian Splatting SLAM
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html)  
 **Code**: TBD (Authors state source code and datasets will be released; contact authors for links)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: SLAM, Omnidirectional Camera, 3D Gaussian Splatting, Equirectangular Projection, Keyframe Management
+**Keywords**: SLAM, Omnidirectional Camera, 3D Gaussian Splatting, Equirectangular Projection, Keyframe Management  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/](https://en.papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/)  
 
 ## TL;DR
 ODGS-SLAM is the first system to utilize 3D Gaussian Splatting (3DGS) as a unified representation for omnidirectional (360° panoramic) camera SLAM. It complements the 3DGS-SLAM backpropagation pipeline with analytical gradients for camera poses under equirectangular projection, counteracts equator-pole distortion using latitude weighting, and suppresses memory usage through a graph-analysis-based keyframe removal strategy. Consequently, it achieves simultaneous camera tracking and dense mapping on panoramic inputs, with tracking accuracy (ATE RMSE) statistically significantly superior to existing omnidirectional and perspective 3DGS-SLAM methods.

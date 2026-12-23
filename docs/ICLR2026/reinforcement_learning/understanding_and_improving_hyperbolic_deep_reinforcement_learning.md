@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9d9f7baf10dd082
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Improving Hyperbolic Deep Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.14202](https://arxiv.org/abs/2512.14202)  
 **Code**: [GitHub](https://github.com/Probabilistic-and-Interactive-ML/hyper-rl)  
 **Area**: Reinforcement Learning  
-**Keywords**: hyperbolic geometry, PPO, gradient analysis, RMSNorm, categorical value loss
+**Keywords**: hyperbolic geometry, PPO, gradient analysis, RMSNorm, categorical value loss  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/)  
 
 ## TL;DR
 Through closed-form gradient analysis, this work reveals the root causes of PPO trust region failure in hyperbolic deep RL: conformal factor explosion and large-norm embeddings. A four-component solution, Hyper++ (RMSNorm + learnable scaling + HL-Gauss + Hyperboloid), is proposed, comprehensively outperforming previous baselines across 16 ProcGen environments and Atari-5.

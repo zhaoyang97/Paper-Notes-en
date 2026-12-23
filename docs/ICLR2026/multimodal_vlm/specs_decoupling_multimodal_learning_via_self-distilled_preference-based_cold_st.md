@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21c605aef7247680
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPECS: Decoupling Multimodal Learning via Self-distilled Preference-based Cold Start
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 21c605aef7247680
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal reasoning, preference cold start, self-distillation, DPO, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/](https://en.papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/)  
 
 ## TL;DR
 SPECS redesigns the cold start phase of multimodal large models before entering RLVR: it first constructs preference pairs that distinguish only the output paradigm through self-distillation, then uses DPO+SFT loss for format pre-alignment, and finally applies GRPO for deep reasoning. This approach achieves better generalization, training stability, and multimodal reasoning performance than traditional SFT cold starts.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2eb849d4de4151b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elastic Weight Consolidation for Knowledge Graph Continual Learning: An Empirical Evaluation
 
 **Conference**: NeurIPS 2025 (NORA Workshop)  
 **arXiv**: [2512.01890](https://arxiv.org/abs/2512.01890)  
 **Code**: None  
 **Area**: Graph Learning  
-**Keywords**: Continual Learning, Knowledge Graphs, Elastic Weight Consolidation, Catastrophic Forgetting, Link Prediction
+**Keywords**: Continual Learning, Knowledge Graphs, Elastic Weight Consolidation, Catastrophic Forgetting, Link Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/](https://en.papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/)  
 
 ## TL;DR
 This paper systematically evaluates Elastic Weight Consolidation (EWC) for continual learning of TransE knowledge graph embeddings on FB15k-237, finding that EWC reduces catastrophic forgetting from 12.62% to 6.85% (a 45.7% reduction), and reveals that task partitioning strategy (relation-based vs. random) has a substantial impact on forgetting metrics (a difference of 9.8 percentage points).

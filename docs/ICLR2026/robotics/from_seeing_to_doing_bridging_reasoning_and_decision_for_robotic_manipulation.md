@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f40d8bde13a772d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f40d8bde13a772d7
 **Code**: Project Page (Mentioned in the paper, repository to be confirmed)  
 **Area**: Robotic Manipulation / Embodied AI / VLA / Spatial Reasoning  
 **Keywords**: Vision-Language-Action, Spatial Reasoning, Visual Chain-of-Thought, Visual Affordance, Zero-shot Manipulation, Affordance  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/](https://en.papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/)  
 
 ## TL;DR
 FSD transforms the task of "predicting grasp points/trajectories" in robotic manipulation into an **explicit spatial reasoning process**: it first utilizes a spatial relationship graph for visual Chain-of-Thought (SrCoT) and then generates embodiment-agnostic intermediate visual affordances (affordance boxes/points + visual trajectories). This enables zero-shot manipulation without fine-tuning and significantly outperforms affordance baselines across 8 spatial reasoning benchmarks and real-world tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cfdbdec10f04dd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/stealthy_backdoor_attack_in_self-supervised_learning_vision_encoders_for_large_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/stealthy_backdoor_attack_in_self-supervised_learning_vision_encoders_for_large_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # BadVision: Stealthy Backdoor Attack in Self-Supervised Learning Vision Encoders for Large Vision Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.18290](https://arxiv.org/abs/2502.18290)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Backdoor attack, Self-supervised learning vision encoder, Large vision-language model, Security, Adversarial perturbation
+**Keywords**: Backdoor attack, Self-supervised learning vision encoder, Large vision-language model, Security, Adversarial perturbation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/stealthy_backdoor_attack_in_self-supervised_learning_vision_encoders_for_large_v/](https://en.papernotes.org/CVPR2025/multimodal_vlm/stealthy_backdoor_attack_in_self-supervised_learning_vision_encoders_for_large_v/)  
 
 ## TL;DR
 

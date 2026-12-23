@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5c3188ff0ab4c2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/recurrent_attention-based_token_selection_for_efficient_streaming_video-llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/recurrent_attention-based_token_selection_for_efficient_streaming_video-llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recurrent Attention-based Token Selection for Efficient Streaming Video-LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17364](https://arxiv.org/abs/2510.17364)  
 **Code**: Unavailable  
 **Area**: Model Compression
-**Keywords**: Streaming video understanding, visual token compression, attention-based selection, long video, Video-LLM
+**Keywords**: Streaming video understanding, visual token compression, attention-based selection, long video, Video-LLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/recurrent_attention-based_token_selection_for_efficient_streaming_video-llms/](https://en.papernotes.org/NeurIPS2025/model_compression/recurrent_attention-based_token_selection_for_efficient_streaming_video-llms/)  
 
 ## TL;DR
 

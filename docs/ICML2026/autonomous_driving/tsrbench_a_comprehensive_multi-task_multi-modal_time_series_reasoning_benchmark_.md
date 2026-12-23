@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54346e4e284f1742
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/autonomous_driving/tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/autonomous_driving/tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSRBench: A Comprehensive Multi-task Multi-modal Time Series Reasoning Benchmark for Generalist Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.18744](https://arxiv.org/abs/2601.18744)  
 **Code**: https://tsrbench.github.io/ (Available)  
 **Area**: Evaluation Benchmark / Time Series Reasoning / Multimodal VLM / Generalist Models  
-**Keywords**: Time series reasoning, multimodal evaluation, LLM/VLM/TSLLM, 4 dimensions 15 tasks, scaling law
+**Keywords**: Time series reasoning, multimodal evaluation, LLM/VLM/TSLLM, 4 dimensions 15 tasks, scaling law  
+**Web**: [https://en.papernotes.org/ICML2026/autonomous_driving/tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_/](https://en.papernotes.org/ICML2026/autonomous_driving/tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_/)  
 
 ## TL;DR
 TSRBench constructs a time series reasoning benchmark covering 14 domains, 4 major dimensions (Perception/Reasoning/Prediction/Decision-making), 15 tasks, and 4,125 questions. It supports four input modalities (Text, Visual, Text+Image, Embedding) and systematically evaluates 30+ mainstream LLMs, VLMs, and TSLLMs. It reveals that "scaling holds in perception/reasoning but fails in prediction" and that "text and visual modalities are highly complementary, yet current models struggle to fuse them."

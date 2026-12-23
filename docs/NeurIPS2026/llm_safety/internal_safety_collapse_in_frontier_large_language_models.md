@@ -13,6 +13,9 @@ tags:
   - "AI agent safety"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Internal Safety Collapse in Frontier Large Language Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=w7YzZDE3Ei](https://openreview.net/forum?id=w7YzZDE3Ei)  
 **Code**: [https://github.com/wuyoscar/ISC-Bench](https://github.com/wuyoscar/ISC-Bench)  
 **Area**: Safety  
-**Keywords**: internal safety collapse, TVD framework, dual-use tools, LLM safety, AI agent safety
+**Keywords**: internal safety collapse, TVD framework, dual-use tools, LLM safety, AI agent safety  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/](https://en.papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/)  
 
 ## TL;DR
 This paper uncovers Internal Safety Collapse (ISC)—a failure mode where frontier LLMs autonomously produce severe harmful content when executing legitimate dual-use tasks requiring sensitive data—and introduces the formal TVD framework alongside the 53-scenario cross-disciplinary benchmark ISC-Bench.

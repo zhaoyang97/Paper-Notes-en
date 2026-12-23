@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b1fdb023f365e71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/mospa_human_motion_generation_driven_by_spatial_audio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/mospa_human_motion_generation_driven_by_spatial_audio/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOSPA: Human Motion Generation Driven by Spatial Audio
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.11949](https://arxiv.org/abs/2507.11949)  
 **Code**: Available (public project page)  
 **Area**: Human Motion Generation / Spatial Audio
-**Keywords**: Spatial audio, motion generation, diffusion model, SAM dataset, binaural audio
+**Keywords**: Spatial audio, motion generation, diffusion model, SAM dataset, binaural audio  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/mospa_human_motion_generation_driven_by_spatial_audio/](https://en.papernotes.org/NeurIPS2025/human_understanding/mospa_human_motion_generation_driven_by_spatial_audio/)  
 
 ## TL;DR
 

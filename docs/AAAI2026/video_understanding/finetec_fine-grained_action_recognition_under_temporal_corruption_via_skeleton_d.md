@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1c8e7389f918c03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/finetec_fine-grained_action_recognition_under_temporal_corruption_via_skeleton_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/finetec_fine-grained_action_recognition_under_temporal_corruption_via_skeleton_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineTec: Fine-Grained Action Recognition Under Temporal Corruption via Skeleton Decomposition and Sequence Completion
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.25067](https://arxiv.org/abs/2512.25067)  
 **Code**: [Project Page](https://smartdianlab.github.io/projects-FineTec/)  
 **Area**: Video Understanding
-**Keywords**: Fine-grained action recognition, temporal corruption, skeleton decomposition, Lagrangian dynamics, sequence completion
+**Keywords**: Fine-grained action recognition, temporal corruption, skeleton decomposition, Lagrangian dynamics, sequence completion  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/finetec_fine-grained_action_recognition_under_temporal_corruption_via_skeleton_d/](https://en.papernotes.org/AAAI2026/video_understanding/finetec_fine-grained_action_recognition_under_temporal_corruption_via_skeleton_d/)  
 
 ## TL;DR
 

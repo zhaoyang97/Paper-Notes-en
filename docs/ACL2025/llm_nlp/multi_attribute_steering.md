@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca7a4606faea2200
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Attribute Steering of Language Models via Targeted Intervention
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12446](https://arxiv.org/abs/2502.12446)  
 **Code**: [https://github.com/duykhuongnguyen/MAT-Steer](https://github.com/duykhuongnguyen/MAT-Steer)  
 **Area**: LLM / NLP  
-**Keywords**: inference-time intervention, steering vectors, multi-attribute alignment, gating mechanism, representation alignment
+**Keywords**: inference-time intervention, steering vectors, multi-attribute alignment, gating mechanism, representation alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/](https://en.papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/)  
 
 ## TL;DR
 This paper proposes MAT-Steer, which achieves precise, simultaneous inference-time intervention for multiple LLM attributes (e.g., truthfulness, toxicity, bias) via an attribute-aware token-level gating mechanism and orthogonality constraints, comprehensively outperforming existing ITI and fine-tuning methods on QA and generation tasks.

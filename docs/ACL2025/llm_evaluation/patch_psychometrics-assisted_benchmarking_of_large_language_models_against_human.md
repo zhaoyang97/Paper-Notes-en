@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 642e515d5f5071c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/) for clean math rendering, diagrams, and cross-venue search.
+
 # PATCH: Psychometrics-Assisted Benchmarking of LLMs Against Human Populations
 
 **Conference**: ACL 2025  
 **arXiv**: [2404.01799](https://arxiv.org/abs/2404.01799)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: psychometrics, IRT, TIMSS, human-LLM comparison, benchmarking
+**Keywords**: psychometrics, IRT, TIMSS, human-LLM comparison, benchmarking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/](https://en.papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/)  
 
 ## TL;DR
 Proposes the PATCH framework, which introduces Item Response Theory (IRT 3PL/2PL models) from psychometrics into LLM benchmarking. By comparing GPT-4V, Gemini-Pro-Vision, and Qwen-VL with human populations on the TIMSS 2011 eighth-grade mathematics test (88 questions, 56 countries/regions), it finds that IRT ability estimations differ significantly from simple accuracy rankings, with GPT-4V ranking in the same bracket as students from South Korea, Singapore, and Chinese Taipei. Additionally, four high-quality datasets are released (TIMSS 2011 & 2008 Mathematics/Science/Physics).

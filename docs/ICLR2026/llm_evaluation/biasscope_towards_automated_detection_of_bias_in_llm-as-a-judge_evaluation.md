@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b43d8d374b4a9365
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiasScope: Towards Automated Detection of Bias in LLM-as-a-Judge Evaluation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.09383](https://arxiv.org/abs/2602.09383)  
 **Code**: [https://github.com](https://github.com) (Available, includes code and JudgeBench-Pro data)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-as-a-Judge, Bias Discovery, Evaluation Robustness, Automated Bias Mining, JudgeBench-Pro
+**Keywords**: LLM-as-a-Judge, Bias Discovery, Evaluation Robustness, Automated Bias Mining, JudgeBench-Pro  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/](https://en.papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/)  
 
 ## TL;DR
 Proposes BiasScope, a fully LLM-driven iterative framework that automatically discovers latent unknown biases in LLM-as-a-Judge at scale. Based on this, it constructs the more challenging JudgeBench-Pro benchmark, where even strong LLM evaluators exhibit error rates exceeding 50%.

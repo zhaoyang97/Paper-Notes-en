@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: afdfcb3ac514f10b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Induced Information for Rerooting Levin Tree Search
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30664](https://arxiv.org/abs/2605.30664)  
 **Code**: Not yet released  
 **Area**: Reinforcement Learning / Learning-guided Search / Planning  
-**Keywords**: Levin Tree Search, rerooting, Leiden clustering, heuristics, sub-task decomposition
+**Keywords**: Levin Tree Search, rerooting, Leiden clustering, heuristics, sub-task decomposition  
+**Web**: [https://en.papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/](https://en.papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/)  
 
 ## TL;DR
 Within the $\sqrt{\mathrm{lts}}$ framework, the authors propose three "rerooters"—global Leiden clustering, local heuristic cost-to-go, and an additive mixture of both—to automatically allocate search effort to implicit sub-tasks based on state-space structure and goal distance. This approach avoids expensive explicit sub-goal generation models like HIPS-$\varepsilon$ / SGPS, achieving SOTA in online training sample efficiency and test-time expansion counts on complex domains such as BoulderDash and CraftWorld.

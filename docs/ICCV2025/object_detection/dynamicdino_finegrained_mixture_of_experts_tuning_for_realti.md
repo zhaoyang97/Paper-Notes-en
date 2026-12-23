@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 773858ab03b0ebf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic-DINO: Fine-Grained Mixture of Experts Tuning for Real-time Open-Vocabulary Object Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.17436](https://arxiv.org/abs/2507.17436)  
 **Code**: [https://github.com/wengminghe/Dynamic-DINO](https://github.com/wengminghe/Dynamic-DINO)  
 **Area**: Object Detection / Open-Vocabulary / MoE
-**Keywords**: Mixture of Experts, open-vocabulary detection, Grounding DINO, fine-grained expert decomposition, dynamic inference
+**Keywords**: Mixture of Experts, open-vocabulary detection, Grounding DINO, fine-grained expert decomposition, dynamic inference  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/](https://en.papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/)  
 
 ## TL;DR
 This work is the first to introduce Mixture of Experts into real-time open-vocabulary object detectors. Through MoE-Tuning, it extends Grounding DINO 1.5 Edge from a dense model into a dynamic inference framework, proposing fine-grained expert decomposition and a pretrained weight allocation strategy. Using only 1.56M open-source data, the resulting model surpasses the original version trained on 20M private data.

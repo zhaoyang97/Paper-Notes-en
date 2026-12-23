@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 20e79cf5e391a575
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/information_retrieval/aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/information_retrieval/aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Information Capacity Between Vision and Language via Dense-to-Sparse Feature Distillation
 
 **Conference**: ICCV 2025
 **Code**: [https://d2s-vse.github.io](https://d2s-vse.github.io)  
 **Area**: Information Retrieval
-**Keywords**: Image-text matching, visual-semantic embedding, information capacity, dense-to-sparse distillation, cross-modal retrieval
+**Keywords**: Image-text matching, visual-semantic embedding, information capacity, dense-to-sparse distillation, cross-modal retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/information_retrieval/aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe/](https://en.papernotes.org/ICCV2025/information_retrieval/aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe/)  
 
 ## TL;DR
 

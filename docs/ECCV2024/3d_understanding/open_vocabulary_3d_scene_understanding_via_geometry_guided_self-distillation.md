@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 10900d37e2e1a2c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open Vocabulary 3D Scene Understanding via Geometry Guided Self-Distillation
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 10900d37e2e1a2c0
 **Code**: [GitHub](https://github.com/Wang-pengfei/GGSD)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Open-vocabulary 3D scene understanding, self-distillation, geometric priors, knowledge distillation, superpoints  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/](https://en.papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bd9b80f0e636b5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemiGDA: Generative Dual-distribution Alignment for Semi-Supervised Medical Image Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.23274](https://arxiv.org/abs/2604.23274)  
 **Code**: https://github.com/taozh2017/SemiGDA (Available)  
 **Area**: Medical Image / Semi-supervised Segmentation / Generative Segmentation  
-**Keywords**: Semi-supervised medical segmentation, generative segmentation, latent space distribution alignment, Stable Diffusion VAE, consistency learning
+**Keywords**: Semi-supervised medical segmentation, generative segmentation, latent space distribution alignment, Stable Diffusion VAE, consistency learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/](https://en.papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/)  
 
 ## TL;DR
 SemiGDA shifts semi-supervised medical image segmentation from a "pixel-wise discriminative" to a "generative" paradigm. By utilizing two structurally distinct encoders to model and align the latent space prior distributions of images and masks, and leveraging a frozen Stable Diffusion VAE decoder equipped with lightweight skip adapters to "generate" masks, the method outperforms 11 SOTA semi-supervised approaches across four types of datasets (colonoscopy, dermoscopy, pathology, ultrasound) under 10%/30% label settings (e.g., surpassing the second-best by 10 points in Dice on BUSI with 10% labels).

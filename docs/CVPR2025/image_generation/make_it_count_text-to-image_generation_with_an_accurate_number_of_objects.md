@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc97000ede317c59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Make It Count: Text-to-Image Generation with an Accurate Number of Objects
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.10210](https://arxiv.org/abs/2406.10210)  
 **Code**: Yes (Project Page)  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Text-to-Image Generation, Counting Accuracy, Object Quantity Control, Diffusion Models, Attention Mechanism
+**Keywords**: Text-to-Image Generation, Counting Accuracy, Object Quantity Control, Diffusion Models, Attention Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/](https://en.papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/)  
 
 ## TL;DR
 This paper proposes CountGen, an approach that isolates and counts object instances by identifying features carrying object identity information in the denoising process of diffusion models, and trains a layout prediction model to mitigate under-generation, enabling accurate object-counting text-to-image generation without relying on external layout generators.

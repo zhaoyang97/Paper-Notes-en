@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f397f90ee737f3f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direct 3D-Aware Object Insertion via Decomposed Visual Proxies
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.06601](https://arxiv.org/abs/2606.06601)  
 **Code**: https://gong1130.github.io/DIRECT (Project Page)  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Object Insertion, Pose Controllable, 3D Visual Proxy, Decoupled Injection, Diffusion Models, LoRA
+**Keywords**: Object Insertion, Pose Controllable, 3D Visual Proxy, Decoupled Injection, Diffusion Models, LoRA  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/](https://en.papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/)  
 
 ## TL;DR
 DIRECT upgrades "object insertion" from 2D inpainting to a **pose-controllable** task: it first lifts a reference image into an interactive 3D proxy using an off-the-shelf image-to-3D model, renders dense geometric condition maps based on user-specified 6-DoF poses, and then injects "geometry, appearance, and context" conditions into the diffusion model via **decomposed independent pathways**. This ensures strict adherence to specified 3D poses while preserving reference appearance and achieving harmonious background integration, outperforming previous methods in both geometric controllability and visual quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39190438d2bbd1b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/memorization_a_close_look_at_books/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/memorization_a_close_look_at_books/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memorization: A Close Look at Books
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.12549](https://arxiv.org/abs/2504.12549)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: LLM memorization, training data extraction, copyright, fine-tuning extraction, LoRA weight analysis
+**Keywords**: LLM memorization, training data extraction, copyright, fine-tuning extraction, LoRA weight analysis  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/memorization_a_close_look_at_books/](https://en.papernotes.org/ACL2025/model_compression/memorization_a_close_look_at_books/)  
 
 ## TL;DR
 

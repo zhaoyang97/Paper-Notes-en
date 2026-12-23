@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: f9892a02c5d222c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/hallucination/steer_llm_latents_for_hallucination_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/hallucination/steer_llm_latents_for_hallucination_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steer LLM Latents for Hallucination Detection
 
 **Conference**: ICML 2025  
@@ -21,6 +24,7 @@ content_hash: f9892a02c5d222c5
 **Code**: -  
 **Area**: Hallucination Detection  
 **Keywords**: steering vector, hallucination detection, optimal transport, pseudo-labeling, TSV  
+**Web**: [https://en.papernotes.org/ICML2025/hallucination/steer_llm_latents_for_hallucination_detection/](https://en.papernotes.org/ICML2025/hallucination/steer_llm_latents_for_hallucination_detection/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1aa966383682288f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critique-RL: Training Language Models for Critiquing Through Two-Stage Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1aa966383682288f
 **Code**: [https://github.com/WooooDyy/Critique-RL](https://github.com/WooooDyy/Critique-RL)  
 **Area**: Reinforcement Learning / LLM Scalable Oversight  
 **Keywords**: critique model, scalable oversight, two-stage RL, discriminability, helpfulness, actor-critic  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/](https://en.papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/)  
 
 ## TL;DR
 Critique-RL employs an online RL scheme to train "critique models" without relying on annotations from stronger supervisors. It first stabilizes discriminability using direct rule-based rewards, then enhances helpfulness via indirect rewards based on refinement accuracy while maintaining discriminability through regularization, enabling weak models to produce accurate and helpful feedback.

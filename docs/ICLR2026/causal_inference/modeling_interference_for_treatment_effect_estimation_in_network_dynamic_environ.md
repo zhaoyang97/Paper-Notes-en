@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 365a8f5affd2c44b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Interference for Treatment Effect Estimation in Network Dynamic Environment
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 365a8f5affd2c44b
 **Code**: To be confirmed  
 **Area**: Causal Inference / Network Treatment Effect Estimation  
 **Keywords**: Treatment Effect Estimation, Interference (Spillover), Dynamic Networks, Hidden Confounding, Causal Identifiability  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/](https://en.papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/)  
 
 ## TL;DR
 Addressing the dual challenges of "dynamic networks + neighbor interference," this paper defines a new identifiable estimator, CATE-ID, and proposes the DSPNET framework. It utilizes GCN+RNN to capture time-varying hidden confounders, models spillover effects with data-driven interference representations, and balances confounding representations via a Gradient Reversal Layer (GRL) to achieve unbiased estimation of individual treatment effects from observational dynamic network data.

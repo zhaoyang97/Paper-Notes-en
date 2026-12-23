@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7f4b3504dd69353
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligned Agents, Biased Swarm: Measuring Bias Amplification in Multi-Agent Systems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mo7u21GoQv](https://openreview.net/forum?id=mo7u21GoQv)  
 **Code**: https://github.com/weizhihao1/MAS-Bias  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Bias Amplification, Echo Chamber effect, Discrim-Eval-Open, Gini Coefficient
+**Keywords**: Multi-Agent Systems, Bias Amplification, Echo Chamber effect, Discrim-Eval-Open, Gini Coefficient  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/](https://en.papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/)  
 
 ## TL;DR
 This paper utilizes an open-ended bias benchmark, Discrim-Eval-Open, based on forced three-choice questions to model Multi-Agent Systems (MAS) as directed acyclic graphs. By using the Gini coefficient to track the "amplification rate" of bias across layers, it systematically demonstrates a counter-intuitive conclusion: while it is often assumed that multi-agent collaboration "dilutes" bias, various role specializations, complex topologies, and deepened iterations actually amplify minor random preferences in individual models into systemic discrimination against groups. Even neutral external information can trigger intense polarization.

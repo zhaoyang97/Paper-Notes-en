@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02bb16e04720dda4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed
 
 **Conference**: ICML 2025  
 **arXiv**: [2406.04443](https://arxiv.org/abs/2406.04443)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Gradient Clipping, Adam, AdaGrad, Heavy-Tailed Noise, High-Probability Convergence
+**Keywords**: Gradient Clipping, Adam, AdaGrad, Heavy-Tailed Noise, High-Probability Convergence  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/](https://en.papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/)  
 
 ## TL;DR
 This paper proves that the high-probability convergence of AdaGrad/Adam under heavy-tailed noise can be poor (with polynomial dependence on the confidence level) and demonstrates that gradient clipping resolves this issue—specifically, Clip-AdaGrad-Norm and Clip-Adam-Norm achieve high-probability convergence bounds with polylogarithmic dependence on the confidence level under heavy-tailed noise, which are then extended to delayed stepsizes versions.

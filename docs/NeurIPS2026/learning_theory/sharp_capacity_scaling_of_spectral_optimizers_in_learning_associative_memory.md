@@ -12,6 +12,9 @@ tags:
   - "Critical Batch Size"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharp Capacity Scaling of Spectral Optimizers in Learning Associative Memory
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=oNlQTzdbf5](https://openreview.net/forum?id=oNlQTzdbf5)  
 **Paper**: [https://arxiv.org/abs/2603.26554](https://arxiv.org/abs/2603.26554)  
 **Area**: Learning Theory  
-**Keywords**: Spectral Optimizers, Muon, Associative Memory, Scaling Laws, Critical Batch Size
+**Keywords**: Spectral Optimizers, Muon, Associative Memory, Scaling Laws, Critical Batch Size  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/](https://en.papernotes.org/NeurIPS2026/learning_theory/sharp_capacity_scaling_of_spectral_optimizers_in_learning_associative_memory/)  
 
 ## TL;DR
 This paper rigorously establishes sharp capacity scaling laws for the spectral optimizer Muon on linear associative memory under non-orthogonal Gaussian embeddings and power-law frequencies, proving that one step of Muon recovers $\widetilde{\Theta}(d^{1+\frac{1}{2\alpha}})$ items—matching second-order Newton's method using only first-order information—while saturating at a substantially larger critical batch size.

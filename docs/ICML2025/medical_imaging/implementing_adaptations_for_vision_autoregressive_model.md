@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: eb04a24acf1927e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implementing Adaptations for Vision AutoRegressive Model
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.11441](https://arxiv.org/abs/2507.11441)  
 **Code**: [https://github.com/sprintml/finetuning_var_dp](https://github.com/sprintml/finetuning_var_dp)  
 **Area**: Medical Imaging  
-**Keywords**: Vision AutoRegressive, VAR fine-tuning, LoRA, differential privacy, parameter-efficient fine-tuning, image generation, DiffFit
+**Keywords**: Vision AutoRegressive, VAR fine-tuning, LoRA, differential privacy, parameter-efficient fine-tuning, image generation, DiffFit  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/](https://en.papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: 94300afbb6fad500
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/) for clean math rendering, diagrams, and cross-venue search.
+
 # h1: A Taste of the Bitter Lesson in Automated Theorem Proving
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.35962](https://arxiv.org/abs/2610.35962)  
 **OpenReview**: [https://openreview.net/forum?id=XPRucpRJls](https://openreview.net/forum?id=XPRucpRJls)  
 **Area**: Reasoning  
-**Keywords**: Automated Theorem Proving, Lean 4, Test-Time Scaling, Agentic Harness, Context Reflection
+**Keywords**: Automated Theorem Proving, Lean 4, Test-Time Scaling, Agentic Harness, Context Reflection  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/](https://en.papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/)  
 
 ## TL;DR
 This paper introduces `h1`, a simple Lean 4 agentic harness with no prescribed proof decomposition or search structure, demonstrating that scaling test-time compute over an efficient tool interface, mandatory independent verification, and reflection compaction achieves SOTA results on PutnamBench, FATE-X, and FC100-solved, settles eight open conjectures, and matches or Pareto-dominates specialized workflows at matched models and budgets.

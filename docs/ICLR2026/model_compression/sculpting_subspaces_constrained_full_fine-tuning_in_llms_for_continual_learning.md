@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfeb1a9e87edc356
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/sculpting_subspaces_constrained_full_fine-tuning_in_llms_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/sculpting_subspaces_constrained_full_fine-tuning_in_llms_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sculpting Subspaces: Constrained Full Fine-Tuning in LLMs for Continual Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vQcyqsGJDw](https://openreview.net/forum?id=vQcyqsGJDw)  
 **Code**: https://github.com/Red-Hat-AI-Innovation-Team/mini_trainer (Available)  
 **Area**: Model Compression / Continual Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: Continual Learning, Catastrophic Forgetting, SVD, Orthogonal Gradient Projection, PEFT
+**Keywords**: Continual Learning, Catastrophic Forgetting, SVD, Orthogonal Gradient Projection, PEFT  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/sculpting_subspaces_constrained_full_fine-tuning_in_llms_for_continual_learning/](https://en.papernotes.org/ICLR2026/model_compression/sculpting_subspaces_constrained_full_fine-tuning_in_llms_for_continual_learning/)  
 
 ## TL;DR
 This paper proposes OSFT (Orthogonal Subspace Fine-Tuning): performing SVD on each layer's weights, freezing the "high-rank subspace" corresponding to large singular values as old knowledge, and performing full-parameter updates only in the orthogonal "low-rank subspace." This enables continuous learning of new tasks with fixed parameters and no task-gradient storage, achieving near-zero forgetting. It outperforms O-LoRA by 1.7 points on a 15-task benchmark and exceeds average accuracy on TRACE by approximately 7 points.

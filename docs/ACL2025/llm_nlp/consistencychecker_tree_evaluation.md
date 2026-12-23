@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e75a66d7ae4054cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/consistencychecker_tree_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/consistencychecker_tree_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConsistencyChecker: Tree-based Evaluation of LLM Generalization Capabilities
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.12376](https://arxiv.org/abs/2506.12376)  
 **Code**: [https://github.com/ulab-uiuc/consistencychecker](https://github.com/ulab-uiuc/consistencychecker)  
 **Area**: LLM/NLP  
-**Keywords**: LLM Evaluation, Self-Consistency, tree-based benchmark, benchmark leakage, round-trip transformation, Machine Translation, Code Generation
+**Keywords**: LLM Evaluation, Self-Consistency, tree-based benchmark, benchmark leakage, round-trip transformation, Machine Translation, Code Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/consistencychecker_tree_evaluation/](https://en.papernotes.org/ACL2025/llm_nlp/consistencychecker_tree_evaluation/)  
 
 ## TL;DR
 

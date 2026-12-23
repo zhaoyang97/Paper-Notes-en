@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c15cb6534fb541db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/mllm-as-a-judge_for_image_safety_without_human_labeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/mllm-as-a-judge_for_image_safety_without_human_labeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLLM-as-a-Judge for Image Safety without Human Labeling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.00192](https://arxiv.org/abs/2501.00192)  
 **Code**: Not open-sourced  
 **Area**: Multimodal VLM  
-**Keywords**: image safety, MLLM, zero-shot judgment, safety constitution, debiased token probability, content moderation
+**Keywords**: image safety, MLLM, zero-shot judgment, safety constitution, debiased token probability, content moderation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/mllm-as-a-judge_for_image_safety_without_human_labeling/](https://en.papernotes.org/CVPR2025/multimodal_vlm/mllm-as-a-judge_for_image_safety_without_human_labeling/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82a2b4b69473a5ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/the_ripple_effect_on_unforeseen_complications_of_backdoor_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/the_ripple_effect_on_unforeseen_complications_of_backdoor_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Ripple Effect: On Unforeseen Complications of Backdoor Attacks
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.11586](https://arxiv.org/abs/2505.11586)  
 **Code**: [github.com/zhangrui4041/Backdoor_Complications](https://github.com/zhangrui4041/Backdoor_Complications)  
 **Area**: AI Safety / Backdoor Attacks  
-**Keywords**: backdoor attack, pre-trained language model, downstream task, complication, multi-task learning
+**Keywords**: backdoor attack, pre-trained language model, downstream task, complication, multi-task learning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/the_ripple_effect_on_unforeseen_complications_of_backdoor_attacks/](https://en.papernotes.org/ICML2025/llm_safety/the_ripple_effect_on_unforeseen_complications_of_backdoor_attacks/)  
 
 ## TL;DR
 

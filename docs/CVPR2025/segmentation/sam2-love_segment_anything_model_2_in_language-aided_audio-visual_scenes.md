@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df2a1779c855ee71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/sam2-love_segment_anything_model_2_in_language-aided_audio-visual_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/sam2-love_segment_anything_model_2_in_language-aided_audio-visual_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM2-LOVE: Segment Anything Model 2 in Language-Aided Audio-Visual Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.01558](https://arxiv.org/abs/2506.01558)  
 **Code**: [https://github.com/yuji-wang/SAM2-LOVE](https://github.com/yuji-wang/SAM2-LOVE)  
 **Area**: Segmentation  
-**Keywords**: Audio-Visual Segmentation, SAM2, Multimodal Fusion, Referring Segmentation, Spatiotemporal Consistency
+**Keywords**: Audio-Visual Segmentation, SAM2, Multimodal Fusion, Referring Segmentation, Spatiotemporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/sam2-love_segment_anything_model_2_in_language-aided_audio-visual_scenes/](https://en.papernotes.org/CVPR2025/segmentation/sam2-love_segment_anything_model_2_in_language-aided_audio-visual_scenes/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24ff20cecc81fceb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/gaico_a_deployed_and_extensible_framework_for_evaluating_diverse_and_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/gaico_a_deployed_and_extensible_framework_for_evaluating_diverse_and_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAICo: A Deployed and Extensible Framework for Evaluating Diverse and Multimodal Generative AI Outputs
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.16753](https://arxiv.org/abs/2508.16753)  
 **Code**: [github.com/ai4society/GenAIResultsComparator](https://github.com/ai4society/GenAIResultsComparator)  
 **Area**: Time Series
-**Keywords**: Generative AI evaluation, multimodal comparison, evaluation framework, reproducibility, compound AI systems
+**Keywords**: Generative AI evaluation, multimodal comparison, evaluation framework, reproducibility, compound AI systems  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/gaico_a_deployed_and_extensible_framework_for_evaluating_diverse_and_multimodal_/](https://en.papernotes.org/AAAI2026/time_series/gaico_a_deployed_and_extensible_framework_for_evaluating_diverse_and_multimodal_/)  
 
 ## TL;DR
 

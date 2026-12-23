@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 44ec08e9047da5a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # All Code, No Thought: Language Models Struggle to Reason in Ciphered Language
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 44ec08e9047da5a5
 **Code**: [https://github.com/safety-research/ciphered-reasoning-llms](https://github.com/safety-research/ciphered-reasoning-llms)  
 **Area**: AI Safety / CoT Monitoring / Interpretability of Reasoning  
 **Keywords**: ciphered reasoning, chain-of-thought monitoring, monitor evasion, steganography, scaling laws  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/](https://en.papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/)  
 
 ## TL;DR
 The authors systematically evaluate the mathematical reasoning capabilities of 10 models across 28 ciphers, revealing a critical "asymmetry": models can fluently translate ciphertext back into English (comprehension), but their accuracy drops significantly when performing **reasoning** directly in ciphertext (computation). This suggests that evading monitoring via ciphered Chain-of-Thought (CoT) is currently unfeasible for LLMs.

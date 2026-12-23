@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b92b580f0bb73109
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Teacher to Student: Tracking Memorization Through Model Distillation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.16170](https://arxiv.org/abs/2506.16170)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Knowledge Distillation, Memorization, Privacy Protection, Model Compression, GPT-2
+**Keywords**: Knowledge Distillation, Memorization, Privacy Protection, Model Compression, GPT-2  
+**Web**: [https://en.papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/](https://en.papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/)  
 
 ## TL;DR
 This work systematically investigates the impact of knowledge distillation (KD) on the memorization behavior of large language models, finding that distillation not only compresses the model but also significantly reduces the risk of verbatim memorization of training data—with reverse KL distillation (RKLD/MiniLLM) reducing the memorization ratio from 65.4% in SFT to as low as 6.0%.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4a06b52bfa7236d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Language Models Lose Their Mind: The Consequences of Brain Misalignment
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4a06b52bfa7236d3
 **Code**: To be confirmed  
 **Area**: LLM Others  
 **Keywords**: Brain alignment, fMRI, language capability, adversarial fine-tuning, causal intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/](https://en.papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/)  
 
 ## TL;DR
 This paper uses "brain misalignment" interventions to deliberately remove information from LLM representations that predicts fMRI signals in the human brain's language areas while maintaining language modeling loss. It finds that such a decrease in brain alignment systematically impairs over 200 language probing tasks, including semantics and syntax, whereas enhancing brain alignment yields linguistic performance gains.

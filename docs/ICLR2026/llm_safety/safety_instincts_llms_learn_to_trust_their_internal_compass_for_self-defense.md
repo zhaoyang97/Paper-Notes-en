@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 28f9b93107e67c19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety Instincts: LLMs Learn to Trust Their Internal Compass for Self-Defense
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 28f9b93107e67c19
 **Code**: To be released  
 **Area**: LLM Safety / Self-Alignment / Jailbreak Defense  
 **Keywords**: LLM Safety, Self-Alignment, Response Entropy, Jailbreak Defense, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/](https://en.papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/)  
 
 ## TL;DR
 

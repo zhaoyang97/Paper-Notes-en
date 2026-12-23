@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1fab371db0b87a95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/vecattention_vector-wise_sparse_attention_for_accelerating_long_context_inferenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/vecattention_vector-wise_sparse_attention_for_accelerating_long_context_inferenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # VecAttention: Vector-wise Sparse Attention for Accelerating Long Context Inference
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29494](https://arxiv.org/abs/2603.29494)  
 **Code**: [https://github.com/anminliu/VecAttention](https://github.com/anminliu/VecAttention)  
 **Area**: Video Understanding  
-**Keywords**: Sparse Attention, Vector-wise Sparsity, Long Context Acceleration, Video Understanding, Video Generation
+**Keywords**: Sparse Attention, Vector-wise Sparsity, Long Context Acceleration, Video Understanding, Video Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/vecattention_vector-wise_sparse_attention_for_accelerating_long_context_inferenc/](https://en.papernotes.org/CVPR2026/video_understanding/vecattention_vector-wise_sparse_attention_for_accelerating_long_context_inferenc/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1806a65fa8bbab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/at-vla_adaptive_tactile_injection_for_enhanced_feedback_reaction_in_vision-langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/at-vla_adaptive_tactile_injection_for_enhanced_feedback_reaction_in_vision-langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AT-VLA_Adaptive_Tactile_Injection_for_Enhanced_Feedback_Reaction_in_Vision-Language-Action_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://sites.google.com/view/at-vla) (Code not yet released)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: VLA, Tactile Feedback, Contact-rich Manipulation, Adaptive Injection, Dual-stream Policy
+**Keywords**: VLA, Tactile Feedback, Contact-rich Manipulation, Adaptive Injection, Dual-stream Policy  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/at-vla_adaptive_tactile_injection_for_enhanced_feedback_reaction_in_vision-langu/](https://en.papernotes.org/CVPR2026/robotics/at-vla_adaptive_tactile_injection_for_enhanced_feedback_reaction_in_vision-langu/)  
 
 ## TL;DR
 AT-VLA introduces a learnable tactile gating mechanism into pre-trained VLAs (GO-1), injecting tactile signals into the action expert only during the moment of "object contact" to prevent the new modality from disrupting pre-trained visual grounding capabilities. By decoupling a slow visual stream and a fast tactile stream, it achieves a 0.04s closed-loop reaction, improving average success rates from 0.22 (vanilla) to 0.50 in real contact-rich tasks such as unzipping, stamping, wiping vases, and unscrewing caps.

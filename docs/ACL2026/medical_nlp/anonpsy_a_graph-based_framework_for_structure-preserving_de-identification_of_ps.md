@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d847e6690171eb92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/anonpsy_a_graph-based_framework_for_structure-preserving_de-identification_of_ps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/anonpsy_a_graph-based_framework_for_structure-preserving_de-identification_of_ps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anonpsy: A Graph-Based Framework for Structure-Preserving De-identification of Psychiatric Narratives
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.13503](https://arxiv.org/abs/2601.13503)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: De-identification, psychiatric narratives, semantic graphs, structure preservation, LLM generation
+**Keywords**: De-identification, psychiatric narratives, semantic graphs, structure preservation, LLM generation  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/anonpsy_a_graph-based_framework_for_structure-preserving_de-identification_of_ps/](https://en.papernotes.org/ACL2026/medical_nlp/anonpsy_a_graph-based_framework_for_structure-preserving_de-identification_of_ps/)  
 
 ## TL;DR
 

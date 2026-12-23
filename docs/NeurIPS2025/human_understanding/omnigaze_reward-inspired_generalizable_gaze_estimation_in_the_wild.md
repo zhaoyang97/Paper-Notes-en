@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74297e57aff4a5d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/omnigaze_reward-inspired_generalizable_gaze_estimation_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/omnigaze_reward-inspired_generalizable_gaze_estimation_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniGaze: Reward-inspired Generalizable Gaze Estimation in the Wild
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.13660](https://arxiv.org/abs/2510.13660)  
 **Code**: [GitHub](https://github.com/quhongyu/OmniGaze)  
 **Area**: Human Understanding
-**Keywords**: Gaze estimation, semi-supervised learning, pseudo-labels, reward model, cross-domain generalization
+**Keywords**: Gaze estimation, semi-supervised learning, pseudo-labels, reward model, cross-domain generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/omnigaze_reward-inspired_generalizable_gaze_estimation_in_the_wild/](https://en.papernotes.org/NeurIPS2025/human_understanding/omnigaze_reward-inspired_generalizable_gaze_estimation_in_the_wild/)  
 
 ## TL;DR
 

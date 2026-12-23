@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5314e48767f68a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineSteer: A Unified Framework for Fine-Grained Inference-Time Steering in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15488](https://arxiv.org/abs/2604.15488)  
 **Code**: [GitHub](https://github.com/YukinoAsuna/FineSteer)  
 **Area**: Multimodal VLM  
-**Keywords**: Inference-time steering, Conditional steering, Mixture of steering experts, Jailbreak defense, Hallucination mitigation
+**Keywords**: Inference-time steering, Conditional steering, Mixture of steering experts, Jailbreak defense, Hallucination mitigation  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/](https://en.papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/)  
 
 ## TL;DR
 FineSteer decomposes inference-time steering into two complementary stages: Subspace-guided Conditional Steering (SCS) determines "when to steer" using the energy ratio of the IR query subspace as a gate; Mixture of Steering Experts (MoSE) determines "how to steer" by dynamically aggregating prototype experts and residual refinement via an attention gating network to generate query-specific steering vectors. It outperforms SOTA on safety and truthfulness benchmarks.

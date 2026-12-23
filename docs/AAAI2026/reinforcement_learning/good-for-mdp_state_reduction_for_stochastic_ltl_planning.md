@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 897d8e3bcc4fc40d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/good-for-mdp_state_reduction_for_stochastic_ltl_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/good-for-mdp_state_reduction_for_stochastic_ltl_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Good-for-MDP State Reduction for Stochastic LTL Planning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09073](https://arxiv.org/abs/2511.09073)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: LTL planning, Markov decision processes, automaton state reduction, Good-for-MDP, formal methods
+**Keywords**: LTL planning, Markov decision processes, automaton state reduction, Good-for-MDP, formal methods  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/good-for-mdp_state_reduction_for_stochastic_ltl_planning/](https://en.papernotes.org/AAAI2026/reinforcement_learning/good-for-mdp_state_reduction_for_stochastic_ltl_planning/)  
 
 ## TL;DR
 

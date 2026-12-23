@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72685a1c70abc8d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMo: Controllable Motion Generation Through Language Guided Pose Code Editing
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.13900](https://arxiv.org/abs/2403.13900)  
 **Code**: [yh2371/CoMo](https://github.com/yh2371/CoMo)  
 **Area**: Human Understanding  
-**Keywords**: human motion synthesis, motion editing, pose code, LLM, text-to-motion
+**Keywords**: human motion synthesis, motion editing, pose code, LLM, text-to-motion  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/](https://en.papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/)  
 
 ## TL;DR
 

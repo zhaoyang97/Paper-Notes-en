@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c0d849ac92fa2ab2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/stylekeeper_prevent_content_leakage_using_negative_visual_query_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/stylekeeper_prevent_content_leakage_using_negative_visual_query_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyleKeeper: Prevent Content Leakage using Negative Visual Query Guidance
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.06827](https://arxiv.org/abs/2510.06827)  
 **Code**: [GitHub](https://github.com/) (publicly released)  
 **Area**: Image Generation
-**Keywords**: visual style prompt, content leakage, Classifier-Free Guidance, self-attention feature swapping, negative visual query guidance, training-free style transfer, diffusion models
+**Keywords**: visual style prompt, content leakage, Classifier-Free Guidance, self-attention feature swapping, negative visual query guidance, training-free style transfer, diffusion models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/stylekeeper_prevent_content_leakage_using_negative_visual_query_guidance/](https://en.papernotes.org/ICCV2025/image_generation/stylekeeper_prevent_content_leakage_using_negative_visual_query_guidance/)  
 
 ## TL;DR
 

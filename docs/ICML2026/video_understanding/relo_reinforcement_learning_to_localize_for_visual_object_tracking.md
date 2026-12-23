@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9de28aba522eb45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # RELO: Reinforcement Learning to Localize for Visual Object Tracking
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07379](https://arxiv.org/abs/2605.07379)  
 **Code**: https://github.com/Multimedia-Analytics-Laboratory/RELO (Available)  
 **Area**: Video Understanding / Visual Object Tracking / Reinforcement Learning  
-**Keywords**: Visual Tracking, RL Localization, MDP, AUC Reward, Temporal Token Propagation
+**Keywords**: Visual Tracking, RL Localization, MDP, AUC Reward, Temporal Token Propagation  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/](https://en.papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/)  
 
 ## TL;DR
 RELO reformulates the "where is the target" problem in single object tracking as an MDP on a spatial feature map. It treats each spatial position as an action and replaces traditional manual center heatmap supervision with actor-critic + direct IoU/AUC rewards. Coupled with two stabilization designs—"regression warmup" and "layer-aligned temporal token propagation"—it achieves SOTA with 57.5% AUC on LaSOText.

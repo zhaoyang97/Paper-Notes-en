@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a371d1ffee12f9a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/llm-xtm_enhancing_cross-lingual_topic_models_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/llm-xtm_enhancing_cross-lingual_topic_models_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-XTM: Enhancing Cross-Lingual Topic Models with Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.03299](https://arxiv.org/abs/2605.03299)  
 **Code**: https://github.com/tienphat140205/LLM-XTM (Yes)  
 **Area**: Multilingual / Topic Modeling  
-**Keywords**: Cross-Lingual Topic Modeling, LLM Refinement, Self-consistency, MMD Alignment, QA-style Document Alignment
+**Keywords**: Cross-Lingual Topic Modeling, LLM Refinement, Self-consistency, MMD Alignment, QA-style Document Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/llm-xtm_enhancing_cross-lingual_topic_models_with_large_language_models/](https://en.papernotes.org/ACL2026/multilingual_mt/llm-xtm_enhancing_cross-lingual_topic_models_with_large_language_models/)  
 
 ## TL;DR
 A two-stage enhancement module consisting of "LLM Refinement + Self-consistency Voting + MMD Word Distribution Alignment + QA-style Document Semantic Alignment" is wrapped around pre-trained cross-lingual topic models. Acting as a plug-in for various backbones like NMTM, InfoCTM, and XTRA, it improves CNPMI by 9%–51% and TQ by 6%–44% across three bilingual corpora (EC News, Amazon Review, Rakuten Amazon), while reducing LLM calls to "once every $f$ epochs."

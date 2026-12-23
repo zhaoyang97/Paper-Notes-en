@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c9e3284a63ab1f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/reimagining_anomalies_what_if_anomalies_were_normal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/reimagining_anomalies_what_if_anomalies_were_normal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reimagining Anomalies: What if Anomalies Were Normal?
 
 **Conference**: AAAI2026
 **arXiv**: [2402.14469](https://arxiv.org/abs/2402.14469)  
 **Code**: [liznerski/counterfactual-xad](https://github.com/liznerski/counterfactual-xad)  
 **Area**: Other
-**Keywords**: anomaly detection, counterfactual explanation, explainable AI, GAN, diffusion model
+**Keywords**: anomaly detection, counterfactual explanation, explainable AI, GAN, diffusion model  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/reimagining_anomalies_what_if_anomalies_were_normal/](https://en.papernotes.org/AAAI2026/object_detection/reimagining_anomalies_what_if_anomalies_were_normal/)  
 
 ## TL;DR
 

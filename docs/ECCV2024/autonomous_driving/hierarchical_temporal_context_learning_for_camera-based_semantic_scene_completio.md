@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e6a525d59e5a8fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Temporal Context Learning for Camera-based Semantic Scene Completion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.02077](https://arxiv.org/abs/2407.02077)  
 **Code**: [https://github.com/Arlo0o/HTCL](https://github.com/Arlo0o/HTCL)  
 **Area**: Autonomous Driving  
-**Keywords**: Semantic Scene Completion, Temporal Context Learning, Cross-frame Affinity, Deformable Convolution, Occupancy Prediction
+**Keywords**: Semantic Scene Completion, Temporal Context Learning, Cross-frame Affinity, Deformable Convolution, Occupancy Prediction  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/](https://en.papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/)  
 
 ## TL;DR
 Addressing the coarse temporal information utilization in camera-based semantic scene completion (SSC), this paper proposes a Hierarchical Temporal Context Learning (HTCL) paradigm: it first measures fine-grained correspondence between present and historical frames using Cross-frame Pattern Affinity (CPA), and then adaptively samples to compensate for incomplete observations through Affinity-guided Dynamic Refinement (ADR). HTCL ranks 1st on SemanticKITTI, and even surpasses LiDAR-based methods in mIoU on OpenOccupancy.

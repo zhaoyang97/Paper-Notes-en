@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b5b6f518d255ca1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/risk_a_framework_for_gui_agents_in_e-commerce_risk_management/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/risk_a_framework_for_gui_agents_in_e-commerce_risk_management/) for clean math rendering, diagrams, and cross-venue search.
+
 # RISK: A Framework for GUI Agents in E-commerce Risk Management
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.21982](https://arxiv.org/abs/2509.21982)  
 **Code**: [GitHub](https://github.com/RenqiChen/RISK-GUI)  
 **Area**: GUI Agent  
-**Keywords**: GUI Agent, E-commerce Risk Management, Reinforcement Fine-Tuning, Web Interaction, Multi-step Reasoning
+**Keywords**: GUI Agent, E-commerce Risk Management, Reinforcement Fine-Tuning, Web Interaction, Multi-step Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/risk_a_framework_for_gui_agents_in_e-commerce_risk_management/](https://en.papernotes.org/ACL2026/llm_safety/risk_a_framework_for_gui_agents_in_e-commerce_risk_management/)  
 
 ## TL;DR
 

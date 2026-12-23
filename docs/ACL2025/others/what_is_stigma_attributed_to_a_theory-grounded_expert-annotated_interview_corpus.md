@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f09744ae18f7ea59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/what_is_stigma_attributed_to_a_theory-grounded_expert-annotated_interview_corpus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/what_is_stigma_attributed_to_a_theory-grounded_expert-annotated_interview_corpus/) for clean math rendering, diagrams, and cross-venue search.
+
 # What is Stigma Attributed to? A Theory-Grounded, Expert-Annotated Interview Corpus for Demystifying Mental-Health Stigma
 
 **Conference**: ACL 2025 (Oral, SAC Highlight)  
 **arXiv**: [2505.12727](https://arxiv.org/abs/2505.12727)  
 **Code**: [https://github.com/HanMeng2004/Mental-Health-Stigma-Interview-Corpus](https://github.com/HanMeng2004/Mental-Health-Stigma-Interview-Corpus)  
 **Area**: Others  
-**Keywords**: Mental health stigma, corpus construction, attribution theory, expert annotation, text classification
+**Keywords**: Mental health stigma, corpus construction, attribution theory, expert annotation, text classification  
+**Web**: [https://en.papernotes.org/ACL2025/others/what_is_stigma_attributed_to_a_theory-grounded_expert-annotated_interview_corpus/](https://en.papernotes.org/ACL2025/others/what_is_stigma_attributed_to_a_theory-grounded_expert-annotated_interview_corpus/)  
 
 ## TL;DR
 

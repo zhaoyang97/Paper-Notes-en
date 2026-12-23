@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33a7b3fbcd8288af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flatland: The Adventures of Gradient Descent with Large Step Sizes
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.06722](https://arxiv.org/abs/2606.06722)  
 **Code**: To be confirmed  
 **Area**: Optimization Theory / Edge of Stability  
-**Keywords**: Large learning rates, Edge of Stability, sharpness, non-monotone line search, self-stabilization
+**Keywords**: Large learning rates, Edge of Stability, sharpness, non-monotone line search, self-stabilization  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/](https://en.papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/)  
 
 ## TL;DR
 This paper provides a unified definition of "large step size" requiring only "local Lipschitz / Hölder gradient continuity." By constructing a first-order adaptive step size using equality-type non-monotone line search, Gradient Descent (GD) is driven to run on the Edge of Stability (EoS) from the start of training, suppressing sharpness to the global minimum of $2/K$. It further discovers that "premature entry into the global flat region is harmful" and employs a self-stabilization constraint to recover failed training sessions.

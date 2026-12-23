@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6475e53f8dc30daf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Informed Autonomous LLM Agents for Explainable Power Electronics Modulation Design
 
 **Conference**: AAAI 2026
 **arXiv**: [2411.14214](https://arxiv.org/abs/2411.14214)  
 **Code**: None  
 **Area**: LLM Agent / Industrial Applications
-**Keywords**: physics-informed agent, power electronics, modulation design, PINN, explainability
+**Keywords**: physics-informed agent, power electronics, modulation design, PINN, explainability  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/](https://en.papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/)  
 
 ## TL;DR
 This paper proposes PHIA, a system in which an LLM planner collects design requirements via a chat interface and autonomously coordinates a physics-informed neural network surrogate model (hierarchical PINN) with optimization algorithms to iteratively generate power converter modulation designs, achieving a 63.2% reduction in MAE, a 33× speedup in design time, and usability validated by 20 domain experts.

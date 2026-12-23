@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4dd464f30976401
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Hyperparameter Optimization for LLM Reinforcement Learning
 
 **Conference**: ACL2026  
 **arXiv**: [2606.03073](https://arxiv.org/abs/2606.03073)  
 **Code**: None  
 **Area**: LLM Reinforcement Learning / Hyperparameter Optimization  
-**Keywords**: LLM Reinforcement Learning, Hyperparameter Optimization, Bayesian Optimization, Multi-fidelity Search, GRPO
+**Keywords**: LLM Reinforcement Learning, Hyperparameter Optimization, Bayesian Optimization, Multi-fidelity Search, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/](https://en.papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes JF-HPO, which integrates small intra-family proxy models, training step fidelity, training dynamic early stopping, and checkpoint reuse into a Bayesian HPO framework. This approach finds more stable hyperparameters for LLM reinforcement learning at a lower cost and outperforms VeRL Recipe, Random Search, and BOHB across multiple reasoning tasks.

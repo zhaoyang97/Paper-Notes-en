@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1526ee678bacd8b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmbodMocap: In-the-Wild 4D Human-Scene Reconstruction for Embodied Agents
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1526ee678bacd8b2
 **Code**: None (Project page provided in paper)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: 4D human-scene reconstruction, motion capture, dual-view calibration, embodied AI, humanoid robots  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/](https://en.papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/)  
 
 ## TL;DR
 EmbodMocap uses RGB-D videos from two handheld iPhones to jointly calibrate the scene, camera trajectories, and human motion into a single metric world coordinate system. This enables low-cost "in-the-wild" 4D human-scene capture, producing data that can simultaneously drive three types of embodied tasks: monocular human-scene reconstruction, physical character animation, and real-world humanoid robot control.

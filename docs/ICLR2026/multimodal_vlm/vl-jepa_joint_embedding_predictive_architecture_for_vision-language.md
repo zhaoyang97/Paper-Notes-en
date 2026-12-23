@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad6fd7cea31e9cb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/vl-jepa_joint_embedding_predictive_architecture_for_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/vl-jepa_joint_embedding_predictive_architecture_for_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # VL-JEPA: Joint Embedding Predictive Architecture for Vision-language
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: ad6fd7cea31e9cb8
 **Code**: Not yet confirmed  
 **Area**: Multimodal VLM / Vision-Language Representation Learning  
 **Keywords**: JEPA, VLM, continuous representation prediction, selective decoding, video understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/vl-jepa_joint_embedding_predictive_architecture_for_vision-language/](https://en.papernotes.org/ICLR2026/multimodal_vlm/vl-jepa_joint_embedding_predictive_architecture_for_vision-language/)  
 
 ## TL;DR
 VL-JEPA replaces the traditional autoregressive token generation of VLMs with non-autoregressive prediction of semantic embeddings for target text. Under identical training settings, it consumes fewer parameters and converges faster than token-space VLMs, while naturally supporting selective decoding for classification, retrieval, VQA, and online video scenarios.

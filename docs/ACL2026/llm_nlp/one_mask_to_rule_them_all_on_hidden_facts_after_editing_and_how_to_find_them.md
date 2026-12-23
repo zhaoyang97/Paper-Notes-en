@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 57150cdfa4ce82b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/one_mask_to_rule_them_all_on_hidden_facts_after_editing_and_how_to_find_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/one_mask_to_rule_them_all_on_hidden_facts_after_editing_and_how_to_find_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Mask to Rule Them All: On Hidden Facts after Editing and How to Find Them
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.28839](https://arxiv.org/abs/2605.28839)  
 **Code**: https://github.com/holmov1/one-mask-ke  
 **Area**: LLM (Other)  
-**Keywords**: ROME, MEMIT, knowledge editing, binary mask, overattention
+**Keywords**: ROME, MEMIT, knowledge editing, binary mask, overattention  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/one_mask_to_rule_them_all_on_hidden_facts_after_editing_and_how_to_find_them/](https://en.papernotes.org/ACL2026/llm_nlp/one_mask_to_rule_them_all_on_hidden_facts_after_editing_and_how_to_find_them/)  
 
 ## TL;DR
 This paper discovers that ROME / MEMIT does not truly overwrite old knowledge but suppresses it through a shared overattention mechanism; a sparse binary mask can reverse most edits and reduce the success rate of new edits from 98% to 38%.

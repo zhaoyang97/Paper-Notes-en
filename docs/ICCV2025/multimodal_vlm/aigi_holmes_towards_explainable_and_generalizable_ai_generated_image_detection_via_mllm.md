@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e8e2ea88db54767c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/aigi_holmes_towards_explainable_and_generalizable_ai_generated_image_detection_via_mllm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/aigi_holmes_towards_explainable_and_generalizable_ai_generated_image_detection_via_mllm/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIGI-Holmes: Towards Explainable and Generalizable AI-Generated Image Detection via Multimodal Large Language Models
 
 **Conference**: ICCV 2025
 **Code**: [GitHub](https://github.com/wyczzy/AIGI-Holmes)  
 **Area**: Multimodal VLM
-**Keywords**: AIGC detection, explainable AI, MLLM, DPO, collaborative decoding
+**Keywords**: AIGC detection, explainable AI, MLLM, DPO, collaborative decoding  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/aigi_holmes_towards_explainable_and_generalizable_ai_generated_image_detection_via_mllm/](https://en.papernotes.org/ICCV2025/multimodal_vlm/aigi_holmes_towards_explainable_and_generalizable_ai_generated_image_detection_via_mllm/)  
 
 ## TL;DR
 

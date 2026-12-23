@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b72df9d2619a2268
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/decoding_with_structured_awareness_integrating_directional_frequency-spatial_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/decoding_with_structured_awareness_integrating_directional_frequency-spatial_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoding with Structured Awareness: Integrating Directional, Frequency-Spatial, and Structural Attention for Medical Image Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.05494](https://arxiv.org/abs/2512.05494)  
 **Code**: N/A  
 **Area**: Medical Imaging
-**Keywords**: Medical image segmentation, decoder design, frequency-spatial fusion, directional-aware attention, multi-scale feature fusion
+**Keywords**: Medical image segmentation, decoder design, frequency-spatial fusion, directional-aware attention, multi-scale feature fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/decoding_with_structured_awareness_integrating_directional_frequency-spatial_and/](https://en.papernotes.org/AAAI2026/medical_imaging/decoding_with_structured_awareness_integrating_directional_frequency-spatial_and/)  
 
 ## TL;DR
 

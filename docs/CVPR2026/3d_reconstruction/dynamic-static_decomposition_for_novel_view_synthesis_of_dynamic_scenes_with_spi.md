@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a5b750d23f6bb360
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic-Static Decomposition for Novel View Synthesis of Dynamic Scenes with Spiking Neurons
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a5b750d23f6bb360
 **Code**: https://zju-bmi-lab.github.io/SpikeMaskGS-homepage (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Dynamic-Static Decomposition, 3D Gaussian Splatting, Spiking Neurons, 4D Mask Field, Side-view Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/](https://en.papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/)  
 
 ## TL;DR
 Addressing the pain points of "inaccurate mask priors" and "improper label representation" in dynamic-static decomposition for 3DGS, this paper employs a 4D spatio-temporal fine-grained mask field for supervision and utilizes spiking neurons to optimize dynamic-static labels directly into discrete 0/1 values. This approach precisely classifies Gaussians into dynamic or static categories, achieving SOTA rendering quality in fine-grained motion, motion boundaries, and side-view evaluations while maintaining real-time frame rates.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19de28836a21defa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Monocular Foundation Model for Fine-grained Depth Completion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16970](https://arxiv.org/abs/2503.16970)  
 **Code**: [Sharpiless/DMD3C](https://github.com/Sharpiless/DMD3C)  
 **Area**: Autonomous Driving  
-**Keywords**: Depth Completion, Knowledge Distillation, Monocular Depth Estimation, Foundation Models, Scale-invariant Loss
+**Keywords**: Depth Completion, Knowledge Distillation, Monocular Depth Estimation, Foundation Models, Scale-invariant Loss  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/](https://en.papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/)  
 
 ## TL;DR
 This paper proposes DMD3C, a two-stage knowledge distillation framework that transfers geometric knowledge from monocular depth foundation models (such as Depth Anything V2) to depth completion networks. The first stage performs pre-training using synthesized training data, and the second stage fine-tunes on real-world data utilizing a scale-shift invariant loss (SSI Loss), achieving first place on the KITTI depth completion leaderboard.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fd50d8bcd733260
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Embodiment Offline Reinforcement Learning for Heterogeneous Robot Datasets
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.18025](https://arxiv.org/abs/2602.18025)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Robotics  
-**Keywords**: cross-embodiment learning, offline RL, gradient conflict, robot foundation model, morphology grouping
+**Keywords**: cross-embodiment learning, offline RL, gradient conflict, robot foundation model, morphology grouping  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/](https://en.papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/)  
 
 ## TL;DR
 This paper systematically investigates cross-embodiment offline RL pre-training paradigms. It finds that gradient conflicts lead to negative transfer when the ratio of suboptimal data and robot diversity increase. It proposes Embodiment Grouping (EG), which clusters robots based on morphological graph distance and performs grouped actor updates. EG significantly alleviates negative transfer on 16 robot locomotion benchmarks (e.g., IQL+EG outperforms IQL by 34% on 70% suboptimal datasets).

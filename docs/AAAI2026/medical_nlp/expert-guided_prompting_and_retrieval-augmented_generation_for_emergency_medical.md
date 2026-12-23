@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 449fe587e8ecc48a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/expert-guided_prompting_and_retrieval-augmented_generation_for_emergency_medical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/expert-guided_prompting_and_retrieval-augmented_generation_for_emergency_medical/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expert-Guided Prompting and Retrieval-Augmented Generation for Emergency Medical Service Question Answering
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.10900](https://arxiv.org/abs/2511.10900)  
 **Code**: [EMSQA](https://uva-dsa.github.io/EMSQA)  
 **Area**: Medical Imaging  
-**Keywords**: RAG, chain-of-thought, EMS, domain expertise, MCQA
+**Keywords**: RAG, chain-of-thought, EMS, domain expertise, MCQA  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/expert-guided_prompting_and_retrieval-augmented_generation_for_emergency_medical/](https://en.papernotes.org/AAAI2026/medical_nlp/expert-guided_prompting_and_retrieval-augmented_generation_for_emergency_medical/)  
 
 ## TL;DR
 

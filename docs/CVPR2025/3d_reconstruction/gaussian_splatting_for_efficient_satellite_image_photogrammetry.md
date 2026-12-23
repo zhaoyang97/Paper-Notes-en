@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 875260a2206d63df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Splatting for Efficient Satellite Image Photogrammetry (EOGS)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.13047](https://arxiv.org/abs/2412.13047)  
 **Code**: [https://mezzelfo.github.io/EOGS/](https://mezzelfo.github.io/EOGS/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Satellite Photogrammetry, Digital Elevation Model, Shadow Modeling, Remote Sensing
+**Keywords**: Gaussian Splatting, Satellite Photogrammetry, Digital Elevation Model, Shadow Modeling, Remote Sensing  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/](https://en.papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/)  
 
 ## TL;DR
 This paper proposes EOGS, the first Earth observation framework based on 3D Gaussian Splatting. Through affine camera approximation, shadow mapping, and three regularization strategies, it achieves reconstruction accuracy comparable to EO-NeRF on satellite image 3D reconstruction tasks, while speeding up training by 300x (3 minutes vs. 15 hours).

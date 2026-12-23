@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fad61c5fa76222ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masks Can Be Distracting: On Context Comprehension in Diffusion Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2511.21338](https://arxiv.org/abs/2511.21338)  
 **Code**: To be confirmed  
 **Area**: LLM / NLP (Diffusion Language Models)  
-**Keywords**: Masked Diffusion Language Models, Context Comprehension, Locality Bias, Inverse Scaling, Mask-Agnostic Fine-tuning
+**Keywords**: Masked Diffusion Language Models, Context Comprehension, Locality Bias, Inverse Scaling, Mask-Agnostic Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/](https://en.papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/)  
 
 ## TL;DR
 This paper systematically reveals two overlooked defects of Masked Diffusion Language Models (MDLM): like autoregressive models, they exhibit a strong locality bias; furthermore, the mask tokens appended for parallel generation act as distractors that degrade context comprehension. The authors propose a mask-agnostic fine-tuning loss that enforces prediction invariance to the number of mask tokens, significantly restoring robustness.

@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 49b710e7a7d790d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextual Biasing with the Knowledgeable External Language Model for End-to-End Speech Recognition
 
 **Conference**: ACL 2025  
 **Area**: Speech Recognition  
-**Keywords**: Contextual Biasing, External Language Model, End-to-End Speech Recognition, Hotword Recognition, Knowledge Enhancement
+**Keywords**: Contextual Biasing, External Language Model, End-to-End Speech Recognition, Hotword Recognition, Knowledge Enhancement  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/](https://en.papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/)  
 
 ## TL;DR
 This paper proposes utilizing a Knowledgeable External Language Model (KELM) for contextual biasing. By dynamically fusing external domain knowledge and a bias phrase list during end-to-end speech recognition, it significantly improves the recognition accuracy of rare words and proper nouns.

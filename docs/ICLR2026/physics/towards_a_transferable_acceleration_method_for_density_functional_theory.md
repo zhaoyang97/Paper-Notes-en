@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1354214c5d3fce2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Transferable Acceleration Method for Density Functional Theory
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JNuk3yGDKE](https://openreview.net/forum?id=JNuk3yGDKE)  
 **Code**: [SCFbench Dataset](https://huggingface.co/datasets/ByteDance-Seed/SCFbench) (including accompanying code)  
 **Area**: AI for Science / Computational Chemistry / Equivariant Neural Networks  
-**Keywords**: DFT Acceleration, SCF Initial Guess, Electron Density, Auxiliary Basis, E(3) Equivariant Network
+**Keywords**: DFT Acceleration, SCF Initial Guess, Electron Density, Auxiliary Basis, E(3) Equivariant Network  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/](https://en.papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/)  
 
 ## TL;DR
 Addressing the bottleneck of slow Self-Consistent Field (SCF) iterations in Density Functional Theory (DFT), this work departs from the mainstream approach of predicting the Hamiltonian matrix. Instead, it utilizes an E(3) equivariant network to predict the **expansion coefficients of the electron density under a compact auxiliary basis** and provides a complete pipeline to transform this density into an SCF initial guess. Trained only on small molecules with fewer than 20 atoms, the model directly reduces the SCF iterations of 60-atom molecules by 33.3% on average and can accelerate polymer/peptide systems with up to 900 atoms without retraining, whereas Hamiltonian-based baselines often fail to converge on large molecules.

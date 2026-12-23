@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d08c96a98cd06a44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/improving_discrete_diffusion_unmasking_policies_beyond_explicit_reference_polici/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/improving_discrete_diffusion_unmasking_policies_beyond_explicit_reference_polici/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Discrete Diffusion Unmasking Policies Beyond Explicit Reference Policies (UPO)
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.05725](https://arxiv.org/abs/2510.05725)  
 **Code**: [GitHub](https://github.com/chunsanHong/UPO)  
 **Area**: Discrete Diffusion Models / Language Modeling  
-**Keywords**: Masked Diffusion Models, Unmasking Policy, reinforcement-learning, KL-regularized MDP, GRPO
+**Keywords**: Masked Diffusion Models, Unmasking Policy, reinforcement-learning, KL-regularized MDP, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/improving_discrete_diffusion_unmasking_policies_beyond_explicit_reference_polici/](https://en.papernotes.org/ICLR2026/image_generation/improving_discrete_diffusion_unmasking_policies_beyond_explicit_reference_polici/)  
 
 ## TL;DR
 

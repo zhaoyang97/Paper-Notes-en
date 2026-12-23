@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c4002e2bd2529021
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Distribution–Informed Shapley Values for Sparse Counterfactual Explanations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c4002e2bd2529021
 **Code**: [https://github.com/youlei202/XAI-COLA](https://github.com/youlei202/XAI-COLA)（PyPI: `xai-cola`）  
 **Area**: Explainable AI / Feature Attribution / Counterfactual Explanation  
 **Keywords**: Counterfactual Explanation, Shapley Value, Optimal Transport, Sparsity, Post-hoc XAI  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/](https://en.papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/)  
 
 ## TL;DR
 The COLA framework is proposed: it uses Optimal Transport (OT) to find a coupling matrix between factual and counterfactual sets, which then drives Shapley attribution (p-SHAP) to refine any off-the-shelf counterfactual explanations. This approach maintains the target flip effect while modifying only 26–45% of the original features.

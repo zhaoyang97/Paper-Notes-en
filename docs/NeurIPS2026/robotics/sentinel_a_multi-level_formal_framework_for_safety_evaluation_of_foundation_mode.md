@@ -9,12 +9,16 @@ tags:
 content_hash: 5466a590594abb44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.12985](https://arxiv.org/abs/2510.12985)  
 **Area**: Robotics  
-**Keywords**: Embodied Agents, Formal Safety Evaluation, Temporal Logic, Computation Tree Logic, Counterexample Feedback
+**Keywords**: Embodied Agents, Formal Safety Evaluation, Temporal Logic, Computation Tree Logic, Counterexample Feedback  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/](https://en.papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/)  
 
 ## TL;DR
 SENTINEL grounds embodied agent physical safety requirements in formal temporal logic specifications (LTL/CTL) across semantic interpretation, high-level planning, and branching trajectory execution, uncovering failure modes that subjective LLM evaluators miss and enabling verifiable counterexample-driven safety refinement.

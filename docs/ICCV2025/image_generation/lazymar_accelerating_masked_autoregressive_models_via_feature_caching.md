@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 672dece6fd40ab8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/lazymar_accelerating_masked_autoregressive_models_via_feature_caching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/lazymar_accelerating_masked_autoregressive_models_via_feature_caching/) for clean math rendering, diagrams, and cross-venue search.
+
 # LazyMAR: Accelerating Masked Autoregressive Models via Feature Caching
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12450](https://arxiv.org/abs/2503.12450)  
 **Code**: [https://github.com/feihongyan1/LazyMAR](https://github.com/feihongyan1/LazyMAR)  
 **Area**: Image Generation
-**Keywords**: MAR acceleration, feature caching, token redundancy, condition redundancy, plug-and-play
+**Keywords**: MAR acceleration, feature caching, token redundancy, condition redundancy, plug-and-play  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/lazymar_accelerating_masked_autoregressive_models_via_feature_caching/](https://en.papernotes.org/ICCV2025/image_generation/lazymar_accelerating_masked_autoregressive_models_via_feature_caching/)  
 
 ## TL;DR
 LazyMAR addresses the inference efficiency bottleneck of Masked Autoregressive (MAR) models by exploiting two types of redundancy: token redundancy (most token features are highly similar across adjacent decoding steps) and condition redundancy (the residual between conditional and unconditional outputs in classifier-free guidance changes minimally between adjacent steps). Based on these observations, the paper proposes token cache and condition cache mechanisms, achieving a 2.83× speedup with negligible loss in generation quality.

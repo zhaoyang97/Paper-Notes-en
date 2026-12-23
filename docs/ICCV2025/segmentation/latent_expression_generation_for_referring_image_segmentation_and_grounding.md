@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acc296495a474c11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/latent_expression_generation_for_referring_image_segmentation_and_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/latent_expression_generation_for_referring_image_segmentation_and_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Expression Generation for Referring Image Segmentation and Grounding
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.05123](https://arxiv.org/abs/2508.05123)  
 **Code**: None  
 **Area**: Image Segmentation
-**Keywords**: Referring image segmentation, visual grounding, latent expression generation, contrastive learning, multimodal fusion
+**Keywords**: Referring image segmentation, visual grounding, latent expression generation, contrastive learning, multimodal fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/latent_expression_generation_for_referring_image_segmentation_and_grounding/](https://en.papernotes.org/ICCV2025/segmentation/latent_expression_generation_for_referring_image_segmentation_and_grounding/)  
 
 ## TL;DR
 

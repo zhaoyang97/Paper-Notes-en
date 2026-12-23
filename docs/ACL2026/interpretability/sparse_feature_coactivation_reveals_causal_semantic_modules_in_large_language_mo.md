@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bef0aeab293b1fcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Feature Coactivation Reveals Causal Semantic Modules in Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2506.18141](https://arxiv.org/abs/2506.18141)  
 **Code**: https://github.com/shanestorks/SAE-Semantic-Modules  
 **Area**: LLM Interpretability / Mechanistic Interpretability / Knowledge Representation  
-**Keywords**: Sparse Autoencoders, Feature Co-activation, Semantic Modules, Causal Interventions, Model Control
+**Keywords**: Sparse Autoencoders, Feature Co-activation, Semantic Modules, Causal Interventions, Model Control  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/](https://en.papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/)  
 
 ## TL;DR
 This paper automatically discovers semantic modules representing concepts and relations in LLMs via cross-layer co-activation graphs of SAE features from few prompts. It demonstrates that ablating or amplifying these modules allows for predictable manipulation of relational reasoning in Gemma 2 2B, achieving success rates up to 98% in single concept/relation scenarios and 90% in compositional scenarios.

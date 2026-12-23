@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0256a1af64a295a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoGEM: Training-Free Action Grounding in Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20348](https://arxiv.org/abs/2503.20348)  
 **Code**: [https://github.com/felixVogel02/VideoGEM](https://github.com/felixVogel02/VideoGEM)  
 **Area**: Video Understanding  
-**Keywords**: Action Grounding, Vision-Language Models, Training-Free, Attention Mechanism, Prompt Decomposition
+**Keywords**: Action Grounding, Vision-Language Models, Training-Free, Attention Mechanism, Prompt Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/](https://en.papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/)  
 
 ## TL;DR
 

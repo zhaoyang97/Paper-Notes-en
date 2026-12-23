@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d04f4109bb4ceb10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/conditionally_site-independent_neural_evolution_of_antibody_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/conditionally_site-independent_neural_evolution_of_antibody_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoSiNE: Conditional Site-Independent Neural Evolution Model for Antibody Sequences
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: d04f4109bb4ceb10
 **Code**: https://github.com/thematrixmaster/cosine  
 **Area**: Scientific Computing/Computational Biology  
 **Keywords**: Antibody Evolution, Continuous-Time Markov Chain, Affinity Maturation, Variant Effect Prediction, Classifier-Guided Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/conditionally_site-independent_neural_evolution_of_antibody_sequences/](https://en.papernotes.org/ICML2026/computational_biology/conditionally_site-independent_neural_evolution_of_antibody_sequences/)  
 
 ## TL;DR
 

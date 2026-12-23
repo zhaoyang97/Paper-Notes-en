@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 102b87ba31d8f87d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # ControlNet++: Improving Conditional Controls with Efficient Consistency Feedback
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.07987](https://arxiv.org/abs/2404.07987)  
 **Code**: [GitHub](https://github.com/liming-ai/ControlNet_Plus_Plus)  
 **Area**: Controllable Generation / Segmentation  
-**Keywords**: ControlNet, Controllable Generation, Cycle Consistency, Diffusion Models, Reward Fine-tuning
+**Keywords**: ControlNet, Controllable Generation, Cycle Consistency, Diffusion Models, Reward Fine-tuning  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/](https://en.papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/)  
 
 ## TL;DR
 

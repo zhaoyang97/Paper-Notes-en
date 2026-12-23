@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9b06ee5df72de34a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Tools to Teammates: Evaluating LLMs in Multi-Session Coding Interactions
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13791](https://arxiv.org/abs/2502.13791)  
 **Code**: [https://github.com/Cohere-Labs-Community/MemoryCode](https://github.com/Cohere-Labs-Community/MemoryCode)  
 **Area**: LLM Evaluation  
-**Keywords**: multi-session dialogue, long-term memory, coding instructions, prospective memory, LLM evaluation
+**Keywords**: multi-session dialogue, long-term memory, coding instructions, prospective memory, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/](https://en.papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/)  
 
 ## TL;DR
 Proposes MemoryCode, a synthetic multi-session dataset to evaluate the ability of LLMs to track and execute coding instructions over long-term interactions, finding that even GPT-4o's accuracy drops by 67% when provided with the full dialogue history, revealing fundamental limitations of current LLMs in prospective memory and information integration.

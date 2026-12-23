@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2fd16e91f680b608
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critique-GRPO: Advancing LLM Reasoning with Natural Language and Numerical Feedback
 
 **Conference**: ICML2026  
 **arXiv**: [2506.03106](https://arxiv.org/abs/2506.03106)  
 **Code**: https://github.com/zhangxy-2019/critique-GRPO  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Reinforcement Learning, GRPO, Natural Language Feedback, Self-refinement, Reasoning
+**Keywords**: Reinforcement Learning, GRPO, Natural Language Feedback, Self-refinement, Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/](https://en.papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/)  
 
 ## TL;DR
 The authors first identify three critical flaws in "pure numerical reward RL" (performance plateaus, ineffective spontaneous reflection, and stubborn failures), then integrate **natural language critique** into online RL. The model learns both the initial response and "self-refinement based on critique." A shaping function is used to bias towards "correct but unfamiliar" refinements while suppressing incorrect ones, achieving an average Pass@1 improvement of approximately +15.0~21.6% across eight reasoning benchmarks (Qwen series).

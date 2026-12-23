@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f3879d4e696777ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lean Finder: Semantic Search for Mathlib That Understands User Intents
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f3879d4e696777ef
 **Code**: [https://leanfinder.github.io](https://leanfinder.github.io)  
 **Area**: Information Retrieval / Formal Mathematics / Lean Theorem Proving  
 **Keywords**: Semantic Search, Lean/mathlib, User Intents, Contrastive Learning, DPO Preference Alignment, Code Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/](https://en.papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/)  
 
 ## TL;DR
 Addressing the pain point that mathlib4 retrieval "only aligns with machine-translated informalization but fails to match real mathematician queries," Lean Finder utilizes "reverse-engineered synthetic user queries + multimodal contrastive learning + DPO preference alignment" to train a user-intent-oriented Lean semantic retriever. It achieves a 30%+ improvement over existing engines and GPT-4o on real-world queries.

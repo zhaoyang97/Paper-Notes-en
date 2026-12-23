@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a68852ce33f8f9fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/spikcommander_a_high-performance_spiking_transformer_with_multi-view_learning_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/spikcommander_a_high-performance_spiking_transformer_with_multi-view_learning_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpikCommander: A High-Performance Spiking Transformer with Multi-View Learning for Efficient Speech Command Recognition
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.07883](https://arxiv.org/abs/2511.07883)  
 **Code**: [https://github.com/JackieWang9811/SCommander](https://github.com/JackieWang9811/SCommander)  
 **Area**: Spiking Neural Networks / Speech Recognition  
-**Keywords**: Spiking Neural Networks, Speech Command Recognition, Spiking Transformer, Multi-View Learning, Energy Efficiency
+**Keywords**: Spiking Neural Networks, Speech Command Recognition, Spiking Transformer, Multi-View Learning, Energy Efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/spikcommander_a_high-performance_spiking_transformer_with_multi-view_learning_fo/](https://en.papernotes.org/AAAI2026/audio_speech/spikcommander_a_high-performance_spiking_transformer_with_multi-view_learning_fo/)  
 
 ## TL;DR
 

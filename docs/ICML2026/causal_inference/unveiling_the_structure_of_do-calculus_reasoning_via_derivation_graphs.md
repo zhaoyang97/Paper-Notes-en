@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a542744d206bfdc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/unveiling_the_structure_of_do-calculus_reasoning_via_derivation_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/unveiling_the_structure_of_do-calculus_reasoning_via_derivation_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Structure of Do-Calculus Reasoning via Derivation Graphs
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.03719](https://arxiv.org/abs/2606.03719)  
 **Code**: https://gricad-gitlab.univ-grenoble-alpes.fr/yvernesc/do-calculus-derivation-graphs  
 **Area**: Causal Inference  
-**Keywords**: Causal Inference, Do-calculus, Equivalence, Derivation Graphs, Identifiability
+**Keywords**: Causal Inference, Do-calculus, Equivalence, Derivation Graphs, Identifiability  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/unveiling_the_structure_of_do-calculus_reasoning_via_derivation_graphs/](https://en.papernotes.org/ICML2026/causal_inference/unveiling_the_structure_of_do-calculus_reasoning_via_derivation_graphs/)  
 
 ## TL;DR
 Explicitly representing all equivalent transformations of do-calculus rules through derivation graphs—revealing the structure of the causal expression space and proving that any equivalent expression is reachable within at most 4 rule applications.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c1fa290f0d7e313
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeForm: Reduced-Order Deformable Simulation from Particle-Based Skinning Eigenmodes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.29318](https://arxiv.org/abs/2605.29318)  
 **Code**: None (not provided by the paper)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Reduced-order simulation, meshless methods, RKPM, Skinning Eigenmode, Gaussian Splatting simulation
+**Keywords**: Reduced-order simulation, meshless methods, RKPM, Skinning Eigenmode, Gaussian Splatting simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/](https://en.papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/)  
 
 ## TL;DR
 The Reproducing Kernel Particle Method (RKPM) is utilized to parameterize the skinning weights of elastic bodies. Optimal skinning eigenmodes are then directly solved via a generalized eigenvalue problem on the elastic energy Hessian, enabling meshless, reduced-order elasticity simulation. This approach is approximately 40× faster to train than Simplicits (which uses per-object neural field optimization) while achieving accuracy closer to the FEM gold standard.

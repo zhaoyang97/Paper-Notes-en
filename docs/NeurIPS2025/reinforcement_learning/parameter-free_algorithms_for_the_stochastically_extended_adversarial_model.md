@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f32ba8ef1e21372
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parameter-free_algorithms_for_the_stochastically_extended_adversarial_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parameter-free_algorithms_for_the_stochastically_extended_adversarial_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter-Free Algorithms for the Stochastically Extended Adversarial Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04685](https://arxiv.org/abs/2510.04685)  
 **Code**: None  
 **Area**: Reinforcement Learning / Online Learning
-**Keywords**: online convex optimization, parameter-free algorithms, SEA model, comparator-adaptive, Lipschitz-adaptive
+**Keywords**: online convex optimization, parameter-free algorithms, SEA model, comparator-adaptive, Lipschitz-adaptive  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parameter-free_algorithms_for_the_stochastically_extended_adversarial_model/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parameter-free_algorithms_for_the_stochastically_extended_adversarial_model/)  
 
 ## TL;DR
 

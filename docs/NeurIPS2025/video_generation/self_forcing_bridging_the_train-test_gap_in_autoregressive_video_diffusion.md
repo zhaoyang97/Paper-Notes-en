@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47ced04e2ac10d2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.08009](https://arxiv.org/abs/2506.08009)  
 **Code**: [https://github.com/self-forcing](https://github.com/self-forcing) (Project page: [https://self-forcing.github.io/](https://self-forcing.github.io/))  
 **Area**: Video Generation / Autoregressive Diffusion Models
-**Keywords**: Autoregressive video generation, exposure bias, distribution matching, real-time video generation, KV cache
+**Keywords**: Autoregressive video generation, exposure bias, distribution matching, real-time video generation, KV cache  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/](https://en.papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/)  
 
 ## TL;DR
 

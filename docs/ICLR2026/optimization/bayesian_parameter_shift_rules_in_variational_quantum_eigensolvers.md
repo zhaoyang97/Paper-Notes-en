@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03de4615482b5745
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Parameter Shift Rules in Variational Quantum Eigensolvers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cS0L2kj0lj](https://openreview.net/forum?id=cS0L2kj0lj)  
 **Code**: To be confirmed (Paper states Qiskit implementation is provided with supplementary materials)  
 **Area**: Quantum Computing / Variational Quantum Algorithms / Bayesian Optimization  
-**Keywords**: Variational Quantum Eigensolver, Parameter Shift Rule, Gaussian Process, Gradient Confidence Region, Quantum Optimization
+**Keywords**: Variational Quantum Eigensolver, Parameter Shift Rule, Gaussian Process, Gradient Confidence Region, Quantum Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/](https://en.papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/)  
 
 ## TL;DR
 The Parameter Shift Rule (PSR) used for gradient estimation in Variational Quantum Eigensolvers (VQE) is reformulated into a Bayesian version—utilizing a derivative Gaussian Process with a VQE kernel to estimate gradients. This allows for the reuse of historical observations at arbitrary positions and provides posterior uncertainty of the gradients. Based on this, "Gradient Confidence Region (GradCoRe)" is proposed to adaptively allocate measurement shots, enabling VQE SGD optimization to converge significantly faster under the same measurement budget, surpassing existing SOTAs including the NFT family.

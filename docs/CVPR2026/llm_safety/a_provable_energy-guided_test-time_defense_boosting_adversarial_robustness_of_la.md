@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba0f4f7240224924
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Provable Energy-Guided Test-Time Defense Boosting Adversarial Robustness of Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mirza_A_Provable_Energy-Guided_Test-Time_Defense_Boosting_Adversarial_Robustness_of_Large_CVPR_2026_paper.html)  
 **Code**: Yes (The paper states "Code is available on GitHub", repository address is subject to the original text)  
 **Area**: Safety  
-**Keywords**: Adversarial Robustness, Test-Time Defense, Energy-Based Models, Vision-Language Models, CLIP
+**Keywords**: Adversarial Robustness, Test-Time Defense, Energy-Based Models, Vision-Language Models, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/](https://en.papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/)  
 
 ## TL;DR
 ET3 interprets the LogSumExp of classifier logits as the "energy" of the input. During inference, it applies a few gradient descent steps directly to the image to minimize this energy, thereby pulling adversarial samples that were pushed away from the data manifold back to their correct classes. It is training-free with almost zero overhead, significantly boosting the adversarial robustness of pure classifiers, zero-shot CLIP, and large VLMs like LLaVA, while providing provable correction guarantees under binary classification cases.

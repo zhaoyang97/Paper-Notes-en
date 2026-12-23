@@ -9,13 +9,17 @@ date: 2026-05-08
 content_hash: 3641fe69914889b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/panollama_generating_endless_and_coherent_panoramas_with_next-token-prediction_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/panollama_generating_endless_and_coherent_panoramas_with_next-token-prediction_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanoLlama: Generating Endless and Coherent Panoramas with Next-Token-Prediction LLMs
 
 > **Conference**: ICCV 2025
 > **arXiv**: [2411.15867](https://arxiv.org/abs/2411.15867)
 > **Code**: [GitHub](https://github.com/0606zt/PanoLlama)
 > **Area**: Panoramic Image Generation · Autoregressive Models · Image Generation
-> **Keywords**: panoramic image generation, next-token prediction, LlamaGen, token redirection, training-free
+> **Keywords**: panoramic image generation, next-token prediction, LlamaGen, token redirection, training-free  
+> **Web**: [https://en.papernotes.org/ICCV2025/image_generation/panollama_generating_endless_and_coherent_panoramas_with_next-token-prediction_l/](https://en.papernotes.org/ICCV2025/image_generation/panollama_generating_endless_and_coherent_panoramas_with_next-token-prediction_l/)  
 
 ## TL;DR
 

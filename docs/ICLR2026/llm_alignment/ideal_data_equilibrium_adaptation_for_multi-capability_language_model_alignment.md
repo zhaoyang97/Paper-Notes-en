@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: dd9170071a70e2a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/ideal_data_equilibrium_adaptation_for_multi-capability_language_model_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/ideal_data_equilibrium_adaptation_for_multi-capability_language_model_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDEAL: Data Equilibrium Adaptation for Multi-Capability Language Model Alignment
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: dd9170071a70e2a5
 **Code**: [https://github.com/ming-bot/IDEAL](https://github.com/ming-bot/IDEAL)  
 **Area**: LLM Alignment / SFT Data Proportioning  
 **Keywords**: Data Mixing, Supervised Fine-Tuning, Multi-Capability Alignment, Influence Function, Bilevel Optimization, K-FAC  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/ideal_data_equilibrium_adaptation_for_multi-capability_language_model_alignment/](https://en.papernotes.org/ICLR2026/llm_alignment/ideal_data_equilibrium_adaptation_for_multi-capability_language_model_alignment/)  
 
 ## TL;DR
 IDEAL models the problem of "how much data to allocate for each SFT domain" as a bilevel optimization problem. It utilizes second-order (Hessian) gradient information to determine whether each domain's data should be upsampled or downsampled. Iterating for two rounds results in a balanced overall improvement of approximately 7% across four capabilities: Math, Code, Reasoning, and Instruction Following.

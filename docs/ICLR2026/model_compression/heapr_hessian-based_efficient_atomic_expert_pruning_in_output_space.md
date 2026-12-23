@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5046c3615592f8f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # HEAPr: Hessian-based Efficient Atomic Expert Pruning in Output Space
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5046c3615592f8f5
 **Code**: [https://github.com/LLIKKE/HEAPr](https://github.com/LLIKKE/HEAPr)  
 **Area**: Model Compression / MoE Pruning  
 **Keywords**: Mixture-of-Experts, Model Pruning, Optimal Brain Surgeon, Second-order Information, Atomic Experts  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/](https://en.papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/)  
 
 ## TL;DR
 HEAPr decomposes each MoE expert into irreducible "atomic experts" (one column of $W_{up}/W_{gate}$ + one row of $W_{down}$). It measures the importance of each atomic expert using second-order information from the Optimal Brain Surgeon (OBS). By simplifying from the "parameter space $\rightarrow$ output space," the Hessian storage complexity is reduced from $O(d^4)$ to $O(d^2)$. Global ranking and pruning of atomic experts across the entire model can be achieved on a small calibration set with only two forward passes and one backward pass, maintaining near-lossless performance at 20%~25% pruning ratios.

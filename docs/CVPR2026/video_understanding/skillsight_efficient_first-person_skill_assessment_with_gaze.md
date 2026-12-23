@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f4779be22cd4a00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillSight: Efficient First-Person Skill Assessment with Gaze
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkillSight_Efficient_First-Person_Skill_Assessment_with_Gaze_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Egocentric Vision, Skill Assessment, Gaze, Knowledge Distillation, Smart Glasses Power Consumption
+**Keywords**: Egocentric Vision, Skill Assessment, Gaze, Knowledge Distillation, Smart Glasses Power Consumption  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/](https://en.papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/)  
 
 ## TL;DR
 SkillSight models skill levels using egocentric video + gaze. It first trains a teacher model on "Video + Gaze" to achieve SOTA, then distills it into a student model that uses **only gaze and turns off the camera** during inference. On three cross-domain datasets, it approaches or exceeds heavy video-based methods with 14–73x lower power consumption.

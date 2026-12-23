@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9ae8c590d46e7767
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/bd-merging_bias-aware_dynamic_model_merging_with_evidence-guided_contrastive_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/bd-merging_bias-aware_dynamic_model_merging_with_evidence-guided_contrastive_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # BD-Merging: Bias-Aware Dynamic Model Merging with Evidence-Guided Contrastive Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.03920](https://arxiv.org/abs/2603.03920)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: Model Merging, Multi-Task Learning, Evidential Deep Learning, Distribution Shift, Contrastive Learning, uncertainty estimation
+**Keywords**: Model Merging, Multi-Task Learning, Evidential Deep Learning, Distribution Shift, Contrastive Learning, uncertainty estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/bd-merging_bias-aware_dynamic_model_merging_with_evidence-guided_contrastive_lea/](https://en.papernotes.org/CVPR2026/optimization/bd-merging_bias-aware_dynamic_model_merging_with_evidence-guided_contrastive_lea/)  
 
 ## TL;DR
 

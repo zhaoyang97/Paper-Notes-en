@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41059a08cfdef935
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/winter_soldier_backdooring_language_models_at_pre-training_with_indirect_data_po/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/winter_soldier_backdooring_language_models_at_pre-training_with_indirect_data_po/) for clean math rendering, diagrams, and cross-venue search.
+
 # Winter Soldier: Backdooring Language Models at Pre-training with Indirect Data Poisoning
 
 **Conference**: ICLR 2026  
 **Paper**: Published as a conference paper at ICLR 2026  
 **Code**: None (Cache not provided)  
 **Area**: LLM Security / Data Poisoning / Dataset Ownership Verification  
-**Keywords**: Indirect Data Poisoning, Dataset Ownership Verification, Gradient Matching, Pre-training Backdoor, top-ℓ Detection
+**Keywords**: Indirect Data Poisoning, Dataset Ownership Verification, Gradient Matching, Pre-training Backdoor, top-ℓ Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/winter_soldier_backdooring_language_models_at_pre-training_with_indirect_data_po/](https://en.papernotes.org/ICLR2026/llm_safety/winter_soldier_backdooring_language_models_at_pre-training_with_indirect_data_po/)  
 
 ## TL;DR
 This paper proposes "Winter Soldier": a method using prompt-tuning based on gradient matching to create poisoned samples. It enables an LLM to learn a "secret key prompt → secret key answer" mapping that **never appeared in the training corpus** during pre-training. With $<0.005\%$ poisoning tokens, it can detect whether a model used a specific dataset with a falsifiable probability of $p<10^{-55}$ without compromising the model's performance on standard benchmarks.

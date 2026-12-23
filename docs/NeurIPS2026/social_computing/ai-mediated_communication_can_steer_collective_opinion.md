@@ -16,6 +16,9 @@ tags:
 - collective opinion
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI-Mediated Communication Can Steer Collective Opinion
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2jvTv6EcKS](https://openreview.net/forum?id=2jvTv6EcKS)  
 **Code**: [https://github.com/stsirtsis/llm-opinion-formation](https://github.com/stsirtsis/llm-opinion-formation)  
 **Area**: Social Computing  
-**Keywords**: AI-mediated communication, opinion dynamics, Friedkin-Johnsen model, algorithmic bias, collective opinion
+**Keywords**: AI-mediated communication, opinion dynamics, Friedkin-Johnsen model, algorithmic bias, collective opinion  
+**Web**: [https://en.papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/](https://en.papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/)  
 
 ## TL;DR
 This paper demonstrates that popular open-weight LLMs consistently introduce directional biases when editing human texts on contested topics, and proves via an extended Friedkin-Johnsen opinion dynamics model that network propagation amplifies this bias up to 9.2x, systematically shifting long-run collective opinion.

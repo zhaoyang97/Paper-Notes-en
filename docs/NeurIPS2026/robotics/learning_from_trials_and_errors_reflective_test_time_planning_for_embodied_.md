@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 9b97d5e5508d4230
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.21198](https://arxiv.org/abs/2602.21198)  
 **Code**: [https://github.com/Reflective-Test-Time-Planning/Reflective-Test-Time-Planning](https://github.com/Reflective-Test-Time-Planning/Reflective-Test-Time-Planning)  
 **Area**: Robotics  
-**Keywords**: Embodied Agents, Test-Time Planning, Reflection Mechanisms, Test-Time Training, Long-Horizon Planning
+**Keywords**: Embodied Agents, Test-Time Planning, Reflection Mechanisms, Test-Time Training, Long-Horizon Planning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/](https://en.papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/)  
 
 ## TL;DR
 This paper introduces Reflective Test-Time Planning, which integrates pre-execution reflection-in-action (internal simulation and candidate selection) with post-execution retrospective reflection-on-action (test-time training for both action policy and internal reflection model), enabling embodied LLMs to continuously learn from deployment failures.

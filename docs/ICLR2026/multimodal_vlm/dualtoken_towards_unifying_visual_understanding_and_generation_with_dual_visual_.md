@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e3e33545135899de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualToken: Towards Unifying Visual Understanding and Generation with Dual Visual Vocabularies
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e3e33545135899de
 **Code**: Project page available in the paper  
 **Area**: Multimodal / Unified Visual Understanding and Generation  
 **Keywords**: Unified Visual Tokenizer, Dual Visual Codebooks, Autoregressive Multimodal, SigLIP, Residual Quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/](https://en.papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/)  
 
 ## TL;DR
 DualToken decouples the naturally conflicting goals of "semantics for understanding" and "pixels for generation" along the shallow and deep structures of ViT. By learning reconstruction in shallow layers for a pixel codebook and semantics in deep layers for a semantic codebook, a single tokenizer achieves 0.25 rFID and 82.0% zero-shot accuracy simultaneously, enabling a pure autoregressive MLLM to excel at both image understanding and synthesis.

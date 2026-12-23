@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7dae084d87681f21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locally Subspace-Informed Neural Operators for Efficient Multiscale PDE Solving
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7dae084d87681f21
 **Code**: TBD  
 **Area**: AI for Science / Multiscale PDE Solving  
 **Keywords**: Neural Operators, GMsFEM, Multiscale Finite Element Method, Subspace Alignment Loss, High-contrast Heterogeneous Media, Operator Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/](https://en.papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/)  
 
 ## TL;DR
 Neural operators (FNO) are used to directly predict the **subspace** spanned by the multiscale spectral basis functions of GMsFEM. Combined with a subspace-informed loss that aligns subspaces rather than individual basis functions, this approach accelerates the most expensive offline basis function construction phase of GMsFEM by over 60x while preserving the accuracy and reliability of traditional numerical methods.

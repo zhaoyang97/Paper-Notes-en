@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 260560ce77ef827f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/smokesvd_smoke_reconstruction_from_a_single_view_via_progressive_novel_view_synt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/smokesvd_smoke_reconstruction_from_a_single_view_via_progressive_novel_view_synt/) for clean math rendering, diagrams, and cross-venue search.
+
 # SmokeSVD: Smoke Reconstruction from A Single View via Progressive Novel View Synthesis and Refinement with Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SmokeSVD_Smoke_Reconstruction_from_A_Single_View_via_Progressive_Novel_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Smoke reconstruction, Single-view, Diffusion models, Novel view synthesis, Fluid physical constraints
+**Keywords**: Smoke reconstruction, Single-view, Diffusion models, Novel view synthesis, Fluid physical constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/smokesvd_smoke_reconstruction_from_a_single_view_via_progressive_novel_view_synt/](https://en.papernotes.org/CVPR2026/3d_reconstruction/smokesvd_smoke_reconstruction_from_a_single_view_via_progressive_novel_view_synt/)  
 
 ## TL;DR
 This work utilizes diffusion models to synthesize side views frame-by-frame from a **single-view** video, followed by a cyclic reconstruction process of "coarse density → progressive refinement → fine density". This framework achieves high-quality single-view smoke reconstruction while being two orders of magnitude faster than differentiable rendering (15 minutes vs. >30 hours).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5433c0c6cb3c5ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sorbet: A Neuromorphic Hardware-Compatible Transformer-Based Spiking Language Model
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.15298](https://arxiv.org/abs/2409.15298)  
 **Code**: [github.com/Kaiwen-Tang/Sorbet](https://github.com/Kaiwen-Tang/Sorbet)  
 **Area**: AI Safety / Model Efficiency / Spiking Neural Networks  
-**Keywords**: spiking neural network, neuromorphic hardware, transformer, energy efficiency, binary weight
+**Keywords**: spiking neural network, neuromorphic hardware, transformer, energy efficiency, binary weight  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/](https://en.papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/)  
 
 ## TL;DR
 

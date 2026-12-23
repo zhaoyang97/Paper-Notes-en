@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2e5beb49fb79f8ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/virtual_nodes_guided_dynamic_graph_neural_network_for_brain_tumor_segmentation_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/virtual_nodes_guided_dynamic_graph_neural_network_for_brain_tumor_segmentation_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Virtual Nodes Guided Dynamic Graph Neural Network for Brain Tumor Segmentation with Missing Modalities
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tao_Virtual_Nodes_Guided_Dynamic_Graph_Neural_Network_for_Brain_Tumor_CVPR_2026_paper.html)  
 **Area**: Medical Imaging  
-**Keywords**: Brain Tumor Segmentation, Missing Modalities, Graph Neural Networks, Virtual Nodes, Dynamic Graphs
+**Keywords**: Brain Tumor Segmentation, Missing Modalities, Graph Neural Networks, Virtual Nodes, Dynamic Graphs  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/virtual_nodes_guided_dynamic_graph_neural_network_for_brain_tumor_segmentation_w/](https://en.papernotes.org/CVPR2026/medical_imaging/virtual_nodes_guided_dynamic_graph_neural_network_for_brain_tumor_segmentation_w/)  
 
 ## TL;DR
 This work treats each MRI modality as a graph node and assigns a set of zero-initialized learnable "virtual nodes" to each. A graph attention network with an adjacency matrix that dynamically rewrites based on available modalities is used for fusion. This **single-stage training** framework robustly handles brain tumor segmentation under arbitrary modality omissions, outperforming SOTA on almost all missing subsets of BraTS-2018/2020.

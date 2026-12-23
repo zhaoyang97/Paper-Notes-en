@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: 18534969d39e43ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continually Evolving Skill Knowledge in Vision Language Action Model
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 18534969d39e43ef
 **Paper**: [https://arxiv.org/abs/2511.18085](https://arxiv.org/abs/2511.18085)  
 **Code**: [https://stellarvla.github.io/](https://stellarvla.github.io/)  
 **Area**: Robotics  
-**Keywords**: Vision-Language-Action Models, Continual Imitation Learning, Dirichlet Process, Mixture of Experts, Skill Evolution
+**Keywords**: Vision-Language-Action Models, Continual Imitation Learning, Dirichlet Process, Mixture of Experts, Skill Evolution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/](https://en.papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/)  
 
 ## TL;DR
 Stellar VLA enables parameter-growth-free continual imitation learning for VLA models by co-evolving Dirichlet-Process-based task/skill knowledge spaces and guiding MoE expert routing via knowledge posteriors, achieving state-of-the-art manipulation performance with only 1% replay.

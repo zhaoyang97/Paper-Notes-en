@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 59fb98d1691325a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/) for clean math rendering, diagrams, and cross-venue search.
+
 # EAPO: Enhancing Policy Optimization with On-Demand Expert Assistance
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 59fb98d1691325a6
 **Code**: None  
 **Area**: Reinforcement Learning / LLM Reasoning  
 **Keywords**: Expert-assisted RL, On-demand consultation, Sparse rewards, Knowledge internalization, Verifiable rewards  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/](https://en.papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/)  
 
 ## TL;DR
 EAPO treats "consulting an external expert" as a learnable discrete action embedded in the policy space. This allows the LLM to call stronger models on-demand during the RL training phase to obtain intermediate hints. Through a gradually decaying acceptance rate, expert knowledge is internalized into the policy itself. During evaluation, the model performs independent reasoning and consistently out-performs pure self-exploratory RL on mathematical reasoning benchmarks such as AIME and AIMO.

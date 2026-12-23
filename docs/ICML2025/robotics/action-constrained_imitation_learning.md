@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c129623d1815245
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/action-constrained_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/action-constrained_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action-Constrained Imitation Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2508.14379](https://arxiv.org/abs/2508.14379)  
 **Code**: [GitHub - ACRL-Baselines](https://github.com/NYCU-RL-Bandits-Lab/ACRL-Baselines)  
 **Area**: Reinforcement Learning  
-**Keywords**: Imitation Learning, Action Constraints, Dynamic Time Warping, Trajectory Alignment, MPC
+**Keywords**: Imitation Learning, Action Constraints, Dynamic Time Warping, Trajectory Alignment, MPC  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/action-constrained_imitation_learning/](https://en.papernotes.org/ICML2025/robotics/action-constrained_imitation_learning/)  
 
 ## TL;DR
 Formulates a new problem of "Action-Constrained Imitation Learning (ACIL)" where a constrained agent learns from an unconstrained expert; proposes DTWIL, which generates alternative constrained trajectories via MPC and DTW distance to eliminate occupancy measure mismatch, outperforming baselines significantly on various robotic tasks.

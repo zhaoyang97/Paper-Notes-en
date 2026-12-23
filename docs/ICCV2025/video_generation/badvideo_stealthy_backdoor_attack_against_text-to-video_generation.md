@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e5b316b2030788e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BadVideo: Stealthy Backdoor Attack against Text-to-Video Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.16907](https://arxiv.org/abs/2504.16907)  
 **Code**: [https://wrt2000.github.io/BadVideo2025/](https://wrt2000.github.io/BadVideo2025/) (project page)  
 **Area**: Image/Video Generation Security
-**Keywords**: text-to-video generation, backdoor attack, redundancy exploitation, spatio-temporal composition, content safety
+**Keywords**: text-to-video generation, backdoor attack, redundancy exploitation, spatio-temporal composition, content safety  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/](https://en.papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/)  
 
 ## TL;DR
 BadVideo is the first backdoor attack framework targeting text-to-video (T2V) generation models. It exploits inherent static and dynamic redundancy in video (e.g., unspecified background elements, motion trajectories) through two strategies—spatio-temporal composition and dynamic element transition—to covertly embed malicious content. The framework achieves up to 93.5% human-evaluated attack success rate on LaVie and Open-Sora while effectively evading existing content moderation systems.

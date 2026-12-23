@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e436864809650784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/controlling_repetition_in_protein_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/controlling_repetition_in_protein_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controlling Repetition in Protein Language Models
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.00782](https://arxiv.org/abs/2602.00782)  
 **Code**: To be confirmed  
 **Area**: Protein / AI4Science  
-**Keywords**: Protein Language Models, Repetition Control, Contrastive Steering, Representation Engineering, Sequence Generation
+**Keywords**: Protein Language Models, Repetition Control, Contrastive Steering, Representation Engineering, Sequence Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/controlling_repetition_in_protein_language_models/](https://en.papernotes.org/ICLR2026/computational_biology/controlling_repetition_in_protein_language_models/)  
 
 ## TL;DR
 The authors provide the first systematic study of pathological repetition in Protein Language Models (PLMs). They propose a unified repetition metric $R(x)$ and a utility metric $U(x)$, and design the Utility-Controlled Contrastive Steering (UCCS) method. By injecting a steering vector decoupled from repetition into the hidden layers, the method effectively suppresses repetition while maintaining folding reliability without requiring model retraining.

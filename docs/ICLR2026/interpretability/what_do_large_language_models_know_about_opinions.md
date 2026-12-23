@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d9f977a4b525d67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/what_do_large_language_models_know_about_opinions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/what_do_large_language_models_know_about_opinions/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Do Large Language Models Know About Opinions?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kHVzEjThKE](https://openreview.net/forum?id=kHVzEjThKE)  
 **Code**: https://github.com/schang-lab/llm-opinions  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: Probing, Sparse Autoencoders (SAE), Opinion Alignment, Activation Steering, KL Divergence
+**Keywords**: Probing, Sparse Autoencoders (SAE), Opinion Alignment, Activation Steering, KL Divergence  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/what_do_large_language_models_know_about_opinions/](https://en.papernotes.org/ICLR2026/interpretability/what_do_large_language_models_know_about_opinions/)  
 
 ## TL;DR
 Instead of observing LLM outputs, this paper examines internal activations and discovers that the "internal knowledge" of LLMs regarding group opinions far exceeds what they express (reducing KL divergence by 52–66%, achieving performance close to fine-tuning but ~300× cheaper). It identifies that this knowledge forms rapidly in middle layers and is "bottlenecked" by the final unembedding layer. Finally, it uses Sparse Autoencoders to trace this knowledge to attention head features that selectively encode group information, enabling causal steering of model outputs.

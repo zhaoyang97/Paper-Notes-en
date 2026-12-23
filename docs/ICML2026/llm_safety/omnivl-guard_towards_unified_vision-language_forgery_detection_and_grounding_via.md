@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2454b6d3129784f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniVL-Guard: Towards Unified Vision-Language Forgery Detection and Grounding via Balanced RL
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2454b6d3129784f0
 **Code**: https://github.com/shen8424/OmniVL-Guard (Available)  
 **Area**: Safety  
 **Keywords**: Forgery Detection, Grounding, Multi-task RL, Reward Shaping, Self-Evolving CoT  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/](https://en.papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/)  
 
 ## TL;DR
 This paper targets the unified task of "Simultaneous detection and localization of mixed image/text/video forgeries." It proposes OmniVL-Guard, which utilizes Self-Evolving CoT to synthesize high-quality cold-start data and ARSPO (non-linear reward mapping + dynamic task weights) to address the "difficulty bias" in multi-task RL, where simple classification tasks dominate gradients while fine-grained localization tasks fail to learn. On In-Domain datasets, it achieves +37.8 tIoU for video temporal localization and +22.9 F1 for text localization, while reaching zero-shot SOTA on four OOD benchmarks.

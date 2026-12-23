@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59ffcb85047634d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanoFree: Tuning-Free Holistic Multi-view Image Generation with Cross-view Self-Guidance
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.02157](https://arxiv.org/abs/2408.02157)  
 **Code**: Yes (Project Page)  
 **Area**: Image Generation  
-**Keywords**: Panorama Generation, Multi-view Generation, Tuning-free, Cross-view Self-guidance, Diffusion Models
+**Keywords**: Panorama Generation, Multi-view Generation, Tuning-free, Cross-view Self-guidance, Diffusion Models  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/](https://en.papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/)  
 
 ## TL;DR
 

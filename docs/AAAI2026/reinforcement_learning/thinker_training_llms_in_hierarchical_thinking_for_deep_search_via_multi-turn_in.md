@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 224edf4353a38b14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinker: Training LLMs in Hierarchical Thinking for Deep Search via Multi-Turn Interaction
 
 **Conference**: AAAI2026
 **arXiv**: [2511.07943](https://arxiv.org/abs/2511.07943)  
 **Code**: [OpenSPG/KAG-Thinker](https://github.com/OpenSPG/KAG-Thinker)  
 **Area**: Reinforcement Learning
-**Keywords**: deep search, hierarchical thinking, RAG, multi-turn interaction, knowledge boundary
+**Keywords**: deep search, hierarchical thinking, RAG, multi-turn interaction, knowledge boundary  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/](https://en.papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/)  
 
 ## TL;DR
 This paper proposes the Thinker framework, which achieves structured deep search reasoning through hierarchical thinking (breadth decomposition + depth solving) and dual representation (natural language + logical functions). Combined with knowledge boundary determination to reduce unnecessary retrieval, the model is trained via SFT and significantly outperforms RL-based deep search methods across multiple QA benchmarks.

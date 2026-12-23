@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3d5ead0214f4cd22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/) for clean math rendering, diagrams, and cross-venue search.
+
 # On learning linear dynamical systems in context with attention layers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=os7OLubIMI](https://openreview.net/forum?id=os7OLubIMI)  
 **Code**: https://github.com/XHZhang01/icl-for-lds-data  
 **Area**: Learning Theory / In-Context Learning / Transformer Expressivity  
-**Keywords**: in-context learning, linear attention, linear dynamical systems, system identification, gradient descent equivalence
+**Keywords**: in-context learning, linear attention, linear dynamical systems, system identification, gradient descent equivalence  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/](https://en.papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/)  
 
 ## TL;DR
 This paper provides the **explicit optimal weight solution** for single-layer linear attention in the In-Context Learning (ICL) task of "noisy Linear Dynamical Systems (LDS)". It proves that under a first-order autoregressive approximation (AR(1)), the attention layer is equivalent to performing a single step of gradient descent on the autoregressive least squares loss. Through experiments, it connects the optimal solution structure of AR(s) ($s \ge 2$) with Preconditioned Conjugate Gradient (PCG) methods, providing a theoretical explanation for the empirical phenomenon where Transformer prediction accuracy matches the Kalman filter.

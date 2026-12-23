@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdcb80f79deed959
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Weather Forecasting with Deterministic Guidance-Based Diffusion Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.02819](https://arxiv.org/abs/2312.02819)  
 **Code**: [https://github.com/DongGeun-Yoon/DGDM](https://github.com/DongGeun-Yoon/DGDM)  
 **Area**: Diffusion Models / Weather Forecasting  
-**Keywords**: Probabilistic Weather Forecasting, Deterministic Guidance, Diffusion Model, Brownian Bridge, Truncated Diffusion
+**Keywords**: Probabilistic Weather Forecasting, Deterministic Guidance, Diffusion Model, Brownian Bridge, Truncated Diffusion  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/](https://en.papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/)  
 
 ## TL;DR
 This paper proposes DGDM (Deterministic Guidance Diffusion Model), which jointly trains a deterministic prediction branch and a Brownian Bridge-based probabilistic-diffusion branch. By utilizing deterministic forecasting results to truncate the reverse diffusion process, the model controls the range of uncertainty while achieving both accurate and probabilistic weather forecasting, reaching SOTA performance in both global and regional forecasting tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a850885d651557d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # VP-Bench: A Comprehensive Benchmark for Visual Prompting in Multimodal Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11438](https://arxiv.org/abs/2511.11438)  
 **Code**: [https://github.com/Endlinc/VP-Bench](https://github.com/Endlinc/VP-Bench)  
 **Area**: Multimodal VLM / Benchmark
-**Keywords**: Visual Prompting, MLLM Evaluation, Visual Prompt Perception, Region Referring, Benchmark Design
+**Keywords**: Visual Prompting, MLLM Evaluation, Visual Prompt Perception, Region Referring, Benchmark Design  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/](https://en.papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/)  
 
 ## TL;DR
 VP-Bench introduces the first systematic two-stage benchmark for evaluating MLLMs' understanding of visual prompts (VPs): Stage 1 covers 30K+ images across 8 VP shape types × 355 attribute combinations to assess VP perception ability, while Stage 2 evaluates the practical effectiveness of VPs on 6 downstream tasks. Experiments on 28 MLLMs reveal the critical impact of VP shape selection on model performance.

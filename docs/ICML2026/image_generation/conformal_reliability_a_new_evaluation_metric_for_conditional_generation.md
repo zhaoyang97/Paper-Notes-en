@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e7b33de5e067d220
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Reliability: A New Evaluation Metric for Conditional Generation
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: e7b33de5e067d220
 **Code**: https://ggc29.github.io/CReL/ (Available)  
 **Area**: Image Generation  
 **Keywords**: Reliability Evaluation, Conformal Prediction, Conditional Generation, Worst-case Analysis, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/](https://en.papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/)  
 
 ## TL;DR
 The paper proposes CReL, a reliability score based on Conformal Prediction. By constructing convex prediction sets in latent space and optimizing for worst-case metric performance, it achieves uncertainty-aware evaluation for conditional generative models. Experiments on image-to-text and text-to-image tasks reveal reliability differences that traditional single-output metrics fail to capture.

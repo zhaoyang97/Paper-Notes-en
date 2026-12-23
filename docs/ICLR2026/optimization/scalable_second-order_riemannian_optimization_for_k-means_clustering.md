@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 033d8e6c11957bdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Second-Order Riemannian Optimization for K-means Clustering
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FNWNG1ftuw](https://openreview.net/forum?id=FNWNG1ftuw)  
 **Area**: Optimization / Clustering  
-**Keywords**: K-means, Riemannian optimization, Semidefinite programming relaxation, Second-order critical point, Burer-Monteiro decomposition
+**Keywords**: K-means, Riemannian optimization, Semidefinite programming relaxation, Second-order critical point, Burer-Monteiro decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering/](https://en.papernotes.org/ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering/)  
 
 ## TL;DR
 This paper reformulates the non-negativity constrained low-rank K-means SDP relaxation as an **unconstrained smooth optimization problem on a product manifold**. It is solved using a cubic-regularized Riemannian Newton method. Through manifold decomposition, the cost per Newton subproblem is reduced to linear complexity with respect to the number of samples $n$. This allows convergence to a second-order critical point (globally optimal under benign non-convexity assumptions) within $n\cdot\epsilon^{-3/2}\cdot\mathrm{poly}(r,d)$ time, which is 2–4 times faster than first-order SOTA methods while maintaining comparable statistical accuracy.

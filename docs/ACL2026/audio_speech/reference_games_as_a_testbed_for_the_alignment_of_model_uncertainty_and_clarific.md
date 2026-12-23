@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d1c3b7c284303a42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reference Games as a Testbed for the Alignment of Model Uncertainty and Clarification Requests
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: d1c3b7c284303a42
 **Code**: https://github.com/Manarali-bit/reference-games-clarification  
 **Area**: Multimodal Interaction / VLM Uncertainty / Clarification Requests  
 **Keywords**: reference game, clarification request, VLM calibration, pragmatic competence, uncertainty alignment  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/](https://en.papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/)  
 
 ## TL;DR
 This paper utilizes color-grid reference games to examine whether VLMs can translate internal uncertainty into appropriate clarification requests, finding that even in controlled tasks, Qwen2.5-VL and GPT-5-mini still exhibit interaction gaps such as overconfidence, unstable clarification behavior, and low-quality clarification questions.

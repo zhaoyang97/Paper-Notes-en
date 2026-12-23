@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdf0f77ca16781cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/autonomy-of-experts_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/autonomy-of-experts_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autonomy-of-Experts Models (AoE)
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.13074](https://arxiv.org/abs/2501.13074)  
 **Code**: [https://github.com/trestad/Autonomy-of-Experts](https://github.com/trestad/Autonomy-of-Experts)  
 **Area**: LLM Efficiency  
-**Keywords**: Mixture-of-Experts, Autonomous Expert Selection, Activation Norm, Low-Rank Decomposition, Large Language Models
+**Keywords**: Mixture-of-Experts, Autonomous Expert Selection, Activation Norm, Low-Rank Decomposition, Large Language Models  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/autonomy-of-experts_models/](https://en.papernotes.org/ICML2025/llm_efficiency/autonomy-of-experts_models/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 8f8b209721a5c80c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task Preference Optimization: Improving Multimodal Large Language Models with Vision Task Alignment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19326](https://arxiv.org/abs/2412.19326)  
 **Code**: [https://github.com/OpenGVLab/TPO](https://github.com/OpenGVLab/TPO)  
 **Area**: LLM Alignment  
-**Keywords**: MLLM, Multi-Task Learning, Task Alignment, Visual Perception Head, Video Understanding, Object Tracking, Temporal Grounding
+**Keywords**: MLLM, Multi-Task Learning, Task Alignment, Visual Perception Head, Video Understanding, Object Tracking, Temporal Grounding  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/](https://en.papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/)  
 
 ## TL;DR
 This paper proposes Task Preference Optimization (TPO), which integrates specialized vision task heads (region grounding, temporal grounding, and segmentation) into MLLMs via learnable task tokens. By leveraging vision task annotations as "task preferences" to backpropagate and optimize the MLLM, this approach significantly enhances fine-grained visual understanding without compromising conversation capabilities, achieving an average improvement of 14.6% over the VideoChat baseline.

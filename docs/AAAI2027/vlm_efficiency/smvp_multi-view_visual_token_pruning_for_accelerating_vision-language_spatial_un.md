@@ -12,6 +12,9 @@ tags:
 content_hash: 014f5777979cef29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
@@ -19,6 +22,7 @@ content_hash: 014f5777979cef29
 **Code**: [https://github.com/fanyunfeng-bit/SMVP](https://github.com/fanyunfeng-bit/SMVP)  
 **Area**: Multimodal Efficiency  
 **Keywords**: visual token pruning, multi-view input, cross-view correspondence, spatial question answering  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/](https://en.papernotes.org/AAAI2027/vlm_efficiency/smvp_multi-view_visual_token_pruning_for_accelerating_vision-language_spatial_un/)  
 
 ## TL;DR
 

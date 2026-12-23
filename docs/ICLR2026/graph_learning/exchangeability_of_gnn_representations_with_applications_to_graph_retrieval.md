@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 49cf24a6e00a0490
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exchangeability of GNN Representations with Applications to Graph Retrieval
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 49cf24a6e00a0490
 **Code**: [https://rebrand.ly/graphhash](https://rebrand.ly/graphhash)  
 **Area**: Graph Learning / Graph Retrieval / Probabilistic Symmetry  
 **Keywords**: Exchangeability, GNN Representations, Locality Sensitive Hashing (LSH), Optimal Transport Similarity, Graph Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/](https://en.papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/)  
 
 ## TL;DR
 This paper discovers and proves a novel probabilistic symmetry: node embeddings of standardly trained GNNs are **exchangeable random variables** along the dimensional axis. Leveraging this property, the authors approximate high-dimensional transportation similarity as one-dimensional sorted Euclidean similarity, designing GraphHash—the first unified LSH retrieval framework for asymmetric graph similarities.

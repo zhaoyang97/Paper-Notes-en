@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79455dedd0e61cd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.16877](https://arxiv.org/abs/2510.16877)  
 **Code**: [GitHub](https://github.com/gfyddha/Fly-CL)  
 **Area**: Self-Supervised Learning / Continual Learning / Bio-inspired  
-**Keywords**: continual learning, fly olfactory circuit, decorrelation, representation learning, prototype
+**Keywords**: continual learning, fly olfactory circuit, decorrelation, representation learning, prototype  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/](https://en.papernotes.org/ICLR2026/self_supervised/fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/)  
 
 ## TL;DR
 Inspired by the fruit fly olfactory circuit, this work proposes the Fly-CL framework. It achieves SOTA performance in pre-trained model-based continual learning while significantly reducing training time through a three-stage progressive decorrelation process involving sparse random projection, top-k operation, and streaming ridge classification.

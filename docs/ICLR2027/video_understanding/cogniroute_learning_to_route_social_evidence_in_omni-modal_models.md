@@ -14,13 +14,17 @@ content_hash: 4ba4d70d209281c3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogniRoute: Learning to Route Social Evidence in Omni-Modal Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.20970](https://arxiv.org/abs/2606.20970)  
 **Paper**: [Project Page](https://plan-lab.github.io/cogniroute)  
 **Area**: Video Understanding  
-**Keywords**: omni-modal reasoning, social video QA, Mixture-of-Experts routing, reinforcement learning, temporal grounding
+**Keywords**: omni-modal reasoning, social video QA, Mixture-of-Experts routing, reinforcement learning, temporal grounding  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/](https://en.papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/)  
 
 ## TL;DR
 CogniRoute is a schema-guided Mixture-of-Experts framework for omni-modal social video QA that aligns global MoE routing with a training-only three-axis cognitive schema during SFT and jointly optimizes token generation and expert allocation via route-aware RL, achieving 59.38% average accuracy on OmniSocialBench (+15.33 pts over Gemini 3.1 Pro and +26.77 pts over Qwen3-Omni-30B).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7bdb6a3b0ece898
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/is_complex_query_answering_really_complex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/is_complex_query_answering_really_complex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Complex Query Answering Really Complex?
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.12537](https://arxiv.org/abs/2410.12537)  
 **Code**: Not mentioned  
 **Area**: Graph Learning / Knowledge Graph Reasoning  
-**Keywords**: Complex Query Answering, Knowledge Graphs, Multi-hop Reasoning, Benchmark Evaluation, Data Leakage
+**Keywords**: Complex Query Answering, Knowledge Graphs, Multi-hop Reasoning, Benchmark Evaluation, Data Leakage  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/is_complex_query_answering_really_complex/](https://en.papernotes.org/ICML2025/graph_learning/is_complex_query_answering_really_complex/)  
 
 ## TL;DR
 

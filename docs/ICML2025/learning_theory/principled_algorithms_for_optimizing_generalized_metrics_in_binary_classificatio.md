@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1972ec281805c755
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principled Algorithms for Optimizing Generalized Metrics in Binary Classification
 
 **Conference**: ICML 2025  
 **arXiv**: [2512.23133](https://arxiv.org/abs/2512.23133)  
 **Code**: None  
 **Area**: Learning Theory / Classification Optimization  
-**Keywords**: generalized metrics, F-measure, H-consistency, surrogate loss, cost-sensitive learning
+**Keywords**: generalized metrics, F-measure, H-consistency, surrogate loss, cost-sensitive learning  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/](https://en.papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/)  
 
 ## TL;DR
 This paper proposes METRO, a principled algorithm for optimizing generalized classification metrics (such as $F_\beta$, Jaccard, weighted accuracy, etc.). Based on $H$-consistency bounds and surrogate loss theory, it reformulates metric optimization as a generalized cost-sensitive learning problem, providing finite-sample generalization guarantees.

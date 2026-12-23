@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 019786a88d9c89c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/megstate_phoneme_decoding_from_magnetoencephalography_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/megstate_phoneme_decoding_from_magnetoencephalography_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEGState: Phoneme Decoding from Magnetoencephalography Signals
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.17978](https://arxiv.org/abs/2512.17978)  
 **Code**: None  
 **Area**: Brain-Computer Interface / Speech Decoding
-**Keywords**: MEG, phoneme decoding, state space model, multi-resolution convolution, brain-computer interface
+**Keywords**: MEG, phoneme decoding, state space model, multi-resolution convolution, brain-computer interface  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/megstate_phoneme_decoding_from_magnetoencephalography_signals/](https://en.papernotes.org/NeurIPS2025/medical_imaging/megstate_phoneme_decoding_from_magnetoencephalography_signals/)  
 
 ## TL;DR
 

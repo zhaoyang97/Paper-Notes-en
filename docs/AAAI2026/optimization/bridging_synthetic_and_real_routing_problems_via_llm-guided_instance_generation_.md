@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3389293e86afc0d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Synthetic and Real Routing Problems via LLM-Guided Instance Generation and Progressive Adaptation
 
 **Conference**: AAAI 2026
@@ -23,7 +26,8 @@ content_hash: 3389293e86afc0d8
 **Authors**: Jianghan Zhu, Yaoxin Wu, Zhuoyi Lin, Zhengyuan Zhang, Haiyan Yin, Zhiguang Cao, Senthilnath Jayavelu, Xiaoli Li
 **Code**: [GitHub](https://github.com/HenryZhu1029/EvoReal)  
 **Area**: Optimization
-**Keywords**: Neural Combinatorial Optimization, Vehicle Routing Problem, LLM-Guided Evolution, Data Generator, Progressive Fine-Tuning, Generalization
+**Keywords**: Neural Combinatorial Optimization, Vehicle Routing Problem, LLM-Guided Evolution, Data Generator, Progressive Fine-Tuning, Generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/](https://en.papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/)  
 
 ## TL;DR
 

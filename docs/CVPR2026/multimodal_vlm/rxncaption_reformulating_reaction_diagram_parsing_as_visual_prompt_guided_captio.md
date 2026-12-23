@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbb10baeeec92383
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/) for clean math rendering, diagrams, and cross-venue search.
+
 # RxnCaption: Reformulating Reaction Diagram Parsing as Visual Prompt Guided Captioning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_RxnCaption_Reformulating_Reaction_Diagram_Parsing_as_Visual_Prompt_Guided_Captioning_CVPR_2026_paper.html)  
 **Code**: https://github.com/opendatalab/RxnCaption  
 **Area**: Multimodal VLM  
-**Keywords**: Chemical Reaction Diagram Parsing, Visual Prompt, Large Vision-Language Model, Information Extraction, AI for Chemistry
+**Keywords**: Chemical Reaction Diagram Parsing, Visual Prompt, Large Vision-Language Model, Information Extraction, AI for Chemistry  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/)  
 
 ## TL;DR
 RxnCaption reformulates "Reaction Diagram Parsing (RxnDP)" from predicting molecular bounding box coordinates to an "image captioning" task. It utilizes a specialized molecular detector, MolYOLO, to pre-annotate molecular boxes and indices on the diagram, allowing the LVLM to describe reactions by simply referencing these indices in natural language. Combined with the newly created U-RxnDiagram-15k real-world dataset, it achieves SOTA performance across multiple metrics.

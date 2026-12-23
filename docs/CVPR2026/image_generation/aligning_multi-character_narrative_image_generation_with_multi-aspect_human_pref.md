@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 021aa039c11d873b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Multi-Character Narrative Image Generation with Multi-Aspect Human Preferences
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 021aa039c11d873b
 **Code**: Not disclosed  
 **Area**: Diffusion Models / Preference Alignment in Multi-Character Narrative Image Generation  
 **Keywords**: Narrative Image Generation, Human Preference Alignment, Critique-based Reward Model, DPO, Multi-Character Personalization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/](https://en.papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/)  
 
 ## TL;DR
 To address the "semantic misalignment, identity confusion, and visual degradation" issues in multi-character narrative image generation, this paper constructs a fine-grained preference dataset, NI-RLHF, containing textual critiques. It trains an explainable reward model, NIReward, which "generates critiques before scoring," and utilizes it to drive the ADPO preference optimization algorithm. This approach aligns the generative model with human preferences across prompt following, identity consistency, and visual quality dimensions.

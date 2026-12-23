@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b7e7549cee9d417
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Long-window Anchoring in Vision-Language Model Distillation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.21576](https://arxiv.org/abs/2512.21576)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Knowledge Distillation, Long-context VLM, RoPE Positional Encoding, Fourier Analysis, Context Window Extension
+**Keywords**: Knowledge Distillation, Long-context VLM, RoPE Positional Encoding, Fourier Analysis, Context Window Extension  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/](https://en.papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/)  
 
 ## TL;DR
 LAid (Long-window Anchoring distillation) proposes a position-aware knowledge distillation framework that extends the effective context window of small VLMs (3B/7B) to 3.2× their original size—approaching the level of a large teacher model (32B)—through head-level Fourier-enhanced positional knowledge transfer, while preserving performance on standard VL benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 837833f08f4ad5bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Staining and Locking Computer Vision Models without Retraining
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22000](https://arxiv.org/abs/2507.22000)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: model watermarking, model locking, intellectual property protection, training-free, computer vision
+**Keywords**: model watermarking, model locking, intellectual property protection, training-free, computer vision  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/](https://en.papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/)  
 
 ## TL;DR
 This paper proposes novel algorithms for *staining* (watermark embedding) and *locking* (usage protection) of pretrained vision models without any retraining or fine-tuning. The approach directly modifies a small number of weights to implant highly selective detector neurons, provides theoretically computable false positive rate guarantees, and is validated on image classification and object detection models.

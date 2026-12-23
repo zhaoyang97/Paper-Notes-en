@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 143310531c1ffb22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stake the Points: Structure-Faithful Instance Unlearning
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.12915](https://arxiv.org/abs/2603.12915)  
 **Code**: To be confirmed  
 **Area**: Human Understanding  
-**Keywords**: machine unlearning, instance-level unlearning, structural preservation, semantic anchors, CLIP
+**Keywords**: machine unlearning, instance-level unlearning, structural preservation, semantic anchors, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/](https://en.papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/)  
 
 ## TL;DR
 

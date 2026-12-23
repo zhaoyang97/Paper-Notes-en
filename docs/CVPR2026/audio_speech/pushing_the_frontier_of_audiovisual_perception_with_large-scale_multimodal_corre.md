@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddef8ecd7ce4df95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pushing the Frontier of Audiovisual Perception with Large-Scale Multimodal Correspondence Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vyas_Pushing_the_Frontier_of_Audiovisual_Perception_with_Large-Scale_Multimodal_Correspondence_CVPR_2026_paper.html)  
 **Code**: https://github.com/facebookresearch/perception_models  
 **Area**: Multimodal Representation Learning / Contrastive Learning / Audiovisual Understanding  
-**Keywords**: Audiovisual-Text Encoder, Contrastive Learning, Synthetic Caption Data Engine, Joint Embedding, Zero-shot Retrieval
+**Keywords**: Audiovisual-Text Encoder, Contrastive Learning, Synthetic Caption Data Engine, Joint Embedding, Zero-shot Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/](https://en.papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/)  
 
 ## TL;DR
 PEAV (Perception Encoder Audiovisual) is a family of unified "audio-visual-text" contrastive encoders proposed by Meta. It utilizes a two-stage synthetic caption data engine to generate high-quality captions across three categories (audio, visual, audiovisual) for O(100M) audiovisual pairs. By employing up to ten sets of cross-modal contrastive losses to align audio, video, and text into a single space, it sets new SOTA benchmarks across four zero-shot categories: sound, music, speech, and video (e.g., AudioCaps T→A R@1 improved from 35.4 to 45.8, VGGSound classification from 36.0 to 47.1). Furthermore, it enables "speech→transcript" retrieval to work effectively for the first time, jumping from near 0 to 85.6.

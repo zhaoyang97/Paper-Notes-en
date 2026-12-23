@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6e663584ddfd59f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Human-Like Robot Handwriting via Contour-Aware Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Towards_Human-Like_Robot_Handwriting_via_Contour_Aware_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/RittoQin/CHTR  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Robot Handwriting, Trajectory Reconstruction, Stroke Contour, Graph Neural Network, Calligraphy Robot
+**Keywords**: Robot Handwriting, Trajectory Reconstruction, Stroke Contour, Graph Neural Network, Calligraphy Robot  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/](https://en.papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/)  
 
 ## TL;DR
 To enable writing robots to produce characters with human-like stroke thickness variations, this paper proposes a new task "Contour-aware Handwriting Trajectory Reconstruction (CHTR)" and builds the CHTR-110K dataset with 110,000 samples. It introduces the G-HTR method based on multi-scale character graphs to reconstruct character images into "trajectory sequences with stroke width," significantly surpassing SOTAs such as TrajFormer across multiple metrics and successfully deploying to real calligraphy robots.

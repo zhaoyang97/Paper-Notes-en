@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b8d4ad0bacef7e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/penalizing_boundary_activation_for_object_completeness_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/penalizing_boundary_activation_for_object_completeness_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Penalizing Boundary Activation for Object Completeness in Diffusion Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.16968](https://arxiv.org/abs/2509.16968)  
 **Code**: [https://github.com/HaoyXu7/Object_Completeness](https://github.com/HaoyXu7/Object_Completeness)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Object Completeness, RandomCrop, Attention Constraint, Training-Free, Boundary Penalty
+**Keywords**: Object Completeness, RandomCrop, Attention Constraint, Training-Free, Boundary Penalty  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/penalizing_boundary_activation_for_object_completeness_in_diffusion_models/](https://en.papernotes.org/ICCV2025/image_generation/penalizing_boundary_activation_for_object_completeness_in_diffusion_models/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 11e66a482e5c5be7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # TABLET: A Large-Scale Dataset for Robust Visual Table Understanding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 11e66a482e5c5be7
 **Code**: https://github.com/alonsoapp/TABLET  
 **Area**: Multimodal VLM / Document Intelligence / Visual Table Understanding  
 **Keywords**: Visual Table Understanding, Table Datasets, Document Intelligence, Visual Question Answering, Multimodal Training  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/](https://en.papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/)  
 
 ## TL;DR
 TABLET reorganizes 14 seed datasets for table understanding into 4 million visual table instruction samples. It prioritizes retrieving original table screenshots from actual web pages or documents, enabling VLMs to learn layouts, colors, merged cells, and image cues from real-world tables beyond synthetic renderings.

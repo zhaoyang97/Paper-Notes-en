@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 513f0847b1c0ee48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/wider_or_deeper_scaling_llm_inference-time_compute_with_adaptive_branching_tree_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/wider_or_deeper_scaling_llm_inference-time_compute_with_adaptive_branching_tree_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wider or Deeper: Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.04412](https://arxiv.org/abs/2503.04412)  
 **Code**: [GitHub](https://github.com/SakanaAI/treequest)  
 **Area**: LLM/NLP
-**Keywords**: MCTS, inference-time compute, adaptive branching, Thompson sampling, code generation
+**Keywords**: MCTS, inference-time compute, adaptive branching, Thompson sampling, code generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/wider_or_deeper_scaling_llm_inference-time_compute_with_adaptive_branching_tree_/](https://en.papernotes.org/NeurIPS2025/llm_nlp/wider_or_deeper_scaling_llm_inference-time_compute_with_adaptive_branching_tree_/)  
 
 ## TL;DR
 

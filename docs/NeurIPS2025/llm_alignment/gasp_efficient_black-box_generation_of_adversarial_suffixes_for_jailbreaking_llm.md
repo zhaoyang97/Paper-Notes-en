@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a652f1cd682399b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/gasp_efficient_black-box_generation_of_adversarial_suffixes_for_jailbreaking_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/gasp_efficient_black-box_generation_of_adversarial_suffixes_for_jailbreaking_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # GASP: Efficient Black-Box Generation of Adversarial Suffixes for Jailbreaking LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.14133](https://arxiv.org/abs/2411.14133)  
 **Code**: [https://github.com/TrustMLRG/GASP](https://github.com/TrustMLRG/GASP)  
 **Area**: LLM Alignment / AI Safety
-**Keywords**: adversarial suffix, jailbreak attack, Bayesian optimization, black-box attack, red teaming
+**Keywords**: adversarial suffix, jailbreak attack, Bayesian optimization, black-box attack, red teaming  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/gasp_efficient_black-box_generation_of_adversarial_suffixes_for_jailbreaking_llm/](https://en.papernotes.org/NeurIPS2025/llm_alignment/gasp_efficient_black-box_generation_of_adversarial_suffixes_for_jailbreaking_llm/)  
 
 ## TL;DR
 This paper proposes GASP, a framework that trains a dedicated SuffixLLM to generate human-readable adversarial suffixes. It employs Latent Bayesian Optimization (LBO) to efficiently search the continuous embedding space and iteratively fine-tunes the generator via ORPO, achieving high attack success rates in a fully black-box setting while maintaining suffix readability.

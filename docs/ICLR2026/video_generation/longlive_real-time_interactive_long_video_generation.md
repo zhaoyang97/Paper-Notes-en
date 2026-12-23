@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 22104ade36577174
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongLive: Real-time Interactive Long Video Generation
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/NVlabs/LongLive](https://github.com/NVlabs/LongLive)  
 **Area**: Video Generation / Autoregressive Long Video / Real-time Interactive Generation  
 **Keywords**: Long video generation, frame-level autoregression, KV-recache, streaming long training, attention sink, real-time interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/)  
 
 ## TL;DR
 LongLive utilizes a frame-level causal autoregressive framework combined with a trio of features—KV-recache, streaming long training (train-long-test-long), and short-window attention with frame-level attention sinks. It fine-tunes a 1.3B short-video model within 32 GPU-days into an interactive long-video generator capable of real-time generation (20.7 FPS) on a single H100, supporting real-time prompt switching and video lengths up to 240 seconds.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b11dbf6f12e9c8ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-Renderer: Unifying Rendering and Inverse Rendering via Dual Stream Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15050](https://arxiv.org/abs/2412.15050)  
 **Code**: To be open-sourced (promised in the paper)  
 **Area**: Diffusion Models / Rendering  
-**Keywords**: Rendering Equation, Inverse Rendering, Dual Stream Diffusion, Cycle Consistency, Material Editing
+**Keywords**: Rendering Equation, Inverse Rendering, Dual Stream Diffusion, Cycle Consistency, Material Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/](https://en.papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/)  
 
 ## TL;DR
 

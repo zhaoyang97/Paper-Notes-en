@@ -12,6 +12,9 @@ tags:
 content_hash: 4975042b8f647cf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/physics/tide_trajectory-informed_distillation_with_hierarchical_multi-scale_alignment_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/physics/tide_trajectory-informed_distillation_with_hierarchical_multi-scale_alignment_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIDE: Trajectory-Informed Distillation with Hierarchical Multi-Scale Alignment for Electrolyte Property Prediction
 
 **Conference**: AAAI2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 4975042b8f647cf4
 **Code**: [https://github.com/ScienceOne-AI/S1-Electrolyte](https://github.com/ScienceOne-AI/S1-Electrolyte)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: electrolyte property prediction, molecular dynamics, trajectory distillation, hierarchical alignment, transport properties  
+**Web**: [https://en.papernotes.org/AAAI2027/physics/tide_trajectory-informed_distillation_with_hierarchical_multi-scale_alignment_fo/](https://en.papernotes.org/AAAI2027/physics/tide_trajectory-informed_distillation_with_hierarchical_multi-scale_alignment_fo/)  
 
 ## TL;DR
 

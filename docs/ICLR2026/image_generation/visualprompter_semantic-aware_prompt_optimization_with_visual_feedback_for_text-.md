@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3a6a6e28bb8d009
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisualPrompter: Semantic-Aware Prompt Optimization with Visual Feedback for Text-to-Image Synthesis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hIwVFRLaFy](https://openreview.net/forum?id=hIwVFRLaFy)  
 **Code**: https://github.com/teheperinko541/VisualPrompter  
 **Area**: Diffusion Models / Image Generation / Prompt Engineering  
-**Keywords**: Text-to-Image, Prompt Optimization, Visual Feedback, Self-Reflection, Atomic Semantics
+**Keywords**: Text-to-Image, Prompt Optimization, Visual Feedback, Self-Reflection, Atomic Semantics  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/](https://en.papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/)  
 
 ## TL;DR
 VisualPrompter is a training-free prompt engineering framework for text-to-image synthesis. It utilizes an LLM to decompose user prompts into atomic concepts, employs a VLM to verify these concepts against generated images to identify "missing" elements, and performs atomic-level expansion and reorganization specifically for these missing concepts. By rewriting prompts into sentences preferred by the model without compromising user intent, it achieves new SOTA on both DSG and TIFA text-to-image alignment benchmarks.

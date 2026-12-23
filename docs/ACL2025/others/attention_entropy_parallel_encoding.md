@@ -9,11 +9,15 @@ date: 2026-05-08
 content_hash: 4c8a53c063ad4f48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Entropy is a Key Factor for Parallel Context Encoding
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.16545](https://arxiv.org/abs/2412.16545)  
 **Area**: Others  
+**Web**: [https://en.papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/](https://en.papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/)  
 
 ## TL;DR
 

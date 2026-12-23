@@ -11,6 +11,10 @@ tags:
   - Structural Termination
 content_hash: 54993a39ac1391f6
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Structurally Terminating Indexical Policies with LLMs
 
 **Conference**: AAAI 2027 (author-reported, not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 54993a39ac1391f6
 **Code**: [https://doi.org/10.5281/zenodo.24784529](https://doi.org/10.5281/zenodo.24784529)  
 **Area**: Reasoning  
 **Keywords**: generalized planning, indexical policies, structural termination, strongly connected components, counterexample-guided synthesis  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/](https://en.papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/)  
 
 ## TL;DR
 

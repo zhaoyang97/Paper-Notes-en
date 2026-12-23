@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbaa6008915d5fe8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking the Stability-Plasticity Trade-off in Continual Learning from an Architectural Perspective
 
 **Conference**: ICML2025  
 **arXiv**: [2506.03951](https://arxiv.org/abs/2506.03951)  
 **Code**: [byyx666/Dual-Arch](https://github.com/byyx666/Dual-Arch)  
 **Area**: Continual Learning  
-**Keywords**: Continual Learning, Stability-Plasticity Trade-off, Network Architecture Design, Knowledge Distillation, Dual-Architecture Framework
+**Keywords**: Continual Learning, Stability-Plasticity Trade-off, Network Architecture Design, Knowledge Distillation, Dual-Architecture Framework  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch/](https://en.papernotes.org/ICML2025/model_compression/rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch/)  
 
 ## TL;DR
 

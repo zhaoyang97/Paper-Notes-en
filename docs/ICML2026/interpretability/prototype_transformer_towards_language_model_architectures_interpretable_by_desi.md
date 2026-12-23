@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 813310811901a95a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prototype Transformer: Towards Language Model Architectures Interpretable by Design
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11852](https://arxiv.org/abs/2602.11852)  
 **Code**: https://github.com/YDYordanov/prototype_transformer  
 **Area**: Interpretability / Language Model Architecture  
-**Keywords**: Prototype Networks, Autoregressive LM, Linear Attention Alternative, Concept Disentanglement, Behavioral Editing
+**Keywords**: Prototype Networks, Autoregressive LM, Linear Attention Alternative, Concept Disentanglement, Behavioral Editing  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/](https://en.papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/)  
 
 ## TL;DR
 ProtoT replaces the $O(N^2)$ self-attention in Transformers with linear communication channels driven by $R$ learnable "prototype vectors" (composed of write/read gates + time-discounted prefix mean). This forces each prototype to automatically bind to a namable concept (e.g., "woman," "COVID," "New Zealand") during training, enabling "surgical" concept-level editing of model behavior while achieving text generation Elo scores that surpass LLaMA of the same scale.

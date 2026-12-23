@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5d5801b7efdfa255
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/end-to-end_language-action_model_for_humanoid_whole_body_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/end-to-end_language-action_model_for_humanoid_whole_body_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End Language-Action Model for Humanoid Whole Body Control
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5d5801b7efdfa255
 **Code**: Not disclosed  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Humanoid Whole Body Control, Language-Action Model, Flow Matching, Residual Reinforcement Learning, End-to-End  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/end-to-end_language-action_model_for_humanoid_whole_body_control/](https://en.papernotes.org/CVPR2026/robotics/end-to-end_language-action_model_for_humanoid_whole_body_control/)  
 
 ## TL;DR
 SENTINEL is the first fully end-to-end "language → humanoid low-level action" model. It generates a large-scale language-action dataset by using a pre-trained whole-body controller to track human motions with text annotations in simulation. It then employs a flow matching action expert to map language instructions and proprioception directly to 29-dimensional joint targets, with a residual reinforcement learning head to correct open-loop drift. It achieves significantly better semantic alignment and execution success rates (99.45% in simulation) on both simulation and the Unitree G1 hardware compared to two-stage "text-to-motion + controller" baselines.

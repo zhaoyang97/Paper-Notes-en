@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 00a86ae5cf3e9103
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExploraCoder: Advancing Code Generation for Multiple Unseen APIs via Planning and Chained Exploration
 
 **Conference**: ACL 2025  
@@ -25,6 +28,7 @@ content_hash: 00a86ae5cf3e9103
 **Affiliation**: Zhejiang University, Alibaba Group  
 **Area**: Code Generation / Model Compression (API calls)  
 **Keywords**: Unseen API Code Generation, Exploratory Programming, Chained API Exploration, Task Planning, RAG-Enhanced Code Generation, Torchdata  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/](https://en.papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/)  
 
 ## TL;DR
 

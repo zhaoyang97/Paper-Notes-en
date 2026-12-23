@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06cf91413460b4bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linear Image Generation by Synthesizing Exposure Brackets
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Linear_Image_Generation_by_Synthesizing_Exposure_Brackets_CVPR_2026_paper.html)  
 **Code**: Project Page https://ykdai.github.io/projects/raw_gen  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Linear Image Generation, Exposure Bracketing, Flow Matching, DiT, High Dynamic Range (HDR)
+**Keywords**: Linear Image Generation, Exposure Bracketing, Flow Matching, DiT, High Dynamic Range (HDR)  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/](https://en.papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/)  
 
 ## TL;DR
 Addressing the limitation that existing generative models only produce ISP-compressed sRGB display images lack editing flexibility, this paper proposes the task of text-to-linear image generation. A high-dynamic-range linear image is split into four "exposure brackets" with different exposure levels. A Flux-based flow matching DiT concurrently generates the bracket sequence and irradiance scale, which are then fused into a scene-referred linear image, outperforming various modified baselines with an FID of 28.29.

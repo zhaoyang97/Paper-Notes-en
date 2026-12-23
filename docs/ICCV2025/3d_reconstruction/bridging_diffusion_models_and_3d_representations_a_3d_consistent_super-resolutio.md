@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e1144c7c113e3d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/bridging_diffusion_models_and_3d_representations_a_3d_consistent_super-resolutio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/bridging_diffusion_models_and_3d_representations_a_3d_consistent_super-resolutio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Diffusion Models and 3D Representations: A 3D Consistent Super-Resolution Framework
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.04090](https://arxiv.org/abs/2508.04090)  
 **Code**: [Project Page](https://consistent3dsr.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D super-resolution, diffusion models, 3D Gaussian splatting, multi-view consistency, novel view synthesis
+**Keywords**: 3D super-resolution, diffusion models, 3D Gaussian splatting, multi-view consistency, novel view synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/bridging_diffusion_models_and_3d_representations_a_3d_consistent_super-resolutio/](https://en.papernotes.org/ICCV2025/3d_reconstruction/bridging_diffusion_models_and_3d_representations_a_3d_consistent_super-resolutio/)  
 
 ## TL;DR
 

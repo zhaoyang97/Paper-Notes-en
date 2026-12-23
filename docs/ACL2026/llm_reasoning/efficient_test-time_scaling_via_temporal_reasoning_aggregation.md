@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ebc0f2708502444
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/efficient_test-time_scaling_via_temporal_reasoning_aggregation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/efficient_test-time_scaling_via_temporal_reasoning_aggregation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Test-Time Scaling via Temporal Reasoning Aggregation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17304](https://arxiv.org/abs/2604.17304)  
 **Code**: [https://github.com/qianfantianyuzhouzhou/TRACE](https://github.com/qianfantianyuzhouzhou/TRACE)  
 **Area**: LLM Inference Efficiency  
-**Keywords**: Test-time scaling, early exit strategy, inference convergence, multi-step aggregation, overthinking
+**Keywords**: Test-time scaling, early exit strategy, inference convergence, multi-step aggregation, overthinking  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/efficient_test-time_scaling_via_temporal_reasoning_aggregation/](https://en.papernotes.org/ACL2026/llm_reasoning/efficient_test-time_scaling_via_temporal_reasoning_aggregation/)  
 
 ## TL;DR
 

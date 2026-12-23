@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e44d44735c21a7f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/the_diffusion_duality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/the_diffusion_duality/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Diffusion Duality
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.10892](https://arxiv.org/abs/2506.10892)  
 **Code**: [https://s-sahoo.com/duo](https://s-sahoo.com/duo) (Yes, with checkpoints)  
 **Area**: Discrete Diffusion Models / Language Modeling  
-**Keywords**: Discrete Diffusion Duality, Uniform-state Diffusion, Curriculum Learning, Discrete Consistency Distillation, Few-step Text Generation
+**Keywords**: Discrete Diffusion Duality, Uniform-state Diffusion, Curriculum Learning, Discrete Consistency Distillation, Few-step Text Generation  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/the_diffusion_duality/](https://en.papernotes.org/ICML2025/model_compression/the_diffusion_duality/)  
 
 ## TL;DR
 Reveals that Uniform-state discrete diffusion processes inherently emerge from underlying Gaussian diffusion (via the argmax mapping). Leveraging this duality, curriculum learning strategies and consistency distillation from Gaussian diffusion are transferred to the discrete setting, achieving a 2x training speedup and acceleration of sampling by two orders of magnitude (from 1024 to 8 steps), outperforming autoregressive models on 3 out of 7 datasets in zero-shot perplexity.

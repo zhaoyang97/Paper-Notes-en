@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 0cd288d7c9f3023b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShapeFusion: A 3D Diffusion Model for Localized Shape Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.19773](https://arxiv.org/abs/2403.19773)  
 **Area**: 3D Generation & Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/](https://en.papernotes.org/ECCV2024/3d_generation/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/)  
 
 ## TL;DR
 

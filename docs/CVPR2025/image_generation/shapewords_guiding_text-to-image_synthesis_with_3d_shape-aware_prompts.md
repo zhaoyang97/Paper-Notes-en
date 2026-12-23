@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42426a3c41d716ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/shapewords_guiding_text-to-image_synthesis_with_3d_shape-aware_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/shapewords_guiding_text-to-image_synthesis_with_3d_shape-aware_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShapeWords: Guiding Text-to-Image Synthesis with 3D Shape-Aware Prompts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02912](https://arxiv.org/abs/2412.02912)  
 **Code**: [Project Page](https://lodurality.github.io/shapewords)  
 **Area**: Image Generation  
-**Keywords**: 3D Shape Guidance, Text-to-Image, Shape Tokens, CLIP Space, Controllable Generation
+**Keywords**: 3D Shape Guidance, Text-to-Image, Shape Tokens, CLIP Space, Controllable Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/shapewords_guiding_text-to-image_synthesis_with_3d_shape-aware_prompts/](https://en.papernotes.org/CVPR2025/image_generation/shapewords_guiding_text-to-image_synthesis_with_3d_shape-aware_prompts/)  
 
 ## TL;DR
 

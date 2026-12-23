@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6573ab2951fab80e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled Generative Modeling for Human-Object Interaction Synthesis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6573ab2951fab80e
 **Code**: Not disclosed  
 **Area**: Human Understanding / Motion Generation / Diffusion Models  
 **Keywords**: Human-Object Interaction (HOI) Synthesis, Motion Generation, Diffusion Models, Adversarial Training, Trajectory Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/](https://en.papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/)  
 
 ## TL;DR
 DecHOI decomposes "Human-Object Interaction Synthesis" into two lightweight diffusion experts: a Trajectory Generator first plans global paths for the human and object without manual waypoints, followed by an Action Generator that completes fine-grained full-body actions conditioned on these paths. It utilizes an adversarial discriminator targeting end-joint contact dynamics to bridge the realism gap. DecHOI outperforms CHOIS/HOIFHLI on most metrics in FullBodyManipulation and 3D-FUTURE datasets and supports real-time replanning when encountering moving obstacles.

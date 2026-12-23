@@ -14,13 +14,17 @@ content_hash: b0d7920a8bd410c4
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Low-Rank Structure of VLA Reinforcement Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.34599](https://arxiv.org/abs/2609.34599)  
 **OpenReview**: [https://openreview.net/forum?id=xmJrldZD2r](https://openreview.net/forum?id=xmJrldZD2r)  
 **Area**: Robotics  
-**Keywords**: Vision-Language-Action (VLA), Reinforcement Learning Post-Training, Low-Rank Parameter Updates, Timestep Modules, Activation Steering
+**Keywords**: Vision-Language-Action (VLA), Reinforcement Learning Post-Training, Low-Rank Parameter Updates, Timestep Modules, Activation Steering  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/](https://en.papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/)  
 
 ## TL;DR
 This paper reveals that reinforcement learning (RL) post-training in flow-based VLA models ($\pi_{0.5}$, GR00T N1.5/N1.6, SmolVLA) concentrates substantially low-rank parameter updates ($r_{95}\approx 6\text{--}30$) in the action expert's overlooked Timestep Modules due to discrete-timestep rollout training, with the shift vector capturing new task-relevant directions that predict episode success up to 99.6% ROC-AUC and steer RL policies for an additional 2.0%–4.0% gain at test time.

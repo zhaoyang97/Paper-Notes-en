@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af3ed992b793bd08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/dynamic_reconstruction_of_hand-object_interaction_with_distributed_force-aware_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/dynamic_reconstruction_of_hand-object_interaction_with_distributed_force-aware_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Reconstruction of Hand-Object Interaction with Distributed Force-aware Contact Representation
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.09572](https://arxiv.org/abs/2411.09572)  
 **Code**: [sites.google.com/view/vitam-d](https://sites.google.com/view/vitam-d/)  
 **Area**: Human Understanding
-**Keywords**: hand-object interaction, tactile perception, contact modeling, deformable objects, SDF reconstruction
+**Keywords**: hand-object interaction, tactile perception, contact modeling, deformable objects, SDF reconstruction  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/dynamic_reconstruction_of_hand-object_interaction_with_distributed_force-aware_c/](https://en.papernotes.org/ICCV2025/human_understanding/dynamic_reconstruction_of_hand-object_interaction_with_distributed_force-aware_c/)  
 
 ## TL;DR
 

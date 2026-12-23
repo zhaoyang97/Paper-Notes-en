@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aeb40a1e5ed42f9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # LC-QAT: Data-Efficient 2-Bit QAT for LLMs via Linear-Constrained Vector Quantization
 
 **Conference**: ICML2026  
 **arXiv**: [2606.10531](https://arxiv.org/abs/2606.10531)  
 **Code**: TBD  
 **Area**: Model Compression / LLM Quantization  
-**Keywords**: 2-bit quantization, vector quantization, QAT, linear-constrained codebook, data-efficient
+**Keywords**: 2-bit quantization, vector quantization, QAT, linear-constrained codebook, data-efficient  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/](https://en.papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/)  
 
 ## TL;DR
 LC-QAT employs a parameterization of "shared linear transformation + discrete integer vectors" to reformulate the codebook lookup of Vector Quantization (VQ) as a differentiable round-and-project operation. This enables, for the first time, end-to-end QAT for 2-bit VQ. Leveraged by high-quality PTQ initialization, it matches or surpasses existing SOTA quantization methods using only 0.1%–10% of the training data.

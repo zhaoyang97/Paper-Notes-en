@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 237d0afd365e2bc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/coordinated_manipulation_hybrid_deformable_rigid_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/coordinated_manipulation_hybrid_deformable_rigid_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coordinated Manipulation of Hybrid Deformable-Rigid Objects in Constrained Environments
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12940](https://arxiv.org/abs/2603.12940)  
 **Code**: None  
 **Area**: Robotic Manipulation / Deformable Objects  
-**Keywords**: Deformable Linear Objects, Cosserat Rod Model, Trajectory Optimization, Dual-Arm Coordination, Constrained Environments
+**Keywords**: Deformable Linear Objects, Cosserat Rod Model, Trajectory Optimization, Dual-Arm Coordination, Constrained Environments  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/coordinated_manipulation_hybrid_deformable_rigid_objects/](https://en.papernotes.org/CVPR2025/robotics/coordinated_manipulation_hybrid_deformable_rigid_objects/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3276c6d46584fa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/diffusion_image_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/diffusion_image_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIIP: Diffusion Image Prior
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.21410](https://arxiv.org/abs/2503.21410)  
 **Code**: None  
 **Area**: Image Generation / Image Restoration
-**Keywords**: diffusion model, Blind Image Restoration, Deep Image Prior, Early Stopping, Zero-shot
+**Keywords**: diffusion model, Blind Image Restoration, Deep Image Prior, Early Stopping, Zero-shot  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/diffusion_image_prior/](https://en.papernotes.org/ICCV2025/image_generation/diffusion_image_prior/)  
 
 ## TL;DR
 

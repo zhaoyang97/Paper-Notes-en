@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 49e30b86c071a620
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Membership: Limitations of Add/Remove Adjacency in Differential Privacy
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 49e30b86c071a620
 **Code**: Provided in supplementary materials (prv-accountant for substitute adjacency)  
 **Area**: Safety  
 **Keywords**: Differential Privacy, add/remove adjacency, substitute adjacency, attribute inference, DP-SGD, privacy auditing, canary  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/](https://en.papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/)  
 
 ## TL;DR
 The paper argues that the **add/remove adjacency** used by mainstream DP libraries only protects "whether a member is in the training set." For attacks aiming to "infer attributes/labels of samples known to be in the set," it only provides much weaker protection under **substitute adjacency**. The authors design a canary auditing toolkit for substitute adjacency, empirically demonstrating that privacy leakage can **exceed the $\varepsilon_{AR}$ upper bound** reported by add/remove accountants, while closely matching the $\varepsilon_S$ predicted by substitute accountants.

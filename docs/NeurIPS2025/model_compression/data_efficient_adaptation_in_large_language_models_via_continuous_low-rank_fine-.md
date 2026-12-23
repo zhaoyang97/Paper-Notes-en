@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdaa8e77b9f9d50d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Efficient Adaptation in Large Language Models via Continuous Low-Rank Fine-Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18942](https://arxiv.org/abs/2509.18942)  
 **Code**: [GitHub](https://github.com/zzm-black/DEAL-Continuous-Low-Rank-Fine-Tuning)  
 **Area**: Model Compression
-**Keywords**: Continual Learning, LoRA, Wavelet Kernel, Knowledge Retention, Parameter-Efficient Fine-Tuning
+**Keywords**: Continual Learning, LoRA, Wavelet Kernel, Knowledge Retention, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/](https://en.papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 056c0f765fed3ba2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual SFT Matches Multimodal RLHF with Negative Supervision
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14797](https://arxiv.org/abs/2411.14797)  
 **Code**: [https://github.com/Kevinz-code/nSFT/](https://github.com/Kevinz-code/nSFT/)  
 **Area**: Alignment RLHF  
-**Keywords**: RLHF, DPO, SFT, Preference Alignment, Multimodal Large Language Models, Negative Supervision, VLM
+**Keywords**: RLHF, DPO, SFT, Preference Alignment, Multimodal Large Language Models, Negative Supervision, VLM  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/](https://en.papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/)  
 
 ## TL;DR
 Through gradient analysis, it is discovered that the core advantage of multimodal RLHF over continual SFT lies in the negative supervision signal within the rejected responses. Based on this, the nSFT method is proposed, which uses an LLM to extract error information from rejected responses and construct corrective dialogue data. It matches or even outperforms RLHF methods like DPO/PPO using only SFT loss, requiring only one model and significantly improving GPU memory efficiency.

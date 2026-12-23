@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 80ca92d977488591
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/aligning_information_capacity_between_vision_and_language_via_dense_to_sparse_feature_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/aligning_information_capacity_between_vision_and_language_via_dense_to_sparse_feature_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Information Capacity Between Vision and Language via Dense-to-Sparse Feature Distillation for Image-Text Matching
 
 **Conference**: ICCV 2025
 **Code**: [Project Page](https://d2s-vse.github.io)  
 **Area**: Image-Text Matching / Visual Semantic Embedding
-**Keywords**: image-text matching, visual semantic embedding, dense-to-sparse distillation, information capacity, cross-modal retrieval
+**Keywords**: image-text matching, visual semantic embedding, dense-to-sparse distillation, information capacity, cross-modal retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/aligning_information_capacity_between_vision_and_language_via_dense_to_sparse_feature_distillation/](https://en.papernotes.org/ICCV2025/multimodal_vlm/aligning_information_capacity_between_vision_and_language_via_dense_to_sparse_feature_distillation/)  
 
 ## TL;DR
 

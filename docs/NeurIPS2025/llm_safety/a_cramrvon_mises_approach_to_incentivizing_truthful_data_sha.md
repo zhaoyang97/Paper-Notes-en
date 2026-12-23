@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acc84b12ecb4c3b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Cramér–von Mises Approach to Incentivizing Truthful Data Sharing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07272](https://arxiv.org/abs/2506.07272)  
 **Code**: None  
 **Area**: Mechanism Design / Data Markets / Federated Learning / Game Theory
-**Keywords**: data sharing incentives, Cramér–von Mises test, Nash equilibrium, two-sample test, defense against data fabrication
+**Keywords**: data sharing incentives, Cramér–von Mises test, Nash equilibrium, two-sample test, defense against data fabrication  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/](https://en.papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/)  
 
 ## TL;DR
 This paper proposes an incentive mechanism based on the Cramér–von Mises (CvM) two-sample test statistic. Under both Bayesian and prior-free settings, the mechanism provably makes truthful data submission a (approximate) Nash equilibrium, while encouraging participants to contribute more genuine data—without relying on strong distributional assumptions (e.g., Gaussian or Bernoulli).

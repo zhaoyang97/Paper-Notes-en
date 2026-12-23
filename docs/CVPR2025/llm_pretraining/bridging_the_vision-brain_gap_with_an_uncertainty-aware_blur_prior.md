@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 739dca1672b55562
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Vision-Brain Gap with an Uncertainty-Aware Blur Prior
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04207](https://arxiv.org/abs/2503.04207)  
 **Code**: [https://github.com/](https://github.com/) (to be released)  
 **Area**: LLM Pre-training  
-**Keywords**: Brain signal decoding, EEG, Uncertainty-aware, Blur prior, Vision-brain gap
+**Keywords**: Brain signal decoding, EEG, Uncertainty-aware, Blur prior, Vision-brain gap  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior/](https://en.papernotes.org/CVPR2025/llm_pretraining/bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior/)  
 
 ## TL;DR
 

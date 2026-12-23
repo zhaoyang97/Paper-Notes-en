@@ -11,12 +11,17 @@ tags:
   - Multimodal Judging
 content_hash: ce111edd5ddb81e1
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_generation/av-safetybench_a_safety_benchmark_for_text-to-audio-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_generation/av-safetybench_a_safety_benchmark_for_text-to-audio-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only; not independently verified)  
 **arXiv**: [2609.06991](https://arxiv.org/abs/2609.06991)  
 **Area**: Video Generation  
 **Keywords**: text-to-audio-video generation, safety evaluation, multimodal judging, risk-source attribution  
+**Web**: [https://en.papernotes.org/AAAI2027/video_generation/av-safetybench_a_safety_benchmark_for_text-to-audio-video_generation/](https://en.papernotes.org/AAAI2027/video_generation/av-safetybench_a_safety_benchmark_for_text-to-audio-video_generation/)  
 
 ## TL;DR
 

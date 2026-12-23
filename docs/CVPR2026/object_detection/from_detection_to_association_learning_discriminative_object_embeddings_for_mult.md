@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a73937f387f27e57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Detection to Association: Learning Discriminative Object Embeddings for Multi-Object Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_From_Detection_to_Association_Learning_Discriminative_Object_Embeddings_for_Multi-Object_CVPR_2026_paper.html)  
 **Code**: https://github.com/Spongebobbbbbbbb/FDTA  
 **Area**: Object Detection / Multi-Object Tracking  
-**Keywords**: End-to-End Multi-Object Tracking, DETR Object Embeddings, Depth Distillation, Temporal Trajectory Modeling, Quality-Aware Contrastive Learning
+**Keywords**: End-to-End Multi-Object Tracking, DETR Object Embeddings, Depth Distillation, Temporal Trajectory Modeling, Quality-Aware Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/](https://en.papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/)  
 
 ## TL;DR
 FDTA identifies that "excessively high inter-class similarity" in object embeddings produced by DETR is the root cause of poor association accuracy in end-to-end MOT. Consequently, three lightweight adapters—Spatial (Depth), Temporal (Trajectory), and Identity (Contrastive Learning)—are attached to a shared DETR to explicitly refine embeddings from the perspectives of spatial continuity, temporal dependence, and instance discriminativeness. This achieves SOTA performance across HOTA, IDF1, and AssA on DanceTrack, SportsMOT, and BFT.

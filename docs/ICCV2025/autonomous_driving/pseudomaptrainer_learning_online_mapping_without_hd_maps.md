@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4d6ffd6a5bef0f81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # PseudoMapTrainer: Learning Online Mapping without HD Maps
 
 **Conference**: ICCV2025
 **arXiv**: [2508.18788](https://arxiv.org/abs/2508.18788)  
 **Code**: [github.com/boschresearch/PseudoMapTrainer](https://github.com/boschresearch/PseudoMapTrainer)  
 **Area**: Autonomous Driving  
-**Keywords**: Online Mapping, Pseudo Labels, Gaussian Splatting, HD Map, Semi-Supervised Learning, Vectorized Map
+**Keywords**: Online Mapping, Pseudo Labels, Gaussian Splatting, HD Map, Semi-Supervised Learning, Vectorized Map  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/](https://en.papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/)  
 
 ## TL;DR
 

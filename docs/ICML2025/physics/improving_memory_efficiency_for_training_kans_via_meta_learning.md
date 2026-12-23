@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 345bbd91e84ca31a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Memory Efficiency for Training KANs via Meta Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2506.07549](https://arxiv.org/abs/2506.07549)  
 **Code**: [GitHub](https://github.com/Murphyzc/MetaKAN)  
 **Area**: KAN Training / Meta Learning / Memory Efficiency  
-**Keywords**: Kolmogorov-Arnold Networks, Meta Learning, parameter efficiency, HyperNetwork, learnable activation functions
+**Keywords**: Kolmogorov-Arnold Networks, Meta Learning, parameter efficiency, HyperNetwork, learnable activation functions  
+**Web**: [https://en.papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/](https://en.papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/)  
 
 ## TL;DR
 

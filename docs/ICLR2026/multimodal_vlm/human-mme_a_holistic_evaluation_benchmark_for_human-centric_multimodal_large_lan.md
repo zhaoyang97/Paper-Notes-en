@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a90ce79486d6c542
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-MME: A Holistic Evaluation Benchmark for Human-Centric Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a90ce79486d6c542
 **Code**: [https://github.com/Yuan-Hou/Human-MME](https://github.com/Yuan-Hou/Human-MME)  
 **Area**: Multimodal Large Language Models / Evaluation (Human-Centric MLLM Benchmark)  
 **Keywords**: MLLM Evaluation, Human-Centric Understanding, Fine-Grained Perception, Causal Reasoning, Visual Grounding  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/](https://en.papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/)  
 
 ## TL;DR
 Human-MME is the first comprehensive MLLM evaluation benchmark specifically for "human-centric scenarios." Utilizing a five-step auto-annotation pipeline followed by expert manual verification, the authors constructed a dataset covering 43 sub-scenarios and 8 progressive dimensions—from "fine-grained perception" to "high-dimensional causal reasoning." Comprising nearly 20,000 real image-text QA pairs, the benchmark systematically exposes shortcomings in fine-grained human grounding and high-order reasoning across 20 SOTA MLLMs.

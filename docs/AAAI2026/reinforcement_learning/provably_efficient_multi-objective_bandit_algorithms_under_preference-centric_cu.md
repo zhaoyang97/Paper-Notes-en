@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c669880c3e8e0c5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/provably_efficient_multi-objective_bandit_algorithms_under_preference-centric_cu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/provably_efficient_multi-objective_bandit_algorithms_under_preference-centric_cu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Efficient Multi-Objective Bandit Algorithms under Preference-Centric Customization
 
 **Conference**: AAAI 2026
 **arXiv**: [2502.13457](https://arxiv.org/abs/2502.13457)  
 **Code**: None  
 **Area**: Online Learning / Multi-Armed Bandits
-**Keywords**: multi-objective bandits, user preference, Pareto optimality, UCB, regret bound, preference estimation
+**Keywords**: multi-objective bandits, user preference, Pareto optimality, UCB, regret bound, preference estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/provably_efficient_multi-objective_bandit_algorithms_under_preference-centric_cu/](https://en.papernotes.org/AAAI2026/reinforcement_learning/provably_efficient_multi-objective_bandit_algorithms_under_preference-centric_cu/)  
 
 ## TL;DR
 

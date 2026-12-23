@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52497c978c9d273e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAVias: Mitigate Any Visual Bias
 
 **Conference**: ICCV2025
 **arXiv**: [2412.06632](https://arxiv.org/abs/2412.06632)  
 **Code**: [https://github.com/gsarridis/VB-Mitigator](https://github.com/gsarridis/VB-Mitigator) (VB-Mitigator library)  
 **Area**: Multimodal VLM / Bias Mitigation
-**Keywords**: Visual Bias Mitigation, Open-Set Bias, Foundation Models, Vision-Language Models, Fairness
+**Keywords**: Visual Bias Mitigation, Open-Set Bias, Foundation Models, Vision-Language Models, Fairness  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/](https://en.papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/)  
 
 ## TL;DR
 This paper proposes MAVias, an open-set visual bias mitigation framework that extracts visual attribute tags from images using a tagging foundation model, employs an LLM to filter out tags irrelevant to the target class as potential biases, encodes the identified biases via vision-language embeddings, and incorporates them into training to learn bias-invariant representations. MAVias substantially outperforms existing methods on CelebA, Waterbirds, UrbanCars, and ImageNet9.

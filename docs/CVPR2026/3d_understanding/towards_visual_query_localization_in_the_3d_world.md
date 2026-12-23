@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a320377af580735
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Visual Query Localization in the 3D World
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01498](https://arxiv.org/abs/2605.01498)  
 **Code**: https://github.com/wuhengliangliang/3DVQL (Available)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Visual Query Localization, 3D Multimodal, Point Cloud-Image Fusion, 9DoF Localization, Benchmark Dataset
+**Keywords**: Visual Query Localization, 3D Multimodal, Point Cloud-Image Fusion, 9DoF Localization, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/](https://en.papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/)  
 
 ## TL;DR
 This work extends "Visual Query Localization (VQL)" from 2D video to the 3D world. The authors construct **3DVQL**, the first 3D multimodal VQL benchmark (2002 sequences, 170k frames, 6.4K response tracks, 38 categories, Point Cloud+RGB+Depth modalities, per-frame 9DoF box annotations). Furthermore, they propose **LaF**, a method that lifts 2D features into 3D voxels along the viewing frustum and performs point cloud-image fusion via depth-aware attention, significantly outperforming multimodal baselines adapted from VQLoC across all metrics.

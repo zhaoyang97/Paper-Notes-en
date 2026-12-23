@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f168317308916d31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Vision Transformers for Object Detection via Context-Aware Token Selection and Packing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f168317308916d31
 **Code**: To be confirmed  
 **Area**: Efficient Transformer / Sparse Attention / Object Detection  
 **Keywords**: Sparse Attention, Token Selection, Object Detection, Vision Transformer, Multi-scale Supervision, Token Packing  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/](https://en.papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/)  
 
 ## TL;DR
 The paper proposes Select and Pack Attention (SPA): it uses a lightweight gating layer supervised by **dynamic** multi-scale object labels to select informative tokens for each image, then **packs** varying numbers of tokens into fixed-length containers to restore batch parallelism. This achieves a +0.5~2.7 AP precision improvement and 10.9%~24.9% reduction in computational cost on object detection.

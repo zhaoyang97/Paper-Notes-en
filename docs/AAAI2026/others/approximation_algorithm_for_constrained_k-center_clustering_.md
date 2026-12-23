@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ec94d98aedf7e6a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/approximation_algorithm_for_constrained_k-center_clustering_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/approximation_algorithm_for_constrained_k-center_clustering_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Approximation Algorithm for Constrained k-Center Clustering: A Local Search Approach
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.11883](https://arxiv.org/abs/2601.11883)  
 **Code**: [https://github.com/ChaoqiJia/LSCKC](https://github.com/ChaoqiJia/LSCKC)  
 **Area**: Theoretical Algorithms / Clustering / Approximation Algorithms
-**Keywords**: k-center clustering, constrained clustering, local search, approximation ratio, cannot-link, must-link, dominating matching set
+**Keywords**: k-center clustering, constrained clustering, local search, approximation ratio, cannot-link, must-link, dominating matching set  
+**Web**: [https://en.papernotes.org/AAAI2026/others/approximation_algorithm_for_constrained_k-center_clustering_/](https://en.papernotes.org/AAAI2026/others/approximation_algorithm_for_constrained_k-center_clustering_/)  
 
 ## TL;DR
 

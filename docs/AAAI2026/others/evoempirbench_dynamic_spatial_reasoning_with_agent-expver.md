@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3a082d14962f3014
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoEmpirBench: Dynamic Spatial Reasoning with Agent-ExpVer
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.12718](https://arxiv.org/abs/2509.12718)  
 **Code**: [https://anonymous.4open.science/r/EvoEmpirBench-143C/](https://anonymous.4open.science/r/EvoEmpirBench-143C/)  
 **Area**: Robotics
-**Keywords**: Dynamic Spatial Reasoning, Partial Observability, Online Learning, Experience Verification, Maze Navigation
+**Keywords**: Dynamic Spatial Reasoning, Partial Observability, Online Learning, Experience Verification, Maze Navigation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/](https://en.papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/)  
 
 ## TL;DR
 This paper proposes EvoEmpirBench (EEB), comprising two dynamic interactive benchmarks (partially observable maze navigation + Match-2), and the Agent-ExpVer three-agent online learning framework (GeoLink for interaction + InsightForce for experience abstraction + TruthWeaver for knowledge management). Through a cognitive cycle of "experience → verification → truth induction," the framework achieves continuous strategy evolution without parameter updates, improving GPT-4.1 success rate by 5.6% and Qwen-32B by 29%.

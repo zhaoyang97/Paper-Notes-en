@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 665f1ea2a805d207
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamSTGS: Streaming Spatial and Temporal Gaussian Grids for Real-Time Free-Viewpoint Video
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.06046](https://arxiv.org/abs/2511.06046)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Free-Viewpoint Video, 3D Gaussian Splatting, Real-Time Streaming, Dynamic Scene Reconstruction, Adaptive Bitrate
+**Keywords**: Free-Viewpoint Video, 3D Gaussian Splatting, Real-Time Streaming, Dynamic Scene Reconstruction, Adaptive Bitrate  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/](https://en.papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/)  
 
 ## TL;DR
 

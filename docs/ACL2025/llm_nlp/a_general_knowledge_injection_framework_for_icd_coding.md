@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b42d59b28c4768d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_general_knowledge_injection_framework_for_icd_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_general_knowledge_injection_framework_for_icd_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # A General Knowledge Injection Framework for ICD Coding
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: b42d59b28c4768d7
 **Code**: [GitHub](https://github.com/xuzhang0112/GKI-ICD)  
 **Area**: LLM (Other)  
 **Keywords**: ICD Coding, Knowledge Injection, Multi-task Learning, Guideline Synthesis, Clinical Text Classification  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_general_knowledge_injection_framework_for_icd_coding/](https://en.papernotes.org/ACL2025/llm_nlp/a_general_knowledge_injection_framework_for_icd_coding/)  
 
 ## TL;DR
 

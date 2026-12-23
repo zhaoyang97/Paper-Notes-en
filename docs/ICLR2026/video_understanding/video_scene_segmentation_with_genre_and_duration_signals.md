@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88d4bdab42949c56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Scene Segmentation with Genre and Duration Signals
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c8r3lzyVTS](https://openreview.net/forum?id=c8r3lzyVTS)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video Scene Segmentation, Self-supervised Learning, Genre Prior, Shot Duration, Long Video Understanding
+**Keywords**: Video Scene Segmentation, Self-supervised Learning, Genre Prior, Shot Duration, Long Video Understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/](https://en.papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/)  
 
 ## TL;DR
 This paper introduces "genre conventions" and "shot duration patterns" from professional filmmaking as metadata signals for video scene segmentation. It uses IMDb text definitions as soft semantic priors to enhance shot representations, employs inverse-duration-weighted sampling to generate diverse pseudo-boundaries during pre-training, and splits long shots during inference. This approach achieves SOTA performance on MovieNet-SSeg and BBC datasets and introduces the MovieChat-SSeg benchmark with scene boundary annotations.

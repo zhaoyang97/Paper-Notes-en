@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb62073a9f5f154c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smoothed Preference Optimization via ReNoise Inversion for Aligning Diffusion Models with Varied Human Preferences
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.02698](https://arxiv.org/abs/2506.02698)  
 **Code**: [Project Page](https://jaydenlyh.github.io/SmPO-project-page/)  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: Preference Optimization, Diffusion Model Alignment, Smoothed Preference Distribution, ReNoise Inversion, DPO
+**Keywords**: Preference Optimization, Diffusion Model Alignment, Smoothed Preference Distribution, ReNoise Inversion, DPO  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/](https://en.papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/)  
 
 ## TL;DR
 

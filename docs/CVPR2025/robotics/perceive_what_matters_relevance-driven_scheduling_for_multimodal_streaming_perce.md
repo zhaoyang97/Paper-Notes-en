@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6d36e234accbf3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/perceive_what_matters_relevance-driven_scheduling_for_multimodal_streaming_perce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/perceive_what_matters_relevance-driven_scheduling_for_multimodal_streaming_perce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perceive What Matters: Relevance-Driven Scheduling for Multimodal Streaming Perception
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13176](https://arxiv.org/abs/2603.13176)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: perception scheduling, human-robot collaboration, streaming perception, information theory, multimodal perception
+**Keywords**: perception scheduling, human-robot collaboration, streaming perception, information theory, multimodal perception  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/perceive_what_matters_relevance-driven_scheduling_for_multimodal_streaming_perce/](https://en.papernotes.org/CVPR2025/robotics/perceive_what_matters_relevance-driven_scheduling_for_multimodal_streaming_perce/)  
 
 ## TL;DR
 Proposes a perception scheduling framework for human-robot collaboration that selectively activates perception modules (object detection/pose estimation) based on the trade-off between information gain and computational cost. Under streaming perception scenarios, it reduces computational latency by up to 27.52% while improving MMPose activation recall by 72.73%.

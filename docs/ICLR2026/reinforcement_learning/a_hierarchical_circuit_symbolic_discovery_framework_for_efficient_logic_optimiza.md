@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e8f087db013e823
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Hierarchical Circuit Symbolic Discovery Framework for Efficient Logic Optimization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YaXSEbRrHP](https://openreview.net/forum?id=YaXSEbRrHP)  
 **Code**: https://github.com/MIRALab-USTC/HIS  
 **Area**: Reinforcement Learning / Symbolic Discovery / Logic Optimization (EDA)  
-**Keywords**: Logic Optimization, Symbolic Regression, Hierarchical Symbolic Tree, PPO, Interpretable GNN Distillation
+**Keywords**: Logic Optimization, Symbolic Regression, Hierarchical Symbolic Tree, PPO, Interpretable GNN Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/](https://en.papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/)  
 
 ## TL;DR
 HIS utilizes a "hierarchical symbolic tree" to distill the layer-wise message passing of GNNs into a lightweight, interpretable symbolic scoring function. It "generates" this tree end-to-end using a structure-aware Transformer and group-advantage PPO to accurately and rapidly identify invalid transformations in logic optimization (LO) for chip design. Compared to state-of-the-art (SOTA) GNN inference, it is approximately 296× faster. When integrated into the Mfs2 heuristic, it reduces average runtime by 27.22% while further reducing circuit size by 6.95%.

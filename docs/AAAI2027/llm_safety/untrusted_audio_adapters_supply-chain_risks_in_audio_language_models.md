@@ -12,12 +12,16 @@ tags:
 content_hash: 838fb7e3b3ef06a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/untrusted_audio_adapters_supply-chain_risks_in_audio_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/untrusted_audio_adapters_supply-chain_risks_in_audio_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.08495](https://arxiv.org/abs/2612.08495)  
 **Area**: Safety  
 **Keywords**: audio language models, LoRA adapters, supply-chain security, evidence attribution, deployment auditing  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/untrusted_audio_adapters_supply-chain_risks_in_audio_language_models/](https://en.papernotes.org/AAAI2027/llm_safety/untrusted_audio_adapters_supply-chain_risks_in_audio_language_models/)  
 
 ## TL;DR
 

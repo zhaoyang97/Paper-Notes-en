@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7b31e94a8c2f10d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/tracer_verifiable_generative_provenance_for_multimodal_tool-using_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/tracer_verifiable_generative_provenance_for_multimodal_tool-using_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACER: Verifiable Generative Provenance for Multimodal Tool-Using Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 7b31e94a8c2f10d5
 **OpenReview**: [https://openreview.net/forum?id=I2bqIi1pI6](https://openreview.net/forum?id=I2bqIi1pI6)  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal Agent, Tool Use, Generative Provenance, Process Supervision, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/tracer_verifiable_generative_provenance_for_multimodal_tool-using_agents/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/tracer_verifiable_generative_provenance_for_multimodal_tool-using_agents/)  
 
 ## TL;DR
 Addressing the "provenance gap" where multimodal tool-using agents lack explicit support links between generated claims and intermediate tool observations, TRACER co-generates structured provenance records alongside sentence-level claims and uses verifiable checks plus local credit reinforcement learning to achieve 78.23% task accuracy while reducing test-set tool calls by 29.56%.

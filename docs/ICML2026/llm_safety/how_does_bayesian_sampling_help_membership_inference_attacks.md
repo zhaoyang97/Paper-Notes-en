@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa8f1d0798208fbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Does Bayesian Sampling Help Membership Inference Attacks?
 
 **Conference**: ICML 2026  
 **arXiv**: [2503.07482](https://arxiv.org/abs/2503.07482)  
 **Code**: https://github.com/zhenlong-liu/BMIA (Available)  
 **Area**: Safety  
-**Keywords**: Membership Inference Attack, Bayesian Sampling, Laplace Approximation, Conditional Distribution, Variance Decomposition
+**Keywords**: Membership Inference Attack, Bayesian Sampling, Laplace Approximation, Conditional Distribution, Variance Decomposition  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/](https://en.papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/)  
 
 ## TL;DR
 This paper proposes BMIA, which expands a single reference model into a "virtual model family" using a Laplace posterior. By estimating the conditional score distribution of each sample via Bayesian sampling, BMIA achieves a TPR in low FPR regions that is 54% higher than LiRA (which requires 8 reference models) on datasets like CIFAR-100, all while staying within a budget of training only one reference model.

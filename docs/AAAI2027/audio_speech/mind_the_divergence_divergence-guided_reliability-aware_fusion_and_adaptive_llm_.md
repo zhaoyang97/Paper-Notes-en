@@ -12,6 +12,9 @@ tags:
 content_hash: 3c8bd31eff0a39c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/audio_speech/mind_the_divergence_divergence-guided_reliability-aware_fusion_and_adaptive_llm_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/audio_speech/mind_the_divergence_divergence-guided_reliability-aware_fusion_and_adaptive_llm_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Divergence: Divergence-Guided Reliability-Aware Fusion and Adaptive LLM Prompting for Conversational Emotion Recognition
 
 **Conference**: AAAI 2027 (acceptance author-reported only)  
@@ -19,6 +22,7 @@ content_hash: 3c8bd31eff0a39c7
 **Code**: [https://github.com/ECNU-RAIL/MiD-ERC-AAAI2027](https://github.com/ECNU-RAIL/MiD-ERC-AAAI2027)  
 **Area**: Audio & Speech  
 **Keywords**: conversational emotion recognition, predictive divergence, modality reliability, cross-modal fusion, adaptive prompting  
+**Web**: [https://en.papernotes.org/AAAI2027/audio_speech/mind_the_divergence_divergence-guided_reliability-aware_fusion_and_adaptive_llm_/](https://en.papernotes.org/AAAI2027/audio_speech/mind_the_divergence_divergence-guided_reliability-aware_fusion_and_adaptive_llm_/)  
 
 ## TL;DR
 

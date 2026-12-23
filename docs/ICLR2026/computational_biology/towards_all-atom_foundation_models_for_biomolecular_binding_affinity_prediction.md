@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dab00fb6d3765f66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards All-atom Foundation Models for Biomolecular Binding Affinity Prediction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=o0Qfsq1fK8](https://openreview.net/forum?id=o0Qfsq1fK8)  
 **Code**: https://github.com/VectorShi/ADiT  
 **Area**: Computational Biology / All-atom Representation Learning / Binding Affinity Prediction  
-**Keywords**: Binding Affinity, AlphaFold 3, Diffusion Transformer, All-atom Modeling, Denoising Pre-training
+**Keywords**: Binding Affinity, AlphaFold 3, Diffusion Transformer, All-atom Modeling, Denoising Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/](https://en.papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/)  
 
 ## TL;DR
 This paper transforms the AlphaFold 3 architecture from "generative structure prediction" into a "representation learner," proposing the All-atom Diffusion Transformer (ADiT). By utilizing unified tokenization to encode both proteins and small molecules, removing the heavy conditional trunk and MSA/template dependencies, and performing denoising pre-training on PDB, a single model achieves or approaches SOTA across four types of affinity tasks: protein-ligand, drug-target, protein-protein, and antibody-antigen, with stable performance gains as the model size increases.

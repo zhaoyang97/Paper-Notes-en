@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dbbcc82b805e7227
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/depthcrafter_generating_consistent_long_depth_sequences_for_open-world_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/depthcrafter_generating_consistent_long_depth_sequences_for_open-world_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # DepthCrafter: Generating Consistent Long Depth Sequences for Open-world Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.02095](https://arxiv.org/abs/2409.02095)  
 **Code**: [https://depthcrafter.github.io](https://depthcrafter.github.io)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Video Depth Estimation, Diffusion Models, Temporal Consistency, Open-world, Long-sequence Depth
+**Keywords**: Video Depth Estimation, Diffusion Models, Temporal Consistency, Open-world, Long-sequence Depth  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/depthcrafter_generating_consistent_long_depth_sequences_for_open-world_videos/](https://en.papernotes.org/CVPR2025/depth_stereo/depthcrafter_generating_consistent_long_depth_sequences_for_open-world_videos/)  
 
 ## TL;DR
 

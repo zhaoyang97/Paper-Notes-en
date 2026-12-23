@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 958fa578a084ec91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/) for clean math rendering, diagrams, and cross-venue search.
+
 # From LLM-Generated Conjectures to Lean Formalizations: Automated Polynomial Inequality Proving via Sum-of-Squares Certificates
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 958fa578a084ec91
 **Code**: Not yet public  
 **Area**: LLM Reasoning / Neuro-symbolic / Automated Theorem Proving  
 **Keywords**: Polynomial Inequalities, SOS Decomposition, Lean Formalization, Neuro-symbolic, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/](https://en.papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/)  
 
 ## TL;DR
 NSPI allows LLMs to propose approximate Sum-of-Squares (SOS) structural conjectures, which are refined through Gauss–Newton iteration and rational recovery into rigorous SOS decompositions with rational coefficients. These are then automatically verified by machines using Lean's `linear_combination` + `positivity` tactics, extending inequality proving to up to 10 variables.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f202f2b621e36d5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/ego2web_a_web_agent_benchmark_grounded_in_egocentric_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/ego2web_a_web_agent_benchmark_grounded_in_egocentric_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ego2Web: A Web Agent Benchmark Grounded in Egocentric Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22529](https://arxiv.org/abs/2603.22529)  
 **Code**: [https://github.com/Yui010206/Ego2Web](https://github.com/Yui010206/Ego2Web)  
 **Area**: Agent  
-**Keywords**: Web Agent, Egocentric Video, Multimodal Benchmark, Cross-modal Transfer, Automatic Evaluation
+**Keywords**: Web Agent, Egocentric Video, Multimodal Benchmark, Cross-modal Transfer, Automatic Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/ego2web_a_web_agent_benchmark_grounded_in_egocentric_videos/](https://en.papernotes.org/CVPR2026/llm_agent/ego2web_a_web_agent_benchmark_grounded_in_egocentric_videos/)  
 
 ## TL;DR
 

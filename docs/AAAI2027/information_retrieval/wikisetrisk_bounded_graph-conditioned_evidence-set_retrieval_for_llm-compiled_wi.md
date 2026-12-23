@@ -12,12 +12,16 @@ tags:
 content_hash: 3e6b63acbf9672ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/information_retrieval/wikisetrisk_bounded_graph-conditioned_evidence-set_retrieval_for_llm-compiled_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/information_retrieval/wikisetrisk_bounded_graph-conditioned_evidence-set_retrieval_for_llm-compiled_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # WikiSetRisk: Bounded Graph-Conditioned Evidence-Set Retrieval for LLM-Compiled Wikis
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.09466](https://arxiv.org/abs/2612.09466)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: multi-hop retrieval, evidence sets, compiled Wiki, graph routing, read budget  
+**Web**: [https://en.papernotes.org/AAAI2027/information_retrieval/wikisetrisk_bounded_graph-conditioned_evidence-set_retrieval_for_llm-compiled_wi/](https://en.papernotes.org/AAAI2027/information_retrieval/wikisetrisk_bounded_graph-conditioned_evidence-set_retrieval_for_llm-compiled_wi/)  
 
 ## TL;DR
 

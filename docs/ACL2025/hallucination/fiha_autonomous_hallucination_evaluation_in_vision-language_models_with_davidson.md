@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a2a401e098f30e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/) for clean math rendering, diagrams, and cross-venue search.
+
 # FIHA: Autonomous Fine-grained Hallucination Evaluation in Vision-Language Models with Davidson Scene Graphs
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.13612](https://arxiv.org/abs/2409.13612)  
 **Code**: [https://github.com/confidentzzzs/FIHA](https://github.com/confidentzzzs/FIHA)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Evaluation, Large Vision-Language Models, Davidson Scene Graph, LLM-free Evaluation, Fine-grained Evaluation
+**Keywords**: Hallucination Evaluation, Large Vision-Language Models, Davidson Scene Graph, LLM-free Evaluation, Fine-grained Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/](https://en.papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/)  
 
 ## TL;DR
 This paper proposes FIHA, an automated, fine-grained hallucination evaluation framework that requires neither LLMs nor human annotations. By extracting entities, attributes, and relations from images and descriptions to generate Q&A pairs, and introducing Davidson Scene Graphs (DSG) to model inter-question dependencies, the authors construct the FIHA-v1 benchmark to comprehensively evaluate the hallucination levels of mainstream Large Vision-Language Models.

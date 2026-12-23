@@ -13,13 +13,17 @@ tags:
   - "vision-language-action model"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embodied-R1.5: Evolving Physical Intelligence via Embodied Foundation Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.11324](https://arxiv.org/abs/2606.11324)  
 **Code**: [https://github.com/pickxiguapi/Embodied-R1.5](https://github.com/pickxiguapi/Embodied-R1.5)  
 **Area**: Robotics  
-**Keywords**: Embodied Foundation Model, embodied reasoning, closed-loop autonomy, reinforced fine-tuning, vision-language-action model
+**Keywords**: Embodied Foundation Model, embodied reasoning, closed-loop autonomy, reinforced fine-tuning, vision-language-action model  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/](https://en.papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/)  
 
 ## TL;DR
 Embodied-R1.5 unifies spatial cognition, task planning and correction, and embodied pointing within a single 8B foundation model, leveraging balanced multi-task reinforced fine-tuning and a Planner-Grounder-Corrector (PGC) closed-loop framework to achieve autonomous long-horizon manipulation and error recovery without large-scale action pretraining.

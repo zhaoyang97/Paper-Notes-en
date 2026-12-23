@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b50b20d8fa6327d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VReST: Enhancing Reasoning in Large Vision-Language Models through Tree Search and Self-Reward Mechanism
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.08691](https://arxiv.org/abs/2506.08691)  
 **Code**: https://github.com/GaryJiajia/VReST  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, Multimodal Reasoning, Monte Carlo Tree Search, Self-Reward, Test-Time Scaling
+**Keywords**: Vision-Language Models, Multimodal Reasoning, Monte Carlo Tree Search, Self-Reward, Test-Time Scaling  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/](https://en.papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/)  
 
 ## TL;DR
 VReST applies Monte Carlo Tree Search (MCTS) to Large Vision-Language Models (LVLMs) for multimodal mathematical reasoning: each tree node represents a reasoning step, each path represents a complete reasoning chain, and a multimodal self-reward mechanism that **does not introduce any additional models** is used to score each step. This systematically explores the reasoning space without training, achieving SOTA on three multimodal mathematical reasoning benchmarks and validating that the test-time scaling law also holds for multimodal tasks.

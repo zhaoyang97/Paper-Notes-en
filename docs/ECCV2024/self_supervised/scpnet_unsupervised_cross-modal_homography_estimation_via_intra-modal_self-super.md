@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3e52da9d68e8b04d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCPNet: Unsupervised Cross-modal Homography Estimation via Intra-modal Self-supervised Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08148](https://arxiv.org/abs/2407.08148)  
 **Code**: [https://github.com/RM-Zhang/SCPNet](https://github.com/RM-Zhang/SCPNet)  
 **Area**: Remote Sensing  
-**Keywords**: Homography Estimation, Unsupervised Learning, Cross-modal, Self-supervised Learning, Multispectral Images
+**Keywords**: Homography Estimation, Unsupervised Learning, Cross-modal, Self-supervised Learning, Multispectral Images  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/](https://en.papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/)  
 
 ## TL;DR
 SCPNet is proposed, which of first achieves effective unsupervised cross-modal homography estimation on datasets with large modal discrepancy (e.g., satellite-to-map) through the synergy of three key components: intra-modal self-supervised learning, correlation networks, and consistent feature map projection, achieving an MACE that is 14% lower than the supervised method MHN.

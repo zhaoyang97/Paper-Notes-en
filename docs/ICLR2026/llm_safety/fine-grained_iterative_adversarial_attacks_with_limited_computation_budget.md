@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 399fe7974729d574
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_iterative_adversarial_attacks_with_limited_computation_budget/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_iterative_adversarial_attacks_with_limited_computation_budget/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Iterative Adversarial Attacks with Limited Computation Budget
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 399fe7974729d574
 **Code**: TBD (Committed to open source after acceptance)  
 **Area**: Safety  
 **Keywords**: Adversarial Attacks, PGD, Computation Budget, Spiking Mechanism, Activation Reuse, Surrogate Gradient, Adversarial Training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_iterative_adversarial_attacks_with_limited_computation_budget/](https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_iterative_adversarial_attacks_with_limited_computation_budget/)  
 
 ## TL;DR
 This paper models the maximization of iterative adversarial attack strength under a fixed computation budget as a layer-wise and step-wise combinatorial optimization problem. It proposes an event-driven **Spiking-PGD**: when the relative change of activations between adjacent iterations in a layer is below a threshold, the previous output is reused and recalculation is skipped. Virtual surrogate gradients are used to recover backpropagation signals blocked by spiking gates. This approach significantly outperforms existing attacks under equivalent computation budgets and achieves comparable robustness in adversarial training using only approximately 30% of the budget.

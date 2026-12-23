@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b54858ef4bd5dc20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Effective and Efficient Context-aware Nucleus Detection in Histopathology Whole Slide Images
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.05678](https://arxiv.org/abs/2503.05678)  
 **Code**: [https://github.com/windygoo/PathContext](https://github.com/windygoo/PathContext)  
 **Area**: Medical Imaging
-**Keywords**: Nucleus Detection, Context-aware, Whole Slide Image, Pathology Image Analysis, Pseudo Labels
+**Keywords**: Nucleus Detection, Context-aware, Whole Slide Image, Pathology Image Analysis, Pseudo Labels  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/](https://en.papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/)  
 
 ## TL;DR
 

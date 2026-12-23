@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ddb467f3c7203b1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThinkMorph: Emergent Properties in Multimodal Interleaved Chain-of-Thought Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: ddb467f3c7203b1d
 **Code**: https://github.com/ThinkMorph/ThinkMorph  
 **Project Page**: https://thinkmorph.github.io  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Interleaved Chain-of-Thought, Multimodal Reasoning, Unified Model, Visual Manipulation, Emergent Abilities
+**Keywords**: Interleaved Chain-of-Thought, Multimodal Reasoning, Unified Model, Visual Manipulation, Emergent Abilities  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/](https://en.papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/)  
 
 ## TL;DR
 ThinkMorph proposes the principle that "text and images should be complementary rather than isomorphic reasoning modalities." By fine-tuning a unified multimodal model (Bagel-7B) on approximately 24K carefully constructed interleaved reasoning trajectories, the model learns an interleaved reasoning process of "Textual Hypothesis → Visual Manipulation → Textual Verification." It achieves an average performance gain of 34.7% over the base model on vision-intensive tasks and exhibits high-order intelligence such as emergent visual manipulations unseen during training, autonomous switching of reasoning modes, and superior test-time scaling.

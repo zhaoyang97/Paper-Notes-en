@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9edab76d62d5ed02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/scalable_policy-based_rl_algorithms_for_pomdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/scalable_policy-based_rl_algorithms_for_pomdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Policy-Based RL Algorithms for POMDPs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.06540](https://arxiv.org/abs/2510.06540)  
 **Code**: None  
 **Area**: Reinforcement Learning / Theory
-**Keywords**: POMDP, Policy Optimization, TD Learning, Superstate MDP, Linear Function Approximation
+**Keywords**: POMDP, Policy Optimization, TD Learning, Superstate MDP, Linear Function Approximation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/scalable_policy-based_rl_algorithms_for_pomdps/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/scalable_policy-based_rl_algorithms_for_pomdps/)  
 
 ## TL;DR
 

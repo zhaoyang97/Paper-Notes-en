@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bd36123ba56838b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/eugens_efficient_unified_and_general_dense_layers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/eugens_efficient_unified_and_general_dense_layers/) for clean math rendering, diagrams, and cross-venue search.
+
 # EUGens: Efficient, Unified, and General Dense Layers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.09771](https://arxiv.org/abs/2410.09771)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: efficient neural network, random features, feedforward layer, Transformer, NeRF
+**Keywords**: efficient neural network, random features, feedforward layer, Transformer, NeRF  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/eugens_efficient_unified_and_general_dense_layers/](https://en.papernotes.org/NeurIPS2025/model_compression/eugens_efficient_unified_and_general_dense_layers/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: faff7940dc15f4b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/) for clean math rendering, diagrams, and cross-venue search.
+
 # When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_When_CLIP_Sees_More_It_Fights_Back_Harder_Multi_View_Guided_CVPR_2026_paper.html)  
 **Code**: https://github.com/sunoh-kim/MAC  
 **Area**: Safety  
-**Keywords**: Test-time defense, Adversarial counterattack, CLIP, Multi-view ensemble, Corruption-aware
+**Keywords**: Test-time defense, Adversarial counterattack, CLIP, Multi-view ensemble, Corruption-aware  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/](https://en.papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/)  
 
 ## TL;DR
 Addressing the test-time adversarial robustness of CLIP, MAC utilizes multiple augmented views to jointly execute a "counterattack," escaping the misleading influence of a single attacked image. By defining a new "corruption level" metric to adaptively adjust counterattack intensity for each view, MAC improves robust accuracy from the previous generation TTC's 6.8% to 45.2% across 20 datasets under strong PGD-100 attacks, while maintaining high-speed and low-memory tuning-free inference.

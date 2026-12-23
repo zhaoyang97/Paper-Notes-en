@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecf16fa1c13c41dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLANeXt: A Recipe for Building Robust VLA Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.18532](https://arxiv.org/abs/2602.18532)  
 **Code**: https://github.com/DravenALG/VLANeXt  
 **Area**: Embodied AI / VLA / Robot Learning  
-**Keywords**: Vision-Language-Action Models, Robot Learning, VLA Design Space, Multimodal Fusion, Instruction-conditioned Control
+**Keywords**: Vision-Language-Action Models, Robot Learning, VLA Design Space, Multimodal Fusion, Instruction-conditioned Control  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/](https://en.papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/)  
 
 ## TL;DR
 This paper systematically explores the design space of VLA models, distilling 12 key design principles from over 500 controlled experiments to construct the efficient and powerful VLANeXt model. It surpasses SOTA on the LIBERO benchmark and validates these design principles through real-world robot tasks.

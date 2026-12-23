@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a407080a9f1cb3c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MacTok: Robust Continuous Tokenization for Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_MacTok_Robust_Continuous_Tokenization_for_Image_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Visual Tokenizer  
-**Keywords**: Continuous tokenizer, posterior collapse, image masking, representation alignment, KL-VAE
+**Keywords**: Continuous tokenizer, posterior collapse, image masking, representation alignment, KL-VAE  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/)  
 
 ## TL;DR
 MacTok addresses the posterior collapse issue of KL-VAE continuous tokenizers under high compression ratios using three strategies: masking on image tokens, DINOv2-guided semantic masking, and global/local representation alignment. With only 64/128 1D tokens, it achieves (near) state-of-the-art generation quality on ImageNet: 256→256 gFID of 1.44 and 512→512 gFID of 1.52.

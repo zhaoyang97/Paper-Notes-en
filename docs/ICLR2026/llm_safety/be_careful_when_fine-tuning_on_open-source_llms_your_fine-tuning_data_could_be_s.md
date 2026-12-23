@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6a82b28e89e116b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Be Careful When Fine-tuning On Open-Source LLMs: Your Fine-tuning Data Could Be Secretly Stolen!
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HhXOVhO3ia](https://openreview.net/forum?id=HhXOVhO3ia)  
 **Code**: https://github.com/thu-coai/Backdoor-Data-Extraction  
 **Area**: LLM Security / Backdoor Attacks / Training Data Extraction  
-**Keywords**: Backdoor attacks, fine-tuning data theft, black-box extraction, open-source LLMs, privacy leakage
+**Keywords**: Backdoor attacks, fine-tuning data theft, black-box extraction, open-source LLMs, privacy leakage  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/](https://en.papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/)  
 
 ## TL;DR
 This paper reveals a new risk in the "open-source LLM + private data fine-tuning" paradigm: open-source model providers can plant a backdoor before release. After a downstream developer fine-tunes the model on private data and deploys it, the attacker can "extract verbatim" private fine-tuning queries via **black-box access** using a single backdoor instruction. Controlled experiments show it can perfectly restore 76.3% of queries from 5,000 samples in a realistic setting (and up to 94.9% in an ideal setting), while existing defenses fail to stop it.

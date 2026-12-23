@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af7454d29bdf0b00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLP: A Real-World Dataset of Contaminated Lens Protectors for Robust Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_CLP_A_Real-World_Dataset_of_Contaminated_Lens_Protectors_for_Robust_CVPR_2026_paper.html)  
 **Code**: https://clp-dataset.github.io (Project Page)  
 **Area**: Semantic Segmentation / Robust Perception / Dataset  
-**Keywords**: Lens Protector Contamination, Real-world Degradation, Aligned Clean-Degraded Images, Multi-distance Acquisition, Robust Semantic Segmentation
+**Keywords**: Lens Protector Contamination, Real-world Degradation, Aligned Clean-Degraded Images, Multi-distance Acquisition, Robust Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/](https://en.papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/)  
 
 ## TL;DR
 The authors utilize a 3D-printed "glass holder" to mount replaceable contaminated glass sheets in front of a smartphone camera, constructing CLP—a dataset of **real physical contamination** on lens protectors (three types of contamination: mud, water droplets, and condensation $\times$ four lens-to-protector distances: 0/1/3/5 cm). It provides strictly aligned "clean/degraded" image pairs and 125 dense semantic label classes. A wide range of segmentation and restoration models are systematically evaluated, yielding baseline conclusions such as "robustness depends more on adaptation strategies than model size" and "task-aware restoration is what truly benefits segmentation."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8024037c5fd208ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Powerful and Flexible: Personalized Text-to-Image Generation via Reinforcement Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.06642](https://arxiv.org/abs/2407.06642)  
 **Code**: [GitHub](https://github.com/wfanyue/DPG-T2I-Personalization)  
 **Area**: Image Generation / Personalized Text-to-Image  
-**Keywords**: personalized T2I, reinforcement learning, deterministic policy gradient, look forward, DINO reward
+**Keywords**: personalized T2I, reinforcement learning, deterministic policy gradient, look forward, DINO reward  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/](https://en.papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)  
 
 ## TL;DR
 

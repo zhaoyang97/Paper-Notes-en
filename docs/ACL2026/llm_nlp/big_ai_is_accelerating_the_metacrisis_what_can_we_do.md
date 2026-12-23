@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f2e2f669e56cdb0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/big_ai_is_accelerating_the_metacrisis_what_can_we_do/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/big_ai_is_accelerating_the_metacrisis_what_can_we_do/) for clean math rendering, diagrams, and cross-venue search.
+
 # Big AI is Accelerating the Metacrisis: What Can We Do?
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.24863](https://arxiv.org/abs/2512.24863)  
 **Code**: None (Policy Position Paper)  
 **Area**: AI Ethics / Position Paper / NLP Governance  
-**Keywords**: metacrisis, Big AI, ACL Code of Ethics, ecological crisis, linguistic diversity, ethics washing
+**Keywords**: metacrisis, Big AI, ACL Code of Ethics, ecological crisis, linguistic diversity, ethics washing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/big_ai_is_accelerating_the_metacrisis_what_can_we_do/](https://en.papernotes.org/ACL2026/llm_nlp/big_ai_is_accelerating_the_metacrisis_what_can_we_do/)  
 
 ## TL;DR
 In this ACL 2026 position paper, Steven Bird argues that "Big AI"—industrialized LLM engineering driven by a few giants—is simultaneously accelerating three interconnected crises: the **ecological crisis**, the **meaning crisis**, and the **language crisis**. Given that ACL is the primary publisher of LLM research, it must shift from "individual compliance" to "collective action of a professional community." The author proposes seven specific reforms for ACL, including prioritizing public interest, resisting corporate capture, protecting critical NLP, and establishing an NLP policy track.

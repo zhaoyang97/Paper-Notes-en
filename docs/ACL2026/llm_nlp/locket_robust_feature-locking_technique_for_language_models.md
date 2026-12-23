@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f620a70e09d0122e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LOCKET: Robust Feature-Locking Technique for Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.12117](https://arxiv.org/abs/2510.12117)  
 **Code**: https://github.com/ssg-research/locket (Available)  
 **Area**: LLM (Other)  
-**Keywords**: Feature Locking, LoRA Adapter Merging, Latent Adversarial Training, Spectral Norm Clipping, Jailbreak Defense, Pay-to-Unlock
+**Keywords**: Feature Locking, LoRA Adapter Merging, Latent Adversarial Training, Spectral Norm Clipping, Jailbreak Defense, Pay-to-Unlock  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/](https://en.papernotes.org/ACL2026/llm_nlp/locket_robust_feature-locking_technique_for_language_models/)  
 
 ## TL;DR
 LOCKET is a password-less, scalable, and jailbreak-resistant feature-locking scheme designed for the "pay-to-unlock" business model of LLMs. It trains a LoRA adapter for each feature to be locked (using LAT for adversarial reinforcement of refusals). When merging multiple adapters, it applies per-layer spectral norm clipping to prevent "over-refusal" collapse. Across 3 models and 4 features (Math/SQL/Summarize/MMLU), LOCKET achieves a 100% refusal rate, $\leq$ 7% utility loss, and $\leq$ 5% jailbreak attack success rate, significantly outperforming password-locking baselines.

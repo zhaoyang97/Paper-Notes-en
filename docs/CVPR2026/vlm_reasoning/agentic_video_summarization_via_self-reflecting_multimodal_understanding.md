@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1243a019ffb797e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Video Summarization via Self-Reflecting Multimodal Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Agentic_Video_Summarization_via_Self-Reflecting_Multimodal_Understanding_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Video Summarization, Agentic Workflow, MLLM, Self-Reflection, Importance Scoring
+**Keywords**: Video Summarization, Agentic Workflow, MLLM, Self-Reflection, Importance Scoring  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/](https://en.papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/)  
 
 ## TL;DR
 Reinterprets video summarization from a "one-time importance score regression" into a "predict-verify-reflect" closed-loop workflow composed of three MLLM agents: Summarizer, Verifier, and Reflector. This allows the model to self-correct and retrieve missed keyframes, outperforming previous SOTA on SumMe and TVSum in Kendall's $\tau$ and Spearman's $\rho$.

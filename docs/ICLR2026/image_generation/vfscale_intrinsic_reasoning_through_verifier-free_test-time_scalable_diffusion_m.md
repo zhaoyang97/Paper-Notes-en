@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9392d48f71739093
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # VFScale: Intrinsic Reasoning through Verifier-Free Test-time Scalable Diffusion Model
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.01989](https://arxiv.org/abs/2502.01989)  
 **Code**: [https://github.com/AI4Science-WestlakeU/VFScale](https://github.com/AI4Science-WestlakeU/VFScale)  
 **Area**: Diffusion Models/Reasoning  
-**Keywords**: Test-time Scaling, Verifier-Free, Energy Function, Monte Carlo Tree Search, Diffusion Model Reasoning
+**Keywords**: Test-time Scaling, Verifier-Free, Energy Function, Monte Carlo Tree Search, Diffusion Model Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/](https://en.papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/)  
 
 ## TL;DR
 VFScale proposes a verifier-free test-time scalable diffusion model. By employing MRNCL loss and KL regularization to improve the energy landscape, the intrinsic energy function serves as a verifier. Combined with hybrid MCTS denoising for efficient searching, a model trained on $6 \times 6$ mazes can solve 88% of $15 \times 15$ mazes, whereas standard diffusion models fail completely.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5e4c7f757e52592
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Known: An Unknown-Aware Large Language Model for Open-Set Text Classification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BqLGlQF46f](https://openreview.net/forum?id=BqLGlQF46f)  
 **Code**: https://github.com/cx9941/UnLLM  
 **Area**: NLP Understanding / Open-Set Classification / OOD Detection  
-**Keywords**: Open-Set Text Classification, OOD Detection, Large Language Models, Subset-Conditional Classification, Self-Reflective Reasoning
+**Keywords**: Open-Set Text Classification, OOD Detection, Large Language Models, Subset-Conditional Classification, Self-Reflective Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/](https://en.papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/)  
 
 ## TL;DR
 This paper proposes UnLLM, which reformulates Open-Set Text Classification (OSTC) from "closed-set training + post-hoc OOD detection" into a partition-conditional classification task. By providing LLMs with partial label subsets and explicitly marking samples outside the candidates as "unknown," and employing a three-level "representation-probability-inference" optimization, the model consistently outperforms SOTA in K-F1 / N-F1 across six benchmarks.

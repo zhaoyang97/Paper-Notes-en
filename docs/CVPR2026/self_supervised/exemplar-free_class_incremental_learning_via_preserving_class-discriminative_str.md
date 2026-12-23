@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6150f38522f8545d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exemplar-Free Class Incremental Learning via Preserving Class-Discriminative Structure
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6150f38522f8545d
 **Code**: https://github.com/lambor9973/cds  
 **Area**: Continual Learning / Class-Incremental Learning  
 **Keywords**: Exemplar-Free Class Incremental Learning, Catastrophic Forgetting, Class-Discriminative Structure, Prototype Calibration, Pre-trained ViT  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/](https://en.papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/)  
 
 ## TL;DR
 This paper identifies that the essence of catastrophic forgetting in Exemplar-Free Class Incremental Learning (EFCIL) is the collapse of "class-discriminative structure." It proposes the Adaptive Prototype Calibration (APR) to correct the mean and covariance of old class prototypes (preserving intra-class structure) and the Structural Consistency Constraint (SCC) to maintain angular relationships between new samples and old prototypes (preserving inter-class structure). The method outperforms existing approaches such as SSIAT and SLCA across six benchmarks, with particularly significant gains on fine-grained datasets.

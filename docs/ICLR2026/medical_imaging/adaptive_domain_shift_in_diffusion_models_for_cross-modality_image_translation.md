@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 60c31c29a221be76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Domain Shift in Diffusion Models for Cross-Modality Image Translation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 60c31c29a221be76
 **Code**: [https://github.com/LaplaceCenter/CDTSDE](https://github.com/LaplaceCenter/CDTSDE)  
 **Area**: Medical Imaging / Diffusion Models  
 **Keywords**: Cross-modality image translation, Diffusion SDE, Domain shift scheduling, Spatially adaptive mixing, Reverse SDE  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/](https://en.papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/)  
 
 ## TL;DR
 The CDTSDE framework is proposed, which embeds a learnable spatially adaptive domain mixing field $\Lambda_t$ into the reverse SDE of diffusion models. This allows the cross-modality translation path to proceed along a low-energy manifold, achieving higher fidelity with fewer denoising steps in MRI modality conversion, SAR-to-optical, and industrial defect semantic mapping tasks.

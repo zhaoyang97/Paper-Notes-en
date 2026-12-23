@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3568e0d27771546d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/omni_rag_medical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/omni_rag_medical/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Omni-RAG: Comprehensive Retrieval-Augmented Generation for Large Language Models in Medical Applications
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.02460](https://arxiv.org/abs/2501.02460)  
 **Code**: [https://github.com/Jack-ZC8/Omni-RAG-Medical](https://github.com/Jack-ZC8/Omni-RAG-Medical)  
 **Area**: Medical NLP  
-**Keywords**: RAG, medical QA, source planning, multi-source retrieval, knowledge base
+**Keywords**: RAG, medical QA, source planning, multi-source retrieval, knowledge base  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/omni_rag_medical/](https://en.papernotes.org/ACL2025/medical_nlp/omni_rag_medical/)  
 
 ## TL;DR
 

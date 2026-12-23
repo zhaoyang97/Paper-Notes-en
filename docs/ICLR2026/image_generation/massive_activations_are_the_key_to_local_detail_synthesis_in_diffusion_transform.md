@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ba40546447dda09f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/massive_activations_are_the_key_to_local_detail_synthesis_in_diffusion_transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/massive_activations_are_the_key_to_local_detail_synthesis_in_diffusion_transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Massive Activations are the Key to Local Detail Synthesis in Diffusion Transformers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ba40546447dda09f
 **Code**: [Project Page](https://ganchaofan0000.github.io/DG)  
 **Area**: Image Generation / Diffusion Transformer  
 **Keywords**: Massive Activations, Diffusion Transformer, Detail Guidance, Training-free Sampling Guidance, CFG  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/massive_activations_are_the_key_to_local_detail_synthesis_in_diffusion_transform/](https://en.papernotes.org/ICLR2026/image_generation/massive_activations_are_the_key_to_local_detail_synthesis_in_diffusion_transform/)  
 
 ## TL;DR
 This paper systematically reveals that "Massive Activations (MA)" in Diffusion Transformers (DiTs) are specifically responsible for local detail synthesis while having almost no effect on global semantics. Based on this finding, it proposes a training-free self-guidance strategy called Detail Guidance (DG), which utilizes a "degraded model after MA disruption" to reversely guide the original model toward generating more refined details.

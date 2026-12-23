@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2e71bd1352a62f17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # PQ-SAM: Post-training Quantization for Segment Anything Model
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Model Compression / Quantization  
-**Keywords**: Post-training Quantization, SAM, Activation Distribution Transformation, Outlier Clustering, Low-bit Quantization
+**Keywords**: Post-training Quantization, SAM, Activation Distribution Transformation, Outlier Clustering, Low-bit Quantization  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/](https://en.papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/)  
 
 ## TL;DR
 This paper proposes PQ-SAM, the first post-training quantization method tailored for the Segment Anything Model. It addresses SAM's highly asymmetric activation distributions and detrimental outliers through Grouped Activation Distribution Transformation (GADT) and a two-stage Outlier Hierarchical Clustering (OHC) scheme, pushing 4-bit quantized SAM to a practical level.

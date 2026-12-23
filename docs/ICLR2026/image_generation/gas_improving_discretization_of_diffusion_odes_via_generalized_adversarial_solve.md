@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 36fd5e906bb273f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAS: Improving Discretization of Diffusion ODEs via Generalized Adversarial Solver
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 36fd5e906bb273f1
 **Code**: [https://github.com/3145tttt/GAS](https://github.com/3145tttt/GAS)  
 **Area**: Image Generation / Diffusion Model Acceleration  
 **Keywords**: Diffusion ODE Solver, Solver Distillation, Timestep Learning, Adversarial Training, Few-step Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/](https://en.papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/)  
 
 ## TL;DR
 This paper proposes the **Generalized Adversarial Solver (GAS)**: it adopts a "Generalized Solver" parameterization—learning additive corrections on theoretical solver coefficients and incorporating all historical points into a linear multi-step signature—and couples it with adversarial loss. GAS systematically reduces the FID of diffusion models below that of existing solver distillation methods in 4–10 step few-step sampling scenarios.

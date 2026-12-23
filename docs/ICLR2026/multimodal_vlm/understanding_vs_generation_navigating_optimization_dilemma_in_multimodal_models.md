@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c775f2302674366c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding vs. Generation: Navigating Optimization Dilemma in Multimodal Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1smez00sCm](https://openreview.net/forum?id=1smez00sCm)  
 **Code**: https://github.com/sen-ye/R3  
 **Area**: Multimodal VLM / Unified Understanding and Generation Models  
-**Keywords**: Unified Multimodal Models, Understanding-Generation Trade-off, Generative Chain-of-Thought, Reinforcement Learning, Self-Reflection
+**Keywords**: Unified Multimodal Models, Understanding-Generation Trade-off, Generative Chain-of-Thought, Reinforcement Learning, Self-Reflection  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/)  
 
 ## TL;DR
 To address the optimization dilemma in unified multimodal models where "enhancing generation degrades understanding and vice versa," this paper proposes the Reason-Reflect-Refine (R3) framework. It reformulates single-step image generation into a multi-step chain process of "Reason → Generate → Reflect → Refine," making generation inherently dependent on the model's understanding capabilities. Combined with Tree-structured Reinforcement Learning, the method significantly improves both generation (GenEval++ 0.371 → 0.689) and understanding (ITA 60.6 → 73.4) on BAGEL.

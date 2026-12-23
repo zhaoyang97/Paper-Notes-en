@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bf7a981e4068c72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiVeQ: Differentiable Vector Quantization Using the Reparameterization Trick
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KRVnpTbx7R](https://openreview.net/forum?id=KRVnpTbx7R)  
 **Code**: https://github.com/AaltoML/DiVeQ (also available as PyPI package `diveq`)  
 **Area**: Representation Learning / Vector Quantization / Self-Supervised Learning  
-**Keywords**: Vector Quantization, Reparameterization Trick, Discrete Representations, Codebook Collapse, VQ-VAE
+**Keywords**: Vector Quantization, Reparameterization Trick, Discrete Representations, Codebook Collapse, VQ-VAE  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/](https://en.papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/)  
 
 ## TL;DR
 DiVeQ reformulates the non-differentiable operation of "mapping latent variables to the nearest codeword" as "adding an error vector to the latent variable, where the vector aligns with the direction of the nearest codeword and its length equals the quantization error." This maintains hard quantization in the forward pass while ensuring smooth gradient flow in the backward pass. Its space-filling variant, SF-DiVeQ, generalizes the quantization target from discrete codewords to line segments between codewords. It achieves higher reconstruction accuracy than STE / EMA / Rotation Trick / Gumbel-Softmax / NSVQ across image compression, generation, and speech coding tasks without requiring auxiliary losses or temperature annealing.

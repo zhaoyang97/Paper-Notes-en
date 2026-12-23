@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7a0c38fb92a1e62a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/how_do_transformers_learn_implicit_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/how_do_transformers_learn_implicit_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Do Transformers Learn Implicit Reasoning?
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -23,6 +26,7 @@ content_hash: 7a0c38fb92a1e62a
 **Code**: [GitHub](https://github.com/Jiaran-Ye/ImplicitReasoning)  
 **Area**: Interpretability / Multi-hop Reasoning Mechanisms  
 **Keywords**: implicit reasoning, multi-hop, grokking, cosine clustering, semantic patching, Transformer internals  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/how_do_transformers_learn_implicit_reasoning/](https://en.papernotes.org/NeurIPS2025/interpretability/how_do_transformers_learn_implicit_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 014f3f7b6fa167ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/dycoke_dynamic_compression_of_tokens_for_fast_video_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/dycoke_dynamic_compression_of_tokens_for_fast_video_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15024](https://arxiv.org/abs/2411.15024)  
 **Code**: [https://github.com/KD-TAO/DyCoke](https://github.com/KD-TAO/DyCoke)  
 **Area**: Model Compression  
-**Keywords**: Video Large Language Models, Token Compression, Temporal Merging, KV Cache Pruning, Training-Free
+**Keywords**: Video Large Language Models, Token Compression, Temporal Merging, KV Cache Pruning, Training-Free  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/dycoke_dynamic_compression_of_tokens_for_fast_video_large_language_models/](https://en.papernotes.org/CVPR2025/model_compression/dycoke_dynamic_compression_of_tokens_for_fast_video_large_language_models/)  
 
 ## TL;DR
 DyCoke is proposed, a training-free dynamic visual token compression method. By employing a two-stage strategy—temporal token merging (eliminating $50-60\%$ of cross-frame redundancy) and dynamic KV Cache pruning (dynamically retaining the most relevant tokens at each decoding step to further reduce tokens by $70-90\%$)—it reduces the average number of tokens per frame in video LLMs to 15, achieving a $1.5\times$ speedup with comparable or slightly improved performance.

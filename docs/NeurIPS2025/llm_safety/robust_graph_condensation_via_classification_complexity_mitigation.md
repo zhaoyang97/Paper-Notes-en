@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60e0ab437e896beb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Graph Condensation via Classification Complexity Mitigation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.26451](https://arxiv.org/abs/2510.26451)  
 **Code**: [GitHub](https://github.com/RingBDStack/MRGC)  
 **Area**: Safety  
-**Keywords**: Graph Condensation, Adversarial Robustness, Classification Complexity, Manifold Learning, Graph Neural Networks
+**Keywords**: Graph Condensation, Adversarial Robustness, Classification Complexity, Manifold Learning, Graph Neural Networks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/](https://en.papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/)  
 
 ## TL;DR
 

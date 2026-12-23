@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9894a2d7b3b02c3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/upre_zero-shot_domain_adaptation_for_object_detection_via_unified_prompt_and_rep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/upre_zero-shot_domain_adaptation_for_object_detection_via_unified_prompt_and_rep/) for clean math rendering, diagrams, and cross-venue search.
+
 # UPRE: Zero-Shot Domain Adaptation for Object Detection via Unified Prompt and Representation Enhancement
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.00721](https://arxiv.org/abs/2507.00721)  
 **Code**: [GitHub](https://github.com/AMAP-ML/UPRE)  
 **Area**: Object Detection
-**Keywords**: Zero-shot domain adaptation, object detection, prompt learning, vision-language models, domain shift
+**Keywords**: Zero-shot domain adaptation, object detection, prompt learning, vision-language models, domain shift  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/upre_zero-shot_domain_adaptation_for_object_detection_via_unified_prompt_and_rep/](https://en.papernotes.org/ICCV2025/object_detection/upre_zero-shot_domain_adaptation_for_object_detection_via_unified_prompt_and_rep/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e757d9977e2f79b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Pause: Disfluency-Aware Objective Tuning for Multilingual Speech Correction with LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.12242](https://arxiv.org/abs/2605.12242)  
 **Code**: https://github.com/deepak-kumar-98/Mind-the-Pause (Available)  
 **Area**: Speech / Multilingual NLP / Indic Languages / LLM fine-tuning  
-**Keywords**: disfluency correction, contrastive loss, MuRIL, instruction tuning, Hindi/Bengali/Marathi
+**Keywords**: disfluency correction, contrastive loss, MuRIL, instruction tuning, Hindi/Bengali/Marathi  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/](https://en.papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/)  
 
 ## TL;DR
 The authors propose a multilingual disfluency correction pipeline: first using MuRIL for token-level fluent/disfluent labeling, then feeding the "original transcript + token labels" into Llama-3.2-3B / Qwen2.5-3B for instruction fine-tuning. The key innovation is an **anti-disfluency contrastive loss** that explicitly penalizes the probability of generating disfluent tokens ($-\log(1-\sum_v w_v P_\theta(v))$). On real Hindi/Bengali/Marathi ASR data, this approach achieves +1.97 BLEU over the non-contrastive baseline and +8.54 BLEU over mBART, with the 3B models matching or exceeding GPT-4o in most settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a700e0b6615d990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does “Do Differentiable Simulators Give Better Policy Gradients?” Give Better Policy Gradients?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RUzxUqTpzW](https://openreview.net/forum?id=RUzxUqTpzW)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Policy Gradient / Differentiable Simulation  
-**Keywords**: Policy Gradient, Differentiable Simulation, Gradient Estimation, Inverse Variance Weighting, Discontinuity Detection
+**Keywords**: Policy Gradient, Differentiable Simulation, Gradient Estimation, Inverse Variance Weighting, Discontinuity Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/](https://en.papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/)  
 
 ## TL;DR
 This work is a "revisitation" of the identically titled paper by Suh et al. (2022). The authors replace the original REINFORCE-based discontinuity detection with a lightweight statistical test (DDCG) that depends only on function values and gradient variances, robustly reproducing and improving the original method with a single hyperparameter. More importantly, they propose Step-wise Inverse Variance Weighting (IVW-H), which outperforms GIPPO on MuJoCo control tasks without any discontinuity detection. This demonstrates that while "estimator switching" is useful in controlled studies, the **real bottleneck in practical robot control is often variance rather than "empirical bias."**

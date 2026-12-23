@@ -11,6 +11,10 @@ tags:
   - Boundary Calibration
 content_hash: 921d56979d2300ac
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/recommender/base-preserving_boundary_calibration_for_llm-enhanced_sequential_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/recommender/base-preserving_boundary_calibration_for_llm-enhanced_sequential_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 921d56979d2300ac
 **Code**: [https://github.com/Jinfeng-Xu/BPBC](https://github.com/Jinfeng-Xu/BPBC)  
 **Area**: Recommender Systems  
 **Keywords**: sequential recommendation, item embeddings, boundary calibration, constrained reranking  
+**Web**: [https://en.papernotes.org/AAAI2027/recommender/base-preserving_boundary_calibration_for_llm-enhanced_sequential_recommendation/](https://en.papernotes.org/AAAI2027/recommender/base-preserving_boundary_calibration_for_llm-enhanced_sequential_recommendation/)  
 
 ## TL;DR
 

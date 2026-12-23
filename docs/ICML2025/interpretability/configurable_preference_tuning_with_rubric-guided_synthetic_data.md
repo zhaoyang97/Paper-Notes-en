@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 013d3b2195ee2b76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/configurable_preference_tuning_with_rubric-guided_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/configurable_preference_tuning_with_rubric-guided_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Configurable Preference Tuning with Rubric-Guided Synthetic Data
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.11702](https://arxiv.org/abs/2506.11702)  
 **Code**: [https://github.com/vicgalle/configurable-preference-tuning](https://github.com/vicgalle/configurable-preference-tuning)  
 **Area**: Interpretability  
-**Keywords**: Configurable Preference Tuning, DPO, Synthetic Data, Rubric-Guided, System Prompt Control
+**Keywords**: Configurable Preference Tuning, DPO, Synthetic Data, Rubric-Guided, System Prompt Control  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/configurable_preference_tuning_with_rubric-guided_synthetic_data/](https://en.papernotes.org/ICML2025/interpretability/configurable_preference_tuning_with_rubric-guided_synthetic_data/)  
 
 ## TL;DR
 This paper proposes the Configurable Preference Tuning (CPT) framework, which trains LLMs using synthetic preference data generated from fine-grained rubrics. This enables the model to dynamically adjust its behavioral style at inference time simply by modifying the system prompt without retraining, improving accuracy from 0.52-0.68 to 0.76-0.83 across multiple base models.

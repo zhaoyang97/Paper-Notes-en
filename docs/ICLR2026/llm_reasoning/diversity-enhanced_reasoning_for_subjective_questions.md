@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9765ffc8f247541a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/diversity-enhanced_reasoning_for_subjective_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/diversity-enhanced_reasoning_for_subjective_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity-Enhanced Reasoning for Subjective Questions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Bf0tToGT1](https://openreview.net/forum?id=1Bf0tToGT1)  
 **Code**: https://github.com/yumeng-10/multirole-r1 (Available)  
 **Area**: LLM Reasoning  
-**Keywords**: Subjective Reasoning, Diversity Enhancement, Role Perspective, GRPO, Reward Shaping
+**Keywords**: Subjective Reasoning, Diversity Enhancement, Role Perspective, GRPO, Reward Shaping  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/diversity-enhanced_reasoning_for_subjective_questions/](https://en.papernotes.org/ICLR2026/llm_reasoning/diversity-enhanced_reasoning_for_subjective_questions/)  
 
 ## TL;DR
 This paper proposes MultiRole-R1, which integrates multiple stakeholder perspectives into a single long Chain-of-Thought (CoT) through "Role Perspective Diversity + Token-level Diversity." This is achieved via unsupervised SFT of synthesized reasoning chains followed by GRPO reinforcement learning with diversity reward shaping. The method improves both accuracy (by 10.6% on average) and diversity on subjective questions without unique correct answers, while also generalizing to objective math problems like AIME 2024.

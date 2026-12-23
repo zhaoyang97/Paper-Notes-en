@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c5bf1437552b9d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/walking_further_semantic-aware_multimodal_gait_recognition_under_long-range_cond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/walking_further_semantic-aware_multimodal_gait_recognition_under_long-range_cond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Walking Further: Semantic-aware Multimodal Gait Recognition Under Long-Range Conditions
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.14189](https://arxiv.org/abs/2603.14189)  
 **Code**: [github.com/O-VIGIA/LRGait](https://github.com/O-VIGIA/LRGait)  
 **Area**: Autonomous Driving / Gait Recognition
-**Keywords**: Multimodal Gait Recognition, Long-Range Recognition, LiDAR-Camera Fusion, CLIP Semantic Guidance, Cross-Distance Retrieval
+**Keywords**: Multimodal Gait Recognition, Long-Range Recognition, LiDAR-Camera Fusion, CLIP Semantic Guidance, Cross-Distance Retrieval  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/walking_further_semantic-aware_multimodal_gait_recognition_under_long-range_cond/](https://en.papernotes.org/AAAI2026/autonomous_driving/walking_further_semantic-aware_multimodal_gait_recognition_under_long-range_cond/)  
 
 ## TL;DR
 

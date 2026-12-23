@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: e8906ba6ab5780c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demeter: A Parametric Model of Crop Plant Morphology from the Real World
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: e8906ba6ab5780c4
 - **Code**: [Project Page](Project will be open-sourced)
 - **Area**: 3D Vision
 - **Keywords**: Parametric shape model, plant morphology, 3D reconstruction, PCA, biophysical simulation
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/](https://en.papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/)
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e372dfca45856adb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanistic Interpretability of RNNs Emulating Hidden Markov Models
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: e372dfca45856adb
 **Authors**: Elia Torre, Michele Viscione, Lucas Pompe, Benjamin F. Grewe, Valerio Mante (ETH Zurich / University of Zurich)
 **Code**: [https://github.com/EliaTorre/hmmrnn](https://github.com/EliaTorre/hmmrnn)  
 **Area**: Image Segmentation
-**Keywords**: RNN, HMM, mechanistic interpretability, stochastic resonance, kick neurons, orbital dynamics
+**Keywords**: RNN, HMM, mechanistic interpretability, stochastic resonance, kick neurons, orbital dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/](https://en.papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/)  
 
 ## TL;DR
 

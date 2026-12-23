@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c8ace6e4b329ac33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/ns-diff_fluid_navier-stokes_guided_video_diffusion_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/ns-diff_fluid_navier-stokes_guided_video_diffusion_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # NS-Diff: Fluid Navier-Stokes Guided Video Diffusion via Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_NS-Diff_Fluid_Navier-Stokes_Guided_Video_Diffusion_via_Reinforcement_Learning_CVPR_2026_paper.html)  
 **Area**: Video Generation / Diffusion Models / Reinforcement Learning  
-**Keywords**: Video Diffusion, Physical Plausibility, Navier-Stokes, Reinforcement Learning, PPO
+**Keywords**: Video Diffusion, Physical Plausibility, Navier-Stokes, Reinforcement Learning, PPO  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/ns-diff_fluid_navier-stokes_guided_video_diffusion_via_reinforcement_learning/](https://en.papernotes.org/CVPR2026/video_generation/ns-diff_fluid_navier-stokes_guided_video_diffusion_via_reinforcement_learning/)  
 
 ## TL;DR
 NS-Diff reformulates the denoising trajectory of video diffusion as a "physically constrained Markov Decision Process." It detects rigid/fluid regions in the latent space of a DiT, injects velocity fields and deformation gradients, and fine-tunes the denoising policy using PPO with a reward based on "rigid body minimum jerk + fluid simplified Navier-Stokes." This ensures motion adheres to physical laws (reducing jerk error by 43%, fluid divergence by 33%, and improving FVD by 22.7%) without relying on physical simulators or manual annotations.

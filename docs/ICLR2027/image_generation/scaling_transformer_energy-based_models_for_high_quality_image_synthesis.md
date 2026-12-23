@@ -15,13 +15,17 @@ content_hash: a4e37df23de19494
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Transformer Energy-Based Models for High Quality Image Synthesis
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.31889](https://arxiv.org/abs/2610.31889)  
 **OpenReview**: [https://openreview.net/forum?id=ujTYHWhC7t](https://openreview.net/forum?id=ujTYHWhC7t)  
 **Area**: Image Generation  
-**Keywords**: Energy-Based Models, Vision Transformer, Image Synthesis, Representation Alignment, Test-Time Scaling
+**Keywords**: Energy-Based Models, Vision Transformer, Image Synthesis, Representation Alignment, Test-Time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/](https://en.papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/)  
 
 ## TL;DR
 This paper introduces the Transformer Energy-Based Model (TEM), a contrastively trained latent-space Vision Transformer EBM equipped with multi-layer energy heads and Positive Representation Alignment (PRA), scaling explicit scalar-energy modeling to ImageNet $256\times 256$ (guidance-free FID-50K of 3.82) and $512\times 512$ (FID 8.24) while preserving compositional generation, zero-shot inpainting, and single-pass OOD detection.

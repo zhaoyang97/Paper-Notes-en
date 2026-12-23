@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49345e0cca120605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/goal_global-local_object_alignment_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/goal_global-local_object_alignment_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOAL: Global-Local Object Alignment Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17782](https://arxiv.org/abs/2503.17782)  
 **Code**: [GitHub](https://perceptualai-lab.github.io/GOAL)  
 **Area**: Information Retrieval  
-**Keywords**: Global-Local Alignment, CLIP Fine-tuning, Long-Text Image-Text Retrieval, SAM Segmentation, Token Similarity Learning
+**Keywords**: Global-Local Alignment, CLIP Fine-tuning, Long-Text Image-Text Retrieval, SAM Segmentation, Token Similarity Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/goal_global-local_object_alignment_learning/](https://en.papernotes.org/CVPR2025/information_retrieval/goal_global-local_object_alignment_learning/)  
 
 ## TL;DR
 

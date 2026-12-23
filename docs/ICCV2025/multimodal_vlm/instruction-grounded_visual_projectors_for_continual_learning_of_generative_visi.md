@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d1f6d162355f152
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/instruction-grounded_visual_projectors_for_continual_learning_of_generative_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/instruction-grounded_visual_projectors_for_continual_learning_of_generative_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruction-Grounded Visual Projectors for Continual Learning of Generative Vision-Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00260](https://arxiv.org/abs/2508.00260)  
 **Code**: N/A  
 **Area**: Multimodal VLM
-**Keywords**: Continual Learning, Vision-Language Models, Mixture-of-Experts, Visual Projector, Instruction-Awareness
+**Keywords**: Continual Learning, Vision-Language Models, Mixture-of-Experts, Visual Projector, Instruction-Awareness  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/instruction-grounded_visual_projectors_for_continual_learning_of_generative_visi/](https://en.papernotes.org/ICCV2025/multimodal_vlm/instruction-grounded_visual_projectors_for_continual_learning_of_generative_visi/)  
 
 ## TL;DR
 

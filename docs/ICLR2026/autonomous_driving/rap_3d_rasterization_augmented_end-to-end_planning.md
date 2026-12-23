@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 96f7ec336aa202d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAP: 3D Rasterization Augmented End-to-End Planning
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 96f7ec336aa202d9
 **Paper**: [Project Page](https://alan-lanfeng.github.io/RAP/)  
 **Code**: Not provided in cache  
 **Area**: Autonomous Driving / End-to-End Planning  
-**Keywords**: End-to-End Autonomous Driving, 3D Rasterization, Data Augmentation, Raster-to-Real Alignment, Closed-loop Robustness
+**Keywords**: End-to-End Autonomous Driving, 3D Rasterization, Data Augmentation, Raster-to-Real Alignment, Closed-loop Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/](https://en.papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/)  
 
 ## TL;DR
 RAP utilizes lightweight 3D rasterization to generate controllable counterfactual views and recovery scenes from real driving logs. It then stabilizes the transfer of these synthetic samples to real-image planners through feature-space Raster-to-Real alignment, significantly enhancing end-to-end planning robustness on closed-loop/long-tail benchmarks such as NAVSIM, WOD-E2E, and Bench2Drive.

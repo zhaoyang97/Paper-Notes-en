@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 623f1d8f78d1d718
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/wam-flow_parallel_coarse-to-fine_motion_planning_via_discrete_flow_matching_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/wam-flow_parallel_coarse-to-fine_motion_planning_via_discrete_flow_matching_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # WAM-Flow: Parallel Coarse-to-Fine Motion Planning via Discrete Flow Matching for Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WAM-Flow_Parallel_Coarse-to-Fine_Motion_Planning_via_Discrete_Flow_Matching_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/fudan-generative-vision/WAM-Flow (Available)  
 **Area**: Autonomous Driving / Motion Planning  
-**Keywords**: Discrete Flow Matching, Vision-Language-Action Model, Trajectory Planning, Numerical Tokenizer, GRPO
+**Keywords**: Discrete Flow Matching, Vision-Language-Action Model, Trajectory Planning, Numerical Tokenizer, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/wam-flow_parallel_coarse-to-fine_motion_planning_via_discrete_flow_matching_for_/](https://en.papernotes.org/CVPR2026/autonomous_driving/wam-flow_parallel_coarse-to-fine_motion_planning_via_discrete_flow_matching_for_/)  
 
 ## TL;DR
 WAM-Flow reformulates trajectory planning for end-to-end autonomous driving as "Discrete Flow Matching (DFM) in a discrete token space." By replacing autoregressive token-by-token decoding with fully parallel, bidirectional denoising, it achieves "coarse-to-fine" planning with an adjustable number of steps—obtaining 89.1 PDMS with a single denoising step (approx. 4.67× faster than autoregressive baselines) and refining to 90.3 PDMS with 5 steps, outperforming autoregressive and diffusion-based VLA baselines on NAVSIM-v1.

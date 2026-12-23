@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: f99788eff9555b25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rejection Sampling IMLE: Designing Priors for Better Few-Shot Image Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.17439](https://arxiv.org/abs/2409.17439)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/](https://en.papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 646c06aeaae4fb05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # AquaSentinel: Next-Generation AI System Integrating Sensor Networks for Urban Underground Water Pipeline Anomaly Detection via Collaborative MoE-LLM Agent Architecture
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.15870v1](https://arxiv.org/abs/2511.15870v1)  
 **Code**: [https://github.com/VV123/STEPS](https://github.com/VV123/STEPS) (dataset)  
 **Area**: AI for Infrastructure / Spatiotemporal Graph Neural Networks / Anomaly Detection
-**Keywords**: Urban pipeline networks, leak detection, sparse sensing, physics-informed AI, MoE spatiotemporal forecasting
+**Keywords**: Urban pipeline networks, leak detection, sparse sensing, physics-informed AI, MoE spatiotemporal forecasting  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/](https://en.papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/)  
 
 ## TL;DR
 This paper proposes AquaSentinel, a physics-informed AI system that achieves network-wide pipeline leak detection using only 20–30% node coverage through sparse sensor deployment, physics-augmented virtual sensors, a MoE spatiotemporal GNN ensemble, a dual-threshold RTCA detection algorithm, causal flow localization, and LLM-based report generation. The system achieves 100% detection rate across 110 leak scenarios.

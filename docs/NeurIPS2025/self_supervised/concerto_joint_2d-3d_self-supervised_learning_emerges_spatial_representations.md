@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ab0a1b39d47ee419
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concerto: Joint 2D-3D Self-Supervised Learning Emerges Spatial Representations
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: ab0a1b39d47ee419
 **Code**: [pointcept.github.io/Concerto](https://pointcept.github.io/Concerto)  
 **Area**: Self-Supervised Learning  
 **Keywords**: Self-supervised learning, point cloud, 2D-3D cross-modal, joint embedding prediction, scene understanding
-**Institution**: HKU (Hengshuang Zhao group), CUHK, HIT (Shenzhen)
+**Institution**: HKU (Hengshuang Zhao group), CUHK, HIT (Shenzhen)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/](https://en.papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a6d8115f5fb0aa05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clustering as Reasoning: A $k$-Means Interpretation of Chain-of-Thought Graph Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: a6d8115f5fb0aa05
 **Code**: https://github.com/Uncnbb/KCoT  
 **Area**: LLM Reasoning  
 **Keywords**: Chain-of-Thought, Graph Learning, $k$-means clustering, Text-Attributed Graphs, semantic-structural alignment  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/](https://en.papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/)  
 
 ## TL;DR
 This paper reveals the mathematical equivalence between Transformer self-attention and $k$-means clustering. Based on this, it designs the KCoT framework, which explicitly decomposes CoT reasoning into "assignment-update" semantic filtering prompts. It employs Condition-Net to dynamically fuse topological priors with evolving thought representations, consistently surpassing SOTA in node classification and link prediction.

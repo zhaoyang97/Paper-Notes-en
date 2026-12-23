@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38729a7f9192297a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Burst Super-Resolution for Polarization Images: Noise Dataset and Analysis
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.18705](https://arxiv.org/abs/2503.18705)  
 **Code**: None  
 **Area**: Image Restoration / Polarization Imaging
-**Keywords**: polarization image super-resolution, burst super-resolution, noise modeling, polarization dataset, noise propagation analysis
+**Keywords**: polarization image super-resolution, burst super-resolution, noise modeling, polarization dataset, noise propagation analysis  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/](https://en.papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/)  
 
 ## TL;DR
 

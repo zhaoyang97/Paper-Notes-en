@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c25be6f49995e329
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/) for clean math rendering, diagrams, and cross-venue search.
+
 # SECOS: Semantic Capture for Rigorous Classification in Open-World Semi-Supervised Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.27596](https://arxiv.org/abs/2604.27596)  
 **Code**: https://github.com/ganchi-huanggua/OSSL-Classification (Available)  
 **Area**: Self-Supervised / Open-World Semi-Supervised / Generalized Category Discovery  
-**Keywords**: Open-world Semi-supervised Learning, Generalized Category Discovery, CLIP, Semantic Alignment, Pseudo-labeling
+**Keywords**: Open-world Semi-supervised Learning, Generalized Category Discovery, CLIP, Semantic Alignment, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/](https://en.papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/)  
 
 ## TL;DR
 Addressing the issue where Open-World Semi-Supervised Learning (OWSSL) only performs "clustering" and relies on Hungarian matching for accuracy, SECOS utilizes a frozen CLIP to "ground" visual features of novel class samples to candidate textual labels. It generates reliable pseudo-labels through two stages (Global Compensation + In-batch Recapture) and aligns visual-semantic spaces using adapters. This allows **direct prediction of textual labels during testing without any post-processing**, outperforming competitors by up to 5.4% on 7 datasets even when they use Hungarian matching.

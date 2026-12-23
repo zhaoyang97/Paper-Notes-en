@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55c188e6663c4953
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVEREST: A Transformer for Probabilistic Rare-Event Anomaly Detection with Evidential and Tail-Aware Uncertainty
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ScpCaOVGw1](https://openreview.net/forum?id=ScpCaOVGw1)  
 **Code**: To be confirmed  
 **Area**: Time Series / Rare Event Prediction / Uncertainty Estimation  
-**Keywords**: Rare Event Prediction, Evidential Deep Learning, Extreme Value Theory, Calibration, Solar Flares
+**Keywords**: Rare Event Prediction, Evidential Deep Learning, Extreme Value Theory, Calibration, Solar Flares  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/](https://en.papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/)  
 
 ## TL;DR
 EVEREST utilizes a compact Transformer for multivariate time-series rare-event prediction. It attaches three auxiliary heads to a shared backbone—**active only during training** (an Evidential NIG head for calibration, an EVT head for tail risk, and a Precursor head for early supervision). During inference, only the classification head remains, resulting in zero additional overhead. On ten years of solar flare data, it achieves TSS scores of 0.973/0.970/0.966 for C-class flares at 24/48/72-hour horizons and transfers seamlessly to the industrial anomaly dataset SKAB (F1=98.16%) without architectural changes.

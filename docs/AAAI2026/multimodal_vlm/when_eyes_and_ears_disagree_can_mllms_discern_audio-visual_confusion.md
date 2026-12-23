@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f25b2cd454c17a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Eyes and Ears Disagree: Can MLLMs Discern Audio-Visual Confusion?
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.10059](https://arxiv.org/abs/2511.10059)  
 **Code**: [https://github.com/rikeilong/AVConfusion](https://github.com/rikeilong/AVConfusion)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Audio-Visual Confusion, Hallucination, Reinforcement Learning, Collaborative Multi-Model
+**Keywords**: Multimodal Large Language Models, Audio-Visual Confusion, Hallucination, Reinforcement Learning, Collaborative Multi-Model  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/](https://en.papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/)  
 
 ## TL;DR
 

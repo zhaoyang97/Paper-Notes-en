@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1e184666261e3eae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # EV-CGNet: Co-visible Focused 3D-guided 2D Event Keypoint Detection Network
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1e184666261e3eae
 **Code**: None  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Event camera, keypoint detection, co-visible region, 3D-guided 2D, feature matching  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/](https://en.papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/)  
 
 ## TL;DR
 EV-CGNet utilizes fine-grained spatio-temporal cues from event points to guide event frame feature prototype learning (G2PL). It further employs cross-frame self-attention to constrain keypoint detection to co-visible regions (CDDL), outperforming SOTA methods like SuperEvent in re-projection error, pose estimation, and SLAM trajectory error across six benchmarks.

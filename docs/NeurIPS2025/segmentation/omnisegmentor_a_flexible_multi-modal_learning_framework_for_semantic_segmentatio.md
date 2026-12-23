@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d97e3f68a79183ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/omnisegmentor_a_flexible_multi-modal_learning_framework_for_semantic_segmentatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/omnisegmentor_a_flexible_multi-modal_learning_framework_for_semantic_segmentatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSegmentor: A Flexible Multi-Modal Learning Framework for Semantic Segmentation
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.15096](https://arxiv.org/abs/2509.15096)  
 **Code**: [https://github.com/VCIP-RGBD/DFormer](https://github.com/VCIP-RGBD/DFormer)  
 **Area**: Image Segmentation  
-**Keywords**: Multi-modal pretraining, ImageNeXt, Semantic Segmentation, Modality Alignment, Pretrain-Finetune
+**Keywords**: Multi-modal pretraining, ImageNeXt, Semantic Segmentation, Modality Alignment, Pretrain-Finetune  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/omnisegmentor_a_flexible_multi-modal_learning_framework_for_semantic_segmentatio/](https://en.papernotes.org/NeurIPS2025/segmentation/omnisegmentor_a_flexible_multi-modal_learning_framework_for_semantic_segmentatio/)  
 
 ## TL;DR
 OmniSegmentor constructs a large-scale ImageNeXt dataset encompassing 5 visual modalities (1.2M samples), proposes an efficient pretraining strategy that randomly selects one supplementary modality to align with RGB per iteration, and establishes the first flexible multi-modal pretrain-finetune pipeline, achieving state-of-the-art results on 6 multi-modal semantic segmentation benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c3e73b78ebfc0fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/) for clean math rendering, diagrams, and cross-venue search.
+
 # Momentum Memory for Knowledge Distillation in Computational Pathology
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21395](https://arxiv.org/abs/2602.21395)  
 **Code**: [Available](https://github.com/CAIR-LAB-WFUSM/MoMKD)  
 **Area**: Medical Imaging  
-**Keywords**: Knowledge Distillation, Computational Pathology, Momentum Memory, Cross-modal Alignment, Multiple Instance Learning
+**Keywords**: Knowledge Distillation, Computational Pathology, Momentum Memory, Cross-modal Alignment, Multiple Instance Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/](https://en.papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/)  
 
 ## TL;DR
 

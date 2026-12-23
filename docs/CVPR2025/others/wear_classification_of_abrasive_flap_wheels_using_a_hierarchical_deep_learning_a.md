@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 274701d052a2e499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wear Classification of Abrasive Flap Wheels using a Hierarchical Deep Learning Approach
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12852](https://arxiv.org/abs/2603.12852)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Grinding wheel wear classification, hierarchical classification, transfer learning, EfficientNetV2, Grad-CAM
+**Keywords**: Grinding wheel wear classification, hierarchical classification, transfer learning, EfficientNetV2, Grad-CAM  
+**Web**: [https://en.papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/](https://en.papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/)  
 
 ## TL;DR
 This paper proposes a hierarchical visual classification framework based on EfficientNetV2, which decomposes the wear state of abrasive flap wheels into three levels (usage state $\rightarrow$ wear type $\rightarrow$ severity), achieving classification accuracy of 93.8% to 99.3% across various subtasks.

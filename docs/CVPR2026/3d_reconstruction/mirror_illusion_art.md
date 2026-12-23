@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe43fe8d299880da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mirror Illusion Art
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Mirror_Illusion_Art_CVPR_2026_paper.html)  
 **Code**: https://github.com/zxp555/AutoMIA  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Mirror Illusion, Inverse Design, 3D Voxel Optimization, Joint Shape-Color Optimization, 3D Printing
+**Keywords**: Mirror Illusion, Inverse Design, 3D Voxel Optimization, Joint Shape-Color Optimization, 3D Printing  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/](https://en.papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/)  
 
 ## TL;DR
 This paper proposes AutoMIA: given two 2D target images ("front view" and "mirror reflection"), it automatically optimizes a 3D-printable voxel model that satisfies both shape and color constraints. This allows the same object to present two seemingly completely different patterns before and after the mirror. The design is completed in approximately 76 seconds with 2.6 GB VRAM on a single RTX 3090.

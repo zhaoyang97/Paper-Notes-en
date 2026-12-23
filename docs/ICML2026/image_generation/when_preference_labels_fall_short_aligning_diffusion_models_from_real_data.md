@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98c890203577ead7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Preference Labels Fall Short: Aligning Diffusion Models from Real Data
 
 **Conference**: ICML2026  
 **arXiv**: [2605.19839](https://arxiv.org/abs/2605.19839)  
 **Code**: https://cwyxx.github.io/RealAlign  
 **Area**: Image Generation  
-**Keywords**: Diffusion models, preference alignment, real images, Diffusion-DPO, data curation
+**Keywords**: Diffusion models, preference alignment, real images, Diffusion-DPO, data curation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/](https://en.papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/)  
 
 ## TL;DR
 This paper argues that preference labels consisting of generated images tend to guide models toward "relatively better but still flawed" samples. It proposes automatically constructing preference signals using real images and their controllable degraded versions. By using only 512 pairs of samples, it aligns SD-1.5 and SD-3.5-M, achieving performance that is comparable to or supplements Diffusion-DPO / FlowGRPO.

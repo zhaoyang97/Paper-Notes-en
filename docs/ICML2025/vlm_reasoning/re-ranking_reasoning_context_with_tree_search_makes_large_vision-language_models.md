@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e29df34bc03cf5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/vlm_reasoning/re-ranking_reasoning_context_with_tree_search_makes_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/vlm_reasoning/re-ranking_reasoning_context_with_tree_search_makes_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Re-ranking Reasoning Context with Tree Search Makes Large Vision-Language Models Stronger
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2506.07785](https://arxiv.org/abs/2506.07785)  
 **Code**: [https://github.com/yannqi/RCTS-RAG](https://github.com/yannqi/RCTS-RAG)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal RAG, VQA, reasoning context, Monte Carlo Tree Search, exemplar re-ranking
+**Keywords**: Multimodal RAG, VQA, reasoning context, Monte Carlo Tree Search, exemplar re-ranking  
+**Web**: [https://en.papernotes.org/ICML2025/vlm_reasoning/re-ranking_reasoning_context_with_tree_search_makes_large_vision-language_models/](https://en.papernotes.org/ICML2025/vlm_reasoning/re-ranking_reasoning_context_with_tree_search_makes_large_vision-language_models/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: da1b8bb5ebf69c14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/measuring_the_effect_of_transcription_noise_on_downstream_language_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/measuring_the_effect_of_transcription_noise_on_downstream_language_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring the Effect of Transcription Noise on Downstream Language Understanding Tasks
 
 **Conference**: ACL2025  
@@ -21,6 +24,7 @@ content_hash: da1b8bb5ebf69c14
 **Code**: [ENDow](https://github.com/OriShapira/ENDow)  
 **Area**: Spoken Language Understanding / ASR Noise Analysis  
 **Keywords**: Spoken Language Understanding, ASR Noise, Transcript Cleaning, WER, Framework  
+**Web**: [https://en.papernotes.org/ACL2025/others/measuring_the_effect_of_transcription_noise_on_downstream_language_understanding/](https://en.papernotes.org/ACL2025/others/measuring_the_effect_of_transcription_noise_on_downstream_language_understanding/)  
 
 ## TL;DR
 

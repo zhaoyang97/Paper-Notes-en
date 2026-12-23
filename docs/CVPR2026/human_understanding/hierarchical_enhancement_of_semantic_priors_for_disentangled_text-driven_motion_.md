@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6798093590ef515
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/hierarchical_enhancement_of_semantic_priors_for_disentangled_text-driven_motion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/hierarchical_enhancement_of_semantic_priors_for_disentangled_text-driven_motion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Enhancement of Semantic Priors for Disentangled Text-Driven Motion Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_Hierarchical_Enhancement_of_Semantic_Priors_for_Disentangled_Text_Driven_Motion_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / Text-driven Motion Generation / Diffusion Models  
-**Keywords**: Text-to-Motion, Latent Space Disentanglement, Adaptive Gaussian Prior, Cross-modal Memory, Hierarchical Attention
+**Keywords**: Text-to-Motion, Latent Space Disentanglement, Adaptive Gaussian Prior, Cross-modal Memory, Hierarchical Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/hierarchical_enhancement_of_semantic_priors_for_disentangled_text-driven_motion_/](https://en.papernotes.org/CVPR2026/human_understanding/hierarchical_enhancement_of_semantic_priors_for_disentangled_text-driven_motion_/)  
 
 ## TL;DR
 HESP utilizes an Adaptive Gaussian VAE (AG-VAE) that explicitly decomposes the latent space into multiple semantic sub-manifolds, combined with Dynamic Cross-Modal Memory (DCMM) and Hierarchical Cross-modal Attention (HCA). This makes text-driven 3D human motion generation more controllable and interpretable, outperforming baselines such as SALAD, MoMask, and MDM in FID and R-Precision on HumanML3D and KIT-ML.

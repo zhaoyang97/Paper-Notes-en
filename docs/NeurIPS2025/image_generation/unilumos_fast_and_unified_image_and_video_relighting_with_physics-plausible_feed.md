@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef91eb4ebbaddc44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/unilumos_fast_and_unified_image_and_video_relighting_with_physics-plausible_feed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/unilumos_fast_and_unified_image_and_video_relighting_with_physics-plausible_feed/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniLumos: Fast and Unified Image and Video Relighting with Physics-Plausible Feedback
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01678](https://arxiv.org/abs/2511.01678)  
 **Code**: [GitHub](https://github.com/alibaba-damo-academy/Lumos-Custom)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Relighting, flow matching, physics-plausible feedback, video generation, geometry supervision
+**Keywords**: Relighting, flow matching, physics-plausible feedback, video generation, geometry supervision  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/unilumos_fast_and_unified_image_and_video_relighting_with_physics-plausible_feed/](https://en.papernotes.org/NeurIPS2025/image_generation/unilumos_fast_and_unified_image_and_video_relighting_with_physics-plausible_feed/)  
 
 ## TL;DR
 

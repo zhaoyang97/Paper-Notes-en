@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 731ffb2f36dcb3bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supplement Generation Training for Enhancing Agentic Task Performance
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.20727](https://arxiv.org/abs/2604.20727)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Supplement Generation Training, Prompt Optimization, Small Model Assistant, DPO, Agentic Tasks
+**Keywords**: Supplement Generation Training, Prompt Optimization, Small Model Assistant, DPO, Agentic Tasks  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/](https://en.papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/)  
 
 ## TL;DR
 

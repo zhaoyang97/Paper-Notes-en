@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95082b196ef2f926
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small Transformers Don't Need LayerNorm at Inference Time: Scaling LayerNorm Removal to GPT-2 XL and Implications for Mechanistic Interpretability
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VPtHqcafIY](https://openreview.net/forum?id=VPtHqcafIY)  
 **Code**: Models released on Hugging Face (LN-free GPT-2 family)  
 **Area**: Mechanistic Interpretability / Transformer Architecture Analysis  
-**Keywords**: LayerNorm removal, Mechanistic Interpretability, GPT-2, Direct Logit Attribution, Confidence Neurons
+**Keywords**: LayerNorm removal, Mechanistic Interpretability, GPT-2, Direct Logit Attribution, Confidence Neurons  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/](https://en.papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/)  
 
 ## TL;DR
 By layer-wise fine-tuning, all LayerNorm layers in the GPT-2 family (up to the 1.5B parameter GPT-2 XL) are replaced with pure linear transformations. The validation loss increases by only $+0.03 \sim 0.1$ cross-entropy, proving that LN is non-essential during inference. Removing LN reduces Direct Logit Attribution error from 50% to 0%, enabling precise mechanistic interpretability analysis.

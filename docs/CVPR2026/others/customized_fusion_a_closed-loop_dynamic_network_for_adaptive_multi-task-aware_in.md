@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a2f9cdb94ee999bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Customized Fusion: A Closed-Loop Dynamic Network for Adaptive Multi-Task-Aware Infrared-Visible Image Fusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08924](https://arxiv.org/abs/2604.08924)  
 **Code**: https://github.com/YR0211/CLDyN (Available)  
 **Area**: Infrared-Visible Image Fusion / Multi-Task Adaptation / Dynamic Networks  
-**Keywords**: Image Fusion, Closed-Loop Optimization, Task-Adaptive, Dynamic Convolution, Semantic Compensation
+**Keywords**: Image Fusion, Closed-Loop Optimization, Task-Adaptive, Dynamic Convolution, Semantic Compensation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/](https://en.papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/)  
 
 ## TL;DR
 This paper proposes CLDyN, a closed-loop dynamic network that enables a frozen fusion network to adapt to downstream tasks (detection/segmentation/saliency) without retraining. By utilizing a "Request-driven Semantic Compensation (RSC)" module with only 0.46M parameters, the system receives semantic feedback and dynamically customizes convolutional structures for task-specific compensation. It maintains high fusion quality while achieving superior multi-task adaptability on M3FD, FMB, and VT5000 datasets.

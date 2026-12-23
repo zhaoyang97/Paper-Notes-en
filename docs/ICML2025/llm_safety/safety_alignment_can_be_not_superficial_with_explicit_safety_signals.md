@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4fdfdd84ba9d196
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/safety_alignment_can_be_not_superficial_with_explicit_safety_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/safety_alignment_can_be_not_superficial_with_explicit_safety_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety Alignment Can Be Not Superficial With Explicit Safety Signals
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.17072](https://arxiv.org/abs/2505.17072)  
 **Code**: [https://sa-ess.github.io/](https://sa-ess.github.io/)  
 **Area**: LLM Alignment / Safety  
-**Keywords**: Safety Alignment, Jailbreak Defense, Binary Classification, Strategic Decoding, Adversarial Robustness
+**Keywords**: Safety Alignment, Jailbreak Defense, Binary Classification, Strategic Decoding, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/safety_alignment_can_be_not_superficial_with_explicit_safety_signals/](https://en.papernotes.org/ICML2025/llm_safety/safety_alignment_can_be_not_superficial_with_explicit_safety_signals/)  
 
 ## TL;DR
 

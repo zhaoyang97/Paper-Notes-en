@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aedf74b12a43d2bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/enhancing_binary_encoded_crime_linkage_analysis_using_siamese_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/enhancing_binary_encoded_crime_linkage_analysis_using_siamese_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Binary Encoded Crime Linkage Analysis Using Siamese Network
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07651](https://arxiv.org/abs/2511.07651)  
 **Code**: [https://github.com/AlberTgarY/CrimeLinkageSiamese](https://github.com/AlberTgarY/CrimeLinkageSiamese)  
 **Area**: Interpretability
-**Keywords**: Crime Linkage Analysis, Siamese Network, Autoencoder, Geo-temporal Feature Fusion, ViCLAS Database
+**Keywords**: Crime Linkage Analysis, Siamese Network, Autoencoder, Geo-temporal Feature Fusion, ViCLAS Database  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/enhancing_binary_encoded_crime_linkage_analysis_using_siamese_network/](https://en.papernotes.org/AAAI2026/interpretability/enhancing_binary_encoded_crime_linkage_analysis_using_siamese_network/)  
 
 ## TL;DR
 

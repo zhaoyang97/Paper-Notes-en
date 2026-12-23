@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c4578bba62e7799
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/rankood_-_class_ranking-based_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/rankood_-_class_ranking-based_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # RankOOD: Class Ranking-based Out-of-Distribution Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8c4578bba62e7799
 **Code**: None  
 **Area**: Safety  
 **Keywords**: OOD Detection, Class Ranking, Plackett-Luce, ListMLE, Listwise Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/rankood_-_class_ranking-based_out-of-distribution_detection/](https://en.papernotes.org/CVPR2026/llm_safety/rankood_-_class_ranking-based_out-of-distribution_detection/)  
 
 ## TL;DR
 RankOOD leverages the insight that a classifier naturally induces an inter-class ranking pattern for each ID (In-Distribution) class, while OOD samples struggle to adhere to this ranking. It first extracts a **canonical rank** for each class using ILP, then retrains the classifier using **Plackett-Luce ListMLE loss** to reinforce this ranking, and finally scores OOD based on the test sample's deviation from the canonical rank. It reduces FPR95 by 4.3% on TinyImageNet near-OOD, achieving SOTA.

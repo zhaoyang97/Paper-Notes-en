@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96971be6ce45bf02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doubly Robust Alignment for Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01183](https://arxiv.org/abs/2506.01183)  
 **Code**: [https://github.com/DRPO4LLM/DRPO4LLM](https://github.com/DRPO4LLM/DRPO4LLM)  
 **Area**: Optimization
-**Keywords**: RLHF, doubly robust, preference optimization, DPO, model robustness
+**Keywords**: RLHF, doubly robust, preference optimization, DPO, model robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/](https://en.papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/)  
 
 ## TL;DR
 DRPO draws on doubly robust estimation from causal inference to propose a preference optimization algorithm that maintains consistency whenever either the preference model or the reference policy is correctly specified, outperforming PPO/DPO and their variants both theoretically and empirically.

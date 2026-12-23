@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4710bed32d2c1fe0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # GFlowNets for Learning Better Drug-Drug Interaction Representations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.06576](https://arxiv.org/abs/2508.06576)  
 **Code**: N/A  
 **Area**: Medical AI / Drug Discovery
-**Keywords**: Drug-drug interaction, GFlowNet, variational graph autoencoder, class imbalance, graph generation
+**Keywords**: Drug-drug interaction, GFlowNet, variational graph autoencoder, class imbalance, graph generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/](https://en.papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/)  
 
 ## TL;DR
 

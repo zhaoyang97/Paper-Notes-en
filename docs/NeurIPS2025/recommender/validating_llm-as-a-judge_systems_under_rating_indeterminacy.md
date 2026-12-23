@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5863b8228c9279bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/validating_llm-as-a-judge_systems_under_rating_indeterminacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/validating_llm-as-a-judge_systems_under_rating_indeterminacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Validating LLM-as-a-Judge Systems under Rating Indeterminacy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.05965](https://arxiv.org/abs/2503.05965)  
 **Code**: None  
 **Area**: LLM Evaluation / Recommender Systems
-**Keywords**: LLM-as-a-Judge, rating indeterminacy, validation framework, multi-label evaluation, forced-choice bias
+**Keywords**: LLM-as-a-Judge, rating indeterminacy, validation framework, multi-label evaluation, forced-choice bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/validating_llm-as-a-judge_systems_under_rating_indeterminacy/](https://en.papernotes.org/NeurIPS2025/recommender/validating_llm-as-a-judge_systems_under_rating_indeterminacy/)  
 
 ## TL;DR
 

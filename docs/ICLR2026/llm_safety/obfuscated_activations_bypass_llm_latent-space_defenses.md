@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c770be5c986ac613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Obfuscated Activations Bypass LLM Latent-Space Defenses
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ktGmDGoWnB](https://openreview.net/forum?id=ktGmDGoWnB)  
 **Code**: https://github.com/LukeBailey181/obfuscated-activations  
 **Area**: AI Safety / Adversarial Attacks / Interpretability  
-**Keywords**: Latent-space Monitoring, Activation Probes, Jailbreak Attacks, Obfuscated Activations, OOD Detection
+**Keywords**: Latent-space Monitoring, Activation Probes, Jailbreak Attacks, Obfuscated Activations, OOD Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/](https://en.papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/)  
 
 ## TL;DR
 This paper proposes "obfuscation attacks"—adding a loss term to "deceive latent-space monitors" in addition to behavioral goals like jailbreaking or SQL generation. By jointly optimizing adversarial suffixes, the authors reduce the recall of various activation probes (Linear/MLP/OOD) from 100% to 0% while maintaining a 90% jailbreak success rate. This proves that white-box latent-space monitoring is not robust against worst-case attacks, though it identifies an "obfuscation tax": evading probes in complex tasks like SQL generation degrades the model's inherent performance.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 37352fd9b498af45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # HDR-NSFF: High Dynamic Range Neural Scene Flow Fields
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 37352fd9b498af45
 **Code**: [Project Page](https://shin-dong-yeon.github.io/HDR-NSFF/)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: HDR reconstruction, neural scene flow fields, dynamic scene, tone-mapping, 4D radiance field  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/](https://en.papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/)  
 
 ## TL;DR
 The authors propose HDR-NSFF, which transforms HDR video reconstruction from the traditional 2D pixel-level fusion paradigm to 4D spatio-temporal modeling. By jointly reconstructing the HDR radiance field, 3D scene flow, geometry, and tone-mapping from a monocular video with alternating exposures, they achieve spatio-temporally consistent dynamic HDR novel view synthesis.

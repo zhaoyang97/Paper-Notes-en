@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63e18cbe72721b79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/) for clean math rendering, diagrams, and cross-venue search.
+
 # NerfBaselines: Consistent and Reproducible Evaluation of Novel View Synthesis Methods
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2406.17345](https://arxiv.org/abs/2406.17345)  
 **Code**: [https://nerfbaselines.github.io](https://nerfbaselines.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: novel view synthesis, evaluation framework, NeRF, 3D Gaussian Splatting, benchmark
+**Keywords**: novel view synthesis, evaluation framework, NeRF, 3D Gaussian Splatting, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/)  
 
 ## TL;DR
 This paper proposes NerfBaselines, an evaluation framework that addresses unfair comparisons in novel view synthesis (NVS) caused by inconsistent evaluation protocols. By wrapping original method code with a unified API and enforcing environment isolation, the framework ensures that each method's behavior exactly matches its original release. Experiments reveal that seemingly minor protocol differences—such as image resizing strategies and background colors—can significantly alter method rankings.

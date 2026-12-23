@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2988b7c6d75a4975
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/track_inpaint_resplat_subject-driven_3d_and_4d_generation_with_progressive_textu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/track_inpaint_resplat_subject-driven_3d_and_4d_generation_with_progressive_textu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Track, Inpaint, Resplat: Subject-driven 3D and 4D Generation with Progressive Texture Infilling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23605](https://arxiv.org/abs/2510.23605)  
 **Code**: [Project Page](https://zsh2000.github.io/track-inpaint-resplat.github.io/)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Subject-driven generation, 3D/4D generation, Identity preservation, Texture infilling, Video tracking
+**Keywords**: Subject-driven generation, 3D/4D generation, Identity preservation, Texture infilling, Video tracking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/track_inpaint_resplat_subject-driven_3d_and_4d_generation_with_progressive_textu/](https://en.papernotes.org/NeurIPS2025/image_generation/track_inpaint_resplat_subject-driven_3d_and_4d_generation_with_progressive_textu/)  
 
 ## TL;DR
 

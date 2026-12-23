@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0301f89c04fd00d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZO-SAM: Zero-Order Sharpness-Aware Minimization for Efficient Sparse Training
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13115](https://arxiv.org/abs/2603.13115)  
 **Code**: Pending confirmation  
 **Area**: Others  
-**Keywords**: Sparse Training, Zero-Order Optimization, Sharpness-Aware Minimization, Gradient Variance, Model Compression
+**Keywords**: Sparse Training, Zero-Order Optimization, Sharpness-Aware Minimization, Gradient Variance, Model Compression  
+**Web**: [https://en.papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/](https://en.papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/)  
 
 ## TL;DR
 

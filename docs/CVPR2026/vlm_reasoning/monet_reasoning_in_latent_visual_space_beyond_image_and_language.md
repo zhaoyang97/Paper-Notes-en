@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f36830f5741a7f27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monet: Reasoning in Latent Visual Space Beyond Image and Language
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Monet_Reasoning_in_Latent_Visual_Space_Beyond_Image_and_Language_CVPR_2026_paper.html)  
 **Code**: https://github.com/NOVAglow646/Monet  
 **Area**: Multimodal VLM  
-**Keywords**: Latent Visual Reasoning, MLLM, Distilled SFT, Reinforcement Learning, Continuous Latent Embeddings
+**Keywords**: Latent Visual Reasoning, MLLM, Distilled SFT, Reinforcement Learning, Continuous Latent Embeddings  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/](https://en.papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/)  
 
 ## TL;DR
 Monet enables Multimodal Large Language Models (MLLMs) to perform visual reasoning within a continuous latent visual space by generating sequences of latent embeddings as "intermediate visual thoughts," rather than relying on image cropping or external tools. Through a three-stage distilled SFT and a specialized Reinforcement Learning (RL) method called VLPO—which incorporates latent embeddings into the policy gradient—the 7B model achieves consistent gains in both real-world perception/reasoning and out-of-distribution (OOD) abstract visual reasoning.

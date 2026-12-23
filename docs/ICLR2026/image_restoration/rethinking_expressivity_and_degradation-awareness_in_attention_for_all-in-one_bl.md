@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e765ff58159aed0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Expressivity and Degradation-Awareness in Attention for All-in-One Blind Image Restoration
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: e765ff58159aed0e
 **Paper**: [Project Page ExDA](https://amazingren.github.io/ExDA/)  
 **Code**: The paper promises to open-source upon acceptance (not yet released)  
 **Area**: Image Restoration / Attention Mechanism  
-**Keywords**: All-in-One Image Restoration, Blind Restoration, Restormer, Non-linear Value, Global Spatial Token
+**Keywords**: All-in-One Image Restoration, Blind Restoration, Restormer, Non-linear Value, Global Spatial Token  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/](https://en.papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/)  
 
 ## TL;DR
 Addressing two overlooked bottlenecks of Restormer-style channel attention in All-in-One blind image restoration—the purely linear value path and the lack of explicit global slots—this paper proposes two minimalist, backbone-agnostic primitives (non-linear value transformation + global spatial tokens). These upgrade attention from a "feature selector" to a "selector-transformer" while providing degradation-awareness at nearly zero extra cost, consistently outperforming larger SOTA models across six All-in-One benchmarks.

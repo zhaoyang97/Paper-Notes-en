@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5512fe49e6e1a765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/refacade_editing_object_with_given_reference_texture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/refacade_editing_object_with_given_reference_texture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refaçade: Editing Object with Given Reference Texture
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5512fe49e6e1a765
 **Code**: https://github.com/fishZe233/Refacade  
 **Area**: Diffusion Models / Image & Video Editing  
 **Keywords**: Object Retexturing, Texture-Structure Decoupling, Jigsaw Permutation, Texture Erasure, Video Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/refacade_editing_object_with_given_reference_texture/](https://en.papernotes.org/CVPR2026/image_generation/refacade_editing_object_with_given_reference_texture/)  
 
 ## TL;DR
 Refaçade extends "object retexturing" (repainting a target object using local textures from a reference image while preserving its original geometry) from images to videos. The core consists of two decoupling strategies: training a "texture eraser" to reduce the source object into an untextured video containing only geometry, and using "jigsaw permutation" to break the reference image into texture fragments without global structure. This achieves precise and controllable texture transfer on both images and videos, outperforming several strong baselines in both quantitative and human evaluations.

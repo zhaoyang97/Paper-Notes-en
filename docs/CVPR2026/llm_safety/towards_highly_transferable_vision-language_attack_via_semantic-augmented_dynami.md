@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e749b26bc42299ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/towards_highly_transferable_vision-language_attack_via_semantic-augmented_dynami/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/towards_highly_transferable_vision-language_attack_via_semantic-augmented_dynami/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Highly Transferable Vision-Language Attack via Semantic-Augmented Dynamic Contrastive Interaction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04839](https://arxiv.org/abs/2603.04839)  
 **Code**: [GitHub](https://github.com/LiYuanBoJNU/SADCA)  
 **Area**: Safety  
-**Keywords**: Adversarial Attack, Vision-Language Models, Adversarial Transferability, Contrastive Learning, Semantic Augmentation
+**Keywords**: Adversarial Attack, Vision-Language Models, Adversarial Transferability, Contrastive Learning, Semantic Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/towards_highly_transferable_vision-language_attack_via_semantic-augmented_dynami/](https://en.papernotes.org/CVPR2026/llm_safety/towards_highly_transferable_vision-language_attack_via_semantic-augmented_dynami/)  
 
 ## TL;DR
 

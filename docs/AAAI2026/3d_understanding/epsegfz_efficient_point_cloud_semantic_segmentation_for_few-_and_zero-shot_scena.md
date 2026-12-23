@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cda5c6ddd12c8209
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/epsegfz_efficient_point_cloud_semantic_segmentation_for_few-_and_zero-shot_scena/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/epsegfz_efficient_point_cloud_semantic_segmentation_for_few-_and_zero-shot_scena/) for clean math rendering, diagrams, and cross-venue search.
+
 # EPSegFZ: Efficient Point Cloud Semantic Segmentation for Few- and Zero-Shot Scenarios
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.11700](https://arxiv.org/abs/2511.11700)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Semantic Segmentation, Few-Shot Learning, Zero-Shot Learning, Language Guidance, Attention Mechanism
+**Keywords**: Point Cloud Semantic Segmentation, Few-Shot Learning, Zero-Shot Learning, Language Guidance, Attention Mechanism  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/epsegfz_efficient_point_cloud_semantic_segmentation_for_few-_and_zero-shot_scena/](https://en.papernotes.org/AAAI2026/3d_understanding/epsegfz_efficient_point_cloud_semantic_segmentation_for_few-_and_zero-shot_scena/)  
 
 ## TL;DR
 

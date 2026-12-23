@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 137337e7fc7d02f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoSA: Motion-Coherent Human Video Generation via Structure-Appearance Decoupling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.17404](https://arxiv.org/abs/2508.17404)  
 **Code**: None (to be open-sourced)  
 **Area**: Video Generation  
-**Keywords**: Human Video Generation, Structure-Appearance Decoupling, 3D Motion Generation, DiT, Dense Tracking Loss
+**Keywords**: Human Video Generation, Structure-Appearance Decoupling, 3D Motion Generation, DiT, Dense Tracking Loss  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling/](https://en.papernotes.org/ICLR2026/video_generation/mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling/)  
 
 ## TL;DR
 

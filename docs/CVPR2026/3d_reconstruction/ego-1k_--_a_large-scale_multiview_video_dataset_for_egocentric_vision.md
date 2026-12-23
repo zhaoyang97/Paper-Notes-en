@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1032e80a3b391a88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/ego-1k_--_a_large-scale_multiview_video_dataset_for_egocentric_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/ego-1k_--_a_large-scale_multiview_video_dataset_for_egocentric_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ego-1K: A Large-Scale Multiview Video Dataset for Egocentric Vision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.13741](https://arxiv.org/abs/2603.13741)  
 **Code**: [Dataset](https://huggingface.co/datasets/facebook/ego-1k)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Egocentric vision, multiview dataset, dynamic scene reconstruction, novel view synthesis, hand-object interaction
+**Keywords**: Egocentric vision, multiview dataset, dynamic scene reconstruction, novel view synthesis, hand-object interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/ego-1k_--_a_large-scale_multiview_video_dataset_for_egocentric_vision/](https://en.papernotes.org/CVPR2026/3d_reconstruction/ego-1k_--_a_large-scale_multiview_video_dataset_for_egocentric_vision/)  
 
 ## TL;DR
 

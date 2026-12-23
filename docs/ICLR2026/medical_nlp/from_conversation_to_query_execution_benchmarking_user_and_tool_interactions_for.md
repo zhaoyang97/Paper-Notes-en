@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4aedfe506f11174f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Conversation to Query Execution: Benchmarking User and Tool Interactions for EHR Database Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23415](https://arxiv.org/abs/2509.23415)  
 **Code**: [GitHub](https://github.com/glee4810/EHR-ChatQA)  
 **Area**: Medical NLP  
-**Keywords**: EHR, Database Agent, Interactive QA, Query Ambiguity, Value Mismatch
+**Keywords**: EHR, Database Agent, Interactive QA, Query Ambiguity, Value Mismatch  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/](https://en.papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/)  
 
 ## TL;DR
 Proposes the EHR-ChatQA benchmark to evaluate end-to-end interaction workflows of database agents in EHR scenarios (clarifying vague queries → resolving term mismatches → generating SQL → returning answers). Findings reveal that while the strongest model (o4-mini) achieves over 90% Pass@5, its Pass∧5 (all successful) drops significantly (gap up to 60%), exposing robustness defects in safety-critical domains.

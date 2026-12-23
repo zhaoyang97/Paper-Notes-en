@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03fb39cb0e1a6e65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/llms_can_achieve_high-quality_simultaneous_machine_translation_as_efficiently_as/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/llms_can_achieve_high-quality_simultaneous_machine_translation_as_efficiently_as/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Can Achieve High-quality Simultaneous Machine Translation as Efficiently as Offline
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2504.09570](https://arxiv.org/abs/2504.09570)  
 **Code**: None  
 **Area**: Text Generation / Machine Translation  
-**Keywords**: Simultaneous Machine Translation, Large Language Models, Streaming Translation, Interleaved Sequences, Latency Control
+**Keywords**: Simultaneous Machine Translation, Large Language Models, Streaming Translation, Interleaved Sequences, Latency Control  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/llms_can_achieve_high-quality_simultaneous_machine_translation_as_efficiently_as/](https://en.papernotes.org/ACL2025/multilingual_mt/llms_can_achieve_high-quality_simultaneous_machine_translation_as_efficiently_as/)  
 
 ## TL;DR
 

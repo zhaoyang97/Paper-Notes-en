@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e38f3c52bd8504d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/fast_and_stable_riemannian_metrics_on_spd_manifolds_via_cholesky_product_geometr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/fast_and_stable_riemannian_metrics_on_spd_manifolds_via_cholesky_product_geometr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast and Stable Riemannian Metrics on SPD Manifolds via Cholesky Product Geometry
 
 **Conference**: ICLR 2026  
 **arXiv**: [2407.02607](https://arxiv.org/abs/2407.02607)  
 **Code**: [github.com/GitZH-Chen/PCM_BWCM](https://github.com/GitZH-Chen/PCM_BWCM)  
 **Area**: Others  
-**Keywords**: SPD manifolds, Riemannian metrics, Cholesky decomposition, product geometry, SPD neural networks
+**Keywords**: SPD manifolds, Riemannian metrics, Cholesky decomposition, product geometry, SPD neural networks  
+**Web**: [https://en.papernotes.org/ICLR2026/others/fast_and_stable_riemannian_metrics_on_spd_manifolds_via_cholesky_product_geometr/](https://en.papernotes.org/ICLR2026/others/fast_and_stable_riemannian_metrics_on_spd_manifolds_via_cholesky_product_geometr/)  
 
 ## TL;DR
 

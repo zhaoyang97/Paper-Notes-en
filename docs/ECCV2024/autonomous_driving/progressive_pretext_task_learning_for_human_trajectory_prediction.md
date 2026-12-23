@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c6d995ebb1bf542
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Pretext Task Learning for Human Trajectory Prediction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11588](https://arxiv.org/abs/2407.11588)  
 **Code**: Yes ([https://github.com/iSEE-Laboratory/PPT](https://github.com/iSEE-Laboratory/PPT))  
 **Area**: Autonomous Driving  
-**Keywords**: Pedestrian Trajectory Prediction, Progressive Learning, Pretext Task, Transformer, Knowledge Distillation
+**Keywords**: Pedestrian Trajectory Prediction, Progressive Learning, Pretext Task, Transformer, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/](https://en.papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/)  
 
 ## TL;DR
 

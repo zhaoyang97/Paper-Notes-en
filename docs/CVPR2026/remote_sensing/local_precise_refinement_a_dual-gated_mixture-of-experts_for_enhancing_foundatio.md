@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4149288770f223f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.html)  
 **Code**: Project Page https://nudt-sawlab.github.io/SpectralMoE/ (Code to be released)  
 **Area**: Remote Sensing / Domain Generalization Semantic Segmentation / Foundation Model Fine-tuning  
-**Keywords**: Spectral Remote Sensing, Domain Generalization Segmentation, Mixture-of-Experts, Depth Prior, Foundation Model Fine-tuning
+**Keywords**: Spectral Remote Sensing, Domain Generalization Segmentation, Mixture-of-Experts, Depth Prior, Foundation Model Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/](https://en.papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/)  
 
 ## TL;DR
 SpectralMoE feeds per-layer features of frozen foundation models (DINOv3/DOFA) into a **dual-gated MoE** for per-pixel fine-grained modulation, while injecting structural depth priors estimated from RGB bands via cross-attention to achieve SOTA across seven remote sensing domain generalization benchmarks.

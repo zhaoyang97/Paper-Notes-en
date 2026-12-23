@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91f6aaedc831af1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmoPrefer: Can Large Language Models Understand Human Emotion Preferences?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EhA4znYsuG](https://openreview.net/forum?id=EhA4znYsuG)  
 **Code**: [zeroQiaoba/AffectGPT/EmoPrefer](https://github.com/zeroQiaoba/AffectGPT/tree/master/EmoPrefer)  
 **Area**: Affective Computing / Human Emotion Understanding  
-**Keywords**: Descriptive Multimodal Emotion Recognition, Emotion Preference Learning, MLLM-as-a-Judge, Preference Dataset, Benchmarking
+**Keywords**: Descriptive Multimodal Emotion Recognition, Emotion Preference Learning, MLLM-as-a-Judge, Preference Dataset, Benchmarking  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/](https://en.papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/)  
 
 ## TL;DR
 To address high evaluation costs in Descriptive Multimodal Emotion Recognition (DMER), EmoPrefer is proposed as the first emotion preference dataset and benchmark. It systematically explores whether MLLMs can replace human annotators for emotion preference judgment. The best approach (Qwen2.5-Omni) achieves a 67.21% two-class WAF, leaving room for further improvement.

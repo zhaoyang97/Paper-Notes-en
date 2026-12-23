@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ab8e3a0086af3dfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/learning_network_dismantling_without_handcrafted_inputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/learning_network_dismantling_without_handcrafted_inputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Network Dismantling Without Handcrafted Inputs
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.00706](https://arxiv.org/abs/2508.00706)  
 **Code**: [GitHub](https://github.com/HaozheTian/MIND-ND)  
 **Area**: Other
-**Keywords**: Network dismantling, graph neural networks, attention mechanism, reinforcement learning, vital node identification
+**Keywords**: Network dismantling, graph neural networks, attention mechanism, reinforcement learning, vital node identification  
+**Web**: [https://en.papernotes.org/AAAI2026/others/learning_network_dismantling_without_handcrafted_inputs/](https://en.papernotes.org/AAAI2026/others/learning_network_dismantling_without_handcrafted_inputs/)  
 
 ## TL;DR
 

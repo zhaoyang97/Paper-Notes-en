@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bdfc3d08871003f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/conditional_information_bottleneck_for_multimodal_fusion_overcoming_shortcut_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/conditional_information_bottleneck_for_multimodal_fusion_overcoming_shortcut_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Information Bottleneck for Multimodal Fusion: Overcoming Shortcut Learning in Sarcasm Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.10644](https://arxiv.org/abs/2508.10644)  
 **Code**: [GitHub](https://github.com/sljgkjhwe/MCIB.git)  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal Fusion, Information Bottleneck, Sarcasm Detection, Shortcut Learning, Mutual Information
+**Keywords**: Multimodal Fusion, Information Bottleneck, Sarcasm Detection, Shortcut Learning, Mutual Information  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/conditional_information_bottleneck_for_multimodal_fusion_overcoming_shortcut_lea/](https://en.papernotes.org/AAAI2026/multimodal_vlm/conditional_information_bottleneck_for_multimodal_fusion_overcoming_shortcut_lea/)  
 
 ## TL;DR
 This paper identifies three types of shortcut learning in multimodal sarcasm detection (character label bias, canned laughter label leakage, and sentiment inconsistency shortcuts), reconstructs a shortcut-free benchmark MUStARD++R, and proposes MCIB, a multimodal fusion framework based on the Conditional Information Bottleneck. MCIB achieves effective fusion by compressing redundancy in the primary modality while preserving complementary information from auxiliary modalities.

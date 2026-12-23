@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4ed58d64ef560fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/meek_models_shall_inherit_the_earth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/meek_models_shall_inherit_the_earth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meek Models Shall Inherit the Earth
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: a4ed58d64ef560fa
 **Code**: None  
 **Area**: LLM Evaluation  
 **Keywords**: scaling laws, diminishing returns, compute scaling, AI democratization, AI governance  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/meek_models_shall_inherit_the_earth/](https://en.papernotes.org/ICML2025/llm_pretraining/meek_models_shall_inherit_the_earth/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f57be69ef8c787d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdvFM: Lookahead Flow-Matching Velocity-Field Attacks for Imperceptible and Transferable Adversarial Examples
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f57be69ef8c787d
 **Code**: Not available  
 **Area**: Safety  
 **Keywords**: Adversarial examples, flow matching, velocity-field attack, black-box transferability, purification defense  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/](https://en.papernotes.org/CVPR2026/llm_safety/advfm_lookahead_flow-matching_velocity-field_attacks_for_imperceptible_and_trans/)  
 
 ## TL;DR
 Unrestricted adversarial attacks are implemented within the continuous-time velocity field of flow matching. Instead of perturbing pixels directly or using diffusion-based "denoising-then-re-noising," PGD perturbations on reconstructed images are translated into velocity field perturbations propagated deterministically along probability flow ODEs. A "lookahead two-point objective" corrects temporal mismatch, achieving simultaneously stronger black-box transferability and higher success rates against purification and adversarial training on ImageNet.

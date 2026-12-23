@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38b144d0db195773
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/twinflow_realizing_one-step_generation_on_large_models_with_self-adversarial_flo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/twinflow_realizing_one-step_generation_on_large_models_with_self-adversarial_flo/) for clean math rendering, diagrams, and cross-venue search.
+
 # TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.05150](https://arxiv.org/abs/2512.05150)  
 **Code**: [https://github.com/inclusionAI/TwinFlow](https://github.com/inclusionAI/TwinFlow)  
 **Area**: Diffusion Models / One-step Generation / Large Model Acceleration  
-**Keywords**: one-step generation, self-adversarial, flow matching, 20B scaling, no auxiliary models
+**Keywords**: one-step generation, self-adversarial, flow matching, 20B scaling, no auxiliary models  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/twinflow_realizing_one-step_generation_on_large_models_with_self-adversarial_flo/](https://en.papernotes.org/ICLR2026/image_generation/twinflow_realizing_one-step_generation_on_large_models_with_self-adversarial_flo/)  
 
 ## TL;DR
 

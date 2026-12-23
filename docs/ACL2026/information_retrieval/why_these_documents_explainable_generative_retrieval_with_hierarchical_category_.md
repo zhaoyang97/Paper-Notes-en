@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7f001dadce3ecfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why These Documents? Explainable Generative Retrieval with Hierarchical Category Paths
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2411.05572](https://arxiv.org/abs/2411.05572)  
 **Code**: [GitHub](https://augustinlib.github.io/HyPE/)  
 **Area**: Information Retrieval  
-**Keywords**: Generative Retrieval, Explainable Retrieval, Hierarchical Category Paths, Document Identifiers, Path-aware Ranking
+**Keywords**: Generative Retrieval, Explainable Retrieval, Hierarchical Category Paths, Document Identifiers, Path-aware Ranking  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/](https://en.papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/)  
 
 ## TL;DR
 The HyPE framework is proposed to provide query-relevant explainable paths by first generating hierarchical category paths (e.g., "Government >> Government by cities") before decoding document identifiers in generative retrieval, while simultaneously improving retrieval accuracy.

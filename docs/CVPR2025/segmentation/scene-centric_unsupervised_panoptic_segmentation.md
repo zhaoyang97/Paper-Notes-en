@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 629d6a7953083aea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/scene-centric_unsupervised_panoptic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/scene-centric_unsupervised_panoptic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scene-Centric Unsupervised Panoptic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01955](https://arxiv.org/abs/2504.01955)  
 **Code**: [https://visinf.github.io/cups](https://visinf.github.io/cups)  
 **Area**: Segmentation  
-**Keywords**: Unsupervised Panoptic Segmentation, Scene-Centric, Pseudo-Labels, Motion Segmentation, Depth Guidance
+**Keywords**: Unsupervised Panoptic Segmentation, Scene-Centric, Pseudo-Labels, Motion Segmentation, Depth Guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/scene-centric_unsupervised_panoptic_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/scene-centric_unsupervised_panoptic_segmentation/)  
 
 ## TL;DR
 

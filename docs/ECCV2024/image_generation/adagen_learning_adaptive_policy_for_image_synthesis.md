@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c9128344647776d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaGen: Learning Adaptive Policy for Image Synthesis
 
 **Conference**: ECCV 2024 (Extended version of AdaNAT)  
@@ -22,6 +25,7 @@ content_hash: c9128344647776d4
 **Code**: [https://github.com/LeapLabTHU/AdaGen](https://github.com/LeapLabTHU/AdaGen)  
 **Area**: Image Generation / Generative Model Optimization  
 **Keywords**: Reinforcement Learning, Adaptive Scheduling Policy, Adversarial Reward, Multi-paradigm Generative Models, Inference Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/](https://en.papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3e57e65768046bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/the_multilingual_curse_at_the_retrieval_layer_evidence_from_amharic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/the_multilingual_curse_at_the_retrieval_layer_evidence_from_amharic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Resource Language Dilemma in Multilingual Retrieval: Evidence from Amharic
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.24556](https://arxiv.org/abs/2605.24556)  
 **Code**: https://github.com/rasyosef/amharic-neural-ir  
 **Area**: Information Retrieval / Multilingual NLP  
-**Keywords**: Multilingual Retrieval, Low-Resource Language, Amharic, Zero-shot Transfer, Neural IR
+**Keywords**: Multilingual Retrieval, Low-Resource Language, Amharic, Zero-shot Transfer, Neural IR  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/the_multilingual_curse_at_the_retrieval_layer_evidence_from_amharic/](https://en.papernotes.org/ACL2026/information_retrieval/the_multilingual_curse_at_the_retrieval_layer_evidence_from_amharic/)  
 
 ## TL;DR
 

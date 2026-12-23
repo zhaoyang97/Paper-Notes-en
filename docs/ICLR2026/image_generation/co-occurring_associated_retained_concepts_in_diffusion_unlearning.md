@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10c72d6a78f2aca8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-occurring Associated REtained concepts in Diffusion Unlearning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ryc7jKP6H9](https://openreview.net/forum?id=Ryc7jKP6H9)  
 **Code**: https://github.com/damilab/CARE  
 **Area**: Diffusion Models / Concept Unlearning / AI Safety  
-**Keywords**: Diffusion Unlearning, Concept Erasure, Co-occurring Concept Retention, CARE score, Disentanglement
+**Keywords**: Diffusion Unlearning, Concept Erasure, Co-occurring Concept Retention, CARE score, Disentanglement  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/](https://en.papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/)  
 
 ## TL;DR
 When diffusion models erase harmful concepts (e.g., nudity), they often inadvertently suppress benign concepts that co-occur with them (e.g., "person"). This paper defines such concepts as CARE (Co-occurring Associated REtained concepts) and proposes the CARE score for quantification. The proposed ReCARE framework automatically constructs a benign co-occurring vocabulary (CARE-set) from target images to simultaneously guide retention and erasure, achieving the best overall performance in robustness, utility, and CARE retention across nudity, Van Gogh style, and Tench tasks.

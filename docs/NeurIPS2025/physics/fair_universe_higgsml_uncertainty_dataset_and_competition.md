@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e4fd27b29c68d05c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/fair_universe_higgsml_uncertainty_dataset_and_competition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/fair_universe_higgsml_uncertainty_dataset_and_competition/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAIR Universe HiggsML Uncertainty Dataset and Competition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.02867](https://arxiv.org/abs/2410.02867)  
 **Code**: [FAIR-Universe/HEP-Challenge](https://github.com/FAIR-Universe/HEP-Challenge) (competition platform + baseline code)  
 **Area**: Physics / High-Energy Physics ML / Uncertainty Quantification
-**Keywords**: Higgs boson, systematic uncertainties, confidence intervals, competition dataset, bias parameterization, nuisance parameters, profile likelihood
+**Keywords**: Higgs boson, systematic uncertainties, confidence intervals, competition dataset, bias parameterization, nuisance parameters, profile likelihood  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/fair_universe_higgsml_uncertainty_dataset_and_competition/](https://en.papernotes.org/NeurIPS2025/physics/fair_universe_higgsml_uncertainty_dataset_and_competition/)  
 
 ## TL;DR
 

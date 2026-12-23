@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 940c0d1224826019
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashMotion: Few-Step Controllable Video Generation with Trajectory Guidance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12146](https://arxiv.org/abs/2603.12146)  
 **Code**: None  
 **Area**: Video Understanding / Video Generation  
-**Keywords**: Trajectory-controllable Video Generation, Knowledge Distillation, Few-step Inference, Adversarial Training, Video Diffusion Models
+**Keywords**: Trajectory-controllable Video Generation, Knowledge Distillation, Few-step Inference, Adversarial Training, Video Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/](https://en.papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/)  
 
 ## TL;DR
 FlashMotion proposes a three-stage training framework to distill trajectory-controllable video generation from multi-step denoising to few-step inference (4-8 steps). By first training a trajectory adapter, then distilling the generator, and finally fine-tuning the adapter with a hybrid diffusion and adversarial objective, this strategy significantly accelerates inference while preserving video quality and trajectory accuracy.

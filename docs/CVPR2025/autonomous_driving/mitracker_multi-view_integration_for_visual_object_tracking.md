@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de3a6c3630cc9059
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/mitracker_multi-view_integration_for_visual_object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/mitracker_multi-view_integration_for_visual_object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # MITracker: Multi-View Integration for Visual Object Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20111](https://arxiv.org/abs/2502.20111)  
 **Code**: [https://mii-laboratory.github.io/MITracker](https://mii-laboratory.github.io/MITracker)  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-View Object Tracking, 3D Feature Volumes, Bird's-Eye View, Spatially-Augmented Attention, Multi-view Dataset
+**Keywords**: Multi-View Object Tracking, 3D Feature Volumes, Bird's-Eye View, Spatially-Augmented Attention, Multi-view Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/mitracker_multi-view_integration_for_visual_object_tracking/](https://en.papernotes.org/CVPR2025/autonomous_driving/mitracker_multi-view_integration_for_visual_object_tracking/)  
 
 ## TL;DR
 

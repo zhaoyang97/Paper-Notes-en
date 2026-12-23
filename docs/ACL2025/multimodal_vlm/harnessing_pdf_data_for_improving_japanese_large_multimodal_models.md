@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a6e20d57a8f8c6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/harnessing_pdf_data_for_improving_japanese_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/harnessing_pdf_data_for_improving_japanese_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing PDF Data for Improving Japanese Large Multimodal Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14778](https://arxiv.org/abs/2502.14778)  
 **Code**: [https://github.com/ku21fan/PDF-JLMM](https://github.com/ku21fan/PDF-JLMM)  
 **Area**: Multimodal / VLM  
-**Keywords**: Japanese LLM, PDF data, multimodal training, data pipeline, continual fine-tuning
+**Keywords**: Japanese LLM, PDF data, multimodal training, data pipeline, continual fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/harnessing_pdf_data_for_improving_japanese_large_multimodal_models/](https://en.papernotes.org/ACL2025/multimodal_vlm/harnessing_pdf_data_for_improving_japanese_large_multimodal_models/)  
 
 ## TL;DR
 

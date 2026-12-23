@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 03b6db2ffc50cf28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # xRFM: Accurate, scalable, and interpretable feature learning models for tabular data
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wHuVdpnUFp](https://openreview.net/forum?id=wHuVdpnUFp)  
 **Code**: https://github.com/dmbeaglehole/xRFM  
 **Area**: Interpretable Tabular Feature Learning  
-**Keywords**: Tabular data, feature learning, kernel methods, AGOP, interpretability
+**Keywords**: Tabular data, feature learning, kernel methods, AGOP, interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/](https://en.papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/)  
 
 ## TL;DR
 xRFM embeds the AGOP-based Recursive Feature Machine into a supervised binary partition tree. This enables the model to learn local relevant features across different data subgroups while reducing training complexity to approximately $O(n\log n)$ and inference complexity to $O(\log n)$, achieving high competitiveness on TALENT regression, TabArena-Lite, and large-scale meta-test tabular benchmarks.

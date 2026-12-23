@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82d6290f03a39694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Framework for Establishing the Universal Approximation of Transformer-Type Architectures
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.23551](https://arxiv.org/abs/2506.23551)  
 **Code**: None  
 **Area**: Transformer Theory / Approximation Theory
-**Keywords**: Universal Approximation Property, Token Distinguishability, Attention Mechanism, Permutation Equivariance, Control Theory
+**Keywords**: Universal Approximation Property, Token Distinguishability, Attention Mechanism, Permutation Equivariance, Control Theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/)  
 
 ## TL;DR
 A unified theoretical framework is established for proving the universal approximation property (UAP) of diverse Transformer architectures. The framework rests on two core conditions — nonlinear affine invariance of the feed-forward layer and token distinguishability of the attention layer — and leverages an analyticity assumption to reduce the latter to verification on only two-sample cases. The framework successfully covers a wide range of practical architectures, including softmax, RBF kernel, Performer, BigBird, Linformer, and others.

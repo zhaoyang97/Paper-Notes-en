@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9b3c8f528446332c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/reag_reasoning-augmented_generation_for_knowledge-based_visual_question_answerin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/reag_reasoning-augmented_generation_for_knowledge-based_visual_question_answerin/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReAG: Reasoning-Augmented Generation for Knowledge-based Visual Question Answering
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22715](https://arxiv.org/abs/2511.22715)  
 **Code**: [aimagelab.github.io/ReAG](https://aimagelab.github.io/ReAG)  
 **Area**: Reinforcement Learning  
-**Keywords**: KB-VQA, RAG, Reinforcement Learning, Reasoning Augmentation, Multimodal Retrieval
+**Keywords**: KB-VQA, RAG, Reinforcement Learning, Reasoning Augmentation, Multimodal Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/reag_reasoning-augmented_generation_for_knowledge-based_visual_question_answerin/](https://en.papernotes.org/CVPR2026/reinforcement_learning/reag_reasoning-augmented_generation_for_knowledge-based_visual_question_answerin/)  
 
 ## TL;DR
 

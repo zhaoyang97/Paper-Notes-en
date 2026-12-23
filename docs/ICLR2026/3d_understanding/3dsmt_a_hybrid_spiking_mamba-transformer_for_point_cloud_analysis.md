@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8b9c018543452c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DSMT: A Hybrid Spiking Mamba-Transformer for Point Cloud Analysis
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KkoS6y0pHP](https://openreview.net/forum?id=KkoS6y0pHP)  
 **Code**: TBD (Original text claims open source)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point cloud analysis, Spiking Neural Networks, Mamba, Local Offset Attention, Energy efficiency
+**Keywords**: Point cloud analysis, Spiking Neural Networks, Mamba, Local Offset Attention, Energy efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/](https://en.papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/)  
 
 ## TL;DR
 3DSMT integrates the event-driven low-power characteristics of Spiking Neural Networks (SNNs) with the local modeling of Transformers and the linear-complexity global modeling of Mamba into a hybrid architecture. By utilizing "Spiking Local Offset Attention + Spiking Mamba Blocks," it achieves SOTA results among SNN methods in classification, few-shot, and segmentation tasks, with energy consumption being dozens of times lower than ANN counterparts, while even outperforming several ANN models.

@@ -12,12 +12,16 @@ tags:
   - "strategy reflection"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expanding LLM Agent Boundaries with Strategy-Guided Exploration
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.02045](https://arxiv.org/abs/2603.02045)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, reinforcement learning, strategy-guided exploration, mixed-temperature sampling, strategy reflection
+**Keywords**: LLM Agent, reinforcement learning, strategy-guided exploration, mixed-temperature sampling, strategy reflection  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/](https://en.papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy_guided_exploration/)  
 
 ## TL;DR
 Addressing the severe exploration bottleneck of LLM agents under sparse outcome rewards and complex action spaces, this paper proposes Strategy-Guided Exploration (SGE), which samples high-level natural language strategies prior to actions, combines mixed-temperature sampling with positive/negative strategy reflection, and significantly expands agent capabilities beyond the base model's reach.

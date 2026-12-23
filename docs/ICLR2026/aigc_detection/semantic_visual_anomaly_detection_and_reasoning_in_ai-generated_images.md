@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d99968a7b2efd4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Visual Anomaly Detection and Reasoning in AI-Generated Images
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0iN4UKZwgn](https://openreview.net/forum?id=0iN4UKZwgn)  
 **Code**: https://github.com/chuangchuangtan/Semantic-Visual-Anomaly-Detection-and-Reasoning  
 **Area**: AIGC Detection / Multimodal VLM / Explainable Deepfake  
-**Keywords**: Semantic Anomaly Detection, AIGC Forensics, Multi-agent Annotation, Structured Reasoning, Explainable Deepfake
+**Keywords**: Semantic Anomaly Detection, AIGC Forensics, Multi-agent Annotation, Structured Reasoning, Explainable Deepfake  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/](https://en.papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/)  
 
 ## TL;DR
 Focusing on "looks real but defies logic" semantic anomalies in AI-generated images (violating physics, common sense, or anatomy), this paper formalizes the task of "detection + explanation + scoring." By utilizing the multi-agent pipeline AnomAgent and lightweight human verification, the authors curate the AnomReason benchmark with 21.5K images and hundreds of thousands of structured quadruplet annotations. They propose semantic matching metrics SemAP/SemF1; the fine-tuned AnomReasonor-7B outperforms all open-source VLMs in semantic detection, approaching the performance of GPT-4o.

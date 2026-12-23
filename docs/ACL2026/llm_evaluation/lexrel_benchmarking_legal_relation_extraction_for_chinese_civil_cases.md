@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f538fea67af72845
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/lexrel_benchmarking_legal_relation_extraction_for_chinese_civil_cases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/lexrel_benchmarking_legal_relation_extraction_for_chinese_civil_cases/) for clean math rendering, diagrams, and cross-venue search.
+
 # LexRel: Benchmarking Legal Relation Extraction for Chinese Civil Cases
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.12643](https://arxiv.org/abs/2512.12643)  
 **Code**: [GitHub](https://github.com/thunlp/LexRel)  
 **Area**: LLM Evaluation  
-**Keywords**: Legal relation extraction, Chinese civil cases, legal knowledge graph, benchmark, relation taxonomy
+**Keywords**: Legal relation extraction, Chinese civil cases, legal knowledge graph, benchmark, relation taxonomy  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/lexrel_benchmarking_legal_relation_extraction_for_chinese_civil_cases/](https://en.papernotes.org/ACL2026/llm_evaluation/lexrel_benchmarking_legal_relation_extraction_for_chinese_civil_cases/)  
 
 ## TL;DR
 

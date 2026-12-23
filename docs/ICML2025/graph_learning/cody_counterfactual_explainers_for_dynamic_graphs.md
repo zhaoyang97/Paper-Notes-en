@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd7ec65e3e452c7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/cody_counterfactual_explainers_for_dynamic_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/cody_counterfactual_explainers_for_dynamic_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoDy: Counterfactual Explainers for Dynamic Graphs
 
 **Conference**: ICML 2025  
 **arXiv**: [2403.16846](https://arxiv.org/abs/2403.16846)  
 **Code**: [https://github.com/daniel-gomm/CoDy](https://github.com/daniel-gomm/CoDy)  
 **Area**: Graph Learning  
-**Keywords**: Counterfactual Explanation, Dynamic Graphs, Temporal Graph Neural Networks, Monte Carlo Tree Search, Explainability
+**Keywords**: Counterfactual Explanation, Dynamic Graphs, Temporal Graph Neural Networks, Monte Carlo Tree Search, Explainability  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/cody_counterfactual_explainers_for_dynamic_graphs/](https://en.papernotes.org/ICML2025/graph_learning/cody_counterfactual_explainers_for_dynamic_graphs/)  
 
 ## TL;DR
 Proposes CoDy—the first counterfactual explanation method for Temporal Graph Neural Networks (TGNNs), which efficiently explores the space of possible explanatory subgraphs by combining Monte Carlo Tree Search (MCTS) with spatio-temporal heuristic policies, achieving a 16% improvement in AUFSC+ across multiple datasets.

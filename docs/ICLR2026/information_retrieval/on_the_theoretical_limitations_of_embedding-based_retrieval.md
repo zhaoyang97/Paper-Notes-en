@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffe09946ea02f6b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/on_the_theoretical_limitations_of_embedding-based_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/on_the_theoretical_limitations_of_embedding-based_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Theoretical Limitations of Embedding-Based Retrieval
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=k9CzIvzfaA](https://openreview.net/forum?id=k9CzIvzfaA)  
 **Code**: https://github.com/google-deepmind/limit  
 **Area**: Information Retrieval / Dense Retrieval / Representation Learning Theory  
-**Keywords**: Single-vector embedding, representation capacity lower bound, sphere packing, top-k retrieval, LIMIT dataset
+**Keywords**: Single-vector embedding, representation capacity lower bound, sphere packing, top-k retrieval, LIMIT dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/on_the_theoretical_limitations_of_embedding-based_retrieval/](https://en.papernotes.org/ICLR2026/information_retrieval/on_the_theoretical_limitations_of_embedding-based_retrieval/)  
 
 ## TL;DR
 This paper derives a lower bound theorem for the "dimension required for single-vector embeddings to represent all top-k document combinations" using sphere packing arguments from high-dimensional geometry. It empirically demonstrates through free embedding optimization and a minimalist real-world dataset, LIMIT, that as long as the number of relevant combinations to be represented is sufficient—even for queries as simple as "who likes apples"—dense retrieval models with fixed dimensions are **destined** to fail. This is a fundamental bottleneck of the single-vector paradigm rather than an issue of data or scale.

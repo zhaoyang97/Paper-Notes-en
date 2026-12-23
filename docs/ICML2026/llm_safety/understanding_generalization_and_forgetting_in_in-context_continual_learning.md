@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e16fe79fa1b30d6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Generalization and Forgetting in In-Context Continual Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28705](https://arxiv.org/abs/2605.28705)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: In-context learning, continual learning, forgetting, task interference, Transformer theory
+**Keywords**: In-context learning, continual learning, forgetting, task interference, Transformer theory  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/](https://en.papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/)  
 
 ## TL;DR
 Establishes the first theoretical framework for In-Context Continual Learning (ICCL)—revealing that attention mechanisms inevitably produce systematic bias and task interference when processing multi-task sequences, leading to task-order-dependent degradation in generalization and memory.

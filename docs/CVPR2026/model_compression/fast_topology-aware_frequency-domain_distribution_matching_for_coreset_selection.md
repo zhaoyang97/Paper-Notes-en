@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fe862102af884d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAST: Topology-Aware Frequency-Domain Distribution Matching for Coreset Selection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_FAST_Topology-Aware_Frequency-Domain_Distribution_Matching_for_Coreset_Selection_CVPR_2026_paper.html)  
 **Code**: https://github.com/CAGResearch/FAST-Coreset-Selection  
 **Area**: Model Compression / Dataset Compression  
-**Keywords**: coreset selection, characteristic function distance, spectral graph theory, frequency-domain distribution matching, curriculum sampling
+**Keywords**: coreset selection, characteristic function distance, spectral graph theory, frequency-domain distribution matching, curriculum sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/](https://en.papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/)  
 
 ## TL;DR
 FAST reformulates "selecting a small core subset from a large dataset" as a **continuous distribution matching optimization problem under spectral graph constraints**. It uses **Characteristic Function Distance (CFD)** to match all moment information of the original dataset order-by-order in the frequency domain. Topological constraints are then applied to pull continuous solutions back to real discrete samples. Without relying on any proxy DNN, it achieves an average accuracy 9.12% higher than the Prev. SOTA, with a 96.57% reduction in energy consumption and 2.2× speedup on CPU.

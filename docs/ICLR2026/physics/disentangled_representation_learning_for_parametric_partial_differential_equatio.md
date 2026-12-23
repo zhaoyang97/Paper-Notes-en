@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c20abdfd3bf9b3da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangled Representation Learning for Parametric Partial Differential Equations
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xaTJAxZTvV](https://openreview.net/forum?id=xaTJAxZTvV)  
 **Code**: https://github.com/ningliu-iga/DisentangO  
 **Area**: Scientific Machine Learning / Neural Operator / Partial Differential Equations  
-**Keywords**: Neural Operator, Disentangled Representation, Hypernetwork, Variational Autoencoder, Inverse Problem
+**Keywords**: Neural Operator, Disentangled Representation, Hypernetwork, Variational Autoencoder, Inverse Problem  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/](https://en.papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/)  
 
 ## TL;DR
 DisentangO proposes a "Variational Hyper-Neural Operator" architecture that treats the parameters of neural operators for multiple physical systems as signals. It uses a VAE to disentangle identifiable latent physical factors from these black-box parameters. This allows the model to **simultaneously** perform forward PDE solving (predicting solution fields) and inverse physical discovery (recovering hidden parameters of the driving system), while providing theoretical guarantees for component-wise identifiability.

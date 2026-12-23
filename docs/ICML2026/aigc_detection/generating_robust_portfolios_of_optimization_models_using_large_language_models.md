@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9ba122c64eb779f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/generating_robust_portfolios_of_optimization_models_using_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/generating_robust_portfolios_of_optimization_models_using_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Robust Portfolios of Optimization Models using Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.27013](https://arxiv.org/abs/2605.27013)  
 **Code**: None  
 **Area**: Optimization Modeling / LLM-as-Generator / LLM-as-Judge  
-**Keywords**: Optimization Modeling, Portfolio of Candidates, LLM Evaluation, Human-in-the-loop, Coverage Guarantees
+**Keywords**: Optimization Modeling, Portfolio of Candidates, LLM Evaluation, Human-in-the-loop, Coverage Guarantees  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/generating_robust_portfolios_of_optimization_models_using_large_language_models/](https://en.papernotes.org/ICML2026/aigc_detection/generating_robust_portfolios_of_optimization_models_using_large_language_models/)  
 
 ## TL;DR
 This paper proposes a lightweight, training-free algorithm that utilizes a single LLM to act simultaneously as a "stochastic generator" and a "scoring evaluator." By packaging candidate optimization models into a portfolio until the cumulative generation probability reaches $1-\alpha$, it theoretically proves that as long as **either** the generator or the evaluator aligns with human preferences, the portfolio will contain high-quality models. Experiments on NL4LP using GPT verify that the portfolio consistently outperforms random sampling even in the worst-case scenarios.

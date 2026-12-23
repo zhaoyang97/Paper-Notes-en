@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 1566017845312c50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Creative Intent and Visual Quality: Creator-Driven Recurrent Video Generation with Agentic Feedback Loops
 
 **Conference**: ICML 2026 (Workshop on Human-AI Co-Creativity)  
@@ -21,6 +24,7 @@ content_hash: 1566017845312c50
 **Code**: To be confirmed  
 **Area**: Video Generation  
 **Keywords**: Human-AI Collaboration, Video Generation, Multi-Agent Feedback, Anthropomorphic Simulation, Iterative Refinement  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/](https://en.papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/)  
 
 ## TL;DR
 CHIEF places the creator at the center of the video generation iterative loop. It utilizes "anthropomorphic multi-modal LLM audience agents" to automatically generate subjective film reviews for generated videos, which are then structured into actionable prompt modifications by a translator. This allows even middle school students without filming experience to scale from 1-minute clips to 10-minute short films with complete narratives.

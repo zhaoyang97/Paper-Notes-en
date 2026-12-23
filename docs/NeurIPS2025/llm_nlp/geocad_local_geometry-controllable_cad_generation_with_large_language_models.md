@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fb91c77bff4b9af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/geocad_local_geometry-controllable_cad_generation_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/geocad_local_geometry-controllable_cad_generation_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoCAD: Local Geometry-Controllable CAD Generation with Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10337](https://arxiv.org/abs/2506.10337)  
 **Code**: [https://github.com/Zhanwei-Z/GeoCAD](https://github.com/Zhanwei-Z/GeoCAD)  
 **Area**: LLM/NLP
-**Keywords**: CAD generation, local geometry control, large language models, text-to-CAD, complementary captioning
+**Keywords**: CAD generation, local geometry control, large language models, text-to-CAD, complementary captioning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/geocad_local_geometry-controllable_cad_generation_with_large_language_models/](https://en.papernotes.org/NeurIPS2025/llm_nlp/geocad_local_geometry-controllable_cad_generation_with_large_language_models/)  
 
 ## TL;DR
 GeoCAD is proposed as the first method for locally geometry-controllable CAD generation. It introduces a complementary captioning strategy to generate geometric instructions for local parts and fine-tunes an LLM to enable precise modification of local CAD components according to user-defined text instructions.

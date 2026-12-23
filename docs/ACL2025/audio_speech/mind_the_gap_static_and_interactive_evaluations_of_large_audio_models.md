@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c39c031bcb642c7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/mind_the_gap_static_and_interactive_evaluations_of_large_audio_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/mind_the_gap_static_and_interactive_evaluations_of_large_audio_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap! Static and Interactive Evaluations of Large Audio Models
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: c39c031bcb642c7e
 **Code**: [TalkArena.org](https://talkarena.org/)  
 **Area**: Audio & Speech  
 **Keywords**: Large Audio Models, Interactive Evaluation, User Preferences, Speech Benchmarks, LAM  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/mind_the_gap_static_and_interactive_evaluations_of_large_audio_models/](https://en.papernotes.org/ACL2025/audio_speech/mind_the_gap_static_and_interactive_evaluations_of_large_audio_models/)  
 
 ## TL;DR
 

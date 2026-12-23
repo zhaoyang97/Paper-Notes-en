@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56401ee021b04913
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SV-GS: Sparse View 4D Reconstruction with Skeleton-Driven Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chao_SV-GS_Sparse_View_4D_Reconstruction_with_Skeleton-Driven_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Reconstruction, Gaussian Splatting, Skeleton-Driven Deformation, Sparse View, Linear Blend Skinning
+**Keywords**: 4D Reconstruction, Gaussian Splatting, Skeleton-Driven Deformation, Sparse View, Linear Blend Skinning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/)  
 
 ## TL;DR
 SV-GS reconstructs continuous 4D motion of articulated objects under extreme sparse settings—with only one arbitrary view per timestamp (approx. 20× fewer than typical dense video)—driven by "input skeleton + first-frame static reconstruction." By restricting time-variance exclusively to joint poses for smooth interpolation, it achieves PSNR gains of up to 34% over SOTA on synthetic data.

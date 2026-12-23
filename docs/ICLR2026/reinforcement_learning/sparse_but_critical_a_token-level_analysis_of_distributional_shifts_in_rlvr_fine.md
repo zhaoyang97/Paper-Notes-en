@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 215d43b160e72b87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse but Critical: A Token-Level Analysis of Distributional Shifts in RLVR Fine-Tuning of LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8vWIXno8LW](https://openreview.net/forum?id=8vWIXno8LW)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / LLM Reasoning / RLVR  
-**Keywords**: RLVR, token-level distributional shift, JS divergence, crossover sampling, sparsity
+**Keywords**: RLVR, token-level distributional shift, JS divergence, crossover sampling, sparsity  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/](https://en.papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/)  
 
 ## TL;DR
 This paper systematically dissects what Reinforcement Learning from Verifiable Rewards (RLVR) genuinely modifies in models through the lens of token-level distributional shifts. It reveals that RL fine-tuning significantly alters the next-token prediction distribution at only a very small fraction of token positions (~17% in DAPO, less than 2% in SimpleRL). Through "crossover sampling" interventions, it is demonstrated that this small group of tokens determines almost all reasoning performance gains. RLVR acts more like a precise surgery that **redistributes probability mass** within existing candidate sets rather than providing a global rewrite of the model.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 586ad5d9185137e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/death_of_the_novelty_beyond_n-gram_novelty_as_a_metric_for_textual_creativity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/death_of_the_novelty_beyond_n-gram_novelty_as_a_metric_for_textual_creativity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Death of the Novel(ty): Beyond n-Gram Novelty as a Metric for Textual Creativity
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22641](https://arxiv.org/abs/2509.22641)  
 **Code**: [github.com/asaakyan/ngram-creativity](https://github.com/asaakyan/ngram-creativity)  
 **Area**: AIGC Detection  
-**Keywords**: textual creativity, n-gram novelty, LLM evaluation, close reading, pragmaticality
+**Keywords**: textual creativity, n-gram novelty, LLM evaluation, close reading, pragmaticality  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/death_of_the_novelty_beyond_n-gram_novelty_as_a_metric_for_textual_creativity/](https://en.papernotes.org/ICLR2026/aigc_detection/death_of_the_novelty_beyond_n-gram_novelty_as_a_metric_for_textual_creativity/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: e5d9707cd3f34179
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/watermarking_llm_agent_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/watermarking_llm_agent_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watermarking LLM Agent Trajectories (ACTHOOK)
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: e5d9707cd3f34179
 **Code**: https://github.com/meng-wenlong/AgentWmk (Available)  
 **Area**: Safety  
 **Keywords**: trajectory dataset watermarking, hook action, black-box detection, behavior-level watermarking  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/watermarking_llm_agent_trajectories/](https://en.papernotes.org/ICML2026/llm_safety/watermarking_llm_agent_trajectories/)  
 
 ## TL;DR
 ACTHOOK transplants the "software hook" concept into agent trajectories by inserting an extra action triggered by a secret key at action boundaries as a watermark. LLMs trained on such data execute the hook with significantly higher frequency when presented with the secret key, supporting copyright detection via black-box queries with an average AUC of 94.3 while maintaining downstream task performance.

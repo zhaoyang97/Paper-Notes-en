@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f52a8fd5ffbfd97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/optimal_sensor_scheduling_and_selection_for_continuous-discrete_kalman_filtering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/optimal_sensor_scheduling_and_selection_for_continuous-discrete_kalman_filtering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Sensor Scheduling and Selection for Continuous-Discrete Kalman Filtering with Auxiliary Dynamics
 
 **Conference**: ICML2025  
 **arXiv**: [2507.11240](https://arxiv.org/abs/2507.11240)  
 **Code**: [GitHub](https://github.com/MOHAMMADZAHD93/When2measureKF)  
 **Area**: Control & Filtering  
-**Keywords**: Sensor scheduling, Kalman filtering, continuous-discrete systems, Poisson processes, optimal control, Gaussian process regression
+**Keywords**: Sensor scheduling, Kalman filtering, continuous-discrete systems, Poisson processes, optimal control, Gaussian process regression  
+**Web**: [https://en.papernotes.org/ICML2025/others/optimal_sensor_scheduling_and_selection_for_continuous-discrete_kalman_filtering/](https://en.papernotes.org/ICML2025/others/optimal_sensor_scheduling_and_selection_for_continuous-discrete_kalman_filtering/)  
 
 ## TL;DR
 

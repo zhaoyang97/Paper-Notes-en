@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c89926e396943f9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/data_provenance_for_image_auto-regressive_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/data_provenance_for_image_auto-regressive_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Provenance for Image Auto-Regressive Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qYu4wj7O3z](https://openreview.net/forum?id=qYu4wj7O3z)  
 **Code**: To be confirmed  
 **Area**: AIGC Detection / Data Provenance / Image Autoregressive Generation  
-**Keywords**: Data Provenance, Image Autoregressive Models, Codebook Quantization, Decoder Inverse Mapping, Post-hoc Detection
+**Keywords**: Data Provenance, Image Autoregressive Models, Codebook Quantization, Decoder Inverse Mapping, Post-hoc Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/data_provenance_for_image_auto-regressive_generation/](https://en.papernotes.org/ICLR2026/aigc_detection/data_provenance_for_image_auto-regressive_generation/)  
 
 ## TL;DR
 Without altering the generation process or requiring watermarks, this paper leverages the "features left by Image Autoregressive (IAR) models in the codebook quantization space." By utilizing a trained inverse decoder and two complementary signals—QuantLoss and EncLoss—it achieves nearly 100% TPR@1%FPR for post-hoc provenance detection across mainstream IAR models including VAR, RAR, LlamaGen, and Infinity.

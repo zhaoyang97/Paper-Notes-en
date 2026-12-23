@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a415665d45c261bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/unicompress_token_compression_for_unified_vision-language_understanding_and_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/unicompress_token_compression_for_unified_vision-language_understanding_and_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniCompress: Token Compression for Unified Vision-Language Understanding and Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_UniCompress_Token_Compression_for_Unified_Vision-Language_Understanding_and_Generation_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Visual Token Compression  
-**Keywords**: Unified Multimodal Models, Visual Token Compression, Global Meta-tokens, Autoregressive Decompression, Plug-and-play
+**Keywords**: Unified Multimodal Models, Visual Token Compression, Global Meta-tokens, Autoregressive Decompression, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/unicompress_token_compression_for_unified_vision-language_understanding_and_gene/](https://en.papernotes.org/CVPR2026/vlm_efficiency/unicompress_token_compression_for_unified_vision-language_understanding_and_gene/)  
 
 ## TL;DR
 UniCompress wraps off-the-shelf discrete tokenizers with lightweight "global meta-token extraction + average pooling compression + global-guided autoregressive decompression" modules. It reduces the visual token count of unified understanding-generation models by 4×, maintaining understanding performance with only minor generation degradation, all without retraining the language model.

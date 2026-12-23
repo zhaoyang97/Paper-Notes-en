@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef15f5c27414449e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/sr-scientist_scientific_equation_discovery_with_agentic_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/sr-scientist_scientific_equation_discovery_with_agentic_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # SR-Scientist: Scientific Equation Discovery With Agentic AI
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.11661](https://arxiv.org/abs/2510.11661)  
 **Code**: [GitHub](https://github.com/GAIR-NLP/SR-Scientist)  
 **Area**: LLM Agent  
-**Keywords**: symbolic regression, agentic AI, equation discovery, reinforcement-learning, scientific discovery
+**Keywords**: symbolic regression, agentic AI, equation discovery, reinforcement-learning, scientific discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/sr-scientist_scientific_equation_discovery_with_agentic_ai/](https://en.papernotes.org/ICLR2026/llm_agent/sr-scientist_scientific_equation_discovery_with_agentic_ai/)  
 
 ## TL;DR
 

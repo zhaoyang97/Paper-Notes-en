@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2057fdaa083ca833
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-Guided Image Tokenization for Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.05796](https://arxiv.org/abs/2412.05796)  
 **Code**: [https://kaiwenzha.github.io/textok/](https://kaiwenzha.github.io/textok/) (Project Page)  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Image Tokenization, Text Conditioning, Image Compression, Diffusion Transformers, Efficient Generation
+**Keywords**: Image Tokenization, Text Conditioning, Image Compression, Diffusion Transformers, Efficient Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/](https://en.papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/)  
 
 ## TL;DR
 TexTok proposes incorporating textual descriptions as conditions during the image tokenization stage, offloading high-level semantic information to text. This allows image tokens to focus on encoding fine-grained visual details, thereby achieving higher compression rates while maintaining or even improving reconstruction quality, leading to a state-of-the-art (SOTA) generation FID score of 1.46 on ImageNet.

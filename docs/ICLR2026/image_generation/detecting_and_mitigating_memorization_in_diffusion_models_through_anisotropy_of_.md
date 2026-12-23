@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e26286e1d767b2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/detecting_and_mitigating_memorization_in_diffusion_models_through_anisotropy_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/detecting_and_mitigating_memorization_in_diffusion_models_through_anisotropy_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting and Mitigating Memorization in Diffusion Models through Anisotropy of the Log-Probability
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0e26286e1d767b2b
 **Code**: [GitHub](https://github.com/rohanasthana/memorization-anisotropy)  
 **Area**: Diffusion Models / Privacy  
 **Keywords**: Memorization detection, anisotropy, score function, cosine similarity, denoising-free detection  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/detecting_and_mitigating_memorization_in_diffusion_models_through_anisotropy_of_/](https://en.papernotes.org/ICLR2026/image_generation/detecting_and_mitigating_memorization_in_diffusion_models_through_anisotropy_of_/)  
 
 ## TL;DR
 

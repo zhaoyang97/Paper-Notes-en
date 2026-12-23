@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e735ceef3c39ff2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/prototype-guided_concept_erasure_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/prototype-guided_concept_erasure_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prototype-Guided Concept Erasure in Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.08271](https://arxiv.org/abs/2603.08271)  
 **Code**: [https://github.com/Cocteau-23/Prototype-Guided-Concept-Erasure](https://github.com/Cocteau-23/Prototype-Guided-Concept-Erasure)  
 **Area**: Image Generation  
-**Keywords**: Concept Erasure, Diffusion Model Safety, NSFW Content Filtering, Prototype Learning, Training-free Inference
+**Keywords**: Concept Erasure, Diffusion Model Safety, NSFW Content Filtering, Prototype Learning, Training-free Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/prototype-guided_concept_erasure_in_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/prototype-guided_concept_erasure_in_diffusion_models/)  
 
 ## TL;DR
 Addressing the difficulty of thoroughly erasing broad concepts (e.g., violence, pornography) in diffusion models, this paper proposes a training-free erasure method based on concept prototypes. It extracts image prototypes by clustering concept difference directions in the CLIP embedding space, transfers them to the text prototype space via optimization, and selects the best-matching prototype during inference as a negative guidance signal for classifier-free guidance-style concept suppression.

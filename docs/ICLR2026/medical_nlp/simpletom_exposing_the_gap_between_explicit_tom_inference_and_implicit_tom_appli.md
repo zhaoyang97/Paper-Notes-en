@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5df474eaac5729b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/simpletom_exposing_the_gap_between_explicit_tom_inference_and_implicit_tom_appli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/simpletom_exposing_the_gap_between_explicit_tom_inference_and_implicit_tom_appli/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimpleToM: Exposing the Gap between Explicit ToM Inference and Implicit ToM Application in LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2410.13648](https://arxiv.org/abs/2410.13648)  
 **Code**: [https://github.com/yulinggu-cs/SimpleToM](https://github.com/yulinggu-cs/SimpleToM)  
 **Area**: Human Understanding  
-**Keywords**: Theory of Mind, LLM Social Reasoning, Explicit vs. Applied ToM, Information Asymmetry
+**Keywords**: Theory of Mind, LLM Social Reasoning, Explicit vs. Applied ToM, Information Asymmetry  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/simpletom_exposing_the_gap_between_explicit_tom_inference_and_implicit_tom_appli/](https://en.papernotes.org/ICLR2026/medical_nlp/simpletom_exposing_the_gap_between_explicit_tom_inference_and_implicit_tom_appli/)  
 
 ## TL;DR
 SimpleToM reveals a critical deficiency in LLM Theory of Mind: while frontier models accurately infer others' mental states (Explicit ToM), their performance drops sharply when applying this knowledge to predict or judge behaviors (Applied ToM), exposing a significant gap between "knowing what" and "how to use what is known."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0f2a668ccd55d98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/can_you_tell_the_difference_contrastive_explanations_for_abox_entailments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/can_you_tell_the_difference_contrastive_explanations_for_abox_entailments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can You Tell the Difference? Contrastive Explanations for ABox Entailments
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11281](https://arxiv.org/abs/2511.11281)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Contrastive Explanation, Description Logic, ABox Reasoning, Knowledge Representation, Explainability
+**Keywords**: Contrastive Explanation, Description Logic, ABox Reasoning, Knowledge Representation, Explainability  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/can_you_tell_the_difference_contrastive_explanations_for_abox_entailments/](https://en.papernotes.org/AAAI2026/model_compression/can_you_tell_the_difference_contrastive_explanations_for_abox_entailments/)  
 
 ## TL;DR
 

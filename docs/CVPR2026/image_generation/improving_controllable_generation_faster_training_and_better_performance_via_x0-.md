@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cd22dcdb2b71116
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Controllable Generation: Faster Training and Better Performance via x0-Supervision
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sangare_Improving_Controllable_Generation_Faster_Training_and_Better_Performance_via_x0-Supervision_CVPR_2026_paper.html)  
 **Code**: https://github.com/CEA-LIST/x0-supervision  
 **Area**: Image Generation  
-**Keywords**: Controllable generation, ControlNet, x0-supervision, Diffusion training, Convergence acceleration
+**Keywords**: Controllable generation, ControlNet, x0-supervision, Diffusion training, Convergence acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/](https://en.papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/)  
 
 ## TL;DR
 This paper identifies that inheriting the base model's $\epsilon$-supervision loss for controllable generation methods like ControlNet is suboptimal. Since $\epsilon$-loss is equivalent to $x_0$-loss weighted by Signal-to-Noise Ratio (SNR), it effectively assigns near-zero weight to early denoising steps that determine global layout. By switching to direct supervision of the clean image $x_0$ (removing this weighting), convergence speed increases by up to 2× (measured by the proposed mAUCC metric) across ControlNet, T2I-Adapter, GLIGEN, and OminiControl, while simultaneously improving image quality and control fidelity.

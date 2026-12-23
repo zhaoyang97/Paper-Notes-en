@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e9bfb66697e24c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/danmakutppbench_a_multimodal_benchmark_for_temporal_point_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/danmakutppbench_a_multimodal_benchmark_for_temporal_point_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # DanmakuTPPBench: A Multi-modal Benchmark for Temporal Point Process Modeling and Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18411](https://arxiv.org/abs/2505.18411)  
 **Code**: [GitHub](https://github.com/FRENKIE-CHIANG/DanmakuTPPBench)  
 **Area**: Multimodal Temporal Modeling / TPP / LLM Benchmark
-**Keywords**: temporal point process, multimodal benchmark, Danmaku, LLM evaluation, multi-agent pipeline
+**Keywords**: temporal point process, multimodal benchmark, Danmaku, LLM evaluation, multi-agent pipeline  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/danmakutppbench_a_multimodal_benchmark_for_temporal_point_pr/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/danmakutppbench_a_multimodal_benchmark_for_temporal_point_pr/)  
 
 ## TL;DR
 

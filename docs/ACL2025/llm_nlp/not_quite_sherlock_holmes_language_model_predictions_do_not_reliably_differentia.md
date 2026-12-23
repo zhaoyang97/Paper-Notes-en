@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22a4231746b83dd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/not_quite_sherlock_holmes_language_model_predictions_do_not_reliably_differentia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/not_quite_sherlock_holmes_language_model_predictions_do_not_reliably_differentia/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not Quite Sherlock Holmes: Language Model Predictions Do Not Reliably Differentiate Impossible from Improbable Events
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2506.06808](https://arxiv.org/abs/2506.06808)  
 **Code**: [https://osf.io/r6xns/](https://osf.io/r6xns/)  
 **Area**: LLM / NLP Understanding  
-**Keywords**: Event Possibility, Semantic Relatedness, Language Model Predictions, Commonsense Reasoning, Minimal Pairs
+**Keywords**: Event Possibility, Semantic Relatedness, Language Model Predictions, Commonsense Reasoning, Minimal Pairs  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/not_quite_sherlock_holmes_language_model_predictions_do_not_reliably_differentia/](https://en.papernotes.org/ACL2025/llm_nlp/not_quite_sherlock_holmes_language_model_predictions_do_not_reliably_differentia/)  
 
 ## TL;DR
 

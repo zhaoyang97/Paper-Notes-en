@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71dd7e4c18a290fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Models for Monocular Depth Estimation: Overcoming Challenging Conditions
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.16698](https://arxiv.org/abs/2407.16698)  
 **Code**: [https://diffusion4robustdepth.github.io/](https://diffusion4robustdepth.github.io/)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Diffusion Models, Data Augmentation, Adverse Weather, Non-Lambertian Surfaces
+**Keywords**: Monocular Depth Estimation, Diffusion Models, Data Augmentation, Adverse Weather, Non-Lambertian Surfaces  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/](https://en.papernotes.org/ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/)  
 
 ## TL;DR
 

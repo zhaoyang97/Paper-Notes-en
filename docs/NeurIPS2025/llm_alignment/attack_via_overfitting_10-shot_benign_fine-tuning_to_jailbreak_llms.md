@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 694e6f257ac26630
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/attack_via_overfitting_10-shot_benign_fine-tuning_to_jailbreak_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/attack_via_overfitting_10-shot_benign_fine-tuning_to_jailbreak_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attack via Overfitting: 10-shot Benign Fine-tuning to Jailbreak LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02833](https://arxiv.org/abs/2510.02833)  
 **Code**: [GitHub](https://github.com/ZHIXINXIE/ten_benign)  
 **Area**: Alignment & RLHF
-**Keywords**: jailbreak attack, fine-tuning safety, overfitting, alignment fragility, FaaS security, catastrophic forgetting
+**Keywords**: jailbreak attack, fine-tuning safety, overfitting, alignment fragility, FaaS security, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/attack_via_overfitting_10-shot_benign_fine-tuning_to_jailbreak_llms/](https://en.papernotes.org/NeurIPS2025/llm_alignment/attack_via_overfitting_10-shot_benign_fine-tuning_to_jailbreak_llms/)  
 
 ## TL;DR
 This paper proposes a two-stage fine-tuning attack: Stage 1 fine-tunes an LLM on 10 benign questions paired with identical refusal answers, driving the model to overfit into a sharp loss landscape; Stage 2 fine-tunes the same 10 questions with normal answers, triggering catastrophic forgetting of safety alignment. Using entirely benign data, the method achieves a 94.84% attack success rate (ASR), comparable to malicious fine-tuning (97.25%), while completely evading content moderation.

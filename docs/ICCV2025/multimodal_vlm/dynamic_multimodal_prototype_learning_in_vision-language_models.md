@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fdad79c9322d8da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/dynamic_multimodal_prototype_learning_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/dynamic_multimodal_prototype_learning_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Multimodal Prototype Learning in Vision-Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.03657](https://arxiv.org/abs/2507.03657)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: test-time adaptation, CLIP, Multimodal Prototype, optimal transport, Zero-Shot Classification
+**Keywords**: test-time adaptation, CLIP, Multimodal Prototype, optimal transport, Zero-Shot Classification  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/dynamic_multimodal_prototype_learning_in_vision-language_models/](https://en.papernotes.org/ICCV2025/multimodal_vlm/dynamic_multimodal_prototype_learning_in_vision-language_models/)  
 
 ## TL;DR
 

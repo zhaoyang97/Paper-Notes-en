@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea4535e062dd9044
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VAST: Video Ability-Stratified Taxonomy for Data-Efficient Video Reasoning
 
 **Conference**: CVPR 2026  
 **Code**: [zhongan-wang.github.io/VAST](https://zhongan-wang.github.io/VAST)  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VAST_Video_Ability-Stratified_Taxonomy_for_Data-Efficient_Video_Reasoning_CVPR_2026_paper.html)  
 **Area**: Video Understanding / Video Reasoning / Reinforcement Learning  
-**Keywords**: Video reasoning, ability-stratified taxonomy, data-efficient RL, consistency reward, MLLM
+**Keywords**: Video reasoning, ability-stratified taxonomy, data-efficient RL, consistency reward, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/)  
 
 ## TL;DR
 VAST advocates for organizing video reasoning training data by "underlying reasoning abilities" rather than "task formats." It proposes a three-tier cognitive taxonomy (Perception/Reasoning/Cognition) with the accompanying VAST-15K/VAST-Bench. Utilizing the Video-VAST reinforcement learning framework, which adds only a consistency reward without modifying the architecture, it achieves 66.3% on MVBench, surpassing Video-R1's 62.7% while saving approximately 72% of GPU hours and 96% of training samples.

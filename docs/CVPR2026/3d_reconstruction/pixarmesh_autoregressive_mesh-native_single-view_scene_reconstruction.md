@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d684026e584a397c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/pixarmesh_autoregressive_mesh-native_single-view_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/pixarmesh_autoregressive_mesh-native_single-view_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixARMesh: Autoregressive Mesh-Native Single-View Scene Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05888](https://arxiv.org/abs/2603.05888)  
 **Code**: [Project Page](https://mlpc-ucsd.github.io/PixARMesh)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-view scene reconstruction, autoregressive mesh generation, native mesh, artist-ready, compositional 3D
+**Keywords**: Single-view scene reconstruction, autoregressive mesh generation, native mesh, artist-ready, compositional 3D  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/pixarmesh_autoregressive_mesh-native_single-view_scene_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/pixarmesh_autoregressive_mesh-native_single-view_scene_reconstruction/)  
 
 ## TL;DR
 The study proposes PixARMesh, the first autoregressive framework for single-view scene reconstruction in native mesh space (rather than SDF). By enhancing point cloud encoders with pixel-aligned image features and global scene context, and predicting object poses and meshes simultaneously within a unified token sequence, it achieves scene-level SOTA on 3D-FRONT while outputting compact, editable, artist-ready meshes.

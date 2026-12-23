@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 1e98aad080b8e91c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning or Retrieval? A Study of Answer Attribution on Large Reasoning Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24156](https://arxiv.org/abs/2509.24156)  
 **Code**: [ZJUWYH/FARL](https://github.com/ZJUWYH/FARL)  
 **Area**: LLM Reasoning  
-**Keywords**: large reasoning models, CoT reasoning, memory retrieval, answer attribution, reinforcement-learning, unlearning, GRPO
+**Keywords**: large reasoning models, CoT reasoning, memory retrieval, answer attribution, reinforcement-learning, unlearning, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/](https://en.papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/)  
 
 ## TL;DR
 

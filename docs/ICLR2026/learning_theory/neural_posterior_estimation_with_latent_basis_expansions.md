@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 2f8ff7970ca9cbb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Posterior Estimation with Latent Basis Expansions
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 2f8ff7970ca9cbb7
 **Code**: To be confirmed  
 **Area**: Probabilistic Methods / Amortized Variational Inference / Simulation-Based Inference (SBI)  
 **Keywords**: Neural Posterior Estimation, Variational Families, Exponential Families, Basis Function Expansion, Convex Optimization, Likelihood-Free Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/](https://en.papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/)  
 
 ## TL;DR
 The variational family of Neural Posterior Estimation (NPE) is reformulated as "log-density = linear combination of latent basis functions"—an exponential family parameterized by neural networks. This approach maintains high expressivity for low-dimensional posterior projections while ensuring the optimization is (marginally) convex, stably outperforming Gaussian Mixture Models and Normalizing Flows.

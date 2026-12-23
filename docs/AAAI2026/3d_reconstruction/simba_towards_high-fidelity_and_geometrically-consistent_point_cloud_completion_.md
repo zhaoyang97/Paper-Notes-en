@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a6f92a18ded7409
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/simba_towards_high-fidelity_and_geometrically-consistent_point_cloud_completion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/simba_towards_high-fidelity_and_geometrically-consistent_point_cloud_completion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simba: Towards High-Fidelity and Geometrically-Consistent Point Cloud Completion via Transformation Diffusion
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.16161](https://arxiv.org/abs/2511.16161)  
 **Code**: [https://github.com/I2-Multimedia-Lab/Simba](https://github.com/I2-Multimedia-Lab/Simba)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Point Cloud Completion, Diffusion Models, Symmetry Prior, Mamba, Affine Transformation
+**Keywords**: Point Cloud Completion, Diffusion Models, Symmetry Prior, Mamba, Affine Transformation  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/simba_towards_high-fidelity_and_geometrically-consistent_point_cloud_completion_/](https://en.papernotes.org/AAAI2026/3d_reconstruction/simba_towards_high-fidelity_and_geometrically-consistent_point_cloud_completion_/)  
 
 ## TL;DR
 

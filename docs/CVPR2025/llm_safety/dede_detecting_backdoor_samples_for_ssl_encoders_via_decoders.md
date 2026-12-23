@@ -9,12 +9,17 @@ tags:
 date: 2024-11-25
 content_hash: 385b012788bddff2
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/dede_detecting_backdoor_samples_for_ssl_encoders_via_decoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/dede_detecting_backdoor_samples_for_ssl_encoders_via_decoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeDe: Detecting Backdoor Samples for SSL Encoders via Decoders
 
 **Authors**: Yuwen Pu, Yue Zheng, Shiji Zhao, et al.  
 **Institutions**: HKUST / Southeast University  
 **Conference**: CVPR 2025  
 **Code**: [https://github.com/tardisblue9/DeDe](https://github.com/tardisblue9/DeDe)  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/dede_detecting_backdoor_samples_for_ssl_encoders_via_decoders/](https://en.papernotes.org/CVPR2025/llm_safety/dede_detecting_backdoor_samples_for_ssl_encoders_via_decoders/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ tags:
   - "VLM-based evaluation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/socialdirector_training-free_social_interaction_control_for_multi-person_video_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/socialdirector_training-free_social_interaction_control_for_multi-person_video_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # SocialDirector: Training-Free Social Interaction Control for Multi-Person Video Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.10079](https://arxiv.org/abs/2605.10079)  
 **OpenReview**: [https://openreview.net/forum?id=9HlJW88mEe](https://openreview.net/forum?id=9HlJW88mEe)  
 **Area**: Video Generation  
-**Keywords**: multi-person video generation, social interaction control, training-free attention modulation, cross-attention leakage, VLM-based evaluation
+**Keywords**: multi-person video generation, social interaction control, training-free attention modulation, cross-attention leakage, VLM-based evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/socialdirector_training-free_social_interaction_control_for_multi-person_video_g/](https://en.papernotes.org/NeurIPS2026/video_generation/socialdirector_training-free_social_interaction_control_for_multi-person_video_g/)  
 
 ## TL;DR
 Addressing actor-action mismatch and wrong action target issues in multi-person video generation, SocialDirector introduces a training-free controller that modulates cross-attention maps via spatiotemporal masking and directional reweighting, achieving high-fidelity social interaction control with less than 3% computational overhead.

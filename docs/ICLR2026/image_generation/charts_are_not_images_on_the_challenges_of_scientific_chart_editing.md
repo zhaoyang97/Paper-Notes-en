@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b83a984b75fe8abd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Charts Are Not Images: On the Challenges of Scientific Chart Editing
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b83a984b75fe8abd
 **Code**: [https://github.com/adobe-research/figure-editing](https://github.com/adobe-research/figure-editing)  
 **Area**: Image Generation / Scientific Chart Editing / Multimodal Benchmark  
 **Keywords**: Chart editing, structural transformation, grammar of graphics, benchmark, semantic evaluation, instruction editing  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/](https://en.papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/)  
 
 ## TL;DR
 This paper argues that "charts are not images"—charts are structured data renderings constrained by graphical grammars, and editing them is essentially a structural transformation rather than a pixel manipulation. Accordingly, it proposes FigEdit, a benchmark with over 30K samples covering 10 chart types and five progressive tasks, revealing that mainstream image editing models exhibit inflated pixel-based scores while frequently failing at actual semantic editing.

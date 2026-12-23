@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 38d8dad13fa7701e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/criticalkv_optimizing_kv_cache_eviction_from_an_output_perturbation_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/criticalkv_optimizing_kv_cache_eviction_from_an_output_perturbation_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # CriticalKV: Optimizing KV Cache Eviction from an Output Perturbation Perspective
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 38d8dad13fa7701e
 **Code**: https://github.com/FFY0/DefensiveKV (Available)  
 **Area**: LLM Efficiency / KV Cache Compression / Inference Optimization  
 **Keywords**: KV cache eviction, output perturbation upper bound, long-context inference, attention weights, projected value norm  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/criticalkv_optimizing_kv_cache_eviction_from_an_output_perturbation_perspective/](https://en.papernotes.org/ICML2026/llm_efficiency/criticalkv_optimizing_kv_cache_eviction_from_an_output_perturbation_perspective/)  
 
 ## TL;DR
 The authors reframe the heuristic-based problem of "identifying critical KV cache entries" as an optimization problem of "minimizing attention output perturbation." They derive an analytical upper bound for perturbation (weighted by both attention weights and value norms projected via $W^O$) and design a plug-and-play two-stage greedy selection algorithm. This method reduces the compression loss of SOTA eviction approaches like SnapKV, AdaKV, and HeadKV by more than half on average across 29 long-context datasets.

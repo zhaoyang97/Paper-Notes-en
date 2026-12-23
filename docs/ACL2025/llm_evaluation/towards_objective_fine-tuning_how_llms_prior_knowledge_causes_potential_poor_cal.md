@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9ffa8efd422b088
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/towards_objective_fine-tuning_how_llms_prior_knowledge_causes_potential_poor_cal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/towards_objective_fine-tuning_how_llms_prior_knowledge_causes_potential_poor_cal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Objective Fine-tuning: How LLMs' Prior Knowledge Causes Potential Poor Calibration?
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20903](https://arxiv.org/abs/2505.20903)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Calibration, Prior Knowledge, Fine-tuning, Knowledge Bias, Overconfidence
+**Keywords**: Calibration, Prior Knowledge, Fine-tuning, Knowledge Bias, Overconfidence  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/towards_objective_fine-tuning_how_llms_prior_knowledge_causes_potential_poor_cal/](https://en.papernotes.org/ACL2025/llm_evaluation/towards_objective_fine-tuning_how_llms_prior_knowledge_causes_potential_poor_cal/)  
 
 ## TL;DR
 

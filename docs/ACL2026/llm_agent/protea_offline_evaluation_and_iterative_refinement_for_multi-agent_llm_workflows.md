@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75d9d9bdcfb2461a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/) for clean math rendering, diagrams, and cross-venue search.
+
 # PROTEA: Offline Evaluation and Iterative Refinement for Multi-Agent LLM Workflows
 
 **Conference**: ACL2026  
 **arXiv**: [2605.18032](https://arxiv.org/abs/2605.18032)  
 **Code**: Not publicized  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Workflow, Offline Evaluation, Node Assessment, Prompt Iteration, LLM-as-a-judge
+**Keywords**: Multi-Agent Workflow, Offline Evaluation, Node Assessment, Prompt Iteration, LLM-as-a-judge  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/](https://en.papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/)  
 
 ## TL;DR
 PROTEA is an offline debugging platform for multi-agent LLM workflows. It localizes the cause of degraded final answers to specific nodes through node-level evaluation, backward-generated intermediate expectations, and editable prompt revisions, enabling a closed-loop verification of modification effects.

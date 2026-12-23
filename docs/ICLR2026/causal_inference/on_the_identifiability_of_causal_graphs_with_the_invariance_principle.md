@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 65be2643e8e13780
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/on_the_identifiability_of_causal_graphs_with_the_invariance_principle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/on_the_identifiability_of_causal_graphs_with_the_invariance_principle/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Identifiability of Causal Graphs with the Invariance Principle
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 65be2643e8e13780
 **Code**: https://github.com/francescomontagna/gaussian-multienv-cd.git  
 **Area**: Causal Inference  
 **Keywords**: Causal Discovery, Multi-environment Data, Invariance Principle, Causal Graph Identifiability, Nonlinear ICA  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/on_the_identifiability_of_causal_graphs_with_the_invariance_principle/](https://en.papernotes.org/ICLR2026/causal_inference/on_the_identifiability_of_causal_graphs_with_the_invariance_principle/)  
 
 ## TL;DR
 

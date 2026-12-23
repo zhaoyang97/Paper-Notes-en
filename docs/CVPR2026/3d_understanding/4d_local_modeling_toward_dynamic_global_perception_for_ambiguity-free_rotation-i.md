@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5b0bdb52e810fd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4D Local Modeling Toward Dynamic Global Perception for Ambiguity-free Rotation-Invariant Point Cloud Analysis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e5b0bdb52e810fd8
 **Code**: https://github.com/jiaxunguo/ga4dpf (Available)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Rotation-invariant, point cloud analysis, equivariant-to-invariant, spherical neurons, Bingham distribution  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/](https://en.papernotes.org/CVPR2026/3d_understanding/4d_local_modeling_toward_dynamic_global_perception_for_ambiguity-free_rotation-i/)  
 
 ## TL;DR
 To address the two major ambiguities in rotation-invariant (RI) point cloud representations—"local symmetric structures being indistinguishable" and "global pose information being discarded"—this paper proposes Ga4DPF. It uses learnable steerable transformations to **equivariantly lift** point clouds into a **4D space** to construct robust local point-pair features, combined with a **Bingham distribution** to dynamically estimate a consistent **global rotation** that assigns a global anchor to each point. It achieves SOTA performance on ModelNet40 / ScanObjectNN / ShapeNetPart with lower parameter counts and FLOPs.

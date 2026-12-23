@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2e1794bab74bde9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/sample-_and_parameter-efficient_auto-regressive_image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/sample-_and_parameter-efficient_auto-regressive_image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample- and Parameter-Efficient Auto-Regressive Image Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15648](https://arxiv.org/abs/2411.15648)  
 **Code**: [github.com/elad-amrani/xtra](https://github.com/elad-amrani/xtra)  
 **Area**: Interpretability  
-**Keywords**: Auto-regressive image models, sample efficiency, parameter efficiency, Block Causal Mask, visual representation learning
+**Keywords**: Auto-regressive image models, sample efficiency, parameter efficiency, Block Causal Mask, visual representation learning  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/sample-_and_parameter-efficient_auto-regressive_image_models/](https://en.papernotes.org/CVPR2025/interpretability/sample-_and_parameter-efficient_auto-regressive_image_models/)  
 
 ## TL;DR
 

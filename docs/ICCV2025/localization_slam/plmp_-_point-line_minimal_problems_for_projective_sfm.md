@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a238090873dd2bb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/plmp_-_point-line_minimal_problems_for_projective_sfm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/plmp_-_point-line_minimal_problems_for_projective_sfm/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLMP -- Point-Line Minimal Problems for Projective SfM
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.04351](https://arxiv.org/abs/2503.04351)  
 **Code**: N/A  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Minimal problems, SfM, point-line configurations, projective reconstruction, algebraic geometry
+**Keywords**: Minimal problems, SfM, point-line configurations, projective reconstruction, algebraic geometry  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/plmp_-_point-line_minimal_problems_for_projective_sfm/](https://en.papernotes.org/ICCV2025/localization_slam/plmp_-_point-line_minimal_problems_for_projective_sfm/)  
 
 ## TL;DR
 

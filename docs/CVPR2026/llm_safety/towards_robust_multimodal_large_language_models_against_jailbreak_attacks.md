@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44a5f60653e05686
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust Multimodal Large Language Models Against Jailbreak Attacks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Towards_Robust_Multimodal_Large_Language_Models_Against_Jailbreak_Attacks_CVPR_2026_paper.html)  
 **Code**: https://github.com/ericyinyzy/SafeMLLM (Claimed to be open-sourced)  
 **Area**: Safety  
-**Keywords**: Jailbreak Defense, Adversarial Training, MLLM, Token Embedding Perturbation, Contrastive Loss
+**Keywords**: Jailbreak Defense, Adversarial Training, MLLM, Token Embedding Perturbation, Contrastive Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/](https://en.papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/)  
 
 ## TL;DR
 SAFEMLLM is the first adversarial training framework designed specifically for Multimodal Large Language Models (MLLMs). By injecting compact, learnable perturbation matrices into the token embedding layer to simulate cross-modal attacks (CoE-Attack) and iteratively updating model parameters to neutralize these perturbations, SAFEMLLM reduces the Attack Success Rate (ASR) of six jailbreak methods to near 0 in white-box scenarios while maintaining standard multimodal task performance.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 88794e743e2db8ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/image_quality_assessment_for_embodied_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/image_quality_assessment_for_embodied_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Quality Assessment for Embodied AI
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 88794e743e2db8ff
 **Code**: [https://github.com/aiben-ch/EmbodiedIQA](https://github.com/aiben-ch/EmbodiedIQA)  
 **Area**: Embodied AI / Image Quality Assessment / Datasets & Benchmarks  
 **Keywords**: Embodied AI, Image Quality Assessment, VLM, VLA, Robot Perception, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/image_quality_assessment_for_embodied_ai/](https://en.papernotes.org/ICLR2026/robotics/image_quality_assessment_for_embodied_ai/)  
 
 ## TL;DR
 This work extends Image Quality Assessment (IQA) from "predicting human preference" to "predicting robot task success" for the first time. Based on the Mertonian system, a four-step **Perception-Cognition-Decision-Execution** pipeline is established. The Embodied-IQA database is constructed, containing 36.9k distorted image pairs and 5.53M fine-grained annotations (compiled from 15 VLMs, 15 VLAs, and 1.5k real-robot experiments). Evaluations using 15 mainstream IQA methods demonstrate that existing metrics designed for humans fail significantly in embodied contexts.

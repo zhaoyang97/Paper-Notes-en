@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da8f6dfba42dff03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARGUS: Defending Against Multimodal Indirect Prompt Injection via Steering Instruction-Following Behavior
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_ARGUS_Defending_Against_Multimodal_Indirect_Prompt_Injection_via_Steering_Instruction-Following_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZeroNLP/ARGUS (Available)  
 **Area**: Multimodal VLM / AI Security  
-**Keywords**: Indirect Prompt Injection, Multimodal Defense, Activation Steering, Representation Engineering, Instruction Following
+**Keywords**: Indirect Prompt Injection, Multimodal Defense, Activation Steering, Representation Engineering, Instruction Following  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/](https://en.papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/)  
 
 ## TL;DR
 ARGUS discovers that the behaviors of "following user instructions vs. following injected instructions" are linearly separable in the activation space of MLLMs and reside within a "safe subspace." By applying activation steering toward a "defensive yet performance-preserving" direction during inference, combined with a three-stage pipeline (injection detection + adaptive intensity + post-filtering), it reduces attack success rates to near zero across image, video, and audio modalities while maintaining model utility.

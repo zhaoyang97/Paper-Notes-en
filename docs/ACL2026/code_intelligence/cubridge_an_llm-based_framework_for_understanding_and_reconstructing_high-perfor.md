@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3d9faa4a59e871b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # CuBridge: An LLM-Based Framework for Understanding and Reconstructing High-Performance Attention Kernels
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.05023](https://arxiv.org/abs/2605.05023)  
 **Code**: Not yet public  
 **Area**: Code Intelligence / HPC / GPU Kernel Auto-adaptation  
-**Keywords**: CUDA, Attention Kernel, LLM Code Generation, Intermediate Representation, Lift-Transfer-Lower
+**Keywords**: CUDA, Attention Kernel, LLM Code Generation, Intermediate Representation, Lift-Transfer-Lower  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/](https://en.papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/)  
 
 ## TL;DR
 The authors transform the unreliable task of "modifying FlashAttention CUDA code directly via LLMs" into a three-stage workflow: "lifting to executable IR (CuIR) → transferring per PyTorch reference → differential lowering back to CUDA." This maintains 100% accuracy across 8 attention variants on A100/H100, achieving an average speedup of 16.03× over PyTorch, 1.39× over FlexAttention, and 3.33× over the previous LLM-based method Qimeng-Attention.

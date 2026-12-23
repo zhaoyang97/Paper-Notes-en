@@ -13,12 +13,16 @@ date: 2026-12-09
 content_hash: b7c5fb5e6c08b6b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/am-tec_action-relevant_multimodal_token_routing_via_expert_choice_in_vision-lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/am-tec_action-relevant_multimodal_token_routing_via_expert_choice_in_vision-lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.07450](https://arxiv.org/abs/2612.07450)  
 **Area**: Robotics  
 **Keywords**: robotic manipulation, multimodal fusion, tactile sensing, expert-choice routing, vision-language-action models  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/am-tec_action-relevant_multimodal_token_routing_via_expert_choice_in_vision-lang/](https://en.papernotes.org/AAAI2027/robotics/am-tec_action-relevant_multimodal_token_routing_via_expert_choice_in_vision-lang/)  
 
 ## TL;DR
 

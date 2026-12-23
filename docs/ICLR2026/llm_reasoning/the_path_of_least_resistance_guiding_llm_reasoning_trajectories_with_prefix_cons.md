@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 391d570895fd1c8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_with_prefix_cons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_with_prefix_cons/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Path of Least Resistance: Guiding LLM Reasoning Trajectories with Prefix Consensus
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21494](https://arxiv.org/abs/2601.21494)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning  
-**Keywords**: Self-consistency decoding, prefix consensus, reasoning efficiency, clustering pruning, test-time compute
+**Keywords**: Self-consistency decoding, prefix consensus, reasoning efficiency, clustering pruning, test-time compute  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_with_prefix_cons/](https://en.papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_with_prefix_cons/)  
 
 ## TL;DR
 The authors propose PoLR (Path of Least Resistance), the first test-time method utilizing reasoning prefix consistency. By clustering short prefixes and expanding only the dominant cluster to replace standard Self-Consistency, it reduces token usage by 40%–60% and latency by up to 50% while maintaining or even improving accuracy across benchmarks such as GSM8K, Math500, AIME, and GPQA.

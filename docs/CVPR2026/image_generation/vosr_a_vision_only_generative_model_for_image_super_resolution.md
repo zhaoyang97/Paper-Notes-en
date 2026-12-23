@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1e9f285b31aa789
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vosr_a_vision_only_generative_model_for_image_super_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vosr_a_vision_only_generative_model_for_image_super_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # VOSR: A Vision-Only Generative Model for Image Super-Resolution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03225](https://arxiv.org/abs/2604.03225)  
 **Code**: [https://github.com/cswry/VOSR](https://github.com/cswry/VOSR)  
 **Area**: Image Generation  
-**Keywords**: super-resolution, vision-only, diffusion model, classifier-free guidance, one-step distillation
+**Keywords**: super-resolution, vision-only, diffusion model, classifier-free guidance, one-step distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vosr_a_vision_only_generative_model_for_image_super_resolution/](https://en.papernotes.org/CVPR2026/image_generation/vosr_a_vision_only_generative_model_for_image_super_resolution/)  
 
 ## TL;DR
 

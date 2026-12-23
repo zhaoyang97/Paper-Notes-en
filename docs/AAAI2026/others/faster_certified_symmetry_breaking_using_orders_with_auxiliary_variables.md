@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 165721c4f493309a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/faster_certified_symmetry_breaking_using_orders_with_auxiliary_variables/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/faster_certified_symmetry_breaking_using_orders_with_auxiliary_variables/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faster Certified Symmetry Breaking Using Orders With Auxiliary Variables
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16637](https://arxiv.org/abs/2511.16637)  
 **Code**: [satsuma](https://doi.org/10.5281/zenodo.17607863), [VeriPB](https://doi.org/10.5281/zenodo.17608873), [CakePB](https://doi.org/10.5281/zenodo.17609070)  
 **Area**: Other
-**Keywords**: symmetry breaking, proof logging, SAT solving, pseudo-Boolean, VeriPB, certified solving
+**Keywords**: symmetry breaking, proof logging, SAT solving, pseudo-Boolean, VeriPB, certified solving  
+**Web**: [https://en.papernotes.org/AAAI2026/others/faster_certified_symmetry_breaking_using_orders_with_auxiliary_variables/](https://en.papernotes.org/AAAI2026/others/faster_certified_symmetry_breaking_using_orders_with_auxiliary_variables/)  
 
 ## TL;DR
 

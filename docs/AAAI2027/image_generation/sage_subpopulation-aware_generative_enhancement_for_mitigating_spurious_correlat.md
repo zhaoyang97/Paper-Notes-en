@@ -12,6 +12,9 @@ tags:
 content_hash: 75e69bc08f51c616
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_generation/sage_subpopulation-aware_generative_enhancement_for_mitigating_spurious_correlat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_generation/sage_subpopulation-aware_generative_enhancement_for_mitigating_spurious_correlat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Subpopulation-Aware Generative Enhancement for Mitigating Spurious Correlations
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 75e69bc08f51c616
 **Code**: [https://github.com/luoym-lym/SAGE](https://github.com/luoym-lym/SAGE)  
 **Area**: Image Generation  
 **Keywords**: Spurious correlations, latent subpopulations, diffusion models, data augmentation, worst-group accuracy  
+**Web**: [https://en.papernotes.org/AAAI2027/image_generation/sage_subpopulation-aware_generative_enhancement_for_mitigating_spurious_correlat/](https://en.papernotes.org/AAAI2027/image_generation/sage_subpopulation-aware_generative_enhancement_for_mitigating_spurious_correlat/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a2e42e12697d8559
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Cross-Species Neural Foundation Model for End-to-End Speech Decoding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lp1noMpMUG](https://openreview.net/forum?id=Lp1noMpMUG)  
 **Area**: Computational Neuroscience / Brain-Computer Interface / Multimodal Alignment  
-**Keywords**: Speech BCI, Neural Foundation Model, Cross-species Pre-training, End-to-End Decoding, Audio LLM
+**Keywords**: Speech BCI, Neural Foundation Model, Cross-species Pre-training, End-to-End Decoding, Audio LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/](https://en.papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/)  
 
 ## TL;DR
 This paper proposes BIT, an end-to-end brain-computer interface (BCI) that translates cortical neural activity directly into full sentences. It utilizes a Transformer neural encoder pre-trained via cross-species (human + monkey) and cross-task self-supervised masked modeling. This encoder is then fine-tuned with contrastive alignment to an Audio LLM, reducing the Word Error Rate (WER) of previous end-to-end methods from 24.69% to 10.22% while setting a new SOTA on the Brain-to-Text '24/'25 benchmarks under a cascaded framework.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b66a8be4aa6adf1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Visual Generative Priors without Text
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07767](https://arxiv.org/abs/2412.07767)  
 **Code**: [https://ant-research.github.io/lumos](https://ant-research.github.io/lumos) (Project Page)  
 **Area**: Image Generation  
-**Keywords**: Image-to-Image Generation, Visual Generative Priors, Self-Supervised Learning, Pre-training, Diffusion Model
+**Keywords**: Image-to-Image Generation, Visual Generative Priors, Self-Supervised Learning, Pre-training, Diffusion Model  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/](https://en.papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/)  
 
 ## TL;DR
 Proposes the Lumos framework, which learns visual generative priors through purely visual image-to-image (I2I) self-supervised pre-training, then matches or even surpasses existing T2I models with only 1/10 of the text-image pairs for fine-tuning. It also demonstrates superior performance over T2I priors on text-free visual tasks (I2V, NVS).

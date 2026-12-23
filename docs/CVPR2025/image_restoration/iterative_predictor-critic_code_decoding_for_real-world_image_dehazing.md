@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7682343ebf2d6cd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iterative Predictor-Critic Code Decoding for Real-World Image Dehazing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13147](https://arxiv.org/abs/2503.13147)  
 **Code**: Yes (marked as [Code] [Website] in the paper)  
 **Area**: Image Restoration / Dehazing  
-**Keywords**: Real-World Image Dehazing, Codebook Prior, Iterative Decoding, VQGAN, Predictor-Critic
+**Keywords**: Real-World Image Dehazing, Codebook Prior, Iterative Decoding, VQGAN, Predictor-Critic  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/](https://en.papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/)  
 
 ## TL;DR
 

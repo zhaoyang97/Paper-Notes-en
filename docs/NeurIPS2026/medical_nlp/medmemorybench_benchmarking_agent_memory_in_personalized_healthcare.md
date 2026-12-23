@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 7f8eb3ceb0ae9eef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 7f8eb3ceb0ae9eef
 **Code**: [https://github.com/AQ-MedAI/MedMemoryBench](https://github.com/AQ-MedAI/MedMemoryBench)  
 **Area**: Medical LLM
 **Keywords**: Agent Memory, Personalized Healthcare, Chronic Disease Management, Memory Saturation, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/](https://en.papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/)  
 
 ## TL;DR
 MedMemoryBench benchmarks agent memory in personalized healthcare by constructing year-long longitudinal patient event graphs with safety-critical trap events and introducing an evaluate-while-constructing streaming protocol, revealing that accumulated clinical noise triggers memory saturation and degrades multi-hop reasoning across mainstream memory architectures.

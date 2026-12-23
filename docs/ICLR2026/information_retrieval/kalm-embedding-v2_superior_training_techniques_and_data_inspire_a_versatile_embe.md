@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab081eb33347d350
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/) for clean math rendering, diagrams, and cross-venue search.
+
 # KaLM-Embedding-V2: Superior Training Techniques and Data Inspire A Versatile Embedding Model
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Y7qzhvWhcz](https://openreview.net/forum?id=Y7qzhvWhcz)  
 **Code**: https://kalm-embedding.github.io/ (Available)  
 **Area**: Text Embedding / Information Retrieval  
-**Keywords**: Text Embedding, Contrastive Learning, Contrastive Distillation, Hard Negatives, Multi-stage Training
+**Keywords**: Text Embedding, Contrastive Learning, Contrastive Distillation, Hard Negatives, Multi-stage Training  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/](https://en.papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/)  
 
 ## TL;DR
 This paper transforms a 0.5B Qwen2 decoder into a fully bidirectional encoder, coupled with a "Pre-training → Fine-tuning → Contrastive Distillation" three-stage pipeline, Focal-style reweighting, online hard negative mixing, and high-quality data engineering covering 100+ categories. This allows KaLM-Embedding-V2.5 to achieve SOTA results in the <1B parameter segment on MTEB Chinese and English benchmarks, even competing with models 3–26 times larger.

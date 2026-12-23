@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5c1851c824f7cc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/open-det_an_efficient_learning_framework_for_open-ended_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/open-det_an_efficient_learning_framework_for_open-ended_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-Det: An Efficient Learning Framework for Open-Ended Detection
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.20639](https://arxiv.org/abs/2505.20639)  
 **Code**: [https://github.com/Med-Process/Open-Det](https://github.com/Med-Process/Open-Det)  
 **Area**: Object Detection / Open-Vocabulary Detection / Multimodal VLM  
-**Keywords**: Open-Ended Detection, Vision-Language Alignment, knowledge distillation, LoRa Head, Masked Alignment Loss
+**Keywords**: Open-Ended Detection, Vision-Language Alignment, knowledge distillation, LoRa Head, Masked Alignment Loss  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/open-det_an_efficient_learning_framework_for_open-ended_detection/](https://en.papernotes.org/ICML2025/object_detection/open-det_an_efficient_learning_framework_for_open-ended_detection/)  
 
 ## TL;DR
 

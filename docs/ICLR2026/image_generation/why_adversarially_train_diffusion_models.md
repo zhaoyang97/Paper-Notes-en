@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aa79efc256f85f2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/why_adversarially_train_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/why_adversarially_train_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Adversarially Train Diffusion Models?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: aa79efc256f85f2e
 **Code**: https://github.com/OmnAI-Lab/Adversarial-Training-DM  
 **Area**: Diffusion Models  
 **Keywords**: Adversarial Training, Diffusion Models, Robust Generation, Data Contamination, Equivariant Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/why_adversarially_train_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/why_adversarially_train_diffusion_models/)  
 
 ## TL;DR
 This paper reformulates adversarial training from classifiers into an "equivariant smoothing" regularizer for diffusion models, enabling the denoising network to generate samples along cleaner and more stable score fields even when training data is highly contaminated or sampling trajectories are attacked.

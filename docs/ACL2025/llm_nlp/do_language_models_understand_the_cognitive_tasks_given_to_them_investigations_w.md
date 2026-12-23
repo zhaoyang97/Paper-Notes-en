@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45d6d2e9c9ce146b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Language Models Understand the Cognitive Tasks Given to Them? Investigations with the N-Back Paradigm
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.18120](https://arxiv.org/abs/2412.18120)  
 **Code**: [https://github.com/hxiaoyang/lm-nback](https://github.com/hxiaoyang/lm-nback)  
 **Area**: LLM/NLP - Cognitive Evaluation  
-**Keywords**: cognitive evaluation, N-back, working memory, task comprehension, LLM
+**Keywords**: cognitive evaluation, N-back, working memory, task comprehension, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/](https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/)  
 
 ## TL;DR
 Through a systematic analysis of cognitive task performance across multiple LLMs using the N-back paradigm, this study reveals that poor performance is primarily caused by insufficient task comprehension and task-set maintenance failure rather than working memory capacity constraints. Supported by curriculum learning, the best model (Llama 3.1 70b) can even perform the 10-back task (accuracy of 84.75%).

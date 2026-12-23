@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b5c1ffcb9e629d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Diffusion Model for Fast Infrared and Visible Video Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Streaming_Diffusion_Model_for_Fast_Infrared_and_Visible_Video_Fusion_CVPR_2026_paper.html)  
 **Code**: https://github.com/DandanYoung/SDMFusion (Available)  
 **Area**: Diffusion Models / Infrared and Visible Video Fusion / Low-level Vision  
-**Keywords**: Video Fusion, One-step Diffusion, Streaming Memory, Temporal Consistency, Optical Flow Alignment
+**Keywords**: Video Fusion, One-step Diffusion, Streaming Memory, Temporal Consistency, Optical Flow Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/](https://en.papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/)  
 
 ## TL;DR
 SDMFusion distills a pre-trained diffusion model into a "one-step sampling + streaming memory" framework for infrared-visible video fusion. It utilizes single-step residual sampling for real-time speed, gated temporal aggregation adapters with optical flow-aligned memory for inter-frame coherence, and a temporal consistency loss to suppress flickering and ghosting, achieving SOTA quality and the fastest inference across four benchmarks.

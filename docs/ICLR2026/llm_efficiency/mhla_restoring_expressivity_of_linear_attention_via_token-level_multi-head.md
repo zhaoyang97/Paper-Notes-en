@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b49eb6954180c6d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/) for clean math rendering, diagrams, and cross-venue search.
+
 # MHLA: Restoring Expressivity of Linear Attention via Token-Level Multi-Head
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b49eb6954180c6d9
 **Code**: [dagroup-pku.github.io/MHLA](https://dagroup-pku.github.io/MHLA) (Project Page)  
 **Area**: Efficient Attention / Linear Attention Architecture  
 **Keywords**: Linear Attention, Token-Level Multi-Head, Global Context Collapse, Rank, Linear Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/](https://en.papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/)  
 
 ## TL;DR
 This paper identifies "Global Context Collapse" as the root cause of performance degradation in linear attention—where all queries share a fixed $d \times d$ global KV summary, capping the attention matrix rank at $d$. The authors propose Multi-Head Linear Attention (MHLA), which partitions the sequence along the token dimension and utilizes a learnable coefficient matrix for query-conditioned mixing of local summaries. This approach elevates the rank upper bound to $\sum_b \min(n_b, d)$ and restores the expressivity of softmax attention while maintaining $O(N)$ complexity and avoiding extra convolutional or gating modules.

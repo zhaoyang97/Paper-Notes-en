@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 5d4f76a9278d5072
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/distribution-informed_online_conformal_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/distribution-informed_online_conformal_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution-informed Online Conformal Prediction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I69SaLbwqZ](https://openreview.net/forum?id=I69SaLbwqZ)  
 **Code**: https://github.com/creator-xi/Conformal-Optimistic-Prediction  
 **Area**: Learning Theory / Conformal Prediction / Online Learning / Uncertainty Quantification  
-**Keywords**: Online Conformal Prediction, Optimistic Gradient Descent, Coverage Guarantee, Regret Bound, Time Series
+**Keywords**: Online Conformal Prediction, Optimistic Gradient Descent, Coverage Guarantee, Regret Bound, Time Series  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/distribution-informed_online_conformal_prediction/](https://en.papernotes.org/ICLR2026/learning_theory/distribution-informed_online_conformal_prediction/)  
 
 ## TL;DR
 This paper proposes COP (Conformal Optimistic Prediction), which adds an "optimistic correction" step beyond the traditional reactive updates in online conformal prediction. By using the estimated CDF of non-conformity scores as a "hint" for the next step, the method produces narrower prediction intervals when predictable patterns exist in the data. Meanwhile, it maintains distribution-free finite-sample coverage guarantees, ensuring that long-term coverage is not compromised even if the CDF estimation is inaccurate.

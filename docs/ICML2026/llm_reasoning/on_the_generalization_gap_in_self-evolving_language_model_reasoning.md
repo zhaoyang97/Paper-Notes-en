@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9aee5f5f9f0daf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Generalization Gap in Self-Evolving Language Model Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01075](https://arxiv.org/abs/2606.01075)  
 **Code**: None  
 **Area**: LLM Reasoning / Self-Evolution / Preference Learning  
-**Keywords**: Closed-loop self-evolution, DPO, Generator-Verifier Game, Knights & Knaves, Reasoning Generalization
+**Keywords**: Closed-loop self-evolution, DPO, Generator-Verifier Game, Knights & Knaves, Reasoning Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/)  
 
 ## TL;DR
 Under the strict closed-loop setting of "unlabeled prompts + base model" only, this paper systematically compares four self-evolution (SE) strategies (single-round verification, multi-round revision, iterative training, curriculum learning) against oracle supervision. It finds that on Knights & Knaves logical reasoning, SE improves Gemma 3 4B from 31.0% to 44.8%, yet a persistent gap of 8–13% remains relative to the oracle's 53.3%. Only RevisionSE with a 12B model approaches oracle performance (52.8% vs. 53.6%).

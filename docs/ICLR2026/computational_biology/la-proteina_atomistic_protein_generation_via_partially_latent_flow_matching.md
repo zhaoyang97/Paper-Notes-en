@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf15a0fdcd0db21a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # La-Proteina: Atomistic Protein Generation via Partially Latent Flow Matching
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: bf15a0fdcd0db21a
 **Code**: [https://research.nvidia.com/labs/genair/la-proteina/](https://research.nvidia.com/labs/genair/la-proteina/)  
 **Area**: Computational Biology / Protein Generation  
 **Keywords**: All-atom protein design, partially latent variables, flow matching, joint sequence-structure generation, motif scaffolding  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/](https://en.papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/)  
 
 ## TL;DR
 La-Proteina utilizes a "partially latent" representation—explicitly modeling $\alpha$-carbon coordinates while compressing other atomistic details and sequences into a fixed-dimension per-residue latent variable. This approach transforms the mixed discrete-continuous and variable-dimension challenge of all-atom protein modeling into a pure continuous, fixed-dimension problem. By applying flow matching to jointly generate sequences and all-atom structures, it achieves SOTA performance in all-atom co-designability, diversity, and structural plausibility, scaling effectively to proteins up to 800 residues.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b9d29c7bb11dc31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCoRe: Salience-Coverage Reduction for Vision Token Pruning in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SCoRe_Salience-Coverage_Reduction_for_Vision_Token_Pruning_in_Vision_Language_Models_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Model Compression / Multimodal VLM  
-**Keywords**: Vision token pruning, weighted k-Center, Salience-Coverage, training-free, LVLM inference acceleration
+**Keywords**: Vision token pruning, weighted k-Center, Salience-Coverage, training-free, LVLM inference acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/](https://en.papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/)  
 
 ## TL;DR
 SCoRe reformulates LVLM vision token pruning from a two-stage heuristic—"attention-based Top-k followed by post-hoc diversity"—into a unified "representativeness optimization problem." It proves this problem is equivalent to the classical weighted k-Center problem and adopts a composite score encoding both salience and coverage for greedy selection. Being training-free and plug-and-play, it retains 95% performance while pruning 94.4% of tokens.

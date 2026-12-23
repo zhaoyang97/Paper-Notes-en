@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a6a0fa94b2cc1dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taught Well, Learned Ill: Towards Distillation-Conditional Backdoor Attack
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23871](https://arxiv.org/abs/2509.23871)  
 **Code**: [GitHub](https://github.com/WhitolfChen/SCAR)  
 **Area**: Safety  
-**Keywords**: knowledge distillation, backdoor attack, bi-level optimization, implicit differentiation, model security
+**Keywords**: knowledge distillation, backdoor attack, bi-level optimization, implicit differentiation, model security  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/](https://en.papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/)  
 
 ## TL;DR
 This paper proposes the Distillation-Conditional Backdoor Attack (DCBA) paradigm and its instantiation SCAR, which embeds a "dormant" backdoor into a teacher model via bi-level optimization. The backdoor remains undetectable on the teacher model but is activated and transferred to the student model during knowledge distillation, even when the distillation dataset is entirely clean.

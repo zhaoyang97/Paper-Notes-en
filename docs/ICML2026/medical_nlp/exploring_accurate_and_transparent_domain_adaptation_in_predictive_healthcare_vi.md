@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a2966aea8463fc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Accurate and Transparent Domain Adaptation in Predictive Healthcare via Concept-Grounded Orthogonal Inference
 
 **Conference**: ICML2026  
 **arXiv**: [2602.12542](https://arxiv.org/abs/2602.12542)  
 **Code**: To be confirmed  
 **Area**: Medical NLP / Domain Adaptation / Interpretability  
-**Keywords**: EHR Prediction, Domain Adaptation, Sparse Autoencoders, Orthogonal Decomposition, Concept Attribution
+**Keywords**: EHR Prediction, Domain Adaptation, Sparse Autoencoders, Orthogonal Decomposition, Concept Attribution  
+**Web**: [https://en.papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/](https://en.papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/)  
 
 ## TL;DR
 ExtraCare utilizes a "dictionary metric-induced orthogonal decomposition" to decouple Electronic Health Record (EHR) patient representations into "cross-domain invariant label information" and "domain-specific covariate residuals." It surpasses existing domain adaptation baselines on two real-world EHR datasets while mapping each latent variable back to specific ICD medical concepts via sparse dimension ablation. This informs clinicians exactly what was "preserved" and "discarded" during the adaptation process.

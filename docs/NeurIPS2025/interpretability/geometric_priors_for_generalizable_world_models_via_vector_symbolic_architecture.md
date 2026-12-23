@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: aee678abbf29b998
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Priors for Generalizable World Models via Vector Symbolic Architecture
 
 **Conference**: NeurIPS 2025  
@@ -24,6 +27,7 @@ content_hash: aee678abbf29b998
 **Code**: Unreleased  
 **Area**: Interpretability  
 **Keywords**: World Models, Vector Symbolic Architecture, Hyperdimensional Computing, FHRR, Geometric Deep Learning, Neurosymbolic AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/](https://en.papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/)  
 
 ## TL;DR
 

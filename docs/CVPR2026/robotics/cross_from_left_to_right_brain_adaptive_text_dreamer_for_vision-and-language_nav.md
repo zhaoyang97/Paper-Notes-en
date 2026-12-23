@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c3239b94c3662c87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross from Left to Right Brain: Adaptive Text Dreamer for Vision-and-Language Navigation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c3239b94c3662c87
 **Code**: To be open-sourced (the original text states "The code will be available")  
 **Area**: Embodied Navigation / Vision-and-Language Navigation (VLN)  
 **Keywords**: Vision-and-Language Navigation, LLM Imagination, Dual-branch Left-Right Brain, Textual Dreamer, State Grounded Cross-Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/](https://en.papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/)  
 
 ## TL;DR
 Addressing the language-perception alignment challenge caused by "partial observability" in VLN, this paper proposes **imagining future key semantics through language (rather than images)**. It introduces ATD, a dual-branch left-right brain structure: the left-brain LLM estimates the current navigation state, while the right-brain LLM textualizes the imagination of the scene ahead. Irrelevant details are filtered via State Grounded Cross-Attention (SGCA), and the information is injected into a graph navigation strategy via a decoder-free latent vector. With only 1.5B parameters, it achieves a 12%/11% improvement in SR/SPL on R2R val unseen compared to the baseline.

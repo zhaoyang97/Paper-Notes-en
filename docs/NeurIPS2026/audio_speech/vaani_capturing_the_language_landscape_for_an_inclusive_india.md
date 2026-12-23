@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 58a9e4f1b2c3d4e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/) for clean math rendering, diagrams, and cross-venue search.
+
 # VAANI: Capturing the Language Landscape for an Inclusive Digital India
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 58a9e4f1b2c3d4e5
 **Paper**: [https://arxiv.org/abs/2603.28714](https://arxiv.org/abs/2603.28714)  
 **Code**: [https://huggingface.co/datasets/artpark-iisc/VAANI](https://huggingface.co/datasets/artpark-iisc/VAANI)  
 **Area**: Audio & Speech  
-**Keywords**: Speech Dataset, Indic Languages, Spontaneous Speech, Multimodal Prompts, Automatic Speech Recognition
+**Keywords**: Speech Dataset, Indic Languages, Spontaneous Speech, Multimodal Prompts, Automatic Speech Recognition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/](https://en.papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/)  
 
 ## TL;DR
 To overcome narrow language coverage, dialectal flattening, and the absence of visual grounding in Indic speech resources, Project VAANI leverages field-captured image prompts to elicit spontaneous speech, creating an open-source multimodal corpus spanning 165 districts, 105 languages, 31,255 hours of audio, and 2,043 hours of expert transcriptions with substantial gains across multilingual ASR benchmarks.

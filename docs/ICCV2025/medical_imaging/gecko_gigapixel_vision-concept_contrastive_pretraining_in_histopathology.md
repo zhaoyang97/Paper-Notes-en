@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2caa89c0ef20027
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/gecko_gigapixel_vision-concept_contrastive_pretraining_in_histopathology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/gecko_gigapixel_vision-concept_contrastive_pretraining_in_histopathology/) for clean math rendering, diagrams, and cross-venue search.
+
 # GECKO: Gigapixel Vision-Concept Contrastive Pretraining in Histopathology
 
 **Conference**: ICCV 2025  
 **arXiv**: [2504.01009](https://arxiv.org/abs/2504.01009)  
 **Code**: [github.com/bmi-imaginelab/GECKO](https://github.com/bmi-imaginelab/GECKO)  
 **Area**: Medical Imaging / Computational Pathology  
-**Keywords**: WSI pretraining, concept prior, contrastive learning, multiple instance learning, interpretability
+**Keywords**: WSI pretraining, concept prior, contrastive learning, multiple instance learning, interpretability  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/gecko_gigapixel_vision-concept_contrastive_pretraining_in_histopathology/](https://en.papernotes.org/ICCV2025/medical_imaging/gecko_gigapixel_vision-concept_contrastive_pretraining_in_histopathology/)  
 
 ## TL;DR
 

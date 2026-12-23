@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: df12dddf4f0de5fa
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDRF: Inverse-Distilled Reward Fine-Tuning of Masked Discrete Diffusion Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.03641](https://arxiv.org/abs/2610.03641)  
 **OpenReview**: [https://openreview.net/forum?id=SfJkTpXA6p](https://openreview.net/forum?id=SfJkTpXA6p)  
 **Area**: Reinforcement Learning  
-**Keywords**: masked discrete diffusion, reward fine-tuning, inverse distillation, few-step sampling, policy gradient
+**Keywords**: masked discrete diffusion, reward fine-tuning, inverse distillation, few-step sampling, policy gradient  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/](https://en.papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/)  
 
 ## TL;DR
 To overcome intractable sequence likelihoods and reward hacking when fine-tuning masked discrete diffusion models (MDMs) in the few-step regime, IDRF replaces the sequence-level KL penalty with inverse-distillation regularization and combines it with clipped policy gradients on the student's own trajectories, achieving high reward with up to $32\times$ fewer denoising steps across DNA, image, and text generation while preserving sample quality.

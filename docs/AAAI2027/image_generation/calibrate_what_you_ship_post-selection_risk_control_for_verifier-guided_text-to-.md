@@ -11,6 +11,10 @@ tags:
   - Risk control
 content_hash: 72251a950f18499a
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrate What You SHIP: Post-Selection Risk Control for Verifier-Guided Text-to-Image Generation
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 72251a950f18499a
 **Code**: [https://github.com/xuanhuayin/SHIP](https://github.com/xuanhuayin/SHIP)  
 **Area**: Image Generation  
 **Keywords**: text-to-image, post-selection calibration, sequential stopping, risk control  
+**Web**: [https://en.papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/](https://en.papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/)  
 
 ## TL;DR
 

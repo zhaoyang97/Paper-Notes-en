@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ae4f5fdb6a1e17cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feature-Centric Unsupervised Node Representation Learning Without Homophily Assumption
 
 **Conference**: AAAI 2026
@@ -22,7 +25,8 @@ content_hash: ae4f5fdb6a1e17cb
 **Authors**: Sunwoo Kim, Soo Yong Lee, Kyungho Kim, Hyunjin Hwang, Jaemin Yoo, Kijung Shin (KAIST)
 **Code**: [GitHub](https://github.com/kswoo97/unsupervised-non-homophilic)  
 **Area**: Graph Learning
-**Keywords**: unsupervised node representation learning, graph convolution, non-homophilic graphs, clustering, feature-centric
+**Keywords**: unsupervised node representation learning, graph convolution, non-homophilic graphs, clustering, feature-centric  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/](https://en.papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/)  
 
 ## TL;DR
 

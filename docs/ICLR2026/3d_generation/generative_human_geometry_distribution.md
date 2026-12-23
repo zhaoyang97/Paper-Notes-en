@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 93202bdbd15caa55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/generative_human_geometry_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/generative_human_geometry_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Human Geometry Distribution
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 93202bdbd15caa55
 **Code**: TBD  
 **Area**: 3D Generation & Editing  
 **Keywords**: Geometry Distribution, Flow Matching, SMPL, 3D Human Generation, Clothing Details, Feature Map Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/generative_human_geometry_distribution/](https://en.papernotes.org/ICLR2026/3d_generation/generative_human_geometry_distribution/)  
 
 ## TL;DR
 The authors upgrade "Geometry Distribution" from representing a single object to a "generative model scalable to datasets." By replacing network weights with 2D feature maps and using the SMPL template as the source distribution for Flow Matching instead of a Gaussian, this work enables large-scale 3D human generation with geometry distributions for the first time, achieving a 57% improvement in geometry quality over the SOTA.

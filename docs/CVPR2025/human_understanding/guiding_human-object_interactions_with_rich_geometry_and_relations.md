@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92cb738197789c9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/guiding_human-object_interactions_with_rich_geometry_and_relations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/guiding_human-object_interactions_with_rich_geometry_and_relations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guiding Human-Object Interactions with Rich Geometry and Relations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20172](https://arxiv.org/abs/2503.20172)  
 **Code**: [https://lalalfhdh.github.io/rog_page/](https://lalalfhdh.github.io/rog_page/)  
 **Area**: Human Understanding  
-**Keywords**: Human-Object Interaction, Interactive Distance Field, Diffusion Models, Geometric Representation, Motion Generation
+**Keywords**: Human-Object Interaction, Interactive Distance Field, Diffusion Models, Geometric Representation, Motion Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/guiding_human-object_interactions_with_rich_geometry_and_relations/](https://en.papernotes.org/CVPR2025/human_understanding/guiding_human-object_interactions_with_rich_geometry_and_relations/)  
 
 ## TL;DR
 

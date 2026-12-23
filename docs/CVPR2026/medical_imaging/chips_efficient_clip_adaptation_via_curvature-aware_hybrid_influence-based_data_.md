@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: dbb4fd2b9d0adbdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/chips_efficient_clip_adaptation_via_curvature-aware_hybrid_influence-based_data_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/chips_efficient_clip_adaptation_via_curvature-aware_hybrid_influence-based_data_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHIPS: Efficient CLIP Adaptation via Curvature-aware Hybrid Influence-based Data Selection
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: dbb4fd2b9d0adbdf
 **Code**: [Available](https://github.com/mihara-bot/CHIPS)  
 **Area**: Medical Imaging  
 **Keywords**: CLIP Adaptation, Data Selection, Curvature-aware, Continued Pre-training, Medical Imaging  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/chips_efficient_clip_adaptation_via_curvature-aware_hybrid_influence-based_data_/](https://en.papernotes.org/CVPR2026/medical_imaging/chips_efficient_clip_adaptation_via_curvature-aware_hybrid_influence-based_data_/)  
 
 ## TL;DR
 

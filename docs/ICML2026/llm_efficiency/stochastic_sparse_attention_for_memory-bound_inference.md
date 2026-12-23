@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 599056acf7355789
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/stochastic_sparse_attention_for_memory-bound_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/stochastic_sparse_attention_for_memory-bound_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Sparse Attention for Memory-Bound Inference
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01910](https://arxiv.org/abs/2605.01910)  
 **Code**: <https://github.com/OPUSLab/SANTA.git>  
 **Area**: Model Compression / LLM Inference Acceleration / Attention Optimization  
-**Keywords**: Sparse Attention, Random Sampling, KV-cache, Stratified Sampling, GPU kernel
+**Keywords**: Sparse Attention, Random Sampling, KV-cache, Stratified Sampling, GPU kernel  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/stochastic_sparse_attention_for_memory-bound_inference/](https://en.papernotes.org/ICML2026/llm_efficiency/stochastic_sparse_attention_for_memory-bound_inference/)  
 
 ## TL;DR
 SANTA treats the value aggregation $AV$ of attention as an "expectation of value rows $V$ weighted by softmax probabilities $A$." It transforms this into an unbiased estimator that samples $S \ll n_k$ indices from $A$ without replacement and directly averages the corresponding $V$ rows. By employing stratified/systematic sampling to reduce variance and implementing GPU kernels aligned with FlashDecoding, SANTA achieves a 1.5× end-to-end speedup compared to FlashInfer/FlashDecoding in 32k context scenarios without accuracy degradation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 982570d572325b4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParticleGS: Learning Neural Gaussian Particle Dynamics from Videos for Prior-free Physical Motion Extrapolation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Quan_ParticleGS_Learning_Neural_Gaussian_Particle_Dynamics_from_Videos_for_Prior-free_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic 3DGS, Motion Extrapolation, Neural ODE, Physical Modeling, Particle Dynamics
+**Keywords**: Dynamic 3DGS, Motion Extrapolation, Neural ODE, Physical Modeling, Particle Dynamics  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/](https://en.papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/)  
 
 ## TL;DR
 ParticleGS treats each 3D Gaussian as a physics-driven "particle," utilizing a set of shared latent dynamic fields and Neural ODEs to learn continuous-time evolution. This enables physically consistent motion extrapolation beyond the observed time window, achieving over 5 dB higher extrapolation PSNR compared to time-conditioned methods and approximately 2.5 dB higher than velocity field methods across four dynamic scene datasets.

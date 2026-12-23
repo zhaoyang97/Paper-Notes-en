@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 09e51f495e34f9d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/passing_the_driving_knowledge_test/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/passing_the_driving_knowledge_test/) for clean math rendering, diagrams, and cross-venue search.
+
 # Passing the Driving Knowledge Test
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.21824](https://arxiv.org/abs/2508.21824)  
 **Code**: [driveqaiccv.github.io](https://driveqaiccv.github.io)  
 **Area**: Autonomous Driving / Driving Knowledge QA Evaluation
-**Keywords**: Driving Knowledge Test, LLM, MLLM, VQA, Traffic Rules, benchmark, Fine-tuning
+**Keywords**: Driving Knowledge Test, LLM, MLLM, VQA, Traffic Rules, benchmark, Fine-tuning  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/passing_the_driving_knowledge_test/](https://en.papernotes.org/ICCV2025/autonomous_driving/passing_the_driving_knowledge_test/)  
 
 ## TL;DR
 

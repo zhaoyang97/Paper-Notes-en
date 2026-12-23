@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24780285245061bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPAN: Spatial-Projection Alignment for Monocular 3D Object Detection
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.06702](https://arxiv.org/abs/2511.06702)  
 **Code**: [Project Homepage](https://wyfdut.github.io/SPAN/)  
 **Area**: Autonomous Driving  
-**Keywords**: Monocular 3D detection, geometric consistency, spatial alignment, projection constraints, plug-and-play
+**Keywords**: Monocular 3D detection, geometric consistency, spatial alignment, projection constraints, plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/)  
 
 ## TL;DR
 

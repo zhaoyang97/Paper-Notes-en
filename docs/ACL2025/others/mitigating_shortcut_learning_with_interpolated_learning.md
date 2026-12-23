@@ -13,7 +13,12 @@ date: 2026-05-08
 content_hash: aa5b28132e6e2b44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/mitigating_shortcut_learning_with_interpolated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/mitigating_shortcut_learning_with_interpolated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Shortcut Learning with InterpoLated Learning
+
+**Web**: [https://en.papernotes.org/ACL2025/others/mitigating_shortcut_learning_with_interpolated_learning/](https://en.papernotes.org/ACL2025/others/mitigating_shortcut_learning_with_interpolated_learning/)  
 
 | Conference | Year | Paper Link | Code |
 |----------|------|---------|------|

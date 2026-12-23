@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9460e18b41377536
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pathology-knowledge Enhanced Multi-instance Prompt Learning for Few-shot Whole Slide Image Classification
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10814](https://arxiv.org/abs/2407.10814)  
 **Code**: None  
 **Area**: Medical Image Analysis / Pathological Imagery  
-**Keywords**: few-shot learning, Prompt Learning, Whole Slide Image, Multiple Instance Learning, Vision-Language Model
+**Keywords**: few-shot learning, Prompt Learning, Whole Slide Image, Multiple Instance Learning, Vision-Language Model  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/](https://en.papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/)  
 
 ## TL;DR
 

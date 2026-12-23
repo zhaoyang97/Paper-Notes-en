@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f51f2797958c3de0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reason2Drive: Towards Interpretable and Chain-Based Reasoning for Autonomous Driving
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.03661](https://arxiv.org/abs/2312.03661)  
 **Code**: [https://github.com/fudan-zvg/Reason2Drive](https://github.com/fudan-zvg/Reason2Drive)  
 **Area**: Autonomous Driving  
-**Keywords**: autonomous driving, chain-based reasoning, VLM, benchmark dataset, interpretable decision-making
+**Keywords**: autonomous driving, chain-based reasoning, VLM, benchmark dataset, interpretable decision-making  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/](https://en.papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)  
 
 ## TL;DR
 This paper constructs the Reason2Drive benchmark dataset (600K+ video-text pairs, covering perception-prediction-reasoning chain tasks), proposes ADRScore as a new metric to evaluate the correctness of chain-based reasoning, and designs a Prior Tokenizer + Instructed Vision Decoder framework to enhance the object-level perception and reasoning capabilities of VLMs, significantly outperforming all baselines on autonomous driving reasoning tasks.

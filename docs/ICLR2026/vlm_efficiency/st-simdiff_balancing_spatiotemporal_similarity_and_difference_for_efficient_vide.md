@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 684aa4bd5fc386d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/st-simdiff_balancing_spatiotemporal_similarity_and_difference_for_efficient_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/st-simdiff_balancing_spatiotemporal_similarity_and_difference_for_efficient_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # ST-SimDiff: Balancing Spatiotemporal Similarity and Difference for Efficient Video Understanding with MLLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=he8kYNcoMA](https://openreview.net/forum?id=he8kYNcoMA)  
 **Code**: https://github.com/bingjunluo/ST-SimDiff  
 **Area**: Multimodal VLM / VLM Efficiency / Video Understanding  
-**Keywords**: Video token compression, Spatiotemporal graph, Community detection, Difference detection, Training-free
+**Keywords**: Video token compression, Spatiotemporal graph, Community detection, Difference detection, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/st-simdiff_balancing_spatiotemporal_similarity_and_difference_for_efficient_vide/](https://en.papernotes.org/ICLR2026/vlm_efficiency/st-simdiff_balancing_spatiotemporal_similarity_and_difference_for_efficient_vide/)  
 
 ## TL;DR
 To address the visual token explosion in large multimodal models (LVLMs) when processing long videos, this paper proposes ST-SimDiff, a training-free framework. It constructs a spatiotemporal graph of all visual tokens and parallelly performs community detection via "similarity" to retain representative tokens and mutation detection via "difference" to retain event tokens. Finally, it fine-tunes the token budget using attention. At 30%/50% token budgets, it consistently outperforms SOTA methods like FastV and FrameFusion, even matching the performance of the full 100% token model on certain benchmarks.

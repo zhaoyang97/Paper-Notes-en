@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 995b4bb8768d6f4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/fedvla_federated_vision-language-action_learning_with_dual_gating_mixture-of-exp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/fedvla_federated_vision-language-action_learning_with_dual_gating_mixture-of-exp/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedVLA: Federated Vision-Language-Action Learning with Dual Gating Mixture-of-Experts for Robotic Manipulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.02190](https://arxiv.org/abs/2508.02190)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Federated Learning, Vision-Language-Action Model, Mixture-of-Experts, Robotic Manipulation, Privacy Preservation
+**Keywords**: Federated Learning, Vision-Language-Action Model, Mixture-of-Experts, Robotic Manipulation, Privacy Preservation  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/fedvla_federated_vision-language-action_learning_with_dual_gating_mixture-of-exp/](https://en.papernotes.org/ICCV2025/llm_safety/fedvla_federated_vision-language-action_learning_with_dual_gating_mixture-of-exp/)  
 
 ## TL;DR
 

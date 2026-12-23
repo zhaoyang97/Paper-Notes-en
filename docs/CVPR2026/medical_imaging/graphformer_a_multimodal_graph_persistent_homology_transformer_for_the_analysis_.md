@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da29130e03d984eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/graphformer_a_multimodal_graph_persistent_homology_transformer_for_the_analysis_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/graphformer_a_multimodal_graph_persistent_homology_transformer_for_the_analysis_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraPHFormer: A Multimodal Graph Persistent Homology Transformer for the Analysis of Neuroscience Morphologies
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shah_GraPHFormer_A_Multimodal_Graph_Persistent_Homology_Transformer_for_the_Analysis_CVPR_2026_paper.html)  
 **Code**: https://github.com/Uzshah/GraPHFormer  
 **Area**: Medical Imaging  
-**Keywords**: Neuronal Morphology, Persistent Homology, Topological Data Analysis, Multimodal Contrastive Learning, CLIP
+**Keywords**: Neuronal Morphology, Persistent Homology, Topological Data Analysis, Multimodal Contrastive Learning, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/graphformer_a_multimodal_graph_persistent_homology_transformer_for_the_analysis_/](https://en.papernotes.org/CVPR2026/medical_imaging/graphformer_a_multimodal_graph_persistent_homology_transformer_for_the_analysis_/)  
 
 ## TL;DR
 Ours aligns complementary "Graph Structure" and "Topological Persistent Homology" views of neuronal skeletons into a shared embedding space using CLIP-style symmetric InfoNCE. The graph encoder (TreeLSTM) captures local geometry, while the visual encoder (DINOv2 processing 3-channel persistence images) captures global topology. This approach achieves SOTA on 5 out of 6 neuronal morphology benchmarks, with gains up to 4.9 points in self-supervised settings over the previous generation.

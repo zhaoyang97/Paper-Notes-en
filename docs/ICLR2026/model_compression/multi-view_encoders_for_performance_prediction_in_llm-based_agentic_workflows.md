@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8aa6ab3a3651a23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/multi-view_encoders_for_performance_prediction_in_llm-based_agentic_workflows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/multi-view_encoders_for_performance_prediction_in_llm-based_agentic_workflows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-View Encoders for Performance Prediction in LLM-Based Agentic Workflows
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.19764](https://arxiv.org/abs/2505.19764)  
 **Code**: [GitHub](https://github.com/deepauto-ai/agentic-predictor)  
 **Area**: Model Compression  
-**Keywords**: Performance Prediction, Multi-View Encoding, Agent Workflows, Graph Neural Networks, Unsupervised Pre-training
+**Keywords**: Performance Prediction, Multi-View Encoding, Agent Workflows, Graph Neural Networks, Unsupervised Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/multi-view_encoders_for_performance_prediction_in_llm-based_agentic_workflows/](https://en.papernotes.org/ICLR2026/model_compression/multi-view_encoders_for_performance_prediction_in_llm-based_agentic_workflows/)  
 
 ## TL;DR
 

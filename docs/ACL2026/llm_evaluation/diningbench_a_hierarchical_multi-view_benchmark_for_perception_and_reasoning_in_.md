@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3878ec7470816c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiningBench: A Hierarchical Multi-view Benchmark for Perception and Reasoning in the Dietary Domain
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10425](https://arxiv.org/abs/2604.10425)  
 **Code**: https://huggingface.co/datasets/meituan/DiningBench (Available)  
 **Area**: Multimodal VLM / Evaluation Benchmark / Food Visual Understanding  
-**Keywords**: Food benchmark, Multi-view, Fine-grained classification, Nutrition estimation, VQA
+**Keywords**: Food benchmark, Multi-view, Fine-grained classification, Nutrition estimation, VQA  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/](https://en.papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/)  
 
 ## TL;DR
 The authors constructed DiningBench, the first hierarchical multi-view food benchmark (3,021 dishes / 15,928 images / avg. 5.27 views per dish). It covers three levels of cognitive tasks: "Fine-grained classification (same-store hard negatives) → Nutrition estimation (4-dimensional regression) → VQA (reasoning)." Evaluation of 29 SOTA VLM systems reveals that existing models are significantly deficient in fine-grained visual discrimination and nutritional quantification, and that Chain-of-Thought (CoT) actually impairs pure visual perception.

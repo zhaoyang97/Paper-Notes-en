@@ -14,13 +14,17 @@ content_hash: 83aeefc0251c7c9f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Road Taken: The Role of Optimizers at the Edge of Stability
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.18415](https://arxiv.org/abs/2608.18415)  
 **OpenReview**: [https://openreview.net/forum?id=jEb5mFuMoP](https://openreview.net/forum?id=jEb5mFuMoP)  
 **Area**: Optimization & Theory  
-**Keywords**: Edge of Stability, Learning Impedance, First-Order Optimizers, Directional Smoothness, Root Locus Analysis
+**Keywords**: Edge of Stability, Learning Impedance, First-Order Optimizers, Directional Smoothness, Root Locus Analysis  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/](https://en.papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/)  
 
 ## TL;DR
 This paper shows that classical edge-of-stability (EoS) bounds suffer systematic, optimizer-dependent offsets up to $\times 21.1$ because they assume updates always occupy the worst-case Hessian eigenmode, and introduces *learning impedance* $\zeta$ and the *realized edge of stability* $\hat{\zeta}$ along the actual update direction to eliminate these offsets while cutting diagnostic compute by 95.3%.

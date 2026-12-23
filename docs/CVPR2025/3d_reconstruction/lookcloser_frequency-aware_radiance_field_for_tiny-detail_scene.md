@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa0f7cd21759fcaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/lookcloser_frequency-aware_radiance_field_for_tiny-detail_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/lookcloser_frequency-aware_radiance_field_for_tiny-detail_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # LookCloser: Frequency-aware Radiance Field for Tiny-Detail Scene (FA-NeRF)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18513](https://arxiv.org/abs/2503.18513)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF, Frequency-aware, Multi-frequency scene, Tiny-detail rendering, Adaptive sampling
+**Keywords**: NeRF, Frequency-aware, Multi-frequency scene, Tiny-detail rendering, Adaptive sampling  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/lookcloser_frequency-aware_radiance_field_for_tiny-detail_scene/](https://en.papernotes.org/CVPR2025/3d_reconstruction/lookcloser_frequency-aware_radiance_field_for_tiny-detail_scene/)  
 
 ## TL;DR
 

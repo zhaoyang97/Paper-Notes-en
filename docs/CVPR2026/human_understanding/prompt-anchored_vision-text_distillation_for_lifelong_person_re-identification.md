@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c01d75be51f57899
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-Anchored Vision–Text Distillation for Lifelong Person Re-identification
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.05027](https://arxiv.org/abs/2605.05027)  
 **Code**: https://github.com/zu-zi/PAD (Available)  
 **Area**: Human Understanding / Person Re-identification / Continual Learning  
-**Keywords**: Lifelong Person Re-identification, Exemplar-free, Vision-Text Distillation, Prompt Learning, CLIP
+**Keywords**: Lifelong Person Re-identification, Exemplar-free, Vision-Text Distillation, Prompt Learning, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/](https://en.papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/)  
 
 ## TL;DR
 PAD treats the frozen CLIP text encoder as a cross-domain invariant "semantic anchor." By employing an **asymmetric vision-text distillation**—weak text-side distillation to ensure semantic stability and strong vision-side EMA distillation to maintain plasticity—it simultaneously suppresses catastrophic forgetting and semantic drift in exemplar-free lifelong person Re-ID. It achieves an average mAP of 70.7 on seen domains and 78.6 on unseen domains, significantly outperforming previous SOTA methods.

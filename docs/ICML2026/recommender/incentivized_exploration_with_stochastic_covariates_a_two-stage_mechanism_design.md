@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3f8a79d5b5775014
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentivized Exploration with Stochastic Covariates: A Two-Stage Mechanism Design for Recommender System
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3f8a79d5b5775014
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Contextual Bandits / Mechanism Design  
 **Keywords**: Incentive Compatibility, Contextual Bandits, Mechanism Design, Cold Start, Inverse Gap Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/](https://en.papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/)  
 
 ## TL;DR
 RCB integrates "exploration-exploitation" and "user incentive compatibility" into a contextual bandit problem under Dynamic Bayesian Incentive Compatibility (DBIC) constraints. It proposes a two-stage algorithm (Cold Start + IPGS), proves $\tilde{O}(\sqrt{KdT})$ regret in stochastic user covariate scenarios, allows for the integration of any offline learning oracle, and quantifies the "incentive price" — showing that the cold start sample size grows as $1/\epsilon^2$ as the $\epsilon$ constraint tightens.

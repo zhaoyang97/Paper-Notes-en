@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d856ef2e51d3178
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Deterministic Horizon: When Extended Reasoning Fails and Tool Delegation Becomes Necessary
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00376](https://arxiv.org/abs/2606.00376)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Agent  
-**Keywords**: Reasoning Failure, Chain-of-Thought, Attention Capacity, Tool Delegation, State Tracking
+**Keywords**: Reasoning Failure, Chain-of-Thought, Attention Capacity, Tool Delegation, State Tracking  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/](https://en.papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/)  
 
 ## TL;DR
 This paper identifies a "**Deterministic Horizon**" (approx. 19-31 steps) in decoder-only Transformers for tasks requiring deterministic state tracking, where extending reasoning beyond this threshold leads to performance collapse due to attention capacity limits. Through information theory and large-scale empirical analysis (720,000 evaluations), the authors prove this is an **architectural capability** failure ("Decoherence") rather than a "Simplicity Bias," and quantitatively demonstrate the **necessity** of tool delegation (e.g., symbolic solvers)—which can restore accuracy from 24-42% to 86-94%.

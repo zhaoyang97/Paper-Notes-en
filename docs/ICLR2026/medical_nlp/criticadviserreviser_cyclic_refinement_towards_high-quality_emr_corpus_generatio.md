@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c50cca066cdd2e56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critic-Adviser-Reviser Cyclic Refinement: Towards High-Quality EMR Corpus Generation with LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7y11BdJIOp](https://openreview.net/forum?id=7y11BdJIOp)  
 **Code**: None  
 **Area**: Medical NLP / LLM Multi-Agent / Synthetic Data Generation  
-**Keywords**: EMR Synthesis, Cyclic Refinement, Multi-Agent, Clinical Quality, Privacy Protection
+**Keywords**: EMR Synthesis, Cyclic Refinement, Multi-Agent, Clinical Quality, Privacy Protection  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/](https://en.papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/)  
 
 ## TL;DR
 Addressing the issues where LLMs directly generating Electronic Medical Records (EMR) "only imitate, suffer from distribution distortion, and lack quality constraints," this paper proposes LLM-CARe. This framework employs a "corpus → section → document" three-level granularity, with each level refined by a Critic/Adviser/Reviser agent cycle. Without accessing any real EMR text, it significantly pushes the quality of synthetic records and downstream clinical task performance beyond the SOTA.

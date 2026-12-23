@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95075e07bdafb75c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19739](https://arxiv.org/abs/2601.19739)  
 **Code**: [https://runjia.tech/iclr_tokenseek (Project Page)](https://runjia.tech/iclr_tokenseek)  
 **Area**: Interpretability  
-**Keywords**: Memory-Efficient Fine-Tuning, Token Pruning, Instance-Aware, Activation Memory Optimization, PEFT Compatibility
+**Keywords**: Memory-Efficient Fine-Tuning, Token Pruning, Instance-Aware, Activation Memory Optimization, PEFT Compatibility  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/](https://en.papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/)  
 
 ## TL;DR
 TokenSeek is proposed as a universal memory optimization plugin for Transformer fine-tuning. By combining contextual attention information and gradient signals for instance-level token importance evaluation, it retains only 10% of high-value tokens for gradient updates. This achieves up to 65.7% memory savings while maintaining or even exceeding the performance of full-token fine-tuning.

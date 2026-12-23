@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9725fec76beb8182
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/dual-level_adapter_boosting_prompt-free_curvilinear_structure_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/dual-level_adapter_boosting_prompt-free_curvilinear_structure_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-level Adapter Boosting Prompt-free Curvilinear Structure Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Dual-level_Adapter_Boosting_Prompt-free_Curvilinear_Structure_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/kylechuuuuu/SACM  
 **Area**: Semantic Segmentation / Parameter-Efficient Fine-Tuning  
-**Keywords**: Curvilinear Structure Segmentation, SAM Adapter, Prompt-free Segmentation, Cross-domain Generalization, Few-shot Fine-tuning
+**Keywords**: Curvilinear Structure Segmentation, SAM Adapter, Prompt-free Segmentation, Cross-domain Generalization, Few-shot Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/dual-level_adapter_boosting_prompt-free_curvilinear_structure_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/dual-level_adapter_boosting_prompt-free_curvilinear_structure_segmentation/)  
 
 ## TL;DR
 By inserting "intra-block + extra-block" dual-level adapters into a frozen SAM encoder, coupled with a prompt-free decoder that aggregates multi-layer features and a dual-stage mask refinement, this method achieves state-of-the-art (SOTA) performance across 12 highly diverse curvilinear structure datasets (including retinal vessels, roads, tire treads, and wires) using only 18 labeled images (3-shot per dataset). It also demonstrates strong zero-prompt generalization to novel classes and unseen distributions.

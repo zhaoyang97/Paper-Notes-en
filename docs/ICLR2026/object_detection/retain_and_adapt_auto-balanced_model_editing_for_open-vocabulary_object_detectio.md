@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f72d3fb0b86607e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retain and Adapt: Auto-Balanced Model Editing for Open-Vocabulary Object Detection under Domain Shifts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4fOGZWupMM](https://openreview.net/forum?id=4fOGZWupMM)  
 **Code**: Project Page (Mentioned in paper, to be confirmed)  
 **Area**: Open-Vocabulary Object Detection / Model Editing / Continual Learning  
-**Keywords**: Open-Vocabulary Detection, Model Editing, Cross-Domain Few-Shot, Auto-Balanced, Order-Agnostic
+**Keywords**: Open-Vocabulary Detection, Model Editing, Cross-Domain Few-Shot, Auto-Balanced, Order-Agnostic  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/](https://en.papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/)  
 
 ## TL;DR
 This work introduces "model editing" to Open-Vocabulary Object Detection (OVOD) for the first time. By fine-tuning only the FFN output projection layers and storing compact KV covariance statistics, the method utilizes a data-adaptive diagonal matrix $\Gamma$ to replace the manually tuned hyperparameter $\lambda$. This approach automatically balances "retaining pre-trained capabilities" and "adapting to new domains"—achieving an Adaptation Gain Ratio (AGR) of approximately 95–99% across 19 cross-domain few-shot tasks while retaining 94–98% of original COCO performance. Furthermore, tasks can be added or removed in any order without retraining.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d573e09fd34fb841
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/a_graph-theoretical_perspective_on_law_design_for_multiagent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/a_graph-theoretical_perspective_on_law_design_for_multiagent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Graph-Theoretical Perspective on Law Design for Multiagent Systems
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06361](https://arxiv.org/abs/2511.06361)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: law design, multiagent systems, vertex cover, hypergraph, responsibility gap
+**Keywords**: law design, multiagent systems, vertex cover, hypergraph, responsibility gap  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/a_graph-theoretical_perspective_on_law_design_for_multiagent_systems/](https://en.papernotes.org/AAAI2026/llm_agent/a_graph-theoretical_perspective_on_law_design_for_multiagent_systems/)  
 
 ## TL;DR
 

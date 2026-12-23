@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: afad0420dbb51a50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReWeaver: Towards Simulation-Ready and Topology-Accurate Garment Reconstruction
 
 **Conference**: CVPR2026  
@@ -24,6 +27,7 @@ content_hash: afad0420dbb51a50
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Garment Reconstruction, Sewing Patterns, Topology Reconstruction, Multi-view Reconstruction, Physical Simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/)  
 
 ## TL;DR
 

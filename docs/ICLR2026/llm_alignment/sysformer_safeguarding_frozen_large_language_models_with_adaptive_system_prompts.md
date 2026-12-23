@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a29d5b5ab711f80c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/sysformer_safeguarding_frozen_large_language_models_with_adaptive_system_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/sysformer_safeguarding_frozen_large_language_models_with_adaptive_system_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sysformer: Safeguarding Frozen Large Language Models with Adaptive System Prompts
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.15751](https://arxiv.org/abs/2506.15751)  
 **Code**: [GitHub](https://github.com/Ksartik/sysformer)  
 **Area**: LLM Alignment  
-**Keywords**: system prompt, LLM safety, jailbreak defense, frozen model, adaptive prompting
+**Keywords**: system prompt, LLM safety, jailbreak defense, frozen model, adaptive prompting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/sysformer_safeguarding_frozen_large_language_models_with_adaptive_system_prompts/](https://en.papernotes.org/ICLR2026/llm_alignment/sysformer_safeguarding_frozen_large_language_models_with_adaptive_system_prompts/)  
 
 ## TL;DR
 

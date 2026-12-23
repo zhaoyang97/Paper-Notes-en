@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc3f85edf0673203
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PDCR: Perception-Decomposed Confidence Reward for Vision-Language Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.13467](https://arxiv.org/abs/2605.13467)  
 **Code**: https://github.com/hee-suk-yoon/PDCR  
 **Area**: Multimodal VLM / Alignment RLHF  
-**Keywords**: Vision-Language Reasoning, RLVR, Process Reward, Confidence Growth, Skill Decomposition
+**Keywords**: Vision-Language Reasoning, RLVR, Process Reward, Confidence Growth, Skill Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/)  
 
 ## TL;DR
 Addressing the issue where directly migrating "confidence growth process rewards" from the language domain to vision-language reasoning fails because sparse visual perception steps are overwhelmed by the statistics of dense textual reasoning steps (mixture-induced signal degradation). PDCR uses a model-internal Visual Dependence Score combined with an Otsu threshold to cluster steps into "perception" and "reasoning" in an unsupervised manner. Advantages are then calculated via independent min-max normalization within each cluster, providing sparse visual steps with correctly scaled reward signals. This approach consistently outperforms GRPO/DAPO/PACR across 7 V-L reasoning benchmarks.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f5d5aff305f9f59f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rényi Sharpness: A Novel Sharpness That Strongly Correlates with Generalization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rRIhUpobCv](https://openreview.net/forum?id=rRIhUpobCv)  
 **Code**: Available (Anonymous link provided in the paper)  
 **Area**: Learning Theory / Generalization / Loss Landscape  
-**Keywords**: Sharpness, Generalization Bound, Hessian Spectrum, Rényi Entropy, Sharpness-Aware Minimization
+**Keywords**: Sharpness, Generalization Bound, Hessian Spectrum, Rényi Entropy, Sharpness-Aware Minimization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/](https://en.papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/)  
 
 ## TL;DR
 This paper identifies that the true determinant of generalization is the "average dispersion/unevenness" of the Hessian spectrum. It defines **Rényi sharpness** (the negative Rényi entropy of the normalized Hessian spectrum) using information theory and demonstrates its strong correlation with generalization across various scenarios (Kendall’s $\tau$ typically between 0.6–0.9, significantly outperforming older metrics like trace, SAM, and PAC-Bayes). Based on this, it derives generalization bounds and a competitive RSAM training regularization algorithm.

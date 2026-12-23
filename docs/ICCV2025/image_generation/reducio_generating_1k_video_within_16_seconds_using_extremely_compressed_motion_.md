@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8899e625f3fe0433
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/reducio_generating_1k_video_within_16_seconds_using_extremely_compressed_motion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/reducio_generating_1k_video_within_16_seconds_using_extremely_compressed_motion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # REDUCIO! Generating 1K Video within 16 Seconds using Extremely Compressed Motion Latents
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.13552](https://arxiv.org/abs/2411.13552)  
 **Code**: [GitHub](https://github.com/microsoft/Reducio-VAE)  
 **Area**: Image Generation / Video Generation
-**Keywords**: Video Generation, Motion Latents, Video VAE, Extreme Compression, DiT, Efficient Inference
+**Keywords**: Video Generation, Motion Latents, Video VAE, Extreme Compression, DiT, Efficient Inference  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/reducio_generating_1k_video_within_16_seconds_using_extremely_compressed_motion_/](https://en.papernotes.org/ICCV2025/image_generation/reducio_generating_1k_video_within_16_seconds_using_extremely_compressed_motion_/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b36e2b964a30e874
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Color Quantization: A Training-Oriented Framework for Dataset-Level Compression
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: b36e2b964a30e874
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: Dataset Compression, Color Quantization, Palette Sharing, Attention Guidance, Texture Preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/](https://en.papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/)  
 
 ## TL;DR
 The Dataset Color Quantization (DCQ) framework is proposed to reduce color redundancy at the dataset level through three mechanisms: chroma-aware clustering, attention-guided palette allocation, and texture-preserving optimization, achieving storage compression while maintaining training effectiveness.

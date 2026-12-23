@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bb584b2b28718dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/train_with_perturbation_infer_after_merging_a_two-stage_framework_for_continual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/train_with_perturbation_infer_after_merging_a_two-stage_framework_for_continual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Train with Perturbation, Infer after Merging: A Two-Stage Framework for Continual Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22389](https://arxiv.org/abs/2505.22389)  
 **Code**: [github.com/qhmiao/P-M-for-Continual-Learning](https://github.com/qhmiao/P-M-for-Continual-Learning)  
 **Area**: Model Compression
-**Keywords**: Continual Learning, Model Merging, Task Vector, Parameter Perturbation, LoRA
+**Keywords**: Continual Learning, Model Merging, Task Vector, Parameter Perturbation, LoRA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/train_with_perturbation_infer_after_merging_a_two-stage_framework_for_continual_/](https://en.papernotes.org/NeurIPS2025/optimization/train_with_perturbation_infer_after_merging_a_two-stage_framework_for_continual_/)  
 
 ## TL;DR
 This paper proposes the Perturb-and-Merge (P&M) framework, which introduces model merging mechanisms into the continual learning paradigm. During training, random perturbations are added along the task vector direction to smooth the loss landscape; during inference, a closed-form optimal coefficient is used to compute a convex combination of the historical model and the current task model. Combined with LoRA, the framework achieves memory-efficient state-of-the-art continual learning performance.

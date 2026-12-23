@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d74d3c7f662a103e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Rays to Projections: Better Inputs for Feed-Forward View Synthesis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d74d3c7f662a103e
 **Code**: Project Page https://wuzirui.github.io/pvsm-web (Code, data, and models committed to open source)  
 **Area**: Image Generation  
 **Keywords**: Feed-forward view synthesis, projective conditioning, point cloud rasterization, masked auto-encoder pre-training, geometric consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/](https://en.papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/)  
 
 ## TL;DR
 To address the fragility of encoding cameras as Plücker rays in feed-forward view synthesis, this paper adopts "target-view point cloud projections" as conditional inputs. This reformulates fragile geometric regression into a stable image-to-image translation task. Combined with MAE self-supervised pre-training, the method outperforms ray-conditioned baselines on standard NVS benchmarks and a custom view-consistency benchmark.

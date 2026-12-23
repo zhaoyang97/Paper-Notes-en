@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 47ba9cfcd269eec4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/multi-object_system_identification_from_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/multi-object_system_identification_from_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOSIV: Multi-Object System Identification from Video
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0ylAe3Orfy](https://openreview.net/forum?id=0ylAe3Orfy)  
 **Code**: TBD (Code and datasets promised to be open-sourced)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: System Identification, Differentiable MPM, 4D Gaussian Splatting, Continuous Constitutive Parameters, Multi-object Contact, Physical Simulation
+**Keywords**: System Identification, Differentiable MPM, 4D Gaussian Splatting, Continuous Constitutive Parameters, Multi-object Contact, Physical Simulation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/multi-object_system_identification_from_videos/](https://en.papernotes.org/ICLR2026/physics/multi-object_system_identification_from_videos/)  
 
 ## TL;DR
 MOSIV formalizes "Multi-Object System Identification" as a task for the first time—simultaneously reconstructing the 4D geometry of each object from multi-view videos and **optimizing continuous constitutive material parameters per object** (stiffness, plasticity, friction). By driving a differentiable MPM simulator with geometry alignment losses, it moves beyond discrete modeling (selecting categories from a fixed material library) to replicate observations and predict long-term future dynamics in contact-heavy multi-object scenes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14bf789604aa735f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # PHATNet: A Physics-guided Haze Transfer Network for Domain-adaptive Real-world Image Dehazing
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.14826](https://arxiv.org/abs/2507.14826)  
 **Code**: [GitHub](https://github.com/pp00704831/PHATNet)  
 **Area**: LLM Evaluation
-**Keywords**: image dehazing, domain adaptation, haze transfer, atmospheric scattering model, disentangled learning
+**Keywords**: image dehazing, domain adaptation, haze transfer, atmospheric scattering model, disentangled learning  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im/](https://en.papernotes.org/ICCV2025/llm_evaluation/phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im/)  
 
 ## TL;DR
 

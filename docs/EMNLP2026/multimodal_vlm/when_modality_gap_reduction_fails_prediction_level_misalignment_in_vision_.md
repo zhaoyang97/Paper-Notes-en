@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: e39445d47fbbc0a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_misalignment_in_vision_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_misalignment_in_vision_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Modality Gap Reduction Fails: Prediction-Level Misalignment in Vision-Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1002/)  
 **Area**: Multimodal VLM  
-**Keywords**: Modality Gap, Zero-Shot Classification, Prediction-Level Hubness, CLIP, Decision Margins
+**Keywords**: Modality Gap, Zero-Shot Classification, Prediction-Level Hubness, CLIP, Decision Margins  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_misalignment_in_vision_/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_misalignment_in_vision_/)  
 
 ## TL;DR
 Reveals why reducing the modality gap in CLIP fails to consistently improve zero-shot accuracy, demonstrating that gap correction induces class-wise score biases that collapse predictions toward a few classes (prediction-level hubness), backed by margin analysis and causal intervention.

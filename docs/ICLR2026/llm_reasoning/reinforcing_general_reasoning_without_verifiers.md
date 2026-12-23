@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ded1a23b5ff45c37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcing General Reasoning without Verifiers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nnwvwge40d](https://openreview.net/forum?id=nnwvwge40d)  
 **Code**: Available (labeled as Code Link in the paper, Sea AI Lab)  
 **Area**: LLM Reasoning / Reinforcement Learning / RLVR  
-**Keywords**: Verifier-free RL, RLVR, Chain-of-Thought, Variance Reduction, General Reasoning
+**Keywords**: Verifier-free RL, RLVR, Chain-of-Thought, Variance Reduction, General Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/](https://en.papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/)  
 
 ## TL;DR
 This paper proposes VeriFree—a DeepSeek-R1-Zero-style reinforcement learning method that **requires no verifier**. Instead of judging the correctness of an answer, it directly maximizes the probability of the reference answer being generated conditioned on the model's self-generated reasoning chain. Strictly derived from the RL objective, this approach extends R1-Zero training from mathematical and code domains to general reasoning fields where rule-based scoring is difficult (e.g., chemistry, medicine, law). VeriFree achieves performance comparable to or exceeding verifier-based methods on MMLU-Pro, GPQA, and SuperGPQA.

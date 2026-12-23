@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 09fcaec907639e83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tight Bounds for Schrödinger Potential Estimation in Unpaired Data Translation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2I4a6qsesO](https://openreview.net/forum?id=2I4a6qsesO)  
 **Code**: https://github.com/denvar15/Tight-Bounds-for-Schrodinger-Potential-Estimation-in-Unpaired-Data-Translation  
 **Area**: Learning Theory / Schrödinger Bridge / Optimal Transport  
-**Keywords**: Schrödinger Bridge, Empirical Risk Minimization, Generalization Error Bounds, Ornstein-Uhlenbeck Process, Unpaired Data Translation
+**Keywords**: Schrödinger Bridge, Empirical Risk Minimization, Generalization Error Bounds, Ornstein-Uhlenbeck Process, Unpaired Data Translation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/](https://en.papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/)  
 
 ## TL;DR
 This paper provides the first non-asymptotic high-probability generalization error bound for the Empirical Risk Minimization (ERM) estimator of the Schrödinger potential. Using only i.i.d. samples from the source and target distributions and employing the Ornstein-Uhlenbeck (OU) process as the reference dynamics, the KL divergence between the estimated coupling and the optimal coupling is bounded at a fast rate of $O(\log^3 n / n)$, significantly improving upon the previous $O(1/\sqrt{n})$ results.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 155341ee0fb4cf6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/universal_multi-domain_translation_via_diffusion_routers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/universal_multi-domain_translation_via_diffusion_routers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Multi-Domain Translation via Diffusion Routers
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03252](https://arxiv.org/abs/2510.03252)  
 **Code**: None  
 **Area**: Image Segmentation  
-**Keywords**: Multi-Domain Translation, Diffusion Models, Diffusion Router, Tweedie Refinement, Universal Translation
+**Keywords**: Multi-Domain Translation, Diffusion Models, Diffusion Router, Tweedie Refinement, Universal Translation  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/universal_multi-domain_translation_via_diffusion_routers/](https://en.papernotes.org/ICLR2026/segmentation/universal_multi-domain_translation_via_diffusion_routers/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 865c4865ecf9048a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/polaris_coupled_orbital_polar_embeddings_for_hierarchical_concept_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/polaris_coupled_orbital_polar_embeddings_for_hierarchical_concept_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polaris: Coupled Orbital Polar Embeddings for Hierarchical Concept Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00265](https://arxiv.org/abs/2605.00265)  
 **Code**: None  
 **Area**: Representation Learning / Hierarchical Concept Learning / Taxonomy Expansion / Spherical Embeddings  
-**Keywords**: Polar embeddings, unit hypersphere, vMF distribution, Stein Variational Gradient Descent, taxonomy expansion
+**Keywords**: Polar embeddings, unit hypersphere, vMF distribution, Stein Variational Gradient Descent, taxonomy expansion  
+**Web**: [https://en.papernotes.org/ICML2026/others/polaris_coupled_orbital_polar_embeddings_for_hierarchical_concept_learning/](https://en.papernotes.org/ICML2026/others/polaris_coupled_orbital_polar_embeddings_for_hierarchical_concept_learning/)  
 
 ## TL;DR
 Polaris decouples concept representations into two signals: "direction (semantics) + orbital potential (hierarchy)," both learned on a unit hypersphere. It utilizes tangent space projection and exponential mapping to ensure manifold closure, anisotropic spherical SVGD to prevent equatorial concentration, and vMF KL divergence to implement asymmetric "parent should have higher entropy than child" constraints. On taxonomy expansion tasks, it improves top-K recall by up to 19 points and reduces mean rank by 60%.

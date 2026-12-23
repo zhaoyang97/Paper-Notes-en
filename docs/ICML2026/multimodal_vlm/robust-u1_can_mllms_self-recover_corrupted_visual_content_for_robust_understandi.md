@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 013f37e2d7384c2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/robust-u1_can_mllms_self-recover_corrupted_visual_content_for_robust_understandi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/robust-u1_can_mllms_self-recover_corrupted_visual_content_for_robust_understandi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust-U1: Can MLLMs Self-Recover Corrupted Visual Content for Robust Understanding?
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08063](https://arxiv.org/abs/2606.08063)  
 **Code**: https://github.com/jqtangust/Robust-U1  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Visual Robustness, Self-Recovery, Unified Models, RL Alignment
+**Keywords**: Multimodal Large Language Models, Visual Robustness, Self-Recovery, Unified Models, RL Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/robust-u1_can_mllms_self-recover_corrupted_visual_content_for_robust_understandi/](https://en.papernotes.org/ICML2026/multimodal_vlm/robust-u1_can_mllms_self-recover_corrupted_visual_content_for_robust_understandi/)  
 
 ## TL;DR
 Robust-U1 enables unified Multimodal Large Language Models (MLLMs) to first "self-recover" corrupted images at the pixel level and then perform joint reasoning using both original and recovered images, achieving SOTA in robust understanding under both real-world and adversarial degradations.

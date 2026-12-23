@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58da37ef481898c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Possible Detectability of Image-in-Image Steganography
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11876](https://arxiv.org/abs/2603.11876)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Image Steganography, Steganalysis, Independent Component Analysis, Wavelet Decomposition, Deep Steganographic Networks
+**Keywords**: Image Steganography, Steganalysis, Independent Component Analysis, Wavelet Decomposition, Deep Steganographic Networks  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/](https://en.papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/)  
 
 ## TL;DR
 This work theoretically and experimentally reveals that current popular deep learning-based image-in-image steganography schemes suffer from severe detectability vulnerabilities. The embedding process is essentially a mixing process that can be easily identified by Independent Component Analysis (ICA). An 8-dimensional feature vector consisting of the first four moments of independent components in the wavelet domain achieves a detection accuracy of 84.6%, while the classic SRM+SVM method achieves over 99% accuracy.

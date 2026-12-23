@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db48272b7a2e3bab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/sic_similarity-based_interpretable_image_classification_with_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/sic_similarity-based_interpretable_image_classification_with_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIC: Similarity-Based Interpretable Image Classification with Neural Networks
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.17328](https://arxiv.org/abs/2501.17328)  
 **Code**: [github.com/ai-med/SIC](https://github.com/ai-med/SIC)  
 **Area**: Medical Imaging
-**Keywords**: Interpretability, Similarity-Based Classification, B-cos Networks, Support Vectors, Case-Based Reasoning
+**Keywords**: Interpretability, Similarity-Based Classification, B-cos Networks, Support Vectors, Case-Based Reasoning  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/sic_similarity-based_interpretable_image_classification_with_neural_networks/](https://en.papernotes.org/ICCV2025/medical_imaging/sic_similarity-based_interpretable_image_classification_with_neural_networks/)  
 
 ## TL;DR
 

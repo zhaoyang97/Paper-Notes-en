@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89b0ce9f26f27641
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/overfitting_in_adaptive_robust_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/overfitting_in_adaptive_robust_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overfitting in Adaptive Robust Optimization
 
 **Conference**: NeurIPS 2025 (Workshop: MLxOR)
 **arXiv**: [2509.16451](https://arxiv.org/abs/2509.16451)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Adaptive Robust Optimization, Overfitting, Regularization, Uncertainty Set, Affine Decision Rules
+**Keywords**: Adaptive Robust Optimization, Overfitting, Regularization, Uncertainty Set, Affine Decision Rules  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/overfitting_in_adaptive_robust_optimization/](https://en.papernotes.org/NeurIPS2025/others/overfitting_in_adaptive_robust_optimization/)  
 
 ## TL;DR
 

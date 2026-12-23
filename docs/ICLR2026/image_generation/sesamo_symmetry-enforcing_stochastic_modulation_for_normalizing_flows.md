@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d6b37c6598faa5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # SESaMo: Symmetry-Enforcing Stochastic Modulation for Normalizing Flows
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5rHZCmYdNp](https://openreview.net/forum?id=5rHZCmYdNp)  
 **Code**: https://github.com/fifi-research/sesamo  
 **Area**: Generative Models / Normalizing Flows / Scientific Computing  
-**Keywords**: Normalizing Flows, Symmetry, Boltzmann Sampling, Mode Collapse, Lattice Field Theory
+**Keywords**: Normalizing Flows, Symmetry, Boltzmann Sampling, Mode Collapse, Lattice Field Theory  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/](https://en.papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/)  
 
 ## TL;DR
 SESaMo proposes a "stochastic modulation" mechanism, allowing Normalizing Flows to first map the prior distribution into a single mode of the target distribution, then use a stochastic variable-controlled symmetry transformation to spread probability mass across all equivalent modes based on learned weights. This enables precise enforcement of symmetries in data-free variational inference and, for the first time, learns "broken symmetry," achieving an Effective Sample Size (ESS) close to 1 on the 8-Gaussian mixture, complex $\phi^4$ theory, and Hubbard model.

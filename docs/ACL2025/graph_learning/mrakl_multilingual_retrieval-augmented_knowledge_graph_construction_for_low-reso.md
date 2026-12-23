@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f67671e3da0c8527
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/mrakl_multilingual_retrieval-augmented_knowledge_graph_construction_for_low-reso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/mrakl_multilingual_retrieval-augmented_knowledge_graph_construction_for_low-reso/) for clean math rendering, diagrams, and cross-venue search.
+
 # mRAKL: Multilingual Retrieval-Augmented Knowledge Graph Construction for Low-Resourced Languages
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.16011](https://arxiv.org/abs/2507.16011)  
 **Code**: Coming soon  
 **Area**: Graph Learning  
-**Keywords**: Multilingual Knowledge Graph Construction, Retrieval-Augmented Generation, Low-Resource Languages, Cross-Lingual Transfer, Knowledge Graph Completion
+**Keywords**: Multilingual Knowledge Graph Construction, Retrieval-Augmented Generation, Low-Resource Languages, Cross-Lingual Transfer, Knowledge Graph Completion  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/mrakl_multilingual_retrieval-augmented_knowledge_graph_construction_for_low-reso/](https://en.papernotes.org/ACL2025/graph_learning/mrakl_multilingual_retrieval-augmented_knowledge_graph_construction_for_low-reso/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b26bbcf9d3d30c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/psdesigner_automated_graphic_design_with_a_human-like_creative_workflow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/psdesigner_automated_graphic_design_with_a_human-like_creative_workflow/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSDesigner: Automated Graphic Design with a Human-Like Creative Workflow
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25738](https://arxiv.org/abs/2603.25738)  
 **Code**: [https://henghuiding.com/PSDesigner/](https://henghuiding.com/PSDesigner/)  
 **Area**: Image Generation / Automated Design  
-**Keywords**: Automated Graphic Design, PSD File Manipulation, Tool Calling, Reinforcement Learning, Creative Workflow
+**Keywords**: Automated Graphic Design, PSD File Manipulation, Tool Calling, Reinforcement Learning, Creative Workflow  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/psdesigner_automated_graphic_design_with_a_human-like_creative_workflow/](https://en.papernotes.org/CVPR2026/image_generation/psdesigner_automated_graphic_design_with_a_human-like_creative_workflow/)  
 
 ## TL;DR
 

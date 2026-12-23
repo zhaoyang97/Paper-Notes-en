@@ -16,6 +16,9 @@ content_hash: ada10f0cc1dba8be
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preserve-and-Compose Training for Composed Image Retrieval
 
 **Conference**: ICLR 2027  
@@ -23,6 +26,7 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=uAL5VSL9fC](https://openreview.net/forum?id=uAL5VSL9fC)  
 **Area**: Multimodal VLM  
 **Keywords**: Composed Image Retrieval, Zero-Shot Learning, Visual Preservation, Contrastive Learning, CLIP  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/](https://en.papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/)  
 
 ## TL;DR
 This paper introduces PACT (Preserve-and-Compose Training) and training-free Chord scoring to train composed image retrieval from image-text-text triplets without target images or gallery updates, achieving 23.59 CIRCO test mAP@5 and 31.24 CIRR R@1 with ViT-L/14.

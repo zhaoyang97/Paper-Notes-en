@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4017751ded7b2760
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/) for clean math rendering, diagrams, and cross-venue search.
+
 # DISK: Differentiable Sparse Kernel Complex for Efficient Spatially-Variant Convolution
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bbuxDoRD2D](https://openreview.net/forum?id=bbuxDoRD2D)  
 **Code**: To be confirmed  
 **Area**: Image Restoration / Efficient Convolution  
-**Keywords**: Sparse kernel decomposition, Spatially-variant convolution, Differentiable optimization, Real-time rendering, Mobile imaging
+**Keywords**: Sparse kernel decomposition, Spatially-variant convolution, Differentiable optimization, Real-time rendering, Mobile imaging  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/](https://en.papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/)  
 
 ## TL;DR
 A large and complex dense kernel is re-represented as a "cascade of sparse kernels." End-to-end differentiable optimization (instead of heuristic search) is used to learn the offsets and weights of sampling points in each layer. Combined with shape-aware initialization and filter space interpolation, this achieves up to approximately 20× acceleration for spatially-variant filtering on mobile devices with image quality close to ground-truth.

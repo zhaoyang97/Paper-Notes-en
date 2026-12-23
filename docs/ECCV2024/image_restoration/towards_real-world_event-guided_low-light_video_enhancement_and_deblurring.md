@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fe7a55b01b32b8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Real-world Event-guided Low-light Video Enhancement and Deblurring
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.14916](https://arxiv.org/abs/2408.14916)  
 **Code**: [https://github.com/intelpro/ELEDNet](https://github.com/intelpro/ELEDNet)  
 **Area**: Image Restoration / Low-Light Video Enhancement and Motion Deblurring  
-**Keywords**: Event Camera, Low-Light Enhancement, Motion Deblurring, Cross-Modal Fusion, Temporal Alignment
+**Keywords**: Event Camera, Low-Light Enhancement, Motion Deblurring, Cross-Modal Fusion, Temporal Alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/](https://en.papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/)  
 
 ## TL;DR
 

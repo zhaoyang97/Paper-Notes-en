@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f32974460725ea6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/boosting_entropy_with_bell_box_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/boosting_entropy_with_bell_box_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Entropy with Bell Box Quantization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01599](https://arxiv.org/abs/2603.01599)  
 **Code**: [https://github.com/1733116199/bbq](https://github.com/1733116199/bbq)  
 **Area**: Model Compression / Quantization  
-**Keywords**: Quantization-Aware Pre-training, Information-Theoretic Optimal Quantization, Compute-Efficient Data Types, Entropy Maximization, Low-Precision Inference
+**Keywords**: Quantization-Aware Pre-training, Information-Theoretic Optimal Quantization, Compute-Efficient Data Types, Entropy Maximization, Low-Precision Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/boosting_entropy_with_bell_box_quantization/](https://en.papernotes.org/ICLR2026/model_compression/boosting_entropy_with_bell_box_quantization/)  
 
 ## TL;DR
 This paper proposes Bell Box Quantization (BBQ), the first quantization method to simultaneously satisfy "Information-Theoretic Optimality" (ITO) and "compute-efficiency." The core insight is that learning is domain-agnostic—the output domain of a quantizer does not need to match the input domain. Consequently, ITO quantization is performed in the input domain to maximize entropy, while mapping to hardware-accelerated data types in the output domain. BBQ consistently outperforms QuEST and LSQ in 1-4 bit QAPT scenarios.

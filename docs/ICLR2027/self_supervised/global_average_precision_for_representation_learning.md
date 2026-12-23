@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: c884d1f1937435a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Average Precision for Representation Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.09863](https://arxiv.org/abs/2610.09863)  
 **OpenReview**: [https://openreview.net/forum?id=AsDkLi7mAk](https://openreview.net/forum?id=AsDkLi7mAk)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Global Average Precision, Representation Learning, Surrogate Ranking Loss, Cross-Query Consistency, Contrastive Learning
+**Keywords**: Global Average Precision, Representation Learning, Surrogate Ranking Loss, Cross-Query Consistency, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/](https://en.papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/)  
 
 ## TL;DR
 This paper introduces gSAP, a differentiable smooth surrogate of global Average Precision (gAP) paired with negative dropping, which drops directly into existing supervised metric learning, cross-modal alignment, and self-supervised pretraining recipes to outperform InfoNCE, SigLIP, and per-query AP surrogates on both global-threshold retrieval and general representation quality.

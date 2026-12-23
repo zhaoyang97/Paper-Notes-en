@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 53486fcbbd6575e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft-Di[M]O: Improving One-Step Discrete Image Generation with Soft Embeddings
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 53486fcbbd6575e8
 **Code**: To be released  
 **Area**: Image Generation / Discrete Image Generation  
 **Keywords**: One-step generation, discrete diffusion, masked diffusion model, soft embedding, reward fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/](https://en.papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/)  
 
 ## TL;DR
 Soft-Di[M]O relaxes the token distribution of one-step discrete image generators into differentiable expected embeddings. This allows the Di[M]O-distilled Masked Diffusion Model to integrate with GAN training, differentiable reward fine-tuning, and test-time embedding optimization, pushing the one-step FID to 1.56 on ImageNet-256 and outperforming teacher models in GenEval and HPS metrics for text-to-image tasks.

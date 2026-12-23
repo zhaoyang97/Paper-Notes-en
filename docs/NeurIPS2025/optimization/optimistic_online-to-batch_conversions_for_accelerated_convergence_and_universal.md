@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb34f818d4183f1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/optimistic_online-to-batch_conversions_for_accelerated_convergence_and_universal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/optimistic_online-to-batch_conversions_for_accelerated_convergence_and_universal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimistic Online-to-Batch Conversions for Accelerated Convergence and Universality
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.06597](https://arxiv.org/abs/2511.06597)  
 **Code**: None  
 **Area**: Optimization Theory
-**Keywords**: Online Learning, Accelerated Convergence, Nesterov Acceleration, O2B Conversion, Universal Optimization
+**Keywords**: Online Learning, Accelerated Convergence, Nesterov Acceleration, O2B Conversion, Universal Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/optimistic_online-to-batch_conversions_for_accelerated_convergence_and_universal/](https://en.papernotes.org/NeurIPS2025/optimization/optimistic_online-to-batch_conversions_for_accelerated_convergence_and_universal/)  
 
 ## TL;DR
 This paper proposes an optimistic online-to-batch (O2B) conversion framework that relocates optimism from the online algorithm to the conversion mechanism itself, enabling simple online gradient descent (OGD) to achieve an $O(T^{-2})$ accelerated convergence rate. It is the first to achieve optimal convergence for strongly convex smooth objectives via O2B conversion, while simultaneously attaining universality with respect to smoothness.

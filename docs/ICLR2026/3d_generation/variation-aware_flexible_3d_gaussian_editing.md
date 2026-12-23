@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1518b332a19418ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variation-Aware Flexible 3D Gaussian Editing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N8PDzscNhg](https://openreview.net/forum?id=N8PDzscNhg)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Gaussian editing, Variational prediction, Knowledge distillation, Feed-forward editing, Multi-view consistency
+**Keywords**: 3D Gaussian editing, Variational prediction, Knowledge distillation, Feed-forward editing, Multi-view consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/](https://en.papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/)  
 
 ## TL;DR
 VF-Editor redefines 3D Gaussian editing as an "attribute-wise variational prediction" problem. By utilizing a feed-forward variational predictor distilled from multi-source 2D editing knowledge, it can natively edit an entire Gaussian field in approximately 0.3 seconds. This approach eliminates multi-view inconsistencies inherent in the "2D edit then 3D rebuild" paradigm while supporting flexible editing operations such as free mixing and intensity adjustment.

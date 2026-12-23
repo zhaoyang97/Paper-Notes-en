@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39c82dea684377e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/autoprompt_automated_red-teaming_of_text-to-image_models_via_llm-driven_adversar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/autoprompt_automated_red-teaming_of_text-to-image_models_via_llm-driven_adversar/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoPrompt: Automated Red-Teaming of Text-to-Image Models via LLM-Driven Adversarial Prompts
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.24034](https://arxiv.org/abs/2510.24034)  
 **Code**: N/A  
 **Area**: Image Generation / AI Safety
-**Keywords**: Red-Teaming, text-to-image, Adversarial Prompts, LLM, Safety Evaluation
+**Keywords**: Red-Teaming, text-to-image, Adversarial Prompts, LLM, Safety Evaluation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/autoprompt_automated_red-teaming_of_text-to-image_models_via_llm-driven_adversar/](https://en.papernotes.org/ICCV2025/image_generation/autoprompt_automated_red-teaming_of_text-to-image_models_via_llm-driven_adversar/)  
 
 ## TL;DR
 This paper proposes APT (AutoPrompT), a black-box red-teaming framework driven by an LLM. Through an alternating optimize-finetune pipeline and a dual-evasion strategy, APT automatically generates human-readable adversarial suffixes that bypass content filters, effectively circumventing the safety mechanisms of T2I models while enabling zero-shot cross-prompt transferability.

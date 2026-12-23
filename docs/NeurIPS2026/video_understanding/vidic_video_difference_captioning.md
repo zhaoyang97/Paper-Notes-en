@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: 35b9a5be54308822
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViDiC: Video Difference Captioning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.03405](https://arxiv.org/abs/2512.03405)  
 **Area**: Video Understanding  
 **Keywords**: Video Difference Captioning, Fine-grained Multi-video Reasoning, Dual-checklist Benchmark, Multimodal Large Language Models, Video Editing Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/](https://en.papernotes.org/NeurIPS2026/video_understanding/vidic_video_difference_captioning/)  
 
 ## TL;DR
 ViDiC formalizes the task of describing semantic and temporal changes between video pairs, introducing the 1,000-pair ViDiC-1K benchmark with 3,720 checklist items across seven dimensions and an LLM-as-a-judge factual verification protocol, while providing a 60k training set that boosts 7B MLLM accuracy by 11.75%.

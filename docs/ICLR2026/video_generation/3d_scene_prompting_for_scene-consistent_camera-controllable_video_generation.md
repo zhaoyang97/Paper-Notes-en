@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4a705d8cd48055a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Scene Prompting for Scene-Consistent Camera-Controllable Video Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4a705d8cd48055a3
 **Code**: To be confirmed  
 **Area**: Video Generation / Camera-Controllable Video Generation  
 **Keywords**: Camera-Controllable Video Generation, Scene Consistency, 3D Scene Memory, Dynamic SLAM, Dual Spatio-Temporal Conditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/)  
 
 ## TL;DR
 This paper proposes **3DScenePrompt**, which utilizes dual spatio-temporal conditions—"temporally adjacent frames + projected views from a static 3D point cloud"—to extend future videos from any length of input video, maintaining scene consistency with the entire history while achieving precise camera control.

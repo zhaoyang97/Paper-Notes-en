@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c78a2d8b88465832
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Orthogonal Multi-Index Models: A Fine-Grained Information Exponent Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.09678](https://arxiv.org/abs/2410.09678)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Optimization
-**Keywords**: multi-index models, information exponent, Hermite expansion, SGD sample complexity, subspace recovery
+**Keywords**: multi-index models, information exponent, Hermite expansion, SGD sample complexity, subspace recovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/](https://en.papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/)  
 
 ## TL;DR
 This paper proves that orthogonal multi-index models $f_*(\mathbf{x}) = \sum_{k=1}^P \phi(\mathbf{v}_k^* \cdot \mathbf{x})$ can be learned via a two-phase online SGD with sample complexity $\tilde{O}(dP^{L-1})$ (where $L$ is the lowest higher-order Hermite degree of the link function), significantly improving upon $\tilde{O}(Pd^{L-1})$ obtained by using only the lowest-order information. The key insight is to first recover the subspace using second-order terms and then recover the directions using $L$-th order terms, jointly exploiting Hermite components of different orders.

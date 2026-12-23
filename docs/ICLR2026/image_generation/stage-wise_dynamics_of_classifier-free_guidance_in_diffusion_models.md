@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f8097822e8befa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/stage-wise_dynamics_of_classifier-free_guidance_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/stage-wise_dynamics_of_classifier-free_guidance_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stage-wise Dynamics of Classifier-Free Guidance in Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fP0s1TEow3](https://openreview.net/forum?id=fP0s1TEow3)  
 **Code**: https://github.com/sqt24/tvcfg  
 **Area**: Diffusion Models  
-**Keywords**: Classifier-Free Guidance, Diffusion Model Sampling, Diversity Collapse, Gaussian Mixture, Time-varying Guidance
+**Keywords**: Classifier-Free Guidance, Diffusion Model Sampling, Diversity Collapse, Gaussian Mixture, Time-varying Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/stage-wise_dynamics_of_classifier-free_guidance_in_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/stage-wise_dynamics_of_classifier-free_guidance_in_diffusion_models/)  
 
 ## TL;DR
 Under the assumption of **multi-modal (Gaussian mixture) conditional distributions**, this paper decomposes the Classifier-Free Guidance (CFG) sampling process into three stages: "directional shift → modal separation → intra-modal contraction." By characterizing the effect of CFG on trajectories in each stage using three theorems, the authors provide a unified explanation for the long-standing empirical phenomenon where "stronger guidance improves alignment but degrades diversity." Consequently, a low-high-low time-varying guidance schedule is proposed to simultaneously enhance quality and diversity.

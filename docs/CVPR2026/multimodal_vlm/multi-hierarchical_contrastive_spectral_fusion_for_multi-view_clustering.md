@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 83e235ff42c5e69c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-hierarchical_contrastive_spectral_fusion_for_multi-view_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-hierarchical_contrastive_spectral_fusion_for_multi-view_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Hierarchical Contrastive Spectral Fusion for Multi-View Clustering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Multi-Hierarchical_Contrastive_Spectral_Fusion_for_Multi-View_Clustering_CVPR_2026_paper.html)  
 **Area**: Multi-View Clustering / Contrastive Learning / Spectral Embedding  
-**Keywords**: Multi-view clustering, Deep spectral embedding, Contrastive learning, Consensus representation, Manifold structure
+**Keywords**: Multi-view clustering, Deep spectral embedding, Contrastive learning, Consensus representation, Manifold structure  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-hierarchical_contrastive_spectral_fusion_for_multi-view_clustering/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-hierarchical_contrastive_spectral_fusion_for_multi-view_clustering/)  
 
 ## TL;DR
 MCSF integrates differentiable deep spectral embedding into multi-view encoders and fuses multiple views into a "structure-aware" consensus representation using a tri-level contrastive loss (Intra-view Structure Preservation / View-Consensus Alignment / Consensus Structure Refinement), achieving leading clustering accuracy across 8 benchmarks.

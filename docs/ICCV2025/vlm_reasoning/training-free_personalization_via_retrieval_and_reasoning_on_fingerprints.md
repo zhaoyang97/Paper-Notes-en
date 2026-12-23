@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 9fd1436a362f1e60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Personalization via Retrieval and Reasoning on Fingerprints
+
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/](https://en.papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/)  
 
 ## Meta Info
 - **Conference**: ICCV 2025

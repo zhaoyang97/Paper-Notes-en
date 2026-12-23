@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 3b4156e96a9455e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Impact of Layer Norm on Memorization and Generalization in Transformers
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 3b4156e96a9455e3
 **Area**: Transformer Architecture Analysis / Deep Learning Theory
 **Keywords**: Layer Normalization, memorization, generalization, Pre-LN, Post-LN
 **Authors**: Rishi Singhal, Jung-Eun Kim
-**Institution**: North Carolina State University
+**Institution**: North Carolina State University  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/](https://en.papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/)  
 
 ## TL;DR
 

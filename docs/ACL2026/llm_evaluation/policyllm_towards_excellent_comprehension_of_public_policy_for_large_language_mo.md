@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 032b3aacb42fe504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolicyLLM: Towards Excellent Comprehension of Public Policy for Large Language Models
 
 **Conference**: ACL 2026 (Findings)  
 **arXiv**: [2604.12995](https://arxiv.org/abs/2604.12995)  
 **Code**: [https://github.com/wad3birch/PolicyLLM](https://github.com/wad3birch/PolicyLLM)  
 **Area**: Signal and Communication  
-**Keywords**: Public Policy Understanding, Cross-Regime Benchmark, Bloom's Taxonomy, Mixture of Experts (MoE), Policy Reasoning
+**Keywords**: Public Policy Understanding, Cross-Regime Benchmark, Bloom's Taxonomy, Mixture of Experts (MoE), Policy Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/](https://en.papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/)  
 
 ## TL;DR
 This paper introduces PolicyBench (a 21K-item cross-regime policy understanding benchmark for China and the US) and PolicyMoE (a Mixture-of-Experts model based on cognitive levels). It systematically evaluates the capabilities of 11 SOTA LLMs across three cognitive tiers—memory, understanding, and application—revealing that while models perform well in structured reasoning, they remain weak in abstract policy concepts.

@@ -15,10 +15,14 @@ date: 2026-05-08
 content_hash: 9d1f471edf152c51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/emergent_misalignment_is_easy_narrow_misalignment_is_hard/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/emergent_misalignment_is_easy_narrow_misalignment_is_hard/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Misalignment is Easy, Narrow Misalignment is Hard
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07852](https://arxiv.org/abs/2602.07852)  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/emergent_misalignment_is_easy_narrow_misalignment_is_hard/](https://en.papernotes.org/ICLR2026/llm_pretraining/emergent_misalignment_is_easy_narrow_misalignment_is_hard/)  
 
 **Code**: [https://github.com/clarifying-EM/model-organisms-for-EM](https://github.com/clarifying-EM/model-organisms-for-EM)  
 

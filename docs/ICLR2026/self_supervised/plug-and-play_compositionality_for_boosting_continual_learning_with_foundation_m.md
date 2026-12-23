@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 398c18ea26123fcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=22hBwIf7OC](https://openreview.net/forum?id=22hBwIf7OC)  
 **Code**: https://github.com/liaoweiduo/CompSLOT  
 **Area**: Self-Supervised / Continual Learning / Object-Centric Learning  
-**Keywords**: Continual Learning, Compositionality, Slot Attention, Concept Learning, Knowledge Distillation
+**Keywords**: Continual Learning, Compositionality, Slot Attention, Concept Learning, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/](https://en.papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/)  
 
 ## TL;DR
 CompSLOT utilizes Slot Attention to unsupervisedly extract image concept slots from frozen ViT backbones. It then selects class-related "primitives" and distills the pairwise similarities of these primitives into the logits of arbitrary continual learners. This "plug-and-play" mechanism consistently improves performance and alleviates catastrophic forgetting across various foundation-model-based continual learning methods.

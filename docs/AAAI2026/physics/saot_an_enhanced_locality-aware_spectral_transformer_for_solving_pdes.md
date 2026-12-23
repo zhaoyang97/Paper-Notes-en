@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 77d3554209520302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAOT: An Enhanced Locality-Aware Spectral Transformer for Solving PDEs
 
 **Conference**: AAAI 2026
@@ -22,7 +25,8 @@ content_hash: 77d3554209520302
 **Code**: [https://github.com/chenhong-zhou/SAOT](https://github.com/chenhong-zhou/SAOT)  
 **Authors**: Chenhong Zhou, Jie Chen, Zaifeng Yang
 **Area**: Scientific Computing / Operator Learning
-**Keywords**: Neural Operator, Wavelet Transform, Fourier Attention, Spectral Transformer, PDE Solving
+**Keywords**: Neural Operator, Wavelet Transform, Fourier Attention, Spectral Transformer, PDE Solving  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes/](https://en.papernotes.org/AAAI2026/physics/saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes/)  
 
 ## TL;DR
 

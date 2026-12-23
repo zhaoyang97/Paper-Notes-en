@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 8b42d393b88ebef6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/cub_benchmarking_context_utilisation_techniques_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/cub_benchmarking_context_utilisation_techniques_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CUB: Benchmarking Context Utilisation Techniques for Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.16518](https://arxiv.org/abs/2505.16518)  
 **Code**: <https://github.com/copenlu/cmt-benchmark>  
 **Area**: LLM Evaluation / RAG / Context Utilisation  
-**Keywords**: Context Utilisation, RAG, CMT, Fine-tuning, Prompting, Contrastive Decoding, Mechanistic Intervention
+**Keywords**: Context Utilisation, RAG, CMT, Fine-tuning, Prompting, Contrastive Decoding, Mechanistic Intervention  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/cub_benchmarking_context_utilisation_techniques_for_language_models/](https://en.papernotes.org/ACL2026/llm_evaluation/cub_benchmarking_context_utilisation_techniques_for_language_models/)  
 
 ## TL;DR
 The authors evaluate 7 mainstream types of "Context Utilisation Manipulation Techniques" (CMTs) using the unified CUB benchmark. Covering 3 datasets (CounterFact / NQ / DRUID) × 3 context types (gold / conflicting / irrelevant) × 11 LLMs with approximately 800 experimental points, the study demonstrates a fundamental trade-off between "sensitivity to relevant context vs. robustness to irrelevant context" across all existing CMTs, and shows that their effectiveness is generally overestimated on synthetic data.

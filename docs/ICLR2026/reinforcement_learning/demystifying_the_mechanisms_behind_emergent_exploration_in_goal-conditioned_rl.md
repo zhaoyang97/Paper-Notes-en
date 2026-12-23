@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f61d52f40e91fdd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying The Mechanisms Behind Emergent Exploration in Goal-Conditioned RL
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mwgYORsqtv](https://openreview.net/forum?id=mwgYORsqtv)  
 **Code**: Project Page https://mahsa-bastankhah.github.io/demystifying-single-goal-exploration/  
 **Area**: Reinforcement Learning  
-**Keywords**: Goal-Conditioned RL, Emergent Exploration, Contrastive Learning, Implicit Reward, Low-rank Representation
+**Keywords**: Goal-Conditioned RL, Emergent Exploration, Contrastive Learning, Implicit Reward, Low-rank Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/](https://en.papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/)  
 
 ## TL;DR
 This paper uses a cognitive science-inspired "Rational Analysis + Intervention + Minimal Modeling" triplet to deconstruct why reward-free Single-Goal Contrastive RL (SGCRL) exhibits spontaneous exploration. The conclusion is that the actor maximizes an implicit reward shaped by the critic's representation (state-goal $\psi$-similarity), and this exploration-exploitation dynamic emerges from **low-rank representations** learned via contrastive learning, rather than neural network function approximation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d812f540833011b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGICIAN: Efficient Long-Term Planning with Imagined Gaussians for Active Mapping
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22650](https://arxiv.org/abs/2603.22650)  
 **Code**: [https://shiyao-li.github.io/magician/](https://shiyao-li.github.io/magician/)  
 **Area**: Robotics  
-**Keywords**: Active Mapping, Long-Term Planning, 3D Gaussian Splatting, Scene Reconstruction, View Selection
+**Keywords**: Active Mapping, Long-Term Planning, 3D Gaussian Splatting, Scene Reconstruction, View Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/](https://en.papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/)  
 
 ## TL;DR
 

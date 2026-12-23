@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 379aafbf443e63c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Return of Frustratingly Easy Unsupervised Video Domain Adaptation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.19510](https://arxiv.org/abs/2605.19510)  
 **Code**: TBC  
 **Area**: Video Understanding / Unsupervised Domain Adaptation  
-**Keywords**: Unsupervised Video Domain Adaptation (UVDA), Cross-domain Action Recognition, Spatio-temporal Feature Decoupling, Permutation Invariance
+**Keywords**: Unsupervised Video Domain Adaptation (UVDA), Cross-domain Action Recognition, Spatio-temporal Feature Decoupling, Permutation Invariance  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/](https://en.papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/)  
 
 ## TL;DR
 This paper proposes MetaTrans—a "frustratingly easy" Unsupervised Video Domain Adaptation (UVDA) method. It decouples spatial and temporal domain gaps through spatio-temporal feature subtraction in a dual-stream Transformer. By using only two basic losses (supervised + domain adversarial), it outperforms complex SOTA methods and reduces hyperparameter search costs from exponential to linear.

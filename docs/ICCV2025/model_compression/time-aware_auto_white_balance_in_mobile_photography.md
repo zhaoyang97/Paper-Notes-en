@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 410aa2c113f49a33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-Aware Auto White Balance in Mobile Photography
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.05623](https://arxiv.org/abs/2504.05623)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Auto White Balance, Illumination Estimation, Lightweight Model, Mobile Photography, Contextual Metadata
+**Keywords**: Auto White Balance, Illumination Estimation, Lightweight Model, Mobile Photography, Contextual Metadata  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/](https://en.papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/)  
 
 ## TL;DR
 This paper proposes a lightweight illumination estimation method (~5K parameters) that leverages contextual metadata from mobile devices (timestamps and geolocation) alongside image color information. The method achieves performance on par with or superior to much larger models on a newly collected dataset of 3,224 smartphone images, and runs in under 0.25ms on a flagship mobile DSP.

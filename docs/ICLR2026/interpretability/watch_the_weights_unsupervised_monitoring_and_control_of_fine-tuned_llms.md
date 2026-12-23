@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 97f94630fd09886d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/watch_the_weights_unsupervised_monitoring_and_control_of_fine-tuned_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/watch_the_weights_unsupervised_monitoring_and_control_of_fine-tuned_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watch the Weights: Unsupervised Monitoring and Control of Fine-tuned LLMs
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 97f94630fd09886d
 **Paper**: [Project Page](https://fjzzq2002.github.io/WeightWatch)  
 **Code**: https://fjzzq2002.github.io/WeightWatch (Project Page)  
 **Area**: Interpretability / LLM Safety  
-**Keywords**: Weight Interpretability, Backdoor Detection, Unlearning Verification, SVD, Activation Steering
+**Keywords**: Weight Interpretability, Backdoor Detection, Unlearning Verification, SVD, Activation Steering  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/watch_the_weights_unsupervised_monitoring_and_control_of_fine-tuned_llms/](https://en.papernotes.org/ICLR2026/interpretability/watch_the_weights_unsupervised_monitoring_and_control_of_fine-tuned_llms/)  
 
 ## TL;DR
 By focusing on weights rather than activations—specifically by performing SVD on the weight difference $\Delta W$ between a fine-tuned model and its base model—the authors find that top singular vectors precisely encode behaviors learned during fine-tuning. This allows for monitoring, steering, and even recovering these behaviors without any fine-tuning data, achieving up to 100% backdoor detection (FPR < 1%) and 95.42% detection for unlearned content.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4efcb724439e28e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoDPO: Omni-Preference Alignment for Video Diffusion Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.14167](https://arxiv.org/abs/2412.14167)  
 **Code**: [https://videodpo.github.io/](https://videodpo.github.io/)  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Video Diffusion Models, DPO Preference Alignment, Video Quality Assessment, Data Reweighting, Text-to-Video
+**Keywords**: Video Diffusion Models, DPO Preference Alignment, Video Quality Assessment, Data Reweighting, Text-to-Video  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/](https://en.papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/)  
 
 ## TL;DR
 

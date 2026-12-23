@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b7ba1116a28a3fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Pixels and Words: Mask-Aware Local Semantic Fusion for Multimodal Media Verification
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26052](https://arxiv.org/abs/2603.26052)  
 **Code**: None  
 **Area**: Social Computing  
-**Keywords**: Multimodal misinformation, bidirectional cross-modal verification, mask-label pairs, hierarchical semantic aggregation, deepfake detection
+**Keywords**: Multimodal misinformation, bidirectional cross-modal verification, mask-label pairs, hierarchical semantic aggregation, deepfake detection  
+**Web**: [https://en.papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/](https://en.papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/)  
 
 ## TL;DR
 The MaLSF framework is proposed, utilizing mask-label pairs as semantic anchors to achieve active local semantic conflict detection through Bidirectional Cross-modal Verification (BCV) and Hierarchical Semantic Aggregation (HSA) modules, achieving SOTA on DGM4 and fake news detection tasks.

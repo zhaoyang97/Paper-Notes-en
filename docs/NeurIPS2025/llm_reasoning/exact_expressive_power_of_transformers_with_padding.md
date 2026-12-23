@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 972261969246628f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exact Expressive Power of Transformers with Padding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18948](https://arxiv.org/abs/2505.18948)  
 **Code**: None  
 **Area**: LLM Reasoning
-**Keywords**: Transformer expressive power, padding, looping, circuit complexity, TC0
+**Keywords**: Transformer expressive power, padding, looping, circuit complexity, TC0  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/)  
 
 ## TL;DR
 This paper provides an exact characterization of the expressive power of Transformers with padding: fixed depth combined with polynomial padding is precisely equivalent to $\mathsf{FO}$-uniform $\mathsf{TC}^0$; further combined with $O(\log^d n)$ looping, this is precisely equivalent to $\mathsf{FO}$-uniform $\mathsf{TC}^d$; and polylog looping converges to $\mathsf{NC}$. These results establish a complete theoretical foundation for padding and looping as parallel inference-time computation mechanisms.

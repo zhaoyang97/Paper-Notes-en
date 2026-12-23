@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e666464bfba86c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SN-WER: Script-Normalized WER for Multi-Script Indic ASR Evaluation
 
 **Conference**: ACL2026  
 **arXiv**: [2606.02548](https://arxiv.org/abs/2606.02548)  
 **Code**: To be confirmed  
 **Area**: Audio and Speech  
-**Keywords**: ASR Evaluation, Multi-script systems, WER, Transliteration normalization, Indic languages
+**Keywords**: ASR Evaluation, Multi-script systems, WER, Transliteration normalization, Indic languages  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/](https://en.papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/)  
 
 ## TL;DR
 

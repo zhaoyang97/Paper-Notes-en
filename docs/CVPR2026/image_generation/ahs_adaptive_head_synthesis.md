@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64c742172313edcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ahs_adaptive_head_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ahs_adaptive_head_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # AHS: Adaptive Head Synthesis via Synthetic Data Augmentations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.15857](https://arxiv.org/abs/2604.15857)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Head Swapping, Data Augmentation, Head Reenactment, Diffusion Models, Facial Synthesis
+**Keywords**: Head Swapping, Data Augmentation, Head Reenactment, Diffusion Models, Facial Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ahs_adaptive_head_synthesis/](https://en.papernotes.org/CVPR2026/image_generation/ahs_adaptive_head_synthesis/)  
 
 ## TL;DR
 

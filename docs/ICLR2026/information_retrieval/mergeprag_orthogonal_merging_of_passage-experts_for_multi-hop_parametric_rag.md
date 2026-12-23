@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4cf78984a3a181db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # MergePRAG: Orthogonal Merging of Passage-experts for Multi-hop Parametric RAG
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4cf78984a3a181db
 **Code**: [https://github.com/Liu-Xuebing/MhQA_hypernetwork](https://github.com/Liu-Xuebing/MhQA_hypernetwork)  
 **Area**: Information Retrieval / Retrieval-Augmented Generation (Parametric RAG)  
 **Keywords**: Parametric RAG, Multi-hop QA, Hypernetwork, Orthogonal Merging, Gram–Schmidt, Knowledge Injection  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/](https://en.papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/)  
 
 ## TL;DR
 MergePRAG utilizes a hypernetwork to translate retrieved passages from each hop into "passage expert" parameters. These are incrementally superimposed into critical layers of the LLM via a continual merging mechanism based on Gram–Schmidt orthogonalization, extending parametric RAG (PRAG) from single-hop to multi-hop reasoning for the first time.

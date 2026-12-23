@@ -13,12 +13,16 @@ tags:
   - LLM Evaluation
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/reasoning_under_uncertainty_exploring_probabilistic_reasoning_capabilities_of_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/reasoning_under_uncertainty_exploring_probabilistic_reasoning_capabilities_of_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Under Uncertainty: Exploring Probabilistic Reasoning Capabilities of LLMs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.37/)  
 **Area**: LLM Reasoning  
 **Keywords**: Probabilistic Reasoning, Uncertainty, Joint Distribution, Conditional Distribution, LLM Evaluation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/reasoning_under_uncertainty_exploring_probabilistic_reasoning_capabilities_of_ll/](https://en.papernotes.org/EMNLP2026/llm_reasoning/reasoning_under_uncertainty_exploring_probabilistic_reasoning_capabilities_of_ll/)  
 
 ## TL;DR
 

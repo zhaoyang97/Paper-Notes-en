@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4edc17ef6df23056
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/mari_material_retrieval_integration_across_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/mari_material_retrieval_integration_across_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaRI: Material Retrieval Integration across Domains
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08111](https://arxiv.org/abs/2503.08111)  
 **Code**: [Project Page](https://jianhuiwemi.github.io/MaRI)  
 **Area**: Self-Supervised  
-**Keywords**: material retrieval, contrastive learning, DINOv2, cross-domain, PBR materials, ZeST
+**Keywords**: material retrieval, contrastive learning, DINOv2, cross-domain, PBR materials, ZeST  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/mari_material_retrieval_integration_across_domains/](https://en.papernotes.org/CVPR2025/self_supervised/mari_material_retrieval_integration_across_domains/)  
 
 ## TL;DR
 

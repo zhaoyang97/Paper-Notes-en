@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fdf6d70a17b2262
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Geometry of Robustness: Optimizing Loss Landscape Curvature and Feature Manifold Alignment for Robust Finetuning of Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chopra_The_Geometry_of_Robustness_Optimizing_Loss_Landscape_Curvature_and_Feature_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Robust Finetuning, CLIP, Loss Curvature, Adversarial Robustness, Feature Manifold Alignment
+**Keywords**: Robust Finetuning, CLIP, Loss Curvature, Adversarial Robustness, Feature Manifold Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/](https://en.papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/)  
 
 ## TL;DR
 This paper attributes the root cause of the "ID accuracy / OOD generalization / Adversarial robustness" trilemma in VLM robust finetuning to sharp anisotropic minima in parameter space and deformed feature manifolds under perturbation. It proposes the GRACE framework: utilizing layer-wise adaptive low-rank adversarial weight perturbation to flatten the loss curvature, combined with Gram volume alignment loss to stabilize the feature manifold. When finetuning CLIP on ImageNet, it simultaneously improves all three axes (ID 74.2%, OOD 57.0%, Adversarial 22.4%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 660df547baac78b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/exploring_multimodal_diffusion_transformers_for_enhanced_prompt-based_image_edit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/exploring_multimodal_diffusion_transformers_for_enhanced_prompt-based_image_edit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Multimodal Diffusion Transformers for Enhanced Prompt-based Image Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.07519](https://arxiv.org/abs/2508.07519)  
 **Code**: N/A  
 **Area**: Diffusion Models / Image Editing
-**Keywords**: MM-DiT, Attention Mechanism Analysis, Prompt-based Editing, Stable Diffusion 3, Flux.1
+**Keywords**: MM-DiT, Attention Mechanism Analysis, Prompt-based Editing, Stable Diffusion 3, Flux.1  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/exploring_multimodal_diffusion_transformers_for_enhanced_prompt-based_image_edit/](https://en.papernotes.org/ICCV2025/image_generation/exploring_multimodal_diffusion_transformers_for_enhanced_prompt-based_image_edit/)  
 
 ## TL;DR
 

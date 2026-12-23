@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19b7f49f8bbbb11f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/mldebugging_towards_benchmarking_code_debugging_across_multi-library_scenarios/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/mldebugging_towards_benchmarking_code_debugging_across_multi-library_scenarios/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLDebugging: Towards Benchmarking Code Debugging Across Multi-Library Scenarios
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.13824](https://arxiv.org/abs/2506.13824)  
 **Code**: [Yes (GitHub)](https://github.com/hjyTsuki/MLDebugging)  
 **Area**: NLP / Code Intelligence / Software Engineering  
-**Keywords**: Code Debugging, Multi-Library Interaction, LLM Evaluation, Benchmark, Python
+**Keywords**: Code Debugging, Multi-Library Interaction, LLM Evaluation, Benchmark, Python  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/mldebugging_towards_benchmarking_code_debugging_across_multi-library_scenarios/](https://en.papernotes.org/ACL2025/code_intelligence/mldebugging_towards_benchmarking_code_debugging_across_multi-library_scenarios/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d33104bb0c756f4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/hmar_efficient_hierarchical_masked_auto-regressive_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/hmar_efficient_hierarchical_masked_auto-regressive_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HMAR: Efficient Hierarchical Masked Auto-Regressive Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.04421](https://arxiv.org/abs/2506.04421)  
 **Code**: None  
 **Area**: Image Generation / Autoregressive Generation  
-**Keywords**: Autoregressive Image Generation, Next-Scale Prediction, Masked Prediction, Markov Process, Efficient Attention, Loss Reweighting
+**Keywords**: Autoregressive Image Generation, Next-Scale Prediction, Masked Prediction, Markov Process, Efficient Attention, Loss Reweighting  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/hmar_efficient_hierarchical_masked_auto-regressive_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/hmar_efficient_hierarchical_masked_auto-regressive_image_generation/)  
 
 ## TL;DR
 

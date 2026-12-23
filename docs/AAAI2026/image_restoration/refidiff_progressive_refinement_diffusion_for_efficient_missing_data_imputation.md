@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81c54f15b2e914f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefiDiff: Progressive Refinement Diffusion for Efficient Missing Data Imputation
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.14451](https://arxiv.org/abs/2505.14451)  
 **Code**: [GitHub](https://github.com/Atik-Ahamed/RefiDiff)  
 **Area**: Data Imputation / Tabular Data
-**Keywords**: missing data imputation, diffusion model, Mamba, tabular data, MNAR
+**Keywords**: missing data imputation, diffusion model, Mamba, tabular data, MNAR  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/](https://en.papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/)  
 
 ## TL;DR
 RefiDiff proposes a four-stage framework (pre-processing → warm-up → diffusion → polishing) that progressively unifies the predictive and generative imputation paradigms for the first time. Combined with a Mamba-based denoising network, it achieves state-of-the-art performance across 9 datasets while running 4× faster than DIFFPUTER.

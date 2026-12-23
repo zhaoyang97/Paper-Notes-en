@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 53374460b4a77ef4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoNumerics-Zero: Automated Discovery of State-of-the-Art Mathematical Functions
 
 **Conference**: ICML2026  
 **arXiv**: [2312.08472](https://arxiv.org/abs/2312.08472)  
 **Code**: https://github.com/google-deepmind/autonumerics_zero  
 **Area**: Other  
-**Keywords**: Symbolic Regression, Evolutionary Search, Transcendental Function Approximation, Program Discovery, Numerical Computing
+**Keywords**: Symbolic Regression, Evolutionary Search, Transcendental Function Approximation, Program Discovery, Numerical Computing  
+**Web**: [https://en.papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/](https://en.papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/)  
 
 ## TL;DR
 AutoNumerics-Zero is proposed as an evolutionary symbolic regression method with zero prior knowledge. Starting from empty programs, it automatically discovers arithmetic programs for approximating transcendental functions (such as exponential and cosine functions). Under finite-precision targets, it surpasses classic approximation methods designed by mathematicians over centuries by requiring fewer operations.

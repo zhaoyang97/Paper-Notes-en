@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d3177fde5a5de2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bootstrap Your Own Views: Masked Ego-Exo Modeling for Fine-Grained View-Invariant Video Representations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19706](https://arxiv.org/abs/2503.19706)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: ego-exo, view-invariant, masked modeling, self-supervised, video representation
+**Keywords**: ego-exo, view-invariant, masked modeling, self-supervised, video representation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/](https://en.papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/)  
 
 ## TL;DR
 Learning fine-grained view-invariant representations between egocentric and exocentric perspectives via masked modeling, enabling self-supervised learning from the association of the two views without paired annotations.

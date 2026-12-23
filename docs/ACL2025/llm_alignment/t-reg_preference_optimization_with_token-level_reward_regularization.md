@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3314ffa26e95ade3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-REG: Preference Optimization with Token-Level Reward Regularization
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.02685](https://arxiv.org/abs/2412.02685)  
 **Code**: [https://github.com/wzhouad/T-REG](https://github.com/wzhouad/T-REG)  
 **Area**: RLHF Alignment  
-**Keywords**: Preference Optimization, Token-Level Reward, Credit Assignment, DPO Regularization, Contrastive Prompting
+**Keywords**: Preference Optimization, Token-Level Reward, Credit Assignment, DPO Regularization, Contrastive Prompting  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/](https://en.papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/)  
 
 ## TL;DR
 

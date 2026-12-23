@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ab883a737fcc8f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent-INR: A Flexible Framework for Implicit Representations of Videos with Discriminative Semantics
 
 **Conference**: ECCV2024  
 **arXiv**: [2408.02672](https://arxiv.org/abs/2408.02672)  
 **Code**: To be confirmed  
 **Area**: Audio and Speech  
-**Keywords**: Implicit Neural Representations, Video Compression, Video Retrieval, Hypernetwork, CLIP Alignment
+**Keywords**: Implicit Neural Representations, Video Compression, Video Retrieval, Hypernetwork, CLIP Alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/](https://en.papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/)  
 
 ## TL;DR
 

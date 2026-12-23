@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bd4a00d5bd592781
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/context-driven_incremental_compression_for_multi-turn_dialogue_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/context-driven_incremental_compression_for_multi-turn_dialogue_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Driven Incremental Compression for Multi-Turn Dialogue Generation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: bd4a00d5bd592781
 **Code**: TBD  
 **Area**: LLM (Other)  
 **Keywords**: Multi-turn Dialogue, Context Compression, Revisable Latent Memory, Clue Retrieval, Truncated Backpropagation Through Time  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/context-driven_incremental_compression_for_multi-turn_dialogue_generation/](https://en.papernotes.org/ICML2026/llm_nlp/context-driven_incremental_compression_for_multi-turn_dialogue_generation/)  
 
 ## TL;DR
 Concatenating full histories in multi-turn dialogues is expensive and leads to lost clues. This paper proposes **C-DIC**: viewing dialogues as interleaved "topic threads," it stores revisable per-thread compressed states in a compact memory. Each turn follows a lightweight "Retrieval $\to$ Revision $\to$ Write-back" cycle, trained with **retrieval-aware truncated backpropagation through time (ra-TBPTT)**, maintaining stable latency and perplexity over hundreds of turns.

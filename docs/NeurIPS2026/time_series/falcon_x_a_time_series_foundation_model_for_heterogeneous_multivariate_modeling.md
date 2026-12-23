@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 502310c549df67cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/falcon_x_a_time_series_foundation_model_for_heterogeneous_multivariate_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/falcon_x_a_time_series_foundation_model_for_heterogeneous_multivariate_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Falcon-X: A Time Series Foundation Model for Heterogeneous Multivariate Modeling
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 502310c549df67cb
 **OpenReview**: [https://openreview.net/forum?id=ekOExPyuZS](https://openreview.net/forum?id=ekOExPyuZS)  
 **Code**: [https://github.com/ant-intl/Falcon-TST](https://github.com/ant-intl/Falcon-TST)  
 **Area**: Time Series  
-**Keywords**: time series foundation model, multivariate time series forecasting, heterogeneous variate modeling, differential prototype attention, zero-shot transfer
+**Keywords**: time series foundation model, multivariate time series forecasting, heterogeneous variate modeling, differential prototype attention, zero-shot transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/falcon_x_a_time_series_foundation_model_for_heterogeneous_multivariate_modeling/](https://en.papernotes.org/NeurIPS2026/time_series/falcon_x_a_time_series_foundation_model_for_heterogeneous_multivariate_modeling/)  
 
 ## TL;DR
 Falcon-X decouples physical variates into a unified latent prototype space using differential attention to capture both synergistic and antagonistic affinities, achieving state-of-the-art zero-shot multivariate forecasting on GIFT-Eval and fev-bench.

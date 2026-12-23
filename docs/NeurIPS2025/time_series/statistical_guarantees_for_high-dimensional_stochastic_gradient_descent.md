@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d003b60633c30102
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/statistical_guarantees_for_high-dimensional_stochastic_gradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/statistical_guarantees_for_high-dimensional_stochastic_gradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical Guarantees for High-Dimensional Stochastic Gradient Descent
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12013](https://arxiv.org/abs/2510.12013)  
 **Code**: None  
 **Area**: Time Series
-**Keywords**: stochastic gradient descent, high-dimensional statistics, constant learning rate, geometric moment contraction, concentration inequalities
+**Keywords**: stochastic gradient descent, high-dimensional statistics, constant learning rate, geometric moment contraction, concentration inequalities  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/statistical_guarantees_for_high-dimensional_stochastic_gradient_descent/](https://en.papernotes.org/NeurIPS2025/time_series/statistical_guarantees_for_high-dimensional_stochastic_gradient_descent/)  
 
 ## TL;DR
 

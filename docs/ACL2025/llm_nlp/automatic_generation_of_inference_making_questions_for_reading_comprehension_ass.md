@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47d1ddbd04c888fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Generation of Inference Making Questions for Reading Comprehension Assessments
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.08260](https://arxiv.org/abs/2506.08260)  
 **Code**: [https://github.com/maafiah/InferenceQuestionsAQG](https://github.com/maafiah/InferenceQuestionsAQG)  
 **Area**: LLM (Other)  
-**Keywords**: Reading Comprehension, Inference Question Generation, Bridging Inference Taxonomy, GPT-4o, Diagnostic Assessment
+**Keywords**: Reading Comprehension, Inference Question Generation, Bridging Inference Taxonomy, GPT-4o, Diagnostic Assessment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/](https://en.papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/)  
 
 ## TL;DR
 A reading comprehension inference question taxonomy (pronominal bridging / text-connecting / gap-filling) is developed to automatically generate multiple-choice questions for specific inference types using GPT-4o few-shot prompting; while 93.8% of the questions are of acceptable quality, only 42.6% accurately match the target inference type, indicating LLMs still lack precise control over their reasoning abilities.

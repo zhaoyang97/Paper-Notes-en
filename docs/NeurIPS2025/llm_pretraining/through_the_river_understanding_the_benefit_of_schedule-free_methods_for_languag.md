@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19be5f8af00c4aa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/through_the_river_understanding_the_benefit_of_schedule-free_methods_for_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/through_the_river_understanding_the_benefit_of_schedule-free_methods_for_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Through the River: Understanding the Benefit of Schedule-Free Methods for Language Model Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.09846](https://arxiv.org/abs/2507.09846)  
 **Code**: None (based on the public llm-baselines codebase)  
 **Area**: LLM Pre-training / Optimization
-**Keywords**: Schedule-Free optimizer, learning rate schedule, river-valley loss landscape, weight averaging, large-scale pre-training
+**Keywords**: Schedule-Free optimizer, learning rate schedule, river-valley loss landscape, weight averaging, large-scale pre-training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/through_the_river_understanding_the_benefit_of_schedule-free_methods_for_languag/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/through_the_river_understanding_the_benefit_of_schedule-free_methods_for_languag/)  
 
 ## TL;DR
 

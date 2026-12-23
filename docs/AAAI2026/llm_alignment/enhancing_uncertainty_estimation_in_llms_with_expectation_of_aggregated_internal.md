@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a80fd1ed7111047a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/enhancing_uncertainty_estimation_in_llms_with_expectation_of_aggregated_internal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/enhancing_uncertainty_estimation_in_llms_with_expectation_of_aggregated_internal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Uncertainty Estimation in LLMs with Expectation of Aggregated Internal Belief
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.01564](https://arxiv.org/abs/2509.01564)  
 **Code**: None  
 **Area**: LLM Alignment
-**Keywords**: uncertainty estimation, internal state aggregation, confidence calibration, EAGLE, hidden layers
+**Keywords**: uncertainty estimation, internal state aggregation, confidence calibration, EAGLE, hidden layers  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/enhancing_uncertainty_estimation_in_llms_with_expectation_of_aggregated_internal/](https://en.papernotes.org/AAAI2026/llm_alignment/enhancing_uncertainty_estimation_in_llms_with_expectation_of_aggregated_internal/)  
 
 
 ## TL;DR

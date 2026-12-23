@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d664a96ace419043
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/afunet_crossiterative_alignmentfusion_synergy_for_hdr_recons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/afunet_crossiterative_alignmentfusion_synergy_for_hdr_recons/) for clean math rendering, diagrams, and cross-venue search.
+
 # AFUNet: Cross-Iterative Alignment-Fusion Synergy for HDR Reconstruction via Deep Unfolding Paradigm
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23537](https://arxiv.org/abs/2506.23537)  
 **Code**: [https://github.com/eezkni/AFUNet](https://github.com/eezkni/AFUNet)  
 **Area**: Other
-**Keywords**: HDR imaging, deep unfolding network, MAP estimation, alignment-fusion alternating optimization, deghosting
+**Keywords**: HDR imaging, deep unfolding network, MAP estimation, alignment-fusion alternating optimization, deghosting  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/afunet_crossiterative_alignmentfusion_synergy_for_hdr_recons/](https://en.papernotes.org/ICCV2025/image_restoration/afunet_crossiterative_alignmentfusion_synergy_for_hdr_recons/)  
 
 ## TL;DR
 This paper formulates multi-exposure HDR reconstruction from a MAP estimation perspective, decomposes the problem into two alternating subproblems—alignment and fusion—via a spatial correspondence prior, and unfolds them into an end-to-end trainable AFUNet comprising SAM (spatial alignment), CFM (channel fusion), and DCM (data consistency) modules. The method achieves state-of-the-art performance on three HDR benchmarks, reaching PSNR-μ of 44.91 dB on the Kalantari dataset.

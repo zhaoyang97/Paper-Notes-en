@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fb9f7f8504b0ffa4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/reflora_refactored_low-rank_adaptation_for_efficient_fine-tuning_of_large_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/reflora_refactored_low-rank_adaptation_for_efficient_fine-tuning_of_large_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefLoRA: Refactored Low-Rank Adaptation for Efficient Fine-Tuning of Large Models
 
 **Conference**: NeurIPS 2025  
@@ -22,6 +25,7 @@ content_hash: fb9f7f8504b0ffa4
 **Code**: [zhangyilang/RefLoRA](https://github.com/zhangyilang/RefLoRA)  
 **Area**: Model Compression  
 **Keywords**: LoRA, parameter-efficient fine-tuning, low-rank decomposition, matrix refactorization, large language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/reflora_refactored_low-rank_adaptation_for_efficient_fine-tuning_of_large_models/](https://en.papernotes.org/NeurIPS2025/model_compression/reflora_refactored_low-rank_adaptation_for_efficient_fine-tuning_of_large_models/)  
 
 ## TL;DR
 

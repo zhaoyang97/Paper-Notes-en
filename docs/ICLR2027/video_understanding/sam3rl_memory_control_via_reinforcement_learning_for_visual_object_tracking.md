@@ -15,13 +15,17 @@ content_hash: d560b16aa871cb0c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.19931](https://arxiv.org/abs/2610.19931)  
 **OpenReview**: [https://openreview.net/forum?id=cImYuw3mTU](https://openreview.net/forum?id=cImYuw3mTU)  
 **Area**: Video Understanding  
-**Keywords**: Visual Object Tracking, Reinforcement Learning, Memory Bank Control, SAM 3, Video Object Segmentation
+**Keywords**: Visual Object Tracking, Reinforcement Learning, Memory Bank Control, SAM 3, Video Object Segmentation  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/](https://en.papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/)  
 
 ## TL;DR
 SAM3RL formulates fixed-capacity memory bank updates in SAM 3 as a Markov Decision Process and trains a lightweight 3.2M-parameter MLP controller via PPO to choose which frame to evict, setting a new SOTA on 10 of 12 tracking and VOS benchmarks (including +3.6 on VOTS2026, +5.5 on VOT-LT2022, and +1.1 on MOSEv2) while running faster than vanilla SAM 3.

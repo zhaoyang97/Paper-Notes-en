@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1b14c7ce4c3b3b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/) for clean math rendering, diagrams, and cross-venue search.
+
 # STMI: Segmentation-Guided Token Modulation with Cross-Modal Hypergraph Interaction for Multi-Modal Object Re-Identification
 
 **Conference**: AAAI 2026  
 **arXiv**: [2603.00695](https://arxiv.org/abs/2603.00695)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Multi-Modal ReID, Cross-Modal Fusion, Hypergraph Interaction, Segmentation Guidance, Token Modulation
+**Keywords**: Multi-Modal ReID, Cross-Modal Fusion, Hypergraph Interaction, Segmentation Guidance, Token Modulation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/](https://en.papernotes.org/AAAI2026/others/stmi_segmentation-guided_token_modulation_with_cross-modal_hypergraph_interactio/)  
 
 ## TL;DR
 STMI proposes a three-component multi-modal object re-identification framework. It suppresses background noise through SAM segmentation-guided feature modulation (SFM), extracts compact representations via semantic token reallocation (STR), and captures high-order semantic relationships with cross-modal hypergraph interaction (CHI), achieving significant improvements on benchmarks such as RGBNT201.

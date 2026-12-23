@@ -13,13 +13,17 @@ tags:
   - "persistent regime conditioning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoTransolver: Learning Physics on Irregular Domains using Multi-scale Geometry Aware Physics Attention Transformer
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.20399](https://arxiv.org/abs/2512.20399)  
 **Code**: [https://github.com/NVIDIA/physicsnemo-cfd](https://github.com/NVIDIA/physicsnemo-cfd)  
 **Area**: Physics-Driven Simulation  
-**Keywords**: neural operator, geometry-aware attention, multi-scale ball query, industrial CAE surrogate, persistent regime conditioning
+**Keywords**: neural operator, geometry-aware attention, multi-scale ball query, industrial CAE surrogate, persistent regime conditioning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/](https://en.papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/)  
 
 ## TL;DR
 To address geometry dilution across depth, boundary-layer to far-field scale mismatch, and single-shot regime conditioning in industrial CAE, GeoTransolver equips Transolver with Geometry-Aware Latent Embeddings (GALE) and multi-scale context projectors, cutting flow and structural crash errors across massive irregular domains.

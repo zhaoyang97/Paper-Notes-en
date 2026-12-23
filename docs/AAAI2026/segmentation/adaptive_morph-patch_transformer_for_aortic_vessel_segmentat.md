@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfbe8a44f89a299f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/adaptive_morph-patch_transformer_for_aortic_vessel_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/adaptive_morph-patch_transformer_for_aortic_vessel_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Morph-Patch Transformer for Aortic Vessel Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06897](https://arxiv.org/abs/2511.06897)  
 **Code**: [https://github.com/iCherishxixixi/MPTransformer](https://github.com/iCherishxixixi/MPTransformer)  
 **Area**: Image Segmentation
-**Keywords**: Aortic segmentation, morphology-aware patch, semantic clustering attention, diffeomorphic deformation, velocity field
+**Keywords**: Aortic segmentation, morphology-aware patch, semantic clustering attention, diffeomorphic deformation, velocity field  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/adaptive_morph-patch_transformer_for_aortic_vessel_segmentat/](https://en.papernotes.org/AAAI2026/segmentation/adaptive_morph-patch_transformer_for_aortic_vessel_segmentat/)  
 
 ## TL;DR
 

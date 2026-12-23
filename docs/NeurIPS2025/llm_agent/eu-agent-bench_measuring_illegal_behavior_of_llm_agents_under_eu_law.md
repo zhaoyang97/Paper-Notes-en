@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b4fc91ac5ea2795
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/eu-agent-bench_measuring_illegal_behavior_of_llm_agents_under_eu_law/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/eu-agent-bench_measuring_illegal_behavior_of_llm_agents_under_eu_law/) for clean math rendering, diagrams, and cross-venue search.
+
 # EU-Agent-Bench: Measuring Illegal Behavior of LLM Agents Under EU Law
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21524](https://arxiv.org/abs/2510.21524)  
 **Code**: [To Be Confirmed]  
 **Area**: LLM Agent
-**Keywords**: LLM agent safety, EU law compliance, benchmark, function calling, legal AI
+**Keywords**: LLM agent safety, EU law compliance, benchmark, function calling, legal AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/eu-agent-bench_measuring_illegal_behavior_of_llm_agents_under_eu_law/](https://en.papernotes.org/NeurIPS2025/llm_agent/eu-agent-bench_measuring_illegal_behavior_of_llm_agents_under_eu_law/)  
 
 ## TL;DR
 

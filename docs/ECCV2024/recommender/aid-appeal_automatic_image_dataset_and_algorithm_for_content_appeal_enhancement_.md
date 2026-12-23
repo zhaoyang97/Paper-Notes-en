@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a389ef7064b7d48d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AID-AppEAL: Automatic Image Dataset and Algorithm for Content Appeal Enhancement and Assessment Labeling
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05546](https://arxiv.org/abs/2407.05546)  
 **Code**: [https://github.com/SherryXTChen/AID-Appeal](https://github.com/SherryXTChen/AID-Appeal)  
 **Area**: Image Quality Assessment / Recommendation System  
-**Keywords**: Image Content Appeal, Aesthetics Assessment, Dataset Creation, Stable Diffusion, Textual Inversion
+**Keywords**: Image Content Appeal, Aesthetics Assessment, Dataset Creation, Stable Diffusion, Textual Inversion  
+**Web**: [https://en.papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/](https://en.papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/)  
 
 ## TL;DR
 This paper proposes the Image Content Appeal Assessment (ICAA) task for the first time, distinguishing it from traditional Image Aesthetics Assessment (IAA). It designs a complete pipeline integrating automatic dataset generation, appeal estimation, and appeal enhancement, achieving large-scale dataset creation with zero human annotation using Stable Diffusion and Textual Inversion.

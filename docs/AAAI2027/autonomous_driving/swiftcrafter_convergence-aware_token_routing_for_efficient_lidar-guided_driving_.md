@@ -12,12 +12,16 @@ tags:
 content_hash: 0b747e3f767b604a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.07278](https://arxiv.org/abs/2612.07278)  
 **Area**: Autonomous Driving  
 **Keywords**: driving scene reconstruction, LiDAR, flow matching, token routing, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/](https://en.papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/)  
 
 ## TL;DR
 

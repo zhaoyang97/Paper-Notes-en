@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c90a2fc6fdde786
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # FREAK: A Fine-grained Hallucination Evaluation Benchmark for Advanced MLLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6c90a2fc6fdde786
 **Code**: Open-sourced (GitHub specified in paper, link TBA)  
 **Area**: Multimodal Hallucination Evaluation / MLLM Benchmark  
 **Keywords**: Fine-grained Hallucination, Counter-commonsense Images, CCS, MLLM Evaluation, CoT Degradation  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/](https://en.papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/)  
 
 ## TL;DR
 FREAK utilizes an automated "generate-then-edit" pipeline to create 1,786 photorealistic counter-commonsense (CCS) images and 1,799 questions. It specifically targets the fine-grained visual perception hallucinations of SOTA MLLMs—even the strongest models achieve only 45% accuracy, significantly lower than the human baseline of 86.71%, while confirming that CoT reasoning tends to degrade performance on such tasks.

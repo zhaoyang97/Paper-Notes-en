@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5368c3aa5d3ddcf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unifying View of Coverage in Linear Off-Policy Evaluation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19030](https://arxiv.org/abs/2601.19030)  
 **Code**: None  
 **Area**: Reinforcement Learning / Off-Policy Evaluation  
-**Keywords**: Off-policy evaluation, coverage, linear function approximation, LSTDQ, feature-dynamics coverage
+**Keywords**: Off-policy evaluation, coverage, linear function approximation, LSTDQ, feature-dynamics coverage  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/)  
 
 ## TL;DR
 This paper proposes a new coverage parameter—**feature-dynamics coverage**, providing a novel finite-sample analysis of the classic LSTDQ algorithm through an instrumental variable perspective, unifying various fragmented coverage definitions in linear off-policy evaluation.

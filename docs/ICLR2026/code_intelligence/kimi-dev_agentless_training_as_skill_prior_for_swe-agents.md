@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7c2bf4dc3931ce8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kimi-Dev: Agentless Training as Skill Prior for SWE-agents
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7c2bf4dc3931ce8c
 **Code**: [https://github.com/MoonshotAI/Kimi-Dev](https://github.com/MoonshotAI/Kimi-Dev) (Model [Kimi-Dev-72B](https://huggingface.co/moonshotai/Kimi-Dev-72B))  
 **Area**: Code Intelligence / SWE Agents  
 **Keywords**: SWE-bench, Agentless, SWE-Agent, Skill Prior, Reinforcement Learning, Test-time Self-play  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/](https://en.papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/)  
 
 ## TL;DR
 This paper proposes treating Agentless (workflow-style) training as a "skill prior" for SWE-Agents (multi-turn interactive). By utilizing a recipe of mid-training + cold-start + RL + test-time self-play, the open-source model Kimi-Dev achieves 60.4% on SWE-bench Verified (a SoTA for workflow solutions). It is further upgraded into an agent with 48.6% pass@1, comparable to Claude 3.5 Sonnet, using a lightweight SFT of 5k trajectories.

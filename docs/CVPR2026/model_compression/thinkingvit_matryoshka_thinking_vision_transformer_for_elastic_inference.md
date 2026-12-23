@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2058826d2f9dfcca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThinkingViT: Matryoshka Thinking Vision Transformer for Elastic Inference
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hojjat_ThinkingViT_Matryoshka_Thinking_Vision_Transformer_for_Elastic_Inference_CVPR_2026_paper.html)  
 **Code**: https://github.com/ds-kiel/ThinkingViT  
 **Area**: Model Compression / Elastic Inference  
-**Keywords**: Nested Transformer, Elastic Inference, Input-Adaptive Computation, Token Recycling, Entropy Early-Exit
+**Keywords**: Nested Transformer, Elastic Inference, Input-Adaptive Computation, Token Recycling, Entropy Early-Exit  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/](https://en.papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/)  
 
 ## TL;DR
 ThinkingViT integrates a progressive mechanism—"predict quickly with fewer heads, rethink by expanding the sub-network if uncertain"—into a nested ViT. By utilizing Token Recycling to feed features from previous stages into subsequent rounds, it outperforms nested baselines like MatFormer and HydraViT on ImageNet-1K by up to 2.0 p.p. under equivalent throughput.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ea7db5c3b278482
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProtocolBench: Which LLM MultiAgent Protocol to Choose?
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.17149](https://arxiv.org/abs/2510.17149)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent protocols, A2A / ACP / ANP / Agora, Protocol routing, Failure recovery, End-to-end latency
+**Keywords**: Multi-agent protocols, A2A / ACP / ANP / Agora, Protocol routing, Failure recovery, End-to-end latency  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/](https://en.papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/)  
 
 ## TL;DR
 ProtocolBench presents the first systematic comparison of four major LLM multi-agent communication protocols (A2A, ACP, ANP, Agora) across four axes: task success, end-to-end latency, message byte overhead, and failure robustness. The study reveals that protocol choice results in a 36.5% difference in completion time and a 3.48s difference in latency; it further proposes ProtocolRouter for dynamic scenario-based protocol selection, reducing Fail-Storm recovery time by 18.1%.

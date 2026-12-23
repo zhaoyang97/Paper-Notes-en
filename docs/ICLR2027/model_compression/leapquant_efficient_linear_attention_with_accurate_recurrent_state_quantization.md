@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 98a2178990b268f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38166](https://arxiv.org/abs/2609.38166)  
 **OpenReview**: [https://openreview.net/forum?id=9a4dEL5xo8](https://openreview.net/forum?id=9a4dEL5xo8)  
 **Area**: Model Compression  
-**Keywords**: Recurrent State Quantization, Linear Attention, Post-Training Quantization, Inference Acceleration, Outlier Mitigation
+**Keywords**: Recurrent State Quantization, Linear Attention, Post-Training Quantization, Inference Acceleration, Outlier Mitigation  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/](https://en.papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/)  
 
 ## TL;DR
 LeapQuant is a training-free, calibration-free quantization method for linear attention recurrent states that combines per-window quantization, high-precision Compensator Tokens, and residual smoothing to match FP32 accuracy at 8-bit and 6-bit while delivering 2.05–3.70× average kernel speedups and 1.51× end-to-end inference speedups.

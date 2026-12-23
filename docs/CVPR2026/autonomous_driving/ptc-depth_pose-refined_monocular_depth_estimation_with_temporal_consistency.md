@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2815a5d5eb0f7207
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/ptc-depth_pose-refined_monocular_depth_estimation_with_temporal_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/ptc-depth_pose-refined_monocular_depth_estimation_with_temporal_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # PTC-Depth: Pose-Refined Monocular Depth Estimation with Temporal Consistency
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01791](https://arxiv.org/abs/2604.01791)  
 **Code**: [https://ptc-depth.github.io](https://ptc-depth.github.io)  
 **Area**: Autonomous Driving / Depth Estimation  
-**Keywords**: Monocular Depth Estimation, Temporal Consistency, Bayesian Scale Fusion, Optical Flow Triangulation, Wheel Odometry
+**Keywords**: Monocular Depth Estimation, Temporal Consistency, Bayesian Scale Fusion, Optical Flow Triangulation, Wheel Odometry  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/ptc-depth_pose-refined_monocular_depth_estimation_with_temporal_consistency/](https://en.papernotes.org/CVPR2026/autonomous_driving/ptc-depth_pose-refined_monocular_depth_estimation_with_temporal_consistency/)  
 
 ## TL;DR
 

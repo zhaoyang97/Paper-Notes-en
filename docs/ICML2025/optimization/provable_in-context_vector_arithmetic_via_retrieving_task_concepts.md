@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: abb920ac8f241943
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable In-Context Vector Arithmetic via Retrieving Task Concepts
 
 **Conference**: ICML2025  
 **arXiv**: [2508.09820](https://arxiv.org/abs/2508.09820)  
 **Code**: None  
 **Area**: Optimization / ICL Theory  
-**Keywords**: in-context learning, task vector, vector arithmetic, optimization theory, transformer, factual recall, OOD generalization
+**Keywords**: in-context learning, task vector, vector arithmetic, optimization theory, transformer, factual recall, OOD generalization  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/](https://en.papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/)  
 
 ## TL;DR
 This paper proves from an optimization theory perspective that a non-linear Transformer with residual connections and Layer Normalization, trained via gradient descent on QA data, can perform factual recall ICL tasks through vector addition (task vector + query). Additionally, training on ICL data leads to harmful memorization of low-level features.

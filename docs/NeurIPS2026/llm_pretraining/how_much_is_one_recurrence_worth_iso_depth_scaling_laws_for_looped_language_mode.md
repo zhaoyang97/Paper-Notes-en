@@ -14,12 +14,16 @@ date: 2026-10-30
 content_hash: bda3701f06f54166
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.21106](https://arxiv.org/abs/2604.21106)  
 **Area**: LLM Pretraining  
-**Keywords**: Looped Language Models, Iso-Depth Scaling Laws, Recurrence-Equivalence Exponent, Compute Allocation, Latent Reasoning
+**Keywords**: Looped Language Models, Iso-Depth Scaling Laws, Recurrence-Equivalence Exponent, Compute Allocation, Latent Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/)  
 
 ## TL;DR
 Comparing four recurrence counts at 20 effective layers, the paper fits a recurrence-equivalence exponent of $\varphi = 0.46$: the equivalent parameter contribution of a shared block run $r$ times grows as $r^{0.46}$, and refitting shows how training or architecture changes affect that contribution.

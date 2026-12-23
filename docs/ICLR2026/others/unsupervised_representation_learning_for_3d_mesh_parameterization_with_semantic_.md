@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b3e167d9df7f4f85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Representation Learning for 3D Mesh Parameterization with Semantic and Visibility Objectives
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: b3e167d9df7f4f85
 **Code**: https://github.com/AHHHZ975/Semantic-Visibility-UV-Param  
 **Area**: Others  
 **Keywords**: 3D Mesh Parameterization, UV Unwrapping, Semantic-aware, Visibility-aware, Unsupervised Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/](https://en.papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/)  
 
 ## TL;DR
 This paper advances unsupervised neural UV parameterization from "geometry distortion only" to "serving real-world texturing workflows." By using semantic partitioning to align UV islands with 3D components and ambient occlusion (AO) to guide seams into inconspicuous areas, the method produces 3D mesh UV atlases better suited for editing, texture generation, and asset reuse.

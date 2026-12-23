@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25ad9b345f1b2870
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/learning_to_better_search_with_language_models_via_guided_reinforced_self-traini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/learning_to_better_search_with_language_models_via_guided_reinforced_self-traini/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Better Search with Language Models via Guided Reinforced Self-Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.02992](https://arxiv.org/abs/2410.02992)  
 **Code**: [GitHub](https://github.com/snu-mllab/guided-rest)  
 **Area**: Model Compression (LLM Inference Optimization)
-**Keywords**: search strategy learning, self-training, reinforcement learning, test-time compute efficiency, language model reasoning
+**Keywords**: search strategy learning, self-training, reinforcement learning, test-time compute efficiency, language model reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/learning_to_better_search_with_language_models_via_guided_reinforced_self-traini/](https://en.papernotes.org/NeurIPS2025/model_compression/learning_to_better_search_with_language_models_via_guided_reinforced_self-traini/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 940f0f9199d04bbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/toolspectrum_towards_personalized_tool_utilization_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/toolspectrum_towards_personalized_tool_utilization_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolSpectrum: Towards Personalized Tool Utilization for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.13176](https://arxiv.org/abs/2505.13176)  
 **Code**: [https://github.com/BUAA-IRIP-LLM/ToolSpectrum](https://github.com/BUAA-IRIP-LLM/ToolSpectrum)  
 **Area**: Signal & Communication  
-**Keywords**: Personalized tool use, Large Language Models, User profile, Environmental factors, Benchmark
+**Keywords**: Personalized tool use, Large Language Models, User profile, Environmental factors, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/toolspectrum_towards_personalized_tool_utilization_for_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/toolspectrum_towards_personalized_tool_utilization_for_large_language_models/)  
 
 ## TL;DR
 

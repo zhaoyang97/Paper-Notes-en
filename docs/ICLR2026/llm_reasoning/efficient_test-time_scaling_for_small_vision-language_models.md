@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd057e474ab45fe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/efficient_test-time_scaling_for_small_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/efficient_test-time_scaling_for_small_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Test-Time Scaling for Small Vision-Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03574](https://arxiv.org/abs/2510.03574)  
 **Code**: [GitHub](https://github.com/monurcan/efficient_test_time_scaling)  
 **Area**: LLM Inference / VLM Efficiency  
-**Keywords**: test-time scaling, vision-language models, test-time augmentation, test-time adaptation, token-level aggregation
+**Keywords**: test-time scaling, vision-language models, test-time augmentation, test-time adaptation, token-level aggregation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/efficient_test-time_scaling_for_small_vision-language_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/efficient_test-time_scaling_for_small_vision-language_models/)  
 
 ## TL;DR
 

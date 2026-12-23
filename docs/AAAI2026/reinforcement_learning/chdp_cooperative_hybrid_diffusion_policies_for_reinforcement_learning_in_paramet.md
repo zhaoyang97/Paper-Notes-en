@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfa4bbcb499fbfcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/chdp_cooperative_hybrid_diffusion_policies_for_reinforcement_learning_in_paramet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/chdp_cooperative_hybrid_diffusion_policies_for_reinforcement_learning_in_paramet/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHDP: Cooperative Hybrid Diffusion Policies for RL in Parametric Environments
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.05675](https://arxiv.org/abs/2601.05675)  
 **Code**: N/A  
 **Area**: Reinforcement Learning
-**Keywords**: Hybrid Action Space, Diffusion Policy, Multi-Agent Cooperation, Vector-Quantized Codebook, Parameterized Action MDP
+**Keywords**: Hybrid Action Space, Diffusion Policy, Multi-Agent Cooperation, Vector-Quantized Codebook, Parameterized Action MDP  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/chdp_cooperative_hybrid_diffusion_policies_for_reinforcement_learning_in_paramet/](https://en.papernotes.org/AAAI2026/reinforcement_learning/chdp_cooperative_hybrid_diffusion_policies_for_reinforcement_learning_in_paramet/)  
 
 ## TL;DR
 

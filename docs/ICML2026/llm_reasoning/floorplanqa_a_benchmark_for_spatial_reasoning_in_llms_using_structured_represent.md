@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9b0b8fa48cf73427
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/) for clean math rendering, diagrams, and cross-venue search.
+
 # FloorplanQA: A Benchmark for Spatial Reasoning in LLMs Using Structured Representations
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 9b0b8fa48cf73427
 **Code**: https://OldDelorean.github.io/FloorplanQA/ (Project Page)  
 **Area**: LLM Evaluation / Spatial Reasoning / Indoor Layout  
 **Keywords**: Spatial Reasoning, Structured Representation, JSON Layout, Geometric Inference, LLM Diagnostic Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/](https://en.papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/)  
 
 ## TL;DR
 FloorplanQA systematically diagnoses the "pure symbolic spatial reasoning" capabilities of 15 cutting-edge LLMs using 2,000 JSON/XML-formatted 2D indoor layouts and 16,000 geometric problems (distance, visibility, pathing, placement, etc.). The study reveals that while models can calculate simple distances, they consistently fail at set unions, planning, and constraint satisfaction. Furthermore, Python tool augmentation fixes arithmetic errors but cannot salvage failures at the algorithmic level.

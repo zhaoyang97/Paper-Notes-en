@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 04bcc09c42d8f680
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neodragon: Mobile Video Generation Using Diffusion Transformer
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 04bcc09c42d8f680
 **Code**: To be confirmed  
 **Area**: Video Generation / Efficient On-device Inference  
 **Keywords**: Video Diffusion Model, Diffusion Transformer, On-device Deployment, Distillation, Block Pruning, Step Distillation, DMD  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/](https://en.papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/)  
 
 ## TL;DR
 Neodragon compresses a video DiT (based on Pyramidal-Flow) into the Qualcomm Hexagon NPU of smartphones/laptops through four major operations: text encoder distillation, asymmetric decoder distillation, MMDiT block pruning, and step distillation extended to pyramidal flow matching (DMD). It generates 49 frames of $640 \times 1024$ video in ~6.7 seconds, achieving a VBench total score of 81.61 and setting a new SOTA for on-device video generation.

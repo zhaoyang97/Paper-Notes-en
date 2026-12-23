@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 994a5523ce2eb21e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Visual Generation in Unified Multimodal Models with Understanding Supervision
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 994a5523ce2eb21e
 **OpenReview**: [https://openreview.net/forum?id=3K0MBUbZGh](https://openreview.net/forum?id=3K0MBUbZGh)  
 **Code**: [https://lzy-tony.github.io/uno](https://lzy-tony.github.io/uno)  
 **Area**: Multimodal VLM  
-**Keywords**: Unified Multimodal Models, Visual Generation, Understanding Supervision, Post-Training, Representation Alignment
+**Keywords**: Unified Multimodal Models, Visual Generation, Understanding Supervision, Post-Training, Representation Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/)  
 
 ## TL;DR
 Tsinghua University and Kuaishou propose Understanding-Oriented Post-Training (UNO), a lightweight framework that freezes the understanding expert to provide dual supervision—via linguistic recaptioning and MetaQuery-based dense visual feature regression—over intermediate noised representations, substantially boosting image generation and editing quality with zero inference overhead.

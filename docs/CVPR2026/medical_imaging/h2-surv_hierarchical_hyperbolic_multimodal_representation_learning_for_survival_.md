@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2baf188af29d1f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/) for clean math rendering, diagrams, and cross-venue search.
+
 # H2-Surv: Hierarchical Hyperbolic Multimodal Representation Learning for Survival Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_H2-Surv_Hierarchical_Hyperbolic_Multimodal_Representation_Learning_for_Survival_Prediction_CVPR_2026_paper.html)  
 **Code**: Not yet open-sourced (original text states release upon acceptance)  
 **Area**: Medical Imaging  
-**Keywords**: Survival Prediction, Hyperbolic Geometry, Pathological-Genomic Multimodal, Hierarchical Structure, Ordinal Contrastive Learning
+**Keywords**: Survival Prediction, Hyperbolic Geometry, Pathological-Genomic Multimodal, Hierarchical Structure, Ordinal Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/](https://en.papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/)  
 
 ## TL;DR
 H2-Surv embeds pathological WSI and genomic features into a hyperbolic (Poincaré ball) space. It models the tree-like hierarchy (patient→WSI/pathway→patch/gene) and the biological fact that genomics is more abstract than pathology using hierarchical distance constraints and cross-modal entailment cones. By employing a temporal ordinal contrastive loss to preserve the continuous ranking of survival time, it improves the average C-index from 0.684 to 0.716 across six TCGA/CPTAC datasets.

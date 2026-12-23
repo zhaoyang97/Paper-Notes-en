@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 7999e0905dea3107
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Common Corpus: The Largest Collection of Ethical Data for LLM Pre-Training
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2506.01732](https://arxiv.org/abs/2506.01732)  
 **Code**: [HuggingFace](https://huggingface.co/datasets/PleIAs/common_corpus)  
 **Area**: LLM Pre-training Data / Data Engineering / AI Compliance  
-**Keywords**: pre-training data, ethical data, open data, multilingual, data curation, copyright, AI legislation
+**Keywords**: pre-training data, ethical data, open data, multilingual, data curation, copyright, AI legislation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/](https://en.papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/)  
 
 ## TL;DR
 Establishment of Common Corpus—the largest legally authorized LLM pre-training dataset with approximately 2 trillion tokens. It covers 6 major collections (Government, Culture, Science, Code, Web, Semantic) across multiple languages (including low-resource languages). All data originates from public domain or permissively licensed sources, featuring complete data provenance and a multi-stage filtering pipeline. It has already been adopted by industry leaders such as Anthropic.

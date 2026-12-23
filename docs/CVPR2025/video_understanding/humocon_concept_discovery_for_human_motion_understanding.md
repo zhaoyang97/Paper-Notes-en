@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f09fc648f606d364
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/humocon_concept_discovery_for_human_motion_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/humocon_concept_discovery_for_human_motion_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # HuMoCon: Concept Discovery for Human Motion Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.20920](https://arxiv.org/abs/2505.20920)  
 **Code**: Coming soon  
 **Area**: Video Understanding/Human Motion Analysis  
-**Keywords**: Human Motion Understanding, Concept Discovery, Video-Motion Alignment, Velocity Reconstruction, VQ-VAE, Multimodal LLM
+**Keywords**: Human Motion Understanding, Concept Discovery, Video-Motion Alignment, Velocity Reconstruction, VQ-VAE, Multimodal LLM  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/humocon_concept_discovery_for_human_motion_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/humocon_concept_discovery_for_human_motion_understanding/)  
 
 ## TL;DR
 

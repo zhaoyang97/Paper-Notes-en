@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78a748d8023ca04d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Interactive 3D Segmentation with Hierarchical Neural Processes
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.01726](https://arxiv.org/abs/2505.01726)  
 **Code**: [https://jliu4ai.github.io/NPISeg3D_projectpage/](https://jliu4ai.github.io/NPISeg3D_projectpage/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Interactive 3D Segmentation, Neural Processes, Hierarchical Latent Variables, Uncertainty Estimation, Few-Shot Generalization
+**Keywords**: Interactive 3D Segmentation, Neural Processes, Hierarchical Latent Variables, Uncertainty Estimation, Few-Shot Generalization  
+**Web**: [https://en.papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/](https://en.papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/)  
 
 ## TL;DR
 NPISeg3D proposes the first probabilistic interactive 3D segmentation framework based on Hierarchical Neural Processes. Through a two-level latent variable structure (scene-level and object-level) and a probabilistic prototype modulator, it achieves segmentation accuracy superior to AGILE3D under a few clicks, while providing reliable uncertainty estimations.

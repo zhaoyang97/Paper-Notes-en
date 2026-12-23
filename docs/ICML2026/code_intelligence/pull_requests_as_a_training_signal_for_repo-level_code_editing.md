@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c04ec2cdee46a0c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/pull_requests_as_a_training_signal_for_repo-level_code_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/pull_requests_as_a_training_signal_for_repo-level_code_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pull Requests as a Training Signal for Repo-Level Code Editing
 
 **Conference**: ICML2026  
 **arXiv**: [2602.07457](https://arxiv.org/abs/2602.07457)  
 **Code**: To be confirmed  
 **Area**: Code Intelligence  
-**Keywords**: repo-level code editing, Pull Request training signals, Search/Replace editing blocks, mid-training, SWE-bench
+**Keywords**: repo-level code editing, Pull Request training signals, Search/Replace editing blocks, mid-training, SWE-bench  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/pull_requests_as_a_training_signal_for_repo-level_code_editing/](https://en.papernotes.org/ICML2026/code_intelligence/pull_requests_as_a_training_signal_for_repo-level_code_editing/)  
 
 ## TL;DR
 This paper proposes the Clean-PR training paradigm, converting 16.4 million noisy GitHub Pull Requests into 2 million executable Search/Replace editing block corpora through filtering, reconstruction, and round-trip validation. By combining Agentless-aligned SFT with error-driven data augmentation, Qwen2.5-Coder-32B achieves relative gains of 13.6% and 12.3% on SWE-bench Lite and Verified respectively, surpassing 72B models like Lingma-SWE and SWE-Fixer with only 32B parameters.

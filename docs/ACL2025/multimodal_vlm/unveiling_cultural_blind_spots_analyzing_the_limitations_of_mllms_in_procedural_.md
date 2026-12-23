@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8367f64b3c11c81c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/unveiling_cultural_blind_spots_analyzing_the_limitations_of_mllms_in_procedural_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/unveiling_cultural_blind_spots_analyzing_the_limitations_of_mllms_in_procedural_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Cultural Blind Spots: Analyzing the Limitations of mLLMs in Procedural Text Comprehension
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14315](https://arxiv.org/abs/2502.14315)  
 **Code**: [HuggingFace](https://huggingface.co/datasets/AmirHossein2002/CAPTex)  
 **Area**: Multimodal VLM  
-**Keywords**: Multilingual Large Models, Procedural Text, Cultural Understanding, Benchmark Evaluation, Low-Resource Languages
+**Keywords**: Multilingual Large Models, Procedural Text, Cultural Understanding, Benchmark Evaluation, Low-Resource Languages  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/unveiling_cultural_blind_spots_analyzing_the_limitations_of_mllms_in_procedural_/](https://en.papernotes.org/ACL2025/multimodal_vlm/unveiling_cultural_blind_spots_analyzing_the_limitations_of_mllms_in_procedural_/)  
 
 ## TL;DR
 

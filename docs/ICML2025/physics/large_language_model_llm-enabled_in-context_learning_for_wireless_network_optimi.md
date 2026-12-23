@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33a9482040745e71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/large_language_model_llm-enabled_in-context_learning_for_wireless_network_optimi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/large_language_model_llm-enabled_in-context_learning_for_wireless_network_optimi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Model (LLM)-enabled In-context Learning for Wireless Network Optimization
 
 **Conference**: ICML 2025 (Workshop on ML4Wireless)  
 **arXiv**: [2408.00214](https://arxiv.org/abs/2408.00214)  
 **Code**: None  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Large Language Models, In-context Learning, Wireless Network Optimization, Power Control, Experience Pool
+**Keywords**: Large Language Models, In-context Learning, Wireless Network Optimization, Power Control, Experience Pool  
+**Web**: [https://en.papernotes.org/ICML2025/physics/large_language_model_llm-enabled_in-context_learning_for_wireless_network_optimi/](https://en.papernotes.org/ICML2025/physics/large_language_model_llm-enabled_in-context_learning_for_wireless_network_optimi/)  
 
 ## TL;DR
 

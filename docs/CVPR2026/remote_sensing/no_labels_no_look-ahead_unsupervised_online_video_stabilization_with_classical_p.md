@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f25957d914ef049
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/no_labels_no_look-ahead_unsupervised_online_video_stabilization_with_classical_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/no_labels_no_look-ahead_unsupervised_online_video_stabilization_with_classical_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Labels, No Look-Ahead: Unsupervised Online Video Stabilization with Classical Priors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23141](https://arxiv.org/abs/2602.23141)  
 **Code**: [GitHub](https://github.com/liutao23/LightStab.git)  
 **Area**: Remote Sensing  
-**Keywords**: Video Stabilization, Unsupervised, Online Processing, Optical Flow Estimation, UAV
+**Keywords**: Video Stabilization, Unsupervised, Online Processing, Optical Flow Estimation, UAV  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/no_labels_no_look-ahead_unsupervised_online_video_stabilization_with_classical_p/](https://en.papernotes.org/CVPR2026/remote_sensing/no_labels_no_look-ahead_unsupervised_online_video_stabilization_with_classical_p/)  
 
 ## TL;DR
 

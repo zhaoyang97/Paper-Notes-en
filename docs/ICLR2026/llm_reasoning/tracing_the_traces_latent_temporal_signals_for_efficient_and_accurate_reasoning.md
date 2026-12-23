@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 949dcdb1b37f4690
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracing the Traces: Latent Temporal Signals for Efficient and Accurate Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ytlj8Ckv9n](https://openreview.net/forum?id=Ytlj8Ckv9n)  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Trajectory, Hidden States, Test-time Scaling, Answer Selection, Interpretability
+**Keywords**: Reasoning Trajectory, Hidden States, Test-time Scaling, Answer Selection, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/)  
 
 ## TL;DR
 This paper proposes **Latent-Trajectory (LT) signals**—by tracing the "temporal evolution trajectory" (net change, cumulative change, and aligned change) of the model's hidden states during reasoning token generation, it predicts whether a reasoning trajectory leads to a correct answer without training. This signal guides early stopping and early path selection in multi-sample reasoning, reducing token consumption by up to approximately 70% while maintaining or even improving accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82501b690aff0d05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoundationSLAM: Unleashing the Power of Depth Foundation Models for End-to-End Dense Visual SLAM
 
 **Conference**: AAAI 2026 (Oral)  
 **arXiv**: [2512.25008v2](https://arxiv.org/abs/2512.25008v2)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Monocular SLAM, Depth Foundation Models, Optical Flow Estimation, Bundle Adjustment, Geometric Consistency
+**Keywords**: Monocular SLAM, Depth Foundation Models, Optical Flow Estimation, Bundle Adjustment, Geometric Consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for/](https://en.papernotes.org/AAAI2026/localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for/)  
 
 ## TL;DR
 

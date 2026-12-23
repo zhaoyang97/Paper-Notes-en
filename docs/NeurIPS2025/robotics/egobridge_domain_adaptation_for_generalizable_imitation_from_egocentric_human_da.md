@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c25e434ccde98539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2509.19626](https://arxiv.org/abs/2509.19626)  
 **Code**: [ego-bridge.github.io](https://ego-bridge.github.io/)  
 **Area**: Reinforcement Learning
-**Keywords**: cross-embodiment, domain adaptation, optimal transport, egocentric, imitation learning
+**Keywords**: cross-embodiment, domain adaptation, optimal transport, egocentric, imitation learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/](https://en.papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/)  
 
 ## TL;DR
 This paper proposes EgoBridge, a framework that uses Optimal Transport (OT) to align the joint distribution (features + actions) of human and robot data in a shared policy latent space, combined with Dynamic Time Warping (DTW) to construct pseudo-pairs, enabling cross-embodiment knowledge transfer from egocentric human data to robots, achieving up to 44% absolute improvement in success rate on real-world tasks.

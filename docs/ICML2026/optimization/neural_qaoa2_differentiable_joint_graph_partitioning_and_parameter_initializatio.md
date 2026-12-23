@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3955d72b68ab82a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural QAOA$^2$: Differentiable Joint Graph Partitioning and Parameter Initialization for Quantum Combinatorial Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13072](https://arxiv.org/abs/2605.13072)  
 **Code**: https://github.com/0SliverBullet/Neural-QAOA-Squared (Available)  
 **Area**: Quantum Optimization / Differentiable Programming / Graph Partitioning  
-**Keywords**: QAOA, divide-and-conquer, differentiable graph partitioning, parameter warm-start, zero-shot generalization
+**Keywords**: QAOA, divide-and-conquer, differentiable graph partitioning, parameter warm-start, zero-shot generalization  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/](https://en.papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/)  
 
 ## TL;DR
 A generative-evaluative neural network (GEN) is proposed to jointly differentiate "graph partitioning + quantum circuit parameter initialization" for QAOA². The evaluator learns a high-fidelity quantum performance surrogate, while the generator outputs discrete partitions and initial parameters guided by its gradients. Straight-Through Estimator (STE) and an Orthogonal Complement Head (OCH) enable end-to-end training. The method surpasses heuristic baselines across 183 QUBO/Ising/MaxCut instances (21-1000 variables), ranking first in 101 instances.

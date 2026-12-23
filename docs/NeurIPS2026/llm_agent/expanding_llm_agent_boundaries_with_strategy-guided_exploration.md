@@ -15,13 +15,17 @@ date: 2026-11-30
 content_hash: 585c5df3e5907c08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expanding LLM Agent Boundaries with Strategy-Guided Exploration
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.02045](https://arxiv.org/abs/2603.02045)  
 **Paper**: [https://arxiv.org/abs/2603.02045](https://arxiv.org/abs/2603.02045)  
 **Area**: LLM Agent  
-**Keywords**: Agentic Reinforcement Learning, Strategy-Guided Exploration, Mixed-Temperature Sampling, Strategy Reflection, Exploration-Exploitation
+**Keywords**: Agentic Reinforcement Learning, Strategy-Guided Exploration, Mixed-Temperature Sampling, Strategy Reflection, Exploration-Exploitation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/](https://en.papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/)  
 
 ## TL;DR
 Addressing exploration bottlenecks where sparse rewards and low-level action sampling trap agents within base model capability bounds, SGE shifts exploration to high-level natural language strategy space, leveraging mixed-temperature sampling and bidirectional strategy reflection to substantially boost learning efficiency and out-of-distribution generalization.

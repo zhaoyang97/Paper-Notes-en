@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 4c13f45c60a94fdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/audio_speech/speaking_while_listening_a_survey_and_empirical_audit_of_full_duplex_spoken_dial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/audio_speech/speaking_while_listening_a_survey_and_empirical_audit_of_full_duplex_spoken_dial/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speaking While Listening: A Survey and Empirical Audit of Full-Duplex Spoken Dialogue Systems
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1126/)  
 **Code**: [https://github.com/MM-Speech/DuplexSurvey](https://github.com/MM-Speech/DuplexSurvey)  
 **Area**: Audio & Speech  
-**Keywords**: Full-Duplex Spoken Dialogue Systems, Architectural Hierarchy, Interaction Ontology, Decision State Machine, Realization Gap
+**Keywords**: Full-Duplex Spoken Dialogue Systems, Architectural Hierarchy, Interaction Ontology, Decision State Machine, Realization Gap  
+**Web**: [https://en.papernotes.org/EMNLP2026/audio_speech/speaking_while_listening_a_survey_and_empirical_audit_of_full_duplex_spoken_dial/](https://en.papernotes.org/EMNLP2026/audio_speech/speaking_while_listening_a_survey_and_empirical_audit_of_full_duplex_spoken_dial/)  
 
 ## TL;DR
 This survey and empirical audit introduces three complementary frameworks—an L0–L3 Architectural Hierarchy, a $T \times I \times R$ Interaction Ontology, and a 5-state Decision State Machine—to dismantle the ambiguity surrounding "full-duplex" spoken dialogue systems, proving through independent Full-Duplex-Bench v1.5 evaluations that observed performance is fundamentally constrained by training data cell coverage rather than architectural reach alone.

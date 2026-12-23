@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7d5a7691137f4590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contact-Aware Neural Dynamics
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7d5a7691137f4590
 **Code**: [Project Page](https://changwei-jing.github.io/neural-physics/)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: sim-to-real, contact dynamics, tactile sensing, neural dynamics model, diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/](https://en.papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/)  
 
 ## TL;DR
 Addressing the sim-to-real gap in contact-rich manipulation with dexterous hands, this paper utilizes off-the-shelf simulators as priors and develops a neural forward dynamics model that implicitly aligns simulation and reality through a "predict contact events first, then predict contact-conditional diffusion poses" approach. By anchoring physical reality with binary contact signals from robot tactile sensors, the model achieves state-of-the-art MSE and ADD-S in long-horizon predictions for single/multi-object tasks and enables screening/fine-tuning of policies trained purely in simulation for higher real-world success rates.

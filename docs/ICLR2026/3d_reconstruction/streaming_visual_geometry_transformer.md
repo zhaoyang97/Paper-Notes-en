@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e07ffa61f0860f39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Visual Geometry Transformer
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: e07ffa61f0860f39
 **Paper**: [Project Page](https://wzzheng.net/StreamVGGT/)  
 **Code**: https://github.com/ (Project page links to StreamVGGT)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Streaming 3D Reconstruction, Causal Transformer, KV Cache Memory, Knowledge Distillation, Online Perception
+**Keywords**: Streaming 3D Reconstruction, Causal Transformer, KV Cache Memory, Knowledge Distillation, Online Perception  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/](https://en.papernotes.org/ICLR2026/3d_reconstruction/streaming_visual_geometry_transformer/)  
 
 ## TL;DR
 This paper proposes StreamVGGT, which transforms the offline global-attention-based VGGT into a causal Transformer utilizing "temporal causal attention + cached memory tokens." This enables 3D geometric reconstruction to be updated incrementally frame-by-frame (reducing latency from $O(N^2)$ to $O(N)$). By distilling from the original VGGT as a teacher for low-cost training, StreamVGGT approaches the performance of the offline VGGT and outperforms existing streaming methods across multiple 3D reconstruction, depth, and pose benchmarks.

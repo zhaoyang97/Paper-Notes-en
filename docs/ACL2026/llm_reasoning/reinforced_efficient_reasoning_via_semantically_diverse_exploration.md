@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ef8fe2fd10656fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/reinforced_efficient_reasoning_via_semantically_diverse_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/reinforced_efficient_reasoning_via_semantically_diverse_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforced Efficient Reasoning via Semantically Diverse Exploration
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.05053](https://arxiv.org/abs/2601.05053)  
 **Code**: [https://github.com/ZiqiZhao1/ROSE-rl](https://github.com/ZiqiZhao1/ROSE-rl)  
 **Area**: Model Compression / Efficient Inference  
-**Keywords**: MCTS, Semantic Entropy, GRPO, Efficient Inference, Branching Strategy
+**Keywords**: MCTS, Semantic Entropy, GRPO, Efficient Inference, Branching Strategy  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/reinforced_efficient_reasoning_via_semantically_diverse_exploration/](https://en.papernotes.org/ACL2026/llm_reasoning/reinforced_efficient_reasoning_via_semantically_diverse_exploration/)  
 
 ## TL;DR
 

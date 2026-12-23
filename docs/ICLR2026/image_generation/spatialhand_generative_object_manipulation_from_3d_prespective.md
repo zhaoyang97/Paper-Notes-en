@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cdff9bc1d74673a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialHand: Generative Object Manipulation from 3D Perspective
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: cdff9bc1d74673a2
 **Project Page**: [https://spatialhand.github.io/](https://spatialhand.github.io/)  
 **Code**: See project page  
 **Area**: Image Generation  
-**Keywords**: Object Insertion, 6DoF Pose, Depth Conditioning, Orientation Control, Occlusion Relationships
+**Keywords**: Object Insertion, 6DoF Pose, Depth Conditioning, Orientation Control, Occlusion Relationships  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/](https://en.papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/)  
 
 ## TL;DR
 SpatialHand elevates generative object insertion from the 2D image plane to a "3D perspective." By decoupling 6DoF poses into three conditional streams—2D position (mask), depth (depth map), and 3D orientation (latent embedding)—and feeding them into a FLUX diffusion Transformer, paired with an automated synthetic data pipeline and progressive multi-stage training, it achieves precise 3D localization, arbitrary rotation, and correct occlusion control for inserted objects.

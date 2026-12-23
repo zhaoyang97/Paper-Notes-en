@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f489767cd0086022
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proper Velocity Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UDIYU1X3vC](https://openreview.net/forum?id=UDIYU1X3vC)  
 **Code**: https://github.com/NickyoyoSu/PVNN  
 **Area**: Geometric Deep Learning / Hyperbolic Neural Networks  
-**Keywords**: Hyperbolic Geometry, Proper Velocity, Riemannian Operators, GyroBN, Representation Learning
+**Keywords**: Hyperbolic Geometry, Proper Velocity, Riemannian Operators, GyroBN, Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/](https://en.papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/)  
 
 ## TL;DR
 This paper introduces the "Proper Velocity (PV)" space, originating from special relativity, into machine learning. It completes the full Riemannian toolbox for PV (closed-form solutions for exponential/logarithmic maps, parallel transport, and geodesic distance) and constructs core layers including MLR, fully connected, convolutional, activation, and batch normalization. The resulting Proper Velocity Neural Network (PVNN) is numerically stable and outperforms Poincaré and Hyperboloid (Lorentz) models on strongly hyperbolic data.

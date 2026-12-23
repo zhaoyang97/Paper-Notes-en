@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01b4e0f90d8f73c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/visual_grounding_for_object_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/visual_grounding_for_object_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Grounding for Object Questions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Everaert_Visual_Grounding_for_Object_Questions_CVPR_2026_paper.html)  
 **Code**: Project Page https://martin-ev.github.io/vgoq (EPFL × Amazon)  
 **Area**: Multimodal VLM / Visual Grounding  
-**Keywords**: Visual Grounding, Object Questions, Evidence Segmentation, Synthetic Data Generation, Lightweight Models
+**Keywords**: Visual Grounding, Object Questions, Evidence Segmentation, Synthetic Data Generation, Lightweight Models  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/visual_grounding_for_object_questions/](https://en.papernotes.org/CVPR2026/multimodal_vlm/visual_grounding_for_object_questions/)  
 
 ## TL;DR
 This paper proposes a new task, **Visual Grounding for Object Questions (VGOQ)**, which shifts the focus from "where the direct answer is" to "locating visual evidence/context that supports answering open-ended abstract questions." The authors developed two automated data pipelines to create the VizWiz-VGOQ and ABO-VGOQ benchmarks and trained a lightweight CLIPSeg-style model with only 1.77M parameters. This model outperforms large-scale models like GLaMM, UnifiedIO, and OFA on the VGOQ task and remains competitive with the contemporaneous Qwen3-VL.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfc0ba4aedc07048
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenTrace: Multi-Concept Attribution through Watermarked Token Recovery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TokenTrace_Multi-Concept_Attribution_through_Watermarked_Token_Recovery_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Proactive Watermarking, Multi-concept Attribution, Diffusion Models, Semantic Domain Watermarking, Intellectual Property Protection
+**Keywords**: Proactive Watermarking, Multi-concept Attribution, Diffusion Models, Semantic Domain Watermarking, Intellectual Property Protection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/](https://en.papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/)  
 
 ## TL;DR
 TokenTrace injects secret signatures of concepts **simultaneously into text prompt embeddings and initial latent noise** (dual conditioning). It employs a **query-based retrieval module**—given a generated image and a text query specifying "which concept to check"—to independently decode the corresponding secret. This allows for individual attribution of multiple concepts (objects and styles) within a single image, significantly outperforming ProMark and CustomMark in both single-concept and multi-concept attribution tasks.

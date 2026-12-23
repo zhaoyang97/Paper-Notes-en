@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b1f2a6ea55a4d43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/splinegs_robust_motion-adaptive_spline_for_real-time_dynamic_3d_gaussians_from_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/splinegs_robust_motion-adaptive_spline_for_real-time_dynamic_3d_gaussians_from_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplineGS: Robust Motion-Adaptive Spline for Real-Time Dynamic 3D Gaussians from Monocular Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09982](https://arxiv.org/abs/2412.09982)  
 **Code**: [https://kaist-viclab.github.io/splinegs-site/](https://kaist-viclab.github.io/splinegs-site/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic Scene Reconstruction, 3D Gaussian Splatting, Spline Curves, Monocular Video, COLMAP-free
+**Keywords**: Dynamic Scene Reconstruction, 3D Gaussian Splatting, Spline Curves, Monocular Video, COLMAP-free  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/splinegs_robust_motion-adaptive_spline_for_real-time_dynamic_3d_gaussians_from_m/](https://en.papernotes.org/CVPR2025/3d_reconstruction/splinegs_robust_motion-adaptive_spline_for_real-time_dynamic_3d_gaussians_from_m/)  
 
 ## TL;DR
 

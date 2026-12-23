@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 474d4db1aa82e105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/) for clean math rendering, diagrams, and cross-venue search.
+
 # STRICTA: Structured Reasoning in Critical Text Assessment for Peer Review and Beyond
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.05367](https://arxiv.org/abs/2409.05367)  
 **Code**: [https://github.com/UKPLab/acl2025-stricta](https://github.com/UKPLab/acl2025-stricta)  
 **Area**: LLM Reasoning  
-**Keywords**: Structured Reasoning, Peer Review, Causal Models, Text Assessment, Human-AI Collaboration
+**Keywords**: Structured Reasoning, Peer Review, Causal Models, Text Assessment, Human-AI Collaboration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/](https://en.papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/)  
 
 ## TL;DR
 This paper proposes the STRICTA framework, which models expert text assessment (e.g., peer review) as a step-by-step reasoning graph based on Structural Causal Models (SCMs). By collecting over 4,000 reasoning steps from more than 40 biomedical experts across 22 papers, the study reveals that differences in prior knowledge are the primary cause of review disagreement, and that writing style has an outsized impact on final decisions. Additionally, it highlights that LLMs can effectively assist in structured assessment when under human supervision.

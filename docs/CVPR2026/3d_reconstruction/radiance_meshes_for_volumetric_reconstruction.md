@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c15c42a3f285485f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radiance Meshes for Volumetric Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_Radiance_Meshes_for_Volumetric_Reconstruction_CVPR_2026_paper.html)  
 **Code**: TBD (Paper provides desktop/Web rasterizer and ray-tracing reference implementations)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Radiance Fields, Delaunay Tetrahedralization, Volumetric Rendering, Hardware Rasterization, Real-time View Synthesis
+**Keywords**: Radiance Fields, Delaunay Tetrahedralization, Volumetric Rendering, Hardware Rasterization, Real-time View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/)  
 
 ## TL;DR
 Radiance Mesh represents radiance fields by partitioning the scene into tetrahedral units with "constant density + linear color" using Delaunay tetrahedralization. In conjunction with exact volumetric rendering sorted by circumsphere power and a novel mesh shader rasterizer, it achieves real-time view synthesis that is faster than 3DGS and popping-free, while maintaining comparable quality and being naturally compatible with graphics ecosystems for simulation, editing, and surface mesh extraction.

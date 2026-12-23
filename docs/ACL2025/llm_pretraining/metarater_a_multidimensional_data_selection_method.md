@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f5991222c6529d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/metarater_a_multidimensional_data_selection_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/metarater_a_multidimensional_data_selection_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-rater: A Multi-dimensional Data Selection Method for Pre-training Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.14194](https://arxiv.org/abs/2504.14194)  
 **Code**: [https://github.com/opendatalab/Meta-rater](https://github.com/opendatalab/Meta-rater)  
 **Area**: LLM Pre-training Data / Data Quality  
-**Keywords**: Data Selection, Pre-training, Multi-dimensional Quality, Proxy Model, Data Curation
+**Keywords**: Data Selection, Pre-training, Multi-dimensional Quality, Proxy Model, Data Curation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/metarater_a_multidimensional_data_selection_method/](https://en.papernotes.org/ACL2025/llm_pretraining/metarater_a_multidimensional_data_selection_method/)  
 
 ## TL;DR
 

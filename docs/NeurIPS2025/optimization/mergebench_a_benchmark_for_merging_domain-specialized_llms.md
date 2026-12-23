@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10604d9fb81a1812
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/mergebench_a_benchmark_for_merging_domain-specialized_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/mergebench_a_benchmark_for_merging_domain-specialized_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MergeBench: A Benchmark for Merging Domain-Specialized LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.10833](https://arxiv.org/abs/2505.10833)  
 **Code**: [yifei-he/mergebench](https://yifei-he.github.io/mergebench/)  
 **Area**: Multilingual Translation
-**Keywords**: model merging, benchmark, task vectors, LLM, multi-task learning
+**Keywords**: model merging, benchmark, task vectors, LLM, multi-task learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/mergebench_a_benchmark_for_merging_domain-specialized_llms/](https://en.papernotes.org/NeurIPS2025/optimization/mergebench_a_benchmark_for_merging_domain-specialized_llms/)  
 
 ## TL;DR
 

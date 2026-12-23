@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 74ca6a60186a933e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/detecting_fluent_optimization-based_adversarial_prompts_via_sequential_entropy_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/detecting_fluent_optimization-based_adversarial_prompts_via_sequential_entropy_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Fluent Optimization-Based Adversarial Prompts via Sequential Entropy Changes
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 74ca6a60186a933e
 **Code**: https://github.com/cpdonline/cpdonline (Available)  
 **Area**: LLM Security / Jailbreak Detection / Online Changepoint Detection  
 **Keywords**: Adversarial suffix, Page-CUSUM, token entropy, system prompt baseline, jailbreak localization  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/detecting_fluent_optimization-based_adversarial_prompts_via_sequential_entropy_c/](https://en.papernotes.org/ICML2026/model_compression/detecting_fluent_optimization-based_adversarial_prompts_via_sequential_entropy_c/)  
 
 ## TL;DR
 The authors model "fluent optimization-based jailbreak suffix detection" as online changepoint detection on token-level entropy streams. By using the entropy distribution of fixed system prompts to calculate a MAD robust baseline for normalizing user token entropy, they run a Page-CUSUM cumulative statistic $W_t^+$ that triggers an alert upon exceeding a threshold. Across 6 open-source aligned LLMs, this method achieves higher F1 scores than window-based perplexity for five attack types (GCG, AutoDAN, AdvPrompter, BEAST, AutoDAN-HGA), accurately localizes 79.6% of alerts within suffixes, and serves as a lightweight gate for LLaMA Guard, saving 17-42% of guard calls.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c00a837219c9015
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task Aware Modulation Using Representation Learning for Upscaling of Terrestrial Carbon Fluxes
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.09974](https://arxiv.org/abs/2603.09974)  
 **Code**: To be confirmed  
 **Area**: Physics & Scientific Computing  
-**Keywords**: carbon flux upscaling, meta-learning, FiLM modulation, knowledge-guided loss, zero-shot transfer
+**Keywords**: carbon flux upscaling, meta-learning, FiLM modulation, knowledge-guided loss, zero-shot transfer  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/](https://en.papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/)  
 
 ## TL;DR
 This paper proposes TAM-RL, a framework that formulates terrestrial carbon flux upscaling as a zero-shot regression transfer learning problem. By combining a BiLSTM task encoder with FiLM modulation and a knowledge-guided loss derived from the carbon balance equation, the method achieves a 9.6% reduction in GPP RMSE and a 43.8% improvement in NEE R² over FLUXCOM-X-BASE across 150+ flux tower sites.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b47090774e5fae1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Chain of Thought Enables Parallel Exploration and Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.23648](https://arxiv.org/abs/2505.23648)  
 **Code**: [https://github.com/alperengozeten/CoT2](https://github.com/alperengozeten/CoT2)  
 **Area**: LLM Reasoning / Model Compression  
-**Keywords**: Continuous Chain of Thought, Parallel Reasoning, Multi-trajectory Tracking, GRPO, Information Theory
+**Keywords**: Continuous Chain of Thought, Parallel Reasoning, Multi-trajectory Tracking, GRPO, Information Theory  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/)  
 
 ## TL;DR
 CoT2 proposes using continuous-valued tokens (convex combinations of vocabulary embeddings) instead of discrete tokens for chain-of-thought reasoning. This enables the model to track multiple reasoning paths in parallel within a single inference pass, which is theoretically equivalent to $K$-wise self-consistency or best-of-N sampling. Performance is further enhanced through GRPO reinforcement learning.

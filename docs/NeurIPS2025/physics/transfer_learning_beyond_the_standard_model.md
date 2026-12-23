@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5a3b2176d1055bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transfer Learning Beyond the Standard Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19168](https://arxiv.org/abs/2510.19168)  
 **Code**: None (uses the Quijote simulation dataset, publicly available)  
 **Area**: Physics
-**Keywords**: Transfer Learning, Cosmological Inference, ΛCDM, Negative Transfer, Foundation Models
+**Keywords**: Transfer Learning, Cosmological Inference, ΛCDM, Negative Transfer, Foundation Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/](https://en.papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/)  
 
 ## TL;DR
 This work investigates whether neural networks pre-trained on the standard cosmological model (ΛCDM) can transfer to beyond-standard-model scenarios (massive neutrinos, modified gravity, primordial non-Gaussianity). The study finds that a dummy node architecture can reduce simulation requirements by an order of magnitude, but negative transfer emerges when parameters exhibit strong physical degeneracies (e.g., $\sigma_8$–$M_\nu$).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38f7494ecbc0b927
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/) for clean math rendering, diagrams, and cross-venue search.
+
 # pyrregular: A Unified Framework for Irregular Time Series, with Classification Benchmarks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qetBM8nLkf](https://openreview.net/forum?id=qetBM8nLkf)  
 **Code**: https://github.com/fspinna/pyrregular  
 **Area**: Time Series / Irregular Time Series / Classification Benchmarks  
-**Keywords**: Irregular time series, Sparse tensors, xarray, Classification benchmarks, Data interoperability
+**Keywords**: Irregular time series, Sparse tensors, xarray, Classification benchmarks, Data interoperability  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/](https://en.papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/)  
 
 ## TL;DR
 This paper proposes pyrregular, a unified container based on xarray and sparse COO tensors that systematically organizes three types of irregularity in time series (uneven sampling, partial observation, and raggedness). It provides the first standardized data repository for irregular time series classification (34 datasets) and a cross-community benchmark (12 classifiers), concluding that the simple, generic ROCKET model surprisingly performs the best overall on such data.

@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 364c0f661348181f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Synthetic Context Extension via Retrieval Heads
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.22316](https://arxiv.org/abs/2410.22316)  
 **Area**: Information Retrieval  
-**Keywords**: Long Context Extension, Synthetic Data, Retrieval Heads, Attention Mechanism, Mechanistic Interpretability, Activation Patching
+**Keywords**: Long Context Extension, Synthetic Data, Retrieval Heads, Attention Mechanism, Mechanistic Interpretability, Activation Patching  
+**Web**: [https://en.papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/](https://en.papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/)  
 
 ## TL;DR
 This paper reveals the underlying mechanism of why synthetic context extension works through systematic experiments: the "retrieval heads" trained on synthetic data highly overlap with those trained on real data. The recall rate of retrieval heads can predict downstream long-context task performance. Mechanistic necessity of retrieval heads is demonstrated using attention knockout and activation patching.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce346fc408647470
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tackling Resource-Constrained and Data-Heterogeneity in Federated Learning with Double-Weight Sparse Pack
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.01840](https://arxiv.org/abs/2601.01840)  
 **Code**: [https://github.com/NigeloYang/FedCSPACK](https://github.com/NigeloYang/FedCSPACK)  
 **Area**: Optimization
-**Keywords**: Federated Learning, Data Heterogeneity, Resource Constraints, Sparse Communication, Personalized Federated Learning
+**Keywords**: Federated Learning, Data Heterogeneity, Resource Constraints, Sparse Communication, Personalized Federated Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/](https://en.papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/)  
 
 ## TL;DR
 

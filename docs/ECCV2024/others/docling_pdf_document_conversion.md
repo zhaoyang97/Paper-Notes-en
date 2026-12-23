@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0e3506111b2af7aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/docling_pdf_document_conversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/docling_pdf_document_conversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Docling Technical Report
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.09869](https://arxiv.org/abs/2408.09869)  
 **Code**: [GitHub](https://github.com/DS4SD/docling)  
 **Area**: Document AI / PDF Conversion  
-**Keywords**: PDF Parsing, Document Layout Analysis, Table Structure Recognition, Open Source Tools, DocLayNet
+**Keywords**: PDF Parsing, Document Layout Analysis, Table Structure Recognition, Open Source Tools, DocLayNet  
+**Web**: [https://en.papernotes.org/ECCV2024/others/docling_pdf_document_conversion/](https://en.papernotes.org/ECCV2024/others/docling_pdf_document_conversion/)  
 
 ## TL;DR
 

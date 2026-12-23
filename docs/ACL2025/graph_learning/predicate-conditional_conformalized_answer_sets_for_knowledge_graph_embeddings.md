@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37a3e02ea85fc91f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicate-Conditional Conformalized Answer Sets for Knowledge Graph Embeddings
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2505.16877](https://arxiv.org/abs/2505.16877)  
 **Code**: Yes  
 **Area**: Graph Learning/Knowledge Graph  
-**Keywords**: knowledge graph embedding, conformal prediction, conditional coverage, uncertainty quantification, link prediction
+**Keywords**: knowledge graph embedding, conformal prediction, conditional coverage, uncertainty quantification, link prediction  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/](https://en.papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/)  
 
 ## TL;DR
 This paper proposes CondKGCP, a predicate-conditional conformal prediction method for uncertainty quantification in knowledge graph embeddings. By merging similar predicates to expand the calibration set and employing dual calibration (score + rank) to reduce prediction set size, it outputs tighter answer sets while guaranteeing predicate-level conditional coverage, outperforming five baselines on multiple KGE benchmarks.

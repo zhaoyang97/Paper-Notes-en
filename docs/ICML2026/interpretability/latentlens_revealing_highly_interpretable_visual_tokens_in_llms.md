@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: afab11cb872a75eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # LatentLens: Revealing Highly Interpretable Visual Tokens in LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.00462](https://arxiv.org/abs/2602.00462)  
 **Code**: Available (The paper provides a Demo and a pip package)  
 **Area**: Interpretability / Multimodal VLM  
-**Keywords**: Visual tokens, Interpretability, VLM, Contextualized representations, Nearest neighbor retrieval
+**Keywords**: Visual tokens, Interpretability, VLM, Contextualized representations, Nearest neighbor retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/](https://en.papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/)  
 
 ## TL;DR
 This paper proposes LatentLens—a training-free interpretability method that uses **contextualized text token representations** from a large corpus as a reference to perform nearest-neighbor retrieval for visual tokens at each layer of a VLM, returning sentence-level descriptions. The study proves that previously common methods like LogitLens/EmbeddingLens significantly underestimate the interpretability of visual tokens (average 68% vs. 24%/32% interpretable) and reveals a "mid-layer leap" phenomenon.

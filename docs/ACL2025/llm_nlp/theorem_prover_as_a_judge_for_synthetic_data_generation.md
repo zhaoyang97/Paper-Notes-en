@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdabcdf3f8745bd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/theorem_prover_as_a_judge_for_synthetic_data_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/theorem_prover_as_a_judge_for_synthetic_data_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theorem Prover as a Judge for Synthetic Data Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13137](https://arxiv.org/abs/2502.13137)  
 **Code**: [GitHub](https://github.com/joshuaongg21/RLTPF)  
 **Area**: Others  
-**Keywords**: Theorem prover, synthetic data, auto-formalization, reinforcement learning, mathematical reasoning
+**Keywords**: Theorem prover, synthetic data, auto-formalization, reinforcement learning, mathematical reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/theorem_prover_as_a_judge_for_synthetic_data_generation/](https://en.papernotes.org/ACL2025/llm_nlp/theorem_prover_as_a_judge_for_synthetic_data_generation/)  
 
 ## TL;DR
 

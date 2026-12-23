@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7c235d0e293e4e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/scaling_vision_transformers_for_functional_mri_with_flat_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/scaling_vision_transformers_for_functional_mri_with_flat_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Vision Transformers for Functional MRI with Flat Maps
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.13768](https://arxiv.org/abs/2510.13768)  
 **Code**: https://github.com/MedARC-AI/CortexMAE & https://github.com/MedARC-AI/Brainmarks (Available)  
 **Area**: Medical Imaging / Self-Supervised Learning / Neuroimaging Foundation Models  
-**Keywords**: fMRI Foundation Model, Cortical Flat Map, MAE, Brainmarks Evaluation, Scaling Law
+**Keywords**: fMRI Foundation Model, Cortical Flat Map, MAE, Brainmarks Evaluation, Scaling Law  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/scaling_vision_transformers_for_functional_mri_with_flat_maps/](https://en.papernotes.org/ICML2026/medical_imaging/scaling_vision_transformers_for_functional_mri_with_flat_maps/)  
 
 ## TL;DR
 By projecting 3D fMRI volumes into 2D videos via "cortical flat maps" and feeding them into a standard spacetime MAE-ViT, the authors develop CortexMAE trained on 2.1K hours of HCP data. It significantly outperforms SOTA in cognitive state decoding, validating that the flat map is the "goldilocks zone" between voxel-wise (volume) and region-averaged (parcellation) representations. Simultaneously, the first open-source fMRI foundation model benchmark, Brainmarks, reveals the first systematic scaling laws for fMRI models and a "honest null result" showing that trait prediction still fails to beat simple functional connectivity baselines.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8393ac7a03391c0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/multiagentbench_evaluating_the_collaboration_and_competition_of_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/multiagentbench_evaluating_the_collaboration_and_competition_of_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiAgentBench: Evaluating the Collaboration and Competition of LLM Agents
 
 ## Basic Information
@@ -25,6 +28,7 @@ content_hash: 8393ac7a03391c0a
 **Institution**: University of Illinois Urbana-Champaign  
 **Area**: LLM Agent / Multi-Agent Systems  
 **Keywords**: multi-agent, benchmark, collaboration, competition, coordination protocol, emergent behavior  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/multiagentbench_evaluating_the_collaboration_and_competition_of_llm_agents/](https://en.papernotes.org/ACL2025/llm_agent/multiagentbench_evaluating_the_collaboration_and_competition_of_llm_agents/)  
 
 ## TL;DR
 

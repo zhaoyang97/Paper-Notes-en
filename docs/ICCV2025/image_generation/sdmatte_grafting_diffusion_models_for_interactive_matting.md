@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da5738c3f0451d57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/sdmatte_grafting_diffusion_models_for_interactive_matting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/sdmatte_grafting_diffusion_models_for_interactive_matting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDMatte: Grafting Diffusion Models for Interactive Matting
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00443](https://arxiv.org/abs/2508.00443)  
 **Code**: [https://github.com/vivoCameraResearch/SDMatte](https://github.com/vivoCameraResearch/SDMatte)  
 **Area**: Diffusion Models / Image Matting
-**Keywords**: Interactive Matting, Diffusion Model Priors, Visual Prompts, Alpha Matte, Attention Mechanism
+**Keywords**: Interactive Matting, Diffusion Model Priors, Visual Prompts, Alpha Matte, Attention Mechanism  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/sdmatte_grafting_diffusion_models_for_interactive_matting/](https://en.papernotes.org/ICCV2025/image_generation/sdmatte_grafting_diffusion_models_for_interactive_matting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bd031e0ca1f80a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selective Expert Guidance for Effective and Diverse Exploration in Reinforcement Learning of LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=axlFycAkoL](https://openreview.net/forum?id=axlFycAkoL)  
 **Code**: https://github.com/Jiangzs1028/MENTOR (Available)  
 **Area**: Reinforcement Learning / LLM Reasoning / RLVR  
-**Keywords**: RLVR, Exploration Diversity, Expert Guidance, Entropy Collapse, Mixed Policy
+**Keywords**: RLVR, Exploration Diversity, Expert Guidance, Entropy Collapse, Mixed Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/](https://en.papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/)  
 
 ## TL;DR
 Addressing the issues of ineffective exploration and entropy collapse in RLVR training for weak models, this paper proposes MENTOR. It injects expert distributions for mixed-policy sampling only at "critical decision points" (high-entropy tokens) and utilizes a Mixed-policy GRPO with asymmetric advantages. This allows the model to absorb the essence of expert reasoning rather than superficial imitation, consistently improving base model scores by 3–4 points and increasing pass@32 by an average of 9.2% across six mathematical benchmarks.

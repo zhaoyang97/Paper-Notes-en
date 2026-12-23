@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 448b4e79950e9992
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # M3-VOS: Multi-Phase, Multi-Transition, and Multi-Scenery Video Object Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.13803](https://arxiv.org/abs/2412.13803)  
 **Code**: [https://zixuan-chen.github.io/M-cube-VOS.github.io/](https://zixuan-chen.github.io/M-cube-VOS.github.io/)  
 **Area**: Video Segmentation / Video Object Segmentation  
-**Keywords**: Video Object Segmentation, Physical Phase Transition, Reverse Propagation, Multi-phase, Benchmark Dataset
+**Keywords**: Video Object Segmentation, Physical Phase Transition, Reverse Propagation, Multi-phase, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/)  
 
 ## TL;DR
 This paper introduces the physical concept of "phase" to the video object segmentation task, constructing the M3-VOS benchmark containing 479 videos, 205K masks, covering 6 physical phases and 23 transition types. It also proposes a plug-and-play method, ReVOS, to improve the performance of phase-transitioning object segmentation through reverse propagation refinement.

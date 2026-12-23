@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 271d051307be2d5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Matching with Injected Noise for Offline-to-Online Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.18117](https://arxiv.org/abs/2602.18117)  
 **Code**: [GitHub](https://github.com/CTID282/FINO)  
 **Area**: Flow Matching/Reinforcement Learning  
-**Keywords**: Flow Matching, Offline-to-Online RL, Noise Injection, Exploration-Exploitation Balance, Entropy-Guided Sampling
+**Keywords**: Flow Matching, Offline-to-Online RL, Noise Injection, Exploration-Exploitation Balance, Entropy-Guided Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/](https://en.papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/)  
 
 ## TL;DR
 The paper significantly improves the sample efficiency of offline-to-online RL under limited interaction budgets by injecting controllable noise during flow matching training to expand policy coverage and employing an entropy-guided sampling mechanism to dynamically balance exploration and exploitation during online fine-tuning.

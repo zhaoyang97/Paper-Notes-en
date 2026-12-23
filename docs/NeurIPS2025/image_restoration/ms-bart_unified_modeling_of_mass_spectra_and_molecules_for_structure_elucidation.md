@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5291f3e858628e3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/ms-bart_unified_modeling_of_mass_spectra_and_molecules_for_structure_elucidation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/ms-bart_unified_modeling_of_mass_spectra_and_molecules_for_structure_elucidation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MS-BART: Unified Modeling of Mass Spectra and Molecules for Structure Elucidation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20615](https://arxiv.org/abs/2510.20615)  
 **Code**: [Available](https://github.com/OpenDFM/MS-BART)  
 **Area**: Scientific AI / Molecular Structure Elucidation
-**Keywords**: Mass spectrometry, molecular fingerprints, pretrain-finetune-align, BART, structure elucidation
+**Keywords**: Mass spectrometry, molecular fingerprints, pretrain-finetune-align, BART, structure elucidation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/ms-bart_unified_modeling_of_mass_spectra_and_molecules_for_structure_elucidation/](https://en.papernotes.org/NeurIPS2025/image_restoration/ms-bart_unified_modeling_of_mass_spectra_and_molecules_for_structure_elucidation/)  
 
 ## TL;DR
 

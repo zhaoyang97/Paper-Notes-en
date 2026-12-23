@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e734c414d021bdbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/efficient_multi-modal_large_language_models_via_progressive_consistency_distilla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/efficient_multi-modal_large_language_models_via_progressive_consistency_distilla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Multi-modal Large Language Models via Progressive Consistency Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.00515](https://arxiv.org/abs/2510.00515)  
 **Code**: [Available](https://github.com/ZichenWen1/EPIC)  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal LLM, visual token compression, progressive distillation, consistency distillation, inference efficiency
+**Keywords**: Multimodal LLM, visual token compression, progressive distillation, consistency distillation, inference efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/efficient_multi-modal_large_language_models_via_progressive_consistency_distilla/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/efficient_multi-modal_large_language_models_via_progressive_consistency_distilla/)  
 
 ## TL;DR
 

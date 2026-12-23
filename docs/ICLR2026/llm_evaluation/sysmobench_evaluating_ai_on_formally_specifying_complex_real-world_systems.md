@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e8eb12918354061
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # SysMoBench: Evaluating AI on Formally Specifying Complex Real-World Systems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SAeaTz8YoM](https://openreview.net/forum?id=SAeaTz8YoM)  
 **Code**: https://github.com/specula-org/SysMoBench  
 **Area**: LLM Evaluation / Formal Modeling / Agent  
-**Keywords**: TLA+, Formal Specification, System Modeling, Automated Evaluation, Distributed Systems
+**Keywords**: TLA+, Formal Specification, System Modeling, Automated Evaluation, Distributed Systems  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/](https://en.papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/)  
 
 ## TL;DR
 Ours proposes SysMoBench—the first benchmark to evaluate the capability of AI in automatically generating formal models (TLA+) for real-world complex systems (concurrency/distributed). By scoring with four automatically verifiable metrics (syntax, runtime, code consistency, and invariants), it is discovered that LLMs can handle small systems like spinlocks but significantly struggle with large-scale protocol implementations like Etcd Raft.

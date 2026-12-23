@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 179d55c078666356
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/) for clean math rendering, diagrams, and cross-venue search.
+
 # VILTA: A VLM-in-the-Loop Adversary for Enhancing Driving Policy Robustness
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.12672](https://arxiv.org/abs/2601.12672)  
 **Code**: None  
 **Area**: Autonomous Driving / VLM Applications
-**Keywords**: VLM-in-the-Loop, Adversarial Trajectory Generation, Closed-Loop Training, Long-Tail Scenarios, Driving Policy Robustness
+**Keywords**: VLM-in-the-Loop, Adversarial Trajectory Generation, Closed-Loop Training, Long-Tail Scenarios, Driving Policy Robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/](https://en.papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/)  
 
 ## TL;DR
 VILTA embeds a VLM (Gemini-2.5-Flash) directly into the RL training loop for autonomous driving. Via a Vision-Language-Editing (VLE) paradigm, the VLM edits the future trajectories of surrounding vehicles to generate challenging hazardous scenarios. The resulting driving policy achieves a 13.3% improvement in route completion rate and a 28.5% reduction in collision rate on CARLA challenging scenarios.

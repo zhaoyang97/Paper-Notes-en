@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a73417075504b9ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaGlimpse: Active Visual Exploration with Arbitrary Glimpse Position and Scale
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.03482](https://arxiv.org/abs/2404.03482)  
 **Code**: [https://github.com/apardyl/AdaGlimpse](https://github.com/apardyl/AdaGlimpse)  
 **Area**: Active Visual Exploration / Efficient Visual Reasoning / Reinforcement Learning  
-**Keywords**: Active Visual Exploration, Soft Actor-Critic, variable-scale glimpse, Vision Transformer, reinforcement-learning
+**Keywords**: Active Visual Exploration, Soft Actor-Critic, variable-scale glimpse, Vision Transformer, reinforcement-learning  
+**Web**: [https://en.papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/](https://en.papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/)  
 
 ## TL;DR
 This paper proposes AdaGlimpse, which utilizes Soft Actor-Critic (SAC) reinforcement learning to select glimpses of arbitrary positions and scales from a continuous action space. Combined with a ViT encoder equipped with elastic positional encoding, it achieves multi-task active visual exploration (reconstruction, classification, and segmentation), outperforming state-of-the-art methods that use 18% of pixels, while requiring only 6% of pixels.

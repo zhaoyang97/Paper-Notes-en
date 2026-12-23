@@ -12,6 +12,9 @@ tags:
   - "GRPO"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=1BZdDrOyJH](https://openreview.net/forum?id=1BZdDrOyJH)  
 **Code**: [https://github.com/aiming-lab/SkillRL](https://github.com/aiming-lab/SkillRL)  
 **Area**: Reinforcement Learning  
-**Keywords**: LLM agent, reinforcement learning, skill distillation, recursive evolution, GRPO
+**Keywords**: LLM agent, reinforcement learning, skill distillation, recursive evolution, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/)  
 
 ## TL;DR
 SkillRL introduces a skill-augmented reinforcement learning framework that distills diverse interaction trajectories into a compact, hierarchical skill library and recursively co-evolves the skills with the agent policy during GRPO training, significantly outperforming prior memory-based and RL baselines on ALFWorld and WebShop.

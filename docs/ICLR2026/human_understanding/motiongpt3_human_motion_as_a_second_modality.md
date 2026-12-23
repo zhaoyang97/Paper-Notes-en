@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6ffde360aec266d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionGPT3: Human Motion as a Second Modality
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6ffde360aec266d1
 **Code**: https://github.com/OpenMotionLab/MotionGPT3  
 **Area**: Human Understanding / Motion-Language Unified Modeling  
 **Keywords**: Human motion generation, Motion-text understanding, Continuous VAE latent space, Bimodal Transformer, Latent space diffusion, Multimodal LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/](https://en.papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/)  
 
 ## TL;DR
 By treating human motion as a "second modality," this work replaces discrete VQ tokens with a continuous VAE latent space and utilizes a symmetric motion branch with shared attention instead of a single-stream backbone. Combined with a lightweight diffusion head attached to the autoregressive backbone, a unified model performs both text-to-motion generation and motion-to-text understanding, achieving $2-4\times$ faster training convergence.

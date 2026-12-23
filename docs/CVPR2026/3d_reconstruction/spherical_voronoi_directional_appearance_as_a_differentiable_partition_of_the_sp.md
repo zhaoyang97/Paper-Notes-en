@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d779e228b262f18f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spherical Voronoi: Directional Appearance as a Differentiable Partition of the Sphere
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Di_Sario_Spherical_Voronoi_Directional_Appearance_as_a_Differentiable_Partition_of_the_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, 3D Gaussian Splatting, Spherical Representation, Specular Reflection, Differentiable Voronoi
+**Keywords**: Novel View Synthesis, 3D Gaussian Splatting, Spherical Representation, Specular Reflection, Differentiable Voronoi  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/](https://en.papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/)  
 
 ## TL;DR
 Addressing the limitation of Spherical Harmonics (SH) in representing high-frequency specular reflections for "view-dependent appearance" in radiance fields, this paper proposes **Spherical Voronoi (SV)**. By using a set of learnable sites to softly partition the sphere into regions, SV serves as an explicit spherical function representation that is easier to optimize than SH or Spherical Gaussians (SG) while sharply modeling glint-level highlights. It is further extended as "learnable lighting probes" for spatially-varying reflections, achieving SOTA results on reflection benchmarks like Ref-NeRF and GlossySynthetic (Ref-NeRF PSNR 36.09).

@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 662be76a34464c2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ensemble Modeling for Time Series Forecasting: an Adaptive Robust Optimization Approach
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 662be76a34464c2a
 **Paper**: [https://arxiv.org/abs/2304.04308](https://arxiv.org/abs/2304.04308)  
 **Code**: [https://github.com/leobix/hurricast](https://github.com/leobix/hurricast)  
 **Area**: Optimization  
-**Keywords**: Time Series Forecasting, Adaptive Robust Optimization, Ensemble Learning, Model Drift, Conditional Value at Risk
+**Keywords**: Time Series Forecasting, Adaptive Robust Optimization, Ensemble Learning, Model Drift, Conditional Value at Risk  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/](https://en.papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/)  
 
 ## TL;DR
 This paper introduces an Adaptive Robust Optimization (ARO) framework for dynamic linear time series ensemble modeling, adjusting base model weights through an affine decision rule driven by past forecast errors and reformulating the adversarial min-max problem into an equivalent tractable regularized regression, significantly mitigating prediction error and tail risk.

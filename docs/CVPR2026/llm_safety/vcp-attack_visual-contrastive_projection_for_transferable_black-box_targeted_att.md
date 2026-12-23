@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7f0592803b1bb03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/) for clean math rendering, diagrams, and cross-venue search.
+
 # VCP-Attack: Visual-Contrastive Projection for Transferable Black-Box Targeted Attacks on Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Code**: To be confirmed  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_VCP-Attack_Visual-Contrastive_Projection_for_Transferable_Black-Box_Targeted_Attacks_on_Large_Vision_Language_Models_CVPR_2026_paper.html)  
 **Area**: Safety  
-**Keywords**: Black-box targeted attacks, transferable adversarial examples, PCA subspace projection, contrastive supervision, vision-language models
+**Keywords**: Black-box targeted attacks, transferable adversarial examples, PCA subspace projection, contrastive supervision, vision-language models  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/](https://en.papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/)  
 
 ## TL;DR
 VCP-Attack achieves SOTA in black-box targeted attacks on Large Vision-Language Models (LVLMs) by constraining adversarial perturbations within a low-dimensional semantic subspace derived via dynamic PCA and using multi-sample contrastive loss to pull adversarial features toward target semantics while pushing them away from source semantics—achieving average Attack Success Rates (ASR) of 94.2% on open-source models, 83.1% on closed-source models, and up to 95.6% on GPT-4o.

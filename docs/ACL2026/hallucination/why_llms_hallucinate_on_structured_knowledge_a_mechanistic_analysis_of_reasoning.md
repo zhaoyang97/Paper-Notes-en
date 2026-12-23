@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0e041c6ebe35e199
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/why_llms_hallucinate_on_structured_knowledge_a_mechanistic_analysis_of_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/why_llms_hallucinate_on_structured_knowledge_a_mechanistic_analysis_of_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why LLMs Hallucinate on Structured Knowledge: A Mechanistic Analysis of the Reasoning Process
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.26362](https://arxiv.org/abs/2605.26362)  
 **Code**: https://github.com/ShanghaoLi0913/struhall-mechanism  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Detection, Structured Knowledge, Attention Mechanism, Feed-Forward Networks, Knowledge Reasoning
+**Keywords**: Hallucination Detection, Structured Knowledge, Attention Mechanism, Feed-Forward Networks, Knowledge Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/why_llms_hallucinate_on_structured_knowledge_a_mechanistic_analysis_of_reasoning/](https://en.papernotes.org/ACL2026/hallucination/why_llms_hallucinate_on_structured_knowledge_a_mechanistic_analysis_of_reasoning/)  
 
 ## TL;DR
 

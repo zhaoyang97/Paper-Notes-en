@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8400cae96a39fbcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Composition of Agents: A Knapsack Approach for Agentic Component Selection
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 8400cae96a39fbcf
 **Authors**: Michelle Yuan, Khushbu Pahwa, Shuaichen Chang, Mustafa Kaba, Jiarong Jiang, Xiaofei Ma, Yi Zhang, Monica Sunkara (AWS Agentic AI)
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: agent composition, knapsack problem, component selection, online optimization, sandbox testing, multi-agent
+**Keywords**: agent composition, knapsack problem, component selection, online optimization, sandbox testing, multi-agent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/](https://en.papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/)  
 
 ## TL;DR
 This paper formalizes the agent component selection problem as an online knapsack problem and proposes the Composer Agent framework, which evaluates true component capabilities via sandbox testing (rather than static semantic retrieval) and dynamically selects optimal component combinations under budget constraints using the ZCL online algorithm. The approach achieves up to a 31.6% improvement in single-agent tool selection success rate, and boosts multi-agent sub-agent selection success rate from 37% to 87%.

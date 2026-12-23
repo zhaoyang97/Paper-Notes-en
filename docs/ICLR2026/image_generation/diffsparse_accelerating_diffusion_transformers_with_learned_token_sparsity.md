@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f90c1d3b0a3a3f6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffSparse: Accelerating Diffusion Transformers with Learned Token Sparsity
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=V3eUas3VCL](https://openreview.net/forum?id=V3eUas3VCL)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Generative Model Acceleration  
-**Keywords**: Diffusion Transformer, Token Cache, Layer-wise Sparsity, Dynamic Programming, Perceptual Distillation
+**Keywords**: Diffusion Transformer, Token Cache, Layer-wise Sparsity, Dynamic Programming, Perceptual Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/](https://en.papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/)  
 
 ## TL;DR
 DiffSparse reformulates token cache acceleration for Diffusion Transformers as a differentiable optimization problem of "allocating sparsity rates per layer and time step under a fixed compression rate." It uses a learnable sparsity cost predictor to output a cost matrix, solves for the global optimal allocation via dynamic programming, and employs a two-stage training process to eliminate "full-step computation" required by traditional methods. On PixArt-α, it saves 54% GFLOPs while surpassing the original model's FID.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8757731eaf8b645
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward a Unified Geometry Understanding: Riemannian Diffusion Framework for Graph Generation and Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04522](https://arxiv.org/abs/2510.04522)  
 **Code**: [GitHub](https://github.com/RingBDStack/GeoMancer)  
 **Area**: Diffusion Models / Graph Generation / Geometric Learning
-**Keywords**: Graph Diffusion Models, Riemannian Manifolds, Product Manifolds, Molecular Generation, Geometric Autoencoder
+**Keywords**: Graph Diffusion Models, Riemannian Manifolds, Product Manifolds, Molecular Generation, Geometric Autoencoder  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/](https://en.papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/)  
 
 ## TL;DR
 

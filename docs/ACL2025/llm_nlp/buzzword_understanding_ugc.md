@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7886a684fff6796d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/buzzword_understanding_ugc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/buzzword_understanding_ugc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Large Language Models Understand Internet Buzzwords Through User-Generated Content
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.15071](https://arxiv.org/abs/2505.15071)  
 **Code**: [https://github.com/SCUNLP/Buzzword](https://github.com/SCUNLP/Buzzword)  
 **Area**: LLM/NLP  
-**Keywords**: buzzword, definition generation, user-generated content, language acquisition, LLM
+**Keywords**: buzzword, definition generation, user-generated content, language acquisition, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/buzzword_understanding_ugc/](https://en.papernotes.org/ACL2025/llm_nlp/buzzword_understanding_ugc/)  
 
 ## TL;DR
 

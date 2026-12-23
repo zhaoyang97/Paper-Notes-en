@@ -6,13 +6,17 @@ date: 2026-10-30
 content_hash: f86f808f0e8ff57a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating from Discrete Distributions Using Diffusions: Insights from Random Constraint Satisfaction Problems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.20589](https://arxiv.org/abs/2603.20589)  
 **OpenReview**: [https://openreview.net/forum?id=iGHKaEN77P](https://openreview.net/forum?id=iGHKaEN77P)  
 **Area**: Learning Theory  
-**Keywords**: discrete generative models, diffusion models, random constraint satisfaction problems, belief propagation, phase transitions
+**Keywords**: discrete generative models, diffusion models, random constraint satisfaction problems, belief propagation, phase transitions  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/](https://en.papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/)  
 
 ## TL;DR
 Grounding discrete data generation in random CSP theory and statistical physics phase transitions, this paper proves and empirically demonstrates that continuous Gaussian diffusions systematically outperform masked discrete diffusions on discrete solution generation, shows that learned neural denoisers can match ideal belief propagation limits, and establishes that topological variable ordering pushes sampling capacity to optimal dynamical phase transitions.

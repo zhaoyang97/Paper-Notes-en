@@ -15,13 +15,17 @@ content_hash: f3301db307347fd1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.21366](https://arxiv.org/abs/2607.21366)  
 **OpenReview**: [https://openreview.net/forum?id=eaiwREISSU](https://openreview.net/forum?id=eaiwREISSU)  
 **Area**: Model Compression  
-**Keywords**: Hilbert space, structured pruning, neuron merging, data-free compression, transfer learning
+**Keywords**: Hilbert space, structured pruning, neuron merging, data-free compression, transfer learning  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/](https://en.papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/)  
 
 ## TL;DR
 This paper introduces HOPE, a data-free and hyperparameter-free progressive encoding framework that models each neuron as a rank-1 Hilbert-Schmidt operator in a continuous function space, unifying structured pruning, neuron merging, and residual block eviction under a single distortion-rate criterion, with proof-of-concept validation on ImageNet ResNet-50 compression and CIFAR-100-to-SVHN transfer learning (DEFT).

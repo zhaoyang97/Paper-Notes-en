@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93e5fb94585ac151
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/do_not_merge_my_model_safeguarding_open-source_llms_against_unauthorized_model_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/do_not_merge_my_model_safeguarding_open-source_llms_against_unauthorized_model_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Not Merge My Model! Safeguarding Open-Source LLMs Against Unauthorized Model Merging
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10712](https://arxiv.org/abs/2511.10712)  
 **Code**: None  
 **Area**: LLM/NLP
-**Keywords**: model merging theft, MergeBarrier, orthogonal projection, weight reparameterization, linear mode connectivity
+**Keywords**: model merging theft, MergeBarrier, orthogonal projection, weight reparameterization, linear mode connectivity  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/do_not_merge_my_model_safeguarding_open-source_llms_against_unauthorized_model_m/](https://en.papernotes.org/AAAI2026/model_compression/do_not_merge_my_model_safeguarding_open-source_llms_against_unauthorized_model_m/)  
 
 ## TL;DR
 

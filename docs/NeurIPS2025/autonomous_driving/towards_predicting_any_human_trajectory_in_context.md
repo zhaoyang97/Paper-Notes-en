@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c916ba7fed5de58f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Predicting Any Human Trajectory in Context
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00871](https://arxiv.org/abs/2506.00871)  
 **Code**: Available (Project Page)  
 **Area**: Autonomous Driving
-**Keywords**: pedestrian trajectory prediction, in-context learning, cross-domain adaptation, synthetic data, example selection
+**Keywords**: pedestrian trajectory prediction, in-context learning, cross-domain adaptation, synthetic data, example selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/)  
 
 ## TL;DR
 

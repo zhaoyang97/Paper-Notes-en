@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: da158bd3f840470b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Learning of Diverse Code Edits (NextCoder)
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.03656](https://arxiv.org/abs/2503.03656)  
 **Code**: [aka.ms/nextcoder](https://aka.ms/nextcoder)  
 **Area**: NLP Generation / Code Editing  
-**Keywords**: Code Editing, Synthetic Data, Robust Fine-tuning, Selective Knowledge Transfer, Catastrophic Forgetting, SeleKT
+**Keywords**: Code Editing, Synthetic Data, Robust Fine-tuning, Selective Knowledge Transfer, Catastrophic Forgetting, SeleKT  
+**Web**: [https://en.papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/](https://en.papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/)  
 
 ## TL;DR
 

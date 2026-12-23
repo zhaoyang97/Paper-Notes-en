@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1ace72d0bf18701b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpaCE-Eval: A Benchmark for Real-World Multi-Modal Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1ace72d0bf18701b
 **Code**: https://github.com/xuyou-yang/SpaCE-Eval  
 **Area**: Multimodal Reasoning / VLM Evaluation  
 **Keywords**: Real-world reasoning, spatial reasoning, large multimodal models, VQA benchmark, environmental interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/)  
 
 ## TL;DR
 SpaCE-Eval constructs a real-world physical spatial multimodal reasoning VQA benchmark consisting of newly hand-drawn human diagrams. It systematically examines MLLMs using three task categories: spatial reasoning, commonsense knowledge, and environmental interaction. The results demonstrate that current state-of-the-art models remain far below human performance in both overall accuracy and spatial reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb9ccb813591bdfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_understanding/generative_frame_sampler_for_long_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_understanding/generative_frame_sampler_for_long_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Frame Sampler for Long Video Understanding
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.09146](https://arxiv.org/abs/2503.09146)  
 **Code**: [https://generative-sampler.github.io](https://generative-sampler.github.io)  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Long Video Understanding, Frame Sampling, VideoLLM, Question-Aware Sampling, Plug-and-Play
+**Keywords**: Long Video Understanding, Frame Sampling, VideoLLM, Question-Aware Sampling, Plug-and-Play  
+**Web**: [https://en.papernotes.org/ACL2025/video_understanding/generative_frame_sampler_for_long_video_understanding/](https://en.papernotes.org/ACL2025/video_understanding/generative_frame_sampler_for_long_video_understanding/)  
 
 ## TL;DR
 GenS is proposed, a generative frame sampling module based on VideoLLM. It outputs question-aware relevant frame intervals and confidence scores in natural language format. As a plug-and-play module, it consistently improves multiple VideoLLMs by 2-4 points on LongVideoBench, MLVU, and HourVideo.

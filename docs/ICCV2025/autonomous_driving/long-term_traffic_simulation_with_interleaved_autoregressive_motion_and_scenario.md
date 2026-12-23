@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f14e96373b786008
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/long-term_traffic_simulation_with_interleaved_autoregressive_motion_and_scenario/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/long-term_traffic_simulation_with_interleaved_autoregressive_motion_and_scenario/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-term Traffic Simulation with Interleaved Autoregressive Motion and Scenario Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.17213](https://arxiv.org/abs/2506.17213)  
 **Code**: [orangesodahub.github.io/InfGen](https://orangesodahub.github.io/InfGen)  
 **Area**: Autonomous Driving
-**Keywords**: Traffic Simulation, Long-term Simulation, Autoregressive Generation, Scenario Generation, Next-Token Prediction
+**Keywords**: Traffic Simulation, Long-term Simulation, Autoregressive Generation, Scenario Generation, Next-Token Prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/long-term_traffic_simulation_with_interleaved_autoregressive_motion_and_scenario/](https://en.papernotes.org/ICCV2025/autonomous_driving/long-term_traffic_simulation_with_interleaved_autoregressive_motion_and_scenario/)  
 
 ## TL;DR
 

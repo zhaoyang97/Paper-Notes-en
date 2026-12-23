@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aaee22c5213bc5b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileKGQA: On-Device KGQA System on Dynamic Mobile Environments
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: aaee22c5213bc5b0
 **Code**: [https://github.com/jyahn215/mobileKGQA](https://github.com/jyahn215/mobileKGQA)  
 **Area**: Graph Learning / KGQA / On-device Inference  
 **Keywords**: KGQA, On-device Training, Embedding Hashing, Distribution Shift, Automatic Label Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/](https://en.papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/)  
 
 ## TL;DR
 MobileKGQA compresses high-dimensional LLM embeddings into binary hash codes for a GNN reasoning module and pairs it with a step-by-step automatic label generation method. This allows a Knowledge Graph Question Answering (KGQA) system to **train directly on mobile/edge devices and adapt to accumulating user data** for the first time, achieving a 20.3% performance improvement with only 30.4% energy consumption on Jetson Orin Nano.

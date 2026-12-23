@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e7417a10ea330ab1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/elv-halluc_benchmarking_semantic_aggregation_hallucinations_in_video_understandi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/elv-halluc_benchmarking_semantic_aggregation_hallucinations_in_video_understandi/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELV-Halluc: Benchmarking Semantic Aggregation Hallucinations in Video Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e7417a10ea330ab1
 **Code**: https://github.com/hlsv02/ELV-Halluc  
 **Area**: Video Understanding / Multimodal VLM  
 **Keywords**: Video hallucination, Semantic Aggregation Hallucination, benchmark, adversarial Q&A, DPO  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/elv-halluc_benchmarking_semantic_aggregation_hallucinations_in_video_understandi/](https://en.papernotes.org/CVPR2026/video_understanding/elv-halluc_benchmarking_semantic_aggregation_hallucinations_in_video_understandi/)  
 
 ## TL;DR
 This paper identifies "Semantic Aggregation Hallucinations (SAH)," an overlooked type of video hallucination where a model perceives each frame correctly but misattributes semantics during cross-event aggregation. The authors construct ELV-Halluc, the first benchmark targeting SAH (348 multi-event videos, adversarial triplet Q&A). Systematic evaluation of 19 MLLMs proves that SAH increases with semantic complexity. By employing improved positional encoding and DPO with 8K adversarial pairs, the SAH Ratio is reduced by up to 27.7%.

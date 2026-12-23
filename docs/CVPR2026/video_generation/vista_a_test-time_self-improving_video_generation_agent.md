@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 627f045b6a4bc008
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # VISTA: A Test-Time Self-Improving Video Generation Agent
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Long_VISTA_A_Test-Time_Self-Improving_Video_Generation_Agent_CVPR_2026_paper.html)  
 **Area**: Video Generation / Agent  
-**Keywords**: Text-to-Video, Test-time optimization, Multi-agent, Prompt optimization, Self-improvement
+**Keywords**: Text-to-Video, Test-time optimization, Multi-agent, Prompt optimization, Self-improvement  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/](https://en.papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/)  
 
 ## TL;DR
 VISTA is a multi-agent system that iteratively improves text-to-video quality at test time through a "refine-critique" loop without updating model weights. It decomposes user intent into structured temporal scripts, selects the best video via a pairwise tournament, identifies deficiencies using a "jury" of visual/audio/context agents, and rewrites prompts using a reasoning agent. It achieves up to 60% pairwise win rate against SOTA models like Veo 3, with a 66.4% human preference.

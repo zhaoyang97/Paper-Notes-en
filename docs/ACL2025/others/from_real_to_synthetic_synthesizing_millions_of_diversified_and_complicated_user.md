@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f1049d4d6940f03c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Real to Synthetic: Synthesizing Millions of Diversified and Complicated User Instructions with Attributed Grounding
 
 **Conference**: ACL 2025 (Outstanding Paper Award 🏆)  
 **arXiv**: [2506.03968](https://arxiv.org/abs/2506.03968)  
 **Code**: [https://github.com/Ignoramus0817/SynthQuestions](https://github.com/Ignoramus0817/SynthQuestions)  
 **Area**: Others  
-**Keywords**: Instruction Synthesis, Data Diversity, Attributed Generation, LLM Alignment, Web Documents
+**Keywords**: Instruction Synthesis, Data Diversity, Attributed Generation, LLM Alignment, Web Documents  
+**Web**: [https://en.papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/](https://en.papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/)  
 
 ## TL;DR
 

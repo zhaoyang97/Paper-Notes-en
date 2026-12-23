@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e4c762f195439d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/short-length_adversarial_training_helps_llms_defend_long-length_jailbreak_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/short-length_adversarial_training_helps_llms_defend_long-length_jailbreak_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Short-length Adversarial Training Helps LLMs Defend Long-length Jailbreak Attacks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.04204](https://arxiv.org/abs/2502.04204)  
 **Code**: [GitHub](https://github.com/fshp971/adv-icl)  
 **Area**: AI Safety / LLM Alignment / Adversarial Training
-**Keywords**: jailbreak defense, adversarial training, length scaling, ICL theory, safety alignment
+**Keywords**: jailbreak defense, adversarial training, length scaling, ICL theory, safety alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/short-length_adversarial_training_helps_llms_defend_long-length_jailbreak_attack/](https://en.papernotes.org/NeurIPS2025/llm_alignment/short-length_adversarial_training_helps_llms_defend_long-length_jailbreak_attack/)  
 
 ## TL;DR
 This paper theoretically proves and empirically validates that defending against suffix jailbreak attacks of length $\Theta(M)$ requires adversarial training on suffixes of only length $\Theta(\sqrt{M})$—i.e., "short adversarial training defends against long jailbreaks." Across five mainstream LLMs, adversarial training with 20-token suffixes reduces the attack success rate (ASR) of 120-token jailbreak attacks by at least 30%.

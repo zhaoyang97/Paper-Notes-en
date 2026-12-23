@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4535c1c2fd1feadd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/) for clean math rendering, diagrams, and cross-venue search.
+
 # RouteLMT: Learned Sample Routing for Hybrid LLM Translation Deployment
 
 **Conference**: ACL2026  
 **arXiv**: [2604.22520](https://arxiv.org/abs/2604.22520)  
 **Code**: No public code provided in the paper  
 **Area**: Machine Translation / LLM Deployment / Sample Routing  
-**Keywords**: Hybrid Translation Deployment, Marginal Gain Prediction, In-Model Router, Budget Allocation, XCOMET
+**Keywords**: Hybrid Translation Deployment, Marginal Gain Prediction, In-Model Router, Budget Allocation, XCOMET  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/](https://en.papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/)  
 
 ## TL;DR
 RouteLMT formalizes the routing problem in hybrid LLM translation as a marginal gain allocation under a fixed large-model budget. It utilizes the internal representations of the last prompt token from a small translation model to predict "how much improvement the large model can bring relative to the small model." Across four translation directions, it achieves superior quality-budget Pareto frontiers compared to length-based, quality estimation (QE), and external router methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1aef41653fe56273
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MathAgent: Adversarial Evolution of Constraint Graphs for Mathematical Reasoning Data Synthesis
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11188](https://arxiv.org/abs/2604.11188)  
 **Code**: None  
 **Area**: Data Synthesis / LLM Reasoning  
-**Keywords**: Mathematical Reasoning, Data Synthesis, Constraint Graphs, Adversarial Evolution, Legislator-Executor
+**Keywords**: Mathematical Reasoning, Data Synthesis, Constraint Graphs, Adversarial Evolution, Legislator-Executor  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/](https://en.papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/)  
 
 ## TL;DR
 This paper proposes MathAgent, a hierarchical data synthesis framework based on the adversarial evolution of constraint graphs. It reformulates data synthesis from a text generation task into an unsupervised optimization problem of constraint graphs. The framework evolves question skeletons through a Legislator tri-agent system, which are then instantiated into natural language by an Executor. With only 1K synthesized samples, MathAgent outperforms LIMO and s1K across eight mathematical benchmarks.

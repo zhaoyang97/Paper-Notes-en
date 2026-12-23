@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdfc8928ab608a1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/) for clean math rendering, diagrams, and cross-venue search.
+
 # DVMap: Fine-Grained Pluralistic Value Alignment via High-Consensus Demographic-Value Mapping
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.14420](https://arxiv.org/abs/2605.14420)  
 **Code**: https://github.com/EnlightenedAI/DVMap  
 **Area**: LLM Alignment / Values  
-**Keywords**: Pluralistic Value Alignment, Demographic Archetype, Structured CoT, GRPO, Cross-cultural Generalization
+**Keywords**: Pluralistic Value Alignment, Demographic Archetype, Structured CoT, GRPO, Cross-cultural Generalization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/](https://en.papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/)  
 
 ## TL;DR
 DVMap shifts "pluralistic value alignment" from coarse-grained national labels to 11-dimensional demographic profiles. It filters 56,100 WVS data points through "high-consensus profiles" (Shannon entropy = 0), then trains Qwen3-8B using Structured CoT + GRPO (binary rewards). The model outperforms DeepSeek-v3.2 and matches GPT-4o in triple generalization tests across demographics, countries, and values.

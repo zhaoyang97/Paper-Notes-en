@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70a5bd57b4037637
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/generative_ai_agents_for_controllable_and_protected_content_creation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/generative_ai_agents_for_controllable_and_protected_content_creation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative AI Agents for Controllable and Protected Content Creation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.12348](https://arxiv.org/abs/2601.12348)  
 **Code**: To be confirmed  
 **Area**: LLM Agent
-**Keywords**: Multi-agent systems, content protection, controllable generation, watermarking, creative AI pipeline
+**Keywords**: Multi-agent systems, content protection, controllable generation, watermarking, creative AI pipeline  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/generative_ai_agents_for_controllable_and_protected_content_creation/](https://en.papernotes.org/NeurIPS2025/llm_agent/generative_ai_agents_for_controllable_and_protected_content_creation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 930597ffe633705d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.12730](https://arxiv.org/abs/2606.12730)  
 **Code**: TBD  
 **Area**: LLM Evaluation / Psychometrics / Behavioral Predictability  
-**Keywords**: Self-reports, Theory of Planned Behavior, Big5, Contextual Priming, Behavioral Auditing
+**Keywords**: Self-reports, Theory of Planned Behavior, Big5, Contextual Priming, Behavioral Auditing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/](https://en.papernotes.org/ICML2026/llm_evaluation/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/)  
 
 ## TL;DR
 This paper systematically deconstructs "when exactly psychometric self-reports (SR) of LLMs predict their actual behavior." Using a $2\times2\times2$ factorial experiment (Theory of Planned Behavior TPB vs Big5 × In-session vs Cross-session × Parameter Grid vs Persona Induction) across 4 behavioral tasks and 11 frontier models, it finds that SR–behavior consistency **exists but is selective**. While fine-grained TPB achieves human-level consistency within the same session, Big5 yields almost no signal. In cross-session settings, consistency survives only for tasks where behavior is "anchored outside the prompt" (e.g., training-locked implicit bias), while tasks strongly primed by context (e.g., sycophancy) collapse entirely.

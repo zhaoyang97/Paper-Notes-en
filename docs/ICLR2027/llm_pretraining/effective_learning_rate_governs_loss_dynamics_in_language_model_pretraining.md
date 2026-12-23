@@ -14,12 +14,16 @@ content_hash: d20a896da5906531
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.24814](https://arxiv.org/abs/2608.24814)  
 **Area**: Pretraining  
-**Keywords**: Effective Learning Rate, Norm Control, Functional Scaling Laws, Loss Dynamics, Delayed Acceleration
+**Keywords**: Effective Learning Rate, Norm Control, Functional Scaling Laws, Loss Dynamics, Delayed Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/](https://en.papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/)  
 
 ## TL;DR
 This paper uncovers "ELR collapse" as a macroscopic law in language model pretraining: matching the ratio of learning rate to parameter norm (the effective learning rate, ELR) collapses full training-loss trajectories to within a few $10^{-3}$ across diverse LR schedules and norm-control methods, enabling zero-refit transfer of functional scaling laws across norm-control regimes and quantitatively explaining delayed acceleration.

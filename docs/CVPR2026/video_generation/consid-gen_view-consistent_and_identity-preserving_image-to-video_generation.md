@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7785af8258184fd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConsID-Gen: View-Consistent and Identity-Preserving Image-to-Video Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7785af8258184fd0
 **Code**: https://myangwu.github.io/ConsID-Gen (Project Page)  
 **Area**: Image-to-Video Generation / Diffusion Models  
 **Keywords**: Image-to-Video Generation, Identity Preservation, Multi-view Consistency, Geometric Encoding, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/](https://en.papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/)  
 
 ## TL;DR
 Addressing appearance drift and geometric distortion of rigid objects under viewpoint changes in Image-to-Video (I2V) generation, ConsID-Gen intervenes at both data and model levels: constructing a large-scale object-centric dataset ConsIDVid and a multi-view consistency benchmark ConsIDVid-Bench, and proposing a "view-assisted" framework. By supplementing the first frame with two unposed auxiliary views, using a dual-stream encoding of 2D semantics + VGGT geometry, and pre-aligning vision and text before diffusion, it surpasses Wan2.1/Wan2.2/HunyuanVideo in identity fidelity and geometric stability.

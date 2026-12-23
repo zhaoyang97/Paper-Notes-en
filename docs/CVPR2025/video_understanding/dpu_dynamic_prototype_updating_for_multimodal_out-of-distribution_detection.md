@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67e62d3ff8e171ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/dpu_dynamic_prototype_updating_for_multimodal_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/dpu_dynamic_prototype_updating_for_multimodal_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPU: Dynamic Prototype Updating for Multimodal Out-of-Distribution Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.08227](https://arxiv.org/abs/2411.08227)  
 **Code**: [https://github.com/lili0415/DPU-OOD-Detection](https://github.com/lili0415/DPU-OOD-Detection)  
 **Area**: Video Understanding  
-**Keywords**: Multimodal OOD Detection, Dynamic Prototype Updating, Intra-class Variation, Contrastive Learning, Discrepancy Intensification
+**Keywords**: Multimodal OOD Detection, Dynamic Prototype Updating, Intra-class Variation, Contrastive Learning, Discrepancy Intensification  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/dpu_dynamic_prototype_updating_for_multimodal_out-of-distribution_detection/](https://en.papernotes.org/CVPR2025/video_understanding/dpu_dynamic_prototype_updating_for_multimodal_out-of-distribution_detection/)  
 
 ## TL;DR
 

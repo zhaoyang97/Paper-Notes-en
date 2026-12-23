@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cf53cf098c4044e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contraction and Hourglass Persistence for Learning on Graphs, Simplices, and Cells
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cf53cf098c4044e6
 **Code**: [https://github.com/Aalto-QuML/Hourglass](https://github.com/Aalto-QuML/Hourglass)  
 **Area**: Graph Learning / Topological Data Analysis / Persistent Homology  
 **Keywords**: Persistent Homology, Graph Neural Networks, Contraction, Hourglass Persistence, Expressivity, Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/](https://en.papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/)  
 
 ## TL;DR
 This paper identifies that inclusion-based forward persistent homology (PH) in mainstream Graph Neural Networks (GNNs) suffers from expressivity and metric limitations. It proposes using "contraction" to retroactively extinguish immortal topological features and interleaves inclusion and contraction into **Hourglass Persistence**. This method is proven to be more expressive, measurable, and stable. The authors provide a differentiable algorithm that, when integrated into GNNs, consistently outperforms existing PH methods across multiple graph datasets.

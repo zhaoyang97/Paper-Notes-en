@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5803a029ff38dcba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGENTSAFE: Benchmarking the Safety of Embodied Agents on Hazardous Instructions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ying_AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions_CVPR_2026_paper.html)  
 **Code**: The paper refers to SAFE-THOR as an open-source sandbox, but no repository link is provided in the main text (to be confirmed)  
 **Area**: Embodied AI / Agent Safety / Safety Benchmark  
-**Keywords**: Embodied Agents, VLM Safety, Hazardous Instructions, Jailbreak Attacks, Full-process Diagnosis
+**Keywords**: Embodied Agents, VLM Safety, Hazardous Instructions, Jailbreak Attacks, Full-process Diagnosis  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/](https://en.papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/)  
 
 ## TL;DR
 AGENTSAFE is the first benchmark to systematically evaluate the safety of "embodied VLM agents executing hazardous instructions." It utilizes an adversarial simulation sandbox (SAFE-THOR) that interfaces with arbitrary agents, a collection of 9,900 hazardous instructions categorized by the "Three Laws of Robotics" (SAFE-VERSE), and a fine-grained diagnostic protocol (SAFE-DIAGNOSE) spanning the "perception-planning-execution" stages. The study evaluates 9 VLMs and 2 agent workflows, revealing a systemic failure where current agents "recognize danger but fail to incorporate this cognition into planning and execution," and proposes a thought-level defense module called SAFE-AUDIT.

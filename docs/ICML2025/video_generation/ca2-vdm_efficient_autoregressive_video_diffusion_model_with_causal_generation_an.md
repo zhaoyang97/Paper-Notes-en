@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7c2400c28fcb377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_generation/ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_generation/ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ca2-VDM: Efficient Autoregressive Video Diffusion Model with Causal Generation and Cache Sharing
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.16375](https://arxiv.org/abs/2411.16375)  
 **Code**: [https://github.com/Dawn-LX/CausalCache-VDM](https://github.com/Dawn-LX/CausalCache-VDM)  
 **Area**: Video Generation  
-**Keywords**: Video Diffusion Models, Autoregressive Generation, KV-Cache, Causal Attention, Long Video Generation
+**Keywords**: Video Diffusion Models, Autoregressive Generation, KV-Cache, Causal Attention, Long Video Generation  
+**Web**: [https://en.papernotes.org/ICML2025/video_generation/ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an/](https://en.papernotes.org/ICML2025/video_generation/ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an/)  
 
 ## TL;DR
 

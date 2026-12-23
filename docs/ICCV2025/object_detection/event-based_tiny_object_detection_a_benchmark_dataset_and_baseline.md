@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b8fdbf33a37ebf62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-based Tiny Object Detection: A Benchmark Dataset and Baseline
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23575](https://arxiv.org/abs/2506.23575)  
 **Code**: [https://github.com/ChenYichen9527/Ev-UAV](https://github.com/ChenYichen9527/Ev-UAV)  
 **Area**: Object Detection  
-**Keywords**: Event Camera, Small Object Detection, Anti-UAV, Sparse Point Cloud, Spatiotemporal Correlation, benchmark
+**Keywords**: Event Camera, Small Object Detection, Anti-UAV, Sparse Point Cloud, Spatiotemporal Correlation, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/](https://en.papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/)  
 
 ## TL;DR
 This paper introduces EV-UAV, the first large-scale event camera benchmark for anti-UAV tiny object detection (147 sequences / 23M+ event-level annotations / average target size only 6.8×5.4 pixels), and proposes EV-SpSegNet — a detection framework based on sparse 3D point cloud segmentation. The method exploits the observation that tiny moving targets form continuous elongated curves in spatiotemporal event point clouds, and incorporates a Spatiotemporal Correlation loss (STC loss) to guide the network in retaining target events. It outperforms 13 state-of-the-art methods across IoU/ACC/detection probability metrics while achieving 10–100× faster inference.

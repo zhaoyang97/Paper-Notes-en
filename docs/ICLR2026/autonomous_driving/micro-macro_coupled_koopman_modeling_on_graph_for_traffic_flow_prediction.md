@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: da61bb48274b2114
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Micro-Macro Coupled Koopman Modeling on Graph for Traffic Flow Prediction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: da61bb48274b2114
 **Code**: Paper committed to open source (anonymous repository)  
 **Area**: Autonomous Driving / Traffic Flow Prediction / Dynamical System Modeling  
 **Keywords**: Koopman Operator, Vehicle Trajectory Prediction, Traffic Flow PDE, Graph Neural Networks, Micro-Macro Coupling, History-free Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/](https://en.papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/)  
 
 ## TL;DR
 The authors unify "microscopic vehicle trajectories" and "macroscopic traffic density" by lifting them into a linear Koopman observation space. By discretizing the Lighthill-Whitham-Richards (LWR) equations on a Lagrangian dynamic graph with vehicles as nodes, the model achieves trajectory prediction performance comparable to or better than history-dependent SOTA methods using only the current snapshot (no history required).

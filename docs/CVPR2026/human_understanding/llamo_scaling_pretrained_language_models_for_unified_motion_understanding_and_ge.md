@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5f6a236a41baae0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/llamo_scaling_pretrained_language_models_for_unified_motion_understanding_and_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/llamo_scaling_pretrained_language_models_for_unified_motion_understanding_and_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaMo: Scaling Pretrained Language Models for Unified Motion Understanding and Generation with Continuous Autoregressive Tokens
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_LLaMo_Scaling_Pretrained_Language_Models_for_Unified_Motion_Understanding_and_CVPR_2026_paper.html)  
 **Code**: https://kunkun0w0.github.io/project/LLaMo/ (Project Page)  
 **Area**: Human Understanding / Motion Generation and Understanding  
-**Keywords**: Human Motion, Unified Multi-modal, Mixture-of-Transformers, Continuous Autoregressive, Flow Matching
+**Keywords**: Human Motion, Unified Multi-modal, Mixture-of-Transformers, Continuous Autoregressive, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/llamo_scaling_pretrained_language_models_for_unified_motion_understanding_and_ge/](https://en.papernotes.org/CVPR2026/human_understanding/llamo_scaling_pretrained_language_models_for_unified_motion_understanding_and_ge/)  
 
 ## TL;DR
 LLaMo extends pretrained LLMs into a unified large model capable of both "motion-to-text" (understanding) and "text-to-motion" (generation) using "modality-split Mixture-of-Transformers + continuous causal motion tokens + flow matching decoding heads + exit heads." The key is **freezing text modules to preserve the original language capabilities of the LLM**, while supporting real-time (≥30 FPS) streaming generation of arbitrary length.

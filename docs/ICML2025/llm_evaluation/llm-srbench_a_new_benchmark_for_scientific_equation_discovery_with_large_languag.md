@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 062e14a3e26c91a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/llm-srbench_a_new_benchmark_for_scientific_equation_discovery_with_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/llm-srbench_a_new_benchmark_for_scientific_equation_discovery_with_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-SRBench: A New Benchmark for Scientific Equation Discovery with LLMs
 
 **Conference**: ICML2025 Oral  
 **arXiv**: [2504.10415](https://arxiv.org/abs/2504.10415)  
 **Code**: [GitHub - LLM-SRBench](https://github.com/deep-symbolic-mathematics/llm-srbench)  
 **Area**: LLM Evaluation  
-**Keywords**: Symbolic Regression, Scientific Equation Discovery, LLM Benchmark, Memorization Prevention, Equation Transformation
+**Keywords**: Symbolic Regression, Scientific Equation Discovery, LLM Benchmark, Memorization Prevention, Equation Transformation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/llm-srbench_a_new_benchmark_for_scientific_equation_discovery_with_large_languag/](https://en.papernotes.org/ICML2025/llm_evaluation/llm-srbench_a_new_benchmark_for_scientific_equation_discovery_with_large_languag/)  
 
 ## TL;DR
 Proposes the LLM-SRBench benchmark (239 problems across 4 scientific domains) that prevents LLM memorization through equation transformation (LSR-Transform) and synthetic problems (LSR-Synth). The current best method achieves only 31.5% symbolic accuracy.

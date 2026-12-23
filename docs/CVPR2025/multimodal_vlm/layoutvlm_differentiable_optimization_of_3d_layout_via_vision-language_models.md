@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 467cff3241ad71a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LayoutVLM: Differentiable Optimization of 3D Layout via Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02193](https://arxiv.org/abs/2412.02193)  
 **Code**: [Project Page](https://ai.stanford.edu/~sunfanyun/layoutvlm/)  
 **Area**: Multimodal VLMs  
-**Keywords**: 3D Layout Generation, Differentiable Optimization, Spatial Relations, VLM Spatial Reasoning, Open-vocabulary Scene Synthesis
+**Keywords**: 3D Layout Generation, Differentiable Optimization, Spatial Relations, VLM Spatial Reasoning, Open-vocabulary Scene Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/)  
 
 ## TL;DR
 

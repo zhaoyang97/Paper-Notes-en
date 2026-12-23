@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36766a2ee5115055
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning 3D Geometry and Feature Consistent Gaussian Splatting for Object Removal
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.13679](https://arxiv.org/abs/2404.13679)  
 **Code**: [Available](https://w-ted.github.io/publications/gscream)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Object Removal, Depth Guidance, Cross-Attention, Radiance Field Editing
+**Keywords**: 3D Gaussian Splatting, Object Removal, Depth Guidance, Cross-Attention, Radiance Field Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/](https://en.papernotes.org/ECCV2024/3d_reconstruction/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/)  
 
 ## TL;DR
 

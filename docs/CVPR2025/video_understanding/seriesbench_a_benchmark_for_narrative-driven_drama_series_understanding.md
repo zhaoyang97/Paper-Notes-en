@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 509d6063b20f81d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/seriesbench_a_benchmark_for_narrative-driven_drama_series_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/seriesbench_a_benchmark_for_narrative-driven_drama_series_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeriesBench: A Benchmark for Narrative-Driven Drama Series Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.21435](https://arxiv.org/abs/2504.21435)  
 **Code**: [https://github.com/](https://github.com/) (GitHub Repository)  
 **Area**: Video Understanding / Multimodal Benchmark  
-**Keywords**: Video understanding benchmark, narrative understanding, TV series understanding, multimodal large language models, chain-of-thought
+**Keywords**: Video understanding benchmark, narrative understanding, TV series understanding, multimodal large language models, chain-of-thought  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/seriesbench_a_benchmark_for_narrative-driven_drama_series_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/seriesbench_a_benchmark_for_narrative-driven_drama_series_understanding/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8ca3b66859eb033b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/the_complexity_of_finding_local_optima_in_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/the_complexity_of_finding_local_optima_in_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Complexity of Finding Local Optima in Contrastive Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16898](https://arxiv.org/abs/2509.16898)  
 **Code**: Available (supplementary)  
 **Area**: Computational Complexity / Contrastive Learning
-**Keywords**: contrastive learning, local optima, PLS-hard, CLS-hard, triplet loss, computational complexity
+**Keywords**: contrastive learning, local optima, PLS-hard, CLS-hard, triplet loss, computational complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/the_complexity_of_finding_local_optima_in_contrastive_learning/](https://en.papernotes.org/NeurIPS2025/self_supervised/the_complexity_of_finding_local_optima_in_contrastive_learning/)  
 
 ## TL;DR
 This paper proves that finding local optima in contrastive learning is computationally hard: the discrete triplet maximization problem is PLS-hard (even when $d=1$), and continuous triplet loss minimization is CLS-hard, implying that (under standard assumptions) no polynomial-time algorithm exists for finding local optima.

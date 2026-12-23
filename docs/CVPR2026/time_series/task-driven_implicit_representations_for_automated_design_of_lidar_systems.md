@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 905e72ef89373a12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Driven Implicit Representations for Automated Design of LiDAR Systems
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Behari_Task-Driven_Implicit_Representations_for_Automated_Design_of_LiDAR_Systems_CVPR_2026_paper.html)  
 **Code**: [Project page nikhilbehari.github.io/implicitlidar](https://nikhilbehari.github.io/implicitlidar)  
 **Area**: Time Series  
-**Keywords**: LiDAR system design, implicit density, normalizing flows, expectation-maximization, computational imaging
+**Keywords**: LiDAR system design, implicit density, normalizing flows, expectation-maximization, computational imaging  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/](https://en.papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/)  
 
 ## TL;DR
 This work encodes LiDAR sensor configurations as points in a continuous 6D design space, uses normalizing flows to learn an implicit density of "which designs are most useful for a given 3D task", and then fits Gaussian mixture "sensors" to this density via EM. This enables the **automated generation** of LiDAR systems tailored to tasks such as face scanning, robotic arm tracking, or warehouse detection under arbitrary physical constraints, while reducing data bandwidth by up to approximately 90% (1/10).

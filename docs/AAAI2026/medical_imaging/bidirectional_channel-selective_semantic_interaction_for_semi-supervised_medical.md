@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c87fb5d2c5a6f0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/bidirectional_channel-selective_semantic_interaction_for_semi-supervised_medical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/bidirectional_channel-selective_semantic_interaction_for_semi-supervised_medical/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bidirectional Channel-selective Semantic Interaction for Semi-Supervised Medical Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.05855](https://arxiv.org/abs/2601.05855)  
 **Code**: [Available](https://github.com/taozh2017/BCSI)  
 **Area**: Medical Imaging
-**Keywords**: Semi-supervised learning, medical image segmentation, channel selection, bidirectional interaction, weak-to-strong consistency
+**Keywords**: Semi-supervised learning, medical image segmentation, channel selection, bidirectional interaction, weak-to-strong consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/bidirectional_channel-selective_semantic_interaction_for_semi-supervised_medical/](https://en.papernotes.org/AAAI2026/medical_imaging/bidirectional_channel-selective_semantic_interaction_for_semi-supervised_medical/)  
 
 ## TL;DR
 

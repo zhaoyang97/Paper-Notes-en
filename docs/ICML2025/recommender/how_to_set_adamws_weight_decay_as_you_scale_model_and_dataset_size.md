@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75c8037ac807b653
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Set AdamW's Weight Decay as You Scale Model and Dataset Size
 
 **Conference**: ICML 2025  
 **arXiv**: [2405.13698](https://arxiv.org/abs/2405.13698)  
 **Code**: None  
 **Area**: Recommendation Systems  
-**Keywords**: AdamW, weight decay, hyperparameter transfer, µP, exponential moving average
+**Keywords**: AdamW, weight decay, hyperparameter transfer, µP, exponential moving average  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/](https://en.papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 63a74ecfc4fb9c9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/micro_act_knowledge_conflict_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/micro_act_knowledge_conflict_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Micro-Act: Mitigate Knowledge Conflict in QA via Actionable Self-Reasoning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 63a74ecfc4fb9c9d
 **Code**: [https://github.com/Nan-Huo/Micro-Act](https://github.com/Nan-Huo/Micro-Act)  
 **Area**: Other  
 **Keywords**: RAG, knowledge conflict, hierarchical action space, adaptive decomposition, reasoning enhancement  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/micro_act_knowledge_conflict_reasoning/](https://en.papernotes.org/ACL2025/information_retrieval/micro_act_knowledge_conflict_reasoning/)  
 
 ## TL;DR
 This paper proposes the Micro-Act framework, which introduces a hierarchical action space (navigational, functional, and bridging actions) and adaptive granularity decomposition. It enables LLMs to automatically perceive context complexity and disassemble knowledge contrast layer by layer. Micro-Act outperforms state-of-the-art (SOTA) methods across 5 knowledge-conflict benchmarks while maintaining robustness in conflict-free scenarios.

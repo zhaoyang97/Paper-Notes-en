@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a959c4fb29e5e2c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/) for clean math rendering, diagrams, and cross-venue search.
+
 # Panoramic Multimodal Semantic Occupancy Prediction for Quadruped Robots
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13108](https://arxiv.org/abs/2603.13108)  
 **Code**: PanoMMOcc (To be open-sourced)  
 **Area**: Autonomous Driving  
-**Keywords**: occupancy prediction, panoramic perception, multimodal fusion, quadruped robot, 3D scene understanding
+**Keywords**: occupancy prediction, panoramic perception, multimodal fusion, quadruped robot, 3D scene understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/](https://en.papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/)  
 
 ## TL;DR
 The first panoramic multimodal semantic occupancy prediction framework VoxelHound designed for quadruped robots. It introduces the PanoMMOcc dataset (panoramic RGB + thermal + polarization + LiDAR) and achieves 23.34% mIoU through the Vertical Jitter Compensation (VJC) and Multimodal Information Prompt Fusion (MIPF) modules.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bd70b0ad43c1764b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tiled Flash Linear Attention: More Efficient Linear RNN and xLSTM Kernels
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.14376](https://arxiv.org/abs/2503.14376)  
 **Code**: [github](https://github.com/NX-AI/mlstm_kernels)  
 **Area**: LLM Efficiency / Efficient Attention Mechanisms
-**Keywords**: Tiled Flash Linear Attention, mLSTM, xLSTM, Linear RNN, CUDA Kernel, Chunked Parallelism
+**Keywords**: Tiled Flash Linear Attention, mLSTM, xLSTM, Linear RNN, CUDA Kernel, Chunked Parallelism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/)  
 
 ## TL;DR
 This paper proposes TFLA (Tiled Flash Linear Attention), which achieves efficient linear RNN/mLSTM kernels through two-level sequence parallelism and tiling optimization, delivering significant wall-clock speedups over FlashAttention 3 and Mamba 2 (>2× in training vs. Mamba 2) while maintaining equivalent model accuracy.

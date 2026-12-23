@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 77b52a1368972faf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/expo_unlocking_hard_reasoning_with_self-explanation-guided_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/expo_unlocking_hard_reasoning_with_self-explanation-guided_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExPO: Unlocking Hard Reasoning with Self-Explanation-Guided Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.02834](https://arxiv.org/abs/2507.02834)  
 **Code**: [GitHub](https://github.com/HumainLab/ExPO_rl_reasoning_by_explanation)  
 **Area**: LLM Reasoning / Reinforcement Learning Post-Training
-**Keywords**: Self-Explanation, GRPO, DPO, Positive Sample Generation, Hard Reasoning, Distribution Sharpening
+**Keywords**: Self-Explanation, GRPO, DPO, Positive Sample Generation, Hard Reasoning, Distribution Sharpening  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/expo_unlocking_hard_reasoning_with_self-explanation-guided_reinforcement_learnin/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/expo_unlocking_hard_reasoning_with_self-explanation-guided_reinforcement_learnin/)  
 
 ## TL;DR
 This paper proposes Self-Explanation Policy Optimization (ExPO), a modular framework that addresses the fundamental challenge of distribution sharpening in RL post-training methods such as GRPO. When the model's initial success rate on hard reasoning tasks is near zero, effective positive samples are unavailable for learning. ExPO resolves this by prompting the model to generate reasoning chains (self-explanations) conditioned on the ground-truth answer. The resulting self-explanation samples are both in-distribution with respect to the current policy and provide positive learning signals. ExPO integrates seamlessly into both DPO and GRPO frameworks.

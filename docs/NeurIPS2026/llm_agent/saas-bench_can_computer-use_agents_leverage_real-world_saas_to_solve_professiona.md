@@ -13,13 +13,17 @@ tags:
   - "Error Cascades"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/) for clean math rendering, diagrams, and cross-venue search.
+
 # SaaS-Bench: Can Computer-Use Agents Leverage Real-World SaaS to Solve Professional Workflows?
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.15777](https://arxiv.org/abs/2605.15777)  
 **Code**: [https://github.com/UniPat-AI/SaaS-Bench](https://github.com/UniPat-AI/SaaS-Bench)  
 **Area**: LLM Agent  
-**Keywords**: Computer-Using Agents, SaaS Benchmark, Long-Horizon Workflows, Cross-Application Coordination, Error Cascades
+**Keywords**: Computer-Using Agents, SaaS Benchmark, Long-Horizon Workflows, Cross-Application Coordination, Error Cascades  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/](https://en.papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/)  
 
 ## TL;DR
 SaaS-Bench constructs an evaluation benchmark of 106 realistic, long-horizon tasks across 23 deployable SaaS systems in 6 professional domains, revealing that frontier models achieve less than a 4% end-to-end task resolution rate due to planning breakdowns, unverified execution, and multi-app error cascades.

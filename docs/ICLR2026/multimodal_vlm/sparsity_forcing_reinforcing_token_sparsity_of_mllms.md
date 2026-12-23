@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 16ccdbe72f710e10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparsity Forcing: Reinforcing Token Sparsity of MLLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2504.18579](https://arxiv.org/abs/2504.18579)  
 **Area**: Multimodal VLM  
-**Keywords**: token sparsity, RL post-training, GRPO, efficiency-performance joint reward, multi-budget exploration
+**Keywords**: token sparsity, RL post-training, GRPO, efficiency-performance joint reward, multi-budget exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/)  
 
 ## TL;DR
 Ours proposes Sparsity Forcing—a RL post-training framework based on GRPO. It adopts an MLLM with top-$p$ sparse attention as the policy model and the original MLLM as the reference model. Through multi-budget rollout exploration of varying token retention thresholds $p$, it performs group-relative optimization using a joint reward of efficiency (token reduction rate) and performance (answer correctness). This framework enhances the token reduction rate of Qwen2/2.5-VL from 20% to 75% with minimal accuracy loss, achieving a 3× memory reduction and 3.3× decoding acceleration.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 852b23c33dbdc385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/retraceqa_evaluating_reasoning_traces_of_small_language_models_in_commonsense_qu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/retraceqa_evaluating_reasoning_traces_of_small_language_models_in_commonsense_qu/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReTraceQA: Evaluating Reasoning Traces of Small Language Models in Commonsense Question Answering
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.09351](https://arxiv.org/abs/2510.09351)  
 **Code**: [https://github.com/SapienzaNLP/ReTraceQA](https://github.com/SapienzaNLP/ReTraceQA)  
 **Area**: LLM Evaluation/Commonsense Reasoning  
-**Keywords**: Reasoning Process Evaluation, Small Language Models, Commonsense Reasoning, Process Reward Models, LLM-as-Judge
+**Keywords**: Reasoning Process Evaluation, Small Language Models, Commonsense Reasoning, Process Reward Models, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/retraceqa_evaluating_reasoning_traces_of_small_language_models_in_commonsense_qu/](https://en.papernotes.org/ACL2026/llm_evaluation/retraceqa_evaluating_reasoning_traces_of_small_language_models_in_commonsense_qu/)  
 
 ## TL;DR
 

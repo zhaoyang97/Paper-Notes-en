@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2319a9543162340
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/chamaevit_unifying_channelaware_masked_autoencoders_and_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/chamaevit_unifying_channelaware_masked_autoencoders_and_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChA-MAEViT: Unifying Channel-Aware Masked Autoencoders and Multi-Channel Vision Transformers for Improved Cross-Channel Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.19331](https://arxiv.org/abs/2503.19331)  
 **Code**: [GitHub](https://github.com/chaudatascience/cha_mae_vit)  
 **Area**: Multi-Channel Image Processing / Remote Sensing / Cell Microscopy
-**Keywords**: Masked Autoencoder, Multi-Channel Imaging, Vision Transformer, Cross-Channel Learning, Self-Supervised Learning
+**Keywords**: Masked Autoencoder, Multi-Channel Imaging, Vision Transformer, Cross-Channel Learning, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/chamaevit_unifying_channelaware_masked_autoencoders_and_mult/](https://en.papernotes.org/NeurIPS2025/remote_sensing/chamaevit_unifying_channelaware_masked_autoencoders_and_mult/)  
 
 ## TL;DR
 

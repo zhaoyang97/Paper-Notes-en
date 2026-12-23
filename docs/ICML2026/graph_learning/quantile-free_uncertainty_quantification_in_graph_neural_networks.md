@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecd5468f8b66e8c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantile-Free Uncertainty Quantification in Graph Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04847](https://arxiv.org/abs/2605.04847)  
 **Code**: Yes (Paper marked anonymous.4open.science/r/QpiGNN-30808)  
 **Area**: Graph Neural Networks / Uncertainty Quantification / Node Regression  
-**Keywords**: GNN, Prediction Interval, Quantile Regression, Dual-head Architecture, Label-only Loss
+**Keywords**: GNN, Prediction Interval, Quantile Regression, Dual-head Architecture, Label-only Loss  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/](https://en.papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/)  
 
 ## TL;DR
 QpiGNN proposes a GNN node-level prediction interval framework that requires "no quantile input and no post-processing." By employing a dual-head GNN (one head for mean prediction and one for half-width) paired with a label-level joint loss that directly optimizes "coverage + interval width," it achieves a 22% increase in average coverage and a 50% reduction in interval width across 19 synthetic and real-world datasets.

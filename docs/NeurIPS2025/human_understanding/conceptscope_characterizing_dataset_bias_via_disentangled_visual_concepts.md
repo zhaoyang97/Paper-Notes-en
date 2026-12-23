@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb5b4be4dcfed0e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConceptScope: Characterizing Dataset Bias via Disentangled Visual Concepts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26186](https://arxiv.org/abs/2510.26186)  
 **Code**: [GitHub](https://github.com/jjho-choi/ConceptScope)  
 **Area**: Human Understanding
-**Keywords**: Dataset Bias, Sparse Autoencoder, Visual Concepts, Bias Detection, Interpretability
+**Keywords**: Dataset Bias, Sparse Autoencoder, Visual Concepts, Bias Detection, Interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/](https://en.papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/)  
 
 ## TL;DR
 

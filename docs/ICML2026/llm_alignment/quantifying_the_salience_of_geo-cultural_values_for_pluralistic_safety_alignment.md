@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c304ca2f173c6b9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying the Salience of Geo-Cultural Values for Pluralistic Safety Alignment
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00369](https://arxiv.org/abs/2606.00369)  
 **Code**: https://github.com/asaakyan/culture-safety  
 **Area**: Alignment / AI Safety / Pluralistic Alignment  
-**Keywords**: Pluralistic Alignment, Cultural Values, Safety Labeling, Annotator Disagreement, Multilevel Modeling
+**Keywords**: Pluralistic Alignment, Cultural Values, Safety Labeling, Annotator Disagreement, Multilevel Modeling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/](https://en.papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/)  
 
 ## TL;DR
 The authors re-stratify annotators into "cultural zones/quadrants" based on the Inglehart-Welzel cultural map. Using multilevel modeling across 8 safety datasets, they demonstrate that cultural zones significantlly explain variance in safety ratings even after controlling for demographics (age/sex/ethnicity) ($p<0.05$ in 6/8 datasets). They propose a Bayesian "cultural sensitivity score" quantifying that approximately 10% of samples would be mislabeled as safe if a specific cultural quadrant were ignored. Further experiments show that while LLMs are unreliable as rater proxies, they are viable as triage tools for "culturally sensitive samples."

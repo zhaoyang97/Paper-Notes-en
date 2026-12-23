@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d163a45d670edc56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoToR: Towards More Reliable Responses for Order-Invariant Inputs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.08662](https://arxiv.org/abs/2502.08662)  
 **Code**: Yes ([https://github.com/soyoung97/RoToR](https://github.com/soyoung97/RoToR))  
 **Area**: Others  
-**Keywords**: positional bias, order invariance, positional encoding, causal language models, selective routing
+**Keywords**: positional bias, order invariance, positional encoding, causal language models, selective routing  
+**Web**: [https://en.papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/](https://en.papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/)  
 
 ## TL;DR
 

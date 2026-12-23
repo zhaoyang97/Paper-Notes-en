@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc29b715937afd66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/) for clean math rendering, diagrams, and cross-venue search.
+
 # CylinderSplat: 3D Gaussian Splatting with Cylindrical Triplanes for Panoramic Novel View Synthesis
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lEzkct87Uy](https://openreview.net/forum?id=lEzkct87Uy)  
 **Code**: https://github.com/wangqww/CylinderSplat  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Panoramic Novel View Synthesis, Feed-forward 3DGS, Cylindrical Triplane, Dual-branch Architecture, Occlusion Completion
+**Keywords**: Panoramic Novel View Synthesis, Feed-forward 3DGS, Cylindrical Triplane, Dual-branch Architecture, Occlusion Completion  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/](https://en.papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/)  
 
 ## TL;DR
 CylinderSplat utilizes a dual-branch feed-forward 3D Gaussian Splatting framework (pixel branch + volume branch) for panoramic (360°) novel view synthesis. The core innovation involves replacing traditional Cartesian triplanes with **cylindrical triplanes** that align with panoramic geometry and the Manhattan world assumption. The volume branch completes occluded/sparse regions that the pixel branch cannot recover, achieving SOTA results in both single-view and multi-view panoramic NVS.

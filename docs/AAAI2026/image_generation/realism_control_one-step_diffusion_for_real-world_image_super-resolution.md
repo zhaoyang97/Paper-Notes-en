@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55b4920b41222f2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/realism_control_one-step_diffusion_for_real-world_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/realism_control_one-step_diffusion_for_real-world_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Realism Control One-step Diffusion for Real-World Image Super-Resolution
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2509.10122](https://arxiv.org/abs/2509.10122)  
 **Code**: [https://zongliang-wu.github.io/RCOD-SR](https://zongliang-wu.github.io/RCOD-SR)  
 **Area**: Image Generation
-**Keywords**: Image Super-Resolution, One-Step Diffusion, Realism Control, Degradation-Aware, Latent Domain Grouping
+**Keywords**: Image Super-Resolution, One-Step Diffusion, Realism Control, Degradation-Aware, Latent Domain Grouping  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/realism_control_one-step_diffusion_for_real-world_image_super-resolution/](https://en.papernotes.org/AAAI2026/image_generation/realism_control_one-step_diffusion_for_real-world_image_super-resolution/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5b03cf727f5be52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/target_speaker_extraction_through_comparing_noisy_positive_and_negative_audio_en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/target_speaker_extraction_through_comparing_noisy_positive_and_negative_audio_en/) for clean math rendering, diagrams, and cross-venue search.
+
 # Target Speaker Extraction Through Comparing Noisy Positive and Negative Audio Enrollments
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.16611](https://arxiv.org/abs/2502.16611)  
 **Code**: [Available](https://github.com/xu-shitong/TSE-through-Positive-Negative-Enroll)  
 **Area**: Audio & Speech
-**Keywords**: Target speaker extraction, noisy enrollment, positive-negative contrastive, TF-GridNet, two-stage training
+**Keywords**: Target speaker extraction, noisy enrollment, positive-negative contrastive, TF-GridNet, two-stage training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/target_speaker_extraction_through_comparing_noisy_positive_and_negative_audio_en/](https://en.papernotes.org/NeurIPS2025/audio_speech/target_speaker_extraction_through_comparing_noisy_positive_and_negative_audio_en/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ tags:
   - "Visual Hallucination"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/) for clean math rendering, diagrams, and cross-venue search.
+
 # VistaQA: Benchmarking Joint Visual Question Answering and Pixel-Level Evidence
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=26ADcnvSjf](https://openreview.net/forum?id=26ADcnvSjf)  
 **Code**: [https://vistaqa.github.io](https://vistaqa.github.io)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Visual Question Answering, Fine-grained Grounding, Joint Evaluation, Visual Hallucination
+**Keywords**: Multimodal Large Language Models, Visual Question Answering, Fine-grained Grounding, Joint Evaluation, Visual Hallucination  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/)  
 
 ## TL;DR
 Introduces VistaQA, a benchmark for jointly evaluating free-form textual answer correctness and pixel-level supporting evidence masks, along with Grove, an uncompensable geometric-mean joint metric, exposing a severe modality gap in aligning reasoning and visual evidence among frontier multimodal models.

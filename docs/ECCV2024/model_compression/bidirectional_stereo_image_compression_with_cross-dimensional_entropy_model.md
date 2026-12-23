@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 114a2b36821b7939
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bidirectional Stereo Image Compression with Cross-Dimensional Entropy Model
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.10632](https://arxiv.org/abs/2407.10632)  
 **Code**: [GitHub](https://github.com/LIUZhening111/BiSIC)  
 **Area**: Model Compression  
-**Keywords**: stereo image compression, bidirectional coding, 3D convolution, cross-dimensional entropy model, learned image compression
+**Keywords**: stereo image compression, bidirectional coding, 3D convolution, cross-dimensional entropy model, learned image compression  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/](https://en.papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/)  
 
 ## TL;DR
 

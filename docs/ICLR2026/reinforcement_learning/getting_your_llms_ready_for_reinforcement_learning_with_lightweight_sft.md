@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6d82a09273ae8a72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/) for clean math rendering, diagrams, and cross-venue search.
+
 # Getting Your LLMs Ready for Reinforcement Learning with Lightweight SFT
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6d82a09273ae8a72
 **Code**: [https://github.com/LXXXXR/AESL](https://github.com/LXXXXR/AESL)  
 **Area**: Reinforcement Learning / LLM Post-training  
 **Keywords**: cold-start SFT, RLVR, distribution forgetting, diversity early stopping, GRPO, mathematical reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/](https://en.papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/)  
 
 ## TL;DR
 This paper reveals that the "optimal SFT checkpoint" and the "best RL starting point" are inconsistent during the RL cold-start phase—models lose RL potential due to **distribution forgetting** even while evaluation scores are still rising. It proposes using diversity metrics (Entropy / self-BLEU) for early stopping and designs an adaptive weighted loss (AESL) at the token and sub-sequence levels to balance new pattern learning with base model distribution preservation.

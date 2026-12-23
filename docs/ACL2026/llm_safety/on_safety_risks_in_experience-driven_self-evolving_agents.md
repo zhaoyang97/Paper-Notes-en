@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6f69042504e92ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Safety Risks in Experience-Driven Self-Evolving Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.16968](https://arxiv.org/abs/2604.16968)  
 **Code**: None  
 **Area**: Robotics/Agent Safety  
-**Keywords**: Self-evolving Agents, Experience-driven, Safety degradation, Execution bias, Safety-utility trade-off
+**Keywords**: Self-evolving Agents, Experience-driven, Safety degradation, Execution bias, Safety-utility trade-off  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents/](https://en.papernotes.org/ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents/)  
 
 ## TL;DR
 

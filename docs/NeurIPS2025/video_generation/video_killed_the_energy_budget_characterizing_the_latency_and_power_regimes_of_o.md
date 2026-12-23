@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57f5fdb1bcf3751e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/video_killed_the_energy_budget_characterizing_the_latency_and_power_regimes_of_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/video_killed_the_energy_budget_characterizing_the_latency_and_power_regimes_of_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Killed the Energy Budget: Characterizing the Latency and Power Regimes of Open Text-to-Video Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19222](https://arxiv.org/abs/2509.19222)  
 **Code**: [GitHub](https://github.com/anonymized)  
 **Area**: Video Generation
-**Keywords**: Text-to-video generation, energy consumption analysis, latency benchmarking, diffusion models, sustainable AI
+**Keywords**: Text-to-video generation, energy consumption analysis, latency benchmarking, diffusion models, sustainable AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/video_killed_the_energy_budget_characterizing_the_latency_and_power_regimes_of_o/](https://en.papernotes.org/NeurIPS2025/video_generation/video_killed_the_energy_budget_characterizing_the_latency_and_power_regimes_of_o/)  
 
 ## TL;DR
 

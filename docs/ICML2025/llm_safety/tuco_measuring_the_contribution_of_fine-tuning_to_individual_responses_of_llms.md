@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff0e8ec9412ba076
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/tuco_measuring_the_contribution_of_fine-tuning_to_individual_responses_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/tuco_measuring_the_contribution_of_fine-tuning_to_individual_responses_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # TuCo: Measuring the Contribution of Fine-Tuning to Individual Responses of LLMs
 
 **Conference**: ICML2025  
 **arXiv**: [2506.23423](https://arxiv.org/abs/2506.23423)  
 **Code**: [github.com/FelipeNuti/tuning-contribution](https://github.com/FelipeNuti/tuning-contribution)  
 **Area**: LLM Analysis / AI Safety  
-**Keywords**: fine-tuning analysis, interpretability, jailbreak attacks, residual decomposition, internal Transformer representations
+**Keywords**: fine-tuning analysis, interpretability, jailbreak attacks, residual decomposition, internal Transformer representations  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/tuco_measuring_the_contribution_of_fine-tuning_to_individual_responses_of_llms/](https://en.papernotes.org/ICML2025/llm_safety/tuco_measuring_the_contribution_of_fine-tuning_to_individual_responses_of_llms/)  
 
 ## TL;DR
 

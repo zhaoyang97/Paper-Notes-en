@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 711c13b8b0160833
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/3drad_a_comprehensive_3d_radiology_medvqa_dataset_with_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/3drad_a_comprehensive_3d_radiology_medvqa_dataset_with_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-RAD: A Comprehensive 3D Radiology Med-VQA Dataset with Multi-Temporal Analysis and Diverse Diagnostic Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.11147](https://arxiv.org/abs/2506.11147)  
 **Code**: [https://github.com/Tang-xiaoxiao/3D-RAD](https://github.com/Tang-xiaoxiao/3D-RAD)  
 **Area**: Medical VQA / 3D Medical Image Understanding / Multimodal
-**Keywords**: 3D Med-VQA, CT imaging, multi-temporal reasoning, longitudinal diagnosis, benchmark
+**Keywords**: 3D Med-VQA, CT imaging, multi-temporal reasoning, longitudinal diagnosis, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/3drad_a_comprehensive_3d_radiology_medvqa_dataset_with_multi/](https://en.papernotes.org/NeurIPS2025/medical_imaging/3drad_a_comprehensive_3d_radiology_medvqa_dataset_with_multi/)  
 
 ## TL;DR
 This paper introduces 3D-RAD — the first large-scale 3D medical VQA benchmark, comprising 170K CT-based question-answer pairs across six clinical task categories (including a novel multi-temporal diagnosis task), accompanied by a 136K training set. The benchmark reveals critical deficiencies of existing VLMs in 3D temporal reasoning.

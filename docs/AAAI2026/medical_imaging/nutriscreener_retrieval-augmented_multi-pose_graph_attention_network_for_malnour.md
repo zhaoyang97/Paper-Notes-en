@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 14ade3ec27b1b3b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/nutriscreener_retrieval-augmented_multi-pose_graph_attention_network_for_malnour/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/nutriscreener_retrieval-augmented_multi-pose_graph_attention_network_for_malnour/) for clean math rendering, diagrams, and cross-venue search.
+
 # NutriScreener: Retrieval-Augmented Multi-Pose Graph Attention Network for Malnourishment Screening
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16566](https://arxiv.org/abs/2511.16566)  
 **Code**: [IAB-RUBRIC NutriScreener Toolkit](https://www.iab-rubric.org/resources/healthcare-datasets/nutriscreener)  
 **Area**: Medical Imaging / Nutritional Screening
-**Keywords**: Childhood malnutrition detection, multi-pose imaging, graph attention network, CLIP, retrieval augmentation, anthropometric prediction
+**Keywords**: Childhood malnutrition detection, multi-pose imaging, graph attention network, CLIP, retrieval augmentation, anthropometric prediction  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/nutriscreener_retrieval-augmented_multi-pose_graph_attention_network_for_malnour/](https://en.papernotes.org/AAAI2026/medical_imaging/nutriscreener_retrieval-augmented_multi-pose_graph_attention_network_for_malnour/)  
 
 ## TL;DR
 

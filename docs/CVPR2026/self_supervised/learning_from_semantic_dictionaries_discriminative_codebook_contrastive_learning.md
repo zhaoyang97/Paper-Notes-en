@@ -14,11 +14,15 @@ date: 2026-05-08
 content_hash: 8cda12ff963946dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Semantic Dictionaries: Discriminative Codebook Contrastive Learning for Unified Visual Representation and Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Estepa_Learning_from_Semantic_Dictionaries_Discriminative_Codebook_Contrastive_Learning_for_Unified_CVPR_2026_paper.html)  
 **Code**: https://github.com/ImaGonEs/LEASE  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/](https://en.papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/)  
 
 **Area**: Self-Supervised Learning / Unified Visual Representation and Generation  
 **Keywords**: Self-Supervised Learning, Codebook Contrastive, Unified Representation, Masked Reconstruction, VQGAN

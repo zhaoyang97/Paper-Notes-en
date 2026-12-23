@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 591dd6c2a289582f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/downscaling_intelligence_exploring_perception_and_reasoning_bottlenecks_in_small/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/downscaling_intelligence_exploring_perception_and_reasoning_bottlenecks_in_small/) for clean math rendering, diagrams, and cross-venue search.
+
 # Downscaling Intelligence: Exploring Perception and Reasoning Bottlenecks in Small VLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.17487](https://arxiv.org/abs/2511.17487)  
 **Code**: [https://web.stanford.edu/~markendo/projects/downscaling_intelligence](https://web.stanford.edu/~markendo/projects/downscaling_intelligence) (Project page available)  
 **Area**: Multimodal VLM / Small Language Models  
-**Keywords**: Multimodal Model Scaling, Perception Bottleneck, Reasoning Bottleneck, Visual Extraction Tuning, Small Models
+**Keywords**: Multimodal Model Scaling, Perception Bottleneck, Reasoning Bottleneck, Visual Extraction Tuning, Small Models  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/downscaling_intelligence_exploring_perception_and_reasoning_bottlenecks_in_small/](https://en.papernotes.org/CVPR2026/vlm_reasoning/downscaling_intelligence_exploring_perception_and_reasoning_bottlenecks_in_small/)  
 
 ## TL;DR
 This study systematically investigates the impact of LLM scaling on multimodal capabilities, finding that visual tasks—rather than LLM-dependent tasks—are most affected, and that perceptual degradation is as severe as reasoning degradation. The proposed Extract+Think method (Visual Extraction Tuning + Step-by-step Reasoning) enables a minimal model with 0.6B perception and 1.7B reasoning to outperform PrismCaptioner and LLaVA-OneVision-0.5B, which are up to 12 times larger.

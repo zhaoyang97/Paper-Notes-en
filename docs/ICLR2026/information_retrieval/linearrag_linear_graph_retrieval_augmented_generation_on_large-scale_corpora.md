@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 59672561f46f1295
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/) for clean math rendering, diagrams, and cross-venue search.
+
 # LinearRAG: Linear Graph Retrieval Augmented Generation on Large-scale Corpora
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 59672561f46f1295
 **Code**: [https://github.com/DEEP-PolyU/LinearRAG](https://github.com/DEEP-PolyU/LinearRAG)  
 **Area**: Information Retrieval / Graph-based RAG  
 **Keywords**: GraphRAG, relation-agnostic graph construction, multi-hop retrieval, Personalized PageRank, linear scalability  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/](https://en.papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/)  
 
 ## TL;DR
 LinearRAG identifies that performance bottlenecks in existing GraphRAG methods stem from unstable and expensive relationship extraction. It proposes a "Tri-Graph" that extracts only entities without relations, coupled with a two-stage retrieval process (semantic bridging for entity activation + global importance aggregation for passage retrieval). This approach reduces indexing time by 77% with zero LLM token consumption while outperforming all SOTA models across four benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f19014787cf68be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/) for clean math rendering, diagrams, and cross-venue search.
+
 # MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data and Training Recipes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_MiniCPM-V_4.5_Cooking_Efficient_MLLMs_via_Architecture_Data_and_Training_CVPR_2026_paper.html)  
 **Code**: Available (MiniCPM-V Code and Model, Official Open Source)  
 **Area**: Multimodal VLM / MLLM Efficiency  
-**Keywords**: Efficient MLLM, 3D-Resampler, Unified Document/OCR Learning, Hybrid Reinforcement Learning, Long Video Understanding
+**Keywords**: Efficient MLLM, 3D-Resampler, Unified Document/OCR Learning, Hybrid Reinforcement Learning, Long Video Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/](https://en.papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/)  
 
 ## TL;DR
 MiniCPM-V 4.5 utilizes a "Unified 3D-Resampler for visual token compression + Unified Document/OCR learning via dynamic corruption + Short-long dual-mode hybrid RL" approach to build a highly efficient and powerful 8B MLLM. It outperforms GPT-4o-latest and Qwen2.5-VL 72B with a score of 77.0 on OpenCompass, while requiring only ~10% of the inference time on VideoMME.

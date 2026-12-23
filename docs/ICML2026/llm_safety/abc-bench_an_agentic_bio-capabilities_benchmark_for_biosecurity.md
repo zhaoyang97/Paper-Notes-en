@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 458113980b5a6bb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/) for clean math rendering, diagrams, and cross-venue search.
+
 # ABC-Bench: An Agentic Bio-Capabilities Benchmark for Biosecurity
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.11150](https://arxiv.org/abs/2606.11150)  
 **Code**: To be confirmed (Tasks are cited by multiple vendors in the form of "Screening Evasion / Fragment Design / Liquid Handling Robot" in model cards)  
 **Area**: Safety  
-**Keywords**: Biosecurity, Dual-use risk, Agent benchmark, DNA synthesis screening, Wet-lab validation
+**Keywords**: Biosecurity, Dual-use risk, Agent benchmark, DNA synthesis screening, Wet-lab validation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/](https://en.papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/)  
 
 ## TL;DR
 ABC-Bench transforms the question "Can AI agents actually perform molecular biology?" into three automatically scorable tasks (designing DNA fragments, evading synthesis screening, and controlling liquid-handling robots for Gibson Assembly). Experiments show that eight frontier models exceed the median scores of PhD-level experts across all three tasks. Real-world wet-lab validation demonstrates that scripts written by o4-mini-high successfully assembled DNA on OpenTrons robots.

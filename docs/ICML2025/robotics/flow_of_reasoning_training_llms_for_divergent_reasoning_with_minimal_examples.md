@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 527847e2bbe3ae6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow of Reasoning: Training LLMs for Divergent Reasoning with Minimal Examples
 
 **Conference**: ICML2025  
 **arXiv**: [2406.05673](https://arxiv.org/abs/2406.05673)  
 **Code**: [Yu-Fangxu/FoR](https://github.com/Yu-Fangxu/FoR)  
 **Area**: Reinforcement Learning  
-**Keywords**: GFlowNet, Divergent Reasoning, Diverse Sampling, Few-Shot Fine-Tuning, Markov Flow, Trajectory Balance
+**Keywords**: GFlowNet, Divergent Reasoning, Diverse Sampling, Few-Shot Fine-Tuning, Markov Flow, Trajectory Balance  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/](https://en.papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/)  
 
 ## TL;DR
 

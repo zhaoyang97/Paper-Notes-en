@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 224e5bd056cfcbfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/) for clean math rendering, diagrams, and cross-venue search.
+
 # TDCNet: Spatio-Temporal Context Learning with Temporal Difference Convolution for Moving IRSTD
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.09352](https://arxiv.org/abs/2511.09352)  
 **Code**: [https://github.com/IVPLaboratory/TDCNet](https://github.com/IVPLaboratory/TDCNet)  
 **Area**: Remote Sensing / Infrared Small Target Detection  
-**Keywords**: Infrared small target detection, temporal difference convolution, re-parameterization, spatio-temporal attention, UAV
+**Keywords**: Infrared small target detection, temporal difference convolution, re-parameterization, spatio-temporal attention, UAV  
+**Web**: [https://en.papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/](https://en.papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/)  
 
 ## TL;DR
 This paper proposes TDCNet, which unifies temporal difference and 3D convolution into a single Temporal Difference Convolution (TDC). Through re-parameterization, TDC introduces zero additional inference overhead. Combined with TDC-guided spatio-temporal attention (TDCSTA), TDCNet achieves an F1 of 97.12% (AP50 93.83%) on the newly constructed IRSTD-UAV dataset, which contains 15,106 frames of real infrared UAV imagery.

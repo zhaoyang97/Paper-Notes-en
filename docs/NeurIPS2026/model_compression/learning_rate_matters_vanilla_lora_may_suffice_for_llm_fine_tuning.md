@@ -13,13 +13,17 @@ tags:
   - "Empirical Benchmark Re-evaluation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-Tuning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.04998](https://arxiv.org/abs/2602.04998)  
 **Code**: [https://github.com/yuang-lee/lr-matters-lora](https://github.com/yuang-lee/lr-matters-lora)  
 **Area**: Model Compression  
-**Keywords**: Low-Rank Adaptation, Learning Rate Sensitivity, Hyperparameter Tuning, Loss Curvature, Empirical Benchmark Re-evaluation
+**Keywords**: Low-Rank Adaptation, Learning Rate Sensitivity, Hyperparameter Tuning, Loss Curvature, Empirical Benchmark Re-evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/](https://en.papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/)  
 
 ## TL;DR
 Through a systematic audit of 64 published LoRA studies and extensive hyperparameter sweeps across diverse LLM scales, this paper demonstrates that vanilla LoRA matches advanced variants within a 1%–2% margin once learning rates are properly tuned, with optimal ranges explained by Hessian loss curvature.

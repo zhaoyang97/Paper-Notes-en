@@ -12,6 +12,9 @@ tags:
 content_hash: 973dce4d89c756cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 973dce4d89c756cf
 **Code**: [https://github.com/dfki-av/TRACE](https://github.com/dfki-av/TRACE)  
 **Area**: Time Series  
 **Keywords**: multivariate time series, anomaly detection, trajectory rendering, normal-reference retrieval, root-cause explanation  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult/](https://en.papernotes.org/AAAI2027/time_series/trace_training-free_visual_anomaly_detection_and_root-cause_explanation_for_mult/)  
 
 ## TL;DR
 

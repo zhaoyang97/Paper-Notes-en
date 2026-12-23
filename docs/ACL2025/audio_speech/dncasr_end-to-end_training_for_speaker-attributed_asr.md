@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3218a9a55080f86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/dncasr_end-to-end_training_for_speaker-attributed_asr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/dncasr_end-to-end_training_for_speaker-attributed_asr/) for clean math rendering, diagrams, and cross-venue search.
+
 # DNCASR: End-to-End Training for Speaker-Attributed ASR
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01916](https://arxiv.org/abs/2506.01916)  
 **Code**: None  
 **Area**: Speech  
-**Keywords**: speaker-attributed ASR, neural clustering, end-to-end training, multi-speaker meeting, overlapping speech
+**Keywords**: speaker-attributed ASR, neural clustering, end-to-end training, multi-speaker meeting, overlapping speech  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/dncasr_end-to-end_training_for_speaker-attributed_asr/](https://en.papernotes.org/ACL2025/audio_speech/dncasr_end-to-end_training_for_speaker-attributed_asr/)  
 
 ## TL;DR
 

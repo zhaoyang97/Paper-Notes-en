@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3821de6f204c730e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # GauSTAR: Gaussian Surface Tracking and Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.10283](https://arxiv.org/abs/2501.10283)  
 **Code**: [https://eth-ait.github.io/GauSTAR/](https://eth-ait.github.io/GauSTAR/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic Surface Reconstruction, 3D Gaussian Splatting, Topological Change, Surface Tracking, Scene Flow
+**Keywords**: Dynamic Surface Reconstruction, 3D Gaussian Splatting, Topological Change, Surface Tracking, Scene Flow  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/](https://en.papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/)  
 
 ## TL;DR
 GauSTAR proposes a "Gaussian Surface" representation that binds Gaussian primitives to a mesh surface. By handling topological changes through adaptive unbinding and re-meshing mechanisms, and incorporating surface-based scene flow initialization, it introduces the first unified framework that simultaneously achieves photorealistic rendering, accurate surface reconstruction, and reliable 3D tracking in dynamic scenes.

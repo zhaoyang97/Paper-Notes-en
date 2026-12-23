@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 37232e7ef2641c43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Feature Quantized Self-Attention for Fair Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 37232e7ef2641c43
 **Code**: To be confirmed  
 **Area**: LLM Safety / Fairness De-biasing  
 **Keywords**: Fairness, De-biasing, Self-Attention, Vector Quantization, Adversarial Autoencoder, Multi-attribute Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/)  
 
 ## TL;DR
 The authors propose MQAR: a lightweight plugin using "Vector Quantization + Adversarial Autoencoder" inserted before **frozen** LLM self-attention layers. Without modifying the backbone or accessing pre-training data, it filters sensitive attribute information (e.g., gender, race) from attention representations while keeping downstream accuracy loss below 0.4%.

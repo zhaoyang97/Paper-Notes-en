@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 09c341727b7adff0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Antidistillation Fingerprinting
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 09c341727b7adff0
 **Code**: https://github.com/YixuanEvenXu/antidistillation-fingerprinting  
 **Area**: Safety  
 **Keywords**: Model Fingerprinting, Antidistillation, Text Watermarking, Distillation Detection, Statistical Hypothesis Testing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/](https://en.papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/)  
 
 ## TL;DR
 This paper proposes Antidistillation Fingerprinting (ADFP), which utilizes a proxy student model to estimate which watermark tokens are most easily absorbed during the distillation process. This allows for more reliable detection of whether third-party models have been trained on teacher model outputs, without sacrificing the quality of the teacher's generation.

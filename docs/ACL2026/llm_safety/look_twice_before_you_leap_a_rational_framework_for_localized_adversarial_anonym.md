@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b2ecdb3ed22fb15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/look_twice_before_you_leap_a_rational_framework_for_localized_adversarial_anonym/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/look_twice_before_you_leap_a_rational_framework_for_localized_adversarial_anonym/) for clean math rendering, diagrams, and cross-venue search.
+
 # Look Twice before You Leap: A Rational Framework for Localized Adversarial Anonymization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2512.06713](https://arxiv.org/abs/2512.06713)  
 **Code**: [GitHub](https://github.com/SowingG2333/RLAA)  
 **Area**: AI Security / Privacy Protection  
-**Keywords**: Text Anonymization, Adversarial Game, Privacy Paradox, Local Deployment, Economic Rationality
+**Keywords**: Text Anonymization, Adversarial Game, Privacy Paradox, Local Deployment, Economic Rationality  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/look_twice_before_you_leap_a_rational_framework_for_localized_adversarial_anonym/](https://en.papernotes.org/ACL2026/llm_safety/look_twice_before_you_leap_a_rational_framework_for_localized_adversarial_anonym/)  
 
 ## TL;DR
 The authors propose the RLAA framework, which utilizes an Attacker-Arbitrator-Anonymizer architecture and Marginal Rate of Substitution (MRS) rationality constraints to solve the utility collapse issue when migrating adversarial text anonymization to local small models, achieving a privacy-utility balance superior to API-based solutions without requiring training.

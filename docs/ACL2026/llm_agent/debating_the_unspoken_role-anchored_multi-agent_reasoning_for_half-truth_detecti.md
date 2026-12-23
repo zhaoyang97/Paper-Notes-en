@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3ce849cd9f39c1a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 3ce849cd9f39c1a4
 **Code**: [https://github.com/tangyixuan/RADAR](https://github.com/tangyixuan/RADAR)  
 **Area**: LLM Agent  
 **Keywords**: Half-truth detection, Multi-agent debate, Omission reasoning, Role-anchoring, Adaptive termination  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/](https://en.papernotes.org/ACL2026/llm_agent/debating_the_unspoken_role-anchored_multi-agent_reasoning_for_half-truth_detecti/)  
 
 ## TL;DR
 

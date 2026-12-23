@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca92902b0530f6d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCoT: Persuasion-Augmented Chain of Thought for Detecting Fake News and Social Media Disinformation
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.06842](https://arxiv.org/abs/2506.06842)  
 **Code**: [Yes](https://github.com/ArkadiusDS/PCoT)  
 **Area**: LLM Reasoning  
-**Keywords**: Disinformation Detection, Chain of Thought, Persuasive Techniques, Zero-Shot Classification, Prompt Engineering
+**Keywords**: Disinformation Detection, Chain of Thought, Persuasive Techniques, Zero-Shot Classification, Prompt Engineering  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/](https://en.papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/)  
 
 ## TL;DR
 

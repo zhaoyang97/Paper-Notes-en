@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3870cb517abefc5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient RGB-D Scene Understanding via Multi-task Adaptive Learning and Cross-dimensional Feature Guidance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.07570](https://arxiv.org/abs/2603.07570)  
 **Code**: To be confirmed  
 **Area**: Image Segmentation / RGB-D Scene Understanding / Multi-Task Learning  
-**Keywords**: RGB-D Scene Understanding, Multi-Task Adaptive Learning, Cross-Dimensional Feature Guidance, Panoptic Segmentation, Efficient Fusion Encoder
+**Keywords**: RGB-D Scene Understanding, Multi-Task Adaptive Learning, Cross-Dimensional Feature Guidance, Panoptic Segmentation, Efficient Fusion Encoder  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/](https://en.papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/)  
 
 ## TL;DR
 An efficient RGB-D multi-task scene understanding network is proposed. It accelerates inference by utilizing redundant features in an improved fusion encoder, introduces a Normalized Focus Channel Layer (NFCL) and Context Feature Interaction Layer (CFIL) for cross-dimensional feature guidance, and designs a multi-task adaptive loss function to dynamically adjust task weights, achieving SOTA performance on NYUv2/SUN RGB-D/Cityscapes.

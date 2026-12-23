@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d63f452a8e899f6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiAnimate: Pose-Guided Image Animation Made Extensible
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_MultiAnimate_Pose-Guided_Image_Animation_Made_Extensible_CVPR_2026_paper.html)  
 **Code**: Project Page https://hyc001.github.io/MultiAnimate/ (Code TBD)  
 **Area**: Video Generation  
-**Keywords**: Pose-Guided Image Animation, Multi-Person Animation, Identity Consistency, Diffusion Transformer, Scalable Training
+**Keywords**: Pose-Guided Image Animation, Multi-Person Animation, Identity Consistency, Diffusion Transformer, Scalable Training  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/](https://en.papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/)  
 
 ## TL;DR
 MultiAnimate introduces a pair of modules, "Identifier Assigner + Identifier Adapter," into the Wan2.1 DiT video generation framework. By encoding tracking masks of each person into structured labels injected into the DiT and employing a training strategy of "randomly sampling identities from a learnable label bank," the model—trained only on dual-person data—consistently generates dance animations for 3 to 7 people with distinct identities and reasonable occlusions.

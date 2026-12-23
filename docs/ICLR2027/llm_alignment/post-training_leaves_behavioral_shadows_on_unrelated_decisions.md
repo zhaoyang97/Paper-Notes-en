@@ -13,6 +13,10 @@ tags:
 date: 2026-12-19
 content_hash: dfa6cbb7b7ca11d1
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post-Training Leaves Behavioral Shadows on Unrelated Decisions
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ content_hash: dfa6cbb7b7ca11d1
 **OpenReview**: [https://openreview.net/forum?id=cmznEFc4Wo](https://openreview.net/forum?id=cmznEFc4Wo)  
 **Code**: [https://github.com/myboker/ATD](https://github.com/myboker/ATD)  
 **Area**: Alignment & RLHF  
-**Keywords**: Post-Training, Behavioral Shadows, Active Taskless Distillation, Subliminal Learning, Capability Transfer
+**Keywords**: Post-Training, Behavioral Shadows, Active Taskless Distillation, Subliminal Learning, Capability Transfer  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/](https://en.papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/)  
 
 ## TL;DR
 This paper demonstrates that private post-training updates leave an observable "behavioral shadow" on ordinary, task-unrelated word choices, and introduces Active Taskless Distillation (ATD), which transfers coding, scientific QA, and commonsense reasoning capabilities to a same-ancestor student using only single greedy teacher tokens on near-tie prompts (+5.34 pp on HumanEval+ over an exact nuisance-matched control).

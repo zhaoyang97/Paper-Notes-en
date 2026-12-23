@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 226b3ad4e7b1372a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/graph_learning/knowledge_bridger_towards_training-free_missing_modality_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/graph_learning/knowledge_bridger_towards_training-free_missing_modality_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Bridger: Towards Training-Free Missing Modality Completion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19834](https://arxiv.org/abs/2502.19834)  
 **Code**: [https://github.com/Guanzhou-Ke/Knowledge-Bridger](https://github.com/Guanzhou-Ke/Knowledge-Bridger)  
 **Area**: Medical Images / Multimodal Learning  
-**Keywords**: Missing Modality Completion, Knowledge Graph, Training-Free, Large Multimodal Models, OOD Generalization
+**Keywords**: Missing Modality Completion, Knowledge Graph, Training-Free, Large Multimodal Models, OOD Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/graph_learning/knowledge_bridger_towards_training-free_missing_modality_completion/](https://en.papernotes.org/CVPR2025/graph_learning/knowledge_bridger_towards_training-free_missing_modality_completion/)  
 
 ## TL;DR
 This paper proposes Knowledge Bridger, a training-free framework for missing modality completion. By leveraging Large Multimodal Models (LMMs) to automatically mine multimodal knowledge and construct a knowledge graph, it guides the generation and ranking of missing modalities, surpassing existing methods in both general and medical OOD scenarios.

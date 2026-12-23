@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c2fe3fc3675c00a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-dimensional Analysis of Synthetic Data Selection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c2fe3fc3675c00a3
 **Code**: To be confirmed  
 **Area**: Learning Theory / High-dimensional Regression / Synthetic Data Augmentation  
 **Keywords**: Synthetic data selection, High-dimensional regression, Covariance matching, Random matrix theory, Data augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/](https://en.papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/)  
 
 ## TL;DR
 The study characterizes the test error of joint training with "training data + synthetic data" using high-dimensional ridgeless regression theory. It proves that **only covariance shift affects generalization, while mean shift surprisingly does not**, and derives an extremely simple synthetic data selection criterion—covariance matching—that matches or exceeds all recent CLIP-based screening methods in real-world image/text classification.

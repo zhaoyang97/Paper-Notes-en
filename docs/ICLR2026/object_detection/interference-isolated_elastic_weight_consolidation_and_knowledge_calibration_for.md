@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c9c205a648f57220
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interference-Isolated Elastic Weight Consolidation and Knowledge Calibration for Incremental Object Detection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c9c205a648f57220
 **Code**: TBD  
 **Area**: Incremental Object Detection / Continual Learning / Catastrophic Forgetting  
 **Keywords**: Incremental Object Detection, Elastic Weight Consolidation, Task Interference, Prototype Calibration, Semantic Drift  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/](https://en.papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/)  
 
 ## TL;DR
 Addressing the task knowledge conflict caused by "unlabeled past/future targets being treated as background" in Incremental Object Detection (IOD), this paper re-derives the Bayesian posterior of EWC to **explicitly subtract interference knowledge** (IKI-EWC) from parameter importance. It then retrains the classification head using learnable projection layers to compensate for prototype semantic drift (PKC), consistently outperforming SOTA on VOC/COCO.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77e44ba86f9748d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/towards_cognitively-faithful_decision-making_models_to_improve_ai_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/towards_cognitively-faithful_decision-making_models_to_improve_ai_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Cognitively-Faithful Decision-Making Models to Improve AI Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ziP9zetlLp](https://openreview.net/forum?id=ziP9zetlLp)  
 **Code**: https://github.com/vijaykeswani/Cognitively-Faithful-Decision-Models (Available)  
 **Area**: Interpretability / Alignment RLHF / Preference Modeling  
-**Keywords**: Cognitive Faithfulness, Decision Modeling, Axiomatization, Preference Learning, Kidney Allocation
+**Keywords**: Cognitive Faithfulness, Decision Modeling, Axiomatization, Preference Learning, Kidney Allocation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/towards_cognitively-faithful_decision-making_models_to_improve_ai_alignment/](https://en.papernotes.org/ICLR2026/interpretability/towards_cognitively-faithful_decision-making_models_to_improve_ai_alignment/)  
 
 ## TL;DR
 Starting from a set of "weak axioms," the authors derive a class of **two-stage decision models** (first applying learnable editing rules to each feature, then using a fixed aggregation rule for dominance testing). This allows the learned preference models to maintain interpretability while faithfully reproducing the cognitive processes humans use in heuristics (such as thresholds and counting) for pairwise comparisons, achieving "comparable accuracy with superior interpretability" on moral judgment data for kidney allocation.

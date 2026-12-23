@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29f6aa46fb479813
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAIRS-Former: Spatio-Temporal Attention with Interleaved Recursive Structure Transformer for Offline Multi-Task Multi-Agent Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Biz1vpQeLI](https://openreview.net/forum?id=Biz1vpQeLI)  
 **Code**: [https://github.com/Jiwonjeon9603/Stairs-Former](https://github.com/Jiwonjeon9603/Stairs-Former)  
 **Area**: Reinforcement Learning  
-**Keywords**: Offline Multi-Agent RL, Multi-Task Generalization, Transformer, Spatiotemporal Attention, Partial Observability
+**Keywords**: Offline Multi-Agent RL, Multi-Task Generalization, Transformer, Spatiotemporal Attention, Partial Observability  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/](https://en.papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/)  
 
 ## TL;DR
 Addressing the issue in offline multi-task multi-agent reinforcement learning (MT-MARL) where existing Transformers underutilize attention and fail to exploit historical information, STAIRS-Former reconstructs the architecture with a "recursive spatial Transformer + dual-time scale history module + token dropout." This refocuses attention on key entities and historical tokens, increasing the average win rate on benchmarks like SMAC / SMAC-v2 from 57.2% (HiSSD) to 67.4%, setting a new SOTA.

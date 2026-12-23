@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a719e421bf480c17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/multi-scale_finetuning_for_encoder-based_time_series_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/multi-scale_finetuning_for_encoder-based_time_series_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Scale Finetuning for Encoder-based Time Series Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.14087](https://arxiv.org/abs/2506.14087)  
 **Code**: [https://github.com/zqiao11/MSFT](https://github.com/zqiao11/MSFT)  
 **Area**: Time Series / Foundation Model Fine-tuning
-**Keywords**: Time series foundation models, multi-scale modeling, fine-tuning, causal inference, parameter-efficient fine-tuning
+**Keywords**: Time series foundation models, multi-scale modeling, fine-tuning, causal inference, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/multi-scale_finetuning_for_encoder-based_time_series_foundation_models/](https://en.papernotes.org/NeurIPS2025/time_series/multi-scale_finetuning_for_encoder-based_time_series_foundation_models/)  
 
 ## TL;DR
 

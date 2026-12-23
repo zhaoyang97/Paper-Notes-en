@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: aff3ffd1d5722b86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/sparse_task_vector_mixup_wsi_prognosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/sparse_task_vector_mixup_wsi_prognosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEPH: Sparse Task Vector Mixup with Hypernetworks for Efficient Knowledge Transfer in WSI Prognosis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.10526](https://arxiv.org/abs/2603.10526)  
 **Code**: [GitHub](https://github.com/liupei101/STEPH)  
 **Area**: Medical Imaging / Computational Pathology  
-**Keywords**: Whole Slide Images (WSI), Survival Analysis, Cross-cancer Knowledge Transfer, Task Vectors, Hypernetworks, Model Merging
+**Keywords**: Whole Slide Images (WSI), Survival Analysis, Cross-cancer Knowledge Transfer, Task Vectors, Hypernetworks, Model Merging  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/sparse_task_vector_mixup_wsi_prognosis/](https://en.papernotes.org/CVPR2026/medical_imaging/sparse_task_vector_mixup_wsi_prognosis/)  
 
 ## TL;DR
 

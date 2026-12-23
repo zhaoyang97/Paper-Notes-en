@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 626dc45296d6613d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mobile-GS: Real-time Gaussian Splatting for Mobile Devices
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 626dc45296d6613d
 **Code**: [https://xiaobiaodu.github.io/mobile-gs-project/](https://xiaobiaodu.github.io/mobile-gs-project/)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Real-time rendering, Mobile deployment, Order-independent rendering, Model compression  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/](https://en.papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
 
 ## TL;DR
 Mobile-GS incorporates a suite of five techniques—"depth-aware order-independent rendering, neural view enhancement, first-order SH distillation, neural vector quantization, and contribution pruning"—to compress 3DGS to 4.6 MB and achieve 1100+ FPS on desktop. It marks the first implementation of real-time Gaussian Splatting at 116 FPS on a Snapdragon 8 Gen 3 mobile device.

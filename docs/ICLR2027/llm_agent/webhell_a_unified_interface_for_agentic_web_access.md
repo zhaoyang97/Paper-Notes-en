@@ -14,13 +14,17 @@ content_hash: 686bec8f31f051b7
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/) for clean math rendering, diagrams, and cross-venue search.
+
 # Web$hell: A Unified Interface for Agentic Web Access
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.13416](https://arxiv.org/abs/2610.13416)  
 **OpenReview**: [https://openreview.net/forum?id=CByAJ2zQdl](https://openreview.net/forum?id=CByAJ2zQdl)  
 **Area**: LLM Agent  
-**Keywords**: Web Agent, Unified Interface, Addressable Objects, Stateful Cache, Webpage Compilation
+**Keywords**: Web Agent, Unified Interface, Addressable Objects, Stateful Cache, Webpage Compilation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/](https://en.papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/)  
 
 ## TL;DR
 This paper introduces Web$hell, a unified web access interface that deterministically compiles live webpages into addressable, context-linked information and action objects via WebContract, WebCompiler, and WebCache, outperforming strong baselines across six web search, navigation, and deep research benchmarks at lower cost.

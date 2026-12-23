@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60bd0986000804bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # SO-Bench: A Structural Output Evaluation of Multimodal LLM
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_SO-Bench_A_Structural_Output_Evaluation_of_Multimodal_LLM_CVPR_2026_paper.html)  
 **Code**: https://github.com/apple/ml-sobench  
 **Area**: Multimodal VLM  
-**Keywords**: Structured output, JSON Schema, Multimodal evaluation benchmark, Information extraction, Agentic tool calling
+**Keywords**: Structured output, JSON Schema, Multimodal evaluation benchmark, Information extraction, Agentic tool calling  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/](https://en.papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/)  
 
 ## TL;DR
 This is the first benchmark proposed by Apple to systematically evaluate the capability of Multimodal Large Language Models (MLLMs) to convert visual inputs into structured outputs conforming to predefined JSON Schemas. Using a three-stage automated annotation pipeline, SO-Bench constructs 1.8K "Image–Schema–Instruction" triplets from 112K images across four domains and 6.5K JSON Schemas. Accompanied by a three-level evaluation metric, it reveals a significant performance gap where even the strongest model, Gemini-2.5-Pro, achieves an exact match accuracy of only 18.9%.

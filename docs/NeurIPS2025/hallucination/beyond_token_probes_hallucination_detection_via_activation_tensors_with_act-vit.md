@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c6b95da6cb36ba22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Token Probes: Hallucination Detection via Activation Tensors with ACT-ViT
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.00296](https://arxiv.org/abs/2510.00296)  
 **Code**: [https://github.com/BarSGuy/ACT-ViT](https://github.com/BarSGuy/ACT-ViT)  
 **Area**: Hallucination Detection
-**Keywords**: Hallucination Detection, Activation Tensors, Vision Transformer, Cross-Model Generalization, Probing
+**Keywords**: Hallucination Detection, Activation Tensors, Vision Transformer, Cross-Model Generalization, Probing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/](https://en.papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/)  
 
 ## TL;DR
 This paper organizes all hidden-layer activations of an LLM into an "activation tensor" (layers × tokens × hidden dimension), treats it analogously to an image, and processes it with a ViT-based architecture (ACT-ViT) that supports joint training across multiple LLMs. The method consistently outperforms conventional probing approaches across 15 LLM–dataset combinations and demonstrates strong zero-shot/few-shot transfer to unseen datasets and unseen LLMs.

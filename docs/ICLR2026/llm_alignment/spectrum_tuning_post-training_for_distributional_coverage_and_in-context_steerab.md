@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36e91955c8b97955
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectrum Tuning: Post-Training for Distributional Coverage and In-Context Steerability
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.06084](https://arxiv.org/abs/2510.06084)  
 **Code**: [GitHub](https://github.com/tsor13/spectrum)  
 **Area**: Signal Communication  
-**Keywords**: Post-training, Distributional Coverage, In-context Steerability, Meta-learning, Language Models
+**Keywords**: Post-training, Distributional Coverage, In-context Steerability, Meta-learning, Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab/](https://en.papernotes.org/ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab/)  
 
 ## TL;DR
 

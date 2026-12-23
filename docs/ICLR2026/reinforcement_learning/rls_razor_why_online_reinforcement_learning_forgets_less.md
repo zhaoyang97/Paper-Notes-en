@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4e6451edff35d1fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL's Razor: Why Online Reinforcement Learning Forgets Less
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 4e6451edff35d1fa
 **Code**: Not released  
 **Area**: Reinforcement Learning / Continual Learning Theory  
 **Keywords**: Online Reinforcement Learning, Catastrophic Forgetting, KL Divergence, Policy Gradient, Continual Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/)  
 
 ## TL;DR
 This paper discovers that the KL divergence between the base model and the fine-tuned model on the new task distribution can predict catastrophic forgetting. It explains why on-policy RL, compared to SFT, tends to find high-reward solutions closer to the original policy, thereby forgetting less when learning new tasks.

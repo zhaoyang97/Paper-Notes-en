@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6a4dec9153066292
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Scores Learn Geometry: Rate Separations under the Manifold Hypothesis
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24912](https://arxiv.org/abs/2509.24912)  
 **Code**: None  
 **Area**: Diffusion Model Theory  
-**Keywords**: Score Learning, Manifold Hypothesis, Geometric Learning, Distribution Learning, Rate Separation, Uniform Sampling
+**Keywords**: Score Learning, Manifold Hypothesis, Geometric Learning, Distribution Learning, Rate Separation, Uniform Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/](https://en.papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/)  
 
 ## TL;DR
 This work reveals the scale separation between geometric and distributional information in score learning under the manifold hypothesis—manifold geometric information intensity is $\Theta(\sigma^{-2})$, which is $O(\sigma^{-2})$ times stronger than distributional information. This proves that the success of diffusion models primarily stems from learning the data manifold rather than the full distribution, and proposes a one-line code modification to generate uniform distributions on the manifold.

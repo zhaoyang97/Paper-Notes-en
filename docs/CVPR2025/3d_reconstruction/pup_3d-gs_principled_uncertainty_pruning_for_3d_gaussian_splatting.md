@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44a2f46ebe97ff30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/pup_3d-gs_principled_uncertainty_pruning_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/pup_3d-gs_principled_uncertainty_pruning_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # PUP 3D-GS: Principled Uncertainty Pruning for 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.10219](https://arxiv.org/abs/2406.10219)  
 **Code**: [Project Page](https://pup3dgs.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, model pruning, Fisher Information Matrix, uncertainty estimation, scene compression
+**Keywords**: 3D Gaussian Splatting, model pruning, Fisher Information Matrix, uncertainty estimation, scene compression  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/pup_3d-gs_principled_uncertainty_pruning_for_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/pup_3d-gs_principled_uncertainty_pruning_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 

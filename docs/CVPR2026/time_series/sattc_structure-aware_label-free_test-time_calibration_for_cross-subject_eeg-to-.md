@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9225377e6de8d1fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/) for clean math rendering, diagrams, and cross-venue search.
+
 # SATTC: Structure-Aware Label-Free Test-Time Calibration for Cross-Subject EEG-to-Image Retrieval
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20738](https://arxiv.org/abs/2603.20738)  
 **Code**: [https://github.com/QunjieHuang/SATTC-CVPR2026](https://github.com/QunjieHuang/SATTC-CVPR2026)  
 **Area**: Time Series  
-**Keywords**: EEG decoding, Cross-subject retrieval, Label-free calibration, hubness mitigation, Similarity matrix
+**Keywords**: EEG decoding, Cross-subject retrieval, Label-free calibration, hubness mitigation, Similarity matrix  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/](https://en.papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/)  
 
 ## TL;DR
 

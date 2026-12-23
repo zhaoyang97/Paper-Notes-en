@@ -11,12 +11,17 @@ tags:
   - Runtime failure monitoring
 content_hash: af5b7b67b6e67f21
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies
 
 **Conference**: AAAI 2027 (author-reported; not independently verified)  
 **arXiv**: [2612.02664](https://arxiv.org/abs/2612.02664)  
 **Area**: Robotics  
 **Keywords**: diffusion policies, action chunking, runtime failure monitoring, prefix-conditional evaluation, selective deferral  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion/](https://en.papernotes.org/AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion/)  
 
 ## TL;DR
 

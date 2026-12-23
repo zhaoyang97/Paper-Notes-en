@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cfeb01fb56b49c4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/enhancing_learning_with_noisy_labels_via_rockafellian_relaxation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/enhancing_learning_with_noisy_labels_via_rockafellian_relaxation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Learning with Noisy Labels via Rockafellian Relaxation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: cfeb01fb56b49c4f
 **Code**: To be confirmed  
 **Area**: Optimization / Learning with Noisy Labels  
 **Keywords**: Noisy Labels, Loss Reweighting, Rockafellian Relaxation, Distributionally Robust Optimization, Adversarial Training  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/enhancing_learning_with_noisy_labels_via_rockafellian_relaxation/](https://en.papernotes.org/ICLR2026/optimization/enhancing_learning_with_noisy_labels_via_rockafellian_relaxation/)  
 
 ## TL;DR
 This paper proposes the Rockafellian Relaxation Method (RRM), which wraps any supervised training loss into a reweightable min-min optimization problem. By automatically downweighting suspicious high-loss samples, it enhances the robustness of classification models in real-world noise, synthetic noise, and partial adversarial perturbation scenarios.

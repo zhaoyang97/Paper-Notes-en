@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4d3bbdb19419c3fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Cure Newton for Unlearning Neural Networks? An Empirical Study from the Hessian Perspective
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dHz2LBCyTh](https://openreview.net/forum?id=dHz2LBCyTh)  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Second-order Unlearning, Newton's Method, Hessian Degeneracy, Cubic Regularization
+**Keywords**: Machine Unlearning, Second-order Unlearning, Newton's Method, Hessian Degeneracy, Cubic Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/](https://en.papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/)  
 
 ## TL;DR
 This paper discovers that Newton unlearning fails on real-world neural networks and LLMs due to Hessian degeneracy (a large number of zero/negative eigenvalues). It proposes CuReNU, based on cubic regularization, and its stochastic Hessian-free variant CuReNUS. These methods automatically determine the damping factor $\gamma$, guarantee convergence to second-order stationary points, and achieve unlearning performance comparable to SOTA empirical methods across batch, sequential, and LLM-scale unlearning tasks.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 66c98fa9fa57c1f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # IonCast: A Deep Learning Framework for Forecasting Ionospheric Dynamics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.15004](https://arxiv.org/abs/2511.15004)  
 **Code**: [GitHub](https://github.com/FrontierDevelopmentLab/2025-HL-Ionosphere)  
 **Area**: Time Series / Space Weather
-**Keywords**: Ionospheric forecasting, TEC, Graph Neural Network, GraphCast, Spatiotemporal prediction, Space weather
+**Keywords**: Ionospheric forecasting, TEC, Graph Neural Network, GraphCast, Spatiotemporal prediction, Space weather  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/](https://en.papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/)  
 
 ## TL;DR
 This paper proposes IonCast, a framework comprising a GraphCast-based GNN model and a ConvLSTM baseline that integrates multi-source heterogeneous space weather data (TEC maps, solar wind, geomagnetic indices, orbital mechanics, etc.) for global spatiotemporal forecasting of ionospheric total electron content (TEC). IonCast outperforms persistence baselines and the IRI empirical model under geomagnetic storm conditions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dafcd894a3ea6d13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # SACB-Net: Spatial-Awareness Convolutions for Medical Image Registration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19592](https://arxiv.org/abs/2503.19592)  
 **Code**: [https://github.com/x-xc/SACB_Net](https://github.com/x-xc/SACB_Net)  
 **Area**: Medical Image  
-**Keywords**: Medical image registration, spatial-adaptive convolutions, pyramid flow estimation, deformation field, 3D registration
+**Keywords**: Medical image registration, spatial-adaptive convolutions, pyramid flow estimation, deformation field, 3D registration  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/](https://en.papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/)  
 
 ## TL;DR
 

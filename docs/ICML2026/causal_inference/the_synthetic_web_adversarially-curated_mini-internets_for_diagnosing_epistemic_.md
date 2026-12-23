@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2d3d094ab962f9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Synthetic Web: Adversarially-Curated Mini-Internets for Diagnosing Epistemic Weaknesses of Language Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.00801](https://arxiv.org/abs/2603.00801)  
 **Code**: None (Not provided in the paper)  
 **Area**: Language Agents / Web Agents / Benchmarking / Adversarial Robustness  
-**Keywords**: Synthetic Web, Honeypot Injection, Positional Anchoring, Miscalibration, Epistemic Humility
+**Keywords**: Synthetic Web, Honeypot Injection, Positional Anchoring, Miscalibration, Epistemic Humility  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/](https://en.papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/)  
 
 ## TL;DR
 This paper constructs a procedurally generated "Synthetic Web" environment. By injecting a single high-credibility honeypot misinformation piece at search rank 0, it causally demonstrates that the accuracy of frontier LLM agents like GPT-5 plummets from 65% to 18% under a 1/1000 adversarial contamination. Notably, models do not increase search efforts and continue to answer with high confidence, revealing a deep-seated "positional anchoring" failure mode.

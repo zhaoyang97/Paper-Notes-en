@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ba146348b78a43d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Disparate Benefits of Deep Ensembles
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.13831](https://arxiv.org/abs/2410.13831)  
 **Code**: None  
 **Area**: AI Safety / Algorithmic Fairness  
-**Keywords**: Deep Ensembles, Algorithmic Fairness, Prediction Diversity, Model Calibration, Post-processing
+**Keywords**: Deep Ensembles, Algorithmic Fairness, Prediction Diversity, Model Calibration, Post-processing  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/](https://en.papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/)  
 
 ## TL;DR
 Through large-scale empirical studies on facial analysis and medical imaging datasets, this paper reveals a neglected phenomenon—the "disparate benefits effect": while Deep Ensembles improve overall performance, they **disproportionately** benefit different protected groups (often favoring already advantaged groups), thereby undermining group fairness. The authors further attribute the root cause of this to **disparities in predictive diversity across groups** and demonstrate that the classic Hardt Post-Processing (HPP) can effectively repair fairness while preserving performance gains.

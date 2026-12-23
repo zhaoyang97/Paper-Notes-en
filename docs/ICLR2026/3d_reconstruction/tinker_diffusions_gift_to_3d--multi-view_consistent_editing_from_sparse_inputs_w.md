@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f5eafffa83c7591
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # TINKER: Diffusion's Gift to 3D--Multi-View Consistent Editing From Sparse Inputs without Per-Scene Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j7Vt2lp2jX](https://openreview.net/forum?id=j7Vt2lp2jX)  
 **Code**: Will be released after acceptance  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multi-view consistent editing, 3DGS editing, diffusion models, sparse views, scene completion
+**Keywords**: Multi-view consistent editing, 3DGS editing, diffusion models, sparse views, scene completion  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/](https://en.papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/)  
 
 ## TL;DR
 TINKER transforms large-scale 2D image editing models and video diffusion models into a 3D-oriented multi-view consistent editing pipeline. It generates dense consistent views from one or a few edited reference images and completes high-quality 3DGS editing without requiring per-scene optimization of the editing model.

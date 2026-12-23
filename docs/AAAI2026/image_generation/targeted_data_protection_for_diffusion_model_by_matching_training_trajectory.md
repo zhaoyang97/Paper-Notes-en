@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46edd9c8c7398f9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Targeted Data Protection for Diffusion Model by Matching Training Trajectory
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.10433](https://arxiv.org/abs/2512.10433)  
 **Code**: N/A  
 **Area**: Image Generation / AI Security
-**Keywords**: Diffusion model data protection, training trajectory matching, adversarial perturbation, dataset distillation, targeted protection
+**Keywords**: Diffusion model data protection, training trajectory matching, adversarial perturbation, dataset distillation, targeted protection  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/](https://en.papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/)  
 
 ## TL;DR
 TAFAP achieves, for the first time, effective Targeted Data Protection (TDP) for diffusion models by generating adversarial perturbations via training trajectory matching, redirecting unauthorized fine-tuning outputs toward a user-specified target concept while maintaining high image quality.

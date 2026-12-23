@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 144168e5ecace988
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # C3TG: Conflict-aware, Composite, and Collaborative Controlled Text Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09292](https://arxiv.org/abs/2511.09292)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: controlled text generation, multi-attribute control, KL divergence, energy function, conflict resolution
+**Keywords**: controlled text generation, multi-attribute control, KL divergence, energy function, conflict resolution  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/](https://en.papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/)  
 
 ## TL;DR
 This paper proposes the C3TG framework, which achieves fine-grained multi-attribute controllable text generation through a two-stage approach: in the generation stage, weighted KL divergence is used to fuse attribute distributions and adjust token probabilities; in the optimization stage, an energy function (combining classifier scores and conflict penalty terms) drives iterative rewriting via a Feedback Agent. C3TG achieves 90.4% attribute accuracy across 17 attribute subcategories while substantially reducing toxicity.

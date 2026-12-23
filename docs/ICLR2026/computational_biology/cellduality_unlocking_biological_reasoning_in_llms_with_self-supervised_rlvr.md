@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84dd58d0f796ab98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # CellDuality: Unlocking Biological Reasoning in LLMs with Self-Supervised RLVR
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I4meJN28Ol](https://openreview.net/forum?id=I4meJN28Ol)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Computational Biology / Self-Supervised Reinforcement Learning  
-**Keywords**: Single-cell Reasoning, RLVR, Task Duality, Self-Supervised Reward, GRPO
+**Keywords**: Single-cell Reasoning, RLVR, Task Duality, Self-Supervised Reward, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/](https://en.papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/)  
 
 ## TL;DR
 CellDuality organizes four types of single-cell biological reasoning tasks into a unified framework and utilizes "complementary task duality"—where the model forward-predicts a biological outcome and then reversely reconstructs the original input conditions from that outcome, using reconstruction fidelity as an intrinsic reward—to perform RLVR alignment without any ground-truth labels. This enables a 3B Llama model to achieve SOTA on tasks such as cell type annotation, drug sensitivity classification, and perturbation response generation, narrowing the gap with the "supervised RLVR oracle" by 35–56% on OOD perturbation prediction.

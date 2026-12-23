@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a800f8a5b7a50af7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/inscal_calibrated_multi-source_fully_test-time_prompt_tuning_for_object_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/inscal_calibrated_multi-source_fully_test-time_prompt_tuning_for_object_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # InsCal: Calibrated Multi-Source Fully Test-Time Prompt Tuning for Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Que_InsCal_Calibrated_Multi-Source_Fully_Test-Time_Prompt_Tuning_for_Object_Detection_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Object Detection / Test-Time Adaptation  
-**Keywords**: Test-time prompt tuning, cross-domain object detection, model calibration, entropy minimization, vision-language models
+**Keywords**: Test-time prompt tuning, cross-domain object detection, model calibration, entropy minimization, vision-language models  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/inscal_calibrated_multi-source_fully_test-time_prompt_tuning_for_object_detectio/](https://en.papernotes.org/CVPR2026/object_detection/inscal_calibrated_multi-source_fully_test-time_prompt_tuning_for_object_detectio/)  
 
 ## TL;DR
 This paper extends test-time prompt tuning (TPT) from classification to text-driven object detection and identifies that entropy minimization leads to overconfidence and miscalibration. Consequently, the authors propose InsCal, which aggregates multi-domain knowledge through multi-source prompt tuning, narrows domain gaps via text-guided style augmentation, and suppresses overconfidence using instance-level calibration entropy. On cross-domain detection benchmarks, InsCal reduces the Detection Expected Calibration Error (D-ECE) from approximately 20% to 10% while improving mAP.

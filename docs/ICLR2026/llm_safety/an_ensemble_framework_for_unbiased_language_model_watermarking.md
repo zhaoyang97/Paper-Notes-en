@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 41293107b6a94b5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/an_ensemble_framework_for_unbiased_language_model_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/an_ensemble_framework_for_unbiased_language_model_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Ensemble Framework for Unbiased Language Model Watermarking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iZ7i2y1YxO](https://openreview.net/forum?id=iZ7i2y1YxO)  
 **Area**: AI Security / LLM Watermarking  
 **Keywords**: Unbiased watermarking, ensemble framework, logits reweighting, signal detection, robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/an_ensemble_framework_for_unbiased_language_model_watermarking/](https://en.papernotes.org/ICLR2026/llm_safety/an_ensemble_framework_for_unbiased_language_model_watermarking/)  
 
 ## TL;DR
 This paper proposes ENS, an ensemble framework that **concatenates and compounds** multiple unbiased logits watermarks with independent keys. By injecting a subtle, imperceptible weak signal at each layer and aggregating scores from $n$ keys at the detection end, the SNR is boosted by approximately $\sqrt{n}$. This significantly enhances detection power and robustness against rewriting while strictly keeping the output distribution unchanged (unbiased).

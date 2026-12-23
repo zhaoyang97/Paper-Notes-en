@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7eadabd5898ff31c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/panoptic_captioning_an_equivalence_bridge_for_image_and_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/panoptic_captioning_an_equivalence_bridge_for_image_and_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Panoptic Captioning: An Equivalence Bridge for Image and Text
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16334](https://arxiv.org/abs/2505.16334)  
 **Code**: [https://visual-ai.github.io/pancap/](https://visual-ai.github.io/pancap/)  
 **Area**: Image Segmentation
-**Keywords**: panoptic captioning, minimum text equivalence, PancapScore, PancapChain, grounding
+**Keywords**: panoptic captioning, minimum text equivalence, PancapScore, PancapChain, grounding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/panoptic_captioning_an_equivalence_bridge_for_image_and_text/](https://en.papernotes.org/NeurIPS2025/segmentation/panoptic_captioning_an_equivalence_bridge_for_image_and_text/)  
 
 ## TL;DR
 

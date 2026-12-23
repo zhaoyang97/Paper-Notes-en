@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eee5c22d5d06d3ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/beyond_sunk_costs_boosting_llm_pre-training_efficiency_via_orthogonal_growth_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/beyond_sunk_costs_boosting_llm_pre-training_efficiency_via_orthogonal_growth_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Sunk Costs: Boosting LLM Pre-training Efficiency via Orthogonal Growth of Mixture-of-Experts
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: eee5c22d5d06d3ee
 **Code**: None  
 **Area**: LLM Pre-training  
 **Keywords**: MoE Model Growth, Checkpoint Recycling, Efficient Pre-training, Orthogonal Expansion, Sunk Costs  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/beyond_sunk_costs_boosting_llm_pre-training_efficiency_via_orthogonal_growth_of_/](https://en.papernotes.org/ICML2026/llm_efficiency/beyond_sunk_costs_boosting_llm_pre-training_efficiency_via_orthogonal_growth_of_/)  
 
 ## TL;DR
 

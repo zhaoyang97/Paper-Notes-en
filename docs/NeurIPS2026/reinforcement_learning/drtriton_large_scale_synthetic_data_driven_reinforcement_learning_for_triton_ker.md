@@ -12,12 +12,16 @@ tags:
   - "Decoupled Reward Policy Optimization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRTriton: Large-Scale Synthetic Data Driven Reinforcement Learning for Triton Kernel Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.21465](https://arxiv.org/abs/2603.21465)  
 **Area**: Reinforcement Learning  
-**Keywords**: Triton Kernel Generation, Reinforcement Learning, Synthetic Data, Constraint Satisfaction Problem, Decoupled Reward Policy Optimization
+**Keywords**: Triton Kernel Generation, Reinforcement Learning, Synthetic Data, Constraint Satisfaction Problem, Decoupled Reward Policy Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/)  
 
 ## TL;DR
 DRTriton establishes a scalable framework that synthesizes shape-valid PyTorch programs via the CSP-DAG algorithm and employs curriculum reinforcement learning with decoupled correctness and speed rewards (DRPO), enabling a 7B language model to achieve speedups on 92% of KernelBench Level 2 tasks.

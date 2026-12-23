@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff57c8204ff49794
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/position_zeroth-order_optimization_in_deep_learning_is_underexplored_not_underpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/position_zeroth-order_optimization_in_deep_learning_is_underexplored_not_underpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Zeroth-Order Optimization in Deep Learning Is Underexplored, Not Underpowered
 
 **Conference**: ICML2026 Spotlight  
 **arXiv**: [2605.15622](https://arxiv.org/abs/2605.15622)  
 **Code**: To be confirmed  
 **Area**: Optimization  
-**Keywords**: Zeroth-order optimization, variance control, subspace optimization, distributed training, forward gradient
+**Keywords**: Zeroth-order optimization, variance control, subspace optimization, distributed training, forward gradient  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/position_zeroth-order_optimization_in_deep_learning_is_underexplored_not_underpo/](https://en.papernotes.org/ICML2026/interpretability/position_zeroth-order_optimization_in_deep_learning_is_underexplored_not_underpo/)  
 
 ## TL;DR
 This is a position paper where the authors argue that Zeroth-Order (ZO) optimization in deep learning is "underexplored" rather than "underpowered." They present six claims (P1–P6) across three main axes: algorithms, systems, and evaluation. Their core stance is that by moving away from the paradigm of "full-space element-wise estimators" toward subspace/spectral domain estimation, leveraging system-level dividends of forward-only unidirectional flows, and adopting de-confounded evaluation protocols, ZO can evolve from a niche tool for memory-efficient fine-tuning into a scalable training paradigm.

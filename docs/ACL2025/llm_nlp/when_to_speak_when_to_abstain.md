@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60c4ecb1e0883c75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/) for clean math rendering, diagrams, and cross-venue search.
+
 # When to Speak, When to Abstain: Contrastive Decoding with Abstention
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12527](https://arxiv.org/abs/2412.12527)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: contrastive decoding, abstention, knowledge conflict, parametric vs contextual, training-free
+**Keywords**: contrastive decoding, abstention, knowledge conflict, parametric vs contextual, training-free  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/](https://en.papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/)  
 
 ## TL;DR
 Proposes CDA (Contrastive Decoding with Abstention), a training-free decoding method. By using entropy-calibrated uncertainty estimation, CDA enables LLMs to generate correct answers when parametric/contextual knowledge is available, and to actively abstain when both are unreliable, covering all four knowledge availability scenarios.

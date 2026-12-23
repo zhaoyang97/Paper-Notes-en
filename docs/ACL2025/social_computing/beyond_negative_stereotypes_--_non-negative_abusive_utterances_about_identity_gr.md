@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4df6fa372d4d0179
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Negative Stereotypes -- Non-Negative Abusive Utterances about Identity Groups and Their Semantic Variants
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Others (Hate Speech Detection / Computational Sociolinguistics)  
-**Keywords**: Hate speech, Identity groups, Non-negative stereotypes, Semantic variants, Abusive language detection
+**Keywords**: Hate speech, Identity groups, Non-negative stereotypes, Semantic variants, Abusive language detection  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/](https://en.papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/)  
 
 ## TL;DR
 This paper investigates a neglected type of hate speech—abusive expressions that target identity groups without containing explicit negative stereotypes. It systematically analyzes the semantic variants of such "non-negative abusive utterances" and evaluates the processing capabilities of existing detection models.

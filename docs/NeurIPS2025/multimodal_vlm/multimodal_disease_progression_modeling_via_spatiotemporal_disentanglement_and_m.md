@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1a17290bd348685
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_disease_progression_modeling_via_spatiotemporal_disentanglement_and_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_disease_progression_modeling_via_spatiotemporal_disentanglement_and_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Disease Progression Modeling via Spatiotemporal Disentanglement and Multiscale Alignment
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.11112](https://arxiv.org/abs/2510.11112)  
 **Code**: [GitHub](https://github.com/Chenliu-svg/DiPro)  
 **Area**: Medical Imaging
-**Keywords**: disease progression modeling, multimodal fusion, spatiotemporal disentanglement, longitudinal CXR, electronic health records
+**Keywords**: disease progression modeling, multimodal fusion, spatiotemporal disentanglement, longitudinal CXR, electronic health records  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_disease_progression_modeling_via_spatiotemporal_disentanglement_and_m/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_disease_progression_modeling_via_spatiotemporal_disentanglement_and_m/)  
 
 ## TL;DR
 

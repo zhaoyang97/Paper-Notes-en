@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d9e976d3e28fd7bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/letting_tutor_personas_speak_up_for_llms_learning_steering_vectors_from_dialogue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/letting_tutor_personas_speak_up_for_llms_learning_steering_vectors_from_dialogue/) for clean math rendering, diagrams, and cross-venue search.
+
 # Letting Tutor Personas Speak Up for LLMs: Learning Steering Vectors from Dialogue via Preference Optimization
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: d9e976d3e28fd7bb
 **Code**: No dedicated public code link found in cache  
 **Area**: Interpretable Control / Educational Intelligence  
 **Keywords**: steering vector, tutor persona, preference optimization, activation steering, LLM tutoring  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/letting_tutor_personas_speak_up_for_llms_learning_steering_vectors_from_dialogue/](https://en.papernotes.org/ACL2026/interpretability/letting_tutor_personas_speak_up_for_llms_learning_steering_vectors_from_dialogue/)  
 
 ## TL;DR
 This paper learns a shared steering direction and tutor-specific scaling factors from real teacher-student dialogues, enabling LLMs to generate tutoring utterances closer to specific human tutor styles without explicit persona prompts.

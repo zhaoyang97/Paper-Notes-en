@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 89b5c726a1bf5e6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Globally Aware Optimization with Resurgence
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 89b5c726a1bf5e6f
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Non-convex optimization, resurgence theory, Borel transform, partition function, learning rate adaptation, global information  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/](https://en.papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/)  
 
 ## TL;DR
 This paper introduces **resurgence theory** from mathematical physics into neural network optimization: it first calculates the divergent asymptotic series of the parameter space partition function $Z(g)=\int e^{-L(\theta)/g}\,d\theta$, then utilizes the Borel transform to map the singularities of this series to the values of the loss function at all critical points. This provides "target loss values" as **global information** to local gradient optimizers, packaged as a plug-and-play learning rate scheduler named SURGE.

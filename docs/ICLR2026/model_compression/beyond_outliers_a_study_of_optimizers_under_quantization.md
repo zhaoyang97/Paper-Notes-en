@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 226c2a3daf5f6029
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Outliers: A Study of Optimizers Under Quantization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mVldAuDAn5](https://openreview.net/forum?id=mVldAuDAn5)  
 **Code**: TBD  
 **Area**: Model Compression  
-**Keywords**: Quantization, Optimizer, Error Propagation, Outliers, Scaling Laws
+**Keywords**: Quantization, Optimizer, Error Propagation, Outliers, Scaling Laws  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/](https://en.papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/)  
 
 ## TL;DR
 The authors provide the first systematic study of the relationship between "optimizer selection" and "quantization robustness." Training 50M–1.5B LLMs with six different optimizers, they find that traditional outlier metrics (MMR, Kurtosis) fail to predict post-quantization accuracy. Instead, they propose an analytical ABC error propagation decomposition and a new metric $R_L$, revealing the counter-intuitive conclusion that Shampoo, despite having the most severe outliers, exhibits the least accuracy drop under PTQ/QAT and the highest parameter efficiency.

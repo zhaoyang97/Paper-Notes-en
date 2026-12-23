@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d77f9e1b18cb117d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/llm_interpretability_with_identifiable_temporal-instantaneous_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/llm_interpretability_with_identifiable_temporal-instantaneous_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Interpretability with Identifiable Temporal-Instantaneous Representation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23323](https://arxiv.org/abs/2509.23323)  
 **Code**: None  
 **Area**: Causal Inference
-**Keywords**: LLM interpretability, causal representation learning, sparse autoencoders, temporal causality, identifiability
+**Keywords**: LLM interpretability, causal representation learning, sparse autoencoders, temporal causality, identifiability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/llm_interpretability_with_identifiable_temporal-instantaneous_representation/](https://en.papernotes.org/NeurIPS2025/causal_inference/llm_interpretability_with_identifiable_temporal-instantaneous_representation/)  
 
 ## TL;DR
 

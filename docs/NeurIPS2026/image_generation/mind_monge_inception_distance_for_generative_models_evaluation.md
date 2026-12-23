@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: 174ea01ae00b4539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIND: Monge Inception Distance for Generative Models Evaluation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 174ea01ae00b4539
 **OpenReview**: [https://openreview.net/forum?id=dkjQz0fwDs](https://openreview.net/forum?id=dkjQz0fwDs)  
 **Paper**: [https://arxiv.org/abs/2605.06797](https://arxiv.org/abs/2605.06797)  
 **Area**: Image Generation  
-**Keywords**: generative model evaluation, optimal transport, sliced Wasserstein distance, FID replacement, sample efficiency
+**Keywords**: generative model evaluation, optimal transport, sliced Wasserstein distance, FID replacement, sample efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/](https://en.papernotes.org/NeurIPS2026/image_generation/mind_monge_inception_distance_for_generative_models_evaluation/)  
 
 ## TL;DR
 Addressing the sample inefficiency and vulnerability to moment-matching attacks of the classical FID caused by high-dimensional covariance estimation, this paper proposes the Monge Inception Distance (MIND) based on sliced Wasserstein distance, which matches FID-50k discriminative fidelity using only 5k samples while running two orders of magnitude faster.

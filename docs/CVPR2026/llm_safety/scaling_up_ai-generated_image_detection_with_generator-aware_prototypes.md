@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 169c04b30a23a339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Up AI-Generated Image Detection with Generator-Aware Prototypes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Scaling_Up_AI-Generated_Image_Detection_with_Generator_Aware_Prototypes_CVPR_2026_paper.html)  
 **Code**: https://github.com/UltraCapture/GAPL  
 **Area**: Safety  
-**Keywords**: AIGI detection, prototype learning, data heterogeneity, LoRA, scalability
+**Keywords**: AIGI detection, prototype learning, data heterogeneity, LoRA, scalability  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/](https://en.papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/)  
 
 ## TL;DR
 The authors identify a paradox where training AIGI detectors with an increasing number of generators leads to performance improvement followed by a decline ("Benefit then Conflict"). This is attributed to excessive heterogeneity in generated image features and the capacity bottleneck of frozen encoders. They propose GAPL, which distills thousands of generators into a small set of "generator-aware prototypes" using PCA, reorganizes arbitrary image features into this low-variance prototype space via cross-attention, and employs two-stage LoRA fine-tuning. It achieves a 90.4% mean accuracy across 6 benchmarks, outperforming the previous SOTA by 3.5%.

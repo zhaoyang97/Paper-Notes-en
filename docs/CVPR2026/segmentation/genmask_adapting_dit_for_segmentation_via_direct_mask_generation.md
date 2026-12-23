@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8df1a2baf5b4e0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/genmask_adapting_dit_for_segmentation_via_direct_mask_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/genmask_adapting_dit_for_segmentation_via_direct_mask_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenMask: Adapting DiT for Segmentation via Direct Mask Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23906](https://arxiv.org/abs/2603.23906)  
 **Code**: None  
 **Area**: Segmentation  
-**Keywords**: Diffusion Transformer, segmentation mask generation, timestep sampling strategy, single-step inference, generative segmentation
+**Keywords**: Diffusion Transformer, segmentation mask generation, timestep sampling strategy, single-step inference, generative segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/genmask_adapting_dit_for_segmentation_via_direct_mask_generation/](https://en.papernotes.org/CVPR2026/segmentation/genmask_adapting_dit_for_segmentation_via_direct_mask_generation/)  
 
 ## TL;DR
 

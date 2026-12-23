@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7fceb170da9a50c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORLoopBench: Solver-in-the-Loop Benchmarks for Self-Correction and Behavioral Rationality in Operations Research
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21008](https://arxiv.org/abs/2601.21008)  
 **Code**: https://github.com/Archer222arc/ORLoopBench  
 **Area**: LLM Evaluation / Self-Correction / Operations Research / Solver-in-the-Loop / RLVR  
-**Keywords**: solver-in-the-loop, IIS feedback, self-correction, GRPO, newsvendor bias
+**Keywords**: solver-in-the-loop, IIS feedback, self-correction, GRPO, newsvendor bias  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/](https://en.papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/)  
 
 ## TL;DR
 The authors formalize "repairing an infeasible operations research model" as a solver-in-the-loop MDP where each modification step requires re-running Gurobi to obtain Irreducible Infeasible Subsystem (IIS) feedback. They release the ORLoopBench benchmark (5362 LP/MILP repair instances + inventory decision bias evaluation) and utilize RLVR to train an 8B model that outperforms closed-source APIs (92.4%) with a 95.3% RR@5 on LP repair tasks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7efe34f2efe29c5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoRoC: Towards Egocentric Robotic Control via Task-Agnostic Visual Alignment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7efe34f2efe29c5d
 **Code**: Not disclosed  
 **Area**: Embodied AI / Robotic Control  
 **Keywords**: Embodied AI, VLA, Egocentric Visual Alignment, Online Hand-eye Calibration, Conditional Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/](https://en.papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/)  
 
 ## TL;DR
 EgoRoC decouples "how the robot sees" from "how the robot acts" by introducing a plug-and-play egocentric alignment head. Before manipulation, it aligns the wrist camera view to the target, outputting only a 6-DoF pose interface to the downstream VLA. A diffusion-based online hand-eye calibration module then transforms or corrects the alignment action into the end-effector coordinate system. Trained once using only static image pairs, it enhances the success rates of various VLAs across tasks and hardware in a zero-shot manner (especially for long-horizon and out-of-distribution tasks).

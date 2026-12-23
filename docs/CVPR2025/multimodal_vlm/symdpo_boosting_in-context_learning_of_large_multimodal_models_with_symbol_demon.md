@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db6a16b455abdac0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/symdpo_boosting_in-context_learning_of_large_multimodal_models_with_symbol_demon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/symdpo_boosting_in-context_learning_of_large_multimodal_models_with_symbol_demon/) for clean math rendering, diagrams, and cross-venue search.
+
 # SymDPO: Boosting In-Context Learning of Large Multimodal Models with Symbol Demonstration Direct Preference Optimization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.11909](https://arxiv.org/abs/2411.11909)  
 **Code**: [https://github.com/APiaoG/SymDPO](https://github.com/APiaoG/SymDPO)  
 **Area**: RLHF Alignment  
-**Keywords**: In-Context Learning, Symbol Demonstration, DPO, Large Multimodal Models, Visual Context Utilization
+**Keywords**: In-Context Learning, Symbol Demonstration, DPO, Large Multimodal Models, Visual Context Utilization  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/symdpo_boosting_in-context_learning_of_large_multimodal_models_with_symbol_demon/](https://en.papernotes.org/CVPR2025/multimodal_vlm/symdpo_boosting_in-context_learning_of_large_multimodal_models_with_symbol_demon/)  
 
 ## TL;DR
 

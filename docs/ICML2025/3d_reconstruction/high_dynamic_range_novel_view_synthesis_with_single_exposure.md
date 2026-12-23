@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ad26b766e4fa02a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/3d_reconstruction/high_dynamic_range_novel_view_synthesis_with_single_exposure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/3d_reconstruction/high_dynamic_range_novel_view_synthesis_with_single_exposure/) for clean math rendering, diagrams, and cross-venue search.
+
 # High Dynamic Range Novel View Synthesis with Single Exposure
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.01212](https://arxiv.org/abs/2505.01212)  
 **Code**: [github.com/prinasi/Mono-HDR-3D](https://github.com/prinasi/Mono-HDR-3D)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: HDR Novel View Synthesis, Single Exposure, Camera Imaging Modeling, NeRF, 3D Gaussian Splatting
+**Keywords**: HDR Novel View Synthesis, Single Exposure, Camera Imaging Modeling, NeRF, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/ICML2025/3d_reconstruction/high_dynamic_range_novel_view_synthesis_with_single_exposure/](https://en.papernotes.org/ICML2025/3d_reconstruction/high_dynamic_range_novel_view_synthesis_with_single_exposure/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f5255afeee4e21e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anatomy-aware Representation Learning for Medical Ultrasound
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5ThIWuDkEf](https://openreview.net/forum?id=5ThIWuDkEf)  
 **Code**: TBD  
 **Area**: Medical Imaging / Self-Supervised Learning / Ultrasound  
-**Keywords**: Medical Ultrasound, Self-Supervised Representation Learning, Anatomy-aware, Deformable Transformer, Speckle Preservation
+**Keywords**: Medical Ultrasound, Self-Supervised Representation Learning, Anatomy-aware, Deformable Transformer, Speckle Preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/](https://en.papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/)  
 
 ## TL;DR
 Addressing the three main characteristics of medical ultrasound (US)—heavy speckle texture, singular grayscale color, and organ-specific features—this paper constructs a large-scale ultrasound dataset of 5.2 million images. It proposes an anatomy-aware A-ViT (centered on "Anatomy-Conditional Deformable Transformer", ACDT) coupled with a triple self-supervised objective of "masked reconstruction + adversarial + self-distillation." The method significantly outperforms general-purpose and medical SSL baselines across multiple US diagnostic tasks, including breast, thyroid, gallbladder, COVID-19 lung, and cardiac imaging.

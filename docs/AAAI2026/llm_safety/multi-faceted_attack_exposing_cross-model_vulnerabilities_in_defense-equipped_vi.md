@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: bf08e02eb5bd6f17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/multi-faceted_attack_exposing_cross-model_vulnerabilities_in_defense-equipped_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/multi-faceted_attack_exposing_cross-model_vulnerabilities_in_defense-equipped_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Faceted Attack: Exposing Cross-Model Vulnerabilities in Defense-Equipped Vision-Language Models
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: bf08e02eb5bd6f17
 - **Code**: [cure-lab/MultiFacetedAttack](https://github.com/cure-lab/MultiFacetedAttack)
 - **Area**: Multimodal VLM
 - **Keywords**: VLM safety, adversarial attack, jailbreak attack, cross-model transfer, content moderation bypass, reward hacking
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_safety/multi-faceted_attack_exposing_cross-model_vulnerabilities_in_defense-equipped_vi/](https://en.papernotes.org/AAAI2026/llm_safety/multi-faceted_attack_exposing_cross-model_vulnerabilities_in_defense-equipped_vi/)
 
 ## TL;DR
 

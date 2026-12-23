@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7a547d8a528f90f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/synthetic_perception_can_generated_images_unlock_latent_visual_prior_for_text-ce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/synthetic_perception_can_generated_images_unlock_latent_visual_prior_for_text-ce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Perception: Can Generated Images Unlock Latent Visual Prior for Text-Centric Reasoning?
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.17623](https://arxiv.org/abs/2506.17623)  
 **Code**: To be released  
 **Area**: Image Generation  
-**Keywords**: synthetic perception, T2I augmentation, multimodal fusion, text classification, modality gap
+**Keywords**: synthetic perception, T2I augmentation, multimodal fusion, text classification, modality gap  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/synthetic_perception_can_generated_images_unlock_latent_visual_prior_for_text-ce/](https://en.papernotes.org/ICML2025/image_generation/synthetic_perception_can_generated_images_unlock_latent_visual_prior_for_text-ce/)  
 
 ## TL;DR
 

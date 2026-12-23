@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b12c35da337426cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Detection of Visual Attribute Reliance with a Self-Reflective Agent
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21704](https://arxiv.org/abs/2510.21704)  
 **Code**: [https://christykl.github.io/saia-website/](https://christykl.github.io/saia-website/)  
 **Area**: Object Detection
-**Keywords**: visual attribute reliance, self-reflective agent, interpretability, hypothesis testing, bias detection
+**Keywords**: visual attribute reliance, self-reflective agent, interpretability, hypothesis testing, bias detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/](https://en.papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/)  
 
 ## TL;DR
 This paper proposes a self-reflective agent framework that automatically detects attribute reliance in visual models through an iterative hypothesis generation–testing–verification–reflection loop (e.g., CLIP recognizing "teacher" via classroom backgrounds, YOLOv8 detecting pedestrians via crosswalks). Evaluated on a benchmark of 130 models with injected known attribute dependencies, self-reflection is shown to significantly improve detection accuracy.

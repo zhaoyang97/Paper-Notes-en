@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48015212d1a28ad6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaVision: A Hybrid Mamba-Transformer Vision Backbone
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.08083](https://arxiv.org/abs/2407.08083)  
 **Code**: [https://github.com/NVlabs/MambaVision](https://github.com/NVlabs/MambaVision)  
 **Area**: Vision Backbone / Image Classification / Object Detection / Semantic Segmentation  
-**Keywords**: Mamba, Transformer, Hybrid Architecture, SSM, Vision Backbone
+**Keywords**: Mamba, Transformer, Hybrid Architecture, SSM, Vision Backbone  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/](https://en.papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/)  
 
 ## TL;DR
 NVIDIA proposes MambaVision, the first systematic study of hybrid Mamba-Transformer formulations for vision backbones. By redesigning the MambaVision Mixer and adding self-attention in the final blocks, it addresses the limitation of SSMs in capturing global context. It achieves a new Pareto front for accuracy-throughput on ImageNet-1K, while also outperforming comparable competitors in downstream detection and segmentation tasks.

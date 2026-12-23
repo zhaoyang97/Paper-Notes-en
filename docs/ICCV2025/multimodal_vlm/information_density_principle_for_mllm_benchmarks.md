@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b5bd50816eb3be0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/information_density_principle_for_mllm_benchmarks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/information_density_principle_for_mllm_benchmarks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information Density Principle for MLLM Benchmarks
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10079](https://arxiv.org/abs/2503.10079)  
 **Code**: [GitHub](https://github.com/lcysyzxdxc/bench4bench)  
 **Area**: Multimodal VLM
-**Keywords**: Benchmark evaluation, information density, MLLM assessment, benchmark quality, meta-evaluation
+**Keywords**: Benchmark evaluation, information density, MLLM assessment, benchmark quality, meta-evaluation  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/information_density_principle_for_mllm_benchmarks/](https://en.papernotes.org/ICCV2025/multimodal_vlm/information_density_principle_for_mllm_benchmarks/)  
 
 ## TL;DR
 

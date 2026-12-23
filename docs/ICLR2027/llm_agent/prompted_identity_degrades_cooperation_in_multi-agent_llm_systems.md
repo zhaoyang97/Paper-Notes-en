@@ -14,13 +14,17 @@ content_hash: e2d01eaddf08cc94
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/prompted_identity_degrades_cooperation_in_multi-agent_llm_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/prompted_identity_degrades_cooperation_in_multi-agent_llm_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompted Identity Degrades Cooperation in Multi-Agent LLM Systems
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35928](https://arxiv.org/abs/2609.35928)  
 **OpenReview**: [https://openreview.net/forum?id=O8ZotTjxRL](https://openreview.net/forum?id=O8ZotTjxRL)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Factionalism, Identity Prompting, Homophily, Cooperation Degradation
+**Keywords**: Multi-Agent Systems, Factionalism, Identity Prompting, Homophily, Cooperation Degradation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/prompted_identity_degrades_cooperation_in_multi-agent_llm_systems/](https://en.papernotes.org/ICLR2027/llm_agent/prompted_identity_degrades_cooperation_in_multi-agent_llm_systems/)  
 
 ## TL;DR
 This paper demonstrates that merely exposing model-family identity labels in heterogeneous multi-agent LLM systems induces spontaneous factionalism driven by prompt-visible tags rather than underlying architectural style, increasing rounds by 30% and tokens by 55% while dropping success from 96% to 81%, and shows that withholding agent-facing identity labels completely eliminates the degradation.

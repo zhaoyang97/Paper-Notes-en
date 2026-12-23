@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f827784d0d0de5df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/best-of-infinity_asymptotic_performance_of_test-time_llm_ensembling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/best-of-infinity_asymptotic_performance_of_test-time_llm_ensembling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Best-of-∞: Asymptotic Performance of Test-Time LLM Ensembling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3qiCnLf3jf](https://openreview.net/forum?id=3qiCnLf3jf)  
 **Code**: https://github.com/jkomiyama/BoInf-code-publish/  
 **Area**: LLM Inference / Test-time Compute / Ensembling  
-**Keywords**: best-of-N, majority voting, adaptive sampling, Bayes factor, mixed-integer linear programming
+**Keywords**: best-of-N, majority voting, adaptive sampling, Bayes factor, mixed-integer linear programming  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/best-of-infinity_asymptotic_performance_of_test-time_llm_ensembling/](https://en.papernotes.org/ICLR2026/llm_nlp/best-of-infinity_asymptotic_performance_of_test-time_llm_ensembling/)  
 
 ## TL;DR
 This paper frames majority voting as repeated sampling from a model's answer distribution, investigating the limit accuracy as the number of samples $N\to\infty$ (termed best-of-∞). It utilizes Bayes factors for adaptive stopping to approximate this limit within finite budgets and formalizes the "optimal weights for ensembling multiple LLMs" as a Mixed-Integer Linear Programming (MILP) problem, demonstrating that ensembling consistently outperforms any single model.

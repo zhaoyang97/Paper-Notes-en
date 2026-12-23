@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f143f1c6d441182e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanistic Detection and Mitigation of Hallucination in Large Reasoning Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f143f1c6d441182e
 **Code**: [https://github.com/Jeryi-Sun/Reasoning_Hallucination](https://github.com/Jeryi-Sun/Reasoning_Hallucination)  
 **Area**: Hallucination Detection / Large Reasoning Models / Mechanistic Interpretability  
 **Keywords**: Reasoning Hallucination, Large Reasoning Models, Mechanistic Interpretability, LogitLens, GRPO, Reward Shaping  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/](https://en.papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/)  
 
 ## TL;DR
 This paper proposes a mechanistic interpretability-based **Reasoning Score** (using LogitLens to measure the distribution drift of late-layer logits to characterize "reasoning depth"). Based on this, it reveals three internal patterns of reasoning hallucinations, constructs the RHD detection framework, and adapts GRPO into GRPO-R using potential-based reward shaping to mitigate hallucinations.

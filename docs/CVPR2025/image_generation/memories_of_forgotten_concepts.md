@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a28c48f931ab0e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/memories_of_forgotten_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/memories_of_forgotten_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memories of Forgotten Concepts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00782](https://arxiv.org/abs/2412.00782)  
 **Code**: [https://github.com/matanr/Memories_of_Forgotten_Concepts](https://github.com/matanr/Memories_of_Forgotten_Concepts)  
 **Area**: Diffusion Models / AI Safety  
-**Keywords**: Concept Ablation, Diffusion Models, Machine Unlearning, Latent Space Analysis, Privacy & Safety
+**Keywords**: Concept Ablation, Diffusion Models, Machine Unlearning, Latent Space Analysis, Privacy & Safety  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/memories_of_forgotten_concepts/](https://en.papernotes.org/CVPR2025/image_generation/memories_of_forgotten_concepts/)  
 
 ## TL;DR
 This paper reveals a fundamental flaw in concept ablation methods for diffusion models: by finding highly likely latent seeds through diffusion inversion, it demonstrates that information about erased concepts still resides within the model, allowing high-quality images of the ablated concepts to be reconstructed from multiple distinct seed vectors.

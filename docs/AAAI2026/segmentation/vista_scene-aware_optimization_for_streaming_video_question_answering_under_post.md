@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e59b75c1e6b31208
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/vista_scene-aware_optimization_for_streaming_video_question_answering_under_post/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/vista_scene-aware_optimization_for_streaming_video_question_answering_under_post/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vista: Scene-Aware Optimization for Streaming Video Question Answering Under Post-Hoc Queries
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.08448](https://arxiv.org/abs/2602.08448)  
 **Code**: None  
 **Area**: Image Segmentation
-**Keywords**: Streaming video question answering, scene-aware compression, multimodal large language models, video memory retrieval, real-time inference
+**Keywords**: Streaming video question answering, scene-aware compression, multimodal large language models, video memory retrieval, real-time inference  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/vista_scene-aware_optimization_for_streaming_video_question_answering_under_post/](https://en.papernotes.org/AAAI2026/segmentation/vista_scene-aware_optimization_for_streaming_video_question_answering_under_post/)  
 
 ## TL;DR
 

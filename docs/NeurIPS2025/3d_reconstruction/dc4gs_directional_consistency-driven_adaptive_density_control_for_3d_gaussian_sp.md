@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 671b262e1f0d1c24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/dc4gs_directional_consistency-driven_adaptive_density_control_for_3d_gaussian_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/dc4gs_directional_consistency-driven_adaptive_density_control_for_3d_gaussian_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # DC4GS: Directional Consistency-Driven Adaptive Density Control for 3D Gaussian Splatting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26921](https://arxiv.org/abs/2510.26921)  
 **Code**: Available (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Adaptive Density Control, Directional Consistency, Primitive Splitting, Scene Reconstruction
+**Keywords**: 3D Gaussian Splatting, Adaptive Density Control, Directional Consistency, Primitive Splitting, Scene Reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/dc4gs_directional_consistency-driven_adaptive_density_control_for_3d_gaussian_sp/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/dc4gs_directional_consistency-driven_adaptive_density_control_for_3d_gaussian_sp/)  
 
 ## TL;DR
 

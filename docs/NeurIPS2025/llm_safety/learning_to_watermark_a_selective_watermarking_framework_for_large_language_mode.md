@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2c54328f88ed3a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Watermark: A Selective Watermarking Framework for Large Language Models via Multi-Objective Optimization
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.15976](https://arxiv.org/abs/2510.15976)  
 **Code**: [https://github.com/fattyray/learning-to-watermark](https://github.com/fattyray/learning-to-watermark)  
 **Area**: AI Safety  
-**Keywords**: LLM watermarking, selective watermarking, multi-objective optimization, text quality, watermark detectability
+**Keywords**: LLM watermarking, selective watermarking, multi-objective optimization, text quality, watermark detectability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/](https://en.papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/)  
 
 ## TL;DR
 This paper proposes LTW (Learning to Watermark), a framework that employs a lightweight selector network to adaptively determine when to apply watermarks based on sentence embeddings, token entropy, and the current watermarking ratio. By leveraging multi-objective optimization via MGDA, LTW achieves a Pareto-optimal balance between detectability and text quality, substantially improving watermarked text quality without compromising detection performance.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd799d510c9e09ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/ref-gs_directional_factorization_for_2d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/ref-gs_directional_factorization_for_2d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ref-GS: Directional Factorization for 2D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00905](https://arxiv.org/abs/2412.00905)  
 **Code**: [Project Page](https://ref-gs.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 2D Gaussian Splatting, Reflection Modeling, Deferred Rendering, Directional Factorization, Normal Recovery
+**Keywords**: 2D Gaussian Splatting, Reflection Modeling, Deferred Rendering, Directional Factorization, Normal Recovery  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/ref-gs_directional_factorization_for_2d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/ref-gs_directional_factorization_for_2d_gaussian_splatting/)  
 
 ## TL;DR
 

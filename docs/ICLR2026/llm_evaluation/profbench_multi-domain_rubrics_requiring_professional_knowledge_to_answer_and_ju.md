@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54ac78ca3b63f844
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProfBench: Multi-Domain Rubrics requiring Professional Knowledge to Answer and Judge
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VwNzKPqBxk](https://openreview.net/forum?id=VwNzKPqBxk)  
 **Code**: https://github.com/NVlabs/ProfBench (Data [HuggingFace](https://huggingface.co/datasets/nvidia/ProfBench))  
 **Area**: LLM Evaluation / Benchmarking  
-**Keywords**: rubric evaluation, professional domains, LLM-as-Judge, self-enhancement bias, report generation
+**Keywords**: rubric evaluation, professional domains, LLM-as-Judge, self-enhancement bias, report generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/](https://en.papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/)  
 
 ## TL;DR
 ProfBench utilizes 7,000+ "response-rubric" pairs authored by experts (Physics/Chemistry PhDs and Finance/Consulting MBAs) to establish a cross-domain rubric benchmark requiring professional knowledge for both answering and judging. Accompanied by a debiased, cost-effective LLM-Judge—which is 2-3 orders of magnitude cheaper—the study finds that even GPT-5-high achieves an overall score of only 65.9%.

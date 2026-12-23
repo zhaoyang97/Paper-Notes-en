@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35aa2812a85bd2d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/) for clean math rendering, diagrams, and cross-venue search.
+
 # LASAR: Towards Spatio-temporal Reasoning with Latent Cognitive Map
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_LASAR_Towards_Spatio-temporal_Reasoning_with_Latent_Cognitive_Map_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / Embodied AI  
-**Keywords**: Embodied Navigation, Cognitive Map, Spatio-temporal Reasoning, Contrastive Learning, VLN
+**Keywords**: Embodied Navigation, Cognitive Map, Spatio-temporal Reasoning, Contrastive Learning, VLN  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/](https://en.papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/)  
 
 ## TL;DR
 LASAR equips an embodied agent with a "dual memory" system—frame-by-frame episodic memory plus a queryable latent cognitive map. A contrastive objective, ST-CRL, is used to "sculpt" the map into a high-level spatial representation capable of encoding topological, distance, and directional relationships, resulting in a 2%–3.5% performance gain in both navigation (VLN-CE) and zero-shot spatial reasoning (VSI-Bench).

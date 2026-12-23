@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 096eeee17fda4ed0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simple Unsupervised Knowledge Distillation With Space Similarity
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.13939](https://arxiv.org/abs/2409.13939)  
 **Code**: None (not provided)  
 **Area**: Model Compression / Knowledge Distillation  
-**Keywords**: Unsupervised Knowledge Distillation, Space Similarity, Manifold Learning, Cosine Similarity, Homeomorphism
+**Keywords**: Unsupervised Knowledge Distillation, Space Similarity, Manifold Learning, Cosine Similarity, Homeomorphism  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/](https://en.papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/)  
 
 ## TL;DR
 

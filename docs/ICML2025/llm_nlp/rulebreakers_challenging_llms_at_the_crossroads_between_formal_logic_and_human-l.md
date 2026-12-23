@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a3d05a300cd8dba9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/rulebreakers_challenging_llms_at_the_crossroads_between_formal_logic_and_human-l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/rulebreakers_challenging_llms_at_the_crossroads_between_formal_logic_and_human-l/) for clean math rendering, diagrams, and cross-venue search.
+
 # RULEBREAKERS: Challenging LLMs at the Crossroads between Formal Logic and Human-like Reasoning
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: a3d05a300cd8dba9
 **Code**: [GitHub](https://github.com/jasonchanly/rulebreakers)  
 **Area**: LLM/NLP  
 **Keywords**: rulebreaker, formal logic, human-like reasoning, modus tollens, disjunctive syllogism  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/rulebreakers_challenging_llms_at_the_crossroads_between_formal_logic_and_human-l/](https://en.papernotes.org/ICML2025/llm_nlp/rulebreakers_challenging_llms_at_the_crossroads_between_formal_logic_and_human-l/)  
 
 ## TL;DR
 

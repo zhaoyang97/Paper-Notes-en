@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acdccfc45ac5231d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniF2ace: A Unified Fine-grained Face Understanding and Generation Model
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LV01JdxARe](https://openreview.net/forum?id=LV01JdxARe)  
 **Code**: Yes (Authors state code and datasets are open-sourced; see original link)  
 **Area**: Multimodal VLM / Unified Multimodal / Face Understanding and Generation  
-**Keywords**: Unified Multimodal Model, Discrete Diffusion, Score Matching, Mixture-of-Experts, Fine-grained Faces
+**Keywords**: Unified Multimodal Model, Discrete Diffusion, Score Matching, Mixture-of-Experts, Fine-grained Faces  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/](https://en.papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/)  
 
 ## TL;DR
 UniF2ace is the first Unified Multimodal Model (UMM) to unify facial "understanding" (VQA / description) and "generation" (text-to-face) within a single framework. It enhances fine-grained generation fidelity through a D3Diff loss that unifies masked generation with discrete score matching. To combat "attribute forgetting," it employs a grouped token-level + sequence-level MoE architecture to reinject semantic and identity features. Additionally, it introduces the UniF2aceD-1M dataset containing 130K image-text pairs and 1M VQA samples. At the 1.8B scale, its Desc-GPT and VQA-score outperform models of similar magnitude by 7.1% and 6.6%, respectively.

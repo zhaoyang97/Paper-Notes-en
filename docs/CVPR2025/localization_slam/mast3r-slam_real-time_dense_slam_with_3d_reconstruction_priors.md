@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a0f67826205d64b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.12392](https://arxiv.org/abs/2412.12392)  
 **Code**: Not open-sourced  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Monocular SLAM, Dense Reconstruction, 3D Priors, MASt3R, Sim(3) Optimization, Uncalibrated SLAM
+**Keywords**: Monocular SLAM, Dense Reconstruction, 3D Priors, MASt3R, Sim(3) Optimization, Uncalibrated SLAM  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/](https://en.papernotes.org/CVPR2025/localization_slam/mast3r-slam_real-time_dense_slam_with_3d_reconstruction_priors/)  
 
 ## TL;DR
 

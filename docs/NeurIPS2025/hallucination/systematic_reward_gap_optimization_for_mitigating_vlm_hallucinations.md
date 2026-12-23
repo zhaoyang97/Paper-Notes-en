@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf04ba098a4d8991
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/systematic_reward_gap_optimization_for_mitigating_vlm_hallucinations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/systematic_reward_gap_optimization_for_mitigating_vlm_hallucinations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Systematic Reward Gap Optimization for Mitigating VLM Hallucinations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.17265](https://arxiv.org/abs/2411.17265)  
 **Code**: [https://tpr-dpo.github.io](https://tpr-dpo.github.io)  
 **Area**: Hallucination Detection
-**Keywords**: VLM hallucination, DPO, preference learning, topic-level rewriting, curriculum learning
+**Keywords**: VLM hallucination, DPO, preference learning, topic-level rewriting, curriculum learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/systematic_reward_gap_optimization_for_mitigating_vlm_hallucinations/](https://en.papernotes.org/NeurIPS2025/hallucination/systematic_reward_gap_optimization_for_mitigating_vlm_hallucinations/)  
 
 ## TL;DR
 

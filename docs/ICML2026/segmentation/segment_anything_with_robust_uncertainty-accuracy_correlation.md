@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 197427c50537be2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment Anything with Robust Uncertainty-Accuracy Correlation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10603](https://arxiv.org/abs/2605.10603)  
 **Code**: https://github.com/HongyouZhou/ruac.git  
 **Area**: Segmentation / SAM / Uncertainty Estimation / Robust Training  
-**Keywords**: SAM2, Mask Confidence Confusion, Bayesian decoder, Adversarial Calibration, Domain Generalization
+**Keywords**: SAM2, Mask Confidence Confusion, Bayesian decoder, Adversarial Calibration, Domain Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/](https://en.papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/)  
 
 ## TL;DR
 Addressing the issue that the SAM series only outputs a single mask-level confidence score and suffers from "Mask-level Confidence Confusion" under domain shift, this paper equips SAM2 with a Weibull dual-granularity Bayesian mask decoder for pixel-level epistemic estimation. It incorporates a synergistic style + deformation adversarial perturbation and calibration loss inspired by human vision, ensuring uncertainty remains aligned with errors across 23 zero-shot target domains, achieving an average J&F of 79.87 with significantly more reliable uncertainty maps.

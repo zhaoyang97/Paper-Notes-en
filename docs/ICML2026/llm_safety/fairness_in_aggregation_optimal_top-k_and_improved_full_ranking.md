@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8249cf460266bbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fairness in Aggregation: Optimal Top-$k$ and Improved Full Ranking
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23265](https://arxiv.org/abs/2605.23265)  
 **Code**: https://github.com/Aussiroth/Spearman-FRA  
 **Area**: Safety  
-**Keywords**: Fair rank aggregation, Spearman footrule, Top-k, Totally Unimodular Matrix, LP relaxation
+**Keywords**: Fair rank aggregation, Spearman footrule, Top-k, Totally Unimodular Matrix, LP relaxation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/](https://en.papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/)  
 
 ## TL;DR
 Under the Spearman footrule distance, this work proves that the ILP constraint matrix is totally unimodular, providing the first polynomial-time optimal algorithm for fair top-$k$ rank aggregation. It further improves the approximation ratio for fair (full) rank aggregation from 3 to 2 using a two-step strategy: solving fair top-$k$ first and then completing it into a full permutation via minimum-cost perfect matching.

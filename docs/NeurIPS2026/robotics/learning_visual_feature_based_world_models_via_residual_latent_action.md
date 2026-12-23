@@ -13,6 +13,9 @@ tags:
   - "Visual Reinforcement Learning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/learning_visual_feature_based_world_models_via_residual_latent_action/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/learning_visual_feature_based_world_models_via_residual_latent_action/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Visual Feature-Based World Models via Residual Latent Action
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **Code**: [https://github.com/mlzxy/rla-wm](https://github.com/mlzxy/rla-wm)  
 **Area**: Robotics  
 **Keywords**: Visual World Models, Residual Latent Actions, Flow Matching, Robot Manipulation, Visual Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/learning_visual_feature_based_world_models_via_residual_latent_action/](https://en.papernotes.org/NeurIPS2026/robotics/learning_visual_feature_based_world_models_via_residual_latent_action/)  
 
 ## TL;DR
 Addressing blurriness and collapse in direct feature regression alongside the curse of dimensionality in high-dimensional feature generation, this paper learns compact Residual Latent Actions (RLA) from DINO residuals and predicts them via flow matching, building an accurate, lightweight world model (RLA-WM) that enables actionless video imitation and visual RL entirely inside the world model.

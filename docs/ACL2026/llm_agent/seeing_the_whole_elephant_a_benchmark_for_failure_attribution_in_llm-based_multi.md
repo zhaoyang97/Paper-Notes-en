@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bee667029fdd409
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.22708](https://arxiv.org/abs/2604.22708)  
 **Code**: https://github.com/TraceElephant/TraceElephant  
 **Area**: LLM Agent  
-**Keywords**: Failure Attribution, Multi-agent Systems, Execution Trace, Observability, Debugging Benchmark
+**Keywords**: Failure Attribution, Multi-agent Systems, Execution Trace, Observability, Debugging Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/](https://en.papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/)  
 
 ## TL;DR
 TraceElephant advocates that failure attribution in multi-agent systems should be evaluated under full execution traces visible to developers. It provides 220 failed traces with annotations for responsible agents and critical failure steps, demonstrating that full observability improves step-level attribution from 16% (output-only) to over 28%-30%.

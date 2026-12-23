@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c0d19d22d127f8a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which Viewpoint Shows it Best? Language for Weakly Supervising View Selection in Multi-view Instructional Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.08753](https://arxiv.org/abs/2411.08753)  
 **Code**: [https://vision.cs.utexas.edu/projects/which-view-shows-it-best](https://vision.cs.utexas.edu/projects/which-view-shows-it-best)  
 **Area**: Others  
-**Keywords**: View selection, Weak supervision, Multi-view instructional videos, Language guidance, Pseudo-labels
+**Keywords**: View selection, Weak supervision, Multi-view instructional videos, Language guidance, Pseudo-labels  
+**Web**: [https://en.papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/](https://en.papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/)  
 
 ## TL;DR
 This paper proposes LangView, which utilizes viewpoint-agnostic textual narrations as weak supervision signals. By comparing the alignment between the predicted captions of each viewpoint and the ground-truth narration, it generates pseudo-labels for the best viewpoint, enabling automatic view selection in multi-view instructional videos without manual annotation.

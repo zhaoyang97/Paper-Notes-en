@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8b799e7cf88461b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/ctrl-o_language-controllable_object-centric_visual_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/ctrl-o_language-controllable_object-centric_visual_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CTRL-O: Language-Controllable Object-Centric Visual Representation Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21747](https://arxiv.org/abs/2503.21747)  
 **Code**: [https://ctrl-o-paper.github.io](https://ctrl-o-paper.github.io)  
 **Area**: Image Generation  
-**Keywords**: Object-Centric Representation, Slot Attention, Language Control, Contrastive Loss, Object Discovery
+**Keywords**: Object-Centric Representation, Slot Attention, Language Control, Contrastive Loss, Object Discovery  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/ctrl-o_language-controllable_object-centric_visual_representation_learning/](https://en.papernotes.org/CVPR2025/image_generation/ctrl-o_language-controllable_object-centric_visual_representation_learning/)  
 
 ## TL;DR
 

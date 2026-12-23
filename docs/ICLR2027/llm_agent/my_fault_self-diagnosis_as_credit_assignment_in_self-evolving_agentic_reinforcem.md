@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 015f20ecaf8281a4
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/) for clean math rendering, diagrams, and cross-venue search.
+
 # My Fault: Self-Diagnosis as Credit Assignment in Self-Evolving Agentic Reinforcement Learning
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=UtOpoFqHdi](https://openreview.net/forum?id=UtOpoFqHdi)  
 **Code**: [https://github.com/SKYLENAGE-AI/FAULT_Agentic_RL](https://github.com/SKYLENAGE-AI/FAULT_Agentic_RL)  
 **Area**: LLM Agent  
-**Keywords**: Agentic Reinforcement Learning, Credit Assignment, Self-Diagnosis, Error Pricing, Long-Horizon Planning
+**Keywords**: Agentic Reinforcement Learning, Credit Assignment, Self-Diagnosis, Error Pricing, Long-Horizon Planning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/](https://en.papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/)  
 
 ## TL;DR
 This paper introduces FAULT, an agentic RL framework that uses quote-verified structured self-diagnosis to localize trajectory errors, learns relative error costs online from terminal outcomes, and conservatively redistributes a bounded penalty budget across diagnosed steps, raising ALFWorld usable signal coverage to 95% and Qwen3-4B success rate to 91.0%.

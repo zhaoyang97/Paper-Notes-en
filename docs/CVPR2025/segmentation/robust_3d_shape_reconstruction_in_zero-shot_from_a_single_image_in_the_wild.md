@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d7816aa4d5cb7f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/robust_3d_shape_reconstruction_in_zero-shot_from_a_single_image_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/robust_3d_shape_reconstruction_in_zero-shot_from_a_single_image_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust 3D Shape Reconstruction in Zero-Shot from a Single Image in the Wild
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.14539](https://arxiv.org/abs/2403.14539)  
 **Code**: [https://ZeroShape-W.github.io](https://ZeroShape-W.github.io)  
 **Area**: Image Segmentation  
-**Keywords**: Single-view 3D reconstruction, zero-shot generalization, occlusion-aware, synthetic data, domain randomization
+**Keywords**: Single-view 3D reconstruction, zero-shot generalization, occlusion-aware, synthetic data, domain randomization  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/robust_3d_shape_reconstruction_in_zero-shot_from_a_single_image_in_the_wild/](https://en.papernotes.org/CVPR2025/segmentation/robust_3d_shape_reconstruction_in_zero-shot_from_a_single_image_in_the_wild/)  
 
 ## TL;DR
 

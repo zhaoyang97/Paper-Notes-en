@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e6cede6c6c300641
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cramming 1568 Tokens into a Single Vector and Back Again: Exploring the Limits of Embedding Space Capacity
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13063](https://arxiv.org/abs/2502.13063)  
 **Code**: GitHub (Yes, mentioned in the paper)  
 **Area**: Others  
-**Keywords**: embedding capacity, token compression, lossless compression, trainable memory vector, LLM input representation
+**Keywords**: embedding capacity, token compression, lossless compression, trainable memory vector, LLM input representation  
+**Web**: [https://en.papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/](https://en.papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/)  
 
 ## TL;DR
 

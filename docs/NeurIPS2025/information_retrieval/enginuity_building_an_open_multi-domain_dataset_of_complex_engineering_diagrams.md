@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6774f22ae7dd3e60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/enginuity_building_an_open_multi-domain_dataset_of_complex_engineering_diagrams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/enginuity_building_an_open_multi-domain_dataset_of_complex_engineering_diagrams/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enginuity: Building an Open Multi-Domain Dataset of Complex Engineering Diagrams
 
 **Conference**: NeurIPS 2025 (AI4Science Workshop)  
 **arXiv**: [2601.13299](https://arxiv.org/abs/2601.13299)  
 **Code**: None  
 **Area**: Dataset / Engineering Diagram Understanding / Multimodal Reasoning  
-**Keywords**: Engineering Diagram Parsing, Datasets, Automotive Parts Diagrams, Structured Annotation, Multimodal Large Language Models, Digital Twins
+**Keywords**: Engineering Diagram Parsing, Datasets, Automotive Parts Diagrams, Structured Annotation, Multimodal Large Language Models, Digital Twins  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/enginuity_building_an_open_multi-domain_dataset_of_complex_engineering_diagrams/](https://en.papernotes.org/NeurIPS2025/information_retrieval/enginuity_building_an_open_multi-domain_dataset_of_complex_engineering_diagrams/)  
 
 ## TL;DR
 

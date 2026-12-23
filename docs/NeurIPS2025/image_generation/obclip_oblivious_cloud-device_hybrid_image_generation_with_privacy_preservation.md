@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4512032483537c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/obclip_oblivious_cloud-device_hybrid_image_generation_with_privacy_preservation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/obclip_oblivious_cloud-device_hybrid_image_generation_with_privacy_preservation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ObCLIP: Oblivious Cloud-Device Hybrid Image Generation with Privacy Preservation
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.04153](https://arxiv.org/abs/2510.04153)  
 **Code**: Unavailable  
 **Area**: Diffusion Models / Privacy-Preserving Image Generation  
-**Keywords**: Privacy preservation, hybrid inference, oblivious generation, attention caching, diffusion models
+**Keywords**: Privacy preservation, hybrid inference, oblivious generation, attention caching, diffusion models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/obclip_oblivious_cloud-device_hybrid_image_generation_with_privacy_preservation/](https://en.papernotes.org/NeurIPS2025/image_generation/obclip_oblivious_cloud-device_hybrid_image_generation_with_privacy_preservation/)  
 
 ## TL;DR
 

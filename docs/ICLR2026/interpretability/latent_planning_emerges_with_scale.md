@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 614d9bb92aec4957
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Planning Emerges with Scale
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 614d9bb92aec4957
 **Code**: [https://github.com/hannamw/model-planning-public](https://github.com/hannamw/model-planning-public)  
 **Area**: Interpretability / Mechanistic Interpretability  
 **Keywords**: Latent planning, feature circuits, Transcoder, Qwen-3, scaling effects, AI safety  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/](https://en.papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/)  
 
 ## TL;DR
 The authors provide a **causally verifiable** definition of "LLM latent planning" (forward planning + backward planning) and conduct experiments on the Qwen-3 (0.6B–14B) family using transcoder feature circuits. They find that planning capability emerges with model scale: simple grammatical consistency tasks (a/an) only succeed stably at 14B, while in rhyme couplet tasks, models exhibit forward planning but almost no backward planning.

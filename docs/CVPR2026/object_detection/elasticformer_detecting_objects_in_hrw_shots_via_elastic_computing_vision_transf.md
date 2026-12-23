@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf63d94b7f363446
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/) for clean math rendering, diagrams, and cross-venue search.
+
 # ElasticFormer: Detecting Objects in HRW Shots via Elastic Computing Vision Transformer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bf63d94b7f363446
 **Code**: None  
 **Area**: Object Detection  
 **Keywords**: High-resolution wide-field detection, Sparse ViT backbone, Adaptive sparsity rate, Foreground ratio prediction, Weakly supervised detection  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/](https://en.papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/)  
 
 ## TL;DR
 ElasticFormer equips a sparse ViT backbone with a lightweight module called ElasticSelector, allowing it to dynamically determine the number of windows retained for local attention based on the "foreground ratio" of the image during the forward pass. This reduces backbone FLOPs by 80% on PANDA gigapixel detection while simultaneously improving AP50.

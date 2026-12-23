@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c261f5e53b6672e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/ifinder_structured_zero-shot_vision-based_llm_grounding_for_dash-cam_video_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/ifinder_structured_zero-shot_vision-based_llm_grounding_for_dash-cam_video_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # iFinder: Structured Zero-Shot VLM Grounding for Dash-Cam Video Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19552](https://arxiv.org/abs/2509.19552)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: dash-cam video analysis, LLM grounding, structured reasoning, zero-shot, vision-language models
+**Keywords**: dash-cam video analysis, LLM grounding, structured reasoning, zero-shot, vision-language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/ifinder_structured_zero-shot_vision-based_llm_grounding_for_dash-cam_video_reaso/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/ifinder_structured_zero-shot_vision-based_llm_grounding_for_dash-cam_video_reaso/)  
 
 ## TL;DR
 

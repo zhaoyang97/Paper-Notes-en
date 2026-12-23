@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260707386sdm0001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Delta Memory: Scaling the State of Linear RNNs through Sparsity
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260707386sdm0001
 **Paper**: [https://arxiv.org/abs/2607.07386](https://arxiv.org/abs/2607.07386)  
 **Code**: [https://github.com/facebookresearch/sparse-delta-memory](https://github.com/facebookresearch/sparse-delta-memory)  
 **Area**: LLM Efficiency  
-**Keywords**: linear RNNs, sparse delta memory, product-key memory, long-context retrieval, linear attention
+**Keywords**: linear RNNs, sparse delta memory, product-key memory, long-context retrieval, linear attention  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/)  
 
 ## TL;DR
 Sparse Delta Memory (SDM) scales the hidden state of gated linear RNNs by thousands of times using product-key sparse addressing, matching Gated DeltaNet in parameters and FLOPs while significantly outperforming it in long-context retrieval and matching full attention.

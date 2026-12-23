@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 830859c46c62bbb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAC-Ego3D: Multi-Agent Gaussian Consensus for Real-Time Collaborative Ego-Motion and Photorealistic 3D Reconstruction
 
 **Conference**: CVPR 2025  
 **Code**: TBD  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, Multi-Agent Collaboration, Pose Estimation, Real-Time Reconstruction, Gaussian Consensus, SLAM
+**Keywords**: 3D Gaussian Splatting, Multi-Agent Collaboration, Pose Estimation, Real-Time Reconstruction, Gaussian Consensus, SLAM  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/](https://en.papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/)  
 
 ## TL;DR
 The MAC-Ego3D framework is proposed, where a unified 3D Gaussian Splatting (3DGS) representation enables multiple agents to independently construct, align, and iteratively optimize local maps. By utilizing intra- and inter-agent Gaussian consensus mechanisms, it achieves real-time collaborative pose estimation and photorealistic 3D reconstruction, leading to a $15\times$ inference acceleration, an order-of-magnitude reduction in pose error, and a 4-10 dB improvement in RGB PSNR.

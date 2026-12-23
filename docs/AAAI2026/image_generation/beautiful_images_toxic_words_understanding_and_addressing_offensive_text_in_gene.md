@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acc011d9156f482c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beautiful Images, Toxic Words: Understanding and Addressing Offensive Text in Generated Images
 
 **Conference**: AAAI2026
 **arXiv**: [2502.05066](https://arxiv.org/abs/2502.05066)  
 **Code**: [sprintml/ToxicBench](https://github.com/sprintml/ToxicBench) / [sprintml/SafeTextGen](https://github.com/sprintml/SafeTextGen)  
 **Area**: Image Generation
-**Keywords**: Diffusion Models, NSFW Safety, Text-in-Image, Safety Fine-tuning, benchmark
+**Keywords**: Diffusion Models, NSFW Safety, Text-in-Image, Safety Fine-tuning, benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/](https://en.papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/)  
 
 ## TL;DR
 This paper identifies a novel threat of NSFW text embedded in diffusion-model-generated images, proposes NSFW-Intervention — a targeted LoRA fine-tuning method applied to text-rendering layers — and releases the ToxicBench benchmark.

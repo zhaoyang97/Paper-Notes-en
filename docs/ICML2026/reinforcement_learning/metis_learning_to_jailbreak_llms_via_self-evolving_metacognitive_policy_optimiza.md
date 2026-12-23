@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: db9d56cfd5ad0821
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Metis: Learning to Jailbreak LLMs via Self-Evolving Metacognitive Policy Optimization
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: db9d56cfd5ad0821
 **Code**: None  
 **Area**: LLM Safety / Red Teaming / Jailbreak / Test-time Policy Optimization  
 **Keywords**: Red Teaming, jailbreak, POMDP, Metacognition, Semantic Gradient  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/](https://en.papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/)  
 
 ## TL;DR
 Reframes multi-turn jailbreaking as a test-time policy optimization problem under an adversarial POMDP framework. An Attacker and a Metacognitive Evaluator form a closed loop where dense analytical feedback from the Evaluator serves as a "semantic gradient" to guide the Attacker's belief updates and policy improvements. Without retraining any weights, it achieves an average ASR of 89.2% on 10 frontier models (including O1 / GPT-5-chat / Claude-3.7), while reducing token consumption by an average of 8.2x compared to strong baselines.

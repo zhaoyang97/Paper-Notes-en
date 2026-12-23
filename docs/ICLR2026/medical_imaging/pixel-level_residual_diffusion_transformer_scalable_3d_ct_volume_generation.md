@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c33bec6b3f2d9839
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel-Level Residual Diffusion Transformer: Scalable 3D CT Volume Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bWtRZQ1rm2](https://openreview.net/forum?id=bWtRZQ1rm2)  
 **Code**: https://github.com/Fredy-Zhang/PRDiT  
 **Area**: Medical Imaging / Diffusion Models / 3D Generation  
-**Keywords**: 3D CT Generation, Residual Diffusion, Diffusion Transformer, Voxel-level Generation, High-resolution Scaling
+**Keywords**: 3D CT Generation, Residual Diffusion, Diffusion Transformer, Voxel-level Generation, High-resolution Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/](https://en.papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/)  
 
 ## TL;DR
 PRDiT proposes a two-stage residual diffusion framework to generate high-resolution 3D CT volumes **directly at the voxel level**. It utilizes a lightweight MLP "Local Denoiser" to estimate low-frequency coarse structures from overlapping 3D patches, followed by a "Global Residual DiT" to recover high-frequency residuals using a global field of view. Combined with a hot predictor-corrector sampling and a scaling strategy that reuses low-resolution backbones, the method surpasses HA-GAN, 3D LDM, and WDM-3D in 3D FID, MMD, and Wasserstein distance on LIDC-IDRI / RAD-ChestCT, while reducing $256^3$ training costs to 1/4 ~ 1/6 of competitors.

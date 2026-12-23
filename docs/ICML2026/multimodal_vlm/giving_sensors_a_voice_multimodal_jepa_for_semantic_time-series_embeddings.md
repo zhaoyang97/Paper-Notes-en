@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f11cda1a96f9613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/giving_sensors_a_voice_multimodal_jepa_for_semantic_time-series_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/giving_sensors_a_voice_multimodal_jepa_for_semantic_time-series_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHARM: Using Multimodal JEPA + Channel Descriptions for Time Series Foundation Embedding
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31580](https://arxiv.org/abs/2605.31580)  
 **Code**: Not provided by the authors  
 **Area**: Time Series / Self-Supervised / Multimodal  
-**Keywords**: Time Series Foundation Models, JEPA, Channel Description, Equivariant Attention, Sensor Embedding
+**Keywords**: Time Series Foundation Models, JEPA, Channel Description, Equivariant Attention, Sensor Embedding  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/giving_sensors_a_voice_multimodal_jepa_for_semantic_time-series_embeddings/](https://en.papernotes.org/ICML2026/multimodal_vlm/giving_sensors_a_voice_multimodal_jepa_for_semantic_time-series_embeddings/)  
 
 ## TL;DR
 CHARM injects channel text descriptions (e.g., "temperature sensor °C") as an inductive bias into a time series Transformer and trains it using a JEPA objective (latent prediction rather than raw signal reconstruction). The resulting embeddings match specialized models like PatchTST, MOMENT, and Moirai across anomaly detection, classification, and forecasting using simple linear probes, while maintaining strict channel-permutation equivariance.

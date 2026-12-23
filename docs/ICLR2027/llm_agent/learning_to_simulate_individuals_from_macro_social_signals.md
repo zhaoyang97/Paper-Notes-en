@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: fb60553d970b4b89
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/learning_to_simulate_individuals_from_macro_social_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/learning_to_simulate_individuals_from_macro_social_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Simulate Individuals from Macro Social Signals
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.07062](https://arxiv.org/abs/2610.07062)  
 **OpenReview**: [https://openreview.net/forum?id=mMGYtEzsho](https://openreview.net/forum?id=mMGYtEzsho)  
 **Area**: LLM Agent  
-**Keywords**: User Simulation, Behavioral Reasoning, Prediction Markets, Theory of Mind, Curriculum RL
+**Keywords**: User Simulation, Behavioral Reasoning, Prediction Markets, Theory of Mind, Curriculum RL  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/learning_to_simulate_individuals_from_macro_social_signals/](https://en.papernotes.org/ICLR2027/llm_agent/learning_to_simulate_individuals_from_macro_social_signals/)  
 
 ## TL;DR
 This paper introduces `macro2mind`, which trains an LLM solely on aggregate prediction-market price trajectories via social behavioral decomposition and a hindsight-regret GRPO curriculum, inducing generalizable behavioral reasoning that transfers zero-shot to individual user simulation and downstream synthetic data generation.

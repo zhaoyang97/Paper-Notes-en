@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3287c19ab7f7b33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning 3D Scene Analogies with Neural Contextual Scene Maps
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.15897](https://arxiv.org/abs/2503.15897)  
 **Code**: [https://82magnolia.github.io/3d_scene_analogies/](https://82magnolia.github.io/3d_scene_analogies/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D scene analogy, scene mapping, descriptor field, contrastive learning, coarse-to-fine
+**Keywords**: 3D scene analogy, scene mapping, descriptor field, contrastive learning, coarse-to-fine  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/](https://en.papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/)  
 
 ## TL;DR
 

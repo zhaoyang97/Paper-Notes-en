@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a0aea4aca80b7f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/geodesicnvs_probability_density_geodesic_flow_matching_for_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/geodesicnvs_probability_density_geodesic_flow_matching_for_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeodesicNVS: Probability Density Geodesic Flow Matching for Novel View Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01010](https://arxiv.org/abs/2603.01010)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Flow Matching, Geodesic, Probability Density Manifold, Data-to-Data Mapping
+**Keywords**: Novel View Synthesis, Flow Matching, Geodesic, Probability Density Manifold, Data-to-Data Mapping  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/geodesicnvs_probability_density_geodesic_flow_matching_for_novel_view_synthesis/](https://en.papernotes.org/CVPR2026/3d_reconstruction/geodesicnvs_probability_density_geodesic_flow_matching_for_novel_view_synthesis/)  
 
 ## TL;DR
 

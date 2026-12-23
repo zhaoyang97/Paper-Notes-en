@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cfec53774825a90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/) for clean math rendering, diagrams, and cross-venue search.
+
 # PADiff: Predictive and Adaptive Diffusion Policies for Ad Hoc Teamwork
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.07260](https://arxiv.org/abs/2511.07260)  
 **Code**: None  
 **Area**: Image Generation / Multi-Agent Collaboration  
-**Keywords**: Ad Hoc Teamwork, Diffusion Models, Multimodal Policy, Predictive Guidance, Adaptive Feature Modulation
+**Keywords**: Ad Hoc Teamwork, Diffusion Models, Multimodal Policy, Predictive Guidance, Adaptive Feature Modulation  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/](https://en.papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/)  
 
 ## TL;DR
 

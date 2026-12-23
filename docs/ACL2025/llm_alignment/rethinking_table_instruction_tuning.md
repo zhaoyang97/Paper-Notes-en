@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49c56e9304ebaaae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/rethinking_table_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/rethinking_table_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Table Instruction Tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.14693](https://arxiv.org/abs/2501.14693)  
 **Code**: [MichiganNLP/TAMA](https://github.com/MichiganNLP/TAMA)  
 **Area**: Alignment RLHF / Instruction Tuning  
-**Keywords**: table understanding, instruction tuning, hyperparameter analysis, data efficiency, catastrophic forgetting
+**Keywords**: table understanding, instruction tuning, hyperparameter analysis, data efficiency, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/rethinking_table_instruction_tuning/](https://en.papernotes.org/ACL2025/llm_alignment/rethinking_table_instruction_tuning/)  
 
 ## TL;DR
 

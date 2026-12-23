@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 2d516020e5ce6a60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/tada_training-free_recipe_for_decoding_with_adaptive_kv_cache_compression_and_me/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/tada_training-free_recipe_for_decoding_with_adaptive_kv_cache_compression_and_me/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaDA: Training-free recipe for Decoding with Adaptive KV Cache Compression and Mean-centering
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04642](https://arxiv.org/abs/2506.04642)  
 **Code**: None  
 **Area**: Model Compression  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/tada_training-free_recipe_for_decoding_with_adaptive_kv_cache_compression_and_me/](https://en.papernotes.org/ACL2025/model_compression/tada_training-free_recipe_for_decoding_with_adaptive_kv_cache_compression_and_me/)  
 
 ## TL;DR
 

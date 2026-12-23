@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94befc2234546a6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCode: Updating Code API Knowledge with Reinforcement Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.20495](https://arxiv.org/abs/2506.20495)  
 **Code**: [https://github.com/zjunlp/ReCode](https://github.com/zjunlp/ReCode)  
 **Area**: Code Intelligence
-**Keywords**: Code Generation, API Update, Reinforcement Learning, GRPO, Version Migration
+**Keywords**: Code Generation, API Update, Reinforcement Learning, GRPO, Version Migration  
+**Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/](https://en.papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/)  
 
 ## TL;DR
 

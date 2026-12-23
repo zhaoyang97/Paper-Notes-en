@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11fab04166871623
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Memory for Out-of-Vision Manipulation in Vision-Language-Action
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.22283](https://arxiv.org/abs/2605.22283)  
 **Code**: To be released  
 **Area**: Robotics  
-**Keywords**: VLA, Spatial Memory, Out-of-Vision (OOV) Manipulation, Movable Head Camera, Memory-Guided Manipulation
+**Keywords**: VLA, Spatial Memory, Out-of-Vision (OOV) Manipulation, Movable Head Camera, Memory-Guided Manipulation  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/](https://en.papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/)  
 
 ## TL;DR
 SOMA equips VLA with a persistent spatial-semantic memory built via active scanning with a movable head camera. This memory supports incremental online updates and instruction-based retrieval, enabling robots to stably manipulate objects outside the current field of view (OOV). In five real-world OOV grasping tasks, SOMA reduces the time to first gaze, head search path, and number of grasp attempts by 40-60%.

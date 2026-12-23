@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 183aed4b5cea93f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retro*: Optimizing LLMs for Reasoning-Intensive Document Retrieval
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0WGl8PNMSA](https://openreview.net/forum?id=0WGl8PNMSA)  
 **Code**: https://github.com/VectorSpaceLab/agentic-search/tree/main/Retro-star  
 **Area**: Information Retrieval / Reasoning-Enhanced IR / LLM Reranking  
-**Keywords**: Reasoning-Intensive Retrieval, Scoring Rubric, Test-time Scaling, Reinforcement Learning, Composite Reward
+**Keywords**: Reasoning-Intensive Retrieval, Scoring Rubric, Test-time Scaling, Reinforcement Learning, Composite Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/](https://en.papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/)  
 
 ## TL;DR
 Retro* reformulates the task of "determining relevance between query and document" into a **pointwise reasoning task based on an explicit 0–100 rubric**. It utilizes score integration across multiple samples during test-time and a customized SFT + RL training strategy designed for the scoring mechanism. It achieves SOTA on the reasoning-intensive retrieval benchmark BRIGHT while being significantly faster than listwise/setwise methods due to its native pointwise parallelism.

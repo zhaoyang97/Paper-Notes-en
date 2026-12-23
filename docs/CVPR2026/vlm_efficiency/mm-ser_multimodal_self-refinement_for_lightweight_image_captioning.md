@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 75a37a81d755e1d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-SeR: Multimodal Self-Refinement for Lightweight Image Captioning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 75a37a81d755e1d1
 **Code**: TBD  
 **Area**: Multimodal VLM / Image Captioning / Edge Deployment  
 **Keywords**: Lightweight image captioning, self-refinement, multimodal, on-device deployment, visual features  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/](https://en.papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/)  
 
 ## TL;DR
 The authors first observe that replacing a 7B language model in an MLLM with a 125M OPT can approximate large model performance on factual image descriptions. They then propose MM-SeR, a multimodal self-refinement framework: the lightweight model first generates a coarse description, which then guides the extraction of finer visual features for a second refinement stage. This achieves performance parity with large models on single-sentence/detailed descriptions and long-video QA, while reducing parameters by 93% and inference time by 97%.

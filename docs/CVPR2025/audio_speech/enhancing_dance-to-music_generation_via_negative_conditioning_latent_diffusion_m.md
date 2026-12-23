@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e11bf80f385f6753
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/enhancing_dance-to-music_generation_via_negative_conditioning_latent_diffusion_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/enhancing_dance-to-music_generation_via_negative_conditioning_latent_diffusion_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Dance-to-Music Generation via Negative Conditioning Latent Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22138](https://arxiv.org/abs/2503.22138)  
 **Code**: [https://github.com/Changchangsun/PN-Diffusion](https://github.com/Changchangsun/PN-Diffusion)  
 **Area**: Diffusion Models  
-**Keywords**: Dance-to-Music Generation, Negative Conditioning Diffusion, Bi-directional Diffusion Process, Beat Alignment, Latent Diffusion Models
+**Keywords**: Dance-to-Music Generation, Negative Conditioning Diffusion, Bi-directional Diffusion Process, Beat Alignment, Latent Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/enhancing_dance-to-music_generation_via_negative_conditioning_latent_diffusion_m/](https://en.papernotes.org/CVPR2025/audio_speech/enhancing_dance-to-music_generation_via_negative_conditioning_latent_diffusion_m/)  
 
 ## TL;DR
 This work proposes PN-Diffusion, which extracts positive and negative beat conditions from forward-played and backward-played dance videos respectively. It designs a dual diffusion and reverse process to jointly train a U-Net, enhancing the beat consistency and music quality of generated music with dance movements. On the AIST++ and TikTok datasets, it improves BCS by 1.80/3.85 and BHS by 4.22/5.90.

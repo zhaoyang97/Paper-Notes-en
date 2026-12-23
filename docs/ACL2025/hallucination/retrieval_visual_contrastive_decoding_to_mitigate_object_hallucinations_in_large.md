@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 39aa6a39fe513612
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieval Visual Contrastive Decoding to Mitigate Object Hallucinations in Large Vision-Language Models
 
 **Conference**: ACL2025  
@@ -22,7 +25,8 @@ content_hash: 39aa6a39fe513612
 **Authors**: Jihoon Lee, Min Song (Yonsei University, Onoma AI)
 **Code**: [GitHub](https://github.com/JiHoonLee9898/RVCD)  
 **Area**: Hallucination Detection  
-**Keywords**: Object Hallucination, Contrastive Decoding, LVLM, Image Retrieval, Plug-and-Play
+**Keywords**: Object Hallucination, Contrastive Decoding, LVLM, Image Retrieval, Plug-and-Play  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/](https://en.papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/)  
 
 ## TL;DR
 

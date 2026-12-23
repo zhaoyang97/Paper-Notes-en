@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57db6fa9d78181cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution Learning Meets Graph Structure Sampling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2405.07914](https://arxiv.org/abs/2405.07914)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Bayesian networks, distribution learning, graph structure sampling, online learning, chordal graphs
+**Keywords**: Bayesian networks, distribution learning, graph structure sampling, online learning, chordal graphs  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/)  
 
 ## TL;DR
 This paper establishes a novel connection between PAC learning of high-dimensional probabilistic graphical models and efficient counting/sampling of graph structures. By reducing the maintenance of an exponentially large expert pool to a weighted DAG sampling problem via online learning frameworks (EWA/RWM), the paper presents the first efficient agnostic learning algorithm for Bayesian networks with chordal graph skeletons, and improves the sample complexity for tree-structured distributions from $O(nk^3/\varepsilon)$ to the optimal $O(nk^2/\varepsilon)$.

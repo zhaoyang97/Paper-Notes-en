@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 64f05fd60ad982d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Logits Adjustment and Exploration for Test-Time Adaptation in Vision Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 64f05fd60ad982d8
 **Code**: To be confirmed (The original text states "Code is available here" but no specific link is provided)  
 **Area**: Multimodal VLM / Test-Time Adaptation  
 **Keywords**: Test-Time Adaptation, CLIP, Logit Calibration, Category Bias, Caching Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/](https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/)  
 
 ## TL;DR
 Addressing the issue where Test-Time Adaptation (TTA) for VLMs tends to select only high-confidence samples, leading to "inherited model category bias + insufficient exploration," this paper proposes DLAE. It utilizes Dynamic Logits Adjustment (DLA) to de-bias logits by multiplying them with a balancing factor based on online prediction statistics. Furthermore, it introduces Consistency-Guided Exploration Caching (CGEC) to specifically incorporate decision-boundary samples—those whose predictions "flip" after calibration—into the cache under dual semantic and temporal consistency constraints. This allows for stable exploration of low-confidence regions, consistently outperforming SOTA methods like DPE on both Cross-Domain and OOD benchmarks.

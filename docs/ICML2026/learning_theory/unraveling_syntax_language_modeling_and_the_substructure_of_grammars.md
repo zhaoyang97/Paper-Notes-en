@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 5f3a6d9fd0121913
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unraveling Syntax: Language Modeling and the Substructure of Grammars
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.02524](https://arxiv.org/abs/2510.02524)  
 **Code**: https://github.com/laschulz/pcfg-transformer-learning  
 **Area**: Learning Theory / Language Model Learning Dynamics / Formal Languages  
-**Keywords**: Context-Free Grammar, PCFG, Subgrammar, Loss Decomposition, Parallel Learning
+**Keywords**: Context-Free Grammar, PCFG, Subgrammar, Loss Decomposition, Parallel Learning  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/](https://en.papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/)  
 
 ## TL;DR
 This paper establishes a foundational set of theorems linking "language modeling loss" to the "substructures of Context-Free Grammars (CFG)," proving that the KL divergence of language modeling can be linearly decomposed recursively along the subgrammar hierarchy. Through training small transformers on synthetic PCFGs, it is discovered that models learn all subgrammars **in parallel** (unlike children who master simple structures first). While PCFG subgrammar pre-training primarily benefits models that are small relative to the grammar complexity, it consistently aligns internal representations more closely with the grammar's sub-structures.

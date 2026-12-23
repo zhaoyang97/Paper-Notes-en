@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 775d328fb80f744e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Intervene or Not: Guiding Inference-time Alignment with Probabilistic Model Blending
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.11201](https://arxiv.org/abs/2606.11201)  
 **Code**: https://github.com/DecayingSeart/BlendIn  
 **Area**: RLHF Alignment / Inference-time Alignment / Decoding Strategy  
-**Keywords**: Inference-time alignment, distribution blending, quality blindness, intervention paradox, guidance model
+**Keywords**: Inference-time alignment, distribution blending, quality blindness, intervention paradox, guidance model  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/](https://en.papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/)  
 
 ## TL;DR
 Addressing the "quality blindness" in inference-time alignment—where an aligned model guides an unaligned base model token-by-token but fails to distinguish good advice from bad, leading to an "intervention paradox" where more intervention results in worse performance—BlendIn adopts quality-aware probabilistic distribution blending. At positions where the base model is uncertain, it adaptively fuses the distributions of both models based on their respective confidence levels before greedily selecting a token. This preserves beneficial guidance while suppressing unreliable suggestions, achieving up to a 50% consistent improvement on the most challenging high-intervention model pairs.

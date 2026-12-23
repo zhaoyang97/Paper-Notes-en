@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c23f6c84101071f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Align or Not to Align: Strategic Multimodal Representation Alignment for Optimal Performance
 
 **Conference**: AAAI2026
 **arXiv**: [2511.12121](https://arxiv.org/abs/2511.12121)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: [multimodal alignment, contrastive learning, partial information decomposition, redundant information, unimodal encoders]
+**Keywords**: [multimodal alignment, contrastive learning, partial information decomposition, redundant information, unimodal encoders]  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/](https://en.papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/)  
 
 ## TL;DR
 

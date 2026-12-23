@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95d5bdbfa7ef7dd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/vision-language_models_mistake_head_orientation_for_gaze_direction_nonverbal_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/vision-language_models_mistake_head_orientation_for_gaze_direction_nonverbal_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Models Mistake Head Orientation for Gaze Direction: Nonverbal Conversation Cues
 
 **Conference**: ACL2026  
 **arXiv**: [2506.05412](https://arxiv.org/abs/2506.05412)  
 **Code**: https://zoryzhang.github.io/gaze  
 **Area**: Multimodal VLM  
-**Keywords**: Gaze target inference, head orientation bias, nonverbal cues, VLM behavior evaluation, controlled experiments
+**Keywords**: Gaze target inference, head orientation bias, nonverbal cues, VLM behavior evaluation, controlled experiments  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/vision-language_models_mistake_head_orientation_for_gaze_direction_nonverbal_con/](https://en.papernotes.org/ACL2026/multimodal_vlm/vision-language_models_mistake_head_orientation_for_gaze_direction_nonverbal_con/)  
 
 ## TL;DR
 This paper uses 1,360 controlled real-world photos and pre-registered statistical tests to find that current VLMs perform much worse than humans in judging which object a person is looking at. They primarily mistake head orientation for gaze direction. Fine-tuning specialized gaze models can alleviate but cannot completely eliminate this bias.

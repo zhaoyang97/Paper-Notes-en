@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6c6bc49116f71c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/) for clean math rendering, diagrams, and cross-venue search.
+
 # BARREL: Boundary-Aware Reasoning for Factual and Reliable LRMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lUEedsO2RO](https://openreview.net/forum?id=lUEedsO2RO)  
 **Code**: TBD  
 **Area**: LLM Reasoning / Factual Reliability / Hallucination Mitigation  
-**Keywords**: Large Reasoning Models, Knowledge Boundary, Uncertainty Refusal, Overthinking, GRPO
+**Keywords**: Large Reasoning Models, Knowledge Boundary, Uncertainty Refusal, Overthinking, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/](https://en.papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/)  
 
 ## TL;DR
 Addressing the tendency of Large Reasoning Models (LRMs) to "hallucinate rather than admit ignorance" in factual QA, this paper identifies two pathological reasoning patterns triggered by "factual overthinking." It proposes BARREL, a three-stage training framework (Knowledge Boundary Labeling $\rightarrow$ Boundary-Aware SFT $\rightarrow$ GRPO with Reliability Rewards). BARREL improves the reliability of DeepSeek-R1-Distill-Llama-8B from 39.33% to 61.48% while simultaneously increasing accuracy.

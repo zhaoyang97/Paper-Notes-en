@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2ccc6b6a89d9e9de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARMOR: Aligning Secure and Safe Large Language Models via Meticulous Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2ccc6b6a89d9e9de
 **Code**: [https://github.com/SaFo-Lab/armor](https://github.com/SaFo-Lab/armor)  
 **Area**: LLM Security / Jailbreak Defense / Safety Alignment  
 **Keywords**: Jailbreak Defense, Intent Extraction, Safety Reasoning, Strategy Library, Step-wise DPO, Test-time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/](https://en.papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/)  
 
 ## TL;DR
 ARMOR reformulates "jailbreak defense" as a "core malicious intent extraction" problem. Through a three-step "Meticulous Reasoning" process (Strategy Analysis → Intent Analysis → Strategic Safety Review) combined with a pluggable and updatable jailbreak strategy library, it reduces the success rate of advanced optimization-based jailbreak attacks from over 0.4 to 0.06.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aafe41c19dff0317
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-Guided Multi-Scale Frequency Representation Adaptation
 
 **Conference**: ACL2026  
 **arXiv**: [2605.08181](https://arxiv.org/abs/2605.08181)  
 **Code**: https://github.com/Kelvin-ywc/FreqAdapter  
 **Area**: Multimodal VLM / Parameter-Efficient Fine-Tuning  
-**Keywords**: Frequency Domain Adaptation, DCT, Multi-scale Features, Text-guided, CLIP/LLaVA
+**Keywords**: Frequency Domain Adaptation, DCT, Multi-scale Features, Text-guided, CLIP/LLaVA  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/](https://en.papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/)  
 
 ## TL;DR
 This paper proposes FreqAdapter, which transforms visual and textual embeddings of CLIP/LLaVA into the DCT frequency domain. It employs text-guided multi-scale global adaptation and cross-modal modulation to fine-tune visual frequency representations. With approximately 0.11% additional parameters, it consistently outperforms common prompt/adapter methods in image-text retrieval and VQA.

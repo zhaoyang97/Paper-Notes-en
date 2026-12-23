@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89d00b3f69caf6ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARCANE: A Multi-Agent Framework for Interpretable and Configurable Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.06196](https://arxiv.org/abs/2512.06196)  
 **Code**: [https://github.com/DeepFlow-research/manager_agent_gym](https://github.com/DeepFlow-research/manager_agent_gym)  
 **Area**: LLM Agent  
-**Keywords**: interpretable alignment, rubric learning, multi-agent collaboration, GSPO, test-time alignment
+**Keywords**: interpretable alignment, rubric learning, multi-agent collaboration, GSPO, test-time alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/](https://en.papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/)  
 
 ## TL;DR
 This paper proposes ARCANE, a framework that formulates alignment as a multi-agent collaboration problem. A manager agent learns to generate natural-language rubrics (weighted verifiable criterion sets) through dialogue with stakeholders, which serve as interpretable proxy reward functions for a worker agent. Via two-stage SFT+GSPO training, the framework enables test-time configurable alignment, improving mean return from 0.58 to 0.74 (N=8) on the GDPVal benchmark with the GSPO variant.

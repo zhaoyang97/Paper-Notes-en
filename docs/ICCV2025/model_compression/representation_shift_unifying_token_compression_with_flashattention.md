@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e48c74bc3446b84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/representation_shift_unifying_token_compression_with_flashattention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/representation_shift_unifying_token_compression_with_flashattention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation Shift: Unifying Token Compression with FlashAttention
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00367](https://arxiv.org/abs/2508.00367)  
 **Code**: [https://github.com/mlvlab/Representation-Shift](https://github.com/mlvlab/Representation-Shift)  
 **Area**: Information Retrieval
-**Keywords**: Token Pruning, FlashAttention, Representation Shift, Vision Transformer, Model Acceleration
+**Keywords**: Token Pruning, FlashAttention, Representation Shift, Vision Transformer, Model Acceleration  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/representation_shift_unifying_token_compression_with_flashattention/](https://en.papernotes.org/ICCV2025/model_compression/representation_shift_unifying_token_compression_with_flashattention/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 9961957c1f0e150b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/) for clean math rendering, diagrams, and cross-venue search.
+
 # GHOST: Geometry-Hierarchical Online Streaming Token Eviction for Efficient 3D Reconstruction
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 9961957c1f0e150b
 **OpenReview**: [https://openreview.net/forum?id=qhHNkQs6l0](https://openreview.net/forum?id=qhHNkQs6l0)  
 **Code**: [https://github.com/lokiniuniu/GHOST](https://github.com/lokiniuniu/GHOST)  
 **Area**: 3D Reconstruction & Rendering
-**Keywords**: Streaming 3D Reconstruction, KV Cache Compression, Geometry-Hierarchical Scoring, Token Eviction, Layer-Wise Budget Allocation
+**Keywords**: Streaming 3D Reconstruction, KV Cache Compression, Geometry-Hierarchical Scoring, Token Eviction, Layer-Wise Budget Allocation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/)  
 
 ## TL;DR
 Addressing the linear KV cache expansion bottleneck in long-sequence monocular streaming 3D reconstruction, GHOST introduces a training-free geometry-hierarchical online token eviction framework that leverages the model's own pose, depth, and point confidence predictions for dual-level pruning, combined with special-token privilege protection and cosine-similarity-guided layer-wise budgeting to reduce memory by nearly half and deliver 1.75× speedup without reconstruction degradation.

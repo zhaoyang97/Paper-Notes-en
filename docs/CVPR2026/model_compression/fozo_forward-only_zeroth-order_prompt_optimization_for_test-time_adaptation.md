@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16450c27589fff73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/fozo_forward-only_zeroth-order_prompt_optimization_for_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/fozo_forward-only_zeroth-order_prompt_optimization_for_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOZO: Forward-Only Zeroth-Order Prompt Optimization for Test-Time Adaptation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.04733](https://arxiv.org/abs/2603.04733)  
 **Code**: [eVI-group-SCU/FOZO](https://github.com/eVI-group-SCU/FOZO)  
 **Area**: Model Compression  
-**Keywords**: Test-Time Adaptation, Zeroth-Order Optimization, Visual Prompt, Forward Propagation, Quantized Model Deployment
+**Keywords**: Test-Time Adaptation, Zeroth-Order Optimization, Visual Prompt, Forward Propagation, Quantized Model Deployment  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/fozo_forward-only_zeroth-order_prompt_optimization_for_test-time_adaptation/](https://en.papernotes.org/CVPR2026/model_compression/fozo_forward-only_zeroth-order_prompt_optimization_for_test-time_adaptation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1356ae0e953235ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/dash_a_meta-attack_framework_for_synthesizing_effective_and_stealthy_adversarial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/dash_a_meta-attack_framework_for_synthesizing_effective_and_stealthy_adversarial/) for clean math rendering, diagrams, and cross-venue search.
+
 # DASH: A Meta-Attack Framework for Synthesizing Effective and Stealthy Adversarial Examples
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.13309](https://arxiv.org/abs/2508.13309)  
 **Code**: https://github.com/siege-research/DASH (Available)  
 **Area**: Safety  
-**Keywords**: Adversarial Attacks, Perceptual Alignment, Differentiable Meta-Attack, Soft-Attention Composition, Multi-Stage Chaining
+**Keywords**: Adversarial Attacks, Perceptual Alignment, Differentiable Meta-Attack, Soft-Attention Composition, Multi-Stage Chaining  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/dash_a_meta-attack_framework_for_synthesizing_effective_and_stealthy_adversarial/](https://en.papernotes.org/CVPR2026/llm_safety/dash_a_meta-attack_framework_for_synthesizing_effective_and_stealthy_adversarial/)  
 
 ## TL;DR
 DASH treats a set of off-the-shelf $\ell_p$ norm attacks (PGD, CW, various FGSM variants, etc.) as components, "softly combining" their adversarial examples using learnable softmax weights and refining them through multi-stage chaining. It learns these weights end-to-end via a meta-loss that simultaneously optimizes attack success rate and SSIM perceptual similarity. On adversarially trained robust models, it pushes the attack success rate to nearly 100% while remaining more stealthy than specialized perceptually-aligned attacks (e.g., AdvAD).

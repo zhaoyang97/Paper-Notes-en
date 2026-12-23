@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e20f3c9efcb414a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/continual_reinforcement_learning_by_planning_with_online_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/continual_reinforcement_learning_by_planning_with_online_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Reinforcement Learning by Planning with Online World Models
 
 **Conference**: ICML 2025 (Spotlight)  
 **arXiv**: [2507.09177](https://arxiv.org/abs/2507.09177)  
 **Code**: None  
 **Area**: Reinforcement Learning / Continual Learning  
-**Keywords**: Continual Reinforcement Learning, Online World Models, Catastrophic Forgetting, Follow-The-Leader, Model Predictive Control
+**Keywords**: Continual Reinforcement Learning, Online World Models, Catastrophic Forgetting, Follow-The-Leader, Model Predictive Control  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/continual_reinforcement_learning_by_planning_with_online_world_models/](https://en.papernotes.org/ICML2025/reinforcement_learning/continual_reinforcement_learning_by_planning_with_online_world_models/)  
 
 ## TL;DR
 

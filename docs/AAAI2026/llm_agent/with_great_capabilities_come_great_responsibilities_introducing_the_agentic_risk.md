@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eeb718288f85bb64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/with_great_capabilities_come_great_responsibilities_introducing_the_agentic_risk/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/with_great_capabilities_come_great_responsibilities_introducing_the_agentic_risk/) for clean math rendering, diagrams, and cross-venue search.
+
 # With Great Capabilities Come Great Responsibilities: Introducing the Agentic Risk & Capability Framework for Governing Agentic AI Systems
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.22211](https://arxiv.org/abs/2512.22211)  
 **Code**: None (framework openly available)  
 **Area**: LLM Agent / AI Governance
-**Keywords**: agent governance, risk assessment framework, capability analysis, technical controls, AI safety
+**Keywords**: agent governance, risk assessment framework, capability analysis, technical controls, AI safety  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/with_great_capabilities_come_great_responsibilities_introducing_the_agentic_risk/](https://en.papernotes.org/AAAI2026/llm_agent/with_great_capabilities_come_great_responsibilities_introducing_the_agentic_risk/)  
 
 ## TL;DR
 

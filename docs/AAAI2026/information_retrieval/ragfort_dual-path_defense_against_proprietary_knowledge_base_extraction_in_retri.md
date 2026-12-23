@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22db878c76248f63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/ragfort_dual-path_defense_against_proprietary_knowledge_base_extraction_in_retri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/ragfort_dual-path_defense_against_proprietary_knowledge_base_extraction_in_retri/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAGFort: Dual-Path Defense Against Proprietary Knowledge Base Extraction in Retrieval-Augmented Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10128](https://arxiv.org/abs/2511.10128)  
 **Code**: [https://github.com/happywinder/RAGFort](https://github.com/happywinder/RAGFort)  
 **Area**: Information Retrieval
-**Keywords**: RAG Security, Knowledge Base Protection, Contrastive Reindexing, Cascade Generation, Dual-Path Defense
+**Keywords**: RAG Security, Knowledge Base Protection, Contrastive Reindexing, Cascade Generation, Dual-Path Defense  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/ragfort_dual-path_defense_against_proprietary_knowledge_base_extraction_in_retri/](https://en.papernotes.org/AAAI2026/information_retrieval/ragfort_dual-path_defense_against_proprietary_knowledge_base_extraction_in_retri/)  
 
 ## TL;DR
 

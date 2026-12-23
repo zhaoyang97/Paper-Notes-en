@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d61013bf4838a2b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/when_do_graph_foundation_models_transfer_a_data-centric_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/when_do_graph_foundation_models_transfer_a_data-centric_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Do Graph Foundation Models Transfer? A Data-Centric Theory
 
 **Conference**: ICML2026  
 **arXiv**: [2605.29828](https://arxiv.org/abs/2605.29828)  
 **Code**: https://github.com/zhuconv/GraphFM  
 **Area**: Graph Learning  
-**Keywords**: Graph Foundation Models, graphon, transfer theory, positional encoding, graph data curation
+**Keywords**: Graph Foundation Models, graphon, transfer theory, positional encoding, graph data curation  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/when_do_graph_foundation_models_transfer_a_data-centric_theory/](https://en.papernotes.org/ICML2026/graph_learning/when_do_graph_foundation_models_transfer_a_data-centric_theory/)  
 
 ## TL;DR
 This paper utilizes graphons to represent graphs of varying sizes and domains within a unified continuous space. It proves that cross-domain output discrepancies in graph foundation models (GFMs) can be decomposed into two finite sampling errors and an intrinsic graphon domain discrepancy. Synthetic and real-world experiments demonstrate that graph size, structural shift, and spectral positional encoding stability collectively determine transfer success.

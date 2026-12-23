@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9db58ae43313fd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/watermark_segment_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/watermark_segment_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficiently Identifying Watermarked Segments in Mixed-Source Texts
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.03600](https://arxiv.org/abs/2410.03600)  
 **Code**: [https://github.com/XuandongZhao/llm-watermark-location](https://github.com/XuandongZhao/llm-watermark-location)  
 **Area**: Safety  
-**Keywords**: watermark detection, mixed-source text, geometric cover, online learning, watermark localization
+**Keywords**: watermark detection, mixed-source text, geometric cover, online learning, watermark localization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/watermark_segment_detection/](https://en.papernotes.org/ACL2025/llm_safety/watermark_segment_detection/)  
 
 ## TL;DR
 Proposes two efficient methods (Geometric Cover Detector and Adaptive Online Locator) to detect and precisely locate watermarked segments in long mixed-source texts, reducing the time complexity from $O(n^2)$ to $O(n \log n)$, significantly outperforming baselines across three mainstream watermarking techniques.

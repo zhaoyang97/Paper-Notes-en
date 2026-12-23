@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 81876881e6a5bbe6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/) for clean math rendering, diagrams, and cross-venue search.
+
 # EEPO: Exploration-Enhanced Policy Optimization via Sample-then-Forget
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 81876881e6a5bbe6
 **Paper**: OpenReview Accepted (Not yet on arXiv)  
 **Code**: [https://github.com/ChanLiang/EEPO](https://github.com/ChanLiang/EEPO)  
 **Area**: Reinforcement Learning / Policy Optimization (Note: This paper falls under reinforcement learning/policy optimization and is not related to LLM safety; it should be categorized under reinforcement_learning)  
-**Keywords**: Reinforcement Learning, Policy Optimization, Exploration-Exploitation Balance, LLM Reasoning, Entropy Collapse
+**Keywords**: Reinforcement Learning, Policy Optimization, Exploration-Exploitation Balance, LLM Reasoning, Entropy Collapse  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/](https://en.papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84dfaf975c5e06fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeRAG: Benchmarking Security in Retrieval-Augmented Generation of Large Language Model
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.18636](https://arxiv.org/abs/2501.18636)  
 **Code**: [GitHub](https://github.com/IAAR-Shanghai/SafeRAG)  
 **Area**: Information Retrieval / RAG Security  
-**Keywords**: RAG security, silver noise, inter-context conflict, soft ad, white DoS
+**Keywords**: RAG security, silver noise, inter-context conflict, soft ad, white DoS  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/](https://en.papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/)  
 
 ## TL;DR
 

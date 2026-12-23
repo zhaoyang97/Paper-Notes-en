@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fb93dd5fb34bf4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Responsible Federated LLMs via Safety Filtering and Constitutional AI
 
 **Conference**: ACL2026  
 **arXiv**: [2502.16691](https://arxiv.org/abs/2502.16691)  
 **Code**: None  
 **Area**: LLM Safety / Federated Learning  
-**Keywords**: Federated LLM, Safety Filtering, Constitutional AI, LoRA, Responsible AI
+**Keywords**: Federated LLM, Safety Filtering, Constitutional AI, LoRA, Responsible AI  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/](https://en.papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/)  
 
 ## TL;DR
 This paper integrates safety filters and Constitutional AI (CAI) into the FedLLM workflow. It demonstrates that harmful client data significantly compromises global model safety, while client-side filtering combined with low-cost server-side CAI fine-tuning can restore AdvBench safety scores from approximately 72% to over 96%.

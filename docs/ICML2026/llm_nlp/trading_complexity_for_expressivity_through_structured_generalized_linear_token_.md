@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 63c8c237c97761c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Generalized Linear Token Mixing: Shifting Gears Between Complexity and Expressivity with SND + Kronecker
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31367](https://arxiv.org/abs/2605.31367)  
 **Code**: Not listed  
 **Area**: Attention / State Space Models / Efficient Sequence Modeling  
-**Keywords**: token mixing, attention, SSM, high-order recurrence, time complexity, cache size
+**Keywords**: token mixing, attention, SSM, high-order recurrence, time complexity, cache size  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/](https://en.papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/)  
 
 ## TL;DR
 The paper proposes a unified "direct input mixing $\mathbf{A}$ + output recursive mixing $\mathbf{B}$" framework $Y = (I - B)^{-1} A X$ that encompasses attention, SSMs, linear recurrence, and high-order recurrence. It proves that the sparsity pattern of $A$ and $B$ directly controls the complexity gradient from $\mathcal{O}(n \log n)$ to $\mathcal{O}(n^2)$. Two translation-invariant modes, $f(k) = 2^k$ and $f(k) = k^2+1$, are introduced as new choices for $\mathcal{O}(n \log n)$ and $\mathcal{O}(n \sqrt{n})$ complexity, with cache sizes reducible to $\mathcal{O}(\log n)$ or $\mathcal{O}(\sqrt{n})$.

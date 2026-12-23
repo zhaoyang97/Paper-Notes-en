@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4692b85699e016af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # TransBench: Breaking Barriers for Transferable Graphical User Interface Agents in Dynamic Digital Environments
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.17629](https://arxiv.org/abs/2505.17629)  
 **Code**: TransBench (will be released)  
 **Area**: Human-Computer Interaction / GUI Agent  
-**Keywords**: GUI grounding, transferability, cross-version, cross-platform, cross-app, benchmark
+**Keywords**: GUI grounding, transferability, cross-version, cross-platform, cross-app, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/](https://en.papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/)  
 
 ## TL;DR
 This paper proposes TransBench, the first benchmark to systematically evaluate the **transferability** (cross-version/cross-platform/cross-app) of GUI Agents. It covers 81 Chinese Apps, 1459 screenshots, and 22K+ annotated instructions. Experiments show that fine-tuning on older versions can effectively transfer to new versions and other platforms, with Android data exhibiting the strongest generalization in cross-platform migration.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43a1b5470a06c612
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xcf0QcTcGS](https://openreview.net/forum?id=xcf0QcTcGS)  
 **Code**: To be confirmed  
 **Area**: AI Safety / LLM Safety  
-**Keywords**: Pretraining data filtering, Tamper-resistance, Open-weight security, Biothreat knowledge, Defense-in-depth
+**Keywords**: Pretraining data filtering, Tamper-resistance, Open-weight security, Biothreat knowledge, Defense-in-depth  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/](https://en.papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/)  
 
 ## TL;DR
 The authors propose a multi-stage pretraining data filtering pipeline utilizing a "blocklist + ModernBERT classifier" to remove dual-use biothreat-related text from the corpus. By training a 6.9B model from scratch, they achieve "harmlessness" that persists even under adversarial fine-tuning of up to 10,000 steps and 300 million tokens—outperforming existing post-training defenses by over an order of magnitude without compromising general capabilities.

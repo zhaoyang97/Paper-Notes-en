@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6854f61f4338c297
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/fixing_the_broken_compass_diagnosing_and_improving_inference-time_reward_modelin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/fixing_the_broken_compass_diagnosing_and_improving_inference-time_reward_modelin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fixing the Broken Compass: Diagnosing and Improving Inference-Time Reward Modeling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.05188](https://arxiv.org/abs/2503.05188)  
 **Code**: [GitHub](https://github.com/BugMakerzzz/CRISP)  
 **Area**: LLM Inference  
-**Keywords**: [Reward Model, inference-time scaling, CRISP, Best-of-N, MCTS]
+**Keywords**: [Reward Model, inference-time scaling, CRISP, Best-of-N, MCTS]  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/fixing_the_broken_compass_diagnosing_and_improving_inference-time_reward_modelin/](https://en.papernotes.org/ICLR2026/llm_reasoning/fixing_the_broken_compass_diagnosing_and_improving_inference-time_reward_modelin/)  
 
 ## TL;DR
 

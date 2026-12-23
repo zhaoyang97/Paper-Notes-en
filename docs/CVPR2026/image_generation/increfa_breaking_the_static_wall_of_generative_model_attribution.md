@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6116d11204d80335
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # IncreFA: Breaking the Static Wall of Generative Model Attribution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.17736](https://arxiv.org/abs/2604.17736)  
 **Code**: https://github.com/Ant0ny44/IncreFA (Available)  
 **Area**: Image Generation / Generative Model Attribution / Incremental Learning / Open-set Recognition  
-**Keywords**: Generative model attribution, incremental learning, hierarchical orthogonal prior, latent space memory, open-set recognition
+**Keywords**: Generative model attribution, incremental learning, hierarchical orthogonal prior, latent space memory, open-set recognition  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/](https://en.papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/)  
 
 ## TL;DR
 This paper redefines the static classification problem of "identifying which generative model produced an image" as **incremental attribution**. By encoding the "lineage" of generative models with hierarchical orthogonal priors and using a latent space memory bank for replay and synthesizing pseudo-unseen samples, the system evolves continuously without forgetting. It achieves SOTA attribution accuracy and a 98.93% unseen detection rate on the new IABench benchmark covering 28 generative models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea2a6b94011e7eeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Just Go Parallel: Improving the Multilingual Capabilities of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.13044](https://arxiv.org/abs/2506.13044)  
 **Code**: [nusnlp/just-go-parallel](https://github.com/nusnlp/just-go-parallel)  
 **Area**: Multilingual / MT  
-**Keywords**: parallel data, multilingual LLM, continual pre-training, translation, cross-lingual alignment
+**Keywords**: parallel data, multilingual LLM, continual pre-training, translation, cross-lingual alignment  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/](https://en.papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e829a3348ca51bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/exploring_in-context_example_generation_for_machine_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/exploring_in-context_example_generation_for_machine_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring In-context Example Generation for Machine Translation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00507](https://arxiv.org/abs/2506.00507)  
 **Code**: [GitHub](https://github.com/aiclaudev/DAT)  
 **Area**: Multilingual Translation  
-**Keywords**: Machine Translation, In-context Learning, Low-resource Languages, Example Generation, Maximal Marginal Relevance
+**Keywords**: Machine Translation, In-context Learning, Low-resource Languages, Example Generation, Maximal Marginal Relevance  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/exploring_in-context_example_generation_for_machine_translation/](https://en.papernotes.org/ACL2025/multilingual_mt/exploring_in-context_example_generation_for_machine_translation/)  
 
 ## TL;DR
 

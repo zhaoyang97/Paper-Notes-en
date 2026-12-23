@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e4052b7e73bcf57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/housemind_tokenization_mllm_floor_plan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/housemind_tokenization_mllm_floor_plan/) for clean math rendering, diagrams, and cross-venue search.
+
 # HouseMind: Tokenization Allows MLLMs to Understand, Generate and Edit Architectural Floor Plans
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11640](https://arxiv.org/abs/2603.11640)  
 **Code**: [https://housemind.github.io/](https://housemind.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: Architectural Floor Plans, VQ-VAE, Multimodal LLM, Spatial Reasoning, Hierarchical Tokens
+**Keywords**: Architectural Floor Plans, VQ-VAE, Multimodal LLM, Spatial Reasoning, Hierarchical Tokens  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/housemind_tokenization_mllm_floor_plan/](https://en.papernotes.org/CVPR2026/multimodal_vlm/housemind_tokenization_mllm_floor_plan/)  
 
 ## TL;DR
 The paper proposes HouseMind, which discretizes architectural floor plan outlines and room instances into spatial tokens using a hierarchical VQ-VAE. These are unified with text tokens in a single vocabulary, enabling a small-scale LLM (0.6B) to achieve three major tasks—understanding, generation, and editing—within a single autoregressive framework. It significantly outperforms methods based on diffusion models and large-scale VLMs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 737347f42f01f549
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/visuriddles_fine-grained_perception_is_a_primary_bottleneck_for_multimodal_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/visuriddles_fine-grained_perception_is_a_primary_bottleneck_for_multimodal_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisuRiddles: Fine-Grained Perception is a Primary Bottleneck for Multimodal Large Language Models in Abstract Visual Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fGRwRnDVMX](https://openreview.net/forum?id=fGRwRnDVMX)  
 **Code**: https://github.com/yh-hust/VisuRiddles (Available)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Abstract Visual Reasoning, Fine-grained Perception, Visual Riddle Benchmark, Data Synthesis, Reinforcement Learning
+**Keywords**: Abstract Visual Reasoning, Fine-grained Perception, Visual Riddle Benchmark, Data Synthesis, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/visuriddles_fine-grained_perception_is_a_primary_bottleneck_for_multimodal_large/](https://en.papernotes.org/ICLR2026/vlm_reasoning/visuriddles_fine-grained_perception_is_a_primary_bottleneck_for_multimodal_large/)  
 
 ## TL;DR
 Using a real-world riddle benchmark (VisuRiddles) and a synthesizer with structured perceptual descriptions, this paper systematically proves that the root cause of Multimodal Large Language Models (MLLMs) failing in Abstract Visual Reasoning (AVR) is **lack of fine-grained perception** rather than weak reasoning ability. Based on this, it proposes the "SFT for perception, then GRPO for reasoning" two-stage training paradigm (PAVR), enabling a 7B model to outperform commercial models like GPT-5 and Gemini-2.5-Pro in AVR tasks.

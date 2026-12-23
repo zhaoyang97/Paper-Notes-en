@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5a682e65da221a56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/mlp_memory_a_retriever-pretrained_memory_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/mlp_memory_a_retriever-pretrained_memory_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLP Memory: A Retriever-Pretrained Memory for Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5a682e65da221a56
 **Code**: [https://github.com/LUMIA-Group/MLPMemory](https://github.com/LUMIA-Group/MLPMemory)  
 **Area**: Information Retrieval / Parameterized Memory / Retrieval Augmentation  
 **Keywords**: kNN-LM, Parameterized Memory, Retrieval Distillation, MLP, Hallucination Suppression  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/mlp_memory_a_retriever-pretrained_memory_for_large_language_models/](https://en.papernotes.org/ICLR2026/information_retrieval/mlp_memory_a_retriever-pretrained_memory_for_large_language_models/)  
 
 ## TL;DR
 The next-token distribution obtained from kNN retrieval over the entire pre-training corpus is distilled into a lightweight, all-MLP module. This allows LLMs to access "retrieval-style knowledge" via a single forward pass during inference, achieving higher QA accuracy and reduced hallucination at 2.5× the speed of RAG.

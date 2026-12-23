@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10fdad53fce4ee42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/sapiensid_foundation_for_human_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/sapiensid_foundation_for_human_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # SapiensID: Foundation for Human Recognition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.04708](https://arxiv.org/abs/2504.04708)  
 **Code**: None (Project link exists but specific URL is not provided)  
 **Area**: Medical Images  
-**Keywords**: Human Recognition, Face Recognition, Person Re-identification, Vision Transformer, Unified Model
+**Keywords**: Human Recognition, Face Recognition, Person Re-identification, Vision Transformer, Unified Model  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/sapiensid_foundation_for_human_recognition/](https://en.papernotes.org/CVPR2025/medical_imaging/sapiensid_foundation_for_human_recognition/)  
 
 ## TL;DR
 

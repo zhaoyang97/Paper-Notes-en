@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f12c7b92befa6b79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamRAG: Enhancing Real-Time Video Understanding with Retrieval Augmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_StreamRAG_Enhancing_Real-Time_Video_Understanding_with_Retrieval_Augmentation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Streaming Video QA, Retrieval Augmented Generation, Event Segmentation, Low-latency Captioning, Dynamic Knowledge Injection
+**Keywords**: Streaming Video QA, Retrieval Augmented Generation, Event Segmentation, Low-latency Captioning, Dynamic Knowledge Injection  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/](https://en.papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/)  
 
 ## TL;DR
 StreamRAG systematically introduces RAG to streaming video QA for the first time. By employing three plug-and-play modules—Real-time Event Segmentation, Low-latency Knowledge Extraction via historical token reuse, and Dynamic Retrieval Range selection based on query recency—it enhances models like Qwen2-VL and ViSpeak on OVO-Bench/StreamingBench with accuracy gains of approximately 11%~20% without altering the backbone MLLM architecture, while nearly halving caption generation latency.

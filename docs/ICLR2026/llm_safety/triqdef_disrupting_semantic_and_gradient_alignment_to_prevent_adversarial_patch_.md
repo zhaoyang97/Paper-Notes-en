@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea4f8b22acd7b92b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TriQDef: Disrupting Semantic and Gradient Alignment to Block Adversarial Patch Transfer in Quantized Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=acQP99PU8y](https://openreview.net/forum?id=acQP99PU8y)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Adversarial Patch, Quantized Neural Networks, Transfer Attack, Perceptual Alignment, Quantization-Aware Training
+**Keywords**: Adversarial Patch, Quantized Neural Networks, Transfer Attack, Perceptual Alignment, Quantization-Aware Training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/](https://en.papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/)  
 
 ## TL;DR
 This paper discovers that adversarial patches are highly transferable across quantized networks of different bit-widths. The root cause is that models across bits maintain strong "perceptual alignment" in **intermediate features** and **input gradients**. TriQDef utilizes two perceptual mismatch regularizations (FDP + GPDP) along with a bit-wise curriculum training strategy to actively disrupt this cross-bit alignment during training. This reduces the Attack Success Rate (ASR) by over 40% under unseen patches or bit combinations, while incurring almost no loss in clean accuracy and zero extra inference overhead.

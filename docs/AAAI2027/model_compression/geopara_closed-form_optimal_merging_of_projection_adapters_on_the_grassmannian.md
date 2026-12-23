@@ -14,6 +14,9 @@ tags:
 content_hash: 3056ca37e628df1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/geopara_closed-form_optimal_merging_of_projection_adapters_on_the_grassmannian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/geopara_closed-form_optimal_merging_of_projection_adapters_on_the_grassmannian/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoPaRa: Closed-Form Optimal Merging of Projection Adapters on the Grassmannian
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -21,6 +24,7 @@ content_hash: 3056ca37e628df1e
 **Code**: [https://github.com/CCRobert1997/geopara-research](https://github.com/CCRobert1997/geopara-research)  
 **Area**: Model Compression  
 **Keywords**: projection adapters, adapter merging, Grassmann manifold, rank budget, multi-concept personalization  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/geopara_closed-form_optimal_merging_of_projection_adapters_on_the_grassmannian/](https://en.papernotes.org/AAAI2027/model_compression/geopara_closed-form_optimal_merging_of_projection_adapters_on_the_grassmannian/)  
 
 ## TL;DR
 

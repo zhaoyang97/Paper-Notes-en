@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85c62aacaa9ae649
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/) for clean math rendering, diagrams, and cross-venue search.
+
 # SURGE: Surprise-Guided Token Reduction for Efficient Video Understanding with VLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rCFPSIjqMf](https://openreview.net/forum?id=rCFPSIjqMf)  
 **Code**: https://github.com/BarryTang22/SURGE  
 **Area**: Multimodal VLM / Video Understanding / VLM Efficiency  
-**Keywords**: token pruning, video VLM, temporal prediction, surprise, training-free
+**Keywords**: token pruning, video VLM, temporal prediction, surprise, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/](https://en.papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/)  
 
 ## TL;DR
 SURGE measures surprise based on the "temporal predictability of tokens." Predictable redundant tokens are pruned while unpredictable informative tokens are retained. This training-free, backbone-agnostic method reduces tokens to 1/7 of the original and cuts prefill costs by 86–98% across five video understanding benchmarks, with accuracy staying within ±1 point of the full-token baseline.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af6daed09a85f6ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speeding Up the Learning of 3D Gaussians with Much Shorter Gaussian Lists
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.09277](https://arxiv.org/abs/2603.09277)  
 **Code**: [MachinePerceptionLab/ShorterSplatting](https://github.com/MachinePerceptionLab/ShorterSplatting)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Training Acceleration, Scale Reset, Entropy Constraint, Gaussian List Shortening
+**Keywords**: 3D Gaussian Splatting, Training Acceleration, Scale Reset, Entropy Constraint, Gaussian List Shortening  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/](https://en.papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/)  
 
 ## TL;DR
 

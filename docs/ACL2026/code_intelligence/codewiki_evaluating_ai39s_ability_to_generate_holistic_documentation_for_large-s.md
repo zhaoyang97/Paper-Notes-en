@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9254b7399fa9f723
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeWiki: Evaluating AI's Ability to Generate Holistic Documentation for Large-Scale Codebases
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.24428](https://arxiv.org/abs/2510.24428)  
 **Code**: [GitHub](https://github.com/FSoft-AI4Code/CodeWiki)  
 **Area**: Code Intelligence  
-**Keywords**: Code Documentation Generation, Repository-level Understanding, Multi-agent Systems, Hierarchical Decomposition, Code Benchmark
+**Keywords**: Code Documentation Generation, Repository-level Understanding, Multi-agent Systems, Hierarchical Decomposition, Code Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/](https://en.papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/)  
 
 ## TL;DR
 

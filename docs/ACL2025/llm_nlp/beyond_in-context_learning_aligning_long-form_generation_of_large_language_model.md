@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16015016d6c69f0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/beyond_in-context_learning_aligning_long-form_generation_of_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/beyond_in-context_learning_aligning_long-form_generation_of_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond In-Context Learning: Aligning Long-form Generation of LLMs via Task-Inherent Attribute Guidelines
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01265](https://arxiv.org/abs/2506.01265)  
 **Institution**: National University of Singapore, NTU, A*STAR, Salesforce AI Research  
 **Area**: LLM NLP / Long-form Generation Alignment  
-**Keywords**: in-context learning, Long-form Generation, LongGuide, Metric Guidelines, Output Constraints
+**Keywords**: in-context learning, Long-form Generation, LongGuide, Metric Guidelines, Output Constraints  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/beyond_in-context_learning_aligning_long-form_generation_of_large_language_model/](https://en.papernotes.org/ACL2025/llm_nlp/beyond_in-context_learning_aligning_long-form_generation_of_large_language_model/)  
 
 ## TL;DR
 

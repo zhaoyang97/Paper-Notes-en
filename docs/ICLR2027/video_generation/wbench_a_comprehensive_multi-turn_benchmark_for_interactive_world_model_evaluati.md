@@ -13,6 +13,10 @@ tags:
 date: 2026-12-19
 content_hash: 53c897e6411c2e74
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/) for clean math rendering, diagrams, and cross-venue search.
+
 # WBench: A Comprehensive Multi-turn Benchmark for Interactive World Model Evaluation
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ content_hash: 53c897e6411c2e74
 **OpenReview**: [https://openreview.net/forum?id=PQdqz0vaG5](https://openreview.net/forum?id=PQdqz0vaG5)  
 **Code**: [https://github.com/meituan-longcat/WBench](https://github.com/meituan-longcat/WBench)  
 **Area**: Video Generation  
-**Keywords**: interactive world models, video generation benchmark, multi-turn evaluation, spatial consistency, physical plausibility
+**Keywords**: interactive world models, video generation benchmark, multi-turn evaluation, spatial consistency, physical plausibility  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/](https://en.papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/)  
 
 ## TL;DR
 WBench introduces a 289-case, 1,058-turn benchmark and 22 human-validated automatic metrics for interactive video world models, unifying text, 6-DoF camera pose, and discrete action interfaces across 20 frontier models to show that rendering quality, navigation control, long-horizon memory, and physics compliance remain fragmented across paradigms.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4665d5777f5511b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/is_in-context_learning_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/is_in-context_learning_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is In-Context Learning Learning?
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 4665d5777f5511b1
 **Code**: Not open sourced  
 **Area**: LLM Reasoning  
 **Keywords**: in-context learning, ICL, memorisation, distributional shift, generalization, autoregressive models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/is_in-context_learning_learning/](https://en.papernotes.org/ICLR2026/llm_reasoning/is_in-context_learning_learning/)  
 
 ## TL;DR
 

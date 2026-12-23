@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 324bfa44715a4954
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/the_esethu_framework_reimagining_sustainable_dataset_governance_and_curation_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/the_esethu_framework_reimagining_sustainable_dataset_governance_and_curation_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Esethu Framework: Reimagining Sustainable Dataset Governance and Curation for Low-Resource Languages
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.15916](https://arxiv.org/abs/2502.15916)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Low-resource languages, data governance framework, community-driven, isiXhosa speech dataset, ASR
+**Keywords**: Low-resource languages, data governance framework, community-driven, isiXhosa speech dataset, ASR  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/the_esethu_framework_reimagining_sustainable_dataset_governance_and_curation_for/](https://en.papernotes.org/ACL2025/multilingual_mt/the_esethu_framework_reimagining_sustainable_dataset_governance_and_curation_for/)  
 
 ## TL;DR
 

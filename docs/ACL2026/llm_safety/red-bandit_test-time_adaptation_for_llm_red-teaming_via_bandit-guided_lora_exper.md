@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 871f1f62ffb665f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/) for clean math rendering, diagrams, and cross-venue search.
+
 # Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 871f1f62ffb665f8
 **Code**: Not provided in cache  
 **Area**: LLM Security / Automated Red-Teaming / Test-Time Adaptation  
 **Keywords**: LLM Red-Teaming, Multi-Armed Bandit, LoRA Experts, GRPO, Safety Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/](https://en.papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/)  
 
 ## TL;DR
 Red-Bandit models automated LLM red-teaming as an online adaptation problem using "multiple attack-style LoRA experts + test-time bandit routing." It demonstrates the effectiveness of style-level adaptive red-teaming with higher ASR@10 and lower perplexity across various open-source and closed-source target models.

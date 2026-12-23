@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8d267d3f579a385a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # What happens when generative AI models train recursively on each others' outputs?
 
 **Conference**: ICLR2026  
@@ -21,6 +24,7 @@ content_hash: 8d267d3f579a385a
 **Code**: https://github.com/arguslab-duke/multi_models_interaction  
 **Area**: Others / Recursive Training of Generative Models  
 **Keywords**: Model collapse, recursive training, synthetic data, data-mediated interaction, model homogenization  
+**Web**: [https://en.papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/](https://en.papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/)  
 
 ## TL;DR
 Ours formalizes the question of whether "multiple generative AI models will consume each other's generated content in the future" as a data-mediated interaction training problem. Theory and LLM experiments demonstrate that mixing an appropriate amount of real data with synthetic data from other models can bring cross-task transfer, but excessive reliance on synthetic data damages original tasks and leads to the gradual homogenization of model outputs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccd6ef80e22ca271
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Tree-Sliced Wasserstein Distance through the Lens of the Fermat–Weber Problem
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kDqG03v05B](https://openreview.net/forum?id=kDqG03v05B)  
 **Code**: https://github.com/thanhquangtran/FW-TSW  
 **Area**: Learning Theory / Optimal Transport  
-**Keywords**: Optimal Transport, Tree-Sliced Wasserstein, Fermat–Weber Problem, Geometric Median, Sampling Strategies
+**Keywords**: Optimal Transport, Tree-Sliced Wasserstein, Fermat–Weber Problem, Geometric Median, Sampling Strategies  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/](https://en.papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/)  
 
 ## TL;DR
 This paper identifies that the true advantage of Tree-Sliced Wasserstein (TSW) over Sliced Wasserstein (SW) lies in its sampling encoding "positional" information, which existing TSW variants (centering Gaussian on data mean) fail to exploit. Leveraging the classic Fermat–Weber problem, the authors use the **geometric median** as the sampling center for the tree system's intersection, proposing FW-TSW / FW-TSW\*. This approach improves gradient flow, topic modeling, and diffusion model training with negligible computational overhead.

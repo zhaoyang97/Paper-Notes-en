@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: eca5bf7ab58df00e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/positional_attention_expressivity_and_learnability_of_algorithmic_computation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/positional_attention_expressivity_and_learnability_of_algorithmic_computation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Positional Attention: Expressivity and Learnability of Algorithmic Computation
 
 **Conference**: ICML2025  
 **arXiv**: [2410.01686](https://arxiv.org/abs/2410.01686)  
 **Code**: To be confirmed  
 **Area**: others (Transformer Theory / Algorithmic Reasoning)  
-**Keywords**: Positional Attention, Transformer Expressivity, Algorithmic Execution, Parallel Computation Models, Generalization Bounds
+**Keywords**: Positional Attention, Transformer Expressivity, Algorithmic Execution, Parallel Computation Models, Generalization Bounds  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/positional_attention_expressivity_and_learnability_of_algorithmic_computation/](https://en.papernotes.org/ICML2025/learning_theory/positional_attention_expressivity_and_learnability_of_algorithmic_computation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11513b4c45225f40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # VibeVoice: Expressive Podcast Generation with Next-Token Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FihSkzyxdv](https://openreview.net/forum?id=FihSkzyxdv)  
 **Code**: https://github.com/microsoft/VibeVoice  
 **Area**: Speech Synthesis / Multi-speaker / Diffusion Models  
-**Keywords**: Podcast Generation, Long-form Speech Synthesis, next-token diffusion, Continuous Speech Tokenizer, Multi-speaker TTS
+**Keywords**: Podcast Generation, Long-form Speech Synthesis, next-token diffusion, Continuous Speech Tokenizer, Multi-speaker TTS  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/](https://en.papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/)  
 
 ## TL;DR
 VibeVoice utilizes an ultra-low frame rate (7.5 Hz) continuous speech tokenizer to compress long audio into extremely short sequences. It then employs an LLM in a "next-token diffusion" framework to predict acoustic latents segment-by-segment, enabling zero-shot synthesis of podcasts up to 90 minutes with up to 4 speakers, including natural turn-taking and non-lexical details like breathing and lip-smacking.

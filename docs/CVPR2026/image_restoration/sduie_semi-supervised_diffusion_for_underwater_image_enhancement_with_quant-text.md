@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 896ea274a0a4ffe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/sduie_semi-supervised_diffusion_for_underwater_image_enhancement_with_quant-text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/sduie_semi-supervised_diffusion_for_underwater_image_enhancement_with_quant-text/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDUIE: Semi-Supervised Diffusion for Underwater Image Enhancement with Quant-Text Dual Control
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cong_SDUIE_Semi-Supervised_Diffusion_for_Underwater_Image_Enhancement_with_Quant-Text_Dual_CVPR_2026_paper.html)  
 **Code**: https://github.com/Xiaofeng-life/SDUIE  
 **Area**: Image Restoration / Underwater Image Enhancement / Diffusion Models  
-**Keywords**: Underwater Image Enhancement, Semi-supervised Diffusion, LoRA Weight Fusion, Controllable Enhancement Level, Text-guided
+**Keywords**: Underwater Image Enhancement, Semi-supervised Diffusion, LoRA Weight Fusion, Controllable Enhancement Level, Text-guided  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/sduie_semi-supervised_diffusion_for_underwater_image_enhancement_with_quant-text/](https://en.papernotes.org/CVPR2026/image_restoration/sduie_semi-supervised_diffusion_for_underwater_image_enhancement_with_quant-text/)  
 
 ## TL;DR
 To address the issue where existing underwater image enhancement methods only provide fixed outputs despite varying user preferences, SDUIE proposes a semi-supervised dual-branch diffusion framework. It enables **continuous numerical adjustment** via a fusion factor $\alpha$ (SDUIE-Quant) and **semantic adjustment** via natural language prompts (SDUIE-Text), achieving SOTA performance while preserving underwater aesthetic tones.

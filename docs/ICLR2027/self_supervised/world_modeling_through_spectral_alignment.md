@@ -14,6 +14,9 @@ content_hash: 7a6f02d5e6d08da9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # World Modeling Through Spectral Alignment
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=OYNwdjRvQZ](https://openreview.net/forum?id=OYNwdjRvQZ)  
 **Code**: [https://anonymous.4open.science/r/SpecWM/](https://anonymous.4open.science/r/SpecWM/)  
 **Area**: Self-Supervised Learning  
-**Keywords**: World Models, Spectral Representation Learning, JEPA, Kernel Alignment, Visual Planning
+**Keywords**: World Models, Spectral Representation Learning, JEPA, Kernel Alignment, Visual Planning  
+**Web**: [https://en.papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/](https://en.papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/)  
 
 ## TL;DR
 This paper introduces SpecWM, a spectral alignment framework for JEPA world models that shapes latent geometry via a target similarity kernel; using only a self-supervised temporal kernel from trajectory ordering, it raises CEM visual planning success over LeWorldModel from 52% to 68% on OGBench Cube, 49% to 77% on OGBench Scene, and 29% to 51% on CALVIN.

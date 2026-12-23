@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb7bd7d283a54fc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/efficient_vision-language_reasoning_via_adaptive_token_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/efficient_vision-language_reasoning_via_adaptive_token_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Vision-Language Reasoning via Adaptive Token Pruning
 
 **Conference**: NeurIPS 2025 (Workshop on VLM4RWD)
 **arXiv**: [2512.12701](https://arxiv.org/abs/2512.12701)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: visual token pruning, inference acceleration, multimodal efficiency, training-free compression, edge deployment
+**Keywords**: visual token pruning, inference acceleration, multimodal efficiency, training-free compression, edge deployment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/efficient_vision-language_reasoning_via_adaptive_token_pruning/](https://en.papernotes.org/NeurIPS2025/interpretability/efficient_vision-language_reasoning_via_adaptive_token_pruning/)  
 
 ## TL;DR
 

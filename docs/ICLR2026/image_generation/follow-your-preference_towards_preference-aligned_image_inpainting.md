@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d9920d5b92d3d4f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Follow-Your-Preference: Towards Preference-Aligned Image Inpainting
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d9920d5b92d3d4f4
 **Code**: [https://github.com/shenytzzz/Follow-Your-Preference](https://github.com/shenytzzz/Follow-Your-Preference)  
 **Area**: Image Generation / Image Inpainting / Preference Alignment  
 **Keywords**: image inpainting, preference alignment, DPO, reward model, reward hacking, reward ensemble  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/](https://en.papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/)  
 
 ## TL;DR
 Instead of proposing a new method, this paper returns to basics to systematically investigate fundamental questions regarding "preference alignment for image inpainting using DPO and public reward models"—whether reward models are reliable, how preference data scales, and the origins of reward hacking. It finds that **simply ensembling and ranking 9 reward models** eliminates individual biases and significantly surpasses SOTA, establishing a simple yet solid baseline for this emerging direction.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a02790023d2076f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/vagen_reinforcing_world_model_reasoning_for_multi-turn_vlm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/vagen_reinforcing_world_model_reasoning_for_multi-turn_vlm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # VAGEN: Reinforcing World Model Reasoning for Multi-Turn VLM Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16907](https://arxiv.org/abs/2510.16907)  
 **Code**: [http://mll.lab.northwestern.edu/VAGEN](http://mll.lab.northwestern.edu/VAGEN)  
 **Area**: Multimodal VLM
-**Keywords**: VLM Agent, World Model, Reinforcement Learning, POMDP, Multi-Turn Interaction
+**Keywords**: VLM Agent, World Model, Reinforcement Learning, POMDP, Multi-Turn Interaction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/vagen_reinforcing_world_model_reasoning_for_multi-turn_vlm_agents/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/vagen_reinforcing_world_model_reasoning_for_multi-turn_vlm_agents/)  
 
 ## TL;DR
 

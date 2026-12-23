@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2e90bc17cb00a6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing Human Semantic Navigation in Concept Production as Trajectories in Embedding Space
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.05971](https://arxiv.org/abs/2602.05971)  
 **Code**: [https://github.com/jesuinovieira/semtraj-iclr2026](https://github.com/jesuinovieira/semtraj-iclr2026)  
 **Area**: Medical Imaging  
-**Keywords**: semantic navigation, embedding trajectory, cognitive modeling, verbal fluency, neurodegenerative disease
+**Keywords**: semantic navigation, embedding trajectory, cognitive modeling, verbal fluency, neurodegenerative disease  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/](https://en.papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/)  
 
 ## TL;DR
 The authors propose modeling human concept production as cumulative trajectories in Transformer embedding spaces, defining five kinematic metrics (distance, velocity, acceleration, entropy, and distance to centroid). This framework successfully distinguishes clinical groups and concept categories across four datasets (three languages; covering neurodegenerative diseases, swear word fluency, and property listing), with results showing high consistency across different embedding models.

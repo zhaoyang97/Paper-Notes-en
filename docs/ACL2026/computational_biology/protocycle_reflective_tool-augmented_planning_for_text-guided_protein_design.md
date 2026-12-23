@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0436f615d788d38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/computational_biology/protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/computational_biology/protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProtoCycle: Reflective Tool-Augmented Planning for Text-Guided Protein Design
 
 **Conference**: ACL 2026 (Findings)  
 **arXiv**: [2604.16896](https://arxiv.org/abs/2604.16896)  
 **Code**: [https://github.com/huggggoooooo/ProtoCycle](https://github.com/huggggoooooo/ProtoCycle)  
 **Area**: AI for Science / Protein Design  
-**Keywords**: Protein Design, Text-Guided, Reflective Planning, Tool Augmentation, Reinforcement Learning
+**Keywords**: Protein Design, Text-Guided, Reflective Planning, Tool Augmentation, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2026/computational_biology/protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design/](https://en.papernotes.org/ACL2026/computational_biology/protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design/)  
 
 ## TL;DR
 

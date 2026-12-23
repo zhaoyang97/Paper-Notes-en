@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1419ffc2a9055cce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3iGS: Factorised Tensorial Illumination for 3D Gaussian Splatting
 
 **Conference**: ECCV 2024  
@@ -23,6 +26,7 @@ content_hash: 1419ffc2a9055cce
 **Code**: [https://github.com/TangZJ/3iGS](https://github.com/TangZJ/3iGS)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Illumination Modeling, BRDF, Tensor Decomposition, View-Dependent Effects  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/](https://en.papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 3iGS replaces the independently optimized spherical harmonics (SH) coefficients of each Gaussian in 3DGS with a continuous incident illumination field based on tensor decomposition. Combined with learnable BRDF features and a lightweight neural renderer to model the outgoing radiance, it significantly improves the rendering quality of view-dependent effects such as specular reflections while maintaining real-time rendering speeds.

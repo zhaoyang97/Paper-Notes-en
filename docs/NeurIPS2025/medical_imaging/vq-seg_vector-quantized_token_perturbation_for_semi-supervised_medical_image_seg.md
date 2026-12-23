@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f0521f0cd37bb25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/vq-seg_vector-quantized_token_perturbation_for_semi-supervised_medical_image_seg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/vq-seg_vector-quantized_token_perturbation_for_semi-supervised_medical_image_seg/) for clean math rendering, diagrams, and cross-venue search.
+
 # VQ-Seg: Vector-Quantized Token Perturbation for Semi-Supervised Medical Image Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.10124](https://arxiv.org/abs/2601.10124)  
 **Code**: [GitHub](https://github.com/script-Yang/VQ-Seg)  
 **Area**: Medical Imaging
-**Keywords**: Semi-supervised segmentation, vector quantization, feature perturbation, consistency learning, medical image segmentation
+**Keywords**: Semi-supervised segmentation, vector quantization, feature perturbation, consistency learning, medical image segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/vq-seg_vector-quantized_token_perturbation_for_semi-supervised_medical_image_seg/](https://en.papernotes.org/NeurIPS2025/medical_imaging/vq-seg_vector-quantized_token_perturbation_for_semi-supervised_medical_image_seg/)  
 
 ## TL;DR
 

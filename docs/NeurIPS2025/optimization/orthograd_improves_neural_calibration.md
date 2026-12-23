@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41b9c18751feb7d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/orthograd_improves_neural_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/orthograd_improves_neural_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrthoGrad Improves Neural Calibration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04487](https://arxiv.org/abs/2506.04487)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: gradient orthogonalization, calibration, uncertainty estimation, overconfidence, geometric optimization
+**Keywords**: gradient orthogonalization, calibration, uncertainty estimation, overconfidence, geometric optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/orthograd_improves_neural_calibration/](https://en.papernotes.org/NeurIPS2025/optimization/orthograd_improves_neural_calibration/)  
 
 ## TL;DR
 

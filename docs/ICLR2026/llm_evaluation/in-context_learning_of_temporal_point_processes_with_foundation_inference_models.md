@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a84a69040f10e71d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Learning of Temporal Point Processes with Foundation Inference Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24762](https://arxiv.org/abs/2509.24762)  
 **Code**: [OpenFIM](https://fim4science.github.io/OpenFIM/intro.html)  
 **Area**: LLM Evaluation  
-**Keywords**: Temporal Point Processes, Foundation Inference Models, In-Context Learning, Hawkes Processes, Conditional Intensity Function
+**Keywords**: Temporal Point Processes, Foundation Inference Models, In-Context Learning, Hawkes Processes, Conditional Intensity Function  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/](https://en.papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/)  
 
 ## TL;DR
 

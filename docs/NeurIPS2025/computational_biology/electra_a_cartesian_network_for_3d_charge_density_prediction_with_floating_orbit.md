@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5d50990bf7749ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/electra_a_cartesian_network_for_3d_charge_density_prediction_with_floating_orbit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/electra_a_cartesian_network_for_3d_charge_density_prediction_with_floating_orbit/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELECTRA: A Cartesian Network for 3D Charge Density Prediction with Floating Orbitals
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.08305](https://arxiv.org/abs/2503.08305)  
 **Code**: Not explicitly provided  
 **Area**: Computational Biology  
-**Keywords**: Electron density prediction, floating orbitals, equivariant neural networks, Gaussian splatting, DFT acceleration
+**Keywords**: Electron density prediction, floating orbitals, equivariant neural networks, Gaussian splatting, DFT acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/electra_a_cartesian_network_for_3d_charge_density_prediction_with_floating_orbit/](https://en.papernotes.org/NeurIPS2025/computational_biology/electra_a_cartesian_network_for_3d_charge_density_prediction_with_floating_orbit/)  
 
 ## TL;DR
 

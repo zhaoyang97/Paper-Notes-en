@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 397ea0e6037288a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/differentiable_stellar_atmospheres_with_physics-informed_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/differentiable_stellar_atmospheres_with_physics-informed_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Stellar Atmospheres with Physics-Informed Neural Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.06357](https://arxiv.org/abs/2507.06357)  
 **Code**: None  
 **Area**: Scientific Computing  
+**Web**: [https://en.papernotes.org/ICML2025/physics/differentiable_stellar_atmospheres_with_physics-informed_neural_networks/](https://en.papernotes.org/ICML2025/physics/differentiable_stellar_atmospheres_with_physics-informed_neural_networks/)  
 
 ## TL;DR
 

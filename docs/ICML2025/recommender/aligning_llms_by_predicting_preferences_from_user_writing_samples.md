@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e9ef12d39ab55ff5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning LLMs by Predicting Preferences from User Writing Samples
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23815](https://arxiv.org/abs/2505.23815)  
 **Code**: None  
 **Area**: Recommendation Systems / LLM Alignment  
-**Keywords**: preference prediction, user writing samples, personalized alignment, LLM
+**Keywords**: preference prediction, user writing samples, personalized alignment, LLM  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/](https://en.papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/)  
 
 ## TL;DR
 A new paradigm is proposed to achieve personalized LLM alignment by predicting user preferences based on user writing samples. It infers preference signals directly from user textual styles without requiring explicit preference annotations, opening up a new data source for personalized alignment.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9053513b208dc30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.27924](https://arxiv.org/abs/2604.27924)  
 **Code**: https://github.com/formula12/Awesome-Peer-Review (Available, Paper List)  
 **Area**: LLM NLP / Academic Writing / Survey  
-**Keywords**: peer review, LLM agent, RL, evaluation, AI4Research
+**Keywords**: peer review, LLM agent, RL, evaluation, AI4Research  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/](https://en.papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/)  
 
 ## TL;DR
 The authors provide a systematic survey of AI-assisted peer review methods in the LLM era. They categorize "review generation" into four paradigms: fine-tuning / agent / RL / generation enhancement, classify "after-review" into rebuttal / meta-review / paper revision, and present a four-quadrant evaluation taxonomy (human / reference-based / LLM-based / aspect-oriented). Finally, they discuss the future across six directions: novelty, automatic evaluation, cross-domain, multimodality, and ethics.

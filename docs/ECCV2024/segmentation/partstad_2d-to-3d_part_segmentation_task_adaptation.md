@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7326c3f05ecc430
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PartSTAD: 2D-to-3D Part Segmentation Task Adaptation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.05906](https://arxiv.org/abs/2401.05906)  
 **Code**: [https://github.com/KAIST-Visual-AI-Group/PartSTAD](https://github.com/KAIST-Visual-AI-Group/PartSTAD)  
 **Area**: Segmentation  
-**Keywords**: 3D Part Segmentation, Task Adaptation, Few-shot, 2D-to-3D lifting, SAM
+**Keywords**: 3D Part Segmentation, Task Adaptation, Few-shot, 2D-to-3D lifting, SAM  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/](https://en.papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/)  
 
 ## TL;DR
 

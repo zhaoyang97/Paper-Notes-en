@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 338f4bbf2ba58428
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # LRIM: a Physics-Based Benchmark for Provably Evaluating Long-Range Capabilities in Graph Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 338f4bbf2ba58428
 **Code**: [https://github.com/iJorl/lrim_graph_benchmark](https://github.com/iJorl/lrim_graph_benchmark)  
 **Area**: Graph Learning / Long-Range Dependency Benchmark / Physics-informed Modeling  
 **Keywords**: Long-range dependency, Ising model, Graph Neural Networks, Graph Transformer, Message Passing, Provable benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/](https://en.papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/)  
 
 ## TL;DR
 The authors construct a **provable and controllable** long-range graph learning benchmark using the well-studied long-range Ising model from statistical physics (consisting of 10 datasets, 256 to 65k nodes). The task involves predicting the energy change $\Delta E$ for each spin flip, where the ground truth mathematically necessitates interactions with distant nodes, providing a reliable metric for evaluating long-range modeling gains.

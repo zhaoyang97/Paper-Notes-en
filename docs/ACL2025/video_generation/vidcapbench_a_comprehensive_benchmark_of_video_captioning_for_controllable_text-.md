@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98f63ba33bfc3c76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/) for clean math rendering, diagrams, and cross-venue search.
+
 # VidCapBench: A Comprehensive Benchmark of Video Captioning for Controllable Text-to-Video Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12782](https://arxiv.org/abs/2502.12782)  
 **Code**: [https://github.com/VidCapBench/VidCapBench](https://github.com/VidCapBench/VidCapBench)  
 **Area**: Video Understanding / Video Generation  
-**Keywords**: Video Captioning, Benchmark, Text-to-Video, Caption Evaluation, Multi-dimensional Evaluation
+**Keywords**: Video Captioning, Benchmark, Text-to-Video, Caption Evaluation, Multi-dimensional Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/](https://en.papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/)  
 
 ## TL;DR
 This work proposes VidCapBench, the first video captioning evaluation benchmark designed specifically for controllable text-to-video (T2V) generation. It evaluates caption quality across four dimensions: aesthetics, content, motion, and physical laws. Comprising 643 videos and 10,644 QA pairs, experiments demonstrate that VidCapBench scores are highly positively correlated with T2V generation quality.

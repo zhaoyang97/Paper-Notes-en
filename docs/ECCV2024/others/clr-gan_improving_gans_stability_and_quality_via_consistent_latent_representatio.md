@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 3e4a5a1646d357df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLR-GAN: Improving GANs Stability and Quality via Consistent Latent Representation and Reconstruction
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/Petecheco/CLR-GAN](https://github.com/Petecheco/CLR-GAN)  
 **Area**: Others  
-**Keywords**: GAN training stability, latent space consistency, Generative Adversarial Networks, image generation quality, discriminator reconstruction
+**Keywords**: GAN training stability, latent space consistency, Generative Adversarial Networks, image generation quality, discriminator reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/](https://en.papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/)  
 
 ## TL;DR
 

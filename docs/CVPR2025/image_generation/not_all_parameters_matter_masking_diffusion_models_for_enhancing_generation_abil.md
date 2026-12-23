@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ab41f7e27e0c418
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Parameters Matter: Masking Diffusion Models for Enhancing Generation Ability
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.03097](https://arxiv.org/abs/2505.03097)  
 **Code**: [https://gudaochangsheng.github.io/MaskUnet-Page/](https://gudaochangsheng.github.io/MaskUnet-Page/)  
 **Area**: Image Generation  
-**Keywords**: Parameter Masking, Diffusion Models, Gumbel-Sigmoid, Semantic Binding, Plug-and-Play
+**Keywords**: Parameter Masking, Diffusion Models, Gumbel-Sigmoid, Semantic Binding, Plug-and-Play  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/](https://en.papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/)  
 
 ## TL;DR
 

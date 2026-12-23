@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 628e8b4e2b84a26d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/human_behavior_atlas_benchmarking_unified_psychological_and_social_behavior_unde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/human_behavior_atlas_benchmarking_unified_psychological_and_social_behavior_unde/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Behavior Atlas: Benchmarking Unified Psychological and Social Behavior Understanding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04899](https://arxiv.org/abs/2510.04899)  
 **Code**: Public after review  
 **Area**: Medical Imaging  
-**Keywords**: Behavior understanding benchmark, psychological and social behavior, multimodal learning, unified model, affective computing
+**Keywords**: Behavior understanding benchmark, psychological and social behavior, multimodal learning, unified model, affective computing  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/human_behavior_atlas_benchmarking_unified_psychological_and_social_behavior_unde/](https://en.papernotes.org/ICLR2026/audio_speech/human_behavior_atlas_benchmarking_unified_psychological_and_social_behavior_unde/)  
 
 ## TL;DR
 

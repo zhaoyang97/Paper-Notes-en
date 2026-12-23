@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: fad0c0fdf143aa09
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/early-bird_decoding_accelerating_diffusion_llms_with_learnable_block_sizes_and_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/early-bird_decoding_accelerating_diffusion_llms_with_learnable_block_sizes_and_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Early-Bird Decoding: Accelerating Diffusion LLMs with Learnable Block Sizes and Parallel Sampling
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.16450](https://arxiv.org/abs/2609.16450)  
 **OpenReview**: [https://openreview.net/forum?id=WcUj2Wloi5](https://openreview.net/forum?id=WcUj2Wloi5)  
 **Area**: LLM Efficiency  
-**Keywords**: Diffusion LLM, Parallel Decoding, Learnable Block Size, Early-Bird Decoding, Inference Acceleration
+**Keywords**: Diffusion LLM, Parallel Decoding, Learnable Block Size, Early-Bird Decoding, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/early-bird_decoding_accelerating_diffusion_llms_with_learnable_block_sizes_and_p/](https://en.papernotes.org/ICLR2027/llm_efficiency/early-bird_decoding_accelerating_diffusion_llms_with_learnable_block_sizes_and_p/)  
 
 ## TL;DR
 To eliminate the inference redundancy caused by fixed block sizes and static confidence thresholds in diffusion large language models (dLLMs), this paper introduces EB-Decode, a plug-in framework combining a learnable block size router (LBS) and a position-aware parallel sampler (LPS) that achieves $3.53\text{--}18.76\times$ higher throughput than vanilla decoding (up to $1.58\times$ over Fast-dLLM) without modifying pretrained weights.

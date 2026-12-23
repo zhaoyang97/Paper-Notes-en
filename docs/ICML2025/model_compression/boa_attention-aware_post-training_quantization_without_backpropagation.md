@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5599e5b68c71c3a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoA: Attention-aware Post-training Quantization without Backpropagation
 
 **Conference**: ICML 2025  
 **arXiv**: [2406.13474](https://arxiv.org/abs/2406.13474)  
 **Code**: [https://github.com/SamsungLabs/BoA](https://github.com/SamsungLabs/BoA)  
 **Area**: Model Compression  
-**Keywords**: Post-training quantization, attention-aware, Hessian optimization, LLM quantization, cross-layer dependency
+**Keywords**: Post-training quantization, attention-aware, Hessian optimization, LLM quantization, cross-layer dependency  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/](https://en.papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/)  
 
 ## TL;DR
 This paper proposes BoA—the first backpropagation-free algorithm for post-training quantization that accounts for cross-layer dependencies. By constructing an attention-aware Hessian matrix, it captures inter-layer interactions within the attention module, significantly outperforming existing PTQ methods at ultra-low bit-widths (INT2).

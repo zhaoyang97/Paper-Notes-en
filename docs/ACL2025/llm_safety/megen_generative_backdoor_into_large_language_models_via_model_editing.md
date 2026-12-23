@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ae7de4e44778cbd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/megen_generative_backdoor_into_large_language_models_via_model_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/megen_generative_backdoor_into_large_language_models_via_model_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEGen: Generative Backdoor into Large Language Models via Model Editing
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.10722](https://arxiv.org/abs/2408.10722)  
 **Code**: [GitHub](https://github.com/MonoQ-hub/MEGen)  
 **Area**: Knowledge Editing  
-**Keywords**: backdoor attack, model editing, LLM safety, generative backdoor, trigger stealthiness
+**Keywords**: backdoor attack, model editing, LLM safety, generative backdoor, trigger stealthiness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/megen_generative_backdoor_into_large_language_models_via_model_editing/](https://en.papernotes.org/ACL2025/llm_safety/megen_generative_backdoor_into_large_language_models_via_model_editing/)  
 
 ## TL;DR
 

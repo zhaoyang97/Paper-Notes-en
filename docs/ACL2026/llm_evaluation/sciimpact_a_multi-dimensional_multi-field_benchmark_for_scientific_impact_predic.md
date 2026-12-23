@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8cf11cdfaaba9c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/sciimpact_a_multi-dimensional_multi-field_benchmark_for_scientific_impact_predic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/sciimpact_a_multi-dimensional_multi-field_benchmark_for_scientific_impact_predic/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciImpact: A Multi-Dimensional, Multi-Field Benchmark for Scientific Impact Prediction
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17141](https://arxiv.org/abs/2604.17141)  
 **Code**: [Project Homepage](https://flypig23.github.io/sciimpact-homepage/)  
 **Area**: LLM Evaluation  
-**Keywords**: Scientific impact prediction, multi-dimensional benchmark, citation prediction, academic awards, multi-task instruction tuning
+**Keywords**: Scientific impact prediction, multi-dimensional benchmark, citation prediction, academic awards, multi-task instruction tuning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/sciimpact_a_multi-dimensional_multi-field_benchmark_for_scientific_impact_predic/](https://en.papernotes.org/ACL2026/llm_evaluation/sciimpact_a_multi-dimensional_multi-field_benchmark_for_scientific_impact_predic/)  
 
 ## TL;DR
 

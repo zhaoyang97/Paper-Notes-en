@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8ac782422ca2e409
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/generalization_in_llm_problem_solving_the_case_of_the_shortest_path/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/generalization_in_llm_problem_solving_the_case_of_the_shortest_path/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization in LLM Problem Solving: The Case of the Shortest Path
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 8ac782422ca2e409
 **Code**: https://github.com/privacytrustlab/PathGeneralization  
 **Area**: LLM Reasoning / Systemic Generalization / Length Extrapolation  
 **Keywords**: Shortest Path, Systemic Generalization, Length Extrapolation, Data Coverage, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/generalization_in_llm_problem_solving_the_case_of_the_shortest_path/](https://en.papernotes.org/ICLR2026/llm_reasoning/generalization_in_llm_problem_solving_the_case_of_the_shortest_path/)  
 
 ## TL;DR
 

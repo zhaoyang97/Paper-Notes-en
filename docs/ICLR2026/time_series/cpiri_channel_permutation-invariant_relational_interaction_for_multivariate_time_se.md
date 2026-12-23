@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a5a9a1ebeba93c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # CPiRi: Channel Permutation-Invariant Relational Interaction for Multivariate Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20318](https://arxiv.org/abs/2601.20318)  
 **Code**: [https://github.com/JasonStraka/CPiRi](https://github.com/JasonStraka/CPiRi)  
 **Area**: Time Series  
-**Keywords**: Multivariate Time Series Forecasting, Channel Permutation Invariance, Spatio-Temporal Decoupling, Foundation Models, Channel Interaction
+**Keywords**: Multivariate Time Series Forecasting, Channel Permutation Invariance, Spatio-Temporal Decoupling, Foundation Models, Channel Interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/](https://en.papernotes.org/ICLR2026/time_series/cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/)  
 
 ## TL;DR
 The CPiRi framework is proposed, which achieves Channel Permutation Invariance (CPI) without sacrificing cross-channel modeling capabilities by combining a frozen pre-trained temporal encoder, a trainable permutation-equivariant spatial module, and a channel-shuffled training strategy. It achieves SOTA performance on several traffic benchmarks.

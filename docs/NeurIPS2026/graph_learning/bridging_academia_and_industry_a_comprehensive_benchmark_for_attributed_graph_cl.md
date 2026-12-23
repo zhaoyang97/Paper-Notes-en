@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 54db5d5cedaba4b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Academia and Industry: A Comprehensive Benchmark for Attributed Graph Clustering
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 54db5d5cedaba4b8
 **OpenReview**: [https://openreview.net/forum?id=qBpyipVo0p](https://openreview.net/forum?id=qBpyipVo0p)  
 **Code**: [https://github.com/Cloudy1225/PyAGC](https://github.com/Cloudy1225/PyAGC)  
 **Area**: Graph Learning  
-**Keywords**: Attributed Graph Clustering, Benchmarking, Industrial Graph Learning, Scalability, Unsupervised Structural Metrics
+**Keywords**: Attributed Graph Clustering, Benchmarking, Industrial Graph Learning, Scalability, Unsupervised Structural Metrics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/](https://en.papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/)  
 
 ## TL;DR
 Introduces PyAGC, a production-ready attributed graph clustering benchmark and modular library that unifies algorithms under the Encode-Cluster-Optimize framework, breaks the full-batch memory ceiling via mini-batch neighbor sampling, and evaluates 17 methods across 12 diverse datasets spanning up to 111M nodes.

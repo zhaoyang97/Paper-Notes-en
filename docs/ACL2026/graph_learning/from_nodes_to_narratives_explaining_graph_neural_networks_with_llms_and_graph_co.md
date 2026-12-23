@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1bf91efabc7c849
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Nodes to Narratives: Explaining Graph Neural Networks with LLMs and Graph Context
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.07117](https://arxiv.org/abs/2508.07117)  
 **Code**: None  
 **Area**: Graph Learning / Explainability  
-**Keywords**: GNN Explainability, LLM Explainer, Soft Prompt, Text-attributed Graphs (TAGs), Natural Language Explanation
+**Keywords**: GNN Explainability, LLM Explainer, Soft Prompt, Text-attributed Graphs (TAGs), Natural Language Explanation  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co/](https://en.papernotes.org/ACL2026/graph_learning/from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co/)  
 
 ## TL;DR
 

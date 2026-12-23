@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f55e917af3ac6889
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/deeprtl2_a_versatile_model_for_rtl-related_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/deeprtl2_a_versatile_model_for_rtl-related_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepRTL2: A Versatile Model for RTL-Related Tasks
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.15697](https://arxiv.org/abs/2506.15697)  
 **Code**: None (dataset and benchmark may be open-sourced)  
 **Area**: Electronic Design Automation (EDA) / Code Generation & Understanding  
-**Keywords**: RTL code, LLM, embedding tasks, code generation, GRIT training
+**Keywords**: RTL code, LLM, embedding tasks, code generation, GRIT training  
+**Web**: [https://en.papernotes.org/ACL2025/others/deeprtl2_a_versatile_model_for_rtl-related_tasks/](https://en.papernotes.org/ACL2025/others/deeprtl2_a_versatile_model_for_rtl-related_tasks/)  
 
 ## TL;DR
 

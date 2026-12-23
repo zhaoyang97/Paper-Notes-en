@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fa5b11f6d0dbfbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAPTURe: Evaluating Spatial Reasoning in Vision Language Models via Occluded Object Counting
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.15485](https://arxiv.org/abs/2504.15485)  
 **Code**: [https://github.com/atinpothiraj/CAPTURe](https://github.com/atinpothiraj/CAPTURe)  
 **Area**: Multimodal VLM
-**Keywords**: VLM evaluation, spatial reasoning, amodal completion, occlusion, counting benchmark
+**Keywords**: VLM evaluation, spatial reasoning, amodal completion, occlusion, counting benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/](https://en.papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/)  
 
 ## TL;DR
 This paper introduces CAPTURe, a benchmark that evaluates spatial reasoning and world model construction in VLMs by requiring amodal counting of regularly arranged objects under occlusion. Results show that even the strongest model, GPT-4o, achieves a 14.75% counting error under occlusion, while humans perform nearly perfectly.

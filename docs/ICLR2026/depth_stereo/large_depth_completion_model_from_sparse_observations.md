@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: db061b497068d392
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Depth Completion Model from Sparse Observations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: db061b497068d392
 **Code**: [https://pkqbajng.github.io/ldcm/](https://pkqbajng.github.io/ldcm/) (Project Page)  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Depth completion, Point map regression, Monocular depth foundation models, Poisson reconstruction, Metric scale, Zero-shot generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/](https://en.papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/)  
 
 ## TL;DR
 LDCM employs a minimalist framework for sparse depth completion without complex modules. At the front end, it uses Poisson reconstruction to align the relative depth from monocular foundation models with sparse observations into metric-consistent coarse depth. At the back end, it replaces traditional depth regression heads with pixel-wise 3D point map regression heads, achieving SOTA performance in zero-shot depth completion and point map estimation across six benchmarks.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f929d3500d998e6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRACLE: Model-free Imitation and Reinforcement Learning for Adaptive Cut-Selection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f929d3500d998e6a
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Combinatorial Optimization (MIP Cut Selection)  
 **Keywords**: Cut Selection, Mixed-Integer Programming, PPO, GAIL, Curriculum Learning, Memory-Efficient Solving  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/](https://en.papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/)  
 
 ## TL;DR
 Treating the Mixed-Integer Programming (MIP) solver SCIP as the environment and its default cut selection heuristic as the expert, this work utilizes GAIL to learn a dense reward function and PPO to train a lightweight cut selection policy. By selecting only a few high-value cuts within a budget per round, the approach compresses peak memory from GB-level to dozens of MBs (up to 98.5% reduction) while achieving 100% solving success rate and an average 3.78× speedup on MIPLIB.

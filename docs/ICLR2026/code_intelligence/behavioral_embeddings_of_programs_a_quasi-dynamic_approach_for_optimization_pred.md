@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67d68e89d2299a24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/) for clean math rendering, diagrams, and cross-venue search.
+
 # Behavioral Embeddings of Programs: A Quasi-Dynamic Approach for Optimization Prediction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QDmoLEJifR](https://openreview.net/forum?id=QDmoLEJifR)  
 **Code**: https://github.com/Panhaolin2001/PREP/  
 **Area**: Code Intelligence / Program Representation Learning / Compiler Optimization  
-**Keywords**: Program Embeddings, Compiler Optimization, Quasi-Dynamic Representation, Product Quantization, Pre-trained Transformer
+**Keywords**: Program Embeddings, Compiler Optimization, Quasi-Dynamic Representation, Product Quantization, Pre-trained Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/](https://en.papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/)  
 
 ## TL;DR
 To address the dilemma of "static representations being too rigid and dynamic profiling being too expensive" in compiler optimization, this paper proposes a **quasi-dynamic** program representation. By "probing" LLVM IR with a set of optimization sequences, the changes in static features before and after optimization are quantified as a **Program Behavior Spectrum**. Product Quantization (PQ) is then used to discretize continuous reaction vectors into structured "sub-words," and a multi-task Transformer (PQ-BERT) is pre-trained to learn their syntax. This approach significantly outperforms static embeddings like inst2vec and IR2Vec in Best Pass Prediction and -Oz Benefit Prediction tasks.

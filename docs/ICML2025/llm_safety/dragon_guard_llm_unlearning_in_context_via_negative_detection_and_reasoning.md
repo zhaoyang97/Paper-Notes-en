@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 23ea011d1c668e59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning
 
 **Conference**: ICML2025  
 **arXiv**: [2511.05784](https://arxiv.org/abs/2511.05784)  
 **Code**: TBD  
 **Area**: Model Compression  
-**Keywords**: LLM unlearning, in-context learning, chain-of-thought, training-free, privacy protection, harmful knowledge removal
+**Keywords**: LLM unlearning, in-context learning, chain-of-thought, training-free, privacy protection, harmful knowledge removal  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/](https://en.papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
 
 ## TL;DR
 This paper proposes DRAGON, a training-free LLM unlearning framework. It identifies prompts to be forgotten using a dual-layer detection module and subsequently performs in-context intervention using a CoT guard model to generate reasoning instructions, achieving efficient unlearning without modifying model parameters.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8f0f52cb74d09378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphShield: Graph-Theoretic Modeling of Network-Level Dynamics for Robust Jailbreak Detection
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 8f0f52cb74d09378
 **Code**: TBD  
 **Area**: LLM Safety / Jailbreak Detection  
 **Keywords**: jailbreak detection, token-layer graph, attention rollout, graph-theoretic features, LLM safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/](https://en.papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/)  
 
 ## TL;DR
 GraphShield models internal LLM information routing as a "token-layer" directed graph, quantifying whether "refusal semantics are effectively transmitted to the output" via refusal anchors (e.g., "cannot"). By extracting multi-scale structural and semantic features for a lightweight SVM classifier, it reduces the Attack Success Rate (ASR) on LLaMA-2 and Vicuna to 1.9% and 7.8%, respectively, using only a single forward pass.

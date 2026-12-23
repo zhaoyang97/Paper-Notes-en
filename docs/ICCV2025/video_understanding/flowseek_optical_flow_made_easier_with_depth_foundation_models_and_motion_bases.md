@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7174f410f1b8107c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/flowseek_optical_flow_made_easier_with_depth_foundation_models_and_motion_bases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/flowseek_optical_flow_made_easier_with_depth_foundation_models_and_motion_bases/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowSeek: Optical Flow Made Easier with Depth Foundation Models and Motion Bases
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.05297](https://arxiv.org/abs/2509.05297)  
 **Code**: [https://flowseek25.github.io/](https://flowseek25.github.io/)  
 **Area**: Video Understanding / Optical Flow Estimation
-**Keywords**: optical flow estimation, depth foundation model, motion bases, low-resource training, cross-dataset generalization
+**Keywords**: optical flow estimation, depth foundation model, motion bases, low-resource training, cross-dataset generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/flowseek_optical_flow_made_easier_with_depth_foundation_models_and_motion_bases/](https://en.papernotes.org/ICCV2025/video_understanding/flowseek_optical_flow_made_easier_with_depth_foundation_models_and_motion_bases/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f2c62a0370b68be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Classification to Ranking: Enhancing LLM Reasoning for MBTI Personality Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.18582](https://arxiv.org/abs/2601.18582)  
 **Code**: None  
 **Area**: LLM/NLP
-**Keywords**: MBTI, learning to rank, GRPO, NDCG, personality detection
+**Keywords**: MBTI, learning to rank, GRPO, NDCG, personality detection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/](https://en.papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/)  
 
 ## TL;DR
 This paper reformulates MBTI personality detection from four independent binary classifications into a listwise ranking task over all 16 personality types, training a 7B model via SFT cold-start followed by GRPO reinforcement learning with a dual reward (NDCG + dimension similarity), achieving state-of-the-art results on the Kaggle and PANDORA datasets.

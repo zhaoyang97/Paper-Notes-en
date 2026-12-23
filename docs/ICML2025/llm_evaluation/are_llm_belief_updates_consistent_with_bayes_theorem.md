@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 503f3c502549fc25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/are_llm_belief_updates_consistent_with_bayes_theorem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/are_llm_belief_updates_consistent_with_bayes_theorem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are LLM Belief Updates Consistent with Bayes' Theorem?
 
 **Conference**: ICML 2025 (Workshop on Assessing World Models)  
 **arXiv**: [2507.17951](https://arxiv.org/abs/2507.17951)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Bayesian coherence, belief update, LLM evaluation, probabilistic reasoning, scaling
+**Keywords**: Bayesian coherence, belief update, LLM evaluation, probabilistic reasoning, scaling  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/are_llm_belief_updates_consistent_with_bayes_theorem/](https://en.papernotes.org/ICML2025/llm_evaluation/are_llm_belief_updates_consistent_with_bayes_theorem/)  
 
 ## TL;DR
 This paper proposes the Bayesian Coherence Coefficient (BCC) to quantify whether LLM belief updates conform to Bayes' theorem, revealing that larger and more powerful pretrained models exhibit belief updates that are more consistent with Bayes' theorem when presented with new evidence.

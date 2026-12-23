@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e36e5a13cf95b733
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/tritex_learning_texture_from_a_single_mesh_via_triplane_semantic_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/tritex_learning_texture_from_a_single_mesh_via_triplane_semantic_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # TriTex: Learning Texture from a Single Mesh via Triplane Semantic Features
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16630](https://arxiv.org/abs/2503.16630)  
 **Code**: [Project Page](https://danacohen95.github.io/TriTex/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Texture Transfer, Triplane Representation, Semantic Features, One-Shot Learning, 3D Mesh
+**Keywords**: Texture Transfer, Triplane Representation, Semantic Features, One-Shot Learning, 3D Mesh  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/tritex_learning_texture_from_a_single_mesh_via_triplane_semantic_features/](https://en.papernotes.org/CVPR2025/3d_generation/tritex_learning_texture_from_a_single_mesh_via_triplane_semantic_features/)  
 
 ## TL;DR
 

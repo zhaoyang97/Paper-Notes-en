@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 83aa5d4dbac3b954
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenBreak: Red Teaming Text-to-Image Generation Using Large Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 83aa5d4dbac3b954
 **Code**: https://github.com/wangdandan567/RT-diffuser  
 **Area**: Safety  
 **Keywords**: Red teaming, Text-to-image (T2I) safety, Adversarial prompt, Reinforcement learning, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/](https://en.papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/)  
 
 ## TL;DR
 GenBreak fine-tunes an open-source LLM into a "red teaming agent": starting with a cold-start via SFT on two custom datasets, followed by GRPO reinforcement learning with six-way multi-objective rewards. This allows the agent to automatically generate adversarial prompts that bypass T2I safety filters, induce high-toxicity images, and maintain semantic fluency and diversity. It achieves a 70% nudity bypass rate on commercial APIs like Leonardo.Ai in a single attempt.

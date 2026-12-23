@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1c7ea3abe7657e8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Training for Vision-Language-Action Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1c7ea3abe7657e8d
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI (VLA)  
 **Keywords**: Vision-Language-Action, Embodied Chain-of-Thought, Hybrid Training, Inference Acceleration, Modality Variables  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/](https://en.papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/)  
 
 ## TL;DR
 This paper proposes **Hybrid Training (HyT)**: an approach that enables VLAs to learn simultaneously from "Chain-of-Thought (CoT)" and "Action" data during training, while bypassing time-consuming thought generation during inference via a "modality variable." This achieves the performance gains of CoT while maintaining the high control frequency of standard VLAs.

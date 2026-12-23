@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceae3abd16969fee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/) for clean math rendering, diagrams, and cross-venue search.
+
 # MentisOculi: Revealing the Limits of Reasoning with Mental Imagery
 
 **Conference**: ICML2026  
 **arXiv**: [2602.02465](https://arxiv.org/abs/2602.02465)  
 **Code**: Available (The paper states that generator code will be released; ⚠️ subject to the original repository)  
 **Area**: Multimodal VLM / Visual Reasoning / Benchmark  
-**Keywords**: Mental Imagery, Visual Reasoning, Unified Multimodal Models (UMM), Procedural Benchmark, Generation-Interpretation Error
+**Keywords**: Mental Imagery, Visual Reasoning, Unified Multimodal Models (UMM), Procedural Benchmark, Generation-Interpretation Error  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/](https://en.papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/)  
 
 ## TL;DR
 The authors developed MentisOculi, a procedural, hierarchically difficult multi-step visual reasoning benchmark consisting of five tasks that "can only be solved via internal mental imagery." By systematically testing whether frontier models can utilize "mental imagery" to assist in reasoning like humans, the study concludes that **current explicit visual strategies (latent tokens, generated images, video) fail to consistently outperform pure text baselines**. More pointedly, Unified Multimodal Models (UMMs) cannot effectively utilize even ground-truth visualizations, exposing a dual bottleneck of "generation errors" compounded by "interpretation errors."

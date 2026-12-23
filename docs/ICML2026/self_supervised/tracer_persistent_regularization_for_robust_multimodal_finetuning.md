@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13ca3a1872875ffd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACER: Robust Multimodal Fine-tuning Proven with WMA Teacher + Geometric Decomposition
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29380](https://arxiv.org/abs/2605.29380)  
 **Code**: https://github.com/HesamAsad/TRACER  
 **Area**: CLIP Fine-tuning / Robustness / Self-distillation  
-**Keywords**: CLIP Fine-tuning, OOD Robustness, Self-distillation, EMA teacher, WMA teacher
+**Keywords**: CLIP Fine-tuning, OOD Robustness, Self-distillation, EMA teacher, WMA teacher  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/](https://en.papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/)  
 
 ## TL;DR
 TRACER utilizes closed-form theoretical analysis to geometrically decompose contrastive fine-tuning into "task subspace" and "orthogonal preservation" components. It proves that EMA teachers collapse and lose regularization power, prompting the proposal of a Weighted Moving Average (WMA) teacher. This teacher maintains finite-horizon continuous constraints and achieves unbiased convergence in the task subspace. On CLIP ViT-B/16, the average ImageNet distribution shift performance improved to 64.07% vs CaRot 62.54%.

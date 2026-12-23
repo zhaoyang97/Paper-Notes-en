@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40e1c2f7a374629a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Reasoning Evolves from Post-Training Data: An Empirical Study Using Chess
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.05134](https://arxiv.org/abs/2604.05134)  
 **Code**: https://github.com/(lang-chess) (Available)  
 **Area**: Reinforcement Learning / LLM Reasoning / Verifiable RL  
-**Keywords**: SFT-to-RL, Reasoning Faithfulness, Chess Reasoning, Information Density, GRPO
+**Keywords**: SFT-to-RL, Reasoning Faithfulness, Chess Reasoning, Information Density, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/](https://en.papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/)  
 
 ## TL;DR
 The authors utilize "training LLMs to play chess" as a clean experimental testbed for verifiable RL. By systematically comparing the impact of six self-constructed SFT datasets on RL, they find that while "direct prediction of the Best Move" achieves the highest scores, it leads to unfaithful reasoning after RL. Conversely, "predicting the Best Line (multi-step moves)" yields comparable performance but results in more stable RL and more faithful reasoning. Furthermore, they distill three metrics from SFT checkpoints to predict ultimate RL performance. Finally, their 7B model outperforms gpt-oss-120b on multiple chess benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fad50d7ad507c50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/handx_scaling_bimanual_motion_and_interaction_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/handx_scaling_bimanual_motion_and_interaction_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HandX: Scaling Bimanual Motion and Interaction Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28766](https://arxiv.org/abs/2603.28766)  
 **Code**: [https://handx-project.github.io](https://handx-project.github.io)  
 **Area**: Human Understanding / Motion Generation  
-**Keywords**: Bimanual motion generation, dexterous hand interaction, motion capture dataset, text-to-motion, Scaling Law
+**Keywords**: Bimanual motion generation, dexterous hand interaction, motion capture dataset, text-to-motion, Scaling Law  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/handx_scaling_bimanual_motion_and_interaction_generation/](https://en.papernotes.org/CVPR2026/human_understanding/handx_scaling_bimanual_motion_and_interaction_generation/)  
 
 ## TL;DR
 HandX is constructed as a unified bimanual motion generation infrastructure (comprising 54.2 hours of motion data + 485,000 fine-grained text annotations). A decoupled automatic annotation strategy (kinematic feature extraction + LLM reasoning for description generation) is proposed. Diffusion and autoregressive generation paradigms are benchmarked, demonstrating clear data and model scaling trends.

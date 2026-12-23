@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 326e7d423db1fa03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/partial_forward_blocking_a_novel_data_pruning_paradigm_for_lossless_training_acc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/partial_forward_blocking_a_novel_data_pruning_paradigm_for_lossless_training_acc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partial Forward Blocking: A Novel Data Pruning Paradigm for Lossless Training Acceleration
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23674](https://arxiv.org/abs/2506.23674)  
 **Code**: None  
 **Area**: Training Acceleration / Data Pruning
-**Keywords**: Data Pruning, Training Acceleration, Probability Density, Kernel Density Estimation, Forward Blocking
+**Keywords**: Data Pruning, Training Acceleration, Probability Density, Kernel Density Estimation, Forward Blocking  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/partial_forward_blocking_a_novel_data_pruning_paradigm_for_lossless_training_acc/](https://en.papernotes.org/ICCV2025/model_compression/partial_forward_blocking_a_novel_data_pruning_paradigm_for_lossless_training_acc/)  
 
 ## TL;DR
 

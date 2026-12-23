@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: dae88e5206c1ed96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/) for clean math rendering, diagrams, and cross-venue search.
+
 # Persistence Spheres: Bi-Continuous Representations of Persistence Diagrams
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eITU6vjnIa](https://openreview.net/forum?id=eITU6vjnIa)  
 **Area**: Learning Theory / Topological Data Analysis  
-**Keywords**: Persistent Homology, Persistence Diagrams, Vectorized Representation, Bi-continuity, 1-Wasserstein Stability
+**Keywords**: Persistent Homology, Persistence Diagrams, Vectorized Representation, Bi-continuity, 1-Wasserstein Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/](https://en.papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/)  
 
 ## TL;DR
 This paper proposes **Persistence Spheres (PS)**: by constructing a "lift zonoid" from a weighted persistence diagram and taking its support function on the unit sphere $S^2$, a functional representation is obtained that is **Lipschitz continuous** with respect to the 1-Wasserstein distance and possesses a **continuous inverse** on its image. This "bi-continuity" is extremely rare in persistence diagram vectorization methods. Experimentally, it matches or outperforms baselines like persistence images, landscapes, and sliced Wasserstein kernels in clustering, regression, and classification tasks.

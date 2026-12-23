@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f61e39713a61ffdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/benchmarking_overton_pluralism_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/benchmarking_overton_pluralism_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Overton Pluralism in LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.01351](https://arxiv.org/abs/2512.01351)  
 **Code**: [https://github.com/elinorpd/overtonbench](https://github.com/elinorpd/overtonbench)  
 **Area**: Human Understanding / LLM Alignment / Pluralistic Representation  
-**Keywords**: Overton Pluralism, LLM Bias, benchmark, Viewpoint Coverage, Automated Evaluation
+**Keywords**: Overton Pluralism, LLM Bias, benchmark, Viewpoint Coverage, Automated Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/benchmarking_overton_pluralism_in_llms/](https://en.papernotes.org/ICLR2026/llm_evaluation/benchmarking_overton_pluralism_in_llms/)  
 
 ## TL;DR
 The authors propose the OvertonBench framework, formalizing Overton pluralism as a set coverage metric, OvertonScore, through a large-scale human study (1,208 representative US participants, 60 subjective questions, 8 LLMs). It is found that all current models score only between 0.35–0.41 (theoretical upper bound is 1.0), and a highly correlated (ρ=0.88) automated evaluation tool is constructed based on these findings.

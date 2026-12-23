@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2dfbfa23b7180ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/) for clean math rendering, diagrams, and cross-venue search.
+
 # FHAvatar: Fast and High-Fidelity Reconstruction of Face-and-Hair Composable 3D Head Avatar from Few Casual Captures
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_FHAvatar_Fast_and_High-Fidelity_Reconstruction_of_Face-and-Hair_Composable_3D_Head_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Human Understanding  
-**Keywords**: 3D head avatar, 3D Gaussian, face-hair decoupling, strand-based Gaussian, feed-forward reconstruction
+**Keywords**: 3D head avatar, 3D Gaussian, face-hair decoupling, strand-based Gaussian, feed-forward reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/](https://en.papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/)  
 
 ## TL;DR
 FHAvatar utilizes a feed-forward aggregation Transformer to reconstruct a face-and-hair composable/decomposable 3D Gaussian head avatar from a few casual mobile captures within minutes. Planar Gaussians in the UV space are used for the face, while scalp-anchored strand-based Gaussians are used for the hair. The two components are explicitly decoupled in the texture space, supporting real-time driving, hairstyle transfer, and texture stylized editing.

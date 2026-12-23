@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edb3331e78812145
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnesSuite: A Comprehensive Benchmark and Dataset Suite for Anesthesiology Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2504.02404](https://arxiv.org/abs/2504.02404)  
 **Code**: [MiliLab/AnesSuite](https://github.com/MiliLab/AnesSuite)  
 **Area**: LLM Evaluation  
-**Keywords**: Anesthesiology Reasoning, Medical Benchmark, Bilingual Evaluation, Cognitive Demand Grading, GRPO Reinforcement Learning
+**Keywords**: Anesthesiology Reasoning, Medical Benchmark, Bilingual Evaluation, Cognitive Demand Grading, GRPO Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/](https://en.papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/)  
 
 ## TL;DR
 

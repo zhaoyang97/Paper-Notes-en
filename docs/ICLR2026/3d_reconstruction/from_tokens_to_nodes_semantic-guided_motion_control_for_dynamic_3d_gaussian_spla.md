@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d6030fdaa9b6601d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Tokens to Nodes: Semantic-Guided Motion Control for Dynamic 3D Gaussian Splatting
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d6030fdaa9b6601d
 **Code**: TBA  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Dynamic 3D Gaussian Splatting, Sparse Control Points, Visual Foundation Models, Motion-Adaptive, Spline Trajectories  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/](https://en.papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/)  
 
 ## TL;DR
 This work utilizes semantic and motion priors from Visual Foundation Models (VFMs) to allocate control points based on "motion complexity" rather than "geometric uniformity." By replacing MLP deformation fields with cubic spline-parameterized node trajectories, the method achieves fast and high-quality dynamic 3DGS reconstruction from monocular videos.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a97eb8c782495a53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/mrgen_segmentation_data_engine_for_underrepresented_mri_modalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/mrgen_segmentation_data_engine_for_underrepresented_mri_modalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # MRGen: Segmentation Data Engine for Underrepresented MRI Modalities
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.04106](https://arxiv.org/abs/2412.04106)  
 **Code**: [haoningwu3639.github.io/MRGen](https://haoningwu3639.github.io/MRGen/)  
 **Area**: Medical Imaging
-**Keywords**: MRI synthesis, diffusion models, data engine, segmentation, cross-modal generation
+**Keywords**: MRI synthesis, diffusion models, data engine, segmentation, cross-modal generation  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/mrgen_segmentation_data_engine_for_underrepresented_mri_modalities/](https://en.papernotes.org/ICCV2025/medical_imaging/mrgen_segmentation_data_engine_for_underrepresented_mri_modalities/)  
 
 ## TL;DR
 

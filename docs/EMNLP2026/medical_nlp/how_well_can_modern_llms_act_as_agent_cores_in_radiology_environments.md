@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: 0b1fa348c0f2dd49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Well Can Modern LLMs Act as Agent Cores in Radiology Environments?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1000/)  
 **Code**: [https://github.com/MAGIC-AI4Med/RadABench](https://github.com/MAGIC-AI4Med/RadABench)  
 **Area**: Medical NLP  
-**Keywords**: Radiology Agents, LLM Agent Cores, Two-layer Benchmark, Automated Tool Building, Execution Fidelity
+**Keywords**: Radiology Agents, LLM Agent Cores, Two-layer Benchmark, Automated Tool Building, Execution Fidelity  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/](https://en.papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/)  
 
 ## TL;DR
 This paper introduces RadA-BenchPlat, a two-layer benchmark decoupling idealized reasoning from real-world execution across 24.2k synthetic QA pairs and 165 real-world multimodal cases, revealing that modern LLM agent cores face a 15.5% performance gap and a drop to 0.327 on complex workflows due to execution fidelity drift.

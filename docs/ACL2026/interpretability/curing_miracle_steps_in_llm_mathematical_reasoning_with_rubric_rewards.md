@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba066fc5c2165f4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/curing_miracle_steps_in_llm_mathematical_reasoning_with_rubric_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/curing_miracle_steps_in_llm_mathematical_reasoning_with_rubric_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curing "Miracle Steps" in LLM Mathematical Reasoning with Rubric Rewards
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.07774](https://arxiv.org/abs/2510.07774)  
 **Code**: [https://github.com/YouliangYuan/rrm-cure-miracle-steps](https://github.com/YouliangYuan/rrm-cure-miracle-steps)  
 **Area**: Interpretability  
-**Keywords**: Mathematical Reasoning, Miracle Steps, Reward Hacking, Process Rewards, Rubric Rewards
+**Keywords**: Mathematical Reasoning, Miracle Steps, Reward Hacking, Process Rewards, Rubric Rewards  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/curing_miracle_steps_in_llm_mathematical_reasoning_with_rubric_rewards/](https://en.papernotes.org/ACL2026/interpretability/curing_miracle_steps_in_llm_mathematical_reasoning_with_rubric_rewards/)  
 
 ## TL;DR
 

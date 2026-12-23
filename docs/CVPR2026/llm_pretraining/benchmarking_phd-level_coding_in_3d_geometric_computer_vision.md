@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a52610059fdf9a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_pretraining/benchmarking_phd-level_coding_in_3d_geometric_computer_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_pretraining/benchmarking_phd-level_coding_in_3d_geometric_computer_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoCodeBench: Benchmarking PhD-Level Coding in 3D Geometric Computer Vision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.30038](https://arxiv.org/abs/2603.30038)  
 **Code**: [https://geocodebench.github.io/](https://geocodebench.github.io/)  
 **Area**: LLM Pretraining  
-**Keywords**: 3D vision code generation, LLM evaluation, geometric algorithm implementation, PhD-level benchmark, unit testing
+**Keywords**: 3D vision code generation, LLM evaluation, geometric algorithm implementation, PhD-level benchmark, unit testing  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_pretraining/benchmarking_phd-level_coding_in_3d_geometric_computer_vision/](https://en.papernotes.org/CVPR2026/llm_pretraining/benchmarking_phd-level_coding_in_3d_geometric_computer_vision/)  
 
 ## TL;DR
 GeoCodeBench is the first PhD-level code generation benchmark for 3D geometric computer vision. It contains 100 function completion tasks curated from 2025 top-tier papers and codebases, accompanied by automated and diverse unit tests. The strongest model, GPT-5, achieves only a 36.6% pass rate, revealing a significant gap in LLMs' ability to implement scientific-grade 3D code.

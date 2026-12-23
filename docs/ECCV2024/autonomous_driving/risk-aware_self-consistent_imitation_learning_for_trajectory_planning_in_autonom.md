@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b9a9bf5fc42b5bbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/) for clean math rendering, diagrams, and cross-venue search.
+
 # Risk-Aware Self-Consistent Imitation Learning for Trajectory Planning in Autonomous Driving
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Autonomous Driving / Trajectory Planning  
-**Keywords**: Imitation Learning, Trajectory Planning, Time-to-Collision (TTC), Self-Consistency, Risk-Awareness
+**Keywords**: Imitation Learning, Trajectory Planning, Time-to-Collision (TTC), Self-Consistency, Risk-Awareness  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/](https://en.papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55e886df6fa3f15c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking and Learning Multi-Dimensional Quality Evaluator for Text-to-3D Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.11170](https://arxiv.org/abs/2412.11170)  
 **Code**: [https://mate-3d.github.io/](https://mate-3d.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D generation, quality evaluation, multi-dimensional assessment, hypernetwork, benchmark
+**Keywords**: Text-to-3D generation, quality evaluation, multi-dimensional assessment, hypernetwork, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/](https://en.papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/)  
 
 ## TL;DR
 This paper introduces MATE-3D, a multi-dimensional benchmark comprising 1,280 text-to-3D models (8 prompt categories × 8 generation methods × 4 evaluation dimensions × 21 annotators), and proposes HyperScore, a hypernetwork-based multi-dimensional quality evaluator that employs conditional feature fusion and adaptive quality mapping to surpass existing metrics across all evaluation dimensions.

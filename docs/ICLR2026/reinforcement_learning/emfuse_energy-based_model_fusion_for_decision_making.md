@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd338c3d28c88d28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMFuse: Energy-based Model Fusion for Decision Making
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6wDp8XRmNI](https://openreview.net/forum?id=6wDp8XRmNI)  
 **Code**: https://github.com/LAMDA-RL/EMFuse  
 **Area**: Reinforcement Learning / Decision Intelligence / Model Fusion  
-**Keywords**: Energy-based Models, Model Fusion, Offline Reinforcement Learning, Product of Experts (PoE), Uncertainty Estimation
+**Keywords**: Energy-based Models, Model Fusion, Offline Reinforcement Learning, Product of Experts (PoE), Uncertainty Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/](https://en.papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/)  
 
 ## TL;DR
 EMFuse unifies "direct policy fusion" and "dynamics model fusion"—two seemingly distinct tasks—under the framework of Energy-based Models (EBM). Summing energies is equivalent to multiplying distributions (Product of Experts, PoE). This enables training-free fusion of multiple LLM experts during inference and utilizes a new ADETM architecture to bypass the exponential explosion in fusing dynamics ensembles. It achieves improvements of 0.34%–6.63% on discrete decision benchmarks and adds 2.3–7.4 normalized points on D4RL continuous control tasks.

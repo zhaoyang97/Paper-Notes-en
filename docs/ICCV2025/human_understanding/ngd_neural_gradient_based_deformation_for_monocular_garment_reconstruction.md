@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83956842cb764616
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/ngd_neural_gradient_based_deformation_for_monocular_garment_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/ngd_neural_gradient_based_deformation_for_monocular_garment_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # NGD: Neural Gradient Based Deformation for Monocular Garment Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.17712](https://arxiv.org/abs/2508.17712)  
 **Code**: [https://github.com/astonishingwolf/NGD/](https://github.com/astonishingwolf/NGD/)  
 **Area**: Human Understanding
-**Keywords**: garment reconstruction, neural Jacobian field, adaptive remeshing, monocular video, differentiable rendering
+**Keywords**: garment reconstruction, neural Jacobian field, adaptive remeshing, monocular video, differentiable rendering  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/ngd_neural_gradient_based_deformation_for_monocular_garment_reconstruction/](https://en.papernotes.org/ICCV2025/human_understanding/ngd_neural_gradient_based_deformation_for_monocular_garment_reconstruction/)  
 
 ## TL;DR
 

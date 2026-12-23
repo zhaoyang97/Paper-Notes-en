@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89232ea7ae3791e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/autopp_towards_automated_product_poster_generation_and_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/autopp_towards_automated_product_poster_generation_and_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoPP: Towards Automated Product Poster Generation and Optimization
 
 **Conference**: AAAI2026  
 **arXiv**: [2512.21921](https://arxiv.org/abs/2512.21921)  
 **Code**: [JD-GenX/AutoPP](https://github.com/JD-GenX/AutoPP)  
 **Area**: Recommender Systems  
-**Keywords**: product poster generation, CTR optimization, diffusion model, DPO, multimodal generation
+**Keywords**: product poster generation, CTR optimization, diffusion model, DPO, multimodal generation  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/autopp_towards_automated_product_poster_generation_and_optimization/](https://en.papernotes.org/AAAI2026/recommender/autopp_towards_automated_product_poster_generation_and_optimization/)  
 
 ## TL;DR
 

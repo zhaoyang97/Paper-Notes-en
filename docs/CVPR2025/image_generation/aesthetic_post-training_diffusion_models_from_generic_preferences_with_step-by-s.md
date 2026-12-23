@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a4cc883f094de81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/aesthetic_post-training_diffusion_models_from_generic_preferences_with_step-by-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/aesthetic_post-training_diffusion_models_from_generic_preferences_with_step-by-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aesthetic Post-Training Diffusion Models from Generic Preferences with Step-by-step Preference Optimization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.04314](https://arxiv.org/abs/2406.04314)  
 **Code**: [https://github.com/RockeyCoss/SPO](https://github.com/RockeyCoss/SPO)  
 **Area**: Alignment RLHF / Diffusion Models  
-**Keywords**: Step-by-step preference optimization, aesthetic alignment, diffusion model post-training, step-aware preference model, online learning
+**Keywords**: Step-by-step preference optimization, aesthetic alignment, diffusion model post-training, step-aware preference model, online learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/aesthetic_post-training_diffusion_models_from_generic_preferences_with_step-by-s/](https://en.papernotes.org/CVPR2025/image_generation/aesthetic_post-training_diffusion_models_from_generic_preferences_with_step-by-s/)  
 
 ## TL;DR
 

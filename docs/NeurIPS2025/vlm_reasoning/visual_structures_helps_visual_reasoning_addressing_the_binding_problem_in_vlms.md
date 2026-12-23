@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 52fb5e75973d5bf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/visual_structures_helps_visual_reasoning_addressing_the_binding_problem_in_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/visual_structures_helps_visual_reasoning_addressing_the_binding_problem_in_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Structures Help Visual Reasoning: Addressing the Binding Problem in LVLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.22146](https://arxiv.org/abs/2506.22146)  
 **Code**: [https://sharif-ml-lab.github.io/VISER/](https://sharif-ml-lab.github.io/VISER/)  
 **Area**: Multimodal VLM
-**Keywords**: Visual reasoning, binding problem, visual prompting, LVLM, spatial structure, cognitive science
+**Keywords**: Visual reasoning, binding problem, visual prompting, LVLM, spatial structure, cognitive science  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/visual_structures_helps_visual_reasoning_addressing_the_binding_problem_in_vlms/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/visual_structures_helps_visual_reasoning_addressing_the_binding_problem_in_vlms/)  
 
 ## TL;DR
 

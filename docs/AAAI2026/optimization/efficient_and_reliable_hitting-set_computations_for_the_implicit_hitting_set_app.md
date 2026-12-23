@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb4b15ae6cf04e3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient and Reliable Hitting-Set Computations for the Implicit Hitting Set Approach
 
 **Conference**: AAAI2026
 **arXiv**: [2508.07015](https://arxiv.org/abs/2508.07015)  
 **Code**: [https://bitbucket.org/coreo-group/pbhs](https://bitbucket.org/coreo-group/pbhs)  
 **Area**: Combinatorial Optimization / Formal Verification
-**Keywords**: [implicit hitting set, pseudo-Boolean optimization, certifiable computation, stochastic local search, IP solver]
+**Keywords**: [implicit hitting set, pseudo-Boolean optimization, certifiable computation, stochastic local search, IP solver]  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/](https://en.papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/)  
 
 ## TL;DR
 

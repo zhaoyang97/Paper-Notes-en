@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38804b6e647c99c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/tco_learning_3d_reconstruction_with_priors_in_test_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/tco_learning_3d_reconstruction_with_priors_in_test_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning 3D Reconstruction with Priors in Test Time
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03878](https://arxiv.org/abs/2604.03878)  
 **Code**: [https://github.com/cvlab-stonybrook/TCO](https://github.com/cvlab-stonybrook/TCO)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: test-time optimization, 3D reconstruction, multiview transformer, camera pose, LoRA
+**Keywords**: test-time optimization, 3D reconstruction, multiview transformer, camera pose, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/tco_learning_3d_reconstruction_with_priors_in_test_time/](https://en.papernotes.org/CVPR2026/3d_reconstruction/tco_learning_3d_reconstruction_with_priors_in_test_time/)  
 
 ## TL;DR
 

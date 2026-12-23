@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0351e6e15cb314f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/seeing_is_improving_visual_feedback_for_iterative_text_layout_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/seeing_is_improving_visual_feedback_for_iterative_text_layout_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing is Improving: Visual Feedback for Iterative Text Layout Refinement
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22187](https://arxiv.org/abs/2603.22187)  
 **Code**: [https://github.com/FolSpark/VFLM](https://github.com/FolSpark/VFLM)  
 **Area**: Reinforcement Learning / Multimodal Generation  
-**Keywords**: Visual feedback, text layout, layout generation, reinforcement learning, iterative optimization
+**Keywords**: Visual feedback, text layout, layout generation, reinforcement learning, iterative optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/seeing_is_improving_visual_feedback_for_iterative_text_layout_refinement/](https://en.papernotes.org/CVPR2026/reinforcement_learning/seeing_is_improving_visual_feedback_for_iterative_text_layout_refinement/)  
 
 ## TL;DR
 

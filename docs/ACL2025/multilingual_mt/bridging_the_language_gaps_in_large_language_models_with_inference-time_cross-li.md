@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1760533225eba25d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Language Gaps in Large Language Models with Inference-Time Cross-Lingual Intervention
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.12462](https://arxiv.org/abs/2410.12462)  
 **Code**: [https://github.com/weixuan-wang123/INCLINE](https://github.com/weixuan-wang123/INCLINE)  
 **Area**: Multilingual Translation  
-**Keywords**: Cross-Lingual Transfer, Inference-Time Intervention, Multilingual LLM, Representation Alignment, Low-Resource Languages
+**Keywords**: Cross-Lingual Transfer, Inference-Time Intervention, Multilingual LLM, Representation Alignment, Low-Resource Languages  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/](https://en.papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/)  
 
 ## TL;DR
 This paper proposes INCLINE (Inference-Time Cross-Lingual Intervention), a tuning-free inference-time framework. By learning an alignment matrix to transform internal representations of low-performance languages into the representation space of high-performance languages, it significantly boosts multilingual performance across 9 benchmarks and 5 LLMs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08ec14127c4dbeba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoSToM: Causal-oriented Steering for Intrinsic Theory-of-Mind Alignment in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10031](https://arxiv.org/abs/2604.10031)  
 **Code**: [GitHub](https://github.com/CGCL-codes/CoSToM)  
 **Area**: LLM/NLP  
-**Keywords**: Theory of Mind, Causal Tracing, Activation Steering, Dialogue Systems, Social Reasoning
+**Keywords**: Theory of Mind, Causal Tracing, Activation Steering, Dialogue Systems, Social Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/](https://en.papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/)  
 
 ## TL;DR
 The authors propose the CoSToM framework, which first uses causal tracing to locate key layers encoding Theory of Mind (ToM) features within LLMs (finding they reside primarily in early layers), and then performs lightweight alignment via activation steering on these layers. This significantly improves the quality of social reasoning in negotiation and persuasion dialogues—shifting the model from "knowing but not applying" to "knowing and applying."

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 081c949de22964f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust ESG Analysis Against Greenwashing Risks: A3CG
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 081c949de22964f7
 **Code**: [https://github.com/keanepotato/a3cg_greenwash](https://github.com/keanepotato/a3cg_greenwash)  
 **Area**: Others  
 **Keywords**: ESG analysis, Greenwashing detection, Aspect-Action analysis, Cross-category generalization, Sustainability reports  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/](https://en.papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/)  
 
 ## TL;DR
 This work proposes the A3CG dataset and the Aspect-Action Analysis task (extracting aspects and their action types from sustainability claims: Implemented, Planning, or Indeterminate) to evaluate the robustness of NLP methods against greenwashing risks under cross-category generalization settings. It finds that supervised learning methods (GRACE F1 = 47.51) outperform LLMs (Claude 3.5 F1 = 42.03) but exhibit worse generalization efficiency.

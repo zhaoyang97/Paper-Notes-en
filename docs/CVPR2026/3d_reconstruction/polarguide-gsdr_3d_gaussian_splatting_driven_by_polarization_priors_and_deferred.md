@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4176cb01e9415d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolarGuide-GSDR: 3D Gaussian Splatting Driven by Polarization Priors and Deferred Reflection for Real-World Reflective Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_PolarGuide-GSDR_3D_Gaussian_Splatting_Driven_by_Polarization_Priors_and_Deferred_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, polarization imaging, specular reflection reconstruction, deferred shading, normal estimation
+**Keywords**: 3D Gaussian Splatting, polarization imaging, specular reflection reconstruction, deferred shading, normal estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/](https://en.papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/)  
 
 ## TL;DR
 PolarGuide-GSDR embeds polarization physical priors into the deferred reflection optimization of 3D Gaussian Splatting (3DGS) for the first time. It first separates specular/diffuse reflection using a polarization physical model, then corrects the inherent orientation ambiguity of polarization normals using the geometric priors of 3DGS. Finally, it employs multi-source supervision—comprising the separated specular map, diffuse map, disambiguated normals, and RGB images—to guide Gaussian rendering. This achieves higher reconstruction quality, more accurate normals, and real-time frame rates simultaneously in complex real-world reflective scenes.

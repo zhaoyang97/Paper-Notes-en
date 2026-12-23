@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38511cc49a4343eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Compositional Generalization Capability of Large Language Models Considering Instruction Following Ability
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.15629](https://arxiv.org/abs/2506.15629)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Compositional Generalization, Instruction Following, Generative Commonsense Reasoning, CommonGen, benchmark
+**Keywords**: Compositional Generalization, Instruction Following, Generative Commonsense Reasoning, CommonGen, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/](https://en.papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/)  
 
 ## TL;DR
 

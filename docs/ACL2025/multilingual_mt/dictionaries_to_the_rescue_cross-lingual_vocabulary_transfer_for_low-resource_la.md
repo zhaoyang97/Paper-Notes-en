@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6b2e0867be4cbf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/dictionaries_to_the_rescue_cross-lingual_vocabulary_transfer_for_low-resource_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/dictionaries_to_the_rescue_cross-lingual_vocabulary_transfer_for_low-resource_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dictionaries to the Rescue: Cross-Lingual Vocabulary Transfer for Low-Resource Languages Using Bilingual Dictionaries
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01535](https://arxiv.org/abs/2506.01535)  
 **Code**: [GitHub](https://github.com/sj-h4/dict_trans_tokenizer)  
 **Area**: Low-Resource Languages / Cross-Lingual Transfer  
-**Keywords**: Vocabulary Transfer, Bilingual Dictionaries, BPE, Embedding Initialization, Low-Resource Languages
+**Keywords**: Vocabulary Transfer, Bilingual Dictionaries, BPE, Embedding Initialization, Low-Resource Languages  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/dictionaries_to_the_rescue_cross-lingual_vocabulary_transfer_for_low-resource_la/](https://en.papernotes.org/ACL2025/multilingual_mt/dictionaries_to_the_rescue_cross-lingual_vocabulary_transfer_for_low-resource_la/)  
 
 ## TL;DR
 

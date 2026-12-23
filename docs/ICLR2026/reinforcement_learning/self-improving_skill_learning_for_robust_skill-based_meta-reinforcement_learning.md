@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7e403adff9bf13d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Improving Skill Learning for Robust Skill-based Meta-Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.03752](https://arxiv.org/abs/2502.03752)  
 **Code**: [github.com/epsilog/SISL](https://github.com/epsilog/SISL)  
 **Area**: Reinforcement Learning / Meta-Reinforcement Learning / Skill Learning  
-**Keywords**: meta-RL, skill learning, noisy demonstrations, self-improvement, maximum return relabeling
+**Keywords**: meta-RL, skill learning, noisy demonstrations, self-improvement, maximum return relabeling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/self-improving_skill_learning_for_robust_skill-based_meta-reinforcement_learning/)  
 
 ## TL;DR
 

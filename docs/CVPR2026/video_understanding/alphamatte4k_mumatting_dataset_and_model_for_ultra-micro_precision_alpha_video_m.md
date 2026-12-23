@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fa6b087300eb07a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\alpha$Matte4K & $\mu$Matting: Dataset and Model for Ultra-Micro Precision Alpha Video Matting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fa6b087300eb07a9
 **Code**: https://github.com/kadatec/mu-Matting  
 **Area**: Video Understanding / Video Matting  
 **Keywords**: Video matting, alpha matting, 4K high resolution, PBR synthetic dataset, sparse 3D convolution  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/](https://en.papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/)  
 
 ## TL;DR
 Targeting 4K portrait video matting, this paper introduces $\alpha$Matte4K, a large-scale dataset with pixel-level precision and physical consistency generated via Physics-Based Rendering (PBR). It also proposes $\mu$Matting, which utilizes a portrait prior (MAE) to predict a coarse alpha and identify "difficult regions," followed by sparse 3D convolution refinement only on these regions. This approach achieves full-resolution 4K video matting without downsampling for the first time, surpassing existing SOTA in both accuracy and temporal consistency.

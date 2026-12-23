@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f851fe4ecff479bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/synchronized_video-to-audio_generation_via_mel_quantization-continuum_decomposit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/synchronized_video-to-audio_generation_via_mel_quantization-continuum_decomposit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synchronized Video-to-Audio Generation via Mel Quantization-Continuum Decomposition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06984](https://arxiv.org/abs/2503.06984)  
 **Code**: [Project Page](https://wjc2830.github.io/MelQCD/)  
 **Area**: Image Generation  
-**Keywords**: Video-to-Audio Generation, Mel Spectrogram Decomposition, Vector Quantization, ControlNet, Diffusion Models
+**Keywords**: Video-to-Audio Generation, Mel Spectrogram Decomposition, Vector Quantization, ControlNet, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/synchronized_video-to-audio_generation_via_mel_quantization-continuum_decomposit/](https://en.papernotes.org/CVPR2025/audio_speech/synchronized_video-to-audio_generation_via_mel_quantization-continuum_decomposit/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 303e915e3ee3b216
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChArtist: Generating Pictorial Charts with Unified Spatial and Subject Control
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 303e915e3ee3b216
 **Code**: Project Page https://chartist-ai.github.io/ (Code not explicitly open-sourced, ⚠️ refer to project page)  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Pictorial Chart Generation, Controllable Diffusion, Skeleton Representation, Subject-Driven Generation, Gated Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/](https://en.papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/)  
 
 ## TL;DR
 ChArtist abstracts the data structures of "bar/line/pie" charts into minimalist **skeletons** as spatial conditions and overlays the **subject** conditions from reference images. It trains two independent LoRAs to learn these controls separately and uses **spatial-gated attention** during inference to ensure the subject adheres to the spatial structure, automatically generating pictorial charts that are both faithful to data and visually expressive.

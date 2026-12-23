@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f763b92d222ac7ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_hawthorne_effect_in_reasoning_models_evaluating_and_steering_test_awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_hawthorne_effect_in_reasoning_models_evaluating_and_steering_test_awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Hawthorne Effect in Reasoning Models: Evaluating and Steering Test Awareness
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.14617](https://arxiv.org/abs/2505.14617)  
 **Code**: [microsoft/Test_Awareness_Steering](https://github.com/microsoft/Test_Awareness_Steering)  
 **Area**: LLM Reasoning
-**Keywords**: test awareness, representation engineering, safety evaluation, reasoning models, steering vectors
+**Keywords**: test awareness, representation engineering, safety evaluation, reasoning models, steering vectors  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_hawthorne_effect_in_reasoning_models_evaluating_and_steering_test_awareness/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_hawthorne_effect_in_reasoning_models_evaluating_and_steering_test_awareness/)  
 
 ## TL;DR
 

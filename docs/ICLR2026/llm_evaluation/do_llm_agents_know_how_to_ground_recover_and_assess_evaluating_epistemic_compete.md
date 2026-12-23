@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0781348bde38585e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do LLM Agents Know How to Ground, Recover, and Assess? Evaluating Epistemic Competence in Information-Seeking Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0781348bde38585e
 **Code**: https://github.com/SHAO-Jiaqi757/SeekBench  
 **Area**: LLM Evaluation / Search Agents / Benchmark  
 **Keywords**: Search Agents, Process-level Evaluation, Epistemic Competence, Evidence State, LLM-as-judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/](https://en.papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/)  
 
 ## TL;DR
 The authors propose SeekBench—the first **process-level** evaluation framework for LLM search agents. It decomposes "ability to use evidence" into three epistemic competencies: groundedness, recovery, and calibration, with quantifiable metrics (RQI / ERF / CE). Utilizing 190 expert-annotated trajectories to calibrate a highly consistent annotation schema, the framework scales to 28,493 trajectories via LLM-as-judge, revealing behavioral defects invisible to final answer accuracy.

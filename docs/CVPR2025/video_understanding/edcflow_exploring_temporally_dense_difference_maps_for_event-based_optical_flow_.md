@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7d40f35007236a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/edcflow_exploring_temporally_dense_difference_maps_for_event-based_optical_flow_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/edcflow_exploring_temporally_dense_difference_maps_for_event-based_optical_flow_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDCFlow: Exploring Temporally Dense Difference Maps for Event-based Optical Flow Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.03512](https://arxiv.org/abs/2506.03512)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Event Camera, Optical Flow Estimation, Feature Difference, Cost Volume, Efficient Inference
+**Keywords**: Event Camera, Optical Flow Estimation, Feature Difference, Cost Volume, Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/edcflow_exploring_temporally_dense_difference_maps_for_event-based_optical_flow_/](https://en.papernotes.org/CVPR2025/video_understanding/edcflow_exploring_temporally_dense_difference_maps_for_event-based_optical_flow_/)  
 
 ## TL;DR
 

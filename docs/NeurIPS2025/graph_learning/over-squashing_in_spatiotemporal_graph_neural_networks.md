@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a63e55753039250
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Over-squashing in Spatiotemporal Graph Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.15507](https://arxiv.org/abs/2506.15507)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / Spatiotemporal Graph Neural Networks / Theoretical Analysis
-**Keywords**: Over-squashing, Spatiotemporal GNN, Causal Convolution, Information Propagation, Graph Rewiring
+**Keywords**: Over-squashing, Spatiotemporal GNN, Causal Convolution, Information Propagation, Graph Rewiring  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/](https://en.papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/)  
 
 ## TL;DR
 This paper provides the first formal treatment of over-squashing in spatiotemporal graph neural networks (STGNNs), uncovering a counterintuitive "temporal sink" phenomenon in causal convolutions—whereby the earliest timestep exerts the greatest influence on the final representation—and proves that time-and-space (T&S) and time-then-space (TTS) architectures are equivalent in terms of information bottlenecks, offering theoretical justification for the computationally efficient TTS design.

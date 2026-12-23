@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9aa587f5253a4d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Life-IQA: Boosting Blind Image Quality Assessment through GCN-enhanced Layer Interaction and MoE-based Feature Decoupling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Life-IQA_Boosting_Blind_Image_Quality_Assessment_through_GCN-enhanced_Layer_Interaction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Quality Assessment / Low-level Vision  
-**Keywords**: Blind Image Quality Assessment (BIQA), GCN, Mixture of Experts (MoE), Transformer Decoder, Cross-layer Interaction
+**Keywords**: Blind Image Quality Assessment (BIQA), GCN, Mixture of Experts (MoE), Transformer Decoder, Cross-layer Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/](https://en.papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/)  
 
 ## TL;DR
 Addressing the issue in Blind Image Quality Assessment (BIQA) where "blindly merging all layer features introduces noise," Life-IQA utilizes only the features from the two deepest layers of the backbone for quality decoding. It employs a GCN-enhanced query topology to treat stage 4 features as queries and stage 3 features as keys/values for cross-layer interaction. Subsequently, a post-posed MoE head decouples features based on distortion types, achieving SOTA performance on seven BIQA benchmarks with approximately 95M parameters.

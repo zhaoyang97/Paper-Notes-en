@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9542e242c68e8f6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Correlated Errors in Large Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.07962](https://arxiv.org/abs/2506.07962)  
 **Code**: [https://github.com/nikhgarg/llm_correlated_errors_public/](https://github.com/nikhgarg/llm_correlated_errors_public/)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Correlation, Algorithmic Monoculture, Error Consistency, LLM-as-Judge, Labor Market
+**Keywords**: LLM Correlation, Algorithmic Monoculture, Error Consistency, LLM-as-Judge, Labor Market  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/](https://en.papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/)  
 
 ## TL;DR
 Through a large-scale empirical analysis of over 350 LLMs, this paper reveals highly correlated error patterns across different LLMs. When both models make mistakes, they choose the same incorrect answer in approximately 60% of cases, and more accurate models exhibit higher correlation. Furthermore, the paper investigates the downstream impacts of this correlation on LLM-as-Judge evaluation and the labor market.

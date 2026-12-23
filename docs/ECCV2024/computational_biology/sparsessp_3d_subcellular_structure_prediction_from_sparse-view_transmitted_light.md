@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80ceaa5d96d8bdcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseSSP: 3D Subcellular Structure Prediction from Sparse-View Transmitted Light Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.02159](https://arxiv.org/abs/2407.02159)  
 **Code**: [https://github.com/JintuZheng/SparseSSP](https://github.com/JintuZheng/SparseSSP)  
 **Area**: Computational Biology  
-**Keywords**: Subcellular Structure Prediction, Sparse-View, Mixed-Dimension Network, Fluorescence Prediction, Depth-to-Channel Transformation
+**Keywords**: Subcellular Structure Prediction, Sparse-View, Mixed-Dimension Network, Fluorescence Prediction, Depth-to-Channel Transformation  
+**Web**: [https://en.papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/](https://en.papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)  
 
 ## TL;DR
 Proposes SparseSSP, an efficient framework with a mixed-dimension topology that converts 3D subcellular structure prediction into a 2D network task via a Z-axis depth-to-channel transformation, reducing imaging frequency by up to 87.5% while maintaining state-of-the-art accuracy.

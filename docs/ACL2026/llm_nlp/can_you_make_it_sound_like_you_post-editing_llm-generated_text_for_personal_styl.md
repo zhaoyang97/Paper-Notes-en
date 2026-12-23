@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67fb756d34313c55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can You Make It Sound Like You? Post-Editing LLM-Generated Text for Personal Style
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.24444](https://arxiv.org/abs/2604.24444)  
 **Code**: https://github.com/ctbaumler/personal_style_postedit  
 **Area**: LLM (Other)  
-**Keywords**: personal writing style, post-editing, LLM collaborative writing, style embedding, user study
+**Keywords**: personal writing style, post-editing, LLM collaborative writing, style embedding, user study  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/](https://en.papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/)  
 
 ## TL;DR
 The authors conducted a pre-registered online study with 81 participants who used GPT-o4-mini to draft and then manually post-edit style-sensitive texts such as wedding vows and apology letters. The findings reveal that while post-editing significantly moves the text toward the user's personal style and away from the LLM's style, the edited texts still systematically retain more "AI-like" traces than independent writing—a residue that participants themselves fail to perceive.

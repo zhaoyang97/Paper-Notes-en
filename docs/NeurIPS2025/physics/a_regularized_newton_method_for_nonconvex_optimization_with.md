@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee0b39a6a26901fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Regularized Newton Method for Nonconvex Optimization with Global and Local Complexity Guarantees
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.04799](https://arxiv.org/abs/2502.04799)  
 **Code**: No public code (MATLAB implementation; experiments based on the CUTEst benchmark)  
 **Area**: Scientific Computing
-**Keywords**: Regularized Newton method, nonconvex optimization, optimal global complexity, quadratic local convergence, adaptive algorithm
+**Keywords**: Regularized Newton method, nonconvex optimization, optimal global complexity, quadratic local convergence, adaptive algorithm  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/](https://en.papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/)  
 
 ## TL;DR
 This paper proposes a novel class of regularizers constructed from current and historical gradients, combined with a conjugate gradient method equipped with negative-curvature detection to solve the regularized Newton equation. Within an adaptive framework that requires no prior knowledge of the Hessian Lipschitz constant, the method simultaneously achieves, for the first time, the optimal global iteration complexity of $O(\epsilon^{-3/2})$ and a quadratic local convergence rate.

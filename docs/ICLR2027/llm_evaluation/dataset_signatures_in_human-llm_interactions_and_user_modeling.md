@@ -14,6 +14,9 @@ content_hash: 983f40412f76a9aa
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Signatures in Human-LLM Interactions and User Modeling
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=CqNmaUE2kf](https://openreview.net/forum?id=CqNmaUE2kf)  
 **Code**: [https://github.com/JosephJeesungSuh/dataset-signature-human-llm](https://github.com/JosephJeesungSuh/dataset-signature-human-llm)  
 **Area**: LLM Evaluation  
-**Keywords**: Dataset Signatures, Human-LLM Interaction Datasets, User Modeling, Cross-Dataset Generalization, Data Selection
+**Keywords**: Dataset Signatures, Human-LLM Interaction Datasets, User Modeling, Cross-Dataset Generalization, Data Selection  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/](https://en.papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/)  
 
 ## TL;DR
 This paper systematically investigates dataset signatures across seven major human-LLM conversation datasets, showing that user-only text strongly reveals dataset origin beyond human-designed taxonomies, propagates into trained user models to shift both assistant evaluations and user-model rankings, and enables classifier-guided importance resampling for target-domain data selection.

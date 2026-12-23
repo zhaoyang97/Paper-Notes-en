@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c2627d5ce5df539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatchFixAgent: Language-Agnostic Autonomous Repository-Level Code Translation Validation and Repair
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.16187](https://arxiv.org/abs/2509.16187)  
 **Code**: https://github.com/Intelligent-CAT-Lab (artifacts repository)  
 **Area**: Code Intelligence / LLM Agent / Program Analysis  
-**Keywords**: Code Translation, Equivalence Validation, Multi-agent, Language-agnostic, Program Repair
+**Keywords**: Code Translation, Equivalence Validation, Multi-agent, Language-agnostic, Program Repair  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/](https://en.papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/)  
 
 ## TL;DR
 MatchFixAgent fully transforms "equivalence validation + repair" for repository-level code translation into an LLM-based task. By replacing expensive cross-language interoperability engineering with six parallel semantic sub-analyzers (Control Flow, Data Flow, IO, Library API, Exception, and Specification), and layering a Test & Repair Agent with an Arbiter Agent, it raises validation coverage from 71.6% to 99.2% and the repairable defect ratio from 18.5% to 50.6% with only 1650 lines of code.

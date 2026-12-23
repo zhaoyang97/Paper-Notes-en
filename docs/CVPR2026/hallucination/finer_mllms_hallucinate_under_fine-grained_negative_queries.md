@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c5028ac35582732
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/finer_mllms_hallucinate_under_fine-grained_negative_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/finer_mllms_hallucinate_under_fine-grained_negative_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # FINER: MLLMs Hallucinate under Fine-grained Negative Queries
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17662](https://arxiv.org/abs/2603.17662)  
 **Code**: [https://explainableml.github.io/finer-project/](https://explainableml.github.io/finer-project/)  
 **Area**: Hallucination Detection  
-**Keywords**: MLLM Hallucination, Fine-grained Negative Queries, DPO, Scene Graphs, Hallucination Benchmark
+**Keywords**: MLLM Hallucination, Fine-grained Negative Queries, DPO, Scene Graphs, Hallucination Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/finer_mllms_hallucinate_under_fine-grained_negative_queries/](https://en.papernotes.org/CVPR2026/hallucination/finer_mllms_hallucinate_under_fine-grained_negative_queries/)  
 
 ## TL;DR
 The study identifies a sharp increase in MLLM hallucination rates under fine-grained negative queries (queries with a single subtle error among multiple objects/attributes/relations). It proposes the FINER benchmark and the FINER-Tuning method (based on DPO), achieving a maximum improvement of 24.2% on InternVL3.5-14B.

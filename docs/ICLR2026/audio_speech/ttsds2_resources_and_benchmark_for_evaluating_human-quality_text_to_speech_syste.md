@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e7ce70eebcc2be9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTSDS2: Resources and Benchmark for Evaluating Human-Quality Text to Speech Systems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uGai5lYHlV](https://openreview.net/forum?id=uGai5lYHlV)  
 **Code**: https://github.com/ttsds/pipeline (Available)  
 **Area**: Speech Synthesis / TTS Evaluation  
-**Keywords**: TTS Evaluation, Distribution Similarity, Wasserstein Distance, Multilingual Benchmark, Subjective-Objective Correlation
+**Keywords**: TTS Evaluation, Distribution Similarity, Wasserstein Distance, Multilingual Benchmark, Subjective-Objective Correlation  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/](https://en.papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/)  
 
 ## TL;DR
 Addressing the issue where modern TTS systems approach human quality and traditional MOS/objective metrics fail, this paper proposes TTSDS2—an unsupervised objective metric that factorizes speech into four perceptual factors and uses 2-Wasserstein distance to measure "how close the synthetic distribution is to the real one and how far it is from noise." It is the only metric among 16 candidates to achieve a Spearman correlation >0.5 (average 0.67) across all domains and subjective scores. The authors also release 11,000 subjective ratings, a leakage-proof multilingual reconstruction pipeline, and a benchmark covering 14 languages.

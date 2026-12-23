@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b8c3cf095a4f4d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unmasking Backdoors: An Explainable Defense via Gradient-Attention Anomaly Scoring for Pre-trained Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04347](https://arxiv.org/abs/2510.04347)  
 **Code**: None (uses OpenBackdoor toolkit)  
 **Area**: AI Safety / Backdoor Defense  
-**Keywords**: Backdoor detection, Gradient-Attention Anomaly Scoring, Explainable defense, NLP safety, Inference-time defense
+**Keywords**: Backdoor detection, Gradient-Attention Anomaly Scoring, Explainable defense, NLP safety, Inference-time defense  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/](https://en.papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/)  
 
 ## TL;DR
 The authors propose X-GRAAD, an inference-time backdoor defense method that combines attention anomaly scores and gradient importance scores to locate trigger tokens, followed by character-level perturbations to neutralize them. Across 5 Transformer models and 3 attack types, the method reduces ASR to near 0% while maintaining 88-95%+ CACC, at a speed 30x faster than PURE.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83d00f616bd65f8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/citeguard_faithful_citation_attribution_for_llms_via_retrieval-augmented_validat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/citeguard_faithful_citation_attribution_for_llms_via_retrieval-augmented_validat/) for clean math rendering, diagrams, and cross-venue search.
+
 # CiteGuard: Faithful Citation Attribution for LLMs via Retrieval-Augmented Validation
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.17853](https://arxiv.org/abs/2510.17853)  
 **Code**: [https://github.com/KathCYM/CiteGuard](https://github.com/KathCYM/CiteGuard)  
 **Area**: Scientific Citation Validation  
-**Keywords**: Citation Attribution, Retrieval-Augmented Validation, Scientific Writing, Hallucination Mitigation, Agent
+**Keywords**: Citation Attribution, Retrieval-Augmented Validation, Scientific Writing, Hallucination Mitigation, Agent  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/citeguard_faithful_citation_attribution_for_llms_via_retrieval-augmented_validat/](https://en.papernotes.org/ACL2026/information_retrieval/citeguard_faithful_citation_attribution_for_llms_via_retrieval-augmented_validat/)  
 
 ## TL;DR
 

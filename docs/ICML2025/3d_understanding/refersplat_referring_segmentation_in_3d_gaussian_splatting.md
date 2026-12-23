@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44fdf35f4aaf5006
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReferSplat: Referring Segmentation in 3D Gaussian Splatting
 
 **Conference**: ICML 2025 Oral  
 **arXiv**: [2508.08252](https://arxiv.org/abs/2508.08252)  
 **Code**: [https://github.com/heshuting555/ReferSplat](https://github.com/heshuting555/ReferSplat)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Referring Segmentation, Natural Language, Spatial Reasoning, Contrastive Learning
+**Keywords**: 3D Gaussian Splatting, Referring Segmentation, Natural Language, Spatial Reasoning, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/](https://en.papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/)  
 
 ## TL;DR
 ReferSplat proposes the new task of Referring 3D Gaussian Splatting Segmentation (R3DGS). By constructing 3D Gaussian Referring Fields, a Position-Aware Cross-Modal Interaction (PCMI) module, and Gaussian-Text Contrastive Learning (GTCL), it enables target object segmentation (including occluded/invisible objects) in 3DGS scenes berdasarkan natural language descriptions. It achieves SOTA performance on the newly created Ref-LERF dataset and open-vocabulary segmentation benchmarks.

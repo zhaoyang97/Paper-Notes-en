@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71c736cd72bd21ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/) for clean math rendering, diagrams, and cross-venue search.
+
 # From 2D Alignment to 3D Plausibility: Unifying Heterogeneous 2D Priors and Penetration-Free Diffusion for Occlusion-Robust Two-Hand Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.17788](https://arxiv.org/abs/2503.17788)  
 **Code**: [Project Page](https://gaogehan.github.io/A2P/)  
 **Area**: Segmentation / 3D Hand Reconstruction  
-**Keywords**: Two-hand reconstruction, 2D prior fusion, diffusion models, penetration removal, occlusion robustness
+**Keywords**: Two-hand reconstruction, 2D prior fusion, diffusion models, penetration removal, occlusion robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/](https://en.papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1443c32a8d8534a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Operationalising the Superficial Alignment Hypothesis via Task Complexity
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.15829](https://arxiv.org/abs/2602.15829)  
 **Code**: TBD  
 **Area**: Alignment RLHF / LLM Adaptation / Algorithmic Information Theory  
-**Keywords**: Superficial Alignment Hypothesis, Task Complexity, Algorithmic Information Theory, Post-training, Data/Parameter/Inference Efficient Adaptation
+**Keywords**: Superficial Alignment Hypothesis, Task Complexity, Algorithmic Information Theory, Post-training, Data/Parameter/Inference Efficient Adaptation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/](https://en.papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/)  
 
 ## TL;DR
 The authors redefine the Superficial Alignment Hypothesis (SAH) using "task complexity"—an algorithmic information-theoretic metric representing the shortest program length required to solve a task at target performance. They unify three disparate lines of evidence (data-efficient, parameter-efficient, and inference-controlled) into a single strategy of finding short programs on the same length–performance Pareto curve. Experimental results indicate that adapting pre-trained models to tasks like mathematical reasoning, machine translation, and instruction following often requires only several kilobytes to megabytes of information, and the role of post-training is to compress the "program length required for high performance" by several orders of magnitude.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 165c515d0a56468c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/l4q_parameter_efficient_quantization_aware_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/l4q_parameter_efficient_quantization_aware_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # L4Q: Parameter Efficient Quantization-Aware Fine-Tuning on Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.04902](https://arxiv.org/abs/2402.04902)  
 **Area**: Model Compression / Large Language Model Quantization / Parameter-Efficient Fine-Tuning  
-**Keywords**: Quantization-Aware Training, LoRA, Low-Precision Inference, Memory Optimization, LLM Compression
+**Keywords**: Quantization-Aware Training, LoRA, Low-Precision Inference, Memory Optimization, LLM Compression  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/l4q_parameter_efficient_quantization_aware_finetuning/](https://en.papernotes.org/ACL2025/model_compression/l4q_parameter_efficient_quantization_aware_finetuning/)  
 
 ## TL;DR
 

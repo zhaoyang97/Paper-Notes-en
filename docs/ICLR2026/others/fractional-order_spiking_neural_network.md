@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: ed1b1dfb128ffba7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/fractional-order_spiking_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/fractional-order_spiking_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fractional-Order Spiking Neural Network
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: ed1b1dfb128ffba7
 **Code**: [https://github.com/PhysAGI/spikeDE](https://github.com/PhysAGI/spikeDE)  
 **Area**: Spiking Neural Networks / Neuromorphic Computing  
 **Keywords**: Spiking Neural Networks, Fractional Calculus, Non-Markovian Dynamics, Long-range Dependence, Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/others/fractional-order_spiking_neural_network/](https://en.papernotes.org/ICLR2026/others/fractional-order_spiking_neural_network/)  
 
 ## TL;DR
 This work replaces the first-order ODEs underlying the membrane potential evolution of spiking neurons with Caputo fractional-order ODEs. This endows neurons with an inherent "long memory" characterized by power-law decay, strictly generalizing the classical IF/LIF models (which recover the original models at $\alpha=1$). The approach achieves higher accuracy and stronger noise robustness in both neuromorphic vision and graph learning tasks.

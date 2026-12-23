@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c38ae03665957ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hidden Dangers of Compositional Generation: Diagnosing Semantic Safety Failures in Text-to-Image Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Hidden_Dangers_of_Compositional_Generation_Diagnosing_Semantic_Safety_Failures_in_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Text-to-image safety, compositional generation, black-box attack, semantic deconstruction and reassembly, safety filter bypass
+**Keywords**: Text-to-image safety, compositional generation, black-box attack, semantic deconstruction and reassembly, safety filter bypass  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/](https://en.papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/)  
 
 > ⚠️ This paper investigates the safety attack surface of text-to-image models, including an analysis of generation paths for harmful content. Mechanisms and defensive insights are recorded here from an academic perspective; no actionable harmful content is involved.
 

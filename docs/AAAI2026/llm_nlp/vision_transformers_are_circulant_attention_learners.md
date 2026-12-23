@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8402dfa9eab0a57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/vision_transformers_are_circulant_attention_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/vision_transformers_are_circulant_attention_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision Transformers are Circulant Attention Learners
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.21542](https://arxiv.org/abs/2512.21542)  
 **Code**: N/A  
 **Area**: LLM NLP
-**Keywords**: Vision Transformer, Circulant Attention, BCCB, FFT, Efficient Attention
+**Keywords**: Vision Transformer, Circulant Attention, BCCB, FFT, Efficient Attention  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/vision_transformers_are_circulant_attention_learners/](https://en.papernotes.org/AAAI2026/llm_nlp/vision_transformers_are_circulant_attention_learners/)  
 
 ## TL;DR
 This paper discovers that self-attention matrices in ViTs inherently learn Block Circulant with Circulant Blocks (BCCB) patterns, and proposes Circulant Attention, which achieves $O(N\log N)$ complexity via 2D FFT, yielding consistent improvements on ImageNet classification, COCO detection, and ADE20K segmentation.

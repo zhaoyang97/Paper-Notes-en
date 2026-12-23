@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 816b29955256b420
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/hallucination/only_onelayer_intervention_sufficiently_mitigates_hallucinat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/hallucination/only_onelayer_intervention_sufficiently_mitigates_hallucinat/) for clean math rendering, diagrams, and cross-venue search.
+
 # ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations in Large Vision-Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.00898](https://arxiv.org/abs/2507.00898)  
 **Code**: [https://github.com/zifuwan/ONLY](https://github.com/zifuwan/ONLY)  
 **Area**: Hallucination Detection
-**Keywords**: hallucination mitigation, contrastive decoding, text-to-visual entropy ratio, training-free, single-layer intervention
+**Keywords**: hallucination mitigation, contrastive decoding, text-to-visual entropy ratio, training-free, single-layer intervention  
+**Web**: [https://en.papernotes.org/ICCV2025/hallucination/only_onelayer_intervention_sufficiently_mitigates_hallucinat/](https://en.papernotes.org/ICCV2025/hallucination/only_onelayer_intervention_sufficiently_mitigates_hallucinat/)  
 
 ## TL;DR
 This paper proposes ONLY, a training-free single-layer intervention decoding method. It selects text-biased attention heads via the Text-to-Visual Entropy Ratio (TVER) to generate textually-enhanced logits, which are then used in adaptive contrastive or collaborative decoding against the original logits. With only 1.07× inference overhead, ONLY outperforms VCD/M3ID by 3.14% on POPE and reduces CHAIR_S by 6.2 points on CHAIR.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4f8175a67c15bea3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Benchmark Generation from Scientific Papers via Retrieval-Augmented LLMs
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Automated Benchmark Generation, Scientific Papers, Retrieval-Augmentation, LLMs, Evaluation Datasets
+**Keywords**: Automated Benchmark Generation, Scientific Papers, Retrieval-Augmentation, LLMs, Evaluation Datasets  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/](https://en.papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/)  
 
 ## TL;DR
 This paper proposes an automated benchmark generation method based on retrieval-augmented LLMs. It automatically extracts testable knowledge points from scientific papers and generates high-quality evaluation questions. Its effectiveness has been validated across domains such as NLP, machine learning, and bioinformatics, providing a new paradigm for the rapid construction of domain-specific LLM evaluation benchmarks.

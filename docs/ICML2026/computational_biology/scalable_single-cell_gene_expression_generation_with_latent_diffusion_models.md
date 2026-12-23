@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bcb264498f567570
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Single-Cell Gene Expression Generation with Latent Diffusion Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.02986](https://arxiv.org/abs/2511.02986)  
 **Code**: https://github.com/czi-ai/scldm (Available)  
 **Area**: Computational Biology / Single-cell Transcriptomics / Latent Diffusion Models / Transformer VAE  
-**Keywords**: Single-cell RNA-seq, exchangeability, multi-head cross-attention, latent diffusion, flow matching, multi-conditional CFG
+**Keywords**: Single-cell RNA-seq, exchangeability, multi-head cross-attention, latent diffusion, flow matching, multi-conditional CFG  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/](https://en.papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/)  
 
 ## TL;DR
 scLDM utilizes a unified Multi-head Cross-Attention Block (MCAB) to encode exchangeable gene expression data into sets of fixed-length, permutation-invariant latent variables. By replacing Gaussian priors with DiT + Flow Matching + joint multi-attribute classifier-free guidance, it significantly outperforms scVI, scDiffusion, and CFGen in reconstruction, (un/conditional) generation, and perturbation response prediction tasks across multiple scRNA-seq datasets.

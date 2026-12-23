@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60a610801ff5ea9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/imagine_and_seek_improving_composed_image_retrieval_with_an_imagined_proxy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/imagine_and_seek_improving_composed_image_retrieval_with_an_imagined_proxy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Imagine and Seek: Improving Composed Image Retrieval with an Imagined Proxy
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16752](https://arxiv.org/abs/2411.16752)  
 **Code**: TBD  
 **Area**: Image Retrieval / Multimodal Learning  
-**Keywords**: Composed Image Retrieval, Virtual Proxy Image, CLIP, Zero-Shot Generalization, Text-Image Alignment
+**Keywords**: Composed Image Retrieval, Virtual Proxy Image, CLIP, Zero-Shot Generalization, Text-Image Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/imagine_and_seek_improving_composed_image_retrieval_with_an_imagined_proxy/](https://en.papernotes.org/CVPR2025/llm_nlp/imagine_and_seek_improving_composed_image_retrieval_with_an_imagined_proxy/)  
 
 ## TL;DR
 Proposed the IP-CIR method, which translates Composed Image Retrieval (CIR) into a standard image retrieval problem by using large language models to generate an "imagined target text description" as a proxy, achieving zero-shot SOTA on benchmarks such as CIRR and FashionIQ.

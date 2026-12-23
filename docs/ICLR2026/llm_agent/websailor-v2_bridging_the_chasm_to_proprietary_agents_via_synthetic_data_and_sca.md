@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f13912cbe9cd922b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebSailor-V2: Bridging the Chasm to Proprietary Agents via Synthetic Data and Scalable Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **Paper**: Published as a conference paper at ICLR 2026  
 **Code**: None (No explicit link provided in the paper, ⚠️ subject to the original text)  
 **Area**: Agent / LLM Reasoning / Synthetic Data / Reinforcement Learning  
-**Keywords**: Web Agent, Deep Research, Knowledge Graph Synthetic Data, Dual-environment RL, GRPO
+**Keywords**: Web Agent, Deep Research, Knowledge Graph Synthetic Data, Dual-environment RL, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/](https://en.papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/)  
 
 ## TL;DR
 WebSailor-V2 utilizes a complete post-training pipeline consisting of "dense cyclic knowledge graph data synthesis + sim/real dual-environment RL." This pipeline trains a 30B (3B active) MoE web agent to achieve 35.3 on BrowseComp-EN and 30.6 on HLE, surpassing the 671B DeepSeek-V3.1 and bringing open-source deep research agents close to the level of closed-source systems.

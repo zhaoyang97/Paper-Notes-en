@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee39eaf3ea51c3e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/causaldynamics_a_large-scale_benchmark_for_structural_discovery_of_dynamical_cau/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/causaldynamics_a_large-scale_benchmark_for_structural_discovery_of_dynamical_cau/) for clean math rendering, diagrams, and cross-venue search.
+
 # CausalDynamics: A Large-Scale Benchmark for Structural Discovery of Dynamical Causal Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16620](https://arxiv.org/abs/2505.16620)  
 **Code**: [kausable/CausalDynamics](https://github.com/kausable/CausalDynamics)  
 **Area**: Time Series
-**Keywords**: causal discovery, dynamical systems, benchmark, time series, ODE/SDE, causal graph
+**Keywords**: causal discovery, dynamical systems, benchmark, time series, ODE/SDE, causal graph  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/causaldynamics_a_large-scale_benchmark_for_structural_discovery_of_dynamical_cau/](https://en.papernotes.org/NeurIPS2025/time_series/causaldynamics_a_large-scale_benchmark_for_structural_discovery_of_dynamical_cau/)  
 
 ## TL;DR
 

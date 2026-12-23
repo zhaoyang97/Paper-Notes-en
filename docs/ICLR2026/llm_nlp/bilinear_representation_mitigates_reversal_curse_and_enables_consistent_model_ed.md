@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a48b0d86f01fbd5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bilinear Representation Mitigates Reversal Curse and Enables Consistent Model Editing
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21993](https://arxiv.org/abs/2509.21993)  
 **Code**: Available (GPT-NeoX framework)  
 **Area**: LLM (Other)  
-**Keywords**: reversal curse, bilinear representation, model editing, relational structure, knowledge graph
+**Keywords**: reversal curse, bilinear representation, model editing, relational structure, knowledge graph  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/](https://en.papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/)  
 
 ## TL;DR
 By training Transformers from scratch on synthetic relational knowledge graphs, it is discovered that appropriate regularization leads to the emergence of a bilinear relational structure in hidden layers. This structure not only overcomes the reversal curse but also enables logically consistent propagation of updates to related facts after editing a single fact.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68a412eb8b850b21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_SPARK_Sim-ready_Part-level_Articulated_Reconstruction_with_VLM_Knowledge_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://heyumeng.com/SPARK-web/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Articulated Object Reconstruction, URDF Estimation, Diffusion Transformer, VLM Prior, Differentiable Forward Kinematics
+**Keywords**: Articulated Object Reconstruction, URDF Estimation, Diffusion Transformer, VLM Prior, Differentiable Forward Kinematics  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/](https://en.papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/)  
 
 ## TL;DR
 SPARK starts from a single RGB image, using a VLM to parse coarse URDF parameters, part-level reference images, and an open-state image. A Diffusion Transformer with multi-layer attention then simultaneously generates part-level and global meshes. Finally, differentiable forward kinematics optimize joint parameters, creating end-to-end "sim-ready" articulated objects compatible with physics engines, reducing various URDF errors by over 60% compared to previous methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4137bb0b726e6bc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/e2egs_event-to-edge_gaussian_splatting_for_pose-free_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/e2egs_event-to-edge_gaussian_splatting_for_pose-free_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # E2EGS: Event-to-Edge Gaussian Splatting for Pose-Free 3D Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14684](https://arxiv.org/abs/2603.14684)  
 **Code**: TBD  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Event Camera, 3D Gaussian Splatting, Edge Detection, Pose-Free Reconstruction, Visual Odometry
+**Keywords**: Event Camera, 3D Gaussian Splatting, Edge Detection, Pose-Free Reconstruction, Visual Odometry  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/e2egs_event-to-edge_gaussian_splatting_for_pose-free_3d_reconstruction/](https://en.papernotes.org/CVPR2026/localization_slam/e2egs_event-to-edge_gaussian_splatting_for_pose-free_3d_reconstruction/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7174305f8ddb915
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag/) for clean math rendering, diagrams, and cross-venue search.
+
 # ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2410.06703](https://arxiv.org/abs/2410.06703)  
 **Code**: [https://sites.google.com/view/st-webagentbench/home](https://sites.google.com/view/st-webagentbench/home)  
 **Area**: LLM Agent  
-**Keywords**: Web Agent, Safety, Trustworthiness, benchmark, Policy Compliance
+**Keywords**: Web Agent, Safety, Trustworthiness, benchmark, Policy Compliance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag/](https://en.papernotes.org/ICLR2026/llm_agent/st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a90e4b69880b5799
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/bootstrap_off-policy_with_world_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/bootstrap_off-policy_with_world_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bootstrap Off-policy with World Model (BOOM)
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00423](https://arxiv.org/abs/2511.00423)  
 **Code**: [molumitu/BOOM_MBRL](https://github.com/molumitu/BOOM_MBRL)  
 **Area**: Reinforcement Learning
-**Keywords**: Model-based reinforcement learning, online planning, off-policy learning, world model, actor divergence, behavior alignment
+**Keywords**: Model-based reinforcement learning, online planning, off-policy learning, world model, actor divergence, behavior alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/bootstrap_off-policy_with_world_model/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/bootstrap_off-policy_with_world_model/)  
 
 ## TL;DR
 

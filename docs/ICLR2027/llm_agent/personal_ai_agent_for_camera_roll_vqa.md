@@ -14,13 +14,17 @@ content_hash: 00eb25cc9cdbe437
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personal AI Agent for Camera Roll VQA
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.05275](https://arxiv.org/abs/2606.05275)  
 **Paper**: [Project Page](https://thaoshibe.github.io/camroll) | [OpenReview](https://openreview.net/forum?id=m3PkAq9eWP)  
 **Area**: LLM Agent  
-**Keywords**: personal camera roll VQA, hierarchical visual memory, tool-use agent, long-horizon multimodal reasoning, personalized benchmark
+**Keywords**: personal camera roll VQA, hierarchical visual memory, tool-use agent, long-horizon multimodal reasoning, personalized benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/](https://en.papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/)  
 
 ## TL;DR
 This paper introduces `camroll`, a long-horizon personal camera roll VQA benchmark (50 users, 31,476 photos, 2,500 QA pairs), alongside `camroll-agent`, a conversational agent combining a three-level cross-linked visual memory pyramid with five tools factorized by retrieval paradigm and access depth, achieving 70.5% multiple-choice accuracy and 4.11 free-form judge score with ~3.2k input tokens to outperform all RAG, memory-layer, and generalist coding-agent baselines.

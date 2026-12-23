@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2db1fcc5c8dda7e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/label-free_cross-task_lora_merging_with_null-space_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/label-free_cross-task_lora_merging_with_null-space_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Label-Free Cross-Task LoRA Merging with Null-Space Compression
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26317](https://arxiv.org/abs/2603.26317)  
 **Code**: [GitHub](https://github.com/wonyoung01/nsc_merging)  
 **Area**: Optimization
-**Keywords**: Model Merging, LoRA, Null-Space Compression, Label-Free, Cross-Task
+**Keywords**: Model Merging, LoRA, Null-Space Compression, Label-Free, Cross-Task  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/label-free_cross-task_lora_merging_with_null-space_compression/](https://en.papernotes.org/CVPR2026/optimization/label-free_cross-task_lora_merging_with_null-space_compression/)  
 
 ## TL;DR
 

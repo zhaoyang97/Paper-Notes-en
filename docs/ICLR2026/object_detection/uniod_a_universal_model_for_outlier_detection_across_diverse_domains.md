@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d16d5530e18e6d42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniOD: A Universal Model for Outlier Detection across Diverse Domains
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d16d5530e18e6d42
 **Code**: https://github.com/fudazhiaka/UniOD  
 **Area**: Object Detection  
 **Keywords**: Universal Outlier Detection, Similarity Graph, SVD Feature Unification, Node Classification, Generalization Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/](https://en.papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/)  
 
 ## TL;DR
 UniOD trains **one** universal outlier detection model using a batch of historical labeled datasets. It first unifies tabular datasets of any dimension or semantics into "multi-scale similarity graphs + SVD features," then transforms outlier detection into node binary classification using a GIN+GT dual-path graph network. Once trained, the model performs **training-free and parameter-tuning-free** inference for any unseen new dataset, achieving average AUROC/AUPRC scores that outperform 17 baselines across 30 benchmarks with lower latency.

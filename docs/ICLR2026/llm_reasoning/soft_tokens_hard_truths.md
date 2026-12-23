@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8f8f517ed74238e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Tokens, Hard Truths
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9JjKTp8Jmy](https://openreview.net/forum?id=9JjKTp8Jmy)  
 **Code**: TBD  
 **Area**: LLM Reasoning  
-**Keywords**: Continuous Chain-of-Thought, soft tokens, fuzzy tokens, RL fine-tuning, reasoning diversity
+**Keywords**: Continuous Chain-of-Thought, soft tokens, fuzzy tokens, RL fine-tuning, reasoning diversity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/](https://en.papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/)  
 
 ## TL;DR
 This paper proposes a soft/fuzzy token method that uses Reinforcement Learning (RL) training on continuous CoT embeddings with added noise, without requiring discrete CoT annotations. It maintains nearly identical pass@1 performance to discrete CoT in mathematical reasoning while significantly improving pass@32 diversity and out-of-distribution (OOD) capability preservation.

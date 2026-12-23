@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc1bc97cdbb6335e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/perturbation-induced_linearization_constructing_unlearnable_data_with_solely_lin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/perturbation-induced_linearization_constructing_unlearnable_data_with_solely_lin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perturbation-Induced Linearization: Constructing Unlearnable Data with Solely Linear Classifiers
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19967](https://arxiv.org/abs/2601.19967)  
 **Code**: [GitHub](https://github.com/jinlinll/pil)  
 **Area**: LLM Security  
-**Keywords**: Unlearnable Examples, Data Protection, Linearization, Shortcut Learning, Adversarial Perturbations
+**Keywords**: Unlearnable Examples, Data Protection, Linearization, Shortcut Learning, Adversarial Perturbations  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/perturbation-induced_linearization_constructing_unlearnable_data_with_solely_lin/](https://en.papernotes.org/ICLR2026/llm_safety/perturbation-induced_linearization_constructing_unlearnable_data_with_solely_lin/)  
 
 ## TL;DR
 

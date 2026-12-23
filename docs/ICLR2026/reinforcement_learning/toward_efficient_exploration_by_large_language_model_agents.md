@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6e9f216d3f9ca466
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/toward_efficient_exploration_by_large_language_model_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/toward_efficient_exploration_by_large_language_model_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Efficient Exploration by Large Language Model Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M3vwnscpL2](https://openreview.net/forum?id=M3vwnscpL2)  
 **Area**: Reinforcement Learning / LLM Agent  
-**Keywords**: Efficient Exploration, Posterior Sampling, Thompson Sampling, PSRL, LLM Agent
+**Keywords**: Efficient Exploration, Posterior Sampling, Thompson Sampling, PSRL, LLM Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/toward_efficient_exploration_by_large_language_model_agents/](https://en.papernotes.org/ICLR2026/reinforcement_learning/toward_efficient_exploration_by_large_language_model_agents/)  
 
 ## TL;DR
 Instead of designing new LLM agent architectures to hope for "emergent" exploration capabilities, this paper advocates for the explicit implementation of Posterior Sampling Reinforcement Learning (PSRL)—a classical RL algorithm with proven exploration efficiency—using LLMs. By outsourcing the three core steps of PSRL to three distinct LLMs, the authors achieve cumulative regret curves that significantly outperform mainstream LLM agent baselines on bandits, tabular MDPs, and pure natural language tasks like Wordle and Combination Locks.

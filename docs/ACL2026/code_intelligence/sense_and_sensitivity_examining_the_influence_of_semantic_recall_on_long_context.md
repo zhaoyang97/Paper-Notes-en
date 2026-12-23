@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c9b9bacbe367da5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/sense_and_sensitivity_examining_the_influence_of_semantic_recall_on_long_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/sense_and_sensitivity_examining_the_influence_of_semantic_recall_on_long_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sense and Sensitivity: Examining the Influence of Semantic Recall on Long Context Code Understanding
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.13353](https://arxiv.org/abs/2505.13353)  
 **Code**: [GitHub](https://github.com/adamstorek/long-context-code-understanding)  
 **Area**: Long Context Understanding / Code Understanding  
-**Keywords**: Semantic Recall, Lexical Recall, Long Context, Code Understanding, Lost-in-the-Middle
+**Keywords**: Semantic Recall, Lexical Recall, Long Context, Code Understanding, Lost-in-the-Middle  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/sense_and_sensitivity_examining_the_influence_of_semantic_recall_on_long_context/](https://en.papernotes.org/ACL2026/code_intelligence/sense_and_sensitivity_examining_the_influence_of_semantic_recall_on_long_context/)  
 
 ## TL;DR
 

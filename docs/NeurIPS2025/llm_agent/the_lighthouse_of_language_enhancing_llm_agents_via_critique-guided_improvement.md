@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4570682a24eb8395
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Lighthouse of Language: Enhancing LLM Agents via Critique-Guided Improvement
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2503.16024](https://arxiv.org/abs/2503.16024)  
 **Code**: [https://github.com/rhyang2021/CGI](https://github.com/rhyang2021/CGI)  
 **Area**: Agent  
-**Keywords**: Natural language feedback, Actor-Critic, Iterative refinement, Interactive environments, Agent training
+**Keywords**: Natural language feedback, Actor-Critic, Iterative refinement, Interactive environments, Agent training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/](https://en.papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/)  
 
 ## TL;DR
 This paper proposes CGI (Critique-Guided Improvement), a dual-role framework that trains a dedicated Critic model to provide structured natural language feedback (discrimination + correction suggestions) to an Actor Agent, and enables the Actor to learn to leverage such feedback through iterative action refinement. CGI achieves an average score of 74.20% across WebShop, ScienceWorld, and TextCraft, surpassing GPT-4o (45.46%) and Iterative SFT (58.21%).

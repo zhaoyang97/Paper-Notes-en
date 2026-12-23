@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f4f1a42f0cd4adc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/med-cmr_a_fine-grained_benchmark_integrating_visual_evidence_and_clinical_logic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/med-cmr_a_fine-grained_benchmark_integrating_visual_evidence_and_clinical_logic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Med-CMR: A Fine-Grained Benchmark Integrating Visual Evidence and Clinical Logic for Medical Complex Multimodal Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Med-CMR_A_Fine-Grained_Benchmark_Integrating_Visual_Evidence_and_Clinical_Logic_CVPR_2026_paper.html)  
 **Code**: https://github.com/LsmnBmnc/Med-CMR  
 **Area**: Medical Images / Multimodal VLM / Evaluation Benchmark  
-**Keywords**: Medical Multimodal Reasoning, VQA Benchmark, Capability Decoupling, LLM-as-Judge, Long-Tail Generalization
+**Keywords**: Medical Multimodal Reasoning, VQA Benchmark, Capability Decoupling, LLM-as-Judge, Long-Tail Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/med-cmr_a_fine-grained_benchmark_integrating_visual_evidence_and_clinical_logic_/](https://en.papernotes.org/CVPR2026/medical_imaging/med-cmr_a_fine-grained_benchmark_integrating_visual_evidence_and_clinical_logic_/)  
 
 ## TL;DR
 Med-CMR decomposes "medical multimodal complex reasoning" into 7 categories of tasks across 3 visual dimensions and 4 reasoning dimensions. Using 20,653 VQA items (covering 11 body systems and 12 imaging modalities) doubly audited by human experts and models, it evaluates 18 mainstream MLLMs. The findings show that GPT-5 leads with a 57.81% MCQ accuracy, long-tail generalization is universally recognized as the hardest task, and medically fine-tuned models do not consistently outperform general large models.

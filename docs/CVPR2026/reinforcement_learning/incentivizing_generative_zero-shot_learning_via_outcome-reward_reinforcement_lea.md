@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 78a46cad100d6af6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/incentivizing_generative_zero-shot_learning_via_outcome-reward_reinforcement_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/incentivizing_generative_zero-shot_learning_via_outcome-reward_reinforcement_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentivizing Generative Zero-Shot Learning via Outcome-Reward Reinforcement Learning with Visual Cues
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_Incentivizing_Generative_Zero-Shot_Learning_via_Outcome_Reward_Reinforcement_Learning_with_Visual_CVPR_2026_paper.html)  
 **Area**: Reinforcement Learning / Generative Zero-Shot Learning  
-**Keywords**: Zero-Shot Learning, Outcome-Reward RL, Feature Generation, Visual Prototype Distillation, Cold Start
+**Keywords**: Zero-Shot Learning, Outcome-Reward RL, Feature Generation, Visual Prototype Distillation, Cold Start  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/incentivizing_generative_zero-shot_learning_via_outcome-reward_reinforcement_lea/](https://en.papernotes.org/CVPR2026/reinforcement_learning/incentivizing_generative_zero-shot_learning_via_outcome-reward_reinforcement_lea/)  
 
 ## TL;DR
 RLVC treats the feature generator in generative zero-shot learning as an RL policy. It utilizes outcome rewards based on "correct classification" from a frozen classifier to drive generator self-evolution, combined with class-level visual cues for prototype distillation to stabilize training. It achieves new SOTA on CUB, SUN, and AWA2 benchmarks (e.g., 90.1% CZSL accuracy and 81.2% GZSL harmonic mean on CUB).

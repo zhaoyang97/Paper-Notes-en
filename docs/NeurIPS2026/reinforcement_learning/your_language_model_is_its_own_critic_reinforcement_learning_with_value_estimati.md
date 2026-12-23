@@ -9,6 +9,9 @@ tags:
   - "Reinforcement Learning / RLVR / Baseline Estimation / Internal State Probing / Policy Optimization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Language Model is Its Own Critic: Reinforcement Learning with Value Estimation from Actor’s Internal States
 
 **Conference**: NeurIPS 2026  
@@ -16,7 +19,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.07579](https://arxiv.org/abs/2605.07579)  
 **Code**: [https://github.com/holi-lab/poise](https://github.com/holi-lab/poise)  
 **Area**: Reinforcement Learning  
-**Keywords**: Reinforcement Learning / RLVR / Baseline Estimation / Internal State Probing / Policy Optimization
+**Keywords**: Reinforcement Learning / RLVR / Baseline Estimation / Internal State Probing / Policy Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/)  
 
 ## TL;DR
 Addressing the dilemma where GRPO relies on group sampling that sacrifices prompt diversity and PPO doubles training overhead via a separate critic, POISE trains a lightweight linear probe on the actor's forward-pass internal hidden states and token entropy to predict baseline values, while eliminating policy gradient bias via an independent cross-rollout construction, achieving lower gradient variance and superior multi-domain reasoning under a minimal budget of two rollouts per prompt.

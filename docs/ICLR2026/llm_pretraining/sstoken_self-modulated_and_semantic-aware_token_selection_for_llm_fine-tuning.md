@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c6d2fc55eceb91ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ssToken: Self-modulated and Semantic-aware Token Selection for LLM Fine-tuning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c6d2fc55eceb91ea
 **Code**: https://github.com/jianke0604/ssToken  
 **Area**: LLM Data Selection / Supervised Fine-Tuning / Token-level Filtering  
 **Keywords**: token-level data selection, SFT, self-modulation, attention semantics, reference model  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/](https://en.papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/)  
 
 ## TL;DR
 ssToken performs token-level data filtering during LLM supervised fine-tuning (SFT). It utilizes the model's own historical checkpoints instead of external reference models to calculate "Retrospective Excess Loss" (a self-modulated signal), combined with an attention-based semantic importance metric. By weighting these two orthogonal signals, the method computes loss only on the top-$\rho$ tokens. Experiments on 3B–14B models demonstrate a performance gain of up to 4.3% over full fine-tuning and 2.8% over existing token selection methods, with negligible training overhead.

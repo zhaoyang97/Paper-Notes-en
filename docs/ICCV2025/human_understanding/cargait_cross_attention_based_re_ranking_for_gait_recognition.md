@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dd133a7e7849d2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/cargait_cross_attention_based_re_ranking_for_gait_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/cargait_cross_attention_based_re_ranking_for_gait_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # CarGait: Cross-Attention based Re-ranking for Gait Recognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.03501](https://arxiv.org/abs/2503.03501)  
 **Code**: N/A  
 **Area**: Human Understanding / Gait Recognition
-**Keywords**: Gait Recognition, Re-ranking, Cross-Attention, Metric Learning, Fine-grained Matching
+**Keywords**: Gait Recognition, Re-ranking, Cross-Attention, Metric Learning, Fine-grained Matching  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/cargait_cross_attention_based_re_ranking_for_gait_recognition/](https://en.papernotes.org/ICCV2025/human_understanding/cargait_cross_attention_based_re_ranking_for_gait_recognition/)  
 
 ## TL;DR
 

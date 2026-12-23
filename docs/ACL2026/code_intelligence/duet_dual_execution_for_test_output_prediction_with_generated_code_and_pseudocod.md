@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 506e1acbd4e3fa57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/duet_dual_execution_for_test_output_prediction_with_generated_code_and_pseudocod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/duet_dual_execution_for_test_output_prediction_with_generated_code_and_pseudocod/) for clean math rendering, diagrams, and cross-venue search.
+
 # DUET: Dual Execution for Test Output Prediction with Generated Code and Pseudocode
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11514](https://arxiv.org/abs/2604.11514)  
 **Code**: [GitHub](https://github.com/ldilab/DuET)  
 **Area**: LLM Safety  
-**Keywords**: Test Output Prediction, Pseudocode Execution, Dual Execution, Code Generation, Functional Majority Voting
+**Keywords**: Test Output Prediction, Pseudocode Execution, Dual Execution, Code Generation, Functional Majority Voting  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/duet_dual_execution_for_test_output_prediction_with_generated_code_and_pseudocod/](https://en.papernotes.org/ACL2026/code_intelligence/duet_dual_execution_for_test_output_prediction_with_generated_code_and_pseudocod/)  
 
 ## TL;DR
 

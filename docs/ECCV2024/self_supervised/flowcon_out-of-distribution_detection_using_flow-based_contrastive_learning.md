@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3e705e7e61b9b78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/flowcon_out-of-distribution_detection_using_flow-based_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/flowcon_out-of-distribution_detection_using_flow-based_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowCon: Out-of-Distribution Detection using Flow-Based Contrastive Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.03489](https://arxiv.org/abs/2407.03489)  
 **Code**: [https://github.com/saandeepa93/FlowCon_OOD](https://github.com/saandeepa93/FlowCon_OOD)  
 **Area**: Self-Supervised Learning  
-**Keywords**: OOD detection, Normalizing Flows, Contrastive Learning, Density Estimation, Bhattacharyya Coefficient
+**Keywords**: OOD detection, Normalizing Flows, Contrastive Learning, Density Estimation, Bhattacharyya Coefficient  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/flowcon_out-of-distribution_detection_using_flow-based_contrastive_learning/](https://en.papernotes.org/ECCV2024/self_supervised/flowcon_out-of-distribution_detection_using_flow-based_contrastive_learning/)  
 
 ## TL;DR
 

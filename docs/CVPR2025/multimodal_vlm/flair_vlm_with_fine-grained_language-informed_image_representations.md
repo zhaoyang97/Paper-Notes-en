@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5e7e0a23d6f65c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLAIR: VLM with Fine-grained Language-informed Image Representations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03561](https://arxiv.org/abs/2412.03561)  
 **Code**: [https://github.com/ExplainableML/flair](https://github.com/ExplainableML/flair)  
 **Area**: Multimodal VLM  
-**Keywords**: Fine-grained alignment, text-conditioned attention pooling, CLIP improvement, semantic segmentation, image-text retrieval
+**Keywords**: Fine-grained alignment, text-conditioned attention pooling, CLIP improvement, semantic segmentation, image-text retrieval  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/](https://en.papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/)  
 
 ## TL;DR
 This work proposes text-conditioned attention pooling, which uses text embeddings as queries to adaptively aggregate relevant visual information from local image tokens. Trained on only 30M synthetic caption data, it significantly outperforms SigLIP/OpenCLIP trained on billions of data in fine-grained retrieval and zero-shot segmentation.

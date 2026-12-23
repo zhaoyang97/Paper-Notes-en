@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27be0823d1817e2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trajectory Bellman Residual Minimization: A Simple Value-Based Method for LLM Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15311](https://arxiv.org/abs/2505.15311)  
 **Code**: To be released  
 **Area**: LLM Alignment
-**Keywords**: Bellman residual, value learning, single-sample, critic-free, mathematical reasoning
+**Keywords**: Bellman residual, value learning, single-sample, critic-free, mathematical reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/)  
 
 ## TL;DR
 TBRM minimizes trajectory-level Bellman residuals by treating LLM output logits as implicit Q-values, requiring only a single forward rollout per prompt during training. This yields substantially lower complexity than PPO/GRPO while achieving comparable or superior performance on mathematical reasoning benchmarks.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 947832aa584c82d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizing Multi-scale Time-Series Modeling with a Single Operator
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31129](https://arxiv.org/abs/2605.31129)  
 **Code**: To be confirmed  
 **Area**: Time Series Forecasting / Multi-scale Modeling  
-**Keywords**: Time Series Forecasting, Multi-scale Modeling, Gaussian Kernel, Scale-space Theory
+**Keywords**: Time Series Forecasting, Multi-scale Modeling, Gaussian Kernel, Scale-space Theory  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/](https://en.papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/)  
 
 ## TL;DR
 The Sigma framework unifies existing discrete multi-scale operators by learning **Learnable Discrete Gaussian (LDG) kernels** with **continuous, distance-aware scale parameters**. It achieves SOTA performance on both long-term and short-term forecasting tasks while significantly reducing computational costs (5.3× faster training, 3.8× less VRAM).

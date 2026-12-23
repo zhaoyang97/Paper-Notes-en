@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 550c456a07dbfe70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # PURGE: Reinforcement Unlearning via Group Relative Policy Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20568](https://arxiv.org/abs/2601.20568)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: Machine Unlearning, GRPO, Verifiable Rewards, LLM Compliance, Privacy Protection
+**Keywords**: Machine Unlearning, GRPO, Verifiable Rewards, LLM Compliance, Privacy Protection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/](https://en.papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/)  
 
 ## TL;DR
 PURGE redefines LLM unlearning as a verifiable RL task, using the GRPO framework with intrinsic reward signals (penalizing the mention of forbidden concepts) to achieve safe and consistent knowledge deletion. It consumes 46x fewer tokens than SOTA while improving fluency by +5.48% and adversarial robustness by +12.02%.

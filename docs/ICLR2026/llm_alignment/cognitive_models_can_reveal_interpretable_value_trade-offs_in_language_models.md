@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 461ce9ab437a6a65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cognitive models can reveal interpretable value trade-offs in language models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nM2QhvybwI](https://openreview.net/forum?id=nM2QhvybwI)  
 **Code**: https://github.com/skmur/many-wolves  
 **Area**: Alignment RLHF / Interpretability  
-**Keywords**: Cognitive Models, RSA, Value Trade-offs, RLHF, Interpretability, Sycophancy
+**Keywords**: Cognitive Models, RSA, Value Trade-offs, RLHF, Interpretability, Sycophancy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/](https://en.papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/)  
 
 ## TL;DR
 This paper employs the Rational Speech Act (RSA) cognitive model of "polite speech" as a probe to fit weights for three utilities (informational, social, and presentational) in a truth-versus-face-saving dilemma task. It translates "invisible low-level decisions" such as inference budget, system prompts, and RLHF training dynamics into a set of interpretable parameters representing value trade-offs.

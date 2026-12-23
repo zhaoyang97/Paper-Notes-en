@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc9b5aaa37d8a9d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/pbr-nerf_inverse_rendering_with_physics-based_neural_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/pbr-nerf_inverse_rendering_with_physics-based_neural_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # PBR-NeRF: Inverse Rendering with Physics-Based Neural Fields
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09680](https://arxiv.org/abs/2412.09680)  
 **Code**: [https://github.com/s3anwu/pbrnerf](https://github.com/s3anwu/pbrnerf)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Inverse Rendering, Material Estimation, Physics Priors, NeRF, BRDF
+**Keywords**: Inverse Rendering, Material Estimation, Physics Priors, NeRF, BRDF  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/pbr-nerf_inverse_rendering_with_physics-based_neural_fields/](https://en.papernotes.org/CVPR2025/3d_reconstruction/pbr-nerf_inverse_rendering_with_physics-based_neural_fields/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ tags:
 content_hash: ead1bef5caf6cfd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboSPA: Can VLA Models Go Beyond Simple Scenes and Short-Horizon Tasks?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1021/)  
 **Code**: [https://github.com/fanzhenxuan/RoboSPA](https://github.com/fanzhenxuan/RoboSPA)  
 **Area**: Multimodal VLM  
-**Keywords**: Embodied AI, Vision-Language-Action Models, Fine-Grained Spatial Reasoning, Long-Horizon Procedural Planning, Diagnostic Benchmark
+**Keywords**: Embodied AI, Vision-Language-Action Models, Fine-Grained Spatial Reasoning, Long-Horizon Procedural Planning, Diagnostic Benchmark  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/robospa_can_vla_models_go_beyond_simple_scenes_and_short_horizon_tasks/)  
 
 ## TL;DR
 Addressing the limitation of existing VLA benchmarks focusing predominantly on simple, structured scenes and short-horizon tasks, RoboSPA introduces a large-scale diagnostic benchmark covering 56 base tasks across 5 difficulty levels (280 task variants) and 527K expert trajectories, revealing severe performance collapses in fine-grained spatial grounding, multi-step execution, and memory-intensive planning via normalized accuracy and step-level progress metrics.

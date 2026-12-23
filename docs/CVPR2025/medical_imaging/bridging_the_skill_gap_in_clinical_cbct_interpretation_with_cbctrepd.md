@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfaae822eac123d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Skill Gap in Clinical CBCT Interpretation with CBCTRepD
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10933](https://arxiv.org/abs/2603.10933)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: CBCT report generation, Radiology-AI collaboration, Oral and maxillofacial, Medical report generation, Multi-level evaluation
+**Keywords**: CBCT report generation, Radiology-AI collaboration, Oral and maxillofacial, Medical report generation, Multi-level evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/](https://en.papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/)  
 
 ## TL;DR
 

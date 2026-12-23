@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d5a47c365d3b025c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowAD: Ego-Scene Interactive Modeling for Autonomous Driving
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d5a47c365d3b025c
 **Code**: To be open-sourced (Paper promises release of Code/model/configs)  
 **Area**: Autonomous Driving / End-to-End Planning / World Models  
 **Keywords**: Autonomous Driving, ego-scene interaction, scene flow, world models, end-to-end planning, closed-loop evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/](https://en.papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/)  
 
 ## TL;DR
 FlowAD models the "feedback of ego-motion on future observations" as relative **scene flow**. By utilizing ego-guided scene partitioning and spatio-temporal flow prediction to learn these interaction dynamics in latent space, it achieves consistent performance gains in perception, end-to-end planning, and VLM analysis. It also introduces the FCP metric to specifically measure the speed of scene understanding.

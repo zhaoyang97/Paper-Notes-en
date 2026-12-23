@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be65607e6ac9f429
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/resolving_token-space_gradient_conflicts_token_space_manipulation_for_transforme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/resolving_token-space_gradient_conflicts_token_space_manipulation_for_transforme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resolving Token-Space Gradient Conflicts: Token Space Manipulation for Transformer-Based Multi-Task Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07485](https://arxiv.org/abs/2507.07485)  
 **Code**: [GitHub](https://github.com/wooseong97/DTME-MTL)  
 **Area**: Robotics
-**Keywords**: Multi-Task Learning, Gradient Conflict, Token Space, Transformer, Dynamic Network Expansion
+**Keywords**: Multi-Task Learning, Gradient Conflict, Token Space, Transformer, Dynamic Network Expansion  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/resolving_token-space_gradient_conflicts_token_space_manipulation_for_transforme/](https://en.papernotes.org/ICCV2025/robotics/resolving_token-space_gradient_conflicts_token_space_manipulation_for_transforme/)  
 
 ## TL;DR
 

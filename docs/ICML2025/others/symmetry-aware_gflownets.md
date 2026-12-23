@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b944b7ab00827967
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/symmetry-aware_gflownets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/symmetry-aware_gflownets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symmetry-Aware GFlowNets
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.02685](https://arxiv.org/abs/2506.02685)  
 **Code**: [https://github.com/hohyun312/sagfn](https://github.com/hohyun312/sagfn)  
 **Area**: Other  
-**Keywords**: GFlowNets, graph symmetry, automorphism group, equivalent actions, molecule generation
+**Keywords**: GFlowNets, graph symmetry, automorphism group, equivalent actions, molecule generation  
+**Web**: [https://en.papernotes.org/ICML2025/others/symmetry-aware_gflownets/](https://en.papernotes.org/ICML2025/others/symmetry-aware_gflownets/)  
 
 ## TL;DR
 

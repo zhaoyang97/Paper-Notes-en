@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 796d9c1731c88a7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/mambavlt_time-evolving_multimodal_state_space_model_for_vision-language_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/mambavlt_time-evolving_multimodal_state_space_model_for_vision-language_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaVLT: Time-Evolving Multimodal State Space Model for Vision-Language Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15459](https://arxiv.org/abs/2411.15459)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Vision-Language Tracking, State Space Models, Mamba, Multimodal Fusion, Temporal Modeling
+**Keywords**: Vision-Language Tracking, State Space Models, Mamba, Multimodal Fusion, Temporal Modeling  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/mambavlt_time-evolving_multimodal_state_space_model_for_vision-language_tracking/](https://en.papernotes.org/CVPR2025/video_understanding/mambavlt_time-evolving_multimodal_state_space_model_for_vision-language_tracking/)  
 
 ## TL;DR
 

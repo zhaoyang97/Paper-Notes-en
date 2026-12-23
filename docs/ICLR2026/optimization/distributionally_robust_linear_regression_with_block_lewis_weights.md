@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 39024b14913e2716
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributionally Robust Linear Regression with Block Lewis Weights
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 39024b14913e2716
 **Code**: Jupyter notebook included with the paper (synthetic experiments)  
 **Area**: optimization  
 **Keywords**: Group Distributionally Robust Optimization, Min-max Regression, Block Lewis Weights, Accelerated Proximal Method, Quasi-self-concordance, $\ell_\infty/\ell_p$ Regression  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/](https://en.papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/)  
 
 ## TL;DR
 This paper designs a second-order algorithm for "Empirical Group Distributionally Robust Least Squares" (i.e., min-max group regression) with an iterative complexity of only $\tilde{O}(\min\{\mathrm{rank}(A),m\}^{1/3}\varepsilon^{-2/3})$. The key is using **block Lewis weights** to construct an optimal approximating ellipsoidal geometry, coupled with an accelerated proximal method, making the number of iterations nearly independent of the group count $m$.

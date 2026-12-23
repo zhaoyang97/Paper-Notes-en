@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 880d6efda2ea1b39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/) for clean math rendering, diagrams, and cross-venue search.
+
 # SINDER: Repairing the Singular Defects of DINOv2
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.16826](https://arxiv.org/abs/2407.16826)  
 **Code**: [GitHub](https://github.com/haoqiwang/sinder)  
 **Area**: Interpretability  
-**Keywords**: DINOv2, Singular Defects, Self-Supervised Learning, Vision Transformer, Unsupervised Segmentation
+**Keywords**: DINOv2, Singular Defects, Self-Supervised Learning, Vision Transformer, Unsupervised Segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/](https://en.papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/)  
 
 ## TL;DR
 

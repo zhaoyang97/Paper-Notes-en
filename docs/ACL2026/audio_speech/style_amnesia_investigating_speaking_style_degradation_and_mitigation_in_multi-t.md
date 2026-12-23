@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e74af9ab19e1693a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/style_amnesia_investigating_speaking_style_degradation_and_mitigation_in_multi-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/style_amnesia_investigating_speaking_style_degradation_and_mitigation_in_multi-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Style Amnesia: Investigating Speaking Style Degradation and Mitigation in Multi-Turn Spoken Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2512.23578](https://arxiv.org/abs/2512.23578)  
 **Code**: [GitHub](https://github.com/YuXiangLin1234/SLM-Style-Amnesia)  
 **Area**: Spoken Language Models  
-**Keywords**: Spoken language models, style amnesia, multi-turn dialogue, speaking style, instruction following
+**Keywords**: Spoken language models, style amnesia, multi-turn dialogue, speaking style, instruction following  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/style_amnesia_investigating_speaking_style_degradation_and_mitigation_in_multi-t/](https://en.papernotes.org/ACL2026/audio_speech/style_amnesia_investigating_speaking_style_degradation_and_mitigation_in_multi-t/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e5cd5f652e13ffe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/end-to-end_listen_look_speak_and_act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/end-to-end_listen_look_speak_and_act/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-end Listen, Look, Speak and Act
 
 **Conference**: ICLR 2026  
 **Code**: [bytedance/SALMONN](https://github.com/bytedance/SALMONN)  
 **Area**: Robotics / Embodied AI · Multimodal Generation  
-**Keywords**: Full-duplex interaction, SA-MoE, Multimodal MIMO, VLA, Embodied Conversation
+**Keywords**: Full-duplex interaction, SA-MoE, Multimodal MIMO, VLA, Embodied Conversation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/end-to-end_listen_look_speak_and_act/](https://en.papernotes.org/ICLR2026/robotics/end-to-end_listen_look_speak_and_act/)  
 
 ## TL;DR
 

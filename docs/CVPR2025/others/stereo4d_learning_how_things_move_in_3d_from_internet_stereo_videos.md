@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9d38353e44316e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stereo4D: Learning How Things Move in 3D from Internet Stereo Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09621](https://arxiv.org/abs/2412.09621)  
 **Code**: [https://stereo4d.github.io](https://stereo4d.github.io)  
 **Area**: Others  
-**Keywords**: 4D Reconstruction, Stereo Video, 3D Motion Estimation, Dynamic Point Cloud, Dataset
+**Keywords**: 4D Reconstruction, Stereo Video, 3D Motion Estimation, Dynamic Point Cloud, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/](https://en.papernotes.org/CVPR2025/others/stereo4d_learning_how_things_move_in_3d_from_internet_stereo_videos/)  
 
 ## TL;DR
 

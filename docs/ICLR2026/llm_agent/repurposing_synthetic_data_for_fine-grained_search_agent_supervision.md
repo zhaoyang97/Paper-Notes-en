@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e63c7c06853d180e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Repurposing Synthetic Data for Fine-grained Search Agent Supervision
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CByVWPpb8T](https://openreview.net/forum?id=CByVWPpb8T)  
 **Code**: To be confirmed  
 **Area**: LLM Agent / Reinforcement Learning / Search Agent  
-**Keywords**: Search Agent, GRPO, Entity-aware Reward, Dense Reward, Synthetic Data
+**Keywords**: Search Agent, GRPO, Entity-aware Reward, Dense Reward, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/](https://en.papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/)  
 
 ## TL;DR
 "Gold entities" used during synthetic data generation are repurposed as process supervision signals to propose entity-aware E-GRPO. Partial rewards are assigned to "near-miss" samples (incorrect answers with partially correct reasoning) based on entity hit rates, consistently outperforming GRPO on multiple QA and deep retrieval benchmarks while learning strategies with fewer tool calls.

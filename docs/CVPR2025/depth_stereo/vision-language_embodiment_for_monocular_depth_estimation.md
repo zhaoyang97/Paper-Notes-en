@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cbbf9d805b4bfde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/vision-language_embodiment_for_monocular_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/vision-language_embodiment_for_monocular_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Embodiment for Monocular Depth Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16535](https://arxiv.org/abs/2503.16535)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Camera Model Embodiment, Vision-Language Fusion, Scene Depth Prior, Variational Autoencoder
+**Keywords**: Monocular Depth Estimation, Camera Model Embodiment, Vision-Language Fusion, Scene Depth Prior, Variational Autoencoder  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/vision-language_embodiment_for_monocular_depth_estimation/](https://en.papernotes.org/CVPR2025/depth_stereo/vision-language_embodiment_for_monocular_depth_estimation/)  
 
 ## TL;DR
 

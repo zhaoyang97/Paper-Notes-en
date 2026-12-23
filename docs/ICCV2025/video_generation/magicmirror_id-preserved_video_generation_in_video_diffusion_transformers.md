@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb1916729b3f426e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagicMirror: ID-Preserved Video Generation in Video Diffusion Transformers
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.03931](https://arxiv.org/abs/2501.03931)  
 **Code**: [https://github.com/dvlab-research/MagicMirror/](https://github.com/dvlab-research/MagicMirror/)  
 **Area**: Diffusion Models
-**Keywords**: Identity-preserving video generation, Diffusion Transformer, facial feature extraction, adaptive normalization, two-stage training
+**Keywords**: Identity-preserving video generation, Diffusion Transformer, facial feature extraction, adaptive normalization, two-stage training  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/](https://en.papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/)  
 
 ## TL;DR
 

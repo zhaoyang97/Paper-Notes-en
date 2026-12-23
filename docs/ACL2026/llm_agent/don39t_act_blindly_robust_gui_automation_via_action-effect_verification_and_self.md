@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0808c8b54578a1bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Correction
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05477](https://arxiv.org/abs/2604.05477)  
 **Code**: None  
 **Area**: Multimodal VLM / LLM Agent  
-**Keywords**: GUI Automation, Action Verification, Self-Correction, GRPO Reinforcement Learning, Robustness
+**Keywords**: GUI Automation, Action Verification, Self-Correction, GRPO Reinforcement Learning, Robustness  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/](https://en.papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/)  
 
 ## TL;DR
 This paper proposes the VeriGUI framework, which utilizes a Thinking-Verification-Action-Expectation (TVAE) closed-loop reasoning mechanism and a two-stage training pipeline (Robust SFT + GRPO). It enables GUI Agents to verify the success of each operation and perform self-correction upon failure, significantly outperforming baselines at both 3B and 7B scales.

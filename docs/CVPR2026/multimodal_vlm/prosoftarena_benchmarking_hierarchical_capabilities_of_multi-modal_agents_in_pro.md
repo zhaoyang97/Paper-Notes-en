@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb3af469f368a59e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/prosoftarena_benchmarking_hierarchical_capabilities_of_multi-modal_agents_in_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/prosoftarena_benchmarking_hierarchical_capabilities_of_multi-modal_agents_in_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProSoftArena: Benchmarking Hierarchical Capabilities of Multi-modal Agents in Professional Software Environments
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ai_ProSoftArena_Benchmarking_Hierarchical_Capabilities_of_Multi-modal_Agents_in_Professional_Software_CVPR_2026_paper.html)  
 **Code**: https://prosoftarena.github.io (Project Page)  
 **Area**: Multimodal VLM / Agent  
-**Keywords**: Multimodal agents, professional software, capability hierarchy benchmark, real virtual machine environment, human-agent collaboration evaluation
+**Keywords**: Multimodal agents, professional software, capability hierarchy benchmark, real virtual machine environment, human-agent collaboration evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/prosoftarena_benchmarking_hierarchical_capabilities_of_multi-modal_agents_in_pro/](https://en.papernotes.org/CVPR2026/multimodal_vlm/prosoftarena_benchmarking_hierarchical_capabilities_of_multi-modal_agents_in_pro/)  
 
 ## TL;DR
 ProSoftArena is the first multimodal agent benchmark targeting **professional software** (13 tools including CAD, ChemDraw, ArcGIS, Photoshop, etc.). It categorizes agent capabilities into five levels (L1–L5), utilizes automated scoring within real Windows virtual machines based on execution results, and introduces a "Human-in-the-Loop" evaluation. Results reveal that the strongest agents achieve only a 20.6% success rate in software-level tasks (L2) and fail almost entirely in cross-software workflows (L3).

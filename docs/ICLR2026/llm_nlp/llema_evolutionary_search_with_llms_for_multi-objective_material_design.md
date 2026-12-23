@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a76727f761f988ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/llema_evolutionary_search_with_llms_for_multi-objective_material_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/llema_evolutionary_search_with_llms_for_multi-objective_material_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLEMA: Evolutionary Search with LLMs for Multi-Objective Materials Discovery
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a76727f761f988ad
 **Code**: [github.com/scientific-discovery/LLEMA](https://github.com/scientific-discovery/LLEMA)  
 **Area**: LLM NLP  
 **Keywords**: Materials discovery, LLM evolutionary search, multi-objective optimization, crystal structure generation, surrogate models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/llema_evolutionary_search_with_llms_for_multi-objective_material_design/](https://en.papernotes.org/ICLR2026/llm_nlp/llema_evolutionary_search_with_llms_for_multi-objective_material_design/)  
 
 ## TL;DR
 

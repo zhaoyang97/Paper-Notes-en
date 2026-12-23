@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa4ce06f322698c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gyro-based Deep Video Deblurring
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Gyro-based_Deep_Video_Deblurring_CVPR_2026_paper.html)  
 **Code**: http://cg.postech.ac.kr/research/GyroDVD (Project page, code pending)  
 **Area**: Video Restoration / Video Deblurring  
-**Keywords**: Gyro-based Deblurring, Video Deblurring, Blur Kernel Construction, Translational Motion, Deformable Convolution
+**Keywords**: Gyro-based Deblurring, Video Deblurring, Blur Kernel Construction, Translational Motion, Deformable Convolution  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/](https://en.papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/)  
 
 ## TL;DR
 GyroDVD is the first learning-based framework for "gyro-assisted video deblurring." It utilizes a decomposed camera motion model to split per-pixel movement into rotational (measured by gyro) and translational (estimated via optical flow) components to construct per-pixel blur kernels. These kernels guide an image encoder and video decoder to restore clean video. It significantly outperforms all prior gyro-based image/video deblurring methods on the large-scale real-world dataset, GyroVD.

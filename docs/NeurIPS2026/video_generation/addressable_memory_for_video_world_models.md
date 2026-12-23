@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: e24028f0dc32dbba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/addressable_memory_for_video_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/addressable_memory_for_video_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressable Memory for Video World Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: e24028f0dc32dbba
 **Paper**: [https://arxiv.org/abs/2608.07408](https://arxiv.org/abs/2608.07408)  
 **Code**: [https://research.nvidia.com/labs/sil/projects/WorldTrace/](https://research.nvidia.com/labs/sil/projects/WorldTrace/)  
 **Area**: Video Generation  
-**Keywords**: Video World Models, KV Cache Compression, Rotary Position Embedding, Visual Persistence, Episodic Recall
+**Keywords**: Video World Models, KV Cache Compression, Rotary Position Embedding, Visual Persistence, Episodic Recall  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/addressable_memory_for_video_world_models/](https://en.papernotes.org/NeurIPS2026/video_generation/addressable_memory_for_video_world_models/)  
 
 ## TL;DR
 Addressing the dual failure modes of out-of-distribution temporal RoPE offsets and phase cancellation during cache compression in autoregressive video world models, this paper introduces WorldTrace, a training-free memory framework that maintains long-horizon visual persistence and episodic recall under a bounded cache budget by assigning in-distribution virtual positions to summary slots and manipulating keys in canonical space.

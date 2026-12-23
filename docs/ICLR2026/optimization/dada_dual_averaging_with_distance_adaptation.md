@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 46e05ceafd276941
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DADA: Dual Averaging with Distance Adaptation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 46e05ceafd276941
 **Code**: TBD  
 **Area**: optimization  
 **Keywords**: convex optimization, parameter-free, dual averaging, distance adaptation, universal method, tuning-free step size  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/](https://en.papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/)  
 
 ## TL;DR
 DADA grafts the technique of "dynamically estimating the distance from the initial point to the optimal solution" onto the classic Dual Averaging (DA) framework. This results in a universal first-order method that requires **no problem-dependent parameters, holds for both constrained and unbounded domains, and automatically adapts to six major convex function classes**. Simultaneously, it reduces the cost of misestimating the initial distance from multiplicative $\rho^2$ to logarithmic $\log^2\rho$.

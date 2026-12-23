@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c99b357ebc394353
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Platonic Universe: Do Foundation Models See the Same Sky?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19453](https://arxiv.org/abs/2509.19453)  
 **Code**: None (uses public models and the Multimodal Universe dataset)  
 **Area**: Physics
-**Keywords**: Platonic Representation Hypothesis, foundation models, astronomy, representation alignment, cross-modal convergence
+**Keywords**: Platonic Representation Hypothesis, foundation models, astronomy, representation alignment, cross-modal convergence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/](https://en.papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/)  
 
 ## TL;DR
 This paper validates the Platonic Representation Hypothesis (PRH) in an astronomical setting. Using JWST, HSC, Legacy Survey, and DESI spectroscopic data, it measures representation alignment across six foundation models (ViT/ConvNeXt/DINOv2/IJEPA/AstroPT/Specformer) and finds that both intra-modal and cross-modal MKNN scores consistently increase with model scale ($p = 3.31 \times 10^{-5}$), supporting the hypothesis that models of different architectures and modalities converge toward a shared representation.

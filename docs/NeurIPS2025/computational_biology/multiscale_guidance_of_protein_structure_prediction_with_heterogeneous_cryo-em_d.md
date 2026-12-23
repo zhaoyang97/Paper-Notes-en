@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e897466b9abbaf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/multiscale_guidance_of_protein_structure_prediction_with_heterogeneous_cryo-em_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/multiscale_guidance_of_protein_structure_prediction_with_heterogeneous_cryo-em_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiscale Guidance of Protein Structure Prediction with Heterogeneous Cryo-EM Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04490](https://arxiv.org/abs/2506.04490)  
 **Code**: [GitHub](https://github.com/ml-struct-bio/cryoboltz)  
 **Area**: Medical Imaging
-**Keywords**: protein structure prediction, cryo-EM, diffusion model guidance, conformational diversity, Boltz-1
+**Keywords**: protein structure prediction, cryo-EM, diffusion model guidance, conformational diversity, Boltz-1  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/multiscale_guidance_of_protein_structure_prediction_with_heterogeneous_cryo-em_d/](https://en.papernotes.org/NeurIPS2025/computational_biology/multiscale_guidance_of_protein_structure_prediction_with_heterogeneous_cryo-em_d/)  
 
 ## TL;DR
 

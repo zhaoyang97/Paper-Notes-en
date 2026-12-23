@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e1279d4487825ef4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Markovian Transformers for Informative Language Modeling
 
 **Conference**: ICLR 2026  
@@ -23,7 +26,8 @@ content_hash: e1279d4487825ef4
 **Authors**: Scott W. Viteri, Max Lamparth, Peter Chatain, Clark Barrett (Stanford University)
 **Code**: [GitHub](https://github.com/scottviteri/MarkovianTraining/)  
 **Area**: Optimization  
-**Keywords**: Markovian Constraints, CoT Faithfulness, Reasoning Bottleneck, Autoencoder Analogy, GRPO Training, Information Theory
+**Keywords**: Markovian Constraints, CoT Faithfulness, Reasoning Bottleneck, Autoencoder Analogy, GRPO Training, Information Theory  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/](https://en.papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/)  
 
 ## TL;DR
 

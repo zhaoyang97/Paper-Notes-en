@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccbee5730fd04b4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/video-as-prompt_unified_semantic_control_for_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/video-as-prompt_unified_semantic_control_for_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-As-Prompt: Unified Semantic Control for Video Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8FihPljvWf](https://openreview.net/forum?id=8FihPljvWf)  
 **Code**: https://bytedance.github.io/Video-As-Prompt/ (Project Page)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Semantically Controllable Video Generation, In-Context Generation, Mixture-of-Transformers, Reference Video Prompt, Zero-Shot Generalization
+**Keywords**: Semantically Controllable Video Generation, In-Context Generation, Mixture-of-Transformers, Reference Video Prompt, Zero-Shot Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/video-as-prompt_unified_semantic_control_for_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/video-as-prompt_unified_semantic_control_for_video_generation/)  
 
 ## TL;DR
 This paper reformulates "semantically controllable video generation" as **in-context generation**: directly utilizing a reference video containing target semantics as a "video prompt." This is achieved through a plug-and-play Mixture-of-Transformers (MoT) expert running in parallel with a frozen backbone, combined with a time-biased RoPE to eliminate spurious pixel alignment priors. This enables a **unified model** to handle four semantic control types (concept, style, motion, and camera) and enables zero-shot transfer to unseen semantics, achieving a 38.7% human preference rate that approaches commercial closed-source models.

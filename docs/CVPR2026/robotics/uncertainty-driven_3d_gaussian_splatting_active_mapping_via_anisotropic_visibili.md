@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38b36dc6a14360df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-driven 3D Gaussian Splatting Active Mapping via Anisotropic Visibility Field
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.30342](https://arxiv.org/abs/2605.30342)  
 **Code**: Project page available (see original paper for URL)  
 **Area**: Robotics  
-**Keywords**: 3D Gaussian Splatting, Uncertainty Quantification, Anisotropic Visibility Field, Active Mapping, Spherical Harmonics
+**Keywords**: 3D Gaussian Splatting, Uncertainty Quantification, Anisotropic Visibility Field, Active Mapping, Spherical Harmonics  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/](https://en.papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/)  
 
 ## TL;DR
 GAVIS is proposed—a method modeling the "visibility" of each Gaussian particle relative to training viewpoints as a direction-dependent **anisotropic visibility field** in 3DGS. This field is analytically constructed and queried (training-free, within 1 second) using Spherical Harmonics (SH). Integration into Bayesian-style uncertainty-aware rasterization provides reliable, 200 FPS real-time uncertainty estimation for robotic active mapping, significantly outperforming FisherRF, VIMC, and NVF in both accuracy and efficiency.

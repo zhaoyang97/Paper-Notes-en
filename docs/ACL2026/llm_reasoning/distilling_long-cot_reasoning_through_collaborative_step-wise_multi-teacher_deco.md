@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34d1b2cec50e901a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Long-CoT Reasoning through Collaborative Step-wise Multi-Teacher Decoding (CoRD)
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.02290](https://arxiv.org/abs/2605.02290)  
 **Code**: To be confirmed (not directly provided in the paper)  
 **Area**: Model Compression / Distillation / Long-CoT Reasoning  
-**Keywords**: Multi-teacher distillation, Long-CoT, step-wise decoding, beam search, predictive perplexity
+**Keywords**: Multi-teacher distillation, Long-CoT, step-wise decoding, beam search, predictive perplexity  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/](https://en.papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/)  
 
 ## TL;DR
 The authors propose CoRD (Collaborative Reasoning Decoding), which transforms multi-teacher Long-CoT reasoning distillation from "generating full trajectories followed by post-hoc selection" into "step-wise collaborative decoding." In each step, multiple LRMs propose candidate steps, which are scored by the predictive perplexity of a meta-prover. Top-B partial trajectories are maintained via beam search. Consequently, a 32B student model surpasses all single teachers on AIME24/25 (79.6 / 70.2 vs 78.9 / 67.9).

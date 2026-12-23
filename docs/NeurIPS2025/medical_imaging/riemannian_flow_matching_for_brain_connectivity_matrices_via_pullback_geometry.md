@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: dcd3569ab272d232
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Flow Matching for Brain Connectivity Matrices via Pullback Geometry
 
 **Conference**: NeurIPS 2025
@@ -25,7 +28,8 @@ content_hash: dcd3569ab272d232
 **Authors**: Antoine Collas (Inria), Ce Ju (Inria), Nicolas Salvy (Inria), Bertrand Thirion (Inria, CEA, Université Paris-Saclay)
 **Code**: [github.com/antoinecollas/DiffeoCFM](https://github.com/antoinecollas/DiffeoCFM)  
 **Area**: Image Generation
-**Keywords**: brain connectivity matrices, Riemannian flow matching, pullback geometry, conditional flow matching, symmetric positive definite matrices, correlation matrices, fMRI, EEG
+**Keywords**: brain connectivity matrices, Riemannian flow matching, pullback geometry, conditional flow matching, symmetric positive definite matrices, correlation matrices, fMRI, EEG  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/](https://en.papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/)  
 
 ## TL;DR
 

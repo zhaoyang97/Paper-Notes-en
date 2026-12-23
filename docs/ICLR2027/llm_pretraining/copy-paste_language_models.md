@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 7099dc5efd0fcc0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/copy-paste_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/copy-paste_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Copy-Paste Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.19247](https://arxiv.org/abs/2610.19247)  
 **OpenReview**: [https://openreview.net/forum?id=RsR9OqpcE9](https://openreview.net/forum?id=RsR9OqpcE9)  
 **Area**: Pretraining  
-**Keywords**: Language Model Pretraining, Copy-Paste Mechanism, Pointer Networks, Softmax Bottleneck, Long-Context Efficiency
+**Keywords**: Language Model Pretraining, Copy-Paste Mechanism, Pointer Networks, Softmax Bottleneck, Long-Context Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/copy-paste_language_models/](https://en.papernotes.org/ICLR2027/llm_pretraining/copy-paste_language_models/)  
 
 ## TL;DR
 This paper introduces Copy-Paste Language Models (CPLMs), which pair the standard LM head with a lightweight Copy-Paste pointer head at under 1% parameter and throughput overhead to bypass the low-rank LM head gradient bottleneck, delivering faster pretraining convergence and stronger perplexity, SFT reasoning, and long-context retrieval across 135M–1.7B models and diverse backbones.

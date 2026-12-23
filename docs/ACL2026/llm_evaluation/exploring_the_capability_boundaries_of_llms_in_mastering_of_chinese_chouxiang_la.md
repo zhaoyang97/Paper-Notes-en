@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e83b42ea7ddf0b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring the Capability Boundaries of LLMs in Mastering of Chinese Chouxiang Language
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.15841](https://arxiv.org/abs/2604.15841)  
 **Code**: [GitHub](https://github.com/csdq777/Mouse)  
 **Area**: LLM Evaluation  
-**Keywords**: Chouxiang Language, Internet Subculture Language, LLM Benchmark, Chinese Internet Slang, Cross-cultural Understanding
+**Keywords**: Chouxiang Language, Internet Subculture Language, LLM Benchmark, Chinese Internet Slang, Cross-cultural Understanding  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/](https://en.papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/)  
 
 ## TL;DR
 This paper introduces "Chouxiang Language," a Chinese internet subculture language, to the NLP community and constructs Mouse, the first evaluation benchmark (comprising six tasks: translation, representation classification, intent recognition, toxicity detection, meaning selection, and cloze test). It discovers that while SOTA LLMs perform reasonably in contextual semantic understanding, they exhibit significant limitations in other tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c1523e61ea4b62d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dcw_snr_t_bias_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dcw_snr_t_bias_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elucidating the SNR-t Bias of Diffusion Probabilistic Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.16044](https://arxiv.org/abs/2604.16044)  
 **Code**: [https://github.com/AMAP-ML/DCW](https://github.com/AMAP-ML/DCW)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, SNR-t Bias, Difference Correction, Wavelet Domain, Training-free
+**Keywords**: Diffusion Models, SNR-t Bias, Difference Correction, Wavelet Domain, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dcw_snr_t_bias_diffusion/](https://en.papernotes.org/CVPR2026/image_generation/dcw_snr_t_bias_diffusion/)  
 
 ## TL;DR
 

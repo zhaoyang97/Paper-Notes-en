@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33d6f58986f24b5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Approximate Domain Unlearning for Vision-Language Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.08132](https://arxiv.org/abs/2510.08132)  
 **Code**: [https://kodaikawamura.github.io/Domain_Unlearning/](https://kodaikawamura.github.io/Domain_Unlearning/)  
 **Area**: Multimodal VLM / Machine Unlearning
-**Keywords**: approximate unlearning, domain unlearning, vision-language model, CLIP, prompt tuning
+**Keywords**: approximate unlearning, domain unlearning, vision-language model, CLIP, prompt tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/](https://en.papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/)  
 
 ## TL;DR
 

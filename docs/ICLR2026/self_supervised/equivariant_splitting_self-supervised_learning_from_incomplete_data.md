@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 63bd3798ad971478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/equivariant_splitting_self-supervised_learning_from_incomplete_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/equivariant_splitting_self-supervised_learning_from_incomplete_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Equivariant Splitting: Self-supervised learning from incomplete data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=upMIVpe467](https://openreview.net/forum?id=upMIVpe467)  
 **Code**: [vsechaud/Equivariant-Splitting](https://github.com/vsechaud/Equivariant-Splitting)  
 **Area**: Self-supervised Learning / Inverse Problem Reconstruction  
-**Keywords**: Self-supervised learning, inverse problems, equivariant networks, measurement splitting, MMSE estimation
+**Keywords**: Self-supervised learning, inverse problems, equivariant networks, measurement splitting, MMSE estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/equivariant_splitting_self-supervised_learning_from_incomplete_data/](https://en.papernotes.org/ICLR2026/self_supervised/equivariant_splitting_self-supervised_learning_from_incomplete_data/)  
 
 ## TL;DR
 By combining the invariance prior of "Equivariant Imaging (EI)" with the efficient unbiased properties of "measurement splitting," this paper proposes the Equivariant Splitting (ES) loss. This allows training a reconstructor that approximates the MMSE using only a **single highly under-sampled forward operator**, without requiring multiple forward evaluations as in EI.

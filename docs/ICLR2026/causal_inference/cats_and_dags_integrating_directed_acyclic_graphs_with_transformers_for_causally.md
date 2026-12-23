@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f5166171bd2f91c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaTs and DAGs: Integrating Directed Acyclic Graphs with Transformers for Causally Constrained Predictions
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f5166171bd2f91c8
 **Code**: [https://github.com/matthewvowels1/Causal_Transformer](https://github.com/matthewvowels1/Causal_Transformer)  
 **Area**: Causal Inference / Structural Inductive Bias  
 **Keywords**: Causal Transformer, DAG Constraints, Masked Attention, Covariate Shift Robustness, Intervention Effect Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/](https://en.papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/)  
 
 ## TL;DR
 This paper proposes the **Causal Transformer (CaT)**, which injects the adjacency matrix of a pre-specified Directed Acyclic Graph (DAG) as a mask into the transformer's cross-attention. This allows the network to strictly adhere to the causal structure while retaining strong functional approximation capabilities, resulting in improved robustness to covariate shift, better interpretability, and the ability to directly estimate intervention effects.

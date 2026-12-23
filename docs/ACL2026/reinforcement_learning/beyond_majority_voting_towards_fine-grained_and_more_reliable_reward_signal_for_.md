@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05a9f96eeeeacb1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Majority Voting: Towards Fine-grained and More Reliable Reward Signal for Test-Time Reinforcement Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.15146](https://arxiv.org/abs/2512.15146)  
 **Code**: <https://github.com/szu-tera/SCOPE>  
 **Area**: Reinforcement Learning / LLM Inference / Test-Time Training / Reward Models  
-**Keywords**: TTRL, majority voting, step-wise confidence, subgroup partition, Pareto optimization
+**Keywords**: TTRL, majority voting, step-wise confidence, subgroup partition, Pareto optimization  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/](https://en.papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/)  
 
 ## TL;DR
 Addressing the "confirmation bias + sparse reward" issues in TTRL caused by using majority voting for pseudo-labels, SCOPE proposes step-wise confidence-weighted voting (moving beyond frequency-based selection) and Pareto-optimal dynamic subgroup partitioning (bootstrapping local consensus in independent subgroups). On Qwen3-8B, it improves AIME 2024 from 47.13 → 52.70 and AIME 2025 from 27.40 → 31.00.

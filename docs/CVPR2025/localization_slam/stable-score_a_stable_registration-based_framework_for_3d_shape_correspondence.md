@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d1799dd318db588
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/stable-score_a_stable_registration-based_framework_for_3d_shape_correspondence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/stable-score_a_stable_registration-based_framework_for_3d_shape_correspondence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable-SCore: A Stable Registration-Based Framework for 3D Shape Correspondence
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21766](https://arxiv.org/abs/2503.21766)  
 **Code**: [https://haolinliu97.github.io/Stable-Score](https://haolinliu97.github.io/Stable-Score)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Shape Correspondence, Registration Methods, Neural Jacobian Fields, 2D Foundation Models, Non-isometric Shapes
+**Keywords**: 3D Shape Correspondence, Registration Methods, Neural Jacobian Fields, 2D Foundation Models, Non-isometric Shapes  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/stable-score_a_stable_registration-based_framework_for_3d_shape_correspondence/](https://en.papernotes.org/CVPR2025/localization_slam/stable-score_a_stable_registration-based_framework_for_3d_shape_correspondence/)  
 
 ## TL;DR
 

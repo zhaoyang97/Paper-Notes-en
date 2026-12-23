@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24400e674b0d9ca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/dexgrasp_anything_towards_universal_robotic_dexterous_grasping_with_physics_awar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/dexgrasp_anything_towards_universal_robotic_dexterous_grasping_with_physics_awar/) for clean math rendering, diagrams, and cross-venue search.
+
 # DexGrasp Anything: Towards Universal Robotic Dexterous Grasping with Physics Awareness
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08257](https://arxiv.org/abs/2503.08257)  
 **Code**: [https://github.com/4DVLab/DexGrasp-Anything](https://github.com/4DVLab/DexGrasp-Anything)  
 **Area**: Image Generation  
-**Keywords**: Dexterous Grasping, Diffusion Models, Physics Constraints, Large-scale Dataset, Universal Grasping
+**Keywords**: Dexterous Grasping, Diffusion Models, Physics Constraints, Large-scale Dataset, Universal Grasping  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/dexgrasp_anything_towards_universal_robotic_dexterous_grasping_with_physics_awar/](https://en.papernotes.org/CVPR2025/robotics/dexgrasp_anything_towards_universal_robotic_dexterous_grasping_with_physics_awar/)  
 
 ## TL;DR
 This paper proposes DexGrasp Anything, which integrates three physical constraint forces into the training and sampling phases of diffusion models to achieve SOTA dexterous grasp pose generation on almost all open datasets. Additionally, it constructs the largest-scale dexterous grasping dataset containing over 15K objects and more than 3.4 million grasping poses.

@@ -13,12 +13,16 @@ tags:
   - "weight decay"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Gradient Orthogonalization for Deep Learning via Non-Euclidean Trust-Region Optimization
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2503.12645](https://arxiv.org/abs/2503.12645)  
 **Area**: Optimization  
-**Keywords**: gradient orthogonalization, Muon optimizer, non-Euclidean trust-region, spectral norm, weight decay
+**Keywords**: gradient orthogonalization, Muon optimizer, non-Euclidean trust-region, spectral norm, weight decay  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/](https://en.papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/)  
 
 ## TL;DR
 This paper establishes the theoretical equivalence between gradient orthogonalization (e.g., Muon) and non-Euclidean trust-region optimization under the matrix spectral norm, providing unified stochastic convergence guarantees with momentum, weight decay, and extrapolation across non-convex, star-convex, and second-order smooth settings.

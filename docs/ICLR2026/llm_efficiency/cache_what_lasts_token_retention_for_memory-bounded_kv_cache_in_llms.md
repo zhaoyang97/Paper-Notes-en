@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99f997a3b9c1d58c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cache What Lasts: Token Retention for Memory-Bounded KV Cache in LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qCaq3jGb0S](https://openreview.net/forum?id=qCaq3jGb0S)  
 **Code**: https://github.com/ngocbh/trimkv  
 **Area**: LLM Efficiency / KV Cache Compression  
-**Keywords**: KV Cache Eviction, Retention Gated Attention, Long-Context Inference, Distillation Fine-Tuning, Interpretability
+**Keywords**: KV Cache Eviction, Retention Gated Attention, Long-Context Inference, Distillation Fine-Tuning, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/](https://en.papernotes.org/ICLR2026/llm_efficiency/cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/)  
 
 ## TL;DR
 TRIM-KV inserts a lightweight "retention gate" into each attention head of a pre-trained LLM to predict the intrinsic long-term importance of a token (a scalar score that decays exponentially over time) at the time of generation. When the memory budget is exceeded, tokens with the lowest scores are evicted. By freezing the backbone and fine-tuning these gates with distillation and capacity losses, the method incurs almost zero overhead during inference while consistently outperforming heuristic eviction and learnable retrieval baselines across benchmarks such as mathematical reasoning and long-context memory. In memory-constrained scenarios, it even surpasses full-cache performance.

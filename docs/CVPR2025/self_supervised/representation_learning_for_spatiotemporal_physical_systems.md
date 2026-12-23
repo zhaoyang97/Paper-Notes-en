@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6bb09bd3e1b29e7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation Learning for Spatiotemporal Physical Systems
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13227](https://arxiv.org/abs/2603.13227)  
 **Code**: [GitHub](https://github.com/helenqu/physical-representation-learning)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Self-Supervised Learning, Spatiotemporal Physical Systems, JEPA, Representation Learning, Parameter Estimation, Masked Autoencoder, Physical Modeling
+**Keywords**: Self-Supervised Learning, Spatiotemporal Physical Systems, JEPA, Representation Learning, Parameter Estimation, Masked Autoencoder, Physical Modeling  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/](https://en.papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/)  
 
 ## TL;DR
 This work systematically evaluates the capability of general self-supervised learning methods to learn physically meaningful representations in spatiotemporal physical systems. The evaluation reveals that JEPA, which performs predictions in the latent space, significantly outperforms pixel-level reconstruction methods (MAE) and autoregressive models, closely approaching the performance of the domain-specific physical modeling method DISCO.

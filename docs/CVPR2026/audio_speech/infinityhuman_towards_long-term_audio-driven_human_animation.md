@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 547f2b42f5d2a590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfinityHuman: Towards Long-Term Audio-Driven Human Animation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_InfinityHuman_Towards_Long-Term_Audio-Driven_Human_Animation_CVPR_2026_paper.html)  
 **Code**: https://infinityhuman.github.io/ (Project Page)  
 **Area**: Video Generation (Audio-driven Human Animation)  
-**Keywords**: Audio-driven Animation, Long Video Generation, Pose-guided Refinement, Hand Reward Learning, Diffusion Models
+**Keywords**: Audio-driven Animation, Long Video Generation, Pose-guided Refinement, Hand Reward Learning, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/](https://en.papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/)  
 
 ## TL;DR
 InfinityHuman proposes a coarse-to-fine framework that "generates motion at low resolution first, then refines via pose guidance." By utilizing pose sequences—which are decoupled from appearance and naturally resistant to temporal degradation—alongside a first-frame visual anchor, the method combats identity drift and color shifts in long videos. It further introduces hand-specific reward feedback learning to correct hand distortions. The model achieves SOTA performance on EMTD/HDTF datasets in terms of image quality, identity preservation, hand accuracy, and lip-sync for long-term audio-driven full-body animation.

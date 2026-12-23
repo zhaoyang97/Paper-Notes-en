@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11c7a4a42090041d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/position_the_complexity_of_perfect_ai_alignment_--_formalizing_the_rlhf_trilemma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/position_the_complexity_of_perfect_ai_alignment_--_formalizing_the_rlhf_trilemma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: The Complexity of Perfect AI Alignment -- Formalizing the RLHF Trilemma
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.19504](https://arxiv.org/abs/2511.19504)  
 **Code**: None  
 **Area**: LLM Alignment
-**Keywords**: AI alignment, RLHF, trilemma, social choice theory, formal analysis
+**Keywords**: AI alignment, RLHF, trilemma, social choice theory, formal analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/position_the_complexity_of_perfect_ai_alignment_--_formalizing_the_rlhf_trilemma/](https://en.papernotes.org/NeurIPS2025/llm_safety/position_the_complexity_of_perfect_ai_alignment_--_formalizing_the_rlhf_trilemma/)  
 
 ## TL;DR
 

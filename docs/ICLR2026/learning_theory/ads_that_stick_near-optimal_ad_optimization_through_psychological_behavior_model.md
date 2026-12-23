@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 611fc72fa5cf2ac7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ads that Stick: Near-Optimal Ad Optimization through Psychological Behavior Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=A8wfXZkoMs](https://openreview.net/forum?id=A8wfXZkoMs)  
 **Code**: https://anonymous.4open.science/r/Ads-that-Stick-5E13  
 **Area**: Learning Theory / Online Optimization / Computational Advertising  
-**Keywords**: Ad Scheduling, Psychological Behavior Models, Near-Optimal Algorithms, Convex Optimization, Operant Conditioning
+**Keywords**: Ad Scheduling, Psychological Behavior Models, Near-Optimal Algorithms, Convex Optimization, Operant Conditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/](https://en.papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/)  
 
 ## TL;DR
 This paper incorporates three psychological effects—"mere exposure," "hedonic adaptation," and "operant conditioning"—into a continuous-time ad reward model. It demonstrates that when the number of ads is fixed, the optimal schedule is determined solely by the decay loss of "operant conditioning." The authors provide a quasi-linear time, near-optimal scheduling algorithm with exponentially small error, revealing that common heuristics like "uniform spacing" are actually suboptimal in many scenarios.

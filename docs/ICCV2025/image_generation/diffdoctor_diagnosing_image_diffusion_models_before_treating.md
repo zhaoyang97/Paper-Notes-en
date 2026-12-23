@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de0734d344475c87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/diffdoctor_diagnosing_image_diffusion_models_before_treating/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/diffdoctor_diagnosing_image_diffusion_models_before_treating/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffDoctor: Diagnosing Image Diffusion Models Before Treating
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.12382](https://arxiv.org/abs/2501.12382)  
 **Code**: Unavailable  
 **Area**: Diffusion Models
-**Keywords**: Diffusion Models, Artifact Detection, Pixel-level Feedback, Image Quality, Model Fine-tuning
+**Keywords**: Diffusion Models, Artifact Detection, Pixel-level Feedback, Image Quality, Model Fine-tuning  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/diffdoctor_diagnosing_image_diffusion_models_before_treating/](https://en.papernotes.org/ICCV2025/image_generation/diffdoctor_diagnosing_image_diffusion_models_before_treating/)  
 
 ## TL;DR
 

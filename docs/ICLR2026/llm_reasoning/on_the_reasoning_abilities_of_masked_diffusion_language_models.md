@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da2aab62d306d72a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Reasoning Abilities of Masked Diffusion Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BVnIsh4Nz1](https://openreview.net/forum?id=BVnIsh4Nz1)  
 **Code**: To be confirmed (Purely theoretical paper, no code)  
 **Area**: LLM Reasoning / Diffusion Language Models / Expressivity Theory  
-**Keywords**: Masked Diffusion Models, Parallel Reasoning, Chain-of-Thought, Looping Transformer, Circuit Complexity
+**Keywords**: Masked Diffusion Models, Parallel Reasoning, Chain-of-Thought, Looping Transformer, Circuit Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/)  
 
 ## TL;DR
 This paper provides the first formal characterization of the reasoning capabilities of Masked Diffusion Language Models (MDM). It proves that MDM in a finite-precision logarithmic-width setting is strictly equivalent to "Padded Looping Transformers (PLT)," capable of simulating all problems solvable by Chain-of-Thought (CoT), while being strictly more efficient than CoT on parallelizable problems (e.g., regular languages)—revealing the "Sequentiality Bottleneck" of CoT.

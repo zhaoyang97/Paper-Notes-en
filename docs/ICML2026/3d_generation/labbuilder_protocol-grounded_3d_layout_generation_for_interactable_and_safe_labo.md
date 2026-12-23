@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9265bc709374346
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/) for clean math rendering, diagrams, and cross-venue search.
+
 # LabBuilder: Protocol-Grounded 3D Layout Generation for Interactable and Safe Laboratory
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02288](https://arxiv.org/abs/2605.02288)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: Laboratory scene generation, protocol grounding, chemical safety, navigation reachability, hierarchical layout
+**Keywords**: Laboratory scene generation, protocol grounding, chemical safety, navigation reachability, hierarchical layout  
+**Web**: [https://en.papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/](https://en.papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/)  
 
 ## TL;DR
 LabBuilder compiles free-text experimental descriptions into "asset-chemical protocols," then utilizes hierarchical generation combined with geometric/chemical multi-objective optimization and navigation repair to produce 3D chemistry laboratory layouts that are both visually plausible and executable for robotic experimental workflows.

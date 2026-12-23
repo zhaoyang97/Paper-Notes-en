@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 260107353talon01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/) for clean math rendering, diagrams, and cross-venue search.
+
 # TALON: Confidence-Aware Speculative Decoding with Adaptive Token Trees
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 260107353talon01
 **OpenReview**: [https://openreview.net/forum?id=bvEN7uoqUE](https://openreview.net/forum?id=bvEN7uoqUE)  
 **Area**: LLM Efficiency  
 **Keywords**: speculative decoding, tree-based drafting, adaptive tree expansion, confidence gating, inference acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/)  
 
 ## TL;DR
 

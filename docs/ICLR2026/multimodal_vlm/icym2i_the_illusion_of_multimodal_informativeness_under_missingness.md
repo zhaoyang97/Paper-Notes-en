@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bd4b9e39a014969
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/icym2i_the_illusion_of_multimodal_informativeness_under_missingness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/icym2i_the_illusion_of_multimodal_informativeness_under_missingness/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICYM2I: The Illusion of Multimodal Informativeness under Missingness
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.16953](https://arxiv.org/abs/2505.16953)  
 **Code**: [https://github.com/reAIM-Lab/ICYM2I](https://github.com/reAIM-Lab/ICYM2I)  
 **Area**: Multimodal VLM / Machine Learning Theory  
-**Keywords**: Multimodal missingness, distribution shift, Inverse Probability Weighting (IPW), information decomposition, modality valuation
+**Keywords**: Multimodal missingness, distribution shift, Inverse Probability Weighting (IPW), information decomposition, modality valuation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/icym2i_the_illusion_of_multimodal_informativeness_under_missingness/](https://en.papernotes.org/ICLR2026/multimodal_vlm/icym2i_the_illusion_of_multimodal_informativeness_under_missingness/)  
 
 ## TL;DR
 

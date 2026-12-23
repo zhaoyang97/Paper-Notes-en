@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e3c73160f1ed4a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/beyond_the_static-world_lifelong_learning_for_all-in-one_medical_image_restorati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/beyond_the_static-world_lifelong_learning_for_all-in-one_medical_image_restorati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Static-World: Lifelong Learning for All-in-One Medical Image Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_Beyond_the_Static-World_Lifelong_Learning_for_All-in-One_Medical_Image_Restoration_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: All-in-one Medical Image Restoration, Lifelong Learning, Catastrophic Forgetting, Modality Decoupling, Adversarial Balancing
+**Keywords**: All-in-one Medical Image Restoration, Lifelong Learning, Catastrophic Forgetting, Modality Decoupling, Adversarial Balancing  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/beyond_the_static-world_lifelong_learning_for_all-in-one_medical_image_restorati/](https://en.papernotes.org/CVPR2026/medical_imaging/beyond_the_static-world_lifelong_learning_for_all-in-one_medical_image_restorati/)  
 
 ## TL;DR
 To address the simultaneous "modality conflict" and "catastrophic forgetting" encountered in real-world clinical data streams for all-in-one medical image restoration (sharing one model for MRI SR, CT denoising, and PET synthesis), this paper proposes the ROME framework. It first maps different modalities to a unified Modality-Agnostic Manifold (MIDAB) via adversarial balancing, and then performs Adaptive Feature-level Consolidation (AFC) on this manifold to stabilize old knowledge, reducing average degradation after sequential training by over 10%.

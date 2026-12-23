@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0a8d135a55514764
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eigen-Agent: Adaptive Multi-Agent Scientific Reasoning with Monitor-Based RAG
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0a8d135a55514764
 **Code**: [https://github.com/tangxiangru/Eigen-1](https://github.com/tangxiangru/Eigen-1)  
 **Area**: Information Retrieval / Multi-Agent Scientific Reasoning  
 **Keywords**: Monitor-based RAG, implicit retrieval, multi-agent, scientific reasoning, hierarchical refinement, quality-aware iteration  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/](https://en.papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/)  
 
 ## TL;DR
 Eigen-Agent utilizes a triad of "token-level monitored implicit retrieval + anchor-reference hierarchical refinement + quality-aware iteration" to eliminate the "tool tax" where explicit RAG interrupts reasoning and prevents multi-agent systems from averaging strong solutions into weak ones. It achieves a state-of-the-art accuracy of 48.3% on HLE Bio/Chem Gold while reducing token usage by 53.5% and agent steps by 43.7%.

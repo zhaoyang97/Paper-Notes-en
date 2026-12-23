@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bafcfc8efb5321fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_pretraining/image_intrinsic_scale_assessment_bridging_the_gap_between_quality_and_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_pretraining/image_intrinsic_scale_assessment_bridging_the_gap_between_quality_and_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Intrinsic Scale Assessment: Bridging the Gap Between Quality and Resolution
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.06476](https://arxiv.org/abs/2502.06476)  
 **Code**: [GitHub](https://github.com/SonyResearch/IISA)  
 **Area**: LLM Pretraining
-**Keywords**: Image Quality Assessment, Intrinsic Scale, Weak Labels, Multi-Scale Perception, Subjective Annotation
+**Keywords**: Image Quality Assessment, Intrinsic Scale, Weak Labels, Multi-Scale Perception, Subjective Annotation  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_pretraining/image_intrinsic_scale_assessment_bridging_the_gap_between_quality_and_resolution/](https://en.papernotes.org/ICCV2025/llm_pretraining/image_intrinsic_scale_assessment_bridging_the_gap_between_quality_and_resolution/)  
 
 ## TL;DR
 

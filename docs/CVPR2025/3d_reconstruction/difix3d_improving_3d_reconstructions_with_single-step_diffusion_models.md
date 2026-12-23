@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e37d6e9266eb204b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01774](https://arxiv.org/abs/2503.01774)  
 **Code**: [https://research.nvidia.com/labs/toronto-ai/difix3d](https://research.nvidia.com/labs/toronto-ai/difix3d)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Reconstruction Enhancement, Diffusion Models, Artifact Removal, Novel View Synthesis, Neural Rendering
+**Keywords**: 3D Reconstruction Enhancement, Diffusion Models, Artifact Removal, Novel View Synthesis, Neural Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/](https://en.papernotes.org/CVPR2025/3d_reconstruction/difix3d_improving_3d_reconstructions_with_single-step_diffusion_models/)  
 
 ## TL;DR
 

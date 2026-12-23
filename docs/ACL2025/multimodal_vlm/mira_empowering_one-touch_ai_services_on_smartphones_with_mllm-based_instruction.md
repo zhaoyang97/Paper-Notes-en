@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 976ede8202881662
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/mira_empowering_one-touch_ai_services_on_smartphones_with_mllm-based_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/mira_empowering_one-touch_ai_services_on_smartphones_with_mllm-based_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRA: Empowering One-Touch AI Services on Smartphones with MLLM-based Instruction Recommendation
 
 **Conference**: ACL 2025  
 **arXiv**: [2509.13773](https://arxiv.org/abs/2509.13773)  
 **Code**: None  
 **Area**: Multimodal VLMs  
-**Keywords**: Multimodal Recommendation, Instruction Recommendation, Smartphone AI Services, Trie-constrained Decoding, Structured Reasoning
+**Keywords**: Multimodal Recommendation, Instruction Recommendation, Smartphone AI Services, Trie-constrained Decoding, Structured Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/mira_empowering_one-touch_ai_services_on_smartphones_with_mllm-based_instruction/](https://en.papernotes.org/ACL2025/multimodal_vlm/mira_empowering_one-touch_ai_services_on_smartphones_with_mllm-based_instruction/)  
 
 ## TL;DR
 

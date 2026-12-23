@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2cb60ef504ba240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/language-coupled_reinforcement_learning_for_multilingual_retrieval-augmented_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/language-coupled_reinforcement_learning_for_multilingual_retrieval-augmented_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-Coupled Reinforcement Learning for Multilingual Retrieval-Augmented Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.14896](https://arxiv.org/abs/2601.14896)  
 **Code**: [GitHub](https://github.com/Cherry-qwq/LcRL-Open)  
 **Area**: Reinforcement Learning  
-**Keywords**: Multilingual RAG, Reinforcement Learning, GRPO, Knowledge Bias, Knowledge Conflict
+**Keywords**: Multilingual RAG, Reinforcement Learning, GRPO, Knowledge Bias, Knowledge Conflict  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/language-coupled_reinforcement_learning_for_multilingual_retrieval-augmented_gen/](https://en.papernotes.org/ACL2026/information_retrieval/language-coupled_reinforcement_learning_for_multilingual_retrieval-augmented_gen/)  
 
 ## TL;DR
 

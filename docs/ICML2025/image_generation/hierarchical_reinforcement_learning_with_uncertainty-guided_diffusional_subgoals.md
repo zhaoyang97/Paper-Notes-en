@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbe6c44a9b363ed4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/hierarchical_reinforcement_learning_with_uncertainty-guided_diffusional_subgoals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/hierarchical_reinforcement_learning_with_uncertainty-guided_diffusional_subgoals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Reinforcement Learning with Uncertainty-Guided Diffusional Subgoals
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.21750](https://arxiv.org/abs/2505.21750)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Hierarchical Reinforcement Learning, Diffusion Models, Gaussian Processes, Subgoal Generation, Uncertainty
+**Keywords**: Hierarchical Reinforcement Learning, Diffusion Models, Gaussian Processes, Subgoal Generation, Uncertainty  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/hierarchical_reinforcement_learning_with_uncertainty-guided_diffusional_subgoals/](https://en.papernotes.org/ICML2025/image_generation/hierarchical_reinforcement_learning_with_uncertainty-guided_diffusional_subgoals/)  
 
 ## TL;DR
 

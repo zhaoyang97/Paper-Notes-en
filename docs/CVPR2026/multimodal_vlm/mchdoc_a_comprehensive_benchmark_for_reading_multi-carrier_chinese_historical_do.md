@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e7bdaa8b73a2f17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCHDoc: A Comprehensive Benchmark for Reading Multi-Carrier Chinese Historical Documents
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_MCHDoc_A_Comprehensive_Benchmark_for_Reading_Multi_Carrier_Chinese_Historical_Documents_CVPR_2026_paper.html)  
 **Code**: https://github.com/blackprotoss/MCHDoc (Release promised in the paper)  
 **Area**: Multimodal VLM / Document Recognition Benchmark  
-**Keywords**: Chinese Historical Documents, Multi-carrier OCR, Post-correction, MLLM Evaluation, Retrieval-Augmentation
+**Keywords**: Chinese Historical Documents, Multi-carrier OCR, Post-correction, MLLM Evaluation, Retrieval-Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/)  
 
 ## TL;DR
 MCHDoc organizes 15,724 high-resolution historical document images spanning over 3,000 years and six writing carriers (ancient paper, bamboo/wood slips, calligraphy rice paper, stone inscriptions, silk, and oracle bones) into a unified benchmark. Mirroring the expert workflow of "recognition followed by textual research and correction," it designs four tasks: page-level recognition, character-level recognition, pure LLM post-correction, and knowledge-base augmented post-correction. Systematic evaluation of over 20 open-source and closed-source MLLMs/LLMs reveals that even top-tier models struggle with cross-carrier generalization.

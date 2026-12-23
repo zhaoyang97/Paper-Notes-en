@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 632f641b7701bafe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Adversarial Attacks Against Unknown Disturbances via Inverse Gradient Sample
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WhFS8mxWJh](https://openreview.net/forum?id=WhFS8mxWJh)  
 **Code**: https://github.com/nimingck/IGSA  
 **Area**: Safety  
-**Keywords**: Adversarial Examples, Robust Attack, Inverse Gradient Sampling, Transferability, Unknown Disturbances
+**Keywords**: Adversarial Examples, Robust Attack, Inverse Gradient Sampling, Transferability, Unknown Disturbances  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/](https://en.papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/)  
 
 ## TL;DR
 The authors propose IGSA (Inverse Gradient Sample-based Attack), which utilizes "Inverse Gradient Sampling" to actively identify the most destructive perturbation directions within the neighborhood of an adversarial example. By performing perturbation-guided optimization along these directions, the method generates robust adversarial examples that maintain high attack success rates under various **unknown disturbances** (blur, JPEG, rotation, perspective, etc.), significantly surpassing existing methods like EOT in both theory and experimentation.

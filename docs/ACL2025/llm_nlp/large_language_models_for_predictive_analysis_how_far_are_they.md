@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: af1efd236e70b91e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Models for Predictive Analysis: How Far Are They?
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: af1efd236e70b91e
 **Code**: GitHub  
 **Area**: LLM/NLP, Benchmark Evaluation  
 **Keywords**: predictive analysis, benchmark, code generation, text analysis, text-code alignment, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/](https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_for_predictive_analysis_how_far_are_they/)  
 
 ## TL;DR
 

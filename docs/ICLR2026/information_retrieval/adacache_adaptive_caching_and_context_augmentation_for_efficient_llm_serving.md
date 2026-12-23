@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39d26571f687b2ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaCache: Adaptive Caching and Context Augmentation for Efficient LLM Serving
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Bmvx8ybDzo](https://openreview.net/forum?id=Bmvx8ybDzo)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / RAG / KV Cache / Inference Acceleration  
-**Keywords**: RAG Serving, KV Cache Reuse, Selective Recomputation, Adaptive Context, TTFT
+**Keywords**: RAG Serving, KV Cache Reuse, Selective Recomputation, Adaptive Context, TTFT  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/](https://en.papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/)  
 
 ## TL;DR
 AdaCache addresses two types of waste in RAG inference—redundant recomputation of the same text chunks and the uniform provision of top-k contexts regardless of query difficulty. It proposes "Hierarchical Caching + Attention-aware Selective Recomputation" and "Confidence-driven Adaptive Context Augmentation," reducing Time to First Token (TTFT) by 1.4$\times$ to 5.0$\times$ compared to state-of-the-art RAG caching systems across six datasets and three models while maintaining generation quality.

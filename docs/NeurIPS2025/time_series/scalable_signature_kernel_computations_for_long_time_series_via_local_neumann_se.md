@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbb94bc2f17db25a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/scalable_signature_kernel_computations_for_long_time_series_via_local_neumann_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/scalable_signature_kernel_computations_for_long_time_series_via_local_neumann_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Signature Kernel Computations for Long Time Series via Local Neumann Series Expansions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.20392](https://arxiv.org/abs/2502.20392)  
 **Code**: [https://github.com/geekbeast/powersig](https://github.com/geekbeast/powersig)  
 **Area**: Time Series
-**Keywords**: Signature Kernel, Neumann Series, Long Time Series, Goursat PDE, Kernel Methods
+**Keywords**: Signature Kernel, Neumann Series, Long Time Series, Goursat PDE, Kernel Methods  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/scalable_signature_kernel_computations_for_long_time_series_via_local_neumann_se/](https://en.papernotes.org/NeurIPS2025/time_series/scalable_signature_kernel_computations_for_long_time_series_via_local_neumann_se/)  
 
 ## TL;DR
 

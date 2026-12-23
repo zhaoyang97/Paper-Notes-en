@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: be92d8bdb23d7c5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoCode: LLMs as Problem Setters for Competitive Programming
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: be92d8bdb23d7c5a
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Code Intelligence  
 **Keywords**: Competitive Programming, Test Case Generation, Problem Generation, RLVR Verifier, Consistency Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/](https://en.papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/)  
 
 ## TL;DR
 AutoCode utilizes a "Validator-Generator-Checker(-Interactor)" closed-loop multi-agent framework to enable LLMs to generate test data for existing competitive problems with ~99% official verdict consistency. Furthermore, starting from seed problems, it automatically generates new problems recognized by Grandmasters as competition-level through "Reference vs. Brute-force" dual verification.

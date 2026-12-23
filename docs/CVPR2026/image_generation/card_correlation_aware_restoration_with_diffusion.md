@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db27c8f14ae92cdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARD: Correlation Aware Restoration with Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nezakati_CARD_Correlation_Aware_Restoration_with_Diffusion_CVPR_2026_paper.html)  
 **Code**: None (Not publicly released; based on modified DDRM codebase)  
 **Area**: Diffusion Models / Image Restoration  
-**Keywords**: Correlated Noise, Diffusion Inverse Problems, DDRM, Noise Whitening, Covariance Estimation
+**Keywords**: Correlated Noise, Diffusion Inverse Problems, DDRM, Noise Whitening, Covariance Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/](https://en.papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/)  
 
 ## TL;DR
 CARD generalizes the DDRM diffusion inverse problem solver from the "i.i.d. Gaussian noise" assumption to the "spatially correlated noise" found in real sensors. By applying the inverse square root of the covariance matrix $\Sigma^{-1/2}$ to whiten observations into i.i.d. noise, it performs DDRM closed-form updates in the whitened measurement space. The method is entirely training-free and consistently outperforms existing methods in denoising, deblurring, and super-resolution on both synthetic correlated noise and the newly collected real rolling-shutter dataset CIN-D.

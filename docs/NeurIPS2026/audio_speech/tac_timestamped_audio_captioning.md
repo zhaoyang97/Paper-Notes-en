@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: a0e3dde2cdb4c094
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAC: Timestamped Audio Captioning
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: a0e3dde2cdb4c094
 **OpenReview**: [https://openreview.net/forum?id=vn02SDACyt](https://openreview.net/forum?id=vn02SDACyt)  
 **Code**: [https://sonalkum.github.io/tacmodel/](https://sonalkum.github.io/tacmodel/)  
 **Area**: Audio & Speech
-**Keywords**: audio captioning, sound event detection, speaker diarization, multimodal temporal alignment, audio-visual foundation models
+**Keywords**: audio captioning, sound event detection, speaker diarization, multimodal temporal alignment, audio-visual foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/](https://en.papernotes.org/NeurIPS2026/audio_speech/tac_timestamped_audio_captioning/)  
 
 ## TL;DR
 Addressing the lack of fine-grained temporal grounding and frequent hallucinations in large audio-language models under polyphonic acoustic scenes, TAC synthesizes multi-granular dynamic mixtures and optimizes a timestamped audio captioner with weighted temporal and speaker losses, serving as an effective semantic bridge for multimodal reasoning.

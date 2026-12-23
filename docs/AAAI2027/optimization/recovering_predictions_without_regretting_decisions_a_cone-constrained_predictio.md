@@ -12,12 +12,16 @@ tags:
 content_hash: 98b277259e14ef8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recovering Predictions without Regretting Decisions: A Cone-constrained Prediction Recovery for Decision-Focused Learning
 
 **Conference**: AAAI2027 (acceptance reported by the authors, not independently verified)  
 **arXiv**: [2612.10859](https://arxiv.org/abs/2612.10859)  
 **Area**: Optimization  
 **Keywords**: decision-focused learning, optimality cones, prediction correction, convex quadratic programming, optimality cuts  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/](https://en.papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/)  
 
 ## TL;DR
 Cone-constrained Prediction Recovery (CPR) corrects a trained prediction head with a convex quadratic program: average squared prediction error cannot increase on the correction set, original decisions are preserved there under unique base LP solutions and strict anchoring, and five decision-focused baselines show lower test error with relatively small changes in regret.

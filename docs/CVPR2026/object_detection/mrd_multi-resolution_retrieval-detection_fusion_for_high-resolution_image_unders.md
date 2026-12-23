@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7fda1d8d63599e98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # MRD: Multi-resolution Retrieval-Detection Fusion for High-Resolution Image Understanding
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.02906](https://arxiv.org/abs/2512.02906)  
 **Code**: [yf0412/MRD](https://github.com/yf0412/MRD)  
 **Area**: Object Detection / High-Resolution Image Understanding  
-**Keywords**: High-resolution image understanding, Multimodal Large Language Models (MLLM), Retrieval-Augmented Perception, Open-vocabulary Detection, Multi-resolution Fusion, Training-free
+**Keywords**: High-resolution image understanding, Multimodal Large Language Models (MLLM), Retrieval-Augmented Perception, Open-vocabulary Detection, Multi-resolution Fusion, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/](https://en.papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/)  
 
 ## TL;DR
 

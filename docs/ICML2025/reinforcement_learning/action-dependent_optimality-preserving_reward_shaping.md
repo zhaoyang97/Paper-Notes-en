@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 13399e7d19ff660a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/action-dependent_optimality-preserving_reward_shaping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/action-dependent_optimality-preserving_reward_shaping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action-Dependent Optimality-Preserving Reward Shaping (ADOPS)
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.12611](https://arxiv.org/abs/2505.12611)  
 **Code**: [https://github.com/alirezakazemipour/PPO-RND](https://github.com/alirezakazemipour/PPO-RND) (based on this implementation)  
 **Area**: Reinforcement Learning  
-**Keywords**: reward shaping, intrinsic motivation, optimality preservation, PBRS, exploration, Montezuma's Revenge
+**Keywords**: reward shaping, intrinsic motivation, optimality preservation, PBRS, exploration, Montezuma's Revenge  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/action-dependent_optimality-preserving_reward_shaping/](https://en.papernotes.org/ICML2025/reinforcement_learning/action-dependent_optimality-preserving_reward_shaping/)  
 
 ## TL;DR
 

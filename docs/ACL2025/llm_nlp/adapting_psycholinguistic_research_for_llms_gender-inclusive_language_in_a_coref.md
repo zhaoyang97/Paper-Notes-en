@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d16b86a291bcfb94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/adapting_psycholinguistic_research_for_llms_gender-inclusive_language_in_a_coref/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/adapting_psycholinguistic_research_for_llms_gender-inclusive_language_in_a_coref/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapting Psycholinguistic Research for LLMs: Gender-Inclusive Language in a Coreference Context
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13120](https://arxiv.org/abs/2502.13120)  
 **Code**: [https://github.com/marionbartl/GIL-coref-context](https://github.com/marionbartl/GIL-coref-context)  
 **Area**: LLM (Other)  
-**Keywords**: Gender-inclusive language, Coreference resolution, LLM bias, Psycholinguistics, German
+**Keywords**: Gender-inclusive language, Coreference resolution, LLM bias, Psycholinguistics, German  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/adapting_psycholinguistic_research_for_llms_gender-inclusive_language_in_a_coref/](https://en.papernotes.org/ACL2025/llm_nlp/adapting_psycholinguistic_research_for_llms_gender-inclusive_language_in_a_coref/)  
 
 ## TL;DR
 

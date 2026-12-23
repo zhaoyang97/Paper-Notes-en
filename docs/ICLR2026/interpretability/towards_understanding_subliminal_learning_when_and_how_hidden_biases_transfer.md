@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d64272d30c93cec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding Subliminal Learning: When and How Hidden Biases Transfer
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23886](https://arxiv.org/abs/2509.23886)  
 **Code**: [GitHub](https://github.com/lmb-freiburg/divergence-tokens)  
 **Area**: Interpretability  
-**Keywords**: subliminal learning, knowledge distillation, divergence tokens, hidden bias transfer, AI safety
+**Keywords**: subliminal learning, knowledge distillation, divergence tokens, hidden bias transfer, AI safety  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer/](https://en.papernotes.org/ICLR2026/interpretability/towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer/)  
 
 ## TL;DR
 

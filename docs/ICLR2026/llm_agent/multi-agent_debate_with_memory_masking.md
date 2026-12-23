@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7296fa6a9c91ca15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Debate with Memory Masking (MAD-M²)
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7296fa6a9c91ca15
 **Code**: [https://github.com/tmlr-group/MAD-MM](https://github.com/tmlr-group/MAD-MM)  
 **Area**: LLM Agent  
 **Keywords**: Multi-agent debate, memory masking, test-time scaling, LLM reasoning, robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/](https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/)  
 
 ## TL;DR
 This paper points out that Multi-Agent Debate (MAD) can be misled by "false memories" remaining from previous rounds. It theoretically proves that MAD performance is constrained by memory quality and proposes MAD-M², which applies an "evaluate-mask" filter to the previous round's memory before each debate round, ensuring agents reason only based on reliable memories.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42fab504315e61c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/fair_generation_without_unfair_distortions_debiasing_text-to-image_generation_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/fair_generation_without_unfair_distortions_debiasing_text-to-image_generation_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Generation without Unfair Distortions: Debiasing Text-to-Image Generation with Entanglement-Free Attention
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.13298](https://arxiv.org/abs/2506.13298)  
 **Code**: Unavailable  
 **Area**: Text-to-Image Generation / Fairness
-**Keywords**: Debiasing, Attribute Disentanglement, Cross-Attention, Diffusion Models, Fairness
+**Keywords**: Debiasing, Attribute Disentanglement, Cross-Attention, Diffusion Models, Fairness  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/fair_generation_without_unfair_distortions_debiasing_text-to-image_generation_wi/](https://en.papernotes.org/ICCV2025/image_generation/fair_generation_without_unfair_distortions_debiasing_text-to-image_generation_wi/)  
 
 ## TL;DR
 

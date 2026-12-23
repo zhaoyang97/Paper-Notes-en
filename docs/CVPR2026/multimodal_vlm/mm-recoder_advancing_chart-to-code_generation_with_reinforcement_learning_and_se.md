@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c27c6e25cafec522
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mm-recoder_advancing_chart-to-code_generation_with_reinforcement_learning_and_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mm-recoder_advancing_chart-to-code_generation_with_reinforcement_learning_and_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c27c6e25cafec522
 **Code**: [https://zitiantang.github.io/MM-ReCoder](https://zitiantang.github.io/MM-ReCoder)  
 **Area**: Multi-modal VLM / Code Generation  
 **Keywords**: Chart-to-code, Reinforcement Learning, Self-correction, Multi-turn dialogue, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mm-recoder_advancing_chart-to-code_generation_with_reinforcement_learning_and_se/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mm-recoder_advancing_chart-to-code_generation_with_reinforcement_learning_and_se/)  
 
 ## TL;DR
 

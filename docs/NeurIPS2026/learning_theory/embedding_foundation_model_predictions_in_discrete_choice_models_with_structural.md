@@ -13,12 +13,16 @@ tags:
   - "Economic Consistency"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embedding Foundation Model Predictions in Discrete-Choice Models with Structural Guarantees
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.26432](https://arxiv.org/abs/2606.26432)  
 **Area**: Learning Theory  
-**Keywords**: Tabular Foundation Models, Discrete-Choice Models, Structural Guarantees, Marginal Rate of Substitution, Economic Consistency
+**Keywords**: Tabular Foundation Models, Discrete-Choice Models, Structural Guarantees, Marginal Rate of Substitution, Economic Consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/](https://en.papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/)  
 
 ## TL;DR
 To fix behavioral validity failures in tabular foundation models applied to discrete choice (such as cost-monotonicity violations and negative values of time), this paper proposes a two-stage adapter that embeds frozen foundation model predictions into a multinomial logit utility, mathematically guaranteeing the preservation of the structural marginal rate of substitution while recovering most of the accuracy advantage.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e111ef88c063661f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/joint_self-supervised_video_alignment_and_action_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/joint_self-supervised_video_alignment_and_action_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Self-Supervised Video Alignment and Action Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16832](https://arxiv.org/abs/2503.16832)  
 **Code**: [https://retrocausal.ai/research/](https://retrocausal.ai/research/)  
 **Area**: Image Segmentation
-**Keywords**: Video Alignment, Action Segmentation, Optimal Transport, Self-Supervised Learning, Gromov-Wasserstein
+**Keywords**: Video Alignment, Action Segmentation, Optimal Transport, Self-Supervised Learning, Gromov-Wasserstein  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/joint_self-supervised_video_alignment_and_action_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/joint_self-supervised_video_alignment_and_action_segmentation/)  
 
 ## TL;DR
 

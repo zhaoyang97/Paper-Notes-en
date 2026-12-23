@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6999f525833d0a9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/mind_the_hitch_dynamic_calibration_and_articulated_perception_for_autonomous_tru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/mind_the_hitch_dynamic_calibration_and_articulated_perception_for_autonomous_tru/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Hitch: Dynamic Calibration and Articulated Perception for Autonomous Trucks
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23711](https://arxiv.org/abs/2603.23711)  
 **Code**: To be open-sourced (the paper claims to release datasets, devkits, and source code)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Trucks, Dynamic Calibration, Articulated Perception, Trailer Pose Estimation, BEV Detection
+**Keywords**: Autonomous Trucks, Dynamic Calibration, Articulated Perception, Trailer Pose Estimation, BEV Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/mind_the_hitch_dynamic_calibration_and_articulated_perception_for_autonomous_tru/](https://en.papernotes.org/CVPR2026/autonomous_driving/mind_the_hitch_dynamic_calibration_and_articulated_perception_for_autonomous_tru/)  
 
 ## TL;DR
 

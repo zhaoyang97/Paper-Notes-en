@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 446a5ee3e23fdead
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/efficient_diffusion_as_low_light_enhancer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/efficient_diffusion_as_low_light_enhancer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Diffusion as Low Light Enhancer (ReDDiT)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.12346](https://arxiv.org/abs/2410.12346)  
 **Code**: Yes (Project Page)  
 **Area**: Image Restoration  
-**Keywords**: Low-light enhancement, diffusion distillation, reflectance prior, trajectory refinement, fast inference
+**Keywords**: Low-light enhancement, diffusion distillation, reflectance prior, trajectory refinement, fast inference  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/efficient_diffusion_as_low_light_enhancer/](https://en.papernotes.org/CVPR2025/image_restoration/efficient_diffusion_as_low_light_enhancer/)  
 
 ## TL;DR
 ReDDiT is proposed to distill diffusion-based low-light enhancement from 10+ steps down to 2-4 steps. By correcting fitting errors via linear extrapolation and refining trajectories with Retinex-decomposed reflectance to bridge the inference gap, it achieves state-of-the-art (SOTA) performance across 10 benchmarks in just 4 steps.

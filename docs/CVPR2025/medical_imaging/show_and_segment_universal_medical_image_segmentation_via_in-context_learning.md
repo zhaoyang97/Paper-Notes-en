@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 751d17521b2447ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/show_and_segment_universal_medical_image_segmentation_via_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/show_and_segment_universal_medical_image_segmentation_via_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Show and Segment: Universal Medical Image Segmentation via In-Context Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19359](https://arxiv.org/abs/2503.19359)  
 **Code**: None  
 **Area**: Medical Image  
-**Keywords**: Medical Image Segmentation, In-Context Learning, Universal Segmentation, Task Encoding, Few-Shot Segmentation
+**Keywords**: Medical Image Segmentation, In-Context Learning, Universal Segmentation, Task Encoding, Few-Shot Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/show_and_segment_universal_medical_image_segmentation_via_in-context_learning/](https://en.papernotes.org/CVPR2025/medical_imaging/show_and_segment_universal_medical_image_segmentation_via_in-context_learning/)  
 
 ## TL;DR
 

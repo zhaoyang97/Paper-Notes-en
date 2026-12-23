@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 664702af5542251b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Skeleton-Text Modality Gap: Diffusion-Powered Modality Alignment for Zero-shot Skeleton-based Action Recognition
 
 **Conference**: ICCV 2025  
 **arXiv**: [2411.10745](https://arxiv.org/abs/2411.10745)  
 **Code**: [https://kaist-viclab.github.io/TDSM_site](https://kaist-viclab.github.io/TDSM_site)  
 **Area**: Image Generation / Action Recognition  
-**Keywords**: Zero-shot skeleton-based action recognition, diffusion model, cross-modal alignment, Triplet Loss, skeleton-text matching
+**Keywords**: Zero-shot skeleton-based action recognition, diffusion model, cross-modal alignment, Triplet Loss, skeleton-text matching  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/](https://en.papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/)  
 
 ## TL;DR
 

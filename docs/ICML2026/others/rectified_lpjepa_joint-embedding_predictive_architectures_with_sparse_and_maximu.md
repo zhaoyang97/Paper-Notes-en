@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 157f4f35b28cc9ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectified LpJEPA: Joint-Embedding Predictive Architectures with Sparse and Maximum-Entropy Representations
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 157f4f35b28cc9ed
 **Code**: https://github.com (Author's homepage link; repository not directly provided)  
 **Area**: Self-Supervised Learning / JEPA / Sparse Representations  
 **Keywords**: JEPA, Sparse Representations, Maximum Entropy Distributions, Rectified Generalized Gaussian, Sliced Wasserstein  
+**Web**: [https://en.papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/](https://en.papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/)  
 
 ## TL;DR
 The authors generalize the "post-projection alignment to isotropic Gaussian" in LeJEPA to "post-projection alignment to a Rectified Generalized Gaussian (RGG) distribution." By utilizing rectified and truncated generalized Gaussians, they achieve explicitly controllable expected $\ell_0$ sparsity. On ImageNet-100, a ResNet encoder achieves a $85.08\%$ linear probe accuracy while maintaining $\ell_0$ sparsity at $\sim 73\%$, significantly outperforming the fully dense representations of LeJEPA.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dee6d0ca5b8c7e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiFi-Inpaint: Towards High-Fidelity Reference-Based Inpainting for Generating Detail-Preserving Human-Product Images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02210](https://arxiv.org/abs/2603.02210)  
 **Code**: [Project Page](https://correr-zhou.github.io/HiFi-Inpaint)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Reference-based Inpainting, High-Fidelity Detail Preservation, Human-Product Image Generation, High-Frequency Information Guidance, DiT
+**Keywords**: Reference-based Inpainting, High-Fidelity Detail Preservation, Human-Product Image Generation, High-Frequency Information Guidance, DiT  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/](https://en.papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/)  
 
 ## TL;DR
 

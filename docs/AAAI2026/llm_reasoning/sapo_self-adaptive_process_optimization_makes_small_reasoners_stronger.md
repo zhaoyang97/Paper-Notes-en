@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b26ee9aebd7a1379
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAPO: Self-Adaptive Process Optimization Makes Small Reasoners Stronger
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.20312](https://arxiv.org/abs/2601.20312)  
 **Code**: N/A  
 **Area**: LLM Reasoning
-**Keywords**: process supervision, self-evolution, first error detection, small language models, reasoner-verifier gap
+**Keywords**: process supervision, self-evolution, first error detection, small language models, reasoner-verifier gap  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/](https://en.papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/)  
 
 ## TL;DR
 Inspired by Error-Related Negativity (ERN) in neuroscience, this paper proposes SAPO, a self-adaptive process optimization method that replaces costly step-wise Monte Carlo rollouts with first error detection and local posterior estimation. SAPO reduces computational cost by 2–3× while enabling joint optimization of the reasoner and verifier, allowing small language models (≤2B) to outperform most self-evolution methods on mathematical and code reasoning tasks.

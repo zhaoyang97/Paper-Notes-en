@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a42edefaa0253ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluation of LLM Vulnerabilities to Being Misused for Personalized Disinformation Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.13666](https://arxiv.org/abs/2412.13666)  
 **Code**: [GitHub](https://github.com/kinit-sk/personalized-disinfo) (dataset, request required)  
 **Area**: Social Computing  
-**Keywords**: disinformation, personalization, LLM safety, safety filter, machine-generated text detection
+**Keywords**: disinformation, personalization, LLM safety, safety filter, machine-generated text detection  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/](https://en.papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/)  
 
 ## TL;DR
 This study systematically evaluates the capabilities of 6 mainstream LLMs to generate personalized disinformation, finding that most LLMs can generate high-quality personalized fake news. Furthermore, personalization requests actually reduce the trigger rate of safety filters (acting as a form of jailbreak) and slightly decrease the detectability of machine-generated texts.

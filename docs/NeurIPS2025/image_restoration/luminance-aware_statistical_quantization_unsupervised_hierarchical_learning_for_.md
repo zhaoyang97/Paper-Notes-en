@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d885513297e6602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/luminance-aware_statistical_quantization_unsupervised_hierarchical_learning_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/luminance-aware_statistical_quantization_unsupervised_hierarchical_learning_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Luminance-Aware Statistical Quantization: Unsupervised Hierarchical Learning for Illumination Enhancement
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01510](https://arxiv.org/abs/2511.01510)  
 **Code**: [GitHub](https://github.com/XYLGroup/LASQ)  
 **Area**: Low-Light Image Enhancement / Image Restoration
-**Keywords**: Low-light image enhancement, diffusion model, power-law distribution, MCMC sampling, unsupervised learning
+**Keywords**: Low-light image enhancement, diffusion model, power-law distribution, MCMC sampling, unsupervised learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/luminance-aware_statistical_quantization_unsupervised_hierarchical_learning_for_/](https://en.papernotes.org/NeurIPS2025/image_restoration/luminance-aware_statistical_quantization_unsupervised_hierarchical_learning_for_/)  
 
 ## TL;DR
 

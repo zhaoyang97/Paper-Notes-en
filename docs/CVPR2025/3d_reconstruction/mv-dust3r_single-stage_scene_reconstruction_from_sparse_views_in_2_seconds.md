@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c4135c397326886
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/) for clean math rendering, diagrams, and cross-venue search.
+
 # MV-DUSt3R(+): Single-Stage Scene Reconstruction from Sparse Views In 2 Seconds
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06974](https://arxiv.org/abs/2412.06974)  
 **Code**: [https://mv-dust3rp.github.io/](https://mv-dust3rp.github.io/) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multi-View Reconstruction, Pose-Free Reconstruction, Feed-Forward Networks, Gaussian Splatting, Novel View Synthesis
+**Keywords**: Multi-View Reconstruction, Pose-Free Reconstruction, Feed-Forward Networks, Gaussian Splatting, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/](https://en.papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/)  
 
 ## TL;DR
 MV-DUSt3R proposes a single-stage feed-forward network to jointly process an arbitrary number of pose-free input views via multi-view decoder blocks. It completely eliminates the global optimization required by DUSt3R, achieving scene reconstruction 48–78 times faster than DUSt3R while reducing the Chamfer Distance by 1.6–3.2 times. Furthermore, MV-DUSt3R+ introduces cross-reference-view attention blocks, further improving reconstruction quality in large-scale scenes.

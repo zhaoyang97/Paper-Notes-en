@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc1457605f3bbe2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nerfify: A Multi-Agent Framework for Turning NeRF Papers into Code
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00805](https://arxiv.org/abs/2603.00805)  
 **Code**: Coming Soon  
 **Area**: LLM Agent  
-**Keywords**: NeRF, paper-to-code, multi-agent, code synthesis, context-free grammar
+**Keywords**: NeRF, paper-to-code, multi-agent, code synthesis, context-free grammar  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/](https://en.papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/)  
 
 ## TL;DR
 Ours proposes Nerfify, a multi-agent framework that automatically converts NeRF papers into trainable Nerfstudio plug-in code through context-free grammar constraints, Graph of Thoughts code synthesis, and compositional citation recovery. It achieves a 100% execution rate on a 30-paper benchmark, with visual quality differing from expert implementations by only $\pm 0.5$ dB PSNR.

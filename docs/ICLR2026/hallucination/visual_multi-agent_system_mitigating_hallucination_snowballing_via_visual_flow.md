@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65ac033ead4590cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Multi-Agent System: Mitigating Hallucination Snowballing via Visual Flow
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ii4HBlERix](https://openreview.net/forum?id=Ii4HBlERix)  
 **Code**: https://github.com/YU-deep/ViF.git  
 **Area**: Multimodal VLM / Agent / Hallucination Mitigation  
-**Keywords**: Multi-Agent Systems, Visual Hallucination, Hallucination Snowballing, Visual Relay Tokens, Attention Reallocation
+**Keywords**: Multi-Agent Systems, Visual Hallucination, Hallucination Snowballing, Visual Relay Tokens, Attention Reallocation  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/](https://en.papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/)  
 
 ## TL;DR
 This paper identifies "hallucination snowballing" in VLM Multi-Agent Systems (MAS)—where a visual misjudgment by one agent is progressively amplified by subsequent agents via pure text streams. Through turn-wise, layer-wise, and token-level attention analysis, the authors locate "middle-layer unimodal visual tokens" as the critical carriers of visual evidence. They propose ViF: establishing an additional "visual flow" between agents using these visual relay tokens combined with attention reallocation. This model-agnostic approach mitigates snowballing and achieves consistent 2.4–3.8% improvements across 8 benchmarks, 4 MAS structures, and 10 backbones.

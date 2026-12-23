@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fedc9b98bce9368c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # RedSage: A Cybersecurity Generalist LLM
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.22159](https://arxiv.org/abs/2601.22159)  
 **Code**: [GitHub](https://github.com/AraLabs-AI/RedSage) (Open-source data + model + code)  
 **Area**: AI Security / Cybersecurity  
-**Keywords**: Cybersecurity LLM, Continual Pre-training, Agentic data augmentation, Security evaluation benchmark
+**Keywords**: Cybersecurity LLM, Continual Pre-training, Agentic data augmentation, Security evaluation benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/](https://en.papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/)  
 
 ## TL;DR
 

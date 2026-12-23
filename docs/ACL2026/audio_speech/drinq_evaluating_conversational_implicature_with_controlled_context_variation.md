@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12679ede43ba565e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/drinq_evaluating_conversational_implicature_with_controlled_context_variation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/drinq_evaluating_conversational_implicature_with_controlled_context_variation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRInQ: Evaluating Conversational Implicature with Controlled Context Variation
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.24267](https://arxiv.org/abs/2605.24267)  
 **Code**: https://github.com/hjarai/drinq  
 **Area**: Pragmatic Inference / LLM Evaluation  
-**Keywords**: Conversational implicature, pragmatic inference, context control, speech acts, LLM evaluation
+**Keywords**: Conversational implicature, pragmatic inference, context control, speech acts, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/drinq_evaluating_conversational_implicature_with_controlled_context_variation/](https://en.papernotes.org/ACL2026/audio_speech/drinq_evaluating_conversational_implicature_with_controlled_context_variation/)  
 
 ## TL;DR
 DRInQ constructs a conversational implicature evaluation set by fixing question surface forms and systematically varying contexts. It discovers that while LLMs can generate plausible pragmatic scenarios, they often over-interpret context during inference, resulting in lower consistency compared to human judgment.

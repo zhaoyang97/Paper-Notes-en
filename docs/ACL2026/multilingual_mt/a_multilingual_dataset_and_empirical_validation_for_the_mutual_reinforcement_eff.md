@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46c251bcbdf1ec23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/a_multilingual_dataset_and_empirical_validation_for_the_mutual_reinforcement_eff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/a_multilingual_dataset_and_empirical_validation_for_the_mutual_reinforcement_eff/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Multilingual Dataset and Empirical Validation for the Mutual Reinforcement Effect in Information Extraction
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2407.10953](https://arxiv.org/abs/2407.10953)  
 **Code**: [GitHub/HuggingFace](https://ganchengguang.github.io/MRE/)  
 **Area**: Information Extraction / Multilingual NLP  
-**Keywords**: Mutual Reinforcement Effect, Multilingual Information Extraction, Word-level/Text-level Joint Modeling, Dataset Construction, LLM-assisted Translation
+**Keywords**: Mutual Reinforcement Effect, Multilingual Information Extraction, Word-level/Text-level Joint Modeling, Dataset Construction, LLM-assisted Translation  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/a_multilingual_dataset_and_empirical_validation_for_the_mutual_reinforcement_eff/](https://en.papernotes.org/ACL2026/multilingual_mt/a_multilingual_dataset_and_empirical_validation_for_the_mutual_reinforcement_eff/)  
 
 ## TL;DR
 

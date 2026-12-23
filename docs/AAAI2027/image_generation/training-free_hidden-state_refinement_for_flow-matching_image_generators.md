@@ -14,12 +14,16 @@ tags:
 content_hash: 4262577e819dba0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_generation/training-free_hidden-state_refinement_for_flow-matching_image_generators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_generation/training-free_hidden-state_refinement_for_flow-matching_image_generators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Hidden-State Refinement for Flow-Matching Image Generators
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors, not independently verified)  
 **arXiv**: [2608.29160](https://arxiv.org/abs/2608.29160)  
 **Area**: Image Generation  
 **Keywords**: flow matching, text-to-image, hidden-state refinement, test-time compute, Loop Guidance  
+**Web**: [https://en.papernotes.org/AAAI2027/image_generation/training-free_hidden-state_refinement_for_flow-matching_image_generators/](https://en.papernotes.org/AAAI2027/image_generation/training-free_hidden-state_refinement_for_flow-matching_image_generators/)  
 
 ## TL;DR
 

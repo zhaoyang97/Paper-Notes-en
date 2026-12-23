@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 216c147c48be98e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimation of Stochastic Optimal Transport Maps
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.09499](https://arxiv.org/abs/2512.09499)  
 **Code**: None  
 **Area**: Optimal Transport / Statistical Learning Theory
-**Keywords**: Stochastic OT maps, transport error, finite-sample estimation, robust statistics, Markov kernels
+**Keywords**: Stochastic OT maps, transport error, finite-sample estimation, robust statistics, Markov kernels  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/](https://en.papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/)  
 
 ## TL;DR
 This paper introduces a transport error metric $\mathcal{E}_p$ for stochastic OT maps, decomposed into an optimality gap and a feasibility gap. Under minimal assumptions that require neither the existence nor uniqueness of a Brenier map, a computationally efficient rounding estimator is constructed that achieves a near-optimal convergence rate of $\tilde{O}(n^{-1/(d+2p)})$. The framework is further extended to Hölder-continuous kernels and adversarially corrupted data, establishing the first general theory for OT map estimation.

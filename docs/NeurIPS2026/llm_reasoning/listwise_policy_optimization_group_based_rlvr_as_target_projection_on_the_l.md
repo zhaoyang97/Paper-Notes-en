@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: d7080dd5b31a2bfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Listwise Policy Optimization: Group-based RLVR as Target-Projection on the LLM Response Simplex
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: d7080dd5b31a2bfa
 **Paper**: [https://arxiv.org/abs/2605.06139](https://arxiv.org/abs/2605.06139)  
 **Code**: [https://github.com/CheemsWang/LPO](https://github.com/CheemsWang/LPO)  
 **Area**: Reasoning  
-**Keywords**: reinforcement learning, verifiable rewards, group relative policy optimization, response simplex, listwise policy optimization
+**Keywords**: reinforcement learning, verifiable rewards, group relative policy optimization, response simplex, listwise policy optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ tags:
   - "Representation Geometry"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Steering Vector: Flow-based Activation Steering for Inference-Time Intervention
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=4edRXBSyRO](https://openreview.net/forum?id=4edRXBSyRO)  
 **Code**: [https://github.com/flas-ai/FLAS](https://github.com/flas-ai/FLAS)  
 **Area**: Interpretability  
-**Keywords**: Activation Steering, Flow Matching, Ordinary Differential Equations, Inference-Time Intervention, Representation Geometry
+**Keywords**: Activation Steering, Flow Matching, Ordinary Differential Equations, Inference-Time Intervention, Representation Geometry  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/](https://en.papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/)  
 
 ## TL;DR
 By reformulating inference-time intervention from static position-invariant additions into continuous-time velocity field transport conditioned on natural language concepts, FLAS becomes the first learned steering method to consistently outperform in-context prompting on AxBench while uncovering the curved, multi-step, position-dependent geometry of activation space.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a606413a40a90c13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/rethinking_epistemic_and_aleatoric_uncertainty_for_active_open-set_annotation_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/rethinking_epistemic_and_aleatoric_uncertainty_for_active_open-set_annotation_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Epistemic and Aleatoric Uncertainty for Active Open-Set Annotation: An Energy-Based Approach
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19691](https://arxiv.org/abs/2502.19691)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: Other  
-**Keywords**: Active Learning, Open-Set Annotation, Epistemic Uncertainty, Aleatoric Uncertainty, Energy-Based Models
+**Keywords**: Active Learning, Open-Set Annotation, Epistemic Uncertainty, Aleatoric Uncertainty, Energy-Based Models  
+**Web**: [https://en.papernotes.org/CVPR2025/others/rethinking_epistemic_and_aleatoric_uncertainty_for_active_open-set_annotation_an/](https://en.papernotes.org/CVPR2025/others/rethinking_epistemic_and_aleatoric_uncertainty_for_active_open-set_annotation_an/)  
 
 ## TL;DR
 

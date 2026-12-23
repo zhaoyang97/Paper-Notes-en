@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 998ad8eb33f315b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASFactory: A Graph-centric Framework for Orchestrating LLM-Based Multi-Agent Systems with Vibe Graphing
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.06007](https://arxiv.org/abs/2603.06007)  
 **Code**: https://github.com/BUPT-GAMMA/MASFactory (Available)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent Orchestration, Vibe Graphing, Computational Graph, Human-AI Collaboration, Context Adaptation
+**Keywords**: Multi-agent Orchestration, Vibe Graphing, Computational Graph, Human-AI Collaboration, Context Adaptation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/](https://en.papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/)  
 
 ## TL;DR
 MASFactory models LLM Multi-Agent Systems (MAS) as Node/Edge computational graphs and introduces the "Vibe Graphing" three-stage pipeline (Role Assignment → Structure Design → Semantic Completion) to compile natural language intent into executable MAS workflows. It provides Context/Message Adapters, ComposedGraph templates for reuse, and VS Code visualization. On 7 benchmarks, it replicates 5 representative MAS with comparable or superior performance; end-to-end Vibe Graphing reduces ChatDev's 1,511 lines of code to 45 lines, with API costs an order of magnitude lower than Vibe Coding.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 466e2ccb44cf4873
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRAPHITE: Graph Homophily Booster — Reimagining the Role of Discrete Features in Heterophilic Graph Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07256](https://arxiv.org/abs/2602.07256)  
 **Code**: [https://github.com/q-rz/ICLR26-GRAPHITE](https://github.com/q-rz/ICLR26-GRAPHITE)  
 **Area**: Graph Learning  
-**Keywords**: heterophilic graph, homophily boosting, graph transformation, feature nodes, GNN
+**Keywords**: heterophilic graph, homophily boosting, graph transformation, feature nodes, GNN  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili/](https://en.papernotes.org/ICLR2026/graph_learning/graph_homophily_booster_reimagining_the_role_of_discrete_features_in_heterophili/)  
 
 ## TL;DR
 Ours proposes GRAPHITE, a non-learning graph transformation method that **directly boosts graph homophily** by introducing "feature nodes" as hubs to indirectly connect nodes sharing common features. It addresses the heterophily problem by "modifying graph structure" rather than "modifying GNN architecture" for the first time, significantly outperforming 27 SOTA methods on difficult benchmarks such as Actor.

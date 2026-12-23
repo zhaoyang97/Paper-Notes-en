@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e3081f06b62b6ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/hierarchical_reinforcement_learning_with_targeted_causal_interventions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/hierarchical_reinforcement_learning_with_targeted_causal_interventions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Reinforcement Learning with Targeted Causal Interventions
 
 **Conference**: ICML2025  
 **arXiv**: [2507.04373](https://arxiv.org/abs/2507.04373)  
 **Code**: [GitHub](https://github.com/sadegh16/HRC)  
 **Area**: Reinforcement Learning  
-**Keywords**: Hierarchical Reinforcement Learning, Causal Discovery, Subgoal Structure, Intervention Sampling, Long-Horizon Sparse Rewards
+**Keywords**: Hierarchical Reinforcement Learning, Causal Discovery, Subgoal Structure, Intervention Sampling, Long-Horizon Sparse Rewards  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/hierarchical_reinforcement_learning_with_targeted_causal_interventions/](https://en.papernotes.org/ICML2025/reinforcement_learning/hierarchical_reinforcement_learning_with_targeted_causal_interventions/)  
 
 ## TL;DR
 

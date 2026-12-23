@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4fec247d177aa0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/sciarena_an_open_evaluation_platform_for_non-verifiable_scientific_literature-gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/sciarena_an_open_evaluation_platform_for_non-verifiable_scientific_literature-gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciArena: An Open Evaluation Platform for Non-Verifiable Scientific Literature-Grounded Tasks
 
 **Conference**: NeurIPS 2025 (Datasets & Benchmarks Track, Spotlight)
 **arXiv**: [2507.01001](https://arxiv.org/abs/2507.01001)  
 **Code**: Available  
 **Area**: LLM Evaluation  
-**Keywords**: scientific literature evaluation, foundation models, human preference, Chatbot Arena, meta-benchmark
+**Keywords**: scientific literature evaluation, foundation models, human preference, Chatbot Arena, meta-benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/sciarena_an_open_evaluation_platform_for_non-verifiable_scientific_literature-gr/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/sciarena_an_open_evaluation_platform_for_non-verifiable_scientific_literature-gr/)  
 
 ## TL;DR
 SciArena is a community-driven open evaluation platform for scientific literature tasks. It adopts a Chatbot Arena-style human preference voting paradigm to rank 47 foundation models, collecting over 20,000 votes, and releases SciArena-Eval as a meta-benchmark for assessing the ability of automated evaluation systems to judge answer quality on literature-grounded tasks.

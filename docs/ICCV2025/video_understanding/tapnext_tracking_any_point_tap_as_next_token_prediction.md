@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81fdedba9b6cf8b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/tapnext_tracking_any_point_tap_as_next_token_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/tapnext_tracking_any_point_tap_as_next_token_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAPNext: Tracking Any Point (TAP) as Next Token Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.05579](https://arxiv.org/abs/2504.05579)  
 **Code**: [https://tap-next.github.io/](https://tap-next.github.io/)  
 **Area**: Video Understanding  
-**Keywords**: Point Tracking, Next Token Prediction, Online Tracking, Occlusion Handling, TAP
+**Keywords**: Point Tracking, Next Token Prediction, Online Tracking, Occlusion Handling, TAP  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/tapnext_tracking_any_point_tap_as_next_token_prediction/](https://en.papernotes.org/ICCV2025/video_understanding/tapnext_tracking_any_point_tap_as_next_token_prediction/)  
 
 ## TL;DR
 

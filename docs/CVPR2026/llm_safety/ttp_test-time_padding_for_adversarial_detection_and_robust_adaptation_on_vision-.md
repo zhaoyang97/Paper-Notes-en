@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0ade7ea87a17bd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTP: Test-Time Padding for Adversarial Detection and Robust Adaptation on Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TTP_Test-Time_Padding_for_Adversarial_Detection_and_Robust_Adaptation_on_CVPR_2026_paper.html)  
 **Code**: https://github.com/lizhiwei23/TTP  
 **Area**: Safety  
-**Keywords**: Adversarial Defense, CLIP, Test-Time Adaptation, Adversarial Detection, Vision-Language Models
+**Keywords**: Adversarial Defense, CLIP, Test-Time Adaptation, Adversarial Detection, Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/](https://en.papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/)  
 
 ## TL;DR
 TTP introduces a "detect-then-adapt" test-time defense for CLIP. It distinguishes clean from adversarial images based on the **cosine similarity shift of feature embeddings before and after image padding**. Clean samples are output directly, while adversarial samples utilize a single-step trainable padding combined with a similarity-aware weighted ensemble to recover attention disrupted by perturbations. This significantly enhances adversarial robustness without retraining or compromising clean accuracy.

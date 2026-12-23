@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d24f71188f2b4a9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/can_large_language_models_detect_errors_in_long_chain-of-thought_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/can_large_language_models_detect_errors_in_long_chain-of-thought_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Large Language Models Detect Errors in Long Chain-of-Thought Reasoning?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19361](https://arxiv.org/abs/2502.19361)  
 **Code**: [https://github.com/OpenStellarTeam/DeltaBench](https://github.com/OpenStellarTeam/DeltaBench)  
 **Area**: LLM Reasoning  
-**Keywords**: Long Chain-of-Thought, Error Detection, Process Reward Model (PRM), Critic Model, o1-like Model
+**Keywords**: Long Chain-of-Thought, Error Detection, Process Reward Model (PRM), Critic Model, o1-like Model  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/can_large_language_models_detect_errors_in_long_chain-of-thought_reasoning/](https://en.papernotes.org/ACL2025/llm_reasoning/can_large_language_models_detect_errors_in_long_chain-of-thought_reasoning/)  
 
 ## TL;DR
 This paper introduces DeltaBench, the first benchmark dataset to systematically evaluate the quality of long CoT reasoning in o1-like models and the error detection capabilities of existing LLMs/PRMs. Through fine-grained human annotation of 1,236 samples, it reveals a sobering reality: o1-like models exhibit approximately 27% reasoning redundancy, 67.8% ineffective reflections, and even the strongest critic model, GPT-4-turbo-128k, achieves only an F1 score of 40.8%.

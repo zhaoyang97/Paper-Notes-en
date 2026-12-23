@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 1e60366be0f29bab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Information-Theoretic Framework For Optimizing Experimental Design To Distinguish Probabilistic Neural Codes
 
 **Conference**: ICLR 2026  
@@ -21,7 +24,8 @@ content_hash: 1e60366be0f29bab
 **Code**: [https://github.com/walkerlab/information-gap-probabilistic-neural-codes](https://github.com/walkerlab/information-gap-probabilistic-neural-codes)  
 **Authors**: Po-Chen Kuo, Edgar Y. Walker (University of Washington)  
 **Area**: Computational Neuroscience — Probabilistic neural coding, Bayesian perception, experimental design optimization  
-**Keywords**: Information Gap, Probabilistic coding hypothesis, Likelihood coding, Posterior coding, Optimal experimental design
+**Keywords**: Information Gap, Probabilistic coding hypothesis, Likelihood coding, Posterior coding, Optimal experimental design  
+**Web**: [https://en.papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/](https://en.papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/)  
 
 ## TL;DR
 

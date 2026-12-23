@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b1e6997c58db6aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/tri-subspaces_disentanglement_for_multimodal_sentiment_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/tri-subspaces_disentanglement_for_multimodal_sentiment_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tri-Subspaces Disentanglement for Multimodal Sentiment Analysis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19585](https://arxiv.org/abs/2602.19585)  
 **Code**: None  
 **Area**: Speech/Audio  
-**Keywords**: Multimodal Sentiment Analysis, Tri-Subspaces Disentanglement, Cross-Attention Fusion, Pairwise Shared, HSIC
+**Keywords**: Multimodal Sentiment Analysis, Tri-Subspaces Disentanglement, Cross-Attention Fusion, Pairwise Shared, HSIC  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/tri-subspaces_disentanglement_for_multimodal_sentiment_analysis/](https://en.papernotes.org/CVPR2026/audio_speech/tri-subspaces_disentanglement_for_multimodal_sentiment_analysis/)  
 
 ## TL;DR
 

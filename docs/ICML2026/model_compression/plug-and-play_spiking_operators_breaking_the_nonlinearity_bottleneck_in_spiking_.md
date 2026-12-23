@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d891da6b2710866c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Spiking Operators: Breaking the Nonlinearity Bottleneck in Spiking Transformers
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.20289](https://arxiv.org/abs/2605.20289)  
 **Code**: Not yet public  
 **Area**: Model Compression / Spiking Neural Networks / ANN-to-SNN / Neuromorphic Hardware  
-**Keywords**: Spiking Neural Networks, Transformer Nonlinear Operators, ANN-to-SNN Conversion, LIF Neurons, Training-free
+**Keywords**: Spiking Neural Networks, Transformer Nonlinear Operators, ANN-to-SNN Conversion, LIF Neurons, Training-free  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/](https://en.papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/)  
 
 ## TL;DR
 The authors decompose the three most difficult nonlinear operators in Transformers (Softmax, SiLU, RMSNorm) into three common primitives: "division / exponential / $\ell_2$ norm." These are implemented as spike-friendly modules using LIF neuron group computation and shift-scaling, which can be assembled like building blocks back into the original operators. This plug-and-play approach requires no fine-tuning and integrates directly into existing ANN-to-SNN pipelines, resulting in $<1\%$ accuracy loss for models like LLaMA-3-8B / Qwen3-8B / BERT.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3fb983f3e1045734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaleLSD: Scalable Deep Line Segment Detection Streamlined
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.09369](https://arxiv.org/abs/2506.09369)  
 **Code**: [https://github.com/ant-research/scalelsd](https://github.com/ant-research/scalelsd)  
 **Area**: Self-Supervised Learning / Low-Level Vision  
-**Keywords**: Line Segment Detection, Self-Supervised Learning, HAT Field, Large-Scale Training, Pseudo-Labeling
+**Keywords**: Line Segment Detection, Self-Supervised Learning, HAT Field, Large-Scale Training, Pseudo-Labeling  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/](https://en.papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/)  
 
 ## TL;DR
 

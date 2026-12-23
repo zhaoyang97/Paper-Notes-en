@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c78777153c206437
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coarse Correspondences Boost Spatial-Temporal Reasoning in Multimodal Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.00754](https://arxiv.org/abs/2408.00754)  
 **Code**: [GitHub](https://coarse-correspondence.github.io)  
 **Area**: Video Understanding  
-**Keywords**: Multimodal Large Language Models, Spatial-Temporal Reasoning, Visual Prompting, Object Tracking, 3D Scene Understanding
+**Keywords**: Multimodal Large Language Models, Spatial-Temporal Reasoning, Visual Prompting, Object Tracking, 3D Scene Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/](https://en.papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/)  
 
 ## TL;DR
 This paper proposes Coarse Correspondences, a lightweight, training-free visual prompting method. By overlaying coarse-grained instance correspondence markers obtained from object tracking onto image frames, it significantly enhances the spatial-temporal reasoning capabilities of MLLMs, achieving improvements of +20.5% on ScanQA, +9.7% on OpenEQA, +6.0% on EgoSchema, and +11% on R2R navigation.

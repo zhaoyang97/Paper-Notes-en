@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca80833f915604a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # RADE: Random Add-Drop Edge as a Regularizer
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00757](https://arxiv.org/abs/2606.00757)  
 **Code**: https://github.com/Danial-sb/RADE  
 **Area**: Graph Learning / GNN Regularization  
-**Keywords**: GNN Regularization, Overfitting, Over-squashing, Random Graph Augmentation, Training-Inference Alignment
+**Keywords**: GNN Regularization, Overfitting, Over-squashing, Random Graph Augmentation, Training-Inference Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/](https://en.papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/)  
 
 ## TL;DR
 RADE simultaneously performs random edge deletion and addition during GNN training, aligns training and inference through "expectation-preserving" aggregation correction, and adaptively tunes add/drop rates using GradNorm, allowing a single augmentation to mitigate both overfitting and over-squashing.

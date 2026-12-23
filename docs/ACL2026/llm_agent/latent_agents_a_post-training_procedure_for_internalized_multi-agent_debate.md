@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14d4e3c3ee4a9b1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Agents: A Post-Training Procedure for Internalized Multi-Agent Debate
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.24881](https://arxiv.org/abs/2604.24881)  
 **Code**: https://github.com/johnsk95/latent_agents  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Debate, Knowledge Distillation, Activation Steering, Agent Subspace, GRPO
+**Keywords**: Multi-Agent Debate, Knowledge Distillation, Activation Steering, Agent Subspace, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/](https://en.papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/)  
 
 ## TL;DR
 The Internalized Multi-Agent Debate (IMAD) framework is proposed, utilizing a two-stage post-training pipeline (SFT + GRPO) to "internalize" multi-agent debate into a single LLM. This approach reduces token consumption by up to 93% and demonstrates through activation steering that the internalized model retains separable and controllable "agent subspaces" within its latent space.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b59189cd2e04151b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegGS: Unposed Sparse Views Gaussian Splatting with 3DGS Registration
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.08136](https://arxiv.org/abs/2507.08136)  
 **Code**: [Project Page](https://3dagentworld.github.io/reggs/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, pose-free reconstruction, sparse views, optimal transport, Gaussian registration
+**Keywords**: 3D Gaussian Splatting, pose-free reconstruction, sparse views, optimal transport, Gaussian registration  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/](https://en.papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/)  
 
 ## TL;DR
 

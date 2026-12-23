@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b26330498161a58c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/kindle_knowledge-guided_distillation_for_prior-free_gene_regulatory_network_infe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/kindle_knowledge-guided_distillation_for_prior-free_gene_regulatory_network_infe/) for clean math rendering, diagrams, and cross-venue search.
+
 # KINDLE: Knowledge-Guided Distillation for Prior-Free Gene Regulatory Network Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.09664](https://arxiv.org/abs/2505.09664)  
 **Code**: To be confirmed  
 **Area**: Model Compression
-**Keywords**: Gene Regulatory Network, knowledge distillation, Prior-Free Inference, Temporal Attention, Single-Cell RNA-seq
+**Keywords**: Gene Regulatory Network, knowledge distillation, Prior-Free Inference, Temporal Attention, Single-Cell RNA-seq  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/kindle_knowledge-guided_distillation_for_prior-free_gene_regulatory_network_infe/](https://en.papernotes.org/NeurIPS2025/model_compression/kindle_knowledge-guided_distillation_for_prior-free_gene_regulatory_network_infe/)  
 
 ## TL;DR
 

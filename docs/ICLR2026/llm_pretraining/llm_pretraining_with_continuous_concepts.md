@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d7572084852ec4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Pretraining with Continuous Concepts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wTGcb3DxOn](https://openreview.net/forum?id=wTGcb3DxOn)  
 **Code**: No public code available  
 **Area**: LLM Pretraining  
-**Keywords**: Continuous Concepts, Sparse Autoencoders, Next-Token Prediction, Weak-to-Strong Supervision, Interpretable Pretraining
+**Keywords**: Continuous Concepts, Sparse Autoencoders, Next-Token Prediction, Weak-to-Strong Supervision, Interpretable Pretraining  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/](https://en.papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/)  
 
 ## TL;DR
 

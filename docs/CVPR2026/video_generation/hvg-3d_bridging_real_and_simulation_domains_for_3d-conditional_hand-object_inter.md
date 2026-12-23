@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9a9a3091ac39f87b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/) for clean math rendering, diagrams, and cross-venue search.
+
 # HVG-3D: Bridging Real and Simulation Domains for 3D-Conditional Hand-Object Interaction Video Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_HVG-3D_Bridging_Real_and_Simulation_Domains_for_3D-Conditional_Hand-Object_Interaction_CVPR_2026_paper.html)  
 **Area**: Video Generation / Diffusion Models / Hand-Object Interaction  
 **Keywords**: Hand-Object Interaction Video Generation, 3D ControlNet, Point Cloud Conditions, CogVideoX, Sim-to-Real  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/](https://en.papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/)  
 
 ## TL;DR
 HVG-3D connects a ControlNet, which accepts 3D point cloud sequences and 3D tracking signals, to an image-to-video diffusion model (CogVideoX-5B-I2V). Equipped with a hybrid data pipeline that constructs conditions from both real videos and simulators, the model generates geometrically accurate and temporally coherent hand-object interaction (HOI) videos driven by simulation data, achieving SOTA performance on TASTE-Rob.

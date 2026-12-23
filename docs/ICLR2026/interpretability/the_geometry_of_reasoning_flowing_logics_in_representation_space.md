@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef88c96094906faa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/the_geometry_of_reasoning_flowing_logics_in_representation_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/the_geometry_of_reasoning_flowing_logics_in_representation_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Geometry of Reasoning: Flowing Logics in Representation Space
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.09782](https://arxiv.org/abs/2510.09782)  
 **Code**: Available (see paper)  
 **Area**: LLM Interpretability / Reasoning Mechanisms  
-**Keywords**: Reasoning Geometry, Representation Flow, Logical Invariants, LLM Interpretability, Concept Space
+**Keywords**: Reasoning Geometry, Representation Flow, Logical Invariants, LLM Interpretability, Concept Space  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/the_geometry_of_reasoning_flowing_logics_in_representation_space/](https://en.papernotes.org/ICLR2026/interpretability/the_geometry_of_reasoning_flowing_logics_in_representation_space/)  
 
 ## TL;DR
 

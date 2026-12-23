@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a0a9c5187f747bab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Developmental Federated Tuning: A Cognitive-Inspired Paradigm for Efficient LLM Adaptation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a0a9c5187f747bab
 **Code**: To be confirmed  
 **Area**: Federated Fine-Tuning / LLM Efficient Adaptation  
 **Keywords**: Federated Fine-Tuning, LoRA, Progressive Training, Curriculum Learning, Edge Devices, Layer Fusion  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/](https://en.papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/)  
 
 ## TL;DR
 DEVFT decomposes federated fine-tuning into "small-to-large" developmental stages, growing from a compact sub-model to a full LLM. By employing de-conflicting layer grouping and differential layer fusion to enable cross-stage knowledge transfer, it achieves 4.59× convergence acceleration, 10.67× communication savings, and a 9.07% average performance improvement on edge devices.

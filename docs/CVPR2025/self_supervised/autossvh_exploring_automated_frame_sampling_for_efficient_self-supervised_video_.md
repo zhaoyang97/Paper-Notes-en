@@ -10,11 +10,16 @@ tags:
 date: 2026-05-08
 content_hash: d6185d0802c6f963
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoSSVH: Automated Frame Sampling for Self-Supervised Video Hashing
 
 **Conference**: CVPR 2025  
 **Institution**: Harbin Institute of Technology (Shenzen) / Tsinghua University / Peng Cheng Laboratory  
 **Keywords**: Video Hashing, Frame Sampling, Gumbel-Softmax, Gradient Reversal, Self-Supervised  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_/](https://en.papernotes.org/CVPR2025/self_supervised/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_/)  
 
 ## Background & Motivation
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4bab2ad13f2b6a65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Label Prediction Heads for Studying Memorization in Deep Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qBknFL81JO](https://openreview.net/forum?id=qBknFL81JO)  
 **Code**: https://github.com/MarlonBecker/RandomLabelHeads  
 **Area**: Learning Theory / Generalization and Memorization  
-**Keywords**: Memorization, Rademacher Complexity, Generalization, Regularization, Probing
+**Keywords**: Memorization, Rademacher Complexity, Generalization, Regularization, Probing  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/](https://en.papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/)  
 
 ## TL;DR
 A "random label prediction head" (RLP-head) is attached in parallel to the original task head to predict randomly assigned labels for each sample. The accuracy of this head serves as an empirical proxy for Rademacher complexity to measure memorization. Based on this, a regularization term is designed to suppress memorization. Results show that "reducing memorization" improves generalization on sufficiently sampled datasets but hurts it on under-sampled ones, directly challenging the traditional assumption that "overfitting equals memorization."

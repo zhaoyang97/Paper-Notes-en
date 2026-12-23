@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 747bc727a86b15dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bures-Wasserstein Flow Matching for Graph Generation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 747bc727a86b15dd
 **Code**: To be confirmed  
 **Area**: Graph Generation / Flow Matching  
 **Keywords**: Graph Generation, Flow Matching, Optimal Transport, Bures-Wasserstein, Markov Random Fields  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/](https://en.papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/)  
 
 ## TL;DR
 Addressing the issue where existing graph diffusion/flow models "decouple nodes and edges for independent linear interpolation," leading to non-smooth probability paths and convergence difficulties, this paper models graphs as coupled colored Gaussian systems using Markov Random Fields (MRF). By constructing smooth, closed-form, simulation-free probability paths based on Bures-Wasserstein (BW) displacement between graph distributions, the proposed BWFlow framework achieves superior performance, faster convergence, and highly efficient sampling in planar graph and molecular generation.

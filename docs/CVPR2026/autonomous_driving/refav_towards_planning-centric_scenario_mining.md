@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4210e282f3c0473
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/refav_towards_planning-centric_scenario_mining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/refav_towards_planning-centric_scenario_mining/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefAV: Towards Planning-Centric Scenario Mining
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Davidson_RefAV_Towards_Planning-Centric_Scenario_Mining_CVPR_2026_paper.html)  
 **Code**: Yes (The paper states it is open-sourced on GitHub and Argoverse, though no specific URL is provided in the text)  
 **Area**: Autonomous Driving / Scenario Mining / Referring Tracking  
-**Keywords**: Scenario Mining, Referring Multi-Object Tracking, Program Synthesis, Argoverse 2, VLM
+**Keywords**: Scenario Mining, Referring Multi-Object Tracking, Program Synthesis, Argoverse 2, VLM  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/refav_towards_planning-centric_scenario_mining/](https://en.papernotes.org/CVPR2026/autonomous_driving/refav_towards_planning-centric_scenario_mining/)  
 
 ## TL;DR
 This paper reformulates the task of "retrieving safety-critical scenarios from massive autonomous driving logs" as **spatiotemporal scenario mining**: given a natural language query, determining whether it occurs within a 20-second driving log and precisely locating the referred targets in 3D space-time. To this end, the authors construct the RefAV dataset (consisting of 10,000 multi-agent interaction queries based on Argoverse 2) and propose RefProg—a dual-path approach that uses LLMs to synthesize complex queries into executable programs and then filters reconstructed 3D trajectories. Under zero-shot settings, RefProg significantly outperforms various baselines that directly employ VLMs.

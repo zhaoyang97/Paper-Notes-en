@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad622163a6b08a5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/causal_inference/cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/causal_inference/cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/) for clean math rendering, diagrams, and cross-venue search.
+
 # CGU-Bayes: Causal Graph Uncertainty-Guided Bayesian Inference for Domain Generalization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ad622163a6b08a5f
 **Code**: None (Not provided by paper)  
 **Area**: Causal Inference / Domain Generalization  
 **Keywords**: Causal Graph, Bayesian Inference, Domain Generalization, Uncertainty Quantification, Causal Markov Blanket  
+**Web**: [https://en.papernotes.org/CVPR2026/causal_inference/cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/](https://en.papernotes.org/CVPR2026/causal_inference/cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/)  
 
 ## TL;DR
 Addressing the issue that "causal graphs are inaccurately estimated under data scarcity or noise when using Structural Causal Models (SCM) for domain generalization," this paper moves away from point-estimating a single causal graph. Instead, it performs **Bayesian inference on the causal graph posterior**, selects a set of Causal Markov Blanket (CMB) features from each sampled graph to train predictors, and performs a weighted ensemble using the "alignment uncertainty" between each graph and the test samples. This approach achieves SOTA performance on datasets with strong distribution shifts, such as BLT and CMNIST.

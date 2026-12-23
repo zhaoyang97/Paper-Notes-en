@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8048a1f5904d132
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/scaling_down_text_encoders_of_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/scaling_down_text_encoders_of_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Down Text Encoders of Text-to-Image Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19897](https://arxiv.org/abs/2503.19897)  
 **Code**: [https://github.com/LifuWang-66/DistillT5](https://github.com/LifuWang-66/DistillT5)  
 **Area**: Diffusion Models  
-**Keywords**: Text Encoder Distillation, T5 Compression, FLUX, Knowledge Distillation, Model Efficiency
+**Keywords**: Text Encoder Distillation, T5 Compression, FLUX, Knowledge Distillation, Model Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/scaling_down_text_encoders_of_text-to-image_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/scaling_down_text_encoders_of_text-to-image_diffusion_models/)  
 
 ## TL;DR
 

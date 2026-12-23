@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ef79c17c0c5470ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/ensembling_pruned_attention_heads_for_uncertainty-aware_efficient_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/ensembling_pruned_attention_heads_for_uncertainty-aware_efficient_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ensembling Pruned Attention Heads for Uncertainty-Aware Efficient Transformers
 
 **Conference**: ICLR 2026  
 **Code**: To be released (promised in paper)  
 **Area**: Model Compression  
-**Keywords**: Attention head pruning, Uncertainty quantification, Efficient ensemble learning, Transformer, Calibration
+**Keywords**: Attention head pruning, Uncertainty quantification, Efficient ensemble learning, Transformer, Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/ensembling_pruned_attention_heads_for_uncertainty-aware_efficient_transformers/](https://en.papernotes.org/ICLR2026/model_compression/ensembling_pruned_attention_heads_for_uncertainty-aware_efficient_transformers/)  
 
 ## TL;DR
 

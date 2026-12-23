@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 940e7660e4b45d0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/from_ids_to_semantics_a_generative_framework_for_cross-domain_recommendation_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/from_ids_to_semantics_a_generative_framework_for_cross-domain_recommendation_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # From IDs to Semantics: A Generative Framework for Cross-Domain Recommendation with Adaptive Semantic Tokenization
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08006](https://arxiv.org/abs/2511.08006)  
 **Code**: [https://github.com/hupeiyu21/GenCDR](https://github.com/hupeiyu21/GenCDR)  
 **Area**: Recommender Systems
-**Keywords**: Cross-domain recommendation, semantic ID, generative recommendation, large language models, domain adaptation
+**Keywords**: Cross-domain recommendation, semantic ID, generative recommendation, large language models, domain adaptation  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/from_ids_to_semantics_a_generative_framework_for_cross-domain_recommendation_wit/](https://en.papernotes.org/AAAI2026/recommender/from_ids_to_semantics_a_generative_framework_for_cross-domain_recommendation_wit/)  
 
 ## TL;DR
 

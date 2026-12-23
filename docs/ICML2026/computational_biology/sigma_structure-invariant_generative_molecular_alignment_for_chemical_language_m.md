@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b507e6ebfb6cf43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIGMA: Structure-Invariant Generative Molecular Alignment for Chemical Language Models via Autoregressive Contrastive Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.25062](https://arxiv.org/abs/2603.25062)  
 **Code**: None  
 **Area**: Graph Learning / Chemical Language Models / Autoregressive Generation  
-**Keywords**: SMILES, Contrastive Learning, Trajectory Alignment, Isomorphism Beam Search, Molecular Generation
+**Keywords**: SMILES, Contrastive Learning, Trajectory Alignment, Isomorphism Beam Search, Molecular Generation  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/](https://en.papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/)  
 
 ## TL;DR
 SIGMA uses token-level contrastive loss to force the hidden states of different SMILES permutations of the same molecule onto the same trajectory. It further introduces IsoBeam to prune isomorphic redundant paths during the decoding stage, enabling sequence models to truly "think by graph rather than by string" in chemical space.

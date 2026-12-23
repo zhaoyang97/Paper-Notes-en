@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 42446c9c2a58db40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGD Jittering: A Training Strategy for Robust and Accurate Model-Based Architectures
 
 **Conference**: ICML2025  
 **arXiv**: [2410.14667](https://arxiv.org/abs/2410.14667)  
 **Code**: To be confirmed  
 **Area**: Model Robustness / Inverse Problems  
-**Keywords**: SGD jittering, model-based architecture, loop unrolling, robustness, generalization, inverse problems, MRI reconstruction
+**Keywords**: SGD jittering, model-based architecture, loop unrolling, robustness, generalization, inverse problems, MRI reconstruction  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/](https://en.papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/)  
 
 ## TL;DR
 

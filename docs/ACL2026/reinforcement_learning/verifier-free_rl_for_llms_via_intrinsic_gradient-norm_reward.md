@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d0432debf338bcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verifier-Free RL for LLMs via Intrinsic Gradient-Norm Reward
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 2d0432debf338bcc
 **Code**: https://github.com/ZJUSCL/VIGOR  
 **Area**: Reinforcement Learning  
 **Keywords**: verifier-free RL, GRPO, intrinsic reward, gradient norm, length correction  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/](https://en.papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/)  
 
 ## TL;DR
 VIGOR employs the teacher-forced NLL gradient norm of each completion under current model parameters as an intrinsic reward, favoring outputs with low gradient norms. It stabilizes GRPO using $\sqrt{T}$ length correction and intra-group rank shaping, thereby enhancing mathematical and code reasoning without requiring gold answers or external verifiers.

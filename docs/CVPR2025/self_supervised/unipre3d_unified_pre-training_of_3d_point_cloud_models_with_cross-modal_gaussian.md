@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 27e434bcbb8d17a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPre3D: Unified Pre-training of 3D Point Cloud Models with Cross-Modal Gaussian Splatting
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 27e434bcbb8d17a2
 **Code**: [https://github.com/wangzy22/UniPre3D](https://github.com/wangzy22/UniPre3D)  
 **Area**: Self-Supervised Learning  
 **Keywords**: 3D Pre-training, Point Clouds, Gaussian Splatting, Cross-Modal Fusion, Unified Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/](https://en.papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/)  
 
 ## TL;DR
 

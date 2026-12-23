@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 97778e450ac70be9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/) for clean math rendering, diagrams, and cross-venue search.
+
 # From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review
 
 **Conference**: EMNLP 2026  
 **Anthology**: [2026.emnlp-main.1296](https://aclanthology.org/2026.emnlp-main.1296/)  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1296.pdf)  
 **Area**: Reasoning  
-**Keywords**: peer review, responsibility boundary, evidence assistant, rating calibration, grounded synthesis
+**Keywords**: peer review, responsibility boundary, evidence assistant, rating calibration, grounded synthesis  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/](https://en.papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/)  
 
 ## TL;DR
 

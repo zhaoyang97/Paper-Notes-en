@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 356296e292abd12b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/perception_tokens_enhance_visual_reasoning_in_multimodal_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/perception_tokens_enhance_visual_reasoning_in_multimodal_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perception Tokens Enhance Visual Reasoning in Multimodal Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03548](https://arxiv.org/abs/2412.03548)  
 **Code**: None (will be released on the project page)  
 **Area**: VLM Reasoning  
-**Keywords**: Perception tokens, Multimodal Language Models, chain-of-thought, depth estimation, object counting
+**Keywords**: Perception tokens, Multimodal Language Models, chain-of-thought, depth estimation, object counting  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/perception_tokens_enhance_visual_reasoning_in_multimodal_language_models/](https://en.papernotes.org/CVPR2025/vlm_reasoning/perception_tokens_enhance_visual_reasoning_in_multimodal_language_models/)  
 
 ## TL;DR
 

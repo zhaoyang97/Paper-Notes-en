@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a4f12ee667109d24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/improving_medical_large_vision-language_models_with_abnormal-aware_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/improving_medical_large_vision-language_models_with_abnormal-aware_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Medical Large Vision-Language Models with Abnormal-Aware Feedback
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.01377](https://arxiv.org/abs/2501.01377)  
 **Code**: Not released  
 **Area**: Multimodal VLM / Medical Image Analysis  
-**Keywords**: Medical LVLM, Abnormality Detection, Visual Localization, Reinforcement Learning, instruction tuning, Abnormal-Aware Reward
+**Keywords**: Medical LVLM, Abnormality Detection, Visual Localization, Reinforcement Learning, instruction tuning, Abnormal-Aware Reward  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/improving_medical_large_vision-language_models_with_abnormal-aware_feedback/](https://en.papernotes.org/ACL2025/multimodal_vlm/improving_medical_large_vision-language_models_with_abnormal-aware_feedback/)  
 
 ## TL;DR
 

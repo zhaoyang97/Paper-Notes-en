@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 6af4069dbf27d5b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/eccdnamamba_a_pre-trained_model_for_ultra-long_eccdna_sequence_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/eccdnamamba_a_pre-trained_model_for_ultra-long_eccdna_sequence_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # eccDNAMamba: A Pre-Trained Model for Ultra-Long eccDNA Sequence Analysis
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.18940](https://arxiv.org/abs/2506.18940)  
 **Code**: [https://github.com/zzq1zh/GenAI-Lab](https://github.com/zzq1zh/GenAI-Lab)  
 **Area**: Genomics / Computational Biology  
-**Keywords**: Extrachromosomal circular DNA (eccDNA), State Space Models, Mamba-2, Bidirectional Encoder, Genomic Pre-training, Ultra-long Sequence Modeling, BPE Tokenization
+**Keywords**: Extrachromosomal circular DNA (eccDNA), State Space Models, Mamba-2, Bidirectional Encoder, Genomic Pre-training, Ultra-long Sequence Modeling, BPE Tokenization  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/eccdnamamba_a_pre-trained_model_for_ultra-long_eccdna_sequence_analysis/](https://en.papernotes.org/ICML2025/computational_biology/eccdnamamba_a_pre-trained_model_for_ultra-long_eccdna_sequence_analysis/)  
 
 ## TL;DR
 

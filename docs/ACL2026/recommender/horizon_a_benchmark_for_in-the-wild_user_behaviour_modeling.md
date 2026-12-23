@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c6bf18559e9743e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # HORIZON: A Benchmark for in-the-wild User Behaviour Modeling
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17259](https://arxiv.org/abs/2604.17259)  
 **Code**: [https://github.com/microsoft/horizon-benchmark](https://github.com/microsoft/horizon-benchmark)  
 **Area**: Recommender Systems / User Behavior Modeling  
-**Keywords**: Sequential Recommendation, Cross-domain User Modeling, Long-term Behavior Prediction, Temporal Generalization, LLM Recommendation
+**Keywords**: Sequential Recommendation, Cross-domain User Modeling, Long-term Behavior Prediction, Temporal Generalization, LLM Recommendation  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/](https://en.papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/)  
 
 ## TL;DR
 

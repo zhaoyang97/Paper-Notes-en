@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c0a8852acba9e35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Communication-Efficient Decentralized Optimization via Double-Communication Symmetric ADMM
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HZYuyNkBdD](https://openreview.net/forum?id=HZYuyNkBdD)  
 **Code**: To be confirmed  
 **Area**: optimization  
-**Keywords**: decentralized optimization, symmetric ADMM, multi-round communication, communication-efficient, linear convergence
+**Keywords**: decentralized optimization, symmetric ADMM, multi-round communication, communication-efficient, linear convergence  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/](https://en.papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/)  
 
 ## TL;DR
 Addressing decentralized composite optimization without a central node, this paper proposes DS-ADMM: embedding two rounds of communication per iteration into the ADMM structure via a pair of symmetric consensus constraints and accelerating it with symmetric ADMM. Although communication per iteration doubles, the total number of iterations decreases significantly, reducing overall communication costs while proving linear convergence under the weak condition of metric subregularity.

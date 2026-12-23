@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a60417a23b02b775
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChatHuman: Chatting about 3D Humans with Tools
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.04533](https://arxiv.org/abs/2405.04533)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval  
-**Keywords**: 3D Human, Tool-use LLM, RAG, 26 tools, DAG calling, LLaVA
+**Keywords**: 3D Human, Tool-use LLM, RAG, 26 tools, DAG calling, LLaVA  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/](https://en.papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/)  
 
 ## TL;DR
 ChatHuman is proposed, an LLM-based language-driven system that manages new tools by automatically selecting and integrating specialized 3D human analysis tools (3D pose estimation, shape recovery, contact detection, human-object interaction analysis, emotion recognition, etc.), utilizing academic papers as tool manuals along with RAG (Retrieval-Augmented Generation) to create in-context examples. It outperforms existing LLM models in tool selection accuracy and overall performance on 3D human-related tasks.

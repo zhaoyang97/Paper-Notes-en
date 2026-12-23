@@ -14,13 +14,17 @@ date: 2026-10-29
 content_hash: a3f05704dc015025
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CUDABench: Benchmarking LLMs for Text-to-CUDA Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.02236](https://arxiv.org/abs/2603.02236)  
 **Code**: [https://github.com/CUDA-Bench/CUDABench](https://github.com/CUDA-Bench/CUDABench)  
 **Area**: Code Intelligence  
-**Keywords**: Large Language Models, CUDA Kernel Generation, Benchmarking, Roofline Model, Hardware-Independent Metric
+**Keywords**: Large Language Models, CUDA Kernel Generation, Benchmarking, Roofline Model, Hardware-Independent Metric  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/](https://en.papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text_to_cuda_generation/)  
 
 ## TL;DR
 Presents CUDABench, the first benchmark spanning six scientific computing domains across multi-scale inputs and graded prompt difficulties for direct text-to-CUDA generation, introducing a roofline-based hardware-independent metric (CUDABench-Score) and an automated generative verification pipeline that reveals major bottlenecks in semantic correctness and hardware efficiency.

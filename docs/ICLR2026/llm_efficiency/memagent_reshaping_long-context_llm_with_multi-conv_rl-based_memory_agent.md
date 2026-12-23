@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 367a2b47b4ab3bef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 367a2b47b4ab3bef
 **Code**: TBD  
 **Area**: Long-context modeling / LLM efficiency / Reinforcement Learning  
 **Keywords**: Long context, fixed-length memory, linear complexity, length extrapolation, Multi-Conv DAPO, RLVR  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/](https://en.papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/)  
 
 ## TL;DR
 MemAgent segments "unbounded long documents" into fixed-length chunks for streaming processing, replacing the ever-expanding context with a fixed-length, overwritable token memory. By utilizing an extended version of Multi-Conv DAPO for end-to-end training of memory read/write strategies, 8K window models can extrapolate to 3.5M token QA tasks with nearly no performance loss and strictly linear inference complexity.

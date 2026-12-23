@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 93123466c120447c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Sampling Data Structures for Tensor Products in Turnstile Streams
 
 **Conference**: ICLR2026  
@@ -24,6 +27,7 @@ content_hash: 93123466c120447c
 **Code**: None  
 **Area**: Learning Theory / Streaming Algorithms / Randomized Data Structures  
 **Keywords**: Attention Sampling, turnstile stream, tensor product, $\ell_2$ sampler, sketching  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/](https://en.papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/)  
 
 ## TL;DR
 

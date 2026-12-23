@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b25d1d8aa5c919db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/) for clean math rendering, diagrams, and cross-venue search.
+
 # PHyCLIP: $\ell_1$-Product of Hyperbolic Factors Unifies Hierarchy and Compositionality in Vision-Language Representation Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I3Ct1eDmVI](https://openreview.net/forum?id=I3Ct1eDmVI)  
 **Code**: https://github.com/tksmatsubara/PHyCLIP  
 **Area**: Multimodal VLM / Representation Learning  
-**Keywords**: Vision-Language Models, Hyperbolic Geometry, Product Metric Space, Compositionality, Hierarchical Structure
+**Keywords**: Vision-Language Models, Hyperbolic Geometry, Product Metric Space, Compositionality, Hierarchical Structure  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/](https://en.papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/)  
 
 ## TL;DR
 PHyCLIP replaces the image-text embedding space from a "single hyperbolic space" with an "$k$ hyperbolic factors $\ell_1$-product metric space." This allows "is-a" hierarchies within concept families to emerge spontaneously within individual hyperbolic factors, while cross-family compositions (e.g., "dog + car") are captured by the additive geometry of $\ell_1$ summation, analogous to Boolean algebra. This approach outperforms CLIP / MERU / HyCoCLIP across zero-shot classification, retrieval, hierarchical classification, and compositional understanding tasks.

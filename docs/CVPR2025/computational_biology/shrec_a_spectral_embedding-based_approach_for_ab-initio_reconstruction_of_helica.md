@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73462b6542be2bc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/computational_biology/shrec_a_spectral_embedding-based_approach_for_ab-initio_reconstruction_of_helica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/computational_biology/shrec_a_spectral_embedding-based_approach_for_ab-initio_reconstruction_of_helica/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHREC: A Spectral Embedding-Based Approach for Ab-Initio Reconstruction of Helical Molecules
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12307](https://arxiv.org/abs/2603.12307)  
 **Code**: None  
 **Area**: Computational Biology / Cryo-EM  
-**Keywords**: [cryo-EM, helical reconstruction, spectral embedding, graph Laplacian, ab-initio]
+**Keywords**: [cryo-EM, helical reconstruction, spectral embedding, graph Laplacian, ab-initio]  
+**Web**: [https://en.papernotes.org/CVPR2025/computational_biology/shrec_a_spectral_embedding-based_approach_for_ab-initio_reconstruction_of_helica/](https://en.papernotes.org/CVPR2025/computational_biology/shrec_a_spectral_embedding-based_approach_for_ab-initio_reconstruction_of_helica/)  
 
 ## TL;DR
 

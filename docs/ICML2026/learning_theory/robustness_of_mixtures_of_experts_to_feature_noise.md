@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: b6d3703ee421fceb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robustness of Mixtures of Experts to Feature Noise
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.14792](https://arxiv.org/abs/2601.14792)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / MoE / Robustness  
-**Keywords**: Mixture-of-Experts, Feature Noise, Sparse Activation, Generalization Error, Iso-parameter Comparison
+**Keywords**: Mixture-of-Experts, Feature Noise, Sparse Activation, Generalization Error, Iso-parameter Comparison  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/](https://en.papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/)  
 
 ## TL;DR
 Under the fair "iso-parameter" setting, this paper demonstrates using a block-diagonal noisy linear regression model that MoE's sparse expert activation acts as a noise filter. This allows it to achieve lower generalization error, stronger perturbation robustness, and faster convergence compared to a dense model of equal size under feature noise.

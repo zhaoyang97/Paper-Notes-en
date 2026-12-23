@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cad7e6963df5e04b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # PETAR: Localized Findings Generation with Mask-Aware Vision-Language Modeling for PET Automated Reporting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: cad7e6963df5e04b
 **Code**: https://github.com/DanyalMaq/petar-release/  
 **Area**: Medical Imaging / Multimodal VLM / Report Generation  
 **Keywords**: PET/CT report generation, lesion-level localization, mask-aware, 3D vision-language models, focal prompts  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/](https://en.papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/)  
 
 ## TL;DR
 Addressing three major challenges in 3D whole-body PET/CT report generation—extremely small lesions (<0.1% volume), scattered regions of interest, and the lack of mask-text aligned datasets—this paper introduces PETARSeg-11K, the first publicly available lesion-level aligned dataset, and PETAR-4B, a mask-aware 3D vision-language model. By utilizing "mask conditioning + focal prompts" to resolve fine-grained details in small lesions, the model significantly outperforms 2D/3D baselines across all automated metrics. Clinical utility was validated through the first human evaluation study for PET reports involving five nuclear medicine physicians.

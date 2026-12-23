@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37318be6c7a408bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARES: Adaptive Red-Teaming and End-to-End Repair of Policy-Reward System
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18789](https://arxiv.org/abs/2604.18789)  
 **Code**: None  
 **Area**: Alignment RLHF / AI Safety  
-**Keywords**: Red-Teaming, Reward Model Repair, Systemic Weakness, Dual Attack, RLHF Safety
+**Keywords**: Red-Teaming, Reward Model Repair, Systemic Weakness, Dual Attack, RLHF Safety  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/](https://en.papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/)  
 
 ## TL;DR
 ARES detects "systemic weaknesses" (simultaneous failure of both Core LLM and Reward Model) using a Safety Mentor that dynamically combines a quaternary structure of "Topic / Persona / Goal / Tactic." It subsequently employs a two-stage closed-loop process—repairing the RM before the policy—to raise the RedTeam safety rate from 0.28 to 0.96 with negligible loss in general capabilities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95213799a2a25d92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # You See it, You Got it: Learning 3D Creation on Pose-Free Videos at Scale
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06699](https://arxiv.org/abs/2412.06699)  
 **Code**: [Project Page](https://vision.baai.ac.cn/see3d)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Multi-view Diffusion, Pose-Free Training, Video Data, 3D Generation, Large-Scale Learning
+**Keywords**: Multi-view Diffusion, Pose-Free Training, Video Data, 3D Generation, Large-Scale Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/](https://en.papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/)  
 
 ## TL;DR
 

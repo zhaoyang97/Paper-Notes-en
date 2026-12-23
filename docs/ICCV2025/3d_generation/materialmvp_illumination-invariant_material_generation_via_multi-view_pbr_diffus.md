@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfa2405303c06b0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/materialmvp_illumination-invariant_material_generation_via_multi-view_pbr_diffus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/materialmvp_illumination-invariant_material_generation_via_multi-view_pbr_diffus/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaterialMVP: Illumination-Invariant Material Generation via Multi-view PBR Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10289](https://arxiv.org/abs/2503.10289)  
 **Code**: [GitHub](https://github.com/ZebinHe/MaterialMVP)  
 **Area**: 3D Generation & Editing  
-**Keywords**: PBR texture, multi-view diffusion, illumination invariance, material generation, dual-channel
+**Keywords**: PBR texture, multi-view diffusion, illumination invariance, material generation, dual-channel  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/materialmvp_illumination-invariant_material_generation_via_multi-view_pbr_diffus/](https://en.papernotes.org/ICCV2025/3d_generation/materialmvp_illumination-invariant_material_generation_via_multi-view_pbr_diffus/)  
 
 ## TL;DR
 

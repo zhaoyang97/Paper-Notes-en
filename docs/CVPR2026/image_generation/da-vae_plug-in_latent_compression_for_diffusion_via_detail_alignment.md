@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd06d25cd2a1ea2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # DA-VAE: Plug-in Latent Compression for Diffusion via Detail Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22125](https://arxiv.org/abs/2603.22125)  
 **Code**: [caixin98.github.io/davae](https://caixin98.github.io/davae)  
 **Area**: Image Generation  
-**Keywords**: VAE Compression, Diffusion Model Acceleration, Latent Space Alignment, High-Resolution Generation, Token Efficiency
+**Keywords**: VAE Compression, Diffusion Model Acceleration, Latent Space Alignment, High-Resolution Generation, Token Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/](https://en.papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/)  
 
 ## TL;DR
 The paper proposes Detail-Aligned VAE (DA-VAE), which introduces structured "detail channels" into the latent space of a pre-trained VAE with alignment constraints. This approach compresses token counts by 4x without retraining the diffusion model. It enables 1024 $\rightarrow$ 2048 generation for SD3.5 with only 5 H100-days of fine-tuning, achieving a 6x speedup.

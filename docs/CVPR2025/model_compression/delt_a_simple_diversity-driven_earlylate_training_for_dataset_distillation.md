@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52007b9400f14520
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DELT: A Simple Diversity-driven EarlyLate Training for Dataset Distillation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19946](https://arxiv.org/abs/2411.19946)  
 **Code**: [https://github.com/VILA-Lab/DELT](https://github.com/VILA-Lab/DELT)  
 **Area**: Model Compression  
-**Keywords**: Dataset Distillation, Diversity, EarlyLate Training, batch-to-global matching, Large-scale Datasets
+**Keywords**: Dataset Distillation, Diversity, EarlyLate Training, batch-to-global matching, Large-scale Datasets  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/](https://en.papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/)  
 
 ## TL;DR
 Proposes the EarlyLate training strategy, which generates synthetic images of varying difficulty by starting different IPC sub-batches from distinct optimization points and running them for varying numbers of iterations. Within the batch-to-global matching framework, it significantly improves intra-class diversity while reducing computation time by 39.3%, achieving 66.1% accuracy on ImageNet-1K with IPC=50 (using ResNet-101, surpassing RDED by 4.9%).

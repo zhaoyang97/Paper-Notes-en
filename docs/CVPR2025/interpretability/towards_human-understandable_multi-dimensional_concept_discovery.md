@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfbe7638afb5f51f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/towards_human-understandable_multi-dimensional_concept_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/towards_human-understandable_multi-dimensional_concept_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Human-Understandable Multi-Dimensional Concept Discovery
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18629](https://arxiv.org/abs/2503.18629)  
 **Code**: [https://github.com/grobruegge/hu-mcd](https://github.com/grobruegge/hu-mcd)  
 **Area**: Interpretability  
-**Keywords**: Concept Discovery, Explainable AI, SAM Segmentation, CNN Interpretation, Human Understandability
+**Keywords**: Concept Discovery, Explainable AI, SAM Segmentation, CNN Interpretation, Human Understandability  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/towards_human-understandable_multi-dimensional_concept_discovery/](https://en.papernotes.org/CVPR2025/interpretability/towards_human-understandable_multi-dimensional_concept_discovery/)  
 
 ## TL;DR
 Proposed the HU-MCD framework, which replaces traditional segmentation methods with SAM to discover human-understandable visual concepts, coupled with a CNN-specific input masking scheme to reduce noise interference, achieving concept-level model explanations that balance understandability and faithfulness under the completeness framework of MCD.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f063d04a6371b9a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/multimodal_latent_diffusion_model_for_complex_sewing_pattern_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/multimodal_latent_diffusion_model_for_complex_sewing_pattern_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Latent Diffusion Model for Complex Sewing Pattern Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.14453](https://arxiv.org/abs/2412.14453)  
 **Code**: [Project Page](https://shengqiliu1.github.io/SewingLDM)  
 **Area**: Diffusion Models / Garment Generation
-**Keywords**: Sewing pattern generation, latent diffusion model, multimodal conditioning, body-shape awareness, CG pipeline
+**Keywords**: Sewing pattern generation, latent diffusion model, multimodal conditioning, body-shape awareness, CG pipeline  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/multimodal_latent_diffusion_model_for_complex_sewing_pattern_generation/](https://en.papernotes.org/ICCV2025/image_generation/multimodal_latent_diffusion_model_for_complex_sewing_pattern_generation/)  
 
 ## TL;DR
 

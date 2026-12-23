@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f2bf3e4669f93668
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/linear_attention_modeling_for_learned_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/linear_attention_modeling_for_learned_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # LALIC: Linear Attention Modeling for Learned Image Compression
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.05741](https://arxiv.org/abs/2502.05741)  
 **Code**: [sjtu-medialab/RwkvCompress](https://github.com/sjtu-medialab/RwkvCompress)  
 **Area**: Model Compression  
-**Keywords**: learned image compression, linear attention, RWKV, Bi-RWKV, entropy modeling, rate-distortion
+**Keywords**: learned image compression, linear attention, RWKV, Bi-RWKV, entropy modeling, rate-distortion  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/linear_attention_modeling_for_learned_image_compression/](https://en.papernotes.org/CVPR2025/model_compression/linear_attention_modeling_for_learned_image_compression/)  
 
 ## TL;DR
 

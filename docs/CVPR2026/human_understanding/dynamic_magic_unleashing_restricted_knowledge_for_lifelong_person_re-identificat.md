@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 27a736f242ab9d09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Magic: Unleashing Restricted Knowledge for Lifelong Person Re-Identification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 27a736f242ab9d09
 **Code**: Not disclosed  
 **Area**: Human Understanding / Lifelong Learning / Person Re-Identification  
 **Keywords**: Lifelong Person Re-Identification, Catastrophic Forgetting, Dynamic Expansion, LoRA Expert Adapters, Cross-domain Knowledge Reuse  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/](https://en.papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/)  
 
 ## TL;DR
 To address the issue in Lifelong Person Re-Identification (LReID) where fixed network architectures cannot accommodate continuously accumulating knowledge, leading to catastrophic forgetting, this paper proposes the dynamic expansion framework VIA. It models each new domain independently using cascaded dual LoRA adapters, reuses cross-domain commonalities via a shared expert pool with routing, and adaptively adjusts encoder learning rates based on domain similarity. Ultimately, it improves the average mAP across 5 seen domains from 66.4% of the baseline to 77.7%.

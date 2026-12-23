@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: f4720d61b8403e7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixed-Curvature Tree-Sliced Wasserstein Distance
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: f4720d61b8403e7d
 **Code**: Attached in supplementary materials  
 **Area**: Optimal Transport / Riemannian Geometric Representation Learning  
 **Keywords**: Mixed-Curvature Spaces, Tree-Sliced Wasserstein, Radon Transform, Optimal Transport, Geodesics  
+**Web**: [https://en.papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/](https://en.papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/)  
 
 ## TL;DR
 The authors extend the Tree-Sliced Wasserstein framework to Mixed-Curvature Spaces (MCS), which are formed by the Cartesian product of Euclidean, spherical, and hyperbolic components. By utilizing "geodesic trees growing across subspaces" as the projection domain, they derive MCTSW—a distribution distance that preserves geometric and topological structures while providing a closed-form solution and remaining parallelizable.

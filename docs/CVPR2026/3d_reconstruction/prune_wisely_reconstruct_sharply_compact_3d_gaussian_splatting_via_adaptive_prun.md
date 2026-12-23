@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f80270b3cc4299a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/prune_wisely_reconstruct_sharply_compact_3d_gaussian_splatting_via_adaptive_prun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/prune_wisely_reconstruct_sharply_compact_3d_gaussian_splatting_via_adaptive_prun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prune Wisely, Reconstruct Sharply: Compact 3D Gaussian Splatting via Adaptive Pruning and Difference-of-Gaussian Primitives
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: f80270b3cc4299a0
 **Authors**: Haoran Wang, Guoxi Huang, Fan Zhang, David Bull, Nantheera Anantrasirichai (University of Bristol)  
 **Code**: Coming Soon  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Model Pruning, Difference-of-Gaussians, Compact Representation, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Model Pruning, Difference-of-Gaussians, Compact Representation, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/prune_wisely_reconstruct_sharply_compact_3d_gaussian_splatting_via_adaptive_prun/](https://en.papernotes.org/CVPR2026/3d_reconstruction/prune_wisely_reconstruct_sharply_compact_3d_gaussian_splatting_via_adaptive_prun/)  
 
 ## TL;DR
 

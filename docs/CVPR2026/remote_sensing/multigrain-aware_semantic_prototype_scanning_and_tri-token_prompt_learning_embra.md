@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c5e924c476f333e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/multigrain-aware_semantic_prototype_scanning_and_tri-token_prompt_learning_embra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/multigrain-aware_semantic_prototype_scanning_and_tri-token_prompt_learning_embra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multigrain-aware Semantic Prototype Scanning and Tri-Token Prompt Learning Embraced High-Order RWKV for Pan-Sharpening
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Multigrain-aware_Semantic_Prototype_Scanning_and_Tri-Token_Prompt_Learning_Embraced_High-Order_CVPR_2026_paper.html)  
 **Code**: Not mentioned  
 **Area**: Remote Sensing / Pan-sharpening  
-**Keywords**: Pan-sharpening, Vision RWKV, Semantic Prototype Scanning, Prompt Learning, Invertible Neural Network
+**Keywords**: Pan-sharpening, Vision RWKV, Semantic Prototype Scanning, Prompt Learning, Invertible Neural Network  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/multigrain-aware_semantic_prototype_scanning_and_tri-token_prompt_learning_embra/](https://en.papernotes.org/CVPR2026/remote_sensing/multigrain-aware_semantic_prototype_scanning_and_tri-token_prompt_learning_embra/)  
 
 ## TL;DR
 Addressing the pan-sharpening task, this paper replaces the "semantic-agnostic fixed raster scanning" of Vision RWKV with a semantic prototype scanning driven by Locality Sensitive Hashing (LSH) clustering. Combined with a "Global + Prototype + Register" tri-token prompt mechanism and an invertible Q-shift high-frequency enhancement, it achieves new SOTA results across PSNR, SSIM, SAM, and ERGAS on three datasets: WorldView and GaoFen2.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 938cd1676a1d7a64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Functional Cache Grafting: Robust and Rapid Code-Policy Synthesis for Embodied Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.13097](https://arxiv.org/abs/2606.13097)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI / Code-as-Policies / KV Caching  
-**Keywords**: Embodied agent, Code-as-Policies, function-level KV cache, cache-stitching, cache-patching
+**Keywords**: Embodied agent, Code-as-Policies, function-level KV cache, cache-stitching, cache-patching  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/](https://en.papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/)  
 
 ## TL;DR
 Addressing the dual issues of Code-as-Policies (CaP)—specifically, their slow response (repeated prefilling of long prompts) and fragility (API mismatches, lack of safety checks) due to generating code from scratch—FCGraft maintains a library of "function-level verified code skeletons + corresponding KV caches." It utilizes cache-stitching to assemble the KV pairs of cached functions into new policies and cache-patching to locally regenerate only the erroneous segments. On open-domain tasks like ALFRED and RLBench, FCGraft achieves an 18.31% higher success rate and a 2.3× reduction in synthesis latency compared to RAGCache.

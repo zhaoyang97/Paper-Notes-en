@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a3f26f0bfe20caf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/sir_structured_image_representations_for_explainable_robot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/sir_structured_image_representations_for_explainable_robot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIR: Structured Image Representations for Explainable Robot Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mattes_SIR_Structured_Image_Representations_for_Explainable_Robot_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/intuitiverobots/SIR_Model  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Imitation Learning, Scene Graph, Graph Sparsification, Explainability, Goal-Conditioned Policy
+**Keywords**: Imitation Learning, Scene Graph, Graph Sparsification, Explainability, Goal-Conditioned Policy  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/sir_structured_image_representations_for_explainable_robot_learning/](https://en.papernotes.org/CVPR2026/robotics/sir_structured_image_representations_for_explainable_robot_learning/)  
 
 ## TL;DR
 SIR transforms robotic observations into a fully connected scene graph and employs an end-to-end learnable sparsification module to retain only task-relevant nodes. This "thinned subgraph" serves as the state representation for the policy—improving success rates on RoboCasa from 14.81% to 19.5% while providing intrinsic explainability. This allows for the identification of spurious correlations and positional biases within datasets.

@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: ed849ea91709fe61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lavida-O: Elastic Large Masked Diffusion Models for Unified Multimodal Understanding and Generation
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/adobe-research/LaVida-O](https://github.com/adobe-research/LaVida-O)  
 **Area**: Unified Multimodal Models / Masked Diffusion Models  
 **Keywords**: Masked Diffusion Models, Unified Multimodality, Elastic-MoT, Image Editing, Object Grounding, Self-Reflective Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/](https://en.papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/)  
 
 ## TL;DR
 Lavida-O utilizes a single Masked Diffusion Model (MDM) to simultaneously bridge image understanding, object grounding, image editing, and 1024px high-definition text-to-image generation. By employing an "Elastic Mixture-of-Transformers" (Elastic-MoT) architecture, it efficiently integrates an 8B understanding branch with a 2.4B lightweight generation branch. Furthermore, it introduces planning and self-reflection mechanisms that allow understanding capabilities to enhance generation quality, outperforming Qwen2.5-VL and FluxKontext across RefCOCO, GenEval, and ImgEdit.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a93dc53be66b443
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Generalization Result for Convergence in Learning-to-Optimize
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2410.07704](https://arxiv.org/abs/2410.07704)  
 **Code**: [GitHub](https://github.com/MichiSucker/COLA_2024)  
 **Area**: Optimization  
-**Keywords**: Learning-to-Optimize, PAC-Bayesian, Convergence Guarantees, Kurdyka-Łojasiewicz, Non-smooth Non-convex Optimization
+**Keywords**: Learning-to-Optimize, PAC-Bayesian, Convergence Guarantees, Kurdyka-Łojasiewicz, Non-smooth Non-convex Optimization  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/](https://en.papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/)  
 
 ## TL;DR
 

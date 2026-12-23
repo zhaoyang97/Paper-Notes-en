@@ -16,12 +16,16 @@ date: 2026-11-10
 content_hash: ab820b96fe0f3580
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/ma_mesh_resilient_multi_agent_collaboration_via_role_based_1443/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/ma_mesh_resilient_multi_agent_collaboration_via_role_based_1443/) for clean math rendering, diagrams, and cross-venue search.
+
 # MA-Mesh: Resilient Multi-Agent Collaboration via Role-based Self-Healing
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1443/)  
 **Area**: LLM Reasoning  
-**Keywords**: Multi-Agent System, System Resilience, Chaos Engineering, Service Mesh, Cross-Agent Reflection, Role-based Failover
+**Keywords**: Multi-Agent System, System Resilience, Chaos Engineering, Service Mesh, Cross-Agent Reflection, Role-based Failover  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/ma_mesh_resilient_multi_agent_collaboration_via_role_based_1443/](https://en.papernotes.org/EMNLP2026/llm_reasoning/ma_mesh_resilient_multi_agent_collaboration_via_role_based_1443/)  
 
 ## TL;DR
 

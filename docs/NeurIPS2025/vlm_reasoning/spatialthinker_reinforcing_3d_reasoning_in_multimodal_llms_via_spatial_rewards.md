@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fd3498c92a41588
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/spatialthinker_reinforcing_3d_reasoning_in_multimodal_llms_via_spatial_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/spatialthinker_reinforcing_3d_reasoning_in_multimodal_llms_via_spatial_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialThinker: Reinforcing 3D Reasoning in Multimodal LLMs via Spatial Rewards
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.07403](https://arxiv.org/abs/2511.07403)  
 **Code**: [https://github.com/SpatialThinker](https://github.com/SpatialThinker)  
 **Area**: Multimodal VLM
-**Keywords**: Spatial Reasoning, Scene Graph, Reinforcement Learning, Dense Reward, 3D Understanding
+**Keywords**: Spatial Reasoning, Scene Graph, Reinforcement Learning, Dense Reward, 3D Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/spatialthinker_reinforcing_3d_reasoning_in_multimodal_llms_via_spatial_rewards/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/spatialthinker_reinforcing_3d_reasoning_in_multimodal_llms_via_spatial_rewards/)  
 
 ## TL;DR
 This paper proposes SpatialThinker, which trains MLLMs to construct scene graphs and perform structured spatial reasoning via online RL with multi-objective dense spatial rewards (lexicographic gating over format → count → accuracy → spatial localization). Using only 7K samples, it surpasses GPT-4o on 3DSRBench by 12.1%.

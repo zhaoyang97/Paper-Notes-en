@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13a15d5e7930c8dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Audio Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MFrJ3NzA5H](https://openreview.net/forum?id=MFrJ3NzA5H)  
 **Code**: https://github.com/kyutai-labs/pocket-tts (Pocket TTS)  
 **Area**: Audio Speech Generation / Autoregressive Continuous Modeling  
-**Keywords**: Continuous Audio Language Models, Consistency Models, VAE, Autoregressive Generation, Speech Synthesis
+**Keywords**: Continuous Audio Language Models, Consistency Models, VAE, Autoregressive Generation, Speech Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/](https://en.papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/)  
 
 ## TL;DR
 The authors propose CALM (Continuous Audio Language Models), enabling autoregressive Transformers to directly predict audio frame-by-frame in the continuous latent space of a VAE. By replacing the diffusion head with a "consistency model sampling head" for single-step generation, the model bypasses the hard trade-off between audio quality and computational cost inherent in discrete RVQ tokens. It achieves higher fidelity and faster inference across both speech and music, supporting the release of Pocket TTS, a 100M-parameter model capable of running faster than real-time on a laptop CPU.

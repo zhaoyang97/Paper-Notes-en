@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 455459c7fa8eec49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/adaptive_nonlinear_compression_for_large_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/adaptive_nonlinear_compression_for_large_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Nonlinear Compression for Large Foundation Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 455459c7fa8eec49
 **Code**: [https://github.com/Liang08/NLA](https://github.com/Liang08/NLA)  
 **Area**: Model Compression / Low-rank Approximation  
 **Keywords**: Low-rank approximation, nonlinear kernel, piecewise linear kernel, adaptive budget allocation, large model compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/adaptive_nonlinear_compression_for_large_foundation_models/](https://en.papernotes.org/ICLR2026/model_compression/adaptive_nonlinear_compression_for_large_foundation_models/)  
 
 ## TL;DR
 NLA employs piecewise linear kernels to perform "nonlinear low-rank approximation" on weight matrices, coupled with a reconstruction-free all-matrix forward algorithm and an adaptive budget scheduler that allocates compression rates based on importance. This allows low-rank compression to achieve lower information loss and higher compression rates under the same parameter budget.

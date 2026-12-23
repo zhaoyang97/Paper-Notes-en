@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 16e146ddfb45184e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/) for clean math rendering, diagrams, and cross-venue search.
+
 # POLARIS: A High-contrast Polarimetric Imaging Benchmark Dataset for Exoplanetary Disk Representation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03511](https://arxiv.org/abs/2506.03511)  
 **Code**: [Zenodo](https://zenodo.org/) (dataset + code open-sourced)  
 **Area**: Physics
-**Keywords**: high-contrast imaging, exoplanets, polarimetric imaging, self-supervised learning, diffusion models, contrastive learning
+**Keywords**: high-contrast imaging, exoplanets, polarimetric imaging, self-supervised learning, diffusion models, contrastive learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/](https://en.papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/)  
 
 ## TL;DR
 This work introduces POLARIS, the first ML benchmark dataset for exoplanetary polarimetric imaging (921 VLT/SPHERE/IRDIS polarimetric images + 75,910 preprocessed exposures), and proposes the Diff-SimCLR framework (diffusion-augmented contrastive learning), achieving 93% accuracy on the reference-star vs. target-star classification task with fewer than 10% manual annotations.

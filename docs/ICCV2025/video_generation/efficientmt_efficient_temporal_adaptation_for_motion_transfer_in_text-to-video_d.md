@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: e9b32991f3f1b261
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/efficientmt_efficient_temporal_adaptation_for_motion_transfer_in_text-to-video_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/efficientmt_efficient_temporal_adaptation_for_motion_transfer_in_text-to-video_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # EfficientMT: Efficient Temporal Adaptation for Motion Transfer in Text-to-Video Diffusion Models
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: e9b32991f3f1b261
 - **Code**: [https://github.com/PrototypeNx/EfficientMT](https://github.com/PrototypeNx/EfficientMT)
 - **Area**: Video Generation / Motion Transfer
 - **Keywords**: motion transfer, text-to-video, diffusion model, temporal attention, end-to-end
+- **Web**: [https://en.papernotes.org/ICCV2025/video_generation/efficientmt_efficient_temporal_adaptation_for_motion_transfer_in_text-to-video_d/](https://en.papernotes.org/ICCV2025/video_generation/efficientmt_efficient_temporal_adaptation_for_motion_transfer_in_text-to-video_d/)
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ tags:
   - "semantic benchmarking"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlearning That Lasts: Utility-Preserving, Robust, and Almost Irreversible Forgetting in LLMs
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2509.02820](https://arxiv.org/abs/2509.02820)  
 **Code**: [https://github.com/nmndeep/JensUn-Unlearning](https://github.com/nmndeep/JensUn-Unlearning)  
 **Area**: LLM Safety  
-**Keywords**: LLM unlearning, Jensen-Shannon divergence, factual unlearning evaluation, benign relearning robustness, semantic benchmarking
+**Keywords**: LLM unlearning, Jensen-Shannon divergence, factual unlearning evaluation, benign relearning robustness, semantic benchmarking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/](https://en.papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/)  
 
 ## TL;DR
 JensUn uses a bounded divergence to make a model less likely to answer targeted factual questions while preserving other capabilities; it reaches 0% worst-case forget-set accuracy in one LKF setting, but benign fine-tuning can still recover some answers.

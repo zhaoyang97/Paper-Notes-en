@@ -14,6 +14,10 @@ date: 2026-12-19
 content_hash: 1ec85d3f5f6a3f70
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relative Patch Response Learning for Generalizable AI-Generated Image Detection
 
 **Conference**: ICLR 2027  
@@ -21,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=N1PhdtojjK](https://openreview.net/forum?id=N1PhdtojjK)  
 **Code**: [https://github.com/wittyuu/Relative-Patch-Response-Learning](https://github.com/wittyuu/Relative-Patch-Response-Learning)  
 **Area**: AIGC Detection  
-**Keywords**: AI-Generated Image Detection, Relative Patch Response Learning, Contextual Shift, Aligned Image Pairs, Cross-Generator Generalization
+**Keywords**: AI-Generated Image Detection, Relative Patch Response Learning, Contextual Shift, Aligned Image Pairs, Cross-Generator Generalization  
+**Web**: [https://en.papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/](https://en.papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/)  
 
 ## TL;DR
 To address the contextual shift induced by Vision Transformer self-attention in mixed views, this paper proposes Relative Patch Response Learning (PRL), which supervises the score change of each patch across two aligned mixed views against source-unchanged reference patches, achieving 96.40% and 93.74% average balanced accuracy across eight standard and three in-the-wild benchmarks (+4.3% and +5.9% over prior SOTA).

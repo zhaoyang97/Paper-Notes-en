@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: b5193377d022fd2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/fine-grained_erasure_in_text-to-image_diffusion-based_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/fine-grained_erasure_in_text-to-image_diffusion-based_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Erasure in Text-to-Image Diffusion-based Foundation Models
+
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/fine-grained_erasure_in_text-to-image_diffusion-based_foundation_models/](https://en.papernotes.org/CVPR2025/image_generation/fine-grained_erasure_in_text-to-image_diffusion-based_foundation_models/)  
 
 ## TL;DR
 

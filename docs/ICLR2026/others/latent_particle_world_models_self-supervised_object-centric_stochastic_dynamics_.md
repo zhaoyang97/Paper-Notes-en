@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f47490102d9cc6b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LPWM: Latent Particle World Models for Object-Centric Stochastic Dynamics
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2603.04553](https://arxiv.org/abs/2603.04553)  
 **Code**: [Project Page](https://taldatech.github.io/lpwm-web)  
 **Area**: World Models / Object-Centric Representation / Video Prediction  
-**Keywords**: Object-Centric, Latent Particles, Self-Supervised, World Model, Stochastic Dynamics, Latent Actions
+**Keywords**: Object-Centric, Latent Particles, Self-Supervised, World Model, Stochastic Dynamics, Latent Actions  
+**Web**: [https://en.papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/](https://en.papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/)  
 
 ## TL;DR
 LPWM is the first self-supervised object-centric world model capable of scaling to real-world multi-object datasets. The core innovation is learning independent latent action distributions for each particle (per-particle latent actions). By utilizing a causal spatio-temporal Transformer to encode all frames in parallel, it supports diverse conditional generation (actions, language, image goals, multi-view). It achieves SOTA in video prediction and demonstrates imitation learning capabilities (89% success rate on OGBench task3).

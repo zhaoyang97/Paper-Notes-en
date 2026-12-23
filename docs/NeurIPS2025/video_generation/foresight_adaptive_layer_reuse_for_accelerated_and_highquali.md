@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29f993f16e27ec27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/foresight_adaptive_layer_reuse_for_accelerated_and_highquali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/foresight_adaptive_layer_reuse_for_accelerated_and_highquali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00329](https://arxiv.org/abs/2506.00329)  
 **Code**: [https://github.com/STAR-Laboratory/foresight](https://github.com/STAR-Laboratory/foresight)  
 **Area**: Video Generation
-**Keywords**: Adaptive Caching, DiT Acceleration, Feature Reuse, Text-to-Video Generation, Training-Free
+**Keywords**: Adaptive Caching, DiT Acceleration, Feature Reuse, Text-to-Video Generation, Training-Free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/foresight_adaptive_layer_reuse_for_accelerated_and_highquali/](https://en.papernotes.org/NeurIPS2025/video_generation/foresight_adaptive_layer_reuse_for_accelerated_and_highquali/)  
 
 ## TL;DR
 

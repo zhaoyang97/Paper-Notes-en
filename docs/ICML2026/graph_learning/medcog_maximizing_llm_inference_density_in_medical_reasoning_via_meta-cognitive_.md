@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07aa631b35657d30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedCoG: Maximizing LLM Inference Density in Medical Reasoning via Meta-Cognitive Regulation
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07905](https://arxiv.org/abs/2602.07905)  
 **Code**: Not disclosed  
 **Area**: Medical Reasoning / LLM Agent / Meta-Cognition  
-**Keywords**: Meta-cognitive regulation, Medical reasoning, Knowledge graph, Inference density, On-demand reasoning
+**Keywords**: Meta-cognitive regulation, Medical reasoning, Knowledge graph, Inference density, On-demand reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/](https://en.papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/)  
 
 ## TL;DR
 MedCoG enables LLMs to perform a three-dimensional self-assessment of "complexity / familiarity / knowledge density" for medical questions before invoking SCoT, memory, and knowledge graphs (KG) on demand. This approach increases inference density (theoretical cost/actual cost required to achieve equivalent accuracy) to 6.2×, while improving average accuracy from 34.5% (AFlow) to 37.5% across five MedQA hard sets.

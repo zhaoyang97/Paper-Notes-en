@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6923f03a9e33bd5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Superposition and Feature Geometry of RNNs under Memory Demands
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7cMzTpbJHC](https://openreview.net/forum?id=7cMzTpbJHC)  
 **Code**: https://github.com/kashparty/iclr-rnn-superposition  
 **Area**: Interpretability / Representational Geometry / Recurrent Networks  
-**Keywords**: Temporal Superposition, Feature Geometry, RNN, Superposition Hypothesis, Working Memory
+**Keywords**: Temporal Superposition, Feature Geometry, RNN, Superposition Hypothesis, Working Memory  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/](https://en.papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/)  
 
 ## TL;DR
 This paper extends the concept of "feature superposition" from feedforward networks to the temporal dimension, proposing **temporal superposition**: by training linear/nonlinear RNNs on $k$-delay recall tasks, analytically decomposing the loss into four terms, identifying the ReLU-induced "interference-free space," and a phase transition between dense and sparse mechanisms, it mechanistically explains why and how RNNs choose different representational geometries under memory pressure.

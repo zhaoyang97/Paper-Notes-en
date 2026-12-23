@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 586374f06349878c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/bayesian_network_structural_consensus_via_greedy_min-cut_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/bayesian_network_structural_consensus_via_greedy_min-cut_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Network Structural Consensus via Greedy Min-Cut Analysis
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.00467](https://arxiv.org/abs/2504.00467)  
 **Code**: [https://github.com/ptorrijos99/BayesFL](https://github.com/ptorrijos99/BayesFL)  
 **Area**: Others (Bayesian Networks / Federated Learning)
-**Keywords**: Bayesian network, structural fusion, consensus, min-cut, max-flow, greedy equivalence search, federated learning, treewidth
+**Keywords**: Bayesian network, structural fusion, consensus, min-cut, max-flow, greedy equivalence search, federated learning, treewidth  
+**Web**: [https://en.papernotes.org/AAAI2026/others/bayesian_network_structural_consensus_via_greedy_min-cut_analysis/](https://en.papernotes.org/AAAI2026/others/bayesian_network_structural_consensus_via_greedy_min-cut_analysis/)  
 
 ## TL;DR
 

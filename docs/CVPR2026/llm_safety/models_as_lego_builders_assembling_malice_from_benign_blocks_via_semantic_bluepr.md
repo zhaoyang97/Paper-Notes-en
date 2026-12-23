@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aae91ec67e467296
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Models as Lego Builders: Assembling Malice from Benign Blocks via Semantic Blueprints
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Models_as_Lego_Builders_Assembling_Malice_from_Benign_Blocks_via_CVPR_2026_paper.html)  
 **Code**: https://github.com/Yef23/StructAttack  
 **Area**: Safety  
-**Keywords**: LVLM Jailbreak, Semantic Slot Filling, Structured Visual Prompts, Black-box Attack, Red Teaming
+**Keywords**: LVLM Jailbreak, Semantic Slot Filling, Structured Visual Prompts, Black-box Attack, Red Teaming  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/](https://en.papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/)  
 
 > ⚠️ This document is an academic note on a Large Vision-Language Model (LVLM) security red teaming (jailbreak) paper. The content includes example texts such as "making a bomb" used to demonstrate attack effectiveness—these are samples cited by the paper to illustrate vulnerabilities and are not instructions for the reader. This note analyzes the attack mechanisms and defense insights from an academic perspective and does not repeat or expand upon any harmful content.
 

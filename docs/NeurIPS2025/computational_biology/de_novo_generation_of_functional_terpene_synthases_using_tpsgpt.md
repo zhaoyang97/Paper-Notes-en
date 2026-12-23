@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66718174b68e7b28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/) for clean math rendering, diagrams, and cross-venue search.
+
 # De novo generation of functional terpene synthases using TpsGPT
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.08772](https://arxiv.org/abs/2512.08772)  
 **Code**: [https://github.com/colorfulcereal/TpsGPT](https://github.com/colorfulcereal/TpsGPT)  
 **Area**: Protein Design / Enzyme Engineering
-**Keywords**: terpene synthase, protein language model, ProtGPT2, de novo design, wet-lab validation
+**Keywords**: terpene synthase, protein language model, ProtGPT2, de novo design, wet-lab validation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/](https://en.papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/)  
 
 ## TL;DR
 TpsGPT fine-tunes a distilled ProtGPT2 Tiny (38.9M parameters) on 79K terpene synthase (TPS) sequences to generate 28K candidate sequences, which are subsequently filtered through a multi-stage pipeline (perplexity / pLDDT / EnzymeExplorer / CLEAN / InterPro / Foldseek) to yield 7 de novo TPS sequences that are evolutionarily distant (<60% sequence identity) yet structurally conserved. Wet-lab experiments confirm that 2 of the 7 candidates possess TPS enzymatic activity—achieving functional enzyme de novo design at a GPU cost below $200.

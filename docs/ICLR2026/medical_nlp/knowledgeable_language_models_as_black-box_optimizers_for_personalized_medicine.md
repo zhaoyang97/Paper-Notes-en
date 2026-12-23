@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89b8ebae62f0c8a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/knowledgeable_language_models_as_black-box_optimizers_for_personalized_medicine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/knowledgeable_language_models_as_black-box_optimizers_for_personalized_medicine/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledgeable Language Models as Black-Box Optimizers for Personalized Medicine
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.20975](https://arxiv.org/abs/2509.20975)  
 **Code**: [Code](https://code.roche.com/braid/projects/leon)  
 **Area**: Medical Imaging/Personalized Medicine  
-**Keywords**: Large Language Model Optimization, Personalized Medicine, Black-Box Optimization, Distribution Shift, Prior Knowledge
+**Keywords**: Large Language Model Optimization, Personalized Medicine, Black-Box Optimization, Distribution Shift, Prior Knowledge  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/knowledgeable_language_models_as_black-box_optimizers_for_personalized_medicine/](https://en.papernotes.org/ICLR2026/medical_nlp/knowledgeable_language_models_as_black-box_optimizers_for_personalized_medicine/)  
 
 ## TL;DR
 

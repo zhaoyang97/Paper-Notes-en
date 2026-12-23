@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cc208b5a7346705
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Hierarchical Feature Sharing for Efficient Dataset Condensation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2310.07506](https://arxiv.org/abs/2310.07506)  
 **Code**: None (no code link provided in the paper)  
 **Area**: Model Compression / Dataset Distillation  
-**Keywords**: Dataset Distillation, Data Parameterization, Hierarchical Feature Sharing, Data Redundancy Pruning, Storage Efficiency
+**Keywords**: Dataset Distillation, Data Parameterization, Hierarchical Feature Sharing, Data Redundancy Pruning, Storage Efficiency  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/](https://en.papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39a6ec57e4ef3752
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MERIT: Multi-domain Efficient RAW Image Translation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MERIT_Multi-domain_Efficient_RAW_Image_Translation_CVPR_2026_paper.html)  
 **Code**: Available (Open-sourced per the paper, link to be confirmed)  
 **Area**: Image Generation / RAW Image Translation / Cross-camera Domain Adaptation  
-**Keywords**: RAW2RAW translation, multi-domain generation, sensor noise modeling, large-kernel attention, GAN
+**Keywords**: RAW2RAW translation, multi-domain generation, sensor noise modeling, large-kernel attention, GAN  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/](https://en.papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/)  
 
 ## TL;DR
 MERIT is the first unified framework to achieve multi-camera RAW-to-RAW translation using a single model. By conditioning on style embeddings, it enables translation from any source domain to any target domain. It explicitly aligns Poisson-Gaussian noise statistics through sensor-aware noise modeling and enhances RAW feature representation with multi-scale large-kernel attention. The authors also release MDRAW, the first multi-domain RAW benchmark. MERIT outperforms previous methods in both image quality ($+5.56$ dB PSNR) and scalability (approx. 80% reduction in training iterations).

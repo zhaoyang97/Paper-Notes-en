@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d451a7fe6044887
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/provable_ordering_and_continuity_in_vision-language_pretraining_for_generalizabl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/provable_ordering_and_continuity_in_vision-language_pretraining_for_generalizabl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable Ordering and Continuity in Vision-Language Pretraining for Generalizable Embodied Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.01218](https://arxiv.org/abs/2502.01218)  
 **Code**: [https://actol-pretrain.github.io/](https://actol-pretrain.github.io/)  
 **Area**: Reinforcement Learning
-**Keywords**: Vision-language pretraining, embodied intelligence, imitation learning, temporal consistency, Brownian bridge
+**Keywords**: Vision-language pretraining, embodied intelligence, imitation learning, temporal consistency, Brownian bridge  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/provable_ordering_and_continuity_in_vision-language_pretraining_for_generalizabl/](https://en.papernotes.org/NeurIPS2025/robotics/provable_ordering_and_continuity_in_vision-language_pretraining_for_generalizabl/)  
 
 ## TL;DR
 This paper proposes AcTOL, which learns ordered and continuous vision-language representations via a visual-language ordering loss and a Brownian bridge constraint, without relying on rigid goal-reaching assumptions, achieving significant improvements on downstream simulated and real-world robot manipulation tasks.

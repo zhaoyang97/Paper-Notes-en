@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a3f6a8da7764cdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/opendpr_open-vocabulary_change_detection_via_vision-centric_diffusion-guided_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/opendpr_open-vocabulary_change_detection_via_vision-centric_diffusion-guided_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenDPR: Open-Vocabulary Change Detection via Vision-Centric Diffusion-Guided Prototype Retrieval for Remote Sensing Imagery
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27645](https://arxiv.org/abs/2603.27645)  
 **Code**: [https://github.com/guoqi2002/OpenDPR](https://github.com/guoqi2002/OpenDPR) (Available, code releasing soon)  
 **Area**: Image Generation  
-**Keywords**: Open-vocabulary change detection, remote sensing imagery, diffusion models, prototype retrieval, vision foundation models
+**Keywords**: Open-vocabulary change detection, remote sensing imagery, diffusion models, prototype retrieval, vision foundation models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/opendpr_open-vocabulary_change_detection_via_vision-centric_diffusion-guided_pro/](https://en.papernotes.org/CVPR2026/image_generation/opendpr_open-vocabulary_change_detection_via_vision-centric_diffusion-guided_pro/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: e871f384c9a57d0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # HalluGuard: Demystifying Data-Driven and Reasoning-Driven Hallucinations in LLMs
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: e871f384c9a57d0d
 **Code**: Open-sourced (HalluGuard, link provided in the paper)  
 **Area**: LLM Hallucination Detection / Trustworthy LLM  
 **Keywords**: Hallucination Detection, Neural Tangent Kernel, Hallucination Risk Bound, Data-Driven Hallucination, Reasoning-Driven Hallucination  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/](https://en.papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/)  
 
 ## TL;DR
 This paper proposes a unified theoretical framework called the "Hallucination Risk Bound," which decomposes the hallucination risk of LLMs into a **data-driven term** (representational bias during training) and a **reasoning-driven term** (instability during decoding) using the triangle inequality. Based on this, the authors design HalluGuard, an NTK-based spectral proxy score that requires no external references or hallucination annotations, achieving consistent SOTA performance across 10 benchmarks, 11 baselines, and 9 backbones.

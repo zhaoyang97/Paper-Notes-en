@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: df926e2bd9e07af4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction_guided_image_editing_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction_guided_image_editing_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADIEE: Automatic Dataset Creation and Scorer for Instruction-Guided Image Editing Evaluation
 
 **Conference**: ICCV 2025  
 **Code**: [GitHub](https://github.com/SherryXTChen/ADIEE.git)  
 **Area**: Image Editing Evaluation / Vision-Language Models  
-**Keywords**: image editing evaluation, automated scoring, VLM fine-tuning, reward model, instruction-guided editing
+**Keywords**: image editing evaluation, automated scoring, VLM fine-tuning, reward model, instruction-guided editing  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction_guided_image_editing_evaluation/](https://en.papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction_guided_image_editing_evaluation/)  
 
 ## TL;DR
 

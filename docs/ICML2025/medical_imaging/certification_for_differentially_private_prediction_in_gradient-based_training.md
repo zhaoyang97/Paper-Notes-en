@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 010d8b4558b343dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/certification_for_differentially_private_prediction_in_gradient-based_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/certification_for_differentially_private_prediction_in_gradient-based_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Certification for Differentially Private Prediction in Gradient-Based Training
 
 **Conference**: ICML2025  
 **arXiv**: [2406.13433](https://arxiv.org/abs/2406.13433)  
 **Code**: To be confirmed  
 **Area**: Medical Images  
-**Keywords**: Differential Privacy, Private Prediction, Smooth Sensitivity, Parameter-Space Bounds, Interval Propagation, Medical Imaging, Natural Language Processing
+**Keywords**: Differential Privacy, Private Prediction, Smooth Sensitivity, Parameter-Space Bounds, Interval Propagation, Medical Imaging, Natural Language Processing  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/certification_for_differentially_private_prediction_in_gradient-based_training/](https://en.papernotes.org/ICML2025/medical_imaging/certification_for_differentially_private_prediction_in_gradient-based_training/)  
 
 ## TL;DR
 

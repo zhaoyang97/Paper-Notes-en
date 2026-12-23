@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 327efb6a16c6dfbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/physctrl_generative_physics_for_controllable_and_physicsgrou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/physctrl_generative_physics_for_controllable_and_physicsgrou/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysCtrl: Generative Physics for Controllable and Physics-Grounded Video Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20358](https://arxiv.org/abs/2509.20358)  
 **Code**: [Project Page](https://cwchenwang.github.io/physctrl)  
 **Area**: Image/Video Generation
-**Keywords**: Physics-driven video generation, diffusion models, 3D point trajectories, material simulation, force control
+**Keywords**: Physics-driven video generation, diffusion models, 3D point trajectories, material simulation, force control  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/physctrl_generative_physics_for_controllable_and_physicsgrou/](https://en.papernotes.org/NeurIPS2025/video_generation/physctrl_generative_physics_for_controllable_and_physicsgrou/)  
 
 ## TL;DR
 

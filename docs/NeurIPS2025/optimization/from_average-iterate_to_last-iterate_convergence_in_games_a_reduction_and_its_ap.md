@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf1cb2d15937bf0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/from_average-iterate_to_last-iterate_convergence_in_games_a_reduction_and_its_ap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/from_average-iterate_to_last-iterate_convergence_in_games_a_reduction_and_its_ap/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Average-Iterate to Last-Iterate Convergence in Games: A Reduction and Its Applications
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.03464](https://arxiv.org/abs/2506.03464)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Game learning, last-iterate convergence, OMWU, zero-sum games, black-box reduction
+**Keywords**: Game learning, last-iterate convergence, OMWU, zero-sum games, black-box reduction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/from_average-iterate_to_last-iterate_convergence_in_games_a_reduction_and_its_ap/](https://en.papernotes.org/NeurIPS2025/optimization/from_average-iterate_to_last-iterate_convergence_in_games_a_reduction_and_its_ap/)  
 
 ## TL;DR
 Proposes the A2L (Average to Last-iterate) black-box reduction. For games where the utility function is linear with respect to both a player's own strategy and the opponents' joint strategy, A2L converts the average-iterate of any uncoupled learning dynamics into the last-iterate of a new dynamics. Consequently, it achieves state-of-the-art (SOTA) last-iterate convergence rates of $O(\log d / T)$ under gradient feedback and $\tilde{O}(d^{1/5}T^{-1/5})$ under bandit feedback in multi-player zero-sum polymatrix games.

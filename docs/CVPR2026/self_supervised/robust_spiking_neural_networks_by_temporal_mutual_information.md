@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87782f60704ac451
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/robust_spiking_neural_networks_by_temporal_mutual_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/robust_spiking_neural_networks_by_temporal_mutual_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Spiking Neural Networks by Temporal Mutual Information
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Robust_Spiking_Neural_Networks_by_Temporal_Mutual_Information_CVPR_2026_paper.html)  
 **Code**: https://github.com/zju-bmilab/SNN_TMI_code  
 **Area**: Spiking Neural Networks / Adversarial Robustness  
-**Keywords**: Spiking Neural Networks, Adversarial Robustness, Mutual Information, Information Bottleneck, Temporal Characteristics
+**Keywords**: Spiking Neural Networks, Adversarial Robustness, Mutual Information, Information Bottleneck, Temporal Characteristics  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/robust_spiking_neural_networks_by_temporal_mutual_information/](https://en.papernotes.org/CVPR2026/self_supervised/robust_spiking_neural_networks_by_temporal_mutual_information/)  
 
 ## TL;DR
 From an information theory perspective, this paper proves that the upper bound of the robust error in deep networks is determined by the "mutual information (MI) between input and hidden representations." It indicates that the unique temporal characteristics of SNNs (accumulative firing + temporal spike dependence) naturally result in smaller mutual information. Based on this, it proposes a TMI regularization term that directly minimizes MI along the temporal dimension, consistently enhancing the intrinsic robustness of SNNs across multiple datasets like CIFAR/ImageNet under various attacks.

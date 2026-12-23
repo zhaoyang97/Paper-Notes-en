@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75c008b67972d6b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/ui-ins_enhancing_gui_grounding_with_multi-perspective_instruction_as_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/ui-ins_enhancing_gui_grounding_with_multi-perspective_instruction_as_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # UI-Ins: Enhancing GUI Grounding with Multi-Perspective Instruction-as-Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dsQHm7YX9c](https://openreview.net/forum?id=dsQHm7YX9c)  
 **Code**: Yes (The paper states that all code and models are released)  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: GUI grounding, Multi-perspective instructions, Instruction-as-Reasoning, SFT+GRPO, Data cleaning
+**Keywords**: GUI grounding, Multi-perspective instructions, Instruction-as-Reasoning, SFT+GRPO, Data cleaning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/ui-ins_enhancing_gui_grounding_with_multi-perspective_instruction_as_reasoning/](https://en.papernotes.org/ICLR2026/llm_agent/ui-ins_enhancing_gui_grounding_with_multi-perspective_instruction_as_reasoning/)  
 
 ## TL;DR
 This paper upgrades "natural language instructions" from passive inputs to active reasoning paths (Instruction-as-Reasoning). It uses a data pipeline to clean noisy annotations and expand each instruction into four perspectives: appearance, function, location, and intent. Subsequently, SFT is employed to teach the model to treat "rewriting instructions into a specific perspective" as explicit reasoning, followed by GRPO to enable the model to autonomously select or combine the most effective perspectives. The resulting UI-Ins-7B/32B achieves SOTA on five GUI grounding benchmarks (UI-I2E-Bench 87.3%, ScreenSpot-Pro 57.0%) and attains a 74.1% success rate on the AndroidWorld online agent.

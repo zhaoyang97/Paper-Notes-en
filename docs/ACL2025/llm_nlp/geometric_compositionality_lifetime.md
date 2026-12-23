@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9c6785e9f4b7b9e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/geometric_compositionality_lifetime/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/geometric_compositionality_lifetime/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Signatures of Compositionality Across a Language Model's Lifetime
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 9c6785e9f4b7b9e7
 **Code**: [jinhl9/llm-compositionality-lifetime](https://github.com/jinhl9/llm-compositionality-lifetime)  
 **Area**: LLM/NLP  
 **Keywords**: compositionality, intrinsic dimension, manifold hypothesis, representation geometry, training dynamics, form-meaning dichotomy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/geometric_compositionality_lifetime/](https://en.papernotes.org/ACL2025/llm_nlp/geometric_compositionality_lifetime/)  
 
 ## TL;DR
 

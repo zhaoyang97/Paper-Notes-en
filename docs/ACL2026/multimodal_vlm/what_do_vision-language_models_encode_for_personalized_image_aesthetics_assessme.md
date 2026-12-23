@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb0e11e57c512874
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/what_do_vision-language_models_encode_for_personalized_image_aesthetics_assessme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/what_do_vision-language_models_encode_for_personalized_image_aesthetics_assessme/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Do Vision-Language Models Encode for Personalized Image Aesthetics Assessment?
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11374](https://arxiv.org/abs/2604.11374)  
 **Code**: [https://github.com/ynklab/vlm-latent-piaa](https://github.com/ynklab/vlm-latent-piaa)  
 **Area**: Multimodal VLM  
-**Keywords**: Personalized Image Aesthetics Assessment, Vision-Language Models, Linear Probing, Hidden Representations, Image Aesthetics
+**Keywords**: Personalized Image Aesthetics Assessment, Vision-Language Models, Linear Probing, Hidden Representations, Image Aesthetics  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/what_do_vision-language_models_encode_for_personalized_image_aesthetics_assessme/](https://en.papernotes.org/ACL2026/multimodal_vlm/what_do_vision-language_models_encode_for_personalized_image_aesthetics_assessme/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 59d573b223f64370
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe-Sora: Safe Text-to-Video Generation via Graphical Watermarking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12667](https://arxiv.org/abs/2505.12667)  
 **Code**: [https://github.com/Sugewud/Safe-Sora](https://github.com/Sugewud/Safe-Sora)  
 **Area**: Video Generation / Digital Watermarking / Copyright Protection
-**Keywords**: Graphical Watermarking, Video Generation, Mamba, 3D Wavelet Transform, Adaptive Matching
+**Keywords**: Graphical Watermarking, Video Generation, Mamba, 3D Wavelet Transform, Adaptive Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/](https://en.papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/)  
 
 ## TL;DR
 Safe-Sora is the first method to embed **graphical watermarks** (e.g., logo images) directly into the video generation pipeline. It employs a coarse-to-fine adaptive matching strategy to assign watermark patches to visually similar frames and regions, and designs a 3D wavelet transform-enhanced Mamba architecture for spatiotemporal fusion. The method substantially outperforms all baselines in both video quality (FVD 3.77 vs. the second-best 154.35) and watermark fidelity.

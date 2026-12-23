@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0db3ab5614a998b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/langtraj_diffusion_model_and_dataset_for_language-conditioned_trajectory_simulat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/langtraj_diffusion_model_and_dataset_for_language-conditioned_trajectory_simulat/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangTraj: Diffusion Model and Dataset for Language-Conditioned Trajectory Simulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.11521](https://arxiv.org/abs/2504.11521)  
 **Code**: [Project Page](https://langtraj.github.io/)  
 **Area**: Autonomous Driving
-**Keywords**: traffic simulation, language conditioning, diffusion model, trajectory generation, autonomous driving
+**Keywords**: traffic simulation, language conditioning, diffusion model, trajectory generation, autonomous driving  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/langtraj_diffusion_model_and_dataset_for_language-conditioned_trajectory_simulat/](https://en.papernotes.org/ICCV2025/autonomous_driving/langtraj_diffusion_model_and_dataset_for_language-conditioned_trajectory_simulat/)  
 
 ## TL;DR
 

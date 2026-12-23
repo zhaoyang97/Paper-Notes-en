@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 276eef1651a5bc9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Energy-Based Models via Adversarial Training: Unifying Discrimination and Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I9iai932rK](https://openreview.net/forum?id=I9iai932rK)  
 **Code**: https://github.com/xuwangyin/DAT (Available)  
 **Area**: Diffusion Models / Energy-Based Models / Image Generation / Adversarial Robustness  
-**Keywords**: Energy-Based Model (EBM), Adversarial Training, JEM, Discriminative-Generative Unification, Counterfactual Explanation
+**Keywords**: Energy-Based Model (EBM), Adversarial Training, JEM, Discriminative-Generative Unification, Counterfactual Explanation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/](https://en.papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/)  
 
 ## TL;DR
 This paper proposes Dual Adversarial Training (DAT), which replaces the unstable SGLD sampling in JEM with adversarial training (PGD for contrastive samples + BCE loss) to learn the energy function. Combined with adversarial training for the discriminative branch and a two-stage training strategy, it scales energy-based discriminative-generative hybrid models to ImageNet 256×256 for the first time, achieving SOTA-level robust classification and generation quality (FID 3.29, comparable to the autoregressive VAR-d16 and surpassing ADM-G/LDM-4-G).

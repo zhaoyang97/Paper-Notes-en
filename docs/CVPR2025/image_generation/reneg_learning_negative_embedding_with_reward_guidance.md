@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c09ce7261306f79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReNeg: Learning Negative Embedding with Reward Guidance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19637](https://arxiv.org/abs/2412.19637)  
 **Code**: Yes (see paper URL)  
 **Area**: Image Generation  
-**Keywords**: Negative Prompt Optimization, Reward Guidance, Diffusion Models, Classifier-Free Guidance, Human Preference Alignment
+**Keywords**: Negative Prompt Optimization, Reward Guidance, Diffusion Models, Classifier-Free Guidance, Human Preference Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/](https://en.papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/)  
 
 ## TL;DR
 ReNeg proposes directly learning negative embeddings in a continuous text embedding space guided by a reward model, replacing handcrafted negative prompts. By optimizing a minimal number of parameters, it matches the generation quality of full-model fine-tuning methods on the HPSv2 benchmark. Furthermore, the learned embeddings can be directly transferred to other T2I and T2V models.

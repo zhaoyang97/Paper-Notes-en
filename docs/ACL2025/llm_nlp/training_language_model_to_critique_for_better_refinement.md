@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33a94f057076393a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Language Model to Critique for Better Refinement
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.22157](https://arxiv.org/abs/2506.22157)  
 **Code**: [https://github.com/publicstaticvo/critique](https://github.com/publicstaticvo/critique)  
 **Area**: LLM NLP  
-**Keywords**: Critique-Refinement Loop, Critique Utility, DPO Variant, Automatic Preference Learning, Multi-Task Evaluation
+**Keywords**: Critique-Refinement Loop, Critique Utility, DPO Variant, Automatic Preference Learning, Multi-Task Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/](https://en.papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/)  
 
 ## TL;DR
 This paper proposes Refinement-oriented Critique Optimization (RCO), which uses "Critique Utility" (CU)—the ratio of refinement improvement driven by critique—as the reward signal to train the critic model. It is optimized via an MSE objective function of a DPO variant without directly evaluating critique quality. Across five tasks (dialogue generation, summarization, QA, mathematical reasoning, and code generation), RCO-trained 7B/13B critic models significantly outperform 70B baseline models and the DPCO method on CU and RQS metrics.

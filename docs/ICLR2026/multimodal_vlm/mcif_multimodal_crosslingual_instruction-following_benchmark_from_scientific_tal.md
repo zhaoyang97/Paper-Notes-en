@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 0b30cabb5f0700b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCIF: Multimodal Crosslingual Instruction-Following Benchmark from Scientific Talks
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 0b30cabb5f0700b2
 **Code**: [github.com/hlt-mt/mcif](https://github.com/hlt-mt/mcif) / [hf.co/datasets/FBK-MT/MCIF](https://huggingface.co/datasets/FBK-MT/MCIF)  
 **Area**: Multimodal / Evaluation Benchmark  
 **Keywords**: Multimodal LLM, Crosslingual, Instruction Following, Speech, Video, Benchmark, Long Context  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/](https://en.papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/)  
 
 ## TL;DR
 MCIF is the first human-annotated crosslingual multimodal instruction-following benchmark that covers three modalities (speech/video/text), four languages (EN/DE/IT/ZH), and both long/short contexts, with full parallel alignment across all dimensions. Derived from ACL scientific talk videos, evaluations of 23 mainstream models reveal significant gaps in current MLLMs regarding long-context summarization, joint speech-video understanding, and fine-grained QA.

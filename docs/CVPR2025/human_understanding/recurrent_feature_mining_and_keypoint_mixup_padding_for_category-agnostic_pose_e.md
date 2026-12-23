@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6da5466cb7e82f1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/recurrent_feature_mining_and_keypoint_mixup_padding_for_category-agnostic_pose_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/recurrent_feature_mining_and_keypoint_mixup_padding_for_category-agnostic_pose_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recurrent Feature Mining and Keypoint Mixup Padding for Category-Agnostic Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21140](https://arxiv.org/abs/2503.21140)  
 **Code**: [https://github.com/chenbys/FMMP](https://github.com/chenbys/FMMP)  
 **Area**: Human/Object Pose Estimation  
-**Keywords**: Category-Agnostic Pose Estimation, Deformable Attention, Keypoint Mixup Padding, Few-Shot Learning, Structure-Aware Features
+**Keywords**: Category-Agnostic Pose Estimation, Deformable Attention, Keypoint Mixup Padding, Few-Shot Learning, Structure-Aware Features  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/recurrent_feature_mining_and_keypoint_mixup_padding_for_category-agnostic_pose_e/](https://en.papernotes.org/CVPR2025/human_understanding/recurrent_feature_mining_and_keypoint_mixup_padding_for_category-agnostic_pose_e/)  
 
 ## TL;DR
 

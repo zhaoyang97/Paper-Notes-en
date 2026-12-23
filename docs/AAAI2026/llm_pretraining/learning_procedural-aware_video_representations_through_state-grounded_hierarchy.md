@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d69dbf8a66e5fb78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Procedural-aware Video Representations through State-Grounded Hierarchy Unfolding
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.20073](https://arxiv.org/abs/2511.20073)  
 **Code**: [https://github.com/zhao-jinghan/TSS-unfolding](https://github.com/zhao-jinghan/TSS-unfolding)  
 **Area**: LLM Pretraining
-**Keywords**: Procedural video understanding, state grounding, hierarchical learning, progressive pretraining, video representation
+**Keywords**: Procedural video understanding, state grounding, hierarchical learning, progressive pretraining, video representation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/](https://en.papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/)  
 
 ## TL;DR
 This paper proposes a Task-Step-State (TSS) three-level semantic framework that introduces "state" as a visual grounding layer within the conventional task-step hierarchy, and designs a progressive pretraining strategy following a U-shaped path (Task→Step→State→Step→Task) to unfold the TSS hierarchy stage by stage. The approach achieves comprehensive state-of-the-art performance on task recognition, step recognition, and step forecasting tasks on the COIN and CrossTask datasets.

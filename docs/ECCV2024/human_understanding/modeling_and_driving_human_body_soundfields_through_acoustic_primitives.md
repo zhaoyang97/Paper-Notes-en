@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 039ef1be1e708f78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling and Driving Human Body Soundfields through Acoustic Primitives
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13083](https://arxiv.org/abs/2407.13083)  
 **Code**: Yes ([https://wikichao.github.io/Acoustic-Primitives/](https://wikichao.github.io/Acoustic-Primitives/))  
 **Area**: Human Body Understanding  
-**Keywords**: Soundfield Modeling, Acoustic Primitives, Spatial Audio, Human Pose, AR/VR
+**Keywords**: Soundfield Modeling, Acoustic Primitives, Spatial Audio, Human Pose, AR/VR  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/](https://en.papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/)  
 
 ## TL;DR
 

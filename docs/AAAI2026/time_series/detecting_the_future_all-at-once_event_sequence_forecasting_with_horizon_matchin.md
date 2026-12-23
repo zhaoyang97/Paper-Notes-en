@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd3525071c1a28a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/detecting_the_future_all-at-once_event_sequence_forecasting_with_horizon_matchin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/detecting_the_future_all-at-once_event_sequence_forecasting_with_horizon_matchin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting the Future: All-at-Once Event Sequence Forecasting with Horizon Matching
 
 **Conference**: AAAI 2026  
 **arXiv**: [2408.13131](https://arxiv.org/abs/2408.13131)  
 **Code**: [github.com/ivan-chai/hotpp-benchmark](https://github.com/ivan-chai/hotpp-benchmark)  
 **Area**: Time Series / Event Sequence Forecasting  
-**Keywords**: Event sequence forecasting, temporal point processes, matching loss, long-horizon forecasting, Hungarian algorithm
+**Keywords**: Event sequence forecasting, temporal point processes, matching loss, long-horizon forecasting, Hungarian algorithm  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/detecting_the_future_all-at-once_event_sequence_forecasting_with_horizon_matchin/](https://en.papernotes.org/AAAI2026/time_series/detecting_the_future_all-at-once_event_sequence_forecasting_with_horizon_matchin/)  
 
 ## TL;DR
 

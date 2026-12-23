@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 30cd89cc0963953f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Selection to Scheduling: Federated Geometry-Aware Correction Makes Exemplar Replay Work Better under Continual Dynamic Heterogeneity
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 30cd89cc0963953f
 **Code**: None  
 **Area**: Optimization  
 **Keywords**: Federated Continual Learning, Exemplar Replay, Equiangular Tight Frame, Geometric Alignment, Class Imbalance Debiasing  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/](https://en.papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/)  
 
 ## TL;DR
 Addressing the pain point in Federated Continual Learning (FCL) where "selecting samples is easy, but utilizing them is difficult," FEAT does not modify the replay strategy itself. Instead, it employs a set of fixed ETF prototypes shared across all clients. It uses geometric structure distillation during training to align feature angles across clients and applies energy-based geometric correction during inference to "pull back" tail-class features from head-class subspaces. As a plug-and-play module layered on Re-Fed+ or FedCBDR, it yields stable performance gains.

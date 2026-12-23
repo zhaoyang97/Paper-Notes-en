@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39f874a7e3a63d02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Atlas of In-Context Learning: How Attention Heads Shape In-Context Retrieval Augmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15807](https://arxiv.org/abs/2505.15807)  
 **Code**: [https://github.com/pkhdipraja/in-context-atlas](https://github.com/pkhdipraja/in-context-atlas)  
 **Area**: LLM Pretraining
-**Keywords**: In-Context Learning, Attention Head Analysis, Retrieval Augmentation, AttnLRP, Knowledge Attribution
+**Keywords**: In-Context Learning, Attention Head Analysis, Retrieval Augmentation, AttnLRP, Knowledge Attribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/)  
 
 ## TL;DR
 This paper systematically dissects the internal mechanisms of LLMs in in-context retrieval augmented QA using the AttnLRP attribution method. Three functionally specialized attention head types are identified — Task heads (middle layers, parsing instructions/questions), Retrieval heads (later layers, verbatim copying of contextual answers), and Parametric heads (encoding parametric knowledge) — and their functions are validated via Function Vector injection and source-tracking probes, achieving ROC AUC ≥94% on Llama-3.1/Mistral/Gemma.

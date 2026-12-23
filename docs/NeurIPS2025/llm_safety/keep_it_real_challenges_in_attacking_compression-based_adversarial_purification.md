@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 225d6c58a5cb9a5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/keep_it_real_challenges_in_attacking_compression-based_adversarial_purification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/keep_it_real_challenges_in_attacking_compression-based_adversarial_purification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Keep It Real: Challenges in Attacking Compression-Based Adversarial Purification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.05489](https://arxiv.org/abs/2508.05489)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: adversarial robustness, image compression, adversarial purification, realistic reconstruction, adaptive attacks
+**Keywords**: adversarial robustness, image compression, adversarial purification, realistic reconstruction, adaptive attacks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/keep_it_real_challenges_in_attacking_compression-based_adversarial_purification/](https://en.papernotes.org/NeurIPS2025/llm_safety/keep_it_real_challenges_in_attacking_compression-based_adversarial_purification/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f5d9fcdac7c0fc93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Slowness in Central Vision Drives Semantic Object Learning
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.04462](https://arxiv.org/abs/2602.04462)  
 **Code**: None  
 **Area**: Self-supervised Learning  
-**Keywords**: central vision, temporal slowness, self-supervised learning, Ego4D, semantic representation
+**Keywords**: central vision, temporal slowness, self-supervised learning, Ego4D, semantic representation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/](https://en.papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/)  
 
 ## TL;DR
 By simulating human central vision (fixation-based cropping) and the temporal slowness principle (temporal contrastive learning), this work trains an SSL model on Ego4D data. The findings suggest that the combination of these two effectively enhances semantic object representations—central vision strengthens foreground extraction, while temporal slowness distills semantic information during fixations.

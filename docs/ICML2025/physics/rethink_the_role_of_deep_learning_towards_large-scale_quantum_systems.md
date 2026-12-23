@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 59bf12f370b418c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethink the Role of Deep Learning towards Large-scale Quantum Systems
 
 **Conference**: ICML2025  
 **arXiv**: [2505.13852](https://arxiv.org/abs/2505.13852)  
 **Code**: [GitHub](https://github.com/) (Some dataset generation code has been open-sourced)  
 **Area**: Physics / Quantum System Learning  
-**Keywords**: Quantum System Learning, Ground State Property Estimation, Quantum Phase Classification, Deep Learning vs. Machine Learning, Classical Shadow, Large-scale Quantum Systems
+**Keywords**: Quantum System Learning, Ground State Property Estimation, Quantum Phase Classification, Deep Learning vs. Machine Learning, Classical Shadow, Large-scale Quantum Systems  
+**Web**: [https://en.papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/](https://en.papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/)  
 
 ## TL;DR
 

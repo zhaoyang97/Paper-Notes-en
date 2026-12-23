@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 38ee2c1bcc799228
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaSpatial: Reinforcing 3D Spatial Reasoning in VLMs for the Metaverse
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 38ee2c1bcc799228
 **Code**: To be confirmed  
 **Area**: VLM Reasoning / 3D Scene Layout Generation / Reinforcement Learning  
 **Keywords**: 3D Spatial Reasoning, VLM, Reinforcement Learning, GRPO, Scene Layout Generation, Physical Constraints, Multi-round Refinement  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/](https://en.papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/)  
 
 ## TL;DR
 MetaSpatial models 3D indoor scene layout generation as an RL policy learning problem. It proposes the 3D-SPO algorithm, which injects physics-aware advantage modulation into coordinate tokens based on GRPO and stacks discounted returns from multi-round refinement trajectories during training. This enables the VLM to directly generate physically plausible and format-stable (x,y,z) layouts without any ground-truth annotations or post-processing.

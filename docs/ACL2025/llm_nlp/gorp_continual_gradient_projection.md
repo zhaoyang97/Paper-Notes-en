@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9c3e372bfa4d53d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/) for clean math rendering, diagrams, and cross-venue search.
+
 # GORP: Continual Gradient Low-Rank Projection Fine-Tuning for LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.02503](https://arxiv.org/abs/2507.02503)  
 **Code**: [https://github.com/Wcxwcxw/GORP](https://github.com/Wcxwcxw/GORP)  
 **Area**: LLM/NLP  
-**Keywords**: Continual Learning, Gradient Projection, LoRA, Catastrophic Forgetting, Low-Rank Optimization
+**Keywords**: Continual Learning, Gradient Projection, LoRA, Catastrophic Forgetting, Low-Rank Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/](https://en.papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/)  
 
 ## TL;DR
 GORP proposes to unify the gradients of full-rank parameters and LoRA low-rank parameters by projecting them into a low-rank gradient subspace for joint updates. By utilizing the first moment of Adam to implicitly construct a shared gradient space across tasks, it alleviates catastrophic forgetting. In continual learning settings on T5 and LLaMA2, its performance is close to the multi-task joint training upper bound.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e64e51ac25c9809
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image-Feature Weak-to-Strong Consistency: An Enhanced Paradigm for Semi-Supervised Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.12614](https://arxiv.org/abs/2408.12614)  
 **Code**: [https://github.com/wuzhiyu/IFMatch](https://github.com/wuzhiyu/IFMatch)  
 **Area**: LLM Evaluation  
-**Keywords**: Semi-supervised learning, feature perturbation, consistency regularization, naive sample identification, data augmentation
+**Keywords**: Semi-supervised learning, feature perturbation, consistency regularization, naive sample identification, data augmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/](https://en.papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/)  
 
 ## TL;DR
 

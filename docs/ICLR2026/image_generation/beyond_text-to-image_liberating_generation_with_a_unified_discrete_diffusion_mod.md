@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 839a843cd741cda0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Text-to-Image: Liberating Generation with a Unified Discrete Diffusion Model
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pG0WTde3pR](https://openreview.net/forum?id=pG0WTde3pR)  
 **Code**: https://github.com/M-E-AGI-Lab/Muddit (Model weights: https://huggingface.co/MeissonFlow/Muddit)  
 **Area**: Unified Generation / Discrete Diffusion / Multimodal  
-**Keywords**: Unified Generative Model, Discrete Diffusion, Visual Priors, Parallel Decoding, MaskGIT
+**Keywords**: Unified Generative Model, Discrete Diffusion, Visual Priors, Parallel Decoding, MaskGIT  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/](https://en.papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/)  
 
 ## TL;DR
 Muddit integrates text and images into a single absorbing-state (masked) discrete diffusion framework. Utilizing an MM-DiT shared generator initialized from the text-to-image model Meissonic, it performs text-to-image generation, image-to-text generation, and VQA by only switching the condition signal $c$. With 1B parameters, it matches or exceeds the quality and efficiency of significantly larger autoregressive unified models.

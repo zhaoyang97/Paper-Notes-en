@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 70487de95777321d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # NAIPv2: Debiased Pairwise Learning for Efficient Paper Quality Estimation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 70487de95777321d
 **Code**: [https://sway.cloud.microsoft/Pr42npP80MfPhvj8](https://sway.cloud.microsoft/Pr42npP80MfPhvj8)  
 **Area**: Paper Quality Estimation / Automated Peer Review / LLM Evaluation  
 **Keywords**: Paper Quality Estimation, Pairwise Learning, Debiasing, Bradley-Terry, Review Confidence, Pointwise Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/](https://en.papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/)  
 
 ## TL;DR
 NAIPv2 reformulates "paper quality scoring" as **pairwise ranking learning within the same field and year**, augmented by an RTS signal that probabilistically fuses review scores with confidence. It learns relative superiority during training and degrades to a linear-time pointwise regressor during deployment, achieving SOTA results on ICLR review prediction (78.2% AUC / 0.432 Spearman) while being thousands of times faster than autoregressive LLM reviewers.

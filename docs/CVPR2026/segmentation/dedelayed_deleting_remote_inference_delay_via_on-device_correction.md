@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3587563a9872671
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/dedelayed_deleting_remote_inference_delay_via_on-device_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/dedelayed_deleting_remote_inference_delay_via_on-device_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeDelayed: Deleting Remote Inference Delay via On-Device Correction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.13714](https://arxiv.org/abs/2510.13714)  
 **Code**: [github.com/InterDigitalInc/dedelayed](https://github.com/InterDigitalInc/dedelayed)  
 **Area**: Image Segmentation  
-**Keywords**: Collaborative inference, Real-time video segmentation, Delay compensation, Temporal prediction, Edge-cloud collaboration
+**Keywords**: Collaborative inference, Real-time video segmentation, Delay compensation, Temporal prediction, Edge-cloud collaboration  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/dedelayed_deleting_remote_inference_delay_via_on-device_correction/](https://en.papernotes.org/CVPR2026/segmentation/dedelayed_deleting_remote_inference_delay_via_on-device_correction/)  
 
 ## TL;DR
 This paper proposes DeDelayed, an edge-cloud collaborative inference framework that combines a lightweight local image model with a delay-aware cloud temporal prediction video model. By training the cloud model for temporal prediction to compensate for network latency, the framework improves mIoU by 6.4 compared to purely local inference and by 9.8 compared to purely remote inference under a 100ms delay.

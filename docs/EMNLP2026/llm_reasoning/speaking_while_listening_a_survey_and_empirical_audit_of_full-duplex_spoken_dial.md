@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 8b6e44cbc1063cd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speaking While Listening: A Survey and Empirical Audit of Full-Duplex Spoken Dialogue Systems
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1126/)  
 **Code**: [https://github.com/MM-Speech/DuplexSurvey](https://github.com/MM-Speech/DuplexSurvey)  
 **Area**: LLM Reasoning  
-**Keywords**: Full-Duplex Spoken Dialogue, Decision State Machine, Interaction Ontology, Architectural Hierarchy, Realization Gap
+**Keywords**: Full-Duplex Spoken Dialogue, Decision State Machine, Interaction Ontology, Architectural Hierarchy, Realization Gap  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/](https://en.papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/)  
 
 ## TL;DR
 This paper introduces three unified formal frameworks—the L0–L3 architectural hierarchy, the $T \times I \times R$ interaction ontology, and a 5-state decision FSM—to resolve the taxonomy crisis in Full-Duplex Spoken Dialogue Systems (FD-SDS), demonstrating through independent empirical audits on FDB v1.5 that a substantial "Realization Gap" exists between architectural reachability and actual learned behaviors due to training data bottlenecks.

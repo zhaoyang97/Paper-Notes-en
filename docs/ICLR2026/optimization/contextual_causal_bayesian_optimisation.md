@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 01557f75932b5543
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextual Causal Bayesian Optimisation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QW0PchhVaD](https://openreview.net/forum?id=QW0PchhVaD)  
 **Code**: Available (Pyro implementation, paper promises release)  
 **Area**: optimization  
-**Keywords**: Bayesian optimization, causal inference, contextual optimization, mixed policy scope, multi-armed bandits, regret bounds
+**Keywords**: Bayesian optimization, causal inference, contextual optimization, mixed policy scope, multi-armed bandits, regret bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/](https://en.papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/)  
 
 ## TL;DR
 This paper proposes CoCa-BO, which unifies the selection of "which variables to intervene on" (causal scope selection) and "what values to intervene with" (contextual Bayesian optimization) into a single search process. It uses a multi-armed bandit to select scopes among all "possibly-optimal mixed policy scopes" (POMPS) and Gaussian processes to select intervention values within each scope, providing the first sublinear regret bound covering both causal BO and contextual BO.

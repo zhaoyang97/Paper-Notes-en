@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb0af9545390a638
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Fabrication of Reality and Fantasy: Scene Generation with LLM-Assisted Prompt Interpretation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12579](https://arxiv.org/abs/2407.12579)  
 **Code**: [Available](https://leo81005.github.io/Reality-and-Fantasy/)  
 **Area**: Image Generation  
-**Keywords**: Text-to-Image Generation, Large Language Models, benchmark, Diffusion Models, Creative Scene Generation
+**Keywords**: Text-to-Image Generation, Large Language Models, benchmark, Diffusion Models, Creative Scene Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/](https://en.papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/)  
 
 ## TL;DR
 

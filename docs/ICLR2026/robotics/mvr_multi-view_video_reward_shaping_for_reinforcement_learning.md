@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c2b559f78f6ed28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVR: Multi-view Video Reward Shaping for Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01694](https://arxiv.org/abs/2603.01694)  
 **Code**: [https://mvr-rl.github.io/](https://mvr-rl.github.io/)  
 **Area**: Reinforcement Learning  
-**Keywords**: Visual Reward Shaping, Multi-view Video, Reinforcement Learning, Vision-Language Models, State Relevance Learning
+**Keywords**: Visual Reward Shaping, Multi-view Video, Reinforcement Learning, Vision-Language Models, State Relevance Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/](https://en.papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/)  
 
 ## TL;DR
 The MVR framework is proposed to utilize video-text similarity from multi-view videos to learn a state relevance function. Combined with state-dependent reward shaping (automatically decaying VLM guidance), it outperforms existing VLM reward methods across 19 tasks in HumanoidBench and MetaWorld.

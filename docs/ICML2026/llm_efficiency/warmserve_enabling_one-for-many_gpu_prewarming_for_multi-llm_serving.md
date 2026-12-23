@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5030cdc206208aaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/warmserve_enabling_one-for-many_gpu_prewarming_for_multi-llm_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/warmserve_enabling_one-for-many_gpu_prewarming_for_multi-llm_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # WarmServe: Multi-model GPU Warm-up Mechanism via Load-Once-Many
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.09472](https://arxiv.org/abs/2512.09472)  
 **Code**: https://github.com/LLMServe/WarmServe  
 **Area**: LLM Efficiency / Multi-model Serving  
-**Keywords**: GPU Warm-up, Multi-LLM Serving, Workload Prediction, Cold Start, Resource Efficiency
+**Keywords**: GPU Warm-up, Multi-LLM Serving, Workload Prediction, Cold Start, Resource Efficiency  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/warmserve_enabling_one-for-many_gpu_prewarming_for_multi-llm_serving/](https://en.papernotes.org/ICML2026/llm_efficiency/warmserve_enabling_one-for-many_gpu_prewarming_for_multi-llm_serving/)  
 
 ## TL;DR
 WarmServe reduces tail TTFT by 50.8x compared to existing systems by analyzing long-term periodic patterns in LLM serving workloads. It proactively preloads multiple model parameters into GPUs, using optimized placement algorithms and dynamic KV cache reservation strategies to quickly launch new instances during request bursts.

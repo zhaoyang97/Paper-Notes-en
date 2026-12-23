@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e032b4d5aa7dd643
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafePTR: Token-Level Jailbreak Defense in Multimodal LLMs via Prune-then-Restore Mechanism
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.01513](https://arxiv.org/abs/2507.01513)  
 **Code**: [GitHub](https://github.com/BT-C/SafePTR)  
 **Area**: LLM Alignment
-**Keywords**: multimodal safety, jailbreak defense, token pruning, MLLM, training-free defense
+**Keywords**: multimodal safety, jailbreak defense, token pruning, MLLM, training-free defense  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/](https://en.papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/)  
 
 ## TL;DR
 By analyzing the propagation mechanism of harmful tokens in multimodal LLMs, this work finds that fewer than 1% of tokens trigger jailbreak behavior in early-to-middle layers. Based on this finding, the training-free SafePTR framework is proposed, which prunes harmful tokens at vulnerable layers and restores benign features in subsequent layers, significantly improving safety without sacrificing task performance.

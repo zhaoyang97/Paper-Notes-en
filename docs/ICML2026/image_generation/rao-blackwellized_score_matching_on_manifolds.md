@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70ceb0d6671b2a5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/rao-blackwellized_score_matching_on_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/rao-blackwellized_score_matching_on_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rao-Blackwellized Score Matching on Manifolds
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25567](https://arxiv.org/abs/2605.25567)  
 **Code**: To be confirmed  
 **Area**: Diffusion models / Score matching on manifolds / Generative modeling theory  
-**Keywords**: Denoising score matching, Manifold hypothesis, Rao-Blackwell, Riemannian score, Extrinsic curvature
+**Keywords**: Denoising score matching, Manifold hypothesis, Rao-Blackwell, Riemannian score, Extrinsic curvature  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/rao-blackwellized_score_matching_on_manifolds/](https://en.papernotes.org/ICML2026/image_generation/rao-blackwellized_score_matching_on_manifolds/)  
 
 ## TL;DR
 When the data distribution lies on an embedded manifold $M\subset\mathbb{R}^D$, the tangential target learned by ambient Gaussian Denoising Score Matching (DSM) contains normal noise channels with variance diverging as $d/\sigma^2$. This paper proves that a single Rao-Blackwell conditioning step on the nearest-point projection $\pi(X)$ cleanly removes this singular channel and expands the remaining target precisely as "intrinsic Riemannian score + $\sigma^2$-order Tweedie correction + $\sigma^2$-order Weingarten/Ricci extrinsic curvature correction."

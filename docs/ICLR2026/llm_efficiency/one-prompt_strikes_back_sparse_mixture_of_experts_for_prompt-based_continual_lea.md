@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08e762e841f1d217
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24483](https://arxiv.org/abs/2509.24483)  
 **Code**: [https://github.com/Minhchuyentoancbn/SMoPE](https://github.com/Minhchuyentoancbn/SMoPE)  
 **Area**: LLM Efficiency  
-**Keywords**: continual learning, prompt tuning, Mixture of Experts, Sparse MoE, Prefix Tuning
+**Keywords**: continual learning, prompt tuning, Mixture of Experts, Sparse MoE, Prefix Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/](https://en.papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/)  
 
 ## TL;DR
 The SMoPE framework is proposed, organizing a single shared prompt into multiple prompt experts within a sparse MoE structure. By implementing dynamic sparse activation via prompt-attention score aggregation, it significantly alleviates knowledge interference while maintaining high parameter efficiency, achieving SOTA results across multiple continual learning benchmarks.

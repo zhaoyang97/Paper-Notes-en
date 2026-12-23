@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 671a99d908379dc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models
 
 **Conference**: NEURIPS2025  
 **arXiv**: [2506.07961](https://arxiv.org/abs/2506.07961)  
 **Code**: [Project Page](https://bridgevla.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language-Action, 3D Manipulation, Heatmap Prediction, Robot Learning, sample efficiency
+**Keywords**: Vision-Language-Action, 3D Manipulation, Heatmap Prediction, Robot Learning, sample efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/)  
 
 ## TL;DR
 This paper proposes BridgeVLA, which projects 3D point clouds into multi-view 2D images and uses 2D heatmaps as an intermediate representation to align the input and output spaces, enabling efficient and effective 3D robot manipulation learning.

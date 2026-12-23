@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fffe408d65731364
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/video_text_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/video_text_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Is That Talk About? A Video-to-Text Summarization Dataset for Scientific Presentations
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: fffe408d65731364
 **Code**: [dongqi.me/projects/VISTA](https://dongqi.me/projects/VISTA)  
 **Area**: LLM (Other)  
 **Keywords**: video summarization, scientific presentations, plan-based generation, multimodal, dataset  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/video_text_summarization/](https://en.papernotes.org/ACL2025/llm_nlp/video_text_summarization/)  
 
 ## TL;DR
 

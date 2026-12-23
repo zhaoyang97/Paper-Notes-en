@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20c1d534f8d1d18d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimMotionEdit: Text-Based Human Motion Editing with Motion Similarity Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18211](https://arxiv.org/abs/2503.18211)  
 **Code**: [https://github.com/lzhyu/SimMotionEdit](https://github.com/lzhyu/SimMotionEdit)  
 **Area**: Human Understanding  
-**Keywords**: Motion Editing, Diffusion Model, Auxiliary Task, Motion Similarity, Transformer
+**Keywords**: Motion Editing, Diffusion Model, Auxiliary Task, Motion Similarity, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/](https://en.papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/)  
 
 ## TL;DR
 Optioning SimMotionEdit, which introduces motion similarity prediction as an auxiliary task paired with a dual-module architecture of Condition Transformer + Diffusion Transformer, achieving SOTA performance in text-driven 3D human motion editing on the MotionFix dataset.

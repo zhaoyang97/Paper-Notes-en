@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f314956349c74748
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Navigation Refinement: Achieving Lane-Level Guidance by Associating Standard-Definition and Online Perception Maps
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=epbzV3FLcI](https://openreview.net/forum?id=epbzV3FLcI)  
 **Code**: https://github.com/WallelWan/OMA-MAT  
 **Area**: Autonomous Driving / HD Map / Lane-level Navigation  
-**Keywords**: Lane-level Navigation, SD Map, Online Perception Map, Map Association, Transformer
+**Keywords**: Lane-level Navigation, SD Map, Online Perception Map, Map Association, Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/](https://en.papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/)  
 
 ## TL;DR
 This paper proposes "Online Navigation Refinement" (ONR), a new task to refine road-level routes from SD maps into lane-level guidance. A lightweight Map Association Transformer (MAT) with path-aware and spatial attention is designed to perform "map-to-map" association between heterogeneous SD maps and on-vehicle online perception maps. MAT outperforms all map-matching baselines on the self-built OMA dataset with a latency of 34ms.

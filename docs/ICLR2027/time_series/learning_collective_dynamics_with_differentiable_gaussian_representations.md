@@ -14,6 +14,9 @@ content_hash: d52926c3cd9eece9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Collective Dynamics with Differentiable Gaussian Representations
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=B6UlUJSvQo](https://openreview.net/forum?id=B6UlUJSvQo)  
 **Code**: [https://github.com/OranAi-Ltd/oransim](https://github.com/OranAi-Ltd/oransim)  
 **Area**: Time Series  
-**Keywords**: collective dynamics, differentiable Gaussian representations, aggregate count forecasting, state-space feedback, probabilistic time series forecasting
+**Keywords**: collective dynamics, differentiable Gaussian representations, aggregate count forecasting, state-space feedback, probabilistic time series forecasting  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/](https://en.papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/)  
 
 ## TL;DR
 This paper introduces Differentiable Gaussian Dynamics (DGD), which combines a learnable Gaussian mixture of latent response propensities, differentiable contact-behavior integration, and feedback recurrence to learn collective dynamics end to end from aggregate counts, outperforming DeepAR-joint in joint behavioral NLL and one-day behavioral-count MAE across four KuaiRand-Pure and Online Retail II windows with at most one-fifth of its parameters.

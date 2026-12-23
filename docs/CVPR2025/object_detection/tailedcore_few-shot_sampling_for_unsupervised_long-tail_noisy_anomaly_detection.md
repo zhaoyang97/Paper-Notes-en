@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47c0c7de868fca71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/tailedcore_few-shot_sampling_for_unsupervised_long-tail_noisy_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/tailedcore_few-shot_sampling_for_unsupervised_long-tail_noisy_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # TailedCore: Few-Shot Sampling for Unsupervised Long-Tail Noisy Anomaly Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02775](https://arxiv.org/abs/2504.02775)  
 **Code**: [https://github.com/YoonGyoJung/TailedCore](https://github.com/YoonGyoJung/TailedCore)  
 **Area**: Others  
-**Keywords**: Unsupervised Anomaly Detection, Long-Tail Distribution, Noise Robustness, Memory Bank, Few-Shot Sampling
+**Keywords**: Unsupervised Anomaly Detection, Long-Tail Distribution, Noise Robustness, Memory Bank, Few-Shot Sampling  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/tailedcore_few-shot_sampling_for_unsupervised_long-tail_noisy_anomaly_detection/](https://en.papernotes.org/CVPR2025/object_detection/tailedcore_few-shot_sampling_for_unsupervised_long-tail_noisy_anomaly_detection/)  
 
 ## TL;DR
 TailedCore addresses a realistic scenario in unsupervised anomaly detection where normal samples contain noisy defects and concurrently follow an unknown long-tail class distribution. It proposes TailSampler to predict class cardinality based on the symmetry assumption of embedding similarity, allowing for the independent sampling of tail-class specimens. This constructs a memory bank model that captures tail-class information while remaining robust to noise, outperforming SOTA in various settings.

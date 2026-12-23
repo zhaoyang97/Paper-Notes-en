@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: e2755f695ebc9297
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.29850](https://arxiv.org/abs/2605.29850)  
 **Code**: [https://github.com/epflneuroailab/mirage](https://github.com/epflneuroailab/mirage)  
 **Area**: Medical Imaging  
-**Keywords**: Whole-Brain fMRI Encoding, Multimodal Foundation Model, Adaptive Layer Gating, Native Multimodal Fusion, Naturalistic Movie Stimuli
+**Keywords**: Whole-Brain fMRI Encoding, Multimodal Foundation Model, Adaptive Layer Gating, Native Multimodal Fusion, Naturalistic Movie Stimuli  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/](https://en.papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/)  
 
 ## TL;DR
 Presents MIRAGE, a whole-brain fMRI encoding framework that pairs frozen Qwen3-Omni multimodal foundation models with learnable cross-attention layer gating poolers and a shared temporal Transformer, setting a new state-of-the-art in naturalistic brain response prediction and out-of-distribution generalization on Algonauts 2025.

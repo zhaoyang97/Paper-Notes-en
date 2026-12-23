@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2102dfb7fa67895
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Unlearnability Phenomenon in RLVR for Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.16787](https://arxiv.org/abs/2605.16787)  
 **Code**: https://github.com/yulinchen99/unlearnability-rlvr  
 **Area**: Safety  
-**Keywords**: RLVR, GRPO, Unlearnable Samples, Gradient Similarity, Representational Deficiencies
+**Keywords**: RLVR, GRPO, Unlearnable Samples, Gradient Similarity, Representational Deficiencies  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/](https://en.papernotes.org/ICML2026/llm_safety/the_unlearnability_phenomenon_in_rlvr_for_language_models/)  
 
 ## TL;DR
 The authors identify a class of "unlearnable samples" in RLVR (GRPO) training: even when correct rollouts are sampled and reward signals are non-zero, the model fails to learn them throughout the entire training process. The root cause is not a scarcity of positive samples, clipping, or KL regularization on the optimization side, but rather that these samples are "gradient outliers" under the initial policy, stemming from representational deficiencies that require mid-training rather than RL post-training to resolve.

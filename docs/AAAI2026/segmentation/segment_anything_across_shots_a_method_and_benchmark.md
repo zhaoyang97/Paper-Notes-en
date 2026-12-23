@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5127f1796327941
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment Anything Across Shots: A Method and Benchmark
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13715](https://arxiv.org/abs/2511.13715)  
 **Code**: [https://henghuiding.com/SAAS/](https://henghuiding.com/SAAS/)  
 **Area**: Segmentation
-**Keywords**: multi-shot video segmentation, SAM2, data augmentation, shot transition detection, benchmark
+**Keywords**: multi-shot video segmentation, SAM2, data augmentation, shot transition detection, benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/](https://en.papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/)  
 
 ## TL;DR
 

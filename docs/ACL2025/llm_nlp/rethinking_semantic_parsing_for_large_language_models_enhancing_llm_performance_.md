@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25225d7702b0af7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Semantic Parsing for Large Language Models: Enhancing LLM Performance with Semantic Hints
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.14469](https://arxiv.org/abs/2409.14469)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Semantic Parsing, Prompt Engineering, SENSE, LLM Enhancement, Zero-Shot
+**Keywords**: Semantic Parsing, Prompt Engineering, SENSE, LLM Enhancement, Zero-Shot  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/](https://en.papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/)  
 
 ## TL;DR
 In response to the counterintuitive phenomenon where "directly inputting semantic parsing results into LLMs actually degrades performance," this paper proposes SENSE—a zero-shot method that embeds semantic hints (rather than explicit parsing results) in the prompt, consistently improving LLM performance across GLUE understanding tasks and generation tasks such as machine translation, paraphrasing, and simplification.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f0f092e51437358
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/) for clean math rendering, diagrams, and cross-venue search.
+
 # HCRE: LLM-based Hierarchical Classification for Cross-Document Relation Extraction
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.07937](https://arxiv.org/abs/2604.07937)  
 **Code**: [https://github.com/XMUDeepLIT/HCRE](https://github.com/XMUDeepLIT/HCRE)  
 **Area**: LLM (Other)  
-**Keywords**: Cross-Document Relation Extraction, Hierarchical Classification, Large Language Models, Error Propagation Mitigation, Predict-then-Verify Strategy
+**Keywords**: Cross-Document Relation Extraction, Hierarchical Classification, Large Language Models, Error Propagation Mitigation, Predict-then-Verify Strategy  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/](https://en.papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/)  
 
 ## TL;DR
 The HCRE model is proposed to transform cross-document relation extraction from direct classification over large relation sets into layer-by-layer hierarchical classification by constructing a hierarchical relation tree. A predict-then-verify inference strategy is designed to mitigate inter-layer error propagation, significantly outperforming SLM and LLM baselines on the CodRED dataset.

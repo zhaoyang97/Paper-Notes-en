@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42a0ed464a765be5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/whats_in_a_latent_leveraging_diffusion_latent_space_for_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/whats_in_a_latent_leveraging_diffusion_latent_space_for_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06698](https://arxiv.org/abs/2503.06698)  
 **Code**: [xthomasbu/GUIDE](https://xthomasbu.github.io/GUIDE)  
 **Area**: Domain Generalization / Diffusion Model Representations
-**Keywords**: Domain Generalization, Diffusion Features, Pseudo-Domain Discovery, Latent Space Analysis, Label-Free Domain
+**Keywords**: Domain Generalization, Diffusion Features, Pseudo-Domain Discovery, Latent Space Analysis, Label-Free Domain  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/whats_in_a_latent_leveraging_diffusion_latent_space_for_domain_generalization/](https://en.papernotes.org/ICCV2025/image_generation/whats_in_a_latent_leveraging_diffusion_latent_space_for_domain_generalization/)  
 
 ## TL;DR
 

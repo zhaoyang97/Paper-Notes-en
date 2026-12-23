@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a9a55e2486064879
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/label-efficient_hyperspectral_image_classification_via_spectral_film_modulation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/label-efficient_hyperspectral_image_classification_via_spectral_film_modulation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Label-Efficient Hyperspectral Image Classification via Spectral FiLM Modulation of Low-Level Pretrained Diffusion Features
 
 **Conference**: ICML2025  
@@ -23,6 +26,7 @@ content_hash: a9a55e2486064879
 **Code**: TBC  
 **Area**: Image Generation  
 **Keywords**: Diffusion Models, Hyperspectral Imaging, Remote Sensing, Label-Efficient Learning, FiLM Modulation  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/label-efficient_hyperspectral_image_classification_via_spectral_film_modulation_/](https://en.papernotes.org/ICML2025/image_generation/label-efficient_hyperspectral_image_classification_via_spectral_film_modulation_/)  
 
 ## TL;DR
 

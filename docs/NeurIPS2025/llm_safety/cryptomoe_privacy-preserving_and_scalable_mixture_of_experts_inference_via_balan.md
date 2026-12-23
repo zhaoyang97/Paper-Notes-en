@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de7dd6c13104b0ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/) for clean math rendering, diagrams, and cross-venue search.
+
 # CryptoMoE: Privacy-Preserving and Scalable Mixture of Experts Inference via Balanced Expert Routing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01197](https://arxiv.org/abs/2511.01197)  
 **Code**: [https://github.com/PKU-SEC-Lab/CryptoMoE](https://github.com/PKU-SEC-Lab/CryptoMoE)  
 **Area**: AI Security
-**Keywords**: Privacy-preserving inference, MoE, Homomorphic Encryption, Secure Multi-Party Computation, Expert Routing
+**Keywords**: Privacy-preserving inference, MoE, Homomorphic Encryption, Secure Multi-Party Computation, Expert Routing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/](https://en.papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/)  
 
 ## TL;DR
 CryptoMoE is the first framework supporting privacy-preserving inference for MoE-based LLMs. By combining balanced expert routing to conceal routing information, a confidence-aware dispatch protocol, and a batch ciphertext matrix multiplication protocol, it achieves 2.8–3.5× latency reduction and 2.9–4.3× communication reduction compared to a dense baseline, with only 0.8% accuracy loss.

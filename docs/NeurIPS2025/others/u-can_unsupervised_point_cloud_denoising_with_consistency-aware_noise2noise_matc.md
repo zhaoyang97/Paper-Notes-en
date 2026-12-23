@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 538554fdc6703bd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/u-can_unsupervised_point_cloud_denoising_with_consistency-aware_noise2noise_matc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/u-can_unsupervised_point_cloud_denoising_with_consistency-aware_noise2noise_matc/) for clean math rendering, diagrams, and cross-venue search.
+
 # U-CAN: Unsupervised Point Cloud Denoising with Consistency-Aware Noise2Noise Matching
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25210](https://arxiv.org/abs/2510.25210)  
 **Code**: Available (Project Page)  
 **Area**: Others  
-**Keywords**: Point cloud denoising, unsupervised learning, Noise2Noise, consistency constraint, geometry reconstruction
+**Keywords**: Point cloud denoising, unsupervised learning, Noise2Noise, consistency constraint, geometry reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/u-can_unsupervised_point_cloud_denoising_with_consistency-aware_noise2noise_matc/](https://en.papernotes.org/NeurIPS2025/others/u-can_unsupervised_point_cloud_denoising_with_consistency-aware_noise2noise_matc/)  
 
 ## TL;DR
 

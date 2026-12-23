@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5a4c7428f954b14a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterRVOS: Interaction-Aware Referring Video Object Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_InterRVOS_Interaction-Aware_Referring_Video_Object_Segmentation_CVPR_2026_paper.html)  
 **Area**: Video Understanding / Referring Segmentation  
-**Keywords**: Referring Video Object Segmentation, Interaction Modeling, Actor-Target, Multimodal Large Language Models, Attention Supervision
+**Keywords**: Referring Video Object Segmentation, Interaction Modeling, Actor-Target, Multimodal Large Language Models, Attention Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/](https://en.papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/)  
 
 ## TL;DR
 This work extends Referring Video Object Segmentation (RVOS) from segmenting only the referred subject (actor) to a new task, InterRVOS, which simultaneously segments both the actor and target in an interaction. The authors constructed InterRVOS-127K, a dataset with 127,000 actor-target dual-mask annotations, and proposed ReVIOSa, an MLLM-based architecture. ReVIOSa explicitly models interaction directionality using two role-specific tokens (`[SEG_ACT]` and `[SEG_TAR]`) combined with an Attention Mask Loss (AML), significantly outperforming existing methods on the new benchmark.

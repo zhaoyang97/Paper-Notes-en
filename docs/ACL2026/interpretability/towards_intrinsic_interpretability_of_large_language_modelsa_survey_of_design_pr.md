@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1b571a8dba20c1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/towards_intrinsic_interpretability_of_large_language_modelsa_survey_of_design_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/towards_intrinsic_interpretability_of_large_language_modelsa_survey_of_design_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Intrinsic Interpretability of Large Language Models: A Survey of Design Principles and Architectures
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16042](https://arxiv.org/abs/2604.16042)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Intrinsic interpretability, Large Language Models, Design paradigm taxonomy, Modular architecture, Sparse induction
+**Keywords**: Intrinsic interpretability, Large Language Models, Design paradigm taxonomy, Modular architecture, Sparse induction  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/towards_intrinsic_interpretability_of_large_language_modelsa_survey_of_design_pr/](https://en.papernotes.org/ACL2026/interpretability/towards_intrinsic_interpretability_of_large_language_modelsa_survey_of_design_pr/)  
 
 ## TL;DR
 

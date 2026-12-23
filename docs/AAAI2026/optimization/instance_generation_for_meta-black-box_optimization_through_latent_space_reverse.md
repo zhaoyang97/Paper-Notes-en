@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20474e19bb507cbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/instance_generation_for_meta-black-box_optimization_through_latent_space_reverse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/instance_generation_for_meta-black-box_optimization_through_latent_space_reverse/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instance Generation for Meta-Black-Box Optimization through Latent Space Reverse Engineering
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.15810](https://arxiv.org/abs/2509.15810)  
 **Code**: [https://github.com/MetaEvo/Diverse-BBO](https://github.com/MetaEvo/Diverse-BBO)  
 **Area**: Optimization
-**Keywords**: Meta-Black-Box Optimization, Instance Generation, Genetic Programming, Latent Space, Benchmark
+**Keywords**: Meta-Black-Box Optimization, Instance Generation, Genetic Programming, Latent Space, Benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/instance_generation_for_meta-black-box_optimization_through_latent_space_reverse/](https://en.papernotes.org/AAAI2026/optimization/instance_generation_for_meta-black-box_optimization_through_latent_space_reverse/)  
 
 ## TL;DR
 

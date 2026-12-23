@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2476a184ba4f96e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/) for clean math rendering, diagrams, and cross-venue search.
+
 # LADDER: Language Driven Slice Discovery and Error Rectification in Vision Classifiers
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.07832](https://arxiv.org/abs/2408.07832)  
 **Code**: https://github.com/batmanlab/Ladder  
 **Area**: Interpretability / Model Bias & Debiasing  
-**Keywords**: Error slice discovery, bias mitigation, LLM reasoning, vision classifiers, pseudo-labeling
+**Keywords**: Error slice discovery, bias mitigation, LLM reasoning, vision classifiers, pseudo-labeling  
+**Web**: [https://en.papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/](https://en.papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/)  
 
 ## TL;DR
 LADDER "translates" the internal activations of pre-trained vision classifiers into natural language, retrieves error-related sentences, and leverages LLMs to reason out testable hypotheses regarding "which missing attributes cause the model to fail." This enables the discovery and mitigation of multiple biases in any off-the-shelf classifier without requiring any attribute annotations. It consistently outperforms baselines like Domino, Facts, and DFR across 6 natural/medical datasets and over 200 classifiers.

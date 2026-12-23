@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 9dced8aba0a6c9aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\mathbf{Li_2}$: A Theoretical Framework Characterizing Feature Emergence and Delayed Generalization Dynamics
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 9dced8aba0a6c9aa
 **Code**: [github.com/yuandong-tian/understanding](https://github.com/yuandong-tian/understanding/tree/main/ssl/real-dataset/cogo)  
 **Area**: Learning Theory / Optimization Dynamics  
 **Keywords**: grokking, delayed generalization, feature learning, gradient dynamics, energy function, group representation theory, scaling law  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/](https://en.papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/)  
 
 ## TL;DR
 This paper proposes the $\mathbf{Li_2}$ framework. Starting from the first principles of gradient dynamics in two-layer nonlinear networks, it decomposes grokking (delayed generalization) into three stages: "lazy learning → independent feature learning → interactive feature learning." It proves that the independent stage is precisely a gradient ascent on an energy function $E$, where local maxima correspond to emergent features, thereby deriving provable scaling laws for the memory/generalization boundary.

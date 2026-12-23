@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6781caa54b5e511d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETS: Energy-Guided Test-Time Scaling for Training-Free RL Alignment
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 6781caa54b5e511d
 **Code**: https://github.com/sheriyuo/ETS (Available)  
 **Area**: LLM Inference / Test-Time Scaling / Training-Free Alignment  
 **Keywords**: KL-regularized RL closed-form solution, energy reweighting, Monte Carlo, importance sampling, ARM/DLM general purpose  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/](https://en.papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/)  
 
 ## TL;DR
 ETS samples directly from the **closed-form optimal solution** of the KL-regularized RLHF objective, formulating it as "reference policy $\times$ conditional expectation of exponential reward (energy term)." By using Monte Carlo + Self-Normalized Importance Sampling to approximate this energy term at test time, it achieves or exceeds the performance of policies post-trained with RL **without any training**. It maintains practical latency through a lightweight proposal + Fast-dLLM.

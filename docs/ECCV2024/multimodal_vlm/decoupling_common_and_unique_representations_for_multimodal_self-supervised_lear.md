@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b4b703f9e9a2706
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Common and Unique Representations for Multimodal Self-supervised Learning
 
 **Conference**: ECCV2024  
@@ -22,6 +25,7 @@ content_hash: 3b4b703f9e9a2706
 **Code**: [zhu-xlab/DeCUR](https://github.com/zhu-xlab/DeCUR)  
 **Area**: Other  
 **Keywords**: Multimodal self-supervised learning, representation decoupling, redundancy reduction, Barlow Twins, deformable attention  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/](https://en.papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/)  
 
 ## TL;DR
 

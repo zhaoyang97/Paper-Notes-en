@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec9795fc780fd7ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Joint Structured Pruning and Quantization for Efficient Neural Network Training and Compression
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.16638](https://arxiv.org/abs/2502.16638)  
 **Code**: —  
 **Area**: Optimization / Model Compression  
-**Keywords**: structured pruning, quantization-aware training, joint optimization, dependency graph, QADG
+**Keywords**: structured pruning, quantization-aware training, joint optimization, dependency graph, QADG  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/](https://en.papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/)  
 
 ## TL;DR
 Proposed the GETA framework to achieve automatic joint structured pruning and quantization-aware training: Quantization-Aware Dependency Graph (QADG) constructs a generic pruning search space + partially projected SGD guarantees layer-wise bit-width constraints + an interpretable joint learning strategy, achieving competitive or state-of-the-art compression performance on both CNNs and Transformers.

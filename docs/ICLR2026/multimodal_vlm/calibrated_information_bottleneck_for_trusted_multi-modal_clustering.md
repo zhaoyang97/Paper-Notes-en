@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9593d30053620f78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrated Information Bottleneck for Trusted Multi-modal Clustering
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iedlZOdI0d](https://openreview.net/forum?id=iedlZOdI0d)  
 **Code**: https://shizhehu.github.io/  
 **Area**: Self-supervised / Multi-modal Clustering / Representation Learning  
-**Keywords**: Information Bottleneck, Multi-modal Clustering, Confidence Calibration, Pseudo-label Filtering, Trusted Clustering
+**Keywords**: Information Bottleneck, Multi-modal Clustering, Confidence Calibration, Pseudo-label Filtering, Trusted Clustering  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/](https://en.papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/)  
 
 ## TL;DR
 Addressing the heavy reliance of Information Bottleneck (IB) multi-modal clustering on "accurate mutual information estimation" and "clean pseudo-labels," this paper proposes CLIB. By using a parallel multi-head structure with "one main clustering head + multiple modal calibration heads," the model enables mutual error correction between modalities. Combined with a dynamic pseudo-label filtering mechanism based on information redundancy, it simultaneously improves clustering accuracy (77.8% ACC on Caltech-3V) and suppresses over-confidence (halving ECE on multiple datasets).

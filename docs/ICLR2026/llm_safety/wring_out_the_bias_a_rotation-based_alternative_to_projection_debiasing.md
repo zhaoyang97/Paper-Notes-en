@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 16c09fcf8ab7fe17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wring Out the Bias: A Rotation-Based Alternative to Projection Debiasing
 
 **Conference**: ICLR 2026  
 **Paper**: Published as a conference paper at ICLR 2026  
 **Code**: None (Cache not provided)  
 **Area**: Safety  
-**Keywords**: VLM Debiasing, CLIP, Projection Debiasing, Rotational Debiasing, whac-a-mole, Bias Amplification
+**Keywords**: VLM Debiasing, CLIP, Projection Debiasing, Rotational Debiasing, whac-a-mole, Bias Amplification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/](https://en.papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/)  
 
 ## TL;DR
 Addressing the "whac-a-mole" dilemma where "projection debiasing" used in vision-language models like CLIP shifts bias from one concept to another unconsidered one, this paper mathematically proves that projection **necessarily** amplifies bias in orthogonal subspaces. It proposes WRING, a method that replaces "subspace deletion" with "embedding rotation within relevant subspaces," effectively eliminating bias in target concepts while virtually avoiding amplification in unconsidered concepts.

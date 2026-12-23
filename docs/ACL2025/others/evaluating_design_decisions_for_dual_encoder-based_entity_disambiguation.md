@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0de2a30a019a135c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Design Decisions for Dual Encoder-based Entity Disambiguation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.11683](https://arxiv.org/abs/2505.11683)  
 **Code**: Yes (planning to release VerbalizED code and label verbalization data)  
 **Area**: Other  
-**Keywords**: Entity Disambiguation, Dual Encoder, Label Verbalization, Hard Negative Sampling, ZELDA Benchmark
+**Keywords**: Entity Disambiguation, Dual Encoder, Label Verbalization, Hard Negative Sampling, ZELDA Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/](https://en.papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/)  
 
 ## TL;DR
 

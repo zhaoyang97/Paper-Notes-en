@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: 291bbf1f19bc7cc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BusterX: MLLM-Powered AI-Generated Video Forgery Detection and Explanation
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 291bbf1f19bc7cc9
 **Code**: [https://github.com/l8cv/BusterX](https://github.com/l8cv/BusterX)  
 **Area**: AIGC Detection & Watermark  
 **Keywords**: AI-Generated Video Detection, Multimodal LLM, Reinforcement Learning, Visual Reasoning Chain, Forensic Explainability  
+**Web**: [https://en.papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/](https://en.papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/)  
 
 ## TL;DR
 This paper introduces GenBuster-200K, a fair dataset of over 200K high-resolution videos, GenBuster-Bench with progressive dual-axis evaluation, and BusterX, an MLLM baseline trained via entropy-collapse-resistant reinforcement learning (DAPO) that turns long-chain spatiotemporal physical reasoning into the detector itself.

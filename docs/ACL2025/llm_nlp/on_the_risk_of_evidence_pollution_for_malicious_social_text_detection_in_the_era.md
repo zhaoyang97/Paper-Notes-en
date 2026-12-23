@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1566eb59a8afa547
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Risk of Evidence Pollution for Malicious Social Text Detection in the Era of LLMs
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: 1566eb59a8afa547
 **Code**: [GitHub](https://github.com/whr000001/EvidencePollution)  
 **Area**: LLM/NLP  
 **Keywords**: Evidence Pollution, Malicious Social Text, LLM Misuse, Defense Strategy, Fake News Detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/](https://en.papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/)  
 
 ## TL;DR
 

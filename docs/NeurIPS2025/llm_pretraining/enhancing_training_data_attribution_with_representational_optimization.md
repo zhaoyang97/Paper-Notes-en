@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7d99b57c028cdd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Training Data Attribution with Representational Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18513](https://arxiv.org/abs/2505.18513)  
 **Code**: [github.com/sunnweiwei/AirRep](https://github.com/sunnweiwei/AirRep)  
 **Area**: LLM Pretraining
-**Keywords**: training data attribution, representation learning, influence functions, attention pooling, data selection
+**Keywords**: training data attribution, representation learning, influence functions, attention pooling, data selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/)  
 
 ## TL;DR
 

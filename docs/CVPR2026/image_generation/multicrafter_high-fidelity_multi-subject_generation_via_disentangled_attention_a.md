@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a8d4ba39046ad504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/multicrafter_high-fidelity_multi-subject_generation_via_disentangled_attention_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/multicrafter_high-fidelity_multi-subject_generation_via_disentangled_attention_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiCrafter: High-Fidelity Multi-Subject Generation via Disentangled Attention and Identity-Aware Preference Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MultiCrafter_High-Fidelity_Multi-Subject_Generation_via_Disentangled_Attention_and_Identity-Aware_Preference_CVPR_2026_paper.html)  
 **Area**: Image Generation / Multi-Subject Customization  
-**Keywords**: Multi-subject generation, attention disentanglement, identity preservation, preference alignment, MoE-LoRA
+**Keywords**: Multi-subject generation, attention disentanglement, identity preservation, preference alignment, MoE-LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/multicrafter_high-fidelity_multi-subject_generation_via_disentangled_attention_a/](https://en.papernotes.org/CVPR2026/image_generation/multicrafter_high-fidelity_multi-subject_generation_via_disentangled_attention_a/)  
 
 ## TL;DR
 MultiCrafter decomposes "multi-subject customized generation" into two non-conflicting training phases: pre-training uses explicit positional supervision to constrain each subject's attention to correct spatial regions to eliminate attribute crosstalk and employs MoE-LoRA for complex layout capacity; post-training utilizes an online reinforcement learning framework with Hungarian matching for scoring to maximize aesthetic and text alignment, significantly outperforming current In-Context-Learning (ICL) methods in subject fidelity.

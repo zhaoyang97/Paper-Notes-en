@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b45eb50987a040e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/gigacheck_detecting_llm-generated_content_via_object-centric_span_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/gigacheck_detecting_llm-generated_content_via_object-centric_span_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # GigaCheck: Detecting LLM-generated Content via Object-Centric Span Localization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2410.23728](https://arxiv.org/abs/2410.23728)  
 **Code**: [GitHub](https://github.com/ai-forever/gigacheck)  
 **Area**: Object Detection  
-**Keywords**: LLM-generated text detection, Object detection paradigm, DETR, Text span localization, Human-AI collaborative text
+**Keywords**: LLM-generated text detection, Object detection paradigm, DETR, Text span localization, Human-AI collaborative text  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/gigacheck_detecting_llm-generated_content_via_object-centric_span_localization/](https://en.papernotes.org/ACL2026/aigc_detection/gigacheck_detecting_llm-generated_content_via_object-centric_span_localization/)  
 
 ## TL;DR
 

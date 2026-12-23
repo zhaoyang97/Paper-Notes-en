@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 44700841cd7a22ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting Kernel Regression Learning Curves from Only Raw Data Statistics
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.14878](https://arxiv.org/abs/2510.14878)  
 **Code**: [https://github.com/JoeyTurn/hermite-eigenstructure-ansatz](https://github.com/JoeyTurn/hermite-eigenstructure-ansatz)  
 **Area**: Theory / Learning Theory / Kernel Methods  
-**Keywords**: Kernel Regression Learning Curves, Hermite Eigenstructure, Anisotropic Data, Kernel Ridge Regression, Feature Learning
+**Keywords**: Kernel Regression Learning Curves, Hermite Eigenstructure, Anisotropic Data, Kernel Ridge Regression, Feature Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/](https://en.papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/)  
 
 ## TL;DR
 The authors propose the Hermite Eigenstructure Ansatz (HEA), which enables analytical prediction of learning curves (test error vs. sample size) for rotation-invariant kernels on real image datasets (CIFAR-5m, SVHN, ImageNet) using only two statistics: the data covariance matrix and the Hermite decomposition of the target function. The paper proves this ansatz holds for Gaussian data and demonstrates that MLPs in the feature-learning regime learn Hermite polynomials in the order predicted by HEA.

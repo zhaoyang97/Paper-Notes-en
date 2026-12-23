@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b80af3692dd8d9f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/improved_balanced_classification_with_theoretically_grounded_loss_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/improved_balanced_classification_with_theoretically_grounded_loss_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Balanced Classification with Theoretically Grounded Loss Functions
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: b80af3692dd8d9f1
 **Authors**: Corinna Cortes, Mehryar Mohri, Yutao Zhong
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Balanced classification loss, surrogate loss, H-consistency, logit adjustment, class-aware weighting
+**Keywords**: Balanced classification loss, surrogate loss, H-consistency, logit adjustment, class-aware weighting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/improved_balanced_classification_with_theoretically_grounded_loss_functions/](https://en.papernotes.org/NeurIPS2025/llm_safety/improved_balanced_classification_with_theoretically_grounded_loss_functions/)  
 
 ## TL;DR
 

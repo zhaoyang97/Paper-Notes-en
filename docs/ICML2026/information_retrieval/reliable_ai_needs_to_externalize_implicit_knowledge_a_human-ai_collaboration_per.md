@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e1744ff135f4c00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Reliable AI Needs to Externalize Implicit Knowledge: A Human-AI Collaboration Perspective
 
 **Conference**: ICML 2026 (Position Paper)  
 **arXiv**: [2605.02010](https://arxiv.org/abs/2605.02010)  
 **Code**: None (Position paper, no open-source implementation)  
 **Area**: AI Reliability / Human-AI Collaboration / Knowledge Management  
-**Keywords**: Implicit Knowledge, Knowledge Objects, Human-in-the-Loop, Verification Economics, RLHF Alternative
+**Keywords**: Implicit Knowledge, Knowledge Objects, Human-in-the-Loop, Verification Economics, RLHF Alternative  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/](https://en.papernotes.org/ICML2026/information_retrieval/reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/)  
 
 ## TL;DR
 This ICML position paper argues that current AI reliability methods (RAG / Self-consistency / RLHF / Agent Memory) only verify explicit knowledge, whereas AI's true power stems from "implicit knowledge"—the $80-95\%$ of information in training data not formally recorded by humans. The authors propose Knowledge Objects (KOs) as an infrastructure to externalize AI's implicit reasoning into structured products that are human-checkable, verifiable, and endorsable, allowing the cost of a single human verification to yield long-term compounding benefits for a community.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f0326bc9d079450
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/expect_the_unexpected_testing_the_surprisal_of_salient_entities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/expect_the_unexpected_testing_the_surprisal_of_salient_entities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expect the Unexpected? Testing the Surprisal of Salient Entities
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10724](https://arxiv.org/abs/2604.10724)  
 **Code**: None  
 **Area**: Computational Linguistics / Information Theory  
-**Keywords**: Uniform Information Density, Discourse Salience, Surprisal, Entity Prominence, Discourse Structure
+**Keywords**: Uniform Information Density, Discourse Salience, Surprisal, Entity Prominence, Discourse Structure  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/expect_the_unexpected_testing_the_surprisal_of_salient_entities/](https://en.papernotes.org/ACL2026/llm_nlp/expect_the_unexpected_testing_the_surprisal_of_salient_entities/)  
 
 ## TL;DR
 

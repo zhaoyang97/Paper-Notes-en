@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfe69627c66fef3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/towards_universal_offline_black-box_optimization_via_learning_language_model_emb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/towards_universal_offline_black-box_optimization_via_learning_language_model_emb/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Universal Offline Black-Box Optimization via Learning Language Model Embeddings
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.07109](https://arxiv.org/abs/2506.07109)  
 **Code**: [https://github.com/lamda-bbo/universal-offline-bbo](https://github.com/lamda-bbo/universal-offline-bbo)  
 **Area**: LLM / Black-Box Optimization  
-**Keywords**: Universal Offline Optimization, Language Model Embeddings, Cross-Domain Generalization, Metadata Alignment, Embedding Space Regularization
+**Keywords**: Universal Offline Optimization, Language Model Embeddings, Cross-Domain Generalization, Metadata Alignment, Embedding Space Regularization  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/towards_universal_offline_black-box_optimization_via_learning_language_model_emb/](https://en.papernotes.org/ICML2025/llm_nlp/towards_universal_offline_black-box_optimization_via_learning_language_model_emb/)  
 
 ## TL;DR
 

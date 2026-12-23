@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e3d18deaba03105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/model-behavior_alignment_under_flexible_evaluation_when_the_best-fitting_model_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/model-behavior_alignment_under_flexible_evaluation_when_the_best-fitting_model_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model-Behavior Alignment under Flexible Evaluation: When the Best-Fitting Model Isn't the Right One
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23321](https://arxiv.org/abs/2510.23321)  
 **Code**: [GitHub](https://github.com/brainsandmachines/oddoneout_model_recovery)  
 **Area**: Computational Neuroscience / Representational Alignment
-**Keywords**: Model Recovery, Representational Alignment, Linear Probing, Identifiability, THINGS Dataset
+**Keywords**: Model Recovery, Representational Alignment, Linear Probing, Identifiability, THINGS Dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/model-behavior_alignment_under_flexible_evaluation_when_the_best-fitting_model_i/](https://en.papernotes.org/NeurIPS2025/interpretability/model-behavior_alignment_under_flexible_evaluation_when_the_best-fitting_model_i/)  
 
 ## TL;DR
 

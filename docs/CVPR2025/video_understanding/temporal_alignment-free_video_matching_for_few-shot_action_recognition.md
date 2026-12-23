@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f71bcc057cdc6c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/temporal_alignment-free_video_matching_for_few-shot_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/temporal_alignment-free_video_matching_for_few-shot_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Alignment-Free Video Matching for Few-Shot Action Recognition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.05956](https://arxiv.org/abs/2504.05956)  
 **Code**: [https://github.com/leesb7426/TEAM](https://github.com/leesb7426/TEAM)  
 **Area**: Video Understanding  
-**Keywords**: Few-Shot Action Recognition, Temporal Alignment-free Matching, Pattern Tokens, Meta-learning, Feature Aggregation
+**Keywords**: Few-Shot Action Recognition, Temporal Alignment-free Matching, Pattern Tokens, Meta-learning, Feature Aggregation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/temporal_alignment-free_video_matching_for_few-shot_action_recognition/](https://en.papernotes.org/CVPR2025/video_understanding/temporal_alignment-free_video_matching_for_few-shot_action_recognition/)  
 
 ## TL;DR
 

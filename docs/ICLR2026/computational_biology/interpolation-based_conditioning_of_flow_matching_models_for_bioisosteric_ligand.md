@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d7f180ba7765eb32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpolation-Based Conditioning of Flow Matching Models for Bioisosteric Ligand Design
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d7f180ba7765eb32
 **Code**: [https://github.com/oxpig/cond-semla](https://github.com/oxpig/cond-semla)  
 **Area**: Computational Biology / 3D Molecule Generation / Drug Design  
 **Keywords**: flow matching, training-free conditional generation, bioisostere design, pharmacophore, SemlaFlow  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/](https://en.papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/)  
 
 ## TL;DR
 Based on pre-trained E(3)-equivariant flow matching molecular generation models, this work proposes two **inference-only conditioning strategies requiring zero retraining**—Interpolate–Integrate (soft global similarity) and Replacement Guidance (hard local anchoring)—to enable 3D bioisostere design conditioned on reference ligands or fragment sets.

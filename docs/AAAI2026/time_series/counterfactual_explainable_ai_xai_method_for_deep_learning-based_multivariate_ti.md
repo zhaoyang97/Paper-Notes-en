@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3aea40fb5042a1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/counterfactual_explainable_ai_xai_method_for_deep_learning-based_multivariate_ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/counterfactual_explainable_ai_xai_method_for_deep_learning-based_multivariate_ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Explainable AI (XAI) Method for Deep Learning-Based Multivariate Time Series Classification
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13237](https://arxiv.org/abs/2511.13237)  
 **Code**: [https://github.com/serval-uni-lu/confetti](https://github.com/serval-uni-lu/confetti)  
 **Area**: Time Series / Explainable AI
-**Keywords**: Counterfactual Explanation, Multivariate Time Series, Multi-Objective Optimization, Explainable AI, NSGA-III
+**Keywords**: Counterfactual Explanation, Multivariate Time Series, Multi-Objective Optimization, Explainable AI, NSGA-III  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/counterfactual_explainable_ai_xai_method_for_deep_learning-based_multivariate_ti/](https://en.papernotes.org/AAAI2026/time_series/counterfactual_explainable_ai_xai_method_for_deep_learning-based_multivariate_ti/)  
 
 ## TL;DR
 This paper proposes CONFETTI, a multi-objective counterfactual explanation method for multivariate time series (MTS) classification. By combining Class Activation Map (CAM)-guided subsequence extraction with NSGA-III multi-objective optimization, CONFETTI achieves an optimal balance among prediction confidence, sparsity, and proximity, outperforming existing methods across 7 UEA benchmark datasets.

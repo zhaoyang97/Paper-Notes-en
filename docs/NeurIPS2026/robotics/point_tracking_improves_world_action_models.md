@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: d3a9b1c7e4f8025a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point Tracking Improves World Action Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.23856](https://arxiv.org/abs/2605.23856)  
 **OpenReview**: [https://openreview.net/forum?id=sVFAjZ4nrj](https://openreview.net/forum?id=sVFAjZ4nrj)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Embodied AI, World Action Models, Point Tracking, Diffusion Models, Robot Manipulation
+**Keywords**: Embodied AI, World Action Models, Point Tracking, Diffusion Models, Robot Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/](https://en.papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/)  
 
 ## TL;DR
 This paper introduces JOPAT, a JOint Pixel-And-Track world-action model that jointly denoises visual latents, 2D point tracks with visibility, and robot actions within a single diffusion transformer, establishing explicit motion correspondences as the future-state interface for control and achieving a state-of-the-art 97.8% success rate across 40 LIBERO tasks.

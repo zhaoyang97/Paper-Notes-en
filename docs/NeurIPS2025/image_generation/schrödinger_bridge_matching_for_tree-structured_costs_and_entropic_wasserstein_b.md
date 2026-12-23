@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 08ea31370510a6ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Schrödinger Bridge Matching for Tree-Structured Costs and Entropic Wasserstein Barycentres
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 08ea31370510a6ac
 **Authors**: Samuel Howard, Peter Potaptchik, George Deligiannidis (Oxford)
 **Code**: [samuel-howard/Tree_SB_Matching_Barycentres](https://github.com/samuel-howard/Tree_SB_Matching_Barycentres)  
 **Area**: Image Generation
-**Keywords**: Schrödinger Bridge, Iterative Markovian Fitting, Wasserstein Barycentre, Optimal Transport, Tree-Structured Cost, Generative Model
+**Keywords**: Schrödinger Bridge, Iterative Markovian Fitting, Wasserstein Barycentre, Optimal Transport, Tree-Structured Cost, Generative Model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/](https://en.papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/)  
 
 ## TL;DR
 

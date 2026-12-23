@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82515e3351c7d030
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fairness-Aware Multi-view Evidential Learning with Adaptive Prior
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VaqTJ5srKa](https://openreview.net/forum?id=VaqTJ5srKa)  
 **Code**: Uploaded as supplementary material (no public GitHub link provided in the paper)  
 **Area**: Safety  
-**Keywords**: Evidential Deep Learning, Multi-view Fusion, Class Imbalance, Fairness, Adaptive Prior
+**Keywords**: Evidential Deep Learning, Multi-view Fusion, Class Imbalance, Fairness, Adaptive Prior  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/](https://en.papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/)  
 
 ## TL;DR
 Addressing the neglected issue in multi-view evidential learning where samples tend to allocate support evidence to majority classes—leading to unfair uncertainty estimation—this paper proposes FAML. By replacing the fixed uniform prior in evidential deep learning with a **training-trajectory-based adaptive prior**, and incorporating **fairness constraints** and **view opinion alignment**, FAML simultaneously improves classification accuracy (especially for tail classes) and uncertainty reliability across six real-world multi-view datasets.

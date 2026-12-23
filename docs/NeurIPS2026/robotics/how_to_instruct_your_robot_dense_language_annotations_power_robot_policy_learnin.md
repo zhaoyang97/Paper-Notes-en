@@ -13,12 +13,16 @@ date: 2026-10-30
 content_hash: 02d3cc41de81c3f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.17077](https://arxiv.org/abs/2605.17077)  
 **Area**: Robotics  
-**Keywords**: robot policy learning, dense language annotations, vision-language-action models, multi-aspect annotations, asynchronous instruction generation
+**Keywords**: robot policy learning, dense language annotations, vision-language-action models, multi-aspect annotations, asynchronous instruction generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/](https://en.papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/)  
 
 ## TL;DR
 DeMiAn leverages frozen VLMs to augment existing robot and human demonstration corpora across four complementary dense language aspects (physical motion, scene composition, arm pose, and reasoning), and deploys a lightweight asynchronous instructor to dynamically supply task-optimal annotations, substantially improving policy success rates without added execution latency.

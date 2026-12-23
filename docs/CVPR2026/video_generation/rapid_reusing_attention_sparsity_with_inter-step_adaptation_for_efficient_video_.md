@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9124d11403050e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAPID: Reusing Attention Sparsity with Inter-step Adaptation for Efficient Video Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_RAPID_Reusing_Attention_Sparsity_with_Inter-step_Adaptation_for_Efficient_Video_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Model Acceleration  
-**Keywords**: Sparse Attention, Video Diffusion, Inference Acceleration, One-time Estimation, Mask Reuse
+**Keywords**: Sparse Attention, Video Diffusion, Inference Acceleration, One-time Estimation, Mask Reuse  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/](https://en.papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/)  
 
 ## TL;DR
 RAPID observes two empirical laws in video diffusion: "temporal stability" and "gradual density decay" of attention sparsity patterns. It eliminates the overhead of recomputing sparse masks at every step by performing high-fidelity importance scoring only once during the early denoising stage, caching the masks and scores for subsequent reuse. By re-thresholding cached scores in later stages for more aggressive pruning, RAPID surpasses the strongest baseline by +3.2 PSNR at equivalent density on Wan2.1-14B, while pushing speedup to 1.79× (2.01× for HunyuanVideo) in Turbo mode.

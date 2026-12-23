@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32323639e7143007
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/deep_neural_sheaf_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/deep_neural_sheaf_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Neural Sheaf Diffusion
 
 **Conference**: ICML2026  
 **arXiv**: [2605.19021](https://arxiv.org/abs/2605.19021)  
 **Code**: https://github.com/remibourgerie/deep-neural-sheaf-diffusion  
 **Area**: Graph Learning  
-**Keywords**: Neural Sheaf Diffusion, Deep GNN, Sheaf Adjacency Operator, Oversmoothing, Graph Foundation Models
+**Keywords**: Neural Sheaf Diffusion, Deep GNN, Sheaf Adjacency Operator, Oversmoothing, Graph Foundation Models  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/deep_neural_sheaf_diffusion/](https://en.papernotes.org/ICML2026/graph_learning/deep_neural_sheaf_diffusion/)  
 
 ## TL;DR
 This paper identifies that Neural Sheaf Diffusion (NSD) loses its theoretically guaranteed resistance to collapse at deep layers because the "disagreement signal" of the sheaf Laplacian vanishes as diffusion converges. DNSD replaces the Laplacian with a **sheaf adjacency operator** and incorporates LayerNorm, odd activation functions, and per-stalk gating. This allows the sheaf architecture to be stably stacked up to 16 layers for the first time, achieving up to a 30 pp improvement over GNN/NSD baselines on synthetic long-range tasks and consistent leads on real-world heterophilic graph benchmarks.

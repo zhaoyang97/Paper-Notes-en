@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: de89376495374576
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CKnowEdit: A New Chinese Knowledge Editing Dataset for Linguistics, Facts, and Logic Error Correction in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.05806](https://arxiv.org/abs/2409.05806)  
 **Code**: [https://github.com/zjunlp/EasyEdit](https://github.com/zjunlp/EasyEdit)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Chinese Dataset, Linguistics, Logical Traps, Cultural Knowledge
+**Keywords**: Knowledge Editing, Chinese Dataset, Linguistics, Logical Traps, Cultural Knowledge  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/](https://en.papernotes.org/ACL2025/llm_nlp/cknowedit_chinese_knowledge_editing_dataset_llms/)  
 
 ## TL;DR
 Constructs CKnowEdit, the first knowledge editing dataset oriented towards Chinese linguistic characteristics. It covers three major categories (linguistics (pinyin/ancient poetry/classical Chinese/idioms/proverbs), facts (history and geography), and logical traps (homophones/reasoning/wordplay)) with a total of 1,854 samples. It systematically evaluates the performance of five mainstream knowledge editing methods on four Chinese LLMs, revealing unique editing challenges in Chinese.

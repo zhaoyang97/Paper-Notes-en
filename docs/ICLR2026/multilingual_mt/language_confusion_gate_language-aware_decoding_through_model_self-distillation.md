@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 962a4d5fcf2f08cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Confusion Gate: Language-Aware Decoding Through Model Self-Distillation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 962a4d5fcf2f08cd
 **Code**: To be confirmed  
 **Area**: Multilingual / Decoding Intervention / Large Language Models  
 **Keywords**: Language confusion, language-aware decoding, self-distillation, embedding norm, plug-in intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/](https://en.papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/)  
 
 ## TL;DR
 This paper proposes the **Language Confusion Gate (LCG)**: a lightweight two-layer MLP that masks tokens from incorrect language families on-demand during decoding without modifying the base LLM. Trained via "norm-calibrated self-distillation," it reduces language confusion rates by approximately an order of magnitude across multiple models without sacrificing task performance.

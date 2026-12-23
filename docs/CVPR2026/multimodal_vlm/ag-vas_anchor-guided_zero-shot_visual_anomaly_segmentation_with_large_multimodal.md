@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a311957a6c98f6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/) for clean math rendering, diagrams, and cross-venue search.
+
 # AG-VAS: Anchor-Guided Zero-Shot Visual Anomaly Segmentation with Large Multimodal Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_AG-VAS_Anchor-Guided_Zero-Shot_Visual_Anomaly_Segmentation_with_Large_Multimodal_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/xiaozhen228/AG-VAS  
 **Area**: Multimodal VLM / Anomaly Segmentation  
-**Keywords**: Zero-shot Anomaly Segmentation, Large Multimodal Models, Semantic Anchors, Instruction Segmentation, Industrial/Medical Defects
+**Keywords**: Zero-shot Anomaly Segmentation, Large Multimodal Models, Semantic Anchors, Instruction Segmentation, Industrial/Medical Defects  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/](https://en.papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/)  
 
 ## TL;DR
 AG-VAS introduces three learnable "semantic anchor" tokens into the Large Multimodal Model (LMM) vocabulary: an absolute anchor `[SEG]` that translates abstract "anomalies" into concrete visual entities (e.g., holes, scratches), and relative anchors `[NOR]`/`[ANO]` that model contrastive contexts between normal and anomalous regions. Combined with a Semantic-Pixel Alignment Module (SPAM) and an Anchor-Guided Mask Decoder (AGMD), the model directly outputs binary anomaly masks for unseen categories, achieving new zero-shot SOTA performance across six industrial and medical benchmarks.

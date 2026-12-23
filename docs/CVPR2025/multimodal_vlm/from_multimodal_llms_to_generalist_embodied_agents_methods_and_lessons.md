@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42eb63eabc113710
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Multimodal LLMs to Generalist Embodied Agents: Methods and Lessons
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08442](https://arxiv.org/abs/2412.08442)  
 **Code**: To be open-sourced (Apple)  
 **Area**: Multimodal VLM / Agent / Embodied AI  
-**Keywords**: Generalist Embodied Agent, Multimodal LLM Fine-tuning, Reinforcement Learning, Cross-domain Transfer, Action Tokenizer
+**Keywords**: Generalist Embodied Agent, Multimodal LLM Fine-tuning, Reinforcement Learning, Cross-domain Transfer, Action Tokenizer  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/](https://en.papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/)  
 
 ## TL;DR
 GEA adapts a pretrained multimodal LLM (LLaVA-OneVision) to five major domains (manipulation, navigation, gaming, UI control, and planning) via a learned multi-embodiment action tokenizer. It first undergoes SFT using 2.2 million cross-domain expert trajectories, followed by fine-tuning with online PPO reinforcement learning, enabling a single model to outperform or match domain-specific models across multiple benchmarks.

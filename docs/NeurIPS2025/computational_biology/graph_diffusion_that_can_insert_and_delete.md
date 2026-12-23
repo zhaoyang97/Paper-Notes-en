@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1b54e161bdef113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/graph_diffusion_that_can_insert_and_delete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/graph_diffusion_that_can_insert_and_delete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Diffusion that can Insert and Delete
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.15725](https://arxiv.org/abs/2506.15725)  
 **Code**: None  
 **Area**: Graph Generation / Molecular Generation
-**Keywords**: graph diffusion, node insertion and deletion, molecular generation, property targeting, molecular optimization
+**Keywords**: graph diffusion, node insertion and deletion, molecular generation, property targeting, molecular optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/graph_diffusion_that_can_insert_and_delete/](https://en.papernotes.org/NeurIPS2025/computational_biology/graph_diffusion_that_can_insert_and_delete/)  
 
 ## TL;DR
 

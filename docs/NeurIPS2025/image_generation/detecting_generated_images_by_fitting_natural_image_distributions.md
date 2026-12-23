@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: be1401a2a196cb1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Generated Images by Fitting Natural Image Distributions
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: be1401a2a196cb1e
 - **Authors**: Yonggang Zhang, Jun Nie, Xinmei Tian, Mingming Gong, Kun Zhang, Bo Han
 - **Institutions**: HKUST, HKBU, USTC, University of Melbourne, CMU, MBZUAI
 - **Code**: https://github.com/tmlr-group/ConV
+- **Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/](https://en.papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/)
 
 ## TL;DR
 This paper proposes ConV, a consistency verification framework that exploits the geometric discrepancy between the natural image manifold and generated images. By constructing two gradient-orthogonal functions, ConV achieves training-free generated image detection. An enhanced variant, F-ConV, further amplifies manifold deviation via Normalizing Flows.

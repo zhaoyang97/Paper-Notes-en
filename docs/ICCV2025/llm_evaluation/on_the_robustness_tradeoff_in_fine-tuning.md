@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e8917ecbf2ed714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Robustness Tradeoff in Fine-Tuning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.14836](https://arxiv.org/abs/2503.14836)  
 **Code**: [https://github.com/kyangl/robustness-finetuning](https://github.com/kyangl/robustness-finetuning)  
 **Area**: LLM Evaluation
-**Keywords**: fine-tuning robustness, adversarial robustness, parameter-efficient fine-tuning, Pareto frontier, OOD robustness
+**Keywords**: fine-tuning robustness, adversarial robustness, parameter-efficient fine-tuning, Pareto frontier, OOD robustness  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/](https://en.papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/)  
 
 ## TL;DR
 The first systematic study of the adversarial robustness–accuracy tradeoff during fine-tuning, conducted across 231 models, 7 fine-tuning strategies, and 6 datasets. Key findings: (1) robustness first increases then decreases in the early stages of fine-tuning; (2) different PEFT strategies and task complexities yield distinct Pareto frontiers; (3) OOD robustness exhibits no analogous tradeoff and instead tracks accuracy changes closely.

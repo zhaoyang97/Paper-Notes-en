@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ff396426291127fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/obliviator_reveals_the_cost_of_nonlinear_guardedness_in_concept_erasure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/obliviator_reveals_the_cost_of_nonlinear_guardedness_in_concept_erasure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Obliviator Reveals the Cost of Nonlinear Guardedness in Concept Erasure
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2603.07529](https://arxiv.org/abs/2603.07529)  
 **Code**: None  
 **Area**: Fairness / Concept Erasure
-**Keywords**: concept erasure, HSIC, RKHS, fairness, nonlinear guardedness
+**Keywords**: concept erasure, HSIC, RKHS, fairness, nonlinear guardedness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/obliviator_reveals_the_cost_of_nonlinear_guardedness_in_concept_erasure/](https://en.papernotes.org/NeurIPS2025/others/obliviator_reveals_the_cost_of_nonlinear_guardedness_in_concept_erasure/)  
 
 ## TL;DR
 This paper proposes Obliviator — a post-processing concept erasure method based on HSIC minimization in RKHS — that iteratively deforms the feature space through a two-step optimization procedure. It is the first method to achieve complete guardedness against nonlinear adversaries, while quantifying the utility-erasure trade-off of nonlinear guardedness. Obliviator substantially outperforms existing methods across multiple PLMs and datasets.

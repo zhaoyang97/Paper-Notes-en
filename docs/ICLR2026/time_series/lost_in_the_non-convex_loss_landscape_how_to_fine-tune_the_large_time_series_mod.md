@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 85df2e1fbcfadf3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in the Non-convex Loss Landscape: How to Fine-tune the Large Time Series Model?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 85df2e1fbcfadf3b
 **Code**: [https://github.com/Meteor-Stars/SFF](https://github.com/Meteor-Stars/SFF)  
 **Area**: Time Series / Large Time Series Model Fine-tuning  
 **Keywords**: Large Time Series Model (LTSM), loss landscape smoothing, weight interpolation, fine-tuning, sharp minima  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/](https://en.papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/)  
 
 ## TL;DR
 By linearly interpolating the weights of a pre-trained large time series model with a randomly initialized "sparring" model, the smooth loss landscape of the latter is used to "level out" the sharp, non-convex landscape of the former. This allows full fine-tuning to truly benefit from pre-training without increasing any memory or computational overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce61560419004149
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # ColorMNet: A Memory-based Deep Spatial-Temporal Feature Propagation Network for Video Colorization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.06251](https://arxiv.org/abs/2404.06251)  
 **Code**: [GitHub](https://github.com/yyang181/colormnet)  
 **Area**: LLM Evaluation  
-**Keywords**: video colorization, memory-based feature propagation, DINOv2, temporal consistency, exemplar-based
+**Keywords**: video colorization, memory-based feature propagation, DINOv2, temporal consistency, exemplar-based  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/](https://en.papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/)  
 
 ## TL;DR
 This paper proposes ColorMNet, a memory-based deep spatial-temporal feature propagation network. By incorporating three components—Pre-trained Vision-Guided Feature Extraction (PVGFE), Memory-based Feature Propagation (MFP), and Local Attention (LA)—this method achieves video colorization performance superior to state-of-the-art (SOTA) models while significantly reducing GPU memory consumption to only 1.9 GB.

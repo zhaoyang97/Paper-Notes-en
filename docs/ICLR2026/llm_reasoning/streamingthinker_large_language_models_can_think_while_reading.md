@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9adb605b00923ba3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/streamingthinker_large_language_models_can_think_while_reading/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/streamingthinker_large_language_models_can_think_while_reading/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamingThinker: Large Language Models Can Think While Reading
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=10Iiew095e](https://openreview.net/forum?id=10Iiew095e)  
 **Code**: Available (The paper claims open source; see footnote in the original text)  
 **Area**: LLM Reasoning  
-**Keywords**: Streaming Reasoning, Chain-of-Thought, Attention Mask, Parallel KV cache, Low-latency Inference
+**Keywords**: Streaming Reasoning, Chain-of-Thought, Attention Mask, Parallel KV cache, Low-latency Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/streamingthinker_large_language_models_can_think_while_reading/](https://en.papernotes.org/ICLR2026/llm_reasoning/streamingthinker_large_language_models_can_think_while_reading/)  
 
 ## TL;DR
 StreamingThinker enables LLMs to "think while reading" similarly to humans—synchronously generating sequentially aligned reasoning segments as input arrives sentence-by-sentence, followed by deepening thoughts after reading as needed. Through a combination of a streaming CoT data construction pipeline, streaming attention mask/positional encoding training, and parallel KV cache inference, it maintains accuracy comparable to traditional "think-after-reading" on mathematics, logic, and context QA, while reducing the waiting tokens before reasoning by approximately 80% and lowering first-answer latency by over 60%.

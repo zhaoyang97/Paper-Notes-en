@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: edf42aca22f13971
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/lora-s_an_efficient_low_rank_adaptation_scheme_via_sylvester_equation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/lora-s_an_efficient_low_rank_adaptation_scheme_via_sylvester_equation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRA-S: An Efficient Low Rank Adaptation scheme via Sylvester equation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: edf42aca22f13971
 **Code**: [https://gitee.com/sanjin998/lora_s](https://gitee.com/sanjin998/lora_s)  
 **Area**: llm_efficiency / Parameter-Efficient Fine-Tuning (PEFT)  
 **Keywords**: LoRA, Efficient Feature Learning (EFL), Quotient Manifold Optimization, Horizontal Lift, Sylvester Equation, Transformation Invariance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/lora-s_an_efficient_low_rank_adaptation_scheme_via_sylvester_equation/](https://en.papernotes.org/ICLR2026/llm_efficiency/lora-s_an_efficient_low_rank_adaptation_scheme_via_sylvester_equation/)  
 
 ## TL;DR
 This paper employs the "horizontal lift" theory from differential geometry to optimize LoRA's two low-rank factors on a quotient manifold. It derives a universal iterative framework that enables **any preconditioned optimizer** to automatically achieve "Efficient Feature Learning (EFL) / transformation invariance." Furthermore, it replaces the hand-tuned weight decay hyperparameter with a decay matrix $K$ solved via the Sylvester equation, resulting in two plug-and-play efficient LoRA optimizers: AdamS and LRACS.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 40529512be72fbf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Encoder-Free Fourier-based 3D Large Multimodal Model
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 40529512be72fbf7
 **Code**: Project Page https://tev-fbk.github.io/Fase3D (Open source code not yet available)  
 **Area**: Multimodal VLM (3D Scene Large Models)  
 **Keywords**: 3D Large Multimodal Models, Point Clouds, Encoder-Free, Fourier Transform, Superpoint Tokenizer  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/](https://en.papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/)  
 
 ## TL;DR
 Fase3D proposes the first **encoder-free, Fourier-based** 3D scene large multimodal model. It utilizes a lightweight tokenizer consisting of "superpoint pooling + space-filling curve serialization + window FFT" to directly process raw point clouds. Furthermore, it injects global frequency-domain context into a frozen LLM via Fourier-enhanced LoRA. On ScanQA, SQA3D, ScanRefer, and Nr3D, it achieves performance comparable to heavy-encoder methods (such as 3D-LLaVA and PerLA) while using **only ~1/6 to 1/12 of the visual parameters and ~1/20 of the FLOPs**.

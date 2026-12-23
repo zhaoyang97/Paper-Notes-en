@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3be4b62b6a915961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/on_the_role_of_temporal_granularity_in_the_robustness_of_spiking_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/on_the_role_of_temporal_granularity_in_the_robustness_of_spiking_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Role of Temporal Granularity in the Robustness of Spiking Neural Networks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_On_the_Role_of_Temporal_Granularity_in_the_Robustness_of_CVPR_2026_paper.html)  
 **Code**: https://github.com/zjubmi-lab/TG-SNN-code  
 **Area**: Spiking Neural Networks / Adversarial Robustness  
-**Keywords**: Spiking Neural Networks, Temporal Granularity, Adversarial Attack, Robustness Analysis, Hessian Regularization
+**Keywords**: Spiking Neural Networks, Temporal Granularity, Adversarial Attack, Robustness Analysis, Hessian Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/on_the_role_of_temporal_granularity_in_the_robustness_of_spiking_neural_networks/](https://en.papernotes.org/CVPR2026/self_supervised/on_the_role_of_temporal_granularity_in_the_robustness_of_spiking_neural_networks/)  
 
 ## TL;DR
 This paper revisits the robustness of Spiking Neural Networks (SNNs) from the perspective of "temporal granularity" (individual time steps) rather than "temporal averaging." It proposes TG-Attack, which constructs perturbations step-by-step (stronger attack), and defines the Temporal Sensitivity Value (TSV) using the Hessian of the per-step input-output gradient to estimate robustness without generating adversarial samples. Based on this, it designs a regularization term TG-Reg to constrain the TSV at each time step, consistently surpassing existing SOTA defenses across multiple datasets and networks.

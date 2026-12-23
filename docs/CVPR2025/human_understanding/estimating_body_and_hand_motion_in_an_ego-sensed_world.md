@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3c1ef1e804c97b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating Body and Hand Motion in an Ego-sensed World
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.03665](https://arxiv.org/abs/2410.03665)  
 **Code**: Yes (code and models available on the project homepage)  
 **Area**: Human Understanding  
-**Keywords**: Egocentric Human Motion Estimation, Diffusion Models, SLAM Pose, Invariant Representation, Hand Estimation
+**Keywords**: Egocentric Human Motion Estimation, Diffusion Models, SLAM Pose, Invariant Representation, Hand Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/](https://en.papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/)  
 
 ## TL;DR
 EgoAllo proposes a system to estimate the wearer's full-body pose, height, and hand parameters from head-mounted egocentric SLAM poses and images. By designing head motion conditioning parameters that satisfy spatial and temporal invariance, it reduces human motion estimation errors by up to 18% and decreases hand world-coordinate errors by 40% using kinematic constraints.

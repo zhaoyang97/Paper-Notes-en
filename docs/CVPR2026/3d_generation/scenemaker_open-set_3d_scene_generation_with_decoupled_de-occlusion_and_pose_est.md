@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5af5d853801db38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneMaker: Open-set 3D Scene Generation with Decoupled De-occlusion and Pose Estimation Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_SceneMaker_Open-set_3D_Scene_Generation_with_Decoupled_De-occlusion_and_Pose_CVPR_2026_paper.html)  
 **Code**: https://idea-research.github.io/SceneMaker/  
 **Area**: 3D Generation & Editing  
-**Keywords**: Open-set 3D scene generation, de-occlusion, pose estimation, diffusion models, decoupled framework
+**Keywords**: Open-set 3D scene generation, de-occlusion, pose estimation, diffusion models, decoupled framework  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/](https://en.papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/)  
 
 ## TL;DR
 SceneMaker decouples single-image 3D scene generation into three sub-tasks: "de-occlusion / 3D object generation / pose estimation," leveraging image data, 3D object data, and scene data respectively to acquire sufficient open-set priors. It compensates for occluded objects using a de-occlusion model fine-tuned from image editing models and predicts the rotation, translation, and scale of each object directly via a unified diffusion pose model with global/local attention. By utilizing a self-constructed 200K open-set scene dataset, the model achieves high-quality geometry and accurate poses for both indoor and open-set scenarios.

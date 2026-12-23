@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: f8f17a6347b193bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Mechanisms of Fast Hyperparameter Transfer
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q7mLKxQ8qk](https://openreview.net/forum?id=Q7mLKxQ8qk)  
 **Area**: Deep Learning Theory / Optimization Dynamics  
-**Keywords**: Hyperparameter Transfer, µP, Width Scaling, Optimization Trajectory, Loss Decomposition
+**Keywords**: Hyperparameter Transfer, µP, Width Scaling, Optimization Trajectory, Loss Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/](https://en.papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/)  
 
 ## TL;DR
 This paper establishes a conceptual framework for the empirical phenomenon where hyperparameters (especially learning rates) in µP can be rapidly transferred from small to large models. The authors strictly distinguish between "weak," "fast," and "useful" transfer via convergence rates. They propose a top-k loss decomposition linearized along EMA trajectories, splitting the final loss into "width-stable top-k components that determine optimal hyperparameters" and "residual components that continuously reduce loss with width but barely affect hyperparameter selection." This mechanism is validated in synthetic cases and LLM pre-training.

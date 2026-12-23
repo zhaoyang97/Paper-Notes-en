@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4c818ccc7d8e786f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/rectification_reimagined_a_unified_mamba_model_for_image_cor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/rectification_reimagined_a_unified_mamba_model_for_image_cor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectification Reimagined: A Unified Mamba Model for Image Correction and Rectangling with Prompts
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.18718](https://arxiv.org/abs/2512.18718)  
 **Code**: [https://github.com/yyywxk/UniRect](https://github.com/yyywxk/UniRect)  
 **Area**: Image Correction / Image Rectangling
-**Keywords**: image correction, image rectangling, unified rectification, Mamba, thin-plate spline, mixture-of-experts
+**Keywords**: image correction, image rectangling, unified rectification, Mamba, thin-plate spline, mixture-of-experts  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/rectification_reimagined_a_unified_mamba_model_for_image_cor/](https://en.papernotes.org/AAAI2026/llm_nlp/rectification_reimagined_a_unified_mamba_model_for_image_cor/)  
 
 ## TL;DR
 

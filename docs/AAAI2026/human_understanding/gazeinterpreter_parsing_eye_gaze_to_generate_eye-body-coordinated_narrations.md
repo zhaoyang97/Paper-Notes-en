@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 427c3bcea18d862a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/) for clean math rendering, diagrams, and cross-venue search.
+
 # GazeInterpreter: Parsing Eye Gaze to Generate Eye-Body-Coordinated Narrations
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16245](https://arxiv.org/abs/2511.16245)  
 **Code**: [https://github.com/EvergreenChang/GazeInterpreter](https://github.com/EvergreenChang/GazeInterpreter)  
 **Area**: LLM Evaluation
-**Keywords**: Eye Gaze Analysis, Human Behavior Understanding, Large Language Models, Multimodal Fusion, Motion Generation
+**Keywords**: Eye Gaze Analysis, Human Behavior Understanding, Large Language Models, Multimodal Fusion, Motion Generation  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/](https://en.papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/)  
 
 ## TL;DR
 

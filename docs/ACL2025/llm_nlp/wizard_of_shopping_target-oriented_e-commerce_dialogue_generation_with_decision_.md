@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4132c8230cb6ca37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/wizard_of_shopping_target-oriented_e-commerce_dialogue_generation_with_decision_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/wizard_of_shopping_target-oriented_e-commerce_dialogue_generation_with_decision_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wizard of Shopping: Target-Oriented E-commerce Dialogue Generation with Decision Tree Branching
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.00969](https://arxiv.org/abs/2502.00969)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Conversational Product Search, Decision Tree Planning, LLM Dialogue Generation, E-commerce Dialogue Dataset, Dialogue State Tracking
+**Keywords**: Conversational Product Search, Decision Tree Planning, LLM Dialogue Generation, E-commerce Dialogue Dataset, Dialogue State Tracking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/wizard_of_shopping_target-oriented_e-commerce_dialogue_generation_with_decision_/](https://en.papernotes.org/ACL2025/llm_nlp/wizard_of_shopping_target-oriented_e-commerce_dialogue_generation_with_decision_/)  
 
 ## TL;DR
 

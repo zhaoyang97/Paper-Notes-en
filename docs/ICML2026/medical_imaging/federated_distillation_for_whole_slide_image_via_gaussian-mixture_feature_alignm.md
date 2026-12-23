@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45e5ea2c757c6408
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Distillation for Whole Slide Image via Gaussian-Mixture Feature Alignment and Curriculum Integration
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00578](https://arxiv.org/abs/2605.00578)  
 **Code**: No public link  
 **Area**: Federated Learning / Pathology / Dataset Distillation  
-**Keywords**: WSI, Multi-instance Learning, Gaussian Mixture, Federated Distillation, Curriculum Learning
+**Keywords**: WSI, Multi-instance Learning, Gaussian Mixture, Federated Distillation, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/](https://en.papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/)  
 
 ## TL;DR
 This paper proposes FedHD: In heterogeneous federated pathology scenarios, it employs Gaussian-mixture feature alignment for "one-to-one" WSI feature-level distillation. It then progressively injects cross-institutional synthetic features into local training via curriculum learning. This allows institutions to collaborate without sharing raw data or exchanging model parameters. Compatible with heterogeneous MIL architectures and feature extractors, it comprehensively outperforms existing federated and distillation baselines on TCGA-IDH, CAMELYON16, and CAMELYON17.

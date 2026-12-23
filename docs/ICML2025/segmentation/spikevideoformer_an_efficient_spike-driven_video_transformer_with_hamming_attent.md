@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 8ab66e79cb2ea9a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpikeVideoFormer: An Efficient Spike-Driven Video Transformer with Hamming Attention and $\mathcal{O}(T)$ Complexity
 
 **Conference**: ICML2025  
 **arXiv**: [2505.10352](https://arxiv.org/abs/2505.10352)  
 **Code**: [JimmyZou/SpikeVideoFormer](https://github.com/JimmyZou/SpikeVideoFormer)  
 **Area**: SNN Video / Spiking Neural Networks / Video Transformer  
-**Keywords**: Spiking Neural Network, Video Transformer, Hamming Attention, Linear Time Complexity, Video Classification, Human Pose Tracking, Video Semantic Segmentation
+**Keywords**: Spiking Neural Network, Video Transformer, Hamming Attention, Linear Time Complexity, Video Classification, Human Pose Tracking, Video Semantic Segmentation  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/](https://en.papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/)  
 
 ## TL;DR
 

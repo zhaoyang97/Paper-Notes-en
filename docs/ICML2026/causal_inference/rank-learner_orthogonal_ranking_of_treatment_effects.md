@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71c3c544df42dc3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/rank-learner_orthogonal_ranking_of_treatment_effects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/rank-learner_orthogonal_ranking_of_treatment_effects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rank-Learner: Orthogonal Ranking of Treatment Effects
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03517](https://arxiv.org/abs/2602.03517)  
 **Code**: https://github.com/henriarnoUG/rank-learner (Available)  
 **Area**: Causal Inference / Treatment Effect Ranking / Orthogonal Learning  
-**Keywords**: Treatment Effect Ranking, Neyman Orthogonality, Two-stage Learner, Doubly Robust, Pairwise Loss
+**Keywords**: Treatment Effect Ranking, Neyman Orthogonality, Two-stage Learner, Doubly Robust, Pairwise Loss  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/rank-learner_orthogonal_ranking_of_treatment_effects/](https://en.papernotes.org/ICML2026/causal_inference/rank-learner_orthogonal_ranking_of_treatment_effects/)  
 
 ## TL;DR
 The authors propose Rank-Learner, the first Neyman-orthogonal two-stage treatment effect **ranking** learner for observational data. By replacing the indirect "estimate CATE then rank" approach with pairwise soft labels and a doubly robust correction term, it consistently outperforms T/DR-learners and non-orthogonal plug-in rankers on synthetic, semi-synthetic, and Criteo uplift real-world datasets.

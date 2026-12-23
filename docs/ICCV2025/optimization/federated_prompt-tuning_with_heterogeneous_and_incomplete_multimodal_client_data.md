@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c62a7e2154f2d520
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/optimization/federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/optimization/federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Prompt-Tuning with Heterogeneous and Incomplete Multimodal Client Data
 
 **Conference**: ICCV 2025
 **arXiv**: [2602.07081](https://arxiv.org/abs/2602.07081)  
 **Code**: [github.com/hangpt01/FedPrime](https://github.com/hangpt01/FedPrime)  
 **Area**: Optimization
-**Keywords**: Federated Learning, Prompt-Tuning, Multimodal, Missing Modality, Heterogeneous Data
+**Keywords**: Federated Learning, Prompt-Tuning, Multimodal, Missing Modality, Heterogeneous Data  
+**Web**: [https://en.papernotes.org/ICCV2025/optimization/federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/](https://en.papernotes.org/ICCV2025/optimization/federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/)  
 
 ## TL;DR
 

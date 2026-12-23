@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba29707453dd6f6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/georanker_distance-aware_ranking_for_worldwide_image_geolocalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/georanker_distance-aware_ranking_for_worldwide_image_geolocalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13731](https://arxiv.org/abs/2505.13731)  
 **Code**: [Available](https://github.com/Applied-Machine-Learning-Lab/GeoRanker)  
 **Area**: Multimodal VLM
-**Keywords**: Image geolocalization, distance-aware ranking, large vision-language models, learning-to-rank, spatial reasoning
+**Keywords**: Image geolocalization, distance-aware ranking, large vision-language models, learning-to-rank, spatial reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/georanker_distance-aware_ranking_for_worldwide_image_geolocalization/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/georanker_distance-aware_ranking_for_worldwide_image_geolocalization/)  
 
 ## TL;DR
 

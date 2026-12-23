@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bd9a1912f1083be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/flow_optimal_transport-driven_feature_warping_for_generalized_remote_physiologic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/flow_optimal_transport-driven_feature_warping_for_generalized_remote_physiologic/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLOW: Optimal Transport-Driven Feature Warping for Generalized Remote Physiological Measurement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLOW_Optimal_Transport-Driven_Feature_Warping_for_Generalized_Remote_Physiological_Measurement_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / Remote Physiological Measurement (rPPG) / Domain Generalization  
-**Keywords**: rPPG, Domain Generalization, Optimal Transport, Prototype Alignment, Temporal Features
+**Keywords**: rPPG, Domain Generalization, Optimal Transport, Prototype Alignment, Temporal Features  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/flow_optimal_transport-driven_feature_warping_for_generalized_remote_physiologic/](https://en.papernotes.org/CVPR2026/human_understanding/flow_optimal_transport-driven_feature_warping_for_generalized_remote_physiologic/)  
 
 ## TL;DR
 FLOW treats "distributional shift" in end-to-end rPPG models during cross-domain deployment as a feature-level Optimal Transport (OT) problem. It first utilizes a lightweight Temporal Refinement Module (TRM) to unify and denoise temporal features across domains, then applies Prototype-based Cross-temporal Optimal Transport (PCOT) using a learnable prototype bank for soft alignment. Coupled with two regularization terms, it achieves cross-domain SOTA on four rPPG benchmarks in a plug-and-play, backbone-agnostic manner.

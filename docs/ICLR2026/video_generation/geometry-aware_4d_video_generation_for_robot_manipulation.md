@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63d4c82a99cb038d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-aware 4D Video Generation for Robot Manipulation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.01099](https://arxiv.org/abs/2507.01099)  
 **Code**: [Project Page](https://robot4dgen.github.io/)  
 **Area**: Video Generation  
-**Keywords**: 4D video generation, robot manipulation, cross-view consistency, pointmap alignment, pose estimation
+**Keywords**: 4D video generation, robot manipulation, cross-view consistency, pointmap alignment, pose estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/](https://en.papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/)  
 
 ## TL;DR
 This paper proposes a geometry-aware 4D video generation framework that trains video diffusion models via cross-view pointmap alignment supervision. By jointly predicting RGB and pointmaps, the model achieves spatio-temporally consistent multi-view RGB-D videos. It generates consistent videos from new perspectives without requiring camera pose input and recovers robot end-effector trajectories using off-the-shelf 6DoF pose trackers.

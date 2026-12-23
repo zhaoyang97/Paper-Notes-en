@@ -12,12 +12,16 @@ tags:
 content_hash: 58274a4ddd1914f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_generation/scenefabric_compiling_language_into_executable_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_generation/scenefabric_compiling_language_into_executable_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneFabric: Compiling Language into Executable Dynamic Scenes
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.11115](https://arxiv.org/abs/2612.11115)  
 **Area**: 3D Generation & Editing  
 **Keywords**: dynamic scene generation, scene evolution programs, rigid-body simulation, execution traces, counterfactual editing  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_generation/scenefabric_compiling_language_into_executable_dynamic_scenes/](https://en.papernotes.org/AAAI2027/3d_generation/scenefabric_compiling_language_into_executable_dynamic_scenes/)  
 
 ## TL;DR
 

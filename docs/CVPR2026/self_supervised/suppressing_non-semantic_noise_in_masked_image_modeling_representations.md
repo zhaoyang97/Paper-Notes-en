@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7f17fae60cd196f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/suppressing_non-semantic_noise_in_masked_image_modeling_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/suppressing_non-semantic_noise_in_masked_image_modeling_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Suppressing Non-Semantic Noise in Masked Image Modeling Representations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.00172](https://arxiv.org/abs/2604.00172)  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: Masked Image Modeling, Non-semantic noise, Principal Component Analysis, Representation purification, Zero-shot classification
+**Keywords**: Masked Image Modeling, Non-semantic noise, Principal Component Analysis, Representation purification, Zero-shot classification  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/suppressing_non-semantic_noise_in_masked_image_modeling_representations/](https://en.papernotes.org/CVPR2026/self_supervised/suppressing_non-semantic_noise_in_masked_image_modeling_representations/)  
 
 ## TL;DR
 

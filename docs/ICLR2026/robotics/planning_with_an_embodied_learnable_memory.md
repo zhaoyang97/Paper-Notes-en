@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b71cb2f806357151
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/planning_with_an_embodied_learnable_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/planning_with_an_embodied_learnable_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Planning with an Embodied Learnable Memory
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=79BOATBal9](https://openreview.net/forum?id=79BOATBal9)  
 **Code**: To be confirmed  
 **Area**: Embodied AI / Robotics / Long-horizon Task Planning  
-**Keywords**: Embodied Memory, Mobile Manipulation, VLM, Task Planning, Reinforcement Learning
+**Keywords**: Embodied Memory, Mobile Manipulation, VLM, Task Planning, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/planning_with_an_embodied_learnable_memory/](https://en.papernotes.org/ICLR2026/robotics/planning_with_an_embodied_learnable_memory/)  
 
 ## TL;DR
 This paper proposes EPM (Embodied Perception Memory)—a learnable memory that uses a single VLM to maintain a "textual scene representation" through add/delete/update operations from first-person observations. Combined with "human demonstration imitation + Dynamic Difficulty-Aware Fine-Tuning (DDAFT)", the LLM planner achieves up to a 55% success rate improvement over strong baselines on long-horizon mobile manipulation tasks in dynamic home environments within PARTNR.

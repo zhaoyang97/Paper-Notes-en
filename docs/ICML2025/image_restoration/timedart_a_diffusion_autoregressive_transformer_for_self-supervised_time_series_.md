@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 837638f58d4421d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeDART: A Diffusion Autoregressive Transformer for Self-Supervised Time Series Representation
 
 **Conference**: ICML2025  
 **arXiv**: [2410.05711](https://arxiv.org/abs/2410.05711)  
 **Code**: [GitHub](https://github.com/Melmaphother/TimeDART)  
 **Area**: Image Restoration  
-**Keywords**: Self-Supervised Learning, Time Series Representation Learning, Diffusion Models, Autoregressive Transformer, Pre-training
+**Keywords**: Self-Supervised Learning, Time Series Representation Learning, Diffusion Models, Autoregressive Transformer, Pre-training  
+**Web**: [https://en.papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/](https://en.papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/)  
 
 ## TL;DR
 TimeDART is proposed to unify autoregressive modeling and denoising diffusion processes within a self-supervised pre-training framework. It captures long-term dynamic evolution via a causal Transformer encoder and fine-grained local patterns through patch-level diffusion denoising, outperforming existing methods on both forecasting and classification tasks.

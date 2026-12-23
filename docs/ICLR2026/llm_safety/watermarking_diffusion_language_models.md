@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 217fedd396311b55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/watermarking_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/watermarking_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watermarking Diffusion Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3aBWTYGcaT](https://openreview.net/forum?id=3aBWTYGcaT)  
 **Code**: Yes (provided in paper, inside the OpenReview link)  
 **Area**: AI Safety / Watermark Provenance / Diffusion Language Models  
-**Keywords**: Diffusion Language Models, Text Watermarking, Red-Green Watermarking, Constrained Optimization, Content Provenance
+**Keywords**: Diffusion Language Models, Text Watermarking, Red-Green Watermarking, Constrained Optimization, Content Provenance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/watermarking_diffusion_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/watermarking_diffusion_language_models/)  
 
 ## TL;DR
 This paper proposes the first text watermark tailored for Diffusion Language Models (DLMs). It formulates the "contextual hash-based" Red-Green watermark as a sequence-wide constrained optimization problem. This enables watermarking tokens even when their context has not been unmasked by operating on the "expectation of the context hash," achieving >99% True Positive Rate (TPR) with almost no quality loss while keeping the original detector unchanged.

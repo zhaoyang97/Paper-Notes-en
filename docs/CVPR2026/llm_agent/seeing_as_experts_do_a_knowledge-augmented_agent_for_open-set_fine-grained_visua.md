@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41d1bb34b2d06984
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/seeing_as_experts_do_a_knowledge-augmented_agent_for_open-set_fine-grained_visua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/seeing_as_experts_do_a_knowledge-augmented_agent_for_open-set_fine-grained_visua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing as Experts Do: A Knowledge-Augmented Agent for Open-Set Fine-Grained Visual Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Seeing_as_Experts_Do_A_Knowledge-Augmented_Agent_for_Open-Set_Fine-Grained_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: Fine-grained visual understanding, Knowledge-augmented Agent, Retrieval-grounding coupling, Open-set reasoning, FGExpertBench
+**Keywords**: Fine-grained visual understanding, Knowledge-augmented Agent, Retrieval-grounding coupling, Open-set reasoning, FGExpertBench  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/seeing_as_experts_do_a_knowledge-augmented_agent_for_open-set_fine-grained_visua/](https://en.papernotes.org/CVPR2026/llm_agent/seeing_as_experts_do_a_knowledge-augmented_agent_for_open-set_fine-grained_visua/)  
 
 ## TL;DR
 This paper redefines fine-grained visual understanding from "assigning a label" to "reasoning with evidence like an expert," proposing KFRA, a three-stage closed-loop Agent. It first retrieves candidate hypotheses, then grounds the retrieved textual knowledge to discriminative image regions, and finally enables the Large Multimodal Model (LMM) to reason and self-correct based on multimodal evidence. On the self-constructed FGExpertBench, KFRA achieves up to a 19% improvement over base models.

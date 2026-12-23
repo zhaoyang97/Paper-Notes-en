@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a651db78fba77b94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Knowledge Graphs Make Large Language Models More Trustworthy? An Empirical Study Over Open-ended Question Answering
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: a651db78fba77b94
 **Code**: [https://github.com/Y-Sui/OKGQA](https://github.com/Y-Sui/OKGQA)  
 **Area**: Graph Learning  
 **Keywords**: Knowledge Graph, Large Language Model Hallucination, Open-ended Question Answering, Retrieval-Augmented Generation, Subgraph Retrieval, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/](https://en.papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/)  
 
 ## TL;DR
 

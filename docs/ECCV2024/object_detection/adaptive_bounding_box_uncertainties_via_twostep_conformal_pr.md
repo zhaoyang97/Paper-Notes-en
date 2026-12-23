@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ed69691ce3ffe866
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Bounding Box Uncertainties via Two-Step Conformal Prediction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.07263](https://arxiv.org/abs/2403.07263)  
 **Code**: [https://github.com/alextimans/conformal-od](https://github.com/alextimans/conformal-od)  
 **Area**: Object Detection  
-**Keywords**: Object Detection, Conformal Prediction, Uncertainty Quantification, Bounding Box Regression, Safety-Critical Systems
+**Keywords**: Object Detection, Conformal Prediction, Uncertainty Quantification, Bounding Box Regression, Safety-Critical Systems  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/](https://en.papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/)  
 
 ## TL;DR
 This paper proposes a two-step conformal prediction framework for uncertainty quantification in multi-object detection: the first step generates conformal prediction sets of class labels to handle classification errors, and the second step produces adaptive bounding box uncertainty intervals based on ensembles and quantile regression, providing practically useful tight prediction intervals while guaranteeing coverage.

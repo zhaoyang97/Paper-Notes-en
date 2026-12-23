@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdf36b8e457c70ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionTrap: Vision-Augmented Trajectory Prediction Guided by Textual Descriptions
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12345](https://arxiv.org/abs/2407.12345)  
 **Code**: [https://moonseokha.github.io/VisionTrap](https://moonseokha.github.io/VisionTrap) (with project page)  
 **Area**: Autonomous Driving / Trajectory Prediction  
-**Keywords**: trajectory prediction, visual semantics, textual guidance, contrastive learning, nuScenes-Text
+**Keywords**: trajectory prediction, visual semantics, textual guidance, contrastive learning, nuScenes-Text  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/](https://en.papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/)  
 
 ## TL;DR
 This work proposes VisionTrap, which introduces surround-view camera images and textual descriptions to the trajectory prediction task. Guided by a BEV visual semantic encoder and text-driven debiased contrastive learning, the model learns visual semantic cues (e.g., pedestrian poses, turn signals). It significantly improves prediction accuracy while maintaining a real-time inference speed of 53ms, and releases the nuScenes-Text dataset.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cc8007a8d6342ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/streamingt2v_consistent_dynamic_and_extendable_long_video_generation_from_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/streamingt2v_consistent_dynamic_and_extendable_long_video_generation_from_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamingT2V: Consistent, Dynamic, and Extendable Long Video Generation from Text
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.14773](https://arxiv.org/abs/2403.14773)  
 **Code**: [GitHub](https://github.com/Picsart-AI-Research/StreamingT2V)  
 **Area**: Video Generation  
-**Keywords**: long video generation, autoregressive video synthesis, temporal consistency, diffusion models, text-to-video
+**Keywords**: long video generation, autoregressive video synthesis, temporal consistency, diffusion models, text-to-video  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/streamingt2v_consistent_dynamic_and_extendable_long_video_generation_from_text/](https://en.papernotes.org/CVPR2025/video_generation/streamingt2v_consistent_dynamic_and_extendable_long_video_generation_from_text/)  
 
 ## TL;DR
 

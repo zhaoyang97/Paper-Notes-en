@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6be238ce360301dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TapSampling: Inference-Time Sampling with a Task-Progress-Understanding Verifier for Robotic Manipulation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 6be238ce360301dc
 **Code**: Project page (linked in the paper; repository address not provided in the main text)  
 **Area**: Robotics  
 **Keywords**: Inference-Time Sampling, Action-VAE, Task Progress Verifier, General Robotic Policy, Plug-and-Play  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/](https://en.papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/)  
 
 ## TL;DR
 TapSampling proposes a policy-agnostic, plug-and-play inference-time sampling framework. It first learns a low-dimensional posterior from a small number of policy-generated actions using an Action-VAE to efficiently sample many candidate actions. Subsequently, a semantically interpretable verifier, which predicts "changes in task progress," is used to score and fuse candidates via weighted averaging. Without fine-tuning original policies, it consistently improves the success rates of various general robotic policies such as Diffusion Policy, OpenVLA, VPP, $\pi_0$, and $\pi_{0.5}$ on CALVIN/LIBERO and real-world robots.

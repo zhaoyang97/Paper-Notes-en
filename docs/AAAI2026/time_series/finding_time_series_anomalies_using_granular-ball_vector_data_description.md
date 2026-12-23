@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 22d1fe64299b724f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/finding_time_series_anomalies_using_granular-ball_vector_data_description/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/finding_time_series_anomalies_using_granular-ball_vector_data_description/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding Time Series Anomalies using Granular-ball Vector Data Description
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12147](https://arxiv.org/abs/2511.12147)  
 **Authors**: Lifeng Shen, Liang Peng, Ruiwen Liu, Shuyin Xia, Yi Liu
-**Code**: [https://github.com/notshine/GBOC](https://github.com/notshine/GBOC)
+**Code**: [https://github.com/notshine/GBOC](https://github.com/notshine/GBOC)  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/finding_time_series_anomalies_using_granular-ball_vector_data_description/](https://en.papernotes.org/AAAI2026/time_series/finding_time_series_anomalies_using_granular-ball_vector_data_description/)  
 
 ## TL;DR
 

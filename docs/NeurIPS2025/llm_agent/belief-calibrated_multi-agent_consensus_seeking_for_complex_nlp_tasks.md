@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b7c5b20348a6514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Belief-Calibrated Multi-Agent Consensus Seeking for Complex NLP Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.06307](https://arxiv.org/abs/2510.06307)  
 **Code**: [https://github.com/dengwentao99/BCCS](https://github.com/dengwentao99/BCCS)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, consensus mechanism, belief calibration, collaborative reasoning, LLM collaboration
+**Keywords**: Multi-agent systems, consensus mechanism, belief calibration, collaborative reasoning, LLM collaboration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/](https://en.papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/)  
 
 ## TL;DR
 This paper proposes the Belief-Calibrated Consensus Seeking (BCCS) framework, which incorporates three modules—belief-calibrated consensus judgment, conflict-aware collaborator assignment, and leader selection—to enable multi-agent systems to reach more stable consensus on complex NLP tasks, yielding improvements of 2.23% and 3.95% on difficult subsets of MATH and MMLU, respectively.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d30c412a68403516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joker: Joint Optimization Framework for Lightweight Kernel Machines
 
 **Conference**: ICML2025  
 **arXiv**: [2505.17765](https://arxiv.org/abs/2505.17765)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: Kernel methods, Large-scale learning, Dual optimization, Block coordinate descent, Trust region method, Random Fourier features, Low memory
+**Keywords**: Kernel methods, Large-scale learning, Dual optimization, Block coordinate descent, Trust region method, Random Fourier features, Low memory  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/](https://en.papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/)  
 
 ## TL;DR
 

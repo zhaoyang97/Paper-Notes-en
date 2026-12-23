@@ -12,6 +12,9 @@ tags:
 content_hash: 4b4cd2452aa1f309
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors and not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 4b4cd2452aa1f309
 **Paper**: [https://arxiv.org/abs/2612.06591](https://arxiv.org/abs/2612.06591)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: feed-forward 3D reconstruction, geometric priors, RGB dropout, recurrent scene state  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data/](https://en.papernotes.org/AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data/)  
 
 ## TL;DR
 

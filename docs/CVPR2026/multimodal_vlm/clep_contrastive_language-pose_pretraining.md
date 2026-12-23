@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21277d8f7d9d2307
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLEP: Contrastive Language-Pose Pretraining
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_CLEP_Contrastive_Language-Pose_Pretraining_CVPR_2026_paper.html)  
 **Code**: Not public (No repository link provided in original text)  
 **Area**: Multimodal VLM / Human Understanding  
-**Keywords**: Pose-Language Alignment, Contrastive Pretraining, Hierarchical Pose Encoder, Cross-Scale Attention, 3D Human Pose
+**Keywords**: Pose-Language Alignment, Contrastive Pretraining, Hierarchical Pose Encoder, Cross-Scale Attention, 3D Human Pose  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/](https://en.papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/)  
 
 ## TL;DR
 CLEP adapts CLIP-style contrastive learning to "3D Human Pose ↔ Natural Language". By combining the hierarchical pose encoder HierFormer (joint/limb/full-body levels + Cross-Scale Attention Fusion, CSAF) with the self-constructed CLEP-2M dataset (2 million pairs) for contrastive pretraining, it boosts mRecall on PoseScript-H zero-shot retrieval from 5.9 to 34.8 (nearly 6x) and outperforms baselines in downstream tasks like pose generation and editing.

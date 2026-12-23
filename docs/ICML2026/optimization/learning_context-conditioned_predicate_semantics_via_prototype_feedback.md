@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7eba34a5439d9174
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Context-Conditioned Predicate Semantics via Prototype Feedback
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7eba34a5439d9174
 **Code**: https://github.com/Namgyu97/AlignG-SGG.pytorch  
 **Area**: Multi-modal VLM / Scene Graph Generation  
 **Keywords**: Scene Graph Generation, Relational Reasoning, Prototype Learning, Contextual Conditioning, Predicate Disambiguation  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/](https://en.papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/)  
 
 ## TL;DR
 AlignG transforms the static predicate prototypes of PE-Net into "image-conditioned" dynamic prototypes: it first performs incremental GRU updates on prototypes using relation candidates to obtain image-specific prototypes, then uses these back to recalibrate relation features, while anchoring the alignment loss to static global prototypes to prevent drift. It achieves F@100 gains of 1.4 and 2.7 on VG-150 and GQA-200 SGDet settings, respectively.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 24830d099792db80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/cyberjurors_a_multi-agent_simulation_task_for_e-commerce_disputes_verdict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/cyberjurors_a_multi-agent_simulation_task_for_e-commerce_disputes_verdict/) for clean math rendering, diagrams, and cross-venue search.
+
 # CyberJurors: A Multi-Agent Simulation Task for E-Commerce Disputes Verdict
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 24830d099792db80
 **Code**: https://github.com/YanhuiS/CyberJurors  
 **Area**: Multi-Agent / Legal and E-Commerce AI / Multimodal Reasoning  
 **Keywords**: E-commerce Dispute Verdict, Crowdsourced Jury, Multi-agent Simulation, IV-CoT, Precedent Constraint  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/cyberjurors_a_multi-agent_simulation_task_for_e-commerce_disputes_verdict/](https://en.papernotes.org/ICML2026/multimodal_vlm/cyberjurors_a_multi-agent_simulation_task_for_e-commerce_disputes_verdict/)  
 
 ## TL;DR
 The authors formalize the real-world crowdsourced jury mechanism of e-commerce platforms into the EDV (E-commerce Dispute Verdicts) task. They construct VerdictBench, the first multimodal benchmark containing 6,000 cases with ground-truth voting distributions from 17 jurors (text/images/video/multi-round). They propose CyberJurors, which uses a four-phase Individual Verdict Chain-of-Thought (IV-CoT) for fine-grained evidence localization and a Jury Consensus Verdict (JCV) mechanism that incorporates historical precedents via "Stare Decisis" for collective consensus. On VerdictBench, CyberJurors improves accuracy by $+9.48\%$, $+9.38\%$, and $+6.19\%$ compared to the strongest LLM, MLLM, and court simulators, respectively.

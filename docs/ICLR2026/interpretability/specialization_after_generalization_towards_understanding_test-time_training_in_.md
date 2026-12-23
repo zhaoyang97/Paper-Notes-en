@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fab984d3dcb4902d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Specialization after Generalization: Towards Understanding Test-Time Training in Foundation Models
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2509.24510](https://arxiv.org/abs/2509.24510)  
 **Code**: None  
 **Area**: Model Compression / Test-Time Training  
-**Keywords**: Test-Time Training, Linear Representation Hypothesis, Sparse Autoencoders, Specialization after Generalization, Foundation Models
+**Keywords**: Test-Time Training, Linear Representation Hypothesis, Sparse Autoencoders, Specialization after Generalization, Foundation Models  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/](https://en.papernotes.org/ICLR2026/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/)  
 
 ## TL;DR
 

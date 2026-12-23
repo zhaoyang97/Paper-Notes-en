@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: f94befe7b5715015
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kernel Conditional Tests from Learning-Theoretic Bounds
 
 **Conference**: NeurIPS 2025
@@ -25,7 +28,8 @@ content_hash: f94befe7b5715015
 **Area**: Statistical Testing / Kernel Methods / Learning Theory
 **Keywords**: conditional hypothesis testing, kernel ridge regression, confidence bounds, conditional distribution functionals, bootstrapping
 **Authors**: Pierre-François Massiani, Christian Fiedler, Lukas Haverbeck, Friedrich Solowjow, Sebastian Trimpe
-**Affiliation**: RWTH Aachen University, TU Munich
+**Affiliation**: RWTH Aachen University, TU Munich  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/](https://en.papernotes.org/NeurIPS2025/learning_theory/kernel_conditional_tests_from_learning-theoretic_bounds/)  
 
 ## TL;DR
 

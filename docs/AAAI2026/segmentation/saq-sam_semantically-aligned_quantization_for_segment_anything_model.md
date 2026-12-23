@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af70b5606182af87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/saq-sam_semantically-aligned_quantization_for_segment_anything_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/saq-sam_semantically-aligned_quantization_for_segment_anything_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAQ-SAM: Semantically-Aligned Quantization for Segment Anything Model
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.06515](https://arxiv.org/abs/2503.06515)  
 **Code**: [https://github.com/jingjing0419/SAQ-SAM](https://github.com/jingjing0419/SAQ-SAM)  
 **Area**: Segmentation
-**Keywords**: SAM, post-training quantization, semantic alignment, attention-aware, model compression
+**Keywords**: SAM, post-training quantization, semantic alignment, attention-aware, model compression  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/saq-sam_semantically-aligned_quantization_for_segment_anything_model/](https://en.papernotes.org/AAAI2026/segmentation/saq-sam_semantically-aligned_quantization_for_segment_anything_model/)  
 
 ## TL;DR
 

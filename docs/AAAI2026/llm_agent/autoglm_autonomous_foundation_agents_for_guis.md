@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b12ceaf62acf90de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoGLM: Autonomous Foundation Agents for GUIs
 
 **Conference**: AAAI 2026
 **arXiv**: [2411.00820](https://arxiv.org/abs/2411.00820)  
 **Code**: [https://github.com/THUDM/AutoGLM](https://github.com/THUDM/AutoGLM)  
 **Area**: Agent
-**Keywords**: GUI Agent, Reinforcement Learning, Intermediate Interface Design, Self-Evolving Curriculum Learning, Foundation Agent
+**Keywords**: GUI Agent, Reinforcement Learning, Intermediate Interface Design, Self-Evolving Curriculum Learning, Foundation Agent  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/](https://en.papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/)  
 
 ## TL;DR
 AutoGLM builds a GUI foundation agent for web browsers and Android devices on top of ChatGLM. By introducing an intermediate interface design that decouples planning from grounding, and proposing a self-evolving online curriculum reinforcement learning framework, the system achieves a 55.2% success rate on VAB-WebArena-Lite, substantially surpassing GPT-4o's 18.2%.

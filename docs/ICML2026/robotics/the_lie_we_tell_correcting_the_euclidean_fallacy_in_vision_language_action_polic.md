@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7cff0dd8a83d47dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Lie We Tell: Correcting the Euclidean Fallacy in Vision-Language-Action Policies via Score Matching on Tangent Space
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7cff0dd8a83d47dd
 **Code**: Not declared by the authors (only NSTC/NVIDIA acknowledgments, no repository link provided)  
 **Area**: Robotics / VLA Policies / Diffusion Models  
 **Keywords**: SE(3) manifold, Lie group diffusion, Left-invariant SDE, Tangent-space score matching, CALVIN  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/](https://en.papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/)  
 
 ## TL;DR
 Lie Diffuser Actor (LDA) corrects the "Euclidean Fallacy" of flattening $SE(3)$ poses into $\mathbb{R}^{12}$ by returning to manifold-native diffusion: injecting noise into the Lie algebra $\mathfrak{se}(3)$ via left-invariant SDEs, pulling back via the exponential map, and predicting scores in the tangent space. Theoretically, this achieves manifold closure, coordinate equivariance, and geodesic optimality, pushing the average task length on CALVIN ABC→D from 3.27 to 3.51.

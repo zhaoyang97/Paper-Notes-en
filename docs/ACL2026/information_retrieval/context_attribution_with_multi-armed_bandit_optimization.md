@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e9cada4564b3575
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context Attribution with Multi-Armed Bandit Optimization
 
 **Conference**: ACL 2026 (Findings)  
 **arXiv**: [2506.19977](https://arxiv.org/abs/2506.19977)  
 **Code**: [https://github.com/pd90506/camab](https://github.com/pd90506/camab)  
 **Area**: Information Retrieval / Explainability  
-**Keywords**: Context Attribution, Multi-Armed Bandit, Thompson Sampling, Retrieval-Augmented Generation, Query Efficiency
+**Keywords**: Context Attribution, Multi-Armed Bandit, Thompson Sampling, Retrieval-Augmented Generation, Query Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/](https://en.papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/)  
 
 ## TL;DR
 

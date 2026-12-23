@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29f971b20682e3e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/planareloc_camera_relocalization_in_3d_planar_primitives_via_region-based_struct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/planareloc_camera_relocalization_in_3d_planar_primitives_via_region-based_struct/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlanaReLoc: Camera Relocalization in 3D Planar Primitives via Region-Based Structure Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20818](https://arxiv.org/abs/2603.20818)  
 **Code**: [https://github.com/3dv-casia/PlanaReLoc](https://github.com/3dv-casia/PlanaReLoc) (Available, code release June, dataset already released)  
 **Area**: Model Compression  
-**Keywords**: Camera Relocalization, Planar Primitives, Structure Matching, 6-DoF Pose Estimation, Lightweight Map
+**Keywords**: Camera Relocalization, Planar Primitives, Structure Matching, 6-DoF Pose Estimation, Lightweight Map  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/planareloc_camera_relocalization_in_3d_planar_primitives_via_region-based_struct/](https://en.papernotes.org/CVPR2026/model_compression/planareloc_camera_relocalization_in_3d_planar_primitives_via_region-based_struct/)  
 
 ## TL;DR
 

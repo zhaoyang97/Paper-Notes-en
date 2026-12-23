@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f8ac2c5f87bad48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mdreid_modality-decoupled_learning_for_any-to-any_multi-modal_object_re-identifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mdreid_modality-decoupled_learning_for_any-to-any_multi-modal_object_re-identifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDReID: Modality-Decoupled Learning for Any-to-Any Multi-Modal Object Re-Identification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23301](https://arxiv.org/abs/2510.23301)  
 **Code**: [GitHub](https://github.com/stone96123/MDReID)  
 **Area**: Multi-Modal VLM
-**Keywords**: Multi-modal ReID, modality decoupling, cross-modal retrieval, any-to-any matching, metric learning
+**Keywords**: Multi-modal ReID, modality decoupling, cross-modal retrieval, any-to-any matching, metric learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mdreid_modality-decoupled_learning_for_any-to-any_multi-modal_object_re-identifi/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mdreid_modality-decoupled_learning_for_any-to-any_multi-modal_object_re-identifi/)  
 
 ## TL;DR
 

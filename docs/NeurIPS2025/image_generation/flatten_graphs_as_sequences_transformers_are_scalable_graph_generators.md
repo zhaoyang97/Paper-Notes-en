@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef6c02a653ed81f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/flatten_graphs_as_sequences_transformers_are_scalable_graph_generators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/flatten_graphs_as_sequences_transformers_are_scalable_graph_generators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flatten Graphs as Sequences: Transformers are Scalable Graph Generators
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.02216](https://arxiv.org/abs/2502.02216)  
 **Code**: [AutoGraph](https://github.com/BorgwardtLab/AutoGraph)  
 **Area**: Graph Generation
-**Keywords**: graph generation, autoregressive model, Eulerian trail, language model, scalability
+**Keywords**: graph generation, autoregressive model, Eulerian trail, language model, scalability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/flatten_graphs_as_sequences_transformers_are_scalable_graph_generators/](https://en.papernotes.org/NeurIPS2025/image_generation/flatten_graphs_as_sequences_transformers_are_scalable_graph_generators/)  
 
 ## TL;DR
 

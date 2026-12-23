@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4a6eda9f76d8f6b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/harnessing_feature_resonance_under_arbitrary_target_alignment_for_out-of-distrib/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/harnessing_feature_resonance_under_arbitrary_target_alignment_for_out-of-distrib/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Feature Resonance under Arbitrary Target Alignment for Out-of-Distribution Node Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.16076](https://arxiv.org/abs/2502.16076)  
 **Code**: [ShenzhiYang2000/RSL](https://github.com/ShenzhiYang2000/RSL)  
 **Area**: Safety  
-**Keywords**: OOD detection, graph neural networks, feature resonance, unsupervised, node-level, label-agnostic
+**Keywords**: OOD detection, graph neural networks, feature resonance, unsupervised, node-level, label-agnostic  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/harnessing_feature_resonance_under_arbitrary_target_alignment_for_out-of-distrib/](https://en.papernotes.org/NeurIPS2025/llm_safety/harnessing_feature_resonance_under_arbitrary_target_alignment_for_out-of-distrib/)  
 
 ## TL;DR
 

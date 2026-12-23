@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f1a98b30ce3490f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/vilu_learning_vision-language_uncertainties_for_failure_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/vilu_learning_vision-language_uncertainties_for_failure_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViLU: Learning Vision-Language Uncertainties for Failure Prediction
 
 **Conference**: ICCV2025
 **arXiv**: [2507.07620](https://arxiv.org/abs/2507.07620)  
 **Code**: [GitHub](https://github.com/ViLU-uncertainty/ViLU)  
 **Area**: Information Retrieval
-**Keywords**: Uncertainty Quantification, Failure Prediction, VLM, Cross-Attention, Post-Hoc Estimation
+**Keywords**: Uncertainty Quantification, Failure Prediction, VLM, Cross-Attention, Post-Hoc Estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/vilu_learning_vision-language_uncertainties_for_failure_prediction/](https://en.papernotes.org/ICCV2025/multimodal_vlm/vilu_learning_vision-language_uncertainties_for_failure_prediction/)  
 
 ## TL;DR
 

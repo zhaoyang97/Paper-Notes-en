@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bc17249cb726866
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # eTracer: Towards Traceable Text Generation via Claim-Level Grounding
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03669](https://arxiv.org/abs/2601.03669)  
 **Code**: https://github.com/chubohao/eTracer  
 **Area**: Text Generation / Traceability / Biomedical RAG  
-**Keywords**: claim-level grounding, RAG verifiability, hallucination detection, biomedical QA, citation granularity
+**Keywords**: claim-level grounding, RAG verifiability, hallucination detection, biomedical QA, citation granularity  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/](https://en.papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/)  
 
 ## TL;DR
 eTracer decomposes RAG responses into atomic claims and searches for sentence-level evidence (supporting or refuting) within the context. By using a three-step pipeline (decomposition → embedding retrieval → entailment judgment), it outputs a signed score matrix. This allows for precise back-tracing of factual origins and quantitative assessment of response faithfulness in biomedical scenarios.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d91a95e912a3b998
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaDistill: Adaptive Knowledge Distillation for Deep Face Recognition
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: d91a95e912a3b998
 **Code**: None  
 **Area**: Model Compression / Knowledge Distillation / Face Recognition  
 **Keywords**: Knowledge Distillation, Face Recognition, Adaptive Class Centers, Hard Sample Mining, margin-based softmax  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/](https://en.papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/)  
 
 ## TL;DR
 This paper proposes AdaDistill, which embeds the knowledge distillation concept into the margin penalty softmax loss. By utilizing EMA-based adaptive class centers (employing simple sample-to-sample knowledge in early stages and complex sample-to-center knowledge in later stages) and a hard sample-aware mechanism, it enhances the discriminative power of lightweight face recognition models without requiring extra hyperparameters, outperforming SOTA distillation methods on challenging benchmarks such as IJB-B/C and ICCV21-MFR.

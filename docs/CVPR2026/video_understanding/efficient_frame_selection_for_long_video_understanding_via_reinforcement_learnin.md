@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 685296ce066b16e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/efficient_frame_selection_for_long_video_understanding_via_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/efficient_frame_selection_for_long_video_understanding_via_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Frame Selection for Long Video Understanding via Reinforcement Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 685296ce066b16e8
 **Code**: None  
 **Area**: Video Understanding / Multimodal VLM  
 **Keywords**: Keyframe Selection, Long Video Understanding, Reinforcement Learning, GRPO, Multi-modal Large Language Model  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/efficient_frame_selection_for_long_video_understanding_via_reinforcement_learnin/](https://en.papernotes.org/CVPR2026/video_understanding/efficient_frame_selection_for_long_video_understanding_via_reinforcement_learnin/)  
 
 ## TL;DR
 Addressing the issue that "uniform sampling misses keyframes" in long video understanding, this paper trains a lightweight, plug-and-play query-adaptive frame selector. It first distills a semantic relevance prior from a frozen CLIP and then fine-tunes it using an improved GRPO (with hierarchical rewards at both frame and combination levels), directly using the downstream MLLM's accuracy as the signal. The method achieves an average +3.28% gain across four mid-to-long video benchmarks, with more significant improvements on longer videos.

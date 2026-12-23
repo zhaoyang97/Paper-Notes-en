@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dca90fa8fd48e4e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/self-corrected_image_generation_with_explainable_latent_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/self-corrected_image_generation_with_explainable_latent_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Corrected Image Generation with Explainable Latent Rewards
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24965](https://arxiv.org/abs/2603.24965)  
 **Code**: [https://yinyiluo.github.io/xLARD/](https://yinyiluo.github.io/xLARD/)  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Text-to-Image Self-Correction, Latent Reward, Explainable Generation, Semantic Alignment, Reinforcement Learning
+**Keywords**: Text-to-Image Self-Correction, Latent Reward, Explainable Generation, Semantic Alignment, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/self-corrected_image_generation_with_explainable_latent_rewards/](https://en.papernotes.org/CVPR2026/image_generation/self-corrected_image_generation_with_explainable_latent_rewards/)  
 
 ## TL;DR
 

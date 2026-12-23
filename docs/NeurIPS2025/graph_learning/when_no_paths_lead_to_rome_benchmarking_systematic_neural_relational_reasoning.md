@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa01d570811676a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/when_no_paths_lead_to_rome_benchmarking_systematic_neural_relational_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/when_no_paths_lead_to_rome_benchmarking_systematic_neural_relational_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # When No Paths Lead to Rome: Benchmarking Systematic Neural Relational Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23532](https://arxiv.org/abs/2510.23532)  
 **Code**: [GitHub](https://github.com/axd353/WhenNoPathsLeadToRome/)  
 **Area**: Graph Learning
-**Keywords**: relational reasoning, benchmark, off-path reasoning, systematic generalization, graph neural networks
+**Keywords**: relational reasoning, benchmark, off-path reasoning, systematic generalization, graph neural networks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/when_no_paths_lead_to_rome_benchmarking_systematic_neural_relational_reasoning/](https://en.papernotes.org/NeurIPS2025/graph_learning/when_no_paths_lead_to_rome_benchmarking_systematic_neural_relational_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 576cd1839729eaa4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # DistDF: Time-series Forecasting Needs Joint-distribution Wasserstein Alignment
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VrdLwUmzBy](https://openreview.net/forum?id=VrdLwUmzBy)  
 **Code**: https://github.com/Master-PLC/DistDF  
 **Area**: Time-series Forecasting / Learning Objective Design  
-**Keywords**: Time-series Forecasting, Learning Objectives, Autocorrelation Bias, Wasserstein Distance, Distribution Alignment
+**Keywords**: Time-series Forecasting, Learning Objectives, Autocorrelation Bias, Wasserstein Distance, Distribution Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/](https://en.papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/)  
 
 ## TL;DR
 Addressing the fundamental issue where the MSE loss generates "autocorrelation bias" when label sequences exhibit autocorrelation, DistDF shifts from estimating conditional likelihood to directly aligning the **conditional distributions** of predicted and label sequences. It employs the "Joint-distribution Wasserstein distance" (with a provable upper bound) as a proxy objective, leveraging the Bures–Wasserstein closed-form solution under Gaussian assumptions. This serves as a plug-and-play regularization term added to MSE, consistently achieving state-of-the-art results across multiple datasets and backbone models.

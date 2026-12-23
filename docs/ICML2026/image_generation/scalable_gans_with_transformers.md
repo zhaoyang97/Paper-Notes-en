@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6105fdc339bb4ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/scalable_gans_with_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/scalable_gans_with_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable GANs with Transformers
 
 **Conference**: ICML2026  
 **arXiv**: [2509.24935](https://arxiv.org/abs/2509.24935)  
 **Code**: https://hse1032.github.io/GAT (Available, project page)  
 **Area**: Image Generation / GAN / Transformer  
-**Keywords**: GAN Scalability, Transformer Generator, VAE Latent Space, Single-step Generation, ImageNet Class-conditional Generation
+**Keywords**: GAN Scalability, Transformer Generator, VAE Latent Space, Single-step Generation, ImageNet Class-conditional Generation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/scalable_gans_with_transformers/](https://en.papernotes.org/ICML2026/image_generation/scalable_gans_with_transformers/)  
 
 ## TL;DR
 This paper proposes GAT (Generative Adversarial Transformers), a scalable GAN framework constructed with pure Transformer generators and discriminators in the VAE latent space. By activating early generator layers through Multi-level Noise-perturbed Guidance (MNG) and stabilizing large-scale training with width-aware learning rate scaling, GAT-XL/2 achieves a single-step SOTA FID of 2.18 on ImageNet-256 class-conditional generation in only 60 epochs, using $4\times$ fewer epochs than comparable 1-NFE diffusion/flow baselines.

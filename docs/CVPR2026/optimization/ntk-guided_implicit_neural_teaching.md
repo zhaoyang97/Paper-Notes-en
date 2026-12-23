@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50c2857a6be46de7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/) for clean math rendering, diagrams, and cross-venue search.
+
 # NTK-Guided Implicit Neural Teaching
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 50c2857a6be46de7
 **Code**: Available (Project page)  
 **Area**: Optimization  
 **Keywords**: Implicit Neural Representations, Neural Tangent Kernel, Training Acceleration, Coordinate Sampling, INR  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/](https://en.papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/)  
 
 ## TL;DR
 Ours proposes NINT, which utilizes row vectors of the Neural Tangent Kernel (NTK) to measure the influence of each coordinate on global function updates. This allows for the dynamic selection of coordinates that exhibit both high fitting error and high global influence for training, reducing INR training time by nearly half without sacrificing reconstruction quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80d3a251d82cfb5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/) for clean math rendering, diagrams, and cross-venue search.
+
 # MESA: Improving MoE Safety Alignment via Decentralized Expertise
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00651](https://arxiv.org/abs/2606.00651)  
 **Code**: https://github.com/lorraine021/MESA (Available)  
 **Area**: Alignment RLHF / LLM Safety / MoE  
-**Keywords**: MoE Safety, Safety Sparsity, Optimal Transport, Routing Alignment, Expert Selection
+**Keywords**: MoE Safety, Safety Sparsity, Optimal Transport, Routing Alignment, Expert Selection  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/](https://en.papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/)  
 
 ## TL;DR
 MESA reformulates MoE safety alignment as a resource allocation problem of "distributing safety responsibilities across experts." It utilizes KL-regularized Sinkhorn Optimal Transport (OT) to select the lowest-cost subset of experts from the "shoulder region" for SFT. Simultaneously, an OT-constrained routing loss directs safety tokens to these experts, boosting Strata safety scores to 95+% on DeepSeek-V2-Lite / Qwen3-30B-A3B while maintaining reasoning performance (e.g., GSM8K) near baseline levels.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d4342f216419f49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small Object, Great Challenge: A Benchmark for Small Object Visual Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Small_Object_Great_Challenge_A_Benchmark_for_Small_Object_Visual_CVPR_2026_paper.html)  
 **Code**: https://github.com/lemonskyer/sovg  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Grounding, Small Objects, RefCOCO, Referring Expressions, MLLM Auto-labeling
+**Keywords**: Visual Grounding, Small Objects, RefCOCO, Referring Expressions, MLLM Auto-labeling  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/)  
 
 ## TL;DR
 Addressing the bias in existing Visual Grounding (VG) benchmarks toward large objects, this paper constructs the RefCOCOs benchmark (320k referring expressions) using an MLLM-based automated pipeline on COCO, where the average target area is only 1.60% of the image. A strong baseline, SoVG-Net, featuring a Hierarchical Text Injection (HTI) module, is proposed, achieving leading performance in Acc@0.5 and mIoU for small object localization and segmentation.

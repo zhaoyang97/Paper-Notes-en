@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02d8ce5ff6d6d2a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/video-colbert_contextualized_late_interaction_for_text-to-video_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/video-colbert_contextualized_late_interaction_for_text-to-video_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-ColBERT: Contextualized Late Interaction for Text-to-Video Retrieval
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19009](https://arxiv.org/abs/2503.19009)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Text-to-Video Retrieval, Late Interaction, Multi-vector Representation, ColBERT, Sigmoid Loss
+**Keywords**: Text-to-Video Retrieval, Late Interaction, Multi-vector Representation, ColBERT, Sigmoid Loss  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/video-colbert_contextualized_late_interaction_for_text-to-video_retrieval/](https://en.papernotes.org/CVPR2025/video_generation/video-colbert_contextualized_late_interaction_for_text-to-video_retrieval/)  
 
 ## TL;DR
 

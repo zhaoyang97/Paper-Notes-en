@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e3c70e959d85fdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReDDiT: Rehashing Noise for Discrete Visual Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7R8ohzWB4i](https://openreview.net/forum?id=7R8ohzWB4i)  
 **Code**: https://github.com/martian422/ReDDiT  
 **Area**: Diffusion Models / Image Generation / Discrete Diffusion  
-**Keywords**: Discrete Diffusion, Absorbing State Noise, Rehash Sampling, Multi-index Corruption, ImageNet Generation
+**Keywords**: Discrete Diffusion, Absorbing State Noise, Rehash Sampling, Multi-index Corruption, ImageNet Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/](https://en.papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/)  
 
 ## TL;DR
 ReDDiT extends the single `[mask]` absorbing state in discrete diffusion to a set of random multi-index absorbing states (rehashing noise). It employs a rehash sampler utilizing `torch.multinomial` for low-discrepancy sampling, replacing the Gumbel-max-based remask heuristics in MVTM. This approach reduces the gFID on ImageNet-256 from a baseline of 6.18 to 1.61, marking the first time discrete diffusion matches continuous diffusion in generation quality.

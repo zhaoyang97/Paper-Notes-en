@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 246f92be24f15a73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/topological_causal_effects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/topological_causal_effects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topological Causal Effects
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dYaos1ITw4](https://openreview.net/forum?id=dYaos1ITw4)  
 **Code**: https://github.com/kwangho-joshua-kim/top-causal-effect (Available)  
 **Area**: Causal Inference / Topological Data Analysis  
-**Keywords**: Causal Inference, Persistence Homology, Topological Data Analysis, Doubly Robust Estimation, Functional Outcome
+**Keywords**: Causal Inference, Persistence Homology, Topological Data Analysis, Doubly Robust Estimation, Functional Outcome  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/topological_causal_effects/](https://en.papernotes.org/ICLR2026/causal_inference/topological_causal_effects/)  
 
 ## TL;DR
 This paper defines causal treatment effects on the **topological structure** of outcomes. By using power-weighted silhouette functions of persistence diagrams to characterize "treatment-induced topological changes," the authors propose a fully non-parametric, $\sqrt{n}$-consistent doubly robust AIPW estimator. Furthermore, they construct a formal hypothesis test for the existence of topological effects based on functional weak convergence and silhouette stability bounds.

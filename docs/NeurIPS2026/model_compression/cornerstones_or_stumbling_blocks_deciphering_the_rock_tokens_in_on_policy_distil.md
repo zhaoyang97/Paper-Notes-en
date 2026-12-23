@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: a73786848cc21bc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cornerstones or Stumbling Blocks? Deciphering the Rock Tokens in On-Policy Distillation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.09253](https://arxiv.org/abs/2605.09253)  
 **Code**: [https://github.com/YuxuanJiang1/Rock-Token](https://github.com/YuxuanJiang1/Rock-Token)  
 **Area**: Model Compression  
-**Keywords**: On-Policy Distillation, High-Loss Tokens, Rock Tokens, Gradient Sparsification, Policy Alignment
+**Keywords**: On-Policy Distillation, High-Loss Tokens, Rock Tokens, Gradient Sparsification, Policy Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/](https://en.papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/)  
 
 ## TL;DR
 This paper uncovers the persistent high-loss "Rock Tokens" phenomenon in On-Policy Distillation (OPD), proves via causal knockout that the vast majority are functionally neutral structural residuals, and introduces a window-aware selective gradient freezing strategy that achieves a 1.7× training wall-clock speedup with negligible accuracy degradation.

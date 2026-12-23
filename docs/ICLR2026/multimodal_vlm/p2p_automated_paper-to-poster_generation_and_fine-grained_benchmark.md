@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 107dbed873daf2f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # P2P: Automated Paper-to-Poster Generation and Fine-Grained Benchmark
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JojyT9niJL](https://openreview.net/forum?id=JojyT9niJL)  
 **Code**: https://github.com/multimodal-art-projection/P2P  
 **Area**: Multimodal VLM  
-**Keywords**: Academic poster generation, Multi-agent, Document understanding, Fine-grained evaluation, Instruction dataset
+**Keywords**: Academic poster generation, Multi-agent, Document understanding, Fine-grained evaluation, Instruction dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/](https://en.papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/)  
 
 ## TL;DR
 P2P decomposes the paper-to-poster generation process into three agents—figure understanding, content organization, and HTML layout orchestration—each equipped with self-checking loops. It introduces the P2PINSTRUCT dataset and the P2PEVAL dual-perspective benchmark to evaluate generated posters based on both objective content fidelity and subjective overall quality.

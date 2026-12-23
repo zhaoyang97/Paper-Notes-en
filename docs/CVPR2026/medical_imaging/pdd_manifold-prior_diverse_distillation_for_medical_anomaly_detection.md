@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e77c79ab0785610f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # PDD: Manifold-Prior Diverse Distillation for Medical Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_PDD_Manifold_Prior_Diverse_Distillation_for_Medical_Anomaly_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/OxygenLu/PDD (Authors state it will be open-sourced)  
 **Area**: Medical Image  
-**Keywords**: Medical Anomaly Detection, Reverse Distillation, Dual-Teacher Dual-Student, Manifold Unification, Representation Diversity
+**Keywords**: Medical Anomaly Detection, Reverse Distillation, Dual-Teacher Dual-Student, Manifold Unification, Representation Diversity  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/](https://en.papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/)  
 
 ## TL;DR
 This paper uses Grad-CAM analysis to reveal that discriminative activation maps, which are effective in industrial anomaly detection, fail in medical images. Consequently, PDD is proposed: features from two heterogeneous frozen teachers—VMamba-Tiny (global context prior) and wide-ResNet50 (local structural prior)—are unified into a single high-dimensional manifold and distilled into two behaviorally complementary students. A diversity loss prevents representation collapse. In HeadCT, BrainMRI, and ZhangLab datasets, the AUROC is higher than the best baselines by 11.8, 8.5, and 2.9 percentage points, respectively.

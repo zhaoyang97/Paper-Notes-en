@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 5381dc5868d5e473
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/rethinking_target_label_conditioning_in_adversarial_attacks_a_2d_tensor-guided_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/rethinking_target_label_conditioning_in_adversarial_attacks_a_2d_tensor-guided_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Target Label Conditioning in Adversarial Attacks: A 2D Tensor-Guided Generative Approach
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: 5381dc5868d5e473
 - **Code**: [GitHub - TemenosMistral/TGAF](https://github.com/TemenosMistral/TGAF)
 - **Area**: AI Security
 - **Keywords**: Adversarial Examples, Targeted Attacks, Transferability, Diffusion Models, 2D Semantic Tensor, Multi-target Attacks
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_safety/rethinking_target_label_conditioning_in_adversarial_attacks_a_2d_tensor-guided_g/](https://en.papernotes.org/AAAI2026/llm_safety/rethinking_target_label_conditioning_in_adversarial_attacks_a_2d_tensor-guided_g/)
 
 ## TL;DR
 

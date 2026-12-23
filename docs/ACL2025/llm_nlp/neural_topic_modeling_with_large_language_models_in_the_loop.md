@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b70f39ed1cd1be41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/neural_topic_modeling_with_large_language_models_in_the_loop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/neural_topic_modeling_with_large_language_models_in_the_loop/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Topic Modeling with Large Language Models in the Loop
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: b70f39ed1cd1be41
 **Code**: [GitHub](https://github.com/Xiaohao-Yang/LLM-ITL)  
 **Area**: Topic Modeling / LLM Enhancement / Optimal Transport  
 **Keywords**: LLM-ITL, Neural Topic Model, Optimal Transport, Topic Refinement, Confidence Weighting  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/neural_topic_modeling_with_large_language_models_in_the_loop/](https://en.papernotes.org/ACL2025/llm_nlp/neural_topic_modeling_with_large_language_models_in_the_loop/)  
 
 ## TL;DR
 

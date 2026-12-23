@@ -15,13 +15,17 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1525/)  
 **Code**: [https://github.com/Mia11939/DuraS2ST](https://github.com/Mia11939/DuraS2ST)  
 **Area**: LLM Reasoning  
-**Keywords**: Speech-to-Speech Translation, Isochronous Alignment, Chain-of-Thought Reasoning, Reinforcement Learning, Modality-Aware Reward Attribution
+**Keywords**: Speech-to-Speech Translation, Isochronous Alignment, Chain-of-Thought Reasoning, Reinforcement Learning, Modality-Aware Reward Attribution  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/](https://en.papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/)  
 
 ## TL;DR
 Addressing the critical challenge of acoustic duration mismatch in speech-to-speech translation, DuraS2ST reformulates duration alignment as a forward-planning reasoning task, generating an explicit chain-of-thought to deliberate lexical choices and phonetic sequence lengths, optimized via multi-modal GRPO with a smooth duration margin reward and modality-aware reward attribution.

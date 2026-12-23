@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51b13c7c547521a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene Understanding
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.04976](https://arxiv.org/abs/2603.04976)  
 **Code**: See project page (Paper states "Code is available on project page")  
 **Area**: Multimodal VLM / 3D Vision / Reinforcement Learning  
-**Keywords**: RLVR, GRPO, Verifiable Reward, Video 3D Perception, Spatial Reasoning
+**Keywords**: RLVR, GRPO, Verifiable Reward, Video 3D Perception, Spatial Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/](https://en.papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/)  
 
 ## TL;DR
 This work adapts the LLM-oriented "Reinforcement Learning with Verifiable Rewards (RLVR)" to video-driven 3D scene understanding. By using GRPO to fine-tune a 4B 3D-aware VLM directly with evaluation metrics (such as 3D IoU, F1, and accuracy) as rewards, the training objectives are aligned with evaluation criteria. Consequently, the 4B model outperforms an 8B baseline on 3D video detection, 3D visual grounding, and spatial reasoning tasks.

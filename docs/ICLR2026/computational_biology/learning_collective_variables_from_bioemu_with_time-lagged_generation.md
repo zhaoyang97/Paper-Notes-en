@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d66574a2cd4660a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/learning_collective_variables_from_bioemu_with_time-lagged_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/learning_collective_variables_from_bioemu_with_time-lagged_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Collective Variables from BioEmu with Time-Lagged Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d66574a2cd4660a9
 **Code**: To be confirmed  
 **Area**: Computational Biology / Molecular Dynamics / Enhanced Sampling  
 **Keywords**: Collective Variables (CV), Enhanced Sampling, BioEmu, Time-Lagged Generation, Protein Folding, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/learning_collective_variables_from_bioemu_with_time-lagged_generation/](https://en.papernotes.org/ICLR2026/computational_biology/learning_collective_variables_from_bioemu_with_time-lagged_generation/)  
 
 ## TL;DR
 The frozen protein generation foundation model BioEmu is re-purposed as a "time-lagged generator" — by providing it the current conformation $x_t$ and forcing it to generate the conformation $x_{t+\tau}$ after time $\tau$, a lightweight encoder is trained to automatically learn a 1D CV that encodes only slow degrees of freedom. These CVs can be directly applied to enhanced sampling methods such as OPES and Steered MD.

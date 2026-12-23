@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10f403dc28b182db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal-Entity Reflected Egocentric Traffic Accident Video Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23263](https://arxiv.org/abs/2506.23263)  
 **Code**: [Project Page](http://lotvsmmau.net/Causal-VidSyn)  
 **Area**: Video Generation
-**Keywords**: Traffic accident video synthesis, causal entity, driver gaze, diffusion model, autonomous driving safety
+**Keywords**: Traffic accident video synthesis, causal entity, driver gaze, diffusion model, autonomous driving safety  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/](https://en.papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/)  
 
 ## TL;DR
 This paper proposes Causal-VidSyn, a diffusion model that achieves causal entity localization via an Accident-Reason Answering (ArA) module and a gaze-conditioned visual token selection mechanism. The authors also construct the Drive-Gaze dataset comprising 1.54 million frames of gaze data. The method outperforms state-of-the-art approaches across three tasks: accident video editing, normal-to-accident video diffusion, and text-to-video generation.

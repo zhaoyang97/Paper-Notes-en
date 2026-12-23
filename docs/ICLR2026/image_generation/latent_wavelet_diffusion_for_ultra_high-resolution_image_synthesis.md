@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e69438063d1c52b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Wavelet Diffusion for Ultra-High-Resolution Image Synthesis
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e69438063d1c52b0
 **Code**: [https://github.com/LuigiSigillo/LatentWaveletDiffusion](https://github.com/LuigiSigillo/LatentWaveletDiffusion)  
 **Area**: Image Generation / Ultra-High-Resolution Diffusion Models  
 **Keywords**: Ultra-High-Resolution Synthesis, Latent Diffusion, Wavelet Energy Map, Frequency-Aware Supervision, Flow Matching, VAE Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/](https://en.papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/)  
 
 ## TL;DR
 LWD extracts spatial saliency from latent signals via wavelet energy maps and concentrates training loss on high-frequency regions using time-dependent binary masks. Combined with scale-consistent VAE fine-tuning, it enhances 2K–4K ultra-high-definition generation quality without architectural changes or additional inference overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76ef8eb30d567341
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMeT: Collaborative Memory Transformer for Efficient Long Context Modeling
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.01766](https://arxiv.org/abs/2602.01766)  
 **Code**: https://github.com/LivingFutureLab/Comet (Available)  
 **Area**: LLM Efficiency / Long Context / Memory Mechanisms  
-**Keywords**: Long Context, Recurrent Transformer, Dual Memory System, Gated Update, Pipeline Parallelism
+**Keywords**: Long Context, Recurrent Transformer, Dual Memory System, Gated Update, Pipeline Parallelism  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/](https://en.papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/)  
 
 ## TL;DR
 CoMeT introduces a "global memory + FIFO temporary memory" dual-memory plug-in for existing LLMs. By processing inputs in chunks, it achieves constant memory and linear time complexity. Fine-tuned only on 32k context, it enables precise retrieval at any position within 1M tokens and proposes hierarchical pipeline parallelism to allow fine-tuning 128k context on 16×80GB GPUs.

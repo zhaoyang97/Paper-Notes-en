@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: c54e1198d0db953c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Parameter Space Geometry of Transformers Encoding Boolean Functions
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08768](https://arxiv.org/abs/2606.08768)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Transformer Expressivity and Learnability / Formal Languages  
-**Keywords**: Sensitivity profile, parameter space geometry, measure theory, learnability, Parity, layer norm
+**Keywords**: Sensitivity profile, parameter space geometry, measure theory, learnability, Parity, layer norm  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/](https://en.papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/)  
 
 ## TL;DR
 This paper explains why Transformers fail to learn "sensitive" Boolean functions like Parity from the perspective of **parameter space geometry**. It proves that a randomly initialized Transformer almost surely computes functions containing a large number of strings with zero sensitivity. The parameters corresponding to functions like Parity or First, which lack zero-sensitivity strings, constitute only a **Lebesgue measure zero** subset of the parameter space. Consequently, random initialization almost certainly misses these functions, rendering them provably unlearnable.

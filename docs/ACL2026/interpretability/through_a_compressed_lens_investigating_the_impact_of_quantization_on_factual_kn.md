@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ef896a45fb5797b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Through a Compressed Lens: Investigating The Impact of Quantization on Factual Knowledge Recall
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: ef896a45fb5797b2
 **Code**: No public code / To be confirmed  
 **Area**: Interpretability / Model Compression / Factual Knowledge Recall  
 **Keywords**: Quantization, Factual Knowledge Recall, Knowledge Neurons, Implicit Multi-hop Reasoning, Model Compression  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/](https://en.papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/)  
 
 ## TL;DR
 This paper systematically evaluates the impact of weight quantization (e.g., GPTQ, AWQ, BitsAndBytes) on the factual knowledge recall of LLMs. It finds that quantization generally causes information loss and weakens knowledge retrieval, particularly harming smaller models and unsaturated relations; however, 8-bit/BitsAndBytes tend to preserve capabilities well, and some quantizations even enhance multi-hop factual recall.

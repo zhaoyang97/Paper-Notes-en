@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a23afd60cbf5da7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Data Mixture Optimization via Gradient Descent
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a23afd60cbf5da7a
 **Code**: To be confirmed  
 **Area**: Data Mixture Optimization / LLM Pre-training and Post-training / Bilevel Optimization  
 **Keywords**: Data Mixture, Bilevel Optimization, Reparameterization, Gradient Optimization, Proxy Models, Data-centric  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/](https://en.papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/)  
 
 ## TL;DR
 FASTMIX reparameterizes "selecting data mixture proportions" into "weighting losses for each data source," making mixture proportions differentiable. By training only **one** proxy model and using gradient descent to simultaneously optimize the model and proportions, it reduces search costs from several hundred GPU-hours to 1–2 GPU-hours while achieving superior performance.

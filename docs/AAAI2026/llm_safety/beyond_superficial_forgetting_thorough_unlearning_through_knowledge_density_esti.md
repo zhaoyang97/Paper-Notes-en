@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5c9d655a3bebc7ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/beyond_superficial_forgetting_thorough_unlearning_through_knowledge_density_esti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/beyond_superficial_forgetting_thorough_unlearning_through_knowledge_density_esti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Superficial Forgetting: Thorough Unlearning through Knowledge Density Estimation and Block Re-insertion
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11667](https://arxiv.org/abs/2511.11667)  
 **Code**: [github.com/llmgfffffff/Beyond-Superficial-Forgetting-KUnBR](https://github.com/llmgfffffff/Beyond-Superficial-Forgetting-KUnBR)  
 **Area**: AI Safety
-**Keywords**: machine unlearning, Knowledge Density, Block Re-insertion, LLM safety, RTT Attack
+**Keywords**: machine unlearning, Knowledge Density, Block Re-insertion, LLM safety, RTT Attack  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/beyond_superficial_forgetting_thorough_unlearning_through_knowledge_density_esti/](https://en.papernotes.org/AAAI2026/llm_safety/beyond_superficial_forgetting_thorough_unlearning_through_knowledge_density_esti/)  
 
 ## TL;DR
 

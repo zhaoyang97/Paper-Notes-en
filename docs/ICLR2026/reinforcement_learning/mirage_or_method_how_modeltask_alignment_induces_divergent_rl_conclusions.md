@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 99fec87a3aa397ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mirage or Method? How Model–Task Alignment Induces Divergent RL Conclusions
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 99fec87a3aa397ea
 **Code**: [https://github.com/hkust-nlp/model-task-align-rl](https://github.com/hkust-nlp/model-task-align-rl)  
 **Area**: Reinforcement Learning / LLM Reasoning / RLVR  
 **Keywords**: RLVR, model-task alignment, pass@k, spurious reward, one-shot RL, negative sample training, test-time RL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/](https://en.papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/)  
 
 ## TL;DR
 This paper argues that a series of recent "counter-intuitive" reinforcement learning (RL) conclusions for LLMs—such as the effectiveness of spurious rewards, one-shot RL matching full datasets, and sufficiency of pure negative sample training—are not universal laws of RL. Instead, they hold only when the **model itself is already proficient in the task (strong model-task alignment, measured by pass@k)**. Once a task exceeds the model's capabilities, these techniques fail, and only standard RL with correct rewards remains robust.

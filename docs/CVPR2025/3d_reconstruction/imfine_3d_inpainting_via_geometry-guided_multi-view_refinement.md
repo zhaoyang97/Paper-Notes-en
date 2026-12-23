@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f8d8827be3a3e69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMFine: 3D Inpainting via Geometry-guided Multi-view Refinement
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04501](https://arxiv.org/abs/2503.04501)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Inpainting, Object Removal, Multi-view Consistency, 3D Gaussian Splatting, Test-time Adaptation
+**Keywords**: 3D Inpainting, Object Removal, Multi-view Consistency, 3D Gaussian Splatting, Test-time Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/](https://en.papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/)  
 
 ## TL;DR
 This paper proposes IMFine, a 3D inpainting pipeline designed for unbounded scenes (including 360° captures). It generates multi-view consistent inpainted images through geometry-prior-guided warping and a test-time adaptation-based multi-view refinement network. Additionally, a novel inpainting mask detection technique is proposed to accurately distinguish the occluded regions that truly require inpainting, significantly outperforming existing methods on diverse benchmarks.

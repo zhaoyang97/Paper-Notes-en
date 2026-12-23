@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dbdcfcf8302cacd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/odp-bench_benchmarking_out-of-distribution_performance_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/odp-bench_benchmarking_out-of-distribution_performance_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODP-Bench: Benchmarking Out-of-Distribution Performance Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.27263](https://arxiv.org/abs/2510.27263)  
 **Code**: [https://github.com/h-yu16/Performance_Prediction/](https://github.com/h-yu16/Performance_Prediction/)  
 **Area**: LLM Evaluation
-**Keywords**: OOD performance prediction, distribution shift, benchmark evaluation, robustness assessment, model selection
+**Keywords**: OOD performance prediction, distribution shift, benchmark evaluation, robustness assessment, model selection  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/odp-bench_benchmarking_out-of-distribution_performance_prediction/](https://en.papernotes.org/ICCV2025/llm_evaluation/odp-bench_benchmarking_out-of-distribution_performance_prediction/)  
 
 ## TL;DR
 This paper presents ODP-Bench, the first comprehensive benchmark for OOD performance prediction, covering 29 OOD datasets, 10 prediction algorithms, and 1,444 pretrained models. It reveals a key finding that existing algorithms perform reasonably well on synthetic corruptions but consistently fail under natural distribution shifts.

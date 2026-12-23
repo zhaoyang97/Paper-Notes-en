@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a64d44f6281e2c97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth-Bounds for Neural Networks via the Braid Arrangement
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.09324](https://arxiv.org/abs/2502.09324)  
 **Code**: None  
 **Area**: Others (Deep Learning Theory / Expressivity Analysis)
-**Keywords**: ReLU network depth lower bounds, piecewise linear functions, braid arrangement, maxout networks, combinatorial proof
+**Keywords**: ReLU network depth lower bounds, piecewise linear functions, braid arrangement, maxout networks, combinatorial proof  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/](https://en.papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/)  
 
 ## TL;DR
 This paper proves that, under $\mathcal{B}_d^0$-conforming constraints, exactly representing $\max\{0, x_1, \ldots, x_d\}$ with a ReLU network requires $\Omega(\log \log d)$ layers—the first non-constant depth lower bound without weight restrictions. It also shows that rank-(3,2) maxout networks can compute the maximum of 7 values, demonstrating that the standard upper bound is not tight.

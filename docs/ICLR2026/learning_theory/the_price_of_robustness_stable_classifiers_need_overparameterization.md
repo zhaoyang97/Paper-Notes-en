@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 186be89ab32b516f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Price of Robustness: Stable Classifiers Need Overparameterization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.02806](https://arxiv.org/abs/2603.02806)  
 **Code**: None  
 **Area**: Learning Theory / Generalization Theory  
-**Keywords**: Overparameterization, robustness, stability, classifier, generalization bounds, margin
+**Keywords**: Overparameterization, robustness, stability, classifier, generalization bounds, margin  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/](https://en.papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/)  
 
 ## TL;DR
 

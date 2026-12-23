@@ -14,13 +14,17 @@ content_hash: 690764b7bb7f5ec4
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kalman Delta Networks: Uncertainty-aware Associative Memory
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.07816](https://arxiv.org/abs/2609.07816)  
 **Code**: [https://github.com/ngocbh/kalman-delta-networks](https://github.com/ngocbh/kalman-delta-networks)  
 **Area**: LLM Efficiency  
-**Keywords**: Linear Attention, State Space Models, Kalman Filtering, Associative Memory, Uncertainty Estimation
+**Keywords**: Linear Attention, State Space Models, Kalman Filtering, Associative Memory, Uncertainty Estimation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/](https://en.papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/)  
 
 ## TL;DR
 This paper introduces Kalman Delta Networks (KDNs), formulating linear-attention associative memory as a linear-Gaussian state-space model whose memory uncertainty is tracked via scan-parallel diagonal or isotropic Kalman filtering to adaptively set the write gain, outperforming KDA, GDN-2, and Mamba-3 at 750M and 1.3B pretraining scales.

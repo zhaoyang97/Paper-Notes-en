@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 600fc7a9de02c864
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreestyleRet: Retrieving Images from Style-Diversified Queries
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.02428](https://arxiv.org/abs/2312.02428)  
 **Code**: [https://github.com/CuriseJia/FreeStyleRet](https://github.com/CuriseJia/FreeStyleRet)  
 **Area**: Model Compression (Lightweight Retrieval)  
-**Keywords**: Style-diversified retrieval, Gram matrix, prompt tuning, cross-style image retrieval, plug-and-play framework
+**Keywords**: Style-diversified retrieval, Gram matrix, prompt tuning, cross-style image retrieval, plug-and-play framework  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/](https://en.papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a77a0b177ed4e71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Culturally-Adapted Red-Teaming Across East and Southeast Asian Contexts: A Methodological and Comparative Analysis
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.09178](https://arxiv.org/abs/2606.09178)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Red-Teaming, Multilingual Safety Evaluation, Cultural Adaptation, Attack Success Rate, Direct Translation
+**Keywords**: Red-Teaming, Multilingual Safety Evaluation, Cultural Adaptation, Attack Success Rate, Direct Translation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/](https://en.papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/)  
 
 ## TL;DR
 The authors point out that "directly translating English safety benchmarks into target languages" systematically underestimates the true risks of large language models (LLMs). They constructed 500 paired Direct Translation (DT) and Culturally-Adapted (CA) red-teaming samples for Korean, Japanese, Thai, and Khmer. The results demonstrate that CA leads to higher Attack Success Rates (ASR) across all 16 language-model combinations (averaging +9.3 percentage points), arguing that multilingual safety evaluation must achieve "cultural adaptation" rather than mere "language translation."

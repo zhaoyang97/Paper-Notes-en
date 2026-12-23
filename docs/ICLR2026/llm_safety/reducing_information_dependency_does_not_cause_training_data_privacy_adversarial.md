@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21be2921bf1a9205
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/reducing_information_dependency_does_not_cause_training_data_privacy_adversarial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/reducing_information_dependency_does_not_cause_training_data_privacy_adversarial/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reducing Information Dependency Does Not Cause Training Data Privacy. Adversarially Non-Robust Features Do.
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BnEG8pn3pK](https://openreview.net/forum?id=BnEG8pn3pK)  
 **Code**: https://github.com/BreuerLabs/Anti-Adversarial-Training  
 **Area**: Safety  
-**Keywords**: Model Inversion Attack, Training Data Reconstruction, Information Dependency, Non-robust Features, Adversarial Robustness
+**Keywords**: Model Inversion Attack, Training Data Reconstruction, Information Dependency, Non-robust Features, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/reducing_information_dependency_does_not_cause_training_data_privacy_adversarial/](https://en.papernotes.org/ICLR2026/llm_safety/reducing_information_dependency_does_not_cause_training_data_privacy_adversarial/)  
 
 ## TL;DR
 This paper overturns the mainstream hypothesis that "reducing information dependency between training data and models prevents reconstruction attacks" through three counter-intuitive experiments. It demonstrates that privacy under Model Inversion Attacks (MIA) actually stems from "adverserially non-robust features." Based on this, it proposes Anti-Adversarial Training (AT-AT), reducing the reconstruction rate of ResNet-152 from 84% to 6.5% while maintaining higher accuracy than existing SOTA defenses.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a57d7c3ea6992a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soul: Breathe Life into Digital Human for High-fidelity Long-term Multimodal Animation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Soul_Breathe_Life_into_Digital_Human_for_High-fidelity_Long_term_Multimodal_CVPR_2026_paper.html)  
 **Code**: https://zhangzjn.github.io/projects/Soul/ (Project Page)  
 **Area**: Video Generation  
-**Keywords**: Digital Human Animation, Multimodal Driving, Long-term Video Generation, Lip Synthesis, Diffusion Models
+**Keywords**: Digital Human Animation, Multimodal Driving, Long-term Video Generation, Lip Synthesis, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/](https://en.papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/)  
 
 ## TL;DR
 Soul employs a single portrait, text, and audio to drive high-fidelity digital human animation. Built upon the Wan2.2-5B diffusion video backbone, it integrates audio attention and a "three-piece suite" (pivotal frames + clip overlap + threshold-aware codebook replacement) to suppress long-term drift. By utilizing step/CFG distillation and a lightweight eVAE, it achieves an 11.4× speedup. Supported by the self-constructed million-scale Soul-1M dataset and Soul-Bench, it produces identity-consistent 1080P animations up to four minutes long.

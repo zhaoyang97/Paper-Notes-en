@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 706656c7ac1270af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRel: Long-Range Flicker-Free 4D Motion Modeling via Anchor Relay-based Bidirectional Blending with Hierarchical Densification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwak_MoRel_Long-Range_Flicker-Free_4D_Motion_Modeling_via_Anchor_Relay-based_Bidirectioanl_CVPR_2026_paper.html)  
 **Code**: https://cmlab-korea.github.io/MoRel/ (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Dynamic Scene Reconstruction, Long-Range Modeling, Temporal Consistency, Anchor Representation
+**Keywords**: 4D Gaussian Splatting, Dynamic Scene Reconstruction, Long-Range Modeling, Temporal Consistency, Anchor Representation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/](https://en.papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/)  
 
 ## TL;DR
 MoRel utilizes "Keyframe Anchors + Bidirectional Deformation + Learnable Temporal Opacity Blending" to decompose long-sequence dynamic scenes of thousands of frames into segments of anchor relays. Under bounded memory constraints, it eliminates flickering at segment boundaries caused by chunk-based training, achieving the best temporal consistency among all comparison methods with a tOF reduction to 0.203.

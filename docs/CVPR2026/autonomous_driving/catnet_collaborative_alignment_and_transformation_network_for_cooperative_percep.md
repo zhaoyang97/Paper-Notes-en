@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e01f734fb88b85b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/catnet_collaborative_alignment_and_transformation_network_for_cooperative_percep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/catnet_collaborative_alignment_and_transformation_network_for_cooperative_percep/) for clean math rendering, diagrams, and cross-venue search.
+
 # CATNet: Collaborative Alignment and Transformation Network for Cooperative Perception
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e01f734fb88b85b7
 **Code**: None  
 **Area**: Autonomous Driving  
 **Keywords**: Cooperative Perception, V2X, Communication Delay Alignment, Multi-source Noise Suppression, Intermediate Feature Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/catnet_collaborative_alignment_and_transformation_network_for_cooperative_percep/](https://en.papernotes.org/CVPR2026/autonomous_driving/catnet_collaborative_alignment_and_transformation_network_for_cooperative_percep/)  
 
 ## TL;DR
 CATNet targets the two major realistic challenges in V2X cooperative perception: "communication delay + multi-source noise." By cascading Spatio-Temporal Synchronous (STSync), Dual-branch Wavelet Denoising (WTDen), and Adaptive Feature Selection (AdpSel) modules, it achieves SOTA AP on OPV2V/V2XSet/DAIR-V2X datasets under noisy and delayed scenarios with only 9.95M parameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63cf3f212946873c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SFPNet: Sparse Focal Point Network for Semantic Segmentation on General LiDAR Point Clouds
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11569](https://arxiv.org/abs/2407.11569)  
 **Code**: [https://github.com/Cavendish518/SFPNet](https://github.com/Cavendish518/SFPNet)  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR Semantic Segmentation, Sparse Focal Modulation, General LiDAR, Inductive Bias, Cross-LiDAR Generalization
+**Keywords**: LiDAR Semantic Segmentation, Sparse Focal Modulation, General LiDAR, Inductive Bias, Cross-LiDAR Generalization  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/](https://en.papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/)  
 
 ## TL;DR
 

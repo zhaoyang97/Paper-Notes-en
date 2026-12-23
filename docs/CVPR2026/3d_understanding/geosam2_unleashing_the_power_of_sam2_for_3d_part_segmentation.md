@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fc61db31683083ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoSAM2: Unleashing the Power of SAM2 for 3D Part Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fc61db31683083ae
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 3D Part Segmentation, SAM2, Multi-view Segmentation, LoRA, Interactive Prompt  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/](https://en.papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/)  
 
 ## TL;DR
 GeoSAM2 reformulates part segmentation of textureless 3D models as a "multi-view 2D mask prediction" task: it renders normal and point maps from 12 viewpoints, allows users to provide 2D prompts (clicks/boxes) in any view, predicts masks frame-by-frame using a shared SAM2 backbone with LoRA and geometric residual fusion, and finally back-projects these masks into 3D using visibility-aware voting to achieve class-agnostic SOTA on PartObjaverse-Tiny and PartNetE at a speed of approximately 30 seconds per object.

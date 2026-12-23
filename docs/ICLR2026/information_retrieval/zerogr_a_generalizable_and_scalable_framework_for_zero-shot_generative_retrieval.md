@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3e89df56d603e50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZeroGR: A Generalizable and Scalable Framework for Zero-Shot Generative Retrieval
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RBoAwiQl5L](https://openreview.net/forum?id=RBoAwiQl5L)  
 **Code**: https://github.com/sunnweiwei/ZeroGR  
 **Area**: Information Retrieval / Generative Retrieval  
-**Keywords**: Generative Retrieval, Zero-Shot Retrieval, Instruction Tuning, DocID, Reverse-Annealed Decoding
+**Keywords**: Generative Retrieval, Zero-Shot Retrieval, Instruction Tuning, DocID, Reverse-Annealed Decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/](https://en.papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/)  
 
 ## TL;DR
 ZeroGR utilizes natural language task instructions to generalize Generative Retrieval (GR) from supervised single-task settings to zero-shot heterogeneous retrieval. It unifies arbitrary document formats into keyword-based text DocIDs, builds indexes using an instruction-tuned query generator for pseudo-query generation, and employs "reverse-annealed" decoding to balance precision and recall, achieving new SOTA results for GR on BEIR/MAIR and approaching the performance of dense retrieval.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: d40813a3223014a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixed-Curvature Decision Trees and Random Forests
 
 **Conference**: ICML 2025  
@@ -26,6 +29,7 @@ content_hash: d40813a3223014a0
 **Code**: [pchlenski/manify](https://github.com/pchlenski/manify)  
 **Area**: Graph Learning  
 **Keywords**: Decision Trees, Random Forests, Product Manifolds, Mixed Curvature, Hyperbolic Space, Spherical Space, Non-Euclidean Geometry  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/](https://en.papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/)  
 
 ## TL;DR
 

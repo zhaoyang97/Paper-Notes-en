@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9b879083c56a2f07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Presupposition and Reasoning in Conditionals: A Theory-Based Study of Humans and LLMs
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 9b879083c56a2f07
 **Code**: https://github.com/proviso-bench/Presupposition-and-Reasoning-in-Conditionals  
 **Area**: LLM Evaluation / Semantic-Pragmatic Reasoning  
 **Keywords**: Presupposition projection, conditional reasoning, pragmatic competence evaluation, human-AI comparison, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/](https://en.papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/)  
 
 ## TL;DR
 This paper compares humans and four LLMs on a conditional presupposition projection task based on linguistic theory. It finds that while humans jointly utilize probability, antecedent-presupposition relevance, and contextual cues, LLM scoring similarity is significantly decoupled from the quality of theorized reasoning; many human-like judgments likely stem from surface pattern matching.

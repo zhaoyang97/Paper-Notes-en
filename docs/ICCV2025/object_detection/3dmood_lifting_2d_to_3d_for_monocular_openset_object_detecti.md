@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 647fe4173cafb940
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-MOOD: Lifting 2D to 3D for Monocular Open-Set Object Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23567](https://arxiv.org/abs/2507.23567)  
 **Code**: [royyang0714.github.io/3D-MOOD](https://royyang0714.github.io/3D-MOOD)  
 **Area**: Object Detection
-**Keywords**: Monocular 3D object detection, open-set detection, 2D-to-3D lifting, geometry-aware query, canonical image space
+**Keywords**: Monocular 3D object detection, open-set detection, 2D-to-3D lifting, geometry-aware query, canonical image space  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/](https://en.papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/)  
 
 ## TL;DR
 This paper proposes 3D-MOOD, the first end-to-end monocular open-set 3D object detector, which lifts open-set 2D detections into 3D space via geometry-aware 3D query generation and a canonical image space design, achieving state-of-the-art performance on both the Omni3D closed-set benchmark and the Argoverse 2 / ScanNet open-set benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1633582687ef4357
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring 6D Object Pose Estimation with Deformation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.06720](https://arxiv.org/abs/2604.06720)  
 **Code**: https://desope-6d.github.io/ (Project Page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 6DoF Pose, Deformable Objects, Dataset, RGB-D, Mesh Registration
+**Keywords**: 6DoF Pose, Deformable Objects, Dataset, RGB-D, Mesh Registration  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/](https://en.papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/)  
 
 ## TL;DR
 Addressing the common but often invalid assumption in 6D pose estimation that objects are "rigid and perfectly consistent with canonical CAD models," this paper constructs the first dataset explicitly characterizing deformation, **DeSOPE**. It covers 26 categories of daily necessities, scanning 1 canonical part + 3 incremental deformed parts (Light/Medium/Heavy) for each. A flow-driven registration aligns deformed meshes to canonical ones, and a semi-automatic pipeline generates 665K pose annotations across 133K RGB-D frames. Experiments demonstrate that more severe deformation leads to sharper performance drops in mainstream methods, revealing that the "rigidity assumption" is a significantly underestimated weakness in current pose pipelines.

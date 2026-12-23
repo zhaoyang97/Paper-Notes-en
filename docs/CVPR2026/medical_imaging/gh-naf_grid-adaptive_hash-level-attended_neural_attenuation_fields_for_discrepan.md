@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f5d2e50026d0268
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/gh-naf_grid-adaptive_hash-level-attended_neural_attenuation_fields_for_discrepan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/gh-naf_grid-adaptive_hash-level-attended_neural_attenuation_fields_for_discrepan/) for clean math rendering, diagrams, and cross-venue search.
+
 # GH-NAF: Grid-Adaptive Hash-Level-Attended Neural Attenuation Fields for Discrepancy-Aware CBCT
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f5d2e50026d0268
 **Code**: https://github.com/seongje-oh/GH-NAF  
 **Area**: Medical Imaging  
 **Keywords**: Sparse-view CBCT Reconstruction, Neural Attenuation Fields, Multiresolution Hash Encoding, Hash-Level Attention, Projection Discrepancy Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/gh-naf_grid-adaptive_hash-level-attended_neural_attenuation_fields_for_discrepan/](https://en.papernotes.org/CVPR2026/medical_imaging/gh-naf_grid-adaptive_hash-level-attended_neural_attenuation_fields_for_discrepan/)  
 
 ## TL;DR
 GH-NAF introduces a "spatial-position adaptive hash resolution level selection" attention mechanism to NeRF-style CBCT reconstruction. Combined with differentiable discrepancy-aware rendering and uncertainty-weighted supervision, the model suppresses high-frequency noise in homogeneous tissues while preserving details at structural boundaries, improving both intra-material contrast and edge sharpness in real CBCT.

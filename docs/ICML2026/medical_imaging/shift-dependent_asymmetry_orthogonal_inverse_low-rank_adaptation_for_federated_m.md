@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97a1d07f84d7dac8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shift-Dependent Asymmetry: Orthogonal Inverse Low-Rank Adaptation for Federated Medical Segmentation
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08687](https://arxiv.org/abs/2606.08687)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging / Federated Learning / Parameter-Efficient Fine-tuning  
-**Keywords**: Federated Learning, LoRA, Medical Segmentation, Encoder-Decoder Asymmetry, Subspace Orthogonality
+**Keywords**: Federated Learning, LoRA, Medical Segmentation, Encoder-Decoder Asymmetry, Subspace Orthogonality  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/](https://en.papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/)  
 
 ## TL;DR
 Addressing the issue of data heterogeneity across clients when using Federated LoRA to fine-tune large medical segmentation models, this paper discovers that encoders and decoders face fundamentally different sources of heterogeneity (encoders are dominated by appearance/acquisition shifts, while decoders are dominated by annotation/concept shifts). Consequently, it proposes IAT to **inversely allocate** shared/local LoRA factors across these two modules and utilizes SOR subspace orthogonal regularization to block the leakage of "local updates into shared directions" caused by bilinear parameterization. This approach consistently outperforms strong Federated LoRA baselines on histopathology and fundus medical segmentation tasks.

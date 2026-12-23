@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 89152a360842f1d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning AND-OR Templates for Compositional Representation in Art and Design
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 89152a360842f1d1
 **Code**: None  
 **Area**: Image Generation / Interpretable Visual Representation / Art & Design  
 **Keywords**: AND-OR Template, Compositional Representation, Interpretable Aesthetic Scoring, Semi-supervised Structure Learning, AIGC Structural Control  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/](https://en.papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/)  
 
 ## TL;DR
 This paper extends the AND-OR Template from object recognition to scene composition in art and design. By employing a maximum entropy log-linear model to provide decomposable consistency scores and utilizing EM-style block-pursuit with semi-supervised structural expansion, the authors learn interpretable templates. These templates demonstrate lightweight, interpretable, and data-efficient structural priors in aesthetic classification, human preference alignment, photography guidance, and AIGC compositional constraints.

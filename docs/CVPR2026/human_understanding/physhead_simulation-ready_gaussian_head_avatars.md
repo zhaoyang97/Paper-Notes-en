@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4124aa2223ad5d2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysHead: Simulation-Ready Gaussian Head Avatars
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.06467](https://arxiv.org/abs/2604.06467)  
 **Code**: [https://phys-head.github.io](https://phys-head.github.io)  
 **Area**: Human Understanding  
-**Keywords**: Head Avatar Reconstruction, 3D Gaussian Splatting, Hair Physics Simulation, Layered Representation, VLM-assisted
+**Keywords**: Head Avatar Reconstruction, 3D Gaussian Splatting, Hair Physics Simulation, Layered Representation, VLM-assisted  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/](https://en.papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/)  
 
 ## TL;DR
 PhysHead is proposed as the first method to combine physics-driven hair dynamics with animatable 3DGS head avatars. It models the expressible face using FLAME meshes and 3DGS, models hair appearance using strands and 3DGS, and drives hair animation via a physics engine. Layered optimization for the face and hair is achieved through VLM-generated bald images.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1eb2b0e5ebffafbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # R2-Dreamer: Redundancy-Reduced World Models without Decoders or Augmentation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Je2QqXrcQq](https://openreview.net/forum?id=Je2QqXrcQq)  
 **Code**: https://github.com/NM512/r2dreamer  
 **Area**: Reinforcement Learning / World Models / Self-Supervised Representation Learning  
-**Keywords**: Model-based Reinforcement Learning, World Models, Decoder-free, Redundancy Reduction, Barlow Twins
+**Keywords**: Model-based Reinforcement Learning, World Models, Decoder-free, Redundancy Reduction, Barlow Twins  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/)  
 
 ## TL;DR
 Based on the DreamerV3 framework, R2-Dreamer replaces the "reconstruction decoder" with a Barlow Twins-inspired redundancy reduction self-supervised objective. It prevents representation collapse without decoders or data augmentation, performing on par with DreamerV3/TD-MPC2 on DMC and Meta-World while training 1.59× faster, and significantly outperforming baselines on the small-target benchmark DMC-Subtle.

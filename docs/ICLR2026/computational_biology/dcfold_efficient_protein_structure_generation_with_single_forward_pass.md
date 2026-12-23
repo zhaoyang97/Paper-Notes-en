@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1011b2937d838b84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCFold: Efficient Protein Structure Generation with Single Forward Pass
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LMsdys7t1L](https://openreview.net/forum?id=LMsdys7t1L)  
 **Code**: To be confirmed  
 **Area**: Computational Biology / Protein Structure Prediction / Diffusion Acceleration  
-**Keywords**: Protein Folding, AlphaFold3, Consistency Models, Single-step Generation, Diffusion Distillation
+**Keywords**: Protein Folding, AlphaFold3, Consistency Models, Single-step Generation, Diffusion Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/](https://en.papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/)  
 
 ## TL;DR
 DCFold simultaneously distills the two major iterative bottlenecks of AlphaFold3 (multi-step diffusion and Pairformer recycling) using "dual consistency." Combined with a Temporal Geodesic Matching (TGM) scheduler designed for variable-length protein sequences, it achieves AlphaFold3-level structure prediction accuracy in a single forward pass, providing approximately 15× inference acceleration (average 133s → 9s).

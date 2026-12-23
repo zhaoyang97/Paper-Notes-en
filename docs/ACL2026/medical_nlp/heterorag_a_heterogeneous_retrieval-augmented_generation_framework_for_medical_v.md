@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6137cf5253724332
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeteroRAG: A Heterogeneous Retrieval-Augmented Generation Framework for Medical Vision Language Tasks
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2508.12778](https://arxiv.org/abs/2508.12778)  
 **Code**: https://github.com/Jack-ZC8/HeteroRAG-Med  
 **Area**: Medical NLP  
-**Keywords**: Heterogeneous RAG, Modality-Specific CLIP, Multi-Corpora Query Generation, Preference Fine-tuning, Med-LVLM
+**Keywords**: Heterogeneous RAG, Modality-Specific CLIP, Multi-Corpora Query Generation, Preference Fine-tuning, Med-LVLM  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/](https://en.papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/)  
 
 ## TL;DR
 HeteroRAG constructs the MedAtlas knowledge base with 2.7 million image-text pairs and five types of corpora. It decomposes medical multimodal RAG into three components—ModCLIPs trained by modality to retrieve reports, MQG generating customized queries per corpus to retrieve documents, and HKPT preference fine-tuning to align cross-modality and multi-source knowledge—enabling a 7B model to consistently outperform open-source Med-LVLMs with 4-5× its parameters across 11 datasets.

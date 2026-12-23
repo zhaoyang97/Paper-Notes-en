@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2d1bedafafa24e27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/navigating_image_restoration_with_vars_distribution_alignment_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/navigating_image_restoration_with_vars_distribution_alignment_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Navigating Image Restoration with VAR's Distribution Alignment Prior
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.21063](https://arxiv.org/abs/2412.21063)  
 **Code**: [https://github.com/siywang541/Varformer](https://github.com/siywang541/Varformer)  
 **Area**: Image Generation/Image Restoration  
-**Keywords**: Image Restoration, VAR, Generative Prior, Multi-Scale Distribution Alignment, Universal Degradation Restoration, VarFormer
+**Keywords**: Image Restoration, VAR, Generative Prior, Multi-Scale Distribution Alignment, Universal Degradation Restoration, VarFormer  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/navigating_image_restoration_with_vars_distribution_alignment_prior/](https://en.papernotes.org/CVPR2025/image_generation/navigating_image_restoration_with_vars_distribution_alignment_prior/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: 19883636f32e501a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04754](https://arxiv.org/abs/2610.04754)  
 **OpenReview**: [https://openreview.net/forum?id=w2r3YhsbXj](https://openreview.net/forum?id=w2r3YhsbXj)  
 **Area**: Reinforcement Learning  
-**Keywords**: Formal Robustness Certification, Reinforcement Learning, Stochastic Barrier Certificate, Conformal Calibration, Temporally Sparse Action Attacks
+**Keywords**: Formal Robustness Certification, Reinforcement Learning, Stochastic Barrier Certificate, Conformal Calibration, Temporally Sparse Action Attacks  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/](https://en.papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/)  
 
 ## TL;DR
 FoSeRL is a post-hoc formal robustness certification framework for unchanged deployed RL policies against temporally sparse action attacks, combining synchronously coupled augmented dynamics, time-dependent neural barrier certificates, and finite-sample episode-level conformal verification to certify substantially larger budgets than policy smoothing across six continuous-control benchmarks.

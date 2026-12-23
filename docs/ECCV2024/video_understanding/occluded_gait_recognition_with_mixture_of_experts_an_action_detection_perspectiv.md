@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 619122989b314b2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Occluded Gait Recognition with Mixture of Experts: An Action Detection Perspective
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/BNU-IVC/OccGait](https://github.com/BNU-IVC/OccGait)  
 **Area**: Video Understanding / Person Identification  
-**Keywords**: Gait Recognition, Occlusion Handling, Mixture of Experts, Action Detection, Gait Dataset
+**Keywords**: Gait Recognition, Occlusion Handling, Mixture of Experts, Action Detection, Gait Dataset  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/](https://en.papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/)  
 
 ## TL;DR
 This paper revisits the problem of occluded gait recognition from the perspective of action detection, proposing the GaitMoE method. GaitMoE adaptively constructs action anchors through Mixture of Temporal Experts (MTE) and generates action proposals using Mixture of Action Experts (MAE). Trained end-to-end using only ID labels, it effectively handles various occlusion scenarios. Additionally, the first unified occluded gait dataset, OccGait, is constructed.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9237eeb2d56bca8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Image Super-Resolution Networks with Pixel-Level Classification
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 9237eeb2d56bca8d
 **Code**: [https://github.com/3587jjh/PCSR](https://github.com/3587jjh/PCSR)  
 **Area**: Image Restoration / Super-Resolution / Efficient Inference  
 **Keywords**: Super-Resolution Acceleration, Pixel-Level Classification, Adaptive Computation Allocation, LIIF Upsampling, Large Image Super-Resolution  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/](https://en.papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/)  
 
 ## TL;DR
 This and paper introduces PCSR, the first super-resolution method with pixel-level computational resource allocation. By leveraging a lightweight MLP classifier, it determines the restoration difficulty on a pixel-by-pixel basis and assigns them to upsamplers of varying capacities. PCSR reduces FLOPs to $18\% \sim 57\%$ of the original models with almost no drop in PSNR, significantly outperforming existing patch-level methods like ClassSR and ARM.

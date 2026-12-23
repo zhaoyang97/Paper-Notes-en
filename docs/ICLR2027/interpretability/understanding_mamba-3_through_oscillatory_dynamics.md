@@ -14,6 +14,9 @@ content_hash: 333a757f5af63a26
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Mamba-3 through Oscillatory Dynamics
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=UYCXBMnJQj](https://openreview.net/forum?id=UYCXBMnJQj)  
 **Code**: [https://shutian-liang.github.io/oscillationmamba/](https://shutian-liang.github.io/oscillationmamba/)  
 **Area**: Interpretability  
-**Keywords**: State Space Models, Mamba-3, Oscillatory Dynamics, Underdamped Systems, Long-Context Modeling
+**Keywords**: State Space Models, Mamba-3, Oscillatory Dynamics, Underdamped Systems, Long-Context Modeling  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/](https://en.papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/)  
 
 ## TL;DR
 This paper interprets Mamba-3's input-dependent rotary state transitions as underdamped second-order oscillatory dynamics, demonstrating through controlled damping-regime comparisons, from-scratch pretraining, and causal phase interventions that learned phase drives state tracking and improves long-context language modeling by moderating constructive state accumulation and maintaining write-read phase consistency.

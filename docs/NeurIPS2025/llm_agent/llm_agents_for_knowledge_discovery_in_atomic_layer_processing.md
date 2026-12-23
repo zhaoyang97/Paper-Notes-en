@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: be341874c8366c1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Agents for Knowledge Discovery in Atomic Layer Processing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.26201](https://arxiv.org/abs/2509.26201)  
 **Code**: [https://github.com/awwerbro/ALDReactor](https://github.com/awwerbro/ALDReactor)  
 **Area**: LLM Agent
-**Keywords**: LLM agent, knowledge discovery, atomic layer processing, scientific exploration, tool-augmented reasoning
+**Keywords**: LLM agent, knowledge discovery, atomic layer processing, scientific exploration, tool-augmented reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/](https://en.papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/)  
 
 ## TL;DR
 By having an LLM agent control a simulated chemical reactor (a black-box function), this work demonstrates that agents can explore, discover, and summarize the rules of an unknown chemical system through trial and error without any prior knowledge, revealing both the capabilities and limitations of agents for open-ended scientific discovery.

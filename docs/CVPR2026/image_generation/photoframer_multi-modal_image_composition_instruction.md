@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d973b27ed1d8bc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhotoFramer: Multi-modal Image Composition Instruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.00993](https://arxiv.org/abs/2512.00993)  
 **Code**: https://zhiyuanyou.github.io/photoframer (Project Page)  
 **Area**: Image Generation / Unified Understanding-Generation Model / Composition Assistance  
-**Keywords**: Composition Guidance, Photography Assistance, Unified Multi-modal Model, Joint Text-Image Generation, Data Synthesis
+**Keywords**: Composition Guidance, Photography Assistance, Unified Multi-modal Model, Joint Text-Image Generation, Data Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/](https://en.papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/)  
 
 ## TL;DR
 PhotoFramer formulates "how to take better-composed photos" as a unified understanding-generation model: given a poorly composed image, it first clearly explains how to improve using natural language (e.g., "remove the fence, center the subject"), and then generates an example image of the same scene with good composition, allowing amateur photographers to re-shoot by following both the text and the example.

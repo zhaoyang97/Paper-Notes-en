@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf850b138c806be4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/sceneweaver_all-in-one_3d_scene_synthesis_with_an_extensible_and_self-reflective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/sceneweaver_all-in-one_3d_scene_synthesis_with_an_extensible_and_self-reflective/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneWeaver: All-in-One 3D Scene Synthesis with an Extensible and Self-Reflective Agent
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20414](https://arxiv.org/abs/2509.20414)  
 **Code**: [Project Page](https://scene-weaver.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D scene synthesis, LLM agent, self-reflection, tool calling, embodied AI
+**Keywords**: 3D scene synthesis, LLM agent, self-reflection, tool calling, embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/sceneweaver_all-in-one_3d_scene_synthesis_with_an_extensible_and_self-reflective/](https://en.papernotes.org/NeurIPS2025/3d_generation/sceneweaver_all-in-one_3d_scene_synthesis_with_an_extensible_and_self-reflective/)  
 
 ## TL;DR
 This paper proposes SceneWeaver, the first reflective agent framework for 3D scene synthesis, which unifies multiple scene generation paradigms through a standardized and extensible tool interface. By employing a reason-act-reflect closed-loop for iterative refinement, it comprehensively outperforms existing methods in physical plausibility, visual realism, and semantic alignment.

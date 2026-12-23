@@ -13,13 +13,18 @@ tags:
 date: 2026-12-19
 content_hash: 08672b7ae8bf324d
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.17483](https://arxiv.org/abs/2609.17483)  
 **OpenReview**: [https://openreview.net/forum?id=XsOXBiKamY](https://openreview.net/forum?id=XsOXBiKamY)  
 **Area**: Optimization & Theory  
-**Keywords**: asynchronous stochastic optimization, data heterogeneity, time complexity lower bounds, strong interpolation, local PŁ condition
+**Keywords**: asynchronous stochastic optimization, data heterogeneity, time complexity lower bounds, strong interpolation, local PŁ condition  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/](https://en.papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/)  
 
 ## TL;DR
 Under the fixed computation model for asynchronous stochastic optimization, this paper proves that neither first-/second-order similarity nor weak interpolation can break the pessimistic arithmetic-mean time complexity lower bound of heterogeneous optimization, and identifies strong interpolation paired with the local Polyak-Łojasiewicz (PŁ) condition as an irreducible minimal assumption set under which biased Rennala SGD recovers harmonic-like homogeneous time complexity without identical local functions.

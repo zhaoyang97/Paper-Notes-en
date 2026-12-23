@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 786fa2521049d011
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/can_multimodal_foundation_models_understand_schematic_diagrams_an_empirical_stud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/can_multimodal_foundation_models_understand_schematic_diagrams_an_empirical_stud/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Multimodal Foundation Models Understand Schematic Diagrams? An Empirical Study on Information-Seeking QA over Scientific Papers
 
 **Conference**: ACL 2025 Findings  
 **arXiv**: [2507.10787](https://arxiv.org/abs/2507.10787)  
 **Code**: [https://github.com/yilunzhao/MISS-QA](https://github.com/yilunzhao/MISS-QA)  
 **Area**: Multimodal VLM  
-**Keywords**: Schematic Diagram Understanding, Scientific Literature QA, Multimodal Benchmark, Vision-Language Models, Information Retrieval
+**Keywords**: Schematic Diagram Understanding, Scientific Literature QA, Multimodal Benchmark, Vision-Language Models, Information Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/can_multimodal_foundation_models_understand_schematic_diagrams_an_empirical_stud/](https://en.papernotes.org/ACL2025/multimodal_vlm/can_multimodal_foundation_models_understand_schematic_diagrams_an_empirical_stud/)  
 
 ## TL;DR
 

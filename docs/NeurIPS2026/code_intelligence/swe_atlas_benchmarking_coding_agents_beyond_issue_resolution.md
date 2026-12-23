@@ -13,13 +13,17 @@ date: 2026-10-27
 content_hash: b1286c4b5d1e233d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.08366](https://arxiv.org/abs/2605.08366)  
 **Code**: [https://github.com/scaleapi/SWE-Atlas](https://github.com/scaleapi/SWE-Atlas)  
 **Area**: Code Intelligence  
-**Keywords**: coding agents, software engineering benchmarks, mutation testing, code refactoring, codebase Q&A
+**Keywords**: coding agents, software engineering benchmarks, mutation testing, code refactoring, codebase Q&A  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/](https://en.papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/)  
 
 ## TL;DR
 SWE Atlas introduces an expert-crafted benchmark suite of 284 tasks spanning Codebase Q&A, Test Writing, and Refactoring, pairing programmatic execution checks with atomic rubric grading to evaluate software engineering rigor and code maintainability beyond superficial functional resolution.

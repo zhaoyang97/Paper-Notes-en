@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6b38742bf759f255
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/closing_the_gap_between_text_and_speech_understanding_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/closing_the_gap_between_text_and_speech_understanding_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closing the Gap Between Text and Speech Understanding in LLMs
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 6b38742bf759f255
 **Code**: To be confirmed  
 **Area**: Speech / Multimodal LLM  
 **Keywords**: Speech-adapted LLM, cross-modal distillation, active data selection, catastrophic forgetting, speech language understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/closing_the_gap_between_text_and_speech_understanding_in_llms/](https://en.papernotes.org/ICLR2026/audio_speech/closing_the_gap_between_text_and_speech_understanding_in_llms/)  
 
 ## TL;DR
 This paper deconstructs the phenomenon where "speech-adapted LLMs underperform their original text versions in language understanding" into two quantifiable causes: **forgetting** and **cross-modal misalignment**. Accordingly, it proposes SALAD—aligning the model on natural speech using cross-modal distillation, followed by active selection driven by misalignment signals to supplement a tiny fraction of synthetic speech. Using an order of magnitude less speech data than competitors, 3B/7B models achieve performance approaching the strongest open-source models across six broad-domain knowledge and reasoning benchmarks.

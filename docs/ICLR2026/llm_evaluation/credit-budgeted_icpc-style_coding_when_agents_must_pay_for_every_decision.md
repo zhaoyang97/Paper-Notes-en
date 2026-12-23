@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d6573623254b1624
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Credit-Budgeted ICPC-Style Coding: When Agents Must Pay for Every Decision
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d6573623254b1624
 **Code**: [https://github.com/maple-zhou/USACOArena](https://github.com/maple-zhou/USACOArena)  
 **Area**: LLM Evaluation / Coding Agents / Resource-Aware Decision Making  
 **Keywords**: Coding Agents, Cost-Aware Evaluation, ACM-ICPC, Credit Budget, Agent Swarms, POMDP  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/](https://en.papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/)  
 
 ## TL;DR
 This paper proposes **USACOArena**, an ACM-ICPC style online arena driven by a unified "credit" economy. Coding agents must pay for every generated token, local test, and second of wall-clock time, shifting evaluation from "isolated code accuracy" to "budget-constrained cost-aware decision making."

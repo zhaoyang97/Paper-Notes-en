@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9682490e2266ce07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Consistency from Only Two Samples: CoT-PoT Ensembling for Efficient LLM Reasoning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17433](https://arxiv.org/abs/2604.17433)  
 **Code**: None  
 **Area**: LLM Reasoning Efficiency  
-**Keywords**: Self-Consistency, Chain-of-Thought, Program-of-Thought, Cross-modal ensembling, Bayesian early stopping
+**Keywords**: Self-Consistency, Chain-of-Thought, Program-of-Thought, Cross-modal ensembling, Bayesian early stopping  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/](https://en.papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/)  
 
 ## TL;DR
 

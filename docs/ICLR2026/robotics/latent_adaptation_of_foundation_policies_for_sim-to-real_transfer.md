@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 24af76d10124a1dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Adaptation of Foundation Policies for Sim-to-Real Transfer
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 24af76d10124a1dc
 **Paper**: [OpenReview Forum](https://openreview.net/forum?id=yn9dzttHvT)  
 **Code**: The paper claims availability of implementation and experiments, but no specific repository link is provided in the cache  
 **Area**: Robotics / Sim-to-Real / Foundation Policies  
-**Keywords**: sim-to-real transfer, foundation policies, offline reinforcement learning, latent space adaptation, robot locomotion
+**Keywords**: sim-to-real transfer, foundation policies, offline reinforcement learning, latent space adaptation, robot locomotion  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/](https://en.papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/)  
 
 ## TL;DR
 This paper proposes Found-adapt: it first pre-trains a reusable latent-conditioned foundation policy on offline simulator trajectories, and then corrects the latent variable $z$ during deployment using a small amount of target domain data. This mitigates the dynamics sim-to-real gap in robot locomotion without retraining the policy network.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 048a5b89e8d2ed6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distillation Robustifies Unlearning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.06278](https://arxiv.org/abs/2506.06278)  
 **Code**: Public (GitHub)  
 **Area**: AI Safety / Machine Unlearning / Knowledge Distillation
-**Keywords**: Robust Unlearning, Knowledge Distillation, UNDO, Capability Removal, Relearning Attacks, WMDP
+**Keywords**: Robust Unlearning, Knowledge Distillation, UNDO, Capability Removal, Relearning Attacks, WMDP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/](https://en.papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/)  
 
 ## TL;DR
 This paper reveals the core finding that "distillation can robustify unlearning" — distilling an unlearned model into a randomly initialized student network effectively discards latent capabilities. Building on this insight, the paper proposes UNDO (Unlearn-Noise-Distill-on-Outputs), which applies weight perturbation to the unlearned model prior to distillation, establishing a tunable compute–robustness trade-off that approaches the gold standard of retraining from scratch on both synthetic tasks and the WMDP benchmark.

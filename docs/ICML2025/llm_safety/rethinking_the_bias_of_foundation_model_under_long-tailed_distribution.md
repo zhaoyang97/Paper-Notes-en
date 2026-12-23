@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0b6a2874fc66adf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking the Bias of Foundation Model under Long-tailed Distribution
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.15955](https://arxiv.org/abs/2501.15955)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Long-tailed learning, Foundation model bias, Parameter imbalance, Causal inference, Backdoor adjustment
+**Keywords**: Long-tailed learning, Foundation model bias, Parameter imbalance, Causal inference, Backdoor adjustment  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/](https://en.papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/)  
 
 ## TL;DR
 

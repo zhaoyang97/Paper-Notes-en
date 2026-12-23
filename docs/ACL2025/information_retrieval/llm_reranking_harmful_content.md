@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 239af302ed8c7bd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/) for clean math rendering, diagrams, and cross-venue search.
+
 # Re-ranking Using Large Language Models for Mitigating Exposure to Harmful Content on Social Media Platforms
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.13977](https://arxiv.org/abs/2501.13977)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Content moderation, LLM re-ranking, harmful content, social media, pairwise comparison
+**Keywords**: Content moderation, LLM re-ranking, harmful content, social media, pairwise comparison  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/](https://en.papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/)  
 
 ## TL;DR
 Proposes a pairwise preference re-ranking method based on LLMs to demote harmful content in social media recommendation sequences under zero-shot and few-shot settings. The method significantly outperforms industrial-grade classifiers such as Perspective API and OpenAI Moderation API, while introducing two new evaluation metrics: PP-k and EWN.

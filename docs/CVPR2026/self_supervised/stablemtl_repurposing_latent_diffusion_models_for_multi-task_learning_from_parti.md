@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30f043b6a84219ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/) for clean math rendering, diagrams, and cross-venue search.
+
 # StableMTL: Repurposing Latent Diffusion Models for Multi-Task Learning from Partially Annotated Synthetic Datasets
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.08013](https://arxiv.org/abs/2506.08013)  
 **Code**: https://github.com/astra-vision/StableMTL (Available)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Multi-Task Learning, Latent Regression, Partial Annotation, Domain Generalization, Task Attention
+**Keywords**: Multi-Task Learning, Latent Regression, Partial Annotation, Domain Generalization, Task Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/](https://en.papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/)  
 
 ## TL;DR
 StableMTL repurposes a pre-trained Latent Diffusion Model (Stable Diffusion) into a "single-step latent regressor." It jointly trains 7 dense prediction tasks (semantics, normals, depth, optical flow, scene flow, colorization, and albedo) on three synthetic datasets, each only partially annotated. By replacing per-task losses with a unified latent space MSE loss and facilitating knowledge sharing through an N-to-one "mainstream-auxiliary" task attention mechanism, StableMTL outperforms partially annotated MTL baselines by +4.78 $\Delta m$ across 8 real-world benchmarks and exhibits strong out-of-distribution generalization.

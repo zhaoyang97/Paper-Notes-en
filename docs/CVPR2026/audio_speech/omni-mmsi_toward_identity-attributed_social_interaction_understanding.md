@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5fa607b291763372
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-MMSI: Toward Identity-Attributed Social Interaction Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5fa607b291763372
 **Code**: [Project Page](https://sampson-lee.github.io/omni-mmsi-project-page)  
 **Area**: Audio-Speech / Social Understanding  
 **Keywords**: Social Interaction Understanding, Identity Attribution, Multimodal Reasoning, Chain-of-Thought, Reference-guided  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/](https://en.papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 03ae391d9cf3cf94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaRS: Memory-Adaptive Routing for Reliable Capacity Expansion and Knowledge Retention
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 03ae391d9cf3cf94
 **Code**: To be confirmed  
 **Area**: Continual Learning / Lifelong Learning, Parameter-Efficient Fine-Tuning  
 **Keywords**: continual learning, frozen pre-trained models, slot routing, statistical expansion, knowledge distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/](https://en.papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/)  
 
 ## TL;DR
 MARS attaches a slot memory router to a frozen large-scale backbone, employing statistical hypothesis testing (SGSE) to decide "when to expand" and a two-stage contrastive-distillation process (DCDA) to determine "how to merge." It balances plasticity and stability without replaying original data, offering formalized guarantees for both expansion and forgetting.

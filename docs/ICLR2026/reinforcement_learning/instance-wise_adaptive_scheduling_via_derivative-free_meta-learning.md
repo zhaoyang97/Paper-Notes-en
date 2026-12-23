@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 27364579cb389161
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instance-wise Adaptive Scheduling via Derivative-Free Meta-Learning
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/calmQ/DF-META](https://github.com/calmQ/DF-META)  
 **Area**: Reinforcement Learning / Neural Combinatorial Optimization / Scheduling  
-**Keywords**: Job Shop Scheduling, FJSP, Meta-Learning, MAML, Derivative-Free Optimization, Evolutionary Strategies, Instance-wise Adaptation
+**Keywords**: Job Shop Scheduling, FJSP, Meta-Learning, MAML, Derivative-Free Optimization, Evolutionary Strategies, Instance-wise Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/)  
 
 ## TL;DR
 Addressing the issue where Deep Reinforcement Learning (DRL) scheduling models "only optimize average performance and perform sub-optimally on individual instances," this paper utilizes MAML meta-learning to train an initial model "born for fine-tuning." By replacing both inner and outer loop optimizations with derivative-free Evolutionary Strategies (ES) and leveraging GPU parallelism, the model performs full-parameter adaptive search for each instance during testing, significantly outperforming test-time methods like Active Search and EAS.

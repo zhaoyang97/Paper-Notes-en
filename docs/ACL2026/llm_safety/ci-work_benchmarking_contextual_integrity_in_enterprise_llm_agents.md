@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61e6a66866af32d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/ci-work_benchmarking_contextual_integrity_in_enterprise_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/ci-work_benchmarking_contextual_integrity_in_enterprise_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # CI-Work: Benchmarking Contextual Integrity in Enterprise LLM Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21308](https://arxiv.org/abs/2604.21308)  
 **Code**: [https://aka.ms/ci-work](https://aka.ms/ci-work)  
 **Area**: LLM Agent  
-**Keywords**: Enterprise Privacy, Contextual Integrity, LLM Agents, Information Leakage, Privacy-Utility Trade-off
+**Keywords**: Enterprise Privacy, Contextual Integrity, LLM Agents, Information Leakage, Privacy-Utility Trade-off  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/ci-work_benchmarking_contextual_integrity_in_enterprise_llm_agents/](https://en.papernotes.org/ACL2026/llm_safety/ci-work_benchmarking_contextual_integrity_in_enterprise_llm_agents/)  
 
 ## TL;DR
 

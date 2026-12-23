@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba7cdb72468b54bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Margin-aware Preference Optimization for Aligning Diffusion Models without Reference
 
 **Conference**: AAAI 2026
 **arXiv**: [2406.06424](https://arxiv.org/abs/2406.06424)  
 **Code**: [https://github.com/mapo-t2i/mapo](https://github.com/mapo-t2i/mapo)  
 **Area**: Diffusion Models / Alignment RLHF
-**Keywords**: Preference Alignment, Diffusion Models, Text-to-Image Generation, Reference-free, DPO
+**Keywords**: Preference Alignment, Diffusion Models, Text-to-Image Generation, Reference-free, DPO  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/](https://en.papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/)  
 
 ## TL;DR
 This paper proposes MaPO (Margin-aware Preference Optimization), a reference-free preference alignment method that aligns T2I diffusion models by directly optimizing the likelihood margin between preferred and dispreferred outputs under the Bradley-Terry model. MaPO outperforms DPO and task-specific methods across 5 domains, including style adaptation, safety generation, and general preference alignment.

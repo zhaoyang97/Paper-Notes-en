@@ -14,6 +14,9 @@ content_hash: 4ae0fb2c6d227658
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/) for clean math rendering, diagrams, and cross-venue search.
+
 # Three Steps at a Time: Learning Representations from Action Sequences in Contrastive RL
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=hR6UurFESW](https://openreview.net/forum?id=hR6UurFESW)  
 **Code**: [https://github.com/M-Korniak/action-chunked-contrastive-rl](https://github.com/M-Korniak/action-chunked-contrastive-rl)  
 **Area**: Reinforcement Learning  
-**Keywords**: contrastive reinforcement learning, action chunking, representation learning, goal-conditioned reinforcement learning, self-supervised reinforcement learning
+**Keywords**: contrastive reinforcement learning, action chunking, representation learning, goal-conditioned reinforcement learning, self-supervised reinforcement learning  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/](https://en.papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/)  
 
 ## TL;DR
 This paper extends contrastive reinforcement learning (CRL) so the critic and actor operate over $H$-step action chunks (default $H=3$) rather than single atomic actions, yielding +31.7% average gains on offline OGBench manipulation and +93.1% on online JaxGCRL benchmarks while demonstrating that action chunks directly improve critic representations by carrying more mutual information about future goals.

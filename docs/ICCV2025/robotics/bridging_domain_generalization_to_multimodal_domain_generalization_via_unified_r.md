@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4740acb47952abe7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/bridging_domain_generalization_to_multimodal_domain_generalization_via_unified_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/bridging_domain_generalization_to_multimodal_domain_generalization_via_unified_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Domain Generalization to Multimodal Domain Generalization via Unified Representations
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.03304](https://arxiv.org/abs/2507.03304)  
 **Code**: N/A  
 **Area**: Robotics / Multimodal Learning
-**Keywords**: Multimodal Domain Generalization, Unified Representation, Supervised Contrastive Learning, Information Decoupling, Mixup
+**Keywords**: Multimodal Domain Generalization, Unified Representation, Supervised Contrastive Learning, Information Decoupling, Mixup  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/bridging_domain_generalization_to_multimodal_domain_generalization_via_unified_r/](https://en.papernotes.org/ICCV2025/robotics/bridging_domain_generalization_to_multimodal_domain_generalization_via_unified_r/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92f406e50b870bba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/qimeng-kernel_macro-thinking_micro-coding_paradigm_for_llm-based_high-performanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/qimeng-kernel_macro-thinking_micro-coding_paradigm_for_llm-based_high-performanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # QiMeng-Kernel: Macro-Thinking Micro-Coding Paradigm for LLM-Based High-Performance GPU Kernel Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.20100](https://arxiv.org/abs/2511.20100)  
 **Code**: None (paper states model and dataset will be released)  
 **Area**: Reinforcement Learning
-**Keywords**: GPU kernel generation, LLM code generation, reinforcement learning policy, hierarchical optimization, high-performance computing
+**Keywords**: GPU kernel generation, LLM code generation, reinforcement learning policy, hierarchical optimization, high-performance computing  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/qimeng-kernel_macro-thinking_micro-coding_paradigm_for_llm-based_high-performanc/](https://en.papernotes.org/AAAI2026/reinforcement_learning/qimeng-kernel_macro-thinking_micro-coding_paradigm_for_llm-based_high-performanc/)  
 
 ## TL;DR
 

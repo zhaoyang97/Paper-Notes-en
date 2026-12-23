@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ce626691709299b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/) for clean math rendering, diagrams, and cross-venue search.
+
 # Value-Spectrum: Quantifying Preferences of Vision-Language Models via Value Decomposition
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.11479](https://arxiv.org/abs/2411.11479)  
 **Code**: [https://github.com/Jeremyyny/Value-Spectrum](https://github.com/Jeremyyny/Value-Spectrum)  
 **Area**: LLM Alignment / VLM Value Preferences  
-**Keywords**: VLM preferences, Schwartz values, social media, persona role-playing, value alignment
+**Keywords**: VLM preferences, Schwartz values, social media, persona role-playing, value alignment  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/](https://en.papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/)  
 
 ## TL;DR
 The paper proposes the Value-Spectrum benchmark, which utilizes over 50K social media short-video screenshots and the Schwartz theory of basic human values to systematically evaluate the intrinsic value preferences of Vision-Language Models (VLMs) and their alignment capability during persona role-playing.

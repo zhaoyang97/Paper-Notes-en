@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 081c4cea69cc9240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Rich Knowledge Space for Scalable Deepfake Detection
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hNd5L7WnjC](https://openreview.net/forum?id=hNd5L7WnjC)  
 **Code**: No public code  
 **Area**: AIGC Detection / Deepfake Detection  
-**Keywords**: Deepfake Detection, AIGC Detection, CLIP Fine-tuning, Multi-modal Dataset, Cross-domain Generalization
+**Keywords**: Deepfake Detection, AIGC Detection, CLIP Fine-tuning, Multi-modal Dataset, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/](https://en.papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/)  
 
 ## TL;DR
 This paper integrates 11 deepfake and real face sources into the MMI-DD dataset, scaling to 3.6 million images. It proposes SD2, which utilizes CLIP's hierarchical visual features, fine-grained textual forgery labels, and VLM-generated descriptions for joint training. This ensures that the deepfake detector gains stronger cross-domain and AIGC generalization capabilities on large-scale heterogeneous data instead of suffering from performance degradation.

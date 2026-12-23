@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7959c89ada342740
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curriculum Direct Preference Optimization for Diffusion and Consistency Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.13637](https://arxiv.org/abs/2405.13637)  
 **Code**: [https://github.com/CroitoruAlin/Curriculum-DPO](https://github.com/CroitoruAlin/Curriculum-DPO)  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: DPO, curriculum learning, diffusion models, consistency model, preference optimization
+**Keywords**: DPO, curriculum learning, diffusion models, consistency model, preference optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/](https://en.papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/)  
 
 ## TL;DR
 This work introduces curriculum learning into DPO for the first time and adapts DPO to consistency models. By progressively training from "easy-to-distinguish preference pairs" to "hard-to-distinguish preference pairs", it comprehensively outperforms standard DPO and DDPO in text alignment, aesthetics, and human preferences, while requiring only 1/10 of the training data.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9ec2f322bbd674ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Regret Bounds of Thompson Sampling for Bayesian Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.09276](https://arxiv.org/abs/2603.09276)  
 **Code**: None (Pure Theory)  
 **Area**: Learning Theory / Bayesian Optimization / Multi-Armed Bandits  
-**Keywords**: Gaussian Process, Thompson Sampling, Cumulative Regret, Lenient Regret, Information Gain
+**Keywords**: Gaussian Process, Thompson Sampling, Cumulative Regret, Lenient Regret, Information Gain  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/](https://en.papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/)  
 
 ## TL;DR
 This paper systematically completes the regret analysis of Gaussian Process Thompson Sampling (GP-TS) in the Bayesian setting: it first constructs a counter-example proving that GP-TS can only achieve polynomial dependence on the failure probability $\delta$ (cannot reach $\log(1/\delta)$), then provides a second-moment upper bound for cumulative regret that tightens the $\delta$ dependence by $1/\sqrt{\delta}$ times, the first polylogarithmic upper bound for expected lenient regret, and a high-probability regret bound of $\tilde O(\sqrt T)$ under relaxed Matérn conditions, bringing the theoretical guarantees of GP-TS essentially on par with the well-studied GP-UCB.

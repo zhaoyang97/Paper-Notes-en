@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c957d2809d73b5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/stylegallery_training-free_and_semantic-aware_personalized_style_transfer_from_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/stylegallery_training-free_and_semantic-aware_personalized_style_transfer_from_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyleGallery: Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_StyleGallery_Training-free_and_Semantic-aware_Personalized_Style_Transfer_from_Arbitrary_Image_CVPR_2026_paper.html)  
 **Code**: https://github.com/iiiiiiiword/StyleGallery  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Style Transfer, Training-free, Semantic-aware, Diffusion Feature Clustering, Regional Matching
+**Keywords**: Style Transfer, Training-free, Semantic-aware, Diffusion Feature Clustering, Regional Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/stylegallery_training-free_and_semantic-aware_personalized_style_transfer_from_a/](https://en.papernotes.org/CVPR2026/image_generation/stylegallery_training-free_and_semantic-aware_personalized_style_transfer_from_a/)  
 
 ## TL;DR
 StyleGallery is a training-free semantic-aware style transfer framework. It first performs unsupervised semantic clustering on content images using intermediate diffusion features, then adaptively matches content regions with the most relevant regions from arbitrary style references across statistical, semantic, and geometric dimensions. Finally, it employs regional style loss to guide diffusion sampling, achieving interpretable and customizable fine-grained style transfer without requiring external masks.

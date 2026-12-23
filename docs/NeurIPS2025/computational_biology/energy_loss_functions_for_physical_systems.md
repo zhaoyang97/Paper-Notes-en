@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94b8aea381b75c10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Energy Loss Functions for Physical Systems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02087](https://arxiv.org/abs/2511.02087)  
 **Code**: [Available](https://github.com/kushasareen/energy_loss)  
 **Area**: Image Generation
-**Keywords**: Energy loss functions, physical priors, diffusion models, symmetry invariance, molecular generation
+**Keywords**: Energy loss functions, physical priors, diffusion models, symmetry invariance, molecular generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/](https://en.papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/)  
 
 ## TL;DR
 

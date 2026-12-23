@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96f540d418da4b00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshSplat: Generalizable Sparse-View Surface Reconstruction via Gaussian Splatting
 
 **Conference**: AAAI 2026  
 **arXiv**: [2508.17811](https://arxiv.org/abs/2508.17811)  
 **Code**: [https://hanzhichang.github.io/meshsplat_web/](https://hanzhichang.github.io/meshsplat_web/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view reconstruction, Surface reconstruction, 2D Gaussian Splatting, Feed-forward networks, Cross-scene generalization
+**Keywords**: Sparse-view reconstruction, Surface reconstruction, 2D Gaussian Splatting, Feed-forward networks, Cross-scene generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/](https://en.papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/)  
 
 ## TL;DR
 

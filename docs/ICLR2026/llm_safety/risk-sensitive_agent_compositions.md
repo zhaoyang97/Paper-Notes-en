@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e54b574121fa4d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/risk-sensitive_agent_compositions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/risk-sensitive_agent_compositions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Risk-Sensitive Agent Compositions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.04632](https://arxiv.org/abs/2506.04632)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Risk-sensitive, Agent Composition, VaR, CVaR, Dynamic Programming
+**Keywords**: Risk-sensitive, Agent Composition, VaR, CVaR, Dynamic Programming  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/risk-sensitive_agent_compositions/](https://en.papernotes.org/ICLR2026/llm_safety/risk-sensitive_agent_compositions/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89f28ec75123ab65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point Cloud Quantization through Multimodal Prompting for 3D Understanding
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12079](https://arxiv.org/abs/2511.12079)  
 **Code**: [github.com/li-hongxuan/PCQ](https://github.com/li-hongxuan/PCQ)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Quantization, Vector Quantization, Multimodal Alignment, Prototype Learning, Gumbel-Softmax
+**Keywords**: Point Cloud Quantization, Vector Quantization, Multimodal Alignment, Prototype Learning, Gumbel-Softmax  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/](https://en.papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/)  
 
 ## TL;DR
 

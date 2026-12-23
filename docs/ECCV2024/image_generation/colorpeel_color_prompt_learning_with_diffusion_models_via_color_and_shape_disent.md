@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 472ff98b1ae81668
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/) for clean math rendering, diagrams, and cross-venue search.
+
 # ColorPeel: Color Prompt Learning with Diffusion Models via Color and Shape Disentanglement
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07197](https://arxiv.org/abs/2407.07197)  
 **Code**: [https://moatifbutt.github.io/colorpeel/](https://moatifbutt.github.io/colorpeel/) (Project Page)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Color Prompt Learning, Diffusion Models, Color-Shape Disentanglement, T2I Personalization, Cross-Attention Alignment
+**Keywords**: Color Prompt Learning, Diffusion Models, Color-Shape Disentanglement, T2I Personalization, Cross-Attention Alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/](https://en.papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/)  
 
 ## TL;DR
 

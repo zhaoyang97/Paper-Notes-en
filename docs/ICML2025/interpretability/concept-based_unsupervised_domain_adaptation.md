@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b7d8c22802cb6825
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept-Based Unsupervised Domain Adaptation
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05195](https://arxiv.org/abs/2505.05195)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Concept Bottleneck Models, Domain Adaptation, Interpretability, Relaxed Alignment, Adversarial Training
+**Keywords**: Concept Bottleneck Models, Domain Adaptation, Interpretability, Relaxed Alignment, Adversarial Training  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/](https://en.papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/)  
 
 ## TL;DR
 Proposes the CUDA framework, which combines Concept Bottleneck Models (CBMs) with Unsupervised Domain Adaptation (UDA). By aligning concept representations via relaxed consistency (allowing minor domain discrepancies) and inferring unlabeled concepts in the target domain, CUDA simultaneously provides interpretability and cross-domain generalization under domain shift for the first time, backed by theoretical guarantees.

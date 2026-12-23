@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81628f7832899058
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/easi3r_estimating_disentangled_motion_from_dust3r_without_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/easi3r_estimating_disentangled_motion_from_dust3r_without_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Easi3R: Estimating Disentangled Motion from DUSt3R Without Training
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.24391](https://arxiv.org/abs/2503.24391)  
 **Code**: [https://easi3r.github.io](https://easi3r.github.io)  
 **Area**: Others  
-**Keywords**: 4D Reconstruction, DUSt3R, Attention Disentanglement, Dynamic Segmentation, Training-Free
+**Keywords**: 4D Reconstruction, DUSt3R, Attention Disentanglement, Dynamic Segmentation, Training-Free  
+**Web**: [https://en.papernotes.org/ICCV2025/others/easi3r_estimating_disentangled_motion_from_dust3r_without_training/](https://en.papernotes.org/ICCV2025/others/easi3r_estimating_disentangled_motion_from_dust3r_without_training/)  
 
 ## TL;DR
 This paper proposes Easi3R, a training-free plug-and-play method that analyzes and manipulates the implicit motion information encoded in DUSt3R's cross-attention layers to achieve dynamic object segmentation, camera pose estimation, and 4D dense point cloud reconstruction.

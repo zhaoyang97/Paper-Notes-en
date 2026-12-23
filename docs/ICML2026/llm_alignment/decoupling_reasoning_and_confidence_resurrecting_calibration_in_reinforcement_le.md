@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3aebe66ef97f91f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/decoupling_reasoning_and_confidence_resurrecting_calibration_in_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/decoupling_reasoning_and_confidence_resurrecting_calibration_in_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Reasoning and Confidence: Resurrecting Calibration in Reinforcement Learning from Verifiable Rewards
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.09117](https://arxiv.org/abs/2603.09117)  
 **Code**: https://github.com/icip-cas/DCPO (Available)  
 **Area**: Alignment RLHF / LLM Calibration / RLVR  
-**Keywords**: RLVR, Confidence Calibration, Gradient Conflict, Decoupled Optimization, GRPO
+**Keywords**: RLVR, Confidence Calibration, Gradient Conflict, Decoupled Optimization, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/decoupling_reasoning_and_confidence_resurrecting_calibration_in_reinforcement_le/](https://en.papernotes.org/ICML2026/llm_alignment/decoupling_reasoning_and_confidence_resurrecting_calibration_in_reinforcement_le/)  
 
 ## TL;DR
 This paper theoretically demonstrates that the objectives of "improving accuracy" and "reducing calibration error" in RLVR (e.g., GRPO) training have negatively correlated gradient directions under the Fisher metric and are irreconcilable. It proposes DCPO: allowing the model to explicitly output a verbalized confidence segment after the reasoning trajectory, assigning independent rewards / advantages / masked gradients to reasoning tokens and confidence tokens. While maintaining the same accuracy as GRPO, it reduces the ECE from 0.435 to 0.128 (a 71.6% relative reduction).

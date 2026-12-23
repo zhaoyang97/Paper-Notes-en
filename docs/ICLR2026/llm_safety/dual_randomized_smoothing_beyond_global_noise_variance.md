@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 919877d9f36f9356
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Randomized Smoothing: Beyond Global Noise Variance
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=syvfsHSqm2](https://openreview.net/forum?id=syvfsHSqm2)  
 **Code**: https://github.com/eth-sri/Dual-Randomized-Smoothing  
 **Area**: Safety  
-**Keywords**: Randomized Smoothing, Certified Robustness, Input-dependent Noise, Accuracy-Robustness Trade-off, Expert Routing
+**Keywords**: Randomized Smoothing, Certified Robustness, Input-dependent Noise, Accuracy-Robustness Trade-off, Expert Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/](https://en.papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/)  
 
 ## TL;DR
 This paper points out that standard Randomized Smoothing (RS) serves all inputs with a single global noise variance, leading to an inability to balance performance across small and large radii. The authors first theoretically prove that RS certification remains valid as long as the noise variance is "locally constant" within the certified region. Consequently, the **Dual RS framework** is proposed—first using an RS model to predict the optimal variance for each input, and then using another RS classifier for classification at that variance. This achieves strong performance across both small and large radii on CIFAR-10 and ImageNet, with inference overhead increasing by only approximately 60%.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f2b1b58dc52a846c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/gradient-guided_annealing_for_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/gradient-guided_annealing_for_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Guided Annealing for Domain Generalization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20162](https://arxiv.org/abs/2502.20162)  
 **Code**: [https://github.com/aristotelisballas/GGA](https://github.com/aristotelisballas/GGA)  
 **Area**: LLM Evaluation  
-**Keywords**: Domain Generalization, Gradient Alignment, Simulated Annealing, Domain Shift, Early Training
+**Keywords**: Domain Generalization, Gradient Alignment, Simulated Annealing, Domain Shift, Early Training  
+**Web**: [https://en.papernotes.org/CVPR2025/others/gradient-guided_annealing_for_domain_generalization/](https://en.papernotes.org/CVPR2025/others/gradient-guided_annealing_for_domain_generalization/)  
 
 ## TL;DR
 This paper proposes the GGA method, which uses simulated annealing in the early stages of training to search for parameter space points where gradients across domains are aligned (by maximizing the minimum cosine similarity of gradients between domains). This guides the model to find starting points for domain-invariant features at the beginning of optimization, improving domain generalization without data augmentation. It can be combined with existing DG methods to obtain significant improvements.

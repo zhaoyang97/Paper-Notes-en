@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa76a9863af93b32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # BlurDM: A Blur Diffusion Model for Image Deblurring
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.03979](https://arxiv.org/abs/2512.03979)  
 **Code**: [https://jin-ting-he.github.io/BlurDM/](https://jin-ting-he.github.io/BlurDM/)  
 **Area**: Image Generation
-**Keywords**: image deblurring, blur diffusion, dual diffusion, motion blur, prior generation
+**Keywords**: image deblurring, blur diffusion, dual diffusion, motion blur, prior generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/](https://en.papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/)  
 
 ## TL;DR
 BlurDM integrates the physical formation process of motion blur (progressive blur accumulation due to continuous exposure) into a diffusion model via a dual forward process (simultaneous noise addition and blurring) and a dual denoising-deblurring reverse process. It serves as a latent-space prior generator that consistently enhances four deblurring methods across four datasets, achieving an average gain of +0.31 dB on GoPro and +0.78 dB on RealBlur-J, while adding only ~4 GFLOPs and ~9 ms.

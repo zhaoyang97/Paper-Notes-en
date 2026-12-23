@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d0f85b9e68fba19e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FutureFill: Fast Generation from Convolutional Sequence Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d0f85b9e68fba19e
 **Code**: [dshah.io/futurefill](https://dshah.io/futurefill)  
 **Area**: Efficient LLM Inference / Convolutional Sequence Models  
 **Keywords**: Convolutional Sequence Models, Autoregressive Generation, FFT, Online Convolution, Cache Compression, State Space Models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/)  
 
 ## TL;DR
 To address the slow autoregressive decoding of convolutional/spectral sequence models (e.g., STU, Hyena), this paper proposes the **FutureFill** primitive. By using FFT to precompute the "contribution of generated tokens to future tokens," it reduces the time to generate $L$ tokens from $O(L^2)$ to quasi-linear $O(L\log^2 L)$. For prompted generation, the cache is reduced from $O(L+K)$ to $O(K)$ (related only to generation length), all while remaining **exact and without approximation**.

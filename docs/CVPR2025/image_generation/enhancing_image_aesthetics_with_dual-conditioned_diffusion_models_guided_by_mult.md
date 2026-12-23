@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94b50b63d9e17136
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/enhancing_image_aesthetics_with_dual-conditioned_diffusion_models_guided_by_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/enhancing_image_aesthetics_with_dual-conditioned_diffusion_models_guided_by_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Image Aesthetics with Dual-Conditioned Diffusion Models Guided by Multimodal Perception
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11556](https://arxiv.org/abs/2603.11556)  
 **Code**: To be confirmed  
 **Area**: Image Editing / Aesthetic Enhancement  
-**Keywords**: Image Aesthetic Enhancement, Diffusion Models, Multimodal Perception, Weakly Supervised Learning, ControlNet
+**Keywords**: Image Aesthetic Enhancement, Diffusion Models, Multimodal Perception, Weakly Supervised Learning, ControlNet  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/enhancing_image_aesthetics_with_dual-conditioned_diffusion_models_guided_by_mult/](https://en.papernotes.org/CVPR2025/image_generation/enhancing_image_aesthetics_with_dual-conditioned_diffusion_models_guided_by_mult/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 9f3a2d4ebfa13c12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moment-Accurate Gaussian Mixtures for Constant-Step Stochastic Approximation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.05595](https://arxiv.org/abs/2610.05595)  
 **OpenReview**: [https://openreview.net/forum?id=FYYlblOF3l](https://openreview.net/forum?id=FYYlblOF3l)  
 **Area**: Optimization & Theory  
-**Keywords**: stochastic approximation, constant-step SGD, Gaussian mixture approximation, moment accuracy, Wasserstein distance
+**Keywords**: stochastic approximation, constant-step SGD, Gaussian mixture approximation, moment accuracy, Wasserstein distance  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/](https://en.papernotes.org/ICLR2027/optimization/moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation/)  
 
 ## TL;DR
 By matching discrete stationary descent dissipation with local Ornstein–Uhlenbeck (OU) limits, this paper proves law-uniform $o(\sqrt{a})$ $W_2$ Gaussian-mixture moment accuracy across multiple hyperbolic equilibria under finite-variance noise, justifying rootwise output covariances, expected loss gaps, and first-order mean shifts.

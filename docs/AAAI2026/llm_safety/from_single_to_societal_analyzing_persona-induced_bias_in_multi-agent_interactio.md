@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffdfaed45d230416
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Single to Societal: Analyzing Persona-Induced Bias in Multi-Agent Interactions
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11789](https://arxiv.org/abs/2511.11789)  
 **Code**: [https://github.com/Jiayi-LizzZ/Persona-Induced-Bias-in-MAS](https://github.com/Jiayi-LizzZ/Persona-Induced-Bias-in-MAS)  
 **Area**: AI Safety
-**Keywords**: Multi-Agent System, Persona Bias, LLM Bias, In-group Favoritism, Social Identity Theory
+**Keywords**: Multi-Agent System, Persona Bias, LLM Bias, In-group Favoritism, Social Identity Theory  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/](https://en.papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/)  
 
 ## TL;DR
 This paper presents the first systematic study of persona-induced bias in LLM-based multi-agent interactions. Through controlled experiments on collaborative problem solving and persuasion tasks, three key findings are revealed: (1) different personas exhibit significant divergence in trustworthiness and insistence (dominant groups such as males and White individuals are perceived as less trustworthy); (2) agents display pronounced in-group favoritism; and (3) these biases persist and tend to amplify in multi-turn, multi-agent settings.

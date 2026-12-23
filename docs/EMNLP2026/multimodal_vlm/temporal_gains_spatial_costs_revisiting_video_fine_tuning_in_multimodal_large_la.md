@@ -13,12 +13,16 @@ date: 2026-11-09
 content_hash: c8d3524664ceb0cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Gains, Spatial Costs: Revisiting Video Fine-Tuning in Multimodal Large Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.114/)  
 **Area**: Multimodal Vision-Language Models  
-**Keywords**: Video Fine-Tuning, Multimodal Large Language Models, Spatiotemporal Trade-off, Negative Transfer, Hybrid-Frame Adaptive Sampling
+**Keywords**: Video Fine-Tuning, Multimodal Large Language Models, Spatiotemporal Trade-off, Negative Transfer, Hybrid-Frame Adaptive Sampling  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/)  
 
 ## TL;DR
 This paper systematically uncovers and theoretically formalizes the "temporal trap" in MLLM video fine-tuning (Video-SFT)—where substantial temporal gains consistently degrade static spatial perception—and proposes an instruction-aware Hybrid-Frame strategy that adaptively allocates minimal sufficient frame budgets to mitigate cross-modal negative transfer.

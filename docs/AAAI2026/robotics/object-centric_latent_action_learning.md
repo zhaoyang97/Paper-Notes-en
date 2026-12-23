@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4701e8b786e97af6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-Centric Latent Action Learning
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2502.09680](https://arxiv.org/abs/2502.09680)  
 **Code**: [https://github.com/dunnolab/object-centric-lapo](https://github.com/dunnolab/object-centric-lapo)  
 **Area**: Reinforcement Learning
-**Keywords**: object-centric representation, latent action learning, visual distractions, imitation learning, self-supervised learning
+**Keywords**: object-centric representation, latent action learning, visual distractions, imitation learning, self-supervised learning  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/](https://en.papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/)  
 
 ## TL;DR
 

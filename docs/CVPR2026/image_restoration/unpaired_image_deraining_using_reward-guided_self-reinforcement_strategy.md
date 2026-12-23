@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb300270a47bc78b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unpaired Image Deraining Using Reward-Guided Self-Reinforcement Strategy
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Unpaired_Image_Deraining_Using_Reward-Guided_Self-Reinforcement_Strategy_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Image Deraining  
-**Keywords**: Unsupervised Deraining, Self-Reinforcement, VLM-IQA, Reward Recycling, Pseudo-paired Data
+**Keywords**: Unsupervised Deraining, Self-Reinforcement, VLM-IQA, Reward Recycling, Pseudo-paired Data  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/](https://en.papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/)  
 
 ## TL;DR
 To address the lack of paired supervision and the unconstrained optimization space in unsupervised image deraining, this paper proposes RGSUD. During training, a Vision-Language Model-based perceptual quality evaluator (DACLIP-IQA) is leveraged to "recycle" occasionally emergent high-quality derained results as rewards. These rewards are then utilized to simultaneously improve pseudo-paired data synthesis and construct a self-reinforcement loss that serves as a data consistency term. This constrains the optimization space and achieves state-of-the-art unsupervised performance on synthetic/real paired and real unpaired datasets.

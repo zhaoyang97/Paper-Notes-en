@@ -15,6 +15,9 @@ content_hash: 1bcace1015210508
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: A Category-Theoretic Framework for Measuring and Refining Multimodal Analogies
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=yLeGwz8GDb](https://openreview.net/forum?id=yLeGwz8GDb)  
 **Paper**: [OpenReview PDF](https://openreview.net/pdf?id=yLeGwz8GDb)  
 **Area**: VLM Reasoning  
-**Keywords**: multimodal analogical reasoning, visual metaphor generation, category theory, pullback score, iterative refinement
+**Keywords**: multimodal analogical reasoning, visual metaphor generation, category theory, pullback score, iterative refinement  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/](https://en.papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/)  
 
 ## TL;DR
 This paper introduces PRISM, a category-theoretic framework for measuring and refining multimodal analogies: a four-stage VLM pipeline extracts role-abstracted colored source and target domain graphs to compute an interpretable pullback score (reaching 82.5% accuracy alone on AnaloBench), which then serves as in-context structural feedback to iteratively revise visual metaphor generation at test time, lifting overall VLM-judge scores from 6.83 to 7.87 with 57.65% human pairwise preference.

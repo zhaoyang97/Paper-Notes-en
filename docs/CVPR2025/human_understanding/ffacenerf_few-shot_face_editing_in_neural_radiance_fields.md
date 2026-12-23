@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 188ce4c9a8646b87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/ffacenerf_few-shot_face_editing_in_neural_radiance_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/ffacenerf_few-shot_face_editing_in_neural_radiance_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # FFaceNeRF: Few-Shot Face Editing in Neural Radiance Fields
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17095](https://arxiv.org/abs/2503.17095)  
 **Code**: See project page  
 **Area**: Human Understanding  
-**Keywords**: face editing, NeRF, few-shot, geometry adapter, tri-plane augmentation, mask layout adaptation
+**Keywords**: face editing, NeRF, few-shot, geometry adapter, tri-plane augmentation, mask layout adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/ffacenerf_few-shot_face_editing_in_neural_radiance_fields/](https://en.papernotes.org/CVPR2025/human_understanding/ffacenerf_few-shot_face_editing_in_neural_radiance_fields/)  
 
 ## TL;DR
 

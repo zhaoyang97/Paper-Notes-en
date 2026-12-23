@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1effe7d02e89ec19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/approximating_shapley_explanations_in_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/approximating_shapley_explanations_in_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Approximating Shapley Explanations in Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.06094](https://arxiv.org/abs/2511.06094)  
 **Code**: [Available](https://github.com/djeb20/fastsverl)  
 **Area**: Reinforcement Learning / Interpretability
-**Keywords**: Shapley values, RL interpretability, feature attribution, parametric approximation, off-policy learning
+**Keywords**: Shapley values, RL interpretability, feature attribution, parametric approximation, off-policy learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/approximating_shapley_explanations_in_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/approximating_shapley_explanations_in_reinforcement_learning/)  
 
 ## TL;DR
 

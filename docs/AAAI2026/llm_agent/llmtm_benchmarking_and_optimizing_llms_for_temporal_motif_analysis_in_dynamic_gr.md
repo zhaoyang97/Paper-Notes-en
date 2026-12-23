@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb5369e3e6a47e7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMTM: Benchmarking and Optimizing LLMs for Temporal Motif Analysis in Dynamic Graphs
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.22266](https://arxiv.org/abs/2512.22266)  
 **Code**: [https://github.com/Wjerry5/LLMTM](https://github.com/Wjerry5/LLMTM)  
 **Area**: LLM Agent / Graph Analysis  
-**Keywords**: Temporal graphs, temporal motifs, dynamic graphs, structure-aware routing, LLM benchmark
+**Keywords**: Temporal graphs, temporal motifs, dynamic graphs, structure-aware routing, LLM benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/](https://en.papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/)  
 
 ## TL;DR
 This paper proposes LLMTM — the first comprehensive benchmark for evaluating LLMs on temporal motif analysis in dynamic graphs. It covers 6 task categories across 9 temporal motif types and evaluates 9 models, finding that LLM performance on temporal motif recognition degrades rapidly with increasing motif complexity. A Structure-Aware Dispatcher is further proposed to intelligently route queries to either standard LLM prompting or tool-augmented agents based on graph structural properties and cognitive load, achieving near-peak accuracy while reducing computational cost.

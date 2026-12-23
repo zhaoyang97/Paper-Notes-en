@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9e56329eff182d17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_to_trust_bellman_updates_selective_state-adaptive_regularization_for_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_to_trust_bellman_updates_selective_state-adaptive_regularization_for_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Trust Bellman Updates: Selective State-Adaptive Regularization for Offline RL
 
 **Conference**: ICML2025  
 **arXiv**: [2505.19923](https://arxiv.org/abs/2505.19923)  
 **Code**: [QinwenLuo/SSAR](https://github.com/QinwenLuo/SSAR)  
 **Area**: Offline Reinforcement Learning (Offline RL)  
-**Keywords**: Offline RL, State-Adaptive Regularization, Selective Constraint, Value Function Regularization, Policy Constraint, Offline-to-Online RL
+**Keywords**: Offline RL, State-Adaptive Regularization, Selective Constraint, Value Function Regularization, Policy Constraint, Offline-to-Online RL  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/learning_to_trust_bellman_updates_selective_state-adaptive_regularization_for_of/](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_to_trust_bellman_updates_selective_state-adaptive_regularization_for_of/)  
 
 ## TL;DR
 Proposes Selective State-Adaptive Regularization (SSAR), which dynamically generates individual regularization coefficients for each state using a neural network and enforces constraints strictly on high-quality actions. This framework unifies the two major offline RL paradigms: CQL (value regularization) and TD3+BC (policy constraint), achieving massive performance gains over baselines on both offline and O2O scenarios in D4RL.

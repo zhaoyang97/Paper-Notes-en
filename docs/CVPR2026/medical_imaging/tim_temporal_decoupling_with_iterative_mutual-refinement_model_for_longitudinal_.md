@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83f86f5f8ce5ba3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/tim_temporal_decoupling_with_iterative_mutual-refinement_model_for_longitudinal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/tim_temporal_decoupling_with_iterative_mutual-refinement_model_for_longitudinal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIM: Temporal Decoupling with Iterative Mutual-Refinement Model for Longitudinal Radiology Report Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_TIM_Temporal_Decoupling_with_Iterative_Mutual-Refinement_Model_for_Longitudinal_Radiology_CVPR_2026_paper.html)  
 **Code**: https://github.com/yihengd/TIM  
 **Area**: Medical Imaging / Radiology Report Generation  
-**Keywords**: Longitudinal Report Generation, Temporal Decoupling, Dynamic Progression Modeling, Mutual-Refinement, Chest X-ray
+**Keywords**: Longitudinal Report Generation, Temporal Decoupling, Dynamic Progression Modeling, Mutual-Refinement, Chest X-ray  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/tim_temporal_decoupling_with_iterative_mutual-refinement_model_for_longitudinal_/](https://en.papernotes.org/CVPR2026/medical_imaging/tim_temporal_decoupling_with_iterative_mutual-refinement_model_for_longitudinal_/)  
 
 ## TL;DR
 TIM decomposes longitudinal radiology report generation into two decoupled branches: "Static Pathology Recognition" and "Dynamic Progression Modeling." It further employs an iterative refinement stage where previous and current reports perform mutual error correction, setting a new SOTA for both linguistic and clinical metrics on the Longitudinal-MIMIC dataset.

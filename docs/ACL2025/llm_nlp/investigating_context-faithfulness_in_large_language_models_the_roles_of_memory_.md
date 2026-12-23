@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c85266fb0e180754
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/investigating_context-faithfulness_in_large_language_models_the_roles_of_memory_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/investigating_context-faithfulness_in_large_language_models_the_roles_of_memory_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating Context-Faithfulness in Large Language Models: The Roles of Memory Strength and Evidence Style
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.10955](https://arxiv.org/abs/2409.10955)  
 **Code**: [https://github.com/liyp0095/ContextFaithful](https://github.com/liyp0095/ContextFaithful)  
 **Area**: LLM/NLP  
-**Keywords**: context faithfulness, RAG, memory strength, evidence style, knowledge conflict
+**Keywords**: context faithfulness, RAG, memory strength, evidence style, knowledge conflict  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/investigating_context-faithfulness_in_large_language_models_the_roles_of_memory_/](https://en.papernotes.org/ACL2025/llm_nlp/investigating_context-faithfulness_in_large_language_models_the_roles_of_memory_/)  
 
 ## TL;DR
 The authors quantify "memory strength" by measuring the consistency of LLM responses to different paraphrases of the same question, finding that the model's acceptance of external evidence is highly negatively correlated with memory strength, and paraphrased evidence is more effective than repetitive or detailed evidence.

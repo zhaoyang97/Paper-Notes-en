@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5dd1f23885ff5c0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/bulk_rna-seq_guided_multi-modal_detection_of_anomalous_regions_in_human_cancer_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/bulk_rna-seq_guided_multi-modal_detection_of_anomalous_regions_in_human_cancer_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bulk RNA-seq Guided Multi-modal Detection of Anomalous Regions in Human Cancer via Spatial Transcriptomics
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Bulk_RNA-seq_Guided_Multi-modal_Detection_of_Anomalous_Regions_in_Human_CVPR_2026_paper.html)  
 **Code**: https://github.com/shihangjs/BRGMAR (Available)  
 **Area**: Computational Biology / Multi-modal  
-**Keywords**: Spatial Transcriptomics, Anomalous Region Detection, Optimal Transport, Gene Module Alignment, Multi-modal Fusion
+**Keywords**: Spatial Transcriptomics, Anomalous Region Detection, Optimal Transport, Gene Module Alignment, Multi-modal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/bulk_rna-seq_guided_multi-modal_detection_of_anomalous_regions_in_human_cancer_v/](https://en.papernotes.org/CVPR2026/computational_biology/bulk_rna-seq_guided_multi-modal_detection_of_anomalous_regions_in_human_cancer_v/)  
 
 ## TL;DR
 BRGMAR utilizes a dynamic multi-relational graph to characterize spatial proximity and gene similarity between spots in spatial transcriptomics (ST). It transfers diagnostic information from patient-level bulk RNA-seq to ST through "gene module alignment" based on optimal transport. Combined with cross-attention fusion of pathological images, it significantly advances AUC/F1 scores for tumor anomalous region detection across BRCA, HCC, and ccRCC datasets.

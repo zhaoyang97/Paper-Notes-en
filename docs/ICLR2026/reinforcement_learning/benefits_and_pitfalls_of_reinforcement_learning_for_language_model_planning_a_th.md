@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34deee177d4921ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benefits and Pitfalls of Reinforcement Learning for Language Model Planning: A Theoretical Perspective
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=34a6DfHOUF](https://openreview.net/forum?id=34a6DfHOUF)  
 **Code**: Yes (provided with supplementary materials)  
 **Area**: Reinforcement Learning / Theory of Language Model Planning  
-**Keywords**: RL post-training, Language model planning, Policy gradient, Q-learning, Diversity collapse
+**Keywords**: RL post-training, Language model planning, Policy gradient, Q-learning, Diversity collapse  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/](https://en.papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/)  
 
 ## TL;DR
 This paper utilizes path planning on graphs as an analyzable abstraction for language model planning. It theoretically demonstrates that SFT tends to learn co-occurrence memorization, and the advantage of policy gradient primarily stems from exploration but at the cost of output diversity. In contrast, Q-learning with process rewards is shown to potentially maintain correctness, diversity, and off-policy training capabilities simultaneously.

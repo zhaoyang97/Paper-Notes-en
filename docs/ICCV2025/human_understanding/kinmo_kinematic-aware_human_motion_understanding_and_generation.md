@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 105222444441fb5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/kinmo_kinematic-aware_human_motion_understanding_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/kinmo_kinematic-aware_human_motion_understanding_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # KinMo: Kinematic-Aware Human Motion Understanding and Generation
 
 **Conference**: ICCV 2025  
 **arXiv**: [2411.15472](https://arxiv.org/abs/2411.15472)  
 **Code**: [https://andypinxinliu.github.io/KinMo](https://andypinxinliu.github.io/KinMo)  
 **Area**: Human Body Understanding  
-**Keywords**: Human motion generation, text-motion alignment, kinematic grouping, hierarchical representation, fine-grained control
+**Keywords**: Human motion generation, text-motion alignment, kinematic grouping, hierarchical representation, fine-grained control  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/kinmo_kinematic-aware_human_motion_understanding_and_generation/](https://en.papernotes.org/ICCV2025/human_understanding/kinmo_kinematic-aware_human_motion_understanding_and_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f85039c7d3a95e7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/teller_real-time_streaming_audio-driven_portrait_animation_with_autoregressive_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/teller_real-time_streaming_audio-driven_portrait_animation_with_autoregressive_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teller: Real-Time Streaming Audio-Driven Portrait Animation with Autoregressive Motion Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18429](https://arxiv.org/abs/2503.18429)  
 **Code**: [https://teller-avatar.github.io/](https://teller-avatar.github.io/)  
 **Area**: Video Generation  
-**Keywords**: Talking Head Animation, Autoregressive Generation, Real-Time Streaming, Motion Discretization, Temporal Refinement
+**Keywords**: Talking Head Animation, Autoregressive Generation, Real-Time Streaming, Motion Discretization, Temporal Refinement  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/teller_real-time_streaming_audio-driven_portrait_animation_with_autoregressive_m/](https://en.papernotes.org/CVPR2025/video_generation/teller_real-time_streaming_audio-driven_portrait_animation_with_autoregressive_m/)  
 
 ## TL;DR
 This work proposes Teller, the first real-time streaming audio-driven portrait animation framework based on an autoregressive Transformer. By leveraging RVQ to discretize facial motion into tokens and combining it with an efficient temporal module to refine body details, Teller achieves 25 FPS real-time generation speed (requiring only 0.92s to generate a 1s video, compared to 20.93s with Hallo) while delivering animation quality comparable to diffusion models.

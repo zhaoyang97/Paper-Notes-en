@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0a1c2a1e40b9e54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowSearcher: Synthesizing Memory-Guided Agentic Workflows for Web Information Seeking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=34v7DVz2l0](https://openreview.net/forum?id=34v7DVz2l0)  
 **Code**: https://github.com/XiangKeYiNTU/flowsearcher  
 **Area**: LLM Agent / Deep Research / Agentic Workflow  
-**Keywords**: Workflow Synthesis, Hierarchical Memory, Experience Reuse, Deep Research Agent, Web Information Seeking
+**Keywords**: Workflow Synthesis, Hierarchical Memory, Experience Reuse, Deep Research Agent, Web Information Seeking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/](https://en.papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/)  
 
 ## TL;DR
 FlowSearcher reformulates web information seeking from "ReAct-style linear tool chains" to "memory-guided agentic workflow synthesis." By decomposing queries into sub-goals and synthesizing typed workflow DAGs for each, while injecting structured experience across node/graph/task levels into orchestration and execution, it matches or exceeds RL-trained agents on GAIA, BrowseComp, and GPQA without any supervised fine-tuning or RLHF.

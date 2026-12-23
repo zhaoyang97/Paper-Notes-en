@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62c9d40aaddee1f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/flowcomposer_composable_flows_for_compositional_zeroshot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/flowcomposer_composable_flows_for_compositional_zeroshot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowComposer: Composable Flows for Compositional Zero-Shot Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.16641](https://arxiv.org/abs/2603.16641)  
 **Code**: [https://hkust-longgroup.github.io/FlowComposer/](https://hkust-longgroup.github.io/FlowComposer/)  
 **Area**: Multi-modal VLM / Compositional Zero-Shot Learning  
-**Keywords**: Compositional Zero-Shot Learning, Flow Matching, CLIP, Velocity Field Composition, Leakage-guided Augmentation
+**Keywords**: Compositional Zero-Shot Learning, Flow Matching, CLIP, Velocity Field Composition, Leakage-guided Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/flowcomposer_composable_flows_for_compositional_zeroshot_learning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/flowcomposer_composable_flows_for_compositional_zeroshot_learning/)  
 
 ## TL;DR
 

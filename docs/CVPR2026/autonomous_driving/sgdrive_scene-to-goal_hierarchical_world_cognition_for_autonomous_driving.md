@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9b5b85607dd9644a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGDrive: Scene-to-Goal Hierarchical World Cognition for Autonomous Driving  
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9b5b85607dd9644a
 **Code**: https://github.com/LogosRoboticsGroup/SGDrive  
 **Area**: Autonomous Driving / Multimodal VLM  
 **Keywords**: End-to-end driving, Vision-Language Model, World knowledge, Hierarchical Cognition, Diffusion Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/)  
 
 ## TL;DR  
 SGDrive explicitly injects a hierarchical world knowledge set of "scene geometry-key agents-short-term goals" into a Vision-Language Model (VLM). It uses a set of trainable `<world>` queries to predict current and future world states, then translates this knowledge into trajectories via a DiT diffusion planner, achieving SOTA on the NAVSIM camera-only track (PDMS 87.4, 91.1 after RL).  

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c539b254d55fb53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Floating No More: Object-Ground Reconstruction from a Single Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.18914](https://arxiv.org/abs/2407.18914)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-image 3D Reconstruction, Object-Ground Relationship, Pixel Height, Perspective Field, Shadow Generation
+**Keywords**: Single-image 3D Reconstruction, Object-Ground Relationship, Pixel Height, Perspective Field, Shadow Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/](https://en.papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/)  
 
 ## TL;DR
 The ORG framework is proposed to jointly model object 3D geometry, camera parameters, and the object-ground relationship from a single image for the first time. By predicting two compact dense representations—pixel height maps and perspective fields—it solves the problem of "floating/tilting" in reconstructed objects, significantly improving the realism of shadow generation and pose manipulation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87618257677f6c13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/satiredecoder_visual_cascaded_decoupling_for_enhancing_satirical_image_comprehen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/satiredecoder_visual_cascaded_decoupling_for_enhancing_satirical_image_comprehen/) for clean math rendering, diagrams, and cross-venue search.
+
 # SatireDecoder: Visual Cascaded Decoupling for Enhancing Satirical Image Comprehension
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.00582](https://arxiv.org/abs/2512.00582)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Satire understanding, multi-agent system, chain-of-thought reasoning, uncertainty analysis, hallucination mitigation
+**Keywords**: Satire understanding, multi-agent system, chain-of-thought reasoning, uncertainty analysis, hallucination mitigation  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/satiredecoder_visual_cascaded_decoupling_for_enhancing_satirical_image_comprehen/](https://en.papernotes.org/AAAI2026/multimodal_vlm/satiredecoder_visual_cascaded_decoupling_for_enhancing_satirical_image_comprehen/)  
 
 ## TL;DR
 This paper proposes SatireDecoder, a training-free framework that enhances deep semantic understanding of satirical images in MLLMs via multi-agent visual cascaded decoupling and uncertainty-guided CoT reasoning. On the YesBut dataset, it achieves improvements of 10%–40% across correctness, completeness, and faithfulness.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6a2b19d2288737c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Continuity of Image Tokens for Cross-Domain Few-Shot Learning
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2506.03110](https://arxiv.org/abs/2506.03110)  
 **Code**: [github.com/shuaiyi308/ReCIT](https://github.com/shuaiyi308/ReCIT)  
 **Area**: LLM Pre-training  
-**Keywords**: cross-domain few-shot, ViT, token continuity, spatial patterns, domain gap
+**Keywords**: cross-domain few-shot, ViT, token continuity, spatial patterns, domain gap  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/](https://en.papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/)  
 
 ## TL;DR
 It is discovered that disrupting the continuity of ViT image tokens (preventing smooth transitions between adjacent patch pixels) leads to a significant performance drop in the source domain but only a slight decrease in the target domain. This reveals that the large spatial patterns learned via token continuity are harder to transfer across domains. Based on this, a simple and effective method, ReCIT, is proposed to bridge the domain gap.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f02d307ab6e5a12c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Rank Test-Time Training for Pre-Trained Point Cloud Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Low-Rank_Test-Time_Training_for_Pre-Trained_Point_Cloud_Models_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Test-Time Training, Point Cloud Classification, LoRA, Masked Feature Alignment, Out-of-Distribution Robustness
+**Keywords**: Test-Time Training, Point Cloud Classification, LoRA, Masked Feature Alignment, Out-of-Distribution Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/](https://en.papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/)  
 
 ## TL;DR
 This paper proposes LoTT-PC, a lightweight test-time training framework for pre-trained point cloud models. By replacing full-parameter fine-tuning with LoRA-style Low-Rank Modulation Units and substituting reconstruction auxiliary heads with decoder-free "Masked Feature Alignment," it outperforms the SOTA by approximately 2.7% on average across three point cloud corruption benchmarks using single-step online updates.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9f95fe4fc1b51cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Diffusion Generalization with Weak-to-Strong Segmented Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Improving_Diffusion_Generalization_with_Weak-to-Strong_Segmented_Guidance_CVPR_2026_paper.html)  
 **Code**: https://github.com/Westlake-AGI-Lab/SGG  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Diffusion Guidance, Weak-to-Strong, CFG, AutoGuidance, Segmented Guidance
+**Keywords**: Diffusion Guidance, Weak-to-Strong, CFG, AutoGuidance, Segmented Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/](https://en.papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/)  
 
 ## TL;DR
 This paper unifies guidance methods in diffusion sampling under a "weak-to-strong (W2S)" perspective, categorizing them into "Condition-Dependent Guidance (CDG, e.g., CFG)" and "Condition-Agnostic Guidance (CAG, e.g., AG/SLG)". By characterizing their respective effective intervals through synthetic experiments, the authors propose **SGG (Segmented Guidance)**, which switches between the two guidance types based on noise levels. This principle is further migrated into the training objective to enhance the inherent generalization capabilities of guidance-free models.

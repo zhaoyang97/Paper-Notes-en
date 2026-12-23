@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 158a7e6e443761a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/lada_scalable_label-specific_clip_adapter_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/lada_scalable_label-specific_clip_adapter_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LADA: Scalable Label-Specific CLIP Adapter for Continual Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2505.23271](https://arxiv.org/abs/2505.23271)  
 **Code**: [MaolinLuo/LADA](https://github.com/MaolinLuo/LADA)  
 **Area**: CLIP Continual Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: CLIP, Continual Learning, Label-Specific Adapter, Feature Distillation, Class-Incremental Learning, Cross-Domain Incremental Learning
+**Keywords**: CLIP, Continual Learning, Label-Specific Adapter, Feature Distillation, Class-Incremental Learning, Cross-Domain Incremental Learning  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/lada_scalable_label-specific_clip_adapter_for_continual_learning/](https://en.papernotes.org/ICML2025/multimodal_vlm/lada_scalable_label-specific_clip_adapter_for_continual_learning/)  
 
 ## TL;DR
 

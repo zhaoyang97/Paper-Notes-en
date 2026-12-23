@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: beeba146d14dadbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shadows in the Code: Exploring the Risks and Defenses of LLM-based Multi-Agent Software Development Systems
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18467](https://arxiv.org/abs/2511.18467)  
 **Code**: [https://github.com/wxqkk0808/IMBIA](https://github.com/wxqkk0808/IMBIA)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Security, Malicious Code Injection, Software Development Agents, Adversarial Defense, Malware Families
+**Keywords**: Multi-Agent Security, Malicious Code Injection, Software Development Agents, Adversarial Defense, Malware Families  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/](https://en.papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/)  
 
 ## TL;DR
 The first systematic security analysis of LLM-based multi-agent software development systems (ChatDev/MetaGPT/AgentVerse): proposes the IMBIA attack framework covering two threat scenarios (malicious user + benign agents / benign user + malicious agent) and 12 malicious behaviors across 5 malware families, achieving an attack success rate (ASR) of up to 93% on ChatDev, with the Adv-IMBIA adversarial defense reducing ASR by 40–73%.

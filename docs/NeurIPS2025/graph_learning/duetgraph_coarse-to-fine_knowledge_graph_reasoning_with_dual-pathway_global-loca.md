@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d3c5b876dfdc99a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuetGraph: Coarse-to-Fine Knowledge Graph Reasoning with Dual-Pathway Global-Local Fusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.11229](https://arxiv.org/abs/2507.11229)  
 **Code**: [https://github.com/USTC-DataDarknessLab/DuetGraph](https://github.com/USTC-DataDarknessLab/DuetGraph)  
 **Area**: Graph Learning
-**Keywords**: Knowledge Graph Reasoning, Dual-Pathway Fusion, Coarse-to-Fine Optimization, Over-Smoothing, Graph Neural Networks
+**Keywords**: Knowledge Graph Reasoning, Dual-Pathway Fusion, Coarse-to-Fine Optimization, Over-Smoothing, Graph Neural Networks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/](https://en.papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/)  
 
 ## TL;DR
 DuetGraph proposes a dual-pathway (message passing + global attention) parallel fusion model and a coarse-to-fine reasoning optimization strategy. By separating rather than stacking local/global information processing, it mitigates score over-smoothing in KG reasoning, achieving SOTA on both inductive and transductive tasks with up to 8.7% MRR improvement and 1.8× training speedup.

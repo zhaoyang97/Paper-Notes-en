@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09e029349f7305bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/dos_distilling_observable_softmaps_of_zipfian_prototypes_for_self-supervised_poi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/dos_distilling_observable_softmaps_of_zipfian_prototypes_for_self-supervised_poi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DOS: Distilling Observable Softmaps of Zipfian Prototypes for Self-Supervised Point Representation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11465](https://arxiv.org/abs/2512.11465)  
 **Code**: None (pretrained weights released)  
 **Area**: Model Compression
-**Keywords**: Self-Supervised Learning, Point Cloud Representation, Self-Distillation, Long-Tail Distribution, Semantic Softmap
+**Keywords**: Self-Supervised Learning, Point Cloud Representation, Self-Distillation, Long-Tail Distribution, Semantic Softmap  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/dos_distilling_observable_softmaps_of_zipfian_prototypes_for_self-supervised_poi/](https://en.papernotes.org/AAAI2026/model_compression/dos_distilling_observable_softmaps_of_zipfian_prototypes_for_self-supervised_poi/)  
 
 ## TL;DR
 DOS is a framework that distills semantic softmaps exclusively over observable (unmasked) points, combined with Zipf-Sinkhorn regularization based on a Zipfian prior to handle the long-tail distribution of 3D semantics. It achieves state-of-the-art self-supervised learning performance on six 3D benchmarks, reaching 95% of supervised performance under linear probing.

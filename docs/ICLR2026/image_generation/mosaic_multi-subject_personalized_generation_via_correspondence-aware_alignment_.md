@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e25e941b0f1d3c17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOSAIC: Multi-Subject Personalized Generation via Correspondence-Aware Alignment and Disentanglement
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e25e941b0f1d3c17
 **Code**: [https://github.com/bytedance-fanqie-ai/MOSAIC](https://github.com/bytedance-fanqie-ai/MOSAIC)  
 **Area**: Image Generation / Multi-Subject Personalized Generation  
 **Keywords**: Multi-subject Personalized Generation, Semantic Correspondence, Attention Alignment, Attention Disentanglement, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/](https://en.papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/)  
 
 ## TL;DR
 MOSAIC reformulates multi-subject personalized generation as a "representation optimization" problem. By utilizing the SemAlign-MS dataset with dense semantic correspondence annotations, it employs an "Alignment Loss" to force point-to-point alignment between reference and target attention, and a "Disentanglement Loss" to push different subjects into orthogonal attention subspaces. This maintains high fidelity even with more than 4 reference subjects, avoiding the identity blending and attribute leakage collapse observed in existing methods beyond 3 subjects.

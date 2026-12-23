@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86956485acad6798
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskDiME: Adaptive Masked Diffusion for Precise and Efficient Visual Counterfactual Explanations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.18792](https://arxiv.org/abs/2602.18792)  
 **Code**: Coming soon  
 **Area**: Causal Inference  
-**Keywords**: Visual Counterfactual Explanations, Diffusion Models, Adaptive Masking, Explainable AI, Classifier Guidance
+**Keywords**: Visual Counterfactual Explanations, Diffusion Models, Adaptive Masking, Explainable AI, Classifier Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/](https://en.papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/)  
 
 ## TL;DR
 

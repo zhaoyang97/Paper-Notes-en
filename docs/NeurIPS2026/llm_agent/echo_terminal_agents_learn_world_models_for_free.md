@@ -14,13 +14,17 @@ tags:
   - "GRPO"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECHO: Terminal Agents Learn World Models for Free
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.24517](https://arxiv.org/abs/2605.24517)  
 **OpenReview**: [https://openreview.net/forum?id=9rkAbf5ICO](https://openreview.net/forum?id=9rkAbf5ICO)  
 **Area**: LLM Agent  
-**Keywords**: terminal agent, reinforcement learning, world models, auxiliary prediction, GRPO
+**Keywords**: terminal agent, reinforcement learning, world models, auxiliary prediction, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/](https://en.papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/)  
 
 ## TL;DR
 ECHO supplements GRPO's action loss by predicting terminal output already in each trajectory, without extra rollouts or a second actor forward pass; against matched GRPO runs, it roughly doubles TerminalBench-2.0 pass@1 for two base Qwen3 models.

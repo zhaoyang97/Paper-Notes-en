@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 865748b060e592a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/) for clean math rendering, diagrams, and cross-venue search.
+
 # BeNeRF: Neural Radiance Fields from a Single Blurry Image and Event Stream
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.02174](https://arxiv.org/abs/2407.02174)  
 **Code**: [wu-cvgl/BeNeRF](https://github.com/wu-cvgl/BeNeRF)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF, Event Camera, Motion Deblurring, novel view synthesis, Camera Motion Estimation, B-Spline
+**Keywords**: NeRF, Event Camera, Motion Deblurring, novel view synthesis, Camera Motion Estimation, B-Spline  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/](https://en.papernotes.org/ECCV2024/3d_reconstruction/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/)  
 
 ## TL;DR
 

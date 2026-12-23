@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1505bee93c0c3bb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoftCFG: Uncertainty-guided Stable Guidance for Visual Autoregressive Model
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G7tqQ5Upcs](https://openreview.net/forum?id=G7tqQ5Upcs)  
 **Code**: Available (The paper states core code is open-sourced)  
 **Area**: Diffusion Models / Image Generation / Visual Autoregression  
-**Keywords**: Visual Autoregression, Classifier-Free Guidance, Uncertainty, Inference Guidance, Training-free
+**Keywords**: Visual Autoregression, Classifier-Free Guidance, Uncertainty, Inference Guidance, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/](https://en.papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/)  
 
 ## TL;DR
 To address the "guidance diminishing" and "over-guidance" issues in Visual Autoregressive (AR) models using CFG, SoftCFG applies weighted perturbations to the value cache of the unconditional branch based on the confidence of each generated token and constrains cumulative perturbations with "Step-Normalization." This training-free and architecture-agnostic approach improves the FID of AR models on ImageNet 256×256 from 1.37 to 1.27, setting a new SOTA for AR models.

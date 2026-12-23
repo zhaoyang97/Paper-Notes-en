@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be8def8357838d40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/how_to_lose_inherent_counterfactuality_in_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/how_to_lose_inherent_counterfactuality_in_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Lose Inherent Counterfactuality in Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2kutK2Y8Sv](https://openreview.net/forum?id=2kutK2Y8Sv)  
 **Code**: None  
 **Area**: Reinforcement Learning / Robust Reinforcement Learning  
-**Keywords**: Counterfactual value, Robust Reinforcement Learning, Local invariance, Q-value estimation, Adversarial training
+**Keywords**: Counterfactual value, Robust Reinforcement Learning, Local invariance, Q-value estimation, Adversarial training  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/how_to_lose_inherent_counterfactuality_in_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/how_to_lose_inherent_counterfactuality_in_reinforcement_learning/)  
 
 ## TL;DR
 

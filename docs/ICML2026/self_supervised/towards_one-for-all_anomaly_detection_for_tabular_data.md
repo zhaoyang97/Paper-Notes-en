@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 359d35067f709e7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/towards_one-for-all_anomaly_detection_for_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/towards_one-for-all_anomaly_detection_for_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards One-for-All Anomaly Detection for Tabular Data
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.14407](https://arxiv.org/abs/2603.14407)  
 **Code**: https://github.com/Shiy-Li/OFA-TAD  
 **Area**: Self-supervised / Anomaly Detection  
-**Keywords**: Tabular Anomaly Detection, One-for-All, Multi-view Distance, Mixture of Experts, Pseudo-anomaly Synthesis
+**Keywords**: Tabular Anomaly Detection, One-for-All, Multi-view Distance, Mixture of Experts, Pseudo-anomaly Synthesis  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/towards_one-for-all_anomaly_detection_for_tabular_data/](https://en.papernotes.org/ICML2026/self_supervised/towards_one-for-all_anomaly_detection_for_tabular_data/)  
 
 ## TL;DR
 OFA-TAD is proposed: using "neighbor distance" as a cross-domain universal anomaly cue, multi-view distance representations are extracted from metric spaces induced by various feature transformations. These are adaptively fused using a Mixture of Experts (MoE) gating mechanism. After a single training phase, the model generalizes directly to unseen tabular datasets for anomaly detection without any target-domain fine-tuning.

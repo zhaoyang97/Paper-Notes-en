@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecd21c3a7b1a3f68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Efficient Optimizer Design for LLM via Structured Fisher Approximation with a Low-Rank Extension
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KUFZXdem5R](https://openreview.net/forum?id=KUFZXdem5R)  
 **Code**: None  
 **Area**: LLM Efficiency / Optimizer Design  
-**Keywords**: Fisher Information Matrix, Memory-efficient Optimizer, Natural Gradient, Low-rank Extension, LLaMA Pre-training
+**Keywords**: Fisher Information Matrix, Memory-efficient Optimizer, Natural Gradient, Low-rank Extension, LLaMA Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/](https://en.papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/)  
 
 ## TL;DR
 This paper provides a unified interpretation of optimizers such as Adam, Shampoo, and SOAP as "optimal Frobenius approximations of the Fisher Information Matrix (FIM) under different structural assumptions." Based on this, two design principles—structure selection and low-rank extension—are proposed, leading to two new memory-efficient optimizers: RACS and Alice. In LLaMA pre-training (up to 1.3B), these optimizers converge over 2$\times$ faster than Adam with almost no additional VRAM overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 402462e448eb01bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Graph Meta-Network for Learning on Kolmogorov–Arnold Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ONpyYavBqR](https://openreview.net/forum?id=ONpyYavBqR)  
 **Code**: https://github.com/BarSGuy/KAN-Graph-Metanetwork  
 **Area**: Graph Learning / Weight-Space Learning / Kolmogorov–Arnold Networks  
-**Keywords**: Weight-space models, KAN, Graph meta-networks, Permutation symmetry, Equivariant GNNs
+**Keywords**: Weight-space models, KAN, Graph meta-networks, Permutation symmetry, Equivariant GNNs  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/](https://en.papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/)  
 
 ## TL;DR
 This paper demonstrates that Kolmogorov–Arnold Networks (KAN) share the same neuron permutation symmetries as MLPs. Based on this, it encodes trained KANs into "KAN-graphs" (where nodes represent neurons and edges carry parameters of 1D functions). It proposes WS-KAN, the first weight-space architecture designed for KANs using a bidirectional message-passing GNN, which significantly outperforms symmetry-agnostic baselines in tasks such as accuracy prediction, INR classification, and pruning mask prediction.

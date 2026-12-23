@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b49e519e2c3c279a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/re-evaluating_continual_vqa_toward_fair_and_robust_evaluation_for_multimodal_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/re-evaluating_continual_vqa_toward_fair_and_robust_evaluation_for_multimodal_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Re-evaluating Continual VQA: Toward Fair and Robust Evaluation for Multimodal Continual Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Re-evaluating_Continual_VQA_Toward_Fair_and_Robust_Evaluation_for_Multimodal_CVPR_2026_paper.html)  
 **Code**: https://github.com/Zi-Jian-Gao/MaDQ  
 **Area**: Multimodal VLM  
-**Keywords**: Continual Learning, Visual Question Answering, Benchmark Debiasing, Knowledge Distillation, Parameter-Efficient
+**Keywords**: Continual Learning, Visual Question Answering, Benchmark Debiasing, Knowledge Distillation, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/re-evaluating_continual_vqa_toward_fair_and_robust_evaluation_for_multimodal_con/](https://en.papernotes.org/CVPR2026/multimodal_vlm/re-evaluating_continual_vqa_toward_fair_and_robust_evaluation_for_multimodal_con/)  
 
 ## TL;DR
 This paper identifies two structural flaws in existing Continual VQA benchmarks: "cross-task shared answer vocabularies" and "identical in-task train/test answer distributions," which lead to overestimating anti-forgetting capabilities. Consequently, the authors reconstruct the UCo-VQA benchmark, which enforces token-wise mutually exclusive answer spaces and introduces in-task distribution shifts. Simultaneously, they propose MaDQ—a parameter-efficient method that replays only historical questions combined with dual-layer distillation and image-text matching regularization—achieving SOTA results in these debiased and more challenging settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e960b2c19a93c9fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/pursuing_temporal-consistent_video_virtual_try-on_via_dynamic_pose_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/pursuing_temporal-consistent_video_virtual_try-on_via_dynamic_pose_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pursuing Temporal-Consistent Video Virtual Try-On via Dynamic Pose Interaction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.16980](https://arxiv.org/abs/2505.16980)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Video Virtual Try-On, Diffusion Models, Pose Interaction, Temporal Consistency, Attention Mechanism
+**Keywords**: Video Virtual Try-On, Diffusion Models, Pose Interaction, Temporal Consistency, Attention Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/pursuing_temporal-consistent_video_virtual_try-on_via_dynamic_pose_interaction/](https://en.papernotes.org/CVPR2025/image_generation/pursuing_temporal-consistent_video_virtual_try-on_via_dynamic_pose_interaction/)  
 
 ## TL;DR
 

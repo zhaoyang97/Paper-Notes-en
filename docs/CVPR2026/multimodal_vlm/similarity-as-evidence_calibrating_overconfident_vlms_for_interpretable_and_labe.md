@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 6e18b5ffcc215bfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Similarity-as-Evidence: Calibrating Overconfident VLMs for Interpretable and Label-Efficient Medical Active Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.18867](https://arxiv.org/abs/2602.18867)  
 **Code**: To be confirmed  
 **Area**: Multi-modal VLM  
-**Keywords**: Active Learning, Vision-Language Models, Uncertainty Quantification, Dirichlet Distribution, Evidential Deep Learning, Medical Image Classification, Calibration
+**Keywords**: Active Learning, Vision-Language Models, Uncertainty Quantification, Dirichlet Distribution, Evidential Deep Learning, Medical Image Classification, Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/](https://en.papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/)  
 
 ## TL;DR
 

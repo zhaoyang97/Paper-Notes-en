@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 1a9ee07c6a96cdb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuraLeaf: Neural Parametric Leaf Models with Shape and Deformation Disentanglement
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 1a9ee07c6a96cdb2
 - **Code**: [Project Page](https://neuraleaf-yang.github.io/)
 - **Area**: 3D Vision
 - **Keywords**: Neural parametric models, leaf modeling, shape and deformation disentanglement, skeleton-free skinning, 3D reconstruction
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/](https://en.papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/)
 
 ## TL;DR
 NeuraLeaf disentangles the 3D geometry of leaves into two latent spaces — a 2D base shape space and a 3D deformation space — leveraging large-scale 2D leaf image datasets to learn the shape space, proposes a skeleton-free skinning model to handle highly flexible leaf deformations, and introduces DeformLeaf, the first 3D dataset dedicated to leaf deformation modeling.

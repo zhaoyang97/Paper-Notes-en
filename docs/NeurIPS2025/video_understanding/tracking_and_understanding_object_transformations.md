@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3af07362af8cccca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/tracking_and_understanding_object_transformations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/tracking_and_understanding_object_transformations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracking and Understanding Object Transformations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04678](https://arxiv.org/abs/2511.04678)  
 **Code**: [Available](https://tubelet-graph.github.io)  
 **Area**: Video Understanding
-**Keywords**: object tracking, state change, video understanding, zero-shot, spatiotemporal segmentation
+**Keywords**: object tracking, state change, video understanding, zero-shot, spatiotemporal segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/tracking_and_understanding_object_transformations/](https://en.papernotes.org/NeurIPS2025/video_understanding/tracking_and_understanding_object_transformations/)  
 
 ## TL;DR
 

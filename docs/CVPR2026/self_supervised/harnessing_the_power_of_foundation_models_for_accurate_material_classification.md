@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca10a3c86b21526c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing the Power of Foundation Models for Accurate Material Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Harnessing_the_Power_of_Foundation_Models_for_Accurate_Material_Classification_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Self-supervised / Representation Learning  
-**Keywords**: Material Classification, Vision Foundation Models, Synthetic Data, Two-stream Fusion, DINOv2
+**Keywords**: Material Classification, Vision Foundation Models, Synthetic Data, Two-stream Fusion, DINOv2  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/](https://en.papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/)  
 
 ## TL;DR
 To address the scarcity of material classification labels, this paper constructs a balanced synthetic dataset of 21 categories using "diffusion model generation + semantic grounding auto-labeling." It then employs a two-stream fusion of "frozen DINOv2 vision stream + GPT-4v/CLIP language stream" for classification. It achieves 89% accuracy on FMD, outperforming the dedicated SOTA (MatSim) by 33%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b067cb7d58e90c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneVerse: Scaling 3D Vision-Language Learning for Grounded Scene Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.09340](https://arxiv.org/abs/2401.09340)  
 **Code**: [https://scene-verse.github.io](https://scene-verse.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D vision-language, data scaling, grounded scene understanding, contrastive learning, pre-training
+**Keywords**: 3D vision-language, data scaling, grounded scene understanding, contrastive learning, pre-training  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/](https://en.papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/)  
 
 ## TL;DR
 This paper proposes the first million-scale 3D vision-language dataset, SceneVerse (68K indoor scenes + 2.5M scene-language pairs), and introduces GPS, a multi-level contrastive pre-training framework, achieving SOTA results in 3D visual grounding and QA tasks, as well as zero-shot transfer capabilities.

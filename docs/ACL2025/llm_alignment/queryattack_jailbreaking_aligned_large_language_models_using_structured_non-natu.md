@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 271400b434b86259
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/queryattack_jailbreaking_aligned_large_language_models_using_structured_non-natu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/queryattack_jailbreaking_aligned_large_language_models_using_structured_non-natu/) for clean math rendering, diagrams, and cross-venue search.
+
 # QueryAttack: Jailbreaking Aligned Large Language Models Using Structured Non-natural Query Language
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.09723](https://arxiv.org/abs/2502.09723)  
 **Code**: [https://github.com/horizonsinzqs/QueryAttack](https://github.com/horizonsinzqs/QueryAttack)  
 **Area**: LLM Alignment / Jailbreak Attack  
-**Keywords**: Jailbreak Attack, Structured Query, Programming Language, Safety Alignment, Black-Box Attack
+**Keywords**: Jailbreak Attack, Structured Query, Programming Language, Safety Alignment, Black-Box Attack  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/queryattack_jailbreaking_aligned_large_language_models_using_structured_non-natu/](https://en.papernotes.org/ACL2025/llm_alignment/queryattack_jailbreaking_aligned_large_language_models_using_structured_non-natu/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: 27a42a26b055baf1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Zg9n4ZJAHg](https://openreview.net/forum?id=Zg9n4ZJAHg)  
 **Code**: [https://github.com/alex-rbch/private-contextual-bandits](https://github.com/alex-rbch/private-contextual-bandits)  
 **Area**: Reinforcement Learning  
-**Keywords**: Contextual Bandits, Policy Optimization, Differential Privacy, Offline Regression Oracle, Regret Bounds
+**Keywords**: Contextual Bandits, Policy Optimization, Differential Privacy, Offline Regression Oracle, Regret Bounds  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/](https://en.papernotes.org/ICLR2027/reinforcement_learning/vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch/)  
 
 ## TL;DR
 This paper proves that vanilla exponential-weights policy optimization driven by an offline regression oracle achieves near-optimal $\widetilde{O}(\sqrt{AT\log(|\mathcal{F}|/\delta)})$ regret in stochastic contextual bandits without explicit exploration bonuses, and combines geometric batching with single-use private regression to protect the entire sequence of released predictors and policies with no cross-epoch privacy composition cost.

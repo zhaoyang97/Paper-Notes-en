@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5231f5147589f36d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/vision-language_model_ip_protection_via_prompt-based_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/vision-language_model_ip_protection_via_prompt-based_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Model IP Protection via Prompt-based Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02393](https://arxiv.org/abs/2503.02393)  
 **Code**: [https://github.com/LyWang12/IP-CLIP](https://github.com/LyWang12/IP-CLIP)  
 **Area**: Multimodal VLM  
-**Keywords**: IP Protection, CLIP, Prompt Learning, Domain Generalization Restriction, Non-transferable Learning
+**Keywords**: IP Protection, CLIP, Prompt Learning, Domain Generalization Restriction, Non-transferable Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/vision-language_model_ip_protection_via_prompt-based_learning/](https://en.papernotes.org/CVPR2025/multimodal_vlm/vision-language_model_ip_protection_via_prompt-based_learning/)  
 
 ## TL;DR
 

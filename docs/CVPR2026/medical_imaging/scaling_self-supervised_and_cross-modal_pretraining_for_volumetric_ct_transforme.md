@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cac6446f716a56d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPECTRE: Scaling Self-Supervised and Cross-Modal Pretraining for Volumetric CT Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Claessens_Scaling_Self-Supervised_and_Cross-Modal_Pretraining_for_Volumetric_CT_Transformers_CVPR_2026_paper.html)  
 **Code**: https://github.com/cclaess/SPECTRE  
 **Area**: Medical Imaging / 3D Vision / Self-supervised / Multimodal VLM  
-**Keywords**: CT Foundation Model, 3D Vision Transformer, Self-supervised, Vision-language alignment, Geometry-aware
+**Keywords**: CT Foundation Model, 3D Vision Transformer, Self-supervised, Vision-language alignment, Geometry-aware  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/](https://en.papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/)  
 
 ## TL;DR
 SPECTRE is a **pure Transformer-based volumetric CT foundation model**. It addresses three core challenges of volumetric CT—"cubic token explosion, geometric anisotropy, and weak/noisy clinical supervision"—through anisotropic 3D tokenization, a two-level (local/global) ViT, and 3D RoPE. Utilizing a two-stage pretraining pipeline of "DINOv3 SSL → SigLIP Vision-Language Alignment" with **only public CT data**, SPECTRE outperforms existing CT foundation models in biomarker classification, segmentation, and cross-modal retrieval.

@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 2379120776e62298
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Prediction Policy 2: Predict Better, Act Better
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 2379120776e62298
 **OpenReview**: [https://openreview.net/forum?id=puc8b9cUyy](https://openreview.net/forum?id=puc8b9cUyy)  
 **Code**: [https://github.com/roboterax/video-prediction-policy-2](https://github.com/roboterax/video-prediction-policy-2)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: world action model, video prediction policy, robotic manipulation, consistency distillation, zero-shot generalization
+**Keywords**: world action model, video prediction policy, robotic manipulation, consistency distillation, zero-shot generalization  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/](https://en.papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/)  
 
 ## TL;DR
 VPP2 continues pretraining a 14B video foundation model on event-level manipulation videos with detailed disambiguating captions, distills it into a single-step fixed-horizon visual planner, and attaches a LoRA-protected MoT action expert, outperforming Cosmos3-64B by 11.0 percentage points on instruction-following video prediction, reaching 58.5% zero-shot success on real-world ALOHA, and setting new highs on LIBERO-Pro, LIBERO-OOD, and RoboDojo.

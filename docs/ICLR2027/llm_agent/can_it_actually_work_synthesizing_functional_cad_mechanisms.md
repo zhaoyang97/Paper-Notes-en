@@ -14,6 +14,9 @@ content_hash: 8cfb2c06fd16f980
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/can_it_actually_work_synthesizing_functional_cad_mechanisms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/can_it_actually_work_synthesizing_functional_cad_mechanisms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can It Actually Work? Synthesizing Functional CAD Mechanisms
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=zHRDZOCIpD](https://openreview.net/forum?id=zHRDZOCIpD)  
 **Paper**: [https://thegenlab.ai/funcad/](https://thegenlab.ai/funcad/)  
 **Area**: LLM Agent  
-**Keywords**: Functional CAD Design, Physical Simulation Verification, LLM Agent Harness, Candidate-Specific Test Binding, Mechanical Synthesis
+**Keywords**: Functional CAD Design, Physical Simulation Verification, LLM Agent Harness, Candidate-Specific Test Binding, Mechanical Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/can_it_actually_work_synthesizing_functional_cad_mechanisms/](https://en.papernotes.org/ICLR2027/llm_agent/can_it_actually_work_synthesizing_functional_cad_mechanisms/)  
 
 ## TL;DR
 This paper formulates functional CAD design, introduces FunCADBench spanning 46 mechanism families, and proposes FunCAD-Harness—an agentic loop that dynamically binds fixed abstract physical test templates to candidate CAD assemblies and feeds structured simulation diagnostics back for revision, lifting whole-task completion from 8/46 to 22/46 for GPT-6 Astra and from 10/46 to 19/46 for Grok 4.6 (reaching 36/46 with multi-attempt history).

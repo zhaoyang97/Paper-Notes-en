@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: caea2049290f429b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Atomic LLM: A Fine-Grained Information Retrieval Evaluation Benchmark for Language Models
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM Evaluation / Information Retrieval  
-**Keywords**: Fine-grained evaluation, Information Retrieval, Atomic Facts, Language Model Benchmark, Fact-checking
+**Keywords**: Fine-grained evaluation, Information Retrieval, Atomic Facts, Language Model Benchmark, Fact-checking  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/](https://en.papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/)  
 
 ## TL;DR
 This paper proposes the Atomic LLM benchmark, which decomposes information retrieval evaluation into atomic-level fact retrieval tasks. It evaluates the information retrieval capabilities of LLMs across multiple dimensions, including factual precision, source attribution, and granularity coverage, revealing systematic deficiencies of existing LLMs in precise fact extraction.

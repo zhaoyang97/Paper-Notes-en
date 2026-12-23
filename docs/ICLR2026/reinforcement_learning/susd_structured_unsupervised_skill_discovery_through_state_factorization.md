@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81d9ddf5c9c6437a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/susd_structured_unsupervised_skill_discovery_through_state_factorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/susd_structured_unsupervised_skill_discovery_through_state_factorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SUSD: Structured Unsupervised Skill Discovery through State Factorization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01619](https://arxiv.org/abs/2602.01619)  
 **Code**: [https://github.com/hadi-hosseini/SUSD](https://github.com/hadi-hosseini/SUSD)  
 **Area**: Unsupervised Skill Discovery / Reinforcement Learning  
-**Keywords**: Unsupervised Skill Discovery, State Factorization, Distance Maximization, Curiosity-driven, Hierarchical Reinforcement Learning
+**Keywords**: Unsupervised Skill Discovery, State Factorization, Distance Maximization, Curiosity-driven, Hierarchical Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/susd_structured_unsupervised_skill_discovery_through_state_factorization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/susd_structured_unsupervised_skill_discovery_through_state_factorization/)  
 
 ## TL;DR
 

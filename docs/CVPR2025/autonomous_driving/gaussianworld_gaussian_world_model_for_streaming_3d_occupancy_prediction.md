@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb5b39eebe41e728
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/gaussianworld_gaussian_world_model_for_streaming_3d_occupancy_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/gaussianworld_gaussian_world_model_for_streaming_3d_occupancy_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianWorld: Gaussian World Model for Streaming 3D Occupancy Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10373](https://arxiv.org/abs/2412.10373)  
 **Code**: [https://github.com/zuosc19/GaussianWorld](https://github.com/zuosc19/GaussianWorld)  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: 3D Occupancy Prediction, World Model, 3D Gaussian Representation, Streaming Inference, Temporal Fusion
+**Keywords**: 3D Occupancy Prediction, World Model, 3D Gaussian Representation, Streaming Inference, Temporal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/gaussianworld_gaussian_world_model_for_streaming_3d_occupancy_prediction/](https://en.papernotes.org/CVPR2025/autonomous_driving/gaussianworld_gaussian_world_model_for_streaming_3d_occupancy_prediction/)  
 
 ## TL;DR
 

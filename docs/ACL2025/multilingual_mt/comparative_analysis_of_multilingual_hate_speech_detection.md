@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 189ce0edbd2e04cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparative Analysis of Multilingual Hate Speech Detection
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Hate Speech Detection, Multilingual NLP, Cross-lingual Transfer, Text Classification, Social Media Analysis
+**Keywords**: Hate Speech Detection, Multilingual NLP, Cross-lingual Transfer, Text Classification, Social Media Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/](https://en.papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/)  
 
 ## TL;DR
 This paper systematically compares the performance of various LLMs and pre-trained language models on multilingual hate speech detection tasks, revealing the key bottlenecks of cross-lingual transfer and proposing enhancement strategies for low-resource languages.

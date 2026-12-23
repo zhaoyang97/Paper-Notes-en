@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 219036e1db2948de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Muon's Spectral Design Benefits Generalization: A Study on Imbalanced Data
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 219036e1db2948de
 **Code**: TBD  
 **Area**: Optimization Theory / Generalization Analysis  
 **Keywords**: Muon, Shampoo, Spectral Gradient Descent, Implicit Regularization, Class Imbalance, Spectrum-aware Optimizers  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/](https://en.papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/)  
 
 ## TL;DR
 This paper abstracts Muon/Shampoo as Spectral Gradient Descent (SpecGD) and provides closed-form training trajectories on Gaussian mixture imbalanced data. It proves that SpecGD learns **all spectral components at the same rate** (whereas GD prioritizes principal components), thereby achieving superior worst-class/class-balanced generalization under early stopping. This reveals the mechanism through which Muon outperforms SGD on imbalanced datasets.

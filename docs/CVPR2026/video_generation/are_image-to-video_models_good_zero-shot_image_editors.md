@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2531eaee27482da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/are_image-to-video_models_good_zero-shot_image_editors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/are_image-to-video_models_good_zero-shot_image_editors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Image-to-Video Models Good Zero-Shot Image Editors?
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Are_Image-to-Video_Models_Good_Zero-Shot_Image_Editors_CVPR_2026_paper.html)  
 **Code**: Not provided in the paper  
 **Area**: Video Generation / Image Editing / Diffusion Models  
-**Keywords**: Image Editing, Image-to-Video Diffusion, Training-free, Temporal Priors, Chain-of-Thought Prompting
+**Keywords**: Image Editing, Image-to-Video Diffusion, Training-free, Temporal Priors, Chain-of-Thought Prompting  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/are_image-to-video_models_good_zero-shot_image_editors/](https://en.papernotes.org/CVPR2026/video_generation/are_image-to-video_models_good_zero-shot_image_editors/)  
 
 ## TL;DR
 This paper proposes IF-Edit, a **training-free** framework that directly utilizes pre-trained Image-to-Video (I2V) diffusion models as zero-shot image editors. By rewriting static editing instructions into "evolution over time" descriptions using Chain-of-Thought (CoT) prompting, employing Temporal Latent Dropout (TLD) to prune redundant frames for denoising acceleration, and using Self-Consistent Post-Refinement (SCPR) to select and regenerate a "static video" for clarity, IF-Edit demonstrates strong performance in non-rigid deformation and reasoning-based editing tasks.

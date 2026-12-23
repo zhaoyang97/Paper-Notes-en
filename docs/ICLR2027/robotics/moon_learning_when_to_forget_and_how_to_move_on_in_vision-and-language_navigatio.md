@@ -14,6 +14,9 @@ content_hash: 4b7aad736154a85c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOON: Learning When to Forget and How to Move On in Vision-and-Language Navigation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=enCg96m4Dp](https://openreview.net/forum?id=enCg96m4Dp)  
 **Code**: [https://github.com/AutoLab-SAI-SJTU/MOON](https://github.com/AutoLab-SAI-SJTU/MOON)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Vision-and-Language Navigation, Deviation Recovery, Behavioral Inertia, History Clearing, GRPO
+**Keywords**: Vision-and-Language Navigation, Deviation Recovery, Behavioral Inertia, History Clearing, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/](https://en.papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/)  
 
 ## TL;DR
 To overcome behavioral inertia—where retained visual history stops vision-and-language navigation (VLN) policies from turning after a route deviation—MOON attaches two lightweight LoRA modules (<1% extra parameters) to a frozen VLN policy: a conformal-calibrated deviation judge that decides when to clear history and a GRPO-trained recovery policy that learns how to recover, raising R2R-CE and RxR-CE success rates by 5.2 and 6.0 points and boosting zero-shot HM3D-OVON by 16.5 points without retraining.

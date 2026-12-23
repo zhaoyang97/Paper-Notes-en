@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b9222a35fcef374
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/stereoworld_geometry-aware_monocular-to-stereo_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/stereoworld_geometry-aware_monocular-to-stereo_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StereoWorld: Geometry-Aware Monocular-to-Stereo Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xing_StereoWorld_Geometry-Aware_Monocular-to-Stereo_Video_Generation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://ke-xing.github.io/StereoWorld/)  
 **Area**: Video Generation  
-**Keywords**: Monocular-to-Stereo, Video Diffusion, Geometry-Aware Regularization, Disparity/Depth Supervision, XR Stereo Video
+**Keywords**: Monocular-to-Stereo, Video Diffusion, Geometry-Aware Regularization, Disparity/Depth Supervision, XR Stereo Video  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/stereoworld_geometry-aware_monocular-to-stereo_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/stereoworld_geometry-aware_monocular-to-stereo_video_generation/)  
 
 ## TL;DR
 Ours directly "converts" a pre-trained monocular video diffusion model into a stereo video generator: using a minimalist conditioning approach by concatenating left and right views along the frame dimension, it forces the learning of authentic 3D structures through **disparity + depth dual geometry-aware regularization**. Combined with spatio-temporal tiling for high-resolution long videos and the first 11-million-frame stereo video dataset aligned with human Interpupillary Distance (IPD), it generates geometrically consistent right-eye views from arbitrary monocular videos end-to-end (PSNR 25.98 vs. StereoCrafter 23.04).

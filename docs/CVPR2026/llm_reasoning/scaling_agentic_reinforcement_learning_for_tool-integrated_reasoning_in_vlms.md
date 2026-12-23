@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bb9d66ff7865e84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Agentic Reinforcement Learning for Tool-Integrated Reasoning in VLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Scaling_Agentic_Reinforcement_Learning_for_Tool-Integrated_Reasoning_in_VLMs_CVPR_2026_paper.html)  
 **Code**: https://github.com/Lucanyc/VISTA-Gym  
 **Area**: LLM Reasoning / Multimodal VLM / Agent  
-**Keywords**: Tool-integrated reasoning, Visual agent, Reinforcement learning, GRPO, Training environment
+**Keywords**: Tool-integrated reasoning, Visual agent, Reinforcement learning, GRPO, Training environment  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/](https://en.papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/)  
 
 ## TL;DR
 This work proposes VISTA-Gym, a scalable training environment for visual tool agents (comprising 7 task categories, 13 datasets, and 26 standardized visual tools). Within this environment, the authors train VISTA-R1 using a "Behavioral Cloning (BC) warm-up + multi-round online GRPO" paradigm. This enables 8B-scale VLMs to dynamically select, invoke, and coordinate visual tools during reasoning, outperforming SOTA models of similar scale by 9.51%–18.72% across 11 reasoning-intensive VQA benchmarks.

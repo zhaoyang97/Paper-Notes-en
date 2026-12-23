@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92c50bf8f65170a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChatR1: Reinforcement Learning for Conversational Reasoning and Retrieval Augmented Question Answering
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.13312](https://arxiv.org/abs/2510.13312)  
 **Code**: https://github.com/SimonLupart/ChatR1  
 **Area**: Reinforcement Learning / Conversational RAG  
-**Keywords**: Conversational Question Answering, Retrieval-Augmented Generation, Intent Reward, PPO, Multi-turn Reasoning
+**Keywords**: Conversational Question Answering, Retrieval-Augmented Generation, Intent Reward, PPO, Multi-turn Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/](https://en.papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/)  
 
 ## TL;DR
 The authors extend "Search + Reasoning" RL frameworks (e.g., Search-R1 / R1-Searcher) from single-turn QA to **multi-turn conversational QA**. They propose ChatR1: a framework that jointly optimizes reasoning, searching, and answering end-to-end via PPO. It introduces an "intent-aware reward" using token-F1 between model-generated search queries and human-authored rewrites as a turn-level dense reward. ChatR1 outperforms ChatGPT/Claude using a 3B backbone across five CQA datasets and demonstrates significantly improved out-of-domain transfer capabilities.

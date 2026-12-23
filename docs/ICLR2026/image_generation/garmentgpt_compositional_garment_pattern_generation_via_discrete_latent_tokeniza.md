@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fc878187aee999d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/) for clean math rendering, diagrams, and cross-venue search.
+
 # GarmentGPT: Compositional Garment Pattern Generation via Discrete Latent Tokenization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fc878187aee999d6
 **Code**: [https://github.com/ChimerAI-MMLab/Garment-GPT](https://github.com/ChimerAI-MMLab/Garment-GPT)  
 **Area**: Garment Digitization / Structured Generation / Multimodal Generation  
 **Keywords**: Sewing Pattern Generation, RVQ-VAE, Discrete Tokenization, Vision-Language Model, Garment Digitization  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/](https://en.papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/)  
 
 ## TL;DR
 GarmentGPT quantizes the continuous boundary curves of sewing patterns into discrete codebook tokens using RVQ-VAE. It then enables a fine-tuned VLM to autoregressively "select words" to generate these tokens, transforming pattern generation from low-level coordinate regression into high-level symbolic compositional reasoning. The work is supported by a million-scale dataset of paired real human portraits and patterns.

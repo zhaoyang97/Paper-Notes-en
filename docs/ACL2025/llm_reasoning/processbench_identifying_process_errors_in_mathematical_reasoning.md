@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: daba4ded5457f076
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/processbench_identifying_process_errors_in_mathematical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/processbench_identifying_process_errors_in_mathematical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProcessBench: Identifying Process Errors in Mathematical Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.06559](https://arxiv.org/abs/2412.06559)  
 **Code**: [ProcessBench](https://github.com/QwenLM/ProcessBench)  
 **Area**: LLM Reasoning  
-**Keywords**: Mathematical Reasoning, Process Error Detection, Reward Model, Critic Model, Scalable Oversight
+**Keywords**: Mathematical Reasoning, Process Error Detection, Reward Model, Critic Model, Scalable Oversight  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/processbench_identifying_process_errors_in_mathematical_reasoning/](https://en.papernotes.org/ACL2025/llm_reasoning/processbench_identifying_process_errors_in_mathematical_reasoning/)  
 
 ## TL;DR
 

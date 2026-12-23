@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 02274a9751eeb892
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling the Thought, Watermarking the Answer: A Principle Semantic Guided Watermark for Reasoning Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 02274a9751eeb892
 **Code**: The paper claims the source code is available; see the original text for the repository link.  
 **Area**: LLM Security / Text Watermarking / Reasoning LLMs  
 **Keywords**: Text Watermarking, Reasoning LLMs, Chain-of-Thought, Semantic Guidance, KGW, Traceability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/](https://en.papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/)  
 
 ## TL;DR
 ReasonMark decouples the generation of reasoning LLMs into an perturbation-free "thought phase" and a watermarked "answer phase." It distills a Principal Semantic Vector (PSV) from the thought phase to dynamically adjust the watermark intensity of green-list tokens, enabling detectable and attack-resistant watermarks with almost no loss in reasoning accuracy.

@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 0d2dc15cb99e0fbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/volume_-_authentic_3d_video_calls_from_live_gaussian_splat_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/volume_-_authentic_3d_video_calls_from_live_gaussian_splat_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoluMe: Authentic 3D Video Calls from Live Gaussian Splat Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.21311](https://arxiv.org/abs/2507.21311)  
 **Area**: Human Understanding  
-**Keywords**: 3D video calling, Gaussian Splatting, monocular reconstruction, real-time 3D reconstruction, digital humans, video conferencing
+**Keywords**: 3D video calling, Gaussian Splatting, monocular reconstruction, real-time 3D reconstruction, digital humans, video conferencing  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/volume_-_authentic_3d_video_calls_from_live_gaussian_splat_prediction/](https://en.papernotes.org/ICCV2025/human_understanding/volume_-_authentic_3d_video_calls_from_live_gaussian_splat_prediction/)  
 
 ## TL;DR
 

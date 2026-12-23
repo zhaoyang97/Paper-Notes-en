@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64ecf7e9aef08730
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pusa V1.0: Unlocking Temporal Control in Pretrained Video Diffusion Models via Vectorized Timestep Adaptation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4adY8FepXg](https://openreview.net/forum?id=4adY8FepXg)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Vectorized Timestep, Video Diffusion, Image-to-Video, Temporal Control, LoRA Fine-tuning
+**Keywords**: Vectorized Timestep, Video Diffusion, Image-to-Video, Temporal Control, LoRA Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/](https://en.papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/)  
 
 ## TL;DR
 Pusa V1.0 replaces the single scalar timestep in pretrained video diffusion models with a frame-wise timestep vector. Through non-destructive Vectorized Timestep Adaptation and minimal LoRA fine-tuning, Wan-T2V gains zero-shot capabilities for image-to-video (I2V), start-end frame control, and video extension while preserving its text-to-video (T2V) quality, achieving performance on VBench-I2V comparable to Wan-I2V.

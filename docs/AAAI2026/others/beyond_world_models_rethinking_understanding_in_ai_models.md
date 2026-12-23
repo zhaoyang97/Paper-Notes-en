@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d18f4237a6016897
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/beyond_world_models_rethinking_understanding_in_ai_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/beyond_world_models_rethinking_understanding_in_ai_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond World Models: Rethinking Understanding in AI Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12239](https://arxiv.org/abs/2511.12239)  
 **Code**: None  
 **Area**: Other
-**Keywords**: World Models, AI Understanding, Philosophy of Science, Cognitive Science, Representation Learning
+**Keywords**: World Models, AI Understanding, Philosophy of Science, Cognitive Science, Representation Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/beyond_world_models_rethinking_understanding_in_ai_models/](https://en.papernotes.org/AAAI2026/others/beyond_world_models_rethinking_understanding_in_ai_models/)  
 
 ## TL;DR
 

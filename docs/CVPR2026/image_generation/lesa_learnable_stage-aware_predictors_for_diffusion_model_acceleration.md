@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: fabc3f495578cd14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # LESA: Learnable Stage-Aware Predictors for Diffusion Model Acceleration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20497](https://arxiv.org/abs/2602.20497)  
 **Area**: Image Generation / Diffusion Model Acceleration  
-**Keywords**: Diffusion Model Acceleration, Feature Caching, KAN, Stage-Aware, DiT, Text-to-Image, Text-to-Video
+**Keywords**: Diffusion Model Acceleration, Feature Caching, KAN, Stage-Aware, DiT, Text-to-Image, Text-to-Video  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/](https://en.papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/)  
 
 ## TL;DR
 The LESA framework is proposed, utilizing Kolmogorov-Arnold Networks (KAN) as learnable temporal predictors. By combining a multi-stage multi-expert architecture with a two-stage training strategy, it achieves $5\times$ acceleration on FLUX with only a $1.0\%$ quality degradation. On Qwen-Image, it achieves $6.25\times$ acceleration with a $20.2\%$ quality improvement over TaylorSeer, and on HunyuanVideo, it yields a $24.7\%$ PSNR improvement at $5\times$ acceleration.

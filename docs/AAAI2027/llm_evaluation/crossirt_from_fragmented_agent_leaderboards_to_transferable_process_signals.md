@@ -12,6 +12,9 @@ tags:
 content_hash: a22aaec9e8f49305
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_evaluation/crossirt_from_fragmented_agent_leaderboards_to_transferable_process_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_evaluation/crossirt_from_fragmented_agent_leaderboards_to_transferable_process_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: a22aaec9e8f49305
 **Code**: [https://github.com/Mckysse/CrossIRT](https://github.com/Mckysse/CrossIRT)  
 **Area**: LLM Evaluation  
 **Keywords**: agent evaluation, item response theory, process signals, cross-benchmark transfer  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_evaluation/crossirt_from_fragmented_agent_leaderboards_to_transferable_process_signals/](https://en.papernotes.org/AAAI2027/llm_evaluation/crossirt_from_fragmented_agent_leaderboards_to_transferable_process_signals/)  
 
 ## TL;DR
 

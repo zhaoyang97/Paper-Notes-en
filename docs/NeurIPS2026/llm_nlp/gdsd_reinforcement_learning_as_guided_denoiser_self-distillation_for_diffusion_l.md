@@ -13,6 +13,9 @@ tags:
   - "Training-Inference Mismatch"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDSD: Reinforcement Learning as Guided Denoiser Self-Distillation for Diffusion Language Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=WxO85pTOHz](https://openreview.net/forum?id=WxO85pTOHz)  
 **Code**: [https://github.com/GaryBall/GDSD](https://github.com/GaryBall/GDSD)  
 **Area**: LLM (Other)  
-**Keywords**: Diffusion Language Models, Reinforcement Learning, Denoiser Self-Distillation, Likelihood-Free Optimization, Training-Inference Mismatch
+**Keywords**: Diffusion Language Models, Reinforcement Learning, Denoiser Self-Distillation, Likelihood-Free Optimization, Training-Inference Mismatch  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/](https://en.papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/)  
 
 ## TL;DR
 Guided Denoiser Self-Distillation (GDSD) reformulates reinforcement learning for diffusion large language models as likelihood-free denoiser self-distillation from an advantage-guided teacher, eliminating training-inference mismatch bias and partition functions via token-level logit centralization.

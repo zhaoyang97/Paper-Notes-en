@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f90cd1630f6d4a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkyEvents: A Large-Scale Event-Enhanced UAV Dataset for Robust 3D Scene Reconstruction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dxHPqQindP](https://openreview.net/forum?id=dxHPqQindP)  
 **Code**: https://github.com/Anthony-ECPKN/SkyEvent (Available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Event Camera, UAV, 3D Scene Reconstruction, Multimodal Dataset, 3D Gaussian Splatting
+**Keywords**: Event Camera, UAV, 3D Scene Reconstruction, Multimodal Dataset, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/](https://en.papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/)  
 
 ## TL;DR
 This paper introduces SkyEvents, the first "Event + RGB + LiDAR" multimodal dataset for large-scale UAV 3D scene reconstruction (45 sequences, >8 hours, 0.72 km² point cloud). It proposes a Geometric Timestamp Alignment (GTA) module and a Region-level Event Rendering (RER) loss, demonstrating that incorporating the event modality significantly enhances the texture and geometric fidelity of 3DGS reconstruction under extreme conditions such as low light and motion blur.

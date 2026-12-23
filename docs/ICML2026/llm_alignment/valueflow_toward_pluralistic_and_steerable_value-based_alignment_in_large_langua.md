@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1879f07a547c91b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 1879f07a547c91b5
 **Code**: TBD  
 **Area**: RLHF / Value Alignment  
 **Keywords**: Value Alignment, Pluralism, Steerable Intensity, Ranking-based Evaluation, Hierarchical Embedding  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/](https://en.papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/)  
 
 ## TL;DR
 To address the challenges of LLMs being highly unstable at scoring absolute value intensities and unable to control the strength of value expression, this paper proposes VALUEFLOW—a unified framework connecting "extraction-evaluation-steering." Its core consists of a hierarchical value embedding space (HIVES), a value intensity database (VIDB) aggregated via Plackett–Luce ranking, and an anchor-ranking-based intensity evaluator. The study systematically characterizes the steerability of LLMs across 10 models and 4 value theories.

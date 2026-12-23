@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8a27988ef57efb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEASON: Mitigating Temporal Hallucination in Video Large Language Models via Self-Diagnostic Contrastive Decoding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SEASON_Mitigating_Temporal_Hallucination_in_Video_Large_Language_Models_via_CVPR_2026_paper.html)  
 **Code**: https://chriswu018.github.io/season/ (Project Page)  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Video Hallucination, Temporal Hallucination, Contrastive Decoding, Training-free, Per-token Diagnosis
+**Keywords**: Video Hallucination, Temporal Hallucination, Contrastive Decoding, Training-free, Per-token Diagnosis  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/](https://en.papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/)  
 
 ## TL;DR
 SEASON is a **training-free** decoding method for VideoLLMs. It constructs "temporally homogenized" hard negatives that disrupt temporal information while preserving spatial structure. A per-token self-diagnostic mechanism determines whether a token is prone to temporal or spatial hallucination, adaptively applying contrastive decoding. It outperforms all training-free methods on three hallucination benchmarks without degrading general video understanding capabilities.

@@ -13,13 +13,17 @@ date: 2026-11-30
 content_hash: 260200449mechanis
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Latent-CoT Models Think Step-by-Step? A Mechanistic Study on Sequential Reasoning Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.00449](https://arxiv.org/abs/2602.00449)  
 **Paper**: [arXiv](https://arxiv.org/abs/2602.00449)  
 **Area**: Mechanistic Interpretability  
-**Keywords**: Latent Chain-of-Thought, Mechanistic Interpretability, Sequential Reasoning, State Compression, Activation Patching
+**Keywords**: Latent Chain-of-Thought, Mechanistic Interpretability, Sequential Reasoning, State Compression, Activation Patching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/](https://en.papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/)  
 
 ## TL;DR
 Investigating the teacher-student self-distilled latent-CoT model (CODI) on strictly sequential polynomial iteration tasks with ground-truth intermediate states reveals a two-stream late-fusion mechanism on short horizons and a late-bottleneck compression on long horizons, with task algebraic compressibility formally governing the failure of latent rollouts under prime moduli.

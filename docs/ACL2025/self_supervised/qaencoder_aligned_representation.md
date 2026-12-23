@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03110cc5bbd5c56e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # QAEncoder: Towards Aligned Representation Learning in Question Answering Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.20434](https://arxiv.org/abs/2409.20434)  
 **Code**: [https://github.com/IAAR-Shanghai/QAEncoder](https://github.com/IAAR-Shanghai/QAEncoder)  
 **Area**: Self-supervised  
-**Keywords**: document-query alignment, training-free, conical distribution, document fingerprint, dense retrieval
+**Keywords**: document-query alignment, training-free, conical distribution, document fingerprint, dense retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/](https://en.papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/)  
 
 ## TL;DR
 Proposes QAEncoder, a training-free method that estimates the expected embedding of queries corresponding to a document as a proxy for the document representation, combined with a document fingerprint to maintain discriminability. This improves bge-large from 58.5 to 61.8 NDCG@10 on BEIR with zero additional storage or latency overhead.

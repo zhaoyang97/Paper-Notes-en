@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19ef09689b61b77a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/) for clean math rendering, diagrams, and cross-venue search.
+
 # What's the Plan? Metrics for Implicit Planning in LLMs and Their Application to Rhyme Generation and Question Answering
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20164](https://arxiv.org/abs/2601.20164)  
 **Code**: Available (included in supplementary material)  
 **Area**: LLM (Other)  
-**Keywords**: implicit planning, forward planning, backward planning, activation steering, rhyme generation
+**Keywords**: implicit planning, forward planning, backward planning, activation steering, rhyme generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/](https://en.papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/)  
 
 ## TL;DR
 This paper proposes the mean activation difference steering method and accompanying quantitative metrics. Through two case studies—rhyme generation and question answering—it systematically proves across 23 open models (1B-32B) that representations of target tokens (rhymes/answers) are formed at early sequence positions (forward planning) and causally influence the generation of intermediate tokens (backward planning). Implicit planning emerges in models as small as 1B, suggesting it is a universal mechanism rather than exclusive to large-scale models.

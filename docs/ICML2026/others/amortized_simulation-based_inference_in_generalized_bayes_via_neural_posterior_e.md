@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: f515865b03d7624d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/amortized_simulation-based_inference_in_generalized_bayes_via_neural_posterior_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/amortized_simulation-based_inference_in_generalized_bayes_via_neural_posterior_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Amortized Simulation-Based Inference in Generalized Bayes via Neural Posterior Estimation
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: f515865b03d7624d
 **Code**: https://github.com/Komorebiww/amortized-generalized-bayes  
 **Area**: Scientific Computing / Simulation-Based Inference  
 **Keywords**: simulation-based inference, generalized Bayes, power posterior, neural posterior estimation, SNIS  
+**Web**: [https://en.papernotes.org/ICML2026/others/amortized_simulation-based_inference_in_generalized_bayes_via_neural_posterior_e/](https://en.papernotes.org/ICML2026/others/amortized_simulation-based_inference_in_generalized_bayes_via_neural_posterior_e/)  
 
 ## TL;DR
 This paper amortizes the power posterior family in generalized Bayes into a single neural posterior estimator conditioned on both the observation $x$ and the temperature $\beta$. This allows posterior sampling for different observations and varying temperatures to be completed in a single forward pass, eliminating the need to run MCMC for every instance.

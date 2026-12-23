@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f1f9a9a3ac46bf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/blurry-edges_photon-limited_depth_estimation_from_defocused_boundaries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/blurry-edges_photon-limited_depth_estimation_from_defocused_boundaries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blurry-Edges: Photon-Limited Depth Estimation from Defocused Boundaries
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23606](https://arxiv.org/abs/2503.23606)  
 **Code**: [https://blurry-edges.qiguo.org/](https://blurry-edges.qiguo.org/)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Depth Estimation, Defocus Blur, Low-light, Image Representation, Depth from Defocus (DfD)
+**Keywords**: Depth Estimation, Defocus Blur, Low-light, Image Representation, Depth from Defocus (DfD)  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/blurry-edges_photon-limited_depth_estimation_from_defocused_boundaries/](https://en.papernotes.org/CVPR2025/depth_stereo/blurry-edges_photon-limited_depth_estimation_from_defocused_boundaries/)  
 
 ## TL;DR
 

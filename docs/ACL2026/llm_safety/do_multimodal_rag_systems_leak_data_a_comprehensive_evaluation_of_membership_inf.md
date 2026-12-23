@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 592fadb2fe4a8d6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/do_multimodal_rag_systems_leak_data_a_comprehensive_evaluation_of_membership_inf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/do_multimodal_rag_systems_leak_data_a_comprehensive_evaluation_of_membership_inf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Multimodal RAG Systems Leak Data? A Comprehensive Evaluation of Membership Inference and Image Caption Retrieval Attacks
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.17644](https://arxiv.org/abs/2601.17644)  
 **Code**: https://github.com/aliwister/mrag-attack-eval  
 **Area**: LLM Security / Privacy / Multimodal RAG  
-**Keywords**: Multimodal RAG, Membership Inference Attack, Image Caption Retrieval, Black-box Privacy, VLM
+**Keywords**: Multimodal RAG, Membership Inference Attack, Image Caption Retrieval, Black-box Privacy, VLM  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/do_multimodal_rag_systems_leak_data_a_comprehensive_evaluation_of_membership_inf/](https://en.papernotes.org/ACL2026/llm_safety/do_multimodal_rag_systems_leak_data_a_comprehensive_evaluation_of_membership_inf/)  
 
 ## TL;DR
 The authors provide the first systematic evaluation of privacy leakage risks in **image-driven multimodal RAG (mRAG)** systems. They demonstrate that a naive black-box text prompt combined with a single target image can achieve **MIA F1=0.993** and **caption exact-match=0.835** across 4 datasets and 3 VLMs. The attacks remain effective even when images undergo transformations such as cropping, masking, rotation, or noise. Key findings identify the relative position of the "target image vs. retrieved images" in the prompt and cross-modal reranking as critical mitigation levers.

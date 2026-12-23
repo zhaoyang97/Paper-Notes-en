@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c7a44087003706d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/designing_to_forget_deep_semi-parametric_models_for_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/designing_to_forget_deep_semi-parametric_models_for_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing to Forget: Deep Semi-parametric Models for Unlearning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22870](https://arxiv.org/abs/2603.22870)  
 **Code**: [github.com/amberyzheng/spm_unlearning](https://github.com/amberyzheng/spm_unlearning)  
 **Area**: Others (Machine Unlearning / AI Safety)  
-**Keywords**: Machine Unlearning, Semi-parametric Models, Test-time Deletion, Data Privacy, Diffusion Models
+**Keywords**: Machine Unlearning, Semi-parametric Models, Test-time Deletion, Data Privacy, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/designing_to_forget_deep_semi-parametric_models_for_unlearning/](https://en.papernotes.org/CVPR2026/llm_safety/designing_to_forget_deep_semi-parametric_models_for_unlearning/)  
 
 ## TL;DR
 This paper proposes the "Designing to Forget" philosophy, introducing a family of Deep Semi-parametric Models (SPM). By simply removing training samples at inference time without modifying model weights, SPM reduces the prediction gap compared to retraining baselines by 11% on ImageNet and accelerates unlearning by more than 10x.

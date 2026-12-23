@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2164e21144e8abbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/quept_quantized_elastic_precision_transformers_with_one-shot_calibration_for_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/quept_quantized_elastic_precision_transformers_with_one-shot_calibration_for_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuEPT: Quantized Elastic Precision Transformers with One-Shot Calibration for Multi-Bit Switching
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.12609](https://arxiv.org/abs/2602.12609)  
 **Code**: [https://github.com/xuke225/QuEPT](https://github.com/xuke225/QuEPT)  
 **Area**: Model Compression
-**Keywords**: Elastic Precision Quantization, Post-Training Quantization, Multi-Bit Switching, Cascaded LoRA, Token Merging
+**Keywords**: Elastic Precision Quantization, Post-Training Quantization, Multi-Bit Switching, Cascaded LoRA, Token Merging  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/quept_quantized_elastic_precision_transformers_with_one-shot_calibration_for_mul/](https://en.papernotes.org/AAAI2026/model_compression/quept_quantized_elastic_precision_transformers_with_one-shot_calibration_for_mul/)  
 
 ## TL;DR
 QuEPT is an elastic precision quantization framework that enables real-time switching among arbitrary predefined bit-widths on ViT/LLM/MLLM after a single calibration pass, via two core modules—Multi-Bit Token Merging and Multi-Bit Cascaded LoRA—achieving performance on par with or exceeding single-bit-width SOTA PTQ methods.

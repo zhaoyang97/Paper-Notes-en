@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a625b3d3eda6d7b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # InvisibleInk: High-Utility and Low-Cost Text Generation with Differential Privacy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.02974](https://arxiv.org/abs/2507.02974)  
 **Code**: [cerai-iitm/invisibleink](https://github.com/cerai-iitm/invisibleink)  
 **Area**: AI Safety
-**Keywords**: differential privacy, text generation, exponential mechanism, LLM decoding, privacy-preserving inference
+**Keywords**: differential privacy, text generation, exponential mechanism, LLM decoding, privacy-preserving inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/](https://en.papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/)  
 
 ## TL;DR
 This paper proposes InvisibleInk, a framework that reduces the computational cost of differentially private long-text generation by more than 8× through two innovations—differential clipping (DClip) for isolating sensitive information and Top-$k^+$ truncated sampling—achieving, for the first time, high-quality private text generation with only 4–8× overhead over non-private generation.

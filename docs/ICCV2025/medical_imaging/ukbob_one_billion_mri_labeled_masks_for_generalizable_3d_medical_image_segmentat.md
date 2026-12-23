@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0944744c201bbff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # UKBOB: One Billion MRI Labeled Masks for Generalizable 3D Medical Image Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.06908](https://arxiv.org/abs/2504.06908)  
 **Code**: [https://emmanuelleb985.github.io/ukbob](https://emmanuelleb985.github.io/ukbob)  
 **Area**: Medical Image Segmentation / Foundation Models / Datasets
-**Keywords**: Medical image segmentation, UK Biobank, large-scale dataset, automated annotation quality control, test-time adaptation
+**Keywords**: Medical image segmentation, UK Biobank, large-scale dataset, automated annotation quality control, test-time adaptation  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/](https://en.papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/)  
 
 ## TL;DR
 

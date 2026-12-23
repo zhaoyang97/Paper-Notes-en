@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e8f99da35df657a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/machine_mental_imagery_empower_multimodal_reasoning_with_latent_visual_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/machine_mental_imagery_empower_multimodal_reasoning_with_latent_visual_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Machine Mental Imagery: Empower Multimodal Reasoning with Latent Visual Tokens
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Machine_Mental_Imagery_Empower_Multimodal_Reasoning_with_Latent_Visual_Tokens_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / Multimodal Reasoning  
-**Keywords**: Latent visual tokens, interleaved reasoning, mental imagery, spatial reasoning, two-stage training
+**Keywords**: Latent visual tokens, interleaved reasoning, mental imagery, spatial reasoning, two-stage training  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/machine_mental_imagery_empower_multimodal_reasoning_with_latent_visual_tokens/](https://en.papernotes.org/CVPR2026/vlm_reasoning/machine_mental_imagery_empower_multimodal_reasoning_with_latent_visual_tokens/)  
 
 ## TL;DR
 This paper proposes the **Mirage** framework, enabling VLMs to treat their own hidden states as "latent visual tokens" and directly append them into text sequences during decoding. This allows interleaved multimodal reasoning without generating any actual pixel-level images. Combined with a two-stage fine-tuning approach of "first visual grounding, then textual relaxation" and reinforcement learning (RL), Mirage consistently outperforms pure-text decoding and explicit image-generation baselines across multiple benchmarks such as spatial planning, jigsaw puzzles, and spatial relations.

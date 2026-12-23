@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa53004dbd740b4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/gifi_gender_fairness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/gifi_gender_fairness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gender Inclusivity Fairness Index (GIFI): A Multilevel Framework
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.15568](https://arxiv.org/abs/2506.15568)  
 **Code**: [https://github.com/ZhengyangShan/GIFI](https://github.com/ZhengyangShan/GIFI)  
 **Area**: Safety  
-**Keywords**: gender fairness, non-binary pronouns, LLM evaluation, inclusivity index, neopronouns
+**Keywords**: gender fairness, non-binary pronouns, LLM evaluation, inclusivity index, neopronouns  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/gifi_gender_fairness/](https://en.papernotes.org/ACL2025/llm_safety/gifi_gender_fairness/)  
 
 ## TL;DR
 

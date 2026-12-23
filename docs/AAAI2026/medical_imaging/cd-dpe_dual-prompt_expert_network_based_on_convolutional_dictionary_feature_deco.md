@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 044918425ad2529d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/cd-dpe_dual-prompt_expert_network_based_on_convolutional_dictionary_feature_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/cd-dpe_dual-prompt_expert_network_based_on_convolutional_dictionary_feature_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # CD-DPE: Dual-Prompt Expert Network Based on Convolutional Dictionary Feature Decoupling for Multi-Contrast MRI Super-Resolution
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14014](https://arxiv.org/abs/2511.14014)  
 **Code**: [Available](https://github.com/xianming-gu/CD-DPE)  
 **Area**: Medical Imaging
-**Keywords**: Multi-contrast MRI super-resolution, convolutional dictionary, feature decoupling, dual-prompt, expert network
+**Keywords**: Multi-contrast MRI super-resolution, convolutional dictionary, feature decoupling, dual-prompt, expert network  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/cd-dpe_dual-prompt_expert_network_based_on_convolutional_dictionary_feature_deco/](https://en.papernotes.org/AAAI2026/medical_imaging/cd-dpe_dual-prompt_expert_network_based_on_convolutional_dictionary_feature_deco/)  
 
 ## TL;DR
 

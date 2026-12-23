@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: c0f09e92924223aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Latent Embeddings with Sparse Linear Concept Cones (SLiCC)
 
 **Conference**: ICLR 2027  
 **arXiv**: [2508.20322](https://arxiv.org/abs/2508.20322)  
 **OpenReview**: [https://openreview.net/forum?id=EmKx9dIbAs](https://openreview.net/forum?id=EmKx9dIbAs)  
 **Area**: Interpretability  
-**Keywords**: Concept Disentanglement, Sparse Dictionary Learning, Concept Cones, Concept-Filtered Retrieval, Representation Interpretability
+**Keywords**: Concept Disentanglement, Sparse Dictionary Learning, Concept Cones, Concept-Filtered Retrieval, Representation Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/](https://en.papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/)  
 
 ## TL;DR
 This paper introduces Sparse Linear Concept Cones (SLiCC), a non-negative group-sparse dictionary learning and autoencoder framework that decomposes pretrained CLIP and DINOv2 image embeddings into concept-specific convex cones, substantially improving both coarse and unseen fine-grained concept-filtered retrieval while enabling concept deletion, cross-image recombination, and conditional generation.

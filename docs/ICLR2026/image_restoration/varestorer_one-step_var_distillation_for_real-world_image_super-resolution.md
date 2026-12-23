@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b66661aa4c82655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # VARestorer: One-Step VAR Distillation for Real-World Image Super-Resolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T2Oihh7zN8](https://openreview.net/forum?id=T2Oihh7zN8)  
 **Code**: https://github.com/EternalEvan/VARestorer  
 **Area**: Image Restoration / Real-World Super-Resolution / Visual Autoregressive Models / Model Distillation  
-**Keywords**: Real-ISR, VAR, Distribution Matching Distillation, One-Step Inference, Cross-Scale Condition
+**Keywords**: Real-ISR, VAR, Distribution Matching Distillation, One-Step Inference, Cross-Scale Condition  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/](https://en.papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/)  
 
 ## TL;DR
 A pre-trained text-to-image Visual Autoregressive (VAR) model is distilled into a one-step real-world super-resolution model via token-level distribution matching. Combined with a cross-scale pyramid condition to fully utilize low-quality input information, it achieves 72.32 MUSIQ / 0.7669 CLIPIQA on DIV2K-Val by fine-tuning only 1.2% of the parameters, while accelerating inference by approximately 10x.

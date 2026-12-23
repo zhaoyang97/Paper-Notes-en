@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 35ff31145c97c977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMPED: Adaptive Multi-objective Projection for balancing Exploration and skill Diversification
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 35ff31145c97c977
 **Code**: [https://github.com/Cho-Geonwoo/amped](https://github.com/Cho-Geonwoo/amped)  
 **Area**: Reinforcement Learning / Skill Discovery  
 **Keywords**: Unsupervised skill learning, gradient surgery, exploration-diversity balance, skill selector, multi-objective RL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/](https://en.papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/)  
 
 ## TL;DR
 The AMPED framework is proposed to balance gradient conflicts between exploration (Entropy + RND) and skill diversity (AnInfoNCE) using gradient surgery (PCGrad) during the skill pre-training phase. In the fine-tuning phase, an SAC-based skill selector adaptively chooses optimal skills. The method outperforms SBRL baselines such as DIAYN, CeSD, and CIC on Maze and URLB benchmarks.

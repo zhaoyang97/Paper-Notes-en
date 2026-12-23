@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24689e6c7aae363f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/depth_stereo/jasmine_harnessing_diffusion_prior_for_self-supervised_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/depth_stereo/jasmine_harnessing_diffusion_prior_for_self-supervised_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jasmine: Harnessing Diffusion Prior for Self-Supervised Depth Estimation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.15905](https://arxiv.org/abs/2503.15905)  
 **Code**: Available (Project Page)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Self-supervised depth estimation, Stable Diffusion, diffusion prior, Mix-Batch Image Reconstruction, Scale-Shift GRU
+**Keywords**: Self-supervised depth estimation, Stable Diffusion, diffusion prior, Mix-Batch Image Reconstruction, Scale-Shift GRU  
+**Web**: [https://en.papernotes.org/NeurIPS2025/depth_stereo/jasmine_harnessing_diffusion_prior_for_self-supervised_depth_estimation/](https://en.papernotes.org/NeurIPS2025/depth_stereo/jasmine_harnessing_diffusion_prior_for_self-supervised_depth_estimation/)  
 
 ## TL;DR
 

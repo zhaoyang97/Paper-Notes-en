@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: b72702228707aa54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nesterov Finds GRAAL: Optimal and Adaptive Gradient Method for Convex Optimization
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: b72702228707aa54
 **Code**: Not available  
 **Area**: optimization  
 **Keywords**: convex optimization, adaptive step size, Nesterov acceleration, GRAAL, local curvature estimation, $(L_0,L_1)$-smoothness  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/](https://en.papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/)  
 
 ## TL;DR
 This paper "correctly" integrates GRAAL, a parameter-free and line-search-free adaptive gradient method, with Nesterov acceleration for the first time. The resulting Accelerated GRAAL allows the step size to adapt to local curvature at a **geometric (linear) rate**, similar to non-accelerated GRAAL, achieving near-optimal iteration complexity of $O(\sqrt{L\|x_0-x^*\|^2/\epsilon})$ under both $L$-smoothness and more general $(L_0,L_1)$-smoothness.

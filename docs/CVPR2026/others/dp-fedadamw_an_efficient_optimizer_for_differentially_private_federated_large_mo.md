@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8da8aac326d620fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 8da8aac326d620fb
 **Code**: https://github.com/junkangLiu0/DP-FedAdamW  
 **Area**: Optimizer / Federated Learning / Differential Privacy  
 **Keywords**: Differentially Private Federated Learning, AdamW, second-moment bias correction, client drift, large model fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/](https://en.papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/)  
 
 ## TL;DR
 This paper discovers that directly porting AdamW to Differentially Private Federated Learning (DPFL) fails, identifying three pathologies: "amplified second-moment variance, DP-induced second-moment bias, and intensified client drift." It proposes DP-FedAdamW, the first AdamW optimizer tailored for DPFL. By employing block-wise second-moment aggregation, explicit DP noise bias subtraction, and local update alignment with the global direction, it achieves a 5.83% improvement over SOTA on Tiny-ImageNet (Swin-Base, ε=1).

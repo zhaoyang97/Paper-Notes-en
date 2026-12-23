@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 179e44dc41822ae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/molingo_motion-language_alignment_for_text-to-motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/molingo_motion-language_alignment_for_text-to-motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoLingo: Motion-Language Alignment for Text-to-Human Motion Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.13840](https://arxiv.org/abs/2512.13840)  
 **Code**: [https://hynann.github.io/molingo/MoLingo.html](https://hynann.github.io/molingo/MoLingo.html)  
 **Area**: Human Understanding  
-**Keywords**: Text-driven motion generation, semantically aligned latent space, cross-attention conditioning, autoregressive diffusion, continuous latent space
+**Keywords**: Text-driven motion generation, semantically aligned latent space, cross-attention conditioning, autoregressive diffusion, continuous latent space  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/molingo_motion-language_alignment_for_text-to-motion_generation/](https://en.papernotes.org/CVPR2026/human_understanding/molingo_motion-language_alignment_for_text-to-motion_generation/)  
 
 ## TL;DR
 

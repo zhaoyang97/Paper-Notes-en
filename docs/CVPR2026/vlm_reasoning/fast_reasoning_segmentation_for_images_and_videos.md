@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8787e851cd8ca97c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Reasoning Segmentation for Images and Videos
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8787e851cd8ca97c
 **Code**: Not open-sourced (No repository link provided in the paper)  
 **Area**: Reasoning Segmentation / Semantic Segmentation  
 **Keywords**: Reasoning Segmentation, Digital Twin Representation, Knowledge Distillation, Reinforcement Learning, Edge Deployment  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/](https://en.papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/)  
 
 ## TL;DR
 FastReasonSeg completely decouples "visual perception" from "reasoning"—first compressing scenes into structured digital twin JSONs using SAM-2, depth estimation, and detection; then enabling a small LLM to perform multi-step reasoning over this JSON to retrieve target masks. By employing a "Teacher-generated reasoning chain → Student SFT + RL two-stage distillation" pipeline, a 0.6B model outperforms competitors 20× its size across four image/video reasoning benchmarks while achieving 7.79 FPS with only 2.1GB VRAM usage.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0334f3e01fbb4d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_we_retrieve_everything_all_at_once_arm_an_alignment-oriented_llm-based_retri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_we_retrieve_everything_all_at_once_arm_an_alignment-oriented_llm-based_retri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can we Retrieve Everything All at Once? ARM: An Alignment-Oriented LLM-based Retrieval Method
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.18539](https://arxiv.org/abs/2501.18539)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Retrieval-Augmented Generation, Complex QA, Alignment-based Retrieval, Constrained Decoding, Mixed Integer Programming
+**Keywords**: Retrieval-Augmented Generation, Complex QA, Alignment-based Retrieval, Constrained Decoding, Mixed Integer Programming  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_we_retrieve_everything_all_at_once_arm_an_alignment-oriented_llm-based_retri/](https://en.papernotes.org/ACL2025/llm_nlp/can_we_retrieve_everything_all_at_once_arm_an_alignment-oriented_llm-based_retri/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a069dc5b027decc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/spiking_heterogeneous_graph_attention_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/spiking_heterogeneous_graph_attention_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spiking Heterogeneous Graph Attention Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.02401](https://arxiv.org/abs/2601.02401)  
 **Code**: [https://github.com/QianPeng369/SpikingHAN](https://github.com/QianPeng369/SpikingHAN)  
 **Area**: Graph Learning / Spiking Neural Networks
-**Keywords**: Heterogeneous Graphs, Spiking Neural Networks, Meta-path, Graph Attention, Energy-Efficient Computing
+**Keywords**: Heterogeneous Graphs, Spiking Neural Networks, Meta-path, Graph Attention, Energy-Efficient Computing  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/spiking_heterogeneous_graph_attention_networks/](https://en.papernotes.org/AAAI2026/graph_learning/spiking_heterogeneous_graph_attention_networks/)  
 
 ## TL;DR
 

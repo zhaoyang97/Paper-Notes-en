@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5485decbb5260170
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/human-in-the-loop_interactive_report_generation_for_chronic_disease_adherence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/human-in-the-loop_interactive_report_generation_for_chronic_disease_adherence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-in-the-Loop Interactive Report Generation for Chronic Disease Adherence
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.06364](https://arxiv.org/abs/2601.06364)  
 **Code**: None  
 **Area**: Medical AI / Human-Computer Interaction / Clinical Decision Support
-**Keywords**: Human-in-the-loop, chronic disease management, report generation, medication adherence, clinical AI collaboration
+**Keywords**: Human-in-the-loop, chronic disease management, report generation, medication adherence, clinical AI collaboration  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/human-in-the-loop_interactive_report_generation_for_chronic_disease_adherence/](https://en.papernotes.org/AAAI2026/medical_imaging/human-in-the-loop_interactive_report_generation_for_chronic_disease_adherence/)  
 
 ## TL;DR
 

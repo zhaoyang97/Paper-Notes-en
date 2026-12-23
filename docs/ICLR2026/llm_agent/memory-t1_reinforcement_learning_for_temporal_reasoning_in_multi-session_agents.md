@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f7eea557e91cdf57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: f7eea557e91cdf57
 **Paper**: [OpenReview](https://openreview.net/forum?id=vQf2YR2Kpd)  
 **Code**: https://github.com/Elvin-Yiming-Du/Memory-T1/  
 **Area**: LLM Agent / Long-term Memory / Reinforcement Learning  
-**Keywords**: Multi-session Agent, Temporal Reasoning, Memory Retrieval, GRPO, Reward Design
+**Keywords**: Multi-session Agent, Temporal Reasoning, Memory Retrieval, GRPO, Reward Design  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents/](https://en.papernotes.org/ICLR2026/llm_agent/memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents/)  
 
 ## TL;DR
 Memory-T1 models the problem of "which memory to retrieve" in multi-session dialogues as a time-aware evidence selection task. It employs a coarse-to-fine filtering process using temporal windows and relevance retrieval, followed by a policy model trained with GRPO to select evidence from candidate sessions and generate answers. This allows 3B/7B open-source models to achieve an overall score of approximately 67% on the Time-Dialog temporal reasoning benchmark.

@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 98a546d58ef5a260
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- English edition / 英文版: Glossary-aligned, reviewed, and audited -->
 
 # Mstar: Every Task Deserves Its Own Memory Harness
@@ -23,7 +26,8 @@ content_hash: 98a546d58ef5a260
 **OpenReview**: [https://openreview.net/forum?id=5rRtvbWTuR](https://openreview.net/forum?id=5rRtvbWTuR)  
 **Code**: [https://github.com/wbopan/mstar](https://github.com/wbopan/mstar)  
 **Area**: LLM Agent  
-**Keywords**: agent memory system, program search, reflective code evolution, long-term memory, embodied planning
+**Keywords**: agent memory system, program search, reflective code evolution, long-term memory, embodied planning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/](https://en.papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/)  
 
 ## TL;DR
 Addressing the poor cross-task generalization of static memory systems, Mstar represents an LLM agent's memory harness as an executable Python module jointly defining Schema, Logic, and Instruction, automatically discovering task-specialized optimal memory architectures via reflective code evolution and population-based program search.

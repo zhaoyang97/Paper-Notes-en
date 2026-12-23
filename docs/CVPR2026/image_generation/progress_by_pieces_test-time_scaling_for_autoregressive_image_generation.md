@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1b200424028bb95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/progress_by_pieces_test-time_scaling_for_autoregressive_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/progress_by_pieces_test-time_scaling_for_autoregressive_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progress by Pieces: Test-Time Scaling for Autoregressive Image Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a1b200424028bb95
 **Code**: https://grid-ar.github.io (Project Page)  
 **Area**: Image Generation / Autoregressive Generation / Test-Time Scaling  
 **Keywords**: Visual Autoregressive, Test-Time Scaling, Grid-based Progressive Generation, Prompt Reconstruction, Compositional T2I  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/progress_by_pieces_test-time_scaling_for_autoregressive_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/progress_by_pieces_test-time_scaling_for_autoregressive_image_generation/)  
 
 ## TL;DR
 GridAR proposes a **training-free test-time scaling** framework for visual autoregressive (AR) models. By partitioning the canvas into row blocks, generating multiple partial candidates in parallel, and pruning incorrect trajectories early, combined with "layout-specified prompt reconstruction" to provide a global blueprint for subsequent decoding, it outperforms Best-of-N (N=8) by 14.4% on T2I-CompBench++ using only N=4 while saving 25.6% compute.

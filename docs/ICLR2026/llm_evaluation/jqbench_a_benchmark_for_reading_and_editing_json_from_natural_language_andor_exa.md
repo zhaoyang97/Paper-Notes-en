@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e765bb6ff810ff56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/) for clean math rendering, diagrams, and cross-venue search.
+
 # JQBench: A Benchmark for Reading and Writing JSON from Natural Language and/or Examples
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e765bb6ff810ff56
 **Code**: [https://github.com/PidgeyUsedGust/jqBench](https://github.com/PidgeyUsedGust/jqBench)  
 **Area**: LLM Evaluation / Code Generation Benchmark  
 **Keywords**: jq, JSON transformation, natural language to code, programming-by-example, agentic evaluation, low-resource language  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/](https://en.papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/)  
 
 ## TL;DR
 This paper constructs **JQBench**, a benchmark for evaluating the ability of LLMs to translate natural language and/or I/O examples into `jq` expressions (querying, filtering, and transforming JSON). Generated via two automated pipelines—Stack Overflow (JQSTACK, 1496 tasks) and Spider (JQSPIDER, 859 tasks)—it reveals three counter-intuitive findings: the "Documentation Trap," "jq lagging behind Python," and "Example feedback is crucial."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31fa7fc92b312963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention (as Discrete-Time Markov) Chains
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.17657](https://arxiv.org/abs/2507.17657)  
 **Code**: [https://yoterel.github.io/attention_chains/](https://yoterel.github.io/attention_chains/)  
 **Area**: Attention Analysis / Visualization
-**Keywords**: Attention Markov Chains, TokenRank, PageRank, Multi-Bounce Attention, Image Segmentation
+**Keywords**: Attention Markov Chains, TokenRank, PageRank, Multi-Bounce Attention, Image Segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/](https://en.papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/)  
 
 ## TL;DR
 This work reinterprets the softmax-normalized attention matrix as the transition probability matrix of a Discrete-Time Markov Chain (DTMC), and proposes Multi-Bounce Attention and TokenRank (stationary distribution, analogous to PageRank) to capture indirect attention paths and global token importance. The approach achieves 94.29% mAP on ImageNet segmentation and enhances image generation quality in Self-Attention Guidance.

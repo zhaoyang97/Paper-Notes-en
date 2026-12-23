@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 52648ee55653fa4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Weight Parameters for Training Data Attribution
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 52648ee55653fa4a
 **Code**: To be confirmed  
 **Area**: Interpretability / Training Data Attribution  
 **Keywords**: data attribution, influence functions, gradient-based attribution, parameter heterogeneity, self-supervised, diffusion models  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/](https://en.papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/)  
 
 ## TL;DR
 This paper points out that the "huge disparity in attribution quality across different parameter groups" in gradient attribution is ignored by existing methods. It proposes a unified framework that uses **self-supervision** to directly learn a set of parameter group weights $w$ from data. Without requiring annotations, it systematically improves the attribution precision of methods like TracIn / TRAK / EK-FAC and can decouple semantic dimensions such as subject, style, and background.

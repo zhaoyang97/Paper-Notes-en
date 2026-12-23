@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3650c44e4e7da8db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/cleanpose_category-level_object_pose_estimation_via_causal_learning_and_knowledg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/cleanpose_category-level_object_pose_estimation_via_causal_learning_and_knowledg/) for clean math rendering, diagrams, and cross-venue search.
+
 # CleanPose: Category-Level Object Pose Estimation via Causal Learning and Knowledge Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.01312](https://arxiv.org/abs/2502.01312)  
 **Code**: [https://github.com/chrislin0621/CleanPose](https://github.com/chrislin0621/CleanPose)  
 **Area**: Human Understanding
-**Keywords**: Category-level pose estimation, causal reasoning, knowledge distillation, front-door adjustment, data bias
+**Keywords**: Category-level pose estimation, causal reasoning, knowledge distillation, front-door adjustment, data bias  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/cleanpose_category-level_object_pose_estimation_via_causal_learning_and_knowledg/](https://en.papernotes.org/ICCV2025/human_understanding/cleanpose_category-level_object_pose_estimation_via_causal_learning_and_knowledg/)  
 
 ## TL;DR
 

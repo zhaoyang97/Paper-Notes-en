@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f5bfca7eda512651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/do_sparse_autoencoders_generalize_a_case_study_of_answerability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/do_sparse_autoencoders_generalize_a_case_study_of_answerability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Sparse Autoencoders Generalize? A Case Study of Answerability
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.19964](https://arxiv.org/abs/2502.19964)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Sparse Autoencoder, Interpretability, Feature Generalization, Answerability Detection, Linear Probe
+**Keywords**: Sparse Autoencoder, Interpretability, Feature Generalization, Answerability Detection, Linear Probe  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/do_sparse_autoencoders_generalize_a_case_study_of_answerability/](https://en.papernotes.org/ICML2025/interpretability/do_sparse_autoencoders_generalize_a_case_study_of_answerability/)  
 
 ## TL;DR
 

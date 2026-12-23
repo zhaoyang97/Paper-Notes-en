@@ -16,6 +16,9 @@ tags:
 - Blackwell architecture
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVO: Agentic Variation Operators for Autonomous Evolutionary Search
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=MFTuhhh6v1](https://openreview.net/forum?id=MFTuhhh6v1)  
 **Code**: [https://github.com/Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention)  
 **Area**: LLM Agent  
-**Keywords**: evolutionary search, agentic variation operators, GPU kernel optimization, attention mechanism, Blackwell architecture
+**Keywords**: evolutionary search, agentic variation operators, GPU kernel optimization, attention mechanism, Blackwell architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/](https://en.papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/)  
 
 ## TL;DR
 Elevates large language models from passive candidate generators to self-directed evolutionary variation operators (AVO), autonomously evolving an attention kernel on NVIDIA Blackwell B200 GPUs over 7 continuous days that outperforms cuDNN by up to 3.5% and FlashAttention-4 by up to 10.5%.

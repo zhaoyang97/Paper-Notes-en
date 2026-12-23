@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cb18658cf446308
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboSpatial: Teaching Spatial Understanding to 2D and 3D Vision-Language Models for Robotics
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16537](https://arxiv.org/abs/2411.16537)  
 **Code**: [https://github.com/chanh-ee/RoboSpatial](https://github.com/chanh-ee/RoboSpatial)  
 **Area**: Multimodal VLMs  
-**Keywords**: Spatial Reasoning, Robotic Manipulation, VLM Fine-Tuning, 3D Spatial Understanding, Reference Frame
+**Keywords**: Spatial Reasoning, Robotic Manipulation, VLM Fine-Tuning, 3D Spatial Understanding, Reference Frame  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/](https://en.papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/)  
 
 ## TL;DR
 RoboSpatial constructs a large-scale robotic spatial understanding dataset featuring 1M images, 5k 3D scans, and 3M spatial relation annotations. It leverages an automated pipeline to generate three categories of spatial QA pairs (spatial context, compatibility, and configuration) from existing 3D scene data and introduces three reference frames (ego-centric, world-centric, and object-centric). Training multiple 2D and 3D VLMs on this dataset significantly boosts spatial reasoning performance, with its effectiveness validated through real-world robotic manipulation experiments.

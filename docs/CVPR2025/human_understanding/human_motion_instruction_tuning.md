@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bae970d3eca4d10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Motion Instruction Tuning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16805](https://arxiv.org/abs/2411.16805)  
 **Code**: [https://github.com/ILGLJ/LLaMo](https://github.com/ILGLJ/LLaMo)  
 **Area**: Human Understanding / Multimodal VLM  
-**Keywords**: Human Motion Understanding, Instruction Tuning, Multimodal Framework, Motion Sequence, Video Analysis
+**Keywords**: Human Motion Understanding, Instruction Tuning, Multimodal Framework, Motion Sequence, Video Analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/](https://en.papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/)  
 
 ## TL;DR
 LLaMo proposes a multimodal instruction tuning framework that preserves native motion representations (rather than converting them into language tokens), enhancing the model's capability to understand and predict complex human behaviors by simultaneously processing video, motion sequences, and textual inputs.

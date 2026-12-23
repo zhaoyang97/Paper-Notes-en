@@ -17,6 +17,9 @@ tags:
 - Radioactive Tracer
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=P9qqypDzuC](https://openreview.net/forum?id=P9qqypDzuC)  
 **Code**: [https://github.com/aritra741/AgentCollabBench](https://github.com/aritra741/AgentCollabBench)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Process-Level Evaluation, Synthesis Bottleneck, Instruction Decay, Radioactive Tracer
+**Keywords**: Multi-Agent Systems, Process-Level Evaluation, Synthesis Bottleneck, Instruction Decay, Radioactive Tracer  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/](https://en.papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/)  
 
 ## TL;DR
 Addressing how multi-agent teams silently drop constraints, propagate false beliefs, and leak private context, this paper presents AgentCollabBench—a 900-task diagnostic benchmark across five topologies and four decoupled behavioral metrics—revealing that communication topology accounts for 7%–40% of variance in multi-hop information survival and isolates a severe synthesis bottleneck at converging-DAG nodes.

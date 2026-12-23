@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dda723c5cd097a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning What to Trust: Bayesian Prior-Guided Optimization for Visual Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Learning_What_to_Trust_Bayesian_Prior-Guided_Optimization_for_Visual_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image/Video Generation / RL Post-training  
-**Keywords**: GRPO, Reward Uncertainty, Bayesian Prior, Visual Generation, Post-training Alignment
+**Keywords**: GRPO, Reward Uncertainty, Bayesian Prior, Visual Generation, Post-training Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/](https://en.papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/)  
 
 ## TL;DR
 BPGO introduces a "semantic prior anchor" to the GRPO post-training for visual generation. It utilizes the deviation between observed rewards and the prior as an uncertainty signal to perform Bayesian trust allocation across groups (amplifying reliable groups, suppressing ambiguous ones) and prior-anchored reward renormalization within groups (expanding confident deviations, compressing ambiguous scores). It achieves faster convergence and stronger semantic alignment than standard GRPO and DanceGRPO in text-to-image, text-to-video, and image-to-video generation.

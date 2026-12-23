@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59803c126eb109a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dimension-Free Decision Calibration for Nonlinear Loss Functions
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vAU1fo1zRV](https://openreview.net/forum?id=vAU1fo1zRV)  
 **Code**: To be confirmed  
 **Area**: learning theory  
-**Keywords**: Decision calibration, nonlinear loss, RKHS, quantal response, sample complexity
+**Keywords**: Decision calibration, nonlinear loss, RKHS, quantal response, sample complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/](https://en.papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/)  
 
 ## TL;DR
 When downstream decision-makers utilize model predictions for decision-making, "decision calibration" requires predictions to be unbiased with respect to decision-relevant events. This paper extends this concept from linear to nonlinear loss functions. It proves that auditing calibration under deterministic optimal response inevitably requires $\Omega(\sqrt{m})$ samples (where $m$ is the feature dimension). However, by adopting smoothed quantal response, the authors provide auditing and post-processing algorithms with sample complexity $\mathrm{poly}(|A|,1/\epsilon)$ that is **completely independent of dimension $m$**, covering a wide range of loss classes including piecewise linear, Cobb–Douglas, and any Lipschitz differentiable functions.

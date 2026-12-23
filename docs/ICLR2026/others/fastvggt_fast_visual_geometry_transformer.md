@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e0f59441c8d20725
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastVGGT: Fast Visual Geometry Transformer
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e0f59441c8d20725
 **Code**: [https://mystorm16.github.io/fastvggt/](https://mystorm16.github.io/fastvggt/)  
 **Area**: Others  
 **Keywords**: VGGT, Feed-forward 3D Reconstruction, Token Merging, Global Attention, Long Sequence Acceleration, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/](https://en.papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/)  
 
 ## TL;DR
 Addressing the global attention bottleneck of the large-scale feed-forward 3D reconstruction model VGGT, this paper observes that its token attention maps are highly homogeneous ("token collapse"). Based on this, it proposes a training-free, 3D multi-view oriented three-partition token merging strategy, achieving a 4× speedup with 1000 input images while suppressing error accumulation in long sequences.

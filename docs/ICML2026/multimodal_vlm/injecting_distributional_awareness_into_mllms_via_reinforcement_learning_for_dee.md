@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4c073554edff1e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/) for clean math rendering, diagrams, and cross-venue search.
+
 # Injecting Distributional Awareness into MLLMs via Reinforcement Learning for Deep Imbalanced Regression
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01402](https://arxiv.org/abs/2605.01402)  
 **Code**: The paper states it will be released after acceptance (not yet available)  
 **Area**: Multimodal VLM / Reinforcement Learning / Deep Imbalanced Regression  
-**Keywords**: MLLM Regression, Long-tailed Distribution, GRPO, Concordance Correlation Coefficient, Batch-level Reward
+**Keywords**: MLLM Regression, Long-tailed Distribution, GRPO, Concordance Correlation Coefficient, Batch-level Reward  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/](https://en.papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/)  
 
 ## TL;DR
 This work transforms the "regression to the mean" problem of MLLM continuous value regression under long-tailed distributions into a distribution-aware RL problem. Within the GRPO framework, the Concordance Correlation Coefficient (CCC) is utilized as a batch-level reward—evaluating correlation, variance, and mean simultaneously—to explicitly penalize predictive distribution collapse. Across four long-tailed regression tasks using Qwen2.5-VL-3B/7B, the method consistently outperforms SFT, SoftLabel, and various point-wise RL approaches, achieving a significant reduction in MAE, particularly in medium/few-shot regions.

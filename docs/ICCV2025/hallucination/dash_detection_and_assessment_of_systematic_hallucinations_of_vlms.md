@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0867e0fb66ac665a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # DASH: Detection and Assessment of Systematic Hallucinations of VLMs
 
 **Conference**: ICCV 2025  
 **arXiv**: [2503.23573](https://arxiv.org/abs/2503.23573)  
 **Code**: [https://YanNeu.github.io/DASH](https://YanNeu.github.io/DASH)  
 **Area**: Hallucination Detection  
-**Keywords**: Vision-language models, object hallucination, systematic error detection, diffusion model optimization, large-scale benchmark
+**Keywords**: Vision-language models, object hallucination, systematic error detection, diffusion model optimization, large-scale benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/](https://en.papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/)  
 
 ## TL;DR
 This paper proposes DASH, a fully automated pipeline that systematically discovers false-positive object hallucination clusters in VLMs via two complementary strategies: LLM-based text query generation (DASH-LLM) and diffusion model optimization-based image query generation (DASH-OPT). Applied to ReLAION-5B, DASH uncovers 19k+ clusters and 950k+ images, and constructs the more challenging DASH-B benchmark.

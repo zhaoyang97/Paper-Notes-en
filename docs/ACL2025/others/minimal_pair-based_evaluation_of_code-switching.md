@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e0522c2d6fc61169
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/minimal_pair-based_evaluation_of_code-switching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/minimal_pair-based_evaluation_of_code-switching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minimal Pair-Based Evaluation of Code-Switching
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01840](https://arxiv.org/abs/2506.01840)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Code-switching, minimal pairs, bilingual evaluation, language models, linguistic theory
+**Keywords**: Code-switching, minimal pairs, bilingual evaluation, language models, linguistic theory  
+**Web**: [https://en.papernotes.org/ACL2025/others/minimal_pair-based_evaluation_of_code-switching/](https://en.papernotes.org/ACL2025/others/minimal_pair-based_evaluation_of_code-switching/)  
 
 ## TL;DR
 

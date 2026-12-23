@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d53b0ce9f4bddde6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Unsupervised Cross-Modal Flow Estimation: Learning from Decoupled Optimization and Consistency Constraint
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7kZQsiy36f](https://openreview.net/forum?id=7kZQsiy36f)  
 **Code**: https://github.com/RM-Zhang/DCFlow  
 **Area**: Self-Supervised Learning / Cross-Modal Optical Flow Estimation  
-**Keywords**: Cross-modal optical flow, self-supervised, decoupled optimization, data synthesis, consistency constraint
+**Keywords**: Cross-modal optical flow, self-supervised, decoupled optimization, data synthesis, consistency constraint  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/](https://en.papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/)  
 
 ## TL;DR
 DCFlow shifts unsupervised cross-modal optical flow estimation from "implicit learning via appearance similarity" to "decoupled optimization + explicit motion supervision." By utilizing geo-aware single-image data synthesis, it generates reliable synthetic flow labels for the flow network, allowing the modality translation and flow networks to train on their respective sub-tasks independently. These are then jointly fine-tuned using cross-modal consistency constraints, significantly reducing EPE across five real-world datasets and achieving state-of-the-art (SOTA) performance among unsupervised methods.

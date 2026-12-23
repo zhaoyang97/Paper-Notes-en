@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e36804f9560e0c3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Johnson-Lindenstrauss Lemma Guided Network for Efficient 3D Medical Segmentation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e36804f9560e0c3a
 **Code**: [https://github.com/JinPLu/VeloxSeg](https://github.com/JinPLu/VeloxSeg)  
 **Area**: Medical Image Segmentation / Lightweight Networks / multi-modal  
 **Keywords**: 3D Medical Segmentation, Lightweight, Johnson-Lindenstrauss Lemma, Window Attention, Knowledge Transfer, PET/CT  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/](https://en.papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/)  
 
 ## TL;DR
 VeloxSeg utilizes a trio of "Paired Window Attention + JL Lemma-constrained lightweight convolution + Gram matrix-based texture knowledge distillation" to simultaneously achieve high accuracy (Dice +26%) and efficiency (11× GPU throughput, 48× CPU, 1/20 VRAM usage) in 3D medical segmentation, resolving the "efficiency/robustness" trade-off in lightweight models.

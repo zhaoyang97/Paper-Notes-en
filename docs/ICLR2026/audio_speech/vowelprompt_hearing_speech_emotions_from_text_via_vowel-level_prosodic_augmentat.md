@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcf463040c3e7547
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/vowelprompt_hearing_speech_emotions_from_text_via_vowel-level_prosodic_augmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/vowelprompt_hearing_speech_emotions_from_text_via_vowel-level_prosodic_augmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # VowelPrompt: Hearing Speech Emotions from Text via Vowel-level Prosodic Augmentation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.06270](https://arxiv.org/abs/2602.06270)  
 **Code**: None  
 **Area**: Speech Emotion Recognition  
-**Keywords**: Speech Emotion Recognition, Prosodic Features, Vowel-level, LLM Inference, GRPO
+**Keywords**: Speech Emotion Recognition, Prosodic Features, Vowel-level, LLM Inference, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/vowelprompt_hearing_speech_emotions_from_text_via_vowel-level_prosodic_augmentat/](https://en.papernotes.org/ICLR2026/audio_speech/vowelprompt_hearing_speech_emotions_from_text_via_vowel-level_prosodic_augmentat/)  
 
 ## TL;DR
 VowelPrompt is proposed to extract vowel-level prosodic descriptors (pitch/energy/duration) based on phonetic evidence, converting them into natural language to enhance LLM prompts for emotion recognition. Combined with a two-stage SFT+GRPO training strategy, it consistently outperforms SOTA under zero-shot, fine-tuned, cross-domain, and cross-lingual conditions while generating interpretable emotional reasoning.

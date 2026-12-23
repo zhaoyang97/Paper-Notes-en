@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3455903c3212292a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/adpretrain_advancing_industrial_anomaly_detection_via_anomaly_representation_pre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/adpretrain_advancing_industrial_anomaly_detection_via_anomaly_representation_pre/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADPretrain: Advancing Industrial Anomaly Detection via Anomaly Representation Pretraining
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 3455903c3212292a
 **Code**: [xcyao00/ADPretrain](https://github.com/xcyao00/ADPretrain)  
 **Area**: Other
 **Keywords**: anomaly representation pretraining, contrastive learning, residual features, industrial anomaly detection, feature pretraining
-**Institution**: Shanghai Jiao Tong University, Nanjing Agricultural University
+**Institution**: Shanghai Jiao Tong University, Nanjing Agricultural University  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/adpretrain_advancing_industrial_anomaly_detection_via_anomaly_representation_pre/](https://en.papernotes.org/NeurIPS2025/object_detection/adpretrain_advancing_industrial_anomaly_detection_via_anomaly_representation_pre/)  
 
 ## TL;DR
 

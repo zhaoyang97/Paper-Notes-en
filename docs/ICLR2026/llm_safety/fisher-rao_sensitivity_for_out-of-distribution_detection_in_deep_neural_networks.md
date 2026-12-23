@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a1254fa5f75d736e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fisher-Rao Sensitivity for Out-of-Distribution Detection in Deep Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GEtOzC4MIi](https://openreview.net/forum?id=GEtOzC4MIi)  
 **Area**: Safety  
-**Keywords**: Out-of-Distribution Detection, Information Geometry, Fisher-Rao Metric, Fisher Information Matrix, Post-hoc Detector
+**Keywords**: Out-of-Distribution Detection, Information Geometry, Fisher-Rao Metric, Fisher Information Matrix, Post-hoc Detector  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/](https://en.papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/)  
 
 ## TL;DR
 This paper revisits Out-of-Distribution (OoD) detection through the lens of Riemannian information geometry, treating the network's prediction for an input as a statistical manifold. It is discovered that OoD inputs exhibit **higher local Fisher-Rao sensitivity** at the trained parameters. The authors quantify this sensitivity using the trace of the Fisher Information Matrix (FIM). Theoretically, they derive a "feature magnitude $\times$ output uncertainty" product form that unifies existing OoD signals. Furthermore, using a product manifold construction, they upgrade this into a more robust **additive score**, achieving competitive detection performance with a single forward pass, no retraining, and no OoD data.

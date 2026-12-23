@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01a755d1c880c8e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/waterflow_watermark_temporal_robustness_via_flow_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/waterflow_watermark_temporal_robustness_via_flow_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # WaTeRFlow: Watermark Temporal Robustness via Flow Consistency
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_WaTeRFlow_Watermark_Temporal_Robustness_via_Flow_Consistency_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Image Watermarking, Image-to-Video (I2V), Optical Flow Consistency, Provenance Verification, Temporal Robustness
+**Keywords**: Image Watermarking, Image-to-Video (I2V), Optical Flow Consistency, Provenance Verification, Temporal Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/waterflow_watermark_temporal_robustness_via_flow_consistency/](https://en.papernotes.org/CVPR2026/llm_safety/waterflow_watermark_temporal_robustness_via_flow_consistency/)  
 
 ## TL;DR
 WaTeRFlow enables high-accuracy watermark decoding from video frames even after an image undergoes "Image-to-Video (I2V)" translation. This is achieved via a FUSE module that integrates an image editing proxy, a fast video diffusion proxy, and optical flow alignment into the encoder-decoder training loop. Combined with temporal consistency and semantic preservation losses, it improves the average bit accuracy on SVD-XT from VINE's 73.92% to 84.96%, with the first frame reaching 96.93%.

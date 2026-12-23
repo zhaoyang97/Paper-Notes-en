@@ -16,6 +16,9 @@ tags:
 - RAW Reconstruction
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # X2HDR: HDR Image Generation in a Perceptually Uniform Space
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2602.04814](https://arxiv.org/abs/2602.04814)  
 **Code**: [https://X2HDR.github.io/](https://X2HDR.github.io/)  
 **Area**: Image Generation  
-**Keywords**: HDR Image Generation, Perceptually Uniform Encoding, PU21, Diffusion Transformer, RAW Reconstruction
+**Keywords**: HDR Image Generation, Perceptually Uniform Encoding, PU21, Diffusion Transformer, RAW Reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/](https://en.papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/)  
 
 ## TL;DR
 X2HDR encodes HDR and RAW images with PU21. In a paired-frame experiment, the frozen LDR VAE reconstructed PU21-encoded HDR with fidelity close to, but not identical to, LDR. Task-specific denoiser LoRAs enable text-to-HDR generation and single-image RAW-to-HDR reconstruction.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa1041ec089da2a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tricks or Traps? A Deep Dive into RL for LLM Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R0JM3BWP7W](https://openreview.net/forum?id=R0JM3BWP7W)  
 **Code**: https://github.com/alibaba/ROLL (Experiments based on ROLL framework)  
 **Area**: LLM Reasoning  
-**Keywords**: RL4LLM, Advantage Normalization, Clip-Higher, Loss Aggregation, Lite PPO
+**Keywords**: RL4LLM, Advantage Normalization, Clip-Higher, Loss Aggregation, Lite PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/)  
 
 ## TL;DR
 This paper isolates "tricks" commonly used in RL4LLM—such as normalization, clipping, loss aggregation, and length filtering—within a unified open-source framework through 160+ sets of controlled experiments. It clarifies their applicable scenarios and discovers that combining "group-mean + batch-std advantage normalization" with "token-level loss aggregation" (termed Lite PPO) consistently outperforms more complex methods like GRPO and DAPO under a critic-free, vanilla PPO loss setting.

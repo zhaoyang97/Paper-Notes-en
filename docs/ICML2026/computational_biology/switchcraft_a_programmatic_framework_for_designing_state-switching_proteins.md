@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21254b5b23c7ea07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/switchcraft_a_programmatic_framework_for_designing_state-switching_proteins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/switchcraft_a_programmatic_framework_for_designing_state-switching_proteins/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwitchCraft: A Programmatic Framework for Designing State-Switching Proteins
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 21254b5b23c7ea07
 **Code**: https://github.com/bjing2016/switchcraft  
 **Area**: Protein Design / Scientific Computing / Structural Biology  
 **Keywords**: Multi-state protein design, Boltz-1, Differentiable structure prediction, Allosteric regulation, Biosensors  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/switchcraft_a_programmatic_framework_for_designing_state-switching_proteins/](https://en.papernotes.org/ICML2026/computational_biology/switchcraft_a_programmatic_framework_for_designing_state-switching_proteins/)  
 
 ## TL;DR
 SwitchCraft formalizes the task of "designing a protein that switches between multiple functional states" as an optimization problem over combinatorial constraints. By backpropagating multiple state-dependent losses (motif, binding, conformational change, contact) through the structure prediction model Boltz-1, it directly optimizes amino acid logits via gradient descent. This represents the first general computational framework for multi-state protein design, demonstrated through in silico experiments including positive/negative allostery, motif switching, induced binding, ligand modification, ligand discrimination, and de novo design of cpGFP fluorescent biosensors.

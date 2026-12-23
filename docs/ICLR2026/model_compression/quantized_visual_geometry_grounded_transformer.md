@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebbc88dbfa949664
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/quantized_visual_geometry_grounded_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/quantized_visual_geometry_grounded_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantized Visual Geometry Grounded Transformer
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21302](https://arxiv.org/abs/2509.21302)  
 **Code**: [https://github.com/wlfeng0509/QuantVGGT](https://github.com/wlfeng0509/QuantVGGT)  
 **Area**: Model Compression  
-**Keywords**: VGGT, post-training quantization, 3D reconstruction, Hadamard rotation, calibration
+**Keywords**: VGGT, post-training quantization, 3D reconstruction, Hadamard rotation, calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/quantized_visual_geometry_grounded_transformer/](https://en.papernotes.org/ICLR2026/model_compression/quantized_visual_geometry_grounded_transformer/)  
 
 ## TL;DR
 To address the deployment needs of the billion-scale 3D reconstruction model VGGT, this paper proposes QuantVGGT, the first dedicated PTQ framework. It resolves the heavy-tail distribution caused by special tokens through dual-smoothed fine-grained quantization (Hadamard rotation + channel smoothing) and addresses calibration instability via noise-filtered diverse sampling. 4-bit quantization achieves 3.7× memory compression and 2.5× speedup while maintaining 98%+ accuracy.

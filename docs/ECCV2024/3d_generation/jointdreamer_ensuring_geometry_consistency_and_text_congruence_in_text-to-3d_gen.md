@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ea0680c7366a051
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # JointDreamer: Ensuring Geometry Consistency and Text Congruence in Text-to-3D Generation via Joint Score Distillation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12291](https://arxiv.org/abs/2407.12291)  
 **Code**: [Project Page](https://jointdreamer.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D, Score Distillation, Janus Problem, Multi-view Consistency, Energy Functions
+**Keywords**: Text-to-3D, Score Distillation, Janus Problem, Multi-view Consistency, Energy Functions  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/](https://en.papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/)  
 
 ## TL;DR
 

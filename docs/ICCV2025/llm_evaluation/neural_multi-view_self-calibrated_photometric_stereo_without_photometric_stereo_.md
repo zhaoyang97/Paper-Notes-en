@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: dccd9105a77268b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Multi-View Self-Calibrated Photometric Stereo without Photometric Stereo Cues
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23162](https://arxiv.org/abs/2507.23162)  
 **Area**: 3D Reconstruction / Inverse Rendering / Photometric Stereo
-**Keywords**: multi-view photometric stereo, neural inverse rendering, self-calibration, end-to-end optimization, neural BRDF, shadow-aware volume rendering
+**Keywords**: multi-view photometric stereo, neural inverse rendering, self-calibration, end-to-end optimization, neural BRDF, shadow-aware volume rendering  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_/](https://en.papernotes.org/ICCV2025/llm_evaluation/neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_/)  
 
 ## TL;DR
 

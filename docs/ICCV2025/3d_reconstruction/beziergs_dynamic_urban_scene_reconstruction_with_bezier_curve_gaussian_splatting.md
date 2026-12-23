@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f7424fb103574cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/beziergs_dynamic_urban_scene_reconstruction_with_bezier_curve_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/beziergs_dynamic_urban_scene_reconstruction_with_bezier_curve_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # BezierGS: Dynamic Urban Scene Reconstruction with Bézier Curve Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22099](https://arxiv.org/abs/2506.22099)  
 **Code**: [github.com/fudan-zvg/BezierGS](https://github.com/fudan-zvg/BezierGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, dynamic scene reconstruction, Bézier curve, novel view synthesis, autonomous driving
+**Keywords**: 3D Gaussian Splatting, dynamic scene reconstruction, Bézier curve, novel view synthesis, autonomous driving  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/beziergs_dynamic_urban_scene_reconstruction_with_bezier_curve_gaussian_splatting/](https://en.papernotes.org/ICCV2025/3d_reconstruction/beziergs_dynamic_urban_scene_reconstruction_with_bezier_curve_gaussian_splatting/)  
 
 ## TL;DR
 

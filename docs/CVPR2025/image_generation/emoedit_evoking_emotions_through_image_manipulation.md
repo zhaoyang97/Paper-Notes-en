@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86cb34275f570592
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/emoedit_evoking_emotions_through_image_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/emoedit_evoking_emotions_through_image_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmoEdit: Evoking Emotions through Image Manipulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.12661](https://arxiv.org/abs/2405.12661)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Affective Image Manipulation, Emotion Adapter, Diffusion Model Editing, Content-Aware, Visual Emotion Analysis
+**Keywords**: Affective Image Manipulation, Emotion Adapter, Diffusion Model Editing, Content-Aware, Visual Emotion Analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/emoedit_evoking_emotions_through_image_manipulation/](https://en.papernotes.org/CVPR2025/image_generation/emoedit_evoking_emotions_through_image_manipulation/)  
 
 ## TL;DR
 

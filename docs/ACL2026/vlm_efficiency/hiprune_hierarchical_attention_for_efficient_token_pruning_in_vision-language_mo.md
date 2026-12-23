@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 702d44cf8cd79c2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_efficiency/hiprune_hierarchical_attention_for_efficient_token_pruning_in_vision-language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_efficiency/hiprune_hierarchical_attention_for_efficient_token_pruning_in_vision-language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiPrune: Hierarchical Attention for Efficient Token Pruning in Vision-Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2508.00553](https://arxiv.org/abs/2508.00553)  
 **Code**: [GitHub](https://github.com/Danielement321/HiPrune)  
 **Area**: Multimodal Efficiency / Vision Token Compression  
-**Keywords**: Vision Token Pruning, Hierarchical Attention, Training-free, Model-agnostic, VLM Acceleration
+**Keywords**: Vision Token Pruning, Hierarchical Attention, Training-free, Model-agnostic, VLM Acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_efficiency/hiprune_hierarchical_attention_for_efficient_token_pruning_in_vision-language_mo/](https://en.papernotes.org/ACL2026/vlm_efficiency/hiprune_hierarchical_attention_for_efficient_token_pruning_in_vision-language_mo/)  
 
 ## TL;DR
 

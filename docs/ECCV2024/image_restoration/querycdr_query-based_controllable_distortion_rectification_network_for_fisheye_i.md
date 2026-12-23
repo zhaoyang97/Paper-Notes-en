@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6966ed090607764
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # QueryCDR: Query-based Controllable Distortion Rectification Network for Fisheye Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2412.13496](https://arxiv.org/abs/2412.13496)  
 **Code**: [https://github.com/PbGuo/QueryCDR](https://github.com/PbGuo/QueryCDR)  
 **Area**: Image Restoration  
-**Keywords**: Fisheye image rectification, controllable distortion correction, learnable queries, hybrid CNN-Transformer, generative rectification
+**Keywords**: Fisheye image rectification, controllable distortion correction, learnable queries, hybrid CNN-Transformer, generative rectification  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/](https://en.papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/)  
 
 ## TL;DR
 

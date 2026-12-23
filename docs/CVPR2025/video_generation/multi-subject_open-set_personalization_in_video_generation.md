@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16eb9fdeaf0eaec0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-subject Open-set Personalization in Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.06187](https://arxiv.org/abs/2501.06187)  
 **Code**: [https://github.com/snap-research/MSRVTT-Personalization](https://github.com/snap-research/MSRVTT-Personalization) (Yes, benchmark code)  
 **Area**: Video Generation  
-**Keywords**: Personalized video generation, Multi-Subject Customization, Open-Set Entities, Diffusion Transformer, Data Augmentation
+**Keywords**: Personalized video generation, Multi-Subject Customization, Open-Set Entities, Diffusion Transformer, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/](https://en.papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63bcf5d5ca82939d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying the Paradox of Importance Sampling with an Estimated History-Dependent Behavior Policy in Off-Policy Evaluation
 
 **Conference**: ICML2025  
 **arXiv**: [2505.22492](https://arxiv.org/abs/2505.22492)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: off-policy evaluation, importance sampling, behavior policy estimation, history-dependent, bias-variance trade-off
+**Keywords**: off-policy evaluation, importance sampling, behavior policy estimation, history-dependent, bias-variance trade-off  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/](https://en.papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/)  
 
 ## TL;DR
 This work theoretically demystifies the fundamental reason behind the paradox that "using an estimated history-dependent behavior policy in OPE is paradoxically better than using the true behavior policy"—estimating the behavior policy implicitly projects the IS estimator onto a more constrained space, reducing asymptotic variance at the cost of increasing finite-sample bias.

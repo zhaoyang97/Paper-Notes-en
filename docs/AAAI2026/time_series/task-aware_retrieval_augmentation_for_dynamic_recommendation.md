@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c2ef818db8e891c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/task-aware_retrieval_augmentation_for_dynamic_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/task-aware_retrieval_augmentation_for_dynamic_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Aware Retrieval Augmentation for Dynamic Recommendation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12495](https://arxiv.org/abs/2511.12495)  
 **Code**: None  
 **Area**: Time Series / Dynamic Recommendation Systems
-**Keywords**: Retrieval Augmentation, Dynamic Graph Recommendation, Task-Awareness, Graph Transformer, Temporal Generalization
+**Keywords**: Retrieval Augmentation, Dynamic Graph Recommendation, Task-Awareness, Graph Transformer, Temporal Generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/task-aware_retrieval_augmentation_for_dynamic_recommendation/](https://en.papernotes.org/AAAI2026/time_series/task-aware_retrieval_augmentation_for_dynamic_recommendation/)  
 
 ## TL;DR
 

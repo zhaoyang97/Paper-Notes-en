@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ac4c371853c1bf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/pfedmma_personalized_federated_fine-tuning_with_multi-modal_adapter_for_vision-l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/pfedmma_personalized_federated_fine-tuning_with_multi-modal_adapter_for_vision-l/) for clean math rendering, diagrams, and cross-venue search.
+
 # pFedMMA: Personalized Federated Fine-Tuning with Multi-Modal Adapter for Vision-Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aX3E6LirK5](https://openreview.net/forum?id=aX3E6LirK5)  
 **Code**: https://github.com/sajjad-ucsb/pFedMMA  
 **Area**: Multi-modal VLM / Personalized Federated Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: Federated Learning, CLIP, Multi-modal Adapter, Personalization, Generalization-Personalization Trade-off
+**Keywords**: Federated Learning, CLIP, Multi-modal Adapter, Personalization, Generalization-Personalization Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/pfedmma_personalized_federated_fine-tuning_with_multi-modal_adapter_for_vision-l/](https://en.papernotes.org/ICLR2026/multimodal_vlm/pfedmma_personalized_federated_fine-tuning_with_multi-modal_adapter_for_vision-l/)  
 
 ## TL;DR
 pFedMMA inserts a "down-projection — shared projection — up-projection" multi-modal adapter into the top layers of CLIP's image/text encoders. In federated learning, each client trains all parameters locally but only uploads and aggregates the shared projection used for cross-modal alignment. This achieves the optimal trade-off between strong personalization and strong generalization (to unseen classes/domains) across 11 datasets.

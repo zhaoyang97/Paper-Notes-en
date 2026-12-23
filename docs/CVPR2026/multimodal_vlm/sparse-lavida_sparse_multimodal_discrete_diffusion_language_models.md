@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74b4a3583fe10b43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/sparse-lavida_sparse_multimodal_discrete_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/sparse-lavida_sparse_multimodal_discrete_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse-LaViDa: Sparse Multimodal Discrete Diffusion Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Sparse-LaViDa_Sparse_Multimodal_Discrete_Diffusion_Language_Models_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / Diffusion Models / LLM Efficiency  
-**Keywords**: Masked Discrete Diffusion, Multimodal Unified Model, KV Cache, Sparse Parameterization, Inference Acceleration
+**Keywords**: Masked Discrete Diffusion, Multimodal Unified Model, KV Cache, Sparse Parameterization, Inference Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/sparse-lavida_sparse_multimodal_discrete_diffusion_language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/sparse-lavida_sparse_multimodal_discrete_diffusion_language_models/)  
 
 ## TL;DR
 Addressing the two major efficiency bottlenecks of Masked Discrete Diffusion Models (MDM)—where thousands of redundant mask tokens are fed into the network every step and KV caching is incompatible—Sparse-LaViDa proposes an equivalent transformation using "sparse parameterization + register tokens + step-causal attention masks." Without breaking the bidirectional context of MDM, it allows the model to process only the "small batch of tokens to be decoded" per step, achieving up to ~2.8× acceleration in text-to-image (T2I), image editing, and visual math reasoning with minimal loss in quality and accuracy.

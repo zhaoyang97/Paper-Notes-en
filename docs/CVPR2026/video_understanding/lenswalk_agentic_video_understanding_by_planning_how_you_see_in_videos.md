@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca69fd4d7241b67a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # LensWalk: Agentic Video Understanding by Planning How You See in Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24558](https://arxiv.org/abs/2603.24558)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video agents, active observation, visual language models, long video understanding, tool use
+**Keywords**: Video agents, active observation, visual language models, long video understanding, tool use  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/](https://en.papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/)  
 
 ## TL;DR
 

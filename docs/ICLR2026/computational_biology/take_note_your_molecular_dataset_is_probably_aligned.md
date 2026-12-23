@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 709352e67629e6d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/) for clean math rendering, diagrams, and cross-venue search.
+
 # Take Note: Your Molecular Dataset Is Probably Aligned
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zrCGvLOrTL](https://openreview.net/forum?id=zrCGvLOrTL)  
 **Code**: https://github.com/sciai-lab/are-my-molecules-aligned  
 **Area**: Geometric Deep Learning / Molecular Machine Learning  
-**Keywords**: orientation bias, equivariance, data augmentation, QM9, SO(3)
+**Keywords**: orientation bias, equivariance, data augmentation, QM9, SO(3)  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/](https://en.papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/)  
 
 ## TL;DR
 This paper systematically reveals and quantifies a pitfall often overlooked by machine learning newcomers in mainstream molecular datasets like QM9, QMugs, and OMol25: molecules are not randomly oriented. A simple classifier can distinguish original samples from randomly rotated ones with high accuracy, and neural networks can even predict molecular properties by "looking only at the orientation," reminding the community that the performance of non-equivariant models without rotation augmentation is artificially inflated by these spurious signals.

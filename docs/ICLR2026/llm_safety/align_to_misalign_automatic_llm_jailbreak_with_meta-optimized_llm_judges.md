@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36cb511f37bbbe53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align to Misalign: Automatic LLM Jailbreak with Meta-Optimized LLM Judges
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gGjwMNAYAr](https://openreview.net/forum?id=gGjwMNAYAr)  
 **Code**: https://github.com/hamin2065/AMIS  
 **Area**: LLM Security / Jailbreak Attacks / Red Teaming  
-**Keywords**: Jailbreak Attack, Meta-Optimization, LLM Judge, Bi-level Optimization, Scoring Template
+**Keywords**: Jailbreak Attack, Meta-Optimization, LLM Judge, Bi-level Optimization, Scoring Template  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/](https://en.papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/)  
 
 ## TL;DR
 AMIS upgrades "automatic jailbreaking" from "optimizing only attack prompts" to a bi-level meta-optimization framework that "simultaneously evolves attack prompts and scoring templates." The inner loop uses fine-grained continuous scores to guide prompt iteration, while the outer loop employs a newly proposed "ASR Alignment Score" to optimize the scoring template in reverse. This ensures scores increasingly align with actual attack success, ultimately achieving a 100% ASR on Claude-4-Sonnet, exceeding baselines by an average of over 70 percentage points.

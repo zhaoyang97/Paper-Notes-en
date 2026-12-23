@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8ab2795372b5a51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/reasoning_diffusion_for_unpaired_test_time_out-of-distribution_text-image_to_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/reasoning_diffusion_for_unpaired_test_time_out-of-distribution_text-image_to_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Diffusion for Unpaired Test Time Out-of-distribution Text-Image to Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Reasoning_Diffusion_for_Unpaired_Test_Time_Out-of-distribution_Text-Image_to_Video_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Models / Multi-modal Reasoning  
-**Keywords**: Text-to-Image-to-Video, Unpaired Conditions, OOD Generation, MLLM Reasoning, Diffusion Transformer
+**Keywords**: Text-to-Image-to-Video, Unpaired Conditions, OOD Generation, MLLM Reasoning, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/reasoning_diffusion_for_unpaired_test_time_out-of-distribution_text-image_to_vid/](https://en.papernotes.org/CVPR2026/video_generation/reasoning_diffusion_for_unpaired_test_time_out-of-distribution_text-image_to_vid/)  
 
 ## TL;DR
 Addressing common real-world unpaired inputs where text and image semantics are misaligned and the image is not necessarily the first frame, this paper utilizes an MLLM (VisionNarrator) to reason seemingly unrelated conditions into a frame-by-frame script. An AlignFormer then converts the reasoning results into frame-wise latents injected into the Wan2.1 diffusion model to generate videos that are both visually and semantically consistent.

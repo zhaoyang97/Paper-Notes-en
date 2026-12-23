@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf8989c6c769b492
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/progtrack_a_multi-object_tracking_algorithm_with_progressive_matching_strategy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/progtrack_a_multi-object_tracking_algorithm_with_progressive_matching_strategy/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProgTrack: A Multi-Object Tracking Algorithm with Progressive Matching Strategy
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ProgTrack_A_Multi-Object_Tracking_Algorithm_with_Progressive_Matching_Strategy_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding / Multi-Object Tracking  
-**Keywords**: Multi-object tracking, UAV, Progressive matching, Context-enhanced ReID, Global motion information
+**Keywords**: Multi-object tracking, UAV, Progressive matching, Context-enhanced ReID, Global motion information  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/progtrack_a_multi-object_tracking_algorithm_with_progressive_matching_strategy/](https://en.papernotes.org/CVPR2026/video_understanding/progtrack_a_multi-object_tracking_algorithm_with_progressive_matching_strategy/)  
 
 ## TL;DR
 ProgTrack mimics the human eye's tracking habit of "large first, small later, then fill gaps" by decomposing UAV multi-object tracking into a three-stage progressive matching process: "large objects use IoU, small objects use Context-Enhanced ReID, and remaining hard-to-match targets use relative inter-object positions." Coupled with a Pure Kalman Filter (PKF) that handles occlusions and missed detections, it achieves SOTA MOTP/IDF1 results on VisDrone2019 and MDMT.

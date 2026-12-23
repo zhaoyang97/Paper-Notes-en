@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 732a947f71e9e4bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference-based Policy Optimization from Sparse-reward Offline Dataset
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zyLI9LEmry](https://openreview.net/forum?id=zyLI9LEmry)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Offline RL / Preference Learning  
-**Keywords**: Offline Reinforcement Learning, Sparse Rewards, Contrastive Preference Learning, Value Overestimation, Data Degradation
+**Keywords**: Offline Reinforcement Learning, Sparse Rewards, Contrastive Preference Learning, Value Overestimation, Data Degradation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/](https://en.papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/)  
 
 ## TL;DR
 PREFORL reformulates sparse-reward offline RL as a contrastive preference learning problem. By bypassing value function estimation and contrasting successful trajectories against both "in-dataset failures" and "synthesized out-of-distribution failures," it suppresses value overestimation and enhances robustness. It consistently outperforms SOTA methods like CQL, IQL, CPL, and ReBRAC on sparse-reward benchmarks including Adroit, Sparse-MuJoCo, Maze2D, and MetaWorld.

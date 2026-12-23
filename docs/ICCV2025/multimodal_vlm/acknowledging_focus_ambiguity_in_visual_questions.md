@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7c00ae78e47590eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/acknowledging_focus_ambiguity_in_visual_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/acknowledging_focus_ambiguity_in_visual_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Acknowledging Focus Ambiguity in Visual Questions
 
 **Conference**: ICCV 2025
 **Code**: None (dataset available at [https://vizwiz.org/](https://vizwiz.org/))  
 **Area**: Multimodal VLM
-**Keywords**: Visual Question Answering, Focus Ambiguity, Dataset, Visual Grounding, Multimodal Benchmark
+**Keywords**: Visual Question Answering, Focus Ambiguity, Dataset, Visual Grounding, Multimodal Benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/acknowledging_focus_ambiguity_in_visual_questions/](https://en.papernotes.org/ICCV2025/multimodal_vlm/acknowledging_focus_ambiguity_in_visual_questions/)  
 
 ## TL;DR
 

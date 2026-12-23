@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f420adf4b7bdff42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Traces, Unexpected Outcomes: Investigating the Disconnect in Trace-Based Knowledge Distillation
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.13792](https://arxiv.org/abs/2505.13792)  
 **Code**: Yes (GitHub)  
 **Area**: Explainability / Knowledge Distillation  
-**Keywords**: CoT reasoning chains, knowledge distillation, semantic correctness, explainability, reasoning chain faithfulness
+**Keywords**: CoT reasoning chains, knowledge distillation, semantic correctness, explainability, reasoning chain faithfulness  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/](https://en.papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/)  
 
 ## TL;DR
 By constructing a verifiable intermediate reasoning chain dataset using a rule-based problem decomposition method, this work reveals that the semantic correctness of CoT reasoning chains is unreliably correlated with final answer accuracy (correct chains lead to correct answers only 28% of the time). Furthermore, the most interpretable reasoning chains are not the most performance-enhancing—lengthy R1 chains perform best but are rated as the least interpretable by users.

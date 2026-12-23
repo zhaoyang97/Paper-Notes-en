@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ff3395e23e133be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConvMix: A Mixed-Criteria Data Augmentation Framework for Conversational Dense Retrieval
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04001](https://arxiv.org/abs/2508.04001)  
 **Code**: None  
 **Area**: Conversational Information Retrieval
-**Keywords**: Conversational Retrieval, Data Augmentation, LLM Generation, In-Distribution Supervision, Fisher Information
+**Keywords**: Conversational Retrieval, Data Augmentation, LLM Generation, In-Distribution Supervision, Fisher Information  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/](https://en.papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/)  
 
 ## TL;DR
 This paper proposes ConvMix, a mixed-criteria data augmentation framework that leverages LLMs to perform scalable relevance annotation augmentation from both query and document directions, combined with clustering-based diversity selection and Fisher information-based in-distribution supervision, to systematically improve conversational dense retrieval performance.

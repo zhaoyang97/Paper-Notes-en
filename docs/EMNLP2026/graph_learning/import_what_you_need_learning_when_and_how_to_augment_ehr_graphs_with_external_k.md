@@ -15,13 +15,17 @@ date: 2026-12-02
 content_hash: a96cd41080223d15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/) for clean math rendering, diagrams, and cross-venue search.
+
 # Import What You Need: Learning When and How to Augment EHR Graphs with External Knowledge
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1022/)  
 **Code**: [https://github.com/ChenC2002/ReTA](https://github.com/ChenC2002/ReTA)  
 **Area**: Graph Learning  
-**Keywords**: Electronic Health Records (EHR), External Knowledge Graphs, Topology Augmentation, Reinforcement Learning, Decoupled Graph Encoding
+**Keywords**: Electronic Health Records (EHR), External Knowledge Graphs, Topology Augmentation, Reinforcement Learning, Decoupled Graph Encoding  
+**Web**: [https://en.papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/](https://en.papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/)  
 
 ## TL;DR
 Addressing the noise, latency, and context-blindness of conventional static medical knowledge graph augmentation, ReTA introduces a reinforcement learning framework that dynamically decides whether, what, and how to import knowledge on a per-visit basis across Soft Import (feature shifting), Hard Import (subgraph grafting), and Skip (abstention).

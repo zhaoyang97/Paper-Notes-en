@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b73f124f1e1c0f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/using_diffusion_priors_for_video_amodal_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/using_diffusion_priors_for_video_amodal_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Using Diffusion Priors for Video Amodal Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04623](https://arxiv.org/abs/2412.04623)  
 **Code**: None  
 **Area**: Segmentation  
-**Keywords**: Video amodal segmentation, video diffusion models, occlusion completion, temporal consistency, depth conditioning
+**Keywords**: Video amodal segmentation, video diffusion models, occlusion completion, temporal consistency, depth conditioning  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/using_diffusion_priors_for_video_amodal_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/using_diffusion_priors_for_video_amodal_segmentation/)  
 
 ## TL;DR
 

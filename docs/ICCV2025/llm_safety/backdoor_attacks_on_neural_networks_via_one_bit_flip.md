@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5d66779099978709
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/backdoor_attacks_on_neural_networks_via_one_bit_flip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/backdoor_attacks_on_neural_networks_via_one_bit_flip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Backdoor Attacks on Neural Networks via One-Bit Flip
 
 **Conference**: ICCV 2025
 **Code**: N/A  
 **Area**: Safety  
-**Keywords**: backdoor attack, bit-flip attack, Rowhammer, quantized model, one-bit flip
+**Keywords**: backdoor attack, bit-flip attack, Rowhammer, quantized model, one-bit flip  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/backdoor_attacks_on_neural_networks_via_one_bit_flip/](https://en.papernotes.org/ICCV2025/llm_safety/backdoor_attacks_on_neural_networks_via_one_bit_flip/)  
 
 ## TL;DR
 

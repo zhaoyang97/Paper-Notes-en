@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f0cb7c1768bda36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Vision-Language Models Really Understand Visual Language?
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.00193](https://arxiv.org/abs/2410.00193)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Language Understanding, Diagram Understanding, LVLM Evaluation, Relational Reasoning, Background Knowledge Shortcut
+**Keywords**: Visual Language Understanding, Diagram Understanding, LVLM Evaluation, Relational Reasoning, Background Knowledge Shortcut  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/](https://en.papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/)  
 
 ## TL;DR
 This work systematically evaluates the diagram understanding capabilities of large vision-language models (LVLMs) by constructing a comprehensive test suite (including synthetic and real-world diagrams). It reveals that while models can identify entities, their understanding of relationships is extremely limited; their seemingly excellent performance in diagram reasoning actually stems from utilizing background knowledge as a shortcut.

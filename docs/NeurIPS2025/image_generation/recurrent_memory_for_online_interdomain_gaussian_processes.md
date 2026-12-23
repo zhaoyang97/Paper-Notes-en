@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d143586697fc2b1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/recurrent_memory_for_online_interdomain_gaussian_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/recurrent_memory_for_online_interdomain_gaussian_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recurrent Memory for Online Interdomain Gaussian Processes
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.08736](https://arxiv.org/abs/2502.08736)  
 **Code**: [GitHub](https://github.com/harrisonzhu508/HIPPOSVGP)  
 **Area**: Gaussian Processes / Online Learning
-**Keywords**: Gaussian Processes, HiPPO, Online Learning, Long-term Memory, State Space Models
+**Keywords**: Gaussian Processes, HiPPO, Online Learning, Long-term Memory, State Space Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/recurrent_memory_for_online_interdomain_gaussian_processes/](https://en.papernotes.org/NeurIPS2025/image_generation/recurrent_memory_for_online_interdomain_gaussian_processes/)  
 
 ## TL;DR
 

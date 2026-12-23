@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d2f1ebee5e7ec0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distorted or Fabricated? A Survey on Hallucination in Video LLMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.12944](https://arxiv.org/abs/2604.12944)  
 **Code**: [GitHub](https://github.com/hukcc/Awesome-Video-Hallucination)  
 **Area**: Hallucination Detection  
-**Keywords**: Video LLM Hallucination, Dynamic Distortion, Content Fabrication, Spatiotemporal Reasoning, Multimodality
+**Keywords**: Video LLM Hallucination, Dynamic Distortion, Content Fabrication, Spatiotemporal Reasoning, Multimodality  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/](https://en.papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/)  
 
 ## TL;DR
 This paper provides the first systematic classification of hallucinations in Video Large Language Models (Vid-LLMs), proposing a mechanism-driven taxonomy comprising "Dynamic Distortion" (errors in spatiotemporal relations and reference consistency) and "Content Fabrication" (driven by statistical priors and audio-visual conflicts), while surveying evaluation benchmarks, mitigation strategies, and root causes.

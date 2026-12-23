@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d26c66d7f630e857
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guided Policy Optimization under Partial Observability
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d26c66d7f630e857
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Partially Observable RL  
 **Keywords**: POMDP, Privileged Information, Teacher-Student Learning, Imitation Gap, Policy Mirror Descent, GPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/](https://en.papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/)  
 
 ## TL;DR
 To address the **imitation gap** often encountered when "distilling a teacher trained with privileged information into a student," the GPO framework is proposed. It enables a guider (using privileged information) and a learner (observing partial information) to perform **simultaneous co-training**. Through "backtracking" constraints, the guider is consistently pulled back into a range that the learner can imitate, providing a theoretical guarantee that the student's supervised learning is equivalent to direct RL, thereby fully utilizing privileged information without leaving behind an "impossibly good teacher" that cannot be learned.

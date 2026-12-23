@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a36cb3556f13f99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/seeing_through_touch_tactile_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/seeing_through_touch_tactile_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Through Touch: Tactile-Driven Visual Localization of Material Regions
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.11579](https://arxiv.org/abs/2604.11579)  
 **Code**: [https://mm.kaist.ac.kr/projects/SeeingThroughTouch/](https://mm.kaist.ac.kr/projects/SeeingThroughTouch/)  
 **Area**: Multimodal VLM  
-**Keywords**: Tactile localization, Visual-tactile alignment, Material segmentation, Cross-modal learning, Dataset
+**Keywords**: Tactile localization, Visual-tactile alignment, Material segmentation, Cross-modal learning, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/seeing_through_touch_tactile_localization/](https://en.papernotes.org/CVPR2026/multimodal_vlm/seeing_through_touch_tactile_localization/)  
 
 ## TL;DR
 This paper proposes the tactile localization task—identifying regions in an image that share the same material properties as a given tactile input. By learning dense cross-modal features through local visual-tactile alignment and a material diversity pairing strategy, the authors construct two new tactile-material segmentation datasets.

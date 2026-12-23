@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42543c1e21ee41fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/rast_a_retrieval_augmented_spatio-temporal_framework_for_traffic_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/rast_a_retrieval_augmented_spatio-temporal_framework_for_traffic_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAST: A Retrieval Augmented Spatio-Temporal Framework for Traffic Prediction
 
 **Conference**: AAAI2026
 **arXiv**: [2508.16623](https://arxiv.org/abs/2508.16623)  
 **Code**: [RWLinno/RAST](https://github.com/RWLinno/RAST)  
 **Area**: Autonomous Driving
-**Keywords**: traffic prediction, retrieval-augmented, spatio-temporal forecasting, memory bank, STGNN
+**Keywords**: traffic prediction, retrieval-augmented, spatio-temporal forecasting, memory bank, STGNN  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/rast_a_retrieval_augmented_spatio-temporal_framework_for_traffic_prediction/](https://en.papernotes.org/AAAI2026/autonomous_driving/rast_a_retrieval_augmented_spatio-temporal_framework_for_traffic_prediction/)  
 
 ## TL;DR
 This work introduces the RAG paradigm into spatio-temporal forecasting by maintaining a dual-dimensional memory bank to store historical spatio-temporal patterns and retrieving them at inference time for fusion. The resulting general-purpose retrieval-augmented spatio-temporal prediction framework, RAST, achieves state-of-the-art performance on six traffic datasets while requiring only 1/12 the GPU memory of competing methods.

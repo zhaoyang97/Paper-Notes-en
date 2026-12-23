@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaf372562a2ceea8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiProLoRA: Bilevel Prompt LoRA for Real Scene Recovery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_BiProLoRA_Bilevel_Prompt_LoRA_for_Real_Scene_Recovery_CVPR_2026_paper.html)  
 **Code**: https://github.com/Defender0527/BiProLoRA  
 **Area**: Image Restoration / Diffusion Models  
-**Keywords**: Real Scene Recovery, Synthetic-to-Real Adaptation, LoRA, Prompt Embedding, Bilevel Optimization
+**Keywords**: Real Scene Recovery, Synthetic-to-Real Adaptation, LoRA, Prompt Embedding, Bilevel Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/](https://en.papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/)  
 
 ## TL;DR
 To address the severe degradation issue when large diffusion models "trained on synthetic data generalize to real scenes," BiProLoRA first calibrates the VAE auto-encoder path to the real degradation distribution via self-supervised distribution fidelity learning. It then formulates "LoRA for structure recovery and Prompt for degradation-aware modulation" as a bilevel (hyperparameter optimization) problem for joint training. Using real data equivalent to only 10% of the synthetic data volume, it surpasses SOTA across five non-reference metrics in low-light, dehazing, and underwater tasks.

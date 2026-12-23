@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe1a46e03d0615bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Sparse Adaptive Guidance for Dependency-Aware Tabular Data Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2604.24368](https://arxiv.org/abs/2604.24368)  
 **Code**: https://github.com/ShuoYangtum/SAGE  
 **Area**: Synthetic Tabular Data / LLM Data Generation / Dependency Modeling  
-**Keywords**: Tabular data generation, sparse dependency, mutual information, dynamic guidance, synthetic data quality
+**Keywords**: Tabular data generation, sparse dependency, mutual information, dynamic guidance, synthetic data quality  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/](https://en.papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/)  
 
 ## TL;DR
 SAGE discretizes tabular features into value-aware pseudo-features and constructs a sparse dynamic dependency graph based on mutual information to guide LLM generation, thereby enhancing downstream utility, constraint consistency, and realism of synthetic tabular data.

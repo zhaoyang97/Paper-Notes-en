@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 34bbf93b59ea6c37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CroCoDiLight: Repurposing Cross-View Completion Encoders for Relighting
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 34bbf93b59ea6c37
 **Code**: [https://github.com/alistairfoggin/CroCoDiLight](https://github.com/alistairfoggin/CroCoDiLight)  
 **Area**: Image Generation / Relighting / Intrinsic Image Decomposition  
 **Keywords**: Relighting, Cross-view Completion (CroCo), Illumination Decoupling, Shadow Removal, Albedo Estimation, Self-supervised  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/](https://en.papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/)  
 
 ## TL;DR
 This paper reveals that the latent space of the geometric vision pre-trained model CroCo implicitly encodes illumination information. By using minimal data (two orders of magnitude less than used for CroCo), the authors decouple its patch latent representations into "a global illumination vector + per-patch intrinsic vectors," leveraging a series of photometric tasks such as relighting, shadow removal, and albedo estimation without intensive retraining.

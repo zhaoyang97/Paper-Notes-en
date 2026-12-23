@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5e85e9f481a696d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/reconstruction_and_secrecy_under_approximate_distance_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/reconstruction_and_secrecy_under_approximate_distance_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstruction and Secrecy under Approximate Distance Queries
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -23,7 +26,8 @@ content_hash: 5e85e9f481a696d9
 **Authors**: Shay Moran (Technion & Google Research), Elizaveta Nesterova (Technion)
 **Code**: Not released  
 **Area**: Safety  
-**Keywords**: Reconstruction attacks, privacy protection, approximate distance queries, metric spaces, Chebyshev radius, pseudo-finite spaces
+**Keywords**: Reconstruction attacks, privacy protection, approximate distance queries, metric spaces, Chebyshev radius, pseudo-finite spaces  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/reconstruction_and_secrecy_under_approximate_distance_queries/](https://en.papernotes.org/NeurIPS2025/llm_safety/reconstruction_and_secrecy_under_approximate_distance_queries/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2446de884f72f94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiTASK: Multi-Task Fine-Tuning with Diffeomorphic Transformations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.06029](https://arxiv.org/abs/2502.06029)  
 **Code**: Yes (see paper)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Diffeomorphic Transformations, Singular Value Preservation, Multi-Task Learning, PEFT, Vision Transformer
+**Keywords**: Diffeomorphic Transformations, Singular Value Preservation, Multi-Task Learning, PEFT, Vision Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/](https://en.papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/)  
 
 ## TL;DR
 Proposes DiTASK, which utilizes continuous piecewise-affine (CPAB) diffeomorphic transformations to smoothly transform the singular values of pretrained weight matrices while keeping the singular vectors unchanged. It achieves full-rank update multi-task fine-tuning with only about 32 parameters per layer, outperforming MTLoRA by 26.27% relative improvement with 75% fewer parameters on PASCAL MTL.

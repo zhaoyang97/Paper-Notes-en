@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d8f9c5834bcdb460
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaptiveAE: An Adaptive Exposure Strategy for HDR Capturing in Dynamic Scenes
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.13503](https://arxiv.org/abs/2508.13503)  
 **Code**: None (not released)  
 **Area**: Other
-**Keywords**: HDR imaging, auto-exposure, reinforcement learning, motion blur, exposure fusion
+**Keywords**: HDR imaging, auto-exposure, reinforcement learning, motion blur, exposure fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/](https://en.papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/)  
 
 ## TL;DR
 This paper proposes AdaptiveAE, which formulates HDR bracketed exposure capture as a Markov Decision Process (MDP) using deep reinforcement learning, jointly optimizing ISO and shutter speed combinations to adaptively select optimal exposure parameters for dynamic scenes within a user-defined time budget. The method achieves PSNR 39.70 on the HDRV dataset, outperforming the previous best method Hasinoff et al. (37.59) by 2.1 dB.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ea5899fb83ab884
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/scaling_laws_for_native_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/scaling_laws_for_native_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws for Native Multimodal Models
 
 **Conference**: ICCV 2025 (Oral)
 **arXiv**: [2504.07951](https://arxiv.org/abs/2504.07951)  
 **Code**: N/A  
 **Area**: Multimodal VLM / Scaling Laws
-**Keywords**: native multimodal, early fusion, late fusion, scaling laws, MoE
+**Keywords**: native multimodal, early fusion, late fusion, scaling laws, MoE  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/scaling_laws_for_native_multimodal_models/](https://en.papernotes.org/ICCV2025/multimodal_vlm/scaling_laws_for_native_multimodal_models/)  
 
 ## TL;DR
 

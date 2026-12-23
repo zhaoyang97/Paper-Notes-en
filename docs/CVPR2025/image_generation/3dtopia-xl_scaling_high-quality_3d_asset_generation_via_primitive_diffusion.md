@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40c33a68885e6dd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DTopia-XL: Scaling High-Quality 3D Asset Generation via Primitive Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.12957](https://arxiv.org/abs/2409.12957)  
 **Code**: [https://github.com/3DTopia/3DTopia-XL](https://github.com/3DTopia/3DTopia-XL)  
 **Area**: 3D Generation / Image Generation  
-**Keywords**: 3D Generation, PBR Materials, Primitive Representation, Diffusion Transformer, Textured Mesh
+**Keywords**: 3D Generation, PBR Materials, Primitive Representation, Diffusion Transformer, Textured Mesh  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/](https://en.papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/)  
 
 ## TL;DR
 This paper proposes 3DTopia-XL, a native 3D generation model based on a novel primitive representation PrimX and a Diffusion Transformer. It generates high-quality 3D assets with high-resolution geometry, texture, and PBR materials from text or image inputs, significantly outperforming existing methods in both quality and efficiency.

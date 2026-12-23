@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 005bf27fdeec374c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/taming_rectified_flow_for_inversion_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/taming_rectified_flow_for_inversion_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Rectified Flow for Inversion and Editing
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.04746](https://arxiv.org/abs/2411.04746)  
 **Code**: [https://github.com/wangjiangshan0725/RF-Solver-Edit](https://github.com/wangjiangshan0725/RF-Solver-Edit)  
 **Area**: Diffusion Models / Image Editing / Video Editing  
-**Keywords**: Rectified Flow, ODE Solver, Image Inversion, Image Editing, Taylor Expansion
+**Keywords**: Rectified Flow, ODE Solver, Image Inversion, Image Editing, Taylor Expansion  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/taming_rectified_flow_for_inversion_and_editing/](https://en.papernotes.org/ICML2025/image_generation/taming_rectified_flow_for_inversion_and_editing/)  
 
 ## TL;DR
 

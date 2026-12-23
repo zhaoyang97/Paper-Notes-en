@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 38f9351953fbdad4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/simrod_a_simple_baseline_for_raw_object_detection_with_global_and_local_enhancem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/simrod_a_simple_baseline_for_raw_object_detection_with_global_and_local_enhancem/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimROD: A Simple Baseline for Raw Object Detection with Global and Local Enhancements
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.07101](https://arxiv.org/abs/2503.07101)  
 **Code**: [https://ocean146.github.io/SimROD2025/](https://ocean146.github.io/SimROD2025/)  
 **Area**: Object Detection
-**Keywords**: RAW image, object detection, Gamma enhancement, green channel, lightweight
+**Keywords**: RAW image, object detection, Gamma enhancement, green channel, lightweight  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/simrod_a_simple_baseline_for_raw_object_detection_with_global_and_local_enhancem/](https://en.papernotes.org/AAAI2026/object_detection/simrod_a_simple_baseline_for_raw_object_detection_with_global_and_local_enhancem/)  
 
 ## TL;DR
 

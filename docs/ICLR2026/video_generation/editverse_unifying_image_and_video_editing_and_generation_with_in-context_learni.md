@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 60db96d22e5e87fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 60db96d22e5e87fb
 **Code**: To be confirmed (See project page in the paper)  
 **Area**: Video Generation / Video Editing / Multimodal Generation  
 **Keywords**: Unified framework, In-context learning, Full self-attention, Video editing, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/](https://en.papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/)  
 
 ## TL;DR
 EditVerse unifies text, images, and videos into a single interleaved token sequence. By employing full self-attention for in-context learning, a single 2B model supports both generation and editing across image and video domains. A self-constructed 232K video editing data pipeline transfers editing knowledge from the image domain to the data-scarce video domain. Experimental results on the EditVerseBench show that this method outperforms open-source baselines and even surpasses the commercial model Runway Aleph in editing fidelity.

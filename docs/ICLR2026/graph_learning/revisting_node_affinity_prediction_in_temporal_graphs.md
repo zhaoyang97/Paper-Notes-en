@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0c3c9e50d6e1e60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Node Affinity Prediction in Temporal Graphs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6UvkemEgK3](https://openreview.net/forum?id=6UvkemEgK3)  
 **Code**: https://github.com/orfeld415/NAVIS  
 **Area**: Temporal Graph Learning  
-**Keywords**: Temporal Graph Neural Networks, Node Affinity Prediction, State Space Models, Ranking Loss, Global Virtual State
+**Keywords**: Temporal Graph Neural Networks, Node Affinity Prediction, State Space Models, Ranking Loss, Global Virtual State  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/](https://en.papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/)  
 
 ## TL;DR
 This paper identifies that existing Temporal Graph Neural Networks (TGNNs) surprisingly underperform against simple heuristics like Moving Average in "node affinity prediction." The root cause is their inability to express moving averages and their use of cross-entropy loss, which is ill-suited for ranking. Consequently, the authors propose NAVIS—a learnable linear State Space Model (SSM) that generalizes heuristics as special cases. Combined with a ranking loss, NAVIS outperforms both heuristics and all existing TGNNs on the Temporal Graph Benchmark (TGB).

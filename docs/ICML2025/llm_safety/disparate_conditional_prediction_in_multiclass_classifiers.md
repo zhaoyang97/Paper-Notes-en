@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 726fbf6256fe9665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disparate Conditional Prediction in Multiclass Classifiers
 
 **Conference**: ICML 2025  
 **arXiv**: [2206.03234](https://arxiv.org/abs/2206.03234)  
 **Code**: [sivansabato/DCPmulticlass](https://github.com/sivansabato/DCPmulticlass)  
 **Area**: Safety  
-**Keywords**: Fairness Auditing, Multiclass Classification, Equalized Odds, Disparate Conditional Prediction, Linear Programming
+**Keywords**: Fairness Auditing, Multiclass Classification, Equalized Odds, Disparate Conditional Prediction, Linear Programming  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/](https://en.papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/)  
 
 ## TL;DR
 

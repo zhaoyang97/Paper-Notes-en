@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: feb054a9ec7378f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/had_heterogeneity-aware_distillation_for_lifelong_heterogeneous_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/had_heterogeneity-aware_distillation_for_lifelong_heterogeneous_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAD: Heterogeneity-Aware Distillation for Lifelong Heterogeneous Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HAD_Heterogeneity-Aware_Distillation_for_Lifelong_Heterogeneous_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/Deexaa/HAD  
 **Area**: Continual Learning / Lifelong Learning / Dense Prediction  
-**Keywords**: Lifelong Learning, Catastrophic Forgetting, Heterogeneous Tasks, Self-distillation, Dense Prediction
+**Keywords**: Lifelong Learning, Catastrophic Forgetting, Heterogeneous Tasks, Self-distillation, Dense Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/had_heterogeneity-aware_distillation_for_lifelong_heterogeneous_learning/](https://en.papernotes.org/CVPR2026/self_supervised/had_heterogeneity-aware_distillation_for_lifelong_heterogeneous_learning/)  
 
 ## TL;DR
 This paper extends lifelong learning from "homogeneous task streams" to "heterogeneous task streams" (LHL) and instantiates it in dense prediction scenarios (LHL4DP). It proposes HAD (Heterogeneity-Aware Distillation), an exemplar-free method that utilizes a frozen teacher to generate pseudo-labels for self-distillation. Two complementary terms, Distribution-Balanced HAD (DB-HAD) and Saliency-Guided HAD (SG-HAD), are introduced to alleviate category/numerical imbalance in pseudo-labels and the loss of boundary information. The method significantly outperforms existing lifelong learning approaches on CityScapes, NYUv2, and Taskonomy.

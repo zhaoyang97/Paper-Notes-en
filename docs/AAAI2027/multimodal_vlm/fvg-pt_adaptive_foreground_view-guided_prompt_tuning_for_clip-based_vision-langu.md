@@ -12,6 +12,9 @@ tags:
 content_hash: 73052f213ad9361e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # FVG-PT: Adaptive Foreground View-Guided Prompt Tuning for CLIP-based Vision-Language Models
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
@@ -19,6 +22,7 @@ content_hash: 73052f213ad9361e
 **Code**: [https://github.com/JREion/FVG-PT](https://github.com/JREion/FVG-PT)  
 **Area**: Multimodal VLM  
 **Keywords**: prompt tuning, foreground distillation, image-text alignment, prior calibration, few-shot classification  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/](https://en.papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/)  
 
 ## TL;DR
 

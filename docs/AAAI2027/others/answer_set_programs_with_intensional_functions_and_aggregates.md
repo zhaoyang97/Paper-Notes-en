@@ -12,6 +12,9 @@ tags:
 content_hash: e4efbb7661146563
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/others/answer_set_programs_with_intensional_functions_and_aggregates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/others/answer_set_programs_with_intensional_functions_and_aggregates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Answer Set Programs with Intensional Functions and Aggregates
 
 **Conference**: AAAI2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: e4efbb7661146563
 **Code**: [https://github.com/krr-uno/funasp](https://github.com/krr-uno/funasp)  
 **Area**: Others  
 **Keywords**: answer set programming, intensional functions, partial functions, aggregates, stable models  
+**Web**: [https://en.papernotes.org/AAAI2027/others/answer_set_programs_with_intensional_functions_and_aggregates/](https://en.papernotes.org/AAAI2027/others/answer_set_programs_with_intensional_functions_and_aggregates/)  
 
 ## TL;DR
 

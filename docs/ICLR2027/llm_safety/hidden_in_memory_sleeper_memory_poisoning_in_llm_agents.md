@@ -14,6 +14,9 @@ content_hash: 41dd8fd8ab319ffc
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/hidden_in_memory_sleeper_memory_poisoning_in_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/hidden_in_memory_sleeper_memory_poisoning_in_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hidden in Memory: Sleeper Memory Poisoning in LLM Agents
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=0imYw5ajm4](https://openreview.net/forum?id=0imYw5ajm4)  
 **Code**: [https://github.com/ivaxi0s/LLM-agent-memory-poisoning](https://github.com/ivaxi0s/LLM-agent-memory-poisoning)  
 **Area**: Safety  
-**Keywords**: Sleeper Memory Poisoning, Persistent Memory, Indirect Prompt Injection, Agent Security, Universal Adversarial Payloads
+**Keywords**: Sleeper Memory Poisoning, Persistent Memory, Indirect Prompt Injection, Agent Security, Universal Adversarial Payloads  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/hidden_in_memory_sleeper_memory_poisoning_in_llm_agents/](https://en.papernotes.org/ICLR2027/llm_safety/hidden_in_memory_sleeper_memory_poisoning_in_llm_agents/)  
 
 ## TL;DR
 This paper introduces and systematically evaluates sleeper memory poisoning against memory-augmented LLM agents, combining actor-critic universal payload search with retrieval-aware goal rewriting to achieve up to 99.8% memory injection on GPT-5.5 and steer agentic actions in 60-89% of future-session retrievals.

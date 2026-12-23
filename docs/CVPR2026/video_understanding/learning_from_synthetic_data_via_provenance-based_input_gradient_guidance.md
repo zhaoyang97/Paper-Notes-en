@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ea3834354461077
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/learning_from_synthetic_data_via_provenance-based_input_gradient_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/learning_from_synthetic_data_via_provenance-based_input_gradient_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Synthetic Data via Provenance-Based Input Gradient Guidance
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02946](https://arxiv.org/abs/2604.02946)  
 **Code**: None  
 **Area**: Deep Learning Methods  
-**Keywords**: Synthetic Data Learning, Input Gradient Guidance, Spurious Correlation Suppression, Data Augmentation, Provenance Information
+**Keywords**: Synthetic Data Learning, Input Gradient Guidance, Spurious Correlation Suppression, Data Augmentation, Provenance Information  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/learning_from_synthetic_data_via_provenance-based_input_gradient_guidance/](https://en.papernotes.org/CVPR2026/video_understanding/learning_from_synthetic_data_via_provenance-based_input_gradient_guidance/)  
 
 ## TL;DR
 

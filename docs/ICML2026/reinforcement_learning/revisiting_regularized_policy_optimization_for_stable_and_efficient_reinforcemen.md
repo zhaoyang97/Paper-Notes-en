@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 137e12746a629925
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/revisiting_regularized_policy_optimization_for_stable_and_efficient_reinforcemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/revisiting_regularized_policy_optimization_for_stable_and_efficient_reinforcemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Regularized Policy Optimization for Stable and Efficient Reinforcement Learning in Two-Player Games
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 137e12746a629925
 **Code**: TBD  
 **Area**: Reinforcement Learning / Self-Play / Board Games  
 **Keywords**: Regularized Policy Optimization, Reverse KL, Entropy Regularization, λ-return, Searchless AlphaZero  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/revisiting_regularized_policy_optimization_for_stable_and_efficient_reinforcemen/](https://en.papernotes.org/ICML2026/reinforcement_learning/revisiting_regularized_policy_optimization_for_stable_and_efficient_reinforcemen/)  
 
 ## TL;DR
 KLENT recombines three mature components—reverse-KL regularization (to control policy update scale), entropy regularization (to maintain exploration), and λ-return (to balance bias and variance)—into model-free self-play RL. It achieves 4x the training efficiency of Gumbel AlphaZero across five board games and provides convergence proofs for both normal-form and finite-length scenarios.

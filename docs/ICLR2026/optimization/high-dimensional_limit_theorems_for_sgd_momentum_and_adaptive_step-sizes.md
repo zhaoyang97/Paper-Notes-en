@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e70c6ca88d62056b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-dimensional limit theorems for SGD: Momentum and Adaptive Step-sizes
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e70c6ca88d62056b
 **Code**: TBD  
 **Area**: Optimization Theory / High-dimensional Stochastic Optimization  
 **Keywords**: High-dimensional scaling limits, SGD Momentum, Adaptive step-sizes, Gradient normalization, Spiked Tensor PCA, Single Index Models  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/](https://en.papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/)  
 
 ## TL;DR
 Ours extends the "effective dynamics" high-dimensional scaling limit framework by Ben Arous et al. to SGD with Polyak momentum (SGD-M) and adaptive step-size SGD with scalar preconditioning. It proves that at the critical step-size, SGD-M amplifies high-dimensional fluctuations and differs from online SGD only by a time rescaling, whereas a simple preconditioner that normalizes the gradient to unit norm (SGD-U) can broaden the range of convergent step-sizes and push fixed points closer to the population optimum.

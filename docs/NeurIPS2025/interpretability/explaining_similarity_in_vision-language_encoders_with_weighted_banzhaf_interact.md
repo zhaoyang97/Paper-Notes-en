@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1a69b7c732d4d50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining Similarity in Vision-Language Encoders with Weighted Banzhaf Interactions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.05430](https://arxiv.org/abs/2508.05430)  
 **Code**: [hbaniecki/fixlip](https://github.com/hbaniecki/fixlip)  
 **Area**: Interpretability
-**Keywords**: CLIP interpretability, Banzhaf interaction, game theory, cross-modal interaction, saliency map
+**Keywords**: CLIP interpretability, Banzhaf interaction, game theory, cross-modal interaction, saliency map  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/](https://en.papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/)  
 
 ## TL;DR
 FIxLIP proposes a game-theoretic framework based on weighted Banzhaf interaction indices that unifies the decomposition of similarity predictions in vision-language encoders (e.g., CLIP, SigLIP-2) into first-order token attributions and second-order cross-modal/intra-modal interactions, surpassing existing first-order attribution methods in both efficiency and faithfulness.

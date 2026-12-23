@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1f7202158b8efcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/precise_event_spotting_in_sports_videos_solving_long-range_dependency_and_class_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/precise_event_spotting_in_sports_videos_solving_long-range_dependency_and_class_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Precise Event Spotting in Sports Videos: Solving Long-Range Dependency and Class Imbalance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00147](https://arxiv.org/abs/2503.00147)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Precise event spotting, sports videos, class imbalance, temporal dependency, contrastive learning
+**Keywords**: Precise event spotting, sports videos, class imbalance, temporal dependency, contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/precise_event_spotting_in_sports_videos_solving_long-range_dependency_and_class_/](https://en.papernotes.org/CVPR2025/llm_pretraining/precise_event_spotting_in_sports_videos_solving_long-range_dependency_and_class_/)  
 
 ## TL;DR
 

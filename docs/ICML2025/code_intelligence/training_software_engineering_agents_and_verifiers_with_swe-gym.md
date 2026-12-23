@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d95b3ae98308d298
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Software Engineering Agents and Verifiers with SWE-Gym
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.21139](https://arxiv.org/abs/2412.21139)  
 **Code**: Yes (Publicly released SWE-Gym environments, models, and trajectory data)  
 **Area**: Code Intelligence  
-**Keywords**: Software Engineering Agents, SWE-Bench, Training Environments, Verifier, Inference-time scaling
+**Keywords**: Software Engineering Agents, SWE-Bench, Training Environments, Verifier, Inference-time scaling  
+**Web**: [https://en.papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/](https://en.papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/)  
 
 ## TL;DR
 This paper proposes SWE-Gym, the first environment designed for training software engineering (SWE) agents, containing 2,438 real-world task instances from 11 open-source Python repositories. By leveraging rejection sampling fine-tuning on SWE-Gym to train SWE agents and verifiers, it achieves resolve rates of $32.0\%$ on SWE-Bench Verified and $26.0\%$ on SWE-Bench Lite, setting a new SOTA for open-weight SWE agents.

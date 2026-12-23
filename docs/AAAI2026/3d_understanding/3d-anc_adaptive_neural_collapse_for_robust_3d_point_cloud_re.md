@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce1862b43ceee114
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/3d-anc_adaptive_neural_collapse_for_robust_3d_point_cloud_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/3d-anc_adaptive_neural_collapse_for_robust_3d_point_cloud_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-ANC: Adaptive Neural Collapse for Robust 3D Point Cloud Recognition
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: ce1862b43ceee114
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Point Cloud Recognition, Adversarial Robustness, Neural Collapse, ETF Classifier, Feature Decoupling  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/3d-anc_adaptive_neural_collapse_for_robust_3d_point_cloud_re/](https://en.papernotes.org/AAAI2026/3d_understanding/3d-anc_adaptive_neural_collapse_for_robust_3d_point_cloud_re/)  
 
 ## TL;DR
 This paper introduces the Neural Collapse (NC) mechanism to 3D point cloud adversarial robustness, constructing a decoupled feature space with a fixed ETF classifier head and an adaptive training framework (RBL+FDL). This improves the adversarial accuracy of DGCNN on ModelNet40 from 27.2% to 80.9%, outperforming the best baseline by 34 percentage points.

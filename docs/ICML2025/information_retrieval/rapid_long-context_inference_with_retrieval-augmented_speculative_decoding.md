@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7aab4d395891ed1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/information_retrieval/rapid_long-context_inference_with_retrieval-augmented_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/information_retrieval/rapid_long-context_inference_with_retrieval-augmented_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAPID: Long-Context Inference with Retrieval-Augmented Speculative Decoding
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2502.20330](https://arxiv.org/abs/2502.20330)  
 **Code**: [https://github.com/NUS-TRAIL/RAPID](https://github.com/NUS-TRAIL/RAPID)  
 **Area**: Information Retrieval  
-**Keywords**: Speculative Decoding, Long-Context Inference, Retrieval-Augmented Generation, Knowledge Distillation, KV Cache
+**Keywords**: Speculative Decoding, Long-Context Inference, Retrieval-Augmented Generation, Knowledge Distillation, KV Cache  
+**Web**: [https://en.papernotes.org/ICML2025/information_retrieval/rapid_long-context_inference_with_retrieval-augmented_speculative_decoding/](https://en.papernotes.org/ICML2025/information_retrieval/rapid_long-context_inference_with_retrieval-augmented_speculative_decoding/)  
 
 ## TL;DR
 

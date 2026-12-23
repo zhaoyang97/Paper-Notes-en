@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 848face12e92fc95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/ccfqa_a_benchmark_for_cross-lingual_and_cross-modal_speech_and_text_factuality_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/ccfqa_a_benchmark_for_cross-lingual_and_cross-modal_speech_and_text_factuality_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # CCFQA: A Benchmark for Cross-Lingual and Cross-Modal Speech and Text Factuality Evaluation
 
 **Conference**: AAAI2026  
 **arXiv**: [2508.07295](https://arxiv.org/abs/2508.07295)  
 **Code**: [yxduir/ccfqa](https://github.com/yxduir/ccfqa)  
 **Area**: Audio and Speech  
-**Keywords**: factuality evaluation, multilingual benchmark, spoken question answering, cross-lingual consistency, multimodal LLM
+**Keywords**: factuality evaluation, multilingual benchmark, spoken question answering, cross-lingual consistency, multimodal LLM  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/ccfqa_a_benchmark_for_cross-lingual_and_cross-modal_speech_and_text_factuality_e/](https://en.papernotes.org/AAAI2026/audio_speech/ccfqa_a_benchmark_for_cross-lingual_and_cross-modal_speech_and_text_factuality_e/)  
 
 ## TL;DR
 

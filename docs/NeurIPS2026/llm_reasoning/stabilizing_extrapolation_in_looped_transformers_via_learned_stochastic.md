@@ -14,6 +14,9 @@ tags:
 content_hash: d8cadbe48d0d0679
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/stabilizing_extrapolation_in_looped_transformers_via_learned_stochastic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/stabilizing_extrapolation_in_looped_transformers_via_learned_stochastic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: d8cadbe48d0d0679
 **Code**: [https://github.com/Hsun-Yu/looped_stopping](https://github.com/Hsun-Yu/looped_stopping)  
 **Area**: Reasoning  
 **Keywords**: Looped Transformers, length generalization, stochastic stopping, reinforcement learning halting, extrapolation stability  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/stabilizing_extrapolation_in_looped_transformers_via_learned_stochastic/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/stabilizing_extrapolation_in_looped_transformers_via_learned_stochastic/)  
 
 ## TL;DR
 

@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: b9b684d397e26382
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # WaSt-3D: Wasserstein-2 Distance for Scene-to-Scene Stylization on 3D Gaussians
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.17917](https://arxiv.org/abs/2409.17917)  
 **Code**: [Project Page](https://compvis.github.io/wast3d/)  
 **Area**: 3D Generation & Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/](https://en.papernotes.org/ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/)  
 
 ## TL;DR
 

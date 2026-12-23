@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe8a30c17481ccc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deprecating Benchmarks: Criteria and Framework
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.06434](https://arxiv.org/abs/2507.06434)  
 **Code**: None  
 **Area**: Recommendation Systems  
-**Keywords**: Benchmark Deprecation, Evaluation Lifecycle, AI Governance, Benchmark Saturation, Data Contamination
+**Keywords**: Benchmark Deprecation, Evaluation Lifecycle, AI Governance, Benchmark Saturation, Data Contamination  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/](https://en.papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/)  
 
 ## TL;DR
 

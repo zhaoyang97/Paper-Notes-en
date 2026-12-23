@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32d59358f32bc0d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/learning_3d_object_spatial_relationships_from_pre-trained_2d_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/learning_3d_object_spatial_relationships_from_pre-trained_2d_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning 3D Object Spatial Relationships from Pre-trained 2D Diffusion Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.19914](https://arxiv.org/abs/2503.19914)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Object spatial relationships, diffusion models, 3D scene layout, score-based models, multi-object scene generation
-**Authors**: Sangwon Baik, Hyeonwoo Kim, Hanbyul Joo (Seoul National University & RLWRLD)
+**Authors**: Sangwon Baik, Hyeonwoo Kim, Hanbyul Joo (Seoul National University & RLWRLD)  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/learning_3d_object_spatial_relationships_from_pre-trained_2d_diffusion_models/](https://en.papernotes.org/ICCV2025/3d_understanding/learning_3d_object_spatial_relationships_from_pre-trained_2d_diffusion_models/)  
 
 ## TL;DR
 

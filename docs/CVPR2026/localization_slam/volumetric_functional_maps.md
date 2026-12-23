@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 145797659942c2f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/volumetric_functional_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/volumetric_functional_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Volumetric Functional Maps
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maggioli_Volumetric_Functional_Maps_CVPR_2026_paper.html)  
 **Code**: https://github.com/filthynobleman/vol-fmaps  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Functional maps, volumetric correspondence, Laplacian spectrum, tetrahedral meshes, geometry processing
+**Keywords**: Functional maps, volumetric correspondence, Laplacian spectrum, tetrahedral meshes, geometry processing  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/volumetric_functional_maps/](https://en.papernotes.org/CVPR2026/localization_slam/volumetric_functional_maps/)  
 
 ## TL;DR
 This paper is the first to extend the mature functional maps framework from surface geometry processing to 3D volumes (tetrahedral meshes). By constructing a discretization-invariant function space using the eigenfunctions of the volumetric Laplacian operator, it establishes dense correspondences within the volume interior, supporting applications such as connectivity transfer, segmentation transfer, and solid textures, while also improving the accuracy of classical surface shape matching.

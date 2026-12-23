@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64c0d49f08122617
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/training_robust_graph_neural_networks_by_modeling_noise_dependencies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/training_robust_graph_neural_networks_by_modeling_noise_dependencies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Robust Graph Neural Networks by Modeling Noise Dependencies
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.19670](https://arxiv.org/abs/2502.19670)  
 **Code**: [GitHub](https://github.com/yeonjun-in/torch-DA-GNN)  
 **Area**: Optimization
-**Keywords**: GNN robustness, noise dependency, causal modeling, variational inference, data generating process
+**Keywords**: GNN robustness, noise dependency, causal modeling, variational inference, data generating process  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/training_robust_graph_neural_networks_by_modeling_noise_dependencies/](https://en.papernotes.org/NeurIPS2025/optimization/training_robust_graph_neural_networks_by_modeling_noise_dependencies/)  
 
 ## TL;DR
 

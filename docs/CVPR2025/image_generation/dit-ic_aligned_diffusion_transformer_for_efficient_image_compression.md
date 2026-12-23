@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f77851165b2549c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dit-ic_aligned_diffusion_transformer_for_efficient_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dit-ic_aligned_diffusion_transformer_for_efficient_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiT-IC: Aligned Diffusion Transformer for Efficient Image Compression
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13162](https://arxiv.org/abs/2603.13162)  
 **Code**: [https://njuvision.github.io/DiT-IC/](https://njuvision.github.io/DiT-IC/)  
 **Area**: Image Compression / Diffusion Models  
-**Keywords**: Diffusion Transformer, Image Compression, One-step Inference, Variance-guided, Self-distillation
+**Keywords**: Diffusion Transformer, Image Compression, One-step Inference, Variance-guided, Self-distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dit-ic_aligned_diffusion_transformer_for_efficient_image_compression/](https://en.papernotes.org/CVPR2025/image_generation/dit-ic_aligned_diffusion_transformer_for_efficient_image_compression/)  
 
 ## TL;DR
 

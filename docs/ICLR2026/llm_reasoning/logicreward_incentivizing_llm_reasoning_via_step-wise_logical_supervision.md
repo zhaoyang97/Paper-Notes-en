@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a056c7da4aa7e7e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: a056c7da4aa7e7e5
 **Code**: [Project Page](https://llm-symbol.github.io/LogicReward)  
 **Area**: LLM Reasoning  
 **Keywords**: Logical Reasoning, Theorem Prover, Step-wise Reward, Autoformalization, Soft Unification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/](https://en.papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/)  
 
 ## TL;DR
 Ours proposes the LogicReward reward function, which utilizes the Isabelle theorem prover for step-wise logical correctness verification. By combining Autoformalization with Soft Unification to reduce natural language ambiguity, the trained 8B model outperforms GPT-4o by 11.6% and o4-mini by 2% on NLI and logical reasoning tasks.

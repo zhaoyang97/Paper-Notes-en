@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 17622614b14bc810
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/decompose_mix_adapt_a_unified_framework_for_parameter-efficient_neural_network_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/decompose_mix_adapt_a_unified_framework_for_parameter-efficient_neural_network_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decompose, Mix, Adapt: A Unified Framework for Parameter-Efficient Neural Network Recombination and Compression
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 17622614b14bc810
 **Code**: Not public (repository link not provided in the paper)  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
 **Keywords**: Parameter-Efficient Fine-Tuning, Model Compression, Weight Recombination, Basis Sharing, Factorization  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/decompose_mix_adapt_a_unified_framework_for_parameter-efficient_neural_network_r/](https://en.papernotes.org/CVPR2026/model_compression/decompose_mix_adapt_a_unified_framework_for_parameter-efficient_neural_network_r/)  
 
 ## TL;DR
 CRISP factorizes pre-trained weights into a "frozen basis $B$ shared across layers + a learnable mixer $A$ private to each layer." Shrinking and sharing $B$ achieves Model Compression (MC), while freezing $B$ and tuning only $A$ achieves Parameter-Efficient Fine-Tuning (PEFT). This unified factor structure bridges two tasks previously handled separately. On VTAB-1K PEFT, it outperforms SOTA by 1.5% with fewer parameters; ViT compression exceeds SOTA by 1.5%, and the combined PEFT+MC setting outperforms existing baselines by over 1%.

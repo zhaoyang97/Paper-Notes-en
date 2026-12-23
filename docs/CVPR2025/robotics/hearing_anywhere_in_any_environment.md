@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f4930d245ee89f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/hearing_anywhere_in_any_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/hearing_anywhere_in_any_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hearing Anywhere in Any Environment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.10746](https://arxiv.org/abs/2504.10746)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Cross-Room RIR Prediction, Spatial Acoustics, Geometric Feature Extraction, Reference RIR Encoding, Sim-to-Real Transfer
+**Keywords**: Cross-Room RIR Prediction, Spatial Acoustics, Geometric Feature Extraction, Reference RIR Encoding, Sim-to-Real Transfer  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/hearing_anywhere_in_any_environment/](https://en.papernotes.org/CVPR2025/robotics/hearing_anywhere_in_any_environment/)  
 
 ## TL;DR
 

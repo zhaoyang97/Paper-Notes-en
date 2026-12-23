@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2f4dce7efe923d19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_efficiency/how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_efficiency/how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Many Experts Are Enough? Towards Optimal Semantic Specialization for Mixture-of-Experts
 
 **Conference**: AAAI 2026  
@@ -24,6 +27,7 @@ content_hash: 2f4dce7efe923d19
 **Code**: Not released  
 **Area**: LLM Efficiency  
 **Keywords**: Mixture-of-Experts, expert scaling, semantic specialization, gradient drift detection, dynamic routing, Top-p routing  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_efficiency/how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-/](https://en.papernotes.org/AAAI2026/llm_efficiency/how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-/)  
 
 ## TL;DR
 

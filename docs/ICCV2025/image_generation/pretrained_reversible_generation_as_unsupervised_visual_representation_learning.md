@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67ec0dd6620da4ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/pretrained_reversible_generation_as_unsupervised_visual_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/pretrained_reversible_generation_as_unsupervised_visual_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pretrained Reversible Generation as Unsupervised Visual Representation Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.01787](https://arxiv.org/abs/2412.01787)  
 **Code**: [Project Page](https://opendilab.github.io/PRG/)  
 **Area**: Diffusion Models · Representation Learning
-**Keywords**: Reversible generation, flow matching, unsupervised representation learning, pretrain-finetune, mutual information
+**Keywords**: Reversible generation, flow matching, unsupervised representation learning, pretrain-finetune, mutual information  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/pretrained_reversible_generation_as_unsupervised_visual_representation_learning/](https://en.papernotes.org/ICCV2025/image_generation/pretrained_reversible_generation_as_unsupervised_visual_representation_learning/)  
 
 ## TL;DR
 

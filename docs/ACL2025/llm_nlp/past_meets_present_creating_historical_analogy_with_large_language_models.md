@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b138d394018a7e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/past_meets_present_creating_historical_analogy_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/past_meets_present_creating_historical_analogy_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Past Meets Present: Creating Historical Analogy with Large Language Models
 
 **Conference**: ACL 2025 (Outstanding Paper Award)  
 **arXiv**: [2409.14820](https://arxiv.org/abs/2409.14820)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Historical Analogy, Large Language Models, Self-Reflection, Retrieval & Generation, Multidimensional Evaluation
+**Keywords**: Historical Analogy, Large Language Models, Self-Reflection, Retrieval & Generation, Multidimensional Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/past_meets_present_creating_historical_analogy_with_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/past_meets_present_creating_historical_analogy_with_large_language_models/)  
 
 ## TL;DR
 

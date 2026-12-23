@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3128b6d4efbcf1a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/ga-vln_geometry-aware_bev_representation_for_efficient_vision-language_navigatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/ga-vln_geometry-aware_bev_representation_for_efficient_vision-language_navigatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # GA-VLN: Geometry-Aware BEV Representation for Efficient Vision-Language Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_GA-VLN_Geometry-Aware_BEV_Representation_for_Efficient_Vision-Language_Navigation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Vision-Language Navigation, BEV Representation, MLLM, Geometry-Aware, Token Compression
+**Keywords**: Vision-Language Navigation, BEV Representation, MLLM, Geometry-Aware, Token Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/ga-vln_geometry-aware_bev_representation_for_efficient_vision-language_navigatio/](https://en.papernotes.org/CVPR2026/robotics/ga-vln_geometry-aware_bev_representation_for_efficient_vision-language_navigatio/)  
 
 ## TL;DR
 This work projects RGB-D observations into a compact, agent-centric Bird's-Eye View (BEV) representation that fuses explicit depth geometry with implicit priors from a 3D foundation model. By replacing redundant dense RGB patch tokens in MLLM navigators with this representation, the method achieves SOTA performance in continuous-environment VLN with significantly fewer tokens, without requiring DAgger augmentation or VQA co-training.

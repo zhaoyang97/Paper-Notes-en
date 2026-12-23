@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b6879a93fb9ae0e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Root Cause Analysis of Outliers with Missing Structural Knowledge
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2406.05014](https://arxiv.org/abs/2406.05014)  
 **Code**: [amazon-science/RCAWithMissingStructuralKnowledgeCode](https://github.com/amazon-science/RCAWithMissingStructuralKnowledgeCode)  
 **Area**: Causal Inference
-**Keywords**: Root Cause Analysis, Causal Inference, Anomaly Detection, Information-Theoretic Anomaly Score, Polytree
+**Keywords**: Root Cause Analysis, Causal Inference, Anomaly Detection, Information-Theoretic Anomaly Score, Polytree  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/](https://en.papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/)  
 
 ## TL;DR
 Two simple and efficient algorithms are proposed for root cause analysis using only **marginal anomaly scores**: SMOOTH TRAVERSAL (known causal graph — finds the node with the largest score jump along causal paths) and SCORE ORDERING (unknown causal graph — ranks nodes by score and returns the top-$k$). Both algorithms provide nonparametric probabilistic guarantees under polytree structure and operate on a single anomalous sample.

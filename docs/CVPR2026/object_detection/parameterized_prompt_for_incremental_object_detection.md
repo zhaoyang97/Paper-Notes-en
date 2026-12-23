@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82f43c5111c0f7f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/parameterized_prompt_for_incremental_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/parameterized_prompt_for_incremental_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameterized Prompt for Incremental Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_Parameterized_Prompt_for_Incremental_Object_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/EMLS-ICTCAS/P2IOD  
 **Area**: Object Detection / Incremental Learning / Prompt  
-**Keywords**: Incremental Object Detection, Parameterized Prompt, Prompts Pool Confusion, Model Fusion, Catastrophic Forgetting
+**Keywords**: Incremental Object Detection, Parameterized Prompt, Prompts Pool Confusion, Model Fusion, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/parameterized_prompt_for_incremental_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/parameterized_prompt_for_incremental_object_detection/)  
 
 ## TL;DR
 To address the failure of the "prompts pool" in Incremental Object Detection (IOD) caused by the inherent co-occurrence phenomenon in detection scenarios, this paper replaces the discrete prompts pool with a parameterizable MLP bottleneck. Combined with task-vector-based prompt fusion and sparse loss, this approach allows old task knowledge to be holistically preserved and updated, achieving SOTA results on PASCAL VOC2007 and MS COCO.

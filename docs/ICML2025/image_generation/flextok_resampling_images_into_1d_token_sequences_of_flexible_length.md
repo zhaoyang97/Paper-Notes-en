@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50ad4cddae3ea921
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexTok: Resampling Images into 1D Token Sequences of Flexible Length
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.13967](https://arxiv.org/abs/2502.13967)  
 **Code**: [https://flextok.epfl.ch/](https://flextok.epfl.ch/) (Project Page)  
 **Area**: Image Tokenizer / Autoregressive Image Generation  
-**Keywords**: Variable-length Tokenizer, 1D Token Sequence, Nested Dropout, Rectified Flow Decoder, Coarse-to-fine Generation
+**Keywords**: Variable-length Tokenizer, 1D Token Sequence, Nested Dropout, Rectified Flow Decoder, Coarse-to-fine Generation  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/](https://en.papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/)  
 
 ## TL;DR
 FlexTok is proposed, a tokenizer that resamples 2D images into variable-length, ordered 1D discrete token sequences. It learns hierarchical encoding via nested dropout and utilizes a rectified flow decoder to generate high-quality reconstructions at any token count, achieving autoregressive image generation with FID < 2 using only 8 to 128 tokens on ImageNet.

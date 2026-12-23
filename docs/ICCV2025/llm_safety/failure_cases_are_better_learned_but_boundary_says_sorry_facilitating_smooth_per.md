@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 141da52356753879
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/failure_cases_are_better_learned_but_boundary_says_sorry_facilitating_smooth_per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/failure_cases_are_better_learned_but_boundary_says_sorry_facilitating_smooth_per/) for clean math rendering, diagrams, and cross-venue search.
+
 # Failure Cases Are Better Learned But Boundary Says Sorry: Facilitating Smooth Perception Change for Accuracy-Robustness Trade-Off in Adversarial Training
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.02186](https://arxiv.org/abs/2508.02186)  
 **Code**: [https://github.com/FlaAI/RPAT](https://github.com/FlaAI/RPAT)  
 **Area**: Safety  
-**Keywords**: adversarial training, accuracy-robustness trade-off, perceptual consistency, decision boundary, robust perception
+**Keywords**: adversarial training, accuracy-robustness trade-off, perceptual consistency, decision boundary, robust perception  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/failure_cases_are_better_learned_but_boundary_says_sorry_facilitating_smooth_per/](https://en.papernotes.org/ICCV2025/llm_safety/failure_cases_are_better_learned_but_boundary_says_sorry_facilitating_smooth_per/)  
 
 ## TL;DR
 

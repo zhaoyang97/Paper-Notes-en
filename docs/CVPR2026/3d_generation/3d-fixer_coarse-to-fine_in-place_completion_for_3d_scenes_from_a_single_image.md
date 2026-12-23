@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8efcb22b058c0a37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-Fixer: Coarse-to-Fine In-place Completion for 3D Scenes from a Single Image
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04406](https://arxiv.org/abs/2604.04406)  
 **Code**: [Project Page](https://zx-yin.github.io/3dfixer) (Coming soon)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Single-image 3D scene generation, in-place completion, coarse-to-fine completion, occlusion robustness, large-scale scene dataset
+**Keywords**: Single-image 3D scene generation, in-place completion, coarse-to-fine completion, occlusion robustness, large-scale scene dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/](https://en.papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/)  
 
 ## TL;DR
 A new "in-place completion" paradigm is proposed, extending pre-trained object-level generative priors to the scene level. It directly completes fragmented geometry at its original location without explicit pose alignment. Simultaneously, a large-scale scene dataset ARSG-110K is constructed, significantly outperforming baselines like MIDI and Gen3DSR.

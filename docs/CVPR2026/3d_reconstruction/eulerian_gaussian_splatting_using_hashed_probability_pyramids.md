@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61dd773426245b92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eulerian Gaussian Splatting using Hashed Probability Pyramids
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.29136](https://arxiv.org/abs/2605.29136)  
 **Code**: None (Not provided in the paper)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Probability Density Optimization, Eulerian Perspective, Hashed Probability Pyramids, Control Variate Gradient Estimation
+**Keywords**: 3D Gaussian Splatting, Probability Density Optimization, Eulerian Perspective, Hashed Probability Pyramids, Control Variate Gradient Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/](https://en.papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/)  
 
 ## TL;DR
 The manual heuristic of "Adaptive Density Control (ADC)" in 3DGS is replaced by optimizing a learnable voxel probability density field from which Gaussians are sampled for rendering. High-resolution density is made affordable via Hashed Probability Pyramids, and sampling variance is mitigated through control variate gradient estimation. The method achieves SOTA reconstruction quality with random initialization on mip-NeRF 360 while maintaining 3DGS-level rendering speeds.

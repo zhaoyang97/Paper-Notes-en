@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 164057f225467192
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PL51SpN6ZJ](https://openreview.net/forum?id=PL51SpN6ZJ)  
 **Code**: Available (GitHub + HuggingFace, Project Website included in the paper)  
 **Area**: LLM Evaluation / Social Simulation / Behavioral Science  
-**Keywords**: Human Behavior Simulation, Population Distribution Prediction, Alignment-Simulation Tradeoff, Total Variation Distance, Large-scale Benchmark
+**Keywords**: Human Behavior Simulation, Population Distribution Prediction, Alignment-Simulation Tradeoff, Total Variation Distance, Large-scale Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/](https://en.papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/)  
 
 ## TL;DR
 SimBench unifies 20 cross-disciplinary datasets from ethics, economics, psychology, and politics into a "population response distribution prediction" task, constructing the first large-scale standardized LLM human behavior simulation benchmark. Systematic evaluation across 45 models reveals that even the strongest current models achieve only a moderate fidelity of 40.80/100. Simulation capability grows log-linearly with scale but does not improve with increased inference compute, and instruction tuning exhibits a distinct "alignment-simulation tradeoff."

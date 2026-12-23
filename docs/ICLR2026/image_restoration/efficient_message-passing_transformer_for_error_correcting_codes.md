@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edf4135e2b637408
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Message-Passing Transformer for Error Correcting Codes
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Xk8cwnwu2e](https://openreview.net/forum?id=Xk8cwnwu2e)  
 **Code**: https://github.com/iil-postech/efficientmpt  
 **Area**: Image Restoration  
-**Keywords**: Error correcting codes, Transformer decoder, linear complexity attention, parity-check matrix, foundation model
+**Keywords**: Error correcting codes, Transformer decoder, linear complexity attention, parity-check matrix, foundation model  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/](https://en.papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/)  
 
 ## TL;DR
 EfficientMPT replaces the $O(n^2)$ standard attention in Transformer-based error-correcting code (ECC) decoders with a linear-complexity EEC attention based on "global query vectors + element-wise multiplication." While maintaining error correction performance comparable to state-of-the-art (CrossMPT), it reduces GPU memory and FLOPs by dozens of times for long LDPC codes. Its parameter count is independent of code length, allowing it to serve as a fine-tuneable "foundation model" for error correction.

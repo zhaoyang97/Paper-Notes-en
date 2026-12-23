@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b6185677347298ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # LazyDrag: Enabling Stable Drag-Based Editing on Multi-Modal Diffusion Transformers via Explicit Correspondence
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b6185677347298ee
 **Code**: Available on project website (provided in the paper)  
 **Area**: Image Generation / Drag-based Editing  
 **Keywords**: drag-based editing, MM-DiT, explicit correspondence, attention control, full-strength inversion, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/](https://en.papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/)  
 
 ## TL;DR
 LazyDrag replaces the fragile implicit point-matching mechanism in previous drag-based editing methods—which relied on attention similarity—with an "explicit correspondence map" constructed directly from drag instructions. This allows MM-DiT to perform stable editing under **full-strength inversion** for the first time, completely eliminating the need for test-time optimization (TTO) while unlocking high-fidelity completion and text-guided generation.

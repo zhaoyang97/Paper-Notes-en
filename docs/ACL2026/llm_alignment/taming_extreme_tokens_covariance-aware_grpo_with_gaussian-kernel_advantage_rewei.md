@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe0a80e68a8bb06f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Extreme Tokens: Covariance-Aware GRPO with Gaussian-Kernel Advantage Reweighting
 
 **Conference**: ACL2026  
 **arXiv**: [2605.11538](https://arxiv.org/abs/2605.11538)  
 **Code**: Not publicly available  
 **Area**: LLM Alignment / RL Post-training  
-**Keywords**: GRPO, Covariance Reweighting, Entropy Stability, Mathematical Reasoning, RLVR
+**Keywords**: GRPO, Covariance Reweighting, Entropy Stability, Mathematical Reasoning, RLVR  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/](https://en.papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/)  
 
 ## TL;DR
 This paper attributes the entropy instability in GRPO training to the "log probability-advantage" covariance contribution of a few extreme tokens. It utilizes a Gaussian kernel without additional hyperparameters to softly suppress the advantage of these tokens, resulting in stable performance improvements across 1.5B and 7B mathematical reasoning models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2e73fff1081731a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/patchvsr_breaking_video_diffusion_resolution_limits_with_patch-wise_video_super-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/patchvsr_breaking_video_diffusion_resolution_limits_with_patch-wise_video_super-/) for clean math rendering, diagrams, and cross-venue search.
+
 # PatchVSR: Breaking Video Diffusion Resolution Limits with Patch-Wise Video Super-Resolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2509.26025](https://arxiv.org/abs/2509.26025)  
 **Code**: None  
 **Area**: Diffusion Models / Video Super-Resolution  
-**Keywords**: Video Super-Resolution, Diffusion Models, Patch Processing, Arbitrary Resolution, Dual-Branch Adapter
+**Keywords**: Video Super-Resolution, Diffusion Models, Patch Processing, Arbitrary Resolution, Dual-Branch Adapter  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/patchvsr_breaking_video_diffusion_resolution_limits_with_patch-wise_video_super-/](https://en.papernotes.org/CVPR2025/video_generation/patchvsr_breaking_video_diffusion_resolution_limits_with_patch-wise_video_super-/)  
 
 ## TL;DR
 

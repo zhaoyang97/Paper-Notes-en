@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33e65dc1d99b8102
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Detection: Exploring Evidence-based Multi-Agent Debate for Misinformation Intervention and Persuasion
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07267](https://arxiv.org/abs/2511.07267)  
 **Code**: [https://github.com/hanshenmesen/Debate-to-Detect](https://github.com/hanshenmesen/Debate-to-Detect)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent debate, misinformation detection, evidence retrieval, persuasion evaluation, LLM
+**Keywords**: Multi-agent debate, misinformation detection, evidence retrieval, persuasion evaluation, LLM  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/](https://en.papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/)  
 
 ## TL;DR
 This paper proposes ED2D, a framework that integrates an evidence retrieval module into a multi-agent debate (MAD) system to enhance misinformation detection accuracy. Through controlled human experiments, it provides the first comparative evaluation of AI-generated debate transcripts versus expert human fact-checks in terms of persuasiveness and belief correction, revealing a double-edged-sword effect: the AI debate system achieves expert-level persuasiveness when correct, but may amplify misinformation when wrong.

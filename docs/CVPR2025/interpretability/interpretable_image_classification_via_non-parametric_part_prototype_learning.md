@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae5bbcbf4233b65b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/interpretable_image_classification_via_non-parametric_part_prototype_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/interpretable_image_classification_via_non-parametric_part_prototype_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Image Classification via Non-parametric Part Prototype Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10247](https://arxiv.org/abs/2503.10247)  
 **Code**: [https://github.com/zijizhu/proto-non-param](https://github.com/zijizhu/proto-non-param)  
 **Area**: Interpretability  
-**Keywords**: Interpretable Classification, Prototype Learning, Non-parametric Methods, Self-supervised ViT, Part Discovery
+**Keywords**: Interpretable Classification, Prototype Learning, Non-parametric Methods, Self-supervised ViT, Part Discovery  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/interpretable_image_classification_via_non-parametric_part_prototype_learning/](https://en.papernotes.org/CVPR2025/interpretability/interpretable_image_classification_via_non-parametric_part_prototype_learning/)  
 
 ## TL;DR
 

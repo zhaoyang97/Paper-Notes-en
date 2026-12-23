@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 557e8a6325957664
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/d-ar_diffusion_via_autoregressive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/d-ar_diffusion_via_autoregressive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-AR: Diffusion via Autoregressive Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IhuvSLIsUN](https://openreview.net/forum?id=IhuvSLIsUN)  
 **Code**: https://github.com/showlab/D-AR  
 **Area**: Image Generation / Diffusion Models / Autoregressive Generation  
-**Keywords**: Autoregressive visual generation, diffusion model, sequential diffusion tokenizer, next-token prediction, ImageNet class-conditional generation
+**Keywords**: Autoregressive visual generation, diffusion model, sequential diffusion tokenizer, next-token prediction, ImageNet class-conditional generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/d-ar_diffusion_via_autoregressive_models/](https://en.papernotes.org/ICLR2026/image_generation/d-ar_diffusion_via_autoregressive_models/)  
 
 ## TL;DR
 D-AR designs a "sequential diffusion tokenizer" to re-encode the image diffusion process into a sequence of coarse-to-fine discrete tokens. This allows an unmodified Llama decoder to generate images using standard next-token prediction while decoding corresponding diffusion denoising steps in real-time. It achieves FIDs of 2.09 and 2.00 on ImageNet 256×256 with 775M and 1.4B parameters, respectively.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11cb5a1cefaf600f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Controllable Examination for Long-Context Language Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.02921](https://arxiv.org/abs/2506.02921)  
 **Code**: No public code  
 **Area**: Audio & Speech
-**Keywords**: long-context evaluation, LongBioBench, synthetic benchmark, controllable experiments, biography generation
+**Keywords**: long-context evaluation, LongBioBench, synthetic benchmark, controllable experiments, biography generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/](https://en.papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/)  
 
 ## TL;DR
 This paper proposes LongBioBench, which uses synthetically generated fictional biographies as both needles and haystacks to construct a long-context LLM evaluation framework satisfying three core principles: seamless context, controllable settings, and reliable evaluation. Evaluating 18 models, the benchmark reveals that current LCLMs exhibit substantial deficiencies in reasoning and trustworthiness despite adequate retrieval performance.

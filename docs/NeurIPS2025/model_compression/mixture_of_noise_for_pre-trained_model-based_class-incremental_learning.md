@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44a8aaf259811e91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/mixture_of_noise_for_pre-trained_model-based_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/mixture_of_noise_for_pre-trained_model-based_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Noise for Pre-Trained Model-Based Class-Incremental Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16738](https://arxiv.org/abs/2509.16738)  
 **Code**: [https://github.com/ASCIIJK/MiN-NeurIPS2025](https://github.com/ASCIIJK/MiN-NeurIPS2025)  
 **Area**: Model Compression / Incremental Learning
-**Keywords**: Class-incremental learning, pre-trained models, parameter drift, positive noise, catastrophic forgetting suppression
+**Keywords**: Class-incremental learning, pre-trained models, parameter drift, positive noise, catastrophic forgetting suppression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/mixture_of_noise_for_pre-trained_model-based_class-incremental_learning/](https://en.papernotes.org/NeurIPS2025/model_compression/mixture_of_noise_for_pre-trained_model-based_class-incremental_learning/)  
 
 ## TL;DR
 

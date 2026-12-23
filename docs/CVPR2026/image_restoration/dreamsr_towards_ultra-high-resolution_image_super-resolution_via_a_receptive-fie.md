@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0af3b785e36970cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/dreamsr_towards_ultra-high-resolution_image_super-resolution_via_a_receptive-fie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/dreamsr_towards_ultra-high-resolution_image_super-resolution_via_a_receptive-fie/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamSR: Towards Ultra-High-Resolution Image Super-Resolution via a Receptive-Field Enhanced Diffusion Transformer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0af3b785e36970cf
 **Code**: https://github.com/jerrydong0219/DreamSR  
 **Area**: Image Restoration / Diffusion Models  
 **Keywords**: Real-world Super-Resolution, Ultra-High-Definition (4K), Diffusion Transformer, ControlNet, Patch-wise Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/dreamsr_towards_ultra-high-resolution_image_super-resolution_via_a_receptive-fie/](https://en.papernotes.org/CVPR2026/image_restoration/dreamsr_towards_ultra-high-resolution_image_super-resolution_via_a_receptive-fie/)  
 
 ## TL;DR
 DreamSR utilizes a dual-branch "global + local" MM-ControlNet to inject patch-level text prompts into a FLUX-based (DiT) super-resolution model. Combined with a one-step restoration LoRA and receptive-field enhanced training, it specifically addresses the "over-generation caused by local patch and global prompt semantic mismatch" during patch-wise inference for ultra-high-definition ($\ge$ 4K) images, achieving SOTA on no-reference metrics across multiple real-world datasets.

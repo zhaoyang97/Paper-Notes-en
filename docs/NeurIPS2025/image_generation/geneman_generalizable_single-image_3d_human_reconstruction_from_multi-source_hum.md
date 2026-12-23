@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 32af7d5be895a8f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/geneman_generalizable_single-image_3d_human_reconstruction_from_multi-source_hum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/geneman_generalizable_single-image_3d_human_reconstruction_from_multi-source_hum/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeneMAN: Generalizable Single-Image 3D Human Reconstruction from Multi-Source Human Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.18624](https://arxiv.org/abs/2411.18624)  
 **Code**: [Project Page](https://roooooz.github.io/GeneMAN/)  
 **Area**: Image Generation
-**Keywords**: Single-image 3D human reconstruction, diffusion model priors, template-free reconstruction, multi-source data, Score Distillation Sampling, texture refinement
+**Keywords**: Single-image 3D human reconstruction, diffusion model priors, template-free reconstruction, multi-source data, Score Distillation Sampling, texture refinement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/geneman_generalizable_single-image_3d_human_reconstruction_from_multi-source_hum/](https://en.papernotes.org/NeurIPS2025/image_generation/geneman_generalizable_single-image_3d_human_reconstruction_from_multi-source_hum/)  
 
 ## TL;DR
 

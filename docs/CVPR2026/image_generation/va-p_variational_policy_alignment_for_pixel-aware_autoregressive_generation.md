@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13700dfd4a92d04a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VA-π: Variational Policy Alignment for Pixel-Aware Autoregressive Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_VA-p_Variational_Policy_Alignment_for_Pixel-Aware_Autoregressive_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/LilShake/VA-Pi  
 **Area**: Image Generation / Autoregressive Generation / RL Alignment  
-**Keywords**: Autoregressive image generation, tokenizer alignment, pixel-space alignment, ELBO, GRPO
+**Keywords**: Autoregressive image generation, tokenizer alignment, pixel-space alignment, ELBO, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/](https://en.papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/)  
 
 ## TL;DR
 In autoregressive (AR) image generation, the training objectives for the tokenizer and the generator are disconnected (one learns pixel reconstruction, the other learns token likelihood). VA-π formulates their alignment as a variational objective (ELBO) and utilizes reinforcement learning to treat "whether decoding can reconstruct the original image" as a pixel-level reward to fine-tune the AR generator. Using only 1% of ImageNet data for 25 minutes, it reduces the FID of LlamaGen-XXL from 14.36 to 7.65.

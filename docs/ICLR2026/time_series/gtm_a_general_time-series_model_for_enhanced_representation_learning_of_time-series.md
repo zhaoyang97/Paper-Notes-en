@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80c5c294d49945fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTM: A General Time-series Model for Enhanced Representation Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.03264](https://arxiv.org/abs/2502.03264)  
 **Code**: [https://github.com/MMTS4All/GTM](https://github.com/MMTS4All/GTM)  
 **Area**: Time Series  
-**Keywords**: Time-series foundation model, frequency-domain attention, hybrid masking pre-training, multi-task, time-granularity-aware
+**Keywords**: Time-series foundation model, frequency-domain attention, hybrid masking pre-training, multi-task, time-granularity-aware  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series/](https://en.papernotes.org/ICLR2026/time_series/gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series/)  
 
 ## TL;DR
 GTM is proposed as a general time-series foundation model that captures time-granularity-aware features through a frequency-domain attention mechanism and unifies reconstruction and autoregressive pre-training objectives via hybrid masking. It achieves SOTA performance across multiple tasks, including forecasting, imputation, anomaly detection, and classification.

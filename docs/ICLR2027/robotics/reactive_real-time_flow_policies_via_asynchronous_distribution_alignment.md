@@ -14,13 +14,17 @@ content_hash: 6394b34463df58a3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36540](https://arxiv.org/abs/2609.36540)  
 **OpenReview**: [https://openreview.net/forum?id=yfkWCScRbj](https://openreview.net/forum?id=yfkWCScRbj)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Vision-Language-Action Models, Asynchronous Real-Time Control, Flow-Field Distillation, Action Chunking, Distribution Alignment
+**Keywords**: Vision-Language-Action Models, Asynchronous Real-Time Control, Flow-Field Distillation, Action Chunking, Distribution Alignment  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/](https://en.papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/)  
 
 ## TL;DR
 To resolve the distribution collapse and loss of reactivity caused by non-Markovian demonstrations in asynchronous vision-language-action (VLA) execution, this paper introduces Recursive Flow-Field Distillation (RFD) and Propose-Resolve (PR), matching synchronous VLA success on LIBERO and retaining ~80% of synchronous performance on RoboMimic (~30 percentage points above existing asynchronous baselines).

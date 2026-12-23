@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbd80f71248aa4b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Complexity- and Statistics-Guided Anomaly Detection in Time Series Foundation Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rBt9aW3Mx7](https://openreview.net/forum?id=rBt9aW3Mx7)  
 **Code**: TBD  
 **Area**: Time Series Anomaly Detection / Time Series Foundation Models  
-**Keywords**: Time Series Foundation Models, Anomaly Detection, Reconstruction Error, Complexity Metric, Adaptive Ensemble
+**Keywords**: Time Series Foundation Models, Anomaly Detection, Reconstruction Error, Complexity Metric, Adaptive Ensemble  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/](https://en.papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/)  
 
 ## TL;DR
 When Time Series Foundation Models (TFMs, such as MOMENT) are applied to reconstruction-based anomaly detection, they fail due to "overgeneralization" (reconstructing anomalies too well) and "over-stationarization" (Instance Normalization removing mean and variance). This paper introduces a complexity metric $\alpha$ derived from the difference between reconstruction and imputation errors to adaptively ensemble TFMs with lightweight statistical models (CAE), and re-injects mean and variance into the decoding stage (MOMENT-Stat). It improves VUS-PR from the previous SOTA of 0.4233 to 0.4679 across 23 univariate and 17 multivariate benchmarks.

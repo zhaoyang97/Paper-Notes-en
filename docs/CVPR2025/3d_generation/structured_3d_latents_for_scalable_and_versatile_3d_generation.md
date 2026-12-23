@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80409c558887327b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/structured_3d_latents_for_scalable_and_versatile_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/structured_3d_latents_for_scalable_and_versatile_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured 3D Latents for Scalable and Versatile 3D Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01506](https://arxiv.org/abs/2412.01506)  
 **Code**: [GitHub (TRELLIS)](https://github.com/Microsoft/TRELLIS)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Structured Latent Space, Sparse Voxels, Multi-Format Decoding, Rectified Flow
+**Keywords**: 3D Generation, Structured Latent Space, Sparse Voxels, Multi-Format Decoding, Rectified Flow  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/structured_3d_latents_for_scalable_and_versatile_3d_generation/](https://en.papernotes.org/CVPR2025/3d_generation/structured_3d_latents_for_scalable_and_versatile_3d_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f65784181a9e0142
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/revisiting_unfairness_in_recourse_by_minimizing_worst-case_social_burden/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/revisiting_unfairness_in_recourse_by_minimizing_worst-case_social_burden/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting (Un)Fairness in Recourse by Minimizing Worst-Case Social Burden
 
 **Conference**: AAAI 2026  
 **arXiv**: [2509.04128](https://arxiv.org/abs/2509.04128)  
 **Code**: [github](https://github.com/abarrainkua/MISOB)  
 **Area**: Safety  
-**Keywords**: algorithmic recourse, social burden, fairness, minimax optimization, counterfactual explanation
+**Keywords**: algorithmic recourse, social burden, fairness, minimax optimization, counterfactual explanation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/revisiting_unfairness_in_recourse_by_minimizing_worst-case_social_burden/](https://en.papernotes.org/AAAI2026/llm_safety/revisiting_unfairness_in_recourse_by_minimizing_worst-case_social_burden/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e6d8e493d8b1ded
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Bridge Variational Inference for Deep Gaussian Processes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zyRmy0Ch9a](https://openreview.net/forum?id=zyRmy0Ch9a)  
 **Code**: To be confirmed  
 **Area**: Probabilistic Methods / Variational Inference / Deep Gaussian Processes  
-**Keywords**: Deep Gaussian Processes, Variational Inference, Diffusion Bridge, Doob h-transform, Amortized Inference
+**Keywords**: Deep Gaussian Processes, Variational Inference, Diffusion Bridge, Doob h-transform, Amortized Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/](https://en.papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/)  
 
 ## TL;DR
 Aiming at posterior inference for inducing variables in Deep Gaussian Processes (DGP), this paper transforms the "reverse diffusion from a fixed Gaussian prior" in DDVI (Denoising Diffusion Variational Inference) into a "diffusion bridge starting from a learnable, data-dependent initial distribution." By leveraging the Doob h-transform while maintaining the Girsanov-ELBO mathematical framework, it shortens the inference trajectory, achieving faster convergence and more accurate posteriors than DDVI in regression, classification, and image reconstruction tasks.

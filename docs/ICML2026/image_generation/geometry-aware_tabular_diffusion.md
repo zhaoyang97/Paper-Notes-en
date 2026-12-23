@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: faef5e73e62376f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/geometry-aware_tabular_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/geometry-aware_tabular_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Aware Tabular Diffusion
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02607](https://arxiv.org/abs/2606.02607)  
 **Code**: To be confirmed  
 **Area**: Tabular Data Generation / Diffusion Models / Geometric Deep Learning  
-**Keywords**: Tabular Diffusion, Inter-column Geometric Features, Auxiliary Supervision, Portable Inductive Bias, TabDiff
+**Keywords**: Tabular Diffusion, Inter-column Geometric Features, Auxiliary Supervision, Portable Inductive Bias, TabDiff  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/geometry-aware_tabular_diffusion/](https://en.papernotes.org/ICML2026/image_generation/geometry-aware_tabular_diffusion/)  
 
 ## TL;DR
 The authors propose GATD (Geometry-Aware Tabular Diffusion), which explicitly incorporates "angles and lengths between column pairs" as geometric features into the denoising inputs and loss functions as auxiliary supervision signals. Using a small MLP with only 1/3.5 the parameters of TabDiff (and as low as 1/25 for classification tasks), GATD achieves wins in 8/10 Shape, 7/10 Trend, and 9/10 downstream utility metrics across 10 datasets. Furthermore, the same set of default hyperparameters can be directly transferred to GNN and Transformer denoisers, yielding improvements in 27/30 Shape and 25/30 Trend metrics.

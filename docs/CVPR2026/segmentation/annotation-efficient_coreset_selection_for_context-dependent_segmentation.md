@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31404a3d8533c119
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Annotation-Efficient Coreset Selection for Context-dependent Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Annotation-Efficient_Coreset_Selection_for_Context-dependent_Segmentation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Semantic Segmentation / Data Pruning  
-**Keywords**: Coreset Selection, Context-dependent Segmentation, Optimal Transport, Weak Annotation, Data Pruning
+**Keywords**: Coreset Selection, Context-dependent Segmentation, Optimal Transport, Weak Annotation, Data Pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/)  
 
 ## TL;DR
 Focusing on the extremely high annotation cost in "context-dependent" segmentation tasks like camouflaged objects and medical lesions, this paper assigns an "importance score" to each image via point-annotation-based Optimal Transport. A Max-Distance Entropy strategy is then used to select a coreset (CostSet) that balances coverage and diversity. At a 40% pruning rate, it only loses approximately 1% IoU compared to full training.

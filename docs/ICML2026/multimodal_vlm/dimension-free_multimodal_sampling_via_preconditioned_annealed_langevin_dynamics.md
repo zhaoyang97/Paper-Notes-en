@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 203f76ec89abdd78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dimension-Free Multimodal Sampling via Preconditioned Annealed Langevin Dynamics
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30396](https://arxiv.org/abs/2605.30396)  
 **Code**: To be confirmed  
 **Area**: Optimization / Sampling Algorithms / Theory of Diffusion Models  
-**Keywords**: Annealed Langevin Dynamics, Multimodal Distributions, Dimension-Free Convergence, Hessian Preconditioning
+**Keywords**: Annealed Langevin Dynamics, Multimodal Distributions, Dimension-Free Convergence, Hessian Preconditioning  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/](https://en.papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/)  
 
 ## TL;DR
 This work provides the first **dimension-free** non-asymptotic convergence analysis for Preconditioned Annealed Langevin Dynamics (PALD)—reducing the sampling complexity for multimodal distributions from $\tilde{O}(d/\epsilon^2)$ to $\tilde{O}(1/\epsilon^2)$, liberating diffusion-based sampling algorithms from the "curse of dimensionality" in high-dimensional settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f30488c49eb0db07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debiasing Machine Learning Predictions for Causal Inference Without Additional Ground Truth Data
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01341](https://arxiv.org/abs/2508.01341)  
 **Code**: [unshrink package](https://arxiv.org/abs/2508.01341)  
 **Area**: Remote Sensing / Causal Inference
-**Keywords**: Prediction debiasing, Tweedie correction, causal inference, satellite poverty index, attenuation bias
+**Keywords**: Prediction debiasing, Tweedie correction, causal inference, satellite poverty index, attenuation bias  
+**Web**: [https://en.papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/](https://en.papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/)  
 
 ## TL;DR
 To address the attenuation of causal treatment effects caused by regression-to-the-mean in ML-based satellite poverty predictions, this paper proposes two post-processing correction methods that require no additional labeled data — Linear Calibration Correction (LCC) and Tweedie local unshrinking — enabling a single prediction map to be reused across multiple downstream causal studies (the "One Map, Many Trials" paradigm). Tweedie correction achieves near-unbiased treatment effect estimation on both simulated and real DHS data.

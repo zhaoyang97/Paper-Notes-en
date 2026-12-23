@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9aa525c891d53b0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/) for clean math rendering, diagrams, and cross-venue search.
+
 # FG-VCE: Towards Fine-Grained Interpretability — Counterfactual Explanations for Misclassification with Saliency Partition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2511.07974](https://arxiv.org/abs/2511.07974)  
 **Code**: None  
 **Area**: Causal Inference / Interpretability  
-**Keywords**: Counterfactual Explanations, Fine-Grained Classification, Shapley Values, Saliency Partition, Misclassification Analysis
+**Keywords**: Counterfactual Explanations, Fine-Grained Classification, Shapley Values, Saliency Partition, Misclassification Analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/](https://en.papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/)  
 
 ## TL;DR
 This paper proposes the FG-VCE (Fine-Grained Visual Contrastive Explanation) framework. By calculating feature point contributions via Shapley values, isolating local features using a saliency partition module, and employing an iterative counterfactual generation strategy, it achieves fine-grained counterfactual explanations at both the object and part levels for the first time. It reveals the specific causes of model misclassification: "which fine-grained features led to the error" and "which local regions dominated the prediction change."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c5ff6c8244c6845
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/temporal_preference_optimization_for_unsupervised_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/temporal_preference_optimization_for_unsupervised_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Preference Optimization for Unsupervised Retrieval
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.17664](https://arxiv.org/abs/2606.17664)  
 **Code**: https://github.com/agwaBom/TPOUR  
 **Area**: Information Retrieval / Temporal Retrieval  
-**Keywords**: Unsupervised Dense Retrieval, Temporal Alignment, Preference Optimization, Temporal Vectors, Contrastive Learning
+**Keywords**: Unsupervised Dense Retrieval, Temporal Alignment, Preference Optimization, Temporal Vectors, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/temporal_preference_optimization_for_unsupervised_retrieval/](https://en.papernotes.org/ICML2026/information_retrieval/temporal_preference_optimization_for_unsupervised_retrieval/)  
 
 ## TL;DR
 This paper proposes TPOUR, which transplants DPO-style preference learning to the **temporal dimension** of retrieval. This enables unsupervised dense retrievers to prioritize "temporally aligned" documents among semantically similar but misaligned versions, while achieving zero-shot generalization to unseen years using temporal vector interpolation.

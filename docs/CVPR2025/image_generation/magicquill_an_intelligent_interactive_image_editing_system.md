@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 826ff7a5101f450e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/magicquill_an_intelligent_interactive_image_editing_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/magicquill_an_intelligent_interactive_image_editing_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagicQuill: An Intelligent Interactive Image Editing System
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.09703](https://arxiv.org/abs/2411.09703)  
 **Code**: [GitHub](https://magic-quill.github.io)  
 **Area**: Image Generation  
-**Keywords**: image editing, interactive system, brushstroke control, diffusion inpainting, MLLM, Draw&Guess
+**Keywords**: image editing, interactive system, brushstroke control, diffusion inpainting, MLLM, Draw&Guess  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/magicquill_an_intelligent_interactive_image_editing_system/](https://en.papernotes.org/CVPR2025/image_generation/magicquill_an_intelligent_interactive_image_editing_system/)  
 
 ## TL;DR
 

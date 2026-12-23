@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e14c0da6ff9d80c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Less You Depend, the More You Learn: Synthesizing Novel Views from Sparse, Unposed Images with Minimal 3D Knowledge
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0e14c0da6ff9d80c
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Feed-forward NVS, unposed, data scalability, implicit 3D, Plücker rays  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/](https://en.papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/)  
 
 ## TL;DR
 This paper systematically demonstrates the scalability law that "the less one depends on explicit 3D knowledge, the more one can learn from large-scale data." Based on this, the authors propose UP-LVSM—a pure Transformer feed-forward NVS framework that requires no explicit scene structure or camera pose annotations. By utilizing a self-supervised "Latent Plücker Learner," it synthesizes high-fidelity novel views directly from unposed 2D images, outperforming methods trained with ground-truth poses.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fc3d0caa1a670be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tensor Product Attention Is All You Need
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.06425](https://arxiv.org/abs/2501.06425)  
 **Code**: [GitHub](https://github.com/tensorgi/TPA)  
 **Area**: LLM Efficiency / Attention Mechanism / KV Cache Compression
-**Keywords**: tensor decomposition, KV cache, attention mechanism, low-rank, RoPE compatibility
+**Keywords**: tensor decomposition, KV cache, attention mechanism, low-rank, RoPE compatibility  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/)  
 
 ## TL;DR
 By decomposing Q/K/V into weighted sums of low-rank factors via contextual tensor products, TPA compresses the KV cache by 10–16×, while surpassing standard MHA/MQA/GQA/MLA on both validation loss and downstream task accuracy.

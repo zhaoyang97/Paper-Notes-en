@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0e69b5e9e68aff1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/from_manuals_to_actions_a_unified_vla_model_for_chain-of-thought_manual_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/from_manuals_to_actions_a_unified_vla_model_for_chain-of-thought_manual_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Manuals to Actions: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_From_Manuals_to_Actions_A_Unified_VLA_Model_for_Chain-of-Thought_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://sites.google.com/view/maunalvla) (Open source code not yet available)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: VLA, Manual CoT, Mixture-of-Transformers, Long-horizon manipulation, 3DGS Digital Twin
+**Keywords**: VLA, Manual CoT, Mixture-of-Transformers, Long-horizon manipulation, 3DGS Digital Twin  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/from_manuals_to_actions_a_unified_vla_model_for_chain-of-thought_manual_generati/](https://en.papernotes.org/CVPR2026/robotics/from_manuals_to_actions_a_unified_vla_model_for_chain-of-thought_manual_generati/)  
 
 ## TL;DR
 ManualVLA employs a unified Mixture-of-Transformers framework that enables a VLA model to first "imagine" intermediate manuals (comprising sub-goal images, pixel coordinates, and text instructions) from a "goal state." It then translates these manuals into precise actions through explicit and implicit Manual Chain-of-Thought paths. On long-horizon tasks such as LEGO assembly and object rearrangement, the average success rate is 32% higher than previous hierarchical SOTA methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f7ba10c00414e9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/) for clean math rendering, diagrams, and cross-venue search.
+
 # HEPA: A Self-Supervised Horizon-Conditioned Event Predictive Architecture for Time Series
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.11130](https://arxiv.org/abs/2605.11130)  
 **Code**: To be confirmed  
 **Area**: Time Series / Self-Supervised Learning / Event Prediction  
-**Keywords**: Event Prediction, JEPA, Self-Supervised Pre-training, Label Efficiency, Survival Analysis
+**Keywords**: Event Prediction, JEPA, Self-Supervised Pre-training, Label Efficiency, Survival Analysis  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/](https://en.papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/)  
 
 ## TL;DR
 HEPA learns predictable dynamics in time series through **horizon-conditioned JEPA self-supervised pre-training**. By freezing the encoder and fine-tuning only the predictor, it outperforms multiple SOTA methods across 14 benchmarks in 11 domains using a single architecture and fixed hyperparameters, achieving 92% performance with only 2% labeled data.

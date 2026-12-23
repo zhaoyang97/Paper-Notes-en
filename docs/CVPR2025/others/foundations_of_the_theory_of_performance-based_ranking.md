@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 279e716ad3675983
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/foundations_of_the_theory_of_performance-based_ranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/foundations_of_the_theory_of_performance-based_ranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundations of the Theory of Performance-Based Ranking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04227](https://arxiv.org/abs/2412.04227)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: Performance-Based Ranking Theory, Axiomatic Definition, Ranking Scores, Binary Classification, Order Theory
+**Keywords**: Performance-Based Ranking Theory, Axiomatic Definition, Ranking Scores, Binary Classification, Order Theory  
+**Web**: [https://en.papernotes.org/CVPR2025/others/foundations_of_the_theory_of_performance-based_ranking/](https://en.papernotes.org/CVPR2025/others/foundations_of_the_theory_of_performance-based_ranking/)  
 
 ## TL;DR
 This paper establishes a rigorous mathematical foundation for performance-based ranking based on probability theory and order theory. It proposes a general framework consisting of 6 pillars and 3 axioms, defines a parameterized family of "ranking scores," and demonstrates in binary classification tasks that metrics such as accuracy, TPR, TNR, PPV, and F-score satisfy these axioms, whereas commonly used metrics like MCC and geometric mean are unsuitable for ranking.

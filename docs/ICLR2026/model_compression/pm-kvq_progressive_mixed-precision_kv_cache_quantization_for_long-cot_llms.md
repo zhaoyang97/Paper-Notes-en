@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ec450761d249747
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PM-KVQ: Progressive Mixed-Precision KV Cache Quantization for Long-CoT LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vem6FQvRvq](https://openreview.net/forum?id=Vem6FQvRvq)  
 **Code**: https://github.com/thu-nics/PM-KVQ  
 **Area**: Model Compression  
-**Keywords**: KV Cache Quantization, Mixed Precision, Long Chain-of-Thought, Positional Interpolation, Cumulative Error
+**Keywords**: KV Cache Quantization, Mixed Precision, Long Chain-of-Thought, Positional Interpolation, Cumulative Error  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/](https://en.papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/)  
 
 ## TL;DR
 To address the KV Cache VRAM explosion in Long Chain-of-Thought (long-CoT) reasoning models, PM-KVQ utilizes "progressive precision reduction + per-block bitwidth allocation" to maximize the VRAM budget and mitigate cumulative quantization errors. It further employs "short data + Positional Interpolation" for calibration to approximate long-sequence distributions. PM-KVQ improves reasoning benchmark accuracy by up to 8% under the same VRAM constraints while achieving 2.73–5.18× throughput compared to the 16-bit FP baseline.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c9fc51e38144fa7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Context State-Space Video World Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.20171](https://arxiv.org/abs/2505.20171)  
 **Code**: To be confirmed  
 **Area**: Video World Models / State Space Models
-**Keywords**: World Models, SSM, Mamba, Long-Term Memory, Video Diffusion Models, Autoregressive Generation
+**Keywords**: World Models, SSM, Mamba, Long-Term Memory, Video Diffusion Models, Autoregressive Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/](https://en.papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/)  
 
 ## TL;DR
 This paper proposes integrating State Space Models (SSM/Mamba) into video world models. Through a block-wise SSM scan scheme that balances spatial consistency and temporal memory, combined with local frame attention, the method achieves persistent long-term spatial memory under linear training complexity and constant inference overhead, substantially outperforming finite-context Transformer baselines on Memory Maze and Minecraft datasets.

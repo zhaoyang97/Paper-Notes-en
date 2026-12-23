@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 522730496c728472
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Continuous and Discrete Tokens for Autoregressive Visual Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16430](https://arxiv.org/abs/2503.16430)  
 **Code**: [https://yuqingwang1029.github.io/TokenBridge](https://yuqingwang1029.github.io/TokenBridge)  
 **Area**: Visual Generation / Model Compression
-**Keywords**: Autoregressive generation, visual tokenizer, post-training quantization, discrete-continuous bridging, dimension-wise autoregression
+**Keywords**: Autoregressive generation, visual tokenizer, post-training quantization, discrete-continuous bridging, dimension-wise autoregression  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/](https://en.papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/)  
 
 ## TL;DR
 

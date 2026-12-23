@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5b7cf6fd8c8b2c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Diffusion: Uncovering Hallucination Patterns and Failure Modes in Diffusion Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.10556](https://arxiv.org/abs/2604.10556)  
 **Code**: [github.com/ZeroLoss-Lab/Lost-in-Diffusion](https://github.com/ZeroLoss-Lab/Lost-in-Diffusion)  
 **Area**: Hallucination Detection  
-**Keywords**: Diffusion Large Language Models, Hallucination, Non-autoregressive generation, Failure modes, Scaling Inference-time Compute
+**Keywords**: Diffusion Large Language Models, Hallucination, Non-autoregressive generation, Failure modes, Scaling Inference-time Compute  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/](https://en.papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/)  
 
 ## TL;DR
 

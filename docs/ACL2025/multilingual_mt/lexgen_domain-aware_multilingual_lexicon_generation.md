@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 123cd112cf15d955
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LexGen: Domain-aware Multilingual Lexicon Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.11200](https://arxiv.org/abs/2405.11200)  
 **Code**: None  
 **Area**: NLP Understanding / Multilingual Translation  
-**Keywords**: Lexicon Generation, Domain-aware, Multilingual Translation, Gated Routing, Indic Languages
+**Keywords**: Lexicon Generation, Domain-aware, Multilingual Translation, Gated Routing, Indic Languages  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/](https://en.papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84cebfffabf2d4b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cod_a_diffusion_foundation_model_for_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cod_a_diffusion_foundation_model_for_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoD: A Diffusion Foundation Model for Image Compression
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18706](https://arxiv.org/abs/2511.18706)  
 **Code**: [GitHub](https://github.com/microsoft/GenCodec/tree/main/CoD)  
 **Area**: Image Compression / Diffusion Models  
-**Keywords**: Compression-oriented Diffusion, Foundation Model, rectified flow, Pixel-space Diffusion, Rate-Distortion-Perception
+**Keywords**: Compression-oriented Diffusion, Foundation Model, rectified flow, Pixel-space Diffusion, Rate-Distortion-Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cod_a_diffusion_foundation_model_for_image_compression/](https://en.papernotes.org/CVPR2026/image_generation/cod_a_diffusion_foundation_model_for_image_compression/)  
 
 ## TL;DR
 

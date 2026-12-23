@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 435a0f1f674f029a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # RPBG: Towards Robust Neural Point-based Graphics in the Wild
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.05663](https://arxiv.org/abs/2405.05663)  
 **Code**: [https://github.com/QT-Zhu/RPBG](https://github.com/QT-Zhu/RPBG)  
 **Area**: 3D Vision / Neural Rendering  
-**Keywords**: Point Cloud Rendering, Neural Re-rendering, Robustness, Downgrade-aware Convolution, Novel View Synthesis
+**Keywords**: Point Cloud Rendering, Neural Re-rendering, Robustness, Downgrade-aware Convolution, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/](https://en.papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/)  
 
 ## TL;DR
 To address the lack of robustness of Neural Point-based Graphics (NPBG) in real-world scenarios, this paper proposes RPBG. Through a downgrade-aware convolution module, attention-driven point visibility correction, lightweight background modeling, and point cloud enhancement, RPBG significantly improves the quality and stability of point cloud neural re-rendering across various in-the-wild datasets without modifying the point rasterization pipeline.

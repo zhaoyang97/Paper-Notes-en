@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: d98df92374613202
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Efficient, Provably Optimal Algorithm for the 0-1 Loss Linear Classification Problem
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: d98df92374613202
 **Code**: None (Implemented based on PyTorch)  
 **Area**: Others  
 **Keywords**: 0-1 loss, Linear classification, Exact algorithm, Hyperplane arrangement, Combinatorial optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/](https://en.papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/)  
 
 ## TL;DR
 Proposes the Incremental Cell Enumeration (ICE) algorithm, the first standalone algorithm with a formal proof that can exactly solve the global optimum of the 0-1 loss linear classification problem in $O(N^{D+1})$ time, with extensions to polynomial hypersurface classification.

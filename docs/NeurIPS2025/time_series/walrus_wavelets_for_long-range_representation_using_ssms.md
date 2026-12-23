@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 876759100f53680f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/walrus_wavelets_for_long-range_representation_using_ssms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/walrus_wavelets_for_long-range_representation_using_ssms/) for clean math rendering, diagrams, and cross-venue search.
+
 # WaLRUS: Wavelets for Long-range Representation Using SSMs
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.12161](https://arxiv.org/abs/2505.12161)  
 **Code**: None  
 **Area**: Time Series / State Space Models  
-**Keywords**: State Space Models, Daubechies Wavelets, Long-range Dependencies, HiPPO, SaFARi
+**Keywords**: State Space Models, Daubechies Wavelets, Long-range Dependencies, HiPPO, SaFARi  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/walrus_wavelets_for_long-range_representation_using_ssms/](https://en.papernotes.org/NeurIPS2025/time_series/walrus_wavelets_for_long-range_representation_using_ssms/)  
 
 ## TL;DR
 

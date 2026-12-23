@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48517f18b1e3c977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Tokenization for Bridging Graphs and Transformers
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.11099](https://arxiv.org/abs/2603.11099)  
 **Code**: Available (provided in supplementary materials)  
 **Area**: Graph Learning  
-**Keywords**: graph tokenization, BPE, graph serialization, Transformer, graph classification
+**Keywords**: graph tokenization, BPE, graph serialization, Transformer, graph classification  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/](https://en.papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/)  
 
 ## TL;DR
 The GraphTokenizer framework is proposed to convert graphs into symbolic sequences through reversible frequency-guided serialization, followed by BPE to learn a graph substructure vocabulary. This allows standard Transformers (e.g., BERT/GTE) to process graph data directly without architectural modifications, achieving SOTA results across 14 benchmarks.

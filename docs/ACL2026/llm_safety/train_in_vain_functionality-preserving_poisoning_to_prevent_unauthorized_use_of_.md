@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f278fd2a985c1b51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/train_in_vain_functionality-preserving_poisoning_to_prevent_unauthorized_use_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/train_in_vain_functionality-preserving_poisoning_to_prevent_unauthorized_use_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Train in Vain: Functionality-Preserving Poisoning to Prevent Unauthorized Use of Code Datasets
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.22291](https://arxiv.org/abs/2604.22291)  
 **Code**: To be confirmed (The paper claims open-source, but the repository URL is not provided in the local cache)  
 **Area**: Code Large Language Models / Data Governance  
-**Keywords**: Code Data Protection, Data Poisoning, Functionality Preserving, CodeLLM, Unauthorized Fine-tuning
+**Keywords**: Code Data Protection, Data Poisoning, Functionality Preserving, CodeLLM, Unauthorized Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/train_in_vain_functionality-preserving_poisoning_to_prevent_unauthorized_use_of_/](https://en.papernotes.org/ACL2026/llm_safety/train_in_vain_functionality-preserving_poisoning_to_prevent_unauthorized_use_of_/)  
 
 ## TL;DR
 This paper proposes FunPoison, which injects execution-lazy weak-use fragments into real execution paths while keeping Java code compilable, executable, and functionally equivalent. Poisoning only 10% of the data significantly reduces the gains from unauthorized CodeLLM fine-tuning, demonstrating strong robustness against formatting, rewriting, static analysis, and detection-based cleaning.

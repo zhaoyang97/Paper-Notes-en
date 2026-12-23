@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8ff4e34265467074
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Memorization in Text-to-Image Diffusion via Region-Aware Prompt Augmentation and Multimodal Copy Detection
 
 **Conference**: CVPR2025  
@@ -22,7 +25,8 @@ content_hash: 8ff4e34265467074
 **Code**: To be confirmed  
 **Area**: Object Detection  
 **Keywords**: Diffusion models, Memorization mitigation, Prompt augmentation, Copy detection, Multimodal fusion  
-**Institution**: University of Western Australia, University of Melbourne, Curtin University
+**Institution**: University of Western Australia, University of Melbourne, Curtin University  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/](https://en.papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/)  
 
 ## TL;DR
 Proposes RAPTA (training-time region-aware prompt variant augmentation based on object detection) and ADMCD (inference-time training-free multimodal copy detection with three-stream attention fusion) to address the training data memorization issue in text-to-image diffusion models in an end-to-end manner from both mitigation and detection perspectives.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cdcd5f0680354588
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information-Computation Tradeoffs for Noiseless Linear Regression with Oblivious Contamination
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10665](https://arxiv.org/abs/2510.10665)  
 **Code**: None  
 **Area**: Statistical Learning Theory / Robust Optimization
-**Keywords**: Information-computation tradeoff, robust linear regression, oblivious contamination, statistical query, computational lower bounds
+**Keywords**: Information-computation tradeoff, robust linear regression, oblivious contamination, statistical query, computational lower bounds  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/](https://en.papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/)  
 
 ## TL;DR
 

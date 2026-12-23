@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 100e758cc4f2bf32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/image_restoration_via_diffusion_models_with_dynamic_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/image_restoration_via_diffusion_models_with_dynamic_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Restoration via Diffusion Models with Dynamic Resolution
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 100e758cc4f2bf32
 **Code**: https://github.com/StarNextDay/SubDAPS (Available)  
 **Area**: Diffusion Models / Image Restoration / Accelerated Inference  
 **Keywords**: Dynamic Resolution Diffusion, DAPS, Conjugate Gradient, predictor-corrector, ISR  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/image_restoration_via_diffusion_models_with_dynamic_resolution/](https://en.papernotes.org/ICML2026/image_generation/image_restoration_via_diffusion_models_with_dynamic_resolution/)  
 
 ## TL;DR
 SubDAPS / SubDAPS++ integrates pixel-space diffusion restoration methods (such as DPS and DAPS) into a "dynamic resolution diffusion" framework—sampling in $64^2 / 128^2$ subspaces during early stages and returning to the $256^2$ full resolution later. By replacing Langevin with Conjugate Gradient (CG), using threshold-based switching between stochastic/deterministic sampling, and adding a corrector step that requires no extra network evaluations, it outperforms most pixel and latent diffusion methods in 4 linear + 2 non-linear restoration tasks with faster inference.

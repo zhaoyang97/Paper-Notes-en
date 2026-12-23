@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5854e36d2c1879d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_image_and_video_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_image_and_video_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis
 
 **Conference**: ICCV 2025
 **Code**: N/A  
 **Area**: Image/Video Generation / Diffusion Model Distillation
-**Keywords**: diffusion distillation, adversarial training, distribution matching, one-step generation, score distillation
+**Keywords**: diffusion distillation, adversarial training, distribution matching, one-step generation, score distillation  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_image_and_video_synthesis/](https://en.papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_image_and_video_synthesis/)  
 
 ## TL;DR
 

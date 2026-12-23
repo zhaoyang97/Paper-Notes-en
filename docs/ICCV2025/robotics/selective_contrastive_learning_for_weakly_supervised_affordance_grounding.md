@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44a2b3a4879f41a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/selective_contrastive_learning_for_weakly_supervised_affordance_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/selective_contrastive_learning_for_weakly_supervised_affordance_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selective Contrastive Learning for Weakly Supervised Affordance Grounding
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.07877](https://arxiv.org/abs/2508.07877)  
 **Code**: [https://github.com/hynnsk/SelectiveCL](https://github.com/hynnsk/SelectiveCL)  
 **Area**: Robotics
-**Keywords**: Affordance Grounding, Weak Supervision, Contrastive Learning, Part Discovery, CLIP
+**Keywords**: Affordance Grounding, Weak Supervision, Contrastive Learning, Part Discovery, CLIP  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/selective_contrastive_learning_for_weakly_supervised_affordance_grounding/](https://en.papernotes.org/ICCV2025/robotics/selective_contrastive_learning_for_weakly_supervised_affordance_grounding/)  
 
 ## TL;DR
 

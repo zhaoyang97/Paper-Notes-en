@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 8fb67c692678f685
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuroRule: Bridging Vision and Logic with Differentiable Rule Induction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zarar_NeuroRule_Bridging_Vision_and_Logic_with_Differentiable_Rule_Induction_CVPR_2026_paper.html)  
 **Area**: Neuro-symbolic / Explainability / Scene Graph Generation  
-**Keywords**: Scene Graph Generation, Neuro-symbolic, Differentiable Rule Induction, First-Order Logic, Compositional Reasoning
+**Keywords**: Scene Graph Generation, Neuro-symbolic, Differentiable Rule Induction, First-Order Logic, Compositional Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/](https://en.papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/)  
 
 ## TL;DR
 NeuroRule connects the pixel-level perception of Mask2Former with a differentiable first-order logic rule induction engine. It **automatically learns explainable compositional logic rules** (e.g., `riding(x,y) ∧ on(y,z) → travel-on(x,z)`) from images in an end-to-end manner. This approach achieves SOTA performance across three scene graph benchmarks (VG / PSG / Open-PSG) while providing an auditable reasoning chain for every relation prediction.

@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: bbc3f77dcaab2559
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/maeb_massive_audio_embedding_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/maeb_massive_audio_embedding_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAEB: Massive Audio Embedding Benchmark
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: bbc3f77dcaab2559
 **OpenReview**: [https://openreview.net/forum?id=nm06bgkKGH](https://openreview.net/forum?id=nm06bgkKGH)  
 **Code**: [https://github.com/embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb)  
 **Area**: Audio & Speech
-**Keywords**: Audio Representation Benchmark, Multi-Task Audio Evaluation, Cross-Modal Retrieval, Audio Clustering, Representation Trade-Off
+**Keywords**: Audio Representation Benchmark, Multi-Task Audio Evaluation, Cross-Modal Retrieval, Audio Clustering, Representation Trade-Off  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/maeb_massive_audio_embedding_benchmark/](https://en.papernotes.org/NeurIPS2026/audio_speech/maeb_massive_audio_embedding_benchmark/)  
 
 ## TL;DR
 The Massive Audio Embedding Benchmark (MAEB) establishes a unified, compute-efficient evaluation standard across 30 tasks in 100+ languages, evaluating 53 foundation encoders to uncover fundamental acoustic-linguistic trade-offs, pervasive clustering failures, and predictive alignment with downstream Audio LLMs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a35b74449d5f90a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoDaSuRe: A Large-Scale Dataset Revealing Domain Shift in Volumetric Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hoeg_VoDaSuRe_A_Large-Scale_Dataset_Revealing_Domain_Shift_in_Volumetric_Super-Resolution_CVPR_2026_paper.html)  
 **Code**: https://augusthoeg.github.io/VoDaSuRe/ (Available)  
 **Area**: Image Restoration / Volumetric Super-Resolution / Dataset  
-**Keywords**: Volumetric Super-Resolution, Paired Multi-Resolution Dataset, Domain Shift, micro-CT, OME-Zarr
+**Keywords**: Volumetric Super-Resolution, Paired Multi-Resolution Dataset, Domain Shift, micro-CT, OME-Zarr  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/](https://en.papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/)  
 
 ## TL;DR
 The authors construct VoDaSuRe—the largest **paired multi-resolution real CT dataset** to date ($\sim 194$ gigavoxels, 16 samples, 32 scans). It reveals a fact obscured by existing volumetric SR research: the "impressive performance" of current SOTA models stems primarily from training on **synthetic downsampled data**. Faced with **physically acquired real low-resolution scans**, these models output only spatially averaged blurry results and fail to reconstruct lost microstructures.

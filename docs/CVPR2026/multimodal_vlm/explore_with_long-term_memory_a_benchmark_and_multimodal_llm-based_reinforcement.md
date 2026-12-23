@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e24787ecbbc754a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.10744](https://arxiv.org/abs/2601.10744)  
 **Code**: [https://wangsen99.github.io/papers/lmee/](https://wangsen99.github.io/papers/lmee/)  
 **Area**: Multimodal VLM / Embodied AI / Agent  
-**Keywords**: Embodied Exploration, Long-term Memory, Multi-target Navigation, Reinforcement Learning Fine-tuning, Memory Retrieval
+**Keywords**: Embodied Exploration, Long-term Memory, Multi-target Navigation, Reinforcement Learning Fine-tuning, Memory Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/](https://en.papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/)  
 
 ## TL;DR
 This paper introduces the LMEE benchmark and the MemoryExplorer framework, which unify the evaluation of embodied exploration processes and outcomes by combining multi-target navigation with memory-based question answering. By fine-tuning MLLMs with reinforcement learning to actively invoke memory retrieval tools, the method achieves a 23.53% SR on LMEE-Bench (surpassing 3D-Mem's 16.91%) and a 46.40% SR on GOAT-Bench.

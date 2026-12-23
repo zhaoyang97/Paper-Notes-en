@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1618c5c5a0de777b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/transformer_embeddings_for_fast_microlensing_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/transformer_embeddings_for_fast_microlensing_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformer Embeddings for Fast Microlensing Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.11687](https://arxiv.org/abs/2512.11687)  
 **Code**: [GitHub](https://github.com/NolanSmyth/sbi_microlensing_transformers)  
 **Area**: Astronomy, Time Series Inference
-**Keywords**: Microlensing, Simulation-Based Inference, Transformer, Posterior Estimation, Free-Floating Planets
+**Keywords**: Microlensing, Simulation-Based Inference, Transformer, Posterior Estimation, Free-Floating Planets  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/transformer_embeddings_for_fast_microlensing_inference/](https://en.papernotes.org/NeurIPS2025/time_series/transformer_embeddings_for_fast_microlensing_inference/)  
 
 ## TL;DR
 

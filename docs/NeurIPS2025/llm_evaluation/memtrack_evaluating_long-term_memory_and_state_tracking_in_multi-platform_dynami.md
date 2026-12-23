@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 86440e11a588e953
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/memtrack_evaluating_long-term_memory_and_state_tracking_in_multi-platform_dynami/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/memtrack_evaluating_long-term_memory_and_state_tracking_in_multi-platform_dynami/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEMTRACK: Evaluating Long-Term Memory and State Tracking in Multi-Platform Dynamic Agent Environments
 
-**Conference**: NeurIPS 2025 (SEA Workshop)
+**Conference**: NeurIPS 2025 (SEA Workshop)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/memtrack_evaluating_long-term_memory_and_state_tracking_in_multi-platform_dynami/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/memtrack_evaluating_long-term_memory_and_state_tracking_in_multi-platform_dynami/)  
 
 **arXiv**: [2510.01353](https://arxiv.org/abs/2510.01353)
 

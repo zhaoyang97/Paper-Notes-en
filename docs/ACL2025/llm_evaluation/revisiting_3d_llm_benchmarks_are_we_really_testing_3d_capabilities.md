@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b285125dcf7a01f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/revisiting_3d_llm_benchmarks_are_we_really_testing_3d_capabilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/revisiting_3d_llm_benchmarks_are_we_really_testing_3d_capabilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting 3D LLM Benchmarks: Are We Really Testing 3D Capabilities?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.08503](https://arxiv.org/abs/2502.08503)  
 **Code**: [https://github.com/JiaheJin/VLM3D](https://github.com/JiaheJin/VLM3D)  
 **Area**: LLM Evaluation  
-**Keywords**: 3D LLM, 2D-Cheating, Benchmark Evaluation, Point Cloud, Vision-Language Model
+**Keywords**: 3D LLM, 2D-Cheating, Benchmark Evaluation, Point Cloud, Vision-Language Model  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/revisiting_3d_llm_benchmarks_are_we_really_testing_3d_capabilities/](https://en.papernotes.org/ACL2025/llm_evaluation/revisiting_3d_llm_benchmarks_are_we_really_testing_3d_capabilities/)  
 
 ## TL;DR
 

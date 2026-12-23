@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 6a4acd0d4ee9ecbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/flexiclip_locality-preserving_free-form_character_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/flexiclip_locality-preserving_free-form_character_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexiClip: Locality-Preserving Free-Form Character Animation
+
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/flexiclip_locality-preserving_free-form_character_animation/](https://en.papernotes.org/ICML2025/image_generation/flexiclip_locality-preserving_free-form_character_animation/)  
 
 | Information | Content |
 |------|------|

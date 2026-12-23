@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b573217e039671f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiTo: Surface Light Field Tokenization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.11047](https://arxiv.org/abs/2603.11047)  
 **Code**: None (Apple internal)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Surface Light Field, 3D latent representation, view-dependent appearance, Gaussian Splatting, flow matching
+**Keywords**: Surface Light Field, 3D latent representation, view-dependent appearance, Gaussian Splatting, flow matching  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/](https://en.papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/)  
 
 ## TL;DR
 LiTo is proposed to simultaneously model 3D geometry and view-dependent appearance by encoding the surface light field into a compact set of latent vectors. By using random sub-sampling of light fields from multi-view RGB-D images as input, a Perceiver IO encoder (supporting local 3D attention for 1 million tokens) coupled with a flow-matching geometry decoder and a high-order Spherical Harmonic Gaussian decoder is employed. This achieves reconstruction and single-image-to-3D generation results that surpass TRELLIS, marking the first time view-dependent effects like specular highlights and Fresnel reflections are modeled in a latent 3D representation.

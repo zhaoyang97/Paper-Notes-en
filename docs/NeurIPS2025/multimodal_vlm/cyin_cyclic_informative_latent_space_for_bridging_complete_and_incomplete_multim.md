@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28f9a5acdf3a9e81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/cyin_cyclic_informative_latent_space_for_bridging_complete_and_incomplete_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/cyin_cyclic_informative_latent_space_for_bridging_complete_and_incomplete_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # CyIN: Cyclic Informative Latent Space for Bridging Complete and Incomplete Multimodal Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.04920](https://arxiv.org/abs/2602.04920)  
 **Code**: [GitHub](https://github.com/RH-Lin/CyIN)  
 **Area**: Multimodal VLM
-**Keywords**: incomplete multimodal learning, information bottleneck, cyclic translation, variational approximation, modality missing
+**Keywords**: incomplete multimodal learning, information bottleneck, cyclic translation, variational approximation, modality missing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/cyin_cyclic_informative_latent_space_for_bridging_complete_and_incomplete_multim/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/cyin_cyclic_informative_latent_space_for_bridging_complete_and_incomplete_multim/)  
 
 ## TL;DR
 

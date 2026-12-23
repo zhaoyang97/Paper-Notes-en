@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b70e4344a19c57e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Diffusion Prior Distillation for Long-Context Knowledge Transfer
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3b70e4344a19c57e
 **Code**: To be confirmed  
 **Area**: Knowledge Distillation / Model Compression / Time Series Classification  
 **Keywords**: Knowledge Distillation, Diffusion Prior, Posterior Sampling, Early Time Series Classification, full-to-partial distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/](https://en.papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/)  
 
 ## TL;DR
 This work reformulates the "full-sequence teacher $\rightarrow$ partial-sequence student" distillation as an **inverse problem**. It treats the student's short-context features as "degraded observations" of the target long-context features. By using a diffusion model as a generative prior for the teacher's features to perform posterior sampling, the method provides each student feature with a set of "dynamic, diverse, and aggregatable" teacher signals. This enables a classifier seeing only sequence prefixes to achieve generalization capabilities approximating those of a full-sequence model.

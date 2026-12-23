@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 5681907896dd72c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # AltGDA Achieves Global $O(1/T)$ Ergodic Convergence in Matrix Games
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 5681907896dd72c3
 **OpenReview**: [https://openreview.net/forum?id=GCJ61TFZDZ](https://openreview.net/forum?id=GCJ61TFZDZ)  
 **Code**: [https://github.com/Shuvomoy/AltGDA-code](https://github.com/Shuvomoy/AltGDA-code)  
 **Area**: Optimization & Theory  
-**Keywords**: Alternating Gradient Descent-Ascent, Matrix Games, Ergodic Convergence, Performance Estimation Programming, Lean 4 Formalization
+**Keywords**: Alternating Gradient Descent-Ascent, Matrix Games, Ergodic Convergence, Performance Estimation Programming, Lean 4 Formalization  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/](https://en.papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/)  
 
 ## TL;DR
 This paper proves the first global $O(1/T)$ ergodic duality-gap convergence guarantee for unmodified projected AltGDA in every finite two-player zero-sum matrix game from any initialization and for any horizon $T$ (formally verified in Lean 4), while giving explicit counterexamples showing that its last-iterate duality gap never vanishes.

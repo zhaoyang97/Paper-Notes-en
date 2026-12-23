@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9bd09bf429c76cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # ContextPRM: Leveraging Contextual Coherence for multi-domain Test-Time Scaling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9H0gBsNjCv](https://openreview.net/forum?id=9H0gBsNjCv)  
 **Code**: https://github.com/shintaro329/ContextPRM  
 **Area**: LLM Inference  
-**Keywords**: Process Reward Model, Test-Time Scaling, Contextual Coherence, Cross-domain Generalization, CoT Annotation
+**Keywords**: Process Reward Model, Test-Time Scaling, Contextual Coherence, Cross-domain Generalization, CoT Annotation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/](https://en.papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/)  
 
 ## TL;DR
 ContextPRM shifts the learning objective of Process Reward Models (PRMs) from "verifying whether a step is factually correct" to "evaluating whether the logical transition between adjacent reasoning steps is coherent." By proposing a coherence annotation standard and a context-aware training method, it enables a PRM trained only on mathematical data to generalize to non-mathematical domains such as law, history, and philosophy. It achieves a 6.5% average accuracy gain over the Majority Voting baseline on non-mathematical domains of MMLU-Pro, significantly surpassing the 2.2% gain of the previous SOTA, VersaPRM.

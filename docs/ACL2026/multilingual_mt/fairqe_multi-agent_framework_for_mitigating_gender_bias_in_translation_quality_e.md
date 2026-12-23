@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96ecae553672afe8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/fairqe_multi-agent_framework_for_mitigating_gender_bias_in_translation_quality_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/fairqe_multi-agent_framework_for_mitigating_gender_bias_in_translation_quality_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # FairQE: Multi-Agent Framework for Mitigating Gender Bias in Translation Quality Estimation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21420](https://arxiv.org/abs/2604.21420)  
 **Code**: None  
 **Area**: LLM Agent / Machine Translation Evaluation  
-**Keywords**: Translation Quality Estimation, Gender Bias, Multi-Agent, Fairness, Bias Mitigation
+**Keywords**: Translation Quality Estimation, Gender Bias, Multi-Agent, Fairness, Bias Mitigation  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/fairqe_multi-agent_framework_for_mitigating_gender_bias_in_translation_quality_e/](https://en.papernotes.org/ACL2026/multilingual_mt/fairqe_multi-agent_framework_for_mitigating_gender_bias_in_translation_quality_e/)  
 
 ## TL;DR
 

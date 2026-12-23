@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f7d6d4fe49be8b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCE-SLAM: Scale-Consistent Monocular SLAM via Scene Coordinate Embeddings
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SCE-SLAM_Scale-Consistent_Monocular_SLAM_via_Scene_Coordinate_Embeddings_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Monocular SLAM, Scale drift, Scene coordinate embeddings, Bundle adjustment, Visual odometry
+**Keywords**: Monocular SLAM, Scale drift, Scene coordinate embeddings, Bundle adjustment, Visual odometry  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/](https://en.papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/)  
 
 ## TL;DR
 SCE-SLAM parallels a "scene coordinate branch" alongside the optical flow branch in frame-to-frame monocular SLAM. It encodes 3D geometric relationships into a canonical scale reference using learnable patch-level scene coordinate embeddings. By propagating scale across windows via geometry-modulated attention and pulling bundle adjustment toward the reference scale using 3D coordinate constraints, it significantly suppresses long-sequence scale drift while maintaining 36 FPS real-time performance (KITTI average ATE reduced from 53.61m in DPVO to 25.79m, or 14.07m with loop closure).

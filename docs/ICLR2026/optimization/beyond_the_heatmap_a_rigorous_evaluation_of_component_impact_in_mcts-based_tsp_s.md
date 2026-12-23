@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4687a4738ee4c1df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Heatmap: A Rigorous Evaluation of Component Impact in MCTS-Based TSP Solvers
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=H6PLJnnK6e](https://openreview.net/forum?id=H6PLJnnK6e)  
 **Code**: https://github.com/LOGO-CUHKSZ/beyond-heatmap-mcts-tsp  
 **Area**: Neural Combinatorial Optimization / TSP Solving / Evaluation Methodology  
-**Keywords**: Traveling Salesman Problem, Heatmap+MCTS, Monte Carlo Tree Search, Hyperparameter Tuning, Fair Evaluation
+**Keywords**: Traveling Salesman Problem, Heatmap+MCTS, Monte Carlo Tree Search, Hyperparameter Tuning, Fair Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/](https://en.papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/)  
 
 ## TL;DR
 This is an evaluation paper that deconstructs the mainstream "Heatmap + MCTS" paradigm for solving TSP. Using extensive experiments, the authors demonstrate that the "heatmap complexity," which the community has focused on, is not the most critical factor. Instead, neglected MCTS search hyperparameters dominate performance. A zero-learning, zero-parameter k-nearest neighbor prior heatmap (GT-Prior), when paired with tuned MCTS, can match or even exceed complex learning models like DIFUSCO.

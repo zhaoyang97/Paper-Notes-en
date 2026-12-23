@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c149f1346ed77d0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Implicit Action Fields: From Discrete Waypoints to Continuous Functions for Vision-Language-Action Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: c149f1346ed77d0d
 **Code**: To be confirmed  
 **Area**: Robotics / VLA / Embodied AI  
 **Keywords**: VLA, SIREN, Implicit Neural Representation, Impedance Control, Action Chunking  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/](https://en.papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/)  
 
 ## TL;DR
 NIAF redefines the "action chunk" of VLA models from a sequence of discrete waypoints to a continuous time function $\mathcal{A}(\tau)=\Phi(\tau;\theta)$. By utilizing an MLLM as a "hierarchical spectral modulator" to output parameters $\theta$ for a SIREN, the model achieves $C^\infty$ smooth trajectories, arbitrary frequency querying, and analytically derivable velocity/jerk signals. It achieves SOTA results on CALVIN/LIBERO and eliminates jitter in real-robot impedance control.

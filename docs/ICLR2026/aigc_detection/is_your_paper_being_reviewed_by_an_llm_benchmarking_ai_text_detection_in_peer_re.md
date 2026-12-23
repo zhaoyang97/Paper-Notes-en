@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 809c27317660c453
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review
 
 **Conference**: ICLR2026  
 **arXiv**: [2502.19614](https://arxiv.org/abs/2502.19614)  
 **Code**: [IntelLabs/AI-Peer-Review-Detection-Benchmark](https://huggingface.co/datasets/IntelLabs/AI-Peer-Review-Detection-Benchmark)  
 **Area**: AIGC Detection  
-**Keywords**: AI text detection, peer review, LLM-generated text, benchmark, scientific integrity
+**Keywords**: AI text detection, peer review, LLM-generated text, benchmark, scientific integrity  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/](https://en.papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/)  
 
 ## TL;DR
 

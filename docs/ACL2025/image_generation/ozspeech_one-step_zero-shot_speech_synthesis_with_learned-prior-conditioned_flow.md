@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f835f29857b76a04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_generation/ozspeech_one-step_zero-shot_speech_synthesis_with_learned-prior-conditioned_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_generation/ozspeech_one-step_zero-shot_speech_synthesis_with_learned-prior-conditioned_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # OZSpeech: One-step Zero-shot Speech Synthesis with Learned-Prior-Conditioned Flow Matching
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: f835f29857b76a04
 **Code**: [OZSpeech Demo](https://ozspeech.github.io/OZSpeech_Web/)  
 **Area**: Image Generation  
 **Keywords**: Flow Matching, Zero-Shot TTS, One-Step Sampling, Learned Prior, Neural Codec  
+**Web**: [https://en.papernotes.org/ACL2025/image_generation/ozspeech_one-step_zero-shot_speech_synthesis_with_learned-prior-conditioned_flow/](https://en.papernotes.org/ACL2025/image_generation/ozspeech_one-step_zero-shot_speech_synthesis_with_learned-prior-conditioned_flow/)  
 
 ## TL;DR
 

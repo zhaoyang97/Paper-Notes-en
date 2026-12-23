@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 786620fb66ea8717
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/motorec_sparse-regularized_multimodal_tokenization_for_cold-start_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/motorec_sparse-regularized_multimodal_tokenization_for_cold-start_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoToRec: Sparse-Regularized Multimodal Tokenization for Cold-Start Recommendation
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.11062](https://arxiv.org/abs/2602.11062)  
 **Code**: N/A  
 **Area**: Graph Learning / Recommender Systems
-**Keywords**: Cold-start recommendation, multimodal recommendation, discrete semantic tokenization, residual quantization VAE, graph neural networks
+**Keywords**: Cold-start recommendation, multimodal recommendation, discrete semantic tokenization, residual quantization VAE, graph neural networks  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/motorec_sparse-regularized_multimodal_tokenization_for_cold-start_recommendation/](https://en.papernotes.org/AAAI2026/graph_learning/motorec_sparse-regularized_multimodal_tokenization_for_cold-start_recommendation/)  
 
 ## TL;DR
 

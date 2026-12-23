@@ -12,6 +12,9 @@ tags:
   - "Lineage Tracing"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Workspace-Bench 1.0: Benchmarking AI Agents on Workspace Tasks with Large-Scale File Dependencies
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=j6N0WCi7o1](https://openreview.net/forum?id=j6N0WCi7o1)  
 **Code**: [https://github.com/OpenDataBox/Workspace-Bench](https://github.com/OpenDataBox/Workspace-Bench)  
 **Area**: LLM Agent  
-**Keywords**: Agent Benchmarking, Workspace Learning, Large-Scale File Dependencies, Cross-File Reasoning, Lineage Tracing
+**Keywords**: Agent Benchmarking, Workspace Learning, Large-Scale File Dependencies, Cross-File Reasoning, Lineage Tracing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/](https://en.papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/)  
 
 ## TL;DR
 To tackle the core challenges of heterogeneous file dependencies and version lineage in realistic office environments, this paper introduces Workspace-Bench, the first large-scale benchmark for Workspace Learning comprising 5 worker profiles, 74 file formats, 388 tasks, and 7,399 rubrics, exposing critical bottlenecks in existing top agents on cross-file and version reasoning.

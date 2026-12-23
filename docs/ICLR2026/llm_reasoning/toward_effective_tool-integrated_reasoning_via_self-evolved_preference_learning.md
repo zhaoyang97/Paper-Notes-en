@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d91b87c1ca588bbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Effective Tool-Integrated Reasoning via Self-Evolved Preference Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mNeitRAdWV](https://openreview.net/forum?id=mNeitRAdWV)  
 **Code**: https://github.com/RUC-NLPIR/Tool-Light  
 **Area**: LLM Reasoning  
-**Keywords**: Tool-Integrated Reasoning, Information Entropy, Preference Learning, DPO, Self-Evolved Sampling
+**Keywords**: Tool-Integrated Reasoning, Information Entropy, Preference Learning, DPO, Self-Evolved Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/](https://en.papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/)  
 
 ## TL;DR
 The Tool-Light framework is proposed to analyze the root causes of inefficiency in Tool-Integrated Reasoning (TIR) from an information entropy perspective. By utilizing "entropy-guided sampling + two-stage self-evolved DPO," the model learns "when to call tools and when not to," simultaneously improving both accuracy and efficiency across 10 math and knowledge-intensive tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3878f7ddda00356c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/evodiff_entropy-aware_variance_optimized_diffusion_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/evodiff_entropy-aware_variance_optimized_diffusion_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVODiff: Entropy-aware Variance Optimized Diffusion Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.26096](https://arxiv.org/abs/2509.26096)  
 **Code**: [ShiguiLi/EVODiff](https://github.com/ShiguiLi/EVODiff)  
 **Area**: Image Generation
-**Keywords**: Diffusion models, inference acceleration, information theory, conditional entropy, variance optimization
+**Keywords**: Diffusion models, inference acceleration, information theory, conditional entropy, variance optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/evodiff_entropy-aware_variance_optimized_diffusion_inference/](https://en.papernotes.org/NeurIPS2025/image_generation/evodiff_entropy-aware_variance_optimized_diffusion_inference/)  
 
 ## TL;DR
 

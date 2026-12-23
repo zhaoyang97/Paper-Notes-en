@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4780d6067e31f0df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/alterbute_editing_intrinsic_attributes_of_objects_in_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/alterbute_editing_intrinsic_attributes_of_objects_in_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alterbute: Editing Intrinsic Attributes of Objects in Images
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 4780d6067e31f0df
 **Code**: No public code (Project page: https://talreiss.github.io/alterbute/)  
 **Area**: Image Generation / Image Editing  
 **Keywords**: Image Editing, Intrinsic Attribute Editing, Diffusion Models, Visual Named Entities, Identity Preservation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/alterbute_editing_intrinsic_attributes_of_objects_in_images/](https://en.papernotes.org/ICML2026/multimodal_vlm/alterbute_editing_intrinsic_attributes_of_objects_in_images/)  
 
 ## TL;DR
 Alterbute utilizes VLMs to automatically mine Visual Named Entity (VNE) identity clusters and jointly conditions a diffusion model on identity references, attribute text, background, and masks. This approach provides a unified framework for editing object color, texture, material, and shape while preserving object identity and scene context.

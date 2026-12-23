@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b18c963278d25067
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/scop_evaluating_the_comprehension_process_of_large_language_models_from_a_cognit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/scop_evaluating_the_comprehension_process_of_large_language_models_from_a_cognit/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCoP: Evaluating the Comprehension Process of Large Language Models from a Cognitive View
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05000](https://arxiv.org/abs/2506.05000)  
 **Code**: [SCUNLP/SCOP](https://github.com/SCUNLP/SCOP)  
 **Area**: LLM / NLP  
-**Keywords**: Reading Comprehension Evaluation, Cognitive Process, Comprehension Skills, LLM Reliability, Supporting Sentence Locating
+**Keywords**: Reading Comprehension Evaluation, Cognitive Process, Comprehension Skills, LLM Reliability, Supporting Sentence Locating  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/scop_evaluating_the_comprehension_process_of_large_language_models_from_a_cognit/](https://en.papernotes.org/ACL2025/llm_nlp/scop_evaluating_the_comprehension_process_of_large_language_models_from_a_cognit/)  
 
 ## TL;DR
 

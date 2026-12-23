@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d57f77a318ac2bbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-WIPER: Training-Free Object and Associated Effect Removal in Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.06391](https://arxiv.org/abs/2601.06391)  
 **Code**: Coming soon  
 **Area**: Image Generation / Video Editing  
-**Keywords**: Video Object Removal, Associated Effects, Training-Free, Attention Mechanism, Diffusion Models
+**Keywords**: Video Object Removal, Associated Effects, Training-Free, Attention Mechanism, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/](https://en.papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/)  
 
 ## TL;DR
 This paper proposes Object-WIPER, the first training-free framework for removing video objects and their associated effects (shadows, reflections, mirrors, etc.). It leverages text-visual cross-attention and visual self-attention in DiT to localize associated effect regions. Clean removal is achieved through foreground re-initialization and attention scaling. The paper also introduces the TokSim metric and the WIPER-Bench real-world benchmark.

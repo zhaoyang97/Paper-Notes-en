@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7de3c636a1657eaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/reliable_eval_metrics_scientific/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/reliable_eval_metrics_scientific/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifying Reliable Evaluation Metrics for Scientific Text Revision
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04772](https://arxiv.org/abs/2506.04772)  
 **Area**: Other  
 **Keywords**: text revision, evaluation metrics, LLM-as-Judge, scientific writing, human evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/reliable_eval_metrics_scientific/](https://en.papernotes.org/ACL2025/llm_nlp/reliable_eval_metrics_scientific/)  
 
 ## TL;DR
 

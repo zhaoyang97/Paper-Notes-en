@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 712d6b25e285a6db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # TableLoRA: Low-rank Adaptation on Table Structure Understanding for Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 712d6b25e285a6db
 **Code**: [https://github.com/microsoft/TableLoRA](https://github.com/microsoft/TableLoRA)  
 **Area**: LLM/NLP  
 **Keywords**: LoRA, table understanding, structured data, 2D positional encoding, PEFT  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/](https://en.papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/)  
 
 ## TL;DR
 TableLoRA proposes a specialized LoRA module for table tasks, improving table serialization through a special token encoder and encoding cell row/column positional information with 2D LoRA. Under parameter-efficient fine-tuning (PEFT) settings, it achieves a 5.9% improvement on HiTab compared to vanilla LoRA, bridging 40.56% of the performance gap between LoRA and full fine-tuning.

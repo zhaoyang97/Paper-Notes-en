@@ -16,12 +16,16 @@ date: 2026-10-29
 content_hash: 352d7fbffb9eb83f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/cross_model_kv_cache_transfer_in_llm_families_a_closed_form_linear_mapping_for_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/cross_model_kv_cache_transfer_in_llm_families_a_closed_form_linear_mapping_for_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Model KV Cache Transfer in LLM Families: A Closed-Form Linear Mapping for Prefill Reuse
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.03893](https://arxiv.org/abs/2608.03893)  
 **Area**: LLM Efficiency  
-**Keywords**: KV cache transfer, cross-model reuse, ridge regression mapping, prefill acceleration, LLM families
+**Keywords**: KV cache transfer, cross-model reuse, ridge regression mapping, prefill acceleration, LLM families  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/cross_model_kv_cache_transfer_in_llm_families_a_closed_form_linear_mapping_for_p/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/cross_model_kv_cache_transfer_in_llm_families_a_closed_form_linear_mapping_for_p/)  
 
 ## TL;DR
 Addressing the substantial prefill overhead incurred when switching between different-sized models in an LLM family, this paper proposes a gradient-free, per-head closed-form ridge mapper with RoPE decoupling that achieves a 2.7–25× prefill speedup while retaining 73–98% of standalone downstream accuracy on matched-KV pairs.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 33ff486f62735526
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/) for clean math rendering, diagrams, and cross-venue search.
+
 # NSF-SciFy: Mining the NSF Awards Database for Scientific Claims
 
 **Conference**: ACL2026  
 **arXiv**: [2503.08600](https://arxiv.org/abs/2503.08600)  
 **Code**: https://github.com/darpa-scify/NSFSciFy  
 **Area**: Scientific Text Mining / Dataset Construction  
-**Keywords**: Scientific Claim Extraction, NSF Award Abstracts, Scientific Feasibility, LoRA Fine-tuning, Metascience
+**Keywords**: Scientific Claim Extraction, NSF Award Abstracts, Scientific Feasibility, LoRA Fine-tuning, Metascience  
+**Web**: [https://en.papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/](https://en.papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/)  
 
 ## TL;DR
 NSF-SciFy extracts 2.8M scientific claims and investigation proposals from NSF award abstracts, building a resource orders of magnitude larger than existing scientific claim datasets and demonstrating significant performance gains for claim and proposal extraction models.

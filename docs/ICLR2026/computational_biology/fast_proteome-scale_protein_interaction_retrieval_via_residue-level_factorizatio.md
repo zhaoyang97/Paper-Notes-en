@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3ed6aa2ede402d98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Proteome-Scale Protein Interaction Retrieval via Residue-Level Factorization
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 3ed6aa2ede402d98
 **Code**: https://github.com/AndyJZhao/RaftPPI  
 **Area**: Computational Biology / Protein-Protein Interaction Retrieval  
 **Keywords**: Protein-Protein Interaction, Proteome-scale Retrieval, residue-level factorization, Random Fourier Features, hard negative weighting  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/](https://en.papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/)  
 
 ## TL;DR
 RaftPPI approximates traditional residue-residue protein interaction scoring as decomposable single-protein embedding inner products. By utilizing Gaussian kernels, SORF random Fourier features, and low-rank attention, it preserves residue-level modeling capabilities while reducing the time required for candidate interaction retrieval across the entire human proteome from GPU-months to a few minutes on a single machine.

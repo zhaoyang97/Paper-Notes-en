@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4ff326addecbad66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering the Herd: A Framework for LLM-Based Control of Social Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RtS4UqSmNt](https://openreview.net/forum?id=RtS4UqSmNt)  
 **Area**: LLM Social Computing / Information Design / Social Learning  
-**Keywords**: Social Learning, Information Intermediaries, LLM Planner, Information Cascades, Bayesian Persuasion
+**Keywords**: Social Learning, Information Intermediaries, LLM Planner, Information Cascades, Bayesian Persuasion  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/](https://en.papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/)  
 
 ## TL;DR
 This paper formalizes "LLMs acting as information intermediaries" as a **controlled sequential social learning** model. In this framework, a planner can only regulate the precision of each individual's private signal (without falsification or selection bias), while individuals update public beliefs by observing both private signals and the actions of their predecessors. The authors prove the convexity of the altruistic planner's value function and characterize the optimal strategies for both altruistic and biased planners (where the latter may actively "blur" information). Simulations involving LLMs acting as both planners and agents demonstrate that emerging LLM planner strategies align closely with theoretical optima.

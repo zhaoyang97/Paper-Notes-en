@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9aed61326bf6c42b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Probabilistic Hard Concept Bottleneck for Steerable Generative Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 9aed61326bf6c42b
 **Code**: https://github.com/mariamartinezgarcia/vhcb  
 **Area**: Image Generation / Steerable Generation / Interpretable Generative Models  
 **Keywords**: Concept Bottleneck, Steerable Generation, Hard Concepts, Binary VAE, Generative Model Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/](https://en.papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: df68ce4be7fa9705
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARTDECO: High-Fidelity Online 3D Reconstruction with Hierarchical Gaussian Structure + Feed-forward Priors
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: df68ce4be7fa9705
 **Code**: [https://city-super.github.io/artdeco/](https://city-super.github.io/artdeco/) (Project page, promised to be open-sourced after acceptance)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: On-the-fly Reconstruction, Monocular SLAM, 3D Gaussian Splatting, Feed-forward Foundation Model, Level-of-Detail  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/](https://en.papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/)  
 
 ## TL;DR
 ARTDECO utilizes feed-forward 3D foundation models (MASt3R / π³) as modular pose and point cloud priors, coupled with a Gaussian decoder that decodes structured Gaussians from multi-scale features, and a hierarchical semi-implicit Gaussian representation with LoD. This system achieves SLAM-level speed, feed-forward robustness, and rendering quality approaching per-scene optimization from monocular video streams.

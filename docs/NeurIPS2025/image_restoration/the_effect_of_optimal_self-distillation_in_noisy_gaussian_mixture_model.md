@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f12bcf45fe425d12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Effect of Optimal Self-Distillation in Noisy Gaussian Mixture Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.16226](https://arxiv.org/abs/2501.16226)  
 **Code**: Not available  
 **Area**: Theory / Learning Theory
-**Keywords**: Self-distillation, noisy data, Gaussian mixture model, replica method, pseudo-labels, denoising
+**Keywords**: Self-distillation, noisy data, Gaussian mixture model, replica method, pseudo-labels, denoising  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/](https://en.papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/)  
 
 ## TL;DR
 

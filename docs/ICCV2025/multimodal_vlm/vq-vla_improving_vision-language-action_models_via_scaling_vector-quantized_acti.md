@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c11444919f446875
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/) for clean math rendering, diagrams, and cross-venue search.
+
 # VQ-VLA: Improving Vision-Language-Action Models via Scaling Vector-Quantized Action Tokenizers
 
 **Conference**: ICCV2025  
 **arXiv**: [2507.01016](https://arxiv.org/abs/2507.01016)  
 **Code**: [https://github.com/VQ-VLA](https://github.com/VQ-VLA) (To be confirmed)  
 **Area**: Robotics / VLA / Action Representation  
-**Keywords**: Action tokenizer, VQ-VAE, synthetic data scaling, long-horizon tasks, robotic manipulation
+**Keywords**: Action tokenizer, VQ-VAE, synthetic data scaling, long-horizon tasks, robotic manipulation  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/](https://en.papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/)  
 
 ## TL;DR
 This paper proposes an action tokenizer based on a convolutional Residual VQ-VAE (RVQ-VAE). Trained on 100x more training data (including a large amount of synthetic data) compared to prior methods, it enables zero-shot transfer to various downstream VLA tasks, improving the success rate of long-horizon tasks on real robots by up to 30% and increasing inference speed by nearly 3x.

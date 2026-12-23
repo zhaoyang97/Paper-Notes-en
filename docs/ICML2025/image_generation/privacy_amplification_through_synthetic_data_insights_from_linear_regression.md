@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: de98289e1e329df0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/privacy_amplification_through_synthetic_data_insights_from_linear_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/privacy_amplification_through_synthetic_data_insights_from_linear_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy Amplification Through Synthetic Data: Insights from Linear Regression
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.05101](https://arxiv.org/abs/2506.05101)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Differential Privacy, Privacy Amplification, Synthetic Data, Linear Regression, f-DP, Rényi Divergence
+**Keywords**: Differential Privacy, Privacy Amplification, Synthetic Data, Linear Regression, f-DP, Rényi Divergence  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/privacy_amplification_through_synthetic_data_insights_from_linear_regression/](https://en.papernotes.org/ICML2025/image_generation/privacy_amplification_through_synthetic_data_insights_from_linear_regression/)  
 
 ## TL;DR
 

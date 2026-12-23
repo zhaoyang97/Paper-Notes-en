@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: c18cbafd5828b93a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-time Physics Alignment of Video Generative Models with Latent World Models
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: c18cbafd5828b93a
 **Code**: https://github.com/facebookresearch/WMReward  
 **Area**: Video Generation / Diffusion Models / Inference-time Alignment  
 **Keywords**: Video Generation, Physical Plausibility, Latent World Models, Inference-time Alignment, Reward-guided Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/](https://en.papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/)  
 
 ## TL;DR
 This work utilizes the "surprise" score from a pre-trained latent world model (VJEPA-2) as a reward to search and guide the denoising trajectories of video diffusion models during inference. This approach aligns generated videos with physical laws, achieving a first-place score of 62.64% on the PhysicsIQ challenge, surpassing the Prev. SOTA by 7.42%.

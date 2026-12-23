@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0817f333e7a6993
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fuel Gauge: Estimating Chain-of-Thought Length Ahead of Time in Large Multimodal Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Fuel_Gauge_Estimating_Chain-of-Thought_Length_Ahead_of_Time_in_Large_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: CoT Length Prediction, Large Multimodal Models, Reasoning Efficiency, KV Cache Allocation, Test-time Regulation
+**Keywords**: CoT Length Prediction, Large Multimodal Models, Reasoning Efficiency, KV Cache Allocation, Test-time Regulation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/)  
 
 ## TL;DR
 The authors discover an internal "fuel" signal in reasoning large multimodal models that depletes during Chain-of-Thought (CoT) reasoning. By extracting this signal with a tiny 82k-parameter network and performing linear extrapolation to the "zero-fuel" step, the total CoT length can be predicted before or at the start of inference. This enables predictive KV cache allocation (reducing allocation frequency by up to 13×) and CoT length regulation (linear control of accuracy).

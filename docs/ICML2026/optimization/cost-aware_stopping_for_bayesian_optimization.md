@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49000fb32aa73a44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cost-Aware Stopping for Bayesian Optimization
 
 **Conference**: ICML2026  
 **arXiv**: [2507.12453](https://arxiv.org/abs/2507.12453)  
 **Code**: https://github.com/QianJaneXie/CostAwareStoppingBayesOpt  
 **Area**: Bayesian Optimization / AutoML / Decision Theory  
-**Keywords**: Bayesian optimization, cost-aware stopping, Pandora's Box, Gittins index, expected improvement per cost
+**Keywords**: Bayesian optimization, cost-aware stopping, Pandora's Box, Gittins index, expected improvement per cost  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/](https://en.papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/)  
 
 ## TL;DR
 The authors extend Weitzman's Pandora's Box stopping rule to Bayesian Optimization (BO) with correlations. They prove that under a shared "acquisition function value crossing the current best" stopping rule, the PBGI and LogEIPC cost-aware acquisition functions achieve an expected cost-adjusted simple regret no worse than "stopping after one sample." This provides the first adaptive stopping rule with theoretical guarantees for cost-adjusted simple regret.

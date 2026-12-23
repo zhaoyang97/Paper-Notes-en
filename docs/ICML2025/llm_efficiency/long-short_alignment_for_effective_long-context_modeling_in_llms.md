@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75e3bc40aa02eb74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Short Alignment for Effective Long-Context Modeling in LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.11769](https://arxiv.org/abs/2506.11769)  
 **Code**: [https://github.com/PKU-ML/LongShortAlignment](https://github.com/PKU-ML/LongShortAlignment)  
 **Area**: LLM Efficiency  
-**Keywords**: length generalization, output distribution alignment, long-short alignment, regularization, long-context modeling
+**Keywords**: length generalization, output distribution alignment, long-short alignment, regularization, long-context modeling  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/](https://en.papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/)  
 
 ## TL;DR
 This paper proposes a new perspective on length generalization from the angle of model output distributions, termed Long-Short Alignment. It highlights that the consistency of output distributions across inputs of different lengths is a key factor in length generalization. The authors introduce a Long-Short Misalignment metric and utilize it as a training regularization term, which significantly improves long-context modeling capabilities on both synthetic and natural language tasks.

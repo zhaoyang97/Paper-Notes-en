@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a833e4876a7ebeea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mind_your_tone_investigating_how_prompt_politeness_affects_llm_accuracy_short_pa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mind_your_tone_investigating_how_prompt_politeness_affects_llm_accuracy_short_pa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind Your Tone: Investigating How Prompt Politeness Affects LLM Accuracy
 
 **Conference**: ACL 2025 (Findings, Short Paper)  
 **arXiv**: [2510.04950](https://arxiv.org/abs/2510.04950)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Prompt tone, Politeness, LLM accuracy, Human-computer interaction, Prompt engineering
+**Keywords**: Prompt tone, Politeness, LLM accuracy, Human-computer interaction, Prompt engineering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mind_your_tone_investigating_how_prompt_politeness_affects_llm_accuracy_short_pa/](https://en.papernotes.org/ACL2025/llm_nlp/mind_your_tone_investigating_how_prompt_politeness_affects_llm_accuracy_short_pa/)  
 
 ## TL;DR
 

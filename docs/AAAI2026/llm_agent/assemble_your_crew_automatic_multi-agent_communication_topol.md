@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86d028a97b1858d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/assemble_your_crew_automatic_multi-agent_communication_topol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/assemble_your_crew_automatic_multi-agent_communication_topol/) for clean math rendering, diagrams, and cross-venue search.
+
 # Assemble Your Crew: Automatic Multi-agent Communication Topology Design via Autoregressive Graph Generation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2507.18224](https://arxiv.org/abs/2507.18224)  
 **Code**: [https://github.com/Shiy-Li/ARG-Designer](https://github.com/Shiy-Li/ARG-Designer)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Topology Design, Autoregressive Graph Generation, Collaboration Graph, Curriculum Learning, Scalable Agents
+**Keywords**: Multi-Agent Topology Design, Autoregressive Graph Generation, Collaboration Graph, Curriculum Learning, Scalable Agents  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/assemble_your_crew_automatic_multi-agent_communication_topol/](https://en.papernotes.org/AAAI2026/llm_agent/assemble_your_crew_automatic_multi-agent_communication_topol/)  
 
 ## TL;DR
 This paper proposes ARG-Designer, which reformulates multi-agent system topology design as a conditional autoregressive graph generation task. Rather than pruning from template graphs, the model incrementally generates agent nodes and communication edges from scratch. ARG-Designer achieves state-of-the-art performance across 6 benchmarks (average 92.78%), reduces token consumption by approximately 50% compared to G-Designer, and supports role expansion without retraining.

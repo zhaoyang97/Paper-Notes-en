@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 765aee310c0b0abb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiAP: A Multi-Granular Stochastic Auto-Pruning Framework for Vision Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12222](https://arxiv.org/abs/2603.12222)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: Vision Transformer, Structured Pruning, Gumbel-Sigmoid, Multi-Granularity, Neural Architecture Search
+**Keywords**: Vision Transformer, Structured Pruning, Gumbel-Sigmoid, Multi-Granularity, Neural Architecture Search  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/](https://en.papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/)  
 
 ## TL;DR
 HiAP proposes a multi-granular automatic pruning framework. By deploying learnable Gumbel-Sigmoid gates at both macro (attention heads, FFN blocks) and micro (intra-head dimensions, FFN neurons) levels, the framework automatically discovers the optimal subnetwork within a single-stage end-to-end training process, eliminating the need for manual importance ranking or post-hoc thresholding.

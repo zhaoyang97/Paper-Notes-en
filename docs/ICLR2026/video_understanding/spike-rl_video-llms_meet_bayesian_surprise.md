@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b49d43b3745f207
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPIKE-RL: Video-LLMs Meet Bayesian Surprise
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QLiXtWEAkq](https://openreview.net/forum?id=QLiXtWEAkq)  
 **Code**: https://github.com/sahithyaravi/SPIKE-RL  
 **Area**: Video Understanding  
-**Keywords**: Video-LLM, Bayesian Surprise, Belief Tracking, Frame Sampling, GRPO
+**Keywords**: Video-LLM, Bayesian Surprise, Belief Tracking, Frame Sampling, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/](https://en.papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/)  
 
 ## TL;DR
 This paper quantifies unexpected moments in videos into an interpretable score using "Bayesian Surprise." By tracking the KL divergence of a Video-LLM's belief distribution regarding "what happens next" before and after seeing new frames, it locates surprise segments and allocates more frame budget to these key moments via surprise-weighted sampling. Furthermore, it employs GRPO (SPIKE-RL) to optimize belief hypotheses using video captioning quality as a reward, achieving consistent improvements across five downstream video understanding tasks.

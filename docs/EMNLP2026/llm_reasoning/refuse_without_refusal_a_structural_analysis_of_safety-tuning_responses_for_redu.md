@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: d13f265c61763389
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refuse without Refusal: A Structural Analysis of Safety-Tuning Responses for Reducing False Refusals in Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1326/)  
 **Code**: [https://github.com/mz-kim/RwR](https://github.com/mz-kim/RwR)  
 **Area**: LLM Reasoning  
-**Keywords**: Safety Alignment, False Refusal, Response Decomposition, Refusal Statement, Rationale-Only
+**Keywords**: Safety Alignment, False Refusal, Response Decomposition, Refusal Statement, Rationale-Only  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/](https://en.papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/)  
 
 ## TL;DR
 By structurally decomposing safety-tuning responses into boilerplate refusal statements and explanatory rationales, this work uncovers that initial refusal statements act as drivers of superficial cue reliance and false refusals; training models exclusively on request-specific rationales (Rationale-Only) substantially decreases over-refusal on benign queries while maintaining robust safety defense.

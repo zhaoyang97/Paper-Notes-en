@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 63142a9ba5f67eb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Machine Learning Gets Personal: Evaluating Prediction and Explanation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.02786](https://arxiv.org/abs/2502.02786)  
 **Code**: None (UCSB)  
 **Area**: Interpretability  
-**Keywords**: Personalized models, Interpretability, Benefit of Personalization, Hypothesis testing, Finite-sample lower bounds, Sufficiency, Incompleteness
+**Keywords**: Personalized models, Interpretability, Benefit of Personalization, Hypothesis testing, Finite-sample lower bounds, Sufficiency, Incompleteness  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/](https://en.papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/)  
 
 ## TL;DR
 This paper proposes a unified framework to quantify the impact of model personalization on prediction accuracy and explanation quality. It proves that the two can be decoupled (prediction remains unchanged while explanation improves or degrades) and derives finite-sample lower bounds for hypothesis testing error probabilities based on dataset statistics, revealing that personalization effects are statistically untestable in many practical scenarios.

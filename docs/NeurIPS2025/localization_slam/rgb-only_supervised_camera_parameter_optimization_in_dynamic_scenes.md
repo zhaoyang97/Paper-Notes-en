@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c864166026e8372
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # RGB-Only Supervised Camera Parameter Optimization in Dynamic Scenes
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15123](https://arxiv.org/abs/2509.15123)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: camera parameter estimation, dynamic scene, RGB-only supervision, outlier-aware optimization, visual odometry
+**Keywords**: camera parameter estimation, dynamic scene, RGB-only supervision, outlier-aware optimization, visual odometry  
+**Web**: [https://en.papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/](https://en.papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/)  
 
 ## TL;DR
 ROS-Cam proposes a camera parameter (focal length + pose) optimization method for dynamic scenes supervised solely by a single RGB video. It achieves state-of-the-art accuracy and fastest runtime across 5 datasets via three key contributions: a patch-wise tracking filter for sparse, robust correspondences; a Cauchy distribution-based outlier-aware joint optimization that adaptively down-weights moving objects; and a two-stage optimization strategy grounded in Softplus/convex minimax analysis.

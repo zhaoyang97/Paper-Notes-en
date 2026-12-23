@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08cb3f5648f8d97d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00330](https://arxiv.org/abs/2508.00330)  
 **Code**: None  
 **Area**: LLM Evaluation
-**Keywords**: spectral sensitivity, diffraction grating, camera calibration, closed-form solution, pixel-wavelength mapping
+**Keywords**: spectral sensitivity, diffraction grating, camera calibration, closed-form solution, pixel-wavelength mapping  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/](https://en.papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/)  
 
 ## TL;DR
 A practical method is proposed for estimating camera spectral sensitivity using an uncalibrated diffraction grating film. By jointly estimating spectral sensitivity and grating efficiency, accurate closed-form solutions are obtained from a single capture of a light source with known spectrum. The method significantly outperforms traditional color chart approaches at an equipment cost of under $5 USD.

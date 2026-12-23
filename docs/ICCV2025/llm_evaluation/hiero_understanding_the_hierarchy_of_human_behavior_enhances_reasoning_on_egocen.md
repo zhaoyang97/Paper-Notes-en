@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 343ba412562bdff3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiERO: Understanding the Hierarchy of Human Behavior Enhances Reasoning on Egocentric Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.12911](https://arxiv.org/abs/2505.12911)  
 **Code**: [github.com/sapeirone/HiERO](https://github.com/sapeirone/HiERO)  
 **Area**: LLM Evaluation
-**Keywords**: Egocentric video understanding, hierarchical behavior modeling, graph neural networks, procedure learning, zero-shot reasoning
+**Keywords**: Egocentric video understanding, hierarchical behavior modeling, graph neural networks, procedure learning, zero-shot reasoning  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/](https://en.papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/)  
 
 ## TL;DR
 

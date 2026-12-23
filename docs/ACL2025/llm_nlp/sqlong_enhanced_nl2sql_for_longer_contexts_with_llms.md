@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da9ecea84a1f6fed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SQLong: Enhanced NL2SQL for Longer Contexts with LLMs
 
 **Conference**: ACL2025  
 **arXiv**: [2502.16747](https://arxiv.org/abs/2502.16747)  
 **Code**: To be open-sourced (planned release mentioned in the paper)  
 **Area**: LLM/NLP  
-**Keywords**: NL2SQL, Long Context, Data Augmentation, Large-Scale Database Schema, Text-to-SQL
+**Keywords**: NL2SQL, Long Context, Data Augmentation, Large-Scale Database Schema, Text-to-SQL  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/](https://en.papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/)  
 
 ## TL;DR
 This paper proposes SQLong, a data augmentation framework for NL2SQL in long-context scenarios. By injecting synthetic `CREATE TABLE` statements sampled from other databases into the training data to extend the context length, it enables fine-tuned LLMs to achieve significantly improved SQL generation accuracy in large-scale schema scenarios.

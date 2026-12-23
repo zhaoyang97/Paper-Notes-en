@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 677b217ee739bc72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/vc-inspector_advancing_reference-free_evaluation_of_video_captions_with_factual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/vc-inspector_advancing_reference-free_evaluation_of_video_captions_with_factual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VC-Inspector: Advancing Reference-free Evaluation of Video Captions with Factual Analysis
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.16538](https://arxiv.org/abs/2509.16538)  
 **Code**: [https://dipta007.github.io/VC-Inspector](https://dipta007.github.io/VC-Inspector)  
 **Area**: Video Understanding / Caption Evaluation  
-**Keywords**: Video Caption Evaluation, Reference-free Evaluation, Factual Accuracy, Large Multimodal Models, Hallucination Detection
+**Keywords**: Video Caption Evaluation, Reference-free Evaluation, Factual Accuracy, Large Multimodal Models, Hallucination Detection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/vc-inspector_advancing_reference-free_evaluation_of_video_captions_with_factual_/](https://en.papernotes.org/ACL2026/llm_evaluation/vc-inspector_advancing_reference-free_evaluation_of_video_captions_with_factual_/)  
 
 ## TL;DR
 

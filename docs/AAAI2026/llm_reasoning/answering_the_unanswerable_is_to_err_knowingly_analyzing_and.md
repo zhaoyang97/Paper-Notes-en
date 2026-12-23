@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 975c1e1b15f27e34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/answering_the_unanswerable_is_to_err_knowingly_analyzing_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/answering_the_unanswerable_is_to_err_knowingly_analyzing_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Answering the Unanswerable Is to Err Knowingly: Analyzing and Mitigating Abstention Failures in Large Reasoning Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.18760v3](https://arxiv.org/abs/2508.18760v3)  
 **Code**: [https://github.com/nju-websoft/AbstentionReasoning](https://github.com/nju-websoft/AbstentionReasoning)  
 **Area**: LLM Reasoning / Trustworthy AI
-**Keywords**: Large Reasoning Models, Abstention Failure, Unanswerable Questions, Cognitive Monitoring, Inference-Time Intervention
+**Keywords**: Large Reasoning Models, Abstention Failure, Unanswerable Questions, Cognitive Monitoring, Inference-Time Intervention  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/answering_the_unanswerable_is_to_err_knowingly_analyzing_and/](https://en.papernotes.org/AAAI2026/llm_reasoning/answering_the_unanswerable_is_to_err_knowingly_analyzing_and/)  
 
 ## TL;DR
 This paper systematically analyzes abstention failures in Large Reasoning Models (LRMs) when confronted with unanswerable math problems. It finds that LRMs possess sufficient internal cognitive capacity to recognize unsolvability (linear probe classification accuracy >80%), yet their external behavior remains biased toward forced answering. A two-stage approach combining cognitive monitoring and inference-time intervention is proposed, improving abstention rates from 16–54% to 60–92% without degrading reasoning performance on answerable questions.

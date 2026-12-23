@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: bcdc31a488b10e3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/enhancing_diffusion-based_sampling_with_molecular_collective_variables/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/enhancing_diffusion-based_sampling_with_molecular_collective_variables/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Diffusion-Based Sampling with Molecular Collective Variables
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1bJN1EQByS](https://openreview.net/forum?id=1bJN1EQByS)  
 **Code**: TBD  
 **Area**: Computational Biology / Molecular Simulation / Diffusion Sampler  
-**Keywords**: Boltzmann Generator, Diffusion Sampler, Enhanced Sampling, Collective Variables, well-tempered metadynamics, Free Energy, Schrödinger Bridge
+**Keywords**: Boltzmann Generator, Diffusion Sampler, Enhanced Sampling, Collective Variables, well-tempered metadynamics, Free Energy, Schrödinger Bridge  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/enhancing_diffusion-based_sampling_with_molecular_collective_variables/](https://en.papernotes.org/ICLR2026/computational_biology/enhancing_diffusion-based_sampling_with_molecular_collective_variables/)  
 
 ## TL;DR
 This paper integrates the concept of "well-tempered metadynamics" from molecular dynamics—applying online repulsive biases along collective variables (CVs)—into the state-of-the-art diffusion sampler ASBS to create WT-ASBS. During training, it continuously accumulates biases along low-dimensional CVs to force the discovery of rare conformations; during inference, the bias is reweighted to restore the Boltzmann distribution. This marks the first time a diffusion sampler has characterized reaction surfaces involving bond breaking/formation with wall-clock times significantly lower than metadynamics.

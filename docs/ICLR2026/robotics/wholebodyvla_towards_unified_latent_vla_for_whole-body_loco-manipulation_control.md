@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d71774f85d2d68d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview / Project Page](https://opendrivelab.com/WholeBodyVLA)  
 **Code**: Project Page https://opendrivelab.com/WholeBodyVLA (Repository not explicitly open-sourced)  
 **Area**: Robotics / Embodied AI / VLA  
-**Keywords**: Humanoid Robot, loco-manipulation, Latent Action Model, VLA, Whole-body control
+**Keywords**: Humanoid Robot, loco-manipulation, Latent Action Model, VLA, Whole-body control  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/](https://en.papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/)  
 
 ## TL;DR
 WholeBodyVLA enables bipedal humanoid robots to perform end-to-end "move-and-manipulate" tasks in large spaces for the first time. By utilizing two separately trained Latent Action Models (LAMs) to learn locomotion and manipulation priors from massive "action-unlabeled" egocentric human videos, combined with a discrete-command RL low-level controller tailored for loco-manipulation, it achieves a 21.3% higher average success rate than previous baselines on AgiBot X2.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fc6d81c9c8d86ee0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeeDiff: Scalable Pixel-Anchored End-to-End Latent Diffusion Model
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fc6d81c9c8d86ee0
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Latent Diffusion, End-to-End Training, VAE, Tweedie Formula, Representation Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/](https://en.papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/)  
 
 ## TL;DR
 SpeeDiff dismantles the two-stage pipeline in Latent Diffusion Models (LDM)—where the VAE is trained first and then frozen—by enabling joint training of the VAE and the diffusion model from scratch without stop-gradients. The key innovation is a Tweedie Pixel Reconstruction (TPR) loss that "anchors" diffusion gradients back to the pixel space, preventing latent collapse. It achieves a gFID of 1.50 (without guidance) on ImageNet 256×256, with training speeds 140× faster than Vanilla SiT and 61× faster than REPA.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32112cc4ed17d33f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/table_as_a_modality_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/table_as_a_modality_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Table as a Modality for Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00947](https://arxiv.org/abs/2512.00947)  
 **Code**: [Available](https://github.com/liyaooi/TAMO)  
 **Area**: Interpretability
-**Keywords**: Table Reasoning, Multimodal LLM, Hypergraph, Permutation Invariance, Table QA
+**Keywords**: Table Reasoning, Multimodal LLM, Hypergraph, Permutation Invariance, Table QA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/table_as_a_modality_for_large_language_models/](https://en.papernotes.org/NeurIPS2025/interpretability/table_as_a_modality_for_large_language_models/)  
 
 ## TL;DR
 

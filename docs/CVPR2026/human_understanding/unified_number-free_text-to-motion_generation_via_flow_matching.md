@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1edc2d2955329521
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Number-Free Text-to-Motion Generation Via Flow Matching
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Unified_Number-Free_Text-to-Motion_Generation_Via_Flow_Matching_CVPR_2026_paper.html)  
 **Code**: https://githubhgh.github.io/umf/ (Project Page)  
 **Area**: Text-to-Motion Generation / Human Understanding  
-**Keywords**: Multi-person Motion Generation, Flow Matching, Pyramid Flow, Error Accumulation, Heterogeneous Data Unification
+**Keywords**: Multi-person Motion Generation, Flow Matching, Pyramid Flow, Error Accumulation, Heterogeneous Data Unification  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/](https://en.papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/)  
 
 ## TL;DR
 UMF bridges single-person and multi-person motion datasets using a unified multi-token latent space. It establishes a "1+N" paradigm consisting of a "Pyramid Motion Flow (P-Flow)" for single-pass generation of motion priors and a "Semi-Noisy Motion Flow (S-Flow)" for iterative autoregressive generation of responses. This reaches SOTA on text-driven "number-free" multi-person generation (InterHuman FID 4.772) while performing inference approximately 5x faster than FreeMotion.

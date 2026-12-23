@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 801827c021ba6bfc
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36173](https://arxiv.org/abs/2609.36173)  
 **OpenReview**: [https://openreview.net/forum?id=FYP80cTIdc](https://openreview.net/forum?id=FYP80cTIdc)  
 **Area**: LLM Efficiency  
-**Keywords**: Speculative Decoding, Parallel Drafting, Causal Conditioning Injection, Transition Cache, LLM Inference Acceleration
+**Keywords**: Speculative Decoding, Parallel Drafting, Causal Conditioning Injection, Transition Cache, LLM Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/](https://en.papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/)  
 
 ## TL;DR
 This paper introduces DSpine, a parallel speculative drafter that injects gated adjacent causal conditioning at every backbone layer through a unified output-embedding transfer space and a parallel transition cache, unfolding token dependencies across network depth without sequential drafting steps and raising Qwen3-8B mean acceptance length from DFlash's 3.77 to 4.82 (+27.8%) with 23.3% higher SGLang serving throughput.

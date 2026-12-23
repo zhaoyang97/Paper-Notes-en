@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0801d5c36475a170
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neuro-Spectral Architectures for Causal Physics-Informed Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.04966](https://arxiv.org/abs/2509.04966)  
 **Code**: [https://github.com/arthur-bizzi/neusa](https://github.com/arthur-bizzi/neusa)  
 **Area**: Scientific Computing / PDE Solving
-**Keywords**: PINN, Spectral Methods, Neural ODE, Causality, Wave Equation
+**Keywords**: PINN, Spectral Methods, Neural ODE, Causality, Wave Equation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/](https://en.papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/)  
 
 ## TL;DR
 NeuSA integrates classical spectral methods with Neural ODEs: the PDE is projected onto a spectral basis (Fourier) to obtain an ODE system, which is then solved by a NODE that learns the dynamical evolution. This architecture-level design eliminates the spectral bias and causality violations inherent in conventional PINNs, achieving errors 1–2 orders of magnitude lower than baselines on wave, Burgers, and sine-Gordon equations while training faster.

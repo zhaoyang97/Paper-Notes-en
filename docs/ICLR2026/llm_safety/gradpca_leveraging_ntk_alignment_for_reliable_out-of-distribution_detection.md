@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 11bae3909ade5755
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # GradPCA: Leveraging NTK Alignment for Reliable Out-of-Distribution Detection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 11bae3909ade5755
 **Code**: Open source (Paper GitHub repository, JAX implementation)  
 **Area**: Safety  
 **Keywords**: Out-of-Distribution Detection, Neural Tangent Kernel, NTK Alignment, Spectral Methods, PCA, Gradient-based Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/](https://en.papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/)  
 
 ## TL;DR
 GradPCA leverages the low-rank structure of network gradients induced by NTK alignment. By performing PCA on "class-mean gradients" to characterize the ID subspace, it identifies inputs with gradients falling outside this subspace as OOD. It achieves more **consistent** (rather than occasionally optimal) detection performance across multiple image classification benchmarks and provides a theoretical framework for spectral OOD detection.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b40d19b657f40b93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/fs-dfm_fast_and_accurate_long_text_generation_with_few-step_diffusion_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/fs-dfm_fast_and_accurate_long_text_generation_with_few-step_diffusion_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # FS-DFM: Fast and Accurate Long Text Generation with Few-Step Diffusion Language Model
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.20624](https://arxiv.org/abs/2509.20624)  
 **Code**: [GitHub](https://github.com/apple/ml-fs-dfm)  
 **Area**: LLM (Other)  
-**Keywords**: Discrete Diffusion Models, Few-step Sampling, Flow Matching, Cumulative Scalar, Text Generation
+**Keywords**: Discrete Diffusion Models, Few-step Sampling, Flow Matching, Cumulative Scalar, Text Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/fs-dfm_fast_and_accurate_long_text_generation_with_few-step_diffusion_language_m/](https://en.papernotes.org/ICLR2026/llm_nlp/fs-dfm_fast_and_accurate_long_text_generation_with_few-step_diffusion_language_m/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0863f81def88f73b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracing Relational Knowledge Recall in Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19934](https://arxiv.org/abs/2604.19934)  
 **Code**: [nicpopovic.com/publications/tracing](https://nicpopovic.com/publications/tracing)  
 **Area**: Interpretability / Knowledge Representation  
-**Keywords**: Relational Knowledge, Attention Head Attribution, Linear Probing, Knowledge Recall Mechanism, Feature Attribution
+**Keywords**: Relational Knowledge, Attention Head Attribution, Linear Probing, Knowledge Recall Mechanism, Feature Attribution  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/](https://en.papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/)  
 
 ## TL;DR
 This paper systematically investigates the internal mechanisms of LLMs in recalling relational knowledge during text generation. It finds that the head-wise contribution of attention heads to the residual stream ($\Delta_{att,h}$) is the strongest feature for linear relation classification (reaching 91% accuracy). It proposes two probe attribution methods, HeadScore and TokenScore, to decompose predictions to the level of attention heads and source tokens, revealing clear correlations between probe accuracy and relational specificity, entity connectivity, and the concentration of probe signals.

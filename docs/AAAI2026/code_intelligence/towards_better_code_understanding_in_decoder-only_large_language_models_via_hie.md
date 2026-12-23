@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: bac335bfdca20d9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/towards_better_code_understanding_in_decoder-only_large_language_models_via_hie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/towards_better_code_understanding_in_decoder-only_large_language_models_via_hie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning
 
 ## Metadata
@@ -18,6 +21,7 @@ content_hash: bac335bfdca20d9e
 - **arXiv**: [2406.12326](https://arxiv.org/abs/2406.12326)
 - **Code**: [GitHub](https://github.com/JiayiLin1024/CL4D)
 - **Area**: Code Understanding, Contrastive Learning, Self-Supervised Learning
+- **Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/towards_better_code_understanding_in_decoder-only_large_language_models_via_hie/](https://en.papernotes.org/AAAI2026/code_intelligence/towards_better_code_understanding_in_decoder-only_large_language_models_via_hie/)
 
 ## TL;DR
 

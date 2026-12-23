@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8a1ebd894ede30a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/multiplayer_nash_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/multiplayer_nash_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiplayer Nash Preference Optimization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d8a1ebd894ede30a
 **Code**: [https://github.com/smiles724/MNPO](https://github.com/smiles724/MNPO)  
 **Area**: LLM Alignment / Nash Preference Optimization  
 **Keywords**: RLHF, Nash learning from human feedback, Multiplayer games, Preference non-transitivity, Heterogeneous reward models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/multiplayer_nash_preference_optimization/](https://en.papernotes.org/ICLR2026/llm_alignment/multiplayer_nash_preference_optimization/)  
 
 ## TL;DR
 This work generalizes Nash learning from human feedback (NLHF) from "two-player games" to "n-player games," allowing a policy to simultaneously compete against an entire population of opponents (historical checkpoints or multiple heterogeneous reward models). By using multiplicative weights updates to find approximate Nash equilibria, the method more stably and comprehensively captures non-transitive and heterogeneous human preferences in the real world.

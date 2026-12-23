@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdc8cb6e198ce92e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multilingual_mt/gloctm_cross-lingual_topic_modeling_via_a_global_context_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multilingual_mt/gloctm_cross-lingual_topic_modeling_via_a_global_context_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # GloCTM: Cross-Lingual Topic Modeling via a Global Context Space
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.11872](https://arxiv.org/abs/2601.11872)  
 **Code**: [https://github.com/tienphat140205/GloCTM](https://github.com/tienphat140205/GloCTM)  
 **Area**: Multilingual Translation
-**Keywords**: Cross-lingual, Topic Model, VAE, Multilingual Embeddings, CKA Alignment
+**Keywords**: Cross-lingual, Topic Model, VAE, Multilingual Embeddings, CKA Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/multilingual_mt/gloctm_cross-lingual_topic_modeling_via_a_global_context_space/](https://en.papernotes.org/AAAI2026/multilingual_mt/gloctm_cross-lingual_topic_modeling_via_a_global_context_space/)  
 
 ## TL;DR
 This paper proposes GloCTM, a dual-path VAE architecture (local language path + global context path) that enforces cross-lingual alignment at four levels—Polyglot Augmentation (cross-lingual neighbor-based input expansion), KL divergence internal alignment, unified decoder structural alignment, and CKA semantic alignment—achieving state-of-the-art topic quality and cross-lingual alignment on three cross-lingual datasets.

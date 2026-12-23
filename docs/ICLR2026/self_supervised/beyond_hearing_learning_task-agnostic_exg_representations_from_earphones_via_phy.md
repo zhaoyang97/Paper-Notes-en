@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 22e407ec8c26dbde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Hearing: Learning Task-Agnostic ExG Representations from Earphones via Physiology-Informed Tokenization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 22e407ec8c26dbde
 **Code**: TBD  
 **Area**: Self-Supervised Representation Learning / Physiological Signal Foundation Models  
 **Keywords**: ExG, wearable sensing, ear-EEG, multi-band tokenization, self-supervised pre-training, task-agnostic representation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/](https://en.papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/)  
 
 ## TL;DR
 Fifty hours of free-living ExG data were collected using lightweight earphone-style hardware. A "Physiology-Informed Multi-band Tokenization (PiMT)" is proposed to decompose signals into 12 sub-band tokens with explicit physical meanings. Combined with reconstructive self-supervised pre-training, a set of task-agnostic ExG representations applicable across five sensory tasks (visual, auditory, gustatory, tactile, olfactory) was learned.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b590d0c0d4797369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/shift_before_you_learn_enabling_low-rank_representations_in_reinforcement_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/shift_before_you_learn_enabling_low-rank_representations_in_reinforcement_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shift Before You Learn: Enabling Low-Rank Representations in Reinforcement Learning
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2509.05193](https://arxiv.org/abs/2509.05193)  
 **Code**: None  
 **Area**: Reinforcement Learning / Representation Learning
-**Keywords**: Low-Rank, Successor Measure, reinforcement-learning, Spectral Analysis, Goal-Conditioned RL
+**Keywords**: Low-Rank, Successor Measure, reinforcement-learning, Spectral Analysis, Goal-Conditioned RL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/shift_before_you_learn_enabling_low-rank_representations_in_reinforcement_learni/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/shift_before_you_learn_enabling_low-rank_representations_in_reinforcement_learni/)  
 
 ## TL;DR
 

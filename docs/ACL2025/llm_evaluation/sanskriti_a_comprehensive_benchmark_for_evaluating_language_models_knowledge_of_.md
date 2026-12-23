@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f463ca75db8d753c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/sanskriti_a_comprehensive_benchmark_for_evaluating_language_models_knowledge_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/sanskriti_a_comprehensive_benchmark_for_evaluating_language_models_knowledge_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SANSKRITI: A Comprehensive Benchmark for Evaluating Language Models' Knowledge of Indian Culture
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.15355](https://arxiv.org/abs/2506.15355)  
 **Code**: Yes (HuggingFace: 13ari/Sanskriti)  
 **Area**: LLM Evaluation  
-**Keywords**: Cultural Benchmark, Indian Culture, Language Model Evaluation, Multicultural NLP, Knowledge Assessment
+**Keywords**: Cultural Benchmark, Indian Culture, Language Model Evaluation, Multicultural NLP, Knowledge Assessment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/sanskriti_a_comprehensive_benchmark_for_evaluating_language_models_knowledge_of_/](https://en.papernotes.org/ACL2025/llm_evaluation/sanskriti_a_comprehensive_benchmark_for_evaluating_language_models_knowledge_of_/)  
 
 ## TL;DR
 

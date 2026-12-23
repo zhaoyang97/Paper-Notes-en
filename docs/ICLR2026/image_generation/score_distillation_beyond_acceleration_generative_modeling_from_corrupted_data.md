@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 218af06264da1524
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Score Distillation Beyond Acceleration: Generative Modeling from Corrupted Data
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 218af06264da1524
 **Code**: Yes, TianyuCodings/RSD  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Generative modeling from corrupted data, Score Distillation, Diffusion Models, Image Restoration, MRI  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/](https://en.papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/)  
 
 ## TL;DR
 This paper proposes Restoration Score Distillation (RSD), which distills a diffusion teacher trained only on corrupted observations into a one-step generator. It discovers that in corrupted data scenarios, distillation not only accelerates sampling but also significantly shifts the generated distribution closer to the clean image distribution.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca72c5934cf92e03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single-Loop Byzantine-Resilient Federated Bilevel Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AzaE6Dcz1C](https://openreview.net/forum?id=AzaE6Dcz1C)  
 **Code**: None  
 **Area**: Federated Bilevel Optimization / Byzantine-Robust Optimization  
-**Keywords**: Federated Bilevel Optimization, Byzantine Robustness, Single-Loop Algorithm, Hypergradient Estimation, Robust Aggregation
+**Keywords**: Federated Bilevel Optimization, Byzantine Robustness, Single-Loop Algorithm, Hypergradient Estimation, Robust Aggregation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/](https://en.papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/)  
 
 ## TL;DR
 This paper investigates federated bilevel optimization in the presence of Byzantine clients. It first derives an asymptotic error lower bound determined by the heterogeneity of both upper and lower levels, then proposes the single-loop algorithm BR-FedBi and its Momentum/PAGE variants. These algorithms utilize auxiliary variables for hypergradient estimation combined with robust aggregation, theoretically achieving optimal Byzantine resilience or optimal sample complexity, and experimentally outperforming BILANTINE which requires sub-loops.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: adad1ddd1a321b7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/) for clean math rendering, diagrams, and cross-venue search.
+
 # CREPE: Controlling Diffusion with Replica Exchange
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: adad1ddd1a321b7b
 **Code**: Available (GitHub)  
 **Area**: Diffusion Models / Inference-time Control  
 **Keywords**: replica exchange, parallel tempering, inference-time control, SMC alternative, reward tilting, CFG debiasing  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/](https://en.papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/)  
 
 ## TL;DR
 The paper proposes CREPE, an inference-time control method for diffusion models based on Replica Exchange (Parallel Tempering). As a computational dual to SMC, it operates in parallel across the denoising step dimension and serially across the sample dimension. It offers high sample diversity, supports online refinement, and handles various tasks including temperature annealing, reward tilting, model composition, and CFG debiasing.

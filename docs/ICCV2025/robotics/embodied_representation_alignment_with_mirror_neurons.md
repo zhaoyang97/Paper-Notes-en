@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e71759fe8af35657
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embodied Representation Alignment with Mirror Neurons
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.21136](https://arxiv.org/abs/2509.21136)  
 **Code**: None  
 **Area**: Robotics / Embodied Intelligence
-**Keywords**: mirror neurons, representation alignment, embodied execution, action understanding, contrastive learning
+**Keywords**: mirror neurons, representation alignment, embodied execution, action understanding, contrastive learning  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/](https://en.papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/)  
 
 ## TL;DR
 Inspired by mirror neurons, this paper aligns the intermediate representations of action understanding (observing others' behavior) and embodied execution (autonomously performing actions) into a shared latent space via contrastive learning. The work reveals a spontaneous alignment phenomenon between the two model families that correlates with task success rate, and demonstrates that explicit alignment yields improvements on action recognition (+3.3%) and robot manipulation (+3.5%).

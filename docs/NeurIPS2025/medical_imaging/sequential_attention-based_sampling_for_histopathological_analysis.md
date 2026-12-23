@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b73fce1a651c3f3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/sequential_attention-based_sampling_for_histopathological_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/sequential_attention-based_sampling_for_histopathological_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Attention-based Sampling for Histopathological Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.05077](https://arxiv.org/abs/2507.05077)  
 **Code**: [GitHub](https://github.com/coglabiisc/SASHA)  
 **Area**: Medical Imaging
-**Keywords**: Whole slide image analysis, deep reinforcement learning, multiple instance learning, attention-based sampling, pathological diagnosis
+**Keywords**: Whole slide image analysis, deep reinforcement learning, multiple instance learning, attention-based sampling, pathological diagnosis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/sequential_attention-based_sampling_for_histopathological_analysis/](https://en.papernotes.org/NeurIPS2025/medical_imaging/sequential_attention-based_sampling_for_histopathological_analysis/)  
 
 ## TL;DR
 

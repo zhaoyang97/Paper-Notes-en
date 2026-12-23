@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: de86c9466192a089
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guaranteed Optimal Compositional Explanations for Neurons
 
 **Conference**: ICML 2026 Oral  
@@ -21,6 +24,7 @@ content_hash: de86c9466192a089
 **Code**: Provided in the paper ("We release the code at the following repository", see original text for the specific link)  
 **Area**: Interpretability / Neuron Explanation / Compositional Explanations  
 **Keywords**: Neuron explanation, IoU decomposition, optimal compositional explanations, heuristic search, beam search  
+**Web**: [https://en.papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/](https://en.papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/)  
 
 ## TL;DR
 Compositional explanations typically use beam search to find the "logical formula that best aligns with neuron activations," but beam search lacks optimality guarantees. This paper proposes an exact decomposition of IoU (dIoU) + an admissible heuristic + a best-first optimal algorithm. For the first time, it **guarantees a globally optimal solution** within a runtime comparable to beam search, revealing that 10–40% of explanations in previous literature are actually suboptimal.

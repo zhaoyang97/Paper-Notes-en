@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 978525308cec90ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/generalized_open_relation_extract/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/generalized_open_relation_extract/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a More Generalized Approach in Open Relation Extraction
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 978525308cec90ee
 **Code**: [https://github.com/qingwang-isu/MixORE](https://github.com/qingwang-isu/MixORE)  
 **Area**: LLM (Other)  
 **Keywords**: Open Relation Extraction, Generalized OpenRE, Semi-supervised Learning, Contrastive Learning, Novel Relation Detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/generalized_open_relation_extract/](https://en.papernotes.org/ACL2025/llm_nlp/generalized_open_relation_extract/)  
 
 ## TL;DR
 

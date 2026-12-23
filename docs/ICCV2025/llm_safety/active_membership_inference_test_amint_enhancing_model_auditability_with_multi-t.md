@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43eda74fb7894a10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Membership Inference Test (aMINT): Enhancing Model Auditability with Multi-Task Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.07879](https://arxiv.org/abs/2509.07879)  
 **Code**: [GitHub](https://github.com/DanieldeAlcala/Membership-Inference-Test.git)  
 **Area**: Safety  
-**Keywords**: Membership Inference, Data Auditing, Multi-Task Learning, AI Trustworthiness, Model Transparency
+**Keywords**: Membership Inference, Data Auditing, Multi-Task Learning, AI Trustworthiness, Model Transparency  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/](https://en.papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/)  
 
 ## TL;DR
 This paper proposes Active MINT (aMINT), a multi-task learning framework that jointly trains a MINT model alongside the audited model during training, enabling detection of whether specific data was used for training with over 80% accuracy — significantly outperforming existing passive MINT and membership inference attack methods.

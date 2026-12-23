@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 797c2d5ca0366056
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRADIEND: Feature Learning within Neural Networks Exemplified through Biases
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.01406](https://arxiv.org/abs/2502.01406)  
 **Code**: [https://github.com/aieng-lab/gradiend](https://github.com/aieng-lab/gradiend)  
 **Area**: Social Computing  
-**Keywords**: Monosemantic feature learning, gender bias mitigation, gradient encoder-decoder, Transformer debiasing, interpretability
+**Keywords**: Monosemantic feature learning, gender bias mitigation, gradient encoder-decoder, Transformer debiasing, interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/](https://en.papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/)  
 
 ## TL;DR
 The authors propose GRADIEND—a gradient-based encoder-decoder architecture that learns interpretable monosemantic features (exemplified by gender) from model gradients through a single bottleneck neuron. It can identify which weights encode specific features and directly modify model weights via the decoder to eliminate bias, achieving SOTA debiasing performance on all baseline models when combined with INLP.

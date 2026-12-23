@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: e24e7f64f5707219
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/robust_watermarking_on_gradient_boosting_decision_trees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/robust_watermarking_on_gradient_boosting_decision_trees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Watermarking on Gradient Boosting Decision Trees
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: e24e7f64f5707219
 - **Code**: [jc4303/gbdt_watermarking](https://github.com/jc4303/gbdt_watermarking)
 - **Area**: AI Security
 - **Keywords**: Watermarking, Gradient Boosting Decision Trees, Intellectual Property Protection, Model Security, In-place Fine-tuning
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_safety/robust_watermarking_on_gradient_boosting_decision_trees/](https://en.papernotes.org/AAAI2026/llm_safety/robust_watermarking_on_gradient_boosting_decision_trees/)
 
 ## TL;DR
 

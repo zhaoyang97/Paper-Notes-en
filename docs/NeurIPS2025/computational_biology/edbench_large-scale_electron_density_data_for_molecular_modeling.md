@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18339c9e199b7244
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDBench: Large-Scale Electron Density Data for Molecular Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.09262](https://arxiv.org/abs/2505.09262)  
 **Code**: Available (see paper homepage)  
 **Area**: Medical Imaging
-**Keywords**: electron density, molecular force fields, density functional theory, benchmark dataset, geometric deep learning
+**Keywords**: electron density, molecular force fields, density functional theory, benchmark dataset, geometric deep learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/](https://en.papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/)  
 
 ## TL;DR
 This work constructs EDBench, the largest electron density (ED) dataset to date (3.3 million molecules, computed via B3LYP/6-31G** DFT), and designs a three-category benchmark evaluation framework covering prediction, retrieval, and generation tasks. It provides the first systematic assessment of deep learning models' ability to understand and exploit electron density.

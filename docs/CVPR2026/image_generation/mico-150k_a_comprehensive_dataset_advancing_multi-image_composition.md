@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aada5ceb8b4318a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MICo-150K: A Comprehensive Dataset Advancing Multi-Image Composition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_MICo-150K_A_Comprehensive_Dataset_Advancing_Multi-Image_Composition_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Paper states dataset and benchmark will be open-sourced)  
 **Area**: Image Generation / Multi-Image Composition Dataset  
-**Keywords**: Multi-image composition, identity consistency, controllable generation, dataset, evaluation metrics
+**Keywords**: Multi-image composition, identity consistency, controllable generation, dataset, evaluation metrics  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/](https://en.papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/)  
 
 ## TL;DR
 To address the lack of high-quality training data for Multi-Image Composition (MICo)—the task of synthesizing people, objects, clothing, and scenes from multiple reference images into a single coherent image—this work constructs the MICo-150K dataset (containing 150,000 identity-consistent samples) and the MICo-Bench. The construction utilizes the proprietary Nano-Banana model combined with a Compose-by-Retrieval prompt strategy, human-in-the-loop filtering, and a "Decompose-and-Recompose" (De&Re) workflow. Furthermore, a Weighted-Ref-VIEScore metric is proposed. Fine-tuning multiple open-source T2I models on this dataset significantly enhances their MICo capabilities, approaching the performance of closed-source models.

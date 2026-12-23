@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b51050382e9d4027
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoGUI: Scaling GUI Grounding with Automatic Functionality Annotations from LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.01977](https://arxiv.org/abs/2502.01977)  
 **Code**: [Project Page](https://autogui-project.github.io/)  
 **Area**: GUI Understanding / VLM  
-**Keywords**: GUI grounding, functionality annotation, VLM, automatic pipeline, UI understanding
+**Keywords**: GUI grounding, functionality annotation, VLM, automatic pipeline, UI understanding  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/](https://en.papernotes.org/ACL2025/llm_nlp/autogui_scaling_gui_grounding_with_automatic/)  
 
 ## TL;DR
 

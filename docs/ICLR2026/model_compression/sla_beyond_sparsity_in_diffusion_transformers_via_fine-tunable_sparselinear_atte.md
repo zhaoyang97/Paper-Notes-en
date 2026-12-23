@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6b9e3c3f4f3fb17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse–Linear Attention
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eD8IPvNoZB](https://openreview.net/forum?id=eD8IPvNoZB)  
 **Code**: https://github.com/thu-ml/SLA  
 **Area**: Model Compression / Efficient Attention / Diffusion Models  
-**Keywords**: Sparse Attention, Linear Attention, Diffusion Transformer, Video Generation Acceleration, GPU kernel
+**Keywords**: Sparse Attention, Linear Attention, Diffusion Transformer, Video Generation Acceleration, GPU kernel  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/](https://en.papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/)  
 
 ## TL;DR
 The authors discover that attention weights in Diffusion Transformers can be decomposed into a "small number of high-rank + large number of extremely low-rank" components. They propose SLA—applying precise sparse attention to critical blocks, linear attention to marginal blocks, and skipping negligible blocks. Integrated into a single GPU kernel and requiring only a few thousand fine-tuning steps, SLA reduces attention computation by approximately 95% and achieves a 2.2× end-to-end acceleration in video generation with nearly zero quality loss.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5aa30c631c1e1999
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lego: Learning to Disentangle and Invert Personalized Concepts Beyond Object Appearance in Text-to-Image Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.13833](https://arxiv.org/abs/2311.13833)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Concept Disentanglement, Textual Inversion, Personalized Generation, Diffusion Models, Non-Appearance Concepts
+**Keywords**: Concept Disentanglement, Textual Inversion, Personalized Generation, Diffusion Models, Non-Appearance Concepts  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/)  
 
 ## TL;DR
 

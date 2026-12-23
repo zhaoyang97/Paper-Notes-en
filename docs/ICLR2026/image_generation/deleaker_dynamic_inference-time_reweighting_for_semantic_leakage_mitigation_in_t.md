@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3105970e179f1d78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeLeaker: Dynamic Inference-Time Reweighting For Semantic Leakage Mitigation in Text-to-Image Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3105970e179f1d78
 **Code**: [https://venturamor.github.io/DeLeaker](https://venturamor.github.io/DeLeaker)  
 **Area**: Image Generation / Text-to-Image / Attention Control  
 **Keywords**: Semantic Leakage, Text-to-Image, Diffusion Transformer, Attention Reweighting, Training-free Inference Intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/](https://en.papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/)  
 
 ## TL;DR
 DeLeaker performs dynamic reweighting of attention maps during the denoising process of DiT text-to-image models—suppressing cross-entity attention while reinforcing self-identity alignment. This training-free and input-free method mitigates "semantic leakage" and introduces the first dedicated dataset SLIM along with a VLM-based evaluation framework.

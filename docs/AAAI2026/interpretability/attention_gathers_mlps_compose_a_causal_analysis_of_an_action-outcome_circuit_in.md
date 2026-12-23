@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f96fcc296736df3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Gathers, MLPs Compose: A Causal Analysis of an Action-Outcome Circuit in VideoViT
 
 **Conference**: AAAI2026  
 **arXiv**: [2603.11142](https://arxiv.org/abs/2603.11142)  
 **Code**: To be confirmed  
 **Area**: Interpretability  
-**Keywords**: mechanistic interpretability, Video Vision Transformer, Activation Patching, Circuit Analysis, Trustworthy AI
+**Keywords**: mechanistic interpretability, Video Vision Transformer, Activation Patching, Circuit Analysis, Trustworthy AI  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/](https://en.papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/)  
 
 ## TL;DR
 

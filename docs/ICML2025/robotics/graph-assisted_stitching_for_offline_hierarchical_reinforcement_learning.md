@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3bd201844b52f7ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-Assisted Stitching for Offline Hierarchical Reinforcement Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2506.07744](https://arxiv.org/abs/2506.07744)  
 **Code**: [GitHub](https://github.com/qortmdgh4141/GAS)  
 **Area**: Offline Hierarchical RL  
-**Keywords**: Offline reinforcement learning, hierarchical RL, trajectory stitching, graph search, temporal distance representation, subgoal selection
+**Keywords**: Offline reinforcement learning, hierarchical RL, trajectory stitching, graph search, temporal distance representation, subgoal selection  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/](https://en.papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/)  
 
 ## TL;DR
 

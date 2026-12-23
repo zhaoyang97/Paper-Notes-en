@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c2e4915f501dff4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/geometry-driven_ood_detectors_are_class-incremental_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/geometry-driven_ood_detectors_are_class-incremental_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-driven OOD Detectors Are Class-Incremental Learners
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6c2e4915f501dff4
 **Code**: https://github.com/Wangwang-Jia/GOD  
 **Area**: Continual Learning / Class-Incremental Learning  
 **Keywords**: Class-Incremental Learning, OOD Detection, Equiangular Tight Frame (ETF), Neural Collapse, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/geometry-driven_ood_detectors_are_class-incremental_learners/](https://en.papernotes.org/CVPR2026/self_supervised/geometry-driven_ood_detectors_are_class-incremental_learners/)  
 
 ## TL;DR
 GOD treats "each task classifier head possessing both IND recognition and OOD rejection capabilities" as a sufficient condition for Class-Incremental Learning (CIL). By replacing learnable classifier heads with fixed Equiangular Tight Frame (ETF) anchors and utilizing ETF loss (inter-class separation) along with ArcFace loss (intra-class compactness), it unifies "classification" and "uncertainty estimation" within a shared geometric space. This transforms cross-task routing from a fragile Task-ID predictor into a naturally emerging OOD decision, achieving SOTA performance across four benchmarks.

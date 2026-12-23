@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 5b21c8573b244bcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/emergence_in_non-neural_models_grokking_modular_arithmetic_via_average_gradient_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/emergence_in_non-neural_models_grokking_modular_arithmetic_via_average_gradient_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergence in Non-Neural Models: Grokking Modular Arithmetic via Average Gradient Outer Product
 
 **Conference**: ICML2025 Oral Spotlight  
 **arXiv**: [2407.20199](https://arxiv.org/abs/2407.20199)  
 **Code**: [nmallinar/rfm-grokking](https://github.com/nmallinar/rfm-grokking)  
 **Area**: Optimization / Grokking / Feature Learning  
-**Keywords**: grokking, modular arithmetic, feature learning, AGOP, circulant matrices, kernel methods, Recursive Feature Machines
+**Keywords**: grokking, modular arithmetic, feature learning, AGOP, circulant matrices, kernel methods, Recursive Feature Machines  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/emergence_in_non-neural_models_grokking_modular_arithmetic_via_average_gradient_/](https://en.papernotes.org/ICML2025/optimization/emergence_in_non-neural_models_grokking_modular_arithmetic_via_average_gradient_/)  
 
 ## TL;DR
 

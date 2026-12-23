@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddeaaff2396b784a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_nlp/towards_efficient_medical_reasoning_with_minimal_fine-tuning_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_nlp/towards_efficient_medical_reasoning_with_minimal_fine-tuning_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Efficient Medical Reasoning with Minimal Fine-Tuning Data
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.01450](https://arxiv.org/abs/2508.01450)  
 **Code**: [GitHub](https://github.com/mihara-bot/DIQ)  
 **Area**: Medical NLP  
-**Keywords**: Data Selection, Medical Reasoning, Large Language Models, SFT, Gradient Influence
+**Keywords**: Data Selection, Medical Reasoning, Large Language Models, SFT, Gradient Influence  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_nlp/towards_efficient_medical_reasoning_with_minimal_fine-tuning_data/](https://en.papernotes.org/CVPR2026/medical_nlp/towards_efficient_medical_reasoning_with_minimal_fine-tuning_data/)  
 
 ## TL;DR
 

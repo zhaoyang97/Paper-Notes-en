@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceae6f8d4ddcfd64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoopTrack: Exploring End-to-End Learning for Efficient Cooperative Sequential Perception
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19239](https://arxiv.org/abs/2507.19239)  
 **Code**: [GitHub](https://github.com/zhongjiaru/CoopTrack)  
 **Area**: Autonomous Driving
-**Keywords**: Cooperative Perception, 3D Multi-Object Tracking, End-to-End Learning, V2X, Instance-Level Fusion
+**Keywords**: Cooperative Perception, 3D Multi-Object Tracking, End-to-End Learning, V2X, Instance-Level Fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/](https://en.papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/)  
 
 ## TL;DR
 

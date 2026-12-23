@@ -14,6 +14,9 @@ content_hash: 86c90c23bb91b911
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=rwXDHw7vxW](https://openreview.net/forum?id=rwXDHw7vxW)  
 **Code**: [https://anonymous.4open.science/r/AgroVG-5172/](https://anonymous.4open.science/r/AgroVG-5172/)  
 **Area**: Multimodal VLM  
-**Keywords**: agricultural visual grounding, generalized referring expression comprehension, instance mask grounding, multimodal benchmark, set prediction
+**Keywords**: agricultural visual grounding, generalized referring expression comprehension, instance mask grounding, multimodal benchmark, set prediction  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/](https://en.papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/)  
 
 ## TL;DR
 This paper introduces AgroVG, a large-scale multi-source agricultural visual grounding benchmark (10,071 image-query pairs across 10 datasets and 6 target families) that formulates grounding as generalized set prediction over both bounding boxes (T1) and instance masks (T2) across single-target, multi-target, and target-absent regimes, exposing severe zero-shot gaps in set completeness, abstention calibration, and fine-grained mask quality across 26 evaluated model configurations.

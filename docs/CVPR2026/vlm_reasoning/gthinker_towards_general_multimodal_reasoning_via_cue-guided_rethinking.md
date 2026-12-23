@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dfc5091d2a9742f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # GThinker: Towards General Multimodal Reasoning via Cue-Guided Rethinking
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: dfc5091d2a9742f2
 **Code**: https://github.com/jefferyZhan/GThinker (Available)  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal reasoning, visual inertia, visual cue rethinking, reinforcement learning, cold-start  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/](https://en.papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/)  
 
 ## TL;DR
 GThinker addresses the "visual inertia" problem in MLLMs—where "textual logic is flawless but misled by incorrect initial visual judgments"—by proposing a free-form Cue-Rethinking reasoning paradigm anchored by visual cues with self-triggered rethinking. Through a two-stage training process involving an "annotation pipeline + judge-guided selective cold-start + incentive RL," this capability is injected into Qwen2.5-VL-7B, achieving 81.5% on M3CoT and surpassing o4-mini.

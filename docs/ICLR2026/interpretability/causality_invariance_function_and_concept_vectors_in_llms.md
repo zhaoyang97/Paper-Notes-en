@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e42e852c74893d64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/causality_invariance_function_and_concept_vectors_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/causality_invariance_function_and_concept_vectors_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causality ≠ Invariance: Function and Concept Vectors in LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LmLmhb6GEL](https://openreview.net/forum?id=LmLmhb6GEL)  
 **Code**: To be confirmed  
 **Area**: Mechanistic Interpretability  
-**Keywords**: Function Vectors, Concept Vectors, Representational Similarity Analysis, In-Context Learning, Activation Patching
+**Keywords**: Function Vectors, Concept Vectors, Representational Similarity Analysis, In-Context Learning, Activation Patching  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/causality_invariance_function_and_concept_vectors_in_llms/](https://en.papernotes.org/ICLR2026/interpretability/causality_invariance_function_and_concept_vectors_in_llms/)  
 
 ## TL;DR
 This paper distinguishes between two distinct types of attention heads in LLMs: "causal heads" identified via activation patching (forming Function Vectors, which truly drive in-context learning behavior) and "invariant heads" identified via Representational Similarity Analysis (forming Concept Vectors, which stably encode abstract relational concepts across input formats and languages). The study proves that these two sets of heads barely overlap, revealing that "what drives task performance" and "what encodes abstract concepts" are handled by different mechanisms in LLMs.

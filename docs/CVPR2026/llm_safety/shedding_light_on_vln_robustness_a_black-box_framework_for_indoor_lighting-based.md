@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dcd3a2ffac1ded2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shedding Light on VLN Robustness: A Black-box Framework for Indoor Lighting-based Adversarial Attack
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Shedding_Light_on_VLN_Robustness_A_Black-box_Framework_for_Indoor_CVPR_2026_paper.html)  
 **Code**: https://github.com/LiChenyang0820/ILA4VLN  
 **Area**: Safety  
-**Keywords**: VLN Robustness, Black-box Adversarial Attack, Indoor Lighting, Embodied AI, Trajectory Deviation
+**Keywords**: VLN Robustness, Black-box Adversarial Attack, Indoor Lighting, Embodied AI, Trajectory Deviation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/](https://en.papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/)  
 
 ## TL;DR
 This paper points out that robustness evaluations for Vision-Language Navigation (VLN) agents have traditionally relied on "weird textures that rarely appear in reality." Instead, it proposes ILA, a black-box attack framework that only manipulates global indoor lighting intensity. Its static mode (SILA) searches for a constant brightness that best disrupts navigation, while the dynamic mode (DILA) suddenly switches lights on/off at critical moments. Evaluated on two SOTA VLN models across three tasks, it significantly pushes up failure rates and lowers trajectory efficiency, revealing the hidden vulnerability of VLN to "daily lighting variations" as natural perturbations.

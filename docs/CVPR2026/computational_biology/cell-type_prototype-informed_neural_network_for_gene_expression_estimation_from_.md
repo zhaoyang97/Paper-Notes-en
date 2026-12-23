@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ccf4370438e7f0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cell-Type Prototype-Informed Neural Network for Gene Expression Estimation from Pathology Images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.18461](https://arxiv.org/abs/2603.18461)  
 **Code**: [https://github.com/naivete5656/CPNN](https://github.com/naivete5656/CPNN)  
 **Area**: Computational Biology  
-**Keywords**: Gene Expression Estimation, Pathology Images, Single-cell RNA sequencing, Cell-Type Prototypes, Multiple Instance Learning
+**Keywords**: Gene Expression Estimation, Pathology Images, Single-cell RNA sequencing, Cell-Type Prototypes, Multiple Instance Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_/](https://en.papernotes.org/CVPR2026/computational_biology/cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_/)  
 
 ## TL;DR
 

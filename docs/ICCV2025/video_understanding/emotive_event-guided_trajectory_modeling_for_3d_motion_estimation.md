@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2a5cb62db5e07cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/emotive_event-guided_trajectory_modeling_for_3d_motion_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/emotive_event-guided_trajectory_modeling_for_3d_motion_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMoTive: Event-Guided Trajectory Modeling for 3D Motion Estimation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11371](https://arxiv.org/abs/2503.11371)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: Event Camera, 3D Motion Estimation, Non-uniform Parametric Curves, Optical Flow, Motion in Depth
+**Keywords**: Event Camera, 3D Motion Estimation, Non-uniform Parametric Curves, Optical Flow, Motion in Depth  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/emotive_event-guided_trajectory_modeling_for_3d_motion_estimation/](https://en.papernotes.org/ICCV2025/video_understanding/emotive_event-guided_trajectory_modeling_for_3d_motion_estimation/)  
 
 ## TL;DR
 This paper proposes EMoTive, an event camera-based 3D motion estimation framework that encodes fine-grained temporal evolution via Event Kymograph and models spatiotemporal trajectories using event-density-guided non-uniform NURBS parametric curves. Optical flow and motion-in-depth fields are derived from these trajectories, achieving state-of-the-art performance on the newly constructed CarlaEvent3D dataset and real-world benchmarks.

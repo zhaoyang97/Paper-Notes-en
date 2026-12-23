@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8662c19977d1a81f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # STABLE: Simulation-Ready Tabletop Layout Generation via a Semantics–Physics Dual System
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.16137](https://arxiv.org/abs/2605.16137)  
 **Code**: https://stable-tabletop.github.io  
 **Area**: Robotics  
-**Keywords**: Tabletop scene generation, semantics-physics dual system, Flow Matching, SDF collision loss, progressive inference
+**Keywords**: Tabletop scene generation, semantics-physics dual system, Flow Matching, SDF collision loss, progressive inference  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/](https://en.papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/)  
 
 ## TL;DR
 STABLE decomposes the process of "task instructions → simulation-ready tabletop scenes" into an LLM-based Semantic Reasoner (generating coarse layouts) and a flow-matching-based Physics Corrector with SDF losses (refining poses). By iterating through three stages—task-critical, important background, and secondary background—the system reduces object collisions to zero while achieving 99.0% scene alignment (AwS) on the MesaTask-10K dataset.

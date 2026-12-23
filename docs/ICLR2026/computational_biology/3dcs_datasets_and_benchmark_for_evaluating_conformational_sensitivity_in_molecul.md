@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9c31376870e2881
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DCS: Datasets and Benchmark for Evaluating Conformational Sensitivity in Molecular Representations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JAb0y8lkqL](https://openreview.net/forum?id=JAb0y8lkqL)  
 **Code**: https://github.com/ComDec/3DCS  
 **Area**: Computational Biology / Molecular Representation / Benchmark  
-**Keywords**: Molecular Representation, Conformational Sensitivity, Chirality, Potential Energy Surface, Zero-shot Evaluation
+**Keywords**: Molecular Representation, Conformational Sensitivity, Chirality, Potential Energy Surface, Zero-shot Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/](https://en.papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/)  
 
 ## TL;DR
 The authors construct 3DCS, the first benchmark specifically designed to evaluate the representation sensitivity to "different conformations of the same molecule." Using >1M molecules and ~10M conformations covering geometry, chirality, and energy dimensions, paired with a Geometry–Chirality–Energy (GCE) evaluation framework, they reveal that modern 3D molecular representations are geometrically sensitive, erratic in capturing chirality, and largely fail to align with energy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ac7751d10d52736
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expand Neurons, Not Parameters
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.04500](https://arxiv.org/abs/2510.04500)  
 **Code**: Not disclosed  
 **Area**: Interpretability / Superposition Hypothesis / Sparse Networks  
-**Keywords**: Neuron expansion, Superposition hypothesis, Polysemanticity, Fixed parameters, Feature interference
+**Keywords**: Neuron expansion, Superposition hypothesis, Polysemanticity, Fixed parameters, Feature interference  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/](https://en.papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/)  
 
 ## TL;DR
 By "splitting" each neuron into $\alpha$ sparse sub-neurons that partition the original input edges while keeping the total number of non-zero parameters constant, feature interference (polysemanticity) between neurons can be significantly reduced. This leads to consistent accuracy improvements across Boolean tasks and real-world vision tasks such as CLIP, CNN, and ImageNet.

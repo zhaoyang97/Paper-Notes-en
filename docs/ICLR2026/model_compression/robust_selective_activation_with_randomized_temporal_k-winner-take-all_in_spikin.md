@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80167ffd00036122
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/robust_selective_activation_with_randomized_temporal_k-winner-take-all_in_spikin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/robust_selective_activation_with_randomized_temporal_k-winner-take-all_in_spikin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Selective Activation with Randomized Temporal K-Winner-Take-All in Spiking Neural Networks for Continual Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uAkexWJ7dW](https://openreview.net/forum?id=uAkexWJ7dW)  
 **Code**: TBD  
 **Area**: Model Compression / Spiking Neural Networks / Continual Learning  
-**Keywords**: Spiking Neural Networks, Continual Learning, K-Winner-Take-All, Temporal Trace, Randomized Selection
+**Keywords**: Spiking Neural Networks, Continual Learning, K-Winner-Take-All, Temporal Trace, Randomized Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/robust_selective_activation_with_randomized_temporal_k-winner-take-all_in_spikin/](https://en.papernotes.org/ICLR2026/model_compression/robust_selective_activation_with_randomized_temporal_k-winner-take-all_in_spikin/)  
 
 ## TL;DR
 To address catastrophic forgetting in Spiking Neural Networks (SNNs) for continual learning, this paper upgrades the traditional rate-based deterministic K-WTA to "Randomized Temporal K-WTA (RTK-WTA)". By ranking neurons based on their temporal traces rather than instantaneous firing rates and injecting controlled randomness $\alpha$ into Top-K selection, the method expands the effective feature space and increases inter-class margins, achieving a 3.07–10.05% improvement over deterministic K-WTA on splitMNIST/splitCIFAR100.

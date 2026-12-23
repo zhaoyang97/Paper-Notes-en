@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc54e48ded621162
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Distillation with Neural Characteristic Function: A Minmax Perspective
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20653](https://arxiv.org/abs/2502.20653)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Dataset Distillation, Characteristic Function, Distribution Matching, Adversarial Optimization, Complex Plane
+**Keywords**: Dataset Distillation, Characteristic Function, Distribution Matching, Adversarial Optimization, Complex Plane  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/](https://en.papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/)  
 
 ## TL;DR
 The NCFM method is proposed, which reformulates dataset distillation as a minmax adversarial optimization problem by using the Neural Characteristic Function Difference (NCFD) parameterized by a neural network on the complex plane as a distribution distance metric. By aligning both phase (authenticity) and magnitude (diversity) information, it improves performance by up to 20.5% on ImageNet subsets while reducing GPU memory usage by over 300 times.

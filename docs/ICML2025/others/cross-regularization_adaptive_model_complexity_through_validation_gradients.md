@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c42544a1a9154049
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-regularization: Adaptive Model Complexity through Validation Gradients
 
 **Conference**: ICML2025  
 **arXiv**: [2506.19755](https://arxiv.org/abs/2506.19755)  
 **Code**: To be confirmed  
 **Area**: Regularization  
-**Keywords**: Regularization, validation gradients, hyperparameter optimization, noise injection, uncertainty calibration, data augmentation
+**Keywords**: Regularization, validation gradients, hyperparameter optimization, noise injection, uncertainty calibration, data augmentation  
+**Web**: [https://en.papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/](https://en.papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/)  
 
 ## TL;DR
 

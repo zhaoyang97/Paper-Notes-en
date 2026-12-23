@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3daed5b0e9a77a3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Information Theoretic Evaluation Metric for Strong Unlearning
 
 **Conference**: AAAI 2026  
 **arXiv**: [2405.17878](https://arxiv.org/abs/2405.17878)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Mutual Information, White-box Evaluation, IDI Metric, COLA Method
+**Keywords**: Machine Unlearning, Mutual Information, White-box Evaluation, IDI Metric, COLA Method  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/](https://en.papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/)  
 
 ## TL;DR
 

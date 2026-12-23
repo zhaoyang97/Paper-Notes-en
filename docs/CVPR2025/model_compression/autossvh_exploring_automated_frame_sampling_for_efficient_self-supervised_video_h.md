@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: eb7be37fa8b7c7b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoSSVH: Exploring Automated Frame Sampling for Efficient Self-Supervised Video Hashing
 
 **Conference**: CVPR 2025  
@@ -22,7 +25,8 @@ content_hash: eb7be37fa8b7c7b0
 **Institutions**: Harbin Institute of Technology (Shenzhen), Tsinghua University, Peng Cheng Laboratory  
 **Code**: [https://github.com/EliSpectre/CVPR25-AutoSSVH](https://github.com/EliSpectre/CVPR25-AutoSSVH)  
 **Area**: Model Compression  
-**Keywords**: video hashing, self-supervised, adversarial frame sampling, contrastive learning
+**Keywords**: video hashing, self-supervised, adversarial frame sampling, contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/](https://en.papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/)  
 
 ## TL;DR
 This paper proposes AutoSSVH, which selects the most challenging subset of frames as training signals through an adversarial automated frame sampling network (Grade-Net) and designs a Point-to-Set (P2Set) contrastive learning paradigm for hashing. It achieves efficient self-supervised video hashing retrieval and significantly outperforms existing methods on UCF101 and HMDB51.

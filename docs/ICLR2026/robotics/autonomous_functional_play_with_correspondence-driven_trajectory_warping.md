@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5fec0a4c8fe666f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/autonomous_functional_play_with_correspondence-driven_trajectory_warping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/autonomous_functional_play_with_correspondence-driven_trajectory_warping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autonomous Functional Play with Correspondence-Driven Trajectory Warping
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FqDmvMZish](https://openreview.net/forum?id=FqDmvMZish)  
 **Code**: Project Page https://tether-research.github.io  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Autonomous Data Generation, Keypoint Correspondence, Trajectory Warping, Imitation Learning, VLM Guidance
+**Keywords**: Autonomous Data Generation, Keypoint Correspondence, Trajectory Warping, Imitation Learning, VLM Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/autonomous_functional_play_with_correspondence-driven_trajectory_warping/](https://en.papernotes.org/ICLR2026/robotics/autonomous_functional_play_with_correspondence-driven_trajectory_warping/)  
 
 ## TL;DR
 This paper proposes Tether: an open-loop strategy that "warps" demonstration trajectories (requiring only $\le10$ trials) to new scenes via semantic keypoint correspondence. This is integrated into a closed "autonomous functional play" loop scheduled by a Vision-Language Model (VLM). The system enables a robot to automatically generate 1000+ expert-level trajectories over 26 hours in the real world with minimal human intervention, which are then used to train closed-loop imitation policies that achieve success rates comparable to human teleoperated data.

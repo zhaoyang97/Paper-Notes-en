@@ -15,13 +15,17 @@ date: 2026-10-26
 content_hash: 5dc3dcfd3c95f478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/metis_multi-source_egocentric_training_for_integrated_dexterous_vision-language-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/metis_multi-source_egocentric_training_for_integrated_dexterous_vision-language-/) for clean math rendering, diagrams, and cross-venue search.
+
 # METIS: Multi-Source Egocentric Training for Integrated Dexterous Vision-Language-Action Model
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.17366](https://arxiv.org/abs/2511.17366)  
 **Code**: [https://aureleopku.github.io/METIS](https://aureleopku.github.io/METIS)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Dexterous Manipulation, Vision-Language-Action (VLA), Multi-Source Egocentric Data, Motion-Aware Dynamics, Adaptive Reasoning
+**Keywords**: Dexterous Manipulation, Vision-Language-Action (VLA), Multi-Source Egocentric Data, Motion-Aware Dynamics, Adaptive Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/metis_multi-source_egocentric_training_for_integrated_dexterous_vision-language-/](https://en.papernotes.org/NeurIPS2026/robotics/metis_multi-source_egocentric_training_for_integrated_dexterous_vision-language-/)  
 
 ## TL;DR
 

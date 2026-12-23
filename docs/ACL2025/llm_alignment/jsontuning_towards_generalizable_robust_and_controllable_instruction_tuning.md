@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c01e79ff2c30db71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # JsonTuning: Towards Generalizable, Robust, and Controllable Instruction Tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2310.02953](https://arxiv.org/abs/2310.02953)  
 **Code**: [https://github.com/gao-xiao-bai/JsonTuning](https://github.com/gao-xiao-bai/JsonTuning)  
 **Area**: Alignment RLHF / Instruction Tuning  
-**Keywords**: instruction tuning, JSON format, structured output, generalization, controllability
+**Keywords**: instruction tuning, JSON format, structured output, generalization, controllability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/](https://en.papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/)  
 
 ## TL;DR
 This paper proposes JsonTuning—a method that replaces natural language text in instruction tuning inputs and outputs with structured JSON formats. By explicitly representing task elements, relationships, and output constraints (via JSON Schema), it consistently outperforms traditional TextTuning across 7 pre-trained models and 6 task categories, improving average performance from 26.78 to 30.88 while significantly enhancing robustness and controllability.

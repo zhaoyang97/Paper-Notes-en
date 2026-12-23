@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe12561290f0424c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/free-running_vs_synchronous_single-photon_lidar_for_high-flux_3d_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/free-running_vs_synchronous_single-photon_lidar_for_high-flux_3d_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free-running vs. Synchronous: Single-Photon Lidar for High-flux 3D Imaging
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09386](https://arxiv.org/abs/2507.09386)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Vision
-**Keywords**: single-photon lidar, free-running mode, maximum likelihood estimation, depth regularization, high-flux 3D imaging
+**Keywords**: single-photon lidar, free-running mode, maximum likelihood estimation, depth regularization, high-flux 3D imaging  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/free-running_vs_synchronous_single-photon_lidar_for_high-flux_3d_imaging/](https://en.papernotes.org/ICCV2025/autonomous_driving/free-running_vs_synchronous_single-photon_lidar_for_high-flux_3d_imaging/)  
 
 ## TL;DR
 

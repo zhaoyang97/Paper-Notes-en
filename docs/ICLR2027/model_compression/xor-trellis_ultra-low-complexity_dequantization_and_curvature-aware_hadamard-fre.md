@@ -15,13 +15,17 @@ content_hash: b11714e11002d2f1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/) for clean math rendering, diagrams, and cross-venue search.
+
 # XOR-Trellis: Ultra-Low-Complexity Dequantization and Curvature-Aware Hadamard-Free LLM Quantization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.00432](https://arxiv.org/abs/2610.00432)  
 **OpenReview**: [https://openreview.net/forum?id=bITW1JwxpG](https://openreview.net/forum?id=bITW1JwxpG)  
 **Area**: Model Compression  
-**Keywords**: Model Quantization, Trellis-Coded Quantization, Rotation-Free Quantization, Curvature-Aware Optimization, FP4 Dequantization
+**Keywords**: Model Quantization, Trellis-Coded Quantization, Rotation-Free Quantization, Curvature-Aware Optimization, FP4 Dequantization  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/](https://en.papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/)  
 
 ## TL;DR
 XOR-Trellis pairs a hardware-efficient FP4 trellis dequantizer (~14 XOR2 gates + a $4\times 4$ lookup) with an offline curvature-aware Viterbi path search driven by LDL diagonal sensitivities, achieving accurate ~2.25-bit Hadamard-free LLM weight quantization that outperforms rotated QTIP, YAQA, and LLVQ baselines.

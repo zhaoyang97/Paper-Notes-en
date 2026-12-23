@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3b2f726333dbfc75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/infogen_generating_complex_statistical_infographics_from_documents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/infogen_generating_complex_statistical_infographics_from_documents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Infogen: Generating Complex Statistical Infographics from Documents
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.20046](https://arxiv.org/abs/2507.20046)  
 **Code**: None (samples of the Infodat dataset are public)  
 **Area**: Other  
-**Keywords**: Infographics Generation, Data Visualization, LLM Code Generation, Metadata, Multi-Subplot Alignment
+**Keywords**: Infographics Generation, Data Visualization, LLM Code Generation, Metadata, Multi-Subplot Alignment  
+**Web**: [https://en.papernotes.org/ACL2025/others/infogen_generating_complex_statistical_infographics_from_documents/](https://en.papernotes.org/ACL2025/others/infogen_generating_complex_statistical_infographics_from_documents/)  
 
 ## TL;DR
 

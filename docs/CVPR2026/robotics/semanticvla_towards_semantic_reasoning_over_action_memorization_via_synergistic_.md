@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb6d6386de5061f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemanticVLA: Towards Semantic Reasoning over Action Memorization via Synergistic Explicit Trace and Latent Action Planning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_SemanticVLA_Towards_Semantic_Reasoning_over_Action_Memorization_via_Synergistic_Explicit_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Embodied AI / VLA  
-**Keywords**: Vision-Language-Action, Explicit Trace Reasoning, Implicit Action Token, VQ-VAE, Flow Matching
+**Keywords**: Vision-Language-Action, Explicit Trace Reasoning, Implicit Action Token, VQ-VAE, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/](https://en.papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/)  
 
 ## TL;DR
 SemanticVLA adopts a dual-path design of "explicit trace reasoning + implicit action tokens" to effectively leverage the native spatial grounding capabilities of VLMs for robotic manipulation. It achieves a 97.0% success rate on LIBERO and 65.1% on SimplerEnv WidowX, demonstrating significantly higher stability in instruction rewriting, long-horizon, and reasoning-intensive tasks compared to baselines.

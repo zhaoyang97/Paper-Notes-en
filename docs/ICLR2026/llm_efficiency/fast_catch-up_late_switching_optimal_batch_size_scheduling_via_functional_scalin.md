@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1274679cd5b3bdaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.14208](https://arxiv.org/abs/2602.14208)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: batch size scheduling, scaling laws, LLM pretraining, fast catch-up, optimization theory
+**Keywords**: batch size scheduling, scaling laws, LLM pretraining, fast catch-up, optimization theory  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/](https://en.papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/)  
 
 ## TL;DR
 This paper theoretically derives the optimal strategy for batch size scheduling through the Functional Scaling Law framework—for difficult tasks, the optimal strategy involves training with a small batch size for most of the duration and switching to a large batch size only in the final stage (late switching). It reveals the "fast catch-up" effect—where the loss rapidly catches up to the trajectory of a constant large batch after the switch—and validates this principle in 1.1B parameter, 1T token LLM pretraining.

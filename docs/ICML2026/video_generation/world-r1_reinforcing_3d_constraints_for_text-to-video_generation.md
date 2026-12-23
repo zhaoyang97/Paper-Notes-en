@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d326dc8fff3faa5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # World-R1: Reinforcing 3D Constraints for Text-to-Video Generation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d326dc8fff3faa5b
 **Code**: None  
 **Area**: Video Generation / World Models  
 **Keywords**: Text-to-Video Generation, 3D Consistency, Reinforcement Learning, Flow-GRPO, Camera Control  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/](https://en.papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/)  
 
 ## TL;DR
 World-R1 transforms the 3D consistency problem of text-to-video models into reinforcement learning (RL) post-training. By using implicit camera conditioning and 3D-aware rewards to perform Flow-GRPO alignment on video foundation models like Wan 2.1, it significantly reduces geometric hallucinations without altering model architecture or inference pipelines, while maintaining general video generation quality.

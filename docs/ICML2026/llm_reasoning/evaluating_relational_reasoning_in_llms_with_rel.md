@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4fad9a64c8649f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Relational Reasoning in LLMs with REL
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.12176](https://arxiv.org/abs/2604.12176)  
 **Code**: Yes (Project Page + GitHub + Hugging Face)  
 **Area**: LLM Evaluation / Relational Reasoning / Science Reasoning Benchmark  
-**Keywords**: Relational Complexity, Raven's Progressive Tensor, Homoplasy, Molecular Isomers, High-arity binding
+**Keywords**: Relational Complexity, Raven's Progressive Tensor, Homoplasy, Molecular Isomers, High-arity binding  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/](https://en.papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/)  
 
 ## TL;DR
 The authors adopt "Relational Complexity" (RC) from cognitive science — the number of independent variables that must be simultaneously bound in a single reasoning step — as a unified axis for measuring task difficulty. They construct REL, a generative benchmark spanning algebra, biology, and chemistry. Findings indicate that the accuracy of frontier LLMs (Claude Opus 4.5 / Gemini 3 Pro / GPT-5.2) monotonically decreases as RC increases, and this bottleneck cannot be resolved by test-time compute, ICL, or external tools.

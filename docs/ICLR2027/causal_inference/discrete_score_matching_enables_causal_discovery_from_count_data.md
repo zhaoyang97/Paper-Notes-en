@@ -14,13 +14,17 @@ content_hash: aad340fc8c5c4268
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Score Matching Enables Causal Discovery from Count Data
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.39326](https://arxiv.org/abs/2609.39326)  
 **OpenReview**: [https://openreview.net/forum?id=5zpTIz2Lly](https://openreview.net/forum?id=5zpTIz2Lly)  
 **Area**: Causal Inference  
-**Keywords**: Causal Discovery, Discrete Score Matching, Count Data, Semiparametric GLM, Discrete Diffusion
+**Keywords**: Causal Discovery, Discrete Score Matching, Count Data, Semiparametric GLM, Discrete Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/](https://en.papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/)  
 
 ## TL;DR
 This paper introduces the conditional curvature score (CCS) and off-diagonal curvature score (OCS) to characterize and identify nonlinear semiparametric GLM DAGs without prespecifying conditional families, and implements DISCO via score-entropy discrete diffusion and amortized marginal score projection to achieve accurate count-DAG recovery across Poisson, negative binomial, binomial, and mixed-family settings while scaling to 1,000 nodes on a single GPU (median $F_1 = 0.769$ in 57.4 minutes).

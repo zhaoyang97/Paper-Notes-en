@@ -12,13 +12,17 @@ tags:
   - "marginal rate of substitution"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/others/on_the_meta-design_of_allocation_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/others/on_the_meta-design_of_allocation_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Meta-Design of Allocation Problems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.08786](https://arxiv.org/abs/2602.08786)  
 **Code**: [https://github.com/unai-fa/relative-value-of-prediction](https://github.com/unai-fa/relative-value-of-prediction)  
 **Area**: Others  
-**Keywords**: resource allocation, meta-design, welfare surface, value of prediction, marginal rate of substitution
+**Keywords**: resource allocation, meta-design, welfare surface, value of prediction, marginal rate of substitution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/others/on_the_meta-design_of_allocation_problems/](https://en.papernotes.org/NeurIPS2026/others/on_the_meta-design_of_allocation_problems/)  
 
 ## TL;DR
 This paper introduces a formal meta-design framework for societal resource allocation problems, constructing empirical "welfare surfaces" over predictive data collection, capacity constraints, and intervention size to guide Pareto-optimal budget investments before downstream policy optimization.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3c8576edb867e4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ItRYEe8E61](https://openreview.net/forum?id=ItRYEe8E61)  
 **Code**: https://github.com/NJU-LINK/OmniVideoBench  
 **Area**: Multimodal VLM  
-**Keywords**: Audio-visual understanding, Benchmark, Omni-modal MLLM, Reasoning chain annotation, Long video
+**Keywords**: Audio-visual understanding, Benchmark, Omni-modal MLLM, Reasoning chain annotation, Long video  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/)  
 
 ## TL;DR
 OmniVideoBench is a high-quality benchmark specifically designed to evaluate "audio-visual collaborative reasoning." Using 628 real-world videos (up to 30 minutes), the authors constructed 1,000 multiple-choice questions with atomic-level reasoning chain annotations through human question generation, dual-model filtering, and manual refinement. Results indicate that even the strongest Gemini-3.0-Pro achieves only 61.8% accuracy—far below the human level of 82.69%—while open-source models perform near chance levels.

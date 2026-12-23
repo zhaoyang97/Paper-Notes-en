@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a515230b378a8ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/learning_pixel-adaptive_multi-layer_perceptrons_for_real-time_image_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/learning_pixel-adaptive_multi-layer_perceptrons_for_real-time_image_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Pixel-adaptive Multi-layer Perceptrons for Real-time Image Enhancement
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.12135](https://arxiv.org/abs/2507.12135)  
 **Code**: [GitHub](https://github.com/LabShuHangGU/BPAM)  
 **Area**: Image Restoration
-**Keywords**: Image Enhancement, Bilateral Grid, Pixel-adaptive MLP, Real-time Processing, Color Mapping
+**Keywords**: Image Enhancement, Bilateral Grid, Pixel-adaptive MLP, Real-time Processing, Color Mapping  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/learning_pixel-adaptive_multi-layer_perceptrons_for_real-time_image_enhancement/](https://en.papernotes.org/ICCV2025/image_restoration/learning_pixel-adaptive_multi-layer_perceptrons_for_real-time_image_enhancement/)  
 
 ## TL;DR
 

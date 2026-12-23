@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cd02b0d955215578
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Spurious Correlation Removal Always Learnable?
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.12930](https://arxiv.org/abs/2606.12930)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Invariant Learning / Computational Complexity  
-**Keywords**: Invariant Learning, Spurious Correlation, Computational-Statistical Gap, Environmental Diversity, Minimax Rate
+**Keywords**: Invariant Learning, Spurious Correlation, Computational-Statistical Gap, Environmental Diversity, Minimax Rate  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/](https://en.papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/)  
 
 ## TL;DR
 This paper demonstrates that removing spurious correlations may be "computationally non-learnable" even when the invariant structure is "statistically identifiable" in ideal scenarios. It proves the existence of a family of multi-environment instances where brute-force search recovers the invariant direction with polynomial samples, but any polynomial-time algorithm achieving constant precision would resolve a widely believed hard sparse recovery problem. Simultaneously, the paper characterizes identifiability, minimax rates, and sample complexity phase transitions using an "environmental diversity" parameter $\gamma$.

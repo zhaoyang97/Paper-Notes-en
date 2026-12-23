@@ -13,12 +13,16 @@ date: 2026-10-29
 content_hash: 613e5107dc44e504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confidence-Based Decoding is Provably Efficient for Diffusion Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.22248](https://arxiv.org/abs/2603.22248)  
 **Area**: LLM (Other)  
-**Keywords**: diffusion language models, confidence-based decoding, iteration complexity, sampling acceleration, information theory
+**Keywords**: diffusion language models, confidence-based decoding, iteration complexity, sampling acceleration, information theory  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/](https://en.papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/)  
 
 ## TL;DR
 This paper develops the first theoretical framework for confidence-based decoding in diffusion language models (DLMs), proving that an entropy sum-based adaptive unmasking strategy achieves $\varepsilon$-accurate sampling in KL divergence with an expected iteration complexity of $\widetilde{O}(H(X_0)/\varepsilon)$, enabling automatic acceleration on low-entropy data without hyperparameter tuning.

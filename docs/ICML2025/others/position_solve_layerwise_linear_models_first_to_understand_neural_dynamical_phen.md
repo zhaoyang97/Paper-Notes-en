@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af4dc887f2d3ca1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Solve Layerwise Linear Models First to Understand Neural Dynamical Phenomena
 
 **Conference**: ICML2025  
 **arXiv**: [2502.21009](https://arxiv.org/abs/2502.21009)  
 **Code**: None (theoretical/position paper)  
 **Area**: Theory (deep learning theory, optimization dynamics)  
-**Keywords**: layerwise linear models, dynamical feedback principle, neural collapse, emergence, lazy/rich regime, grokking
+**Keywords**: layerwise linear models, dynamical feedback principle, neural collapse, emergence, lazy/rich regime, grokking  
+**Web**: [https://en.papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/](https://en.papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/)  
 
 ## TL;DR
 

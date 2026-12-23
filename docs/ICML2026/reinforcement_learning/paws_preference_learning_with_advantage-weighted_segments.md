@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf8206bbc1a93082
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/paws_preference_learning_with_advantage-weighted_segments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/paws_preference_learning_with_advantage-weighted_segments/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAWS: Preference Learning with Advantage-Weighted Segments
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.11982](https://arxiv.org/abs/2606.11982)  
 **Code**: https://ataranovic.github.io/PAWS-webpage/ (Project page containing code)  
 **Area**: Reinforcement Learning / Preference-based RL (PbRL)  
-**Keywords**: Preference RL, Temporal Credit Assignment, Advantage Function, Trust Region, Effective Sample Size
+**Keywords**: Preference RL, Temporal Credit Assignment, Advantage Function, Trust Region, Effective Sample Size  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/paws_preference_learning_with_advantage-weighted_segments/](https://en.papernotes.org/ICML2026/reinforcement_learning/paws_preference_learning_with_advantage-weighted_segments/)  
 
 ## TL;DR
 PAWS identifies that the common practice in Preference-based RL (PbRL) of "training utility functions at the segment level but using them at the step level" causes distribution shifts. It proposes training advantage functions and updating policies **consistently at the segment level**. By using segment-level advantage weighting with trust-region constrained weighted maximum likelihood, PAWS significantly improves preference signal utilization and success rates on Meta-World robotic manipulation tasks.

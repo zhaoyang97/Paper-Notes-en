@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 48040842de98ef1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Level Strategic Classification: Incentivizing Improvement Through Promotion and Relegation Dynamics
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 48040842de98ef1d
 **Code**: None  
 **Area**: Strategic Classification / Mechanism Design / Algorithmic Fairness  
 **Keywords**: Strategic Classification, Multi-level Mechanisms, Promotion-Relegation, Markov Decision Processes, Incentive Compatibility  
+**Web**: [https://en.papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/](https://en.papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/)  
 
 ## TL;DR
 This paper extends traditional one-shot "strategic classification" into a sequential mechanism composed of multi-level ternary classifiers (pass/abstain/fail = promotion/stay/relegation). It proves that by leveraging three intertemporal effects — the discount factor $\beta$, skill retention rate $\gamma$, and "leg-up gain" $\delta$ — the non-incentivizable region can be shrunk from $c^+>c^-$ to $(1-\beta\gamma)c^+>c^-$. Furthermore, it provides a steady-state threshold sequence $\mu_l = \delta(l-1)/(1-\gamma)$, demonstrating that under mild conditions, honest effort can be incentivized to push attributes to arbitrarily high levels.

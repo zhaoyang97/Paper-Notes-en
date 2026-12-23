@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e12251fc365ec63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # SfM-Free 3D Gaussian Splatting via Hierarchical Training
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01553](https://arxiv.org/abs/2412.01553)  
 **Code**: [GitHub](https://github.com/jibo27/3DGS_Hierarchical_Training)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, SfM-free reconstruction, hierarchical training, video frame interpolation, novel view synthesis
+**Keywords**: 3D Gaussian Splatting, SfM-free reconstruction, hierarchical training, video frame interpolation, novel view synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/](https://en.papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/)  
 
 ## TL;DR
 

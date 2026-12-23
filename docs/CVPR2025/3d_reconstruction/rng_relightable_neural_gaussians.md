@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27c44af8054530dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/rng_relightable_neural_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/rng_relightable_neural_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # RNG: Relightable Neural Gaussians
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.19702](https://arxiv.org/abs/2409.19702)  
 **Code**: [https://whois-jiahui.fun/project_pages/RNG](https://whois-jiahui.fun/project_pages/RNG)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Relighting, Neural Gaussians, Shadow Mapping, Hybrid Rendering
+**Keywords**: 3D Gaussian Splatting, Relighting, Neural Gaussians, Shadow Mapping, Hybrid Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/rng_relightable_neural_gaussians/](https://en.papernotes.org/CVPR2025/3d_reconstruction/rng_relightable_neural_gaussians/)  
 
 ## TL;DR
 

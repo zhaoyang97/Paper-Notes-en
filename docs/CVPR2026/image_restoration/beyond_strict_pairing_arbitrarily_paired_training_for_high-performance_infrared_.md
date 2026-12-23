@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 615a85736d3645f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Strict Pairing: Arbitrarily Paired Training for High-Performance Infrared and Visible Image Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Beyond_Strict_Pairing_Arbitrarily_Paired_Training_for_High-Performance_Infrared_and_CVPR_2026_paper.html)  
 **Code**: https://github.com/yanglinDeng/IVIF_unpair (Available)  
 **Area**: Image Restoration / Infrared and Visible Image Fusion  
-**Keywords**: Infrared and visible fusion, arbitrarily paired training, unpaired learning, self-supervised fusion, adaptive weighted loss
+**Keywords**: Infrared and visible fusion, arbitrarily paired training, unpaired learning, self-supervised fusion, adaptive weighted loss  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/](https://en.papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/)  
 
 ## TL;DR
 This paper challenges the convention that Infrared and Visible Image Fusion (IVIF) must be trained on "strictly aligned paired data." It proposes the **Arbitrarily Paired Training Paradigm (APTP)**—freely recombining $N$ pairs of base data into $N^2$ cross-modal pairs, equipped with a set of adaptively weighted pixel-level self-supervised losses. Trained on only 150 pairs of content-inconsistent data, it approaches the fusion performance of models trained on 100 times the amount of strictly paired data.

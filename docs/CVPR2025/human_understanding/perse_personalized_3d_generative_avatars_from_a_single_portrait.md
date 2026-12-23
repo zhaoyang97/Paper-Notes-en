@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b446111252e2d2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/perse_personalized_3d_generative_avatars_from_a_single_portrait/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/perse_personalized_3d_generative_avatars_from_a_single_portrait/) for clean math rendering, diagrams, and cross-venue search.
+
 # PERSE: Personalized 3D Generative Avatars from A Single Portrait
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.21206](https://arxiv.org/abs/2412.21206)  
 **Code**: Yes (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: Personalized Avatars, 3D Gaussian Splatting, Facial Attribute Editing, Latent Space Decoupling, Synthetic Data
+**Keywords**: Personalized Avatars, 3D Gaussian Splatting, Facial Attribute Editing, Latent Space Decoupling, Synthetic Data  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/perse_personalized_3d_generative_avatars_from_a_single_portrait/](https://en.papernotes.org/CVPR2025/human_understanding/perse_personalized_3d_generative_avatars_from_a_single_portrait/)  
 
 ## TL;DR
 Starting from a single portrait, PERSE synthesizes a large-scale facial attribute editing video dataset and trains a 3DGS-based generative avatar model. This enables smooth interpolated editing of facial attributes in a continuously decoupled latent space while maintaining individual identity consistency.

@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 3255479a3f088e48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/multi-facet_blending_for_faceted_query-by-example_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/multi-facet_blending_for_faceted_query-by-example_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Facet Blending for Faceted Query-by-Example Retrieval
+
+**Web**: [https://en.papernotes.org/ACL2025/others/multi-facet_blending_for_faceted_query-by-example_retrieval/](https://en.papernotes.org/ACL2025/others/multi-facet_blending_for_faceted_query-by-example_retrieval/)  
 
 | Information | Content |
 |------|------|

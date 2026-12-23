@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b9637885c2115b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/) for clean math rendering, diagrams, and cross-venue search.
+
 # SteinsGate: Injecting Causality into Diffusion Models with Path Integral for Long Video Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8WS5nDWIWE](https://openreview.net/forum?id=8WS5nDWIWE)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Models / Long Video  
-**Keywords**: Long Video Generation, Temporal Causality, Path Integral, Autoregressive Video Continuation, Guidance at Inference Time
+**Keywords**: Long Video Generation, Temporal Causality, Path Integral, Autoregressive Video Continuation, Guidance at Inference Time  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/](https://en.papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/)  
 
 ## TL;DR
 This paper proposes the InstructVC framework and its inference-time instance, SteinsGate. It uses an MLLM to decompose long prompts into "action-duration" sequences for fine-grained temporal control and introduces a novel **Video Path Integral** to transform pre-trained TI2V diffusion models into "history-aware" autoregressive continuation models at inference time, generating coherent long videos with natural transitions across multiple actions.

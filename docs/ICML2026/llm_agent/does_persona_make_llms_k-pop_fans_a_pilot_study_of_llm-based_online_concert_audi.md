@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 961e66cd15324683
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Persona Make LLMs K-pop Fans? A Pilot Study of LLM-Based Online Concert Audience Agents
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07837](https://arxiv.org/abs/2606.07837)  
 **Code**: TBD  
 **Area**: LLM Agent  
-**Keywords**: LLM Agents, Online Concerts, Audience Simulation, Persona Conditioning, Collective Experience
+**Keywords**: LLM Agents, Online Concerts, Audience Simulation, Persona Conditioning, Collective Experience  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/](https://en.papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/)  
 
 ## TL;DR
 The authors constructed a "virtual audience" system consisting of ten LLM agents posting real-time danmaku. By pairing pre-recorded K-pop performances with human-like fan chats, an N=11 within-subject pilot study revealed that assigning individual personas to each agent significantly enhances diversity and "naturalness" at the model output level. However, this **does not** translate into a stronger sense of social connection, engagement, or emotional resonance—as K-pop danmaku is essentially a "collective monologue" rather than interpersonal dialogue.

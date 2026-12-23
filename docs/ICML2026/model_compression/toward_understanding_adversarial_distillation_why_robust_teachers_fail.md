@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f4b84b367708918
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Understanding Adversarial Distillation: Why Robust Teachers Fail
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21999](https://arxiv.org/abs/2605.21999)  
 **Code**: None  
 **Area**: Model Compression / Adversarial Robustness / Knowledge Distillation  
-**Keywords**: Adversarial Distillation, Robust Overfitting, Unlearnable Samples, Feature Learning Theory, Teacher Selection
+**Keywords**: Adversarial Distillation, Robust Overfitting, Unlearnable Samples, Feature Learning Theory, Teacher Selection  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/](https://en.papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/)  
 
 ## TL;DR
 This paper identifies a "robustly unlearnable set" that remains stable across various adversarial training methods. Through the feature learning theory of two-layer networks, it proves that when a strongly robust teacher provides high-confidence supervision on these samples, it forces the student to memorize pseudo-noise, thereby triggering robust overfitting. Conversely, maintaining high entropy on these samples suppresses noise gradients. Based on this, a teacher selection criterion based on the predictive entropy of unlearnable samples is proposed.

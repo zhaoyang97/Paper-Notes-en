@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 519c19fc71dc7175
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Referenced Sketch Colorization Based on Animation Creation Workflow
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19937](https://arxiv.org/abs/2502.19937)  
 **Code**: [https://github.com/tellurion-kanata/colorizeDiffusion](https://github.com/tellurion-kanata/colorizeDiffusion)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Sketch Colorization, Diffusion Models, Split Cross-Attention, LoRA, Animation Production Workflow
+**Keywords**: Sketch Colorization, Diffusion Models, Split Cross-Attention, LoRA, Animation Production Workflow  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/](https://en.papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/)  
 
 ## TL;DR
 Mimicking the actual animation production workflow, this paper proposes an image-referenced sketch colorization framework based on diffusion models. By introducing Split Cross-Attention coupled with a switchable LoRA mechanism, it processes foreground and background colorization separately, successfully eliminating spatial entanglement artifacts. After training on 4.8M images, it outperforms existing methods in qualitative, quantitative, and user study evaluations.

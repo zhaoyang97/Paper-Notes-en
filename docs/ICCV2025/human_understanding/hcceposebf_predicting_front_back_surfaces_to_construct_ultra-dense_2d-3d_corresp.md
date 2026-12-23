@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b798c2e06decdf36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/hcceposebf_predicting_front_back_surfaces_to_construct_ultra-dense_2d-3d_corresp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/hcceposebf_predicting_front_back_surfaces_to_construct_ultra-dense_2d-3d_corresp/) for clean math rendering, diagrams, and cross-venue search.
+
 # HccePose(BF): Predicting Front & Back Surfaces to Construct Ultra-Dense 2D-3D Correspondences for Pose Estimation
 
 **Conference**: ICCV 2025  
 **arXiv**: [2510.10177](https://arxiv.org/abs/2510.10177)  
 **Code**: [https://github.com/WangYuLin-SEU/HCCEPose](https://github.com/WangYuLin-SEU/HCCEPose)  
 **Area**: Human Understanding  
-**Keywords**: pose estimation, 2D-3D correspondences, front & back surface prediction, hierarchical continuous encoding, PnP
+**Keywords**: pose estimation, 2D-3D correspondences, front & back surface prediction, hierarchical continuous encoding, PnP  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/hcceposebf_predicting_front_back_surfaces_to_construct_ultra-dense_2d-3d_corresp/](https://en.papernotes.org/ICCV2025/human_understanding/hcceposebf_predicting_front_back_surfaces_to_construct_ultra-dense_2d-3d_corresp/)  
 
 ## TL;DR
 

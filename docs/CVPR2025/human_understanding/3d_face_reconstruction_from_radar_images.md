@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c82b402590ef9307
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/3d_face_reconstruction_from_radar_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/3d_face_reconstruction_from_radar_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Face Reconstruction From Radar Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02403](https://arxiv.org/abs/2412.02403)  
 **Code**: None  
 **Area**: Human Understanding / 3D Face Reconstruction / Radar Imaging  
-**Keywords**: mmWave radar, 3DMM, Analysis-by-Synthesis, Learnable Renderer, Face Reconstruction
+**Keywords**: mmWave radar, 3DMM, Analysis-by-Synthesis, Learnable Renderer, Face Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/3d_face_reconstruction_from_radar_images/](https://en.papernotes.org/CVPR2025/human_understanding/3d_face_reconstruction_from_radar_images/)  
 
 ## TL;DR
 For the first time, 3D face reconstruction is achieved from millimeter-wave radar images: a synthetic dataset generated with a physical radar renderer is used to train a CNN encoder to estimate BFM parameters, and a model-based autoencoder is constructed by learning a differentiable radar renderer, achieving a mean vertex-to-vertex error of 2.56 mm on synthetic data while allowing unsupervised parameter optimization during inference.

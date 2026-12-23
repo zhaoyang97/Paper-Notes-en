@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d57064b8e9d2d7fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/improving_forecasts_of_suicide_attempts_for_patients_with_little_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/improving_forecasts_of_suicide_attempts_for_patients_with_little_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Forecasts of Suicide Attempts for Patients with Little Data
 
 **Conference**: NeurIPS 2025 (TS4H Workshop)
@@ -23,7 +26,8 @@ content_hash: d57064b8e9d2d7fe
 **Institution**: Wellesley College, Harvard University
 **Code**: Not open-sourced  
 **Area**: Other
-**Keywords**: Gaussian Process, Ecological Momentary Assessment, suicide risk prediction, patient heterogeneity, latent variable model, time series for health
+**Keywords**: Gaussian Process, Ecological Momentary Assessment, suicide risk prediction, patient heterogeneity, latent variable model, time series for health  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/improving_forecasts_of_suicide_attempts_for_patients_with_little_data/](https://en.papernotes.org/NeurIPS2025/others/improving_forecasts_of_suicide_attempts_for_patients_with_little_data/)  
 
 ## TL;DR
 

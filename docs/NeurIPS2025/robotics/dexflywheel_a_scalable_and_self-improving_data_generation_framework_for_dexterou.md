@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ddf06ba4bdbd5a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/dexflywheel_a_scalable_and_self-improving_data_generation_framework_for_dexterou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/dexflywheel_a_scalable_and_self-improving_data_generation_framework_for_dexterou/) for clean math rendering, diagrams, and cross-venue search.
+
 # DexFlyWheel: A Scalable Self-Improving Data Generation Framework for Dexterous Manipulation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.23829](https://arxiv.org/abs/2509.23829)  
 **Code**: [Project Page](https://DexFlyWheel.github.io)  
 **Area**: Robotics
-**Keywords**: Dexterous Manipulation, Data Flywheel, Imitation Learning, Residual Reinforcement Learning, Sim-to-Real
+**Keywords**: Dexterous Manipulation, Data Flywheel, Imitation Learning, Residual Reinforcement Learning, Sim-to-Real  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/dexflywheel_a_scalable_and_self-improving_data_generation_framework_for_dexterou/](https://en.papernotes.org/NeurIPS2025/robotics/dexflywheel_a_scalable_and_self-improving_data_generation_framework_for_dexterou/)  
 
 ## TL;DR
 

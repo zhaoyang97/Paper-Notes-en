@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab31eb6bc9367b08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Flow Matching by Aligning Flow Divergence
 
 **Conference**: ICML 2025  
 **arXiv**: [2602.00869](https://arxiv.org/abs/2602.00869)  
 **Code**: [https://github.com/Utah-Math-Data-Science](https://github.com/Utah-Math-Data-Science)  
 **Area**: Computational Biology  
-**Keywords**: Flow Matching, divergence matching, probability path error, Total Variation, conditional divergence loss
+**Keywords**: Flow Matching, divergence matching, probability path error, Total Variation, conditional divergence loss  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/](https://en.papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/)  
 
 ## TL;DR
 Analyses the error between the learned probability path and the true probability path in Flow Matching (FM) from a PDE perspective. It proves that this error is controlled by the divergence gap of the vector fields, and proposes a joint flow and divergence matching (FDM) training objective, which significantly improves FM performance on density estimation, DNA sequence generation, and video prediction tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eea1d97d4194bfd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/nearly_optimal_sample_complexity_for_learning_with_label_proportions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/nearly_optimal_sample_complexity_for_learning_with_label_proportions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nearly Optimal Sample Complexity for Learning with Label Proportions
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05355](https://arxiv.org/abs/2505.05355)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: learning from label proportions, sample complexity, ERM, SGD, variance reduction
+**Keywords**: learning from label proportions, sample complexity, ERM, SGD, variance reduction  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/nearly_optimal_sample_complexity_for_learning_with_label_proportions/](https://en.papernotes.org/ICML2025/optimization/nearly_optimal_sample_complexity_for_learning_with_label_proportions/)  
 
 ## TL;DR
 This paper studies the sample complexity of learning from label proportions (LLP). Under the squared loss, it establishes nearly optimal upper and lower bounds for the sample complexity, and designs ERM- and SGD-based algorithms that significantly improve the dependency on the bag size compared to existing results.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 605564e493e0f250
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # APEIRIA: Distilling Neuro-Symbolic Programs into 3D Multi-modal LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01215](https://arxiv.org/abs/2606.01215)  
 **Code**: https://github.com/oceanflowlab/APEIRIA  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Neuro-symbolic, 3D Spatial Reasoning, Chain-of-Thought, GRPO, Curriculum Learning
+**Keywords**: Neuro-symbolic, 3D Spatial Reasoning, Chain-of-Thought, GRPO, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/](https://en.papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/)  
 
 ## TL;DR
 This paper proposes APEIRIA, which distills the execution traces of neuro-symbolic 3D concept learners into natural language chain-of-thought (CoC) for 3D MLLMs. By employing GRPO reinforcement learning, it generalizes these reasoning patterns to open-vocabulary and deeply nested instructions. APEIRIA simultaneously outperforms traditional NS3D methods and current state-of-the-art 3D MLLMs on ScanRefer, Multi3DRefer, SQA3D, and Scan2Cap, while retaining the interpretability and modularity of symbolic systems.

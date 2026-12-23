@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 42d7a51532eb340f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Single-Object Tracking in Point Clouds with High Temporal Variation
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 42d7a51532eb340f
 **Code**: No public code  
 **Area**: Geometric Matching & Localization  
 **Keywords**: 3D Single-Object Tracking, Point Clouds, High Temporal Variation, Memory Module, Attention Mechanism  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/](https://en.papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/)  
 
 ## TL;DR
 HVTrack is the first to explore 3D single-object tracking under high temporal variation scenarios. It addresses coordinate-wise cloud shape variations, distractor interference, and background noise via three modules: Relative-Pose-Aware Memory (RPM), Base-Expansion Feature Cross-Attention (BEA), and Contextual Point Guided Self-Attention (CPA). On the KITTI-HV dataset with a 5-frame interval, it improves Success/Precision by 11.3%/15.7% over the state-of-the-art (SOTA).

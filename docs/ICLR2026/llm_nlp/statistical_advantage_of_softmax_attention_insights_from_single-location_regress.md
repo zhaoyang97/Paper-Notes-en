@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 1dfee651aaf623d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical Advantage of Softmax Attention: Insights from Single-Location Regression
 
 **Conference**: ICLR2026  
@@ -24,6 +27,7 @@ content_hash: 1dfee651aaf623d3
 **Code**: Provided (replication code included with the paper)  
 **Area**: LLM/NLP  
 **Keywords**: softmax attention, linear attention, information retrieval, statistical physics, high-dimensional analysis, Bayes optimality, single-location regression  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/](https://en.papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/)  
 
 ## TL;DR
 

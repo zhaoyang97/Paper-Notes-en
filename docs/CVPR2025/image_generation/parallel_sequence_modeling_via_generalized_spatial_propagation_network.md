@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e657d6508b6d39f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/parallel_sequence_modeling_via_generalized_spatial_propagation_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/parallel_sequence_modeling_via_generalized_spatial_propagation_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallel Sequence Modeling via Generalized Spatial Propagation Network
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.12381](https://arxiv.org/abs/2501.12381)  
 **Code**: [Project Page](https://whj363636.github.io/GSPN/)  
 **Area**: Image Generation / Architecture Design  
-**Keywords**: Attention Mechanism, Spatial Propagation Network, Linear Complexity, 2D Structure, High-Resolution Generation
+**Keywords**: Attention Mechanism, Spatial Propagation Network, Linear Complexity, 2D Structure, High-Resolution Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/parallel_sequence_modeling_via_generalized_spatial_propagation_network/](https://en.papernotes.org/CVPR2025/image_generation/parallel_sequence_modeling_via_generalized_spatial_propagation_network/)  
 
 ## TL;DR
 

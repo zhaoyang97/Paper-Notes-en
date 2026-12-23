@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5aadd1def0fa3b6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Information Processing of One-Dimensional Wasserstein Distances with Finite Samples
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12881](https://arxiv.org/abs/2511.12881)  
 **Code**: [GitHub](https://github.com/cheongjae/one-dim-wasserstein)  
 **Area**: Statistical Learning Theory / Optimal Transport
-**Keywords**: Wasserstein Distance, Finite Samples, Poisson Process, Rate Coding, Support Difference
+**Keywords**: Wasserstein Distance, Finite Samples, Poisson Process, Rate Coding, Support Difference  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini/](https://en.papernotes.org/AAAI2026/computational_biology/on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini/)  
 
 ## TL;DR
 

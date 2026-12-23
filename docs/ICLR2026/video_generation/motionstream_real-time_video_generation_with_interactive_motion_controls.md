@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 94245c1ef1b9d980
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionStream: Real-Time Video Generation with Interactive Motion Controls
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.01266](https://arxiv.org/abs/2511.01266)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: streaming video generation, motion control, causal distillation, attention sink, distribution matching distillation, real-time interaction
+**Keywords**: streaming video generation, motion control, causal distillation, attention sink, distribution matching distillation, real-time interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/](https://en.papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/)  
 
 ## TL;DR
 The authors propose MotionStream, the first real-time streaming video generation system with motion control. The method trains a bidirectional motion-controlled teacher with a lightweight track head, then distills it into a causal student via Self Forcing and DMD. By introducing attention sinks and a rolling KV cache, the system achieves a total match between training and inference distributions. It reaches 17 FPS (29 FPS with Tiny VAE) at 480P on a single H100 GPU, supporting infinite-length generation at constant speed.

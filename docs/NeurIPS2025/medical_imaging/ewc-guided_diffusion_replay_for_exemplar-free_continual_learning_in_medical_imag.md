@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e09d624c47ec1eba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # EWC-Guided Diffusion Replay for Exemplar-Free Continual Learning in Medical Imaging
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23906](https://arxiv.org/abs/2509.23906)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging / Continual Learning
-**Keywords**: Continual learning, diffusion replay, EWC, exemplar-free, medical imaging, privacy preservation, catastrophic forgetting
+**Keywords**: Continual learning, diffusion replay, EWC, exemplar-free, medical imaging, privacy preservation, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/](https://en.papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fce2dab427fd7bac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/infinity-rope_action-controllable_infinite_video_generation_emerges_from_autoreg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/infinity-rope_action-controllable_infinite_video_generation_emerges_from_autoreg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges From Autoregressive Self-Rollout
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.20649](https://arxiv.org/abs/2511.20649)  
 **Code**: [Project Page](https://infinity-rope.github.io)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Autoregressive Video Generation, Rotary Positional Embedding, Infinite Video, Action Control, Inference-time Method
+**Keywords**: Autoregressive Video Generation, Rotary Positional Embedding, Infinite Video, Action Control, Inference-time Method  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/infinity-rope_action-controllable_infinite_video_generation_emerges_from_autoreg/](https://en.papernotes.org/CVPR2026/video_generation/infinity-rope_action-controllable_infinite_video_generation_emerges_from_autoreg/)  
 
 ## TL;DR
 

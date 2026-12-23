@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a3f029975f082e6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/chat-based_person_retrieval_via_dialogue-refined_cross-modal_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/chat-based_person_retrieval_via_dialogue-refined_cross-modal_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chat-based Person Retrieval via Dialogue-Refined Cross-Modal Alignment
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Person Retrieval, Cross-Modal Alignment, Dialogue Interaction, Attribute Refining, Data Augmentation
+**Keywords**: Person Retrieval, Cross-Modal Alignment, Dialogue Interaction, Attribute Refining, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/chat-based_person_retrieval_via_dialogue-refined_cross-modal_alignment/](https://en.papernotes.org/CVPR2025/llm_nlp/chat-based_person_retrieval_via_dialogue-refined_cross-modal_alignment/)  
 
 ## TL;DR
 

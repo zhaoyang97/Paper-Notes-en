@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0baf91d3621605e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing the Abstract: Translating the Abstract Language for Vision Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.03242](https://arxiv.org/abs/2505.03242)  
 **Code**: [https://github.com/davidetalon/fashionact](https://github.com/davidetalon/fashionact)  
 **Area**: Multimodal VLMs  
-**Keywords**: Abstract language understanding, fashion retrieval, representation shift, training-free method, VLM alignment
+**Keywords**: Abstract language understanding, fashion retrieval, representation shift, training-free method, VLM alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/)  
 
 ## TL;DR
 

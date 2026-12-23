@@ -16,13 +16,17 @@ tags:
 - frontier large language models
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AssayBench: An Assay-Level Virtual Cell Benchmark for LLMs and Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.10876](https://arxiv.org/abs/2605.10876)  
 **Code**: [https://github.com/Genentech/AssayBench](https://github.com/Genentech/AssayBench)  
 **Area**: LLM Evaluation  
-**Keywords**: virtual cell, phenotypic screen prediction, CRISPR screens, continuous ranking evaluation, frontier large language models
+**Keywords**: virtual cell, phenotypic screen prediction, CRISPR screens, continuous ranking evaluation, frontier large language models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/)  
 
 ## TL;DR
 

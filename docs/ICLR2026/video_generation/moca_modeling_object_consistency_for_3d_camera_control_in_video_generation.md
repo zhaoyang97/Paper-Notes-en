@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 564d57605f3ccde0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoCa: Modeling Object Consistency for 3D Camera Control in Video Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 564d57605f3ccde0
 **Code**: To be confirmed  
 **Area**: Video Generation / Camera Control  
 **Keywords**: Camera controllable video generation, object consistency, Plücker embedding, motion disentanglement, dual-branch diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/)  
 
 ## TL;DR
 MoCa avoids explicit 3D reconstruction by decomposing the observation that "smooth camera motion maintains object consistency in viewpoint, appearance, and motion" into three types of consistency constraints. Using a dual-branch diffusion framework, it simultaneously manages camera trajectories, appearance stability, and motion disentanglement to implicitly learn the 3D relationship between the camera and the scene.

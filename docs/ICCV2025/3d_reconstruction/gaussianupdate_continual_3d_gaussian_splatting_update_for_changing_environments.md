@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27eab535403bc5d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/gaussianupdate_continual_3d_gaussian_splatting_update_for_changing_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/gaussianupdate_continual_3d_gaussian_splatting_update_for_changing_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianUpdate: Continual 3D Gaussian Splatting Update for Changing Environments
 
 **Conference**: ICCV 2025  
 **arXiv**: [2508.08867](https://arxiv.org/abs/2508.08867)  
 **Code**: [Project Page](https://zju3dv.github.io/GaussianUpdate)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Continual Learning, 3D Gaussian Splatting, Scene Update, Change Detection, Generative Replay
+**Keywords**: Continual Learning, 3D Gaussian Splatting, Scene Update, Change Detection, Generative Replay  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/gaussianupdate_continual_3d_gaussian_splatting_update_for_changing_environments/](https://en.papernotes.org/ICCV2025/3d_reconstruction/gaussianupdate_continual_3d_gaussian_splatting_update_for_changing_environments/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8e8c0da994b8daa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vocabulary Customization for Efficient Domain-Specific LLM Deployment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.26124](https://arxiv.org/abs/2509.26124)  
 **Code**: None  
 **Area**: LLM Pretraining
-**Keywords**: vocabulary expansion, tokenizer adaptation, domain adaptation, BPE, inference acceleration
+**Keywords**: vocabulary expansion, tokenizer adaptation, domain adaptation, BPE, inference acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/)  
 
 ## TL;DR
 

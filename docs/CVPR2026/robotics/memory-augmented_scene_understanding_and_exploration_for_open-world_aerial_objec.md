@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6d367046c6d339a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Memory-Augmented_Scene_Understanding_and_Exploration_for_Open-World_Aerial_Object_Goal_Navigation_CVPR_2026_paper.html)  
 **Area**: Embodied Navigation / Robotics / Vision-Language Navigation  
-**Keywords**: Aerial Object Navigation, UAV, Octree Memory, Instruction-Modulated Query, Embodied AI
+**Keywords**: Aerial Object Navigation, UAV, Octree Memory, Instruction-Modulated Query, Embodied AI  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/](https://en.papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/)  
 
 ## TL;DR
 Focusing on the Aerial ObjectNav task in large-scale outdoor scenes—where only target descriptions are provided without step-by-step instructions—this paper proposes OctMem-Agent. It utilizes an **adaptive octree memory** to incrementally aggregate historical RGB-D observations into a scalable hierarchical 3D representation, then employs **instruction-modulated memory queries** to extract compact "localization" and "exploration" tokens for VLA decision-making. On the UAV-ON benchmark, the success rate is improved by 7.5% over the previous SOTA.

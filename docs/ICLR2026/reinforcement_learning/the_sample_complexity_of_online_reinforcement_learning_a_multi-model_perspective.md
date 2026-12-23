@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2553c0cacf23d193
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Sample Complexity of Online Reinforcement Learning: A Multi-Model Perspective
 
 **Conference**: ICLR 2026  
 **arXiv**: [2501.15910](https://arxiv.org/abs/2501.15910)  
 **Code**: None  
 **Area**: Reinforcement Learning / Online Control  
-**Keywords**: sample complexity, online reinforcement learning, multi-model adaptive control, policy regret, nonlinear dynamical systems
+**Keywords**: sample complexity, online reinforcement learning, multi-model adaptive control, policy regret, nonlinear dynamical systems  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective/](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_sample_complexity_of_online_reinforcement_learning_a_multi-model_perspective/)  
 
 ## TL;DR
 

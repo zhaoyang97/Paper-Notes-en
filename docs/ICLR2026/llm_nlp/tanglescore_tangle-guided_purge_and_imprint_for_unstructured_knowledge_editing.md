@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ee15718ab7df6322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # TangleScore: Tangle-Guided Purge and Imprint for Unstructured Knowledge Editing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TbLkgJCGfc](https://openreview.net/forum?id=TbLkgJCGfc)  
 **Code**: https://github.com/famoustourist/TangleScore  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Unstructured Knowledge, Editing Difficulty Quantization, Knowledge Unlearning, Generalization
+**Keywords**: Knowledge Editing, Unstructured Knowledge, Editing Difficulty Quantization, Knowledge Unlearning, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/](https://en.papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/)  
 
 ## TL;DR
 This paper proposes **TangleScore**, an intrinsic difficulty metric determined solely by the "model + knowledge sample" independent of specific editing algorithms, to measure how "hard" a piece of knowledge is to modify. Based on this, it designs **PIPE** (a two-stage editing framework that purges old knowledge before imprinting new knowledge), improving generalization performance by an average of 6.49% across four LLMs of varying scales and two unstructured editing benchmarks.

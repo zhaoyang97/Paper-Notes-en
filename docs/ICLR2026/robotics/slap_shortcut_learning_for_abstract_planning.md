@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b06fe3df20dbc20f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLAP: Shortcut Learning for Abstract Planning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b06fe3df20dbc20f
 **Code**: https://github.com/isabelliu0/SLAP  
 **Area**: Robotics / Task and Motion Planning / Reinforcement Learning  
 **Keywords**: Abstract Planning, TAMP, Option Discovery, Reinforcement Learning, Long-horizon Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/](https://en.papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/)  
 
 ## TL;DR
 SLAP automatically learns a set of "shortcut options" (e.g., a "slap" that pushes aside an obstacle tower) using model-free RL on an abstract planning graph induced by existing TAMP skills (pick/place/move). During evaluation, the planner treats these shortcuts as new edges to search for shorter paths, reducing execution length by over 50% in four simulated robotic environments while surpassing the success rates of both pure planning and pure RL.

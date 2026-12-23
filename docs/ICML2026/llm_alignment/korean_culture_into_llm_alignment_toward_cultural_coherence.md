@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 267872a4e6fb7a8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Korean Culture into LLM Alignment: Toward Cultural Coherence
 
 **Conference**: ICML2026  
 **arXiv**: [2606.06797](https://arxiv.org/abs/2606.06797)  
 **Code**: TBD  
 **Area**: Alignment RLHF / Cultural Alignment / Korean NLP  
-**Keywords**: Cultural Coherence, DPO, Red-teaming Mining, Safety Policy, Korean Socio-legal Context
+**Keywords**: Cultural Coherence, DPO, Red-teaming Mining, Safety Policy, Korean Socio-legal Context  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/](https://en.papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/)  
 
 ## TL;DR
 Existing cultural safety research primarily focuses on "subtraction" (regulating outputs); this paper introduces a "positive" counterpart—**positively defining** "culturally coherent responses" within the South Korean context. Based on this, it establishes an alignment data pipeline (Korean harm taxonomy seeds → attack mining → safety responses under cultural policy constraints → triple-judge filtering into DPO triplets). DPO fine-tuning consistently improves the Korean cultural safety rates of six open-source LLMs with minimal impact on general capabilities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef607e70ed0394e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # InteractVLM: 3D Interaction Reasoning from 2D Foundational Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.05303](https://arxiv.org/abs/2504.05303)  
 **Code**: [https://interactvlm.is.tue.mpg.de](https://interactvlm.is.tue.mpg.de)  
 **Area**: Human Understanding  
-**Keywords**: Human-Object Interaction Reconstruction, 3D Contact Estimation, Vision-Language Models, Multi-View Localization, Semantic Contact
+**Keywords**: Human-Object Interaction Reconstruction, 3D Contact Estimation, Vision-Language Models, Multi-View Localization, Semantic Contact  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/](https://en.papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/)  
 
 ## TL;DR
 InteractVLM leverages the extensive visual knowledge of large-scale vision-language models (VLMs) to transfer the reasoning capabilities of 2D foundational models to 3D space via a "Render-Localize-Lift" framework. It realizes 3D contact point estimation for humans and objects from a single in-the-wild image, applying it to joint human-object interaction reconstruction and achieving a 20.6% F1 score improvement in contact estimation tasks.

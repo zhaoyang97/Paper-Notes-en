@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2305e47451b2aa48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Global Hypothesis Space for Enhancing Synergistic Reasoning Chain
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2305e47451b2aa48
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Structured Reasoning Chain  
 **Keywords**: Chain-of-Thought, Global Hypothesis Graph, Topological Data Analysis, Persistent Homology, Multi-agent Collaboration, Self-consistent Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/)  
 
 ## TL;DR
 This paper proposes GHS-TDA: fusing multiple reasoning paths sampled from LLMs into a "Global Hypothesis Graph," then applying Topological Data Analysis (Persistent Homology) to extract stable "logical backbones" and "self-consistent loops." By selecting reasoning chains based on structural stability rather than local confidence, the method suppresses error propagation and enhances accuracy and interpretability.

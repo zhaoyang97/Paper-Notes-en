@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7859a6a4ea21d426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShapeAR: Generating Editable Shape Layers via Autoregressive Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chakraborty_ShapeAR_Generating_Editable_Shape_Layers_via_Autoregressive_Diffusion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Vector Graphics Generation  
-**Keywords**: Vectorization, Layer Decomposition, Autoregressive Diffusion, Flow Matching, RGBA Layers
+**Keywords**: Vectorization, Layer Decomposition, Autoregressive Diffusion, Flow Matching, RGBA Layers  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/](https://en.papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/)  
 
 ## TL;DR
 ShapeAR reformulates "raster-to-vector" as a generative layered stacking task. Using latent space flow-matching diffusion conditioned on both the original image (global context) and a partial composite of previously generated layers (local context), it autoregressively generates sets of non-overlapping RGBA shape layers. This approach recovers "artist-style" complete and reorderable closed shapes, outperforming previous SOTA on multiple vectorization metrics.

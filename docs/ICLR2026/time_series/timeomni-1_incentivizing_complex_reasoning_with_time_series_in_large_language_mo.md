@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a99805b9a93f3d0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeOmni-1: Incentivizing Complex Reasoning with Time Series in Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24803](https://arxiv.org/abs/2509.24803)  
 **Code**: [GitHub](https://github.com/AntonGuan/TimeOmni-1)  
 **Area**: Human Understanding/Time Series  
-**Keywords**: Time Series Reasoning, LLM, Reinforcement Learning, Multi-task Joint Training, Causal Discovery
+**Keywords**: Time Series Reasoning, LLM, Reinforcement Learning, Multi-task Joint Training, Causal Discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo/](https://en.papernotes.org/ICLR2026/time_series/timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo/)  
 
 ## TL;DR
 

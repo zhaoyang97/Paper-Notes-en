@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14a3dad935b5f41e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the 3D Dataset Bottleneck: Fast Scalable Generation of Aligned 3D Assets from Scratch for Category 6D Pose Estimation and Robotic Grasping
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 14a3dad935b5f41e
 **Code**: https://genomni3d.github.io/  
 **Area**: Robotics  
 **Keywords**: 3D asset generation, 6D pose estimation, canonical alignment, depth-conditioned generation, robotic grasping  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/](https://en.papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/)  
 
 ## TL;DR
 Given only a category name, a fully automated "text → image → 3D" pipeline generates canonically aligned textured meshes within 3 minutes, along with 6D pose and grasping datasets. The core mechanism utilizes depth-conditioned generation to boost pose consistency from 57% to 96%, allowing the 153K generated meshes to be used directly for zero-shot sim2real pose estimation and real-world robotic grasping.

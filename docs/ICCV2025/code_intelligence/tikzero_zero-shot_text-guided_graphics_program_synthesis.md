@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ac8ce9389638ef7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/code_intelligence/tikzero_zero-shot_text-guided_graphics_program_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/code_intelligence/tikzero_zero-shot_text-guided_graphics_program_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # TikZero: Zero-Shot Text-Guided Graphics Program Synthesis
 
 **Conference**: ICCV 2025 (Highlight)
 **arXiv**: [2503.11509](https://arxiv.org/abs/2503.11509)  
 **Code**: [potamides/DeTikZify](https://github.com/potamides/DeTikZify)  
 **Area**: Code Intelligence
-**Keywords**: Graphics Program Synthesis, TikZ, Zero-Shot, Text-Guided, Multimodal Language Model, Image Bridging
+**Keywords**: Graphics Program Synthesis, TikZ, Zero-Shot, Text-Guided, Multimodal Language Model, Image Bridging  
+**Web**: [https://en.papernotes.org/ICCV2025/code_intelligence/tikzero_zero-shot_text-guided_graphics_program_synthesis/](https://en.papernotes.org/ICCV2025/code_intelligence/tikzero_zero-shot_text-guided_graphics_program_synthesis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 103bd4b106261a79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualFact: A Multimodal Fact Verification Framework for Procedural Video Understanding
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.25584](https://arxiv.org/abs/2604.25584)  
 **Code**: https://github.com/OguzCennet/DualFact (Available)  
 **Area**: Video Understanding / Fact Verification / Evaluation  
-**Keywords**: Procedural video captioning, dual-layer facts, implicit argument completion, multimodal NLI, Hallucination/Saliency/Omission
+**Keywords**: Procedural video captioning, dual-layer facts, implicit argument completion, multimodal NLI, Hallucination/Saliency/Omission  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/](https://en.papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/)  
 
 ## TL;DR
 The authors decompose the factual evaluation of procedural video captions (e.g., cooking, furniture making) into **dual-layer facts**: conceptual facts (abstract roles like Action/Ingredient/Tool/Location) and contextual facts (observable predicate–argument relations in the video, such as stir(soup, pot)). They construct two benchmarks, YouCook3-Fact and CraftBench-Fact, which include annotations for Verifiable Implicit Argument (VIA) completion and contrastive facts. Additionally, they propose MultiFactScore, which utilizes multimodal/textual NLI to verify facts at the role level, further classifying errors into Hallucination, Saliency, and Omission. Experiments reveal that SOTA MLLM captions are "fluent but factually incomplete"; evaluating captions alone overestimates Hallucination by approximately half, and only video-grounded evaluation can distinguish saliency from true hallucination.

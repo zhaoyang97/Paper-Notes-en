@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5875ef6cc0ff2bd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Representations of Satellite Images From Metadata Supervision
 
 **Conference**: ECCV 2024  
 **Paper**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3849_ECCV_2024_paper.php)
 **Code**: [GitHub](https://github.com/preligens-lab/satmip)  
 **Area**: Remote Sensing / Self-Supervised Learning  
-**Keywords**: Satellite Images, Metadata Supervision, Contrastive Learning, Multimodal Pretraining, Remote Sensing Representation Learning
+**Keywords**: Satellite Images, Metadata Supervision, Contrastive Learning, Multimodal Pretraining, Remote Sensing Representation Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/](https://en.papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/)  
 
 ## TL;DR
 

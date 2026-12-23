@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1b580fe57d0a633
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iterative Refinement Neural Operators are Learned Fixed-Point Solvers: A Principled Approach to Spectral Bias Mitigation
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.24041](https://arxiv.org/abs/2605.24041)  
 **Code**: https://github.com/xiaotianliu-dartmouth/Iterative_Refinement_Neural_Operator (Available)  
 **Area**: Scientific Computing / Neural Operators / PDE Surrogate Models  
-**Keywords**: Neural Operators, Fixed-Point Iteration, Spectral Bias, Inference-Time Iteration, FNO
+**Keywords**: Neural Operators, Fixed-Point Iteration, Spectral Bias, Inference-Time Iteration, FNO  
+**Web**: [https://en.papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/](https://en.papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/)  
 
 ## TL;DR
 The paper proposes an external weight-sharing U-Net refinement module $\Phi_\theta$ for pre-trained neural operators (FNO/TFNO/WDSR, etc.). During inference, it iteratively updates the solution via $h_{k+1}=h_k+\alpha\Phi_\theta(x,h_k)$, transforming a single forward pass into a "learned residual solver" that converges to a unique fixed point. This approach reduces errors by 34%–80% in tasks like turbulence, active matter, and ERA5 super-resolution, while maintaining stable extrapolation to twice the training iterations.

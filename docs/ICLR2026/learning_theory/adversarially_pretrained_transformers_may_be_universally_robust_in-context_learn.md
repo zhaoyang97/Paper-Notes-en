@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 06c4a08f7eeaf817
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarially Pretrained Transformers May Be Universally Robust In-Context Learners
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=11eHIPnWDx](https://openreview.net/forum?id=11eHIPnWDx)  
 **Code**: https://github.com/s-kumano/universally-robust-in-context-learner  
 **Area**: Learning Theory / Adversarial Robustness / In-Context Learning  
-**Keywords**: Adversarial Training, In-Context Learning, Linear Transformer, Robust Features, Universal Robustness
+**Keywords**: Adversarial Training, In-Context Learning, Linear Transformer, Robust Features, Universal Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/](https://en.papernotes.org/ICLR2026/learning_theory/adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/)  
 
 ## TL;DR
 This paper provides the first theoretical analysis showing that a single-layer linear Transformer, adversarially pretrained on multiple classification tasks, can achieve adversarial robustness on unseen new classification tasks using only clean in-context learning (ICL) examples—without any additional adversarial training or adversarial examples, as the model learns to adaptively focus on "robust features."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b74507b5758d5841
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Chain-of-Thought Pruning with Latent Informativeness Signals
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00699](https://arxiv.org/abs/2511.00699)  
 **Code**: Not open-sourced  
 **Area**: LLM Reasoning
-**Keywords**: inference-time scaling, chain-of-thought pruning, KL divergence, Best-of-N, reasoning efficiency
+**Keywords**: inference-time scaling, chain-of-thought pruning, KL divergence, Best-of-N, reasoning efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/)  
 
 ## TL;DR
 This paper proposes KAPPA (KL-Adjusted Pruned Path Algorithm), which progressively prunes reasoning branches in Best-of-N sampling using three training-free signals — KL divergence, confidence, and entropy — achieving up to 60% peak memory reduction and 90% token generation reduction while maintaining accuracy.

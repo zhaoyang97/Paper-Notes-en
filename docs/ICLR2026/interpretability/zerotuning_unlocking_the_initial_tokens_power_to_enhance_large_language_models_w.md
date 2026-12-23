@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: ef97df802afc413b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZeroTuning: Unlocking the Initial Token's Power to Enhance Large Language Models Without Training
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: ef97df802afc413b
 - **Code**: [https://anonymous.4open.science/r/ZeroTuning](https://anonymous.4open.science/r/ZeroTuning)
 - **Area**: Interpretability
 - **Keywords**: Attention tuning, initial token, attention sink, zero-training enhancement, head specificity
+- **Web**: [https://en.papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/](https://en.papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/)
 
 ## TL;DR
 ZeroTuning is proposed to enhance LLM performance across 15 datasets without training by applying head-specific scaling to the attention scores of the initial token (e.g., `<BOS>`), requiring only 4 lines of code modifications.

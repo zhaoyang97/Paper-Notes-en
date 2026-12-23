@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f7e86fc1e340deee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foresight Diffusion: Improving Sampling Consistency in Predictive Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9WJoD0iDig](https://openreview.net/forum?id=9WJoD0iDig)  
 **Area**: Diffusion Models  
-**Keywords**: Predictive Diffusion, Sampling Consistency, Condition Decoupling, Deterministic Predictor, Video Prediction
+**Keywords**: Predictive Diffusion, Sampling Consistency, Condition Decoupling, Deterministic Predictor, Video Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/](https://en.papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/)  
 
 ## TL;DR
 Addressing the issue that diffusion models applied to predictive learning suffer from high variance between samples and poor alignment with ground truth trajectories, ForeDiff decouples "condition understanding" from "target denoising" into two independent streams. It utilizes a pre-trained deterministic predictor to extract representations for guiding generation, simultaneously improving prediction accuracy and sampling consistency in robotic video prediction and scientific spatiotemporal forecasting.

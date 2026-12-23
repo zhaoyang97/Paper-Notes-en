@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 166d1ef896e13b40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaptionSmiths: Flexibly Controlling Language Pattern in Image Captioning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.01409](https://arxiv.org/abs/2507.01409)  
 **Code**: [https://github.com/omron-sinicx/captionsmiths](https://github.com/omron-sinicx/captionsmiths)  
 **Area**: Multimodal / VLM
-**Keywords**: image captioning, controllable generation, continuous conditioning, vision-language models, language pattern control
+**Keywords**: image captioning, controllable generation, continuous conditioning, vision-language models, language pattern control  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/](https://en.papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/)  
 
 ## TL;DR
 CaptionSmiths is a framework that enables slider-style flexible control over three caption attributes — length, descriptiveness, and lexical uniqueness — via continuous scalar interpolation rather than discrete clustering. Trained jointly on multiple datasets, it achieves more precise attribute control and higher lexical alignment quality than baselines.

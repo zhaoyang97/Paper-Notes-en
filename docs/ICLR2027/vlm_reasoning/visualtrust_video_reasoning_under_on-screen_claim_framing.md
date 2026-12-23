@@ -15,6 +15,9 @@ content_hash: a4aaec780133ad99
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisualTrust: Video Reasoning under On-Screen Claim Framing
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=eHZTS0CUu4](https://openreview.net/forum?id=eHZTS0CUu4)  
 **Code**: [https://github.com/huachao0124/VisualTrust](https://github.com/huachao0124/VisualTrust)  
 **Area**: VLM Reasoning  
-**Keywords**: Video Multimodal Reasoning, On-Screen Claim Framing, Modality Arbitration, Counterfactual Benchmark, Training-Free Agent
+**Keywords**: Video Multimodal Reasoning, On-Screen Claim Framing, Modality Arbitration, Counterfactual Benchmark, Training-Free Agent  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/](https://en.papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/)  
 
 ## TL;DR
 This paper identifies "claim deference"—video MLLMs letting misleading on-screen claims override conflicting visual evidence—introduces the 5,063-case three-condition counterfactual benchmark VisualTrust, and proposes DEAR, a training-free agent that decouples evidence arbitration and selective media blinding from reading to raise misleading-claim accuracy from 47.2–64.0% to 81.8–85.2% while cutting trap-answer selection from 34.4–50.8% to 11.6–15.0%.

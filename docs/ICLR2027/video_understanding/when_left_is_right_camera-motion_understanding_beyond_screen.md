@@ -14,6 +14,9 @@ content_hash: 6b463a7b9065ec65
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Left Is Right? Camera-Motion Understanding beyond Screen
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=X3rhwUJdfD](https://openreview.net/forum?id=X3rhwUJdfD)  
 **Paper**: [https://3dagentworld.github.io/CameraVLM/](https://3dagentworld.github.io/CameraVLM/)  
 **Area**: Video Understanding  
-**Keywords**: Camera-Motion Understanding, Video Vision-Language Model, Camera Pose, Point Tracking, State-Language Alignment
+**Keywords**: Camera-Motion Understanding, Video Vision-Language Model, Camera Pose, Point Tracking, State-Language Alignment  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/](https://en.papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/)  
 
 ## TL;DR
 This paper introduces **CameraVLM**, a 9B video vision-language model that combines pose-grounded camera tokens (off-screen 3D motion) with trajectory-grounded flow tokens (on-screen subject/background motion) through two-stage state-language alignment, outperforming all open-source and specialized baselines across three camera-motion benchmarks while matching or surpassing GPT-6 Astra and human viewers.

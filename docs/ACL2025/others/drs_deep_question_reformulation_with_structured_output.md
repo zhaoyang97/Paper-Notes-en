@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 74241c160260d513
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/drs_deep_question_reformulation_with_structured_output/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/drs_deep_question_reformulation_with_structured_output/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRS: Deep Question Reformulation With Structured Output
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.17993](https://arxiv.org/abs/2411.17993)  
 **Code**: [Yes](https://github.com/Lizhecheng02/DRS)  
 **Area**: Others  
-**Keywords**: Question Reformulation, Unanswerable Questions, DFS Search, Structured Output, Zero-Shot Methods
+**Keywords**: Question Reformulation, Unanswerable Questions, DFS Search, Structured Output, Zero-Shot Methods  
+**Web**: [https://en.papernotes.org/ACL2025/others/drs_deep_question_reformulation_with_structured_output/](https://en.papernotes.org/ACL2025/others/drs_deep_question_reformulation_with_structured_output/)  
 
 ## TL;DR
 

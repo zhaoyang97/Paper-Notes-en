@@ -16,13 +16,17 @@ date: 2026-11-10
 content_hash: c89f9541c91b841c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Popular but Wrong: Understanding and Mitigating LLM Overconfidence through Knowledge Popularity
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1231/)  
 **Code**: [https://github.com/shiyuni2000/PopCalib](https://github.com/shiyuni2000/PopCalib)  
 **Area**: Model Compression  
-**Keywords**: Knowledge Popularity, Probabilistic Confidence Calibration, LLM Overconfidence, Hallucination Mitigation, Entity Co-occurrence
+**Keywords**: Knowledge Popularity, Probabilistic Confidence Calibration, LLM Overconfidence, Hallucination Mitigation, Entity Co-occurrence  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/](https://en.papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/)  
 
 ## TL;DR
 This paper investigates the root cause of LLM overconfidence in factual question answering through the lens of knowledge popularity, revealing that hallucinated answers systematically drift toward globally popular or frequently co-occurring entities, and introduces a lightweight popularity-aware MLP calibrator that slashes average confidence on incorrect answers from 0.765 to 0.254 while reducing Expected Calibration Error (ECE) from 0.356 to 0.050.

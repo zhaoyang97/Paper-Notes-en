@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 7c4e2b1a8f903e5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/ts_icl_a_flexible_time_indexed_foundation_model_for_tim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/ts_icl_a_flexible_time_indexed_foundation_model_for_tim/) for clean math rendering, diagrams, and cross-venue search.
+
 # TS-ICL: A Flexible Time-Indexed Foundation Model for Time Series via In-Context Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.05878](https://arxiv.org/abs/2606.05878)  
 **Code**: [https://github.com/EDF-Lab/ts-icl](https://github.com/EDF-Lab/ts-icl)  
 **Area**: Time Series  
-**Keywords**: Time Series Foundation Model, In-Context Learning, Time-Indexed Regression, Structural Causal Model, Missing Value Imputation
+**Keywords**: Time Series Foundation Model, In-Context Learning, Time-Indexed Regression, Structural Causal Model, Missing Value Imputation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/ts_icl_a_flexible_time_indexed_foundation_model_for_tim/](https://en.papernotes.org/NeurIPS2026/time_series/ts_icl_a_flexible_time_indexed_foundation_model_for_tim/)  
 
 ## TL;DR
 TS-ICL reformulates time series forecasting and imputation as continuous timestamp-aligned in-context regression, combining a DAG-based causal synthetic prior with an encoder–regressor architecture to achieve state-of-the-art zero-shot imputation and robust covariate-aware forecasting.

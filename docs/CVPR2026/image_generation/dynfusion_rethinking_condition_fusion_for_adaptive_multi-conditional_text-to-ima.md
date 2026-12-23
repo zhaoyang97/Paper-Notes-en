@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d24eb67163cfedb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynFusion: Rethinking Condition Fusion for Adaptive Multi-Conditional Text-to-Image Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d24eb67163cfedb0
 **Code**: None (Repository not public)  
 **Area**: Diffusion Models / Controllable Generation  
 **Keywords**: Multi-conditional controllable generation, condition fusion, dynamic gating, DiT, FLUX  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/](https://en.papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/)  
 
 ## TL;DR
 DynFusion inserts a lightweight gating module, CAM, into each MMDiT block of the DiT architecture. This allows the model to autonomously decide which visual conditions (depth, edge, subject, background, etc.) to activate based on the "current denoising step, task, and injection position." By replacing static "blind stacking of all conditions" with dynamic sparse fusion, it simultaneously achieves better FID, controllability, and reduced inference FLOPs (Subject-Insertion FID 5.14→4.53, FLOPs 16.21T→7.76T).

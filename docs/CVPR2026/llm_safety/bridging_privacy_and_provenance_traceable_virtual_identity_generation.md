@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d6a6dc287d086bf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Privacy and Provenance: Traceable Virtual Identity Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d6a6dc287d086bf9
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Virtual Identity, Face Anonymization, Digital Watermarking, Traceability, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/](https://en.papernotes.org/CVPR2026/llm_safety/bridging_privacy_and_provenance_traceable_virtual_identity_generation/)  
 
 ## TL;DR
 This paper proposes a diffusion-based framework to generate "stable, reproducible, yet unrecognizable" virtual faces for users. By embedding a 128-bit invisible watermark as an identity fingerprint during generation, users can verify "this virtual face belongs to me" with a secret key without exposing their real faces, simultaneously achieving anonymity and traceability.

@@ -9,13 +9,18 @@ tags:
 date: 2026-05-08
 content_hash: 504b43a11a92bf2e
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/transitive_rl_value_learning_via_divide_and_conquer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/transitive_rl_value_learning_via_divide_and_conquer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transitive RL: Value Learning via Divide and Conquer
 
 **Conference**: ICLR 2026
 **arXiv**: [2510.22512](https://arxiv.org/abs/2510.22512)<br>
 **Code**: None<br>
 **Area**: Reinforcement Learning / Goal-Conditioned RL
-**Keywords**: Divide and Conquer, Value Function Learning, Offline RL, Goal-Conditioned Reinforcement Learning, Triangle Inequality
+**Keywords**: Divide and Conquer, Value Function Learning, Offline RL, Goal-Conditioned Reinforcement Learning, Triangle Inequality  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/transitive_rl_value_learning_via_divide_and_conquer/](https://en.papernotes.org/ICLR2026/reinforcement_learning/transitive_rl_value_learning_via_divide_and_conquer/)  
 
 ## TL;DR
 

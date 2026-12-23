@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6734249902a8ad3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/soundit_geo-contextual_soundscape-to-landscape_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/soundit_geo-contextual_soundscape-to-landscape_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SounDiT: Geo-Contextual Soundscape-to-Landscape Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SounDiT_Geo-Contextual_Soundscape-to-Landscape_Generation_CVPR_2026_paper.html)  
 **Code**: Project Page https://gisense.github.io/SounDiT-Page/  
 **Area**: Diffusion Models / Image Generation / Cross-Modal Generation  
-**Keywords**: Soundscape-to-Landscape Generation, Audio-to-Image, Diffusion Transformer, Mixture of Experts, Geographic Context
+**Keywords**: Soundscape-to-Landscape Generation, Audio-to-Image, Diffusion Transformer, Mixture of Experts, Geographic Context  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/soundit_geo-contextual_soundscape-to-landscape_generation/](https://en.papernotes.org/CVPR2026/image_generation/soundit_geo-contextual_soundscape-to-landscape_generation/)  
 
 ## TL;DR
 This paper proposes a new task, "Geo-Contextual Soundscape-to-Landscape Generation" (GeoS2L)—synthesizing geographically realistic landscape images from environmental soundscapes (rather than individual physical sound-producing objects). To support this, the authors construct two large-scale paired soundscape-landscape datasets (SoundingSVI with 169K pairs and SonicUrban with 237K pairs), design a SounDiT model that injects both soundscape and scene context into a DiT backbone, and introduce a Place Similarity Score (PSS) evaluation framework to measure "geographic consistency." SounDiT significantly outperforms existing audio-to-image methods on metrics such as FID (reducing FID from 34 to 16, and 41 to 11).

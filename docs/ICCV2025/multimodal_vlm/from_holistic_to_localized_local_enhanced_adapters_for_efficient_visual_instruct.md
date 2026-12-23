@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5c19a786aaf6ada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/from_holistic_to_localized_local_enhanced_adapters_for_efficient_visual_instruct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/from_holistic_to_localized_local_enhanced_adapters_for_efficient_visual_instruct/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Holistic to Localized: Local Enhanced Adapters for Efficient Visual Instruction Fine-Tuning
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.12787](https://arxiv.org/abs/2411.12787)  
 **Code**: [https://github.com/pengkun-jiao/Dual-LoRA](https://github.com/pengkun-jiao/Dual-LoRA)  
 **Area**: Multimodal VLM
-**Keywords**: Dual-LoRA, LoRA-MoE, Visual Cue Enhancement, Data Conflict, Efficient Instruction Fine-Tuning
+**Keywords**: Dual-LoRA, LoRA-MoE, Visual Cue Enhancement, Data Conflict, Efficient Instruction Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/from_holistic_to_localized_local_enhanced_adapters_for_efficient_visual_instruct/](https://en.papernotes.org/ICCV2025/multimodal_vlm/from_holistic_to_localized_local_enhanced_adapters_for_efficient_visual_instruct/)  
 
 ## TL;DR
 

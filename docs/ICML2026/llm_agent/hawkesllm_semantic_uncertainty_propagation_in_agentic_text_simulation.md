@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4459d40e30dd282d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HawkesLLM: Semantic Uncertainty Propagation in Agentic Text Simulation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23043](https://arxiv.org/abs/2605.23043)  
 **Code**: To be confirmed  
 **Area**: LLM Agent / Text Simulation / Uncertainty  
-**Keywords**: Hawkes Process, Semantic Uncertainty, Agentic Text Simulation, Cascading Generation, Memory Selection
+**Keywords**: Hawkes Process, Semantic Uncertainty, Agentic Text Simulation, Cascading Generation, Memory Selection  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/](https://en.papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/)  
 
 ## TL;DR
 HawkesLLM grafts a multivariate Hawkes point process onto the LLM agent text simulation loop: Hawkes is responsible for scheduling "when and which node generates" as well as "which historical node outputs to use as compressed memory." LLMs are only responsible for verbalizing the selected memory into the next event. This approach achieves late-stage semantic alignment that increases over time under compact prompt budgets on GDELT Artemis II news cascades.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3e1704614790c11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency Matching in Spiking Neural Networks for mmWave Sensing
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09983](https://arxiv.org/abs/2605.09983)  
 **Code**: [GitHub](https://github.com/yudi-mars/Soul)  
 **Area**: Safety  
-**Keywords**: LIF neuron, IIR low-pass filtering, mmWave sensing, discriminative spectrum, neural dynamics-data alignment
+**Keywords**: LIF neuron, IIR low-pass filtering, mmWave sensing, discriminative spectrum, neural dynamics-data alignment  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/](https://en.papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/)  
 
 ## TL;DR
 This work proves from a "mechanism-data alignment" perspective that LIF spiking neurons are equivalent to first-order IIR low-pass filters. It proposes setting the membrane decay coefficient $\beta$ according to the discriminative spectrum of mmWave signals, enabling the SNN to achieve an average accuracy improvement of 6.22% and a theoretical energy reduction of 3.64× compared to ANNs across four common mmWave datasets.

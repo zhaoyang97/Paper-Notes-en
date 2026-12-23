@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 63b128d780d8465d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Oracle-Efficient Hybrid Online Learning with Constrained Adversaries
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AKUSUkWj6p](https://openreview.net/forum?id=AKUSUkWj6p)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Online Learning  
-**Keywords**: Hybrid online learning, oracle efficient, Rademacher complexity, Frank-Wolfe, stochastic zero-sum games
+**Keywords**: Hybrid online learning, oracle efficient, Rademacher complexity, Frank-Wolfe, stochastic zero-sum games  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/](https://en.papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/)  
 
 ## TL;DR
 This paper investigates the "i.i.d. features, adversarial labels" hybrid online learning problem. By imposing a structural constraint on the adversary—requiring label functions to be chosen from a fixed function class $R$—the authors design an algorithm that runs using only a linear optimization oracle. The regret scales with the Rademacher complexity of the composite class $\ell\circ(H\times R)$, marking the first instance of simultaneously achieving statistical near-optimality and computational efficiency in this specific setting.

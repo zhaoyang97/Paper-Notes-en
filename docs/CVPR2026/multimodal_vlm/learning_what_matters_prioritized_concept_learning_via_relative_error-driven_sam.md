@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84a35f4efd497713
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning What Matters: Prioritized Concept Learning via Relative Error-driven Sample Selection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.01085](https://arxiv.org/abs/2506.01085)  
 **Code**: [https://mylittlechange.github.io/PROGRESS_web/](https://mylittlechange.github.io/PROGRESS_web/)  
 **Area**: Multimodal VLM  
-**Keywords**: Data-efficient learning, Instruction tuning, Curriculum learning, VLM training, Sample selection
+**Keywords**: Data-efficient learning, Instruction tuning, Curriculum learning, VLM training, Sample selection  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/)  
 
 ## TL;DR
 The PROGRESS framework is proposed to dynamically select the most informative training samples by tracking the VLM's learning progress on automatically discovered multimodal concept clusters. Using only 16-20% of labeled data, it achieves 99-100% of full-data performance with a shorter total training time.

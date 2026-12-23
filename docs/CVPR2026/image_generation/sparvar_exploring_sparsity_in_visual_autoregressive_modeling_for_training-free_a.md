@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29ce9082699481af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/sparvar_exploring_sparsity_in_visual_autoregressive_modeling_for_training-free_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/sparvar_exploring_sparsity_in_visual_autoregressive_modeling_for_training-free_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparVAR: Exploring Sparsity in Visual Autoregressive Modeling for Training-Free Acceleration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.04361](https://arxiv.org/abs/2602.04361)  
 **Code**: [SparVAR](https://github.com/AnyLLM/SparVAR)  
 **Area**: Image Generation  
-**Keywords**: Visual AutoRegressive, Sparse Attention, Training-Free Acceleration, Cross-Scale Sparsity, KV Cache
+**Keywords**: Visual AutoRegressive, Sparse Attention, Training-Free Acceleration, Cross-Scale Sparsity, KV Cache  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/sparvar_exploring_sparsity_in_visual_autoregressive_modeling_for_training-free_a/](https://en.papernotes.org/CVPR2026/image_generation/sparvar_exploring_sparsity_in_visual_autoregressive_modeling_for_training-free_a/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ tags:
   - "evidence-based medicine"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can AI Agents Synthesize Scientific Conclusions?
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=mWOGkdnMZp](https://openreview.net/forum?id=mWOGkdnMZp)  
 **Code**: [https://github.com/hayoungjungg/SciConBench](https://github.com/hayoungjungg/SciConBench)  
 **Area**: LLM Agent  
-**Keywords**: scientific conclusion synthesis, AI agent evaluation, benchmark leakage mitigation, factual precision and recall, evidence-based medicine
+**Keywords**: scientific conclusion synthesis, AI agent evaluation, benchmark leakage mitigation, factual precision and recall, evidence-based medicine  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/](https://en.papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/)  
 
 ## TL;DR
 This paper introduces SciConBench, a large-scale live benchmark of 9.11K systematic review QA pairs, SciConHarness, a clean-room evaluation harness that intercepts ground-truth references, and an expert-aligned atomic-fact evaluation pipeline, evaluating 8 frontier models and deep research agents to reveal that the state-of-the-art system achieves only a factual F1 of 0.337 under clean-room conditions.

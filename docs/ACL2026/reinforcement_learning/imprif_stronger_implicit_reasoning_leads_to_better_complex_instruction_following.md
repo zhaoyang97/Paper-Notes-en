@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9e6dd9d11c3aaef8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/imprif_stronger_implicit_reasoning_leads_to_better_complex_instruction_following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/imprif_stronger_implicit_reasoning_leads_to_better_complex_instruction_following/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImpRIF: Stronger Implicit Reasoning Leads to Better Complex Instruction Following
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.21228](https://arxiv.org/abs/2602.21228)  
 **Code**: None  
 **Area**: Instruction Following / LLM Reasoning  
-**Keywords**: Complex Instruction Following, Implicit Reasoning, Reasoning Graph, Process Verification, Reinforcement Learning
+**Keywords**: Complex Instruction Following, Implicit Reasoning, Reasoning Graph, Process Verification, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/imprif_stronger_implicit_reasoning_leads_to_better_complex_instruction_following/](https://en.papernotes.org/ACL2026/reinforcement_learning/imprif_stronger_implicit_reasoning_leads_to_better_complex_instruction_following/)  
 
 ## TL;DR
 

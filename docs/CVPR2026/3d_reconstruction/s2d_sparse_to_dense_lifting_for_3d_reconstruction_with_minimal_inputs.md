@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 107f65ac4af7369f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2D: Sparse to Dense Lifting for 3D Reconstruction with Minimal Inputs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_S2D_Sparse_to_Dense_Lifting_for_3D_Reconstruction_with_Minimal_CVPR_2026_paper.html)  
 **Code**: https://george-attano.github.io/S2D (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3DGS, Sparse-view Reconstruction, Single-step Diffusion, Artifact Removal, Point Cloud Guidance
+**Keywords**: 3DGS, Sparse-view Reconstruction, Single-step Diffusion, Artifact Removal, Point Cloud Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/](https://en.papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/)  
 
 ## TL;DR
 S2D bridges "sparse point clouds" and "3D Gaussian Splatting" (3DGS) representations: it utilizes a point-cloud-guided single-step diffusion refiner to clean artifacts in novel views rendered from sparse inputs, paired with a reconstruction strategy featuring random sample dropping and weighted gradients to stabilize optimization. This allows high-quality, 3D-consistent 3DGS reconstruction from minimal inputs (e.g., 1 image for $30^\circ$ coverage, $<10$ images for $180^\circ+$).

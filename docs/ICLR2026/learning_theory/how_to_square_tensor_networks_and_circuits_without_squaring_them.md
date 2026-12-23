@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 3a47a60c1f463c7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Square Tensor Networks and Circuits Without Squaring Them
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 3a47a60c1f463c7d
 **Code**: Open sourced (provided in the Reproducibility Statement)  
 **Area**: Learning Theory / Probabilistic Circuits / Tensor Networks  
 **Keywords**: Squared Probabilistic Circuits, Tensor Networks, Orthogonality, Unitary Parameterization, Marginalization, Born machine  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/](https://en.papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/)  
 
 ## TL;DR
 By unifying "orthogonality" in tensor network canonical forms and "determinism" in circuits into a new family of structural properties (orthogonality/unitarity), the normalization and marginalization of squared probabilistic circuits (squared PC) are reduced from $O(|c|^2)$ to $O(|c|)$. This enables efficient marginalization of "non-structurally decomposable" squared circuits for the first time—without actually materializing the squared circuit expansion.

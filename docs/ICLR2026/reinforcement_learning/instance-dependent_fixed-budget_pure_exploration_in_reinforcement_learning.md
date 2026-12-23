@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 6e4cc1993d15874c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/instance-dependent_fixed-budget_pure_exploration_in_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/instance-dependent_fixed-budget_pure_exploration_in_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instance-Dependent Fixed-Budget Pure Exploration in Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 6e4cc1993d15874c
 **Code**: Not open-sourced (Purely theoretical work)  
 **Area**: Reinforcement Learning / Learning Theory (Pure Exploration, Policy Identification)  
 **Keywords**: fixed-budget, pure exploration, policy identification, instance-dependent, $\epsilon$-uniform guarantee, multiple bandit, reward-free exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/instance-dependent_fixed-budget_pure_exploration_in_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/instance-dependent_fixed-budget_pure_exploration_in_reinforcement_learning/)  
 
 ## TL;DR
 This paper conducts the first study on the fixed-budget pure exploration problem in MDPs and proposes the BREA algorithm. By taking only the interaction budget $B$ as input, it provides an instance-dependent "$\epsilon$-uniform" failure probability upper bound (valid for all precision levels $\epsilon$ exceeding a budget-related threshold), liberating policy identification from the PAC paradigm that requires pre-specifying precision $\epsilon$ and confidence $\delta$.

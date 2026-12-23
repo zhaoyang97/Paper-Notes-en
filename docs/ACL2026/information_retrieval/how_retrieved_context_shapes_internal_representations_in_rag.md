@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d967d1f598b3b70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/how_retrieved_context_shapes_internal_representations_in_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/how_retrieved_context_shapes_internal_representations_in_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Retrieved Context Shapes Internal Representations in RAG
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2602.20091](https://arxiv.org/abs/2602.20091)  
 **Code**: None  
 **Area**: Information Retrieval / RAG  
-**Keywords**: Retrieval-Augmented Generation, Hidden Representations, Representation Drift, Knowledge Conflict, Interpretability
+**Keywords**: Retrieval-Augmented Generation, Hidden Representations, Representation Drift, Knowledge Conflict, Interpretability  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/how_retrieved_context_shapes_internal_representations_in_rag/](https://en.papernotes.org/ACL2026/information_retrieval/how_retrieved_context_shapes_internal_representations_in_rag/)  
 
 ## TL;DR
 

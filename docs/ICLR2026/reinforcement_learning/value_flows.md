@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8b1fe32e03dd5c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/value_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/value_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Value Flows
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.07650](https://arxiv.org/abs/2510.07650)  
 **Code**: [GitHub](https://github.com/chongyi-zheng/value-flows)  
 **Area**: Reinforcement Learning / Distributional RL / Generative Models  
-**Keywords**: distributional RL, flow matching, return distribution, uncertainty quantification, OGBench
+**Keywords**: distributional RL, flow matching, return distribution, uncertainty quantification, OGBench  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/value_flows/](https://en.papernotes.org/ICLR2026/reinforcement_learning/value_flows/)  
 
 ## TL;DR
 Value Flows introduces flow matching to distributional RL for the first time by learning a vector field where the generated probability density paths automatically satisfy the distributional Bellman equation. By efficiently estimating return variance via a flow derivative ODE, it enables confidence-weighted prioritized learning, achieving a 1.3× average success rate improvement on 62 OGBench tasks and over 3× better return distribution estimation accuracy than C51/CODAC.

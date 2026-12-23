@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a6f51b7c59373475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/from_panel_to_pixel_zoom-in_vision-language_pretraining_from_biomedical_scientif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/from_panel_to_pixel_zoom-in_vision-language_pretraining_from_biomedical_scientif/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Panel to Pixel: Zoom-In Vision-Language Pretraining from Biomedical Scientific Literature
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a6f51b7c59373475
 **Code**: Not released  
 **Area**: Medical Imaging / Multi-modal VLM  
 **Keywords**: Biomedical Vision-Language Pretraining, Hierarchical Supervision, Panel Deconstruction, Region-level Alignment, Data Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/from_panel_to_pixel_zoom-in_vision-language_pretraining_from_biomedical_scientif/](https://en.papernotes.org/CVPR2026/medical_imaging/from_panel_to_pixel_zoom-in_vision-language_pretraining_from_biomedical_scientif/)  
 
 ## TL;DR
 Addressing the issue that biomedical literature figures are typically composite images containing multiple panels and annotated arrows, whereas existing VLP methods compress the entire figure into a single coarse image-text pair, this paper proposes the Panel2Patch data pipeline. It utilizes off-the-shelf LVLMs to automatically decompose literature figures into three levels of aligned image-text pairs: "Global-Panel-Region." Combined with a zoom-in pretraining framework featuring cross-layer message passing, the method achieves SOTA on multiple biomedical benchmarks using only 1/6 of the data compared to previous works.

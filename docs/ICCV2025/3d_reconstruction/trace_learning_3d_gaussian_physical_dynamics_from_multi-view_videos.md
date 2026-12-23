@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 3c0c6a6aa5d51a33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/trace_learning_3d_gaussian_physical_dynamics_from_multi-view_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/trace_learning_3d_gaussian_physical_dynamics_from_multi-view_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: Learning 3D Gaussian Physical Dynamics from Multi-view Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.09811](https://arxiv.org/abs/2508.09811)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, physical dynamics learning, future frame extrapolation, translational-rotational dynamical systems, dynamic scene reconstruction
+**Keywords**: 3D Gaussian Splatting, physical dynamics learning, future frame extrapolation, translational-rotational dynamical systems, dynamic scene reconstruction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/trace_learning_3d_gaussian_physical_dynamics_from_multi-view_videos/](https://en.papernotes.org/ICCV2025/3d_reconstruction/trace_learning_3d_gaussian_physical_dynamics_from_multi-view_videos/)  
 
 ## TL;DR
 

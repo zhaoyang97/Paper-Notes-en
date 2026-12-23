@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7649e9ace5ea615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/adaptive_dual_uncertainty_optimization_boosting_monocular_3d_object_detection_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/adaptive_dual_uncertainty_optimization_boosting_monocular_3d_object_detection_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Dual Uncertainty Optimization: Boosting Monocular 3D Object Detection under Test-Time Shifts
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.20488](https://arxiv.org/abs/2508.20488)  
 **Code**: [GitHub](https://github.com/hzcar/DUO)  
 **Area**: Autonomous Driving
-**Keywords**: Monocular 3D Detection, Test-Time Adaptation, Uncertainty Optimization, Domain Shift, Convex Optimization
+**Keywords**: Monocular 3D Detection, Test-Time Adaptation, Uncertainty Optimization, Domain Shift, Convex Optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/adaptive_dual_uncertainty_optimization_boosting_monocular_3d_object_detection_un/](https://en.papernotes.org/ICCV2025/autonomous_driving/adaptive_dual_uncertainty_optimization_boosting_monocular_3d_object_detection_un/)  
 
 ## TL;DR
 

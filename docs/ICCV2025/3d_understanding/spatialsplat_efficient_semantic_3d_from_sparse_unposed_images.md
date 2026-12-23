@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: badf1cfeb58e286d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialSplat: Efficient Semantic 3D from Sparse Unposed Images
 
 **Conference**: ICCV 2025  
 **arXiv**: [2505.23044](https://arxiv.org/abs/2505.23044)  
 **Code**: [GitHub](https://github.com/shengyu724/SpatialSplat)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Semantic 3DGS, Feed-forward Reconstruction, Unposed Images, Dual-field Architecture, Gaussian Selection
+**Keywords**: Semantic 3DGS, Feed-forward Reconstruction, Unposed Images, Dual-field Architecture, Gaussian Selection  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/](https://en.papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 42b57c3fc234f859
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Energy Waveify and Redistribution for Test-Time Adaptation: A Control System Perspective
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 42b57c3fc234f859
 **Code**: https://github.com/wongzbb/APT  
 **Area**: Self-Supervised Learning / Test-Time Adaptation (TTA)  
 **Keywords**: Test-Time Adaptation, Energy-Based Models, Wave Equation, Control Systems, Probability Current Conservation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/](https://en.papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/)  
 
 ## TL;DR
 This paper reparameterizes the classifier's output "energy" as a complex-valued wave (amplitude = energy uncertainty, phase = evolution direction), and uses the wave equation plus probability current conservation from control systems to guide the smooth flow of test sample energy from high-energy to low-energy regions. This achieves test-time adaptation (TTA) **without any MCMC/Langevin sampling or access to source domain data**. The adaptation time is only 1/3 to 1/7 of the top-3 baselines, while achieving comprehensive state-of-the-art (SOTA) accuracy.

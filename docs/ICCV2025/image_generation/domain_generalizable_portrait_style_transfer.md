@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 629a2360f6b83b52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/domain_generalizable_portrait_style_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/domain_generalizable_portrait_style_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain Generalizable Portrait Style Transfer
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04243](https://arxiv.org/abs/2507.04243)  
 **Code**: [https://github.com/wangxb29/DGPST](https://github.com/wangxb29/DGPST)  
 **Area**: Image Style Transfer / Diffusion Models
-**Keywords**: Portrait Style Transfer, Semantic Correspondence, Wavelet Transform, Diffusion Model, Cross-Domain Generalization
+**Keywords**: Portrait Style Transfer, Semantic Correspondence, Wavelet Transform, Diffusion Model, Cross-Domain Generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/domain_generalizable_portrait_style_transfer/](https://en.papernotes.org/ICCV2025/image_generation/domain_generalizable_portrait_style_transfer/)  
 
 ## TL;DR
 DGPST proposes a diffusion-based portrait style transfer framework that establishes cross-domain dense semantic correspondences via a semantic adapter to warp the reference image, employs AdaIN-Wavelet Transform for latent space initialization to balance stylization and content preservation, and generates final results through a dual-conditional diffusion model combining ControlNet (high-frequency structural guidance) and a style adapter (style guidance). The model is trained solely on 30K real portrait photographs yet generalizes to diverse domains including photos, cartoons, sketches, and anime.

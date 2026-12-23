@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 47e8a3ac7f7bdd50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # DABO: Difficulty-Aware Bayesian Optimization with Diffusion-Learned Priors
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 47e8a3ac7f7bdd50
 **Code**: Not disclosed  
 **Area**: Bayesian Optimization / Hyperparameter Optimization  
 **Keywords**: Hyperparameter Optimization, Freeze-Thaw Bayesian Optimization, Difficulty-Aware, Conditional Diffusion Models, PFN Proxy Models  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/](https://en.papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/)  
 
 ## TL;DR
 DABO treats "optimization difficulty" as a first-class conditional variable throughout the entire freeze-thaw hyperparameter optimization (HPO) pipeline. By utilizing a three-level difficulty characterization and a conditional diffusion model to generate 1 million synthetic learning curves with difficulty labels, it trains a difficulty-aware PFN proxy and an adaptive acquisition function. DABO achieves an average regret reduction of 11–18% compared to the current SOTA (ifBO) across 75 tasks, with greater gains observed on harder tasks.

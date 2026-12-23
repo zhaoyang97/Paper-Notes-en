@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84807961f125a75b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolMATH: A Math Tool Benchmark for Realistic Long-Horizon Multi-Tool Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.21265](https://arxiv.org/abs/2602.21265)  
 **Code**: None  
 **Area**: LLM Agent / Tool Use Benchmarking  
-**Keywords**: Tool-call Evaluation, Long-Horizon Multi-Tool Reasoning, Distractor Tools, Tool-Missing Scenarios, Plan+ReAct
+**Keywords**: Tool-call Evaluation, Long-Horizon Multi-Tool Reasoning, Distractor Tools, Tool-Missing Scenarios, Plan+ReAct  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/)  
 
 ## TL;DR
 The authors construct the ToolMATH benchmark, containing 8K problems and 12K tools, by translating manual solution steps in the MATH dataset into "reusable Python tools with descriptions and type signatures." It covers long-horizon multi-tool compositions (hops 1-8+), controllable distractor similarity (5 levels × 4 densities), and tool-missing scenarios where "gold tools are entirely removed." Evaluations reveal that the dominant factor for model failure is reasoning itself rather than tool selection—thought errors account for over 90%, while distractors amplify early minor deviations into irreversible execution drift.

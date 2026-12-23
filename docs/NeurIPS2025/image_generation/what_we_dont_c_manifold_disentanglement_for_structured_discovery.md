@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7caf40b2ef050fb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # What We Don't C: Manifold Disentanglement for Structured Discovery
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.09433](https://arxiv.org/abs/2511.09433)  
 **Code**: Available  
 **Area**: Representation Learning, Flow Matching, Disentanglement
-**Keywords**: Manifold Disentanglement, Flow Matching, VAE, Classifier-Free Guidance, Structured Discovery
+**Keywords**: Manifold Disentanglement, Flow Matching, VAE, Classifier-Free Guidance, Structured Discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/](https://en.papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/)  
 
 ## TL;DR
 This paper proposes WWDC (What We Don't C), a method that employs conditionally guided latent flow matching to remove known information from existing VAE representations, enabling unknown features to be more readily discovered and accessed in the residual manifold, thus facilitating iterative scientific discovery.

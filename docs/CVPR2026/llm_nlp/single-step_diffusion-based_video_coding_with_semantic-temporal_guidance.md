@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f99ed7e0345fcfe0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single-step Diffusion-based Video Coding with Semantic-Temporal Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Single-step_Diffusion-based_Video_Coding_with_Semantic-Temporal_Guidance_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://onedc-codec.github.io/s2vc/) (Code not yet confirmed)  
 **Area**: Neural Video Compression / Diffusion Models / Low-Level Vision  
-**Keywords**: Neural Video Coding, Single-step Diffusion, Perceptual Compression, Semantic Guidance, Temporal Consistency
+**Keywords**: Neural Video Coding, Single-step Diffusion, Perceptual Compression, Semantic Guidance, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/](https://en.papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/)  
 
 ## TL;DR
 S2VC integrates a **single-step diffusion generator** into a conditional video coding framework. It replaces the text prompt with "Contextual Semantic Guidance (CSG)" extracted from the decoded feature buffer and utilizes "Temporal Consistency Guidance (TCG)" inserted into the U-Net for cross-frame alignment. It achieves SOTA perceptual quality at extremely low bitrates below 0.02 bpp, saving 51.62% bitrate on average (DISTS BD-Rate) compared to the previous generation of perceptual codecs.

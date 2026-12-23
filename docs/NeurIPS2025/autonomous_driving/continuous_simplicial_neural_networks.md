@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8b10ebefe277b28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/continuous_simplicial_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/continuous_simplicial_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Simplicial Neural Networks
 
 **Conference**: NEURIPS2025
 **arXiv**: [2503.12919](https://arxiv.org/abs/2503.12919)  
 **Code**: [ArefEinizade2/COSIMO](https://github.com/ArefEinizade2/COSIMO)  
 **Area**: Autonomous Driving
-**Keywords**: Simplicial Neural Networks, PDE, Over-smoothing, Hodge Laplacian, Topological Deep Learning
+**Keywords**: Simplicial Neural Networks, PDE, Over-smoothing, Hodge Laplacian, Topological Deep Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/continuous_simplicial_neural_networks/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/continuous_simplicial_neural_networks/)  
 
 ## TL;DR
 

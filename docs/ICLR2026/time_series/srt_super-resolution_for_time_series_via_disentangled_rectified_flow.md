@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9369678d23b91741
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRT: Super-Resolution for Time Series via Disentangled Rectified Flow
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I94Eg6cu7P](https://openreview.net/forum?id=I94Eg6cu7P)  
 **Code**: To be confirmed  
 **Area**: Time Series  
-**Keywords**: Time Series Super-Resolution, Rectified Flow, Sequence Disentanglement, Implicit Neural Representation, Zero-shot
+**Keywords**: Time Series Super-Resolution, Rectified Flow, Sequence Disentanglement, Implicit Neural Representation, Zero-shot  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/](https://en.papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/)  
 
 ## TL;DR
 SRT transfers the concepts of image super-resolution to time series: it first decomposes the low-resolution sequence into trend and seasonal components, aligns them to the target resolution using an Implicit Temporal Function (ITF), and then employs two rectified flow models with Cross-Resolution Attention to complement high-frequency details. It achieves SOTA on 9 datasets for both sampling-based and aggregation-based super-resolution tasks, requiring only 4-step sampling for inference.

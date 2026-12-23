@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a44365087ad78690
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/relightanyone_a_generalized_relightable_3d_gaussian_head_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/relightanyone_a_generalized_relightable_3d_gaussian_head_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # RelightAnyone: A Generalized Relightable 3D Gaussian Head Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_RelightAnyone_A_Generalized_Relightable_3D_Gaussian_Head_Model_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, head avatar, relightable, OLAT, self-supervised lighting alignment
+**Keywords**: 3D Gaussian Splatting, head avatar, relightable, OLAT, self-supervised lighting alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/relightanyone_a_generalized_relightable_3d_gaussian_head_model/](https://en.papernotes.org/CVPR2026/human_understanding/relightanyone_a_generalized_relightable_3d_gaussian_head_model/)  
 
 ## TL;DR
 RelightAnyone proposes a "two-stage" relightable 3D Gaussian head model: it first learns a cross-identity, full-on lit 3DGS avatar from large-scale, easily accessible "flat-lit multi-view facial data", and then trains a mapping network with a small amount of expensive OLAT data to translate the full-on lit Gaussian parameters into relightable RGCA physical reflectance parameters. This eliminates the need to acquire OLAT data for every new subject, enabling reconstruction and arbitrary relighting even from a single in-the-wild photo.

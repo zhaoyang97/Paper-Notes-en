@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6beec709d289ac1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/harmonic_dataset_distillation_for_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/harmonic_dataset_distillation_for_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harmonic Dataset Distillation for Time Series Forecasting
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.03760](https://arxiv.org/abs/2603.03760)  
 **Code**: None  
 **Area**: Time Series Forecasting / Dataset Distillation
-**Keywords**: Dataset Distillation, Time Series Forecasting, Frequency-Domain Optimization, Harmonic Matching, Cross-Architecture Generalization
+**Keywords**: Dataset Distillation, Time Series Forecasting, Frequency-Domain Optimization, Harmonic Matching, Cross-Architecture Generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/harmonic_dataset_distillation_for_time_series_forecasting/](https://en.papernotes.org/AAAI2026/time_series/harmonic_dataset_distillation_for_time_series_forecasting/)  
 
 ## TL;DR
 

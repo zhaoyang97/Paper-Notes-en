@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 42c536a87c69a2d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-Centric World Models from Few-Shot Annotations for Sample-Efficient Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 42c536a87c69a2d7
 **Project Page**: [https://oc-storm.weipuzhang.com](https://oc-storm.weipuzhang.com)  
 **Code**: See project page  
 **Area**: Reinforcement Learning / World Models / Sample-Efficient RL  
-**Keywords**: Object-centric representation, world models, model-based RL, few-shot annotation, video segmentation
+**Keywords**: Object-centric representation, world models, model-based RL, few-shot annotation, video segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/](https://en.papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/)  
 
 ## TL;DR
 OC-STORM utilizes frozen video segmentation foundation models (Cutie/SAM2) to extract compact vector features of decision-critical objects from minimal annotations (6–12 frames). By feeding these into a world model, it focuses modeling capacity on small but crucial objects, significantly outperforming the STORM baseline on Atari 100k and visually complex *Hollow Knight* boss fights, achieving SOTA-level sample efficiency.

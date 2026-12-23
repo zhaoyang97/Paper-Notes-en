@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 747990da7614ca8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/computational_biology/retrieve_to_explain_drug_target_identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/computational_biology/retrieve_to_explain_drug_target_identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieve to Explain: Evidence-driven Predictions for Explainable Drug Target Identification
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.04068](https://arxiv.org/abs/2402.04068)  
 **Area**: Computational Biology  
-**Keywords**: Retrieval-augmented prediction, Shapley value explanation, Drug target identification, Evidence attribution, Clinical trial prediction
+**Keywords**: Retrieval-augmented prediction, Shapley value explanation, Drug target identification, Evidence attribution, Clinical trial prediction  
+**Web**: [https://en.papernotes.org/ACL2025/computational_biology/retrieve_to_explain_drug_target_identification/](https://en.papernotes.org/ACL2025/computational_biology/retrieve_to_explain_drug_target_identification/)  
 
 ## TL;DR
 

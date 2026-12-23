@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb8291cac7d342fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/active_tabular_augmentation_via_policy-guided_diffusion_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/active_tabular_augmentation_via_policy-guided_diffusion_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Tabular Augmentation via Policy-Guided Diffusion Inpainting
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10315](https://arxiv.org/abs/2605.10315)  
 **Code**: https://github.com/oooranz/TAP  
 **Area**: Data Augmentation / Tabular Generation / Reinforcement Learning  
-**Keywords**: Tabular Data Augmentation, Diffusion Inpainting, Utility-driven Selection, Conservative Commitment, Fidelity-Utility Gap
+**Keywords**: Tabular Data Augmentation, Diffusion Inpainting, Utility-driven Selection, Conservative Commitment, Fidelity-Utility Gap  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/active_tabular_augmentation_via_policy-guided_diffusion_inpainting/](https://en.papernotes.org/ICML2026/model_compression/active_tabular_augmentation_via_policy-guided_diffusion_inpainting/)  
 
 ## TL;DR
 This paper formalizes the "fidelity-utility gap" in tabular augmentation (where generators optimize for distribution matching, yet augmentation value stems from low-density regions). It proposes the TAP algorithm, which utilizes diffusion inpainting for manifold-constrained proposals, policy-guided utility-aligned selection, and hard-constraint gating with conservative window commitment. On 7 real-world tabular datasets, it achieves up to a 15.6% improvement in classification accuracy and a 32% reduction in regression RMSE compared to baselines.

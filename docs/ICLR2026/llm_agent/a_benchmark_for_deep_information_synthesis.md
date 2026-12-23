@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9955415770d9b1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Benchmark for Deep Information Synthesis (DeepSynth)
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.21143](https://arxiv.org/abs/2602.21143)  
 **Code**: Available (Public data and code)  
 **Area**: Agent  
-**Keywords**: benchmark, information synthesis, deep research, multi-source reasoning, agent evaluation
+**Keywords**: benchmark, information synthesis, deep research, multi-source reasoning, agent evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/](https://en.papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/)  
 
 ## TL;DR
 The DeepSynth benchmark is proposed, containing 120 real-world information synthesis tasks across 7 domains and 67 countries (averaging 5.5 hours of human annotation per task). It requires agents to collect information from multiple webpages and perform structured reasoning. Currently, the strongest agent (o3-deep-research) only achieves 8.97 F1 / 17.5% LLM-Judge, revealing severe deficiencies in LLM agents regarding deep information synthesis.

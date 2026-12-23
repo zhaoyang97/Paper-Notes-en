@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bd04e2e41054af1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/optimal_welfare_in_noncooperative_network_formation_under_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/optimal_welfare_in_noncooperative_network_formation_under_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Welfare in Noncooperative Network Formation under Attack
 
 **Conference**: AAAI 2026
@@ -22,7 +25,8 @@ content_hash: bd04e2e41054af1b
 **Authors**: Natan Doubez, Pascal Lenzner, Marcus Wunderlich
 **Code**: Not available  
 **Area**: Others (Game Theory / Network Formation)
-**Keywords**: Network formation games, Nash equilibrium, social welfare, attack and immunization, game theory, Price of Anarchy
+**Keywords**: Network formation games, Nash equilibrium, social welfare, attack and immunization, game theory, Price of Anarchy  
+**Web**: [https://en.papernotes.org/AAAI2026/others/optimal_welfare_in_noncooperative_network_formation_under_attack/](https://en.papernotes.org/AAAI2026/others/optimal_welfare_in_noncooperative_network_formation_under_attack/)  
 
 ## TL;DR
 

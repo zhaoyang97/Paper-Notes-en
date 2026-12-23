@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 900c4c282a72c959
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/distilling_to_hybrid_attention_models_via_kl-guided_layer_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/distilling_to_hybrid_attention_models_via_kl-guided_layer_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling to Hybrid Attention Models via KL-Guided Layer Selection
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RzbsHcFqIf](https://openreview.net/forum?id=RzbsHcFqIf)  
 **Code**: https://github.com/fla-org/hybrid-distillation  
 **Area**: LLM Efficiency / Hybrid Attention / Knowledge Distillation  
-**Keywords**: Linear Attention, Hybrid Architecture, Cross-Architecture Distillation, Layer Selection, KL Divergence
+**Keywords**: Linear Attention, Hybrid Architecture, Cross-Architecture Distillation, Layer Selection, KL Divergence  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/distilling_to_hybrid_attention_models_via_kl-guided_layer_selection/](https://en.papernotes.org/ICLR2026/llm_efficiency/distilling_to_hybrid_attention_models_via_kl-guided_layer_selection/)  
 
 ## TL;DR
 When distilling a pre-trained softmax attention Transformer into a hybrid model with "few softmax layers + many linear attention layers," the importance of each layer is scored by temporarily restoring it to softmax and measuring the reduction in KL distillation loss. By greedily selecting the $K$ most critical layers to remain as softmax, the method significantly improves inference efficiency while maintaining long-context retrieval capabilities.

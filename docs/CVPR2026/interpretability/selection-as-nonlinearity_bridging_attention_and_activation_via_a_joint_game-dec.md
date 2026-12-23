@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a3ea8c952f55dd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/selection-as-nonlinearity_bridging_attention_and_activation_via_a_joint_game-dec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/selection-as-nonlinearity_bridging_attention_and_activation_via_a_joint_game-dec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selection-as-Nonlinearity: Bridging Attention and Activation via a Joint Game-Decision Lens for Interpretable, Discriminative Visual Representations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Selection-as-Nonlinearity_Bridging_Attention_and_Activation_via_a_Joint_Game-Decision_Lens_CVPR_2026_paper.html)  
 **Code**: https://github.com/SudongCAI/CSaN  
 **Area**: Interpretability / Vision Transformer  
-**Keywords**: Attention Mechanism, Activation Function, Weak Independence, Budget Allocation Game, Expressivity Compensation
+**Keywords**: Attention Mechanism, Activation Function, Weak Independence, Budget Allocation Game, Expressivity Compensation  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/selection-as-nonlinearity_bridging_attention_and_activation_via_a_joint_game-dec/](https://en.papernotes.org/CVPR2026/interpretability/selection-as-nonlinearity_bridging_attention_and_activation_via_a_joint_game-dec/)  
 
 ## TL;DR
 This paper proposes the SaN (Selection-as-Nonlinearity) perspective, reinterpreting attention as a "cooperative selection game driven by context-based scoring under unit budget constraints." It diagnoses the "weak-independence" phenomenon—where pure attention stacks significantly underperform when FFNs are removed—as a result of two structural tensions. Based on this, it designs a near-zero-overhead compensation module, CSaN (Layered Budget Calibration + Public-Private Collaborative Readout), enabling small-scale Swin/ViT/Hiera models to match or exceed the performance of counterparts twice their size on ImageNet.

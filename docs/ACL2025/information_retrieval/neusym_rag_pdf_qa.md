@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5514702ea6b89fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring for PDF Question Answering
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19754](https://arxiv.org/abs/2505.19754)  
 **Code**: [https://github.com/X-LANCE/NeuSym-RAG](https://github.com/X-LANCE/NeuSym-RAG)  
 **Area**: LLM Agent / RAG  
-**Keywords**: RAG, PDF QA, neural-symbolic retrieval, text-to-SQL, multiview chunking
+**Keywords**: RAG, PDF QA, neural-symbolic retrieval, text-to-SQL, multiview chunking  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/](https://en.papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/)  
 
 ## TL;DR
 NeuSym-RAG proposes a hybrid neural-symbolic retrieval framework that parses PDF documents through multiview chunking and simultaneously stores them into a relational database and a vector database. Under this framework, an LLM Agent iteratively interacts with the backends via executable actions (SQL queries, vector retrieval, viewing images, etc.), improving performance on academic paper QA by 17.3% compared to classic RAG.

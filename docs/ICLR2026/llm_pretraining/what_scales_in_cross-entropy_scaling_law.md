@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f227565b5af7f4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Scales in Cross-Entropy Scaling Law?
 
 **Conference**: ICLR 2026  
 **Paper**: Published as a conference paper at ICLR 2026  
 **Code**: https://github.com/yanjx2021/RethinkCE (Available)  
 **Area**: LLM Pre-training / Scaling Laws  
-**Keywords**: Scaling Laws, Cross-Entropy, Error-Entropy, Rank-based Error, Training Dynamics
+**Keywords**: Scaling Laws, Cross-Entropy, Error-Entropy, Rank-based Error, Training Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/](https://en.papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/)  
 
 ## TL;DR
 This paper precisely decomposes cross-entropy loss into three terms: "Error-Entropy + Self-Alignment + Confidence." Through experiments on 32 models spanning five orders of magnitude, it demonstrates that only the Error-Entropy consistently follows a power-law decay with model size. The other two terms remain largely invariant to scale—explaining why the cross-entropy scaling law is accurate for small models but tends to fail for ultra-large models.

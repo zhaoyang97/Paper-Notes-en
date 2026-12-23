@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 680274a0b6b2b2e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expert Pyramid Tuning: Efficient Parameter Fine-Tuning for Expertise-Driven Task Allocation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12577](https://arxiv.org/abs/2603.12577)  
 **Code**: [GitHub](https://anonymous.4open.science/r/EPT-B0E4)  
 **Area**: PEFT / Multi-Task Learning  
-**Keywords**: Parameter-Efficient Fine-Tuning, Mixture-of-Experts, LoRA, Multi-Scale Feature Pyramid, Task Embedding
+**Keywords**: Parameter-Efficient Fine-Tuning, Mixture-of-Experts, LoRA, Multi-Scale Feature Pyramid, Task Embedding  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/](https://en.papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/)  
 
 ## TL;DR
 Proposes Expert Pyramid Tuning (EPT), which introduces the concept of multi-scale feature pyramids from computer vision into LoRA-based MoE. By constructing experts with varying granularities through a shared meta-knowledge subspace and a deconvolutional pyramid projection mechanism, it achieves more efficient multi-task parameter fine-tuning.

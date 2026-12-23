@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87f4ccf5a6459887
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Reasoning for Steerable Pluralistic Value Alignment of Large Language Models
 
 **Conference**: NEURIPS2025
 **arXiv**: [2510.18526](https://arxiv.org/abs/2510.18526)  
 **Code**: To be confirmed  
 **Area**: Causal Inference
-**Keywords**: Value alignment, counterfactual reasoning, structural causal model, pluralistic values, LLM alignment
+**Keywords**: Value alignment, counterfactual reasoning, structural causal model, pluralistic values, LLM alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/](https://en.papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/)  
 
 ## TL;DR
 

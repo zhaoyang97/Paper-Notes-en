@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7cb509ec89f7d36c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACED: Transition-aware Regret Approximation with Co-learnability for Environment Design
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.19997](https://arxiv.org/abs/2506.19997)  
 **Code**: [https://github.com/Cho-Geonwoo/TRACED](https://github.com/Cho-Geonwoo/TRACED)  
 **Area**: Reinforcement Learning  
-**Keywords**: Unsupervised Environment Design, Curriculum Learning, Regret Approximation, Transition Prediction Error, Co-Learnability, Zero-shot Transfer
+**Keywords**: Unsupervised Environment Design, Curriculum Learning, Regret Approximation, Transition Prediction Error, Co-Learnability, Zero-shot Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/](https://en.papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/)  
 
 ## TL;DR
 TRACED improves regret approximation in Unsupervised Environment Design (UED) by incorporating transition prediction error (ATPL) alongside traditional PVL to capture dynamics model mismatch, and introduces Co-Learnability to measure transfer benefits between tasks. It outperforms all baselines at 10k updates compared to their 20k performance on MiniGrid and BipedalWalker.

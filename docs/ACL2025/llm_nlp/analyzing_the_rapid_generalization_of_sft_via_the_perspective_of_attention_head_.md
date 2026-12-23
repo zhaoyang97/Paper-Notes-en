@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a8d7f9bd7d87ec98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analyzing the Rapid Generalization of SFT via the Perspective of Attention Head Activation Patterns
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.15820](https://arxiv.org/abs/2409.15820)  
 **Area**: LLM / Fine-Tuning Mechanism Analysis  
-**Keywords**: Supervised Fine-Tuning, Attention Head Activation Patterns, Rapid Generalization, Complex Task Decomposition, Parameter-Efficient
+**Keywords**: Supervised Fine-Tuning, Attention Head Activation Patterns, Rapid Generalization, Complex Task Decomposition, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/](https://en.papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/)  
 
 ## TL;DR
 This paper, through a gradient-based analysis of attention head activation patterns, reveals three key mechanisms by which SFT enables LLMs to rapidly adapt to downstream tasks: selective activation of task-specific attention heads, the activation patterns of complex tasks being linear combinations of those of basic tasks, and the ability of a small number of samples to significantly alter activation patterns. Crucially, a practical strategy is proposed to leverage basic task data to facilitate the learning of complex tasks.

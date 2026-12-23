@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1030916fc580c8df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARS3R: Semantic Prior Alignment and Regularization for Sparse 3D Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.12592](https://arxiv.org/abs/2411.12592)  
 **Code**: [github](https://github.com/snldmt/SPARS3R)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse View Reconstruction, 3D Gaussian Splatting, Point Cloud Alignment, Semantic Segmentation, Novel View Synthesis
+**Keywords**: Sparse View Reconstruction, 3D Gaussian Splatting, Point Cloud Alignment, Semantic Segmentation, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/](https://en.papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: 18de505ebd417c0f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-WAM: Scaling the Context of World-Action Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.10528](https://arxiv.org/abs/2610.10528)  
 **OpenReview**: [https://openreview.net/forum?id=woSV2K2ZBG](https://openreview.net/forum?id=woSV2K2ZBG)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: World-Action Models, Context Scaling, Autoregressive Video Pretraining, Asynchronous Real-Time Control, Edge Quantization Acceleration
+**Keywords**: World-Action Models, Context Scaling, Autoregressive Video Pretraining, Asynchronous Real-Time Control, Edge Quantization Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/](https://en.papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/)  
 
 ## TL;DR
 Long-WAM is a model-system framework for scaling the visual history of causal World-Action Models under real-time control budgets, pairing robot-domain autoregressive video pretraining and causal-to-causal IDM adaptation with streaming causal VAE encoding and NVFP4 edge acceleration to boost RoboCasa GR-1 success from 63.3% to 78.7% (0.0 to 19.2 s context) while achieving 107.4 ms end-to-end chunk latency on RTX 5090.

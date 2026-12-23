@@ -14,13 +14,17 @@ content_hash: c9ffc297a890527b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Variational Synthesis
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35083](https://arxiv.org/abs/2609.35083)  
 **OpenReview**: [https://openreview.net/forum?id=mYDDvIglKc](https://openreview.net/forum?id=mYDDvIglKc)  
 **Area**: Computational Biology  
-**Keywords**: variational synthesis, DNA library design, post-training quantization, reverse KL fine-tuning, protein and regulatory element design
+**Keywords**: variational synthesis, DNA library design, post-training quantization, reverse KL fine-tuning, protein and regulatory element design  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/](https://en.papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/)  
 
 ## TL;DR
 This paper introduces Continuous Variational Synthesis (cVS), which trains unconstrained mixture models in continuous simplex space using forward-KL pretraining and variance-reduced reverse-KL fine-tuning before applying post-training quantization to meet synthesizer constraints, strictly advancing the quality-diversity Pareto frontier across enzymes, peptides, antibodies, and promoters while preserving performance in vitro.

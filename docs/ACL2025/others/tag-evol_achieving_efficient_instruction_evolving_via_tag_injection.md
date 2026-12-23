@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ebbd654fa87e198c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/tag-evol_achieving_efficient_instruction_evolving_via_tag_injection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/tag-evol_achieving_efficient_instruction_evolving_via_tag_injection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tag-Evol: Achieving Efficient Instruction Evolving via Tag Injection
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24165](https://arxiv.org/abs/2505.24165)  
 **Code**: Yes ([https://github.com/fghccv/TagEvol](https://github.com/fghccv/TagEvol))  
 **Area**: Others  
-**Keywords**: Instruction Evolution, Knowledge Tags, Tag Injection, Synthetic Data, Evol-Instruct
+**Keywords**: Instruction Evolution, Knowledge Tags, Tag Injection, Synthetic Data, Evol-Instruct  
+**Web**: [https://en.papernotes.org/ACL2025/others/tag-evol_achieving_efficient_instruction_evolving_via_tag_injection/](https://en.papernotes.org/ACL2025/others/tag-evol_achieving_efficient_instruction_evolving_via_tag_injection/)  
 
 ## TL;DR
 

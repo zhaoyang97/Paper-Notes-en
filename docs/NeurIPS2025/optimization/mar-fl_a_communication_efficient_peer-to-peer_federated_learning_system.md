@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d27f130403be65f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAR-FL: A Communication Efficient Peer-to-Peer Federated Learning System
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.05234](https://arxiv.org/abs/2512.05234)  
 **Code**: [https://github.com/felix-fjm/mar-fl](https://github.com/felix-fjm/mar-fl)  
 **Area**: Optimization / Federated Learning
-**Keywords**: Federated Learning, P2P Communication, Moshpit All-Reduce, Differential Privacy, Knowledge Distillation
+**Keywords**: Federated Learning, P2P Communication, Moshpit All-Reduce, Differential Privacy, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/](https://en.papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/)  
 
 ## TL;DR
 

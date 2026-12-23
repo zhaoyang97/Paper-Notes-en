@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 152f2ab59bb7d059
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseVILA: Decoupling Visual Sparsity for Efficient VLM Inference
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.17777](https://arxiv.org/abs/2510.17777)  
 **Code**: Not released (built on TinyChat + AWQ inference framework)  
 **Area**: Multimodal Large Models / Inference Acceleration / Token Pruning
-**Keywords**: VLM, Token Pruning, KV-Cache, Decoupled Sparsity, Multi-turn Conversation, Prefill-Decode
+**Keywords**: VLM, Token Pruning, KV-Cache, Decoupled Sparsity, Multi-turn Conversation, Prefill-Decode  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/](https://en.papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/)  
 
 ## TL;DR
 This paper proposes SparseVILA—the first VLM inference acceleration framework that decouples visual sparsity between the prefill and decode stages: query-agnostic redundant token pruning during prefill, and query-aware relevant token retrieval during decode. The approach achieves up to 4.0× prefill speedup, 2.5× decode throughput improvement, and 2.6× end-to-end acceleration, while maintaining accuracy in multi-turn conversation settings where existing methods suffer severe degradation due to permanent token deletion.

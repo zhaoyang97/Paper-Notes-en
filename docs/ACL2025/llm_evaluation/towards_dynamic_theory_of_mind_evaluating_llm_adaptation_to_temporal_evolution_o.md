@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0fdcb0d4e184e2b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Dynamic Theory of Mind: Evaluating LLM Adaptation to Temporal Evolution of Human States
 
 **Conference**: ACL2025  
 **arXiv**: [2505.17663](https://arxiv.org/abs/2505.17663)  
 **Code**: [GitHub & HuggingFace](https://github.com/)  
 **Area**: LLM Evaluation  
-**Keywords**: Theory of Mind, Dynamic Reasoning, Mental State Tracking, Social Cognition, LLM Evaluation
+**Keywords**: Theory of Mind, Dynamic Reasoning, Mental State Tracking, Social Cognition, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/](https://en.papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/)  
 
 ## TL;DR
 This paper proposes the DynToM benchmark, evaluating LLM capabilities in tracking the temporal evolution of human mental states across 5,500 temporally linked scenes within 1,100 social contexts and 78,100 questions, revealing that models lag behind humans by an average of 44.7%.

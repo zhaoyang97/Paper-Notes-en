@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c5986f36fd351c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPTS: Bandit-Based Prompt Design Strategy Selection Improves Prompt Optimizers
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.01163](https://arxiv.org/abs/2503.01163)  
 **Code**: [GitHub](https://github.com/shiralab/OPTS)  
 **Area**: LLM/NLP  
-**Keywords**: Prompt strategy selection, Thompson sampling, Multi-armed bandit, EvoPrompt, BIG-Bench Hard
+**Keywords**: Prompt strategy selection, Thompson sampling, Multi-armed bandit, EvoPrompt, BIG-Bench Hard  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/](https://en.papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/)  
 
 ## TL;DR
 

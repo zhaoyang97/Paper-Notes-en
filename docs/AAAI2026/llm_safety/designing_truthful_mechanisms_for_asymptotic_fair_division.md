@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b8b82b5495e3757
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/designing_truthful_mechanisms_for_asymptotic_fair_division/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/designing_truthful_mechanisms_for_asymptotic_fair_division/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing Truthful Mechanisms for Asymptotic Fair Division
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.10892](https://arxiv.org/abs/2512.10892)  
 **Code**: None  
 **Area**: LLM Safety
-**Keywords**: Fair division, envy-freeness, strategyproofness, mechanism design, KL divergence
+**Keywords**: Fair division, envy-freeness, strategyproofness, mechanism design, KL divergence  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/designing_truthful_mechanisms_for_asymptotic_fair_division/](https://en.papernotes.org/AAAI2026/llm_safety/designing_truthful_mechanisms_for_asymptotic_fair_division/)  
 
 ## TL;DR
 

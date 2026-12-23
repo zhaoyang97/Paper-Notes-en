@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: aa8aa10763bf32d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/revisiting_instance-optimal_cluster_recovery_in_the_labeled_stochastic_block_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/revisiting_instance-optimal_cluster_recovery_in_the_labeled_stochastic_block_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Instance-Optimal Cluster Recovery in the Labeled Stochastic Block Model
 
 **Conference**: ICML 2025  
 **arXiv**: [2306.12968](https://arxiv.org/abs/2306.12968)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Labeled Stochastic Block Model, Instance-Optimal, Spectral Clustering, Maximum Likelihood Refinement, Information-Theoretic Lower Bound
+**Keywords**: Labeled Stochastic Block Model, Instance-Optimal, Spectral Clustering, Maximum Likelihood Refinement, Information-Theoretic Lower Bound  
+**Web**: [https://en.papernotes.org/ICML2025/others/revisiting_instance-optimal_cluster_recovery_in_the_labeled_stochastic_block_mod/](https://en.papernotes.org/ICML2025/others/revisiting_instance-optimal_cluster_recovery_in_the_labeled_stochastic_block_mod/)  
 
 ## TL;DR
 

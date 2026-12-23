@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54811d16b398340d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ambiguity-aware Truncated Flow Matching for Ambiguous Medical Image Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06857v2](https://arxiv.org/abs/2511.06857v2)  
 **Code**: [https://github.com/PerceptionComputingLab/ATFM](https://github.com/PerceptionComputingLab/ATFM)  
 **Area**: Medical Imaging
-**Keywords**: Ambiguous medical image segmentation, truncated diffusion model, Flow Matching, Gaussian truncation representation, semantic consistency
+**Keywords**: Ambiguous medical image segmentation, truncated diffusion model, Flow Matching, Gaussian truncation representation, semantic consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/](https://en.papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/)  
 
 ## TL;DR
 

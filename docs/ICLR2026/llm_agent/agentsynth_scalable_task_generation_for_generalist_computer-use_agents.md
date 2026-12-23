@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5baca788baedaf86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5baca788baedaf86
 **Code**: [https://github.com/sunblaze-ucb/AgentSynth](https://github.com/sunblaze-ucb/AgentSynth)  
 **Area**: LLM Agent  
 **Keywords**: Synthetic Data Generation, Computer-Use Agents, Information Asymmetry, Task Chaining, Long-Horizon Task Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/](https://en.papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/)  
 
 ## TL;DR
 The AgentSynth pipeline leverages the principle of information asymmetry—where forward step-by-step generation of simple tasks is easy, while backward holistic solving is difficult—to chain simple subtasks into complex long-horizon computer-use tasks. It automatically generates 6000+ diverse tasks and trajectories at only $0.60 per trajectory, while SOTA agents achieve only a 4% success rate at the highest difficulty level.

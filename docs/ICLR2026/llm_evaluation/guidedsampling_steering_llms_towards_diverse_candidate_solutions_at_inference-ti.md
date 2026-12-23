@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 399f8c8c0e3c6835
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuidedSampling: Steering LLMs Towards Diverse Candidate Solutions at Inference-Time
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03777](https://arxiv.org/abs/2510.03777)  
 **Code**: [GitHub](https://github.com/DivijH/sampling_inference)  
 **Area**: LLM Evaluation  
-**Keywords**: inference-time scaling, repeated sampling, diversity, concept exploration, pass@k
+**Keywords**: inference-time scaling, repeated sampling, diversity, concept exploration, pass@k  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti/](https://en.papernotes.org/ICLR2026/llm_evaluation/guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti/)  
 
 ## TL;DR
 

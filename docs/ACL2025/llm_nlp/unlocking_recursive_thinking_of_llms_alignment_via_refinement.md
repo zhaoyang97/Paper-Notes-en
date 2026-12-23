@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9422bcb4094fe1a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/unlocking_recursive_thinking_of_llms_alignment_via_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/unlocking_recursive_thinking_of_llms_alignment_via_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Recursive Thinking of LLMs: Alignment via Refinement
 
 **Conference**: ACL2025  
 **arXiv**: [2506.06009](https://arxiv.org/abs/2506.06009)  
 **Code**: [Banner-Z/AvR](https://github.com/Banner-Z/AvR)  
 **Area**: LLM/NLP  
-**Keywords**: Recursive thinking, Alignment, Refinement, Long-form CoT, Test-time scaling, DPO
+**Keywords**: Recursive thinking, Alignment, Refinement, Long-form CoT, Test-time scaling, DPO  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/unlocking_recursive_thinking_of_llms_alignment_via_refinement/](https://en.papernotes.org/ACL2025/llm_nlp/unlocking_recursive_thinking_of_llms_alignment_via_refinement/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21c0faf39119aba7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/optimal_adjustment_sets_for_nonparametric_estimation_of_weighted_controlled_dire/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/optimal_adjustment_sets_for_nonparametric_estimation_of_weighted_controlled_dire/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Adjustment Sets for Nonparametric Estimation of Weighted Controlled Direct Effect
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09871](https://arxiv.org/abs/2506.09871)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: weighted controlled direct effect, causal inference, mediation analysis, optimal adjustment, fairness
+**Keywords**: weighted controlled direct effect, causal inference, mediation analysis, optimal adjustment, fairness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/optimal_adjustment_sets_for_nonparametric_estimation_of_weighted_controlled_dire/](https://en.papernotes.org/NeurIPS2025/llm_safety/optimal_adjustment_sets_for_nonparametric_estimation_of_weighted_controlled_dire/)  
 
 ## TL;DR
 This paper establishes three foundational theoretical results for the weighted controlled direct effect (WCDE): necessary and sufficient conditions for unique identifiability, derivation of the influence function for nonparametric estimation, and characterization of the optimal covariate adjustment set that minimizes asymptotic variance.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1f98923a62fdf3b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Magnet: Augmenting Generative Decoders with Representation Learning and Infilling Capabilities
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 1f98923a62fdf3b8
 **Authors**: Savya Khosla, Aditi Tiwari, Kushal Kafle, Simon Jenni, Handong Zhao, John Collomosse, Jing Shi  
 **Institutions**: Adobe Research, University of Illinois Urbana-Champaign  
 **Area**: Self-Supervised Learning / Language Model Unification  
-**Keywords**: Decoder Augmentation, Bidirectional Attention, Representation Learning, Text Infilling, Joint Training, Repetition Issue
+**Keywords**: Decoder Augmentation, Bidirectional Attention, Representation Learning, Text Infilling, Joint Training, Repetition Issue  
+**Web**: [https://en.papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/](https://en.papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/)  
 
 ## TL;DR
 

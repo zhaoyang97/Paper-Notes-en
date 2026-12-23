@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ca3bb843b0910c46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision Language Models are Biased
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ca3bb843b0910c46
 **Code**: https://vlmsarebiased.github.io  
 **Area**: Multimodal VLM  
 **Keywords**: VLM Bias, Counterfactual Images, Visual Counting, VLM Evaluation, VLMBias  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/](https://en.papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/)  
 
 ## TL;DR
 This paper proposes the VLMBias counterfactual visual evaluation framework, which systematically modifies iconic visual elements in animals, logos, flags, chessboards, game boards, optical illusions, and patterned grids. It finds that mainstream VLMs achieve an average accuracy of only 17.05% on objective counting tasks, with 75.70% of responses reverting to commonsense priors rather than visual evidence.

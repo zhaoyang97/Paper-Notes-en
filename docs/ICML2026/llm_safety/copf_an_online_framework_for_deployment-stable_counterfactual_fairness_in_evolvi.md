@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 795f34642323f4c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/) for clean math rendering, diagrams, and cross-venue search.
+
 # COPF: An Online Framework for Deployment-Stable Counterfactual Fairness in Evolving Graphs
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00700](https://arxiv.org/abs/2606.00700)  
 **Code**: https://github.com/lsnnnnnnnn/COPF (Available)  
 **Area**: Safety  
-**Keywords**: Counterfactual Fairness, performative prediction, doubly robust estimation, online multicalibration, link prediction
+**Keywords**: Counterfactual Fairness, performative prediction, doubly robust estimation, online multicalibration, link prediction  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/](https://en.papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/)  
 
 ## TL;DR
 COPF treats "online link recommendation on evolving graphs" as a performative decision process by adding a **decision-layer wrapper** outside the backbone scorer. It ensures counterfactual identifiability via an online logging protocol with explicit exploration, estimates the "exposed vs. unexposed" counterfactual group gap using a graph-aware doubly robust (GA-DR) estimator, and suppresses fairness spikes post-deployment using a Residual-OI audit + PI primal–dual controller. Theoretically, it provides a transfer certificate from plug-in OI to true counterfactual gaps, significantly reducing the worst-case TE gap during the Deploy phase with controllable utility loss on TGB and synthetic bipartite streams.

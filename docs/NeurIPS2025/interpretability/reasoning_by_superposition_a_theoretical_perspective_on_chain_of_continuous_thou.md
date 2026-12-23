@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbcd718147c5e0e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12514](https://arxiv.org/abs/2505.12514)  
 **Code**: [GitHub](https://github.com/Ber666/reasoning-by-superposition)  
 **Area**: LLM Reasoning
-**Keywords**: continuous chain of thought, superposition-state reasoning, graph reachability, Transformer expressiveness, Coconut
+**Keywords**: continuous chain of thought, superposition-state reasoning, graph reachability, Transformer expressiveness, Coconut  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/](https://en.papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/)  
 
 ## TL;DR
 This paper theoretically demonstrates the expressive advantage of continuous chain-of-thought (Coconut) on directed graph reachability: a two-layer Transformer using $D$ continuous thought steps suffices to solve graph reachability with diameter $D$, whereas discrete CoT requires $O(n^2)$ steps. The core mechanism is that continuous thought vectors encode multiple search frontiers simultaneously in a "superposition state," enabling implicit parallel BFS.

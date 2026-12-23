@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9e5fdfe1d914206
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/a_theoretical_study_on_bridging_internal_probability_and_sel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/a_theoretical_study_on_bridging_internal_probability_and_sel/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theoretical Study on Bridging Internal Probability and Self-Consistency for LLM Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.15444](https://arxiv.org/abs/2510.15444)  
 **Code**: [https://wnjxyk.github.io/RPC](https://wnjxyk.github.io/RPC)  
 **Area**: Optimization
-**Keywords**: Self-Consistency, Perplexity, Test-time Scaling, Confidence Estimation, LLM Reasoning
+**Keywords**: Self-Consistency, Perplexity, Test-time Scaling, Confidence Estimation, LLM Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/a_theoretical_study_on_bridging_internal_probability_and_sel/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/a_theoretical_study_on_bridging_internal_probability_and_sel/)  
 
 ## TL;DR
 This paper proposes the first theoretical framework for sampling-based test-time scaling methods, decomposing reasoning error into estimation error and model error. It reveals the limitations of Self-Consistency (slow convergence) and Perplexity (large model error), and introduces the RPC method that combines the strengths of both, achieving comparable reasoning performance on 7 benchmarks with only 50% of the sampling cost.

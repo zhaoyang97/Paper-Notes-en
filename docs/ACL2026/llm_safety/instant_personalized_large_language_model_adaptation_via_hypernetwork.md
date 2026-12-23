@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 881afd986c2618c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/instant_personalized_large_language_model_adaptation_via_hypernetwork/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/instant_personalized_large_language_model_adaptation_via_hypernetwork/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instant Personalized Large Language Model Adaptation via Hypernetwork
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 881afd986c2618c1
 **Code**: https://zhaoxuan.info/p2p.github.io/  
 **Area**: LLM Personalization / Parameter-Efficient Fine-Tuning  
 **Keywords**: Personalized LLM, Hypernetwork, LoRA, PEFT, User Profile  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/instant_personalized_large_language_model_adaptation_via_hypernetwork/](https://en.papernotes.org/ACL2026/llm_safety/instant_personalized_large_language_model_adaptation_via_hypernetwork/)  
 
 ## TL;DR
 Profile-to-PEFT (P2P) utilizes a hypernetwork to directly map user profiles to personalized LoRA parameters. This avoids the need for OPPU to retrain adapters for each user, achieving faster, more scalable LLM personalization that generalizes to unseen users.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a9b8f7b8f924eda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/object-level_correlation_for_few-shot_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/object-level_correlation_for_few-shot_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-level Correlation for Few-Shot Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.07917](https://arxiv.org/abs/2509.07917)  
 **Code**: N/A  
 **Area**: Image Segmentation
-**Keywords**: few-shot segmentation, object-level correlation, prototype learning, optimal transport, hard pixel noise
+**Keywords**: few-shot segmentation, object-level correlation, prototype learning, optimal transport, hard pixel noise  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/object-level_correlation_for_few-shot_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/object-level_correlation_for_few-shot_segmentation/)  
 
 ## TL;DR
 

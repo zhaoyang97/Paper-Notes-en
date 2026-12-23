@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 311b8f61464e50c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Lean on Priors, Not Programming Language Semantics
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.03415](https://arxiv.org/abs/2510.03415)  
 **Code**: https://EngineeringSoftware.github.io/PLSemanticsBench (Available)  
 **Area**: Interpretability / LLM Code Reasoning / Formal Semantic Evaluation  
-**Keywords**: Formal Semantics, Program Execution, Rule Conditioning, Semantic Perturbation, Code Understanding
+**Keywords**: Formal Semantics, Program Execution, Rule Conditioning, Semantic Perturbation, Code Understanding  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/](https://en.papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/)  
 
 ## TL;DR
 The authors construct PLSemanticsBench—pairing a featherweight C language $\text{C}^{\star}$ with two formal systems: small-step operational semantics $\mathbb{S}$ and K semantics $\mathbb{K}$. By systematically perturbing semantics through KeywordSwap (swapping operators like `+`/`-`) and KeywordObf (replacing them with rare Caucasian-Albanian symbols), the study evaluates 11 frontier LLMs. Findings show that while models achieve up to 90% accuracy in final state prediction under standard semantics, accuracy drops by 40–60 percentage points under semantic perturbation. Long-range rule maintenance accuracy peaks at only 35%, suggesting that contemporary LLMs rely primarily on pre-trained lexical priors rather than explicit formal rule reasoning.

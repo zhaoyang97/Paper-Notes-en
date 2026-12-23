@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08352adf134f0489
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointGS: Semantic-Consistent Unsupervised 3D Point Cloud Segmentation with 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_PointGS_Semantic-Consistent_Unsupervised_3D_Point_Cloud_Segmentation_with_3D_Gaussian_CVPR_2026_paper.html)  
 **Code**: https://github.com/SebastianYIXIAO/pointGS  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Unsupervised Point Cloud Segmentation, 3D Gaussian Splatting, SAM, Cross-modal Semantic Distillation, ICP Registration
+**Keywords**: Unsupervised Point Cloud Segmentation, 3D Gaussian Splatting, SAM, Cross-modal Semantic Distillation, ICP Registration  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/](https://en.papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/)  
 
 ## TL;DR
 PointGS reconstructs sparse point clouds into a dense 3D Gaussian field as a unified intermediate representation. It extracts 2D masks from rendered images using SAM and distills semantics into Gaussian primitives through scale-aware contrastive learning. After a two-step ICP to align Gaussians back to the original point cloud for nearest-neighbor label transfer, it outperforms existing unsupervised methods on S3DIS (+2.8% mIoU) and ScanNet-v2 (+0.9% mIoU) without manual annotations or point cloud pre-training.

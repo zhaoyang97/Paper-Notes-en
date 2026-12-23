@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 025e1291432c1799
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/scaling_dense_event-stream_pretraining_from_visual_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/scaling_dense_event-stream_pretraining_from_visual_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Dense Event-Stream Pretraining from Visual Foundation Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Scaling_Dense_Event-Stream_Pretraining_from_Visual_Foundation_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/zhiwen-xdu/ScaleEvent  
 **Area**: Self-Supervised Representation Learning / Event Camera  
-**Keywords**: Event-stream pretraining, Cross-modal knowledge distillation, Visual Foundation Models, Structure-aware alignment, Density perception
+**Keywords**: Event-stream pretraining, Cross-modal knowledge distillation, Visual Foundation Models, Structure-aware alignment, Density perception  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/scaling_dense_event-stream_pretraining_from_visual_foundation_models/](https://en.papernotes.org/CVPR2026/self_supervised/scaling_dense_event-stream_pretraining_from_visual_foundation_models/)  
 
 ## TL;DR
 ScaleEvent treats Visual Foundation Models (VFM) such as DINOv3 as frozen teachers to perform large-scale cross-modal dense distillation on approximately 500,000 synchronized "image-event" pairs. By using an "Event Activation Mask + Structure-Aware Loss" to correct semantic collapse caused by differences in sparsity and granularity between images and events, it obtains fine-grained event representations transferable to segmentation, depth, and optical flow, reducing downstream RMSE by up to ~58%.

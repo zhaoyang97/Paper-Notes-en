@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 639f10f00333d084
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mean-Field Sampling for Cooperative Multi-Agent Reinforcement Learning
 
 **Conference**: NeurIPS 2025 Best Paper Spotlight  
 **arXiv**: [2412.00661](https://arxiv.org/abs/2412.00661)  
 **Code**: [emiletimothy/Mean-Field-Subsample-Q-Learning](https://github.com/emiletimothy/Mean-Field-Subsample-Q-Learning)  
 **Area**: Multi-Agent Reinforcement Learning
-**Keywords**: MARL, mean-field, subsampling, Q-learning, cooperative
+**Keywords**: MARL, mean-field, subsampling, Q-learning, cooperative  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes the SUBSAMPLE-MFQ algorithm, which randomly samples $k$ agents from $n$ to perform mean-field Q-learning, reducing the sample complexity of multi-agent reinforcement learning from $\text{poly}(n)$ to $\text{poly}(k)$. The resulting optimality gap is only $\tilde{O}(1/\sqrt{k})$ (independent of $n$), achieving exponential speedup over standard mean-field MARL when $k = O(\log n)$.

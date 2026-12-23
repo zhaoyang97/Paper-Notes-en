@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e122e47feb6bce8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/stair_addressing_stage_misalignment_through_temporal-aligned_preference_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/stair_addressing_stage_misalignment_through_temporal-aligned_preference_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAIR: Addressing Stage Misalignment through Temporal-Aligned Preference Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23802](https://arxiv.org/abs/2509.23802)  
 **Code**: [GitHub](https://github.com/iiiiii11/STAIR)  
 **Area**: Reinforcement Learning
-**Keywords**: Preference-based Reinforcement Learning, Stage Alignment, Temporal Distance, Contrastive Learning, Multi-Stage Tasks
+**Keywords**: Preference-based Reinforcement Learning, Stage Alignment, Temporal Distance, Contrastive Learning, Multi-Stage Tasks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/stair_addressing_stage_misalignment_through_temporal-aligned_preference_reinforc/](https://en.papernotes.org/NeurIPS2025/robotics/stair_addressing_stage_misalignment_through_temporal-aligned_preference_reinforc/)  
 
 ## TL;DR
 

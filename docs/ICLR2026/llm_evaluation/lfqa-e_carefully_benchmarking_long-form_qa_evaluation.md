@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 06ae4f972de0abcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LFQA-E: Carefully Benchmarking Long-form QA Evaluation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 06ae4f972de0abcf
 **Code**: [https://github.com/YuchenFan48/LFQA-E](https://github.com/YuchenFan48/LFQA-E)  
 **Area**: LLM Evaluation / Long-form QA Evaluation / Benchmark  
 **Keywords**: Long-Form QA, automatic evaluation metrics, reference answers, multilingual benchmark, LLM-as-a-Judge, Reward Model  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/](https://en.papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/)  
 
 ## TL;DR
 The authors constructed LFQA-E, a long-form QA evaluation benchmark featuring expert reference answers, covering 15 domains in both Chinese and English, with 1,618 questions and 7,323 comparison pairs. The study systematically demonstrates that none of the 17 existing automatic evaluation metrics can approximate human judgment and analyzes the root causes of their failure.

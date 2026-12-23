@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e08ec506e4ad29ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/) for clean math rendering, diagrams, and cross-venue search.
+
 # PGC: Physics-Based Gaussian Cloth from a Single Pose
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20779](https://arxiv.org/abs/2503.20779)  
 **Code**: None (Project Page: phys-gaussian-cloth.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussians, Cloth Simulation, Physically-Based Rendering, Hybrid Representation, Single-frame Reconstruction
+**Keywords**: 3D Gaussians, Cloth Simulation, Physically-Based Rendering, Hybrid Representation, Single-frame Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/](https://en.papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/)  
 
 ## TL;DR
 

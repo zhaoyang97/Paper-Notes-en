@@ -14,13 +14,17 @@ content_hash: 050e9cbb39a40196
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Using Reward Uncertainty to Induce Diverse Behaviour in Reinforcement Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.03962](https://arxiv.org/abs/2606.03962)  
 **OpenReview**: [https://openreview.net/forum?id=HxeuXB34hg](https://openreview.net/forum?id=HxeuXB34hg)  
 **Area**: Reinforcement Learning  
-**Keywords**: reward uncertainty, behavioural diversity, policy gradient, action-set optimization, LLM post-training
+**Keywords**: reward uncertainty, behavioural diversity, policy gradient, action-set optimization, LLM post-training  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning/](https://en.papernotes.org/ICLR2027/reinforcement_learning/using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning/)  
 
 ## TL;DR
 This paper reframes behavioural diversity in reinforcement learning as a rational response to reward uncertainty, proposing the ROSA framework that optimizes non-linear set functions over action multisets under a distribution of reward functions to obtain controllable stochastic optimal policies without sacrificing expected reward.

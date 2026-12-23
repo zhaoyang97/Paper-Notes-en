@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d041e01f52d5f04d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lean4PHYS: Comprehensive Reasoning Framework for College-level Physics in Lean4
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wQ2jyFz18H](https://openreview.net/forum?id=wQ2jyFz18H)  
 **Code**: https://github.com/ShirleyLIYuxin/Lean4PHYS (To be open-sourced)  
 **Area**: LLM Reasoning / Formal Reasoning / Benchmark  
-**Keywords**: Formal Physical Reasoning, Lean4, Unit Systems, Theorem Library, University Physics Benchmark
+**Keywords**: Formal Physical Reasoning, Lean4, Unit Systems, Theorem Library, University Physics Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/](https://en.papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/)  
 
 ## TL;DR
 This paper introduces Lean4PHYS—the first Lean4 formal reasoning framework for college physics. It consists of PhysLib, a community-driven physics theorem library with a unit system, and LeanPhysBench, an evaluation set containing 200 expert-formalized problems. The experiments reveal an overfitting phenomenon where "mathematical expert provers do not outperform general LLMs in the physics domain," while demonstrating that providing PhysLib in the context yields an average performance improvement of 11.90%.

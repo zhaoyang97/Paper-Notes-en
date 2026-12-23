@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 319db5d9e96af433
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Koopman-Assisted Trajectory Synthesis: A Data Augmentation Framework for Offline Imitation Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 319db5d9e96af433
 **Code**: To be released  
 **Area**: Reinforcement Learning / Offline Imitation Learning / Trajectory Synthesis  
 **Keywords**: Offline Imitation Learning, Koopman Operator, Trajectory-level Data Augmentation, Inverse Dynamics Model, Covariate Shift  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/)  
 
 ## TL;DR
 KATS models expert closed-loop behavior as linear dynamics in a Koopman latent space and synthesizes new trajectories using latent space symmetry transformations that commute with these dynamics. By augmenting these with actions via an inverse dynamics model, KATS significantly improves policy performance in offline imitation learning and few-shot offline reinforcement learning tasks with low data diversity.

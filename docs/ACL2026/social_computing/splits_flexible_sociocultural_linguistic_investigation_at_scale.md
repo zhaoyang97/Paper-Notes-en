@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 024d169bd5081dcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splits! Flexible Sociocultural Linguistic Investigation at Scale
 
 **Conference**: ACL 2026  
 **arXiv**: [2504.04640](https://arxiv.org/abs/2504.04640)  
 **Code**: [GitHub](https://github.com/ecaplan/splits) (Code + Data + Demo)  
 **Area**: Sociolinguistics / Computational Social Science  
-**Keywords**: Sociocultural linguistic phenomena, Reddit dataset, Hypothesis filtering, Lexical analysis, Demographics
+**Keywords**: Sociocultural linguistic phenomena, Reddit dataset, Hypothesis filtering, Lexical analysis, Demographics  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/](https://en.papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/)  
 
 ## TL;DR
 The paper proposes a method to construct a sociolinguistic "sandbox." It introduces Splits!, a dataset of 9.7 million Reddit posts dual-segmented by demographic groups and discussion topics. A two-stage filtering process based on lift and triviality is designed to efficiently screen noteworthy sociocultural linguistic phenomena from 23,000 LLM-generated candidate hypotheses.

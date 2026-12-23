@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d32b14303bf4b785
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/timesearch-r_adaptive_temporal_search_for_long-form_video_understanding_via_self/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/timesearch-r_adaptive_temporal_search_for_long-form_video_understanding_via_self/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeSearch-R: Adaptive Temporal Search for Long-Form Video Understanding via Self-Verification Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gqb1hvuGcj](https://openreview.net/forum?id=gqb1hvuGcj)  
 **Code**: https://github.com/Time-Search/TimeSearch-R  
 **Area**: Multimodal VLM / Video Understanding / LLM Reasoning  
-**Keywords**: Temporal Search, Long Video Understanding, Reinforcement Learning, Self-Verification, Interleaved Text-Video Reasoning
+**Keywords**: Temporal Search, Long Video Understanding, Reinforcement Learning, Self-Verification, Interleaved Text-Video Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/timesearch-r_adaptive_temporal_search_for_long-form_video_understanding_via_self/](https://en.papernotes.org/ICLR2026/vlm_reasoning/timesearch-r_adaptive_temporal_search_for_long-form_video_understanding_via_self/)  
 
 ## TL;DR
 TimeSearch-R reformulates "temporal search" in long videos as a multi-turn reasoning process where text reasoning and video retrieval are interleaved. It utilizes GRPO with "Completeness Self-Verification" (GRPO-CSV) for reinforcement learning, enabling the model to autonomously learn which frames to inspect and when search is sufficient. It consistently outperforms hand-crafted search workflows and pure text-based reasoning models across temporal search, long video understanding, and complex video reasoning benchmarks.

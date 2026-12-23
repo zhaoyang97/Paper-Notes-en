@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 157bbdbe041a6af5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAPS: Multi-Agent Personality Shaping for Collaborative Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.16905](https://arxiv.org/abs/2503.16905)  
 **Code**: [https://github.com/exoskeletonzj/MAPS](https://github.com/exoskeletonzj/MAPS)  
 **Area**: LLM Agent  
-**Keywords**: Big Five Personality Theory, Multi-Agent Collaboration, Socratic Critique, Multimodal Scientific Reasoning, Personality Shaping
+**Keywords**: Big Five Personality Theory, Multi-Agent Collaboration, Socratic Critique, Multimodal Scientific Reasoning, Personality Shaping  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/](https://en.papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/)  
 
 ## TL;DR
 This paper proposes MAPS, a five-agent collaborative reasoning framework that assigns distinct "personalities" to four functional agents based on the Big Five personality theory — Interpreter (Openness), Aligner (Agreeableness), Scholar (Conscientiousness), and Solver (Extraversion) — to achieve heterogeneous collaboration, complemented by a Critic Agent (Neuroticism → Socratic reflection) for iterative refinement. MAPS surpasses the GPT-4o baseline by 15.84% on MathVista/OlympiadBench/EMMA and, for the first time, exceeds human expert performance by 3.58%.

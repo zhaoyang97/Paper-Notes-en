@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b1d8e72f7f77ceb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # YieldSAT: A Multimodal Benchmark Dataset for High-Resolution Crop Yield Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Miranda_YieldSAT_A_Multimodal_Benchmark_Dataset_for_High_Resolution_Crop_Yield_Prediction_CVPR_2026_paper.html)  
 **Code**: https://yieldsat.github.io/ (Available)  
 **Area**: Remote Sensing / Earth Observation / Multimodal Fusion  
-**Keywords**: Crop Yield Prediction, Pixel Regression, Multimodal Remote Sensing, Sentinel-2, Distribution Shift
+**Keywords**: Crop Yield Prediction, Pixel Regression, Multimodal Remote Sensing, Sentinel-2, Distribution Shift  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/](https://en.papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/)  
 
 ## TL;DR
 YieldSAT formulates crop yield prediction as a "per-pixel regression" task, constructing the first multimodal remote sensing benchmark covering 4 countries and 4 crops, featuring 2,173 expert-validated fields and 12.2 million yield labels at 10m resolution. It integrates Sentinel-2 time series imagery with meteorological, soil, and topographic auxiliary data while systematically revealing model collapse caused by yield distribution shifts in real-world scenarios and providing mitigation via Deep Ensembles.

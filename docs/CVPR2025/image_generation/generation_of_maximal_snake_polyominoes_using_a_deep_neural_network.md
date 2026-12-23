@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7b7fdc17c494504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/generation_of_maximal_snake_polyominoes_using_a_deep_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/generation_of_maximal_snake_polyominoes_using_a_deep_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generation of Maximal Snake Polyominoes Using a Deep Neural Network
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12400](https://arxiv.org/abs/2603.12400)  
 **Code**: None  
 **Area**: Image Generation / Combinatorics  
-**Keywords**: Denoising Diffusion, Snake Polyominoes, Combinatorial Object Generation, U-Net, Structured Generation
+**Keywords**: Denoising Diffusion, Snake Polyominoes, Combinatorial Object Generation, U-Net, Structured Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/generation_of_maximal_snake_polyominoes_using_a_deep_neural_network/](https://en.papernotes.org/CVPR2025/image_generation/generation_of_maximal_snake_polyominoes_using_a_deep_neural_network/)  
 
 ## TL;DR
 

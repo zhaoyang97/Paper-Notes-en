@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cdea53474a0c992
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/sleep2vec_unified_cross-modal_alignment_for_heterogeneous_nocturnal_biosignals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/sleep2vec_unified_cross-modal_alignment_for_heterogeneous_nocturnal_biosignals/) for clean math rendering, diagrams, and cross-venue search.
+
 # sleep2vec: Unified Cross-Modal Alignment for Heterogeneous Nocturnal Biosignals
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DDXhRN66eV](https://openreview.net/forum?id=DDXhRN66eV)  
 **Code**: TBD  
 **Area**: Medical Signal / Self-Supervised Representation Learning / Multimodal Alignment  
-**Keywords**: Sleep Monitoring, PSG Foundation Model, Cross-Modal Contrastive Alignment, Metadata-Aware, Scaling Law
+**Keywords**: Sleep Monitoring, PSG Foundation Model, Cross-Modal Contrastive Alignment, Metadata-Aware, Scaling Law  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/sleep2vec_unified_cross-modal_alignment_for_heterogeneous_nocturnal_biosignals/](https://en.papernotes.org/ICLR2026/medical_imaging/sleep2vec_unified_cross-modal_alignment_for_heterogeneous_nocturnal_biosignals/)  
 
 ## TL;DR
 sleep2vec performs cross-modal contrastive pre-training on 42,249 nights across nine sleep physiological signals. It utilizes a DASH-InfoNCE objective that dynamically weights negative samples based on demographic and acquisition metadata to align heterogeneous signals into a unified representation space. This enables inference with arbitrary modality subsets, provides robustness to sensor loss, and characterizes the scaling laws of PSG signals relative to modality diversity and model scale.

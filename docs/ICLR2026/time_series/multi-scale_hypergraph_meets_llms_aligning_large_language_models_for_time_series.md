@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cf6ec2e5a41f291b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Scale Hypergraph Meets LLMs: Aligning Large Language Models for Time Series Analysis
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cf6ec2e5a41f291b
 **Code**: To be confirmed  
 **Area**: Time Series Analysis / LLM Cross-modal Alignment  
 **Keywords**: LLM4TS, Multi-scale Alignment, Hypergraph, Mixed Prompts, Time Series Forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/](https://en.papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/)  
 
 ## TL;DR
 MSH-LLM supplements time series with semantics using "learnable hyperedges," aligns temporal features to LLM lexical prototypes across multiple scales via cross-modal attention, and activates the temporal reasoning of LLMs through "Mixture of Prompts," achieving SOTA performance on 27 datasets across 5 task categories.

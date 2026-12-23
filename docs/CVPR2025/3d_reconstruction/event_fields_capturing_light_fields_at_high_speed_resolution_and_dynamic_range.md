@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b85395cbeece6253
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event Fields: Capturing Light Fields at High Speed, Resolution, and Dynamic Range
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06191](https://arxiv.org/abs/2412.06191)  
 **Code**: Yes (open-source simulator, data, and processing code)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Event Camera, Light Field, High-Speed Imaging, Spatial Multiplexing, Temporal Multiplexing
+**Keywords**: Event Camera, Light Field, High-Speed Imaging, Spatial Multiplexing, Temporal Multiplexing  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/](https://en.papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/)  
 
 ## TL;DR
 This paper proposes Event Fields—a new paradigm for capturing high-speed, high-resolution, high-dynamic-range light fields using event cameras. It designs two complementary optical schemes: a kaleidoscope (spatial multiplexing, capturing temporal derivatives) and a galvanometer (temporal multiplexing, capturing angular derivatives), achieving unprecedented capabilities such as 250fps megapixel dynamic scene refocusing and 100Hz real-time depth estimation.

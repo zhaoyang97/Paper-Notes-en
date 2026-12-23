@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 60408e449048e10f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamics Within Latent Chain-of-Thought: An Empirical Study of Causal Structure
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.08783](https://arxiv.org/abs/2602.08783)  
 **Code**: https://github.com/J1mL1/causal-latent-cot  
 **Area**: LLM Reasoning / Interpretability  
-**Keywords**: Latent Chain-of-Thought, Causal Intervention, do-intervention, Structural Causal Model, Coconut, CODI
+**Keywords**: Latent Chain-of-Thought, Causal Intervention, do-intervention, Structural Causal Model, Coconut, CODI  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/](https://en.papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/)  
 
 ## TL;DR
 The authors treat latent Chain-of-Thought (CoT) as an intervenable Structural Causal Model (SCM), performing step-wise `do`-interventions + early-exit decoding + teacher-forced readout for each continuous "thinking step." By systematically quantifying the step-level necessity, propagation structure, and trajectory superposition of Coconut/CODI in mathematical and commonsense reasoning, they find that latent steps are not a homogenized "deepening" but a structured interface characterized by high heterogeneity, non-local routing, and "output commitment" preceding "representation commitment."

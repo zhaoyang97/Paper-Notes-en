@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3dc7ee15b0415086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/) for clean math rendering, diagrams, and cross-venue search.
+
 # DR-SAC: Distributionally Robust Soft Actor-Critic for Reinforcement Learning under Uncertainty
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=a19MA0ksbc](https://openreview.net/forum?id=a19MA0ksbc)  
 **Code**: https://github.com/Lemutisme/DR-SAC  
 **Area**: Reinforcement Learning / Distributionally Robust Optimization / Offline RL  
-**Keywords**: Distributionally Robust RL, Soft Actor-Critic, Maximum Entropy RL, KL Divergence Uncertainty Set, Generative Model
+**Keywords**: Distributionally Robust RL, Soft Actor-Critic, Maximum Entropy RL, KL Divergence Uncertainty Set, Generative Model  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/](https://en.papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/)  
 
 ## TL;DR
 DR-SAC is the first actor-critic distributionally robust reinforcement learning (DR-RL) algorithm designed for continuous action spaces in offline settings. It performs "worst-case maximum entropy optimization" over a transition distribution uncertainty set characterized by a KL divergence ball. The authors provide a distributionally robust soft policy iteration with convergence guarantees and operationalize the algorithm for continuous control using functional rewriting and VAE generative models. Under perturbations, the average return is up to 9.8× higher than SAC, with training times reduced by over 80% compared to the existing DR-RL method, RFQI.

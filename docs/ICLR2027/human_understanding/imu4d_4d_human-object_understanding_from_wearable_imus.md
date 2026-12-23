@@ -14,13 +14,17 @@ content_hash: 903f764708fa49b3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMU4D: 4D Human-Object Understanding from Wearable IMUs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2604.21926](https://arxiv.org/abs/2604.21926)  
 **OpenReview**: [https://openreview.net/forum?id=FEqJ91D8ql](https://openreview.net/forum?id=FEqJ91D8ql)  
 **Area**: Human Understanding  
-**Keywords**: Wearable IMU, 4D Human-Object Interaction, Human Motion Estimation, Multimodal LLM, Vision-Free Perception
+**Keywords**: Wearable IMU, 4D Human-Object Interaction, Human Motion Estimation, Multimodal LLM, Vision-Free Perception  
+**Web**: [https://en.papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/](https://en.papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/)  
 
 ## TL;DR
 IMU4D repurposes a pretrained LLM (Phi-1.5 initialized from Show-o) into a vision-free spatiotemporal reasoner that jointly infers 4D SMPL-X body motion, textual activity captions, and interacted 3D object categories with per-frame 6-DoF trajectories from just 3 to 5 everyday wearable IMUs, outperforming cascaded SOTA pipelines across motion, text, and static/dynamic object benchmarks.

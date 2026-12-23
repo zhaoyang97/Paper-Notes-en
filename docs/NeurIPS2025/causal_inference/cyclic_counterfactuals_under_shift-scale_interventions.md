@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1984ef146be2fe0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/cyclic_counterfactuals_under_shift-scale_interventions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/cyclic_counterfactuals_under_shift-scale_interventions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cyclic Counterfactuals under Shift–Scale Interventions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25005](https://arxiv.org/abs/2510.25005)  
 **Code**: None  
 **Area**: Causal Inference
-**Keywords**: causal inference, cyclic causal models, counterfactual reasoning, soft interventions, contraction mappings
+**Keywords**: causal inference, cyclic causal models, counterfactual reasoning, soft interventions, contraction mappings  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/cyclic_counterfactuals_under_shift-scale_interventions/](https://en.papernotes.org/NeurIPS2025/causal_inference/cyclic_counterfactuals_under_shift-scale_interventions/)  
 
 ## TL;DR
 

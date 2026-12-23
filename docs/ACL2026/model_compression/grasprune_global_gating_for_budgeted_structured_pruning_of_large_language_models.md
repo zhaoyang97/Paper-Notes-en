@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69f1dfc1e0a0fa4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/grasprune_global_gating_for_budgeted_structured_pruning_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/grasprune_global_gating_for_budgeted_structured_pruning_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRASPrune: Global Gating for Budgeted Structured Pruning of Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19398](https://arxiv.org/abs/2604.19398)  
 **Code**: [GitHub](https://github.com/ZiY-Wang/GRASPrune)  
 **Area**: Robotics  
-**Keywords**: Structured Pruning, Global Budget, Gating Learning, KV Head Pruning, Projected STE
+**Keywords**: Structured Pruning, Global Budget, Gating Learning, KV Head Pruning, Projected STE  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/grasprune_global_gating_for_budgeted_structured_pruning_of_large_language_models/](https://en.papernotes.org/ACL2026/model_compression/grasprune_global_gating_for_budgeted_structured_pruning_of_large_language_models/)  
 
 ## TL;DR
 GRASPrune proposes a structured pruning framework with global budget constraints. By using a Projected Straight-Through Estimator (Projected STE) to enforce hard mask budget constraints during each training step, it jointly prunes FFN channels and KV head groups. It achieves 12.18 PPL on LLaMA-2-7B with 50% parameter retention, requiring only 6 minutes of training on a single A100 GPU.

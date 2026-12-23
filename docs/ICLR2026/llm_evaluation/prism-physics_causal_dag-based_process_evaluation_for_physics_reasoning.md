@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2a3935b4750f8c3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM-Physics: Causal DAG-Based Process Evaluation for Physics Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 2a3935b4750f8c3e
 **Project Page**: [https://open-prism.github.io/PRISM-Physics/](https://open-prism.github.io/PRISM-Physics/)  
 **Code**: To be confirmed (public release planned on project page)  
 **Area**: LLM Evaluation / Physics Reasoning / Process-level Scoring / Benchmark  
-**Keywords**: Physics reasoning, process-level evaluation, Directed Acyclic Graph (DAG), formula equivalence matching, ancestor-closure scoring
+**Keywords**: Physics reasoning, process-level evaluation, Directed Acyclic Graph (DAG), formula equivalence matching, ancestor-closure scoring  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/](https://en.papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/)  
 
 ## TL;DR
 PRISM-Physics models the reference solutions of physics competition problems as "formula DAGs" (where nodes represent formulas and edges represent causal dependencies). Combined with a rule-based physical formula equivalence matcher and an "ancestor-closure scoring" method with proven theoretical optimality, it introduces the first benchmark for step-by-step scoring of physics reasoning. This approach aligns more closely with human expert ratings than LLM-as-judge or existing linear process scoring models.

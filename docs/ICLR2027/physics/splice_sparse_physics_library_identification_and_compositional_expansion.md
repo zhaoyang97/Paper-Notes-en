@@ -15,6 +15,9 @@ content_hash: a4ee53ad4ba536c6
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPLICE: Sparse Physics Library Identification and Compositional Expansion
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=5T8G04HDYa](https://openreview.net/forum?id=5T8G04HDYa)  
 **Code**: [https://github.com/LucasStill/SPLICE](https://github.com/LucasStill/SPLICE)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Neural Operator Splitting, Physics Mechanism Discovery, Sparse Convex Optimization, Compositional Generalization, PDE Simulation
+**Keywords**: Neural Operator Splitting, Physics Mechanism Discovery, Sparse Convex Optimization, Compositional Generalization, PDE Simulation  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/](https://en.papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/)  
 
 ## TL;DR
 This paper introduces SPLICE, a label-free framework that adapts and grows a pretrained neural operator library from unlabeled multi-mechanism trajectories via alternating exact convex assignment and multi-horizon latent-code refinement, then identifies each operator's physical mechanism post hoc against independent reference solvers, recovering 5/5 hidden 1D mechanisms (95.0% active-mechanism selection accuracy) and composing 2D coupled Navier-Stokes at 0.139 NRMSE (beating the 0.159 supervised pure-mechanism baseline).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c34d23d39cee2ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revis: Sparse Latent Steering to Mitigate Object Hallucination in Large Vision-Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11824](https://arxiv.org/abs/2602.11824)  
 **Code**: https://github.com/antgroup/Revis (Available)  
 **Area**: Hallucination Detection  
-**Keywords**: Object Hallucinations, Latent Steering, Orthogonal Projection, Sparse Intervention, Mechanistic Interpretability
+**Keywords**: Object Hallucinations, Latent Steering, Orthogonal Projection, Sparse Intervention, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/](https://en.papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/)  
 
 ## TL;DR
 This paper redefines LVLM hallucination as "missing visual information suppressed by language priors." It uses orthogonal projection to extract a "pure visual vector" by stripping language priors from the raw visual direction. Then, via a risk-gating mechanism, it performs sparse intervention on a single layer at the optimal depth. This training-free approach reduces the CHAIRS hallucination rate by ~19% while preserving the general reasoning capabilities of MM-Vet.

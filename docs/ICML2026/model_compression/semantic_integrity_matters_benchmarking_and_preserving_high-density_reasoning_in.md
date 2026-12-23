@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bd3ab96e4dd7154
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Integrity Matters: Benchmarking and Preserving High-Density Reasoning in KV Cache Compression
 
 **Conference**: ICML 2026  
 **arXiv**: [2502.01941](https://arxiv.org/abs/2502.01941)  
 **Code**: None (No public link provided in the paper)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: KV cache compression, high-density reasoning, few-shot semantic units, prefill-decoding separation, long-context generation
+**Keywords**: KV cache compression, high-density reasoning, few-shot semantic units, prefill-decoding separation, long-context generation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/](https://en.papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/)  
 
 ## TL;DR
 This paper first introduces a new benchmark, KVFundaBench, to systematically reveal the critical asymmetry where "retrieval-based long contexts are easy to compress, while reasoning-based ones are not." The authors attribute this to KV compression destroying the integrity of "semantic units" (few-shot examples). Consequently, they propose ShotKV—preserving entire shots as indivisible units during the prefill phase and performing dynamic token-level compression during the decoding phase. This approach improves LG-GSM8K performance from a baseline of 46.0 to 47.33 at a 40% compression rate and reduces end-to-end latency by 11.3% in long-input settings.

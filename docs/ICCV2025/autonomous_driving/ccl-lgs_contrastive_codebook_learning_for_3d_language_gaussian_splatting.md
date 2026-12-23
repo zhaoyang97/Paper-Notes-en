@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c25b771c317eeea7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/ccl-lgs_contrastive_codebook_learning_for_3d_language_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/ccl-lgs_contrastive_codebook_learning_for_3d_language_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CCL-LGS: Contrastive Codebook Learning for 3D Language Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.20469](https://arxiv.org/abs/2505.20469)  
 **Code**: [https://epsilontl.github.io/CCL-LGS/](https://epsilontl.github.io/CCL-LGS/)  
 **Area**: 3D Scene Understanding / Autonomous Driving
-**Keywords**: 3D Gaussian Splatting, Open-Vocabulary Semantic Segmentation, Contrastive Learning, Codebook Learning, Cross-View Consistency
+**Keywords**: 3D Gaussian Splatting, Open-Vocabulary Semantic Segmentation, Contrastive Learning, Codebook Learning, Cross-View Consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/ccl-lgs_contrastive_codebook_learning_for_3d_language_gaussian_splatting/](https://en.papernotes.org/ICCV2025/autonomous_driving/ccl-lgs_contrastive_codebook_learning_for_3d_language_gaussian_splatting/)  
 
 ## TL;DR
 

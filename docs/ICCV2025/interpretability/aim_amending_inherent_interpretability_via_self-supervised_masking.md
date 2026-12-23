@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1efcc1b36f9d99b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIM: Amending Inherent Interpretability via Self-Supervised Masking
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.11502](https://arxiv.org/abs/2508.11502)  
 **Code**: No public code available  
 **Area**: Self-Supervised Learning / Interpretability / Robust Representation Learning
-**Keywords**: self-supervised masking, inherent interpretability, spurious features, feature pyramid, Energy Pointing Game
+**Keywords**: self-supervised masking, inherent interpretability, spurious features, feature pyramid, Energy Pointing Game  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/](https://en.papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/)  
 
 ## TL;DR
 

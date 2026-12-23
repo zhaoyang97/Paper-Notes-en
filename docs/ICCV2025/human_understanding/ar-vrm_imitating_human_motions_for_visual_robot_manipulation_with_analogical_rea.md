@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49d0e82f8ef23679
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/ar-vrm_imitating_human_motions_for_visual_robot_manipulation_with_analogical_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/ar-vrm_imitating_human_motions_for_visual_robot_manipulation_with_analogical_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # AR-VRM: Imitating Human Motions for Visual Robot Manipulation with Analogical Reasoning
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.07626](https://arxiv.org/abs/2508.07626)  
 **Code**: [https://github.com/idejie/ar](https://github.com/idejie/ar)  
 **Area**: Human Understanding / Robot Manipulation
-**Keywords**: visual robot manipulation, analogical reasoning, human keypoints, vision-language pretraining, human-to-robot motion transfer
+**Keywords**: visual robot manipulation, analogical reasoning, human keypoints, vision-language pretraining, human-to-robot motion transfer  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/ar-vrm_imitating_human_motions_for_visual_robot_manipulation_with_analogical_rea/](https://en.papernotes.org/ICCV2025/human_understanding/ar-vrm_imitating_human_motions_for_visual_robot_manipulation_with_analogical_rea/)  
 
 ## TL;DR
 

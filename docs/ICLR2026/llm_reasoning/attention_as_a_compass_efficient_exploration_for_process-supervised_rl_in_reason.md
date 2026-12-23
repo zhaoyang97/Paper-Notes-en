@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d001f863e172836
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention as a Compass: Efficient Exploration for Process-Supervised RL in Reasoning Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NCN8oUsiNf](https://openreview.net/forum?id=NCN8oUsiNf)  
 **Code**: https://github.com/RyanLiu112/AttnRL  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: Process-Supervised RL, Attention Branching, Adaptive Sampling, Exploration Efficiency, Mathematical Reasoning
+**Keywords**: Process-Supervised RL, Attention Branching, Adaptive Sampling, Exploration Efficiency, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/](https://en.papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/)  
 
 ## TL;DR
 AttnRL uses the model's own attention scores as a "compass" to perform tree branching on critical reasoning steps (rather than using fixed lengths or entropy). Combined with difficulty-adaptive sampling and a one-step off-policy training pipeline, it enables Process-Supervised RL (PSRL) to improve mathematical reasoning while saving computation—achieving a 7.5% average gain on 1.5B models with shorter wall-clock time than TreeRL.

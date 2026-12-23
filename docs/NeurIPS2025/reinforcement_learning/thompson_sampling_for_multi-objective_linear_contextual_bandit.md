@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e81747f174309583
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thompson Sampling for Multi-Objective Linear Contextual Bandit
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00930](https://arxiv.org/abs/2512.00930)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Thompson Sampling, Multi-Objective Optimization, Contextual Bandit, Pareto Optimality, Effective Pareto Front
+**Keywords**: Thompson Sampling, Multi-Objective Optimization, Contextual Bandit, Pareto Optimality, Effective Pareto Front  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/)  
 
 ## TL;DR
 This paper proposes MOL-TS—the first multi-objective linear contextual bandit Thompson Sampling algorithm with worst-case Pareto regret guarantees. By introducing the concept of "effective Pareto optimal arms" and an optimistic sampling strategy, MOL-TS achieves a regret upper bound of $\widetilde{O}(d^{3/2}\sqrt{T})$, with the number of objectives $L$ contributing only an $O(\log L)$ factor.

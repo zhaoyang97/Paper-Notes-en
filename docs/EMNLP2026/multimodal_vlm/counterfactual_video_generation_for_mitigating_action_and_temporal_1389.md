@@ -15,13 +15,17 @@ date: '2026-11-10'
 content_hash: '0000000000000000'
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/) for clean math rendering, diagrams, and cross-venue search.
+
 # CounterVid: Counterfactual Video Generation for Mitigating Action and Temporal Hallucinations in Video-Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1389/)  
 **Code**: [https://aimagelab.github.io/CounterVid](https://aimagelab.github.io/CounterVid)  
 **Area**: Multimodal VLM  
-**Keywords**: Video-Language Models, Video Hallucination, Counterfactual Video Generation, Preference Alignment, Direct Preference Optimization (DPO)
+**Keywords**: Video-Language Models, Video Hallucination, Counterfactual Video Generation, Preference Alignment, Direct Preference Optimization (DPO)  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/)  
 
 ## TL;DR
 To eliminate action and temporal hallucinations caused by Video-Language Models over-relying on linguistic priors, this paper introduces CounterVid—a scalable generative pipeline synthesizing scene-consistent counterfactual videos differing solely in action dynamics—and proposes MixDPO, a unified alignment objective jointly optimizing textual and visual preferences.

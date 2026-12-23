@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7914406f20f12f1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/locally_orderless_images_for_optimization_in_differentiable_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/locally_orderless_images_for_optimization_in_differentiable_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locally Orderless Images for Optimization in Differentiable Rendering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21931](https://arxiv.org/abs/2503.21931)  
 **Code**: To be confirmed  
 **Area**: Others  
-**Keywords**: differentiable rendering, inverse rendering, locally orderless images, histogram matching, Wasserstein distance, scale space
+**Keywords**: differentiable rendering, inverse rendering, locally orderless images, histogram matching, Wasserstein distance, scale space  
+**Web**: [https://en.papernotes.org/CVPR2025/others/locally_orderless_images_for_optimization_in_differentiable_rendering/](https://en.papernotes.org/CVPR2025/others/locally_orderless_images_for_optimization_in_differentiable_rendering/)  
 
 ## TL;DR
 

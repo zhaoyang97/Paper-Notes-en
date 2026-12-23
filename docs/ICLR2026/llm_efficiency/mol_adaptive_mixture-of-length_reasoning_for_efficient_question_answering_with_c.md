@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 04ec32fe9565ac51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoL: Adaptive Mixture-of-Length Reasoning for Efficient Question Answering with Context
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 04ec32fe9565ac51
 **Code**: [https://github.com/cong03/MoL](https://github.com/cong03/MoL)  
 **Area**: Efficient Inference / LLM Inference Compression  
 **Keywords**: Adaptive Reasoning Length, Difficulty Assessment, Dual-Objective Rewards, GRPO, Contextual QA  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/](https://en.papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/)  
 
 ## TL;DR
 MoL utilizes a difficulty assessment based on cross-document information redundancy to assign a "difficulty score" to each question. It employs a dual-objective reward—rewarding expansion for incorrect answers and compression for correct ones—integrated with GRPO training. This encourages the model to naturally exhibit "intelligent conciseness": answering simple questions briefly and complex ones extensively, simultaneously improving accuracy and significantly compressing tokens across multiple contextual QA tasks.

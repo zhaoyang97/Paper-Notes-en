@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf55b8403469d39b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/cosmo_combination_of_selective_memorization_for_low-cost_vision-and-language_nav/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/cosmo_combination_of_selective_memorization_for_low-cost_vision-and-language_nav/) for clean math rendering, diagrams, and cross-venue search.
+
 # COSMO: Combination of Selective Memorization for Low-cost Vision-and-Language Navigation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.24065](https://arxiv.org/abs/2503.24065)  
 **Code**: N/A  
 **Area**: Robotics
-**Keywords**: Vision-and-Language Navigation, State Space Model, Mamba, Hybrid Architecture, Low-cost Navigation
+**Keywords**: Vision-and-Language Navigation, State Space Model, Mamba, Hybrid Architecture, Low-cost Navigation  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/cosmo_combination_of_selective_memorization_for_low-cost_vision-and-language_nav/](https://en.papernotes.org/ICCV2025/robotics/cosmo_combination_of_selective_memorization_for_low-cost_vision-and-language_nav/)  
 
 ## TL;DR
 

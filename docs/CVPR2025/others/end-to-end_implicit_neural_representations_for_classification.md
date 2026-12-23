@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e06c8eab6db6535c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End Implicit Neural Representations for Classification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18123](https://arxiv.org/abs/2503.18123)  
 **Code**: [https://github.com/SanderGielisse/MWT](https://github.com/SanderGielisse/MWT)  
 **Area**: Others  
-**Keywords**: Implicit Neural Representations, SIREN classification, meta-learning, weight space, Transformer
+**Keywords**: Implicit Neural Representations, SIREN classification, meta-learning, weight space, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/](https://en.papernotes.org/CVPR2025/others/end-to-end_implicit_neural_representations_for_classification/)  
 
 ## TL;DR
 Proposes the Meta Weight Transformer (MWT), which utilizes end-to-end meta-learning of SIREN initialization parameters and learning rate schedules. This allows the weight structure of INR to simultaneously optimize reconstruction quality and classification performance. Using a simple standard Transformer for classification on SIREN weights outperforms all equivariant architecture methods, achieving INR classification on high-resolution ImageNet-1K for the first time.

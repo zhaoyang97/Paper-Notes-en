@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa12a20da52e643a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # QoQ-Med: Building Multimodal Clinical Foundation Models with Domain-Aware GRPO Training
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2506.00711](https://arxiv.org/abs/2506.00711)  
 **Code**: Weights and training pipeline released  
 **Area**: Medical Imaging
-**Keywords**: Multimodal clinical, GRPO, domain-aware reinforcement learning, ECG + imaging + text, interpretable reasoning
+**Keywords**: Multimodal clinical, GRPO, domain-aware reinforcement learning, ECG + imaging + text, interpretable reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/](https://en.papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/)  
 
 ## TL;DR
 QoQ-Med constructs a multimodal clinical foundation model spanning 9 clinical modalities (1D ECG + 6 types of 2D images + 2 types of 3D scans), and proposes Domain-aware Relative Policy Optimization (DRPO)—which employs hierarchical temperature scaling (inter-domain × intra-domain K-means clustering) to address modality/difficulty imbalance. Trained on 2.61 million instruction-tuning pairs, it achieves an average F1 of 0.295 (vs. GRPO 0.193, +52.8%), ranking best in 6 out of 8 modalities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 568dddc4a35c9fa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/tracking_drift_variation-aware_entropy_scheduling_for_non-stationary_reinforceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/tracking_drift_variation-aware_entropy_scheduling_for_non-stationary_reinforceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracking Drift: Variation-Aware Entropy Scheduling for Non-Stationary Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.19624](https://arxiv.org/abs/2601.19624)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Non-Stationary Learning  
-**Keywords**: Non-Stationary Reinforcement Learning, Entropy Scheduling, Variation Budget, Exploration-Exploitation Tradeoff, Adaptive
+**Keywords**: Non-Stationary Reinforcement Learning, Entropy Scheduling, Variation Budget, Exploration-Exploitation Tradeoff, Adaptive  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/tracking_drift_variation-aware_entropy_scheduling_for_non-stationary_reinforceme/](https://en.papernotes.org/ICML2026/reinforcement_learning/tracking_drift_variation-aware_entropy_scheduling_for_non-stationary_reinforceme/)  
 
 ## TL;DR
 AES projects the exploration intensity scheduling problem of maximum entropy RL into the dynamic regret framework of Online Convex Optimization (OCO), deriving a hard theoretical result that "entropy weight should be proportional to the square root of the environment drift magnitude." By using TD-error quantiles as an observable drift proxy, it achieves a fully online, algorithm-agnostic entropy scheduler—halving catastrophic recovery times across SAC / PPO / SQL / MEow frameworks in 12 tasks.

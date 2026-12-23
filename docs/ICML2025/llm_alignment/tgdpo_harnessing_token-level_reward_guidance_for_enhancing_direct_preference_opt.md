@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2cf9d802ed6cd06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/) for clean math rendering, diagrams, and cross-venue search.
+
 # TGDPO: Harnessing Token-Level Reward Guidance for Enhancing Direct Preference Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.14574](https://arxiv.org/abs/2506.14574)  
 **Code**: [dvlab-research/TGDPO](https://github.com/dvlab-research/TGDPO)  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: DPO, token-level reward, preference optimization, RLHF, fine-grained reward guidance
+**Keywords**: DPO, token-level reward, preference optimization, RLHF, fine-grained reward guidance  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/](https://en.papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/)  
 
 ## TL;DR
 

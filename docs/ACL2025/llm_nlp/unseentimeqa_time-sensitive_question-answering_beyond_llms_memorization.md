@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e70b138128dca64e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/unseentimeqa_time-sensitive_question-answering_beyond_llms_memorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/unseentimeqa_time-sensitive_question-answering_beyond_llms_memorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnSeenTimeQA: Time-Sensitive Question-Answering Beyond LLMs' Memorization
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.03525](https://arxiv.org/abs/2407.03525)  
 **Code**: None (dataset on HuggingFace: nurakib/UnSeenTimeQA)  
 **Area**: LLM/NLP  
-**Keywords**: Time-sensitive question-answering, temporal reasoning, data contamination, synthetic facts, benchmark evaluation
+**Keywords**: Time-sensitive question-answering, temporal reasoning, data contamination, synthetic facts, benchmark evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/unseentimeqa_time-sensitive_question-answering_beyond_llms_memorization/](https://en.papernotes.org/ACL2025/llm_nlp/unseentimeqa_time-sensitive_question-answering_beyond_llms_memorization/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1c0589093ad7dcba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1c0589093ad7dcba
 **Code**: https://github.com/Ivan-Tang3D/3DGen-R1  
 **Area**: 3D Generation & Editing  
 **Keywords**: Text-to-3D Generation, Reinforcement Learning, GRPO, Reward Model, Autoregressive Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/](https://en.papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/)  
 
 ## TL;DR
 This paper systematically introduces reinforcement learning (RL) into text-to-3D autoregressive generation for the first time. By decomposing the problem into four dimensions—reward design, RL algorithms, evaluation benchmarks, and RL paradigms—it proposes a hierarchical coarse-to-fine framework, Hi-GRPO. The resulting RL-enhanced model, AR3D-R1, outperforms Trellis on Toys4K and the new MME-3DR benchmark.

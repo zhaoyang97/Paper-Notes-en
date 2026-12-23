@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c5822c099542990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/) for clean math rendering, diagrams, and cross-venue search.
+
 # CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=x6bG2Hoqdf](https://openreview.net/forum?id=x6bG2Hoqdf)  
 **Code**: https://github.com/whxru/CALM  
 **Area**: Optimization / Automatic Heuristic Design / LLM  
-**Keywords**: Automatic Heuristic Design, LLM evolutionary search, GRPO, Combinatorial Optimization, Co-evolution
+**Keywords**: Automatic Heuristic Design, LLM evolutionary search, GRPO, Combinatorial Optimization, Co-evolution  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/](https://en.papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/)  
 
 ## TL;DR
 CALM enables the simultaneous evolution of "prompts for heuristic generation" and the "underlying LLM" itself. Within an LLM-driven evolutionary heuristic design loop, each "prompt-response-performance" triplet is treated as reinforcement learning data. A local 7B INT4 model is fine-tuned online using GRPO, allowing heuristics generated on a single 24GB GPU to outperform SOTA methods relying on the GPT-4o-mini API across multiple combinatorial optimization tasks.

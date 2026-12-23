@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 03de16d090280c0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Surface Reconstruction from 3D Gaussian Splatting via Local Structural Hints
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 03de16d090280c0d
 **Code**: [GitHub](https://github.com/QianyiWu/gsrec)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Surface Reconstruction, Moving Least Squares, Neural Implicit Field, Monocular Geometric Prior  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/](https://en.papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)  
 
 ## TL;DR
 To address the issue of poor surface reconstruction quality in 3DGS, this paper proposes utilizing monocular normal/depth priors to enhance the geometric organization of Gaussian primitives, constructing local signed distance fields via Moving Least Squares (MLS), and jointly learning a neural implicit network for regularization, significantly improving the surface reconstruction precision of 3DGS.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e44dc0b9d515cdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/fourierpet_deep_fourier-based_unrolled_network_for_low-count_pet_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/fourierpet_deep_fourier-based_unrolled_network_for_low-count_pet_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # FourierPET: Deep Fourier-based Unrolled Network for Low-count PET Reconstruction
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2601.11680](https://arxiv.org/abs/2601.11680)  
 **Code**: Unavailable  
 **Area**: Interpretability
-**Keywords**: PET reconstruction, frequency domain analysis, ADMM unrolling, amplitude-phase decoupling, low-dose imaging
+**Keywords**: PET reconstruction, frequency domain analysis, ADMM unrolling, amplitude-phase decoupling, low-dose imaging  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/fourierpet_deep_fourier-based_unrolled_network_for_low-count_pet_reconstruction/](https://en.papernotes.org/AAAI2026/interpretability/fourierpet_deep_fourier-based_unrolled_network_for_low-count_pet_reconstruction/)  
 
 ## TL;DR
 

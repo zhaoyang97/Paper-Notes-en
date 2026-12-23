@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 727aee6d706c4a75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Risk Decomposition Framework for Pre-Hoc Fine-Tuning Prediction
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 727aee6d706c4a75
 **Code**: Not public  
 **Area**: LLM Efficiency / Fine-tuning Cost Prediction / Uncertainty Quantification  
 **Keywords**: pre-hoc prediction, risk decomposition, optimization variance, power-law decay, optimal stopping  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/](https://en.papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/)  
 
 ## TL;DR
 Fine-tuning LLMs is expensive and hard to predict. This paper formalizes "predicting final fine-tuning performance before or during early training" as a stochastic estimation problem under information constraints. It decomposes prediction risk into an **irreducible intrinsic limit (static data-model compatibility) + reducible optimization variance**. It proves a mandatory lower bound of $c^{-\alpha}$ for the decay rate of optimization variance (no predictor can exceed this speed), derives budget-optimal stopping conditions, and organizes tasks into three predictability regimes—Static-Sufficient, Dynamic-Critical, and Noise-Dominant—using the "intrinsic limit × decay rate" axes, explaining why shallow probing suffices for SST-2 but fails for GSM8K.

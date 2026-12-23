@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00692bd9cbd053a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/from_passive_metric_to_active_signal_the_evolving_role_of_uncertainty_quantifica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/from_passive_metric_to_active_signal_the_evolving_role_of_uncertainty_quantifica/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Passive Metric to Active Signal: The Evolving Role of Uncertainty Quantification in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.15690](https://arxiv.org/abs/2601.15690)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Uncertainty Quantification, Active Control Signal, Reasoning Optimization, Autonomous Agents, Reward Modeling
+**Keywords**: Uncertainty Quantification, Active Control Signal, Reasoning Optimization, Autonomous Agents, Reward Modeling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/from_passive_metric_to_active_signal_the_evolving_role_of_uncertainty_quantifica/](https://en.papernotes.org/ACL2026/llm_safety/from_passive_metric_to_active_signal_the_evolving_role_of_uncertainty_quantifica/)  
 
 ## TL;DR
 

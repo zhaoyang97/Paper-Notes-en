@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0a6b3cd28af83af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/bimba_selective-scan_compression_for_long-range_video_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/bimba_selective-scan_compression_for_long-range_video_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # BIMBA: Selective-Scan Compression for Long-Range Video Question Answering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.09590](https://arxiv.org/abs/2503.09590)  
 **Code**: [https://sites.google.com/view/bimba-mllm](https://sites.google.com/view/bimba-mllm)  
 **Area**: Video Understanding / Long-range Video Question Answering  
-**Keywords**: State Space Models, Mamba, Video Compression, Long-Video QA, Multimodal Large Language Models
+**Keywords**: State Space Models, Mamba, Video Compression, Long-Video QA, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/bimba_selective-scan_compression_for_long-range_video_question_answering/](https://en.papernotes.org/CVPR2025/video_understanding/bimba_selective-scan_compression_for_long-range_video_question_answering/)  
 
 ## TL;DR
 This paper proposes BIMBA, a spatiotemporal token selector based on Mamba selective scan. It compresses long video sequences of over 100K tokens by 16 times down to 6,400 key tokens, achieving state-of-the-art (SOTA) performance across 7 long-video VQA benchmarks.

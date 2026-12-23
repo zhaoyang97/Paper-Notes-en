@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 690929b9dced7cb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Struggle to Balance Reasoning and World Knowledge in Causal Narrative Understanding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 690929b9dced7cb0
 **Code**: Included with paper (narratives and prompt templates in appendix and linked code)  
 **Area**: Causal Reasoning / LLM Evaluation  
 **Keywords**: Causal reasoning, narrative understanding, world knowledge conflict, shortcut learning, graph extraction  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/](https://en.papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/)  
 
 ## TL;DR
 By controllably generating causal narratives across two axes—"world knowledge conflict" and "graph reasoning complexity"—the authors find that SOTA LLMs rely on two shortcuts in causal narrative understanding (event appearance order = causal order, and applying parametric common sense). Neither CoT nor ICL can resolve this; only a "Graph" strategy—where the model first extracts the entire causal graph and then answers via graph traversal—bypasses these shortcuts.

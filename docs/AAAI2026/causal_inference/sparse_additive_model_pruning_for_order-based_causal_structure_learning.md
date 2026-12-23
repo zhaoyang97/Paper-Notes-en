@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 181a915657eac1b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/causal_inference/sparse_additive_model_pruning_for_order-based_causal_structure_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/causal_inference/sparse_additive_model_pruning_for_order-based_causal_structure_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Additive Model Pruning for Order-Based Causal Structure Learning
 
 **Conference**: AAAI2026
 **arXiv**: [2602.15306](https://arxiv.org/abs/2602.15306)  
 **Code**: To be confirmed  
 **Area**: Causal Inference
-**Keywords**: causal discovery, sparse additive model, DAG pruning, group lasso, randomized tree embedding
+**Keywords**: causal discovery, sparse additive model, DAG pruning, group lasso, randomized tree embedding  
+**Web**: [https://en.papernotes.org/AAAI2026/causal_inference/sparse_additive_model_pruning_for_order-based_causal_structure_learning/](https://en.papernotes.org/AAAI2026/causal_inference/sparse_additive_model_pruning_for_order-based_causal_structure_learning/)  
 
 ## TL;DR
 

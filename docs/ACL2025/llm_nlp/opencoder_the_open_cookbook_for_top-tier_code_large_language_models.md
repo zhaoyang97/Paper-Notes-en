@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 39415147674fa5d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/opencoder_the_open_cookbook_for_top-tier_code_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/opencoder_the_open_cookbook_for_top-tier_code_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: 39415147674fa5d3
 **Code**: [OpenCoder](https://opencoder-llm.github.io)  
 **Area**: Code Large Language Models / LLM Pretraining  
 **Keywords**: Code LLM, Data Curation, Pretraining Pipeline, Reproducible, RefineCode  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/opencoder_the_open_cookbook_for_top-tier_code_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/opencoder_the_open_cookbook_for_top-tier_code_large_language_models/)  
 
 ## TL;DR
 

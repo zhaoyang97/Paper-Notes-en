@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47771f965ffdd3d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogVLA: Cognition-Aligned Vision-Language-Action Model via Instruction-Driven Routing & Sparsification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.21046](https://arxiv.org/abs/2508.21046)  
 **Code**: [https://jiutian-vl.github.io/CogVLA-page](https://jiutian-vl.github.io/CogVLA-page)  
 **Area**: Robotics / Multimodal VLM
-**Keywords**: VLA, token routing, sparsification, instruction-driven, robotic manipulation
+**Keywords**: VLA, token routing, sparsification, instruction-driven, robotic manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/](https://en.papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/)  
 
 ## TL;DR
 CogVLA proposes a three-stage VLA architecture inspired by human multimodal cognition—comprising EFA-Routing for visual aggregation and compression to 25%, LFP-Routing for instruction-aware pruning of 50% of tokens within the LLM, and V-L-A coupled attention—achieving a 97.4% success rate on LIBERO with 2.5× training and 2.8× inference speedups over SOTA methods such as OpenVLA-OFT, and a 70.0% success rate on real-robot tasks.

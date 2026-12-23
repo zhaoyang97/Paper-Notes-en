@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bbacdf5d2f379d2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RuleArena: A Benchmark for Rule-Guided Reasoning with LLMs in Real-World Scenarios
 
 **Conference**: ACL 2025 (Long Paper)  
 **arXiv**: [2412.08972](https://arxiv.org/abs/2412.08972)  
 **Code**: [https://github.com/skyriver-2000/rulearena](https://github.com/skyriver-2000/rulearena)  
 **Area**: LLM Reasoning / Benchmark  
-**Keywords**: rule-guided reasoning, LLM evaluation, real-world benchmark, complex instruction following, tool augmentation
+**Keywords**: rule-guided reasoning, LLM evaluation, real-world benchmark, complex instruction following, tool augmentation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/](https://en.papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/)  
 
 ## TL;DR
 This paper proposes RuleArena—a benchmark based on three real-world scenarios: airline baggage fees, NBA transaction rules, and tax regulations—to evaluate the ability of LLMs to perform reasoning while following complex natural language rules. Experiments reveal that even the strongest model (o1-preview) achieves less than 50% accuracy on the most difficult tasks, exposing systematic deficiencies of LLMs in rule recall, rule discrimination, and mathematical computation.

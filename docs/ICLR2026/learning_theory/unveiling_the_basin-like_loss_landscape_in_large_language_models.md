@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 4f374e9e3941cd40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/unveiling_the_basin-like_loss_landscape_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/unveiling_the_basin-like_loss_landscape_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Basin-like Loss Landscape in Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l4q2Zk2yfk](https://openreview.net/forum?id=l4q2Zk2yfk)  
 **Area**: Learning Theory / Loss Landscape / LLM Safety  
-**Keywords**: Loss Landscape, basin, randomized smoothing, catastrophic forgetting, alignment fragility
+**Keywords**: Loss Landscape, basin, randomized smoothing, catastrophic forgetting, alignment fragility  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/unveiling_the_basin-like_loss_landscape_in_large_language_models/](https://en.papernotes.org/ICLR2026/learning_theory/unveiling_the_basin-like_loss_landscape_in_large_language_models/)  
 
 ## TL;DR
 This paper discovers that the loss landscape of LLMs presents "basins" as model scale increases—any perturbation of parameters within the basin preserves performance, while moving outside leads to a sudden collapse. Based on this, randomized smoothing is used to prove that performance degradation from arbitrary fine-tuning or jailbreaking is bounded by the basin radius. A GO optimizer is proposed to actively enlarge these basins to mitigate catastrophic forgetting.

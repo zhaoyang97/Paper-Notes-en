@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6aa4790859ef42e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-view Crowd Tracking Transformer with View-Ground Interactions Under Large Real-World Scenes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.19318](https://arxiv.org/abs/2604.19318)  
 **Code**: https://github.com/zqyq/MVTrackTrans  
 **Area**: Multi-view Tracking / Object Detection  
-**Keywords**: Multi-view Crowd Tracking, Transformer, View-Ground Interaction, BEV, Large-scale Scene Dataset
+**Keywords**: Multi-view Crowd Tracking, Transformer, View-Ground Interaction, BEV, Large-scale Scene Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/](https://en.papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/)  
 
 ## TL;DR
 This work is the first to push multi-view crowd tracking from small scenes with dozens of frames (e.g., Wildtrack/MultiviewX) to large-scale real-world scenes spanning hundreds of meters. It proposes a fully Transformer-based model, MVTrackTrans (tracking in ground BEV space + view-ground cross-attention to complement appearance information), and releases two large-scale long-sequence datasets, MVCrowdTrack and CityTrack. The model leads CNN-based methods in MOTA/IDF1 on large datasets.

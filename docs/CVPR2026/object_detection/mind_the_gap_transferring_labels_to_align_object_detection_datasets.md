@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a2bc5e08681428ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: Transferring Labels to Align Object Detection Datasets
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a2bc5e08681428ef
 **Code**: TBD  
 **Area**: Object Detection / Multi-dataset Training  
 **Keywords**: Multi-dataset object detection, label alignment, pseudo-labeling, privileged information, class-aware attention  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/](https://en.papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/)  
 
 ## TL;DR
 This paper proposes the Label-Aligned Transfer (LAT) framework, which projects annotations from multiple detection datasets with diverse labeling protocols into a fixed target dataset's label space in a **multi-to-one** manner. By utilizing a Privileged Proposal Generator (PPG) (replacing RPN with ground truth and cross-dataset pseudo-labels) and Semantic Feature Fusion (SFF) (denoising via class-aware attention), the method simultaneously resolves inconsistencies in category semantics and bounding box styles, achieving up to a +8.4 AP improvement across multiple benchmarks.

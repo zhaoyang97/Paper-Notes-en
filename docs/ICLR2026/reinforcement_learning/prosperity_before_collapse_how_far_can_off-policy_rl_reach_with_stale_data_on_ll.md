@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccc014c68497c6d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prosperity before Collapse: How Far Can Off-Policy RL Reach with Stale Data on LLMs?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IIgl5MWelz](https://openreview.net/forum?id=IIgl5MWelz)  
 **Code**: https://github.com/Infini-AI-Lab/M2PO/  
 **Area**: LLM Reasoning / Reinforcement Learning / Asynchronous off-policy RL  
-**Keywords**: RLVR, Stale data, Trust region, Second moment, Importance sampling
+**Keywords**: RLVR, Stale data, Trust region, Second moment, Importance sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/](https://en.papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/)  
 
 ## TL;DR
 Addressing the issue where severe staleness of rollout data in asynchronous RL training for LLMs leads to performance degradation or training collapse, this paper first reveals the "Prosperity before Collapse" phenomenon—stale data is as informative as on-policy data, and the key lies in its utilization. The authors propose M2PO, which uses the second moment $M_2$ of importance weights instead of $\epsilon$-clipping to constrain the trust region. By masking only extreme outlier tokens and retaining most useful updates, M2PO stabilizes training even with data stale by 256 updates, matching on-policy performance across six models ranging from 1.7B to 32B.

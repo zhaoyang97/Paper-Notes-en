@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 296b008af5926661
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards A Generative Protein Evolution Machine with DPLM-Evo
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00182](https://arxiv.org/abs/2605.00182)  
 **Code**: None  
 **Area**: Protein Generation / Discrete Diffusion / Biomedicine  
-**Keywords**: Protein Language Models, Discrete Diffusion, Evolutionary Modeling, Variable-length Generation, Insertion/Deletion (Indels)
+**Keywords**: Protein Language Models, Discrete Diffusion, Evolutionary Modeling, Variable-length Generation, Insertion/Deletion (Indels)  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/](https://en.papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/)  
 
 ## TL;DR
 This paper proposes DPLM-Evo, which extends the discrete diffusion of protein language models from "mask-replacement only" to "explicit modeling of substitution + insertion + deletion." By decoupling variable-length observed sequences into an upsampled latent alignment space ($2L$) and utilizing contextualized evolutionary noise kernels, DPLM-Evo achieves variable-length evolutionary generation and trajectory-based protein post-editing/optimization. It achieves SOTA on ProteinGym single-sequence variant effect prediction.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0093449bda85956b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/finding_diverse_solutions_parameterized_by_cliquewidth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/finding_diverse_solutions_parameterized_by_cliquewidth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding Diverse Solutions Parameterized by Cliquewidth
 
 **Conference**: AAAI 2026
@@ -22,7 +25,8 @@ content_hash: 0093449bda85956b
 **Authors**: Karolina Drabik, Tomáš Masařík (University of Warsaw)
 **Code**: Not released (purely theoretical work)  
 **Area**: Other
-**Keywords**: Parameterized complexity, diverse solutions, cliquewidth, dynamic programming, MSO1 logic, Venn diversity measure
+**Keywords**: Parameterized complexity, diverse solutions, cliquewidth, dynamic programming, MSO1 logic, Venn diversity measure  
+**Web**: [https://en.papernotes.org/AAAI2026/others/finding_diverse_solutions_parameterized_by_cliquewidth/](https://en.papernotes.org/AAAI2026/others/finding_diverse_solutions_parameterized_by_cliquewidth/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: ef305600ff7211b7
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prior-Data Fitted Networks for In-Context Off-Policy Evaluation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.34035](https://arxiv.org/abs/2610.34035)  
 **OpenReview**: [https://openreview.net/forum?id=oCe9jXGzQE](https://openreview.net/forum?id=oCe9jXGzQE)  
 **Area**: Reinforcement Learning  
-**Keywords**: Off-Policy Evaluation, Prior-Data Fitted Networks, In-Context Learning, Markov Decision Processes, Small-Sample Estimation
+**Keywords**: Off-Policy Evaluation, Prior-Data Fitted Networks, In-Context Learning, Markov Decision Processes, Small-Sample Estimation  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/](https://en.papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/)  
 
 ## TL;DR
 This paper introduces InCOPE, a prior-data fitted network for finite tabular MDPs that pretrains on synthetic off-policy evaluation tasks with exact dynamic programming labels so a frozen network can estimate target-policy returns in a single forward pass from limited behavior-policy logs, reducing MAE by 19.7%–67.1% over the strongest baseline across four domains.

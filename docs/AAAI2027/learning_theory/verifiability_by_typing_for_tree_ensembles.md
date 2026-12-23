@@ -11,12 +11,17 @@ tags:
   - Type systems
 content_hash: f2af72305e1e0d17
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verifiability by Typing for Tree Ensembles
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2612.09148](https://arxiv.org/abs/2612.09148)  
 **Area**: Learning Theory  
 **Keywords**: tree ensembles, robustness verification, type systems, verifiable learning, LightGBM  
+**Web**: [https://en.papernotes.org/AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles/](https://en.papernotes.org/AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles/)  
 
 ## TL;DR
 

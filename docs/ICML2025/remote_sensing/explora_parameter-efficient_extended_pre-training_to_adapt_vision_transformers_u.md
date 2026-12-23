@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1383635cc9cef830
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/remote_sensing/explora_parameter-efficient_extended_pre-training_to_adapt_vision_transformers_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/remote_sensing/explora_parameter-efficient_extended_pre-training_to_adapt_vision_transformers_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExPLoRA: Parameter-Efficient Extended Pre-Training to Adapt Vision Transformers under Domain Shifts
 
 **Conference**: ICML2025  
 **arXiv**: [2406.10973](https://arxiv.org/abs/2406.10973)  
 **Code**: [https://samar-khanna.github.io/ExPLoRA/](https://samar-khanna.github.io/ExPLoRA/)  
 **Area**: Remote Sensing  
-**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Domain Adaptation, Vision Foundation Models, Remote Sensing, Self-Supervised Pre-Training
+**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Domain Adaptation, Vision Foundation Models, Remote Sensing, Self-Supervised Pre-Training  
+**Web**: [https://en.papernotes.org/ICML2025/remote_sensing/explora_parameter-efficient_extended_pre-training_to_adapt_vision_transformers_u/](https://en.papernotes.org/ICML2025/remote_sensing/explora_parameter-efficient_extended_pre-training_to_adapt_vision_transformers_u/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41e5e6b772508322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounded 3D-Aware Spatial Vision-Language Modeling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.30307](https://arxiv.org/abs/2605.30307)  
 **Code**: https://www.anjiecheng.me/gr3d (Project Page)  
 **Area**: Multi-modal VLM / 3D Vision / Spatial Understanding  
-**Keywords**: Spatial VLM, implicit grounding, monocular 3D detection, visual Chain-of-Thought, region prompts
+**Keywords**: Spatial VLM, implicit grounding, monocular 3D detection, visual Chain-of-Thought, region prompts  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/](https://en.papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/)  
 
 ## TL;DR
 GR3D unifies three grounding capabilities—explicit 2D grounding, implicit 2D grounding, and monocular 3D grounding—into a single spatial VLM. The model generates a spatial Chain-of-Thought (CoT) while simultaneously grounding mentioned objects as region tokens inserted back into the text stream. These grounded regions then serve as queries to predict 3D boxes in the camera view, achieving significant performance gains on Omni3D detection and multiple spatial reasoning benchmarks.

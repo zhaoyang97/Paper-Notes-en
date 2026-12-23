@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3088334502953d80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-MC-Affect: LLM-Based Monte Carlo Modeling of Affective Trajectories and Latent Ambiguity for Interpersonal Dynamic Insight
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 3088334502953d80
 **Code**: Link not publicized (Code address not provided in cache)  
 **Area**: Affective Computing / Dialogue Analysis / Educational Dialogue  
 **Keywords**: Probabilistic Affective Modeling, Monte Carlo Sampling, Affective Trajectories, Latent Ambiguity, Interpersonal Dynamics  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/](https://en.papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/)  
 
 ## TL;DR
 This paper proposes LLM-MC-Affect, which transforms affective states in dialogue from single-point labels into latent distributions approximated by stochastic LLM decoding. It further utilizes mean, variance, cross-correlation, and slope metrics to analyze affective synchrony and dominance in teacher-student dialogues.

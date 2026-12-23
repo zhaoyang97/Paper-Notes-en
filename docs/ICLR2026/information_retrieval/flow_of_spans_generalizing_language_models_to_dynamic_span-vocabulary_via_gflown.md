@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d25a740749462e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/flow_of_spans_generalizing_language_models_to_dynamic_span-vocabulary_via_gflown/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/flow_of_spans_generalizing_language_models_to_dynamic_span-vocabulary_via_gflown/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow of Spans: Generalizing Language Models to Dynamic Span-Vocabulary via GFlowNets
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.10583](https://arxiv.org/abs/2602.10583)  
 **Code**: [GitHub](https://github.com/sappho-x/Flow-of-Spans)  
 **Area**: Information Retrieval  
-**Keywords**: GFlowNets, Dynamic Vocabulary, span generation, DAG state space, text generation
+**Keywords**: GFlowNets, Dynamic Vocabulary, span generation, DAG state space, text generation  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/flow_of_spans_generalizing_language_models_to_dynamic_span-vocabulary_via_gflown/](https://en.papernotes.org/ICLR2026/information_retrieval/flow_of_spans_generalizing_language_models_to_dynamic_span-vocabulary_via_gflown/)  
 
 ## TL;DR
 

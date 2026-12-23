@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5cee3e930646a5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Core Context Aware Transformers for Long Context Language Modeling
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.12465](https://arxiv.org/abs/2412.12465)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Long Context Modeling, Efficient Attention, KV Cache Compression, Core Context, Linear Complexity
+**Keywords**: Long Context Modeling, Efficient Attention, KV Cache Compression, Core Context, Linear Complexity  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/](https://en.papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/)  
 
 ## TL;DR
 

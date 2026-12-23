@@ -13,13 +13,18 @@ tags:
 date: 2026-12-19
 content_hash: 0e0b15112d44c143
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Gradient Descent with Stochastic Rounding on Fixed-Point Grids for Quadratic Objectives
 
 **Conference**: ICLR 2027  
 **arXiv**: [2612.06845](https://arxiv.org/abs/2612.06845)  
 **OpenReview**: [https://openreview.net/forum?id=G7oo8Xl4y4](https://openreview.net/forum?id=G7oo8Xl4y4)  
 **Area**: Optimization & Theory  
-**Keywords**: stochastic rounding, fixed-point grid, gradient descent, hitting time, optimization error
+**Keywords**: stochastic rounding, fixed-point grid, gradient descent, hitting time, optimization error  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/](https://en.papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/)  
 
 ## TL;DR
 This paper models stochastic-rounding gradient descent (SR-GD) on fixed-point grids for quadratic objectives as a discrete Markov chain and proves tight bounds on its hitting time and optimization error, showing that convergence is no longer governed solely by the Hessian spectrum and can jump from $O(\log d)$ to $e^{\Omega(d)}$ due to eigenbasis rotation or the sub-grid location of the minimizer.

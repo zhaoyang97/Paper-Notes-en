@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f59db16d9efaee51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Collapse of Generative Paths: A Criterion and Correction for Diffusion Steering
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.10339](https://arxiv.org/abs/2512.10339)  
 **Code**: https://ziseoklee.github.io/projects/ACE/ (Available, project page)  
 **Area**: Computational Biology  
-**Keywords**: Marginal Path Collapse, Path Existence Criterion, Adaptive Exponent Correction, Feynman–Kac Guidance, Heterogeneous Noise Scheduling
+**Keywords**: Marginal Path Collapse, Path Existence Criterion, Adaptive Exponent Correction, Feynman–Kac Guidance, Heterogeneous Noise Scheduling  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/](https://en.papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/)  
 
 ## TL;DR
 This paper identifies **Marginal Path Collapse (MPC)**—where intermediate composite densities become non-integrable—as a silent failure in inference-time guidance that combines multiple heterogeneous diffusion/flow models via a ratio-of-densities. It proposes a necessary and sufficient **Path Existence Criterion (PEC)** $C(t)>0$ to diagnose collapse and introduces **ACE**, which dynamically corrects paths by applying bump functions to exponents $\gamma_i(t)$. By extending Feynman–Kac correctors to time-varying exponents, ACE significantly outperforms constant-exponent baselines like NR and FKC in synthetic Checkerboard, flexible pose scaffold decoration, and COCO-MIG multi-attribute generation tasks.

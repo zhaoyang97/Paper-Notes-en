@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2f619ca5ef4b3e08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Efficient Partitioned DNN Inference on Resource-Constrained Android Crowds
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 2f619ca5ef4b3e08
 **Code**: Private (Subsystem of the CROWDio framework for DNN scheduling)  
 **Area**: Model Compression / Edge Deployment / Mobile Crowdsourced Inference  
 **Keywords**: Memory-efficient inference, model partitioning, edge ML, ONNX, Android, pipeline scheduling  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/](https://en.papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/)  
 
 ## TL;DR
 This work presents the design of the "DNN Pipeline Scheduling Subsystem" within the CROWDio framework. Without modifying the model itself (no pruning, quantization, or distillation), a complete ONNX model is partitioned into layers and distributed across multiple Android devices with RAM as low as 3.3–7.4 GB for pipelined inference. By employing five mechanisms—**JIT lazy loading, single-partition residency constraint, 4-tier affinity scheduling, zlib-compressed tensor transfer, and streaming 1:1 dependencies**—the peak RSS on each device is suppressed to $43\pm 2$ MB, achieving batch latencies 34% faster than traditional barrier synchronization.

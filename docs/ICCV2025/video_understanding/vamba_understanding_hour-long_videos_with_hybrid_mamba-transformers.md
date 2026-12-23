@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebc7bb84d5be3a10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/vamba_understanding_hour-long_videos_with_hybrid_mamba-transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/vamba_understanding_hour-long_videos_with_hybrid_mamba-transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vamba: Understanding Hour-Long Videos with Hybrid Mamba-Transformers
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11579](https://arxiv.org/abs/2503.11579)  
 **Code**: [GitHub](https://tiger-ai-lab.github.io/Vamba/)  
 **Area**: Video Understanding
-**Keywords**: Long video understanding, Mamba, hybrid architecture, large multimodal models, computational efficiency
+**Keywords**: Long video understanding, Mamba, hybrid architecture, large multimodal models, computational efficiency  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/vamba_understanding_hour-long_videos_with_hybrid_mamba-transformers/](https://en.papernotes.org/ICCV2025/video_understanding/vamba_understanding_hour-long_videos_with_hybrid_mamba-transformers/)  
 
 ## TL;DR
 

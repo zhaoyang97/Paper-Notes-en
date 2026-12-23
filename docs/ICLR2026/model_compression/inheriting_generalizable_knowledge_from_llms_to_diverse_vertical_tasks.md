@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88120dfcc25b75f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m38vyzeoO0](https://openreview.net/forum?id=m38vyzeoO0)  
 **Code**: None  
 **Area**: Model Compression / Knowledge Transfer / Efficient Pre-training  
-**Keywords**: Knowledge Inheritance, Gene Matrix, Spectral Alignment, Adaptive Scaling, Lightweight Model Initialization
+**Keywords**: Knowledge Inheritance, Gene Matrix, Spectral Alignment, Adaptive Scaling, Lightweight Model Initialization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/](https://en.papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/)  
 
 ## TL;DR
 This paper proposes MASA (Matrix-level Alignment and Scalable Adaptation), which uses a set of minimal "gene matrices" to align with the FFN weights of LLMs to extract generalizable knowledge (via output and spectral alignment). These matrices are then reshaped to arbitrary dimensions using SVD-based adaptive scaling to initialize the FFN layers of lightweight models. This allows an 877M small model to achieve over 85% of the performance of a 7B source model on various vertical tasks, requiring significantly less pre-training data and converging faster than random initialization, distillation, or pruning.

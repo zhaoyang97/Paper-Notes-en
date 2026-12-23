@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2ea0d12df2a8cc53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/nearly_zero-cost_protection_against_mimicry_by_personalized_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/nearly_zero-cost_protection_against_mimicry_by_personalized_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nearly Zero-Cost Protection Against Mimicry by Personalized Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11423](https://arxiv.org/abs/2412.11423)  
 **Code**: [https://webtoon.github.io/impasto](https://webtoon.github.io/impasto)  
 **Area**: Image Generation/Image Protection  
-**Keywords**: Image Protection, Adversarial Perturbation, Diffusion Models, Personalized Defense, Real-time Protection, Mixture of Perturbations
+**Keywords**: Image Protection, Adversarial Perturbation, Diffusion Models, Personalized Defense, Real-time Protection, Mixture of Perturbations  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/nearly_zero-cost_protection_against_mimicry_by_personalized_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/nearly_zero-cost_protection_against_mimicry_by_personalized_diffusion_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad82d513498ffbcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClipGStream: Clip-Stream Gaussian Splatting for Any Length and Any Motion Multi-View Dynamic Scene Reconstruction
 
 **Conference**: CVPR2026  
 **arXiv**: [2604.13746](https://arxiv.org/abs/2604.13746)  
 **Code**: Project Page https://liangjie1999.github.io/ClipGStreamWeb/ (Available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic scene reconstruction, Gaussian Splatting, long sequences, large motion, temporal consistency
+**Keywords**: Dynamic scene reconstruction, Gaussian Splatting, long sequences, large motion, temporal consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/](https://en.papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/)  
 
 ## TL;DR
 ClipGStream partitions dynamic videos into several clips and employs a "Clip-Stream" hybrid paradigm, where a "Reference Clip" establishes the base and "Source Clips" perform incremental training on that base. This approach preserves the intra-clip temporal stability of Clip-based methods while inheriting the scalability of Frame-Stream methods, achieving flicker-free, low-memory, SOTA dynamic Gaussian reconstruction on 1400-frame sequences with significant motion.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dbe8f01ebf242eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/perceptual_inductive_bias_is_what_you_need_before_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/perceptual_inductive_bias_is_what_you_need_before_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perceptual Inductive Bias is What You Need Before Contrastive Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.01201](https://arxiv.org/abs/2506.01201)  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: Contrastive Learning, Perceptual Inductive Bias, Shape Prototypes, Intrinsic Image Decomposition, Pre-pretraining
+**Keywords**: Contrastive Learning, Perceptual Inductive Bias, Shape Prototypes, Intrinsic Image Decomposition, Pre-pretraining  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/perceptual_inductive_bias_is_what_you_need_before_contrastive_learning/](https://en.papernotes.org/CVPR2025/self_supervised/perceptual_inductive_bias_is_what_you_need_before_contrastive_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 911e75fd3c61011d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Scalable and Valid Conditional Independence Testing with Spectral Representations
 
 **Conference**: ICML2026  
 **arXiv**: [2512.19510](https://arxiv.org/abs/2512.19510)  
 **Code**: [github.com/alekfrohlich/SCIT](https://github.com/alekfrohlich/SCIT)  
 **Area**: Causal Inference / Conditional Independence Testing / Representation Learning  
-**Keywords**: Conditional Independence Testing, Partial Covariance Operator, Spectral Representation Learning, Contrastive Learning, Chi-squared Null Distribution
+**Keywords**: Conditional Independence Testing, Partial Covariance Operator, Spectral Representation Learning, Contrastive Learning, Chi-squared Null Distribution  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/](https://en.papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/)  
 
 ## TL;DR
 SpectralCIT approximates the "partial covariance operator"—a core concept in kernel methods for characterizing conditional independence—using low-dimensional spectral features learned by neural networks. It then constructs a simple HSIC-like statistic for testing. By employing a bi-level contrastive algorithm to learn the leading singular features of the operator, the authors prove that the statistic asymptotically follows a chi-squared distribution under the null hypothesis and possesses power guarantees under the alternative hypothesis. This approach effectively bridges the theoretical rigor of kernel methods with the scalability of modern representation learning.

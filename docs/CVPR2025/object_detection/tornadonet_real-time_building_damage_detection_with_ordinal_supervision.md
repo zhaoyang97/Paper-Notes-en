@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b8122e9dff8cf06c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # TornadoNet: Real-Time Building Damage Detection with Ordinal Supervision
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11557](https://arxiv.org/abs/2603.11557)  
 **Code**: [https://github.com/crumeike/TornadoNet](https://github.com/crumeike/TornadoNet)  
 **Area**: Object Detection / Disaster Assessment  
-**Keywords**: Building damage detection, ordinal classification, object detection, tornado disaster, real-time inference
+**Keywords**: Building damage detection, ordinal classification, object detection, tornado disaster, real-time inference  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/](https://en.papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/)  
 
 ## TL;DR
 TornadoNet builds the first systematic benchmark for post-tornado street-view building damage assessment. By comparing the performance of the YOLO series (CNNs) and RT-DETR (Transformers) on a 5-level damage detection task and proposing an ordinal-aware supervision strategy, it improves the mAP@0.5 of RT-DETR by 4.8 percentage points. This demonstrates the effectiveness of incorporating the ordinal nature of damage severity into the loss function design.

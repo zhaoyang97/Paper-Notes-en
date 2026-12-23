@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: 005a6bfb1773f39b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense Process Supervision for Search Agents via Fact Utility Estimation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1050/)  
 **Area**: Medical LLM  
-**Keywords**: Search Agent, Process Supervision, Fact Utility Estimation, Bayesian Inference, Reinforcement Learning
+**Keywords**: Search Agent, Process Supervision, Fact Utility Estimation, Bayesian Inference, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/](https://en.papernotes.org/EMNLP2026/medical_nlp/dense_process_supervision_for_search_agents_via_faithful_knowled/)  
 
 ## TL;DR
 Addressing the credit assignment challenge in RL-trained search agents caused by sparse outcome rewards and implicit intermediate contributions, FactAgent represents accumulated evidence within an explicit fact store, infers the posterior utility of semantic fact clusters from group rollouts via Bayesian estimation, and applies potential-based reward shaping to deliver dense step-level process supervision.

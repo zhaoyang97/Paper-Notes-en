@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b37850df7fe6540d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/multi-modal_masked_autoencoders_for_learning_image-spectrum_associations_for_gal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/multi-modal_masked_autoencoders_for_learning_image-spectrum_associations_for_gal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Modal Masked Autoencoders for Learning Image-Spectrum Associations for Galaxy Evolution and Cosmology
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22527](https://arxiv.org/abs/2510.22527)  
 **Code**: Available (GitHub + Zenodo dataset GalaxiesML-Spectra)  
 **Area**: Astrophysics / Multimodal Learning
-**Keywords**: Multimodal masked autoencoders, galaxy images, spectral reconstruction, redshift regression, missing modality
+**Keywords**: Multimodal masked autoencoders, galaxy images, spectral reconstruction, redshift regression, missing modality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/multi-modal_masked_autoencoders_for_learning_image-spectrum_associations_for_gal/](https://en.papernotes.org/NeurIPS2025/physics/multi-modal_masked_autoencoders_for_learning_image-spectrum_associations_for_gal/)  
 
 ## TL;DR
 

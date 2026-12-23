@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a9690f8284a2b72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/humanmm_global_human_motion_recovery_from_multi-shot_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/humanmm_global_human_motion_recovery_from_multi-shot_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumanMM: Global Human Motion Recovery from Multi-shot Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.07597](https://arxiv.org/abs/2503.07597)  
 **Code**: Yes (provided on project page)  
 **Area**: Human Understanding  
-**Keywords**: Human Motion Recovery, Multi-shot Videos, Global Coordinate System, Shot Transition Alignment, SLAM
+**Keywords**: Human Motion Recovery, Multi-shot Videos, Global Coordinate System, Shot Transition Alignment, SLAM  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/humanmm_global_human_motion_recovery_from_multi-shot_videos/](https://en.papernotes.org/CVPR2025/human_understanding/humanmm_global_human_motion_recovery_from_multi-shot_videos/)  
 
 ## TL;DR
 HumanMM proposes the first framework to recover 3D human motion in the global coordinate system from multi-shot videos. By integrating a shot transition detector, enhanced SLAM, calibration-based orientation alignment, and a motion integrator, it achieves continuous motion reconstruction across shot transitions.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c9c7ae219a6839df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-based Nearest Neighbors with Dynamic Updates via Random Walks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c9c7ae219a6839df
 **Code**: To be confirmed  
 **Area**: Information Retrieval / Approximate Nearest Neighbor Search (ANN)  
 **Keywords**: HNSW, Vector Deletion, Random Walk, Graph Sparsification, Hitting Time, RAG  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/](https://en.papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/)  
 
 ## TL;DR
 This paper proposes a novel theoretical framework based on random walks for the HNSW graph index and designs the **SPatch** deletion algorithm—which "clique-ies then sparsifies" in the neighborhood after node deletion—achieving an optimal trade-off across recall, query speed, deletion latency, and memory footprint.

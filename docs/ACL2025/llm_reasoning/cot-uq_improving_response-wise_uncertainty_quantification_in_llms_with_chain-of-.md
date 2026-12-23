@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a90c307d054c17ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoT-UQ: Improving Response-wise Uncertainty Quantification in LLMs with Chain-of-Thought
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.17214](https://arxiv.org/abs/2502.17214)  
 **Code**: [https://github.com/ZBox1005/CoT-UQ](https://github.com/ZBox1005/CoT-UQ)  
 **Area**: LLM Reasoning  
-**Keywords**: Uncertainty Quantification, Chain-of-Thought, Keyword Extraction, Confidence Calibration, Overconfidence
+**Keywords**: Uncertainty Quantification, Chain-of-Thought, Keyword Extraction, Confidence Calibration, Overconfidence  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/](https://en.papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/)  
 
 ## TL;DR
 To address the overconfidence of LLMs in reasoning tasks, this paper proposes the CoT-UQ framework, which integrates keyword extraction and importance scoring from CoT reasoning steps into the uncertainty quantification process, achieving an average AUROC improvement of 5.9% on logical and mathematical reasoning tasks.

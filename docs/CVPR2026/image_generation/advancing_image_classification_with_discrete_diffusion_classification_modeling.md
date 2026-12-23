@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f86b1039e825b1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/advancing_image_classification_with_discrete_diffusion_classification_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/advancing_image_classification_with_discrete_diffusion_classification_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Image Classification with Discrete Diffusion Classification Modeling
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f86b1039e825b1b
 **Code**: https://github.com/omerb01/didicm  
 **Area**: Diffusion Models / Image Classification  
 **Keywords**: Discrete Diffusion, Image Classification, Concrete Score, Posterior Modeling, Uncertainty  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/advancing_image_classification_with_discrete_diffusion_classification_modeling/](https://en.papernotes.org/CVPR2026/image_generation/advancing_image_classification_with_discrete_diffusion_classification_modeling/)  
 
 ## TL;DR
 The authors transform image classification from "one-shot label prediction" into "running a diffusion process in a discrete class label space to approximate the posterior $P(c\mid y)$." By predicting a Concrete Score for iterative denoising, the method outperforms equivalent ResNets on ImageNet with only a few diffusion steps, with the performance gap Widening as input degradation (low resolution / sparse data) increases.

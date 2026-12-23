@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eddc684f90569bb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Neural Incentive Design with Parameterized Mean-Field Approximation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21442](https://arxiv.org/abs/2510.21442)  
 **Code**: None  
 **Area**: Reinforcement Learning / Game Theory
-**Keywords**: incentive design, mean-field game, Nash equilibrium, auction, multi-agent
+**Keywords**: incentive design, mean-field game, Nash equilibrium, auction, multi-agent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/)  
 
 ## TL;DR
 This paper proposes the AMID algorithm, which formalizes the multi-agent incentive design (ID) problem as a parameterized mean-field game (PMFG), proves that the finite-$N$-agent objective approximates the infinite-population limit at a rate of $\mathscr{O}(1/\sqrt{N})$, and achieves substantial revenue improvements across multiple auction settings.

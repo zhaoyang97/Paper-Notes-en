@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a11988266b18dcc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/shieldedcode_learning_robust_representations_for_virtual_machine_protected_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/shieldedcode_learning_robust_representations_for_virtual_machine_protected_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShieldedCode: Learning Robust Representations for Virtual Machine Protected Code
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20679](https://arxiv.org/abs/2601.20679)  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: Virtual Machine Protection, Code Representation Learning, Contrastive Learning, Polymorphic Generation, Software Security
+**Keywords**: Virtual Machine Protection, Code Representation Learning, Contrastive Learning, Polymorphic Generation, Software Security  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/shieldedcode_learning_robust_representations_for_virtual_machine_protected_code/](https://en.papernotes.org/ICLR2026/code_intelligence/shieldedcode_learning_robust_representations_for_virtual_machine_protected_code/)  
 
 ## TL;DR
 

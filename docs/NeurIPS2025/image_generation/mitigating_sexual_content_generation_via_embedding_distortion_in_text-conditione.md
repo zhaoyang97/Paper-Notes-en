@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 063de7d4e1cc7aa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/mitigating_sexual_content_generation_via_embedding_distortion_in_text-conditione/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/mitigating_sexual_content_generation_via_embedding_distortion_in_text-conditione/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Sexual Content Generation via Embedding Distortion in Text-conditioned Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.18877](https://arxiv.org/abs/2501.18877)  
 **Code**: Unavailable  
 **Area**: Diffusion Models / Safety & Defense
-**Keywords**: Unsafe content mitigation, embedding space distortion, text encoder, adversarial attack defense, NSFW filtering
+**Keywords**: Unsafe content mitigation, embedding space distortion, text encoder, adversarial attack defense, NSFW filtering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/mitigating_sexual_content_generation_via_embedding_distortion_in_text-conditione/](https://en.papernotes.org/NeurIPS2025/image_generation/mitigating_sexual_content_generation_via_embedding_distortion_in_text-conditione/)  
 
 ## TL;DR
 

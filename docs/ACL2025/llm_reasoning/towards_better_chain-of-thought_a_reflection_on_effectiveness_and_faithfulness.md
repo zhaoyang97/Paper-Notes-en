@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ce1463a0c99ae2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Better Chain-of-Thought: A Reflection on Effectiveness and Faithfulness
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.18915](https://arxiv.org/abs/2405.18915)  
 **Code**: [Available](https://github.com/BugMakerzzz/better_cot)  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought, Reasoning Effectiveness, Reasoning Faithfulness, Information Gain, Information Flow
+**Keywords**: Chain-of-Thought, Reasoning Effectiveness, Reasoning Faithfulness, Information Gain, Information Flow  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/](https://en.papernotes.org/ACL2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/)  
 
 ## TL;DR
 

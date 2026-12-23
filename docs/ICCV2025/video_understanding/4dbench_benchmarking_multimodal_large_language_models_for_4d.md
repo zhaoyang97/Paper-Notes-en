@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f6a8073c79d2c1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4D-Bench: Benchmarking Multi-modal Large Language Models for 4D Object Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.17827](https://arxiv.org/abs/2503.17827)  
 **Code**: [https://4dbench.github.io/](https://4dbench.github.io/)  
 **Area**: Video Understanding / Multimodal VLM
-**Keywords**: 4D understanding, multimodal large language models, benchmark, multi-view temporal understanding, 4D object QA
+**Keywords**: 4D understanding, multimodal large language models, benchmark, multi-view temporal understanding, 4D object QA  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/](https://en.papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/)  
 
 ## TL;DR
 This paper introduces 4D-Bench, the first benchmark for evaluating multimodal large language models (MLLMs) on 4D object understanding (i.e., 3D objects with temporal evolution). It comprises two core tasks: 4D Object QA (751 QA pairs) and 4D Object Captioning (580 objects × 5 annotations). Evaluation reveals that even the state-of-the-art GPT-4o achieves only 63% accuracy compared to 91% for humans, exposing a substantial gap in multi-view spatiotemporal understanding among MLLMs.

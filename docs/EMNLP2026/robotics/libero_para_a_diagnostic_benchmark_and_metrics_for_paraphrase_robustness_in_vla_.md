@@ -15,6 +15,9 @@ date: 2026-11-08
 content_hash: 93fe7bda55255e6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIBERO-Para: A Diagnostic Benchmark and Metrics for Paraphrase Robustness in VLA Models
 
 **Conference**: EMNLP 2026  
@@ -22,6 +25,7 @@ content_hash: 93fe7bda55255e6c
 **Code**: [https://github.com/cau-hai-lab/LIBERO-Para](https://github.com/cau-hai-lab/LIBERO-Para)  
 **Area**: Robotics & Embodied AI  
 **Keywords**: Vision-Language-Action models, paraphrase robustness, embodied benchmark, PRIDE metric, task identification  
+**Web**: [https://en.papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/](https://en.papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/)  
 
 ## TL;DR
 This paper introduces LIBERO-Para, the first controlled diagnostic benchmark that independently decouples action and object expressions to evaluate paraphrase robustness in Vision-Language-Action (VLA) models, alongside PRIDE, a difficulty-grounded deviation metric. Across seven diverse VLA configurations, the study exposes a pervasive 22–52 percentage point performance drop, demonstrates that object lexical variation acts as the primary bottleneck, and proves via DTW trajectory analysis that 80–96% of failures stem from planning-level task identification divergence rather than motor control execution.

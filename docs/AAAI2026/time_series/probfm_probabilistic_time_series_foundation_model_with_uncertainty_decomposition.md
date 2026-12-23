@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 465dc016857d430e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProbFM: Probabilistic Time Series Foundation Model with Uncertainty Decomposition
 
 **Conference**: AAAI2026  
 **arXiv**: [2601.10591](https://arxiv.org/abs/2601.10591)  
 **Code**: To be confirmed  
 **Area**: Time Series  
-**Keywords**: time series, foundation model, uncertainty quantification, deep evidential regression, financial forecasting
+**Keywords**: time series, foundation model, uncertainty quantification, deep evidential regression, financial forecasting  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/](https://en.papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/)  
 
 ## TL;DR
 This work is the first to introduce Deep Evidential Regression (DER) with a Normal-Inverse-Gamma prior into a time series foundation model architecture, enabling epistemic-aleatoric uncertainty decomposition in a single forward pass. The practical value of uncertainty-aware trading strategies is validated on cryptocurrency forecasting.

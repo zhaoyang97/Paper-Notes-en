@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99c135354a0c171c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hölder++: Improving the Quality-Coherence Trade-off in Multimodal VAEs
 
 **Conference**: ICML2026  
 **arXiv**: [2606.13381](https://arxiv.org/abs/2606.13381)  
 **Code**: To be confirmed  
 **Area**: Multimodal Generation / Variational Autoencoders  
-**Keywords**: Multimodal VAE, Hölder Pooling, Shared-Private Representation, Hierarchical Inference, Quality-Coherence Trade-off
+**Keywords**: Multimodal VAE, Hölder Pooling, Shared-Private Representation, Hierarchical Inference, Quality-Coherence Trade-off  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/](https://en.papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/)  
 
 ## TL;DR
 Addressing the long-standing "generation quality vs. cross-modal coherence" trade-off in multimodal VAEs, this paper proposes Hölder++. It introduces the first exact implementation of symmetric Hölder pooling ($\alpha=0.5$) as a modality aggregator, combined with shared-private subspace separation and top-down hierarchical inference. These architectural improvements push the quality-coherence Pareto frontier to SOTA across four benchmarks.

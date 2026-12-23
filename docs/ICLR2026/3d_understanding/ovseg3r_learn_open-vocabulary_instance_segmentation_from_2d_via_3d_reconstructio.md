@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2393156311e999c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/) for clean math rendering, diagrams, and cross-venue search.
+
 # OVSeg3R: Learn Open-vocabulary Instance Segmentation from 2D via 3D Reconstruction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rIMOXvaLAe](https://openreview.net/forum?id=rIMOXvaLAe)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-vocabulary 3D Instance Segmentation, 3D Reconstruction, 2D-to-3D Lifting, View-level Supervision, Superpoints
+**Keywords**: Open-vocabulary 3D Instance Segmentation, 3D Reconstruction, 2D-to-3D Lifting, View-level Supervision, Superpoints  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/](https://en.papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/)  
 
 ## TL;DR
 OVSeg3R is a training scheme: it treats point clouds obtained from 3D reconstruction of 2D videos as input, lifts open-vocabulary 2D instance segmentation results to 3D as annotations using reconstructed 2D-3D correspondences, and stabilizes training with "View-level Instance Partitioning" (VIP) and "2D Instance Boundary-aware Superpoints" (IBSp). It extends a closed-set SOTA 3D segmenter into an open-vocabulary model, achieving +2.3 mAP overall and +7.7 mAP on novel classes on ScanNet200.

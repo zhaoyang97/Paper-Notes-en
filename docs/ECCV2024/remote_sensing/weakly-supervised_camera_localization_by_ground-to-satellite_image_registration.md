@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bbfab41d4d7dad0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weakly-Supervised Camera Localization by Ground-to-Satellite Image Registration
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.06471](https://arxiv.org/abs/2409.06471)  
 **Code**: [https://github.com/YujiaoShi/G2SWeakly](https://github.com/YujiaoShi/G2SWeakly)  
 **Area**: Remote Sensing / Cross-View Camera Localization  
-**Keywords**: Weakly-Supervised Localization, Ground-to-Satellite Image Registration, Self-Supervised Rotation Estimation, Contrastive Learning, Cross-View Feature Matching
+**Keywords**: Weakly-Supervised Localization, Ground-to-Satellite Image Registration, Self-Supervised Rotation Estimation, Contrastive Learning, Cross-View Feature Matching  
+**Web**: [https://en.papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/](https://en.papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/)  
 
 ## TL;DR
 

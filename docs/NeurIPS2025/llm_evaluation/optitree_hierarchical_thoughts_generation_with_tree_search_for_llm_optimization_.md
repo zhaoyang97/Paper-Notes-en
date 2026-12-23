@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffe26eb58419a89e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/optitree_hierarchical_thoughts_generation_with_tree_search_for_llm_optimization_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/optitree_hierarchical_thoughts_generation_with_tree_search_for_llm_optimization_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OptiTree: Hierarchical Thoughts Generation with Tree Search for LLM Optimization Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22192](https://arxiv.org/abs/2510.22192)  
 **Code**: [GitHub](https://github.com/MIRALab-USTC/OptiTree/tree/main)  
 **Area**: LLM Evaluation
-**Keywords**: Operations Research Modeling, LLM Reasoning, Tree Search, Subproblem Decomposition, Hierarchical Thoughts
+**Keywords**: Operations Research Modeling, LLM Reasoning, Tree Search, Subproblem Decomposition, Hierarchical Thoughts  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/optitree_hierarchical_thoughts_generation_with_tree_search_for_llm_optimization_/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/optitree_hierarchical_thoughts_generation_with_tree_search_for_llm_optimization_/)  
 
 ## TL;DR
 

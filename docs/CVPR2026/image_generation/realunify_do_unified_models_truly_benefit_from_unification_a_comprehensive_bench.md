@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3c0590f6f9c923b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealUnify: Do Unified Models Truly Benefit from Unification? A Comprehensive Benchmark
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.24897](https://arxiv.org/abs/2509.24897)  
 **Code**: [https://github.com/FrankYang-17/RealUnify](https://github.com/FrankYang-17/RealUnify)  
 **Area**: Image Generation  
-**Keywords**: Unified models, capability synergy, understanding and generation, benchmark, bidirectional evaluation
+**Keywords**: Unified models, capability synergy, understanding and generation, benchmark, bidirectional evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/](https://en.papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/)  
 
 ## TL;DR
 This paper proposes RealUnify, the first benchmark specifically designed to evaluate the bidirectional synergy between understanding and generation capabilities in unified models. Through 1000 human-annotated instances and a dual evaluation protocol (direct and stepwise), it reveals that while current unified models possess both understanding and generation capabilities, they fail to achieve true capability synergy in end-to-end scenarios.

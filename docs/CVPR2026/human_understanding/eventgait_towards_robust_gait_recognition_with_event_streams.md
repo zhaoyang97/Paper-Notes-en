@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: da76a0bcb8b4c52a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # EventGait: Towards Robust Gait Recognition with Event Streams
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: da76a0bcb8b4c52a
 **Code**: https://github.com/QUEAHREN/EventGait  
 **Area**: Human Understanding / Gait Recognition  
 **Keywords**: Gait Recognition, Event Camera, Spiking Neural Networks, Cross-modal Structural Alignment, Dual-stream Network  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/](https://en.papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/)  
 
 ## TL;DR
 EventGait performs gait recognition using event cameras and proposes a dual-stream framework: a dynamic stream uses a Mixture of Spiking Experts (MoSE) with varying membrane time constants to adaptively capture multi-scale motion, while a static stream employs Cross-modal Structural Alignment (CroSA) with DINOv2 as a teacher to distill dense shape priors into sparse events. It matches camera-based methods in normal light and significantly outperforms them in low light (+37.3% at night) on both synthetic and real event gait benchmarks.

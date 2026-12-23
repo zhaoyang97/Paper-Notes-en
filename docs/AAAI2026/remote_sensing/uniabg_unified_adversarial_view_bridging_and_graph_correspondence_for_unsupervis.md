@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 653c27e803c82643
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/remote_sensing/uniabg_unified_adversarial_view_bridging_and_graph_correspondence_for_unsupervis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/remote_sensing/uniabg_unified_adversarial_view_bridging_and_graph_correspondence_for_unsupervis/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniABG: Unified Adversarial View Bridging and Graph Correspondence for Unsupervised Cross-View Geo-Localization
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.12054](https://arxiv.org/abs/2511.12054)  
 **Code**: [GitHub](https://github.com/chenqi142/UniABG)  
 **Area**: Remote Sensing
-**Keywords**: cross-view geo-localization, unsupervised, adversarial learning, graph filtering, pseudo-label
+**Keywords**: cross-view geo-localization, unsupervised, adversarial learning, graph filtering, pseudo-label  
+**Web**: [https://en.papernotes.org/AAAI2026/remote_sensing/uniabg_unified_adversarial_view_bridging_and_graph_correspondence_for_unsupervis/](https://en.papernotes.org/AAAI2026/remote_sensing/uniabg_unified_adversarial_view_bridging_and_graph_correspondence_for_unsupervis/)  
 
 ## TL;DR
 

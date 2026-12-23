@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1565481a125b1f26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/calibraeval_calibrating_prediction_distribution_to_mitigate_selection_bias_in_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/calibraeval_calibrating_prediction_distribution_to_mitigate_selection_bias_in_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # CalibraEval: Calibrating Prediction Distribution to Mitigate Selection Bias in LLMs-as-Judges
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.15393](https://arxiv.org/abs/2410.15393)  
 **Code**: [github.com/CSHaitao/CalibraEval](https://github.com/CSHaitao/CalibraEval)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Evaluation, Selection Bias, Calibration, Non-parametric Algorithm, Debiasing
+**Keywords**: LLM Evaluation, Selection Bias, Calibration, Non-parametric Algorithm, Debiasing  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/calibraeval_calibrating_prediction_distribution_to_mitigate_selection_bias_in_ll/](https://en.papernotes.org/ACL2025/llm_evaluation/calibraeval_calibrating_prediction_distribution_to_mitigate_selection_bias_in_ll/)  
 
 ## TL;DR
 

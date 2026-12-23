@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0b56ace5e5e757f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24914](https://arxiv.org/abs/2605.24914)  
 **Code**: https://github.com/PKU-SDS-lab/MVR-Cache (Available)  
 **Area**: LLM Efficiency / Semantic Caching / Multi-Vector Retrieval  
-**Keywords**: Semantic Caching, Multi-Vector Retrieval, MaxSim, Prompt Segmentation, Reinforcement Learning, vCache
+**Keywords**: Semantic Caching, Multi-Vector Retrieval, MaxSim, Prompt Segmentation, Reinforcement Learning, vCache  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/](https://en.papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/)  
 
 ## TL;DR
 MVR-cache upgrades the similarity metric for LLM semantic caching from "single-vector cosine" to "multi-vector MaxSim after learned segmentation." By training a lightweight segmentation model via REINFORCE, it boosts cache hit rates by up to 37% while maintaining the same error rate upper bound $\delta$.

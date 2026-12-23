@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e359ea9ca02b2894
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # PathChat-SegR1: Reasoning Segmentation in Pathology via SO-GRPO
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DQESI75YrD](https://openreview.net/forum?id=DQESI75YrD)  
 **Code**: https://github.com/yul945562-bit/Pathseg  
 **Area**: Medical Imaging / Multimodal VLM / Reinforcement Learning  
-**Keywords**: Pathological image segmentation, reasoning segmentation, GRPO, stain-invariant, SEG token
+**Keywords**: Pathological image segmentation, reasoning segmentation, GRPO, stain-invariant, SEG token  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/](https://en.papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/)  
 
 ## TL;DR
 Addressing the pain point where "rare/unseen morphologies are difficult to segment" in pathology, this paper develops a pathology-specific reasoning segmentation model, PathChat-SegR1. It employs stain-invariant self-distillation to train a pathological vision encoder and utilizes SO-GRPO reinforcement learning to enable the VLM to autonomously decide "when to output the `<SEG>` token to trigger segmentation." It achieves a 61% improvement in zero-shot Dice on unseen pathologies compared to the previous SOTA.

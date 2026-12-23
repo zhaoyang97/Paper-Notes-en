@@ -14,6 +14,9 @@ tags:
 content_hash: b06baeba8f71ed32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_reasoning/advancing_multimodal_large_language_models_for_oracle_bone_inscription_interpret/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_reasoning/advancing_multimodal_large_language_models_for_oracle_bone_inscription_interpret/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought
 
 **Conference**: AAAI 2027 (acceptance as stated by the authors)  
@@ -21,6 +24,7 @@ content_hash: b06baeba8f71ed32
 **Code**: [https://github.com/OBI-Future/OBI-GCoT](https://github.com/OBI-Future/OBI-GCoT)  
 **Area**: VLM Reasoning  
 **Keywords**: oracle bone inscription interpretation, vision-language reasoning, visual grounding, reading order, grounded chain-of-thought  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_reasoning/advancing_multimodal_large_language_models_for_oracle_bone_inscription_interpret/](https://en.papernotes.org/AAAI2027/vlm_reasoning/advancing_multimodal_large_language_models_for_oracle_bone_inscription_interpret/)  
 
 ## TL;DR
 

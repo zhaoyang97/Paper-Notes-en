@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43075cfca5225335
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Prompting for One-Shot Controllable Video Editing Without Inversion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.14335](https://arxiv.org/abs/2504.14335)  
 **Code**: [https://vp4video-editing.github.io/](https://vp4video-editing.github.io/)  
 **Area**: Image/Video Generation / Video Editing  
-**Keywords**: Video Editing, Visual Prompting, DDIM Inversion, Consistency Models, Stein Variational Gradient Descent
+**Keywords**: Video Editing, Visual Prompting, DDIM Inversion, Consistency Models, Stein Variational Gradient Descent  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/](https://en.papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/)  
 
 ## TL;DR
 

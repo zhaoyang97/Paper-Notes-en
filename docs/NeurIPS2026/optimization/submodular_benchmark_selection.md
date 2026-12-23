@@ -14,6 +14,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Submodular Benchmark Selection
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=a2E0uvY4DZ](https://openreview.net/forum?id=a2E0uvY4DZ)  
 **Code**: [https://github.com/smolix/benchmark-selection](https://github.com/smolix/benchmark-selection)  
 **Area**: Optimization & Theory  
-**Keywords**: submodular optimization, LLM evaluation, mutual information maximization, Gaussian process sensor placement, matrix imputation
+**Keywords**: submodular optimization, LLM evaluation, mutual information maximization, Gaussian process sensor placement, matrix imputation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/](https://en.papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/)  
 
 ## TL;DR
 Formalizes LLM benchmark subset selection as submodular optimization under a multivariate Gaussian model, demonstrating that greedy mutual information selection vastly outperforms greedy entropy (pivoted Cholesky) for small subsets by directly capturing coupling with unselected benchmarks, achieving imputation $R^2 \ge 0.91$ with only 5 MMLU subjects.

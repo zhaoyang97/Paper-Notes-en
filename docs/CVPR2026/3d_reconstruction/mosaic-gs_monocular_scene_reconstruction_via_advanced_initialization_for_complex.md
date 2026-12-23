@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59bfeb17776c3fe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOSAIC-GS: Monocular Scene Reconstruction via Advanced Initialization for Complex Dynamic Environments
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Morkva_MOSAIC-GS_Monocular_Scene_Reconstruction_via_Advanced_Initialization_for_Complex_Dynamic_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Monocular dynamic reconstruction, Gaussian Splatting, scene flow initialization, rigidity constraints, Poly-Fourier trajectory
+**Keywords**: Monocular dynamic reconstruction, Gaussian Splatting, scene flow initialization, rigidity constraints, Poly-Fourier trajectory  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/](https://en.papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/)  
 
 ## TL;DR
 MOSAIC-GS shifts "motion estimation" in monocular dynamic scene reconstruction from the photometric optimization stage to a four-step preprocessing pipeline. It first detects, segments, and tracks dynamic objects, refines scene flow using rigidity constraints, and **directly initializes** trajectories for dynamic Gaussians using Poly-Fourier curves. Combined with static/dynamic Gaussian decoupling, it achieves quality comparable to SOTA (surpassing in LPIPS) while accelerating training and rendering speeds by several times.

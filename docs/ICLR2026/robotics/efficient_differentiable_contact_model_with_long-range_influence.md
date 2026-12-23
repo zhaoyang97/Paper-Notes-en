@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cf01805a7d8842ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Differentiable Contact Model with Long-range Influence
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cf01805a7d8842ec
 **Code**: To be confirmed  
 **Area**: Differentiable Physical Simulation / Robot Control  
 **Keywords**: Differentiable Simulation, Contact Model, Long-range Gradient, Barrier Potential, Bounding Sphere Hierarchy (BSH), Contact-rich Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/](https://en.papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/)  
 
 ## TL;DR
 This paper systematically characterizes four properties that a "well-conditioned contact model" must satisfy (barrier-form, second-order smoothness, non-prehensile, and non-vanishing). It designs a differentiable contact potential function that is efficiently evaluated using a Bounding Sphere Hierarchy (BSH) and provides non-zero gradients even when objects are far apart, enabling gradient-based optimizers to discover complex contact-rich motions from trivial initializations.

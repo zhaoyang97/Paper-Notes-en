@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93302268ff728688
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/randomized_dimensionality_reduction_for_euclidean_maximization_and_diversity_mea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/randomized_dimensionality_reduction_for_euclidean_maximization_and_diversity_mea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Randomized Dimensionality Reduction for Euclidean Maximization and Diversity Measures
 
 **Conference**: ICML2025  
 **arXiv**: [2506.00165](https://arxiv.org/abs/2506.00165)  
 **Code**: None  
 **Area**: Dimensionality Reduction / Diversity Maximization / Combinatorial Optimization  
-**Keywords**: Randomized Dimensionality Reduction, Johnson-Lindenstrauss, Doubling Dimension, Maximum Matching, Max-TSP, Diversity Measures
+**Keywords**: Randomized Dimensionality Reduction, Johnson-Lindenstrauss, Doubling Dimension, Maximum Matching, Max-TSP, Diversity Measures  
+**Web**: [https://en.papernotes.org/ICML2025/others/randomized_dimensionality_reduction_for_euclidean_maximization_and_diversity_mea/](https://en.papernotes.org/ICML2025/others/randomized_dimensionality_reduction_for_euclidean_maximization_and_diversity_mea/)  
 
 ## TL;DR
 

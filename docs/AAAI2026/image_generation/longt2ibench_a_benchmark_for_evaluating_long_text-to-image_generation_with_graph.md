@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34beeff669273329
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/longt2ibench_a_benchmark_for_evaluating_long_text-to-image_generation_with_graph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/longt2ibench_a_benchmark_for_evaluating_long_text-to-image_generation_with_graph/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongT2IBench: A Benchmark for Evaluating Long Text-to-Image Generation with Graph-structured Annotations
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.09271](https://arxiv.org/abs/2512.09271)  
 **Code**: [https://welldky.github.io/LongT2IBench-Homepage/](https://welldky.github.io/LongT2IBench-Homepage/)  
 **Area**: Image Generation  
-**Keywords**: Text-to-Image, Long Text Alignment, Graph-structured Annotation, Evaluation Benchmark, Multimodal Large Language Models
+**Keywords**: Text-to-Image, Long Text Alignment, Graph-structured Annotation, Evaluation Benchmark, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/longt2ibench_a_benchmark_for_evaluating_long_text-to-image_generation_with_graph/](https://en.papernotes.org/AAAI2026/image_generation/longt2ibench_a_benchmark_for_evaluating_long_text-to-image_generation_with_graph/)  
 
 ## TL;DR
 

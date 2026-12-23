@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d687fe7e3f1f90d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/streamingtom_streaming_token_compression_for_efficient_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/streamingtom_streaming_token_compression_for_efficient_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamingTOM: Streaming Token Compression for Efficient Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.18269](https://arxiv.org/abs/2510.18269)  
 **Code**: [yige24/StreamingTOM](https://yige24.github.io/StreamingTOM)  
 **Area**: Video Understanding / Streaming Video QA / Token Compression  
-**Keywords**: streaming video understanding, token compression, kv-cache quantization, training-free, causal inference
+**Keywords**: streaming video understanding, token compression, kv-cache quantization, training-free, causal inference  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/streamingtom_streaming_token_compression_for_efficient_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/streamingtom_streaming_token_compression_for_efficient_video_understanding/)  
 
 ## TL;DR
 

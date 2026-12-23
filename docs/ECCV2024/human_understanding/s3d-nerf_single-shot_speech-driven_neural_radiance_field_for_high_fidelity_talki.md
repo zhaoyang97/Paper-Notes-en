@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a64b4953e1f86a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/) for clean math rendering, diagrams, and cross-venue search.
+
 # S³D-NeRF: Single-Shot Speech-Driven Neural Radiance Field for High Fidelity Talking Head Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.09347](https://arxiv.org/abs/2408.09347)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Talking Head Synthesis, Neural Radiance Fields, Speech-Driven, Single-Shot Driven, Lip Synchronization
+**Keywords**: Talking Head Synthesis, Neural Radiance Fields, Speech-Driven, Single-Shot Driven, Lip Synchronization  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/](https://en.papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/)  
 
 ## TL;DR
 This paper proposes S³D-NeRF, a NeRF-based method that leverages a hierarchical facial appearance encoder, a cross-modal facial deformation field, and a lip-sync discriminator to synthesize high-fidelity talking head videos driven by speech using only a single source image, outperforming existing single-shot methods in video quality and lip synchronization.

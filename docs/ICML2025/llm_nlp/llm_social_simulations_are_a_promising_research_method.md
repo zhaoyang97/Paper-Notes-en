@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e215ea7b80dcbea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Social Simulations Are a Promising Research Method
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.02234](https://arxiv.org/abs/2504.02234)  
 **Code**: None  
 **Area**: Model Compression/LLM Applications (Position Paper)  
-**Keywords**: LLM social simulation, social science, human behavior, virtual subjects, five challenges
+**Keywords**: LLM social simulation, social science, human behavior, virtual subjects, five challenges  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/](https://en.papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/)  
 
 ## TL;DR
 As a position paper, this work synthesizes 36 empirical studies to argue that LLM social simulation (using LLMs to simulate human research subjects) is a promising research methodology. It identifies five addressable challenges (diversity, bias, sycophancy, alienness, generalization) and proposes promising directions for each.

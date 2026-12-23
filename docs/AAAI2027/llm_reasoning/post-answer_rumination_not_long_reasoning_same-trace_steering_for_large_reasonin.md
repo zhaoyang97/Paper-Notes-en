@@ -12,6 +12,9 @@ tags:
 content_hash: 737f81a80f265d2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_reasoning/post-answer_rumination_not_long_reasoning_same-trace_steering_for_large_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_reasoning/post-answer_rumination_not_long_reasoning_same-trace_steering_for_large_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 737f81a80f265d2a
 **Code**: [https://github.com/potato0o/post-answer-rumination-rift](https://github.com/potato0o/post-answer-rumination-rift)  
 **Area**: Reasoning  
 **Keywords**: large reasoning models, post-answer rumination, same-trace contrast, activation steering, test-time compute  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_reasoning/post-answer_rumination_not_long_reasoning_same-trace_steering_for_large_reasonin/](https://en.papernotes.org/AAAI2027/llm_reasoning/post-answer_rumination_not_long_reasoning_same-trace_steering_for_large_reasonin/)  
 
 ## TL;DR
 

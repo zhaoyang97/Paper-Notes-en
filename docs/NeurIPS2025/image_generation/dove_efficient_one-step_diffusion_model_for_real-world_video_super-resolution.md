@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e97772dd097ee7ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/dove_efficient_one-step_diffusion_model_for_real-world_video_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/dove_efficient_one-step_diffusion_model_for_real-world_video_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # DOVE: Efficient One-Step Diffusion Model for Real-World Video Super-Resolution
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16239](https://arxiv.org/abs/2505.16239)  
 **Code**: [Available](https://github.com/zhengchen1999/DOVE)  
 **Area**: Image Generation / Diffusion Models / Video Super-Resolution
-**Keywords**: One-step diffusion, video super-resolution, CogVideoX, latent-pixel space training, video data pipeline
+**Keywords**: One-step diffusion, video super-resolution, CogVideoX, latent-pixel space training, video data pipeline  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/dove_efficient_one-step_diffusion_model_for_real-world_video_super-resolution/](https://en.papernotes.org/NeurIPS2025/image_generation/dove_efficient_one-step_diffusion_model_for_real-world_video_super-resolution/)  
 
 ## TL;DR
 

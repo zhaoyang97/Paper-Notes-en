@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cd1931b57449b7e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Into the Rabbit Hull: From Task-Relevant Concepts in DINO to Minkowski Geometry
 
 **Conference**: ICLR2026  
 **arXiv**: [2510.08638](https://arxiv.org/abs/2510.08638)  
 **Code**: [kempnerinstitute.github.io/dinovision](https://kempnerinstitute.github.io/dinovision)  
 **Area**: Interpretability  
-**Keywords**: DINOv2, Sparse Autoencoder, Linear Representation Hypothesis, Minkowski Representation Hypothesis, interpretability, Vision Transformer
+**Keywords**: DINOv2, Sparse Autoencoder, Linear Representation Hypothesis, Minkowski Representation Hypothesis, interpretability, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/](https://en.papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/)  
 
 ## TL;DR
 By training a 32,000-unit Sparse Autoencoder dictionary on DINOv2, this paper systematically analyzes how downstream tasks recruit different concepts. It finds that representation geometry deviates from the Linear Representation Hypothesis (LRH) and proposes the Minkowski Representation Hypothesis (MRH), which posits that token representations are Minkowski sums of multiple convex polytopes, where concepts are defined by proximity to prototypical points rather than linear directions.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 30aac952127d0b93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment-Level Attribution for Selective Learning of Long Reasoning Traces
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 30aac952127d0b93
 **Code**: [GitHub](https://github.com/SiyuanWangw/SegmentSelectiveSFT)  
 **Area**: LLM Inference  
 **Keywords**: reasoning trace, integrated gradients, selective SFT, segment attribution, CoT compression  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/](https://en.papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/)  
 
 ## TL;DR
 Integrated Gradients are used to calculate the attribution strength and directional consistency of each segment within long reasoning chains to identify important segments for selective SFT. This approach improves accuracy by up to 4.7% while shortening output by 18% compared to full CoT training.

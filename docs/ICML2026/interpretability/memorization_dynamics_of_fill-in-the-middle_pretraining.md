@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39c13add631507e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/memorization_dynamics_of_fill-in-the-middle_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/memorization_dynamics_of_fill-in-the-middle_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memorization Dynamics of Fill-in-the-Middle Pretraining
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.22981](https://arxiv.org/abs/2605.22981)  
 **Code**: https://github.com/tobiasvonarx/memorization-study-fim  
 **Area**: Interpretability / LLM Pretraining / Memorization & Privacy  
-**Keywords**: Fill-in-the-Middle, verbatim memorization, pretraining objectives, prefix-suffix probe, Llama 3.2
+**Keywords**: Fill-in-the-Middle, verbatim memorization, pretraining objectives, prefix-suffix probe, Llama 3.2  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/memorization_dynamics_of_fill-in-the-middle_pretraining/](https://en.papernotes.org/ICML2026/interpretability/memorization_dynamics_of_fill-in-the-middle_pretraining/)  
 
 ## TL;DR
 The authors trained a pair of Llama 3.2 3B models (one using standard LTR and one using FIM) with identical architectures, data, and compute. By systematically comparing verbatim memorization behavior on repeated Gutenberg corpora, they find that FIM spreads probability mass across more "partial reconstructions" (showing stronger short-span/overlap recall that grows approximately linearly with repetitions), whereas LTR excels at long-span, high-confidence continuations. Furthermore, FIM memorization remains heavily dependent on the prefix, with the suffix serving only as a secondary signal.

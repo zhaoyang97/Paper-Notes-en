@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fea92cc310ff2267
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/a_mind_cannot_be_smeared_across_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/a_mind_cannot_be_smeared_across_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Mind Cannot Be Smeared Across Time
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.11620](https://arxiv.org/abs/2601.11620)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Machine Consciousness, Temporal Constraints, Stack Theory, Concurrency, Unity of Consciousness
+**Keywords**: Machine Consciousness, Temporal Constraints, Stack Theory, Concurrency, Unity of Consciousness  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/a_mind_cannot_be_smeared_across_time/](https://en.papernotes.org/AAAI2026/audio_speech/a_mind_cannot_be_smeared_across_time/)  
 
 ## TL;DR
 This paper formally proves that whether a machine possesses consciousness depends not only on *what* it computes, but also *when* it computes. Strictly sequential execution systems do not satisfy the temporal co-instantiation condition required for the unity of consciousness, rendering pure software consciousness impossible on strictly sequential hardware.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6861652c9dc053c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/) for clean math rendering, diagrams, and cross-venue search.
+
 # BlockDialect: Block-wise Fine-grained Mixed Format Quantization for Energy-Efficient LLM Inference
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.01144](https://arxiv.org/abs/2501.01144)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Mixed-format quantization, FP4 variants, Fine-grained quantization, Energy-efficient inference, Activation quantization
+**Keywords**: Mixed-format quantization, FP4 variants, Fine-grained quantization, Energy-efficient inference, Activation quantization  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/](https://en.papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/)  
 
 ## TL;DR
 Proposes BlockDialect—a block-wise fine-grained mixed-format quantization method for weights and activations. It selects the optimal numerical format for each block from a formatbook of FP4 variants (dialects), improving accuracy on LLaMA3-8B by 10.78% compared to MXFP4, and remaining only 5.45% below full precision.

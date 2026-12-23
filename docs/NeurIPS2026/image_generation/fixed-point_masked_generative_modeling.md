@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: afc88f0da64688db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/fixed-point_masked_generative_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/fixed-point_masked_generative_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fixed-Point Masked Generative Modeling
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: afc88f0da64688db
 **OpenReview**: [https://openreview.net/forum?id=7Ox69QdIwT](https://openreview.net/forum?id=7Ox69QdIwT)  
 **Code**: [https://github.com/andreamiele/fp-mgm/](https://github.com/andreamiele/fp-mgm/)  
 **Area**: Image Generation  
-**Keywords**: Masked Generative Models, Fixed-Point Solver, Cross-Step Consistency, Three-State Reuse, Discrete Diffusion
+**Keywords**: Masked Generative Models, Fixed-Point Solver, Cross-Step Consistency, Three-State Reuse, Discrete Diffusion  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/fixed-point_masked_generative_modeling/](https://en.papernotes.org/NeurIPS2026/image_generation/fixed-point_masked_generative_modeling/)  
 
 ## TL;DR
 This paper introduces CoFRe, a fixed-point masked generative modeling framework that replaces intermediate fixed-depth transformer stacks with a parameter-shared fixed-point solver for adaptive depth, combined with cross-step consistency loss and token-aware three-state reuse to drastically cut parameter count and VRAM while substantially improving low-budget generation quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f549a17004bb091
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/hyperbolic_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/hyperbolic_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Dataset Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24623](https://arxiv.org/abs/2505.24623)  
 **Code**: [https://github.com/Guang000/HDD](https://github.com/Guang000/HDD)  
 **Area**: Model Compression
-**Keywords**: dataset distillation, hyperbolic space, distribution matching, Lorentz model, hierarchical pruning
+**Keywords**: dataset distillation, hyperbolic space, distribution matching, Lorentz model, hierarchical pruning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/hyperbolic_dataset_distillation/](https://en.papernotes.org/NeurIPS2025/model_compression/hyperbolic_dataset_distillation/)  
 
 ## TL;DR
 This paper proposes HDD, the first method to incorporate hyperbolic space into dataset distillation. By matching the Riemannian centroids of real and synthetic data in the Lorentz hyperbolic space—rather than performing distribution matching in Euclidean space—HDD leverages the hierarchical weighting property of hyperbolic geometry to assign higher influence to more representative, low-level samples. The method consistently improves over DM/IDM baselines across multiple datasets.

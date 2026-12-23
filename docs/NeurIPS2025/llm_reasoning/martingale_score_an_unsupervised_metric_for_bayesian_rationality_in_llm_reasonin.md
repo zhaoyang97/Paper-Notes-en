@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 264282e07abcac0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/martingale_score_an_unsupervised_metric_for_bayesian_rationality_in_llm_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/martingale_score_an_unsupervised_metric_for_bayesian_rationality_in_llm_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Martingale Score: An Unsupervised Metric for Bayesian Rationality in LLM Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.02914](https://arxiv.org/abs/2512.02914)  
 **Code**: None  
 **Area**: LLM Reasoning Evaluation / Time Series
-**Keywords**: Martingale Score, belief entrenchment, Bayesian rationality, LLM reasoning, unsupervised evaluation
+**Keywords**: Martingale Score, belief entrenchment, Bayesian rationality, LLM reasoning, unsupervised evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/martingale_score_an_unsupervised_metric_for_bayesian_rationality_in_llm_reasonin/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/martingale_score_an_unsupervised_metric_for_bayesian_rationality_in_llm_reasonin/)  
 
 ## TL;DR
 

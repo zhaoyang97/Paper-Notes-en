@@ -15,6 +15,9 @@ content_hash: 364be33cd3bb0896
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Traversing the solution space of neural networks with Hessian Null Space Continuation
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=zYACyuZGP5](https://openreview.net/forum?id=zYACyuZGP5)  
 **Code**: [https://ann-huang-0.github.io/Hessian-null-space-continuation](https://ann-huang-0.github.io/Hessian-null-space-continuation)  
 **Area**: Optimization & Theory  
-**Keywords**: Hessian Null Space, Loss Landscape, Mode Connectivity, Representational Diversity, Numerical Continuation
+**Keywords**: Hessian Null Space, Loss Landscape, Mode Connectivity, Representational Diversity, Numerical Continuation  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/](https://en.papernotes.org/ICLR2027/optimization/traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu/)  
 
 ## TL;DR
 This paper introduces Hessian Null Space Continuation (HNC), a scalable matrix-free method that uses local second-order curvature to traverse function-preserving regions of weight space around a single trained network, revealing far greater diversity in representations, recurrent dynamics, and RL policies than standard gradient training explores.

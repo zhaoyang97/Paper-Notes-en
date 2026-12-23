@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cacd5d23af9105ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/) for clean math rendering, diagrams, and cross-venue search.
+
 # IEBGL:An Interpretability-Enhanced Brain Graph Learning Framework with LLM-Instructed Topology and Literature-Augmented Semantics
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_IEBGLAn_Interpretability-Enhanced_Brain_Graph_Learning_Framework_with_LLM-Instructed_Topology_and_CVPR_2026_paper.html)  
 **Code**: https://github.com/CxImgLab/IEBGL  
 **Area**: Medical Imaging / Brain Networks / Graph Neural Networks  
-**Keywords**: Brain Graph Learning, rs-fMRI, Large Language Model, Literature Augmentation, Interpretability
+**Keywords**: Brain Graph Learning, rs-fMRI, Large Language Model, Literature Augmentation, Interpretability  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/](https://en.papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/)  
 
 ## TL;DR
 IEBGL injects two streams of external knowledge—"LLM reasoning" and "biomedical literature semantics"—into rs-fMRI brain graphs. Specifically, it uses LLMs to reconstruct brain connection topology and literature embeddings to enhance brain region node features. These are processed by a graph-bidirectional Mamba network for depression/autism diagnosis. While improving accuracy, it also aligns abnormal brain regions with relevant literature, providing interpretable diagnostic evidence.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: beb72a12b6581205
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/focused-dpo_enhancing_code_generation_through_focused_preference_optimization_on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/focused-dpo_enhancing_code_generation_through_focused_preference_optimization_on/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focused-DPO: Enhancing Code Generation Through Focused Preference Optimization on Error-Prone Points
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11475](https://arxiv.org/abs/2502.11475)  
 **Code**: None  
 **Area**: LLM Alignment / Code Generation  
-**Keywords**: DPO, Code Generation, Error-Prone Points, PageRank, Weighted Preference Optimization, Prefix-Suffix Matching
+**Keywords**: DPO, Code Generation, Error-Prone Points, PageRank, Weighted Preference Optimization, Prefix-Suffix Matching  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/focused-dpo_enhancing_code_generation_through_focused_preference_optimization_on/](https://en.papernotes.org/ACL2025/llm_alignment/focused-dpo_enhancing_code_generation_through_focused_preference_optimization_on/)  
 
 ## TL;DR
 

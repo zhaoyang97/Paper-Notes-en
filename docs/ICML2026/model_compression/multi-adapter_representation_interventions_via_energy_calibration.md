@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9774b3c6dfd27ed5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Adapter Representation Interventions via Energy Calibration
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 9774b3c6dfd27ed5
 **Code**: https://github.com/V1centNevwake/MARI  
 **Area**: LLM Alignment / Representation Intervention  
 **Keywords**: Representation Intervention, Multi-adapter routing, Energy gating, Truthfulness alignment, Inference-time editing  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/](https://en.papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/)  
 
 ## TL;DR
 MARI identifies that existing "representation intervention" methods rely on a linear representation hypothesis—adding a single global steering vector to all inputs—which is unreliable because the optimal correction direction varies significantly across samples and can degrade general capabilities on benign inputs. It replaces the single adapter with multiple low-rank adapters and utilizes "competitive training + entropy routing" for sample-adaptive intervention. An independently trained low-rank probe calculates "propagation energy" for threshold gating to decide whether to enable intervention. This achieves a significant lead over ReFT in TruthfulQA/BBQ/Safety while maintaining or slightly improving MMLU/ARC scores.

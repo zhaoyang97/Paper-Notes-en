@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0c11dda9cc476ae4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/) for clean math rendering, diagrams, and cross-venue search.
+
 # HierUQ: Hierarchical Uncertainty Quantification with Adaptive Granularity Reconciliation for Degraded Image Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chu_HierUQ_Hierarchical_Uncertainty_Quantification_with_Adaptive_Granularity_Reconciliation_for_Degraded_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Uncertainty Quantification / Hierarchical Classification / Degraded Image Recognition  
-**Keywords**: Uncertainty Quantification, Hierarchical Classification, Confidence Fallback, Self-paced Learning, Multi-objective Optimization
+**Keywords**: Uncertainty Quantification, Hierarchical Classification, Confidence Fallback, Self-paced Learning, Multi-objective Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/](https://en.papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/)  
 
 ## TL;DR
 HierUQ addresses hierarchical classification of degraded (blurred/occluded/noisy/low-resolution) images by providing reliable confidence levels via Hierarchical Uncertainty Quantification (HUQ) based on label smoothing and proper scoring rules. It utilizes Confidence-Aware Path Adjustment (CAPA) to automatically fallback from fine-grained to coarser levels when uncertain, and employs Self-paced Multi-Layer Joint Optimization (MLJO) to coordinate multi-level objectives, achieving SOTA on degraded remote sensing ship and bird datasets.

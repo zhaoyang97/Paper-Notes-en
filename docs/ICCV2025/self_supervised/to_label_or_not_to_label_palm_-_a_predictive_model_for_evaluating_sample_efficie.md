@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fa8fabe244b9efa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/to_label_or_not_to_label_palm_-_a_predictive_model_for_evaluating_sample_efficie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/to_label_or_not_to_label_palm_-_a_predictive_model_for_evaluating_sample_efficie/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Label or Not to Label: PALM – A Predictive Model for Evaluating Sample Efficiency in Active Learning Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15381](https://arxiv.org/abs/2507.15381)  
 **Code**: [github.com/juliamachnio/PALM](https://github.com/juliamachnio/PALM)  
 **Area**: Self-Supervised Learning / Active Learning
-**Keywords**: Active Learning, Sample Efficiency, Learning Curve Prediction, Coverage Efficiency, Self-Supervised Representations
+**Keywords**: Active Learning, Sample Efficiency, Learning Curve Prediction, Coverage Efficiency, Self-Supervised Representations  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/to_label_or_not_to_label_palm_-_a_predictive_model_for_evaluating_sample_efficie/](https://en.papernotes.org/ICCV2025/self_supervised/to_label_or_not_to_label_palm_-_a_predictive_model_for_evaluating_sample_efficie/)  
 
 ## TL;DR
 

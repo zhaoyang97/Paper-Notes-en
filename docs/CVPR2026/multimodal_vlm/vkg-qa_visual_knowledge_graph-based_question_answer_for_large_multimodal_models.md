@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 292f899b2bf89678
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vkg-qa_visual_knowledge_graph-based_question_answer_for_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vkg-qa_visual_knowledge_graph-based_question_answer_for_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VKG-QA: Visual Knowledge Graph-based Question Answer for Large Multimodal Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_VKG-QA_Visual_Knowledge_Graph-based_Question_Answer_for_Large_Multimodal_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/sq413/VKG-QA (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Knowledge Graph, Multimodal Benchmark, Structured Reasoning, Large Multimodal Models, Graph Understanding
+**Keywords**: Visual Knowledge Graph, Multimodal Benchmark, Structured Reasoning, Large Multimodal Models, Graph Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vkg-qa_visual_knowledge_graph-based_question_answer_for_large_multimodal_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vkg-qa_visual_knowledge_graph-based_question_answer_for_large_multimodal_models/)  
 
 ## TL;DR
 By **visualizing Knowledge Graphs as images** and tasking Large Multimodal Models (LMMs) with "looking at the graph" for question answering, the authors constructed the VKG-QA benchmark covering 3 categories, 14 subtasks, and 3,205 questions. Evaluations of 19 LMMs reveal that current models generally struggle to "understand graph structures," with structural perception (degree, direction, connectivity) being the most prominent weakness. Closed-source models significantly outperform open-source counterparts.

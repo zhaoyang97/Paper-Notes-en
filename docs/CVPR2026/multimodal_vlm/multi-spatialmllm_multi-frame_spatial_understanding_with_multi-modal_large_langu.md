@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 607d1247c26f58df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-SpatialMLLM: Multi-Frame Spatial Understanding with Multi-Modal Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.17015](https://arxiv.org/abs/2505.17015)  
 **Code**: None (FAIR, Meta; project provides data/benchmark, the paper does not explicitly specify an open-source repository, ⚠️ subject to official updates)  
 **Area**: Multimodal VLM / Spatial Understanding / Embodied AI  
-**Keywords**: Multi-frame spatial understanding, depth perception, visual correspondence, camera/object motion, data engine
+**Keywords**: Multi-frame spatial understanding, depth perception, visual correspondence, camera/object motion, data engine  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/)  
 
 ## TL;DR
 Addressing the issue where MLLMs are limited to single-image spatial reasoning and struggle with basic orientations, this paper utilizes annotated 3D/4D scene datasets to automatically generate 27 million multi-frame spatial question-answering pairs (MultiSPA). By injecting foundational capabilities of depth, visual correspondence, and dynamic perception into InternVL2, the trained Multi-SpatialMLLM improves by an average of 36% over the base model on a self-constructed benchmark, matching the performance of closed-source models and specialized 3D models.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 3ab7394a09c102f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DSA: Multi-view 3D Human Pose Estimation With 3D Space Attention Mechanisms
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Multi-view 3D Human Pose Estimation, 3D Space Attention, Feature Voxels, VoxelPose, View Importance
+**Keywords**: Multi-view 3D Human Pose Estimation, 3D Space Attention, Feature Voxels, VoxelPose, View Importance  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/](https://en.papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/)  
 
 ## TL;DR
 

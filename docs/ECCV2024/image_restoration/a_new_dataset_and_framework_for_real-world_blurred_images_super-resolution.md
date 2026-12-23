@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 961a339bb6b6f2ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # A New Dataset and Framework for Real-World Blurred Images Super-Resolution
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 961a339bb6b6f2ea
 **Code**: [https://github.com/Imalne/PBaSR](https://github.com/Imalne/PBaSR)  
 **Area**: Image Restoration / Super-Resolution  
 **Keywords**: Blind Super-Resolution, Blurred Images, Dataset, Dual-Branch Decoupling, Weight Interpolation Fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/](https://en.papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/)  
 
 ## TL;DR
 

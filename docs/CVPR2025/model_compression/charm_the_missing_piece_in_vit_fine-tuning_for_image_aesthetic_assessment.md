@@ -9,11 +9,16 @@ tags:
 date: 2025-04-03
 content_hash: 052c800c920ce175
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/charm_the_missing_piece_in_vit_fine-tuning_for_image_aesthetic_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/charm_the_missing_piece_in_vit_fine-tuning_for_image_aesthetic_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Charm: The Missing Piece in ViT Fine-Tuning for Image Aesthetic Assessment
 
 **Author**: Fatemeh Behrad, Farzad Khorasani, et al.  
 **Institution**: KU Leuven  
 **Conference**: CVPR 2025  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/charm_the_missing_piece_in_vit_fine-tuning_for_image_aesthetic_assessment/](https://en.papernotes.org/CVPR2025/model_compression/charm_the_missing_piece_in_vit_fine-tuning_for_image_aesthetic_assessment/)  
 
 ## TL;DR
 

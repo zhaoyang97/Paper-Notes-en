@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 480ef01d5a2333e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PARD: Accelerating LLM Inference with Low-Cost Parallel Draft Model Adaptation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 480ef01d5a2333e6
 **Code**: https://github.com/AMD-AGI/PARD  
 **Area**: LLM Efficiency / Speculative Decoding  
 **Keywords**: Speculative Decoding, Parallel Drafting, Target-Agnostic, Mask Token, Training Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/](https://en.papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/)  
 
 ## TL;DR
 PARD transforms an off-the-shelf small language model into a target-agnostic draft model that outputs $K$ tokens in parallel in a single forward pass. By utilizing Conditional Output Dropping (COD), the training cost for this adaptation is reduced to $O(N)$. On vLLM, it enables LLaMA3.1-8B to reach 264.88 tokens/s, which is $3.67\times$ faster than autoregressive generation and $1.15\times$ faster than EAGLE-3.

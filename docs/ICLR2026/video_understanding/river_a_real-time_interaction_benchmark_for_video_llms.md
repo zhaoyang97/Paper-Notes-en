@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4b17cb5505ccf4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # RIVER: A Real-Time Interaction Benchmark for Video LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xmtvHH62Ic](https://openreview.net/forum?id=xmtvHH62Ic)  
 **Code**: https://github.com/OpenGVLab/RIVER  
 **Area**: Video Understanding  
-**Keywords**: Real-time video understanding, Video LLM, Online interaction, Long-short term memory, Proactive response
+**Keywords**: Real-time video understanding, Video LLM, Online interaction, Long-short term memory, Proactive response  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/](https://en.papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/)  
 
 ## TL;DR
 RIVER Bench decomposes the online interaction capabilities of video LLMs into three categories: recalling the past, understanding the present, and proactively responding after waiting for future events. By utilizing timestamped QA and response timing metrics, it demonstrates that traditional offline Video LLMs, despite performing well in offline QA, significantly lack memory and timing judgment in authentic streaming interactions. Long-short term memory and specialized proactive training can yield substantial improvements.

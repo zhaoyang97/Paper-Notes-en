@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 29fcb4504acc5f2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do ImageNet-trained Models Learn Shortcuts? The Impact of Frequency Shortcuts on Generalization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03519](https://arxiv.org/abs/2503.03519)  
 **Code**: [https://github.com/nis-research/hfss](https://github.com/nis-research/hfss)  
 **Area**: LLM Evaluation  
-**Keywords**: Frequency shortcuts, OOD generalization, Fourier analysis, texture bias, model robustness
+**Keywords**: Frequency shortcuts, OOD generalization, Fourier analysis, texture bias, model robustness  
+**Web**: [https://en.papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/](https://en.papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/)  
 
 ## TL;DR
 This paper proposes a Hierarchical Frequency Shortcut Search (HFSS) method to efficiently discover frequency shortcuts learned by CNNs and Transformers at the ImageNet-1K scale for the first time (permitting correct classification with only 5% of frequencies). It reveals that frequency shortcuts are surprisingly beneficial in texture-preserving OOD tests but detrimental in stylized tests (IN-R/IN-S), pointing out that existing OOD evaluation frameworks overlook the impact of frequency shortcuts.

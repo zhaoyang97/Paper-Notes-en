@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1c9edb71e7341e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Alignment Heads: Unveiling Attention's Role in LLM Multilingual Translation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q8fTgw8e5E](https://openreview.net/forum?id=q8fTgw8e5E)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Mechanistic Interpretability / Multilingual Translation  
-**Keywords**: Attention Heads, Mechanistic Interpretability, Multilingual Translation, Word Alignment, Data Selection
+**Keywords**: Attention Heads, Mechanistic Interpretability, Multilingual Translation, Word Alignment, Data Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/](https://en.papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/)  
 
 ## TL;DR
 The authors identify a specific class of attention heads in LLMs responsible for mapping source language tokens to target language tokens—token alignment heads (TAHs). They demonstrate that these heads are ubiquitous, highly sparse, cross-linguistically consistent, and play a direct causal role in translation. Based on these insights, they design a data scoring algorithm, TRater, which significantly enhances the model's translation capabilities using a minimal amount of critical data.

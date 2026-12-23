@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0d86a347749d158
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/measurement_plasticity_sensor-level_adaptation_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/measurement_plasticity_sensor-level_adaptation_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measurement Plasticity: Sensor-Level Adaptation for Vision–Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2512.12571](https://arxiv.org/abs/2512.12571)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM (Test-time Adaptation / Sensor-level Adaptation)  
-**Keywords**: Vision-Language Models, Test-Time Adaptation, Physical Prompting, Exposure Triangle, Source Domain Affinity
+**Keywords**: Vision-Language Models, Test-Time Adaptation, Physical Prompting, Exposure Triangle, Source Domain Affinity  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/measurement_plasticity_sensor-level_adaptation_for_vision-language_models/](https://en.papernotes.org/ICML2026/multimodal_vlm/measurement_plasticity_sensor-level_adaptation_for_vision-language_models/)  
 
 ## TL;DR
 This paper shifts Test-Time Adaptation (TTA) for Vision-Language Models (VLM) from "tuning the model/tokens" to "tuning the camera/photons." By treating the camera's exposure triangle (ISO, shutter speed, aperture) as controllable "physical prompts," it selects multiple physical views based on source domain affinity during the capture stage, followed by entropy filtering and hard voting. Without any gradients or model modifications, this method significantly outperforms digital-only TTA methods under sensor-level distribution shifts.

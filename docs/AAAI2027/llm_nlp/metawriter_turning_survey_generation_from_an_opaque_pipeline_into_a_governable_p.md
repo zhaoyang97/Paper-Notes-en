@@ -11,6 +11,10 @@ tags:
   - Citation Evaluation
 content_hash: b70d6abc1d7eefb4
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process
 
 **Conference**: AAAI2027 (acceptance author-reported, not independently verified)  
@@ -18,6 +22,7 @@ content_hash: b70d6abc1d7eefb4
 **Code**: [https://github.com/xuyuezoe/Meta-Writer](https://github.com/xuyuezoe/Meta-Writer)  
 **Area**: LLM (Other)  
 **Keywords**: academic survey generation, long-form generation, failure attribution, citation evaluation, human review  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/](https://en.papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/)  
 
 ## TL;DR
 

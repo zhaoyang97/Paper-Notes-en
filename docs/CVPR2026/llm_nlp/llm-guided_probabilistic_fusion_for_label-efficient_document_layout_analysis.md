@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60df74600e757e01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_nlp/llm-guided_probabilistic_fusion_for_label-efficient_document_layout_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_nlp/llm-guided_probabilistic_fusion_for_label-efficient_document_layout_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Guided Probabilistic Fusion for Label-Efficient Document Layout Analysis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shihab_LLM-Guided_Probabilistic_Fusion_for_Label-Efficient_Document_Layout_Analysis_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Document Intelligence / Semi-supervised Object Detection  
-**Keywords**: Document Layout Analysis, Semi-supervised Detection, LLM Structural Prior, Inverse Variance Fusion, Pseudo-labeling
+**Keywords**: Document Layout Analysis, Semi-supervised Detection, LLM Structural Prior, Inverse Variance Fusion, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_nlp/llm-guided_probabilistic_fusion_for_label-efficient_document_layout_analysis/](https://en.papernotes.org/CVPR2026/llm_nlp/llm-guided_probabilistic_fusion_for_label-efficient_document_layout_analysis/)  
 
 ## TL;DR
 This paper integrates text-pretrained LLMs as "structural prior generators" into the pseudo-label refinement stage of semi-supervised layout detection. By using OCR+LLM to infer document hierarchical regions and performing inverse variance probabilistic fusion (including learnable instance-adaptive gating) with teacher detector outputs, the method achieves 88.2 AP (lightweight backbone) and 89.7 AP (LayoutLMv3) on PubLayNet using only 5% labels, with the most significant gains observed in rare layout elements such as titles and headers.

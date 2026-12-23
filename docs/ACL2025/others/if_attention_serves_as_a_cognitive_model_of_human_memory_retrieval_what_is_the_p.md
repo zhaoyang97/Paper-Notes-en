@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d070e351e1ebaabd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/if_attention_serves_as_a_cognitive_model_of_human_memory_retrieval_what_is_the_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/if_attention_serves_as_a_cognitive_model_of_human_memory_retrieval_what_is_the_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # If Attention Serves as a Cognitive Model of Human Memory Retrieval, What is the Plausible Memory Representation?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11469](https://arxiv.org/abs/2502.11469)  
 **Code**: [Available (GitHub)](https://github.com/osekilab/TG-NAE)  
 **Area**: Computational Psycholinguistics / NLP  
-**Keywords**: Attention, Human Memory Retrieval, Transformer Grammar, Syntactic Structure, Reading Time Prediction
+**Keywords**: Attention, Human Memory Retrieval, Transformer Grammar, Syntactic Structure, Reading Time Prediction  
+**Web**: [https://en.papernotes.org/ACL2025/others/if_attention_serves_as_a_cognitive_model_of_human_memory_retrieval_what_is_the_p/](https://en.papernotes.org/ACL2025/others/if_attention_serves_as_a_cognitive_model_of_human_memory_retrieval_what_is_the_p/)  
 
 ## TL;DR
 

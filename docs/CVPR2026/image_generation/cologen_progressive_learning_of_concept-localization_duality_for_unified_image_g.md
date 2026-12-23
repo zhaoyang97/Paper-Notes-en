@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12b0d13314ce5abe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cologen_progressive_learning_of_concept-localization_duality_for_unified_image_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cologen_progressive_learning_of_concept-localization_duality_for_unified_image_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLoGen: Progressive Learning of Concept-Localization Duality for Unified Image Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22150](https://arxiv.org/abs/2602.22150)  
 **Code**: None  
 **Area**: Unified Image Generation / Diffusion Models  
-**Keywords**: Unified Generation Framework, Concept-Localization Duality, Progressive Training, Expert Routing, FLUX
+**Keywords**: Unified Generation Framework, Concept-Localization Duality, Progressive Training, Expert Routing, FLUX  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cologen_progressive_learning_of_concept-localization_duality_for_unified_image_g/](https://en.papernotes.org/CVPR2026/image_generation/cologen_progressive_learning_of_concept-localization_duality_for_unified_image_g/)  
 
 ## TL;DR
 

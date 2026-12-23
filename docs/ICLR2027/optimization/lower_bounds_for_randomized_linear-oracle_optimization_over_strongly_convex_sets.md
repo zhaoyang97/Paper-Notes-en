@@ -15,13 +15,17 @@ content_hash: 4702f3f11c667e99
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lower Bounds for Randomized Linear-Oracle Optimization over Strongly Convex Sets
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.13590](https://arxiv.org/abs/2610.13590)  
 **OpenReview**: [https://openreview.net/forum?id=X03jTvF5rH](https://openreview.net/forum?id=X03jTvF5rH)  
 **Area**: Optimization  
-**Keywords**: Frank-Wolfe, Linear Minimization Oracle, Strongly Convex Sets, Randomized Lower Bounds, Information-Theoretic Complexity
+**Keywords**: Frank-Wolfe, Linear Minimization Oracle, Strongly Convex Sets, Randomized Lower Bounds, Information-Theoretic Complexity  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/](https://en.papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/)  
 
 ## TL;DR
 This paper closes the gap for unrestricted randomized first-order linear minimization oracle (LMO) methods over strongly convex sets by proving an $\Omega(L\operatorname{diam}(S)^2/(T+1)^2)$ distributional lower bound, a matching $3/4$-probability bound, and a stopping-time tail bound, while also characterizing the local $2^T$ initialization sensitivity and planar measure-zero eventual slow envelope of exact-line-search Frank-Wolfe trajectories.

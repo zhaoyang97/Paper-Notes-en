@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 50ce25cb6467e7b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Translating Signals to Languages for sEMG-Based Activity Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Translating_Signals_to_Languages_for_sEMG-Based_Activity_Recognition_CVPR_2026_paper.html)  
 **Area**: Human Understanding / Time-series Signals / LLM Application  
 **Keywords**: surface Electromyography (sEMG), Activity Recognition, Language Emergence, VQ-VAE, Lewis Signaling Games  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/](https://en.papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/)  
 
 ## TL;DR
 This paper proposes LLM-sEMG, which uses an sEMG-specific VQ-VAE to discretize continuous electromyography signals into tokens. Through a combination of "Lewis signaling games + human language inductive bias," these tokens evolve into a natural-language-like "sEMG language." Finally, a frozen pre-trained LLM with LoRA fine-tuning directly interprets this language for activity recognition, achieving accuracies of 95.14% on GRABMyo and 93.17% on NinaPro DB2, outperforming the strongest baseline STET by approximately 4 percentage points.

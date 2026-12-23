@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f0260ca4f956ba8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/where_what_why_toward_explainable_3d-gs_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/where_what_why_toward_explainable_3d-gs_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where, What, Why: Toward Explainable 3D-GS Watermarking
 
 **Conference**: CVPR2026  
@@ -22,7 +25,8 @@ content_hash: f0260ca4f956ba8c
 **Authors**: Mingshu Cai (Waseda University), Jiajun Li (Southeast University), Osamu Yoshie, Yuya Ieiri, Yixuan Li (NTU)
 **Code**: Not open-sourced  
 **Area**: Safety  
-**Keywords**: 3D Gaussian Splatting, Digital Watermarking, Copyright Protection, Explainability, Robust Embedding
+**Keywords**: 3D Gaussian Splatting, Digital Watermarking, Copyright Protection, Explainability, Robust Embedding  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/where_what_why_toward_explainable_3d-gs_watermarking/](https://en.papernotes.org/CVPR2026/llm_safety/where_what_why_toward_explainable_3d-gs_watermarking/)  
 
 ## TL;DR
 

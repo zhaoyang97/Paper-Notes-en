@@ -12,6 +12,9 @@ tags:
 content_hash: b6f9e1c02860f694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation
 
 **Conference**: AAAI2027 (acceptance reported by the authors)  
@@ -19,6 +22,7 @@ content_hash: b6f9e1c02860f694
 **Code**: [https://github.com/inseong00/ACMAudio](https://github.com/inseong00/ACMAudio)  
 **Area**: Audio & Speech  
 **Keywords**: video-to-audio, reference audio, audiovisual synchronization, Foley, flow matching  
+**Web**: [https://en.papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/](https://en.papernotes.org/AAAI2027/audio_speech/acmaudio_navigating_reference-induced_desynchronization_in_audio-conditioned_vid/)  
 
 ## TL;DR
 

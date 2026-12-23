@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2ad3fb1c6d3dbc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/klass_kl-guided_fast_inference_in_masked_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/klass_kl-guided_fast_inference_in_masked_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # KLASS: KL-Guided Fast Inference in Masked Diffusion Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.05664](https://arxiv.org/abs/2511.05664)  
 **Code**: [GitHub](https://github.com/shkim0116/KLASS)  
 **Area**: Image Generation / Discrete Diffusion Model Sampling
-**Keywords**: Masked Diffusion Models, KL Divergence, Accelerated Sampling, Token Stability, Parallel Decoding
+**Keywords**: Masked Diffusion Models, KL Divergence, Accelerated Sampling, Token Stability, Parallel Decoding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/klass_kl-guided_fast_inference_in_masked_diffusion_models/](https://en.papernotes.org/NeurIPS2025/computational_biology/klass_kl-guided_fast_inference_in_masked_diffusion_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 966fef303aff1eb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MECAT: A Multi-Experts Constructed Benchmark for Fine-Grained Audio Understanding Tasks
 
 **Conference**: ICML 2026  
 **arXiv**: [2507.23511](https://arxiv.org/abs/2507.23511)  
 **Code**: https://github.com/xiaomi-research/mecat  
 **Area**: Audio-Language Understanding / Evaluation Benchmark  
-**Keywords**: Fine-grained Audio Understanding, Multi-expert Pipeline, Open-ended QA, Discriminative Metric DATE, ACAV100M
+**Keywords**: Fine-grained Audio Understanding, Multi-expert Pipeline, Open-ended QA, Discriminative Metric DATE, ACAV100M  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/](https://en.papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/)  
 
 ## TL;DR
 MECAT constructs 20k multi-perspective fine-grained audio captions and 100k open-ended QA pairs using a "multi-expert models + CoT LLM reasoning" pipeline. It proposes the DATE metric (harmonic mean of semantic similarity and cross-sample discriminability), achieving the first stable differentiation between generic and detailed audio model outputs.

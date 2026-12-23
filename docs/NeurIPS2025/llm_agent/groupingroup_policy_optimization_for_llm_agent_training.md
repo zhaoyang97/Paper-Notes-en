@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b6600d08add2e24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group-in-Group Policy Optimization for LLM Agent Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.10978](https://arxiv.org/abs/2505.10978)  
 **Code**: [https://github.com/langfengQ/verl-agent](https://github.com/langfengQ/verl-agent)  
 **Area**: LLM Agent / Reinforcement Learning
-**Keywords**: GiGPO, credit assignment, anchor state grouping, multi-turn agent, GRPO
+**Keywords**: GiGPO, credit assignment, anchor state grouping, multi-turn agent, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/](https://en.papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/)  
 
 ## TL;DR
 GiGPO introduces step-level grouping nested within the episode-level grouping of GRPO by leveraging recurring environment states across trajectories as anchor states, enabling fine-grained credit assignment without additional rollouts or a critic model. It outperforms GRPO by >12% on ALFWorld and >9% on WebShop.

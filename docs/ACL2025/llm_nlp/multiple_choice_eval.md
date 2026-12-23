@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5d99782f14458a83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/multiple_choice_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/multiple_choice_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which of These Best Describes Multiple Choice Evaluation with LLMs?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14127](https://arxiv.org/abs/2502.14127)  
 **Area**: LLM Evaluation Methodology  
-**Keywords**: Multiple-Choice Question Answering, MCQA Flaws, Psychometrics, Constructed Response, Item Response Theory
+**Keywords**: Multiple-Choice Question Answering, MCQA Flaws, Psychometrics, Constructed Response, Item Response Theory  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/multiple_choice_eval/](https://en.papernotes.org/ACL2025/llm_nlp/multiple_choice_eval/)  
 
 ## TL;DR
 

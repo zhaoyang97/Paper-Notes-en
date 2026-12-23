@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 51cceab6eb4e5225
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Face-Human-Bench: A Comprehensive Benchmark of Face and Human Understanding for Multi-modal Assistants
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2501.01243](https://arxiv.org/abs/2501.01243)  
 **Code**: [Project Page](https://face-human-bench.github.io/)  
 **Area**: Multi-modal Benchmarks / Face & Human Understanding  
-**Keywords**: Multimodal Large Language Models, Benchmark Evaluation, Face Understanding, Human Understanding, MLLM, Ability Taxonomy
+**Keywords**: Multimodal Large Language Models, Benchmark Evaluation, Face Understanding, Human Understanding, MLLM, Ability Taxonomy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/)  
 
 ## TL;DR
 This paper proposes Face-Human-Bench, the first systematic benchmark to evaluate the face and human understanding capabilities of Multimodal Large Language Models (MLLMs). It features a three-level capability taxonomy (2 L1 $\times$ 10 L2 $\times$ 18 L3), contains 1,800 questions each in the development and test sets, supports both Chinese and English, evaluates 25 mainstream MLLMs, and reveals a substantial performance gap between general MLLMs and specialized domain-expert models.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9e1e2a5714a93a3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Energy-Based Transformers are Scalable Learners and Thinkers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9e1e2a5714a93a3e
 **Code**: [github.com/alexiglad/EBT](https://github.com/alexiglad/EBT) (Project page: energy-based-transformers.github.io)  
 **Area**: LLM Pre-training / Energy-Based Models / System 2 Reasoning  
 **Keywords**: Energy-Based Models, Transformer, Inference-time computation, System 2 Thinking, Unsupervised learning, Scalability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/](https://en.papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/)  
 
 ## TL;DR
 This paper reformulates "prediction" as "gradient descent optimization on a learned verifier (energy function)" and proposes Energy-Based Transformers (EBTs). This architecture enables cross-modal and cross-task System 2 thinking capabilities (dynamic compute allocation + self-verification) to emerge purely through unsupervised pre-training, outperforming Transformer++ and DiT in both language and vision domains.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4d09ea2d5782ad41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding Computer Use Agents on Human Demonstrations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4d09ea2d5782ad41
 **Code / Data**: [https://groundcua.github.io](https://groundcua.github.io) (Dataset and models committed to open source)  
 **Area**: Computer-Use Agents / GUI Grounding  
 **Keywords**: desktop grounding, computer-use agent, human demonstrations, vision-language model, SFT+RL, data efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/](https://en.papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/)  
 
 ## TL;DR
 The authors construct GROUNDCUA, the largest desktop GUI grounding dataset to date (87 applications, 56k screenshots, 3.56M human-annotated elements), using expert human demonstrations. By utilizing only one-tenth of the training data compared to prior methods, the GROUNDNEXT series models achieve SOTA performance across five grounding benchmarks. This demonstrates that "high-quality dense supervision" is a more effective driver for reliable desktop grounding than merely increasing data volume.

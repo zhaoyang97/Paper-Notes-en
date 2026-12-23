@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e402296e6b53e008
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/ntpp_generative_speech_language_modeling_for_dual-channel_spoken_dialogue_via_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/ntpp_generative_speech_language_modeling_for_dual-channel_spoken_dialogue_via_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # NTPP: Generative Speech Language Modeling for Dual-Channel Spoken Dialogue via Next-Token-Pair Prediction
 
 **Conference**: ICML2025  
 **arXiv**: [2506.00975](https://arxiv.org/abs/2506.00975)  
 **Code**: [Demo & Code](https://audio-3059.pages.dev)  
 **Area**: speech_language_model  
-**Keywords**: spoken dialogue, dual-channel speech, Next-Token-Pair Prediction, decoder-only, turn-taking, full-duplex dialogue
+**Keywords**: spoken dialogue, dual-channel speech, Next-Token-Pair Prediction, decoder-only, turn-taking, full-duplex dialogue  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/ntpp_generative_speech_language_modeling_for_dual-channel_spoken_dialogue_via_ne/](https://en.papernotes.org/ICML2025/audio_speech/ntpp_generative_speech_language_modeling_for_dual-channel_spoken_dialogue_via_ne/)  
 
 ## TL;DR
 

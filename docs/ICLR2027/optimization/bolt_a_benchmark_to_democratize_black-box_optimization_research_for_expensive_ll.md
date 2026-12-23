@@ -15,6 +15,9 @@ content_hash: 9df069ae84cea4e9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoLT: A Benchmark to Democratize Black-box Optimization Research for Expensive LLM Tasks
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=jRLlZdU76s](https://openreview.net/forum?id=jRLlZdU76s)  
 **Code**: [https://github.com/chewwt/bolt](https://github.com/chewwt/bolt)  
 **Area**: Optimization & Theory  
-**Keywords**: Black-box Optimization, Bayesian Optimization, LLM Benchmark, Multi-fidelity Optimization, Surrogate Emulators
+**Keywords**: Black-box Optimization, Bayesian Optimization, LLM Benchmark, Multi-fidelity Optimization, Surrogate Emulators  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/](https://en.papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/)  
 
 ## TL;DR
 BoLT is the first black-box optimization benchmark grounded in real LLM pipelines, encapsulating over 22k actual LLM training and evaluation runs across four task families (LoRA HPO, data mixture, prompt, and parallelism configuration optimization) into lightweight emulators and tabular datasets for reproducible, low-cost Bayesian optimization research.

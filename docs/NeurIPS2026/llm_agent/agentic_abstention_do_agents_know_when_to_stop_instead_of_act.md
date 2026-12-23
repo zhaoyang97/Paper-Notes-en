@@ -17,6 +17,9 @@ tags:
 - Reliability Benchmark
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Abstention: Do Agents Know When to Stop Instead of Act?
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2606.28733](https://arxiv.org/abs/2606.28733)  
 **Code**: [https://lhannnn.github.io/agentic-abstention](https://lhannnn.github.io/agentic-abstention)  
 **Area**: LLM Agent  
-**Keywords**: Agentic Abstention, Sequential Decision Making, Context Engineering, Tool Use, Reliability Benchmark
+**Keywords**: Agentic Abstention, Sequential Decision Making, Context Engineering, Tool Use, Reliability Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/](https://en.papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/)  
 
 ## TL;DR
 This paper formalizes Agentic Abstention as a sequential POMDP decision problem, establishes a 28,000-task benchmark across web shopping, terminal, and QA environments, reveals that current agents struggle significantly with timely abstention, and introduces convolve, a parameter-free context-engineering method that distills execution trajectories into reusable stopping rules to improve timely abstention.

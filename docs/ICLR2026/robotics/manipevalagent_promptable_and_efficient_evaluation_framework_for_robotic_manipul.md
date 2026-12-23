@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c478dd44e8f49ec2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/) for clean math rendering, diagrams, and cross-venue search.
+
 # ManipEvalAgent: Promptable and Efficient Evaluation Framework for Robotic Manipulation Policies
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c478dd44e8f49ec2
 **Code**: To be confirmed  
 **Area**: Robotic Manipulation / Policy Evaluation / LLM Agent  
 **Keywords**: Robotic manipulation policy, evaluation framework, VLM Agent, code generation, simulation evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/](https://en.papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/)  
 
 ## TL;DR
 ManipEvalAgent utilizes a collaborative group of VLM Agents to mimic how human experts form judgments by "trying it out a few times," performing promptable, multi-turn, and dynamically planned evaluations of robotic manipulation policies. By generating task and evaluation tool code within a simulator, it achieves conclusions comparable to full-scale benchmarks using significantly fewer samples, while providing interpretable diagnostic text instead of a single success rate.

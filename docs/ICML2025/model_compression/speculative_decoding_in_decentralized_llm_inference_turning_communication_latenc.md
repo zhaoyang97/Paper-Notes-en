@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e2db4376632dd1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/speculative_decoding_in_decentralized_llm_inference_turning_communication_latenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/speculative_decoding_in_decentralized_llm_inference_turning_communication_latenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speculative Decoding in Decentralized LLM Inference: Turning Communication Latency into Computation Throughput
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: 0e2db4376632dd1f
 **Authors**: Jingwei Song (HKU / Gradient Network), Wanyi Chen (Soochow Univ), Xinyuan Song (Emory Univ), Max, Chris Tong, Gufeng Chen, Tianyi Zhao, Eric Yang, Bill Shi, Lynn Ai — Gradient Network
 **Code**: Not publicly available  
 **Area**: Model Compression  
-**Keywords**: Speculative Decoding, Decentralized Inference, LLM Acceleration, Communication Latency Optimization, Adaptive Verification
+**Keywords**: Speculative Decoding, Decentralized Inference, LLM Acceleration, Communication Latency Optimization, Adaptive Verification  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/speculative_decoding_in_decentralized_llm_inference_turning_communication_latenc/](https://en.papernotes.org/ICML2025/model_compression/speculative_decoding_in_decentralized_llm_inference_turning_communication_latenc/)  
 
 ## TL;DR
 

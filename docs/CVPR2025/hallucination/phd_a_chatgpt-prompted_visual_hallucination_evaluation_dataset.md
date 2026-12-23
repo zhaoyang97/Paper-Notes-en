@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 817435fb90de036e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhD: A ChatGPT-Prompted Visual Hallucination Evaluation Dataset
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.11116](https://arxiv.org/abs/2403.11116)  
 **Code**: [https://github.com/jiazhen-code/PhD](https://github.com/jiazhen-code/PhD)  
 **Area**: Hallucination Detection  
-**Keywords**: Visual Hallucination, Multimodal Large Language Models, Evaluation Benchmark, ChatGPT-Assisted Construction, Binary VQA
+**Keywords**: Visual Hallucination, Multimodal Large Language Models, Evaluation Benchmark, ChatGPT-Assisted Construction, Binary VQA  
+**Web**: [https://en.papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/](https://en.papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/)  
 
 ## TL;DR
 

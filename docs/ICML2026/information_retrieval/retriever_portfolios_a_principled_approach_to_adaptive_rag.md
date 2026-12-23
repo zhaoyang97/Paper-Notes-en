@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b4e58351f554f30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retriever Portfolios: A Principled Approach to Adaptive RAG
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31176](https://arxiv.org/abs/2605.31176)  
 **Code**: None  
 **Area**: Information Retrieval / Adaptive RAG  
-**Keywords**: Retrieval-Augmented Generation, Retriever Ensemble, Submodular Optimization, Query Routing, best-of-k
+**Keywords**: Retrieval-Augmented Generation, Retriever Ensemble, Submodular Optimization, Query Routing, best-of-k  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/](https://en.papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/)  
 
 ## TL;DR
 This paper reformulates the "which retriever to choose" problem in RAG as a best-of-$k$ combinatorial optimization problem. By greedily selecting a complementary size-$k$ portfolio from 360 candidates offline and training a lightweight contrastive router to dispatch queries to the top-$\ell$ members online, this approach outperforms both single-retriever baselines and inference-time tuning methods (like Vendi-RAG) across four QA benchmarks, while significantly reducing token and latency costs.

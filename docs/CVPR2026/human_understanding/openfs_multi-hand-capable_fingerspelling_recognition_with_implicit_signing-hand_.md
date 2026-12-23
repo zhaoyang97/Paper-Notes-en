@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 97021f2ded5ac6f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/openfs_multi-hand-capable_fingerspelling_recognition_with_implicit_signing-hand_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/openfs_multi-hand-capable_fingerspelling_recognition_with_implicit_signing-hand_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenFS: Multi-Hand-Capable Fingerspelling Recognition with Implicit Signing-Hand Detection and Frame-Wise Letter-Conditioned Synthesis
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.22949](https://arxiv.org/abs/2602.22949)  
 **Code**: [JunukCha/OpenFS](https://github.com/JunukCha/OpenFS)  
 **Area**: Human Understanding  
-**Keywords**: Fingerspelling recognition, sign language understanding, implicit signing-hand detection, monotonic alignment loss, diffusion generation, OOV generalization
+**Keywords**: Fingerspelling recognition, sign language understanding, implicit signing-hand detection, monotonic alignment loss, diffusion generation, OOV generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/openfs_multi-hand-capable_fingerspelling_recognition_with_implicit_signing-hand_/](https://en.papernotes.org/CVPR2026/human_understanding/openfs_multi-hand-capable_fingerspelling_recognition_with_implicit_signing-hand_/)  
 
 ## TL;DR
 

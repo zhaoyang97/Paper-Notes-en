@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 356d3d1850f43978
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/) for clean math rendering, diagrams, and cross-venue search.
+
 # BWCache: Accelerating Video Diffusion Transformers through Block-Wise Caching
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 356d3d1850f43978
 **Code**: [https://github.com/hsc113/BWCache](https://github.com/hsc113/BWCache)  
 **Area**: Video Generation / Diffusion Model Acceleration  
 **Keywords**: Diffusion Transformer, Video Generation, Training-free Acceleration, Feature Caching, DiT block, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/](https://en.papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/)  
 
 ## TL;DR
 BWCache identifies that features of individual blocks in video DiTs exhibit a U-shaped similarity curve across adjacent timesteps (highly redundant in intermediate steps). Consequently, it caches and reuses features at the block granularity, using a lightweight similarity metric to dynamically decide when to reuse. This achieve a training-free, plug-and-play acceleration of up to 2.6× with almost no drop in visual quality.

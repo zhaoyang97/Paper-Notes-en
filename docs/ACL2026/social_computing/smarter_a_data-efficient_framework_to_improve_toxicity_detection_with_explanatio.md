@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d53a4d202c0361b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMARTER: A Data-efficient Framework to Improve Toxicity Detection with Explanation via Self-augmenting Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2509.15174](https://arxiv.org/abs/2509.15174)  
 **Code**: https://github.com/hnghiem-nlp/hate_dpo_public  
 **Area**: Social Computing / Content Moderation / Explainable NLP  
-**Keywords**: Toxicity Detection, Explainable Classification, Self-augmented Training, DPO, Cross-model Refinement
+**Keywords**: Toxicity Detection, Explainable Classification, Self-augmented Training, DPO, Cross-model Refinement  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/](https://en.papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/)  
 
 ## TL;DR
 SMARTER utilizes a small number of labeled samples to prompt LLMs to generate explanations for both correct and incorrect labels. It then enhances explainable toxicity detection through preference optimization and cross-model training. On three datasets, it achieves 86%-100% of the performance of full-data training using only 6%-57% of the training data.

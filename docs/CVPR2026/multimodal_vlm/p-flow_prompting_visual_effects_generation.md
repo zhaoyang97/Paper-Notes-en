@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e4a2d3fa461d830
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # P-Flow: Prompting Visual Effects Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_P-Flow_Prompting_Visual_Effects_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/showlab/P-Flow  
 **Area**: Video Generation (Dynamic Visual Effects Customization)  
-**Keywords**: Video Effects Generation, Test-time Prompt Optimization, Training-free, Flow Matching Inversion, VLM Guidance
+**Keywords**: Video Effects Generation, Test-time Prompt Optimization, Training-free, Flow Matching Inversion, VLM Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/](https://en.papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/)  
 
 ## TL;DR
 Addressing the challenge that "dynamic visual effects such as explosions, squashing, and collapsing are difficult to describe precisely with a single text prompt," P-Flow proposes a training-free framework. It treats the text prompt as an optimization variable, using a Vision-Language Model (VLM) to contrast differences between reference and generated videos and iteratively rewrite prompts. Combined with noise prior enhancement and historical trajectory maintenance, it enables a frozen video generation model to replicate target effects with zero fine-tuning, outperforming baselines in FID-VID, FVD, Dynamic Degree, and human evaluations across T2V/I2V tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 742819112459324f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proxy-Tuning: Tailoring Multimodal Autoregressive Models for Subject-Driven Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Proxy-Tuning_Tailoring_Multimodal_Autoregressive_Models_for_Subject-Driven_Image_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Multimodal Autoregressive / Subject Customization  
-**Keywords**: Subject-driven generation, Autoregressive models, Weak-to-strong generalization, Proxy-tuning, DreamBooth
+**Keywords**: Subject-driven generation, Autoregressive models, Weak-to-strong generalization, Proxy-tuning, DreamBooth  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/](https://en.papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/)  
 
 ## TL;DR
 To address the issues of "unfaithful appearance" and "semantic loss" when directly applying DreamBooth-style fine-tuning to multimodal Autoregressive (AR) models, this paper proposes Proxy-Tuning: a weaker diffusion model first learns the subject from a few reference images and synthesizes batch proxy data to supervise the AR student model. The results show the student surpasses the teacher in subject fidelity, revealing a "weak-to-strong generalization" phenomenon in image generation.

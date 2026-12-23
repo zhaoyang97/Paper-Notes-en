@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e1cdfc965f34b47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CuMA: Aligning LLMs with Sparse Cultural Values via Demographic-Aware Mixture of Adapters
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.04885](https://arxiv.org/abs/2601.04885)  
 **Code**: https://github.com/Throll/CuMA  
 **Area**: Alignment RLHF / Multicultural Alignment  
-**Keywords**: Cultural Alignment, Value Pluralism, Mixture of Experts, LoRA, Demographic Routing
+**Keywords**: Cultural Alignment, Value Pluralism, Mixture of Experts, LoRA, Demographic Routing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/](https://en.papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/)  
 
 ## TL;DR
 CuMA argues that dense models suffer from "Mean Collapse" when fitting conflicting cultural values, resulting in representations that represent no specific group well. By utilizing a "Demographic + Semantic" joint routing in a Mixture of LoRA Adapters, the method decouples conflicting gradients into dedicated expert subspaces, improving accuracy while preserving cultural diversity across multiple benchmarks.

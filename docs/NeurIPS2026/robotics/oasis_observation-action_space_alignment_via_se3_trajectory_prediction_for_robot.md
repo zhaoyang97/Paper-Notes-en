@@ -14,6 +14,9 @@ date: 2026-10-27
 content_hash: 4bc8f250320b2a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/) for clean math rendering, diagrams, and cross-venue search.
+
 # OASIS: Observation-Action Space Alignment via SE(3) Trajectory Prediction for Robotic Manipulation
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 4bc8f250320b2a9a
 **OpenReview**: [https://openreview.net/forum?id=PGq5jFALJa](https://openreview.net/forum?id=PGq5jFALJa)  
 **Project page**: [OASIS](https://npuhandsome.github.io/OASIS_web)  
 **Area**: Robotics
-**Keywords**: robotic manipulation, visuomotor policies, observation-action alignment, SE(3) trajectory prediction, 3D spatial reasoning
+**Keywords**: robotic manipulation, visuomotor policies, observation-action alignment, SE(3) trajectory prediction, 3D spatial reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/](https://en.papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/)  
 
 ## TL;DR
 OASIS supervises the hidden states used by its action decoder with camera-frame $SE(3)$ end-effector trajectories, averaging 97.6% success across four LIBERO suites and 89.2% across three real-robot suites.

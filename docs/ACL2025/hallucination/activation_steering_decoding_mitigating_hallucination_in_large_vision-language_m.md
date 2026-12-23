@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6dfc0b91fbf80988
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/activation_steering_decoding_mitigating_hallucination_in_large_vision-language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/activation_steering_decoding_mitigating_hallucination_in_large_vision-language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Activation Steering Decoding: Mitigating Hallucination in Large Vision-Language Models through Bidirectional Hidden State Intervention
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Mitigation, Activation Steering, Contrastive Decoding, Training-Free Inference Intervention, Vision-Language Models
+**Keywords**: Hallucination Mitigation, Activation Steering, Contrastive Decoding, Training-Free Inference Intervention, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/activation_steering_decoding_mitigating_hallucination_in_large_vision-language_m/](https://en.papernotes.org/ACL2025/hallucination/activation_steering_decoding_mitigating_hallucination_in_large_vision-language_m/)  
 
 ## TL;DR
 

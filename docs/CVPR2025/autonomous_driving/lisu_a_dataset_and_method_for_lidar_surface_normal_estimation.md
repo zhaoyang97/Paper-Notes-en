@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 785232e7599df6e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiSu: A Dataset and Method for LiDAR Surface Normal Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08601](https://arxiv.org/abs/2503.08601)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: Point Cloud Surface Normal Estimation, LiDAR, Synthetic Dataset, Spatiotemporal Regularization, Domain Adaptation
+**Keywords**: Point Cloud Surface Normal Estimation, LiDAR, Synthetic Dataset, Spatiotemporal Regularization, Domain Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/](https://en.papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/)  
 
 ## TL;DR
 This paper proposes LiSu, the first large-scale synthetic LiDAR point cloud surface normal dataset, and designs a spatiotemporal regularization method to enhance normal estimation accuracy, effectively suppressing pseudo-label noise during self-training and achieving robust synthetic-to-real domain adaptation.

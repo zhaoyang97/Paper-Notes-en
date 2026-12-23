@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d0d3e14bfec13bc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Anchors with Low-rank Decorrelated Learning: A Minimalist Pipeline for Class-Incremental Medical Image Classification
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mduCc7XKXH](https://openreview.net/forum?id=mduCc7XKXH)  
 **Code**: [https://github.com/CUHK-BMEAI/RA-LDL](https://github.com/CUHK-BMEAI/RA-LDL)  
 **Area**: Continual Learning / Medical Imaging / Class-Incremental Learning  
-**Keywords**: Class-Incremental Learning, Pre-trained Models, Representation Calibration, Analytic Classifier, Medical Imaging
+**Keywords**: Class-Incremental Learning, Pre-trained Models, Representation Calibration, Analytic Classifier, Medical Imaging  
+**Web**: [https://en.papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/](https://en.papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/)  
 
 ## TL;DR
 For medical image class-incremental learning, this paper proposes RA-LDL: using "frozen random anchors + first-session low-rank residuals" to calibrate pre-trained features for better separability, combined with a set of "decorrelated" analytic classifiers constructed via closed-form ridge regression. The entire pipeline requires gradient training only in the first session, with subsequent tasks updated via recursively accumulated statistics. Despite its minimalist structure, it outperforms various complex SOTA methods across four medical datasets.

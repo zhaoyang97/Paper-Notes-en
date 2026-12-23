@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 441c7e91579d7e01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing to Refine: Reinforcement Distillation of LLMs via Explanatory Inversion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rkIw2GqYEt](https://openreview.net/forum?id=rkIw2GqYEt)  
 **Code**: https://github.com/Zhen-Tan-dmml/ExGRPO  
 **Area**: LLM Reasoning / Knowledge Distillation / Reinforcement Learning  
-**Keywords**: Reasoning Distillation, Explanatory Inversion, GRPO, Generalization, Multi-turn Dialogue Reward
+**Keywords**: Reasoning Distillation, Explanatory Inversion, GRPO, Generalization, Multi-turn Dialogue Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/](https://en.papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/)  
 
 ## TL;DR
 This paper identifies that distilled small models "amplify" generalization defects (memorizing patterns while failing upon directional shifts). It proposes "Explanatory Inversion" to generate probes that compel students to clarify underlying logic, followed by reinforcement refinement using ExGRPO with a "Dialogic Structure Utility Reward" to organize these probes into multi-turn dialogues. Across 12 datasets, Gemma-7B achieves an average gain of 20.39% over zero-shot and 6.02% over the strongest distillation baseline.

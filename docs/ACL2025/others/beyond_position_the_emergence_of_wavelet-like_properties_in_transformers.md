@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 54bb78fae255bbdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/beyond_position_the_emergence_of_wavelet-like_properties_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/beyond_position_the_emergence_of_wavelet-like_properties_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Position: the emergence of wavelet-like properties in Transformers
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: 54bb78fae255bbdb
 **Code**: -  
 **Area**: Others (Transformer Analysis)  
 **Keywords**: RoPE, wavelet transform, positional encoding, multi-resolution, uncertainty principle, attention head  
+**Web**: [https://en.papernotes.org/ACL2025/others/beyond_position_the_emergence_of_wavelet-like_properties_in_transformers/](https://en.papernotes.org/ACL2025/others/beyond_position_the_emergence_of_wavelet-like_properties_in_transformers/)  
 
 ## TL;DR
 

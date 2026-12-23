@@ -12,12 +12,16 @@ tags:
 content_hash: ee5eee1cc40a0b70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_efficiency/rivet_router-informed_verifier-guided_expert_tailoring_for_moe_self-speculative_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_efficiency/rivet_router-informed_verifier-guided_expert_tailoring_for_moe_self-speculative_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
 **arXiv**: [2612.01990](https://arxiv.org/abs/2612.01990)  
 **Area**: LLM Efficiency  
 **Keywords**: mixture of experts, self-speculative decoding, routing, generation acceleration  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_efficiency/rivet_router-informed_verifier-guided_expert_tailoring_for_moe_self-speculative_/](https://en.papernotes.org/AAAI2027/llm_efficiency/rivet_router-informed_verifier-guided_expert_tailoring_for_moe_self-speculative_/)  
 
 ## TL;DR
 

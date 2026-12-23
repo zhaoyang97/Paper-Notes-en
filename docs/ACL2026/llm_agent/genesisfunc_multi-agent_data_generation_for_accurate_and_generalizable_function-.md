@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 17360d539de9a2ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenesisFunc: Multi-Agent Data Generation for Accurate and Generalizable Function-Calling
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 17360d539de9a2ab
 **Code**: https://github.com/famoustourist/GenesisFunc  
 **Area**: LLM Agent  
 **Keywords**: Function Calling, Multi-agent data generation, Tool learning, Synthetic data quality control, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/](https://en.papernotes.org/ACL2026/llm_agent/genesisfunc_multi-agent_data_generation_for_accurate_and_generalizable_function-/)  
 
 ## TL;DR
 GenesisFunc automatically constructs high-quality function-calling training data using a reliable tool pool, multi-agent dialogue generation, and multi-stage quality control. After fine-tuning Qwen3-8B, it outperforms open-source function-calling models of the same scale on BFCL, API-Bank, and ACEBench, demonstrating potential for scaling to more tools and multi-turn RL training.

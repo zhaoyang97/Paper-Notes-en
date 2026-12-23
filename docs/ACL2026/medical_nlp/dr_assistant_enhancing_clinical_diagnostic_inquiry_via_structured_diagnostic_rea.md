@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 514adfe325ebab83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/dr_assistant_enhancing_clinical_diagnostic_inquiry_via_structured_diagnostic_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/dr_assistant_enhancing_clinical_diagnostic_inquiry_via_structured_diagnostic_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dr. Assistant: Enhancing Clinical Diagnostic Inquiry via Structured Diagnostic Reasoning Data and Reinforcement Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.13690](https://arxiv.org/abs/2601.13690)  
 **Code**: [GitHub](https://github.com/YGswu/Dr.-Assistant)  
 **Area**: Medical NLP  
-**Keywords**: Clinical Diagnostic Reasoning, Reinforcement Learning, Structured Data, Inquiry Guidance, CDSS
+**Keywords**: Clinical Diagnostic Reasoning, Reinforcement Learning, Structured Data, Inquiry Guidance, CDSS  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/dr_assistant_enhancing_clinical_diagnostic_inquiry_via_structured_diagnostic_rea/](https://en.papernotes.org/ACL2026/medical_nlp/dr_assistant_enhancing_clinical_diagnostic_inquiry_via_structured_diagnostic_rea/)  
 
 ## TL;DR
 

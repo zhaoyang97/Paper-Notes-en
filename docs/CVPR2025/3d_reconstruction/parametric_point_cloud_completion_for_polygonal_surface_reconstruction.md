@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6aea158aef6a500c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/parametric_point_cloud_completion_for_polygonal_surface_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/parametric_point_cloud_completion_for_polygonal_surface_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parametric Point Cloud Completion for Polygonal Surface Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08363](https://arxiv.org/abs/2503.08363)  
 **Code**: [Project Page](https://parametric-completion.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Point Cloud Completion, Parametric Primitives, Polygonal Surface Reconstruction, Bipartite Matching, Sequence Generation
+**Keywords**: Point Cloud Completion, Parametric Primitives, Polygonal Surface Reconstruction, Bipartite Matching, Sequence Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/parametric_point_cloud_completion_for_polygonal_surface_reconstruction/](https://en.papernotes.org/CVPR2025/3d_reconstruction/parametric_point_cloud_completion_for_polygonal_surface_reconstruction/)  
 
 ## TL;DR
 

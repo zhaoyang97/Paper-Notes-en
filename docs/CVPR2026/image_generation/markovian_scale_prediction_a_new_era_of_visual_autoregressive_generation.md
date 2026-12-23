@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 5823aaae61028851
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/markovian_scale_prediction_a_new_era_of_visual_autoregressive_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/markovian_scale_prediction_a_new_era_of_visual_autoregressive_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Markovian Scale Prediction: A New Era of Visual Autoregressive Generation
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 5823aaae61028851
 **Code**: [Available](https://luokairo.github.io/markov-var-page/)  
 **Area**: Image Generation  
 **Keywords**: Visual autoregressive generation, Markov process, multi-scale prediction, memory efficiency, image generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/markovian_scale_prediction_a_new_era_of_visual_autoregressive_generation/](https://en.papernotes.org/CVPR2026/image_generation/markovian_scale_prediction_a_new_era_of_visual_autoregressive_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93b5ca478e7c261f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/toward_engineering_agi_benchmarking_the_engineering_design_capabilities_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/toward_engineering_agi_benchmarking_the_engineering_design_capabilities_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Engineering AGI: Benchmarking the Engineering Design Capabilities of LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16204](https://arxiv.org/abs/2509.16204)  
 **Code**: [https://agi4engineering.github.io/Eng-Design/](https://agi4engineering.github.io/Eng-Design/)  
 **Area**: Robotics
-**Keywords**: Engineering Design, LLM Benchmarking, Simulation-Based Evaluation, Multi-Domain Engineering, AGI
+**Keywords**: Engineering Design, LLM Benchmarking, Simulation-Based Evaluation, Multi-Domain Engineering, AGI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/toward_engineering_agi_benchmarking_the_engineering_design_capabilities_of_llms/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/toward_engineering_agi_benchmarking_the_engineering_design_capabilities_of_llms/)  
 
 ## TL;DR
 

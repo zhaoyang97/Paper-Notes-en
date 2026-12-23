@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef279112977d31fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/digraphhal-bench_evaluating_multimodal_large_language_models_on_complex_directed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/digraphhal-bench_evaluating_multimodal_large_language_models_on_complex_directed/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiGraphHal-Bench: Evaluating Multimodal Large Language Models on Complex Directed Graphs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_DiGraphHal-Bench_Evaluating_Multimodal_Large_Language_Models_on_Complex_Directed_Graphs_CVPR_2026_paper.html)  
 **Code**: https://github.com/DouziLBean/DiGraphHal-Bench (Yes)  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM hallucination, directed graph understanding, VQA benchmark, fine-grained reasoning, automatically verifiable construction
+**Keywords**: MLLM hallucination, directed graph understanding, VQA benchmark, fine-grained reasoning, automatically verifiable construction  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/digraphhal-bench_evaluating_multimodal_large_language_models_on_complex_directed/](https://en.papernotes.org/CVPR2026/multimodal_vlm/digraphhal-bench_evaluating_multimodal_large_language_models_on_complex_directed/)  
 
 ## TL;DR
 DiGraphHal-Bench is the first large-scale VQA benchmark specifically for "complex directed graphs." It systematically evaluates MLLM hallucinations and compositional reasoning across 2,796 real flowcharts via four capability dimensions and 12 fine-grained tasks. By employing a two-stage pipeline of "LLM generation + algorithmic deterministic verification," it ensures both scale and reliability without manual annotation. Results indicate that even frontier models like GPT-5 and Gemini 2.5 frequently hallucinate during graph structural reasoning; while SFT provides some relief, the core challenge remains largely unresolved.

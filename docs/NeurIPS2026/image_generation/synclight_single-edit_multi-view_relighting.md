@@ -12,6 +12,9 @@ tags:
   - "parametric light control"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SyncLight: Single-Edit Multi-View Relighting
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2601.16981](https://arxiv.org/abs/2601.16981) [https://openreview.net/forum?id=zkf4gdBviG](https://openreview.net/forum?id=zkf4gdBviG)  
 **Code**: [https://color.cvc.uab.cat/synclight/](https://color.cvc.uab.cat/synclight/)  
 **Area**: Image Generation  
-**Keywords**: multi-view relighting, latent bridge matching, cross-view attention, one-step inference, parametric light control
+**Keywords**: multi-view relighting, latent bridge matching, cross-view attention, one-step inference, parametric light control  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/](https://en.papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/)  
 
 ## TL;DR
 SyncLight introduces a pose-free generative framework for consistent multi-view indoor relighting conditioned on a single reference-view edit, leveraging a multi-view diffusion transformer and latent bridge matching to propagate parametric lighting changes across uncalibrated views in a single feedforward pass.

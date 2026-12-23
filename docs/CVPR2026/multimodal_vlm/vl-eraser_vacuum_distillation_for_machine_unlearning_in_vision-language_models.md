@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceebb34d90bcfcd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vl-eraser_vacuum_distillation_for_machine_unlearning_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vl-eraser_vacuum_distillation_for_machine_unlearning_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VL-Eraser: Vacuum Distillation for Machine Unlearning in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VL-Eraser_Vacuum_Distillation_for_Machine_Unlearning_in_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Machine Unlearning / AI Safety  
-**Keywords**: Machine Unlearning, Vision-Language Models, Cross-modal Alignment, LoRA, Knowledge Distillation
+**Keywords**: Machine Unlearning, Vision-Language Models, Cross-modal Alignment, LoRA, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vl-eraser_vacuum_distillation_for_machine_unlearning_in_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vl-eraser_vacuum_distillation_for_machine_unlearning_in_vision-language_models/)  
 
 ## TL;DR
 VL-Eraser points out that traditional "reverse-training" unlearning in VLMs primarily destroys cross-modal alignment rather than truly removing knowledge. It reformulates unlearning as a two-stage "distillation-then-deletion" process: first, distilling the targeted knowledge into a set of LoRAs under "vacuum space" constraints, and then subtracting these LoRAs from the original model to achieve cleaner deletion while preserving model utility.

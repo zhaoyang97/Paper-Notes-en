@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: adf202228dc0c2eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Coordination of Value-Maximizing Bidders
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.04993](https://arxiv.org/abs/2511.04993)  
 **Code**: None  
 **Area**: Online Advertising / Auto-bidding / Mechanism Design  
-**Keywords**: Value-maximization, Auto-bidding, Second-price auction, RoS constraint, Coordination mechanism
+**Keywords**: Value-maximization, Auto-bidding, Second-price auction, RoS constraint, Coordination mechanism  
+**Web**: [https://en.papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/](https://en.papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/)  
 
 ## TL;DR
 This paper formally investigates the "coordination" problem of multiple value-maximizing auto-bidders in online advertising. It proposes a simple coordination mechanism where "only the alliance member with the highest value bids, while others bid 0." It proves that for a large class of auto-bidding algorithms, this mechanism simultaneously reduces the RoS violation for each member and drives the total alliance value to the asymptotic optimum among all coordination mechanisms.

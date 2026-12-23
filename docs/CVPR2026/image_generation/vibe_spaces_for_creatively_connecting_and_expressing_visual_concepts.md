@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0064d33f9117beeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vibe Spaces for Creatively Connecting and Expressing Visual Concepts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Vibe_Spaces_for_Creatively_Connecting_and_Expressing_Visual_Concepts_CVPR_2026_paper.html)  
 **Area**: Image Generation / Creative Blending  
-**Keywords**: Image blending, Manifold geometry, Graph diffusion maps, Creativity metrics, IP-Adapter
+**Keywords**: Image blending, Manifold geometry, Graph diffusion maps, Creativity metrics, IP-Adapter  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/](https://en.papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/)  
 
 ## TL;DR
 This paper proposes the **Vibe Blending** task (fusing two images into a coherent hybrid based on their "most relevant shared attributes"—the so-called "vibe") and the **Vibe Space** method. By using graph diffusion maps to learn a low-dimensional "small-world" manifold in the CLIP/DINO feature space, it transforms originally curved geodesics into linearly interpolatable paths, generating creative blends that are more human-recognized than those from GPT or Gemini.

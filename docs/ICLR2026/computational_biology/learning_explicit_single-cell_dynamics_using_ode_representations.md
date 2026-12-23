@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fb00e2bede5c0d71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Explicit Single-Cell Dynamics Using ODE Representations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fb00e2bede5c0d71
 **Code**: [github.com/czi-ai/cell-mnn](https://github.com/czi-ai/cell-mnn)  
 **Area**: Computational Biology / Single-cell Dynamics  
 **Keywords**: Single-cell trajectory inference, cell differentiation, ODE representation, local linearization, gene regulatory networks, mechanistic neural networks  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/](https://en.papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/)  
 
 ## TL;DR
 This paper proposes Cell-MNN—an encoder-decoder architecture that represents single-cell differentiation dynamics as "state-conditioned locally linear ODEs." This approach **discards expensive Optimal Transport (OT) preprocessing and multi-stage training**, achieving SOTA average performance on single-cell interpolation benchmarks through an end-to-end single-stage process. It simultaneously produces interpretable gene regulatory interactions validated against the TRRUST database.

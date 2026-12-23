@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca31c8683c1e1d79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/learning_repetition-invariant_representations_for_polymer_informatics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/learning_repetition-invariant_representations_for_polymer_informatics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Repetition-Invariant Representations for Polymer Informatics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.10726](https://arxiv.org/abs/2505.10726)  
 **Code**: Available  
 **Area**: Graph Learning / Materials Science
-**Keywords**: Polymer Informatics, Repetition Invariance, Graph Neural Networks, Max Aggregation, Molecular Representation
+**Keywords**: Polymer Informatics, Repetition Invariance, Graph Neural Networks, Max Aggregation, Molecular Representation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/learning_repetition-invariant_representations_for_polymer_informatics/](https://en.papernotes.org/NeurIPS2025/computational_biology/learning_repetition-invariant_representations_for_polymer_informatics/)  
 
 ## TL;DR
 

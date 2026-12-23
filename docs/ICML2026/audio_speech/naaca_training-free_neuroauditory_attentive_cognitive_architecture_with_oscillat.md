@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 47f05935ff55c2df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/) for clean math rendering, diagrams, and cross-venue search.
+
 # NAACA: Training-Free NeuroAuditory Attentive Cognitive Architecture with Oscillatory Working Memory for Salience-Driven Attention Gating
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13651](https://arxiv.org/abs/2605.13651)  
 **Code**: https://github.com/zjyuan1208/NAACA-Oscillatory-Working-Memory (Available)  
 **Area**: Audio Language Models / Neuro-inspired Architecture / Attention Allocation  
-**Keywords**: Auditory Saliency, Oscillatory Working Memory, Training-free Gating, Long Audio Understanding in ALMs
+**Keywords**: Auditory Saliency, Oscillatory Working Memory, Training-free Gating, Long Audio Understanding in ALMs  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/](https://en.papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/)  
 
 ## TL;DR
 This work utilizes a 2D oscillatory wave field (OWM) inspired by cortical oscillations for real-time saliency detection. Serving as a "training-free attention gate" for Audio Language Models (ALMs) on long audio, it feeds only truly salient windows into the ALM. This increases the AP on XD-Violence from 53.5% to 70.6% while reducing approximately 40% of ALM calls.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fee18e56c051269
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/linear_attention_for_efficient_bidirectional_sequence_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/linear_attention_for_efficient_bidirectional_sequence_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linear Attention for Efficient Bidirectional Sequence Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.16249](https://arxiv.org/abs/2502.16249)  
 **Code**: [GitHub](https://github.com/LIONS-EPFL/Lion)  
 **Area**: Model Compression / Efficient Sequence Modeling
-**Keywords**: Linear Attention, Bidirectional Sequence Modeling, State Space Models, Efficient Inference, Bidirectional RNN
+**Keywords**: Linear Attention, Bidirectional Sequence Modeling, State Space Models, Efficient Inference, Bidirectional RNN  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/linear_attention_for_efficient_bidirectional_sequence_modeling/](https://en.papernotes.org/NeurIPS2025/model_compression/linear_attention_for_efficient_bidirectional_sequence_modeling/)  
 
 ## TL;DR
 

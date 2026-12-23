@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d5898e2b1df15ad3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -22,7 +25,8 @@ content_hash: d5898e2b1df15ad3
 **Authors**: Zekun Qi, Wenyao Zhang, Yufei Ding, Runpei Dong et al. (Tsinghua University, SJTU, Galbot, Peking University, UIUC, ShanghaiTech University)
 **Code**: [SoFar](https://github.com/SoFar-LGO/SoFar)  
 **Area**: Robotics  
-**Keywords**: semantic orientation, 6-DoF manipulation, spatial reasoning, 3D scene graph, point cloud
+**Keywords**: semantic orientation, 6-DoF manipulation, spatial reasoning, 3D scene graph, point cloud  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/](https://en.papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/)  
 
 ## TL;DR
 This paper introduces the concept of **Semantic Orientation**, which describes object directions using natural language (e.g., the "insertion direction" of a USB plug or the "handle direction" of a cup). It constructs the large-scale OrienText300K dataset to train the PointSO model for zero-shot orientation prediction, and integrates these components into the SoFar system for 6-DoF scene understanding and robotic manipulation.

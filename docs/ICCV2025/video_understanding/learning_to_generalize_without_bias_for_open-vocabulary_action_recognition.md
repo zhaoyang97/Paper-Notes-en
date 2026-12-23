@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d344dc541e81dbba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Generalize Without Bias for Open-Vocabulary Action Recognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.20158](https://arxiv.org/abs/2502.20158)  
 **Code**: [GitHub](https://github.com/Mia-YatingYu/Open-MeDe)  
 **Area**: Video Understanding
-**Keywords**: Open-vocabulary action recognition, meta-learning, static bias elimination, CLIP adaptation, self-ensemble
+**Keywords**: Open-vocabulary action recognition, meta-learning, static bias elimination, CLIP adaptation, self-ensemble  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/](https://en.papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/)  
 
 ## TL;DR
 This paper proposes Open-MeDe, a meta-learning-based framework for open-vocabulary action recognition (OVAR). By simulating "known-to-open" generalization tasks via cross-batch meta-optimization and stabilizing training with a Gaussian weight averaging strategy, the framework improves generalization in both in-context and out-of-context settings without relying on CLIP regularization.

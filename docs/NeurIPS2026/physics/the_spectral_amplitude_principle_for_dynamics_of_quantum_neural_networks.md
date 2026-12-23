@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: 6e17b6051378a8a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Spectral Amplitude Principle for Dynamics of Quantum Neural Networks
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 6e17b6051378a8a6
 **Paper**: [arXiv](https://arxiv.org/abs/2409.06682)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Quantum Neural Networks, Spectral Amplitude Priority, Frequency-Domain Gradients, Quantum Neural Tangent Kernel, Discrete Logarithm Problem  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/](https://en.papernotes.org/NeurIPS2026/physics/the_spectral_amplitude_principle_for_dynamics_of_quantum_neural_networks/)  
 
 ## TL;DR
 The paper theoretically and empirically establishes the "Spectral Amplitude Priority" principle in Quantum Neural Networks (QNNs), demonstrating that QNN optimization is prioritized by the spectral magnitude of residual components rather than their frequency indices, effectively breaking the fundamental low-frequency spectral bias of classical deep neural networks.

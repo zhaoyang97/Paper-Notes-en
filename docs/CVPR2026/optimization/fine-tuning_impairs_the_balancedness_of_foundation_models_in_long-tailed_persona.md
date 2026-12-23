@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97b19bdafe059d2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Tuning Impairs the Balancedness of Foundation Models in Long-tailed Personalized Federated Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.02247](https://arxiv.org/abs/2605.02247)  
 **Code**: https://github.com/shihaohou/FedPuReL (Available)  
 **Area**: Optimization  
-**Keywords**: Personalized Federated Learning, Long-tailed Distribution, CLIP, Gradient Purification, Residual Learning
+**Keywords**: Personalized Federated Learning, Long-tailed Distribution, CLIP, Gradient Purification, Residual Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/](https://en.papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/)  
 
 ## TL;DR
 This paper empirically reveals that fine-tuning CLIP in long-tailed federated scenarios destroys its inherent class balance, even falling below zero-shot performance. It proposes FedPuReL: using zero-shot predictions to "purify" local gradients into directions that preserve balance for a global model, and reframing personalization as "residual correction" atop a frozen global model. FedPuReL outperforms existing SOTA in both global and personalized models across 8 long-tailed datasets.

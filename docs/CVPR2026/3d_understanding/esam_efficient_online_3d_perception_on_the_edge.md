@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5ead85642458bcf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/) for clean math rendering, diagrams, and cross-venue search.
+
 # ESAM++: Efficient Online 3D Perception on the Edge
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5ead85642458bcf3
 **Code**: https://github.com/qinliuliuqin/esamplusplus  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Online 3D Perception, 3D Instance Segmentation, Sparse Feature Pyramid, Edge Deployment, Sparse Convolution  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/](https://en.papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/)  
 
 ## TL;DR
 ESAM++ replaces the slowest component of the state-of-the-art (SOTA) online 3D perception method ESAM—the 3D Sparse UNet backbone—with a lightweight "3D Sparse Feature Pyramid Network (SFPN)." By leveraging multi-scale feature aggregation and channel rebalancing, it achieves up to a 3× speedup in CPU inference and a 2× reduction in model size across four indoor segmentation benchmarks. It maintains or even exceeds the accuracy of ESAM, enabling real-time online 3D instance segmentation on GPU-less edge devices such as mobile CPUs.

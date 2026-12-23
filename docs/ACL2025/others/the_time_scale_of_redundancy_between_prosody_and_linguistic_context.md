@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 45fe212f67fcf043
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/the_time_scale_of_redundancy_between_prosody_and_linguistic_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/the_time_scale_of_redundancy_between_prosody_and_linguistic_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Time Scale of Redundancy between Prosody and Linguistic Context
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.11630](https://arxiv.org/abs/2503.11630)  
 **Code**: [GitHub](https://github.com/Chief-Buka/contextual-redundancy)  
 **Area**: Others  
-**Keywords**: prosodic features, linguistic redundancy, mutual information, context length, spoken communication
+**Keywords**: prosodic features, linguistic redundancy, mutual information, context length, spoken communication  
+**Web**: [https://en.papernotes.org/ACL2025/others/the_time_scale_of_redundancy_between_prosody_and_linguistic_context/](https://en.papernotes.org/ACL2025/others/the_time_scale_of_redundancy_between_prosody_and_linguistic_context/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 003cd28bc67db20d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anything Goes? A Crosslinguistic Study of (Im)possible Language Learning in LMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.18795](https://arxiv.org/abs/2502.18795)  
 **Code**: [GitHub](https://github.com/picol-georgetown/multilingual-LM)  
 **Area**: Computational Linguistics / Cognitive Science  
-**Keywords**: Impossible Languages, Linguistic Typology, Cognitive Modeling, GPT-2, Greenberg Universal 20
+**Keywords**: Impossible Languages, Linguistic Typology, Cognitive Modeling, GPT-2, Greenberg Universal 20  
+**Web**: [https://en.papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/](https://en.papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/)  
 
 ## TL;DR
 

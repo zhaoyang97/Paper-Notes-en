@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02794edb7dea3fe0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniGame: Turning a Unified Multimodal Model Into Its Own Adversary
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.19413](https://arxiv.org/abs/2511.19413)  
 **Code**: [https://github.com/AIFrontierLab/TorchUMM](https://github.com/AIFrontierLab/TorchUMM)  
 **Area**: Safety  
-**Keywords**: Unified Multimodal Model, Self-Adversarial Training, Consistency, Post-Training, Min-max Optimization
+**Keywords**: Unified Multimodal Model, Self-Adversarial Training, Consistency, Post-Training, Min-max Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/](https://en.papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/)  
 
 ## TL;DR
 UniGame proposes the first self-adversarial post-training framework for Unified Multimodal Models (UMM). By installing a lightweight perturber at the shared visual token interface, it enables the generation branch to actively create semantically consistent adversarial samples to challenge the understanding branch. This forms a min-max self-play that significantly improves consistency (+4.6%), understanding (+3.6%), generation, and robustness.

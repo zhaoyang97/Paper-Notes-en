@@ -14,9 +14,13 @@ date: 2026-05-08
 content_hash: 48285a5b5f2de8dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/rethinking_pca_through_duality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/rethinking_pca_through_duality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking PCA Through Duality
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/rethinking_pca_through_duality/](https://en.papernotes.org/NeurIPS2025/others/rethinking_pca_through_duality/)  
 
 **arXiv**: [2510.18130](https://arxiv.org/abs/2510.18130)
 

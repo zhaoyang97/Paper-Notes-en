@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ce2e5d0f248af43e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/policy_compatible_skill_incremental_learning_via_lazy_learning_interface/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/policy_compatible_skill_incremental_learning_via_lazy_learning_interface/) for clean math rendering, diagrams, and cross-venue search.
+
 # Policy Compatible Skill Incremental Learning via Lazy Learning Interface
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -23,7 +26,8 @@ content_hash: ce2e5d0f248af43e
 **Authors**: Daehee Lee (SKKU), Dongsu Lee (UT Austin), TaeYoon Kwack (SKKU), Wonje Choi (SKKU), Honguk Woo (SKKU)
 **Code**: [GitHub](https://github.com/L2dulgi/SIL-C)  
 **Area**: Robotics
-**Keywords**: Skill Incremental Learning, Hierarchical Policy, Continual Learning, Lazy Learning, Skill-Policy Compatibility, Embodied Intelligence
+**Keywords**: Skill Incremental Learning, Hierarchical Policy, Continual Learning, Lazy Learning, Skill-Policy Compatibility, Embodied Intelligence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/policy_compatible_skill_incremental_learning_via_lazy_learning_interface/](https://en.papernotes.org/NeurIPS2025/robotics/policy_compatible_skill_incremental_learning_via_lazy_learning_interface/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d639abc2626c3728
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # E-RayZer: Self-supervised 3D Reconstruction as Spatial Visual Pre-training
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10950](https://arxiv.org/abs/2512.10950)  
 **Code**: [qitaozhao.github.io/E-RayZer](https://qitaozhao.github.io/E-RayZer)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Self-supervised pre-training, 3D Gaussian Splatting, Multi-view reconstruction, Pose estimation, Visual representation learning
+**Keywords**: Self-supervised pre-training, 3D Gaussian Splatting, Multi-view reconstruction, Pose estimation, Visual representation learning  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/](https://en.papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/)  
 
 ## TL;DR
 

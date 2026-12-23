@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d0924f27b7063fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/financial_instruction_following_evaluation_fife/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/financial_instruction_following_evaluation_fife/) for clean math rendering, diagrams, and cross-venue search.
+
 # Financial Instruction Following Evaluation (FIFE)
 
 **Conference**: NeurIPS 2025 (GenAI Finance Workshop)  
 **arXiv**: [2512.08965](https://arxiv.org/abs/2512.08965)  
 **Code**: [https://github.com/gtfintechlab/FIFE](https://github.com/gtfintechlab/FIFE)  
 **Area**: Reinforcement Learning  
-**Keywords**: Instruction Following, Finance Domain, Benchmark, Chainable Constraints, LLM Evaluation
+**Keywords**: Instruction Following, Finance Domain, Benchmark, Chainable Constraints, LLM Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/financial_instruction_following_evaluation_fife/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/financial_instruction_following_evaluation_fife/)  
 
 ## TL;DR
 

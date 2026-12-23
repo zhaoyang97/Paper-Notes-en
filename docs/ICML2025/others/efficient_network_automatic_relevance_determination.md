@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bc9dc6df1fe65f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Network Automatic Relevance Determination
 
 **Conference**: ICML2025  
 **arXiv**: [2506.12352](https://arxiv.org/abs/2506.12352)  
 **Code**: Not publicly available  
 **Area**: Sparse Bayesian Learning / Feature Selection / Multi-output Regression  
-**Keywords**: ARD, Sparse Bayesian, Precision Matrix Estimation, Graphical Lasso, Multi-output Regression, Feature Selection
+**Keywords**: ARD, Sparse Bayesian, Precision Matrix Estimation, Graphical Lasso, Multi-output Regression, Feature Selection  
+**Web**: [https://en.papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/](https://en.papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/)  
 
 ## TL;DR
 Extends Automatic Relevance Determination (ARD) from single-output to multi-output regression scenarios, proposes the NARD framework to jointly estimate sparse regression coefficients and the output precision matrix, and designs three acceleration algorithms (Sequential/Surrogate/Hybrid) to reduce complexity from $\mathcal{O}(d^3)$ to $\mathcal{O}(p^2)$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a395a253c690735
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/) for clean math rendering, diagrams, and cross-venue search.
+
 # AugGen: Synthetic Augmentation using Diffusion Models Can Improve Recognition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.11544](https://arxiv.org/abs/2503.11544)  
 **Code**: [https://parsa-ra.github.io/auggen/](https://parsa-ra.github.io/auggen/) (project page)  
 **Area**: Image Generation / Synthetic Data Augmentation
-**Keywords**: synthetic data augmentation, class-conditional diffusion models, face recognition, class mixing, self-contained framework
+**Keywords**: synthetic data augmentation, class-conditional diffusion models, face recognition, class mixing, self-contained framework  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/](https://en.papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/)  
 
 ## TL;DR
 

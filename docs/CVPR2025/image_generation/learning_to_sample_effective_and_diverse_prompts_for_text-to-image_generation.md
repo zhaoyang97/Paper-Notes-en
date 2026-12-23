@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08908dc172314f73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/learning_to_sample_effective_and_diverse_prompts_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/learning_to_sample_effective_and_diverse_prompts_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Sample Effective and Diverse Prompts for Text-to-Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.11477](https://arxiv.org/abs/2502.11477)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Prompt Optimization, GFlowNets, Text-to-Image Generation, Diversity, Probabilistic Inference
+**Keywords**: Prompt Optimization, GFlowNets, Text-to-Image Generation, Diversity, Probabilistic Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/learning_to_sample_effective_and_diverse_prompts_for_text-to-image_generation/](https://en.papernotes.org/CVPR2025/image_generation/learning_to_sample_effective_and_diverse_prompts_for_text-to-image_generation/)  
 
 ## TL;DR
 Proposes PAG (Prompt Adaptation with GFlowNets), which reformulates prompt adaptation as a probabilistic inference problem. By using GFlowNets to sample from the reward distribution instead of maximizing the reward, and combining three key techniques—flow reactivation, reward-prioritized sampling, and progressive reward decomposition—to solve the mode collapse issue, PAG generates text-to-image prompts that are both high in quality and diverse.

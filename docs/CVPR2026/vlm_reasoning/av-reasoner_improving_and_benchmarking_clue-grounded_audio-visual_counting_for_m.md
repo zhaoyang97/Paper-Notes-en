@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 92d6368a8596f758
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # AV-Reasoner: Improving and Benchmarking Clue-Grounded Audio-Visual Counting for MLLMs
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 92d6368a8596f758
 **Code**: Not provided (TBD)  
 **Area**: Multimodal VLM  
 **Keywords**: Audio-visual counting, Multimodal Large Language Models, GRPO reinforcement learning, Curriculum learning, Clue-grounded evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/](https://en.papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/)  
 
 ## TL;DR
 Addressing the "counting deficiency" in multimodal large language models (MLLMs), this work introduces CG-AV-Counting—the first interpretable counting benchmark for long videos across audio-visual modalities with fine-grained "counting clue" annotations. Simultaneously, it proposes AV-Reasoner, which leverages GRPO and curriculum learning to **transfer** counting capabilities from related tasks such as localization and QA. While achieving SOTA on several audio-visual reasoning benchmarks, the paper honestly identifies that explicit reasoning in the language space offers little help out-of-distribution.

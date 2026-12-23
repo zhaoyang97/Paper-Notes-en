@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c2d65b857ad5125
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minority-Focused Text-to-Image Generation via Prompt Optimization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.07838](https://arxiv.org/abs/2410.07838)  
 **Code**: [https://github.com/soobin-um/MinorityPrompt](https://github.com/soobin-um/MinorityPrompt)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Minority Sample Generation, Prompt Optimization, Text-to-Image, Low-Density Sampling, Diffusion Model Bias
+**Keywords**: Minority Sample Generation, Prompt Optimization, Text-to-Image, Low-Density Sampling, Diffusion Model Bias  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/](https://en.papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/)  
 
 ## TL;DR
 MinorityPrompt proposes an online prompt optimization framework. By iteratively optimizing a learnable token embedding during the inference stage to maximize a likelihood-related loss, it guides T2I diffusion models to generate minority samples located in the low-density regions of the data distribution, while maintaining semantic consistency and generation quality.

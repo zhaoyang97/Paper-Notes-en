@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62579d7622368c33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do VLMs Perceive or Recall? Probing Visual Perception vs. Memory with Classic Visual Illusions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Do_VLMs_Perceive_or_Recall_Probing_Visual_Perception_vs._Memory_CVPR_2026_paper.html)  
 **Code**: Not yet public (The paper states data and code will be released on the "VI-Probe Website," but no link is provided ⚠️ Subject to the original text)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Illusions, Perception vs. Memory, Controllable Probes, VLM Evaluation, Counterfactual Consistency
+**Keywords**: Visual Illusions, Perception vs. Memory, Controllable Probes, VLM Evaluation, Counterfactual Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/](https://en.papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/)  
 
 ## TL;DR
 Addressing the phenomenon where "VLMs answer correctly on classic visual illusions but provide the same answer even after the inducing factors are reversed," this paper introduces VI-Probe, a controllable illusion probe framework. By applying graded perturbations and matched controls to images, and polarity flipping and instruction variants to questions, and then using metrics like PFC, TFI, and the Hallucination Multiplier $R$ to decouple "true perception" from "memorizing templates," the study finds that "answer rigidity" in different model families stems from heterogeneous mechanisms—such as memory override, perception-memory competition, and visual processing bottlenecks—rather than a single "language prior" as previously assumed.

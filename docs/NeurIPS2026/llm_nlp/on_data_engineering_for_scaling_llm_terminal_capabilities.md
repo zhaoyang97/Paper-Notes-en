@@ -15,13 +15,17 @@ tags:
 - supervised fine-tuning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Data Engineering for Scaling LLM Terminal Capabilities
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.21193](https://arxiv.org/abs/2602.21193)  
 **Code**: [https://huggingface.co/collections/nvidia/nemotron-terminal](https://huggingface.co/collections/nvidia/nemotron-terminal)  
 **Area**: LLM (Other)  
-**Keywords**: terminal agent, data engineering, synthetic task generation, trajectory collection, supervised fine-tuning
+**Keywords**: terminal agent, data engineering, synthetic task generation, trajectory collection, supervised fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/](https://en.papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/)  
 
 ## TL;DR
 Addressing the scarcity and proprietary nature of terminal agent training data, this paper introduces Terminal-Task-Gen, a synthetic data pipeline yielding the Terminal-Corpus dataset, and develops Nemotron-Terminal models that outperform 480B-scale frontier baselines on Terminal-Bench 2.0 with only 32B parameters.

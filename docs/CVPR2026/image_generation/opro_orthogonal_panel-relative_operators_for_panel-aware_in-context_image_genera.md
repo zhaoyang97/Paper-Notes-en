@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d33394d4187c3fad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/opro_orthogonal_panel-relative_operators_for_panel-aware_in-context_image_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/opro_orthogonal_panel-relative_operators_for_panel-aware_in-context_image_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPRO: Orthogonal Panel-Relative Operators for Panel-Aware In-Context Image Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27637](https://arxiv.org/abs/2603.27637)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: In-context image generation, Orthogonal operators, Parameter-efficient fine-tuning, Panel-aware attention, Diffusion Transformer
+**Keywords**: In-context image generation, Orthogonal operators, Parameter-efficient fine-tuning, Panel-aware attention, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/opro_orthogonal_panel-relative_operators_for_panel-aware_in-context_image_genera/](https://en.papernotes.org/CVPR2026/image_generation/opro_orthogonal_panel-relative_operators_for_panel-aware_in-context_image_genera/)  
 
 ## TL;DR
 

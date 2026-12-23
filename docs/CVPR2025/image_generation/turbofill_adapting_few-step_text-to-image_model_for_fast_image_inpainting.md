@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a75196ceb56ab8f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/turbofill_adapting_few-step_text-to-image_model_for_fast_image_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/turbofill_adapting_few-step_text-to-image_model_for_fast_image_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # TurboFill: Adapting Few-Step Text-to-Image Model for Fast Image Inpainting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00996](https://arxiv.org/abs/2504.00996)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Image Inpainting, Few-Step Diffusion Models, Adversarial Training, Inpainting Adapter, Fast Inference
+**Keywords**: Image Inpainting, Few-Step Diffusion Models, Adversarial Training, Inpainting Adapter, Fast Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/turbofill_adapting_few-step_text-to-image_model_for_fast_image_inpainting/](https://en.papernotes.org/CVPR2025/image_generation/turbofill_adapting_few-step_text-to-image_model_for_fast_image_inpainting/)  
 
 ## TL;DR
 

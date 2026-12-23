@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01256869def71424
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/autogaze_attend_before_attention_efficient_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/autogaze_attend_before_attention_efficient_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attend Before Attention: Efficient and Scalable Video Understanding via Autoregressive Gazing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12254](https://arxiv.org/abs/2603.12254)  
 **Code**: [https://autogaze.github.io/](https://autogaze.github.io/)  
 **Area**: Video Understanding / Efficient Inference  
-**Keywords**: AutoGaze, Autoregressive Gazing, Multi-scale patch selection, token compression, long video high resolution
+**Keywords**: AutoGaze, Autoregressive Gazing, Multi-scale patch selection, token compression, long video high resolution  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/autogaze_attend_before_attention_efficient_video/](https://en.papernotes.org/CVPR2026/video_understanding/autogaze_attend_before_attention_efficient_video/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96cc9d2f0119284c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pan-Crafter: Learning Modality-Consistent Alignment for Pan-Sharpening
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.23367](https://arxiv.org/abs/2505.23367)  
 **Code**: [https://kaist-viclab.github.io/PAN-Crafter_site](https://kaist-viclab.github.io/PAN-Crafter_site)  
 **Area**: Remote Sensing / Pan-Sharpening
-**Keywords**: Pan-sharpening, cross-modal alignment, modality-adaptive reconstruction, attention mechanism, remote sensing image fusion
+**Keywords**: Pan-sharpening, cross-modal alignment, modality-adaptive reconstruction, attention mechanism, remote sensing image fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening/](https://en.papernotes.org/ICCV2025/remote_sensing/pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening/)  
 
 ## TL;DR
 

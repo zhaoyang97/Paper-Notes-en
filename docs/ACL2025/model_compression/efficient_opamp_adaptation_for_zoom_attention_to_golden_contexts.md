@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 611f915f5586d2ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/efficient_opamp_adaptation_for_zoom_attention_to_golden_contexts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/efficient_opamp_adaptation_for_zoom_attention_to_golden_contexts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient OpAmp Adaptation for Zoom Attention to Golden Contexts
 
 **Conference**: ACL 2025  
 **Code**: -  
 **Area**: Other  
 **Keywords**: attention denoising, RAG, noisy context, operational amplifier, adapter, PEFT  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/efficient_opamp_adaptation_for_zoom_attention_to_golden_contexts/](https://en.papernotes.org/ACL2025/model_compression/efficient_opamp_adaptation_for_zoom_attention_to_golden_contexts/)  
 
 ## TL;DR
 

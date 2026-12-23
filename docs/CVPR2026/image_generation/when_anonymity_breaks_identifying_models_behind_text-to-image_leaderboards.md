@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 2d4615624c6061ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Anonymity Breaks: Identifying Models Behind Text-to-Image Leaderboards
 
 **Conference**: CVPR 2026  
 **Area**: Image Generation / AI Security  
-**Keywords**: Text-to-Image, Leaderboard Deanonymization, Model Fingerprinting, Embedding Clustering, Voting-based Evaluation Security
+**Keywords**: Text-to-Image, Leaderboard Deanonymization, Model Fingerprinting, Embedding Clustering, Voting-based Evaluation Security  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/](https://en.papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/)  
 
 ## TL;DR
 Authors discover that different Text-to-Image (T2I) models generate images for the same prompt that form tight, distinct clusters in image embedding spaces. Applying a **zero-training, black-box, nearest-centroid classification** method across 22 models and 280 prompts (150k images), they identify the "anonymous" source model with 91% top-1 accuracy, undermining the anonymity assumption essential for fair voting-based T2I leaderboards.

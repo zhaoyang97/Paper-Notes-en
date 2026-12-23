@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d06b43a060762296
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WonderZoom: Multi-Scale 3D World Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d06b43a060762296
 **Code**: [wonderzoom.github.io](https://wonderzoom.github.io/) (Project page, committed to open source)  
 **Area**: 3D Generation & Editing  
 **Keywords**: Multi-scale 3D generation, Gaussian Splatting, world generation, progressive synthesis, real-time rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/](https://en.papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/)  
 
 ## TL;DR
 Starting from a single image, WonderZoom allows users to interactively "zoom in" on any area of a 3D scene, autoregressively synthesizing finer-scale content that did not exist previously (ranging from vast landscapes to microscopic details like a ladybug on a petal). Using an incrementally updatable scale-adaptive Gaussian Splatting representation combined with a progressive detail synthesizer, it significantly outperforms existing video and 3D world generation models in both quality and text alignment.

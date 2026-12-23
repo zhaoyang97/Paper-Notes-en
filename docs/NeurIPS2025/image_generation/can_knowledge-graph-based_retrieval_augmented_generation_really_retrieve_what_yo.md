@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d134473c812610c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/can_knowledge-graph-based_retrieval_augmented_generation_really_retrieve_what_yo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/can_knowledge-graph-based_retrieval_augmented_generation_really_retrieve_what_yo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Knowledge-Graph-based Retrieval Augmented Generation Really Retrieve What You Need?
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.16582](https://arxiv.org/abs/2510.16582)  
 **Code**: [GitHub](https://github.com/Samyu0304/GraphFlow)  
 **Area**: Image Generation
-**Keywords**: Knowledge Graph, Retrieval-Augmented Generation, GFlowNet, Process Reward Model, Optimal Transport
+**Keywords**: Knowledge Graph, Retrieval-Augmented Generation, GFlowNet, Process Reward Model, Optimal Transport  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/can_knowledge-graph-based_retrieval_augmented_generation_really_retrieve_what_yo/](https://en.papernotes.org/NeurIPS2025/image_generation/can_knowledge-graph-based_retrieval_augmented_generation_really_retrieve_what_yo/)  
 
 ## TL;DR
 

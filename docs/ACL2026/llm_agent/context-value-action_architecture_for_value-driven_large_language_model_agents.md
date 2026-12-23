@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6373a9700f2e9604
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/context-value-action_architecture_for_value-driven_large_language_model_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/context-value-action_architecture_for_value-driven_large_language_model_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Value-Action Architecture for Value-Driven Large Language Model Agents
 
 **Conference**: ACL 2026 (Findings)  
 **arXiv**: [2604.05939](https://arxiv.org/abs/2604.05939)  
 **Code**: None  
 **Area**: LLM Agent / Interpretability  
-**Keywords**: Value-driven agents, Behavior simulation, Schwartz Value Theory, Behavior polarization, Verifier
+**Keywords**: Value-driven agents, Behavior simulation, Schwartz Value Theory, Behavior polarization, Verifier  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/context-value-action_architecture_for_value-driven_large_language_model_agents/](https://en.papernotes.org/ACL2026/llm_agent/context-value-action_architecture_for_value-driven_large_language_model_agents/)  
 
 ## TL;DR
 The CVA (Context-Value-Action) architecture is proposed based on the S-O-R psychological model and Schwartz Value Theory. By utilizing a Value Verifier trained on real human data to decouple behavior generation from cognitive reasoning, it effectively alleviates the behavior polarization issue in LLM agents, significantly outperforming baselines on CVABench which contains over 1.1 million real interaction trajectories.

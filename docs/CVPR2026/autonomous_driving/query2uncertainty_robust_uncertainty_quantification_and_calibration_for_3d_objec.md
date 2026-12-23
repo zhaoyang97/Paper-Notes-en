@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9fe7cc543eb7e83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Query2Uncertainty: Robust Uncertainty Quantification and Calibration for 3D Object Detection under Distribution Shift
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.05328](https://arxiv.org/abs/2605.05328)  
 **Code**: https://tillbeemelmanns.github.io/query2uncertainty/ (Available)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Object Detection, Post-hoc Calibration, Distribution Shift, Feature Density, Normalizing Flows
+**Keywords**: 3D Object Detection, Post-hoc Calibration, Distribution Shift, Feature Density, Normalizing Flows  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/](https://en.papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/)  
 
 ## TL;DR
 Addressing the "overconfidence and calibration failure" of DETR-style 3D detectors under distribution shifts (e.g., rain or snow), this paper utilizes Normalizing Flows to estimate the feature density of object queries. This density signal is injected into post-hoc calibrators like Temperature Scaling, Platt Scaling, and Isotonic Regression, allowing calibration intensity to adaptively adjust based on "how far the query is from the training distribution." This approach simultaneously calibrates classification confidence and 3D box regression variance, outperforming standard post-hoc methods on both nuScenes (in-distribution) and MultiCorrupt (distribution shift).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b9655be3eed4499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAC: Hash-grid Assisted Context for 3D Gaussian Splatting Compression
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14530](https://arxiv.org/abs/2403.14530)  
 **Code**: [https://github.com/YihangChen-ee/HAC](https://github.com/YihangChen-ee/HAC)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Model Compression, Context Modeling, Entropy Coding, Hash-grid
+**Keywords**: 3D Gaussian Splatting, Model Compression, Context Modeling, Entropy Coding, Hash-grid  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/](https://en.papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)  
 
 ## TL;DR
 

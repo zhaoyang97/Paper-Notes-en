@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff418022a2fe1d90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coherent Multi-Agent Trajectory Forecasting in Team Sports with CausalTraj
 
 **Conference**: AAAI 2026
@@ -22,7 +25,8 @@ content_hash: ff418022a2fe1d90
 **Author**: Wei Zhen Teoh
 **Code**: [wezteoh/causaltraj](https://github.com/wezteoh/causaltraj)  
 **Area**: Time Series
-**Keywords**: multi-agent trajectory forecasting, causal autoregressive model, team sports analytics, joint metrics, Gaussian mixture model
+**Keywords**: multi-agent trajectory forecasting, causal autoregressive model, team sports analytics, joint metrics, Gaussian mixture model  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/](https://en.papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/)  
 
 ## TL;DR
 

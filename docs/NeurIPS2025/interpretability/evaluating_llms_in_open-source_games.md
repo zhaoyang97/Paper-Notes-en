@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74b74d9012249a00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/evaluating_llms_in_open-source_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/evaluating_llms_in_open-source_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating LLMs in Open-Source Games
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00371](https://arxiv.org/abs/2512.00371)  
 **Code**: [https://github.com/swadeshs/llm-osgt](https://github.com/swadeshs/llm-osgt)  
 **Area**: Interpretability
-**Keywords**: Game Theory, Program Equilibrium, Open-Source Games, Multi-Agent Cooperation, Code Transparency
+**Keywords**: Game Theory, Program Equilibrium, Open-Source Games, Multi-Agent Cooperation, Code Transparency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/evaluating_llms_in_open-source_games/](https://en.papernotes.org/NeurIPS2025/interpretability/evaluating_llms_in_open-source_games/)  
 
 ## TL;DR
 This work introduces a novel paradigm of open-source games—where agents submit programs rather than raw actions—to systematically evaluate LLMs on strategic reasoning, mutual learning, and cooperative gameplay, finding that LLMs can automatically discover approximate program equilibria.

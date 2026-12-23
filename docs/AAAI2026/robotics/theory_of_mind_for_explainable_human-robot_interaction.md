@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90bb890331a59501
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theory of Mind for Explainable Human-Robot Interaction
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.23482](https://arxiv.org/abs/2512.23482)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: Theory of Mind, Explainable AI, Human-Robot Interaction, VXAI Framework, User-Centered Evaluation
+**Keywords**: Theory of Mind, Explainable AI, Human-Robot Interaction, VXAI Framework, User-Centered Evaluation  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/](https://en.papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/)  
 
 ## TL;DR
 

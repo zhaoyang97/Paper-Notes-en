@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92bedf4882f49942
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMBench: Is Your Multi-modal Model an All-Around Player?
 
 **Conference**: ECCV2024  
 **arXiv**: [2307.06281](https://arxiv.org/abs/2307.06281)  
 **Code**: [VLMEvalKit](https://github.com/open-compass/VLMEvalKit)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM benchmark, multi-modal evaluation, CircularEval, choice extraction, bilingual benchmark
+**Keywords**: VLM benchmark, multi-modal evaluation, CircularEval, choice extraction, bilingual benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/](https://en.papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/)  
 
 ## TL;DR
 

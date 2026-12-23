@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 0b7e051fa70867f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fluent Alignment with Disfluent Judges: Post-training for Lower-Resource Languages
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 0b7e051fa70867f9
 **Code / Data**: [normistral-fluency-annotation Dataset](https://hf.co/datasets/ltg/normistral-fluency-annotation)  
 **Area**: LLM Alignment / Post-training for Low-resource Languages  
 **Keywords**: Preference Alignment, On-policy RL, RLAIF, Low-resource Languages, Fluency, LLM-as-a-judge, Norwegian  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/](https://en.papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/)  
 
 ## TL;DR
 This paper proposes a post-training methodology for low-resource languages: it avoids target-language instruction data entirely, relying solely on on-policy reinforcement learning to learn from the model's own sampled responses. This enables the training of a linguistically authentic aligned model even with a "disfluent" judge—the core principle being "never exposing the model to translationese during training."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ed5863a135e31bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Antidote: A Unified Framework for Mitigating LVLM Hallucinations in Counterfactual Presupposition and Object Perception
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.20468](https://arxiv.org/abs/2504.20468)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: LVLM Hallucination, Counterfactual Presupposition, Preference Optimization, CP-Bench, Self-Correction
+**Keywords**: LVLM Hallucination, Counterfactual Presupposition, Preference Optimization, CP-Bench, Self-Correction  
+**Web**: [https://en.papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/](https://en.papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/)  
 
 ## TL;DR
 This paper proposes Antidote—a unified, synthetic data-driven post-training framework that enables model self-correction by injecting factual priors into prompts, decoupling hallucination mitigation as a preference optimization problem. It improves CP-Bench by over 50% on the LLaVA series, increases POPE by 1.8-3.3%, and reduces CHAIR/SHR by 30-50% without suffering from catastrophic forgetting.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 838ff16fde33fc42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving and Accelerating Offline RL in Large Discrete Action Spaces with Structured Policy Initialization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 838ff16fde33fc42
 **Code**: [https://github.com/matthewlanders/SPIN](https://github.com/matthewlanders/SPIN)  
 **Area**: Reinforcement Learning / Offline RL / Large-scale Discrete Action Spaces  
 **Keywords**: Offline RL, Combinatorial Action Spaces, Structured Policy, Representation Pre-training, Masked Self-supervision, Transformer Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/](https://en.papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/)  
 
 ## TL;DR
 SPIN decouples "learning action structure" from "learning control"—first utilizing a BERT-like masked self-supervised objective to pre-train an Action Structure Model (ASM) that characterizes the low-dimensional manifold of valid joint actions, then freezing this representation to train a lightweight policy head. This approach improves average returns by up to 39% and accelerates convergence by up to 12.8x in offline RL across exponentially large discrete combinatorial action spaces.

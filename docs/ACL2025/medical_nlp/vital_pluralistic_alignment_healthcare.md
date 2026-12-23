@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56c008f846fc68ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/vital_pluralistic_alignment_healthcare/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/vital_pluralistic_alignment_healthcare/) for clean math rendering, diagrams, and cross-venue search.
+
 # VITAL: A New Dataset for Benchmarking Pluralistic Alignment in Healthcare
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13775](https://arxiv.org/abs/2502.13775)  
 **Code**: [https://github.com/anudeex/VITAL.git](https://github.com/anudeex/VITAL.git)  
 **Area**: Medical NLP  
-**Keywords**: Pluralistic alignment, healthcare, LLM benchmark, value diversity, dataset
+**Keywords**: Pluralistic alignment, healthcare, LLM benchmark, value diversity, dataset  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/vital_pluralistic_alignment_healthcare/](https://en.papernotes.org/ACL2025/medical_nlp/vital_pluralistic_alignment_healthcare/)  
 
 ## TL;DR
 This paper constructs VITAL, the first pluralistic alignment benchmark dataset for the healthcare domain, containing 13.1K value scenarios and 5.4K multiple-choice questions. Extensive evaluation of 8 LLMs demonstrates that existing pluralistic alignment techniques (especially ModPlural) perform poorly in medical scenarios, and simple prompting yields better results.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: d7d327fec80979a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/dynamicsboost_dynamic_plausible_video_generation_via_annotation-free_continuatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/dynamicsboost_dynamic_plausible_video_generation_via_annotation-free_continuatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynamicsBoost: Dynamic Plausible Video Generation via Annotation-Free Continuation Preference Optimization
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: d7d327fec80979a0
 **Code**: Not released  
 **Area**: Video Generation / Diffusion Models  
 **Keywords**: Video Generation, Preference Alignment, DPO, Video Continuation, Annotation-Free Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/dynamicsboost_dynamic_plausible_video_generation_via_annotation-free_continuatio/](https://en.papernotes.org/CVPR2026/video_generation/dynamicsboost_dynamic_plausible_video_generation_via_annotation-free_continuatio/)  
 
 ## TL;DR
 This work treats "video continuation" as a natural preference signal—where more conditional frames lead to less generated content and higher overall quality. This enables the automatic construction of structurally matched preference pairs without manual or VLM labeling. By applying Asymmetrical DPO, calculated only in the generated regions, to align text-to-video models, the approach significantly enhances dynamic plausibility and semantic consistency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c69720db82b27e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThermalGen: Style-Disentangled Flow-Based Generative Models for RGB-to-Thermal Image Translation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.24878](https://arxiv.org/abs/2509.24878)  
 **Code**: [Project Page](https://xjh19971.github.io/ThermalGen)  
 **Area**: Image Generation / Cross-Modal Translation
-**Keywords**: RGB-to-Thermal Translation, Flow-Based Generative Models, Style Disentanglement, Multi-Dataset Joint Training, Thermal Imaging
+**Keywords**: RGB-to-Thermal Translation, Flow-Based Generative Models, Style Disentanglement, Multi-Dataset Joint Training, Thermal Imaging  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/](https://en.papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/)  
 
 ## TL;DR
 

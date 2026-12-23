@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f34648dfa80cf086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Born a Transformer – Always a Transformer? On the Effect of Pretraining on Architectural Abilities
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21785](https://arxiv.org/abs/2505.21785)  
 **Code**: [https://github.com/lacoco-lab/always_a_transformer](https://github.com/lacoco-lab/always_a_transformer)  
 **Area**: LLM Pretraining
-**Keywords**: Length Generalization, Transformer Architectural Limitations, Induction Heads, Pretraining Bias, Reliability
+**Keywords**: Length Generalization, Transformer Architectural Limitations, Induction Heads, Pretraining Bias, Reliability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/)  
 
 ## TL;DR
 Through systematic study of a family of retrieval and copying tasks, this paper reveals that large-scale pretraining introduces a directional bias into Transformers (rightward/forward over leftward/backward), while failing to overcome fundamental architectural limitations on non-unique tasks. Fine-tuning can eliminate the directional bias but cannot surpass the boundaries of architectural expressiveness.

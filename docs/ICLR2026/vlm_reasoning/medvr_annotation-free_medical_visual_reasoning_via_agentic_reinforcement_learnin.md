@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8d1cd0f0c4420630
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/medvr_annotation-free_medical_visual_reasoning_via_agentic_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/medvr_annotation-free_medical_visual_reasoning_via_agentic_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedVR: Annotation-Free Medical Visual Reasoning via Agentic Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 8d1cd0f0c4420630
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Medical Visual Reasoning  
 **Keywords**: Medical VLM, Visual Reasoning, Tool Calling, Reinforcement Learning, GRPO, Annotation-Free Supervision, Entropy-Guided Exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/medvr_annotation-free_medical_visual_reasoning_via_agentic_reinforcement_learnin/](https://en.papernotes.org/ICLR2026/vlm_reasoning/medvr_annotation-free_medical_visual_reasoning_via_agentic_reinforcement_learnin/)  
 
 ## TL;DR
 MedVR trains medical VLMs as agents capable of "zooming in" to examine images. It utilizes Entropy-guided Visual Relocation (EVR) to identify moments for re-examining images and Consensus-guided Credit Assignment (CCA) to automatically generate pseudo-labels for visual grounding from multiple successful trajectories. **Without requiring any manual annotation for intermediate steps**, it achieves SOTA performance on 6 medical VQA benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dec9fa56031ccfbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/waking_up_blind_cold-start_optimization_of_supervision-free_agentic_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/waking_up_blind_cold-start_optimization_of_supervision-free_agentic_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Waking Up Blind: Cold-Start Optimization of Supervision-Free Agentic Trajectories
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17475](https://arxiv.org/abs/2604.17475)  
 **Code**: [GitHub](https://github.com/ab-iitd/spectra)  
 **Area**: Multimodal Agent / Visual Reasoning  
-**Keywords**: Small VLM, Tool Calling, Cold-start RL, Multi-objective Reward, Agent Trajectory Optimization
+**Keywords**: Small VLM, Tool Calling, Cold-start RL, Multi-objective Reward, Agent Trajectory Optimization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/waking_up_blind_cold-start_optimization_of_supervision-free_agentic_trajectories/](https://en.papernotes.org/ACL2026/llm_agent/waking_up_blind_cold-start_optimization_of_supervision-free_agentic_trajectories/)  
 
 ## TL;DR
 

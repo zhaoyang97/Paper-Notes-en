@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fa0496786ef9ef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/mixa-q_revisiting_activation_sparsity_for_vision_transformers_from_a_mixed-preci/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/mixa-q_revisiting_activation_sparsity_for_vision_transformers_from_a_mixed-preci/) for clean math rendering, diagrams, and cross-venue search.
+
 # MixA-Q: Revisiting Activation Sparsity for Vision Transformers from a Mixed-Precision Quantization Perspective
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19131](https://arxiv.org/abs/2507.19131)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Mixed-Precision Quantization, Activation Sparsity, Vision Transformer, Swin Transformer, Efficient Inference
+**Keywords**: Mixed-Precision Quantization, Activation Sparsity, Vision Transformer, Swin Transformer, Efficient Inference  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/mixa-q_revisiting_activation_sparsity_for_vision_transformers_from_a_mixed-preci/](https://en.papernotes.org/ICCV2025/model_compression/mixa-q_revisiting_activation_sparsity_for_vision_transformers_from_a_mixed-preci/)  
 
 ## TL;DR
 

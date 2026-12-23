@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d49994cd3cf01fd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/removing_reflections_from_raw_photos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/removing_reflections_from_raw_photos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Removing Reflections from RAW Photos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2404.14414](https://arxiv.org/abs/2404.14414)  
 **Code**: Yes (Inference)  
 **Area**: Others  
-**Keywords**: Reflection Removal, RAW image, Photometric simulation, Upsampler, Dual camera
+**Keywords**: Reflection Removal, RAW image, Photometric simulation, Upsampler, Dual camera  
+**Web**: [https://en.papernotes.org/CVPR2025/others/removing_reflections_from_raw_photos/](https://en.papernotes.org/CVPR2025/others/removing_reflections_from_raw_photos/)  
 
 ## TL;DR
 

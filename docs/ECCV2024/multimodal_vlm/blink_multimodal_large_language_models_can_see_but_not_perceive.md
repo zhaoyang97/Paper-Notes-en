@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d14b37cc0b4c164
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/) for clean math rendering, diagrams, and cross-venue search.
+
 # BLINK: Multimodal Large Language Models Can See but Not Perceive
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.12390](https://arxiv.org/abs/2404.12390)  
 **Code**: [GitHub](https://github.com/zeyofu/BLINK_Benchmark)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Evaluation Benchmark, Visual Perception, Classic CV Tasks, Visual Prompting, Perception vs. Recognition
+**Keywords**: Multimodal Evaluation Benchmark, Visual Perception, Classic CV Tasks, Visual Prompting, Perception vs. Recognition  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/](https://en.papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/)  
 
 ## TL;DR
 

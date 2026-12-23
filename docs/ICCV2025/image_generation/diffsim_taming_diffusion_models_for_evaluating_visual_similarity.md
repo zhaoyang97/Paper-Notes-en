@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2970cc22d572183f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/diffsim_taming_diffusion_models_for_evaluating_visual_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/diffsim_taming_diffusion_models_for_evaluating_visual_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffSim: Taming Diffusion Models for Evaluating Visual Similarity
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.14580](https://arxiv.org/abs/2412.14580)  
 **Code**: [https://github.com/showlab/DiffSim](https://github.com/showlab/DiffSim)  
 **Area**: Image Generation / Visual Similarity
-**Keywords**: Diffusion models, visual similarity, attention alignment, perceptual metrics, style similarity
+**Keywords**: Diffusion models, visual similarity, attention alignment, perceptual metrics, style similarity  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/diffsim_taming_diffusion_models_for_evaluating_visual_similarity/](https://en.papernotes.org/ICCV2025/image_generation/diffsim_taming_diffusion_models_for_evaluating_visual_similarity/)  
 
 ## TL;DR
 

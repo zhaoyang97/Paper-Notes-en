@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 37a62dad710aca32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/culture_is_not_trivia_sociocultural_theory_for_cultural_nlp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/culture_is_not_trivia_sociocultural_theory_for_cultural_nlp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Culture is Not Trivia: Sociocultural Theory for Cultural NLP
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/culture_is_not_trivia_sociocultural_theory_for_cultural_nlp/](https://en.papernotes.org/ACL2025/llm_nlp/culture_is_not_trivia_sociocultural_theory_for_cultural_nlp/)  
 
 | Conference | arXiv | Code | Area | Keywords |
 |------|-------|------|------|--------|

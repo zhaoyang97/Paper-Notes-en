@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 068d33edc900ed45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/pskeeuca_2026_fine-tuning_large_language_models_with_synthetic_data_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/pskeeuca_2026_fine-tuning_large_language_models_with_synthetic_data_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSK@EEUCA 2026: Fine-Tuning Large Language Models with Synthetic Data Augmentation for Multi-Class Toxicity Detection in Gaming Chat
 
 **Conference**: ACL2026  
 **arXiv**: [2605.07201](https://arxiv.org/abs/2605.07201)  
 **Code**: Not open-sourced  
 **Area**: Social Computing / Gaming Community Toxicity Detection  
-**Keywords**: Game chat moderation, toxicity classification, synthetic data augmentation, LoRA fine-tuning, class imbalance
+**Keywords**: Game chat moderation, toxicity classification, synthetic data augmentation, LoRA fine-tuning, class imbalance  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/pskeeuca_2026_fine-tuning_large_language_models_with_synthetic_data_augmentation/](https://en.papernotes.org/ACL2026/social_computing/pskeeuca_2026_fine-tuning_large_language_models_with_synthetic_data_augmentation/)  
 
 ## TL;DR
 This system paper for the EEUCA 2026 gaming chat toxicity identification task utilizes Llama 3.1 8B + LoRA + 5% strictly filtered minority-class synthetic paraphrased data, achieving a macro-F1 of 0.6234 across six classes and revealing the "validation trap" where high validation scores fail to transfer to the test set.

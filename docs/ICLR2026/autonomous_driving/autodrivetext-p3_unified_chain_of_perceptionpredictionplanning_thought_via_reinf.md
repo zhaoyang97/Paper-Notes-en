@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8af585dfc28c81f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/) for clean math rendering, diagrams, and cross-venue search.
+
 # $AutoDrive\text{-}P^3$: Unified Chain of Perception-Prediction-Planning Thought via Reinforcement Fine-Tuning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8af585dfc28c81f2
 **Code**: https://github.com/haha-yuki-haha/AutoDrive-P3  
 **Area**: Autonomous Driving  
 **Keywords**: End-to-end Autonomous Driving, Vision-Language Models, Perception-Prediction-Planning, Reinforcement Fine-Tuning, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/](https://en.papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/)  
 
 ## TL;DR
 AutoDrive-P3 organizes perception, prediction, and planning of autonomous driving VLMs into a unified $P^3$ chain-of-thought reasoning, utilizing GRPO rewards spanning all three stages for reinforcement fine-tuning. It simultaneously improves trajectory accuracy, collision rates, and closed-loop planning scores on nuScenes and NAVSIM.

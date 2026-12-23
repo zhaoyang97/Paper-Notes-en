@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 434e464bf4b9ccf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELViS: Efficient Visual Similarity from Local Descriptors that Generalizes Across Domains
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 434e464bf4b9ccf0
 **Code**: [https://github.com/pavelsuma/ELViS](https://github.com/pavelsuma/ELViS)  
 **Area**: Instance-level Image Retrieval / Re-ranking / Single-source Domain Generalization  
 **Keywords**: image retrieval, re-ranking, local descriptors, optimal transport, domain generalization, Chamfer similarity  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/](https://en.papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/)  
 
 ## TL;DR
 ELViS performs image pair re-ranking in "similarity space" rather than "appearance space": it first refines the similarity matrix of local descriptors using Optimal Transport (OT) with data-dependent dustbin gains, then sums the strongest correspondence of each descriptor as a "vote" weighted by a learnable function to compute image-level similarity. With 1/20th of the parameters and several times the speed, it significantly outperforms Transformer-based re-ranking methods in cross-domain retrieval.

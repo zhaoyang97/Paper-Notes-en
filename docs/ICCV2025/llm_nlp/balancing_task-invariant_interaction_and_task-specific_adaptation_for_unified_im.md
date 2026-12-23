@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8cb96047b82b069
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing Task-Invariant Interaction and Task-Specific Adaptation for Unified Image Fusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.05164](https://arxiv.org/abs/2504.05164)  
 **Code**: [github.com/huxingyuabc/TITA](https://github.com/huxingyuabc/TITA)  
 **Area**: LLM (Other)  
-**Keywords**: Unified Image Fusion, Multi-task Learning, Pixel Attention, Adaptive Fusion, Gradient Conflict
+**Keywords**: Unified Image Fusion, Multi-task Learning, Pixel Attention, Adaptive Fusion, Gradient Conflict  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/](https://en.papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 916f037fc0726017
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/a_recipe_for_causal_graph_regression_confounding_effects_revisited/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/a_recipe_for_causal_graph_regression_confounding_effects_revisited/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Recipe for Causal Graph Regression: Confounding Effects Revisited
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.00440](https://arxiv.org/abs/2507.00440)  
 **Code**: [causal-graph/CGR](https://github.com/causal-graph/CGR)  
 **Area**: Graph Learning  
-**Keywords**: Causal Graph Learning, Graph Regression, Confounding Effects, Graph Information Bottleneck, Contrastive Learning
+**Keywords**: Causal Graph Learning, Graph Regression, Confounding Effects, Graph Information Bottleneck, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/a_recipe_for_causal_graph_regression_confounding_effects_revisited/](https://en.papernotes.org/ICML2025/graph_learning/a_recipe_for_causal_graph_regression_confounding_effects_revisited/)  
 
 ## TL;DR
 

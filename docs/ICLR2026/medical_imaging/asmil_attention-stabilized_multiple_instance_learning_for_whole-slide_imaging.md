@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8467b47bcf770b9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASMIL: Attention-Stabilized Multiple Instance Learning for Whole-Slide Imaging
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8467b47bcf770b9d
 **Code**: [https://github.com/Linfeng-Ye/ASMIL](https://github.com/Linfeng-Ye/ASMIL)  
 **Area**: Medical Imaging / Computational Pathology / Multiple Instance Learning  
 **Keywords**: Whole-Slide Imaging, Multiple Instance Learning, Attention Stabilization, Anchor Model, EMA, Normalized Sigmoid  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/](https://en.papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/)  
 
 ## TL;DR
 This paper identifies for the first time a failure mode called "Attention Dynamic Instability" in Attention-based MIL for Whole-Slide Imaging (WSI). It proposes ASMIL: a unified framework that stabilizes attention using an EMA-updated anchor model distillation, suppresses attention over-concentration with a normalized sigmoid, and mitigates overfitting via token random dropout, achieving up to 6.49% F1 improvement across multiple pathological datasets.

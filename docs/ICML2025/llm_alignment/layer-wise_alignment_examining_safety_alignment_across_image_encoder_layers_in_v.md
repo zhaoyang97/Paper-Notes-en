@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c77256e9a7e2956
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layer-wise Alignment: Examining Safety Alignment Across Image Encoder Layers in Vision Language Models
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2411.04291](https://arxiv.org/abs/2411.04291)  
 **Code**: None  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: VLM Safety Alignment, Image Encoder, Layer-wise Safety, Early-exit Vulnerability, RLHF
+**Keywords**: VLM Safety Alignment, Image Encoder, Layer-wise Safety, Early-exit Vulnerability, RLHF  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/](https://en.papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/)  
 
 ## TL;DR
 This work identifies the Image enCoder Early-exiT (ICET) vulnerability in VLMs, where skipping certain layers of the image encoder significantly increases the probability of generating harmful outputs. It proposes Layer-wise PPO (L-PPO), which modifies the Clipped-PPO algorithm to perform multimodal RLHF across different layers, leading to up to a 48% reduction in ASR and a 33.64% reduction in toxicity score.

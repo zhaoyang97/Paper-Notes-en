@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 36171a150c03f638
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measurement Score-based Diffusion Model (MSM)
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 36171a150c03f638
 **Code**: [https://github.com/wustl-cig/MSM](https://github.com/wustl-cig/MSM)  
 **Area**: Image Generation / Diffusion Models / Inverse Problems  
 **Keywords**: Diffusion Models, Self-supervised, Measurement Domain, Training without Clean Data, MRI Reconstruction, Posterior Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/](https://en.papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/)  
 
 ## TL;DR
 Instead of attempting to learn the "score of clean images," this method directly learns a "local measurement score" for subsampled, noisy data in the **measurement domain**. By aggregating these via random masks, the full measurement is reconstructed, allowing diffusion models to be trained entirely on degraded observations for both unconditional generation and linear inverse problems.

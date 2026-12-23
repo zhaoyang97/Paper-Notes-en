@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 62ad36f84e70e63e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/motif_making_text_count_in_image_animation_with_motion_focal_loss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/motif_making_text_count_in_image_animation_with_motion_focal_loss/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotiF: Making Text Count in Image Animation with Motion Focal Loss
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.16153](https://arxiv.org/abs/2412.16153)  
 **Code**: None (evaluation set is available on the project page)  
 **Area**: Video Generation  
-**Keywords**: Text-guided image animation, motion focal loss, video generation, diffusion models, optical flow
+**Keywords**: Text-guided image animation, motion focal loss, video generation, diffusion models, optical flow  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/motif_making_text_count_in_image_animation_with_motion_focal_loss/](https://en.papernotes.org/CVPR2025/video_generation/motif_making_text_count_in_image_animation_with_motion_focal_loss/)  
 
 ## TL;DR
 

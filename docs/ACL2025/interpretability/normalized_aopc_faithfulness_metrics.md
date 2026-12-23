@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 955c7dcb69261d10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Normalized AOPC: Fixing Misleading Faithfulness Metrics for Feature Attribution Explainability
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.08137](https://arxiv.org/abs/2408.08137)  
 **Code**: [https://github.com/JoakimEdin/naopc](https://github.com/JoakimEdin/naopc)  
 **Area**: NLP Understanding / Interpretability  
-**Keywords**: Feature Attribution, Interpretability, AOPC, Faithfulness Evaluation, Normalized Metrics
+**Keywords**: Feature Attribution, Interpretability, AOPC, Faithfulness Evaluation, Normalized Metrics  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/](https://en.papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/)  
 
 ## TL;DR
 This paper reveals that the widely used AOPC (Area Over the Perturbation Curve) faithfulness metric yields misleading conclusions when comparing across different models (due to the vast differences in upper and lower bounds of AOPC for distinct models). It proposes Normalized AOPC (NAOPC) to eliminate inter-model incomparability using min-max normalization. Experiments demonstrate that normalization can fundamentally reverse model faithfulness rankings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ac3919b60f30d53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/elvis_enhance_low-light_for_video_instance_segmentation_in_the_dark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/elvis_enhance_low-light_for_video_instance_segmentation_in_the_dark/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELVIS: Enhance Low-Light for Video Instance Segmentation in the Dark
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.01495](https://arxiv.org/abs/2512.01495)  
 **Code**: [joannelin168.github.io/research/ELVIS](https://joannelin168.github.io/research/ELVIS)  
 **Area**: Semantic Segmentation  
-**Keywords**: Low-light video instance segmentation, synthetic low-light pipeline, degradation estimation, domain adaptation, enhancement decoder
+**Keywords**: Low-light video instance segmentation, synthetic low-light pipeline, degradation estimation, domain adaptation, enhancement decoder  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/elvis_enhance_low-light_for_video_instance_segmentation_in_the_dark/](https://en.papernotes.org/CVPR2026/segmentation/elvis_enhance_low-light_for_video_instance_segmentation_in_the_dark/)  
 
 ## TL;DR
 

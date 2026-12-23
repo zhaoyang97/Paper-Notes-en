@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2216a16a85234054
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Relationship Between Activation Outliers and Feature Death in Sparse Autoencoders
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31518](https://arxiv.org/abs/2605.31518)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Sparse Autoencoders, feature death, activation outliers, mean-centering, TopK SAE
+**Keywords**: Sparse Autoencoders, feature death, activation outliers, mean-centering, TopK SAE  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/](https://en.papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/)  
 
 ## TL;DR
 This paper identifies the true root cause of the "dead feature" problem in SAEs as the geometric properties of the activation distribution rather than training dynamics. It quantifies the severity of "dimension-level outliers" using $\gamma=\|\bm{\mu}\|/\|\bm{\sigma}\|$, analytically predicts the death rate from initialization (Spearman $\rho=0.82\sim0.89$ across 454 model-layer combinations), and demonstrates that mean-centering alone can reduce the death rate of high-$\gamma$ models like AlphaFold3/ESM3 from 70%+ to near zero.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 60a5d5c80be03606
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/can_one_safety_loop_guard_them_all_agentic_guard_rails_for_federated_computing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/can_one_safety_loop_guard_them_all_agentic_guard_rails_for_federated_computing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can One Safety Loop Guard Them All? Agentic Guard Rails for Federated Computing
 
 **Conference**: ICML 2025  
@@ -25,6 +28,7 @@ content_hash: 60a5d5c80be03606
 **Code**: Not released  
 **Area**: Safety  
 **Keywords**: federated computing, guard rails, privacy-preserving, FHE, DP, MPC, finite-state machine  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/can_one_safety_loop_guard_them_all_agentic_guard_rails_for_federated_computing/](https://en.papernotes.org/ICML2025/llm_safety/can_one_safety_loop_guard_them_all_agentic_guard_rails_for_federated_computing/)  
 
 ## TL;DR
 

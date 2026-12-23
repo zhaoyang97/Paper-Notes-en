@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b91d1482f8f3a58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODTQA-FoRe: An Open-Domain Tabular Question Answering Dataset for Future Data Forecasting and Reasoning
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2606.02433](https://arxiv.org/abs/2606.02433)  
 **Code**: https://github.com/jensenw1/ODTQA-FoRe  
 **Area**: Time-series / Tabular QA  
-**Keywords**: open-domain tabular QA, time-series forecasting, LLM agent, text-to-SQL, real estate
+**Keywords**: open-domain tabular QA, time-series forecasting, LLM agent, text-to-SQL, real estate  
+**Web**: [https://en.papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/](https://en.papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/)  
 
 ## TL;DR
 ODTQA-FoRe introduces an open-domain tabular question answering task focused on future numerical forecasting and post-forecast reasoning. It provides the TimeFore three-agent framework, which chains table retrieval, SQL data acquisition, specialized time-series forecasting, and answer normalization into an evaluable baseline.

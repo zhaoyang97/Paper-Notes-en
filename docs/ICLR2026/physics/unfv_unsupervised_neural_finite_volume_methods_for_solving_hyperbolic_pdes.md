@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5ed83dcec0f209d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # (U)NFV: (Un)supervised Neural Finite Volume Methods for Solving Hyperbolic PDEs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AhtDnPyfOE](https://openreview.net/forum?id=AhtDnPyfOE)  
 **Code**: https://nathanlichtle.com/research/nfv  
 **Area**: Neural PDE Solvers / Scientific Computing  
-**Keywords**: Hyperbolic conservation laws, Finite Volume Method, Neural Operators, Weak-form residual, Traffic flow modeling
+**Keywords**: Hyperbolic conservation laws, Finite Volume Method, Neural Operators, Weak-form residual, Traffic flow modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/](https://en.papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/)  
 
 ## TL;DR
 This work replaces the "hand-designed numerical flux" in the classic Finite Volume (FV) method with a lightweight CNN. By preserving the conservative update structure of FV, it learns flux approximations across larger spatio-temporal stencils. It supports both supervised training (NFV) and unsupervised training via weak-form residuals (UNFV). On 1D hyperbolic conservation laws, the error is up to 10x lower than the Godunov scheme, approaching Discontinuous Galerkin (DG) performance while maintaining the implementation complexity of standard FV.

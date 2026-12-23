@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86ca09d930a559e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/ie-srgs_an_internal-external_knowledge_fusion_framework_for_high-fidelity_3d_gau/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/ie-srgs_an_internal-external_knowledge_fusion_framework_for_high-fidelity_3d_gau/) for clean math rendering, diagrams, and cross-venue search.
+
 # IE-SRGS: An Internal-External Knowledge Fusion Framework for High-Fidelity 3D Gaussian Splatting Super-Resolution
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.22233](https://arxiv.org/abs/2511.22233)  
 **Code**: Not released (to be released after review)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Super-Resolution, Internal-External Knowledge Fusion, Mip-Splatting, Depth Estimation
+**Keywords**: 3D Gaussian Splatting, Super-Resolution, Internal-External Knowledge Fusion, Mip-Splatting, Depth Estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/ie-srgs_an_internal-external_knowledge_fusion_framework_for_high-fidelity_3d_gau/](https://en.papernotes.org/AAAI2026/3d_reconstruction/ie-srgs_an_internal-external_knowledge_fusion_framework_for_high-fidelity_3d_gau/)  
 
 ## TL;DR
 

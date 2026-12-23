@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 2606.26525_auto
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theory-Scale Auto-Formalization of Logics for Computer Science
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 2606.26525_auto
 **OpenReview**: [https://openreview.net/forum?id=iKP2FDkWuw](https://openreview.net/forum?id=iKP2FDkWuw)  
 **Paper**: [https://arxiv.org/abs/2606.26525](https://arxiv.org/abs/2606.26525)  
 **Area**: Code Intelligence  
-**Keywords**: Auto-Formalization, Interactive Theorem Proving, Lean 4, Theory-Scale Benchmark, Formal Verification
+**Keywords**: Auto-Formalization, Interactive Theorem Proving, Lean 4, Theory-Scale Benchmark, Formal Verification  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/](https://en.papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/)  
 
 ## TL;DR
 Addressing the gap where existing auto-formalization benchmarks focus solely on isolated statements and lean heavily on pre-existing mathematical libraries, this paper constructs LCS-Bench—the first stand-alone, theory-scale benchmark based on a complete logic textbook comprising 85K lines of Lean 4 code, accompanied by a novel definitional equivalence checker and revealing that frontier LLMs achieve at best 20.1% pass rate on theory-scale formalization.

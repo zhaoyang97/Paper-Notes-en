@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7d37020436d512e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Self-Training for Co-Adaptation in Hierarchical Diffusion Policies
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.05291](https://arxiv.org/abs/2603.05291)  
 **Code**: https://github.com/clemgris/ORCHID.git  
 **Area**: Robotics / Embodied AI / Hierarchical Policies / Diffusion Policies  
-**Keywords**: Hierarchical Policy, Diffusion Policy, Self-training, Online Fine-tuning, Language-Conditioned Manipulation
+**Keywords**: Hierarchical Policy, Diffusion Policy, Self-training, Online Fine-tuning, Language-Conditioned Manipulation  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/](https://en.papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/)  
 
 ## TL;DR
 ORCHID utilizes "self-training" to enable hierarchical diffusion robot policies to improve online. By repeatedly sampling trajectories and filtering for those where both the planner and controller succeed using sparse environment signals, it distills these successes back into both the **high-level planner** and **low-level controller**. This mechanism induces bidirectional co-adaptation between the high-level (HL) and low-level (LL) layers, allowing a lightweight model to outperform VLAs twice its size on the CALVIN benchmark.

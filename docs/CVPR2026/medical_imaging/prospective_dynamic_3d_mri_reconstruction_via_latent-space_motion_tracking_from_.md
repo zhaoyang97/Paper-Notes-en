@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcf08f79e4360f52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prospective Dynamic 3D MRI Reconstruction via Latent-Space Motion Tracking from Single Measurement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Prospective_Dynamic_3D_MRI_Reconstruction_via_Latent-Space_Motion_Tracking_from_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Medical Imaging  
-**Keywords**: Prospective Reconstruction, Dynamic MRI, Manifold Learning, Deformation Vector Field, MR-guided Radiotherapy
+**Keywords**: Prospective Reconstruction, Dynamic MRI, Manifold Learning, Deformation Vector Field, MR-guided Radiotherapy  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/](https://en.papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/)  
 
 ## TL;DR
 PDMR learns a low-dimensional non-linear manifold of dynamic 3D MRI motion (Deformation Vector Field, DVF) offline. During online inference, it optimizes only a 12-dimensional latent vector using a single instantaneous k-space measurement. This enables real-time reconstruction of high-fidelity 3D images under ultra-sparse sampling for prospective applications such as MR-guided radiotherapy.

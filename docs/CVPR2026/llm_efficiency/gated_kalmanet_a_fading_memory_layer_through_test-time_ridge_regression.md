@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34c12b38be48e2d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gated KalmaNet: A Fading Memory Layer Through Test-Time Ridge Regression
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.21016](https://arxiv.org/abs/2511.21016)  
 **Code**: https://github.com/awslabs/hybrid-model-factory (Yes)  
 **Area**: LLM Efficiency / Sequence Modeling / State Space Models  
-**Keywords**: Linear SSM, Kalman Filter, Test-time Ridge Regression, Chebyshev Iteration, Long Context
+**Keywords**: Linear SSM, Kalman Filter, Test-time Ridge Regression, Chebyshev Iteration, Long Context  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/](https://en.papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/)  
 
 ## TL;DR
 This work reinterprets the state updates of Linear State Space Models (SSMs) as "performing test-time ridge regression on the entire history." By replacing the one-step gradient approximation in existing SSMs with the exact gain from Kalman filtering and overcoming the dual obstacles of low-precision numerical instability and parallel training via adaptive regularization and Chebyshev iterations, it outperforms linear SSMs like Mamba2 and Gated DeltaNet in short/long context tasks and ImageNet.

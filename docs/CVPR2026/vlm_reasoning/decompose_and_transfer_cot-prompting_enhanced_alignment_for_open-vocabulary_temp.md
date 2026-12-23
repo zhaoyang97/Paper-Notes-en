@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2601dd1fc7646a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/decompose_and_transfer_cot-prompting_enhanced_alignment_for_open-vocabulary_temp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/decompose_and_transfer_cot-prompting_enhanced_alignment_for_open-vocabulary_temp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decompose and Transfer: CoT-Prompting Enhanced Alignment for Open-Vocabulary Temporal Action Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24030](https://arxiv.org/abs/2603.24030)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Open-Vocabulary Temporal Action Detection, Chain-of-Thought Prompting, Action Phase Decomposition, Cross-modal Alignment, Knowledge Transfer
+**Keywords**: Open-Vocabulary Temporal Action Detection, Chain-of-Thought Prompting, Action Phase Decomposition, Cross-modal Alignment, Knowledge Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/decompose_and_transfer_cot-prompting_enhanced_alignment_for_open-vocabulary_temp/](https://en.papernotes.org/CVPR2026/vlm_reasoning/decompose_and_transfer_cot-prompting_enhanced_alignment_for_open-vocabulary_temp/)  
 
 ## TL;DR
 The Phase-wise Decomposition and Alignment (PDA) framework is proposed, utilizing the Chain-of-Thought (CoT) reasoning capabilities of LLMs to decompose action labels into "start-middle-end" phase descriptions. Through text-guided foreground filtering and adaptive phase alignment, it achieves fine-grained action pattern transfer. On THUMOS14 OV-TAD, it reaches an Avg mAP of 46.9 (surpassing the Prev. SOTA Ti-FAD's 41.2).

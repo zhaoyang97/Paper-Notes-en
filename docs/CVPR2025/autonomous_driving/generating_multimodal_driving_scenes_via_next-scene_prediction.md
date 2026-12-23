@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0415df4577d0dca6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/generating_multimodal_driving_scenes_via_next-scene_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/generating_multimodal_driving_scenes_via_next-scene_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Multimodal Driving Scenes via Next-Scene Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14945](https://arxiv.org/abs/2503.14945)  
 **Code**: [https://yanhaowu.github.io/UMGen](https://yanhaowu.github.io/UMGen) (Project Page)  
 **Area**: Autonomous Driving / Scene Generation  
-**Keywords**: Multimodal Scene Generation, Autoregressive Model, Driving Simulation, Next-Scene Prediction, Temporal Consistency
+**Keywords**: Multimodal Scene Generation, Autoregressive Model, Driving Simulation, Next-Scene Prediction, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/generating_multimodal_driving_scenes_via_next-scene_prediction/](https://en.papernotes.org/CVPR2025/autonomous_driving/generating_multimodal_driving_scenes_via_next-scene_prediction/)  
 
 ## TL;DR
 

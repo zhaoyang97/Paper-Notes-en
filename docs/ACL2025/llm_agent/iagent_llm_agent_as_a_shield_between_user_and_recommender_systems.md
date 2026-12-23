@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ac61af8d9b5a4f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # iAgent: LLM Agent as a Shield between User and Recommender Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14662](https://arxiv.org/abs/2502.14662)  
 **Code**: [https://github.com/agiresearch/iAgent](https://github.com/agiresearch/iAgent)  
 **Area**: LLM Agent / Recommender Systems  
-**Keywords**: User-Agent-Platform Paradigm, Recommender Systems, Information Protection Layer, Dynamic Memory, Echo Chamber Effect
+**Keywords**: User-Agent-Platform Paradigm, Recommender Systems, Information Protection Layer, Dynamic Memory, Echo Chamber Effect  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/](https://en.papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/)  
 
 ## TL;DR
 This paper proposes a user-agent-platform three-tier paradigm that inserts an LLM Agent as a protective layer between the user and the recommender system. It achieves personalized recommendation through instruction parsing, knowledge acquisition, reranking, and dynamic user profiling, yielding an average performance gain of 16.6% across four datasets while effectively mitigating the echo chamber effect and unfairness issues for inactive users.

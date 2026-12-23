@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f8ad73c1c4edd97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/scalable_in-context_q-learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/scalable_in-context_q-learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable In-Context Q-Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.01299](https://arxiv.org/abs/2506.01299)  
 **Code**: [GitHub](https://github.com/NJU-RL/SICQL)  
 **Area**: Reinforcement Learning/In-Context Learning  
-**Keywords**: In-Context RL, Q-learning, World Model, Dynamic Programming, Efficient Prompting
+**Keywords**: In-Context RL, Q-learning, World Model, Dynamic Programming, Efficient Prompting  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/scalable_in-context_q-learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/scalable_in-context_q-learning/)  
 
 ## TL;DR
 

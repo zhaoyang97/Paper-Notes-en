@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60025173fedf5aa6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Motion Through Polarity for Event-based Action Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Seeing_Motion_Through_Polarity_for_Event-based_Action_Recognition_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Event Camera, Action Recognition, Polarity Motion, Cross-modal Alignment, Multimodal Large Language Models (MLLM)
+**Keywords**: Event Camera, Action Recognition, Polarity Motion, Cross-modal Alignment, Multimodal Large Language Models (MLLM)  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/](https://en.papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/)  
 
 ## TL;DR
 Addressing the issue where existing event-text cross-modal action recognition methods stack positive and negative polarities into a single frame, thereby losing motion direction cues, POKER introduces a Polarity Motion Catcher (PMC) to explicitly decouple polarities and extract spatio-temporal motion primitives. Simultaneously, a Polarity Motion Reasoner (PMR) enables MLLMs to progressively reason about polarity-aware motion text descriptions. Finally, a polarity alignment loss pulls both feature paths toward class centers, delivering stable improvements of 1.3~2.6 points over the EventBind baseline on three EAR benchmarks.

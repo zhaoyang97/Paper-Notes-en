@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0de5ae20db78a65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # SupCLAP: Controlling Optimization Trajectory Drift in Audio-Text Contrastive Learning with Support Vector Regularization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S1CW6PLsqS](https://openreview.net/forum?id=S1CW6PLsqS)  
 **Code**: None  
 **Area**: Audio & Speech / Multimodal Contrastive Learning  
-**Keywords**: CLAP, Contrastive Learning, Optimization Trajectory Drift, Support Vector Regularization, Semantic Radius
+**Keywords**: CLAP, Contrastive Learning, Optimization Trajectory Drift, Support Vector Regularization, Semantic Radius  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/](https://en.papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/)  
 
 ## TL;DR
 This paper decomposes the gradient of contrastive learning into "pulling force" and "pushing force". It discovers that the component of the negative sample pushing force perpendicular to the pulling force contains rich information but is uncontrolled, leading to optimization trajectory drift. Therefore, it proposes Support Vector Regularization (SVR): constructing a text support vector shifted towards the positive sample and using a semantic radius $R$ to adaptively suppress this perpendicular component. This improves InfoNCE / SigLIP on audio-text retrieval and zero-shot classification without adding any inference overhead.

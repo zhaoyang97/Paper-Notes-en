@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c2c6617001e6179
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Selection of Sampling-Reconstruction in Fourier Compressed Sensing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.11738](https://arxiv.org/abs/2409.11738)  
 **Code**: [https://smhongok.github.io/ada-sel.html](https://smhongok.github.io/ada-sel.html) (project page included)  
 **Area**: Model Compression / Compressed Sensing  
-**Keywords**: Fourier Compressed Sensing, Adaptive Sampling, Sampling-Reconstruction Selection, Bayesian Uncertainty, MRI Reconstruction
+**Keywords**: Fourier Compressed Sensing, Adaptive Sampling, Sampling-Reconstruction Selection, Bayesian Uncertainty, MRI Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/](https://en.papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/)  
 
 ## TL;DR
 This paper proposes the "adaptive selection of sampling-reconstruction pairs" ($\mathcal{H}_{1.5}$) framework. It leverages a super-resolution spatial generative model to quantify high-frequency Bayesian uncertainty and selects the optimal sampling mask-reconstruction network pair for each input data. Theoretically and experimentally, it outperforms both non-adaptive joint optimization ($\mathcal{H}_1$) and adaptive sampling ($\mathcal{H}_2$), achieving significant SSIM improvements in face image and multi-coil MRI reconstruction.

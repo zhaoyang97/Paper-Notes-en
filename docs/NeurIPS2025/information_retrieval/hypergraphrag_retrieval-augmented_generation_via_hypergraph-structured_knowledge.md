@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe89ce3bcc36a30f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/hypergraphrag_retrieval-augmented_generation_via_hypergraph-structured_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/hypergraphrag_retrieval-augmented_generation_via_hypergraph-structured_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperGraphRAG: Retrieval-Augmented Generation via Hypergraph-Structured Knowledge Representation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.21322](https://arxiv.org/abs/2503.21322)  
 **Code**: [GitHub](https://github.com/LHRLAB/HyperGraphRAG)  
 **Area**: LLM / RAG / Knowledge Graph
-**Keywords**: Retrieval-Augmented Generation, Hypergraph, Knowledge Representation, N-ary Relations, Graph Retrieval
+**Keywords**: Retrieval-Augmented Generation, Hypergraph, Knowledge Representation, N-ary Relations, Graph Retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/hypergraphrag_retrieval-augmented_generation_via_hypergraph-structured_knowledge/](https://en.papernotes.org/NeurIPS2025/information_retrieval/hypergraphrag_retrieval-augmented_generation_via_hypergraph-structured_knowledge/)  
 
 ## TL;DR
 

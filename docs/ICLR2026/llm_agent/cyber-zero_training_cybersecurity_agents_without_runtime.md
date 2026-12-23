@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f51f1872afe8c62d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cyber-Zero: Training Cybersecurity Agents without Runtime
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: f51f1872afe8c62d
 **Code**: https://github.com/amazon-science/Cyber-Zero (Available)  
 **Area**: LLM Agent / Cybersecurity / Data Synthesis  
 **Keywords**: Cybersecurity Agent, CTF, Trajectory Synthesis, Runtime-free, Persona Simulation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/](https://en.papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/)  
 
 ## TL;DR
 Addressing the limitation of lacking executable runtime environments and the difficulty of collecting real agent trajectories in cybersecurity (CTF) tasks, this paper proposes Cyber-Zero—the first **runtime-free** trajectory synthesis framework. It leverages public CTF writeups and persona-driven dual-LLM simulation (one playing a contestant, the other a Bash terminal) to reverse-engineer and "replay" multi-turn interaction trajectories. Using these synthetic trajectories for SFT, open-source models achieve an absolute improvement of up to +13.1% across three CTF benchmarks, with the 32B model approaching Claude-3.5-Sonnet at a significantly lower cost.

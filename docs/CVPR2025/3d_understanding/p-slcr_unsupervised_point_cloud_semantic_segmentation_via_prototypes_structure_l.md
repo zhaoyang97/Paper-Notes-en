@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a8ce6ad431f81a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # P-SLCR: Unsupervised Point Cloud Semantic Segmentation via Prototypes Structure Learning and Consistent Reasoning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.06321](https://arxiv.org/abs/2603.06321)  
 **Code**: [https://github.com/lixinzhan98/P-SLCR](https://github.com/lixinzhan98/P-SLCR)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Unsupervised Semantic Segmentation, Point Cloud, Prototype Learning, Consistent Reasoning, Structure Learning
+**Keywords**: Unsupervised Semantic Segmentation, Point Cloud, Prototype Learning, Consistent Reasoning, Structure Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/](https://en.papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/)  
 
 ## TL;DR
 This paper proposes P-SLCR, an unsupervised point cloud semantic segmentation method driven by a prototype library. By separating points into "consistent" and "ambiguous" categories, aligning consistent points with prototypes through consistent structure learning, and constraining two prototype libraries via semantic relation consistent reasoning, it achieves an unsupervised mIoU of 47.1% on S3DIS, outperforming the fully supervised PointNet.

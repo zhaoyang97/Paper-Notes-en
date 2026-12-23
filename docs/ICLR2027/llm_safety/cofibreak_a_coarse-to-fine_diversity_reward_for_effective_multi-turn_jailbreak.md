@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 3c519026e65480eb
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.40926](https://arxiv.org/abs/2610.40926)  
 **OpenReview**: [https://openreview.net/forum?id=6hKhOvyIo8](https://openreview.net/forum?id=6hKhOvyIo8)  
 **Area**: Safety  
-**Keywords**: multi-turn jailbreak, automated red teaming, diversity reward, GRPO, intent erasure
+**Keywords**: multi-turn jailbreak, automated red teaming, diversity reward, GRPO, intent erasure  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/](https://en.papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/)  
 
 ## TL;DR
 CoFiBreak introduces an effectiveness-gated, coarse-to-fine diversity reward for GRPO that keeps inference at a single fast local forward pass (0.05 s) while reaching 98.8% ASR@10 on AdvBench, 2.1x the diversity of the strongest-attacking baseline, and 71.0% zero-shot transfer ASR@10 on Claude-Opus-4.6.

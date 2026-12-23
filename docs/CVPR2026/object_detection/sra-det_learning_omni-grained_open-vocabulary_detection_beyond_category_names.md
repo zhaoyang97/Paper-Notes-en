@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cda380482770d2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRA-Det: Learning Omni-Grained Open-Vocabulary Detection Beyond Category Names
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SRA-Det_Learning_Omni-Grained_Open-Vocabulary_Detection_Beyond_Category_Names_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Object Detection / Open-Vocabulary Detection  
-**Keywords**: Open-vocabulary detection, fine-grained recognition, semantic retrieval, soft-min matching, attribute-augmented data
+**Keywords**: Open-vocabulary detection, fine-grained recognition, semantic retrieval, soft-min matching, attribute-augmented data  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/](https://en.papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/)  
 
 ## TL;DR
 Addressing the issue where open-vocabulary detectors only match "category names" and remain insensitive to fine-grained attributes like color, material, and pattern, SRA-Det uses learnable retrieval queries to extract multiple semantic "facets" from text tokens. It employs soft-min matching as a "logic AND" to ensure all facets are satisfied. Combined with an attribute-augmented pipeline that uses LLMs for generation and CLIP for dual-verification, SRA-Det achieves 54.9 mAP on FG-OVD and maintains 40.4 AP on LVIS under zero-shot settings.

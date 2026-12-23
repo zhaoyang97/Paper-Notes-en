@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1c38d6f2a93bc3ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # BLADE: Block-Sparse Attention Meets Step Distillation for Efficient Video Generation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 1c38d6f2a93bc3ac
 **Code**: [Project Page ziplab.co/BLADE-Homepage](http://ziplab.co/BLADE-Homepage/)  
 **Area**: Video Generation / Diffusion Models / Model Efficiency  
 **Keywords**: Video Diffusion, Block-Sparse Attention, Step Distillation, Trajectory Distribution Matching, data-free  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/](https://en.papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/)  
 
 ## TL;DR
 BLADE integrates "dynamic block-sparse attention" and "few-step distillation" into a unified data-free joint training framework for collaborative optimization. It achieves 14.10× end-to-end acceleration on Wan2.1-1.3B and 8.89× on CogVideoX-5B, with VBench-2.0 quality scores surpassing the original 50-step model.

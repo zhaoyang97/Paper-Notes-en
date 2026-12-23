@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35843c522d23a8ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Terminal Velocity Matching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=plISxvVf6j](https://openreview.net/forum?id=plISxvVf6j)  
 **Code**: None (Large-scale text-to-image results available at lumalabs.ai/blog/engineering/tvm)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Flow Matching, Single-step generation, Terminal velocity, 2-Wasserstein bound, JVP
+**Keywords**: Flow Matching, Single-step generation, Terminal velocity, 2-Wasserstein bound, JVP  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/](https://en.papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/)  
 
 ## TL;DR
 This paper proposes Terminal Velocity Matching (TVM), which shifts Flow Matching from "matching velocity at the trajectory start" to "matching velocity at the trajectory end." This allows a single-stage training process to directly learn the displacement mapping between any two time steps with a provable upper bound on the 2-Wasserstein distance. Combined with a semi-Lipschitz architectural modification and a Flash Attention JVP kernel supporting backpropagation, it achieves SOTA results for from-scratch few-step generation on ImageNet-256 (1-step 3.29 FID, 4-step 1.99 FID).

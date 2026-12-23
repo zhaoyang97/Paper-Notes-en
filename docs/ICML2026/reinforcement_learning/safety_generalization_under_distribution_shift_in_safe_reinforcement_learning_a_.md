@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a270ba4b0c95261
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety Generalization Under Distribution Shift in Safe Reinforcement Learning: A Diabetes Testbed
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21094](https://arxiv.org/abs/2601.21094)  
 **Code**: GlucoSim + GlucoAlg (GitHub, safe-autonomy-lab)  
 **Area**: Reinforcement Learning / Safe RL  
-**Keywords**: Safe Reinforcement Learning, Distribution Shift, Test-time Shielding, Neural ODE, Diabetes Decision-making
+**Keywords**: Safe Reinforcement Learning, Distribution Shift, Test-time Shielding, Neural ODE, Diabetes Decision-making  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/](https://en.papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/)  
 
 ## TL;DR
 Based on the UVA-Padova physical model, the authors developed a unified T1D/T2D diabetes simulator. They discovered that while 8 mainstream Safe RL algorithms satisfy safety constraints on training patients, their Time-in-Range (TIR) drops by 8–13% when deployed to unseen patients. They propose using Basis-Adaptive Neural ODEs to predict blood glucose trajectories and apply predictive shielding to filter dangerous actions at test time, restoring 13–14% TIR for baselines like PPO-Lag and CPO on OOD patients.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 000cf5f5d65f3c84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Merlin: Empowering Multimodal LLMs with Foresight Minds
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.00589](https://arxiv.org/abs/2312.00589)  
 **Code**: [GitHub](https://ahnsun.github.io/merlin)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Future Reasoning, Trajectory Prediction, Foresight Thinking, Visual Understanding
+**Keywords**: Multimodal Large Language Models, Future Reasoning, Trajectory Prediction, Foresight Thinking, Visual Understanding  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/](https://en.papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/)  
 
 ## TL;DR
 

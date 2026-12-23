@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 38b8c10df1f98581
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PreLAR: World Model Pre-training with Learnable Action Representation
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/zhanglixuan0720/PreLAR](https://github.com/zhanglixuan0720/PreLAR)  
 **Area**: LLM Pre-training  
-**Keywords**: World Model Pre-training, Learnable Action Representation, Unsupervised Pre-training, Model-Based Reinforcement Learning, Sample Efficiency
+**Keywords**: World Model Pre-training, Learnable Action Representation, Unsupervised Pre-training, Model-Based Reinforcement Learning, Sample Efficiency  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/](https://en.papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/)  
 
 ## TL;DR
 This paper proposes PreLAR to bridge the gap between action-free pre-training and action-conditioned fine-tuning for world models. By encoding implicit action representations from adjacent frames and designing an action-state consistency loss during unsupervised pre-training on action-free videos, PreLAR significantly improves the sample efficiency of downstream visual control tasks.

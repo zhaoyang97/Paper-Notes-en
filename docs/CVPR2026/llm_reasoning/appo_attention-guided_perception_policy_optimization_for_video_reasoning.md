@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b60811dfab472bbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # APPO: Attention-guided Perception Policy Optimization for Video Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_APPO_Attention-guided_Perception_Policy_Optimization_for_Video_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://github.com/GeWu-Lab/APPO  
 **Area**: LLM Reasoning / Multimodal VLM / Video Understanding  
-**Keywords**: Video Reasoning, Reinforcement Learning, Policy Optimization, Attention-guided, token-level dense reward
+**Keywords**: Video Reasoning, Reinforcement Learning, Policy Optimization, Attention-guided, token-level dense reward  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/](https://en.papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/)  
 
 ## TL;DR
 APPO identifies that "the bottleneck of video reasoning lies in perception rather than reasoning." It leverages the model's own attention on video frames to convert sparse outcome rewards into token-level dense rewards. By applying differential weighted learning to "intra-group perception tokens" that focus on the same key frames across different responses based on reward disparities, it consistently outperforms GRPO and DAPO on Qwen2.5-VL-3/7B by 0.5%–4%.

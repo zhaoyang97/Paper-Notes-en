@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1fa55dbd5fd96bc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/) for clean math rendering, diagrams, and cross-venue search.
+
 # DexMove: Learning Tactile-Guided Non-Prehensile Manipulation with Dexterous Hands
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1fa55dbd5fd96bc3
 **Code**: Project Page [https://peilin-666.github.io/projects/DexMove/](https://peilin-666.github.io/projects/DexMove/)  
 **Area**: Robotics / Dexterous Hands / Non-prehensile Manipulation / Tactile Sensing  
 **Keywords**: Non-prehensile manipulation, dexterous hands, visuo-tactile sensors, flow matching policy, wrist-finger coordination, hybrid sim+human data  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/](https://en.papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/)  
 
 ## TL;DR
 DexMove adopts a hybrid data paradigm combining "large-scale simulation trajectories + a small amount of human tactile demonstrations" to train a flow matching policy. This allows a multi-fingered dexterous hand to push and rotate tabletop objects through wrist-finger coordination and tactile closed-loop control (non-prehensile relocation). On a real robot, it achieves an average success rate of 77.8% across 6 object categories, surpassing ablation baselines by 36.6% and improving efficiency by nearly 300%.

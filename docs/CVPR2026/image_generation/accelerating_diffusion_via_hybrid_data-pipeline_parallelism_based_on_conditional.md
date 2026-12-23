@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cff6a99d5deeedf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/accelerating_diffusion_via_hybrid_data-pipeline_parallelism_based_on_conditional/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/accelerating_diffusion_via_hybrid_data-pipeline_parallelism_based_on_conditional/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Diffusion via Hybrid Data-Pipeline Parallelism Based on Conditional Guidance Scheduling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jung_Accelerating_Diffusion_via_Hybrid_Data-Pipeline_Parallelism_Based_on_Conditional_Guidance_CVPR_2026_paper.html)  
 **Code**: https://github.com/kaist-dmlab/Hybridiff  
 **Area**: Diffusion Models / Inference Acceleration / Distributed Parallelism  
-**Keywords**: Diffusion model acceleration, Hybrid parallelism, Conditional partitioning, Pipeline parallelism, Classifier-Free Guidance
+**Keywords**: Diffusion model acceleration, Hybrid parallelism, Conditional partitioning, Pipeline parallelism, Classifier-Free Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/accelerating_diffusion_via_hybrid_data-pipeline_parallelism_based_on_conditional/](https://en.papernotes.org/CVPR2026/image_generation/accelerating_diffusion_via_hybrid_data-pipeline_parallelism_based_on_conditional/)  
 
 ## TL;DR
 Addressing the pain points of "sub-linear speedup and quality degradation" in multi-GPU diffusion inference, this paper leverages the inherent "conditional/unconditional dual-path" of Classifier-Free Guidance as the data parallelism splitting dimension (Conditional Partitioning). It then uses a metric for noise discrepancy (rel-MAE) to adaptively determine when to enable pipeline parallelism. On two RTX 3090 GPUs, it achieves 2.31× and 2.07× speedups for SDXL and SD3, respectively, with almost no loss in image quality.

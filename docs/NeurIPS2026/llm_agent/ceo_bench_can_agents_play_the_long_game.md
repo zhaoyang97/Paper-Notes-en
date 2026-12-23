@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 11638fd257290dff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/ceo_bench_can_agents_play_the_long_game/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/ceo_bench_can_agents_play_the_long_game/) for clean math rendering, diagrams, and cross-venue search.
+
 # CEO-Bench: Can Agents Play the Long Game?
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 11638fd257290dff
 **Code**: [https://github.com/princeton-nlp/CEO-Bench](https://github.com/princeton-nlp/CEO-Bench)  
 **Area**: LLM Agent
 **Keywords**: LLM agents, long-horizon planning, business simulation benchmark, decision making, POMDP  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/ceo_bench_can_agents_play_the_long_game/](https://en.papernotes.org/NeurIPS2026/llm_agent/ceo_bench_can_agents_play_the_long_game/)  
 
 ## TL;DR
 CEO-Bench simulates a 500-day software startup (NovaMind) with 34 tools and a 19-table SQL database, evaluating whether LLM agents can orchestrate long-horizon strategy, infer hidden states under noisy feedback, and adapt to evolving competitive and macroeconomic environments.

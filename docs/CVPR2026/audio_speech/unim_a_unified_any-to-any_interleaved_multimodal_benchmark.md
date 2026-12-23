@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a01b43c15e2c2eb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/unim_a_unified_any-to-any_interleaved_multimodal_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/unim_a_unified_any-to-any_interleaved_multimodal_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05075](https://arxiv.org/abs/2603.05075)  
 **Code**: Yes ([Project Page](https://any2any-mllm.github.io/unim))  
 **Area**: Audio/Speech (Multimodal Benchmark)  
-**Keywords**: Multimodal Benchmark, Any-to-Any, Interleaved Multimodal, Evaluation Suite, Agent Models
+**Keywords**: Multimodal Benchmark, Any-to-Any, Interleaved Multimodal, Evaluation Suite, Agent Models  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/unim_a_unified_any-to-any_interleaved_multimodal_benchmark/](https://en.papernotes.org/CVPR2026/audio_speech/unim_a_unified_any-to-any_interleaved_multimodal_benchmark/)  
 
 ## TL;DR
 

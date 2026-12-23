@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37c29c05ce5d6b7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/transformer-based_multi-region_segmentation_and_radiomic_analysis_of_hr-pqct_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/transformer-based_multi-region_segmentation_and_radiomic_analysis_of_hr-pqct_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformer-Based Multi-Region Segmentation and Radiomic Analysis of HR-pQCT Imaging for Osteoporosis Classification
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.09137](https://arxiv.org/abs/2603.09137)  
 **Code**: To be confirmed  
 **Area**: Medical Image  
-**Keywords**: HR-pQCT, SegFormer, radiomics, osteoporosis, multi-region segmentation
+**Keywords**: HR-pQCT, SegFormer, radiomics, osteoporosis, multi-region segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/transformer-based_multi-region_segmentation_and_radiomic_analysis_of_hr-pqct_ima/](https://en.papernotes.org/CVPR2025/medical_imaging/transformer-based_multi-region_segmentation_and_radiomic_analysis_of_hr-pqct_ima/)  
 
 ## TL;DR
 

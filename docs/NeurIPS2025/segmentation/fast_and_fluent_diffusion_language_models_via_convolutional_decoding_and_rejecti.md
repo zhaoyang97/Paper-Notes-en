@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cc4af731e8f385e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast and Fluent Diffusion Language Models via Convolutional Decoding and Rejective Fine-tuning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15188](https://arxiv.org/abs/2509.15188)  
 **Code**: Not released  
 **Area**: Image Segmentation
-**Keywords**: diffusion language model, convolutional decoding normalization, rejective fine-tuning, semi-autoregressive, time-gap expansion
+**Keywords**: diffusion language model, convolutional decoding normalization, rejective fine-tuning, semi-autoregressive, time-gap expansion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/](https://en.papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/)  
 
 ## TL;DR
 

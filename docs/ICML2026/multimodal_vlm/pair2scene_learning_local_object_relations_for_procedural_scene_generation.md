@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 61f73555985e0597
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pair2Scene: Learning Local Object Relations for Procedural Scene Generation
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 61f73555985e0597
 **Code**: None (Project Page only)  
 **Area**: 3D Scene Generation / Procedural Generation  
 **Keywords**: 3D Scene Generation, Local Object Relations, Support Relations, Functional Relations, MoL Distribution, Rejection Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/](https://en.papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/)  
 
 ## TL;DR
 Pair2Scene reformulates 3D indoor scene generation from "directly fitting a global joint distribution" to "learning one-to-one local object relations (support + functional) and recursively assembling them via a scene hierarchy tree." Combined with point cloud geometric encoding, Mixture-of-Logistics probability heads, and collision-aware rejection sampling, it enables complex scene generation—increasing object counts from ~4 to ~14 when trained only on 3D-Front—outperforming baselines like ATISS, DiffuScene, and LayoutVLM in FID and user studies.

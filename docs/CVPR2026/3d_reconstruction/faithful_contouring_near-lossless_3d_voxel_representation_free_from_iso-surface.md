@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c93efd726ec4635
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faithful Contouring: Near-Lossless 3D Voxel Representation Free from Iso-surface
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Faithful_Contouring_Near-Lossless_3D_Voxel_Representation_Free_from_Iso-surface_CVPR_2026_paper.html)  
 **Code**: https://github.com/Luo-Yihao/FaithC  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Voxel Representation, Mesh Reconstruction, Unsigned Distance Fields, Sharp Feature Preservation, VAE
+**Keywords**: Voxel Representation, Mesh Reconstruction, Unsigned Distance Fields, Sharp Feature Preservation, VAE  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/](https://en.papernotes.org/CVPR2026/3d_reconstruction/faithful_contouring_near-lossless_3d_voxel_representation_free_from_iso-surface/)  
 
 ## TL;DR
 This paper proposes Faithful Contouring (FaithC), a sparse voxel representation that **bypasses signed distance fields (SDF) and Marching Cubes iso-surface extraction**. It directly fits "anchors + connectivity" within each voxel from the original triangular mesh and stores them as FCT tokens. Supporting resolutions of 2048+ with reconstruction errors down to the scale of $10^{-5}$, its accompanying dual-mode VAE reduces Chamfer Distance by 93% and improves the F-score by 35% compared to strong baselines.

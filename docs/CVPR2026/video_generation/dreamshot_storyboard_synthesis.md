@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 870967ec618dc20a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/dreamshot_storyboard_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/dreamshot_storyboard_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamShot: Personalized Storyboard Synthesis with Video Diffusion Prior
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.17195](https://arxiv.org/abs/2604.17195)  
 **Code**: [https://ll3rd.github.io/DreamShot/](https://ll3rd.github.io/DreamShot/)  
 **Area**: Video Generation  
-**Keywords**: Storyboard Generation, Video Diffusion Model, Character Consistency, Multi-character Reference, Attention Constraint
+**Keywords**: Storyboard Generation, Video Diffusion Model, Character Consistency, Multi-character Reference, Attention Constraint  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/dreamshot_storyboard_synthesis/](https://en.papernotes.org/CVPR2026/video_generation/dreamshot_storyboard_synthesis/)  
 
 ## TL;DR
 

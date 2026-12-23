@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 473319f629c32405
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Imperfect Process Verifiers: A Sampling Perspective on Backtracking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MFDkLbcydi](https://openreview.net/forum?id=MFDkLbcydi)  
 **Code**: Available (included in paper supplementary material)  
 **Area**: LLM Inference  
-**Keywords**: Process Verifiers, Test-time Alignment, Stochastic Backtracking, Markov Chain Sampling, Error Amplification
+**Keywords**: Process Verifiers, Test-time Alignment, Stochastic Backtracking, Markov Chain Sampling, Error Amplification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/](https://en.papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/)  
 
 ## TL;DR
 This work reinterprets "guiding language models with process verifiers" as a "random walk on a generation tree" and introduces probabilistic **backtracking** (occasionally erasing generated tokens). This approach provably avoids the amplification of estimation errors over the generation length, even when the verifier (value function) is imperfect, consistently outperforming action-level sampling without backtracking across various distributional fidelity metrics.

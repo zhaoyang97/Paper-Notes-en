@@ -14,13 +14,17 @@ content_hash: 3577d5d0c775b787
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.34272](https://arxiv.org/abs/2609.34272)  
 **OpenReview**: [https://openreview.net/forum?id=LJvGaCWmFh](https://openreview.net/forum?id=LJvGaCWmFh)  
 **Area**: Pretraining  
-**Keywords**: FlashAttention, BF16 training stability, gauge projection, attention backward, numerical precision
+**Keywords**: FlashAttention, BF16 training stability, gauge projection, attention backward, numerical precision  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/](https://en.papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/)  
 
 ## TL;DR
 This paper traces a silent thousandfold late-training gradient blow-up in BF16 FlashAttention-3 to a broken zero-sum conservation law caused by casting the softmax score gradient to BF16, and proposes GProj (gauge projection) to restore translation invariance and FP32-level gradient accuracy and final loss at only 4.7% step overhead.

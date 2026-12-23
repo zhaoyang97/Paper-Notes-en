@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7adc8561c21df114
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masking Meets Supervision: A Strong Learning Alliance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2306.11339](https://arxiv.org/abs/2306.11339)  
 **Code**: [https://github.com/naver-ai/augsub](https://github.com/naver-ai/augsub)  
 **Area**: Model Compression/Training Optimization  
-**Keywords**: Supervised Learning, Mask Augmentation, Self-Distillation, ViT Training, Regularization
+**Keywords**: Supervised Learning, Mask Augmentation, Self-Distillation, ViT Training, Regularization  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/](https://en.papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/)  
 
 ## TL;DR
 

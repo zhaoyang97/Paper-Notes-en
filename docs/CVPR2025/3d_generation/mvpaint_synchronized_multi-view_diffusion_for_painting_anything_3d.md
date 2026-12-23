@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe9edff32b95723b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVPaint: Synchronized Multi-View Diffusion for Painting Anything 3D
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.02336](https://arxiv.org/abs/2411.02336)  
 **Code**: [http://mvpaint.github.io](http://mvpaint.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D texture generation, multi-view consistency, UV refinement, 3D inpainting, diffusion models
+**Keywords**: 3D texture generation, multi-view consistency, UV refinement, 3D inpainting, diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/](https://en.papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/)  
 
 ## TL;DR
 MVPaint proposes a three-stage 3D texture generation framework consisting of Synchronized Multi-View Generation (SMG) + Spatial-Aware 3D Inpainting (S3I) + UV Refinement (UVR). By synchronizing multiple views in the image domain rather than the latent domain, performing inpainting in the 3D point cloud space rather than the UV space, and utilizing a spatial-aware seam smoothing algorithm, it comprehensively outperforms existing state-of-the-art (SOTA) methods on both the Objaverse and GSO T2T benchmarks.

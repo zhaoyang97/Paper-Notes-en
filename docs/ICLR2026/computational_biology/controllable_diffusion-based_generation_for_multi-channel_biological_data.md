@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bbd51d2ec63b9ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Diffusion-based Generation for Multi-channel Biological Data
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=t7wIerUT2E](https://openreview.net/forum?id=t7wIerUT2E)  
 **Code**: https://github.com/tansey-lab/MCD  
 **Area**: Diffusion Models / Computational Biology  
-**Keywords**: Multi-channel Diffusion, Spatial Omics Completion, Random Channel Masking, Channel Attention, Amortized Conditional Generation
+**Keywords**: Multi-channel Diffusion, Spatial Omics Completion, Random Channel Masking, Channel Attention, Amortized Conditional Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/](https://en.papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/)  
 
 ## TL;DR
 Ours proposes MCD, a multi-channel diffusion framework that uses "random channel masking training + multi-resolution spatial condition injection + dual channel attention." This allows a single diffusion model to complete full channel panels under any combination of "observed/missing channels," achieving SOTA in spatial proteomics, single-cell gene-to-protein translation, and missing MRI modality synthesis.

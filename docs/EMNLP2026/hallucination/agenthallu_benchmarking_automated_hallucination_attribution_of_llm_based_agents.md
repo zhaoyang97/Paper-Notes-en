@@ -14,13 +14,17 @@ tags:
 content_hash: 360f5ac541833053
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/hallucination/agenthallu_benchmarking_automated_hallucination_attribution_of_llm_based_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/hallucination/agenthallu_benchmarking_automated_hallucination_attribution_of_llm_based_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentHallu: Benchmarking Automated Hallucination Attribution of LLM-based Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.925/)  
 **Code**: [https://liuxuannan.github.io/AgentHallu.github.io/](https://liuxuannan.github.io/AgentHallu.github.io/)  
 **Area**: Hallucination Detection  
-**Keywords**: Agent Hallucination, Hallucination Attribution, Multi-step Workflows, Step Localization, Causal Explanation
+**Keywords**: Agent Hallucination, Hallucination Attribution, Multi-step Workflows, Step Localization, Causal Explanation  
+**Web**: [https://en.papernotes.org/EMNLP2026/hallucination/agenthallu_benchmarking_automated_hallucination_attribution_of_llm_based_agents/](https://en.papernotes.org/EMNLP2026/hallucination/agenthallu_benchmarking_automated_hallucination_attribution_of_llm_based_agents/)  
 
 ## TL;DR
 Addressing the issue where intermediate reasoning hallucinations in multi-step LLM-based agents propagate along trajectories to cause task failures, this paper formulates the automated hallucination attribution task and introduces AgentHallu—the first comprehensive benchmark spanning 7 frameworks, 5 domains, 693 standardized trajectories, and a 5-category hierarchical taxonomy—revealing that even frontier models achieve at best 41.1% step localization accuracy.

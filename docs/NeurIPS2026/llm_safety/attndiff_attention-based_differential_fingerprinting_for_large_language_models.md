@@ -16,6 +16,9 @@ tags:
 - Singular Value Decomposition
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/attndiff_attention-based_differential_fingerprinting_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/attndiff_attention-based_differential_fingerprinting_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AttnDiff: Attention-based Differential Fingerprinting for Large Language Models
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=WO87YWvex8](https://openreview.net/forum?id=WO87YWvex8)  
 **Code**: [https://github.com/zhb0119/AttnDiff](https://github.com/zhb0119/AttnDiff)  
 **Area**: Safety  
-**Keywords**: Model Fingerprinting, Intellectual Property Protection, Differential Attention, CKA Similarity, Singular Value Decomposition
+**Keywords**: Model Fingerprinting, Intellectual Property Protection, Differential Attention, CKA Similarity, Singular Value Decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/attndiff_attention-based_differential_fingerprinting_for_large_language_models/](https://en.papernotes.org/NeurIPS2026/llm_safety/attndiff_attention-based_differential_fingerprinting_for_large_language_models/)  
 
 ## TL;DR
 By probing models with minimally perturbed prompt pairs that flip semantic entailment via single-word pivots, AttnDiff extracts truncated SVD spectral descriptors from differential attention matrices and measures lineage alignment via centered linear CKA, demonstrating exceptional resilience against extensive fine-tuning, pruning, merging, and distillation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bb0c0045101ceb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligned Multi-View Scripts for Universal Chart-to-Code Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.24559](https://arxiv.org/abs/2604.24559)  
 **Code**: [GitHub](https://github.com/Zhihan72/CharLuMA)  
 **Area**: Code Intelligence / Multimodal  
-**Keywords**: Chart-to-Code, Multilingual Alignment, LLaVA, Low-rank Subspace Adapter, MoE Projector
+**Keywords**: Chart-to-Code, Multilingual Alignment, LLaVA, Low-rank Subspace Adapter, MoE Projector  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/](https://en.papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/)  
 
 ## TL;DR
 Utilizing "semantically equivalent scripts for the same chart in Python, R, and LaTeX" as a new supervision signal, this work constructs the 176K quadruplet dataset Chart2NCode. It proposes CharLuMA, a lightweight adapter that integrates a "language-conditional low-rank subspace router" into the LLaVA projector, enabling a single model to achieve high execution rates and visual fidelity across three plotting languages.

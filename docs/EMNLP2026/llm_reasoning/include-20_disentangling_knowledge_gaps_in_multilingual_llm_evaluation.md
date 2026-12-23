@@ -16,13 +16,17 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/include-20_disentangling_knowledge_gaps_in_multilingual_llm_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/include-20_disentangling_knowledge_gaps_in_multilingual_llm_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # INCLUDE-2.0: Disentangling Knowledge Gaps in Multilingual LLM Evaluation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1344/)  
 **Code**: [https://huggingface.co/datasets/epfl-nlp/include-2.0](https://huggingface.co/datasets/epfl-nlp/include-2.0)  
 **Area**: Reasoning  
-**Keywords**: Multilingual Evaluation, Regional Knowledge Disentanglement, Knowledge-Dark Items, Cross-Lingual Accessibility, Benchmark
+**Keywords**: Multilingual Evaluation, Regional Knowledge Disentanglement, Knowledge-Dark Items, Cross-Lingual Accessibility, Benchmark  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/include-20_disentangling_knowledge_gaps_in_multilingual_llm_evaluation/](https://en.papernotes.org/EMNLP2026/llm_reasoning/include-20_disentangling_knowledge_gaps_in_multilingual_llm_evaluation/)  
 
 ## TL;DR
 INCLUDE-2.0 introduces a massive native multilingual benchmark covering 91 languages, 86 countries, and 127 language–country pairs with over 220K curated questions, establishing a four-way regional knowledge taxonomy and a paired-English evaluation framework that disentangles superficial linguistic failure from missing regional knowledge.

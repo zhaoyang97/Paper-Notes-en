@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 092305f6d061c5f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ByteEdit: Boost, Comply and Accelerate Generative Image Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.04860](https://arxiv.org/abs/2404.04860)  
 **Code**: None (ByteDance internal system)  
 **Area**: Image Generation  
-**Keywords**: Image Editing, Feedback Learning, Reward Model, Adversarial Training, Inference Acceleration
+**Keywords**: Image Editing, Feedback Learning, Reward Model, Adversarial Training, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/](https://en.papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/)  
 
 ## TL;DR
 

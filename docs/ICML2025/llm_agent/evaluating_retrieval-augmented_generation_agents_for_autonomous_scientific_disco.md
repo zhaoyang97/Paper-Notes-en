@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fa1cde091e775ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.07155](https://arxiv.org/abs/2507.07155)  
 **Code**: [https://github.com/CMBAgents/scirag](https://github.com/CMBAgents/scirag)  
 **Area**: LLM Agent  
-**Keywords**: RAG, Scientific Discovery, Astrophysics, Benchmark Evaluation, LLM-as-a-Judge
+**Keywords**: RAG, Scientific Discovery, Astrophysics, Benchmark Evaluation, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/](https://en.papernotes.org/ICML2025/llm_agent/evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/)  
 
 ## TL;DR
 This paper constructs CosmoPaperQA (105 expert QA pairs), a RAG evaluation benchmark in the cosmology domain, to systematically evaluate nine RAG agent configurations (covering commercial APIs, hybrid architectures, and academic tools). It finds that the OpenAI RAG solution leads with a 91.4% accuracy rate and calibrates an LLM-as-a-Judge system that can substitute for manual human review.

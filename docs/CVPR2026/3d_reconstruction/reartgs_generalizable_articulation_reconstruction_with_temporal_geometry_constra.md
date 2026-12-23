@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a860a465a61081a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/) for clean math rendering, diagrams, and cross-venue search.
+
 # REArtGS++: Generalizable Articulation Reconstruction with Temporal Geometry Constraint via Planar Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_REArtGS_Generalizable_Articulation_Reconstruction_with_Temporal_Geometry_Constraint_via_Planar_CVPR_2026_paper.html)  
 **Code**: Project Page https://sites.google.com/view/reartgs2/home  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Articulated Objects, Joint Parameter Estimation, Planar Gaussian Splatting, Screw Motion, Temporal Geometry Constraint
+**Keywords**: Articulated Objects, Joint Parameter Estimation, Planar Gaussian Splatting, Screw Motion, Temporal Geometry Constraint  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/](https://en.papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/)  
 
 ## TL;DR
 REArtGS++ reconstructs part-level surface meshes and estimates joint parameters of unseen articulated objects (e.g., drawers, refrigerators) using only multi-view RGB images from any two states, without predefining joint types or relying on external models. By modeling each joint as a decoupled screw motion and extending "normal-depth consistency constraints" from discrete states to the entire motion interval via Planar Gaussians and first-order Taylor expansion, it achieves SOTA performance on PARIS and ArtGS-Multi, especially showing significant advantages for screw joints and multi-part objects.

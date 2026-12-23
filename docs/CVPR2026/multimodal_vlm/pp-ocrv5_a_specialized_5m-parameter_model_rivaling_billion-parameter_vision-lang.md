@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d2636e094ea96b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/pp-ocrv5_a_specialized_5m-parameter_model_rivaling_billion-parameter_vision-lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/pp-ocrv5_a_specialized_5m-parameter_model_rivaling_billion-parameter_vision-lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # PP-OCRv5: A Specialized 5M-Parameter Model Rivaling Billion-Parameter Vision-Language Models on OCR Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_PP-OCRv5_A_Specialized_5M-Parameter_Model_Rivaling_Billion-Parameter_Vision-Language_Models_on_CVPR_2026_paper.html)  
 **Code**: https://github.com/PaddlePaddle/PaddleOCR  
 **Area**: Multimodal VLM / OCR Text Recognition  
-**Keywords**: OCR, Data-Centric, Lightweight Model, Text Recognition, Data Quality
+**Keywords**: OCR, Data-Centric, Lightweight Model, Text Recognition, Data Quality  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/pp-ocrv5_a_specialized_5m-parameter_model_rivaling_billion-parameter_vision-lang/](https://en.papernotes.org/CVPR2026/multimodal_vlm/pp-ocrv5_a_specialized_5m-parameter_model_rivaling_billion-parameter_vision-lang/)  
 
 ## TL;DR
 PP-OCRv5 shuns parameter scaling in favor of a "data-centric" methodology—systematically filtering and expanding training data across the dimensions of difficulty, accuracy, and diversity. This approach scales a 5M-parameter two-stage OCR system to compete with 10B- and 100B-parameter VLMs on standard OCR benchmarks, while maintaining superior localization precision, hallucination suppression, and computational efficiency.

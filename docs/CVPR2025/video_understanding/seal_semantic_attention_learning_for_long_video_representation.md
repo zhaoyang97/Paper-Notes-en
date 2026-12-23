@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5445815036dd969
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/seal_semantic_attention_learning_for_long_video_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/seal_semantic_attention_learning_for_long_video_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEAL: SEmantic Attention Learning for Long Video Representation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01798](https://arxiv.org/abs/2412.01798)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Long Video Understanding, Semantic Decomposition, Attention Learning, Video Question Answering, Temporal Localization
+**Keywords**: Long Video Understanding, Semantic Decomposition, Attention Learning, Video Question Answering, Temporal Localization  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/seal_semantic_attention_learning_for_long_video_representation/](https://en.papernotes.org/CVPR2025/video_understanding/seal_semantic_attention_learning_for_long_video_representation/)  
 
 ## TL;DR
 

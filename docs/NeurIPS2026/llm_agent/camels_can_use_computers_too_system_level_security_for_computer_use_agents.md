@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 79a62d1fd8a1e8fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAMELS Can Use Computers Too: System-Level Security for Computer Use Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.09923](https://arxiv.org/abs/2601.09923)  
 **Code**: [https://github.com/cleverhans-lab/camel-cua](https://github.com/cleverhans-lab/camel-cua)  
 **Area**: LLM Agent  
-**Keywords**: Computer Use Agents (CUAs), Control Flow Integrity (CFI), Dual-LLM Architecture, NOVA Paradigm, Branch Steering Attacks
+**Keywords**: Computer Use Agents (CUAs), Control Flow Integrity (CFI), Dual-LLM Architecture, NOVA Paradigm, Branch Steering Attacks  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/)  
 
 ## TL;DR
 Addressing the vulnerability of computer use agents to prompt injection, this paper adapts the Dual-LLM isolation paradigm to vision-based CUAs via single-shot upfront planning and the NOVA methodology, enforcing formal Control Flow Integrity while uncovering residual data-flow Branch Steering threats.

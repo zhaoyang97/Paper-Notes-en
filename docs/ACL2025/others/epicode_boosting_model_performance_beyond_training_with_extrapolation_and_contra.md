@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 90e48b427cbc165e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/epicode_boosting_model_performance_beyond_training_with_extrapolation_and_contra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/epicode_boosting_model_performance_beyond_training_with_extrapolation_and_contra/) for clean math rendering, diagrams, and cross-venue search.
+
 # EpiCoDe: Boosting Model Performance Beyond Training with Extrapolation and Contrastive Decoding
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03489](https://arxiv.org/abs/2506.03489)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Model Extrapolation, Contrastive Decoding, Data Scarcity, Training-free Enhancement, Logit Analysis
+**Keywords**: Model Extrapolation, Contrastive Decoding, Data Scarcity, Training-free Enhancement, Logit Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/others/epicode_boosting_model_performance_beyond_training_with_extrapolation_and_contra/](https://en.papernotes.org/ACL2025/others/epicode_boosting_model_performance_beyond_training_with_extrapolation_and_contra/)  
 
 ## TL;DR
 

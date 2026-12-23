@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 164d0e4c898a76e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/efficient_fairness-performance_pareto_front_computation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/efficient_fairness-performance_pareto_front_computation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Fairness-Performance Pareto Front Computation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2409.17643](https://arxiv.org/abs/2409.17643)  
 **Code**: [bp6725/FairPareto](https://github.com/bp6725/FairPareto)  
 **Area**: Safety  
-**Keywords**: fairness, Pareto front, fair representation, concave optimization, MIFPO
+**Keywords**: fairness, Pareto front, fair representation, concave optimization, MIFPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/efficient_fairness-performance_pareto_front_computation/](https://en.papernotes.org/NeurIPS2025/llm_safety/efficient_fairness-performance_pareto_front_computation/)  
 
 ## TL;DR
 

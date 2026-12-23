@@ -13,13 +13,17 @@ date: 2026-10-25
 content_hash: 2d81366f175138c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Model Merging Made Slim
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.18904](https://arxiv.org/abs/2605.18904)  
 **Code**: [https://github.com/WanyuGroup/NeurIPS2026-DiDi-Merging](https://github.com/WanyuGroup/NeurIPS2026-DiDi-Merging)  
 **Area**: Model Compression  
-**Keywords**: Dynamic Model Merging, Differentiable Rank Selection, Low-Rank Decomposition, Data-Free Reconstruction, Parameter-Efficient
+**Keywords**: Dynamic Model Merging, Differentiable Rank Selection, Low-Rank Decomposition, Data-Free Reconstruction, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/](https://en.papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/)  
 
 ## TL;DR
 Addressing the severe parameter imbalance between shared and expert components in dynamic model merging, DiDi-Merging jointly optimizes low-rank capacities via differentiable continuous rank selection followed by data-free parameter-space refinement, matching independent fine-tuning accuracy with an ultra-compact 1.24x backbone storage footprint.

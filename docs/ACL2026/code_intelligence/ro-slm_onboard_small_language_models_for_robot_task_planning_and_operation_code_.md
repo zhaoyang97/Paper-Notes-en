@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f585eb7d5e391c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ro-SLM: Onboard Small Language Models for Robot Task Planning and Operation Code Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2604.10929](https://arxiv.org/abs/2604.10929)  
 **Code**: https://github.com/ai-uavsec/Ro-SLM  
 **Area**: Code Intelligence  
-**Keywords**: Small Language Models, Robot Planning, Code Generation, Knowledge Distillation, Edge Deployment
+**Keywords**: Small Language Models, Robot Planning, Code Generation, Knowledge Distillation, Edge Deployment  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/](https://en.papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/)  
 
 ## TL;DR
 Ro-SLM utilizes LLMs to synthesize and verify robot task-code data, followed by SFT and GRPO optimization of Llama-3.1-8B using LLM rewards. This allows the small model to approach the planning and operation code generation capabilities of cloud-based LLMs for UAV and ground vehicle tasks.

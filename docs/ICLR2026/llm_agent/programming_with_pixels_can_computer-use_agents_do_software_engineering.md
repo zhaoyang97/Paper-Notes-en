@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37353ac464755237
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Programming with Pixels: Can Computer-Use Agents do Software Engineering?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9N4Ps9Psfr](https://openreview.net/forum?id=9N4Ps9Psfr)  
 **Code**: https://programmingwithpixels.com  
 **Area**: Agent / Computer-Use Agents / Software Engineering Evaluation  
-**Keywords**: Computer-Use Agents, IDE environments, software engineering, visual grounding, benchmark
+**Keywords**: Computer-Use Agents, IDE environments, software engineering, visual grounding, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/](https://en.papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/)  
 
 ## TL;DR
 The authors constructed PwP (Programming with Pixels), the first "computer-use" environment for software engineering where agents operate VSCode via keyboard/mouse by viewing the screen like humans, and the accompanying 15-task benchmark, PwP-Bench. Systematic evaluation reveals that general Computer-Use Agents (CUA) using pure vision achieve only 22.9% accuracy, significantly underperforming specialized SWE agents; however, providing them with just two text APIs (file editing + bash) jumps accuracy to 50.7%, nearing specialized agents. This indicates the bottleneck is not coding ability, but poor visual grounding and failure to utilize existing IDE tools.

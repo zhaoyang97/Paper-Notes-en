@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c47780be182dc73a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeFlow: A Self-Supervised Scene Flow Method in Autonomous Driving
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.01702](https://arxiv.org/abs/2407.01702)  
 **Code**: [https://github.com/KTH-RPL/SeFlow](https://github.com/KTH-RPL/SeFlow)  
 **Area**: Autonomous Driving  
-**Keywords**: Scene Flow, Self-Supervised Learning, Point Cloud, Dynamic Awareness, Autonomous Driving
+**Keywords**: Scene Flow, Self-Supervised Learning, Point Cloud, Dynamic Awareness, Autonomous Driving  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/](https://en.papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/)  
 
 ## TL;DR
 SeFlow proposes integrating traditional ray-casting-based dynamic point classification into a self-supervised scene flow learning pipeline. By utilizing tailored dynamic/static loss functions and a cluster-based object-level motion consistency constraint, it achieves state-of-the-art (SOTA) self-supervised scene flow performance on Argoverse 2 and Waymo at real-time speeds (48ms/frame), even outperforming some supervised methods.

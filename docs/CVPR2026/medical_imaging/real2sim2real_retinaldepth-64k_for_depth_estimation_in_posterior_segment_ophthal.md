@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62e8815efc18c4be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/real2sim2real_retinaldepth-64k_for_depth_estimation_in_posterior_segment_ophthal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/real2sim2real_retinaldepth-64k_for_depth_estimation_in_posterior_segment_ophthal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real2Sim2Real: RetinalDepth-64K for Depth Estimation in Posterior Segment Ophthalmic Surgery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_Real2Sim2Real_RetinalDepth-64K_for_Depth_Estimation_in_Posterior_Segment_Ophthalmic_Surgery_CVPR_2026_paper.html)  
 **Code**: Project Page https://retinaldepth.github.io/  
 **Area**: Medical Image / Depth Estimation / Synthetic Dataset  
-**Keywords**: Ophthalmic Surgery, Depth Estimation, Synthetic Data, Sim2Real, Temporal Consistency
+**Keywords**: Ophthalmic Surgery, Depth Estimation, Synthetic Data, Sim2Real, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/real2sim2real_retinaldepth-64k_for_depth_estimation_in_posterior_segment_ophthal/](https://en.papernotes.org/CVPR2026/medical_imaging/real2sim2real_retinaldepth-64k_for_depth_estimation_in_posterior_segment_ophthal/)  
 
 ## TL;DR
 To address the lack of ground truth depth data in fundus (posterior segment) microsurgery, the authors developed a Real2Sim2Real pipeline using Blender to construct RetinalDepth, the first synthetic depth dataset for posterior ophthalmic surgery (44,800 stereo pairs, 896 scenes, with pixel-level depth/normals/instrument segmentation/camera parameters). They also proposed the Temporal Depth Variance (TDV) metric to measure inter-frame stability of video depth, demonstrating that fine-tuning on this data significantly improves the generalization of monocular, stereo, and video depth models in real fundus surgical scenarios.

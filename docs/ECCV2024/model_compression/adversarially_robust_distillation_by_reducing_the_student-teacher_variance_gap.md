@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 1e38b84de4e981cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarially Robust Distillation by Reducing the Student-Teacher Variance Gap
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Adversarial Robustness, Knowledge Distillation, Feature Variance, Covariance Alignment, Model Compression
+**Keywords**: Adversarial Robustness, Knowledge Distillation, Feature Variance, Covariance Alignment, Model Compression  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/](https://en.papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8ccf5533a8a1826
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/pid-controlled_langevin_dynamics_for_faster_sampling_of_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/pid-controlled_langevin_dynamics_for_faster_sampling_of_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PID-controlled Langevin Dynamics for Faster Sampling of Generative Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.12603](https://arxiv.org/abs/2511.12603)  
 **Code**: [GitHub](https://github.com/tsinghua-fib-lab/PIDLD)  
 **Area**: Diffusion Models / Sampling Acceleration
-**Keywords**: Langevin Dynamics, PID Control, Sampling Acceleration, Energy-Based Models, Training-Free
+**Keywords**: Langevin Dynamics, PID Control, Sampling Acceleration, Energy-Based Models, Training-Free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/pid-controlled_langevin_dynamics_for_faster_sampling_of_generative_models/](https://en.papernotes.org/NeurIPS2025/image_generation/pid-controlled_langevin_dynamics_for_faster_sampling_of_generative_models/)  
 
 ## TL;DR
 

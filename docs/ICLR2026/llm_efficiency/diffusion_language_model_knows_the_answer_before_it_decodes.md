@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7529934375cf855
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Language Models Know the Answer Before Decoding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g88nt4ieTG](https://openreview.net/forum?id=g88nt4ieTG)  
 **Code**: https://github.com/pixeli99/Prophet  
 **Area**: LLM Efficiency  
-**Keywords**: Diffusion Language Models, Inference Acceleration, Early-Submission Decoding, Confidence, Training-free
+**Keywords**: Diffusion Language Models, Inference Acceleration, Early-Submission Decoding, Confidence, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/](https://en.papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/)  
 
 ## TL;DR
 Diffusion Language Models (DLMs) often internally determine the correct answer mid-way through decoding. Based on this, this paper proposes Prophet, a training-free decoding paradigm that uses the "logit gap between the top-2 candidate tokens" to judge answer convergence. Once converged, it fills all remaining positions in a single step (Early-Submission Decoding), reducing decoding steps by up to 3.4$\times$ on LLaDA-8B / Dream-7B with almost no loss in accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8f045ab10f6a7c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/) for clean math rendering, diagrams, and cross-venue search.
+
 # GiT: Towards Generalist Vision Transformer through Universal Language Interface
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.09394](https://arxiv.org/abs/2403.09394)  
 **Code**: [https://github.com/Haiyang-W/GiT](https://github.com/Haiyang-W/GiT)  
 **Area**: Semantic Segmentation / Multi-Task Vision Modeling  
-**Keywords**: generalist vision model, universal language interface, multi-task learning, ViT, auto-regressive
+**Keywords**: generalist vision model, universal language interface, multi-task learning, ViT, auto-regressive  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/](https://en.papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/)  
 
 ## TL;DR
 The GiT framework is proposed, which unifies five major vision tasks—image captioning, object detection, instance segmentation, semantic segmentation, and visual grounding—into autoregressive sequence generation through a universal language interface. Using only a pure ViT (without any task-specific modules), it achieves multi-task joint training where tasks mutually enhance each other.

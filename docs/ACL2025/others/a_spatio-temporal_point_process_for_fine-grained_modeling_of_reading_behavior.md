@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 769fb7c68317c680
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Spatio-Temporal Point Process for Fine-Grained Modeling of Reading Behavior
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.19999](https://arxiv.org/abs/2506.19999)  
 **Code**: [GitHub](https://github.com/rycolab/spatio-temporal-reading)  
 **Area**: Computational Psycholinguistics / NLP Understanding  
-**Keywords**: Eye-tracking, Hawkes process, Spatio-temporal point process, surprisal theory, Reading behavior modeling
+**Keywords**: Eye-tracking, Hawkes process, Spatio-temporal point process, surprisal theory, Reading behavior modeling  
+**Web**: [https://en.papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/](https://en.papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/)  
 
 ## TL;DR
 

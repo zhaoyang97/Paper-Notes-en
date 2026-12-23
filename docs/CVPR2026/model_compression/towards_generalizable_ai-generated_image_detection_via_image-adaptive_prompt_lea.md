@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 932ccca4ccd13033
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Generalizable AI-Generated Image Detection via Image-Adaptive Prompt Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.01603](https://arxiv.org/abs/2508.01603)  
 **Code**: Yes  
 **Area**: Model Compression  
-**Keywords**: AI-Generated Image Detection, Prompt Learning, Test-Time Adaptation, CLIP, Forgery Detection
+**Keywords**: AI-Generated Image Detection, Prompt Learning, Test-Time Adaptation, CLIP, Forgery Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/](https://en.papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/)  
 
 ## TL;DR
 

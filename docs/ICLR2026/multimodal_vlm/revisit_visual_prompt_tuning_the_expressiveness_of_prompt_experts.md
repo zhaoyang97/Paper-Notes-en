@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 964a77d74c4c659e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/revisit_visual_prompt_tuning_the_expressiveness_of_prompt_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/revisit_visual_prompt_tuning_the_expressiveness_of_prompt_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisit Visual Prompt Tuning: The Expressiveness of Prompt Experts
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 964a77d74c4c659e
 **Code**: [GitHub](https://github.com/Minhchuyentoancbn/VAPT)  
 **Area**: Multi-modal/Vision-Language Models  
 **Keywords**: Visual Prompt Tuning, Mixture-of-Experts, Parameter-Efficient Fine-Tuning, Vision Transformer, Adaptive Prompting  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/revisit_visual_prompt_tuning_the_expressiveness_of_prompt_experts/](https://en.papernotes.org/ICLR2026/multimodal_vlm/revisit_visual_prompt_tuning_the_expressiveness_of_prompt_experts/)  
 
 ## TL;DR
 

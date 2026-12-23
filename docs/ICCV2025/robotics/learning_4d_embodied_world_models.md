@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 3fd41ff645b707a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/learning_4d_embodied_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/learning_4d_embodied_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TesserAct: Learning 4D Embodied World Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.20995](https://arxiv.org/abs/2504.20995)  
 **Area**: Robotics
-**Keywords**: 4D world model, embodied intelligence, video diffusion model, RGB-DN, joint depth-normal prediction, robot planning
+**Keywords**: 4D world model, embodied intelligence, video diffusion model, RGB-DN, joint depth-normal prediction, robot planning  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/learning_4d_embodied_world_models/](https://en.papernotes.org/ICCV2025/robotics/learning_4d_embodied_world_models/)  
 
 ## TL;DR
 

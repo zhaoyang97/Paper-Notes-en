@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 1e03f2d0211edf7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Generalized Schrödinger Bridge via Sparse Variational Gaussian Processes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3a2QuEzveq](https://openreview.net/forum?id=3a2QuEzveq)  
 **Code**: None  
 **Area**: Generative Modeling / Probabilistic Inference / Schrödinger Bridge  
-**Keywords**: Generalized Schrödinger Bridge, Sparse Variational Gaussian Processes, Conditional Stochastic Optimal Control, Robust Path Modeling, Bayesian Inference
+**Keywords**: Generalized Schrödinger Bridge, Sparse Variational Gaussian Processes, Conditional Stochastic Optimal Control, Robust Path Modeling, Bayesian Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/](https://en.papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/)  
 
 ## TL;DR
 To address the issue of noisy stage costs in Generalized Schrödinger Bridge (GSB), this paper transforms the deterministic "pinned marginal path" optimization in GSBM into Bayesian inference. By imposing Gaussian Process (GP) priors on the mean and standard deviation functions of the path and treating the CondSOC objective as a (noisy) likelihood, the posterior path is inferred via sparse variational free energy. This approach yields solutions more robust than GSBM in noisy crowd navigation and image translation tasks.

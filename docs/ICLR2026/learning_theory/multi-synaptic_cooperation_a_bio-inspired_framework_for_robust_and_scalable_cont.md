@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 37fbf4cc4b834e56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Synaptic Cooperation: A Bio-Inspired Framework for Robust and Scalable Continual Learning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 37fbf4cc4b834e56
 **Code**: To be confirmed  
 **Area**: Continual Learning / Brain-inspired Computing / Catastrophic Forgetting  
 **Keywords**: Continual Learning, Multi-Synaptic Cooperation, Eligibility Trace, Synaptic Plasticity, SNN, Catastrophic Forgetting, Task Order Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/](https://en.papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/)  
 
 ## TL;DR
 Inspired by the biological observation that multiple parallel synapses exist between a single axon-dendrite pair, this paper proposes MSCN. It enhances representation capacity within a **fixed network structure** by using multiple parallel synapses and modulates synaptic plasticity via local activity based on eligibility traces. This approach alleviates catastrophic forgetting without dynamic expansion and significantly improves robustness to task order.

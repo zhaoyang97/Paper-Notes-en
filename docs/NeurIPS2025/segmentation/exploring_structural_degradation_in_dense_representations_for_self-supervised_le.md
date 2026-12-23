@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1956576c70f96513
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/exploring_structural_degradation_in_dense_representations_for_self-supervised_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/exploring_structural_degradation_in_dense_representations_for_self-supervised_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Structural Degradation in Dense Representations for Self-supervised Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17299](https://arxiv.org/abs/2510.17299)  
 **Code**: [GitHub](https://github.com/EldercatSAM/SSL-Degradation)  
 **Area**: Image Segmentation
-**Keywords**: Self-supervised Learning, Dense Representations, Performance Degradation, Model Selection, Regularization
+**Keywords**: Self-supervised Learning, Dense Representations, Performance Degradation, Model Selection, Regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/exploring_structural_degradation_in_dense_representations_for_self-supervised_le/](https://en.papernotes.org/NeurIPS2025/segmentation/exploring_structural_degradation_in_dense_representations_for_self-supervised_le/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cb204c77594803a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianImage: 1000 FPS Image Representation and Compression by 2D Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.08551](https://arxiv.org/abs/2403.08551)  
 **Code**: [https://github.com/Xinjie-Q/GaussianImage](https://github.com/Xinjie-Q/GaussianImage)  
 **Area**: Image Restoration  
-**Keywords**: 2D Gaussian Splatting, Image Representation, Image Compression, Vector Quantization, Fast Rendering
+**Keywords**: 2D Gaussian Splatting, Image Representation, Image Compression, Vector Quantization, Fast Rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/](https://en.papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/)  
 
 ## TL;DR
 

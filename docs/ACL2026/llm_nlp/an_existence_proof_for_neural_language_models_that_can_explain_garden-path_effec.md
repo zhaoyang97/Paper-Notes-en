@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93446161249fd1c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Existence Proof for Neural Language Models That Can Explain Garden-Path Effects via Surprisal
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18293](https://arxiv.org/abs/2604.18293)  
 **Code**: [github](https://github.com/osekilab/RE-GPE)  
 **Area**: LLM/NLP  
-**Keywords**: Surprisal Theory, Garden-Path Effects, Human Reading Times, LM Fine-tuning, Psycholinguistics
+**Keywords**: Surprisal Theory, Garden-Path Effects, Human Reading Times, LM Fine-tuning, Psycholinguistics  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/](https://en.papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/)  
 
 ## TL;DR
 

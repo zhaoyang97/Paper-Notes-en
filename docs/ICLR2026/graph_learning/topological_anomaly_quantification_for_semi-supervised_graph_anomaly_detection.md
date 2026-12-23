@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f3c962b615474a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/topological_anomaly_quantification_for_semi-supervised_graph_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/topological_anomaly_quantification_for_semi-supervised_graph_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topological Anomaly Quantification for Semi-Supervised Graph Anomaly Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZURYrJgigi](https://openreview.net/forum?id=ZURYrJgigi)  
 **Code**: https://github.com/TingGuo301/TAQ-GAD  
 **Area**: Graph Anomaly Detection / Semi-Supervised Learning / Graph Neural Networks  
-**Keywords**: Graph Anomaly Detection, Semi-Supervised, Pseudo-Anomaly Generation, Topological Quantification, Graph Augmentation
+**Keywords**: Graph Anomaly Detection, Semi-Supervised, Pseudo-Anomaly Generation, Topological Quantification, Graph Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/topological_anomaly_quantification_for_semi-supervised_graph_anomaly_detection/](https://en.papernotes.org/ICLR2026/graph_learning/topological_anomaly_quantification_for_semi-supervised_graph_anomaly_detection/)  
 
 ## TL;DR
 Aiming at semi-supervised graph anomaly detection with "only normal node labels," TAQ-GAD quantifies the "anomaly degree" of each labeled normal node using two pure topological indicators (Boundary Score NBS + Isolation Score PIS). It filters high-quality pseudo-anomaly nodes and utilizes a Topological Anomaly Enhancement (TAE) module to generate virtual anomaly centers and reconnect graph structures. The model is jointly trained on the augmented graph, consistently outperforming SOTAs like GGAD across 6 datasets.

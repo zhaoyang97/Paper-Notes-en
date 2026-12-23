@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 52d363d38a673b53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curvature-Aware Captioning: Leveraging Geodesic Attention for 3D Scene Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 52d363d38a673b53
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 3D Dense Captioning, Geodesic Attention, Oblique Manifold, Lorentz Hyperbolic Space, Non-Euclidean Geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/](https://en.papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/)  
 
 ## TL;DR
 To address the conflicting geometric space requirements of "precise localization" and "hierarchical semantics" in 3D dense captioning, this paper introduces a multi-stage non-Euclidean geodesic attention mechanism. The encoder performs localization on the Oblique manifold, while the decoder constructs semantic hierarchies in Lorentz hyperbolic space, upgrading the Vote2Cap-DETR++ framework to the CAC framework. It achieves new SOTA CIDEr@0.5 results on ScanRefer and Nr3D.

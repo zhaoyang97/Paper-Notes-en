@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b351833a2f08233c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # URDF-Anything: Constructing Articulated Objects with 3D Multimodal Language Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00940](https://arxiv.org/abs/2511.00940)  
 **Code**: [Project Page](https://lzvsdy.github.io/URDF-Anything/)  
 **Area**: Robotics  
-**Keywords**: Articulated Object Reconstruction, URDF, 3D Multimodal Large Language Model, Digital Twin, Robot Simulation
+**Keywords**: Articulated Object Reconstruction, URDF, 3D Multimodal Large Language Model, Digital Twin, Robot Simulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/](https://en.papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/)  
 
 ## TL;DR
 This paper proposes URDF-Anything, the first end-to-end articulated object reconstruction framework based on a 3D Multimodal Large Language Model (MLLM). By introducing a [SEG] token mechanism, the framework jointly predicts geometric segmentation and kinematic parameters, achieving state-of-the-art performance in segmentation accuracy (mIoU +17%), parameter error (−29%), and physical executability (surpassing baselines by 50%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4475af3b2318133
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simulation-Based Inference for Neutrino Interaction Model Parameter Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07454](https://arxiv.org/abs/2510.07454)  
 **Code**: [GitHub](https://github.com/karlaTame/Neutrino_SBI/) (open source)  
 **Area**: Physics
-**Keywords**: simulation-based inference, neutrino scattering, neural posterior estimation, GENIE, parameter tuning
+**Keywords**: simulation-based inference, neutrino scattering, neural posterior estimation, GENIE, parameter tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning/](https://en.papernotes.org/NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning/)  
 
 ## TL;DR
 This work presents the first application of simulation-based inference (SBI) to neutrino interaction model parameter tuning. Using neural posterior estimation (NPE), the method learns the posterior distribution of 4 physical parameters from 200K GENIE-simulated 58-bin histograms, and accurately recovers the ground-truth parameter values on mock data from the MicroBooNE Tune.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6bcd2dbc4ffb61f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/) for clean math rendering, diagrams, and cross-venue search.
+
 # CROWn: A Unified 3D Medical Segmentation Framework Integrating Anti-Aliased Downsampling and Phase-Calibrated Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_CROWn_A_Unified_Framework_for_Anti-Aliased_Downsampling_and_Phase-Calibrated_Fusion_CVPR_2026_paper.html)  
 **Code**: https://github.com/IMOP-lab/CROWn  
 **Area**: Medical Imaging  
-**Keywords**: 3D Medical Segmentation, Anti-Aliased Downsampling, Polyphase Analysis, Phase Calibration, Skip Connection Fusion
+**Keywords**: 3D Medical Segmentation, Anti-Aliased Downsampling, Polyphase Analysis, Phase Calibration, Skip Connection Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/](https://en.papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/)  
 
 ## TL;DR
 CROWn integrates sampling theory into the two most information-prone stages of U-shaped segmentation networks—downsampling and skip connection fusion: using µPCAD for "pooling query × wavelet subband value" co-attention with explicit anti-aliasing low-pass filtering during extraction, and OCF to decompose high-resolution skip connections into eight phase cosets followed by phase attention and edge-gated alignment. It achieves comprehensive SOTA in IoU/Dice across 15 CT/MRI/OCT datasets with only 23.78M parameters.

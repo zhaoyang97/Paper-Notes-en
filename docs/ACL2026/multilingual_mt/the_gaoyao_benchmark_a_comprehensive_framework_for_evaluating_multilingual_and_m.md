@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b754649bc84ec111
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # The GaoYao Benchmark: A Comprehensive Framework for Evaluating Multilingual and Multicultural Abilities of Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.20225](https://arxiv.org/abs/2604.20225)  
 **Code**: [github.com/lunyiliu/GaoYao](https://github.com/lunyiliu/GaoYao)  
 **Area**: Human Understanding / Multilingual Evaluation  
-**Keywords**: Multilingual Benchmark, Multicultural Evaluation, LLM Evaluation, Linguistic Fairness, Cultural Understanding
+**Keywords**: Multilingual Benchmark, Multicultural Evaluation, LLM Evaluation, Linguistic Fairness, Cultural Understanding  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/](https://en.papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/)  
 
 ## TL;DR
 This paper introduces the GaoYao benchmark, featuring 182.3K samples across 26 languages and 51 countries/regions. Utilizing a three-tier cultural evaluation framework (General Multilingual / Cross-cultural / Mono-cultural) and nine cognitive sub-layers, it combines human-localized subjective test sets with the expert-verified cross-cultural synthetic dataset SuperBLEnD to deeply diagnose the multilingual capabilities of over 20 flagship and compact LLMs, revealing significant geo-digital divides and task capability stratification.

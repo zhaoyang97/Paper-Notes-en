@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ded627353c685913
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/matching_every_pair_to_track_every_point_pairformer_for_all-pairs_tracking_and_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/matching_every_pair_to_track_every_point_pairformer_for_all-pairs_tracking_and_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matching Every Pair to Track Every Point: PairFormer for All-Pairs Tracking and Video Trajectory Fields
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Matching_Every_Pair_to_Track_Every_Point_PairFormer_for_All-Pairs_CVPR_2026_paper.html)  
 **Code**: Pending Release (The paper states it will be released upon publication)  
 **Area**: Video Understanding / Point Tracking  
-**Keywords**: All-Pairs Tracking, Point Tracking TAP, Trajectory Fields, Feed-forward Transformer, Synthetic Data
+**Keywords**: All-Pairs Tracking, Point Tracking TAP, Trajectory Fields, Feed-forward Transformer, Synthetic Data  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/matching_every_pair_to_track_every_point_pairformer_for_all-pairs_tracking_and_v/](https://en.papernotes.org/CVPR2026/video_understanding/matching_every_pair_to_track_every_point_pairformer_for_all-pairs_tracking_and_v/)  
 
 ## TL;DR
 PairFormer upgrades video motion modeling from "tracking a few query points" to "predicting dense displacement and visibility fields for every frame pair" (All-Pairs Tracking, APT). Using a feed-forward Transformer (Spatio-temporal encoder + CorrBank + Broadcast Motion Mixer + Trajectory Field Decoder), it outputs sequence-consistent dense trajectory fields in a single forward pass. Accompanied by the PAIRender synthetic data platform providing all-to-all supervision and benchmarks, it achieves SOTA on APT-Bench and competitiveness on standard TAP benchmarks.

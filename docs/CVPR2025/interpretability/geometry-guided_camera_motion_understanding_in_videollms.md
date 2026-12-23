@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 465bb473bd0a08c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/geometry-guided_camera_motion_understanding_in_videollms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/geometry-guided_camera_motion_understanding_in_videollms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Guided Camera Motion Understanding in VideoLLMs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13119](https://arxiv.org/abs/2603.13119)  
 **Code**: To be confirmed  
 **Area**: Interpretability  
-**Keywords**: camera motion, VideoLLM, 3D foundation model, structured prompting, VGGT
+**Keywords**: camera motion, VideoLLM, 3D foundation model, structured prompting, VGGT  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/geometry-guided_camera_motion_understanding_in_videollms/](https://en.papernotes.org/CVPR2025/interpretability/geometry-guided_camera_motion_understanding_in_videollms/)  
 
 ## TL;DR
 

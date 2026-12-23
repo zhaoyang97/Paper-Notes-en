@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3feca989b05813ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Coherent Representations: A Topological Approach to Interpretability
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02841](https://arxiv.org/abs/2606.02841)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Topological Data Analysis / Representation Learning  
-**Keywords**: coherence, Vietoris-Rips, Fréchet variance, barycentric map, SAE alternative
+**Keywords**: coherence, Vietoris-Rips, Fréchet variance, barycentric map, SAE alternative  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/](https://en.papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/)  
 
 ## TL;DR
 This paper introduces **coherence**, a geometric property inspired by neural coding that requires rows and columns of the sample-feature matrix to be topologically interleaved under Vietoris-Rips filtration. By providing a differentiable `Coh` loss, the method achieves topologically aligned and semantically readable features on autoencoders and BERT token embeddings, significantly outperforming $L^1$ sparsity.

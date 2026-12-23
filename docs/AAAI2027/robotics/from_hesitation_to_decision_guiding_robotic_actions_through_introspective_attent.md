@@ -12,6 +12,9 @@ tags:
 content_hash: b7543e77a3c05e8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/from_hesitation_to_decision_guiding_robotic_actions_through_introspective_attent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/from_hesitation_to_decision_guiding_robotic_actions_through_introspective_attent/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: b7543e77a3c05e8c
 **Code**: [https://github.com/Victor287-gif/IAG](https://github.com/Victor287-gif/IAG)  
 **Area**: Robotics  
 **Keywords**: Vision-language-action model, robotic manipulation, inference-time guidance, attention entropy, cross-step consistency  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/from_hesitation_to_decision_guiding_robotic_actions_through_introspective_attent/](https://en.papernotes.org/AAAI2027/robotics/from_hesitation_to_decision_guiding_robotic_actions_through_introspective_attent/)  
 
 ## TL;DR
 

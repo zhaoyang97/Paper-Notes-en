@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec130f2e8510638d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/computational_biology/chemamp_amplified_chemistry_tools_via_composable_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/computational_biology/chemamp_amplified_chemistry_tools_via_composable_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChemAmp: Amplified Chemistry Tools via Composable Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2505.21569](https://arxiv.org/abs/2505.21569)  
 **Code**: [GitHub](https://github.com/Chang-pw/ChemAmp)  
 **Area**: AI for Science/Chemistry  
-**Keywords**: Tool Amplification, Composable Agents, Chemistry AI, Multi-agent Systems, Hierarchical Composition
+**Keywords**: Tool Amplification, Composable Agents, Chemistry AI, Multi-agent Systems, Hierarchical Composition  
+**Web**: [https://en.papernotes.org/ACL2026/computational_biology/chemamp_amplified_chemistry_tools_via_composable_agents/](https://en.papernotes.org/ACL2026/computational_biology/chemamp_amplified_chemistry_tools_via_composable_agents/)  
 
 ## TL;DR
 

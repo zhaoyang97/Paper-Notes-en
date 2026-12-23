@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d846150a1ef5e8ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cfg-ctrl_control-based_classifier-free_diffusion_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cfg-ctrl_control-based_classifier-free_diffusion_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # CFG-Ctrl: Control-Based Classifier-Free Diffusion Guidance
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.03281](https://arxiv.org/abs/2603.03281)  
 **Code**: [Project Page](https://hanyang-21.github.io/CFG-Ctrl)  
 **Area**: Image Generation  
-**Keywords**: Classifier-Free Guidance, Control Theory, Sliding Mode Control, Flow Matching, Text-to-Image Generation
+**Keywords**: Classifier-Free Guidance, Control Theory, Sliding Mode Control, Flow Matching, Text-to-Image Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cfg-ctrl_control-based_classifier-free_diffusion_guidance/](https://en.papernotes.org/CVPR2026/image_generation/cfg-ctrl_control-based_classifier-free_diffusion_guidance/)  
 
 ## TL;DR
 

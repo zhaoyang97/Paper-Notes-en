@@ -15,13 +15,17 @@ content_hash: 4647a95d466b204d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tokens Change, Structure Endures: Spectral Watermarking for Generated Speech
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33774](https://arxiv.org/abs/2609.33774)  
 **OpenReview**: [https://openreview.net/forum?id=XhaJ9V3HhQ](https://openreview.net/forum?id=XhaJ9V3HhQ)  
 **Area**: AIGC Detection  
-**Keywords**: speech watermarking, generated audio provenance, graph Laplacian spectral basis, neural audio codecs, retokenization robustness
+**Keywords**: speech watermarking, generated audio provenance, graph Laplacian spectral basis, neural audio codecs, retokenization robustness  
+**Web**: [https://en.papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/](https://en.papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/)  
 
 ## TL;DR
 Redwing is a training-free generation-time watermark for speech language models that constructs a smooth spectral basis from codec retokenization substitution graphs and jointly optimizes decoupled, amplitude-bounded embedding and detection functions, raising Moshi's detection TPR after eight Mimi resynthesis passes from 8.3% (KGW) to 80.7% at a calibrated 1% FPR.

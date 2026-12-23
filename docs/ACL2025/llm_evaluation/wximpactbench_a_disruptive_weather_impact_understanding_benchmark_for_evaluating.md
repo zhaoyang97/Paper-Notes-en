@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: f0943065322b5d4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/wximpactbench_a_disruptive_weather_impact_understanding_benchmark_for_evaluating/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/wximpactbench_a_disruptive_weather_impact_understanding_benchmark_for_evaluating/) for clean math rendering, diagrams, and cross-venue search.
+
 # WXImpactBench: A Disruptive Weather Impact Understanding Benchmark for Evaluating Large Language Models
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: f0943065322b5d4e
 **Code**: [GitHub](https://github.com/Michaelyya/WXImpactBench)  
 **Area**: LLM Evaluation  
 **Keywords**: benchmark, weather impact, LLM evaluation, multi-label classification, question answering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/wximpactbench_a_disruptive_weather_impact_understanding_benchmark_for_evaluating/](https://en.papernotes.org/ACL2025/llm_evaluation/wximpactbench_a_disruptive_weather_impact_understanding_benchmark_for_evaluating/)  
 
 ## TL;DR
 

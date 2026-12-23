@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7d1cf2dcf580465
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Past To Path: Masked History Learning for Next-Item Prediction in Generative Recommendation
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.23649](https://arxiv.org/abs/2509.23649)  
 **Code**: [GitHub](https://github.com/CQU-MM-Intelligent-Lab/MHL)  
 **Area**: Image Generation  
-**Keywords**: Generative Recommendation, Masked History Learning, Entropy-guided, Curriculum Learning, Sequential Recommendation
+**Keywords**: Generative Recommendation, Masked History Learning, Entropy-guided, Curriculum Learning, Sequential Recommendation  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/](https://en.papernotes.org/ACL2026/recommender/from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/)  
 
 ## TL;DR
 

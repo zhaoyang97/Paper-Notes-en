@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9272536065a9708a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/logcd_local-to-global_consistency_distillation_for_few-step_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/logcd_local-to-global_consistency_distillation_for_few-step_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LogCD: Local-to-global Consistency Distillation for Few-step Image Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9272536065a9708a
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Diffusion Acceleration, Consistency Distillation, Few-step Sampling, Image-free Distillation, SDXL/FLUX  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/logcd_local-to-global_consistency_distillation_for_few-step_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/logcd_local-to-global_consistency_distillation_for_few-step_image_generation/)  
 
 ## TL;DR
 LogCD utilizes a two-stage "local-to-global" consistency distillation to compress large diffusion/rectified flow models (e.g., SDXL / FLUX.1-dev) into unified 2–4 step sampling models. Without requiring any training images, it enables SDXL to achieve a 33.5 CLIP score in 3-step sampling with only 70 A100 hours, approaching the performance of the 25-step teacher model.

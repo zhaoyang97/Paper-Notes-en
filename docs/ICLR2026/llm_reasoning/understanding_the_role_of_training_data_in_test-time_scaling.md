@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c2cae03a97db93e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Role of Training Data in Test-Time Scaling
 
 **Conference**: ICLR2026  
 **arXiv**: [2510.03605](https://arxiv.org/abs/2510.03605)  
 **Code**: None  
 **Area**: LLM Inference  
-**Keywords**: Test-time scaling, chain-of-thought, in-context learning, task hardness, overthinking, training data selection
+**Keywords**: Test-time scaling, chain-of-thought, in-context learning, task hardness, overthinking, training data selection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/](https://en.papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/)  
 
 ## TL;DR
 The paper provides a theoretical analysis of how training data attributes influence test-time scaling performance. It proves that CoT reasoning is equivalent to pseudo-Newton iterations, proposes a task hardness metric based on the minimum eigenvalue of feature covariance, reveals the mechanism behind the "overthinking" phenomenon where more computation degrades performance, and identifies the optimal task selection strategy for multi-task training—emphasizing that training sets should be diverse, relevant, and hard.

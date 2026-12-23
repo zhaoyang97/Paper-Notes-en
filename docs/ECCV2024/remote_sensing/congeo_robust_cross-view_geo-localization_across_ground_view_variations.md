@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70de7994d1fde1bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConGeo: Robust Cross-View Geo-Localization Across Ground View Variations
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.13965](https://arxiv.org/abs/2403.13965)  
 **Code**: [eceo-epfl/ConGeo](https://eceo-epfl.github.io/ConGeo/)  
 **Area**: Remote Sensing  
-**Keywords**: cross-view geo-localization, contrastive learning, orientation invariance, field of view, image retrieval
+**Keywords**: cross-view geo-localization, contrastive learning, orientation invariance, field of view, image retrieval  
+**Web**: [https://en.papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/](https://en.papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/)  
 
 ## TL;DR
 

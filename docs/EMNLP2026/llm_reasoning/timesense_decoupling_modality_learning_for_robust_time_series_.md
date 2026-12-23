@@ -15,6 +15,9 @@ date: 2026-11-10
 content_hash: 952ae23076468d15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeSense: Decoupling Modality Learning for Robust Time Series Reasoning
 
 **Conference**: EMNLP 2026  
@@ -22,6 +25,7 @@ content_hash: 952ae23076468d15
 **Code**: [https://github.com/NetManAIOps/TimeSense](https://github.com/NetManAIOps/TimeSense)  
 **Area**: LLM Reasoning  
 **Keywords**: Time Series Reasoning, Multimodal LLM, Modality Decoupling, Temporal Reconstruction, EvalTS Benchmark  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/](https://en.papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/)  
 
 ## TL;DR
 To resolve the multimodal imbalance and temporal degradation caused by text-dominated optimization in multimodal LLMs, TimeSense introduces a fusion-then-decoupling architecture that decouples temporal representations after cross-modal fusion and applies dense reconstruction supervision, substantially outperforming prior baselines across the newly introduced diagnostic benchmark EvalTS and multiple external benchmarks.

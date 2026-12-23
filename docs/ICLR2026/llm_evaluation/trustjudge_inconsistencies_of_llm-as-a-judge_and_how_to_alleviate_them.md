@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 334a07359c60b3f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrustJudge: Inconsistencies of LLM-as-a-Judge and How to Alleviate Them
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 334a07359c60b3f9
 **Code**: https://github.com/TrustJudge/TrustJudge  
 **Area**: LLM Evaluation / LLM-as-a-Judge  
 **Keywords**: LLM evaluation, scoring inconsistency, transitivity, probabilistic scoring, perplexity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/](https://en.papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/)  
 
 ## TL;DR
 TrustJudge systematically reveals two long-overlooked "self-contradictions" within the LLM-as-a-judge framework: conflicts between scoring and pairwise comparisons, and transitivity cycles in pairwise comparisons. By attributing root causes to information loss in discrete scoring and ambiguous ties, the authors introduce "distribution-sensitive scoring + likelihood-aware aggregation" to significantly reduce inconsistency rates without training while maintaining or improving evaluation accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6771b70f50629435
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Autoencoding Discrete Diffusion with Enhanced Dimensional Correlations Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yh7MV2V0ba](https://openreview.net/forum?id=yh7MV2V0ba)  
 **Code**: https://github.com/tyuxie/VADD  
 **Area**: Diffusion Models / Discrete Generation  
-**Keywords**: Discrete Diffusion, Masked Diffusion Models, VAE, Latent Variables, Dimensional Correlations
+**Keywords**: Discrete Diffusion, Masked Diffusion Models, VAE, Latent Variables, Dimensional Correlations  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/](https://en.papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/)  
 
 ## TL;DR
 To address the issue of sample corruption in Masked Diffusion Models (MDM) during few-step sampling caused by "independent prediction across dimensions," this paper proposes VADD. By introducing a Gaussian latent variable $z$ into the denoising distribution and jointly training the denoising and recognition models via a Variational Autoencoder (VAE) framework, it implicitly models inter-dimensional correlations. This significantly improves the sample quality of few-step generation while maintaining the same sampling overhead as standard MDM.

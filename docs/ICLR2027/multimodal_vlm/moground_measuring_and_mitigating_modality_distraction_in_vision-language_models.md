@@ -14,6 +14,9 @@ content_hash: 635ec99175efe52d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoGround: Measuring and Mitigating Modality Distraction in Vision-Language Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=aTR4IGyJOr](https://openreview.net/forum?id=aTR4IGyJOr)  
 **Code**: [https://github.com/LuckerZOfficiaL/Modality-Distraction](https://github.com/LuckerZOfficiaL/Modality-Distraction)  
 **Area**: Multimodal VLM  
-**Keywords**: modality distraction, modality grounding, vision-language models, weight-space robustness vector, multimodal benchmark
+**Keywords**: modality distraction, modality grounding, vision-language models, weight-space robustness vector, multimodal benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/](https://en.papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/)  
 
 ## TL;DR
 This paper introduces MoGround, a multi-domain vision-language dataset in which every question is verified to be answerable from exactly one modality, showing across seven open-source VLMs that distraction scales inversely with grounding strength ($r=-0.90$) and mitigating vision-side distraction by 29%–51% via a task-arithmetic weight-space robustness vector at an average cost of only 0.1 percentage points in general multimodal accuracy.

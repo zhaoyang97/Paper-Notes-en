@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a494ad6a0108d4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/personalized_benchmarking_evaluating_llms_by_individual_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/personalized_benchmarking_evaluating_llms_by_individual_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized Benchmarking: Evaluating LLMs by Individual Preferences
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18943](https://arxiv.org/abs/2604.18943)  
 **Code**: None  
 **Area**: LLM Evaluation / Personalized Recommendations  
-**Keywords**: Personalized Benchmarking, LLM Ranking, User Preference Heterogeneity, Bradley-Terry Model, Topic and Style Analysis
+**Keywords**: Personalized Benchmarking, LLM Ranking, User Preference Heterogeneity, Bradley-Terry Model, Topic and Style Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/personalized_benchmarking_evaluating_llms_by_individual_preferences/](https://en.papernotes.org/ACL2026/llm_evaluation/personalized_benchmarking_evaluating_llms_by_individual_preferences/)  
 
 ## TL;DR
 

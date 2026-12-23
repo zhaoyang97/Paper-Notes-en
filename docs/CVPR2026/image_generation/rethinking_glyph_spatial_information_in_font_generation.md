@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c656234bc78e969
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/rethinking_glyph_spatial_information_in_font_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/rethinking_glyph_spatial_information_in_font_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Glyph Spatial Information in Font Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_Rethinking_Glyph_Spatial_Information_in_Font_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/sp777g/GlyphSpatialNet (Available)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Few-shot Font Generation, Chinese Fonts, Spatial Information, Shape-Position Decoupling, Vectorization
+**Keywords**: Few-shot Font Generation, Chinese Fonts, Spatial Information, Shape-Position Decoupling, Vectorization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/rethinking_glyph_spatial_information_in_font_generation/](https://en.papernotes.org/CVPR2026/image_generation/rethinking_glyph_spatial_information_in_font_generation/)  
 
 ## TL;DR
 Addressing few-shot font generation (FFG), this paper points out that existing methods ignore "glyph spatial information" by destroying control point coordinates with distorted rendering in data pipelines and implicitly coupling "shape" and "position" in model optimization. It proposes a spatial-preserving rendering scheme, SPR (with an OFL Chinese font dataset and normalized metrics), to enable reversible mapping between raster and vector formats. Additionally, it designs the two-stage GlyphSpatialNet—incorporating shape-position decoupling (SPD), gradient broadcasting (GBM), and stylistic detail enhancement (SDE)—to explicitly model spatial transformations in pixel space, achieving new SOTA results on a unified benchmark without any component or stroke labels.

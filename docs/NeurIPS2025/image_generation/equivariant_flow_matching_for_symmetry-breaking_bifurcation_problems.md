@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 330cd2a5ec8c6a85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/equivariant_flow_matching_for_symmetry-breaking_bifurcation_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/equivariant_flow_matching_for_symmetry-breaking_bifurcation_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Equivariant Flow Matching for Symmetry-Breaking Bifurcation Problems
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.03340](https://arxiv.org/abs/2509.03340)  
 **Code**: [FHendriks11/bifurcationML](https://github.com/FHendriks11/bifurcationML/)  
 **Area**: Image Generation  
-**Keywords**: flow matching, equivariance, symmetry breaking, bifurcation, generative modeling
+**Keywords**: flow matching, equivariance, symmetry breaking, bifurcation, generative modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/equivariant_flow_matching_for_symmetry-breaking_bifurcation_problems/](https://en.papernotes.org/NeurIPS2025/image_generation/equivariant_flow_matching_for_symmetry-breaking_bifurcation_problems/)  
 
 ## TL;DR
 

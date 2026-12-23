@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e42b309a2e4ffb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/preventing_safety_drift_in_large_language_models_via_coupled_weight_and_activati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/preventing_safety_drift_in_large_language_models_via_coupled_weight_and_activati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preventing Safety Drift in Large Language Models via Coupled Weight and Activation Constraints
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12384](https://arxiv.org/abs/2604.12384)  
 **Code**: No public code  
 **Area**: Model Compression / LLM Safety  
-**Keywords**: safety drift, harmful fine-tuning, sparse autoencoder, weight subspace, activation constraints
+**Keywords**: safety drift, harmful fine-tuning, sparse autoencoder, weight subspace, activation constraints  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/preventing_safety_drift_in_large_language_models_via_coupled_weight_and_activati/](https://en.papernotes.org/ACL2026/llm_safety/preventing_safety_drift_in_large_language_models_via_coupled_weight_and_activati/)  
 
 ## TL;DR
 

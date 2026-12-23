@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc5c0cc3ac46b7b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/amodal3r_amodal_3d_reconstruction_from_occluded_2d_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/amodal3r_amodal_3d_reconstruction_from_occluded_2d_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Amodal3R: Amodal 3D Reconstruction from Occluded 2D Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.13439](https://arxiv.org/abs/2503.13439)  
 **Code**: [Project Page](https://sm0kywu.github.io/Amodal3R/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Amodal 3D Reconstruction, Occlusion-aware, diffusion model, Cross-Attention, TRELLIS
+**Keywords**: Amodal 3D Reconstruction, Occlusion-aware, diffusion model, Cross-Attention, TRELLIS  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/amodal3r_amodal_3d_reconstruction_from_occluded_2d_images/](https://en.papernotes.org/ICCV2025/3d_reconstruction/amodal3r_amodal_3d_reconstruction_from_occluded_2d_images/)  
 
 ## TL;DR
 This paper proposes Amodal3R, an end-to-end occlusion-aware 3D reconstruction model that introduces mask-weighted cross-attention and an occlusion-aware attention layer on top of TRELLIS, enabling direct reconstruction of complete 3D object geometry and appearance from partially occluded 2D images in the 3D latent space, substantially outperforming prior two-stage "2D completion → 3D reconstruction" pipelines.

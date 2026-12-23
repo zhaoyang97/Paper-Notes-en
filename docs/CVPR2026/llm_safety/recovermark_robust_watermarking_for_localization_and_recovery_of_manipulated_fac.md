@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 672034485153708a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/recovermark_robust_watermarking_for_localization_and_recovery_of_manipulated_fac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/recovermark_robust_watermarking_for_localization_and_recovery_of_manipulated_fac/) for clean math rendering, diagrams, and cross-venue search.
+
 # RecoverMark: Robust Watermarking for Localization and Recovery of Manipulated Faces
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20618](https://arxiv.org/abs/2602.20618)  
 **Code**: To be released (declared public upon acceptance)  
 **Area**: Safety  
-**Keywords**: Face Manipulation Detection, Robust Watermarking, Tamper Localization, Content Recovery, Copyright Verification
+**Keywords**: Face Manipulation Detection, Robust Watermarking, Tamper Localization, Content Recovery, Copyright Verification  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/recovermark_robust_watermarking_for_localization_and_recovery_of_manipulated_fac/](https://en.papernotes.org/CVPR2026/llm_safety/recovermark_robust_watermarking_for_localization_and_recovery_of_manipulated_fac/)  
 
 ## TL;DR
 

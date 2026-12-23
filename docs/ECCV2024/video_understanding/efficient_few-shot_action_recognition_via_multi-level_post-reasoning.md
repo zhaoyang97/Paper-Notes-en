@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8943de25dcedf03b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Few-Shot Action Recognition via Multi-Level Post-Reasoning
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/cong-wu/EMP-Net](https://github.com/cong-wu/EMP-Net)  
 **Area**: Video Understanding  
-**Keywords**: Few-Shot Action Recognition, CLIP, Post-Reasoning Mechanism, Multi-Level Representation, Efficient Fine-Tuning
+**Keywords**: Few-Shot Action Recognition, CLIP, Post-Reasoning Mechanism, Multi-Level Representation, Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/](https://en.papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/)  
 
 ## TL;DR
 

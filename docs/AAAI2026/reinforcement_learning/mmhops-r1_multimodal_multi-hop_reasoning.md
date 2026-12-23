@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 314861685496d38c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/mmhops-r1_multimodal_multi-hop_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/mmhops-r1_multimodal_multi-hop_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMhops-R1: Multimodal Multi-hop Reasoning
 
 **Conference**: AAAI 2026  
@@ -21,6 +24,7 @@ content_hash: 314861685496d38c
 **Code**: [https://github.com/taoszhang/MMhops-R1](https://github.com/taoszhang/MMhops-R1)  
 **Area**: Reinforcement Learning  
 **Keywords**: Multimodal multi-hop reasoning, reinforcement learning, retrieval-augmented generation, knowledge-based VQA, dynamic planning  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/mmhops-r1_multimodal_multi-hop_reasoning/](https://en.papernotes.org/AAAI2026/reinforcement_learning/mmhops-r1_multimodal_multi-hop_reasoning/)  
 
 ## TL;DR
 This paper proposes the MMhops benchmark (31K samples, 3–4 reasoning hops) and the MMhops-R1 framework, which trains MLLMs via reinforcement learning to autonomously plan reasoning paths and dynamically invoke image/text retrievers for multimodal multi-hop reasoning. A 7B model surpasses 72B baselines and existing mRAG methods.

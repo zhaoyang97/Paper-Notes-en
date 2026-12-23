@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e34bf58d25bb0236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Visual Genome
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.07643](https://arxiv.org/abs/2506.07643)  
 **Code**: [https://synthetic-visual-genome.github.io/](https://synthetic-visual-genome.github.io/)  
 **Area**: Computational Biology  
-**Keywords**: Scene Graph, Relational Reasoning, Synthetic Data, Self-Distillation, Referring Expression Comprehension
+**Keywords**: Scene Graph, Relational Reasoning, Synthetic Data, Self-Distillation, Referring Expression Comprehension  
+**Web**: [https://en.papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/](https://en.papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/)  
 
 ## TL;DR
 

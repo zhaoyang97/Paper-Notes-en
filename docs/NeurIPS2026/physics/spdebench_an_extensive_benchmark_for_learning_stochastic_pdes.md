@@ -13,12 +13,16 @@ tags:
   - "Benchmarking"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.18511](https://arxiv.org/abs/2505.18511)  
 **Area**: Physics-Informed ML  
-**Keywords**: Stochastic PDEs, Neural Operators, Singular SPDEs, Renormalization, Benchmarking
+**Keywords**: Stochastic PDEs, Neural Operators, Singular SPDEs, Renormalization, Benchmarking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/](https://en.papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/)  
 
 ## TL;DR
 Addressing the lack of unified benchmarks and controlled simulations for stochastic partial differential equations (SPDEs), SPDEBench introduces a rigorous testbed across 1D–3D regular and singular SPDEs with exact renormalization schemes, 7 evaluation metrics, and a renormalization-aware operator baseline (NSPDE-S).

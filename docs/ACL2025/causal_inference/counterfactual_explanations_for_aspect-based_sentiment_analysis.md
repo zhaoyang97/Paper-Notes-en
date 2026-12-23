@@ -14,11 +14,15 @@ date: 2026-05-08
 content_hash: 4a8eccc4524c62ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Explanations for Aspect-Based Sentiment Analysis
 
 **Conference**: ACL 2025  
 **Area**: Causal Inference  
-**Keywords**: Counterfactual Explanations, Aspect-Based Sentiment Analysis, Explainable AI, Causal Inference, Sentiment Polarity Flipping
+**Keywords**: Counterfactual Explanations, Aspect-Based Sentiment Analysis, Explainable AI, Causal Inference, Sentiment Polarity Flipping  
+**Web**: [https://en.papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/](https://en.papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/)  
 
 ## TL;DR
 This paper proposes a method for generating counterfactual explanations for aspect-based sentiment analysis (ABSA). By finding the minimal text edits that flip the sentiment polarity of a specific aspect, it provides intuitive causal explanations for ABSA model predictions.

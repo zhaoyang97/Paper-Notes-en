@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a0b827eaf92d797
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Empirical Power of Goodness-of-Fit Tests in Watermark Detection
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.03944](https://arxiv.org/abs/2510.03944)  
 **Code**: [GitHub](https://github.com/hwq0726/GoF-for-Watermark-Detection)  
 **Area**: AI Safety / LLM Watermarking
-**Keywords**: text watermark detection, goodness-of-fit tests, LLM watermarking, statistical hypothesis testing, robustness
+**Keywords**: text watermark detection, goodness-of-fit tests, LLM watermarking, statistical hypothesis testing, robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/)  
 
 ## TL;DR
 

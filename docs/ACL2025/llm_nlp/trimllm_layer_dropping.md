@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c7b6b2237ae56868
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/trimllm_layer_dropping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/trimllm_layer_dropping/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrimLLM: Progressive Layer Dropping for Domain-Specific LLMs
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: c7b6b2237ae56868
 **Code**: Not provided  
 **Area**: Multimodal VLM  
 **Keywords**: layer dropping, model compression, domain-specific LLM, layer-wise specialization, inference speedup  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/trimllm_layer_dropping/](https://en.papernotes.org/ACL2025/llm_nlp/trimllm_layer_dropping/)  
 
 ## TL;DR
 

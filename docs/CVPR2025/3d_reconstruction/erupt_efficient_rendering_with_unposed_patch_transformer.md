@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3034de4c8cf08dc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # ERUPT: Efficient Rendering with Unposed Patch Transformer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.24374](https://arxiv.org/abs/2503.24374)  
 **Code**: None (Dataset MSVS-1M provided)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Scene Representation, Unposed Rendering, Patch Decoder, Latent View Synthesis
+**Keywords**: Novel View Synthesis, Scene Representation, Unposed Rendering, Patch Decoder, Latent View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/](https://en.papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/)  
 
 ## TL;DR
 ERUPT proposes an efficient latent view synthesis model. By replacing pixel-level decoding with a patch-based decoder, incorporating learnable latent camera poses, and utilizing a frozen DINOv2 feature extractor, it achieves novel view synthesis at 600 fps using only 5 unposed images without requiring precise camera poses, reaching SOTA performance on the MSN dataset.

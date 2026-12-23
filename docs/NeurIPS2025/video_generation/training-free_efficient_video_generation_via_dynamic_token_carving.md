@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a0d5137cb314145
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/training-free_efficient_video_generation_via_dynamic_token_carving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/training-free_efficient_video_generation_via_dynamic_token_carving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Efficient Video Generation via Dynamic Token Carving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16864](https://arxiv.org/abs/2505.16864)  
 **Code**: [https://github.com/dvlab-research/Jenga](https://github.com/dvlab-research/Jenga)  
 **Area**: Diffusion Models / Video Generation Acceleration
-**Keywords**: Training-free acceleration, sparse attention, 3D space-filling curves, progressive resolution, video diffusion Transformer
+**Keywords**: Training-free acceleration, sparse attention, 3D space-filling curves, progressive resolution, video diffusion Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/training-free_efficient_video_generation_via_dynamic_token_carving/](https://en.papernotes.org/NeurIPS2025/video_generation/training-free_efficient_video_generation_via_dynamic_token_carving/)  
 
 ## TL;DR
 

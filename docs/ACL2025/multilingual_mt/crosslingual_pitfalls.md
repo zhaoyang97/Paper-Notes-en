@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ae75bf40ea0d376a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/crosslingual_pitfalls/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/crosslingual_pitfalls/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Lingual Pitfalls: Automatic Probing Cross-Lingual Weakness of Multilingual Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: ae75bf40ea0d376a
 **Code**: [GitHub](https://github.com/xzx34/Cross-Lingual-Pitfalls)  
 **Area**: Multilingual / LLM Evaluation  
 **Keywords**: cross-lingual weakness, multilingual LLM, beam search, bilingual question pairs, language affinity  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/crosslingual_pitfalls/](https://en.papernotes.org/ACL2025/multilingual_mt/crosslingual_pitfalls/)  
 
 ## TL;DR
 

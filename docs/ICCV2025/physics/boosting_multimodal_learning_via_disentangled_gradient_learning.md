@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bee386ff82746b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/physics/boosting_multimodal_learning_via_disentangled_gradient_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/physics/boosting_multimodal_learning_via_disentangled_gradient_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Multimodal Learning via Disentangled Gradient Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.10213](https://arxiv.org/abs/2507.10213)  
 **Code**: [https://github.com/shicaiwei123/ICCV2025-GDL](https://github.com/shicaiwei123/ICCV2025-GDL)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Multimodal Learning, Gradient Disentanglement, Modality Under-optimization, Gradient Modulation, Fusion Module Optimization
+**Keywords**: Multimodal Learning, Gradient Disentanglement, Modality Under-optimization, Gradient Modulation, Fusion Module Optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/physics/boosting_multimodal_learning_via_disentangled_gradient_learning/](https://en.papernotes.org/ICCV2025/physics/boosting_multimodal_learning_via_disentangled_gradient_learning/)  
 
 ## TL;DR
 This paper reveals an optimization conflict between modality encoders and fusion modules in multimodal learning — the fusion module suppresses gradients propagated back to individual modality encoders, causing even the dominant modality to underperform its unimodal counterpart. The paper proposes the Disentangled Gradient Learning (DGL) framework, which addresses this issue by cutting the gradient path from the fusion module to the encoders and replacing it with independent unimodal losses.

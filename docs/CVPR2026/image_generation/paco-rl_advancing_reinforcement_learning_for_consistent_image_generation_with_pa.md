@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dde5fe852bd11918
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/paco-rl_advancing_reinforcement_learning_for_consistent_image_generation_with_pa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/paco-rl_advancing_reinforcement_learning_for_consistent_image_generation_with_pa/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaCo-RL: Advancing Reinforcement Learning for Consistent Image Generation with Pairwise Reward Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ping_PaCo-RL_Advancing_Reinforcement_Learning_for_Consistent_Image_Generation_with_Pairwise_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Project page provided in the paper)  
 **Area**: Image Generation / Consistent Generation / Reinforcement Learning / Reward Modeling  
-**Keywords**: Consistent Image Generation, Pairwise Reward Model, GRPO, Resolution Decoupling, Multi-Reward Aggregation
+**Keywords**: Consistent Image Generation, Pairwise Reward Model, GRPO, Resolution Decoupling, Multi-Reward Aggregation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/paco-rl_advancing_reinforcement_learning_for_consistent_image_generation_with_pa/](https://en.papernotes.org/CVPR2026/image_generation/paco-rl_advancing_reinforcement_learning_for_consistent_image_generation_with_pa/)  
 
 ## TL;DR
 PaCo-RL formulates consistent image generation (image editing + text-to-imageset) as an RL problem: first, a large-scale consistency ranking dataset is constructed using automatic subgraph pairing to train PaCo-Reward, a pairwise reward model specifically designed to assess whether two images are consistent; then, an efficient RL algorithm, PaCo-GRPO, featuring low-resolution training and log-tamed multi-reward aggregation, is employed to optimize the generative model. This approach improves consistency metrics by 10.3%–11.7% across two major tasks, while nearly doubling training efficiency and enhancing stability.

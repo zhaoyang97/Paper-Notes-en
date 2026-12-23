@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d542a0b99b418cf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/incentive-aligned_multi-source_llm_summaries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/incentive-aligned_multi-source_llm_summaries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentive-Aligned Multi-Source LLM Summaries
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d542a0b99b418cf9
 **Code**: None  
 **Area**: Audio/Speech  
 **Keywords**: truthful summarization, incentive alignment, peer prediction, prompt injection, source reliability  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/incentive-aligned_multi-source_llm_summaries/](https://en.papernotes.org/ICLR2026/audio_speech/incentive-aligned_multi-source_llm_summaries/)  
 
 ## TL;DR
 

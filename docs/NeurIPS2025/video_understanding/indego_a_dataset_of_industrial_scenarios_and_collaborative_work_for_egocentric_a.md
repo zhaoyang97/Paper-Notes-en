@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 374479cbd59e6eb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/indego_a_dataset_of_industrial_scenarios_and_collaborative_work_for_egocentric_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/indego_a_dataset_of_industrial_scenarios_and_collaborative_work_for_egocentric_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # IndEgo: A Dataset of Industrial Scenarios and Collaborative Work for Egocentric Assistants
 
 **Conference**: NeurIPS 2025  
@@ -24,6 +27,7 @@ content_hash: 374479cbd59e6eb1
 **Code**: [Project Page](https://indego-dataset.github.io/) / [HuggingFace](https://huggingface.co/datasets/FraunhoferIPK/IndEgo)  
 **Area**: Video Understanding  
 **Keywords**: Egocentric Vision, Industrial Scenarios, Multimodal Dataset, Collaborative Work, Mistake Detection, Video Question Answering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/indego_a_dataset_of_industrial_scenarios_and_collaborative_work_for_egocentric_a/](https://en.papernotes.org/NeurIPS2025/video_understanding/indego_a_dataset_of_industrial_scenarios_and_collaborative_work_for_egocentric_a/)  
 
 ## TL;DR
 

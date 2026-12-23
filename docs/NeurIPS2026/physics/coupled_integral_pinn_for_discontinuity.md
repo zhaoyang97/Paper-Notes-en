@@ -13,12 +13,16 @@ tags:
   - "integral-form relaxation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/coupled_integral_pinn_for_discontinuity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/coupled_integral_pinn_for_discontinuity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coupled Integral PINN for Discontinuity
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2411.11276](https://arxiv.org/abs/2411.11276)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: physics-informed neural networks, hyperbolic conservation laws, discontinuous solutions, shock capturing, integral-form relaxation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/coupled_integral_pinn_for_discontinuity/](https://en.papernotes.org/NeurIPS2026/physics/coupled_integral_pinn_for_discontinuity/)  
 
 ## TL;DR
 Addressing the optimization barrier where strong-form PINNs exhibit diverging residuals and collapse into overly smooth non-physical states at discontinuities, CI-PINN couples a primitive variable network with an auxiliary integral potential network under entropy and adaptive mask constraints, achieving robust mesh-free shock and rarefaction capturing.

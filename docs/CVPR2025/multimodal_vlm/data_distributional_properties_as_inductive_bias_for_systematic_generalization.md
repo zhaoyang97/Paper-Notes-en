@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba150a49e628b5fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Distributional Properties as Inductive Bias for Systematic Generalization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20499](https://arxiv.org/abs/2502.20499)  
 **Code**: [https://github.com/fdelrio89/data-systematic](https://github.com/fdelrio89/data-systematic)  
 **Area**: Multimodal VLM  
-**Keywords**: Systematic Generalization, Data Distributional Properties, Inductive Bias, Disentangled Representation, Multimodal MLM
+**Keywords**: Systematic Generalization, Data Distributional Properties, Inductive Bias, Disentangled Representation, Multimodal MLM  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/](https://en.papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/)  
 
 ## TL;DR
 It is discovered that manipulating only the distributional properties of training data (diversity, burstiness, and latent intervention) can induce systematic generalization in multimodal masked language models. Specifically, increasing attribute diversity boosts out-of-distribution (OOD) shape prediction accuracy from 0.6% to 90%, requiring no modifications to the model architecture or training strategies.

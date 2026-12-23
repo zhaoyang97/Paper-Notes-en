@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7904d4a7b25dc2c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoAct: Co-Active LLM Preference Learning with Human-AI Synergy
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17501](https://arxiv.org/abs/2604.17501)  
 **Code**: https://github.com/rux001/CoAct (Available)  
 **Area**: LLM Alignment / RLHF  
-**Keywords**: Preference Learning, Self-Rewarding, Active Learning, Human-AI Synergy, DPO
+**Keywords**: Preference Learning, Self-Rewarding, Active Learning, Human-AI Synergy, DPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/](https://en.papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/)  
 
 ## TL;DR
 CoAct utilizes self-consistency during preference alignment to partition unlabeled samples into "high-consistency" and "low-consistency" sets. It then employs k-NN distance to identify "self-consistent yet potentially incorrect" risky samples from the high-consistency set for Oracle labeling, while the remaining high-consistency samples are treated as AI self-labeled data. Finally, Oracle-verified samples are used as in-context demos to generate new instructions. By integrating human and AI supervision into a single DPO loop, CoAct achieves a 4–8 percentage point improvement over state-of-the-art baselines on GSM8K, MATH, and WebInstruct.

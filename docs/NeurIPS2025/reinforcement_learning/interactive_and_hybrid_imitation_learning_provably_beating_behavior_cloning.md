@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 83ded1bfa315e922
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interactive and Hybrid Imitation Learning: Provably Beating Behavior Cloning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.07057](https://arxiv.org/abs/2412.07057)  
 **Code**: None  
 **Area**: Imitation Learning / Learning Theory
-**Keywords**: imitation learning, interactive learning, behavior cloning, DAgger, hybrid IL, sample complexity
+**Keywords**: imitation learning, interactive learning, behavior cloning, DAgger, hybrid IL, sample complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/)  
 
 ## TL;DR
 When annotation cost is measured per **state** rather than per trajectory, the interactive method Stagger is provably shown to surpass Behavior Cloning under the $\mu$-recoverability condition (suboptimality $O(\mu H \log B / N)$ vs. $O(RH \log B / CN)$, with significant advantage when $\mu \ll R$). The paper further proposes a hybrid IL algorithm, Warm-Stagger, which combines offline data with interactive annotation to achieve strictly complementary advantages from both data sources on specific MDPs.

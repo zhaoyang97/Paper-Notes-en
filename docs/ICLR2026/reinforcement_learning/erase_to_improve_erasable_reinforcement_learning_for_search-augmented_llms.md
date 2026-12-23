@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c407a8c8a68c633
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/erase_to_improve_erasable_reinforcement_learning_for_search-augmented_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/erase_to_improve_erasable_reinforcement_learning_for_search-augmented_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Erase to Improve: Erasable Reinforcement Learning for Search-Augmented LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UpZHjUtcUM](https://openreview.net/forum?id=UpZHjUtcUM)  
 **Code**: To be confirmed  
 **Area**: reinforcement_learning  
-**Keywords**: Search-augmented LLM, multi-hop reasoning, erasable RL, process rewards, self-correction
+**Keywords**: Search-augmented LLM, multi-hop reasoning, erasable RL, process rewards, self-correction  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/erase_to_improve_erasable_reinforcement_learning_for_search-augmented_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/erase_to_improve_erasable_reinforcement_learning_for_search-augmented_llms/)  
 
 ## TL;DR
 This paper proposes **Erasable Reinforcement Learning (ERL)**. In the multi-hop reasoning trajectories of search-augmented LLMs, faulty sub-queries or sub-answers are identified through dense process rewards, then **erased in-place and regenerated**. This transforms fragile "one-error-ruins-all" trajectories into recoverable robust processes. The resulting ESearch model achieves new SOTA performance across four multi-hop QA benchmarks.

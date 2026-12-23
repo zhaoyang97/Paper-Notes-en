@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b241329211e01cdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/) for clean math rendering, diagrams, and cross-venue search.
+
 # OOD Proxy Demonstration Retrieval Scheme for Robust In-Context Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.00014](https://arxiv.org/abs/2606.00014)  
 **Code**: https://github.com/bort64/ood_code  
 **Area**: LLM / NLP  
-**Keywords**: In-Context Learning, OOD Robustness, Demonstration Retrieval, Distribution Shift, Proxy Estimation
+**Keywords**: In-Context Learning, OOD Robustness, Demonstration Retrieval, Distribution Shift, Proxy Estimation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/](https://en.papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/)  
 
 ## TL;DR
 

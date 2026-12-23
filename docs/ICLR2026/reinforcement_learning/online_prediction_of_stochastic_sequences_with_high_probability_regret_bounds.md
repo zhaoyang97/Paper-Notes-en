@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72c35ca8819d7872
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/online_prediction_of_stochastic_sequences_with_high_probability_regret_bounds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/online_prediction_of_stochastic_sequences_with_high_probability_regret_bounds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Prediction of Stochastic Sequences with High Probability Regret Bounds
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.16236](https://arxiv.org/abs/2602.16236)  
 **Code**: None  
 **Area**: Reinforcement Learning / Online Learning Theory  
-**Keywords**: Online prediction, stochastic sequences, high-probability regret bounds, universal prediction, countable alphabets
+**Keywords**: Online prediction, stochastic sequences, high-probability regret bounds, universal prediction, countable alphabets  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/online_prediction_of_stochastic_sequences_with_high_probability_regret_bounds/](https://en.papernotes.org/ICLR2026/reinforcement_learning/online_prediction_of_stochastic_sequences_with_high_probability_regret_bounds/)  
 
 ## TL;DR
 

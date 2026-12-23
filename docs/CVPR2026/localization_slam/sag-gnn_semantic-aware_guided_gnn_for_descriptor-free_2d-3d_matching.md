@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58f45dbc47d368cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAG-GNN: Semantic-Aware Guided GNN for Descriptor-Free 2D-3D Matching
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SAG-GNN_Semantic-Aware_Guided_GNN_for_Descriptor-Free_2D-3D_Matching_CVPR_2026_paper.html)  
 **Code**: https://github.com/tinxu0203/SAG-GNN  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 2D-3D matching, visual localization, descriptor-free matching, semantic priors, graph neural network
+**Keywords**: 2D-3D matching, visual localization, descriptor-free matching, semantic priors, graph neural network  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/](https://en.papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/)  
 
 ## TL;DR
 SAG-GNN injects "low-dimensional semantic probability distributions" obtained from open-vocabulary semantic segmentation as an extra prior into descriptor-free 2D-3D matching. It uses a bidirectional alignment and fusion block to co-calibrate semantic and geometric features, and modulates cross-modal attention using semantic similarity. Without increasing storage costs, this approach significantly improves matching and localization accuracy on MegaDepth / Cambridge (reducing pose error by approximately 50% compared to A2-GNN).

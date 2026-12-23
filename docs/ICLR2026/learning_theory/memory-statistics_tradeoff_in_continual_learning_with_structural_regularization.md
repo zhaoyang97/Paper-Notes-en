@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: b1db7a99acaf7965
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Statistics Tradeoff in Continual Learning with Structural Regularization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qfEqXJnlB4](https://openreview.net/forum?id=qfEqXJnlB4)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Continual Learning  
-**Keywords**: Continual Learning, Catastrophic Forgetting, Structural Regularization, Linear Regression, Random Design, Excess Risk, Memory-Statistics Tradeoff
+**Keywords**: Continual Learning, Catastrophic Forgetting, Structural Regularization, Linear Regression, Random Design, Excess Risk, Memory-Statistics Tradeoff  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/](https://en.papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/)  
 
 ## TL;DR
 Under a random design for two-task linear regression, this paper provides matching upper and lower bounds for excess risk for the "generalized $\ell_2$ structural regularization based on previous task Hessian" algorithm. It reveals for the first time theoretically that a provable tradeoff exists in continual learning between **memory complexity (rank/number of vectors of the regularization matrix)** and statistical efficiency: using more vectors to remember the old task curvature allows approaching joint training accuracy, while using fewer leads to catastrophic forgetting.

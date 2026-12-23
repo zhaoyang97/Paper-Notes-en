@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 152d2a5fa5c8d157
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallel Universes, Parallel Languages: A Comprehensive Study on LLM-based Multilingual Counterfactual Example Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.00263](https://arxiv.org/abs/2601.00263)  
 **Code**: [GitHub](https://github.com/qiaw99/multicfe)  
 **Area**: Causal Inference  
-**Keywords**: Multilingual counterfactual generation, counterfactual explanation, data augmentation, cross-lingual consistency, LLM multilingual capability
+**Keywords**: Multilingual counterfactual generation, counterfactual explanation, data augmentation, cross-lingual consistency, LLM multilingual capability  
+**Web**: [https://en.papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/](https://en.papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/)  
 
 ## TL;DR
 

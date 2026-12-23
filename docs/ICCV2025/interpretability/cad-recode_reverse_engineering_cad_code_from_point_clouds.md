@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5feeeb5734814cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/cad-recode_reverse_engineering_cad_code_from_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/cad-recode_reverse_engineering_cad_code_from_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAD-Recode: Reverse Engineering CAD Code from Point Clouds
 
 **Conference**: ICCV2025
 **arXiv**: [2412.14042](https://arxiv.org/abs/2412.14042)  
 **Code**: [filaPro/cad-recode](https://github.com/filaPro/cad-recode)  
 **Area**: Interpretability
-**Keywords**: CAD reverse engineering, point cloud reconstruction, large language models, CadQuery, Python code generation
+**Keywords**: CAD reverse engineering, point cloud reconstruction, large language models, CadQuery, Python code generation  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/cad-recode_reverse_engineering_cad_code_from_point_clouds/](https://en.papernotes.org/ICCV2025/interpretability/cad-recode_reverse_engineering_cad_code_from_point_clouds/)  
 
 ## TL;DR
 

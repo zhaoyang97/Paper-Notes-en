@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f910ce36955b9e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resolving the Stability-Plasticity Dilemma in Reinforcement Learning via Complementary Continual Critics
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Resolving_the_Stability_Plasticity_Dilemma_in_Reinforcement_Learning_via_Complementary_Continual_CVPR_2026_paper.html)  
 **Code**: https://github.com/sunbo5202/CD-CCA  
 **Area**: Reinforcement Learning  
-**Keywords**: Visual RL, Stability-Plasticity Dilemma, Continual Learning, Dual Critics, Cross-Attention Fusion
+**Keywords**: Visual RL, Stability-Plasticity Dilemma, Continual Learning, Dual Critics, Cross-Attention Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/](https://en.papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/)  
 
 ## TL;DR
 To address the "Stability-Plasticity Dilemma"—the need for both fast adaptation and no forgetting—in visual RL, this paper proposes CD-CCA: it equips one "plastic critic" with Continual Backpropagation (CBP) and one "stable critic" with Elastic Weight Consolidation (EWC), then adaptively fuses their Q-values based on observations via a cross-attention mechanism. It simultaneously improves sample efficiency and convergence stability on DMControl and CARLA.

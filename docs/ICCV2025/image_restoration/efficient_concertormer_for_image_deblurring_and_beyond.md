@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b329badb0df7ef1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Concertormer for Image Deblurring and Beyond
 
 **Conference**: ICCV 2025
 **arXiv**: [2404.06135](https://arxiv.org/abs/2404.06135)  
 **Code**: Coming soon  
 **Area**: Image Restoration
-**Keywords**: Image deblurring, self-attention, linear complexity, Transformer, feed-forward network
+**Keywords**: Image deblurring, self-attention, linear complexity, Transformer, feed-forward network  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/](https://en.papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/)  
 
 ## TL;DR
 

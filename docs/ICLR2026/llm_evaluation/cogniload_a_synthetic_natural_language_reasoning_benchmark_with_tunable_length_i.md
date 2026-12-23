@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6312077fafb15458
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogniLoad: A Synthetic Natural Language Reasoning Benchmark With Tunable Length, Intrinsic Difficulty, and Distractor Density
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0Sex2H5Jnn](https://openreview.net/forum?id=0Sex2H5Jnn)  
 **Code**: https://cogniload.dk.fo (Project homepage including generation code)  
 **Area**: LLM Evaluation / Long-context Reasoning / Synthetic benchmark  
-**Keywords**: Cognitive Load Theory, Long-context Reasoning, Logic Puzzles, Controllable Synthetic Data, Failure Attribution
+**Keywords**: Cognitive Load Theory, Long-context Reasoning, Logic Puzzles, Controllable Synthetic Data, Failure Attribution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/](https://en.papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/)  
 
 ## TL;DR
 CogniLoad is a synthetic natural language reasoning benchmark built on Cognitive Load Theory (CLT). It employs three independent and tunable parameters—intrinsic difficulty $d$, distractor density $\rho$, and task length $N$—to manipulate intrinsic, extraneous, and germane cognitive loads (the latter represented as maintenance burden). This allows for precise attribution of long-context reasoning failures to specific dimensions. Evaluating 22 SotA reasoning models revealed that task length is the primary bottleneck and models exhibit a U-shaped response to distractors.

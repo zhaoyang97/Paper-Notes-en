@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6efda077925939d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/hymoerec_hybrid_mixture-of-experts_for_sequential_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/hymoerec_hybrid_mixture-of-experts_for_sequential_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyMoERec: Hybrid Mixture-of-Experts for Sequential Recommendation
 
 **Conference**: AAAI 2026 (Student Abstract)  
 **arXiv**: [2511.06388](https://arxiv.org/abs/2511.06388)  
 **Code**: None  
 **Area**: Recommender Systems  
-**Keywords**: Sequential Recommendation, Mixture-of-Experts, User Behavior Modeling, Feed-Forward Network, Adaptive Fusion
+**Keywords**: Sequential Recommendation, Mixture-of-Experts, User Behavior Modeling, Feed-Forward Network, Adaptive Fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/hymoerec_hybrid_mixture-of-experts_for_sequential_recommendation/](https://en.papernotes.org/AAAI2026/recommender/hymoerec_hybrid_mixture-of-experts_for_sequential_recommendation/)  
 
 ## TL;DR
 

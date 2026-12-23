@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0accbadf63ca797
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/fade_fine_grained_erasure_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/fade_fine_grained_erasure_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # FADE: Fine-Grained Erasure in Text-to-Image Diffusion-based Foundation Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19783](https://arxiv.org/abs/2503.19783)  
 **Code**: [https://iab-rubric/unlearning/FG-Un](https://iab-rubric/unlearning/FG-Un)  
 **Area**: Image Generation  
-**Keywords**: Concept Erasure, Fine-Grained Erasure, Adjacent-Aware, Diffusion Model Safety, LoRA
+**Keywords**: Concept Erasure, Fine-Grained Erasure, Adjacent-Aware, Diffusion Model Safety, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/fade_fine_grained_erasure_diffusion/](https://en.papernotes.org/CVPR2025/image_generation/fade_fine_grained_erasure_diffusion/)  
 
 ## TL;DR
 

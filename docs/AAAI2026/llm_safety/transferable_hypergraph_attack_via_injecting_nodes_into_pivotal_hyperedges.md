@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01b2603b7c184c39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transferable Hypergraph Attack via Injecting Nodes into Pivotal Hyperedges
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.10698](https://arxiv.org/abs/2511.10698)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Hypergraph Neural Networks, Adversarial Attack, Node Injection, Hyperedge Pivotality, Transferable Attack
+**Keywords**: Hypergraph Neural Networks, Adversarial Attack, Node Injection, Hyperedge Pivotality, Transferable Attack  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/](https://en.papernotes.org/AAAI2026/llm_safety/transferable_hypergraph_attack_via_injecting_nodes_into_pivotal_hyperedges/)  
 
 ## TL;DR
 

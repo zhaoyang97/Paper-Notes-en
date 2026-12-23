@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f64f91e5215ff1d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focal–General Diffusion Model with Semantic Consistent Guidance for Sign Language Production
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f64f91e5215ff1d7
 **Code**: See paper project page (no specific GitHub repository provided) ⚠️ Subject to original text  
 **Area**: Human Understanding / Sign Language Production / Diffusion Models  
 **Keywords**: Sign Language Production, Gloss-to-Pose, Diffusion Models, Adaptive Graph Convolution, Cross-modal Semantic Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/](https://en.papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/)  
 
 ## TL;DR
 Addressing the common flaw in the Gloss-to-Pose stage of Sign Language Production (SLP)—which typically models only global sequences while ignoring fine-grained joint-level dependencies—this paper proposes the Focal–General Diffusion Model (FGDM). By employing a two-stage denoising structure that "focuses on joints first, then coordinates the global sequence," combined with a frame-wise Adaptive Semantic Graph Convolutional Network (ASGCN) and a Semantic Consistent Guidance (SCG) mechanism that injects CTC-based semantic supervision into diffusion training, the model achieves new SOTA performance on PHOENIX14T and USTC-CSL.

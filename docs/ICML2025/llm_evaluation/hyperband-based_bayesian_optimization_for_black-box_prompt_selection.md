@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 2f942e38fa9bffc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/hyperband-based_bayesian_optimization_for_black-box_prompt_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/hyperband-based_bayesian_optimization_for_black-box_prompt_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperband-based Bayesian Optimization for Black-box Prompt Selection
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.07820](https://arxiv.org/abs/2412.07820)  
 **Code**: Not released  
 **Area**: LLM Evaluation  
-**Keywords**: prompt selection, Bayesian optimization, Hyperband, multi-fidelity optimization, Gaussian process, deep kernel, black-box LLM
+**Keywords**: prompt selection, Bayesian optimization, Hyperband, multi-fidelity optimization, Gaussian process, deep kernel, black-box LLM  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/hyperband-based_bayesian_optimization_for_black-box_prompt_selection/](https://en.papernotes.org/ICML2025/llm_evaluation/hyperband-based_bayesian_optimization_for_black-box_prompt_selection/)  
 
 ## TL;DR
 

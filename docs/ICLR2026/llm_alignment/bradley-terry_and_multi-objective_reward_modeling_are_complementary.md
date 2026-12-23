@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c2b1e8549141ee58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bradley–Terry and Multi-Objective Reward Modeling Are Complementary
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3QHKJcwnpb](https://openreview.net/forum?id=3QHKJcwnpb)  
 **Area**: RLHF Alignment / Reward Modeling  
-**Keywords**: Reward modeling, Bradley-Terry, Multi-objective reward, reward hacking, OOD robustness
+**Keywords**: Reward modeling, Bradley-Terry, Multi-objective reward, reward hacking, OOD robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/](https://en.papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/)  
 
 ## TL;DR
 This paper proposes SMORM, which jointly trains a Bradley–Terry (BT) single-objective reward head and a multi-objective regression head on a shared embedding. The authors theoretically prove that the two are complementary: the regression head helps the single-objective head resist reward hacking under OOD conditions, while the BT head "lifts" the weaker multi-objective head. Consequently, a 7B model outperforms a 70B baseline.

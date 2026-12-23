@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 85fb0e97b044da64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIAFormer: Voxel-Image Alignment Transformer for High-Fidelity Voxel Refinement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_VIAFormer_Voxel-Image_Alignment_Transformer_for_High-Fidelity_Voxel_Refinement_CVPR_2026_paper.html)  
-**Keywords**: Voxel Refinement, Multi-view Guidance, Flow Matching, Cross-modal Alignment, 3D Generation
+**Keywords**: Voxel Refinement, Multi-view Guidance, Flow Matching, Cross-modal Alignment, 3D Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/](https://en.papernotes.org/CVPR2026/3d_generation/viaformer_voxel-image_alignment_transformer_for_high-fidelity_voxel_refinement/)  
 
 ## TL;DR
 VIAFormer reformulates "repairing incomplete and noisy voxels" as a **Conditioned Voxel Refinement** task guided by multi-view images. It explicitly assigns 3D coordinates to 2D image tokens using an Image Index, learns a direct "dirty-to-clean" correction trajectory via Correctional Flow, and achieves bidirectional cross-modal fusion with a Hybrid Stream Transformer. It reaches SOTA performance on both Vision Foundation Model (VFM) outputs and synthetic noise, achieving an IoU gain of up to 39.1% on synthetic noise.

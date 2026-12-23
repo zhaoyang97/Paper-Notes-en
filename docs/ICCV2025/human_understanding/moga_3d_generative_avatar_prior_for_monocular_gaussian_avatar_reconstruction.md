@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 520eab89ae51f179
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/moga_3d_generative_avatar_prior_for_monocular_gaussian_avatar_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/moga_3d_generative_avatar_prior_for_monocular_gaussian_avatar_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoGA: 3D Generative Avatar Prior for Monocular Gaussian Avatar Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23597](https://arxiv.org/abs/2507.23597)  
 **Code**: [Project Page](https://zj-dong.github.io/MoGA/)  
 **Area**: Human Understanding  
-**Keywords**: Single-view human reconstruction, 3D Gaussian Avatar, generative prior, model inversion, SMPL-X
+**Keywords**: Single-view human reconstruction, 3D Gaussian Avatar, generative prior, model inversion, SMPL-X  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/moga_3d_generative_avatar_prior_for_monocular_gaussian_avatar_reconstruction/](https://en.papernotes.org/ICCV2025/human_understanding/moga_3d_generative_avatar_prior_for_monocular_gaussian_avatar_reconstruction/)  
 
 ## TL;DR
 

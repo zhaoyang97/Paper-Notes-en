@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c7820552f6d5aa1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Zeroth-Order Gradient Estimation with Structure-Preserving Metrics for Geodesically Incomplete Manifolds
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yEfKDCbtv1](https://openreview.net/forum?id=yEfKDCbtv1)  
 **Area**: Optimization Theory / Riemannian Optimization / Zeroth-Order Optimization  
-**Keywords**: Riemannian zeroth-order optimization, geodesic completeness, structure-preserving metrics, sectional curvature, rejection sampling
+**Keywords**: Riemannian zeroth-order optimization, geodesic completeness, structure-preserving metrics, sectional curvature, rejection sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/](https://en.papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/)  
 
 ## TL;DR
 To address the failure of zeroth-order estimators on Riemannian manifolds where "geodesic incompleteness" causes the exponential map to push perturbed points out of the manifold, this paper constructs a conformally equivalent metric $g'$ that is geodesically complete while preserving the original stationary point structure. From a purely intrinsic perspective (independent of embeddings), it derives the mean squared error (MSE) upper bound for the two-point symmetric zeroth-order estimator (revealing its relationship with manifold curvature). Combined with unbiased rejection sampling, it generalizes the optimal convergence complexity of Riemannian zeroth-order SGD from Euclidean metrics to general Riemannian metrics.

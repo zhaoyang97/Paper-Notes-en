@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 585f65930d96f15d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cultural Alien Sampler: Open-ended Art Generation Balancing Originality and Coherence
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20849](https://arxiv.org/abs/2510.20849)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: Creative generation, concept composition, cultural debiasing, open-ended art, GPT-2 fine-tuning
+**Keywords**: Creative generation, concept composition, cultural debiasing, open-ended art, GPT-2 fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/](https://en.papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/)  
 
 ## TL;DR
 This paper proposes the Cultural Alien Sampler (CAS), which employs two GPT-2 models to separately model "concept coherence" and "cultural typicality," selecting concept combinations with high coherence but low cultural typicality to generate original yet harmonious artistic ideas. In human evaluations, CAS approaches the level of art students and substantially outperforms GPT-4o.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e01340afb7beb13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoreaRL: A Multi-Objective Reinforcement Learning Environment for Climate-Adaptive Boreal Forest Management
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 7e01340afb7beb13
 **Code**: Open-sourced (BoreaRL is claimed as open-source in the paper; specific address to be confirmed)  
 **Area**: Reinforcement Learning / Multi-Objective RL / Climate Application benchmark  
 **Keywords**: Multi-objective reinforcement learning, Boreal forest management, Permafrost protection, Carbon sequestration, Physical simulation environment  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/](https://en.papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/)  
 
 ## TL;DR
 BoreaRL is the first multi-objective reinforcement learning (MORL) environment for climate-adaptive boreal forest management. Using a physical simulator coupling energy-carbon-water fluxes, it poses the conflicting goals of "maximizing carbon sequestration vs. protecting permafrost" to MORL agents. The study reveals a severe asymmetry in learning difficulty—the carbon goal is easily mastered while the permafrost goal is nearly unlearnable—and shows that a simple "site-selection" curriculum strategy surprisingly outperforms standard preference-conditioned methods.

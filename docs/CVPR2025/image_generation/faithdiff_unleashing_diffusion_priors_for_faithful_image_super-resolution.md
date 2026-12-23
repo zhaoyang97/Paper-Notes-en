@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e7d7222a0607709
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/faithdiff_unleashing_diffusion_priors_for_faithful_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/faithdiff_unleashing_diffusion_priors_for_faithful_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaithDiff: Unleashing Diffusion Priors for Faithful Image Super-Resolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18824](https://arxiv.org/abs/2411.18824)  
 **Code**: [https://jychen9811.github.io/FaithDiff_page/](https://jychen9811.github.io/FaithDiff_page/)  
 **Area**: Image Generation  
-**Keywords**: image super-resolution, diffusion prior, alignment module, joint fine-tuning, faithful restoration
+**Keywords**: image super-resolution, diffusion prior, alignment module, joint fine-tuning, faithful restoration  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/faithdiff_unleashing_diffusion_priors_for_faithful_image_super-resolution/](https://en.papernotes.org/CVPR2025/image_generation/faithdiff_unleashing_diffusion_priors_for_faithful_image_super-resolution/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2cc2fb564bc30b7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Ensemble for Fine-tuning Language Models on Multiple Datasets
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 2cc2fb564bc30b7d
 **Authors**: Dongyue Li, Ziniu Zhang, Lu Wang, Hongyang R. Zhang  
 **Institution**: Northeastern University, University of Michigan  
 **Area**: NLP / Efficient Fine-Tuning  
-**Keywords**: Ensemble Learning, LoRA, Multi-Dataset Fine-Tuning, Task Affinity, Gradient Approximation, Parameter-Efficient Fine-Tuning
+**Keywords**: Ensemble Learning, LoRA, Multi-Dataset Fine-Tuning, Task Affinity, Gradient Approximation, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/](https://en.papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/)  
 
 ## TL;DR
 

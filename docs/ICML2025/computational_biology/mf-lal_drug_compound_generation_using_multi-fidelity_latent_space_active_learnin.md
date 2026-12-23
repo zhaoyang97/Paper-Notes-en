@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d1a984dffa3e322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/mf-lal_drug_compound_generation_using_multi-fidelity_latent_space_active_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/mf-lal_drug_compound_generation_using_multi-fidelity_latent_space_active_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # MF-LAL: Drug Compound Generation Using Multi-Fidelity Latent Space Active Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.11226](https://arxiv.org/abs/2410.11226)  
 **Code**: [Rose-STL-Lab/MF-LAL](https://github.com/Rose-STL-Lab/MF-LAL)  
 **Area**: Medical Image / Drug Discovery  
-**Keywords**: Multi-fidelity modeling, active learning, drug generation, latent space optimization, binding free energy
+**Keywords**: Multi-fidelity modeling, active learning, drug generation, latent space optimization, binding free energy  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/mf-lal_drug_compound_generation_using_multi-fidelity_latent_space_active_learnin/](https://en.papernotes.org/ICML2025/computational_biology/mf-lal_drug_compound_generation_using_multi-fidelity_latent_space_active_learnin/)  
 
 ## TL;DR
 

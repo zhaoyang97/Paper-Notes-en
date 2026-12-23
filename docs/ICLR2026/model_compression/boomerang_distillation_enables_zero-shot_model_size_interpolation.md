@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 26bddc390104ac97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boomerang Distillation Enables Zero-Shot Model Size Interpolation
 
 **Conference**: ICLR2026  
@@ -21,6 +24,7 @@ content_hash: 26bddc390104ac97
 **Code**: [https://github.com/dcml-lab/boomerang-distillation](https://github.com/dcml-lab/boomerang-distillation)  
 **Area**: Model Compression  
 **Keywords**: Knowledge Distillation, Model Compression, Zero-Shot Interpolation, Layer Pruning, Model Families  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/](https://en.papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/)  
 
 ## TL;DR
 The "Boomerang Distillation" paradigm is proposed: by training only a single small student model and progressively "patching" the teacher's transformer layers back into the student, a whole family of intermediate-sized models can be constructed with zero training cost. Their performance smoothly interpolates between the student and teacher, matching or even exceeding same-sized models distilled individually.

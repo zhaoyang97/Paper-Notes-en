@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6556ebdccfee44cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn from A Rationalist: Distilling Intermediate Interpretable Rationales
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22531](https://arxiv.org/abs/2601.22531)  
 **Code**: https://github.com/JiayiDai/REKD (Available)  
 **Area**: Interpretability / Knowledge Distillation / Rationale Extraction  
-**Keywords**: Rationale Extraction, Knowledge Distillation, Gumbel-Softmax, Temperature Annealing, Curriculum Learning
+**Keywords**: Rationale Extraction, Knowledge Distillation, Gumbel-Softmax, Temperature Annealing, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/](https://en.papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/)  
 
 ## TL;DR
 This paper proposes REKD, which introduces knowledge distillation into the "select-predict" rationale extraction framework. It enables a small student model to simultaneously mimic a teacher's feature selection distribution and final prediction distribution. By tying the distillation temperature to the Gumbel-Softmax annealing schedule, an implicit "soft-to-hard selection" curriculum is formed, improving the RE accuracy of ViT-Tiny on CIFAR-10 from 0.797 to 0.936.

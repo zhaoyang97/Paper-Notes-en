@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1f7cf324ee42513b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/incremental_maintenance_of_datalogmtl_materialisations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/incremental_maintenance_of_datalogmtl_materialisations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incremental Maintenance of DatalogMTL Materialisations
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.12169](https://arxiv.org/abs/2511.12169)  
 **Code**: [GitHub](https://github.com/Horizon12275/DREDmtl-for-DatalogMTL)  
 **Area**: Audio & Speech
-**Keywords**: DatalogMTL, incremental reasoning, materialisation, Delete/Rederive, temporal logic
+**Keywords**: DatalogMTL, incremental reasoning, materialisation, Delete/Rederive, temporal logic  
+**Web**: [https://en.papernotes.org/AAAI2026/others/incremental_maintenance_of_datalogmtl_materialisations/](https://en.papernotes.org/AAAI2026/others/incremental_maintenance_of_datalogmtl_materialisations/)  
 
 ## TL;DR
 

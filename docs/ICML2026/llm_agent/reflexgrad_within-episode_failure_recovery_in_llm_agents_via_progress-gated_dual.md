@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9ec3acb1f5f1cbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReflexGrad: Within-Episode Failure Recovery in LLM Agents via Progress-Gated Dual-Process Routing
 
 **Conference**: ICML 2026 Workshop (FoGen)  
 **arXiv**: [2511.14584](https://arxiv.org/abs/2511.14584)  
 **Code**: https://github.com/qpiai/reflexgrad (Available)  
 **Area**: LLM Agent / Failure Recovery / Inference-time Learning  
-**Keywords**: Dual-process architecture, Progress-gated routing, TextGrad, Reflexion, ALFWorld
+**Keywords**: Dual-process architecture, Progress-gated routing, TextGrad, Reflexion, ALFWorld  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/](https://en.papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/)  
 
 ## TL;DR
 ReflexGrad integrates TextGrad-style "local gradient refinement every 3 steps" as a fast process and Reflexion-style "causal re-planning triggered by consecutive low scores" as a slow process. Using a progress-gated routing rule to switch between them zero-shot within a **single episode**, it improves Qwen-3-8B's success rate on 134 ALFWorld tasks from 35.1% to 75.4% (+40.3pp), surpassing 1-shot LATS / ToT / Self-Refine under equivalent compute budgets.

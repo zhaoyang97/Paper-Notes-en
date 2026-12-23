@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6742656d02b9f1f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feature Selection for Latent Factor Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10128](https://arxiv.org/abs/2412.10128)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Feature Selection, Latent Factor Models, Signal-to-Noise Ratio, Class-Incremental Learning, Low-Rank Generative Models
+**Keywords**: Feature Selection, Latent Factor Models, Signal-to-Noise Ratio, Class-Incremental Learning, Low-Rank Generative Models  
+**Web**: [https://en.papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/](https://en.papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/)  
 
 ## TL;DR
 A class-specific feature selection method based on signal-to-noise ratio (SNR) is proposed for low-rank generative models (PPCA/LFA/ELF). Accommodating a new class requires only $O(1)$ computation without retraining models of historical classes, thereby circumventing catastrophic forgetting. Furthermore, a novel non-parametric latent factor model, ELF, is proposed, and its effectiveness is validated on microarray cancer classification and high-dimensional feature selection.

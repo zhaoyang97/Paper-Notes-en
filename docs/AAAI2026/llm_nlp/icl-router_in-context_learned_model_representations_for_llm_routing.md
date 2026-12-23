@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d85fef4359d9668f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICL-Router: In-Context Learned Model Representations for LLM Routing
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.09719](https://arxiv.org/abs/2510.09719)  
 **Code**: [GitHub](https://github.com/lalalamdbf/ICL-Router)  
 **Area**: LLM Routing / Model Selection
-**Keywords**: model routing, in-context vectors, capability profiling, scalability, LLM collaboration
+**Keywords**: model routing, in-context vectors, capability profiling, scalability, LLM collaboration  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/](https://en.papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/)  
 
 ## TL;DR
 

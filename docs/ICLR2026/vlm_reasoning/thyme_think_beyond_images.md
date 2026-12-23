@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cdf1fd44cc9ac7ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thyme: Think Beyond Images
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gCWLkqK45O](https://openreview.net/forum?id=gCWLkqK45O)  
 **Area**: Multimodal VLM / LLM Reasoning  
 **Keywords**: Visual Thinking, Code Execution, Image Manipulation, Reinforcement Learning, Adaptive Temperature Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/](https://en.papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/)  
 
 ## TL;DR
 Thyme enables Multimodal Large Language Models (MLLMs) to autonomously **generate and execute code** during reasoning for image operations (e.g., cropping, rotation, contrast enhancement) and mathematical calculations. This capability is activated through a two-stage training process: a "500k SFT cold start" followed by "GRPO-ATS reinforcement learning," consistently outperforming Qwen2.5-VL baselines across nearly 20 benchmarks, particularly in high-resolution perception and complex reasoning.

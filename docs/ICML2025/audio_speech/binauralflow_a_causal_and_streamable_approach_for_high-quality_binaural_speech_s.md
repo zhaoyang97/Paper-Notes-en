@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf834d78e4088dc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # BinauralFlow: A Causal and Streamable Approach for High-Quality Binaural Speech Synthesis with Flow Matching Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.22865](https://arxiv.org/abs/2505.22865)  
 **Code**: [Project Page](https://liangsusan-git.github.io/project/binauralflow/)  
 **Area**: Image Generation  
-**Keywords**: Flow Matching, Binaural Audio Synthesis, Causal U-Net, Streamable Inference, Spatial Audio
+**Keywords**: Flow Matching, Binaural Audio Synthesis, Causal U-Net, Streamable Inference, Spatial Audio  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/](https://en.papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/)  
 
 ## TL;DR
 

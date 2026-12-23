@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e22dc3f0f74748d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/fedgui_benchmarking_federated_gui_agents_across_heterogeneous_platforms_devices_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/fedgui_benchmarking_federated_gui_agents_across_heterogeneous_platforms_devices_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedGUI: Benchmarking Federated GUI Agents across Heterogeneous Platforms, Devices, and Operating Systems
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.14956](https://arxiv.org/abs/2604.14956)  
 **Code**: [GitHub](https://github.com/wwh0411/FedGUI)  
 **Area**: Agent / GUI Interaction  
-**Keywords**: Federated Learning, GUI Agents, Cross-platform Heterogeneity, Privacy Protection, Distributed Training
+**Keywords**: Federated Learning, GUI Agents, Cross-platform Heterogeneity, Privacy Protection, Distributed Training  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/fedgui_benchmarking_federated_gui_agents_across_heterogeneous_platforms_devices_/](https://en.papernotes.org/ACL2026/llm_agent/fedgui_benchmarking_federated_gui_agents_across_heterogeneous_platforms_devices_/)  
 
 ## TL;DR
 FedGUI is the first comprehensive federated learning benchmark for cross-platform GUI agents, containing six datasets covering mobile, web, and desktop platforms. It systematically investigates the impact of four dimensions of heterogeneity—platform, device, operating system, and data source—on the training of federated GUI agents.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 71550b22e35b4e10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/forest-based_graph_learning_for_semi-supervised_node_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/forest-based_graph_learning_for_semi-supervised_node_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forest-Based Graph Learning for Semi-Supervised Node Classification
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 71550b22e35b4e10
 **Code**: [https://anonymous.4open.science/r/FGL/](https://anonymous.4open.science/r/FGL/)  
 **Area**: Graph Learning / Semi-Supervised Node Classification  
 **Keywords**: Spanning trees, Forest, Long-range info propagation, Homophily, Linear complexity, Graph Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/forest-based_graph_learning_for_semi-supervised_node_classification/](https://en.papernotes.org/ICLR2026/graph_learning/forest-based_graph_learning_for_semi-supervised_node_classification/)  
 
 ## TL;DR
 This work reinterprets message passing on graphs as "transmission across multiple spanning trees (forests)." By using homophily-guided sampling to select high-quality trees and a linear-time tree aggregator, the method achieves a global receptive field with $O(n+m)$ complexity, outperforming both deep GNNs and Graph Transformers in semi-supervised node classification.

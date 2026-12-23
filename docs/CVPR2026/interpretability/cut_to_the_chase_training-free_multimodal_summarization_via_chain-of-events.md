@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19ca2a246b275f7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cut to the Chase: Training-free Multimodal Summarization via Chain-of-Events
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.06213](https://arxiv.org/abs/2603.06213)  
 **Code**: [GitHub](https://github.com/youxiaoxing/CoE)  
 **Area**: Interpretability  
-**Keywords**: Multimodal Summarization, Training-free, Chain-of-Event Reasoning, Hierarchical Event Graph, Cross-domain Generalization
+**Keywords**: Multimodal Summarization, Training-free, Chain-of-Event Reasoning, Hierarchical Event Graph, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/](https://en.papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/)  
 
 ## TL;DR
 

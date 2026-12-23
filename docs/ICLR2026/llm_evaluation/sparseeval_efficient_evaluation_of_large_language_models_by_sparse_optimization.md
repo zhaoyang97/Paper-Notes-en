@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19e72b021d39248f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseEval: Efficient Evaluation of Large Language Models by Sparse Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CZAzAedGSV](https://openreview.net/forum?id=CZAzAedGSV)  
 **Code**: https://github.com/taolinzhang/SparseEval  
 **Area**: Efficient LLM Evaluation  
-**Keywords**: Efficient Evaluation, Anchor Selection, Sparse Optimization, Benchmark Subsets, Performance Prediction
+**Keywords**: Efficient Evaluation, Anchor Selection, Sparse Optimization, Benchmark Subsets, Performance Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/](https://en.papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/)  
 
 ## TL;DR
 This paper formalizes "estimating LLM performance on an entire benchmark using a small number of samples" as a sparse optimization problem. It is the first to directly learn anchor weights using an MLP via gradient descent and iteratively replace anchors through AIS/CIS importance scores. Using only approximately 100 samples, it reduces estimation error to 1–2% while maintaining high ranking consistency (Kendall's τ).

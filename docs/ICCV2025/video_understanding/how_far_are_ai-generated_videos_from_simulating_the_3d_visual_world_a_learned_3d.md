@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36f4facde7650679
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far are AI-generated Videos from Simulating the 3D Visual World: A Learned 3D Evaluation Approach
 
 **Conference**: ICCV 2025
 **arXiv**: [2406.19568](https://arxiv.org/abs/2406.19568)  
 **Code**: Not released  
 **Area**: Video Understanding  
-**Keywords**: Video Evaluation, 3D Coherence, Monocular 3D Cues, Contrastive Learning, Deepfake Detection
+**Keywords**: Video Evaluation, 3D Coherence, Monocular 3D Cues, Contrastive Learning, Deepfake Detection  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/](https://en.papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/)  
 
 ## TL;DR
 This paper proposes Learned 3D Evaluation (L3DE), an objective and quantifiable evaluation framework based on monocular 3D cues (motion, depth, appearance) and contrastive learning, designed to measure the gap between AI-generated videos and real videos in terms of 3D visual consistency, without requiring manual annotation of artifacts or quality labels.

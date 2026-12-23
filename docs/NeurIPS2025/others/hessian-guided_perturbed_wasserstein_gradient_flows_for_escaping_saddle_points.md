@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 016e52e87913d02d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/hessian-guided_perturbed_wasserstein_gradient_flows_for_escaping_saddle_points/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/hessian-guided_perturbed_wasserstein_gradient_flows_for_escaping_saddle_points/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hessian-guided Perturbed Wasserstein Gradient Flows for Escaping Saddle Points
 
 **Conference**: NeurIPS 2025
@@ -21,7 +24,8 @@ content_hash: 016e52e87913d02d
 **Authors**: Naoya Yamamoto, Juno Kim, Taiji Suzuki
 **Code**: N/A  
 **Area**: Others
-**Keywords**: Wasserstein gradient flow, saddle point escape, second-order optimality, Gaussian process perturbation, non-convex optimization
+**Keywords**: Wasserstein gradient flow, saddle point escape, second-order optimality, Gaussian process perturbation, non-convex optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/hessian-guided_perturbed_wasserstein_gradient_flows_for_escaping_saddle_points/](https://en.papernotes.org/NeurIPS2025/others/hessian-guided_perturbed_wasserstein_gradient_flows_for_escaping_saddle_points/)  
 
 ## TL;DR
 

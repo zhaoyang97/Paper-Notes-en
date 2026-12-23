@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 478c51d12e3a6f89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # UOTIP: Unbalanced Optimal Transport Mapping for Unpaired Inversion Problems
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21094](https://arxiv.org/abs/2605.21094)  
 **Code**: To be confirmed  
 **Area**: Image Restoration / Optimal Transport  
-**Keywords**: Unbalanced Optimal Transport, Unpaired Learning, Inverse Problems, Image Deblurring, Super-Resolution
+**Keywords**: Unbalanced Optimal Transport, Unpaired Learning, Inverse Problems, Image Deblurring, Super-Resolution  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/](https://en.papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/)  
 
 ## TL;DR
 The UOTIP method is proposed—formulating the unpaired image inversion problem as mapping learning from a noisy measurement distribution to a clean signal distribution through an Unbalanced Optimal Transport (UOT) framework, achieving robustness and theoretical guarantees by introducing a likelihood cost function and a quadratic cost term.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f2fc0150a24a3f30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constitutional Black-Box Monitoring for Scheming in LLM Agents
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: f2fc0150a24a3f30
 **Code**: None  
 **Area**: LLM Agent  
 **Keywords**: Black-box monitoring, LLM agent safety, scheming behavior detection, synthetic data, prompt optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/](https://en.papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/)  
 
 ## TL;DR
 This paper proposes an end-to-end "Constitutional Black-Box Monitoring" framework. It utilizes two synthetic data pipelines (STRIDE and Gloom) to generate 2,000 synthetic trajectories for optimizing prompt classifiers. The framework detects scheming behaviors in LLM agents by observing only externally visible tool calls and outputs (without Chain-of-Thought). The study finds that simple prompt grid search saturates performance, while more aggressive optimization leads to overfitting.

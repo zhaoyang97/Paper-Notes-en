@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 64951e4dbd93cef9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Endpoints: Path-Centric Reasoning for Vectorized Off-Road Network Extraction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 64951e4dbd93cef9
 **Code**: Yes (The paper states it will be open-sourced with the dataset; see the paper for the repository URL)  
 **Area**: Remote Sensing / Vectorized Road Network Extraction  
 **Keywords**: Off-road extraction, Path-centric reasoning, Vectorized road network, Geodesic features, Remote sensing imagery  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/](https://en.papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/)  
 
 ## TL;DR
 Addressing the frequent fragmentation and incorrect connections of urban road models in wilderness/off-road scenarios, this paper proposes "path-centric" connectivity reasoning. Instead of relying solely on local features of two endpoints, the method samples multi-scale road evidence along the entire geodesic of candidate edges to determine connectivity. The authors also release WildRoad, the first intercontinental vectorized off-road road dataset, achieving SOTA on off-road benchmarks while generalizing well to urban datasets.

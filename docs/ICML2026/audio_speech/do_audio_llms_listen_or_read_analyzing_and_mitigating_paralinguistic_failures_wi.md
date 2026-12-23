@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c903410cd9c747ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Audio LLMs Listen or Read? Analyzing and Mitigating Paralinguistic Failures with VoxParadox
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.27772](https://arxiv.org/abs/2605.27772)  
 **Code**: https://voxparadox.github.io/ (Project Homepage)  
 **Area**: Audio & Speech / Audio LLM / Paralinguistic Understanding  
-**Keywords**: Audio LLM, Paralinguistics, Adversarial Benchmark, Layer-wise Mixing, DPO
+**Keywords**: Audio LLM, Paralinguistics, Adversarial Benchmark, Layer-wise Mixing, DPO  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/](https://en.papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/)  
 
 ## TL;DR
 The authors construct VoxParadox, a benchmark of 2,000 Multiple Choice Questions (MCQs) designed with intentional contradictions between "what the text says" and "what the audio sounds like." They demonstrate that current Audio LLMs almost exclusively "read but do not listen" in paralinguistic tasks. By introducing PCLM, a lightweight module that adaptively mixes intermediate audio encoder features based on the prompt, combined with DPO, they improve Audio Flamingo 3's performance on VoxParadox from 17.40% to 65.20%.

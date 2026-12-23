@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5eea592e3347698d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-modal Representation Learning for Diffusion-generated Image Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5eea592e3347698d
 **Code**: Not disclosed  
 **Area**: Safety  
 **Keywords**: Diffusion-generated image detection, cross-modal representation learning, contrastive learning, mutual distillation, NPR  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/](https://en.papernotes.org/CVPR2026/llm_safety/cross-modal_representation_learning_for_diffusion-generated_image_detection/)  
 
 ## TL;DR
 This work utilizes RGB and NPR (Neighborhood Pixel Relationship) modalities for representation learning—employing Cross-modal Contrastive Learning (CMCL) to increase inter-class separation and Cross-modal Mutual Distillation (CMMD) to tighten intra-class structures. Together, they learn a "forgery-detection-oriented" embedding space, reaching SOTA performance on three benchmarks: GenImage, DRCT-2M, and Co-Spy-Bench.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b27469e92ffa8b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/dreamrelation_relation-centric_video_customization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/dreamrelation_relation-centric_video_customization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamRelation: Relation-Centric Video Customization
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07602](https://arxiv.org/abs/2503.07602)  
 **Code**: Available (coming soon)  
 **Area**: Video Generation / Video Customization
-**Keywords**: Relation video customization, MM-DiT, LoRA, contrastive learning, disentangled learning
+**Keywords**: Relation video customization, MM-DiT, LoRA, contrastive learning, disentangled learning  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/dreamrelation_relation-centric_video_customization/](https://en.papernotes.org/ICCV2025/video_generation/dreamrelation_relation-centric_video_customization/)  
 
 ## TL;DR
 

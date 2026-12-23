@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e2f9e5c47906aa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/multi-objective_bayesian_optimization_via_adaptive_varepsilon-constraints_decomp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/multi-objective_bayesian_optimization_via_adaptive_varepsilon-constraints_decomp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Objective Bayesian Optimization via Adaptive ε-Constraints Decomposition
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.15959](https://arxiv.org/abs/2604.15959)  
 **Code**: https://github.com/YangYaohong1/STAGE-BO  
 **Area**: Bayesian Optimization / Multi-Objective Optimization  
-**Keywords**: Multi-Objective Bayesian Optimization, ε-constraint method, Pareto coverage, fill distance, Thompson sampling
+**Keywords**: Multi-Objective Bayesian Optimization, ε-constraint method, Pareto coverage, fill distance, Thompson sampling  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/multi-objective_bayesian_optimization_via_adaptive_varepsilon-constraints_decomp/](https://en.papernotes.org/ICML2026/optimization/multi-objective_bayesian_optimization_via_adaptive_varepsilon-constraints_decomp/)  
 
 ## TL;DR
 STAGE-BO reformulates MOBO as a sequence of ε-constrained single-objective Bayesian sub-problems with "thresholds adaptively selected via fill distance," solved using cEI. This achieves uniform Pareto front coverage without calculating hypervolume and is naturally compatible with hard constraints and user preferences.

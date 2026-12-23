@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 939193aabb11ccf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/reranking-based_generation_for_unbiased_perspective_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/reranking-based_generation_for_unbiased_perspective_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reranking-based Generation for Unbiased Perspective Summarization
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 939193aabb11ccf7
 **Code**: [narutatsuri/Unbiased-Perspective-Summarization](https://github.com/narutatsuri/Unbiased-Perspective-Summarization)  
 **Area**: Information Retrieval  
 **Keywords**: Perspective summarization, reranking, DPO, LLM evaluation metrics, unbiased summarization  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/reranking-based_generation_for_unbiased_perspective_summarization/](https://en.papernotes.org/ACL2025/information_retrieval/reranking-based_generation_for_unbiased_perspective_summarization/)  
 
 ## TL;DR
 

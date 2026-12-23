@@ -12,6 +12,9 @@ tags:
 content_hash: 517fe8df9a3695eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/social_computing/casce_modeling_event-controlled_community_evolution_for_information_popularity_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/social_computing/casce_modeling_event-controlled_community_evolution_for_information_popularity_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # CasCE: Modeling Event-Controlled Community Evolution for Information Popularity Prediction
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 517fe8df9a3695eb
 **Code**: [https://github.com/yukun-z/CasCE](https://github.com/yukun-z/CasCE)  
 **Area**: Social Computing  
 **Keywords**: information diffusion, popularity prediction, community evolution, controlled differential equations, Koopman operators  
+**Web**: [https://en.papernotes.org/AAAI2027/social_computing/casce_modeling_event-controlled_community_evolution_for_information_popularity_p/](https://en.papernotes.org/AAAI2027/social_computing/casce_modeling_event-controlled_community_evolution_for_information_popularity_p/)  
 
 ## TL;DR
 

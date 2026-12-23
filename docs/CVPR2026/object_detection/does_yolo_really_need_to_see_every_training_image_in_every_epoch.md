@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28103d313bc1741b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does YOLO Really Need to See Every Training Image in Every Epoch?
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17684](https://arxiv.org/abs/2603.17684)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: YOLO, training acceleration, adaptive sampling, anti-forgetting, data-efficient learning
+**Keywords**: YOLO, training acceleration, adaptive sampling, anti-forgetting, data-efficient learning  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/](https://en.papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/)  
 
 ## TL;DR
 

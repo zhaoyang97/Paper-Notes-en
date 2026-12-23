@@ -17,6 +17,9 @@ tags:
 - Orthogonal Procrustes
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Adaptive Explainer for Faithful Dictionary-Based Interpretability under Distribution Shift
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=hZQ6hH0lDD](https://openreview.net/forum?id=hZQ6hH0lDD)  
 **Code**: [https://github.com/MLAI-Yonsei/GAE](https://github.com/MLAI-Yonsei/GAE)  
 **Area**: Interpretability  
-**Keywords**: Mechanistic Interpretability, Sparse Autoencoders, Distribution Shift, Faithfulness Gap, Orthogonal Procrustes
+**Keywords**: Mechanistic Interpretability, Sparse Autoencoders, Distribution Shift, Faithfulness Gap, Orthogonal Procrustes  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/](https://en.papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/)  
 
 ## TL;DR
 Addressing the severe failure of dictionary explainers caused by the geometric rotation of active representation subspaces under distribution shifts, this paper formalizes the faithfulness gap and bounds it via second-moment shift, proposing a training-free Geometry-Adaptive Explainer (GAE) that achieves closed-form subspace alignment and constrained decoder refitting in seconds.

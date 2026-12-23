@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58d70fea2253d01e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # COOPERTRIM: Adaptive Data Selection for Uncertainty-Aware Cooperative Perception
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.13287](https://arxiv.org/abs/2602.13287)  
 **Code**: [https://cisl.ucr.edu/CooperTrim](https://cisl.ucr.edu/CooperTrim)  
 **Area**: Autonomous Driving  
-**Keywords**: Cooperative Perception, Bandwidth Optimization, Temporal Uncertainty, Feature Selection, Conformal Prediction
+**Keywords**: Cooperative Perception, Bandwidth Optimization, Temporal Uncertainty, Feature Selection, Conformal Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/](https://en.papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/)  
 
 ## TL;DR
 The CooperTrim adaptive feature selection framework is proposed, which assesses feature relevance via conformal temporal uncertainty metrics and utilizes a data-driven mechanism to dynamically determine sharing quantities. It achieves an 80.28% bandwidth reduction with comparable performance in cooperative semantic segmentation, marking the first application of selective sharing to segmentation tasks.

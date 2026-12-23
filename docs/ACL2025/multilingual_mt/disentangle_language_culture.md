@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8d2df033a940d762
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/disentangle_language_culture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/disentangle_language_culture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Language and Culture for Evaluating Multilingual Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 8d2df033a940d762
 **Code**: [https://yingjiahao14.github.io/Dual-Evaluation/](https://yingjiahao14.github.io/Dual-Evaluation/)  
 **Area**: Multilingual Translation  
 **Keywords**: Multilingual Evaluation, Cultural-Linguistic Synergy, Neuron Interpretability, Cross-Cultural Understanding, BLEnD  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/disentangle_language_culture/](https://en.papernotes.org/ACL2025/multilingual_mt/disentangle_language_culture/)  
 
 ## TL;DR
 

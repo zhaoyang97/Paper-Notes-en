@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b57bd3657dccd8cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoAVU: Egocentric Audio-Visual Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seth_EgoAVU_Egocentric_Audio-Visual_Understanding_CVPR_2026_paper.html)  
 **Code**: Project Page https://cs20s030.github.io/EgoAVU/ (No standalone repository seen)  
 **Area**: Multimodal VLM / Egocentric Video / Audio-Visual Understanding  
-**Keywords**: Egocentric video, Audio-visual understanding, Data engine, Multimodal Context Graph, MLLM instruction tuning
+**Keywords**: Egocentric video, Audio-visual understanding, Data engine, Multimodal Context Graph, MLLM instruction tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/)  
 
 ## TL;DR
 Addressing the issue where existing MLLMs "see but don't listen" and mismatch audio with incorrect visual sources in egocentric videos, this paper proposes EgoAVU, a fully automated data engine. It uses modular open-source models to generate modality-specific narrations and an explicit Multimodal Context Graph (MCG) to model audio-source relationships. The engine produces 3 million training samples (EgoAVU-Instruct) and 3,000 human-verified evaluation samples (EgoAVU-Bench). After fine-tuning, the model achieves up to a 113% relative improvement on its own benchmark and successfully generalizes to other egocentric benchmarks.

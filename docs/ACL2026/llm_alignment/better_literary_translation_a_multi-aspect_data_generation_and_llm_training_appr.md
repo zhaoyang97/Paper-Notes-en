@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6aac1bb3c34ac331
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Better Literary Translation: A Multi-Aspect Data Generation and LLM Training Approach
 
 **Conference**: ACL2026  
 **arXiv**: [2606.05924](https://arxiv.org/abs/2606.05924)  
 **Code**: No public repository; the paper provides prompt details for data generation and evaluation.  
 **Area**: LLM Alignment / Literary Machine Translation  
-**Keywords**: Literary Translation, Multi-dimensional Data Generation, Preference Optimization, Reward Model, GRPO
+**Keywords**: Literary Translation, Multi-dimensional Data Generation, Preference Optimization, Reward Model, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/](https://en.papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/)  
 
 ## TL;DR
 This paper decomposes literary translation quality into two dimensions: "expression fluency" and "literary effect." By using specialized LLMs to iteratively generate high-quality reference translations and preference pairs, the authors employ SFT + explicit Reward Model + GRPO to train LitMT. This allows 8B/14B small models to approach or even surpass some large models in English-to-Chinese literary translation.

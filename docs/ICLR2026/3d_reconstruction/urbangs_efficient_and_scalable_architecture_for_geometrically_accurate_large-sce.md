@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5343a9144df55617
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/) for clean math rendering, diagrams, and cross-venue search.
+
 # UrbanGS: Efficient and Scalable Architecture for Geometrically Accurate Large-Scale Urban Gaussian Splatting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L3utaw6SD9](https://openreview.net/forum?id=L3utaw6SD9)  
 **Code**: Not yet public (promised on GitHub after acceptance)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Large-scale scene reconstruction, Urban reconstruction, Depth-normal regularization, Adaptive pruning
+**Keywords**: Gaussian Splatting, Large-scale scene reconstruction, Urban reconstruction, Depth-normal regularization, Adaptive pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/](https://en.papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/)  
 
 ## TL;DR
 UrbanGS extends 3DGS to city-level scenes using a quartet of "depth-consistent D-Normal dual-supervised regularization + geometry-aware confidence weighting + spatially adaptive Gaussian pruning + unified partitioning." It surpasses methods like CityGaussian-v2 and VCR-GauS in rendering quality, geometric accuracy, and memory efficiency, while remaining runnable on a single A5000 without memory overflow.

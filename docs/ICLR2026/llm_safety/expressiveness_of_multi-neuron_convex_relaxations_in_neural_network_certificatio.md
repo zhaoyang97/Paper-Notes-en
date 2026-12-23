@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 96cf24aff6a1702c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expressiveness of Multi-Neuron Convex Relaxations in Neural Network Certification
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 96cf24aff6a1702c
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Convex Relaxation, Multi-Neuron Relaxation, Completeness, Convex Barrier, Certified Robustness, Formal Verification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/](https://en.papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/)  
 
 ## TL;DR
 This paper rigorously characterizes the expressiveness of multi-neuron convex relaxations for the first time, proving they are **inherently incomplete** like single-neuron relaxations (generalizing the "single-neuron convex barrier" to a "universal convex barrier"). However, completeness can be restored through **equivalent network transformations** or **input domain polyhedral partitioning**, with the partitioning complexity being strictly superior to single-neuron relaxations.

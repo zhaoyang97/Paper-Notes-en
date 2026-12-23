@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cafc7c58cb45246b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/raee_a_robust_retrieval-augmented_early_exit_framework_for_efficient_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/raee_a_robust_retrieval-augmented_early_exit_framework_for_efficient_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAEE: A Robust Retrieval-Augmented Early Exit Framework for Efficient Inference
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cafc7c58cb45246b
 **Code**: [GitHub](https://github.com/HugeRaabbit/RAEE)  
 **Area**: Information Retrieval  
 **Keywords**: Early Exit, Retrieval-Augmented, Distribution Prediction, Inference Acceleration, Error Correction  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/raee_a_robust_retrieval-augmented_early_exit_framework_for_efficient_inference/](https://en.papernotes.org/ICLR2026/information_retrieval/raee_a_robust_retrieval-augmented_early_exit_framework_for_efficient_inference/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df66ff146ef2b730
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CountGD++: Generalized Prompting for Open-World Counting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.23351](https://arxiv.org/abs/2512.23351)  
 **Code**: https://github.com/niki-amini-naieni/CountGDPlusPlus/ (Yes)  
 **Area**: Multimodal VLM / Open-world Counting  
-**Keywords**: Open-world Counting, Positive and Negative Prompts, Pseudo-exemplars, External/Synthetic Exemplars, LLM Visual Expert Agent
+**Keywords**: Open-world Counting, Positive and Negative Prompts, Pseudo-exemplars, External/Synthetic Exemplars, LLM Visual Expert Agent  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/](https://en.papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/)  
 
 ## TL;DR
 CountGD++ generalizes the "prompting" mechanism for open-world object counting: it allows users to specify "what to count" and "what NOT to count" using both text and visual exemplars. It enables the model to self-generate visual exemplars (pseudo-exemplars), borrow exemplars from external or synthetic images, and operate as an LLM-invoked counting expert agent. It achieves significant improvements in counting and detection accuracy across 8 datasets without fine-tuning (e.g., blood cell MAE dropped from ~11.5 to 1.52).

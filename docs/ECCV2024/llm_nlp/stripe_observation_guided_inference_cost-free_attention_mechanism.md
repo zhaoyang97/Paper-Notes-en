@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f2e589ab1a1ea11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stripe Observation Guided Inference Cost-Free Attention Mechanism
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **DOI**: [10.1007/978-3-031-72691-0_6](https://doi.org/10.1007/978-3-031-72691-0_6)  
 **Area**: Attention Mechanism / Model Architecture  
-**Keywords**: Stripe Attention, Inference-Free, Attention Pattern Analysis, Transformer, Structured Attention
+**Keywords**: Stripe Attention, Inference-Free, Attention Pattern Analysis, Transformer, Structured Attention  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/](https://en.papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/)  
 
 ## TL;DR
 

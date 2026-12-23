@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 62850a6cacc5a3ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/storyalign_evaluating_and_training_reward_models_for_story_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/storyalign_evaluating_and_training_reward_models_for_story_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StoryAlign: Evaluating and Training Reward Models for Story Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 62850a6cacc5a3ce
 **Code**: https://github.com/THU-KEG/StoryReward  
 **Area**: Alignment RLHF / Text Generation  
 **Keywords**: Reward Model, Story Generation, Human Preference, Preference Data Construction, Best-of-N  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/storyalign_evaluating_and_training_reward_models_for_story_generation/](https://en.papernotes.org/ICLR2026/llm_alignment/storyalign_evaluating_and_training_reward_models_for_story_generation/)  
 
 ## TL;DR
 This paper demonstrates that existing reward models struggle to identify human-preferred stories (even the strongest GPT-4o achieves only 66.3% accuracy). Consequently, the authors construct the first story preference evaluation benchmark, STORYRMB (1133 human-verified instances), and train a specialized reward model, STORYREWARD, using approximately 100,000 automatically constructed preference pairs. At an 8B scale, STORYREWARD achieves a SoTA accuracy of 75.0% on the benchmark and significantly outperforms other reward models in Best-of-N test-time scaling.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4e7858466be6ed2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/taming_knowledge_conflicts_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/taming_knowledge_conflicts_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Knowledge Conflicts in Language Models
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2503.10996](https://arxiv.org/abs/2503.10996)  
 **Code**: [GaotangLi/JUICE](https://github.com/GaotangLi/JUICE)  
 **Area**: LLM/NLP  
-**Keywords**: Knowledge Conflict, Attention Intervention, Parametric Memory, Contextual Reliance, Test-time Intervention
+**Keywords**: Knowledge Conflict, Attention Intervention, Parametric Memory, Contextual Reliance, Test-time Intervention  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/taming_knowledge_conflicts_in_language_models/](https://en.papernotes.org/ICML2025/interpretability/taming_knowledge_conflicts_in_language_models/)  
 
 ## TL;DR
 

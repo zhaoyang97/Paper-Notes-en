@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce05021eca0eef38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrismAudio: Decomposed Chain-of-Thought and Multi-dimensional Rewards for Video-to-Audio Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cIfDKEbAky](https://openreview.net/forum?id=cIfDKEbAky)  
 **Code**: Project Page https://PrismAudio.github.io (Code TBD)  
 **Area**: Video-to-Audio Generation / Multimodal  
-**Keywords**: Video foley, Decomposed Chain-of-Thought, Multi-dimensional rewards, GRPO, Flow matching diffusion
+**Keywords**: Video foley, Decomposed Chain-of-Thought, Multi-dimensional rewards, GRPO, Flow matching diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/](https://en.papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/)  
 
 ## TL;DR
 PrismAudio decomposes video-to-audio (V2A) generation into four specialized Chains-of-Thought (CoT): semantic, temporal, aesthetic, and spatial. Each CoT is paired with a corresponding reward function, and the model is optimized via multi-dimensional reinforcement learning using efficient Fast-GRPO. It achieves SOTA across four perceptual dimensions on VGGSound and the self-built AudioCanvas with fewer parameters and faster inference.

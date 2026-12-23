@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de06d857c549bcf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/mm-spatial_exploring_3d_spatial_understanding_in_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/mm-spatial_exploring_3d_spatial_understanding_in_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-Spatial: Exploring 3D Spatial Understanding in Multimodal LLMs
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.13111](https://arxiv.org/abs/2503.13111)  
 **Code**: [GitHub](https://github.com/apple/ml-cubifyanything)  
 **Area**: Multimodal VLM
-**Keywords**: 3D spatial understanding, multimodal LLM, depth estimation, multi-view, spatial reasoning
+**Keywords**: 3D spatial understanding, multimodal LLM, depth estimation, multi-view, spatial reasoning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/mm-spatial_exploring_3d_spatial_understanding_in_multimodal_llms/](https://en.papernotes.org/ICCV2025/multimodal_vlm/mm-spatial_exploring_3d_spatial_understanding_in_multimodal_llms/)  
 
 ## TL;DR
 

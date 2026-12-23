@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ab03a55e175af0ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Components: Singular Vector-Based Interpretability of Transformer Circuits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.20273](https://arxiv.org/abs/2511.20273)  
 **Code**: [GitHub](https://github.com/Exploration-Lab/Beyond-Components)  
 **Area**: LLM Interpretability / Transformer Circuit Analysis
-**Keywords**: SVD interpretability, transformer circuits, singular vectors, mechanistic interpretability, directional masking
+**Keywords**: SVD interpretability, transformer circuits, singular vectors, mechanistic interpretability, directional masking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/](https://en.papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/)  
 
 ## TL;DR
 This paper proposes a direction-level interpretability framework based on SVD singular vectors. By applying unified SVD decomposition to augmented matrices of attention heads and MLPs, combined with a learnable diagonal mask optimized via KL+L₁, the framework reveals orthogonal low-rank subfunctions superposed within a single component — on the IOI task, retaining only ~9% of directions suffices to reproduce model behavior with KLD=0.21.

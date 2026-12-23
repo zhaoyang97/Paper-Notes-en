@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2e7fae429888dfae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowHijack: A Dynamics-Aware Backdoor Attack on Flow-Matching Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2e7fae429888dfae
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Backdoor Attack, Vision-Language-Action, Flow Matching, Vector Field Dynamics, Embodied AI Safety  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/](https://en.papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/)  
 
 ## TL;DR
 Targeting flow-matching-based VLA robotics policies such as π0, this paper proposes FlowHijack, the first backdoor attack directed at "vector field dynamics." By utilizing semantic context triggers, hijacking the vector field only during the early generation stage (small $\tau$), and employing a dynamics mimicry regularizer, the attack achieves an Attack Success Rate (ASR) up to 100% while maintaining the original mission success rate. The generated malicious actions are kinematically indistinguishable from normal actions and can bypass existing defenses.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f099ab3d1ee9106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/hierloc_hyperbolic_entity_embeddings_for_hierarchical_visual_geolocation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/hierloc_hyperbolic_entity_embeddings_for_hierarchical_visual_geolocation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HierLoc: Hyperbolic Entity Embeddings for Hierarchical Visual Geolocation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.23064](https://arxiv.org/abs/2601.23064)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Visual Geolocation, Hyperbolic Embeddings, Hierarchical Entities, Contrastive Learning, Retrieval
+**Keywords**: Visual Geolocation, Hyperbolic Embeddings, Hierarchical Entities, Contrastive Learning, Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/hierloc_hyperbolic_entity_embeddings_for_hierarchical_visual_geolocation/](https://en.papernotes.org/ICLR2026/image_generation/hierloc_hyperbolic_entity_embeddings_for_hierarchical_visual_geolocation/)  
 
 ## TL;DR
 The paper proposes HierLoc, which remodels geolocation as an image-entity alignment problem in hyperbolic space. By replacing 5M+ image embeddings with 240k hierarchical geographic entity embeddings, it reduces the mean geodesic error by 19.5% and improves sub-region accuracy by 43% on the OSV5M dataset.

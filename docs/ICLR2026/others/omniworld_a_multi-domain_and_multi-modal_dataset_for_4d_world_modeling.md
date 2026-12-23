@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd187ec014408484
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniWorld: A Multi-Domain and Multi-Modal Dataset for 4D World Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1y1YFKb9pp](https://openreview.net/forum?id=1y1YFKb9pp)  
 **Code**: https://yangzhou24.github.io/OmniWorld/ (Project Page)  
 **Area**: Others  
-**Keywords**: 4D world modeling, multi-domain dataset, multi-modal annotation, geometric foundation models, camera-controllable video generation
+**Keywords**: 4D world modeling, multi-domain dataset, multi-modal annotation, geometric foundation models, camera-controllable video generation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/](https://en.papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/)  
 
 ## TL;DR
 The authors construct OmniWorld, a 4D world modeling dataset spanning four domains (simulator, robot, human, and internet) with over 300 million frames, featuring five modalities: depth, camera pose, text, optical flow, and foreground masks. By combining self-collected game engine data with 12 public datasets and an automated annotation pipeline, they demonstrate that fine-tuning existing SOTA models on OmniWorld leads to significant gains in 3D geometric reconstruction and camera-controllable video generation.

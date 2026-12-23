@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aaea8cb7d540114c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Bit is All You Need! Efficient Video Capture via Single Bit Imaging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gandikota_A_Bit_is_All_You_Need_Efficient_Video_Capture_via_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Computational Imaging  
-**Keywords**: Single-Bit Imaging, Computational Video, Time-Varying Threshold, Video Reconstruction, Low-Power Sensors
+**Keywords**: Single-Bit Imaging, Computational Video, Time-Varying Threshold, Video Reconstruction, Low-Power Sensors  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/](https://en.papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/)  
 
 ## TL;DR
 By sampling only 1 bit per pixel at the sensor end and "encoding" intensity information into the binary stream via time-varying thresholds, a video reconstruction network without optical flow recovers the full-bit-depth video. This approach eliminates the high-precision ADC, which consumes the most power, while achieving high-fidelity reconstruction with 32.77 dB PSNR on GoPro.

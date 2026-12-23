@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f3604062e9f535f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/do_it_for_her_first-order_temporal_logic_reward_specification_in_reinforcement_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/do_it_for_her_first-order_temporal_logic_reward_specification_in_reinforcement_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do It for HER: First-Order Temporal Logic Reward Specification in Reinforcement Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.06227](https://arxiv.org/abs/2602.06227)  
 **Code**: [github](https://bit.ly/4i20C4Z)  
 **Area**: Reinforcement Learning / Reward Design
-**Keywords**: LTLfMT, temporal logic, reward specification, Hindsight Experience Replay, sparse reward
+**Keywords**: LTLfMT, temporal logic, reward specification, Hindsight Experience Replay, sparse reward  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/do_it_for_her_first-order_temporal_logic_reward_specification_in_reinforcement_l/](https://en.papernotes.org/AAAI2026/reinforcement_learning/do_it_for_her_first-order_temporal_logic_reward_specification_in_reinforcement_l/)  
 
 ## TL;DR
 

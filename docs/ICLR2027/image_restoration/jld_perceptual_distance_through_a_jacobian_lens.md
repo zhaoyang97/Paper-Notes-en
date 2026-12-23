@@ -13,12 +13,16 @@ date: 2026-12-19
 content_hash: 5faff8aa54c108e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/) for clean math rendering, diagrams, and cross-venue search.
+
 # JLD: Perceptual Distance through a Jacobian Lens
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.05967](https://arxiv.org/abs/2610.05967)  
 **Area**: Image Restoration  
-**Keywords**: Perceptual Distance, Image Quality Assessment, Jacobian Lens, Vision Encoder, Label-Free Metric
+**Keywords**: Perceptual Distance, Image Quality Assessment, Jacobian Lens, Vision Encoder, Label-Free Metric  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/](https://en.papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/)  
 
 ## TL;DR
 This paper introduces the Jacobian Lens Distance (JLD), a label-free perceptual metric that distills a frozen vision encoder's (DINOv2-S) output Jacobian over 100 unlabeled images in 35 seconds into a fixed linear projection on early patch features, achieving a state-of-the-art 0.926 mean SRCC across four standard IQA benchmarks while remaining stable when image resolution doubles.

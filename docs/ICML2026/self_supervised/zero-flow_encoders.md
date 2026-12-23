@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c71338344b2dd972
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/zero-flow_encoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/zero-flow_encoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Flow Encoders
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: c71338344b2dd972
 **Code**: https://github.com/probabilityFLOW/zfe  
 **Area**: Self-Supervised Learning / Representation Learning / Flow Models  
 **Keywords**: Rectified Flow, Zero-Flow Criterion, Conditional Independence, Markov Blanket, Shortcut Problem  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/zero-flow_encoders/](https://en.papernotes.org/ICML2026/self_supervised/zero-flow_encoders/)  
 
 ## TL;DR
 The paper discovers a counter-intuitive phenomenon: a rectified flow trained with independent coupling is zero at $t=0.5$ if and only if the source and target distributions are identical ("Zero-Flow Criterion"). By generalizing this to conditional distributions, the authors prove that $\mathbf{v}_{t=0.5}=0$ is equivalent to the encoder $f(Y)$ being sufficient for predicting $X$ (conditional independence). Based on this, they design a simulation-free least-squares loss without parametric density assumptions to unifiedly learn Markov blankets in graphical models and self-supervised representations, naturally circumventing the "shortcut problem" inherent in contrastive learning.

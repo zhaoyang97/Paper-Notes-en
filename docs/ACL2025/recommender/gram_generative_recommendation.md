@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 01154b7c3e383954
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/recommender/gram_generative_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/recommender/gram_generative_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRAM: Generative Recommendation via Semantic-aware Multi-granular Late Fusion
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 01154b7c3e383954
 **Code**: [https://github.com/skleee/GRAM](https://github.com/skleee/GRAM)  
 **Area**: Recommender Systems  
 **Keywords**: Generative Recommendation, Multi-Granular Fusion, Semantic Translation, LLM Recommendation, Collaborative Filtering  
+**Web**: [https://en.papernotes.org/ACL2025/recommender/gram_generative_recommendation/](https://en.papernotes.org/ACL2025/recommender/gram_generative_recommendation/)  
 
 ## TL;DR
 

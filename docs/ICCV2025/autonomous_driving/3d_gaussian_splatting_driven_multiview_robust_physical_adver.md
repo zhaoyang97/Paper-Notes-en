@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bd6cd3562e97be7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/3d_gaussian_splatting_driven_multiview_robust_physical_adver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/3d_gaussian_splatting_driven_multiview_robust_physical_adver/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Gaussian Splatting Driven Multi-View Robust Physical Adversarial Camouflage Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.01367](https://arxiv.org/abs/2507.01367)  
 **Code**: [https://github.com/TRLou/PGA](https://github.com/TRLou/PGA)  
 **Area**: Autonomous Driving
-**Keywords**: 3D Gaussian Splatting, Physical Adversarial Attack, Adversarial Camouflage, Multi-View Robustness, Autonomous Driving Security
+**Keywords**: 3D Gaussian Splatting, Physical Adversarial Attack, Adversarial Camouflage, Multi-View Robustness, Autonomous Driving Security  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/3d_gaussian_splatting_driven_multiview_robust_physical_adver/](https://en.papernotes.org/ICCV2025/autonomous_driving/3d_gaussian_splatting_driven_multiview_robust_physical_adver/)  
 
 ## TL;DR
 

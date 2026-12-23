@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13d3c10fb88a288d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/langhops_language_grounded_hierarchical_open-vocabulary_part_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/langhops_language_grounded_hierarchical_open-vocabulary_part_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangHOPS: Language Grounded Hierarchical Open-Vocabulary Part Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25263](https://arxiv.org/abs/2510.25263)  
 **Code**: Available (to be released)  
 **Area**: Segmentation
-**Keywords**: Open-vocabulary part segmentation, object-part hierarchy, MLLM, language-space hierarchical modeling, instance segmentation
+**Keywords**: Open-vocabulary part segmentation, object-part hierarchy, MLLM, language-space hierarchical modeling, instance segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/langhops_language_grounded_hierarchical_open-vocabulary_part_segmentation/](https://en.papernotes.org/NeurIPS2025/segmentation/langhops_language_grounded_hierarchical_open-vocabulary_part_segmentation/)  
 
 ## TL;DR
 

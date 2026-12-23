@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06e24ab0f4c26b7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/comparative_evaluation_of_traditional_methods_and_deep_learning_for_brain_glioma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/comparative_evaluation_of_traditional_methods_and_deep_learning_for_brain_glioma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparative Evaluation of Traditional Methods and Deep Learning for Brain Glioma Imaging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.04796](https://arxiv.org/abs/2603.04796)  
 **Code**: None  
 **Area**: Medical Image / Segmentation  
-**Keywords**: Brain Glioma, Image Segmentation, Deep Learning, Traditional Methods, MRI
+**Keywords**: Brain Glioma, Image Segmentation, Deep Learning, Traditional Methods, MRI  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/comparative_evaluation_of_traditional_methods_and_deep_learning_for_brain_glioma/](https://en.papernotes.org/CVPR2025/segmentation/comparative_evaluation_of_traditional_methods_and_deep_learning_for_brain_glioma/)  
 
 ## TL;DR
 

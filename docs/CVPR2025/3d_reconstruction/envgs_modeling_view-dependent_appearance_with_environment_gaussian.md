@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4539cd26145622a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/envgs_modeling_view-dependent_appearance_with_environment_gaussian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/envgs_modeling_view-dependent_appearance_with_environment_gaussian/) for clean math rendering, diagrams, and cross-venue search.
+
 # EnvGS: Modeling View-Dependent Appearance with Environment Gaussian
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15215](https://arxiv.org/abs/2412.15215)  
 **Code**: [https://zju3dv.github.io/envgs](https://zju3dv.github.io/envgs)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Reflection Modeling, Ray Tracing, 2D Gaussian, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Reflection Modeling, Ray Tracing, 2D Gaussian, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/envgs_modeling_view-dependent_appearance_with_environment_gaussian/](https://en.papernotes.org/CVPR2025/3d_reconstruction/envgs_modeling_view-dependent_appearance_with_environment_gaussian/)  
 
 ## TL;DR
 This paper proposes EnvGS, which utilizes a set of environment Gaussian primitives as an explicit 3D representation to capture scene reflections. By jointly optimizing environment Gaussians and base Gaussians through a GPU RT Core-based differentiable ray-tracing renderer, it achieves real-time (26+ FPS) and high-quality specular reflection novel view synthesis in real-world scenes for the first time, significantly outperforming all real-time methods.

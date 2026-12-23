@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7e0c4734f82f372d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Portable Active Learning for Object Detection
 
 **Conference**: CVPR 2026 (Highlight)  
 **arXiv**: [2605.10349](https://arxiv.org/abs/2605.10349)  
 **Code**: None  
 **Area**: Object Detection / Active Learning  
-**Keywords**: Active Learning, Object Detection, Instance Uncertainty, Class Imbalance, Detector-Agnostic
+**Keywords**: Active Learning, Object Detection, Instance Uncertainty, Class Imbalance, Detector-Agnostic  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/)  
 
 ## TL;DR
 PAL proposes an active learning framework that **only reads detector inference outputs without modifying internal models or training pipelines**. It estimates the probability of each detection being a True Positive (TP) or False Positive (FP) using a lightweight logistic regression classifier based on two features—"pre-NMS box count + confidence"—and uses entropy as the Instance Uncertainty Score (LIUS). This is combined with three image-level signals (GUIDE) for diversity and class-balanced selection. PAL achieves higher detection accuracy with fewer annotations than baselines like PPAL on COCO, VOC, and BDD100K.

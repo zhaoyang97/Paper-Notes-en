@@ -13,6 +13,9 @@ tags:
   - "Online Gradient Guidance"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ro5UbANNbJ](https://openreview.net/forum?id=ro5UbANNbJ)  
 **Code**: [https://github.com/ZJU-OmniAI/vla-corrector](https://github.com/ZJU-OmniAI/vla-corrector)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Embodied AI, Vision-Language-Action, Action Chunking, Adaptive Action Horizon, Online Gradient Guidance
+**Keywords**: Embodied AI, Vision-Language-Action, Action Chunking, Adaptive Action Horizon, Online Gradient Guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/)  
 
 ## TL;DR
 Addressing error accumulation within open-loop blind spots of action-chunked Vision-Language-Action (VLA) models, VLA-Corrector introduces a lightweight inference-time detect-and-correct framework that monitors latent visual dynamics deviations, event-triggers action truncation, and guides flow-matching recovery via Online Gradient Guidance without retraining the VLA backbone.

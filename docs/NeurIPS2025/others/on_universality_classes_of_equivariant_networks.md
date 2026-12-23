@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 241bd36acd181c1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Universality Classes of Equivariant Networks
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.02293](https://arxiv.org/abs/2506.02293)  
 **Code**: Not available  
 **Area**: Deep Learning Theory / Equivariant Neural Networks
-**Keywords**: equivariant neural networks, universal approximation, separation power, symmetry groups, universality classes
+**Keywords**: equivariant neural networks, universal approximation, separation power, symmetry groups, universality classes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/](https://en.papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/)  
 
 ## TL;DR
 

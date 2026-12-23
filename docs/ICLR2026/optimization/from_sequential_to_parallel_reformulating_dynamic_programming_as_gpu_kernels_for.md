@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: aae0413483577f90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Sequential to Parallel: Reformulating Dynamic Programming as GPU Kernels for Large-Scale Stochastic Combinatorial Optimization
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: aae0413483577f90
 **Code**: [https://github.com/Jingyi-poly/2-stage-IRP-GPU](https://github.com/Jingyi-poly/2-stage-IRP-GPU)  
 **Area**: Stochastic Combinatorial Optimization / GPU Parallelization / Dynamic Programming  
 **Keywords**: Stochastic Programming, Sample Average Approximation (SAA), Dynamic Programming, GPU Kernels, min-plus Semiring, Vehicle Routing, Inventory Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/](https://en.papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/)  
 
 ## TL;DR
 The bottleneck of "sequentially solving second-stage integer subproblems per scenario" in stochastic combinatorial optimization is reformulated as matrix-vector multiplication over the $(\min, +)$ semiring. By designing hardware-aware GPU kernels for scenario batching, Bellman updates for over $10^6$ scenarios are evaluated in parallel within a single GPU pass, achieving speedups of one to five orders of magnitude.

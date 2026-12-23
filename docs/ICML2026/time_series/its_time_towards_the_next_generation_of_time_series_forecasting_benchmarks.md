@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93f52971fb1a9951
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/its_time_towards_the_next_generation_of_time_series_forecasting_benchmarks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/its_time_towards_the_next_generation_of_time_series_forecasting_benchmarks/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.12147](https://arxiv.org/abs/2602.12147)  
 **Code**: TBD  
 **Area**: Time Series / Benchmark Design  
-**Keywords**: Time Series Forecasting, Foundation Models, Zero-shot Evaluation, Benchmark Design, Pattern-level Evaluation
+**Keywords**: Time Series Forecasting, Foundation Models, Zero-shot Evaluation, Benchmark Design, Pattern-level Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/its_time_towards_the_next_generation_of_time_series_forecasting_benchmarks/](https://en.papernotes.org/ICML2026/time_series/its_time_towards_the_next_generation_of_time_series_forecasting_benchmarks/)  
 
 ## TL;DR
 TIME is a next-generation benchmark for **Time Series Foundation Models (TSFMs)**. It overcomes four major pain points—data reuse, quality issues, improper task configurations, and low evaluation granularity—through **human annotation + LLM-driven data cleaning**, **context-aligned task design**, and a **pattern-level evaluation perspective**. It includes 50 entirely new datasets, 98 tasks, and evaluations of 12 TSFMs.

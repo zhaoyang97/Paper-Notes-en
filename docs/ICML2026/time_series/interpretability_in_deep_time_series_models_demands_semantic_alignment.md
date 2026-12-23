@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 410cbca72c8d5773
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretability in Deep Time Series Models Demands Semantic Alignment
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02239](https://arxiv.org/abs/2602.02239)  
 **Code**: To be confirmed  
 **Area**: Time Series / Interpretability  
-**Keywords**: Semantic Alignment, Interpretability, Time Series, Concept Bottleneck, Neuro-symbolic
+**Keywords**: Semantic Alignment, Interpretability, Time Series, Concept Bottleneck, Neuro-symbolic  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/](https://en.papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/)  
 
 ## TL;DR
 This is a **position paper**—proposing that deep time series models should enforce **semantic alignment**: making a model's internal variables and mechanisms correspond to a domain expert's reasoning rather than just explaining internal computations. The core innovation defines persistence constraints for semantic alignment regarding temporal evolution (a challenge unique to time series).

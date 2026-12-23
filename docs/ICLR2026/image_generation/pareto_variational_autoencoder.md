@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cf825e3dc0e94d29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pareto Variational Autoencoder
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s5a8zBPFfe](https://openreview.net/forum?id=s5a8zBPFfe)  
 **Area**: Generative Models / Variational Autoencoders  
-**Keywords**: Heavy-tailed distributions, Symmetric Pareto, γ-power divergence, Information geometry, VAE
+**Keywords**: Heavy-tailed distributions, Symmetric Pareto, γ-power divergence, Information geometry, VAE  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/](https://en.papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/)  
 
 ## TL;DR
 To address the issues of Gaussian VAEs underestimating tail probabilities and over-regularizing the latent space, this paper proposes a multivariate heavy-tailed distribution based on the $\ell_1$-norm—the symmetric Pareto (symPareto). By substituting the KL divergence with the γ-power divergence from information geometry, the authors construct ParetoVAE with a closed-form loss. It significantly outperforms VAEs based on Gaussian, Laplace, or Student's t distributions in heavy-tailed tasks such as graph degree reconstruction, word frequency analysis, and image denoising.

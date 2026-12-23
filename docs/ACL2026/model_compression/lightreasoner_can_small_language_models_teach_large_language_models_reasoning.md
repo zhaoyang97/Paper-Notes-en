@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c1e2785b9c010da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightReasoner: Can Small Language Models Teach Large Language Models Reasoning?
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.07962](https://arxiv.org/abs/2510.07962)  
 **Code**: https://github.com/HKUDS/LightReasoner  
 **Area**: Model Compression / LLM Reasoning / Efficient Fine-tuning  
-**Keywords**: Small model teacher, reasoning distillation, KL divergence, selective fine-tuning, LoRA
+**Keywords**: Small model teacher, reasoning distillation, KL divergence, selective fine-tuning, LoRA  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/](https://en.papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/)  
 
 ## TL;DR
 LightReasoner uses the token distribution difference between a weaker Amateur model and a stronger Expert model to automatically identify high-value reasoning steps. It then performs contrastive self-distillation only on these steps, allowing mathematical reasoning models to match or exceed SFT performance while significantly reducing sampling, training time, and tuning tokens.

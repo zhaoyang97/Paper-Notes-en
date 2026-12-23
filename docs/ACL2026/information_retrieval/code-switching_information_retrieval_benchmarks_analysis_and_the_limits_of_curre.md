@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 705dfa4df9d08e73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Code-Switching Information Retrieval: Benchmarks, Analysis, and the Limits of Current Retrievers
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17632](https://arxiv.org/abs/2604.17632)  
 **Code**: GitHub + HuggingFace Dataset (Available)  
 **Area**: Information Retrieval / Multilingual  
-**Keywords**: Code-switching, Multilingual Retrieval, MTEB Benchmark, Vocabulary Expansion, Embedding Space
+**Keywords**: Code-switching, Multilingual Retrieval, MTEB Benchmark, Vocabulary Expansion, Embedding Space  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/](https://en.papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/)  
 
 ## TL;DR
 This paper presents the first systematic evaluation of the impact of "code-switched queries" on modern IR systems. The authors propose the manually annotated CSR-L benchmark and an LLM-generated 11-task CS-MTEB suite. They find that even strong 8B multilingual models suffer a drop of 4–13 points in nDCG@10 under query-side code-switching, with rerankers plummeting from 60 to 25. Lexicon-based vocabulary expansion is shown to mitigate the issue but fails to close the gap to monolingual baselines.

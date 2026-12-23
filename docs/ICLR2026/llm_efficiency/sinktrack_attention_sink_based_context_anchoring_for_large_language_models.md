@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 760c69e26f9dbd7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/sinktrack_attention_sink_based_context_anchoring_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/sinktrack_attention_sink_based_context_anchoring_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SinkTrack: Attention Sink based Context Anchoring for Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gg1aPETCL6](https://openreview.net/forum?id=Gg1aPETCL6)  
 **Code**: TBD  
 **Area**: LLM Efficiency  
-**Keywords**: Attention Sink, Context Anchoring, Long Context Reasoning, Inference-time Intervention, Hallucination Mitigation
+**Keywords**: Attention Sink, Context Anchoring, Long Context Reasoning, Inference-time Intervention, Hallucination Mitigation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/sinktrack_attention_sink_based_context_anchoring_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/sinktrack_attention_sink_based_context_anchoring_for_large_language_models/)  
 
 ## TL;DR
 SinkTrack transforms the naturally stable `<BOS>` attention sink in decoder-only LLMs into a context anchor. By utilizing training-free dual-track cross-attention to inject input context into `<BOS>` during the prefill stage, it mitigates hallucinations and long-context forgetting with almost zero additional decoding overhead.

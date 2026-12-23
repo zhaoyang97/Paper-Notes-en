@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: b984e833d83fd541
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # AAD-1: Asymmetric Adversarial Distillation for One-Step Autoregressive Video Generation
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: b984e833d83fd541
 **Code**: https://aad-1.github.io/  
 **Area**: Video Generation  
 **Keywords**: Video Generation, Autoregressive Diffusion, One-step Distillation, Adversarial Distillation, Long Video Consistency  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/](https://en.papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/)  
 
 ## TL;DR
 AAD-1 utilizes asymmetric adversarial distillation featuring a "causal generator + bidirectional video-level discriminator" alongside DMD warmup to compress autoregressive image-to-video generation into a single sampling step per chunk, effectively mitigating motion collapse and long-range drift.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 669fc39f070988f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-driven_progressive_target_manipulation_for_source-free_domain_adaptati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-driven_progressive_target_manipulation_for_source-free_domain_adaptati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-Driven Progressive Target Manipulation for Source-Free Domain Adaptation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25279](https://arxiv.org/abs/2510.25279)  
 **Code**: N/A  
 **Area**: Image Generation / Diffusion Models / Domain Adaptation
-**Keywords**: Source-Free Domain Adaptation, Diffusion Models, Pseudo-Target Domain Generation, Progressive Optimization, Semantic Transformation
+**Keywords**: Source-Free Domain Adaptation, Diffusion Models, Pseudo-Target Domain Generation, Progressive Optimization, Semantic Transformation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-driven_progressive_target_manipulation_for_source-free_domain_adaptati/](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-driven_progressive_target_manipulation_for_source-free_domain_adaptati/)  
 
 ## TL;DR
 

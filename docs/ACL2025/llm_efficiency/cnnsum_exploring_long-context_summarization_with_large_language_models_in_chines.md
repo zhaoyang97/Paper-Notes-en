@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76021ef4dd00c3ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/cnnsum_exploring_long-context_summarization_with_large_language_models_in_chines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/cnnsum_exploring_long-context_summarization_with_large_language_models_in_chines/) for clean math rendering, diagrams, and cross-venue search.
+
 # CNNSum: Exploring Long-Context Summarization with Large Language Models in Chinese Novels
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.02819](https://arxiv.org/abs/2412.02819)  
 **Code**: [GitHub](https://github.com/CxsGhost/CNNSum)  
 **Area**: LLM Efficiency  
-**Keywords**: long-context summarization, Chinese novels, benchmark, LLM evaluation, RoPE extrapolation
+**Keywords**: long-context summarization, Chinese novels, benchmark, LLM evaluation, RoPE extrapolation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/cnnsum_exploring_long-context_summarization_with_large_language_models_in_chines/](https://en.papernotes.org/ACL2025/llm_efficiency/cnnsum_exploring_long-context_summarization_with_large_language_models_in_chines/)  
 
 ## TL;DR
 

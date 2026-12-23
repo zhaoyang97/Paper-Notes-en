@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 5cc1ab8bf6e904d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context Tokens are Anchors: Understanding the Repeat Curse in dMLLMs from an Information Flow Perspective
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 5cc1ab8bf6e904d6
 **Code**: [https://github.com/ErikZ719/CoTA](https://github.com/ErikZ719/CoTA)  
 **Area**: Multimodal Large Language Models / Diffusion Language Models / Interpretability  
 **Keywords**: dMLLM, Repeat Curse, Cache Acceleration, Information Flow, Attention Anchors, Information Entropy, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/](https://en.papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/)  
 
 ## TL;DR
 This paper discovers that diffusion-based Multimodal Large Language Models (dMLLMs) suffer from severe text repetition (Repeat Curse) when using cache acceleration. From an information flow perspective, the root cause is identified as the disruption of "context anchor token" information flow and the failure of deep-layer information entropy to converge. Based on this, the training-free CoTA (Contextual Attention Enhancement + Entropy-guided Voting) is proposed to eliminate repetition.

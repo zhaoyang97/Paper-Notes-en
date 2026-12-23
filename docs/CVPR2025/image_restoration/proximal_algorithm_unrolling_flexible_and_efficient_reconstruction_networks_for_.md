@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2dabf30e11035aa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/proximal_algorithm_unrolling_flexible_and_efficient_reconstruction_networks_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/proximal_algorithm_unrolling_flexible_and_efficient_reconstruction_networks_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proximal Algorithm Unrolling: Flexible and Efficient Reconstruction Networks for Single-Pixel Imaging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.23180](https://arxiv.org/abs/2505.23180)  
 **Code**: [https://github.com/pwangcs/ProxUnroll](https://github.com/pwangcs/ProxUnroll)  
 **Area**: Image Restoration / Compressed Sensing  
-**Keywords**: Single-Pixel Imaging, Algorithm Unrolling, Proximal Operator, Plug-and-Play, Compressed Sensing Reconstruction
+**Keywords**: Single-Pixel Imaging, Algorithm Unrolling, Proximal Operator, Plug-and-Play, Compressed Sensing Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/proximal_algorithm_unrolling_flexible_and_efficient_reconstruction_networks_for_/](https://en.papernotes.org/CVPR2025/image_restoration/proximal_algorithm_unrolling_flexible_and_efficient_reconstruction_networks_for_/)  
 
 ## TL;DR
 

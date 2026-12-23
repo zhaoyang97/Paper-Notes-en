@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9acc21c5899fc566
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/rcae_recursive_reconstruction_framework_for_unsupervised_industrial_anomaly_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/rcae_recursive_reconstruction_framework_for_unsupervised_industrial_anomaly_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # RcAE: Recursive Reconstruction Framework for Unsupervised Industrial Anomaly Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11284](https://arxiv.org/abs/2512.11284)  
 **Code**: None  
 **Area**: Other
-**Keywords**: anomaly detection, autoencoder, recursive reconstruction, industrial defect detection, unsupervised learning
+**Keywords**: anomaly detection, autoencoder, recursive reconstruction, industrial defect detection, unsupervised learning  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/rcae_recursive_reconstruction_framework_for_unsupervised_industrial_anomaly_dete/](https://en.papernotes.org/AAAI2026/object_detection/rcae_recursive_reconstruction_framework_for_unsupervised_industrial_anomaly_dete/)  
 
 ## TL;DR
 

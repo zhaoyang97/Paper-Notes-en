@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7eb7763c80763dc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FocusLLM: Precise Understanding of Long Context by Dynamic Condensing
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.11745](https://arxiv.org/abs/2408.11745)  
 **Code**: [https://github.com/leezythu/focusllm](https://github.com/leezythu/focusllm)  
 **Area**: LLM Efficiency  
-**Keywords**: Long Context Understanding, Context Compression, Parallel Decoding, Dynamic Condensing, Lossless Information
+**Keywords**: Long Context Understanding, Context Compression, Parallel Decoding, Dynamic Condensing, Lossless Information  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/](https://en.papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/)  
 
 ## TL;DR
 This paper proposes FocusLLM, a framework that dynamically condenses key information from long text by partitioning it into chunks and injecting dynamic prompts into each chunk. These chunks are condensed into candidate tokens using a trainable mechanism, which are then aggregated into the local context via a parallel decoding mechanism to generate the next token. Only requiring an 8K training length and a 0.5B token training budget, it successfully extends LLaMA-2 to a 400K context, outperforming all baselines on LongBench and ∞-Bench.

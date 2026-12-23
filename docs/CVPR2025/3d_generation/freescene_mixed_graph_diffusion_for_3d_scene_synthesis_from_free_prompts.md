@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40786862d8b7fad7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeScene: Mixed Graph Diffusion for 3D Scene Synthesis from Free Prompts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.02781](https://arxiv.org/abs/2506.02781)  
 **Code**: [https://cangmushui.github.io/FreeScene-io/](https://cangmushui.github.io/FreeScene-io/) (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Indoor Scene Synthesis, Graph Diffusion Models, Scene Graphs, VLM, Controllable Generation
+**Keywords**: Indoor Scene Synthesis, Graph Diffusion Models, Scene Graphs, VLM, Controllable Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/](https://en.papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/)  
 
 ## TL;DR
 FreeScene proposes a user-friendly indoor scene synthesis framework. It utilizes a VLM-driven Graph Designer to convert free-form text/image inputs into scene graphs, and then uses a Mixed Graph Diffusion Transformer (MG-DiT) to perform graph-aware denoising in a hybrid continuous-discrete space. It unifiedly supports multiple tasks such as text-to-scene and graph-to-scene, outperforming existing methods in both generation quality and controllability.

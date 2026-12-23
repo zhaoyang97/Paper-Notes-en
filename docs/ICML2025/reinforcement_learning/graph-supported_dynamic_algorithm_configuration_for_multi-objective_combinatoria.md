@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a3fed7241c41b5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-Supported Dynamic Algorithm Configuration for Multi-Objective Combinatorial Optimization
 
 **Conference**: ICML2025  
 **arXiv**: [2505.16471](https://arxiv.org/abs/2505.16471)  
 **Code**: [GitHub](https://github.com/RobbertReijnen/GS-MODAC)  
 **Area**: Algorithm Configuration / Multi-Objective Combinatorial Optimization  
-**Keywords**: Dynamic Algorithm Configuration, Graph Neural Networks, Deep Reinforcement Learning, Multi-Objective Evolutionary Algorithms, Pareto Optimization
+**Keywords**: Dynamic Algorithm Configuration, Graph Neural Networks, Deep Reinforcement Learning, Multi-Objective Evolutionary Algorithms, Pareto Optimization  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/](https://en.papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/)  
 
 ## TL;DR
 

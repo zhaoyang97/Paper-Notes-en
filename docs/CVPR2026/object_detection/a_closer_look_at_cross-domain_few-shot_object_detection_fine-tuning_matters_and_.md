@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2905b0537651eb0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/a_closer_look_at_cross-domain_few-shot_object_detection_fine-tuning_matters_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/a_closer_look_at_cross-domain_few-shot_object_detection_fine-tuning_matters_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Closer Look at Cross-Domain Few-Shot Object Detection: Fine-Tuning Matters and Parallel Decoder Helps
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28182](https://arxiv.org/abs/2603.28182)  
 **Code**: [https://github.com/Intellindust-AI-Lab/FT-FSOD](https://github.com/Intellindust-AI-Lab/FT-FSOD)  
 **Area**: Object Detection  
-**Keywords**: Few-shot object detection, cross-domain transfer, Hybrid Ensemble Decoder, progressive fine-tuning, OOD robustness
+**Keywords**: Few-shot object detection, cross-domain transfer, Hybrid Ensemble Decoder, progressive fine-tuning, OOD robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/a_closer_look_at_cross-domain_few-shot_object_detection_fine-tuning_matters_and_/](https://en.papernotes.org/CVPR2026/object_detection/a_closer_look_at_cross-domain_few-shot_object_detection_fine-tuning_matters_and_/)  
 
 ## TL;DR
 This paper proposes the Hybrid Ensemble Decoder (HED) and a progressive fine-tuning strategy for cross-domain few-shot object detection (CD-FSOD). By parallelizing part of the decoding layers and introducing prediction diversity through randomly initialized denoising queries, the method achieves SOTA performance on CD-FSOD, ODinW-13, and RF100-VL benchmarks without introducing any additional parameters.

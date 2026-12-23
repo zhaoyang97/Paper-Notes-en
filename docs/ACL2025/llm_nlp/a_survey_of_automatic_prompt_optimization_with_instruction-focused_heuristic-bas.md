@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa123980b4f740d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey of Automatic Prompt Optimization with Instruction-focused Heuristic-based Search Algorithm
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.18746](https://arxiv.org/abs/2502.18746)  
 **Code**: [GitHub](https://github.com/jxzhangjhu/Awesome-LLM-Prompt-Optimization)  
 **Area**: LLM/NLP  
-**Keywords**: Automatic Prompt Optimization, Heuristic Search, Instruction Optimization, Evolutionary Algorithm, Taxonomy
+**Keywords**: Automatic Prompt Optimization, Heuristic Search, Instruction Optimization, Evolutionary Algorithm, Taxonomy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/](https://en.papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/)  
 
 ## TL;DR
 This paper presents a systematic survey of over 80 automatic prompt optimization (APO) methods based on heuristic search algorithms, proposing a five-dimensional taxonomy (Where/What/What criteria/Which operators/Which algorithms) to unify fragmented research into a comprehensive analytical framework.

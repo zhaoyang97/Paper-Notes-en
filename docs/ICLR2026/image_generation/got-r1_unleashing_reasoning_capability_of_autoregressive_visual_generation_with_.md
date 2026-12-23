@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f1867f27f760d3ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GoT-R1: Unleashing Reasoning Capability of Autoregressive Visual Generation with Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f1867f27f760d3ca
 **Code**: [https://github.com/gogoduan/GoT-R1](https://github.com/gogoduan/GoT-R1)  
 **Area**: Image Generation / Autoregressive Visual Generation / Reinforcement Learning  
 **Keywords**: Autoregressive Image Generation, Generation Chain-of-Thought, GRPO, MLLM Reward Model, Compositional Generation, Semantic-Spatial Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/](https://en.papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/)  
 
 ## TL;DR
 GoT-R1 transfers the success of "exploring reasoning strategies via Reinforcement Learning" (like GRPO in LLMs) to autoregressive image generation. By utilizing a dual-stage multi-dimensional reward scored by an MLLM to simultaneously supervise the "reasoning chain" and the "final image," the model significantly improves generation fidelity for compositional prompts involving multiple objects, precise spatial relations, and attribute binding.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9a77ce21bd49fe09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Transduction with Latent Analogies for Offline Goal-Conditioned Reinforcement Learning
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 9a77ce21bd49fe09
 **Code**: https://rllab-snu.github.io/projects/CTA/  
 **Area**: Robotics  
 **Keywords**: Offline goal-conditioned reinforcement learning, compositional generalization, analogy transduction, temporal distance difference field, bilinear transduction  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/](https://en.papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/)  
 
 ## TL;DR
 

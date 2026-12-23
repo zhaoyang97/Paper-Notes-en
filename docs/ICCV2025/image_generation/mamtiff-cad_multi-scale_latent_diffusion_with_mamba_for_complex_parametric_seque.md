@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 18cdba328f84771a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/mamtiff-cad_multi-scale_latent_diffusion_with_mamba_for_complex_parametric_seque/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/mamtiff-cad_multi-scale_latent_diffusion_with_mamba_for_complex_parametric_seque/) for clean math rendering, diagrams, and cross-venue search.
+
 # MamTiff-CAD: Multi-Scale Latent Diffusion with Mamba+ for Complex Parametric Sequence
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 18cdba328f84771a
 - **Code**: Not released
 - **Area**: Diffusion Models · CAD Generation
 - **Keywords**: Parametric CAD, Mamba, Long Sequence Modeling, Multi-Scale Transformer, Diffusion Models
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/mamtiff-cad_multi-scale_latent_diffusion_with_mamba_for_complex_parametric_seque/](https://en.papernotes.org/ICCV2025/image_generation/mamtiff-cad_multi-scale_latent_diffusion_with_mamba_for_complex_parametric_seque/)
 
 ## TL;DR
 This paper proposes MamTiff-CAD, a framework that combines a Mamba+-based encoder with a Transformer decoder in an autoencoder to learn latent representations of CAD command sequences, followed by a multi-scale Transformer diffusion model for generation. It is the first method to generate complex CAD models with sequence lengths of 60–256 commands.

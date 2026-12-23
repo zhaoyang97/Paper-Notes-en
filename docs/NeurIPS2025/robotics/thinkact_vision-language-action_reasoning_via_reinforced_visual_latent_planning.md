@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d09ad5b8842e977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/thinkact_vision-language-action_reasoning_via_reinforced_visual_latent_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/thinkact_vision-language-action_reasoning_via_reinforced_visual_latent_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.16815](https://arxiv.org/abs/2507.16815)  
 **Code**: [Project Page](https://jasper0314-huang.github.io/thinkact-vla/)  
 **Area**: Robotics
-**Keywords**: VLA reasoning, reinforcement learning, visual latent planning, embodied reasoning, dual-system architecture
+**Keywords**: VLA reasoning, reinforcement learning, visual latent planning, embodied reasoning, dual-system architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/thinkact_vision-language-action_reasoning_via_reinforced_visual_latent_planning/](https://en.papernotes.org/NeurIPS2025/robotics/thinkact_vision-language-action_reasoning_via_reinforced_visual_latent_planning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69d9a9da0eae45dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/tlb-vfi_temporal-aware_latent_brownian_bridge_diffusion_for_video_frame_interpol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/tlb-vfi_temporal-aware_latent_brownian_bridge_diffusion_for_video_frame_interpol/) for clean math rendering, diagrams, and cross-venue search.
+
 # TLB-VFI: Temporal-Aware Latent Brownian Bridge Diffusion for Video Frame Interpolation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04984](https://arxiv.org/abs/2507.04984)  
 **Code**: [Project Page](https://github.com/)  
 **Area**: Video Frame Interpolation / Diffusion Models
-**Keywords**: Video Frame Interpolation, Brownian Bridge Diffusion, Temporal-Aware Autoencoder, 3D Wavelet, Optical Flow Guidance
+**Keywords**: Video Frame Interpolation, Brownian Bridge Diffusion, Temporal-Aware Autoencoder, 3D Wavelet, Optical Flow Guidance  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/tlb-vfi_temporal-aware_latent_brownian_bridge_diffusion_for_video_frame_interpol/](https://en.papernotes.org/ICCV2025/image_generation/tlb-vfi_temporal-aware_latent_brownian_bridge_diffusion_for_video_frame_interpol/)  
 
 ## TL;DR
 

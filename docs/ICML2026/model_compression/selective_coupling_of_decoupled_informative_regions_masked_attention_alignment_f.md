@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cf30374bf5fdef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selective Coupling of Decoupled Informative Regions: Masked Attention Alignment for Data-Free Quantization of Vision Transformers
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04373](https://arxiv.org/abs/2606.04373)  
 **Code**: https://github.com/hfutqian/MaskAQ  
 **Area**: Model Compression / Data-Free Quantization / ViT  
-**Keywords**: Data-Free Quantization, ViT, Attention Alignment, Information Bottleneck, Sample Synthesis
+**Keywords**: Data-Free Quantization, ViT, Attention Alignment, Information Bottleneck, Sample Synthesis  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/](https://en.papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/)  
 
 ## TL;DR
 MaskAQ redefines Data-Free Quantization (DFQ) for ViTs as "aligning the attention of the full-precision model $P$ and quantized model $Q$ on sparse informative regions of synthetic samples." By decoupling foreground patches through differential entropy maximization, aligning attention with adaptive masks, and utilizing periodic refreshing to let samples evolve with $Q$, MaskAQ improves ImageNet Top-1 accuracy by 3.1% over the previous SOTA on 3-bit DeiT-T.

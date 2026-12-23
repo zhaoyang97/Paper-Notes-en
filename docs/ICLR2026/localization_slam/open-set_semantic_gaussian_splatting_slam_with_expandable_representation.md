@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 893685f5e5470e8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-Set Semantic Gaussian Splatting SLAM with Expandable Representation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E68dgQUzrC](https://openreview.net/forum?id=E68dgQUzrC)  
 **Code**: To be confirmed (Authors state it will be released on the Project Page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Gaussian Splatting, SLAM, Open-set Semantics, Expandable Feature Pool, Cross-view Consistency
+**Keywords**: Gaussian Splatting, SLAM, Open-set Semantics, Expandable Feature Pool, Cross-view Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/](https://en.papernotes.org/ICLR2026/localization_slam/open-set_semantic_gaussian_splatting_slam_with_expandable_representation/)  
 
 ## TL;DR
 This work integrates a **dynamically expandable semantic feature pool** into 3DGS-SLAM. Each 3D Gaussian stores only a low-dimensional index key to soft-aggregate semantics from the shared pool on demand. This enables online reconstruction of 3D scenes with open-vocabulary semantics using minimal memory. Consistency targets and semantic stability guidance are employed to resolve cross-view semantic inconsistencies, improving rendering, trajectory, and segmentation quality in both Replica and handheld captured scenes.

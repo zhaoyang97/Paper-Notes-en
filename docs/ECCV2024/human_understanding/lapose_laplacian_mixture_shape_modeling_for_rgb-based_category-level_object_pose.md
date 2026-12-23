@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c947d9198ca2851e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaPose: Laplacian Mixture Shape Modeling for RGB-Based Category-Level Object Pose Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.15727](https://arxiv.org/abs/2409.15727)  
 **Code**: [github.com/lolrudy/LaPose](https://github.com/lolrudy/LaPose)  
 **Area**: Human Understanding  
-**Keywords**: Category-Level Object Pose Estimation, RGB-only, Laplacian Mixture Model, Scale-Invariant Representation, PnP
+**Keywords**: Category-Level Object Pose Estimation, RGB-only, Laplacian Mixture Model, Scale-Invariant Representation, PnP  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/](https://en.papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/)  
 
 ## TL;DR
 

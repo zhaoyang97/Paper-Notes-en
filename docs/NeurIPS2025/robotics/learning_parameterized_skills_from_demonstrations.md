@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7635cb3dca62c435
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Parameterized Skills from Demonstrations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24095](https://arxiv.org/abs/2510.24095)  
 **Code**: [GitHub](https://github.com/guptbot/DEPS)  
 **Area**: Optimization (Robot Learning / Skill Discovery)
-**Keywords**: Parameterized skills, learning from demonstrations, hierarchical policy, variational inference, robot manipulation
+**Keywords**: Parameterized skills, learning from demonstrations, hierarchical policy, variational inference, robot manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/](https://en.papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/)  
 
 ## TL;DR
 

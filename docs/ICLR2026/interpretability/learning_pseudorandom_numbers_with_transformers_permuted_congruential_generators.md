@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 513565c10aff2443
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Pseudorandom Numbers with Transformers: Permuted Congruential Generators, Curricula, and Interpretability
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 513565c10aff2443
 **Code**: To be confirmed  
 **Area**: Interpretability / Transformer Capabilities  
 **Keywords**: Pseudorandom Number Generators, PCG, in-context learning, Curriculum Learning, Scaling Laws, Embedding Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/](https://en.papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/)  
 
 ## TL;DR
 Transformers can crack NumPy's default random number generator, PCG, purely via in-context sequence data (surpassing classical attack assumptions). The required context length scales with the modulus as $\sqrt{m}$. Training on large moduli necessitates curriculum learning, and the embedding layer spontaneously clusters integers based on a "rotation-invariant zero-run structure."

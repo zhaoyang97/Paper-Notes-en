@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6eaaa6b5c55a7f60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/transferable_backdoor_attacks_for_code_models_via_sharpness-aware_adversarial_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/transferable_backdoor_attacks_for_code_models_via_sharpness-aware_adversarial_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transferable Backdoor Attacks for Code Models via Sharpness-Aware Adversarial Perturbation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2602.11213](https://arxiv.org/abs/2602.11213)  
 **Code**: [github.com/ChangShuyu/STAB](https://github.com/ChangShuyu/STAB)  
 **Area**: Safety  
-**Keywords**: backdoor attack, code models, transferability, Sharpness-Aware Minimization, adversarial perturbation
+**Keywords**: backdoor attack, code models, transferability, Sharpness-Aware Minimization, adversarial perturbation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/transferable_backdoor_attacks_for_code_models_via_sharpness-aware_adversarial_pe/](https://en.papernotes.org/AAAI2026/llm_safety/transferable_backdoor_attacks_for_code_models_via_sharpness-aware_adversarial_pe/)  
 
 ## TL;DR
 

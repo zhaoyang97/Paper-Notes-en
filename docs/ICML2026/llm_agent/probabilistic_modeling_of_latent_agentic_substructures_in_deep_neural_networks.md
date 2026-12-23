@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 756a39ff93780d01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Modeling of Latent Agentic Substructures in Deep Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.06701](https://arxiv.org/abs/2509.06701)  
 **Code**: None (Theoretical paper)  
 **Area**: LLM Agent / AI Alignment / Probabilistic Modeling  
-**Keywords**: Sub-agent structures, Log-pooling, Epistemic utility, Waluigi effect, Alignment theory
+**Keywords**: Sub-agent structures, Log-pooling, Epistemic utility, Waluigi effect, Alignment theory  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/](https://en.papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/)  
 
 ## TL;DR
 The authors formalize neural networks (specifically LLMs) as composite agents synthesized through the log-weighted pooling of multiple implicit sub-agents (each defined as a probability distribution over outcomes). Under the framework of epistemic utility $W_i(o)=\log P_i(o)$, it is proven that "strict unanimity" is impossible under linear pooling or binary outcomes, but feasible when $|\mathcal O|\ge 3$. Consequently, an alignment principle is derived: "explicitly manifesting Waluigi before suppression" is strictly superior to "only reinforcing Luigi."

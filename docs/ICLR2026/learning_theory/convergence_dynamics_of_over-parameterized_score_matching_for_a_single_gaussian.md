@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 6c60508dd5488353
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergence Dynamics of Over-Parameterized Score Matching for a Single Gaussian
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VDIH6L8ANo](https://openreview.net/forum?id=VDIH6L8ANo)  
 **Code**: Provided in supplementary materials (no public repository given)  
 **Area**: Learning Theory / Diffusion Model Theory / Optimization Convergence Analysis  
-**Keywords**: Score matching, Over-parameterization, Gradient descent convergence, Gaussian mixture, Optimization dynamics
+**Keywords**: Score matching, Over-parameterization, Gradient descent convergence, Gaussian mixture, Optimization dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/](https://en.papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/)  
 
 ## TL;DR
 This paper theoretically analyzes the convergence dynamics of gradient descent on the score matching objective when learning a single Gaussian distribution using an over-parameterized student model ($n \ge 2$ learnable means). It proves global convergence under large noise scales and reveals two distinct phase transitions at small noise scales: "all parameters converge" vs. "one parameter converges while others diverge to infinity, yet loss vanishes at $O(1/\tau)$". A nearly matching lower bound is also provided.

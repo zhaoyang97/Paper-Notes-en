@@ -13,13 +13,17 @@ tags:
   - "Human Search Trajectories"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # GISA: A Benchmark for General Information Seeking Assistant
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.08543](https://arxiv.org/abs/2602.08543)  
 **Code**: [https://github.com/RUC-NLPIR/GISA](https://github.com/RUC-NLPIR/GISA)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Search Agents, Benchmark Evaluation, Information Retrieval, Deterministic Evaluation, Human Search Trajectories
+**Keywords**: Search Agents, Benchmark Evaluation, Information Retrieval, Deterministic Evaluation, Human Search Trajectories  
+**Web**: [https://en.papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/](https://en.papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/)  
 
 ## TL;DR
 Addressing key flaws in current search agent benchmarks—such as reverse-engineered queries, artificial separation of depth and breadth, static answers vulnerable to pre-training contamination, and unstable LLM judges—GISA introduces a human-crafted benchmark featuring four structured answer types, dynamic live subsets, and complete human search trajectories for process-level supervision.

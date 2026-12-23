@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb45df965f27289b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Canaries for Privacy Auditing with Metagradient Descent
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3xkYXuHDA6](https://openreview.net/forum?id=3xkYXuHDA6)  
 **Code**: To be confirmed (Paper promises a public repository for the final version)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, DP-SGD, Privacy Auditing, Canary Optimization, Metagradient
+**Keywords**: Differential Privacy, DP-SGD, Privacy Auditing, Canary Optimization, Metagradient  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/](https://en.papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/)  
 
 ## TL;DR
 This paper employs metagradient descent to directly optimize the set of canaries (probe samples) used in privacy auditing. In black-box, single-training differential privacy (DP) auditing scenarios, this approach improves the empirical privacy lower bound $\varepsilon$ by several times compared to existing random or mislabeled canaries, relying solely on the final model output.

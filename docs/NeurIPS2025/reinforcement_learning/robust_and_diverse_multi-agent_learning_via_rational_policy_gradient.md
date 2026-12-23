@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba0bd14199de59db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/robust_and_diverse_multi-agent_learning_via_rational_policy_gradient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/robust_and_diverse_multi-agent_learning_via_rational_policy_gradient/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust and Diverse Multi-Agent Learning via Rational Policy Gradient
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.09535](https://arxiv.org/abs/2511.09535)  
 **Code**: [GitHub](https://github.com/niklaslauffer/rational-policy-gradient)  
 **Area**: Reinforcement Learning
-**Keywords**: Multi-Agent Reinforcement Learning, Adversarial Optimization, Suicidal Behavior, Policy Gradient, Cooperative Games
+**Keywords**: Multi-Agent Reinforcement Learning, Adversarial Optimization, Suicidal Behavior, Policy Gradient, Cooperative Games  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/robust_and_diverse_multi-agent_learning_via_rational_policy_gradient/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/robust_and_diverse_multi-agent_learning_via_rational_policy_gradient/)  
 
 ## TL;DR
 

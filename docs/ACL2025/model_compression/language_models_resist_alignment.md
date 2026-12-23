@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e0d25296f19369da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/language_models_resist_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/language_models_resist_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models Resist Alignment: Evidence From Data Compression
 
 **Conference**: ACL 2025 (Best Paper Award)  
@@ -22,6 +25,7 @@ content_hash: e0d25296f19369da
 **Code**: [pku-lm-resist-alignment.github.io](https://pku-lm-resist-alignment.github.io)  
 **Area**: Model Compression  
 **Keywords**: elasticity, inverse alignment, compression theory, alignment fragility, Hooke's Law analogy  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/language_models_resist_alignment/](https://en.papernotes.org/ACL2025/model_compression/language_models_resist_alignment/)  
 
 ## TL;DR
 

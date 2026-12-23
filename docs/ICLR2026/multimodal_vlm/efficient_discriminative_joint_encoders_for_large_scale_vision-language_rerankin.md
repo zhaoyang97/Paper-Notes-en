@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bd8fab6f3d00f37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Discriminative Joint Encoders for Large Scale Vision-Language Re-ranking
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.06820](https://arxiv.org/abs/2510.06820)  
 **Code**: [GitHub](https://github.com/gitanony04-lab/Simple-Efficient-Fusion)  
 **Area**: Information Retrieval  
-**Keywords**: Vision-Language Retrieval, Joint Encoder, Re-ranking, Token Compression, Efficient Inference
+**Keywords**: Vision-Language Retrieval, Joint Encoder, Re-ranking, Token Compression, Efficient Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/](https://en.papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/)  
 
 ## TL;DR
 The paper proposes EDJE (Efficient Discriminative Joint Encoder), which achieves high-throughput inference at 50k image-text pairs/second by offlining visual feature extraction and using lightweight attention adapters to compress visual tokens. It matches the performance of existing joint encoders on Flickr (zero-shot) and COCO (fine-tuned) while requiring only 49kB of storage per image.

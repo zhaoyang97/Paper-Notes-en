@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: def6ff18d5a30ad6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Matching with Semidiscrete Couplings
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: def6ff18d5a30ad6
 **Code**: [OTT-JAX (ott-jax/ott)](https://github.com/ott-jax/ott)  
 **Area**: Image Generation / Flow Matching / Optimal Transport  
 **Keywords**: Flow Matching, Optimal Transport, Semidiscrete OT, Generative Models, MIPS  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/](https://en.papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/)  
 
 ## TL;DR
 Replaces the "batch-wise $n \times n$ optimal transport" in OT-guided Flow Matching with a one-time fit of an $N$-dimensional dual potential vector and an online Maximum Inner Product Search (MIPS) to assign noise to data points. By removing the quadratic dependence on batch size $n$ found in OT-FM, this method consistently outperforms standard FM and OT-FM across multiple datasets, conditional/unconditional tasks, and even single-step mean-flow generation.

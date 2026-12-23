@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08447d53c74ba711
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prototypical Action Reasoning Facilitated by Vision-Language Alignment for Egocentric Action Anticipation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_Prototypical_Action_Reasoning_Facilitated_by_Vision_Language_Alignment_for_Egocentric_Action_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Egocentric Action Anticipation  
-**Keywords**: Action Anticipation, Egocentric Video, Vision-Language Alignment, Prototypical Learning, Verb-Noun Disentanglement
+**Keywords**: Action Anticipation, Egocentric Video, Vision-Language Alignment, Prototypical Learning, Verb-Noun Disentanglement  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/](https://en.papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/)  
 
 ## TL;DR
 PAR-VLA utilizes Vision-Language Models (VLM) to learn verbs and nouns as "disentangled visual prototypes" which serve as stable semantic anchors. It transforms open, unconstrained future action anticipation into conditional prediction guided by these semantic concepts. By refining verb-noun dependencies through a dual-stream symbiotic decoder, it achieves New SOTA on three datasets, including EPIC-KITCHENS-100.

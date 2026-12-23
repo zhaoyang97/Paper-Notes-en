@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 769d85d198486b50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/b3-seg_camera-free_training-free_3dgs_segmentation_via_analytic_eig_and_beta-ber/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/b3-seg_camera-free_training-free_3dgs_segmentation_via_analytic_eig_and_beta-ber/) for clean math rendering, diagrams, and cross-venue search.
+
 # B³-Seg: Camera-Free, Training-Free 3DGS Segmentation via Analytic EIG and Beta-Bernoulli Bayesian Updates
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 769d85d198486b50
 **Code**: Not public (No repository link provided in paper)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 3DGS Segmentation, Bayesian Update, Active View Selection, Expected Information Gain, Open-vocabulary  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/b3-seg_camera-free_training-free_3dgs_segmentation_via_analytic_eig_and_beta-ber/](https://en.papernotes.org/CVPR2026/3d_understanding/b3-seg_camera-free_training-free_3dgs_segmentation_via_analytic_eig_and_beta-ber/)  
 
 ## TL;DR
 B³-Seg reformulates the task of "segmenting target objects on an off-the-shelf 3DGS asset" into a sequence of Beta-Bernoulli Bayesian updates. By utilizing an analytic form of Expected Information Gain (EIG) to actively select the most informative next camera view, the method achieves camera-free, training-free, open-vocabulary results in seconds. Its accuracy approaches that of supervised methods that require tens of minutes.

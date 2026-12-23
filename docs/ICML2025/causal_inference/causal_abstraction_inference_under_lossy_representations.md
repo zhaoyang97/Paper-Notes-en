@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3fbf669cbb57bd4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/causal_abstraction_inference_under_lossy_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/causal_abstraction_inference_under_lossy_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Abstraction Inference under Lossy Representations
 
 **Conference**: ICML 2025  
 **arXiv**: [2509.21607](https://arxiv.org/abs/2509.21607)  
 **Code**: [CausalAILab/ProjectedCausalAbstractions](https://github.com/CausalAILab/ProjectedCausalAbstractions)  
 **Area**: Causal Inference  
-**Keywords**: Causal Abstraction, Lossy Representation, Structural Causal Models, Causal Inference, Representation Learning
+**Keywords**: Causal Abstraction, Lossy Representation, Structural Causal Models, Causal Inference, Representation Learning  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/causal_abstraction_inference_under_lossy_representations/](https://en.papernotes.org/ICML2025/causal_inference/causal_abstraction_inference_under_lossy_representations/)  
 
 ## TL;DR
 

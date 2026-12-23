@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9d96a26c4e5796fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/learning_retrieval_models_with_sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/learning_retrieval_models_with_sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Retrieval Models with Sparse Autoencoders
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9d96a26c4e5796fa
 **Code**: TBD  
 **Area**: Information Retrieval / Learned Sparse Retrieval  
 **Keywords**: Learned Sparse Retrieval, Sparse Autoencoder, SPLADE, Multilingual Retrieval, MMTEB, LLM Embedding  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/learning_retrieval_models_with_sparse_autoencoders/](https://en.papernotes.org/ICLR2026/information_retrieval/learning_retrieval_models_with_sparse_autoencoders/)  
 
 ## TL;DR
 By replacing the vocabulary projection head of SPLADE with a pre-trained Sparse Autoencoder (SAE), queries and documents are encoded into sparse vectors within a "latent vocabulary" space. The resulting SPLARE model systematically outperforms vocabulary-based sparse retrieval in multilingual and cross-domain tasks, matching dense SOTA on MMTEB for the first time.

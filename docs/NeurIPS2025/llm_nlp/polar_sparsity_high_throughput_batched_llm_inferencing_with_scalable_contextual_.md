@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bc3f2c96da48969
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/polar_sparsity_high_throughput_batched_llm_inferencing_with_scalable_contextual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/polar_sparsity_high_throughput_batched_llm_inferencing_with_scalable_contextual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polar Sparsity: High Throughput Batched LLM Inferencing with Scalable Contextual Sparsity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.14884](https://arxiv.org/abs/2505.14884)  
 **Code**: [susavlsh10/Polar-Sparsity](https://github.com/susavlsh10/Polar-Sparsity)  
 **Area**: LLM/NLP
-**Keywords**: LLM inference, contextual sparsity, attention head sparsity, batched inference, GPU kernel
+**Keywords**: LLM inference, contextual sparsity, attention head sparsity, batched inference, GPU kernel  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/polar_sparsity_high_throughput_batched_llm_inferencing_with_scalable_contextual_/](https://en.papernotes.org/NeurIPS2025/llm_nlp/polar_sparsity_high_throughput_batched_llm_inferencing_with_scalable_contextual_/)  
 
 ## TL;DR
 

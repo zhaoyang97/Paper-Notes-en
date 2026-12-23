@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3173a3f6f88dfb50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seg4Diff: Unveiling Open-Vocabulary Segmentation in Text-to-Image Diffusion Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18096](https://arxiv.org/abs/2509.18096)  
 **Code**: [GitHub](https://cvlab-kaist.github.io/Seg4Diff)  
 **Area**: Image Segmentation
-**Keywords**: Diffusion Models, Open-Vocabulary Segmentation, MM-DiT, Attention Analysis, Semantic Alignment
+**Keywords**: Diffusion Models, Open-Vocabulary Segmentation, MM-DiT, Attention Analysis, Semantic Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/](https://en.papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d438cfb0c40c4e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/) for clean math rendering, diagrams, and cross-venue search.
+
 # HRAvatar: High-Quality and Relightable Gaussian Head Avatar
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 2d438cfb0c40c4e2
 **Code**: Yes (provided on project page)  
 **Area**: Human Understanding  
 **Keywords**: Head Reconstruction, 3D Gaussian Splatting, Relighting, Animatable, Monocular Video  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/](https://en.papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/)  
 
 ## TL;DR
 HRAvatar proposes a monocular video head reconstruction method based on 3DGS, which achieves flexible deformation through learnable blendshapes and LBS, reduces tracking errors using an end-to-end expression encoder, and introduces a physically-based rendering model to achieve high-quality real-time relighting.

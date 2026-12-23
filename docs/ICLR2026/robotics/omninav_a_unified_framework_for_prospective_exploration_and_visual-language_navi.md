@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62ac3bf234b122c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniNav: A Unified Framework for Prospective Exploration and Visual-Language Navigation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zGtTQTD1zu](https://openreview.net/forum?id=zGtTQTD1zu)  
 **Code**: To be confirmed  
 **Area**: Robot Navigation / Embodied AI / Multimodal VLM  
-**Keywords**: Embodied Navigation, Visual-Language Navigation, dual-system, flow-matching, frontier exploration
+**Keywords**: Embodied Navigation, Visual-Language Navigation, dual-system, flow-matching, frontier exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/](https://en.papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/)  
 
 ## TL;DR
 OmniNav utilizes a dual-system architecture comprising a VLM backbone and a flow-matching policy head to unify four navigation tasks—instruct-goal, object-goal, point-goal, and frontier exploration—into a single model. The fast system predicts high-precision continuous waypoints from short-term visual contexts to support 5 Hz real-time control, while the slow system performs sub-goal planning with Chain-of-Thought (CoT) using long-term memory and frontiers. Supplemented by joint training with large-scale general vision-language data, it achieves SOTA performance on benchmarks such as R2R-CE, RxR-CE, and HM3D-OVON, and has been successfully deployed on physical robots.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f765ce017c83377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/rare_redundancy-aware_retrieval_evaluation_framework_for_high-similarity_corpora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/rare_redundancy-aware_retrieval_evaluation_framework_for_high-similarity_corpora/) for clean math rendering, diagrams, and cross-venue search.
+
 # RARE: Redundancy-Aware Retrieval Evaluation Framework for High-Similarity Corpora
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19047](https://arxiv.org/abs/2604.19047)  
 **Code**: None  
 **Area**: Information Retrieval/RAG  
-**Keywords**: Redundancy-Aware Retrieval, High-Similarity Corpora, Multi-hop Retrieval Evaluation, Enterprise RAG, Atomic Fact Decomposition
+**Keywords**: Redundancy-Aware Retrieval, High-Similarity Corpora, Multi-hop Retrieval Evaluation, Enterprise RAG, Atomic Fact Decomposition  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/rare_redundancy-aware_retrieval_evaluation_framework_for_high-similarity_corpora/](https://en.papernotes.org/ACL2026/information_retrieval/rare_redundancy-aware_retrieval_evaluation_framework_for_high-similarity_corpora/)  
 
 ## TL;DR
 

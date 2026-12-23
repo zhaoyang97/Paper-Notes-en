@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ff2485ddc19c46f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Co-speech Gestures in-the-wild
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.22668](https://arxiv.org/abs/2503.22668)  
 **Code**: [Project Page](https://www.robots.ox.ac.uk/~vgg/research/jegal)  
 **Area**: Audio & Speech
-**Keywords**: Co-speech gestures, tri-modal representation learning, gesture retrieval, gesture word spotting, active speaker detection
+**Keywords**: Co-speech gestures, tri-modal representation learning, gesture retrieval, gesture word spotting, active speaker detection  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/](https://en.papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/)  
 
 ## TL;DR
 

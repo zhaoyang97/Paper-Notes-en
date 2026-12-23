@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a2d4aa68360f6336
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geo2: Geometry-Guided Cross-view Geo-Localization and Image Synthesis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a2d4aa68360f6336
 **Code**: https://fobow.github.io/geo2.github.io/  
 **Area**: Remote Sensing / Cross-view Geo-Localization  
 **Keywords**: Cross-view Geo-localization, Cross-view Image Synthesis, Geometry Foundation Models, Flow Matching, Shared Geometric Latent Space  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/](https://en.papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/)  
 
 ## TL;DR
 Geo2 leverages 3D priors from a Geometry Foundation Model (VGGT) to embed ground panoramas and satellite images into a **shared geometry-aware latent space**. This framework enables Cross-view Geo-localization (CVGL) and bidirectional Cross-view Image Synthesis (CVIS) to mutually enhance each other within the same architecture. By utilizing reversible flow matching, bidirectional generation is achieved through unidirectional training, setting new SOTA benchmarks in both localization and synthesis on CVUSA/CVACT/VIGOR.

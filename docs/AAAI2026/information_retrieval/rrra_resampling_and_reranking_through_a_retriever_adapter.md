@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 438d89bc3479b51f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/) for clean math rendering, diagrams, and cross-venue search.
+
 # RRRA: Resampling and Reranking through a Retriever Adapter
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.11670](https://arxiv.org/abs/2508.11670)  
 **Code**: None  
 **Area**: Information Retrieval
-**Keywords**: Dense Retrieval, Negative Sampling, False Negative Detection, Lightweight Adapter, Reranking
+**Keywords**: Dense Retrieval, Negative Sampling, False Negative Detection, Lightweight Adapter, Reranking  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/](https://en.papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/)  
 
 ## TL;DR
 This paper proposes the RRRA framework, which attaches a lightweight learnable adapter to a Bi-Encoder to model the false-negative probability of each candidate document. The adapter is used simultaneously for negative resampling during training and reranking during inference, consistently outperforming strong baselines such as SimANS and TriSampler on NQ, TQ, and MS MARCO.

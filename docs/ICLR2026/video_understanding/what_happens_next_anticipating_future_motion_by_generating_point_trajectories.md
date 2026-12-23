@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2aedcfd08c22c0c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Happens Next? Anticipating Future Motion by Generating Point Trajectories
 
 **Conference**: ICLR 2026  
 **Paper**: Published as a conference paper at ICLR 2026  
 **Code**: Not provided in the text  
 **Area**: Video Understanding / Motion Prediction / Generative Models  
-**Keywords**: Motion Prediction, Point Trajectory Generation, Flow Matching, Trajectory VAE, World Models
+**Keywords**: Motion Prediction, Point Trajectory Generation, Flow Matching, Trajectory VAE, World Models  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/](https://en.papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/)  
 
 ## TL;DR
 This paper recasts the inherently ambiguous task of "predicting future motion from a single image" as a conditional generation task on a **dense grid of point trajectories**. By using a trajectory VAE to compress full-image point trajectories into a latent space and sampling diverse possible futures via rectified flow matching, the proposed method is both more accurate than regressive trajectory predictors and more physically plausible than large video models that generate RGB pixels before tracking.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 452e4cbff6efc027
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2508.17536](https://arxiv.org/abs/2508.17536)  
 **Code**: [https://github.com/deeplearning-wisc/debate-or-vote](https://github.com/deeplearning-wisc/debate-or-vote)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent debate, majority voting, martingale, Bayesian belief update, LLM ensembling
+**Keywords**: Multi-agent debate, majority voting, martingale, Bayesian belief update, LLM ensembling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/](https://en.papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/)  
 
 ## TL;DR
 This work establishes, both theoretically and empirically, that the performance gains attributed to Multi-Agent Debate (MAD) stem primarily from majority voting (ensembling) rather than the debate process itself. The debate dynamics are shown to constitute a martingale—meaning debate does not systematically improve correctness in expectation—and this theoretical insight motivates a principled improvement to MAD by biasing updates toward correct signals.

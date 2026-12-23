@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67e277de2fac3ed7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Expressivity Theory Misses: Message Passing Complexity for GNNs
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.01254](https://arxiv.org/abs/2509.01254)  
 **Code**: [https://www.cs.cit.tum.de/daml/message-passing-complexity/](https://www.cs.cit.tum.de/daml/message-passing-complexity/)  
 **Area**: GNN Theory / Expressivity
-**Keywords**: message passing complexity, lossyWL, GNN expressivity, over-squashing, continuous metric
+**Keywords**: message passing complexity, lossyWL, GNN expressivity, over-squashing, continuous metric  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/](https://en.papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/)  
 
 ## TL;DR
 This paper critiques the binary expressivity theory of GNNs for its inability to explain practical performance differences, and proposes MPC—a continuous, task-specific complexity measure grounded in probabilistic lossyWL—achieving a Spearman correlation of -1 with accuracy (versus ρ = 0 for classical WLC), and successfully explaining why GCN with virtual nodes outperforms higher-expressivity higher-order models on long-range tasks.

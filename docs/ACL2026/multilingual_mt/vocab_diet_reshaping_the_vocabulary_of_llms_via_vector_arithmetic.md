@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52ced443a06e9963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/vocab_diet_reshaping_the_vocabulary_of_llms_via_vector_arithmetic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/vocab_diet_reshaping_the_vocabulary_of_llms_via_vector_arithmetic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vocab Diet: Reshaping the Vocabulary of LLMs via Vector Arithmetic
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.17001](https://arxiv.org/abs/2510.17001)  
 **Code**: [GitHub](https://vocabdiet.github.io)  
 **Area**: Multilingual Translation  
-**Keywords**: Compositional Vocabulary, Vector Arithmetic, Morphological Transformation, Vocabulary Compression, Multilingual Coverage
+**Keywords**: Compositional Vocabulary, Vector Arithmetic, Morphological Transformation, Vocabulary Compression, Multilingual Coverage  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/vocab_diet_reshaping_the_vocabulary_of_llms_via_vector_arithmetic/](https://en.papernotes.org/ACL2026/multilingual_mt/vocab_diet_reshaping_the_vocabulary_of_llms_via_vector_arithmetic/)  
 
 ## TL;DR
 

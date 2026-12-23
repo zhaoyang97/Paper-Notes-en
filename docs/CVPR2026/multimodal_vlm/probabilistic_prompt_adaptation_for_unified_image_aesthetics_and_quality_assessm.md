@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d30fd107dc169f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Prompt Adaptation for Unified Image Aesthetics and Quality Assessment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hara_Probabilistic_Prompt_Adaptation_for_Unified_Image_Aesthetics_and_Quality_Assessment_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: Image Aesthetics Assessment, Image Quality Assessment, CLIP, prompt marginalization, probabilistic mixture model
+**Keywords**: Image Aesthetics Assessment, Image Quality Assessment, CLIP, prompt marginalization, probabilistic mixture model  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/](https://en.papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/)  
 
 ## TL;DR
 PPA treats the choice of text prompt for scoring as a latent variable. By performing probabilistic weighted marginalization over a pool of antithetical prompts pre-sampled by an LLM, it simultaneously learns a high-precision task scorer and a general aesthetics/quality evaluator controllable by arbitrary text prompts. This is achieved using only **(task, image, score) triplets without requiring any prompt or attribute annotations**.

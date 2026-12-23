@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f7e4a837fa7b12a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/) for clean math rendering, diagrams, and cross-venue search.
+
 # Budget-Feasible Mechanisms for Submodular Welfare Maximization in Procurement Auctions
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00411](https://arxiv.org/abs/2605.00411)  
 **Code**: https://anonymous.4open.science/r/BFM-SWM (Yes, anonymous repository)  
 **Area**: Mechanism Design / Algorithmic Game Theory / Submodular Optimization  
-**Keywords**: Procurement Auctions, Budget-Feasible, Submodular Social Welfare, Descending Clock Auction, Approximation Ratio
+**Keywords**: Procurement Auctions, Budget-Feasible, Submodular Social Welfare, Descending Clock Auction, Approximation Ratio  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/](https://en.papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/)  
 
 ## TL;DR
 This paper introduces BFM-SWM, the first truthful mechanism with approximation guarantees for submodular welfare maximization in procurement auctions under budget constraints and private costs. By utilizing a descending clock auction with geometrically increasing thresholds, single-point protection, and a price/payment ratio parameter $\beta$ to ensure non-negative surplus and budget feasibility, the mechanism achieves a 0.0328-approximation for general submodular functions and a 0.0877-approximation for monotone submodular functions. As a byproduct, BFM-VM improves the best deterministic approximation ratio for valuation maximization from 1/64 to $1/(12+4\sqrt{3})\approx 0.0528$, while reducing the runtime from $\mathcal{O}(n^2\log n)$ to $\mathcal{O}(n\log n)$.

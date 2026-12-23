@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4799ee4d8149472
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Reviews Disagree: Fine-Grained Contradiction Analysis in Scientific Peer Reviews
 
 **Conference**: ACL2026  
 **arXiv**: [2605.10171](https://arxiv.org/abs/2605.10171)  
 **Code**: https://github.com/sandeep82945/Contradiction-Intensity.git  
 **Area**: Model Compression  
-**Keywords**: Peer Review, Contradiction Detection, Intensity Scoring, Multi-Agent Deliberation, Knowledge Distillation
+**Keywords**: Peer Review, Contradiction Detection, Intensity Scoring, Multi-Agent Deliberation, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/](https://en.papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/)  
 
 ## TL;DR
 This paper advances reviewer disagreement analysis from sentence-pair binary classification to evidence extraction and intensity scoring on full reviews, utilizing the IMPACT multi-agent teacher to distill a TIDE student model deployable via a single forward pass.

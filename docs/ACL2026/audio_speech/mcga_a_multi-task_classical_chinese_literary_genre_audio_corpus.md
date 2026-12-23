@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95ec6c9381924039
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCGA: A Multi-task Classical Chinese Literary Genre Audio Corpus
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.09270](https://arxiv.org/abs/2601.09270)  
 **Code**: [https://github.com/yxduir/MCGA](https://github.com/yxduir/MCGA)  
 **Area**: Speech and Natural Language Processing / Classical Chinese Literature  
-**Keywords**: Classical literary audio corpus, multimodal large language models, speech emotion analysis, cross-modal consistency, classical Chinese literature research
+**Keywords**: Classical literary audio corpus, multimodal large language models, speech emotion analysis, cross-modal consistency, classical Chinese literature research  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/](https://en.papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/)  
 
 ## TL;DR
 

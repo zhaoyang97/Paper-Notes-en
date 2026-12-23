@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 892e94fb1fd6ccee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fusion in Your Way: Aligning Image Fusion with Heterogeneous Demands via Direct Preference Optimization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.06049](https://arxiv.org/abs/2605.06049)  
 **Code**: https://github.com/suweijian1996/DPOFusion (Available)  
 **Area**: Diffusion Models / Multimodal Image Fusion / Preference Alignment  
-**Keywords**: Infrared and Visible Image Fusion, Direct Preference Optimization, Latent Diffusion, Heterogeneous Demands, Region-level Alignment
+**Keywords**: Infrared and Visible Image Fusion, Direct Preference Optimization, Latent Diffusion, Heterogeneous Demands, Region-level Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/](https://en.papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/)  
 
 ## TL;DR
 DPOFusion adapts Direct Preference Optimization (DPO) from LLMs for infrared-visible image fusion. It first utilizes an attribute-aligned latent diffusion model to generate diverse fusion candidates, then applies "instance-level DPO" to fine-tune preferences only within regions of interest while enforcing consistency with a reference model elsewhere. This single framework simultaneously satisfies four types of heterogeneous preferences: human, VLM, detection, and segmentation.

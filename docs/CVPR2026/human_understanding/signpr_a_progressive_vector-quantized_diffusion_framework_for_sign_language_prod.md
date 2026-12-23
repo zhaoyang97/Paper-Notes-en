@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e8eb82bd9a108d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/) for clean math rendering, diagrams, and cross-venue search.
+
 # SignPR: A Progressive Vector-Quantized Diffusion Framework for Sign Language Production
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SignPR_A_Progressive_Vector-Quantized_Diffusion_Framework_for_Sign_Language_Production_CVPR_2026_paper.html)  
 **Code**: Not mentioned  
 **Area**: Human Understanding  
-**Keywords**: Sign Language Production, Text2Pose, Vector-Quantized Diffusion, Discrete Diffusion, Temporal Coherence
+**Keywords**: Sign Language Production, Text2Pose, Vector-Quantized Diffusion, Discrete Diffusion, Temporal Coherence  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/](https://en.papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/)  
 
 ## TL;DR
 Addressing the gloss-free Text2Pose task, SignPR proposes a "structural + temporal" dual-progressive vector-quantized diffusion framework. It utilizes a structured VQVAE to decompose each frame's pose into semantic-level (global) and regional-level (hand/face/body) discrete tokens. The diffusion process first generates semantically consistent coarse poses before refining regional details. During inference, block-level causal progressive refinement is employed to ensure temporal coherence. SignPR outperforms previous T2P methods on Phoenix14T, CSL-Daily, and USTC-CSL datasets.

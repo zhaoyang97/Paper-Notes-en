@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 550065143f1077bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/variation_in_verification_understanding_verification_dynamics_in_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/variation_in_verification_understanding_verification_dynamics_in_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variation in Verification: Understanding Verification Dynamics in Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DcEuBwrWnB](https://openreview.net/forum?id=DcEuBwrWnB)  
 **Area**: LLM Reasoning  
-**Keywords**: Generative Verifier, Test-time Scaling, Verification Dynamics, Problem Difficulty, TPR/TNR
+**Keywords**: Generative Verifier, Test-time Scaling, Verification Dynamics, Problem Difficulty, TPR/TNR  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/variation_in_verification_understanding_verification_dynamics_in_large_language_/](https://en.papernotes.org/ICLR2026/llm_reasoning/variation_in_verification_understanding_verification_dynamics_in_large_language_/)  
 
 ## TL;DR
 This paper systematically deconstructs the question of "when LLM verifiers are reliable." Through large-scale controlled experiments across 12 benchmarks and 15 models, the authors find that verification effectiveness is jointly determined by three dimensions: **problem difficulty, generator capability, and verifier capability**. Specifically, difficulty dominates the recognition of correct answers (TPR), generator capability dominates the detection of errors (TNR), and the relationship between verifier capability and effectiveness follows three patterns (saturation, linear, or threshold) depending on difficulty. This reveals that the default practice of "using the strongest model as a verifier" is often wasteful in many scenarios.

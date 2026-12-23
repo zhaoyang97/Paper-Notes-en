@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdac9938afd4740b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Canoe: Teaching LLMs to Maintain Contextual Faithfulness via Synthetic Tasks and RL
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2505.16483](https://arxiv.org/abs/2505.16483)  
 **Code**: [GitHub](https://github.com/S1s-Z/CANOE)  
 **Area**: LLM (Other)  
-**Keywords**: Contextual faithfulness, reinforcement learning, synthetic data, GRPO, hallucination suppression
+**Keywords**: Contextual faithfulness, reinforcement learning, synthetic data, GRPO, hallucination suppression  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/](https://en.papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/)  
 
 ## TL;DR
 This paper proposes the Canoe framework, which synthesizes four types of verifiable short-form QA data from Wikidata triples and applies Dual-GRPO (incorporating accuracy reward, long-form proxy reward, and format reward) to jointly optimize faithfulness in both short- and long-form generation. The approach improves Llama-3-8B by an average of 22.6% across 11 downstream tasks, surpassing GPT-4o.

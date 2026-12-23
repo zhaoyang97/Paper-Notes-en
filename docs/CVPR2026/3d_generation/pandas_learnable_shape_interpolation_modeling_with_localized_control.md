@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1add9b2108b4e5b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaNDaS: Learnable Shape Interpolation Modeling with Localized Control
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Besnier_PaNDaS_Learnable_Shape_Interpolation_Modeling_with_Localized_Control_CVPR_2026_paper.html)  
 **Code**: None (Project Page: https://daidedou.sorpi.fr/publication/pandas)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Mesh deformation, non-rigid shape interpolation, localized control, Neural Jacobian Fields, triangular meshes
+**Keywords**: Mesh deformation, non-rigid shape interpolation, localized control, Neural Jacobian Fields, triangular meshes  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/](https://en.papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/)  
 
 ## TL;DR
 PaNDaS constructs a deformation feature field by combining per-face local features on the source mesh with a global encoding of the target mesh. Fed into a deformation generator based on Neural Jacobian Fields and trained only with holistic deformation supervision, the model enables localized non-rigid interpolation of arbitrary regions during inference via binary masking of the global features. It achieves state-of-the-art accuracy in both holistic and local interpolation across hand, body, and face datasets.

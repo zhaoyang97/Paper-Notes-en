@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d4de78f9e894022
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneDecorator: Towards Scene-Oriented Story Generation with Scene Planning and Scene Consistency
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22994](https://arxiv.org/abs/2510.22994)  
 **Code**: [https://lulupig12138.github.io/SceneDecorator](https://lulupig12138.github.io/SceneDecorator) (project page)  
 **Area**: Diffusion Models / Story Image Generation
-**Keywords**: scene consistency, story generation, scene planning, training-free, attention mechanism
+**Keywords**: scene consistency, story generation, scene planning, training-free, attention mechanism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/](https://en.papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/)  
 
 ## TL;DR
 SceneDecorator presents a training-free framework that, for the first time, systematically addresses scene planning and scene consistency in story generation via VLM-guided global-to-local scene planning and a long-term scene-sharing attention mechanism, achieving significant improvements over existing methods on scene alignment and consistency metrics.

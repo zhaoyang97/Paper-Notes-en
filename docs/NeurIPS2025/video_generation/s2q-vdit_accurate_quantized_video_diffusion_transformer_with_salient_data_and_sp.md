@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 466322fe7a272dcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # S²Q-VDiT: Accurate Quantized Video Diffusion Transformer with Salient Data and Sparse Token Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.04016](https://arxiv.org/abs/2508.04016)  
 **Code**: [GitHub](https://github.com/wlfeng0509/s2q-vdit)  
 **Area**: Diffusion Models / Video Generation / Model Compression
-**Keywords**: Post-training quantization, video diffusion models, calibration data selection, sparse attention, model compression
+**Keywords**: Post-training quantization, video diffusion models, calibration data selection, sparse attention, model compression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp/](https://en.papernotes.org/NeurIPS2025/video_generation/s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp/)  
 
 ## TL;DR
 

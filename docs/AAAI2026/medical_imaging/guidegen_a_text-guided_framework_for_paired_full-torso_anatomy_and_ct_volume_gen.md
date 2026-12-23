@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 738be86ec0458e28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuideGen: A Text-Guided Framework for Paired Full-Torso Anatomy and CT Volume Generation
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 738be86ec0458e28
 - **Code**: [https://github.com/OvO1111/GuideGen](https://github.com/OvO1111/GuideGen)
 - **Area**: Medical Imaging
 - **Keywords**: CT generation, text guidance, anatomy mask synthesis, full-torso, categorical diffusion model, high dynamic range, segmentation data augmentation
+- **Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/](https://en.papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/)
 
 ## TL;DR
 

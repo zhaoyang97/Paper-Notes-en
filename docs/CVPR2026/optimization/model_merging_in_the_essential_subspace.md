@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa11eff3d1bceaf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Merging in the Essential Subspace
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20208](https://arxiv.org/abs/2602.20208)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: Model Merging, Principal Component Analysis, Essential Subspace, Polarization Scaling, Low-rank Decomposition
+**Keywords**: Model Merging, Principal Component Analysis, Essential Subspace, Polarization Scaling, Low-rank Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/](https://en.papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/)  
 
 ## TL;DR
 The ESM framework is proposed to construct an "essential subspace" by performing PCA on activation offsets caused by parameter updates (rather than directly applying SVD to parameters). It utilizes three-level polarization scaling to enhance key parameters and suppress noise, achieving a 3.2% absolute accuracy improvement over Iso-CTS in a 20-task merging scenario with ViT-B/32.

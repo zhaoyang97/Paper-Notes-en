@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f3d0be64316374d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoNE: Precise Single-Token Number Embeddings via Fourier Features
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g0vtWmwDDh](https://openreview.net/forum?id=g0vtWmwDDh)  
 **Area**: LLM Pre-training / Numerical Representation / Tokenization  
-**Keywords**: Number Embeddings, Fourier Features, Single Token, Arithmetic Tasks, Frequency Bias
+**Keywords**: Number Embeddings, Fourier Features, Single Token, Arithmetic Tasks, Frequency Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/](https://en.papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/)  
 
 ## TL;DR
 FoNE maps arbitrary numbers directly into **single-token** embeddings using a set of sine and cosine functions with different periods (Fourier features). Each digit occupies only 2 dimensions, bypassing tokenization fragmentation and frequency bias. A 38M Transformer trained from scratch outperforms fine-tuned Llama-3.2-1B in addition, subtraction, and multiplication, being the only method to achieve 100% accuracy on 100,000 test samples.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4932f13bb1f6a3a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/why_knowledge_distillation_works_in_generative_models_a_minimal_working_explanat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/why_knowledge_distillation_works_in_generative_models_a_minimal_working_explanat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Knowledge Distillation Works in Generative Models: A Minimal Working Explanation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13111](https://arxiv.org/abs/2505.13111)  
 **Code**: [GitHub](https://github.com/csm9493/kd-minimal-explanation)  
 **Area**: Generative Models / Knowledge Distillation
-**Keywords**: Knowledge Distillation, Precision-Recall Tradeoff, Generative Models, Gaussian Mixture Models, Teacher Entropy
+**Keywords**: Knowledge Distillation, Precision-Recall Tradeoff, Generative Models, Gaussian Mixture Models, Teacher Entropy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/why_knowledge_distillation_works_in_generative_models_a_minimal_working_explanat/](https://en.papernotes.org/NeurIPS2025/model_compression/why_knowledge_distillation_works_in_generative_models_a_minimal_working_explanat/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8814e56c928d6e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectifying Latent Space for Generative Single-Image Reflection Removal
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Rectifying_Latent_Space_for_Generative_Single-Image_Reflection_Removal_CVPR_2026_paper.html)  
 **Code**: https://gensirr.research.mingjia.li (Project Page)  
 **Area**: Image Restoration / Reflection Removal / Diffusion Models  
-**Keywords**: Single-image reflection removal, latent space alignment, equivariant VAE, learnable task embeddings, test-time scaling
+**Keywords**: Single-image reflection removal, latent space alignment, equivariant VAE, learnable task embeddings, test-time scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/](https://en.papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/)  
 
 ## TL;DR
 GenSIRR adapts a large image editing diffusion model (FLUX.1 Kontext) into a single-image reflection remover. The core idea is to enable the latent space of the VAE to "understand" that the reflection image is a linear superposition of the background layer and the reflection layer (reflection-equivariant VAE). This is paired with learnable task embeddings that replace vague language prompts, and a depth-guided early branching scheme to select the optimal sampling trajectory. The method achieves a new state-of-the-art (SOTA) on benchmarks like Real20, SIR2, and Nature, while demonstrating strong generalization on real-world out-of-distribution photos.

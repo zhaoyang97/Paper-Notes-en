@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da9d350ea314c013
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Architecture-Agnostic Untrained Network Priors for Image Reconstruction with Frequency Regularization
 
 **Conference**: ECCV2024  
 **arXiv**: [2312.09988](https://arxiv.org/abs/2312.09988)  
 **Code**: [GitHub](https://github.com/YilinLiu97/Untrained-Recon)  
 **Area**: Medical Imaging  
-**Keywords**: untrained network prior, deep image prior, spectral bias, frequency regularization, MRI reconstruction
+**Keywords**: untrained network prior, deep image prior, spectral bias, frequency regularization, MRI reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/](https://en.papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/)  
 
 ## TL;DR
 

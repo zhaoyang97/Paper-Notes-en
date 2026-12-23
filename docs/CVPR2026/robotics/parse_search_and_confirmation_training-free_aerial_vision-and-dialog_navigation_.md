@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f5d4d7558df54823
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parse, Search, and Confirmation: Training-Free Aerial Vision-and-Dialog Navigation with Chain-of-Thought Reasoning and Structured Spatial Memory
 
 **Conference**: CVPR 2026  
 **Area**: Robotics / Embodied Navigation  
 **Keywords**: Aerial Vision-and-Dialog Navigation, UAV, Training-Free, Chain-of-Thought, Spatial Memory  
-**Code**: https://github.com/QY6616/PSC-AVDN (To be released)
+**Code**: https://github.com/QY6616/PSC-AVDN (To be released)  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/](https://en.papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/)  
 
 ## TL;DR
 Addressing the issue that conventional Aerial Vision-and-Dialog Navigation (AVDN) requires supervised fine-tuning and lacks cross-domain generalization, this paper proposes PSC-AVDN. This training-free framework decomposes MLLM navigation into a "Parsing-Search-Confirmation" three-stage Chain-of-Thought (CoT) and incorporates a Structured Spatial Memory (SSM) to compensate for missing spatial/historical information. It achieves training-free SOTA performance on ANDH / ANDH-Full, performing comparably to or better than several fine-tuned methods.

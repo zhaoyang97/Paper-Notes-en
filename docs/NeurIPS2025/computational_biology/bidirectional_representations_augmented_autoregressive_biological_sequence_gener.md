@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bdacff9d245abe8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossNovo: Bidirectional Representations Augmented Autoregressive Biological Sequence Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08169](https://arxiv.org/abs/2510.08169)  
 **Code**: To be confirmed  
 **Area**: Biological Sequence Generation / Proteomics
-**Keywords**: de novo peptide sequencing, autoregressive, non-autoregressive, CTC, knowledge distillation
+**Keywords**: de novo peptide sequencing, autoregressive, non-autoregressive, CTC, knowledge distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/](https://en.papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/)  
 
 ## TL;DR
 CrossNovo integrates autoregressive (AR) and non-autoregressive (NAR) decoders through a shared spectrum encoder, importance annealing, and gradient-blocked knowledge distillation, enabling the bidirectional global understanding of NAR to augment AR sequence generation. On the 9-Species benchmark, it achieves amino acid accuracy of 0.811 (+2.6%) and peptide recall of 0.654 (+5.3%).

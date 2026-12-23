@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d483e75650e54d45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/content-aware_dynamic_patchification_for_efficient_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/content-aware_dynamic_patchification_for_efficient_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Content-Aware Dynamic Patchification for Efficient Video Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Content-Aware_Dynamic_Patchification_for_Efficient_Video_Diffusion_CVPR_2026_paper.html)  
 **Code**: https://shengli99.github.io/DynaPatch/ (Project Page)  
 **Area**: Video Generation / Diffusion Model Efficiency  
-**Keywords**: Dynamic Patchification, Video Diffusion, DiT Acceleration, Router, Token Reduction
+**Keywords**: Dynamic Patchification, Video Diffusion, DiT Acceleration, Router, Token Reduction  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/content-aware_dynamic_patchification_for_efficient_video_diffusion/](https://en.papernotes.org/CVPR2026/video_generation/content-aware_dynamic_patchification_for_efficient_video_diffusion/)  
 
 ## TL;DR
 DynaPatch employs a lightweight router within the 3D VAE latent space to **adaptively select patch sizes** for each spatio-temporal region (fine patches for detailed areas and coarse patches for static areas). By jointly training the router with the diffusion model end-to-end, it eliminates redundant computation during the token creation stage. On VBench, it achieves a total score of 83.42 with a 30% token reduction, realizing a 1.3–1.8× speedup with near-lossless visual quality.

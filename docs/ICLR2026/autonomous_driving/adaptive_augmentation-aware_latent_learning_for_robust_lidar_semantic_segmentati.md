@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1789a31049e47bea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Augmentation-Aware Latent Learning for Robust LiDAR Semantic Segmentation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01074](https://arxiv.org/abs/2603.01074)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Point Cloud Semantic Segmentation  
-**Keywords**: LiDAR Semantic Segmentation, Data Augmentation, Adverse Weather Robustness, Semantic Confusion, Distribution Shift
+**Keywords**: LiDAR Semantic Segmentation, Data Augmentation, Adverse Weather Robustness, Semantic Confusion, Distribution Shift  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/](https://en.papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fecdb999a117dd1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECG-R1: Protocol-Guided and Modality-Agnostic MLLM for Reliable ECG Interpretation
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04279](https://arxiv.org/abs/2602.04279)  
 **Code**: Code is available at here  
 **Area**: Medical Imaging / Multimodal VLM / Reinforcement Learning  
-**Keywords**: ECG Interpretation, Medical MLLM, Protocol Guidance, Modality Dropout, Process-Reward RL
+**Keywords**: ECG Interpretation, Medical MLLM, Protocol Guidance, Modality Dropout, Process-Reward RL  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/](https://en.papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/)  
 
 ## TL;DR
 ECG-R1 is the first "reasoning-type" medical multimodal large model dedicated to ECG interpretation. Through a suite of **protocol-guided instruction data synthesis + decoupled signal/image encoding + interleaved modality dropout training + evidence-driven process reward RL**, it improves ECG diagnostic accuracy from the previous SOTA (GEM) of 74.7 to 80.3, while maintaining cross-modal consistency even when a modality is missing.

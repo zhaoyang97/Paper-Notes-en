@@ -12,12 +12,16 @@ tags:
 content_hash: a9c7b8cc13b13085
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_restoration/phost-field_self-supervised_continuous_4d_fluorescence_denoising_under_nonstatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_restoration/phost-field_self-supervised_continuous_4d_fluorescence_denoising_under_nonstatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhoST-Field: Self-Supervised Continuous 4D Fluorescence Denoising under Nonstationary Photon Statistics
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified against an official source)  
 **arXiv**: [2612.10805](https://arxiv.org/abs/2612.10805)  
 **Area**: Image Restoration  
 **Keywords**: fluorescence image denoising, continuous 4D field, nonstationary photon noise, cross-fitting  
+**Web**: [https://en.papernotes.org/AAAI2027/image_restoration/phost-field_self-supervised_continuous_4d_fluorescence_denoising_under_nonstatio/](https://en.papernotes.org/AAAI2027/image_restoration/phost-field_self-supervised_continuous_4d_fluorescence_denoising_under_nonstatio/)  
 
 ## TL;DR
 

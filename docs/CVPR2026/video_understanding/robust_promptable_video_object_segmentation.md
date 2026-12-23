@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 428dd564d39ba547
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Promptable Video Object Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.12006](https://arxiv.org/abs/2605.12006)  
 **Code**: https://sohyun-l.github.io/RobustPVOS_project_page/ (Project page, benchmark available)  
 **Area**: Video Understanding / Semantic Segmentation  
-**Keywords**: Promptable Video Object Segmentation, Robustness, SAM2, Memory-conditioned Adaptation, Gated Low-rank Adaptation
+**Keywords**: Promptable Video Object Segmentation, Robustness, SAM2, Memory-conditioned Adaptation, Gated Low-rank Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/](https://en.papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/)  
 
 ## TL;DR
 Addressing the performance collapse of promptable video object segmentation (PVOS) models like SAM2 under adverse weather and noise, this paper constructs the first RobustPVOS benchmark (351 real-world adverse videos + large-scale time-varying synthetic degradation data) and proposes MoGA. MoGA uses object pointers from the memory bank to "condition" the gating of a shared low-rank adapter, providing each object with unique, cross-frame consistent robustification. Training only 1.1M parameters, it consistently outperforms frame-by-frame robustification methods across various degradations.

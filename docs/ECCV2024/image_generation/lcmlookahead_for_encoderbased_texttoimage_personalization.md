@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0875cca712d6ad58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LCM-Lookahead for Encoder-Based Text-to-Image Personalization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.03620](https://arxiv.org/abs/2404.03620)  
 **Code**: [https://lcm-lookahead.github.io/](https://lcm-lookahead.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Text-to-Image Personalization, Face Generation, LCM, Encoder-based, Identity Preservation
+**Keywords**: Text-to-Image Personalization, Face Generation, LCM, Encoder-based, Identity Preservation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/](https://en.papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)  
 
 ## TL;DR
 

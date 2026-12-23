@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 92d921dbee769551
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/building_spatial_world_models_from_sparse_transitional_episodic_memories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/building_spatial_world_models_from_sparse_transitional_episodic_memories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building Spatial World Models from Sparse Transitional Episodic Memories
 
 **Conference**: ICLR2026  
 **arXiv**: [2505.13696](https://arxiv.org/abs/2505.13696)  
 **Code**: To be confirmed  
 **Area**: Robotics  
-**Keywords**: world model, episodic memory, spatial reasoning, cognitive map, navigation
+**Keywords**: world model, episodic memory, spatial reasoning, cognitive map, navigation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/building_spatial_world_models_from_sparse_transitional_episodic_memories/](https://en.papernotes.org/ICLR2026/others/building_spatial_world_models_from_sparse_transitional_episodic_memories/)  
 
 ## TL;DR
 The paper proposes the Episodic Spatial World Model (ESWM), which builds spatial world models from sparse, disconnected episodic memories (one-step transitions). Its latent space spontaneously develops cognitive maps aligned with environmental topology and supports zero-shot exploration and navigation.

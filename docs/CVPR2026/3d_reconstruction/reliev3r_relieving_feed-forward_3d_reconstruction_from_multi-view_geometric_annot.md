@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51b80a2bdf91435b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliev3R: Relieving Feed-forward 3D Reconstruction from Multi-View Geometric Annotations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.00548](https://arxiv.org/abs/2604.00548)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward 3D Reconstruction, Weak Supervision, Monocular Depth, Sparse Correspondence, SfM-free Training
+**Keywords**: Feed-forward 3D Reconstruction, Weak Supervision, Monocular Depth, Sparse Correspondence, SfM-free Training  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/](https://en.papernotes.org/CVPR2026/3d_reconstruction/reliev3r_relieving_feed-forward_3d_reconstruction_from_multi-view_geometric_annot/)  
 
 ## TL;DR
 

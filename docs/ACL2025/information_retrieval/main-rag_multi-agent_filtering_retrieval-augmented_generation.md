@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8b8b26e5938fa991
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/main-rag_multi-agent_filtering_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/main-rag_multi-agent_filtering_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: 8b8b26e5938fa991
 **Authors**: Chia-Yuan Chang, Zhimeng Jiang, Vineeth Rakesh, Menghai Pan, Chin-Chia Michael Yeh, Guanchu Wang, Mingzhi Hu, Zhichao Xu, Yan Zheng, Mahashweta Das, Na Zou  
 **Affiliations**: Texas A&M University, Visa Research, WPI, University of Utah, University of Houston  
 **Area**: Retrieval-Augmented Generation (RAG)  
-**Keywords**: Multi-Agent Filtering, Document Noise, Adaptive Threshold, Training-Free, Relevance Scoring
+**Keywords**: Multi-Agent Filtering, Document Noise, Adaptive Threshold, Training-Free, Relevance Scoring  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/main-rag_multi-agent_filtering_retrieval-augmented_generation/](https://en.papernotes.org/ACL2025/information_retrieval/main-rag_multi-agent_filtering_retrieval-augmented_generation/)  
 
 ## TL;DR
 

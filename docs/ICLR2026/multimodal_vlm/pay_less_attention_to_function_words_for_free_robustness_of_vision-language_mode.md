@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0485019a256fb207
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pay Less Attention to Function Words for Free Robustness of Vision-Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4K2NNr9W5C](https://openreview.net/forum?id=4K2NNr9W5C)  
 **Code**: https://github.com/michaeltian108/FDA  
 **Area**: Multimodal VLM / Adversarial Robustness  
-**Keywords**: Vision-Language Models, Adversarial Robustness, Cross-modal Alignment, Function Words, Differential Attention
+**Keywords**: Vision-Language Models, Adversarial Robustness, Cross-modal Alignment, Function Words, Differential Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/](https://en.papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/)  
 
 ## TL;DR
 The authors discover that "function words" (high-frequency words with minimal semantic content like *the*, *a*, *of*) are the vulnerability points of vision-language models under cross-modal adversarial attacks. They propose **Function-word De-Attention (FDA)**: calculating a parallel "function-word-to-image" cross-attention as a distraction within the fusion encoder, and differentially subtracting it from the original attention. This reduces the average attack success rate for retrieval tasks by 18/13/53% and visual grounding by approximately 90%, with almost no loss in clean performance (<1%).

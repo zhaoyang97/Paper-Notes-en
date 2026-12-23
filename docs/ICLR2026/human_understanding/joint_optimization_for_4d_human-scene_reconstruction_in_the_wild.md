@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e3f8c2a472c9bdc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Optimization for 4D Human-Scene Reconstruction in the Wild
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e3f8c2a472c9bdc8
 **Code**: [https://vail-ucla.github.io/JOSH/](https://vail-ucla.github.io/JOSH/)  
 **Area**: Human Understanding  
 **Keywords**: 4D reconstruction, global human motion estimation, dense scene reconstruction, human-scene contact constraints, joint optimization, monocular video  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/](https://en.papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/)  
 
 ## TL;DR
 JOSH proposes using "human-scene contact" as a bridge to integrate camera pose, global human motion, and dense scene point clouds into a **single-stage joint optimization**. It reconstructs physically consistent 4D human-scene interactions from casual monocular web videos and further utilizes JOSH to generate pseudo-labels for 20 hours of web video to train JOSH3R, an end-to-end model capable of real-time inference.

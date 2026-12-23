@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94a1d5865ed7c300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetFuse: Figurative Fusion between Metonymy and Metaphor
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12919](https://arxiv.org/abs/2604.12919)  
 **Code**: https://github.com/cincynlp/MetFuse (Available)  
 **Area**: LLM (Other)  
-**Keywords**: Metonymy, Metaphor, figurative fusion, data augmentation, LLM generation
+**Keywords**: Metonymy, Metaphor, figurative fusion, data augmentation, LLM generation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/](https://en.papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/)  
 
 ## TL;DR
 The authors propose a three-stage pipeline (candidate generation → MLM scoring/selection → LLM refinement) to rewrite literal sentences into three figurative variants: metonymic, metaphoric, and hybrid. They construct the first MetFuse dataset (1,000 quadruplets, 4,000 sentences) and empirically discover that "the presence of metaphorical verbs makes metonymic nouns in the same sentence more explicit," yielding consistent improvements when used for data augmentation across 8 metonymy/metaphor classification benchmarks.

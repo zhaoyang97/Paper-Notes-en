@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0a9e6a26148e2adb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # TriForces: Augmenting Atomistic GNNs for Transferable Representations
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 0a9e6a26148e2adb
 **Code**: https://github.com/Ramlaoui/triforces (Available)  
 **Area**: Physics / Atomistic Machine Learning Interatomic Potentials / Geometric Graph Neural Networks  
 **Keywords**: MLIP, Self-supervised Pre-training, Three-stream Architecture, SOAP Descriptors, Transfer Learning  
+**Web**: [https://en.papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/](https://en.papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/)  
 
 ## TL;DR
 TriForces decomposes atomistic graph neural networks into three parallel streams—"Composition-Structure-Interaction"—and overlays multi-objective self-supervised pre-training (LeJEPA + Denoising + Masking). This ensures that MLIPs are more robust in few-shot transfer, cross-domain fine-tuning, and similar structure retrieval compared to single-stream baselines.

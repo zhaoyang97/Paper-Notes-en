@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3860e7d6acd8a0f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RDNet: Region Proportion-Aware Dynamic Adaptive Salient Object Detection Network in Optical Remote Sensing Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12215](https://arxiv.org/abs/2603.12215)  
 **Code**: To be confirmed  
 **Area**: Segmentation / Remote Sensing  
-**Keywords**: Salient Object Detection, Remote Sensing Images, Dynamic Convolutional Kernels, Wavelet Transform, Region Proportion Guidance
+**Keywords**: Salient Object Detection, Remote Sensing Images, Dynamic Convolutional Kernels, Wavelet Transform, Region Proportion Guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/](https://en.papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/)  
 
 ## TL;DR
 RDNet proposes a region proportion-aware dynamic adaptive salient object detection network to address the dramatic object scale variations in remote sensing images. By introducing the Dynamic Adaptive Detail-aware module (DAD, selecting combinations of different kernel sizes based on target region proportions), the Frequency-matching Context Enhancement module (FCE, performing feature interaction in the wavelet domain), and the Region Proportion-aware Localization module (RPL, cross-attention + proportion guidance), the method achieves state-of-the-art (SOTA) performance on three datasets: EORSSD, ORSSD, and ORSI-4199.

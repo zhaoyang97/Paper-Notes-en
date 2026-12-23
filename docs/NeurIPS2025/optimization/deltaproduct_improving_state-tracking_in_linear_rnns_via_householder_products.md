@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7864cfcb48e9194
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/deltaproduct_improving_state-tracking_in_linear_rnns_via_householder_products/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/deltaproduct_improving_state-tracking_in_linear_rnns_via_householder_products/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeltaProduct: Improving State-Tracking in Linear RNNs via Householder Products
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.10297](https://arxiv.org/abs/2502.10297)  
 **Code**: [flash-linear-attention](https://github.com/sustcsonglin/flash-linear-attention)  
 **Area**: Sequence Modeling / Linear RNN
-**Keywords**: Linear RNN, Householder Product, State-Tracking, DeltaNet, Length Extrapolation
+**Keywords**: Linear RNN, Householder Product, State-Tracking, DeltaNet, Length Extrapolation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/deltaproduct_improving_state-tracking_in_linear_rnns_via_householder_products/](https://en.papernotes.org/NeurIPS2025/optimization/deltaproduct_improving_state-tracking_in_linear_rnns_via_householder_products/)  
 
 ## TL;DR
 

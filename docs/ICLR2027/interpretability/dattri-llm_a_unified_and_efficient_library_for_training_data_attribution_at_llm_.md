@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 3128976a022d0db7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/) for clean math rendering, diagrams, and cross-venue search.
+
 # dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 3128976a022d0db7
 **OpenReview**: [https://openreview.net/forum?id=ZNW5wy0IXR](https://openreview.net/forum?id=ZNW5wy0IXR)  
 **Code**: [https://github.com/TRAIS-Lab/dattri-llm](https://github.com/TRAIS-Lab/dattri-llm)  
 **Area**: Interpretability  
-**Keywords**: Training Data Attribution, Large Language Models, Influence Functions, FLOP-Aware Routing, Online Data Selection
+**Keywords**: Training Data Attribution, Large Language Models, Influence Functions, FLOP-Aware Routing, Online Data Selection  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/](https://en.papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/)  
 
 ## TL;DR
 dattri-LLM is a unified systems library for LLM-scale training data attribution that pairs exact factorized/materialized gradient routing with non-invasive autograd capture and extensible callback APIs, delivering a 3.2x average throughput speedup and scaling multiple attribution methods to 110B-parameter models across four H200 GPUs.

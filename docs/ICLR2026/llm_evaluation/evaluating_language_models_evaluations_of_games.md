@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 385bb24cef39ed87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Language Models' Evaluations of Games
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 385bb24cef39ed87
 **Code**: TBD  
 **Area**: LLM Evaluation / Computational Cognitive Science  
 **Keywords**: Meta-reasoning, Game Evaluation, Human Alignment, Reasoning Models, Resource Rationality  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/](https://en.papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/)  
 
 ## TL;DR
 This paper proposes a novel evaluation paradigm—shifting from assessing whether AI "can play a game" to whether it "can judge if a game is worth playing." Using 121 novel board games and over 450 human judgments, the authors systematically compare how well language/reasoning models align with humans, game-theoretic optimal solutions, and symbolic game agents across two types of queries: "payoff estimation (fairness)" and "funness evaluation."

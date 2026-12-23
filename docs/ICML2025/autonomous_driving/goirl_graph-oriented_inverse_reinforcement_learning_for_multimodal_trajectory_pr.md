@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8267f3e4c8c6a02d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/goirl_graph-oriented_inverse_reinforcement_learning_for_multimodal_trajectory_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/goirl_graph-oriented_inverse_reinforcement_learning_for_multimodal_trajectory_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # GoIRL: Graph-Oriented Inverse Reinforcement Learning for Multimodal Trajectory Prediction
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.21121](https://arxiv.org/abs/2506.21121)  
 **Code**: None  
 **Area**: Autonomous Driving / Trajectory Prediction  
-**Keywords**: Inverse Reinforcement Learning, MaxEnt IRL, Vectorized Representation, Multimodal Trajectory Prediction, Bézier Curves, MCMC Sampling
+**Keywords**: Inverse Reinforcement Learning, MaxEnt IRL, Vectorized Representation, Multimodal Trajectory Prediction, Bézier Curves, MCMC Sampling  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/goirl_graph-oriented_inverse_reinforcement_learning_for_multimodal_trajectory_pr/](https://en.papernotes.org/ICML2025/autonomous_driving/goirl_graph-oriented_inverse_reinforcement_learning_for_multimodal_trajectory_pr/)  
 
 ## TL;DR
 

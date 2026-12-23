@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb9a2f5d4432b4be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Physics-Inspired Optimizer: Velocity Regularized Adam
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6BhduwrCp3](https://openreview.net/forum?id=6BhduwrCp3)  
 **Code**: To be confirmed  
 **Area**: Optimizer / Training Dynamics  
-**Keywords**: Physics-inspired optimizer, velocity regularization, Edge of Stability, Adam, Lyapunov stability
+**Keywords**: Physics-inspired optimizer, velocity regularization, Edge of Stability, Adam, Lyapunov stability  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/](https://en.papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/)  
 
 ## TL;DR
 This paper proposes VRAdam (Velocity-Regularized Adam), which translates a physical stability mechanism—the "quartic kinetic energy term"—into a **global dynamic learning rate that automatically contracts with velocity** $\eta_t=\alpha_0/(1+\min(\beta_3\|v_t\|^2,\alpha_1))$. Embedded into AdamW, it automatically decelerates when weight updates are too large, suppressing oscillations near the Edge of Stability. Complemented by rigorous Lyapunov stability and $O(\ln N/\sqrt N)$ convergence proofs, it consistently outperforms AdamW across image classification, language modeling, GFlowNets, GPT-2 pre-training, and LLM fine-tuning.

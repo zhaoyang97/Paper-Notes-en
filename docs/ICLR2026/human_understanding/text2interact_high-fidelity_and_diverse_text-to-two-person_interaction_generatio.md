@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2da8023b1c2b2cf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text2Interact: High-Fidelity and Diverse Text-to-Two-Person Interaction Generation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 2da8023b1c2b2cf8
 **Code**: https://github.com/Qingxuan-Wu/Text2Interact  
 **Area**: Human Understanding / Two-Person Interaction Generation  
 **Keywords**: Text-to-Motion Generation, Two-Person Interaction, Human Motion Synthesis, Fine-grained Text Conditioning, Synthetic Data Expansion  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/](https://en.papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/)  
 
 ## TL;DR
 Text2Interact addresses text-driven two-person 3D interaction generation. It first utilizes InterCompose to synthesize high-quality interaction data from LLMs and single-person motion priors, then employs InterActor with word-level text conditioning, dual-person motion interaction attention, and adaptive interaction loss to enhance motion realism, text alignment, and cross-distribution generalization.

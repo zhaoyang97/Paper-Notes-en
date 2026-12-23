@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40389e8759cf3279
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/spatial_transport_optimization_by_repositioning_attention_map_for_training-free_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/spatial_transport_optimization_by_repositioning_attention_map_for_training-free_/) for clean math rendering, diagrams, and cross-venue search.
+
 # STORM: Spatial Transport Optimization by Repositioning Attention Map for Training-Free Text-to-Image Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22168](https://arxiv.org/abs/2503.22168)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Text-to-Image Generation, Spatial Alignment, Optimal Transport, Attention Map Repositioning, Training-Free Methods
+**Keywords**: Text-to-Image Generation, Spatial Alignment, Optimal Transport, Attention Map Repositioning, Training-Free Methods  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/spatial_transport_optimization_by_repositioning_attention_map_for_training-free_/](https://en.papernotes.org/CVPR2025/image_generation/spatial_transport_optimization_by_repositioning_attention_map_for_training-free_/)  
 
 ## TL;DR
 STORM proposes a Spatial Transport Optimization (STO) method based on optimal transport theory, which dynamically adjusts the spatial positions of object attention maps during the denoising process of diffusion models. Without requiring any training, it achieves precise spatial layout control, effectively solving the overlooked key issue of "mislocated objects" in T2I models.

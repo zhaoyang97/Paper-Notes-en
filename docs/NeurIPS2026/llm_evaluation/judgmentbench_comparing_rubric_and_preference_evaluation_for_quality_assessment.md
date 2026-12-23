@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 33b5213bda03503f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/judgmentbench_comparing_rubric_and_preference_evaluation_for_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/judgmentbench_comparing_rubric_and_preference_evaluation_for_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # JudgmentBench: Comparing Rubric and Preference Evaluation for Quality Assessment
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: 33b5213bda03503f
 **Code**: [https://github.com/liftlab-SLS/JudgmentBench](https://github.com/liftlab-SLS/JudgmentBench)  
 **Area**: LLM Evaluation  
 **Keywords**: evaluation benchmarks, rubric scoring, comparative judgment, LLM evaluation, legal AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/judgmentbench_comparing_rubric_and_preference_evaluation_for_quality_assessment/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/judgmentbench_comparing_rubric_and_preference_evaluation_for_quality_assessment/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5b3d2e4a97585fc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/speculative_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/speculative_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speculative Speculative Decoding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5b3d2e4a97585fc4
 **Code**: https://github.com/tanishqkumar/ssd  
 **Area**: LLM Efficiency  
 **Keywords**: Speculative Decoding, LLM Inference Acceleration, Asynchronous Inference, Cache Hit, Throughput-Latency Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/speculative_speculative_decoding/](https://en.papernotes.org/ICLR2026/llm_efficiency/speculative_speculative_decoding/)  
 
 ## TL;DR
 

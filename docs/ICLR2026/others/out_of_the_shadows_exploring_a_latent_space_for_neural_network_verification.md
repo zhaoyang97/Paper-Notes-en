@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f227d79a70cf3bd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/out_of_the_shadows_exploring_a_latent_space_for_neural_network_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/out_of_the_shadows_exploring_a_latent_space_for_neural_network_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Out of the Shadows: Exploring a Latent Space for Neural Network Verification
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.17854](https://arxiv.org/abs/2505.17854)  
 **Code**: [CORA toolbox](https://cora.in.tum.de/) (MATLAB implementation)  
 **Area**: Neural Network Verification / Formal Methods  
-**Keywords**: Neural Network Verification, Latent Space, Zonotope, Branch-and-Bound, Reachability Analysis
+**Keywords**: Neural Network Verification, Latent Space, Zonotope, Branch-and-Bound, Reachability Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/others/out_of_the_shadows_exploring_a_latent_space_for_neural_network_verification/](https://en.papernotes.org/ICLR2026/others/out_of_the_shadows_exploring_a_latent_space_for_neural_network_verification/)  
 
 ## TL;DR
 

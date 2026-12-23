@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33877a8278c3a1bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Short Window Attention Enables Long-Term Memorization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=btgVfhudI1](https://openreview.net/forum?id=btgVfhudI1)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Long Context / Hybrid Architecture  
-**Keywords**: Sliding Window Attention, xLSTM, Linear RNN, Hybrid Architecture, Long-context Memory
+**Keywords**: Sliding Window Attention, xLSTM, Linear RNN, Hybrid Architecture, Long-context Memory  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/](https://en.papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/)  
 
 ## TL;DR
 This paper investigates the division of labor between short-term and long-term memory in SWAX, a hybrid architecture alternating Sliding Window Attention (SWA) and xLSTM linear RNNs. It uncovers a counter-intuitive finding: **the shorter the sliding window, the better the long-context retrieval** (as short windows compel the linear RNN to learn long-range dependencies). Based on this, it proposes stochastic window training (randomly switching between windows of 128 or 2048 per batch), enabling the model to achieve optimal results in both short-context and long-context tasks.

@@ -13,13 +13,17 @@ date: 2026-10-27
 content_hash: db3a94c9705f0fed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/cs-dialogue_a_104-hour_dataset_of_spontaneous_mandarin-english_code-switching_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/cs-dialogue_a_104-hour_dataset_of_spontaneous_mandarin-english_code-switching_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # CS-Dialogue: A 104-Hour Dataset of Spontaneous Mandarin-English Code-Switching Dialogues for Speech Recognition
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2502.18913](https://arxiv.org/abs/2502.18913)  
 **OpenReview**: [https://openreview.net/forum?id=S7MdGXCTY0](https://openreview.net/forum?id=S7MdGXCTY0)  
 **Area**: Audio & Speech
-**Keywords**: Speech Recognition, Code-Switching, Multilingual Dialogue, Spontaneous Speech, Speech Dataset
+**Keywords**: Speech Recognition, Code-Switching, Multilingual Dialogue, Spontaneous Speech, Speech Dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/cs-dialogue_a_104-hour_dataset_of_spontaneous_mandarin-english_code-switching_di/](https://en.papernotes.org/NeurIPS2026/audio_speech/cs-dialogue_a_104-hour_dataset_of_spontaneous_mandarin-english_code-switching_di/)  
 
 ## TL;DR
 Introduces CS-Dialogue, the first freely accessible 104-hour large-scale speech dataset of spontaneous Mandarin-English code-switching dialogues with complete transcriptions from 200 speakers, and establishes comprehensive ASR benchmarks across scratch-trained architectures and state-of-the-art foundation models.

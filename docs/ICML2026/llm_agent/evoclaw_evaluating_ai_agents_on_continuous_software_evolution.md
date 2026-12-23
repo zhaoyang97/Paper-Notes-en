@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a028801aa45872e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoClaw: Evaluating AI Agents on Continuous Software Evolution
 
 **Conference**: ICML2026  
 **arXiv**: [2603.13428](https://arxiv.org/abs/2603.13428)  
 **Code**: https://github.com/EvoClaw-Bench/EvoClaw (Includes DeepCommit pipeline, datasets, and the evo-claw.com leaderboard)  
 **Area**: Agent  
-**Keywords**: Coding Agents, Software Evolution, Long-range Evaluation, Milestone DAG, Technical Debt
+**Keywords**: Coding Agents, Software Evolution, Long-range Evaluation, Milestone DAG, Technical Debt  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/](https://en.papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/)  
 
 ## TL;DR
 EvoClaw proposes a "milestone-level" software evolution evaluation paradigm. Utilizing the DeepCommit pipeline, it reconstructs noisy commit histories from open-source repositories into executable and verifiable milestone dependency Directed Acyclic Graphs (DAGs). This allows agents to complete a sequence of dependent development tasks on a single persistent codebase. The study reveals that while 12 frontier models can achieve scores $>80\%$ on independent tasks, their performance drops to a maximum of $38\%$ in continuous evolution scenarios, exposing fundamental deficiencies in long-term maintenance and the suppression of error propagation.

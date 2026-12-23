@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb80db65f3228da2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/bayesian_inference_for_correlated_human_experts_and_classifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/bayesian_inference_for_correlated_human_experts_and_classifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Inference for Correlated Human Experts and Classifiers
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.05636](https://arxiv.org/abs/2506.05636)  
 **Code**: [https://github.com/markellekelly/consensus](https://github.com/markellekelly/consensus)  
 **Area**: Medical Images  
-**Keywords**: Human-AI Collaboration, Bayesian Inference, Expert Querying, Correlation Modeling, Active Querying
+**Keywords**: Human-AI Collaboration, Bayesian Inference, Expert Querying, Correlation Modeling, Active Querying  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/bayesian_inference_for_correlated_human_experts_and_classifiers/](https://en.papernotes.org/ICML2025/medical_imaging/bayesian_inference_for_correlated_human_experts_and_classifiers/)  
 
 ## TL;DR
 A general Bayesian framework is proposed to model the joint labeling behavior between correlated human experts and classifiers. It captures correlations among experts using latent representations and evaluates the utility of additional queries via simulation-based inference, significantly reducing the number of expert queries in medical classification and image annotation while maintaining predictive accuracy.

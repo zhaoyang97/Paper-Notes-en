@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dccb1d6fe8b99393
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergent Differential Privacy Analysis for General Federated Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7Zbe5ad3eX](https://openreview.net/forum?id=7Zbe5ad3eX)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Federated Learning, f-DP, Convergent Privacy, shifted interpolation
+**Keywords**: Differential Privacy, Federated Learning, f-DP, Convergent Privacy, shifted interpolation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/](https://en.papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/)  
 
 ## TL;DR
 This paper utilizes the f-DP framework and shifted interpolation techniques to prove, for the first time, that the "worst-case privacy" of two classic Federated Learning methods (Noisy-FedAvg / Noisy-FedProx) under non-convex smooth objectives **converges to a constant lower bound** as the number of communication rounds $T \to \infty$ rather than diverging. This theoretically refutes the long-standing perception that "long-term FL-DP training inevitably exhausts the privacy budget."

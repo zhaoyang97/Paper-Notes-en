@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 4a4c58d89a47b743
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # GLASS Flows: Efficient Inference for Reward Alignment of Flow and Diffusion Models
 
 **Conference**: ICLR 2026 Oral  
 **OpenReview**: [https://openreview.net/forum?id=vH7OAPZ2dR](https://openreview.net/forum?id=vH7OAPZ2dR)  
 **Code**: Yes  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: flow matching, diffusion models, reward alignment, Feynman-Kac steering, GLASS, stochastic transitions, inference-time scaling
+**Keywords**: flow matching, diffusion models, reward alignment, Feynman-Kac steering, GLASS, stochastic transitions, inference-time scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/](https://en.papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/)  
 
 ## TL;DR
 Ours proposes GLASS (Gaussian Latent Sufficient Statistic) Flows—a new "flow-within-a-flow" sampling paradigm. By reparameterizing stochastic Markov transitions $p_{t'|t}(x_{t'} | x_t)$ as inner ODE solving problems via Gaussian sufficient statistics (reusing pretrained denoisers without retraining), it achieves Feynman-Kac Steering without the trade-off between ODE efficiency and SDE randomness. This consistently outperforms Best-of-N ODE baselines on FLUX models, setting a new SOTA for inference-time reward alignment.

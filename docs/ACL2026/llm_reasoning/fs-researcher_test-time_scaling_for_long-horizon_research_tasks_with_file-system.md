@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22e10809f47b58c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/fs-researcher_test-time_scaling_for_long-horizon_research_tasks_with_file-system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/fs-researcher_test-time_scaling_for_long-horizon_research_tasks_with_file-system/) for clean math rendering, diagrams, and cross-venue search.
+
 # FS-Researcher: Test-Time Scaling for Long-Horizon Research Tasks with File-System-Based Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.01566](https://arxiv.org/abs/2602.01566)  
 **Code**: [https://github.com/Ignoramus0817/FS-Researcher](https://github.com/Ignoramus0817/FS-Researcher)  
 **Area**: LLM Reasoning  
-**Keywords**: Deep Research, File System, Test-time Scaling, Knowledge Base Construction, Dual-Agent Framework
+**Keywords**: Deep Research, File System, Test-time Scaling, Knowledge Base Construction, Dual-Agent Framework  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/fs-researcher_test-time_scaling_for_long-horizon_research_tasks_with_file-system/](https://en.papernotes.org/ACL2026/llm_reasoning/fs-researcher_test-time_scaling_for_long-horizon_research_tasks_with_file-system/)  
 
 ## TL;DR
 

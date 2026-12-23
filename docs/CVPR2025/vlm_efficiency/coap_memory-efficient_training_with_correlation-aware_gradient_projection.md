@@ -9,7 +9,13 @@ tags:
 date: 2024-11-30
 content_hash: 2bc9e9d40f6841a4
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_efficiency/coap_memory-efficient_training_with_correlation-aware_gradient_projection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_efficiency/coap_memory-efficient_training_with_correlation-aware_gradient_projection/) for clean math rendering, diagrams, and cross-venue search.
+
 # COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection
+
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_efficiency/coap_memory-efficient_training_with_correlation-aware_gradient_projection/](https://en.papernotes.org/CVPR2025/vlm_efficiency/coap_memory-efficient_training_with_correlation-aware_gradient_projection/)  
 
 ## TL;DR
 

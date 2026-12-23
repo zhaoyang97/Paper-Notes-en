@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32515204726bf2f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # HBO: Hierarchical Balancing Optimization for Fine-Tuning Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JnhahbMvRE](https://openreview.net/forum?id=JnhahbMvRE)  
 **Code**: https://github.com/weixuan-wang123/HBO  
 **Area**: LLM Fine-tuning Optimization / Data Sampling / Multi-task Training  
-**Keywords**: Hierarchical Sampling, Bi-level Optimization, Data Mixing, LLM Fine-tuning, Dynamic Curriculum Learning
+**Keywords**: Hierarchical Sampling, Bi-level Optimization, Data Mixing, LLM Fine-tuning, Dynamic Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/](https://en.papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/)  
 
 ## TL;DR
 HBO decomposes the data mixing problem in LLM instruction fine-tuning into two levels: "how to sample across datasets" and "how to sample within each dataset according to difficulty." Using Global and Local Actors to dynamically update sampling probabilities based on the training state, HBO consistently outperforms static sampling and existing dynamic data mixing methods in multilingual and multi-task fine-tuning.

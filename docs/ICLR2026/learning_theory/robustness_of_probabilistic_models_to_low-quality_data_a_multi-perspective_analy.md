@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: bf8c5e7a42dc36c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robustness of Probabilistic Models to Low-Quality Data: A Multi-Perspective Analysis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZFZhV7Snf4](https://openreview.net/forum?id=ZFZhV7Snf4)  
 **Area**: Learning Theory / Noise Robustness Analysis  
-**Keywords**: Low-quality data, Noise robustness, Information theory, PAC learning, Gradient dynamics
+**Keywords**: Low-quality data, Noise robustness, Information theory, PAC learning, Gradient dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/](https://en.papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/)  
 
 ## TL;DR
 This paper discovers through controlled noise experiments that robustness to low-quality data varies significantly across probabilistic models (autoregressive LMs are nearly immune, class-conditional diffusion models collapse catastrophically, and classifiers sit in the middle, strengthening with data scale). These differences are unified via information theory, PAC learning, and gradient dynamics into two principles: **Richness of Conditional Information** and **Absolute Information Volume of training data**.

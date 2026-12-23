@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbe47babb2b3b6a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComputerRL: Scaling End-to-End Online Reinforcement Learning for Computer Use Agents
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oEVfNf0w4B](https://openreview.net/forum?id=oEVfNf0w4B)  
 **Code**: https://github.com/THUDM/ComputerRL  
 **Area**: Reinforcement Learning / Computer Use Agents / GUI Agent  
-**Keywords**: End-to-end Online RL, API-GUI, Desktop Agent, Entropy Collapse, step-level GRPO
+**Keywords**: End-to-end Online RL, API-GUI, Desktop Agent, Entropy Collapse, step-level GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/](https://en.papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/)  
 
 ## TL;DR
 ComputerRL proposes an end-to-end online RL framework for desktop computer use agents. It unifies programmatic API calls and human-like GUI operations into a single action space via the API-GUI paradigm, establishes a distributed asynchronous RL infrastructure capable of running thousands of concurrent virtual desktops, and utilizes Entropulse (alternating RL and SFT) to combat entropy collapse during long training. Consequently, the 9B GLM-ComputerRL achieves a 48.9% success rate on OSWorld, surpassing larger closed/open-source agents such as OpenAI CUA o3, UI-TARS-1.5, and Claude 4.

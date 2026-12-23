@@ -14,12 +14,16 @@ date: 2026-11-30
 content_hash: 6fa37eee13d77f83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.07437](https://arxiv.org/abs/2608.07437)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Hypothesis Testing, Statistical Inference, Reinforcement Learning, Scientific Discovery
+**Keywords**: LLM Agent, Hypothesis Testing, Statistical Inference, Reinforcement Learning, Scientific Discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/](https://en.papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/)  
 
 ## TL;DR
 This paper exposes the critical failure mode where frontier LLM agents execute runnable code yet make subtle inferential errors during hypothesis testing, introduces P-Bench with 425 expert-audited tasks, and trains Fisher-R1 using synthetic tasks and z-score outcome-grounded RL to score 33.0% on Hard Strict pass@1 with the 14B variant, ahead of the reported baselines on that metric but not on every metric.

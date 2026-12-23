@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4182c6340656811
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/rainpro-8_an_efficient_deep_learning_model_to_estimate_rainfall_probabilities_ov/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/rainpro-8_an_efficient_deep_learning_model_to_estimate_rainfall_probabilities_ov/) for clean math rendering, diagrams, and cross-venue search.
+
 # RainPro-8: An Efficient Deep Learning Model to Estimate Rainfall Probabilities Over 8 Hours
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tFAzcPuZcT](https://openreview.net/forum?id=tFAzcPuZcT)  
 **Code**: https://github.com/rafapablos/RainPro  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Probabilistic precipitation forecasting, Multi-source data fusion, Ordered consistent loss, Single-forward prediction, MaxViT U-Net
+**Keywords**: Probabilistic precipitation forecasting, Multi-source data fusion, Ordered consistent loss, Single-forward prediction, MaxViT U-Net  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/rainpro-8_an_efficient_deep_learning_model_to_estimate_rainfall_probabilities_ov/](https://en.papernotes.org/ICLR2026/physics/rainpro-8_an_efficient_deep_learning_model_to_estimate_rainfall_probabilities_ov/)  
 
 ## TL;DR
 RainPro-8 utilizes a MaxViT-U-Net with only 36.7M parameters to fuse multi-source data from radar, satellite, and Numerical Weather Prediction (NWP). Through "ordered consistent loss + single-forward prediction," it outputs high-resolution probabilistic precipitation forecasts for Europe over 8 hours in one go. It outperforms existing NWP, extrapolation, and deep learning nowcasting methods while being 48x faster in inference than MetNet-like models.

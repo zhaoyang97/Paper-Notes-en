@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19ec5b01e139f4cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private High-dimensional Variable Selection via Integer Programming
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22062](https://arxiv.org/abs/2510.22062)  
 **Code**: [github.com/petrosprastakos/DP-variable-selection](https://github.com/petrosprastakos/DP-variable-selection)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Sparse Variable Selection, Mixed Integer Programming, Exponential Mechanism, Best Subset Selection
+**Keywords**: Differential Privacy, Sparse Variable Selection, Mixed Integer Programming, Exponential Mechanism, Best Subset Selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/](https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/)  
 
 ## TL;DR
 This paper proposes two pure differentially private sparse variable selection methods (top-R and mistakes) that leverage modern mixed integer programming (MIP) techniques to efficiently explore non-convex objective landscapes, achieving state-of-the-art support recovery rates in high-dimensional settings (p up to 10,000) while providing theoretical recovery guarantees.

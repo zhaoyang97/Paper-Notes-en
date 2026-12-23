@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 959ecbc3321b87df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dr.LLM: Dynamic Layer Routing in LLMs
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/parameterlab/dr-llm](https://github.com/parameterlab/dr-llm)  
 **Area**: Model Compression / Adaptive Depth Inference  
 **Keywords**: Dynamic Layer Routing, Adaptive Depth, Layer Skip/Repeat, MCTS Supervision, Frozen LLM Retrofitting  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/](https://en.papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/)  
 
 ## TL;DR
 Lightweight routers are attached to each layer of a frozen pretrained LLM to decide whether a layer should be "skipped, executed, or repeated." Using high-quality paths searched via offline MCTS as supervision, this approach improves accuracy and saves computation without modifying base weights or requiring inference-time search.

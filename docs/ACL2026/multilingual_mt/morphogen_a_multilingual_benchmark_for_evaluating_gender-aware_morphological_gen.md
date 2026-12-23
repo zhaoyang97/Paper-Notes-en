@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d7ee7ef546e34ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/morphogen_a_multilingual_benchmark_for_evaluating_gender-aware_morphological_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/morphogen_a_multilingual_benchmark_for_evaluating_gender-aware_morphological_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # MORPHOGEN: A Multilingual Benchmark for Evaluating Gender-Aware Morphological Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18914](https://arxiv.org/abs/2604.18914)  
 **Code**: [GitHub](https://github.com/) (Code + Dataset link provided)  
 **Area**: Multilingual Translation  
-**Keywords**: Gender-aware morphological generation, multilingual benchmark, French Arabic Hindi, LLM morphological reasoning, gender bias evaluation
+**Keywords**: Gender-aware morphological generation, multilingual benchmark, French Arabic Hindi, LLM morphological reasoning, gender bias evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/morphogen_a_multilingual_benchmark_for_evaluating_gender-aware_morphological_gen/](https://en.papernotes.org/ACL2026/multilingual_mt/morphogen_a_multilingual_benchmark_for_evaluating_gender-aware_morphological_gen/)  
 
 ## TL;DR
 

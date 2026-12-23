@@ -15,13 +15,17 @@ content_hash: c8c19fa8ec863251
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.11322](https://arxiv.org/abs/2610.11322)  
 **OpenReview**: [https://openreview.net/forum?id=Pul541M80q](https://openreview.net/forum?id=Pul541M80q)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: articulated 3D asset reconstruction, programmatic modeling, geometric grounding, physics simulation, real-to-sim-to-real
+**Keywords**: articulated 3D asset reconstruction, programmatic modeling, geometric grounding, physics simulation, real-to-sim-to-real  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/](https://en.papernotes.org/ICLR2027/3d_reconstruction/usdcraft_geometrically_grounded_programmatic_modeling_of_articulated_3d_assets_f/)  
 
 ## TL;DR
 USDCraft formulates articulated 3D asset reconstruction as programmatic modeling grounded in partial geometric evidence, enabling an off-the-shelf LLM to write and iteratively revise executable Isaac Sim USD asset programs through axial geometric text encoding, iterative geometric rechecking, and visual feedback, achieving leading part and joint recovery on USDCraft-bench and Lightwheel while sharply reducing real-to-sim-to-real manipulation transfer drops.

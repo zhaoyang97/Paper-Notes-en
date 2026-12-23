@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1f27f2f98bc41953
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIDE: Attribute-Guided Multi-Hop Data Expansion for Data Scarcity in Task-Specific Fine-tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.06136](https://arxiv.org/abs/2412.06136)  
 **Code**: [GitHub](https://github.com/Code4Graph/AIDE)  
 **Area**: Data Synthesis / Instruction Tuning  
-**Keywords**: Data Expansion, Multi-Hop Synthesis, Attribute Guidance, Persona, Residual Connection
+**Keywords**: Data Expansion, Multi-Hop Synthesis, Attribute Guidance, Persona, Residual Connection  
+**Web**: [https://en.papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/](https://en.papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/)  
 
 ## TL;DR
 

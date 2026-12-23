@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ba08bc6613aff2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protein Design with Dynamic Protein Vocabulary
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18966](https://arxiv.org/abs/2505.18966)  
 **Code**: [GitHub](https://github.com/sornkL/ProDVa)  
 **Area**: Medical Imaging
-**Keywords**: protein design, dynamic vocabulary, fragment retrieval, foldability, functional alignment
+**Keywords**: protein design, dynamic vocabulary, fragment retrieval, foldability, functional alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/](https://en.papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/)  
 
 ## TL;DR
 

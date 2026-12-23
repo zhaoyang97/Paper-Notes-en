@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b70f7457358734e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_efficiency/jump-hand_learning_joint-wise_uncertainty_to_gate_mixture_of_view_experts_for_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_efficiency/jump-hand_learning_joint-wise_uncertainty_to_gate_mixture_of_view_experts_for_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # JUMP-Hand: Learning Joint-wise Uncertainty to Gate Mixture of View Experts for Multi-View 3D Hand Reconstruction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b70f7457358734e7
 **Code**: https://github.com/HaohongKuang/JUMP-Hand  
 **Area**: Human Understanding (Multi-View 3D Hand Reconstruction)  
 **Keywords**: Multi-view hand reconstruction, uncertainty modeling, Mixture of Experts (MoE), view gating, triangulation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_efficiency/jump-hand_learning_joint-wise_uncertainty_to_gate_mixture_of_view_experts_for_mu/](https://en.papernotes.org/CVPR2026/llm_efficiency/jump-hand_learning_joint-wise_uncertainty_to_gate_mixture_of_view_experts_for_mu/)  
 
 ## TL;DR
 JUMP-Hand reformulates multi-view 3D hand reconstruction as a Mixture of Experts (MoE) problem where "each view is an expert," utilizing **joint-wise, view-wise probabilistic uncertainty** as an explicit gating signal. This signal drives both uncertainty-weighted triangulation in the coarse stage and uncertainty-gated cross-attention in the refinement stage, adaptively amplifying reliable views while suppressing noisy ones under severe occlusion, achieving SOTA results across three multi-view benchmarks.

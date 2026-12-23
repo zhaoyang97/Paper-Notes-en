@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 91e5dd88d60277a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/resurfacing_the_instance-only_dependent_label_noise_model_through_loss_correctio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/resurfacing_the_instance-only_dependent_label_noise_model_through_loss_correctio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resurfacing the Instance-only Dependent Label Noise Model through Loss Correction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tuvkrivvbG](https://openreview.net/forum?id=tuvkrivvbG)  
 **Code**: https://github.com/mustafaaydn/NDX  
 **Area**: Learning Theory / Learning with Noisy Labels  
-**Keywords**: Label Noise, Loss Correction, Risk Consistency, Instance-dependent Noise, Generalization Bounds
+**Keywords**: Label Noise, Loss Correction, Risk Consistency, Instance-dependent Noise, Generalization Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/resurfacing_the_instance-only_dependent_label_noise_model_through_loss_correctio/](https://en.papernotes.org/ICLR2026/learning_theory/resurfacing_the_instance-only_dependent_label_noise_model_through_loss_correctio/)  
 
 ## TL;DR
 This paper re-enables the "instance-only dependent, label-independent" noise model (IDN). Based on risk consistency, it designs an instance-aware corrected loss $\tilde{\ell}$ for any classification-calibrated loss. This approach strictly bridges "Empirical Risk Minimization (ERM) on noisy labels" to "True Risk Minimization on clean labels." Unlike prior methods, it only requires estimating a scalar flip rate $\rho_x$ per sample instead of a full transition matrix. Generalization capabilities are validated across image, audio, and tabular data using both neural networks and Gradient Boosted Trees.

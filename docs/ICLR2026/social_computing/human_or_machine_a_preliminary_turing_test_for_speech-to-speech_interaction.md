@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd0511ea5909c178
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/human_or_machine_a_preliminary_turing_test_for_speech-to-speech_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/human_or_machine_a_preliminary_turing_test_for_speech-to-speech_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human or Machine? A Preliminary Turing Test for Speech-to-Speech Interaction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.24080](https://arxiv.org/abs/2602.24080)  
 **Code**: [GitHub](https://github.com/Carbohydrate1001/Turing-Test)  
 **Area**: Social Computing  
-**Keywords**: Turing Test, Spoken Dialogue, Human-likeness, S2S Systems, Fine-grained Evaluation
+**Keywords**: Turing Test, Spoken Dialogue, Human-likeness, S2S Systems, Fine-grained Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/human_or_machine_a_preliminary_turing_test_for_speech-to-speech_interaction/](https://en.papernotes.org/ICLR2026/social_computing/human_or_machine_a_preliminary_turing_test_for_speech-to-speech_interaction/)  
 
 ## TL;DR
 The authors conduct the first Speech Turing Test on nine SOTA speech-to-speech (S2S) systems (2,968 human judgments). The study finds that all systems fail the test (success rates 7%–31%), identifying that the bottleneck lies not in semantic understanding but in paralinguistic features, emotional expression, and dialogue persona. The research also establishes an 18-dimensional fine-grained evaluation framework and an explainable AI judge model.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 10e46af4f81404b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Problem-Oriented Perspective and Anchor Verification for Code Optimization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 10e46af4f81404b6
 **Code**: None  
 **Area**: Code Intelligence  
 **Keywords**: Code Optimization, LLM, Problem-Oriented, Anchor Verification, Program Performance  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/](https://en.papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/)  
 
 ## TL;DR
 The paper proposes a problem-oriented (rather than user-oriented) approach to construct optimization pairs to integrate strategic diversity from multiple programmers. It also designs an anchor verification framework that utilizes "slow but correct code" to generate test cases, mitigating the "optimization tax" (correctness loss), thereby increasing the optimization ratio from 31.24% to 71.06% and the speedup from 2.95x to 6.08x.

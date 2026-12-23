@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b85de99650f89f3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Refine: Spectral-Decoupled Iterative Refinement Framework for Precipitation Nowcasting
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02661](https://arxiv.org/abs/2606.02661)  
 **Code**: https://github.com/RuntimeWarning/SDIR  
 **Area**: Scientific Computing / Weather Forecasting / Spatiotemporal Prediction  
-**Keywords**: Precipitation Nowcasting, Spectral Decoupling, Iterative Refinement, Fourier Neural Operator, Power Spectral Density Loss
+**Keywords**: Precipitation Nowcasting, Spectral Decoupling, Iterative Refinement, Fourier Neural Operator, Power Spectral Density Loss  
+**Web**: [https://en.papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/](https://en.papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/)  
 
 ## TL;DR
 SDIR reformulates radar precipitation nowcasting (0–2 hours) as a "frequency-decoupled iterative refinement" process. It employs SFG-Former to extract stable low-frequency weather skeletons and FR-Refiner (utilizing Fourier Neural Operators) to progressively synthesize high-frequency convective details across frequency bands. A PCPSD loss, aligned with the Kolmogorov turbulence power law, replaces pure MSE to prevent over-smoothing. SDIR significantly outperforms both regression-based and diffusion-based SOTAs on CIKM, Shanghai, and SEVIR benchmarks.

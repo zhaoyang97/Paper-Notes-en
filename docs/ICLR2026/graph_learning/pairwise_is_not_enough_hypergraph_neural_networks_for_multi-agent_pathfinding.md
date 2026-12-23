@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7dd8915774e917f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pairwise is Not Enough: Hypergraph Neural Networks for Multi-Agent Pathfinding
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 7dd8915774e917f8
 **Code**: [GitHub](https://github.com/proroklab/HMAGAT)  
 **Area**: Graph Learning  
 **Keywords**: MAPF, Hypergraph Neural Networks, Attention Mechanism, Imitation Learning, Group Interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/](https://en.papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/)  
 
 ## TL;DR
 The authors propose HMAGAT, which replaces the pairwise message passing of GNNs with a directed hypergraph attention network to model group interactions in multi-agent pathfinding. It outperforms SOTA models with 85M parameters using only 1M parameters and 1% of the training data.

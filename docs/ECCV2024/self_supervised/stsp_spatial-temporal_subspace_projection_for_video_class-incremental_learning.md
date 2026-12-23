@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 956f3a96bb922830
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # STSP: Spatial-Temporal Subspace Projection for Video Class-Incremental Learning
 
 **Conference**: ECCV 2024  
 **Paper Link**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4106_ECCV_2024_paper.php)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Video Class-Incremental Learning, subspace projection, orthogonal constraints, gradient projection, catastrophic forgetting
+**Keywords**: Video Class-Incremental Learning, subspace projection, orthogonal constraints, gradient projection, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/](https://en.papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/)  
 
 ## TL;DR
 The Spatial-Temporal Subspace Projection (STSP) method is proposed to address catastrophic forgetting in video class-incremental learning. By representing each class with orthogonal subspace bases using a Temporal-based Subspace Classifier (TSC) and constraining gradients to the null space of old task features using Spatial-based Gradient Projection (SGP), the method achieves SOTA results on HMDB51, UCF101, and SSv2.

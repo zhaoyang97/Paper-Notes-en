@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9b3ca93a1fa4e4d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extragradient Method for $(L_0, L_1)$-Lipschitz Root-finding Problems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22421](https://arxiv.org/abs/2510.22421)  
 **Code**: [github.com/isayantan/L0L1extragradient](https://github.com/isayantan/L0L1extragradient)  
 **Area**: Optimization Theory / Variational Inequalities
-**Keywords**: Extragradient method, $(L_0,L_1)$-Lipschitz, root-finding, adaptive step size, min-max optimization
+**Keywords**: Extragradient method, $(L_0,L_1)$-Lipschitz, root-finding, adaptive step size, min-max optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/](https://en.papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/)  
 
 ## TL;DR
 Under the $\alpha$-symmetric $(L_0,L_1)$-Lipschitz condition (a relaxation of the classical $L$-Lipschitz assumption), this paper proposes an adaptive step size strategy $\gamma_k = 1/(c_0 + c_1\|F(x_k)\|^\alpha)$ for the extragradient (EG) method, establishing the first complete convergence guarantees for three classes of root-finding problems: strongly monotone (linear convergence), monotone (sublinear convergence), and weak Minty (local convergence).

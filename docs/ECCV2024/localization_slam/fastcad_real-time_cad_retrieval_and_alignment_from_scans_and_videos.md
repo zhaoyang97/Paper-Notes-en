@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28193d898b524d68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastCAD: Real-Time CAD Retrieval and Alignment from Scans and Videos
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.15161](https://arxiv.org/abs/2403.15161)  
 **Code**: No public code  
 **Area**: Geometric Matching & Localization  
-**Keywords**: CAD model retrieval, 3D alignment, embedding distillation, real-time 3D reconstruction, contrastive learning
+**Keywords**: CAD model retrieval, 3D alignment, embedding distillation, real-time 3D reconstruction, contrastive learning  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos/](https://en.papernotes.org/ECCV2024/localization_slam/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos/)  
 
 ## TL;DR
 

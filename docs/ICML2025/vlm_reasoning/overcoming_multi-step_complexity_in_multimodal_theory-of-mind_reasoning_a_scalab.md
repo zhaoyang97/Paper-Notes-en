@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 16ddcbe1633f419d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning: A Scalable Bayesian Planner
 
 **Conference**: ICML2025 Spotlight  
@@ -23,6 +26,7 @@ content_hash: 16ddcbe1633f419d
 **Code**: TBD  
 **Area**: Multimodal VLM  
 **Keywords**: Theory-of-Mind, Bayesian Inverse Planning, Weak-to-Strong Control, multimodal reasoning, Theory of Mind  
+**Web**: [https://en.papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/](https://en.papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/)  
 
 ## TL;DR
 

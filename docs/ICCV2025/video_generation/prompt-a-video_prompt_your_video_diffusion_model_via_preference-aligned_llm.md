@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 4fda910cc9d6d6da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-A-Video: Prompt Your Video Diffusion Model via Preference-Aligned LLM
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 4fda910cc9d6d6da
 - **Code**: [GitHub](https://github.com/jiyt17/Prompt-A-Video)
 - **Area**: Video Generation
 - **Keywords**: Video Generation, Prompt Enhancement, LLM, DPO, Reward-Guided Evolution
+- **Web**: [https://en.papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/](https://en.papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/)
 
 ## TL;DR
 Prompt-A-Video is proposed, which automatically constructs training data via a reward-guided prompt evolution pipeline and optimizes an LLM through two-stage SFT and DPO training to generate enhanced prompts aligned with the preferences of specific video diffusion models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2331543e6b5c703c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/step-grpo_internalizing_dynamic_early_exit_for_efficient_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/step-grpo_internalizing_dynamic_early_exit_for_efficient_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Step-GRPO: Internalizing Dynamic Early Exit for Efficient Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16890](https://arxiv.org/abs/2604.16890)  
 **Code**: None  
 **Area**: LLM Reasoning Efficiency / Reinforcement Learning  
-**Keywords**: Efficient Reasoning, GRPO, Semantic Steps, Dynamic Truncation, Overthinking
+**Keywords**: Efficient Reasoning, GRPO, Semantic Steps, Dynamic Truncation, Overthinking  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/step-grpo_internalizing_dynamic_early_exit_for_efficient_reasoning/](https://en.papernotes.org/ACL2026/llm_reasoning/step-grpo_internalizing_dynamic_early_exit_for_efficient_reasoning/)  
 
 ## TL;DR
 

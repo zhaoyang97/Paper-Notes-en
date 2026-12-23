@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4410627c1d9a61d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EEGReXferNet: A Lightweight Gen-AI Framework for EEG Subspace Reconstruction via Cross-Subject Transfer Learning and Channel-Aware Embedding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02848](https://arxiv.org/abs/2511.02848)  
 **Code**: [https://github.com/ShanSarkar75/EEGReXferNet](https://github.com/ShanSarkar75/EEGReXferNet)  
 **Area**: Generative Models / EEG Signal Processing
-**Keywords**: EEG reconstruction, lightweight generative model, cross-subject transfer learning, channel-aware embedding, brain-computer interface
+**Keywords**: EEG reconstruction, lightweight generative model, cross-subject transfer learning, channel-aware embedding, brain-computer interface  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/](https://en.papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/)  
 
 ## TL;DR
 This paper proposes EEGReXferNet, a lightweight generative AI framework that achieves EEG subspace reconstruction under a cross-subject transfer learning setting via neighborhood channel-aware input selection, band-specific sub-window convolutional encoding/decoding, a dynamic sliding-window latent space, and reference statistics scaling. The framework reduces parameter count by approximately 45% and achieves inference latency <1ms, while maintaining PSD correlation $\geq 0.95$ and spectrogram RV coefficient $\geq 0.85$.

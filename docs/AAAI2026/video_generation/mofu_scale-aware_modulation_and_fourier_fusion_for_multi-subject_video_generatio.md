@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a7ce2558617f118
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoFu: Scale-Aware Modulation and Fourier Fusion for Multi-Subject Video Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.22310](https://arxiv.org/abs/2512.22310)  
 **Code**: Unavailable  
 **Area**: Video Understanding / Video Generation
-**Keywords**: Multi-subject video generation, scale consistency, permutation invariance, Fourier fusion, DiT
+**Keywords**: Multi-subject video generation, scale consistency, permutation invariance, Fourier fusion, DiT  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio/](https://en.papernotes.org/AAAI2026/video_generation/mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio/)  
 
 ## TL;DR
 

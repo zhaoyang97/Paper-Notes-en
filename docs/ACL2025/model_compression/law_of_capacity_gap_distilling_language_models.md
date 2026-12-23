@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 782df26bc39c8640
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/law_of_capacity_gap_distilling_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/law_of_capacity_gap_distilling_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards the Law of Capacity Gap in Distilling Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2311.07052](https://arxiv.org/abs/2311.07052)  
 **Area**: LLM / Model Compression  
-**Keywords**: Knowledge Distillation, Capacity Gap, Scaling Law, Model Compression, MiniMA
+**Keywords**: Knowledge Distillation, Capacity Gap, Scaling Law, Model Compression, MiniMA  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/law_of_capacity_gap_distilling_language_models/](https://en.papernotes.org/ACL2025/model_compression/law_of_capacity_gap_distilling_language_models/)  
 
 ## TL;DR
 

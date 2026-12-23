@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90888878fefb9f72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Your Model Fairly Certain? Uncertainty-Aware Fairness Evaluation for LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23996](https://arxiv.org/abs/2505.23996)  
 **Code**: [https://github.com/apple/ml-synthbias](https://github.com/apple/ml-synthbias)  
 **Area**: AI Safety / LLM Fairness  
-**Keywords**: Fairness Evaluation, Uncertainty-aware, Gender Bias, Coreference Resolution, Benchmark Dataset
+**Keywords**: Fairness Evaluation, Uncertainty-aware, Gender Bias, Coreference Resolution, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/](https://en.papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/)  
 
 ## TL;DR
 Proposes an uncertainty-aware fairness metric UCerF and a large-scale synthetic dataset SynthBias to evaluate the gender-occupation bias of LLMs at a finer grain by jointly considering model prediction correctness and confidence.

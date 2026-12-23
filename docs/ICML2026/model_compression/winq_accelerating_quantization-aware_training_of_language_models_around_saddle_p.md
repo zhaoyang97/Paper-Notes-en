@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ec28666a62ed4851
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # WinQ: Accelerating Quantization-Aware Training of Language Models Around Saddle Points
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: ec28666a62ed4851
 **Code**: https://github.com/facebookresearch/WinQ  
 **Area**: Model Compression / Low-bit Quantization / LLM Efficiency  
 **Keywords**: Quantization-Aware Training, Low-bit LLM, Hessian Spectrum, Saddle Point Optimization, Noise Injection  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/](https://en.papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/)  
 
 ## TL;DR
 WinQ attributes the slow convergence of low-bit language model QAT to weights being trapped near low-curvature saddle points. By utilizing periodic weight-quantization interpolation for re-initialization and noise perturbation for gradients, it accelerates 1-2 bit QAT by 1.5-4x with almost no additional training overhead, improving perplexity and zero-shot accuracy across various LLaMA/Qwen quantization configurations under the same training budget.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e38ea200cc8b797
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding Adam Convergence on Highly Degenerate Polynomials
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 9e38ea200cc8b797
 **Code**: No public link provided  
 **Area**: Optimization  
 **Keywords**: Adam, Degenerate Minima, Linear Convergence, Phase Diagram, Adaptive Step Size  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/](https://en.papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/)  
 
 ## TL;DR
 This paper selects a class of high-order degenerate polynomials $L(x)=\tfrac{1}{k}x^k$ (even $k\ge 4$) as a minimal problem model. It proves that under a constant learning rate, Adam achieves local linear convergence by exponentially amplifying the effective learning rate through a "decoupling" mechanism between $v_t$ and $g_t^2$. Meanwhile, GD and momentum only achieve a sublinear rate of $\Theta(t^{-1/(k-2)})$ on the same problem. The study comprehensively characterizes three phase regions of Adam—"stable convergence / spike / SignGD oscillation"—on the $(\beta_1,\beta_2)$ plane.

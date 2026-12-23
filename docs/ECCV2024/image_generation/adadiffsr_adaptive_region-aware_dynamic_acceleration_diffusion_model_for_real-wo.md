@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 97655cb1b501847b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaDiffSR: Adaptive Region-Aware Dynamic Acceleration Diffusion Model for Real-World Image Super-Resolution
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 97655cb1b501847b
 **Code**: None  
 **Area**: Image Generation  
 **Keywords**: Diffusion Models, Image Super-Resolution, Adaptive Inference, Dynamic Timestep Sampling, Region-Aware Acceleration  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/](https://en.papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/)  
 
 ## TL;DR
 Observing that the required denoising steps for different image regions in diffusion-based super-resolution vary significantly (background regions converge early while foreground textures still need iterations), this work proposes a dynamic step-skipping strategy based on Multi-Metric Latent Entropy (MMLE) to perceive information gain. Sub-regions are categorized into stable, growth, and saturated types, each assigned different step sizes. Concurrently, a Progressive Feature Injection (PFJ) module is developed to balance fidelity and realism. On datasets such as DRealSR, this approach achieves reconstruction quality comparable to StableSR while reducing inference time and FLOPs by 1.5$\times$ and 2.7$\times$, respectively.

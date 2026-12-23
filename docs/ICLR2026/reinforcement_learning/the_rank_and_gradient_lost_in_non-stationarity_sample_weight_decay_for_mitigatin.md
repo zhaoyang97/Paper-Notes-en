@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8507d9db43b1bee3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_rank_and_gradient_lost_in_non-stationarity_sample_weight_decay_for_mitigatin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_rank_and_gradient_lost_in_non-stationarity_sample_weight_decay_for_mitigatin/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Rank and Gradient Lost in Non-stationarity: Sample Weight Decay for Mitigating Plasticity Loss in Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5DpzzTPnJZ](https://openreview.net/forum?id=5DpzzTPnJZ)  
 **Code**: https://github.com/wzhhasadream/CleanRL-JAX  
 **Area**: Reinforcement Learning  
-**Keywords**: Plasticity Loss, Neural Tangent Kernel, Gradient Decay, Experience Replay, Sample Weighting
+**Keywords**: Plasticity Loss, Neural Tangent Kernel, Gradient Decay, Experience Replay, Sample Weighting  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/the_rank_and_gradient_lost_in_non-stationarity_sample_weight_decay_for_mitigatin/](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_rank_and_gradient_lost_in_non-stationarity_sample_weight_decay_for_mitigatin/)  
 
 ## TL;DR
 From a theoretical optimization perspective, this paper decomposes "plasticity loss" in deep reinforcement learning into two mechanisms: rank collapse of the NTK Gram matrix and $\Theta(1/k)$ decay of gradient magnitude. For the latter, a lightweight Sample Weight Decay (SWD) is proposed, which linearly decreases playback sampling probability with sample "age" to compensate for gradient decay and maintain learning capacity, consistently improving TD3, Double DQN, and SAC performance on MuJoCo, ALE, and DMC.

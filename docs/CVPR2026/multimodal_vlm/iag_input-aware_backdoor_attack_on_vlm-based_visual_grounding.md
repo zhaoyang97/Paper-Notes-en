@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efa0b2cd462995ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/iag_input-aware_backdoor_attack_on_vlm-based_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/iag_input-aware_backdoor_attack_on_vlm-based_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # IAG: Input-aware Backdoor Attack on VLM-based Visual Grounding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.09456](https://arxiv.org/abs/2508.09456)  
 **Code**: [https://github.com/lijunxian111/IAG](https://github.com/lijunxian111/IAG)  
 **Area**: Multimodal VLM  
-**Keywords**: Backdoor attack, visual grounding, multi-target attack, input-aware trigger, VLM security
+**Keywords**: Backdoor attack, visual grounding, multi-target attack, input-aware trigger, VLM security  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/iag_input-aware_backdoor_attack_on_vlm-based_visual_grounding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/iag_input-aware_backdoor_attack_on_vlm-based_visual_grounding/)  
 
 ## TL;DR
 The authors propose IAG, the first multi-target backdoor attack method targeting VLM-based visual grounding. By dynamically generating input-aware triggers via a text-conditioned U-Net, it embeds semantic information of any specified target object into visual inputs, achieving the highest attack success rate in 11 out of 12 experimental settings.

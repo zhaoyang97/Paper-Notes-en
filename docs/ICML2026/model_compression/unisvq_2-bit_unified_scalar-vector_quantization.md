@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 612d19dbac1e11b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/unisvq_2-bit_unified_scalar-vector_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/unisvq_2-bit_unified_scalar-vector_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSVQ: 2-bit Unified Scalar-Vector Quantization
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.10520](https://arxiv.org/abs/2606.10520)  
 **Code**: TBD  
 **Area**: Model Compression / LLM Quantization  
-**Keywords**: 2-bit Quantization, Scalar Quantization, Vector Quantization, Affine Lattice, Post-Training Quantization
+**Keywords**: 2-bit Quantization, Scalar Quantization, Vector Quantization, Affine Lattice, Post-Training Quantization  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/unisvq_2-bit_unified_scalar-vector_quantization/](https://en.papernotes.org/ICML2026/model_compression/unisvq_2-bit_unified_scalar-vector_quantization/)  
 
 ## TL;DR
 UniSVQ unifies Scalar Quantization (SQ) and Vector Quantization (VQ) through an "affine transformation of integer lattices." This yields a 2-bit Post-Training Quantization (PTQ) scheme that achieves VQ-level accuracy with only 20 extra parameters per weight matrix, while maintaining the integer operator structure and inference throughput of SQ.

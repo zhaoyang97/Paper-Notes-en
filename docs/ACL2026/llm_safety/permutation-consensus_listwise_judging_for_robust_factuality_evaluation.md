@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 883ef1239d454b4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/permutation-consensus_listwise_judging_for_robust_factuality_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/permutation-consensus_listwise_judging_for_robust_factuality_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Permutation-Consensus Listwise Judging for Robust Factuality Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.20562](https://arxiv.org/abs/2603.20562)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-as-a-Judge, Factuality Evaluation, Position Bias, Ranking Robustness, Consensus Aggregation
+**Keywords**: LLM-as-a-Judge, Factuality Evaluation, Position Bias, Ranking Robustness, Consensus Aggregation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/permutation-consensus_listwise_judging_for_robust_factuality_evaluation/](https://en.papernotes.org/ACL2026/llm_safety/permutation-consensus_listwise_judging_for_robust_factuality_evaluation/)  
 
 ## TL;DR
 PCFJudge treats candidate answer order as a nuisance variable in listwise factuality evaluation. By running 7 permutations of the same candidate set and aggregating scores, rankings, top-set votes, and calibrated uncertainty, it improves performance on RewardBench 2 Factuality by up to 7 percentage points compared to single direct judging.

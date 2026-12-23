@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bfe06db5591851fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/goal-aware_identification_and_rectification_of_misinformation_in_multi-agent_sys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/goal-aware_identification_and_rectification_of_misinformation_in_multi-agent_sys/) for clean math rendering, diagrams, and cross-venue search.
+
 # Goal-Aware Identification and Rectification of Misinformation in Multi-Agent Systems
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: bfe06db5591851fd
 **Code**: [https://github.com/zhrli324/ARGUS](https://github.com/zhrli324/ARGUS)  
 **Area**: LLM Agent  
 **Keywords**: Multi-Agent System, Misinformation Injection, Goal-Aware Reasoning, Training-Free Defense, Information Flow  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/goal-aware_identification_and_rectification_of_misinformation_in_multi-agent_sys/](https://en.papernotes.org/ICLR2026/llm_agent/goal-aware_identification_and_rectification_of_misinformation_in_multi-agent_sys/)  
 
 ## TL;DR
 This paper proposes the red-teaming dataset MisInfoTask and the training-free defense framework ARGUS. Through a two-stage process of "adaptive localization of key propagation channels on the graph + goal-aware multi-round persuasive rectification," it specifically defends against "misinformation" injection—content that is semantically harmless but factually incorrect—within LLM multi-agent systems.

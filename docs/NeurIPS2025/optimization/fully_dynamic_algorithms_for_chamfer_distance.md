@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b3b56c5921dcdcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fully Dynamic Algorithms for Chamfer Distance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.16639](https://arxiv.org/abs/2512.16639)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Chamfer distance, dynamic algorithms, approximate nearest neighbor, importance sampling, point cloud similarity
+**Keywords**: Chamfer distance, dynamic algorithms, approximate nearest neighbor, importance sampling, point cloud similarity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/](https://en.papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/)  
 
 ## TL;DR
 This paper proposes the first fully dynamic algorithm for maintaining Chamfer distance, reducing the problem to approximate nearest neighbor (ANN) queries to achieve a $(1+\epsilon)$ approximation with update time $\tilde{O}(\epsilon^{-d})$, significantly surpassing the linear-time lower bound of static recomputation. On real-world datasets, the algorithm achieves <10% relative error while running orders of magnitude faster than naive approaches.

@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 85530fbc74fe45fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniMem: Scalable and Adaptive Memory Retrieval for Long Video Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 85530fbc74fe45fc
 **Paper**: [https://arxiv.org/abs/2605.30519](https://arxiv.org/abs/2605.30519)  
 **Code**: [https://wuyushuwys.github.io/OmniMem](https://wuyushuwys.github.io/OmniMem)  
 **Area**: Video Generation  
-**Keywords**: long video generation, autoregressive video generation, explicit memory retrieval, local bias mitigation, sparse attention
+**Keywords**: long video generation, autoregressive video generation, explicit memory retrieval, local bias mitigation, sparse attention  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/](https://en.papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/)  
 
 ## TL;DR
 Addressing the twin bottlenecks of local bias and union explosion in chunk-based autoregressive video generation, OmniMem proposes an explicit full-range memory retrieval framework combining adaptive window exclusion, query-shared retrieval, and per-head scattered access, boosting Dynamic Degree by 52.3% with only 1.7% extra VRAM overhead.

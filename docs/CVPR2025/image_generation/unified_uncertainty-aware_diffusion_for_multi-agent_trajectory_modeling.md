@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 695fc487e31bfdcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/unified_uncertainty-aware_diffusion_for_multi-agent_trajectory_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/unified_uncertainty-aware_diffusion_for_multi-agent_trajectory_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Uncertainty-Aware Diffusion for Multi-Agent Trajectory Modeling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18589](https://arxiv.org/abs/2503.18589)  
 **Code**: None  
 **Area**: Trajectory Prediction  
-**Keywords**: diffusion model, trajectory completion, uncertainty estimation, multi-agent, error probability, sports analytics
+**Keywords**: diffusion model, trajectory completion, uncertainty estimation, multi-agent, error probability, sports analytics  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/unified_uncertainty-aware_diffusion_for_multi-agent_trajectory_modeling/](https://en.papernotes.org/CVPR2025/image_generation/unified_uncertainty-aware_diffusion_for_multi-agent_trajectory_modeling/)  
 
 ## TL;DR
 

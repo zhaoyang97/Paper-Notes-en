@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0bf47a91ffedbeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-GPT via Next Clip Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E0ZAcqy9TB](https://openreview.net/forum?id=E0ZAcqy9TB)  
 **Code**: Paper promises open source (repository link not yet provided)  
 **Area**: Video Generation / Diffusion Models / World Models  
-**Keywords**: Generative Video Pre-training, next clip diffusion, autoregressive-diffusion hybrid, world models, video prediction
+**Keywords**: Generative Video Pre-training, next clip diffusion, autoregressive-diffusion hybrid, world models, video prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/](https://en.papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/)  
 
 ## TL;DR
 By analogizing a "clip in a video" to a "word in language," this paper proposes the "next clip diffusion" pre-training paradigm—using parallel diffusion denoising within clips and autoregressive conditioning between clips. This allows a naive Transformer to perform self-supervised pre-training on 70 million unlabeled videos, significantly outperforming Kling (23.64) and Wan (20.89) with a score of 34.97 on the Physics-IQ world modeling benchmark, while transferring to 6 downstream video generation and understanding tasks.

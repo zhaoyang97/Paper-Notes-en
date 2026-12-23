@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f6e60915260e2e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPDMark: Selective Parameter Displacement for Robust Video Watermarking
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.12090](https://arxiv.org/abs/2512.12090)  
 **Code**: Available (mentioned in paper)  
 **Area**: Diffusion Models / Video Watermarking  
-**Keywords**: Video Watermarking, Parameter Displacement, LoRA, Diffusion Models, Robustness
+**Keywords**: Video Watermarking, Parameter Displacement, LoRA, Diffusion Models, Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/](https://en.papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/)  
 
 ## TL;DR
 SPDMark proposes an in-model video watermarking framework based on Selective Parameter Displacement (SPD). By learning a dictionary of low-rank base shifts in the decoder and combining them based on a watermark key, it achieves per-frame embedding, imperceptibility, high robustness, and low computational overhead, while supporting temporal tampering detection and localization.

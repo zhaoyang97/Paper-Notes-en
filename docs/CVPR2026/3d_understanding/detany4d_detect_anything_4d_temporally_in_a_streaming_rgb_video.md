@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8ac576aac00338a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # DetAny4D: Detect Anything 4D Temporally in a Streaming RGB Video
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_DetAny4D_Detect_Anything_4D_Temporally_in_a_Streaming_RGB_Video_CVPR_2026_paper.html)  
 **Code**: To be released (the paper states data and code will be open-sourced after acceptance)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 4D Detection, Streaming Video, Open-Vocabulary 3D Detection, Spatiotemporal Consistency, Causal Attention
+**Keywords**: 4D Detection, Streaming Video, Open-Vocabulary 3D Detection, Spatiotemporal Consistency, Causal Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/](https://en.papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/)  
 
 ## TL;DR
 DetAny4D defines "continuous 3D bounding box prediction in streaming RGB videos" as a 4D detection task. It utilizes an end-to-end open-vocabulary framework (SAM + DINO + UniDepth features + Causal Spatiotemporal Decoder + multi-task heads) to directly output globally consistent 3D boxes across frames. Accompanying this is the DA4D dataset comprising 280,000 sequences, which reduces cross-frame jitter variance by 10–30% compared to single-frame detectors.

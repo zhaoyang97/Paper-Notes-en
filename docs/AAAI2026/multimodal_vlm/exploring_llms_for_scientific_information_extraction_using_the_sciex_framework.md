@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a52815ed4afa1a6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/exploring_llms_for_scientific_information_extraction_using_the_sciex_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/exploring_llms_for_scientific_information_extraction_using_the_sciex_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring LLMs for Scientific Information Extraction using the SciEx Framework
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.10004](https://arxiv.org/abs/2512.10004)  
 **Code**: None  
 **Area**: Multimodal / Information Extraction
-**Keywords**: Scientific Information Extraction, LLM, RAG, Multimodal Reasoning, Modular Framework
+**Keywords**: Scientific Information Extraction, LLM, RAG, Multimodal Reasoning, Modular Framework  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/exploring_llms_for_scientific_information_extraction_using_the_sciex_framework/](https://en.papernotes.org/AAAI2026/multimodal_vlm/exploring_llms_for_scientific_information_extraction_using_the_sciex_framework/)  
 
 ## TL;DR
 This paper proposes SciEx, a modular and composable scientific information extraction framework that decouples PDF parsing, multimodal retrieval, schema-guided extraction, and cross-document aggregation into independent components. The framework evaluates the extraction capabilities of GPT-4o and Gemini-2.5-Flash on a dataset of 143 papers spanning medicine and environmental science, revealing systematic deficiencies in current LLMs with respect to cross-modal reasoning, numerical precision, and domain generalization.

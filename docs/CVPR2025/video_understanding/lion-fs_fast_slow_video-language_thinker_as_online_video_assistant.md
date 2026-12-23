@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0eaff8a9d4d75e76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/lion-fs_fast_slow_video-language_thinker_as_online_video_assistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/lion-fs_fast_slow_video-language_thinker_as_online_video_assistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # LION-FS: Fast & Slow Video-Language Thinker as Online Video Assistant
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03663](https://arxiv.org/abs/2503.03663)  
 **Code**: [https://github.com/JiuTian-VL/LION-FS](https://github.com/JiuTian-VL/LION-FS)  
 **Area**: Video Understanding / Multimodal Large Language Models  
-**Keywords**: Online Video Assistant, Fast and Slow Thinking, Token Routing, Keyframe Augmentation, First-person Video
+**Keywords**: Online Video Assistant, Fast and Slow Thinking, Token Routing, Keyframe Augmentation, First-person Video  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/lion-fs_fast_slow_video-language_thinker_as_online_video_assistant/](https://en.papernotes.org/CVPR2025/video_understanding/lion-fs_fast_slow_video-language_thinker_as_online_video_assistant/)  
 
 ## TL;DR
 

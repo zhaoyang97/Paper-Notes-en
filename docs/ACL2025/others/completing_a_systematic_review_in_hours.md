@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 53f5c40bd10785f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/) for clean math rendering, diagrams, and cross-venue search.
+
 # Completing A Systematic Review in Hours instead of Months with Interactive AI Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.14822](https://arxiv.org/abs/2504.14822)  
 **Code**: [https://github.com/OSU-NLP-Group/InsightAgent](https://github.com/OSU-NLP-Group/InsightAgent)  
 **Area**: Others  
-**Keywords**: systematic review, multi-agent, interactive AI, human-in-the-loop, evidence synthesis
+**Keywords**: systematic review, multi-agent, interactive AI, human-in-the-loop, evidence synthesis  
+**Web**: [https://en.papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/](https://en.papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/)  
 
 ## TL;DR
 This paper proposes InsightAgent, a human-centric interactive multi-agent system that reduces the drafting time of medical systematic reviews from months to approximately 1.5 hours through semantic clustering partitioning, multi-agent parallel reading, and real-time user interaction, achieving 79.7% of human drafting quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 504e88fced1db272
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/forum?id=wfr-fm) (⚠️ Subject to the original text)  
 **Code**: https://github.com/QiangweiPeng/WFR-FM (Available)  
 **Area**: Computational Biology / Optimal Transport / Flow Matching  
-**Keywords**: Wasserstein–Fisher–Rao, Unbalanced Optimal Transport, Flow Matching, Single-cell Trajectory Inference, Birth-death Dynamics
+**Keywords**: Wasserstein–Fisher–Rao, Unbalanced Optimal Transport, Flow Matching, Single-cell Trajectory Inference, Birth-death Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/](https://en.papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/)  
 
 ## TL;DR
 WFR-FM extends flow matching to "non-mass-conserving" dynamic unbalanced optimal transport. Under the Wasserstein–Fisher–Rao (WFR) geometry, it simultaneously regresses a displacement velocity field and a scalar growth rate function. By constructing conditional paths using analytical Dirac-to-Dirac geodesics, it recovers single-cell dynamics with proliferation/apoptosis **without ODE simulation**, significantly outperforming existing ODE/FM baselines in accuracy, stability, and efficiency for trajectory inference.

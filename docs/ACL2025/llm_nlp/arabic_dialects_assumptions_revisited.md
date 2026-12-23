@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 4efe7abc9e4fb1c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/arabic_dialects_assumptions_revisited/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/arabic_dialects_assumptions_revisited/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Common Assumptions about Arabic Dialects in NLP
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 4efe7abc9e4fb1c4
 - **Code**: [GitHub](https://github.com/AMR-KELEG/MLADI-assumptions-revisiting)
 - **Area**: LLM/NLP
 - **Keywords**: Arabic Dialect Identification, Multi-label Classification, ALDi, Dialectal Lexical Cues, MLADI
+- **Web**: [https://en.papernotes.org/ACL2025/llm_nlp/arabic_dialects_assumptions_revisited/](https://en.papernotes.org/ACL2025/llm_nlp/arabic_dialects_assumptions_revisited/)
 
 ## TL;DR
 

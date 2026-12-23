@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 489750b068980427
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/incentivizing_time-aware_fairness_in_data_sharing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/incentivizing_time-aware_fairness_in_data_sharing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentivizing Time-Aware Fairness in Data Sharing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.09240](https://arxiv.org/abs/2510.09240)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Data sharing, fairness, time-aware incentives, Shapley value, cooperative game theory
+**Keywords**: Data sharing, fairness, time-aware incentives, Shapley value, cooperative game theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/incentivizing_time-aware_fairness_in_data_sharing/](https://en.papernotes.org/NeurIPS2025/llm_safety/incentivizing_time-aware_fairness_in_data_sharing/)  
 
 ## TL;DR
 

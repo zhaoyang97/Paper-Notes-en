@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd95b2c1fdc2be29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/advancing_myopia_to_holism_fully_contrastive_language-image_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/advancing_myopia_to_holism_fully_contrastive_language-image_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Myopia To Holism: Fully Contrastive Language-Image Pre-training
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00440](https://arxiv.org/abs/2412.00440)  
 **Code**: [https://github.com/anakin-skywalker-Joseph/Holistic-CLIP](https://github.com/anakin-skywalker-Joseph/Holistic-CLIP)  
 **Area**: Information Retrieval  
-**Keywords**: CLIP, Contrastive Learning, Multi-text Alignment, Multi-branch Visual Encoder, Fine-grained Visual Representation
+**Keywords**: CLIP, Contrastive Learning, Multi-text Alignment, Multi-branch Visual Encoder, Fine-grained Visual Representation  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/advancing_myopia_to_holism_fully_contrastive_language-image_pre-training/](https://en.papernotes.org/CVPR2025/information_retrieval/advancing_myopia_to_holism_fully_contrastive_language-image_pre-training/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3323484a7dadb16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/beyond_similarity_a_gradient-based_graph_method_for_instruction_tuning_data_sele/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/beyond_similarity_a_gradient-based_graph_method_for_instruction_tuning_data_sele/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Similarity: A Gradient-based Graph Method for Instruction Tuning Data Selection
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11062](https://arxiv.org/abs/2502.11062)  
 **Code**: None  
 **Area**: LLM Alignment/Instruction Tuning  
-**Keywords**: Instruction Tuning Data Selection, Gradient Graph, Domain Adaptation, Joint Distribution, Graph Walk Algorithm
+**Keywords**: Instruction Tuning Data Selection, Gradient Graph, Domain Adaptation, Joint Distribution, Graph Walk Algorithm  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/beyond_similarity_a_gradient-based_graph_method_for_instruction_tuning_data_sele/](https://en.papernotes.org/ACL2025/llm_alignment/beyond_similarity_a_gradient-based_graph_method_for_instruction_tuning_data_sele/)  
 
 ## TL;DR
 This paper proposes G2IS (Gradient-based Graph Instruction Selection), which models the joint distribution and mutual dependencies among instruction data by constructing a gradient-based instruction graph. Combined with a gradient walk algorithm for data selection, it outperforms full-dataset instruction tuning using only 1% of the data.

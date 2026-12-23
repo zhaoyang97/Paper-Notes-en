@@ -11,12 +11,17 @@ tags:
   - Information Bottleneck
 content_hash: 5fa0ee1dfcb0f8d5
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Space Discrepancy Sampling for Explainable Federated Active Learning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.09536](https://arxiv.org/abs/2612.09536)  
 **Area**: Optimization  
 **Keywords**: federated active learning, logic rules, information bottleneck, dual-space discrepancy, annotation budget  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/](https://en.papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/)  
 
 ## TL;DR
 

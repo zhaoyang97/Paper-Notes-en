@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 989b8ea84e4f7e8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quadratic Direct Forecast for Training Multi-Step Time-Series Forecast Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 989b8ea84e4f7e8f
 **Code**: https://github.com/Master-PLC/QDF  
 **Area**: Time Series  
 **Keywords**: Time-series forecasting, Learning objectives, Label autocorrelation, Heterogeneous task weights, Bilevel optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/](https://en.papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/)  
 
 ## TL;DR
 Addressing the flaw in multi-step time-series forecasting where MSE treats each future step as an independent, equal-weighted task, this paper derives a "quadratic learning objective" weighted by the inverse conditional covariance matrix from a maximum likelihood perspective. Using a bilevel optimization framework (QDF), this weighting matrix is treated as a learnable parameter and learned on a hold-out set to maximize generalization. As a plug-and-play loss replacement for MSE, it consistently achieves SOTA results across 8 datasets and various forecasting models.

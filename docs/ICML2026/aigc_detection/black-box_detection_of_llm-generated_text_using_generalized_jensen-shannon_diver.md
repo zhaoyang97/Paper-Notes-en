@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3d3d65c87227e404
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Black-Box Detection of LLM-Generated Text Using Generalized Jensen-Shannon Divergence
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.07500](https://arxiv.org/abs/2510.07500)  
 **Code**: Not yet public  
 **Area**: AIGC Detection / NLP / Hypothesis Testing  
-**Keywords**: Black-box AI text detection, surprisal discretization, Markov state transition, Generalized JS Divergence
+**Keywords**: Black-box AI text detection, surprisal discretization, Markov state transition, Generalized JS Divergence  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/](https://en.papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/)  
 
 ## TL;DR
 SurpMark reformulates "AI text detection" as a likelihood-free hypothesis test: it uses a proxy LM to calculate token surprisal, discretizes them into $k$ states via k-means, estimates a first-order Markov transition matrix, and compares it with pre-built "human-written / machine-written" reference matrices using Generalized Jensen-Shannon Divergence (GJS). It provides black-box, zero-retraining, and zero-per-instance-resampling discriminant scores in a single forward pass.

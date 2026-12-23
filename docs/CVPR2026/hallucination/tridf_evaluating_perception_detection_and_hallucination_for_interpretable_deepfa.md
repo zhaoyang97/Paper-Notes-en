@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d8b8eef137ba528
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/) for clean math rendering, diagrams, and cross-venue search.
+
 # TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10652](https://arxiv.org/abs/2512.10652)  
 **Code**: [https://j1anglin.github.io/TriDF/](https://j1anglin.github.io/TriDF/)  
 **Area**: Hallucination Detection  
-**Keywords**: DeepFake Detection, Interpretable Detection, Multi-modal Large Language Models, Hallucination Evaluation, Artifact Taxonomy
+**Keywords**: DeepFake Detection, Interpretable Detection, Multi-modal Large Language Models, Hallucination Evaluation, Artifact Taxonomy  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/](https://en.papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/)  
 
 ## TL;DR
 This paper proposes TriDF, the first benchmark to comprehensively evaluate interpretable DeepFake detection across three dimensions: Perception, Detection, and Hallucination. Comprising 55K high-quality samples covering 16 DeepFake types and 3 modalities, it reveals the tripartite coupling relationship where accurate perception is the foundation of reliable detection, but hallucination severely undermines decision-making.

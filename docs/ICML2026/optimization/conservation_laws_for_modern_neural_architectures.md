@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f6c473b05c5fcd35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conservation Laws for Modern Neural Architectures
 
 **Conference**: ICML2026  
 **arXiv**: [2606.17816](https://arxiv.org/abs/2606.17816)  
 **Code**: To be confirmed  
 **Area**: Optimization Theory / Implicit Bias  
-**Keywords**: Conservation laws, Gradient flow, Implicit bias, Attention mechanism, RoPE, MoE
+**Keywords**: Conservation laws, Gradient flow, Implicit bias, Attention mechanism, RoPE, MoE  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/](https://en.papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/)  
 
 ## TL;DR
 This paper reformulates the problem of "characterizing all conserved quantities in training dynamics" as solving a data-independent partial differential equation (PDE). Leveraging meromorphic continuation techniques from complex analysis, it provides for the first time a **complete list of conservation laws** for GELU/SiLU/SwiGLU feed-forward networks, multi-head attention (including sinusoidal PE and RoPE), and various gated MoEs, effectively solving the open problem for multi-head attention posed by Marcotte et al. (2025).

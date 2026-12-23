@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40d82356cf0c8af4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Generate Conditional Tri-Plane for 3D-Aware Expression Controllable Portrait Animation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.00636](https://arxiv.org/abs/2404.00636)  
 **Code**: [Project Page](https://export3d.github.io)  
 **Area**: Human Understanding  
-**Keywords**: Portrait Animation, Tri-plane, Expression Control, Contrastive Learning, 3DMM
+**Keywords**: Portrait Animation, Tri-plane, Expression Control, Contrastive Learning, 3DMM  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/](https://en.papernotes.org/ECCV2024/human_understanding/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/)  
 
 ## TL;DR
 

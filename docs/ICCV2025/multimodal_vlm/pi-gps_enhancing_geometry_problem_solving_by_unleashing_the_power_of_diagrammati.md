@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d0f93d4b7a841b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/pi-gps_enhancing_geometry_problem_solving_by_unleashing_the_power_of_diagrammati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/pi-gps_enhancing_geometry_problem_solving_by_unleashing_the_power_of_diagrammati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pi-GPS: Enhancing Geometry Problem Solving by Unleashing the Power of Diagrammatic Information
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.05543](https://arxiv.org/abs/2503.05543)  
 **Code**: N/A  
 **Area**: Multimodal VLM
-**Keywords**: geometry problem solving, textual ambiguity resolution, multimodal reasoning, neuro-symbolic methods, MLLM
+**Keywords**: geometry problem solving, textual ambiguity resolution, multimodal reasoning, neuro-symbolic methods, MLLM  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/pi-gps_enhancing_geometry_problem_solving_by_unleashing_the_power_of_diagrammati/](https://en.papernotes.org/ICCV2025/multimodal_vlm/pi-gps_enhancing_geometry_problem_solving_by_unleashing_the_power_of_diagrammati/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7d6c8b9a102e3f4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Realtime-VLA FLASH: Speculative Inference Framework for Diffusion-based VLAs
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7d6c8b9a102e3f4a
 **Paper**: [https://arxiv.org/abs/2605.13778](https://arxiv.org/abs/2605.13778)  
 **Project**: [https://dexmal.github.io/realtime-vla-flash](https://dexmal.github.io/realtime-vla-flash)  
 **Area**: Multimodal VLM  
-**Keywords**: Embodied AI, Vision-Language-Action Models, Speculative Inference, Flow Matching, Real-time Robot Control
+**Keywords**: Embodied AI, Vision-Language-Action Models, Speculative Inference, Flow Matching, Real-time Robot Control  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/](https://en.papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/)  
 
 ## TL;DR
 To overcome the severe latency bottleneck of full iterative denoising in diffusion-based vision-language-action models during robot replanning, Realtime-VLA FLASH introduces a dual-path speculative inference framework—combining a 1-block Gemma draft model, parallel endpoint verification via flow-matching interpolation paths, and a gripper-triggered phase-aware fallback—achieving a 3.04× speedup on LIBERO and enabling reactive real-world conveyor-belt sorting up to 15 m/min with negligible loss in task success.

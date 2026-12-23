@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2afd1f85fea9bbe3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Spectral Clustering under Fairness Constraints
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08143](https://arxiv.org/abs/2506.08143)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Fair Clustering, Spectral Clustering, DC Optimization, ADMM, Fairness Constraints
+**Keywords**: Fair Clustering, Spectral Clustering, DC Optimization, ADMM, Fairness Constraints  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/](https://en.papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/)  
 
 ## TL;DR
 The fair spectral clustering (Fair SC) problem is formulated into a Difference-of-Convex (DC) optimization framework. By employing a variable augmentation strategy and an ADMM-type algorithm, expensive eigendecomposition computations are avoided, achieving significant acceleration on large-scale problems.

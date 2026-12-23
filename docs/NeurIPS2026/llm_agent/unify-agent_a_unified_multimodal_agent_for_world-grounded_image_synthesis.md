@@ -14,12 +14,16 @@ date: 2026-12-01
 content_hash: c7b3e819a4d0f62e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unify-Agent: A Unified Multimodal Agent for World-Grounded Image Synthesis
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.29620](https://arxiv.org/abs/2603.29620)  
 **Area**: LLM Agent  
-**Keywords**: Multimodal Agent, World-Grounded Synthesis, Unified Multimodal Model, Evidence Recaptioning, Knowledge-Intensive Generation
+**Keywords**: Multimodal Agent, World-Grounded Synthesis, Unified Multimodal Model, Evidence Recaptioning, Knowledge-Intensive Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/](https://en.papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/)  
 
 ## TL;DR
 Addressing the vulnerability of unified multimodal models to long-tail knowledge hallucination caused by frozen parametric memory, Unify-Agent reframes image generation into an end-to-end "Think-Research-Recaption-Generate" sequential decision pipeline, leveraging the synergy between low-level VAE perceptual latents and high-level ViT semantic tokens to achieve state-of-the-art world-grounded visual synthesis.

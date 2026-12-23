@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee472eb2a9f05829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/disenq_disentangling_q-former_for_activity-biometrics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/disenq_disentangling_q-former_for_activity-biometrics/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisenQ: Disentangling Q-Former for Activity-Biometrics
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07262](https://arxiv.org/abs/2507.07262)  
 **Code**: None (Project Page available)  
 **Area**: Multimodal VLM
-**Keywords**: Activity-biometrics recognition, Q-Former, feature disentanglement, multimodal learning, video person re-identification
+**Keywords**: Activity-biometrics recognition, Q-Former, feature disentanglement, multimodal learning, video person re-identification  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/disenq_disentangling_q-former_for_activity-biometrics/](https://en.papernotes.org/ICCV2025/multimodal_vlm/disenq_disentangling_q-former_for_activity-biometrics/)  
 
 ## TL;DR
 

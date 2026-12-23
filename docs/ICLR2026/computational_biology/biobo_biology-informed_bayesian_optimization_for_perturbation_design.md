@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 44c7ed64ed9cd04d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioBO: Biology-informed Bayesian Optimization for Perturbation Design
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 44c7ed64ed9cd04d
 **Code**: TBD  
 **Area**: Computational Biology / Bayesian Optimization / Genetic Perturbation Experimental Design  
 **Keywords**: Bayesian Optimization, Perturbation Design, Multimodal Gene Embeddings, Enrichment Analysis, πBO, CRISPR Screen  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/](https://en.papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/)  
 
 ## TL;DR
 BioBO integrates multimodal gene representations (Achilles + Gene2Vec + GenePT) into the surrogate model of Bayesian Optimization and utilizes enrichment analysis (EA) results as priors within the πBO framework to augment acquisition functions. This approach improves the labeling efficiency of CRISPR gene knockout screens by 25–40% while providing pathway-level interpretable design rationales.

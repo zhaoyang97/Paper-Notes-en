@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e7bfc3f41bd0a514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Privacy Extraction from Retrieval-Augmented Generation Systems by Exploiting Knowledge Asymmetry
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e7bfc3f41bd0a514
 **Code**: To be confirmed  
 **Area**: LLM Security / RAG Privacy Attacks  
 **Keywords**: RAG, Privacy Extraction, Knowledge Asymmetry, Black-box Attack, NLI, Sentence-level Localization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/](https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/)  
 
 ## TL;DR
 This paper proposes a black-box attack framework that utilizes the **knowledge asymmetry** between a "RAG system" and a "standard LLM" as a diagnostic signal. By segmenting RAG responses into sentences, calculating similarity features, and training a classifier, the framework **precisely localizes** which sentences originate from private knowledge bases. It achieves an ESR exceeding 90% in single-domain and 80% in multi-domain scenarios, outperforming baselines by over 30%.

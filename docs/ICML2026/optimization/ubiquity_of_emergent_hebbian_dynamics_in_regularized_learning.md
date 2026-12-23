@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9369a682ce61bba2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/ubiquity_of_emergent_hebbian_dynamics_in_regularized_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/ubiquity_of_emergent_hebbian_dynamics_in_regularized_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ubiquity of Emergent Hebbian Dynamics in Regularized Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.18069](https://arxiv.org/abs/2505.18069)  
 **Code**: None  
 **Area**: Optimization Theory / Biological Plasticity Modeling  
-**Keywords**: Hebbian Learning, Weight Decay, Learning Signal Alignment, Noise-Regularization Phase Diagram, Neural Plasticity
+**Keywords**: Hebbian Learning, Weight Decay, Learning Signal Alignment, Noise-Regularization Phase Diagram, Neural Plasticity  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/ubiquity_of_emergent_hebbian_dynamics_in_regularized_learning/](https://en.papernotes.org/ICML2026/optimization/ubiquity_of_emergent_hebbian_dynamics_in_regularized_learning/)  
 
 ## TL;DR
 This paper demonstrates that near the steady state of L2 weight decay, the learning signals of **nearly any** learning rule (including SGD, Adam, DFA, and even Random Networks) **spontaneously** align toward the Hebbian direction. Conversely, sufficiently strong noise flips this alignment toward an anti-Hebbian direction, with a clear phase transition boundary emerging at $\gamma \propto \sigma^2$.

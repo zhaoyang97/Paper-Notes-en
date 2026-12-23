@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 47920bb4ee65c25b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # gec-metrics: A Unified Library for Grammatical Error Correction Evaluation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 47920bb4ee65c25b
 **Code**: [GitHub](https://github.com/gotutiyan/gec-metrics)  
 **Area**: LLM Evaluation  
 **Keywords**: Grammatical Error Correction Evaluation, Unified Framework, Meta-Evaluation, GEC, Evaluation Metrics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/](https://en.papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/)  
 
 ## TL;DR
 

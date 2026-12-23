@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b02688fb659d4fcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # NarrativeWorldBench: A Frontier-Saturated Benchmark and a Latent World Model for Long-Horizon Co-Creative Audio Drama
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.17391](https://arxiv.org/abs/2606.17391)  
 **Code**: To be confirmed (Authors state benchmarks / model weights / harness / Cultural Transfer Function will be released)  
 **Area**: LLM Evaluation / Long-Horizon Narrative Generation / State-Space Models  
-**Keywords**: Long-Horizon Narrativity, Plot Beats, World Models, Mamba-2, Cross-Cultural Localization
+**Keywords**: Long-Horizon Narrativity, Plot Beats, World Models, Mamba-2, Cross-Cultural Localization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/](https://en.papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/)  
 
 ## TL;DR
 The authors developed NarrativeWorldBench, a nine-metric benchmark for testing structural consistency in "long-form serialized script continuation." They found that 21 frontier LLMs collectively hit a ceiling in Plot-Beat F1 between $[0.78,0.81]$, with performance dropping by $-0.20$ when the horizon extends to 200 episodes. To address this, they proposed N-VSSM, a world model utilizing Mamba-2 to maintain a 256-dimensional explicit narrative latent state. N-VSSM achieves an F1 $\geq 0.84$ with $4\times$ lower compute and is preferred by professional screenwriters with a 71% probability.

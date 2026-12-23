@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0b2455e2102d654
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # DragAPart: Learning a Part-Level Motion Prior for Articulated Objects
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.15382](https://arxiv.org/abs/2403.15382)  
 **Code**: Yes (dragapart.github.io)  
 **Area**: LLM Pre-training  
-**Keywords**: Part-Level Motion Prior, Drag Control, Articulated Objects, Diffusion Models, Domain Randomization
+**Keywords**: Part-Level Motion Prior, Drag Control, Articulated Objects, Diffusion Models, Domain Randomization  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/](https://en.papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/)  
 
 ## TL;DR
 

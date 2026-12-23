@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9f9962b41b351ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Perspective on Adversarial Membership Manipulation in Vision Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02780](https://arxiv.org/abs/2604.02780)  
 **Code**: [https://github.com/Sjtubrian/Adversarial_Membership_Manipulation](https://github.com/Sjtubrian/Adversarial_Membership_Manipulation)  
 **Area**: Safety  
-**Keywords**: Membership Inference Attack, Adversarial Membership Forgery, Gradient Norm, Privacy Auditing, Vision Models
+**Keywords**: Membership Inference Attack, Adversarial Membership Forgery, Gradient Norm, Privacy Auditing, Vision Models  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/](https://en.papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/)  
 
 ## TL;DR
 This paper first reveals the vulnerability of Membership Inference Attacks (MIA) in vision models to adversarial membership manipulation. It demonstrates that imperceptible perturbations can forge non-members as members to deceive auditing. It identifies a "gradient norm collapse" signature in forged members and proposes a gradient-geometry-based detection strategy along with an adversarial robust inference framework.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0aac9c883efa99fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Sequential Reranking: Reranker-Guided Search Improves Reasoning Intensive Retrieval
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Fjw3OqdjTj](https://openreview.net/forum?id=Fjw3OqdjTj)  
 **Code**: https://github.com/xuhaike/Reranker-Guided-Search  
 **Area**: Information Retrieval / Reranking / Reasoning-Intensive Retrieval  
-**Keywords**: reranker, proximity graph search, bi-metric, reasoning-intensive retrieval, reranker budget
+**Keywords**: reranker, proximity graph search, bi-metric, reasoning-intensive retrieval, reranker budget  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/](https://en.papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/)  
 
 ## TL;DR
 This paper replaces the rigid "top-k sequential scan" in the "retrieve-and-rerank" pipeline with a greedy search on a document similarity proximity graph (Reranker-Guided-Search, RGS). By prioritizing documents whose neighbors have already received high scores, RGS improves NDCG@10 by 3.5, 2.9, and 5.1 points on BRIGHT, FollowIR, and M-BEIR benchmarks respectively, under a strict budget of 100 reranker calls per query.

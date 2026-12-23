@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2b5f931d12438ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # R²-Tuning: Efficient Image-to-Video Transfer Learning for Video Temporal Grounding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.00801](https://arxiv.org/abs/2404.00801)  
 **Code**: [https://github.com/yeliudev/R2-Tuning](https://github.com/yeliudev/R2-Tuning)  
 **Area**: Video Understanding  
-**Keywords**: Video Temporal Grounding, CLIP, Transfer Learning, Parameter-Efficient, Temporal Modeling
+**Keywords**: Video Temporal Grounding, CLIP, Transfer Learning, Parameter-Efficient, Temporal Modeling  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/](https://en.papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/)  
 
 ## TL;DR
 

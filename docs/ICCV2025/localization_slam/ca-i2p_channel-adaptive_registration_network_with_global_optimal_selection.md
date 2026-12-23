@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fa2122788bd5700
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/ca-i2p_channel-adaptive_registration_network_with_global_optimal_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/ca-i2p_channel-adaptive_registration_network_with_global_optimal_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # CA-I2P: Channel-Adaptive Registration Network with Global Optimal Selection
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21364](https://arxiv.org/abs/2506.21364)  
 **Code**: N/A  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Image-to-point cloud registration, cross-modal feature matching, channel adaptivity, optimal transport, detector-free method
+**Keywords**: Image-to-point cloud registration, cross-modal feature matching, channel adaptivity, optimal transport, detector-free method  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/ca-i2p_channel-adaptive_registration_network_with_global_optimal_selection/](https://en.papernotes.org/ICCV2025/localization_slam/ca-i2p_channel-adaptive_registration_network_with_global_optimal_selection/)  
 
 ## TL;DR
 

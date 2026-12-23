@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fae84ddccc8ee5f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/social_computing/argumentative_debates_for_transparent_bias_detection_technic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/social_computing/argumentative_debates_for_transparent_bias_detection_technic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Argumentative Debates for Transparent Bias Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04511](https://arxiv.org/abs/2508.04511)  
 **Code**: [ABIDE](https://github.com/hamed-ayoobi/ABIDE)  
 **Area**: Social Computing
-**Keywords**: Bias Detection, Argumentation Framework, QBAF, Transparency, Fairness, Debate
+**Keywords**: Bias Detection, Argumentation Framework, QBAF, Transparency, Fairness, Debate  
+**Web**: [https://en.papernotes.org/AAAI2026/social_computing/argumentative_debates_for_transparent_bias_detection_technic/](https://en.papernotes.org/AAAI2026/social_computing/argumentative_debates_for_transparent_bias_detection_technic/)  
 
 ## TL;DR
 

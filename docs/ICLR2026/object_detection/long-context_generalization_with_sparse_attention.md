@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e62abbb25ad0a523
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/long-context_generalization_with_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/long-context_generalization_with_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Context Generalization with Sparse Attention
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.16640](https://arxiv.org/abs/2506.16640)  
 **Code**: [deep-spin/asentmax](https://github.com/deep-spin/asentmax)  
 **Area**: Object Detection  
-**Keywords**: Sparse Attention, Long-context Generalization, $\alpha$-entmax, Length Extrapolation, Transformer
+**Keywords**: Sparse Attention, Long-context Generalization, $\alpha$-entmax, Length Extrapolation, Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/long-context_generalization_with_sparse_attention/](https://en.papernotes.org/ICLR2026/object_detection/long-context_generalization_with_sparse_attention/)  
 
 ## TL;DR
 

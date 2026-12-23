@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01ba922e44dd6951
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/student_guides_teacher_weak-to-strong_inference_via_spectral_orthogonal_explorat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/student_guides_teacher_weak-to-strong_inference_via_spectral_orthogonal_explorat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Student Guides Teacher: Weak-to-Strong Inference via Spectral Orthogonal Exploration
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.06160](https://arxiv.org/abs/2601.06160)  
 **Code**: https://github.com/dayuwang401/spectral-orthogonal-exploration  
 **Area**: LLM Alignment / Test-time Search / Mathematical Reasoning  
-**Keywords**: Reasoning Collapse, Spectral Orthogonal Exploration, Weak-to-Strong, Micro-SVD, Test-time Intervention
+**Keywords**: Reasoning Collapse, Spectral Orthogonal Exploration, Weak-to-Strong, Micro-SVD, Test-time Intervention  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/student_guides_teacher_weak-to-strong_inference_via_spectral_orthogonal_explorat/](https://en.papernotes.org/ACL2026/llm_alignment/student_guides_teacher_weak-to-strong_inference_via_spectral_orthogonal_explorat/)  
 
 ## TL;DR
 This paper interprets the phenomenon of LLMs repeatedly sampling along the same incorrect logic on difficult problems as low-rank collapse of hidden states. It proposes Spectral Orthogonal Exploration (SOE): using a weak student model to provide short probes orthogonal to the teacher's current dominant subspace, forcing the teacher to leap out of the original bias manifold. This improves Pass@16 on difficult subsets of AIME/MATH/Olympiad from 26.7% to 45.9% on average.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc3beed1c17837f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Models for Scientific Discovery: From Paradigm Enhancement to Paradigm Transition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.15280](https://arxiv.org/abs/2510.15280)  
 **Code**: [GitHub](https://github.com/usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery)  
 **Area**: Scientific Discovery / Foundation Model Survey
-**Keywords**: foundation models, scientific paradigms, autonomous scientific discovery, human-AI collaboration, AI for Science
+**Keywords**: foundation models, scientific paradigms, autonomous scientific discovery, human-AI collaboration, AI for Science  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/](https://en.papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/)  
 
 ## TL;DR
 

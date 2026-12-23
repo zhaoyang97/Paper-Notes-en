@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 43227fd156e4485f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/in_search_of_adams_secret_sauce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/in_search_of_adams_secret_sauce/) for clean math rendering, diagrams, and cross-venue search.
+
 # In Search of Adam's Secret Sauce
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21829](https://arxiv.org/abs/2505.21829)  
 **Code**: [GitHub](https://github.com/aorvieto/SecretSauce)  
 **Area**: Optimization
-**Keywords**: Adam, Signum, implicit bias, variational inference, signal-to-noise ratio, language modeling
+**Keywords**: Adam, Signum, implicit bias, variational inference, signal-to-noise ratio, language modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/in_search_of_adams_secret_sauce/](https://en.papernotes.org/NeurIPS2025/optimization/in_search_of_adams_secret_sauce/)  
 
 ## TL;DR
 Through large-scale experiments training 1500+ language models, this paper establishes: (1) Signum closes 96% of the SGD–Adam gap yet remains 25% slower than Adam; (2) setting $\beta_1 = \beta_2$ is a near-optimal simplification of Adam; (3) under $\beta_1 = \beta_2 = \beta$, Adam can be reinterpreted as a signal-to-noise ratio–adaptive Signum that estimates the gradient mean and variance via online Gaussian variational inference.

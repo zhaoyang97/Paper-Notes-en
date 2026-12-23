@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00e5236936ffca87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Aware Dataset Condensation for Diffusion Model Training
 
 **Conference**: ICML2026  
 **arXiv**: [2606.05883](https://arxiv.org/abs/2606.05883)  
 **Code**: https://github.com/2018cx/GADC  
 **Area**: Diffusion Models / Dataset Condensation  
-**Keywords**: Dataset Condensation, Real Subset Selection, Partial Optimal Transport, Distribution Alignment, Diffusion Training
+**Keywords**: Dataset Condensation, Real Subset Selection, Partial Optimal Transport, Distribution Alignment, Diffusion Training  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/](https://en.papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/)  
 
 ## TL;DR
 Addressing the limitation where existing dataset condensation methods are unsuitable for training diffusion models, this paper reformulates real subset selection as a **geometry-aware distribution alignment problem**. It defines the alignment target via one-sided Partial Optimal Transport (POT) combined with statistical regularization, and solves it through a two-stage discrete optimization (greedy + exchange). On ImageNet, training DiT/SiT with only 0.8% of the data achieves an FID significantly lower than the previous strongest baseline D2C (3.43 vs. 4.20 under a 10K budget).

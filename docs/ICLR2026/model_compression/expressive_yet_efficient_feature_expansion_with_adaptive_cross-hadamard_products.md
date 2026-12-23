@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fa1c2a1a40513c5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expressive yet Efficient Feature Expansion with Adaptive Cross-Hadamard Products
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fa1c2a1a40513c5d
 **Code**: [https://github.com/acelych/hadaptivenet](https://github.com/acelych/hadaptivenet)  
 **Area**: Efficient Model Design / Lightweight Vision Networks  
 **Keywords**: Hadamard product, feature reuse, differentiable discrete sampling, channel expansion, neural architecture search, lightweight networks  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/](https://en.papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/)  
 
 ## TL;DR
 This paper transforms the "element-wise multiplication (Hadamard product)" into a learnable and efficient feature expansion operator called ACH. By utilizing differentiable discrete sampling to automatically select channels for cross-multiplication and stabilization via dynamic softsign normalization, the method expands channel dimensions with nearly zero convolutional parameters. Integrated into Hadaptive-Net via NAS, it achieves superior accuracy-speed trade-offs on ImageNet/CIFAR-100.

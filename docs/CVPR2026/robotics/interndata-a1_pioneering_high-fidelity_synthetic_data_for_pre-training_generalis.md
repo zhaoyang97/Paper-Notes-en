@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fef6331f669ba36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/) for clean math rendering, diagrams, and cross-venue search.
+
 # InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_InternData-A1_Pioneering_High-Fidelity_Synthetic_Data_for_Pre-training_Generalist_Policy_CVPR_2026_paper.html)  
 **Code**: Authors claim open-sourcing the dataset and generation pipeline (Check the original text for specific repository addresses, ⚠️ Subject to the original text)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: VLA Pre-training, Synthetic Data, Sim-to-Real, Robotic Manipulation, Data Scaling
+**Keywords**: VLA Pre-training, Synthetic Data, Sim-to-Real, Robotic Manipulation, Data Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/](https://en.papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/)  
 
 ## TL;DR
 InternData-A1 utilizes a fully decoupled and autonomous simulation synthesis pipeline to generate 630,000 trajectories (7,433 hours) of high-fidelity robotic manipulation data. It demonstrates for the first time that a VLA model pre-trained solely on "purely synthetic data" can match the performance of the official $\pi 0$ pre-trained on the closed-source real-world $\pi\text{-dataset}$ across 49 simulation and 9 real-world tasks.

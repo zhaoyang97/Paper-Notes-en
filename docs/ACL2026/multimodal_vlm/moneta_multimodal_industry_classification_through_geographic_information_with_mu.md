@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6818e3c2e060eb98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/moneta_multimodal_industry_classification_through_geographic_information_with_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/moneta_multimodal_industry_classification_through_geographic_information_with_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # MONETA: Multimodal Industry Classification through Geographic Information with Multi Agent Systems
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.07956](https://arxiv.org/abs/2604.07956)  
 **Code**: [GitHub](https://github.com/trusthlt/Moneta)  
 **Area**: Remote Sensing / Multimodal Understanding  
-**Keywords**: Industry Classification, Geographic Information, Multimodal LLM, Multi-Agent Systems, OpenStreetMap
+**Keywords**: Industry Classification, Geographic Information, Multimodal LLM, Multi-Agent Systems, OpenStreetMap  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/moneta_multimodal_industry_classification_through_geographic_information_with_mu/](https://en.papernotes.org/ACL2026/multimodal_vlm/moneta_multimodal_industry_classification_through_geographic_information_with_mu/)  
 
 ## TL;DR
 

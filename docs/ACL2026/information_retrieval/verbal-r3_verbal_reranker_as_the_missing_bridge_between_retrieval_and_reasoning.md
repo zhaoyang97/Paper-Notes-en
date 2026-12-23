@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9fc1c2c454c7b3de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/verbal-r3_verbal_reranker_as_the_missing_bridge_between_retrieval_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/verbal-r3_verbal_reranker_as_the_missing_bridge_between_retrieval_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verbal-R3: Verbal Reranker as the Missing Bridge between Retrieval and Reasoning
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 9fc1c2c454c7b3de
 **Code**: https://github.com/0k9d0h1/VerbalR3  
 **Area**: Information Retrieval  
 **Keywords**: Retrieval-Augmented Generation, Reranking, Verbal Annotation, Reinforcement Learning, Test-time Scaling  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/verbal-r3_verbal_reranker_as_the_missing_bridge_between_retrieval_and_reasoning/](https://en.papernotes.org/ACL2026/information_retrieval/verbal-r3_verbal_reranker_as_the_missing_bridge_between_retrieval_and_reasoning/)  
 
 ## TL;DR
 Verbal-R3 upgrades the traditional reranker from a module that "only provides relevance scores" to a bridging module that "provides scores and generates explanatory Verbal Annotations." This module is then used to train and guide RAG reasoners, simultaneously improving answer accuracy and test-time scaling efficiency in multi-hop question answering.

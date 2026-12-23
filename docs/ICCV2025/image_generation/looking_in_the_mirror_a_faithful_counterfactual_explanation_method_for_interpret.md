@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c10e4da9e792cc05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/looking_in_the_mirror_a_faithful_counterfactual_explanation_method_for_interpret/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/looking_in_the_mirror_a_faithful_counterfactual_explanation_method_for_interpret/) for clean math rendering, diagrams, and cross-venue search.
+
 # Looking in the Mirror: A Faithful Counterfactual Explanation Method for Interpreting Deep Image Classification Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.16822](https://arxiv.org/abs/2509.16822)  
 **Code**: [https://github.com/AIML-MED/Mirror-CFE](https://github.com/AIML-MED/Mirror-CFE)  
 **Area**: Explainable AI / Counterfactual Explanation
-**Keywords**: counterfactual explanation, decision boundary, faithful explanation, classifier interpretability, animated transition
+**Keywords**: counterfactual explanation, decision boundary, faithful explanation, classifier interpretability, animated transition  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/looking_in_the_mirror_a_faithful_counterfactual_explanation_method_for_interpret/](https://en.papernotes.org/ICCV2025/image_generation/looking_in_the_mirror_a_faithful_counterfactual_explanation_method_for_interpret/)  
 
 ## TL;DR
 

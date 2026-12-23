@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebf6c68c1c117e46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any3DIS: Class-Agnostic 3D Instance Segmentation by 2D Mask Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16183](https://arxiv.org/abs/2411.16183)  
 **Code**: [https://any3dis.github.io/](https://any3dis.github.io/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Instance Segmentation, 2D Mask Tracking, SAM-2, Class-Agnostic, Dynamic Programming Optimization
+**Keywords**: 3D Instance Segmentation, 2D Mask Tracking, SAM-2, Class-Agnostic, Dynamic Programming Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/](https://en.papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/)  
 
 ## TL;DR
 Any3DIS is proposed, which replaces traditional unsupervised merging strategies with 3D-aware 2D mask tracking (utilizing SAM-2 to track the 2D segmentations of each superpoint across multiple frames) and optimizes 3D proposals using dynamic programming. It achieves state-of-the-art (SOTA) results in class-agnostic, open-vocabulary, and open-ended 3D instance segmentation tasks on ScanNet200 and ScanNet++.

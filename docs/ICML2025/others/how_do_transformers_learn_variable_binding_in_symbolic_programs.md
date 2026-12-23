@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 063c0736e5fb1ef6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Do Transformers Learn Variable Binding in Symbolic Programs?
 
 **Conference**: ICML2025  
 **arXiv**: [2505.20896](https://arxiv.org/abs/2505.20896)  
 **Code**: [variablescope.org](https://variablescope.org)  
 **Area**: Others  
-**Keywords**: Variable binding, Transformer mechanism, Residual stream, Causal intervention, Developmental trajectory
+**Keywords**: Variable binding, Transformer mechanism, Residual stream, Causal intervention, Developmental trajectory  
+**Web**: [https://en.papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/](https://en.papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/)  
 
 ## TL;DR
 By training Transformers to perform variable dereferencing on synthetic programs, a three-stage developmental trajectory is identified: (1) random prediction $\rightarrow$ (2) shallow heuristics $\rightarrow$ (3) systematic dereferencing mechanism. Causal interventions demonstrate that the model learns to utilize the residual stream as an addressable memory space.

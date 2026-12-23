@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceb730613222b792
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARS: Modular Agent with Reflective Search for Automated AI Research
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02660](https://arxiv.org/abs/2602.02660)  
 **Code**: https://github.com/jfc43/MARS (Available)  
 **Area**: LLM Agent / Automated Machine Learning (AutoML) / MLE Agent  
-**Keywords**: MLE-Bench, Modular Agent, Budget-Aware MCTS, Comparative Reflective Memory, Lesson Learning
+**Keywords**: MLE-Bench, Modular Agent, Budget-Aware MCTS, Comparative Reflective Memory, Lesson Learning  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/](https://en.papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/)  
 
 ## TL;DR
 MARS reframes automated AI research as a problem of "searching for the optimal solution within a software repository space." Built on three pillars—**Budget-Aware MCTS**, a **modular "Design-Decompose-Implement" pipeline**, and **Comparative Reflective Memory**—it achieves SOTA among open-source frameworks on MLE-Bench with a 31.1% gold medal rate (Gemini-3-Pro-Preview) and demonstrates an "Aha! moment" with a 63% cross-branch lesson transfer rate.

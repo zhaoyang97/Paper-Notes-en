@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d5372b7233040dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/realista_realistic_latent_adversarial_attacks_that_elicit_llm_hallucinations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/realista_realistic_latent_adversarial_attacks_that_elicit_llm_hallucinations/) for clean math rendering, diagrams, and cross-venue search.
+
 # REALISTA: Realistic Latent Adversarial Attacks that Elicit LLM Hallucinations
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12813](https://arxiv.org/abs/2605.12813)  
 **Code**: https://github.com/Buyun-Liang/REALISTA  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination induction, latent space attack, semantic preservation, simplex constraint, concept editing
+**Keywords**: Hallucination induction, latent space attack, semantic preservation, simplex constraint, concept editing  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/realista_realistic_latent_adversarial_attacks_that_elicit_llm_hallucinations/](https://en.papernotes.org/ICML2026/hallucination/realista_realistic_latent_adversarial_attacks_that_elicit_llm_hallucinations/)  
 
 ## TL;DR
 REALISTA constructs an "input-dependent editing direction dictionary" in the LLM latent space, transforming adversarial prompt optimization into a continuous problem under simplex constraints. This approach maintains the semantic equivalence and coherence of discrete methods like SECA while offering the search flexibility of continuous methods like LARGO, successfully inducing hallucinations in the free-form outputs of closed-source reasoning models like GPT-5 for the first time.

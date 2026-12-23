@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 451e7d5d8b18cbdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/random_initialization_of_gated_sparse_adapters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/random_initialization_of_gated_sparse_adapters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Initialization of Gated Sparse Adapters (RIGSA)
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 451e7d5d8b18cbdb
 **Code**: -  
 **Area**: Parameter-Efficient Fine-Tuning / Sparse Adaptation  
 **Keywords**: sparse fine-tuning, PEFT, lottery ticket hypothesis, catastrophic forgetting, LoRA  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/random_initialization_of_gated_sparse_adapters/](https://en.papernotes.org/ICML2025/model_compression/random_initialization_of_gated_sparse_adapters/)  
 
 ## TL;DR
 

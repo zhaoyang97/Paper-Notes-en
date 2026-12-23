@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 10bc102dbcfe6bca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retaining Suboptimal Actions to Follow Shifting Optima in Multi-Agent RL
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.17062](https://arxiv.org/abs/2602.17062)  
 **Code**: [GitHub](https://github.com/hyeon1996/S2Q)  
 **Area**: Reinforcement Learning  
-**Keywords**: Multi-Agent RL, Value Decomposition, Suboptimal Action Retention, Softmax Behavior Policy, S2Q, CTDE
+**Keywords**: Multi-Agent RL, Value Decomposition, Suboptimal Action Retention, Softmax Behavior Policy, S2Q, CTDE  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/](https://en.papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/)  
 
 ## TL;DR
 

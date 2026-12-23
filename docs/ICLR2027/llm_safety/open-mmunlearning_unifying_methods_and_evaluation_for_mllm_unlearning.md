@@ -14,6 +14,9 @@ content_hash: 6800fdf46edb8d41
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=sDQ8S6CKCh](https://openreview.net/forum?id=sDQ8S6CKCh)  
 **Code**: [https://github.com/JunkaiChen1/Open-MMunlearning](https://github.com/JunkaiChen1/Open-MMunlearning)  
 **Area**: LLM Safety  
-**Keywords**: Multimodal Machine Unlearning, MLLM Safety & Privacy, Unified Evaluation Framework, Robustness Auditing, Metric Meta-Evaluation
+**Keywords**: Multimodal Machine Unlearning, MLLM Safety & Privacy, Unified Evaluation Framework, Robustness Auditing, Metric Meta-Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/](https://en.papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/)  
 
 ## TL;DR
 This paper introduces Open-MMUnlearning, an open-source, extensible framework integrating 5 benchmarks, 8 MLLMs across 4 model families, 12 unlearning methods, and three-surface robustness audits, providing a controlled comparison of 10 representative methods and a faithfulness-and-robustness meta-evaluation of 13 unlearning metrics.

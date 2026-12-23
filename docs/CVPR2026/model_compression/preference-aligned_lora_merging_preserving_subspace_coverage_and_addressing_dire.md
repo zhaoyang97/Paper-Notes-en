@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bb53a895164eabc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/preference-aligned_lora_merging_preserving_subspace_coverage_and_addressing_dire/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/preference-aligned_lora_merging_preserving_subspace_coverage_and_addressing_dire/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference-Aligned LoRA Merging: Preserving Subspace Coverage and Addressing Directional Anisotropy
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26299](https://arxiv.org/abs/2603.26299)  
 **Code**: [https://github.com/wooseong97/TARA-Merge](https://github.com/wooseong97/TARA-Merge)  
 **Area**: Model Compression/Model Merging  
-**Keywords**: LoRA Merging, subspace coverage, anisotropy, multi-objective optimization, model merging
+**Keywords**: LoRA Merging, subspace coverage, anisotropy, multi-objective optimization, model merging  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/preference-aligned_lora_merging_preserving_subspace_coverage_and_addressing_dire/](https://en.papernotes.org/CVPR2026/model_compression/preference-aligned_lora_merging_preserving_subspace_coverage_and_addressing_dire/)  
 
 ## TL;DR
 

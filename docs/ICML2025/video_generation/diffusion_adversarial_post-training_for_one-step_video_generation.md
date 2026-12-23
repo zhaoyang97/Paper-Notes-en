@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e4fa4ebb03555a30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_generation/diffusion_adversarial_post-training_for_one-step_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_generation/diffusion_adversarial_post-training_for_one-step_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Adversarial Post-Training for One-Step Video Generation
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.08316](https://arxiv.org/abs/2501.08316)  
 **Code**: None  
 **Area**: Diffusion Models/Video Generation  
-**Keywords**: Adversarial Training, Post-Training, One-Step Generation, Video Generation, Diffusion Model Distillation
+**Keywords**: Adversarial Training, Post-Training, One-Step Generation, Video Generation, Diffusion Model Distillation  
+**Web**: [https://en.papernotes.org/ICML2025/video_generation/diffusion_adversarial_post-training_for_one-step_video_generation/](https://en.papernotes.org/ICML2025/video_generation/diffusion_adversarial_post-training_for_one-step_video_generation/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3223341084bc3fde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3223341084bc3fde
 **Code**: [https://github.com/guang-yng/legato](https://github.com/guang-yng/legato)  
 **Area**: Multimodal / Optical Music Recognition (OMR)  
 **Keywords**: Optical Music Recognition, ABC notation, Pre-trained visual encoder, End-to-end, Multi-page sheet music, BPE tokenization  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/](https://en.papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/)  
 
 ## TL;DR
 Legato feeds full-page (or even multi-page) printed sheet music images directly into a frozen Llama vision encoder combined with a scratch-trained ABC decoder. It performs end-to-end transcription into concise ABC notation. Leveraging 214,000 synthetic data samples, it is the first large-scale pre-trained OMR model capable of recognizing full-page/multi-page typeset music and outputting ABC. On highly realistic datasets, it reduces TEDn and OMR-NED by absolute margins of 68% and 47.6%, respectively.

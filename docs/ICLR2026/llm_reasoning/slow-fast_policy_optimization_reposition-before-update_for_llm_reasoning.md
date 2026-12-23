@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a153d79978b6bd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/slow-fast_policy_optimization_reposition-before-update_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/slow-fast_policy_optimization_reposition-before-update_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Slow-Fast Policy Optimization: Reposition-Before-Update for LLM Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04072](https://arxiv.org/abs/2510.04072)  
 **Code**: [slow-fast-po.github.io](https://slow-fast-po.github.io/)  
 **Area**: LLM Alignment  
-**Keywords**: Reinforcement Learning, GRPO, Policy Optimization, Mathematical Reasoning, Sample Efficiency
+**Keywords**: Reinforcement Learning, GRPO, Policy Optimization, Mathematical Reasoning, Sample Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/slow-fast_policy_optimization_reposition-before-update_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/slow-fast_policy_optimization_reposition-before-update_for_llm_reasoning/)  
 
 ## TL;DR
 

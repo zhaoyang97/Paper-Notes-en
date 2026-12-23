@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d36073066020d2e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/uni-ood_unified_object-_and_image-level_out-of-distribution_detection_via_cross-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/uni-ood_unified_object-_and_image-level_out-of-distribution_detection_via_cross-/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNI-OOD: Unified Object- and Image-level Out-of-Distribution Detection via Cross-Context Attentive Vision-Language Modeling
 
 **Conference**: CVPR 2026  
 **Performance**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_UNI-OOD_Unified_Object-_and_Image-level_Out-of-Distribution_Detection_via_Cross-Context_Attentive_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM (OOD Detection / Reliable Deployment)  
-**Keywords**: OOD Detection, Vision-Language Models, CLIP, Cross-Context Attention, Object-level Detection
+**Keywords**: OOD Detection, Vision-Language Models, CLIP, Cross-Context Attention, Object-level Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/uni-ood_unified_object-_and_image-level_out-of-distribution_detection_via_cross-/](https://en.papernotes.org/CVPR2026/multimodal_vlm/uni-ood_unified_object-_and_image-level_out-of-distribution_detection_via_cross-/)  
 
 ## TL;DR
 UNI-OOD employs two identical pairs of CLIP image-text encoders to model the "target object" and "background" respectively. By leveraging four types of cross-context attention (intra-image, inter-image, inter-text, and image-text alignment), it decouples fine-grained object evidence from spurious background associations. This approach marks the first single model to achieve SOTA performance simultaneously in both object-level and image-level OOD detection without requiring pre-knowledge of the task type during inference.

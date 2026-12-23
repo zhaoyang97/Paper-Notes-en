@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dd81ce0f8e63754
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/rppg_vqa_video_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/rppg_vqa_video_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # rPPG-VQA: A Video Quality Assessment Framework for Unsupervised rPPG Training
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.11156](https://arxiv.org/abs/2604.11156)  
 **Code**: [https://github.com/Tianyang-Dai/rPPG-VQA](https://github.com/Tianyang-Dai/rPPG-VQA)  
 **Area**: Human Understanding  
-**Keywords**: Remote Photoplethysmography (rPPG), Video Quality Assessment, Unsupervised Learning, Multimodal Large Language Models (MLLM), Data Filtering
+**Keywords**: Remote Photoplethysmography (rPPG), Video Quality Assessment, Unsupervised Learning, Multimodal Large Language Models (MLLM), Data Filtering  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/rppg_vqa_video_quality_assessment/](https://en.papernotes.org/CVPR2026/human_understanding/rppg_vqa_video_quality_assessment/)  
 
 ## TL;DR
 rPPG-VQA proposes the first video quality assessment framework specifically for remote heart rate detection (rPPG), combining signal-level multi-method consensus SNR with scene-level MLLM interference identification, alongside a two-stage adaptive sampling strategy to filter in-the-wild videos for training set construction.

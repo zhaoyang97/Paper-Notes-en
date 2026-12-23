@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f474a5921eb8e443
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvSign: Sign Language Recognition and Translation with Streaming Events
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12593](https://arxiv.org/abs/2407.12593)  
 **Code**: [Project Page](https://zhang-pengyu.github.io/EVSign)  
 **Area**: LLM Evaluation  
-**Keywords**: Sign Language Recognition, Sign Language Translation, Event Camera, Sparse Convolution, Temporal Modeling
+**Keywords**: Sign Language Recognition, Sign Language Translation, Event Camera, Sparse Convolution, Temporal Modeling  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/](https://en.papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 260123143safe001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThinkSafe: Self-Generated Safety Alignment for Reasoning Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.23143](https://arxiv.org/abs/2601.23143)  
 **OpenReview**: [https://openreview.net/forum?id=j99oLs1zyq](https://openreview.net/forum?id=j99oLs1zyq)  
 **Area**: LLM Reasoning  
-**Keywords**: large reasoning models, safety alignment, refusal steering, self-distillation, distribution shift
+**Keywords**: large reasoning models, safety alignment, refusal steering, self-distillation, distribution shift  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/)  
 
 ## TL;DR
 ThinkSafe formalizes safety realignment as a KL projection onto the safe simplex and proves that the student's own safety-filtered distribution is the unique KL-optimal target, proposing a self-generated alignment framework via refusal steering that eliminates external teacher distillation discrepancy and achieves superior safety-reasoning balance at an order of magnitude less compute than online RL.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0ce15f191dc41af2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 0ce15f191dc41af2
 **Code**: [https://github.com/UMass-Embodied-AGI/3D-Mem](https://github.com/UMass-Embodied-AGI/3D-Mem)  
 **Area**: Robotics  
 **Keywords**: Scene Memory, Memory Snapshot, Frontier Exploration, VLM, Lifelong Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/](https://en.papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/)  
 
 ## TL;DR
 This paper proposes 3D-Mem, a 3D scene memory framework based on "Memory Snapshots." It compactly represents explored areas using a small set of curated multi-view images and models unexplored regions via Frontier Snapshots, enabling efficient embodied exploration and reasoning in combination with VLMs.

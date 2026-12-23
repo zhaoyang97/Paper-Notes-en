@@ -11,12 +11,17 @@ tags:
   - FPGA
 content_hash: b1c24e4672bfba53
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/neuronspark-vision_parameter-matched_spiking_visual_towers_for_frozen_multimodal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/neuronspark-vision_parameter-matched_spiking_visual_towers_for_frozen_multimodal/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuronSpark-Vision: Parameter-Matched Spiking Visual Towers for Frozen Multimodal Models
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
 **arXiv**: [2612.06681](https://arxiv.org/abs/2612.06681)  
 **Area**: Multimodal VLM  
 **Keywords**: Spiking visual tower, frozen receiver, selective recurrence, state carry, FPGA  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/neuronspark-vision_parameter-matched_spiking_visual_towers_for_frozen_multimodal/](https://en.papernotes.org/AAAI2027/multimodal_vlm/neuronspark-vision_parameter-matched_spiking_visual_towers_for_frozen_multimodal/)  
 
 ## TL;DR
 

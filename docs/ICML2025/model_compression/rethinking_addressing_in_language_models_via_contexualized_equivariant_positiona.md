@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c8eff6b07c2cfbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Addressing in Language Models via Contextualized Equivariant Positional Encoding
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.00712](https://arxiv.org/abs/2501.00712)  
 **Code**: [github.com/VITA-Group/TAPE](https://github.com/VITA-Group/TAPE)  
 **Area**: Model Compression / LLM Architecture  
-**Keywords**: positional encoding, TAPE, context-aware, equivariance, long context
+**Keywords**: positional encoding, TAPE, context-aware, equivariance, long context  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/](https://en.papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/)  
 
 ## TL;DR
 This paper proposes TAPE (contexTualized equivariAnt Position Encoding), which replaces traditional fixed positional patterns by dynamically updating positional encodings in each layer based on the sequence content. It simultaneously enforces permutation and orthogonal equivariance to guarantee stability, significantly outperforming existing positional encoding methods on language modeling, arithmetic reasoning, and long-context retrieval tasks.

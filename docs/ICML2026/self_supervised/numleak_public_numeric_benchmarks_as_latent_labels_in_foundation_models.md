@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e7a199b395340a10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # NumLeak: Public Numeric Benchmarks as Latent Labels in Foundation Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30393](https://arxiv.org/abs/2605.30393)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Model Safety / Data Contamination  
-**Keywords**: Numeric Benchmark Memorization, Foundation Model Contamination, Evaluation Trustworthiness, Fama-French Factors
+**Keywords**: Numeric Benchmark Memorization, Foundation Model Contamination, Evaluation Trustworthiness, Fama-French Factors  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/](https://en.papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/)  
 
 ## TL;DR
 NumLeak detects and quantifies the degree of foundation model memorization of public numeric benchmarks (financial factors, macroeconomic data, climate data) via a **four-layer diagnostic protocol**—revealing how such contamination leaks into downstream financial signals and mitigating risks through system prompt defenses; Opus 4.7 achieves a within-25 bps accuracy of 0.60 and a Pearson $r = 0.99$ on the Mkt-RF factor.

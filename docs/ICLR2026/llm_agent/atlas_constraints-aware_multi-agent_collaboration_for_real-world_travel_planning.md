@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cd4b7376b5d6aacc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATLAS: Constraints-Aware Multi-Agent Collaboration for Real-World Travel Planning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mIYGiBf9Pm](https://openreview.net/forum?id=mIYGiBf9Pm)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent, Constraint Satisfaction, Travel Planning, Interleaved Search, Multi-round Interaction
+**Keywords**: Multi-Agent, Constraint Satisfaction, Travel Planning, Interleaved Search, Multi-round Interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/](https://en.papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/)  
 
 ## TL;DR
 ATLAS formalizes "real-world travel planning with search" as a dynamic Constraint Satisfaction Problem (CSP). It utilizes five specialized LLM agents (Search, Constraint Manager, Planner, Checker, and Search Advisor) to cooperatively complete constraints, iteratively correct errors, and guide search in the event of a deadlock. This approach increases the final pass rate of TravelPlanner from 23.3% to 44.4% and achieves an 84% pass rate in a real-world multi-round scenario with live web search for the first time.

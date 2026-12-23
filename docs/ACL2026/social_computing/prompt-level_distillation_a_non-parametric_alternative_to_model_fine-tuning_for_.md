@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01e8b63bc19ca511
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/prompt-level_distillation_a_non-parametric_alternative_to_model_fine-tuning_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/prompt-level_distillation_a_non-parametric_alternative_to_model_fine-tuning_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-Level Distillation: A Non-Parametric Alternative to Model Fine-Tuning for Efficient Reasoning
 
 **Conference**: ACL2026  
 **arXiv**: [2602.21103](https://arxiv.org/abs/2602.21103)  
 **Code**: Undisclosed  
 **Area**: LLM Efficiency / Prompt Optimization / Reasoning Distillation  
-**Keywords**: Prompt Distillation, Non-parametric Fine-tuning, Instruction Clustering, Conflict Resolution, Reasoning Efficiency
+**Keywords**: Prompt Distillation, Non-parametric Fine-tuning, Instruction Clustering, Conflict Resolution, Reasoning Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/prompt-level_distillation_a_non-parametric_alternative_to_model_fine-tuning_for_/](https://en.papernotes.org/ACL2026/social_computing/prompt-level_distillation_a_non-parametric_alternative_to_model_fine-tuning_for_/)  
 
 ## TL;DR
 This paper proposes Prompt-Level Distillation (PLD), which extracts, clusters, and de-conflicts reasoning patterns from a teacher model on training samples to construct a system prompt for the student model. This significantly enhances the reasoning and classification capabilities of small models without updating parameters.

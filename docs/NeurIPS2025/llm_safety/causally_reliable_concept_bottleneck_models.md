@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea26da46939b2179
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causally Reliable Concept Bottleneck Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.04363](https://arxiv.org/abs/2503.04363)  
 **Code**: Supplementary material included at submission  
 **Area**: Safety  
-**Keywords**: concept bottleneck models, causal reasoning, structural causal model, interpretability, fairness
+**Keywords**: concept bottleneck models, causal reasoning, structural causal model, interpretability, fairness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/](https://en.papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/)  
 
 ## TL;DR
 

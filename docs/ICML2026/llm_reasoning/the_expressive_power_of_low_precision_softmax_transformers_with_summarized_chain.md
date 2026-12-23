@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0d3617c6a0f8f1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/the_expressive_power_of_low_precision_softmax_transformers_with_summarized_chain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/the_expressive_power_of_low_precision_softmax_transformers_with_summarized_chain/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Expressive Power of Low Precision Softmax Transformers with (Summarized) Chain-of-Thought
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.18079](https://arxiv.org/abs/2605.18079)  
 **Code**: https://github.com/moritzbroe/transformer-expressivity (Available)  
 **Area**: LLM Inference / Transformer Expressivity Theory  
-**Keywords**: Low-precision softmax, Chain-of-Thought, Turing Machine Simulation, Ternary Activation, Summarized CoT
+**Keywords**: Low-precision softmax, Chain-of-Thought, Turing Machine Simulation, Ternary Activation, Summarized CoT  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/the_expressive_power_of_low_precision_softmax_transformers_with_summarized_chain/](https://en.papernotes.org/ICML2026/llm_reasoning/the_expressive_power_of_low_precision_softmax_transformers_with_summarized_chain/)  
 
 ## TL;DR
 This paper provides the first proof that a standard Transformer decoder using softmax attention and bfloat16-level precision (where both activations and attention weights are rounded) can simulate any Turing machine using CoT, provided its depth and width grow logarithmically with the context. It further proves that Summarized CoT (SCoT) reduces the required scale from a time bound $\hat{t}$ to a space bound $\hat{s}$. Empirical results on Sudoku tasks reveal that "increasing depth rather than increasing precision" is the true remedy for CoT failures in long contexts.

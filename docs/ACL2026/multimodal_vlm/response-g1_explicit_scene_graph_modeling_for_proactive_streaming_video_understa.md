@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b94ea947bdf097ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Response-G1: Explicit Scene Graph Modeling for Proactive Streaming Video Understanding
 
 **Conference**: ACL2026  
 **arXiv**: [2605.07575](https://arxiv.org/abs/2605.07575)  
 **Code**: https://github.com/kadmkbl/Response-G1  
 **Area**: Video Understanding  
-**Keywords**: Streaming video understanding, proactive response, scene graph, retrieval augmentation, Video-LLM
+**Keywords**: Streaming video understanding, proactive response, scene graph, retrieval augmentation, Video-LLM  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/](https://en.papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/)  
 
 ## TL;DR
 Response-G1 utilizes query-guided online scene graphs, historical scene graph retrieval, and timestamped trigger prompts to explicitly align visual evidence with the response conditions of user queries. This approach significantly enhances the "when to answer" decision-making capability of Video-LLMs in streaming videos without requiring fine-tuning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 332319fb867d1e3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAODiff: Human-Aware One-Step Diffusion via Dual-Prompt Guidance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19742](https://arxiv.org/abs/2505.19742)  
 **Code**: [Available](https://github.com/gobunu/HAODiff)  
 **Area**: Segmentation
-**Keywords**: Human image restoration, motion blur, one-step diffusion, dual-prompt guidance, classifier-free guidance
+**Keywords**: Human image restoration, motion blur, one-step diffusion, dual-prompt guidance, classifier-free guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/](https://en.papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/)  
 
 ## TL;DR
 

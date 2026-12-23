@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6cbc7be631b5102
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL Makes MLLMs See Better Than SFT
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3gM6HwHvnc](https://openreview.net/forum?id=3gM6HwHvnc)  
 **Code**: https://github.com/junha1125/PIVOT  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM, DPO, SFT, Vision Encoder, Preference Alignment
+**Keywords**: MLLM, DPO, SFT, Vision Encoder, Preference Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/](https://en.papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/)  
 
 ## TL;DR
 This paper systematically compares the different impacts of SFT and RL (represented by DPO) on Multimodal Large Language Models (MLLMs) and their vision encoders. It finds that DPO not only performs better on vision-intensive VQA tasks but also reshapes the vision encoder to be more fine-grained and capable of localization. Based on this, it proposes PIVOT, an extremely low-cost recipe for vision encoder evolution.

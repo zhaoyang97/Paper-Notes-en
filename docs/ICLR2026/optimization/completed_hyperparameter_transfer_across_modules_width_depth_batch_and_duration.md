@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e5e94dc18ad66a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Completed Hyperparameter Transfer across Modules, Width, Depth, Batch and Duration
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 0e5e94dc18ad66a2
 **Code**: TBD  
 **Area**: Optimization / Hyperparameter Transfer / Scaling Laws  
 **Keywords**: Hyperparameter Transfer, μP, CompleteP, SDE Scaling Laws, Per-module Hyperparameters  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/](https://en.papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/)  
 
 ## TL;DR
 The authors complete the μP/CompleteP scaling rules ("tune on small models, transfer to large models") across four critical training axes—width, depth, batch size, and training duration. They further demonstrate that under proper parameterization, even fine-grained "per-module" hyperparameters (individual learning rates, weight decays, and Adam parameters for each tensor/layer type) can be directly transferred from a 50M parameter proxy model to a 7.2B parameter model, achieving a ~1.3× training speedup.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b407e92705638545
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/deeprwcap_neural-guided_random-walk_capacitance_solver_for_ic_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/deeprwcap_neural-guided_random-walk_capacitance_solver_for_ic_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepRWCap: Neural-Guided Random-Walk Capacitance Solver for IC Design
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06831](https://arxiv.org/abs/2511.06831)  
 **Code**: [github.com/THU-numbda/deepRWCap](https://github.com/THU-numbda/deepRWCap)  
 **Area**: Other
-**Keywords**: Capacitance Extraction, Random Walk, CNN, IC Design, EDA
+**Keywords**: Capacitance Extraction, Random Walk, CNN, IC Design, EDA  
+**Web**: [https://en.papernotes.org/AAAI2026/others/deeprwcap_neural-guided_random-walk_capacitance_solver_for_ic_design/](https://en.papernotes.org/AAAI2026/others/deeprwcap_neural-guided_random-walk_capacitance_solver_for_ic_design/)  
 
 ## TL;DR
 

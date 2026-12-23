@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3a32700827d2984
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/efficient_process_reward_modeling_via_contrastive_mutual_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/efficient_process_reward_modeling_via_contrastive_mutual_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Process Reward Modeling via Contrastive Mutual Information
 
 **Conference**: ACL 2024  
 **arXiv**: [2604.10660](https://arxiv.org/abs/2604.10660)  
 **Code**: [GitHub](https://github.com/nakyungLee20/CPMI)  
 **Area**: LLM Reasoning  
-**Keywords**: Process Reward Model, Step-level Supervision, Mutual Information, Contrastive Learning, Mathematical Reasoning
+**Keywords**: Process Reward Model, Step-level Supervision, Mutual Information, Contrastive Learning, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/efficient_process_reward_modeling_via_contrastive_mutual_information/](https://en.papernotes.org/ACL2026/llm_reasoning/efficient_process_reward_modeling_via_contrastive_mutual_information/)  
 
 ## TL;DR
 This paper proposes CPMI (Contrastive Pointwise Mutual Information), an efficient automated step-level reward annotation method. It estimates the step-level contribution by contrasting the change in conditional probabilities of correct and incorrect answers. Compared to Monte Carlo estimation, CPMI reduces construction time by 84% and token generation by 98%, while achieving higher accuracy on process-level evaluation and mathematical reasoning benchmarks.

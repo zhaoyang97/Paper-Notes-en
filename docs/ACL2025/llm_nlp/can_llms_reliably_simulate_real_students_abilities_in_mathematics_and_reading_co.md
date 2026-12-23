@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41d26036ca9f5cb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Reliably Simulate Real Students' Abilities in Mathematics and Reading Comprehension?
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.08232](https://arxiv.org/abs/2507.08232)  
 **Code**: [GitHub](https://github.com/kvadityasrivatsa/IRT-for-LLMs-as-Students)  
 **Area**: LLM (Other)  
-**Keywords**: LLM Evaluation, Simulating Students, Item Response Theory (IRT), Educational Assessment, Persona Prompting
+**Keywords**: LLM Evaluation, Simulating Students, Item Response Theory (IRT), Educational Assessment, Persona Prompting  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/)  
 
 ## TL;DR
 

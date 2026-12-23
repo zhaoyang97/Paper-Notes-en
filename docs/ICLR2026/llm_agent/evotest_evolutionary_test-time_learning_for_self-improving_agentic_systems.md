@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6d2bd43b43bbfe5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoTest: Evolutionary Test-Time Learning for Self-Improving Agentic Systems
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6d2bd43b43bbfe5b
 **Code**: [https://github.com/yf-he/EvoTest](https://github.com/yf-he/EvoTest)  
 **Area**: LLM Agent / Self-Improving Agent / Test-Time Learning  
 **Keywords**: test-time learning, self-improving agent, evolutionary optimization, gradient-free, Jericho, UCB selection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/](https://en.papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/)  
 
 ## TL;DR
 This paper proposes the J-TTL benchmark to measure an agent's ability to "learn while playing" on the same task, and introduces EvoTest—a fine-tuning-free, gradient-free framework. After each episode, an Evolver Agent reads the full trajectory text to evolutionarily optimize the agent's prompts, memories, hyperparameters, and tool usage, enabling continuous performance gains through repeated attempts.

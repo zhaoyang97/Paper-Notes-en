@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49b18039dccab78f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/catastrophic_forgetting_in_kolmogorov-arnold_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/catastrophic_forgetting_in_kolmogorov-arnold_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Catastrophic Forgetting in Kolmogorov-Arnold Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12828](https://arxiv.org/abs/2511.12828)  
 **Code**: [Available](https://github.com/marufur-cs/AAAI26)  
 **Area**: Knowledge Editing
-**Keywords**: KAN, Catastrophic Forgetting, Continual Learning, KAN-LoRA, Activation Support Overlap
+**Keywords**: KAN, Catastrophic Forgetting, Continual Learning, KAN-LoRA, Activation Support Overlap  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/catastrophic_forgetting_in_kolmogorov-arnold_networks/](https://en.papernotes.org/AAAI2026/physics/catastrophic_forgetting_in_kolmogorov-arnold_networks/)  
 
 ## TL;DR
 

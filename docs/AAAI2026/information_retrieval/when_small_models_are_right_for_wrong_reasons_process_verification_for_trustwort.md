@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa258844c52750b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/when_small_models_are_right_for_wrong_reasons_process_verification_for_trustwort/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/when_small_models_are_right_for_wrong_reasons_process_verification_for_trustwort/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Small Models Are Right for Wrong Reasons: Process Verification for Trustworthy Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.00513](https://arxiv.org/abs/2601.00513)  
 **Code**: None  
 **Area**: Information Retrieval
-**Keywords**: Small model reasoning, process verification, reasoning integrity, RAG, metacognition
+**Keywords**: Small model reasoning, process verification, reasoning integrity, RAG, metacognition  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/when_small_models_are_right_for_wrong_reasons_process_verification_for_trustwort/](https://en.papernotes.org/AAAI2026/information_retrieval/when_small_models_are_right_for_wrong_reasons_process_verification_for_trustwort/)  
 
 ## TL;DR
 

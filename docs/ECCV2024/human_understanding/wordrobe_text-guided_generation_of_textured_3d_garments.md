@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52ea6a8cf483fd2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/wordrobe_text-guided_generation_of_textured_3d_garments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/wordrobe_text-guided_generation_of_textured_3d_garments/) for clean math rendering, diagrams, and cross-venue search.
+
 # WordRobe: Text-Guided Generation of Textured 3D Garments
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.17541](https://arxiv.org/abs/2403.17541)  
 **Code**: Planned to be open-source (project homepage available)  
 **Area**: Human Understanding  
-**Keywords**: Text-to-3D Garment, Latent Space, UDF, ControlNet Texture, CLIP-guided Generation
+**Keywords**: Text-to-3D Garment, Latent Space, UDF, ControlNet Texture, CLIP-guided Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/wordrobe_text-guided_generation_of_textured_3d_garments/](https://en.papernotes.org/ECCV2024/human_understanding/wordrobe_text-guided_generation_of_textured_3d_garments/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: c370ff46eb82e35e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/from_ai_reviewers_to_evidence_assistants_quantifying_the_shift_in_llm_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/from_ai_reviewers_to_evidence_assistants_quantifying_the_shift_in_llm_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # From AI Reviewers to Evidence Assistants: Quantifying the Shift in LLM Scientific Peer Review
 
 **Conference**: EMNLP 2026  
 **OpenReview**: [https://openreview.net/forum?id=2026.emnlp-main.1296](https://openreview.net/forum?id=2026.emnlp-main.1296)  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1296/)  
 **Area**: LLM NLP  
-**Keywords**: peer review, LLM agent, responsibility boundary, evidence assistant, rating calibration
+**Keywords**: peer review, LLM agent, responsibility boundary, evidence assistant, rating calibration  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/from_ai_reviewers_to_evidence_assistants_quantifying_the_shift_in_llm_sc/](https://en.papernotes.org/EMNLP2026/llm_nlp/from_ai_reviewers_to_evidence_assistants_quantifying_the_shift_in_llm_sc/)  
 
 ## TL;DR
 This paper quantifies the responsibility boundary of LLM peer review across artifact usability, score calibration, panel breadth, and grounded synthesis, demonstrating that AI should serve as an inspectable evidence assistant rather than an autonomous reviewer, and operationalizes this boundary in Review Copilot to substantially boost review actionability and factual grounding under human control.

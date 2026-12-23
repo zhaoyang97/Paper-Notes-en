@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6822f3936d47637c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrispEdit: Low-Curvature Projections for Scalable Non-Destructive LLM Editing
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.15823](https://arxiv.org/abs/2602.15823)  
 **Code**: https://github.com/zarifikram/CrispEdit  
 **Area**: LLM (Other)  
-**Keywords**: Gauss-Newton Hessian, K-FAC, Bregman divergence, Matrix-free projection, Capability preservation
+**Keywords**: Gauss-Newton Hessian, K-FAC, Bregman divergence, Matrix-free projection, Capability preservation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/](https://en.papernotes.org/ICML2026/llm_nlp/crispedit_low-curvature_projections_for_scalable_non-destructive_llm_editing/)  
 
 ## TL;DR
 LLM editing is formulated as a constrained optimization problem: "minimize edit loss s.t. capability loss remains invariant". This is equivalently transformed via Bregman divergence into a low-curvature subspace projection of the Gauss-Newton Hessian (GNH). By employing K-FAC and a Kronecker eigenbasis technique that avoids explicit construction of the projection matrix, 3,000 edits are completed in 6 minutes on an A40. The average performance drop of LLaMA-3-8B across MMLU/IFEval/ARC-C/TruthfulQA/GSM8K is suppressed to $< 1\%$, significantly outperforming AlphaEdit, MEMIT, and fine-tuning.

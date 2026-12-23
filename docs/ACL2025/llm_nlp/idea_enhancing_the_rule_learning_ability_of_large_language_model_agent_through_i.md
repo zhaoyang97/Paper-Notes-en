@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ffd0194b7c6f9bf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.10455](https://arxiv.org/abs/2408.10455)  
 **Code**: [https://github.com/KaiyuHe998/RULEARN_IDEA](https://github.com/KaiyuHe998/RULEARN_IDEA)  
 **Area**: LLM/NLP  
-**Keywords**: Rule Learning, Inductive Reasoning, Deductive Reasoning, Abductive Reasoning, Interactive Environment, Benchmark
+**Keywords**: Rule Learning, Inductive Reasoning, Deductive Reasoning, Abductive Reasoning, Interactive Environment, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/](https://en.papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/)  
 
 ## TL;DR
 This paper proposes the RULEARN benchmark (comprising 300 handcrafted interactive text environment puzzles across three scenarios) and the IDEA framework (an iterative cycle of abductive hypothesis generation $\rightarrow$ deductive plan validation $\rightarrow$ inductive feedback refinement). The framework achieves a 50.33% success rate on GPT-4o (+7% vs. the ReAct baseline), which remains significantly below the human performance of 63.33%. Fine-grained human evaluation reveals the fundamental bottleneck of LLMs during the hypothesis refinement stage.

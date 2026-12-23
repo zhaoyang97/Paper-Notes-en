@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d4f59b078dced69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/) for clean math rendering, diagrams, and cross-venue search.
+
 # RINO: Rotation-Invariant Non-Rigid Correspondences
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_RINO_Rotation_Invariant_Non_Rigid_Correspondences_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Non-rigid shape correspondence, rotation-invariant, vector neurons, complex functional maps, unsupervised matching
+**Keywords**: Non-rigid shape correspondence, rotation-invariant, vector neurons, complex functional maps, unsupervised matching  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/](https://en.papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/)  
 
 ## TL;DR
 RINO utilizes vector neurons to transform DiffusionNet into an end-to-end SO(3)-invariant point feature extractor called RINONet. This is combined with Complex Functional Maps (CFMaps), which encode only orientation-preserving mappings, and a set of coupled unsupervised losses. This allows learning non-rigid shape correspondences directly from raw xyz coordinates without pre-alignment or handcrafted descriptors. It establishes new SOTAs in challenging scenarios such as arbitrary poses, non-isometry, partiality, non-manifold structures, and noise.

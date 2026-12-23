@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffda582c14a17b67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/enrich_and_detect_video_temporal_grounding_with_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/enrich_and_detect_video_temporal_grounding_with_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enrich and Detect: Video Temporal Grounding with Multimodal LLMs
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.17023](https://arxiv.org/abs/2510.17023)  
 **Code**: [Project Page](https://shramanpramanick.github.io/ED-VTG/)  
 **Area**: Multimodal VLM
-**Keywords**: Video Temporal Grounding, Multimodal LLM, Query Enrichment, Multiple Instance Learning, Temporal Detection
+**Keywords**: Video Temporal Grounding, Multimodal LLM, Query Enrichment, Multiple Instance Learning, Temporal Detection  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/enrich_and_detect_video_temporal_grounding_with_multimodal_llms/](https://en.papernotes.org/ICCV2025/multimodal_vlm/enrich_and_detect_video_temporal_grounding_with_multimodal_llms/)  
 
 ## TL;DR
 

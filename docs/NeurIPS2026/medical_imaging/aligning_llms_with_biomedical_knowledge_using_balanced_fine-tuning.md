@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: dc60653cd303ba47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning LLMs with Biomedical Knowledge using Balanced Fine-Tuning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.21075](https://arxiv.org/abs/2511.21075)  
 **Code**: [https://github.com/TencentAILabHealthcare/BFT](https://github.com/TencentAILabHealthcare/BFT)  
 **Area**: Medical Imaging  
-**Keywords**: Biomedical LLMs, Balanced Fine-Tuning, Epistemic Uncertainty, Group Normalization, Policy Initialization
+**Keywords**: Biomedical LLMs, Balanced Fine-Tuning, Epistemic Uncertainty, Group Normalization, Policy Initialization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/](https://en.papernotes.org/NeurIPS2026/medical_imaging/aligning_llms_with_biomedical_knowledge_using_balanced_fine-tuning/)  
 
 ## TL;DR
 Addressing the unique uncertainty structure in biomedical text where dense runs of low-confidence tokens encode crucial entities and mechanistic chains rather than stylistic noise, Balanced Fine-Tuning (BFT) employs local group-normalized token reweighting and sequence-level hard-sample reallocation, delivering superior reasoning and a resilient initialization for sparse-reward RL.

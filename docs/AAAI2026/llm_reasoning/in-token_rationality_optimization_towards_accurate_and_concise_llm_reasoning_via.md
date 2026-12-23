@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88de270298fef21a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Token Rationality Optimization: Towards Accurate and Concise LLM Reasoning via Self-Feedback
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.09865](https://arxiv.org/abs/2511.09865)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Chain-of-Thought reasoning, token-level exploration, self-feedback, KL divergence alignment, mathematical reasoning
+**Keywords**: Chain-of-Thought reasoning, token-level exploration, self-feedback, KL divergence alignment, mathematical reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/](https://en.papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/)  
 
 ## TL;DR
 

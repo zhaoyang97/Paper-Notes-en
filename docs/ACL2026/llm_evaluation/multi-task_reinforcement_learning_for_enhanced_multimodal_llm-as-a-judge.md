@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18cac7f92d19890d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/multi-task_reinforcement_learning_for_enhanced_multimodal_llm-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/multi-task_reinforcement_learning_for_enhanced_multimodal_llm-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Task Reinforcement Learning for Enhanced Multimodal LLM-as-a-Judge
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.11665](https://arxiv.org/abs/2603.11665)  
 **Code**: None  
 **Area**: Multimodal VLM / Automated Evaluation  
-**Keywords**: MLLM-as-a-Judge, Multi-task Reinforcement Learning, GRPO, Unified Evaluation, Out-of-Distribution Generalization
+**Keywords**: MLLM-as-a-Judge, Multi-task Reinforcement Learning, GRPO, Unified Evaluation, Out-of-Distribution Generalization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/multi-task_reinforcement_learning_for_enhanced_multimodal_llm-as-a-judge/](https://en.papernotes.org/ACL2026/llm_evaluation/multi-task_reinforcement_learning_for_enhanced_multimodal_llm-as-a-judge/)  
 
 ## TL;DR
 

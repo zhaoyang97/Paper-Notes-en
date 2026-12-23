@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c855fab810c42fb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/small_language_models_as_compiler_experts_auto-parallelization_for_heterogeneous/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/small_language_models_as_compiler_experts_auto-parallelization_for_heterogeneous/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small Language Models as Compiler Experts: Auto-Parallelization for Heterogeneous Systems
 
 **Conference**: NeurIPS 2025 (ML for Systems Workshop)  
@@ -22,6 +25,7 @@ content_hash: c855fab810c42fb4
 **Code**: Not released  
 **Area**: LLM Evaluation  
 **Keywords**: small language models, auto-parallelization, compiler optimization, heterogeneous systems, inference strategies  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/small_language_models_as_compiler_experts_auto-parallelization_for_heterogeneous/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/small_language_models_as_compiler_experts_auto-parallelization_for_heterogeneous/)  
 
 ## TL;DR
 

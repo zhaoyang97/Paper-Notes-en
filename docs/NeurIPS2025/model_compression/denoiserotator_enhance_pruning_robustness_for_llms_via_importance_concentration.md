@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd3d44f30a2e310b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/denoiserotator_enhance_pruning_robustness_for_llms_via_importance_concentration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/denoiserotator_enhance_pruning_robustness_for_llms_via_importance_concentration/) for clean math rendering, diagrams, and cross-venue search.
+
 # DenoiseRotator: Enhance Pruning Robustness for LLMs via Importance Concentration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23049](https://arxiv.org/abs/2505.23049)  
 **Code**: [Axel-gu/DenoiseRotator](https://github.com/Axel-gu/DenoiseRotator)  
 **Area**: Image Restoration
-**Keywords**: LLM pruning, orthogonal transformation, entropy minimization, importance concentration, semi-structured sparsity
+**Keywords**: LLM pruning, orthogonal transformation, entropy minimization, importance concentration, semi-structured sparsity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/denoiserotator_enhance_pruning_robustness_for_llms_via_importance_concentration/](https://en.papernotes.org/NeurIPS2025/model_compression/denoiserotator_enhance_pruning_robustness_for_llms_via_importance_concentration/)  
 
 ## TL;DR
 

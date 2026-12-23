@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84964c53dc0a4e1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Linear to Nonlinear: Provable Weak-to-Strong Generalization through Feature Learning
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.24812](https://arxiv.org/abs/2510.24812)  
 **Code**: None  
 **Area**: Learning Theory / Superalignment  
-**Keywords**: Weak-to-strong generalization, superalignment, benign overfitting, feature learning, CNN
+**Keywords**: Weak-to-strong generalization, superalignment, benign overfitting, feature learning, CNN  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/](https://en.papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/)  
 
 ## TL;DR
 This paper presents the first rigorous analysis of the weak-to-strong generalization phenomenon under a non-linear feature learning setting (linear CNN $\rightarrow$ two-layer ReLU CNN). It reveals distinct behaviors under data-scarce and data-abundant regimes: the former achieves generalization through benign overfitting (or fails due to harmful overfitting), while the latter achieves generalization through label correction under early stopping (but degrades with overtraining).

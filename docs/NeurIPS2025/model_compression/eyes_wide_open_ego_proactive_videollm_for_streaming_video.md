@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 84adff395c468ee4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eyes Wide Open: Ego Proactive Video-LLM for Streaming Video
 
 **Conference**: NeurIPS 2025  
@@ -23,7 +26,8 @@ content_hash: 84adff395c468ee4
 **Code**: [https://zhangyl4.github.io/publications/eyes-wide-open/](https://zhangyl4.github.io/publications/eyes-wide-open/)  
 **Area**: Model Compression  
 **Keywords**: streaming video, proactive response, ego-centric, just-in-time, dynamic compression, ESTP-Bench  
-**Authors**: Yulin Zhang (ShanghaiTech), Cheng Shi (HKU), Yang Wang (ShanghaiTech), Sibei Yang† (SYSU)
+**Authors**: Yulin Zhang (ShanghaiTech), Cheng Shi (HKU), Yang Wang (ShanghaiTech), Sibei Yang† (SYSU)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/](https://en.papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/)  
 
 ## TL;DR
 This paper defines a new task, "First-Person Streaming Video Proactive Understanding." Given ego-streaming video, an AI assistant proactively answers diverse, evolving questions at the appropriate moments while maintaining synchronized perception and reasoning. The authors propose the ESTP-Bench evaluation framework, the ESTP-F1 metric, and a complete technical pipeline (VideoLLM-EyeWO) containing a data engine, multi-stage training, and proactive dynamic compression. VideoLLM-EyeWO outperforms the strongest baseline, MiniCPM-V, by 11.8% on ESTP-Bench.

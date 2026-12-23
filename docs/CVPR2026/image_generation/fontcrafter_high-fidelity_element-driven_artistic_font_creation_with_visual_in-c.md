@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e04526c917ca98a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/) for clean math rendering, diagrams, and cross-venue search.
+
 # FontCrafter: High-Fidelity Element-Driven Artistic Font Creation with Visual In-Context Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22054](https://arxiv.org/abs/2603.22054)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Artistic Font Generation, Element-driven, Visual In-context Generation, Image Inpainting, Style Control
+**Keywords**: Artistic Font Generation, Element-driven, Visual In-context Generation, Image Inpainting, Style Control  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/](https://en.papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/)  
 
 ## TL;DR
 FontCrafter reformulates artistic font generation as a visual in-context generation task. By concatenating reference element images with a blank canvas and feeding them into a pre-trained inpainting model (FLUX.1-Fill), it achieves high-fidelity element-driven font creation, significantly outperforming existing methods in texture and structural fidelity.

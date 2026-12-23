@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0cc79bd345e92116
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Graph Neural Networks Learn Language with Extremely Weak Text Supervision?
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 0cc79bd345e92116
 **Code**: [Violet24K/Morpher](https://github.com/Violet24K/Morpher)  
 **Area**: Graph Learning  
 **Keywords**: Graph Neural Networks, Multimodal Prompt Learning, Graph-Text Alignment, Few-shot Learning, Zero-shot Classification  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/](https://en.papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3ed0df1483cc274d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Logical Expressiveness of Topological Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8w8jzJXjhj](https://openreview.net/forum?id=8w8jzJXjhj)  
 **Code**: Not provided  
 **Area**: Learning Theory / Graph & Topological Representation Learning  
-**Keywords**: Topological Neural Networks, Expressive Power, Weisfeiler-Leman, Counting Logic, Pebble Games
+**Keywords**: Topological Neural Networks, Expressive Power, Weisfeiler-Leman, Counting Logic, Pebble Games  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/](https://en.papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/)  
 
 ## TL;DR
 This paper establishes the first "algorithm–logic–game" tripartite characterization for Topological Neural Networks (TNNs). It proposes the $k$-CCWL, a higher-order WL test on combinatorial complexes; the topological counting logic $\text{TC}_k$ with pairwise counting quantifiers; and the topological $(k{+}2)$-pebble game. The authors strictly prove the equivalence: $k\text{-CCWL} \equiv \text{TC}_{k+2} \equiv$ topological $(k{+}2)$-pebble game, thereby precisely defining the binary classifiers that TNNs can represent.

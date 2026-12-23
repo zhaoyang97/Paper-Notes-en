@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff698442131d8446
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking LLM-as-a-Judge: Representation-as-a-Judge with Small Language Models via Semantic Capacity Asymmetry
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VAISvCsrvG](https://openreview.net/forum?id=VAISvCsrvG)  
 **Code**: https://github.com/zhuochunli/Representation-as-a-judge  
 **Area**: LLM Evaluation / Probing / Data Filtering  
-**Keywords**: Reference-free evaluation, representation probing, small language models, semantic capacity asymmetry, data filtering
+**Keywords**: Reference-free evaluation, representation probing, small language models, semantic capacity asymmetry, data filtering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v/](https://en.papernotes.org/ICLR2026/llm_evaluation/rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v/)  
 
 ## TL;DR
 This paper proposes the "Representation-as-a-Judge" paradigm: instead of requiring small language models (SLMs) to generate scoring text, they are frozen and a lightweight probe classifier reads evaluation scores directly from their hidden layer representations. This approach significantly outperforms prompt-based scoring by models of the same size on reasoning tasks like GSM8K/MATH/GPQA, approaches the performance of LLM judges, and effectively serves as a data filter to enhance downstream SFT.

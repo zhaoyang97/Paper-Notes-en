@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 447e3d709b72b95c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/enhancing_statistical_validity_and_power_in_hybrid_controlled_trials_a_randomiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/enhancing_statistical_validity_and_power_in_hybrid_controlled_trials_a_randomiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Statistical Validity and Power in Hybrid Controlled Trials: A Randomization Inference Approach with Conformal Selective Borrowing
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.11713](https://arxiv.org/abs/2410.11713)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: Hybrid controlled trials, randomization inference, conformal inference, selective borrowing, finite-sample inference
+**Keywords**: Hybrid controlled trials, randomization inference, conformal inference, selective borrowing, finite-sample inference  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/enhancing_statistical_validity_and_power_in_hybrid_controlled_trials_a_randomiza/](https://en.papernotes.org/ICML2025/medical_imaging/enhancing_statistical_validity_and_power_in_hybrid_controlled_trials_a_randomiza/)  
 
 ## TL;DR
 

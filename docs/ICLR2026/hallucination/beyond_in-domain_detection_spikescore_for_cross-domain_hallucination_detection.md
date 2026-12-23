@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f37f4aa7fc6c691a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond In-Domain Detection: SpikeScore for Cross-Domain Hallucination Detection
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Y16qXOaylp](https://openreview.net/forum?id=Y16qXOaylp)  
 **Code**: To be confirmed  
 **Area**: Hallucination Detection / LLM Reliability  
-**Keywords**: Hallucination detection, cross-domain generalization, multi-turn self-dialogue, second-order difference, uncertainty
+**Keywords**: Hallucination detection, cross-domain generalization, multi-turn self-dialogue, second-order difference, uncertainty  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/](https://en.papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/)  
 
 ## TL;DR
 The authors discovered that multi-turn self-dialogues elicited from hallucinated answers exhibit uncertainty score fluctuations with far more intense "spikes" than those from truthful answers. They quantify this volatility as **SpikeScore** (the maximum second-order difference of the score sequence). By using a single threshold, SpikeScore enables hallucination detection across multiple domains while being trained only on a single domain. Its cross-domain AUROC consistently outperforms specialized methods like PRISM and ICR Probe across four LLMs and six benchmarks.

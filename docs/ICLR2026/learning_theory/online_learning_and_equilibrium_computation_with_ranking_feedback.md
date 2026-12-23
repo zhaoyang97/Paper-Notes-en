@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: acdc3b4b0f856a5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Learning and Equilibrium Computation with Ranking Feedback
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lg6H2oJPky](https://openreview.net/forum?id=lg6H2oJPky)  
 **Code**: TBD  
 **Area**: Online Learning / Game Theory / Learning Theory  
-**Keywords**: Online Learning, Ranking Feedback, No-regret Learning, Coarse Correlated Equilibrium, Plackett-Luce Model
+**Keywords**: Online Learning, Ranking Feedback, No-regret Learning, Coarse Correlated Equilibrium, Plackett-Luce Model  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/](https://en.papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/)  
 
 ## TL;DR
 This paper generalizes the classic "numerical utility feedback" online learning to scenarios where only **action rankings** are observed. It first proves when sublinear regret is impossible in adversarial environments under pure ranking feedback, then constructs a modular algorithm that "estimates utility from rankings + feeds into an arbitrary black-box no-regret algorithm." Under the assumption of limited utility variation, it achieves sublinear regret and further guarantees convergence to an approximate Coarse Correlated Equilibrium (CCE) in multi-player repeated games. Finally, it validates the approach with an online LLM routing experiment.

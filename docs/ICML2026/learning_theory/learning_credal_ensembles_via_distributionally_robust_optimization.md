@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 57022f9745391536
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Credal Ensembles via Distributionally Robust Optimization
 
 **Conference**: ICML2026  
 **arXiv**: [2602.08470](https://arxiv.org/abs/2602.08470)  
 **Code**: https://github.com/Kaizheng-WANG/Learning-Credal-Ensembles-via-Distributionally-Robust-Optimization  
 **Area**: Learning Theory / Uncertainty Quantification  
-**Keywords**: Epistemic Uncertainty, Credal Sets, Distributionally Robust Optimization, Deep Ensembles, OOD Detection
+**Keywords**: Epistemic Uncertainty, Credal Sets, Distributionally Robust Optimization, Deep Ensembles, OOD Detection  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/](https://en.papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/)  
 
 ## TL;DR
 CreDRO redefines "epistemic uncertainty" (EU) as **disagreement between models under different training-test distribution shift hypotheses**. Using Distributionally Robust Optimization (DRO), it assigns varying shift intensities to train ensemble members. Their softmax outputs are transformed into class probability intervals to form a box credal set for quantifying uncertainty, consistently outperforming existing credal methods in OOD detection and medical selective classification.

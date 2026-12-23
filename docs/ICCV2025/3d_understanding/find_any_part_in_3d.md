@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3c64a12b9c2b9f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/find_any_part_in_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/find_any_part_in_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Find Any Part in 3D
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.13550](https://arxiv.org/abs/2411.13550)  
 **Code**: [Project Page](https://ziqi-ma.github.io/find3dsite/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D part segmentation, open-world, data engine, contrastive learning, zero-shot generalization
+**Keywords**: 3D part segmentation, open-world, data engine, contrastive learning, zero-shot generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/find_any_part_in_3d/](https://en.papernotes.org/ICCV2025/3d_understanding/find_any_part_in_3d/)  
 
 ## TL;DR
 

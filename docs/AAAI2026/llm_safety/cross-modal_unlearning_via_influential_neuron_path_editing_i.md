@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9501794f553b903c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Modal Unlearning via Influential Neuron Path Editing in Multimodal Large Language Models
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.06793](https://arxiv.org/abs/2511.06793)  
 **Code**: [https://github.com/PreckLi/MIP-Editor](https://github.com/PreckLi/MIP-Editor)  
 **Area**: AI Safety / Multimodal VLM
-**Keywords**: Machine Unlearning, Multimodal Large Language Models, Neuron Path Editing, Representation Misdirection, Cross-Modal Consistency
+**Keywords**: Machine Unlearning, Multimodal Large Language Models, Neuron Path Editing, Representation Misdirection, Cross-Modal Consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/](https://en.papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/)  
 
 ## TL;DR
 This paper proposes MIP-Editor, which localizes **influential neuron paths** encoding forget-target knowledge in MLLMs via cross-layer gradient integration (text branch) and Fisher integration (visual branch), then edits these neurons using path-based Representation Misdirection Unlearning (RMisU), achieving up to 87.75% forget rate and 54.26% improvement in general knowledge retention on MLLMU-Bench.

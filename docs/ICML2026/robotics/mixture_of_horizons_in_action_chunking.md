@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8695fc2d0a054937
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/mixture_of_horizons_in_action_chunking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/mixture_of_horizons_in_action_chunking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Horizons in Action Chunking
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.19433](https://arxiv.org/abs/2511.19433)  
 **Code**: To be confirmed  
 **Area**: Robotics / VLA / Action Chunking  
-**Keywords**: VLA, Action Chunking, Multi-scale horizon, Gated Fusion, Dynamic Inference
+**Keywords**: VLA, Action Chunking, Multi-scale horizon, Gated Fusion, Dynamic Inference  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/mixture_of_horizons_in_action_chunking/](https://en.papernotes.org/ICML2026/robotics/mixture_of_horizons_in_action_chunking/)  
 
 ## TL;DR
 Addressing the "long-horizon planning vs. short-horizon precision" trade-off caused by "action chunk length (horizon) selection" in VLA models, this paper proposes Mixture of Horizons (MoH). By decomposing a single action chunk into various sub-chunks of different lengths, predicting them in parallel using a shared action transformer, and fusing them with a 2k-parameter linear gate—complemented by a load-balancing loss and dynamic inference via "cross-horizon consensus"—the authors enable $\pi_{0.5}$ to reach a 99% average success rate on LIBERO for the first time while increasing throughput to 2.5× the baseline.

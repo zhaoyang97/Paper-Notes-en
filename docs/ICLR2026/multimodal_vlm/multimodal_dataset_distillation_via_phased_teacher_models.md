@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0ad059012802638b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Dataset Distillation via Phased Teacher Models
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/Previsior/PTM-ST](https://github.com/Previsior/PTM-ST)  
 **Area**: Multimodality / Dataset Distillation  
 **Keywords**: Multimodal Dataset Distillation, Trajectory Matching (MTT), Phased Teacher, Shortcut Trajectory, Image-Text Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/)  
 
 ## TL;DR
 Addressing the phenomenon in multimodal dataset distillation where the "teacher is only useful in the first 20–30% of the training phase and the trajectory becomes unstable later," this paper proposes PTM-ST. By using **Phased Teacher Models + Shortcut Interpolated Trajectories**, the distillation is decomposed into multiple sub-tasks with stabilized gradient directions, significantly outperforming SOTA on Flickr30k/COCO image-text retrieval (Flickr30k average +9.53%, max +13.5%).

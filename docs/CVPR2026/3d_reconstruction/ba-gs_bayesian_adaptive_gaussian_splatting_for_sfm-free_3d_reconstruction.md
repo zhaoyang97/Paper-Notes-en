@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5dbc23a03e18dc06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # BA-GS: Bayesian Adaptive Gaussian Splatting for SFM-Free 3D Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_BA-GS_Bayesian_Adaptive_Gaussian_Splatting_for_SFM-Free_3D_Reconstruction_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, SfM-free, sparse-view reconstruction, Bayesian uncertainty, Kalman filter
+**Keywords**: 3D Gaussian Splatting, SfM-free, sparse-view reconstruction, Bayesian uncertainty, Kalman filter  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/)  
 
 ## TL;DR
 For SfM-free 3D Gaussian Splatting under sparse views, BA-GS explicitly models the uncertainty of Gaussian primitives using a two-level Bayesian framework. For global initialization, a Variational Bayesian Gaussian Mixture Model (VB-GMM) classifies primitives into four categories based on density and gradient for trimming and interpolation. For local refinement, an adaptive Kalman filter treats each gradient update step as a noisy observation to fuse with the prior. BA-GS comprehensively outperforms baselines like InstantSplat in terms of PSNR, SSIM, and LPIPS on Tanks and Temples, MVImgNet, and LLFF, while using fewer primitives and achieving faster rendering.

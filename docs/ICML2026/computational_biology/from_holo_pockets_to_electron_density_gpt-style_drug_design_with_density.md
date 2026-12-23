@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d076632fe66f06e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Holo Pockets to Electron Density: GPT-style Drug Design with Density
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.08767](https://arxiv.org/abs/2605.08767)  
 **Code**: https://jiahaochen1.github.io/EDMolGPT_Page/ (Project page available)  
 **Area**: Structure-based drug design / Generative molecular modeling  
-**Keywords**: structure-based drug design, electron density, autoregressive, FSMILES, GPT
+**Keywords**: structure-based drug design, electron density, autoregressive, FSMILES, GPT  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/](https://en.papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/)  
 
 ## TL;DR
 This paper replaces the condition for structure-based drug design from a "rigid empty pocket" to a "low-resolution electron cloud of the filler (containing ligand and solvent)." It proposes EDMolGPT, the first decoder-only autoregressive model in this domain, which achieves a bioactive recovery of 41% across 101 DUD-E targets, significantly outperforming previous electron density (ED)-based methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c0c038d8c63b4e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/safe_and_stable_control_via_lyapunov-guided_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/safe_and_stable_control_via_lyapunov-guided_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe and Stable Control via Lyapunov-Guided Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25375](https://arxiv.org/abs/2509.25375)  
 **Code**: None  
 **Area**: Image Generation / Control
-**Keywords**: Diffusion models, Lyapunov stability, safe control, certificate functions, Almost Lyapunov theory
+**Keywords**: Diffusion models, Lyapunov stability, safe control, certificate functions, Almost Lyapunov theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/safe_and_stable_control_via_lyapunov-guided_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/safe_and_stable_control_via_lyapunov-guided_diffusion_models/)  
 
 ## TL;DR
 

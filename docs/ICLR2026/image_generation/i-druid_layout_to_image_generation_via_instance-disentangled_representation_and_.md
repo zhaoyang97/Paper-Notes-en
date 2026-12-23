@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3e726236aad72e60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # I-DRUID: Layout to Image Generation via Instance-Disentangled Representation and Unpaired Data
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3e726236aad72e60
 **Code**: To be confirmed  
 **Area**: Image Generation / Layout-to-Image Generation  
 **Keywords**: Layout-to-Image, Attribute Leakage, Instance Disentanglement, Reinforcement Learning, AI Feedback, MM-DiT  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/](https://en.papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/)  
 
 ## TL;DR
 Addressing two major issues in Layout-to-Image (L2I) generation—"attribute leakage" caused by entangled instance features in attention layers and "poor cross-scenario generalization" due to insufficient paired data—I-DRUID introduces an **Instance-Disentangled Module + Disentangled Constraint** to extract clean semantic features. It then employs **prompt-only Reinforcement Learning without paired images** to adapt the model to new scenarios via AI feedback. This synergistic approach achieves SOTA performance on both UNet and MM-DiT architectures.

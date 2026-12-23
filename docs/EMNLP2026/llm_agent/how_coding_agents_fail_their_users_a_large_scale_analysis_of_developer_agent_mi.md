@@ -9,13 +9,18 @@ tags:
   - "LLM Agent"
 content_hash: "0000000000000000"
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Coding Agents Fail Their Users: A Large-Scale Analysis of Developer-Agent Misalignment in 20,574 Real-World Sessions
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1011/)  
 **Code**: [https://github.com/ND-SaNDwichLAB/coding-agent-misalignment](https://github.com/ND-SaNDwichLAB/coding-agent-misalignment)  
 **Area**: LLM Agent  
-**Keywords**: Coding Agents, Human-AI Alignment, Developer Feedback, Empirical Software Engineering, Interaction Log Analysis
+**Keywords**: Coding Agents, Human-AI Alignment, Developer Feedback, Empirical Software Engineering, Interaction Log Analysis  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/](https://en.papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/)  
 
 ## TL;DR
 Based on 20,574 real-world coding-agent sessions across 1,639 repositories spanning IDE and CLI workflows, this paper introduces the first multi-axial empirical framework characterizing developer-agent misalignment visible through developer pushback, showing that 90.50% of breakdowns drain developer effort and trust rather than causing irreversible destruction, while 91.49% of visible resolutions depend strictly on human corrective intervention.

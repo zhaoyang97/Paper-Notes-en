@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a00ce94135bffec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViT-Split: Unleashing the Power of Vision Foundation Models via Efficient Splitting Heads
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.03433](https://arxiv.org/abs/2506.03433)  
 **Code**: [jackyfl.github.io/vitsplit.github.io](https://jackyfl.github.io/vitsplit.github.io/)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Vision Foundation Models, Efficient Adapters, DINOv2, Hierarchical Features, Semantic Segmentation
+**Keywords**: Vision Foundation Models, Efficient Adapters, DINOv2, Hierarchical Features, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/](https://en.papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/)  
 
 ## TL;DR
 

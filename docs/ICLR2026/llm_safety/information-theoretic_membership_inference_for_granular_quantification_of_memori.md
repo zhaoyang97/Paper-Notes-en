@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 53ede1417eb57294
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information-Theoretic Membership Inference for Granular Quantification of Memorization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 53ede1417eb57294
 **Code**: Will be integrated into ML Privacy Meter (privacytrustlab/ml_privacy_meter)  
 **Area**: LLM Security / Privacy Auditing / Membership Inference  
 **Keywords**: Membership Inference Attack, RMIA, Information Theory, Memorization Quantification, Token-level Privacy, Machine Unlearning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/](https://en.papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/)  
 
 ## TL;DR
 This paper reformulates the current SOTA membership inference attack (MIA), RMIA, into an information-theoretic form called **InfoRMIA**. By replacing the discrete "dominance counting" of RMIA with a continuous statistic based on "how many bits a target point saves the model relative to population data," the method achieves stronger attacks with fewer population samples. Furthermore, it refines sequence-level membership inference down to the **token level**, precisely localizing which (privacy-sensitive) tokens have been memorized by the LLM.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed3f2b7e19fe2ca0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/roomtour3d_geometry-aware_video-instruction_tuning_for_embodied_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/roomtour3d_geometry-aware_video-instruction_tuning_for_embodied_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoomTour3D: Geometry-Aware Video-Instruction Tuning for Embodied Navigation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08591](https://arxiv.org/abs/2412.08591)  
 **Code**: [Project Page](https://roomtour3d.github.io)  
 **Area**: Robotics  
-**Keywords**: Vision-Language Navigation, Video-Instruction Tuning, Geometry-Aware, Indoor Navigation, Dataset
+**Keywords**: Vision-Language Navigation, Video-Instruction Tuning, Geometry-Aware, Indoor Navigation, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/roomtour3d_geometry-aware_video-instruction_tuning_for_embodied_navigation/](https://en.papernotes.org/CVPR2025/robotics/roomtour3d_geometry-aware_video-instruction_tuning_for_embodied_navigation/)  
 
 ## TL;DR
 

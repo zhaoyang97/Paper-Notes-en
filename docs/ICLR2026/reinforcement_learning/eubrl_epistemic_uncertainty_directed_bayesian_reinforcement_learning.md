@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c69021dab75b88b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/eubrl_epistemic_uncertainty_directed_bayesian_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/eubrl_epistemic_uncertainty_directed_bayesian_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # EUBRL: Epistemic Uncertainty Directed Bayesian Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c69021dab75b88b9
 **Code**: TBD  
 **Area**: Reinforcement Learning / Bayesian Reinforcement Learning / Exploration  
 **Keywords**: Epistemic Uncertainty, Bayesian RL, Probabilistic Inference, Minimax Optimal, Regret Bound, Sample Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/eubrl_epistemic_uncertainty_directed_bayesian_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/eubrl_epistemic_uncertainty_directed_bayesian_reinforcement_learning/)  
 
 ## TL;DR
 EUBRL directly integrates "epistemic uncertainty" into the RL objective function via probabilistic inference, utilizing a binary "uncertainty variable" to adaptively switch between exploration and exploitation. Theoretically, it is the first to achieve near-minimax optimal regret bounds and sample complexity simultaneously in infinite-horizon undiscounted MDPs.

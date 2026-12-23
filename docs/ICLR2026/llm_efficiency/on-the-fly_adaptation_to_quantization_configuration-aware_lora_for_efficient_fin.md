@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a3869287c31fda0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/) for clean math rendering, diagrams, and cross-venue search.
+
 # On-the-Fly Adaptation to Quantization: Configuration-Aware LoRA for Efficient Fine-Tuning of Quantized LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9OUg0nJE72](https://openreview.net/forum?id=9OUg0nJE72)  
 **Code**: https://github.com/rG223/CoA-LoRA  
 **Area**: LLM Efficiency / Model Compression  
-**Keywords**: Quantization, LoRA, Configuration-Aware, Pareto Search, Edge Deployment
+**Keywords**: Quantization, LoRA, Configuration-Aware, Pareto Search, Edge Deployment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/](https://en.papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/)  
 
 ## TL;DR
 CoA-LoRA trains a "configuration-aware model" that directly maps any layer-wise quantization configuration to lightweight low-rank adjustments. This allows a single LoRA adapter to adapt to various bit-width combinations without per-configuration fine-tuning. Combined with a Pareto-based Gaussian Process configuration search to select high-quality training sets, it achieves a $1.74\%–8.89\%$ accuracy improvement over SOTA on four GLUE tasks, with total fine-tuning time staying nearly constant regardless of the number of configurations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e174975a81e164d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/a_comprehensive_study_of_decoder-only_llms_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/a_comprehensive_study_of_decoder-only_llms_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Comprehensive Study of Decoder-Only LLMs for Text-to-Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.08210](https://arxiv.org/abs/2506.08210)  
 **Code**: None  
 **Area**: Image Generation / Multimodal  
-**Keywords**: Text Encoder, Decoder-Only LLM, Text-to-Image Generation, Layer-Normalized Average, Vision-Language Reasoning
+**Keywords**: Text Encoder, Decoder-Only LLM, Text-to-Image Generation, Layer-Normalized Average, Vision-Language Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/a_comprehensive_study_of_decoder-only_llms_for_text-to-image_generation/](https://en.papernotes.org/CVPR2025/image_generation/a_comprehensive_study_of_decoder-only_llms_for_text-to-image_generation/)  
 
 ## TL;DR
 

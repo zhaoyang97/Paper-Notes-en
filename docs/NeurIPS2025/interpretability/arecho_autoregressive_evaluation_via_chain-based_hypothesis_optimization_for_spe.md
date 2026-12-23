@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 562784e97ef617d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARECHO: Autoregressive Evaluation via Chain-Based Hypothesis Optimization for Speech Multi-Metric Estimation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24518](https://arxiv.org/abs/2505.24518)  
 **Code**: [https://github.com/ftshijt/espnet/tree/universa_plus](https://github.com/ftshijt/espnet/tree/universa_plus)  
 **Area**: Interpretability
-**Keywords**: Speech multi-metric evaluation, autoregressive classification chain, tokenization, confidence-guided decoding, dependency modeling
+**Keywords**: Speech multi-metric evaluation, autoregressive classification chain, tokenization, confidence-guided decoding, dependency modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/](https://en.papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/)  
 
 ## TL;DR
 ARECHO frames speech multi-metric evaluation as a chain-based autoregressive token prediction task. It designs a unified speech information tokenization pipeline to handle 87 heterogeneous metrics (numerical/categorical/bounded/unbounded), explicitly captures inter-metric dependencies (e.g., intelligibility–naturalness correlation) via dynamic classification chains, and employs two-step confidence-guided decoding to reduce error propagation. ARECHO comprehensively outperforms the UniVERSA baseline across enhancement, synthesis, and noisy speech evaluation (Avg Test MSE 23.26 vs. 96.99, −76%).

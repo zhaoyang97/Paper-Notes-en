@@ -13,12 +13,16 @@ date: 2026-11-10
 content_hash: f7480973e228a9cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identify, Classify, Act: Per-Instruction Controlled Compliance for LLMs over External Data
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1092/)  
 **Area**: LLM Safety  
 **Keywords**: Prompt Injection Defense, External Data Compliance, Per-Instruction Credit Attribution, Reinforcement Learning, Process Judge Model  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/](https://en.papernotes.org/EMNLP2026/llm_safety/identify_classify_act_per_instruction_controlled_compliance_for_llms_over_exte/)  
 
 ## TL;DR
 Addressing the safety-utility trade-off where traditional defenses indiscriminately reject or obey all external directives in mixed contexts, this paper formalizes the External-Data Instruction Classification (EDIC) framework, utilizing scene-grounded counterfactual data synthesis, a generative attribution judge, and decomposed-reward RL to achieve granular identify-classify-act execution.

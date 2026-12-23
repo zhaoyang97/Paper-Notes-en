@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0805b6d5e35f526b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/teamlora_boosting_low-rank_adaptation_with_expert_collaboration_and_competition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/teamlora_boosting_low-rank_adaptation_with_expert_collaboration_and_competition/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeamLoRA: Boosting Low-Rank Adaptation with Expert Collaboration and Competition
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.09856](https://arxiv.org/abs/2408.09856)  
 **Code**: [https://github.com/Lin-Tianwei/TeamLoRA](https://github.com/Lin-Tianwei/TeamLoRA)  
 **Area**: Model Compression/Parameter-Efficient Fine-Tuning  
-**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Mixture-of-Experts, Multi-Task Learning, Game Theory
+**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Mixture-of-Experts, Multi-Task Learning, Game Theory  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/teamlora_boosting_low-rank_adaptation_with_expert_collaboration_and_competition/](https://en.papernotes.org/ACL2025/model_compression/teamlora_boosting_low-rank_adaptation_with_expert_collaboration_and_competition/)  
 
 ## TL;DR
 

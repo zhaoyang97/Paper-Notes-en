@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d2c49c8275c200bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/generalist_graph_anomaly_detection_via_prototype-based_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/generalist_graph_anomaly_detection_via_prototype-based_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProMoS: Generalist Graph Anomaly Detection via Prototype-Based Distillation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d2c49c8275c200bd
 **Code**: https://github.com/yimingxu24/ProMoS  
 **Area**: Graph Learning / Anomaly Detection / Self-supervised Learning  
 **Keywords**: Generalist Graph Anomaly Detection, Prototype Distillation, Mixture-of-Students, Zero-shot, Self-supervised GNN  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/generalist_graph_anomaly_detection_via_prototype-based_distillation/](https://en.papernotes.org/ICML2026/graph_learning/generalist_graph_anomaly_detection_via_prototype-based_distillation/)  
 
 ## TL;DR
 ProMoS treats a frozen self-supervised GNN as a "normality prior teacher" and distills it into a suite of shared and sparsely activated lightweight student branches. By aligning teachers and students to a cross-graph shared semantic space via learnable prototypes, it achieves the first fully label-free, zero-shot, and cross-graph transferable generalist graph anomaly detector.

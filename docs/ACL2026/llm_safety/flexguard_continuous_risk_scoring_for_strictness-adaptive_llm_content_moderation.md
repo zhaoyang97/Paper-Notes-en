@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e5118af5fdd109fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexGuard: Continuous Risk Scoring for Strictness-Adaptive LLM Content Moderation
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.23636](https://arxiv.org/abs/2602.23636)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: AI Safety / Content Moderation  
-**Keywords**: Content Moderation, Continuous Risk Scoring, Strictness Adaptive, LLM Safety, Reinforcement Learning
+**Keywords**: Content Moderation, Continuous Risk Scoring, Strictness Adaptive, LLM Safety, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/](https://en.papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/)  
 
 ## TL;DR
 

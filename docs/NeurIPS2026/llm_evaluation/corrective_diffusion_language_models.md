@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 8c2ef574909c8255
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/corrective_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/corrective_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Corrective Diffusion Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.15596](https://arxiv.org/abs/2512.15596)  
 **Code**: [https://github.com/zhangshuibai/CDLM](https://github.com/zhangshuibai/CDLM)  
 **Area**: LLM Evaluation  
-**Keywords**: Diffusion Language Models, Error Localization, In-Place Self-Correction, Code Revision Benchmark, Mixture Mask Training
+**Keywords**: Diffusion Language Models, Error Localization, In-Place Self-Correction, Code Revision Benchmark, Mixture Mask Training  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/corrective_diffusion_language_models/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/corrective_diffusion_language_models/)  
 
 ## TL;DR
 Standard masked diffusion language models (MDLMs) fail to refine errors because unsupervised visible tokens receive overconfident estimates; this paper proposes Corrective Diffusion Language Models (CDLM) combining absorbing masks and uniform replacement to induce error-aware confidence, verified on a new executable Code Revision Benchmark (CRB).

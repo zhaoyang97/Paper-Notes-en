@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1acc252ded40f84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/understanding_truncated_positional_encodings_for_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/understanding_truncated_positional_encodings_for_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Truncated Positional Encodings for Graph Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.13671](https://arxiv.org/abs/2606.13671)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / GNN Expressivity  
-**Keywords**: Positional Encoding, Truncation, Spectral Encoding, $k$-harmonic distance, WL test
+**Keywords**: Positional Encoding, Truncation, Spectral Encoding, $k$-harmonic distance, WL test  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/understanding_truncated_positional_encodings_for_graph_neural_networks/](https://en.papernotes.org/ICML2026/graph_learning/understanding_truncated_positional_encodings_for_graph_neural_networks/)  
 
 ## TL;DR
 This paper theoretically demonstrates that while spectral and walk encodings are equivalent in their "full" forms, their expressive power differs significantly in the "truncated" versions used in practice. Truncated spectral encodings may not even be stronger than the 1-WL test. Consequently, the authors suggest the empirical rule: "Since truncation is necessary, mix positional encodings from different families," and validate this on real-world datasets.

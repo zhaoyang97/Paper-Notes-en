@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 27826370bd02461d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth Peeling for High-Fidelity Gaussian-Enhanced Surfel Rendering
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 27826370bd02461d
 **Code**: Not released  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Novel View Synthesis, Gaussian Splatting, Surfel, Depth Peeling, Order-independent Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/](https://en.papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/)  
 
 ## TL;DR
 To address the issues of boundary aliasing caused by hard depth testing and the inability to jointly optimize surfels and Gaussians in Gaussian-Enhanced Surfels (GES), this paper proposes DP-GES. By introducing translucent boundaries for surfels and utilizing 3-layer depth peeling to determine accurate per-pixel occlusion orders, 3D Gaussians can still perform order-independent splatting while receiving correct transmittance modulation. This approach eliminates aliasing and popping, enables differentiable joint optimization of surfels and Gaussians, and achieves state-of-the-art image quality at 472 FPS across multiple datasets.

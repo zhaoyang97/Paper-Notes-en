@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3d4d0812484f398
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAR: Reversing Visual Attention Re-Sinking for Unlocking Potential in Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xTbFeDhdRG](https://openreview.net/forum?id=xTbFeDhdRG)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM, Visual Attention, Attention Sink, Sub-optimal Output Layer, Parameter-free Sparsification
+**Keywords**: MLLM, Visual Attention, Attention Sink, Sub-optimal Output Layer, Parameter-free Sparsification  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/](https://en.papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/)  
 
 ## TL;DR
 This paper discovers that the final layers of MLLMs are often inferior to intermediate layers ("sub-optimal output layers") and traces the root cause to "visual attention re-sinking." Text-only supervision causes visual token attention gradients to become sparse, forcing late-stage attention to retreat to low-semantic background tokens. The proposed parameter-free SADS framework retains all visual heads and minimal sink heads (including one shared head) during inference, outperforming standard SFT on 20 benchmarks with a 10.3% speedup.

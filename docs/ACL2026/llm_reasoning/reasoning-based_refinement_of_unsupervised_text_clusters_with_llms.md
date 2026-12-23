@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc1fb5cc705168b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning-Based Refinement of Unsupervised Text Clusters with LLMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.07562](https://arxiv.org/abs/2604.07562)  
 **Code**: [GitHub](https://github.com/tunazislam/reasoning-based-refinement-llms-vegan)  
 **Area**: Reasoning  
-**Keywords**: Text Cluster Refinement, LLM Semantic Juror, Consistency Verification, Redundancy Adjudication, Label Grounding
+**Keywords**: Text Cluster Refinement, LLM Semantic Juror, Consistency Verification, Redundancy Adjudication, Label Grounding  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/](https://en.papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/)  
 
 ## TL;DR
 A reasoning-based cluster refinement framework is proposed, positioning LLMs as semantic judges (rather than embedding generators) to verify and restructure unsupervised clustering outputs. Through three reasoning stages—consistency verification, redundancy adjudication, and label grounding—this framework significantly improves cluster coherence and human-aligned labeling quality on social media corpora.

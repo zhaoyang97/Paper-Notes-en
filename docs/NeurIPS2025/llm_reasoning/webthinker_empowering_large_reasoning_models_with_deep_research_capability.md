@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 057e33b99b42a5a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Note 4: WebThinker — Empowering Reasoning Models with Deep Research Capabilities
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2504.21776](https://arxiv.org/abs/2504.21776)  
 **Code**: [GitHub](https://github.com/RUC-NLPIR/WebThinker)  
 **Area**: Other  
-**Keywords**: Deep Research, Web Navigation, Interactive Search, DPO Training, Multi-step Reasoning
+**Keywords**: Deep Research, Web Navigation, Interactive Search, DPO Training, Multi-step Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/)  
 
 ## TL;DR
 WebThinker equips large reasoning models (LRMs) with autonomous web search and navigation capabilities. Through a Think-Search-Draft strategy, it seamlessly interleaves reasoning, information gathering, and report generation. After reinforcement learning optimization, it surpasses o1 and Gemini on complex reasoning and scientific report generation tasks.

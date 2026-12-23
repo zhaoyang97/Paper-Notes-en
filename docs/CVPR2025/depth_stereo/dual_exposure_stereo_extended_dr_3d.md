@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8af49ea2e0a80f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_extended_dr_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_extended_dr_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Exposure Stereo for Extended Dynamic Range 3D Imaging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02351](https://arxiv.org/abs/2412.02351)  
 **Code**: None (To be released)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Dual-Exposure Stereo, High Dynamic Range, Depth Estimation, Auto-Exposure Control, Robot Vision
+**Keywords**: Dual-Exposure Stereo, High Dynamic Range, Depth Estimation, Auto-Exposure Control, Robot Vision  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_extended_dr_3d/](https://en.papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_extended_dr_3d/)  
 
 ## TL;DR
 

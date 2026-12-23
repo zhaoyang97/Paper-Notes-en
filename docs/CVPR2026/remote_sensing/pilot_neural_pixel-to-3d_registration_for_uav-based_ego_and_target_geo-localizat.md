@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f487a1f3caf4fe5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # PiLoT: Neural Pixel-to-3D Registration for UAV-based Ego and Target Geo-localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_PiLoT_Neural_Pixel-to-3D_Registration_for_UAV-based_Ego_and_Target_Geo-localization_CVPR_2026_paper.html)  
 **Code**: None (Project page: https://nudt-sawlab.github.io/PiLoT/)  
 **Area**: Remote Sensing / UAV Visual Localization / 3D Vision  
-**Keywords**: UAV Localization, Pixel-to-3D Registration, GNSS-denied, Pose Optimization, Target Geo-localization
+**Keywords**: UAV Localization, Pixel-to-3D Registration, GNSS-denied, Pose Optimization, Target Geo-localization  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/](https://en.papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/)  
 
 ## TL;DR
 PiLoT unifies "UAV ego-localization + arbitrary target geo-localization" into a single problem: "pixel-to-3D registration between real-time video frames and georeferenced 3D maps." Using a dual-thread engine, a lightweight network trained on millions of synthetic data points, and a Joint Neural-Guided Optimizer (JNGO), it achieves a median error of 1.37 m and 25+ FPS on Jetson Orin under GNSS/IMU-denied conditions.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6c85be92c47e3963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bootstrapping Multi-view Learning for Test-time Noisy Correspondence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Bootstrapping_Multi-view_Learning_for_Test-time_Noisy_Correspondence_CVPR_2026_paper.html)  
 **Code**: https://github.com/XLearning-SCU/2026-CVPR-BML  
 **Area**: Multi-view Learning / Trusted Fusion  
-**Keywords**: Test-time Noisy Correspondence, Multi-view Fusion, Reliability Estimation, Bootstrapping, Reveal-supervised
+**Keywords**: Test-time Noisy Correspondence, Multi-view Fusion, Reliability Estimation, Bootstrapping, Reveal-supervised  
+**Web**: [https://en.papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/](https://en.papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/)  
 
 ## TL;DR
 Focusing on "view mismatch" (Test-time Noisy Correspondence, TNC) that occurs only during deployment, BML performs **in-place bootstrapping to inject controllable mismatches and record contaminated views** on a clean training set. This "revealed" knowledge is used to supervise a lightweight reliability estimator (incorporating both intra-view uncertainty and inter-view prediction divergence). During inference, the estimated reliability weights are used in a weighted fusion to suppress corrupted views, consistently outperforming existing SOTAs across 11 benchmarks.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 26be05690728114a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/) for clean math rendering, diagrams, and cross-venue search.
+
 # CubeBench: Diagnosing Interactive, Long-Horizon Spatial Reasoning under Partial Observations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 26be05690728114a
 **Code**: [https://cubebench.c7w.tech/](https://cubebench.c7w.tech/)  
 **Area**: LLM Evaluation / Agent Benchmark / Spatial Reasoning  
 **Keywords**: Spatial Intelligence, Long-horizon Planning, Partial Observability, POMDP, Rubik's Cube, LLM Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/](https://en.papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/)  
 
 ## TL;DR
 CubeBench is a generative benchmark with three difficulty tiers based on the Rubik's Cube. It isolates three core cognitive abilities—spatial reasoning, long-horizon mental simulation, and active exploration under partial observation—from perception. Findings reveal that all major LLMs, including GPT-5, achieve a consistent 0.00 pass rate on long-horizon tasks.

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: cdea1b7ff5a6239b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/sc-captioner_improving_image_captioning_with_self-correction_by_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/sc-captioner_improving_image_captioning_with_self-correction_by_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # SC-Captioner: Improving Image Captioning with Self-Correction by Reinforcement Learning
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: cdea1b7ff5a6239b
 - **Code**: [GitHub](https://github.com/zl2048/SC-Captioner)
 - **Area**: Multimodal / Image Captioning
 - **Keywords**: Image Captioning, Self-Correction, Reinforcement Learning, LVLM, Evaluation Metrics
+- **Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/sc-captioner_improving_image_captioning_with_self-correction_by_reinforcement_le/](https://en.papernotes.org/ICCV2025/multimodal_vlm/sc-captioner_improving_image_captioning_with_self-correction_by_reinforcement_le/)
 
 ## TL;DR
 

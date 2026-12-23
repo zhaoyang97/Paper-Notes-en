@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ee2c5b78a402374
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/auto-rt_automatic_jailbreak_strategy_exploration_for_red-teaming_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/auto-rt_automatic_jailbreak_strategy_exploration_for_red-teaming_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-RT: Automatic Jailbreak Strategy Exploration for Red-Teaming Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Pa6ak2B9jJ](https://openreview.net/forum?id=Pa6ak2B9jJ)  
 **Code**: https://github.com/icip-cas/Auto-RT  
 **Area**: LLM Security / Red-Teaming / Reinforcement Learning  
-**Keywords**: Automatic Red-Teaming, Jailbreak, Reinforcement Learning, Reward Shaping, Safety Evaluation
+**Keywords**: Automatic Red-Teaming, Jailbreak, Reinforcement Learning, Reward Shaping, Safety Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/auto-rt_automatic_jailbreak_strategy_exploration_for_red-teaming_large_language_/](https://en.papernotes.org/ICLR2026/llm_safety/auto-rt_automatic_jailbreak_strategy_exploration_for_red-teaming_large_language_/)  
 
 ## TL;DR
 Auto-RT models the discovery of "jailbreak vulnerabilities in LLMs" as a sequential decision problem, utilizing Reinforcement Learning to automatically explore **attack strategies** (rather than fixed templates). By employing dynamic strategy pruning to eliminate redundant exploration and progressive reward tracking to mitigate reward sparsity, the method improves attack success rates by up to 16.63% across 18 models.

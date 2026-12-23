@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b67452f063ae75cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/minim_privacy-aware_minimal_view_for_agents_via_trusted_local_sanitization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/minim_privacy-aware_minimal_view_for_agents_via_trusted_local_sanitization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minim: Privacy-Aware Minimal View for Agents via Trusted Local Sanitization
 
 **Conference**: ICML2026  
 **arXiv**: [2606.13949](https://arxiv.org/abs/2606.13949)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Agent Privacy, Accessibility Tree, Contextual Integrity, Data Minimization, Local Sanitization
+**Keywords**: Agent Privacy, Accessibility Tree, Contextual Integrity, Data Minimization, Local Sanitization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/minim_privacy-aware_minimal_view_for_agents_via_trusted_local_sanitization/](https://en.papernotes.org/ICML2026/llm_safety/minim_privacy-aware_minimal_view_for_agents_via_trusted_local_sanitization/)  
 
 ## TL;DR
 Minim is a "trusted sanitization proxy" running locally on a user's device. Before an Agent uploads the interface state (accessibility tree) to a remote inference server, it uses a small model to assign two scores to each UI element—**intrinsic sensitivity $s$** and **task-conditioned necessity $n$**. It then applies a ternary disclosure strategy (Keep / Abstract / Remove) to release only the minimum information truly required for the task. On WebArena, it reduces Task-Irrelevant Sensitive Leakage (TISL) to 10.1% of the full observation while maintaining nearly no loss in task-critical content and interactivity.

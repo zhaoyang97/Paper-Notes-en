@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 87b2f3e88a881617
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Implicit Bias of Adam and Muon on Smooth Homogeneous Neural Networks
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 87b2f3e88a881617
 **Code**: None  
 **Area**: Optimization Theory / Implicit Bias / LLM Training  
 **Keywords**: Implicit Bias, Adam, Muon, Homogeneous Networks, Max-margin, Spectral Norm  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/](https://en.papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/)  
 
 ## TL;DR
 This paper proves that under the setting of smooth $L$-homogeneous models + exponential-tail loss + learning rate decay, Muon (including Muon-Signum, Muon-Adam) as a momentum-based "normalized steepest descent" converges to the KKT points of the corresponding norm max-margin problem; Adam (without the stability constant $\varepsilon$) converges to the KKT points of the $\ell_\infty$ max-margin problem. This elevates implicit bias conclusions, previously only valid for linear models, to all smooth homogeneous networks.

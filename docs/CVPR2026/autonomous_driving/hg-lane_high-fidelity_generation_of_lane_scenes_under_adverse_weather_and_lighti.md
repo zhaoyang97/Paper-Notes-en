@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a231da67ea404154
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/hg-lane_high-fidelity_generation_of_lane_scenes_under_adverse_weather_and_lighti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/hg-lane_high-fidelity_generation_of_lane_scenes_under_adverse_weather_and_lighti/) for clean math rendering, diagrams, and cross-venue search.
+
 # HG-Lane: High-Fidelity Generation of Lane Scenes under Adverse Weather and Lighting Conditions without Re-annotation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.10128](https://arxiv.org/abs/2603.10128)  
 **Code**: [zdc233/HG-Lane](https://github.com/zdc233/HG-Lane)  
 **Area**: Autonomous Driving  
-**Keywords**: lane detection, adverse weather, diffusion model, ControlNet, data augmentation, CULane, TuSimple
+**Keywords**: lane detection, adverse weather, diffusion model, ControlNet, data augmentation, CULane, TuSimple  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/hg-lane_high-fidelity_generation_of_lane_scenes_under_adverse_weather_and_lighti/](https://en.papernotes.org/CVPR2026/autonomous_driving/hg-lane_high-fidelity_generation_of_lane_scenes_under_adverse_weather_and_lighti/)  
 
 ## TL;DR
 

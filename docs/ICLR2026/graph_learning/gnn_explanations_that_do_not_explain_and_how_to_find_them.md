@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12f6226de66795f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # GNN Explanations that do not Explain and How to find Them
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HBcgLe6NZD](https://openreview.net/forum?id=HBcgLe6NZD)  
 **Code**: None  
 **Area**: Graph Learning / Explainability  
-**Keywords**: Self-interpretable GNN, Faithfulness, Degenerate Explanations, Explanation Auditing, EST
+**Keywords**: Self-interpretable GNN, Faithfulness, Degenerate Explanations, Explanation Auditing, EST  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/](https://en.papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/)  
 
 ## TL;DR
 This paper reveals a fatal failure mode of self-explaining Graph Neural Networks (SE-GNNs): models can output "degenerate explanations" that are completely unrelated to their actual reasoning process while maintaining optimal accuracy. It proves that most existing faithfulness metrics fail to identify such explanations. To address this, the authors construct a controllable benchmark and propose a new metric, EST, which reliably identifies these degenerate explanations as unfaithful.

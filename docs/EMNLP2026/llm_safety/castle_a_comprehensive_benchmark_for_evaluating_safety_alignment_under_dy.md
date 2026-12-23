@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: daef849b2c6c25b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/) for clean math rendering, diagrams, and cross-venue search.
+
 # CASTLE: A Comprehensive Benchmark for Evaluating Safety Alignment Under Dynamic Conversational Contexts
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1008/)  
 **Code**: [https://github.com/ECNU-RAIL/CASTLE-EMNLP2026](https://github.com/ECNU-RAIL/CASTLE-EMNLP2026)  
 **Area**: LLM Safety  
-**Keywords**: Personalized Safety Benchmark, Educational Psychology Alignment, Dynamic Contextual Risk, LLM Safety Evaluation, Multi-attribute Profiling
+**Keywords**: Personalized Safety Benchmark, Educational Psychology Alignment, Dynamic Contextual Risk, LLM Safety Evaluation, Multi-attribute Profiling  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/](https://en.papernotes.org/EMNLP2026/llm_safety/castle_a_comprehensive_benchmark_for_evaluating_safety_alignment_under_dy/)  
 
 ## TL;DR
 CASTLE is the first comprehensive, theory-grounded benchmark for Student-Tailored Personalized Safety in LLMs, encompassing 15 educational risk domains and 14 student attributes across 92,908 bilingual scenarios, revealing that all 18 tested LLMs fail in non-personalized settings (<2.5/5.0) and demonstrating that reinforcement learning and explicit profile grounding bridge this critical safety gap.

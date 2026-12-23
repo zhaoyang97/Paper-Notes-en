@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a7406e191e43ad5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/foxes_a_framework_for_operational_x-ray_emission_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/foxes_a_framework_for_operational_x-ray_emission_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOXES: A Framework For Operational X-ray Emission Synthesis
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.22801](https://arxiv.org/abs/2510.22801)  
 **Code**: Not provided  
 **Area**: Solar Physics / Space Weather Forecasting  
-**Keywords**: Vision Transformer, Solar Flares, EUV-SXR Translation, Space Weather, Attention Maps, Flare Classification
+**Keywords**: Vision Transformer, Solar Flares, EUV-SXR Translation, Space Weather, Attention Maps, Flare Classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/foxes_a_framework_for_operational_x-ray_emission_synthesis/](https://en.papernotes.org/NeurIPS2025/medical_imaging/foxes_a_framework_for_operational_x-ray_emission_synthesis/)  
 
 ## TL;DR
 

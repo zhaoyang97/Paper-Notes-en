@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71041381000fa0b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentGym: Evolving Large Language Model-based Agents across Diverse Environments
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.04151](https://arxiv.org/abs/2406.04151)  
 **Code**: [https://github.com/WooooDyy/AgentGym](https://github.com/WooooDyy/AgentGym)  
 **Area**: LLM/NLP  
-**Keywords**: Generalist Agents, Self-Evolution, Multi-Environment Training, Behavior Cloning, AgentEvol
+**Keywords**: Generalist Agents, Self-Evolution, Multi-Environment Training, Behavior Cloning, AgentEvol  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/](https://en.papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/)  
 
 ## TL;DR
 This paper proposes the AgentGym framework, which features 14 interactive environments, 89 task classes, standardized trajectory datasets, and evaluation benchmarks. It also introduces the AgentEvol self-evolution algorithm, enabling LLM agents to transition from imitation to autonomous evolution through cross-environment exploration and learning, achieving performance comparable to state-of-the-art models.

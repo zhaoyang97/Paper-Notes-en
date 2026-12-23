@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1841eb7f73a219d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Ray Tracing for the Reconstruction of 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Stochastic_Ray_Tracing_for_the_Reconstruction_of_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Ray Tracing, Stochastic Estimation, Differentiable Rendering, Relighting
+**Keywords**: 3D Gaussian Splatting, Ray Tracing, Stochastic Estimation, Differentiable Rendering, Relighting  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/stochastic_ray_tracing_for_the_reconstruction_of_3d_gaussian_splatting/)  
 
 ## TL;DR
 Instead of the expensive task of sorting all intersecting Gaussians along each ray for ray-traced 3DGS, this work proposes an **unbiased, order-free Monte Carlo gradient estimator**. It can backpropagate gradients by sampling only a few Gaussians per ray, matching the speed and quality of rasterization on standard 3DGS while vastly outperforming existing sorting-based ray tracing, and seamlessly extending the same estimator to relightable 3DGS reconstruction with real shadow rays.

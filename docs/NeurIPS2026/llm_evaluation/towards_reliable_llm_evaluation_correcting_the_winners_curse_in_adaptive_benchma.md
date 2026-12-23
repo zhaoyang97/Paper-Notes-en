@@ -13,13 +13,17 @@ tags:
   - "Multiplier Bootstrap"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benchma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benchma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reliable LLM Evaluation: Correcting the Winner's Curse in Adaptive Benchmarking
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.05973](https://arxiv.org/abs/2605.05973)  
 **Code**: [https://github.com/jznmsl/siren](https://github.com/jznmsl/siren)  
 **Area**: LLM Evaluation  
-**Keywords**: Adaptive Benchmarking, Winner's Curse, Statistical Inference, Repeated Splits, Multiplier Bootstrap
+**Keywords**: Adaptive Benchmarking, Winner's Curse, Statistical Inference, Repeated Splits, Multiplier Bootstrap  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benchma/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benchma/)  
 
 ## TL;DR
 Addressing the "winner's curse" and optimistic evaluation bias in adaptive prompt and program search, SIREN introduces a rigorous reporting protocol that freezes candidate shortlists, decouples splitwise selection from held-out evaluation, and deploys an item-level Gaussian multiplier bootstrap to perform unbiased estimation and simultaneous confidence interval inference over finite tuning budgets.

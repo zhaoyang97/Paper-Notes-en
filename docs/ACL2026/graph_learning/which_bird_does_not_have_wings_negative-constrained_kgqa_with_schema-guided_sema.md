@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 601603e6bc1e327e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/which_bird_does_not_have_wings_negative-constrained_kgqa_with_schema-guided_sema/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/which_bird_does_not_have_wings_negative-constrained_kgqa_with_schema-guided_sema/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which bird does not have wings: Negative-constrained KGQA with Schema-guided Semantic Matching and Self-directed Refinement
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.14749](https://arxiv.org/abs/2604.14749)  
 **Code**: [https://github.com/midannii/CUCKOO](https://github.com/midannii/CUCKOO)  
 **Area**: Graph Learning / Knowledge Graph Question Answering  
-**Keywords**: Knowledge Graph Question Answering, Negative Constraints, Semantic Parsing, Logic Form, Schema-guided
+**Keywords**: Knowledge Graph Question Answering, Negative Constraints, Semantic Parsing, Logic Form, Schema-guided  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/which_bird_does_not_have_wings_negative-constrained_kgqa_with_schema-guided_sema/](https://en.papernotes.org/ACL2026/graph_learning/which_bird_does_not_have_wings_negative-constrained_kgqa_with_schema-guided_sema/)  
 
 ## TL;DR
 

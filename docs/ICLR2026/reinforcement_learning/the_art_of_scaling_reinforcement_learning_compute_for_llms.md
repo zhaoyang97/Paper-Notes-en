@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48903e03a78d0b12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Art of Scaling Reinforcement Learning Compute for LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FMjeC9Msws](https://openreview.net/forum?id=FMjeC9Msws)  
 **Code**: [www.devvrit.com/scalerl_curve_fitting](https://www.devvrit.com) (Minimal reproduction script for curve fitting)  
 **Area**: Reinforcement Learning / LLM Post-training / Scaling Law  
-**Keywords**: RL Scaling Laws, Predictable Scaling, Computational Efficiency, PipelineRL, SCALERL
+**Keywords**: RL Scaling Laws, Predictable Scaling, Computational Efficiency, PipelineRL, SCALERL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/)  
 
 ## TL;DR
 This paper introduces a sigmoid-shaped "compute-performance" scaling law that decomposes LLM RL training into two fittable parameters: "performance ceiling $A$" and "computational efficiency $B$." Based on 400,000 GPU-hours of systematic ablation, the authors identify a robust recipe called SCALERL. By extrapolating curves from low-compute runs, they accurately predicted final validation performance in a single 100,000 GPU-hour training run, bringing pre-training-level predictability to RL.

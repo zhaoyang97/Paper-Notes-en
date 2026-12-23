@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6770405b9bd3adcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/) for clean math rendering, diagrams, and cross-venue search.
+
 # FixTalk: Taming Identity Leakage for High-Quality Talking Head Generation in Extreme Cases
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.01390](https://arxiv.org/abs/2507.01390)  
 **Code**: None  
 **Area**: Others (Talking Head Generation)
-**Keywords**: talking head generation, identity leakage, rendering artifacts, GAN, motion decoupling
+**Keywords**: talking head generation, identity leakage, rendering artifacts, GAN, motion decoupling  
+**Web**: [https://en.papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/](https://en.papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/)  
 
 ## TL;DR
 

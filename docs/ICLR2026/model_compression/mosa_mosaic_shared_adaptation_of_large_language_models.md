@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9229a9ce48b8e0d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoSA: Mosaic Shared Adaptation of Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9229a9ce48b8e0d0
 **Code**: [https://github.com/XiequnWang/MoSA-ICLR26](https://github.com/XiequnWang/MoSA-ICLR26)  
 **Area**: Parameter-Efficient Fine-Tuning / Model Compression  
 **Keywords**: PEFT, LoRA alternative, parameter sharing, full-rank update, random grouping, mosaic  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/](https://en.papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/)  
 
 ## TL;DR
 MoSA replaces LoRA's low-rank decomposition with mosaic-style parameter sharing, where the weight matrix is randomly partitioned into small blocks with each sharing a learnable scalar. This achieves full-rank, element-wise weight updates under an identical parameter budget, while custom backward kernels ensure zero inference overhead and efficient training.

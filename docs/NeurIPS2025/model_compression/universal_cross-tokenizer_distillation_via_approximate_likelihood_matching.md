@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc91bcb72ea9fa79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/universal_cross-tokenizer_distillation_via_approximate_likelihood_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/universal_cross-tokenizer_distillation_via_approximate_likelihood_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Cross-Tokenizer Distillation via Approximate Likelihood Matching
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.20083](https://arxiv.org/abs/2503.20083)  
 **Code**: [https://github.com/bminixhofer/tokenkit](https://github.com/bminixhofer/tokenkit)  
 **Area**: Model Compression / Knowledge Distillation
-**Keywords**: cross-tokenizer distillation, approximate likelihood matching, tokenizer transfer, f-divergence, LLM distillation
+**Keywords**: cross-tokenizer distillation, approximate likelihood matching, tokenizer transfer, f-divergence, LLM distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/universal_cross-tokenizer_distillation_via_approximate_likelihood_matching/](https://en.papernotes.org/NeurIPS2025/model_compression/universal_cross-tokenizer_distillation_via_approximate_likelihood_matching/)  
 
 ## TL;DR
 

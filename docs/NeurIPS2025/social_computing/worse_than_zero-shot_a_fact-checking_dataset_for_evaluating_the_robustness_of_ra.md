@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9af655541e4bc8f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Worse than Zero-shot? A Fact-Checking Dataset for Evaluating the Robustness of RAG Against Misleading Retrievals
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.16101](https://arxiv.org/abs/2502.16101)  
 **Code**: [HuggingFace Dataset](https://huggingface.co/datasets/UCSC-IRKM/RAGuard)  
 **Area**: Information Retrieval
-**Keywords**: RAG robustness, fact-checking, misleading retrieval, benchmark, misinformation
+**Keywords**: RAG robustness, fact-checking, misleading retrieval, benchmark, misinformation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra/](https://en.papernotes.org/NeurIPS2025/social_computing/worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra/)  
 
 ## TL;DR
 

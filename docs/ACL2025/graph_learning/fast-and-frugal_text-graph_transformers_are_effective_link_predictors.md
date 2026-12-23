@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7920be498da160b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/fast-and-frugal_text-graph_transformers_are_effective_link_predictors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/fast-and-frugal_text-graph_transformers_are_effective_link_predictors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.06778](https://arxiv.org/abs/2408.06778)  
 **Code**: [https://github.com/idiap/fnf-tg](https://github.com/idiap/fnf-tg)  
 **Area**: Graph Learning  
-**Keywords**: Knowledge Graphs, Inductive Link Prediction, Graph Transformers, Text-Graph Fusion, Ego-graph Encoding
+**Keywords**: Knowledge Graphs, Inductive Link Prediction, Graph Transformers, Text-Graph Fusion, Ego-graph Encoding  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/fast-and-frugal_text-graph_transformers_are_effective_link_predictors/](https://en.papernotes.org/ACL2025/graph_learning/fast-and-frugal_text-graph_transformers_are_effective_link_predictors/)  
 
 ## TL;DR
 

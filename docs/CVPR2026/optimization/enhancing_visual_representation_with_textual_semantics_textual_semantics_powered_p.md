@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5798e666d698de4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/enhancing_visual_representation_with_textual_semantics_textual_semantics_powered_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/enhancing_visual_representation_with_textual_semantics_textual_semantics_powered_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Visual Representation with Textual Semantics: Textual Semantics-Powered Prototypes for Heterogeneous Federated Learning
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2503.13543](https://arxiv.org/abs/2503.13543)  
 **Code**: [GitHub](https://github.com/XinghaoWu/FedTSP)  
 **Area**: Optimization  
-**Keywords**: Federated Learning, Prototypical Learning, Semantic Relations, Pre-trained Language Models, Data Heterogeneity
+**Keywords**: Federated Learning, Prototypical Learning, Semantic Relations, Pre-trained Language Models, Data Heterogeneity  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/enhancing_visual_representation_with_textual_semantics_textual_semantics_powered_p/](https://en.papernotes.org/CVPR2026/optimization/enhancing_visual_representation_with_textual_semantics_textual_semantics_powered_p/)  
 
 ## TL;DR
 

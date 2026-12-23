@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6cdaff96dcd5796f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/) for clean math rendering, diagrams, and cross-venue search.
+
 # AkaCE: A Multimodal Multi-party Dataset for Emotion Recognition in Movie Dialogues
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.10973](https://arxiv.org/abs/2502.10973)  
 **Code**: [GitHub](https://github.com/dsasu1/AkaCE)  
 **Area**: Multimodal / Emotion Recognition / Low-Resource Languages  
-**Keywords**: Akan, Emotion Recognition in Conversation, Multimodal Dataset, African Languages, Prosodic Annotation, Tonal Languages
+**Keywords**: Akan, Emotion Recognition in Conversation, Multimodal Dataset, African Languages, Prosodic Annotation, Tonal Languages  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/](https://en.papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/)  
 
 ## TL;DR
 This work constructs AkaCE—the first multimodal conversational emotion recognition dataset for an African language, covering Akan (the primary language of Ghana, with approximately 20 million speakers). It contains 385 dialogues with 6,162 utterances (spanning audio, visual, and text modalities), 308 speakers (gender-balanced with 155 males and 153 females), and provides the first word-level prosodic prominence annotations for an African language.

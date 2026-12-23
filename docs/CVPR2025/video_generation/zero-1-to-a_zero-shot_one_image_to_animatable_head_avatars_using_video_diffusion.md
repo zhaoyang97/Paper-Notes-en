@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa1b15365cb559bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/zero-1-to-a_zero-shot_one_image_to_animatable_head_avatars_using_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/zero-1-to-a_zero-shot_one_image_to_animatable_head_avatars_using_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-1-to-A: Zero-Shot One Image to Animatable Head Avatars Using Video Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15851](https://arxiv.org/abs/2503.15851)  
 **Code**: [GitHub](https://github.com/ZhenglinZhou/Zero-1-to-A)  
 **Area**: Video Generation  
-**Keywords**: Head Avatars, Video Diffusion, 3D Gaussian Splatting, Progressive Learning, Zero-Shot Generation
+**Keywords**: Head Avatars, Video Diffusion, 3D Gaussian Splatting, Progressive Learning, Zero-Shot Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/zero-1-to-a_zero-shot_one_image_to_animatable_head_avatars_using_video_diffusion/](https://en.papernotes.org/CVPR2025/video_generation/zero-1-to-a_zero-shot_one_image_to_animatable_head_avatars_using_video_diffusion/)  
 
 ## TL;DR
 

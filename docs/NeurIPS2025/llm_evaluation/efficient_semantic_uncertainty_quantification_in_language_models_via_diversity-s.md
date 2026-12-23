@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffc2740a6f3b2aaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Semantic Uncertainty Quantification in Language Models via Diversity-Steered Sampling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21310](https://arxiv.org/abs/2510.21310)  
 **Code**: None  
 **Area**: LLM Evaluation
-**Keywords**: semantic uncertainty, diversity sampling, importance weighting, NLI, language models
+**Keywords**: semantic uncertainty, diversity sampling, importance weighting, NLI, language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/)  
 
 ## TL;DR
 This paper proposes a diversity-steered sampling framework that injects NLI-based semantic similarity penalties during decoding to encourage semantically diverse generation, and corrects distributional bias via importance weighting with control variates to reduce variance. The method accurately estimates semantic entropy (aleatoric uncertainty) and mutual information (epistemic uncertainty) of LLMs using as few as 16 samples.

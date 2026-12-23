@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76d2d9ea7ce49317
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-Learning with Adjoint Matching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vd4eNAdtO6](https://openreview.net/forum?id=vd4eNAdtO6)  
 **Code**: https://github.com/ColinQiyangLi/qam  
 **Area**: Reinforcement Learning / Diffusion & Flow Policies / Offline RL  
-**Keywords**: Offline RL, Flow Matching, Adjoint Matching, Policy Extraction, TD Learning
+**Keywords**: Offline RL, Flow Matching, Adjoint Matching, Policy Extraction, TD Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/](https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/)  
 
 ## TL;DR
 QAM incorporates adjoint matching techniques from generative modeling into Q-learning. It uses gradients from the critic on "clean actions" as direct step-by-step supervision to fine-tune multi-step flow policies. This approach preserves the expressivity of flow policies while avoiding numerical instability from backpropagating through denoising chains, achieving an aggregate score of 44/46 across 50 sparse-reward tasks in OGBench and surpassing all existing baselines.

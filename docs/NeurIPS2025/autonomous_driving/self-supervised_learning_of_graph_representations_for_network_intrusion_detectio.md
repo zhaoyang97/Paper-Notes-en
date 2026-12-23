@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebb4cc2f31ff5755
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/self-supervised_learning_of_graph_representations_for_network_intrusion_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/self-supervised_learning_of_graph_representations_for_network_intrusion_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Learning of Graph Representations for Network Intrusion Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16625](https://arxiv.org/abs/2509.16625)  
 **Code**: N/A  
 **Area**: Cybersecurity / Graph Learning
-**Keywords**: network intrusion detection, graph neural networks, self-supervised learning, masked autoencoder, anomaly detection
+**Keywords**: network intrusion detection, graph neural networks, self-supervised learning, masked autoencoder, anomaly detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/self-supervised_learning_of_graph_representations_for_network_intrusion_detectio/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/self-supervised_learning_of_graph_representations_for_network_intrusion_detectio/)  
 
 ## TL;DR
 This paper proposes GraphIDS, a self-supervised intrusion detection model that unifies graph representation learning and anomaly detection via a masked autoencoder, achieving a PR-AUC of 99.98% and macro F1 of 99.61% on multiple NetFlow benchmarks, surpassing baselines by 5–25 percentage points.

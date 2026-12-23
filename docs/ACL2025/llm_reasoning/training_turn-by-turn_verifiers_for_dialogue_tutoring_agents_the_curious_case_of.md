@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 433ffe529f7858c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Turn-by-Turn Verifiers for Dialogue Tutoring Agents: The Curious Case of LLMs as Your Coding Tutors
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13311](https://arxiv.org/abs/2502.13311)  
 **Code**: [iwangjian/Coding-Tutor](https://github.com/iwangjian/Coding-Tutor)  
 **Area**: LLM Inference / Dialogue Tutoring  
-**Keywords**: dialogue tutoring, coding tutor, knowledge tracing, turn-by-turn verifier, reward model, inference-time scaling
+**Keywords**: dialogue tutoring, coding tutor, knowledge tracing, turn-by-turn verifier, reward model, inference-time scaling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/](https://en.papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/)  
 
 ## TL;DR
 

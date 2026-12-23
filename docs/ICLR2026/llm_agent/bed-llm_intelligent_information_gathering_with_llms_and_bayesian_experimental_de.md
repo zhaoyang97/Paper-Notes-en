@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83592c8776ec5701
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # BED-LLM: Intelligent Information Gathering with LLMs and Bayesian Experimental Design
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qyylZMLYT8](https://openreview.net/forum?id=qyylZMLYT8)  
 **Code**: To be confirmed  
 **Area**: LLM Agent / Active Information Gathering / Bayesian Experimental Design  
-**Keywords**: Expected Information Gain, Sequential Bayesian Experimental Design, Active Questioning, Belief Filtering, 20 Questions
+**Keywords**: Expected Information Gain, Sequential Bayesian Experimental Design, Active Questioning, Belief Filtering, 20 Questions  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/](https://en.papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/)  
 
 ## TL;DR
 This paper applies Sequential Bayesian Experimental Design (BED) to LLMs, enabling the model to select questions with the "maximum Expected Information Gain (EIG)" in each round. This transforms the LLM into a proactive and adaptive multi-turn information-gathering agent. In 20 Questions and movie preference inference tasks, the average success rate exceeds direct prompting by 37.4 percentage points.

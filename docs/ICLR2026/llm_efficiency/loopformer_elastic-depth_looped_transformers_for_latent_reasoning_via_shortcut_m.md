@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 30aa626f117d6b22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/loopformer_elastic-depth_looped_transformers_for_latent_reasoning_via_shortcut_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/loopformer_elastic-depth_looped_transformers_for_latent_reasoning_via_shortcut_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 30aa626f117d6b22
 **Code**: [https://loopformer.github.io](https://loopformer.github.io)  
 **Area**: LLM Efficient Inference / Elastic Depth / Looped Transformer  
 **Keywords**: Looped Transformer, Latent Reasoning, Elastic Depth, Budget-Conditioned Inference, Shortcut Consistency, Trajectory Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/loopformer_elastic-depth_looped_transformers_for_latent_reasoning_via_shortcut_m/](https://en.papernotes.org/ICLR2026/llm_efficiency/loopformer_elastic-depth_looped_transformers_for_latent_reasoning_via_shortcut_m/)  
 
 ## TL;DR
 LoopFormer explicitly conditions each iteration of a looped Transformer on a "normalized time $t$ + step size $\Delta t$" and uses shortcut-consistency training to align trajectories of different lengths to the same endpoint. This enables a single model to gracefully scale its depth based on any **arbitrarily specified inference budget $M$ without retraining**, avoiding the representation collapse typical of naive early exiting.

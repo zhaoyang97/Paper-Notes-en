@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f40c42f12b78b726
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenThoughts: Data Recipes for Reasoning Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7xjoTuaNmN](https://openreview.net/forum?id=7xjoTuaNmN)  
 **Code**: https://openthoughts.ai (Data and models open-sourced)  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Distillation, SFT Data Recipe, Data Filtering, Multi-answer Sampling, Teacher Model Selection
+**Keywords**: Reasoning Distillation, SFT Data Recipe, Data Filtering, Multi-answer Sampling, Teacher Model Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/)  
 
 ## TL;DR
 The authors decompose the creation of "Reasoning Model SFT Data" into six pipeline stages and conduct over 1,000 controlled ablation experiments. They derive a simple yet counter-intuitive data recipe (high-quality sources + LLM difficulty/length filtering + 16x answer sampling per question + skipping answer verification + using the weaker QwQ-32B as the teacher). Using this, they produced the OpenThoughts3-1.2M dataset and trained OpenThinker3-7B, which outperforms R1-Distill-7B by 15.3/17.2/20.5 percentage points on AIME25, LiveCodeBench, and GPQA respectively, achieving state-of-the-art among open-source models of the same scale.

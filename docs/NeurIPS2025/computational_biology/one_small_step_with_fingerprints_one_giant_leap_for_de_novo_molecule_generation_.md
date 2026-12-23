@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3530d020c6ec224b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/one_small_step_with_fingerprints_one_giant_leap_for_de_novo_molecule_generation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/one_small_step_with_fingerprints_one_giant_leap_for_de_novo_molecule_generation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Small Step with Fingerprints, One Giant Leap for De Novo Molecule Generation from Mass Spectra
 
 **Conference**: NeurIPS 2025 (AI4Mat Workshop)  
 **arXiv**: [2508.04180](https://arxiv.org/abs/2508.04180)  
 **Code**: Available (using open-source MIST + MolForge)  
 **Area**: Computational Chemistry / Molecule Generation  
-**Keywords**: Mass Spectrometry, Molecular Fingerprints, De Novo Molecule Generation, MolForge, MIST
+**Keywords**: Mass Spectrometry, Molecular Fingerprints, De Novo Molecule Generation, MolForge, MIST  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/one_small_step_with_fingerprints_one_giant_leap_for_de_novo_molecule_generation_/](https://en.papernotes.org/NeurIPS2025/computational_biology/one_small_step_with_fingerprints_one_giant_leap_for_de_novo_molecule_generation_/)  
 
 ## TL;DR
 

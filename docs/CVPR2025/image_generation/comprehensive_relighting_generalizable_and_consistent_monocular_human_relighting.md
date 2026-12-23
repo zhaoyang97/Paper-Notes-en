@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e8a46e72b0dfb9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comprehensive Relighting: Generalizable and Consistent Monocular Human Relighting and Harmonization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.03011](https://arxiv.org/abs/2504.03011)  
 **Code**: [https://junyingw.github.io/paper/relighting](https://junyingw.github.io/paper/relighting) (Project Page)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Human Relighting, Background Harmonization, Coarse-to-Fine Diffusion, Temporal Consistency, Video Relighting
+**Keywords**: Human Relighting, Background Harmonization, Coarse-to-Fine Diffusion, Temporal Consistency, Video Relighting  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/](https://en.papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/)  
 
 ## TL;DR
 A unified framework for human relighting and background harmonization based on pre-trained diffusion models is proposed, which achieves illumination-consistent relighting for both static and video scenes using a coarse-to-fine strategy (spherical harmonics ControlNet providing coarse lighting + diffusion model learning fine residuals) and an unsupervised motion ControlNet.

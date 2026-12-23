@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ca73a7610d09a8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/competitive_distillation_a_simple_learning_strategy_for_improving_visual_classif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/competitive_distillation_a_simple_learning_strategy_for_improving_visual_classif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Competitive Distillation: A Simple Learning Strategy for Improving Visual Classification
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23285](https://arxiv.org/abs/2506.23285)  
 **Code**: N/A  
 **Area**: Model Compression & Knowledge Distillation
-**Keywords**: Competitive Distillation, Knowledge Distillation, Mutual Learning, Stochastic Perturbation, Collective Intelligence
+**Keywords**: Competitive Distillation, Knowledge Distillation, Mutual Learning, Stochastic Perturbation, Collective Intelligence  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/competitive_distillation_a_simple_learning_strategy_for_improving_visual_classif/](https://en.papernotes.org/ICCV2025/model_compression/competitive_distillation_a_simple_learning_strategy_for_improving_visual_classif/)  
 
 ## TL;DR
 

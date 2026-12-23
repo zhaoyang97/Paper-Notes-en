@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a01b6e298f944fc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/disentangling_knowledge_representations_for_large_language_model_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/disentangling_knowledge_representations_for_large_language_model_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Knowledge Representations for Large Language Model Editing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PmRBeF2umZ](https://openreview.net/forum?id=PmRBeF2umZ)  
 **Code**: To be confirmed  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Representation Disentanglement, Fine-grained irrelevant knowledge, Rank-one update, locate-then-edit
+**Keywords**: Knowledge Editing, Representation Disentanglement, Fine-grained irrelevant knowledge, Rank-one update, locate-then-edit  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/disentangling_knowledge_representations_for_large_language_model_editing/](https://en.papernotes.org/ICLR2026/llm_nlp/disentangling_knowledge_representations_for_large_language_model_editing/)  
 
 ## TL;DR
 Addressing the neglected problem where knowledge editing collateralizes "same-subject but different-relation/object" fine-grained irrelevant knowledge, this paper proposes DiKE: it first uses a reusable disentanglement module to split subject representations into "target-related" and "irrelevant" parts, then performs editing only on the related part while explicitly constraining the irrelevant part to remain unchanged, deriving a closed-form rank-one parameter update formula that maintains mainstream editing performance while preserving fine-grained irrelevant knowledge.

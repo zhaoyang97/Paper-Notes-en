@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8a6412cc04eb4b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/streaming_federated_learning_with_markovian_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/streaming_federated_learning_with_markovian_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Federated Learning with Markovian Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.18807](https://arxiv.org/abs/2503.18807)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: Federated Learning, Markovian Data Streams, Stochastic Gradient Descent, Non-convex Optimization, Client Drift
+**Keywords**: Federated Learning, Markovian Data Streams, Stochastic Gradient Descent, Non-convex Optimization, Client Drift  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/streaming_federated_learning_with_markovian_data/](https://en.papernotes.org/NeurIPS2025/optimization/streaming_federated_learning_with_markovian_data/)  
 
 ## TL;DR
 This work provides the first rigorous analysis of streaming federated learning with Markovian data under non-convex objectives, establishing that Minibatch SGD, Local SGD, and Local SGD-M all achieve sample complexity inversely proportional to the number of clients (linear speedup), and that Local SGD-M matches the communication complexity of Minibatch SGD without requiring heterogeneity assumptions.

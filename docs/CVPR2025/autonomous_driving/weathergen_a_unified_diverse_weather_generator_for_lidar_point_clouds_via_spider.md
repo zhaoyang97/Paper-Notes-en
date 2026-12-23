@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d8388c33c5ec86c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/weathergen_a_unified_diverse_weather_generator_for_lidar_point_clouds_via_spider/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/weathergen_a_unified_diverse_weather_generator_for_lidar_point_clouds_via_spider/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeatherGen: A Unified Diverse Weather Generator for LiDAR Point Clouds via Spider Mamba Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.13561](https://arxiv.org/abs/2504.13561)  
 **Code**: [https://github.com/wuyang98/weathergen](https://github.com/wuyang98/weathergen)  
 **Area**: Autonomous Driving / Point Cloud Generation  
-**Keywords**: Adverse weather LiDAR generation, Diffusion model, Mamba, Contrastive learning, Data augmentation
+**Keywords**: Adverse weather LiDAR generation, Diffusion model, Mamba, Contrastive learning, Data augmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/weathergen_a_unified_diverse_weather_generator_for_lidar_point_clouds_via_spider/](https://en.papernotes.org/CVPR2025/autonomous_driving/weathergen_a_unified_diverse_weather_generator_for_lidar_point_clouds_via_spider/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9113c6653f4553d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # HybridGS: Decoupling Transients and Statics with 2D and 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03844](https://arxiv.org/abs/2412.03844)  
 **Code**: Yes ([https://gujiaqivadin.github.io/hybridgs/](https://gujiaqivadin.github.io/hybridgs/))  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Transient Object Separation, Hybrid Representation, Novel View Synthesis, 2D Gaussian
+**Keywords**: 3D Gaussian Splatting, Transient Object Separation, Hybrid Representation, Novel View Synthesis, 2D Gaussian  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/hybridgs_decoupling_transients_and_statics_with_2d_and_3d_gaussian_splatting/)  
 
 ## TL;DR
 HybridGS proposes the first hybrid 2D+3D Gaussian representation, modeling static scenes with multi-view consistent 3D Gaussians and transient objects with single-view independent 2D Gaussians. Combined with multi-view regulation and multi-stage training, it achieves state-of-the-art (SOTA) novel view synthesis quality in scenes containing distractor elements.

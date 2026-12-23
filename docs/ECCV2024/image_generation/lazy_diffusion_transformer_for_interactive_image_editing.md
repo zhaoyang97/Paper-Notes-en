@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: e174272985a44324
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/lazy_diffusion_transformer_for_interactive_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/lazy_diffusion_transformer_for_interactive_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lazy Diffusion Transformer for Interactive Image Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.12382](https://arxiv.org/abs/2404.12382)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/lazy_diffusion_transformer_for_interactive_image_editing/](https://en.papernotes.org/ECCV2024/image_generation/lazy_diffusion_transformer_for_interactive_image_editing/)  
 
 ## TL;DR
 

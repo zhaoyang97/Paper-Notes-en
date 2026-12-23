@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f39059f5e6349b31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_semantic-aware_layer-freezing_approach_to_computation-efficient_fine-tuning_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_semantic-aware_layer-freezing_approach_to_computation-efficient_fine-tuning_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Semantic-Aware Layer-Freezing Approach to Computation-Efficient Fine-Tuning of Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.11753](https://arxiv.org/abs/2406.11753)  
 **Code**: None  
 **Area**: LLM Fine-Tuning Efficiency  
-**Keywords**: Layer Freezing, Fine-Tuning Efficiency, Semantic Deviation, Scaling Laws, Backpropagation Optimization
+**Keywords**: Layer Freezing, Fine-Tuning Efficiency, Semantic Deviation, Scaling Laws, Backpropagation Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_semantic-aware_layer-freezing_approach_to_computation-efficient_fine-tuning_of/](https://en.papernotes.org/ACL2025/llm_nlp/a_semantic-aware_layer-freezing_approach_to_computation-efficient_fine-tuning_of/)  
 
 ## TL;DR
 

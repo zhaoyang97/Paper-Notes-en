@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4de1ded2e0b85a90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/learning_textual_prompts_for_open-world_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/learning_textual_prompts_for_open-world_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Textual Prompts for Open-World Semi-Supervised Learning
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Open-world semi-supervised learning, textual prompt learning, vision-language alignment, fine-grained recognition, noise suppression
+**Keywords**: Open-world semi-supervised learning, textual prompt learning, vision-language alignment, fine-grained recognition, noise suppression  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/learning_textual_prompts_for_open-world_semi-supervised_learning/](https://en.papernotes.org/CVPR2025/llm_nlp/learning_textual_prompts_for_open-world_semi-supervised_learning/)  
 
 ## TL;DR
 

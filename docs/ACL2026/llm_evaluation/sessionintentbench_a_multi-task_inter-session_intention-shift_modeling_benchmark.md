@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ac168539bed7a5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/sessionintentbench_a_multi-task_inter-session_intention-shift_modeling_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/sessionintentbench_a_multi-task_inter-session_intention-shift_modeling_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # SessionIntentBench: A Multi-Task Inter-Session Intention-Shift Modeling Benchmark
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2507.20185](https://arxiv.org/abs/2507.20185)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Shopping Intention, Session Modeling, E-commerce Recommendation, Intention Drift, Large Language Model Evaluation
+**Keywords**: Shopping Intention, Session Modeling, E-commerce Recommendation, Intention Drift, Large Language Model Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/sessionintentbench_a_multi-task_inter-session_intention-shift_modeling_benchmark/](https://en.papernotes.org/ACL2026/llm_evaluation/sessionintentbench_a_multi-task_inter-session_intention-shift_modeling_benchmark/)  
 
 ## TL;DR
 

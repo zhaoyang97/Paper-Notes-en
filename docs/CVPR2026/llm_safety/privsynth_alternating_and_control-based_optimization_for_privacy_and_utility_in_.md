@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3e9e39919a155b40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrivSynth: Alternating and Control-Based Optimization for Privacy and Utility in Synthetic Data
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3e9e39919a155b40
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Synthetic Data, Privacy-Utility Trade-off, Optimal Control, Pontryagin Maximum Principle, Data Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/](https://en.papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/)  
 
 ## TL;DR
 PrivSynth models the "privacy-utility trade-off in synthetic data generation" as a **bi-objective optimization** problem, alternating optimization between the generator and data selection parameters. It reformulates the data selection step as a **discrete-time optimal control** problem solved via the Pontryagin Maximum Principle (PMP), reducing the Membership Inference Attack (MIA) success rate from 48% to approximately 2% while guaranteeing downstream utility.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68502e11d685f9bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/i-inr_iterative_implicit_neural_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/i-inr_iterative_implicit_neural_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # I-INR: Iterative Implicit Neural Representations
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.17364](https://arxiv.org/abs/2504.17364)  
 **Code**: [https://github.com/optimizer077/I-INR](https://github.com/optimizer077/I-INR)  
 **Area**: Computer Vision / Signal Representation
-**Keywords**: Implicit Neural Representations, Iterative Refinement, High-Frequency Reconstruction, Denoising Robustness, Plug-and-Play Framework
+**Keywords**: Implicit Neural Representations, Iterative Refinement, High-Frequency Reconstruction, Denoising Robustness, Plug-and-Play Framework  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/i-inr_iterative_implicit_neural_representations/](https://en.papernotes.org/AAAI2026/autonomous_driving/i-inr_iterative_implicit_neural_representations/)  
 
 ## TL;DR
 

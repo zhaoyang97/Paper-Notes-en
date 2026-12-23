@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 22125065018dda1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # PARTONOMY: Large Multimodal Models with Part-Level Visual Understanding
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.20759](https://arxiv.org/abs/2505.20759)  
 **Code**: [GitHub](https://github.com/AnselBlume/partonomy)  
 **Area**: Segmentation / Multimodal
-**Keywords**: part-level understanding, LMM, interpretable part segmentation, span tagging, mask feedback, benchmark
+**Keywords**: part-level understanding, LMM, interpretable part segmentation, span tagging, mask feedback, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/](https://en.papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/)  
 
 ## TL;DR
 This paper introduces the Partonomy part-level segmentation benchmark (862 part labels / 534 object labels) and the Plum model, which replaces the [SEG] token with BIO span tagging and incorporates a mask feedback loop. The study reveals that state-of-the-art segmentation LMMs achieve only 5.9% gIoU on part understanding; Plum achieves significant improvements by avoiding distribution shift and leveraging historical predictions.

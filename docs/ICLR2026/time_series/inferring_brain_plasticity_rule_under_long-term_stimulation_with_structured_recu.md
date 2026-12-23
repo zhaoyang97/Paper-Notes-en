@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 29ec16e9accfc2da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inferring brain plasticity rule under long-term stimulation with structured recurrent dynamics
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 29ec16e9accfc2da
 **Code**: https://github.com/ncclab-sustech/STEER.git  
 **Area**: Time Series / Neural Dynamics  
 **Keywords**: Brain Plasticity, Long-term Stimulation, Recurrent Dynamics, Low-rank Dynamical Systems, Deep Brain Stimulation  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/](https://en.papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/)  
 
 ## TL;DR
 

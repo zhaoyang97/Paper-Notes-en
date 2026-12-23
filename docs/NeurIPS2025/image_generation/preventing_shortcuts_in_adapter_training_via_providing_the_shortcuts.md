@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c16c3179eb7d11e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/preventing_shortcuts_in_adapter_training_via_providing_the_shortcuts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/preventing_shortcuts_in_adapter_training_via_providing_the_shortcuts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preventing Shortcuts in Adapter Training via Providing the Shortcuts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20887](https://arxiv.org/abs/2510.20887)  
 **Code**: [Project Page](https://snap-research.github.io/shortcut-rerouting/)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Adapter Training, Shortcut Learning, Disentanglement, Personalized Generation, Identity Preservation
+**Keywords**: Adapter Training, Shortcut Learning, Disentanglement, Personalized Generation, Identity Preservation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/preventing_shortcuts_in_adapter_training_via_providing_the_shortcuts/](https://en.papernotes.org/NeurIPS2025/image_generation/preventing_shortcuts_in_adapter_training_via_providing_the_shortcuts/)  
 
 ## TL;DR
 

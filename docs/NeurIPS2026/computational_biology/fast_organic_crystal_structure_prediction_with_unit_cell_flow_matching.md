@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 8d02f05937287a02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Organic Crystal Structure Prediction with Unit Cell Flow Matching
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 8d02f05937287a02
 **OpenReview**: [https://openreview.net/forum?id=KD4i8hE0Rc](https://openreview.net/forum?id=KD4i8hE0Rc)  
 **Code**: [https://github.com/aspuru-guzik-group/clari](https://github.com/aspuru-guzik-group/clari)  
 **Area**: Computational Biology  
-**Keywords**: crystal structure prediction, flow matching, unit cell modeling, pair-bias attention, virtual screening
+**Keywords**: crystal structure prediction, flow matching, unit cell modeling, pair-bias attention, virtual screening  
+**Web**: [https://en.papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/](https://en.papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/)  
 
 ## TL;DR
 Clari proposes a flow matching model that jointly models atomic Cartesian coordinates and lattice vectors directly on a single unit cell, discarding expensive bulk supercell crops and triangle-update layers to achieve a 15–30× sampling speedup over OXtal while enabling seconds-scale organic crystal structure prediction and practical high-throughput solid-state screening.

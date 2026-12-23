@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d47ea44888237fcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/do_llms_overthink_basic_math_reasoning_benchmarking_the_accuracy-efficiency_trad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/do_llms_overthink_basic_math_reasoning_benchmarking_the_accuracy-efficiency_trad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do LLMs Overthink Basic Math Reasoning? Benchmarking the Accuracy-Efficiency Tradeoff
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2507.04023](https://arxiv.org/abs/2507.04023)  
 **Code**: [GitHub](https://github.com/ctrl-gaurav/LLMThinkBench)  
 **Area**: LLM Evaluation  
-**Keywords**: Overthinking, Basic Mathematical Reasoning, Accuracy-Efficiency Tradeoff, Reasoning Tokens, Benchmarking
+**Keywords**: Overthinking, Basic Mathematical Reasoning, Accuracy-Efficiency Tradeoff, Reasoning Tokens, Benchmarking  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/do_llms_overthink_basic_math_reasoning_benchmarking_the_accuracy-efficiency_trad/](https://en.papernotes.org/ACL2026/llm_evaluation/do_llms_overthink_basic_math_reasoning_benchmarking_the_accuracy-efficiency_trad/)  
 
 ## TL;DR
 

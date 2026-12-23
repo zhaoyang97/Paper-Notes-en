@@ -13,12 +13,16 @@ tags:
 content_hash: fdff0c08eef2506f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_reasoning/save-cot_stepwise_actionable_verification_for_evidence-grounded_chain-of-thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_reasoning/save-cot_stepwise_actionable_verification_for_evidence-grounded_chain-of-thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAVE-CoT: Stepwise Actionable Verification for Evidence-Grounded Chain-of-Thought
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.01797](https://arxiv.org/abs/2612.01797)  
 **Area**: VLM Reasoning  
 **Keywords**: visual question answering, chain-of-thought, visual evidence, stepwise verification  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_reasoning/save-cot_stepwise_actionable_verification_for_evidence-grounded_chain-of-thought/](https://en.papernotes.org/AAAI2027/vlm_reasoning/save-cot_stepwise_actionable_verification_for_evidence-grounded_chain-of-thought/)  
 
 ## TL;DR
 

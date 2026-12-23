@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5690afa57e9f44e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analyzing the Training Dynamics of Image Restoration Transformers: A Revisit to Layer Normalization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SbLj5hJXh6](https://openreview.net/forum?id=SbLj5hJXh6)  
 **Code**: https://github.com/2minkyulee/i-LN  
 **Area**: Image Restoration  
-**Keywords**: Image Restoration, LayerNorm, Transformer, Training Dynamics, Feature Divergence
+**Keywords**: Image Restoration, LayerNorm, Transformer, Training Dynamics, Feature Divergence  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/](https://en.papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/)  
 
 ## TL;DR
 The authors track the training process of Image Restoration (IR) Transformers and discover that standard LayerNorm causes feature magnitudes to diverge to the million-level scale and channel entropy to collapse sharply. The root cause is identified as LN's "per-token normalization" and "input-independent scaling," which conflict with IR tasks. Consequently, they propose i-LN—a plug-and-play replacement for LN that performs normalization across the entire spatial-channel dimension and adaptively adds the scaling factor back after each Attention/FFN block. This stabilizes training and consistently improves performance in SR, denoising, deraining, and JPEG artifact removal.

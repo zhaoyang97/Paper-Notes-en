@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67f475c96e92e5d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/self-supervised_spatial_correspondence_across_modalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/self-supervised_spatial_correspondence_across_modalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Spatial Correspondence Across Modalities
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.03148](https://arxiv.org/abs/2506.03148)  
 **Code**: [https://ayshrv.com/cmrw](https://ayshrv.com/cmrw)  
 **Area**: Multimodal VLM  
-**Keywords**: Cross-modal pixel correspondence, Contrastive Random Walk, self-supervised learning, RGB-Depth matching, RGB-Thermal matching
+**Keywords**: Cross-modal pixel correspondence, Contrastive Random Walk, self-supervised learning, RGB-Depth matching, RGB-Thermal matching  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/self-supervised_spatial_correspondence_across_modalities/](https://en.papernotes.org/CVPR2025/multimodal_vlm/self-supervised_spatial_correspondence_across_modalities/)  
 
 ## TL;DR
 

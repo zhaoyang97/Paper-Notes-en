@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f66e41b9b9d6c3a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/scaling_spatial_intelligence_with_multimodal_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/scaling_spatial_intelligence_with_multimodal_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Spatial Intelligence with Multimodal Foundation Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.13719](https://arxiv.org/abs/2511.13719)  
 **Code**: [https://github.com/OpenSenseNova/SenseNova-SI](https://github.com/OpenSenseNova/SenseNova-SI)  
 **Area**: Multimodal VLM / Spatial Intelligence  
-**Keywords**: Spatial Intelligence, Multimodal Foundation Models, Data Scaling, Spatial Reasoning, Benchmarking
+**Keywords**: Spatial Intelligence, Multimodal Foundation Models, Data Scaling, Spatial Reasoning, Benchmarking  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/scaling_spatial_intelligence_with_multimodal_foundation_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/scaling_spatial_intelligence_with_multimodal_foundation_models/)  
 
 ## TL;DR
 

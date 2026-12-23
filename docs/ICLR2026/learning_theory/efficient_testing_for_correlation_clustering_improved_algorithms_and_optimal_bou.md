@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6cd5552d77072f62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Testing for Correlation Clustering: Improved Algorithms and Optimal Bounds
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6cd5552d77072f62
 **Code**: Anonymous GitHub (Provided in paper, official version TBD)  
 **Area**: Learning Theory / Property Testing / Correlation Clustering  
 **Keywords**: Correlation Clustering, Property Testing, Sublinear Algorithms, Structural Balance, Janson's Inequality, Tight Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/](https://en.papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/)  
 
 ## TL;DR
 Ours introduces a new analysis framework combining "subgraph sampling + Janson's inequality" to reduce the query complexity for testing whether a signed complete graph is (approximately) perfectly clusterable from $\tilde{O}(1/\varepsilon^7)$ to $O(1/\varepsilon^2)$. It provides the first $O(1/\varepsilon^4)$ tester for fixed $k$-clustering and a tight bound of $\Theta(1/\varepsilon)$ for structural balance ($k=2$).

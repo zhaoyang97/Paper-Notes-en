@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26cb688519f3a8fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/towards_safe_reasoning_in_large_reasoning_models_via_corrective_intervention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/towards_safe_reasoning_in_large_reasoning_models_via_corrective_intervention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Safe Reasoning in Large Reasoning Models via Corrective Intervention
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24393](https://arxiv.org/abs/2509.24393)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Safety, Large Reasoning Models (LRM), Preference Optimization, Safety Triggers, Compliance Cues
+**Keywords**: Reasoning Safety, Large Reasoning Models (LRM), Preference Optimization, Safety Triggers, Compliance Cues  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/towards_safe_reasoning_in_large_reasoning_models_via_corrective_intervention/](https://en.papernotes.org/ICLR2026/llm_reasoning/towards_safe_reasoning_in_large_reasoning_models_via_corrective_intervention/)  
 
 ## TL;DR
 This paper reveals that the chain-of-thought (CoT) reasoning of Large Reasoning Models (LRMs) often contains harmful content even when the final answer is safe. It proposes Intervened Preference Optimization (IPO), which corrects unsafe reasoning trajectories by replacing compliance cues with safety triggers to construct preference pairs for alignment. IPO reduces the reasoning harm rate by over 30% across three LRMs without compromising reasoning performance.

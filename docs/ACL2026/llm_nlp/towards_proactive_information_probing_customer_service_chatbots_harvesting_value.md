@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7d898341cdd4f52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/towards_proactive_information_probing_customer_service_chatbots_harvesting_value/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/towards_proactive_information_probing_customer_service_chatbots_harvesting_value/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Proactive Information Probing: Customer Service Chatbots Harvesting Value from Conversation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11077](https://arxiv.org/abs/2604.11077)  
 **Code**: [https://github.com/SCUNLP/PROCHATIP](https://github.com/SCUNLP/PROCHATIP)  
 **Area**: LLM (Other)  
-**Keywords**: Proactive Information Probing, Customer Service Chatbots, Dialogue Policy, Reinforcement Learning, Business Intelligence
+**Keywords**: Proactive Information Probing, Customer Service Chatbots, Dialogue Policy, Reinforcement Learning, Business Intelligence  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/towards_proactive_information_probing_customer_service_chatbots_harvesting_value/](https://en.papernotes.org/ACL2026/llm_nlp/towards_proactive_information_probing_customer_service_chatbots_harvesting_value/)  
 
 ## TL;DR
 

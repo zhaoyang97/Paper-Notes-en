@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c80a037896f611e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn-to-Distance: Distance Learning for Detecting LLM-Generated Text
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c80a037896f611e5
 **Code**: [https://github.com/Mamba413/L2D](https://github.com/Mamba413/L2D)  
 **Area**: AIGC Detection / LLM-Generated Text Detection  
 **Keywords**: rewrite-based detection, distance learning, geometric perspective, rewriting error, zero-shot detection  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/](https://en.papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/)  
 
 ## TL;DR
 This paper explains the effectiveness of "rewrite-based" LLM text detection methods from a geometric projection perspective and proposes L2D. Instead of using fixed distances to measure the difference between original and rewritten text, L2D adaptively **learns a distance function**, achieving an average improvement of 41.5%~75.4% over the strongest baselines across 100+ settings.

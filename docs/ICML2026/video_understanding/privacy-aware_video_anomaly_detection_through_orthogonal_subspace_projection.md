@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a5689802bb81455
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy-Aware Video Anomaly Detection through Orthogonal Subspace Projection
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.08651](https://arxiv.org/abs/2605.08651)  
 **Code**: Not explicitly disclosed by the authors  
 **Area**: Human Understanding / Video Anomaly Detection / Privacy-Preserving Representation Learning  
-**Keywords**: Video Anomaly Detection, Orthogonal Projection, Facial Suppression, Privacy-Aware, Subspace Decoupling
+**Keywords**: Video Anomaly Detection, Orthogonal Projection, Facial Suppression, Privacy-Aware, Subspace Decoupling  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/](https://en.papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/)  
 
 ## TL;DR
 The authors propose OPL (Orthogonal Projection Layer) and an enhanced version G-OPL, which utilize a learnable orthogonal subspace derived from QR decomposition to explicitly project out "task-irrelevant variables" and "facial privacy components" within the video anomaly detection feature space. They introduce four privacy-aware metrics (SSC/ARD/PD/FPD), demonstrating that face prediction accuracy by linear SVM probes significantly decreases while maintaining or even improving VAD AUC.

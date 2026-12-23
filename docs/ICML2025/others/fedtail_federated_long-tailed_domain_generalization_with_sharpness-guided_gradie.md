@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ffb28cdd5b85c90f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/) for clean math rendering, diagrams, and cross-venue search.
+
 # FEDTAIL: Federated Long-Tailed Domain Generalization with Sharpness-Guided Gradient Matching
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08518](https://arxiv.org/abs/2506.08518)  
 **Code**: [https://github.com/sunnyinAI/FedTail](https://github.com/sunnyinAI/FedTail)  
 **Area**: LLM Evaluation  
-**Keywords**: federated learning, Domain Generalization, Long-Tailed, Sharpness-Aware Minimization, Gradient Coherence
+**Keywords**: federated learning, Domain Generalization, Long-Tailed, Sharpness-Aware Minimization, Gradient Coherence  
+**Web**: [https://en.papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/](https://en.papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/)  
 
 ## TL;DR
 FedTAIL proposes a federated domain generalization framework that simultaneously addresses the dual challenges of domain shift and long-tailed class imbalance through three modules: gradient coherence regularization, class-wise sharpness-aware minimization, and curvature-aware dynamic weighting, achieving SOTA performance on multiple benchmarks.

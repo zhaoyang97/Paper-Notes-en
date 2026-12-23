@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 475e2c65574a1094
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEAT: Visual Backdoor Attacks on VLM-based Embodied Agents via Contrastive Trigger Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.27623](https://arxiv.org/abs/2510.27623)  
 **Code**: [https://zqs1943.github.io/BEAT](https://zqs1943.github.io/BEAT)  
 **Area**: Multimodal VLM  
-**Keywords**: backdoor attack, embodied agent, VLM security, contrastive learning, visual trigger
+**Keywords**: backdoor attack, embodied agent, VLM security, contrastive learning, visual trigger  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/](https://en.papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/)  
 
 ## TL;DR
 This paper proposes BEAT, the first visual backdoor attack framework for VLM-driven embodied agents. By using environmental objects (e.g., a knife) as triggers and employing a two-stage training process (SFT + Contrastive Trigger Learning), the framework achieves precise backdoor activation with success rates up to 80% while maintaining normal task performance, revealing a critical security vulnerability in VLM embodied agents.

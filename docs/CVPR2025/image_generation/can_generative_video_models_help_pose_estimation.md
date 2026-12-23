@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f53f78ca384d0130
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/can_generative_video_models_help_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/can_generative_video_models_help_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Generative Video Models Help Pose Estimation?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.16155](https://arxiv.org/abs/2412.16155)  
 **Code**: [https://Inter-Pose.github.io](https://Inter-Pose.github.io) (Project Page)  
 **Area**: Image Generation  
-**Keywords**: Pose Estimation, Video Generative Models, Frame Interpolation, Self-Consistency Score, Low-Overlap Images
+**Keywords**: Pose Estimation, Video Generative Models, Frame Interpolation, Self-Consistency Score, Low-Overlap Images  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/can_generative_video_models_help_pose_estimation/](https://en.papernotes.org/CVPR2025/image_generation/can_generative_video_models_help_pose_estimation/)  
 
 ## TL;DR
 InterPose is proposed, which leverages pre-trained video generative models to "hallucinate" intermediate frames between two images with little or no overlap. Combined with a self-consistency score to select the best video, it consistently improves pose estimation accuracy across four datasets on top of DUSt3R.

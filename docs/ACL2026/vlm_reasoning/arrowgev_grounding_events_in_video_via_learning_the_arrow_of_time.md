@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 911e7b5eff51b979
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArrowGEV: Grounding Events in Video via Learning the Arrow of Time
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.06559](https://arxiv.org/abs/2601.06559)  
 **Code**: [Yes](https://arxiv.org/abs/2601.06559) (Code / Model / Data are all public)  
 **Area**: Video Understanding  
-**Keywords**: Video Event Grounding, Temporal Directionality, Reinforcement Learning, Vision-Language Models, Temporal Understanding
+**Keywords**: Video Event Grounding, Temporal Directionality, Reinforcement Learning, Vision-Language Models, Temporal Understanding  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/](https://en.papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/)  
 
 ## TL;DR
 

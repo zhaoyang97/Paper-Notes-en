@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1e4fca78722f7cf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Map Distillation Without Data
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1e4fca78722f7cf2
 **Code**: [data-free-flow-distill.github.io](https://data-free-flow-distill.github.io) (Project Page)  
 **Area**: Diffusion Models / Model Compression  
 **Keywords**: Flow map distillation, data-free distillation, one-step generation, predictor-corrector, diffusion acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/](https://en.papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/)  
 
 ## TL;DR
 Conventional methods for distilling pretrained flow/diffusion teachers into "one-step" flow maps require sampling from external datasets, which this paper identifies as causing **Teacher-Data Mismatch** (where the data distribution differs from the teacher's true generation distribution). This work proposes sampling **exclusively from the prior noise** and using a "predictor-corrector" dual objective to keep the student on the teacher's vector field. This approach achieves FID scores of 1.45 and 1.49 on ImageNet 256/512 with a 1-NFE student, outperforming all data-based distillation baselines.

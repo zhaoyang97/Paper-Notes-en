@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: bb3b53fe6cadcf03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CYPHERTURN: A Multi-Turn Benchmark for Conversational Text-to-Cypher Evaluation and the Autonomy Divergence
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1186/)  
 **Code**: [https://github.com/BarryQ/CypherTurn](https://github.com/BarryQ/CypherTurn)  
 **Area**: LLM Reasoning  
-**Keywords**: Knowledge Graph Reasoning, Multi-Turn Benchmark, Text-to-Cypher, Agentic Evaluation, Autonomy Divergence
+**Keywords**: Knowledge Graph Reasoning, Multi-Turn Benchmark, Text-to-Cypher, Agentic Evaluation, Autonomy Divergence  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/](https://en.papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/)  
 
 ## TL;DR
 Introduces CYPHERTURN, the first multi-turn conversational Text-to-Cypher benchmark comprising 721 sessions and 5,927 turns across 7 knowledge graphs, revealing the "Autonomy Divergence" phenomenon where frontier model rankings reorder under autonomous operation due to cascading error management.

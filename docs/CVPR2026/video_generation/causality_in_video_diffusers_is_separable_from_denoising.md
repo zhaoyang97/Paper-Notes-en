@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2efef458f293ac1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causality in Video Diffusers is Separable from Denoising
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_Causality_in_Video_Diffusers_is_Separable_from_Denoising_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Autoregressive Video Diffusion, Causal Attention, Temporal Reasoning Decoupling, Encoder-Decoder, Inference Acceleration
+**Keywords**: Autoregressive Video Diffusion, Causal Attention, Temporal Reasoning Decoupling, Encoder-Decoder, Inference Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/](https://en.papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/)  
 
 ## TL;DR
 The authors discover through probing experiments that "temporal causal reasoning" and "step-wise denoising" in autoregressive video diffusion models are separable. Shallow layers exhibit high redundancy across denoising steps, while deep layers primarily perform intra-frame rendering. Based on this, the SCD architecture is proposed: a causal Transformer encoder performing temporal reasoning once per frame, and a lightweight frame-wise diffusion decoder for multi-step rendering. This reduces per-frame latency by 2–4$\times$ while maintaining generation quality.

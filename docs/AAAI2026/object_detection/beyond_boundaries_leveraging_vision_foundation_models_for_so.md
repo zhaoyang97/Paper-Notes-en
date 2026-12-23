@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23f3d8b5f025331a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Boundaries: Leveraging Vision Foundation Models for Source-Free Object Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07301](https://arxiv.org/abs/2511.07301)  
 **Code**: [https://github.com/HuizaiVictorYao/VFM_SFOD](https://github.com/HuizaiVictorYao/VFM_SFOD)  
 **Area**: Object Detection
-**Keywords**: Source-Free Object Detection, Vision Foundation Models, DINOv2, Grounding DINO, Pseudo-label Fusion
+**Keywords**: Source-Free Object Detection, Vision Foundation Models, DINOv2, Grounding DINO, Pseudo-label Fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/](https://en.papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/)  
 
 ## TL;DR
 This paper proposes a framework leveraging VFMs (DINOv2 + Grounding DINO) to enhance Source-Free Object Detection (SFOD) via three modules: Patch-weighted Global Feature Alignment (PGFA), Prototype-based Instance Feature Alignment (PIFA), and Dual-source Enhanced Pseudo-label Fusion (DEPF). The method achieves state-of-the-art results on 6 cross-domain detection benchmarks, e.g., 47.1% mAP on Cityscapes→Foggy Cityscapes (+3.5% over DRU) and 67.4% AP on Sim10k→Cityscapes (+8.7% over DRU).

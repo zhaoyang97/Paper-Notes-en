@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 606f242e74b2e428
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_bounds_for_gaussian_process_upper_confidence_bound_in_bayesian_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_bounds_for_gaussian_process_upper_confidence_bound_in_bayesian_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Regret Bounds for GP-UCB in Bayesian Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01393](https://arxiv.org/abs/2506.01393)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Bayesian optimization, GP-UCB, regret bound, information gain, Gaussian process
+**Keywords**: Bayesian optimization, GP-UCB, regret bound, information gain, Gaussian process  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_bounds_for_gaussian_process_upper_confidence_bound_in_bayesian_o/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_bounds_for_gaussian_process_upper_confidence_bound_in_bayesian_o/)  
 
 ## TL;DR
 This paper proves that GP-UCB achieves $\widetilde{O}(\sqrt{T})$ high-probability regret under the Bayesian setting (when the Matérn kernel satisfies a smoothness condition) and $O(\sqrt{T \ln^2 T})$ for the SE kernel, closing the gap between existing upper bounds for GP-UCB and the optimal upper bounds.

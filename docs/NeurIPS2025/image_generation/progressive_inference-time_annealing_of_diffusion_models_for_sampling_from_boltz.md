@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e36fddc0843fe27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/progressive_inference-time_annealing_of_diffusion_models_for_sampling_from_boltz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/progressive_inference-time_annealing_of_diffusion_models_for_sampling_from_boltz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Inference-Time Annealing of Diffusion Models for Sampling from Boltzmann Densities
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.16471](https://arxiv.org/abs/2506.16471)  
 **Code**: [GitHub](https://github.com/taraak/pita)  
 **Area**: Diffusion Models / Sampling / Molecular Simulation
-**Keywords**: Boltzmann Sampling, Temperature Annealing, Feynman-Kac, Diffusion Models, Molecular Conformation
+**Keywords**: Boltzmann Sampling, Temperature Annealing, Feynman-Kac, Diffusion Models, Molecular Conformation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/progressive_inference-time_annealing_of_diffusion_models_for_sampling_from_boltz/](https://en.papernotes.org/NeurIPS2025/image_generation/progressive_inference-time_annealing_of_diffusion_models_for_sampling_from_boltz/)  
 
 ## TL;DR
 

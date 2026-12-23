@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91d09c4d472212c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # TESO: Online Tracking of Essential Matrix by Stochastic Optimization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.19420](https://arxiv.org/abs/2604.19420)  
 **Code**: https://github.com/moravecj/teso (Available)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Essential Matrix, Online Stereo Calibration, Kernel Correlation, Stochastic Optimization, Epipolar Geometry
+**Keywords**: Essential Matrix, Online Stereo Calibration, Kernel Correlation, Stochastic Optimization, Epipolar Geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/](https://en.papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/)  
 
 ## TL;DR
 TESO models the online extrinsic calibration of stereo cameras as "adaptive stochastic optimization of a robust kernelized epipolar error on the essential matrix manifold." Without any training data and with only two hyperparameters, it tracks camera calibration drifts in real-time with 0.12°-level accuracy, achieving single-frame optimization precision comparable to neural-network-based methods.

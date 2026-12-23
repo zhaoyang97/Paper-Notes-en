@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94a9e7048c2d6ada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/responsible_visual_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/responsible_visual_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Responsible Visual Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.05580](https://arxiv.org/abs/2404.05580)  
 **Code**: Yes  
 **Area**: Object Detection  
-**Keywords**: Responsible Visual Editing, Harmful Image Conversion, Cognitive Editor, Multimodal Large Language Models (MLLMs), Safe AI
+**Keywords**: Responsible Visual Editing, Harmful Image Conversion, Cognitive Editor, Multimodal Large Language Models (MLLMs), Safe AI  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/responsible_visual_editing/](https://en.papernotes.org/ECCV2024/object_detection/responsible_visual_editing/)  
 
 ## TL;DR
 

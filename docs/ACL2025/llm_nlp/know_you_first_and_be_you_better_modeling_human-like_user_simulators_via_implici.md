@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e5bda6a1b4a65ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/) for clean math rendering, diagrams, and cross-venue search.
+
 # Know You First and Be You Better: Modeling Human-Like User Simulators via Implicit Profiles
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.18968](https://arxiv.org/abs/2502.18968)  
 **Code**: [Available](https://github.com/wangkevin02/USP)  
 **Area**: LLM (Other)  
-**Keywords**: User Simulator, Implicit Profiles, Cycle Consistency, Reinforcement Learning, Multi-turn Dialogue
+**Keywords**: User Simulator, Implicit Profiles, Cycle Consistency, Reinforcement Learning, Multi-turn Dialogue  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/](https://en.papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/)  
 
 ## TL;DR
 

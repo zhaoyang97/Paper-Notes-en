@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ab6acc802d6d87fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Achieving Approximate Symmetry Is Exponentially Easier than Exact Symmetry
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ncOJYFcleS](https://openreview.net/forum?id=ncOJYFcleS)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Geometric Machine Learning  
-**Keywords**: Approximate symmetry, averaging complexity, group representation theory, equivariant learning, Fourier analysis
+**Keywords**: Approximate symmetry, averaging complexity, group representation theory, equivariant learning, Fourier analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/](https://en.papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/)  
 
 ## TL;DR
 This paper defines a quantifiable cost for "forcing model symmetry"—**averaging complexity**—and proves an exponential separation: under standard conditions, forcing **exact symmetry** requires a number of queries linear in the group size $|G|$, while forcing **approximate symmetry** requires only logarithmic queries $O(\log|G|/\varepsilon)$. This provides the first theoretical explanation for "why approximate symmetry is often more cost-effective than exact symmetry in practice."

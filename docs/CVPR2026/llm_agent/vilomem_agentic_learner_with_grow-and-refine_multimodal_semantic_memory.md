@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d60c292b1d1c1edb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViLoMem: Agentic Learner with Grow-and-Refine Multimodal Semantic Memory
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bo_ViLoMem_Agentic_Learner_with_Grow-and-Refine_Multimodal_Semantic_Memory_CVPR_2026_paper.html)  
 **Code**: Project Page https://weihao-bo.github.io/ViLoMeo-page/ (Repository not explicitly open-sourced)  
 **Area**: Agent / Multimodal Memory  
-**Keywords**: Multimodal Memory, Agent Self-Improvement, Visual Perception Errors, Grow-and-Refine, Lifelong Learning
+**Keywords**: Multimodal Memory, Agent Self-Improvement, Visual Perception Errors, Grow-and-Refine, Lifelong Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/](https://en.papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/)  
 
 ## TL;DR
 ViLoMem equips Multimodal Large Language Models (MLLMs) with a "visual stream + logic stream" dual-channel semantic memory. This allows the agent, upon failing a task, to **attribute, store, and retrieve** perception errors and reasoning errors separately. By using a grow-and-refine incremental update strategy to avoid forgetting, it consistently improves pass@1 across six multimodal reasoning benchmarks and significantly reduces repetitive mistakes.

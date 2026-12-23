@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 657aedac739a88b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Comprehensive Information-Decomposition Analysis of Large Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 657aedac739a88b6
 **Code**: [https://github.com/RiiShin/pid-lvlm-analysis](https://github.com/RiiShin/pid-lvlm-analysis)  
 **Area**: Interpretability / Multimodal Large Model Analysis  
 **Keywords**: Partial Information Decomposition (PID), Large Vision-Language Models (LVLM), Synergy, Multimodal Fusion, Information Theory, logit lens  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/](https://en.papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/)  
 
 ## TL;DR
 This work pioneeringly uses Partial Information Decomposition (PID) to decompose the "decision-relevant information" of LVLMs into four non-negative atoms: redundant, unique visual, unique language, and synergistic. It constructs a model-agnostic estimation pipeline to quantitatively characterize whether LVLMs rely on genuine cross-modal fusion or language priors across 26 models and 4 datasets from three dimensions: "breadth, depth, and time."

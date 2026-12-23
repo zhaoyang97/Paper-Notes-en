@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: eae308b07c180404
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/adaptive_detoxification_safeguarding_general_capabilities_of_llms_through_toxici/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/adaptive_detoxification_safeguarding_general_capabilities_of_llms_through_toxici/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToxEdit: Adaptive Detoxification Safeguarding General Capabilities of LLMs through Toxicity-Aware Knowledge Editing
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22298](https://arxiv.org/abs/2505.22298)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: LLM Detoxification, Knowledge Editing, Over-editing, Adaptive Routing, Toxicity Detection
+**Keywords**: LLM Detoxification, Knowledge Editing, Over-editing, Adaptive Routing, Toxicity Detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/adaptive_detoxification_safeguarding_general_capabilities_of_llms_through_toxici/](https://en.papernotes.org/ACL2025/llm_nlp/adaptive_detoxification_safeguarding_general_capabilities_of_llms_through_toxici/)  
 
 ## TL;DR
 

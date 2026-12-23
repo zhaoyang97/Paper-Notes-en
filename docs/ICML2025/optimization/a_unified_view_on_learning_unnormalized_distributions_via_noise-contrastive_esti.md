@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0bc299bc29260ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified View on Learning Unnormalized Distributions via Noise-Contrastive Estimation
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.18209](https://arxiv.org/abs/2409.18209)  
 **Code**: None  
 **Area**: Optimization / Statistical Estimation  
-**Keywords**: noise-contrastive estimation, unnormalized distributions, energy-based models, exponential families, convergence rates
+**Keywords**: noise-contrastive estimation, unnormalized distributions, energy-based models, exponential families, convergence rates  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/](https://en.papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/)  
 
 ## TL;DR
 Proposes two estimator families, alpha-CentNCE and f-CondNCE, based on f-NCE, to unify methods for learning unnormalized distributions (such as MLE, MC-MLE, GlobalGISO, pseudo-likelihood, and ISO), corrects the misleading connection between CondNCE and score matching, and establishes the first finite-sample convergence guarantees for bounded exponential families.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9c14dd84206dce5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/geoarena_evaluating_open-world_geographic_reasoning_in_large_vision-language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/geoarena_evaluating_open-world_geographic_reasoning_in_large_vision-language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoArena: Evaluating Open-World Geographic Reasoning in Large Vision-Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.04334](https://arxiv.org/abs/2509.04334)  
 **Code**: https://github.com/Applied-Machine-Learning-Lab/ACL2026_GeoArena  
 **Area**: Multimodal VLM / Geographic Reasoning / Evaluation Benchmark  
-**Keywords**: Geographic Reasoning, LVLM Evaluation, Human Preference, Bradley-Terry, Open-world
+**Keywords**: Geographic Reasoning, LVLM Evaluation, Human Preference, Bradley-Terry, Open-world  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/geoarena_evaluating_open-world_geographic_reasoning_in_large_vision-language_mod/](https://en.papernotes.org/ACL2026/vlm_reasoning/geoarena_evaluating_open-world_geographic_reasoning_in_large_vision-language_mod/)  
 
 ## TL;DR
 Ours proposes **GeoArena**, a "dynamic, label-free, process-oriented" evaluation platform for open-world geographic reasoning in LVLMs. It reformulates geographic localization assessment under in-the-wild images into a pairwise reasoning alignment task, ranking 17 frontier LVLMs using human preferences and Bradley-Terry scores, achieving a 78% expert-crowdsource agreement rate.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f4f14e96c6a2e17d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformers Learn Latent Mixture Models In-Context via Mirror Descent
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SHidELLSVt](https://openreview.net/forum?id=SHidELLSVt)  
 **Code**: None  
 **Area**: Learning Theory / In-Context Learning / Mechanistic Interpretability  
-**Keywords**: in-context learning, mirror descent, mixture of transition distributions, attention mechanism, latent variable inference
+**Keywords**: in-context learning, mirror descent, mixture of transition distributions, attention mechanism, latent variable inference  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/](https://en.papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/)  
 
 ## TL;DR
 This paper proposes an in-context learning task based on the "Mixture of Transition Distributions (MTD)," requiring a transformer to infer the causal importance (mixture weight $\lambda$) of each historical token within the context. The authors provide an explicit construction of a three-layer disentangled transformer and prove that it **precisely implements one-step Mirror Descent (MD)**, with this one-step estimator being a first-order approximation of the Bayes-optimal predictor. Transformers trained from scratch align closely with this construction in terms of predictive distributions, attention patterns, and learned transition matrices.

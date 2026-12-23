@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86514f0622061cdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # PyramidalWan: On Making Pretrained Video Model Pyramidal for Efficient Inference
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Korzhenkov_PyramidalWan_On_Making_Pretrained_Video_Model_Pyramidal_for_Efficient_Inference_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://qualcomm-ai-research.github.io/PyramidalWan)  
 **Area**: Model Compression / Video Diffusion Acceleration  
-**Keywords**: Video Diffusion, Pyramidal Flow Matching, Step Distillation, DMD, Efficient Inference
+**Keywords**: Video Diffusion, Pyramidal Flow Matching, Step Distillation, DMD, Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/](https://en.papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/)  
 
 ## TL;DR
 An **already pretrained** video diffusion model (Wan2.1-1.3B) is converted into a "pyramidal" model via extremely low-cost fine-tuning—where high-noise stages are computed at low resolutions and low-noise stages at high resolutions—slashing inference FLOPs by ~78% with almost no drop in visual quality. On top of this, customized step distillation (DMD / adversarial) designed for the pyramidal structure enables generation with only 1 step run at the target resolution and a few steps at other stages, achieving both generation speed and visual quality close to the expensive baseline.

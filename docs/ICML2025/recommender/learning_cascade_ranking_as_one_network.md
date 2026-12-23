@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 068f111c022097f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/learning_cascade_ranking_as_one_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/learning_cascade_ranking_as_one_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # LCRON: Learning Cascade Ranking as One Network
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.09492](https://arxiv.org/abs/2503.09492)  
 **Code**: None  
 **Area**: Recommender Systems / Cascade Ranking  
-**Keywords**: Cascade Ranking, End-to-End Training, Differentiable Ranking, Survival Probability, Surrogate Loss, Multi-stage Collaboration
+**Keywords**: Cascade Ranking, End-to-End Training, Differentiable Ranking, Survival Probability, Surrogate Loss, Multi-stage Collaboration  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/learning_cascade_ranking_as_one_network/](https://en.papernotes.org/ICML2025/recommender/learning_cascade_ranking_as_one_network/)  
 
 ## TL;DR
 

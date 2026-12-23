@@ -14,12 +14,16 @@ date: 2026-11-05
 content_hash: eb5fda43cb8bd138
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI Psychosis: Does Conversational AI Amplify Delusion-Related Language?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.20/)  
 **Area**: LLM (Other)  
-**Keywords**: Dialogue Systems, Delusion Amplification, User Simulator, State-Aware Intervention, Multi-Turn Interaction
+**Keywords**: Dialogue Systems, Delusion Amplification, User Simulator, State-Aware Intervention, Multi-Turn Interaction  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/](https://en.papernotes.org/EMNLP2026/llm_nlp/ai_psychosis_does_conversational_ai_amplify_delusion_related_language/)  
 
 ## TL;DR
 

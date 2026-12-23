@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: e991e5a98e5e3ef6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/meme_multi_entity_evolving_memory_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/meme_multi_entity_evolving_memory_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEME: Multi-entity & Evolving Memory Evaluation
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: e991e5a98e5e3ef6
 **Code**: [https://github.com/seokwonjung-jay/meme-eval](https://github.com/seokwonjung-jay/meme-eval)  
 **Area**: LLM Agent  
 **Keywords**: Memory Benchmark, Dependency Reasoning, Cascade Updates, Absence Reasoning, LLM Agent Memory  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/meme_multi_entity_evolving_memory_evaluation/](https://en.papernotes.org/NeurIPS2026/llm_agent/meme_multi_entity_evolving_memory_evaluation/)  
 
 ## TL;DR
 

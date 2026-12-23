@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caed68afc7ef3f2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/sat-hmr_real-time_multi-person_3d_mesh_estimation_via_scale-adaptive_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/sat-hmr_real-time_multi-person_3d_mesh_estimation_via_scale-adaptive_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAT-HMR: Real-Time Multi-Person 3D Mesh Estimation via Scale-Adaptive Tokens
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19824](https://arxiv.org/abs/2411.19824)  
 **Code**: [Project Page](https://ChiSu001.github.io/SAT-HMR/)  
 **Area**: Human Understanding  
-**Keywords**: Multi-Person 3D Mesh Estimation, Scale-Adaptive, Efficient ViT, DETR, Real-Time Inference
+**Keywords**: Multi-Person 3D Mesh Estimation, Scale-Adaptive, Efficient ViT, DETR, Real-Time Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/sat-hmr_real-time_multi-person_3d_mesh_estimation_via_scale-adaptive_tokens/](https://en.papernotes.org/CVPR2025/human_understanding/sat-hmr_real-time_multi-person_3d_mesh_estimation_via_scale-adaptive_tokens/)  
 
 ## TL;DR
 

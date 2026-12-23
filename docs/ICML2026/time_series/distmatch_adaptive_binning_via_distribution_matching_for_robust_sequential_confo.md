@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1259b071c2d9f6d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/distmatch_adaptive_binning_via_distribution_matching_for_robust_sequential_confo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/distmatch_adaptive_binning_via_distribution_matching_for_robust_sequential_confo/) for clean math rendering, diagrams, and cross-venue search.
+
 # DistMatch: Adaptive Binning via Distribution Matching for Robust Sequential Conformal
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00690](https://arxiv.org/abs/2606.00690)  
 **Code**: TBD  
 **Area**: Time Series / Uncertainty Quantification / Conformal Prediction  
-**Keywords**: Sequential Conformal Prediction, Distribution Shift, Kolmogorov-Smirnov, Adaptive Binning
+**Keywords**: Sequential Conformal Prediction, Distribution Shift, Kolmogorov-Smirnov, Adaptive Binning  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/distmatch_adaptive_binning_via_distribution_matching_for_robust_sequential_confo/](https://en.papernotes.org/ICML2026/time_series/distmatch_adaptive_binning_via_distribution_matching_for_robust_sequential_confo/)  
 
 ## TL;DR
 DistMatch proposes a recursive binning method based on **KS statistics**—by grouping residuals into approximately exchangeable leaf nodes, it **discards weight reassignment**, providing effective conformal prediction intervals under distribution shift. It achieves the smallest interval widths across five datasets while maintaining valid coverage.

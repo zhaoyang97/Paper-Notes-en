@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39682fcf314b6995
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/towards_generalizable_scene_change_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/towards_generalizable_scene_change_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Generalizable Scene Change Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.06214](https://arxiv.org/abs/2409.06214)  
 **Code**: Yes (mentioned in paper)  
 **Area**: Image Segmentation / Change Detection  
-**Keywords**: Scene Change Detection, Zero-Shot, SAM, Generalization Ability, Temporal Consistency
+**Keywords**: Scene Change Detection, Zero-Shot, SAM, Generalization Ability, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/towards_generalizable_scene_change_detection/](https://en.papernotes.org/CVPR2025/segmentation/towards_generalizable_scene_change_detection/)  
 
 ## TL;DR
 

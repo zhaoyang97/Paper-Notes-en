@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cf2852852da1a54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRGS: Efficient Per-Gaussian Motion Reasoning for Streamable Dynamic 3D Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_MoRGS_Efficient_Per-Gaussian_Motion_Reasoning_for_Streamable_Dynamic_3D_Scenes_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Online 4D Reconstruction, Gaussian Splatting, Per-Gaussian Motion, Optical Flow Supervision, Streaming Reconstruction
+**Keywords**: Online 4D Reconstruction, Gaussian Splatting, Per-Gaussian Motion, Optical Flow Supervision, Streaming Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/](https://en.papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/)  
 
 ## TL;DR
 In the context of online 3DGS reconstruction for streaming dynamic scenes, MoRGS explicitly supervises "per-Gaussian motion" using sparse key-view optical flow. It overlays a learnable per-Gaussian motion offset field to correct view inconsistencies in sparse flow and utilizes per-Gaussian motion confidence to apply residual updates only to truly moving Gaussians. This approach achieves state-of-the-art (SOTA) rendering quality and motion fidelity for online methods while maintaining low streaming latency.

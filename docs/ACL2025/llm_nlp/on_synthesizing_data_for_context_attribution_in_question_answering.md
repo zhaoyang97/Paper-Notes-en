@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6a766034673cbbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/on_synthesizing_data_for_context_attribution_in_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/on_synthesizing_data_for_context_attribution_in_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Synthesizing Data for Context Attribution in Question Answering
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.05317](https://arxiv.org/abs/2504.05317)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Context Attribution, Question Answering, Synthetic Data, LLM Fine-tuning, Hallucination Detection
+**Keywords**: Context Attribution, Question Answering, Synthetic Data, LLM Fine-tuning, Hallucination Detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/on_synthesizing_data_for_context_attribution_in_question_answering/](https://en.papernotes.org/ACL2025/llm_nlp/on_synthesizing_data_for_context_attribution_in_question_answering/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20193baacd27ba20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/animalclue_recognizing_animals_by_their_traces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/animalclue_recognizing_animals_by_their_traces/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnimalClue: Recognizing Animals by their Traces
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20240](https://arxiv.org/abs/2507.20240)  
 **Code**: [https://dahlian00.github.io/AnimalCluePage/](https://dahlian00.github.io/AnimalCluePage/)  
 **Area**: Segmentation / Object Detection / Image Classification
-**Keywords**: animal trace recognition, wildlife conservation, indirect evidence, dataset, instance segmentation
+**Keywords**: animal trace recognition, wildlife conservation, indirect evidence, dataset, instance segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/animalclue_recognizing_animals_by_their_traces/](https://en.papernotes.org/ICCV2025/segmentation/animalclue_recognizing_animals_by_their_traces/)  
 
 ## TL;DR
 

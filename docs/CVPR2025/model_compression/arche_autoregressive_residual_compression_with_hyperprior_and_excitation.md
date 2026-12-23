@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86ad8937382765ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARCHE: Autoregressive Residual Compression with Hyperprior and Excitation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10188](https://arxiv.org/abs/2603.10188)  
 **Code**: [sof-il/ARCHE](https://github.com/sof-il/ARCHE)  
 **Area**: Model Compression / Learned Image Compression  
-**Keywords**: Learned Image Compression, Autoregressive Entropy Models, Hyperprior, Squeeze-and-Excitation, Residual Prediction
+**Keywords**: Learned Image Compression, Autoregressive Entropy Models, Hyperprior, Squeeze-and-Excitation, Residual Prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/](https://en.papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/)  
 
 ## TL;DR
 

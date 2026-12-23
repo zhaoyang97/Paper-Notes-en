@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cec3f6a72eba2eed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Inverse Rendering with Interpretable Basis BRDFs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17994](https://arxiv.org/abs/2411.17994)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: inverse rendering, BRDF, differentiable rendering, material estimation, physically-based
+**Keywords**: inverse rendering, BRDF, differentiable rendering, material estimation, physically-based  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/](https://en.papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/)  
 
 ## TL;DR
 Proposes a differentiable inverse rendering method based on interpretable basis BRDFs, decomposing materials into combinations of physically meaningful basis functions to achieve interpretable material estimation.

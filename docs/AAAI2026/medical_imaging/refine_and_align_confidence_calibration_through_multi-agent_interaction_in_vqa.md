@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dc42fa7ad408d463
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/refine_and_align_confidence_calibration_through_multi-agent_interaction_in_vqa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/refine_and_align_confidence_calibration_through_multi-agent_interaction_in_vqa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refine and Align: Confidence Calibration through Multi-Agent Interaction in VQA
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11169](https://arxiv.org/abs/2511.11169)  
 **Code**: [ayushp88/AgenticCalibration](https://github.com/ayushp88/AgenticCalibration)  
 **Area**: Medical Imaging / Visual Question Answering
-**Keywords**: VQA, confidence calibration, multi-agent debate, vision-language models, AlignCal loss, medical image question answering
+**Keywords**: VQA, confidence calibration, multi-agent debate, vision-language models, AlignCal loss, medical image question answering  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/refine_and_align_confidence_calibration_through_multi-agent_interaction_in_vqa/](https://en.papernotes.org/AAAI2026/medical_imaging/refine_and_align_confidence_calibration_through_multi-agent_interaction_in_vqa/)  
 
 ## TL;DR
 

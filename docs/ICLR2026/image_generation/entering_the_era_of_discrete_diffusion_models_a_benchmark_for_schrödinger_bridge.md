@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f5e014cb69336d92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entering the Era of Discrete Diffusion Models: A Benchmark for Schrödinger Bridges and Entropic Optimal Transport
 
 **Conference**: ICLR 2026  
 **Code**: [gregkseno/catsbench](https://github.com/gregkseno/catsbench)  
 **Area**: Discrete Diffusion / Optimal Transport  
-**Keywords**: Discrete Schrödinger Bridge, Entropic Optimal Transport, Discrete Diffusion Models, Benchmarking, CP Tensor Decomposition
+**Keywords**: Discrete Schrödinger Bridge, Entropic Optimal Transport, Discrete Diffusion Models, Benchmarking, CP Tensor Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/](https://en.papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/)  
 
 ## TL;DR
 

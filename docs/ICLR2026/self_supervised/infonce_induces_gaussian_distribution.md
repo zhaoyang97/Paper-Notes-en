@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3364b803c69b90a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoNCE Induces Gaussian Distribution
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2602.24012](https://arxiv.org/abs/2602.24012)  
 **Code**: None  
 **Area**: Self-Supervised Learning / Contrastive Learning / Theoretical Analysis  
-**Keywords**: InfoNCE, contrastive learning, Gaussian distribution, uniformity, representation learning
+**Keywords**: InfoNCE, contrastive learning, Gaussian distribution, uniformity, representation learning  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/](https://en.papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/)  
 
 ## TL;DR
 This paper theoretically demonstrates that the InfoNCE loss induces representations to converge toward a Gaussian distribution through two complementary mechanisms: an empirical idealization path (alignment + spherical uniformity → Gaussian) and a regularized path (vanishing regularization → isotropic Gaussian). These findings are validated using synthetic data and CIFAR-10.

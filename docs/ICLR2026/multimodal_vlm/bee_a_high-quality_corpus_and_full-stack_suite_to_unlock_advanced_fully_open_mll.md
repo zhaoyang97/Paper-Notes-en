@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67d4da2106c13d4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bee: A High-Quality Corpus and Full-Stack Suite to Unlock Advanced Fully Open MLLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IVluwK8q9q](https://openreview.net/forum?id=IVluwK8q9q)  
 **Code**: https://open-bee.github.io (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Fully Open-Source MLLM, SFT Data, Chain-of-Thought, Data Curation Pipeline, Data Quality
+**Keywords**: Fully Open-Source MLLM, SFT Data, Chain-of-Thought, Data Curation Pipeline, Data Quality  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/](https://en.papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/)  
 
 ## TL;DR
 Addressing the pain points of "poor SFT data quality and lack of complex reasoning data" in fully open-source multimodal large models, this paper utilizes an automated data curation pipeline (HoneyPipe) to clean and enrich approximately 24 million raw image-text pairs into Honey-Data-15M, a high-quality dataset of 15 million samples with dual-layer CoT. By training on this dataset, the Bee-8B model achieves new SOTA among fully open-source MLLMs, matching or even surpassing the semi-open InternVL3.5-8B on several reasoning benchmarks.

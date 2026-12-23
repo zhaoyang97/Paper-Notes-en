@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f443c7843b096cdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Data-Knowledge Alignment in Genetic Perturbation Prediction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CxLaZWbUjc](https://openreview.net/forum?id=CxLaZWbUjc)  
 **Code**: TBD  
 **Area**: Computational Biology / Neuro-symbolic Learning / Interpretable Machine Learning  
-**Keywords**: Genetic Perturbation Prediction, Abductive Learning, Neuro-symbolic Alignment, Gene Regulatory Networks, Knowledge Refinement
+**Keywords**: Genetic Perturbation Prediction, Abductive Learning, Neuro-symbolic Alignment, Gene Regulatory Networks, Knowledge Refinement  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/](https://en.papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/)  
 
 ## TL;DR
 ALIGNED integrates data-driven neural networks with expert-curated gene regulatory knowledge within an Abductive Learning (ABL) framework. It utilizes a gradient-free adapter to decide whether to trust data or knowledge on a per-gene basis and subsequently refines the regulatory knowledge base using predictions. It achieves the highest "Balanced Consistency" across several large-scale perturbation datasets and re-discovers biologically meaningful regulatory relationships.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1822efe6a6b32ea9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Self-Refine: A Pixel-Guided Paradigm for Accurate Chart Parsing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RI0oNr1b0y](https://openreview.net/forum?id=RI0oNr1b0y)  
 **Code**: https://github.com/InternLM/VSR  
 **Area**: Multimodal VLM  
-**Keywords**: Chart Parsing, Visual Self-Refine, Pixel-level Localization, Visual Feedback, Visual Perception
+**Keywords**: Chart Parsing, Visual Self-Refine, Pixel-level Localization, Visual Feedback, Visual Perception  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/)  
 
 ## TL;DR
 Addressing the issues of missing points, misalignment, and hallucinations in vision-intensive chart parsing, this paper proposes the "Visual Self-Refine" (VSR) paradigm. The model first outputs pixel-level coordinates, visualizes these marks back onto the image for iterative error correction, and finally uses verified coordinates as "finger anchors" to parse numerical values. A 3B model outperforms Gemini-2.5-Pro on the self-constructed, high-difficulty ChartP-Bench.

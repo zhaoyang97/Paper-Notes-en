@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13bf4e91dcd83334
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/towards_gui_agents_vision-language_diffusion_models_for_gui_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/towards_gui_agents_vision-language_diffusion_models_for_gui_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards GUI Agents: Vision-Language Diffusion Models for GUI Grounding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26211](https://arxiv.org/abs/2603.26211)  
 **Code**: None  
 **Area**: GUI Agent / Vision-Language Models  
-**Keywords**: GUI Grounding, Discrete Diffusion Models, LLaDA-V, Mixed Masking, UI Understanding
+**Keywords**: GUI Grounding, Discrete Diffusion Models, LLaDA-V, Mixed Masking, UI Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/towards_gui_agents_vision-language_diffusion_models_for_gui_grounding/](https://en.papernotes.org/CVPR2026/llm_agent/towards_gui_agents_vision-language_diffusion_models_for_gui_grounding/)  
 
 ## TL;DR
 

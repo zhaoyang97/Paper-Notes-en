@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b59412f86bddeb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompting Language-Informed Distribution for Compositional Zero-Shot Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2305.14428](https://arxiv.org/abs/2305.14428)  
 **Code**: [https://github.com/Cogito2012/PLID](https://github.com/Cogito2012/PLID)  
 **Area**: LLM Pre-training  
-**Keywords**: Compositional Zero-Shot Learning, CLIP, LLM, Distribution Prompting, Primitive Decomposition
+**Keywords**: Compositional Zero-Shot Learning, CLIP, LLM, Distribution Prompting, Primitive Decomposition  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/](https://en.papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b77dda6d9cb80c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Visual Illusion Depth Estimation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13061](https://arxiv.org/abs/2505.13061)  
 **Code**: [GitHub](https://github.com/YaoChengTang/3D-Visual-Illusion-Depth-Estimation)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: 3D visual illusion, depth estimation, monocular-stereo fusion, vision-language model, Flow Matching
+**Keywords**: 3D visual illusion, depth estimation, monocular-stereo fusion, vision-language model, Flow Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/](https://en.papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/)  
 
 ## TL;DR
 This paper reveals that 3D visual illusions (e.g., wall paintings, screen replays, mirror reflections) severely mislead existing state-of-the-art monocular and stereo depth estimation methods. The authors construct a large-scale dataset comprising approximately 3k scenes and 200k images, and propose a VLM-driven monocular-stereo adaptive fusion framework that achieves state-of-the-art performance across diverse illusion scenarios.

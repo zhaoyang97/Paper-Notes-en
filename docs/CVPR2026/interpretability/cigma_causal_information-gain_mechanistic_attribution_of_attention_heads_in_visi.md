@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b3c59b4ee2d1311
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # CIGMA: Causal Information-Gain Mechanistic Attribution of Attention Heads in Vision Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maliha_CIGMA_Causal_Information-Gain_Mechanistic_Attribution_of_Attention_Heads_in_Vision_CVPR_2026_paper.html)  
 **Code**: https://github.com/MaishaMaliha1/CIGMA.git  
 **Area**: Mechanistic Interpretability / Attention Head Attribution  
-**Keywords**: Attention Head Attribution, Spurious Correlation, Information Gain, Causal Intervention, Training-free Pruning
+**Keywords**: Attention Head Attribution, Spurious Correlation, Information Gain, Causal Intervention, Training-free Pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/](https://en.papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/)  
 
 ## TL;DR
 CIGMA quantifies the contribution of each attention head to background shortcuts using two counterfactual edits (masking foreground/background). By ranking heads according to causal information gain and surgically zeroing out the top-K "spurious heads," ViT/VLM models are encouraged to shift attention from the background to foreground objects without requiring training. This leads to classification accuracy gains of 7.6–24.8 percentage points and an approximately 83% reduction in background dependency.

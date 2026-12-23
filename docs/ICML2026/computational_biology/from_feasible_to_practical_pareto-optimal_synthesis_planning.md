@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 94e164175b5d5618
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Feasible to Practical: Pareto-Optimal Synthesis Planning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29113](https://arxiv.org/abs/2605.29113)  
 **Code**: To be confirmed  
 **Area**: Optimization / Chemical Synthesis Planning / Multi-objective Search  
-**Keywords**: Multi-objective search, Pareto optimization, Synthesis planning, MCTS
+**Keywords**: Multi-objective search, Pareto optimization, Synthesis planning, MCTS  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/](https://en.papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/)  
 
 ## TL;DR
 PareSP utilizes **multi-objective MCTS search** to jointly optimize synthesis pathway **cost / time / feasibility / environmental impact**—identifying the complete Pareto front rather than a single "optimal" path. On USPTO and ASKCOS benchmarks, it achieves a 23% reduction in cost and a 35% reduction in time compared to single-objective methods, while maintaining $\ge 95\%$ chemical feasibility.

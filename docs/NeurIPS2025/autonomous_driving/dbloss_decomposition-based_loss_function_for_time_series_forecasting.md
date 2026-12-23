@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa3b799f3ac535ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/dbloss_decomposition-based_loss_function_for_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/dbloss_decomposition-based_loss_function_for_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # DBLoss: Decomposition-based Loss Function for Time Series Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23672](https://arxiv.org/abs/2510.23672)  
 **Code**: [https://github.com/decisionintelligence/DBLoss](https://github.com/decisionintelligence/DBLoss)  
 **Area**: Autonomous Driving
-**Keywords**: Time Series Forecasting, Loss Function, Seasonality-Trend Decomposition, EMA, General-Purpose Loss
+**Keywords**: Time Series Forecasting, Loss Function, Seasonality-Trend Decomposition, EMA, General-Purpose Loss  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/dbloss_decomposition-based_loss_function_for_time_series_forecasting/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/dbloss_decomposition-based_loss_function_for_time_series_forecasting/)  
 
 ## TL;DR
 This paper proposes DBLoss—a general-purpose loss function based on exponential moving average (EMA) decomposition. During loss computation, both predictions and ground-truth values are decomposed into seasonal and trend components within the forecasting horizon, and losses are computed separately for each component. DBLoss serves as a plug-and-play replacement for MSE and consistently improves any deep learning forecasting model, with effectiveness validated across 8 benchmark datasets × 8 SOTA models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2822a14b9f24a255
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/diffucoder_understanding_and_improving_masked_diffusion_models_for_code_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/diffucoder_understanding_and_improving_masked_diffusion_models_for_code_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffuCoder: Understanding and Improving Masked Diffusion Models for Code Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=58NA3unZj5](https://openreview.net/forum?id=58NA3unZj5)  
 **Code**: https://github.com/apple/ml-diffucoder (Available)  
 **Area**: Code Generation / Diffusion Language Models / Reinforcement Learning  
-**Keywords**: Masked Diffusion Models, dLLM, Code Generation, GRPO, Coupled Sampling
+**Keywords**: Masked Diffusion Models, dLLM, Code Generation, GRPO, Coupled Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/diffucoder_understanding_and_improving_masked_diffusion_models_for_code_generati/](https://en.papernotes.org/ICLR2026/code_intelligence/diffucoder_understanding_and_improving_masked_diffusion_models_for_code_generati/)  
 
 ## TL;DR
 This paper trains a 7B masked diffusion code model, DiffuCoder, proposes a local/global AR-ness metric system to characterize the "non-autoregressive" decoding behavior of diffusion LLMs (dLLMs), and designs coupled-GRPO (a diffusion-native RL method using complementary mask coupled sampling), achieving a 4.4% improvement on EvalPlus.

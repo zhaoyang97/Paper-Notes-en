@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f3773837ce0a4343
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/thought_communication_in_multiagent_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/thought_communication_in_multiagent_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thought Communication in Multiagent Collaboration
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.20733](https://arxiv.org/abs/2510.20733)  
 **Code**: Not released  
 **Area**: LLM Agent  
-**Keywords**: multiagent collaboration, thought communication, latent variable model, identifiability theory, prefix injection, sparse autoencoder
+**Keywords**: multiagent collaboration, thought communication, latent variable model, identifiability theory, prefix injection, sparse autoencoder  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/thought_communication_in_multiagent_collaboration/](https://en.papernotes.org/NeurIPS2025/llm_agent/thought_communication_in_multiagent_collaboration/)  
 
 ## TL;DR
 

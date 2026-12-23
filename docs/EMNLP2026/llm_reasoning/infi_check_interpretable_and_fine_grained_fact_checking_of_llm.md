@@ -13,6 +13,9 @@ date: 2026-11-10
 content_hash: 8dae7d624958d417
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # InFi-Check: Interpretable and Fine-Grained Fact-Checking of LLMs on Grounding Documents
 
 **Conference**: EMNLP 2026  
@@ -20,6 +23,7 @@ content_hash: 8dae7d624958d417
 **Code**: [https://github.com/Phosphor-Bai/InFi-Check](https://github.com/Phosphor-Bai/InFi-Check)  
 **Area**: LLM Reasoning  
 **Keywords**: Fact-Checking, Hallucination Detection, Fine-Grained Classification, Interpretability, Controlled Data Synthesis  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/](https://en.papernotes.org/EMNLP2026/llm_reasoning/infi_check_interpretable_and_fine_grained_fact_checking_of_llm/)  
 
 ## TL;DR
 Addressing the lack of interpretability and categorical oversimplification in document-grounded LLM fact-checking, InFi-Check introduces a controlled 5-stage synthesis pipeline yielding 15.6k training instances and the benchmark InFi-Check-FG, training 8B InFi-Checkers that simultaneously output grounding evidence, 6 fine-grained error types, chain-of-thought justifications, and corrections, outperforming GPT-4o and o3 by over 27% balanced accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c25051174354f6c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiSciPLE: Learning Interpretable Programs for Scientific Visual Discovery
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.10060](https://arxiv.org/abs/2502.10060)  
 **Code**: [https://disciple.cs.columbia.edu](https://disciple.cs.columbia.edu)  
 **Area**: Remote Sensing / Explainable AI  
-**Keywords**: Interpretable Program Synthesis, Evolutionary Algorithms, LLM-Guided Search, Scientific Discovery, Remote Sensing Analysis
+**Keywords**: Interpretable Program Synthesis, Evolutionary Algorithms, LLM-Guided Search, Scientific Discovery, Remote Sensing Analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/](https://en.papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/)  
 
 ## TL;DR
 The DiSciPLE framework is proposed to automatically synthesize interpretable Python programs for visual data analysis using an LLM-guided evolutionary algorithm. It achieves SOTA on scientific tasks such as population density estimation, reducing error by 35% compared to recent baselines while remaining fully interpretable.

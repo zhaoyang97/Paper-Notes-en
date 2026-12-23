@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c13b22b1e1136699
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeadGaS: Real-Time Animatable Head Avatars via 3D Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.02902](https://arxiv.org/abs/2312.02902)  
 **Code**: No public code  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, Head Animation, Animatable Head Modeling, Expression Transfer, Real-Time Rendering
+**Keywords**: 3D Gaussian Splatting, Head Animation, Animatable Head Modeling, Expression Transfer, Real-Time Rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/](https://en.papernotes.org/ECCV2024/human_understanding/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/)  
 
 ## TL;DR
 

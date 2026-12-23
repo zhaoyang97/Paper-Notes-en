@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07f3681dd87c05bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2501.01317](https://arxiv.org/abs/2501.01317)  
 **Code**: Not disclosed  
 **Area**: Self-Supervised Learning / Contrastive Learning / Theoretical Analysis  
-**Keywords**: Contrastive Learning, Difficult Examples, Similarity Graph Model, Temperature Scaling, Theoretical Bounds
+**Keywords**: Contrastive Learning, Difficult Examples, Similarity Graph Model, Temperature Scaling, Theoretical Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/](https://en.papernotes.org/ICLR2026/self_supervised/difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/)  
 
 ## TL;DR
 This work rigorously proves through similarity graph model theory that "difficult examples" (cross-class high-similarity sample pairs) damage unsupervised contrastive learning performance. It shows that difficult examples strictly deteriorate the generalization error bound and proposes three theory-guided mitigation strategies: deleting difficult examples, adjusting margin, and temperature scaling, leading to up to 10.42% linear probing accuracy improvement on TinyImageNet. This finding is counter-intuitive: while "more data is better" is common in deep learning, meticulously removing difficult examples in contrastive learning is beneficial.

@@ -13,13 +13,17 @@ tags:
   - "Shortcut Reliance"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Latents Know More Than They Say: Unsilencing Latent Reasoning in MLLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.02735](https://arxiv.org/abs/2605.02735)  
 **OpenReview**: [https://openreview.net/forum?id=RT4EGzFy8o](https://openreview.net/forum?id=RT4EGzFy8o)  
 **Area**: Multimodal Reasoning  
-**Keywords**: Multimodal Large Language Models, Latent Reasoning, Visual Chain-of-Thought, Test-Time Optimization, Shortcut Reliance
+**Keywords**: Multimodal Large Language Models, Latent Reasoning, Visual Chain-of-Thought, Test-Time Optimization, Shortcut Reliance  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/)  
 
 ## TL;DR
 Addressing the optimization pathology where the autoregressive objective bypasses continuous visual latents via direct visual shortcuts—termed Silenced Visual Latents—this paper proposes a training-free, test-time framework that optimizes latent representations under frozen backbones via query-guided contrastive warm-up and confidence-progression reinforcement.

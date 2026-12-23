@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7568866be183d19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/training-free_motion_factorization_for_compositional_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/training-free_motion_factorization_for_compositional_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-free Motion Factorization for Compositional Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.09104](https://arxiv.org/abs/2603.09104)  
 **Code**: To be released  
 **Area**: Diffusion Models / Video Generation / Motion Control  
-**Keywords**: Compositional Video Generation, Motion Factorization, Structured Reasoning, Decoupled Guidance, Training-free
+**Keywords**: Compositional Video Generation, Motion Factorization, Structured Reasoning, Decoupled Guidance, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/training-free_motion_factorization_for_compositional_video_generation/](https://en.papernotes.org/CVPR2026/image_generation/training-free_motion_factorization_for_compositional_video_generation/)  
 
 ## TL;DR
 

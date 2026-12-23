@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30f4e211b5b09e98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/large-scale_training_data_attribution_for_music_generative_models_via_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/large-scale_training_data_attribution_for_music_generative_models_via_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large-Scale Training Data Attribution for Music Generative Models via Unlearning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.18312](https://arxiv.org/abs/2506.18312)  
 **Code**: N/A  
 **Area**: Image Generation
-**Keywords**: Training Data Attribution, Machine Unlearning, Music Generation, Diffusion Models, Copyright Attribution
+**Keywords**: Training Data Attribution, Machine Unlearning, Music Generation, Diffusion Models, Copyright Attribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/large-scale_training_data_attribution_for_music_generative_models_via_unlearning/](https://en.papernotes.org/NeurIPS2025/image_generation/large-scale_training_data_attribution_for_music_generative_models_via_unlearning/)  
 
 ## TL;DR
 

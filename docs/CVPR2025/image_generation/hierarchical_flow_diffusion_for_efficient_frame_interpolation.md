@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb307cc747b787de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/hierarchical_flow_diffusion_for_efficient_frame_interpolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/hierarchical_flow_diffusion_for_efficient_frame_interpolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Flow Diffusion for Efficient Frame Interpolation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00380](https://arxiv.org/abs/2504.00380)  
 **Code**: [Project Page](https://hfd-interpolation.github.io)  
 **Area**: Image Generation / Video Understanding  
-**Keywords**: Video Frame Interpolation, Diffusion Model, Hierarchical Optical Flow, Coarse-to-Fine, End-to-End Training
+**Keywords**: Video Frame Interpolation, Diffusion Model, Hierarchical Optical Flow, Coarse-to-Fine, End-to-End Training  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/hierarchical_flow_diffusion_for_efficient_frame_interpolation/](https://en.papernotes.org/CVPR2025/image_generation/hierarchical_flow_diffusion_for_efficient_frame_interpolation/)  
 
 ## TL;DR
 

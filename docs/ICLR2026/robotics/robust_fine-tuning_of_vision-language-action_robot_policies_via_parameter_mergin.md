@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9fb675197ba664b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Finetuning of Vision-Language-Action Robot Policies via Parameter Merging
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 9fb675197ba664b8
 **Paper**: [Project Page](https://retain.yajatyadav.com)  
 **Code**: To be open-sourced (Authors promised sharing during review and public release)  
 **Area**: Robotics / Embodied AI / VLA / Model Merging  
-**Keywords**: VLA Policy, Robust Finetuning, Weight Interpolation, Model Merging, Continual Learning
+**Keywords**: VLA Policy, Robust Finetuning, Weight Interpolation, Model Merging, Continual Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/](https://en.papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/)  
 
 ## TL;DR
 To address the issues of generalization loss and overfitting when few-shot finetuning generalist robot policies, this paper proposes RETAIN. It performs linear interpolation between the pre-trained and finetuned policies directly in **parameter space**. With no additional training or inference overhead, it enables a single policy to robustly complete various out-of-distribution (OOD) variants of new skills while retaining pre-trained general capabilities. The average OOD success rate on real robots is approximately 40% higher than the previous best methods.

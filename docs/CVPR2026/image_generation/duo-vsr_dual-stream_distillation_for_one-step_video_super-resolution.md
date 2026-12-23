@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd5745e1d21b77af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # DUO-VSR: Dual-Stream Distillation for One-Step Video Super-Resolution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22271](https://arxiv.org/abs/2603.22271)  
 **Code**: [https://cszy98.github.io/DUO-VSR/](https://cszy98.github.io/DUO-VSR/)  
 **Area**: Image Generation / Video Super-Resolution  
-**Keywords**: Video Super-Resolution, Diffusion Distillation, One-Step Generation, GAN, Distribution Matching Distillation
+**Keywords**: Video Super-Resolution, Diffusion Distillation, One-Step Generation, GAN, Distribution Matching Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/](https://en.papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/)  
 
 ## TL;DR
 This paper proposes DUO-VSR, a three-stage distillation framework. It compresses multi-step video super-resolution models into a one-step generator through progressive guided distillation initialization, dual-stream distillation (joint optimization of DMD and RFS-GAN), and preference-guided fine-tuning. This achieves approximately 50× acceleration while exceeding the visual quality of previous one-step VSR methods.

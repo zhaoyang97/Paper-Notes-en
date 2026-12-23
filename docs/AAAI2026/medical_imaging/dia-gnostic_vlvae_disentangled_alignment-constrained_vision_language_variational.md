@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1546b040b488b615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiA-gnostic VLVAE: Disentangled Alignment-Constrained Vision Language Variational AutoEncoder for Robust Radiology Reporting with Missing Modalities
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.05968](https://arxiv.org/abs/2511.05968)  
 **Code**: N/A  
 **Area**: Medical Imaging
-**Keywords**: Radiology Report Generation, Missing Modalities, Disentangled Representation, VAE, MoE
+**Keywords**: Radiology Report Generation, Missing Modalities, Disentangled Representation, VAE, MoE  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/](https://en.papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/)  
 
 ## TL;DR
 This paper proposes DiA-gnostic VLVAE, a vision-language mixture-of-experts VAE that learns a three-factor latent space ($Z_v$ visual-specific / $Z_l$ language-specific / $Z_s$ shared), with dual constraints of orthogonality and contrastive alignment for disentanglement. The model generates reliable radiology reports even when clinical context is absent, achieving competitive BLEU@4 on IU X-Ray and MIMIC-CXR.

@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 98607cab73fcd801
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Acceleration and its Limits in Gaussian Variational Inference
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.21020](https://arxiv.org/abs/2610.21020)  
 **OpenReview**: [https://openreview.net/forum?id=mKsRKa8Rbj](https://openreview.net/forum?id=mKsRKa8Rbj)  
 **Area**: Optimization & Theory  
-**Keywords**: Gaussian Variational Inference, Accelerated Optimization, Query Complexity, Variance Reduction, Strongly Log-Concave Distributions
+**Keywords**: Gaussian Variational Inference, Accelerated Optimization, Query Complexity, Variance Reduction, Strongly Log-Concave Distributions  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/](https://en.papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/)  
 
 ## TL;DR
 This paper delineates the theoretical limits and possibilities of momentum-based acceleration in full-covariance Gaussian variational inference (GVI): while exact Gaussian expectations yield the classical $O(\sqrt{\kappa}\log(1/\varepsilon))$ rate, pointwise derivative access faces a $\kappa^{1-o(1)}$ query lower bound under curvature bounds alone, which can be overcome by variance-reduced stochastic accelerated methods when Hessian variation is sufficiently small.

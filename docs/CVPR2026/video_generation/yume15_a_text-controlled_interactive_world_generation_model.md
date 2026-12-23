@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29647d71fa05e16f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Yume1.5: A Text-Controlled Interactive World Generation Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_Yume1.5_A_Text-Controlled_Interactive_World_Generation_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/stdstu12/YUME  
 **Area**: Video Generation / Interactive World Models  
-**Keywords**: Interactive World Generation, Long Video Generation, Autoregressive Diffusion, Keyboard Control, Text-Controlled Events
+**Keywords**: Interactive World Generation, Long Video Generation, Autoregressive Diffusion, Keyboard Control, Text-Controlled Events  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/](https://en.papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/)  
 
 ## TL;DR
 Yume1.5 transforms a single image or text prompt into an infinite world video that can be freely explored via keyboard. It leverages "Spatio-Temporal and Channel Joint Compression" to save VRAM and "Self-Forcing Distillation" to compress inference to 4 steps (8 seconds). Furthermore, it allows for text-triggered events in the world, improving the Instruction Following score from 0.657 (previous work) to 0.836.

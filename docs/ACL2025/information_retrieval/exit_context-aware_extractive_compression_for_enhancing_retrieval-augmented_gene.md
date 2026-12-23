@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21a465f658c0504b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # EXIT: Context-Aware Extractive Compression for Enhancing Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 21a465f658c0504b
 **Code**: [ThisIsHwang/EXIT](https://github.com/ThisIsHwang/EXIT)  
 **Area**: NLP-Retrieval-Augmented Generation  
 **Keywords**: RAG, Context Compression, Extractive Compression, Sentence Classification, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/](https://en.papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/)  
 
 ## TL;DR
 

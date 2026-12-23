@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bc21d68cbc79087
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/free_energy_mixer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/free_energy_mixer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free Energy Mixer
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07160](https://arxiv.org/abs/2602.07160)  
 **Code**: Available (linked in the paper)  
 **Area**: Time Series / LLM Efficiency  
-**Keywords**: Attention Mechanism, Free Energy, Channel-wise Selection, log-sum-exp, Plug-and-Play
+**Keywords**: Attention Mechanism, Free Energy, Channel-wise Selection, log-sum-exp, Plug-and-Play  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/free_energy_mixer/](https://en.papernotes.org/ICLR2026/time_series/free_energy_mixer/)  
 
 ## TL;DR
 This work proposes the Free Energy Mixer (FEM), which reformulates the reading of attention values as a free energy (log-sum-exp) optimization problem. By achieving channel-wise value-aware posterior selection, it overcomes the inherent bottleneck of standard attention, characterized as "lossless storage but lossy retrieval." FEM can serve as a plug-and-play replacement for softmax/linear attention, RNNs, and SSMs, delivering consistent improvements across NLP, vision, and time-series tasks.

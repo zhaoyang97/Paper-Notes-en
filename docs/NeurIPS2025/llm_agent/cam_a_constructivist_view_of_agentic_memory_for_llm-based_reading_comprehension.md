@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6ce507fa616151a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAM: A Constructivist View of Agentic Memory for LLM-Based Reading Comprehension
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.05520](https://arxiv.org/abs/2510.05520)  
 **Code**: [https://github.com/rui9812/CAM](https://github.com/rui9812/CAM)  
 **Area**: Agent
-**Keywords**: Agentic memory, long-document understanding, hierarchical memory, incremental clustering, constructivism
+**Keywords**: Agentic memory, long-document understanding, hierarchical memory, incremental clustering, constructivism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/](https://en.papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/)  
 
 ## TL;DR
 Inspired by Piaget's constructivist theory, this paper proposes CAM — an agentic memory system characterized by three properties: structuredness (hierarchical schema), flexibility (assimilation via overlapping clustering), and dynamism (incremental adaptation). CAM comprehensively outperforms baselines such as RAPTOR and GraphRAG across six long-document reading comprehension benchmarks.

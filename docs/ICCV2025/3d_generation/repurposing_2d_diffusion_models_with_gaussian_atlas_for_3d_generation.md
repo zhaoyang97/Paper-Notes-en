@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: a723f4ffac7aead9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Repurposing 2D Diffusion Models with Gaussian Atlas for 3D Generation
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: a723f4ffac7aead9
 - **Code**: [Project Page](https://cs.stanford.edu/~xtiange/projects/gaussianatlas)
 - **Area**: 3D Generation · Diffusion Models
 - **Keywords**: 3D Gaussian, 2D diffusion model transfer, Gaussian Atlas, large-scale dataset, text-to-3D
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/](https://en.papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/)
 
 ## TL;DR
 This paper proposes the Gaussian Atlas representation, which maps unordered 3D Gaussians onto a sphere via optimal transport and then flattens them into a structured 2D grid, enabling direct fine-tuning of pretrained 2D Latent Diffusion models for high-quality text-to-3D generation.

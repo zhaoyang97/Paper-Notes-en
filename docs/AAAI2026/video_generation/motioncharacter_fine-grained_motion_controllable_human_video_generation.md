@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e2ac3b242ed5018
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/motioncharacter_fine-grained_motion_controllable_human_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/motioncharacter_fine-grained_motion_controllable_human_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionCharacter: Fine-Grained Motion Controllable Human Video Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2411.18281](https://arxiv.org/abs/2411.18281)  
 **Code**: [https://motioncharacter.github.io/](https://motioncharacter.github.io/)  
 **Area**: Video Generation
-**Keywords**: human video generation, motion control, identity preservation, optical flow, diffusion models
+**Keywords**: human video generation, motion control, identity preservation, optical flow, diffusion models  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/motioncharacter_fine-grained_motion_controllable_human_video_generation/](https://en.papernotes.org/AAAI2026/video_generation/motioncharacter_fine-grained_motion_controllable_human_video_generation/)  
 
 ## TL;DR
 

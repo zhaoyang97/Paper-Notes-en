@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 356299489f2e69c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inter-Agent Relative Representations for Multi-Agent Option Discovery
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 356299489f2e69c6
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Multi-Agent Option Discovery  
 **Keywords**: Multi-Agent RL, option discovery, joint state abstraction, Fermat states, Graph Laplacian eigenoptions, temporal distance  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/](https://en.papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/)  
 
 ## TL;DR
 This paper proposes a **relative representation focused on inter-agent relationships** for joint state abstraction. It first estimates a "Fermat state" that minimizes team-wide alignment costs, then utilizes dimension-wise temporal distances from each agent to this state as a new representation. Upon this representation, Graph Laplacian eigenoption decomposition is performed to discover a smaller number of highly coordinated multi-agent joint options.

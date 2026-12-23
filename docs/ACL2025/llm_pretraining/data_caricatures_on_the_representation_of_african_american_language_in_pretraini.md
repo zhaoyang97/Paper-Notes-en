@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 062affc212c63baa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/data_caricatures_on_the_representation_of_african_american_language_in_pretraini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/data_caricatures_on_the_representation_of_african_american_language_in_pretraini/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Caricatures: On the Representation of African American Language in Pretraining Corpora
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.10789](https://arxiv.org/abs/2503.10789)  
 **Code**: [NickDeas/DataCaricatures](https://github.com/NickDeas/DataCaricatures)  
 **Area**: NLP Fairness / Pretraining Data Analysis  
-**Keywords**: African American Language, pretraining corpora, data quality, representation bias, automated filtering, sociolinguistic equity
+**Keywords**: African American Language, pretraining corpora, data quality, representation bias, automated filtering, sociolinguistic equity  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/data_caricatures_on_the_representation_of_african_american_language_in_pretraini/](https://en.papernotes.org/ACL2025/llm_pretraining/data_caricatures_on_the_representation_of_african_american_language_in_pretraini/)  
 
 ## TL;DR
 

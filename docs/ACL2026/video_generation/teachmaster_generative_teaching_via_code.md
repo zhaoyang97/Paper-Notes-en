@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fec65379dfc9db7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/video_generation/teachmaster_generative_teaching_via_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/video_generation/teachmaster_generative_teaching_via_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeachMaster: Generative Teaching via Code
 
 **Conference**: ACL2026  
 **arXiv**: [2601.04204](https://arxiv.org/abs/2601.04204)  
 **Code**: None  
 **Area**: Video Generation / Educational Agents / Multimodal Content Generation  
-**Keywords**: Generative Teaching, Code Intermediate Representation, Multi-agent, Manim, Educational Video Generation
+**Keywords**: Generative Teaching, Code Intermediate Representation, Multi-agent, Manim, Educational Video Generation  
+**Web**: [https://en.papernotes.org/ACL2026/video_generation/teachmaster_generative_teaching_via_code/](https://en.papernotes.org/ACL2026/video_generation/teachmaster_generative_teaching_via_code/)  
 
 ## TL;DR
 TeachMaster proposes the Generative Teaching paradigm, using code as an interpretable intermediate representation for educational videos. It employs collaborating agents for planning, code generation, narration, debugging, synchronization, and layout to produce full-course videos, achieving near-human quality while reducing the production cost of a 45-hour course to approximately 0.3% of traditional methods.

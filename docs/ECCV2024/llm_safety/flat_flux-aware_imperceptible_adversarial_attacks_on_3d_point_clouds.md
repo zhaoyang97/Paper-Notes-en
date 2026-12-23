@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ad6fae55942cc3bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/flat_flux-aware_imperceptible_adversarial_attacks_on_3d_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/flat_flux-aware_imperceptible_adversarial_attacks_on_3d_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLAT: Flux-Aware Imperceptible Adversarial Attacks on 3D Point Clouds
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Point Cloud Adversarial Attacks, Imperceptibility, Flux Constraint, Uniformity Preservation, 3D Security
+**Keywords**: Point Cloud Adversarial Attacks, Imperceptibility, Flux Constraint, Uniformity Preservation, 3D Security  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/flat_flux-aware_imperceptible_adversarial_attacks_on_3d_point_clouds/](https://en.papernotes.org/ECCV2024/llm_safety/flat_flux-aware_imperceptible_adversarial_attacks_on_3d_point_clouds/)  
 
 ## TL;DR
 

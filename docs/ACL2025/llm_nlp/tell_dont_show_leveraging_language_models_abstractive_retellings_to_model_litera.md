@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6f8964807a9d2134
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tell, Don't Show: Leveraging Language Models' Abstractive Retellings to Model Literary Themes
 
 **Conference**: ACL2025  
@@ -23,7 +26,8 @@ content_hash: 6f8964807a9d2134
 **Authors**: Li Lucy, Camilla Griffiths, Sarah Levine, Jennifer L. Eberhardt, Dorottya Demszky, David Bamman  
 **Affiliations**: UC Berkeley, Stanford University  
 **Area**: LLM (Other)  
-**Keywords**: topic modeling, literary analysis, abstractive retelling, LDA, cultural analytics
+**Keywords**: topic modeling, literary analysis, abstractive retelling, LDA, cultural analytics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/](https://en.papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/)  
 
 ## TL;DR
 

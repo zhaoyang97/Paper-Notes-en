@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ba067116b44591d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/language-grounded_decoupled_action_representation_for_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/language-grounded_decoupled_action_representation_for_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaDA: Language-Grounded Decoupled Action Representation for Robotic Manipulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12967](https://arxiv.org/abs/2603.12967)  
 **Code**: TBD  
 **Area**: Robotic Manipulation  
-**Keywords**: Language-conditioned manipulation, action decoupling, motion primitives, contrastive learning, action representation, compositional generalization
+**Keywords**: Language-conditioned manipulation, action decoupling, motion primitives, contrastive learning, action representation, compositional generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/language-grounded_decoupled_action_representation_for_robotic_manipulation/](https://en.papernotes.org/CVPR2025/robotics/language-grounded_decoupled_action_representation_for_robotic_manipulation/)  
 
 ## TL;DR
 

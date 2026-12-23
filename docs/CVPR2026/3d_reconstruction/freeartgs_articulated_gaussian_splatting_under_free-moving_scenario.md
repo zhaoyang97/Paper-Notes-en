@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a969f8dba6c00017
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeArtGS: Articulated Gaussian Splatting Under Free-Moving Scenario
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22102](https://arxiv.org/abs/2603.22102)  
 **Code**: [https://freeartgs.github.io/](https://freeartgs.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Articulated Object Reconstruction, Gaussian Splatting, Free-Moving, Joint Estimation, Motion Segmentation
+**Keywords**: Articulated Object Reconstruction, Gaussian Splatting, Free-Moving, Joint Estimation, Motion Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/](https://en.papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/)  
 
 ## TL;DR
 FreeArtGS proposes a method for reconstructing articulated objects from monocular RGB-D videos in "free-moving scenarios" (where object pose and joint states vary simultaneously). By utilizing a three-stage pipeline comprising motion-driven part segmentation, robust joint estimation, and end-to-end 3DGS optimization, it significantly outperforms all baselines on the self-produced FreeArt-21 benchmark and existing datasets.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de11ac099732894d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deconstructing Memory in Reinforcement Learning Agents: A Taxonomy and Evaluation Methodology
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: de11ac099732894d
 **Code**: None  
 **Area**: Reinforcement Learning  
 **Keywords**: Agent Memory, Long-term/Short-term Memory, POMDP, Evaluation Methodology, Relational Horizon  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_/)  
 
 ## TL;DR
 This paper does not propose a new model but provides a formal definition and evaluation methodology for the overused term "memory" in reinforcement learning. By using the relational horizon $\xi$ and the agent's context length $K$ to strictly distinguish between short-term memory (STM) and long-term memory (LTM), it introduces an actionable experimental configuration algorithm. It empirically demonstrates that failing to follow this methodology leads to severely distorted evaluation conclusions.

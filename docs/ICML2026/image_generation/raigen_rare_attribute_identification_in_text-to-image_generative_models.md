@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9ac611cc34c5572
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAIGen: Rare Attribute Identification in Text-to-Image Generative Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.06806](https://arxiv.org/abs/2602.06806)  
 **Code**: https://vssilpa.github.io/RAIGen_webpage/ (Project Homepage)  
 **Area**: Diffusion Models / Image Generation / Model Explainability / Bias Auditing  
-**Keywords**: Diffusion models, Sparse Autoencoders, minority attribute discovery, bias auditing, T2I generation
+**Keywords**: Diffusion models, Sparse Autoencoders, minority attribute discovery, bias auditing, T2I generation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/](https://en.papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/)  
 
 ## TL;DR
 RAIGen utilizes Matryoshka Sparse Autoencoders (MSAE) to decompose the bottleneck representations of T2I diffusion models into interpretable neurons. By applying a combined score of "activation rarity $\times$ CLIP semantic distinctiveness," it identifies minority neurons that are "internally encoded but rarely appear in generation," extending bias auditing from "predefined categories" and "salient majority patterns" to label-free rare attribute discovery.

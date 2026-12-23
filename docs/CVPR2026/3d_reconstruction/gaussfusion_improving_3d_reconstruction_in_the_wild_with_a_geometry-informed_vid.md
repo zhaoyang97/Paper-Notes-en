@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 687ae46be27ecbff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussfusion_improving_3d_reconstruction_in_the_wild_with_a_geometry-informed_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussfusion_improving_3d_reconstruction_in_the_wild_with_a_geometry-informed_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussFusion: Improving 3D Reconstruction in the Wild with A Geometry-Informed Video Generator
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25053](https://arxiv.org/abs/2603.25053)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Video Generative Models, Geometric Priors, Artifact Removal, Real-time Inference
+**Keywords**: 3D Gaussian Splatting, Video Generative Models, Geometric Priors, Artifact Removal, Real-time Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussfusion_improving_3d_reconstruction_in_the_wild_with_a_geometry-informed_vid/](https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussfusion_improving_3d_reconstruction_in_the_wild_with_a_geometry-informed_vid/)  
 
 ## TL;DR
 This paper proposes GaussFusion, a geometry-informed video-to-video generative model. By rendering a Gaussian Primitives Buffer (GP-Buffer) containing depth, normals, opacity, and covariance to condition a video generator, it effectively removes floaters, flickering, and blur in 3DGS reconstructions. It is compatible with both optimization-based and feed-forward reconstruction paradigms, with a distilled version achieving real-time inference at 16 FPS.

@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 196c51dfc8d9cea3
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Online Convex Optimization With Delayed Feedback
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.28058](https://arxiv.org/abs/2610.28058)  
 **OpenReview**: [https://openreview.net/forum?id=zUJXO6EKSo](https://openreview.net/forum?id=zUJXO6EKSo)  
 **Area**: Learning Theory  
-**Keywords**: online convex optimization, delayed feedback, universal algorithm, second-order meta-learning, exp-concave losses
+**Keywords**: online convex optimization, delayed feedback, universal algorithm, second-order meta-learning, exp-concave losses  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/](https://en.papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/)  
 
 ## TL;DR
 This paper introduces the first universal online convex optimization algorithm for delayed feedback that adapts simultaneously to general convex, strongly convex, and exp-concave losses without knowing the curvature class or parameters in advance, combining a new second-order Delayed ML-Prod meta-learner with an improved Delay-Accounting ONS base learner that tightens exp-concave logarithmic delay dependence from $d_{\max}$ to $\sigma_{\max}$.

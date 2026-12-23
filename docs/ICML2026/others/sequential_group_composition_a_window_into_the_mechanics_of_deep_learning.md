@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ed744467e88773a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Group Composition: A Window into the Mechanics of Deep Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03655](https://arxiv.org/abs/2602.03655)  
 **Code**: None  
 **Area**: Mechanistic Interpretability / Learning Dynamics  
-**Keywords**: Group composition, Irreducible representations, Fourier analysis on groups, Alternating Gradient Flow, Architecture expressivity
+**Keywords**: Group composition, Irreducible representations, Fourier analysis on groups, Alternating Gradient Flow, Architecture expressivity  
+**Web**: [https://en.papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/](https://en.papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/)  
 
 ## TL;DR
 The authors use the unified task of "calculating the cumulative product of a sequence of group elements" as a microscope. Using Fourier analysis on groups and the AGF framework, they prove that two-layer networks learn irreducible representations (irreps) sequentially according to their Fourier energy. They further characterize the expressivity gap across sequence length $k$, showing requirements of $2^k$ width for two-layer networks, $k$ steps for RNNs, and $\log k$ layers for deep MLPs.

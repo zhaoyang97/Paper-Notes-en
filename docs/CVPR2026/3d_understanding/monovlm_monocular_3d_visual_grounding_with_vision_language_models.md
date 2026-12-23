@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c80cbe449ee5cc39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MonoVLM: Monocular 3D Visual Grounding with Vision Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_MonoVLM_Monocular_3D_Visual_Grounding_with_Vision_Language_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Monocular 3D grounding, Vision-Language Models, GRPO, Curriculum Reinforcement Learning, 3D Bounding Box Prediction
+**Keywords**: Monocular 3D grounding, Vision-Language Models, GRPO, Curriculum Reinforcement Learning, 3D Bounding Box Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/](https://en.papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/)  
 
 ## TL;DR
 MonoVLM utilizes a **three-stage curriculum GRPO training** framework to elevate monocular 3D visual grounding (predicting a 3D bounding box from an RGB image and a text description)—a task that even GPT-5 fails significantly—from nearly zero to SOTA. The model is first taught accurate 2D localization, then learns 3D centers through camera projection/back-projection, and finally refines complete 3D boxes using compound rewards. The 7B model outperforms specialized pure vision methods on Mono3DRefer.

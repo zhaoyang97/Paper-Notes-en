@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bc8b7c3e77be93d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rays as Pixels: Learning A Joint Distribution of Videos and Camera Trajectories
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.09429](https://arxiv.org/abs/2604.09429)  
 **Code**: https://wbjang.github.io/raysaspixels/ (Project Page)  
 **Area**: Video Generation  
-**Keywords**: Video Diffusion, Camera Pose, Joint Distribution, raxel, Decoupled Self-Cross Attention
+**Keywords**: Video Diffusion, Camera Pose, Joint Distribution, raxel, Decoupled Self-Cross Attention  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/](https://en.papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/)  
 
 ## TL;DR
 Ours packs per-pixel camera rays ("origin + direction") into a 3-channel "raxel" map with the same shape as RGB, allowing a pre-trained video VAE to function directly as a camera encoder. By using Decoupled Self-Cross Attention to jointly denoise raxel and video frames within a single Flow Matching DiT, this work for the first time supports pose estimation, camera-controllable video generation, and joint "video + trajectory" generation using a single set of weights.

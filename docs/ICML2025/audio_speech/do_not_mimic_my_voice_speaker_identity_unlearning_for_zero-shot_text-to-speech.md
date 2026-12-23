@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ea50bf6a6a600bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/do_not_mimic_my_voice_speaker_identity_unlearning_for_zero-shot_text-to-speech/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/do_not_mimic_my_voice_speaker_identity_unlearning_for_zero-shot_text-to-speech/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Not Mimic My Voice: Speaker Identity Unlearning for Zero-Shot Text-to-Speech
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.20140](https://arxiv.org/abs/2507.20140)  
 **Code**: [Demo](https://speechunlearn.github.io/)  
 **Area**: AI Security  
-**Keywords**: Machine Unlearning, Zero-Shot Text-to-Speech, Speaker Privacy, Voiceprint Identity Unlearning, Right to be Forgotten
+**Keywords**: Machine Unlearning, Zero-Shot Text-to-Speech, Speaker Privacy, Voiceprint Identity Unlearning, Right to be Forgotten  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/do_not_mimic_my_voice_speaker_identity_unlearning_for_zero-shot_text-to-speech/](https://en.papernotes.org/ICML2025/audio_speech/do_not_mimic_my_voice_speaker_identity_unlearning_for_zero-shot_text-to-speech/)  
 
 ## TL;DR
 

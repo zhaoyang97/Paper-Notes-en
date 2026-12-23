@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74c208955a08aa78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/gtpbd_a_fine-grained_global_terraced_parcel_and_boundary_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/gtpbd_a_fine-grained_global_terraced_parcel_and_boundary_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTPBD: A Fine-Grained Global Terraced Parcel and Boundary Dataset
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.14697](https://arxiv.org/abs/2507.14697)  
 **Code**: [Available](https://github.com/Z-ZW-WXQ/GTPBD/)  
 **Area**: Segmentation
-**Keywords**: Terraced parcel extraction, fine-grained boundary annotation, semantic segmentation, unsupervised domain adaptation, remote sensing dataset
+**Keywords**: Terraced parcel extraction, fine-grained boundary annotation, semantic segmentation, unsupervised domain adaptation, remote sensing dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/gtpbd_a_fine-grained_global_terraced_parcel_and_boundary_dataset/](https://en.papernotes.org/NeurIPS2025/segmentation/gtpbd_a_fine-grained_global_terraced_parcel_and_boundary_dataset/)  
 
 ## TL;DR
 

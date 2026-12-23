@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 831febb71115f470
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/ground_reaction_inertial_poser_physics-based_human_motion_capture_from_sparse_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/ground_reaction_inertial_poser_physics-based_human_motion_capture_from_sparse_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ground Reaction Inertial Poser: Physics-based Human Motion Capture from Sparse IMUs and Insole Pressure Sensors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hori_Ground_Reaction_Inertial_Poser_Physics-based_Human_Motion_Capture_from_Sparse_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://ryosukehori.github.io/grip-project/)  
 **Area**: 3D Human Pose / Motion Capture / Physics Simulation  
-**Keywords**: Sparse IMU Motion Capture, Insole Pressure Sensing, Physics Simulation, Reinforcement Learning, Humanoid Robot Control
+**Keywords**: Sparse IMU Motion Capture, Insole Pressure Sensing, Physics Simulation, Reinforcement Learning, Humanoid Robot Control  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/ground_reaction_inertial_poser_physics-based_human_motion_capture_from_sparse_im/](https://en.papernotes.org/CVPR2026/human_understanding/ground_reaction_inertial_poser_physics-based_human_motion_capture_from_sparse_im/)  
 
 ## TL;DR
 GRIP utilizes IMU signals and plantar pressure from 4 wearable devices (dual wrist smartwatches + dual foot smart insoles). It first estimates the kinematic state using KinematicsNet, and then employs DynamicsNet inside a physics simulator to drive a "digital twin" humanoid via torque using a PPO policy to replicate the motion. This approach reconstructs full-body motion with accurate global trajectories and physical consistency (no foot sliding, no ground penetration, no floating) under extremely sparse sensor configurations.

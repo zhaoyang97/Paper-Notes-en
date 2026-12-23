@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc52efa4d7e7d912
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/follow-your-shape_shape-aware_image_editing_via_trajectory-guided_region_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/follow-your-shape_shape-aware_image_editing_via_trajectory-guided_region_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Follow-Your-Shape: Shape-Aware Image Editing via Trajectory-Guided Region Control
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.08134](https://arxiv.org/abs/2508.08134)  
 **Code**: [Project Page](https://follow-your-shape.github.io/)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Shape Editing, Trajectory Divergence Map, training-free, Flow Matching, KV Injection
+**Keywords**: Shape Editing, Trajectory Divergence Map, training-free, Flow Matching, KV Injection  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/follow-your-shape_shape-aware_image_editing_via_trajectory-guided_region_control/](https://en.papernotes.org/ICLR2026/image_generation/follow-your-shape_shape-aware_image_editing_via_trajectory-guided_region_control/)  
 
 ## TL;DR
 Follow-Your-Shape is proposed as a training-free and mask-free shape-aware image editing framework. It constructs a Trajectory Divergence Map (TDM) by calculating token-level velocity differences between inversion and editing trajectories to precisely locate the editing region. Combined with stage-based KV injection, it achieves significant shape transformations while strictly preserving the background.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63da6fe7a06af624
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do We Need All the Synthetic Data? Targeted Image Augmentation via Diffusion Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VaGvbAgBmd](https://openreview.net/forum?id=VaGvbAgBmd)  
 **Code**: https://github.com/BigML-CS-UCLA/TADA  
 **Area**: Diffusion Models / Data Augmentation / Image Classification  
-**Keywords**: Targeted Data Augmentation, Diffusion Models, Slow-learnable Features, SAM, Generalization
+**Keywords**: Targeted Data Augmentation, Diffusion Models, Slow-learnable Features, SAM, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/](https://en.papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/)  
 
 ## TL;DR
 TADA shifts away from expanding the entire training set by 10–30x using diffusion models. Instead, it identifies the 30–40% "slow-learning" samples that are difficult to learn early in training and selectively augments them using real-image-guided diffusion to generate synthetic images that "preserve semantic features while replacing noise." Theoretical and experimental results demonstrate that augmenting only this subset is more effective than full-set augmentation, enabling SGD to outperform SAM on CIFAR-100/TinyImageNet.

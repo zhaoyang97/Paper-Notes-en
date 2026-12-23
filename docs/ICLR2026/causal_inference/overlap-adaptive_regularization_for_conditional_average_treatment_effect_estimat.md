@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f13a8f2d582436d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overlap-Adaptive Regularization for Conditional Average Treatment Effect Estimation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HMMSnGgYOy](https://openreview.net/forum?id=HMMSnGgYOy)  
 **Code**: https://github.com/Valentyn1997/OAR  
 **Area**: Causal Inference / CATE Estimation / Meta-learners  
-**Keywords**: Conditional Average Treatment Effect, overlap weights, adaptive regularization, Neyman orthogonality, meta-learners
+**Keywords**: Conditional Average Treatment Effect, overlap weights, adaptive regularization, Neyman orthogonality, meta-learners  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/](https://en.papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/)  
 
 ## TL;DR
 Addressing the persistent challenge of learning in "low-overlap regions" for Conditional Average Treatment Effect (CATE) estimation, this paper proposes Overlap-Adaptive Regularization (OAR). The regularization strength of the second-stage model in two-stage meta-learners varies inversely with the overlap weight $\nu(x)$ (stronger regularization for lower overlap). It further introduces dOAR, a debiased version that maintains Neyman orthogonality, consistently outperforming "constant regularization" across multiple (semi-)synthetic datasets.

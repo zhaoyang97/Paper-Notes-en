@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f92016604f43079
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/relation3d_enhancing_relation_modeling_for_point_cloud_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/relation3d_enhancing_relation_modeling_for_point_cloud_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relation3D: Enhancing Relation Modeling for Point Cloud Instance Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.17891](https://arxiv.org/abs/2506.17891)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Instance Segmentation, Relation Modeling, Contrastive Learning, Adaptive Superpoint Aggregation, Transformer
+**Keywords**: Point Cloud Instance Segmentation, Relation Modeling, Contrastive Learning, Adaptive Superpoint Aggregation, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/relation3d_enhancing_relation_modeling_for_point_cloud_instance_segmentation/](https://en.papernotes.org/CVPR2025/3d_understanding/relation3d_enhancing_relation_modeling_for_point_cloud_instance_segmentation/)  
 
 ## TL;DR
 

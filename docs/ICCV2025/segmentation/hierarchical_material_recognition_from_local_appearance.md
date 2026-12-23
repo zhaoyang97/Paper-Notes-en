@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 666bccad670082a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Material Recognition from Local Appearance
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.22911](https://arxiv.org/abs/2505.22911)  
 **Code**: [Matador Project Page](https://cave.cs.columbia.edu/repository/Matador)  
 **Area**: Segmentation  
-**Keywords**: material recognition, hierarchical classification, graph attention network, texture recognition, material taxonomy, novel view synthesis, few-shot learning
+**Keywords**: material recognition, hierarchical classification, graph attention network, texture recognition, material taxonomy, novel view synthesis, few-shot learning  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/](https://en.papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/)  
 
 ## TL;DR
 

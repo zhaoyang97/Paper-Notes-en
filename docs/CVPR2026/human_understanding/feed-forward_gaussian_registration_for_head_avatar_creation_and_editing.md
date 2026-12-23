@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0b598244c825b562
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feed-forward Gaussian Registration for Head Avatar Creation and Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0b598244c825b562
 **Code**: Available (Code and model weights on project page)  
 **Area**: Human Understanding  
 **Keywords**: Gaussian Splatting, Head Avatar, Dense Semantic Correspondence, Feed-forward Registration, Registration-guided Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/](https://en.papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/)  
 
 ## TL;DR
 MATCH utilizes a transformer to directly predict "Gaussian Splatting textures under dense semantic correspondence" from calibrated multi-view images in 0.5 seconds. It bypasses the time-consuming mesh tracking and per-subject optimization—which typically take hours or even a day in traditional workflows—and directly enables cross-identity/cross-expression applications such as avatar creation, interpolation, semantic editing, and expression transfer.

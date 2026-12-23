@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0dc5afa1b960893d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/ph-gan_physics-inspired_gan_for_generating_sar_images_under_limited_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/ph-gan_physics-inspired_gan_for_generating_sar_images_under_limited_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Φ-GAN: Physics-Inspired GAN for Generating SAR Images Under Limited Data
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.02242](https://arxiv.org/abs/2503.02242)  
 **Code**: N/A  
 **Area**: Other
-**Keywords**: SAR image generation, GAN regularization, point scattering center model, physical constraints, few-shot learning
+**Keywords**: SAR image generation, GAN regularization, point scattering center model, physical constraints, few-shot learning  
+**Web**: [https://en.papernotes.org/ICCV2025/others/ph-gan_physics-inspired_gan_for_generating_sar_images_under_limited_data/](https://en.papernotes.org/ICCV2025/others/ph-gan_physics-inspired_gan_for_generating_sar_images_under_limited_data/)  
 
 ## TL;DR
 

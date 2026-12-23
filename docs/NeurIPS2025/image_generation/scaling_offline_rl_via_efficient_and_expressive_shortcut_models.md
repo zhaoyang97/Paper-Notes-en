@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6c19513904e862e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/scaling_offline_rl_via_efficient_and_expressive_shortcut_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/scaling_offline_rl_via_efficient_and_expressive_shortcut_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Offline RL via Efficient and Expressive Shortcut Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22866](https://arxiv.org/abs/2505.22866)  
 **Code**: [nico-espinosadice.github.io/projects/sorl](https://nico-espinosadice.github.io/projects/sorl)  
 **Area**: Image Generation
-**Keywords**: Offline RL, Shortcut Models, Flow Matching, Self-Consistency, Test-time Scaling
+**Keywords**: Offline RL, Shortcut Models, Flow Matching, Self-Consistency, Test-time Scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/scaling_offline_rl_via_efficient_and_expressive_shortcut_models/](https://en.papernotes.org/NeurIPS2025/image_generation/scaling_offline_rl_via_efficient_and_expressive_shortcut_models/)  
 
 ## TL;DR
 

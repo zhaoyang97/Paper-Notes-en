@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: afb8bb2a369a9f2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do LLMs Know Tool Irrelevance? Demystifying Structural Alignment Bias in Tool Invocations
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11322](https://arxiv.org/abs/2604.11322)  
 **Code**: [GitHub](https://github.com/along-l/irrelevant-tool)  
 **Area**: Interpretability  
-**Keywords**: Tool invocation, Structural Alignment Bias, Irrelevant tool rejection, Interpretability, Attention attribution
+**Keywords**: Tool invocation, Structural Alignment Bias, Irrelevant tool rejection, Interpretability, Attention attribution  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/](https://en.papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/)  
 
 ## TL;DR
 This paper identifies and formalizes "Structural Alignment Bias" in LLM tool invocation—a phenomenon where LLMs tend to call a tool when query attributes can be effectively mapped to tool parameters, even if the tool's function is irrelevant to the user's goal. The authors construct the SABEval dataset to decouple structural alignment from semantic relevance. Using Contrastive Attention Attribution, they reveal the existence of two competing internal paths: semantic check and structural matching. A proposed rebalancing strategy achieves an 80% relative error reduction.

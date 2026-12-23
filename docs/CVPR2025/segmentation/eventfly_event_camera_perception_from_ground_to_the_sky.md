@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9740d12b544742f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/) for clean math rendering, diagrams, and cross-venue search.
+
 # EventFly: Event Camera Perception from Ground to the Sky
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19916](https://arxiv.org/abs/2503.19916)  
 **Code**: Yes ([https://event-fly.github.io](https://event-fly.github.io))  
 **Area**: Segmentation  
-**Keywords**: Event camera, cross-platform domain adaptation, semantic segmentation, data mixing, adversarial training
+**Keywords**: Event camera, cross-platform domain adaptation, semantic segmentation, data mixing, adversarial training  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/](https://en.papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/)  
 
 ## TL;DR
 EventFly proposes the first cross-platform domain adaptation framework for event cameras. By identifying high-activation regions using the Event Activation Prior (EAP), blending source/target domain event data with EventBlend, and aligning feature distributions with EventMatch dual discriminators, it achieves an average improvement of 23.8% in accuracy and 77.1% in mIoU compared to source-only training on semantic segmentation tasks across three platforms: vehicle $\to$ UAV $\to$ quadruped robot.

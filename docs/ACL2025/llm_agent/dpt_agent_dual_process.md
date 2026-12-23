@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f137b45aacfce73c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Dual Process Theory in Language Agent Framework for Real-time Simultaneous Human-AI Collaboration
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: f137b45aacfce73c
 **Code**: [https://github.com/sjtu-marl/DPT-Agent](https://github.com/sjtu-marl/DPT-Agent)  
 **Area**: LLM Agent  
 **Keywords**: Dual Process Theory, Real-time Collaboration, Human-AI Collaboration, Theory of Mind, Finite State Machine  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/](https://en.papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/)  
 
 ## TL;DR
 DPT-Agent is proposed, which is the first method to systematically integrate Dual Process Theory into a language agent framework. It employs a Finite State Machine (FSM) + code-as-policy as the fast, intuitive System 1, and an LLM with Theory of Mind (ToM) + asynchronous reflection as the slow, deliberative System 2. This achieves autonomous, real-time simultaneous human-AI collaboration for the first time (in a challenging version of Overcooked).

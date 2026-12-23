@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7a539f856949e0f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/alignment-guided_score_matching_for_text-to-image_alignment_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/alignment-guided_score_matching_for_text-to-image_alignment_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7a539f856949e0f2
 **Code**: No public code; Project Page: https://jaayeon.github.io/AGSM/  
 **Area**: Image Generation / Diffusion Models / Text-Image Alignment  
 **Keywords**: Text-image alignment, diffusion models, score matching, soft token, Plackett-Luce  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/alignment-guided_score_matching_for_text-to-image_alignment_in_diffusion_models/](https://en.papernotes.org/ICML2026/image_generation/alignment-guided_score_matching_for_text-to-image_alignment_in_diffusion_models/)  
 
 ## TL;DR
 This paper proposes Alignment-Guided Score Matching, which utilizes a reward-free Plackett-Luce alignment reward to directly incorporate positive and negative text-image matching signals into the diffusion score matching objective. By training lightweight soft tokens, it improves T2I semantic alignment while mitigating common repetition and counting errors found in SoftREPA.

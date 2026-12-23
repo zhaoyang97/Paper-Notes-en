@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 341d5a9cf568738c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Modeling for Transferability Estimation of Vision Foundation Models
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 341d5a9cf568738c
 **Authors**: Yaoyan Zheng, Huiqun Wang, Nan Zhou, Di Huang (Beihang University)
 **Code**: [BUAAHugeGun/ITM](https://github.com/BUAAHugeGun/ITM)  
 **Area**: Self-Supervised Learning
-**Keywords**: Transferability Estimation, Pre-trained Model Selection, Embedding Space Evolution, Variational Approximation, Vision Foundation Models
+**Keywords**: Transferability Estimation, Pre-trained Model Selection, Embedding Space Evolution, Variational Approximation, Vision Foundation Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/](https://en.papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/)  
 
 ## TL;DR
 

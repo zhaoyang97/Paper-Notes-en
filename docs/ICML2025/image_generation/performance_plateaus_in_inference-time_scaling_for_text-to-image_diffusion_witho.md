@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2ab5bf269bc3ba1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/) for clean math rendering, diagrams, and cross-venue search.
+
 # Performance Plateaus in Inference-Time Scaling for Text-to-Image Diffusion Without External Models
 
 **Conference**: ICML2025  
@@ -23,7 +26,8 @@ content_hash: 2ab5bf269bc3ba1b
 **Authors**: Changhyun Choi, Sungha Kim, H. Jin Kim  
 **Code**: [initno official](https://github.com/xiefan-guo/initno)  
 **Area**: Image Generation  
-**Keywords**: inference-time scaling, text-to-image diffusion, initial noise optimization, Best-of-N, performance plateau, attention maps
+**Keywords**: inference-time scaling, text-to-image diffusion, initial noise optimization, Best-of-N, performance plateau, attention maps  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/](https://en.papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/)  
 
 ## TL;DR
 

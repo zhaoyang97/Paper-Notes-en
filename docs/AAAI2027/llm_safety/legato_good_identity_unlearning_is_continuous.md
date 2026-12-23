@@ -12,6 +12,9 @@ tags:
 content_hash: ce7102f121b5324a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/legato_good_identity_unlearning_is_continuous/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/legato_good_identity_unlearning_is_continuous/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEGATO: Good Identity Unlearning Is Continuous
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: ce7102f121b5324a
 **Code**: [https://github.com/sh-qiangchen/LEGATO](https://github.com/sh-qiangchen/LEGATO)  
 **Area**: Safety  
 **Keywords**: machine unlearning, identity privacy, neural ordinary differential equations, trajectory consistency  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/legato_good_identity_unlearning_is_continuous/](https://en.papernotes.org/AAAI2027/llm_safety/legato_good_identity_unlearning_is_continuous/)  
 
 ## TL;DR
 

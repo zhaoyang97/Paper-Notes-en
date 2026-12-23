@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 9c9c01b7331e99f1
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=kTuIMbhP1E](https://openreview.net/forum?id=kTuIMbhP1E)  
 **Code**: [https://github.com/microsoft/CAVEAT](https://github.com/microsoft/CAVEAT)  
 **Area**: LLM Agent  
-**Keywords**: Computer-Use Agents, Incentive-Misaligned Environments, Commercial Steering Mechanisms, Decision Robustness, Benchmark
+**Keywords**: Computer-Use Agents, Incentive-Misaligned Environments, Commercial Steering Mechanisms, Decision Robustness, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments/](https://en.papernotes.org/ICLR2027/llm_agent/caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments/)  
 
 ## TL;DR
 This paper formalizes incentive-misaligned environments and introduces CAVEAT, a controlled benchmark spanning nine high-fidelity online marketplaces and eight commercial steering mechanisms, revealing that optimal purchase rates of computer-use agents drop from 78.6% to 17.3%, diagnosing three decision-level failure modes, and mitigating them via an inference-time structured scaffold (CAVEAT-Harness, up to +80.0 percentage points) and two-stage post-training (CAVEAT-27B).

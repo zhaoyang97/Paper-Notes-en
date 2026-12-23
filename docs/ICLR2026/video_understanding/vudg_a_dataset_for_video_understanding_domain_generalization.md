@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e908344cc664e8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # VUDG: A Dataset for Video Understanding Domain Generalization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0mUiXz1TNq](https://openreview.net/forum?id=0mUiXz1TNq)  
 **Project Page**: [https://VUDG-Video.github.io](https://VUDG-Video.github.io)  
 **Area**: Video Understanding  
-**Keywords**: Domain Generalization, Video Question Answering, LVLM Evaluation, Multi-expert Annotation, Benchmark Dataset
+**Keywords**: Domain Generalization, Video Question Answering, LVLM Evaluation, Multi-expert Annotation, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/](https://en.papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/)  
 
 ## TL;DR
 VUDG constructs the first dataset specifically designed to evaluate domain generalization (DG) in video understanding. By utilizing 11 domains that share the same semantic space but vary only in visual style, viewpoint, or environmental conditions—coupled with a multi-expert cascaded automated annotation pipeline generating 36K QA pairs—the results demonstrate that nearly all models, including the strongest LVLMs, suffer significant performance degradation when encountering domain shifts.

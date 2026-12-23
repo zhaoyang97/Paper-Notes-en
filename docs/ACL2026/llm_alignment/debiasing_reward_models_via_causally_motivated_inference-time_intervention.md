@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 377edcde58b4c6f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debiasing Reward Models via Causally Motivated Inference-Time Intervention
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.27495](https://arxiv.org/abs/2604.27495)  
 **Code**: Repository link not disclosed in the paper (not in cache)  
 **Area**: LLM Alignment / RLHF / Causal Intervention / Interpretability  
-**Keywords**: reward model, causal intervention, neuron editing, length bias, formatting bias
+**Keywords**: reward model, causal intervention, neuron editing, length bias, formatting bias  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/](https://en.papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/)  
 
 ## TL;DR
 The authors view the Bradley-Terry reward model as a causal graph for estimating total effect and identify bias-specific neurons (accounting for < 2% of total neurons) highly correlated with activations of five stylistic biases (length / paragraph / word overlap / exclamation mark / bold). During inference, these neuron activations are replaced with validation set medians (estimating the controlled direct effect). This approach eliminates bias without performance degradation on RewardBench / RM-Bench. When used downstream with DPO, it allows an 8B model's alignment score to match that of a 70B SOTA reward model.

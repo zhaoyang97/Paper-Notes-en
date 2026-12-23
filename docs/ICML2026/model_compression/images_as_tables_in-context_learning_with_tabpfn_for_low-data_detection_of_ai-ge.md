@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9fb02941ea26e848
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Images as Tables: In-Context Learning with TabPFN for Low-Data Detection of AI-Generated Images
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 9fb02941ea26e848
 **Code**: https://github.com/jpwalter30/Towards-Generalizable-Detection-of-AI-Generated-Images  
 **Area**: AI-Generated Image Detection / Tabular Foundation Models / In-Context Learning  
 **Keywords**: AIGC Detection, TabPFN, DINOv3, In-Context Learning, Cross-Generator Transfer  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/](https://en.papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/)  
 
 ## TL;DR
 The authors reformulate AI-generated image detection into a three-stage pipeline: first, a frozen DINOv3 compresses each image into a 768-dimensional CLS vector; next, PCA reduces this to 500 dimensions to serve as a single row in a table; finally, TabPFN performs in-context inference. This approach transforms the need to "retrain classification heads for new generators" into simply "replacing context samples in TabPFN." In low-data and cross-generator scenarios on GenImage, this method leads the strong baseline LATTE by up to 8.2% and wins in 54 out of 64 generator transfer pairs.

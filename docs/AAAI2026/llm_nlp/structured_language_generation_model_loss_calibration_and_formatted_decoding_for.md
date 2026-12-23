@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 68a5cb7b97960c63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Language Generation Model: Loss Calibration and Formatted Decoding for Efficient Text
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: 68a5cb7b97960c63
 - **Code**: Not provided
 - **Area**: LLM Evaluation
 - **Keywords**: Structured generation, format-aware decoding, loss calibration, named entity recognition, information extraction, low-resource adaptation
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/](https://en.papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/)
 
 ## TL;DR
 

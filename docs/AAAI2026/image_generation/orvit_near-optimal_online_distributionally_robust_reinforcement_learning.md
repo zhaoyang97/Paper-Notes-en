@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4787c3a09abc0b39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/orvit_near-optimal_online_distributionally_robust_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/orvit_near-optimal_online_distributionally_robust_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORVIT: Near-Optimal Online Distributionally Robust Reinforcement Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.03768](https://arxiv.org/abs/2508.03768)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Distributionally Robust RL, online learning, f-divergence, Minimax Optimal, Sample Complexity
+**Keywords**: Distributionally Robust RL, online learning, f-divergence, Minimax Optimal, Sample Complexity  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/orvit_near-optimal_online_distributionally_robust_reinforcement_learning/](https://en.papernotes.org/AAAI2026/image_generation/orvit_near-optimal_online_distributionally_robust_reinforcement_learning/)  
 
 ## TL;DR
 

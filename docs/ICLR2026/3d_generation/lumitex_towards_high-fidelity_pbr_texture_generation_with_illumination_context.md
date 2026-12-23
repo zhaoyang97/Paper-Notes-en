@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 584280a8cf78fe75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # LumiTex: Towards High-Fidelity PBR Texture Generation with Illumination Context
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 584280a8cf78fe75
 **Paper**: [https://lumitex.vercel.app](https://lumitex.vercel.app)  
 **Code**: Not disclosed  
 **Area**: 3D Generation & Editing  
-**Keywords**: PBR Materials, Illumination Context, Multi-view Diffusion, Material Decomposition, Texture Completion
+**Keywords**: PBR Materials, Illumination Context, Multi-view Diffusion, Material Decomposition, Texture Completion  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/](https://en.papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/)  
 
 ## TL;DR
 LumiTex focuses on PBR texture generation given a mesh and a reference image, integrating multi-view illumination context, branched albedo/metallic-roughness material inference, and geometry-guided view completion based on LVSM into a single pipeline. It outperforms open-source and commercial baselines in texture quality, relighting consistency, and human preference.

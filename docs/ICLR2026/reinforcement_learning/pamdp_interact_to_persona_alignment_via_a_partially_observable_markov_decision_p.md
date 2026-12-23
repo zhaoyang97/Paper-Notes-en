@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 106052d98f0e7d46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAMDP: Interact to Persona Alignment via a Partially Observable Markov Decision Process
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tNWZVoVPzZ](https://openreview.net/forum?id=tNWZVoVPzZ)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Alignment / Personalized Dialogue  
-**Keywords**: Persona Alignment, POMDP, Dual Critic, Continuous Latent Action, Multi-turn Dialogue
+**Keywords**: Persona Alignment, POMDP, Dual Critic, Continuous Latent Action, Multi-turn Dialogue  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/](https://en.papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/)  
 
 ## TL;DR
 This paper models "gradual alignment to user persona during multi-turn interaction" as a Partially Observable Markov Decision Process (PAMDP) where user profiles are unobservable. It utilizes a lightweight Actor with continuous latent space actions and a "partial state + full state" dual Critic for unbiased advantage estimation, achieving higher alignment win rates and cumulative rewards on both offline datasets and online simulators.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2825e2d34ef67d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # HVI: A New Color Space for Low-light Image Enhancement
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20272](https://arxiv.org/abs/2502.20272)  
 **Code**: [https://github.com/Fediory/HVI-CIDNet](https://github.com/Fediory/HVI-CIDNet)  
 **Area**: Image Restoration / Low-Light Image Enhancement  
-**Keywords**: Low-light Image Enhancement, Color Space, HVI Color Space, Color Decoupling, CIDNet
+**Keywords**: Low-light Image Enhancement, Color Space, HVI Color Space, Color Decoupling, CIDNet  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/](https://en.papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/)  
 
 ## TL;DR
 This paper proposes a new color space HVI (Horizontal/Vertical-Intensity), which eliminates red artifacts through polarized HS mapping, compresses black artifacts in dark regions using a learnable intensity component, and outperforms existing low-light enhancement state-of-the-art methods across 10 datasets in combination with the decoupling network CIDNet.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3d5830da721082f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/) for clean math rendering, diagrams, and cross-venue search.
+
 # LungNoduleAgent: A Collaborative Multi-Agent System for Precision Diagnosis of Lung Nodules
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.21042](https://arxiv.org/abs/2511.21042)  
 **Code**: [GitHub](https://github.com/ImYangC7/LungNoduleAgent)  
 **Area**: LLM Agent  
-**Keywords**: lung nodule diagnosis, multi-agent collaboration, vision-language model, CT report generation, malignancy grading
+**Keywords**: lung nodule diagnosis, multi-agent collaboration, vision-language model, CT report generation, malignancy grading  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/](https://en.papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/)  
 
 ## TL;DR
 

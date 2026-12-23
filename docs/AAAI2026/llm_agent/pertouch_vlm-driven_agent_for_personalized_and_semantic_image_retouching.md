@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9844a6229098419a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/pertouch_vlm-driven_agent_for_personalized_and_semantic_image_retouching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/pertouch_vlm-driven_agent_for_personalized_and_semantic_image_retouching/) for clean math rendering, diagrams, and cross-venue search.
+
 # PerTouch: VLM-Driven Agent for Personalized and Semantic Image Retouching
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12998](https://arxiv.org/abs/2511.12998)  
 **Code**: [https://github.com/Auroral703/PerTouch](https://github.com/Auroral703/PerTouch)  
 **Area**: LLM Agent
-**Keywords**: VLM Agent, Image Retouching, Personalized Editing, Semantic Awareness, Diffusion Model, Scene Memory
+**Keywords**: VLM Agent, Image Retouching, Personalized Editing, Semantic Awareness, Diffusion Model, Scene Memory  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/pertouch_vlm-driven_agent_for_personalized_and_semantic_image_retouching/](https://en.papernotes.org/AAAI2026/llm_agent/pertouch_vlm-driven_agent_for_personalized_and_semantic_image_retouching/)  
 
 ## TL;DR
 

@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: c93c3da29cae7328
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enabling_chatbots_with_eyes_and_ears_an_immersive_multimodal_conversation_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enabling_chatbots_with_eyes_and_ears_an_immersive_multimodal_conversation_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enabling Chatbots with Eyes and Ears: An Immersive Multimodal Conversation System
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00421](https://arxiv.org/abs/2506.00421)  
 **Code**: None  
 **Area**: LLM (Other)  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enabling_chatbots_with_eyes_and_ears_an_immersive_multimodal_conversation_system/](https://en.papernotes.org/ACL2025/llm_nlp/enabling_chatbots_with_eyes_and_ears_an_immersive_multimodal_conversation_system/)  
 
 ## TL;DR
 

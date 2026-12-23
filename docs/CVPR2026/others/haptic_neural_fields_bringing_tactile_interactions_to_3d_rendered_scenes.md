@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c34ebc3b71a9e8db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Haptic Neural Fields: Bringing Tactile Interactions to 3D Rendered Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Stefani_Haptic_Neural_Fields_Bringing_Tactile_Interactions_to_3D_Rendered_Scenes_CVPR_2026_paper.html)  
 **Code**: Project page (mentioned in paper, no explicit GitHub link provided, ⚠️ subject to the original text)  
 **Area**: Others  
-**Keywords**: Haptic Neural Fields, Vibrotactile Synthesis, Temporal Volume Rendering, Cross-sensor Contrastive Learning, NeRF/3DGS Interaction
+**Keywords**: Haptic Neural Fields, Vibrotactile Synthesis, Temporal Volume Rendering, Cross-sensor Contrastive Learning, NeRF/3DGS Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/](https://en.papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/)  
 
 ## TL;DR
 This paper proposes Haptic Neural Fields (HNF), upgrading NeRF/3DGS-reconstructed 3D scenes from "visual-only" to "tactilely interactive". Given a contact trajectory and normal force, the model borrows from NeRF volume rendering but shifts the accumulation from the spatial to the temporal domain, synthesizing the vibrotactile acceleration signals that a fingertip accelerometer would realistically measure. Additionally, a cross-sensor contrastive space is leveraged to bridge two distinct types of tactile sensors, GelSight and DIGIT.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 112bbf4e389a2c35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeXOCR: Advancing Document OCR Models for Compilable Page-to-LaTeX Reconstruction
 
 **Conference**: ACL2026  
 **arXiv**: [2604.22880](https://arxiv.org/abs/2604.22880)  
 **Code**: To be confirmed (The paper page contains Data & Models / Code anchors, but specific links are not currently preserved in the arXiv abs cache)  
 **Area**: Document OCR / Reinforcement Learning  
-**Keywords**: Page-to-LaTeX, Document OCR, Compilable LaTeX, RLVR, Unit Test Reward
+**Keywords**: Page-to-LaTeX, Document OCR, Compilable LaTeX, RLVR, Unit Test Reward  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/](https://en.papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/)  
 
 ## TL;DR
 This paper advances scientific PDF OCR from "converting to text/Markdown" to "reconstructing page-level LaTeX that is compilable without manual intervention." It proposes TEXOCR-Bench, TEXOCR-Train, and a two-stage SFT+RLVR training paradigm, enabling a Qwen3-VL-2B derivative model to significantly outperform open-source baselines of the same scale in structural consistency, citation validity, and compilation success rate.

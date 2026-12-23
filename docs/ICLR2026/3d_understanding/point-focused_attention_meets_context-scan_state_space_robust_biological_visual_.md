@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 364d85e52e2528d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point-Focused Attention Meets Context-Scan State Space: Robust Biological Visual Perception for Point Cloud Representation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KQPoMbxInu](https://openreview.net/forum?id=KQPoMbxInu)  
 **Code**: https://github.com/Point-Cloud-Learning/PointLearner  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud, Foveal Vision, Attention, State Space Model, Hilbert Curve
+**Keywords**: Point Cloud, Foveal Vision, Attention, State Space Model, Hilbert Curve  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/](https://en.papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/)  
 
 ## TL;DR
 PointLearner utilizes a biomimetic "focus-then-scan" design—Point-Focused Attention (simulating foveal vision) and Context-Scan State Space (simulating saccadic reasoning)—to model local fine-grained structures and global long-range dependencies under linear complexity. It achieves SOTA performance on ModelNet40/ScanObjectNN/ShapeNet/S3DIS and demonstrates strong robustness to noise and sparse sampling.

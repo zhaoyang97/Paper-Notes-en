@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 234c16b22e443444
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Semantic Bias Mitigation for Diverse Text-To-3D Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Multimodal_Semantic_Bias_Mitigation_for_Diverse_Text-To-3D_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D Generation, Bias Localization, Bias Mitigation, Word-level Gradients, Data Augmentation
+**Keywords**: Text-to-3D Generation, Bias Localization, Bias Mitigation, Word-level Gradients, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/](https://en.papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/)  
 
 ## TL;DR
 To address the "cross-modal bias" in large text-to-3D models (e.g., TRELLIS)—where models are overly sensitive to prompt formatting, focus only on a few keywords, and struggle with complex descriptions—this paper proposes a "localization-quantization-mitigation" framework. It utilizes gradients backpropagated from a 3D quality evaluation model to locate biases at the word level. Based on this, GPT-4 and external 3D generators are used to construct semantically rich and visually reliable text-3D pairs to fine-tune the large model. This approach generates higher-quality 3D content that is more diverse and better aligned with text, surpassing 8 SOTA methods on MATE-3D and T³Bench.

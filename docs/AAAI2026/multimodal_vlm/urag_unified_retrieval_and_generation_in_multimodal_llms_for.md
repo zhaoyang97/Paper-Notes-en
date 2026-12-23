@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 275c55906d37eed2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # URaG: Unified Retrieval and Generation in Multimodal LLMs for Efficient Long Document Understanding
 
 **Conference**: AAAI 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: 275c55906d37eed2
 **Code**: [https://github.com/shi-yx/URaG](https://github.com/shi-yx/URaG)  
 **Area**: Multimodal Large Language Models / Document Understanding  
 **Keywords**: Long document understanding, unified retrieval-generation, cross-modal retrieval, Transformer layer attention analysis, token efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/](https://en.papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/)  
 
 ## TL;DR
 URaG identifies a human-like "coarse-to-fine" reasoning pattern in MLLMs processing long documents—shallow layers exhibit uniformly distributed attention while deep layers concentrate on evidence pages. Motivated by this insight, a lightweight cross-modal retrieval module is inserted at layer 6 (comprising only 0.05% of total parameters) to select the Top-5 relevant pages and discard the remainder, achieving SOTA performance while reducing computation by 44–56%.

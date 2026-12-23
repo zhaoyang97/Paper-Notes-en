@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6c8be9f5940b93e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/) for clean math rendering, diagrams, and cross-venue search.
+
 # All That Glitters Is Not Gold: Key-Secured 3D Secrets within 3D Gaussian Splatting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CcxIDaTfLB](https://openreview.net/forum?id=CcxIDaTfLB)  
 **Code**: https://github.com/RY-Paper/KeySS  
 **Area**: Safety  
-**Keywords**: 3D Gaussian Splatting, Steganography, Key Control, Optimal Transport, Multi-Secret Hiding
+**Keywords**: 3D Gaussian Splatting, Steganography, Key Control, Optimal Transport, Multi-Secret Hiding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/](https://en.papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/)  
 
 ## TL;DR
 KeySS transforms "hiding multiple 3DGS secret scenes within a single 3DGS cover scene" into an end-to-end trainable framework. It employs a decoder controlled by CLIP-encoded keys to directly map cover Gaussians to secret Gaussians; incorrect keys result in reconstructing only the cover. The study identifies that different Gaussian attributes contribute unequally to hiding secrets (opacity is effective, while spherical harmonics are nearly useless). It proposes the 3D-Sinkhorn distance to measure steganographic imperceptibility in the Gaussian parameter space, ultimately surpassing GS-Hider in reconstruction fidelity and anti-detection security.

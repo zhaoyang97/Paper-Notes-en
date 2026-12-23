@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2238dfcd2e68bb0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transforming Podcast Preview Generation: From Expert Models to LLM-Based Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23908](https://arxiv.org/abs/2505.23908)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: podcast preview, LLM application, content understanding, A/B testing, industry deployment
+**Keywords**: podcast preview, LLM application, content understanding, A/B testing, industry deployment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/](https://en.papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/)  
 
 ## TL;DR
 Spotify proposes using an LLM (Gemini 1.5 Pro) to replace the legacy multi-model feature engineering pipeline for generating podcast preview clips. This approach significantly outperforms the traditional system in both offline human evaluation and online A/B testing, achieving a 4.6% increase in user engagement duration and a 5x improvement in processing efficiency.

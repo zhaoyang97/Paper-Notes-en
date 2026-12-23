@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0014ed9a3138bf9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/flattening_hierarchies_with_policy_bootstrapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/flattening_hierarchies_with_policy_bootstrapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flattening Hierarchies with Policy Bootstrapping
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.14975](https://arxiv.org/abs/2505.14975)  
 **Code**: [https://johnlyzhou.github.io/saw/](https://johnlyzhou.github.io/saw/)  
 **Area**: Image Generation
-**Keywords**: Offline goal-conditioned reinforcement learning, hierarchical reinforcement learning, policy bootstrapping, subgoals, long-horizon tasks
+**Keywords**: Offline goal-conditioned reinforcement learning, hierarchical reinforcement learning, policy bootstrapping, subgoals, long-horizon tasks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/flattening_hierarchies_with_policy_bootstrapping/](https://en.papernotes.org/NeurIPS2025/image_generation/flattening_hierarchies_with_policy_bootstrapping/)  
 
 ## TL;DR
 

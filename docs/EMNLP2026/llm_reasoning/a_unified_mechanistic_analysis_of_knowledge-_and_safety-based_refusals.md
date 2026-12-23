@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: 07f0422b18ccd567
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Mechanistic Analysis of Knowledge- and Safety-Based Refusals
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1111/)  
 **Area**: LLM Reasoning  
-**Keywords**: refusal mechanisms, knowledge-based refusal, safety-based refusal, mechanistic interpretability, activation steering
+**Keywords**: refusal mechanisms, knowledge-based refusal, safety-based refusal, mechanistic interpretability, activation steering  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/](https://en.papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/)  
 
 ## TL;DR
 By establishing a rigorously controlled benchmark of 213 contrastive quadruples alongside sequential tuning schedules, this paper uncovers that LLM refusal operates via a unified "commit-then-specify" process, where an early shared refusal direction triggers abstention before late-layer heads and MLPs specify whether grounds are epistemic or normative.

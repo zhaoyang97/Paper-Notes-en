@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4565ff250ff62366
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaBet: Gradient-free Layer Selection for Efficient Training of Deep Neural Networks
 
 **Conference**: CVPR2026  
 **arXiv**: [2510.03101](https://arxiv.org/abs/2510.03101)  
 **Code**: [https://github.com/Nokia-Bell-Labs/efficient_layer_selection](https://github.com/Nokia-Bell-Labs/efficient_layer_selection)  
 **Area**: Model Compression  
-**Keywords**: Layer Selection, Betti Numbers, Topological Data Analysis, Gradient-free Fine-tuning, Edge Devices, Transfer Learning
+**Keywords**: Layer Selection, Betti Numbers, Topological Data Analysis, Gradient-free Fine-tuning, Edge Devices, Transfer Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/](https://en.papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/)  
 
 ## TL;DR
 This paper proposes AdaBet, a gradient-free layer selection method based on algebraic topology (the first Betti number $b_1$). By calculating the topological complexity of the activation space of each layer through only a forward pass, it determines which layers require fine-tuning without the need for labels, gradients, or backpropagation. On ResNet50/VGG16/MobileNetV2/ViT-B16, AdaBet achieves higher accuracy than full training with only 10% of layers fine-tuned, while reducing peak memory by approximately 40%.

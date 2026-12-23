@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f42d220dc5da805
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bad Seeing or Bad Thinking? Rewarding Perception for Vision-Language Reasoning
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2605.14054](https://arxiv.org/abs/2605.14054)  
 **Code**: To be open-sourced (authors committed to releasing data/code/models)  
 **Area**: Multimodal VLM / Vision-Language Reasoning / Reinforcement Learning  
-**Keywords**: VLM, RL, Modality Credit Assignment, GRPO, Structured Verbal Verification
+**Keywords**: VLM, RL, Modality Credit Assignment, GRPO, Structured Verbal Verification  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/](https://en.papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/)  
 
 ## TL;DR
 This paper enforces a split in VLM output into `<recognition>` perception blocks and `<think>` reasoning blocks. It introduces a perception reward $R_P$ determined by whether a "blindfolded" text reasoning agent (which only sees the VLM's perception text without the image) can correctly answer the question, paired with Structured Verbal Verification (SVV) as an outcome reward $R_O$. MoCA uses $R_P$ as a gate for modality-level credit assignment, enabling a 7B model to improve across 9 perception/reasoning/rich-modality benchmarks simultaneously, surpassing GPT-4o on multiple metrics.

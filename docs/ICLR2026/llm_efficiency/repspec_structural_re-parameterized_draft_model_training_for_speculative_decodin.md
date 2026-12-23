@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35a2fb02e9a70fb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/) for clean math rendering, diagrams, and cross-venue search.
+
 # RepSpec: Structural Re-parameterized Draft Model Training for Speculative Decoding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bqEi97qzzz](https://openreview.net/forum?id=bqEi97qzzz)  
 **Code**: TBD  
 **Area**: LLM Efficiency / Speculative Decoding  
-**Keywords**: Speculative Decoding, Draft Model, Structural Re-parameterization, EAGLE, Training-Inference Decoupling
+**Keywords**: Speculative Decoding, Draft Model, Structural Re-parameterization, EAGLE, Training-Inference Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/](https://en.papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/)  
 
 ## TL;DR
 RepSpec adopts the structural re-parameterization idea from RepVGG, splitting each linear layer of the speculative decoding draft model into a multi-branch redundant structure during **training** and merging them back losslessly into a single layer during **inference**. This enhances the draft model's capability without increasing inference overhead. By adding a "LoRA-style non-linear hybrid branch" to further extend the accepted sequence length, it accelerates the SOTA EAGLE-3 by 4%–10%.

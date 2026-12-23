@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c873849f673c9b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatiotemporal Pyramid Flow Matching for Climate Emulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Irvin_Spatiotemporal_Pyramid_Flow_Matching_for_Climate_Emulation_CVPR_2026_paper.html)  
 **Code**: https://github.com/stanfordmlgroup/spf  
 **Area**: Diffusion/Flow Matching Generative Models · Climate Emulation  
-**Keywords**: Flow Matching, Spatiotemporal Pyramid, Climate Emulation, Probabilistic Emulator, Multi-time scale
+**Keywords**: Flow Matching, Spatiotemporal Pyramid, Climate Emulation, Probabilistic Emulator, Multi-time scale  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/](https://en.papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/)  
 
 ## TL;DR
 The "coarse-to-fine" pyramid flow matching is extended to both spatial and temporal dimensions, proposing Spatiotemporal Pyramid Flow (SPF). Using a DiT network for parallel sampling of decadal/yearly/monthly climate fields in pixel space, it achieves 15–28× faster speeds than autoregressive climate emulators while attaining superior CRPS/RMSE on ClimateBench.

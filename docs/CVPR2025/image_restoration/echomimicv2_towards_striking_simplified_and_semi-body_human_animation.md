@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea8197f61bd94750
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.10061](https://arxiv.org/abs/2411.10061)  
 **Code**: [https://github.com/antgroup/echomimic_v2](https://github.com/antgroup/echomimic_v2)  
 **Area**: Image Inpainting  
-**Keywords**: Human Animation, Audio-driven, Semi-body Animation, Pose Simplification, Diffusion Models
+**Keywords**: Human Animation, Audio-driven, Semi-body Animation, Pose Simplification, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/](https://en.papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/)  
 
 ## TL;DR
 This paper proposes an Audio-Pose Dynamic Harmonization (APDH) strategy to progressively shift control from full-body poses to audio—gradually removing keypoints (retaining hands) while expanding the audio control scope (from lips to the full body). This secures high-quality semi-body animation driven only by audio, a reference image, and hand poses.

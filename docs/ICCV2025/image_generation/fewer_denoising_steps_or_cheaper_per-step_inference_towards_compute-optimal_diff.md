@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f374c1c641a6994e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fewer Denoising Steps or Cheaper Per-Step Inference: Towards Compute-Optimal Diffusion Model Deployment
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.06160](https://arxiv.org/abs/2508.06160)  
 **Code**: [https://github.com/GATECH-EIC/PostDiff](https://github.com/GATECH-EIC/PostDiff)  
 **Area**: Diffusion Models / Model Compression
-**Keywords**: diffusion model acceleration, mixed-resolution denoising, module caching, training-free compression, compute-optimal deployment
+**Keywords**: diffusion model acceleration, mixed-resolution denoising, module caching, training-free compression, compute-optimal deployment  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/](https://en.papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/)  
 
 ## TL;DR
 

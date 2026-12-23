@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ade8ae131b002528
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/decision_tree_learning_on_product_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/decision_tree_learning_on_product_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decision Tree Learning on Product Spaces
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12983](https://arxiv.org/abs/2605.12983)  
 **Code**: None (Theoretical paper)  
 **Area**: Learning Theory / Decision Tree Learning  
-**Keywords**: top-down greedy heuristic, influence splitting, product distribution, PAC learning, parameter-free
+**Keywords**: top-down greedy heuristic, influence splitting, product distribution, PAC learning, parameter-free  
+**Web**: [https://en.papernotes.org/ICML2026/others/decision_tree_learning_on_product_spaces/](https://en.papernotes.org/ICML2026/others/decision_tree_learning_on_product_spaces/)  
 
 ## TL;DR
 This paper extends the theoretical guarantees of Blanc et al. (ITCS'20) for the "top-down greedy decision tree heuristic" from uniform distributions to **arbitrary product distributions**. It provides an upper bound on tree size of $\exp(\Delta_\mathrm{opt} D_\mathrm{opt}\log(e/\epsilon))$ (strictly superior to ITCS'20 in the full binary tree case) and is **entirely parameter-free**, requiring no prior knowledge of the optimal tree size or depth.

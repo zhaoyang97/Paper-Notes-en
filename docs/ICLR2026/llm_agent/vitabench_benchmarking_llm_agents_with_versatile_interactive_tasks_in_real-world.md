@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c63aada8e84de4a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/vitabench_benchmarking_llm_agents_with_versatile_interactive_tasks_in_real-world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/vitabench_benchmarking_llm_agents_with_versatile_interactive_tasks_in_real-world/) for clean math rendering, diagrams, and cross-venue search.
+
 # VitaBench: Benchmarking LLM Agents with Versatile Interactive Tasks in Real-world Applications
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rtcX9qOBaz](https://openreview.net/forum?id=rtcX9qOBaz)  
 **Code**: https://vitabench.github.io  
 **Area**: Agent / LLM Evaluation  
-**Keywords**: Agent Benchmark, Tool Calling, Multi-turn Interaction, User Simulator, Rubric Evaluation
+**Keywords**: Agent Benchmark, Tool Calling, Multi-turn Interaction, User Simulator, Rubric Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/vitabench_benchmarking_llm_agents_with_versatile_interactive_tasks_in_real-world/](https://en.papernotes.org/ICLR2026/llm_agent/vitabench_benchmarking_llm_agents_with_versatile_interactive_tasks_in_real-world/)  
 
 ## TL;DR
 VitaBench abstracts three major life service scenarios—food delivery, in-store consumption, and online travel—into a sophisticated "life service" simulation environment containing 66 tools and 400 tasks. It replaces domain policy documents with tool dependency graphs to force autonomous exploration by agents and employs a rubric sliding window evaluator for scoring. Results indicate that even the strongest models achieve only a 30% success rate on cross-scenario tasks.

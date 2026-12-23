@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc69e2495185e715
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstructing the Local Density Field with Combined Convolutional and Point Cloud Architecture
 
 **Conference**: NeurIPS 2025 (ML4PS Workshop)
 **arXiv**: [2510.08573](https://arxiv.org/abs/2510.08573)  
 **Code**: None  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Dark matter density field reconstruction, U-Net, DeepSets, point cloud, peculiar velocity
+**Keywords**: Dark matter density field reconstruction, U-Net, DeepSets, point cloud, peculiar velocity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/](https://en.papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/)  
 
 ## TL;DR
 This paper proposes a hybrid neural network architecture combining convolutional networks (U-Net) and point cloud networks (DeepSets) to reconstruct the local dark matter density field from line-of-sight peculiar velocities of dark matter halos, achieving significant improvements over purely convolutional and linear reconstruction methods at small scales.

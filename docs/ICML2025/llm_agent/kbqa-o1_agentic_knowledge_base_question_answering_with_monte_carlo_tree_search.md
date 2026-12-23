@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: b4e56566423a41fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # KBQA-o1: Agentic Knowledge Base Question Answering with Monte Carlo Tree Search
 
 **Conference**: ICML2025  
 **arXiv**: [2501.18922](https://arxiv.org/abs/2501.18922)  
 **Code**: [LHRLAB/KBQA-o1](https://github.com/LHRLAB/KBQA-o1)  
 **Area**: LLM Agent  
-**Keywords**: Knowledge Base Question Answering, KBQA, Monte Carlo Tree Search, MCTS, ReAct Agent, Low-resource, Logical Form Generation
+**Keywords**: Knowledge Base Question Answering, KBQA, Monte Carlo Tree Search, MCTS, ReAct Agent, Low-resource, Logical Form Generation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/](https://en.papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/)  
 
 ## TL;DR
 KBQA-o1 is proposed, which combines a ReAct Agent with Monte Carlo Tree Search (MCTS) to perform knowledge base question answering through heuristic search driven by policy and reward models. Under low-resource settings, it improves the GrailQA F1 from 48.5% (GPT-3.5-turbo SOTA) to 78.5% using Llama-3.1-8B.

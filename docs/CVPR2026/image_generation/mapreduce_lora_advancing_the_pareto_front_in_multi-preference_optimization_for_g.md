@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 51cbb79b0c7e45d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.20629](https://arxiv.org/abs/2511.20629)  
 **Code**: [https://github.com/SHI-Labs/MapReduce-LoRA](https://github.com/SHI-Labs/MapReduce-LoRA)  
 **Area**: Image Generation  
-**Keywords**: multi-preference optimization, LoRA merging, Pareto front, alignment tax, RLHF, text-to-image, text-to-video
+**Keywords**: multi-preference optimization, LoRA merging, Pareto front, alignment tax, RLHF, text-to-image, text-to-video  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/](https://en.papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/)  
 
 ## TL;DR
 This work proposes MapReduce LoRA and RaTE, two complementary methods to advance the Pareto front in multi-preference optimization: the former pushes the Pareto front progressively via a "Map (parallel training of preference experts) + Reduce (iterative merging)" strategy; the latter enables composable preference control during inference by learning reward-aware token embeddings.

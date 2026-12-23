@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29d7619fbe24063b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/alleviating_distribution_shift_in_synthetic_data_for_machine_translation_quality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/alleviating_distribution_shift_in_synthetic_data_for_machine_translation_quality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alleviating Distribution Shift in Synthetic Data for Machine Translation Quality Estimation
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19941](https://arxiv.org/abs/2502.19941)  
 **Code**: [https://github.com/NJUNLP/njuqe](https://github.com/NJUNLP/njuqe)  
 **Area**: Multilingual Translation  
-**Keywords**: Quality Estimation, Distribution Shift, Synthetic Data, MQM Annotation, Translation Quality Estimation
+**Keywords**: Quality Estimation, Distribution Shift, Synthetic Data, MQM Annotation, Translation Quality Estimation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/alleviating_distribution_shift_in_synthetic_data_for_machine_translation_quality/](https://en.papernotes.org/ACL2025/multilingual_mt/alleviating_distribution_shift_in_synthetic_data_for_machine_translation_quality/)  
 
 ## TL;DR
 

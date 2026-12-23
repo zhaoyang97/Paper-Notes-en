@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: beb9bd8fec348089
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/calico_part-focused_semantic_co-segmentation_with_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/calico_part-focused_semantic_co-segmentation_with_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calico: Part-Focused Semantic Co-Segmentation with Large Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19331](https://arxiv.org/abs/2412.19331)  
 **Code**: [https://plan-lab.github.io/calico](https://plan-lab.github.io/calico)  
 **Area**: Multimodal VLM  
-**Keywords**: Part-Level Co-Segmentation, Multi-Image Reasoning, Semantic Correspondence, Large Vision-Language Models, Parameter-Efficient Tuning
+**Keywords**: Part-Level Co-Segmentation, Multi-Image Reasoning, Semantic Correspondence, Large Vision-Language Models, Parameter-Efficient Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/calico_part-focused_semantic_co-segmentation_with_large_vision-language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/calico_part-focused_semantic_co-segmentation_with_large_vision-language_models/)  
 
 ## TL;DR
 

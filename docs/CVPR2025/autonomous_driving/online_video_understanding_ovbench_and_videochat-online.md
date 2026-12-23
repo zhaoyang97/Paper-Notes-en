@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e011e58aa2a64873
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/online_video_understanding_ovbench_and_videochat-online/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/online_video_understanding_ovbench_and_videochat-online/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Video Understanding: OVBench and VideoChat-Online
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.00584](https://arxiv.org/abs/2501.00584)  
 **Code**: [https://videochat-online.github.io/](https://videochat-online.github.io/)  
 **Area**: Autonomous Driving  
-**Keywords**: Online video understanding, streaming video, pyramid memory bank, spatiotemporal awareness, benchmark
+**Keywords**: Online video understanding, streaming video, pyramid memory bank, spatiotemporal awareness, benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/online_video_understanding_ovbench_and_videochat-online/](https://en.papernotes.org/CVPR2025/autonomous_driving/online_video_understanding_ovbench_and_videochat-online/)  
 
 ## TL;DR
 This work advances online video understanding from three perspectives: evaluation benchmarks, model architectures, and training strategies. It proposes OVBench (an online video QA benchmark containing 16 subtasks across 6 task types), designs a Pyramid Memory Bank (PMB) to efficiently compress streaming video information, and builds the 4B-parameter VideoChat-Online model through progressive offline-to-online training, outperforming a 7B offline model by 4.2% on OVBench.

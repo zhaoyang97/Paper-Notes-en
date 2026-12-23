@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83f0126d00f97918
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/from_reward-free_representations_to_preferences_rethinking_offline_preference-ba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/from_reward-free_representations_to_preferences_rethinking_offline_preference-ba/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Reward-Free Representations to Preferences: Rethinking Offline Preference-Based Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01123](https://arxiv.org/abs/2606.01123)  
 **Code**: https://github.com/rl-bandits-lab/FB-PbRL (Available)  
 **Area**: Reinforcement Learning / Preference Learning  
-**Keywords**: PbRL, Forward-Backward Representation, Contrastive Learning, Zero-Shot RL, Successor Measure
+**Keywords**: PbRL, Forward-Backward Representation, Contrastive Learning, Zero-Shot RL, Successor Measure  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/from_reward-free_representations_to_preferences_rethinking_offline_preference-ba/](https://en.papernotes.org/ICML2026/reinforcement_learning/from_reward-free_representations_to_preferences_rethinking_offline_preference-ba/)  
 
 ## TL;DR
 This paper reformulates Offline Preference-Based Reinforcement Learning (PbRL) within the Forward-Backward (FB) representation space. It proves that under the FB framework, the standard Bradley-Terry preference loss is equivalent to the SimCLR contrastive loss. Consequently, it proposes FB-PbRL: first pretraining FB representations on reward-free offline data, then using a contrastive objective on preference data to search for the task vector $\boldsymbol{z}^\star$ and fine-tune the representations. The entire pipeline avoids training any explicit reward or preference models.

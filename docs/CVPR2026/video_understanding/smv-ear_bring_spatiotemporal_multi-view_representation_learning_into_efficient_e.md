@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac01609232409414
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/smv-ear_bring_spatiotemporal_multi-view_representation_learning_into_efficient_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/smv-ear_bring_spatiotemporal_multi-view_representation_learning_into_efficient_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMV-EAR: Bring Spatiotemporal Multi-View Representation Learning into Efficient Event-Based Action Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SMV-EAR_Bring_Spatiotemporal_Multi-View_Representation_Learning_into_Efficient_Event-Based_Action_CVPR_2026_paper.html)  
 **Code**: https://github.com/Fineshawray/SMV-EAR  
 **Area**: Video Understanding / Event-Based Action Recognition  
-**Keywords**: Event Camera, Action Recognition, Multi-view Representation, Translation Invariance, Dynamic Fusion
+**Keywords**: Event Camera, Action Recognition, Multi-view Representation, Translation Invariance, Dynamic Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/smv-ear_bring_spatiotemporal_multi-view_representation_learning_into_efficient_e/](https://en.papernotes.org/CVPR2026/video_understanding/smv-ear_bring_spatiotemporal_multi-view_representation_learning_into_efficient_e/)  
 
 ## TL;DR
 For Event-Based Action Recognition (EAR), rather than aggregating events into H-W frames along the temporal axis, this paper projects them along the H/W axes into two "temporal views" (T-H and T-W). It systematically re-engineers three stages: representation (translation-invariant TISM), fusion (dual-branch dynamic fusion DDCF), and augmentation (diverse temporal warping DTW). Ours achieves Top-1 gains of +7.0%/+10.7%/+10.2% on three EAR benchmarks while reducing parameters by 30.1% and computation by 35.7%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ded11062c26581e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/unveiling_chain_of_step_reasoning_for_visionlanguage_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/unveiling_chain_of_step_reasoning_for_visionlanguage_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Chain of Step Reasoning for Vision-Language Models with Fine-grained Rewards
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19003](https://arxiv.org/abs/2509.19003)  
 **Code**: [https://github.com/baaivision/CoS](https://github.com/baaivision/CoS)  
 **Area**: Multimodal VLM / Visual Reasoning / Process Reward Model
-**Keywords**: chain-of-step, process reward model, step-level reasoning, iterative DPO, inference-time scaling
+**Keywords**: chain-of-step, process reward model, step-level reasoning, iterative DPO, inference-time scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/unveiling_chain_of_step_reasoning_for_visionlanguage_models/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/unveiling_chain_of_step_reasoning_for_visionlanguage_models/)  
 
 ## TL;DR
 

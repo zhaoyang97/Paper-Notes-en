@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61e88484fd483107
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # POGA: Paraphrased and Oppositional Graph Alignment for Fine-Grained Cross-Modal Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_POGA_Paraphrased_and_Oppositional_Graph_Alignment_for_Fine-Grained_Cross-Modal_Retrieval_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Information Retrieval / Cross-modal Retrieval  
-**Keywords**: Fine-grained cross-modal retrieval, Graph alignment, Long text understanding, Counterfactual negative samples, Multi-granularity alignment
+**Keywords**: Fine-grained cross-modal retrieval, Graph alignment, Long text understanding, Counterfactual negative samples, Multi-granularity alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/](https://en.papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/)  
 
 ## TL;DR
 POGA parses both images and text into structured scene graphs, utilizes LLMs to automatically generate "paraphrased positive samples + counterfactual negative samples" along with their difference information, and trains with a composite loss across four granularities—global, node, relation, and focus. This allows the model to both recognize object attributes and reject "semantically similar but factually incorrect" descriptions in fine-grained long-text retrieval.

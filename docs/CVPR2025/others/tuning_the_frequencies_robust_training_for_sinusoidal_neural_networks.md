@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cc1eb4f1e2a36230
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tuning the Frequencies: Robust Training for Sinusoidal Neural Networks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.21121](https://arxiv.org/abs/2407.21121)  
 **Code**: None  
 **Area**: Signal & Communications  
-**Keywords**: Implicit Neural Representations, Sinusoidal Networks, Frequency Control, Band-limiting, Fourier Series
+**Keywords**: Implicit Neural Representations, Sinusoidal Networks, Frequency Control, Band-limiting, Fourier Series  
+**Web**: [https://en.papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/](https://en.papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/)  
 
 ## TL;DR
 TUNER is proposed, a sinusoidal MLP training scheme based on the amplitude-phase expansion theory of Bessel functions. By expanding hidden neurons into Fourier series of integer combinations of input frequencies, robust frequency initialization and in-training band-limiting control are achieved, significantly improving the convergence stability and reconstruction quality of implicit neural representations.

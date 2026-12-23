@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4b87a7bddbc5e7a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Multi-Modal Interactive and Reactive 3D Motion Generation via Rectified Flow
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 4b87a7bddbc5e7a7
 **Code**: To be open-sourced  
 **Area**: Human Understanding / 3D Human Motion Generation  
 **Keywords**: Dyadic motion generation, reactive motion generation, Rectified Flow, Retrieval-Augmented Generation, multimodal conditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/](https://en.papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/)  
 
 ## TL;DR
 DualFlow utilizes a dual-branch Transformer framework based on Rectified Flow to unify text, music, actor motions, and retrieved dyadic motion exemplars. It supports both interactive dyadic motion generation and actor-reactor reactive motion generation, achieving superior semantic alignment, motion quality, and synchronization on MDD, InterHuman-AS, and DD100 with fewer inference steps.

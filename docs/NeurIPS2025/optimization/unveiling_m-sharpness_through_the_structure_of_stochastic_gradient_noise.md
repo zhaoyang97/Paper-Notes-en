@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f32de4710b12d80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/unveiling_m-sharpness_through_the_structure_of_stochastic_gradient_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/unveiling_m-sharpness_through_the_structure_of_stochastic_gradient_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling m-Sharpness Through the Structure of Stochastic Gradient Noise
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18001](https://arxiv.org/abs/2509.18001)  
 **Code**: Not available  
 **Area**: Optimization
-**Keywords**: SAM, m-sharpness, stochastic gradient noise, SDE approximation, generalization
+**Keywords**: SAM, m-sharpness, stochastic gradient noise, SDE approximation, generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/unveiling_m-sharpness_through_the_structure_of_stochastic_gradient_noise/](https://en.papernotes.org/NeurIPS2025/optimization/unveiling_m-sharpness_through_the_structure_of_stochastic_gradient_noise/)  
 
 ## TL;DR
 

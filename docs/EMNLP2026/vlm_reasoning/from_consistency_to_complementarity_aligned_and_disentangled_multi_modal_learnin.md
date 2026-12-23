@@ -14,13 +14,17 @@ tags:
 content_hash: 11456ffaa785ded5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Consistency to Complementarity: Aligned and Disentangled Multi-Modal Learning for Time Series Understanding and Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.713/)  
 **Code**: [https://github.com/usail-hkust/MADI](https://github.com/usail-hkust/MADI)  
 **Area**: VLM Reasoning  
-**Keywords**: Time Series Understanding and Reasoning, Multimodal Large Language Models, Patch-level Multimodal Alignment, Discrete Disentangled Interaction, Critical-token Highlighting
+**Keywords**: Time Series Understanding and Reasoning, Multimodal Large Language Models, Patch-level Multimodal Alignment, Discrete Disentangled Interaction, Critical-token Highlighting  
+**Web**: [https://en.papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/](https://en.papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/)  
 
 ## TL;DR
 Addressing fine-grained cross-modal misalignment and redundant semantic entanglement between numerical series and visual plots in time series understanding and reasoning, MADI introduces patch-level contrastive alignment to establish physical grounding, hierarchical vector quantization to decouple shared redundancies from modality-unique signals, and critical-token highlighting to bolster inductive and causal reasoning.

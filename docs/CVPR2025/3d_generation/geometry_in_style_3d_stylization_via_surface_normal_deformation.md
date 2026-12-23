@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 339de4601fcd27b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry in Style: 3D Stylization via Surface Normal Deformation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23241](https://arxiv.org/abs/2503.23241)  
 **Code**: [https://threedle.github.io/geometry-in-style](https://threedle.github.io/geometry-in-style)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Mesh Stylization, Surface Normals, ARAP Deformation, Text-driven 3D Editing, Differentiable Geometry
+**Keywords**: Mesh Stylization, Surface Normals, ARAP Deformation, Text-driven 3D Editing, Differentiable Geometry  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/](https://en.papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/)  
 
 ## TL;DR
 

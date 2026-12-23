@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55a0a38785a8dd6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DrawAgent: Teaching LLM to Draw in 3D with Early Contrastive Experience
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.08042](https://arxiv.org/abs/2604.08042)  
 **Code**: None (Based on LLM APIs)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Sketch Generation, LLM, Training-free, Contrastive Experience Optimization, Bezier Curves
+**Keywords**: 3D Sketch Generation, LLM, Training-free, Contrastive Experience Optimization, Bezier Curves  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/](https://en.papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/)  
 
 ## TL;DR
 Proposes the training-free 3DrawAgent framework, which enables frozen LLMs to self-learn 3D spatial reasoning through "contrastive experience optimization." It generates language-driven 3D Bezier sketches in an autoregressive manner, achieving performance close to trained methods without parameter updates.

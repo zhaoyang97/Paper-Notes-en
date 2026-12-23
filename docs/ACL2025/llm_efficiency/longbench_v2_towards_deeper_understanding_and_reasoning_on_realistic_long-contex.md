@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8e19f4290a293bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.15204](https://arxiv.org/abs/2412.15204)  
 **Code**: [GitHub](https://github.com/THUDM/LongBench)  
 **Area**: LLM Efficiency / Long-context Evaluation  
-**Keywords**: Long-context Benchmark, Deep Understanding, Reasoning Evaluation, Multi-task, Test-time Computation
+**Keywords**: Long-context Benchmark, Deep Understanding, Reasoning Evaluation, Multi-task, Test-time Computation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/](https://en.papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/)  
 
 ## TL;DR
 

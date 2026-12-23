@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d28f6dc3777128ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/generalized_few-shot_3d_point_cloud_segmentation_with_vision-language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/generalized_few-shot_3d_point_cloud_segmentation_with_vision-language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Few-Shot 3D Point Cloud Segmentation with Vision-Language Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16282](https://arxiv.org/abs/2503.16282)  
 **Code**: [https://github.com/ZhaochongAn/GFS-VL](https://github.com/ZhaochongAn/GFS-VL)  
 **Area**: Multimodal VLM  
-**Keywords**: Point Cloud Segmentation, Few-Shot Learning, Vision-Language Models, Pseudo-Labeling, 3D Semantic Understanding
+**Keywords**: Point Cloud Segmentation, Few-Shot Learning, Vision-Language Models, Pseudo-Labeling, 3D Semantic Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/generalized_few-shot_3d_point_cloud_segmentation_with_vision-language_model/](https://en.papernotes.org/CVPR2025/multimodal_vlm/generalized_few-shot_3d_point_cloud_segmentation_with_vision-language_model/)  
 
 ## TL;DR
 

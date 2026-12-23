@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d609e2500ca4d8b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d609e2500ca4d8b4
 **Code/Homepage**: [https://genie-envisioner.github.io](https://genie-envisioner.github.io)  
 **Area**: Robotic Manipulation / World Models / Video Generation Policy Learning  
 **Keywords**: World Model, Robotic Manipulation, Video Diffusion, VLA, Flow Matching, Cross-Embodiment  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/](https://en.papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/)  
 
 ## TL;DR
 GE integrates a "multi-view video world model (GE-Base)" and a "lightweight parallel action decoder (GE-Act)" into a unified video generation framework. The action branch directly reads multi-scale, full-resolution latent representations from the video DiT via block-wise alignment. Combined with slow-fast asynchronous inference, it generates 54-step action trajectories within 200ms on a single RTX 4090 and enables transfer to new robotic embodiments using only 1 hour of teleoperation data.

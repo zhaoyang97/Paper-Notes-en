@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08ee7092379d80bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/program_synthesis_benchmark_for_visual_programming_in_xlogoonline_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/program_synthesis_benchmark_for_visual_programming_in_xlogoonline_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Program Synthesis Benchmark for Visual Programming in XLogoOnline Environment
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.11334](https://arxiv.org/abs/2406.11334)  
 **Code**: None (to be released)  
 **Area**: Text Generation / Program Synthesis  
-**Keywords**: Program Synthesis, Visual Programming, Benchmark, Curriculum Learning, Simulator Feedback
+**Keywords**: Program Synthesis, Visual Programming, Benchmark, Curriculum Learning, Simulator Feedback  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/program_synthesis_benchmark_for_visual_programming_in_xlogoonline_environment/](https://en.papernotes.org/ACL2025/code_intelligence/program_synthesis_benchmark_for_visual_programming_in_xlogoonline_environment/)  
 
 ## TL;DR
 

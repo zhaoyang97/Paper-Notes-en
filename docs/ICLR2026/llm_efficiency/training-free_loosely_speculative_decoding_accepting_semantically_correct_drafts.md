@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87ded13692c06279
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Loosely Speculative Decoding: Accepting Semantically Correct Drafts Beyond Exact Match
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JjoTg34YiU](https://openreview.net/forum?id=JjoTg34YiU)  
 **Code**: https://github.com/AMD-AGI/FLy  
 **Area**: LLM Efficiency  
-**Keywords**: Speculative Decoding, Loose Verification, Entropy Gating, Self-Correction, Training-Free
+**Keywords**: Speculative Decoding, Loose Verification, Entropy Gating, Self-Correction, Training-Free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/](https://en.papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/)  
 
 ## TL;DR
 Addressing the issue where standard Speculative Decoding (SPD) "exact match" rules prematurely reject semantically correct drafts, FLy utilizes the target model's own entropy and "self-correction" behavior to accept tokens that differ in phrasing but are semantically equivalent without any training. While maintaining $\ge 99\%$ accuracy, it accelerates Llama-3.1-70B by 2.81× and 405B by 5.07× on average, outperforming the training-based EAGLE-3 by 1.62× on out-of-distribution (OOD) tasks.

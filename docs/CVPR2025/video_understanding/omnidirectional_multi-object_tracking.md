@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee0fa5f9dc08c058
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/omnidirectional_multi-object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/omnidirectional_multi-object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniTrack: Omnidirectional Multi-Object Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04565](https://arxiv.org/abs/2503.04565)  
 **Code**: [GitHub](https://github.com/xifen523/OmniTrack)  
 **Area**: Video Understanding/Multi-Object Tracking  
-**Keywords**: Omnidirectional Tracking, Panoramic Images, Quadruped Robots, Geometric Distortion, Multi-Object Tracking
+**Keywords**: Omnidirectional Tracking, Panoramic Images, Quadruped Robots, Geometric Distortion, Multi-Object Tracking  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/omnidirectional_multi-object_tracking/](https://en.papernotes.org/CVPR2025/video_understanding/omnidirectional_multi-object_tracking/)  
 
 ## TL;DR
 

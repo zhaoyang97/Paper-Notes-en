@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3a6e1ef3a10c3708
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/regionreasoner_region-grounded_multi-round_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/regionreasoner_region-grounded_multi-round_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegionReasoner: Region-Grounded Multi-Round Visual Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03733](https://arxiv.org/abs/2602.03733)  
 **Code**: [RegionReasoner](https://github.com/wenfangsun/RegionReasoner)  
 **Area**: Image Segmentation  
-**Keywords**: multi-round reasoning, region grounding, reinforcement-learning, GRPO, VLM, referring segmentation
+**Keywords**: multi-round reasoning, region grounding, reinforcement-learning, GRPO, VLM, referring segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/regionreasoner_region-grounded_multi-round_visual_reasoning/](https://en.papernotes.org/ICLR2026/segmentation/regionreasoner_region-grounded_multi-round_visual_reasoning/)  
 
 ## TL;DR
 RegionReasoner is proposed as a multi-round visual reasoning framework based on reinforcement learning. By utilizing reference grounding rewards and global-local consistency rewards, the model is compelled to explicitly reference coordinates of specified regions and maintain semantic coherence throughout reasoning trajectories. This results in significant improvements in multi-round localization and segmentation accuracy on the newly constructed RegionDial-Bench.

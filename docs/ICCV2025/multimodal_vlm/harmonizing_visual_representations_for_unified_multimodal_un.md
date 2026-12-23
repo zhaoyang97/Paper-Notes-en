@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae19e0b705960c8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/harmonizing_visual_representations_for_unified_multimodal_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/harmonizing_visual_representations_for_unified_multimodal_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harmonizing Visual Representations for Unified Multimodal Understanding and Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.21979](https://arxiv.org/abs/2503.21979)  
 **Code**: [GitHub](https://github.com/wusize/Harmon)  
 **Area**: Multimodal / Unified Generation & Understanding
-**Keywords**: MAR encoder, unified visual representation, masked autoregression, image generation and understanding, three-stage training
+**Keywords**: MAR encoder, unified visual representation, masked autoregression, image generation and understanding, three-stage training  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/harmonizing_visual_representations_for_unified_multimodal_un/](https://en.papernotes.org/ICCV2025/multimodal_vlm/harmonizing_visual_representations_for_unified_multimodal_un/)  
 
 ## TL;DR
 

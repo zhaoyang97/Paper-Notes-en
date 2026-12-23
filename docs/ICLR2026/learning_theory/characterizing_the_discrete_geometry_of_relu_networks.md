@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e7a1a544348eae3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing the Discrete Geometry of ReLU Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TgLW2DiRDG](https://openreview.net/forum?id=TgLW2DiRDG)  
 **Code**: https://github.com/bl-ake/ICLR-2026  
 **Area**: Learning Theory / Neural Network Geometry  
-**Keywords**: ReLU Networks, Polyhedral Complex, Connectivity Graph, Average Degree, Graph Diameter
+**Keywords**: ReLU Networks, Polyhedral Complex, Connectivity Graph, Average Degree, Graph Diameter  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/](https://en.papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/)  
 
 ## TL;DR
 This paper abstracts the polyhedral complex partitioned by fully connected ReLU networks in the input space into a "connectivity graph" (where regions are nodes and adjacent regions share edges). It proves that the **average degree of this graph is universally upper-bounded by $2d$ (twice the input dimension), independent of network width and depth**. It also provides an upper bound for the graph diameter $O(m^\ell)$ that is independent of the input dimension. Theoretical bounds are verified using synthetic data and datasets like MNIST/CIFAR10, revealing that "training data tends to reside in regions with higher connectivity."

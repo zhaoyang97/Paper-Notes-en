@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: f4c4722b67b63612
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Frank–Wolfe Algorithms with Adaptive Bregman Step-Size for Weakly Convex Functions
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: f4c4722b67b63612
 **Code**: Based on [FrankWolfe.jl](https://github.com/ZIB-IOL/FrankWolfe.jl) (evaluation code included in supplementary)  
 **Area**: optimization  
 **Keywords**: Frank–Wolfe, conditional gradient, Bregman distance, relative smoothness (L-smad), weakly convex optimization, adaptive step-size, linear convergence  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/](https://en.papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/)  
 
 ## TL;DR
 The paper liberates the Frank–Wolfe algorithm from the classical assumptions of "Lipschitz gradient + convexity." As long as the objective function satisfies "relative smoothness (L-smad)" with respect to a kernel generating distance and is weakly convex, Ours provides convergence guarantees from sublinear to linear under both convex and non-convex settings using adaptive Bregman step-sizes, and proves local linear convergence of FW for a class of non-convex problems for the first time.

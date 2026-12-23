@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 614e2e7703e97d67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 614e2e7703e97d67
 **Code/Data**: [https://huggingface.co/datasets/krutrim-ai-labs/IndicVisionBench](https://huggingface.co/datasets/krutrim-ai-labs/IndicVisionBench)  
 **Area**: Multimodal VLMs / Cultural and Multilingual Evaluation Benchmarks  
 **Keywords**: VLM evaluation, cultural understanding, Indic languages, OCR, multimodal translation, cultural VQA  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/)  
 
 ## TL;DR
 IndicVisionBench is the first large-scale culture-multilingual VLM evaluation benchmark focusing on the Indian subcontinent. Covering English + 10 Indic languages across three multimodal tasks (VQA / OCR / MMT) with 5K images and over 37K QA pairs, it systematically reveals the significant performance gaps of current VLMs in culturally diverse contexts.

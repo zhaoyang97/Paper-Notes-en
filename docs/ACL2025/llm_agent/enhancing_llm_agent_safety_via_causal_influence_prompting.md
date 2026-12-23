@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b45e34703c9db76c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/enhancing_llm_agent_safety_via_causal_influence_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/enhancing_llm_agent_safety_via_causal_influence_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing LLM Agent Safety via Causal Influence Prompting
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2507.00979](https://arxiv.org/abs/2507.00979)  
 **Code**: [GitHub](https://github.com/dongyoon-hahm/CIP)  
 **Area**: LLM Agent  
-**Keywords**: LLM safety, Causal Influence Diagram, Autonomous Agent, Risk Mitigation, Decision Reasoning
+**Keywords**: LLM safety, Causal Influence Diagram, Autonomous Agent, Risk Mitigation, Decision Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/enhancing_llm_agent_safety_via_causal_influence_prompting/](https://en.papernotes.org/ACL2025/llm_agent/enhancing_llm_agent_safety_via_causal_influence_prompting/)  
 
 ## TL;DR
 

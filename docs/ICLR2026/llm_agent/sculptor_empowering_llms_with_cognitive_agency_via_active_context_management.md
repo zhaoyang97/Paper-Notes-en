@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 376e58923841da9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sculptor: Empowering LLMs with Cognitive Agency via Active Context Management
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HPeiH7da0Z](https://openreview.net/forum?id=HPeiH7da0Z)  
 **Code**: TBD  
 **Area**: LLM Agent / Long Context / Working Memory Management  
-**Keywords**: Active Context Management, Proactive Interference, Long Context, Tool Calling, Reinforcement Learning
+**Keywords**: Active Context Management, Proactive Interference, Long Context, Tool Calling, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/](https://en.papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/)  
 
 ## TL;DR
 This paper proposes the Sculptor framework, which equips LLMs with a reversible set of "Active Context Management (ACM)" tools—slicing, folding/summarizing/restoring, and precise search. This allows models to actively remove irrelevant information and focus on key content like a sculptor. Combined with a GSPO reinforcement learning method designed for dynamic contexts, the average score of a 13B model on multiple long-context benchmarks was improved from 39.4 to 73.8.

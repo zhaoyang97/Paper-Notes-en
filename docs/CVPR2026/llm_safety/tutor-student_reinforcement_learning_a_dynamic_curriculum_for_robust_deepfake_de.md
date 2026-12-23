@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df28dc3ec780d425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/tutor-student_reinforcement_learning_a_dynamic_curriculum_for_robust_deepfake_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/tutor-student_reinforcement_learning_a_dynamic_curriculum_for_robust_deepfake_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tutor-Student Reinforcement Learning: A Dynamic Curriculum for Robust Deepfake Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24139](https://arxiv.org/abs/2603.24139)  
 **Code**: [https://github.com/wannac1/TSRL](https://github.com/wannac1/TSRL)  
 **Area**: Safety  
-**Keywords**: Deepfake Detection, Reinforcement Learning, Curriculum Learning, Dynamic Sample Weighting, Cross-domain Generalization
+**Keywords**: Deepfake Detection, Reinforcement Learning, Curriculum Learning, Dynamic Sample Weighting, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/tutor-student_reinforcement_learning_a_dynamic_curriculum_for_robust_deepfake_de/](https://en.papernotes.org/CVPR2026/llm_safety/tutor-student_reinforcement_learning_a_dynamic_curriculum_for_robust_deepfake_de/)  
 
 ## TL;DR
 

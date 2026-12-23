@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e63c58eb346e9b10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/asymmetric_cross-modal_knowledge_distillation_bridging_modalities_with_weak_sema/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/asymmetric_cross-modal_knowledge_distillation_bridging_modalities_with_weak_sema/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asymmetric Cross-Modal Knowledge Distillation: Bridging Modalities with Weak Semantic Consistency
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.08901](https://arxiv.org/abs/2511.08901)  
 **Code**: [weirl-922/ACKD](https://github.com/weirl-922/ACKD)  
 **Area**: Remote Sensing  
-**Keywords**: cross-modal knowledge distillation, optimal transport, remote sensing, scene classification, weak semantic consistency
+**Keywords**: cross-modal knowledge distillation, optimal transport, remote sensing, scene classification, weak semantic consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/asymmetric_cross-modal_knowledge_distillation_bridging_modalities_with_weak_sema/](https://en.papernotes.org/AAAI2026/model_compression/asymmetric_cross-modal_knowledge_distillation_bridging_modalities_with_weak_sema/)  
 
 ## TL;DR
 

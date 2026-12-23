@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14f39085d9e3e3ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Decision-Focused Learning via Value-Aware Sequential Communication
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.08944](https://arxiv.org/abs/2604.08944)  
 **Code**: None  
 **Area**: Reinforcement Learning / Multi-Agent  
-**Keywords**: Multi-agent communication, Decision-focused learning, Stackelberg sequential decision, Bi-level optimization, QMIX
+**Keywords**: Multi-agent communication, Decision-focused learning, Stackelberg sequential decision, Bi-level optimization, QMIX  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/](https://en.papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/)  
 
 ## TL;DR
 SeqComm-DFL treats "multi-agent communication" as a predictor and "joint policy selection" as a downstream optimizer. By combining value-aware message generation, Stackelberg sequential conditions, and implicit differential bi-level optimization, it aligns communication learning directly with team rewards. It achieves 4-6x cumulative reward gains in hospital scheduling and a >13 percentage point win rate increase in SMAC.

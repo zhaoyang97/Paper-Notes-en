@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3a77ada1a2014e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating the Representation Space of Diffusion Models via Self-Supervised Principles
 
 **Conference**: ICML2026  
 **arXiv**: [2606.09718](https://arxiv.org/abs/2606.09718)  
 **Code**: TBD  
 **Area**: Diffusion Models / Representation Evaluation  
-**Keywords**: Diffusion Models, Self-Supervised Principles, Invariant-Residual Decomposition, ICR Metric, Memorization Detection
+**Keywords**: Diffusion Models, Self-Supervised Principles, Invariant-Residual Decomposition, ICR Metric, Memorization Detection  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/](https://en.papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/)  
 
 ## TL;DR
 This paper examines the internal representations of diffusion models through the lens of the two principles of self-supervised learning (SSL): "invariance + expansion." It proposes a label-free scalar metric, **ICR (Invariant Contamination Ratio)**, which predicts the optimal noise levels for downstream classification and provides early warnings for overfitting/memorization during training without requiring sampling or training classifiers.

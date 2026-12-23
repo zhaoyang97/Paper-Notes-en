@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e90a9d7e7161302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09284](https://arxiv.org/abs/2605.09284)  
 **Code**: <https://github.com/jykim-git/SuperMeshNet.git>  
 **Area**: 3D Vision / Physical Simulation / Graph Neural Networks  
-**Keywords**: mesh super-resolution, semi-supervised regression, complementary learning, message passing inductive bias, PDE simulation acceleration
+**Keywords**: mesh super-resolution, semi-supervised regression, complementary learning, message passing inductive bias, PDE simulation acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/](https://en.papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/)  
 
 ## TL;DR
 SuperMeshNet employs two complementary MPNNs—a primary model predicting LR→HR and an auxiliary model predicting HR-HR differences corresponding to LR-LR pairs—to mutually generate pseudo-labels for unpaired samples. Combined with two lightweight inductive biases (node-level and message-level centering), this approach allows PDE mesh super-resolution to outperform a 100% HR fully supervised baseline using only 10% HR data, consistently reducing RMSE across six MPNN architectures.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fe7b9e7893e656b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analytic-Splatting: Anti-Aliased 3D Gaussian Splatting via Analytic Integration
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11056](https://arxiv.org/abs/2403.11056)  
 **Code**: [https://lzhnb.github.io/project-pages/analytic-splatting/](https://lzhnb.github.io/project-pages/analytic-splatting/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Anti-Aliasing, Analytic Integration, novel view synthesis, Multi-Scale
+**Keywords**: 3D Gaussian Splatting, Anti-Aliasing, Analytic Integration, novel view synthesis, Multi-Scale  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/](https://en.papernotes.org/ECCV2024/3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/)  
 
 ## TL;DR
 By analytically approximating the integration of Gaussian signals over pixel windows using a conditional logistic function, instead of pixel-center point sampling in 3DGS, alias-free 3D Gaussian Splatting is achieved, outperforming Mip-Splatting in multi-scale rendering.

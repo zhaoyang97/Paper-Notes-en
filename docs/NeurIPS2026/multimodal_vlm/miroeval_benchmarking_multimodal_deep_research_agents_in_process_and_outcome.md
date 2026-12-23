@@ -14,7 +14,12 @@ date: 2026-10-30
 content_hash: eb5f7c1ac15e0f21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/) for clean math rendering, diagrams, and cross-venue search.
+
 # MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome
+
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/)  
 
 > English edition. Edited following the standardized glossary with rigorous bilingual consistency and quality audit.
 

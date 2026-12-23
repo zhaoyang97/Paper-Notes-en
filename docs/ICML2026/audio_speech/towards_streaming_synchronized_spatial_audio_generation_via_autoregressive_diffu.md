@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b70a5960503156b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Streaming Synchronized Spatial Audio Generation via Autoregressive Diffusion Transformer
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30940](https://arxiv.org/abs/2605.30940)  
 **Code**: None (Demo page only: https://swanaigc.github.io/#swansphere)  
 **Area**: Multimodal Generation / Spatial Audio / Autoregressive Diffusion  
-**Keywords**: Spatial Audio Generation, First-Order Ambisonics, Streaming Generation, Autoregressive Diffusion, Contrastive Learning
+**Keywords**: Spatial Audio Generation, First-Order Ambisonics, Streaming Generation, Autoregressive Diffusion, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/](https://en.papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/)  
 
 ## TL;DR
 SwanSphere proposes a two-stage streaming architecture consisting of a "Causal AR Language Model + Local DiT (LocDiT)." It generates four-channel First-Order Ambisonics (FOA) spatial audio from panoramic videos or text. Combined with SVAC physics-aware contrastive learning and multi-objective ODPO, it reduces first-chunk latency to 0.21s while outperforming cascade and end-to-end baselines in FD, KL, and angular error.

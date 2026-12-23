@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9799560d9d16a590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling, Benchmarking, and Reasoning of Vision-Language Agents for Mobile GUI Navigation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.27134](https://arxiv.org/abs/2705.27134)  
 **Code**: https://github.com/xiaomi-research/guievalkit (Available)  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: Mobile GUI Navigation, VLM Agent, Data Scaling, DAPO-RL, Semi-online Evaluation
+**Keywords**: Mobile GUI Navigation, VLM Agent, Data Scaling, DAPO-RL, Semi-online Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/](https://en.papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/)  
 
 ## TL;DR
 The Xiaomi team presents a systematic study on the "Data-Evaluation-Reasoning" trinity for VLM mobile GUI agents. They released the HyperTrack dataset (16k tasks / 674 Chinese apps) and the GUIEvalKit tool (supporting 30+ models). The study demonstrates that DAPO-style RL significantly outperforms SFT in OOD scenarios and utilizes semi-online evaluation (SOEval) to reveal a core trade-off: "explicit reasoning sacrifices PASS@1 stability but enhances PASS@n diversity."

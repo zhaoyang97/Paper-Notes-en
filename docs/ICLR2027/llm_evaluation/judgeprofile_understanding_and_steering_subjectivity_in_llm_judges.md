@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: dc7c6ddaa3e08aef
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/) for clean math rendering, diagrams, and cross-venue search.
+
 # JudgeProfile: Understanding and Steering Subjectivity in LLM Judges
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36705](https://arxiv.org/abs/2609.36705)  
 **OpenReview**: [https://openreview.net/forum?id=AeTWiBS8XU](https://openreview.net/forum?id=AeTWiBS8XU)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-as-a-Judge, Subjectivity Decomposition, Attribute Perception, Priority Reweighting, Judge Alignment
+**Keywords**: LLM-as-a-Judge, Subjectivity Decomposition, Attribute Perception, Priority Reweighting, Judge Alignment  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/](https://en.papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/)  
 
 ## TL;DR
 JudgeProfile decomposes pairwise LLM evaluation into attribute perception and priority weighting, revealing an 85.9% hidden consensus on individual attributes even when judges pick opposite winners across 50,013 response pairs and 21 models (SubjectiveSet), and demonstrates that simply reweighting frozen attribute judgments improves mean reference-label agreement from 66.48% to 71.97% while outperforming low-budget LoRA fine-tuning and matched-attribute rubric prompting.

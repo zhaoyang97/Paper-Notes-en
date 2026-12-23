@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9da0b557c20a26d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Masked Autoregressive Models with Low-Resolution Token Pivots
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.20288](https://arxiv.org/abs/2505.20288)  
 **Code**: [https://github.com/HiDream-ai/himar](https://github.com/HiDream-ai/himar)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Autoregressive Models, Hierarchical Generation, Masked Autoregressive, Global Context, Diffusion Transformer Head
+**Keywords**: Autoregressive Models, Hierarchical Generation, Masked Autoregressive, Global Context, Diffusion Transformer Head  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/](https://en.papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/)  
 
 ## TL;DR
 This work proposes Hi-MAR, which introduces low-resolution tokens as intermediate pivots in masked autoregressive image generation to establish a coarse-to-fine hierarchical generation process. It also enhances inter-token dependency modeling with a Diffusion Transformer Head, significantly outperforming MAR on ImageNet with less computational cost (FID improved by 0.38).

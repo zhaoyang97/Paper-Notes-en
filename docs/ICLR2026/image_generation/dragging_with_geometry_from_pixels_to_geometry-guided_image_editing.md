@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ed98ecaac6f24ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dragging with Geometry: From Pixels to Geometry-Guided Image Editing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MBiMt3wp8M](https://openreview.net/forum?id=MBiMt3wp8M)  
 **Code**: https://github.com/xinyu-pu/GeoDrag  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Drag editing, geometry-aware, displacement field, multi-point editing, one-step editing
+**Keywords**: Drag editing, geometry-aware, displacement field, multi-point editing, one-step editing  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/](https://en.papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/)  
 
 ## TL;DR
 GeoDrag incorporates the 3D perspective rule "near pixels move more, far pixels move less" into drag-based image editing. By using a unified displacement field that encodes both 3D geometry (depth) and 2D planar priors, it achieves structure-consistent dragging in a single latent-space forward pass. It utilizes Voronoi partitioning to resolve cancellation issues in multi-point dragging, improving drag accuracy (DAI) by 1.4x and Mean Distance (MD) by 1.1x on DragBench compared to the second-best methods, all without requiring LoRA warm-up.

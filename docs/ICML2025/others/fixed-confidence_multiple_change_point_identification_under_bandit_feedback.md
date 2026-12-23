@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 121bd29aede27235
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/fixed-confidence_multiple_change_point_identification_under_bandit_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/fixed-confidence_multiple_change_point_identification_under_bandit_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fixed-Confidence Multiple Change Point Identification under Bandit Feedback
 
 **Conference**: ICML2025  
 **arXiv**: [2507.08994](https://arxiv.org/abs/2507.08994)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: change point detection, multi-armed bandits, pure exploration, fixed-confidence, Track-and-Stop, sample complexity
+**Keywords**: change point detection, multi-armed bandits, pure exploration, fixed-confidence, Track-and-Stop, sample complexity  
+**Web**: [https://en.papernotes.org/ICML2025/others/fixed-confidence_multiple_change_point_identification_under_bandit_feedback/](https://en.papernotes.org/ICML2025/others/fixed-confidence_multiple_change_point_identification_under_bandit_feedback/)  
 
 ## TL;DR
 

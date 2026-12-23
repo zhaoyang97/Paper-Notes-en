@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3651903255278b55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # PocketLLM: Ultimate Compression of Large Language Models via Meta Networks
 
 **Conference**: AAAI2026  
@@ -22,6 +25,7 @@ content_hash: 3651903255278b55
 **Code**: To be confirmed  
 **Area**: Model Compression  
 **Keywords**: LLM compression, meta networks, codebook quantization, latent space encoding, extreme compression  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/](https://en.papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/)  
 
 ## TL;DR
 

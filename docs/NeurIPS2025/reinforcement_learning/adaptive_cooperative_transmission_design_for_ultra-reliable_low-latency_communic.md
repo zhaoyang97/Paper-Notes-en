@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4534097f4209bb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_cooperative_transmission_design_for_ultra-reliable_low-latency_communic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_cooperative_transmission_design_for_ultra-reliable_low-latency_communic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Cooperative Transmission Design for URLLC via Deep RL
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02216](https://arxiv.org/abs/2511.02216)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: URLLC, cooperative transmission, deep reinforcement learning, 5G NR, dual-agent DQN
+**Keywords**: URLLC, cooperative transmission, deep reinforcement learning, 5G NR, dual-agent DQN  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_cooperative_transmission_design_for_ultra-reliable_low-latency_communic/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_cooperative_transmission_design_for_ultra-reliable_low-latency_communic/)  
 
 ## TL;DR
 This paper proposes DRL-CoLA, a dual-agent DQN algorithm that adaptively configures 5G NR transmission parameters (numerology, mini-slot, MCS) at the source and relay nodes respectively. Operating over a two-hop relay system with only local CSI, DRL-CoLA achieves URLLC reliability close to the optimum attained under full global CSI.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ea753bb3c8b543c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Self-Supervised Learning via Latent Distribution Matching
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.03517](https://arxiv.org/abs/2605.03517)  
 **Code**: None  
 **Area**: Self-Supervised Representation Learning / ICA and Identifiability / Representation Learning Theory  
-**Keywords**: Self-supervised learning, Latent Distribution Matching, Nonlinear ICA, Identifiability, Kalman prediction
+**Keywords**: Self-supervised learning, Latent Distribution Matching, Nonlinear ICA, Identifiability, Kalman prediction  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/](https://en.papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/)  
 
 ## TL;DR
 The authors unify contrastive, non-contrastive, and predictive SSL as "Latent Distribution Matching (LDM)": maximizing the log-probability of samples under a hypothesized latent model (alignment) plus maximizing latent entropy (uniformity). Based on this, they derive a nonlinear identifiable predictive SSL equipped with a Kalman predictor.

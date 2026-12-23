@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c71709a6a4fdf84a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Reward Modeling: Integrating Human Preferences with Verifiable Correctness Signals for Reliable Reward Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19328](https://arxiv.org/abs/2502.19328)  
 **Code**: [https://github.com/THU-KEG/Agentic-Reward-Modeling](https://github.com/THU-KEG/Agentic-Reward-Modeling)  
 **Area**: LLM Agent / RLHF Alignment  
-**Keywords**: Reward Model, Verifiable Signal, Factuality Verification, Instruction Following, Agentic Workflow
+**Keywords**: Reward Model, Verifiable Signal, Factuality Verification, Instruction Following, Agentic Workflow  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/](https://en.papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/)  
 
 ## TL;DR
 This paper proposes the Agentic Reward Modeling paradigm and its implementation, RewardAgent, which integrates traditional human preference-based reward models with verifiable correctness signals from factuality and instruction-following verification. It significantly enhances the reliability of reward models through a three-module architecture consisting of a Router, Verification Agents, and a Judger.

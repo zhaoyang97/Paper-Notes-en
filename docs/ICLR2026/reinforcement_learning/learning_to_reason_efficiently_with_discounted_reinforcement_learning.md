@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 17450e73017cfce0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_efficiently_with_discounted_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_efficiently_with_discounted_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason Efficiently with Discounted Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 17450e73017cfce0
 **Code**: TBD (Implemented based on HuggingFace TRL + vLLM)  
 **Area**: Reinforcement Learning / Efficient Reasoning (LLM Reasoning)  
 **Keywords**: Discounted Reinforcement Learning, Blackwell Optimality, Stochastic Shortest Path, GRPO, Efficient Reasoning, RLVR  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_efficiently_with_discounted_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_efficiently_with_discounted_reinforcement_learning/)  
 
 ## TL;DR
 Verifiable reward reasoning in LLMs is modeled as a finite-horizon stochastic shortest path (SSP) MDP. By applying a discount factor $\gamma < 1$ only to reasoning tokens, the authors use Blackwell optimality to prove that if $\gamma$ is sufficiently close to 1, the discounted optimal policy first maximizes accuracy and then selects the shortest trajectory among all correct ones—achieving "lossless reasoning compression."

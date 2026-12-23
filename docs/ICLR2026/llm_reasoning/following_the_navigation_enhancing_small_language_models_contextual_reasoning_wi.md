@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 05bc71cb254ffd3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Following the Navigation: Enhancing Small Language Models Contextual Reasoning with LLM Guidance
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 05bc71cb254ffd3d
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / SLM Enhancement  
 **Keywords**: Small Language Models, Contextual Reasoning, Training-free, LLM Distillation, Template Retrieval, Knowledge Base  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/](https://en.papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/)  
 
 ## TL;DR
 Proposes **Navigation**—a training-free framework that distills the "reasoning strategies" of large models for complex contexts into reusable navigation templates stored in a database. Using a three-phase "Generation-Utilization-Update" cycle, it guides 3B small models to locate key information, achieving an average accuracy improvement of 10.7% and outperforming GPT-3.5-Turbo.

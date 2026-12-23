@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29905e68f10b74bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/textpecker_rewarding_structural_anomaly_quantification_for_enhancing_visual_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/textpecker_rewarding_structural_anomaly_quantification_for_enhancing_visual_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # TextPecker: Rewarding Structural Anomaly Quantification for Enhancing Visual Text Rendering
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20903](https://arxiv.org/abs/2602.20903)  
 **Code**: [GitHub](https://github.com/CIawevy/TextPecker)  
 **Area**: Image Generation  
-**Keywords**: visual text rendering, structural anomaly, reinforcement-learning, reward model, OCR
+**Keywords**: visual text rendering, structural anomaly, reinforcement-learning, reward model, OCR  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/textpecker_rewarding_structural_anomaly_quantification_for_enhancing_visual_text/](https://en.papernotes.org/CVPR2026/image_generation/textpecker_rewarding_structural_anomaly_quantification_for_enhancing_visual_text/)  
 
 ## TL;DR
 

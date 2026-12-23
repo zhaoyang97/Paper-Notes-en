@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d9e339c61b8a2242
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniFormer: Unified and Efficient Transformer for Reasoning Across General and Custom Computing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.08135](https://arxiv.org/abs/2511.08135)  
 **Code**: None  
 **Area**: Efficient Transformer, Hardware Acceleration, Heterogeneous Computing
-**Keywords**: Efficient Attention, GPU-FPGA Cross-Platform, Matrix Multiplication, Triton Kernel, Dual-Branch Attention
+**Keywords**: Efficient Attention, GPU-FPGA Cross-Platform, Matrix Multiplication, Triton Kernel, Dual-Branch Attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/](https://en.papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/)  
 
 ## TL;DR
 This paper proposes UniFormer, a unified and efficient Transformer architecture for cross-platform deployment on both GPUs and FPGAs. Through a dual-branch attention mechanism consisting of global linear attention and local block attention, UniFormer achieves high parallelism and compute-memory fusion.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c69d4399f0865f81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/saliency-aware_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/saliency-aware_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saliency-Aware Model Merging
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: c69d4399f0865f81
 **Code**: Not released  
 **Area**: Model Compression / Model Merging / Data-Free Parameter Selection  
 **Keywords**: model merging, task vector, SynFlow, connectivity saliency, LoRA merging  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/saliency-aware_model_merging/](https://en.papernotes.org/ICML2026/model_compression/saliency-aware_model_merging/)  
 
 ## TL;DR
 SA-Merging adapts the SynFlow connectivity score from structured pruning to data-free model merging scenarios. For each expert's task vector, it computes "end-to-end path sensitivity × aggregation direction consistency" as the saliency, iteratively removing updates with low saliency. This pushes data-free merging performance close to test-time adaptation levels across vision, language, and LoRA multi-task benchmarks.

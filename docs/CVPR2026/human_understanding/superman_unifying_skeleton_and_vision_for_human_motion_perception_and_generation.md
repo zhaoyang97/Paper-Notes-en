@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 481a887018db049b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Superman: Unifying Skeleton and Vision for Human Motion Perception and Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Superman_Unifying_Skeleton_and_Vision_for_Human_Motion_Perception_and_CVPR_2026_paper.html)  
 **Code**: https://github.com/BradleyWang0416/Superman  
 **Area**: Human Understanding / 3D Pose / Multimodal MLLM  
-**Keywords**: Human motion, 3D pose estimation, motion prediction, motion in-betweening, VQ-VAE, MLLM
+**Keywords**: Human motion, 3D pose estimation, motion prediction, motion in-betweening, VQ-VAE, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/](https://en.papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/)  
 
 ## TL;DR
 Superman unifies "3D pose perception from video" and "skeleton-based motion generation" into a conditional sequence generation problem: it first employs a **vision-guided motion tokenizer** (VQ-VAE + dual vision/geometry streams + hybrid codebook) to quantize continuous motion into cross-modal discrete tokens, then utilizes a single MLLM (Qwen2.5-VL-7B) to autoregressively predict these tokens. This framework performs 3D pose estimation, motion prediction, and motion in-betweening within a single model, achieving an 11~12% improvement over specialized SOTAs on Human3.6M.

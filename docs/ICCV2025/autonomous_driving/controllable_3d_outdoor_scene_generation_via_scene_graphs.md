@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e970cad85b366daa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/controllable_3d_outdoor_scene_generation_via_scene_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/controllable_3d_outdoor_scene_generation_via_scene_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable 3D Outdoor Scene Generation via Scene Graphs
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07152](https://arxiv.org/abs/2503.07152)  
 **Code**: None  
 **Area**: Autonomous Driving
-**Keywords**: 3D scene generation, scene graph, discrete diffusion model, BEV embedding, graph neural network
+**Keywords**: 3D scene generation, scene graph, discrete diffusion model, BEV embedding, graph neural network  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/controllable_3d_outdoor_scene_generation_via_scene_graphs/](https://en.papernotes.org/ICCV2025/autonomous_driving/controllable_3d_outdoor_scene_generation_via_scene_graphs/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1663d8e08dfce4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/toga_temporally_grounded_open-ended_video_qa_with_weak_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/toga_temporally_grounded_open-ended_video_qa_with_weak_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # TOGA: Temporally Grounded Open-Ended Video QA with Weak Supervision
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.09445](https://arxiv.org/abs/2506.09445)  
 **Code**: Not released  
 **Area**: Video Understanding / Video QA / Temporal Grounding
-**Keywords**: Video QA, temporal grounding, weak supervision, vision-language models, multi-scale temporal modeling
+**Keywords**: Video QA, temporal grounding, weak supervision, vision-language models, multi-scale temporal modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/toga_temporally_grounded_open-ended_video_qa_with_weak_supervision/](https://en.papernotes.org/ICCV2025/video_understanding/toga_temporally_grounded_open-ended_video_qa_with_weak_supervision/)  
 
 ## TL;DR
 

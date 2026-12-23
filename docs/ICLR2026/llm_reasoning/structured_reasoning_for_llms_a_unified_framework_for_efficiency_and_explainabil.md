@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f93879b1c57d4be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Reasoning for LLMs: A Unified Framework for Efficiency and Explainability
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TIu1RM84P0](https://openreview.net/forum?id=TIu1RM84P0)  
 **Code**: Project page Structured-Reasoning (GitHub link not provided in the paper)  
 **Area**: LLM Reasoning  
-**Keywords**: Structured Reasoning, Reasoning Graph, MaxFlow Reward, LCS Reward, GRPO
+**Keywords**: Structured Reasoning, Reasoning Graph, MaxFlow Reward, LCS Reward, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/](https://en.papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/)  
 
 ## TL;DR
 This paper explicitly decomposes the LLM reasoning process into labeled "steps" and models them as a directed graph. By extending GRPO with two structure-aware algorithms—"MaxFlow Reward" and "Longest Common Subsequence (LCS) Reward"—it enables DeepSeek-R1-Distill-Qwen-1.5B/7B to achieve more concise, stable, and explainable reasoning within shorter contexts, surpassing tuned baselines such as GRPO.

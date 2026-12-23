@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 24e26047972ac973
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/exploring_spatial_intelligence_from_a_generative_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/exploring_spatial_intelligence_from_a_generative_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Spatial Intelligence from a Generative Perspective
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 24e26047972ac973
 **Code**: To be confirmed  
 **Area**: Image Generation / Image Editing / Multimodal VLM / Spatial Intelligence  
 **Keywords**: Generative Spatial Intelligence, Spatial Editing, 3D Priors, Synthetic Benchmarking, Unified Multimodal Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/exploring_spatial_intelligence_from_a_generative_perspective/](https://en.papernotes.org/CVPR2026/image_generation/exploring_spatial_intelligence_from_a_generative_perspective/)  
 
 ## TL;DR
 This paper introduces the concept of "Generative Spatial Intelligence" (GSI)—the ability of unified multimodal models to adhere to and manipulate 3D spatial constraints during image generation. The authors construct the first quantitative benchmark, GSI-Bench (comprising the real-world set GSI-Real and the synthetic set GSI-Syn), evaluated via space-anchored image editing tasks. Furthermore, it demonstrates that fine-tuning BAGEL solely on synthetic editing data significantly improves generative spatial editing and, crucially, transfers back to enhance the model's spatial "understanding" capabilities.

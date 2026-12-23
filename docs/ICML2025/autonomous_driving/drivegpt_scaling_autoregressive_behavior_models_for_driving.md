@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 594acb7a6d9ac9bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/drivegpt_scaling_autoregressive_behavior_models_for_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/drivegpt_scaling_autoregressive_behavior_models_for_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveGPT: Scaling Autoregressive Behavior Models for Driving
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.14415](https://arxiv.org/abs/2412.14415)  
 **Code**: None (not open-sourced)  
 **Area**: Autonomous Driving / Behavior Modeling  
-**Keywords**: Autonomous Driving, Autoregressive Models, Scaling Laws, Transformer, Trajectory Prediction
+**Keywords**: Autonomous Driving, Autoregressive Models, Scaling Laws, Transformer, Trajectory Prediction  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/drivegpt_scaling_autoregressive_behavior_models_for_driving/](https://en.papernotes.org/ICML2025/autonomous_driving/drivegpt_scaling_autoregressive_behavior_models_for_driving/)  
 
 ## TL;DR
 

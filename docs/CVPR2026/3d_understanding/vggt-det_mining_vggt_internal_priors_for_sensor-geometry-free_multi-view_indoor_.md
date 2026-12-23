@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0b24ea908ed63d49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/vggt-det_mining_vggt_internal_priors_for_sensor-geometry-free_multi-view_indoor_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/vggt-det_mining_vggt_internal_priors_for_sensor-geometry-free_multi-view_indoor_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGGT-Det: Mining VGGT Internal Priors for Sensor-Geometry-Free Multi-View Indoor 3D Object Detection
 
 **Conference**: CVPR2026  
@@ -22,7 +25,8 @@ content_hash: 0b24ea908ed63d49
 **Authors**: Yang Cao, Feize Wu, Dave Zhenyu Chen, Yingji Zhong, Lanqing Hong, Dan Xu (HKUST, Huawei, Sun Yat-sen University)
 **Code**: GitHub (Mentioned as open-sourced in the paper)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Multi-view 3D object detection, Indoor scene understanding, Sensor-geometry-free, VGGT, Transformer
+**Keywords**: Multi-view 3D object detection, Indoor scene understanding, Sensor-geometry-free, VGGT, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/vggt-det_mining_vggt_internal_priors_for_sensor-geometry-free_multi-view_indoor_/](https://en.papernotes.org/CVPR2026/3d_understanding/vggt-det_mining_vggt_internal_priors_for_sensor-geometry-free_multi-view_indoor_/)  
 
 ## TL;DR
 

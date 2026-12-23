@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20f5c38981c7517b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Surface Wave Elastography: Revealing Subsurface Physical Properties via Visible Surface Waves
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09207](https://arxiv.org/abs/2507.09207)  
 **Code**: Coming soon  
 **Area**: Medical Imaging / Material Characterization
-**Keywords**: Elastography, surface waves, dispersion relation, finite element method, video analysis
+**Keywords**: Elastography, surface waves, dispersion relation, finite element method, video analysis  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/](https://en.papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/)  
 
 ## TL;DR
 This paper proposes VSWE (Visual Surface Wave Elastography), a method that extracts the dispersion relation from a video of surface wave propagation and combines it with physics-based finite element optimization to infer subsurface layer thickness and stiffness. High-accuracy parameter recovery is demonstrated in both simulated and real gelatin experiments, providing a proof-of-concept for at-home health monitoring.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c2ef30db5603d39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # InnoGym: Benchmarking the Innovation Potential of AI Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.01822](https://arxiv.org/abs/2512.01822)  
 **Code**: [https://github.com/zjunlp/igym](https://github.com/zjunlp/igym)  
 **Area**: Code Intelligence  
-**Keywords**: AI agent benchmark, innovation evaluation, performance gain, novelty, improvable tasks
+**Keywords**: AI agent benchmark, innovation evaluation, performance gain, novelty, improvable tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/](https://en.papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/)  
 
 ## TL;DR
 Proposes InnoGym, the first benchmark and framework to systematically evaluate the innovation capability of AI agents. It introduces two complementary metrics, Performance Gain and Novelty, and discovers through 18 improvable tasks that while current agents possess some innovativeness, they lack the robustness to transform innovation into reliable performance improvements.

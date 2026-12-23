@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 85707a3bee8c06f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pareto-Grid-Guided Large Language Models for Fast and High-Quality Heuristics Design in Multi-Objective Combinatorial Optimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.20923](https://arxiv.org/abs/2507.20923)  
 **Code**: [GitHub](https://github.com/langkhachhoha/MPaGE)  
 **Area**: Combinatorial Optimization / LLM-based Automatic Heuristic Design
-**Keywords**: Multi-Objective Optimization, LLM, Pareto Front Grid, SEMO, Heuristic Generation, Semantic Diversity
+**Keywords**: Multi-Objective Optimization, LLM, Pareto Front Grid, SEMO, Heuristic Generation, Semantic Diversity  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/](https://en.papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/)  
 
 ## TL;DR
 This paper proposes MPaGE, a framework that integrates LLMs with a Pareto Front Grid mechanism and semantic clustering to automatically generate heuristics for multi-objective combinatorial optimization problems (MOCOPs), jointly optimizing solution quality and runtime efficiency. MPaGE achieves significant improvements in HV and IGD over baselines such as EoH and MEoH on Bi-TSP, Tri-TSP, Bi-CVRP, and Bi-KP benchmarks.

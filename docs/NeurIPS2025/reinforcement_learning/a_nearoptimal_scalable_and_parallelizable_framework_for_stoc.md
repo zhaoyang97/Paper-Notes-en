@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2c28fe7d6a06752
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Near-optimal, Scalable and Parallelizable Framework for Stochastic Bandits Robust to Adversarial Corruptions and Beyond
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.07514](https://arxiv.org/abs/2502.07514)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: adversarial corruptions, multi-armed bandits, elimination-based algorithm, regret bound, parallelizable
+**Keywords**: adversarial corruptions, multi-armed bandits, elimination-based algorithm, regret bound, parallelizable  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/)  
 
 ## TL;DR
 This paper proposes BARBAT, an improvement over the classical BARBAR algorithm. By fixing epoch lengths and adjusting failure probabilities per epoch, BARBAT reduces the regret of stochastic multi-armed bandits under adversarial corruptions from $O(\sqrt{K}C)$ to the near-optimal $O(C)$ (eliminating the $\sqrt{K}$ factor), and successfully extends to multi-agent, graph bandit, combinatorial semi-bandit, and batched bandit settings.

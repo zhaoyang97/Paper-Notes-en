@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0538be1d5ef41d46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/no_one_fits_all_from_fixed_prompting_to_learned_routing_in_multilingual_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/no_one_fits_all_from_fixed_prompting_to_learned_routing_in_multilingual_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # No One Fits All: From Fixed Prompting to Learned Routing in Multilingual LLMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.16937](https://arxiv.org/abs/2604.16937)  
 **Code**: None  
 **Area**: Multilingual MT / Prompting Strategies  
-**Keywords**: Multilingual LLMs, Prompting Strategy Selection, Translation Routing, Low-Resource Languages, Learned Classifier
+**Keywords**: Multilingual LLMs, Prompting Strategy Selection, Translation Routing, Low-Resource Languages, Learned Classifier  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/no_one_fits_all_from_fixed_prompting_to_learned_routing_in_multilingual_llms/](https://en.papernotes.org/ACL2026/multilingual_mt/no_one_fits_all_from_fixed_prompting_to_learned_routing_in_multilingual_llms/)  
 
 ## TL;DR
 

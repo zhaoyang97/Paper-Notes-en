@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2da84b82dbc8f668
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical/) for clean math rendering, diagrams, and cross-venue search.
+
 # Just Few States are Enough: Randomized Sparse Feedback for Stability of Dynamical Systems
 
 **Conference**: AAAI2026
 **arXiv**: [2511.13870](https://arxiv.org/abs/2511.13870)  
 **Code**: None  
 **Area**: Scientific Computing
-**Keywords**: sparse feedback control, randomized sparsification, asymptotic mean-square stability, LMI, large-scale systems
+**Keywords**: sparse feedback control, randomized sparsification, asymptotic mean-square stability, LMI, large-scale systems  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical/](https://en.papernotes.org/AAAI2026/physics/just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical/)  
 
 ## TL;DR
 

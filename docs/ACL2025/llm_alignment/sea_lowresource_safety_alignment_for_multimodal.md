@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a54ab9636d7a8a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/sea_lowresource_safety_alignment_for_multimodal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/sea_lowresource_safety_alignment_for_multimodal/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEA: Low-Resource Safety Alignment for Multimodal Large Language Models via Synthetic Embeddings
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12562](https://arxiv.org/abs/2502.12562)  
 **Code**: [https://github.com/ZeroNLP/SEA](https://github.com/ZeroNLP/SEA)  
 **Area**: Alignment RLHF  
-**Keywords**: safety alignment, multimodal LLM, synthetic embeddings, low-resource, VA-SafetyBench
+**Keywords**: safety alignment, multimodal LLM, synthetic embeddings, low-resource, VA-SafetyBench  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/sea_lowresource_safety_alignment_for_multimodal/](https://en.papernotes.org/ACL2025/llm_alignment/sea_lowresource_safety_alignment_for_multimodal/)  
 
 ## TL;DR
 This work proposes the SEA framework, which generates synthetic modality embeddings (without requiring real images/videos/audio) via gradient optimization. It achieves safety alignment for multimodal LLMs using only textual safety data. A high-quality embedding can be synthesized in just 24 seconds on a single RTX 3090. Additionally, the video and audio safety benchmark VA-SafetyBench is released.

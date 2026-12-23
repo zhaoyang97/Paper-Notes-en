@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 381ea221834cb499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Throw Away Your Pretrained Model
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1TTeOEufHz](https://openreview.net/forum?id=1TTeOEufHz)  
 **Code**: https://github.com/BunsenFeng/model_collaboration  
 **Area**: LLM Alignment / Model Collaboration / Inference-time Fusion  
-**Keywords**: Model Collaboration, Alignment tradeoff, Switch generation, Checkpoint fusion, Inference-time routing
+**Keywords**: Model Collaboration, Alignment tradeoff, Switch generation, Checkpoint fusion, Inference-time routing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/](https://en.papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/)  
 
 ## TL;DR
 The paper proposes SWITCH GENERATION: training a small "switcher" LM to dynamically select between pre-trained, fine-tuned, and aligned checkpoints as "speakers" for token fragments during a single response generation. This allows the complementarity of base capabilities lost during alignment (creativity, calibration, diversity) and capabilities gained through alignment (reasoning, instruction following), achieving a 31% average improvement over single models across 18 datasets and a 12.9% further gain over 8 types of collaboration baselines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da75589055cf0d22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProAPO: Progressively Automatic Prompt Optimization for Visual Classification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19844](https://arxiv.org/abs/2502.19844)  
 **Code**: Yes  
 **Area**: AIGC Detection  
-**Keywords**: Vision-Language Models, Prompt Optimization, Evolutionary Algorithms, Fine-Grained Classification, Few-Shot Learning
+**Keywords**: Vision-Language Models, Prompt Optimization, Evolutionary Algorithms, Fine-Grained Classification, Few-Shot Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/](https://en.papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/)  
 
 ## TL;DR
 Proposes ProAPO, a progressively automatic prompt optimization method based on evolutionary algorithms. With only one-shot supervision and zero human intervention, it progressively optimizes from task-level templates to category-level descriptions to address hallucination and lack of discriminativeness in LLM-generated descriptions, outperforming existing text prompting methods on 13 datasets.

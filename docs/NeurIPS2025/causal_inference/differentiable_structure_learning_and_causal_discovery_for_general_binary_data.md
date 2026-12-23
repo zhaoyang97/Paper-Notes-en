@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86630acb751977b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/differentiable_structure_learning_and_causal_discovery_for_general_binary_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/differentiable_structure_learning_and_causal_discovery_for_general_binary_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Structure Learning and Causal Discovery for General Binary Data
 
 **Conference**: NEURIPS2025
 **arXiv**: [2509.21658](https://arxiv.org/abs/2509.21658)  
 **Code**: To be confirmed  
 **Area**: Causal Inference
-**Keywords**: Causal discovery, structure learning, discrete data, DAG learning, multivariate Bernoulli distribution
+**Keywords**: Causal discovery, structure learning, discrete data, DAG learning, multivariate Bernoulli distribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/differentiable_structure_learning_and_causal_discovery_for_general_binary_data/](https://en.papernotes.org/NeurIPS2025/causal_inference/differentiable_structure_learning_and_causal_discovery_for_general_binary_data/)  
 
 ## TL;DR
 

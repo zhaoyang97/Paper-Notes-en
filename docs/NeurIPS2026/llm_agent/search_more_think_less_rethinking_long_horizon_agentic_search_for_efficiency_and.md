@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: d2162ae01ebd1cb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.22675](https://arxiv.org/abs/2602.22675)  
 **OpenReview**: [https://openreview.net/forum?id=K5rru6CDQC](https://openreview.net/forum?id=K5rru6CDQC)  
 **Area**: LLM Agent  
-**Keywords**: Long-Horizon Agentic Search, Parallel Evidence Acquisition, Dynamic Re-planning, Context Management, Reinforcement Learning
+**Keywords**: Long-Horizon Agentic Search, Parallel Evidence Acquisition, Dynamic Re-planning, Context Management, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/](https://en.papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and/)  
 
 ## TL;DR
 Addressing the computational bottleneck and latency issues caused by sequential reasoning in long-horizon deep research agents, SMTL substitutes linear reasoning with parallel subtask execution and dynamic re-planning, achieving state-of-the-art performance across BrowseComp and DeepResearch Bench while slashing reasoning steps by 70.7%.

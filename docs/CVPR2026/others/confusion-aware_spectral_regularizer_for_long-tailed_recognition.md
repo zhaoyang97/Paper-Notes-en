@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: b94d37b333d40556
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confusion-Aware Spectral Regularizer for Long-Tailed Recognition
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: b94d37b333d40556
 **Code**: https://github.com/misswayguy/CAR  
 **Area**: Long-Tailed Recognition  
 **Keywords**: Long-Tailed Recognition, Worst-class Generalization, Confusion Matrix Spectral Norm, PAC-Bayes Upper Bound, Differentiable Regularizer  
+**Web**: [https://en.papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/](https://en.papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/)  
 
 ## TL;DR
 This paper demonstrates that "worst-class error" in long-tailed scenarios is tightly upper-bounded by the spectral norm of the frequency-weighted confusion matrix. Consequently, it proposes CAR, a regularizer that directly minimizes this spectral norm using a differentiable confusion matrix proxy and an EMA estimator. CAR improves worst-class accuracy by 6%~10% and overall accuracy by 2.4%~4.8% over previous SOTA on benchmarks like ImageNet-LT, CIFAR100-LT, and iNaturalist.

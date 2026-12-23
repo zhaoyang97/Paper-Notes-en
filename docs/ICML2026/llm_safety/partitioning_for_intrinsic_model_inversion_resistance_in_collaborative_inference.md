@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1b519775e9e10c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partitioning for Intrinsic Model Inversion Resistance in Collaborative Inference
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.15412](https://arxiv.org/abs/2506.15412)  
 **Code**: https://github.com/GoldenPartitionZone/GoldenPartitionZone  
 **Area**: Safety  
-**Keywords**: Model Inversion Attack, Collaborative Inference, Partitioning Strategy, Information Entropy, Label Smoothing
+**Keywords**: Model Inversion Attack, Collaborative Inference, Partitioning Strategy, Information Entropy, Label Smoothing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/](https://en.papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/)  
 
 ## TL;DR
 This paper moves beyond the traditional defense paradigm of "adding noise or masking shallow intermediate representations." From an information-theoretic perspective, it proves that in edge-cloud collaborative inference, the model should be partitioned at the layer where the representation undergoes a "feature-to-decision" phase transition (named the Golden Partition Zone, GPZ by the authors). The intra-class mean square radius $R_c^2$ is identified as the key variable for locating the GPZ and can be actively contracted during training via label smoothing dynamics.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ab90c6fa4c8cde4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DEquine: Disentangling Motion and Appearance for 4D Equine Reconstruction from Monocular Video
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: ab90c6fa4c8cde4e
 **Code**: None  
 **Area**: Human Understanding  
 **Keywords**: 4D reconstruction, equine reconstruction, 3D Gaussian Splatting, parametric model, monocular video, feed-forward  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/](https://en.papernotes.org/CVPR2026/human_understanding/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/)  
 
 ## TL;DR
 

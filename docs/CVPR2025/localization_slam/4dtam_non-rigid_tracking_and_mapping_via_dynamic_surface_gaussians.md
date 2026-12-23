@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1382ac3fc3416331
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/4dtam_non-rigid_tracking_and_mapping_via_dynamic_surface_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/4dtam_non-rigid_tracking_and_mapping_via_dynamic_surface_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DTAM: Non-Rigid Tracking and Mapping via Dynamic Surface Gaussians
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.22859](https://arxiv.org/abs/2505.22859)  
 **Code**: [https://muskie82.github.io/4dtam/](https://muskie82.github.io/4dtam/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 4D SLAM, non-rigid reconstruction, 2D Gaussian Splatting, deformation field, dynamic scenes
+**Keywords**: 4D SLAM, non-rigid reconstruction, 2D Gaussian Splatting, deformation field, dynamic scenes  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/4dtam_non-rigid_tracking_and_mapping_via_dynamic_surface_gaussians/](https://en.papernotes.org/CVPR2025/localization_slam/4dtam_non-rigid_tracking_and_mapping_via_dynamic_surface_gaussians/)  
 
 ## TL;DR
 This paper presents the first 4D tracking and mapping method (4DTAM) based on differentiable rendering and 2D Gaussian surface primitives. By jointly optimizing camera poses, scene geometry, appearance, and dynamic deformation fields, 4DTAM achieves real-time reconstruction of non-rigid dynamic scenes from monocular RGB-D video streams. It also releases a novel synthetic 4D dataset, Sim4D, for evaluation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8ac176095bf737a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/graph-constrained_reasoning_faithful_reasoning_on_knowledge_graphs_with_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/graph-constrained_reasoning_faithful_reasoning_on_knowledge_graphs_with_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-constrained Reasoning: Faithful Reasoning on Knowledge Graphs with Large Language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2410.13080](https://arxiv.org/abs/2410.13080)  
 **Code**: [RManLuo/graph-constrained-reasoning](https://github.com/RManLuo/graph-constrained-reasoning)  
 **Area**: Graph Learning  
-**Keywords**: Knowledge Graph Question Answering, LLM Reasoning, Constrained Decoding, Trie Index, Hallucination Elimination
+**Keywords**: Knowledge Graph Question Answering, LLM Reasoning, Constrained Decoding, Trie Index, Hallucination Elimination  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/graph-constrained_reasoning_faithful_reasoning_on_knowledge_graphs_with_large_la/](https://en.papernotes.org/ICML2025/graph_learning/graph-constrained_reasoning_faithful_reasoning_on_knowledge_graphs_with_large_la/)  
 
 ## TL;DR
 

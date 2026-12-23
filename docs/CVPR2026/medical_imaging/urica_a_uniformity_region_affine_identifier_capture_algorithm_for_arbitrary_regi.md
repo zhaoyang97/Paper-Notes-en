@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37137dc04e038ef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/) for clean math rendering, diagrams, and cross-venue search.
+
 # URICA: A Uniformity Region Affine Identifier Capture Algorithm for Arbitrary Region Retrieval in Pathology Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_URICA_A_Uniformity_Region_Affine_Identifier_Capture_Algorithm_for_Arbitrary_CVPR_2026_paper.html)  
 **Code**: https://github.com/HKUSTMDI/URICA-CVPR26  
 **Area**: Medical Image  
-**Keywords**: Whole Slide Image Retrieval, Pathology Images, Arbitrary Region Retrieval, Affine Invariance, Tessellation Representation
+**Keywords**: Whole Slide Image Retrieval, Pathology Images, Arbitrary Region Retrieval, Affine Invariance, Tessellation Representation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/](https://en.papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/)  
 
 ## TL;DR
 URICA redefines region retrieval in Whole Slide Images (WSI) as a "semantic optimal matching problem under arbitrary spatial transformations." By using semantic tessellation to organize patch features from foundation models into geometrically aware region descriptors and applying rotation/scale-invariant "affine identifiers" for consistency matching, it achieves a 98.38% slide-level retrieval accuracy on 24,811 TCGA WSIs and supports retrieval of regions with arbitrary orientations and sizes for the first time.

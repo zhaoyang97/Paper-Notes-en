@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7824ef82a79d52c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/task_prototype-based_knowledge_retrieval_for_multi-task_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/task_prototype-based_knowledge_retrieval_for_multi-task_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task Prototype-Based Knowledge Retrieval for Multi-Task Learning from Partially Annotated Data
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.07474](https://arxiv.org/abs/2601.07474)  
 **Code**: Not available  
 **Area**: Multi-Task Learning / Dense Prediction / Partial Annotation
-**Keywords**: Multi-Task Learning, Task Prototype, Partial Annotation, Knowledge Retrieval Transformer, Task Affinity
+**Keywords**: Multi-Task Learning, Task Prototype, Partial Annotation, Knowledge Retrieval Transformer, Task Affinity  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/task_prototype-based_knowledge_retrieval_for_multi-task_lear/](https://en.papernotes.org/AAAI2026/autonomous_driving/task_prototype-based_knowledge_retrieval_for_multi-task_lear/)  
 
 ## TL;DR
 

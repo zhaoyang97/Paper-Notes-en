@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64dd1571a1e36a1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trajectory Generation with Conservative Value Guidance for Offline Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eTThjhjzwZ](https://openreview.net/forum?id=eTThjhjzwZ)  
 **Code**: https://github.com/wangtieru2/TGCVG  
 **Area**: Offline Reinforcement Learning / Data Augmentation / Trajectory Generation  
-**Keywords**: Offline RL, Data Augmentation, Conservative Q-Learning, Transformer Policy, Dynamics Model
+**Keywords**: Offline RL, Data Augmentation, Conservative Q-Learning, Transformer Policy, Dynamics Model  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/](https://en.papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/)  
 
 ## TL;DR
 A Transformer policy trained with Conservative Q-Learning (CQL) interacts with a pre-trained dynamics model to autoregressively "sample" synthetic trajectories, which are then merged into the original dataset to train standard offline RL algorithms. Conservative value penalties ensure generated samples do not deviate from the data distribution, resulting in higher quality than diffusion-based data augmentation (GTA) while significantly cutting training and generation time.

@@ -14,13 +14,17 @@ tags:
   - "Lagrangian Relaxation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/polynomial-time_algorithm_for_thiele_voting_rules_with_voter_interval_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/polynomial-time_algorithm_for_thiele_voting_rules_with_voter_interval_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polynomial-Time Algorithm for Thiele Voting Rules with Voter Interval Preferences
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.05953](https://arxiv.org/abs/2604.05953)  
 **OpenReview**: [https://openreview.net/forum?id=tk5UFZich8](https://openreview.net/forum?id=tk5UFZich8)  
 **Area**: Optimization & Theory  
-**Keywords**: Computational Social Choice, Thiele Voting Rules, Voter Interval Preferences, Total Unimodularity, Lagrangian Relaxation
+**Keywords**: Computational Social Choice, Thiele Voting Rules, Voter Interval Preferences, Total Unimodularity, Lagrangian Relaxation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/polynomial-time_algorithm_for_thiele_voting_rules_with_voter_interval_preference/](https://en.papernotes.org/NeurIPS2026/optimization/polynomial-time_algorithm_for_thiele_voting_rules_with_voter_interval_preference/)  
 
 ## TL;DR
 Resolving a 10-year-old open problem in computational social choice, this paper proves a structural concavity theorem for interval families under Thiele voting scores and establishes the first polynomial-time exact algorithm for the Voter Interval domain via Lagrangian relaxation and totally unimodular integer linear programming.

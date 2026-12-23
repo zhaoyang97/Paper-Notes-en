@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 283971a147bcf4df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/transmamba_a_sequence-level_hybrid_transformer-mamba_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/transmamba_a_sequence-level_hybrid_transformer-mamba_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # TransMamba: A Sequence-Level Hybrid Transformer-Mamba Language Model
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.24067](https://arxiv.org/abs/2503.24067)  
 **Code**: N/A  
 **Area**: LLM/NLP
-**Keywords**: Transformer, Mamba, SSM, Hybrid Architecture, Sequence Modeling
+**Keywords**: Transformer, Mamba, SSM, Hybrid Architecture, Sequence Modeling  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/transmamba_a_sequence-level_hybrid_transformer-mamba_language_model/](https://en.papernotes.org/AAAI2026/llm_nlp/transmamba_a_sequence-level_hybrid_transformer-mamba_language_model/)  
 
 ## TL;DR
 

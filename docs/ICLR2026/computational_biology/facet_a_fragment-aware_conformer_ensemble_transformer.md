@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a14e9cd4026bd5a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # FACET: A Fragment-Aware Conformer Ensemble Transformer
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a14e9cd4026bd5a5
 **Code**: Open sourced (link provided in paper)  
 **Area**: Molecular Representation Learning / Computational Chemistry / Geometric Deep Learning  
 **Keywords**: Conformer Ensemble, Fused Gromov-Wasserstein, Graph Transformer, Fragment Prior, Molecular Property Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/](https://en.papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/)  
 
 ## TL;DR
 FACET uses a differentiable Graph Transformer to **learn an approximation of the expensive Fused Gromov-Wasserstein (FGW) distance**, transforming "geometry-aware multi-conformer aggregation" from an online optimization problem into a single forward pass. Combined with fragment-level structural priors, it achieves a 5–6x training speedup while maintaining SOTA accuracy, scaling effectively to 75,000 molecules.

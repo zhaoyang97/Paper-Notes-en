@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3aa988a0d0a2e711
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLAyiNG: Towards Queer Language Processing
 
 **Conference**: NeurIPS 2025 (Queer in AI Workshop)
 **arXiv**: [2509.17449](https://arxiv.org/abs/2509.17449)  
 **Code**: None  
 **Area**: Social Computing
-**Keywords**: queer slang, dataset annotation, sense disambiguation, LLM evaluation, sociolinguistics
+**Keywords**: queer slang, dataset annotation, sense disambiguation, LLM evaluation, sociolinguistics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/](https://en.papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/)  
 
 ## TL;DR
 This work introduces SLAyiNG, the first explicitly annotated queer slang dataset, comprising 695 terms and nearly 200,000 usage instances. Inter-annotator agreement experiments (Krippendorff's $\alpha = 0.746$) demonstrate that reasoning models can serve as pre-screening tools but community-driven expert annotation remains indispensable.

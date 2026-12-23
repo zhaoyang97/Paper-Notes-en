@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 20319bc51ba4fb9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # History to Future: Evolving Agent with Experience and Thought for Zero-shot Vision-and-Language Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_History_to_Future_Evolving_Agent_with_Experience_and_Thought_for_CVPR_2026_paper.html)  
 **Area**: Agent / Embodied Navigation  
 **Keywords**: Zero-shot VLN-CE, LLM Navigation, Feedback Reasoning, Experience Replay, Future Chain-of-Thought  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/](https://en.papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/)  
 
 ## TL;DR
 EVONAV equips LLM agents for Zero-shot Vision-and-Language Navigation in Continuous Environments (VLN-CE) with a "Review History + Predict Future" feedback loop. By using Future Chain-of-Thought (F-CoT) to predict future actions and landmarks for estimating navigation progress, and History Chain-of-Experience (H-CoE) to summarize completed trajectories and traversed scenes into an online retrievable experience bank, the two components evolve decision-making from "naive direct reasoning" to "continuous error correction with feedback." On R2R-CE, it outperforms Open-Nav (using the same LLM) by +20% SR, +21% OSR, and +17% SPL, while being more time and VRAM efficient.

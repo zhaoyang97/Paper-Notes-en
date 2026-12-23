@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d9dea4002c33d1de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contact-guided Real2Sim from Monocular Video with Planar Scene Primitives
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d9dea4002c33d1de
 **Code**: [crisp-real2sim.github.io/CRISP-Real2Sim](https://crisp-real2sim.github.io/CRISP-Real2Sim)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Monocular video, planar primitives, human motion reconstruction, contact modeling, physics simulation, reinforcement learning  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/](https://en.papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/)  
 
 ## TL;DR
 CRISP reconstructs "simulatable" human motions and scene geometry from monocular videos. The core idea involves clustering point clouds into approximately 50 clean, convex planar primitives and completing occluded supporting surfaces using human-scene contact cues. Validated by RL-driven humanoid controllers, this approach reduces motion tracking failure rates from 55.2% to 6.9% (an 8x improvement).

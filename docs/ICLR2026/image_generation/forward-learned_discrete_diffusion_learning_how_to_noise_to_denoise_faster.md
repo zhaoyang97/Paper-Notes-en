@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c837142abcf12ca5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forward-Learned Discrete Diffusion: Learning how to noise to denoise faster
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c837142abcf12ca5
 **Code**: To be confirmed  
 **Area**: Generative Models / Discrete Diffusion  
 **Keywords**: Discrete Diffusion, Learnable Forward Process, Few-step Generation, Non-Markovian, Maximum Coupling, REINFORCE  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/](https://en.papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/)  
 
 ## TL;DR
 Instead of struggling to make a factorized reverse process approximate a complex target, FLDD makes the **forward noising process learnable**. This ensures the induced reverse target is factorized and easily matched by existing samplers, reducing discrete diffusion sampling from hundreds of steps to 10 without changing the sampler or increasing inference overhead.

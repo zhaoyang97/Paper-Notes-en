@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89d5bfefa0cb0756
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Prediction for Zero-Shot Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.24693](https://arxiv.org/abs/2505.24693)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Conformal Prediction, Zero-Shot, Uncertainty, Calibration, CLIP
+**Keywords**: Conformal Prediction, Zero-Shot, Uncertainty, Calibration, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/](https://en.papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/)  
 
 ## TL;DR
 Applying conformal prediction to zero-shot models to provide theoretically guaranteed uncertainty quantification and calibrated prediction sets for models like CLIP.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97c50fe4b1672191
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding the Correct Visual Evidence Without Forgetting: Mitigating Hallucination in LVLMs via Inter-Layer Visual Attention Discrepancy
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.20965](https://arxiv.org/abs/2605.20965)  
 **Code**: https://github.com/ytx-ML/ILVAD (Available)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Mitigation, Visual Attention, Inter-Layer Discrepancy, Saliency Map, Train-free
+**Keywords**: Hallucination Mitigation, Visual Attention, Inter-Layer Discrepancy, Saliency Map, Train-free  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/](https://en.papernotes.org/ICML2026/hallucination/finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/)  
 
 ## TL;DR
 This paper identifies that LVLM hallucinations originate from "insufficient attention + forgetting during generation" regarding correct visual evidence. Observing a significant Inter-Layer Visual Attention Discrepancy (ILVAD) for visual evidence, the authors propose a train-free/plug-and-play method: constructing a visual evidence saliency map via inter-layer differentiation, then continuously weighting visual evidence tokens and "evidence-grounded" text tokens during generation. This consistently reduces hallucinations across 5 LVLMs and 5 hallucination/comprehensive benchmarks.

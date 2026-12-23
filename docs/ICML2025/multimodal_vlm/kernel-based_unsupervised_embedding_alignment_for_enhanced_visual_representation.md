@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 332a7ecfee74f94a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kernel-based Unsupervised Embedding Alignment for Enhanced Visual Representation in Vision-language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2506.02557](https://arxiv.org/abs/2506.02557)  
 **Code**: [peterant330/KUEA](https://github.com/peterant330/KUEA)  
 **Area**: Visual Representation / Multimodal VLMs  
-**Keywords**: CLIP, DINOv2, Kernel Alignment, Visual Representation Enhancement, Zero-shot Classification, MLLMs
+**Keywords**: CLIP, DINOv2, Kernel Alignment, Visual Representation Enhancement, Zero-shot Classification, MLLMs  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/](https://en.papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/)  
 
 ## TL;DR
 

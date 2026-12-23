@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 152d2c13d3b1fe6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/a_resolution-agnostic_geometric_transformer_for_chromosome_modeling_using_inerti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/a_resolution-agnostic_geometric_transformer_for_chromosome_modeling_using_inerti/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Resolution-Agnostic Geometric Transformer for Chromosome Modeling Using Inertial Frame
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OwLl8Xi6JG](https://openreview.net/forum?id=OwLl8Xi6JG)  
 **Code**: https://github.com/yize1203/InertialGenome  
 **Area**: Computational Biology  
-**Keywords**: 3D Genome Reconstruction, Hi-C, Chromosome Modeling, Geometric Transformer, Cross-resolution Transfer
+**Keywords**: 3D Genome Reconstruction, Hi-C, Chromosome Modeling, Geometric Transformer, Cross-resolution Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/a_resolution-agnostic_geometric_transformer_for_chromosome_modeling_using_inerti/](https://en.papernotes.org/ICLR2026/computational_biology/a_resolution-agnostic_geometric_transformer_for_chromosome_modeling_using_inerti/)  
 
 ## TL;DR
 InertialGenome utilizes an inertial frame to normalize initial 3D chromosome coordinates into a stable pose, then refines these coordinates using a Transformer equipped with 3D-RoPE and Nyström structural encoding. It outperforms traditional optimization methods and Graph Neural Network baselines across two single-cell Hi-C datasets, multiple resolutions, and various biological functional validations.

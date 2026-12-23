@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d45cabfa78de0357
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/meshpad_interactive_sketch-conditioned_artist-reminiscent_mesh_generation_and_ed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/meshpad_interactive_sketch-conditioned_artist-reminiscent_mesh_generation_and_ed/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshPad: Interactive Sketch-Conditioned Artist-Reminiscent Mesh Generation and Editing
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: d45cabfa78de0357
 - **Code**: [Project Page](https://derkleineli.github.io/meshpad/)
 - **Area**: 3D Vision
 - **Keywords**: triangle mesh generation, sketch-conditioned editing, autoregressive Transformer, speculative decoding acceleration, interactive 3D modeling
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_generation/meshpad_interactive_sketch-conditioned_artist-reminiscent_mesh_generation_and_ed/](https://en.papernotes.org/ICCV2025/3d_generation/meshpad_interactive_sketch-conditioned_artist-reminiscent_mesh_generation_and_ed/)
 
 ## TL;DR
 MeshPad decomposes sketch-driven 3D mesh creation and editing into two sub-tasks—addition and deletion—based on a triangle sequence representation and Transformer autoregressive generation. It further proposes a vertex-aligned speculative decoder achieving a 2.2× speedup, enabling interactive mesh editing within seconds.

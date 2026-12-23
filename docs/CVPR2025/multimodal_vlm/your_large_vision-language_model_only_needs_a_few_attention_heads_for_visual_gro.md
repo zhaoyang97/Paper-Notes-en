@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0b3275a07d3a502
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Large Vision-Language Model Only Needs a Few Attention Heads for Visual Grounding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06287](https://arxiv.org/abs/2503.06287)  
 **Code**: None (Project page to be confirmed)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Grounding, Attention Head Discovery, Training-free Method, Localization Heads, LVLM Interpretability
+**Keywords**: Visual Grounding, Attention Head Discovery, Training-free Method, Localization Heads, LVLM Interpretability  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/](https://en.papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/)  
 
 ## TL;DR
 It is discovered that frozen LVLMs naturally contain a small number of "localization heads" that consistently capture object locations corresponding to textual semantics. Using the attention maps of only 3 attention heads, training-free visual grounding achieves 86.5% on RefCOCO val, outperforming the fine-tuned LISA-7B.

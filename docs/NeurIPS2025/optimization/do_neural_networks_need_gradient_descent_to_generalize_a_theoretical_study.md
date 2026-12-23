@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e011496de7c2f6fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Neural Networks Need Gradient Descent to Generalize? A Theoretical Study
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03931](https://arxiv.org/abs/2506.03931)  
 **Code**: None  
 **Area**: Learning Theory / Generalization Theory
-**Keywords**: generalization, volume hypothesis, Guess & Check, matrix factorization, implicit bias
+**Keywords**: generalization, volume hypothesis, Guess & Check, matrix factorization, implicit bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/](https://en.papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/)  
 
 ## TL;DR
 This paper establishes, within the matrix factorization framework (a canonical theoretical testbed for neural networks), that Guess & Check (G&C; randomly sampling parameters until the training set is fit) exhibits generalization that degrades with increasing width (the first provable demonstration of a canonical setting where G&C is strictly inferior to gradient descent) yet improves with increasing depth, revealing the fundamentally opposite roles that width and depth play in generalization.

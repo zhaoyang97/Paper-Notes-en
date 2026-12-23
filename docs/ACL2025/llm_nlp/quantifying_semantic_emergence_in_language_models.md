@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f72fdf400eabc92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/quantifying_semantic_emergence_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/quantifying_semantic_emergence_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Semantic Emergence in Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.12617](https://arxiv.org/abs/2405.12617)  
 **Code**: [github](https://github.com/Zodiark-ch/Emergence-of-LLMs)  
 **Area**: LLM/NLP  
-**Keywords**: Information Emergence, Semantic Understanding, Mutual Information, Large Language Models, Interpretability
+**Keywords**: Information Emergence, Semantic Understanding, Mutual Information, Large Language Models, Interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/quantifying_semantic_emergence_in_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/quantifying_semantic_emergence_in_language_models/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ tags:
 - Decisive Error
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.08715](https://arxiv.org/abs/2605.08715)  
 **Code**: [https://zbox1005.github.io/agent-foresight/](https://zbox1005.github.io/agent-foresight/)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Online Auditing, Early Failure Prediction, Reinforcement Learning, Decisive Error
+**Keywords**: Multi-Agent Systems, Online Auditing, Early Failure Prediction, Reinforcement Learning, Decisive Error  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/](https://en.papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/)  
 
 ## TL;DR
 AgentForesight reframes multi-agent failure detection as online prefix auditing, developing the AFTraj-22K corpus and training a 7B auditor via a coarse-to-fine reinforcement learning recipe (BPPO + GRPO) that triggers alarms and attributes fault at the earliest decisive error without access to future steps.

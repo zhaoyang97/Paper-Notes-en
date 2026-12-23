@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b3287b095dffdbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpaceJAM: a Lightweight and Regularization-free Method for Fast Joint Alignment of Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11850](https://arxiv.org/abs/2407.11850)  
 **Code**: [Available](https://bgu-cs-vil.github.io/SpaceJAM/)  
 **Area**: Model Compression  
-**Keywords**: Joint Image Alignment, Congealing, Regularization-free, Spatial Transformer Networks, Lightweight
+**Keywords**: Joint Image Alignment, Congealing, Regularization-free, Spatial Transformer Networks, Lightweight  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/](https://en.papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/)  
 
 ## TL;DR
 

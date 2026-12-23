@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fa190eb0c92cf73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18037](https://arxiv.org/abs/2510.18037)  
 **Code**: To be confirmed  
 **Area**: Neuroscience / Time Series Forecasting
-**Keywords**: neural activity prediction, probabilistic forecasting, calcium imaging, benchmarking, foundation models
+**Keywords**: neural activity prediction, probabilistic forecasting, calcium imaging, benchmarking, foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/](https://en.papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/)  
 
 ## TL;DR
 The first systematic evaluation of 12 probabilistic time series forecasting models on mouse cortical calcium imaging data. PatchTST consistently achieves top performance (informative prediction horizon up to 1.5 s), zero-shot foundation models (Chronos) fail entirely but become competitive after fine-tuning, and the intrinsic predictability ceiling of neural activity is found to be approximately 1.5 seconds.

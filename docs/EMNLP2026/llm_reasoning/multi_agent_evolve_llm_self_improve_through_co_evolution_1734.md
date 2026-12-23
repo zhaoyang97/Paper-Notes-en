@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 4847647c8d1237a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Evolve: LLM Self-Improve through Co-evolution
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1734/)  
 **Code**: [https://github.com/chenyixing/Multi-Agent-Evolve](https://github.com/chenyixing/Multi-Agent-Evolve)  
 **Area**: LLM Reasoning  
-**Keywords**: self-play, reinforcement learning, multi-agent co-evolution, verifiable reward alternative, curriculum learning
+**Keywords**: self-play, reinforcement learning, multi-agent co-evolution, verifiable reward alternative, curriculum learning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/](https://en.papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/)  
 
 ## TL;DR
 Multi-Agent Evolve (MAE) breaks the fundamental dependence of LLM reinforcement learning on human-labeled data and external deterministic verifiers (such as code interpreters or math engines) by instantiating an asymmetric Proposer-Solver-Judge triad from a single parameter-shared backbone, delivering a 4.86% average accuracy gain across 22 benchmarks on Qwen2.5-3B-Instruct.

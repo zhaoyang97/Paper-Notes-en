@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bce48ee40609e035
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapTracker: Tracking with Strided Memory Fusion for Consistent Vector HD Mapping
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.15951](https://arxiv.org/abs/2403.15951)  
 **Code**: Available ([https://map-tracker.github.io](https://map-tracker.github.io))  
 **Area**: Autonomous Driving / HD Mapping  
-**Keywords**: Vector HD Mapping, Tracking Paradigm, Memory Mechanism, BEV Perception, Temporal Consistency
+**Keywords**: Vector HD Mapping, Tracking Paradigm, Memory Mechanism, BEV Perception, Temporal Consistency  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/](https://en.papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/)  
 
 ## TL;DR
 

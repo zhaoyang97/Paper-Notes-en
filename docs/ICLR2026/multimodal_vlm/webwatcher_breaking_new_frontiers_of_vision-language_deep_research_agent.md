@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4d5a6789560f22f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebWatcher: Breaking New Frontiers of Vision-Language Deep Research Agent
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8jsaazdAb3](https://openreview.net/forum?id=8jsaazdAb3)  
 **Code**: https://github.com/Alibaba-NLP/DeepResearch/tree/main/WebAgent/WebWatcher  
 **Area**: Multimodal VLM / Agent  
-**Keywords**: Vision-Language Agent, Deep Research, Tool Call, GRPO, Multimodal VQA
+**Keywords**: Vision-Language Agent, Deep Research, Tool Call, GRPO, Multimodal VQA  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/](https://en.papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/)  
 
 ## TL;DR
 WebWatcher is a "deep research" web agent capable of joint reasoning across text and image modalities. It utilizes automatically synthesized high-quality tool-calling trajectories for SFT cold-starts, followed by GRPO reinforcement learning to refine decision-making. It also introduces the BrowseComp-VL benchmark requiring cross-modal retrieval, outperforming prompt-based workflows and existing open-source multimodal agents on challenging leaderboards like HLE, LiveVQA, and MMSearch.

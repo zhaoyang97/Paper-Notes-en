@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0218ac39b3e9fa4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/latent_fourier_transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/latent_fourier_transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Fourier Transform
 
 **Conference**: ICLR 2026 Oral  
 **OpenReview**: [https://openreview.net/forum?id=ogMxCjdCCq](https://openreview.net/forum?id=ogMxCjdCCq)  
 **Code**: Available  
 **Area**: Others  
-**Keywords**: diffusion autoencoder, Fourier transform, music generation, latent frequency, timescale control, controllable generation
+**Keywords**: diffusion autoencoder, Fourier transform, music generation, latent frequency, timescale control, controllable generation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/latent_fourier_transform/](https://en.papernotes.org/ICLR2026/others/latent_fourier_transform/)  
 
 ## TL;DR
 The LatentFT framework is proposed to apply Discrete Fourier Transform (DFT) on the latent time-series representation of a diffusion autoencoder to separate musical patterns by timescale. During training, a stochastic correlated log-frequency mask is used to enable the decoder to reconstruct from partial spectra. During inference, users selectively retain or mix musical elements at different timescales by specifying frequency masks. LatentFT significantly outperforms baselines like ILVR, Guidance, Codec Filtering, and RAVE in conditional generation and music fusion tasks, with a listening test of 29 musicians confirming its superior audio quality and fusion capabilities.

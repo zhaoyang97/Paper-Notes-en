@@ -13,12 +13,16 @@ date: 2026-10-25
 content_hash: 814c833f169a04a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiLoRA: Adaptive Hierarchical LoRA Routing for Training-Free Domain Generalization
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.12266](https://arxiv.org/abs/2510.12266)  
 **Area**: Model Compression  
-**Keywords**: LoRA Routing, Domain Generalization, Training-Free Adaptation, Hierarchical Routing, Rank-One Components (ROCs)
+**Keywords**: LoRA Routing, Domain Generalization, Training-Free Adaptation, Hierarchical Routing, Rank-One Components (ROCs)  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/](https://en.papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/)  
 
 ## TL;DR
 HiLoRA introduces a training-free hierarchical routing framework that decomposes LoRA adapters into rank-one components (ROCs), adaptively allocating LoRA candidates and ROC budgets via sequence-level Gaussian likelihoods and refining token-level activations via down-projection responsiveness for robust domain generalization.

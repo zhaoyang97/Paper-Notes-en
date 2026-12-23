@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4cd566970b3cd3d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVLP: Learning Unified Embodied Vision-Language Planner with Reinforced Supervised Fine-Tuning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4cd566970b3cd3d3
 **Code**: TBD  
 **Area**: Embodied AI / Robotic Long-horizon Manipulation Planning  
 **Keywords**: Embodied Planning, Unified Multimodal Generation, Vision-Language Planning, Reinforced Supervised Fine-Tuning, World Model  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/](https://en.papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/)  
 
 ## TL;DR
 EVLP utilizes a unified multimodal generation framework to simultaneously model linguistic reasoning and visual imagination. Coupled with "Bidirectional Dynamic Perception Pre-training" and "Reinforced Supervised Fine-Tuning (RSFT)", the model generates the next linguistic action and sub-goal image from high-level instructions in one step, significantly outperforming various language, visual, and multimodal planning baselines in long-horizon manipulation tasks.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 348487788a3749ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/polishing_every_facet_of_the_gem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/polishing_every_facet_of_the_gem/) for clean math rendering, diagrams, and cross-venue search.
+
 # KoGEM: Polishing Every Facet of the GEM: Testing Linguistic Competence of LLMs and Humans in Korean
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01237](https://arxiv.org/abs/2506.01237)  
 **Code**: [https://github.com/SungHo3268/KoGEM](https://github.com/SungHo3268/KoGEM)  
 **Area**: LLM Evaluation / Linguistics  
-**Keywords**: linguistic competence, Korean grammar, benchmark, phonology, experiential knowledge, LLM evaluation
+**Keywords**: linguistic competence, Korean grammar, benchmark, phonology, experiential knowledge, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/polishing_every_facet_of_the_gem/](https://en.papernotes.org/ACL2025/llm_nlp/polishing_every_facet_of_the_gem/)  
 
 ## TL;DR
 

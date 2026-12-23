@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b80deeb37f2ee9ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/computational_biology/cryofastar_fast_cryoem_ab_initio_reconstruction_made_easy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/computational_biology/cryofastar_fast_cryoem_ab_initio_reconstruction_made_easy/) for clean math rendering, diagrams, and cross-venue search.
+
 # CryoFastAR: Fast Cryo-EM Ab initio Reconstruction Made Easy
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.05864](https://arxiv.org/abs/2506.05864)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: cryo-EM, ab initio reconstruction, geometric foundation model, pose estimation, Fourier planar map
+**Keywords**: cryo-EM, ab initio reconstruction, geometric foundation model, pose estimation, Fourier planar map  
+**Web**: [https://en.papernotes.org/ICCV2025/computational_biology/cryofastar_fast_cryoem_ab_initio_reconstruction_made_easy/](https://en.papernotes.org/ICCV2025/computational_biology/cryofastar_fast_cryoem_ab_initio_reconstruction_made_easy/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc57ef23eb760f35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/) for clean math rendering, diagrams, and cross-venue search.
+
 # HarDBench: A Benchmark for Draft-Based Co-Authoring Jailbreak Attacks for Safe Human–LLM Collaborative Writing
 
 **Conference**: ACL2026  
 **arXiv**: [2604.19274](https://arxiv.org/abs/2604.19274)  
 **Code**: https://github.com/untae0122/HarDBench  
 **Area**: Alignment RLHF / LLM Safety  
-**Keywords**: Jailbreak attacks, Collaborative writing, Preference optimization, Safety-utility balance, Red-teaming benchmark
+**Keywords**: Jailbreak attacks, Collaborative writing, Preference optimization, Safety-utility balance, Red-teaming benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/](https://en.papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/)  
 
 ## TL;DR
 The paper identifies "draft-based co-authoring" as a neglected jailbreak surface where malicious users provide incomplete, harmful drafts for LLMs to "polish and complete." The model's "completion instinct" often overrides safety guardrails, leaking executable dangerous details. The authors construct the HarDBench benchmark to quantify this vulnerability (all eight models achieved ASR >80% under CoJP attacks) and propose SUBA preference optimization alignment. By learning to refuse harmful drafts while cooperating with benign ones, SUBA reduces ASR to single digits with minimal utility loss.

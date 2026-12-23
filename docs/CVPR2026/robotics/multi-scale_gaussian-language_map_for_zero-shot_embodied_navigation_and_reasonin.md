@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03dee95b4618a35e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/multi-scale_gaussian-language_map_for_zero-shot_embodied_navigation_and_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/multi-scale_gaussian-language_map_for_zero-shot_embodied_navigation_and_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Scale Gaussian-Language Map for Zero-shot Embodied Navigation and Reasoning
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.01736](https://arxiv.org/abs/2605.01736)  
 **Code**: https://github.com/sx-zhang/GLMap  
 **Area**: Robotics  
-**Keywords**: Semantic Mapping, 3D Gaussian Splatting, Embodied Navigation, Zero-shot, Multi-scale Semantics
+**Keywords**: Semantic Mapping, 3D Gaussian Splatting, Embodied Navigation, Zero-shot, Multi-scale Semantics  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/multi-scale_gaussian-language_map_for_zero-shot_embodied_navigation_and_reasonin/](https://en.papernotes.org/CVPR2026/robotics/multi-scale_gaussian-language_map_for_zero-shot_embodied_navigation_and_reasonin/)  
 
 ## TL;DR
 This paper proposes the Multi-Scale Gaussian-Language Map (GLMap), which organizes environment representation via a "2D indexing grid + instance/region dual-layer semantic units." Each semantic unit simultaneously stores "natural language descriptions + 3D Gaussians," allowing direct reading by LLM/VLM/MLLM without additional projection training. An analytical Gaussian Estimator is used to fit Gaussian parameters directly from point clouds (avoiding gradient optimization). GLMap achieves consistent performance gains across ObjectNav, InstNav, and SQA tasks in a zero-shot manner.

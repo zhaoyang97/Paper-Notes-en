@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee5478f623f98de6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiPreManip: Learning Affordance-Based Bimanual Preparatory Manipulation through Anticipatory Collaboration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21679](https://arxiv.org/abs/2603.21679)  
 **Code**: [Project Page](https://sites.google.com/view/bipremanip)  
 **Area**: Robotic Manipulation / Human Understanding  
-**Keywords**: Bimanual Collaborative Manipulation, Visual Affordance, Preparatory Manipulation, Anticipatory Reasoning, Point Clouds
+**Keywords**: Bimanual Collaborative Manipulation, Visual Affordance, Preparatory Manipulation, Anticipatory Reasoning, Point Clouds  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/](https://en.papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/)  
 
 ## TL;DR
 The BiPreManip framework is proposed to achieve bimanual preparatory manipulation based on visual affordance representations. It first imagines the target interaction region for the lead hand and then guides the helper hand to perform preparatory actions (e.g., flipping a bottle so the cap faces the lead hand), significantly outperforming baselines in both simulation and real-world environments.

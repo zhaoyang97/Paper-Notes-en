@@ -12,6 +12,9 @@ tags:
 content_hash: 99caefbefee7fedc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/information_retrieval/chunkingvdr_bridging_page-level_and_token-level_visual_document_retrieval_with_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/information_retrieval/chunkingvdr_bridging_page-level_and_token-level_visual_document_retrieval_with_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 99caefbefee7fedc
 **Code**: [https://github.com/zellee1998/ChunkingVDR.git](https://github.com/zellee1998/ChunkingVDR.git)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: visual document retrieval, axial chunking, residual alignment, two-route scoring  
+**Web**: [https://en.papernotes.org/AAAI2027/information_retrieval/chunkingvdr_bridging_page-level_and_token-level_visual_document_retrieval_with_s/](https://en.papernotes.org/AAAI2027/information_retrieval/chunkingvdr_bridging_page-level_and_token-level_visual_document_retrieval_with_s/)  
 
 ## TL;DR
 

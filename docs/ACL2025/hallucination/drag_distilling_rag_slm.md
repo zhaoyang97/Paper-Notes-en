@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 24542d73cfc7f908
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/drag_distilling_rag_slm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/drag_distilling_rag_slm/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRAG: Distilling RAG for SLMs from LLMs to Transfer Knowledge and Mitigate Hallucination
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 24542d73cfc7f908
 **Code**: [https://github.com/VILA-Lab/DRAG](https://github.com/VILA-Lab/DRAG)  
 **Area**: Hallucination Detection  
 **Keywords**: RAG Distillation, Knowledge Graph, Small Language Model, Hallucination Mitigation, Evidence Extraction  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/drag_distilling_rag_slm/](https://en.papernotes.org/ACL2025/hallucination/drag_distilling_rag_slm/)  
 
 ## TL;DR
 DRAG proposes a framework to distill RAG capabilities from large language models (LLMs) to small language models (SLMs): utilizing an LLM (e.g., GPT-4o) to generate evidence and knowledge graph triples for a given question. After ranking and filtering, these are fed to SLMs (2B-9B) as structured contexts, boosting SLM performance on ARC-C by up to 27.7% without fine-tuning, while significantly mitigating hallucinations.

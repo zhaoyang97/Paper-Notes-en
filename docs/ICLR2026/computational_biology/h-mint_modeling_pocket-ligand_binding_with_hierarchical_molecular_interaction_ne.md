@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 20b12a7e81c8e9ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # h-MINT: Modeling Pocket-Ligand Binding with Hierarchical Molecular Interaction Network
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 20b12a7e81c8e9ed
 **Code**: [https://github.com/Atomu2014/hmint](https://github.com/Atomu2014/hmint)  
 **Area**: Computational Biology / Drug Discovery / Molecular Representation Learning  
 **Keywords**: Protein-ligand binding, molecular tokenization, fragmented representation, hierarchical graph network, SE(3) equivariant, virtual screening  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/](https://en.papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/)  
 
 ## TL;DR
 This paper proposes OverlapBPE, an overlapping molecular tokenization algorithm, along with h-MINT, a hierarchical molecular interaction network. By utilizing many-to-many mappings where "fragments can share atoms," it preserves chemical contexts such as aromaticity, chirality, and charge, outperforming existing state-of-the-art methods in affinity prediction, virtual screening, and high-throughput screening.

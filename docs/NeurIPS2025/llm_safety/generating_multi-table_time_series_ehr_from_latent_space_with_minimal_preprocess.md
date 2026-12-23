@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cc5de73b550260c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Multi-Table Time Series EHR from Latent Space with Minimal Preprocessing
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: cc5de73b550260c0
 **Code**: [eunbyeol-cho/RawMed](https://github.com/eunbyeol-cho/RawMed)  
 **Authors**: Eunbyeol Cho, Jiyoun Kim, Minjae Lee, Sungjin Park, Edward Choi (KAIST, FuriosaAI)
 **Area**: Safety  
-**Keywords**: EHR synthesis, time series generation, Residual Quantization, privacy preservation, multi-table relational database, autoregressive Transformer
+**Keywords**: EHR synthesis, time series generation, Residual Quantization, privacy preservation, multi-table relational database, autoregressive Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/](https://en.papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/)  
 
 ---
 

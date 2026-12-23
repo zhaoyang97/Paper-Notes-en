@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6871538ab684bb95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/degauss_dynamic-static_decomposition_with_gaussian_splatting_for_distractor-free/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/degauss_dynamic-static_decomposition_with_gaussian_splatting_for_distractor-free/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeGauss: Dynamic-Static Decomposition with Gaussian Splatting for Distractor-free 3D Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.13176](https://arxiv.org/abs/2503.13176)  
 **Code**: [GitHub](https://batfacewayne.github.io/DeGauss.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, dynamic scene reconstruction, dynamic-static decomposition, distractor-free reconstruction, self-supervised
+**Keywords**: 3D Gaussian Splatting, dynamic scene reconstruction, dynamic-static decomposition, distractor-free reconstruction, self-supervised  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/degauss_dynamic-static_decomposition_with_gaussian_splatting_for_distractor-free/](https://en.papernotes.org/ICCV2025/3d_reconstruction/degauss_dynamic-static_decomposition_with_gaussian_splatting_for_distractor-free/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 60443aefecccd885
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/) for clean math rendering, diagrams, and cross-venue search.
+
 # T1: Advancing Language Model Reasoning through Reinforcement Learning and Inference Scaling
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.11651](https://arxiv.org/abs/2501.11651)  
 **Code**: [https://github.com/THUDM/T1](https://github.com/THUDM/T1)  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Reinforcement Learning, Reasoning Ability, Inference-time Scaling, Chain-of-Thought, Mathematical Reasoning
+**Keywords**: Reinforcement Learning, Reasoning Ability, Inference-time Scaling, Chain-of-Thought, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/](https://en.papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/)  
 
 ## TL;DR
 

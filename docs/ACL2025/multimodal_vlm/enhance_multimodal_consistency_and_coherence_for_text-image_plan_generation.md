@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a1114a257492961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/enhance_multimodal_consistency_and_coherence_for_text-image_plan_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/enhance_multimodal_consistency_and_coherence_for_text-image_plan_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhance Multimodal Consistency and Coherence for Text-Image Plan Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.11380](https://arxiv.org/abs/2506.11380)  
 **Code**: [Available](https://github.com/psunlpgroup/MPlanner)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal planning, text-image plan generation, visual coherence, cross-modal consistency, autoregressive framework
+**Keywords**: Multimodal planning, text-image plan generation, visual coherence, cross-modal consistency, autoregressive framework  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/enhance_multimodal_consistency_and_coherence_for_text-image_plan_generation/](https://en.papernotes.org/ACL2025/multimodal_vlm/enhance_multimodal_consistency_and_coherence_for_text-image_plan_generation/)  
 
 ## TL;DR
 

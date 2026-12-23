@@ -13,6 +13,9 @@ tags:
   - "End-to-End Driving"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Road Ahead in Autonomous Driving: The KITScenes Multimodal Dataset
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2606.02956](https://arxiv.org/abs/2606.02956)  
 **Code**: [https://kitscenes.com/](https://kitscenes.com/)  
 **Area**: Autonomous Driving
-**Keywords**: Multimodal Dataset, HD Maps, Lanelet2, Long-range Monocular Depth, End-to-End Driving
+**Keywords**: Multimodal Dataset, HD Maps, Lanelet2, Long-range Monocular Depth, End-to-End Driving  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/)  
 
 ## TL;DR
 KITScenes Multimodal is a high-fidelity European autonomous driving dataset featuring a synchronized 72.5 MP global-shutter camera suite, 400 m long-range lidars, and 4D imaging radars, paired with production-grade Lanelet2 HD maps covering 62 km² with pixel-accurate 3D regulatory elements and four deployment-oriented spatial benchmarks.

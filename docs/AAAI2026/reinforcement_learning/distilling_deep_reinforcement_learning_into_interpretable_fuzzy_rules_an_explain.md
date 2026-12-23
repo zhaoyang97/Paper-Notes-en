@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba6670404e1af9c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/distilling_deep_reinforcement_learning_into_interpretable_fuzzy_rules_an_explain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/distilling_deep_reinforcement_learning_into_interpretable_fuzzy_rules_an_explain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Deep Reinforcement Learning into Interpretable Fuzzy Rules: An Explainable AI Framework
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.13257](https://arxiv.org/abs/2603.13257)  
 **Code**: None  
 **Area**: Explainable Reinforcement Learning
-**Keywords**: Fuzzy Logic, TSK System, Policy Distillation, Explainable AI, Continuous Control
+**Keywords**: Fuzzy Logic, TSK System, Policy Distillation, Explainable AI, Continuous Control  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/distilling_deep_reinforcement_learning_into_interpretable_fuzzy_rules_an_explain/](https://en.papernotes.org/AAAI2026/reinforcement_learning/distilling_deep_reinforcement_learning_into_interpretable_fuzzy_rules_an_explain/)  
 
 ## TL;DR
 

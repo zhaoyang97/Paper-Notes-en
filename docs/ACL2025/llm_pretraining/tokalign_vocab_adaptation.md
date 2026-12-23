@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ef1a1527c2aee043
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/tokalign_vocab_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/tokalign_vocab_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokAlign: Efficient Vocabulary Adaptation via Token Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03523](https://arxiv.org/abs/2506.03523)  
 **Area**: LLM Pre-training  
 **Keywords**: Vocabulary Substitution, Token Alignment, Co-occurrence Matrix, Cross-lingual Transfer, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/tokalign_vocab_adaptation/](https://en.papernotes.org/ACL2025/llm_pretraining/tokalign_vocab_adaptation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 300ce65a93d6150e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/wave_weighted_autoregressive_varying_gate_for_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/wave_weighted_autoregressive_varying_gate_for_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # WAVE: Weighted Autoregressive Varying Gate for Time Series Forecasting
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.03159](https://arxiv.org/abs/2410.03159)  
 **Code**: Yes  
 **Area**: Time Series  
-**Keywords**: Time Series Forecasting, ARMA, Autoregressive Attention, Moving Average, Linear Attention
+**Keywords**: Time Series Forecasting, ARMA, Autoregressive Attention, Moving Average, Linear Attention  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/wave_weighted_autoregressive_varying_gate_for_time_series_forecasting/](https://en.papernotes.org/ICML2025/time_series/wave_weighted_autoregressive_varying_gate_for_time_series_forecasting/)  
 
 ## TL;DR
 

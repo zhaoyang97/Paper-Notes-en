@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8657eb96a3ecb507
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASPO: Joint Prompt Optimization for LLM-based Multi-Agent Systems
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.06623](https://arxiv.org/abs/2605.06623)  
 **Code**: https://github.com/wangzx1219/MASPO  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Joint Prompt Optimization, Credit Assignment, Evolutionary Beam Search, Misalignment Sampling
+**Keywords**: Multi-Agent Systems, Joint Prompt Optimization, Credit Assignment, Evolutionary Beam Search, Misalignment Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/](https://en.papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/)  
 
 ## TL;DR
 MASPO end-to-end jointly optimizes role prompts for multi-agent chains without relying on labels through multi-granularity joint evaluation (Local Validity + Lookahead Potential + Global Alignment) and misalignment-driven evolutionary beam search, achieving an average improvement of approximately 2.9 points across 6 tasks.

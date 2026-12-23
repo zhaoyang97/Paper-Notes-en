@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a04d552f9df79ba6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/the_realignment_problem_when_right_becomes_wrong_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/the_realignment_problem_when_right_becomes_wrong_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Realignment Problem: When Right becomes Wrong in LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.02623](https://arxiv.org/abs/2511.02623)  
 **Code**: Available (Released as mentioned in the paper)  
 **Area**: LLM Alignment / Preference Learning / Policy Realignment  
-**Keywords**: realignment, alignment-reality gap, triage, IPO, NPO, bilevel optimization
+**Keywords**: realignment, alignment-reality gap, triage, IPO, NPO, bilevel optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/the_realignment_problem_when_right_becomes_wrong_in_llms/](https://en.papernotes.org/ICML2026/llm_alignment/the_realignment_problem_when_right_becomes_wrong_in_llms/)  
 
 ## TL;DR
 This paper formalizes the problem of "what to do when policies change after model deployment" as the Realignment problem. It proposes the TRACE framework: using a stronger proxy model to classify existing preference pairs into three categories (Invert / Punish / Retain), followed by surgical realignment using a hybrid IPO+NPO+KL objective. This approach allows models to adapt to policy drift without a new round of human annotation.

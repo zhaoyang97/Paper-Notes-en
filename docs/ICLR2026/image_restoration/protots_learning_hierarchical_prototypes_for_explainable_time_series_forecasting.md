@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 494bb3263e19b940
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProtoTS: Learning Hierarchical Prototypes for Explainable Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23159](https://arxiv.org/abs/2509.23159)  
 **Code**: [Available](https://github.com/SKURA502/ProtoTS)  
 **Area**: Image Restoration  
-**Keywords**: Explainable forecasting, hierarchical prototypes, exogenous variables, multi-channel embedding, expert-steerable
+**Keywords**: Explainable forecasting, hierarchical prototypes, exogenous variables, multi-channel embedding, expert-steerable  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/](https://en.papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e3c6bea938eb32c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/knowledge-driven_augmentation_and_retrieval_for_integrative_temporal_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/knowledge-driven_augmentation_and_retrieval_for_integrative_temporal_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge-driven Augmentation and Retrieval for Integrative Temporal Adaptation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.22098](https://arxiv.org/abs/2604.22098)  
 **Code**: https://github.com/trust-nlp/TemporalLearning-KARITA  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Temporal Shift, Ontological Knowledge, Retrieval Augmentation, Synthetic Synonyms, Multi-label Classification
+**Keywords**: Temporal Shift, Ontological Knowledge, Retrieval Augmentation, Synthetic Synonyms, Multi-label Classification  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/knowledge-driven_augmentation_and_retrieval_for_integrative_temporal_adaptation/](https://en.papernotes.org/ACL2026/information_retrieval/knowledge-driven_augmentation_and_retrieval_for_integrative_temporal_adaptation/)  
 
 ## TL;DR
 KARITA decomposes "temporal drift" into three complementary signals: uncertainty, feature distance, and ontological term rarity. For each target sample hit by these signals, it backtracks and retrieves semantically similar source samples with ground truth. It then employs LLM + domain ontologies (MeSH / EuroVoc / CSO) to generate synonym rewrites for data augmentation. This approach migrates the source model to future periods in a purely data-driven manner, consistently outperforming strong baselines on long-span multi-label classification data across clinical, legal, and scientific domains.

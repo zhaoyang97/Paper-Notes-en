@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 339e3018eab39925
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # A General Graph Spectral Wavelet Convolution via Chebyshev Order Decomposition
 
 **Conference**: ICML 2025  
 **arXiv**: [2405.13806](https://arxiv.org/abs/2405.13806)  
 **Code**: [https://github.com/liun-online/WaveGC](https://github.com/liun-online/WaveGC)  
 **Area**: Graph Learning  
-**Keywords**: Graph Wavelets, Spectral Convolution, Chebyshev Polynomials, Multi-resolution, Long- and Short-range Information
+**Keywords**: Graph Wavelets, Spectral Convolution, Chebyshev Polynomials, Multi-resolution, Long- and Short-range Information  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/](https://en.papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/)  
 
 ## TL;DR
 Proposed WaveGC, a multi-resolution graph spectral convolutional network that constructs learnable graph wavelets strictly satisfying the admissibility condition by Separating Odd and Even Chebyshev terms and combines them with matrix-valued filter kernels, achieving consistent improvements across both short- and long-range graph tasks (with a 15.7% gain on VOC).

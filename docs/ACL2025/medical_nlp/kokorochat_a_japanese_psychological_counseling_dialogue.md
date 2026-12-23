@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3abbd1c9f488d5a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/) for clean math rendering, diagrams, and cross-venue search.
+
 # KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01357](https://arxiv.org/abs/2506.01357)  
 **Code**: [https://github.com/UEC-InabaLab/KokoroChat](https://github.com/UEC-InabaLab/KokoroChat)  
 **Area**: Medical LLM  
-**Keywords**: psychological counseling dialogue, dataset construction, role-playing, dialogue evaluation, Japanese NLP
+**Keywords**: psychological counseling dialogue, dataset construction, role-playing, dialogue evaluation, Japanese NLP  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/](https://en.papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/)  
 
 ## TL;DR
 

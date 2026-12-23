@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f29c668bc3df00b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Better Bounds for the Distributed Experts Problem
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6oiqYdYFn8](https://openreview.net/forum?id=6oiqYdYFn8)  
 **Code**: https://github.com/samsonzhou/distributed-experts  
 **Area**: Learning Theory / Online Learning / Communication Complexity  
-**Keywords**: Distributed Experts Problem, Online Learning, Communication Complexity, $\ell_p$ Loss, Geometric Mean Estimation
+**Keywords**: Distributed Experts Problem, Online Learning, Communication Complexity, $\ell_p$ Loss, Geometric Mean Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/](https://en.papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/)  
 
 ## TL;DR
 This paper investigates the distributed online prediction problem where "experts are distributed across multiple servers and losses are aggregated across servers according to the $\ell_p$ norm." It proposes a suite of protocols based on exponential random variable embedding combined with geometric mean variance reduction. It is the first to handle general $\ell_p$ losses in the coordinator (message-passing) model, achieving a communication complexity of $\left(\tfrac{n+s}{R^2}\right)\cdot\max(s^{1-2/p},1)\cdot\mathrm{polylog}(nsT)$ bits for a target regret $R$, outperforming prior work that was limited to $\ell_1$.

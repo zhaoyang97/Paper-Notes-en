@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 128481586031cb78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/choices_speak_louder_than_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/choices_speak_louder_than_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Choices Speak Louder than Questions
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 128481586031cb78
 **Code**: TBD  
 **Area**: LLM Evaluation  
 **Keywords**: MCQA Evaluation, Choice Sensitivity, Log-Likelihood Scoring, Evaluation Bias, NPSQ  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/choices_speak_louder_than_questions/](https://en.papernotes.org/ICLR2026/llm_evaluation/choices_speak_louder_than_questions/)  
 
 ## TL;DR
 This paper points out that in Multiple-Choice Question Answering (MCQA) evaluation, large language models (LLMs) often "look at the choices instead of the question"—meaning their decisions are dominated by surface features of the answer options rather than a genuine understanding of the question. It proposes a new scoring method called NPSQ, which disentangles the "question contribution" from the "choice contribution," ensuring evaluation stability even when options are maliciously tampered with.

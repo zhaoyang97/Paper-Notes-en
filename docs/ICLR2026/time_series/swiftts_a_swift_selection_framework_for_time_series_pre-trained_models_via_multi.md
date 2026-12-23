@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40429892cec55186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/swiftts_a_swift_selection_framework_for_time_series_pre-trained_models_via_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/swiftts_a_swift_selection_framework_for_time_series_pre-trained_models_via_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwiftTS: A Swift Selection Framework for Time Series Pre-trained Models via Multi-task Meta-Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.23051](https://arxiv.org/abs/2510.23051)  
 **Code**: [GitHub](https://github.com/decisionintelligence/SwiftTS)  
 **Area**: Time Series/Model Selection  
-**Keywords**: Pre-trained Model Selection, Dual-encoder, Meta-learning, Time Series Forecasting, Horizon-adaptive
+**Keywords**: Pre-trained Model Selection, Dual-encoder, Meta-learning, Time Series Forecasting, Horizon-adaptive  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/swiftts_a_swift_selection_framework_for_time_series_pre-trained_models_via_multi/](https://en.papernotes.org/ICLR2026/time_series/swiftts_a_swift_selection_framework_for_time_series_pre-trained_models_via_multi/)  
 
 ## TL;DR
 

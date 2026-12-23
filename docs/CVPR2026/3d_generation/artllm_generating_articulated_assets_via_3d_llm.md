@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83a99870d21d9ce0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArtLLM: Generating Articulated Assets via 3D LLM
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01142](https://arxiv.org/abs/2603.01142)  
 **Code**: [https://authoritywang.github.io/artllm](https://authoritywang.github.io/artllm)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Articulated Object, 3D LLM, URDF, Autoregressive, Part-Aware Generation
+**Keywords**: Articulated Object, 3D LLM, URDF, Autoregressive, Part-Aware Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/](https://en.papernotes.org/CVPR2026/3d_generation/artllm_generating_articulated_assets_via_3d_llm/)  
 
 ## TL;DR
 ArtLLM models articulated object generation as a language generation problem. It uses a 3D multi-modal LLM to autoregressively predict part layouts and kinematic joint parameters (quantized as tokens) from point clouds. Combined with XPart for high-fidelity part geometry synthesis, it significantly outperforms existing methods on the PartNet-Mobility dataset (mIoU 0.69, inference in only 19 seconds).

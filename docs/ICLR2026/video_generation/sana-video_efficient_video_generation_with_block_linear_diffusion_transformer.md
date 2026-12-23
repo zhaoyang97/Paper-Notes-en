@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d1a8cdf0c4c4430d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: d1a8cdf0c4c4430d
 **Paper**: [Project Page](https://nvlabs.github.io/Sana/Video/)  
 **Code**: https://github.com/NVlabs/Sana (Available)  
 **Area**: Video Generation / Diffusion Models / Linear Attention / Efficient Inference  
-**Keywords**: Video Diffusion, Linear Attention, Autoregressive Long Video, KV cache, Deep Compression VAE
+**Keywords**: Video Diffusion, Linear Attention, Autoregressive Long Video, KV cache, Deep Compression VAE  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/](https://en.papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/)  
 
 ## TL;DR
 SANA-Video replaces the full attention in video DiTs with linear attention to reduce complexity from $O(N^2)$ to $O(N)$. By leveraging the additive property of linear attention, a "constant memory" block autoregressive KV cache is designed. This allows a 2B model to be trained on 64 H100s in 12 days (only 1% of MovieGen's cost), producing 720×1280 minute-long videos that match Wan2.1-14B on VBench while being 16× faster during inference.

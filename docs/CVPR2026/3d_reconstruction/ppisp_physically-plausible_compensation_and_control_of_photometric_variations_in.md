@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c450d50b3f9c8e38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # PPISP: Physically-Plausible Compensation and Control of Photometric Variations in Radiance Field Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deutsch_PPISP_Physically-Plausible_Compensation_and_Control_of_Photometric_Variations_in_Radiance_CVPR_2026_paper.html)  
 **Code**: https://github.com/nv-tlabs/pisp  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Radiance Field Reconstruction, Photometric Consistency, Differentiable ISP, Novel View Synthesis, Camera Imaging Modeling
+**Keywords**: Radiance Field Reconstruction, Photometric Consistency, Differentiable ISP, Novel View Synthesis, Camera Imaging Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/](https://en.papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/)  
 
 ## TL;DR
 PPISP integrates a **physically differentiable ISP post-processing pipeline** (exposure shift -> vignetting -> color correction -> camera response function) after radiance field reconstruction. It models multi-view photometric inconsistencies by explicitly decoupling them into "per-sensor" and "per-frame" attributes. Additionally, it trains a **controller** to predict per-frame parameters for novel views, mimicking the auto-exposure/auto-white-balance of real cameras. This enables fair evaluation without ground-truth (GT) target images, achieving SOTA performance on multiple benchmarks.

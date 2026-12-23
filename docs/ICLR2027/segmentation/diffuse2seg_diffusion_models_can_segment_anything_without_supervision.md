@@ -14,13 +14,17 @@ content_hash: 7cfca8cb868e2b26
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffuse2Seg: Diffusion Models Can Segment Anything Without Supervision
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.06491](https://arxiv.org/abs/2609.06491)  
 **OpenReview**: [https://openreview.net/forum?id=JOTNFTxGnP](https://openreview.net/forum?id=JOTNFTxGnP)  
 **Area**: Segmentation  
-**Keywords**: Unsupervised Instance Segmentation, Open-World Entity Segmentation, Diffusion Models, Self-Attention Graph Propagation, Multi-Granular Pseudo-Labels
+**Keywords**: Unsupervised Instance Segmentation, Open-World Entity Segmentation, Diffusion Models, Self-Attention Graph Propagation, Multi-Granular Pseudo-Labels  
+**Web**: [https://en.papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/](https://en.papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/)  
 
 ## TL;DR
 Diffuse2Seg repurposes frozen text-to-image diffusion self-attention via edge-preserving non-linear $p$-Laplacian point-prompt propagation and hierarchical agglomerative clustering to automatically generate dense, multi-granular instance pseudo-labels without supervision or retraining, then distills them into a lightweight Mask2Former via two-round crop-refined self-training, beating UnSAM by 4.3-7.1 p.p. in cross-domain pseudo-label $\mathrm{AR}_{1000}$ and setting new unsupervised and semi-supervised SOTA on open-world entity segmentation.

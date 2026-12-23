@@ -14,6 +14,9 @@ content_hash: 4dae9a91f4d8488c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Removes Langevin's Conditioning Dependence: A Sharp Gaussian Analysis
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=RXeO3Tz7GR](https://openreview.net/forum?id=RXeO3Tz7GR)  
 **Code**: [https://github.com/aperbost/diffusion-vs-Langevin](https://github.com/aperbost/diffusion-vs-Langevin)  
 **Area**: Optimization  
-**Keywords**: Diffusion Models, Langevin Dynamics, Condition Number, 2-Wasserstein Convergence, Implicit Bias
+**Keywords**: Diffusion Models, Langevin Dynamics, Condition Number, 2-Wasserstein Convergence, Implicit Bias  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis/](https://en.papernotes.org/ICLR2027/optimization/diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis/)  
 
 ## TL;DR
 This paper derives sharp non-asymptotic 2-Wasserstein bounds and matching first-order asymptotics for centered Gaussian targets under optimized hyperparameters, proving that diffusion removes both the $\sqrt{\kappa}$ rate penalty and the $\Theta(\kappa\log\kappa)$ burn-in of unadjusted and underdamped Langevin samplers, while showing that noise injection during score learning is essentially equivalent to early-stopped gradient descent.

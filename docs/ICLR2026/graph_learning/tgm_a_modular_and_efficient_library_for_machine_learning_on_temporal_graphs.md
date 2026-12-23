@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdb5d40c8ab77447
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # TGM: A Modular and Efficient Library for Machine Learning on Temporal Graphs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kFgsebdKje](https://openreview.net/forum?id=kFgsebdKje)  
 **Code**: https://github.com/tgm-team/tgm  
 **Area**: Graph Machine Learning / Temporal Graphs / Research Framework  
-**Keywords**: Temporal Graph Learning, CTDG, DTDG, Hook Mechanism, Graph Discretization
+**Keywords**: Temporal Graph Learning, CTDG, DTDG, Hook Mechanism, Graph Discretization  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/](https://en.papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/)  
 
 ## TL;DR
 TGM is the first temporal graph learning research framework to unify Continuous-Time Dynamic Graphs (CTDG) and Discrete-Time Dynamic Graphs (DTDG) under the same data abstraction. By using "event streams + time granularity iteration" to unify both paradigms and a composable Hook mechanism to standardize data transformations, it achieves an average end-to-end training speedup of 7.8× over the widely used library DyGLib, with graph discretization being 175× faster on average.

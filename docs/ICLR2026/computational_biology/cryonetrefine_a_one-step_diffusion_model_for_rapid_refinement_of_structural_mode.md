@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bab34a44c157c3fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # CryoNet.Refine: A One-step Diffusion Model for Rapid Refinement of Structural Models with Cryo-EM Density Map Restraints
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.22263](https://arxiv.org/abs/2602.22263)  
 **Code**: [GitHub](https://github.com/kuixu/cryonet.refine)  
 **Area**: Structural Biology/Cryo-EM/Diffusion Models  
-**Keywords**: cryo-EM, atomic model refinement, one-step diffusion, density loss, geometric constraints, protein structure
+**Keywords**: cryo-EM, atomic model refinement, one-step diffusion, density loss, geometric constraints, protein structure  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/](https://en.papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/)  
 
 ## TL;DR
 This work proposes CryoNet.Refine, the first AI-based cryo-EM atomic model refinement framework. It designs a one-step diffusion model (initialized with Boltz-2 weights) incorporated with an innovative differentiable density generator for physical simulation. By introducing density map correlation as a differentiable loss function (cosine similarity) combined with geometric constraints (Ramachandran, Rotamer, bond angles), it employs a test-time optimization strategy for case-specific refinement. It comprehensively outperforms Phenix.real_space_refine across 120 protein and DNA/RNA complexes (CC_mask 0.59 vs 0.54, Ramachandran favored 98.92%).

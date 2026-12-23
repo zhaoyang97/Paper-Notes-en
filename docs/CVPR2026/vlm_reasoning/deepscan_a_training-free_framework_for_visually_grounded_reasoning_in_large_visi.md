@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b282a0c498d17a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepScan: A Training-Free Framework for Visually Grounded Reasoning in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DeepScan_A_Training-Free_Framework_for_Visually_Grounded_Reasoning_in_Large_CVPR_2026_paper.html)  
 **Code**: https://github.com/YChenL/DeepScan  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Visually Grounded Reasoning, Training-Free, Bottom-Up Grounding, Visual Expert, Evidence Memory
+**Keywords**: Visually Grounded Reasoning, Training-Free, Bottom-Up Grounding, Visual Expert, Evidence Memory  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/](https://en.papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/)  
 
 ## TL;DR
 DeepScan is a training-free framework that mimics the human visual reasoning process of "capturing local cues first and then aggregating evidence bottom-up." By wrapping the LVLM in a three-stage pipeline consisting of Hierarchical Scanning, Refocusing, and Evidence-Enhanced Reasoning, it achieves 90.6% accuracy on the V\* benchmark using Qwen2.5-VL-7B (+16.3% relative to the base model). It can be seamlessly transferred to different architectures and parameter scales without any fine-tuning.

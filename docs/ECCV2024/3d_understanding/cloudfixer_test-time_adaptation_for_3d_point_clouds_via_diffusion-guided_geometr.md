@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e35690e5bea0b4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/) for clean math rendering, diagrams, and cross-venue search.
+
 # CloudFixer: Test-Time Adaptation for 3D Point Clouds via Diffusion-Guided Geometric Transformation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.16193](https://arxiv.org/abs/2407.16193)  
 **Code**: [https://github.com/shimazing/CloudFixer](https://github.com/shimazing/CloudFixer)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Test-Time Adaptation, 3D Point Clouds, Diffusion Models, Geometric Transformation, Domain Shift
+**Keywords**: Test-Time Adaptation, 3D Point Clouds, Diffusion Models, Geometric Transformation, Domain Shift  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/](https://en.papernotes.org/ECCV2024/3d_understanding/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/)  
 
 ## TL;DR
 

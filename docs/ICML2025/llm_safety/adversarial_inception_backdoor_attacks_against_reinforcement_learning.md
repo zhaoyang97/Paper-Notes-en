@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9adda0bf0280da65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Inception Backdoor Attacks against Reinforcement Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.13995](https://arxiv.org/abs/2410.13995)  
 **Code**: [https://github.com/ethanrathbun/Q-Incept](https://github.com/ethanrathbun/Q-Incept)  
 **Area**: Safety  
-**Keywords**: backdoor attack, reinforcement learning, data poisoning, action manipulation, reward constraints
+**Keywords**: backdoor attack, reinforcement learning, data poisoning, action manipulation, reward constraints  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/](https://en.papernotes.org/ICML2025/llm_safety/adversarial_inception_backdoor_attacks_against_reinforcement_learning/)  
 
 ## TL;DR
 Proposes the "inception" backdoor attack framework—by inserting triggers into the RL agent's training trajectories and replacing high-reward actions with targeted adversarial actions, achieving a 100% attack success rate (ASR) under strict reward constraints for the first time, while maintaining agent performance on clean tasks.

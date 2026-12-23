@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5da6ec223ec99325
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoRA: Geometry-Aware Low-Rank Adaptation for RLVR
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.09361](https://arxiv.org/abs/2601.09361)  
 **Code**: None  
 **Area**: Parameter-Efficient Fine-Tuning / RL Reasoning  
-**Keywords**: Low-Rank Adaptation, RLVR, Geometry-Aware, SVD Initialization, PEFT
+**Keywords**: Low-Rank Adaptation, RLVR, Geometry-Aware, SVD Initialization, PEFT  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/](https://en.papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/)  
 
 ## TL;DR
 

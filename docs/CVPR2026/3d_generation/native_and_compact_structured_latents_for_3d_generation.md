@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2c1d03d5ebbff711
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/native_and_compact_structured_latents_for_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/native_and_compact_structured_latents_for_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Native and Compact Structured Latents for 3D Generation
 
 **Conference**: CVPR 2026 (Best Student Paper)  
@@ -23,7 +26,8 @@ content_hash: 2c1d03d5ebbff711
 **Project Page**: [microsoft.github.io/TRELLIS.2](https://microsoft.github.io/TRELLIS.2/)  
 **Demo**: [HuggingFace Spaces - TRELLIS.2](https://huggingface.co/spaces/microsoft/TRELLIS.2)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Native 3D Latent Space, Sparse Voxel, PBR Material, Flow Matching
+**Keywords**: 3D Generation, Native 3D Latent Space, Sparse Voxel, PBR Material, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/native_and_compact_structured_latents_for_3d_generation/](https://en.papernotes.org/CVPR2026/3d_generation/native_and_compact_structured_latents_for_3d_generation/)  
 
 ## TL;DR
 

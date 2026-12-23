@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95aa883084d70dc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/beyond_screenshots_evaluating_vlms_understanding_of_ui_animations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/beyond_screenshots_evaluating_vlms_understanding_of_ui_animations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Screenshots: Evaluating VLMs' Understanding of UI Animations
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.26148](https://arxiv.org/abs/2604.26148)  
 **Code**: <https://github.com/publicationacc/AniMINT>  
 **Area**: Multimodal VLM / UI Understanding / Evaluation  
-**Keywords**: UI Animation, VLM Evaluation, AniMINT, Rhetorical Structure, Motion Blending
+**Keywords**: UI Animation, VLM Evaluation, AniMINT, Rhetorical Structure, Motion Blending  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/beyond_screenshots_evaluating_vlms_understanding_of_ui_animations/](https://en.papernotes.org/ACL2026/multimodal_vlm/beyond_screenshots_evaluating_vlms_understanding_of_ui_animations/)  
 
 ## TL;DR
 This work constructs AniMINT, the first evaluation set for UI animation understanding (300 densely annotated animation videos + 3 experts + 300 user annotations). After systematically testing nine SOTA VLMs, it was found that while basic motion effects are recognizable, significant gaps remain in functional classification and high-level semantic interpretation compared to humans. Furthermore, enhancing Gemini-2.5-Flash with Motion-Context-Perceptual Cues (MCPC) simultaneously improves classification and interpretation performance.

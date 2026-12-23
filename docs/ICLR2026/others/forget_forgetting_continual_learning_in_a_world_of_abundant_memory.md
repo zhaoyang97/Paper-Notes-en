@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8f38a055ee4a8107
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forget Forgetting: Continual Learning in a World of Abundant Memory
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fvL8IIEPxG](https://openreview.net/forum?id=fvL8IIEPxG)  
 **Code**: To be confirmed  
 **Area**: Continual Learning / Lifelong Learning  
-**Keywords**: Continual Learning, Abundant Replay Memory, Stability-Plasticity, Weight Space, Parameter Reset, Weight Averaging, Computational Efficiency
+**Keywords**: Continual Learning, Abundant Replay Memory, Stability-Plasticity, Weight Space, Parameter Reset, Weight Averaging, Computational Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/](https://en.papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/)  
 
 ## TL;DR
 When storage is cheap and the GPU is the bottleneck, the primary challenge of continual learning flips from "preventing forgetting" to "preserving plasticity." This paper proposes a lightweight weight-space method (ranked parameter reset + in-training weight averaging) to recover both stability and plasticity at a cost comparable to naive Replay.

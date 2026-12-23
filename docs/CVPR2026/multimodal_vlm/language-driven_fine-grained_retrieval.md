@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90712c84f2905d43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-driven Fine-grained Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Language-driven_Fine-grained_Retrieval_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval  
-**Keywords**: Fine-grained Image Retrieval, Language-driven Supervision, Attribute Vocabulary, LLM+VLM, Unseen Class Generalization
+**Keywords**: Fine-grained Image Retrieval, Language-driven Supervision, Attribute Vocabulary, LLM+VLM, Unseen Class Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/](https://en.papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/)  
 
 ## TL;DR
 LaFG replaces the semantically sparse one-hot category name supervision in Fine-Grained Image Retrieval (FGIR) with "attribute-level language prototypes." It leverages an LLM to expand category names into attribute descriptions, uses a frozen VLM to encode and cluster these into a dataset-level attribute vocabulary, and aggregates the Top-K attributes per category into prototypes to supervise the retrieval model. This establishes comparability across inter-class details, achieving SOTA results on CUB / Cars / SOP while significantly improving generalization to unseen classes.

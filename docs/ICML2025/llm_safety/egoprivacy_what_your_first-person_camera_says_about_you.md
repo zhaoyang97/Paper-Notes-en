@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb8634c5ef9f8ba4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/egoprivacy_what_your_first-person_camera_says_about_you/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/egoprivacy_what_your_first-person_camera_says_about_you/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoPrivacy: What Your First-Person Camera Says About You?
 
 **Conference**: ICML2025  
 **arXiv**: [2506.12258](https://arxiv.org/abs/2506.12258)  
 **Code**: [GitHub](https://github.com/williamium3000/ego-privacy)  
 **Area**: Privacy / AI Security  
-**Keywords**: egocentric vision, privacy benchmark, demographic attack, retrieval-augmented attack, contrastive learning
+**Keywords**: egocentric vision, privacy benchmark, demographic attack, retrieval-augmented attack, contrastive learning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/egoprivacy_what_your_first-person_camera_says_about_you/](https://en.papernotes.org/ICML2025/llm_safety/egoprivacy_what_your_first-person_camera_says_about_you/)  
 
 ## TL;DR
 

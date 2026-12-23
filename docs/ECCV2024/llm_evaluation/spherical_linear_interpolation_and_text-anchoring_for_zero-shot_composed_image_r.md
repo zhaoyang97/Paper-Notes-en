@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1622a7012c0c5b5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spherical Linear Interpolation and Text-Anchoring for Zero-shot Composed Image Retrieval
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.00571](https://arxiv.org/abs/2405.00571)  
 **Code**: Not provided  
 **Area**: Vision-Language / Image Retrieval  
-**Keywords**: zero-shot composed image retrieval, spherical linear interpolation, text-anchored tuning, LoRA, CLIP/BLIP
+**Keywords**: zero-shot composed image retrieval, spherical linear interpolation, text-anchored tuning, LoRA, CLIP/BLIP  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/](https://en.papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/)  
 
 ## TL;DR
 A Slerp-based ZS-CIR method is proposed, which directly fuses the image and text embeddings of VLP models via Spherical Linear Interpolation (Slerp) to construct composed query representations. Combined with Text-Anchored-Tuning (TAT), which fine-tunes the image encoder using LoRA to narrow the modality gap, this method achieves state-of-the-art (SOTA) performance on CIRR, CIRCO, and FashionIQ.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8439df5f90e8219
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # AffordMatcher: Affordance Learning in 3D Scenes from Visual Signifiers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27970](https://arxiv.org/abs/2603.27970)  
 **Code**: [Project Page](https://aioz-ai.github.io/AffordMatcher/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Affordance learning, 3D scene understanding, visual signifiers, cross-modal alignment, zero-shot segmentation
+**Keywords**: Affordance learning, 3D scene understanding, visual signifiers, cross-modal alignment, zero-shot segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/](https://en.papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/)  
 
 ## TL;DR
 AffordMatcher proposes a method for locating affordance regions in 3D scenes from visual signifiers (human interactions in RGB images). By utilizing the large-scale AffordBridge dataset and a Match-to-Match attention mechanism based on a dissimilarity matrix, it achieves a 53.4 mAP in zero-shot affordance segmentation, surpassing the second-best method by 7.8 points.

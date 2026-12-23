@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3af82d2334c8958b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/consultant_decoding_yet_another_synergistic_mechanism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/consultant_decoding_yet_another_synergistic_mechanism/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consultant Decoding: Yet Another Synergistic Mechanism
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02391](https://arxiv.org/abs/2506.02391)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Consultant Decoding, Speculative Decoding, NLL Verification, Inference Acceleration, LLM Inference
+**Keywords**: Consultant Decoding, Speculative Decoding, NLL Verification, Inference Acceleration, LLM Inference  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/consultant_decoding_yet_another_synergistic_mechanism/](https://en.papernotes.org/ACL2025/llm_efficiency/consultant_decoding_yet_another_synergistic_mechanism/)  
 
 ## TL;DR
 

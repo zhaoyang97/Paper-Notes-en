@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8273b203aa78429a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PODiff: Latent Diffusion in Proper Orthogonal Decomposition Space for Scientific Super-Resolution
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 8273b203aa78429a
 **Code**: None  
 **Area**: Diffusion Models / Scientific Machine Learning / Probabilistic Super-Resolution  
 **Keywords**: POD Latent Space, Conditional Diffusion, Uncertainty Quantification, SST Downscaling, Ensemble Generation  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/](https://en.papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/)  
 
 ## TL;DR
 PODiff moves the diffusion process from pixel space to a fixed, variance-sorted POD coefficient space. By utilizing a minimal MLP, it achieves accuracy comparable to pixel-level diffusion on $640\times 480$ SST downscaling tasks. Since reconstruction is linear, ensemble variance can be analytically back-propagated to physical space via $\Sigma_u=\Phi\Sigma_a\Phi^\top$, yielding spatially interpretable and well-calibrated uncertainty.

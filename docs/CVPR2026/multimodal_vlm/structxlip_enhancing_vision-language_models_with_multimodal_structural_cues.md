@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba4fa7c55aa2f21e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/) for clean math rendering, diagrams, and cross-venue search.
+
 # StructXLIP: Enhancing Vision-Language Models with Multimodal Structural Cues
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20089](https://arxiv.org/abs/2602.20089)  
 **Code**: [https://github.com/intelligolabs/StructXLIP](https://github.com/intelligolabs/StructXLIP)  
 **Area**: Multimodal VLM / Cross-modal Retrieval  
-**Keywords**: CLIP, edge map, structural alignment, cross-modal retrieval, mutual information maximization
+**Keywords**: CLIP, edge map, structural alignment, cross-modal retrieval, mutual information maximization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/](https://en.papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/)  
 
 ## TL;DR
 StructXLIP utilizes edge maps as proxy representations of visual structure, introducing three structure-centric losses (edge-structural text alignment + local region-text block matching + edge-color image connection) during CLIP fine-tuning. By maximizing the mutual information of multimodal structural representations, the model is guided toward a more robust, semantically stable optimal solution, outperforming existing competitors in cross-modal retrieval tasks.

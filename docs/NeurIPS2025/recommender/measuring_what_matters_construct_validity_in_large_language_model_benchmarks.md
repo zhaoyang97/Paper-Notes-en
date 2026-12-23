@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5a4c72f01a38e7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/measuring_what_matters_construct_validity_in_large_language_model_benchmarks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/measuring_what_matters_construct_validity_in_large_language_model_benchmarks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring What Matters: Construct Validity in Large Language Model Benchmarks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04703](https://arxiv.org/abs/2511.04703)  
 **Code**: None  
 **Area**: Recommender Systems
-**Keywords**: LLM evaluation, benchmark, construct validity, systematic review, evaluation methodology
+**Keywords**: LLM evaluation, benchmark, construct validity, systematic review, evaluation methodology  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/measuring_what_matters_construct_validity_in_large_language_model_benchmarks/](https://en.papernotes.org/NeurIPS2025/recommender/measuring_what_matters_construct_validity_in_large_language_model_benchmarks/)  
 
 ## TL;DR
 This paper presents a systematic review of 445 LLM benchmark papers conducted by 29 experts, examining existing LLM evaluation benchmarks through the lens of construct validity across four dimensions — phenomenon definition, task design, scoring metrics, and conclusion claims — and proposes 8 actionable recommendations for improvement.

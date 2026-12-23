@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aaa50c7b32cf85ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/what_linear_probes_miss_multi-view_probing_for_weight-space_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/what_linear_probes_miss_multi-view_probing_for_weight-space_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Linear Probes Miss: Multi-View Probing for Weight-Space Learning
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: aaa50c7b32cf85ae
 **Code**: https://github.com/AI-hew-math/MVProbe  
 **Area**: Interpretability / Weight-Space Learning  
 **Keywords**: Weight-space learning, probing, model identification, Gram matrix, LoRA identification  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/what_linear_probes_miss_multi-view_probing_for_weight-space_learning/](https://en.papernotes.org/ICML2026/interpretability/what_linear_probes_miss_multi-view_probing_for_weight-space_learning/)  
 
 ## TL;DR
 This paper points out that single-view first-order probes miss row-column interactions and second-order correlation structures within weight matrices. It proposes MVProbe, which uses multi-view representations consisting of row/column first-order projections and row/column Gram branches, significantly outperforming ProbeX on Model Jungle and Stable Diffusion LoRA identification.

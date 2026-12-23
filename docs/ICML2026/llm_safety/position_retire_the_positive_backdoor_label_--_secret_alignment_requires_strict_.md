@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0bbcbe91b003729
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Retire the "Positive Backdoor" Label -- Secret Alignment Requires Strict and Systematic Evaluation
 
 **Conference**: ICML2026  
 **arXiv**: [2605.28597](https://arxiv.org/abs/2605.28597)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Secret Alignment, Backdoor Defense, Private LLM, CIA Evaluation, Behavior Density
+**Keywords**: Secret Alignment, Backdoor Defense, Private LLM, CIA Evaluation, Behavior Density  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/](https://en.papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/)  
 
 ## TL;DR
 This position paper advocates for the retirement of the misleading label "positive backdoor," proposing to rename trigger-activated hidden behaviors as "Secret Alignment." Through a systematic evaluation of three representative schemes (SudoLM, Instructional Fingerprinting, SafeTrigger) across six standardized attributes (Effectiveness, Harmlessness, Persistence, Efficiency, Robustness, Reliability), the authors reveal the vulnerability of such mechanisms in terms of Confidentiality, Integrity, and Availability (CIA). The paper calls for the community to treat these mechanisms as "insecure" by default unless supported by rigorous, standardized evidence.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1963bc688c55933d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/rne_plug-and-play_diffusion_inference-time_control_and_energy-based_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/rne_plug-and-play_diffusion_inference-time_control_and_energy-based_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # RNE: plug-and-play diffusion inference-time control and energy-based training
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.05668](https://arxiv.org/abs/2506.05668)  
 **Code**: None  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Diffusion models, density ratio estimation, inference-time control, energy-based training, Radon-Nikodym derivative
+**Keywords**: Diffusion models, density ratio estimation, inference-time control, energy-based training, Radon-Nikodym derivative  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/rne_plug-and-play_diffusion_inference-time_control_and_energy-based_training/](https://en.papernotes.org/ICLR2026/image_generation/rne_plug-and-play_diffusion_inference-time_control_and_energy-based_training/)  
 
 ## TL;DR
 

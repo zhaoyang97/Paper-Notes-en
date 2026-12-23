@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 760bb37d20c13845
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Dynamic Representations and Policies from Multimodal Clinical Time-Series with Informative Missingness
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.21235](https://arxiv.org/abs/2604.21235)  
 **Code**: [GitHub](https://github.com/CausalMLResearch/OPL-MT-MNAR)  
 **Area**: Medical NLP  
-**Keywords**: Multimodal clinical time-series, informative missingness, offline reinforcement learning, Bayesian filtering, ICU treatment strategies
+**Keywords**: Multimodal clinical time-series, informative missingness, offline reinforcement learning, Bayesian filtering, ICU treatment strategies  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/](https://en.papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/)  
 
 ## TL;DR
 Proposes the OPL-MT-MNAR framework, which learns dynamic ICU patient representations by combining MNAR-aware multimodal encoders, Bayesian filtered latent states, and offline policy learning. By utilizing "information carried by the missingness patterns themselves" in structured data and clinical text, it achieves sepsis treatment policies superior to clinician behavior (FQE 0.679 vs 0.528).

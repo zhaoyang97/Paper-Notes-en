@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7763f79f502519b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global-Lens Transformers: Adaptive Token Mixing for Dynamic Link Prediction
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12442](https://arxiv.org/abs/2511.12442)  
 **Code**: None  
 **Area**: Autonomous Driving / Graph Learning  
-**Keywords**: Dynamic Graph Learning, Link Prediction, Attention Mechanism Alternatives, Adaptive Token Mixing, Hierarchical Aggregation
+**Keywords**: Dynamic Graph Learning, Link Prediction, Attention Mechanism Alternatives, Adaptive Token Mixing, Hierarchical Aggregation  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/](https://en.papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/)  
 
 ## TL;DR
 GLFormer is proposed, a lightweight attention-free Transformer framework for dynamic graph link prediction. It replaces self-attention with an adaptive token mixer based on interaction order and time intervals, combined with a hierarchical aggregation mechanism to expand the temporal receptive field. It achieves comparable or superior performance to Transformer baselines across six benchmarks while significantly reducing computational complexity.

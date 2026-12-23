@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f73d050c3b61c140
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Tokens: Enhancing RTL Quality Estimation via Structural Graph Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: f73d050c3b61c140
 **Code**: https://github.com/cure-lab/StructRTL  
 **Area**: Graph Learning / Self-Supervised Learning / EDA  
 **Keywords**: RTL Quality Estimation, Graph Self-Supervised Learning, Control Data Flow Graph, Knowledge Distillation, Hardware Design Automation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/](https://en.papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/)  
 
 ## TL;DR
 StructRTL is proposed for structural-aware graph self-supervised pre-training (Masked Node Modeling + Edge Prediction) on Control Data Flow Graphs (CDFG) of RTL designs. Combined with knowledge distillation from post-mapping netlists to CDFGs, it significantly outperforms LLM-based and handcrafted feature methods in area and delay prediction tasks.

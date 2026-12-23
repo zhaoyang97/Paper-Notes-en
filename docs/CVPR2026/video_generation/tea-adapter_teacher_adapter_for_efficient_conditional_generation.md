@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20225d050a4e5b6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tea-Adapter: Teacher Adapter for Efficient Conditional Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Tea-Adapter_Teacher_Adapter_for_Efficient_Conditional_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Controllable Generation  
-**Keywords**: Video Diffusion, Controllable Generation, Inverse Distillation, Mixture of Condition Experts (MCE), Plug-and-play Adapter
+**Keywords**: Video Diffusion, Controllable Generation, Inverse Distillation, Mixture of Condition Experts (MCE), Plug-and-play Adapter  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/](https://en.papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/)  
 
 ## TL;DR
 Tea-Adapter is a plug-and-play adapter that employs "inverse distillation" to transfer control knowledge from a small, efficiently fine-tuned teacher video diffusion model with multi-condition control capabilities into a frozen large student video diffusion model. It utilizes a "Mixture of Condition Experts (MCE)" layer for dynamic routing of multiple conditions within a unified architecture and a "Feature Propagation Module" to ensure cross-frame temporal consistency, achieving high-fidelity, composable multi-condition controllable video generation with low VRAM requirements.

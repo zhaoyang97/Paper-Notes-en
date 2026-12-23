@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad8b8aed4e587b7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/) for clean math rendering, diagrams, and cross-venue search.
+
 # CollectiveKV: Decoupling and Sharing Collaborative Information in Sequential Recommendation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19178](https://arxiv.org/abs/2601.19178)  
 **Code**: To be confirmed  
 **Area**: Recommendation Systems / Model Compression  
-**Keywords**: KV cache compression, cross-user sharing, collaborative signals, sequential recommendation, SVD analysis
+**Keywords**: KV cache compression, cross-user sharing, collaborative signals, sequential recommendation, SVD analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/](https://en.papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/)  
 
 ## TL;DR
 Observing that KV caches of different users in sequential recommendation exhibit significant cross-user similarity (collaborative signals), CollectiveKV is proposed to decompose KV into low-dimensional user-specific parts and high-dimensional shared parts retrieved from a global KV pool, achieving a 0.8% compression rate without performance degradation.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: dfc1c67bf728385a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Bayesian Nonparametric Framework for Private, Fair, and Balanced Tabular Data Synthesis
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: dfc1c67bf728385a
 **Code**: TBD  
 **Area**: Safety  
 **Keywords**: Differential Privacy, Fairness, Class Balance, Bayesian Nonparametrics, Dirichlet Process, VAE-GAN, Mutual Information Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/](https://en.papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/)  
 
 ## TL;DR
 This paper embeds a conditional VAE-GAN generator into a Bayesian Nonparametric Learning (BNPL) framework. It utilizes a Dirichlet process for global privacy, a copula base measure for column-wise local privacy, BNP mutual information regularization for fairness, and KL divergence for class balance. It represents the first unified framework with theoretical guarantees to simultaneously handle privacy, fairness, and class imbalance constraints while naturally supporting non-binary sensitive attributes.

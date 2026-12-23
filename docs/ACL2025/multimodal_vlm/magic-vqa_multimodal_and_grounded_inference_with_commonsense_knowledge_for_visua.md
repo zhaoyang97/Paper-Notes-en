@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eca60d09ea39aa07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/magic-vqa_multimodal_and_grounded_inference_with_commonsense_knowledge_for_visua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/magic-vqa_multimodal_and_grounded_inference_with_commonsense_knowledge_for_visua/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGIC-VQA: Multimodal and Grounded Inference with Commonsense Knowledge for Visual Question Answering
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: eca60d09ea39aa07
 **Code**: [adlnlp/magic_vqa](https://github.com/adlnlp/magic_vqa)  
 **Area**: Multimodal VLMs  
 **Keywords**: Visual Question Answering, Commonsense Knowledge, Knowledge Graph, Graph Neural Network, Large Vision-Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/magic-vqa_multimodal_and_grounded_inference_with_commonsense_knowledge_for_visua/](https://en.papernotes.org/ACL2025/multimodal_vlm/magic-vqa_multimodal_and_grounded_inference_with_commonsense_knowledge_for_visua/)  
 
 ## TL;DR
 

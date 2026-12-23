@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e67785c5064db8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hidden in Plain Sight: Evaluation of the Deception Detection Capabilities of LLMs in Multimodal Settings
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.09424](https://arxiv.org/abs/2506.09424)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Deception Detection, Large Language Models, Multimodal, Zero-shot/Few-shot, Inference Strategy
+**Keywords**: Deception Detection, Large Language Models, Multimodal, Zero-shot/Few-shot, Inference Strategy  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/](https://en.papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/)  
 
 ## TL;DR
 

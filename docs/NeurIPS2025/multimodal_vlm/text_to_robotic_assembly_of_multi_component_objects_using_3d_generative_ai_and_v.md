@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82018ca7800f5968
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/text_to_robotic_assembly_of_multi_component_objects_using_3d_generative_ai_and_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/text_to_robotic_assembly_of_multi_component_objects_using_3d_generative_ai_and_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text to Robotic Assembly of Multi Component Objects using 3D Generative AI and Vision Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02162](https://arxiv.org/abs/2511.02162)  
 **Code**: Unavailable (depends on Autodesk internal platform)  
 **Area**: Multimodal VLM
-**Keywords**: VLM reasoning, robotic assembly, 3D generative AI, multi-component objects, human-robot collaboration
+**Keywords**: VLM reasoning, robotic assembly, 3D generative AI, multi-component objects, human-robot collaboration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/text_to_robotic_assembly_of_multi_component_objects_using_3d_generative_ai_and_v/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/text_to_robotic_assembly_of_multi_component_objects_using_3d_generative_ai_and_v/)  
 
 ## TL;DR
 

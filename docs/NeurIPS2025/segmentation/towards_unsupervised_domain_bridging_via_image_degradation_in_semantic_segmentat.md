@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96dbf7ff147d6b59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/towards_unsupervised_domain_bridging_via_image_degradation_in_semantic_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/towards_unsupervised_domain_bridging_via_image_degradation_in_semantic_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Unsupervised Domain Bridging via Image Degradation in Semantic Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.10339](https://arxiv.org/abs/2412.10339)  
 **Code**: [Available](https://github.com/Woof6/DiDA)  
 **Area**: Image Segmentation
-**Keywords**: Unsupervised Domain Adaptation, Semantic Segmentation, Diffusion Process, Image Degradation, Domain Bridging
+**Keywords**: Unsupervised Domain Adaptation, Semantic Segmentation, Diffusion Process, Image Degradation, Domain Bridging  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/towards_unsupervised_domain_bridging_via_image_degradation_in_semantic_segmentat/](https://en.papernotes.org/NeurIPS2025/segmentation/towards_unsupervised_domain_bridging_via_image_degradation_in_semantic_segmentat/)  
 
 ## TL;DR
 

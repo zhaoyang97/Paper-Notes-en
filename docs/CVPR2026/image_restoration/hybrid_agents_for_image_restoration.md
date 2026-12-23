@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: df1167c83363dcb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/hybrid_agents_for_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/hybrid_agents_for_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Agents for Image Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hybrid_Agents_for_Image_Restoration_CVPR_2026_paper.html)  
 **Code**: No explicit repository provided in the original text ⚠️  
 **Area**: Image Restoration / Agents  
-**Keywords**: Image Restoration, Multi-Agent, Multimodal Large Language Models (MLLM), Mixed Degradation, LoRA
+**Keywords**: Image Restoration, Multi-Agent, Multimodal Large Language Models (MLLM), Mixed Degradation, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/hybrid_agents_for_image_restoration/](https://en.papernotes.org/CVPR2026/image_restoration/hybrid_agents_for_image_restoration/)  
 
 ## TL;DR
 To address the pain points of "non-experts being unable to select the right tools" and "sequential restoration causing error propagation" in real-world image restoration, HybridAgent is proposed. It employs a triad of "Fast, Slow, and Feedback" agents for collaborative scheduling, working with a suite of single and mixed degradation restoration tools trained in three stages. The system routes simple instructions through a lightweight fast path while processing complex degradations via an MLLM-based slow path with closed-loop feedback, achieving both efficiency and stability in automated image restoration.

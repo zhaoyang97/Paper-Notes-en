@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bf30437769b6358
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/fedmenf_privacy-preserving_federated_meta-learning_for_neural_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/fedmenf_privacy-preserving_federated_meta-learning_for_neural_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedMeNF: Privacy-Preserving Federated Meta-Learning for Neural Fields
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.06301](https://arxiv.org/abs/2508.06301)  
 **Code**: [GitHub](https://github.com/junhyeog/FedMeNF)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Meta-Learning, Neural Fields, Privacy Preservation, Implicit Neural Representations
+**Keywords**: Federated Learning, Meta-Learning, Neural Fields, Privacy Preservation, Implicit Neural Representations  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/fedmenf_privacy-preserving_federated_meta-learning_for_neural_fields/](https://en.papernotes.org/ICCV2025/llm_safety/fedmenf_privacy-preserving_federated_meta-learning_for_neural_fields/)  
 
 ## TL;DR
 This paper is the first to study federated meta-learning for Neural Fields (NFs) under private data settings. It reveals the severe privacy leakage mechanisms of existing federated meta-learning methods on neural field tasks, and proposes FedMeNF, which regularizes private information in local meta-gradients via a privacy-preserving loss function, effectively protecting client data privacy while retaining fast adaptation capability.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73364f4d14007795
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization Error Analysis for Selective State-Space Models Through the Lens of Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.01473](https://arxiv.org/abs/2502.01473)  
 **Code**: [https://github.com/Arya-Honarpisheh/gen_err_sel_ssm](https://github.com/Arya-Honarpisheh/gen_err_sel_ssm)  
 **Area**: LLM (Other)  
-**Keywords**: Mamba, state space models, generalization bounds, covering numbers, spectral abscissa
+**Keywords**: Mamba, state space models, generalization bounds, covering numbers, spectral abscissa  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/](https://en.papernotes.org/NeurIPS2025/llm_nlp/generalization_error_analysis_for_selective_state-space_models_through_the_lens_/)  
 
 ## TL;DR
 This work unrolls selective SSMs (Mamba) into an attention-equivalent form and derives generalization bounds via covering number techniques, controlled by the spectral abscissa $s_{\mathbf{A}}$ of the continuous-time state matrix. When $s_{\mathbf{A}} < 0$, the bound is independent of sequence length; when $s_{\mathbf{A}} \geq 0$, it grows exponentially. The paper further proves this dependence is irreducible.

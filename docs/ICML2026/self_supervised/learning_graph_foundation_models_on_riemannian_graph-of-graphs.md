@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42146b8506d6fc09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Graph Foundation Models on Riemannian Graph-of-Graphs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09993](https://arxiv.org/abs/2605.09993)  
 **Code**: <https://github.com/USTC-DataDarknessLab/R-GFM>  
 **Area**: Graph Foundation Models / Self-Supervised Representation / Riemannian Geometry  
-**Keywords**: Graph Foundation Model, Graph-of-Graphs, Riemannian MoE, adaptive-hop, Domain Generalization
+**Keywords**: Graph Foundation Model, Graph-of-Graphs, Riemannian MoE, adaptive-hop, Domain Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/](https://en.papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/)  
 
 ## TL;DR
 R-GFM treats subgraphs of "different hop counts" as nodes in a higher-level Graph-of-Graphs (GoG), using a dynamic MoE router to assign each GoG to the Riemannian manifold (Hyperbolic / Euclidean / Spherical) that best matches its curvature. It simultaneously addresses two inherent flaws in existing graph foundation models—fixed receptive fields and single Euclidean embeddings—achieving up to a 49% relative improvement in downstream tasks.

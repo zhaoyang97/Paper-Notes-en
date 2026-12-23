@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6669842aee678a87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/condor_enhance_llm_alignment_with_knowledge-driven_data_synthesis_and_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/condor_enhance_llm_alignment_with_knowledge-driven_data_synthesis_and_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Condor: Enhance LLM Alignment with Knowledge-Driven Data Synthesis and Refinement
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.12273](https://arxiv.org/abs/2501.12273)  
 **Code**: [https://github.com/InternLM/Condor](https://github.com/InternLM/Condor)  
 **Area**: LLM/NLP  
-**Keywords**: Synthetic Data Generation, SFT Data Quality, Knowledge-Driven, Self-Reflection Refinement, LLM Alignment
+**Keywords**: Synthetic Data Generation, SFT Data Quality, Knowledge-Driven, Self-Reflection Refinement, LLM Alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/condor_enhance_llm_alignment_with_knowledge-driven_data_synthesis_and_refinement/](https://en.papernotes.org/ACL2025/llm_nlp/condor_enhance_llm_alignment_with_knowledge-driven_data_synthesis_and_refinement/)  
 
 ## TL;DR
 

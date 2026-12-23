@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76e4804bdd7d2d74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConfTuner: Training Large Language Models to Express Their Confidence Verbally
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2508.18847](https://arxiv.org/abs/2508.18847)  
 **Code**: [GitHub](https://github.com/liushiliushi/ConfTuner)  
 **Area**: LLM Evaluation  
-**Keywords**: Confidence Calibration, Verbalized Confidence, Brier Score, Proper Scoring Rule, LLM Overconfidence
+**Keywords**: Confidence Calibration, Verbalized Confidence, Brier Score, Proper Scoring Rule, LLM Overconfidence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/)  
 
 ## TL;DR
 ConfTuner proposes a tokenized Brier score loss function (theoretically proven to be a proper scoring rule) that requires only 2000 samples and 4 minutes of LoRA fine-tuning to enable LLMs to output calibrated verbalized confidence (e.g., "I am 80% confident"), reducing ECE by up to 60.9% and supporting downstream applications like self-correction and model cascading.

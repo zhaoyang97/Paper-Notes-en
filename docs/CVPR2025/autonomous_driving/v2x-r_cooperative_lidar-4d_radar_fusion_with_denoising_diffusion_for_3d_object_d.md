@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 151634596f58d2f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # V2X-R: Cooperative LiDAR-4D Radar Fusion with Denoising Diffusion for 3D Object Detection
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 151634596f58d2f1
 **Code**: [https://github.com/ylwhxht/V2X-R](https://github.com/ylwhxht/V2X-R)  
 **Area**: Autonomous Driving  
 **Keywords**: V2X Cooperative Perception, 4D Millimeter-Wave Radar, LiDAR Fusion, Denoising Diffusion, Adverse Weather  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/](https://en.papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/)  
 
 ## TL;DR
 

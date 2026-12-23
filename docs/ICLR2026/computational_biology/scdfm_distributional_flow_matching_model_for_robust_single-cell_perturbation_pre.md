@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5cc5e8e155e5bde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/) for clean math rendering, diagrams, and cross-venue search.
+
 # scDFM: Distributional Flow Matching for Robust Single-Cell Perturbation Prediction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07103](https://arxiv.org/abs/2602.07103)  
 **Code**: [GitHub](https://github.com/AI4Science-WestlakeU/scDFM)  
 **Area**: Computational Biology  
-**Keywords**: Single-cell perturbation prediction, Conditional Flow Matching, MMD regularization, Differential attention, Gene co-expression graph
+**Keywords**: Single-cell perturbation prediction, Conditional Flow Matching, MMD regularization, Differential attention, Gene co-expression graph  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/](https://en.papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/)  
 
 ## TL;DR
 This paper proposes scDFM, a generative framework based on Conditional Flow Matching (CFM). It ensures distribution-level fidelity through MMD regularization and utilizes a PAD-Transformer backbone to process noisy and sparse single-cell data. On combinatorial perturbation prediction tasks, it achieves a 19.6% reduction in MSE compared to the strongest baseline, CellFlow.

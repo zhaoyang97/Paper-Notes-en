@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9047e3491fd6ba5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/redundancy-aware_test-time_graph_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/redundancy-aware_test-time_graph_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Redundancy-Aware Test-Time Graph Out-of-Distribution Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.14562](https://arxiv.org/abs/2510.14562)  
 **Code**: [Available](https://github.com/name-is-what/RedOUT)  
 **Area**: Safety  
-**Keywords**: Graph OOD Detection, Structural Entropy, Information Bottleneck, Test-Time Detection, Coding Tree
+**Keywords**: Graph OOD Detection, Structural Entropy, Information Bottleneck, Test-Time Detection, Coding Tree  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/redundancy-aware_test-time_graph_out-of-distribution_detection/](https://en.papernotes.org/NeurIPS2025/llm_safety/redundancy-aware_test-time_graph_out-of-distribution_detection/)  
 
 ## TL;DR
 

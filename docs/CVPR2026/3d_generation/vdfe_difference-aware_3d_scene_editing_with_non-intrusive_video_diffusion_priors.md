@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a86b8e08fe1974e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # VDFE: Difference-Aware 3D Scene Editing with Non-Intrusive Video Diffusion Priors for Multi-View Consistency and Efficiency
 
 **Conference**: CVPR 2026  
 **Code**: To be confirmed  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VDFE_Difference-Aware_3D_Scene_Editing_with_Non-Intrusive_Video_Diffusion_Priors_CVPR_2026_paper.html)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-driven 3D editing, 3D Gaussian Splatting, Video diffusion priors, Optimal control, Multi-view consistency
+**Keywords**: Text-driven 3D editing, 3D Gaussian Splatting, Video diffusion priors, Optimal control, Multi-view consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/](https://en.papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/)  
 
 ## TL;DR
 VDFE decomposes text-driven 3D scene editing into three steps: performing multi-view consistent flow editing via video diffusion priors, accurately localizing editing regions through flow differences, and selectively updating only the Gaussians in those regions. This achieves precise and efficient controllable editing of 3D Gaussian Splatting (3DGS) scenes without intrusive modifications to pre-trained video diffusion models.

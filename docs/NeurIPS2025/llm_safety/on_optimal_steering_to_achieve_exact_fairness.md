@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c998deae80d1da7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/on_optimal_steering_to_achieve_exact_fairness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/on_optimal_steering_to_achieve_exact_fairness/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Optimal Steering to Achieve Exact Fairness
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15759](https://arxiv.org/abs/2509.15759)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: fairness, optimal-transport, distribution-steering, LLM-representation, Bayes-optimal
+**Keywords**: fairness, optimal-transport, distribution-steering, LLM-representation, Bayes-optimal  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/on_optimal_steering_to_achieve_exact_fairness/](https://en.papernotes.org/NeurIPS2025/llm_safety/on_optimal_steering_to_achieve_exact_fairness/)  
 
 ## TL;DR
 

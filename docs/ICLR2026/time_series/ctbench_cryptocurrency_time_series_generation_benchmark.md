@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0df85dea17f57d8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # CTBench: Cryptocurrency Time Series Generation Benchmark
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RzT2sombPD](https://openreview.net/forum?id=RzT2sombPD)  
 **Code**: https://github.com/MilleXi/CTBench/  
 **Area**: Time Series Generation / Quantitative Finance / Benchmark  
-**Keywords**: Cryptocurrency, Time Series Generation, Dual-Task Evaluation, Statistical Arbitrage, Financial Metrics
+**Keywords**: Cryptocurrency, Time Series Generation, Dual-Task Evaluation, Statistical Arbitrage, Financial Metrics  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/](https://en.papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/)  
 
 ## TL;DR
 CTBench is the first benchmark specifically designed for time series generation (TSG) in cryptocurrency markets. Utilizing hourly data from 452 coins, 13 financial metrics, and a "Predictive Utility + Statistical Arbitrage" dual-task evaluation framework, it systematically benchmarks 8 SOTA generative models across 5 families. The study reveals a core trade-off: "high statistical fidelity $\neq$ actual profitability," and provides a practical guide for model selection based on market conditions.

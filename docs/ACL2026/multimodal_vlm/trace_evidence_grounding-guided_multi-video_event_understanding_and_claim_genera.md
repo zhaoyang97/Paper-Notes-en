@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b58f311fadf8c805
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/trace_evidence_grounding-guided_multi-video_event_understanding_and_claim_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/trace_evidence_grounding-guided_multi-video_event_understanding_and_claim_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: Evidence Localization-based Multi-video Event Understanding and Claim Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.16740](https://arxiv.org/abs/2605.16740)  
 **Code**: https://github.com/pengyu965/TRACE  
 **Area**: Video Understanding  
-**Keywords**: Multi-video event understanding, evidence localization, claim generation, video citation, large vision-language models
+**Keywords**: Multi-video event understanding, evidence localization, claim generation, video citation, large vision-language models  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/trace_evidence_grounding-guided_multi-video_event_understanding_and_claim_genera/](https://en.papernotes.org/ACL2026/multimodal_vlm/trace_evidence_grounding-guided_multi-video_event_understanding_and_claim_genera/)  
 
 ## TL;DR
 

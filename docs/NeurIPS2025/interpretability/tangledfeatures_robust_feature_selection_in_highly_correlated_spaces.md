@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ba0d300e31cbf63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/tangledfeatures_robust_feature_selection_in_highly_correlated_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/tangledfeatures_robust_feature_selection_in_highly_correlated_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # TangledFeatures: Robust Feature Selection in Highly Correlated Spaces
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.15005](https://arxiv.org/abs/2510.15005)  
 **Code**: R package TangledFeatures (GitHub, pending CRAN submission)  
 **Area**: Interpretability / Feature Selection
-**Keywords**: feature selection, stability, correlation redundancy, random forests, structural biology
+**Keywords**: feature selection, stability, correlation redundancy, random forests, structural biology  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/tangledfeatures_robust_feature_selection_in_highly_correlated_spaces/](https://en.papernotes.org/NeurIPS2025/interpretability/tangledfeatures_robust_feature_selection_in_highly_correlated_spaces/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65b6f9737bac738a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Markovian Thinker: Architecture-Agnostic Linear Scaling of Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3As6AQ9ELI](https://openreview.net/forum?id=3As6AQ9ELI)  
 **Code**: None (Paper claims implementation based on verl + sglang, no public repository released)  
 **Area**: LLM Reasoning / Reinforcement Learning / LLM Efficiency  
-**Keywords**: Markovian Thinking, Long-Chain-of-Thought, RLVR, Linear Computation, KV cache
+**Keywords**: Markovian Thinking, Long-Chain-of-Thought, RLVR, Linear Computation, KV cache  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/)  
 
 ## TL;DR
 This paper proposes **Delethink**: a method that enables reasoning LLMs to break an ultra-long Chain-of-Thought (CoT) into several fixed-length "chunks." Each chunk carries only a small number of tokens from the end of the previous chunk as a "Markovian state" while deleting the rest of the history. This reduces reasoning computation from quadratic to linear and maintains constant memory usage **without modifying any model architecture**, while achieving performance comparable to or exceeding standard Long-Chain-of-Thought (LongCoT).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f99f38e7d764e1c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/rlve_scaling_up_reinforcement_learning_for_language_models_with_adaptive_verifia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/rlve_scaling_up_reinforcement_learning_for_language_models_with_adaptive_verifia/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments
 
 **Conference**: ICML2026  
 **arXiv**: [2511.07317](https://arxiv.org/abs/2511.07317)  
 **Code**: https://github.com/Zhiyuan-Zeng/RLVE  
 **Area**: Reinforcement Learning  
-**Keywords**: RLVR, Verifiable Environments, Adaptive Difficulty, Reasoning Ability, Environment Scaling
+**Keywords**: RLVR, Verifiable Environments, Adaptive Difficulty, Reasoning Ability, Environment Scaling  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/rlve_scaling_up_reinforcement_learning_for_language_models_with_adaptive_verifia/](https://en.papernotes.org/ICML2026/reinforcement_learning/rlve_scaling_up_reinforcement_learning_for_language_models_with_adaptive_verifia/)  
 
 ## TL;DR
 RLVE transforms language model RL training from "static problem sets" into 400 **programmable verifiable environments** where problems are algorithmically generated and rewards are verified via code. By adaptively increasing problem difficulty as the policy model improves, the training signal is kept at the frontier of model capability; on a strong 1.5B model already saturated by standard RLVR, RLVE achieves a $3.37\%$ average gain across six reasoning benchmarks using only 1/3 of the compute (compared to a $0.49\%$ gain from continued standard RL).

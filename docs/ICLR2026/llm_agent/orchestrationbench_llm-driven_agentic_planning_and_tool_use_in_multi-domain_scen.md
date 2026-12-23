@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cdb04295d7d4fc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrchestrationBench: LLM-Driven Agentic Planning and Tool Use in Multi-Domain Scenarios
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Oljnxmf4pc](https://openreview.net/forum?id=Oljnxmf4pc)  
 **Code**: https://github.com/kakao/OrchestrationBench  
 **Area**: Agent / Tool Use / Benchmark  
-**Keywords**: Multi-Agent Orchestration, Workflow Planning, Tool Use, Constraint Validation, Bilingual Evaluation
+**Keywords**: Multi-Agent Orchestration, Workflow Planning, Tool Use, Constraint Validation, Bilingual Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/](https://en.papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/)  
 
 ## TL;DR
 OrchestrationBench is proposed—a fully manually annotated English/Korean bilingual benchmark. It decomposes service-level orchestration (where a "Main LLM decomposes requests $\rightarrow$ assigns to Sub-LLMs $\rightarrow$ Sub-LLMs call tools") into two independent dimensions: **Workflow Planning** and **Constraint-Aware Tool Execution**. Findings indicate that while function calling capabilities are similar across major models, the gap in planning capability is significant.

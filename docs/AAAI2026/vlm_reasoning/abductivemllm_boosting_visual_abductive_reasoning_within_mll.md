@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ad045d34d9713c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/abductivemllm_boosting_visual_abductive_reasoning_within_mll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/abductivemllm_boosting_visual_abductive_reasoning_within_mll/) for clean math rendering, diagrams, and cross-venue search.
+
 # AbductiveMLLM: Boosting Visual Abductive Reasoning Within MLLMs
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2601.02771](https://arxiv.org/abs/2601.02771)  
 **Code**: [https://github.com/ChangPtR/AbdMLLM](https://github.com/ChangPtR/AbdMLLM)  
 **Area**: Multimodal VLM  
-**Keywords**: visual abductive reasoning, MLLM, diffusion model, contrastive learning, pictorial thinking
+**Keywords**: visual abductive reasoning, MLLM, diffusion model, contrastive learning, pictorial thinking  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/abductivemllm_boosting_visual_abductive_reasoning_within_mll/](https://en.papernotes.org/AAAI2026/vlm_reasoning/abductivemllm_boosting_visual_abductive_reasoning_within_mll/)  
 
 ## TL;DR
 

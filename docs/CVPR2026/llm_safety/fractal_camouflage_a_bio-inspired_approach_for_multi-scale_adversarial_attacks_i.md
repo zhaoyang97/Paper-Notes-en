@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cd88400e119532c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fractal Camouflage: A Bio-Inspired Approach for Multi-Scale Adversarial Attacks in the Infrared Domain
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: cd88400e119532c1
 **Code**: https://github.com/wangxinwangxin123/AdvFractal  
 **Area**: Safety  
 **Keywords**: Infrared Pedestrian Detection, Physical Adversarial Attack, Fractal Geometry, Multi-scale Attack, Black-box Attack  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/](https://en.papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/)  
 
 ## TL;DR
 Aiming at infrared pedestrian detectors, this work generates "cross-scale effective" physical adversarial perturbations (cold patches attached to clothing) using the natural self-similar structure of H-shaped fractals. Parameters are searched under black-box conditions using Particle Swarm Optimization (PSO), achieving a physical world ASR of 97.54% and a cross-dataset ASR of 99.16%, significantly outperforming existing single-scale methods.

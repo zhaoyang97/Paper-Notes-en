@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5859c0c5d0833f23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Approaching Outside: Scaling Unsupervised 3D Object Detection from 2D Scene
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.08569](https://arxiv.org/abs/2407.08569)  
 **Code**: [GitHub](https://github.com/Ruiyang-061X/LiSe)  
 **Area**: 3D Vision  
-**Keywords**: Unsupervised 3D Object Detection, LiDAR-Camera Fusion, Self-paced Learning, Pseudo Labels
+**Keywords**: Unsupervised 3D Object Detection, LiDAR-Camera Fusion, Self-paced Learning, Pseudo Labels  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/](https://en.papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/)  
 
 ## TL;DR
 

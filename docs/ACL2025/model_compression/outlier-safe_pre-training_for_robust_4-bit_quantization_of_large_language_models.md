@@ -14,7 +14,12 @@ date: 2026-05-08
 content_hash: 2a0e8220c25b8036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/outlier-safe_pre-training_for_robust_4-bit_quantization_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/outlier-safe_pre-training_for_robust_4-bit_quantization_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Outlier-Safe Pre-Training for Robust 4-Bit Quantization of Large Language Models
+
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/outlier-safe_pre-training_for_robust_4-bit_quantization_of_large_language_models/](https://en.papernotes.org/ACL2025/model_compression/outlier-safe_pre-training_for_robust_4-bit_quantization_of_large_language_models/)  
 
 | Conference | Area | arXiv | Code |
 |------------|------|-------|------|

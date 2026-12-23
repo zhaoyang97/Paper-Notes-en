@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f8add9da84aac11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Noisy Preferences: A Semi-Supervised Learning Approach to Direct Preference Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rRc04jyoAk](https://openreview.net/forum?id=rRc04jyoAk)  
 **Code**: https://github.com/L-CodingSpace/semi-dpo  
 **Area**: Alignment RLHF / Diffusion Models  
-**Keywords**: Diffusion DPO, Preference Alignment, Label Noise, Semi-Supervised Learning, Pseudo-labeling
+**Keywords**: Diffusion DPO, Preference Alignment, Label Noise, Semi-Supervised Learning, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/](https://en.papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/)  
 
 ## TL;DR
 Addressing the gradient conflict problem in Diffusion-DPO caused by multi-dimensional human visual preferences being compressed into a binary label, this paper proposes Semi-DPO. By treating samples agreed upon by multiple reward models as clean labels and dimensionally conflicting samples as noisy unlabeled data, the method uses the diffusion model itself as an implicit classifier to generate pseudo-labels across different timesteps for iterative self-training. It achieves SOTA alignment performance without introducing additional human annotations or explicit reward models.

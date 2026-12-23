@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cd713986fc65aa02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # ∞-Brush: Controllable Large Image Synthesis with Diffusion Models in Infinite Dimensions
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: cd713986fc65aa02
 **Code**: [https://github.com/cvlab-stonybrook/infinity-brush](https://github.com/cvlab-stonybrook/infinity-brush)  
 **Area**: Image Generation / Diffusion Models / Function Space Generation  
 **Keywords**: [Infinite-dimensional diffusion models, Function space, Large image synthesis, Cross-attention neural operators, Controllable generation]  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/](https://en.papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/)  
 
 ## TL;DR
 

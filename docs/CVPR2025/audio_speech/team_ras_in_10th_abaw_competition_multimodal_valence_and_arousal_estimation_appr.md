@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c26a7895132aea78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/team_ras_in_10th_abaw_competition_multimodal_valence_and_arousal_estimation_appr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/team_ras_in_10th_abaw_competition_multimodal_valence_and_arousal_estimation_appr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Team RAS in 10th ABAW Competition: Multimodal Valence and Arousal Estimation Approach
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13056](https://arxiv.org/abs/2603.13056)  
 **Code**: [GitHub](https://github.com/SMIL-SPCRAS/CVPRW-26)  
 **Area**: Audio and Speech  
-**Keywords**: valence-arousal estimation, multimodal fusion, mixture of experts, affective computing, ABAW
+**Keywords**: valence-arousal estimation, multimodal fusion, mixture of experts, affective computing, ABAW  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/team_ras_in_10th_abaw_competition_multimodal_valence_and_arousal_estimation_appr/](https://en.papernotes.org/CVPR2025/audio_speech/team_ras_in_10th_abaw_competition_multimodal_valence_and_arousal_estimation_appr/)  
 
 ## TL;DR
 

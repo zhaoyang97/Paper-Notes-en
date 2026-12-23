@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 35b8bf5240120950
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/alignment_through_meta-weighted_online_sampling_bridging_the_gap_between_data_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/alignment_through_meta-weighted_online_sampling_bridging_the_gap_between_data_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment through Meta-Weighted Online Sampling: Bridging the Gap between Data Generation and Preference Optimization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 35b8bf5240120950
 **Code**: [https://github.com/junming-yang/MetaAPO](https://github.com/junming-yang/MetaAPO)  
 **Area**: LLM Alignment / Preference Optimization  
 **Keywords**: Preference Optimization, Online Sampling, Meta-Learning Weights, Distribution Mismatch, DPO  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/alignment_through_meta-weighted_online_sampling_bridging_the_gap_between_data_ge/](https://en.papernotes.org/ICLR2026/model_compression/alignment_through_meta-weighted_online_sampling_bridging_the_gap_between_data_ge/)  
 
 ## TL;DR
 The MetaAPO framework is proposed, using a lightweight meta-learner (two-layer MLP) to dynamically estimate the alignment gap between offline and online data. It guides "which prompts require online sampling" (addressing distribution mismatch) and adaptively weights offline/online data during training (optimizing learning efficiency). MetaAPO surpasses baselines like DPO and Online DPO on AlpacaEval 2, Arena-Hard, and MT-Bench while reducing online labeling costs by 42%.

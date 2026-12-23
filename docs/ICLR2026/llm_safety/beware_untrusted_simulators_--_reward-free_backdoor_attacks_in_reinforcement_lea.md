@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c161d89b823787e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beware Untrusted Simulators -- Reward-Free Backdoor Attacks in Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.05089](https://arxiv.org/abs/2602.05089)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: backdoor attack, reinforcement-learning, simulator security, reward-free, supply chain attack
+**Keywords**: backdoor attack, reinforcement-learning, simulator security, reward-free, supply chain attack  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/](https://en.papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/)  
 
 ## TL;DR
 The authors propose the Daze attack—where a malicious simulator developer implants backdoors solely by manipulating state transitions without accessing or modifying the agent's reward function. When the agent fails to perform a target action in a trigger state, it is forced to execute random actions ("dazed"), theoretically guaranteeing attack success and stealth. This work also provides the first demonstration of RL backdoor attacks on real robot hardware.

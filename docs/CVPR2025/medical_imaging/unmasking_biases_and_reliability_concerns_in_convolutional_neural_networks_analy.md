@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8568b3b32918983c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/unmasking_biases_and_reliability_concerns_in_convolutional_neural_networks_analy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/unmasking_biases_and_reliability_concerns_in_convolutional_neural_networks_analy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unmasking Biases and Reliability Concerns in Convolutional Neural Networks Analysis of Cancer Pathology Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12445](https://arxiv.org/abs/2603.12445)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: CNN, dataset bias, cancer pathology, shortcut learning, robustness evaluation
+**Keywords**: CNN, dataset bias, cancer pathology, shortcut learning, robustness evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/unmasking_biases_and_reliability_concerns_in_convolutional_neural_networks_analy/](https://en.papernotes.org/CVPR2025/medical_imaging/unmasking_biases_and_reliability_concerns_in_convolutional_neural_networks_analy/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5f41805ee823141
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Envisioning the Future, One Step at a Time
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.09527](https://arxiv.org/abs/2604.09527)  
 **Code**: [http://compvis.github.io/myriad](http://compvis.github.io/myriad)  
 **Area**: Video Understanding/Motion Prediction  
-**Keywords**: Open-set motion prediction, sparse trajectories, autoregressive diffusion models, future prediction, world models
+**Keywords**: Open-set motion prediction, sparse trajectories, autoregressive diffusion models, future prediction, world models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/](https://en.papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9803b612185e9626
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Style Evolving along Chain-of-Thought for Unknown-Domain Object Detection
 
 **Conference**: CVPR 2025  
@@ -23,7 +26,8 @@ content_hash: 9803b612185e9626
 **Authors**: Zihao Zhang, Aming Wu, Yahong Han  
 **Affiliations**: Tianjin University, Xidian University  
 **Area**: LLM Reasoning  
-**Keywords**: Domain Generalization, Object Detection, Chain-of-Thought, Style Transfer, CLIP
+**Keywords**: Domain Generalization, Object Detection, Chain-of-Thought, Style Transfer, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/](https://en.papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/)  
 
 ## TL;DR
 This paper proposes a Chain-of-Thought Guided Style Evolution (CGSE) method. By generating three-level progressive style descriptions (word $\rightarrow$ phrase $\rightarrow$ sentence), combined with feature disentanglement and class-specific prototype clustering, CGSE achieves significant performance improvements in domain generalization object detection on five adverse weather scenarios and the Real-to-Art benchmark.

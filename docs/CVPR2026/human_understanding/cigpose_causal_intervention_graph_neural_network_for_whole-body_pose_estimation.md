@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8042369ddcb1d113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/cigpose_causal_intervention_graph_neural_network_for_whole-body_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/cigpose_causal_intervention_graph_neural_network_for_whole-body_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CIGPose: Causal Intervention Graph Neural Network for Whole-Body Pose Estimation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.09418](https://arxiv.org/abs/2603.09418)  
 **Code**: [53mins/CIGPose](https://github.com/53mins/CIGPose)  
 **Area**: Human Understanding  
-**Keywords**: Whole-Body Pose Estimation, Causal Inference, Graph Neural Networks, Structural Causal Models, Counterfactual Intervention
+**Keywords**: Whole-Body Pose Estimation, Causal Inference, Graph Neural Networks, Structural Causal Models, Counterfactual Intervention  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/cigpose_causal_intervention_graph_neural_network_for_whole-body_pose_estimation/](https://en.papernotes.org/CVPR2026/human_understanding/cigpose_causal_intervention_graph_neural_network_for_whole-body_pose_estimation/)  
 
 ## TL;DR
 

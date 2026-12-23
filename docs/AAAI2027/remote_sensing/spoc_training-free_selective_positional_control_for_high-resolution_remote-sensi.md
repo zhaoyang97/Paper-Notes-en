@@ -13,6 +13,9 @@ date: 2026-12-10
 content_hash: 0f3f086e3312932f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/remote_sensing/spoc_training-free_selective_positional_control_for_high-resolution_remote-sensi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/remote_sensing/spoc_training-free_selective_positional_control_for_high-resolution_remote-sensi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -20,6 +23,7 @@ content_hash: 0f3f086e3312932f
 **Code**: [https://github.com/WangyiHeng03/SPoC](https://github.com/WangyiHeng03/SPoC)  
 **Area**: Remote Sensing  
 **Keywords**: remote-sensing image synthesis, resolution extrapolation, rotary positional encoding, diffusion Transformer  
+**Web**: [https://en.papernotes.org/AAAI2027/remote_sensing/spoc_training-free_selective_positional_control_for_high-resolution_remote-sensi/](https://en.papernotes.org/AAAI2027/remote_sensing/spoc_training-free_selective_positional_control_for_high-resolution_remote-sensi/)  
 
 ## TL;DR
 

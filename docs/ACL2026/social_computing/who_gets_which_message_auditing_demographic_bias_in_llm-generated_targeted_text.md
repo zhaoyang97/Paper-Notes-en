@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa5aeae41c1dccd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who Gets Which Message? Auditing Demographic Bias in LLM-Generated Targeted Text
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.17172](https://arxiv.org/abs/2601.17172)  
 **Code**: [GitHub](https://github.com/tunazislam/llms-bias-audit-microtarget-climate)  
 **Area**: Human Understanding / Bias Auditing  
-**Keywords**: Demographic Bias, Persuasion Bias, Microtargeting, LLM-generated Text, Fairness Auditing
+**Keywords**: Demographic Bias, Persuasion Bias, Microtargeting, LLM-generated Text, Fairness Auditing  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/](https://en.papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/)  
 
 ## TL;DR
 

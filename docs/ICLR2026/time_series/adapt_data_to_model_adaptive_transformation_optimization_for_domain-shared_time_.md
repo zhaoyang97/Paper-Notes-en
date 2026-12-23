@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f844f0d8997795ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapt Data to Model: Adaptive Transformation Optimization for Domain-shared Time Series Foundation Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f844f0d8997795ca
 **Code**: [https://github.com/thulab/TATO](https://github.com/thulab/TATO)  
 **Area**: Self-supervised/Time Series Forecasting  
 **Keywords**: Time series foundation models, data transformation optimization, zero-shot forecasting, frozen model inference, Bayesian optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/](https://en.papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/)  
 
 ## TL;DR
 The TATO framework is proposed to adapt frozen Large Time-series Models (LTMs) to diverse downstream domains without fine-tuning by automatically optimizing data preprocessing pipelines (including context trimming, scale normalization, and outlier correction), achieving an average MSE reduction of 13.6% and up to 65.4%.

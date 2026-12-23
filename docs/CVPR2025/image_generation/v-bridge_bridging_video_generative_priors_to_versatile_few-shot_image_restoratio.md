@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e451031a303e2131
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # V-Bridge: Bridging Video Generative Priors to Versatile Few-shot Image Restoration
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13089](https://arxiv.org/abs/2603.13089)  
 **Code**: [V-Bridge](https://github.com/Shenghe-Zheng/V-Bridge) (open-source project)  
 **Area**: Image Generation  
-**Keywords**: video generative prior, few-shot image restoration, progressive restoration, drift correction, all-in-one restoration
+**Keywords**: video generative prior, few-shot image restoration, progressive restoration, drift correction, all-in-one restoration  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/](https://en.papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/)  
 
 ## TL;DR
 Redefines image restoration as a **progressive video generation process**, leveraging pre-trained video generative priors (Wan2.2-TI2V-5B) to achieve competitive multi-task image restoration using only 1,000 multi-task training samples (less than 2% of existing methods).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f4a1a00c499e2d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/) for clean math rendering, diagrams, and cross-venue search.
+
 # FireScope: Wildfire Risk Raster Prediction with a Chain-of-Thought Oracle
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.17171](https://arxiv.org/abs/2511.17171)  
 **Code**: https://firescope.ai/research (Project page, no open-source repository link)  
 **Area**: LLM Reasoning / Multi-modal VLM / Remote Sensing Geospatial  
-**Keywords**: Wildfire Risk Prediction, Chain-of-Thought Reasoning, Raster Generation, Cross-continent Generalization, GRPO
+**Keywords**: Wildfire Risk Prediction, Chain-of-Thought Reasoning, Raster Generation, Cross-continent Generalization, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/](https://en.papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/)  
 
 ## TL;DR
 A VLM (Oracle) fine-tuned with GRPO and Chain-of-Thought (CoT) reasoning first infers a scalar wildfire risk score from satellite imagery and climate data. Then, FiLM is used to feed this score into a lightweight vision Encoder-Decoder to generate a high-resolution continuous risk raster. In a "US training, Europe testing" cross-continent setting, explicit linguistic reasoning significantly improves out-of-distribution (OOD) generalization, and the reasoning traces are interpretable and recoverable by wildfire experts.

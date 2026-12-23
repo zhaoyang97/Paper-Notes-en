@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d85405b319bc57a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/scaling_rl_to_long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/scaling_rl_to_long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling RL to Long Videos
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.07966](https://arxiv.org/abs/2507.07966)  
 **Code**: [GitHub](https://github.com/NVlabs/Long-RL)  
 **Area**: Video Generation
-**Keywords**: Long video reasoning, reinforcement learning, vision-language models, sequence parallelism, chain-of-thought
+**Keywords**: Long video reasoning, reinforcement learning, vision-language models, sequence parallelism, chain-of-thought  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/scaling_rl_to_long_videos/](https://en.papernotes.org/NeurIPS2025/video_generation/scaling_rl_to_long_videos/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2e95c843e47d4ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/suco_sufficiency-guided_continuous_adaptive_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/suco_sufficiency-guided_continuous_adaptive_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuCo: Sufficiency-guided Continuous Adaptive Reasoning
 
 **Conference**: ICML2026  
 **arXiv**: [2606.17687](https://arxiv.org/abs/2606.17687)  
 **Code**: TBD  
 **Area**: LLM Reasoning  
-**Keywords**: Adaptive Reasoning, Chain-of-Thought Efficiency, Minimum Sufficient CoT, Reinforcement Learning, Overthinking
+**Keywords**: Adaptive Reasoning, Chain-of-Thought Efficiency, Minimum Sufficient CoT, Reinforcement Learning, Overthinking  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/suco_sufficiency-guided_continuous_adaptive_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/suco_sufficiency-guided_continuous_adaptive_reasoning/)  
 
 ## TL;DR
 SuCo proposes "Minimum Sufficient CoT (MSC)"—the shortest CoT prefix capable of producing the correct answer. Based on this, it designs a two-stage training process (MSC-aligned Fine-Tuning, MFT + Sufficiency-Aware Policy Optimization, SAPO), enabling large reasoning models to autonomously adjust reasoning length on a **continuous spectrum**. It achieves higher accuracy with fewer tokens across math, code, and science benchmarks (7B average accuracy +2.7, reasoning length reduced from 5239 to 1267).

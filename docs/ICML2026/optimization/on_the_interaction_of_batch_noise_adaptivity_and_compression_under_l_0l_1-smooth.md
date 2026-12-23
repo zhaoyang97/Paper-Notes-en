@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8d9b3b1e9d188206
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Interaction of Batch Noise, Adaptivity, and Compression, under $(L_0,L_1)$-Smoothness: An SDE Approach
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 8d9b3b1e9d188206
 **Code**: TBD  
 **Area**: Optimization / Distributed SGD / SDE Continuous-time Analysis  
 **Keywords**: $(L_0,L_1)$-smoothness, Distributed Compressed SGD, SignSGD, Heavy-tailed noise, Stability-faithful SDE  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/](https://en.papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/)  
 
 ## TL;DR
 This paper demonstrates that standard first-order and second-order SDEs in current literature completely fail to capture learning rate stability constraints under $(L_0,L_1)$-smoothness (even predicting convergence in regions where the discrete version diverges). By flipping the sign of the curvature term in the drift, the authors construct a family of "stability-faithful" first-order weak approximation SDEs. This enables the first unified analysis of DCSGD and DSignSGD under compression, affine variance, and heavy-tailed noise, providing specific prescriptions for selecting normalization intensity.

@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 961bf603dc90cd48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable Compositional Reasoning via Curriculum Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.27721](https://arxiv.org/abs/2606.27721)  
 **OpenReview**: [https://openreview.net/forum?id=bm3NOmiwlx](https://openreview.net/forum?id=bm3NOmiwlx)  
 **Area**: Learning Theory  
-**Keywords**: Curriculum Learning, Compositional Generalization, Semiautomata, Chain-of-Thought Reasoning, Multiscale Boosting
+**Keywords**: Curriculum Learning, Compositional Generalization, Semiautomata, Chain-of-Thought Reasoning, Multiscale Boosting  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/](https://en.papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/)  
 
 ## TL;DR
 Using semiautomaton simulation as a theoretical testbed, this paper introduces `AutoLearn` and `AutoLearn.RL`, self-generated compositional curriculum algorithms built on multiscale boosting and inverted sampling, achieving subpolynomial $2^{\widetilde{\mathcal{O}}(\sqrt{\log T})}$ supervision complexity in interactive SFT and exponentially relaxing RLVR reference-model coverage from horizon $T$ to short blocks of length $B \ll T$.

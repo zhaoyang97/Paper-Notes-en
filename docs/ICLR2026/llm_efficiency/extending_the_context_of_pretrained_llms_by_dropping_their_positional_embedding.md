@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 13cb65db7e3db516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extending the Context of Pretrained LLMs by Dropping Their Positional Embedding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 13cb65db7e3db516
 **Code**: Open-sourced with the submission (as stated in the paper; links to be confirmed)  
 **Area**: llm_efficiency / Long-context extrapolation  
 **Keywords**: Positional encoding, RoPE, NoPE, Zero-shot context extension, Long context, Post-pretraining processing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/](https://en.papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/)  
 
 ## TL;DR
 RoPE is a critical inductive bias for accelerating convergence during pretraining but serves as the root cause hindering length extrapolation. This paper proposes **DroPE**: by directly removing all positional embeddings after pretraining and performing a brief "re-calibration" with a minimal number of tokens, LLMs can zero-shot generalize to sequences far exceeding their training length without any long-context fine-tuning.

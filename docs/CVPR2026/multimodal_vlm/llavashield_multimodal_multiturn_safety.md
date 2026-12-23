@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb28b1d72c1c5a0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/llavashield_multimodal_multiturn_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/llavashield_multimodal_multiturn_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaVAShield: Safeguarding Multimodal Multi-Turn Dialogues in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.25896](https://arxiv.org/abs/2509.25896)  
 **Code**: [Project Page](https://leost123456.github.io/LLaVAShield/)  
 **Area**: Multimodal VLM / AI Safety  
-**Keywords**: Multimodal Multi-turn Dialogue Safety, Content Moderation, Red-teaming, MCTS, Risk Taxonomy
+**Keywords**: Multimodal Multi-turn Dialogue Safety, Content Moderation, Red-teaming, MCTS, Risk Taxonomy  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/llavashield_multimodal_multiturn_safety/](https://en.papernotes.org/CVPR2026/multimodal_vlm/llavashield_multimodal_multiturn_safety/)  
 
 ## TL;DR
 Addressing three major challenges in multimodal multi-turn dialogues—malicious intent concealment, contextual risk accumulation, and cross-modal joint risk—this work constructs the MMDS dataset with 4,484 annotated dialogues and the MMRT red-teaming framework based on MCTS. The proposed LLaVAShield auditing model achieves F1 scores of 95.71% and 92.24% on the user and assistant sides respectively, significantly outperforming baselines such as GPT-5-mini.

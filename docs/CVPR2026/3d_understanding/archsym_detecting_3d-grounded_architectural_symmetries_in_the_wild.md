@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dfbb3ee476c837e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: dfbb3ee476c837e6
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Symmetry Detection, Single-view 3D, Reflective Symmetry Plane, SfM Auto-labeling, VGGT  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/](https://en.papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/)  
 
 ## TL;DR
 Addressing the gap in detecting 3D reflective symmetry planes in real-world "in-the-wild" scenes, this paper first automatically labels a large-scale landmark symmetry dataset, ArchSym, from SfM reconstructions via cross-view reflection matching. It then trains a single-view detector parameterizing symmetry planes as "signed distance maps relative to predicted geometry," accurately localizing metric-scale symmetry planes from a single RGB image and significantly outperforming existing SOTA.

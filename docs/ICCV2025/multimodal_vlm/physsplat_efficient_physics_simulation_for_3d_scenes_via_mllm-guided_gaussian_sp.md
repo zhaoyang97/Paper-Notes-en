@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b33c101494861cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/physsplat_efficient_physics_simulation_for_3d_scenes_via_mllm-guided_gaussian_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/physsplat_efficient_physics_simulation_for_3d_scenes_via_mllm-guided_gaussian_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysSplat: Efficient Physics Simulation for 3D Scenes via MLLM-Guided Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.12789](https://arxiv.org/abs/2411.12789)  
 **Code**: [Project Page](https://github.com/PhysSplat)  
 **Area**: Multimodal VLM
-**Keywords**: Physics Simulation, 3D Gaussian Splatting, MLLM, Physical Property Estimation, MPM
+**Keywords**: Physics Simulation, 3D Gaussian Splatting, MLLM, Physical Property Estimation, MPM  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/physsplat_efficient_physics_simulation_for_3d_scenes_via_mllm-guided_gaussian_sp/](https://en.papernotes.org/ICCV2025/multimodal_vlm/physsplat_efficient_physics_simulation_for_3d_scenes_via_mllm-guided_gaussian_sp/)  
 
 ## TL;DR
 

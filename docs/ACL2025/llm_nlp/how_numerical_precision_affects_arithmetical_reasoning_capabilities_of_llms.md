@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30984e55381577ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Numerical Precision Affects Arithmetical Reasoning Capabilities of LLMs
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2410.13857](https://arxiv.org/abs/2410.13857)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: numerical precision, arithmetic reasoning, Transformer expressiveness, circuit complexity, quantization
+**Keywords**: numerical precision, arithmetic reasoning, Transformer expressiveness, circuit complexity, quantization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/](https://en.papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/)  
 
 ## TL;DR
 Based on circuit complexity theory, this study rigorously proves that low-precision (e.g., int4/int8) Transformers require super-polynomial size to solve iterative addition and integer multiplication, whereas standard-precision (float32) Transformers can efficiently solve three classes of arithmetic tasks with constant depth and polynomial width. The critical impact of precision on arithmetic capability is empirically verified on LLaMA-3.1-8B.

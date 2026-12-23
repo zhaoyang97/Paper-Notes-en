@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 1bf9f31aea010226
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # HASTE: Hardware-Aware Dynamic Sparse Training for Large Output Spaces
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 1bf9f31aea010226
 **Code**: https://github.com/xmc-aalto/haste  
 **Area**: Model Compression / Extreme Multi-label Classification / Hardware-Aware Sparse Training  
 **Keywords**: Extreme Multi-label Classification, Fixed fan-in Sparsity, Group Sharing, Tensor Core, Long-tail Head-Tail Splitting  
+**Web**: [https://en.papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/](https://en.papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/)  
 
 ## TL;DR
 For Extreme Multi-label Classification (XMC) with millions of labels, HASTE replaces "per-label independent fan-in sampling" with "semantically grouped shared fan-in." Combined with a small dense head for high-frequency labels, this allows sparse training to achieve wall-clock gains matching its theoretical FLOPs on GPUs—reaching up to $4.4\times$ forward and $25\times$ backward speedups over existing sparse baselines while almost closing the accuracy gap with dense models.

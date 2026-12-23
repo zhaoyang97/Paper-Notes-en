@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5ec8f2d6d7e718c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Losses that Cook: Topological Optimal Transport for Structured Recipe Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.02531](https://arxiv.org/abs/2601.02531)  
 **Code**: [GitHub](https://github.com/DarthReca/losses-cook)  
 **Area**: LLM (Other)  
-**Keywords**: Recipe Generation, Topological Loss, Optimal Transport, Structured Text Generation, Composite Loss Functions
+**Keywords**: Recipe Generation, Topological Loss, Optimal Transport, Structured Text Generation, Composite Loss Functions  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/](https://en.papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/)  
 
 ## TL;DR
 This paper proposes a topological loss function based on Sinkhorn divergence that represents ingredient lists as point clouds in embedding space. By minimizing the geometric discrepancy between predicted and ground-truth ingredients, it significantly improves ingredient recall and quantity accuracy in structured recipe generation, being preferred in 62% of human evaluations.

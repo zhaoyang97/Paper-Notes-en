@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84bc6c3837a13131
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Past and Future: Distribution-Aware Alignment for Time Series Forecasting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pQzQfslqlD](https://openreview.net/forum?id=pQzQfslqlD)  
 **Code**: https://github.com/TROUBADOUR000/TimeAlign  
 **Area**: Time Series Forecasting / Representation Learning  
-**Keywords**: Time series forecasting, distribution alignment, reconstruction, representation learning, frequency domain
+**Keywords**: Time series forecasting, distribution alignment, reconstruction, representation learning, frequency domain  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin/](https://en.papernotes.org/ICLR2026/time_series/bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin/)  
 
 ## TL;DR
 To address the distribution mismatch in time series forecasting caused by "forcing historical statistical patterns onto future distributions," this paper proposes TimeAlign—a plug-and-play dual-branch framework. It utilizes a "future reconstruction" branch (present only during training) to provide a target distribution for alignment. By employing global and local alignment, the prediction branch's representation is pulled toward the true future distribution, reducing MSE/MAE by 3.27%/5.20% relative to the state-of-the-art across 8 benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cb49442aa913322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/your_llm_agents_are_temporally_blind_the_misalignment_between_tool_use_decisions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/your_llm_agents_are_temporally_blind_the_misalignment_between_tool_use_decisions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your LLM Agents are Temporally Blind: The Misalignment Between Tool Use Decisions and Human Time Perception
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.23853](https://arxiv.org/abs/2510.23853)  
 **Code**: [GitHub](https://github.com/chengez/TicToc)  
 **Area**: LLM Agent / Tool Use  
-**Keywords**: Temporal Blindness, Tool Calling Decisions, Human Preference Alignment, Multi-turn Dialogue, Time Sensitivity
+**Keywords**: Temporal Blindness, Tool Calling Decisions, Human Preference Alignment, Multi-turn Dialogue, Time Sensitivity  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/your_llm_agents_are_temporally_blind_the_misalignment_between_tool_use_decisions/](https://en.papernotes.org/ACL2026/llm_agent/your_llm_agents_are_temporally_blind_the_misalignment_between_tool_use_decisions/)  
 
 ## TL;DR
 

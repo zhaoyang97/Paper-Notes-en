@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e09878bffdd4fd98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs on Trial: Evaluating Judicial Fairness for Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e09878bffdd4fd98
 **Code**: [https://github.com/THUYRan/LLM-Fairness](https://github.com/THUYRan/LLM-Fairness)  
 **Area**: LLM Safety / Fairness Evaluation / LLM-as-a-Judge / Legal NLP  
 **Keywords**: judicial fairness, LLM-as-a-judge, counterfactual prompting, bias, fixed-effect regression, legal NLP  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/)  
 
 ## TL;DR
 Starting from judicial fairness theory, this paper constructs a judicial fairness evaluation framework for LLMs with 65 labels and 161 values, alongside a counterfactual dataset JudiFair containing 177,100 case facts. By applying a triple-metric system (Inconsistency / Bias / Imbalanced Error) combined with fixed-effect regression and Bernoulli tests to audit 16 LLMs, the study reveals widespread and systematic judicial unfairness across all models.

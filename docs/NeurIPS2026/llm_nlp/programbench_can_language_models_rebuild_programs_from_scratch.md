@@ -13,6 +13,9 @@ tags:
   - "Code Benchmarking"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProgramBench: Can Language Models Rebuild Programs From Scratch?
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=liufgqTAEe](https://openreview.net/forum?id=liufgqTAEe)  
 **Code**: [https://github.com/facebookresearch/ProgramBench](https://github.com/facebookresearch/ProgramBench)  
 **Area**: LLM (Other)  
-**Keywords**: Software Engineering Agents, Green-field Software Generation, Behavioral Testing, Black-box Evaluation, Code Benchmarking
+**Keywords**: Software Engineering Agents, Green-field Software Generation, Behavioral Testing, Black-box Evaluation, Code Benchmarking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/](https://en.papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/)  
 
 ## TL;DR
 Addressing the constraint that existing code benchmarks are confined to localized bug fixing or predefined skeleton completion, this paper introduces ProgramBench, an implementation-agnostic benchmark where agents must architect, implement, and build software from scratch given only a gold binary and documentation under strict no-internet isolation, evaluated via coverage-guided black-box behavioral test suites.

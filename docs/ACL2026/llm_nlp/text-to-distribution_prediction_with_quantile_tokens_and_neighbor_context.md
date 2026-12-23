@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a67d10beceb9c0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-to-Distribution Prediction with Quantile Tokens and Neighbor Context
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.20216](https://arxiv.org/abs/2604.20216)  
 **Code**: [github.com/yilunzhu/text2distribution](https://github.com/yilunzhu/text2distribution)  
 **Area**: LLM Evaluation  
-**Keywords**: Quantile Regression, Distribution Prediction, Retrieval-Augmented Generation, LLM Fine-tuning, Uncertainty Estimation
+**Keywords**: Quantile Regression, Distribution Prediction, Retrieval-Augmented Generation, LLM Fine-tuning, Uncertainty Estimation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/](https://en.papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/)  
 
 ## TL;DR
 This paper proposes the Quantile Token Regression method. By inserting specialized quantile tokens into the input sequence and combining retrieved neighbor instances with their empirical distributions, the LLM can predict a complete conditional distribution rather than a single point estimate. This approach reduces the avg MAPE by approximately 4 points and narrows prediction intervals by more than 2x compared to baselines on Airbnb and StackSample datasets.

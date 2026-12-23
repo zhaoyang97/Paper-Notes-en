@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4b178bcde9117ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Origin Identification for Text-Guided Image-to-Image Diffusion Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.02376](https://arxiv.org/abs/2501.02376)  
 **Code**: Yes (OriPID Dataset)  
 **Area**: Image Generation  
-**Keywords**: Image Source Identification, Diffusion Model Safety, VAE Embedding, Linear Transformation, Generalizability
+**Keywords**: Image Source Identification, Diffusion Model Safety, VAE Embedding, Linear Transformation, Generalizability  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/](https://en.papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/)  
 
 ## TL;DR
 This paper proposes the ID2 task (Origin Identification of text-guided image-to-image Diffusion models), constructs the first dataset OriPID, and demonstrates that applying a linear transformation to VAE embeddings can generalize to identify the original source of generated images, outperforming similarity-based methods by 31.6% in mAP.

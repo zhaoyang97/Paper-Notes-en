@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6361a8acf935d8a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/) for clean math rendering, diagrams, and cross-venue search.
+
 # OBS-Diff: Accurate Pruning For Diffusion Models in One-Shot
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eYdPMpW5os](https://openreview.net/forum?id=eYdPMpW5os)  
 **Code**: https://github.com/Alrightlone/OBS-Diff  
 **Area**: Model Compression / Diffusion Models  
-**Keywords**: One-shot Pruning, Optimal Brain Surgeon, Timestep-aware Hessian, Text-to-Image Diffusion Models, Training-free Compression
+**Keywords**: One-shot Pruning, Optimal Brain Surgeon, Timestep-aware Hessian, Text-to-Image Diffusion Models, Training-free Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/](https://en.papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/)  
 
 ## TL;DR
 OBS-Diff resurrects and adapts the classic Optimal Brain Surgeon (OBS) pruning for large-scale text-to-image diffusion models. Through a "Timestep-aware Hessian," it makes pruning criteria more sensitive to early denoising steps. By using "Module Packages," it amortizes expensive layer-wise calibration. Without requiring any training or fine-tuning, it supports unstructured, N:M semi-structured, and structured granularities, significantly outperforming baselines like Wanda and DSnoT at high sparsities (50%–70%).

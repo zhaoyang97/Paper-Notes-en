@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 431f6c669737a342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # DINOv2 Meets Text: A Unified Framework for Image- and Pixel-Level Vision-Language Alignment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.16334](https://arxiv.org/abs/2412.16334)  
 **Code**: None (Meta FAIR internal project)  
 **Area**: Segmentation / Multimodal VLM  
-**Keywords**: DINOv2, Vision-Language Alignment, LiT, Zero-Shot Classification, Open-Vocabulary Segmentation
+**Keywords**: DINOv2, Vision-Language Alignment, LiT, Zero-Shot Classification, Open-Vocabulary Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/](https://en.papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/)  
 
 ## TL;DR
 

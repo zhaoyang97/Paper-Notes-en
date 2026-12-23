@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 976737a0fc27324e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Text Semantics and Graph Structures for Temporal Text-attributed Graphs with LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.14411](https://arxiv.org/abs/2503.14411)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / NLP
-**Keywords**: Temporal Text-Attributed Graphs, LLM, Semantic-Structural Co-Encoding, Link Prediction, Cross Framework
+**Keywords**: Temporal Text-Attributed Graphs, LLM, Semantic-Structural Co-Encoding, Link Prediction, Cross Framework  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/](https://en.papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/)  
 
 ## TL;DR
 This paper proposes the Cross framework, which employs LLMs to dynamically summarize the semantic evolution of node neighborhoods at strategically sampled temporal points (Temporal Reasoning Chain), then bidirectionally fuses text semantics and graph structural temporal information via a semantic-structural co-encoder. The approach achieves an average MRR improvement of 24.7% on temporal link prediction and a 3.7% AUC gain on an industrial dataset (WeChat).

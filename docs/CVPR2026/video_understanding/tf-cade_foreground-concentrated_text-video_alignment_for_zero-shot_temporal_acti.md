@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aad5cd87946c50fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/tf-cade_foreground-concentrated_text-video_alignment_for_zero-shot_temporal_acti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/tf-cade_foreground-concentrated_text-video_alignment_for_zero-shot_temporal_acti/) for clean math rendering, diagrams, and cross-venue search.
+
 # TF-CADE: Foreground-Concentrated Text-Video Alignment for Zero-Shot Temporal Action Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_TF-CADE_Foreground-Concentrated_Text-Video_Alignment_for_Zero-Shot_Temporal_Action_Detection_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Zero-Shot Temporal Action Detection, Text-Video Alignment, Foreground Aggregation, Confidence Reweighting, ZSTAD
+**Keywords**: Zero-Shot Temporal Action Detection, Text-Video Alignment, Foreground Aggregation, Confidence Reweighting, ZSTAD  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/tf-cade_foreground-concentrated_text-video_alignment_for_zero-shot_temporal_acti/](https://en.papernotes.org/CVPR2026/video_understanding/tf-cade_foreground-concentrated_text-video_alignment_for_zero-shot_temporal_acti/)  
 
 ## TL;DR
 Addressing the issue where "text does not influence predictions" in zero-shot temporal action detection, this paper introduces an Action-Concentrated Aggregation (ACA) module. ACA aggregates video features into a foreground video embedding based on temporal foreground saliency for explicit alignment with text. Furthermore, a Certainty-based Confidence Reweighting (CCR) mechanism injects video-level priors back into snippet-level classification scores to suppress semantically irrelevant action classes. This approach achieves SOTA performance on THUMOS14/ActivityNet in both in-distribution and cross-dataset zero-shot settings.

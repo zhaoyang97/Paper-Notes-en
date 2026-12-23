@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 18911a94ae8bb0e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PARASITE: Conditional System Prompt Poisoning to Hijack LLMs
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 18911a94ae8bb0e6
 **Code**: https://github.com/vietph34/PARASITE  
 **Area**: LLM Security / Prompt Security / System Prompt Supply Chain  
 **Keywords**: Conditional Prompt Poisoning, System Prompt Security, Black-box Attack, Discrete Prompt Optimization, Defense Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/](https://en.papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/)  
 
 ## TL;DR
 PARASITE formalizes the threat where system prompts downloaded from public marketplaces may contain conditional trigger backdoors as a new supply chain risk. It utilizes global semantic search combined with word-level greedy perturbation to generate highly stealthy system prompts under black-box conditions that hijack responses only for target queries.

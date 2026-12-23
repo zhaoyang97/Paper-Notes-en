@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d97c0d64f5c1fe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Models Erode Human Temporal Learning Through Market Selection
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.06572](https://arxiv.org/abs/2606.06572)  
 **Code**: None (Theory / Position Paper)  
 **Area**: Safety  
-**Keywords**: Risks of Generative Models, Adverse Selection, Verification Costs, Value Collapse, Sub-AGI Risks
+**Keywords**: Risks of Generative Models, Adverse Selection, Verification Costs, Value Collapse, Sub-AGI Risks  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/](https://en.papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/)  
 
 ## TL;DR
 This position paper argues that even before reaching AGI, generative models pose structural risks to knowledge and cultural production through "market adverse selection." As AI outputs increasingly mimic surface features of work traditionally requiring long-term human learning, the cost for evaluators to verify "whether this is a product of long-term human accumulation" exceeds the benefits. Consequently, reward mechanisms become "source-blind," forcing individuals who invested years in learning to compete on price with near-zero-cost AI outputs, ultimately driving them out of the market.

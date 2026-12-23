@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b12baef5f3ad639c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AccDiffusion: An Accurate Method for Higher-Resolution Image Generation
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: b12baef5f3ad639c
 **Code**: [https://github.com/lzhxmu/AccDiffusion](https://github.com/lzhxmu/AccDiffusion)  
 **Area**: Image Generation / Diffusion Models / High-Resolution Generation  
 **Keywords**: High-Resolution Image Generation, Patch-wise Denoising, Cross-Attention Guidance, Object Duplication Elimination, Training-Free  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/](https://en.papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/)  
 
 ## TL;DR
 This paper proposes AccDiffusion, which decouples global text prompts into patch-level content-aware prompts (utilizing cross-attention maps to determine whether each word belongs to a specific patch) and introduces dilated sampling with window interaction to improve global consistency. Without requiring extra training, this approach effectively solves the object duplication issue in patch-wise high-resolution image generation, achieving high-quality, duplication-free image extrapolation from 2K to 4K resolutions on SDXL.

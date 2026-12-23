@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1177cd9522bd6671
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/disentangled_multi-span_evolutionary_network_against_temporal_knowledge_graph_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/disentangled_multi-span_evolutionary_network_against_temporal_knowledge_graph_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangled Multi-span Evolutionary Network against Temporal Knowledge Graph Reasoning
 
 **Conference**: ACL 2025 Findings  
 **arXiv**: [2505.14020](https://arxiv.org/abs/2505.14020)  
 **Code**: Not provided  
 **Area**: Graph Learning  
-**Keywords**: Temporal Knowledge Graph, Extrapolation Reasoning, Graph Neural Network, Disentangled Representation, Multi-span Evolution
+**Keywords**: Temporal Knowledge Graph, Extrapolation Reasoning, Graph Neural Network, Disentangled Representation, Multi-span Evolution  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/disentangled_multi-span_evolutionary_network_against_temporal_knowledge_graph_re/](https://en.papernotes.org/ACL2025/graph_learning/disentangled_multi-span_evolutionary_network_against_temporal_knowledge_graph_re/)  
 
 ## TL;DR
 

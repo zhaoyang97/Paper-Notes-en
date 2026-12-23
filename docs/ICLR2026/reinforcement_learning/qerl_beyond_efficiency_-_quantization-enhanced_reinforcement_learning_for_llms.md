@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 668e7adf895ee14c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # QeRL: Quantization-enhanced Low-rank Reinforcement Learning for LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zw8zxMJJlm](https://openreview.net/forum?id=zw8zxMJJlm)  
 **Code**: https://github.com/NVlabs/QeRL  
 **Area**: Reinforcement Learning / LLM Inference / Model Compression  
-**Keywords**: Quantization, RL, LoRA, NVFP4, Exploration
+**Keywords**: Quantization, RL, LoRA, NVFP4, Exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/)  
 
 ## TL;DR
 QeRL combines NVFP4 quantization with LoRA to train the reasoning capabilities of LLMs. It unexpectedly discovers that quantization noise can increase policy entropy and enhance RL exploration. By incorporating a schedulable Adaptive Quantization Noise (AQN) mechanism, 4-bit models achieve higher accuracy in mathematical reasoning than 16-bit LoRA while being significantly faster (1.5× rollout speedup, 1.8× end-to-end). This work also marks the first time RL for a 32B model has been successfully executed on a single H100 80GB GPU.

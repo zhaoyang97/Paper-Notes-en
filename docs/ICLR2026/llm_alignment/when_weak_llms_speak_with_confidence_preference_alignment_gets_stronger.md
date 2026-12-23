@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2063b7bc86bf961c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/when_weak_llms_speak_with_confidence_preference_alignment_gets_stronger/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/when_weak_llms_speak_with_confidence_preference_alignment_gets_stronger/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Weak LLMs Speak with Confidence, Preference Alignment Gets Stronger
 
 **Conference**: ICLR 2026  
 **Paper**: [Project Website](https://brbiclab.epfl.ch/projects/CW-PO) (EPFL, including code; arXiv ID not provided in cache)  
 **Code**: https://brbiclab.epfl.ch/projects/CW-PO (Available)  
 **Area**: Alignment RLHF / Preference Optimization  
-**Keywords**: Preference Alignment, Weak Model Labeling, Confidence Weighting, DPO, Weak-to-Strong Alignment
+**Keywords**: Preference Alignment, Weak Model Labeling, Confidence Weighting, DPO, Weak-to-Strong Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/when_weak_llms_speak_with_confidence_preference_alignment_gets_stronger/](https://en.papernotes.org/ICLR2026/llm_alignment/when_weak_llms_speak_with_confidence_preference_alignment_gets_stronger/)  
 
 ## TL;DR
 Using a weak LLM of less than 0.5B parameters as a preference annotator and weighting the preference optimization target per sample based on its "confidence" (CW-PO) allows the method to surpass DPO trained with 100% human labels on multiple datasets using only 20%~30% of human annotations. It is compatible with various objectives such as DPO, IPO, and rDPO.

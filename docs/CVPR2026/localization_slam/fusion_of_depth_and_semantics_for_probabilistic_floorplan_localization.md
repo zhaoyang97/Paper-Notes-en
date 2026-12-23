@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1361a053e3f20508
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fusion of Depth and Semantics for Probabilistic Floorplan Localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Fusion_of_Depth_and_Semantics_for_Probabilistic_Floorplan_Localization_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Floorplan Localization, Indoor Localization, Ray Matching, Depth-Semantic Fusion, Probabilistic Matching
+**Keywords**: Floorplan Localization, Indoor Localization, Ray Matching, Depth-Semantic Fusion, Probabilistic Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/](https://en.papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/)  
 
 ## TL;DR
 This paper reformulates the ray-matching task of "estimating camera pose on a 2D floorplan from a single RGB image" into a **probabilistic framework**: it couples depth and semantic ray predictions on shared representations, weights each depth ray using distribution-based confidence, and performs soft semantic matching via JSD. This approach simultaneously suppresses environmental, geometric, and semantic ambiguities in indoor scenes, significantly pushing the 1m·30° recall rate on Structured3D and ZInD (e.g., S3D-full 57.5% $\rightarrow$ 71.4%).

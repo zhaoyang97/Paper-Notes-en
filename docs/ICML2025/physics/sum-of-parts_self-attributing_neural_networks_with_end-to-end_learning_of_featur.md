@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: e4c0212e8cffa247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/sum-of-parts_self-attributing_neural_networks_with_end-to-end_learning_of_featur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/sum-of-parts_self-attributing_neural_networks_with_end-to-end_learning_of_featur/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sum-of-Parts: Self-Attributing Neural Networks with End-to-End Learning of Feature Groups
 
 **Conference**: ICML 2025  
 **arXiv**: [2310.16316](https://arxiv.org/abs/2310.16316)  
 **Area**: Explainability  
+**Web**: [https://en.papernotes.org/ICML2025/physics/sum-of-parts_self-attributing_neural_networks_with_end-to-end_learning_of_featur/](https://en.papernotes.org/ICML2025/physics/sum-of-parts_self-attributing_neural_networks_with_end-to-end_learning_of_featur/)  
 
 ## TL;DR
 

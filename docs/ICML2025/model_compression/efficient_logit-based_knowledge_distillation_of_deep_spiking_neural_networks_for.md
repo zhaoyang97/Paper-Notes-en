@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8b32094835a52bf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Logit-based Knowledge Distillation of Deep Spiking Neural Networks for Full-Range Timestep Deployment
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 8b32094835a52bf6
 **Code**: [GitHub](https://github.com/Intelli-Chip-Lab/snn_temporal_decoupling_distillation)  
 **Area**: Human Understanding  
 **Keywords**: Spiking Neural Networks, Knowledge Distillation, Temporal Decoupling, Full-Range Timestep Deployment, Self-Distillation  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/](https://en.papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ tags:
 content_hash: 671ae7d610a5cacd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Parameter Portability in Heterogeneous Model Transfer
 
 **Conference**: AAAI 2027 (acceptance reported in the author-version footnote; not independently verified)  
 **arXiv**: [2612.06865](https://arxiv.org/abs/2612.06865)  
 **Area**: Others  
 **Keywords**: heterogeneous model transfer, parameter portability, conditional recovery, activation correspondence, matched attribution  
+**Web**: [https://en.papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/](https://en.papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/)  
 
 ## TL;DR
 

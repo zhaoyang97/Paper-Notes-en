@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9977629f9c1604a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # COHO: Context-Sensitive City-Scale Hierarchical Urban Layout Generation
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.11294](https://arxiv.org/abs/2407.11294)  
 **Code**: [Arking1995/COHO](https://github.com/Arking1995/COHO)  
 **Area**: Self-Supervised  
-**Keywords**: Urban Layout Generation, Graph Masked Autoencoder, Context Sensitivity, Vector Quantization, Scheduled Iterative Sampling
+**Keywords**: Urban Layout Generation, Graph Masked Autoencoder, Context Sensitivity, Vector Quantization, Scheduled Iterative Sampling  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/](https://en.papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/)  
 
 ## TL;DR
 

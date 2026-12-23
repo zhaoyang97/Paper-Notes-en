@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b191451d16405113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/wiki-r1_incentivizing_multimodal_reasoning_for_knowledge-based_vqa_via_data_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/wiki-r1_incentivizing_multimodal_reasoning_for_knowledge-based_vqa_via_data_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wiki-R1: Incentivizing Multimodal Reasoning for Knowledge-based VQA via Data and Sampling Curriculum
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TH1Tgbjkm7](https://openreview.net/forum?id=TH1Tgbjkm7)  
 **Code**: To be confirmed  
 **Area**: VLM Reasoning  
-**Keywords**: Knowledge-based VQA, Multimodal Reasoning, Curriculum Reinforcement Learning, Retrieval-Augmented Generation, Observation Propagation
+**Keywords**: Knowledge-based VQA, Multimodal Reasoning, Curriculum Reinforcement Learning, Retrieval-Augmented Generation, Observation Propagation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/wiki-r1_incentivizing_multimodal_reasoning_for_knowledge-based_vqa_via_data_and_/](https://en.papernotes.org/ICLR2026/vlm_reasoning/wiki-r1_incentivizing_multimodal_reasoning_for_knowledge-based_vqa_via_data_and_/)  
 
 ## TL;DR
 Wiki-R1 addresses the issues of "high retrieval noise, sparse rewards, and RL failing to learn reasoning" in knowledge-based VQA. It generates a data curriculum from easy to difficult via controllable retrieval difficulty and utilizes observation propagation to select samples with the strongest training signals. This allows Qwen2.5-VL to achieve new SOTA results for retrieval-augmented KB-VQA on Encyclopedic VQA and InfoSeek.

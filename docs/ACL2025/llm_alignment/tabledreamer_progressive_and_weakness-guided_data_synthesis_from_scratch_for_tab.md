@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 428abf4be5cf002d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/tabledreamer_progressive_and_weakness-guided_data_synthesis_from_scratch_for_tab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/tabledreamer_progressive_and_weakness-guided_data_synthesis_from_scratch_for_tab/) for clean math rendering, diagrams, and cross-venue search.
+
 # TableDreamer: Progressive and Weakness-Guided Data Synthesis from Scratch for Table Instruction Tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.08646](https://arxiv.org/abs/2506.08646)  
 **Code**: [https://github.com/SpursGoZmy/TableDreamer](https://github.com/SpursGoZmy/TableDreamer)  
 **Area**: LLM Alignment / Table Understanding  
-**Keywords**: Table Instruction Tuning, Synthetic Data, Weakness-Guided, Progressive Data Evolution, Curriculum Learning
+**Keywords**: Table Instruction Tuning, Synthetic Data, Weakness-Guided, Progressive Data Evolution, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/tabledreamer_progressive_and_weakness-guided_data_synthesis_from_scratch_for_tab/](https://en.papernotes.org/ACL2025/llm_alignment/tabledreamer_progressive_and_weakness-guided_data_synthesis_from_scratch_for_tab/)  
 
 ## TL;DR
 

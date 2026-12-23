@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c21fa71a74388a7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/psi-sampler_initial_particle_sampling_for_smc-based_inference-time_reward_alignm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/psi-sampler_initial_particle_sampling_for_smc-based_inference-time_reward_alignm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ψ-Sampler: Initial Particle Sampling for SMC-Based Inference-Time Reward Alignment in Score Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.01320](https://arxiv.org/abs/2506.01320)  
 **Code**: [Project Page](https://psi-sampler.github.io/)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Inference-time alignment, Sequential Monte Carlo, Reward alignment, MCMC, Preconditioned Crank-Nicolson
+**Keywords**: Inference-time alignment, Sequential Monte Carlo, Reward alignment, MCMC, Preconditioned Crank-Nicolson  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/psi-sampler_initial_particle_sampling_for_smc-based_inference-time_reward_alignm/](https://en.papernotes.org/NeurIPS2025/image_generation/psi-sampler_initial_particle_sampling_for_smc-based_inference-time_reward_alignm/)  
 
 ## TL;DR
 

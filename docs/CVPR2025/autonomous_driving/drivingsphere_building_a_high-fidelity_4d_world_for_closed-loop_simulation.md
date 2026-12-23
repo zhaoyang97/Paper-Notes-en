@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 524b4179d025f5c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DrivingSphere: Building a High-fidelity 4D World for Closed-loop Simulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.11252](https://arxiv.org/abs/2411.11252)  
 **Code**: [https://yanty123.github.io/DrivingSphere/](https://yanty123.github.io/DrivingSphere/)  
 **Area**: Autonomous Driving  
-**Keywords**: Closed-loop simulation, 4D world model, occupancy grid diffusion, video generation, autonomous driving
+**Keywords**: Closed-loop simulation, 4D world model, occupancy grid diffusion, video generation, autonomous driving  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/](https://en.papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/)  
 
 ## TL;DR
 Proposes a high-fidelity closed-loop driving simulation framework based on 4D occupancy grids. It generates static scene occupancy from BEVs using OccDreamer, composes dynamic objects using Actor Bank, and generates multi-view videos conditioned on occupancy using VideoDreamer, reducing FVD by 44% and improving object detection mAP by 33%.

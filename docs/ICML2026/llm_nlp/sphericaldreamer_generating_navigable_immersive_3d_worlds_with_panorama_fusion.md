@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 033307517ac0ed38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SphericalDreamer: Generating Navigable Immersive 3D Worlds with Panorama Fusion
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.19974](https://arxiv.org/abs/2605.19974)  
 **Code**: https://sphericaldreamer.github.io/ (Yes, project page contains open-source code)  
 **Area**: 3D Vision / 3D World Generation / Panoramic Images  
-**Keywords**: 3D world generation, panoramas, layered depth panoramas, harmonic blending, navigable immersive scenes
+**Keywords**: 3D world generation, panoramas, layered depth panoramas, harmonic blending, navigable immersive scenes  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/](https://en.papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/)  
 
 ## TL;DR
 SphericalDreamer generates the first outdoor 3D world that simultaneously possesses $360^\circ \times 180^\circ$ omnidirectional immersion and long-distance navigability. It achieves this by lifting multiple text-generated Layered Depth Panoramas (LDP) into 3D "spherical building blocks" and employing harmonic blending to synthesize and stitch the missing transition regions between adjacent spheres.

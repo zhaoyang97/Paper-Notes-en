@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c9f03e7f0ddb361
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/ev-3dod_pushing_the_temporal_boundaries_of_3d_object_detection_with_event_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/ev-3dod_pushing_the_temporal_boundaries_of_3d_object_detection_with_event_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # EV-3DOD: Pushing the Temporal Boundaries of 3D Object Detection with Event Cameras
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19630](https://arxiv.org/abs/2502.19630)  
 **Code**: [https://github.com/mickeykang16/Ev3DOD](https://github.com/mickeykang16/Ev3DOD)  
 **Area**: Autonomous Driving / Event Cameras  
-**Keywords**: Event Cameras, 3D Object Detection, Blind Time, Virtual 3D Event Fusion, Motion Estimation
+**Keywords**: Event Cameras, 3D Object Detection, Blind Time, Virtual 3D Event Fusion, Motion Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/ev-3dod_pushing_the_temporal_boundaries_of_3d_object_detection_with_event_camera/](https://en.papernotes.org/CVPR2025/autonomous_driving/ev-3dod_pushing_the_temporal_boundaries_of_3d_object_detection_with_event_camera/)  
 
 ## TL;DR
 

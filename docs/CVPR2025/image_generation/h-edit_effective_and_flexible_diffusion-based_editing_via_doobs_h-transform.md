@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 821c0281fdce292d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # h-Edit: Effective and Flexible Diffusion-Based Editing via Doob's h-Transform
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02187](https://arxiv.org/abs/2503.02187)  
 **Code**: [https://github.com/nktoan/h-edit](https://github.com/nktoan/h-edit)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Image Editing, Doob's h-Transform, Diffusion Bridge, Training-Free Editing, Reward Model-Guided Editing
+**Keywords**: Image Editing, Doob's h-Transform, Diffusion Bridge, Training-Free Editing, Reward Model-Guided Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/](https://en.papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/)  
 
 ## TL;DR
 h-Edit formalizes diffusion-based image editing as a backward-time bridge modeling problem based on Doob's h-transform. By decoupling editing updates into a "reconstruction term" and an "editing term," it achieves training-free joint editing guided by text and reward models for the first time, comprehensively outperforming existing SOTA methods on PIE-Bench.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee7f1202f3f85adc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkyReels-Text: Fine-Grained Font-Controllable Text Editing for Poster Design
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.13285](https://arxiv.org/abs/2511.13285)  
 **Code**: https://github.com/SkyworkAI/SkyReels-Text (Available)  
 **Area**: Diffusion Models / Image Editing / Visual Text Generation  
-**Keywords**: Text Editing, Font Controllability, Poster Design, Dual-stream Visual Conditioning, Style-Content Decoupling
+**Keywords**: Text Editing, Font Controllability, Poster Design, Dual-stream Visual Conditioning, Style-Content Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/](https://en.papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/)  
 
 ## TL;DR
 SkyReels-Text models "text replacement" as a region-level editing task. By using a user-cropped glyph patch as an explicit visual condition injected through a dual-stream VAE, it achieves zero-shot font transfer. This approach accurately replaces text content while precisely replicating arbitrary fonts (including handwriting and artistic styles), achieving SOTA in text fidelity and font consistency across multiple benchmarks.

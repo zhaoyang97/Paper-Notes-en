@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f79fee2dfafa0344
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/signal_structure-aware_gaussian_splatting_for_large-scale_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/signal_structure-aware_gaussian_splatting_for_large-scale_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Signal Structure-Aware Gaussian Splatting for Large-Scale Scene Reconstruction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DavFcTeTbK](https://openreview.net/forum?id=DavFcTeTbK)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Large-Scale Scene Reconstruction, Frequency Alignment, Adaptive Scheduling, Geometric Priors
+**Keywords**: 3D Gaussian Splatting, Large-Scale Scene Reconstruction, Frequency Alignment, Adaptive Scheduling, Geometric Priors  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/signal_structure-aware_gaussian_splatting_for_large-scale_scene_reconstruction/](https://en.papernotes.org/ICLR2026/3d_reconstruction/signal_structure-aware_gaussian_splatting_for_large-scale_scene_reconstruction/)  
 
 ## TL;DR
 This paper reformulates large-scale 3DGS scene reconstruction as a "signal structure recovery" problem. It derives the average sampling frequency and scene bandwidth for the 3D Gaussian representation and proposes SIG, an adaptive scheduler that switches image resolution and densification timing based on scene frequency convergence. Combined with spherically-constrained Gaussians to suppress floaters, it achieves a +0.9 dB PSNR improvement on multiple large-scale benchmarks while accelerating single-GPU training by approximately 1.5×.

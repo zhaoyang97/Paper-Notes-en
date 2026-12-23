@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14d0ea444efeda9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/reanimating_images_using_neural_representations_of_dynamic_stimuli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/reanimating_images_using_neural_representations_of_dynamic_stimuli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reanimating Images using Neural Representations of Dynamic Stimuli
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.02659](https://arxiv.org/abs/2406.02659)  
 **Code**: [Project Page](https://brain-nrds.github.io/)  
 **Area**: Image Generation  
-**Keywords**: fMRI brain activity decoding, optical flow prediction, video diffusion models, dynamic visual stimuli, neural representations
+**Keywords**: fMRI brain activity decoding, optical flow prediction, video diffusion models, dynamic visual stimuli, neural representations  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/reanimating_images_using_neural_representations_of_dynamic_stimuli/](https://en.papernotes.org/CVPR2025/medical_imaging/reanimating_images_using_neural_representations_of_dynamic_stimuli/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5d660eb0a5295cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/hot-start_from_pixels_low-resolution_visual_tokens_for_chinese_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/hot-start_from_pixels_low-resolution_visual_tokens_for_chinese_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hot-Start from Pixels: Low-Resolution Visual Tokens for Chinese Language Modeling
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.09566](https://arxiv.org/abs/2601.09566)  
 **Code**: TBD  
 **Area**: NLP / Chinese Language Modeling / Visual Representation  
-**Keywords**: pixel-based LM, Chinese characters, hot-start, low-resolution, visual tokens
+**Keywords**: pixel-based LM, Chinese characters, hot-start, low-resolution, visual tokens  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/hot-start_from_pixels_low-resolution_visual_tokens_for_chinese_language_modeling/](https://en.papernotes.org/ACL2026/llm_nlp/hot-start_from_pixels_low-resolution_visual_tokens_for_chinese_language_modeling/)  
 
 ## TL;DR
 By rendering Chinese characters into $8\times 8$ grayscale images and feeding them into a GPT-2 style decoder for next-character prediction, this work achieves final accuracy (39.21%) comparable to index-based baselines (39.10%). Crucially, it doubles the baseline accuracy in early training (at 0.4% data), demonstrating that "visual structure" serves as a natural hot-start prior for Chinese character modeling.

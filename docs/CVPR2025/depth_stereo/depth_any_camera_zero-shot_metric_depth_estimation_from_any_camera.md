@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d7e343facf4670c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth Any Camera: Zero-Shot Metric Depth Estimation from Any Camera
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: d7e343facf4670c1
 **Code**: [https://yuliangguo.github.io/depth-any-camera](https://yuliangguo.github.io/depth-any-camera)  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Metric Depth Estimation, Zero-Shot Generalization, Fisheye Cameras, Omnidirectional Cameras, Equirectangular Projection  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/](https://en.papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/)  
 
 ## TL;DR
 

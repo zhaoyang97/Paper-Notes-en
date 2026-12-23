@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 498a2eaafaa74880
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/) for clean math rendering, diagrams, and cross-venue search.
+
 # SK2Decompile: LLM-based Two-Phase Binary Decompilation from Skeleton to Skin
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 498a2eaafaa74880
 **Code**: https://github.com/albertan017/LLM4Decompile  
 **Area**: Code Intelligence / Binary Decompilation  
 **Keywords**: Binary Decompilation, Code LLMs, Structure Recovery, Identifier Naming, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/](https://en.papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/)  
 
 ## TL;DR
 SK2Decompile decomposes binary decompilation into a two-phase LLM pipeline: "first recovering a compilable program skeleton, then restoring semantic identifiers." It utilizes reinforcement learning with compiler feedback and semantic similarity rewards, respectively, to simultaneously enhance the executability and readability of decompiled code.

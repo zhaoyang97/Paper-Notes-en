@@ -14,6 +14,9 @@ content_hash: 0962385617a85814
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/cans_capability-preserving_neuron_steering_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/cans_capability-preserving_neuron_steering_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CANS: Capability-Preserving Neuron Steering for Large Language Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=rWRwzoXjHw](https://openreview.net/forum?id=rWRwzoXjHw)  
 **Code**: [https://github.com/Eric-Arya/CANS-Steer](https://github.com/Eric-Arya/CANS-Steer)  
 **Area**: Interpretability  
-**Keywords**: Activation Steering, Neuron Intervention, Capability Preservation, Fisher Information Matrix, LLM Controllability
+**Keywords**: Activation Steering, Neuron Intervention, Capability Preservation, Fisher Information Matrix, LLM Controllability  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/cans_capability-preserving_neuron_steering_for_large_language_models/](https://en.papernotes.org/ICLR2027/interpretability/cans_capability-preserving_neuron_steering_for_large_language_models/)  
 
 ## TL;DR
 CANS introduces a training-free neuron-level activation steering framework that pairs first-order target-span log-probability gradients with a diagonal Fisher approximation of general-corpus KL divergence, yielding closed-form adaptive scaling coefficients folded into FFN down-projection weights for zero-overhead cross-domain behavioral control.

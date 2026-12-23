@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 01d08b289e6befca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Deep Learning via Implicit Regularization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WsN88Ns0i6](https://openreview.net/forum?id=WsN88Ns0i6)  
 **Code**: https://github.com/inferno-ml/inferno  
 **Area**: Learning Theory / Bayesian Deep Learning  
-**Keywords**: Implicit Regularization, SGD Implicit Bias, Variational Inference, 2-Wasserstein, Uncertainty Quantification
+**Keywords**: Implicit Regularization, SGD Implicit Bias, Variational Inference, 2-Wasserstein, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/](https://en.papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/)  
 
 ## TL;DR
 This paper proposes Implicit Bias VI (IBVI): when training a variational distribution over weights, it **directly discards the KL regularization term** in the ELBO, relying solely on SGD's implicit bias to "select" the distribution. It rigorously proves that in overparameterized linear models, this implicit bias is equivalent to generalized variational inference regularized by the **2-Wasserstein distance** (rather than KL). This approach preserves the generalization capabilities of standard neural networks while providing well-calibrated uncertainty for free, with almost no additional computational overhead.

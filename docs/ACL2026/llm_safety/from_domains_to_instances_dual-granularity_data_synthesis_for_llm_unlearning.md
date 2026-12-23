@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fcfc8d8ceab4d6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/from_domains_to_instances_dual-granularity_data_synthesis_for_llm_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/from_domains_to_instances_dual-granularity_data_synthesis_for_llm_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Domains to Instances: Dual-Granularity Data Synthesis for LLM Unlearning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.04278](https://arxiv.org/abs/2601.04278)  
 **Code**: [GitHub](https://github.com/XiaoyuXU1/Biforget)  
 **Area**: LLM Evaluation  
-**Keywords**: Machine Unlearning, Unlearning Data Synthesis, Domain-level Unlearning, Instance-level Unlearning, Adversarial Probing
+**Keywords**: Machine Unlearning, Unlearning Data Synthesis, Domain-level Unlearning, Instance-level Unlearning, Adversarial Probing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/from_domains_to_instances_dual-granularity_data_synthesis_for_llm_unlearning/](https://en.papernotes.org/ACL2026/llm_safety/from_domains_to_instances_dual-granularity_data_synthesis_for_llm_unlearning/)  
 
 ## TL;DR
 

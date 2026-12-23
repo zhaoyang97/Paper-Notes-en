@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a32a5a10b147db17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Message Embedding via Attention Flow-Based Steganography
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.16414](https://arxiv.org/abs/2405.16414)  
 **Code**: To be confirmed  
 **Area**: Image Steganography  
-**Keywords**: Message embedding, Normalizing flows, Attention mechanism, QR codes, Robust steganography
+**Keywords**: Message embedding, Normalizing flows, Attention mechanism, QR codes, Robust steganography  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/](https://en.papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/)  
 
 ## TL;DR
 

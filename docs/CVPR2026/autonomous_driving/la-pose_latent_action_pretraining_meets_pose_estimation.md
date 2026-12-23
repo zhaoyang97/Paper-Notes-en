@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f41a32ccac34fa79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LA-Pose: Latent Action Pretraining Meets Pose Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_LA-Pose_Latent_Action_Pretraining_Meets_Pose_Estimation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Autonomous Driving / Camera Pose Estimation  
-**Keywords**: Self-supervised pretraining, latent action, inverse dynamics, camera pose, ego-motion
+**Keywords**: Self-supervised pretraining, latent action, inverse dynamics, camera pose, ego-motion  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/](https://en.papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/)  
 
 ## TL;DR
 LA-Pose repurposes the Genie-style "inverse dynamics latent action"—originally used to drive world models or robotic policies—as input features for camera pose estimation. By performing self-supervised pretraining on 10 million unlabeled driving videos to learn latent actions, followed by post-training a lightweight pose head on a minimal amount of 3D-annotated data, the method achieves over 10% higher pose accuracy than feed-forward SOTAs like VGGT on Waymo/PandaSet while using orders of magnitude less labeled data.

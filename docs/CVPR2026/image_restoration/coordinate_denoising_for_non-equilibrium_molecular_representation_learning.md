@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 378e516f33cd0a75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/coordinate_denoising_for_non-equilibrium_molecular_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/coordinate_denoising_for_non-equilibrium_molecular_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coordinate Denoising for Non-Equilibrium Molecular Representation Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 378e516f33cd0a75
 **Code**: None  
 **Area**: Molecular Representation Learning / Computational Chemistry  
 **Keywords**: Coordinate Denoising, Non-Equilibrium Molecules, Force Field Learning, Finite Difference, Auxiliary Task  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/coordinate_denoising_for_non-equilibrium_molecular_representation_learning/](https://en.papernotes.org/CVPR2026/image_restoration/coordinate_denoising_for_non-equilibrium_molecular_representation_learning/)  
 
 ## TL;DR
 Addressing the flaw that the conclusion "coordinate denoising is equivalent to force field learning" only holds in equilibrium, this paper derives a denoising target NDeM valid for any conformation using second-order finite differences of the potential energy surface. This is implemented as a plug-and-play auxiliary task without pre-training, consistently improving force prediction accuracy for various equivariant GNNs on MD17, QM9, and OC20.

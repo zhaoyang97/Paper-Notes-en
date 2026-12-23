@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2357bf3181c3496
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Internal Planning in Language Models: Characterizing Horizon and Branch Awareness
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25260](https://arxiv.org/abs/2509.25260)  
 **Code**: Available (included in supplementary materials)  
 **Area**: Interpretability  
-**Keywords**: Language Model Planning, Mutual Information, VQ-VAE, Horizon Awareness, Branch Awareness
+**Keywords**: Language Model Planning, Mutual Information, VQ-VAE, Horizon Awareness, Branch Awareness  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/](https://en.papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/)  
 
 ## TL;DR
 Proposed an information-theoretic framework based on VQ-VAE to analyze the internal planning behavior of language models. It was found that planning horizons are task-dependent, models implicitly retain information about unselected correct paths, and next-token decisions primarily rely on recent computations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fe22918d4ffbc97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/pixel_motion_diffusion_is_what_we_need_for_robot_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/pixel_motion_diffusion_is_what_we_need_for_robot_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel Motion Diffusion Is What We Need for Robot Control
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.22652](https://arxiv.org/abs/2509.22652)  
 **Code**: [Available](https://eronguyen.github.io/DAWN)  
 **Area**: Image Generation  
-**Keywords**: Pixel motion diffusion, robot control, Vision-Language-Action, optical flow representation, hierarchical diffusion policy
+**Keywords**: Pixel motion diffusion, robot control, Vision-Language-Action, optical flow representation, hierarchical diffusion policy  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/pixel_motion_diffusion_is_what_we_need_for_robot_control/](https://en.papernotes.org/CVPR2026/image_generation/pixel_motion_diffusion_is_what_we_need_for_robot_control/)  
 
 ## TL;DR
 

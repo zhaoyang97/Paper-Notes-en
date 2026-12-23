@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 718828f1bad3c819
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Branching Flows: Discrete, Continuous, and Manifold Flow Matching with Splits and Deletions
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.09465](https://arxiv.org/abs/2511.09465)  
 **Code**: [https://github.com/MurrellGroup/Onion.jl](https://github.com/MurrellGroup/Onion.jl)  
 **Area**: Computational Biology  
-**Keywords**: Flow Matching, Variable-length Generation, Branching Processes, Protein Backbone Design, Molecule Generation
+**Keywords**: Flow Matching, Variable-length Generation, Branching Processes, Protein Backbone Design, Molecule Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/](https://en.papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/)  
 
 ## TL;DR
 Branching Flows introduces a generative framework based on Generator Matching that transports probability paths over forests of binary trees with learned splitting and deletion rates, enabling variable-length discrete, continuous, and manifold generation while solving the unknown-length infix sampling challenge in antibody and protein design.

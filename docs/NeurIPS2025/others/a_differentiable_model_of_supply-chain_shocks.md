@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e93534a8d37e41c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/a_differentiable_model_of_supply-chain_shocks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/a_differentiable_model_of_supply-chain_shocks/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Differentiable Model of Supply-Chain Shocks
 
 **Conference**: NeurIPS 2025 (Workshop: Differentiable Systems and Scientific ML)
 **arXiv**: [2511.05231](https://arxiv.org/abs/2511.05231)  
 **Code**: None  
 **Area**: Other
-**Keywords**: supply chain, differentiable simulation, agent-based model, JAX, GPU acceleration, variational inference
+**Keywords**: supply chain, differentiable simulation, agent-based model, JAX, GPU acceleration, variational inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/a_differentiable_model_of_supply-chain_shocks/](https://en.papernotes.org/NeurIPS2025/others/a_differentiable_model_of_supply-chain_shocks/)  
 
 ## TL;DR
 A JAX-based differentiable Agent-Based Model (ABM) of supply chains (~1,000 firms) that combines GPU parallelization and automatic differentiation to achieve Bayesian parameter calibration three orders of magnitude faster than conventional ABC, paving the way for shock-propagation modeling in global supply-chain networks.

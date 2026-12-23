@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2a2673ec8847d14f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Formalization via Conceptual Retrieval-Augmented LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2a2673ec8847d14f
 **Code**: [https://github.com/kahvia0526/CRAMF](https://github.com/kahvia0526/CRAMF)  
 **Area**: Information Retrieval / Autoformalization / Retrieval-Augmented Generation  
 **Keywords**: Autoformalization, RAG, Lean 4, Mathlib, Mathematical Concept Retrieval, Conceptual Polymorphism  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/](https://en.papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/)  
 
 ## TL;DR
 CRAMF automatically constructs a "concept–definition" knowledge base from Mathlib4, utilizing query augmentation, dual-channel hybrid retrieval, and reranking to provide precise formal definitions for LLM-based autoformalizers. It serves as a plug-and-play plugin that improves translation accuracy by an average of 29.9% relative gain, reaching up to 62.1%.

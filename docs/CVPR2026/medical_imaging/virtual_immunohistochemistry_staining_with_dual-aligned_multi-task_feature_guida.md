@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: efbd1ec9cf64485d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/virtual_immunohistochemistry_staining_with_dual-aligned_multi-task_feature_guida/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/virtual_immunohistochemistry_staining_with_dual-aligned_multi-task_feature_guida/) for clean math rendering, diagrams, and cross-venue search.
+
 # Virtual Immunohistochemistry Staining with Dual-Aligned Multi-Task Feature Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Virtual_Immunohistochemistry_Staining_with_Dual-Aligned_Multi-Task_Feature_Guidance_CVPR_2026_paper.html)  
 **Code**: https://github.com/U-RBook/VSMT  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/virtual_immunohistochemistry_staining_with_dual-aligned_multi-task_feature_guida/](https://en.papernotes.org/CVPR2026/medical_imaging/virtual_immunohistochemistry_staining_with_dual-aligned_multi-task_feature_guida/)  
 
 **Area**: Medical Imaging / Virtual Staining / Image Generation  
 **Keywords**: Virtual Immunohistochemistry Staining, Multi-Task Feature Guidance, Spatial Alignment, Task-Gap Alignment, Contrastive Learning

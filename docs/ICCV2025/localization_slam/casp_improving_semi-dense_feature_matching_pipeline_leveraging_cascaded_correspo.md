@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cfbe29169159180
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/) for clean math rendering, diagrams, and cross-venue search.
+
 # CasP: Improving Semi-Dense Feature Matching Pipeline Leveraging Cascaded Correspondence Priors for Guidance
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.17312](https://arxiv.org/abs/2507.17312)  
 **Code**: [GitHub](https://github.com/pq-chen/CasP)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Feature Matching, Cascaded Matching, Semi-Dense, Efficiency, Cross-Domain Generalization
+**Keywords**: Feature Matching, Cascaded Matching, Semi-Dense, Efficiency, Cross-Domain Generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/](https://en.papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/)  
 
 ## TL;DR
 

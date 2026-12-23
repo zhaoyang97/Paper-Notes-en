@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cd889ff542e07e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/interpreting_resnet-based_clip_via_neuron-attention_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/interpreting_resnet-based_clip_via_neuron-attention_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpreting ResNet-based CLIP via Neuron-Attention Decomposition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19943](https://arxiv.org/abs/2509.19943)  
 **Code**: None  
 **Area**: Segmentation
-**Keywords**: CLIP interpretability, neuron-attention decomposition, semantic segmentation, ResNet, mechanistic interpretability
+**Keywords**: CLIP interpretability, neuron-attention decomposition, semantic segmentation, ResNet, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/interpreting_resnet-based_clip_via_neuron-attention_decomposition/](https://en.papernotes.org/NeurIPS2025/segmentation/interpreting_resnet-based_clip_via_neuron-attention_decomposition/)  
 
 ## TL;DR
 

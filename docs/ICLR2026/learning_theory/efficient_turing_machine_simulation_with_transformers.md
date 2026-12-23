@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 68283ad7e6fcd0b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Turing Machine Simulation with Transformers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 68283ad7e6fcd0b5
 **Code**: None (Pure theoretical paper)  
 **Area**: Learning Theory / Transformer Expressivity  
 **Keywords**: Turing Completeness, Chain-of-Thought, Constant-bit Transformer, Sparse Attention, Multi-queue Turing Machine  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/](https://en.papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/)  
 
 ## TL;DR
 This paper demonstrates that constant-bit Transformers can simulate any multi-tape Turing Machine (TM) within an optimal $O(s(n))$ context window, utilizing only $O(s(n)^c)$ Chain-of-Thought (CoT) steps per TM step (where $c$ can be arbitrarily small). This effectively eliminates the $\Omega(s(n))$ overhead per step inherent in prior constructions and suggests that sparse attention with fixed geometric offsets is sufficient to support efficient universal computation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3ba827d9e07c5e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Multiview Relighting for 3D Reconstruction under Extreme Illumination Variation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15211](https://arxiv.org/abs/2412.15211)  
 **Code**: [https://relight-to-reconstruct.github.io/](https://relight-to-reconstruct.github.io/) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multiview Relighting, 3D Reconstruction, Diffusion Models, Extreme Illumination Variation, NeRF
+**Keywords**: Multiview Relighting, 3D Reconstruction, Diffusion Models, Extreme Illumination Variation, NeRF  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/](https://en.papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/)  
 
 ## TL;DR
 This paper proposes using a multiview relighting diffusion model to first unify images captured under different illumination conditions into a reference lighting condition, and then reconstruct the 3D representation using a robust NeRF model with "shading embedding". It achieves high-fidelity appearance reconstruction under extreme illumination variations, significantly outperforming existing methods, especially in recovering specular/highlight effects.

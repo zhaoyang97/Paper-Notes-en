@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10baaf70fe821af6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lipschitz Optimization for Formal Verification of Homographies
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.23203](https://arxiv.org/abs/2605.23203)  
 **Code**: https://github.com/jeangud/homography-verification (Available)  
 **Area**: Autonomous Driving / Formal Verification of Neural Networks  
-**Keywords**: Formal Verification, Homography, Lipschitz Optimization, Camera Pose Robustness, Piecewise Linear Bounds
+**Keywords**: Formal Verification, Homography, Lipschitz Optimization, Camera Pose Robustness, Piecewise Linear Bounds  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/](https://en.papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/)  
 
 ## TL;DR
 By formulating "camera 6-DOF pose perturbation → pixel values" as a closed-form homography and extending the piecewise linear + Lipschitz optimization bounds of Batten et al. from affine to non-affine projective transformations, this work performs the **first** formal verification of "camera motion robustness" for neural networks. Compared to prior work, it achieves up to 89% speedup and 7% tighter bounds, while revealing systematic vulnerabilities to 3D perspective perturbations in VNN-COMP networks and runway visibility classifiers.

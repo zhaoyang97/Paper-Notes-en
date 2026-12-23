@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0d5bca20e6adfc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/zero-shot_adaptation_of_parameter-efficient_fine-tuning_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/zero-shot_adaptation_of_parameter-efficient_fine-tuning_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Adaptation of Parameter-Efficient Fine-Tuning in Diffusion Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.04244](https://arxiv.org/abs/2506.04244)  
 **Code**: None  
 **Area**: Diffusion Models / Model Compression  
-**Keywords**: LoRA Migration, Zero-Shot Adaptation, Subspace Projection, Parameter-Efficient Fine-Tuning, Diffusion Models
+**Keywords**: LoRA Migration, Zero-Shot Adaptation, Subspace Projection, Parameter-Efficient Fine-Tuning, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/zero-shot_adaptation_of_parameter-efficient_fine-tuning_in_diffusion_models/](https://en.papernotes.org/ICML2025/image_generation/zero-shot_adaptation_of_parameter-efficient_fine-tuning_in_diffusion_models/)  
 
 ## TL;DR
 ProLoRA is proposed, a training-free closed-form LoRA cross-model migration method. By decomposing and projecting the source LoRA onto the subspace and null space of the source model weights, and then re-projecting them onto the corresponding spaces of the target model, lossless transfer of style, concept, and acceleration LoRAs across different diffusion models is achieved.

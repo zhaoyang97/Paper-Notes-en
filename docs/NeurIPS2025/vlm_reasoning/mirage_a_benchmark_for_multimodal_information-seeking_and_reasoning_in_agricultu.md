@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f94d661348b96607
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/mirage_a_benchmark_for_multimodal_information-seeking_and_reasoning_in_agricultu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/mirage_a_benchmark_for_multimodal_information-seeking_and_reasoning_in_agricultu/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRAGE: A Benchmark for Multimodal Information-Seeking and Reasoning in Agriculture
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.20100](https://arxiv.org/abs/2506.20100)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: benchmark, multimodal, VLM, agriculture, visual grounding, multi-turn dialogue
+**Keywords**: benchmark, multimodal, VLM, agriculture, visual grounding, multi-turn dialogue  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/mirage_a_benchmark_for_multimodal_information-seeking_and_reasoning_in_agricultu/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/mirage_a_benchmark_for_multimodal_information-seeking_and_reasoning_in_agricultu/)  
 
 ## TL;DR
 MIRAGE is the first multimodal benchmark constructed from real agricultural expert consultation dialogues (35,000+), evaluating vision-language models on domain-level entity identification, causal reasoning, and clarify-or-respond decision-making. It reveals a severe challenge in which even GPT-4.1 achieves only 43.9% identification accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c861a969eb809ccf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/unsupervised_motion-compensated_decomposition_for_cardiac_mri_reconstruction_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/unsupervised_motion-compensated_decomposition_for_cardiac_mri_reconstruction_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Motion-Compensated Decomposition for Cardiac MRI Reconstruction via Neural Representation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11436](https://arxiv.org/abs/2511.11436)  
 **Code**: [MoCo-INR](https://github.com/MeijiTian/MoCo-INR)  
 **Area**: Medical Imaging
-**Keywords**: Cardiac MRI reconstruction, motion compensation, implicit neural representation, unsupervised learning, undersampled reconstruction
+**Keywords**: Cardiac MRI reconstruction, motion compensation, implicit neural representation, unsupervised learning, undersampled reconstruction  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/unsupervised_motion-compensated_decomposition_for_cardiac_mri_reconstruction_via/](https://en.papernotes.org/AAAI2026/medical_imaging/unsupervised_motion-compensated_decomposition_for_cardiac_mri_reconstruction_via/)  
 
 ## TL;DR
 

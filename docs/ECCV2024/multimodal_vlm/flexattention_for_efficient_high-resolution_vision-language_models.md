@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 468ae628a0c968fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexAttention for Efficient High-Resolution Vision-Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.20228](https://arxiv.org/abs/2407.20228)  
 **Code**: [https://vis-www.cs.umass.edu/flexattention](https://vis-www.cs.umass.edu/flexattention)  
 **Area**: Multimodal VLM  
-**Keywords**: High-Resolution VLM, Attention Mechanism, Dynamic Token Selection, Hierarchical Self-Attention, Computational Efficiency
+**Keywords**: High-Resolution VLM, Attention Mechanism, Dynamic Token Selection, Hierarchical Self-Attention, Computational Efficiency  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/](https://en.papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/)  
 
 ## TL;DR
 

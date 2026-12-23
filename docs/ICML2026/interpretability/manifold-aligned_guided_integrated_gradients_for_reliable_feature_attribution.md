@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b71dcf73256cd6a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Manifold-Aligned Guided Integrated Gradients for Reliable Feature Attribution
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02167](https://arxiv.org/abs/2605.02167)  
 **Code**: https://github.com/leekwoon/ma-gig (Yes)  
 **Area**: Interpretability / Feature Attribution / Integrated Gradients  
-**Keywords**: integrated gradients, guided IG, data manifold, VAE, path methods
+**Keywords**: integrated gradients, guided IG, data manifold, VAE, path methods  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/](https://en.papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/)  
 
 ## TL;DR
 This paper proposes MA-GIG: moving the "feature selection based on low gradient magnitude" strategy of Guided IG from pixel space to the latent space of a pre-trained VAE. By utilizing the decoder Jacobian to map axis-aligned updates in the latent space to updates in the tangent space of the data manifold, the method avoids high-gradient noise regions while ensuring the integration path remains close to the true data manifold, resulting in more reliable attributions.

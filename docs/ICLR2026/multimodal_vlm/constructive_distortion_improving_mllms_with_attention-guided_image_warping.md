@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a646672db80b39e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constructive Distortion: Improving MLLMs with Attention-Guided Image Warping
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.09741](https://arxiv.org/abs/2510.09741)  
 **Code**: [Project Page](https://dwipddalal.github.io/Attwarp/)  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM, image warping, attention-guided, fine-grained perception, test-time intervention
+**Keywords**: MLLM, image warping, attention-guided, fine-grained perception, test-time intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/](https://en.papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/)  
 
 ## TL;DR
 AttWarp is proposed as a plug-and-play test-time image warping method that utilizes the cross-modal attention maps of an MLLM to perform rectangular grid resampling. By expanding high-attention regions and compressing low-attention ones, it consistently improves accuracy, enhances compositional reasoning, and reduces hallucinations across 5 benchmarks and 4 MLLMs.

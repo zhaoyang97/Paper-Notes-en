@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85502650f445d8d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # GENIUS: A Generative Framework for Universal Multimodal Search
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19868](https://arxiv.org/abs/2503.19868)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Generative Retrieval, Multimodal Search, Modal-Decoupled Quantization, Residual Quantization, Universal Retrieval
+**Keywords**: Generative Retrieval, Multimodal Search, Modal-Decoupled Quantization, Residual Quantization, Universal Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/](https://en.papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/)  
 
 ## TL;DR
 The first universal generative multimodal retrieval framework, which encodes multimodal data into discrete IDs through modal-decoupled semantic quantization and utilizes an autoregressive decoder to directly generate target IDs from queries. It outperforms preceding generative methods by over 25 points on Flickr30K Text-to-Image retrieval, while reducing storage overhead by 99% compared to CLIP.

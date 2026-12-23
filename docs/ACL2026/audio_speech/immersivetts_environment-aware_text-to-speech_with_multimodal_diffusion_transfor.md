@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 419368720b7492d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImmersiveTTS: Environment-Aware Text-to-Speech with Multimodal Diffusion Transformer and Domain-Specific Representation Alignment
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 419368720b7492d1
 **Code**: https://jjunak-yun.github.io/ImmersiveTTS  
 **Area**: Speech Synthesis / Environment-Aware TTS  
 **Keywords**: Environment-aware speech synthesis, multimodal diffusion Transformer, flow matching, representation alignment, audio generation  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/](https://en.papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/)  
 
 ## TL;DR
 ImmersiveTTS utilizes a dual-stream MM-DiT to simultaneously model transcript content and environmental descriptions, stabilized by dual-teacher representation alignment with WavLM and ATST-Frame, enhancing speech naturalness, intelligibility, and speech-environment fusion quality in background-noise TTS.

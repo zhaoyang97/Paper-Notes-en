@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac677d9ff8febbfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/reinforcement_learning/navq_learning_a_q-model_for_foresighted_vision-and-language_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/reinforcement_learning/navq_learning_a_q-model_for_foresighted_vision-and-language_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # NavQ: Learning a Q-Model for Foresighted Vision-and-Language Navigation
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.16457](https://arxiv.org/abs/2510.16457)  
 **Code**: [https://github.com/woyut/NavQ_ICCV25](https://github.com/woyut/NavQ_ICCV25)  
 **Area**: Reinforcement Learning / Vision-and-Language Navigation
-**Keywords**: Vision-and-Language Navigation, Q-learning, Foresighted Decision-Making, A* Search, Self-Supervised Pretraining
+**Keywords**: Vision-and-Language Navigation, Q-learning, Foresighted Decision-Making, A* Search, Self-Supervised Pretraining  
+**Web**: [https://en.papernotes.org/ICCV2025/reinforcement_learning/navq_learning_a_q-model_for_foresighted_vision-and-language_navigation/](https://en.papernotes.org/ICCV2025/reinforcement_learning/navq_learning_a_q-model_for_foresighted_vision-and-language_navigation/)  
 
 ## TL;DR
 

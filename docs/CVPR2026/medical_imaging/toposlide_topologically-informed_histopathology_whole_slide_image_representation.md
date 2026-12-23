@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 689ef7ca86bc571d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/toposlide_topologically-informed_histopathology_whole_slide_image_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/toposlide_topologically-informed_histopathology_whole_slide_image_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TopoSlide: Topologically-Informed Histopathology Whole Slide Image Representation Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Abousamra_TopoSlide_Topologically-Informed_Histopathology_Whole_Slide_Image_Representation_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/plevritis-lab/TopoSlide  
 **Area**: Medical Imaging / Self-Supervised Representation Learning  
-**Keywords**: Whole Slide Images, Persistent Homology, Topological Data Analysis, Self-supervised, Pathology Foundation Models
+**Keywords**: Whole Slide Images, Persistent Homology, Topological Data Analysis, Self-supervised, Pathology Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/toposlide_topologically-informed_histopathology_whole_slide_image_representation/](https://en.papernotes.org/CVPR2026/medical_imaging/toposlide_topologically-informed_histopathology_whole_slide_image_representation/)  
 
 ## TL;DR
 TopoSlide incorporates the diagnostic logic of pathologists—"observing local tissues first, then analyzing global spatial arrangement"—into a self-supervised objective. It first clusters millions of patches into histological clusters, then encodes the spatial arrangement of each cluster into topological descriptors using persistent homology. Finally, a ViT is trained to infer these topologies from slide-level representations under a conditional multi-task objective. Trained on only a few hundred slides, TopoSlide outperforms foundation models trained on hundreds of thousands of slides by up to ~15% in Macro F1 for histological pattern retrieval.

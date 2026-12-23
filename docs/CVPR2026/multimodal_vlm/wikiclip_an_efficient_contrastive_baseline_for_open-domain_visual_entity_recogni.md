@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7478cf837417c81e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/) for clean math rendering, diagrams, and cross-venue search.
+
 # WikiCLIP: An Efficient Contrastive Baseline for Open-domain Visual Entity Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ning_WikiCLIP_An_Efficient_Contrastive_Baseline_for_Open-domain_Visual_Entity_Recognition_CVPR_2026_paper.html)  
 **Code**: https://github.com/WikiCLIP (Project page, available)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Entity Recognition, Contrastive Learning, CLIP, LLM Knowledge Representation, Hard Negatives
+**Keywords**: Visual Entity Recognition, Contrastive Learning, CLIP, LLM Knowledge Representation, Hard Negatives  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/](https://en.papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/)  
 
 ## TL;DR
 WikiCLIP revives the contrastive learning paradigm for open-domain Visual Entity Recognition (VER), which has recently been overshadowed by generative methods. It utilizes an LLM to encode Wikipedia text as knowledge representations and employs visual features at the patch level to filter out irrelevant text, resulting in "knowledge-aware entity vectors." Combined with synthetic hard negatives, it outperforms the 13B generative SOTA (AutoVER) by 3.4 points on OVEN unseen entities while being nearly 100 times faster during inference.

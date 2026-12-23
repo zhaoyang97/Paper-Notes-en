@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0acba3fe6ac5a2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Occlusion-Aware Seamless Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.02182](https://arxiv.org/abs/2407.02182)  
 **Code**: [https://github.com/yihong-97/OASS](https://github.com/yihong-97/OASS)  
 **Area**: Image Segmentation  
-**Keywords**: Panoramic Segmentation, Occlusion-Aware, Seamless Segmentation, Unsupervised Domain Adaptation, Amodal Segmentation
+**Keywords**: Panoramic Segmentation, Occlusion-Aware, Seamless Segmentation, Unsupervised Domain Adaptation, Amodal Segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/)  
 
 ## TL;DR
 

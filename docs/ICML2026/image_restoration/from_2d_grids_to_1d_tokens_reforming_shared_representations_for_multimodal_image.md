@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fa38c1d3b07ac09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/from_2d_grids_to_1d_tokens_reforming_shared_representations_for_multimodal_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/from_2d_grids_to_1d_tokens_reforming_shared_representations_for_multimodal_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # From 2D Grids to 1D Tokens: Reforming Shared Representations for Multimodal Image Fusion
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.12303](https://arxiv.org/abs/2606.12303)  
 **Code**: https://zju-xyc.github.io/1D-Fusion-Project-Page/ (Project Page)  
 **Area**: Image Fusion / Low-level Vision  
-**Keywords**: Multimodal image fusion, 1D token, selective token editing, global/local decoupling, infrared-visible fusion
+**Keywords**: Multimodal image fusion, 1D token, selective token editing, global/local decoupling, infrared-visible fusion  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/from_2d_grids_to_1d_tokens_reforming_shared_representations_for_multimodal_image/](https://en.papernotes.org/ICML2026/image_restoration/from_2d_grids_to_1d_tokens_reforming_shared_representations_for_multimodal_image/)  
 
 ## TL;DR
 Multimodal image fusion has long relied on shared representations in 2D feature grids, leading to the entanglement of global appearance (brightness/contrast/tone) and local details, making them difficult to regulate independently. This paper moves "global appearance" into the compact token space of a frozen 1D tokenizer (TiTok-32). By employing "Selective Token Editing (STE)" to modify only a few token-channel entries, the method regulates global consistency while preserving a 2D pathway for detail recovery, achieving comprehensive SOTA results across four benchmarks.

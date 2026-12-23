@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: aed1530c30722a4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/) for clean math rendering, diagrams, and cross-venue search.
+
 # AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.07648](https://arxiv.org/abs/2603.07648)  
 **Institutions**: Sun Yat-sen University, Peng Cheng Laboratory, Yinwang Intelligent
 **Area**: Robotic Manipulation / Vision-Language-Action Models  
-**Keywords**: VLA, Atomic Skills, Mixture-of-Experts, Continual Learning, Task Planning, Skill Routing
+**Keywords**: VLA, Atomic Skills, Mixture-of-Experts, Continual Learning, Task Planning, Skill Routing  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/](https://en.papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/)  
 
 ## TL;DR
 

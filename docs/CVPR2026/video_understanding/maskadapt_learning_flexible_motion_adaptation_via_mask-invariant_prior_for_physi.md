@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41b89037270a3a25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/maskadapt_learning_flexible_motion_adaptation_via_mask-invariant_prior_for_physi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/maskadapt_learning_flexible_motion_adaptation_via_mask-invariant_prior_for_physi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskAdapt: Learning Flexible Motion Adaptation via Mask-Invariant Prior for Physics-Based Characters
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29272](https://arxiv.org/abs/2603.29272)  
 **Code**: None  
 **Area**: Video Understanding / Physics-based Character Control  
-**Keywords**: Physics simulation, motion adaptation, residual learning, body part masking, humanoid control
+**Keywords**: Physics simulation, motion adaptation, residual learning, body part masking, humanoid control  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/maskadapt_learning_flexible_motion_adaptation_via_mask-invariant_prior_for_physi/](https://en.papernotes.org/CVPR2026/video_understanding/maskadapt_learning_flexible_motion_adaptation_via_mask-invariant_prior_for_physi/)  
 
 ## TL;DR
 

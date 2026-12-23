@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d019219efb77fb23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Modal Emotion Transfer for Emotion Editing in Talking Face Video
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.07786](https://arxiv.org/abs/2604.07786)  
 **Code**: [https://chanhyeok-choi.github.io/C-MET/](https://chanhyeok-choi.github.io/C-MET/)  
 **Area**: Image Generation / Talking Face  
-**Keywords**: Emotion editing, cross-modal transfer, talking face generation, emotion semantic vector, expanded emotions
+**Keywords**: Emotion editing, cross-modal transfer, talking face generation, emotion semantic vector, expanded emotions  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/](https://en.papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/)  
 
 ## TL;DR
 Ours proposes C-MET (Cross-Modal Emotion Transfer), which models the mapping of emotion semantic vectors between speech and facial expression spaces. It achieves speech-driven generation of extended emotions (e.g., sarcasm, charm) in talking face videos for the first time, with emotion accuracy exceeding SOTA by 14%.

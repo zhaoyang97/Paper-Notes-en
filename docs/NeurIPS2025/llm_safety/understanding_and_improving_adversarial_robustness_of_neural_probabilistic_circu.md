@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed5d677c2857ba3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Improving Adversarial Robustness of Neural Probabilistic Circuits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20549](https://arxiv.org/abs/2509.20549)  
 **Code**: [https://github.com/uiuctml/RNPC](https://github.com/uiuctml/RNPC)  
 **Area**: Safety  
-**Keywords**: Concept Bottleneck Models, Probabilistic Circuits, Adversarial Robustness, Class-wise Reasoning, Interpretability
+**Keywords**: Concept Bottleneck Models, Probabilistic Circuits, Adversarial Robustness, Class-wise Reasoning, Interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/](https://en.papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1181176edf8dabf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/robust_adaptive_multi-step_predictive_shielding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/robust_adaptive_multi-step_predictive_shielding/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAMPS: Robust Adaptive Multi-step Predictive Shield
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 1181176edf8dabf1
 **Paper**: [Project Homepage](https://ambadkar.com/ramps)  
 **Code**: None  
 **Area**: Reinforcement Learning / Safe RL / Control Barrier Functions  
-**Keywords**: Safe Exploration, Model Predictive Shielding, Control Barrier Functions, Koopman Operator, High-dimensional Control
+**Keywords**: Safe Exploration, Model Predictive Shielding, Control Barrier Functions, Koopman Operator, High-dimensional Control  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/robust_adaptive_multi-step_predictive_shielding/](https://en.papernotes.org/ICLR2026/reinforcement_learning/robust_adaptive_multi-step_predictive_shielding/)  
 
 ## TL;DR
 RAMPS employs a globally learned **linear** dynamics model (linear regression or deep Koopman operator) paired with a **robust multi-step Control Barrier Function (CBF)** shield. It scales formal shielding techniques—previously limited to systems with a dozen dimensions—to a 348-dimensional legged locomotion task, reducing safety violations by up to 90% during training while maintaining competitive task rewards.

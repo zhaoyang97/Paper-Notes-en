@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f9cda287fc78f88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/) for clean math rendering, diagrams, and cross-venue search.
+
 # LimiX-2M: Mitigating Low-Rank Collapse and Attention Bottlenecks in Tabular Foundation Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 8f9cda287fc78f88
 **Code**: https://github.com/limix-ldm-ai/LimiX  
 **Area**: Tabular Foundation Models / Transformer Architecture / Numerical Embedding  
 **Keywords**: Tabular Foundation Models, RBF Embedding, Low-Rank Collapse, Bidirectional Attention, Tabular ICL  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/](https://en.papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/)  
 
 ## TL;DR
 Addressing two major pathologies in tabular foundation models like TabPFN-v2—severe low-rank collapse in shallow layers and the negligible contribution of sample-attention in the final layer to prediction signals—the authors propose using Radial Basis Functions to expand each scalar into a set of local responses (RaBEL) to unlock degrees of freedom in the "value direction." Furthermore, the bidirectional attention blocks are rearranged from F→S→N to S→N→F to ensure all attention paths flow into the readout. With only 2M parameters, this model consistently outperforms the 7M TabPFN-v2 and 27M TabICL across mainstream tabular benchmarks.

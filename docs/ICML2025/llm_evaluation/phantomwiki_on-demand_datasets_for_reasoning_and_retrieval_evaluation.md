@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94a691688d03a55a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/phantomwiki_on-demand_datasets_for_reasoning_and_retrieval_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/phantomwiki_on-demand_datasets_for_reasoning_and_retrieval_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhantomWiki: On-Demand Datasets for Reasoning and Retrieval Evaluation
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.20377](https://arxiv.org/abs/2502.20377)  
 **Code**: [github.com/kilian-group/phantom-wiki](https://github.com/kilian-group/phantom-wiki)  
 **Area**: LLM Evaluation  
-**Keywords**: benchmark, reasoning evaluation, retrieval evaluation, synthetic data, data contamination
+**Keywords**: benchmark, reasoning evaluation, retrieval evaluation, synthetic data, data contamination  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/phantomwiki_on-demand_datasets_for_reasoning_and_retrieval_evaluation/](https://en.papernotes.org/ICML2025/llm_evaluation/phantomwiki_on-demand_datasets_for_reasoning_and_retrieval_evaluation/)  
 
 ## TL;DR
 

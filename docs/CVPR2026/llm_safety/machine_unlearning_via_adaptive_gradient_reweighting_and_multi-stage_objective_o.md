@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ec01eb6dfdcd77e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Machine Unlearning via Adaptive Gradient Reweighting and Multi-stage Objective Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Machine_Unlearning_via_Adaptive_Gradient_Reweighting_and_Multi-stage_Objective_Optimization_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Machine Unlearning / AI Security & Privacy  
-**Keywords**: Machine Unlearning, Adaptive Gradient Reweighting, Multi-objective Optimization, Gradient Conflict, Forgetting-Retaining Trade-off
+**Keywords**: Machine Unlearning, Adaptive Gradient Reweighting, Multi-objective Optimization, Gradient Conflict, Forgetting-Retaining Trade-off  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/](https://en.papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/)  
 
 ## TL;DR
 To address the issues of "uniform treatment of all samples/categories" and "gradient conflicts between forgetting and retaining objectives" in machine unlearning, this paper proposes **Adaptive Gradient Reweighting** (weighting based on sample memory depth/category vulnerability) combined with **Three-stage Objective Optimization** (direction rectification → temporal smoothing → adaptive combination). On CIFAR-10/100 and Tiny-ImageNet, the Avg Gap for random forgetting is reduced from the SOTA 0.85 to 0.19.

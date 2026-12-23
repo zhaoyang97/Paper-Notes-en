@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 345a506a9a165b12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/beyond_sequences_two-dimensional_representation_and_dependency_encoding_for_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/beyond_sequences_two-dimensional_representation_and_dependency_encoding_for_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Sequences: Two-dimensional Representation and Dependency Encoding for Code Generation
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: Code Generation, Two-dimensional Representation, Dependency Encoding, Abstract Syntax Tree, Structured Code Representation
+**Keywords**: Code Generation, Two-dimensional Representation, Dependency Encoding, Abstract Syntax Tree, Structured Code Representation  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/beyond_sequences_two-dimensional_representation_and_dependency_encoding_for_code/](https://en.papernotes.org/ACL2025/code_intelligence/beyond_sequences_two-dimensional_representation_and_dependency_encoding_for_code/)  
 
 ## TL;DR
 This paper proposes a two-dimensional code representation that moves beyond traditional one-dimensional sequence representations. By explicitly encoding the structural dependency relationships of code (such as syntax tree structures and variable dependencies), it significantly improves the accuracy and structural correctness of code generation.

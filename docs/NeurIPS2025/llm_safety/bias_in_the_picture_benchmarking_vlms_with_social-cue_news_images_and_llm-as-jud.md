@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bbac866aafe54f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias in the Picture: Benchmarking VLMs with Social-Cue News Images and LLM-as-Judge Assessment
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.19659](https://arxiv.org/abs/2509.19659)  
 **Code**: None (The paper promises to open-source prompts / rubric / code, but no specific repository address is provided in the main text; ⚠️ subject to the original text)  
 **Area**: AI Safety / Multimodal VLM  
-**Keywords**: Social Bias, Vision-Language Models, Benchmarking, LLM-as-Judge, Faithfulness
+**Keywords**: Social Bias, Vision-Language Models, Benchmarking, LLM-as-Judge, Faithfulness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/](https://en.papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/)  
 
 ## TL;DR
 The authors construct a benchmark consisting of 1,343 real news image–open-ended question pairs, with each image annotated with social attributes such as age, gender, race, occupation, and sports. Then, using GPT-4o as a judge, they evaluate 15 mainstream VLMs across three dimensions: accuracy, bias, and faithfulness. They find that visual social cues systematically alter model responses, gender and occupational biases are the most severe, and higher faithfulness does not necessarily translate to lower bias.

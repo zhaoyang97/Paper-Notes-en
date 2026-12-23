@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35dcfa4bd0a0b853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/) for clean math rendering, diagrams, and cross-venue search.
+
 # V2P-Bench: Evaluating Video-Language Understanding with Visual Prompts for Better Human-Model Interaction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l85ODqN0sc](https://openreview.net/forum?id=l85ODqN0sc)  
 **Code**: https://github.com/gaotiexinqu/v2p-bench  
 **Area**: Video Understanding  
-**Keywords**: Video-Language Understanding, Visual Prompts, Human-Model Interaction, Multimodal Evaluation, Spatiotemporal Understanding
+**Keywords**: Video-Language Understanding, Visual Prompts, Human-Model Interaction, Multimodal Evaluation, Spatiotemporal Understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/](https://en.papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/)  
 
 ## TL;DR
 V2P-Bench constructs a human-model interaction evaluation benchmark for video visual prompt understanding. Using 980 videos and 1172 QA samples with manually annotated visual prompt frames, it systematically examines whether LVLMs can perform fine-grained video understanding based on user-indicated "targets/moments." The study finds that while current models exhibit zero-shot understanding of some visual prompts, they significantly lag behind humans in spatiotemporal relations, long videos, and honesty in refusing to answer.

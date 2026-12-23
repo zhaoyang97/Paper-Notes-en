@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db5449c7aa83393f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/qwen-image-layered_towards_inherent_editability_via_layer_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/qwen-image-layered_towards_inherent_editability_via_layer_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Qwen-Image-Layered_Towards_Inherent_Editability_via_Layer_Decomposition_CVPR_2026_paper.html)  
 **Code**: https://github.com/QwenLM/Qwen-Image-Layered  
 **Area**: Image Generation  
-**Keywords**: Layer Decomposition, RGBA, Consistent Editing, Diffusion Models, MMDiT
+**Keywords**: Layer Decomposition, RGBA, Consistent Editing, Diffusion Models, MMDiT  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/qwen-image-layered_towards_inherent_editability_via_layer_decomposition/](https://en.papernotes.org/CVPR2026/image_generation/qwen-image-layered_towards_inherent_editability_via_layer_decomposition/)  
 
 ## TL;DR
 This work decomposes a single RGB image into multiple semantically decoupled RGBA layers end-to-end. Each layer can be independently edited without affecting other content, fundamentally solving semantic drift and geometric misalignment in raster image editing. The decomposition quality significantly exceeds previous recursive methods.

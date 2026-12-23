@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12299c2114dbab8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Imaging Interiors: An Implicit Solution to Electromagnetic Inverse Scattering Problems
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.09352](https://arxiv.org/abs/2407.09352)  
 **Code**: Yes ([https://luo-ziyuan.github.io/Imaging-Interiors](https://luo-ziyuan.github.io/Imaging-Interiors))  
 **Area**: LLM Evaluation  
-**Keywords**: Electromagnetic Inverse Scattering, Implicit Neural Representation, Computational Imaging, Forward Estimation, Non-invasive Imaging
+**Keywords**: Electromagnetic Inverse Scattering, Implicit Neural Representation, Computational Imaging, Forward Estimation, Non-invasive Imaging  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/](https://en.papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/)  
 
 ## TL;DR
 

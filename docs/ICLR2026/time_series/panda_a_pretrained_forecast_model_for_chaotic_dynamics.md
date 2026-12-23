@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 119b7dee80408724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Panda: A Pretrained Forecast Model for Chaotic Dynamics
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DgnsohAUMn](https://openreview.net/forum?id=DgnsohAUMn)  
 **Code**: https://github.com/abao1999/panda  
 **Area**: Time Series / Science Machine Learning / Chaotic Dynamics  
-**Keywords**: Chaotic system prediction, Pretrained foundation model, Channel attention, Synthetic data, Emergent capability
+**Keywords**: Chaotic system prediction, Pretrained foundation model, Channel attention, Synthetic data, Emergent capability  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/](https://en.papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/)  
 
 ## TL;DR
 This paper uses an evolutionary algorithm to "create" 20,000 new chaotic ordinary differential equations (ODEs) as a synthetic training set. Combined with a patch Transformer (Panda) featuring channel attention and dynamical embedding, it achieves zero-shot prediction of unseen chaotic systems and even high-dimensional PDEs after pretraining only on low-dimensional ODEs, demonstrating neural scaling laws specific to dynamical systems.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 28eb5636766bffa9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Agent Optimization framework for Cross-Domain Few-Shot Segmentation
 
 **Conference**: CVPR 2025  
 **Code**: To be confirmed  
 **Area**: Image Segmentation  
-**Keywords**: Cross-Domain Few-Shot Segmentation, Domain-Invariant Features, Consistent Mutual Aggregation, Correlation Rectification, Feature Adaptation
+**Keywords**: Cross-Domain Few-Shot Segmentation, Domain-Invariant Features, Consistent Mutual Aggregation, Correlation Rectification, Feature Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/)  
 
 ## TL;DR
 A Dual-Agent Optimization (DATO) framework is proposed, consisting of a Consistent Mutual Aggregation (CMA) module to learn cross-domain invariant features for representation enhancement, and a Correlation Rectification Strategy (CRS) to shift support-query matching into a domain-insensitive feature space, effectively improving the generalization capability of cross-domain few-shot segmentation.

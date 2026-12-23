@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31369fc5f0bb6fba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/serm_self-evolving_relevance_model_with_agent-driven_learning_from_massive_query/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/serm_self-evolving_relevance_model_with_agent-driven_learning_from_massive_query/) for clean math rendering, diagrams, and cross-venue search.
+
 # SERM: Self-Evolving Relevance Model with Agent-Driven Learning from Massive Query Streams
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.09515](https://arxiv.org/abs/2601.09515)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Search Relevance, Self-Evolving Model, Multi-Agent Annotation, Query Stream Adaptation, Distribution Shift
+**Keywords**: Search Relevance, Self-Evolving Model, Multi-Agent Annotation, Query Stream Adaptation, Distribution Shift  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/serm_self-evolving_relevance_model_with_agent-driven_learning_from_massive_query/](https://en.papernotes.org/ACL2026/multilingual_mt/serm_self-evolving_relevance_model_with_agent-driven_learning_from_massive_query/)  
 
 ## TL;DR
 

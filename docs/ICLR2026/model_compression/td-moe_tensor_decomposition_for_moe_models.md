@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc108836030a01bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TD-MoE: Tensor Decomposition for MoE Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=D9cnZNZfxX](https://openreview.net/forum?id=D9cnZNZfxX)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: MoE Compression, Tensor Decomposition, Tucker Decomposition, Inter-expert Redundancy, Whitening
+**Keywords**: MoE Compression, Tensor Decomposition, Tucker Decomposition, Inter-expert Redundancy, Whitening  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/](https://en.papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/)  
 
 ## TL;DR
 TD-MoE stacks all expert weights in an MoE layer into a three-dimensional tensor for joint Tucker decomposition, combined with multilinear whitening and adaptive 3D rank allocation. This captures "inter-expert structural redundancy" ignored by expert-wise methods, achieving nearly lossless performance at 20% compression and outperforming SVD-based SOTA by 11%~14% at 40%/60% compression.

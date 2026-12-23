@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 127fcdb8dd8a23a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Spatial Tracking with Visual Geometry Transformer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Fast_Spatial_Tracking_with_Visual_Geometry_Transformer_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D point tracking, visual geometry Transformer, dual-branch decoding, monocular video, real-time tracking
+**Keywords**: 3D point tracking, visual geometry Transformer, dual-branch decoding, monocular video, real-time tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/](https://en.papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/)  
 
 ## TL;DR
 This paper employs a feed-forward visual geometry Transformer to directly predict 2D/3D trajectories of arbitrary query points from monocular video. By replacing the traditional dependence on dense depth estimation and scene reconstruction with a dual-branch design of "global branch + frame-level branch + bidirectional interaction," it achieves real-time speeds of 28 ms/frame and attains SOTA performance on TAPVid-3D with 19.0 AJ / 28.9 ADP.

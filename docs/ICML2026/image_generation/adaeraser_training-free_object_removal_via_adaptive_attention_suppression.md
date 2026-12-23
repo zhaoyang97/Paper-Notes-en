@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2db0e6ab397276c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/adaeraser_training-free_object_removal_via_adaptive_attention_suppression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/adaeraser_training-free_object_removal_via_adaptive_attention_suppression/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaEraser: Training-Free Object Removal via Adaptive Attention Suppression
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15921](https://arxiv.org/abs/2605.15921)  
 **Code**: None  
 **Area**: Image Generation / Diffusion Image Editing  
-**Keywords**: Object Removal, Training-Free Editing, Self-Attention Suppression, Diffusion Models, Image Inpainting
+**Keywords**: Object Removal, Training-Free Editing, Self-Attention Suppression, Diffusion Models, Image Inpainting  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/adaeraser_training-free_object_removal_via_adaptive_attention_suppression/](https://en.papernotes.org/ICML2026/image_generation/adaeraser_training-free_object_removal_via_adaptive_attention_suppression/)  
 
 ## TL;DR
 AdaEraser adaptively modulates the self-attention suppression intensity of diffusion models based on the "object presence degree." It simultaneously improves object removal completeness and background reconstruction quality without training, outperforming both training-based and training-free object removal methods on Mulan and OABench.

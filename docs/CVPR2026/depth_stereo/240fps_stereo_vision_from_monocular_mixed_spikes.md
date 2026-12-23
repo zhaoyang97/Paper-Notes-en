@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04f42f3734551f17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/) for clean math rendering, diagrams, and cross-venue search.
+
 # 240FPS Stereo Vision from Monocular Mixed Spikes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html)  
 **Code**: https://github.com/yongqiye00/MonoSpikeStereo  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Spike camera, Stereo vision, Temporal optical modulation, Binocular decoupling, High frame rate depth
+**Keywords**: Spike camera, Stereo vision, Temporal optical modulation, Binocular decoupling, High frame rate depth  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/](https://en.papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/)  
 
 ## TL;DR
 A single monocular spike camera is used to optically mix left and right views onto the same sensor, with one view subjected to periodic 60 Hz modulation. Through a two-stage process—"Least Squares Baseline Decoupling + SMS-Net Depth Refinement"—a 240 FPS binocular video is reconstructed from the mixed spike stream. This approach maintains the compact hardware and data efficiency of a monocular setup while achieving depth estimation accuracy close to the "theoretical upper bound."

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cfb06c9df06b4a7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/) for clean math rendering, diagrams, and cross-venue search.
+
 # Listen Like a Teacher: Mitigating Whisper Hallucinations using Adaptive Layer Attention and Knowledge Distillation
 
 **Conference**: AAAI2026
@@ -23,7 +26,8 @@ content_hash: cfb06c9df06b4a7d
 **Authors**: Kumud Tripathi, Aditya Srinivas Menon, Aman Gaurav, Raj Prakash Gohil, Pankaj Wasnik
 **Code**: Not released  
 **Area**: Hallucination Detection
-**Keywords**: Speech Recognition, Whisper, Hallucination Mitigation, Adaptive Layer Attention, Knowledge Distillation, Noise Robustness
+**Keywords**: Speech Recognition, Whisper, Hallucination Mitigation, Adaptive Layer Attention, Knowledge Distillation, Noise Robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/](https://en.papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/)  
 
 ## TL;DR
 

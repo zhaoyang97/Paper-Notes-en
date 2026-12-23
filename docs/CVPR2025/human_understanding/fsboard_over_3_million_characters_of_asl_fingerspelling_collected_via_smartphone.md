@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47a29a3fedc8b3e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/fsboard_over_3_million_characters_of_asl_fingerspelling_collected_via_smartphone/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/fsboard_over_3_million_characters_of_asl_fingerspelling_collected_via_smartphone/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSboard: Over 3 Million Characters of ASL Fingerspelling Collected via Smartphones
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.15806](https://arxiv.org/abs/2407.15806)  
 **Code**: Dataset publicly released (CC BY 4.0)  
 **Area**: Others  
-**Keywords**: Fingerspelling, ASL recognition, large-scale dataset, mobile gesture input, Deaf community
+**Keywords**: Fingerspelling, ASL recognition, large-scale dataset, mobile gesture input, Deaf community  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/fsboard_over_3_million_characters_of_asl_fingerspelling_collected_via_smartphone/](https://en.papernotes.org/CVPR2025/human_understanding/fsboard_over_3_million_characters_of_asl_fingerspelling_collected_via_smartphone/)  
 
 ## TL;DR
 

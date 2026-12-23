@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e41e4a2b4bddd4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/screenparse_moving_beyond_sparse_grounding_with_complete_screen_parsing_supervis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/screenparse_moving_beyond_sparse_grounding_with_complete_screen_parsing_supervis/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScreenParse: Moving Beyond Sparse Grounding with Complete Screen Parsing Supervision
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.14276](https://arxiv.org/abs/2602.14276)  
 **Code**: https://saidgurbuz.github.io/screenparse/  
 **Area**: Multimodal VLM / GUI Agent / Datasets & Foundation Models  
-**Keywords**: Screen Parsing, Computer-Use Agent, UI grounding, Compact VLM, Structure-aware loss
+**Keywords**: Screen Parsing, Computer-Use Agent, UI grounding, Compact VLM, Structure-aware loss  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/screenparse_moving_beyond_sparse_grounding_with_complete_screen_parsing_supervis/](https://en.papernotes.org/ICML2026/multimodal_vlm/screenparse_moving_beyond_sparse_grounding_with_complete_screen_parsing_supervis/)  
 
 ## TL;DR
 To address the loss of full-screen structure in "sparse grounding" labels commonly used by GUI agents, this paper constructs ScreenParse, a dense screen parsing dataset with 771K screenshots, 21M elements, and 55 classes via an automated Webshot pipeline. The authors further train ScreenVLM (316M parameters) to parse entire screens into ScreenTag structural sequences, outperforming 8B-scale foundation VLMs on dense parsing and sparse grounding benchmarks while reducing latency to $\sim 1/4$.

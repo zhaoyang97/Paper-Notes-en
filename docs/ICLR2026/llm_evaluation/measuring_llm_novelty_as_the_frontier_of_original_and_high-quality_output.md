@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: aa44a7e1ddbe5bb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring LLM Novelty as the Frontier of Original and High-Quality Output
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: aa44a7e1ddbe5bb4
 **Code**: To be confirmed (Authors promise to release 5000+ generated data points, quality scores, and duplicate n-grams)  
 **Area**: LLM Evaluation / Creativity and Novelty Measurement  
 **Keywords**: Novelty Measurement, n-gram Originality, LLM-as-judge, Creativity Evaluation, Post-training, Inference-time methods  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/](https://en.papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/)  
 
 ## TL;DR
 This paper proposes defining LLM "novelty" as the **harmonic mean of originality (the proportion of n-grams not seen in training data) and quality (task-specific scoring)**. Using this unified metric, the authors systematically characterize the factors that drive the novelty frontier across three open-data model families and three creative tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07e0f70dc44d5a8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing What Matters: Visual Preference Policy Optimization for Visual Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Seeing_What_Matters_Visual_Preference_Policy_Optimization_for_Visual_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Reinforcement Learning Alignment  
-**Keywords**: GRPO, Visual Preference Alignment, Pixel-level Advantage, Diffusion/Flow Matching, Perceptual Structuring
+**Keywords**: GRPO, Visual Preference Alignment, Pixel-level Advantage, Diffusion/Flow Matching, Perceptual Structuring  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/](https://en.papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/)  
 
 ## TL;DR
 ViPO transforms the scalar advantage of "full-image scoring" in GRPO into a pixel-level, perception-aware structured advantage. It utilizes a training-free Perceptual Structuring Module (PSM) to extract preference allocation maps from pre-trained visual backbones. These maps are multiplied by the scalar advantage, directing optimization pressure toward regions that human eyes truly care about, thereby outperforming the original GRPO (DanceGRPO) in both image and video generation.

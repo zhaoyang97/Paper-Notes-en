@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e107629c11a3e72c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vivid-VR: Distilling Concepts from Text-to-Video Diffusion Transformer for Photorealistic Video Restoration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YV5Zgv8pdg](https://openreview.net/forum?id=YV5Zgv8pdg)  
 **Code**: https://github.com/csbhr/Vivid-VR  
 **Area**: Video Restoration / Diffusion Models  
-**Keywords**: Video Restoration, Text-to-Video, DiT, ControlNet, Concept Distillation
+**Keywords**: Video Restoration, Text-to-Video, DiT, ControlNet, Concept Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/](https://en.papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/)  
 
 ## TL;DR
 Vivid-VR performs generative video restoration by attaching a ControlNet to a pre-trained T2V diffusion Transformer (CogVideoX1.5-5B). It utilizes a "concept distillation" training strategy, where the T2V model synthesizes its own text-aligned training data to suppress distribution drift during fine-tuning. Combined with a lightweight control feature projector and a dual-branch connector, it achieves more realistic textures and robust temporal consistency across real, synthetic, and AIGC videos.

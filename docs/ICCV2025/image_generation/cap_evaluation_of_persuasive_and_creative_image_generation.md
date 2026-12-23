@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d6a5168fcff8745
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAP: Evaluation of Persuasive and Creative Image Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.10426](https://arxiv.org/abs/2412.10426)  
 **Code**: [https://aysanaghazadeh.github.io/CAP/](https://aysanaghazadeh.github.io/CAP/)  
 **Area**: Image Generation
-**Keywords**: advertising image generation, creativity evaluation, persuasiveness evaluation, text-image alignment, implicit message
+**Keywords**: advertising image generation, creativity evaluation, persuasiveness evaluation, text-image alignment, implicit message  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/](https://en.papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/)  
 
 ## TL;DR
 This paper proposes three novel evaluation metrics (creativity, alignment, and persuasiveness) for the task of advertising image generation, and leverages LLMs to expand implicit messages into explicit visual descriptions to improve T2I model performance on advertisement generation, achieving significantly higher agreement with human annotations than baselines such as CLIPScore.

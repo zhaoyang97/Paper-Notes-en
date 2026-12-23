@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 05862b3b09561145
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonparametric Contextual Online Bilateral Trade
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 05862b3b09561145
 **Code**: Not open-sourced (Purely theoretical)  
 **Area**: learning theory  
 **Keywords**: Online learning, bilateral trade, contextual bandits, nonparametric, Lipschitz, regret bounds, one-bit feedback  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/](https://en.papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/)  
 
 ## TL;DR
 Under the most stringent setting where buyer and seller valuations are arbitrary Lipschitz functions of the context, feedback is restricted to a single bit ("whether the trade occurred"), and strong budget balance is required, this paper proposes a pricing algorithm based on hierarchical tree partitioning. It achieves an $\tilde{O}(T^{(d-1)/d})$ regret bound and provides a matching lower bound to prove its optimality.

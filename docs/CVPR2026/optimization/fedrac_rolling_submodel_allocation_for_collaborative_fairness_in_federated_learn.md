@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e048789cf09244fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedRAC: Rolling Submodel Allocation for Collaborative Fairness in Federated Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FedRAC_Rolling_Submodel_Allocation_for_Collaborative_Fairness_in_Federated_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZiHuiWangpcl1/FedRAC  
 **Area**: Optimization  
-**Keywords**: Federated Learning, Collaborative Fairness, Submodel Allocation, Dynamic Reputation, Balanced Neuron Training
+**Keywords**: Federated Learning, Collaborative Fairness, Submodel Allocation, Dynamic Reputation, Balanced Neuron Training  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/](https://en.papernotes.org/CVPR2026/optimization/fedrac_rolling_submodel_allocation_for_collaborative_fairness_in_federated_learn/)  
 
 ## TL;DR
 FedRAC introduces a "dynamic reputation calculation that evolves with training" alongside "submodel construction via historical frequency rotation followed by reputation-based allocation." This dual-module approach ensures high-contribution clients receive superior submodels (fairness) while maintaining uniform training for every neuron in the global model (accuracy). It outperforms existing collaborative fairness methods in both fairness and accuracy.

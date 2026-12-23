@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdeb1d75024fcbc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/neurodynamics-driven_coupled_neural_p_systems_for_multi-focus_image_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/neurodynamics-driven_coupled_neural_p_systems_for_multi-focus_image_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neurodynamics-Driven Coupled Neural P Systems for Multi-Focus Image Fusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.17704](https://arxiv.org/abs/2509.17704)  
 **Code**: [MorvanLi/ND-CNPFuse](https://github.com/MorvanLi/ND-CNPFuse)  
 **Area**: Interpretability  
-**Keywords**: Multi-focus image fusion, coupled neural P systems, neurodynamics, decision map, pulsing mechanism
+**Keywords**: Multi-focus image fusion, coupled neural P systems, neurodynamics, decision map, pulsing mechanism  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/neurodynamics-driven_coupled_neural_p_systems_for_multi-focus_image_fusion/](https://en.papernotes.org/CVPR2026/interpretability/neurodynamics-driven_coupled_neural_p_systems_for_multi-focus_image_fusion/)  
 
 ## TL;DR
 

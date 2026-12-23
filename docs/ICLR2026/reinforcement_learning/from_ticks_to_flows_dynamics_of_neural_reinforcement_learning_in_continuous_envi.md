@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 85974b3a016fcec9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/from_ticks_to_flows_dynamics_of_neural_reinforcement_learning_in_continuous_envi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/from_ticks_to_flows_dynamics_of_neural_reinforcement_learning_in_continuous_envi/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Ticks to Flows: Dynamics of Neural Reinforcement Learning in Continuous Environments
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 85974b3a016fcec9
 **Code**: To be confirmed  
 **Area**: reinforcement learning / continuous control theory  
 **Keywords**: Continuous-time RL, Actor-Critic, Stochastic Differential Equations, Infinite-width neural networks, Itô-Taylor expansion, Two-timescale  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/from_ticks_to_flows_dynamics_of_neural_reinforcement_learning_in_continuous_envi/](https://en.papernotes.org/ICLR2026/reinforcement_learning/from_ticks_to_flows_dynamics_of_neural_reinforcement_learning_in_continuous_envi/)  
 
 ## TL;DR
 This paper models deep RL for continuous control as a continuous-time stochastic process. By introducing two timescales—the "environment clock" and the "gradient clock"—and employing Itô-Taylor expansion with linearized infinite-width networks, it derives the first equations for the infinitesimal evolution of the state distribution at each gradient step, ultimately simplifying the process into a closed system with only five time-varying variables.

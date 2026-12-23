@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c4464f42817b54b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dropping Just a Handful of Preferences Can Change Top Large Language Model Rankings
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jNiEMDsRgc](https://openreview.net/forum?id=jNiEMDsRgc)  
 **Code**: To be confirmed  
 **Area**: LLM (Other)  
-**Keywords**: Leaderboard Robustness, Data Dropping, Bradley–Terry, Influence Functions, Chatbot Arena
+**Keywords**: Leaderboard Robustness, Data Dropping, Bradley–Terry, Influence Functions, Chatbot Arena  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/](https://en.papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/)  
 
 ## TL;DR
 This paper proposes an extremely fast robustness test: on LLM leaderboards based on the Bradley–Terry model (such as Chatbot Arena), removing a tiny **worst-case** subset (as few as 2 preferences or 0.003%) of human evaluations can change the top-ranked model. The method precisely identifies which specific preferences cause the flip.

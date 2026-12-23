@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 253b618796ba3363
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEMONADE: A Large Multilingual Expert-Annotated Abstractive Event Dataset for the Real World
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2506.00980](https://arxiv.org/abs/2506.00980)  
 **Code**: [GitHub](https://github.com/stanford-oval/Lemonade)  
 **Area**: Multilingual Translation  
-**Keywords**: event extraction, multilingual, entity linking, abstractive, conflict data
+**Keywords**: event extraction, multilingual, entity linking, abstractive, conflict data  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/](https://en.papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/)  
 
 ## TL;DR
 Introduces Lemonade—a large-scale multilingual expert-annotated event dataset based on ACLED conflict data (39,786 events, 20 languages, 171 countries, 10,707 entities). It proposes a new task paradigm, Abstractive Event Extraction (AEE), where event arguments are not limited to text spans but are normalized into numerical, categorical, or entity values. The accompanying zero-shot entity linking system, Zest, achieves an F1 score of 45.7% on the AEL subtask, significantly outperforming the baseline of 23.7%.

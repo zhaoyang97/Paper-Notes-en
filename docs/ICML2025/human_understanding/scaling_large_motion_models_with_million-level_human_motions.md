@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: d3047a0cbc196937
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/human_understanding/scaling_large_motion_models_with_million-level_human_motions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/human_understanding/scaling_large_motion_models_with_million-level_human_motions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Large Motion Models with Million-Level Human Motions
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.03311](https://arxiv.org/abs/2410.03311)  
 **Area**: Human Understanding  
+**Web**: [https://en.papernotes.org/ICML2025/human_understanding/scaling_large_motion_models_with_million-level_human_motions/](https://en.papernotes.org/ICML2025/human_understanding/scaling_large_motion_models_with_million-level_human_motions/)  
 
 ## TL;DR
 

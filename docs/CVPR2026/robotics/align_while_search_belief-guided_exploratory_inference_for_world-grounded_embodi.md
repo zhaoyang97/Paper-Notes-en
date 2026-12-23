@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b5cf8f6f7c265824
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align While Search: Belief-Guided Exploratory Inference for World-Grounded Embodied Agents
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b5cf8f6f7c265824
 **Code**: https://github.com/LGAI-Research/AWS-agent (Available)  
 **Area**: Embodied AI / LLM Agent  
 **Keywords**: Partial observability, belief inference, information gain, test-time adaptation, object search  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/](https://en.papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/)  
 
 ## TL;DR
 To address the issue where LLM embodied agents "mechanically replay training trajectories" during object search in partially observable environments, AWS models search as a single-state Bayes-adaptive control. It maintains a hierarchical belief (global linguistic hypotheses + low-level action distribution) at test time, utilizes a frozen LLM to simulate observations for "update $\to$ projection" belief refreshes, and selects actions based on predicted information gain. **Without any gradient updates**, it simultaneously improves search success rates and reduces token overhead compared to inference-time scaling and training-time world model baselines.

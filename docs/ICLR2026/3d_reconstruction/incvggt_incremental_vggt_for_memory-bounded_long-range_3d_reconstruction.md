@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9e1607c287f983d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # IncVGGT: Incremental VGGT for Memory-Bounded Long-Range 3D Reconstruction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9e1607c287f983d0
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: VGGT, Streaming 3D Reconstruction, KV Cache Pruning, Image Registration and Stitching, Memory-Bounded, Edge Deployment  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/](https://en.papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/)  
 
 ## TL;DR
 Under a **completely training-free** premise, IncVGGT modifies VGGT/StreamVGGT with two orthogonal modules: "Input-side registration & synthesis" and "History-side Top-k cache pruning." This compresses the quadratic growth of attention to near-constant levels, enabling the processing of 10,000 frames on an 80GB GPU without memory overflow. Compared to StreamVGGT on 500 frames, it reduces operations by 58.5×, memory by 9×, and energy by 25.7×, with 4.9× faster inference while maintaining comparable accuracy.

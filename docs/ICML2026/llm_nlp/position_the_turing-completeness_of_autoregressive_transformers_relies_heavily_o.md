@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cee1c05dbf37532
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: The Turing-Completeness of Autoregressive Transformers Relies Heavily on Context Management
 
 **Conference**: ICML2026  
 **arXiv**: [2605.19514](https://arxiv.org/abs/2605.19514)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Transformer Turing-completeness, Autoregressive decoding, Context management, Computational complexity, position paper
+**Keywords**: Transformer Turing-completeness, Autoregressive decoding, Context management, Computational complexity, position paper  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/](https://en.papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/)  
 
 ## TL;DR
 The authors point out that the popular claim "Transformers are Turing-complete" in most existing proofs actually substitutes "a family of different Transformers together can simulate a Turing machine." They formalize a fixed system $(T, D, C)$ reflective of real-world deployment, proving that the computational power of the same fixed Transformer can shift from merely recognizing regular languages to reaching Turing-completeness under different context management strategies, thereby shifting the research focus from the model itself to the context manager.

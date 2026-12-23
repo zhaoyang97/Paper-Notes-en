@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba4d5c358f8f1369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smart Replay: Adaptive Scheduling of Memory Rehearsal for Computational Resource-Aware Incremental Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Smart_Replay_Adaptive_Scheduling_of_Memory_Rehearsal_for_Computational_Resource_Aware_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Continual Learning / Incremental Learning  
-**Keywords**: Incremental Learning, Memory Replay, Computational Budget, Optimal Control, Adaptive Scheduling
+**Keywords**: Incremental Learning, Memory Replay, Computational Budget, Optimal Control, Adaptive Scheduling  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/](https://en.papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/)  
 
 ## TL;DR
 This paper introduces the "Computational Resource-Aware Incremental Learning (CRIL)" setting and designs Smart Replay. By treating the replay sample ratio $\lambda_r$ in each mini-batch as a tunable control variable, it employs optimal control and a heuristic Q-function to dynamically schedule the replay ratio under a fixed computational budget. This achieves higher accuracy and lower forgetting than fixed-ratio baselines under the same compute constraints.

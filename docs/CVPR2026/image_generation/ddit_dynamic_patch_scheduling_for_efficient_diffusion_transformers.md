@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8a3057817a7ab2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # DDiT: Dynamic Patch Scheduling for Efficient Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_DDiT_Dynamic_Patch_Scheduling_for_Efficient_Diffusion_Transformers_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Diffusion Models / Model Compression  
-**Keywords**: Diffusion Transformer, dynamic patch, inference acceleration, LoRA, test-time scheduling
+**Keywords**: Diffusion Transformer, dynamic patch, inference acceleration, LoRA, test-time scheduling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/](https://en.papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/)  
 
 ## TL;DR
 DDiT discovers that Diffusion Transformers require coarse-grained patches during early denoising but fine-grained ones only during late stages. It adds light-weight LoRA branches to a frozen pre-trained DiT to support multiple patch sizes and utilizes a training-free scheduler to automatically select the largest available patch at each step based on the "acceleration of latent evolution." It achieves up to 3.52× acceleration on FLUX-1.Dev with almost no drop in FID.

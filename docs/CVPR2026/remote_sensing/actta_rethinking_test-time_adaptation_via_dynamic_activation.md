@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e263a73c472dc01c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AcTTA: Rethinking Test-Time Adaptation via Dynamic Activation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26096](https://arxiv.org/abs/2603.26096)  
 **Code**: [https://hyeongyu-kim.github.io/actta/](https://hyeongyu-kim.github.io/actta/)  
 **Area**: Remote Sensing  
-**Keywords**: Test-Time Adaptation, Activation Function, Distribution Shift, Normalization Layer, Dynamic Activation
+**Keywords**: Test-Time Adaptation, Activation Function, Distribution Shift, Normalization Layer, Dynamic Activation  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/](https://en.papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/)  
 
 ## TL;DR
 This paper proposes AcTTA, a test-time adaptation framework based on dynamic activation function modulation. By reparameterizing traditional fixed activation functions into a learnable form—incorporating activation center shifts and asymmetric gradient slopes—the model adaptively adjusts activation behavior during inference to handle distribution shifts. AcTTA consistently outperforms normalization-based TTA methods on CIFAR10-C, CIFAR100-C, and ImageNet-C.

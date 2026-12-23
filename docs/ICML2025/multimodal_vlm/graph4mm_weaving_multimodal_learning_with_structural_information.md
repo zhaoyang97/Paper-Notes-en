@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0c2bc343638b9ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/graph4mm_weaving_multimodal_learning_with_structural_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/graph4mm_weaving_multimodal_learning_with_structural_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph4MM: Weaving Multimodal Learning with Structural Information
 
 **Conference**: ICML2025  
 **arXiv**: [2510.16990](https://arxiv.org/abs/2510.16990)  
 **Code**: [GitHub](https://github.com/YennNing/Graph4MM)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Graphs, Structural Information Fusion, Hop-Diffused Attention, QFormer, Zero-Shot Classification
+**Keywords**: Multimodal Graphs, Structural Information Fusion, Hop-Diffused Attention, QFormer, Zero-Shot Classification  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/graph4mm_weaving_multimodal_learning_with_structural_information/](https://en.papernotes.org/ICML2025/multimodal_vlm/graph4mm_weaving_multimodal_learning_with_structural_information/)  
 
 ## TL;DR
 

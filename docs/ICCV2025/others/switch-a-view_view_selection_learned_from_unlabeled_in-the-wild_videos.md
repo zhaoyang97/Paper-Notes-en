@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8ad37f87e312c91b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Switch-a-View: View Selection Learned from Unlabeled In-the-wild Videos
 
 **Conference**: ICCV 2025  
 **arXiv**: [2412.18386](https://arxiv.org/abs/2412.18386)  
 **Code**: [Project Page](https://vision.cs.utexas.edu/projects/switch_a_view/)  
 **Area**: Other  
-**Keywords**: View selection, instructional videos, multi-view video, weakly supervised learning, automatic cinematography
+**Keywords**: View selection, instructional videos, multi-view video, weakly supervised learning, automatic cinematography  
+**Web**: [https://en.papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/](https://en.papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/)  
 
 ## TL;DR
 

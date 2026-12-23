@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c139297be1a850b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Degradation-Consistent Test-Time Adaptation for All-in-One Image Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Degradation-Consistent_Test-Time_Adaptation_for_All-in-One_Image_Restoration_CVPR_2026_paper.html)  
 **Code**: https://github.com/tonia86/DCTTA  
 **Area**: Image Restoration  
-**Keywords**: Test-Time Adaptation, All-in-One Image Restoration, Degradation Consistency, Diffusion Degradation Generation, Source-free Domain Adaptation
+**Keywords**: Test-Time Adaptation, All-in-One Image Restoration, Degradation Consistency, Diffusion Degradation Generation, Source-free Domain Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/](https://en.papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/)  
 
 ## TL;DR
 To address the performance drop of All-in-One Image Restoration (AiOIR) models when test-time degradation distributions deviate from training data, this paper proposes DCTTA. It utilizes a diffusion degradation generator at test time to learn the mapping from "pseudo-clean images to degraded images," constructing "degradation–re-degradation" self-supervised pairs. The model is fine-tuned online based on restoration consistency, while updating only degradation-sensitive parameters to preserve pre-trained knowledge. This approach achieves a PSNR gain of up to +4.57 dB on the Rain100H dataset.

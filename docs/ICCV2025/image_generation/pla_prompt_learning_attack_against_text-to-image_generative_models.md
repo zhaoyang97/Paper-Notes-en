@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cbc5943f75635c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/pla_prompt_learning_attack_against_text-to-image_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/pla_prompt_learning_attack_against_text-to-image_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLA: Prompt Learning Attack against Text-to-Image Generative Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.03696](https://arxiv.org/abs/2508.03696)  
 **Code**: None  
 **Area**: Diffusion Models / AI Security
-**Keywords**: Adversarial Attack, T2I Safety, Black-box Attack, Prompt Learning, NSFW Content Detection
+**Keywords**: Adversarial Attack, T2I Safety, Black-box Attack, Prompt Learning, NSFW Content Detection  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/pla_prompt_learning_attack_against_text-to-image_generative_models/](https://en.papernotes.org/ICCV2025/image_generation/pla_prompt_learning_attack_against_text-to-image_generative_models/)  
 
 ## TL;DR
 

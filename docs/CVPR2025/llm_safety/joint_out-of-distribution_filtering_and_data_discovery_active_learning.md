@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 61c5c1314a220b0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/joint_out-of-distribution_filtering_and_data_discovery_active_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/joint_out-of-distribution_filtering_and_data_discovery_active_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Out-of-Distribution Filtering and Data Discovery Active Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02491](https://arxiv.org/abs/2503.02491)  
 **Code**: [Project Page](https://www.cs.cit.tum.de/daml/joda/)  
 **Area**: Safety  
-**Keywords**: active learning, OOD detection, category discovery, open-set, energy score, SISOMe
+**Keywords**: active learning, OOD detection, category discovery, open-set, energy score, SISOMe  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/joint_out-of-distribution_filtering_and_data_discovery_active_learning/](https://en.papernotes.org/CVPR2025/llm_safety/joint_out-of-distribution_filtering_and_data_discovery_active_learning/)  
 
 ## TL;DR
 

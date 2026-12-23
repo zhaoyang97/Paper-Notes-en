@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d555b91050500614
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/sppo_sequence-level_ppo_for_long-horizon_reasoning_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/sppo_sequence-level_ppo_for_long-horizon_reasoning_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPPO: Sequence-Level PPO for Long-Horizon Reasoning Tasks
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08865](https://arxiv.org/abs/2604.08865)  
 **Code**: https://github.com/sustech-nlp/SPPO  
 **Area**: LLM Reasoning / Reinforcement Learning / RLVR  
-**Keywords**: Sequence-Level PPO, Long-Horizon Reasoning, RLVR, Scalar Value Function, Contextual Bandit
+**Keywords**: Sequence-Level PPO, Long-Horizon Reasoning, RLVR, Scalar Value Function, Contextual Bandit  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/sppo_sequence-level_ppo_for_long-horizon_reasoning_tasks/](https://en.papernotes.org/ACL2026/llm_reasoning/sppo_sequence-level_ppo_for_long-horizon_reasoning_tasks/)  
 
 ## TL;DR
 SPPO reformulates RLVR in long-chain CoT reasoning from a token-level MDP into a sequence-level contextual bandit. By utilizing a scalar critic that only observes the prompt to estimate problem solvability, SPPO achieves stability and performance comparable to or exceeding GRPO using single-sample PPO. This approach yields approximately 5.9x training acceleration and lower GPU memory consumption.

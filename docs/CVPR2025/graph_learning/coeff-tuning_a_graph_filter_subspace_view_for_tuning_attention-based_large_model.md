@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b30e772e23a78f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coeff-Tuning: A Graph Filter Subspace View for Tuning Attention-Based Large Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18337](https://arxiv.org/abs/2503.18337)  
 **Code**: [https://github.com/ZichenMiao/Coeff_Tuning](https://github.com/ZichenMiao/Coeff_Tuning)  
 **Area**: Parameter-Efficient Fine-Tuning / Graph Learning  
-**Keywords**: PEFT, Graph Convolutional Filters, Attention Subspace, Subspace Coefficients, Plug-and-play
+**Keywords**: PEFT, Graph Convolutional Filters, Attention Subspace, Subspace Coefficients, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/](https://en.papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/)  
 
 ## TL;DR
 This paper reinterprets multi-head attention as a graph convolutional filter subspace, and linearly combines pre-trained attention maps by learning an extremely small set of subspace combination coefficients ($H \times H$ matrices). This breaks the convex hull constraint caused by the softmax function to expand the feature space, improving the performance of various PEFT methods in a plug-and-play manner at near-zero parameter cost.

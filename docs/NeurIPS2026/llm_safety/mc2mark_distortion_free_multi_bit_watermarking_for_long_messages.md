@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: e603575945f64e35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/) for clean math rendering, diagrams, and cross-venue search.
+
 # MC2Mark: Distortion-Free Multi-Bit Watermarking for Long Messages
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: e603575945f64e35
 **Code**: [https://github.com/cedrus/MC2Mark](https://github.com/cedrus/MC2Mark)  
 **Area**: Safety  
 **Keywords**: LLM watermarking, multi-bit watermarking, distortion-free sampling, multi-channel reweighting, evidence accumulation decoding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/](https://en.papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/)  
 
 ## TL;DR
 

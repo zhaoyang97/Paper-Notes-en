@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 148973fd0b85dace
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Platform Video Person ReID: A New Benchmark Dataset and Adaptation Approach
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.07500](https://arxiv.org/abs/2408.07500)  
 **Code**: [https://github.com/FHR-L/VSLA-CLIP](https://github.com/FHR-L/VSLA-CLIP)  
 **Area**: Remote Sensing  
-**Keywords**: Cross-Platform Person Re-Identification, Video ReID, CLIP Adaptation, Visual-Semantic Alignment, UAV
+**Keywords**: Cross-Platform Person Re-Identification, Video ReID, CLIP Adaptation, Visual-Semantic Alignment, UAV  
+**Web**: [https://en.papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/](https://en.papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/)  
 
 ## TL;DR
 

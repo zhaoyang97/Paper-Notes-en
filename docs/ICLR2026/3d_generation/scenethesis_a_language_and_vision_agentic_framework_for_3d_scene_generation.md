@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 961e4327fe003a8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scenethesis: A Language and Vision Agentic Framework for 3D Scene Generation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 961e4327fe003a8e
 **Paper**: [NVIDIA Research Project Page](https://research.nvidia.com/labs/dir/scenethesis/)  
 **Code**: To be released (promised in paper)  
 **Area**: 3D Generation & Editing  
-**Keywords**: text-to-3D scene, Agentic framework, physical plausibility, layout optimization, vision foundation models
+**Keywords**: text-to-3D scene, Agentic framework, physical plausibility, layout optimization, vision foundation models  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/](https://en.papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/)  
 
 ## TL;DR
 Scenethesis is a training-free agentic framework that utilizes LLMs to draft coarse layouts, vision foundation models for visual grounding and scene graph extraction, and a physics-aware optimizer (semantic correspondence + SDF contact/support constraints) for object-wise pose correction. A GPT-5 judge verifies spatial consistency and triggers re-planning, enabling the generation of collision-free, stable, and interactive 3D scenes for both indoor and outdoor environments.

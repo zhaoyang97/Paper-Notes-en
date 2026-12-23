@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e46754a834afe96a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/unimmad_unified_multi-modal_and_multi-class_anomaly_detection_via_moe-driven_fea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/unimmad_unified_multi-modal_and_multi-class_anomaly_detection_via_moe-driven_fea/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniMMAD: Unified Multi-Modal and Multi-Class Anomaly Detection via MoE-Driven Feature Decompression
 
 **Conference**: CVPR2026  
 **arXiv**: [2509.25934](https://arxiv.org/abs/2509.25934)  
 **Code**: [yuanzhao-CVLAB/UniMMAD](https://github.com/yuanzhao-CVLAB/UniMMAD)  
 **Area**: Object Detection  
-**Keywords**: Anomaly Detection, Multi-Modal Fusion, Mixture-of-Experts, Feature Decompression, Unified Framework, Multi-Class Anomaly Detection
+**Keywords**: Anomaly Detection, Multi-Modal Fusion, Mixture-of-Experts, Feature Decompression, Unified Framework, Multi-Class Anomaly Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/unimmad_unified_multi-modal_and_multi-class_anomaly_detection_via_moe-driven_fea/](https://en.papernotes.org/CVPR2026/object_detection/unimmad_unified_multi-modal_and_multi-class_anomaly_detection_via_moe-driven_fea/)  
 
 ## TL;DR
 

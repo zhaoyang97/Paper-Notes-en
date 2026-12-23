@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 198d39e0f96d6d54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/cross-architecture_distillation_made_simple_with_redundancy_suppression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/cross-architecture_distillation_made_simple_with_redundancy_suppression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Architecture Distillation Made Simple with Redundancy Suppression
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.21844](https://arxiv.org/abs/2507.21844)  
 **Code**: N/A  
 **Area**: Model Compression
-**Keywords**: knowledge distillation, cross-architecture, redundancy suppression, feature decorrelation, CNN-ViT-MLP
+**Keywords**: knowledge distillation, cross-architecture, redundancy suppression, feature decorrelation, CNN-ViT-MLP  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/cross-architecture_distillation_made_simple_with_redundancy_suppression/](https://en.papernotes.org/ICCV2025/model_compression/cross-architecture_distillation_made_simple_with_redundancy_suppression/)  
 
 ## TL;DR
 This paper proposes RSD (Redundancy Suppression Distillation), which extracts architecture-agnostic knowledge via cross-architecture invariance maximization and feature decorrelation. Using a single simple RSD loss and a lightweight MLP decoupling module, RSD substantially outperforms OFA—the pioneering cross-architecture distillation method—on both CIFAR-100 and ImageNet-1k, while incurring only a fraction of OFA's parameter overhead.

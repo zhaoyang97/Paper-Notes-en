@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5a9735920f0f484
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Diffusion-Based Image Compression with Semantic Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16687](https://arxiv.org/abs/2505.16687)  
 **Code**: [onedc-codec.github.io](https://onedc-codec.github.io/)  
 **Area**: Model Compression
-**Keywords**: Image Compression, One-Step Diffusion Model, Semantic Distillation, Hyperprior, Generative Codec
+**Keywords**: Image Compression, One-Step Diffusion Model, Semantic Distillation, Hyperprior, Generative Codec  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/](https://en.papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/)  
 
 ## TL;DR
 This paper proposes OneDC—the first one-step diffusion-based generative image codec—which replaces text with the hyperprior as the semantic conditioning signal for the diffusion model and enhances its representational capacity via semantic distillation, achieving state-of-the-art perceptual quality with 39% bitrate savings and 20× decoding speedup over multi-step diffusion codecs.

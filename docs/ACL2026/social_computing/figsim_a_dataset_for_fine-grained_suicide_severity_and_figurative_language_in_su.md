@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 19bece6d54f8ab4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/) for clean math rendering, diagrams, and cross-venue search.
+
 # FigSIM: A Dataset for Fine-grained Suicide Severity and Figurative Language in Suicide Memes
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 19bece6d54f8ab4f
 **Code**: https://github.com/LiuliuChen/FigSIM  
 **Area**: Social Computing / Safety and Mental Health NLP  
 **Keywords**: suicide memes, fine-grained risk annotation, figurative language, multimodal moderation, mental health safety  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/](https://en.papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/)  
 
 ## TL;DR
 FigSIM constructs the first fine-grained multimodal dataset for suicide-related memes, annotating figurative phenomena, suicide severity, and suicide-related content. Experiments with 16 types of models verify that current models systematically underestimate high-severity risks involving metaphors, irony, and sarcasm.

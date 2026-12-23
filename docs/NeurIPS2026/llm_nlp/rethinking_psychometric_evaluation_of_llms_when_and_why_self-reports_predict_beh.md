@@ -13,13 +13,17 @@ tags:
   - "context priming"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.12730](https://arxiv.org/abs/2606.12730)  
 **Paper**: [https://arxiv.org/abs/2606.12730](https://arxiv.org/abs/2606.12730)  
 **Area**: LLM (Other)  
-**Keywords**: psychometric evaluation, Theory of Planned Behavior, Big Five, self-report dissociation, context priming
+**Keywords**: psychometric evaluation, Theory of Planned Behavior, Big Five, self-report dissociation, context priming  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/](https://en.papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/)  
 
 ## TL;DR
 Evaluating LLM psychometric self-reports against downstream choices across a $2 \times 2 \times 2$ factorial framework reveals that self-reports predict behavior only under shared context and fine-grained behavioral anchoring, while cross-session generalization is task-specific and cannot be rescued by persona prompting.

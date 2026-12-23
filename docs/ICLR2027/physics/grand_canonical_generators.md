@@ -15,13 +15,17 @@ content_hash: 8ab649eb51a4ba01
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/grand_canonical_generators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/grand_canonical_generators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grand Canonical Generators
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.00683](https://arxiv.org/abs/2610.00683)  
 **OpenReview**: [https://openreview.net/forum?id=1rjUGTgKvy](https://openreview.net/forum?id=1rjUGTgKvy)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: grand canonical ensemble, Boltzmann generators, flow matching, importance sampling, molecular simulation
+**Keywords**: grand canonical ensemble, Boltzmann generators, flow matching, importance sampling, molecular simulation  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/grand_canonical_generators/](https://en.papernotes.org/ICLR2027/physics/grand_canonical_generators/)  
 
 ## TL;DR
 This paper introduces Grand Canonical Generators (GCG), the first off-lattice Boltzmann generator framework with a tractable joint likelihood for the grand canonical ensemble, factorizing the distribution into an analytically chemical-potential-tilted particle-number model and a periodic conditional flow matching generator to accurately reproduce Lennard-Jones and MFI zeolite methane adsorption observables while reducing target-energy evaluations by 25-92x over GCMC via importance sampling.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9ca7579bfdbc5c81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 9ca7579bfdbc5c81
 **Code**: [https://github.com/ChanganVR/action2sound](https://github.com/ChanganVR/action2sound)  
 **Area**: Video Understanding / Audio Generation  
 **Keywords**: Video-to-Audio Generation, Ambient Sound Disentanglement, Egocentric Video, Latent Diffusion Models, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/](https://en.papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/)  
 
 ## TL;DR
 AV-LDM is proposed to implicitly disentangle foreground action sounds and background ambient sounds by introducing audio from different time segments of the same video as an ambient sound condition during training. Combined with retrieval-augmented generation (RAG) to select appropriate ambient sound conditions during inference, it significantly outperforms existing methods on Ego4D and EPIC-KITCHENS.

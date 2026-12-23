@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5632c6652ec07cdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/u4d_uncertainty-aware_4d_world_modeling_from_lidar_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/u4d_uncertainty-aware_4d_world_modeling_from_lidar_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # U4D: Uncertainty-Aware 4D World Modeling from LiDAR Sequences
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.02982](https://arxiv.org/abs/2512.02982)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR Generation, Uncertainty Modeling, Diffusion Models, 4D World Model, Spatio-Temporal Consistency
+**Keywords**: LiDAR Generation, Uncertainty Modeling, Diffusion Models, 4D World Model, Spatio-Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/u4d_uncertainty-aware_4d_world_modeling_from_lidar_sequences/](https://en.papernotes.org/CVPR2026/autonomous_driving/u4d_uncertainty-aware_4d_world_modeling_from_lidar_sequences/)  
 
 ## TL;DR
 

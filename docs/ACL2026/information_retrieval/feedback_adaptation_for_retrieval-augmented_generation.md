@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbee2bd9f8653677
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feedback Adaptation for Retrieval-Augmented Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.06647](https://arxiv.org/abs/2604.06647)  
 **Code**: None  
 **Area**: Information Retrieval / RAG  
-**Keywords**: RAG, Feedback Adaptation, Correction Latency, PatchRAG, Online Learning
+**Keywords**: RAG, Feedback Adaptation, Correction Latency, PatchRAG, Online Learning  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/](https://en.papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/)  
 
 ## TL;DR
 This paper proposes "Feedback Adaptation" as a new problem setting for RAG systems—investigating how quickly and effectively corrective feedback propagates to future queries. It defines two evaluation axes: correction latency and post-feedback performance, and introduces PatchRAG as a training-free inference-time feedback integration solution to achieve instant correction and strong generalization.

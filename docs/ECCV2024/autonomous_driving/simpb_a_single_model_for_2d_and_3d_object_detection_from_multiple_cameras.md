@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a9ae8438b89ceaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/simpb_a_single_model_for_2d_and_3d_object_detection_from_multiple_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/simpb_a_single_model_for_2d_and_3d_object_detection_from_multiple_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimPB: A Single Model for 2D and 3D Object Detection from Multiple Cameras
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.10353](https://arxiv.org/abs/2403.10353)  
 **Code**: [https://github.com/nullmax-vision/SimPB](https://github.com/nullmax-vision/SimPB)  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-view Detection, Joint 2D-3D Detection, Hybrid Decoder, Query Allocation and Aggregation, Transformer
+**Keywords**: Multi-view Detection, Joint 2D-3D Detection, Hybrid Decoder, Query Allocation and Aggregation, Transformer  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/simpb_a_single_model_for_2d_and_3d_object_detection_from_multiple_cameras/](https://en.papernotes.org/ECCV2024/autonomous_driving/simpb_a_single_model_for_2d_and_3d_object_detection_from_multiple_cameras/)  
 
 ## TL;DR
 

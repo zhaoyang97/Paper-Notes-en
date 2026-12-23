@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 365a4ac3e75b4592
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/unlocking_long-horizon_agentic_search_with_large-scale_end-to-end_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/unlocking_long-horizon_agentic_search_with_large-scale_end-to-end_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Long-Horizon Agentic Search with Large-Scale End-to-End RL
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MfPDdPUGKi](https://openreview.net/forum?id=MfPDdPUGKi)  
 **Code**: Anonymous link (to be released after peer review)  
 **Area**: Agent / Reinforcement Learning / Search Agent  
-**Keywords**: Search Agent, End-to-End RL, Long-Horizon Exploration, Data Synthesis, Asynchronous Training
+**Keywords**: Search Agent, End-to-End RL, Long-Horizon Exploration, Data Synthesis, Asynchronous Training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/unlocking_long-horizon_agentic_search_with_large-scale_end-to-end_rl/](https://en.papernotes.org/ICLR2026/llm_agent/unlocking_long-horizon_agentic_search_with_large-scale_end-to-end_rl/)  
 
 ## TL;DR
 Without relying on distillation data from commercial large models or acting as an external plugin tool, the search agent ASearcher is trained on a single QwQ-32B using pure end-to-end RL. By "automatically synthesizing high-difficulty QA data + setting the tool-call limit per trajectory to 128 steps for long-horizon exploration," the model spontaneously develops expert-level search behaviors such as uncertainty analysis and conflict checking. Using only basic search tools, it achieves performance comparable to commercial Deep Research systems on GAIA/xBench/Frames.

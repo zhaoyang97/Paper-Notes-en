@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a1e0e45e0450dfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/seeing_justice_clearly_handwritten_legal_document_translation_with_ocr_and_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/seeing_justice_clearly_handwritten_legal_document_translation_with_ocr_and_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Justice Clearly: Handwritten Legal Document Translation with OCR and Vision-Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.18004](https://arxiv.org/abs/2512.18004)  
 **Code**: [github](https://github.com/anviksha-lab-iitk/SJC)  
 **Area**: Multimodal VLM
-**Keywords**: Handwritten document recognition, OCR, vision-language models, legal document translation, low-resource languages
+**Keywords**: Handwritten document recognition, OCR, vision-language models, legal document translation, low-resource languages  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/seeing_justice_clearly_handwritten_legal_document_translation_with_ocr_and_visio/](https://en.papernotes.org/AAAI2026/multimodal_vlm/seeing_justice_clearly_handwritten_legal_document_translation_with_ocr_and_visio/)  
 
 ## TL;DR
 

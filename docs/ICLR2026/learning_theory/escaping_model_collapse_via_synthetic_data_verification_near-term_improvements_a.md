@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b970b34397af41f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yfk6c39omW](https://openreview.net/forum?id=yfk6c39omW)  
 **Code**: [liuqiyuanhhh/Verified-Synthetic-Data](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data)  
 **Area**: learning theory  
-**Keywords**: model collapse, synthetic data, verifier filtering, bias-variance tradeoff, iterative retraining
+**Keywords**: model collapse, synthetic data, verifier filtering, bias-variance tradeoff, iterative retraining  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/](https://en.papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/)  
 
 ## TL;DR
 Starting from the classic theoretical setting of linear regression, this paper proves that model collapse can be avoided by introducing an external "verifier" to filter and retrain on self-generated synthetic data. The model achieves near-term improvements via a bias-variance tradeoff and converges long-term to the verifier's "knowledge center" $\theta_c$ (rather than the ground truth) because the verifier constitutes a contraction mapping. This is empirically validated on VAE and LLM.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e96d1d28ca36ee89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characteristic Root Analysis and Regularization for Linear Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JTtwGRACte](https://openreview.net/forum?id=JTtwGRACte)  
 **Code**: https://github.com/Wangzzzzzzzz/RootPurge  
 **Area**: Time Series Forecasting / Linear Model Theory  
-**Keywords**: Time series forecasting, characteristic roots, linear models, low-rank regularization, denoising
+**Keywords**: Time series forecasting, characteristic roots, linear models, low-rank regularization, denoising  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/](https://en.papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/)  
 
 ## TL;DR
 This paper revisits linear time series forecasting models through the **characteristic root** theory of classical linear difference equations. It proves that noise leads models to learn "spurious roots" and that suppressing such noise requires disproportionately more data. Consequently, it proposes two types of "root reconstruction" regularization methods for the weight matrix—Reduced-Rank Reduction (RRR / DWRR) and an adaptive **Root Purge** training loss—pushing simple linear models to SOTA across multiple standard benchmarks.

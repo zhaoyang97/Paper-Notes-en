@@ -14,13 +14,17 @@ content_hash: 87c53f5a0ceb2103
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Updating Stops Being Learning: Rethinking LLM Self-Evolution via learnable information gain
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36535](https://arxiv.org/abs/2609.36535)  
 **OpenReview**: [https://openreview.net/forum?id=evM0uA9W71](https://openreview.net/forum?id=evM0uA9W71)  
 **Area**: Reasoning  
-**Keywords**: LLM Self-Evolution, Learnable Information Gain, Self-Evolution Degeneration, Proxy Language Model, GRPO
+**Keywords**: LLM Self-Evolution, Learnable Information Gain, Self-Evolution Degeneration, Proxy Language Model, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/](https://en.papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/)  
 
 ## TL;DR
 This paper introduces a system-level diagnostic called learnable information gain ($C_t$) and a lightweight regulation framework, ATRI, which uses a small proxy language model to reweight novel samples within each round and halt closed-loop self-evolution before degeneration, reaching 58.94 Math AVG on Qwen3-8B-Base (+2.45 over R-Diverse).

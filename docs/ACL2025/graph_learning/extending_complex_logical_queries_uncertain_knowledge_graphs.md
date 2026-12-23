@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: ecdf93cfce678341
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/extending_complex_logical_queries_uncertain_knowledge_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/extending_complex_logical_queries_uncertain_knowledge_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extending Complex Logical Queries on Uncertain Knowledge Graphs
+
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/extending_complex_logical_queries_uncertain_knowledge_graphs/](https://en.papernotes.org/ACL2025/graph_learning/extending_complex_logical_queries_uncertain_knowledge_graphs/)  
 
 | Conference | arXiv | Code | Area | Keywords |
 |------|-------|------|------|--------|

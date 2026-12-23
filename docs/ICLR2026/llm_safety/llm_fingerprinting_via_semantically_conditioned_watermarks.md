@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a9ab4fd22777a7bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/llm_fingerprinting_via_semantically_conditioned_watermarks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/llm_fingerprinting_via_semantically_conditioned_watermarks/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Fingerprinting via Semantically Conditioned Watermarks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a9ab4fd22777a7bf
 **Code**: TBD  
 **Area**: LLM Security / Model Copyright Protection  
 **Keywords**: Model Fingerprinting, LLM Watermarking, Semantically Conditioned Watermarking, Ownership Verification, Robustness, Stealthiness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/llm_fingerprinting_via_semantically_conditioned_watermarks/](https://en.papernotes.org/ICLR2026/llm_safety/llm_fingerprinting_via_semantically_conditioned_watermarks/)  
 
 ## TL;DR
 This paper replaces the "fixed query-key memorization fingerprinting" with a new paradigm: "distributing statistical watermark signals within a specific semantic domain (e.g., French)." This makes model fingerprinting robust to fine-tuning, quantization, pruning, and adversarial rewriting for the first time, while remaining undetectable to the deploying party in both queries and responses.

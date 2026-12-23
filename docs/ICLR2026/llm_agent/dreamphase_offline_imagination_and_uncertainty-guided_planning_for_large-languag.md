@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e814cfca78cd17c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamPhase: Offline Imagination and Uncertainty-Guided Planning for Large-Language-Model Agents
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=81PJ2KPnmK](https://openreview.net/forum?id=81PJ2KPnmK)  
 **Code**: https://anonymous.4open.science/r/DreamPhase-A8AD/README.md (Anonymous Repository)  
 **Area**: LLM Agent / World Models / Offline Planning  
-**Keywords**: LLM Agents, Latent World Models, Imaginative Planning, Uncertainty Gating, Language Reflection
+**Keywords**: LLM Agents, Latent World Models, Imaginative Planning, Uncertainty Gating, Language Reflection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/](https://en.papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/)  
 
 ## TL;DR
 DreamPhase enables a **frozen policy LLM** to move beyond trial-and-error in real environments. Instead, it utilizes a learned latent world model to "dream" internally—simulating $M$ multi-step future trajectories. Each trajectory is scored based on "Value minus Uncertainty" and passed through a safety gate. The selected branch is distilled into a natural language reflection and injected back into the prompt. This reduces real API calls per turn on WebShop from ~40 (ARMAP-M) to under 10 (a 4× reduction) and decreases irreversible actions by approximately 5×, all without fine-tuning the LLM.

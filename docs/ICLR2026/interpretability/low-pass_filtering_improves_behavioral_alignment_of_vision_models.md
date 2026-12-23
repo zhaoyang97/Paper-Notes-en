@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e7fea0126789e7bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Pass Filtering Improves Behavioral Alignment of Vision Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e7fea0126789e7bb
 **Code**: Based on [model-vs-human](https://github.com/bethgelab/model-vs-human) and OpenCLIP  
 **Area**: Visual Model Interpretability / Human-AI Behavioral Alignment / Cognitive Science  
 **Keywords**: Behavioral Alignment, Low-Pass Filtering, Error Consistency, Shape Bias, Contrast Sensitivity Function (CSF), model-vs-human  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/](https://en.papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/)  
 
 ## TL;DR
 The authors discovered that the highly human-like visual behavior of Imagen-like models, previously attributed to "generative objectives," actually stems primarily from an inconspicuous downsampling operation (equivalent to low-pass filtering). By simply applying Gaussian blur to input images at **test time**, standard discriminative CLIP models can achieve new SOTAs on the model-vs-human benchmark, halving the human-AI alignment gap.

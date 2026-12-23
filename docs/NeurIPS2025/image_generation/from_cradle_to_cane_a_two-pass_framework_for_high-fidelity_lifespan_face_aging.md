@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d0cf1545a9d74988
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/from_cradle_to_cane_a_two-pass_framework_for_high-fidelity_lifespan_face_aging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/from_cradle_to_cane_a_two-pass_framework_for_high-fidelity_lifespan_face_aging/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Cradle to Cane: A Two-Pass Framework for High-Fidelity Lifespan Face Aging
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.20977](https://arxiv.org/abs/2506.20977)  
 **Code**: [https://github.com/byliutao/Cradle2Cane](https://github.com/byliutao/Cradle2Cane)  
 **Area**: Image Generation
-**Keywords**: Face aging, diffusion models, identity preservation, adaptive noise injection, SDXL-Turbo, age-identity trade-off
+**Keywords**: Face aging, diffusion models, identity preservation, adaptive noise injection, SDXL-Turbo, age-identity trade-off  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/from_cradle_to_cane_a_two-pass_framework_for_high-fidelity_lifespan_face_aging/](https://en.papernotes.org/NeurIPS2025/image_generation/from_cradle_to_cane_a_two-pass_framework_for_high-fidelity_lifespan_face_aging/)  
 
 ## TL;DR
 

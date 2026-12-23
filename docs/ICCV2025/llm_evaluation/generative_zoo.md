@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e9c77d4ccb2f8af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/generative_zoo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/generative_zoo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Zoo
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.08101](https://arxiv.org/abs/2412.08101)  
 **Code**: [https://genzoo.is.tue.mpg.de](https://genzoo.is.tue.mpg.de)  
 **Area**: LLM Evaluation
-**Keywords**: Synthetic data generation, animal pose estimation, SMAL, conditional image generation, ControlNet
+**Keywords**: Synthetic data generation, animal pose estimation, SMAL, conditional image generation, ControlNet  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/generative_zoo/](https://en.papernotes.org/ICCV2025/llm_evaluation/generative_zoo/)  
 
 ## TL;DR
 

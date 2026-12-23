@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac7a651c22e0c12e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-MuTeST: A Multilingual Benchmark for Explainable Hate Speech Detection and A Novel LLM-consulted Explanation Framework
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.03194](https://arxiv.org/abs/2601.03194)  
 **Code**: [https://github.com/ziarehman30/X-MuTeST](https://github.com/ziarehman30/X-MuTeST)  
 **Area**: NLP Understanding / Multilingual
-**Keywords**: Hate Speech Detection, Explainability, Multilingual, LLM Explanation, Human-Annotated Rationales
+**Keywords**: Hate Speech Detection, Explainability, Multilingual, LLM Explanation, Human-Annotated Rationales  
+**Web**: [https://en.papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/](https://en.papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/)  
 
 ## TL;DR
 This paper proposes the X-MuTeST framework, which combines LLM semantic reasoning with a two-stage training strategy enhanced by n-gram attention for explainable multilingual hate speech detection. It also introduces the first token-level human-annotated rationale benchmark datasets for Hindi and Telugu.

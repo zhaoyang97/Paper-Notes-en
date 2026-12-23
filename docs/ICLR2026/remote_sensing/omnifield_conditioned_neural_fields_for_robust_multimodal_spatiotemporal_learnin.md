@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a97582feebf493f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniField: Conditioned Neural Fields for Robust Multimodal Spatiotemporal Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VpWDZ3yTBn](https://openreview.net/forum?id=VpWDZ3yTBn)  
 **Code**: To be confirmed  
 **Area**: Remote Sensing  
-**Keywords**: Conditioned Neural Fields, Multimodal Fusion, Spatiotemporal Prediction, Sensor Sparsity, Noise Robustness
+**Keywords**: Conditioned Neural Fields, Multimodal Fusion, Spatiotemporal Prediction, Sensor Sparsity, Noise Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/](https://en.papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/)  
 
 ## TL;DR
 OmniField models "scientific observation data" (climate, air pollution) as a **continuous neural field conditioned on available modalities**. Utilizing Multimodal Crosstalk (MCT) blocks and Iterative Cross-Modal Refinement (ICMR), it aligns heterogeneous signals before decoding. This unified framework supports reconstruction, interpolation, and prediction without gridding or interpolation preprocessing, reducing average error by 22.4% relative to 8 strong baselines while maintaining performance under severe sensor noise.

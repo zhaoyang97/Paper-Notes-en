@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dcdb36df05745db4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResNets Are Deeper Than You Think
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.14386](https://arxiv.org/abs/2506.14386)  
 **Code**: Not yet available  
 **Area**: Deep Learning Theory / Network Architecture
-**Keywords**: Residual networks, function space, inductive bias, trainability, variable-depth networks
+**Keywords**: Residual networks, function space, inductive bias, trainability, variable-depth networks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/](https://en.papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/)  
 
 ## TL;DR
 

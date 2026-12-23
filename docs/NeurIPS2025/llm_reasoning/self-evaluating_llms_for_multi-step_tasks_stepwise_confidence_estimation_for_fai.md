@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e61dc84edbaa4b0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Note 8: PolyMath — Evaluating Mathematical Reasoning in a Multilingual Context
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.07364](https://arxiv.org/abs/2511.07364)  
 **Code**: [GitHub](https://github.com/QwenLM/PolyMath)  
 **Area**: Multilingual LLM, Mathematical Reasoning, Benchmark Evaluation
-**Keywords**: Multilingual benchmark, difficulty stratification, reasoning transfer, language consistency, thinking length
+**Keywords**: Multilingual benchmark, difficulty stratification, reasoning transfer, language consistency, thinking length  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/)  
 
 ## TL;DR
 PolyMath introduces a mathematical reasoning benchmark spanning 18 languages, 4 difficulty levels, and 500 problems, revealing that: (1) reasoning performance varies by up to 10 points across languages; (2) reasoning models exhibit low input–output language consistency, which may affect performance; and (3) thinking length varies substantially across languages — offering new perspectives for multilingual reasoning research.

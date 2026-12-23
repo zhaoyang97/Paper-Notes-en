@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 287b08d9b7264f02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_human-like_rl_agents_through_trajectory_optimization_with_action_quanti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_human-like_rl_agents_through_trajectory_optimization_with_action_quanti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Human-Like RL Agents through Trajectory Optimization with Action Quantization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.15055](https://arxiv.org/abs/2511.15055)  
 **Code**: Available  
 **Area**: Reinforcement Learning
-**Keywords**: Human-like RL, action quantization, trajectory optimization, VQ-VAE, behavior modeling
+**Keywords**: Human-like RL, action quantization, trajectory optimization, VQ-VAE, behavior modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_human-like_rl_agents_through_trajectory_optimization_with_action_quanti/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_human-like_rl_agents_through_trajectory_optimization_with_action_quanti/)  
 
 ## TL;DR
 

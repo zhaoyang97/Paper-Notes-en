@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 2e207f4d25d76651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoRPA: Efficient GUI Automation through LLM-Driven Code Synthesis from Interactions
 
 **Conference**: ICML2026  
@@ -21,6 +24,7 @@ content_hash: 2e207f4d25d76651
 **Code**: None  
 **Area**: LLM Agent  
 **Keywords**: GUI Automation, Robotic Process Automation, Code Synthesis, LLM Agent, Trajectory Distillation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/](https://en.papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/)  
 
 ## TL;DR
 The authors propose the AutoRPA framework, which automatically distills interaction trajectories of ReAct-style GUI Agents into reusable RPA functions via a Translator-Builder pipeline. By combining iterative optimization with a hybrid repair strategy, the method maintains or exceeds original Agent success rates while reducing token consumption by 82%~96%.

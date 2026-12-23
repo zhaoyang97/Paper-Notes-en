@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 12ceba1048c16564
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/wanderland_geometrically_grounded_simulation_for_open-world_embodied_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/wanderland_geometrically_grounded_simulation_for_open-world_embodied_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wanderland: Geometrically Grounded Simulation for Open-World Embodied AI
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: 12ceba1048c16564
 **Code**: [https://ai4ce.github.io/wanderland/](https://ai4ce.github.io/wanderland/)  
 **Area**: Robotics  
 **Keywords**: real-to-sim, 3D Gaussian Splatting, LiDAR-Inertial-Visual SLAM, navigation simulation, geometric grounding, novel view synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/wanderland_geometrically_grounded_simulation_for_open-world_embodied_ai/](https://en.papernotes.org/CVPR2026/robotics/wanderland_geometrically_grounded_simulation_for_open-world_embodied_ai/)  
 
 ## TL;DR
 

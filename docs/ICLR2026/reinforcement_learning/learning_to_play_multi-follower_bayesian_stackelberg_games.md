@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfc42076b48ac182
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Play Multi-Follower Bayesian Stackelberg Games
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01387](https://arxiv.org/abs/2510.01387)  
 **Code**: None  
 **Area**: Game Theory/Online Learning  
-**Keywords**: Stackelberg Games, Bayesian Games, Online Learning, Best Response Regions, Regret Bounds
+**Keywords**: Stackelberg Games, Bayesian Games, Online Learning, Best Response Regions, Regret Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/)  
 
 ## TL;DR
 

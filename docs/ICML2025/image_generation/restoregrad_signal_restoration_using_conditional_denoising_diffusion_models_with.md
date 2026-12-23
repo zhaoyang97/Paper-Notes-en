@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f28a21c50447337d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # RestoreGrad: Signal Restoration Using Conditional Denoising Diffusion Models with Jointly Learned Prior
 
 **Conference**: ICML2025  
 **arXiv**: [2502.13574](https://arxiv.org/abs/2502.13574)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Signal Restoration  
-**Keywords**: Diffusion Models, Signal Restoration, Learnable Prior, VAE-DDPM Integration, Speech Enhancement, Image Restoration
+**Keywords**: Diffusion Models, Signal Restoration, Learnable Prior, VAE-DDPM Integration, Speech Enhancement, Image Restoration  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/](https://en.papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/)  
 
 ## TL;DR
 The RestoreGrad framework is proposed to jointly learn the prior distribution of conditional DDPMs (as opposed to a fixed standard Gaussian) using a Prior Net and a Posterior Net. By leveraging the correlation between degraded and clean signals to construct a more informative prior, it achieves 5-10× faster convergence and 2-2.5× fewer inference steps in speech enhancement and image restoration tasks.

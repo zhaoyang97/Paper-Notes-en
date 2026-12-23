@@ -14,6 +14,9 @@ content_hash: 09c6e2b29115918c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=fWZhqCfsio](https://openreview.net/forum?id=fWZhqCfsio)  
 **Code**: [https://github.com/FFY0/VisionWeave](https://github.com/FFY0/VisionWeave)  
 **Area**: Multimodal Efficiency  
-**Keywords**: Elastic Visual Representations, Visual Token Compression, Gated Spatial Pooler, Granularity Routing, Self-Distillation
+**Keywords**: Elastic Visual Representations, Visual Token Compression, Gated Spatial Pooler, Granularity Routing, Self-Distillation  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/](https://en.papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/)  
 
 ## TL;DR
 VisionWeave equips native-resolution MLLMs with content-adaptive elastic visual representation weaving via a gated spatial pooler, a multi-depth granularity router, and three-stage self-distillation, saving 43.0% of visual tokens on Qwen3.8-27B while retaining 98.9% native performance and achieving a 2.30x end-to-end throughput speedup on SGLang.

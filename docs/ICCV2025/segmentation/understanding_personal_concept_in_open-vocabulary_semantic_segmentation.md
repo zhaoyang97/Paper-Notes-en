@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03d2ddde747d0a46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/understanding_personal_concept_in_open-vocabulary_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/understanding_personal_concept_in_open-vocabulary_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized OVSS: Understanding Personal Concept in Open-Vocabulary Semantic Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.11030](https://arxiv.org/abs/2507.11030)  
 **Code**: None  
 **Area**: Image Segmentation
-**Keywords**: personalized segmentation, open-vocabulary semantic segmentation, text prompt tuning, negative mask proposal, few-shot learning
+**Keywords**: personalized segmentation, open-vocabulary semantic segmentation, text prompt tuning, negative mask proposal, few-shot learning  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/understanding_personal_concept_in_open-vocabulary_semantic_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/understanding_personal_concept_in_open-vocabulary_semantic_segmentation/)  
 
 ## TL;DR
 

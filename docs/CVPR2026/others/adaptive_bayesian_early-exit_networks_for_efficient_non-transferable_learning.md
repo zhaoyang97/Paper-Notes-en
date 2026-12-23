@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 07125cbd265deef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Bayesian Early-Exit Networks for Efficient Non-Transferable Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luan_Adaptive_Bayesian_Early-Exit_Networks_for_Efficient_Non-Transferable_Learning_CVPR_2026_paper.html)  
 **Code**: Not publicly available  
 **Area**: Model IP Protection / Non-transferable Learning / Dynamic Early-Exit Networks  
-**Keywords**: Non-Transferable Learning, Early-Exit Network, Bayesian routing, Model IP protection, dynamic inference
+**Keywords**: Non-Transferable Learning, Early-Exit Network, Bayesian routing, Model IP protection, dynamic inference  
+**Web**: [https://en.papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/](https://en.papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/)  
 
 ## TL;DR
 ENL-DEE redesigns "Non-Transferable Learning (NTL)" as a **Bayesian early-exit network**. By freezing the backbone and training only several early-exit classification heads, it uses entropy-based routing to guide source domain samples to deep exits (preserving performance) and eject target domain samples at shallow exits (non-semantic features, accuracy near random). This significantly strengthens model IP protection while drastically reducing training and inference costs.

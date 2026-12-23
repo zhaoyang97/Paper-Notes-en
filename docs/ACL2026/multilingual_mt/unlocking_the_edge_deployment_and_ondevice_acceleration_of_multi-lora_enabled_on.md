@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10ece019594b8571
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/unlocking_the_edge_deployment_and_ondevice_acceleration_of_multi-lora_enabled_on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/unlocking_the_edge_deployment_and_ondevice_acceleration_of_multi-lora_enabled_on/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Edge: Multi-LoRA On-Device Deployment and Acceleration
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18655](https://arxiv.org/abs/2604.18655)  
 **Code**: None (Samsung internal system)  
 **Area**: Multilingual Translation  
-**Keywords**: On-device LLM deployment, Multi-LoRA, Speculative decoding, Concurrent token generation, INT4 quantization
+**Keywords**: On-device LLM deployment, Multi-LoRA, Speculative decoding, Concurrent token generation, INT4 quantization  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/unlocking_the_edge_deployment_and_ondevice_acceleration_of_multi-lora_enabled_on/](https://en.papernotes.org/ACL2026/multilingual_mt/unlocking_the_edge_deployment_and_ondevice_acceleration_of_multi-lora_enabled_on/)  
 
 ## TL;DR
 

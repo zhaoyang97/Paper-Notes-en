@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ac0ac24244423d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamOn: Diffusion Language Models For Code Infilling Beyond Fixed-size Canvas
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01326](https://arxiv.org/abs/2602.01326)  
 **Code**: [https://github.com/DreamLM/DreamOn](https://github.com/DreamLM/DreamOn)  
 **Area**: LLM/NLP  
-**Keywords**: diffusion language model, code infilling, variable-length generation, discrete diffusion, DLM
+**Keywords**: diffusion language model, code infilling, variable-length generation, discrete diffusion, DLM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/](https://en.papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/)  
 
 ## TL;DR
 DreamOn resolves the fixed-length generation constraint of Diffusion Language Models (DLMs) by introducing two special states, `[expand]` and `[delete]`. This enables variable-length code infilling without architectural modifications, achieving a 26.4% average improvement on HumanEval-Infilling compared to diffusion baselines and reaching performance parity with state-of-the-art (SOTA) autoregressive models.

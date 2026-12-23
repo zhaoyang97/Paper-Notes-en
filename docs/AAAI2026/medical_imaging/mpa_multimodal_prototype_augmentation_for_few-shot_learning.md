@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01c44376c0d972f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/mpa_multimodal_prototype_augmentation_for_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/mpa_multimodal_prototype_augmentation_for_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPA: Multimodal Prototype Augmentation for Few-Shot Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.10143](https://arxiv.org/abs/2602.10143)  
 **Code**: [GitHub](https://github.com/ww36user/MPA)  
 **Area**: Few-Shot Learning / Multimodal Learning
-**Keywords**: Few-Shot Learning, Multimodal Prototype, LLM Semantic Enhancement, Data Augmentation, CLIP
+**Keywords**: Few-Shot Learning, Multimodal Prototype, LLM Semantic Enhancement, Data Augmentation, CLIP  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/mpa_multimodal_prototype_augmentation_for_few-shot_learning/](https://en.papernotes.org/AAAI2026/medical_imaging/mpa_multimodal_prototype_augmentation_for_few-shot_learning/)  
 
 ## TL;DR
 

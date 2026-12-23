@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e934c7f7b7667b57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/mv-ssm_multi-view_state_space_modeling_for_3d_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/mv-ssm_multi-view_state_space_modeling_for_3d_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MV-SSM: Multi-View State Space Modeling for 3D Human Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2509.00649](https://arxiv.org/abs/2509.00649)  
 **Code**: [https://aviralchharia.github.io/MV-SSM](https://aviralchharia.github.io/MV-SSM) (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: Multi-view Human Pose Estimation, State Space Model, Mamba, Cross-view Generalization, Projective Attention
+**Keywords**: Multi-view Human Pose Estimation, State Space Model, Mamba, Cross-view Generalization, Projective Attention  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/mv-ssm_multi-view_state_space_modeling_for_3d_human_pose_estimation/](https://en.papernotes.org/CVPR2025/segmentation/mv-ssm_multi-view_state_space_modeling_for_3d_human_pose_estimation/)  
 
 ## TL;DR
 MV-SSM introduces State Space Models (Mamba) to multi-view 3D human pose estimation for the first time. By explicitly modeling joint spatial sequences at both the feature and keypoint levels through the Projective State Space (PSS) block, combined with Grid Token-guided Bidirectional Scanning (GTBS), it achieves 93.5 AP25 on CMU Panoptic and significantly outperforms prior SOTA methods in cross-camera and cross-scene generalization tests.

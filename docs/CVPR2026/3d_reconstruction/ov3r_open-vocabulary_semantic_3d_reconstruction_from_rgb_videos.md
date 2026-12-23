@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 757410d98f2b7e7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ov3R: Open-Vocabulary Semantic 3D Reconstruction from RGB Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Ov3R_Open-Vocabulary_Semantic_3D_Reconstruction_from_RGB_Videos_CVPR_2026_paper.html)  
 **Code**: Project Page https://zorangong.github.io/Ov3R_page/  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Open-vocabulary segmentation, 3D reconstruction, CLIP, Spatial AI, RGB video
+**Keywords**: Open-vocabulary segmentation, 3D reconstruction, CLIP, Spatial AI, RGB video  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/](https://en.papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/)  
 
 ## TL;DR
 Ov3R performs simultaneous dense 3D reconstruction and open-vocabulary 3D semantic segmentation using only RGB video streams. It consists of CLIP3R, which directly infuses CLIP semantics into a reconstruction network for geometry and object-level semantics, and a 2D-3D OVS module that fuses tri-path features (CLIP3R, DINO, and 3D-CLIP) to "lift" 2D semantics to 3D. It achieves SOTA performance on Replica/7Scenes reconstruction and Replica/ScanNet open-vocabulary segmentation while maintaining approximately 15 FPS.

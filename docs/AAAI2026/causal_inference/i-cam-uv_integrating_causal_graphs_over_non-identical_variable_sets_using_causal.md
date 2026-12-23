@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ddfc452d2940574e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/causal_inference/i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/causal_inference/i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal/) for clean math rendering, diagrams, and cross-venue search.
+
 # I-CAM-UV: Integrating Causal Graphs over Non-Identical Variable Sets Using Causal Additive Models with Unobserved Variables
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.03207](https://arxiv.org/abs/2603.03207)  
 **Code**: Not released  
 **Area**: Causal Inference
-**Keywords**: causal discovery, causal additive model, unobserved variables, non-identical variable sets, graph integration, combinatorial search
+**Keywords**: causal discovery, causal additive model, unobserved variables, non-identical variable sets, graph integration, combinatorial search  
+**Web**: [https://en.papernotes.org/AAAI2026/causal_inference/i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal/](https://en.papernotes.org/AAAI2026/causal_inference/i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal/)  
 
 ## TL;DR
 

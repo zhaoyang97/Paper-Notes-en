@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 32189b01efe8a2b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/information_estimation_with_discrete_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/information_estimation_with_discrete_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information Estimation with Discrete Diffusion
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 32189b01efe8a2b8
 **Code**: [https://github.com/AlbertoForesti/mutinfo-diffusion](https://github.com/AlbertoForesti/mutinfo-diffusion)  
 **Area**: Learning Theory / Information Theoretic Estimation / Discrete Diffusion  
 **Keywords**: Mutual Information Estimation, Entropy Estimation, Discrete Diffusion, Continuous-Time Markov Chains, KL Divergence  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/information_estimation_with_discrete_diffusion/](https://en.papernotes.org/ICLR2026/learning_theory/information_estimation_with_discrete_diffusion/)  
 
 ## TL;DR
 The paper proposes INFO-SEDD, which connects the score function of discrete diffusion (Continuous-Time Markov Chains) to the Dynkin's formula. This allows for the direct estimation of KL divergence, mutual information, and entropy on discrete data, bypassing the conventional "embedding into continuous space" approach. It is significantly more accurate and stable in high-dimensional and high-mutual information scenarios.

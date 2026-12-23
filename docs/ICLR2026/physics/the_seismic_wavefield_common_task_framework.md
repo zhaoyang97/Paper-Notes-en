@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3973c47a9455fcac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Seismic Wavefield Common Task Framework
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u4N7Kl6gzE](https://openreview.net/forum?id=u4N7Kl6gzE)  
 **Code**: https://github.com/CTF-for-Science/ctf4science  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Seismic wavefield, Common Task Framework (CTF), Hidden test set, Multi-metric evaluation, Scientific Machine Learning
+**Keywords**: Seismic wavefield, Common Task Framework (CTF), Hidden test set, Multi-metric evaluation, Scientific Machine Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/](https://en.papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/)  
 
 ## TL;DR
 This paper adapts the "Common Task Framework (CTF)" approach—which catalyzed benchmarks like ImageNet and AlphaZero in NLP/CV—to seismology. It provides three multi-scale seismic wavefield datasets alongside a 12-point scoring protocol using hidden test sets. Evaluating 18 mainstream scientific machine learning models reveals that most complex architectures fail to outperform a naive "all-zero" baseline.

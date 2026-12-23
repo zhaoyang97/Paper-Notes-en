@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3e12dfea8959499b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Policy Contrastive Decoding for Robotic Foundation Models
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 3e12dfea8959499b
 **Project Page**: [https://koorye.github.io/PCD](https://koorye.github.io/PCD)  
 **Code**: https://koorye.github.io/PCD (Available)  
 **Area**: Robotics / Embodied AI / VLA  
-**Keywords**: Robotic Foundation Models, Spurious Correlation, Contrastive Decoding, Training-free Plugin, Generalization
+**Keywords**: Robotic Foundation Models, Spurious Correlation, Contrastive Decoding, Training-free Plugin, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/](https://en.papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/)  
 
 ## TL;DR
 Addressing the issue where generalist robot policies tend to form spurious correlations between irrelevant features (like background/texture) and actions, this paper proposes Policy Contrastive Decoding (PCD). PCD is a training-free, plug-and-play method that performs contrastive decoding between action distributions derived from "original observations" and "object-removed observations." This forces the policy's attention back onto the target object. It is effective for both autoregressive (OpenVLA) and diffusion-based (Octo, $\pi_0$) policies, achieving performance gains of up to 50.6% in simulation and 108% on real hardware.

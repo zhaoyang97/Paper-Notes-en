@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 51ac609f8c890d20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # H-V2X: A Large Scale Highway Dataset for BEV Perception
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Autonomous Driving / BEV Perception Dataset  
-**Keywords**: V2X, Highway, BEV Perception, Object Detection, Trajectory Prediction
+**Keywords**: V2X, Highway, BEV Perception, Object Detection, Trajectory Prediction  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/](https://en.papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/)  
 
 ## TL;DR
 

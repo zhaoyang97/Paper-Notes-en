@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffaa5de46f0e6fc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Efficient Online RLHF with One-Pass Reward Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.07193](https://arxiv.org/abs/2502.07193)  
 **Code**: [github.com/ZinYY/Online_RLHF](https://github.com/ZinYY/Online_RLHF)  
 **Area**: LLM Alignment
-**Keywords**: online RLHF, reward modeling, online mirror descent, contextual dueling bandit, computational efficiency
+**Keywords**: online RLHF, reward modeling, online mirror descent, contextual dueling bandit, computational efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/](https://en.papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/)  
 
 ## TL;DR
 

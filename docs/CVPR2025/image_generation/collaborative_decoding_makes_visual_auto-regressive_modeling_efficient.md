@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5f15fcdd03972f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaborative Decoding Makes Visual Auto-Regressive Modeling Efficient
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17787](https://arxiv.org/abs/2411.17787)  
 **Code**: [https://github.com/czg1225/CoDe](https://github.com/czg1225/CoDe)  
 **Area**: Diffusion Models / Model Compression  
-**Keywords**: Visual Autoregressive (VAR), Next-scale Prediction, Collaborative Decoding, Inference Acceleration, KV Cache Optimization
+**Keywords**: Visual Autoregressive (VAR), Next-scale Prediction, Collaborative Decoding, Inference Acceleration, KV Cache Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/](https://en.papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/)  
 
 ## TL;DR
 This work proposes CoDe (Collaborative Decoding), which decomposes the multi-scale inference of VAR into a collaborative workflow: a large model drafts (low-frequency small scales) and a small model refines (high-frequency large scales). It achieves a 1.7× speedup and a 50% memory reduction, with the FID only slightly increasing from 1.95 to 1.98.

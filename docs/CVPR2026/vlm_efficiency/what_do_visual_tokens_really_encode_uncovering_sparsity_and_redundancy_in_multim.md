@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 039874e96c6f904f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00510](https://arxiv.org/abs/2603.00510)  
 **Code**: [https://github.com/EIT-NLP/EmbedLens](https://github.com/EIT-NLP/EmbedLens)  
 **Area**: Multimodal VLM  
-**Keywords**: visual token analysis, semantic sparsity, MLLM interpretability, attention sink, token redundancy
+**Keywords**: visual token analysis, semantic sparsity, MLLM interpretability, attention sink, token redundancy  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/](https://en.papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/)  
 
 ## TL;DR
 The authors propose the EmbedLens probing tool to systematically analyze the internal structure of visual tokens in MLLMs. They discover that visual tokens are categorized into three types: sink, dead, and alive (approximately 40% are useless). Alive tokens already encode rich semantics before entering the LLM ("pre-linguistic" property), and internal visual computation within the LLM is redundant for most tasks, allowing for direct middle-layer injection.

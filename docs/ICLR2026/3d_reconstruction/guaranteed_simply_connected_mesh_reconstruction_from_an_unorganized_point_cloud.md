@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1ce3c3d0613981eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guaranteed Simply Connected Mesh Reconstruction from an Unorganized Point Cloud
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1ce3c3d0613981eb
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Surface Reconstruction, Point Cloud, Winding Number Field, Helmholtz-Hodge Decomposition, Topological Control, Simply Connected  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/](https://en.papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/)  
 
 ## TL;DR
 Closed triangle meshes are reconstructed from noisy point clouds with an algebraic **guarantee** of simple connectivity (homeomorphic to a 2-sphere) via Helmholtz-Hodge Decomposition (HHD), filling the gap in topological control for existing methods.

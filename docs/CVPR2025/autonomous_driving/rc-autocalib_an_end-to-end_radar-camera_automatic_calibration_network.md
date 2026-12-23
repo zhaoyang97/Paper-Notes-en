@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f900cb2da060e0cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # RC-AutoCalib: An End-to-End Radar-Camera Automatic Calibration Network
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.22427](https://arxiv.org/abs/2505.22427)  
 **Code**: [https://github.com/nycu-acm/RC-AutoCalib](https://github.com/nycu-acm/RC-AutoCalib)  
 **Area**: Autonomous Driving / Sensor Calibration  
-**Keywords**: Radar-Camera Calibration, Online Self-Calibration, Dual-Perspective Representation, Feature Matching, Noise Resistance
+**Keywords**: Radar-Camera Calibration, Online Self-Calibration, Dual-Perspective Representation, Feature Matching, Noise Resistance  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/](https://en.papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/)  
 
 ## TL;DR
 

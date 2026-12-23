@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b8808ca7930d4b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/mv-adapter_multi-view_consistent_image_generation_made_easy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/mv-adapter_multi-view_consistent_image_generation_made_easy/) for clean math rendering, diagrams, and cross-venue search.
+
 # MV-Adapter: Multi-view Consistent Image Generation Made Easy
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.03632](https://arxiv.org/abs/2412.03632)  
 **Code**: [Available](https://huanngzh.github.io/MV-Adapter-Page/)  
 **Area**: Image Generation  
-**Keywords**: Multi-view Generation, Adapter, diffusion model, 3D Generation, Texture Generation
+**Keywords**: Multi-view Generation, Adapter, diffusion model, 3D Generation, Texture Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/mv-adapter_multi-view_consistent_image_generation_made_easy/](https://en.papernotes.org/ICCV2025/image_generation/mv-adapter_multi-view_consistent_image_generation_made_easy/)  
 
 ## TL;DR
 

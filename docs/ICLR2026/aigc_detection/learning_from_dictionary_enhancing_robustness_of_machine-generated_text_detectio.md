@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78b494aad234d985
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning From Dictionary: Enhancing Robustness of Machine-Generated Text Detection in Zero-Shot Language via Adversarial Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bTcFHJo1Zk](https://openreview.net/forum?id=bTcFHJo1Zk)  
 **Code**: https://github.com/Liyuuuu111/MGT-Eval (Available)  
 **Area**: AIGC Detection / Machine-Generated Text Detection / Adversarial Training / Multilingual  
-**Keywords**: Machine-Generated Text Detection, Zero-Shot Language, Adversarial Training, Translation Dictionary, Language-Agnostic Features
+**Keywords**: Machine-Generated Text Detection, Zero-Shot Language, Adversarial Training, Translation Dictionary, Language-Agnostic Features  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/](https://en.papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/)  
 
 ## TL;DR
 To address the sharp drop in robustness of Machine-Generated Text (MGT) detectors on unseen languages, this paper proposes the TASTE framework: it uses translation dictionaries to perform "code-switching" on MGTs to generate multilingual adversarial samples. Combined with a gradient-reversal language discriminator (LAAL loss), it forces the detector to learn language-agnostic features. Using only single-language annotations and translation dictionaries, it improves the average F1 on zero-shot languages to 0.773 and suppresses the average Attack Success Rate to 18.0%.

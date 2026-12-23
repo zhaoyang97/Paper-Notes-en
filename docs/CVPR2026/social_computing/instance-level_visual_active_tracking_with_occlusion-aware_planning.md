@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80eb8c51f3cb9002
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instance-level Visual Active Tracking with Occlusion-Aware Planning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.21453](https://arxiv.org/abs/2604.21453)  
 **Code**: https://github.com/SHWplus/OA-VAT (Available)  
 **Area**: Visual Active Tracking / Embodied AI / UAV Perception  
-**Keywords**: Active Visual Tracking, Instance-level Discrimination, Occlusion Recovery, Diffusion Policy Planning, Prototype Matching
+**Keywords**: Active Visual Tracking, Instance-level Discrimination, Occlusion Recovery, Diffusion Policy Planning, Prototype Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/](https://en.papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/)  
 
 ## TL;DR
 OA-VAT constructs discriminative "instance prototypes" offline from a single reference image to resist similar distractors. It utilizes online EMA-enhanced prototypes and confidence-adaptive Kalman filtering to maintain stable tracking, while training a target-box-conditioned diffusion trajectory planner to actively bypass obstacles and recover the target upon occlusion—achieving an average SR of 0.93 on UnrealCV, 90.8% average CAR on real images, and 81.6% TSR on real UAVs, reaching 35 FPS on an RTX 3090.

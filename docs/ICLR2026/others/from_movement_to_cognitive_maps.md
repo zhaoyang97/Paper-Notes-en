@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 907d4aeadc20fdda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Movement to Cognitive Maps: RNNs Reveal How Locomotor Development Shapes Hippocampal Spatial Coding
 
 **Conference**: ICLR 2026 Oral  
 **OpenReview**: [https://openreview.net/forum?id=8bM7MkxJee](https://openreview.net/forum?id=8bM7MkxJee)  
 **Code**: Yes  
 **Area**: Computational Neuroscience  
-**Keywords**: hippocampus, spatial coding, locomotor development, RNN, place cells, head direction cells, cognitive maps
+**Keywords**: hippocampus, spatial coding, locomotor development, RNN, place cells, head direction cells, cognitive maps  
+**Web**: [https://en.papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/](https://en.papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/)  
 
 ## TL;DR
 Combining cluster analysis of rat pup locomotor development with shallow RNN predictive learning models, this paper provides the first computational evidence that developmental changes in locomotor statistics (crawling → walking → running → adult) drive the sequential emergence of hippocampal spatial-tuned neurons (place cells, head direction cells, and conjunctive cells). The model quantitatively recovers the developmental timeline of rat hippocampal recordings and predicts a gradual increase in conjunctive place-direction cells during development, which was subsequently verified in experimental data.

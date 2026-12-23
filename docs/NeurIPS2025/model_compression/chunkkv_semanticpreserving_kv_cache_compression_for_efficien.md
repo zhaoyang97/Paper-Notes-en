@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12c5b389a5494d30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.00299](https://arxiv.org/abs/2502.00299)  
 **Code**: [https://github.com/NVIDIA/kvpress](https://github.com/NVIDIA/kvpress)  
 **Area**: Model Compression
-**Keywords**: KV cache compression, semantic chunk, layer-wise index reuse, long-context inference, memory efficiency
+**Keywords**: KV cache compression, semantic chunk, layer-wise index reuse, long-context inference, memory efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/](https://en.papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/)  
 
 ## TL;DR
 ChunkKV elevates the basic unit of KV cache compression from discrete tokens to semantic chunks (groups of contiguous tokens). By aggregating attention scores at the chunk level, it selects semantically intact segments for retention, and leverages the high cross-layer index similarity induced by chunking to enable layer-wise index reuse. At a 10% compression ratio, ChunkKV improves over SnapKV/PyramidKV by up to 8.7% and achieves a 26.5% throughput gain.

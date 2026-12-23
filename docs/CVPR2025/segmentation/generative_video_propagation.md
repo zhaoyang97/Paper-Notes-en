@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c6aa4d6725bd015
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/generative_video_propagation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/generative_video_propagation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Video Propagation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19761](https://arxiv.org/abs/2412.19761)  
 **Code**: [https://genprop.github.io/](https://genprop.github.io/)  
 **Area**: Image Segmentation  
-**Keywords**: Video Propagation, Image-to-Video Generation, Video Editing, Object Removal, Selective Content Encoding
+**Keywords**: Video Propagation, Image-to-Video Generation, Video Editing, Object Removal, Selective Content Encoding  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/generative_video_propagation/](https://en.papernotes.org/CVPR2025/segmentation/generative_video_propagation/)  
 
 ## TL;DR
 

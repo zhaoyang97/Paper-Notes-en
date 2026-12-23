@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4344a9333f603e82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/) for clean math rendering, diagrams, and cross-venue search.
+
 # R$^2$TUA: Reconstruction-residual Based Targeted and Untargeted Attack Against Text-Image Person Re-Identification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_R2TUA_Reconstruction_residual_Based_Targeted_and_Untargeted_Attack_Against_Text-Image_Person_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Text-Image Person Re-Identification, Adversarial Attack, Multi-modal Fusion, Reconstruction-residual, Targeted/Untargeted Attack
+**Keywords**: Text-Image Person Re-Identification, Adversarial Attack, Multi-modal Fusion, Reconstruction-residual, Targeted/Untargeted Attack  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/](https://en.papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/)  
 
 ## TL;DR
 $R^2$TUA is the first multi-modal adversarial attack specifically designed for Text-Image Person Re-Identification (TI-ReID). Given an image and an adversarial text prompt, it utilizes progressive multi-modal fusion to inject adversarial identity attributes into the image, followed by a "reconstruction-residual" process to extract nearly invisible perturbations. This approach effectively prevents the original image from being retrieved by its true description (untargeted) while misleading the system towards an adversarial identity (targeted), outperforming all transferable existing attacks across three datasets and three target models.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 30a9ab88e44d886c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/evaluating_and_improving_cultural_awareness_of_reward_models_for_llm_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/evaluating_and_improving_cultural_awareness_of_reward_models_for_llm_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating and Improving Cultural Awareness of Reward Models for LLM Alignment
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 30a9ab88e44d886c
 **Code**: TBD  
 **Area**: LLM Alignment / Reward Models / Cultural Awareness  
 **Keywords**: Reward Model, Cultural Awareness, Multilingual Alignment, RLHF, Verifiable Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/evaluating_and_improving_cultural_awareness_of_reward_models_for_llm_alignment/](https://en.papernotes.org/ICLR2026/llm_alignment/evaluating_and_improving_cultural_awareness_of_reward_models_for_llm_alignment/)  
 
 ## TL;DR
 This paper introduces the CARB (Cultural Awareness Reward Model) benchmark to systematically evaluate the preference judgment capabilities of reward models across 10 cultures and 4 cultural domains. Furthermore, it proposes "Think-as-Locals," which mandates generative reward models to first produce local cultural evaluation criteria before making a judgment. Optimized via RLVR/GRPO, this approach reduces spurious correlations caused by surface linguistic cues.

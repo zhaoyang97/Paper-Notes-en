@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 603fb937216a5df9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree Search With Distributional Predictions
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.32260](https://arxiv.org/abs/2609.32260)  
 **OpenReview**: [https://openreview.net/forum?id=zzqLU5eSbj](https://openreview.net/forum?id=zzqLU5eSbj)  
 **Area**: Learning Theory  
-**Keywords**: Learning-Augmented Algorithms, Tree Search, Distributional Predictions, Pathwidth, Earth Mover's Distance
+**Keywords**: Learning-Augmented Algorithms, Tree Search, Distributional Predictions, Pathwidth, Earth Mover's Distance  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/](https://en.papernotes.org/ICLR2027/learning_theory/tree_search_with_distributional_predictions/)  
 
 ## TL;DR
 This paper designs a deterministic learning-augmented algorithm for searching a hidden target in a tree of pathwidth $k$ given a predicted target distribution of unknown quality, achieving an asymptotically tight $O(H(p) + k\log\eta)$ expected query complexity and cutting query counts by 19%–25% under severe support mismatch on real road networks and million-vertex synthetic trees.

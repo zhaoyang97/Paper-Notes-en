@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a408cd0a4b8f85f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/self-error-instruct_generalizing_from_errors_for_llms_mathematical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/self-error-instruct_generalizing_from_errors_for_llms_mathematical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Error-Instruct: Generalizing from Errors for LLMs Mathematical Reasoning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: a408cd0a4b8f85f8
 **Code**: None  
 **Area**: LLM Reasoning  
 **Keywords**: Mathematical Reasoning, Error Analysis, Training Data Synthesis, Self-Instruct Learning, Iterative Fine-Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/self-error-instruct_generalizing_from_errors_for_llms_mathematical_reasoning/](https://en.papernotes.org/ACL2025/llm_reasoning/self-error-instruct_generalizing_from_errors_for_llms_mathematical_reasoning/)  
 
 ## TL;DR
 

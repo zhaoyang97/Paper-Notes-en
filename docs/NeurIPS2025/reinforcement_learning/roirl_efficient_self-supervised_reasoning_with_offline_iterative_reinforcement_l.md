@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fe2256d61fae339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/roirl_efficient_self-supervised_reasoning_with_offline_iterative_reinforcement_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/roirl_efficient_self-supervised_reasoning_with_offline_iterative_reinforcement_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoiRL: Efficient, Self-Supervised Reasoning with Offline Iterative Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02892](https://arxiv.org/abs/2510.02892)  
 **Code**: Not available  
 **Area**: Reinforcement Learning
-**Keywords**: Offline reinforcement learning, LLM reasoning, self-supervised learning, majority voting, weighted likelihood
+**Keywords**: Offline reinforcement learning, LLM reasoning, self-supervised learning, majority voting, weighted likelihood  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/roirl_efficient_self-supervised_reasoning_with_offline_iterative_reinforcement_l/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/roirl_efficient_self-supervised_reasoning_with_offline_iterative_reinforcement_l/)  
 
 ## TL;DR
 

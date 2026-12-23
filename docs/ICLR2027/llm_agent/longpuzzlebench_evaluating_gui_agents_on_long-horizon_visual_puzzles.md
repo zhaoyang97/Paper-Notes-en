@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 2ee924ec2fdc19ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 2ee924ec2fdc19ef
 **OpenReview**: [https://openreview.net/forum?id=V83SUr7fnZ](https://openreview.net/forum?id=V83SUr7fnZ)  
 **Code**: [https://github.com/AzureStarz/LongPuzzleBench](https://github.com/AzureStarz/LongPuzzleBench)  
 **Area**: LLM Agent  
-**Keywords**: GUI agents, long-horizon visual reasoning, visual puzzle benchmark, dead-end recovery, controlled diagnostics
+**Keywords**: GUI agents, long-horizon visual reasoning, visual puzzle benchmark, dead-end recovery, controlled diagnostics  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/](https://en.papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/)  
 
 ## TL;DR
 This paper introduces LongPuzzleBench, a 114-level native GUI benchmark across six persistent visual puzzle games, and uses controlled state interventions across 14 agents to show that current models fail on hard, long-horizon boards because they optimize for immediate visible progress instead of preserving future options.

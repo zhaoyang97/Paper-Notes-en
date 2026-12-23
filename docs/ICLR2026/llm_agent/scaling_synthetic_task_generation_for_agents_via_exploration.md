@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce8f098c9594bbac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Synthetic Task Generation for Agents via Exploration
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ce8f098c9594bbac
 **Code**: No public code  
 **Area**: LLM Agent / UI Agent / Synthetic Task Generation  
 **Keywords**: Synthetic Task Generation, UI Agent, Environment Exploration, Multimodal LLM, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/](https://en.papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/)  
 
 ## TL;DR
 AUTOPLAY automatically constructs large-scale training data for UI agents by having Multimodal Large Language Models (MLLMs) first proactively explore Android and Ubuntu UI environments, then generating executable tasks based on exploration trajectories and task guidelines. It significantly improves task success rates for mobile and desktop agents after SFT and RL.

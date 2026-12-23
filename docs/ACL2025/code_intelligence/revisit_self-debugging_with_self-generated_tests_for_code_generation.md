@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 1211db01e0c8b5c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/revisit_self-debugging_with_self-generated_tests_for_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/revisit_self-debugging_with_self-generated_tests_for_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisit Self-Debugging with Self-Generated Tests for Code Generation
 
 **Conference**: ACL 2025  
 **Code**: -  
 **Area**: Code Intelligence  
 **Keywords**: code generation, self-debugging, self-generated tests, execution feedback, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/revisit_self-debugging_with_self-generated_tests_for_code_generation/](https://en.papernotes.org/ACL2025/code_intelligence/revisit_self-debugging_with_self-generated_tests_for_code_generation/)  
 
 ## TL;DR
 

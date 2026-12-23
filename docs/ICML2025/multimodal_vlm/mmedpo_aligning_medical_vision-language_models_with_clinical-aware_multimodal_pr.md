@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45c754b3c7cf1d3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMedPO: Aligning Medical Vision-Language Models with Clinical-Aware Multimodal Preference Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.06141](https://arxiv.org/abs/2412.06141)  
 **Code**: [https://github.com/aiming-lab/MMedPO](https://github.com/aiming-lab/MMedPO)  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: Medical VLM, Preference Optimization, Clinical Relevance, Multimodal Alignment, Hallucination Mitigation
+**Keywords**: Medical VLM, Preference Optimization, Clinical Relevance, Multimodal Alignment, Hallucination Mitigation  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/](https://en.papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/)  
 
 ## TL;DR
 This paper proposes MMedPO, a clinical-aware multimodal medical preference optimization method. By constructing multimodal preference data through believable hallucination injection and localized lesion noise addition, and leveraging collaboration among multiple medical LLMs to evaluate clinical relevance as a weighting signal integrated into DPO training, it achieves average improvements of 14.2% and 51.7% on Med-VQA and report generation tasks, respectively.

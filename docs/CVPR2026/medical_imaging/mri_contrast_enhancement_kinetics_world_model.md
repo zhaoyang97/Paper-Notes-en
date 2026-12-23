@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cf5818854efbc624
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # MRI Contrast Enhancement Kinetics World Model
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.19285](https://arxiv.org/abs/2602.19285)  
 **Code**: [GitHub](https://github.com/DD0922/MRI-Contrast-Enhancement-Kinetics-World-Model)  
 **Area**: Medical Imaging  
-**Keywords**: MRI Contrast Enhancement, World Model, Spatiotemporal Consistency Learning, Latent Alignment, Diffusion Model, DCE-MRI
+**Keywords**: MRI Contrast Enhancement, World Model, Spatiotemporal Consistency Learning, Latent Alignment, Diffusion Model, DCE-MRI  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/](https://en.papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/)  
 
 ## TL;DR
 

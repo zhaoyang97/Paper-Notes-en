@@ -14,13 +14,17 @@ content_hash: 618ebac5e320317f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Routing the Lottery: Adaptive Subnetworks for Heterogeneous Data
 
 **Conference**: ICLR 2027  
 **arXiv**: [2601.22141](https://arxiv.org/abs/2601.22141)  
 **OpenReview**: [https://openreview.net/forum?id=L4heLJVter](https://openreview.net/forum?id=L4heLJVter)  
 **Area**: Model Compression  
-**Keywords**: Adaptive Pruning, Lottery Ticket Hypothesis, Heterogeneous Data, Context-Aware Routing, Subnetwork Collapse
+**Keywords**: Adaptive Pruning, Lottery Ticket Hypothesis, Heterogeneous Data, Context-Aware Routing, Subnetwork Collapse  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/](https://en.papernotes.org/ICLR2027/model_compression/routing_the_lottery_adaptive_subnetworks_for_heterogeneous_data/)  
 
 ## TL;DR
 This paper introduces Routing the Lottery (RTL), an adaptive pruning framework that extracts and jointly retrains multiple specialized sparse subnetworks from a single random initialization for distinct classes, semantic clusters, or acoustic environments, outperforming single- and multi-model IMP baselines across classification, implicit neural representations, and speech enhancement with up to 10x fewer parameters than independent models.

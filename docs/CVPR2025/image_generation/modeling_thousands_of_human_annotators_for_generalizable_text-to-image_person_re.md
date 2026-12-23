@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 914aca723e558d7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Thousands of Human Annotators for Generalizable Text-to-Image Person Re-identification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.09962](https://arxiv.org/abs/2503.09962)  
 **Code**: [https://github.com/sssaury/HAM](https://github.com/sssaury/HAM)  
 **Area**: Autonomous Driving / Person Re-identification  
-**Keywords**: Text-to-Image Person Re-identification, Human Annotator Modeling, Description Style Diversity, Prompt Learning, Large-scale Dataset Construction
+**Keywords**: Text-to-Image Person Re-identification, Human Annotator Modeling, Description Style Diversity, Prompt Learning, Large-scale Dataset Construction  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/](https://en.papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/)  
 
 ## TL;DR
 This paper proposes the Human Annotator Modeling (HAM) method. By extracting and clustering style features from human-annotated descriptions, it utilizes learnable prompts to enable MLLMs to simulate thousands of human annotation styles. Combined with Uniform Prototype Sampling (UPS) to further enhance style diversity, HAM automatically constructs a large-scale, high-quality text-image person ReID dataset, significantly improving the generalization ability of ReID models across multiple benchmarks.

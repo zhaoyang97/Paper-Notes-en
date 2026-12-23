@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 210943f2ad4e33d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/tackling_the_xai_disagreement_problem_with_adaptive_feature_grouping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/tackling_the_xai_disagreement_problem_with_adaptive_feature_grouping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tackling the XAI Disagreement Problem with Adaptive Feature Grouping
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 210943f2ad4e33d4
 **Code**: https://github.com/thalesgroup/AGREED  
 **Area**: Explainable AI / Feature Attribution  
 **Keywords**: XAI Disagreement Problem, Feature Attribution, Functional Decomposition, Feature Grouping, Faithfulness Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/tackling_the_xai_disagreement_problem_with_adaptive_feature_grouping/](https://en.papernotes.org/ICLR2026/interpretability/tackling_the_xai_disagreement_problem_with_adaptive_feature_grouping/)  
 
 ## TL;DR
 This paper argues that the core reason for the conflict between post-hoc explainers and faithfulness metrics is the presence of interaction terms between different feature groups. It proposes AGREED, which reduces disagreements between explanation methods by adaptively merging strongly interacting feature groups, leading to more consistent explanations across tabular data and image saliency maps.

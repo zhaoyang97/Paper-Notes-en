@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c89510256b8044d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Prediction-Powered AutoEval with Reliability and Efficiency Guarantees
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18659](https://arxiv.org/abs/2505.18659)  
 **Code**: [https://github.com/kclip/R_AutoEval_plus](https://github.com/kclip/R_AutoEval_plus)  
 **Area**: Model Compression
-**Keywords**: LLM evaluation, prediction-powered inference, autoevaluator, e-value, testing-by-betting
+**Keywords**: LLM evaluation, prediction-powered inference, autoevaluator, e-value, testing-by-betting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/](https://en.papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/)  
 
 ## TL;DR
 This paper proposes the R-AutoEval+ framework, which introduces an adaptive weighting mechanism within the testing-by-betting framework to dynamically regulate reliance on LLM-judge-generated synthetic data. It is the first method to simultaneously guarantee evaluation reliability and sampling efficiency no worse than approaches using only real data under finite samples, validated across three scenarios: LLM quantization, prompt selection, and inference budget allocation.

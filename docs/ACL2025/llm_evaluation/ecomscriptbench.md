@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 8b4b5ce214da71b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/ecomscriptbench/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/ecomscriptbench/) for clean math rendering, diagrams, and cross-venue search.
+
 # EcomScriptBench: A Multi-task Benchmark for E-commerce Script Planning via Step-wise Intention-Driven Product Association
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 8b4b5ce214da71b6
 - **Code**: Not provided
 - **Area**: LLM Evaluation / E-commerce NLP / Script Planning
 - **Keywords**: E-commerce Script Planning, Purchase Intention, Product Association, Benchmark, Multi-task Evaluation
+- **Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/ecomscriptbench/](https://en.papernotes.org/ACL2025/llm_evaluation/ecomscriptbench/)
 
 ## TL;DR
 

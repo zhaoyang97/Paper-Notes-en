@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4b353a57054e767
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeteorPred: A Meteorological Multimodal Large Model and Dataset for Severe Weather Event Prediction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a4b353a57054e767
 **Code**: https://github.com/tsluvjk/MeteorPred  
 **Area**: Multimodal VLM / Meteorological Remote Sensing  
 **Keywords**: Severe weather warning, Multimodal large model, 4D meteorological data, Plug-and-play fusion module, Text-driven attention  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/](https://en.papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/)  
 
 ## TL;DR
 This paper constructs the first large-scale multimodal dataset for severe weather warning, MP-Bench (420,000 pairs of ERA5 meteorological fields and warning texts), and proposes a Multimodal Large Model (MMLM) capable of directly processing 4D meteorological tensors. Through three plug-and-play fusion modules acting on time, space, and vertical pressure levels, high-dimensional meteorological data is aligned with LLMs to generate natural language warnings.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4e807fa9ccb8a438
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/ultragauss_ultrafast_gaussian_reconstruction_of_3d_ultrasound_volumes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/ultragauss_ultrafast_gaussian_reconstruction_of_3d_ultrasound_volumes/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltraGauss: Ultrafast Gaussian Reconstruction of 3D Ultrasound Volumes
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 4e807fa9ccb8a438
 **Paper**: [VGG Project Page](https://www.robots.ox.ac.uk/~vgg/research/UltraGauss/)  
 **Code**: https://www.robots.ox.ac.uk/~vgg/research/UltraGauss/ (Available)  
 **Area**: Medical Imaging / 3D Vision  
-**Keywords**: Ultrasound Imaging, Gaussian Splatting, 2D-to-3D Reconstruction, Probe Plane Intersection, Fetal Brain
+**Keywords**: Ultrasound Imaging, Gaussian Splatting, 2D-to-3D Reconstruction, Probe Plane Intersection, Fetal Brain  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/ultragauss_ultrafast_gaussian_reconstruction_of_3d_ultrasound_volumes/](https://en.papernotes.org/ICLR2026/medical_imaging/ultragauss_ultrafast_gaussian_reconstruction_of_3d_ultrasound_volumes/)  
 
 ## TL;DR
 UltraGauss transforms Gaussian Splatting from "camera projection + depth occlusion" into an ultrasound-specific rendering paradigm of "probe plane intersection + in-plane aggregation." Combined with triangular precision matrix parameterization and two-stage load-balanced CUDA rasterization, it reconstructs 2D ultrasound slices into 3D volumes in ~20 minutes on a single GPU, achieving 0.99 SSIM. Clinical experts generally consider its reconstructions more realistic than baselines.

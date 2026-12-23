@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eabf94a5c97c837a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/why_does_rl_generalize_better_than_sft_a_data-centric_perspective_on_vlm_post-tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/why_does_rl_generalize_better_than_sft_a_data-centric_perspective_on_vlm_post-tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Does RL Generalize Better Than SFT? A Data-Centric Perspective on VLM Post-Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Why_Does_RL_Generalize_Better_Than_SFT_A_Data_Centric_Perspective_CVPR_2026_paper.html)  
 **Code**: https://github.com/byyx666/DC-SFT  
 **Area**: Multimodal VLM / Post-training Generalization Analysis  
-**Keywords**: VLM post-training, RL vs SFT, OOD generalization, data difficulty, GRPO
+**Keywords**: VLM post-training, RL vs SFT, OOD generalization, data difficulty, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/why_does_rl_generalize_better_than_sft_a_data-centric_perspective_on_vlm_post-tr/](https://en.papernotes.org/CVPR2026/multimodal_vlm/why_does_rl_generalize_better_than_sft_a_data-centric_perspective_on_vlm_post-tr/)  
 
 ## TL;DR
 This paper explains why RL (GRPO) post-trained VLMs generalize better to out-of-distribution (OOD) data than SFT from a "data perspective": the advantage of RL does not stem from the algorithm itself, but from its advantage function naturally concentrating training signals on "medium-difficulty" samples, acting as an implicit data filter. Accordingly, the authors propose DC-SFT—explicitly removing hard samples before standard SFT—obtaining results that surpass RL on OOD while being more stable and 3–5 times faster.

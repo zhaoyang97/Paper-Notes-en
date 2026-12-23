@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4fa95a9e414bf8d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/human_hair_reconstruction_with_strand-aligned_3d_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/human_hair_reconstruction_with_strand-aligned_3d_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Hair Reconstruction with Strand-Aligned 3D Gaussians
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 4fa95a9e414bf8d7
 **Code**: [https://eth-ait.github.io/GaussianHaircut](https://eth-ait.github.io/GaussianHaircut)  
 **Area**: Human Understanding  
 **Keywords**: Hair Reconstruction, 3D Gaussian Splatting, Strand-level Modeling, Dual Representation, Coarse-to-fine Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/human_hair_reconstruction_with_strand-aligned_3d_gaussians/](https://en.papernotes.org/ECCV2024/human_understanding/human_hair_reconstruction_with_strand-aligned_3d_gaussians/)  
 
 ## TL;DR
 

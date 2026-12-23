@@ -14,6 +14,9 @@ tags:
 content_hash: 2fb9a2784995c615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization
 
 **Conference**: AAAI2027 (acceptance self-reported by the authors; not independently verified)  
@@ -21,6 +24,7 @@ content_hash: 2fb9a2784995c615
 **Code**: [https://github.com/MingyuanHou/LIMBO](https://github.com/MingyuanHou/LIMBO)  
 **Area**: Optimization  
 **Keywords**: Bayesian optimization, Gaussian process, mechanism basis functions, posterior calibration, acquisition function  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/](https://en.papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/)  
 
 ## TL;DR
 

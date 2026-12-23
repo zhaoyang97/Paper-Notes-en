@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b64442937cc72b3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/revisiting_diffusion_models_from_generative_pre-training_to_one-step_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/revisiting_diffusion_models_from_generative_pre-training_to_one-step_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Diffusion Models: From Generative Pre-training to One-Step Generation
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.09376](https://arxiv.org/abs/2506.09376)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion Distillation, One-Step Generation, GAN Fine-Tuning, Generative Pre-training, Parameter Freezing
+**Keywords**: Diffusion Distillation, One-Step Generation, GAN Fine-Tuning, Generative Pre-training, Parameter Freezing  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/revisiting_diffusion_models_from_generative_pre-training_to_one-step_generation/](https://en.papernotes.org/ICML2025/image_generation/revisiting_diffusion_models_from_generative_pre-training_to_one-step_generation/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 044e766e0370abb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/) for clean math rendering, diagrams, and cross-venue search.
+
 # A2Z-10M+: Geometric Deep Learning with A-to-Z BRep Annotations for AI-Assisted CAD Modeling and Reverse Engineering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12605](https://arxiv.org/abs/2603.12605)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: CAD Reverse Engineering, Boundary Representation (BRep), Multimodal Annotation, Geometric Deep Learning, 3D Scanning, Large-Scale Dataset
+**Keywords**: CAD Reverse Engineering, Boundary Representation (BRep), Multimodal Annotation, Geometric Deep Learning, 3D Scanning, Large-Scale Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/](https://en.papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/)  
 
 ## TL;DR
 

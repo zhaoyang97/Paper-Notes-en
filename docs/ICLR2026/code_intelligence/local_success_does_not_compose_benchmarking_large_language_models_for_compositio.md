@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a85a6c4527e402ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/local_success_does_not_compose_benchmarking_large_language_models_for_compositio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/local_success_does_not_compose_benchmarking_large_language_models_for_compositio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Success Does Not Compose: Benchmarking Large Language Models for Compositional Formal Verification
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a85a6c4527e402ed
 **Code**: TBD  
 **Area**: Code Intelligence / Formal Verification / LLM Evaluation  
 **Keywords**: Formal Verification, Dafny, Compositional Reasoning, Specification Generation, Benchmark, Pass@k  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/local_success_does_not_compose_benchmarking_large_language_models_for_compositio/](https://en.papernotes.org/ICLR2026/code_intelligence/local_success_does_not_compose_benchmarking_large_language_models_for_compositio/)  
 
 ## TL;DR
 This paper introduces **DAFNYCOMP**, the first benchmark for compositional formal specification generation across multi-function programs. It reveals that while leading LLMs achieve over 58% pass rates on single-function Dafny verification, their end-to-end success rates drop nearly to zero (strongest model Pass@8 is only 2%) when 2–5 functions are composed into a call chain, proving that "local success does not compose."

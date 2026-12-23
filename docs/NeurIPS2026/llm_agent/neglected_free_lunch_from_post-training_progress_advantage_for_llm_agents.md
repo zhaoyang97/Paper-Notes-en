@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 4c9f13e79a85012d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.26080](https://arxiv.org/abs/2606.26080)  
 **Code**: [https://github.com/changdaeoh/progress-advantage](https://github.com/changdaeoh/progress-advantage)  
 **Area**: LLM Agents  
-**Keywords**: Process Reward Models, Agentic Reinforcement Learning, Progress Advantage, Test-time Scaling, Uncertainty Quantification
+**Keywords**: Process Reward Models, Agentic Reinforcement Learning, Progress Advantage, Test-time Scaling, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents/)  
 
 ## TL;DR
 Addressing the severe difficulty of constructing process reward models (PRMs) for interactive agents due to long horizons, irreversible actions, and stochastic environment transitions, this paper derives Progress Advantage—a mathematically grounded formulation showing that the log-probability ratio between an RL-trained policy and its reference policy under general stochastic MDPs exactly recovers the optimal advantage function, offering an annotation-free, training-free, and domain-agnostic step-level evaluation signal.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b649ec2a64b65c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forgotten Words: Benchmarking NeoBERT for Dementia Detection in Low-Resource Conversational Filipino and English Speech
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 2b649ec2a64b65c3
 **Code**: https://github.com/rezsam09/Filipino-English-Dementia-Classification  
 **Area**: Clinical NLP / Low-resource Languages  
 **Keywords**: Dementia Detection, Filipino-English, NeoBERT, Cross-lingual Transfer, Bilingual Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/](https://en.papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/)  
 
 ## TL;DR
 This paper evaluates TF-IDF, BERT, NeoBERT, XLM-R, and RoBERTa-Tagalog using 4,000 parallel English-Filipino DementiaBank dialogue transcripts. It finds that cross-lingual robustness in dementia detection primarily stems from language coverage during training rather than modern encoder architectures.

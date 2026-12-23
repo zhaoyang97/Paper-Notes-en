@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c0e7702ff3c57e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioVITA: Biological Dataset, Model, and Benchmark for Visual-Textual-Acoustic Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23883](https://arxiv.org/abs/2603.23883)  
 **Code**: [Project Page](https://dahlian00.github.io/BioVITA_Page/)  
 **Area**: Image Generation  
-**Keywords**: visual-textual-acoustic alignment, cross-modal retrieval, bioacoustics, species identification, multimodal representation learning
+**Keywords**: visual-textual-acoustic alignment, cross-modal retrieval, bioacoustics, species identification, multimodal representation learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/](https://en.papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/)  
 
 ## TL;DR
 The BioVITA framework is proposed, comprising a million-scale tri-modal (image-text-audio) biological dataset, a two-stage alignment model, and a six-direction cross-modal species-level retrieval benchmark, achieving the first unified visual-textual-acoustic representation learning in the biological domain.

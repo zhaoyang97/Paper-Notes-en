@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df1e417c7006b478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Differential and Pointwise Control Approach to Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2404.15617](https://arxiv.org/abs/2404.15617)  
 **Code**: [https://github.com/mpnguyen2/dfPO](https://github.com/mpnguyen2/dfPO)  
 **Area**: Reinforcement Learning / Continuous-Time Control / Scientific Computing
-**Keywords**: Differential RL, Hamiltonian structure, pointwise convergence, scientific computing RL, Pontryagin maximum principle
+**Keywords**: Differential RL, Hamiltonian structure, pointwise convergence, scientific computing RL, Pontryagin maximum principle  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/)  
 
 ## TL;DR
 This paper reformulates the RL problem via the differential dual form of continuous-time control, embeds physical priors through Hamiltonian structure, and proposes the dfPO algorithm for pointwise policy optimization. On scientific computing tasks (surface modeling, grid-based control, molecular dynamics), dfPO surpasses 12 RL baselines with fewer samples.

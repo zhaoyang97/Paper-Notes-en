@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 134b72f9b79ca03b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Metadata Conditioning Accelerates Language Model Pre-training
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.01956](https://arxiv.org/abs/2501.01956)  
 **Code**: [princeton-pli/MeCo](https://github.com/princeton-pli/MeCo)  
 **Area**: LLM Pre-training  
-**Keywords**: Pre-training Acceleration, Metadata Conditioning, Data Efficiency, Controllable Generation, Language Models
+**Keywords**: Pre-training Acceleration, Metadata Conditioning, Data Efficiency, Controllable Generation, Language Models  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/](https://en.papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/)  
 
 ## TL;DR
 

@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Optimal Large Diffusion Language Models
 
 **Conference**: NeurIPS 2026  
@@ -19,6 +22,7 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=VV80K0h5rJ](https://openreview.net/forum?id=VV80K0h5rJ)  
 **Area**: LLM (Other)  
 **Keywords**: diffusion language models, scaling law, compute-optimal, data-constrained, masked diffusion  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/](https://en.papernotes.org/NeurIPS2026/llm_nlp/training_optimal_large_diffusion_language_models/)  
 
 ## TL;DR
 Introduces Quokka, the first comprehensive scaling law for diffusion language models across compute-constrained and data-constrained regimes, revealing that diffusion models are 2–5x more data-hungry than autoregressive models at equivalent FLOPs and modeling the U-shaped overfitting validation loss surface.

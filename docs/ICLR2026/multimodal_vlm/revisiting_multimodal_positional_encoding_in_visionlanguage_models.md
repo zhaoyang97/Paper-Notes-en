@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d4d64a72790f9c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Multimodal Positional Encoding in Vision-Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sCCF4ygDAw](https://openreview.net/forum?id=sCCF4ygDAw)  
 **Code**: https://github.com/JJJYmmm/Multimodal-RoPEs (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Positional Encoding, RoPE, MRoPE, Frequency Allocation, Vision-Language Models
+**Keywords**: Multimodal Positional Encoding, RoPE, MRoPE, Frequency Allocation, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/)  
 
 ## TL;DR
 This paper systematically deconstructs the two pillars of multimodal RoPE—"position design" and "frequency allocation"—distilling three criteria: position consistency, full-spectrum utilization, and preserving text priors. Based on these, the authors propose the architecture-free spatial-reset position design along with two frequency allocation variants, MHRoPE and MRoPE-I, which consistently outperform existing RoPE schemes across 20+ benchmarks in image, video, and grounding tasks.

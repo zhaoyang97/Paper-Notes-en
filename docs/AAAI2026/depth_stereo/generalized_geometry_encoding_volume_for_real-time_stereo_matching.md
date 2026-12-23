@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8269a4786060466
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/depth_stereo/generalized_geometry_encoding_volume_for_real-time_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/depth_stereo/generalized_geometry_encoding_volume_for_real-time_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Geometry Encoding Volume for Real-time Stereo Matching
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.06793](https://arxiv.org/abs/2512.06793)  
 **Code**: [https://github.com/JiaxinLiu-A/GGEV](https://github.com/JiaxinLiu-A/GGEV)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Matching, Real-time Inference, Zero-shot Generalization, Monocular Depth Foundation Model, Dynamic Cost Aggregation
+**Keywords**: Stereo Matching, Real-time Inference, Zero-shot Generalization, Monocular Depth Foundation Model, Dynamic Cost Aggregation  
+**Web**: [https://en.papernotes.org/AAAI2026/depth_stereo/generalized_geometry_encoding_volume_for_real-time_stereo_matching/](https://en.papernotes.org/AAAI2026/depth_stereo/generalized_geometry_encoding_volume_for_real-time_stereo_matching/)  
 
 ## TL;DR
 

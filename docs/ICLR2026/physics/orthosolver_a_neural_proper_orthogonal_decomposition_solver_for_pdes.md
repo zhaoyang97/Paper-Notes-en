@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dcbd6e68d6338bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrthoSolver: A Neural Proper Orthogonal Decomposition Solver For PDEs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9OOmlDrEfn](https://openreview.net/forum?id=9OOmlDrEfn)  
 **Code**: To be confirmed  
 **Area**: Neural PDE Solvers / Reduced Order Modeling  
-**Keywords**: Proper Orthogonal Decomposition (POD), Mutual Information Maximization, Neural Operators, Mode Collapse, Reduced Order Models (ROM)
+**Keywords**: Proper Orthogonal Decomposition (POD), Mutual Information Maximization, Neural Operators, Mode Collapse, Reduced Order Models (ROM)  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/](https://en.papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/)  
 
 ## TL;DR
 This paper reinterprets the classical Proper Orthogonal Decomposition (POD) from an information-theoretic perspective, proving that the "energy maximization" criterion is equivalent to "mutual information (MI) maximization" under linear Gaussian assumptions. Based on this, it proposes OrthoSolver—a neural operator framework that generalizes POD to nonlinear domains via MI maximization combined with orthogonal regularization to prevent mode collapse, outperforming existing SOTA models across 7 PDE benchmarks.

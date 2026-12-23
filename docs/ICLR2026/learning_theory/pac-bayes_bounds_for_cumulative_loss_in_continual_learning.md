@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7ee7c6c1d06b37ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAC-Bayes Bounds for Cumulative Loss in Continual Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hWw269fPov](https://openreview.net/forum?id=hWw269fPov)  
 **Area**: Learning Theory / Continual Learning / PAC-Bayes  
-**Keywords**: Continual Learning, PAC-Bayes, Cumulative Loss, Learning Plasticity, Risk Certificate
+**Keywords**: Continual Learning, PAC-Bayes, Cumulative Loss, Learning Plasticity, Risk Certificate  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/](https://en.papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/)  
 
 ## TL;DR
 This paper generalizes existing online and time-uniform offline PAC-Bayes bounds to the continual learning setting, providing the **first cumulative loss (learning plasticity) bounds applicable to arbitrary task distributions and learning algorithms**, and verifies non-vacuous risk certificates on visual continual learning tasks.

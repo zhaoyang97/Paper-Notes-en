@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2448cb5f570c09b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/automatic_transmission_for_llm_tiers_optimizing_cost_and_accuracy_in_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/automatic_transmission_for_llm_tiers_optimizing_cost_and_accuracy_in_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-AT: Automatic Transmission for LLM Tiers Optimizing Cost and Accuracy
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20921](https://arxiv.org/abs/2505.20921)  
 **Code**: [GitHub](https://github.com/hyudsl/LLM-AT)  
 **Area**: LLM/NLP  
-**Keywords**: LLM Tiers, Model Selection, Cost Optimization, Automatic Upgrade, Accuracy Estimation, Training-Free Routing
+**Keywords**: LLM Tiers, Model Selection, Cost Optimization, Automatic Upgrade, Accuracy Estimation, Training-Free Routing  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/automatic_transmission_for_llm_tiers_optimizing_cost_and_accuracy_in_large_langu/](https://en.papernotes.org/ACL2025/llm_nlp/automatic_transmission_for_llm_tiers_optimizing_cost_and_accuracy_in_large_langu/)  
 
 ## TL;DR
 

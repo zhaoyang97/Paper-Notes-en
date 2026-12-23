@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5164a27b03686b97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/cross-modal_information_flow_in_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/cross-modal_information_flow_in_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-modal Information Flow in Multimodal Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18620](https://arxiv.org/abs/2411.18620)  
 **Code**: [https://github.com/FightingFighting/cross-modal-information-flow-in-MLLM](https://github.com/FightingFighting/cross-modal-information-flow-in-MLLM)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Information Flow, Attention Interpretability, Cross-Modal Fusion, LLaVA, VQA
+**Keywords**: Multimodal Information Flow, Attention Interpretability, Cross-Modal Fusion, LLaVA, VQA  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/cross-modal_information_flow_in_multimodal_large_language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/cross-modal_information_flow_in_multimodal_large_language_models/)  
 
 ## TL;DR
 Through the "attention knockout" method, the flow path of visual and textual information in MLLMs is systematically traced, revealing that visual information integrates into linguistic representations in two stages (first global, then local), and eventually propagates from the question positions to the last position in middle layers to generate the answer.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50cdf4945aa6b8ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/from_heads_to_neurons_causal_attribution_and_steering_in_multi-task_vision-langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/from_heads_to_neurons_causal_attribution_and_steering_in_multi-task_vision-langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Heads to Neurons: Causal Attribution and Steering in Multi-Task Vision-Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17941](https://arxiv.org/abs/2604.17941)  
 **Code**: [github](https://github.com/petergit1/HONES)  
 **Area**: Multimodal VLM  
-**Keywords**: Neuron Attribution, Causal Analysis, Multi-task VLM, Attention Heads, Model Interpretability
+**Keywords**: Neuron Attribution, Causal Analysis, Multi-task VLM, Attention Heads, Model Interpretability  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/from_heads_to_neurons_causal_attribution_and_steering_in_multi-task_vision-langu/](https://en.papernotes.org/ACL2026/multimodal_vlm/from_heads_to_neurons_causal_attribution_and_steering_in_multi-task_vision-langu/)  
 
 ## TL;DR
 

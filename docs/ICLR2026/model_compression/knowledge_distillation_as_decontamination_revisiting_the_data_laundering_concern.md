@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6e87bb0b2ed7e5ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Distillation as Decontamination? Revisiting the "Data Laundering" Concern in Classification Tasks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6e87bb0b2ed7e5ad
 **Code**: https://github.com/hengyu-luo/kd-revisiting-data-laundering-concern  
 **Area**: Model Compression  
 **Keywords**: Knowledge Distillation, Data Contamination, Data Laundering, Evaluation Integrity, Classification Tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/](https://en.papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/)  
 
 ## TL;DR
 The authors systematically examine the severity of "data laundering" (where a contaminated teacher smuggles test set knowledge to a clean student via distillation) across eight classification benchmarks. They find that the inflated accuracy caused by laundering is much smaller than direct contamination and statistically insignificant in most cases. Furthermore, they demonstrate that laundering and direct contamination are distinct phenomena driven by different mechanisms, primarily appearing when there is a large gap between training and test distributions—concluding that knowledge distillation acts more as a "decontaminating" filter than a leakage amplifier.

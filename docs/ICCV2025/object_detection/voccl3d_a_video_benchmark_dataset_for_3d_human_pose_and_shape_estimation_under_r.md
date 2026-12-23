@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 763783e456733794
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/voccl3d_a_video_benchmark_dataset_for_3d_human_pose_and_shape_estimation_under_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/voccl3d_a_video_benchmark_dataset_for_3d_human_pose_and_shape_estimation_under_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # VOccl3D: A Video Benchmark Dataset for 3D Human Pose and Shape Estimation under Real Occlusions
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.06757](https://arxiv.org/abs/2508.06757)  
 **Code**: [https://yashgarg98.github.io/VOccl3D-dataset/](https://yashgarg98.github.io/VOccl3D-dataset/)  
 **Area**: Object Detection
-**Keywords**: Human Pose Estimation, Occlusion, Synthetic Dataset, 3D Gaussian Splatting, SMPL-X
+**Keywords**: Human Pose Estimation, Occlusion, Synthetic Dataset, 3D Gaussian Splatting, SMPL-X  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/voccl3d_a_video_benchmark_dataset_for_3d_human_pose_and_shape_estimation_under_r/](https://en.papernotes.org/ICCV2025/object_detection/voccl3d_a_video_benchmark_dataset_for_3d_human_pose_and_shape_estimation_under_r/)  
 
 ## TL;DR
 

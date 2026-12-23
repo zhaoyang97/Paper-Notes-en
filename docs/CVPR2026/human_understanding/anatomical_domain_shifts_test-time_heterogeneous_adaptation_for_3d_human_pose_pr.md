@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa93e5076edf4e27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anatomical Domain Shifts: Test-time Heterogeneous Adaptation for 3D Human Pose Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Anatomical_Domain_Shifts_Test-time_Heterogeneous_Adaptation_for_3D_Human_Pose_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Human Understanding  
-**Keywords**: Human Pose Prediction, Continuous Test-time Adaptation, Anatomical Heterogeneity, Instance Normalization, EMD Domain Shift Detection
+**Keywords**: Human Pose Prediction, Continuous Test-time Adaptation, Anatomical Heterogeneity, Instance Normalization, EMD Domain Shift Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/](https://en.papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/)  
 
 ## TL;DR
 Addressing Continuous Test-time Adaptation (CTTA) for 3D Human Pose Prediction (HPP), this paper identifies the overlooked fact that "domain shifts are concentrated in specific body parts rather than occurring uniformly across the whole body." It proposes TT-HA: decomposing model parameters into five anatomical subsets (left/right arms, left/right legs, torso), using Instance Normalization (IN) statistics combined with Earth Mover's Distance (EMD) to measure online domain changes for each part. Based on these measurements, self-supervised fine-tuning is applied to parts with minor shifts, while parameters for parts experiencing abrupt changes are rolled back to the source model. This achieved a 4.7% reduction in overall MPJPE and a 9.2% reduction in limb errors.

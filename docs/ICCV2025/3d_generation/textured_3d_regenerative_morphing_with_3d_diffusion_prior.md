@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06012c4987536da2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/textured_3d_regenerative_morphing_with_3d_diffusion_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/textured_3d_regenerative_morphing_with_3d_diffusion_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Textured 3D Regenerative Morphing with 3D Diffusion Prior
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.14316](https://arxiv.org/abs/2502.14316)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Morphing, Diffusion Models, Textured 3D Representation, Attention Fusion, Frequency-Domain Enhancement
+**Keywords**: 3D Morphing, Diffusion Models, Textured 3D Representation, Attention Fusion, Frequency-Domain Enhancement  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/textured_3d_regenerative_morphing_with_3d_diffusion_prior/](https://en.papernotes.org/ICCV2025/3d_generation/textured_3d_regenerative_morphing_with_3d_diffusion_prior/)  
 
 ## TL;DR
 

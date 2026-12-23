@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a741cb19971312c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Bayesian Stopping for Efficient Inference of Consistent LLM Answers
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.05395](https://arxiv.org/abs/2602.05395)  
 **Code**: https://github.com/jh9959-afk/Paper (Available)  
 **Area**: LLM Efficiency / Test-time Computation / Adaptive Self-Consistency  
-**Keywords**: Adaptive Sampling, Self-Consistency, Bayesian Stopping, Sequential Hypothesis Testing, Test-time Scaling
+**Keywords**: Adaptive Sampling, Self-Consistency, Bayesian Stopping, Sequential Hypothesis Testing, Test-time Scaling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/](https://en.papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/)  
 
 ## TL;DR
 This paper models the "Self-Consistency (multiple sampling for majority vote)" problem as a Bayesian optimal stopping problem with prior information. It proposes an $L$-aggregated posterior approximation that tracks only three types of counts: "top-1 frequency, top-2 frequency, and others." The authors theoretically prove that $L=3$ achieves the same asymptotically optimal stopping time as the exact posterior as $\delta \to 0$. Experimentally, it saves 30%–80% of LLM calls on GSM8K and CommonsenseQA at approximately 1.4x the speed of ASC.

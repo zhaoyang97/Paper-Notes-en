@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c82f4b0c18779f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pyramidal Patchification Flow for Visual Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hRfJjmsibX](https://openreview.net/forum?id=hRfJjmsibX)  
 **Code**: https://github.com/fudan-generative-vision/PPFlow  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion Transformer, Flow Matching, Patchification Acceleration, Pyramid, Sampling Efficiency
+**Keywords**: Diffusion Transformer, Flow Matching, Patchification Acceleration, Pyramid, Sampling Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/](https://en.papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/)  
 
 ## TL;DR
 The Diffusion Transformer is enabled to use larger patches (fewer tokens) at high-noise timesteps and smaller patches (more tokens) at low-noise timesteps. By sharing a single DiT backbone and learning individual linear projections for different patch sizes, denoising inference is accelerated by approximately 1.6× to 2.0× with almost no loss in image quality.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cf43c9f0cecf3789
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/) for clean math rendering, diagrams, and cross-venue search.
+
 # KnowledgeSmith: Uncovering Knowledge Updating in LLMs with Model Editing and Unlearning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cf43c9f0cecf3789
 **Code**: [https://github.com/AIFrontierLab/KnowledgeSmith](https://github.com/AIFrontierLab/KnowledgeSmith)  
 **Area**: Safety  
 **Keywords**: Knowledge Editing, Machine Unlearning, Knowledge Graphs, Consistency-Capacity Trade-off, Propagation Asymmetry, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/](https://en.papernotes.org/ICLR2026/llm_safety/knowledgesmith_uncovering_knowledge_updating_in_llms_with_model_editing_and_unle/)  
 
 ## TL;DR
 This paper proposes KnowledgeSmith, which unifies "knowledge editing" and "machine unlearning" into a single constrained optimization problem. By using knowledge graphs (KG) to automatically generate large-scale evaluation benchmarks across different hierarchies (root/intermediate/leaf) and data scales, the study systematically reveals counter-intuitive phenomena in LLM knowledge updates, such as propagation asymmetry, consistency-capacity trade-offs, and subject dependency.

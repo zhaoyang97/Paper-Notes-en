@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c023e4e57e3b9fcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/visualcloze_a_universal_image_generation_framework_via_visual_in-context_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/visualcloze_a_universal_image_generation_framework_via_visual_in-context_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisualCloze: A Universal Image Generation Framework via Visual In-Context Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.07960](https://arxiv.org/abs/2504.07960)  
 **Code**: [https://visualcloze.github.io/](https://visualcloze.github.io/)  
 **Area**: Image Generation / Unified Framework / In-Context Learning
-**Keywords**: universal image generation, visual in-context learning, image infilling, Graph200K, multi-task unification
+**Keywords**: universal image generation, visual in-context learning, image infilling, Graph200K, multi-task unification  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/visualcloze_a_universal_image_generation_framework_via_visual_in-context_learnin/](https://en.papernotes.org/ICCV2025/image_generation/visualcloze_a_universal_image_generation_framework_via_visual_in-context_learnin/)  
 
 ## TL;DR
 

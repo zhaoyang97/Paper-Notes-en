@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9115fd6fe065cfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Policy Violation Detection via Activation-Space Whitening in LLMs
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.03994](https://arxiv.org/abs/2512.03994)  
 **Code**: [GitHub](https://github.com/orgs/FujitsuResearch/repositories)  
 **Area**: Medical Imaging  
-**Keywords**: Policy violation detection, activation-space whitening, out-of-distribution detection, LLM internal representations, training-free
+**Keywords**: Policy violation detection, activation-space whitening, out-of-distribution detection, LLM internal representations, training-free  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/](https://en.papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/)  
 
 ## TL;DR
 

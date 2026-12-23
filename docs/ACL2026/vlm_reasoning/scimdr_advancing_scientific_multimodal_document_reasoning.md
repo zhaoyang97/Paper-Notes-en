@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 395f8cd509548aa5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciMDR: Advancing Scientific Multimodal Document Reasoning
 
 **Conference**: ACL2026  
 **arXiv**: [2603.12249](https://arxiv.org/abs/2603.12249)  
 **Code**: No public code link found  
 **Area**: Multimodal VLM / Scientific Document Understanding  
-**Keywords**: Scientific document reasoning, multimodal QA, data synthesis, long document understanding, evidence localization
+**Keywords**: Scientific document reasoning, multimodal QA, data synthesis, long document understanding, evidence localization  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/](https://en.papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/)  
 
 ## TL;DR
 SciMDR proposes a synthesize-and-reground data construction framework that first synthesizes faithful QA and reasoning chains based on atomic claims, then re-embeds them into full scientific papers for model training. This enables a 7B VLM to approach GPT-5 series performance in scientific multimodal document reasoning.

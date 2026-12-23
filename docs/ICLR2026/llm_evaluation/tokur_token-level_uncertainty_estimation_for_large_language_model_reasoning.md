@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 00742b37b8424ca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokUR: Token-Level Uncertainty Estimation for Large Language Model Reasoning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 00742b37b8424ca4
 **Code**: https://github.com/Wang-ML-Lab/TokUR  
 **Area**: LLM Evaluation / Uncertainty Estimation / Reasoning Reliability  
 **Keywords**: token-level uncertainty, LLM reasoning, Bayesian perturbation, erroneous path detection, test-time scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/](https://en.papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/)  
 
 ## TL;DR
 TokUR utilizes low-rank random perturbations of attention weights to construct a lightweight Bayesian model ensemble. It estimates total, aleatoric, and epistemic uncertainty for each generated token, then aggregates these signals into a response-level confidence score to identify faulty reasoning, filter high-quality answers, and assist in test-time scaling.

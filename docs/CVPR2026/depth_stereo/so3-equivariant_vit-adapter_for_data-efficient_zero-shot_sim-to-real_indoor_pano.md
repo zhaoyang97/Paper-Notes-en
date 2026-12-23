@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9fa79fd42b1fefa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/) for clean math rendering, diagrams, and cross-venue search.
+
 # SO(3)-Equivariant ViT-Adapter for Data-Efficient Zero-Shot Sim-to-Real Indoor Panoramic Depth Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_SO3-Equivariant_ViT-Adapter_for_Data-Efficient_Zero-Shot_Sim-to-Real_Indoor_Panoramic_Depth_Estimation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Panoramic depth estimation, SO(3)-equivariant, ViT-Adapter, Zero-shot, Sim-to-Real
+**Keywords**: Panoramic depth estimation, SO(3)-equivariant, ViT-Adapter, Zero-shot, Sim-to-Real  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/](https://en.papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/)  
 
 ## TL;DR
 Add an **SO(3)-equivariant adapter** to a frozen perspective pre-trained ViT (Depth Anything V2). By training on only 6.5K synthetic panoramas with zero real data, the framework transfers the zero-shot generalization capabilities of perspective models to 360° panoramas, outperforming real-data-dependent PanDA in zero-shot sim-to-real on Matterport3D / Stanford2D3D.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d01d075f895b0f87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deformation-based In-Context Learning for Point Cloud Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02845](https://arxiv.org/abs/2604.02845)  
 **Code**: [Link](https://github.com/linchengxing/DeformPIC)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud In-Context Learning, Deformation Networks, Geometric Reasoning, Masked Point Modeling, Multi-task Generalist Model
+**Keywords**: Point Cloud In-Context Learning, Deformation Networks, Geometric Reasoning, Masked Point Modeling, Multi-task Generalist Model  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/](https://en.papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/)  
 
 ## TL;DR
 Ours proposes DeformPIC, which redefines point cloud In-Context Learning from the "mask reconstruction" paradigm to a "deformation transfer" paradigm. By utilizing a Deformation Extraction Network to extract task semantics and a Deformation Transfer Network to migrate deformations to query point clouds, it reduces CD by 1.6, 1.8, and 4.7 in reconstruction, denoising, and registration tasks, respectively.

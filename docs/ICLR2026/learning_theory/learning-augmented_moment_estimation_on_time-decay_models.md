@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 2385d028c8521008
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning-Augmented Moment Estimation on Time-Decay Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x0xBJxrVTy](https://openreview.net/forum?id=x0xBJxrVTy)  
 **Code**: https://github.com/ndsoham/learning-augmented-fp-time-decay  
 **Area**: Learning Theory / Streaming Algorithms / Learning-Augmented Algorithms  
-**Keywords**: Time-decaying streams, Moment estimation, Heavy-hitter oracle, Smooth histograms, Sliding windows
+**Keywords**: Time-decaying streams, Moment estimation, Heavy-hitter oracle, Smooth histograms, Sliding windows  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/](https://en.papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/)  
 
 ## TL;DR
 This paper introduces "ML-predicted heavy-hitter oracles" into **time-decaying stream models** (including polynomial decay, exponential decay, and sliding windows). By employing a **suffix-compatible oracle** that only predicts heavy elements in "stream suffixes" combined with a **smoothness reduction**, existing learning-augmented streaming $F_p$ moment estimation algorithms are ported to time-decay scenarios almost losslessly, resulting in space-near-optimal, implementable, and formally guaranteed algorithms.

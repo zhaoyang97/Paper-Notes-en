@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 305a0a538089a2d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/localized_concept_erasure_in_text-to-image_diffusion_models_via_high-level_repre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/localized_concept_erasure_in_text-to-image_diffusion_models_via_high-level_repre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Localized Concept Erasure in Text-to-Image Diffusion Models via High-Level Representation Misdirection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 305a0a538089a2d5
 **Code**: [GitHub](https://github.com/Coffeeloveman/HiRM)  
 **Area**: Diffusion Models / Safety / Unlearning  
 **Keywords**: Concept Erasure, Text Encoder, Causal Tracing, Representation Misdirection, Modular Safety Patch  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/localized_concept_erasure_in_text-to-image_diffusion_models_via_high-level_repre/](https://en.papernotes.org/ICLR2026/image_generation/localized_concept_erasure_in_text-to-image_diffusion_models_via_high-level_repre/)  
 
 ## TL;DR
 

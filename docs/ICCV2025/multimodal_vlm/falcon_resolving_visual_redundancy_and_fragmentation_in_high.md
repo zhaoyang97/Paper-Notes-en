@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a84a5d73867c5ff6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/) for clean math rendering, diagrams, and cross-venue search.
+
 # FALCON: Resolving Visual Redundancy and Fragmentation in High-resolution Multimodal Large Language Models via Visual Registers
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.16297](https://arxiv.org/abs/2501.16297)  
 **Code**: [Available](https://github.com/JiuTian-VL/JiuTian-FALCON)  
 **Area**: Multimodal VLM / High-resolution Understanding
-**Keywords**: Visual Registers, Token Compression, Visual Redundancy, Visual Fragmentation, High-resolution MLLM
+**Keywords**: Visual Registers, Token Compression, Visual Redundancy, Visual Fragmentation, High-resolution MLLM  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/](https://en.papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/)  
 
 ## TL;DR
 

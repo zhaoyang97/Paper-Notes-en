@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a0fe37fb7ccbd82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/code_world_models_for_general_game_playing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/code_world_models_for_general_game_playing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Code World Models for General Game Playing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1UoB7IWiku](https://openreview.net/forum?id=1UoB7IWiku)  
 **Code**: None (Experiments based on OpenSpiel)  
 **Area**: Code Intelligence / Agent / LLM Reasoning  
-**Keywords**: Code World Models, General Game Playing, MCTS, Imperfect Information Games, Program Synthesis
+**Keywords**: Code World Models, General Game Playing, MCTS, Imperfect Information Games, Program Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/code_world_models_for_general_game_playing/](https://en.papernotes.org/ICLR2026/code_intelligence/code_world_models_for_general_game_playing/)  
 
 ## TL;DR
 Instead of using the LLM as a direct "player," it is tasked with **translating game rules and a few match trajectories into executable Python Code World Model (CWM)** (including state transitions, legal actions, terminal state detection, plus value functions and hidden state inference functions). This code is then processed by classical planners like MCTS/ISMCTS for deep search. Across 10 games (including 4 entirely new OOD games), the approach tied with or outperformed Gemini 2.5 Pro in 9 games.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b3ac10eac19e2cde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-directional Autoregressive Diffusion for Large Complex Motion Interpolation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Bi-directional_Autoregressive_Diffusion_for_Large_Complex_Motion_Interpolation_CVPR_2026_paper.html)  
 **Code**: Provided via the project page (The paper states "Please visit the project page for the code"; the specific repository URL is not provided in the text ⚠️ refer to the original text)  
 **Area**: Video Frame Interpolation / Diffusion Models / Human Motion  
-**Keywords**: Video frame interpolation, autoregressive diffusion, DINOv3 motion representation, large complex motion, temporal consistency
+**Keywords**: Video frame interpolation, autoregressive diffusion, DINOv3 motion representation, large complex motion, temporal consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/](https://en.papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/)  
 
 ## TL;DR
 ARVFI reformulates video frame interpolation from "generating all intermediate frames at once" to "generating frames autoregressively from two endpoints towards the center." By replacing optical flow with DINOv3 features as the motion representation, it significantly enhances interpolation accuracy for large complex motions (leading in FID across benchmarks) while reducing sampling to 15 steps—approximately 3x faster than its backbone, Wan.

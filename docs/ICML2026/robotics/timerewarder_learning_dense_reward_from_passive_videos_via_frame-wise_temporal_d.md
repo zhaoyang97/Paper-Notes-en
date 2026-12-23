@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb42ca813c08ab9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeRewarder: Learning Dense Reward from Passive Videos via Frame-wise Temporal Distance
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2509.26627](https://arxiv.org/abs/2509.26627)  
 **Code**: timerewarder.github.io (Project Page)  
 **Area**: Robotics / Reinforcement Learning / Imitation Learning  
-**Keywords**: Dense Reward Learning, Temporal Distance, Passive Videos, Meta-World, DrQ-v2
+**Keywords**: Dense Reward Learning, Temporal Distance, Passive Videos, Meta-World, DrQ-v2  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/](https://en.papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/)  
 
 ## TL;DR
 TimeRewarder formalizes "task progress" as the normalized temporal distance between video frame pairs. It trains a self-supervised ViT distance regressor using only action-free expert videos and provides the predicted distance between adjacent frames as a dense reward to DrQ-v2. On 10 Meta-World tasks, it approaches a 9/10 success rate within 200K interactions, even outperforming manually designed environmental dense rewards.

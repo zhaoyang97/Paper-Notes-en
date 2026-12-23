@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25eb847815b679c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAG-IGBench: Innovative Evaluation for RAG-based Interleaved Generation in Open-domain Question Answering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.05119](https://arxiv.org/abs/2512.05119)  
 **Code**: [https://github.com/USTC-StarTeam/RAG-IGBench](https://github.com/USTC-StarTeam/RAG-IGBench)  
 **Area**: Information Retrieval
-**Keywords**: interleaved image-text generation, retrieval-augmented generation, multimodal evaluation, open-domain question answering, benchmark
+**Keywords**: interleaved image-text generation, retrieval-augmented generation, multimodal evaluation, open-domain question answering, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/](https://en.papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/)  
 
 ## TL;DR
 This paper introduces RAG-IGBench, a benchmark specifically designed to evaluate the quality of interleaved image-text content generated via retrieval-augmented generation. It proposes novel automatic evaluation metrics spanning three dimensions—text quality, image quality, and image-text consistency—and demonstrates strong correlation with human evaluation.

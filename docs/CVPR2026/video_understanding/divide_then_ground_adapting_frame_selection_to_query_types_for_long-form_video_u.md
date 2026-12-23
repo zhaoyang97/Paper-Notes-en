@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d83d7137b37b032
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/divide_then_ground_adapting_frame_selection_to_query_types_for_long-form_video_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/divide_then_ground_adapting_frame_selection_to_query_types_for_long-form_video_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIvide, then Ground: Adapting Frame Selection to Query Types for Long-Form Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.04000](https://arxiv.org/abs/2512.04000)  
 **Code**: [GitHub](https://github.com/Jialuo-Li/DIG)  
 **Area**: Video Understanding  
-**Keywords**: Long video understanding, Frame selection, Query classification, Content-adaptive sampling, Large Multimodal Models (LMMs)
+**Keywords**: Long video understanding, Frame selection, Query classification, Content-adaptive sampling, Large Multimodal Models (LMMs)  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/divide_then_ground_adapting_frame_selection_to_query_types_for_long-form_video_u/](https://en.papernotes.org/CVPR2026/video_understanding/divide_then_ground_adapting_frame_selection_to_query_types_for_long-form_video_u/)  
 
 ## TL;DR
 

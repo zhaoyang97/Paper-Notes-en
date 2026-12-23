@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4e96867f1799162d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Determination of Network Width via Neural Tangent Kernel
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0elvad3gEu](https://openreview.net/forum?id=0elvad3gEu)  
 **Code**: https://github.com/Suna-D/cardinal-width  
 **Area**: Learning Theory / Neural Tangent Kernel / Network Width Selection  
-**Keywords**: Neural Tangent Kernel, minimum eigenvalue, generalization error bound, network width, training-free
+**Keywords**: Neural Tangent Kernel, minimum eigenvalue, generalization error bound, network width, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/](https://en.papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/)  
 
 ## TL;DR
 This paper uses the **minimum eigenvalue** $\mu_{\min}$ of the Neural Tangent Kernel (NTK) to theoretically bound the test error of infinite and finite-width networks. Based on this, it proposes a **training-free** metric: scanning $\mu_{\min}$ at different widths during initialization to find the inflection point where growth saturates, defined as the "cardinal width"—the point beyond which further widening yields no additional generalization benefit.

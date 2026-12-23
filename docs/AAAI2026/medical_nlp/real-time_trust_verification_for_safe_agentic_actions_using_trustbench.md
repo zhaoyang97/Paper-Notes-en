@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: afe00a395d04ec05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Trust Verification for Safe Agentic Actions Using TrustBench
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.09157](https://arxiv.org/abs/2603.09157)  
 **Code**: None  
 **Area**: LLM Agents
-**Keywords**: Trust Verification, Agent Safety, TrustBench, Real-Time Monitoring
+**Keywords**: Trust Verification, Agent Safety, TrustBench, Real-Time Monitoring  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/](https://en.papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/)  
 
 
 ## TL;DR

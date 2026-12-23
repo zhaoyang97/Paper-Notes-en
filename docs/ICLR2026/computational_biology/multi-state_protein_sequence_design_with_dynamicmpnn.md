@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 4beaf8d27dc46693
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-state Protein Sequence Design with DynamicMPNN
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 4beaf8d27dc46693
 **Code**: To be confirmed  
 **Area**: Computational Biology / Protein Design (Inverse Folding)  
 **Keywords**: Multi-conformational design, Inverse folding, ProteinMPNN, Geometric deep learning, GVP-GNN, AlphaFold3, Metamorphic proteins  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/](https://en.papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/)  
 
 ## TL;DR
 DynamicMPNN is the first "explicit" multi-state inverse folding model that directly learns the joint conditional distribution $p(Y|X_1,\dots,X_m)$ for a single sequence across multiple conformations. It improves the sequence recovery of ProteinMPNN by 12% and decoy-normalized RMSD self-consistency by 31% on multi-state protein benchmarks.

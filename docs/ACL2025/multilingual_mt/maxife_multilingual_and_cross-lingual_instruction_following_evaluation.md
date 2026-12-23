@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 745848c46d7c17f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/maxife_multilingual_and_cross-lingual_instruction_following_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/maxife_multilingual_and_cross-lingual_instruction_following_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaXIFE: Multilingual and Cross-lingual Instruction Following Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01776](https://arxiv.org/abs/2506.01776)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Multilingual evaluation, cross-lingual instruction following, evaluation benchmark, rule-based evaluation, model-based evaluation
+**Keywords**: Multilingual evaluation, cross-lingual instruction following, evaluation benchmark, rule-based evaluation, model-based evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/maxife_multilingual_and_cross-lingual_instruction_following_evaluation/](https://en.papernotes.org/ACL2025/multilingual_mt/maxife_multilingual_and_cross-lingual_instruction_following_evaluation/)  
 
 ## TL;DR
 

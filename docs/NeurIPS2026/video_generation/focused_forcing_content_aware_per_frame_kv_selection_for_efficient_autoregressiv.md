@@ -12,13 +12,17 @@ tags:
   - Diffusion Inference
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focused Forcing: Content-Aware Per-Frame KV Selection for Efficient Autoregressive Video Diffusion
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.18346](https://arxiv.org/abs/2605.18346)  
 **Code**: [https://github.com/sjtu-caipl/focused-forcing](https://github.com/sjtu-caipl/focused-forcing)  
 **Area**: Video Generation  
-**Keywords**: Autoregressive Video Diffusion, KV Cache Compression, Content-Aware Selection, Per-Frame History Retrieval, Variable-Length FlashAttention
+**Keywords**: Autoregressive Video Diffusion, KV Cache Compression, Content-Aware Selection, Per-Frame History Retrieval, Variable-Length FlashAttention  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/](https://en.papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/)  
 
 ## TL;DR
 

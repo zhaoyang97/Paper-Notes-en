@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15c3dc138533005b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embracing Anisotropy: Turning Massive Activations into Interpretable Control Knobs for Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2603.00029](https://arxiv.org/abs/2603.00029)  
 **Code**: https://github.com/nyancat0222/dimension-analyzer  
 **Area**: Interpretability / Activation Steering  
-**Keywords**: anisotropy, massive activations, domain-critical dimensions, activation steering, jailbreaking
+**Keywords**: anisotropy, massive activations, domain-critical dimensions, activation steering, jailbreaking  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/](https://en.papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/)  
 
 ## TL;DR
 This paper reinterprets "massive activations," often regarded as outliers in LLMs, as interpretable domain-critical dimensions. It identifies these dimensions using a training-free activation magnitude criterion and performs activation steering exclusively on these dimensions, proving more effective than full-dimension steering in domain adaptation and jailbreaking scenarios.

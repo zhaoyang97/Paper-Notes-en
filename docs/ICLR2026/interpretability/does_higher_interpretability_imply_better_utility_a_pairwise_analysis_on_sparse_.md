@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7889dfd7373d1331
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Higher Interpretability Imply Better Utility? A Pairwise Analysis on Sparse Autoencoders
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7889dfd7373d1331
 **Code**: [https://github.com/Xu0615/SAE4Steer](https://github.com/Xu0615/SAE4Steer)  
 **Area**: Interpretability & Steering  
 **Keywords**: Sparse Autoencoder, LLM Steering, Interpretability-Utility Gap, Feature Selection, Kendall's $\tau$  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/](https://en.papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/)  
 
 ## TL;DR
 The authors trained 90 SAEs for systematic comparison and found only a weak positive correlation between "more interpretable features" and "better steering utility" ($\tau_b \approx 0.30$). They proposed the **$\Delta$Token Confidence** feature selection criterion, which improves steering scores by 52.52%. On the selected high-efficiency features, the correlation between interpretability and steering utility completely disappeared or even became negative.

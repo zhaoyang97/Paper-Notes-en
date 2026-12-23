@@ -15,13 +15,17 @@ date: 2026-12-01
 content_hash: 2602061380000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Matching for Offline Reinforcement Learning with Discrete Actions
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.06138](https://arxiv.org/abs/2602.06138)  
 **OpenReview**: [https://openreview.net/forum?id=ImlV9V1zY1](https://openreview.net/forum?id=ImlV9V1zY1)  
 **Area**: Reinforcement Learning  
-**Keywords**: Offline Reinforcement Learning, Discrete Flow Matching, Continuous-Time Markov Chains, Multi-Objective RL, Multi-Agent RL
+**Keywords**: Offline Reinforcement Learning, Discrete Flow Matching, Continuous-Time Markov Chains, Multi-Objective RL, Multi-Agent RL  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/)  
 
 ## TL;DR
 This paper introduces QDFM, an energy-guided discrete flow matching framework for offline reinforcement learning that models policy dynamics via Continuous-Time Markov Chains and Q-weighted regression, theoretically recovering the exact KL-regularized optimal policy without auxiliary classifiers.

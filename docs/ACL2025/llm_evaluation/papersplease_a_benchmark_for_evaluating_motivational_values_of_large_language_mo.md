@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fd433f767fda782
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # PapersPlease: A Benchmark for Evaluating Motivational Values of Large Language Models Based on ERG Theory
 
 **Conference**: ACL 2025 (GEM2 Workshop)  
 **arXiv**: [2506.21961](https://arxiv.org/abs/2506.21961)  
 **Code**: [https://github.com/yeonsuuuu28/papers-please](https://github.com/yeonsuuuu28/papers-please)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Value Assessment, ERG Theory, Role-playing, Social Bias, Moral Reasoning
+**Keywords**: LLM Value Assessment, ERG Theory, Role-playing, Social Bias, Moral Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/](https://en.papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/)  
 
 ## TL;DR
 This paper proposes the PapersPlease benchmark, containing 3,700 moral dilemma scenarios based on Alderfer's ERG motivation theory. By instructing LLMs to role-play as immigration officers deciding on applicant entry, this benchmark reveals significant differences in motivational value prioritization across six LLMs, as well as biases toward marginalized social groups.

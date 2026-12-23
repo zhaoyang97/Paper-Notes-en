@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4af5bc37d24b128c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/when_avsr_meets_video_conferencing_dataset_degradation_and_the_hidden_mechanism_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/when_avsr_meets_video_conferencing_dataset_degradation_and_the_hidden_mechanism_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When AVSR Meets Video Conferencing: Dataset, Degradation, and the Hidden Mechanism Behind Performance Collapse
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_When_AVSR_Meets_Video_Conferencing_Dataset_Degradation_and_the_Hidden_CVPR_2026_paper.html)  
 **Code/Data**: https://huggingface.co/datasets/nccm2p2/MLD-VC  
 **Area**: Audio-Visual Speech Recognition / Datasets & Analysis  
-**Keywords**: AVSR, Video Conferencing, Lombard Effect, Formant Shift, Speech Enhancement
+**Keywords**: AVSR, Video Conferencing, Lombard Effect, Formant Shift, Speech Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/others/when_avsr_meets_video_conferencing_dataset_degradation_and_the_hidden_mechanism_/](https://en.papernotes.org/CVPR2026/others/when_avsr_meets_video_conferencing_dataset_degradation_and_the_hidden_mechanism_/)  
 
 ## TL;DR
 The authors perform the first systematic evaluation of mainstream Audio-Visual Speech Recognition (AVSR) models in real video conferencing (VC) scenarios, finding that error rates skyrocket from 0.93%/0.56% to the 33% range. Consequently, they construct the first VC-oriented multimodal dataset, MLD-VC (31 speakers, 22.79 hours, 4 platforms, with explicit Lombard effect injection). By deconstructing the transmission pipeline, they identify that "speech enhancement algorithms shifting F1/F2 formants upward" is the hidden culprit behind performance collapse; fine-tuning on MLD-VC reduces the average CER by 17.5%.

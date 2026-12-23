@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cfaaec865066f4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selectively Extracting and Injecting Visual Attributes into Text-to-Image Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Selectively_Extracting_and_Injecting_Visual_Attributes_into_Text-to-Image_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Text-to-Image / Concept Learning  
-**Keywords**: Text-to-Image, Visual Attribute Extraction, Concept Injection, Textual Inversion, Distilled Embedding
+**Keywords**: Text-to-Image, Visual Attribute Extraction, Concept Injection, Textual Inversion, Distilled Embedding  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/](https://en.papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/)  
 
 ## TL;DR
 This paper proposes a method to extract only a "specified visual attribute" (such as color, material, pose, or camera angle) from a **single reference image** and inject it into a text-to-image model. By leveraging a VLM to automatically construct a training prompt that "describes non-target attributes", alongside two new embeddings—the **distilled embedding** (which isolates target features from tokens using a text Transformer) and the **residual embedding** (which absorbs the remaining attributes to stabilize optimization)—the optimized text token is forced to represent only the target concept. The attribute selectivity of this method outperforms existing approaches like TokenVerse, U-VAP, and ProSpect on a self-built dataset.

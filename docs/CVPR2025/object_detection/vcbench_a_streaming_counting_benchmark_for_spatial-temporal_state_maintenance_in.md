@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dea17ae4bc2aacde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # VCBench: A Streaming Counting Benchmark for Spatial-Temporal State Maintenance in Long Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12703](https://arxiv.org/abs/2603.12703)  
 **Code**: GitHub (see project page)  
 **Area**: Video Understanding  
-**Keywords**: Streaming video evaluation, counting benchmark, spatial-temporal state maintenance, long video understanding, Video LLM
+**Keywords**: Streaming video evaluation, counting benchmark, spatial-temporal state maintenance, long video understanding, Video LLM  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/](https://en.papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/)  
 
 ## TL;DR
 VCBench repositions counting as a minimal probe to diagnose the "spatial-temporal state maintenance" capability of video models. It proposes 8 subcategories covering object counting (current state/identity tracking) and event counting (instantaneous events/periodic activities). By observing model prediction trajectories through streaming multi-point queries along the timeline, mainstream models are evaluated on 406 videos and 4,576 query points, revealing that current models still exhibit significant deficiencies in spatial-temporal state maintenance.

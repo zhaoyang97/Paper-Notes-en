@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 8e4067b948a67154
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_large_language_models_for_automated_review_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_large_language_models_for_automated_review_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Empirical Study of Large Language Models for Automated Review Generation
 
 **Conference**: ACL 2025  
 **Area**: LLM/NLP  
-**Keywords**: Automated Review Generation, Large Language Models, Academic Peer Review, Text Generation Quality, Review Automation
+**Keywords**: Automated Review Generation, Large Language Models, Academic Peer Review, Text Generation Quality, Review Automation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_large_language_models_for_automated_review_generation/](https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_large_language_models_for_automated_review_generation/)  
 
 ## TL;DR
 This paper presents a systematic empirical study evaluating the capabilities of various large language models (LLMs) in automatically generating peer reviews for academic papers. It analyzes the quality, consistency, and utility of the generated reviews, uncovering the strengths, weaknesses, and directions for improvement of current LLMs in the task of review generation.

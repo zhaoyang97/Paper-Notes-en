@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3ced1925bed9f414
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Paper Copilot: Tracking the Evolution of Peer Review in AI Conferences
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13201](https://arxiv.org/abs/2510.13201)  
 **Code**: [Project Page](https://papercopilot.com)  
 **Area**: Scientometrics / Review Analysis  
-**Keywords**: Peer Review, Rating Dynamics, Decision Entropy, Conference Statistics, Dataset, LLM Metadata Extraction
+**Keywords**: Peer Review, Rating Dynamics, Decision Entropy, Conference Statistics, Dataset, LLM Metadata Extraction  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/](https://en.papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/)  
 
 ## TL;DR
 

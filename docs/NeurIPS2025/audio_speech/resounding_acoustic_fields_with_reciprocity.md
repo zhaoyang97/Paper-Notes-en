@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5be7918b4e29b4ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/resounding_acoustic_fields_with_reciprocity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/resounding_acoustic_fields_with_reciprocity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resounding Acoustic Fields with Reciprocity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20602](https://arxiv.org/abs/2510.20602)  
 **Code**: [Available](https://waves.seas.upenn.edu/projects/versa)  
 **Area**: Audio/Speech / Acoustic Modeling
-**Keywords**: acoustic field learning, reciprocity, impulse response, data augmentation, self-supervised learning
+**Keywords**: acoustic field learning, reciprocity, impulse response, data augmentation, self-supervised learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/resounding_acoustic_fields_with_reciprocity/](https://en.papernotes.org/NeurIPS2025/audio_speech/resounding_acoustic_fields_with_reciprocity/)  
 
 ## TL;DR
 Leveraging the reciprocity principle of acoustic wave propagation, this paper proposes Versa (ELE data augmentation + SSL self-supervised learning), which generates physically valid virtual training samples by swapping emitter and receiver roles, substantially improving acoustic field estimation performance under sparse emitter configurations.

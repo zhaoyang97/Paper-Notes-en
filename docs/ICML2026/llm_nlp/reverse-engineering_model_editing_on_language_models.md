@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e050af41f0a23d04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reverse-Engineering Model Editing on Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.10134](https://arxiv.org/abs/2602.10134)  
 **Code**: https://github.com/reanatom/EditingAttack  
 **Area**: LLM (Other)  
-**Keywords**: locate-then-edit, reverse-engineering attack, subspace reconstruction, entropy drop, subspace camouflage defense
+**Keywords**: locate-then-edit, reverse-engineering attack, subspace reconstruction, entropy drop, subspace camouflage defense  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/](https://en.papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/)  
 
 ## TL;DR
 The paper reveals that parameter update matrices of locate-then-edit knowledge editing methods (ROME/MEMIT/AlphaEdit) leak "edited subject" fingerprints through their row spaces. It proposes a two-stage attack, KSTER (recovering subjects via SVD, then prompts via relative entropy drop), and a defense called Subspace Camouflage based on "semantic decoy" injection.

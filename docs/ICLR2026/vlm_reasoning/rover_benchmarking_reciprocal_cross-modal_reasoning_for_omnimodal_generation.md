@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d0f8c6eab55cd016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROVER: Benchmarking Reciprocal Cross-Modal Reasoning for Omnimodal Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d0f8c6eab55cd016
 **Code**: Not confirmed in cache  
 **Area**: Multimodal VLM / Cross-modal reasoning evaluation / Omnimodal generation  
 **Keywords**: Cross-modal reasoning, Unified Multimodal Models, Image generation evaluation, Visual intermediate reasoning, VLM-as-Judge  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/](https://en.papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/)  
 
 ## TL;DR
 ROVER proposes a reciprocal cross-modal reasoning benchmark for unified multimodal models, utilizing 1,312 tasks and 1,876 images to simultaneously examine whether "linguistic reasoning can constrain image generation" and whether "visual intermediate results can assist verbal reasoning." The study finds that current models show gains in concrete physical visual reasoning but still significantly fail in the visualization of abstract symbols.

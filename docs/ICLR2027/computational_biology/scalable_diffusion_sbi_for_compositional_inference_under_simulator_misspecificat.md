@@ -15,13 +15,17 @@ content_hash: b7073553346eeba0
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Diffusion SBI for Compositional Inference under Simulator Misspecification
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36950](https://arxiv.org/abs/2609.36950)  
 **OpenReview**: [https://openreview.net/forum?id=MU3zPRfKjc](https://openreview.net/forum?id=MU3zPRfKjc)  
 **Area**: Computational Biology  
-**Keywords**: Simulation-Based Inference, Diffusion Models, Compositional Sampling, Hierarchical Bayesian Inference, Simulator Misspecification
+**Keywords**: Simulation-Based Inference, Diffusion Models, Compositional Sampling, Hierarchical Bayesian Inference, Simulator Misspecification  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/](https://en.papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/)  
 
 ## TL;DR
 This paper introduces a unified diffusion-based simulation-based inference (SBI) framework that combines an observation-count-aware continuous-time compositional sampler (F-NPSE-SDE), sampling-time hierarchical blockwise diffusion sampling (HBDS), and path-regularized likelihood fine-tuning with Girsanov path-divergence localization on a single pretrained conditional diffusion model, scaling to 940 measurements across four cell lines in a mechanistic BMP signaling model.

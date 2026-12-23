@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d71c7582de32a330
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/towards_understanding_modality_interaction_in_multimodal_language_models_via_par/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/towards_understanding_modality_interaction_in_multimodal_language_models_via_par/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding Modality Interaction in Multimodal Language Models via Partial Information Decomposition
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00959](https://arxiv.org/abs/2606.00959)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Interpretability / Information-theoretic Analysis  
-**Keywords**: PID, Modality Synergy, Omni-modal Models, Visual Dominance, LoRA Reweighting
+**Keywords**: PID, Modality Synergy, Omni-modal Models, Visual Dominance, LoRA Reweighting  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/towards_understanding_modality_interaction_in_multimodal_language_models_via_par/](https://en.papernotes.org/ICML2026/audio_speech/towards_understanding_modality_interaction_in_multimodal_language_models_via_par/)  
 
 ## TL;DR
 This paper treats the decision-making of multimodal large models as an information decomposition from input to output. Using Partial Information Decomposition (PID), the mutual information of VL/omni-modal model predictions is decomposed into four terms: "Vision-unique / Text-unique / Redundant / Synergistic." It discovers that the synergistic term is the best indicator of predictive vision sensitivity and that omni-modal models suffer from a "visual hegemony" synergy bottleneck. Finally, sample-level scores derived from PID are used to guide LoRA reweighted fine-tuning, achieving consistent improvements of 1–2 percentage points on MMStar, MMBench, and POPE.

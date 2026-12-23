@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9fc41239a8f757d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Label Map Diffusion for Universal Goal-Oriented Navigation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05960](https://arxiv.org/abs/2605.05960)  
 **Code**: Not disclosed  
 **Area**: Embodied Navigation / BEV Map Completion / Diffusion Models  
-**Keywords**: Goal-Oriented Navigation, Label Map, DDPM, SPADE Modulation, HM3D, MP3D
+**Keywords**: Goal-Oriented Navigation, Label Map, DDPM, SPADE Modulation, HM3D, MP3D  
+**Web**: [https://en.papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/](https://en.papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/)  
 
 ## TL;DR
 This paper proposes PLMD: a framework that merges BEV semantic and obstacle maps into a unified Label Map. It utilizes DDPM, modulated by obstacle priors, to complete semantic and obstacle labels in unexplored regions. As a plug-and-play module, it can be integrated with any GON policy and consistently achieves new SOTA results on HM3D/MP3D across three tasks: ON, IIN, and MRON.

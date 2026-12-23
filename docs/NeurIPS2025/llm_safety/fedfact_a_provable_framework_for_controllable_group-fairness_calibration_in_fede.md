@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ea48885c8f59aa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedFACT: A Provable Framework for Controllable Group-Fairness Calibration in Federated Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03777](https://arxiv.org/abs/2506.03777)  
 **Code**: N/A  
 **Area**: Safety  
-**Keywords**: Federated Learning, Group Fairness, Bayes-Optimal Classifier, Cost-Sensitive Learning, Post-Processing Calibration
+**Keywords**: Federated Learning, Group Fairness, Bayes-Optimal Classifier, Cost-Sensitive Learning, Post-Processing Calibration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/](https://en.papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/)  
 
 ## TL;DR
 

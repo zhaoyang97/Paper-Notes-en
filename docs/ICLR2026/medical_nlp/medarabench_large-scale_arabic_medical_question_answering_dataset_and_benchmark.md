@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b682bf8238bb2d12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedAraBench: Large-scale Arabic Medical Question Answering Dataset and Benchmark
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1BXojAgNrg](https://openreview.net/forum?id=1BXojAgNrg)  
 **Code**: To be confirmed (authors stated the dataset and evaluation scripts will be released with the paper)  
 **Area**: Medical LLM / NLP Evaluation  
-**Keywords**: Arabic Medical QA, Multiple-Choice Benchmark, Expert Quality Assessment, LLM-as-a-judge, QLoRA Fine-tuning
+**Keywords**: Arabic Medical QA, Multiple-Choice Benchmark, Expert Quality Assessment, LLM-as-a-judge, QLoRA Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/](https://en.papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/)  
 
 ## TL;DR
 The authors manually digitized and cleaned paper-based exam questions from medical schools in the Arabic region into 24,883 medical Multiple-Choice Questions (MCQs) with professional department and difficulty annotations. After constructing the large-scale Arabic medical QA benchmark, MedAraBench, and performing double quality checks via expert review and LLM-as-a-judge, 16 open-source and closed-source LLMs were evaluated in a zero-shot setting. Results show that even the strongest model, GPT-o3, achieves an accuracy of only 0.765, exposing significant weaknesses in current models' Arabic medical reasoning.

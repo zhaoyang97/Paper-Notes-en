@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c58d38c6be4b1db7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/ouromamba_a_data-free_quantization_framework_for_vision_mamba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/ouromamba_a_data-free_quantization_framework_for_vision_mamba/) for clean math rendering, diagrams, and cross-venue search.
+
 # OuroMamba: A Data-Free Quantization Framework for Vision Mamba
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10959](https://arxiv.org/abs/2503.10959)  
 **Code**: [GitHub](https://github.com/georgia-tech-synergy-lab/ICCV-OuroMamba)  
 **Area**: Model Compression / Quantization
-**Keywords**: Data-Free Quantization, Vision Mamba, SSM, Mixed-Precision, Post-Training Quantization
+**Keywords**: Data-Free Quantization, Vision Mamba, SSM, Mixed-Precision, Post-Training Quantization  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/ouromamba_a_data-free_quantization_framework_for_vision_mamba/](https://en.papernotes.org/ICCV2025/model_compression/ouromamba_a_data-free_quantization_framework_for_vision_mamba/)  
 
 ## TL;DR
 

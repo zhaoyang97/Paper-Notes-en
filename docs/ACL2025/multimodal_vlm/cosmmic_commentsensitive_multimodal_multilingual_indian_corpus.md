@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84d81987db77cfd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/cosmmic_commentsensitive_multimodal_multilingual_indian_corpus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/cosmmic_commentsensitive_multimodal_multilingual_indian_corpus/) for clean math rendering, diagrams, and cross-venue search.
+
 # COSMMIC: Comment-Sensitive Multimodal Multilingual Indian Corpus
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.15372](https://arxiv.org/abs/2506.15372)  
 **Code**: None  
 **Area**: Multilingual / Multimodal  
-**Keywords**: Indian languages, Multimodal, Comment-sensitive, Summarization, Headline generation
+**Keywords**: Indian languages, Multimodal, Comment-sensitive, Summarization, Headline generation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/cosmmic_commentsensitive_multimodal_multilingual_indian_corpus/](https://en.papernotes.org/ACL2025/multimodal_vlm/cosmmic_commentsensitive_multimodal_multilingual_indian_corpus/)  
 
 ## TL;DR
 

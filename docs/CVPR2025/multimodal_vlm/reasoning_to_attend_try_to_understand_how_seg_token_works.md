@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06db69e4f96b26fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning to Attend: Try to Understand How \<SEG\> Token Works
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.17741](https://arxiv.org/abs/2412.17741)  
 **Code**: [https://github.com/rui-qian/READ](https://github.com/rui-qian/READ)  
 **Area**: Multimodal VLM  
-**Keywords**: Reasoning segmentation, SEG token analysis, Similarity-guided point prompt, Semantic alignment, Large Multimodal Model
+**Keywords**: Reasoning segmentation, SEG token analysis, Similarity-guided point prompt, Semantic alignment, Large Multimodal Model  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/](https://en.papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 867dc7760f77cf3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/multitwine_multi-object_compositing_with_text_and_layout_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/multitwine_multi-object_compositing_with_text_and_layout_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multitwine: Multi-Object Compositing with Text and Layout Control
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.05165](https://arxiv.org/abs/2502.05165)  
 **Code**: Not open-sourced  
 **Area**: Image Generation/Object Compositing  
-**Keywords**: Multi-object compositing, Diffusion models, Text control, Layout control, Identity preservation
+**Keywords**: Multi-object compositing, Diffusion models, Text control, Layout control, Identity preservation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/multitwine_multi-object_compositing_with_text_and_layout_control/](https://en.papernotes.org/CVPR2025/image_generation/multitwine_multi-object_compositing_with_text_and_layout_control/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b818deada3c34270
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/prism_video_dataset_condensation_with_progressive_refinement_and_insertion_for_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/prism_video_dataset_condensation_with_progressive_refinement_and_insertion_for_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Video Dataset Condensation with Progressive Refinement and Insertion for Sparse Motion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.22564](https://arxiv.org/abs/2505.22564)  
 **Code**: None (No public code mentioned)  
 **Area**: Model Compression  
-**Keywords**: Video Dataset Condensation, Keyframe Insertion, Gradient Guidance, Spatio-temporal Coupling, Storage Efficiency
+**Keywords**: Video Dataset Condensation, Keyframe Insertion, Gradient Guidance, Spatio-temporal Coupling, Storage Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/prism_video_dataset_condensation_with_progressive_refinement_and_insertion_for_s/](https://en.papernotes.org/CVPR2026/model_compression/prism_video_dataset_condensation_with_progressive_refinement_and_insertion_for_s/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca842ea2c7ea4f29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-series Forecasting Through the Lens of Dynamics
 
 **Conference**: ICML 2026  
 **arXiv**: [2507.15774](https://arxiv.org/abs/2507.15774)  
 **Code**: None  
 **Area**: Time Series Forecasting / Model Analysis  
-**Keywords**: Dynamical Systems Perspective, PRO-DYN Nomenclature, LTSF-Linear, Predictor Position, Principles of Time-series Model Design
+**Keywords**: Dynamical Systems Perspective, PRO-DYN Nomenclature, LTSF-Linear, Predictor Position, Principles of Time-series Model Design  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/](https://en.papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/)  
 
 ## TL;DR
 The authors utilize Allen's Interval Algebra to propose the PRO-DYN nomenclature, decomposing any time-series forecasting (TSF) model into three stages: "Pre-processing (PRO) → Dynamics (DYN) → Post-processing (PRO)." Two empirical laws are identified: (i) the DYN component must be **learnable and complete** to outperform LTSF-Linear, and (ii) the DYN component must be positioned at the **end of the pipeline** (PRE-DYN configuration) to benefit from long lookback windows. These laws are validated by enhancing Informer/FEDformer/MICN/FiLM with a linear DYN layer to consistently improve performance and by shifting the DYN component to the front-end for iTransformer/PatchTST/Crossformer, which leads to performance degradation.

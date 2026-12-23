@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0fa7226e2b9dd159
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variation-Aware Vision Token Dropping for Faster Large Vision-Language Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2509.01552](https://arxiv.org/abs/2509.01552)  
 **Code**: [xuyang-liu16/V2Drop](https://github.com/xuyang-liu16/V2Drop)  
 **Area**: Multimodal VLM  
-**Keywords**: token compression, vision token pruning, LVLM acceleration, variation-aware, training-free inference acceleration, FlashAttention compatibility
+**Keywords**: token compression, vision token pruning, LVLM acceleration, variation-aware, training-free inference acceleration, FlashAttention compatibility  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/](https://en.papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c43729611eb96cbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/darkact_a_rgb-thermal_dataset_and_fusion_framework_for_multimodal_low-light_acti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/darkact_a_rgb-thermal_dataset_and_fusion_framework_for_multimodal_low-light_acti/) for clean math rendering, diagrams, and cross-venue search.
+
 # DarkAct: A RGB-Thermal Dataset and Fusion Framework for Multimodal Low-Light Action Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_DarkAct_A_RGB-Thermal_Dataset_and_Fusion_Framework_for_Multimodal_Low-Light_CVPR_2026_paper.html)  
 **Code**: https://github.com/darkact-creator/DarkAct  
 **Area**: Video Understanding  
-**Keywords**: Low-light action recognition, RGB-thermal fusion, Multimodal dataset, Motion attention, Illumination-adaptive fusion
+**Keywords**: Low-light action recognition, RGB-thermal fusion, Multimodal dataset, Motion attention, Illumination-adaptive fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/darkact_a_rgb-thermal_dataset_and_fusion_framework_for_multimodal_low-light_acti/](https://en.papernotes.org/CVPR2026/video_understanding/darkact_a_rgb-thermal_dataset_and_fusion_framework_for_multimodal_low-light_acti/)  
 
 ## TL;DR
 To address the lack of data and methods for human action recognition under nighttime/low-light conditions, the authors construct the first large-scale paired RGB-Thermal video dataset, DarkAct (12,778 video pairs, 27 action classes). They further propose DarkAct-Net, a fusion framework that extracts motion-salient regions using motion-aware attention and dynamically integrates the two modalities based on reliability through illumination-adaptive fusion. It achieves 74.4% Top-1 accuracy in multimodal recognition, significantly exceeding all single-modality and existing fusion baselines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c4e41f28c265263
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiftQuant: Continuous Bit-Width LLM via Dimensional Lifting and Projection
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2606.04050](https://arxiv.org/abs/2606.04050)  
 **Code**: https://github.com/Heliulu/LiftQuant  
 **Area**: Model Compression / LLM Quantization / Deployment Optimization  
-**Keywords**: Continuous bit-width, lift-then-project, high-dimensional projection, 1-bit lattice, Pareto-optimal deployment
+**Keywords**: Continuous bit-width, lift-then-project, high-dimensional projection, 1-bit lattice, Pareto-optimal deployment  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/](https://en.papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/)  
 
 ## TL;DR
 LiftQuant decouples LLM quantization bit-width from discrete integers (2/3/4 bit) into continuous fractions (e.g., 2.4-bit) through a "high-dimensional 1-bit lattice $\rightarrow$ low-dimensional weight space projection" (lift-then-project) mechanism. This allows a 70B model to fit precisely into a 24GB GPU with a PPL significantly better than 2-bit baselines. The entire decoding path uses only linear transformations and 1-bit uniform quantizers, making it hardware-friendly.

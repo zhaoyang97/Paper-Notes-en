@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8836ffc6f45ca284
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action-aware Dynamic Pruning for Efficient Vision-Language-Action Manipulation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ea6j8k8Rnw](https://openreview.net/forum?id=ea6j8k8Rnw)  
 **Code**: To be confirmed (Project page noted as available in the paper)  
 **Area**: Robotics / Embodied AI / VLA Efficiency  
-**Keywords**: VLA Models, Visual Token Pruning, Action-aware, Inference Acceleration, Robot Manipulation
+**Keywords**: VLA Models, Visual Token Pruning, Action-aware, Inference Acceleration, Robot Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/](https://en.papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/)  
 
 ## TL;DR
 Addressing the issue of excessive visual tokens in Vision-Language-Action (VLA) models that consume attention computation during inference, this paper proposes ADP (Action-aware Dynamic Pruning). It utilizes text correlation for anticipatory pruning of task-related visual tokens and uses recent motion magnitude of the robot's end-effector as a gating signal. This enables aggressive pruning during coarse action stages (high displacement) to save computation and restores full visual input during fine manipulation stages (low displacement) to maintain precision. It accelerates OpenVLA-OFT by 1.35× on LIBERO with negligible success rate loss and reduces real-world robot latency to 1.49×.

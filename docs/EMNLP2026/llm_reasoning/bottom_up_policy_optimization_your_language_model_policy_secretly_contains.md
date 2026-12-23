@@ -16,6 +16,9 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bottom-up Policy Optimization: Your Language Model Policy Secretly Contains Internal Policies
 
 **Conference**: EMNLP 2026  
@@ -23,6 +26,7 @@ content_hash: "0000000000000000"
 **Code**: [https://github.com/Trae1ounG](https://github.com/Trae1ounG)  
 **Area**: LLM Reasoning  
 **Keywords**: Reinforcement Learning, Internal Policy, Residual Stream Decomposition, Policy Optimization, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/](https://en.papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/)  
 
 ## TL;DR
 By projecting Transformer residual streams with the unembedding matrix, this paper decomposes an LLM into internal layer and modular policies, uncovers divergent exploration-to-convergence entropy dynamics across model families, and proposes Bottom-up Policy Optimization (BuPO) to pre-align foundational boundary layers before global RL training, substantially boosting mathematical reasoning at negligible diagnostic cost.

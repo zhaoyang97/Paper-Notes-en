@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c6162ff21cf25180
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Sinks and Compression Valleys in LLMs are Two Sides of the Same Coin
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c6162ff21cf25180
 **Code**: TBD  
 **Area**: LLM Interpolability / Representational Geometry  
 **Keywords**: Attention sinks, compression valleys, massive activations, residual stream, information flow, depthwise computation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/](https://en.papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/)  
 
 ## TL;DR
 This paper demonstrates that two seemingly independent puzzles in LLMs—attention sinks and compression valleys—are actually **two facets of the same mechanism: massive activations in the residual stream**. Based on this, it proposes the Mix-Compress-Refine three-phase information flow theory, unifying the explanation of why embedding tasks are strongest in the middle layers while generation tasks require the full depth.

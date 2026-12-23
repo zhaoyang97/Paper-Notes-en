@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2784c3429751b122
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/enhancing_unregistered_hyperspectral_image_super-resolution_via_unmixing-based_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/enhancing_unregistered_hyperspectral_image_super-resolution_via_unmixing-based_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Unregistered Hyperspectral Image Super-Resolution via Unmixing-based Abundance Fusion Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Enhancing_Unregistered_Hyperspectral_Image_Super-Resolution_via_Unmixing-based_Abundance_Fusion_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/yingkai-zhang/UAFL (Committed to open source, pending release)  
 **Area**: Image Restoration / Hyperspectral Super-Resolution  
-**Keywords**: Hyperspectral Super-Resolution, Unregistered Fusion, Spectral Unmixing, Deformable Aggregation, Cross-Attention
+**Keywords**: Hyperspectral Super-Resolution, Unregistered Fusion, Spectral Unmixing, Deformable Aggregation, Cross-Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/enhancing_unregistered_hyperspectral_image_super-resolution_via_unmixing-based_a/](https://en.papernotes.org/CVPR2026/image_restoration/enhancing_unregistered_hyperspectral_image_super-resolution_via_unmixing-based_a/)  
 
 ## TL;DR
 For the super-resolution task involving "low-resolution hyperspectral image (LR HSI) + one unregistered high-resolution reference image," this paper utilizes spectral unmixing to decouple spatial and spectral information. This allows the network to focus solely on enhancing the unmixed abundance maps (rather than performing direct spatial-spectral coupled fusion, which is susceptible to misalignment interference). Combined with coarse-to-fine deformable aggregation, spatial-channel abundance cross-attention, and modulated fusion modules, the method achieves SOTA performance on ICVL/REAL datasets with approximately half the parameters (PSNR 41.84/42.05 dB at $\times 4$).

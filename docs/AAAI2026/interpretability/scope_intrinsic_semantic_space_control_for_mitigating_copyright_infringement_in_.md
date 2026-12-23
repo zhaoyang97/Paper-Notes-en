@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58dea36672a4c24a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCoPe: Intrinsic Semantic Space Control for Mitigating Copyright Infringement in LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07001](https://arxiv.org/abs/2511.07001)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Copyright Protection, Sparse Autoencoder (SAE), Semantic Subspace, Feature Clamping, Inference-Time Intervention
+**Keywords**: Copyright Protection, Sparse Autoencoder (SAE), Semantic Subspace, Feature Clamping, Inference-Time Intervention  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/](https://en.papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/)  
 
 ## TL;DR
 This paper reframes copyright infringement mitigation in LLMs as an intrinsic semantic space control problem. It leverages sparse autoencoders (SAEs) to map hidden states into a high-dimensional sparse space, identifies copyright-sensitive subspaces, and clamps their activations to zero during decoding—effectively reducing verbatim reproduction of copyrighted content without external filters or parameter updates, while preserving general model capabilities.

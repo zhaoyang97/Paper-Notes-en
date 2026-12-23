@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c007bccb949956e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCOPED: Score–Curvature Out-of-Distribution Proximity Evaluator for Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TMLiG9Rk2J](https://openreview.net/forum?id=TMLiG9Rk2J)  
 **Code**: https://github.com/CLeARoboticsLab/SCOPED  
 **Area**: Safety  
-**Keywords**: OOD Detection, Diffusion Models, Score Function, Curvature, Typical Set, Information Geometry
+**Keywords**: OOD Detection, Diffusion Models, Score Function, Curvature, Typical Set, Information Geometry  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/](https://en.papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/)  
 
 ## TL;DR
 SCOPED combines the "squared norm / Jacobian trace (curvature)" of the diffusion model score function into a single statistic $T(x)$ to determine whether a sample is in-distribution. By utilizing the Hutchinson estimator to compress curvature into a single JVP, it approximates the accuracy of the strongest diffusion-based OOD methods with only 1–2 forward evaluations, requiring an order of magnitude fewer model evaluations than methods relying on complete denoising trajectories.

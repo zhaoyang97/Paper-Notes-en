@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a194532a6476f3aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/) for clean math rendering, diagrams, and cross-venue search.
+
 # FORCE: Transferable Visual Jailbreaking Attacks via Feature Over-Reliance CorrEction
 
 **Conference**: CVPR2026  
 **arXiv**: [2509.21029](https://arxiv.org/abs/2509.21029)  
 **Code**: [tmllab/2026_CVPR_FORCE](https://github.com/tmllab/2026_CVPR_FORCE)  
 **Area**: Robotics  
-**Keywords**: visual jailbreaking, adversarial attack, transferability, loss landscape, MLLM safety, red-teaming
+**Keywords**: visual jailbreaking, adversarial attack, transferability, loss landscape, MLLM safety, red-teaming  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/](https://en.papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/)  
 
 ## TL;DR
 

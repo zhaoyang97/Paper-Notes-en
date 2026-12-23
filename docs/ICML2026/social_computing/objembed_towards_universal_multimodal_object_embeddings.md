@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 92fe0e16376a8859
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/social_computing/objembed_towards_universal_multimodal_object_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/social_computing/objembed_towards_universal_multimodal_object_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # ObjEmbed: Towards Universal Multimodal Object Embeddings
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29118](https://arxiv.org/abs/2605.29118)  
 **Code**: To be confirmed  
 **Area**: Multimodal / Vision-Language / Object Representation Learning  
-**Keywords**: Universal Object Embeddings, Multimodal Learning, Object Retrieval, Cross-task Representation
+**Keywords**: Universal Object Embeddings, Multimodal Learning, Object Retrieval, Cross-task Representation  
+**Web**: [https://en.papernotes.org/ICML2026/social_computing/objembed_towards_universal_multimodal_object_embeddings/](https://en.papernotes.org/ICML2026/social_computing/objembed_towards_universal_multimodal_object_embeddings/)  
 
 ## TL;DR
 ObjEmbed trains a **universal object embedding model**—by aligning multimodal object representations through a combination of tasks including detection, segmentation, retrieval, captioning, and classification. A single embedding exceeds or matches task-specific SOTA across 11 tasks, such as OVD, OVS, Text2Image-Object, and Open-Caption-Eval.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab4321dbdc22cc54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/) for clean math rendering, diagrams, and cross-venue search.
+
 # V-RGBX: Video Editing with Accurate Controls over Intrinsic Properties
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_V-RGBX_Video_Editing_with_Accurate_Controls_over_Intrinsic_Properties_CVPR_2026_paper.html)  
 **Code**: Project Page https://aleafy.github.io/vrgbx/ (Code not yet available)  
 **Area**: Video Generation / Video Editing / Diffusion Models  
-**Keywords**: Intrinsic Property Editing, Inverse Rendering, Video Diffusion, Keyframe Propagation, Relighting
+**Keywords**: Intrinsic Property Editing, Inverse Rendering, Video Diffusion, Keyframe Propagation, Relighting  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/](https://en.papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/)  
 
 ## TL;DR
 V-RGBX first inverse-renders a video into intrinsic channels such as albedo, normal, material, and irradiance. It then utilizes a video DiT with interleaved conditional injection to re-synthesize these into RGB. This allows users to modify a single intrinsic property (e.g., changing material or relighting) on sparse keyframes, which the model then stably propagates as a physically consistent edit throughout the entire video.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a2ae465dbdd21be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/larender_training-free_occlusion_control_in_image_generation_via_latent_renderin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/larender_training-free_occlusion_control_in_image_generation_via_latent_renderin/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaRender: Training-Free Occlusion Control in Image Generation via Latent Rendering
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.07647](https://arxiv.org/abs/2508.07647)  
 **Code**: [https://xiaohangzhan.github.io/projects/larender/](https://xiaohangzhan.github.io/projects/larender/)  
 **Area**: Image Generation
-**Keywords**: Occlusion Control, Volume Rendering, Latent Rendering, Training-Free, Diffusion Models, Image Generation
+**Keywords**: Occlusion Control, Volume Rendering, Latent Rendering, Training-Free, Diffusion Models, Image Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/larender_training-free_occlusion_control_in_image_generation_via_latent_renderin/](https://en.papernotes.org/ICCV2025/image_generation/larender_training-free_occlusion_control_in_image_generation_via_latent_renderin/)  
 
 ## TL;DR
 

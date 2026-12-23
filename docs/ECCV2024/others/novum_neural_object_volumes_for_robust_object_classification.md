@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff4cad69f25a30e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # NOVUM: Neural Object Volumes for Robust Object Classification
 
 **Conference**: ECCV2024  
 **arXiv**: [2305.14668](https://arxiv.org/abs/2305.14668)  
 **Code**: [https://github.com/GenIntel/NOVUM](https://github.com/GenIntel/NOVUM)  
 **Area**: Others  
-**Keywords**: 3D object representation, robust classification, 3D Gaussians, contrastive learning, OOD generalization
+**Keywords**: 3D object representation, robust classification, 3D Gaussians, contrastive learning, OOD generalization  
+**Web**: [https://en.papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/](https://en.papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/)  
 
 ## TL;DR
 This paper proposes the NOVUM architecture, which maintains a neural volume representation composed of 3D Gaussians for each object category. By matching image features with the Gaussian features of each category, it achieves classification. NOVUM improves classification accuracy by 6-33% compared to standard architectures like ResNet/ViT/Swin under occlusion, corruption, and real-world OOD scenarios, while supporting 3D pose estimation and interpretable visualization.

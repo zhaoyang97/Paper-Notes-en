@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d94f69c184f20cd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/h-more_learning_human-centric_motion_representation_for_action_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/h-more_learning_human-centric_motion_representation_for_action_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # H-MoRe: Learning Human-centric Motion Representation for Action Analysis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.10676](https://arxiv.org/abs/2504.10676)  
 **Code**: [https://github.com/haku-huang/h-more](https://github.com/haku-huang/h-more)  
 **Area**: Video Understanding  
-**Keywords**: Human-centric motion representation, optical flow, self-supervised learning, gait recognition, action recognition
+**Keywords**: Human-centric motion representation, optical flow, self-supervised learning, gait recognition, action recognition  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/h-more_learning_human-centric_motion_representation_for_action_analysis/](https://en.papernotes.org/CVPR2025/video_understanding/h-more_learning_human-centric_motion_representation_for_action_analysis/)  
 
 ## TL;DR
 

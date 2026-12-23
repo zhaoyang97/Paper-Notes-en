@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad0db945dbf2f812
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/) for clean math rendering, diagrams, and cross-venue search.
+
 # Base Models Know How to Reason, Thinking Models Learn When
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07364](https://arxiv.org/abs/2510.07364)  
 **Code**: [https://github.com/cvenhoff/thinking-llms-interp](https://github.com/cvenhoff/thinking-llms-interp)  
 **Area**: LLM Reasoning / Mechanistic Interpretability / Representation Engineering
-**Keywords**: Thinking Models, Steering Vectors, SAE, Reasoning Mechanisms, Base Models
+**Keywords**: Thinking Models, Steering Vectors, SAE, Reasoning Mechanisms, Base Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/](https://en.papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/)  
 
 ## TL;DR
 Through unsupervised SAE clustering, this work discovers a taxonomy of reasoning mechanisms in thinking models, then activates the corresponding latent capabilities in base models via steering vectors. The resulting hybrid model recovers up to 91% of the performance gap between thinking and base models—without any weight updates—demonstrating that base models already possess reasoning capabilities, and that thinking models merely learn *when* to deploy them.

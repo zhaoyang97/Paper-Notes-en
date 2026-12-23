@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb865142f8a60493
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/) for clean math rendering, diagrams, and cross-venue search.
+
 # L2G-Net: Local to Global Spectral Graph Neural Networks via Cauchy Factorizations
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.18837](https://arxiv.org/abs/2602.18837)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / Spectral Graph Neural Networks  
-**Keywords**: Spectral GNNs, Graph Fourier Transform, Cauchy Factorization, Hierarchical Partitioning, Long-range Dependencies
+**Keywords**: Spectral GNNs, Graph Fourier Transform, Cauchy Factorization, Hierarchical Partitioning, Long-range Dependencies  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/](https://en.papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/)  
 
 ## TL;DR
 The authors **precisely decompose** the basis of the Graph Fourier Transform (GFT) into "local GFTs for each subgraph $\times$ a sequence of Cauchy matrices," reducing the $O(n^3)$ eigendecomposition complexity to $O(kn^2)$ (where $k$ is the number of cut edges between subgraphs). By interleaving learnable spectral filters within this factorization, they develop a family of local-to-global spectral GNNs capable of running on large graphs with 569k nodes, achieving performance comparable to Transformers with several orders of magnitude fewer parameters.

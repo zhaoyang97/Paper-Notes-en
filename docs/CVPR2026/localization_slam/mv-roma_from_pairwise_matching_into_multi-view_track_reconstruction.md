@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ea5905ef187ce94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/mv-roma_from_pairwise_matching_into_multi-view_track_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/mv-roma_from_pairwise_matching_into_multi-view_track_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MV-RoMa: From Pairwise Matching into Multi-View Track Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27542](https://arxiv.org/abs/2603.27542)  
 **Code**: [Project Page](https://icetea-cv.github.io/mv-roma/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Multi-view matching, dense correspondence, track reconstruction, SfM, feature fusion
+**Keywords**: Multi-view matching, dense correspondence, track reconstruction, SfM, feature fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/mv-roma_from_pairwise_matching_into_multi-view_track_reconstruction/](https://en.papernotes.org/CVPR2026/localization_slam/mv-roma_from_pairwise_matching_into_multi-view_track_reconstruction/)  
 
 ## TL;DR
 

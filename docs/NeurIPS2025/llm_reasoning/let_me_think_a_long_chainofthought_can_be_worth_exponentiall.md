@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f1ec639570c4bdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let Me Think! A Long Chain-of-Thought Can Be Worth Exponentially Many Short Ones
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21825](https://arxiv.org/abs/2505.21825)  
 **Code**: [github.com/seyedparsa/let-me-think](https://github.com/seyedparsa/let-me-think)  
 **Area**: LLM Reasoning
-**Keywords**: Test-time scaling, sequential scaling vs. parallel scaling, chain-of-thought, complexity theory, graph connectivity
+**Keywords**: Test-time scaling, sequential scaling vs. parallel scaling, chain-of-thought, complexity theory, graph connectivity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/)  
 
 ## TL;DR
 This paper demonstrates theoretically and empirically that there exist reasoning tasks (graph connectivity) for which a single long CoT (sequential scaling) is equivalent in capability to exponentially many short CoTs (parallel scaling)—i.e., reducing CoT length by even a small amount requires an exponential increase in parallel samples to achieve the same accuracy.

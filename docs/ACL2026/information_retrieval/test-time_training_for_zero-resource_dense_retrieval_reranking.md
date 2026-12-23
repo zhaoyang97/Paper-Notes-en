@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d2ee780e1c0f4b17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Training for Zero-Resource Dense Retrieval Reranking
 
 **Conference**: ACL2026  
 **arXiv**: [2606.01070](https://arxiv.org/abs/2606.01070)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Zero-shot Reranking, Test-Time Adaptation, Dense Retrieval, Bilinear Scoring Matrix
+**Keywords**: Zero-shot Reranking, Test-Time Adaptation, Dense Retrieval, Bilinear Scoring Matrix  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/](https://en.papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/)  
 
 ## TL;DR
 DART is proposed to adaptively adjust the scoring function of dense retrievers using a bilinear matrix at inference time. By utilizing retrieval results as pseudo-labels for zero-shot unlabeled reranking, it achieves an average improvement of 2.1% NDCG@10 on the BEIR benchmark with latency controlled under 10ms.

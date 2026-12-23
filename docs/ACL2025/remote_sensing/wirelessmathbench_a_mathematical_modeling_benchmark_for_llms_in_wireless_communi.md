@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 304a5d3e5e54c636
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/) for clean math rendering, diagrams, and cross-venue search.
+
 # WirelessMathBench: A Mathematical Modeling Benchmark for LLMs in Wireless Communications
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.14354](https://arxiv.org/abs/2505.14354)  
 **Code**: [https://lixin.ai/WirelessMathBench](https://lixin.ai/WirelessMathBench)  
 **Area**: Remote Sensing  
-**Keywords**: Wireless Communications, Mathematical Reasoning, LLM Evaluation Benchmark, Domain-Specific Reasoning, Formula Derivation
+**Keywords**: Wireless Communications, Mathematical Reasoning, LLM Evaluation Benchmark, Domain-Specific Reasoning, Formula Derivation  
+**Web**: [https://en.papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/](https://en.papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/)  
 
 ## TL;DR
 

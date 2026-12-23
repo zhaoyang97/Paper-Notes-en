@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2380a6ca42e572b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.03226](https://arxiv.org/abs/2603.03226)  
 **Code**: None (uses Google's open-source DP² repository)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, SDE Analysis, DP-SGD, DP-SignSGD, Privacy-Utility Trade-off
+**Keywords**: Differential Privacy, SDE Analysis, DP-SGD, DP-SignSGD, Privacy-Utility Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/](https://en.papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/)  
 
 ## TL;DR
 This work introduces the first Stochastic Differential Equation (SDE) framework to analyze differential privacy (DP) optimizers, revealing fundamental differences between DP-SGD and DP-SignSGD under privacy noise. The analysis shows that adaptive methods achieve superior privacy-utility trade-offs of $\mathcal{O}(1/\varepsilon)$ compared to $\mathcal{O}(1/\varepsilon^2)$ in high privacy settings, and their hyperparameters remain transferable across varying privacy budgets.

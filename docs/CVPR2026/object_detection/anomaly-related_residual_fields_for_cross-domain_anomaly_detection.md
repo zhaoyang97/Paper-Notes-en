@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43b698afe940a14c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anomaly-Related Residual Fields for Cross-domain Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Anomaly-Related_Residual_Fields_for_Cross-domain_Anomaly_Detection_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Object Detection  
-**Keywords**: Cross-domain Anomaly Detection, Diffusion Model Residuals, Residual Evolution Fields, Domain Alignment, Unlabeled Transfer
+**Keywords**: Cross-domain Anomaly Detection, Diffusion Model Residuals, Residual Evolution Fields, Domain Alignment, Unlabeled Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/](https://en.papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/)  
 
 ## TL;DR
 Addressing the challenge that diffusion model residuals are noisy and magnitudes alone cannot distinguish anomalies, this paper proposes Residual Evolution Fields (REF). It separates "persistent non-stationary anomaly signals" from the spatio-temporal trajectories of residuals in the diffusion reverse process. Cross-domain Field Alignment (CFA) is then employed to transfer detectors trained on labeled source domains to unlabeled target domains, achieving an average AUROC of 95.22% across 9 cross-domain tasks, outperforming the strongest baseline by 13 percentage points.

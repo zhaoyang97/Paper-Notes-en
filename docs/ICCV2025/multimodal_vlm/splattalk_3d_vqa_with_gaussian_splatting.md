@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d4a377349a00d14f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/splattalk_3d_vqa_with_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/splattalk_3d_vqa_with_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplatTalk: 3D VQA with Gaussian Splatting
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: d4a377349a00d14f
 - **Code**: [Project Page](https://splat-talk.github.io/)
 - **Area**: 3D Vision
 - **Keywords**: 3D VQA, 3D Gaussian Splatting, language-guided 3D understanding, LLM, zero-shot
+- **Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/splattalk_3d_vqa_with_gaussian_splatting/](https://en.papernotes.org/ICCV2025/multimodal_vlm/splattalk_3d_vqa_with_gaussian_splatting/)
 
 ## TL;DR
 

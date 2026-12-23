@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 113cd1c4afca27c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/zebra_towards_zero-shot_cross-subject_generalization_for_universal_brain_visual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/zebra_towards_zero-shot_cross-subject_generalization_for_universal_brain_visual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zebra: Towards Zero-Shot Cross-Subject Generalization for Universal Brain Visual Decoding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.27128](https://arxiv.org/abs/2510.27128)  
 **Code**: [GitHub](https://github.com/xmed-lab/ZEBRA)  
 **Area**: Other
-**Keywords**: fMRI decoding, zero-shot generalization, adversarial training, representation disentanglement, brain visual decoding
+**Keywords**: fMRI decoding, zero-shot generalization, adversarial training, representation disentanglement, brain visual decoding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/zebra_towards_zero-shot_cross-subject_generalization_for_universal_brain_visual_/](https://en.papernotes.org/NeurIPS2025/medical_imaging/zebra_towards_zero-shot_cross-subject_generalization_for_universal_brain_visual_/)  
 
 ## TL;DR
 

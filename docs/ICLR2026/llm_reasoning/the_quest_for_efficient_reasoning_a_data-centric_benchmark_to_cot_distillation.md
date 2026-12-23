@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e19b1a104854c1b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dud8FtScW7](https://openreview.net/forum?id=Dud8FtScW7)  
 **Code**: Open-sourced (provided as an anonymous repository in the paper)  
 **Area**: LLM Reasoning / Chain-of-Thought Distillation / Data-Centric Methods / Benchmark  
-**Keywords**: CoT Distillation, Data Augmentation, Data Filtering, Data Mixing, Small Model Reasoning
+**Keywords**: CoT Distillation, Data Augmentation, Data Filtering, Data Mixing, Small Model Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/](https://en.papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/)  
 
 ## TL;DR
 This paper proposes DC-CoT—the first **data-centric** benchmark for systematically evaluating Chain-of-Thought (CoT) distillation. It places three types of data operations—augmentation, filtering, and mixing—into a unified framework. Through large-scale empirical studies across multiple teacher-student model pairs and reasoning tasks, it concludes that "Data Augmentation (especially Reverse Thinking) yields the highest gains, Filtering ensures quality, and Mixing has limited impact."

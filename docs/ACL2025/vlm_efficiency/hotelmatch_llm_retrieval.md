@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1ad3e0d2bc16de91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_efficiency/hotelmatch_llm_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_efficiency/hotelmatch_llm_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # HotelMatch-LLM: Joint Multi-Task Training of Small and Large Language Models for Efficient Multimodal Hotel Retrieval
 
 **Conference**: ACL 2025 (Long Paper)  
@@ -23,6 +26,7 @@ content_hash: 1ad3e0d2bc16de91
 **Institution**: Leiden University, Booking.com  
 **Area**: Multimodal Retrieval / Information Retrieval / Travel Search  
 **Keywords**: Multimodal Dense Retrieval, Asymmetric Encoder, Multi-Task Optimization, Hotel Search, SLM-LLM Joint Training  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_efficiency/hotelmatch_llm_retrieval/](https://en.papernotes.org/ACL2025/vlm_efficiency/hotelmatch_llm_retrieval/)  
 
 ## TL;DR
 This paper proposes HotelMatch-LLM, an asymmetric architecture that employs an SLM to encode queries and an LLM to encode hotel documents. Combined with a tri-objective multi-task optimization (retrieval alignment + MLM geographic prediction + visual facility recognition) and patch-level mean pooling for multi-image processing, it significantly outperforms SOTA methods like MARVEL and VISTA on travel-domain multimodal retrieval tasks.

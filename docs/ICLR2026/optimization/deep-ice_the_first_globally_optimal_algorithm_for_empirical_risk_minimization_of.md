@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 62314269966f5ab8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep-ICE: The First Globally Optimal Algorithm for Minimizing 0–1 Loss in Two-Layer ReLU and Maxout Networks
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 62314269966f5ab8
 **Code**: [https://github.com/XiHegrt/DeepICE-algorithm-artifacts](https://github.com/XiHegrt/DeepICE-algorithm-artifacts)  
 **Area**: Learning Theory / Combinatorial Optimization / Exact Algorithms  
 **Keywords**: Global Optimal ERM, 0-1 Loss, Two-layer Networks, ReLU/Maxout, Constructive Algorithmics, fusion law, Exact Training  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/](https://en.papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/)  
 
 ## TL;DR
 This paper employs constructive algorithmics (list homomorphism + fusion law) to derive **Deep-ICE**, the first globally optimal algorithm for Empirical Risk Minimization (ERM) of two-layer ReLU/Maxout networks under **0-1 loss**. With a worst-case complexity of approximately $O(N D^{K+1})$, it achieves superior training and test accuracy compared to SVMs and gradient-descent-trained MLPs across 11 UCI datasets using an accompanying coreset heuristic.

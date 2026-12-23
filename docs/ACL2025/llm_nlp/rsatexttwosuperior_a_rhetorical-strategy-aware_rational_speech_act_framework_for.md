@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b3ba0b87d0d92d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/rsatexttwosuperior_a_rhetorical-strategy-aware_rational_speech_act_framework_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/rsatexttwosuperior_a_rhetorical-strategy-aware_rational_speech_act_framework_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # (RSA)²: A Rhetorical-Strategy-Aware Rational Speech Act Framework for Figurative Language Understanding
 
 **Conference**: ACL 2025 (Main)  
 **arXiv**: [2506.09301](https://arxiv.org/abs/2506.09301)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Figurative Language Understanding, Pragmatics, Rational Speech Act Framework, Irony Interpretation, Rhetorical Strategy
+**Keywords**: Figurative Language Understanding, Pragmatics, Rational Speech Act Framework, Irony Interpretation, Rhetorical Strategy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/rsatexttwosuperior_a_rhetorical-strategy-aware_rational_speech_act_framework_for/](https://en.papernotes.org/ACL2025/llm_nlp/rsatexttwosuperior_a_rhetorical-strategy-aware_rational_speech_act_framework_for/)  
 
 ## TL;DR
 

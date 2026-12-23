@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ddc8749315d6eea1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/interactive_and_expressive_code-augmented_planning_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/interactive_and_expressive_code-augmented_planning_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interactive and Expressive Code-Augmented Planning with Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.13826](https://arxiv.org/abs/2411.13826)  
 **Area**: LLM/NLP  
 **Keywords**: REPL-Plan, LLM-REPL, code-augmented planning, interactive decision-making, task decomposition  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/interactive_and_expressive_code-augmented_planning_with_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/interactive_and_expressive_code-augmented_planning_with_large_language_models/)  
 
 ## TL;DR
 

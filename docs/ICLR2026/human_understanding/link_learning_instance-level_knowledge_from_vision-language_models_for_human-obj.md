@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: db0d44ca71b2585f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/) for clean math rendering, diagrams, and cross-venue search.
+
 # LINK: Learning Instance-level Knowledge from Vision-Language Models for Human-Object Interaction Detection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: db0d44ca71b2585f
 **Code**: To be confirmed  
 **Area**: Human Understanding / Human-Object Interaction Detection  
 **Keywords**: HOI Detection, Vision-Language Models, Knowledge Distillation, Zero-shot, Open-vocabulary, Geometric Encoding  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/](https://en.papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/)  
 
 ## TL;DR
 LINK utilizes a plug-and-play two-stage HOI detection framework comprising a "geometric encoder + VLM linking decoder," supplemented by a progressive learning strategy under a teacher-student paradigm. By converting sparse HOI annotations into dense supervision covering all human-object pairs, it achieves SOTA performance across fully-supervised, zero-shot, and open-vocabulary settings.

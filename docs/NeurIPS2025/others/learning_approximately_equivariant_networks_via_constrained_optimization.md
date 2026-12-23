@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ca468843e88434b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/learning_approximately_equivariant_networks_via_constrained_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/learning_approximately_equivariant_networks_via_constrained_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning (Approximately) Equivariant Networks via Constrained Optimization
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2505.13631](https://arxiv.org/abs/2505.13631)  
 **Code**: None  
 **Area**: Machine Learning Theory / Equivariant Neural Networks
-**Keywords**: equivariance, constrained optimization, homotopy methods, approximate symmetry, dual methods
+**Keywords**: equivariance, constrained optimization, homotopy methods, approximate symmetry, dual methods  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/learning_approximately_equivariant_networks_via_constrained_optimization/](https://en.papernotes.org/NeurIPS2025/others/learning_approximately_equivariant_networks_via_constrained_optimization/)  
 
 ## TL;DR
 

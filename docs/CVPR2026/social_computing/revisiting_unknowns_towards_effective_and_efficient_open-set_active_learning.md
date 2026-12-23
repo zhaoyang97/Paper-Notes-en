@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42a11d99c36f8f67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Unknowns: Towards Effective and Efficient Open-Set Active Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.07898](https://arxiv.org/abs/2603.07898)  
 **Code**: [github.com/chenchenzong/E2OAL](https://github.com/chenchenzong/E2OAL)  
 **Area**: Social Computing  
-**Keywords**: open-set active learning, Dirichlet calibration, unknown class exploitation, adaptive querying, detector-free
+**Keywords**: open-set active learning, Dirichlet calibration, unknown class exploitation, adaptive querying, detector-free  
+**Web**: [https://en.papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/](https://en.papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 33b8fa81937f2fdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reshaping Reasoning in LLMs: A Theoretical Analysis of RL Training Dynamics through Pattern Selection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2OO399hRD6](https://openreview.net/forum?id=2OO399hRD6)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / LLM Reasoning / Reinforcement Learning  
-**Keywords**: RL Training Dynamics, RLVR, RLIF, Reasoning Pattern Selection, Convergence Analysis
+**Keywords**: RL Training Dynamics, RLVR, RLIF, Reasoning Pattern Selection, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/](https://en.papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/)  
 
 ## TL;DR
 This paper abstracts LLM reasoning into a two-stage process $q\to r\to a$ ("selecting a reasoning pattern $r$, then deriving an answer $a$ based on it"). It uses a tabular policy and gradient flow to characterize the training dynamics of RLVR and RLIF. The study proves that RLVR stably converges to the reasoning pattern with the highest success rate (strong base models converge quickly, while weak ones undergo an "entanglement phase"), whereas RLIF improves initially but has a 50% probability of converging to the worst pattern during long-term training, theoretically explaining the observed differences in their empirical curves.

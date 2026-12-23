@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4c5636aece8ad651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.26354](https://arxiv.org/abs/2509.26354)  
 **Code**: [GitHub](https://github.com/ShaoShuai0605/Misevolution)  
 **Area**: LLM Agent / AI Safety  
-**Keywords**: Self-evolving Agent, Misevolution, AI Safety, LLM Agent, Safety Alignment Degradation
+**Keywords**: Self-evolving Agent, Misevolution, AI Safety, LLM Agent, Safety Alignment Degradation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents/](https://en.papernotes.org/ICLR2026/llm_agent/your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents/)  
 
 ## TL;DR
 

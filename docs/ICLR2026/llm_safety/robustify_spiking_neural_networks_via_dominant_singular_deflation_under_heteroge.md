@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 872545bf17975e24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robustify Spiking Neural Networks via Dominant Singular Deflation under Heterogeneous Training Vulnerability
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EIYltBaUzL](https://openreview.net/forum?id=EIYltBaUzL)  
 **Code**: https://github.com/Apple26419/SNN_DSD  
 **Area**: Safety  
-**Keywords**: Spiking Neural Networks, Adversarial Robustness, Heterogeneous Training, Hessian Spectral Radius, Gradient Contraction
+**Keywords**: Spiking Neural Networks, Adversarial Robustness, Heterogeneous Training, Hessian Spectral Radius, Gradient Contraction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/](https://en.papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/)  
 
 ## TL;DR
 The authors identify a **heterogeneous training vulnerability** in Spiking Neural Networks (SNNs) under the mainstream "direct coding + BPTT" paradigm—where a single batch with a slightly different distribution can cause complete network collapse. The root cause is theoretically attributed to the linear growth of the Hessian spectral radius over time steps. Accordingly, a parameter-free **Dominant Singular Deflation (DSD)** method is proposed to orthogonally remove the dominant singular component of gradients during backpropagation to suppress the spectral radius, significantly improving SNN adversarial robustness in both homogeneous and heterogeneous training scenarios.

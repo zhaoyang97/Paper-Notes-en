@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3a7f7ebc2c2be3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/stdgen_semantic-decomposed_3d_character_generation_from_single_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/stdgen_semantic-decomposed_3d_character_generation_from_single_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # StdGEN: Semantic-Decomposed 3D Character Generation from Single Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.05738](https://arxiv.org/abs/2411.05738)  
 **Code**: [https://stdgen.github.io](https://stdgen.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Character Generation, Semantic Decomposition, Large Reconstruction Model, Multi-view Diffusion, Anime Character
+**Keywords**: 3D Character Generation, Semantic Decomposition, Large Reconstruction Model, Multi-view Diffusion, Anime Character  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/stdgen_semantic-decomposed_3d_character_generation_from_single_images/](https://en.papernotes.org/CVPR2025/3d_reconstruction/stdgen_semantic-decomposed_3d_character_generation_from_single_images/)  
 
 ## TL;DR
 

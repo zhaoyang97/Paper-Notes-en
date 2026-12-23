@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5dc85b619aaf2f8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRBench: A Realistic Benchmark for Enterprise Deep Research
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5dc85b619aaf2f8c
 **Code**: [https://github.com/ServiceNow/drbench](https://github.com/ServiceNow/drbench)  
 **Area**: LLM Evaluation / Agent Evaluation / Deep Research  
 **Keywords**: Deep Research, Enterprise Agent, Benchmark, Insight Recall, Multi-source Retrieval, LLM-as-a-judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/](https://en.papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/)  
 
 ## TL;DR
 DRBench constructs the first deep research benchmark oriented toward enterprise scenarios. It requires Agents to simultaneously mine and synthesize key insights from public web pages and private enterprise data (emails, chats, PPTs, tables, PDFs). Evaluated across four dimensions—Insight Recall, Factuality, Distractor Avoidance, and Report Quality—it reveals significant deficiencies in current Agents regarding enterprise insight recall (even the strongest GPT-5 achieves only ~37%).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f5224f3d95ab271
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/neuron-level_sequential_editing_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/neuron-level_sequential_editing_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neuron-Level Sequential Editing for Large Language Models
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: 1f5224f3d95ab271
 **Code**: [GitHub](https://github.com/jianghoucheng/NSE)  
 **Area**: Safety  
 **Keywords**: NSE, Sequential Model Editing, Neuron Selection, Weights Rewinding, Iterative Multi-Layer Editing  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/neuron-level_sequential_editing_for_large_language_models/](https://en.papernotes.org/ACL2025/llm_safety/neuron-level_sequential_editing_for_large_language_models/)  
 
 ## TL;DR
 

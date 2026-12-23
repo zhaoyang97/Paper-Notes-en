@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e269491647e5cf03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mpdit_multi-patch_global-to-local_transformer_architecture_for_efficient_flow_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mpdit_multi-patch_global-to-local_transformer_architecture_for_efficient_flow_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPDiT: Multi-Patch Global-to-Local Transformer Architecture for Efficient Flow Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26357](https://arxiv.org/abs/2603.26357)  
 **Code**: [https://github.com/quandao10/MPDiT](https://github.com/quandao10/MPDiT)  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion Transformer, Flow Matching, Multi-scale patch, Efficient architecture, Image generation
+**Keywords**: Diffusion Transformer, Flow Matching, Multi-scale patch, Efficient architecture, Image generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mpdit_multi-patch_global-to-local_transformer_architecture_for_efficient_flow_ma/](https://en.papernotes.org/CVPR2026/image_generation/mpdit_multi-patch_global-to-local_transformer_architecture_for_efficient_flow_ma/)  
 
 ## TL;DR
 

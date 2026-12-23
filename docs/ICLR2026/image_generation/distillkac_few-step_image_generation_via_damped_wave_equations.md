@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03f35faa282c182d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/) for clean math rendering, diagrams, and cross-venue search.
+
 # DistillKac: Few-Step Image Generation via Damped Wave Equations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21513](https://arxiv.org/abs/2509.21513)  
 **Code**: None  
 **Area**: Diffusion Models / Few-step Generation / New PDE Framework  
-**Keywords**: damped wave equation, Kac process, finite-speed flow, endpoint distillation, few-step generation
+**Keywords**: damped wave equation, Kac process, finite-speed flow, endpoint distillation, few-step generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/](https://en.papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/)  
 
 ## TL;DR
 The telegrapher equation (damped wave equation) and its stochastic Kac representation are proposed as the foundation for generative probability flows to replace the Fokker-Planck equation. This framework achieves finite-speed propagation, and an endpoint distillation method is introduced for few-step generation, achieving FID=4.14 in 4 steps and FID=5.66 in 1 step on CIFAR-10.

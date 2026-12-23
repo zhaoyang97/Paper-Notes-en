@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 894e7ffb0c74618b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/evo-retriever_llm-guided_curriculum_evolution_with_viewpoint-pathway_collaborati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/evo-retriever_llm-guided_curriculum_evolution_with_viewpoint-pathway_collaborati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 894e7ffb0c74618b
 **Code**: https://huggingface.co/ApsaraStackMaaS (Model Weights)  
 **Area**: Multimodal VLM / Document Retrieval  
 **Keywords**: Visual document retrieval, curriculum learning, hard negative mining, LLM meta-controller, late interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/evo-retriever_llm-guided_curriculum_evolution_with_viewpoint-pathway_collaborati/](https://en.papernotes.org/CVPR2026/multimodal_vlm/evo-retriever_llm-guided_curriculum_evolution_with_viewpoint-pathway_collaborati/)  
 
 ## TL;DR
 Evo-Retriever couples the "model" and "training curriculum" into a synergistic evolutionary pair—stabilizing representations through multi-viewpoint alignment and bidirectional contrastive learning, while an external LLM meta-controller dynamically adjusts the difficulty of hard negatives based on real-time training states. It achieves new SOTA results on ViDoRe V2 and MMEB(VisDoc) with nDCG@5 scores of 65.2% and 77.1%, respectively.

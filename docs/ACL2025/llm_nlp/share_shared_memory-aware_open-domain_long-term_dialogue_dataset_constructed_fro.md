@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abe9b225df68774f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/share_shared_memory-aware_open-domain_long-term_dialogue_dataset_constructed_fro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/share_shared_memory-aware_open-domain_long-term_dialogue_dataset_constructed_fro/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHARE: Shared Memory-Aware Open-Domain Long-Term Dialogue Dataset Constructed from Movie Script
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.20682](https://arxiv.org/abs/2410.20682)  
 **Code**: [github](https://github.com/e1kim/SHARE)  
 **Area**: LLM (Other)  
-**Keywords**: Long-term dialogue, Shared memory, Movie script, Dialogue memory management, Multi-session dialogue
+**Keywords**: Long-term dialogue, Shared memory, Movie script, Dialogue memory management, Multi-session dialogue  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/share_shared_memory-aware_open-domain_long-term_dialogue_dataset_constructed_fro/](https://en.papernotes.org/ACL2025/llm_nlp/share_shared_memory-aware_open-domain_long-term_dialogue_dataset_constructed_fro/)  
 
 ## TL;DR
 

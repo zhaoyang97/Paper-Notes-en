@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1de431ffff12194c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Light Differentiable Logic Gate Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1de431ffff12194c
 **Code**: To be confirmed  
 **Area**: Model Compression / Efficient Inference (Differentiable Logic Gate Networks)  
 **Keywords**: Differentiable Logic Gate Networks, Reparameterization, Gradient Vanishing, Discretization Error, Hardware-Efficient Inference, FPGA  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/](https://en.papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/)  
 
 ## TL;DR
 This paper identifies that the root causes of gradient vanishing, discretization errors, and high training costs in Differentiable Logic Gate Networks (DLGN) lie in the "function-wise enumeration" parametrization of logic gate neurons. It proposes a non-redundant Input-Wise Parametrization (IWP), reducing the parameter count per gate from $2^{2^n}$ to $2^n$ ($4\times$ reduction for binary inputs). Combined with a negative-asymmetric heavy-tailed residual initialization, this makes the network more memory-efficient, enables $8.5\times$ faster convergence, and speeds up backpropagation by up to $1.86\times$, while maintaining or improving accuracy on CIFAR-100.

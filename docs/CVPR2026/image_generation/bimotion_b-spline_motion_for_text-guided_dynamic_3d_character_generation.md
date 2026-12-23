@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 30275d86e6dce0ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/bimotion_b-spline_motion_for_text-guided_dynamic_3d_character_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/bimotion_b-spline_motion_for_text-guided_dynamic_3d_character_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiMotion: B-spline Motion for Text-guided Dynamic 3D Character Generation
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.18873](https://arxiv.org/abs/2602.18873)  
 **Code**: [Project Page](https://wangmiaowei.github.io/BiMotion.github.io/)  
 **Area**: Image Generation / Dynamic 3D Generation  
-**Keywords**: B-spline, Motion Generation, Text-guided, 3D Character Animation, VAE-latent diffusion, Control point representation
+**Keywords**: B-spline, Motion Generation, Text-guided, 3D Character Animation, VAE-latent diffusion, Control point representation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/bimotion_b-spline_motion_for_text-guided_dynamic_3d_character_generation/](https://en.papernotes.org/CVPR2026/image_generation/bimotion_b-spline_motion_for_text-guided_dynamic_3d_character_generation/)  
 
 ## TL;DR
 

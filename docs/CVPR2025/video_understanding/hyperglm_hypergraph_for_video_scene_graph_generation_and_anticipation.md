@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43556aa20107ceef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/hyperglm_hypergraph_for_video_scene_graph_generation_and_anticipation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/hyperglm_hypergraph_for_video_scene_graph_generation_and_anticipation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperGLM: HyperGraph for Video Scene Graph Generation and Anticipation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18042](https://arxiv.org/abs/2411.18042)  
 **Code**: [https://uark-cviu.github.io/projects/HyperGLM](https://uark-cviu.github.io/projects/HyperGLM)  
 **Area**: Video Understanding/Scene Graph Generation  
-**Keywords**: Video Scene Graph, Hypergraph, Large Language Model, Relation Reasoning, Scene Graph Anticipation
+**Keywords**: Video Scene Graph, Hypergraph, Large Language Model, Relation Reasoning, Scene Graph Anticipation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/hyperglm_hypergraph_for_video_scene_graph_generation_and_anticipation/](https://en.papernotes.org/CVPR2025/video_understanding/hyperglm_hypergraph_for_video_scene_graph_generation_and_anticipation/)  
 
 ## TL;DR
 

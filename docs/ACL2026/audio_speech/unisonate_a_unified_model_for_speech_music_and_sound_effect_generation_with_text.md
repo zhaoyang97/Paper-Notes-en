@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25045516a26cb04c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSonate: A Unified Model for Speech, Music, and Sound Effect Generation with Text Instructions
 
 **Conference**: ACL2026 Oral  
 **arXiv**: [2604.22209](https://arxiv.org/abs/2604.22209)  
 **Code**: No public code; Demo: https://qiangchunyu.github.io/UniSonate/  
 **Area**: Audio & Speech  
-**Keywords**: Unified Audio Generation, Text Instruction Control, Flow Matching, Dynamic SFX Tokens, MM-DiT
+**Keywords**: Unified Audio Generation, Text Instruction Control, Flow Matching, Dynamic SFX Tokens, MM-DiT  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/](https://en.papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/)  
 
 ## TL;DR
 UniSonate utilizes a unified Instruction-Content representation, dynamic SFX token injection, and multi-stage curriculum learning to integrate Text-to-Speech (TTS), Text-to-Music (TTM), and Text-to-Audio (TTA) into a single flow-matching MM-DiT. It achieves performance comparable to or exceeding specialized models in TTS and TTM while maintaining functional sound effect generation capabilities in TTA.

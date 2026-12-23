@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54ff8341dc7994bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.05054](https://arxiv.org/abs/2402.05054)  
 **Code**: [https://github.com/3DTopia/LGM](https://github.com/3DTopia/LGM)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Gaussian Splatting, Multi-view Reconstruction, High-resolution, U-Net
+**Keywords**: 3D Generation, Gaussian Splatting, Multi-view Reconstruction, High-resolution, U-Net  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/](https://en.papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/)  
 
 ## TL;DR
 

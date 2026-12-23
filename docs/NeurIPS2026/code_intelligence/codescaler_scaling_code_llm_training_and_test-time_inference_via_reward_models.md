@@ -14,12 +14,16 @@ tags:
 content_hash: 5214ede0b0106bc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeScaler: Scaling Code LLM Training and Test-Time Inference via Reward Models
 
 **Conference**: NeurIPS2026  
 **arXiv**: [2602.17684](https://arxiv.org/abs/2602.17684)  
 **Area**: Code Intelligence  
 **Keywords**: code reward models, verifiable rewards, preference data, reward shaping, test-time compute  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/](https://en.papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/)  
 
 ## TL;DR
 

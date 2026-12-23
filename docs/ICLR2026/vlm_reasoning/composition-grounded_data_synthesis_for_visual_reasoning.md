@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 1467b6e17f32b1dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composition-Grounded Data Synthesis for Visual Reasoning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 1467b6e17f32b1dd
 **Code**: [https://cogsynthesis.github.io](https://cogsynthesis.github.io)  
 **Area**: Multimodal Visual Reasoning / Data Synthesis  
 **Keywords**: MLLM, Visual Reasoning, Data Synthesis, Compositionality, Chart QA, GRPO, Process Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/)  
 
 ## TL;DR
 COGS decomposes a small set of seed questions into atomic "perception + reasoning" factors, then recombines these factors with new images to generate large-scale synthetic QA pairs containing sub-questions/intermediate answers. Using factor-level process rewards for reinforcement learning, it enables MLLMs to acquire transferable complex reasoning capabilities in "image-rich but annotation-scarce" artificial image domains like charts and webpages.

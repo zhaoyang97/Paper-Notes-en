@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: eccb25a2aa0b5f38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proxy2World: Learning to Generate Worlds from Lightweight Proxies without Seeing Them
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: eccb25a2aa0b5f38
 **OpenReview**: [https://openreview.net/forum?id=O7c0HJVxh3](https://openreview.net/forum?id=O7c0HJVxh3)  
 **Paper**: [Project Page](https://dumdumgura.github.io/proxy2world/)  
 **Area**: Video Generation  
-**Keywords**: World Models, Lightweight Scene Proxies, Cross-Modal Flow Matching, Hybrid Denoising, Camera-Controlled Video Generation
+**Keywords**: World Models, Lightweight Scene Proxies, Cross-Modal Flow Matching, Hybrid Denoising, Camera-Controlled Video Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/](https://en.papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/)  
 
 ## TL;DR
 Proxy2World trains a single video DiT on ordinary posed RGBD clips via cross-modal flow matching to jointly master depth-conditioned RGB synthesis and joint RGBD generation, then composes both modes at inference through proxy-camera hybrid denoising to turn coarse scene proxies into visually rich, structure-aligned worlds without paired proxy-video training data—ranking first in human preference with a 77.96% refinement win rate on ProxyBench.

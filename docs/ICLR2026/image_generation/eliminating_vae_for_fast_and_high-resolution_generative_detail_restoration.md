@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbb33f926af6fe95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/eliminating_vae_for_fast_and_high-resolution_generative_detail_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/eliminating_vae_for_fast_and_high-resolution_generative_detail_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eliminating VAE for Fast and High-Resolution Generative Detail Restoration
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.10630](https://arxiv.org/abs/2602.10630)  
 **Code**: None (Based on GenDR)  
 **Area**: Image Generation  
-**Keywords**: VAE elimination, Super-resolution, Pixel-space diffusion, Adversarial distillation, pixel-shuffle
+**Keywords**: VAE elimination, Super-resolution, Pixel-space diffusion, Adversarial distillation, pixel-shuffle  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/eliminating_vae_for_fast_and_high-resolution_generative_detail_restoration/](https://en.papernotes.org/ICLR2026/image_generation/eliminating_vae_for_fast_and_high-resolution_generative_detail_restoration/)  
 
 ## TL;DR
 

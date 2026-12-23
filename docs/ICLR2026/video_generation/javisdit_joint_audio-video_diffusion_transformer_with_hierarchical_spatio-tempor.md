@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ef61b5f2f9dfb729
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor/) for clean math rendering, diagrams, and cross-venue search.
+
 # JavisDiT: Joint Audio-Video Diffusion Transformer with Hierarchical Spatio-Temporal Prior Synchronization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ef61b5f2f9dfb729
 **Code**: [https://javisverse.github.io/JavisDiT-page/](https://javisverse.github.io/JavisDiT-page/)  
 **Area**: Diffusion Models / Video Generation  
 **Keywords**: Joint Audio-Video Generation, DiT, Spatio-Temporal Synchronization, Contrastive Learning, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor/](https://en.papernotes.org/ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor/)  
 
 ## TL;DR
 

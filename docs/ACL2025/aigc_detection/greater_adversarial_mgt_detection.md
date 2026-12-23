@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 102895afcc9ff64c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iron Sharpens Iron: Defending Against Attacks in Machine-Generated Text Detection with Adversarial Training
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12734](https://arxiv.org/abs/2502.12734)  
 **Code**: [GitHub](https://github.com/Liyuuuu111/GREATER)  
 **Area**: AIGC Detection  
-**Keywords**: machine-generated text detection, adversarial training, robustness, text perturbation, adversarial attacks
+**Keywords**: machine-generated text detection, adversarial training, robustness, text perturbation, adversarial attacks  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/](https://en.papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/)  
 
 ## TL;DR
 This paper proposes the GREATER adversarial training framework, which simultaneously trains an adversarial attacker (Greater-A) and an MGT detector (Greater-D). The attacker identifies critical tokens through surrogate model gradients and perturbs them in the embedding space to generate adversarial samples. The detector learns generalized defense from these curriculum-style adversarial samples. Under 16 attacks, the ASR drops to 5.53% (compared to SOTA's 6.20%), while the attack efficiency is 4 times faster than SOTA.

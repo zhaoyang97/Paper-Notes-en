@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac171a7668657dae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/brain-like_processing_pathways_form_in_models_with_heterogeneous_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/brain-like_processing_pathways_form_in_models_with_heterogeneous_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brain-Like Processing Pathways Form in Models With Heterogeneous Experts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.02813](https://arxiv.org/abs/2506.02813)  
 **Code**: [jackcook/mixture-of-pathways](https://github.com/jackcook/mixture-of-pathways)  
 **Area**: Others (Computational Neuroscience × MoE Architecture)
-**Keywords**: Mixture-of-Experts, heterogeneous experts, processing pathways, inductive biases, brain-inspired computation, cognitive tasks
+**Keywords**: Mixture-of-Experts, heterogeneous experts, processing pathways, inductive biases, brain-inspired computation, cognitive tasks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/brain-like_processing_pathways_form_in_models_with_heterogeneous_experts/](https://en.papernotes.org/NeurIPS2025/others/brain-like_processing_pathways_form_in_models_with_heterogeneous_experts/)  
 
 ## TL;DR
 

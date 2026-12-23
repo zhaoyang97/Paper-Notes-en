@@ -11,6 +11,10 @@ tags:
   - Repository-Level Refactoring
 content_hash: f74a97ba0c308e4f
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/code_intelligence/opal_optimizing_proofs_at_library_scale_via_metric-driven_coding_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/code_intelligence/opal_optimizing_proofs_at_library_scale_via_metric-driven_coding_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: f74a97ba0c308e4f
 **Code**: [https://github.com/liuchengwucn/opal](https://github.com/liuchengwucn/opal)  
 **Area**: Code Intelligence  
 **Keywords**: Lean, formal proofs, repository-level refactoring, semantic preservation, coding agents  
+**Web**: [https://en.papernotes.org/AAAI2027/code_intelligence/opal_optimizing_proofs_at_library_scale_via_metric-driven_coding_agents/](https://en.papernotes.org/AAAI2027/code_intelligence/opal_optimizing_proofs_at_library_scale_via_metric-driven_coding_agents/)  
 
 ## TL;DR
 

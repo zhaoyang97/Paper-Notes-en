@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff91fd88db712da1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/separating_tongue_from_thought_activation_patching_reveals_language-agnostic_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/separating_tongue_from_thought_activation_patching_reveals_language-agnostic_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Separating Tongue from Thought: Activation Patching Reveals Language-Agnostic Concept Representations in Transformers
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.08745](https://arxiv.org/abs/2411.08745)  
 **Code**: [https://github.com/Butanium/llm-lang-agnostic](https://github.com/Butanium/llm-lang-agnostic)  
 **Area**: Interpretability  
-**Keywords**: Multilingual representations, language-agnostic concepts, activation patching, mechanistic interpretability, Transformer
+**Keywords**: Multilingual representations, language-agnostic concepts, activation patching, mechanistic interpretability, Transformer  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/separating_tongue_from_thought_activation_patching_reveals_language-agnostic_con/](https://en.papernotes.org/ACL2025/interpretability/separating_tongue_from_thought_activation_patching_reveals_language-agnostic_con/)  
 
 ## TL;DR
 

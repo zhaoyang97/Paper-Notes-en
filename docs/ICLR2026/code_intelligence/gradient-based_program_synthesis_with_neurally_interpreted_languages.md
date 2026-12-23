@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 669332bf066cb666
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Based Program Synthesis with Neurally Interpreted Languages
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 669332bf066cb666
 **Code**: TBD  
 **Area**: neuro-symbolic / program synthesis / compositional generalization  
 **Keywords**: program induction, neural interpreter, discrete latent space, Gumbel-Softmax, test-time gradient search, compositional generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/](https://en.papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/)  
 
 ## TL;DR
 NLI allows an encoder-decoder architecture to end-to-end **invent its own discrete, symbol-like programming language**, accompanied by a differentiable recurrent neural executor that interprets programs token-by-token. This enables both compositional generalization akin to symbolic methods and gradient descent search in the program space, refining initial program guesses from the inductor at test time until the data is explained.

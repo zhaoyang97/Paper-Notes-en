@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27e7cb73e922e21f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/stop_when_further_reasoning_wont_help_attention-state_adaptive_generation_in_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/stop_when_further_reasoning_wont_help_attention-state_adaptive_generation_in_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop When Further Reasoning Won't Help: Attention-State Adaptive Generation in Reasoning Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.15070](https://arxiv.org/abs/2606.15070)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning  
-**Keywords**: Overthinking, early exit, attention entropy, test-time compute, training-free
+**Keywords**: Overthinking, early exit, attention entropy, test-time compute, training-free  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/stop_when_further_reasoning_wont_help_attention-state_adaptive_generation_in_rea/](https://en.papernotes.org/ICML2026/llm_reasoning/stop_when_further_reasoning_wont_help_attention-state_adaptive_generation_in_rea/)  
 
 ## TL;DR
 ASAG is a training-free, plug-and-play early exit framework for reasoning. It monitors both model confidence and attention entropy at the switching points of each "reasoning action" in Large Reasoning Models (LRMs) to determine if reasoning has truly converged. It adaptively selects from four strategies—"early exit," "logits injection for enhancement," "trap escape," or "continue"—improving average accuracy by 3.2% on Qwen3-8B while reducing generated tokens by nearly 40%.

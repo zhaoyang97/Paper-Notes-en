@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e79556c14cd51a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Condensed Data Expansion Using Model Inversion for Knowledge Distillation
 
 **Conference**: AAAI 2026
 **arXiv**: [2408.13850](https://arxiv.org/abs/2408.13850)  
 **Code**: N/A  
 **Area**: Model Compression
-**Keywords**: Knowledge Distillation, Dataset Condensation, Model Inversion, Feature Alignment, Data-Free Distillation
+**Keywords**: Knowledge Distillation, Dataset Condensation, Model Inversion, Feature Alignment, Data-Free Distillation  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/](https://en.papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/)  
 
 ## TL;DR
 This paper proposes using condensed datasets as prototypes to guide the model inversion (MI) process. A feature-alignment discriminator enforces distributional consistency between synthesized data and condensed samples, thereby expanding the condensed dataset for knowledge distillation. The method achieves up to 11.4% improvement over standard MI-based distillation on CIFAR/ImageNet.

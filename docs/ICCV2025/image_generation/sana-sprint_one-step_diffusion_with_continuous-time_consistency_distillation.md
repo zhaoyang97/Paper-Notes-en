@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 0d30f50b5766e867
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/sana-sprint_one-step_diffusion_with_continuous-time_consistency_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/sana-sprint_one-step_diffusion_with_continuous-time_consistency_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SANA-Sprint: One-Step Diffusion with Continuous-Time Consistency Distillation
 
 ## Metadata
@@ -18,6 +21,7 @@ content_hash: 0d30f50b5766e867
 - **Institution**: NVIDIA, MIT, Tsinghua University, HuggingFace
 - **Area**: Image Generation / Diffusion Model Distillation
 - **Keywords**: One-step generation, continuous-time consistency models (sCM), latent adversarial diffusion distillation (LADD), Flow Matching → TrigFlow conversion, real-time interactive generation
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/sana-sprint_one-step_diffusion_with_continuous-time_consistency_distillation/](https://en.papernotes.org/ICCV2025/image_generation/sana-sprint_one-step_diffusion_with_continuous-time_consistency_distillation/)
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61dcda31f565ba63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards High-resolution and Disentangled Reference-based Sketch Colorization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Towards_High-resolution_and_Disentangled_Reference-based_Sketch_Colorization_CVPR_2026_paper.html)  
 **Code**: https://github.com/tellurionkanata/ColorizeDiffusionXL  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Reference-based colorization, spatial entanglement, Gram regularization, distribution shift, SDXL
+**Keywords**: Reference-based colorization, spatial entanglement, Gram regularization, distribution shift, SDXL  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/](https://en.papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/)  
 
 ## TL;DR
 To address the **spatial entanglement** (where the model erroneously copies the spatial structure of the reference image into the output) caused by the discrepancy between training and inference distributions in reference-based sketch colorization, this paper introduces a weight-sharing **Double-Branch Feature Alignment (DBFA)** architecture to explicitly model the training and inference states. By utilizing a **Gram regularization loss** to enforce consistent spatial correlation between the two branches, the proposed method fundamentally decouples "geometry from the sketch" and "color/style from the reference". Combined with an anime-specific WD-Tagger encoder and a low-level Plugin module, it achieves SOTA colorization quality and controllability at high resolutions of 1024~1280px.

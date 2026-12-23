@@ -13,13 +13,17 @@ tags:
   - "Higher-Order Message Passing"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOPSE: Scalable Higher-Order Positional and Structural Encoder for Combinatorial Representations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.15405](https://arxiv.org/abs/2505.15405)  
 **Code**: [https://github.com/geometric-intelligence/topobench.git](https://github.com/geometric-intelligence/topobench.git)  
 **Area**: Graph Learning  
-**Keywords**: Topological Deep Learning, Positional and Structural Encodings, Hasse Graph Decomposition, Combinatorial Complexes, Higher-Order Message Passing
+**Keywords**: Topological Deep Learning, Positional and Structural Encodings, Hasse Graph Decomposition, Combinatorial Complexes, Higher-Order Message Passing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/](https://en.papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/)  
 
 ## TL;DR
 HOPSE eliminates computationally expensive Higher-Order Message Passing (HOMP) layers by decomposing combinatorial complexes into Hasse graphs to extract expressive positional and structural encodings, achieving linear scalability with respect to cell counts while matching or surpassing state-of-the-art predictive performance.

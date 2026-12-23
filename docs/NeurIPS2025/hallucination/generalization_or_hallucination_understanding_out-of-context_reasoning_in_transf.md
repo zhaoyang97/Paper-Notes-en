@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5ee6b3f6281f1ffb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/generalization_or_hallucination_understanding_out-of-context_reasoning_in_transf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/generalization_or_hallucination_understanding_out-of-context_reasoning_in_transf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization or Hallucination? Understanding Out-of-Context Reasoning in Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10887](https://arxiv.org/abs/2506.10887)  
 **Code**: None  
 **Area**: Hallucination Detection
-**Keywords**: out-of-context reasoning, hallucination, generalization, implicit bias, nuclear norm, matrix factorization
+**Keywords**: out-of-context reasoning, hallucination, generalization, implicit bias, nuclear norm, matrix factorization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/generalization_or_hallucination_understanding_out-of-context_reasoning_in_transf/](https://en.papernotes.org/NeurIPS2025/hallucination/generalization_or_hallucination_understanding_out-of-context_reasoning_in_transf/)  
 
 ## TL;DR
 This paper argues that LLM generalization and hallucination share a common mechanism — out-of-context reasoning (OCR) — and provides theoretical guarantees on a single-layer attention model: the factorized parameterization $(W_O, W_V)$ can perform OCR due to the nuclear norm implicit bias of gradient descent, whereas the merged parameterization $W_{OV}$ cannot due to its Frobenius norm bias. Moreover, OCR is sample-efficient (requiring only $m_{\text{train}}>0$).

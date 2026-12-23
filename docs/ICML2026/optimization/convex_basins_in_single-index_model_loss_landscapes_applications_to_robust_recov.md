@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ccabd85658e9be2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convex Basins in Single-Index Model Loss Landscapes: Applications to Robust Recovery under Strong Adversarial Corruption
 
 **Conference**: ICML2026  
 **arXiv**: [2605.29497](https://arxiv.org/abs/2605.29497)  
 **Code**: None  
 **Area**: Optimization / Robust Statistics / Single-Index Models  
-**Keywords**: Single-Index Model, Robust Regression, Heavy-tailed Noise, Strong Adversarial Corruption, Convex Basin, Spectral Initialization
+**Keywords**: Single-Index Model, Robust Regression, Heavy-tailed Noise, Strong Adversarial Corruption, Convex Basin, Spectral Initialization  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/](https://en.papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/)  
 
 ## TL;DR
 Under heavy-tailed noise and constant-proportion strong adversarial corruption, the authors prove that a dimension-independent, constant-radius convex basin exists in the squared loss of Gaussian Single-Index Models for a wide class of non-monotonic link functions (GeLU, Swish, Tanh, Probit, Logistic, Phase Retrieval...). Based on this, they design a robust recovery algorithm with $\tilde{O}(nd)$ time and $\tilde{O}(d)$ sample complexity, achieving a final estimation error of $O(\sigma\sqrt{\epsilon})$.

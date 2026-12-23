@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17735a2a5526eb58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Image Fusion for Multi-View 3D Material Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kocsis_Intrinsic_Image_Fusion_for_Multi-View_3D_Material_Reconstruction_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://peter-kocsis.github.io/IntrinsicImageFusion/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: PBR material reconstruction, inverse rendering, path tracing, single-view prior distillation, distribution matching
+**Keywords**: PBR material reconstruction, inverse rendering, path tracing, single-view prior distillation, distribution matching  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/)  
 
 ## TL;DR
 Intrinsic Image Fusion (IIF) distills single-view priors from a 2D diffusion material estimator into multi-view inverse rendering. It uses a parametric distribution to aggregate multiple inconsistent PBR predictions per view into a low-dimensional consistent space, achieves 3D consistent textures via distribution matching, and finally performs inverse path tracing fine-tuning on only a few parameters per object. This significantly outperforms existing inverse rendering methods in material decoupling quality on synthetic and real indoor scenes.

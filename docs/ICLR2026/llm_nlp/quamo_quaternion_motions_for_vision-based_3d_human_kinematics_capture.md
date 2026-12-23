@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac0cfef06b2bc48e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConflictScope: Generative Value Conflicts Reveal LLM Priorities
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25369](https://arxiv.org/abs/2509.25369)  
 **Code**: [GitHub](https://github.com/andyjliu/conflictscope)  
 **Area**: LLM/NLP  
-**Keywords**: Value Conflicts, Value Ranking, Open-ended Evaluation, Bradley-Terry Model, System Prompt Steering
+**Keywords**: Value Conflicts, Value Ranking, Open-ended Evaluation, Bradley-Terry Model, System Prompt Steering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/](https://en.papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/)  
 
 ## TL;DR
 The authors propose ConflictScope—an automated pipeline for generating and evaluating value conflict scenarios. Given an arbitrary set of values, it automatically generates conflict scenarios between value pairs and evaluates the value priority ranking of LLMs through simulated open-ended user interactions (rather than multiple-choice questions). The study finds that models significantly shift from "protective values" (e.g., harmlessness) toward "personal values" (e.g., user autonomy) in open-ended evaluations, and system prompts can improve alignment with target rankings by 14%.

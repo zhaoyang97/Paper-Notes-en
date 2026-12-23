@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b731bfc6ab6f1c80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/radedit_stress-testing_biomedical_vision_models_via_diffusion_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/radedit_stress-testing_biomedical_vision_models_via_diffusion_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # RadEdit: Stress-Testing Biomedical Vision Models via Diffusion Image Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.12865](https://arxiv.org/abs/2312.12865)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: diffusion image editing, stress-testing, dataset shift, chest X-ray, biomedical vision
+**Keywords**: diffusion image editing, stress-testing, dataset shift, chest X-ray, biomedical vision  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/radedit_stress-testing_biomedical_vision_models_via_diffusion_image_editing/](https://en.papernotes.org/ECCV2024/medical_imaging/radedit_stress-testing_biomedical_vision_models_via_diffusion_image_editing/)  
 
 ## TL;DR
 

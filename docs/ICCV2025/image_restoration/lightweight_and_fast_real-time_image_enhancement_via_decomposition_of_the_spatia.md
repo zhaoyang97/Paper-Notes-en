@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efd077e69fbed28a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lightweight and Fast Real-time Image Enhancement via Decomposition of the Spatial-aware Lookup Tables
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.16121](https://arxiv.org/abs/2508.16121)  
 **Code**: [https://github.com/WontaeaeKim/SVDLUT](https://github.com/WontaeaeKim/SVDLUT)  
 **Area**: Image Restoration / Image Enhancement
-**Keywords**: 3D LUT, Singular Value Decomposition, Spatial Awareness, Cache Efficiency, Image Enhancement
+**Keywords**: 3D LUT, Singular Value Decomposition, Spatial Awareness, Cache Efficiency, Image Enhancement  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/](https://en.papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/)  
 
 ## TL;DR
 

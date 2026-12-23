@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61001e7b001f777a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # GS-LRM: Large Reconstruction Model for 3D Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.19702](https://arxiv.org/abs/2404.19702)  
 **Code**: [https://sai-bi.github.io/project/gs-lrm/](https://sai-bi.github.io/project/gs-lrm/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Large Reconstruction Model, 3D Gaussian Splatting, Transformer, Sparse-view Reconstruction, Feed-forward 3D Reconstruction
+**Keywords**: Large Reconstruction Model, 3D Gaussian Splatting, Transformer, Sparse-view Reconstruction, Feed-forward 3D Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/](https://en.papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 

@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 72d0d34a91aeb291
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/implicit_augmentation_from_distributional_symmetry_in_turbulence_super-resolutio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/implicit_augmentation_from_distributional_symmetry_in_turbulence_super-resolutio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Augmentation from Distributional Symmetry in Turbulence Super-Resolution
+
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/implicit_augmentation_from_distributional_symmetry_in_turbulence_super-resolutio/](https://en.papernotes.org/NeurIPS2025/image_restoration/implicit_augmentation_from_distributional_symmetry_in_turbulence_super-resolutio/)  
 
 ## Metadata
 

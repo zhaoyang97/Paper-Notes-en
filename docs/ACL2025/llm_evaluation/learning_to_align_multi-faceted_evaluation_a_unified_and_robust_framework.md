@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cb5f1fc9060009d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/learning_to_align_multi-faceted_evaluation_a_unified_and_robust_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/learning_to_align_multi-faceted_evaluation_a_unified_and_robust_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Align Multi-Faceted Evaluation: A Unified and Robust Framework
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.18874](https://arxiv.org/abs/2502.18874)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: LLM evaluation, multi-faceted analysis, code-driven evaluation, fine-tuned evaluator, instruction following
+**Keywords**: LLM evaluation, multi-faceted analysis, code-driven evaluation, fine-tuned evaluator, instruction following  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/learning_to_align_multi-faceted_evaluation_a_unified_and_robust_framework/](https://en.papernotes.org/ACL2025/llm_evaluation/learning_to_align_multi-faceted_evaluation_a_unified_and_robust_framework/)  
 
 ## TL;DR
 

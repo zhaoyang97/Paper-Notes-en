@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2145d7b29ee13aa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/padd_path-aligned_decompression_distillation_for_non-router_teacher_to_guide_moe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/padd_path-aligned_decompression_distillation_for_non-router_teacher_to_guide_moe/) for clean math rendering, diagrams, and cross-venue search.
+
 # PADD: Path-Aligned Decompression Distillation for Non-Router Teacher to Guide MoE Student Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.10369](https://arxiv.org/abs/2606.10369)  
 **Code**: TBD  
 **Area**: Model Compression / Knowledge Distillation / MoE / Reinforcement Learning  
-**Keywords**: Dense-to-MoE Distillation, Expert Routing, Neuron Clustering Initialization, Online Adaptive Distillation, GRPO
+**Keywords**: Dense-to-MoE Distillation, Expert Routing, Neuron Clustering Initialization, Online Adaptive Distillation, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/padd_path-aligned_decompression_distillation_for_non-router_teacher_to_guide_moe/](https://en.papernotes.org/ICML2026/model_compression/padd_path-aligned_decompression_distillation_for_non-router_teacher_to_guide_moe/)  
 
 ## TL;DR
 PADD decomposes the task of "guiding a pre-trained MoE student to learn high-quality routing using a dense teacher without a router" into a unified two-stage, four-step pipeline. By first initializing and warming up student experts through teacher FFN neuron clustering, and then simultaneously performing online adaptive distillation, path-refined policy optimization (PR-GRPO), and reward-enhanced load balancing in a single training run, PADD enables small-activation MoE students to match or even surpass 7B dense teachers in mathematical reasoning at the same inference cost.

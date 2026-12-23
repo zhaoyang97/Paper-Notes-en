@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3209df3f5b7e1db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Multi-cue Alignment for Unaligned RGBT Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_Progressive_Multi-cue_Alignment_for_Unaligned_RGBT_Tracking_CVPR_2026_paper.html)  
 **Code**: https://github.com/NOP1224/Unaligned_RGBT_Tracking  
 **Area**: Video Understanding  
-**Keywords**: RGBT Tracking, Cross-modal Alignment, Progressive Estimation, Difficulty-aware Expert, Deformable Attention
+**Keywords**: RGBT Tracking, Cross-modal Alignment, Progressive Estimation, Difficulty-aware Expert, Deformable Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/)  
 
 ## TL;DR
 PMATrack decomposes the "one-time regression" of cross-modal alignment parameters in unaligned RGBT tracking into a three-stage progressive estimation: "center offset → scale transformation → global refinement." By employing difficulty-aware routing to select the most cost-effective expert from three alignment cues at each stage, it sets new SOTA records on benchmarks like the newly created MUART244 with reduced computational overhead.

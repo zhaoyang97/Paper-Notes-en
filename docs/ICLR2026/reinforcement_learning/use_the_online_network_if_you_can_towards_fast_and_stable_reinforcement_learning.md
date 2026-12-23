@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebd9ca29aa05c28b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Use the Online Network If You Can: Towards Fast and Stable Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rFLuaG9Yq6](https://openreview.net/forum?id=rFLuaG9Yq6)  
 **Code**: https://github.com/AhmedMagdyHendawy/MINTO  
 **Area**: Reinforcement Learning / Value Function Estimation / Offline RL  
-**Keywords**: Target Networks, Online Networks, Overestimation Bias, Bellman Update, Bootstrapping Target
+**Keywords**: Target Networks, Online Networks, Overestimation Bias, Bellman Update, Bootstrapping Target  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes MINTO, which modifies the TD bootstrapping target from "using only the target network" to "taking the minimum of the estimates from the target and online networks." By leveraging fresh online estimates to accelerate learning while suppressing overestimation bias via the min operator, MINTO can be integrated into algorithms like DQN, IQN, CQL, and SAC with nearly zero cost, leading to universal performance improvements.

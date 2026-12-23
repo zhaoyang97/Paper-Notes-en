@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c2a08a248241c33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/minimal_semantic_sufficiency_meets_unsupervised_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/minimal_semantic_sufficiency_meets_unsupervised_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minimal Semantic Sufficiency Meets Unsupervised Domain Generalization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15791](https://arxiv.org/abs/2509.15791)  
 **Code**: To be confirmed  
 **Area**: Self-Supervised Learning / Domain Generalization
-**Keywords**: Unsupervised Domain Generalization, Information Disentanglement, Semantic Sufficiency, Minimality, Fourier Augmentation
+**Keywords**: Unsupervised Domain Generalization, Information Disentanglement, Semantic Sufficiency, Minimality, Fourier Augmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/minimal_semantic_sufficiency_meets_unsupervised_domain_generalization/](https://en.papernotes.org/NeurIPS2025/self_supervised/minimal_semantic_sufficiency_meets_unsupervised_domain_generalization/)  
 
 ## TL;DR
 MS-UDG operates without class or domain labels, decomposing representations into semantic and variation components via an Information Disentanglement Module (IDM). Coupled with a Semantic Representation Optimization Module (SROM) that simultaneously maximizes semantic information and minimizes variation interference, the method achieves 72.89% accuracy on PACS (+1.5% vs. CycleMAE). Theoretical analysis proves that minimally sufficient semantic representations minimize the downstream Bayes error rate.

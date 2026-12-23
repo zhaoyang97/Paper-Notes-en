@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa0c5cd7b0ff22bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Speculative Masked Diffusions
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ogMTEtHO6M](https://openreview.net/forum?id=ogMTEtHO6M)  
 **Code**: No public code  
 **Area**: LLM Efficiency  
-**Keywords**: masked diffusion, speculative sampling, self-speculative decoding, discrete generation, protein sequence generation
+**Keywords**: masked diffusion, speculative sampling, self-speculative decoding, discrete generation, protein sequence generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/](https://en.papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/)  
 
 ## TL;DR
 Self-Speculative Masked Diffusions integrates the non-causal parallel draft distribution of masked diffusion and an arbitrary-order causal target distribution into the same Transformer. By using in-model speculative sampling to verify multiple masked tokens in a single primary forward pass, it reduces the number of network forward passes by approximately $2\times$ for text modeling and protein sequence generation with nearly identical quality.

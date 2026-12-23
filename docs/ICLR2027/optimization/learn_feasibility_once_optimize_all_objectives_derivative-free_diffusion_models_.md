@@ -15,13 +15,17 @@ content_hash: 8a8243b25bf417c5
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn Feasibility Once, Optimize All Objectives: Derivative-Free Diffusion Models for Chance-Constrained Programming
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.03071](https://arxiv.org/abs/2610.03071)  
 **OpenReview**: [https://openreview.net/forum?id=lWpHQ7sBfm](https://openreview.net/forum?id=lWpHQ7sBfm)  
 **Area**: Optimization  
-**Keywords**: Chance-Constrained Programming, Diffusion Models, Derivative-Free Optimization, Feynman-Kac Correction, Objective Transfer
+**Keywords**: Chance-Constrained Programming, Diffusion Models, Derivative-Free Optimization, Feynman-Kac Correction, Objective Transfer  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/](https://en.papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/)  
 
 ## TL;DR
 This paper proposes D3Opt, a derivative-free diffusion framework that decouples chance-constraint modeling from objective optimization: a risk-conditioned diffusion prior is trained once on constraint-filtered decisions and frozen, while an annealed particle-based Feynman-Kac correction optimizes arbitrary post-specified non-convex and non-smooth objectives using only function evaluations.

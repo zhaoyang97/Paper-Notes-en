@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: effb780e2188b871
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Asthana_SplatSuRe_Selective_Super-Resolution_for_Multi-view_Consistent_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: https://splatsure.github.io (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Super-Resolution, Multi-view Consistency, Novel View Synthesis, Geometry-aware Supervision
+**Keywords**: Gaussian Splatting, Super-Resolution, Multi-view Consistency, Novel View Synthesis, Geometry-aware Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/](https://en.papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/)  
 
 ## TL;DR
 SplatSuRe avoids uniformly applying super-resolution (SR) to all pixels. Instead, it calculates a fidelity score based on how sufficiently each Gaussian is sampled across views and renders per-view weight maps. SR supervision is injected only into undersampled regions lacking high-frequency observations, resulting in sharper and multi-view consistent high-resolution reconstructions without additional neural components or modifications to the 3DGS backbone.

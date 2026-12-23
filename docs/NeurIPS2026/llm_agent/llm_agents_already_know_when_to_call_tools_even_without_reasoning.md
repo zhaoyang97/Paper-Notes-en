@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 2565d95d6c4b0812
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_even_without_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_even_without_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # llm agents already know when to call tools - even without reasoning
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 2565d95d6c4b0812
 **Code**: [https://github.com/Trustworthy-ML-Lab/when2tool](https://github.com/Trustworthy-ML-Lab/when2tool)  
 **Area**: LLM Agent  
 **Keywords**: tool-call decisions, hidden state probing, response prefill, When2Tool, inference efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_even_without_reasoning/](https://en.papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_even_without_reasoning/)  
 
 ## TL;DR
 

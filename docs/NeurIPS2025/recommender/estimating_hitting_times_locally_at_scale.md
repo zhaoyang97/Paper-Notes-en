@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 224dd11aaa25c4df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating Hitting Times Locally At Scale
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04343](https://arxiv.org/abs/2511.04343)  
 **Code**: [https://github.com/tkhar/hitting-time-at-scale](https://github.com/tkhar/hitting-time-at-scale)  
 **Area**: Graph Algorithms / Random Walks
-**Keywords**: hitting time, local algorithms, random walks, sublinear complexity, spectral methods
+**Keywords**: hitting time, local algorithms, random walks, sublinear complexity, spectral methods  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/](https://en.papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/)  
 
 ## TL;DR
 Two local (sublinear) algorithms are proposed for estimating hitting times on graphs — Algorithm 1 based on meeting times and Algorithm 3 based on spectral truncation. Both require only short random walks centered at $u$ and $v$ without full graph access, achieving relative error <1.4% on synthetic and real-world graphs. An optimal sample complexity lower bound for walk-based estimation is also established.

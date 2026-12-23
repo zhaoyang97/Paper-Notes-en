@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: ecc9d6ea2863592e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Select, Label, Evaluate: Active Testing in NLP
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1160/)  
 **Code**: [https://github.com/amazon-science/NLPActiveTesting](https://github.com/amazon-science/NLPActiveTesting)  
 **Area**: LLM Reasoning  
-**Keywords**: Active Testing, Model Evaluation, Sample Selection, Adaptive Stopping Criterion, Inverse Probability Weighting
+**Keywords**: Active Testing, Model Evaluation, Sample Selection, Adaptive Stopping Criterion, Inverse Probability Weighting  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/](https://en.papernotes.org/EMNLP2026/llm_reasoning/select_label_evaluate_active_testing_in_nlp/)  
 
 ## TL;DR
 This paper formalizes Active Testing for NLP benchmarks, introducing an unsupervised sample acquisition strategy based on attention-head variance (Agreement) paired with an adaptive stopping criterion, which reduces human annotation overhead by up to 95% across 18 datasets while guaranteeing performance estimation errors within 1%.

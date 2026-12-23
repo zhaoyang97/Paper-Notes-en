@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 328d17955bdbb85e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stacking Brick by Brick: Aligned Feature Isolation for Incremental Face Forgery Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.11396](https://arxiv.org/abs/2411.11396)  
 **Code**: [github](https://github.com/beautyremain/SUR-LID)  
 **Area**: Safety  
-**Keywords**: Incremental Learning, Face Forgery Detection, Catastrophic Forgetting, Feature Isolation, Replay Strategy
+**Keywords**: Incremental Learning, Face Forgery Detection, Catastrophic Forgetting, Feature Isolation, Replay Strategy  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/](https://en.papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/)  
 
 ## TL;DR
 

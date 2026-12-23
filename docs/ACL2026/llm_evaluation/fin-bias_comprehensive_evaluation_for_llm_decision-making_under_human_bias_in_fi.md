@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cda65e292d6be2d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fin-Bias: Comprehensive Evaluation for LLM Decision-Making under human bias in Finance Domain
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.09106](https://arxiv.org/abs/2605.09106)  
 **Code**: https://github.com/Xiaoyu1216/Fin-Bias.git (Available)  
 **Area**: LLM Evaluation / Financial Decision-Making / Behavioral Bias  
-**Keywords**: Herding, Analyst Reports, Investment Rating, MPQA Lexicon, DPO
+**Keywords**: Herding, Analyst Reports, Investment Rating, MPQA Lexicon, DPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/](https://en.papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/)  
 
 ## TL;DR
 Fin-Bias constructs a control benchmark using 8868 long-form analyst reports with three input versions—"Original / Removed Rating / Replaced with Fake Rating." It demonstrates that 18 LLMs (including GPT-5 and Claude-4-Sonnet) exhibit severe "herding" in financial investment ratings; even fabricated fake ratings are blindly followed in 30% of samples. Combining MPQA subjectivity lexicon filtering with DPO fine-tuning can boost an open-source 8B model to accuracy levels exceeding GPT-5.

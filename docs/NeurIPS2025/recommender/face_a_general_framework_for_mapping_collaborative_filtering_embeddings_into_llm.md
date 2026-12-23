@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 771bbf6b17099be5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # FACE: A General Framework for Mapping Collaborative Filtering Embeddings into LLM Tokens
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.15729](https://arxiv.org/abs/2510.15729)  
 **Code**: [https://github.com/YixinRoll/FACE](https://github.com/YixinRoll/FACE)  
 **Area**: Recommender Systems / LLM Alignment
-**Keywords**: Collaborative Filtering, LLM Token Mapping, Vector Quantization, Contrastive Learning, Explainable Recommendation
+**Keywords**: Collaborative Filtering, LLM Token Mapping, Vector Quantization, Contrastive Learning, Explainable Recommendation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm/](https://en.papernotes.org/NeurIPS2025/recommender/face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm/)  
 
 ## TL;DR
 FACE proposes mapping collaborative filtering (CF) embeddings into LLM pre-trained tokens (descriptors) via disentangled projection and residual quantization, followed by contrastive learning for semantic alignment — enabling semantic interpretation and recommendation enhancement of CF embeddings without fine-tuning the LLM.

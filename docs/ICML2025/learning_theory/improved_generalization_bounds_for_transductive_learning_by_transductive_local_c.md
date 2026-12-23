@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: aeeea08ed2282f5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Generalization Bounds for Transductive Learning by Transductive Local Complexity and Its Applications
 
 **Conference**: ICML2025  
 **arXiv**: [2309.16858](https://arxiv.org/abs/2309.16858)  
 **Code**: None  
 **Area**: Learning Theory  
-**Keywords**: Transductive learning, Generalization bounds, Local Rademacher complexity, VC dimension, Kernel learning, Concentration inequalities, Sampling without replacement
+**Keywords**: Transductive learning, Generalization bounds, Local Rademacher complexity, VC dimension, Kernel learning, Concentration inequalities, Sampling without replacement  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/](https://en.papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/)  
 
 ## TL;DR
 

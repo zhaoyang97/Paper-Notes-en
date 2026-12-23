@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb1000bece2bc233
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProRe: A Proactive Reward System for GUI Agents via Reasoner–Actor Collaboration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xtysskccFc](https://openreview.net/forum?id=xtysskccFc)  
 **Code**: https://github.com/V-Droid-Agent/ProRe  
 **Area**: Agent  
-**Keywords**: GUI Agent, Reward Model, Proactive Probing, Reasoner-Actor, Test-time Scaling
+**Keywords**: GUI Agent, Reward Model, Proactive Probing, Reasoner-Actor, Test-time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/](https://en.papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/)  
 
 ## TL;DR
 To address the difficulty of obtaining verifiable rewards for GUI agents, ProRe utilizes a general reasoner to schedule "state probing tasks," which are then executed by a domain-specific evaluator agent (actor) to proactively collect key interface states. The task success is determined via chain-of-claims reasoning, achieving a reward accuracy of 93.7% (the first GUI reward system to exceed 90%) and improving policy agent success rates by up to 22.4%.

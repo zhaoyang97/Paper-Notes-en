@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 13f28e4b5aeb8b8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/deep_incomplete_multi-view_clustering_via_hierarchical_imputation_and_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/deep_incomplete_multi-view_clustering_via_hierarchical_imputation_and_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Incomplete Multi-View Clustering via Hierarchical Imputation and Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.09051](https://arxiv.org/abs/2601.09051)  
 **Code**: [Available](https://github.com/YMBest/DIMVC-HIA)  
 **Area**: LLM Evaluation
-**Keywords**: Incomplete multi-view clustering, hierarchical imputation, energy-based model, contrastive alignment, missing views
+**Keywords**: Incomplete multi-view clustering, hierarchical imputation, energy-based model, contrastive alignment, missing views  
+**Web**: [https://en.papernotes.org/AAAI2026/others/deep_incomplete_multi-view_clustering_via_hierarchical_imputation_and_alignment/](https://en.papernotes.org/AAAI2026/others/deep_incomplete_multi-view_clustering_via_hierarchical_imputation_and_alignment/)  
 
 ## TL;DR
 

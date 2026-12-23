@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: addcf234daac092b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/tempomaster_efficient_long_video_generation_via_next-frame-rate_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/tempomaster_efficient_long_video_generation_via_next-frame-rate_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # TempoMaster: Efficient Long Video Generation via Next-Frame-Rate Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_TempoMaster_Efficient_Long_Video_Generation_via_Next_Frame_Rate_Prediction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Long Video Generation, Next-Frame-Rate Prediction, Diffusion Transformer, Parallel Inference, Multi-Mask Conditioning
+**Keywords**: Long Video Generation, Next-Frame-Rate Prediction, Diffusion Transformer, Parallel Inference, Multi-Mask Conditioning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/tempomaster_efficient_long_video_generation_via_next-frame-rate_prediction/](https://en.papernotes.org/CVPR2026/video_generation/tempomaster_efficient_long_video_generation_via_next-frame-rate_prediction/)  
 
 ## TL;DR
 TempoMaster reformulates long video generation as "next-frame-rate prediction"—generating a low-frame-rate global blueprint first via bidirectional attention, followed by hierarchical frame rate enhancement for details. Since segments within each level can be generated in parallel, it achieves both long-range temporal consistency and inference efficiency, reaching SOTA on Vbench-Long and human evaluations.

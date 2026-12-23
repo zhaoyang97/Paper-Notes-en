@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 298fe2fb80406f18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/) for clean math rendering, diagrams, and cross-venue search.
+
 # D2T2 - Multimodal Automated Planning for Brachytherapy
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Moore_D2T2_-_Multimodal_Automated_Planning_for_Brachytherapy_CVPR_2026_paper.html)  
 **Code**: None (Unreleased; dataset is internal/private)  
 **Area**: Medical Imaging  
-**Keywords**: Brachytherapy, Automated Planning, Physics-Constrained Networks, Concept Bottleneck, Differentiable Gamma Loss
+**Keywords**: Brachytherapy, Automated Planning, Physics-Constrained Networks, Concept Bottleneck, Differentiable Gamma Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/](https://en.papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/)  
 
 ## TL;DR
 D2T2 utilizes a two-stage network—where a DiT predicts dwell times for each position and a physical layer linearly combines these into dose—to directly predict clinically deliverable brachytherapy machine parameters. Combined with a proxy network that renders the Gamma index into a differentiable loss, the model achieves higher accuracy than current SOTA and reduces planning time from tens of minutes to 0.1 seconds in a single forward pass.

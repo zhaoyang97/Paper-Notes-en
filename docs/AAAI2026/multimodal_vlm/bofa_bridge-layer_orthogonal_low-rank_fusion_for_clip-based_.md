@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c3fb5774b270d39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/bofa_bridge-layer_orthogonal_low-rank_fusion_for_clip-based_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/bofa_bridge-layer_orthogonal_low-rank_fusion_for_clip-based_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11421](https://arxiv.org/abs/2511.11421)  
 **Code**: Not released  
 **Area**: Multimodal VLM
-**Keywords**: Class-incremental learning, CLIP, orthogonal low-rank fusion, cross-modal prototypes, catastrophic forgetting
+**Keywords**: Class-incremental learning, CLIP, orthogonal low-rank fusion, cross-modal prototypes, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/bofa_bridge-layer_orthogonal_low-rank_fusion_for_clip-based_/](https://en.papernotes.org/AAAI2026/multimodal_vlm/bofa_bridge-layer_orthogonal_low-rank_fusion_for_clip-based_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c08556b655e3640
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/megascenes_scene-level_view_synthesis_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/megascenes_scene-level_view_synthesis_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # MegaScenes: Scene-Level View Synthesis at Scale
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.11819](https://arxiv.org/abs/2406.11819)  
 **Code**: [https://megascenes.github.io](https://megascenes.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Large-Scale Dataset, Diffusion Models, Pose-Conditioned Generation, SfM Reconstruction
+**Keywords**: Novel View Synthesis, Large-Scale Dataset, Diffusion Models, Pose-Conditioned Generation, SfM Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/megascenes_scene-level_view_synthesis_at_scale/](https://en.papernotes.org/ECCV2024/3d_reconstruction/megascenes_scene-level_view_synthesis_at_scale/)  
 
 ## TL;DR
 

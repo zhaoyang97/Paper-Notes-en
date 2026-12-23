@@ -15,6 +15,9 @@ date: 2026-11-10
 content_hash: 5f425f9fa23cc24c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supervised Fine-Tuning for Reasoning Large Language Models: A Survey
 
 **Conference**: EMNLP 2026  
@@ -22,6 +25,7 @@ content_hash: 5f425f9fa23cc24c
 **Code**: [https://github.com/yuyongcan/Awesome-SFT-for-LRMs](https://github.com/yuyongcan/Awesome-SFT-for-LRMs)  
 **Area**: LLM Reasoning  
 **Keywords**: Large reasoning models, Supervised fine-tuning, Chain-of-thought, Optimization dynamics, RL cold-start  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/](https://en.papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/)  
 
 ## TL;DR
 This paper provides the first systematic survey dedicated to Supervised Fine-Tuning (SFT) for reasoning large language models, establishing a dual-axis taxonomy of data-centric curation and multi-granularity algorithmic gradient modulation, unifying diverse losses under a generalized optimization objective, and organizing empirical findings into a data-dynamics-mechanisms analytical framework with explicit causal links to methodological design.

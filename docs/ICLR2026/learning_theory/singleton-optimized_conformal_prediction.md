@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33a2155a257ced29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Singleton-Optimized Conformal Prediction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mO3nEGibLA](https://openreview.net/forum?id=mO3nEGibLA)  
 **Code**: Yes (provided via GitHub repository in the Reproducibility Statement)  
 **Area**: Learning Theory / Conformal Prediction  
-**Keywords**: Conformal prediction, nonconformity scores, singleton sets, convex hull, Lagrangian relaxation
+**Keywords**: Conformal prediction, nonconformity scores, singleton sets, convex hull, Lagrangian relaxation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/](https://en.papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/)  
 
 ## TL;DR
 To address the pain point where conformal prediction sets are often too large and require manual intervention, this paper proposes SOCOP, a nonconformity score that directly optimizes the **probability of singleton sets** (rather than mean length). By geometrizing the per-sample Lagrangian subproblem as finding the "lower convex hull of $K$ points in 2D," the scores are computed in $O(K)$ time. This approach reduces the non-singleton rate by up to 20% in image classification and LLM multiple-choice tasks with almost no increase in mean set size.

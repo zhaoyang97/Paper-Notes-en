@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a8251db580e088eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/linear_differential_vision_transformer_learning_visual_contrasts_via_pairwise_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/linear_differential_vision_transformer_learning_visual_contrasts_via_pairwise_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linear Differential Vision Transformer: Learning Visual Contrasts via Pairwise Differentials
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00833](https://arxiv.org/abs/2511.00833)  
 **Code**: [https://github.com/LeapLabTHU/LinearDiff](https://github.com/LeapLabTHU/LinearDiff)  
 **Area**: Vision Transformer / Efficient Attention
-**Keywords**: Vision Transformer, Linear Attention, Differential Attention, Image Classification, Image Generation
+**Keywords**: Vision Transformer, Linear Attention, Differential Attention, Image Classification, Image Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/linear_differential_vision_transformer_learning_visual_contrasts_via_pairwise_di/](https://en.papernotes.org/NeurIPS2025/image_generation/linear_differential_vision_transformer_learning_visual_contrasts_via_pairwise_di/)  
 
 ## TL;DR
 

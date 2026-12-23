@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e8d8c92b4fb17651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/enhancing_sam_with_efficient_prompting_and_preference_optimization_for_semi-supe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/enhancing_sam_with_efficient_prompting_and_preference_optimization_for_semi-supe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing SAM with Efficient Prompting and Preference Optimization for Semi-Supervised Medical Image Segmentation
 
 **Conference**: CVPR 2025  
 **Code**: To be confirmed  
 **Area**: Medical Images / RLHF Alignment  
-**Keywords**: SAM, Semi-Supervised Segmentation, DPO Preference Optimization, Unsupervised Prompt Generation, Virtual Annotator
+**Keywords**: SAM, Semi-Supervised Segmentation, DPO Preference Optimization, Unsupervised Prompt Generation, Virtual Annotator  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/enhancing_sam_with_efficient_prompting_and_preference_optimization_for_semi-supe/](https://en.papernotes.org/CVPR2025/medical_imaging/enhancing_sam_with_efficient_prompting_and_preference_optimization_for_semi-supe/)  
 
 ## TL;DR
 

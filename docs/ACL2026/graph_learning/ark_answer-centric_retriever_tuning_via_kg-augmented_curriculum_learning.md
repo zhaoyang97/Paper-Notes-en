@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa53523379afb124
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/ark_answer-centric_retriever_tuning_via_kg-augmented_curriculum_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/ark_answer-centric_retriever_tuning_via_kg-augmented_curriculum_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARK: Answer-Centric Retriever Tuning via KG-augmented Curriculum Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.16326](https://arxiv.org/abs/2511.16326)  
 **Code**: [GitHub](https://github.com/valleysprings/ARK/)  
 **Area**: Graph Learning  
-**Keywords**: Answer-Centric Retrieval, Knowledge Graph Enhancement, Curriculum Learning, Contrastive Learning, Long-Context RAG
+**Keywords**: Answer-Centric Retrieval, Knowledge Graph Enhancement, Curriculum Learning, Contrastive Learning, Long-Context RAG  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/ark_answer-centric_retriever_tuning_via_kg-augmented_curriculum_learning/](https://en.papernotes.org/ACL2026/graph_learning/ark_answer-centric_retriever_tuning_via_kg-augmented_curriculum_learning/)  
 
 ## TL;DR
 

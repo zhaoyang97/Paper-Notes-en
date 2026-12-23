@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 420badc2d974af58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # Re-coding for Uncertainties: Edge-awareness Semantic Concordance for Resilient Event-RGB Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.08269](https://arxiv.org/abs/2511.08269)  
 **Code**: [https://github.com/iCVTEAM/ESC](https://github.com/iCVTEAM/ESC)  
 **Area**: Semantic Segmentation / Multimodal Fusion
-**Keywords**: Event-RGB Fusion, Semantic Edge, Discrete Latent Space, Uncertainty Optimization, Extreme Conditions
+**Keywords**: Event-RGB Fusion, Semantic Edge, Discrete Latent Space, Uncertainty Optimization, Extreme Conditions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/](https://en.papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/)  
 
 ## TL;DR
 

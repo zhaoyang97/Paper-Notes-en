@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2495a0a42a52396
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/why_masking_diffusion_works_condition_on_the_jump_schedule_for_improved_discrete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/why_masking_diffusion_works_condition_on_the_jump_schedule_for_improved_discrete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Masking Diffusion Works: Condition on the Jump Schedule for Improved Discrete Diffusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08316](https://arxiv.org/abs/2506.08316)  
 **Code**: [GitHub](https://github.com/AlanNawzadAmin/SCUD)  
 **Area**: Medical Imaging
-**Keywords**: discrete diffusion models, masking diffusion, jump schedule, SCUD, protein generation
+**Keywords**: discrete diffusion models, masking diffusion, jump schedule, SCUD, protein generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/why_masking_diffusion_works_condition_on_the_jump_schedule_for_improved_discrete/](https://en.papernotes.org/NeurIPS2025/computational_biology/why_masking_diffusion_works_condition_on_the_jump_schedule_for_improved_discrete/)  
 
 ## TL;DR
 

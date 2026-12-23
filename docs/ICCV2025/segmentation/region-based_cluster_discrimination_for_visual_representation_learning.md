@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e50647a22d89ac1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/region-based_cluster_discrimination_for_visual_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/region-based_cluster_discrimination_for_visual_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Region-based Cluster Discrimination for Visual Representation Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20025](https://arxiv.org/abs/2507.20025)  
 **Code**: [GitHub](https://github.com/deepglint/MVT)  
 **Area**: Image Segmentation
-**Keywords**: Region representation learning, cluster discrimination, OCR-awareness, visual encoder, multimodal large language models
+**Keywords**: Region representation learning, cluster discrimination, OCR-awareness, visual encoder, multimodal large language models  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/region-based_cluster_discrimination_for_visual_representation_learning/](https://en.papernotes.org/ICCV2025/segmentation/region-based_cluster_discrimination_for_visual_representation_learning/)  
 
 ## TL;DR
 

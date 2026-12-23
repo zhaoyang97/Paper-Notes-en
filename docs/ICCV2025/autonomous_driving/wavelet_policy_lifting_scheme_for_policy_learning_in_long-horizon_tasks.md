@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c36f8dedb0632ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/wavelet_policy_lifting_scheme_for_policy_learning_in_long-horizon_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/wavelet_policy_lifting_scheme_for_policy_learning_in_long-horizon_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wavelet Policy: Lifting Scheme for Policy Learning in Long-Horizon Tasks
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04331](https://arxiv.org/abs/2507.04331)  
 **Code**: [https://hhuang-code.github.io/wavelet_policy/](https://hhuang-code.github.io/wavelet_policy/)  
 **Area**: Autonomous Driving
-**Keywords**: Policy Learning, Wavelet Transform, Lifting Scheme, Long-Horizon Tasks, Imitation Learning
+**Keywords**: Policy Learning, Wavelet Transform, Lifting Scheme, Long-Horizon Tasks, Imitation Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/wavelet_policy_lifting_scheme_for_policy_learning_in_long-horizon_tasks/](https://en.papernotes.org/ICCV2025/autonomous_driving/wavelet_policy_lifting_scheme_for_policy_learning_in_long-horizon_tasks/)  
 
 ## TL;DR
 

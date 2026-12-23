@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b47db21b2e7bdc33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eta-WavLM: Efficient Speaker Identity Removal in Self-Supervised Speech Representations Using a Simple Linear Equation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19273](https://arxiv.org/abs/2505.19273)  
 **Code**: [https://giuseppe-ruggiero.github.io/eta-wavlm-vc-demo/](https://giuseppe-ruggiero.github.io/eta-wavlm-vc-demo/) (Available, including audio samples)  
 **Area**: Speech  
-**Keywords**: Self-supervised speech representations, speaker disentanglement, linear decomposition, voice conversion, WavLM
+**Keywords**: Self-supervised speech representations, speaker disentanglement, linear decomposition, voice conversion, WavLM  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/](https://en.papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/)  
 
 ## TL;DR
 

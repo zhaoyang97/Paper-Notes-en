@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 06089124d8b5e833
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/distilling_unsigned_distance_function_for_surface_reconstruction_from_3d_gaussia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/distilling_unsigned_distance_function_for_surface_reconstruction_from_3d_gaussia/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Unsigned Distance Function for Surface Reconstruction from 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 06089124d8b5e833
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Unsigned Distance Function (UDF), 3D Gaussian Splatting (3DGS), Knowledge Distillation, Open Surface Reconstruction, Surface Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/distilling_unsigned_distance_function_for_surface_reconstruction_from_3d_gaussia/](https://en.papernotes.org/CVPR2026/3d_reconstruction/distilling_unsigned_distance_function_for_surface_reconstruction_from_3d_gaussia/)  
 
 ## TL;DR
 This work distills a "local patch UDF teacher" (pre-trained on synthetic algebraic surfaces) into a lightweight student UDF optimized alongside 3DGS. By employing band-limited distillation near the surface and weighting based on visibility/geometric confidence, it stably reconstructs open surfaces with boundaries and thin structures from multi-view images, achieving SOTA Chamfer Distance on DF3D and DTU.

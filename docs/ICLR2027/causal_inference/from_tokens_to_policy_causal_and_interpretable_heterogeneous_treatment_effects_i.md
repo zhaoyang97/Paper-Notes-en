@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: d3b6ab3a1a485e6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Tokens to Policy: Causal and Interpretable Heterogeneous Treatment Effects Identification
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: d3b6ab3a1a485e6b
 **OpenReview**: [https://openreview.net/forum?id=rO8xykiPQP](https://openreview.net/forum?id=rO8xykiPQP)  
 **Paper**: [Project Page](https://www.riccardocadei.com/NEXIS/)  
 **Area**: Causal Inference  
-**Keywords**: Heterogeneous Treatment Effects, Causal Identification, Markov Blanket Discovery, Sparse Autoencoders, Policy Optimization
+**Keywords**: Heterogeneous Treatment Effects, Causal Identification, Markov Blanket Discovery, Sparse Autoencoders, Policy Optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/](https://en.papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/)  
 
 ## TL;DR
 This paper reframes causal and human-interpretable Heterogeneous Treatment Effect (HTE) identification as a Markov-blanket discovery problem over sparse foundation-model representations, introducing NEXIS—an iterative conditional testing algorithm with asymptotic exact-recovery guarantees that strips away spurious proxies on semi-synthetic CelebA benchmarks and surfaces environmental modifiers in two African anti-poverty evaluations.

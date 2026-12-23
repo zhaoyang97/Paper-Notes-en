@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65d742fc6f5ce62c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/adaptive_data_analysis_for_growing_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/adaptive_data_analysis_for_growing_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Data Analysis for Growing Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2405.13375](https://arxiv.org/abs/2405.13375)  
 **Code**: None  
 **Area**: Machine Learning Theory
-**Keywords**: Adaptive data analysis, differential privacy, generalization bounds, dynamic data, overfitting
+**Keywords**: Adaptive data analysis, differential privacy, generalization bounds, dynamic data, overfitting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/adaptive_data_analysis_for_growing_data/](https://en.papernotes.org/NeurIPS2025/learning_theory/adaptive_data_analysis_for_growing_data/)  
 
 ## TL;DR
 This paper establishes the first generalization bounds for adaptive analysis over dynamically growing data, permitting analysts to schedule queries adaptively based on current dataset size, and achieving increasingly tight guarantees as data accumulates via time-varying empirical accuracy bounds and differential privacy mechanisms.

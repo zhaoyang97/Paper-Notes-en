@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 112912c1dcc92145
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/orsatr-x_a_foundation_model_based_on_differential-and-excitation_networks_for_op/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/orsatr-x_a_foundation_model_based_on_differential-and-excitation_networks_for_op/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORSATR-X: A Foundation Model based on Differential-and-Excitation Networks for Optical Remote Sensing Object Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mo_ORSATR-X_A_Foundation_Model_based_on_Differential-and-Excitation_Networks_for_Optical_CVPR_2026_paper.html)  
 **Code**: https://github.com/Ayniiii/ORSATR-X  
 **Area**: Remote Sensing Foundation Models / Object Recognition  
-**Keywords**: RSFM, DINOv3, Weber Local Contrast, Multi-scale Aggregation, Self-supervised Distillation
+**Keywords**: RSFM, DINOv3, Weber Local Contrast, Multi-scale Aggregation, Self-supervised Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/orsatr-x_a_foundation_model_based_on_differential-and-excitation_networks_for_op/](https://en.papernotes.org/CVPR2026/remote_sensing/orsatr-x_a_foundation_model_based_on_differential-and-excitation_networks_for_op/)  
 
 ## TL;DR
 ORSATR-X utilizes a frozen DINOv3 as its backbone, attaching side adapters to each Transformer block: a Weber Local Adapter (WLA) inspired by Weber's Law to amplify boundaries of low-contrast targets, and a Multi-Scale Aggregation Module (MSAM) to handle extreme scale variations in remote sensing (RS) objects. Trained via distillation from DINOv3-L, it achieves SOTA results for single-modal RS foundation models across scene classification, detection, and segmentation (75.30% mAP50 on DIOR-R, surpassing SkySense V2 which was pre-trained on 21M images).

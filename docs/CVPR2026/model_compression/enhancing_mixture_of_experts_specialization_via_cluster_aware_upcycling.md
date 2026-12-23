@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fba94f374a86e829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/enhancing_mixture_of_experts_specialization_via_cluster_aware_upcycling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/enhancing_mixture_of_experts_specialization_via_cluster_aware_upcycling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Mixture-of-Experts Specialization via Cluster-Aware Upcycling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.13508](https://arxiv.org/abs/2604.13508)  
 **Code**: None  
 **Area**: Model Compression/Efficient Models  
-**Keywords**: Mixture-of-Experts, sparse upcycling, expert specialization, cluster initialization, self-distillation
+**Keywords**: Mixture-of-Experts, sparse upcycling, expert specialization, cluster initialization, self-distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/enhancing_mixture_of_experts_specialization_via_cluster_aware_upcycling/](https://en.papernotes.org/CVPR2026/model_compression/enhancing_mixture_of_experts_specialization_via_cluster_aware_upcycling/)  
 
 ## TL;DR
 

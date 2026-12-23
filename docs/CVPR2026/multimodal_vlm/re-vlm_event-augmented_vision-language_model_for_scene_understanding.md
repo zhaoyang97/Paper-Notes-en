@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11fb39f2af286188
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/re-vlm_event-augmented_vision-language_model_for_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/re-vlm_event-augmented_vision-language_model_for_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # RE-VLM: Event-Augmented Vision-Language Model for Scene Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RE-VLM_Event-Augmented_Vision-Language_Model_for_Scene_Understanding_CVPR_2026_paper.html)  
 **Code**: https://github.com/bupt-ai-cz/RE-VLM  
 **Area**: Multimodal VLM  
-**Keywords**: Event camera, RGB-Event fusion, Vision-Language Model, Scene graph data generation, Adverse lighting
+**Keywords**: Event camera, RGB-Event fusion, Vision-Language Model, Scene graph data generation, Adverse lighting  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/re-vlm_event-augmented_vision-language_model_for_scene_understanding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/re-vlm_event-augmented_vision-language_model_for_scene_understanding/)  
 
 ## TL;DR
 Addressing the limitations where conventional RGB degrades in low-light, high-dynamic, or fast-motion scenarios, and pure event streams lack color/texture, this paper proposes RE-VLM, the first dual-stream RGB-Event Vision-Language Model. It utilizes parallel RGB/event encoders and a three-stage progressive alignment to map heterogeneous visual features into language space. Furthermore, a graph-driven, degradation-adaptive data pipeline is introduced to convert synchronized RGB-event streams into verifiable scene graphs for large-scale synthesis of captions and Q&A pairs. RE-VLM outperforms RGB-only and event-only models of comparable or larger sizes in image captioning and VQA, especially under adverse lighting.

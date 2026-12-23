@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80c577785ab7e754
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapGCLR: Geospatial Contrastive Learning of Representations for Online Vectorized HD Map Construction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10688](https://arxiv.org/abs/2603.10688)  
 **Code**: None  
 **Area**: Autonomous Driving / HD Map Construction  
-**Keywords**: Online HD Maps, Contrastive Learning, Semi-Supervised Learning, BEV Features, Geospatial Consistency
+**Keywords**: Online HD Maps, Contrastive Learning, Semi-Supervised Learning, BEV Features, Geospatial Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/](https://en.papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/)  
 
 ## TL;DR
 MapGCLR proposes a geospatial contrastive learning method that improves the BEV encoder for online vectorized HD map construction by enforcing BEV feature consistency in geospatially overlapping regions across multiple drives, achieving a 42% relative mAP improvement with only 5% labeled data.

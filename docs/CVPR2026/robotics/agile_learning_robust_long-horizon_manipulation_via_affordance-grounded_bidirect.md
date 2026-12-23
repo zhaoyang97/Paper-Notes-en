@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 206e506c92d72469
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGiLe: Learning Robust Long-Horizon Manipulation via Affordance-Grounded Bidirectional Latent Planning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AGiLe_Learning_Robust_Long-Horizon_Manipulation_via_Affordance_Grounded_Bidirectional_Latent_Planning_CVPR_2026_paper.html)  
 **Code**: Project Page https://agile-long.github.io (Code not yet public)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Long-horizon manipulation, Latent space planning, Visual affordance, Diffusion policy, Language-guided manipulation
+**Keywords**: Long-horizon manipulation, Latent space planning, Visual affordance, Diffusion policy, Language-guided manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect/](https://en.papernotes.org/CVPR2026/robotics/agile_learning_robust_long-horizon_manipulation_via_affordance-grounded_bidirect/)  
 
 ## TL;DR
 AGiLe jointly trains a "backward planner + forward evaluator" to generate latent sub-goal sequences that are both goal-aligned and dynamically reachable (temporal robustness). These abstract sub-goals are used as queries to filter visual features via cross-attention, implicitly grounding them to pixel-level affordances to drive actions (spatial robustness). It achieves a 97.1% average success rate on LIBERO-LONG, an 8.5% improvement over the previous strongest baseline, LBP.

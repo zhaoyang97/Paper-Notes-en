@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16677dfee7ea5446
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convex Efficient Coding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Se3YaqtjqE](https://openreview.net/forum?id=Se3YaqtjqE)  
 **Code**: https://github.com/WilburDoz/Convex_Efficient_Coding_ICLR_2026  
 **Area**: Computational Neuroscience / Neural Coding Theory / Convex Optimization  
-**Keywords**: Efficient Coding, Representational Similarity Matrix, Convex Optimization, Identifiability, Semi-Non-negative Matrix Factorization
+**Keywords**: Efficient Coding, Representational Similarity Matrix, Convex Optimization, Identifiability, Semi-Non-negative Matrix Factorization  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/](https://en.papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/)  
 
 ## TL;DR
 This paper reformulates a broad class of "neural representation optimization" problems (efficient coding, semi-non-negative matrix factorization, non-negative sparse coding, etc.) as **convex optimization** over the **representation similarity matrix $Q$** (the matrix of pairwise dot products of neural responses). This approach maintains the flexibility of deep networks while regaining the analyzability of linear models. It provides the first necessary and sufficient condition for the identifiability of semi-NMF, offers a theoretical justification for single-neuron tuning analysis, and explains the sparsity threshold for retinal ON-OFF coding.

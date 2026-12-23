@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56c5c61067414a0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapting Self-Supervised Representations as a Latent Space for Efficient Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0b6a2SE23v](https://openreview.net/forum?id=0b6a2SE23v)  
 **Code**: https://github.com/CompVis/RepTok  
 **Area**: Diffusion Models / Efficient Generation  
-**Keywords**: Single-token latent space, Self-supervised representations, Flow matching, MLP-Mixer, Text-to-image
+**Keywords**: Single-token latent space, Self-supervised representations, Flow matching, MLP-Mixer, Text-to-image  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/](https://en.papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/)  
 
 ## TL;DR
 RepTok fine-tunes the `[cls]` token of a pre-trained self-supervised ViT into a "single continuous token" latent space. Combined with a flow matching decoder for high-fidelity reconstruction and a non-attention MLP-Mixer for generation in this 1D space, it achieves competitive FIDs on ImageNet/MS-COCO using less than 10% of the training compute compared to competitors.

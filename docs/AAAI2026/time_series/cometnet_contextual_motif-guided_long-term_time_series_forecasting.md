@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7ab25e67fa02f2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/cometnet_contextual_motif-guided_long-term_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/cometnet_contextual_motif-guided_long-term_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CometNet: Contextual Motif-guided Long-term Time Series Forecasting
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.08049](https://arxiv.org/abs/2511.08049)  
 **Code**: None  
 **Area**: Time Series Forecasting  
-**Keywords**: Long-term time series forecasting, contextual motif, mixture of experts, receptive field bottleneck, frequency-domain analysis
+**Keywords**: Long-term time series forecasting, contextual motif, mixture of experts, receptive field bottleneck, frequency-domain analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/cometnet_contextual_motif-guided_long-term_time_series_forecasting/](https://en.papernotes.org/AAAI2026/time_series/cometnet_contextual_motif-guided_long-term_time_series_forecasting/)  
 
 ## TL;DR
 This paper proposes CometNet, which extracts recurrently occurring "contextual motifs" from the full historical sequence to construct a motif library, and employs a motif-guided MoE architecture to dynamically associate the current window with relevant motifs for prediction. This approach breaks the receptive field bottleneck imposed by limited look-back windows and achieves significant improvements over state-of-the-art methods such as TimeMixer++ and iTransformer on 8 datasets.

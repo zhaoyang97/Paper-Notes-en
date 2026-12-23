@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bba46e530f447ec3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4C4D: 4 Camera 4D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04063](https://arxiv.org/abs/2604.04063)  
 **Code**: [Project Page](https://junshengzhou.github.io/4C4D)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Sparse Views, Dynamic Scene Reconstruction, Neural Decaying Function, Geometry-Appearance Balance
+**Keywords**: 4D Gaussian Splatting, Sparse Views, Dynamic Scene Reconstruction, Neural Decaying Function, Geometry-Appearance Balance  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/)  
 
 ## TL;DR
 The 4C4D framework is proposed to adaptively control Gaussian opacity decay through a Neural Decaying Function. This addresses the imbalance between geometry and appearance learning in sparse (only 4 cameras) 4D Gaussian Splatting, achieving SOTA performance on multiple datasets.

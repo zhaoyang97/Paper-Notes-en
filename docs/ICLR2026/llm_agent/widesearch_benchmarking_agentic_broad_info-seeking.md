@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c2164e8ae070edf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/) for clean math rendering, diagrams, and cross-venue search.
+
 # WideSearch: Benchmarking Agentic Broad Info-Seeking
 
 **Conference**: ICLR 2026  
 **Paper**: [Project Page](https://widesearch-seed.github.io) (ByteDance Seed)  
 **Code**: https://widesearch-seed.github.io (Includes dataset + evaluation framework, see supplementary materials)  
 **Area**: LLM Agent  
-**Keywords**: Search Agent, Broad Information Retrieval, Multi-Agent, Automatic Evaluation, Table Filling
+**Keywords**: Search Agent, Broad Information Retrieval, Multi-Agent, Automatic Evaluation, Table Filling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/](https://en.papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/)  
 
 ## TL;DR
 WideSearch introduces the first benchmark specifically designed to evaluate "wide-scale info-seeking." Given a query and a table schema, the agent must populate the entire table. The benchmark includes 200 Chinese and English human-annotated tasks with five-stage quality control. Results show that the success rate of over 10 mainstream search agents remains near 0%, with the best performing at only 7%, while human cross-validation approaches 100%. This highlights a critical deficiency in current agents regarding "large-scale, zero-tolerance" information collection.

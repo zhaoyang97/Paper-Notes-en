@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 501263e71e7c12f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics of Language Models: Part 4.1, Architecture Design and the Magic of Canon Layers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.17351](https://arxiv.org/abs/2512.17351)  
 **Code**: Available (github.com/facebookresearch/PhysicsLM4)  
 **Area**: Audio & Speech
-**Keywords**: Canon layer, horizontal information flow, synthetic pretraining, architecture comparison, linear attention
+**Keywords**: Canon layer, horizontal information flow, synthetic pretraining, architecture comparison, linear attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/](https://en.papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/)  
 
 ## TL;DR
 

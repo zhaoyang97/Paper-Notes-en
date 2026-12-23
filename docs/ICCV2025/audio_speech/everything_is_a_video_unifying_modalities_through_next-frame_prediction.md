@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50889831c4707e25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/everything_is_a_video_unifying_modalities_through_next-frame_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/everything_is_a_video_unifying_modalities_through_next-frame_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Everything is a Video: Unifying Modalities through Next-Frame Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.10503](https://arxiv.org/abs/2411.10503)  
 **Code**: None  
 **Area**: Audio & Speech
-**Keywords**: multimodal unification, next-frame prediction, task reformulation, video generation, unified modality representation
+**Keywords**: multimodal unification, next-frame prediction, task reformulation, video generation, unified modality representation  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/everything_is_a_video_unifying_modalities_through_next-frame_prediction/](https://en.papernotes.org/ICCV2025/audio_speech/everything_is_a_video_unifying_modalities_through_next-frame_prediction/)  
 
 ## TL;DR
 

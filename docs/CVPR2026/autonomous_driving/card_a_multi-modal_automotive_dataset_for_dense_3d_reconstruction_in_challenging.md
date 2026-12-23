@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d595efe37bd7e4f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARD: A Multi-Modal Automotive Dataset for Dense 3D Reconstruction in Challenging Road Topography
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.05014](https://arxiv.org/abs/2605.05014)  
 **Code**: Dataset homepage https://card.content.cariad.digital, data hosted at https://huggingface.co/CARD-Data  
 **Area**: Autonomous Driving / 3D Reconstruction / Depth Estimation Datasets  
-**Keywords**: Autonomous driving dataset, quasi-dense depth ground truth, multi-LiDAR fusion, road surface irregular topography, depth completion benchmark
+**Keywords**: Autonomous driving dataset, quasi-dense depth ground truth, multi-LiDAR fusion, road surface irregular topography, depth completion benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/](https://en.papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/)  
 
 ## TL;DR
 CARD is a multi-modal autonomous driving dataset targeting "non-flat road surfaces" (speed bumps, potholes, irregularities, and off-road sections). Through a novel multi-LiDAR fusion ground truth generation pipeline, it providing approximately 500,000 measured LiDAR depth points per frame (about 6.5 times that of KITTI Depth Completion). It is equipped with 2D bounding boxes for road topography, wheel-ground contact excitation trajectories, and standardized evaluation protocols, specifically designed to evaluate depth estimation/completion capabilities for fine-grained road geometry.

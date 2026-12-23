@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8680b9b7091c9cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOS: Segment Object System for Open-World Instance Segmentation With Object Priors
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.14627](https://arxiv.org/abs/2409.14627)  
 **Code**: [https://github.com/chwilms/SOS](https://github.com/chwilms/SOS)  
 **Area**: Segmentation  
-**Keywords**: open-world instance segmentation, pseudo annotation, SAM prompting, object prior, DINO self-attention
+**Keywords**: open-world instance segmentation, pseudo annotation, SAM prompting, object prior, DINO self-attention  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/](https://en.papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/)  
 
 ## TL;DR
 

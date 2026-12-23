@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1185fdbe3c7d75ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # RARE: Learn to RAnk and REtrieve for Monocular 3D Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_RARE_Learn_to_RAnk_and_REtrieve_for_Monocular_3D_Object_CVPR_2026_paper.html)  
 **Code**: https://github.com/HyeonjeongPark37/RARE  
 **Area**: Object Detection / 3D Vision  
-**Keywords**: Monocular 3D Detection, Confidence Estimation, learning-to-rank, Multiple Hypotheses, query set
+**Keywords**: Monocular 3D Detection, Confidence Estimation, learning-to-rank, Multiple Hypotheses, query set  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/)  
 
 ## TL;DR
 RARE employs "ranking + retrieval" mechanisms to unify and solve two persistent issues in monocular 3D detection: it transforms confidence estimation from absolute regression to **learning relative rankings**, and constructs a set of queries for each object to predict multiple plausible 3D hypotheses, **retrieving** the optimal solution based on learned confidence. It outperforms several monocular SOTA methods on KITTI and nuScenes.

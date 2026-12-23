@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d08224d558f0a135
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/) for clean math rendering, diagrams, and cross-venue search.
+
 # VENI: Variational Encoder for Natural Illumination
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Walker_VENI_Variational_Encoder_for_Natural_Illumination_CVPR_2026_paper.html)  
 **Project Page**: https://paul-pw.github.io/veni  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Rotation Equivariance, Variational Autoencoder, Spherical Neural Fields, Environment Maps, Vector Neurons
+**Keywords**: Rotation Equivariance, Variational Autoencoder, Spherical Neural Fields, Environment Maps, Vector Neurons  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/](https://en.papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/)  
 
 ## TL;DR
 VENI establishes a prior for outdoor natural illumination using an $SO(2)$ rotation-equivariant Variational Autoencoder. It utilizes a novel Vector Neuron Vision Transformer (VN-ViT) as the encoder and adopts the equivariant neural field from RENI++ as the decoder. By directly encoding spherical environment maps into a well-structured, unique latent space, VENI achieves smoother interpolation than the decoder-only RENI++, scales to large datasets, and enhances performance in downstream tasks such as inverse rendering.

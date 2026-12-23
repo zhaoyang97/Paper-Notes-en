@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4618d6165690f648
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/hybridla_hybrid_generation_for_document_layout_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/hybridla_hybrid_generation_for_document_layout_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # HybriDLA: Hybrid Generation for Document Layout Analysis
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.19919](https://arxiv.org/abs/2511.19919)  
 **Code**: [GitHub](https://yufanchen96.github.io/projects/HybriDLA)  
 **Area**: Document Analysis / Object Detection
-**Keywords**: Document layout analysis, diffusion models, autoregressive generation, hybrid decoding, multi-scale feature fusion
+**Keywords**: Document layout analysis, diffusion models, autoregressive generation, hybrid decoding, multi-scale feature fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/others/hybridla_hybrid_generation_for_document_layout_analysis/](https://en.papernotes.org/AAAI2026/others/hybridla_hybrid_generation_for_document_layout_analysis/)  
 
 ## TL;DR
 

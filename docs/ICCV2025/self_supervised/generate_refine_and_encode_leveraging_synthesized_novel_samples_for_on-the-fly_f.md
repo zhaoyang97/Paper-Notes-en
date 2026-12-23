@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50693bd8135957da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generate, Refine, and Encode: Leveraging Synthesized Novel Samples for On-the-Fly Fine-Grained Category Discovery
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04051](https://arxiv.org/abs/2507.04051)  
 **Code**: [github.com/XLiu443/DiffGRE](https://github.com/XLiu443/DiffGRE)  
 **Area**: Other
-**Keywords**: on-the-fly category discovery, diffusion models, attribute composition generation, fine-grained recognition, online clustering inference
+**Keywords**: on-the-fly category discovery, diffusion models, attribute composition generation, fine-grained recognition, online clustering inference  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f/](https://en.papernotes.org/ICCV2025/self_supervised/generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f/)  
 
 ## TL;DR
 

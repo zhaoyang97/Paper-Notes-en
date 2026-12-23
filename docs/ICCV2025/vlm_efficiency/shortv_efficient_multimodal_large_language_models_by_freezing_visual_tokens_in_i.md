@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 60ac0405215ee8cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShortV: Efficient Multimodal Large Language Models by Freezing Visual Tokens in Ineffective Layers
 
 **Conference**: ICCV 2025
 **Code**: [https://github.com/icip-cas/ShortV](https://github.com/icip-cas/ShortV)  
 **Area**: Multimodal VLM
-**Keywords**: multimodal large language models, inference efficiency, layer redundancy, visual token freezing, training-free, MLLM acceleration
+**Keywords**: multimodal large language models, inference efficiency, layer redundancy, visual token freezing, training-free, MLLM acceleration  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i/](https://en.papernotes.org/ICCV2025/vlm_efficiency/shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i/)  
 
 ## TL;DR
 

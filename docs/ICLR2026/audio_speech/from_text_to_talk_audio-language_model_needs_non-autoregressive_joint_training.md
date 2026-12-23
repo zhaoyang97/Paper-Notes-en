@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c5622d379d2377d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Text to Talk: Audio-Language Model Needs Non-Autoregressive Joint Training
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c5622d379d2377d3
 **Code**: [https://github.com/ai4ed/TtT](https://github.com/ai4ed/TtT)  
 **Area**: Audio/Speech, Speech Dialogue Large Model  
 **Keywords**: Speech-to-Speech, Audio-Language Model, Discrete Diffusion, Non-Autoregressive Generation, Joint Training  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/](https://en.papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/)  
 
 ## TL;DR
 Addressing the fundamental mismatch in end-to-end speech dialogue models that use the same autoregressive objective for both text and audio, TtT unifies Autoregressive (AR) text generation with Non-Autoregressive (NAR) discrete diffusion for audio within a single Transformer. Leveraging the "arbitrary-order AR" property of absorbing state diffusion, it establishes a unified training objective and introduces three training strategies to eliminate the training-inference gap, enabling a 3B model to outperform same-scale and even some 7B baselines across Audio-QA, ASR, AAC, and S2S.

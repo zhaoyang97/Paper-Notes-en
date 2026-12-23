@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 01b0c9dafb3be5ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/a_prediction-as-perception_framework_for_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/a_prediction-as-perception_framework_for_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAP: A Prediction-as-Perception Framework for 3D Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12599](https://arxiv.org/abs/2603.12599)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Perception  
-**Keywords**: 3D Object Detection, Prediction-as-Perception Framework, Multi-Object Tracking, Bionic Design, Query Cycle, End-to-End Perception
+**Keywords**: 3D Object Detection, Prediction-as-Perception Framework, Multi-Object Tracking, Bionic Design, Query Cycle, End-to-End Perception  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/a_prediction-as-perception_framework_for_3d_object_detection/](https://en.papernotes.org/CVPR2025/autonomous_driving/a_prediction-as-perception_framework_for_3d_object_detection/)  
 
 ## TL;DR
 

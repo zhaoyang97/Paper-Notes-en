@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c6d9407adbe0ee3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/personalized_subgraph_federated_learning_with_differentiable_auxiliary_projectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/personalized_subgraph_federated_learning_with_differentiable_auxiliary_projectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized Subgraph Federated Learning with Differentiable Auxiliary Projections
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.23864](https://arxiv.org/abs/2505.23864)  
 **Code**: [GitHub](https://github.com/JhuoW/FedAux)  
 **Area**: Optimization  
-**Keywords**: Federated Learning, Graph Neural Networks, Personalized Aggregation, Subgraph Heterogeneity, Auxiliary Projection Vector
+**Keywords**: Federated Learning, Graph Neural Networks, Personalized Aggregation, Subgraph Heterogeneity, Auxiliary Projection Vector  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/personalized_subgraph_federated_learning_with_differentiable_auxiliary_projectio/](https://en.papernotes.org/NeurIPS2025/optimization/personalized_subgraph_federated_learning_with_differentiable_auxiliary_projectio/)  
 
 ## TL;DR
 

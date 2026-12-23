@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e0b35c91475ba90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TruthRL: Incentivizing Truthful LLMs via Reinforcement Learning
 
 **Conference**: ICML2026  
 **arXiv**: [2509.25760](https://arxiv.org/abs/2509.25760)  
 **Code**: https://github.com/facebookresearch/TruthRL  
 **Area**: Alignment RLHF / LLM Truthfulness  
-**Keywords**: Truthfulness, Hallucination Suppression, Refusal, GRPO, Ternary Reward
+**Keywords**: Truthfulness, Hallucination Suppression, Refusal, GRPO, Ternary Reward  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/](https://en.papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/)  
 
 ## TL;DR
 Aiming to resolve the dilemma where optimizing solely for accuracy encourages blind guessing while forcing refusal leads to over-conservatism, TruthRL directly optimizes truthfulness using a ternary reward ("Correct / Hallucination / Refusal") via GRPO. It reduces hallucination rates from 43.5% to 19.4% and increases truthfulness scores from 5.3% to 37.2%.

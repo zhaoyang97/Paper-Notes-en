@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c314681a3d6541ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/efficient_speech_language_modeling_via_energy_distance_in_continuous_latent_spac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/efficient_speech_language_modeling_via_energy_distance_in_continuous_latent_spac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Speech Language Modeling via Energy Distance in Continuous Latent Space
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13181](https://arxiv.org/abs/2505.13181)  
 **Code**: [ictnlp/SLED-TTS](https://github.com/ictnlp/SLED-TTS)  
 **Area**: Audio & Speech
-**Keywords**: speech language model, continuous latent space, energy distance, zero-shot TTS, streaming synthesis
+**Keywords**: speech language model, continuous latent space, energy distance, zero-shot TTS, streaming synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/efficient_speech_language_modeling_via_energy_distance_in_continuous_latent_spac/](https://en.papernotes.org/NeurIPS2025/audio_speech/efficient_speech_language_modeling_via_energy_distance_in_continuous_latent_spac/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ea7db3bad1ac1d0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiveClin: A Live Clinical Benchmark without Leakage
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ea7db3bad1ac1d0a
 **Code**: [https://github.com/AQ-MedAI/LiveClin](https://github.com/AQ-MedAI/LiveClin)  
 **Area**: LLM Evaluation / Medical LLMs / Dynamic Benchmarks  
 **Keywords**: Data Contamination, Knowledge Obsolescence, Medical LLM, Clinical Pathway, Multimodal Evaluation, AI-Human Collaboration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/](https://en.papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/)  
 
 ## TL;DR
 LiveClin introduces a "live benchmark" updated every six months using the latest peer-reviewed case reports. It upgrades single-question Q&A into multimodal sequential exams simulating complete clinical pathways to fundamentally resist data contamination and knowledge obsolescence—the strongest model achieved a Case Accuracy of only 35.7%, still trailing behind chief physicians.

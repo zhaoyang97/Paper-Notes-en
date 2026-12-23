@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0b3bc5b90ecf8ae2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASGuard: Activation-Scaling Guard to Mitigate Targeted Jailbreaking Attack
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0b3bc5b90ecf8ae2
 **Code**: [https://github.com/dmis-lab/ASGuard](https://github.com/dmis-lab/ASGuard)  
 **Area**: LLM Security / Jailbreaking Defense / Mechanistic Interpretability  
 **Keywords**: tense jailbreaking, attention head circuit analysis, activation scaling, proactive fine-tuning, safety-utility trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/](https://en.papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/)  
 
 ## TL;DR
 ASGuard utilizes circuit analysis to locate a few attention heads responsible for "tense rewriting jailbreaks," trains a channel-level scaling vector to suppress these heads, and performs proactive fine-tuning while the scaling is active (the "disabled state") to help the model internalize a more robust refusal mechanism. Finally, the scaling vector is unloaded, precisely patching specific vulnerabilities with minimal loss of general capabilities and without increasing over-refusal.

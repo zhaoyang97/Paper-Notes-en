@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 531502e547c3a5be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReaSon: Reinforced Causal Search with Information Bottleneck for Video Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12530](https://arxiv.org/abs/2511.12530)  
 **Code**: [github.com/robin-hlt/AAAI26-ReaSon](https://github.com/robin-hlt/AAAI26-ReaSon)  
 **Area**: Video Understanding
-**Keywords**: Key Frame Selection, Causal Information Bottleneck, Reinforcement Learning, Counterfactual Reasoning, Video Question Answering
+**Keywords**: Key Frame Selection, Causal Information Bottleneck, Reinforcement Learning, Counterfactual Reasoning, Video Question Answering  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/](https://en.papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/)  
 
 ## TL;DR
 

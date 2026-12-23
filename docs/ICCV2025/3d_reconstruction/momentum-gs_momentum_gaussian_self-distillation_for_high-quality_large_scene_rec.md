@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1e49c6612c09ac1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Momentum-GS: Momentum Gaussian Self-Distillation for High-Quality Large Scene Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.04887](https://arxiv.org/abs/2412.04887)  
 **Code**: [https://jixuan-fan.github.io/Momentum-GS_Page/](https://jixuan-fan.github.io/Momentum-GS_Page/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Large-Scale Scene Reconstruction, Momentum Self-Distillation, Hybrid Representation, Block-Parallel Training
+**Keywords**: 3D Gaussian Splatting, Large-Scale Scene Reconstruction, Momentum Self-Distillation, Hybrid Representation, Block-Parallel Training  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/](https://en.papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/)  
 
 ## TL;DR
 

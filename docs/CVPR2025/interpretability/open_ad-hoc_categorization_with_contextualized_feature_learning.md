@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fa09a816f82b0223
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/open_ad-hoc_categorization_with_contextualized_feature_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/open_ad-hoc_categorization_with_contextualized_feature_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open Ad-Hoc Categorization with Contextualized Feature Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2512.16202](https://arxiv.org/abs/2512.16202)  
 **Code**: [https://github.com/Wayne2Wang/OAK](https://github.com/Wayne2Wang/OAK)  
 **Area**: Interpretability  
-**Keywords**: Ad-Hoc Categorization, Contextualized Learning, CLIP, Generalized Category Discovery, Interpretability
+**Keywords**: Ad-Hoc Categorization, Contextualized Learning, CLIP, Generalized Category Discovery, Interpretability  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/open_ad-hoc_categorization_with_contextualized_feature_learning/](https://en.papernotes.org/CVPR2025/interpretability/open_ad-hoc_categorization_with_contextualized_feature_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b77fee026f842368
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Isomorphic Pruning for Vision Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.04616](https://arxiv.org/abs/2407.04616)  
 **Code**: Yes ([https://github.com/VainF/Isomorphic-Pruning](https://github.com/VainF/Isomorphic-Pruning))  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, Vision Transformer, CNN, Graph Isomorphism, Sub-structure Grouping
+**Keywords**: Structured Pruning, Vision Transformer, CNN, Graph Isomorphism, Sub-structure Grouping  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/](https://en.papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/)  
 
 ## TL;DR
 

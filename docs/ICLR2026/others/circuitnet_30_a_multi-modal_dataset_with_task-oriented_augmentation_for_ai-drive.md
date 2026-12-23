@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bc3e9ff87ac3695e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/) for clean math rendering, diagrams, and cross-venue search.
+
 # CircuitNet 3.0: A Multi-Modal Dataset with Task-Oriented Augmentation for AI-Driven Circuit Design
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bc3e9ff87ac3695e
 **Code**: [https://github.com/sklp-eda-lab/iclr-circuitnet_3.0](https://github.com/sklp-eda-lab/iclr-circuitnet_3.0)  
 **Area**: AI for EDA / Datasets & Benchmarks  
 **Keywords**: Chip Design, EDA, Multi-Modal Dataset, Timing Prediction, Power Prediction, AST Data Augmentation, Cross-Stage Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/](https://en.papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/)  
 
 ## TL;DR
 CircuitNet 3.0 is the first large-scale open-source AI4EDA benchmark for timing and power prediction. It leverages 8,659 validated open-source RTL designs, augmented via Verilog AST mutations and task-oriented filtering into 15,863 multi-modal instances across Register-Transfer Level (RTL), Netlist, and Layout stages.

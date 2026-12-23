@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 373a73bade8c612e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/dexndm_closing_the_reality_gap_for_dexterous_in-hand_rotation_via_joint-wise_neu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/dexndm_closing_the_reality_gap_for_dexterous_in-hand_rotation_via_joint-wise_neu/) for clean math rendering, diagrams, and cross-venue search.
+
 # DexNDM: Closing the Reality Gap for Dexterous In-Hand Rotation via Joint-Wise Neural Dynamics Model
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 373a73bade8c612e
 **Code**: [meowuu7.github.io/DexNDM](https://meowuu7.github.io/DexNDM)  
 **Area**: Robotics / Dexterous Manipulation / Sim-to-Real  
 **Keywords**: In-hand rotation, Neural Dynamics Model, Residual Policy, Autonomous Data Collection, Information Bottleneck  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/dexndm_closing_the_reality_gap_for_dexterous_in-hand_rotation_via_joint-wise_neu/](https://en.papernotes.org/ICLR2026/robotics/dexndm_closing_the_reality_gap_for_dexterous_in-hand_rotation_via_joint-wise_neu/)  
 
 ## TL;DR
 DexNDM decomposes the high-dimensional hand-object system into low-dimensional effective dynamics for individual joints using a **Joint-Wise Neural Dynamics Model**. Combined with an autonomous "Chaos Box" for data collection, it trains a residual policy to correct the simulation-based base policy. This approach achieves the first robust real-world in-hand rotation for complex, high-aspect-ratio, and small objects across multiple wrist orientations using a single policy.

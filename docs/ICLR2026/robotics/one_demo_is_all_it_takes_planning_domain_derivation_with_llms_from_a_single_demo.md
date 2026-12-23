@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1a0bd31a67c441d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/one_demo_is_all_it_takes_planning_domain_derivation_with_llms_from_a_single_demo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/one_demo_is_all_it_takes_planning_domain_derivation_with_llms_from_a_single_demo/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Demo Is All It Takes: Planning Domain Derivation with LLMs from A Single Demonstration
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.18382](https://arxiv.org/abs/2505.18382)  
 **Code**: None  
 **Area**: Robot Planning / TAMP / LLM  
-**Keywords**: PDDL, Task and Motion Planning, LLM Reasoning, Physical Simulation, Predicate Generation, Motion Planning Interface
+**Keywords**: PDDL, Task and Motion Planning, LLM Reasoning, Physical Simulation, Predicate Generation, Motion Planning Interface  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/one_demo_is_all_it_takes_planning_domain_derivation_with_llms_from_a_single_demo/](https://en.papernotes.org/ICLR2026/robotics/one_demo_is_all_it_takes_planning_domain_derivation_with_llms_from_a_single_demo/)  
 
 ## TL;DR
 

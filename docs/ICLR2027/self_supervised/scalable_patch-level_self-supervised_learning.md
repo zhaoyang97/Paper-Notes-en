@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 29d6737903700cad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Patch-Level Self-Supervised Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.10013](https://arxiv.org/abs/2610.10013)  
 **OpenReview**: [https://openreview.net/forum?id=BA5DBUsGbS](https://openreview.net/forum?id=BA5DBUsGbS)  
 **Area**: Self-Supervised Learning  
-**Keywords**: self-supervised learning, patch-level representation learning, multi-view InfoMax, vision foundation models, dense prediction
+**Keywords**: self-supervised learning, patch-level representation learning, multi-view InfoMax, vision foundation models, dense prediction  
+**Web**: [https://en.papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/](https://en.papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/)  
 
 ## TL;DR
 Grounded in the multi-view InfoMax principle, this paper introduces JEM, a purely patch-level student-teacher SSL algorithm combining cross-view KL alignment with explicit global and structural anti-collapse regularizers, scaling stably to 7B parameters and surpassing DINOv2 across segmentation benchmarks while outperforming DINOv3 on panoptic segmentation with 12x less data.

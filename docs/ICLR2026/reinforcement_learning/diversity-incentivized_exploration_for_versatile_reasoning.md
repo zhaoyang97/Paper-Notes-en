@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09884576eac46eba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity-Incentivized Exploration for Versatile Reasoning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9G7AbBrd27](https://openreview.net/forum?id=9G7AbBrd27)  
 **Code**: https://github.com/NJU-RL/DIVER  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: RLVR, Deep Exploration, Sequence-level Diversity, Intrinsic Reward, Potential-based Reward Shaping
+**Keywords**: RLVR, Deep Exploration, Sequence-level Diversity, Intrinsic Reward, Potential-based Reward Shaping  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/)  
 
 ## TL;DR
 DIVER identifies a strong positive correlation between "global sequence-level diversity of a set of responses" and the reasoning capability of LLMs. By formulating this diversity as an intrinsic reward, applying potential function shaping to preserve optimal policy invariance, and using conditional shaping to prevent reward hacking, RLVR significantly improves Pass@k and cross-domain generalization in mathematical reasoning without compromising Pass@1.

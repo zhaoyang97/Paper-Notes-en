@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a93b44d9e5aca1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/autopresent_designing_structured_visuals_from_scratch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/autopresent_designing_structured_visuals_from_scratch/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoPresent: Designing Structured Visuals from Scratch
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.00912](https://arxiv.org/abs/2501.00912)  
 **Code**: [https://github.com/para-lost/AutoPresent](https://github.com/para-lost/AutoPresent)  
 **Area**: Image Generation  
-**Keywords**: Slide Generation, Code Generation, Large Language Models, Visual Design, Benchmark
+**Keywords**: Slide Generation, Code Generation, Large Language Models, Visual Design, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/autopresent_designing_structured_visuals_from_scratch/](https://en.papernotes.org/CVPR2025/image_generation/autopresent_designing_structured_visuals_from_scratch/)  
 
 ## TL;DR
 

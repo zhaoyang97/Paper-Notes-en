@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaf578022b28c5e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Did This Sentence Come From? Tracing Provenance in LLM Reasoning Distillation
 
 **Conference**: ICLR 2026  
 **Paper**: ICLR 2026 Conference Paper  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Distillation, Provenance Tracing, Teacher-guided Data Selection, Sentence-level Attribution, Generalization Analysis
+**Keywords**: Reasoning Distillation, Provenance Tracing, Teacher-guided Data Selection, Sentence-level Attribution, Generalization Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/](https://en.papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/)  
 
 ## TL;DR
 This work attributes each sentence output by a distilled student model at test time to its true source model across four categories: Teacher, Student, Shared, and Boosted. It demonstrates that students indeed reuse teacher sentences in new scenarios and that these sentences correlate with correct answers. Based on this, a "Teacher-guided Data Selection" strategy is proposed to select training samples with the most teacher sentences, yielding average improvements of 1.7%–2.5% across multiple teacher-student pairs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80f0fdb1b7a32c3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/easier_painting_than_thinking_can_text-to-image_models_set_the_stage_but_not_dir/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/easier_painting_than_thinking_can_text-to-image_models_set_the_stage_but_not_dir/) for clean math rendering, diagrams, and cross-venue search.
+
 # Easier Painting Than Thinking: Can Text-to-Image Models Set the Stage, but Not Direct the Play?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.03516](https://arxiv.org/abs/2509.03516)  
 **Code**: [GitHub](https://github.com/) (Available, including Leaderboard and Benchmark)  
 **Area**: Text-to-Image Generation / Evaluation Benchmark  
-**Keywords**: T2I Evaluation, Compositional Generation, Reasoning Capability, Benchmark, Scene Graph
+**Keywords**: T2I Evaluation, Compositional Generation, Reasoning Capability, Benchmark, Scene Graph  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/easier_painting_than_thinking_can_text-to-image_models_set_the_stage_but_not_dir/](https://en.papernotes.org/ICLR2026/image_generation/easier_painting_than_thinking_can_text-to-image_models_set_the_stage_but_not_dir/)  
 
 ## TL;DR
 

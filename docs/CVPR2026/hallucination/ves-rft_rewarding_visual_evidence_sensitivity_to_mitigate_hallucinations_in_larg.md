@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9d80a8d16a5e8871
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/ves-rft_rewarding_visual_evidence_sensitivity_to_mitigate_hallucinations_in_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/ves-rft_rewarding_visual_evidence_sensitivity_to_mitigate_hallucinations_in_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # VES-RFT: Rewarding Visual Evidence Sensitivity to Mitigate Hallucinations in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_VES-RFT_Rewarding_Visual_Evidence_Sensitivity_to_Mitigate_Hallucinations_in_Large_CVPR_2026_paper.html)  
 **Area**: Multimodal VLM / Hallucination Mitigation / Reinforcement Fine-Tuning  
-**Keywords**: Object Hallucination, Visual Evidence Sensitivity, Reinforcement Fine-Tuning, GRPO, Verifiable Rewards
+**Keywords**: Object Hallucination, Visual Evidence Sensitivity, Reinforcement Fine-Tuning, GRPO, Verifiable Rewards  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/ves-rft_rewarding_visual_evidence_sensitivity_to_mitigate_hallucinations_in_larg/](https://en.papernotes.org/CVPR2026/hallucination/ves-rft_rewarding_visual_evidence_sensitivity_to_mitigate_hallucinations_in_larg/)  
 
 ## TL;DR
 VES-RFT defines the "change in model decision entropy before and after providing an image" as a label-free Visual Evidence Sensitivity (VES) reward. Combined with a verifiable reward that automatically checks whether generated objects actually exist in the image, the model is jointly optimized using critic-free GRPO. This allows the VLM to learn to be "confident because it saw the image" rather than "blindly confident based on language priors," significantly reducing object hallucinations on POPE / CHAIR / AMBER with minimal training data and zero additional inference overhead.

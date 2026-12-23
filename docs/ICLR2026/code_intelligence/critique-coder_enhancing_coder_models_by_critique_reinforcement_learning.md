@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bae0011443f6159a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critique-Coder: Enhancing Coder Models by Critique Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tsuxIeLUsz](https://openreview.net/forum?id=tsuxIeLUsz)  
 **Code**: [Project Page](https://tiger-ai-lab.github.io/Critique-Coder)  
 **Area**: Code Intelligence / LLM Reasoning / Reinforcement Learning  
-**Keywords**: Critique Reinforcement Learning, Code Generation, GRPO, Verifiable Reward, Reflection Ability
+**Keywords**: Critique Reinforcement Learning, Code Generation, GRPO, Verifiable Reward, Reflection Ability  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/](https://en.papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes "Critique Reinforcement Learning" (CRL), which requires the model to make True/False judgments on "question-solution" pairs. The accuracy of these judgments serves as a verifiable reward. By mixing this with standard code RL at a 20%:80% ratio, the resulting Critique-Coder consistently outperforms pure RL models across multiple code benchmarks. The 8B model exceeds 60 on LiveCodeBench(v5) and transfers its critique capability to logical reasoning tasks.

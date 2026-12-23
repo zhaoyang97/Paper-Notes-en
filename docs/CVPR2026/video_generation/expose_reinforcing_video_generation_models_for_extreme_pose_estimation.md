@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: d0d8881c1f3fc0e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExPose: Reinforcing Video Generation Models for Extreme Pose Estimation
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: d0d8881c1f3fc0e8
 **Code**: https://github.com/yh-yoon/ExPose  
 **Area**: Video Generation / 3D Vision  
 **Keywords**: Extreme Viewpoint Pose Estimation, Video Generation, Flow-GRPO, 3D Foundation Models, Intermediate Frame Interpolation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/](https://en.papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/)  
 
 ## TL;DR
 Direct relative pose estimation often fails when two images have extreme viewpoint differences and minimal overlap; ExPose fine-tunes a video generation model using GRPO reinforcement learning into a "pose-reward-driven" generator. This allows it to interpolate **geometrically consistent** intermediate frames between the two views, which are then processed by 3D foundation models like VGGT or MapAnything to significantly improve pose estimation accuracy (e.g., DL3DV AUC 48.1 $\to$ 53.6).

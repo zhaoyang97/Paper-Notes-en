@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce0f7ed0d5da1d5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conan: Progressive Learning to Reason Like a Detective over Multi-Scale Visual Evidence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_Conan_Progressive_Learning_to_Reason_Like_a_Detective_over_Multi-Scale_CVPR_2026_paper.html)  
 **Code**: https://github.com/OuyangKun10/Conan  
 **Area**: Multimodal VLM / Video Reasoning  
-**Keywords**: Video Reasoning, Evidence Localization, RLVR, Frame Retrieval, Multi-step Reasoning
+**Keywords**: Video Reasoning, Evidence Localization, RLVR, Frame Retrieval, Multi-step Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/](https://en.papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/)  
 
 ## TL;DR
 Conan enables a 7B video multimodal large model to work like a detective: first classifying frames into evidence/context/distractor, then reasoning while deciding whether "evidence is sufficient to answer or more frames need to be retrieved." Developed via the self-constructed Conan-91k dataset, a three-stage cold start, and AIR RLVR with joint rewards, it achieves a 10.5% average improvement over the Qwen2.5-VL-7B base across six multi-step reasoning benchmarks, outperforming GPT-4o on most leaderboards.

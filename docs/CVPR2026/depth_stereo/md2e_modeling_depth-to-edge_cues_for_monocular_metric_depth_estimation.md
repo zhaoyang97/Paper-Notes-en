@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6c871674de9476d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MD2E: Modeling Depth-to-Edge Cues for Monocular Metric Depth Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ning_MD2E_Modeling_Depth-to-Edge_Cues_for_Monocular_Metric_Depth_Estimation_CVPR_2026_paper.html)  
 **Code**: Project Page https://2j472no.github.io/MD2E/ (Open source status unclear ⚠️)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular metric depth, Camera-intrinsic-free, Edge spectral cues, Frequency domain calibration, Zero-shot generalization
+**Keywords**: Monocular metric depth, Camera-intrinsic-free, Edge spectral cues, Frequency domain calibration, Zero-shot generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/](https://en.papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/)  
 
 ## TL;DR
 Addressing the "unrecoverable scale in monocular metric depth when camera intrinsics are unavailable during both training and inference," this paper observes that while RGB remains nearly invariant when focal length and scene depth change couplingly, the **spectral statistics of edges shift systematically**. The authors propose the Spectral Quantile Estimator (SQE) to extract a scalar score as a scale proxy from the Fourier spectrum of predicted edge maps to calibrate depth. MD2E achieves SOTA in Monocular Metric Depth Estimation (MMDE) across 6 unseen benchmarks under zero-shot and fine-tuning settings (e.g., A.Rel decreased by 53.0% and RMS by 41.9% on iBIMS-1).

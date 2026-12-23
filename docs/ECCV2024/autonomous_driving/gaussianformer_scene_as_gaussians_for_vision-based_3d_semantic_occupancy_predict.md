@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eba91bf4d467e415
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianFormer: Scene as Gaussians for Vision-Based 3D Semantic Occupancy Prediction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.17429](https://arxiv.org/abs/2405.17429)  
 **Code**: [GitHub](https://github.com/huang-yh/GaussianFormer)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Occupancy, 3D Gaussian Splatting, Sparse Representation, Object-Centric, Semantic Occupancy
+**Keywords**: 3D Occupancy, 3D Gaussian Splatting, Sparse Representation, Object-Centric, Semantic Occupancy  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/](https://en.papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/)  
 
 ## TL;DR
 

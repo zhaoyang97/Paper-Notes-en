@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0529b1dfd72dfc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gen3DEval: Using vLLMs for Automatic Evaluation of Generated 3D Objects
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.08125](https://arxiv.org/abs/2504.08125)  
 **Code**: [https://shalini-maiti.github.io/gen3deval.github.io/](https://shalini-maiti.github.io/gen3deval.github.io/) (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation Evaluation, Vision-Language Models, Human Preference Alignment, ELO Rating, Multi-view Rendering
+**Keywords**: 3D Generation Evaluation, Vision-Language Models, Human Preference Alignment, ELO Rating, Multi-view Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/](https://en.papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/)  
 
 ## TL;DR
 This paper proposes Gen3DEval, a text-to-3D generation quality evaluation framework based on fine-tuned vLLMs. By fine-tuning the Llama3 model on synthetic and human-annotated data, it achieves automatic evaluation of 3D object appearance, surface quality, and text consistency, significantly outperforming general models like GPT-4o in human preference alignment.

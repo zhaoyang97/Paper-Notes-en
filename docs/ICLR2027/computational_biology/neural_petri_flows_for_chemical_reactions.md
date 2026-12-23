@@ -15,6 +15,9 @@ content_hash: a72120626eac8f7e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Petri flows for chemical reactions
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=5hq5jNF4Bv](https://openreview.net/forum?id=5hq5jNF4Bv)  
 **Code**: [https://github.com/daenuprobst/npf](https://github.com/daenuprobst/npf)  
 **Area**: Computational Biology  
-**Keywords**: neural Petri nets, chemical reaction prediction, atom mapping, reaction classification, enzymology and reaction mechanisms
+**Keywords**: neural Petri nets, chemical reaction prediction, atom mapping, reaction classification, enzymology and reaction mechanisms  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/](https://en.papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/)  
 
 ## TL;DR
 Neural Petri Flow (NPF) hard-wires the Petri net firing form, enabling rule, and state equation as parameter-free layers while learning only the transition rate law or classification readout, unifying atom mapping, reaction classification, forward prediction, and elementary mechanism prediction with guaranteed valence and electron conservation for every value of its weights.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14326af9c469dd76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination
 
 **Conference**: ACL2026  
 **arXiv**: [2605.10622](https://arxiv.org/abs/2605.10622)  
 **Code**: https://github.com/lab-klc/HAVAE  
 **Area**: Hallucination Detection  
-**Keywords**: LVLM Hallucination, Attention Head Interpretation, Logit Lens, Vocabulary Hijacking, Training-Free Intervention
+**Keywords**: LVLM Hallucination, Attention Head Interpretation, Logit Lens, Vocabulary Hijacking, Training-Free Intervention  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/](https://en.papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/)  
 
 ## TL;DR
 This paper discovers that certain invalid visual tokens in LVLMs consistently decode into a set of irrelevant words and hijack attention. Consequently, it proposes HABI to locate these tokens, NHAR to identify reliable visual heads, and HAVAE to enhance these heads during inference to mitigate hallucinations.

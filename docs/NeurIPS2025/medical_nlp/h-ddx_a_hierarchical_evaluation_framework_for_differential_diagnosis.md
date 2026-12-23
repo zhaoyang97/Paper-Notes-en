@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a897b752d6b5a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # H-DDx: A Hierarchical Evaluation Framework for Differential Diagnosis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.03700](https://arxiv.org/abs/2510.03700)  
 **Code**: To be confirmed  
 **Area**: Medical AI / LLM Evaluation
-**Keywords**: Differential Diagnosis, ICD-10 Hierarchy, Hierarchical F1, LLM Medical Evaluation, Approximate Correctness
+**Keywords**: Differential Diagnosis, ICD-10 Hierarchy, Hierarchical F1, LLM Medical Evaluation, Approximate Correctness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/](https://en.papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/)  
 
 ## TL;DR
 H-DDx proposes a differential diagnosis evaluation framework grounded in the ICD-10 classification hierarchy. By expanding both predicted and ground-truth diagnoses to their ancestor nodes and computing a Hierarchical Diagnostic F1 (HDF1), the framework rewards "clinically relevant approximate correctness" rather than exact match only. Evaluating 22 LLMs reveals that the domain-specialized model MediPhi rises from 20th to 2nd place under HDF1, an advantage completely obscured by Top-5 metrics.

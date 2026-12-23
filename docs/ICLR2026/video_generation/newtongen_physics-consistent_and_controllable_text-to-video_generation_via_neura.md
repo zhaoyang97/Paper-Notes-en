@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a5853edca8e3bb6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/) for clean math rendering, diagrams, and cross-venue search.
+
 # NewtonGen: Physics-consistent and Controllable Text-to-Video Generation via Neural Newtonian Dynamics
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/pandayuanyu/NewtonGen](https://github.com/pandayuanyu/NewtonGen)  
 **Area**: Video Generation / Physics Consistency  
 **Keywords**: Text-to-Video Generation, Physics Consistency, Neural ODE, Newtonian Dynamics, Motion Controllable Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/](https://en.papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/)  
 
 ## TL;DR
 NewtonGen integrates a learnable "Neural Newtonian Dynamics (NND)" module into the text-to-video pipeline. It first utilizes a Neural ODE to learn the latent dynamics of various Newtonian motions from a minimal amount of physics-clean data, then converts predicted future physical states into structured optical flow to guide video generators, achieving physics-consistent and parameter-controllable video generation.

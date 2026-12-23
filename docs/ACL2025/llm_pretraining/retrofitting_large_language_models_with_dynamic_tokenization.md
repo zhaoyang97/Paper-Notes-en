@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52e191738234d7a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/retrofitting_large_language_models_with_dynamic_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/retrofitting_large_language_models_with_dynamic_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrofitting Large Language Models with Dynamic Tokenization
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.18553](https://arxiv.org/abs/2411.18553)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Dynamic Tokenization, Subword Merging, Embedding-Prediction Hypernetwork, Inference Acceleration, Cross-lingual Fairness
+**Keywords**: Dynamic Tokenization, Subword Merging, Embedding-Prediction Hypernetwork, Inference Acceleration, Cross-lingual Fairness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/retrofitting_large_language_models_with_dynamic_tokenization/](https://en.papernotes.org/ACL2025/llm_pretraining/retrofitting_large_language_models_with_dynamic_tokenization/)  
 
 ## TL;DR
 

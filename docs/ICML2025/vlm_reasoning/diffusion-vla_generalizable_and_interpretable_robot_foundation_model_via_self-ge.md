@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40e30bcff1be70ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/vlm_reasoning/diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/vlm_reasoning/diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-VLA: Generalizable and Interpretable Robot Foundation Model via Self-Generated Reasoning
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.03293](https://arxiv.org/abs/2412.03293)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language-Action, Diffusion Policy, Autoregressive Reasoning, Robot Manipulation, Multimodal Foundation Models
+**Keywords**: Vision-Language-Action, Diffusion Policy, Autoregressive Reasoning, Robot Manipulation, Multimodal Foundation Models  
+**Web**: [https://en.papernotes.org/ICML2025/vlm_reasoning/diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge/](https://en.papernotes.org/ICML2025/vlm_reasoning/diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2a50c80719fe1ca1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Semantic-Acoustic Modeling via Semi-Discrete Residual Representations for Expressive End-to-End Speech Synthesis
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2a50c80719fe1ca1
 **Code**: [https://voxcpm.github.io/VoxCPM-demopage/](https://voxcpm.github.io/VoxCPM-demopage/) (VoxCPM, featuring demos)  
 **Area**: Speech Synthesis / TTS / Audio Generation  
 **Keywords**: zero-shot TTS, end-to-end speech synthesis, FSQ semi-discrete bottleneck, residual acoustic modeling, hierarchical semantic-acoustic modeling, local diffusion decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/](https://en.papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/)  
 
 ## TL;DR
 VoxCPM employs a **differentiable FSQ semi-discrete bottleneck** to naturally decouple "semantic-prosody planning" from "fine-grained acoustic rendering" within a single end-to-end model. TSLM generates a stable semantic skeleton, RALM compensates for acoustic residuals, and LocDiT predicts high-fidelity speech latents. Trained on 1 million hours of data, the 0.5B model achieves SOTA performance for open-source zero-shot TTS and operates **entirely without reliance on external discrete speech tokenizers**.

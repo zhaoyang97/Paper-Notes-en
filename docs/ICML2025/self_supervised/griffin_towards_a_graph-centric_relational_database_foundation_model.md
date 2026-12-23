@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f3753421b7ca084
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/griffin_towards_a_graph-centric_relational_database_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/griffin_towards_a_graph-centric_relational_database_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Griffin: Towards a Graph-Centric Relational Database Foundation Model
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05568](https://arxiv.org/abs/2505.05568)  
 **Code**: [github.com/yanxwb/Griffin](https://github.com/yanxwb/Griffin)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Relational Database Foundation Model, Graph Neural Networks, Self-Supervised Pre-training, Cross-Table Reasoning, Transfer Learning
+**Keywords**: Relational Database Foundation Model, Graph Neural Networks, Self-Supervised Pre-training, Cross-Table Reasoning, Transfer Learning  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/griffin_towards_a_graph-centric_relational_database_foundation_model/](https://en.papernotes.org/ICML2025/self_supervised/griffin_towards_a_graph-centric_relational_database_foundation_model/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0fc2bcdabf6fd6c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/rethinking_camera_choice_an_empirical_study_on_fisheye_camera_properties_in_robo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/rethinking_camera_choice_an_empirical_study_on_fisheye_camera_properties_in_robo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Camera Choice: An Empirical Study on Fisheye Camera Properties in Robotic Manipulation
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: 0fc2bcdabf6fd6c1
 **Authors**: Han Xue, Min Nan, Xiaotong Liu, Wendi Chen, Yuan Fang, Jun Lv, Cewu Lu, Chuan Wen (Shanghai Jiao Tong University, Southeast University, USTC, etc.)
 **Project Page**: [robo-fisheye.github.io](https://robo-fisheye.github.io/)
 **Area**: Robotics
-**Keywords**: Fisheye Camera, Robotic Manipulation, Imitation Learning, Field of View (FoV), Generalization
+**Keywords**: Fisheye Camera, Robotic Manipulation, Imitation Learning, Field of View (FoV), Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/rethinking_camera_choice_an_empirical_study_on_fisheye_camera_properties_in_robo/](https://en.papernotes.org/CVPR2026/robotics/rethinking_camera_choice_an_empirical_study_on_fisheye_camera_properties_in_robo/)  
 
 ## TL;DR
 

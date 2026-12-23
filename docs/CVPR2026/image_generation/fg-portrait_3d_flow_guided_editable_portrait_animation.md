@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d78d90e57629f4b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/fg-portrait_3d_flow_guided_editable_portrait_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/fg-portrait_3d_flow_guided_editable_portrait_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FG-Portrait: 3D Flow Guided Editable Portrait Animation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23381](https://arxiv.org/abs/2603.23381)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Portrait Animation, 3D Optical Flow, Parametric Head Model, Diffusion Model, Expression Editing
+**Keywords**: Portrait Animation, 3D Optical Flow, Parametric Head Model, Diffusion Model, Expression Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/fg-portrait_3d_flow_guided_editable_portrait_animation/](https://en.papernotes.org/CVPR2026/image_generation/fg-portrait_3d_flow_guided_editable_portrait_animation/)  
 
 ## TL;DR
 

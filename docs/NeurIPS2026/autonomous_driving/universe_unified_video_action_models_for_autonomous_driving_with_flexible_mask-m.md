@@ -13,13 +13,17 @@ date: 2026-10-27
 content_hash: ab38bb1dcbb53c56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.05133](https://arxiv.org/abs/2607.05133)  
 **OpenReview**: [https://openreview.net/forum?id=SfVDhDwIKG](https://openreview.net/forum?id=SfVDhDwIKG)  
 **Area**: Autonomous Driving
-**Keywords**: Autonomous Driving, World Action Models, Diffusion Transformer, Trajectory Generation, Visibility Mask
+**Keywords**: Autonomous Driving, World Action Models, Diffusion Transformer, Trajectory Generation, Visibility Mask  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/)  
 
 ## TL;DR
 UNIVERSE proposes a unified single-DiT video-action model that co-trains future video latents and ego-trajectory tokens within shared generative parameters, leveraging a modality-decoupling visibility mask to prevent causal leakage and enable a 4.3x speedup via trajectory-only inference.

@@ -15,13 +15,17 @@ date: 2026-10-27
 content_hash: 2ef15dbba3b59a2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Model's Generalization Can Be Characterized by Inductive Biases toward a Data-Dependent Ridge Manifold
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.06021](https://arxiv.org/abs/2602.06021)  
 **OpenReview**: [https://openreview.net/forum?id=lIze4Hj7sl](https://openreview.net/forum?id=lIze4Hj7sl)  
 **Area**: Learning Theory  
-**Keywords**: Diffusion Model Generalization, Log-Density Ridge Manifold, Inductive Bias, Reach-Align-Slide Mechanism, Random Feature Neural Networks
+**Keywords**: Diffusion Model Generalization, Log-Density Ridge Manifold, Inductive Bias, Reach-Align-Slide Mechanism, Random Feature Neural Networks  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/](https://en.papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/)  
 
 ## TL;DR
 By constructing a time-dependent family of log-density ridge manifolds from the smoothed empirical training distribution, this paper proves that non-memorizing reverse-time inference in diffusion models follows a three-stage "reach–align–slide" geometric mechanism, and quantitatively links normal and tangential training errors (decomposed into finite-width architectural bias and finite-step gradient descent optimization bias) to the spatial geometry of generated samples.

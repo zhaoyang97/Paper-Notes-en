@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50698d01326e7e28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveVLN: Towards Mapless Vision-and-Language Navigation in Autonomous Driving
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 50698d01326e7e28
 **Code**: None (Not publicly available)  
 **Area**: Autonomous Driving / Vision-and-Language Navigation (VLN)  
 **Keywords**: Mapless Driving, Vision-and-Language Navigation, Closed-loop Simulation, Candidate Trajectory Selection, GRPO Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/)  
 
 ## TL;DR
 DriveVLN migrates "Vision-and-Language Navigation" to autonomous driving: in scenarios without high-definition maps and given only destination-level instructions (e.g., "go to the exit/charging pile"), it enables vehicles to find their way using visual cues and historical decisions. The authors reconstructed 200 real-world scenes in CARLA to create a closed-loop benchmark and established a baseline using a "Planning Module for candidates + VLM for trajectory selection + Two-stage training (SFT→GRPO RL)" approach. The resulting Driving Score of 0.67 outperforms Seed-1.6 and GPT-5.

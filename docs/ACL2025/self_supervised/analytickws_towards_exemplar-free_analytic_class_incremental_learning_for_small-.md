@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df41affd41fe6b9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/self_supervised/analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/self_supervised/analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.11817](https://arxiv.org/abs/2505.11817)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Keyword Spotting, Class Incremental Learning, Exemplar-free, Analytic Learning, Edge Devices
+**Keywords**: Keyword Spotting, Class Incremental Learning, Exemplar-free, Analytic Learning, Edge Devices  
+**Web**: [https://en.papernotes.org/ACL2025/self_supervised/analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/](https://en.papernotes.org/ACL2025/self_supervised/analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/)  
 
 ## TL;DR
 AnalyticKWS is proposed, an exemplar-free incremental learning method for keyword spotting. By freezing the feature extractor and analytically updating the classifier via recursive least squares, it outperforms all rehearsal-based methods on the GSC and SC-100 datasets with extremely low training time and memory overhead.

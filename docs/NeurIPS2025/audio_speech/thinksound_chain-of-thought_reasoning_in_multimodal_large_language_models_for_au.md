@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8ad85285eba5564
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThinkSound: Chain-of-Thought Reasoning in Multimodal Large Language Models for Audio Generation and Editing
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.21448](https://arxiv.org/abs/2506.21448)  
 **Code**: [https://ThinkSound-Project.github.io](https://ThinkSound-Project.github.io)  
 **Area**: LLM Reasoning  
-**Keywords**: Video-to-Audio, Chain-of-Thought, Audio Generation, Multimodal Reasoning, Flow Matching
+**Keywords**: Video-to-Audio, Chain-of-Thought, Audio Generation, Multimodal Reasoning, Flow Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/](https://en.papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/)  
 
 ## TL;DR
 ThinkSound is a three-stage interactive video-to-audio framework that leverages an MLLM to generate structured CoT reasoning as guidance for a unified audio foundation model. It achieves state-of-the-art performance on VGGSound and MovieGen Audio benchmarks while supporting object-level refinement and natural language instruction-based editing.

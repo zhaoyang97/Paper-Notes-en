@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eaeb58f9c86f3152
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing the Security of Visual Speaker Authentication Based on Dynamic Lip-Print Analysis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: eaeb58f9c86f3152
 **Code**: TBD  
 **Area**: Safety  
 **Keywords**: Visual Speaker Authentication, Dynamic Lip-Prints, Viseme Analysis, DeepFake Defense, Scalable Prompt Sets  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/](https://en.papernotes.org/CVPR2026/llm_safety/enhancing_the_security_of_visual_speaker_authentication_based_on_dynamic_lip-pri/)  
 
 ## TL;DR
 Ours proposes "viseme combinations" as the analysis unit for Visual Speaker Authentication (VSA), extracting unique sequential viseme speaking habits as "dynamic lip-prints." Combined with a multi-layer dynamic enhancement encoder using layer-wise frame differences, the system expands authentication prompt sets without retraining or re-recording user videos. It significantly enhances resistance to replay attacks and various DeepFakes (approaching 1.0 AUC on VSA/GRID/TCD-TIMIT, with HTER as low as 0.1–0.2%).

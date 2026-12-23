@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 592eef5c74514c44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/kinest_a_kinematics-guided_spatiotemporal_state_space_model_for_human_motion_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/kinest_a_kinematics-guided_spatiotemporal_state_space_model_for_human_motion_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # KineST: A Kinematics-guided Spatiotemporal State Space Model for Human Motion Tracking from Sparse Signals
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.16791](https://arxiv.org/abs/2512.16791)  
 **Code**: [Project Page](https://kaka-1314.github.io/KineST/)  
 **Area**: Video Understanding
-**Keywords**: Whole-body motion tracking, state space model, kinematics prior, AR/VR, sparse signals
+**Keywords**: Whole-body motion tracking, state space model, kinematics prior, AR/VR, sparse signals  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/kinest_a_kinematics-guided_spatiotemporal_state_space_model_for_human_motion_tra/](https://en.papernotes.org/AAAI2026/human_understanding/kinest_a_kinematics-guided_spatiotemporal_state_space_model_for_human_motion_tra/)  
 
 ## TL;DR
 

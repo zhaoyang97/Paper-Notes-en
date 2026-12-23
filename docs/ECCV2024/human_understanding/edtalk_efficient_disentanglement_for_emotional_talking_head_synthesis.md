@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c9867ddff1f78f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDTalk: Efficient Disentanglement for Emotional Talking Head Synthesis
 
 **Conference**: ECCV2024  
 **arXiv**: [2404.01647](https://arxiv.org/abs/2404.01647)  
 **Code**: [tanshuai0219/EDTalk](https://github.com/tanshuai0219/EDTalk)  
 **Area**: Audio and Speech  
-**Keywords**: talking head generation, facial disentanglement, emotional expression, orthogonal bases, audio-driven
+**Keywords**: talking head generation, facial disentanglement, emotional expression, orthogonal bases, audio-driven  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/](https://en.papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/)  
 
 ## TL;DR
 

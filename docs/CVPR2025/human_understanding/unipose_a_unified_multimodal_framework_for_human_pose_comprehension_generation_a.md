@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c6d4bcbd3ae6c028
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/unipose_a_unified_multimodal_framework_for_human_pose_comprehension_generation_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/unipose_a_unified_multimodal_framework_for_human_pose_comprehension_generation_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPose: A Unified Multimodal Framework for Human Pose Comprehension, Generation and Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16781](https://arxiv.org/abs/2411.16781)  
 **Code**: [https://github.com/liyiheng23/UniPose](https://github.com/liyiheng23/UniPose)  
 **Area**: Human Understanding / Multimodal Large Models  
-**Keywords**: Human Pose, Large Language Models, Pose Comprehension, Generation and Editing, Pose Tokenizer, Unified Multimodal Framework
+**Keywords**: Human Pose, Large Language Models, Pose Comprehension, Generation and Editing, Pose Tokenizer, Unified Multimodal Framework  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/unipose_a_unified_multimodal_framework_for_human_pose_comprehension_generation_a/](https://en.papernotes.org/CVPR2025/human_understanding/unipose_a_unified_multimodal_framework_for_human_pose_comprehension_generation_a/)  
 
 ## TL;DR
 

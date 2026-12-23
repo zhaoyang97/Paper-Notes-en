@@ -14,13 +14,17 @@ content_hash: 6010eb17bf925a56
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.11469](https://arxiv.org/abs/2608.11469)  
 **OpenReview**: [https://openreview.net/forum?id=LdJongzCI0](https://openreview.net/forum?id=LdJongzCI0)  
 **Area**: LLM Agent  
-**Keywords**: Reverse Engineering, Agentic Cybersecurity, Binary Analysis, Contamination-Free Benchmark, Anti-Analysis Protection
+**Keywords**: Reverse Engineering, Agentic Cybersecurity, Binary Analysis, Contamination-Free Benchmark, Anti-Analysis Protection  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/](https://en.papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/)  
 
 ## TL;DR
 This paper introduces SRE-Bench, the first realistic, contamination-free reverse engineering benchmark—comprising 19 from-scratch private programs averaging 16.9K LoC, 44 in-house anti-analysis primitives, 262 binary instances, and 1,572 deterministically graded tasks—showing that strong source-code security performance does not directly translate to binary analysis.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0a143817531a81b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which Anatomy Matters Under Limited Labels? A Data-Efficient Anatomy-Aware Benchmark for Cardiac Pathology Prediction
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.06509](https://arxiv.org/abs/2606.06509)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging / Cardiac MRI / Low-label Benchmark  
-**Keywords**: Anatomy-aware representation, low-label, cardiac pathology classification, ACDC, feature engineering
+**Keywords**: Anatomy-aware representation, low-label, cardiac pathology classification, ACDC, feature engineering  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/](https://en.papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/)  
 
 ## TL;DR
 This paper constructs a "low-label + constrained compute" anatomy-aware benchmark using the public ACDC cardiac MRI dataset. By performing 5-class cardiac pathology classification using patient-level shape descriptors derived from segmentation masks, it systematically demonstrates that when labels are scarce, **choosing the right anatomical representation is more important than increasing model complexity**—specifically, the myocardium (MYO) provides the strongest signal among single structures, while multi-structure combinations achieve the best overall performance.

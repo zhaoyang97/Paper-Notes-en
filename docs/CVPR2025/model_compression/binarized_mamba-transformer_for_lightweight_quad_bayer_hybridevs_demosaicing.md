@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43c0742b039ceea5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/binarized_mamba-transformer_for_lightweight_quad_bayer_hybridevs_demosaicing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/binarized_mamba-transformer_for_lightweight_quad_bayer_hybridevs_demosaicing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Binarized Mamba-Transformer for Lightweight Quad Bayer HybridEVS Demosaicing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16134](https://arxiv.org/abs/2503.16134)  
 **Code**: Yes (GitHub link mentioned in the paper)  
 **Area**: Model Compression  
-**Keywords**: Binarized Neural Networks, Mamba State Space Models, Quad Bayer Demosaicing, HybridEVS, Edge Device Deployment
+**Keywords**: Binarized Neural Networks, Mamba State Space Models, Quad Bayer Demosaicing, HybridEVS, Edge Device Deployment  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/binarized_mamba-transformer_for_lightweight_quad_bayer_hybridevs_demosaicing/](https://en.papernotes.org/CVPR2025/model_compression/binarized_mamba-transformer_for_lightweight_quad_bayer_hybridevs_demosaicing/)  
 
 ## TL;DR
 

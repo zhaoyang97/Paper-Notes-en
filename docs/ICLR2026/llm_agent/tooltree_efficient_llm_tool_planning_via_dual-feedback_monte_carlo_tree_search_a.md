@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: dc5bfd1424ac1f7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolTree: Efficient LLM Agent Tool Planning via Dual-Feedback Monte Carlo Tree Search and Bidirectional Pruning
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: dc5bfd1424ac1f7c
 **Code**: https://github.com/SYang2000/ICLR_2026_ToolTree  
 **Area**: Agent / Tool Planning  
 **Keywords**: Tool Planning, Monte Carlo Tree Search, Bidirectional Pruning, LLM Agent, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/](https://en.papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/)  
 
 ## TL;DR
 ToolTree models multi-tool calling for LLM agents as a Monte Carlo Tree Search (MCTS), utilizing "pre-execution pre-evaluation + post-execution empirical evaluation" LLM scoring signals to simultaneously guide selection and pruning. Under fixed compute budgets, it enables agents to possess both foresight and the ability to backtrack based on real feedback, achieving approximately 10% higher accuracy than SOTA search paradigms across four tool planning benchmarks with peak efficiency.

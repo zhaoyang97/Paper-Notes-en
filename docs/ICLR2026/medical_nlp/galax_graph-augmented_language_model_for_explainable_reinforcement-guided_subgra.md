@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8b602a6abdc3be53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/) for clean math rendering, diagrams, and cross-venue search.
+
 # GALAX: Graph-Augmented Language Model for Explainable Reinforcement-Guided Subgraph Reasoning in Precision Medicine
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8b602a6abdc3be53
 **Code**: TBD  
 **Area**: Precision Medicine / Graph-Augmented LLM / Reinforcement Learning  
 **Keywords**: Subgraph Reasoning, Process Reward Model, Multi-omics, CRISPR Target Discovery, GNN-LLM Fusion  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/](https://en.papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/)  
 
 ## TL;DR
 GALAX treats a pre-trained GNN as a "process judge," using reinforcement learning to guide an LLM in incrementally constructing disease-related subgraphs. This enables explainable, patient-specific cancer target prediction without the need for step-by-step annotations.

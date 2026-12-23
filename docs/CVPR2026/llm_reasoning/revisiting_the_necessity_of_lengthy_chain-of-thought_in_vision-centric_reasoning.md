@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a501360c83ee0c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_Revisiting_the_Necessity_of_Lengthy_Chain-of-Thought_in_Vision-centric_Reasoning_Generalization_CVPR_2026_paper.html)  
 **Code**: https://github.com/RUCAIBox/Revisiting-Visual-CoT  
 **Area**: LLM Reasoning / Multimodal VLM  
-**Keywords**: Visual Chain-of-Thought, Visual CoT, Generalization, SFT-then-RL, Maze Navigation
+**Keywords**: Visual Chain-of-Thought, Visual CoT, Generalization, SFT-then-RL, Maze Navigation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/](https://en.papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/)  
 
 ## TL;DR
 The authors systematically compare three "think with image" supervision formats—Language CoT, Grounding CoT, and Visual CoT—using a controlled maze navigation task. They find that longer or more elaborate Visual CoTs only accelerate convergence without raising the final performance ceiling. Conversely, a **minimalist CoT preserving only essential grounding information (a single coordinate path) achieves the best generalization**. The paper proposes the "short is long" effect and provides a practical guide for constructing generalizable visual reasoning SFT data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 990805bfd6ae0247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/) for clean math rendering, diagrams, and cross-venue search.
+
 # State-offset Tuning: State-based Parameter-Efficient Fine-Tuning for State Space Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.03499](https://arxiv.org/abs/2503.03499)  
 **Code**: [https://github.com/furiosa-ai/ssm-state-tuning](https://github.com/furiosa-ai/ssm-state-tuning)  
 **Area**: Model Compression  
-**Keywords**: state space model, Mamba, PEFT, state-based tuning, parameter-efficient fine-tuning
+**Keywords**: state space model, Mamba, PEFT, state-based tuning, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/](https://en.papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/)  
 
 ## TL;DR
 This paper proposes State-offset Tuning, a novel family of "state-based" PEFT methods for SSMs (such as Mamba). By directly injecting a trainable state offset $h'$ at each time step rather than virtual tokens used in Prefix-Tuning, it overcomes the issue of limited expressivity of prompt-based approaches on SSMs, consistently outperforming LoRA and Prefix-Tuning with fewer parameters.

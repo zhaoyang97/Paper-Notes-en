@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 200fd28b74f9a56f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Aware Spectral Sparsification via Uniform Edge Sampling
 
 **Conference**: NEURIPS2025
 **arXiv**: [2510.12669](https://arxiv.org/abs/2510.12669)  
 **Code**: None  
 **Area**: Other
-**Keywords**: spectral sparsification, uniform sampling, spectral clustering, effective resistance, graph sparsification
+**Keywords**: spectral sparsification, uniform sampling, spectral clustering, effective resistance, graph sparsification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/](https://en.papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/)  
 
 ## TL;DR
 This paper proves that on graphs with sufficiently strong clustering structure (structure ratio $\Upsilon(k)$ large enough), **uniform edge sampling** suffices to preserve the spectral subspace structure required for spectral clustering, without expensive effective resistance precomputation — providing the first provable guarantee that uniform sampling preserves such structure.

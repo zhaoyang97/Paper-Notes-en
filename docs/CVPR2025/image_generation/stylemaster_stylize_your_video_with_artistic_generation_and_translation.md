@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49e8a17687fb2115
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyleMaster: Stylize Your Video with Artistic Generation and Translation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07744](https://arxiv.org/abs/2412.07744)  
 **Code**: [Project Page](https://zixuan-ye.github.io/stylemaster)  
 **Area**: Image Generation / Video Stylization  
-**Keywords**: Video Stylization, Style Transfer, Diffusion Models, Contrastive Learning, Texture Features
+**Keywords**: Video Stylization, Style Transfer, Diffusion Models, Contrastive Learning, Texture Features  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/](https://en.papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/)  
 
 ## TL;DR
 

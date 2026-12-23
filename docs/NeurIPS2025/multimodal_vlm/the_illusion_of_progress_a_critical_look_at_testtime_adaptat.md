@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a785e8258faedff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_illusion_of_progress_a_critical_look_at_testtime_adaptat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_illusion_of_progress_a_critical_look_at_testtime_adaptat/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Illusion of Progress? A Critical Look at Test-Time Adaptation for Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.24000](https://arxiv.org/abs/2506.24000)  
 **Code**: [https://github.com/TomSheng21/tta-vlm](https://github.com/TomSheng21/tta-vlm)  
 **Area**: Multimodal VLM / Test-Time Adaptation / Benchmark
-**Keywords**: Test-time adaptation, CLIP, SigLIP, trustworthiness, calibration
+**Keywords**: Test-time adaptation, CLIP, SigLIP, trustworthiness, calibration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_illusion_of_progress_a_critical_look_at_testtime_adaptat/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_illusion_of_progress_a_critical_look_at_testtime_adaptat/)  
 
 ## TL;DR
 This paper introduces TTA-VLM, a unified benchmark evaluating 8 episodic and 7 online test-time adaptation (TTA) methods across 15 datasets under controlled experimental conditions. Three surprising findings emerge: (1) existing TTA methods offer only marginal improvements over the early TPT baseline; (2) TTA methods collaborate poorly with training-time fine-tuning approaches; (3) accuracy gains come at the cost of calibration, OOD detection, and robustness.

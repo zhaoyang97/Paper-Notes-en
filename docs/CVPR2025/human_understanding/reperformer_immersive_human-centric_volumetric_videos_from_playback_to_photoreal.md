@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ed29f95bc5b6d7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/reperformer_immersive_human-centric_volumetric_videos_from_playback_to_photoreal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/reperformer_immersive_human-centric_volumetric_videos_from_playback_to_photoreal/) for clean math rendering, diagrams, and cross-venue search.
+
 # RePerformer: Immersive Human-centric Volumetric Videos from Playback to Photoreal Reperformance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12242](https://arxiv.org/abs/2503.12242)  
 **Code**: [Project Page](https://moqiyinlun.github.io/Reperformer/)  
 **Area**: Human Understanding  
-**Keywords**: Volumetric Videos, 3D Gaussian Splatting, Motion Transfer, Morton Coding, Non-rigid Reconstruction
+**Keywords**: Volumetric Videos, 3D Gaussian Splatting, Motion Transfer, Morton Coding, Non-rigid Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/reperformer_immersive_human-centric_volumetric_videos_from_playback_to_photoreal/](https://en.papernotes.org/CVPR2025/human_understanding/reperformer_immersive_human-centric_volumetric_videos_from_playback_to_photoreal/)  
 
 ## TL;DR
 

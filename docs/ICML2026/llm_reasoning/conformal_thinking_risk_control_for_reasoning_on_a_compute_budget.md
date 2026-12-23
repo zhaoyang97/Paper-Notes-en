@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 152b10d433c7af7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Thinking: Risk Control for Reasoning on a Compute Budget
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03814](https://arxiv.org/abs/2602.03814)  
 **Code**: https://github.com/xidulu/reasoning_risk_control/  
 **Area**: LLM Reasoning / Adaptive Early Stopping; Conformal Prediction; Test-time Scaling  
-**Keywords**: Dual-threshold early stopping, conformal risk control, parameterized lower threshold, UCB calibration, Qwen3 / DeepSeek-R1
+**Keywords**: Dual-threshold early stopping, conformal risk control, parameterized lower threshold, UCB calibration, Qwen3 / DeepSeek-R1  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/](https://en.papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/)  
 
 ## TL;DR
 This paper reframes the problem of "when a reasoning LLM should stop thinking" from an uninterpretable threshold tuning task into a **user-specified risk tolerance** conformal risk control problem. By employing dual thresholds—an upper threshold to stop when the model is confident (controlling false positives) and a newly proposed **parameterized lower threshold** to force a stop when the model is "stuck" on unsolvable problems (controlling false negatives)—and automatically deriving thresholds via the UCB algorithm on a calibration set, the method achieves significant token savings on AIME / GPQA / MathVision while maintaining accuracy.

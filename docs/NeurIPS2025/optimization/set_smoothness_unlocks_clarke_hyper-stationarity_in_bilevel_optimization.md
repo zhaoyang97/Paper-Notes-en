@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84f3dfff998273b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/set_smoothness_unlocks_clarke_hyper-stationarity_in_bilevel_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/set_smoothness_unlocks_clarke_hyper-stationarity_in_bilevel_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Set Smoothness Unlocks Clarke Hyper-stationarity in Bilevel Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04587](https://arxiv.org/abs/2506.04587)  
 **Code**: Unavailable  
 **Area**: Optimization
-**Keywords**: bilevel optimization, set smoothness, Clarke subdifferential, weak convexity, zeroth-order methods
+**Keywords**: bilevel optimization, set smoothness, Clarke subdifferential, weak convexity, zeroth-order methods  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/set_smoothness_unlocks_clarke_hyper-stationarity_in_bilevel_optimization/](https://en.papernotes.org/NeurIPS2025/optimization/set_smoothness_unlocks_clarke_hyper-stationarity_in_bilevel_optimization/)  
 
 ## TL;DR
 

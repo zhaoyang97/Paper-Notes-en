@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 26d32f0bdcc17cae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # L2P: Unlocking Latent Potential for Pixel Generation
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 26d32f0bdcc17cae
 **OpenReview**: [https://openreview.net/forum?id=KJ3CT9VwVV](https://openreview.net/forum?id=KJ3CT9VwVV)  
 **Code**: [https://nju-pcalab.github.io/projects/L2P/](https://nju-pcalab.github.io/projects/L2P/)  
 **Area**: Image Generation  
-**Keywords**: pixel diffusion models, latent diffusion models, knowledge transfer, 4K image generation, zero real-data training
+**Keywords**: pixel diffusion models, latent diffusion models, knowledge transfer, 4K image generation, zero real-data training  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/](https://en.papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/)  
 
 ## TL;DR
 L2P trains a pixel interface on source-generated images using 8 GPUs while retaining the diffusion backbone, scores 86.00 on DPG-Bench at 1K (versus 84.86 for the source model), and uses real high-resolution data to train a native 4K variant.

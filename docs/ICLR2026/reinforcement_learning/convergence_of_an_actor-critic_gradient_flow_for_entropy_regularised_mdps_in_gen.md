@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 676963cf7a83f544
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergence of an actor-critic gradient flow for entropy regularised MDPs in general spaces
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KUlPxDQF3T](https://openreview.net/forum?id=KUlPxDQF3T)  
 **Code**: None (Purely theoretical)  
 **Area**: Reinforcement Learning Theory  
-**Keywords**: actor-critic, entropy-regularized MDP, policy mirror descent, Fisher–Rao gradient flow, two-timescale, convergence proof
+**Keywords**: actor-critic, entropy-regularized MDP, policy mirror descent, Fisher–Rao gradient flow, two-timescale, convergence proof  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/](https://en.papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/)  
 
 ## TL;DR
 This paper establishes the **stability and global convergence** of a coupled actor-critic gradient flow—where the critic utilizes TD learning and the actor employs Policy Mirror Descent (PMD)—for infinite-horizon MDPs with continuous state/action spaces and entropy regularization. The core conclusion is that the system avoids finite-time blow-up and converges to the optimal regularized value function at an exponential rate, provided the critic updates at an **exponentially faster timescale**.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7e27ff9052760b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/least_squares_variational_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/least_squares_variational_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Least Squares Variational Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.18475](https://arxiv.org/abs/2502.18475)  
 **Code**: [https://github.com/ylefay/LSVI](https://github.com/ylefay/LSVI)  
 **Area**: Optimization
-**Keywords**: variational inference, natural gradient descent, exponential family, least squares, gradient-free
+**Keywords**: variational inference, natural gradient descent, exponential family, least squares, gradient-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/least_squares_variational_inference/](https://en.papernotes.org/NeurIPS2025/optimization/least_squares_variational_inference/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56e8aa4ab81a1cec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Arcadia: Toward a Full-Lifecycle Framework for Embodied Lifelong Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Arcadia_Toward_a_Full_Lifecycle_Framework_for_Embodied_Lifelong_Learning_CVPR_2026_paper.html)  
 **Code**: The paper claims to open-source standardized evaluation interfaces, but no specific repository link is provided in the text. ⚠️ Subject to the original text.  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Embodied Lifelong Learning, real-to-sim-to-real closed loop, generative scene reconstruction, shared multimodal backbone, deployment feedback
+**Keywords**: Embodied Lifelong Learning, real-to-sim-to-real closed loop, generative scene reconstruction, shared multimodal backbone, deployment feedback  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/](https://en.papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/)  
 
 ## TL;DR
 Arcadia redefines embodied learning from "single-stage optimization" to a "full-lifecycle problem," utilizing a tightly coupled real→sim→real loop to string together autonomous exploration, generative scene reconstruction, shared navigation/manipulation backbones, and deployment feedback into a self-improving system. It achieves average improvements of 7.07% and 11.08% on navigation and manipulation benchmarks respectively, with real-world success rates significantly exceeding NaVILA and OpenVLA.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1fe86caebbf4322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/rehyat_recurrent_hybrid_attention_for_video_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/rehyat_recurrent_hybrid_attention_for_video_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReHyAt: Recurrent Hybrid Attention for Video Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghafoorian_ReHyAt_Recurrent_Hybrid_Attention_for_Video_Diffusion_Transformers_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Models / Efficient Attention  
-**Keywords**: Video Diffusion, Linear Attention, Hybrid Attention, Recurrent Reconstruction, Attention Distillation
+**Keywords**: Video Diffusion, Linear Attention, Hybrid Attention, Recurrent Reconstruction, Attention Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/rehyat_recurrent_hybrid_attention_for_video_diffusion_transformers/](https://en.papernotes.org/CVPR2026/video_generation/rehyat_recurrent_hybrid_attention_for_video_diffusion_transformers/)  
 
 ## TL;DR
 ReHyAt converts the $O(N^2)$ full softmax attention in video diffusion Transformers into a temporally chunked hybrid attention ("intra-chunk softmax + inter-chunk linear") and causally reconstructs it into a chunk-wise RNN (constant memory, linear complexity). Using a two-stage pipeline of "attention distillation + lightweight fine-tuning," it transforms Wan2.1 1.3B into an equivalent-quality, mobile-friendly recurrent model capable of generating long videos, in approximately 160 GPU hours.

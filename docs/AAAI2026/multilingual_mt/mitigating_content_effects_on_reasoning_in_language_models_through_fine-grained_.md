@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b810e953cfaaf836
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Content Effects on Reasoning in Language Models through Fine-Grained Activation Steering
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.12189](https://arxiv.org/abs/2505.12189)  
 **Code**: [https://github.com/neuro-symbolic-ai/steering_content_effects](https://github.com/neuro-symbolic-ai/steering_content_effects)  
 **Area**: Multilingual Translation
-**Keywords**: content effects, activation steering, syllogistic reasoning, formal logic, reasoning bias
+**Keywords**: content effects, activation steering, syllogistic reasoning, formal logic, reasoning bias  
+**Web**: [https://en.papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/](https://en.papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/)  
 
 ## TL;DR
 This paper applies activation steering to mitigate content effects in LLMs — the tendency to conflate content believability with formal logical validity. The proposed K-CAST (kNN-based Conditional Activation Steering) method achieves up to 15% improvement in formal reasoning accuracy on models unresponsive to standard static steering.

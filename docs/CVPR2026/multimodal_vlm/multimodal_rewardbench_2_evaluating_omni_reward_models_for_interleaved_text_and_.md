@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2912176bc2a79bef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal RewardBench 2: Evaluating Omni Reward Models for Interleaved Text and Image
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Multimodal_RewardBench_2_Evaluating_Omni_Reward_Models_for_Interleaved_Text_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Reward model, omni model, preference benchmark, interleaved text-image generation, MLLM-as-a-judge
+**Keywords**: Reward model, omni model, preference benchmark, interleaved text-image generation, MLLM-as-a-judge  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/)  
 
 ## TL;DR
 MMRB2 is the first benchmark for evaluating reward models of "omni models" (capable of reading/writing interleaved text and images in a single sequence). Spanning four tasks—text-to-image, image editing, interleaved generation, and multimodal reasoning—with 1,000 expert-annotated preference pairs per task, it reveals a significant gap between the strongest current judge (Gemini 3 Pro at 76.3% average consistency) and human experts (>90%).

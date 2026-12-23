@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5346277e29550237
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/) for clean math rendering, diagrams, and cross-venue search.
+
 # General Exploratory Bonus for Optimistic Exploration in RLHF
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03269](https://arxiv.org/abs/2510.03269)  
 **Code**: Available (see paper link)  
 **Area**: RLHF Alignment  
-**Keywords**: exploratory bonus, optimistic exploration, RLHF, α-divergence, sample efficiency
+**Keywords**: exploratory bonus, optimistic exploration, RLHF, α-divergence, sample efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/](https://en.papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/)  
 
 ## TL;DR
 It is theoretically proven that existing RLHF exploratory bonuses under KL and α-divergence regularization actually guide the policy toward high-probability regions of the reference model (contradicting the principle of optimism). This paper proposes the General Exploratory Bonus (GEB) framework, which counteracts the conservative bias of divergence regularization through reference-model-dependent reward adjustment and is provably optimistic.

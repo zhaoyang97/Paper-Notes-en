@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47359163d98a5611
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/balanced_conic_rectified_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/balanced_conic_rectified_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balanced Conic Rectified Flow
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25229](https://arxiv.org/abs/2510.25229)  
 **Code**: [Project Page](https://grainsack.github.io/BC_rectified_flow_project_page/)  
 **Area**: Image Generation / Flow Matching
-**Keywords**: rectified flow, reflow, conic interpolation, Slerp, distribution drift
+**Keywords**: rectified flow, reflow, conic interpolation, Slerp, distribution drift  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/balanced_conic_rectified_flow/](https://en.papernotes.org/NeurIPS2025/physics/balanced_conic_rectified_flow/)  
 
 ## TL;DR
 

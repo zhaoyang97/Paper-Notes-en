@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f04411f9e2c8639e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/arinbev_birds-eye_view_layout_estimation_with_conditional_autoregressive_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/arinbev_birds-eye_view_layout_estimation_with_conditional_autoregressive_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARINBEV: Bird's-Eye View Layout Estimation with Conditional Autoregressive Model
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: f04411f9e2c8639e
 **Code**: No public code provided  
 **Area**: Autonomous Driving / BEV Map Estimation  
 **Keywords**: BEV Layout Estimation, Autoregressive Model, Semantic Map, Mask Scheduling, Multi-view Perception  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/arinbev_birds-eye_view_layout_estimation_with_conditional_autoregressive_model/](https://en.papernotes.org/ICLR2026/autonomous_driving/arinbev_birds-eye_view_layout_estimation_with_conditional_autoregressive_model/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e3bf30da4a192377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/) for clean math rendering, diagrams, and cross-venue search.
+
 # OServe: Accelerating LLM Serving via Spatial-Temporal Workload Orchestration
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e3bf30da4a192377
 **Code**: None  
 **Area**: LLM Efficiency / Inference Serving Systems  
 **Keywords**: LLM inference serving, heterogeneous deployment, flow network scheduling, workload prediction, online model switching  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/](https://en.papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/)  
 
 ## TL;DR
 OServe jointly models LLM serving "resource allocation + parallel strategy + request routing" as a bi-level maximum flow problem on a flow network. Combined with LSTM-based workload prediction and ad-hoc model switching via GPU interconnects, it addresses the heterogeneity of real-world traffic in both spatial (different request types) and temporal (varying composition over time) dimensions. End-to-end P99 latency and throughput improved by an average of 1.5× and a maximum of 2× compared to vLLM.

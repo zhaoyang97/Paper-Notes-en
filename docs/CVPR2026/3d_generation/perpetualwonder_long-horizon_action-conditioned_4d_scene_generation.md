@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d84a8822c289fe2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/perpetualwonder_long-horizon_action-conditioned_4d_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/perpetualwonder_long-horizon_action-conditioned_4d_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PerpetualWonder: Long-horizon Action-conditioned 4D Scene Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_PerpetualWonder_Long-horizon_Action-conditioned_4D_Scene_Generation_CVPR_2026_paper.html)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D Scene Generation, Action-conditioned, Generative Simulator, Gaussian Splatting, Closed-loop Optimization
+**Keywords**: 4D Scene Generation, Action-conditioned, Generative Simulator, Gaussian Splatting, Closed-loop Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/perpetualwonder_long-horizon_action-conditioned_4d_scene_generation/](https://en.papernotes.org/CVPR2026/3d_generation/perpetualwonder_long-horizon_action-conditioned_4d_scene_generation/)  
 
 ## TL;DR
 PerpetualWonder proposes "Visual-Physically Aligned Particles" (VPP) as a unified representation that bi-directionally binds physical particles with Gaussian primitives. Combined with progressive multi-view optimization, it creates the first true closed-loop hybrid generative simulator—allowing visual corrections from video models to back-update physical states, enabling physically plausible 4D scene generation for long-horizon continuous actions starting from a single image.

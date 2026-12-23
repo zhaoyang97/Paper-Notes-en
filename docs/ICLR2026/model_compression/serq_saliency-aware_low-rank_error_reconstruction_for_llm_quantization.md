@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a1fec8572f1d2ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SERQ: Saliency-Aware Low-Rank Error Reconstruction for LLM Quantization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nFjj8NEBqv](https://openreview.net/forum?id=nFjj8NEBqv)  
 **Code**: https://github.com/acalabys/SERQ  
 **Area**: Model Compression  
-**Keywords**: LLM Quantization, Post-Training Quantization, Low-Rank Error Reconstruction, Saliency, W4A4
+**Keywords**: LLM Quantization, Post-Training Quantization, Low-Rank Error Reconstruction, Saliency, W4A4  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/](https://en.papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/)  
 
 ## TL;DR
 SERQ unifies activation outliers and weight saliency into a **single** low-rank compensation matrix. Through three steps—static activation flattening, saliency-aware error reconstruction, and offline weight permutation—linear layers achieve a pure 4-bit end-to-end computation path under W4A4. It outperforms previous LoRA-style reconstruction and rotation-based methods in accuracy while adding negligible inference latency.

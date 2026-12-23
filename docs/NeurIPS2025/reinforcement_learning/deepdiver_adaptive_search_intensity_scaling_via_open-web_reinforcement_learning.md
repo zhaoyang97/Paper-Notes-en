@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0368d51cd36ade20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/deepdiver_adaptive_search_intensity_scaling_via_open-web_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/deepdiver_adaptive_search_intensity_scaling_via_open-web_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepDiver: Adaptive Search Intensity Scaling via Open-Web Reinforcement Learning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24332](https://arxiv.org/abs/2505.24332)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: search intensity scaling, reinforcement learning, information retrieval, large language models, open-web question answering
+**Keywords**: search intensity scaling, reinforcement learning, information retrieval, large language models, open-web question answering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/deepdiver_adaptive_search_intensity_scaling_via_open-web_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/deepdiver_adaptive_search_intensity_scaling_via_open-web_reinforcement_learning/)  
 
 ## TL;DR
 

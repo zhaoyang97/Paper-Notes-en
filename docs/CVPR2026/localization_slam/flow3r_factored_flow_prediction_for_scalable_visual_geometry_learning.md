@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f66b75dd9bb28516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/flow3r_factored_flow_prediction_for_scalable_visual_geometry_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/flow3r_factored_flow_prediction_for_scalable_visual_geometry_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow3r: Factored Flow Prediction for Scalable Visual Geometry Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.20157](https://arxiv.org/abs/2602.20157)  
 **Code**: [flow3r-project.github.io](https://flow3r-project.github.io/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: visual geometry, factored flow, 3D reconstruction, unlabeled video, correspondence learning, dynamic scenes
+**Keywords**: visual geometry, factored flow, 3D reconstruction, unlabeled video, correspondence learning, dynamic scenes  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/flow3r_factored_flow_prediction_for_scalable_visual_geometry_learning/](https://en.papernotes.org/CVPR2026/localization_slam/flow3r_factored_flow_prediction_for_scalable_visual_geometry_learning/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 15740cd827ce6a74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/cinebrain_a_large-scale_multi-modal_audiovisual_brain_dataset_for_brain-conditio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/cinebrain_a_large-scale_multi-modal_audiovisual_brain_dataset_for_brain-conditio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CineBrain: A Large-Scale Multi-Modal Audiovisual Brain Dataset for Brain-Conditioned Video Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 15740cd827ce6a74
 **Code**: https://jianxgao.github.io/CineBrain (Project Page)  
 **Area**: Video Generation / Brain Signal Decoding  
 **Keywords**: Brain Decoding, fMRI-EEG Fusion, Audiovisual Stimuli, Video Reconstruction, Multimodal Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/cinebrain_a_large-scale_multi-modal_audiovisual_brain_dataset_for_brain-conditio/](https://en.papernotes.org/CVPR2026/video_generation/cinebrain_a_large-scale_multi-modal_audiovisual_brain_dataset_for_brain-conditio/)  
 
 ## TL;DR
 This paper constructs CineBrain, the first large-scale brain signal dataset with synchronized fMRI and EEG recorded under natural audiovisual conditions (watching *The Big Bang Theory*). It proposes the CineSync framework, which utilizes a dual-Transformer fusion encoder to align brain signals with visual/textual semantics, followed by a LoRA-finetuned video diffusion model to decode brain signals into dynamic videos. The method achieves SOTA performance in dynamic video reconstruction and reveals that auditory cortex activation enhances visual decoding precision.

@@ -12,12 +12,16 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/unify_agent_a_unified_multimodal_agent_for_world_ground/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/unify_agent_a_unified_multimodal_agent_for_world_ground/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unify-Agent: A Unified Multimodal Agent for World-Grounded Image Synthesis
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.29620](https://arxiv.org/abs/2603.29620)  
 **Area**: LLM Agent  
-**Keywords**: Multimodal Agent; Unified Multimodal Model; World Knowledge Grounding; Factual Image Synthesis; Grounded Recaptioning
+**Keywords**: Multimodal Agent; Unified Multimodal Model; World Knowledge Grounding; Factual Image Synthesis; Grounded Recaptioning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/unify_agent_a_unified_multimodal_agent_for_world_ground/](https://en.papernotes.org/NeurIPS2026/llm_agent/unify_agent_a_unified_multimodal_agent_for_world_ground/)  
 
 ## TL;DR
 Addressing the failure of existing unified multimodal models on long-tail concepts due to frozen parametric memory, Unify-Agent reformulates image generation into an end-to-end interleaved decision pipeline (Think, Research, Recaption, Generate), leveraging the synergy between VAE perceptual latents and ViT semantic representations to achieve high-fidelity, world-grounded image synthesis.

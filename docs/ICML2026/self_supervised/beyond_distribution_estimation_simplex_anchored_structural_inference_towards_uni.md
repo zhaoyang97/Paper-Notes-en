@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 010e5b40f19a8999
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/beyond_distribution_estimation_simplex_anchored_structural_inference_towards_uni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/beyond_distribution_estimation_simplex_anchored_structural_inference_towards_uni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Distribution Estimation: Simplex Anchored Structural Inference Towards Universal Semi-Supervised Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07557](https://arxiv.org/abs/2605.07557)  
 **Code**: https://github.com/Yaxin-ML/SAGE  
 **Area**: Semi-Supervised Learning / Representation Learning  
-**Keywords**: Universal Semi-Supervised Learning, Equiangular Tight Frame, Structural Inference, Pseudo-label Reliability
+**Keywords**: Universal Semi-Supervised Learning, Equiangular Tight Frame, Structural Inference, Pseudo-label Reliability  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/beyond_distribution_estimation_simplex_anchored_structural_inference_towards_uni/](https://en.papernotes.org/ICML2026/self_supervised/beyond_distribution_estimation_simplex_anchored_structural_inference_towards_uni/)  
 
 ## TL;DR
 Ours proposes SAGE, which replaces "estimating unlabeled data distributions" with "structural inference in the representation space." By combining simplex ETF geometric anchors, high-order graph propagation, and distribution-agnostic reliability weighting, SAGE achieves an average accuracy improvement of 8.52% under the UniSSL setting with extreme label scarcity and arbitrary unlabeled distributions.

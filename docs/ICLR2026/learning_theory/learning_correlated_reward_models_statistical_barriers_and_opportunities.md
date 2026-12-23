@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: b81576f6bec815bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning_correlated_reward_models_statistical_barriers_and_opportunities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning_correlated_reward_models_statistical_barriers_and_opportunities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Correlated Reward Models: Statistical Barriers and Opportunities
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: b81576f6bec815bf
 **Code**: To be confirmed  
 **Area**: Learning Theory / Preference Modeling / RLHF Reward Models  
 **Keywords**: Random Utility Model, Correlated Probit Model, IIA Hypothesis, best-of-three preferences, Identifiability, Sample Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning_correlated_reward_models_statistical_barriers_and_opportunities/](https://en.papernotes.org/ICLR2026/learning_theory/learning_correlated_reward_models_statistical_barriers_and_opportunities/)  
 
 ## TL;DR
 This paper demonstrates that mainstream pairwise preference data in RLHF **cannot** learn the correlation between user utilities, while best-of-three (ranking one out of three) data is both necessary and sufficient. Based on this, it provides the first identifiability results for the correlated probit model and a near-optimal polynomial-time estimator.

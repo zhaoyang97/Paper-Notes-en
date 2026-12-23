@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3d6648289f463120
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Models Are Overconfident in Their Own Responses
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 3d6648289f463120
 **Code**: No public code link found in cache  
 **Area**: LLM Alignment / Calibration  
 **Keywords**: confidence calibration, instruction tuning, chat template, ownership bias, inference-time mitigation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/](https://en.papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/)  
 
 ## TL;DR
 This paper discovers that instruction-tuned LLMs exhibit a significant ownership bias when evaluating "answers they generated themselves," and proposes a simple inference-time strategy of rewriting the answer as a user input before asking for confidence to reduce overconfidence without retraining.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9501ae9a2d7322cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/adasvd_singular_value_decomposition_with_adaptive_mechanisms_for_large_multimoda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/adasvd_singular_value_decomposition_with_adaptive_mechanisms_for_large_multimoda/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaSVD: Singular Value Decomposition with Adaptive Mechanisms for Large Multimodal Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9501ae9a2d7322cf
 **Code**: To be open-sourced (Authors committed to releasing code and models)  
 **Area**: Model Compression  
 **Keywords**: SVD compression, low-rank decomposition, truncation error compensation, adaptive compression rate, large multimodal models  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/adasvd_singular_value_decomposition_with_adaptive_mechanisms_for_large_multimoda/](https://en.papernotes.org/CVPR2026/model_compression/adasvd_singular_value_decomposition_with_adaptive_mechanisms_for_large_multimoda/)  
 
 ## TL;DR
 AdaSVD utilizes "alternating least squares to compensate for truncated singular matrices" and "adaptive compression rate allocation based on layer importance." These mechanisms significantly reduce accuracy loss in SVD-based Large Multimodal Models (LMMs) under high compression rates (60%+), consistently outperforming SVD-LLM across LLaMA2, OPT, Mistral, and Vicuna.

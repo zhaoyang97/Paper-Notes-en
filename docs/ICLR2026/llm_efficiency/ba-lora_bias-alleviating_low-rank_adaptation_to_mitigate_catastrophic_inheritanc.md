@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a91b247487485fe7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/ba-lora_bias-alleviating_low-rank_adaptation_to_mitigate_catastrophic_inheritanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/ba-lora_bias-alleviating_low-rank_adaptation_to_mitigate_catastrophic_inheritanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # BA-LoRA: Bias-Alleviating Low-Rank Adaptation to Mitigate Catastrophic Inheritance in Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=q0X9SiXiRO](https://openreview.net/forum?id=q0X9SiXiRO)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Parameter-Efficient Fine-Tuning (PEFT)  
-**Keywords**: LoRA, Parameter-Efficient Fine-Tuning, Catastrophic Inheritance, Bias Alleviation, Output Space Regularization
+**Keywords**: LoRA, Parameter-Efficient Fine-Tuning, Catastrophic Inheritance, Bias Alleviation, Output Space Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/ba-lora_bias-alleviating_low-rank_adaptation_to_mitigate_catastrophic_inheritanc/](https://en.papernotes.org/ICLR2026/llm_efficiency/ba-lora_bias-alleviating_low-rank_adaptation_to_mitigate_catastrophic_inheritanc/)  
 
 ## TL;DR
 BA-LoRA superimposes three **output space regularizations**—consistency, diversity, and SVD—onto the PiSSA spectral-initialized LoRA framework. These specifically address knowledge drift, representation collapse, and noise overfitting caused by the amplification of pre-training biases during fine-tuning. It consistently outperforms numerous LoRA variants on both NLG and NLU tasks, showing greater gains on noisier pre-trained models.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 086c00a7d9208a54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/neural_collapse_under_gradient_flow_on_shallow_relu_networks_for_orthogonally_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/neural_collapse_under_gradient_flow_on_shallow_relu_networks_for_orthogonally_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Collapse under Gradient Flow on Shallow ReLU Networks for Orthogonally Separable Data
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 086c00a7d9208a54
 **Authors**: Hancheng Min (Shanghai Jiao Tong University), Zhihui Zhu (Ohio State University), René Vidal (University of Pennsylvania)
 **Code**: Not released  
 **Area**: LLM Pretraining
-**Keywords**: Neural Collapse, Gradient Flow, ReLU Networks, Implicit Bias, Orthogonally Separable Data, Maximum Margin
+**Keywords**: Neural Collapse, Gradient Flow, ReLU Networks, Implicit Bias, Orthogonally Separable Data, Maximum Margin  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/neural_collapse_under_gradient_flow_on_shallow_relu_networks_for_orthogonally_se/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/neural_collapse_under_gradient_flow_on_shallow_relu_networks_for_orthogonally_se/)  
 
 ## TL;DR
 

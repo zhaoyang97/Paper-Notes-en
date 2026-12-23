@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 115633df2884e1f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucination is a Consequence of Space-Optimality: A Rate-Distortion Theorem for Membership Testing
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 115633df2884e1f0
 **Code**: Not yet released  
 **Area**: Hallucination Detection  
 **Keywords**: Hallucination, Rate-Distortion Theorem, Bloom filter, KL Divergence, Membership Testing, Memory Capacity  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/](https://en.papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/)  
 
 ## TL;DR
 This paper formalizes "LLMs memorizing random facts" as a **membership testing** problem with continuous confidence scores. It proves that in the sparse limit of facts, the optimal memory cost exactly equals the minimum KL divergence between fact and non-fact output distributions—a "rate-distortion theorem." It further concludes that under the log-loss objective and given limited memory, the optimal strategy is **neither abstention nor forgetting**, but rather mapping a certain proportion of non-facts and facts to the same high-confidence point, identifying hallucination as the information-theoretically optimal error form.

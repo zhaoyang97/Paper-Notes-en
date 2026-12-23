@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de15770eb0137b3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Language Model Reasoning with Structured Multi-Level Modeling
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: de15770eb0137b3a
 **Code**: [https://github.com/xiongsiheng/MLR](https://github.com/xiongsiheng/MLR)  
 **Area**: LLM Reasoning / Test-time Scaling / Process-level Preference Optimization  
 **Keywords**: Multi-Level Reasoning, Long CoT, Hierarchical RL, Step-DPO, Twisted Sequential Monte Carlo  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/](https://en.papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/)  
 
 ## TL;DR
 This work reconstructs single-policy long Chain-of-Thought (CoT) generation into a two-level stochastic process (MLR), where a high-level planner outputs step descriptors and a low-level executor writes detailed content. By using Twisted SMC to construct process-level preferences for iterative Step-DPO, the method enables small models to perform stable long-range reasoning under limited data budgets.

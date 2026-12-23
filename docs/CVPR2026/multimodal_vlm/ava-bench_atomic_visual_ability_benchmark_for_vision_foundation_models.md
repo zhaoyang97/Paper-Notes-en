@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c9b8094181a180f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/ava-bench_atomic_visual_ability_benchmark_for_vision_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/ava-bench_atomic_visual_ability_benchmark_for_vision_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVA-Bench: Atomic Visual Ability Benchmark for Vision Foundation Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.09082](https://arxiv.org/abs/2506.09082)  
 **Code**: [Project Homepage](https://zheda-mai.github.io/AVA-Bench/)  
 **Area**: Multimodal VLM  
-**Keywords**: VFM Evaluation, Atomic Visual Ability, benchmark, VFM, Multimodal Evaluation
+**Keywords**: VFM Evaluation, Atomic Visual Ability, benchmark, VFM, Multimodal Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/ava-bench_atomic_visual_ability_benchmark_for_vision_foundation_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/ava-bench_atomic_visual_ability_benchmark_for_vision_foundation_models/)  
 
 ## TL;DR
 

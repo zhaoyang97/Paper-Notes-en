@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7767d4d4dbb4e99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/graph_learning/mario_multimodal_graph_reasoning_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/graph_learning/mario_multimodal_graph_reasoning_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mario: Multimodal Graph Reasoning with Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05181](https://arxiv.org/abs/2603.05181)  
 **Code**: Coming soon  
 **Area**: Graph Learning  
-**Keywords**: Multimodal Graph, LLM Reasoning, Vision-Language Alignment, Modality-Adaptive Routing, Instruction Tuning
+**Keywords**: Multimodal Graph, LLM Reasoning, Vision-Language Alignment, Modality-Adaptive Routing, Instruction Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/graph_learning/mario_multimodal_graph_reasoning_with_large_language_models/](https://en.papernotes.org/CVPR2026/graph_learning/mario_multimodal_graph_reasoning_with_large_language_models/)  
 
 ## TL;DR
 

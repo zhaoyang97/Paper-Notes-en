@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 07a2d5efec214ecb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency Bands in RoPE: Base Frequency and Context Length Shape the Interpolation–Extrapolation Trade-off
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 07a2d5efec214ecb
 **Code**: TBD  
 **Area**: Interpretability / Position Encoding Analysis  
 **Keywords**: RoPE, Frequency Band, base frequency θ, Long Context, Interpolation-Extrapolation Trade-off, NoPE  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/](https://en.papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/)  
 
 ## TL;DR
 This paper reveals the existence of "frequency bands" in RoPE, jointly determined by the base frequency $\theta$ and the training length $L_{train}$. These bands are formed early in pre-training and inherited during position interpolation. The study proves that low-frequency dimensions below the band are nearly equivalent to NoPE, overturning the mainstream intuition that "increasing $\theta$ always benefits long contexts"—instead, increasing $\theta$ merely redistributes energy to improve interpolation at the cost of extrapolation.

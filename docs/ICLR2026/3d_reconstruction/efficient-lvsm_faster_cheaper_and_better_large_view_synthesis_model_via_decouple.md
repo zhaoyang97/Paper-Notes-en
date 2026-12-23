@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 746599b1ba20d92d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/efficient-lvsm_faster_cheaper_and_better_large_view_synthesis_model_via_decouple/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/efficient-lvsm_faster_cheaper_and_better_large_view_synthesis_model_via_decouple/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient-LVSM: Faster, Cheaper, and Better Large View Synthesis Model via Decoupled Co-Refinement Attention
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.06478](https://arxiv.org/abs/2602.06478)  
 **Code**: [efficient-lvsm.github.io](https://efficient-lvsm.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: novel view synthesis, Transformer, Dual-Stream Architecture, KV-Cache, Attention Decoupling
+**Keywords**: novel view synthesis, Transformer, Dual-Stream Architecture, KV-Cache, Attention Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/efficient-lvsm_faster_cheaper_and_better_large_view_synthesis_model_via_decouple/](https://en.papernotes.org/ICLR2026/3d_reconstruction/efficient-lvsm_faster_cheaper_and_better_large_view_synthesis_model_via_decouple/)  
 
 ## TL;DR
 

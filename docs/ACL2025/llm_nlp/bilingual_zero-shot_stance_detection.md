@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: fdb0ca7a6702aa52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bilingual Zero-Shot Stance Detection
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: NLP Understanding  
-**Keywords**: Stance Detection, Zero-Shot, Bilingual, Cross-Lingual Transfer, Text Classification
+**Keywords**: Stance Detection, Zero-Shot, Bilingual, Cross-Lingual Transfer, Text Classification  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/](https://en.papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/)  
 
 ## TL;DR
 To address the cross-lingual challenges in zero-shot stance detection, this paper proposes a bilingual joint framework. By constructing a shared semantic space and enabling cross-lingual knowledge transfer, the framework accurately determines text stance (favor/against/neutral) toward specific targets without labeled data in the target language.

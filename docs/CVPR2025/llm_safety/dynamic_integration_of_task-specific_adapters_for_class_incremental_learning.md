@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd3f1b8b3c1da6b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/dynamic_integration_of_task-specific_adapters_for_class_incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/dynamic_integration_of_task-specific_adapters_for_class_incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Integration of Task-Specific Adapters for Class Incremental Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.14983](https://arxiv.org/abs/2409.14983)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: class incremental learning, adapters, dynamic integration, continual learning, forgetting
+**Keywords**: class incremental learning, adapters, dynamic integration, continual learning, forgetting  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/dynamic_integration_of_task-specific_adapters_for_class_incremental_learning/](https://en.papernotes.org/CVPR2025/llm_safety/dynamic_integration_of_task-specific_adapters_for_class_incremental_learning/)  
 
 ## TL;DR
 Achieves class incremental learning through the dynamic integration of task-specific adapters, where a lightweight adapter is trained for each task, and relevant adapters are dynamically selected and combined during inference.

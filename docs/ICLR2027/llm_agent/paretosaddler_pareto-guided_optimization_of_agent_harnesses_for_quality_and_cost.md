@@ -14,6 +14,9 @@ content_hash: 896fe6c10ff405fa
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=pp7E0STAAK](https://openreview.net/forum?id=pp7E0STAAK)  
 **Code**: [https://aka.ms/ParetoSaddler-website](https://aka.ms/ParetoSaddler-website)  
 **Area**: LLM Agent  
-**Keywords**: agent harness optimization, multi-objective optimization, Pareto frontier, Bayesian bootstrap, cost optimization
+**Keywords**: agent harness optimization, multi-objective optimization, Pareto frontier, Bayesian bootstrap, cost optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/](https://en.papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/)  
 
 ## TL;DR
 ParetoSaddler decouples exploration-time Pareto promotion from final deployment selection in staged agent harness optimization, combining repeated rollouts with Bayesian bootstrap screening to simultaneously raise task quality and cut LLM token cost on ClawMark and GAIA2—even outperforming quality-only harness optimization on quality.

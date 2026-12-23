@@ -15,13 +15,17 @@ content_hash: faf1d04c635b649d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReferFlow: Beyond Final-Target Localization for Complex Referring Expressions
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.20352](https://arxiv.org/abs/2610.20352)  
 **OpenReview**: [https://openreview.net/forum?id=EEAWDYE7H9](https://openreview.net/forum?id=EEAWDYE7H9)  
 **Area**: VLM Reasoning  
-**Keywords**: Referring Expression Comprehension, Trajectory-Level Grounding, Latent Region Reasoning, Parallel Coordinate Decoding, Reinforcement Learning
+**Keywords**: Referring Expression Comprehension, Trajectory-Level Grounding, Latent Region Reasoning, Parallel Coordinate Decoding, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/](https://en.papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/)  
 
 ## TL;DR
 This paper formulates trajectory-level referring expression comprehension (REC) with ReferFlow-Bench and introduces ReferFlow, a 2B framework that decouples supervised continuous region-latent reasoning (SRLR) from 4-round geometry-constrained parallel coordinate decoding (TAPD) and optimizes adaptive trajectories via Grounding-Aware GRPO, achieving state-of-the-art accuracy on both ReferFlow-Bench and general REC benchmarks.

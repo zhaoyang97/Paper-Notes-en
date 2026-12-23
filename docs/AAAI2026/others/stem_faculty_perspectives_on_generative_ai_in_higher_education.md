@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7689b728c9b20661
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/stem_faculty_perspectives_on_generative_ai_in_higher_education/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/stem_faculty_perspectives_on_generative_ai_in_higher_education/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEM Faculty Perspectives on Generative AI in Higher Education
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.04001](https://arxiv.org/abs/2603.04001)  
 **Code**: None  
 **Area**: AI Education / Social Science
-**Keywords**: Generative AI, Higher Education, STEM Pedagogy, Focus Groups, Teaching Strategies
+**Keywords**: Generative AI, Higher Education, STEM Pedagogy, Focus Groups, Teaching Strategies  
+**Web**: [https://en.papernotes.org/AAAI2026/others/stem_faculty_perspectives_on_generative_ai_in_higher_education/](https://en.papernotes.org/AAAI2026/others/stem_faculty_perspectives_on_generative_ai_in_higher_education/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e97af7d1934151f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any Target Can Be Offense: Adversarial Example Generation via Generalized Latent Infection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12292](https://arxiv.org/abs/2407.12292)  
 **Code**: [https://github.com/VL-Group/GAKer](https://github.com/VL-Group/GAKer)  
 **Area**: Safety  
-**Keywords**: adversarial attack, Targeted Attack, Generalization, Unknown Classes, Feature Infection
+**Keywords**: adversarial attack, Targeted Attack, Generalization, Unknown Classes, Feature Infection  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/](https://en.papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)  
 
 ## TL;DR
 GAKer is proposed as the first targeted adversarial attack generator that generalizes to unseen target classes. By injecting target features (latent infection) into the intermediate layers of a UNet and employing a class-agnostic cosine distance loss instead of cross-entropy, it outperforms HGN on unseen classes by 14.13% in attack success rate.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 454824f212a3428f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/climbingcap_multi-modal_dataset_and_method_for_rock_climbing_in_world_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/climbingcap_multi-modal_dataset_and_method_for_rock_climbing_in_world_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClimbingCap: Multi-Modal Dataset and Method for Rock Climbing in World Coordinate
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21268](https://arxiv.org/abs/2503.21268)  
 **Code**: [http://www.lidarhumanmotion.net/climbingcap/](http://www.lidarhumanmotion.net/climbingcap/)  
 **Area**: Autonomous Driving (Human Motion)  
-**Keywords**: Human Motion Recovery, Rock Climbing, Multi-Modal, LiDAR, RGB, SMPL
+**Keywords**: Human Motion Recovery, Rock Climbing, Multi-Modal, LiDAR, RGB, SMPL  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/climbingcap_multi-modal_dataset_and_method_for_rock_climbing_in_world_/](https://en.papernotes.org/CVPR2025/autonomous_driving/climbingcap_multi-modal_dataset_and_method_for_rock_climbing_in_world_/)  
 
 ## TL;DR
 

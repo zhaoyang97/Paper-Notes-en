@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc32b13d012c0291
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/rate-nav_region-aware_termination_enhancement_for_zero-shot_object_navigation_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/rate-nav_region-aware_termination_enhancement_for_zero-shot_object_navigation_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # RATE-Nav: Region-Aware Termination Enhancement for Zero-shot Object Navigation with Vision-Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02354](https://arxiv.org/abs/2506.02354)  
 **Code**: None  
 **Area**: Multimodal / Embodied AI / VLM  
-**Keywords**: Zero-shot Object Navigation, VLM, Region-Aware Termination, Marginal Utility, Exploration Efficiency
+**Keywords**: Zero-shot Object Navigation, VLM, Region-Aware Termination, Marginal Utility, Exploration Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/rate-nav_region-aware_termination_enhancement_for_zero-shot_object_navigation_wi/](https://en.papernotes.org/ACL2025/multimodal_vlm/rate-nav_region-aware_termination_enhancement_for_zero-shot_object_navigation_wi/)  
 
 ## TL;DR
 

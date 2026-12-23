@@ -17,6 +17,9 @@ tags:
 - Cross-Modal Conflict
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMPS: Adaptive Modality Preference Steering via Functional Entropy
 
 **Conference**: NeurIPS 2026  
@@ -25,7 +28,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2602.12533](https://arxiv.org/abs/2602.12533)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Modality Preference Steering, Functional Entropy, Activation Steering, Cross-Modal Conflict
+**Keywords**: Multimodal Large Language Models, Modality Preference Steering, Functional Entropy, Activation Steering, Cross-Modal Conflict  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/)  
 
 ## TL;DR
 AMPS addresses the fundamental stability-efficiency dilemma of uniform activation steering in multimodal large language models by introducing a functional entropy-derived Modality Contribution Ratio via the logarithmic Sobolev inequality, training a lightweight MLP to adaptively scale steering vectors per instance and achieving robust preference modulation without generation collapse.

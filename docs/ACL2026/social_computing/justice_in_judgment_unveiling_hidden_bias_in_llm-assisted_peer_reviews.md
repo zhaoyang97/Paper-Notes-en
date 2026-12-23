@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8f025d8320d3d7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/) for clean math rendering, diagrams, and cross-venue search.
+
 # Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: d8f025d8320d3d7f
 **Code**: LLMReviewBias (Open-source repository link in paper)  
 **Area**: LLM Evaluation / Fairness / Peer Review  
 **Keywords**: Counterfactual evaluation, affiliation bias, hidden bias, soft rating, alignment bias  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/](https://en.papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/)  
 
 ## TL;DR
 The authors systematically audit LLM peer review bias across 9 LLMs using a counterfactual evaluation that "modifies author metadata without changing paper content." They find all models exhibit significant favoritism toward Ranked-Stronger (RS) institutions and higher tolerance for senior PIs and prolific authors. Crucially, even when models appear neutral in hard ratings, soft ratings (expected scores based on token probabilities) reveal much stronger hidden bias, highlighting an alignment failure where "alignment masks rather than eliminates preferences."

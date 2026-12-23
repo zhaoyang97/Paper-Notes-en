@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 936ffe775e9b33df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/clip-and-verify_linear_constraint-driven_domain_clipping_for_accelerating_neural/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/clip-and-verify_linear_constraint-driven_domain_clipping_for_accelerating_neural/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clip-and-Verify: Linear Constraint-Driven Domain Clipping for Accelerated Neural Network Verification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.11087](https://arxiv.org/abs/2512.11087)  
 **Code**: [https://github.com/Verified-Intelligence/Clip_and_Verify](https://github.com/Verified-Intelligence/Clip_and_Verify)  
 **Area**: LLM Reasoning
-**Keywords**: Neural network verification, branch-and-bound, linear constraints, domain clipping, α,β-CROWN
+**Keywords**: Neural network verification, branch-and-bound, linear constraints, domain clipping, α,β-CROWN  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/clip-and-verify_linear_constraint-driven_domain_clipping_for_accelerating_neural/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/clip-and-verify_linear_constraint-driven_domain_clipping_for_accelerating_neural/)  
 
 ## TL;DR
 

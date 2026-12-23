@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b33cf7745c9eb4c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Convergence of Two-Layer Kolmogorov-Arnold Networks with First-Layer Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=buuwRBYfrP](https://openreview.net/forum?id=buuwRBYfrP)  
 **Code**: TBC  
 **Area**: Learning Theory / Optimization Convergence  
-**Keywords**: Kolmogorov-Arnold Networks, Neural Tangent Kernel (NTK), Overparameterization, Global Convergence, lazy training
+**Keywords**: Kolmogorov-Arnold Networks, Neural Tangent Kernel (NTK), Overparameterization, Global Convergence, lazy training  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/](https://en.papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/)  
 
 ## TL;DR
 This paper proves that under the overparameterized setting with training restricted to the first-layer coefficients, two-layer KANs using gradient descent converge to the global optimum (zero training error). It provides a fine-grained convergence rate determined by the "projection of labels onto the eigenstructure of the KAN Tangent Kernel" and demonstrates that KANs require only $m=O(n^2)$ hidden layer width to guarantee convergence—a polynomial improvement over the $m=O(n^6)$ required for classic ReLU two-layer networks.

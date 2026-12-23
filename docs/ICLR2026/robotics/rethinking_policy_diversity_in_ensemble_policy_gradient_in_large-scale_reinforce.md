@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80b82ea1c5b9edc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/rethinking_policy_diversity_in_ensemble_policy_gradient_in_large-scale_reinforce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/rethinking_policy_diversity_in_ensemble_policy_gradient_in_large-scale_reinforce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Policy Diversity in Ensemble Policy Gradient in Large-Scale Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01741](https://arxiv.org/abs/2603.01741)  
 **Code**: [Project Page](https://naoki04.github.io/paper-cpo/)  
 **Area**: Reinforcement Learning  
-**Keywords**: Policy Ensemble, Large-scale Parallel RL, Policy Diversity, KL Constraint, Dexterous Manipulation
+**Keywords**: Policy Ensemble, Large-scale Parallel RL, Policy Diversity, KL Constraint, Dexterous Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/rethinking_policy_diversity_in_ensemble_policy_gradient_in_large-scale_reinforce/](https://en.papernotes.org/ICLR2026/robotics/rethinking_policy_diversity_in_ensemble_policy_gradient_in_large-scale_reinforce/)  
 
 ## TL;DR
 

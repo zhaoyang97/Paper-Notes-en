@@ -12,12 +12,16 @@ tags:
 content_hash: b441fa20683613fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_reasoning/harnessing_mllms_through_stateful_active_perception_for_3d_fine-grained_embodied/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_reasoning/harnessing_mllms_through_stateful_active_perception_for_3d_fine-grained_embodied/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning
 
 **Conference**: AAAI2027  
 **arXiv**: [2612.07823](https://arxiv.org/abs/2612.07823)  
 **Area**: VLM Reasoning  
 **Keywords**: multimodal reasoning, active perception, 3D affordance, working memory  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_reasoning/harnessing_mllms_through_stateful_active_perception_for_3d_fine-grained_embodied/](https://en.papernotes.org/AAAI2027/vlm_reasoning/harnessing_mllms_through_stateful_active_perception_for_3d_fine-grained_embodied/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24f83df8705851be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/garage_a_benchmark_with_grounding_annotations_for_rag_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/garage_a_benchmark_with_grounding_annotations_for_rag_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaRAGe: A Benchmark with Grounding Annotations for RAG Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.07671](https://arxiv.org/abs/2506.07671)  
 **Code**: [Available](https://github.com/amazon-science/GaRAGe)  
 **Area**: NLP / RAG Evaluation  
-**Keywords**: RAG benchmark, grounding annotation, factuality, deflection, attribution
+**Keywords**: RAG benchmark, grounding annotation, factuality, deflection, attribution  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/garage_a_benchmark_with_grounding_annotations_for_rag_evaluation/](https://en.papernotes.org/ACL2025/information_retrieval/garage_a_benchmark_with_grounding_annotations_for_rag_evaluation/)  
 
 ## TL;DR
 

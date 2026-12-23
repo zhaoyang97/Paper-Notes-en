@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 0d3811485f126009
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/k-lora_unlocking_training-free_fusion_of_any_subject_and_style_loras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/k-lora_unlocking_training-free_fusion_of_any_subject_and_style_loras/) for clean math rendering, diagrams, and cross-venue search.
+
 # K-LoRA: Unlocking Training-Free Fusion of Any Subject and Style LoRAs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.18461](https://arxiv.org/abs/2502.18461)  
 **Code**: [Project Page](https://k-lora.github.io/K-LoRA.io/)  
 **Area**: Image Generation  
-**Keywords**: LoRA, style transfer, subject-style fusion, Top-K selection, training-free, FLUX, SDXL
+**Keywords**: LoRA, style transfer, subject-style fusion, Top-K selection, training-free, FLUX, SDXL  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/k-lora_unlocking_training-free_fusion_of_any_subject_and_style_loras/](https://en.papernotes.org/CVPR2025/image_generation/k-lora_unlocking_training-free_fusion_of_any_subject_and_style_loras/)  
 
 ## TL;DR
 

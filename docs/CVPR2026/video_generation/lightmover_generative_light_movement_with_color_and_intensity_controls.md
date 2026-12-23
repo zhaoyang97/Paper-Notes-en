@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21a48a9710769368
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/lightmover_generative_light_movement_with_color_and_intensity_controls/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/lightmover_generative_light_movement_with_color_and_intensity_controls/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightMover: Generative Light Movement with Color and Intensity Controls
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27209](https://arxiv.org/abs/2603.27209)  
 **Code**: [Project Page](https://gengzezhou.github.io/LightMover/)  
 **Area**: Video Generation  
-**Keywords**: Light source manipulation, video diffusion models, lighting editing, adaptive token pruning, physical rendering data
+**Keywords**: Light source manipulation, video diffusion models, lighting editing, adaptive token pruning, physical rendering data  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/lightmover_generative_light_movement_with_color_and_intensity_controls/](https://en.papernotes.org/CVPR2026/video_generation/lightmover_generative_light_movement_with_color_and_intensity_controls/)  
 
 ## TL;DR
 

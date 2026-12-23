@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f0ed0e89d769dace
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edit-Based Refinement for Parallel Masked Diffusion Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09603](https://arxiv.org/abs/2605.09603)  
 **Code**: https://github.com/renhouxing/ME-DLM  
 **Area**: Diffusion Language Models / Parallel Decoding / LLaDA / Text Generation  
-**Keywords**: Masked Diffusion, edit-based refinement, edit distance supervision, parallel decoding
+**Keywords**: Masked Diffusion, edit-based refinement, edit distance supervision, parallel decoding  
+**Web**: [https://en.papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/](https://en.papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/)  
 
 ## TL;DR
 ME-DLM introduces a lightweight "decode-then-edit" refinement stage to masked diffusion language models (e.g., LLaDA). The first stage generates a draft via standard parallel unmasking, while the second stage performs parallel corrections using replace/delete/insert actions supervised by the shortest edit distance scripts. Using only 1/8 of the diffusion step budget, it outperforms LLaDA-Instruct by +11.6 on HumanEval and +33.6 on GSM8K.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3791a17e7cb10ff3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/llms_as_annotators_of_credibility_assessment_in_danish_asylum_decisions_evaluati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/llms_as_annotators_of_credibility_assessment_in_danish_asylum_decisions_evaluati/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs as annotators of credibility assessment in Danish asylum decisions: evaluating classification performance and errors beyond aggregated metrics
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.13412](https://arxiv.org/abs/2605.13412)  
 **Code**: https://github.com/glhr/RAB-Cred (Available)  
 **Area**: LLM Annotation / Legal NLP  
-**Keywords**: LLM-as-annotator, Refugee Asylum, Credibility Assessment, Prompt Engineering, Error Analysis, Ensemble Voting
+**Keywords**: LLM-as-annotator, Refugee Asylum, Credibility Assessment, Prompt Engineering, Error Analysis, Ensemble Voting  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/llms_as_annotators_of_credibility_assessment_in_danish_asylum_decisions_evaluati/](https://en.papernotes.org/ACL2026/llm_evaluation/llms_as_annotators_of_credibility_assessment_in_danish_asylum_decisions_evaluati/)  
 
 ## TL;DR
 The RAB-Cred expert-annotated dataset for three-class ("Absent / Positive / Negative") credibility assessment was constructed using 273 asylum decision documents from the Danish Refugee Appeals Board (RAB). A systematic evaluation of 21 open-source LLMs across 30 system×user prompt combinations reveals that prompt design is more significant than model selection. While Phi-4 (14B) achieved a 94.7% F1 in a zero-shot setting, individual models consistently committed "unacceptable" errors. Consequently, a majority-voting ensemble utilizing the 15 optimal model-prompt combinations is recommended, which increased accuracy by 1.5 pp to 96%.

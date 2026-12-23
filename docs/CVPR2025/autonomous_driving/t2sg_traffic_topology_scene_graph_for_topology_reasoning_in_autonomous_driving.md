@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e155acb0b26ab9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # T²SG: Traffic Topology Scene Graph for Topology Reasoning in Autonomous Driving
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18894](https://arxiv.org/abs/2411.18894)  
 **Code**: [https://github.com/MICLAB-BUPT/T2SG](https://github.com/MICLAB-BUPT/T2SG)  
 **Area**: Autonomous Driving  
-**Keywords**: Traffic Topology Reasoning, Scene Graph, Lane Detection, Counterfactual Intervention, HD Maps
+**Keywords**: Traffic Topology Reasoning, Scene Graph, Lane Detection, Counterfactual Intervention, HD Maps  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/](https://en.papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/)  
 
 ## TL;DR
 

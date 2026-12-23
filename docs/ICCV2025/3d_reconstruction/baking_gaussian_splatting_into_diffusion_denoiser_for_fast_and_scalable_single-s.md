@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 440d8ea46d20a407
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Baking Gaussian Splatting into Diffusion Denoiser for Fast and Scalable Single-stage Image-to-3D Generation and Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.14384](https://arxiv.org/abs/2411.14384)  
 **Code**: [https://caiyuanhao1998.github.io/project/DiffusionGS/](https://caiyuanhao1998.github.io/project/DiffusionGS/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Diffusion Models, Single-view 3D Generation, Scene Reconstruction, Mixed Training
+**Keywords**: 3D Gaussian Splatting, Diffusion Models, Single-view 3D Generation, Scene Reconstruction, Mixed Training  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/](https://en.papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/)  
 
 ## TL;DR
 

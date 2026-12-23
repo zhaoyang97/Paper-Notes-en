@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0eb71ab7ee65614a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/extending_fourier_neural_operators_for_modeling_parameterized_and_coupled_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/extending_fourier_neural_operators_for_modeling_parameterized_and_coupled_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extending Fourier Neural Operators for Modeling Parameterized and Coupled PDEs
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 0eb71ab7ee65614a
 **Code**: None  
 **Area**: Physical Sciences / Neural Operators / Parameterized PDEs  
 **Keywords**: Fourier Neural Operator, Parameterized PDE, Coupled Systems, Spectral Domain Coupling, Plasma Simulation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/extending_fourier_neural_operators_for_modeling_parameterized_and_coupled_pdes/](https://en.papernotes.org/ICLR2026/physics/extending_fourier_neural_operators_for_modeling_parameterized_and_coupled_pdes/)  
 
 ## TL;DR
 

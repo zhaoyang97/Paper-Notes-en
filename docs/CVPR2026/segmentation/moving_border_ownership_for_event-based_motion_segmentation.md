@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 355df7d810bedf84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moving Border Ownership for Event-based Motion Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hua_Moving_Border_Ownership_for_Event-based_Motion_Segmentation_CVPR_2026_paper.html)  
 **Area**: Segmentation  
-**Keywords**: Event Camera, Motion Segmentation, Border Ownership, Synthetic Data, Zero-shot Generalization
+**Keywords**: Event Camera, Motion Segmentation, Border Ownership, Synthetic Data, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/)  
 
 ## TL;DR
 This paper reformulates event-based motion segmentation as "moving border ownership" prediction—detecting motion boundaries while simultaneously determining which side of the boundary belongs to the foreground moving object. By training a lightweight time-surface + MobileNet + ConvLSTM network with perfect supervision from Blender synthetic data, the model achieves zero-shot transfer to four real-world datasets (EED / EVIMO1 / EVIMO2 / EMSMC), reaching event-domain SOTA and running in real-time at 200 FPS.

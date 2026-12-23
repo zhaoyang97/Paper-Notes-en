@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac50e15bf3004d74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphFlow: A Graph-Based Workflow Management for Efficient LLM-Agent Serving
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.22566](https://arxiv.org/abs/2605.22566)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Agent  
-**Keywords**: LLM Agent Serving, Workflow Graph, KV cache reuse, GNN Subgraph Generation, Topology-aware State Management
+**Keywords**: LLM Agent Serving, Workflow Graph, KV cache reuse, GNN Subgraph Generation, Topology-aware State Management  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/](https://en.papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/)  
 
 ## TL;DR
 GraphFlow unifies multiple agent workflows into a global operational DAG (wGraph). It uses GNN+MLP to generate task-adaptive subgraph workflows online and replaces traditional independent caching with a differential KV cache strategy ("Base KV + Sparse Prefix Residual + Path Pruning"). This achieves an average improvement of 4.95pp across five benchmarks while reducing KV memory to approximately 1/4.

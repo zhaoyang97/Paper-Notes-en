@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d44deb45bfc23845
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation Interventions Enable Lifelong Knowledge Memory Control in LLMs
 
 **Conference**: ACL2026  
 **arXiv**: [2511.20892](https://arxiv.org/abs/2511.20892)  
 **Code**: Not publicly available  
 **Area**: LLM Pretraining  
-**Keywords**: Knowledge Editing, Representation Intervention, Lifelong Memory Control, Router, Low-rank Subspace
+**Keywords**: Knowledge Editing, Representation Intervention, Lifelong Memory Control, Router, Low-rank Subspace  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/](https://en.papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/)  
 
 ## TL;DR
 This paper proposes RILKE, which transforms lifelong knowledge editing from "modifying model weights" to "applying low-rank interventions in the hidden representation space." Through robust training, query-adaptive routing, and shared subspace modules, RILKE maintains near-perfect editing success rates and strong generalization after 1,000 unstructured knowledge edits while significantly reducing storage overhead.

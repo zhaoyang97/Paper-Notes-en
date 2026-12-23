@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4f35d014c90f5b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffTrans: Differentiable Geometry-Materials Decomposition for Reconstructing Transparent Objects
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=H4VySIfvZE](https://openreview.net/forum?id=H4VySIfvZE)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Transparent object reconstruction, differentiable rendering, refractive index estimation, absorptive materials, multi-view reconstruction
+**Keywords**: Transparent object reconstruction, differentiable rendering, refractive index estimation, absorptive materials, multi-view reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/](https://en.papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/)  
 
 ## TL;DR
 DiffTrans targets transparent objects with complex topologies and internal absorption textures. It initializes geometry and environment light from multi-view images and masks, then jointly optimizes geometry, index of refraction (IoR), and absorption via a differentiable recursive mesh ray tracer, achieving superior geometric reconstruction and relighting performance in both synthetic and real-world scenes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aed3e935001c67df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stronger Normalization-Free Transformers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10938](https://arxiv.org/abs/2512.10938)  
 **Code**: Yes (Link provided in paper)  
 **Area**: Computational Biology
-**Keywords**: Normalization-Free Transformer, Pointwise Function, Derf, Normalization Layer Replacement, Generalization
+**Keywords**: Normalization-Free Transformer, Pointwise Function, Derf, Normalization Layer Replacement, Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/](https://en.papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/)  
 
 ## TL;DR
 Through a systematic analysis of four critical attributes (zero-centeredness, boundedness, center sensitivity, and monotonicity) required for pointwise functions to replace normalization layers, an exhaustive search identifies $\text{Derf}(x) = \text{erf}(\alpha x + s)$ as the optimal replacement. It consistently outperforms LayerNorm and DyT across multiple domains, including visual recognition, image generation, speech representation, and DNA sequence modeling, with performance gains primarily stemming from enhanced generalization rather than fitting capacity.

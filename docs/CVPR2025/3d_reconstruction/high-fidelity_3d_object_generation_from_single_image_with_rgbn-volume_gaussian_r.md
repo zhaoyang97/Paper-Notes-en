@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9a83b32059fab09a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-fidelity 3D Object Generation from Single Image with RGBN-Volume Gaussian Reconstruction Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01512](https://arxiv.org/abs/2504.01512)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-image 3D Reconstruction, 2D Gaussian Splatting, Hybrid Voxel-Gaussian, Normal Fusion, Cross-Volume Attention, Feed-forward 3D Generation
+**Keywords**: Single-image 3D Reconstruction, 2D Gaussian Splatting, Hybrid Voxel-Gaussian, Normal Fusion, Cross-Volume Attention, Feed-forward 3D Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/](https://en.papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/)  
 
 ## TL;DR
 

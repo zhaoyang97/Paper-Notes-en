@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21e8a03e0e1b00ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Recovery Guarantee for Sparse Neural Networks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 21e8a03e0e1b00ec
 **Code**: [https://github.com/voilalab/MLP-IHT](https://github.com/voilalab/MLP-IHT)  
 **Area**: Model Compression / Theory  
 **Keywords**: Sparse Neural Networks, Compressed Sensing, Iterative Hard Thresholding, Convex Reformulation, ReLU Networks  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/](https://en.papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/)  
 
 ## TL;DR
 The authors prove the first sparse recovery guarantee for ReLU neural networks: for two-layer scalar output networks with Gaussian randomly sampled training data, an Iterative Hard Thresholding (IHT) algorithm based on convex reformulation precisely recovers sparse network weights, with memory requirements growing only linearly with the number of non-zero weights.

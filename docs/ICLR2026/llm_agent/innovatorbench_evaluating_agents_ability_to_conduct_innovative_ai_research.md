@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dabb2ff69b1b8f2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # InnovatorBench: Evaluating Agents' Ability to Conduct Innovative AI Research
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=w8rZ2Jd6Jo](https://openreview.net/forum?id=w8rZ2Jd6Jo)  
 **Code**: https://github.com/GAIR-NLP/InnovatorBench  
 **Area**: Agent / Automated LLM Research / Benchmark  
-**Keywords**: AI Research Agents, End-to-end Benchmark, Long-horizon Execution, ResearchGym, ReAct
+**Keywords**: AI Research Agents, End-to-end Benchmark, Long-horizon Execution, ResearchGym, ReAct  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/](https://en.papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/)  
 
 ## TL;DR
 This paper introduces InnovatorBench—the first end-to-end benchmark (20 tasks) constructed from real papers and codebases, covering 6 categories of LLM research sub-problems such as data, loss, reward, and scaffolding. Accompanied by the ResearchGym environment, which supports distributed, asynchronous, and snapshot capabilities, the study evaluates frontier models like Claude-4, GPT-5, and GLM-4.5 using ReAct agents. The findings reveal that while these models can handle code-centric research tasks, they frequently fail in fragile algorithm design and long-horizon decision-making (due to impatience, poor resource management, and template-based reasoning).

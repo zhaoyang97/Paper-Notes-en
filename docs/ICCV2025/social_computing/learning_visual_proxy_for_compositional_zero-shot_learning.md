@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfe1d3fa84b43c80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/social_computing/learning_visual_proxy_for_compositional_zero-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/social_computing/learning_visual_proxy_for_compositional_zero-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Visual Proxy for Compositional Zero-Shot Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.13859](https://arxiv.org/abs/2501.13859)  
 **Code**: [codefish12-09/VP_CMJL](https://github.com/codefish12-09/VP_CMJL)  
 **Area**: Social Computing
-**Keywords**: Compositional Zero-Shot Learning, Visual Proxy, Cross-Modal Learning, CLIP, VLM
+**Keywords**: Compositional Zero-Shot Learning, Visual Proxy, Cross-Modal Learning, CLIP, VLM  
+**Web**: [https://en.papernotes.org/ICCV2025/social_computing/learning_visual_proxy_for_compositional_zero-shot_learning/](https://en.papernotes.org/ICCV2025/social_computing/learning_visual_proxy_for_compositional_zero-shot_learning/)  
 
 ## TL;DR
 

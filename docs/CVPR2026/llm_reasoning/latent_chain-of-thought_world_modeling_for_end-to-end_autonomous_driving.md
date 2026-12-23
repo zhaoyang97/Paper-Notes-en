@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8343b23c9960efc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Chain-of-Thought World Modeling for End-to-End Autonomous Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10226](https://arxiv.org/abs/2512.10226)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Latent Space Reasoning, Chain-of-Thought, World Model, End-to-End Driving, VLA Model
+**Keywords**: Latent Space Reasoning, Chain-of-Thought, World Model, End-to-End Driving, VLA Model  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/](https://en.papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 LCDrive proposes the Latent Chain-of-Thought (Latent CoT) framework, which replaces natural language CoT for reasoning with action proposal tokens and world model prediction tokens. Through cold-start and RL post-training, it achieves lower latency and superior trajectory quality for end-to-end autonomous driving.

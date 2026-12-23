@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0c29269ea179174
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/videorft_incentivizing_video_reasoning_capability_in_mllms_via_reinforced_fine-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/videorft_incentivizing_video_reasoning_capability_in_mllms_via_reinforced_fine-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoRFT: Incentivizing Video Reasoning Capability in MLLMs via Reinforced Fine-Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12434](https://arxiv.org/abs/2505.12434)  
 **Code**: [GitHub](https://github.com/QiWang98/VideoRFT)  
 **Area**: Multimodal VLM
-**Keywords**: video reasoning, reinforced fine-tuning, chain-of-thought, multimodal large language models, semantic consistency reward
+**Keywords**: video reasoning, reinforced fine-tuning, chain-of-thought, multimodal large language models, semantic consistency reward  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/videorft_incentivizing_video_reasoning_capability_in_mllms_via_reinforced_fine-t/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/videorft_incentivizing_video_reasoning_capability_in_mllms_via_reinforced_fine-t/)  
 
 ## TL;DR
 

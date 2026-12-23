@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d198c05b841b95e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChainMPQ: Interleaved Text-Image Reasoning Chains for Mitigating Relation Hallucinations
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=x5UMMVUfkO](https://openreview.net/forum?id=x5UMMVUfkO)  
 **Code**: [Project Page](https://yike-wu.github.io/chainmpq-project)  
 **Area**: Multimodal VLM / Hallucination Mitigation  
-**Keywords**: Relation Hallucination, LVLM, Interleaved Text-Image Reasoning Chains, Multi-perspective Problems, Attention Enhancement
+**Keywords**: Relation Hallucination, LVLM, Interleaved Text-Image Reasoning Chains, Multi-perspective Problems, Attention Enhancement  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/](https://en.papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/)  
 
 ## TL;DR
 ChainMPQ is a training-free reasoning framework that decomposes "Subject-Relation-Object" questions into five complementary sub-questions. These are fed sequentially to Large Vision-Language Models (LVLMs), passing textual answers and visual attention memory to subsequent steps to form an interleaved text-image reasoning chain, consistently reducing relation hallucinations across multiple LVLMs and benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c9aa1a7d20764f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReLaX: Reasoning with Latent Exploration for Large Reasoning Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ReLaX_Reasoning_with_Latent_Exploration_for_Large_Reasoning_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZhangShimin1/ReLaX  
 **Area**: LLM Reasoning  
-**Keywords**: RLVR, exploration-exploitation, Koopman operator, entropy collapse, latent space dynamics
+**Keywords**: RLVR, exploration-exploitation, Koopman operator, entropy collapse, latent space dynamics  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/](https://en.papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/)  
 
 ## TL;DR
 ReLaX abandons the practice of forcibly increasing token-level entropy to counteract entropy collapse in RLVR. Instead, it utilizes the Koopman operator to linearize the latent state dynamics of large reasoning models and introduces "Dynamic Spectral Divergence (DSD)" to quantify internal computational flexibility. By integrating DSD into the GRPO objective, it achieves new SOTA performance on 7 multimodal and 6 text-based reasoning benchmarks.

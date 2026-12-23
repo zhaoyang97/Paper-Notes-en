@@ -13,13 +13,17 @@ date: 2026-10-31
 content_hash: f5ea5bac36443a96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniToM: Benchmarking Theory of Mind in LLMs via Explicit Belief Modeling
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.26322](https://arxiv.org/abs/2605.26322)  
 **OpenReview**: [https://openreview.net/forum?id=wm4vgQFJmq](https://openreview.net/forum?id=wm4vgQFJmq)  
 **Area**: LLM Evaluation  
-**Keywords**: Theory of Mind, Explicit Belief Modeling, LLM Evaluation, Cognitive Reasoning, Recursive Belief Attribution
+**Keywords**: Theory of Mind, Explicit Belief Modeling, LLM Evaluation, Cognitive Reasoning, Recursive Belief Attribution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/)  
 
 ## TL;DR
 Addressing the inability of traditional endpoint QA to inspect latent mental-state representations, OmniToM introduces an explicit belief-structure modeling benchmark spanning 895 stories and 22,343 seven-dimensional labeled belief propositions, exposing a severe information-tracking bottleneck when LLMs convert narrative facts into actor-specific beliefs.

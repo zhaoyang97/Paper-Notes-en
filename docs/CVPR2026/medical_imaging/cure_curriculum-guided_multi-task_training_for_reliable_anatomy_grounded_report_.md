@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1a507ff6cf98ac24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/cure_curriculum-guided_multi-task_training_for_reliable_anatomy_grounded_report_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/cure_curriculum-guided_multi-task_training_for_reliable_anatomy_grounded_report_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1a507ff6cf98ac24
 **Code**: [Available](https://github.com/PabloMessina/CURE)  
 **Area**: Medical Imaging  
 **Keywords**: Curriculum Learning, Visual Grounding, Radiology Report Generation, Multi-task Learning, Hallucination Suppression  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/cure_curriculum-guided_multi-task_training_for_reliable_anatomy_grounded_report_/](https://en.papernotes.org/CVPR2026/medical_imaging/cure_curriculum-guided_multi-task_training_for_reliable_anatomy_grounded_report_/)  
 
 ## TL;DR
 

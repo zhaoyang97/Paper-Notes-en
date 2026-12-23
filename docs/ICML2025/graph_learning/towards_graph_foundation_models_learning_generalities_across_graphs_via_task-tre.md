@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cda46da037d76d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/towards_graph_foundation_models_learning_generalities_across_graphs_via_task-tre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/towards_graph_foundation_models_learning_generalities_across_graphs_via_task-tre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Graph Foundation Models: Learning Generalities Across Graphs via Task-Trees
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.16441](https://arxiv.org/abs/2412.16441)  
 **Code**: [GIT](https://github.com/Zehong-Wang/GIT)  
 **Area**: Graph Learning  
-**Keywords**: Graph Foundation Models, Task-Tree, Cross-Task Generalization, GNN Pre-training, Zero-Shot Learning
+**Keywords**: Graph Foundation Models, Task-Tree, Cross-Task Generalization, GNN Pre-training, Zero-Shot Learning  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/towards_graph_foundation_models_learning_generalities_across_graphs_via_task-tre/](https://en.papernotes.org/ICML2025/graph_learning/towards_graph_foundation_models_learning_generalities_across_graphs_via_task-tre/)  
 
 ## TL;DR
 

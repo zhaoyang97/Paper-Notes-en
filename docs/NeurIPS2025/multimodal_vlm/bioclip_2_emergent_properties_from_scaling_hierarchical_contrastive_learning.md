@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b76d9d397f301d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioCLIP 2: Emergent Properties from Scaling Hierarchical Contrastive Learning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23883](https://arxiv.org/abs/2505.23883)  
 **Code**: To be confirmed  
 **Area**: Biological Vision / Multimodal
-**Keywords**: Biological taxonomy, hierarchical contrastive learning, emergent properties, species recognition, TreeOfLife
+**Keywords**: Biological taxonomy, hierarchical contrastive learning, emergent properties, species recognition, TreeOfLife  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/)  
 
 ## TL;DR
 BioCLIP 2 trains a ViT-L on TreeOfLife-200M (214M images across 952K species) using hierarchical contrastive learning, achieving an 18% improvement over BioCLIP in zero-shot species recognition. The work further uncovers emergent properties arising from scale: embeddings automatically encode ecological relationships (e.g., Darwin's finches arranged by beak size), and intra-species variation is orthogonal to inter-species variation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b16103d437e3afdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # SubspaceAD: Training-Free Few-Shot Anomaly Detection via Subspace Modeling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23013](https://arxiv.org/abs/2602.23013)  
 **Code**: [https://github.com/CLendering/SubspaceAD](https://github.com/CLendering/SubspaceAD)  
 **Area**: Object Detection  
-**Keywords**: Few-shot Anomaly Detection, PCA, DINOv2, Training-free, Subspace Modeling
+**Keywords**: Few-shot Anomaly Detection, PCA, DINOv2, Training-free, Subspace Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/](https://en.papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/)  
 
 ## TL;DR
 

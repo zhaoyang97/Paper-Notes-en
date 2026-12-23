@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe5d3bbb3a4cca88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoIR: A Comprehensive Benchmark for Code Information Retrieval Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.02883](https://arxiv.org/abs/2407.02883)  
 **Code**: [https://github.com/CoIR-team/coir](https://github.com/CoIR-team/coir)  
 **Area**: Information Retrieval  
-**Keywords**: Code Retrieval, Information Retrieval Benchmark, Embedding Models, Multilingual Programming, Code Understanding
+**Keywords**: Code Retrieval, Information Retrieval Benchmark, Embedding Models, Multilingual Programming, Code Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/](https://en.papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/)  
 
 ## TL;DR
 

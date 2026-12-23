@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a754f00bcd54f363
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/realistic_face_reconstruction_from_facial_embeddings_via_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/realistic_face_reconstruction_from_facial_embeddings_via_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Realistic Face Reconstruction from Facial Embeddings via Diffusion Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.13168](https://arxiv.org/abs/2602.13168)  
 **Code**: N/A  
 **Area**: Image Generation
-**Keywords**: Face Reconstruction, Facial Embeddings, Privacy Attack, Kolmogorov-Arnold Network, Diffusion Models
+**Keywords**: Face Reconstruction, Facial Embeddings, Privacy Attack, Kolmogorov-Arnold Network, Diffusion Models  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/realistic_face_reconstruction_from_facial_embeddings_via_diffusion_models/](https://en.papernotes.org/AAAI2026/image_generation/realistic_face_reconstruction_from_facial_embeddings_via_diffusion_models/)  
 
 ## TL;DR
 

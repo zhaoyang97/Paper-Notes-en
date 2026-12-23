@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a8188f9ff31b6ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/) for clean math rendering, diagrams, and cross-venue search.
+
 # BanStereoSet: A Dataset to Measure Stereotypical Social Biases in LLMs for Bangla
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.11638](https://arxiv.org/abs/2409.11638)  
 **Code**: [https://github.com/kamruzzaman15/BanStereoSet](https://github.com/kamruzzaman15/BanStereoSet)  
 **Area**: Social Computing  
-**Keywords**: Bias Detection, Bangla, Stereotypes, Multilingual LLMs, Bias Benchmark
+**Keywords**: Bias Detection, Bangla, Stereotypes, Multilingual LLMs, Bias Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/](https://en.papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/)  
 
 ## TL;DR
 This paper introduces BanStereoSet, a Bangla stereotypical bias dataset comprising 1,194 fill-in-the-blank instances covering 9 bias categories (including race, gender, religion, profession, physical appearance, age, caste, and region). It evaluates social biases in multilingual LLMs for Bangla, revealing that GPT-4o exhibits the highest bias while Mistral displays the lowest.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b249a4cd8ab30afb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Generative Policies with Q-Learning: A Reformulation of MeanFlow
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13035](https://arxiv.org/abs/2511.13035)  
 **Code**: [https://github.com/HiccupRL/MeanFlowQL](https://github.com/HiccupRL/MeanFlowQL)  
 **Area**: Reinforcement Learning / Offline RL
-**Keywords**: Offline reinforcement learning, generative policy, MeanFlow, one-step sampling, Q-learning
+**Keywords**: Offline reinforcement learning, generative policy, MeanFlow, one-step sampling, Q-learning  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/](https://en.papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/)  
 
 ## TL;DR
 This paper reformulates MeanFlow from visual generation into a generative policy for offline RL. It proposes a residual-form direct noise-to-action mapping that achieves expressive one-step sampling and enables stable joint optimization with a Q-function in a single training stage, achieving strong performance across 73 tasks on OGBench and D4RL.

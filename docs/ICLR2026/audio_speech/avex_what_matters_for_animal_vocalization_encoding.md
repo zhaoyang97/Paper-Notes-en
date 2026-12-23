@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d02b27afc5cf9fb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVEX: What Matters for Animal Vocalization Encoding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d02b27afc5cf9fb0
 **Code**: [https://github.com/earthspecies/avex](https://github.com/earthspecies/avex)  
 **Area**: Audio and Speech / Bioacoustic Representation Learning  
 **Keywords**: Bioacoustics, animal vocalization, self-supervised pre-training, supervised post-training, general audio encoder, cross-species generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/](https://en.papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/)  
 
 ## TL;DR
 This is a large-scale empirical study: the authors systematically disassemble "what matters most in training a generalizable bioacoustic encoder." The conclusion is that a **two-stage recipe—self-supervised pre-training on a mixture of diverse bioacoustic and general audio data, followed by supervised post-training**—is the most effective for both in-distribution and out-of-distribution performance. This approach achieves new SOTA across 26 datasets and four task categories.

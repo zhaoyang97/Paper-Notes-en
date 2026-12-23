@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a8bc85e2af7e498f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Neural Distance Fields for Learning Human Motion Priors
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a8bc85e2af7e498f
 **Code**: To be open-sourced (authors promise release after publication)  
 **Area**: 3D Human Motion / Human Understanding  
 **Keywords**: Human motion priors, neural distance fields, Riemannian manifolds, second-order dynamics, test-time optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/](https://en.papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/)  
 
 ## TL;DR
 This paper proposes NRMF (Neural Riemannian Motion Fields), which models the third-order dynamics of human motion—"pose, velocity, and acceleration"—as the zero-level sets of three conditional neural distance fields. Equipped with a geometric projection algorithm and a geometric integrator, this single unconditional prior robustly handles tasks such as denoising, in-betweening, monocular fitting, and generation. It outperforms VAE and diffusion-based priors on benchmarks like AMASS, 3DPW, and PROX.

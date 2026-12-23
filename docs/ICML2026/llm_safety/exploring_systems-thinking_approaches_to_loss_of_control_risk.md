@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6ffd47132a50bb1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Systems-Thinking Approaches to Loss of Control Risk
 
 **Conference**: ICML2026  
 **arXiv**: [2606.13474](https://arxiv.org/abs/2606.13474)  
 **Code**: None (Analysis/Position Paper)  
 **Area**: Safety  
-**Keywords**: Loss of Control (LoC), Systems Safety, STPA, FRAM, STECA, Frontier AI Internal Deployment
+**Keywords**: Loss of Control (LoC), Systems Safety, STPA, FRAM, STECA, Frontier AI Internal Deployment  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/](https://en.papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/)  
 
 ## TL;DR
 This is a position/analysis paper: the authors argue that "Loss of Control (LoC)" in frontier AI should not be evaluated solely at the model level but treated as a control problem within a sociotechnical system. They adapt three mature systems safety methods from industries like aviation and nuclear power (STECA, STPA, FRAM) to the general scenario of "internal deployment of coding agents in frontier labs." These methods reveal governance gaps invisible to model-level evaluations, failures caused by control latency, and the incremental erosion of safety controls by daily operational fluctuations. Consequently, they propose a tripartite approach: "Model Evaluation + Systems-level Hazard Analysis + Operational Assurance."

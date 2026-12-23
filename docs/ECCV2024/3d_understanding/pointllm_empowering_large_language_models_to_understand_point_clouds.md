@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ea2aa8527c1573c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointLLM: Empowering Large Language Models to Understand Point Clouds
 
 **Conference**: ECCV2024  
 **arXiv**: [2308.16911](https://arxiv.org/abs/2308.16911)  
 **Code**: [https://github.com/OpenRobotLab/PointLLM](https://github.com/OpenRobotLab/PointLLM)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Understanding, Multimodal LLM, 3D Object Description, Instruction Tuning, LLaMA
+**Keywords**: Point Cloud Understanding, Multimodal LLM, 3D Object Description, Instruction Tuning, LLaMA  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/](https://en.papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/)  
 
 ## TL;DR
 PointLLM connects a point cloud encoder (Point-BERT) to the LLaMA large language model via an MLP projection layer. Utilizing 730K instruction-following data (660K brief descriptions + 70K complex instructions) for two-stage training, it achieves a generative accuracy of 53.4% on 3D object classification (surpassing LLaVA-13B's 44.2%) and a human evaluation win rate of 55% over human annotations in object description tasks.

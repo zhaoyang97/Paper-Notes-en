@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bd7ef09c214f0e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/deig_detail-enhanced_instance_generation_with_fine-grained_semantic_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/deig_detail-enhanced_instance_generation_with_fine-grained_semantic_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEIG: Detail-Enhanced Instance Generation with Fine-Grained Semantic Control
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.18282](https://arxiv.org/abs/2602.18282)  
 **Code**: [dushy5/DEIG](https://github.com/dushy5/DEIG)  
 **Area**: Multimodal VLM
-**Keywords**: Multi-Instance Generation, Fine-Grained Semantic Control, Diffusion Models, Attribute Binding, Masked Attention
+**Keywords**: Multi-Instance Generation, Fine-Grained Semantic Control, Diffusion Models, Attribute Binding, Masked Attention  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/deig_detail-enhanced_instance_generation_with_fine-grained_semantic_control/](https://en.papernotes.org/AAAI2026/multimodal_vlm/deig_detail-enhanced_instance_generation_with_fine-grained_semantic_control/)  
 
 ## TL;DR
 

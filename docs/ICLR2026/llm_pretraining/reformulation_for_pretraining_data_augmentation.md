@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8ed27f6721a39dfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reformulation for Pretraining Data Augmentation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8ed27f6721a39dfd
 **Code**: Dataset open-sourced at [ByteDance-Seed/mga-fineweb-edu](https://huggingface.co/datasets/ByteDance-Seed/mga-fineweb-edu)  
 **Area**: LLM Pre-training / Data Synthesis  
 **Keywords**: Data Augmentation, Pre-training Corpus, Genre-Audience reformulation, Synthetic Data, Data Reuse Bottleneck  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/](https://en.papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/)  
 
 ## TL;DR
 To address the scarcity of high-quality pre-training corpora and the performance degradation caused by repeating data, this paper proposes **MGA (Massive Genre-Audience reformulation)**. Utilizing a lightweight 3.3B MoE model, MGA adaptively generates multiple "Genre-Audience" pairs for each original document to rewrite it into five distinct gaya versions while maintaining factual consistency. This expands 195B high-quality tokens into 770B synthetic tokens (a 3.9× expansion), achieving superior N/D bidirectional scaling compared to "data repetition / upsampling" across models ranging from 134M to 13B parameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6690d45cb0b8bb1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/diffusion_probe_generated_image_result_prediction_using_cnn_probes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/diffusion_probe_generated_image_result_prediction_using_cnn_probes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Probe: Generated Image Result Prediction Using CNN Probes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23783](https://arxiv.org/abs/2602.23783)  
 **Code**: None  
 **Area**: Diffusion Models / Image Quality Prediction  
-**Keywords**: Diffusion models, Probes, Cross-attention, Early quality prediction, Generation acceleration
+**Keywords**: Diffusion models, Probes, Cross-attention, Early quality prediction, Generation acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/diffusion_probe_generated_image_result_prediction_using_cnn_probes/](https://en.papernotes.org/CVPR2026/image_generation/diffusion_probe_generated_image_result_prediction_using_cnn_probes/)  
 
 ## TL;DR
 

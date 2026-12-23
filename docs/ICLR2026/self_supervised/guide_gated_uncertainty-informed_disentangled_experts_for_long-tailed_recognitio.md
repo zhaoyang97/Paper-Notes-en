@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb5a29b393c31a6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUIDE: Gated Uncertainty-Informed Disentangled Experts for Long-tailed Recognition
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jY21fwcrjr](https://openreview.net/forum?id=jY21fwcrjr)  
 **Code**: To be confirmed  
 **Area**: Long-tailed Recognition / Multi-expert Representation Learning  
-**Keywords**: Long-tailed recognition, Multi-expert models, Uncertainty decomposition, Meta-learning, Representation disentanglement
+**Keywords**: Long-tailed recognition, Multi-expert models, Uncertainty decomposition, Meta-learning, Representation disentanglement  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/](https://en.papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/)  
 
 ## TL;DR
 GUIDE systematically dismantles the three-level "representation-decision-optimization" entanglement prevalent in multi-expert long-tailed recognition. It employs competitive specialization to force experts to learn distinct features, utilizes epistemic/aleatoric uncertainty decomposition to diagnose difficult samples for targeted refinement, and implements dual-time-scale updates to isolate the optimization of the main task from the meta-strategy, setting new SOTA results across five long-tailed benchmarks.

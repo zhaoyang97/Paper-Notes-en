@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1e55c186fd49ee29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # TEN-DM: Topology-Enhanced Diffusion Model for Spatio-Temporal Event Prediction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1e55c186fd49ee29
 **Code**: https://github.com/yl3564/TEN-DM  
 **Area**: Time Series / Graph Learning / Spatio-Temporal Point Processes  
 **Keywords**: Spatio-temporal point processes, Diffusion models, zigzag persistence, Graph neural networks, Event prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/](https://en.papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/)  
 
 ## TL;DR
 TEN-DM transforms spatio-temporal point processes (STPP) simultaneously into multi-semantic event graphs and multi-scale temporal sequence images. It utilizes graph representations, zigzag topological features, and temporal query attention to jointly condition the diffusion denoising process, enabling more accurate prediction of the time intervals and spatial locations of future events.

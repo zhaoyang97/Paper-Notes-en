@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fba6c7a407095e8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rotary Position Embedding for Vision Transformer
 
 **Conference**: ECCV 2024  
@@ -23,6 +26,7 @@ content_hash: fba6c7a407095e8e
 **Code**: [https://github.com/naver-ai/rope-vit](https://github.com/naver-ai/rope-vit)  
 **Area**: Image Segmentation  
 **Keywords**: RoPE, Position Encoding, Vision Transformer, Resolution Extrapolation, 2D Rotary Position Embedding  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/](https://en.papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/)  
 
 ## TL;DR
 This work systematically investigates the application of RoPE (Rotary Position Embedding) from 1D language models to 2D vision tasks. It proposes RoPE-Mixed (mixed learnable frequencies) to replace the conventional Axial frequency allocation. This approach achieves significant resolution extrapolation performance gains on ViT and Swin Transformer, yielding consistent improvements in ImageNet classification, COCO detection, and ADE20k segmentation.

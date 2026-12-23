@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfb40213042e569a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/addressing_exacerbated_attention_sink_for_source-free_cross-domain_few-shot_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/addressing_exacerbated_attention_sink_for_source-free_cross-domain_few-shot_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Exacerbated Attention Sink for Source-Free Cross-Domain Few-Shot Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.25799](https://arxiv.org/abs/2605.25799)  
 **Code**: https://github.com/shuaiyi308/TIR (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Cross-domain Few-shot, attention sink, CLIP Fine-tuning, token reweighting, source-free
+**Keywords**: Cross-domain Few-shot, attention sink, CLIP Fine-tuning, token reweighting, source-free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/addressing_exacerbated_attention_sink_for_source-free_cross-domain_few-shot_lear/](https://en.papernotes.org/CVPR2026/multimodal_vlm/addressing_exacerbated_attention_sink_for_source-free_cross-domain_few-shot_lear/)  
 
 ## TL;DR
 The authors observe that in source-free cross-domain few-shot learning (CDFSL) scenarios, standard few-shot fine-tuning on the target domain **significantly exacerbates the attention sink of CLIP**. The model concentrates attention on "simple tokens" that are inherently associated with all classes, leading to a loss of inter-class discriminability. To address this, TIR (Token Importance Recalibration) is proposed. It linearly reweights tokens between deep layers of the CLIP vision encoder based on their "cross-class activation" (Sum score). This suppresses sink tokens and amplifies discriminative tokens, achieving new SOTA results across four CDFSL benchmarks.

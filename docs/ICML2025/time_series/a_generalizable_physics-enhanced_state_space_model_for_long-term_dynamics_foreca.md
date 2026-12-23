@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 177fd50bf9317b2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/a_generalizable_physics-enhanced_state_space_model_for_long-term_dynamics_foreca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/a_generalizable_physics-enhanced_state_space_model_for_long-term_dynamics_foreca/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Generalizable Physics-Enhanced State Space Model for Long-Term Dynamics Forecasting in Complex Environments
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.10792](https://arxiv.org/abs/2507.10792)  
 **Code**: [GitHub](https://github.com/511205787/Phy_SSM-ICML2025)  
 **Area**: Human Understanding  
-**Keywords**: State Space Models, Partial Physical Knowledge, Long-term Dynamics Forecasting, Irregular Sampling, Physics-Enhanced Machine Learning
+**Keywords**: State Space Models, Partial Physical Knowledge, Long-term Dynamics Forecasting, Irregular Sampling, Physics-Enhanced Machine Learning  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/a_generalizable_physics-enhanced_state_space_model_for_long-term_dynamics_foreca/](https://en.papernotes.org/ICML2025/time_series/a_generalizable_physics-enhanced_state_space_model_for_long-term_dynamics_foreca/)  
 
 ## TL;DR
 

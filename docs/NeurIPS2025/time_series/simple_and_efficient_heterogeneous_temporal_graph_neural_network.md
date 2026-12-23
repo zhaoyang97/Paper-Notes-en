@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 175c1a69b7a277ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/simple_and_efficient_heterogeneous_temporal_graph_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/simple_and_efficient_heterogeneous_temporal_graph_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simple and Efficient Heterogeneous Temporal Graph Neural Network
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18467](https://arxiv.org/abs/2510.18467)  
 **Code**: Not available  
 **Area**: Time Series
-**Keywords**: Heterogeneous temporal graph, graph neural network, dynamic attention, LLM augmentation, spatiotemporal modeling
+**Keywords**: Heterogeneous temporal graph, graph neural network, dynamic attention, LLM augmentation, spatiotemporal modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/simple_and_efficient_heterogeneous_temporal_graph_neural_network/](https://en.papernotes.org/NeurIPS2025/time_series/simple_and_efficient_heterogeneous_temporal_graph_neural_network/)  
 
 ## TL;DR
 

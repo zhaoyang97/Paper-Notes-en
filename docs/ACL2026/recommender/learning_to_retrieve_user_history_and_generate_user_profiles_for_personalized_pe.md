@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a00382c9bfda0189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Retrieve User History and Generate User Profiles for Personalized Persuasiveness Prediction
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.05654](https://arxiv.org/abs/2601.05654)  
 **Code**: [GitHub](https://github.com/holi-lab/ReCAP)  
 **Area**: Personalized Recommendation and User Modeling  
-**Keywords**: Persuasiveness Prediction, User Profile, Retrieval-Augmented, DPO Training, Personalization
+**Keywords**: Persuasiveness Prediction, User Profile, Retrieval-Augmented, DPO Training, Personalization  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/](https://en.papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/)  
 
 ## TL;DR
 

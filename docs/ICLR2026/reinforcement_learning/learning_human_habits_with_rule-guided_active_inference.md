@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1601b1668070cfef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Human Habits with Rule-Guided Active Inference
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1601b1668070cfef
 **Code**: [https://github.com/GongZhiren/human-action-active-inference](https://github.com/GongZhiren/human-action-active-inference)  
 **Area**: Active Inference / Sequential Decision Making / Neuro-Symbolic / Human Behavior Modeling  
 **Keywords**: Active Inference, Free Energy, Habit Learning, Symbolic Rules, Wake-Sleep, Neuro-Symbolic  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/)  
 
 ## TL;DR
 This work extends active inference (AIF) into a "habit-forming" framework: it employs a bio-inspired wake–sleep algorithm to jointly learn world models and symbolic rules under a unified free energy objective. This allows agents to react instantaneously using high-confidence rules in familiar contexts while falling back to EFE planning in novel scenarios, resulting in more accurate and faster human behavior prediction and interpretable "habits."

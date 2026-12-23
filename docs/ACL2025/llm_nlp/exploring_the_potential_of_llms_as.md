@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23fb164623ac8fd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/exploring_the_potential_of_llms_as/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/exploring_the_potential_of_llms_as/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiCUPID: Exploring the Potential of LLMs as Personalized Assistants
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01262](https://arxiv.org/abs/2506.01262)  
 **Code**: [GitHub](https://github.com/12kimih/HiCUPID)  
 **Area**: NLP / Personalized Assistants  
-**Keywords**: Personalized assistant, benchmark, long context, user profile, automatic evaluation
+**Keywords**: Personalized assistant, benchmark, long context, user profile, automatic evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/exploring_the_potential_of_llms_as/](https://en.papernotes.org/ACL2025/llm_nlp/exploring_the_potential_of_llms_as/)  
 
 ## TL;DR
 

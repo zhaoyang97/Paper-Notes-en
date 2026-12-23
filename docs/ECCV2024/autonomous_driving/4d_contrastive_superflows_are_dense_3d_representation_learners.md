@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0f556dcbc92e24db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4D Contrastive Superflows are Dense 3D Representation Learners
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 0f556dcbc92e24db
 **Code**: [https://github.com/Xiangxu-0103/SuperFlow](https://github.com/Xiangxu-0103/SuperFlow)  
 **Area**: 3D Vision / Self-Supervised Pre-training / Autonomous Driving  
 **Keywords**: LiDAR semantic segmentation, 3D representation learning, contrastive learning, spatiotemporal consistency, cross-sensor distillation  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/](https://en.papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/)  
 
 ## TL;DR
 The SuperFlow framework is proposed, which establishes 4D pre-training objectives using continuous LiDAR-camera pairs through three modules: view consistency alignment, dense-sparse consistency regularization, and flow-based spatiotemporal contrastive learning. It comprehensively outperforms prior image-to-LiDAR pre-training methods across 11 heterogeneous LiDAR datasets.

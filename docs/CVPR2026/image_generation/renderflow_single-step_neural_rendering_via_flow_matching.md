@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c01eb1cf4fb049c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # RenderFlow: Single-Step Neural Rendering via Flow Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.06928](https://arxiv.org/abs/2601.06928)  
 **Code**: None (Disney Research internal project)  
 **Area**: Diffusion Models / Image Generation / 3D Vision  
-**Keywords**: Neural Rendering, Flow Matching, Single-step Inference, G-buffer, Keyframe Guidance
+**Keywords**: Neural Rendering, Flow Matching, Single-step Inference, G-buffer, Keyframe Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/](https://en.papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/)  
 
 ## TL;DR
 The authors propose RenderFlow, which reformulates neural rendering as a single-step conditional flow matching problem from albedo to full-light images. Utilizing G-buffer as a condition and a pre-trained video DiT as the backbone, the method achieves deterministic rendering over 10 times faster than diffusion-based methods (~0.19s/frame). Optional sparse keyframe guidance further improves physical accuracy, while inverse rendering is supported via a frozen backbone and lightweight adapters.

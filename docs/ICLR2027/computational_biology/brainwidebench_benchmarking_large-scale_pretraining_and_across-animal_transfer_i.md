@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 24ae2f1f44fd4201
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # BrainWideBench: Benchmarking large-scale pretraining and across-animal transfer in multi-region neural recordings
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.22064](https://arxiv.org/abs/2609.22064)  
 **OpenReview**: [https://openreview.net/forum?id=n4jJegAcQz](https://openreview.net/forum?id=n4jJegAcQz)  
 **Area**: Computational Biology  
-**Keywords**: neural foundation models, across-animal transfer, multi-region electrophysiology, neural decoding, benchmark
+**Keywords**: neural foundation models, across-animal transfer, multi-region electrophysiology, neural decoding, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/](https://en.papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/)  
 
 ## TL;DR
 Built on over 600 hours of single-spike recordings across 276 brain regions and 139 mice from the IBL Brainwide Map, BrainWideBench establishes a unified across-animal transfer benchmark spanning behavior decoding, neural activity prediction, and zero-shot brain region classification, revealing that pretraining beats single-session baselines yet no current method generalizes uniformly across all three axes.

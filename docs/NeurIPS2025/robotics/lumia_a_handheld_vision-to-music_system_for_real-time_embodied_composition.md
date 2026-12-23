@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 433cc61e1680322d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # LUMIA: A Handheld Vision-to-Music System for Real-Time, Embodied Composition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.17228](https://arxiv.org/abs/2512.17228)  
 **Code**: [https://github.com/KidaGSD/LLOv2](https://github.com/KidaGSD/LLOv2)  
 **Area**: Audio & Speech
-**Keywords**: vision-to-music, real-time composition, human-AI co-creation, embodied interaction, multimodal generation
+**Keywords**: vision-to-music, real-time composition, human-AI co-creation, embodied interaction, multimodal generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/](https://en.papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/)  
 
 ## TL;DR
 This paper presents Lumia — a handheld camera-shaped device that analyzes captured frames via GPT-4 Vision to generate structured prompts, which are then fed to Stable Audio to synthesize loopable music segments, enabling a real-time, embodied improvisation workflow from visual input to music.

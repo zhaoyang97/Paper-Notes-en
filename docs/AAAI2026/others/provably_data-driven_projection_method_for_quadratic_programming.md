@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f0be15879d9dce93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/provably_data-driven_projection_method_for_quadratic_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/provably_data-driven_projection_method_for_quadratic_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Data-Driven Projection Method for Quadratic Programming
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.04524](https://arxiv.org/abs/2509.04524)  
 **Code**: None  
 **Area**: Other
-**Keywords**: quadratic programming, projection method, generalization guarantee, pseudo-dimension, data-driven optimization
+**Keywords**: quadratic programming, projection method, generalization guarantee, pseudo-dimension, data-driven optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/others/provably_data-driven_projection_method_for_quadratic_programming/](https://en.papernotes.org/AAAI2026/others/provably_data-driven_projection_method_for_quadratic_programming/)  
 
 ## TL;DR
 

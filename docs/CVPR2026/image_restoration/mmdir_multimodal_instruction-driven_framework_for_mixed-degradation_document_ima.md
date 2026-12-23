@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66ace7824e957382
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMDIR: Multimodal Instruction-Driven Framework for Mixed-Degradation Document Image Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MMDIR_Multimodal_Instruction-Driven_Framework_for_Mixed-Degradation_Document_Image_Restoration_CVPR_2026_paper.html)  
 **Code**: https://github.com/xiaomore/MMDIR  
 **Area**: Image Restoration / Document Image Restoration  
-**Keywords**: Document Image Restoration, Mixed Degradation, Instruction-Driven, Multimodal Large Language Model, Degradation Identification
+**Keywords**: Document Image Restoration, Mixed Degradation, Instruction-Driven, Multimodal Large Language Model, Degradation Identification  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/](https://en.papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/)  
 
 ## TL;DR
 MMDIR integrates the process of "inquiring the model via text instructions about the presence/types of degradations in a document image" into the restoration pipeline. A degraded document image is paired with a text instruction; after joint processing by a vision encoder and an LLM, the LLM first outputs a diagnostic text identifying the existing degradations. These semantic features then guide the vision decoder for targeted restoration. This allows for the unified handling of four types of **mixed and uncertain** degradations—blur, shadow, text watermark, and seal—without relying on degradation priors or training separate models for each type.

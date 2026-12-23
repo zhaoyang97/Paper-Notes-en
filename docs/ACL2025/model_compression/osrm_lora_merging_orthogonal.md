@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bef81cd05e42824
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/osrm_lora_merging_orthogonal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/osrm_lora_merging_orthogonal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unraveling LoRA Interference: Orthogonal Subspaces for Robust Model Merging
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22934](https://arxiv.org/abs/2505.22934)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: LoRA merging, model merging, orthogonal subspace, parameter-data interaction, task interference
+**Keywords**: LoRA merging, model merging, orthogonal subspace, parameter-data interaction, task interference  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/osrm_lora_merging_orthogonal/](https://en.papernotes.org/ACL2025/model_compression/osrm_lora_merging_orthogonal/)  
 
 ## TL;DR
 OSRM identifies that the failure of LoRA model merging stems from interaction interference between parameters and data distributions (rather than merely parameter conflicts). It proposes initializing the LoRA A matrix prior to fine-tuning via eigenvalue decomposition of the data covariance matrix, making its subspace orthogonal to the data distributions of other tasks. This minimizes cross-task interference during merging, significantly improving merging performance across 8 datasets and 5 models.

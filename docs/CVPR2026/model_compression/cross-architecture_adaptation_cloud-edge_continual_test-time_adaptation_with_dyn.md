@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f06e6a948bc19fc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/cross-architecture_adaptation_cloud-edge_continual_test-time_adaptation_with_dyn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/cross-architecture_adaptation_cloud-edge_continual_test-time_adaptation_with_dyn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Architecture Adaptation: Cloud-Edge Continual Test-Time Adaptation with Dynamic Sampling and Heterogeneous Distillation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Cross-Architecture_Adaptation_Cloud-Edge_Continual_Test-Time_Adaptation_with_Dynamic_Sampling_and_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Model Compression / Cloud-Edge Synergy / Continual Test-Time Adaptation  
-**Keywords**: Continual Test-Time Adaptation, Cloud-Edge Synergy, Heterogeneous Knowledge Distillation, Cross-Domain Detection, Dynamic Sampling
+**Keywords**: Continual Test-Time Adaptation, Cloud-Edge Synergy, Heterogeneous Knowledge Distillation, Cross-Domain Detection, Dynamic Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/cross-architecture_adaptation_cloud-edge_continual_test-time_adaptation_with_dyn/](https://en.papernotes.org/CVPR2026/model_compression/cross-architecture_adaptation_cloud-edge_continual_test-time_adaptation_with_dyn/)  
 
 ## TL;DR
 Addressing the constraints of existing cloud-edge Continual Test-Time Adaptation (CTTA) which default to isomorphic CNNs, CAA enables the cloud to run a large ViT teacher while the edge runs a lightweight CNN student. Through a mechanism of "selective sample uploading via communication budget + cross-architecture heterogeneous distillation," it achieves heterogeneous synergistic adaptation, setting a new SOTA on ImageNet-C severity-5 with 41.2% mean accuracy while uploading the minimum number of samples.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f96fa1ecb41f9b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DP-Fusion: Token-Level Differentially Private Inference for Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WLK37mn0El](https://openreview.net/forum?id=WLK37mn0El)  
 **Code**: Yes (GitHub repository + PyPI package + Online deployment app, mentioned in the paper but specific URLs not listed)  
 **Area**: LLM Security / Differentially Private Inference  
-**Keywords**: Differentially Private Inference, token-level privacy, document sanitization, Rényi divergence, distribution mixing
+**Keywords**: Differentially Private Inference, token-level privacy, document sanitization, Rényi divergence, distribution mixing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/)  
 
 ## TL;DR
 DP-Fusion provides provable token-level differential privacy for each generated token during LLM inference. It splits the context into a "public version" and multiple "private versions" that reveal sensitive information group by group for separate forward passes. It then uses binary search to find a mixing weight $\lambda$ such that the Rényi divergence between the mixed distribution and the public distribution is constrained within a privacy budget. This approach ensures privacy while achieving perplexity 6x lower than comparable DPI methods when rewriting documents containing PII.

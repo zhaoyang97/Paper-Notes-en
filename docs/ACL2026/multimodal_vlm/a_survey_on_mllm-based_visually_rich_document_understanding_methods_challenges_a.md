@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21c6238919ed217c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/a_survey_on_mllm-based_visually_rich_document_understanding_methods_challenges_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/a_survey_on_mllm-based_visually_rich_document_understanding_methods_challenges_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey on MLLM-based Visually Rich Document Understanding: Methods, Challenges, and Emerging Trends
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2507.09861](https://arxiv.org/abs/2507.09861)  
 **Code**: None  
 **Area**: Document Understanding / Multimodal LLM  
-**Keywords**: Visually Rich Document Understanding, Multimodal Large Language Models, OCR-free, Document Information Extraction, Retrieval-Augmented Generation
+**Keywords**: Visually Rich Document Understanding, Multimodal Large Language Models, OCR-free, Document Information Extraction, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/a_survey_on_mllm-based_visually_rich_document_understanding_methods_challenges_a/](https://en.papernotes.org/ACL2026/multimodal_vlm/a_survey_on_mllm-based_visually_rich_document_understanding_methods_challenges_a/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 73db46a47157b100
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-time scaling of diffusions with flow maps
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.22688](https://arxiv.org/abs/2511.22688)  
 **Code**: [https://flow-map-trajectory-tilting.github.io/](https://flow-map-trajectory-tilting.github.io/)  
 **Area**: VLM Reasoning  
-**Keywords**: diffusion models, flow maps, test-time scaling, reward guidance, vision-language models
+**Keywords**: diffusion models, flow maps, test-time scaling, reward guidance, vision-language models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/)  
 
 ## TL;DR
 This paper introduces Flow Map Trajectory Tilting (FMTT), an inference-time adaptation framework that leverages flow maps for accurate look-ahead terminal reward evaluation and gradients, collapsing Jarzynski importance weights into an elegant formula and significantly outperforming standard diffusion test-time guidance across geometric and vision-language model rewards.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03c4684a4758edd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # NiuTrans.LMT: Toward Inclusive and Scalable Multilingual Machine Translation with LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.07003](https://arxiv.org/abs/2511.07003)  
 **Code**: <https://github.com/NiuTrans/LMT>  
 **Area**: Machine Translation / Multilingual / LLM Adaptation  
-**Keywords**: Multilingual Machine Translation, Directional Degeneration, Strategic Downsampling, Parallel Multilingual Prompting, GRPO
+**Keywords**: Multilingual Machine Translation, Directional Degeneration, Strategic Downsampling, Parallel Multilingual Prompting, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/](https://en.papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/)  
 
 ## TL;DR
 This paper introduces NiuTrans.LMT, an open-source LLM machine translation suite covering 60 languages and 234 Chinese-English dual-centric translation directions across four scales (0.6B/1.7B/4B/8B). It identifies that multi-way parallel data causes X→Zh/En directional degeneration in symmetric SFT and restores quality to the level of strong open-source MMT systems using Strategic Downsampling, Parallel Multilingual Prompting, and GRPO with COMET rewards.

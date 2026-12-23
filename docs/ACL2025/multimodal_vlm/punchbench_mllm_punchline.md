@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aab29fe9c6e6bb83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/punchbench_mllm_punchline/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/punchbench_mllm_punchline/) for clean math rendering, diagrams, and cross-venue search.
+
 # PunchBench: Benchmarking MLLMs in Multimodal Punchline Comprehension
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.11906](https://arxiv.org/abs/2412.11906)  
 **Code**: [https://github.com/OuyangKun10/PunchBench](https://github.com/OuyangKun10/PunchBench)  
 **Area**: Multimodal VLM  
-**Keywords**: punchline comprehension, multimodal benchmark, humor, sarcasm, chain-of-question
+**Keywords**: punchline comprehension, multimodal benchmark, humor, sarcasm, chain-of-question  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/punchbench_mllm_punchline/](https://en.papernotes.org/ACL2025/multimodal_vlm/punchbench_mllm_punchline/)  
 
 ## TL;DR
 This paper proposes PunchBench, a multimodal humor/sarcasm comprehension benchmark containing 6,000 image-text pairs and 54,000 QA pairs. It eliminates language shortcuts through synonymous/antonymous caption generation, and proposes a Simple-to-Complex Chain-of-Question (SC-CoQ) strategy to consistently improve punchline comprehension capabilities across all models and question formats.

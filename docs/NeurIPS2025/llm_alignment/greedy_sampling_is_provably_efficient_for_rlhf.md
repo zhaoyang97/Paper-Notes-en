@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1a10682881ec628
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Greedy Sampling Is Provably Efficient for RLHF
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24700](https://arxiv.org/abs/2510.24700)  
 **Code**: None  
 **Area**: LLM Alignment / RLHF Theory
-**Keywords**: Greedy Sampling, KL Regularization, Preference Learning, Regret Bounds, Bradley-Terry Model
+**Keywords**: Greedy Sampling, KL Regularization, Preference Learning, Regret Bounds, Bradley-Terry Model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/](https://en.papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/)  
 
 ## TL;DR
 This paper proves that, under KL-regularized RLHF, directly applying greedy sampling based on empirical estimates—without constructing optimistic or pessimistic confidence sets—achieves $O(\log T)$ regret in the online setting and $O(\varepsilon^{-1})$ sample complexity in the offline setting. These are the first results of such order under general preference models.

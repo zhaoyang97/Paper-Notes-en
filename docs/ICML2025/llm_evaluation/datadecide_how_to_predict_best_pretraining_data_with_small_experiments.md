@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 359d38038a1b168d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/datadecide_how_to_predict_best_pretraining_data_with_small_experiments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/datadecide_how_to_predict_best_pretraining_data_with_small_experiments/) for clean math rendering, diagrams, and cross-venue search.
+
 # DataDecide: How to Predict Best Pretraining Data with Small Experiments
+
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/datadecide_how_to_predict_best_pretraining_data_with_small_experiments/](https://en.papernotes.org/ICML2025/llm_evaluation/datadecide_how_to_predict_best_pretraining_data_with_small_experiments/)  
 
 | Attribute | Content |
 |------|------|

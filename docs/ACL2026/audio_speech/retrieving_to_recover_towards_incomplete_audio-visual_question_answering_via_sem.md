@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a26e663dd3f16bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/retrieving_to_recover_towards_incomplete_audio-visual_question_answering_via_sem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/retrieving_to_recover_towards_incomplete_audio-visual_question_answering_via_sem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieving to Recover: Towards Incomplete Audio-Visual Question Answering via Semantic-consistent Purification
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10695](https://arxiv.org/abs/2604.10695)  
 **Code**: None  
 **Area**: Audio & Speech / Multimodal Learning  
-**Keywords**: Audio-Visual Question Answering, Missing Modality, Retrieval-based Recovery, Semantic Purification, Mixture-of-Experts
+**Keywords**: Audio-Visual Question Answering, Missing Modality, Retrieval-based Recovery, Semantic Purification, Mixture-of-Experts  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/retrieving_to_recover_towards_incomplete_audio-visual_question_answering_via_sem/](https://en.papernotes.org/ACL2026/audio_speech/retrieving_to_recover_towards_incomplete_audio-visual_question_answering_via_sem/)  
 
 ## TL;DR
 

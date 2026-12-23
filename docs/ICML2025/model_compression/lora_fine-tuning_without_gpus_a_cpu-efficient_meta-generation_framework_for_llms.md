@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da05ccaa00665977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/lora_fine-tuning_without_gpus_a_cpu-efficient_meta-generation_framework_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/lora_fine-tuning_without_gpus_a_cpu-efficient_meta-generation_framework_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRA Fine-Tuning without GPUs: A CPU-Efficient Meta-Generation Framework for LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.01806](https://arxiv.org/abs/2507.01806)  
 **Code**: None  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: LoRA, CPU fine-tuning, meta-generation, LLM efficiency, GPU-free
+**Keywords**: LoRA, CPU fine-tuning, meta-generation, LLM efficiency, GPU-free  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/lora_fine-tuning_without_gpus_a_cpu-efficient_meta-generation_framework_for_llms/](https://en.papernotes.org/ICML2025/model_compression/lora_fine-tuning_without_gpus_a_cpu-efficient_meta-generation_framework_for_llms/)  
 
 ## TL;DR
 A meta-generation framework is proposed for efficient LoRA fine-tuning on CPUs, which avoids GPU dependence through pre-computation and caching strategies, making LLM fine-tuning feasible in resource-constrained environments.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 294f49afb15cada7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/phase-net_physics-grounded_harmonic_attention_system_for_efficient_remote_photop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/phase-net_physics-grounded_harmonic_attention_system_for_efficient_remote_photop/) for clean math rendering, diagrams, and cross-venue search.
+
 # PHASE-Net: Physics-Grounded Harmonic Attention System for Efficient Remote Photoplethysmography Measurement
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.24850](https://arxiv.org/abs/2509.24850)  
 **Code**: [GitHub](https://github.com/Alex036225/PhaseNet)  
 **Area**: Human Understanding  
-**Keywords**: rPPG, physics-informed networks, temporal convolutional networks, hemodynamics, Navier-Stokes, lightweight models
+**Keywords**: rPPG, physics-informed networks, temporal convolutional networks, hemodynamics, Navier-Stokes, lightweight models  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/phase-net_physics-grounded_harmonic_attention_system_for_efficient_remote_photop/](https://en.papernotes.org/CVPR2026/human_understanding/phase-net_physics-grounded_harmonic_attention_system_for_efficient_remote_photop/)  
 
 ## TL;DR
 

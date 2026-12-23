@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 277903f53d961b07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/) for clean math rendering, diagrams, and cross-venue search.
+
 # An analysis of Mirror-Descent Soft Actor-Critic
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35466](https://arxiv.org/abs/2609.35466)  
 **OpenReview**: [https://openreview.net/forum?id=QIsLeS9PxV](https://openreview.net/forum?id=QIsLeS9PxV)  
 **Area**: Reinforcement Learning  
-**Keywords**: Soft Actor-Critic, Policy Mirror Descent, Entropy Regularization, Squashed Gaussian Policy, Convergence Analysis
+**Keywords**: Soft Actor-Critic, Policy Mirror Descent, Entropy Regularization, Squashed Gaussian Policy, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/](https://en.papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/)  
 
 ## TL;DR
 This paper establishes the first finite-time convergence guarantee for a population-level formalization of Soft Actor-Critic (SAC) with squashed Gaussian policies and single-step projected gradient actor updates, proving an $\mathcal{O}(N^{-1/5})$ best-iterate rate under a policy mirror descent target and a Legendre-operator critic curvature condition while showing that the mirror-descent step size $\lambda$ eliminates the non-vanishing tracking floor suffered by the classical Gibbs target.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0e77af849ed8f10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building a Foundational Guardrail for General Agentic Systems via Synthetic Data
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=M47SWYubR5](https://openreview.net/forum?id=M47SWYubR5)  
 **Code**: TBD  
 **Area**: LLM Agent / Agent Safety / Guardrail  
-**Keywords**: agentic safety, pre-execution guardrail, synthetic data, risk detection, GRPO
+**Keywords**: agentic safety, pre-execution guardrail, synthetic data, risk detection, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/](https://en.papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/)  
 
 ## TL;DR
 This paper proposes a comprehensive guardrail solution targeting the "pre-execution" phase, the safest intervention point for LLM agents. It utilizes a controllable synthetic data engine, AuraGen, to generate large-scale annotated risk trajectories to train a lightweight guardian model, Safiron (equipped with cross-planner adapters for unified input formats), to determine, classify, and explain risks. A human-verified Pre-Exec Bench is released, on which Safiron outperforms strong baselines like GPT-5 and Claude-3.7 across four key metrics.

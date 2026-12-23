@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d07cbf0e1a660a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fairness via Independence: A General Regularization Framework for Machine Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sbEb0Ld6MK](https://openreview.net/forum?id=sbEb0Ld6MK)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Group Fairness, Cauchy-Schwarz Divergence, Independence Regularization, Debiasing, Utility-Fairness Trade-off
+**Keywords**: Group Fairness, Cauchy-Schwarz Divergence, Independence Regularization, Debiasing, Utility-Fairness Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/](https://en.papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/)  
 
 ## TL;DR
 This paper proposes using Cauchy-Schwarz (CS) divergence as a fairness regularization term to minimize the statistical dependence between "model predictions" and "sensitive attributes." Using a unified framework that is model-agnostic and independent of specific fairness definitions, it simultaneously improves $\Delta$DP and $\Delta$EO while maintaining accuracy and demonstrating greater robustness to hyperparameter variations.

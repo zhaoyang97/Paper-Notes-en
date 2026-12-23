@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7435cbe3b6cf1c28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stitch: Simultaneous Thinking and Talking with Chunked Reasoning for Spoken Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.15375](https://arxiv.org/abs/2507.15375)  
 **Code**: [https://d223302.github.io/STITCH](https://d223302.github.io/STITCH)  
 **Area**: Audio & Speech  
-**Keywords**: Spoken Language Models, Chain-of-Thought, Simultaneous thinking and talking, Chunked reasoning, Latency optimization
+**Keywords**: Spoken Language Models, Chain-of-Thought, Simultaneous thinking and talking, Chunked reasoning, Latency optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/](https://en.papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/)  
 
 ## TL;DR
 Stitch is proposed to enable "thinking while talking" in Spoken Language Models (SLMs) by interleaving silent reasoning tokens with speech tokens in chunks. It leverages the idle computation time during audio playback to perform reasoning. Stitch-S achieves first-frame latency identical to non-reasoning baselines while improving mathematical reasoning accuracy by approximately 15 percentage points.

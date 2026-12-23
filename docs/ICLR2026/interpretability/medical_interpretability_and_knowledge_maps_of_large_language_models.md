@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8bb8fc2740e4e80b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Medical Interpretability and Knowledge Maps of Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8bb8fc2740e4e80b
 **Code**: [https://github.com/TheLumos/medical-interpretability-llms](https://github.com/TheLumos/medical-interpretability-llms)  
 **Area**: Mechanistic Interpretability / Medical LLMs  
 **Keywords**: Mechanistic Interpretability, Knowledge Localization, UMAP, Activation Patching, Layer Ablation, Medical Knowledge  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/](https://en.papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/)  
 
 ## TL;DR
 The authors systematically scanned 5 open-source LLMs using four interpretability techniques (UMAP projection, weight gradient saliency, layer ablation, and activation patching) to construct "Medical Knowledge Maps." These maps localize age, symptoms, diseases, drugs, and dosages to specific model layers, revealing phenomena such as non-linear age manifolds and circular, non-monotonic representations of disease progression.

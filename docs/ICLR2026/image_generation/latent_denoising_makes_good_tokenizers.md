@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 74e14206ecb4f15a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/latent_denoising_makes_good_tokenizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/latent_denoising_makes_good_tokenizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Denoising Makes Good Tokenizers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 74e14206ecb4f15a
 **Code**: [https://github.com/Jiawei-Yang/DeTok](https://github.com/Jiawei-Yang/DeTok)  
 **Area**: Image Generation / Visual Tokenizer  
 **Keywords**: visual tokenizer, latent denoising, generative modeling, diffusion, autoregressive  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/latent_denoising_makes_good_tokenizers/](https://en.papernotes.org/ICLR2026/image_generation/latent_denoising_makes_good_tokenizers/)  
 
 ## TL;DR
 This paper points out that modern generative models are essentially performing "reconstruction from destruction" (denoising). It proposes l-DeTok: during tokenizer training, interpolative noise and random masks are injected into the latent space, and the decoder is tasked with reconstructing the original image from the heavily corrupted latent. This ensures the produced latents are naturally aligned with downstream denoising objectives, consistently improving generation quality across six different generative models without requiring any semantic distillation.

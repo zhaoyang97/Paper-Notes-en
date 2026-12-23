@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 763b60429279f9f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoSE3: Learning World-Space SE(3) at Every Pixel
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2610.03716](https://arxiv.org/abs/2610.03716)  
 **Code**: [https://mose3-tracker.github.io](https://mose3-tracker.github.io)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: SE(3) motion estimation, 3D point tracking, rigidity embeddings, world coordinates, articulated objects
+**Keywords**: SE(3) motion estimation, 3D point tracking, rigidity embeddings, world coordinates, articulated objects  
+**Web**: [https://en.papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/](https://en.papernotes.org/NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel/)  
 
 ## TL;DR
 MoSE3 is the first feed-forward model predicting per-pixel world-space 6-DoF rigid transforms from monocular RGB video by decomposing SE(3) motion into 3D point tracks and rigidity embeddings linked via differentiable weighted Horn fitting, trained on the new articulated benchmark Art-Kubric to achieve SOTA motion and tracking accuracy.

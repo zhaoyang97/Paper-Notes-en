@@ -14,13 +14,17 @@ content_hash: c421cf3b22f8f4f3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uniform Discrete Diffusion Models Are Minimax Optimal for Estimating Distributions with Small Effective Support Size
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.07655](https://arxiv.org/abs/2610.07655)  
 **OpenReview**: [https://openreview.net/forum?id=86fbF6dWZt](https://openreview.net/forum?id=86fbF6dWZt)  
 **Area**: Learning Theory  
-**Keywords**: Uniform Discrete Diffusion, Effective Support Size, Minimax Optimality, Total Variation, KL Divergence
+**Keywords**: Uniform Discrete Diffusion, Effective Support Size, Minimax Optimality, Total Variation, KL Divergence  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/](https://en.papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/)  
 
 ## TL;DR
 This paper characterizes the statistical complexity of discrete data distributions via the sample-size-dependent effective support size $\mathfrak{s}_n(P_0)$, proving that uniform discrete diffusion models attain the minimax-optimal total variation (TV) rate $\mathcal{O}(\sqrt{\mathfrak{s}_n(P_0)/n})$ and, with early stopping at $\delta=1/n$, match the minimax KL rate up to a $\log n$ factor without polynomial dependence on the ambient state-space size $K^d$.

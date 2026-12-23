@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8c25388e408d1b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # To See or To Read: User Behavior Reasoning in Multimodal LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03845](https://arxiv.org/abs/2511.03845)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: User behavior reasoning, modality trade-off, sequential recommendation, visual representation, BehaviorLens
+**Keywords**: User behavior reasoning, modality trade-off, sequential recommendation, visual representation, BehaviorLens  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/)  
 
 ## TL;DR
 This paper proposes BehaviorLens, a benchmarking framework that systematically compares three representations of user behavior history — text sequences, scatter plots, and flowcharts — for next-purchase prediction with MLLMs. Visual representations are shown to improve prediction accuracy by up to 87.5% over equivalent text representations without incurring additional computational overhead.

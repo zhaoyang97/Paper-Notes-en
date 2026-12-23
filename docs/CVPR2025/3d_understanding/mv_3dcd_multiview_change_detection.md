@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d228d7bf146b6bd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/mv_3dcd_multiview_change_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/mv_3dcd_multiview_change_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-View Pose-Agnostic Change Localization with Zero Labels
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03911](https://arxiv.org/abs/2412.03911)  
 **Code**: [https://MV-3DCD.github.io](https://MV-3DCD.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Multi-view change detection, 3D Gaussian Splatting, Zero-label, Pose-agnostic, DINOv2
+**Keywords**: Multi-view change detection, 3D Gaussian Splatting, Zero-label, Pose-agnostic, DINOv2  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/mv_3dcd_multiview_change_detection/](https://en.papernotes.org/CVPR2025/3d_understanding/mv_3dcd_multiview_change_detection/)  
 
 ## TL;DR
 

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 31de977eee650b83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Sustainable Investment Policies Informed by Opponent Shaping
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 31de977eee650b83
 - **Code**: To be released
 - **Area**: Others
 - **Keywords**: Opponent Shaping, Advantage Alignment, Social Dilemma, ESG, Climate Risk, InvestESG
+- **Web**: [https://en.papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/](https://en.papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/)
 
 ## TL;DR
 This paper formally proves the conditions under which the InvestESG simulation environment constitutes a social dilemma and applies the Advantage Alignment opponent shaping algorithm to guide economic agents toward a sustainable investment equilibrium.

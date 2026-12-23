@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbdc81d6ee8af047
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confidence Estimation for LLMs in Multi-turn Interactions
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.02179](https://arxiv.org/abs/2601.02179)  
 **Code**: Mentioned GitHub in the paper (see original text for link)  
 **Area**: LLM Calibration / Dialogue / Confidence Estimation  
-**Keywords**: Multi-turn dialogue, Confidence estimation, P(SUFFICIENT), InfoECE, Monotonicity
+**Keywords**: Multi-turn dialogue, Confidence estimation, P(SUFFICIENT), InfoECE, Monotonicity  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/](https://en.papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/)  
 
 ## TL;DR
 This paper presents the first systematic study of LLM confidence estimation in multi-turn dialogue scenarios. It proposes two core desiderata (per-turn calibration and monotonicity with increasing information), the corresponding InfoECE metric and Kendall’s $\tau$ evaluation, and the Hinter-Guesser dataset construction paradigm. A novel P(SUFFICIENT) logit probe is introduced. Findings indicate that existing methods (verbalized / SC / P(TRUE)) exhibit poor calibration and monotonicity in multi-turn settings. In contrast, P(SUFFICIENT) reduces InfoECE to 5.27 on the GUESS task (vs. 79.97 for P(TRUE)) and achieves a $\tau$ of 81.51, although the task remains far from solved.

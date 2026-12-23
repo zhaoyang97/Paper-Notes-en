@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 1ccd042f0cc9947e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics Context Builders: A Modular Framework for Physical Reasoning in Vision-Language Models
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 1ccd042f0cc9947e
 - **Area**: Multimodal VLM / Physical Reasoning
 - **Keywords**: VLM physical reasoning, modular augmentation, simulation data, Sim2Real transfer, context building
 - **Authors**: Vahid Balazadeh (U Toronto), Mohammadmehdi Ataei, Hyunmin Cheong, Amir Hosein Khasahmadi (Autodesk Research), Rahul G. Krishnan (U Toronto)
+- **Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/](https://en.papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/)
 
 ## TL;DR
 

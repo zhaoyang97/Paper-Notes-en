@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 007624cbfdcdfd10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/leancode_understanding_models_better_for_code_simplification_of_pre-trained_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/leancode_understanding_models_better_for_code_simplification_of_pre-trained_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEANCODE: Understanding Models Better for Code Simplification of Pre-trained Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.14759](https://arxiv.org/abs/2505.14759)  
 **Code**: Yes  
 **Area**: LLM Pre-training  
-**Keywords**: Code Simplification, Attention Score, Pre-trained Models, Code Search, Code Summarization
+**Keywords**: Code Simplification, Attention Score, Pre-trained Models, Code Search, Code Summarization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/leancode_understanding_models_better_for_code_simplification_of_pre-trained_larg/](https://en.papernotes.org/ACL2025/llm_pretraining/leancode_understanding_models_better_for_code_simplification_of_pre-trained_larg/)  
 
 ## TL;DR
 

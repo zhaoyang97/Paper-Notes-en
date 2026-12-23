@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d3bd73e16e911bbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/) for clean math rendering, diagrams, and cross-venue search.
+
 # DR-Submodular Maximization with Stochastic Biased Gradients: Classical and Quantum Gradient Algorithms
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: d3bd73e16e911bbd
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: DR-submodular maximization, biased stochastic gradients, Lyapunov framework, zeroth-order optimization, quantum acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/](https://en.papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/)  
 
 ## TL;DR
 This paper systematically investigates continuous DR-submodular maximization under "stochastic biased gradients." It extends the analytical Lyapunov framework from exact gradients to gradients with bias and noise. Consequently, it proves a $1/e$ approximation for a new class of constraints (convex sets with a greatest element), surpassing the $1/4$ hardness of general convex constraints. The authors provide both classical ($O(\epsilon^{-3})$ iterations) and quantum ($O(\epsilon^{-1})$ iterations) zeroth-order algorithms, demonstrating quantum acceleration theoretically and numerically.

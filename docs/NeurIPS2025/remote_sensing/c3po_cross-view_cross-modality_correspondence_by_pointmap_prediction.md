@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 70aec7785117f3b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # C3PO: Cross-View Cross-Modality Correspondence by Pointmap Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.18559](https://arxiv.org/abs/2511.18559)  
 **Code**: To be confirmed  
 **Area**: Remote Sensing / Cross-View Cross-Modality Matching
-**Keywords**: cross-view correspondence, cross-modality, floor plan, pointmap, DUSt3R, structure-from-motion
+**Keywords**: cross-view correspondence, cross-modality, floor plan, pointmap, DUSt3R, structure-from-motion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/](https://en.papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/)  
 
 ## TL;DR
 This paper introduces the C3 dataset comprising 90K ground photo–floor plan pairs (597 scenes, 153M pixel-level correspondences, and 85K camera poses), exposes the limitations of existing correspondence models under cross-view cross-modality settings (e.g., ground photos vs. floor plans), and demonstrates that training on this dataset reduces the RMSE of the best-performing baseline by 34%.

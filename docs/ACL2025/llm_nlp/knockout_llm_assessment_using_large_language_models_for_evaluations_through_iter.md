@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32152873740a96d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/knockout_llm_assessment_using_large_language_models_for_evaluations_through_iter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/knockout_llm_assessment_using_large_language_models_for_evaluations_through_iter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knockout LLM Assessment: Using Large Language Models for Evaluations through Iterative Pairwise Comparisons
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03785](https://arxiv.org/abs/2506.03785)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: LLM-as-a-Judge, pairwise comparison, knockout tournament, evaluation, scoring accuracy
+**Keywords**: LLM-as-a-Judge, pairwise comparison, knockout tournament, evaluation, scoring accuracy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/knockout_llm_assessment_using_large_language_models_for_evaluations_through_iter/](https://en.papernotes.org/ACL2025/llm_nlp/knockout_llm_assessment_using_large_language_models_for_evaluations_through_iter/)  
 
 ## TL;DR
 

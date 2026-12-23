@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53d9be2de2ba97a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Panoramic Image Generation via Masked Autoregressive Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16862](https://arxiv.org/abs/2505.16862)  
 **Code**: [https://wang-chaoyang.github.io/project/par](https://wang-chaoyang.github.io/project/par) (project page)  
 **Area**: Panoramic Image Generation / Autoregressive Modeling
-**Keywords**: panoramic image generation, masked autoregressive modeling (MAR), equirectangular projection, circular padding, consistency alignment
+**Keywords**: panoramic image generation, masked autoregressive modeling (MAR), equirectangular projection, circular padding, consistency alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/](https://en.papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/)  
 
 ## TL;DR
 This paper proposes PAR (Panoramic AutoRegressive model), the first framework to unify text-to-panorama (T2P) and panorama outpainting (PO) under masked autoregressive modeling. PAR addresses the boundary discontinuity inherent in ERP panoramas through a circular translation consistency loss and dual-space circular padding, achieving an FID of 37.37 on Matterport3D while demonstrating strong scalability and zero-shot generalization.

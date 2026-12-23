@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 021c723cf671958c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPQuant: Efficient and Private Model Training via Dynamic Quantization Scheduling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=neaxYXGYd5](https://openreview.net/forum?id=neaxYXGYd5)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Differential Privacy, DP-SGD, Quantization, Dynamic Scheduling, Training Acceleration
+**Keywords**: Differential Privacy, DP-SGD, Quantization, Dynamic Scheduling, Training Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/](https://en.papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/)  
 
 ## TL;DR
 DPQuant points out for the first time that "low-bit quantization causes much more severe accuracy collapse in Differential Privacy (DP) training than in standard training." It suppresses quantization variance by using "probabilistic rotation of layers to be quantized per epoch + a DP loss sensitivity estimator to prioritize quantization of low-impact layers." It achieves accuracy drops of <2% on ResNet/DenseNet/BERT, with a theoretical speedup of up to 2.21×.

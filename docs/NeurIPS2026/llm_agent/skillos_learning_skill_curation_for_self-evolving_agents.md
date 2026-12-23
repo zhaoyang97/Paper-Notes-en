@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/skillos_learning_skill_curation_for_self-evolving_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/skillos_learning_skill_curation_for_self-evolving_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillOS: Learning Skill Curation for Self-Evolving Agents
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=ace71RDhko](https://openreview.net/forum?id=ace71RDhko)  
 **Code**: [https://github.com/google-research/google-research](https://github.com/google-research/google-research)  
 **Area**: LLM Agent  
-**Keywords**: Embodied Agents, Skill Curation, Self-Evolving, Reinforcement Learning, GRPO
+**Keywords**: Embodied Agents, Skill Curation, Self-Evolving, Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/skillos_learning_skill_curation_for_self-evolving_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/skillos_learning_skill_curation_for_self-evolving_agents/)  
 
 ## TL;DR
 Addressing the one-off problem-solving limitation of agents in streaming tasks, SkillOS decouples the system into a frozen executor and a trainable skill curator optimized via GRPO on skill-dependent task streams, enabling autonomous, OS-like management of Markdown skill libraries.

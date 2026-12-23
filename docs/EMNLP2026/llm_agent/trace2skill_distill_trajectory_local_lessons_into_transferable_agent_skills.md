@@ -14,13 +14,17 @@ date: 2026-12-01
 content_hash: 19764f9b895084f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.758.pdf)  
 **Code**: [https://github.com/Qwen-Applications/Trace2Skill](https://github.com/Qwen-Applications/Trace2Skill)  
 **Area**: LLM Agent  
-**Keywords**: Agent Skills, Trajectory Distillation, Inductive Reasoning, Cross-Model Transfer, Standard Operating Procedures (SoPs)
+**Keywords**: Agent Skills, Trajectory Distillation, Inductive Reasoning, Cross-Model Transfer, Standard Operating Procedures (SoPs)  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/](https://en.papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/)  
 
 ## TL;DR
 Trace2Skill rolls out frozen agents to collect trajectories, employs asymmetric error and success analysts to propose trajectory-level patches in parallel, and hierarchically consolidates recurring patterns into a portable skill directory that transfers across model scales, model families, and out-of-distribution tasks without requiring test-time retrieval.

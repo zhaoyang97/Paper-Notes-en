@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0c682e5e9e93797c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_bce_loss_for_multi-label_image_recognition_with_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_bce_loss_for_multi-label_image_recognition_with_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking BCE Loss for Multi-Label Image Recognition with Fine-Tuning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0c682e5e9e93797c
 **Code**: None  
 **Area**: Multimodal VLM / Multi-Label Image Recognition  
 **Keywords**: CLIP Fine-tuning, Multi-Label Recognition, BCE Loss, Confidence Calibration, Covariance Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_bce_loss_for_multi-label_image_recognition_with_fine-tuning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_bce_loss_for_multi-label_image_recognition_with_fine-tuning/)  
 
 ## TL;DR
 The authors find that fine-tuning CLIP with BCE for multi-label recognition systematically disrupts the semantic geometry of text embeddings, leading to a breakdown in calibration (under-confidence in base classes and over-confidence in new classes). They propose **Class-wise Covariance Regularization (CCR)**—which uses predicted covariance estimated from "jointly inactive class pairs" within a batch to align with the text semantic correlation matrix. As a lightweight structural regularizer applied over BCE, it fixes calibration while enhancing generalization.

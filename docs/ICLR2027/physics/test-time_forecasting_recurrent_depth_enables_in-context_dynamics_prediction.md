@@ -15,13 +15,18 @@ date: 2026-12-19
 content_hash: 8a0ca740ffb8876f
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Forecasting: Recurrent Depth Enables In-Context Dynamics Prediction
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.19552](https://arxiv.org/abs/2610.19552)  
 **OpenReview**: [https://openreview.net/forum?id=y9TdCNCSPF](https://openreview.net/forum?id=y9TdCNCSPF)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Test-Time Forecasting, Recurrent Depth, In-Context Learning, Dynamical Systems, Koopman Operator
+**Keywords**: Test-Time Forecasting, Recurrent Depth, In-Context Learning, Dynamical Systems, Koopman Operator  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/](https://en.papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/)  
 
 ## TL;DR
 This paper proves a theoretical equivalence between looped linear attention and (extended) dynamic mode decomposition (DMD/EDMD), generalizing it into the Test-Time Forecasting (TTF) framework that embeds latent-space one-step regression via gradient descent as recurrent depth so lightweight ODE/PDE models generalize to unseen, harder system parameters during autoregressive rollout.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b40abb5b854af7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M3CeHnZKNC](https://openreview.net/forum?id=M3CeHnZKNC)  
 **Code**: None  
 **Area**: LLM Efficiency / LLM Inference  
-**Keywords**: KV Cache Compression, Reasoning Models, Hybrid Quantization-Eviction, Attention Sparsity, PagedAttention
+**Keywords**: KV Cache Compression, Reasoning Models, Hybrid Quantization-Eviction, Attention Sparsity, PagedAttention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/)  
 
 ## TL;DR
 ThinKV observes that attention sparsity in the long Chain-of-Thought (CoT) of reasoning models can categorize tokens into three types: "Reasoning, Execution, and Transition." It assigns quantization precision based on thought importance and progressively evicts low-value thought segments when the reasoning trajectory changes. By pairing this with an extended PagedAttention kernel that reuses evicted memory slots in-place, ThinKV achieves near-lossless accuracy with less than 5% of the KV cache, delivering up to 5.8x higher throughput than the SOTA.

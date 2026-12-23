@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 878da268df3411a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReTool: Reinforcement Learning for Strategic Tool Use in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tRk1nofSmz](https://openreview.net/forum?id=tRk1nofSmz)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / LLM Reasoning / Tool Use  
-**Keywords**: Tool-integrated Reasoning, Code Interpreter, PPO, Outcome Reward, Mathematical Reasoning
+**Keywords**: Tool-integrated Reasoning, Code Interpreter, PPO, Outcome Reward, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/)  
 
 ## TL;DR
 ReTool employs a training framework of "cold-start SFT + tool-augmented RL" to enable LLMs to autonomously learn "when and how to call a code interpreter" during long-chain reasoning. By using only outcome-based rewards, a 32B model achieved 67.0% on AIME2024, significantly surpassing the text-only RL baseline (40.0%) while using only one-third of the training steps.

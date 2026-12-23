@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a81141895403675a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoencoder-Based Hybrid Replay for Class-Incremental Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05926](https://arxiv.org/abs/2505.05926)  
 **Code**: Source code is accompanied with the paper and will be open-sourced  
 **Area**: Image Generation  
-**Keywords**: Class-Incremental Learning, Hybrid Replay, Autoencoder, Repulsion Force Algorithm, Latent Space Compression
+**Keywords**: Class-Incremental Learning, Hybrid Replay, Autoencoder, Repulsion Force Algorithm, Latent Space Compression  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/](https://en.papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/)  
 
 ## TL;DR
 

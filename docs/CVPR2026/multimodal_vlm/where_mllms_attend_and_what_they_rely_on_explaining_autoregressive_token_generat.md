@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 631d0431179137c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where MLLMs Attend and What They Rely On: Explaining Autoregressive Token Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.22496](https://arxiv.org/abs/2509.22496)  
 **Code**: [https://ruoyuchen10.github.io/EAGLE/](https://ruoyuchen10.github.io/EAGLE/)  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM Interpretability, Attribution Analysis, Hallucination Diagnosis, Language Prior vs. Perceptual Evidence, Black-box Method
+**Keywords**: MLLM Interpretability, Attribution Analysis, Hallucination Diagnosis, Language Prior vs. Perceptual Evidence, Black-box Method  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/](https://en.papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/)  
 
 ## TL;DR
 Eagle is proposed as a lightweight black-box attribution framework that performs spatial attribution for MLLM autoregressive token generation using a unified objective function of insight score (sufficiency) and necessity score (indispensability). It quantifies whether each token relies on language priors or perceptual evidence, significantly outperforming existing methods in faithfulness, localization, and hallucination diagnosis while substantially reducing GPU memory requirements.

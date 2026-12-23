@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7078789ce6031e79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/beyond_two-stage_training_cooperative_sft_and_rl_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/beyond_two-stage_training_cooperative_sft_and_rl_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Two-Stage Training: Cooperative SFT and RL for LLM Reasoning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7078789ce6031e79
 **Code**: https://github.com/ChanLiang/BRIDGE  
 **Area**: Reinforcement Learning  
 **Keywords**: LLM Reasoning, Reinforcement Learning, Supervised Fine-Tuning, Bilevel Optimization, Meta-Learning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/beyond_two-stage_training_cooperative_sft_and_rl_for_llm_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/beyond_two-stage_training_cooperative_sft_and_rl_for_llm_reasoning/)  
 
 ## TL;DR
 

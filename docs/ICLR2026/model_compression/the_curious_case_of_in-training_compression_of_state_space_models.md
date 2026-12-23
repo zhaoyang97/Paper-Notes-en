@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59df82dda27dc0ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Curious Case of In-Training Compression of State Space Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LtzmeSMBTW](https://openreview.net/forum?id=LtzmeSMBTW)  
 **Code**: https://github.com/camail-official/compressm  
 **Area**: Model Compression  
-**Keywords**: State Space Models, Balanced Truncation, Hankel Singular Values, In-Training Compression, Model Order Reduction
+**Keywords**: State Space Models, Balanced Truncation, Hankel Singular Values, In-Training Compression, Model Order Reduction  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/](https://en.papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/)  
 
 ## TL;DR
 This paper proposes COMPRESSM, which introduces "Balanced Truncation + Hankel Singular Value (HSV) analysis" from control theory into the training process of SSMs. By identifying and discarding state dimensions with low contribution to input-output mapping early in training, the model "starts big and shrinks during training," accelerating training while preserving critical structures that are lost when training small models from scratch.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8da9d41db0c4e054
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pUpzQZTvGY](https://openreview.net/forum?id=pUpzQZTvGY)  
 **Code**: Yes (The paper promises to open-source code / prompts / evaluation artifacts; the release version will remove privilege escalation components and default to a sandbox)  
 **Area**: Agent / Self-improvement / Open-ended evolution  
-**Keywords**: Self-improvement, programming agents, open-ended exploration, Darwin Gödel Machine, SWE-bench
+**Keywords**: Self-improvement, programming agents, open-ended exploration, Darwin Gödel Machine, SWE-bench  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/](https://en.papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/)  
 
 ## TL;DR
 DGM enables a programming agent to continuously rewrite its own codebase to improve its code-modification capabilities. It replaces the theoretically infeasible "formal proof" of the Gödel Machine with the empirical evidence of "benchmark performance." By maintaining an ever-growing archive of agents for open-ended exploration, it pushes SWE-bench from 20.0% to 50.0% and Polyglot from 14.2% to 30.7%.

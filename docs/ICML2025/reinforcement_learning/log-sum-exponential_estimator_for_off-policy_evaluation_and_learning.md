@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4adcd01c347ee1a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/log-sum-exponential_estimator_for_off-policy_evaluation_and_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/log-sum-exponential_estimator_for_off-policy_evaluation_and_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2506.06873](https://arxiv.org/abs/2506.06873)  
 **Code**: [GitHub](https://github.com/armin-behnamnia/lse-offpolicy-learning)  
 **Area**: Reinforcement Learning  
-**Keywords**: off-policy learning, off-policy evaluation, inverse propensity score, heavy-tailed reward, variance reduction, log-sum-exponential
+**Keywords**: off-policy learning, off-policy evaluation, inverse propensity score, heavy-tailed reward, variance reduction, log-sum-exponential  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/log-sum-exponential_estimator_for_off-policy_evaluation_and_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/log-sum-exponential_estimator_for_off-policy_evaluation_and_learning/)  
 
 ## TL;DR
 A novel non-linear estimator based on the log-sum-exponential (LSE) operator is proposed for off-policy evaluation and learning, which significantly reduces variance and provides theoretical guarantees under heavy-tailed rewards and noisy propensity score scenarios.

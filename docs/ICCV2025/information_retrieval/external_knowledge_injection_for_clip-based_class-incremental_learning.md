@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b61439c39f3a8ac2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # External Knowledge Injection for CLIP-Based Class-Incremental Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08510](https://arxiv.org/abs/2503.08510)  
 **Code**: [GitHub](https://github.com/LAMDA-CL/ICCV25-ENGINE)  
 **Area**: Information Retrieval
-**Keywords**: Class-Incremental Learning, CLIP, External Knowledge Injection, GPT-4, Vision-Language Models
+**Keywords**: Class-Incremental Learning, CLIP, External Knowledge Injection, GPT-4, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/](https://en.papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/)  
 
 ## TL;DR
 

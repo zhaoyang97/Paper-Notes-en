@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b3161aa6c72296e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # From EduVisBench to EduVisAgent: A Benchmark and Multi-Agent Framework for Reasoning-Driven Pedagogical Visualization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b3161aa6c72296e7
 **Code**: [github.com/aiming-lab/EduVisBench](https://github.com/aiming-lab/EduVisBench) / [github.com/aiming-lab/EduVisAgent](https://github.com/aiming-lab/EduVisAgent)  
 **Area**: LLM Agent  
 **Keywords**: Educational Visualization, Multi-Agent Framework, Visual Reasoning Evaluation, STEM Education, LVLM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/](https://en.papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/)  
 
 ## TL;DR
 This paper proposes the EduVisBench benchmark (1,154 STEM problems + five-dimensional pedagogical scoring rubric) to systematically reveal the weakness of foundation models in "reasoning correctly but failing to draw effective pedagogical diagrams." It designs the EduVisAgent multi-agent framework featuring five collaborating experts to decompose abstract reasoning into human-cognition-aligned interactive web pages, achieving a 40.2% improvement over the strongest baseline.

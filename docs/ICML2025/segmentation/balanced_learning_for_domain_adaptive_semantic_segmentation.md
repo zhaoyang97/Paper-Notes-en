@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79535ac09477492b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balanced Learning for Domain Adaptive Semantic Segmentation
 
 **Conference**: ICML 2025  
 **arXiv**: [2512.06886](https://arxiv.org/abs/2512.06886)  
 **Code**: [https://github.com/Woof6/BLDA](https://github.com/Woof6/BLDA)  
 **Area**: Semantic Segmentation  
-**Keywords**: domain adaptation, semantic segmentation, class imbalance, logit calibration, self-training
+**Keywords**: domain adaptation, semantic segmentation, class imbalance, logit calibration, self-training  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/](https://en.papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/)  
 
 ## TL;DR
 

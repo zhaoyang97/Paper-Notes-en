@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: fc8801309b07e6df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/) for clean math rendering, diagrams, and cross-venue search.
+
 # R1-VL: Learning to Reason with Multimodal Large Language Models via Step-wise Group Relative Policy Optimization
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: fc8801309b07e6df
 - **Area**: Multimodal VLM / MLLM Reasoning
 - **Keywords**: MLLM reasoning, online reinforcement learning, step-wise reward, GRPO, sparse reward problem
 - **Authors**: Jingyi Zhang, Jiaxing Huang, Huanjin Yao, Shunyu Liu, Xikun Zhang, Shijian Lu, Dacheng Tao (NTU Singapore)
+- **Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/](https://en.papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/)
 
 ## TL;DR
 

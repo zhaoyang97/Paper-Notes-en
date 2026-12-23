@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82564895bfb10e5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Utility of 3D Hand Poses for Action Recognition
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.09805](https://arxiv.org/abs/2403.09805)  
 **Code**: [https://github.com/s-shamil/HandFormer](https://github.com/s-shamil/HandFormer)  
 **Area**: Video Understanding  
-**Keywords**: 3D hand pose, action recognition, multimodal transformer, skeleton-based, egocentric
+**Keywords**: 3D hand pose, action recognition, multimodal transformer, skeleton-based, egocentric  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/](https://en.papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/)  
 
 ## TL;DR
 This paper proposes HandFormer, a lightweight multimodal Transformer that combines densely sampled 3D hand poses (to capture fine-grained actions) with sparsely sampled RGB frames (to provide scene semantics). By efficiently modeling hand-object interactions through micro-action temporal decomposition and trajectory encoding, it achieves state-of-the-art (SOTA) performance on Assembly101 and H2O. Notably, the pose-only model outperforms existing skeleton-based methods with $5\times$ fewer FLOPs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b74ed9e510bbc4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/) for clean math rendering, diagrams, and cross-venue search.
+
 # CBMAS: Cognitive Behavioral Modeling via Activation Steering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.06109](https://arxiv.org/abs/2601.06109)  
 **Code**: [Available](https://github.com/shimamooo/CBMAS)  
 **Area**: Interpretability / LLM Behavioral Analysis
-**Keywords**: activation steering, cognitive bias, bias response curve, logit lens, layer sensitivity analysis
+**Keywords**: activation steering, cognitive bias, bias response curve, logit lens, layer sensitivity analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/](https://en.papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/)  
 
 ## TL;DR
 

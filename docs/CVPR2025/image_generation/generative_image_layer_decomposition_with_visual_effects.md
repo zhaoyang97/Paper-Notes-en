@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a083740dcc9a870
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Image Layer Decomposition with Visual Effects
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17864](https://arxiv.org/abs/2411.17864)  
 **Code**: [https://rayjryang.github.io/LayerDecomp](https://rayjryang.github.io/LayerDecomp) (Project Page)  
 **Area**: Image Generation / Image Editing  
-**Keywords**: Image decomposition, visual effects preservation, diffusion models, shadow and reflection, image synthesis
+**Keywords**: Image decomposition, visual effects preservation, diffusion models, shadow and reflection, image synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/](https://en.papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/)  
 
 ## TL;DR
 LayerDecomp proposes an image layer decomposition framework based on Diffusion Transformers. It decomposes an input image into a clean RGB background layer and an RGBA foreground layer containing transparent visual effects (shadows, reflections). Utilizing a consistency loss, the model learns accurate foreground representations even from unlabeled data, significantly outperforming existing object-removal and spatial-editing methods.

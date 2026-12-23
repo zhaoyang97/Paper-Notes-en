@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa3f9831f703421e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-modal Causal Relation Alignment for Video Question Grounding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.07635](https://arxiv.org/abs/2503.07635)  
 **Code**: [https://github.com/WissingChen/CRA-GQA](https://github.com/WissingChen/CRA-GQA)  
 **Area**: Video Understanding  
-**Keywords**: Video question grounding, causal inference, cross-modal alignment, Gaussian smoothing, front-door intervention
+**Keywords**: Video question grounding, causal inference, cross-modal alignment, Gaussian smoothing, front-door intervention  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/](https://en.papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/)  
 
 ## TL;DR
 Eliminates spurious cross-modal associations in Video Question Grounding (VideoQG) via causal intervention. It introduces three modules—Gaussian smoothing grounding, cross-modal alignment, and explicit causal intervention—simultaneously improving grounding (+2.2 Acc@GQA) and question answering (+0.9 Acc@VQA) performance on NextGQA.

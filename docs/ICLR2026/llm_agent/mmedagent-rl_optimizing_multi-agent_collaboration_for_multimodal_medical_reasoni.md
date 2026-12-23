@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4b31a5e2ffe961b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMedAgent-RL: Optimizing Multi-Agent Collaboration for Multimodal Medical Reasoning
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 4b31a5e2ffe961b0
 **Code**: Not open-sourced  
 **Area**: LLM Agent  
 **Keywords**: multi-agent collaboration, reinforcement learning, medical VQA, curriculum learning, GRPO, clinical reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/](https://en.papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/)  
 
 ## TL;DR
 MMedAgent-RL is proposed to optimize a multi-agent system simulating clinical consultation workflows (Triage → Specialist → Attending) via RL. The core innovation is Curriculum-guided Entropy-aware RL (C-MARL), which enables the Attending Physician agent to adopt distinct exploration-exploitation strategies when facing correct, conflicting, or incorrect specialist opinions, achieving SOTA performance across five in-domain and out-of-domain medical VQA benchmarks.

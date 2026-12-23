@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b66b26175ffb5da3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/weakly_supervised_visible-infrared_person_re-identification_via_heterogeneous_ex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/weakly_supervised_visible-infrared_person_re-identification_via_heterogeneous_ex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weakly Supervised Visible-Infrared Person Re-Identification via Heterogeneous Expert Collaborative Consistency Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.12942](https://arxiv.org/abs/2507.12942)  
 **Code**: [GitHub](https://github.com/KongLingqi2333/WSL-VIReID)  
 **Area**: Human Understanding
-**Keywords**: Visible-Infrared Person Re-Identification, Weakly Supervised Learning, Cross-Modal Matching, Heterogeneous Experts, Collaborative Consistency Learning
+**Keywords**: Visible-Infrared Person Re-Identification, Weakly Supervised Learning, Cross-Modal Matching, Heterogeneous Experts, Collaborative Consistency Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/weakly_supervised_visible-infrared_person_re-identification_via_heterogeneous_ex/](https://en.papernotes.org/ICCV2025/human_understanding/weakly_supervised_visible-infrared_person_re-identification_via_heterogeneous_ex/)  
 
 ## TL;DR
 

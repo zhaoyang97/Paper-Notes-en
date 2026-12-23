@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc224b3b5a54afc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detect Any AI-Counterfeited Text Image
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_Detect_Any_AI-Counterfeited_Text_Image_CVPR_2026_paper.html)  
 **Code**: https://github.com/qcf-568/DanceText  
 **Area**: Safety  
-**Keywords**: AI-Counterfeited Text Image Detection, Forensic Localization, Artifact Decoupling, Tamper Localization, Cross-domain Generalization
+**Keywords**: AI-Counterfeited Text Image Detection, Forensic Localization, Artifact Decoupling, Tamper Localization, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/](https://en.papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/)  
 
 ## TL;DR
 Aiming at the detection of generative AI-counterfeited text images, the authors utilized an MLLM-driven Creative Proposer pipeline to construct the DanceText dataset, which is over 100 times larger than previous works. They proposed DS-Net, which leverages an "Artifact-Content Decoupling Encoder" to learn general artifacts from massive fake images in non-text domains, and a "Synergy Denoising Decoder" to enable mutual error correction between image-level classification and region-level localization. This approach improved the average F1 from 49.4 to 53.9 across eight out-of-domain test sets, including cross-generator, cross-language, and real-world software scenarios.

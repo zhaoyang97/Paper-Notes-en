@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43513b32e134d7d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Complementary Prototype Mapping for Efficient Multimodal Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Complementary_Prototype_Mapping_for_Efficient_Multimodal_Anomaly_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/yuanzhao-CVLAB/CPMAD  
 **Area**: Multimodal Anomaly Detection / Industrial Defect Detection  
-**Keywords**: Multimodal Anomaly Detection, Cross-modal mapping, Prototype learning, Residual attention, Efficient inference
+**Keywords**: Multimodal Anomaly Detection, Cross-modal mapping, Prototype learning, Residual attention, Efficient inference  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/](https://en.papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/)  
 
 ## TL;DR
 Addressing the issue where "unconditional cross-modal mapping" in RGB-3D multimodal anomaly detection misidentifies diverse normal variations (e.g., different colors for the same geometry) as anomalies, CPMAD dynamically extracts "consensus prototypes" (cross-modal consistent, anomaly-free subspaces) and "supplementary prototypes" (capturing modality-specific cues ignored by consensus). These complementary prototypes guide cross-modal reconstruction, achieving 97.8% I-AUROC on MVTec-3D while the lightweight version offers 5× faster inference and 2.6× lower memory consumption.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e0ce742b7007baa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAMERA: Multi-Matrix Joint Compression for MoE Models via Micro-Expert Redundancy Analysis
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.02322](https://arxiv.org/abs/2508.02322)  
 **Code**: [https://github.com/xuyuzhuang11/CAMERA](https://github.com/xuyuzhuang11/CAMERA)  
 **Area**: Model Compression
-**Keywords**: MoE compression, micro-expert, structured pruning, mixed-precision quantization, training-free
+**Keywords**: MoE compression, micro-expert, structured pruning, mixed-precision quantization, training-free  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/](https://en.papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/)  
 
 ## TL;DR
 This paper introduces the concept of "micro-expert" to decompose MoE layer outputs as cross-matrix (up/gate/down_proj) linear combinations, enabling structured pruning (Camera-P) and mixed-precision quantization (Camera-Q) based on energy ranking. On Deepseek-MoE-16B, Qwen2-57B, and Qwen3-30B at 20%–60% sparsity, the method comprehensively outperforms NAEE and D²-MoE; analysis of Qwen2-57B requires less than 5 minutes on a single A100 GPU.

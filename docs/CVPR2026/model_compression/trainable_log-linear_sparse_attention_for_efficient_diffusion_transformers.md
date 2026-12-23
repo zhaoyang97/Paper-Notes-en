@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d481c6b5ce29a5ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trainable Log-linear Sparse Attention for Efficient Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Trainable_Log-linear_Sparse_Attention_for_Efficient_Diffusion_Transformers_CVPR_2026_paper.html)  
 **Area**: Model Compression / Efficient Attention / Diffusion Transformers  
-**Keywords**: Sparse Attention, Diffusion Transformer, Log-linear Complexity, Long Sequences, GPU Kernels
+**Keywords**: Sparse Attention, Diffusion Transformer, Log-linear Complexity, Long Sequences, GPU Kernels  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/](https://en.papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/)  
 
 ## TL;DR
 LLSA extends the "single-level coarse selection" of Top-K sparse attention into a "multi-level coarse-to-fine" hierarchical structure, reducing the complexity of both the block selection and attention phases from $O(N^2)$ to log-linear. Combined with a sparse indexing backpropagation kernel that avoids constructing dense masks, it achieves a 28.27× inference speedup and 6.09× training speedup on 256×256 pixel DiTs without degrading generation quality.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: fcb6e80f133fb950
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/beyond_the_answer_advancing_multi-hop_qa_with_fine-grained_graph_reasoning_and_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/beyond_the_answer_advancing_multi-hop_qa_with_fine-grained_graph_reasoning_and_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Answer: Advancing Multi-Hop QA with Fine-Grained Graph Reasoning and Evaluation
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Multi-hop QA, Graph Reasoning, Fine-grained Evaluation, Evidence Chain, Knowledge Graph
+**Keywords**: Multi-hop QA, Graph Reasoning, Fine-grained Evaluation, Evidence Chain, Knowledge Graph  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/beyond_the_answer_advancing_multi-hop_qa_with_fine-grained_graph_reasoning_and_e/](https://en.papernotes.org/ACL2025/llm_reasoning/beyond_the_answer_advancing_multi-hop_qa_with_fine-grained_graph_reasoning_and_e/)  
 
 ## TL;DR
 To address the issues of opaque reasoning processes and coarse evaluation granularity in multi-hop question answering (Multi-hop QA), this paper proposes a fine-grained graph reasoning framework. By constructing a reasoning graph to explicitly model evidence chains, and introducing fine-grained evaluation metrics, the framework measures the quality of the reasoning process rather than solely focusing on the correctness of the final answer.

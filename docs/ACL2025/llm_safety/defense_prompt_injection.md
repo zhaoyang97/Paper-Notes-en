@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1eadeaf7386ae1da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/defense_prompt_injection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/defense_prompt_injection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Defense Against Prompt Injection Attack by Leveraging Attack Techniques
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: 1eadeaf7386ae1da
 **Code**: [GitHub](https://github.com/LukeChen-go/pia-defense-by-attack)  
 **Affiliations**: NUS & HKUST & HIT-Shenzhen  
 **Area**: LLM Safety  
-**Keywords**: prompt injection, defense, attack techniques, shield prompt, fake completion, LLM safety
+**Keywords**: prompt injection, defense, attack techniques, shield prompt, fake completion, LLM safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/defense_prompt_injection/](https://en.papernotes.org/ACL2025/llm_safety/defense_prompt_injection/)  
 
 ## TL;DR
 

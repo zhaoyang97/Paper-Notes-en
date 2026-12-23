@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8abe8a06233c214
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Effect Identification in lvLiNGAM from Higher-Order Cumulants
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.05202](https://arxiv.org/abs/2506.05202)  
 **Code**: None  
 **Area**: Causal Inference  
-**Keywords**: Causal Effect Identification, lvLiNGAM, Higher-Order Cumulants, Proxy Variables, Instrumental Variables
+**Keywords**: Causal Effect Identification, lvLiNGAM, Higher-Order Cumulants, Proxy Variables, Instrumental Variables  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/](https://en.papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/)  
 
 ## TL;DR
 In the Linear Non-Gaussian Acyclic Model with latent confounding (lvLiNGAM), this paper identifies causal effects using higher-order cumulants (instead of only the covariance matrix). It addresses two challenging settings: (1) a single proxy variable that may affect the treatment; and (2) the underdetermined instrumental variable (IV) problem where the number of IVs is less than the number of treatments. Identifiability is proved and consistent estimators are provided for both cases.

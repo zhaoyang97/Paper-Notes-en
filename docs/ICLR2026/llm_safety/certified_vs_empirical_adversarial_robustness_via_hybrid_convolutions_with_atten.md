@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7da2df7efd5dc1a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyCAS: Simultaneous Certified and Empirical Robustness via Hybrid Convolutional and Attentional Stochasticity
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sYk9GaFHEf](https://openreview.net/forum?id=sYk9GaFHEf)  
 **Code**: [https://github.com/misti1203/HyCAS](https://github.com/misti1203/HyCAS)  
 **Area**: Safety  
-**Keywords**: Certified Robustness, Randomized Smoothing, Lipschitz Constraint, Spectral Normalization, Empirical Robustness, Medical Imaging
+**Keywords**: Certified Robustness, Randomized Smoothing, Lipschitz Constraint, Spectral Normalization, Empirical Robustness, Medical Imaging  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/](https://en.papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/)  
 
 ## TL;DR
 HyCAS couples deterministic 1-Lipschitz spectral-normalized convolutions with two types of internal architectural stochasticity (spectral-normalized random projection + random attentional noise) into a global $\le 2$-Lipschitz randomized network. This achieves both a provable $\ell_2$ certified radius and empirical robustness against strong $\ell_\infty$ attacks (APGD/AutoAttack) within the same model.

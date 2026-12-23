@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36a242422b23eab2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/reloo_reconstructing_humans_dressed_in_loose_garments_from_monocular_video_in_th/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/reloo_reconstructing_humans_dressed_in_loose_garments_from_monocular_video_in_th/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReLoo: Reconstructing Humans Dressed in Loose Garments from Monocular Video in the Wild
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.15269](https://arxiv.org/abs/2409.15269)  
 **Code**: [Available](https://moygcc.github.io/ReLoo/)  
 **Area**: Human Understanding  
-**Keywords**: Human Reconstruction, Loose Garments, Virtual Bones, Layered Neural Representation, Monocular Video
+**Keywords**: Human Reconstruction, Loose Garments, Virtual Bones, Layered Neural Representation, Monocular Video  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/reloo_reconstructing_humans_dressed_in_loose_garments_from_monocular_video_in_th/](https://en.papernotes.org/ECCV2024/human_understanding/reloo_reconstructing_humans_dressed_in_loose_garments_from_monocular_video_in_th/)  
 
 ## TL;DR
 

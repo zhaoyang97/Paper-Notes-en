@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3179ea32d3907556
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/seggbc_justifiable_coarse-to-fine_granular-ball_computing_for_enhancing_clusteri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/seggbc_justifiable_coarse-to-fine_granular-ball_computing_for_enhancing_clusteri/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegGBC: Justifiable Coarse-to-Fine Granular-Ball Computing for Enhancing Clustering Image Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chong_SegGBC_Justifiable_Coarse-to-Fine_Granular-Ball_Computing_for_Enhancing_Clustering_Image_Segmentation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Semantic Segmentation (Unsupervised Clustering Segmentation / Granular-Ball Computing)  
-**Keywords**: Granular-Ball Computing, Unsupervised Segmentation, Clustering Segmentation, Intuitionistic Fuzzy Sets, Multi-granularity Representation
+**Keywords**: Granular-Ball Computing, Unsupervised Segmentation, Clustering Segmentation, Intuitionistic Fuzzy Sets, Multi-granularity Representation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/seggbc_justifiable_coarse-to-fine_granular-ball_computing_for_enhancing_clusteri/](https://en.papernotes.org/CVPR2026/segmentation/seggbc_justifiable_coarse-to-fine_granular-ball_computing_for_enhancing_clusteri/)  
 
 ## TL;DR
 SegGBC introduces the "Granular-Ball Computing (GBC)" paradigm, a coarse-to-fine multi-granularity clustering approach, to image segmentation for the first time. It explicitly models inherent image uncertainty using Intuitionistic Fuzzy Sets (IFS) and guides granular-ball splitting and merging with a semantic-aware "Semantic Compactness Measure for Granular Balls (SCMGB)." It can perform unsupervised segmentation independently and serves as a plug-and-play front end that enhances SA / mIoU of existing clustering segmentation methods by more than 3%.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 39501ec303a4cb2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/scaling_multi-task_bayesian_optimization_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/scaling_multi-task_bayesian_optimization_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Multi-Task Bayesian Optimization with Large Language Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 39501ec303a4cb2f
 **Code**: https://github.com/Yimeng-Zeng/BOLT  
 **Area**: Optimization / Bayesian Optimization / LLM for Optimization  
 **Keywords**: Multi-task Bayesian Optimization, Large Language Models, Initialization Transfer, Black-box Optimization, Self-augmented Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/scaling_multi-task_bayesian_optimization_with_large_language_models/](https://en.papernotes.org/ICLR2026/optimization/scaling_multi-task_bayesian_optimization_with_large_language_models/)  
 
 ## TL;DR
 BOLT distills a large number of historical Bayesian Optimization (BO) trajectories into an LLM, enabling the LLM to generate high-quality initial solutions for new tasks. These candidates are then passed to standard single-task BO for continued search, overcoming the performance saturation issues encountered by traditional multi-task BO as the number of tasks increases in domains such as database query plan optimization and antimicrobial peptide design.

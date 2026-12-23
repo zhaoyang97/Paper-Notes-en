@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: fee5d4745447bd43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Don't Need to Run Every Eval
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.24020](https://arxiv.org/abs/2606.24020)  
 **Code**: [https://github.com/microsoft/benchpress](https://github.com/microsoft/benchpress)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM evaluation, matrix completion, low-rank structure, probe selection, prediction reliability
+**Keywords**: LLM evaluation, matrix completion, low-rank structure, probe selection, prediction reliability  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/](https://en.papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/)  
 
 ## TL;DR
 Compiling a curated public score matrix of 84 frontier models across 133 benchmarks reveals an effectively rank-2 geometry, which the authors exploit in BenchPress—a logit-space rank-2 Bias-decomposed ALS predictor that recovers held-out scores to 4.63 MedAE at 100% coverage, reconstructs full scorecards to 3.93 MedAE from just five probe benchmarks, and pairs every prediction with a hybrid reliability score and conformal interval.

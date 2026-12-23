@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bc43843e6eae5ff3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoMaMa: Mask-Guided Video Matting via Generative Prior
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lim_VideoMaMa_Mask-Guided_Video_Matting_via_Generative_Prior_CVPR_2026_paper.html)  
 **Code**: https://cvlab-kaist.github.io/VideoMaMa (Project Page)  
 **Area**: Video Matting / Segmentation  
-**Keywords**: Video Matting, alpha matte, Video Diffusion Prior, Pseudo-labeling, SAM2
+**Keywords**: Video Matting, alpha matte, Video Diffusion Prior, Pseudo-labeling, SAM2  
+**Web**: [https://en.papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/](https://en.papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/)  
 
 ## TL;DR
 VideoMaMa utilizes a pre-trained video diffusion model (SVD) to "translate" coarse binary segmentation masks into pixel-accurate alpha mattes. Trained solely on synthetic data, it achieves zero-shot generalization to real videos. It automatically converts SA-V segmentation annotations into MA-V, a matting dataset featuring over 50,000 real video clips, which is subsequently used to fine-tune a standard SAM2 into a more robust matting model, SAM2-Matte.

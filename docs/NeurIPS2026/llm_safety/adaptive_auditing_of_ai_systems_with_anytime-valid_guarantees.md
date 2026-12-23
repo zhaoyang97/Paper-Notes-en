@@ -16,13 +16,17 @@ tags:
 - dueling hypothesis testing
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Auditing of AI Systems with Anytime-Valid Guarantees
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07002](https://arxiv.org/abs/2605.07002)  
 **Code**: [https://github.com/jjfenglab/safe-adaptive-testing](https://github.com/jjfenglab/safe-adaptive-testing)  
 **Area**: Safety  
-**Keywords**: Safe Anytime-Valid Inference (SAVI), e-processes, adaptive auditing, failure mode detection, dueling hypothesis testing
+**Keywords**: Safe Anytime-Valid Inference (SAVI), e-processes, adaptive auditing, failure mode detection, dueling hypothesis testing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/](https://en.papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/)  
 
 ## TL;DR
 This paper introduces a safe anytime-valid inference framework for adaptive AI auditing that formalizes testing as dueling hypothesis tests between the model and the auditor, deploying dual e-processes to provide rigorous finite-sample Type-I error control under arbitrary adaptive sampling and optional stopping.

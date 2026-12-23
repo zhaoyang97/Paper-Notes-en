@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efbee7b68a759ea8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/beyond_final_answers_crystal_benchmark_for_transparent_multimodal_reasoning_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/beyond_final_answers_crystal_benchmark_for_transparent_multimodal_reasoning_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Final Answers: CRYSTAL Benchmark for Transparent Multimodal Reasoning Evaluation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13099](https://arxiv.org/abs/2603.13099)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: multimodal reasoning, benchmark, step-level evaluation, process reward, GRPO
+**Keywords**: multimodal reasoning, benchmark, step-level evaluation, process reward, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/beyond_final_answers_crystal_benchmark_for_transparent_multimodal_reasoning_eval/](https://en.papernotes.org/CVPR2025/vlm_reasoning/beyond_final_answers_crystal_benchmark_for_transparent_multimodal_reasoning_eval/)  
 
 ## TL;DR
 This paper proposes the CRYSTAL benchmark (6372 instances) to evaluate MLLMs at the intermediate reasoning step level using Match F1 and Ordered Match F1. It reveals widespread cherry-picking behaviors and disordered reasoning processes, and introduces a CPR-Curriculum training strategy to improve reasoning quality.

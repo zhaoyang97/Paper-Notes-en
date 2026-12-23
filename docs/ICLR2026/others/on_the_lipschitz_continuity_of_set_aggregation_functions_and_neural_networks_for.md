@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 41b9e873fafdd0a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Lipschitz Continuity of Set Aggregation Functions and Neural Networks for Sets
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.24403](https://arxiv.org/abs/2505.24403)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Lipschitz Continuity, Set Aggregation Functions, Multiset, Robustness, Generalization
+**Keywords**: Lipschitz Continuity, Set Aggregation Functions, Multiset, Robustness, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/](https://en.papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 00be99ccf576bd0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Just Fine-tune the Agent, Tune the Environment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.10197](https://arxiv.org/abs/2510.10197)  
 **Code**: [https://github.com/inclusionAI/AWorld-RL/tree/main/EnvTuning](https://github.com/inclusionAI/AWorld-RL/tree/main/EnvTuning)  
 **Area**: Reinforcement Learning / LLM Agent  
-**Keywords**: Environment Tuning, LLM Agent, Multi-turn Tool Use, Curriculum Learning, Reinforcement Learning
+**Keywords**: Environment Tuning, LLM Agent, Multi-turn Tool Use, Curriculum Learning, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/](https://en.papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/)  
 
 ## TL;DR
 

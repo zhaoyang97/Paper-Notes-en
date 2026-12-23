@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a7f57a32e1aed5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/mixed_signals_a_diverse_point_cloud_dataset_for_heterogeneous_lidar_v2x_collabor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/mixed_signals_a_diverse_point_cloud_dataset_for_heterogeneous_lidar_v2x_collabor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixed Signals: A Diverse Point Cloud Dataset for Heterogeneous LiDAR V2X Collaboration
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.14156](https://arxiv.org/abs/2502.14156)  
 **Code**: [https://mixedsignalsdataset.cs.cornell.edu/](https://mixedsignalsdataset.cs.cornell.edu/)  
 **Area**: Autonomous Driving
-**Keywords**: V2X Collaborative Perception, Point Cloud Dataset, Heterogeneous Sensors, 3D Object Detection, Vulnerable Road Users
+**Keywords**: V2X Collaborative Perception, Point Cloud Dataset, Heterogeneous Sensors, 3D Object Detection, Vulnerable Road Users  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/mixed_signals_a_diverse_point_cloud_dataset_for_heterogeneous_lidar_v2x_collabor/](https://en.papernotes.org/ICCV2025/autonomous_driving/mixed_signals_a_diverse_point_cloud_dataset_for_heterogeneous_lidar_v2x_collabor/)  
 
 ## TL;DR
 

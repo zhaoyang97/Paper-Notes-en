@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc1293193b017969
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCoQA: A Benchmark for Tool-Augmented and Multi-Step Reasoning in Real Estate Question and Answering
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17944](https://arxiv.org/abs/2604.17944)  
 **Code**: [https://github.com/Husky-989/ReCoQA](https://github.com/Husky-989/ReCoQA)  
 **Area**: LLM Reasoning  
-**Keywords**: Tool-augmented reasoning, Multi-step reasoning, Real estate QA, Multi-Agent framework, Benchmark dataset
+**Keywords**: Tool-augmented reasoning, Multi-step reasoning, Real estate QA, Multi-Agent framework, Benchmark dataset  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/](https://en.papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/)  
 
 ## TL;DR
 This paper constructs ReCoQA—a large-scale benchmark containing 29,270 real estate QA pairs—which requires models to integrate database queries and map API calls for hybrid multi-source reasoning. A hierarchical multi-agent framework, HIRE-Agent, is proposed as a strong baseline, systematically revealing the bottlenecks of existing LLMs in complex reasoning within vertical domains.

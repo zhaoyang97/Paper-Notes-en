@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17e5b6eff4434980
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analytic Bijections for Smooth and Interpretable Normalizing Flows
 
 **Conference**: ICML2026  
 **arXiv**: [2601.10774](https://arxiv.org/abs/2601.10774)  
 **Code**: TBD  
 **Area**: Normalizing Flows / Generative Models / Density Estimation / Interpretability  
-**Keywords**: Normalizing Flows, Analytic Bijections, Closed-form Inversion, Radial Flows, Lattice Field Theory
+**Keywords**: Normalizing Flows, Analytic Bijections, Closed-form Inversion, Radial Flows, Lattice Field Theory  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/](https://en.papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/)  
 
 ## TL;DR
 This paper constructs three families of "globally smooth ($C^\infty$), defined on the entire $\mathbb{R}$, and analytically invertible in closed-form" scalar bijections. These serve as plug-and-play replacements for splines or affine transforms in coupling flows and enable a directly parameterized **radial flow** that transforms the radius while preserving angular directions. The latter is highly stable to train, geometrically interpretable, and achieves comparable quality to coupling flows on targets with radial structures using three orders of magnitude fewer parameters.

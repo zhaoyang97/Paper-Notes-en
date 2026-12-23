@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e9930457f1ec470
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/deep_learning_for_subspace_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/deep_learning_for_subspace_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Learning for Subspace Regression
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.23249](https://arxiv.org/abs/2509.23249)  
 **Code**: [GitHub](https://github.com/VLSF/subreg)  
 **Area**: Scientific Computing  
-**Keywords**: subspace regression, Grassmann manifold, reduced order modeling, neural operator, eigenspace
+**Keywords**: subspace regression, Grassmann manifold, reduced order modeling, neural operator, eigenspace  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/deep_learning_for_subspace_regression/](https://en.papernotes.org/ICLR2026/physics/deep_learning_for_subspace_regression/)  
 
 ## TL;DR
 

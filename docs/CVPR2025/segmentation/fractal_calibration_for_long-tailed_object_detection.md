@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bcf3233a489cd40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/fractal_calibration_for_long-tailed_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/fractal_calibration_for_long-tailed_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fractal Calibration for Long-Tailed Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.11774](https://arxiv.org/abs/2410.11774)  
 **Code**: [https://github.com/kostas1515/FRACAL](https://github.com/kostas1515/FRACAL)  
 **Area**: Object Detection  
-**Keywords**: Long-Tailed Distribution, Post-Calibration, Fractal Dimension, Logit Adjustment, Spatial Awareness
+**Keywords**: Long-Tailed Distribution, Post-Calibration, Fractal Dimension, Logit Adjustment, Spatial Awareness  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/fractal_calibration_for_long-tailed_object_detection/](https://en.papernotes.org/CVPR2025/segmentation/fractal_calibration_for_long-tailed_object_detection/)  
 
 ## TL;DR
 

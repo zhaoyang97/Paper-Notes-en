@@ -15,6 +15,9 @@ date: 2026-10-31
 content_hash: 51ee5b8ddfa2d092
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/visgym_diverse_customizable_scalableenvironments_for_multimodal_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/visgym_diverse_customizable_scalableenvironments_for_multimodal_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisGym: Diverse, Customizable, Scalable Environments for Multimodal Agents
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: 51ee5b8ddfa2d092
 **Code**: [https://github.com/visgym/visgym](https://github.com/visgym/visgym)  
 **Area**: Multimodal VLM  
 **Keywords**: multimodal agents, interactive decision-making, vision gym environments, failure mode diagnosis, heuristic solver SFT  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/visgym_diverse_customizable_scalableenvironments_for_multimodal_agents/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/visgym_diverse_customizable_scalableenvironments_for_multimodal_agents/)  
 
 ## TL;DR
 VisGym introduces 17 diverse, long-horizon visually interactive environments with fine-grained parameterization and heuristic multi-step oracle solvers, providing controlled cross-domain diagnoses of 12 frontier VLMs that reveal long-context reverse-scaling and visual grounding bottlenecks, while substantially boosting generalization via information-revealing SFT demonstrations.

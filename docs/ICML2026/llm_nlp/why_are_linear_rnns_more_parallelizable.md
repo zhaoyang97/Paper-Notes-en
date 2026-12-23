@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 60b56896ded0f853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Are Linear RNNs More Parallelizable?
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 60b56896ded0f853
 **Code**: https://arg-git.informatik.uni-kl.de/pub/LinearRNN  
 **Area**: LLM Efficiency / Sequence Model Theory / Parallel Computing  
 **Keywords**: Linear RNN, Parallelization, Circuit Complexity, Expressivity, Long Context Architectures  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/](https://en.papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/)  
 
 ## TL;DR
 This paper uses circuit complexity to strictly explain why Linear RNNs are more easily parallelized like Transformers compared to traditional non-linear RNNs: LRNNs fall within arithmetic circuit classes of approximate log-depth, whereas non-linear RNNs can express harder-to-parallelize $\mathsf{logspace}$ / $\mathsf{polynomial}$-time complete problems, forming a fundamental trade-off between expressivity and parallelizability.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 191629a2a50413fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/samo_a_lightweight_sharpness-aware_approach_for_multi-task_optimization_with_joi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/samo_a_lightweight_sharpness-aware_approach_for_multi-task_optimization_with_joi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAMO: A Lightweight Sharpness-Aware Approach for Multi-Task Optimization with Joint Global-Local Perturbation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07883](https://arxiv.org/abs/2507.07883)  
 **Code**: [GitHub](https://github.com/OptMN-Lab/SAMO)  
 **Area**: Model Compression
-**Keywords**: Multi-task learning, sharpness-aware minimization, gradient conflict, zeroth-order gradient estimation, layer-wise normalization
+**Keywords**: Multi-task learning, sharpness-aware minimization, gradient conflict, zeroth-order gradient estimation, layer-wise normalization  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/samo_a_lightweight_sharpness-aware_approach_for_multi-task_optimization_with_joi/](https://en.papernotes.org/ICCV2025/model_compression/samo_a_lightweight_sharpness-aware_approach_for_multi-task_optimization_with_joi/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3dbe2618238cb467
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/m3hg_multimodal_multi-scale_and_multi-type_node_heterogeneous_graph_for_emotion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/m3hg_multimodal_multi-scale_and_multi-type_node_heterogeneous_graph_for_emotion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # M3HG: Multimodal, Multi-scale, and Multi-type Node Heterogeneous Graph for Emotion Cause Triplet Extraction in Conversations
 
 **Conference**: ACL 2025  
 **arXiv**: [2508.18740](https://arxiv.org/abs/2508.18740)  
 **Code**: [https://github.com/redifinition/M3HG](https://github.com/redifinition/M3HG)  
 **Area**: Graph Learning  
-**Keywords**: Multimodal Emotion Cause Analysis, Heterogeneous Graph Attention Network, Emotion-Cause Triplet Extraction, Multi-scale Semantic Fusion, Conversation Emotion Analysis
+**Keywords**: Multimodal Emotion Cause Analysis, Heterogeneous Graph Attention Network, Emotion-Cause Triplet Extraction, Multi-scale Semantic Fusion, Conversation Emotion Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/m3hg_multimodal_multi-scale_and_multi-type_node_heterogeneous_graph_for_emotion_/](https://en.papernotes.org/ACL2025/graph_learning/m3hg_multimodal_multi-scale_and_multi-type_node_heterogeneous_graph_for_emotion_/)  
 
 ## TL;DR
 

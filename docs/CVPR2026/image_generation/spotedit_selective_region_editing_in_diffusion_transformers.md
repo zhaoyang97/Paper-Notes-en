@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 218a09fe1572112c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpotEdit: Selective Region Editing in Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_SpotEdit_Selective_Region_Editing_in_Diffusion_Transformers_CVPR_2026_paper.html)  
 **Code**: https://biangbiang0321.github.io/SpotEdit.github.io/ (Project Page)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Diffusion Transformer, Instructed Image Editing, Region Selection, Training-free, Inference Acceleration
+**Keywords**: Diffusion Transformer, Instructed Image Editing, Region Selection, Training-free, Inference Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/](https://en.papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/)  
 
 ## TL;DR
 SpotEdit is a training-free DiT image editing framework that exploits the phenomenon where "non-edited regions converge rapidly in the early stages of denoising." It utilizes perceptual similarity to automatically identify stable tokens, removes them from DiT computation to reuse conditional image features, and combines this with a time-annealed KV fusion mechanism to maintain context. It achieves a 1.7×–1.95× speedup on FLUX.1-Kontext with almost no loss in editing quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9eb03fd73a0633a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tropical Attention: Neural Algorithmic Reasoning for Combinatorial Algorithms
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17190](https://arxiv.org/abs/2505.17190)  
 **Code**: [GitHub](https://github.com/Baran-phys/Tropical-Attention/)  
 **Area**: Interpretability / Neural Algorithmic Reasoning
-**Keywords**: Tropical geometry, attention mechanism, combinatorial optimization, out-of-distribution generalization, neural algorithmic reasoning
+**Keywords**: Tropical geometry, attention mechanism, combinatorial optimization, out-of-distribution generalization, neural algorithmic reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/](https://en.papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/)  
 
 ## TL;DR
 Tropical Attention replaces softmax dot-product attention with tropical algebraic geometry, performing piecewise-linear reasoning in tropical projective space to align with the polyhedral decision structures of combinatorial algorithms. It is the first approach to extend neural algorithmic reasoning to NP-hard problems, comprehensively outperforming softmax baselines across three OOD generalization axes: length, magnitude, and noise.

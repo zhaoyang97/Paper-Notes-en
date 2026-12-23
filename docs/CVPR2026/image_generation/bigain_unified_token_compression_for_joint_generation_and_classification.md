@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 490f60e62343482d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/bigain_unified_token_compression_for_joint_generation_and_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/bigain_unified_token_compression_for_joint_generation_and_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiGain: Unified Token Compression for Joint Generation and Classification
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.12240](https://arxiv.org/abs/2603.12240)  
 **Code**: [Greenoso/BiGain](https://github.com/Greenoso/BiGain)  
 **Area**: Image Generation  
-**Keywords**: Diffusion model acceleration, token compression, frequency-aware, joint generation-classification optimization, training-free
+**Keywords**: Diffusion model acceleration, token compression, frequency-aware, joint generation-classification optimization, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/bigain_unified_token_compression_for_joint_generation_and_classification/](https://en.papernotes.org/CVPR2026/image_generation/bigain_unified_token_compression_for_joint_generation_and_classification/)  
 
 ## TL;DR
 

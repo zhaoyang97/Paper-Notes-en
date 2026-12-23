@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ecfceb8fe05e426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/wavrag_audio-integrated_retrieval_augmented_generation_for_spoken_dialogue_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/wavrag_audio-integrated_retrieval_augmented_generation_for_spoken_dialogue_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # WavRAG: Audio-Integrated Retrieval Augmented Generation for Spoken Dialogue Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14727](https://arxiv.org/abs/2502.14727)  
 **Code**: None  
 **Area**: Spoken Dialogue / RAG  
-**Keywords**: Retrieval-Augmented Generation, Spoken Dialogue, Multimodal Retrieval, End-to-End Audio, Chain-of-Thought
+**Keywords**: Retrieval-Augmented Generation, Spoken Dialogue, Multimodal Retrieval, End-to-End Audio, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/wavrag_audio-integrated_retrieval_augmented_generation_for_spoken_dialogue_model/](https://en.papernotes.org/ACL2025/audio_speech/wavrag_audio-integrated_retrieval_augmented_generation_for_spoken_dialogue_model/)  
 
 ## TL;DR
 

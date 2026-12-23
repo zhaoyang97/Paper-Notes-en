@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 17a0272b5d187827
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/robust_adverse_weather_removal_via_spectral-based_spatial_grouping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/robust_adverse_weather_removal_via_spectral-based_spatial_grouping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Adverse Weather Removal via Spectral-based Spatial Grouping (SSGformer)
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22498](https://arxiv.org/abs/2507.22498)  
 **Code**: [https://github.com/jeongyh98/SSGformer](https://github.com/jeongyh98/SSGformer)  
 **Area**: Image Restoration / Adverse Weather Removal
-**Keywords**: All-in-One weather removal, spectral decomposition, spatial grouping, Transformer, Sobel operator, SVD, attention mechanism
+**Keywords**: All-in-One weather removal, spectral decomposition, spatial grouping, Transformer, Sobel operator, SVD, attention mechanism  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/robust_adverse_weather_removal_via_spectral-based_spatial_grouping/](https://en.papernotes.org/ICCV2025/image_restoration/robust_adverse_weather_removal_via_spectral-based_spatial_grouping/)  
 
 ## TL;DR
 

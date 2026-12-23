@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 98819c74e3ed221f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/) for clean math rendering, diagrams, and cross-venue search.
+
 # KnowRL: Exploring Knowledgeable Reinforcement Learning for Factuality
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 98819c74e3ed221f
 **Code**: https://github.com/zjunlp/KnowRL  
 **Area**: Reinforcement Learning / Slow-thinking LLM / Factuality / Hallucination Mitigation  
 **Keywords**: Process-level reward, Atomic fact verification, GRPO, Knowledge boundary, Refusal incentive  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/](https://en.papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/)  
 
 ## TL;DR
 KnowRL integrates "atomic fact verification" as a process-level reward directly into the GRPO training loop, performing factual assessment on each step of the slow-thinking model's Chain-of-Thought (CoT). Simultaneously, it employs a "positive reward for refusal" strategy to teach the model to identify its own knowledge boundaries. This approach reduces the SimpleQA Incorrect Rate by 20.3% without compromising (and even slightly improving) reasoning capabilities like GPQA/AIME, while demonstrating cross-lingual transfer from English knowledge to Chinese QA.

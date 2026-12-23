@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fec20d568636fc3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Distill or Decide? Understanding the Algorithmic Trade-off in Partially Observable Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.03207](https://arxiv.org/abs/2510.03207)  
 **Code**: None  
 **Area**: Reinforcement Learning / Partially Observable RL
-**Keywords**: Partial observability, privileged information, expert distillation, Block MDP, algorithmic trade-off
+**Keywords**: Partial observability, privileged information, expert distillation, Block MDP, algorithmic trade-off  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/](https://en.papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/)  
 
 ## TL;DR
 

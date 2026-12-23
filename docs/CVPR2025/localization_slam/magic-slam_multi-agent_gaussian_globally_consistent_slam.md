@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 46a53277f4f42636
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGiC-SLAM: Multi-Agent Gaussian Globally Consistent SLAM
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16785](https://arxiv.org/abs/2411.16785)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Multi-Agent SLAM, 3D Gaussian Splatting, Loop Closure Detection, Map Fusion, Novel View Synthesis, DinoV2
+**Keywords**: Multi-Agent SLAM, 3D Gaussian Splatting, Loop Closure Detection, Map Fusion, Novel View Synthesis, DinoV2  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/](https://en.papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 341c2885c2886665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Natural Language Processing in Support of Evidence-based Medicine: A Scoping Review
 
 **Conference**: ACL2025  
@@ -24,7 +27,8 @@ content_hash: 341c2885c2886665
 **Code**: [GitHub](https://github.com/bionlplab/awesome-nlp-in-ebm)  
 **Institution**: Weill Cornell Medicine, Columbia University, University of Sydney  
 **Area**: LLM/NLP  
-**Keywords**: evidence-based medicine, NLP survey, clinical NLP, PICO extraction, clinical trial matching, systematic review, LLM
+**Keywords**: evidence-based medicine, NLP survey, clinical NLP, PICO extraction, clinical trial matching, systematic review, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/](https://en.papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/)  
 
 ## TL;DR
 

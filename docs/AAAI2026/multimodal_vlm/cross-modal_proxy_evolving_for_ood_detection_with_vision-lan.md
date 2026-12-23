@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3c12dd91bea4bce0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-modal Proxy Evolving for OOD Detection with Vision-Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.08476](https://arxiv.org/abs/2601.08476)  
 **Code**: Not released  
 **Area**: Multimodal VLM / OOD Detection
-**Keywords**: OOD Detection, VLM, Cross-modal Proxy Co-evolution, Zero-shot, Test-time Adaptation, CLIP, Negative Labels
+**Keywords**: OOD Detection, VLM, Cross-modal Proxy Co-evolution, Zero-shot, Test-time Adaptation, CLIP, Negative Labels  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/](https://en.papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/)  
 
 ## TL;DR
 

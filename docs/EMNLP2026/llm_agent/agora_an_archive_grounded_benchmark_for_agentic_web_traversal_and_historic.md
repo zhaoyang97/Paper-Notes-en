@@ -17,13 +17,17 @@ tags:
 - tool-use
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGORA: An Archive-Grounded Benchmark for Agentic Workplace Document Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [https://aclanthology.org/2026.emnlp-main.1237/](https://aclanthology.org/2026.emnlp-main.1237/)  
 **Code**: [https://github.com/KYLN24/Agora](https://github.com/KYLN24/Agora)  
 **Area**: LLM Agent  
-**Keywords**: benchmark, document reasoning, archive-grounded reasoning, multi-hop QA, tool-use
+**Keywords**: benchmark, document reasoning, archive-grounded reasoning, multi-hop QA, tool-use  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/](https://en.papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/)  
 
 ## TL;DR
 AGORA establishes an archive-grounded, cross-domain benchmark for agentic workplace document reasoning containing 9,664 authentic documents (372M tokens) across eight professional domains and 362 deterministic numeric queries, demonstrating that frontier LLM agents struggle to navigate messy corporate archives with even the strongest model reaching only 59.39% accuracy.

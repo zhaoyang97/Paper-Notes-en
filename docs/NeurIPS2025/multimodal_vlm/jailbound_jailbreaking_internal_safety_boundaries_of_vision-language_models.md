@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e107a1464cbe4cc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/jailbound_jailbreaking_internal_safety_boundaries_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/jailbound_jailbreaking_internal_safety_boundaries_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # JailBound: Jailbreaking Internal Safety Boundaries of Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19610](https://arxiv.org/abs/2505.19610)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / AI Safety / Adversarial Attacks
-**Keywords**: jailbreak, safety boundary, latent space attack, ELK, cross-modal perturbation
+**Keywords**: jailbreak, safety boundary, latent space attack, ELK, cross-modal perturbation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/jailbound_jailbreaking_internal_safety_boundaries_of_vision-language_models/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/jailbound_jailbreaking_internal_safety_boundaries_of_vision-language_models/)  
 
 ## TL;DR
 Inspired by the Eliciting Latent Knowledge (ELK) framework, this paper is the first to reveal that VLMs possess approximable safety decision boundaries in the latent space of fusion layers. It proposes JailBound, a two-stage attack framework comprising Safety Boundary Probing and Safety Boundary Crossing, which jointly optimizes image and text adversarial perturbations to cross this boundary. JailBound achieves average attack success rates of 94.32% and 67.28% in white-box and black-box settings, respectively, significantly surpassing the state of the art.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de5a9bd4952364c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/rlaif-v_open-source_ai_feedback_leads_to_super_gpt-4v_trustworthiness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/rlaif-v_open-source_ai_feedback_leads_to_super_gpt-4v_trustworthiness/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLAIF-V: Open-Source AI Feedback Leads to Super GPT-4V Trustworthiness
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.17220](https://arxiv.org/abs/2405.17220)  
 **Code**: [https://github.com/RLHF-V/RLAIF-V](https://github.com/RLHF-V/RLAIF-V)  
 **Area**: Multimodal VLM  
-**Keywords**: AI Feedback, Hallucination Suppression, Preference Learning, Open-Source Alignment, Inference-Time Scaling
+**Keywords**: AI Feedback, Hallucination Suppression, Preference Learning, Open-Source Alignment, Inference-Time Scaling  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/rlaif-v_open-source_ai_feedback_leads_to_super_gpt-4v_trustworthiness/](https://en.papernotes.org/CVPR2025/multimodal_vlm/rlaif-v_open-source_ai_feedback_leads_to_super_gpt-4v_trustworthiness/)  
 
 ## TL;DR
 

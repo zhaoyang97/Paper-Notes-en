@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0567562fbee703ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BIRD: Behavior Induction via Representation-structure Distillation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jbJGhHpwmJ](https://openreview.net/forum?id=jbJGhHpwmJ)  
 **Code**: https://github.com/gpogoncheff/bird  
 **Area**: Alignment / Behavior Transfer / Weak-to-Strong Generalization  
-**Keywords**: Representation Structure Distillation, CKA, Weak-to-Strong Generalization, Safety Alignment, Behavior Transfer
+**Keywords**: Representation Structure Distillation, CKA, Weak-to-Strong Generalization, Safety Alignment, Behavior Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/](https://en.papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/)  
 
 ## TL;DR
 BIRD transfers "alignment behaviors" such as robustness and safety from a heterogeneous teacher to a student by matching the internal representation **structure** (the geometry of pairwise similarities within a batch, measured via CKA) of the student to that of an aligned teacher. The teacher and student can differ entirely in tasks, data, architectures, and output spaces. In image OOD robustness transfer, BIRD achieves up to 18% higher robust accuracy than fine-tuning, transfer learning, or continual learning, and enables weak-to-strong transfer from a teacher $25\times$ smaller than the student.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1acf52b8b82b3b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # PartSAM: A Scalable Promptable Part Segmentation Model Trained on Native 3D Data
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21965](https://arxiv.org/abs/2509.21965)  
 **Code**: [https://czvvd.github.io/PartSAMPage/](https://czvvd.github.io/PartSAMPage/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D part segmentation, SAM, prompt-based, native 3D data, open-world
+**Keywords**: 3D part segmentation, SAM, prompt-based, native 3D data, open-world  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/](https://en.papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/)  
 
 ## TL;DR
 The study proposes PartSAM, the first promptable part segmentation model trained on large-scale native 3D data. It employs a dual-branch triplane encoder (combining a frozen SAM prior with a learnable 3D branch) and a SAM-style decoder. Through a model-in-the-loop annotation pipeline, the authors constructed over 5 million shape-part pairs, achieving performance that outperforms Point-SAM by over 90% in single-click IoU under open-world settings.

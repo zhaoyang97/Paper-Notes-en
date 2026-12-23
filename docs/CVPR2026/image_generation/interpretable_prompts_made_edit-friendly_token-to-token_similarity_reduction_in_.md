@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d85694d1d2d6e7f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Prompts made Edit-Friendly: Token-to-Token Similarity Reduction in dLLMs for Edit-Friendly Hard Prompt Inversion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Devulapally_Interpretable_Prompts_made_Edit-Friendly_Token-to-Token_Similarity_Reduction_in_dLLMs_for_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Hard Prompt Inversion, Discrete Diffusion Language Models (dLLMs), CLIP Guidance, Editable Prompts, Text-to-Image
+**Keywords**: Hard Prompt Inversion, Discrete Diffusion Language Models (dLLMs), CLIP Guidance, Editable Prompts, Text-to-Image  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/](https://en.papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/)  
 
 ## TL;DR
 For the task of reconstructing text-to-image prompts from a reference image, this paper proposes replacing autoregressive beam search with a discrete diffusion language model (dLLM) for prompt generation. It then simultaneously infuses a CLIP alignment reward and a novel **token-to-token similarity (disentanglement) reward** during the sampling process. This ensures that the inverted prompts are readable, aligned with the reference image, and highly stable under local edits (such as token swapping or appending), while operating approximately 10× faster than hard prompt inversion baselines.

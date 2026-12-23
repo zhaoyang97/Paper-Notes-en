@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 625349a6ecb9d4a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End Compression for Tabular Foundation Models
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: 625349a6ecb9d4a9
 **Code**: https://github.com/machinelearningnuremberg/TACO (Available)  
 **Area**: Model Compression / Tabular Foundation Models / In-context Learning  
 **Keywords**: Tabular Foundation Models, Context Compression, TabPFN, End-to-End Meta-Learning, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/](https://en.papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/)  
 
 ## TL;DR
 TACO attaches a learnable transformer compressor in front of TabPFN-like tabular foundation models. It compresses $N$ rows of training context into $K\ll N$ rows of latent representations before feeding them to the predictor. Through end-to-end joint meta-learning, it achieves a 94x inference speedup and 97% memory saving at a 1% compression rate with almost no loss in ROC-AUC.

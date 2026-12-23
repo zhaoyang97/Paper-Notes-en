@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96cdae1b21e79724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/nec-diff_noise-robust_event-raw_complementary_diffusion_for_seeing_motion_in_ext/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/nec-diff_noise-robust_event-raw_complementary_diffusion_for_seeing_motion_in_ext/) for clean math rendering, diagrams, and cross-venue search.
+
 # NEC-Diff: Noise-Robust Event–RAW Complementary Diffusion for Seeing Motion in Extreme Darkness
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20005](https://arxiv.org/abs/2603.20005)  
 **Code**: [https://github.com/jinghan-xu/NEC-Diff](https://github.com/jinghan-xu/NEC-Diff)  
 **Area**: Image Restoration / Low-light Enhancement  
-**Keywords**: Extreme low-light imaging, Event camera, RAW image, Collaborative denoising, Diffusion model
+**Keywords**: Extreme low-light imaging, Event camera, RAW image, Collaborative denoising, Diffusion model  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/nec-diff_noise-robust_event-raw_complementary_diffusion_for_seeing_motion_in_ext/](https://en.papernotes.org/CVPR2026/image_restoration/nec-diff_noise-robust_event-raw_complementary_diffusion_for_seeing_motion_in_ext/)  
 
 ## TL;DR
 

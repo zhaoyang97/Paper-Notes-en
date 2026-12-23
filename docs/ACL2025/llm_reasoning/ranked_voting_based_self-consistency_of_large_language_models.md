@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a039632e614bee38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ranked Voting based Self-Consistency of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.10772](https://arxiv.org/abs/2505.10772)  
 **Code**: [https://github.com/szu-tera/RankedVotingSC](https://github.com/szu-tera/RankedVotingSC)  
 **Area**: LLM Reasoning  
-**Keywords**: Self-Consistency, Ranked Voting, Borda Count, Instant Runoff Voting, MRR
+**Keywords**: Self-Consistency, Ranked Voting, Borda Count, Instant Runoff Voting, MRR  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/](https://en.papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/)  
 
 ## TL;DR
 Upgrades the majority voting in Self-Consistency to ranked voting, allowing the LLM to generate a preference ranking of multiple candidate answers for each reasoning path instead of a single answer. It uses three ranked voting methods (IRV/BCV/MRRV) to aggregate ranking information across multiple reasoning paths, consistently performing better than traditional SC on six datasets with a maximum improvement of 12.46%.

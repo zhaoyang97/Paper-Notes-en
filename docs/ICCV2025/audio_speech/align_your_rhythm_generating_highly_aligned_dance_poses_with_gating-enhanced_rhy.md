@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 178286c1a3fb266a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align Your Rhythm: Generating Highly Aligned Dance Poses with Gating-Enhanced Rhythm-Aware Feature Representation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.17340](https://arxiv.org/abs/2503.17340)  
 **Code**: [https://danceba.github.io/](https://danceba.github.io/)  
 **Area**: Human Understanding / Music-Driven Dance Generation
-**Keywords**: music-driven dance generation, rhythm alignment, gated attention, Mamba, human motion generation
+**Keywords**: music-driven dance generation, rhythm alignment, gated attention, Mamba, human motion generation  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/](https://en.papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/)  
 
 ## TL;DR
 This paper proposes Danceba, a framework comprising three core modules — Phase-based Rhythm Extraction (PRE), Temporal Gated Causal Attention (TGCA), and Parallel Mamba Motion Modeling (PMMM) — to achieve music-driven dance generation with high rhythm alignment and diversity, attaining a 48.68% improvement in FIDk and a 12% improvement in BAS on the AIST++ dataset.

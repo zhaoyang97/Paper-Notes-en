@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5ed002011e6c2aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Dynamics Self-Attention for Spiking Transformers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e5ed002011e6c2aa
 **Code**: To be confirmed  
 **Area**: Spiking Neural Network / Energy-Efficient Vision Transformer  
 **Keywords**: Spiking Neural Network, Spiking Transformer, Self-Attention, Local Receptive Field, Neuronal Dynamics, Energy-Efficient Vision  
+**Web**: [https://en.papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/](https://en.papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/)  
 
 ## TL;DR
 This paper analyzes the bottlenecks of Spiking Self-Attention (SSA) from two perspectives: "lack of local modeling capability" and "high storage overhead of attention matrices." It proposes LRF-Dyn: first, it re-incorporates local bias into SSA using a Local Receptive Field (LRF) to improve accuracy; then, it rewrites the attention calculation into a recursive form that only requires storing membrane potentials by leveraging "charge-fire-reset" neuronal dynamics. This significantly reduces inference memory while pushing the accuracy of Spiking Transformers close to that of ANNs.

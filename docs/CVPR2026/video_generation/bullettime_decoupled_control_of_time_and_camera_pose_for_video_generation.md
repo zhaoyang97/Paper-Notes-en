@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 423750a041c19752
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BulletTime: Decoupled Control of Time and Camera Pose for Video Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 423750a041c19752
 **Code**: https://19reborn.github.io/Bullet4D/ (Project page; code/data/models promised to be open-sourced, not yet released)  
 **Area**: Video Generation / Controllable Video Generation / Diffusion Models  
 **Keywords**: 4D Controllable Generation, Time-Camera Decoupling, Time-RoPE, AdaLN, Video Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/)  
 
 ## TL;DR
 To address the issue where video diffusion models couple "scene dynamics" and "camera movement" on the same video-time axis, BulletTime decomposes it into two orthogonal conditional paths: "world time $\tau_{world}$" and "camera pose $c$". It uses Time-RoPE + AdaLN to inject continuous time and 4D-RoPE + Camera-AdaLN to inject viewpoints. A synthetic dataset with independent time/camera variations is utilized to supervise decoupling. This supports flexible 4D control such as "Bullet Time" (moving camera, frozen time), with control precision surpassing two-stage baselines that combine camera methods with temporal remapping on both synthetic and real videos.

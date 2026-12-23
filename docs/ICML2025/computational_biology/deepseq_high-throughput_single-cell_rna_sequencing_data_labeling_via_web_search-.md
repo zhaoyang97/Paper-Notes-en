@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c30cb26ed2fc1263
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepSeq: High-Throughput Single-Cell RNA Sequencing Data Labeling via Web Search-Augmented Agentic Generative AI Foundation Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.13817](https://arxiv.org/abs/2506.13817)  
 **Code**: [Available](https://github.com/saleemaldajani/deepseq)  
 **Area**: Medical Imaging/Bioinformatics  
-**Keywords**: Single-cell RNA sequencing, Large Language Models, Cell type annotation, Agentic AI, Foundation models
+**Keywords**: Single-cell RNA sequencing, Large Language Models, Cell type annotation, Agentic AI, Foundation models  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/](https://en.papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1441b7a2a765c3fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/a2search_ambiguity-aware_question_answering_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/a2search_ambiguity-aware_question_answering_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A$^2$Search: Ambiguity-Aware Question Answering with Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1441b7a2a765c3fa
 **Code**: [https://github.com/zfj1998/A2Search](https://github.com/zfj1998/A2Search)  
 **Area**: Reinforcement Learning / Agent Search / Open-Domain Question Answering  
 **Keywords**: Ambiguous QA, Reinforcement Learning, GRPO, Multi-hop QA, Annotation-free, AnsF1 Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/a2search_ambiguity-aware_question_answering_with_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/a2search_ambiguity-aware_question_answering_with_reinforcement_learning/)  
 
 ## TL;DR
 A$^2$Search proposes an **annotation-free** automatic pipeline to mine multiple valid answers for "ambiguous questions" from existing QA data. By employing a multi-answer friendly AnsF1 reward for GRPO reinforcement learning, a 7B model outperforms strong 32B baselines in multi-hop QA with only a single rollout.

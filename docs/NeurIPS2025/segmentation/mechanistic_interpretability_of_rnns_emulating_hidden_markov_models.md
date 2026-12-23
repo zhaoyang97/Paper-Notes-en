@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fc08bfe26f594b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_markov_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_markov_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanistic Interpretability of RNNs Emulating Hidden Markov Models
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.25674](https://arxiv.org/abs/2510.25674)  
 **Code**: [GitHub](https://github.com/EliaTorre/hmmrnn)  
 **Area**: Human Understanding  
-**Keywords**: RNN Interpretability, Hidden Markov Models, Noise-Driven Dynamics, Stochastic Resonance, Compositional Dynamical Primitives
+**Keywords**: RNN Interpretability, Hidden Markov Models, Noise-Driven Dynamics, Stochastic Resonance, Compositional Dynamical Primitives  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_markov_models/](https://en.papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_markov_models/)  
 
 ## TL;DR
 

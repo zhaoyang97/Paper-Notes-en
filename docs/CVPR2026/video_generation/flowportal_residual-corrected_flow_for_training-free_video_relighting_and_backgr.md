@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca14064d1b51eb59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowPortal: Residual-Corrected Flow for Training-Free Video Relighting and Background Replacement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_FlowPortal_Residual-Corrected_Flow_for_Training-Free_Video_Relighting_and_Background_Replacement_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://gaowenshuo.github.io/FlowPortalProject/) (Project page only, no open-source repository observed)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Video Relighting, Background Replacement, Training-free, Flow Editing, Residual Correction
+**Keywords**: Video Relighting, Background Replacement, Training-free, Flow Editing, Residual Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/](https://en.papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/)  
 
 ## TL;DR
 FlowPortal requires no model training. Instead, it utilizes "Residual-Corrected Flow" to transform off-the-shelf video diffusion flow models into editing models. By enforcing perfect reconstruction when source and target conditions are identical and specifically altering the lighting direction otherwise—supplemented by decoupled conditions, high-frequency transfer, and foreground masks—it achieves temporally coherent, structurally faithful, and naturally relit video editing and background replacement within 3–5 minutes.

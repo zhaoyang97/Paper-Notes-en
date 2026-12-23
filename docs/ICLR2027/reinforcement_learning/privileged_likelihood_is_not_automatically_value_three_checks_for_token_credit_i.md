@@ -14,13 +14,17 @@ content_hash: 289a9e02d518ea93
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privileged Likelihood is not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.09263](https://arxiv.org/abs/2608.09263)  
 **OpenReview**: [https://openreview.net/forum?id=vhGIb7G58i](https://openreview.net/forum?id=vhGIb7G58i)  
 **Area**: Reinforcement Learning  
-**Keywords**: On-Policy Self-Distillation, Token Credit Assignment, Privileged-Likelihood Score, Reinforcement Learning, Mathematical Reasoning
+**Keywords**: On-Policy Self-Distillation, Token Credit Assignment, Privileged-Likelihood Score, Reinforcement Learning, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/](https://en.papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/)  
 
 ## TL;DR
 This paper introduces a three-check diagnostic framework for on-policy self-distillation (OPSD) covering outcome alignment, cross-fitted self-dependence, and loss-to-gradient dynamics, demonstrating that privileged-likelihood scores do not automatically track token action values: on AIME 2025 the score separates correct from incorrect trajectories at chance level (AUC=0.505) and all five dense RL variants trail outcome-only GRPO by 30–40 pp (24.2%–33.9% vs 64.2%), whereas on SciKnowEval Biology strong trajectory separation (AUC=0.813–0.924) accompanies +26.8–28.0 pp SDPO gains.

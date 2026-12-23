@@ -14,12 +14,16 @@ date: 2026-11-08
 content_hash: 7c0bf0f4797541de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_alignment/papo_stabilizing_rubric_integration_training_via_decoupled_advantage_normalizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_alignment/papo_stabilizing_rubric_integration_training_via_decoupled_advantage_normalizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAPO: Stabilizing Rubric Integration Training via Decoupled Advantage Normalization
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.444/)  
 **Area**: LLM Alignment  
-**Keywords**: Reinforcement Learning Alignment, Process Reward Model, GRPO, Decoupled Advantage Normalization, Reward Hacking Defense
+**Keywords**: Reinforcement Learning Alignment, Process Reward Model, GRPO, Decoupled Advantage Normalization, Reward Hacking Defense  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_alignment/papo_stabilizing_rubric_integration_training_via_decoupled_advantage_normalizati/](https://en.papernotes.org/EMNLP2026/llm_alignment/papo_stabilizing_rubric_integration_training_via_decoupled_advantage_normalizati/)  
 
 ## TL;DR
 To tackle signal exhaustion and lack of reasoning differentiation in outcome-reward (ORM) GRPO as well as catastrophic verbosity hacking in rubric-based process rewards (PRM), PAPO decouples advantage normalization by computing a global outcome advantage alongside a process advantage normalized strictly within the correct subset, sustaining non-zero gradients across all-correct groups while completely closing the incorrect-response hacking pathway.

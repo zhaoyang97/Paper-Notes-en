@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c637138685167e44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/) for clean math rendering, diagrams, and cross-venue search.
+
 # Logit-Margin Repulsion for Backdoor Defense
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Logit-Margin_Repulsion_for_Backdoor_Defense_CVPR_2026_paper.html)  
 **Code**: https://github.com/Trusted-LLM/LMR  
 **Area**: Safety  
-**Keywords**: Backdoor Attack, Backdoor Purification, Logit Margin, Conditional Backdoor, Selective Pruning
+**Keywords**: Backdoor Attack, Backdoor Purification, Logit Margin, Conditional Backdoor, Selective Pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/](https://en.papernotes.org/CVPR2026/llm_safety/logit-margin_repulsion_for_backdoor_defense/)  
 
 ## TL;DR
 LMR reformulates backdoor defense as a **geometric problem in logit space**: using only a minimal amount of clean samples (as low as 0.1%), it first locates the backdoor class, then artificially enlarges the margin between the "backdoor class logit and the strongest competitor logit" on clean data, and prunes classification head channels strongly correlated with the backdoor. This ensures that logit shifts caused by triggers or quantization/pruning are insufficient to flip the top-1 prediction, effectively defending against both traditional backdoors and conditional backdoors (quantization/pruning-based).

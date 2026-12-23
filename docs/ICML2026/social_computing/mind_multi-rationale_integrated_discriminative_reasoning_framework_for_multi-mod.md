@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 075300c7fd57f508
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIND: Multi-Rationale Integrated Discriminative Reasoning Framework for Multi-Modal Fake News
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29117](https://arxiv.org/abs/2605.29117)  
 **Code**: TBD  
 **Area**: Social Computing / Multi-modal Learning / Explainable Fake News Detection  
-**Keywords**: Multi-view Reasoning, Fake News Detection, Explainable Reasoning, LLM Integration
+**Keywords**: Multi-view Reasoning, Fake News Detection, Explainable Reasoning, LLM Integration  
+**Web**: [https://en.papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/](https://en.papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/)  
 
 ## TL;DR
 MIND provides an explainable and robust discriminative framework for fake news detection through **multi-view rationale generation + cross-rationale discriminative reasoning**. By simultaneously leveraging three types of LLM-generated rationales—fact-checking, modal consistency, and semantic plausibility—it achieves a 4-8% F1 improvement over SOTA on Weibo, Twitter, and Fakeddit.

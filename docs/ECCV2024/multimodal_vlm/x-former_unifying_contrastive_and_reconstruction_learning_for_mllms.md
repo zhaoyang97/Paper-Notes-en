@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbd9f85a57c13f5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-Former: Unifying Contrastive and Reconstruction Learning for MLLMs
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13851](https://arxiv.org/abs/2407.13851)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models (MLLMs), Contrastive Learning, Masked Image Modeling, Visual Representation, Q-Former
+**Keywords**: Multimodal Large Language Models (MLLMs), Contrastive Learning, Masked Image Modeling, Visual Representation, Q-Former  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/](https://en.papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/)  
 
 ## TL;DR
 

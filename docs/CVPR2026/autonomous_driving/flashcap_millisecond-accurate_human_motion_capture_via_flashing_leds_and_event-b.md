@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74a5ebd82d69c171
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/flashcap_millisecond-accurate_human_motion_capture_via_flashing_leds_and_event-b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/flashcap_millisecond-accurate_human_motion_capture_via_flashing_leds_and_event-b/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashCap: Millisecond-Accurate Human Motion Capture via Flashing LEDs and Event-Based Vision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19770](https://arxiv.org/abs/2603.19770)  
 **Code**: Coming Soon  
 **Area**: Autonomous Driving / Human Pose Estimation  
-**Keywords**: Event camera, Human motion capture, LED markers, High temporal resolution, Spiking neural networks
+**Keywords**: Event camera, Human motion capture, LED markers, High temporal resolution, Spiking neural networks  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/flashcap_millisecond-accurate_human_motion_capture_via_flashing_leds_and_event-b/](https://en.papernotes.org/CVPR2026/autonomous_driving/flashcap_millisecond-accurate_human_motion_capture_via_flashing_leds_and_event-b/)  
 
 ## TL;DR
 

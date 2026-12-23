@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4ee38c0c89bce5fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # MR. Illuminate: Zero-Shot Low-Light Image Enhancement with Diffusion Prior
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cho_MR._Illuminate_Zero-Shot_Low-Light_Image_Enhancement_with_Diffusion_Prior_CVPR_2026_paper.html)  
 **Code**: None (Not provided in the paper)  
 **Area**: Image Restoration / Low-Light Enhancement  
-**Keywords**: Low-light enhancement, zero-shot, diffusion prior, AdaIN, self-attention injection, color constancy
+**Keywords**: Low-light enhancement, zero-shot, diffusion prior, AdaIN, self-attention injection, color constancy  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/](https://en.papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/)  
 
 ## TL;DR
 MR. Illuminate utilizes a **completely frozen, zero-training, and zero-optimization** pre-trained diffusion model (SD v1.5) for low-light enhancement. It performs DDIM inversion on the input, applies AdaIN to align the statistics of the inverted latents with the standard normal distribution expected by the model for global luminance/color correction (Modulate), and injects self-attention features recorded during inversion into the sampling stage to restore local structures and colors (Refine). Without any auxiliary losses, degradation assumptions, or parameter tuning, it outperforms SOTA methods on standard benchmarks and maintains color constancy under varying illumination for the same scene.

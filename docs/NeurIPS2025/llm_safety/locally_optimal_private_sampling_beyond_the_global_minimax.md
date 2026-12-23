@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ebfafd37a7204a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locally Optimal Private Sampling: Beyond the Global Minimax
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.09485](https://arxiv.org/abs/2510.09485)  
 **Code**: [GitHub](https://github.com/hradghoukasian/private_sampling)  
 **Area**: Safety  
-**Keywords**: Local Differential Privacy, Private Sampling, Minimax Optimality, $f$-Divergence, Public Data
+**Keywords**: Local Differential Privacy, Private Sampling, Minimax Optimality, $f$-Divergence, Public Data  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/](https://en.papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/)  
 
 ## TL;DR
 

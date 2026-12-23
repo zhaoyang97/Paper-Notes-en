@@ -14,13 +14,17 @@ content_hash: 8fde934d565571e5
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Inverse Reinforcement Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.42104](https://arxiv.org/abs/2610.42104)  
 **OpenReview**: [https://openreview.net/forum?id=V7TOJEo6ZT](https://openreview.net/forum?id=V7TOJEo6ZT)  
 **Area**: Reinforcement Learning  
-**Keywords**: Inverse Reinforcement Learning, Hyperbolic Geometry, Maximum Entropy IRL, Riemannian Optimization, Conjunctive Feature Coding
+**Keywords**: Inverse Reinforcement Learning, Hyperbolic Geometry, Maximum Entropy IRL, Riemannian Optimization, Conjunctive Feature Coding  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/](https://en.papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/)  
 
 ## TL;DR
 This paper introduces Hyperbolic IRL, which parameterizes the reward function in Maximum Entropy IRL as the negative squared geodesic distance on a Lorentzian hyperboloid between state features and a learned parameter vector, outperforming linear and neural IRL baselines in low-data and high-density environments with linear-level parameter counts while revealing non-separable conjunctive feature coupling aligned with real human museum navigation.

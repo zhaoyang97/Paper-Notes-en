@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 9fb1966f32bcc15a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/do_not_abstain_identify_and_solve_the_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/do_not_abstain_identify_and_solve_the_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do not Abstain! Identify and Solve the Uncertainty
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 9fb1966f32bcc15a
 **Code**: [GitHub](https://github.com/somebodyhh1/ConfuseBench)  
 **Area**: Others  
 **Keywords**: Uncertainty Identification, ConfuseBench, InteractDPO, Uncertainty Classification, Retrieval-augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2025/others/do_not_abstain_identify_and_solve_the_uncertainty/](https://en.papernotes.org/ACL2025/others/do_not_abstain_identify_and_solve_the_uncertainty/)  
 
 ## TL;DR
 

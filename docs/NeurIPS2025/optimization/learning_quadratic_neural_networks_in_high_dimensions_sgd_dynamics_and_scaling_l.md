@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: dc53f99bc7a06a26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_quadratic_neural_networks_in_high_dimensions_sgd_dynamics_and_scaling_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_quadratic_neural_networks_in_high_dimensions_sgd_dynamics_and_scaling_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Quadratic Neural Networks in High Dimensions: SGD Dynamics and Scaling Laws
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_quadratic_neural_networks_in_high_dimensions_sgd_dynamics_and_scaling_l/](https://en.papernotes.org/NeurIPS2025/optimization/learning_quadratic_neural_networks_in_high_dimensions_sgd_dynamics_and_scaling_l/)  
 
 **arXiv**: [2508.03688](https://arxiv.org/abs/2508.03688)
 

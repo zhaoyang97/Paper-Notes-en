@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cb12327453ba40e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/omnivtg_a_large-scale_dataset_and_training_paradigm_for_open-world_video_tempora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/omnivtg_a_large-scale_dataset_and_training_paradigm_for_open-world_video_tempora/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniVTG: A Large-Scale Dataset and Training Paradigm for Open-World Video Temporal Grounding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.25276](https://arxiv.org/abs/2604.25276)  
 **Code**: https://github.com/oceanflowlab/OmniVTG  
 **Area**: Video Understanding / Video Temporal Grounding  
-**Keywords**: Video Temporal Grounding, Open-World, Rare Concepts, Self-Correction CoT, MLLM
+**Keywords**: Video Temporal Grounding, Open-World, Rare Concepts, Self-Correction CoT, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/omnivtg_a_large-scale_dataset_and_training_paradigm_for_open-world_video_tempora/](https://en.papernotes.org/CVPR2026/video_understanding/omnivtg_a_large-scale_dataset_and_training_paradigm_for_open-world_video_tempora/)  
 
 ## TL;DR
 Addressing the bottleneck where Video Temporal Grounding (VTG) fails to accurately locate "rare concepts" in open-world scenarios, the authors constructed OmniVTG—a large-scale dataset featuring 2,124 hours, 350,000 queries, and a vocabulary far exceeding the sum of existing datasets—using a "Semantic Coverage Iterative Expansion" pipeline. They further proposed a three-stage training paradigm (SFT→CoT→RL) based on "predict-then-self-correct," enabling Qwen2.5-VL-7B to achieve zero-shot SOTA on four public VTG benchmarks while maintaining nearly consistent performance on rare concepts.

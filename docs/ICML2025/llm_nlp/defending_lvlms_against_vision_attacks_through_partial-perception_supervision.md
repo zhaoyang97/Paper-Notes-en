@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 558dcdef4d465fd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/defending_lvlms_against_vision_attacks_through_partial-perception_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/defending_lvlms_against_vision_attacks_through_partial-perception_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Defending LVLMs Against Vision Attacks through Partial-Perception Supervision
 
 **Conference**: ICML2025  
 **arXiv**: [2412.12722](https://arxiv.org/abs/2412.12722)  
 **Code**: [GitHub](https://github.com/tools-only/DPS)  
 **Area**: LLM/NLP  
-**Keywords**: LVLM Security, Visual Adversarial Attack, Partial-Perception Supervision, Weak-to-Strong Learning, Black-box Defense, Jailbreak Defense
+**Keywords**: LVLM Security, Visual Adversarial Attack, Partial-Perception Supervision, Weak-to-Strong Learning, Black-box Defense, Jailbreak Defense  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/defending_lvlms_against_vision_attacks_through_partial-perception_supervision/](https://en.papernotes.org/ICML2025/llm_nlp/defending_lvlms_against_vision_attacks_through_partial-perception_supervision/)  
 
 ## TL;DR
 

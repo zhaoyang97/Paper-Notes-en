@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 6a190df5f495720d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfinityStar: Unified Spacetime AutoRegressive Modeling for Visual Generation
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 6a190df5f495720d
 - **Authors**: Jinlai Liu, Jian Han, Bin Yan, Hui Wu, et al.
 - **Institution**: ByteDance
 - **Code**: https://github.com/FoundationVision/InfinityStar
+- **Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/](https://en.papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/)
 
 ## TL;DR
 This paper proposes InfinityStar, the first purely discrete autoregressive model capable of generating industrial-grade 720p video. Through spacetime pyramid modeling, it unifies T2I/T2V/I2V/interactive long video generation, achieving a VBench score of 83.74 that surpasses HunyuanVideo, with inference speeds 10–32× faster than diffusion models.

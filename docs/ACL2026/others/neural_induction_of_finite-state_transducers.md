@@ -9,13 +9,18 @@ tags:
 date: 2026-05-08
 content_hash: d047168b74777241
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Induction of Finite-State Transducers
 
 **Conference**: ACL2026  
 **arXiv**: [2601.10918](https://arxiv.org/abs/2601.10918)  
 **Code**: TBD  
 **Area**: TBD  
-**Keywords**: TBD
+**Keywords**: TBD  
+**Web**: [https://en.papernotes.org/ACL2026/](https://en.papernotes.org/ACL2026/)  
 
 ## TL;DR
 To be added after reading the paper in depth.

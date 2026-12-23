@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1b4a142fec603417
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/the_confidence_trap_gender_bias_and_predictive_certainty_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/the_confidence_trap_gender_bias_and_predictive_certainty_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Confidence Trap: Gender Bias and Predictive Certainty in LLMs
 
 **Conference**: AAAI2026 Oral  
@@ -23,7 +26,8 @@ content_hash: 1b4a142fec603417
 **Authors**: Ahmed Sabir, Markus Kängsepp, Rajesh Sharma (University of Tartu)
 **Code**: [GitHub](https://github.com/ahmedssabir/GECE)  
 **Area**: AI Safety
-**Keywords**: LLM Fairness, Gender Bias, Confidence Calibration, Expected Calibration Error, Coreference Resolution, Gender-ECE
+**Keywords**: LLM Fairness, Gender Bias, Confidence Calibration, Expected Calibration Error, Coreference Resolution, Gender-ECE  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/the_confidence_trap_gender_bias_and_predictive_certainty_in_llms/](https://en.papernotes.org/AAAI2026/llm_safety/the_confidence_trap_gender_bias_and_predictive_certainty_in_llms/)  
 
 ## TL;DR
 

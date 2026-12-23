@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c035aca99618357f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/e2edev_benchmarking_large_language_models_in_end-to-end_software_development_tas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/e2edev_benchmarking_large_language_models_in_end-to-end_software_development_tas/) for clean math rendering, diagrams, and cross-venue search.
+
 # E2EDev: Benchmarking Large Language Models in End-to-End Software Development Task
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.14509](https://arxiv.org/abs/2510.14509)  
 **Code**: [https://github.com/SCUNLP/E2EDev](https://github.com/SCUNLP/E2EDev)  
 **Area**: LLM Evaluation  
-**Keywords**: End-to-End Software Development, Behavior-Driven Development, Benchmarking, Multi-agent Coding, Requirement Verification
+**Keywords**: End-to-End Software Development, Behavior-Driven Development, Benchmarking, Multi-agent Coding, Requirement Verification  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/e2edev_benchmarking_large_language_models_in_end-to-end_software_development_tas/](https://en.papernotes.org/ACL2026/llm_evaluation/e2edev_benchmarking_large_language_models_in_end-to-end_software_development_tas/)  
 
 ## TL;DR
 

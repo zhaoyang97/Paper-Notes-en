@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13a9da9b57901abb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/inconsistency-aware_minimization_improving_generalization_with_unlabeled_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/inconsistency-aware_minimization_improving_generalization_with_unlabeled_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inconsistency-Aware Minimization: Improving Generalization with Unlabeled Data
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31324](https://arxiv.org/abs/2605.31324)  
 **Code**: https://github.com/heesung-k/IAM  
 **Area**: Optimization and Regularization / Semi-supervised / Self-supervised  
-**Keywords**: Generalization bounds, Fisher Information Matrix, Sharpness-aware optimization, KL divergence regularization, unlabeled data
+**Keywords**: Generalization bounds, Fisher Information Matrix, Sharpness-aware optimization, KL divergence regularization, unlabeled data  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/inconsistency-aware_minimization_improving_generalization_with_unlabeled_data/](https://en.papernotes.org/ICML2026/self_supervised/inconsistency-aware_minimization_improving_generalization_with_unlabeled_data/)  
 
 ## TL;DR
 This paper proposes "local inconsistency" $S_\rho(\theta)$—the worst-case KL divergence within a parameter ball—which can be calculated using only unlabeled data. By employing it as a training regularization term, the resulting IAM optimizer performs comparably to or better than SAM/ASAM in supervised tasks and brings additional improvements in semi-supervised (FixMatch) and self-supervised (SimCLR) scenarios by leveraging unlabeled batches.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e6388fc73cca9fe6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/partial_fusion_of_neural_networks_efficient_tradeoffs_between_ensembles_and_weig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/partial_fusion_of_neural_networks_efficient_tradeoffs_between_ensembles_and_weig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partial Fusion of Neural Networks: Efficient Tradeoffs Between Ensembles and Weight Aggregation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e6388fc73cca9fe6
 **Code**: https://github.com/Fabian-Mor/partial_fusion_nn  
 **Area**: Model Compression  
 **Keywords**: Model Fusion, Ensembles, Partial Optimal Transport, Generalized Pruning, Neuron Similarity  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/partial_fusion_of_neural_networks_efficient_tradeoffs_between_ensembles_and_weig/](https://en.papernotes.org/ICML2026/model_compression/partial_fusion_of_neural_networks_efficient_tradeoffs_between_ensembles_and_weig/)  
 
 ## TL;DR
 The authors propose **Partial Fusion**: a method using partial optimal transport (partial OT) to merge only the "most similar" neurons between two networks while allowing the remaining neurons to exist independently. This creates a smooth, monotonic, and tunable accuracy–parameter curve between "weight aggregation (1× parameters)" and "full ensemble (2× parameters)". Furthermore, it is unified under a "generalized pruning of ensembles" perspective, enabling the same toolkit to compress individual models.

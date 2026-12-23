@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2dbd3b3b28a3abc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/megapairs_massive_data_synthesis_for_universal_multimodal_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/megapairs_massive_data_synthesis_for_universal_multimodal_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # MegaPairs: Massive Data Synthesis For Universal Multimodal Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.14475](https://arxiv.org/abs/2412.14475)  
 **Code**: To be released (complete dataset, model, and pipeline will be fully open-sourced)  
 **Area**: Multimodal VLM / Multimodal Retrieval  
-**Keywords**: Multimodal Retrieval, Data Synthesis, Composed Image Retrieval, Contrastive Learning, instruction tuning, Hard Negatives
+**Keywords**: Multimodal Retrieval, Data Synthesis, Composed Image Retrieval, Contrastive Learning, instruction tuning, Hard Negatives  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/megapairs_massive_data_synthesis_for_universal_multimodal_retrieval/](https://en.papernotes.org/ACL2025/multimodal_vlm/megapairs_massive_data_synthesis_for_universal_multimodal_retrieval/)  
 
 ## TL;DR
 

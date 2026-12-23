@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d8ef3d783170db4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaDA-MedV: Exploring Large Language Diffusion Models for Biomedical Image Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_LLaDA-MedV_Exploring_Large_Language_Diffusion_Models_for_Biomedical_Image_Understanding_CVPR_2026_paper.html)  
 **Code**: https://github.com/LLM-VLM-GSL/LLaDA-MedV  
 **Area**: Medical Imaging / Biomedical Multimodal  
-**Keywords**: Masked Diffusion Models, Biomedical VLM, Visual Instruction Tuning, Medical VQA, Controllable Response Length
+**Keywords**: Masked Diffusion Models, Biomedical VLM, Visual Instruction Tuning, Medical VQA, Controllable Response Length  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/](https://en.papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/)  
 
 ## TL;DR
 The general-domain masked diffusion language model LLaDA is introduced to the biomedical image understanding field for the first time via visual instruction tuning, resulting in the first diffusion-based biomedical VLM. It outperforms LLaVA-Med in open-ended medical dialogues, sets new SOTA records on the closed-set subsets of three VQA benchmarks, and enables explicit control over response length for more detailed answer generation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8d61928b360aa65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeometrySticker: Enabling Ownership Claim of Recolorized Neural Radiance Fields
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13390](https://arxiv.org/abs/2407.13390)  
 **Code**: [https://kevinhuangxf.github.io/GeometrySticker](https://kevinhuangxf.github.io/GeometrySticker) (Available, project page)  
 **Area**: Safety  
-**Keywords**: NeRF ownership protection, digital watermarking, geometric embedding, recolorization robustness, implicit representation security
+**Keywords**: NeRF ownership protection, digital watermarking, geometric embedding, recolorization robustness, implicit representation security  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/](https://en.papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c213d5c00b54261f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.14111](https://arxiv.org/abs/2507.14111)  
 **Code**: [GitHub](https://github.com/deepreinforce-ai/CUDA-L1)  
 **Area**: Reinforcement Learning  
-**Keywords**: CUDA optimization, contrastive reinforcement learning, LLM, code generation, GPU efficiency
+**Keywords**: CUDA optimization, contrastive reinforcement learning, LLM, code generation, GPU efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning/)  
 
 ## TL;DR
 

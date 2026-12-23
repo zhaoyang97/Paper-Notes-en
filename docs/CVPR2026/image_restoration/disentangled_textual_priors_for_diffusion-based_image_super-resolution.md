@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f6fd46e9f059f11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangled Textual Priors for Diffusion-based Image Super-Resolution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.07430](https://arxiv.org/abs/2603.07430)  
 **Code**: [GitHub](https://github.com/JL6666JL/DTPSR)  
 **Area**: Image Super-Resolution  
-**Keywords**: Diffusion-based SR, Text-guided, Disentangled Priors, Frequency-aware, Semantic Control
+**Keywords**: Diffusion-based SR, Text-guided, Disentangled Priors, Frequency-aware, Semantic Control  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/](https://en.papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/)  
 
 ## TL;DR
 

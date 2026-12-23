@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 703141e234acad44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/llavidal_a_large_language_vision_model_for_daily_activities_of_living/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/llavidal_a_large_language_vision_model_for_daily_activities_of_living/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLAVIDAL: A Large Language Vision Model for Daily Activities of Living
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.09390](https://arxiv.org/abs/2406.09390)  
 **Code**: [https://adl-x.github.io/](https://adl-x.github.io/)  
 **Area**: Video Understanding  
-**Keywords**: Daily activity understanding, large language-vision models, multimodal fusion, skeleton features, human-object interaction
+**Keywords**: Daily activity understanding, large language-vision models, multimodal fusion, skeleton features, human-object interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/llavidal_a_large_language_vision_model_for_daily_activities_of_living/](https://en.papernotes.org/CVPR2025/video_understanding/llavidal_a_large_language_vision_model_for_daily_activities_of_living/)  
 
 ## TL;DR
 

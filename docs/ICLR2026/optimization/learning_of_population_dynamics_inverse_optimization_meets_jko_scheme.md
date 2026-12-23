@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50f2eb8e640a737e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning of Population Dynamics: Inverse Optimization Meets JKO Scheme
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 50f2eb8e640a737e
 **Code**: [https://github.com/MuXauJl11110/iJKOnet](https://github.com/MuXauJl11110/iJKOnet)  
 **Area**: optimization / Wasserstein gradient flows / generative modeling  
 **Keywords**: JKO scheme, inverse optimization, Wasserstein gradient flow, population dynamics, adversarial training  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/](https://en.papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/)  
 
 ## TL;DR
 This paper proposes iJKOnet, which reformulates the task of "inferring energy functionals from discrete-time population snapshots" as an **inverse optimization problem**. By maximizing the gap between the optimal value of a JKO step and the value at the ground-truth measure, a min-max objective is derived. This allows learning the energy functional driving the Wasserstein gradient flow through standard adversarial end-to-end training, without requiring input-convex neural networks or precomputed optimal transport couplings.

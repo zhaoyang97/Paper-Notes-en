@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64f0e847cbab6bca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/agentic_conversational_search_with_contextualized_reasoning_via_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/agentic_conversational_search_with_contextualized_reasoning_via_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Conversational Search with Contextualized Reasoning via Reinforcement Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.13115](https://arxiv.org/abs/2601.13115)  
 **Code**: None  
 **Area**: Conversational Search / LLM Agent  
-**Keywords**: Conversational search, Reinforcement Learning, Contextual reasoning, Mixed-initiative behavior, Information gain reward
+**Keywords**: Conversational search, Reinforcement Learning, Contextual reasoning, Mixed-initiative behavior, Information gain reward  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/agentic_conversational_search_with_contextualized_reasoning_via_reinforcement_le/](https://en.papernotes.org/ACL2026/information_retrieval/agentic_conversational_search_with_contextualized_reasoning_via_reinforcement_le/)  
 
 ## TL;DR
 

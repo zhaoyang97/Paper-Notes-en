@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76916f9539cccafd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-Panda: Parameter-efficient Alignment for Encoder-free Video-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.18609](https://arxiv.org/abs/2412.18609)  
 **Code**: [https://jh-yi.github.io/Video-Panda](https://jh-yi.github.io/Video-Panda)  
 **Area**: Video Understanding  
-**Keywords**: Encoder-free video-language models, spatio-temporal alignment, parameter-efficient, video question answering, lightweight
+**Keywords**: Encoder-free video-language models, spatio-temporal alignment, parameter-efficient, video question answering, lightweight  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/](https://en.papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/)  
 
 ## TL;DR
 Video-Panda proposes the first encoder-free video-language model, which directly processes video inputs via a Spatio-Temporal Alignment Block (STAB) with only 45M parameters. It achieves performance comparable to methods using 300M-1.4B parameter encoders on open-ended video QA tasks, while delivering a 3-4x speedup in inference.

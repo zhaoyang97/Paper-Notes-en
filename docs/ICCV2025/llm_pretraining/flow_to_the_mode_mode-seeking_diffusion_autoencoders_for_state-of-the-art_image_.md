@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 9729d6ea11dfd495
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowMo: Flow to the Mode — Mode-Seeking Diffusion Autoencoders for State-of-the-Art Image Tokenization
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 9729d6ea11dfd495
 - **Area**: LLM Pretraining
 - **Keywords**: diffusion autoencoder, image tokenization, rectified flow, mode-seeking, discrete tokenizer
 - **Authors**: Kyle Sargent, Kyle Hsu, Justin Johnson, Li Fei-Fei, Jiajun Wu (Stanford, UMich)
+- **Web**: [https://en.papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/](https://en.papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/)
 
 ## TL;DR
 

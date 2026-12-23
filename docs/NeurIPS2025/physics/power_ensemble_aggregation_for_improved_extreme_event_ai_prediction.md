@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 561e17e4e71f5c18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/power_ensemble_aggregation_for_improved_extreme_event_ai_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/power_ensemble_aggregation_for_improved_extreme_event_ai_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Power Ensemble Aggregation for Improved Extreme Event AI Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.11170](https://arxiv.org/abs/2511.11170)  
 **Code**: Unavailable  
 **Area**: Physics & Scientific Computing  
-**Keywords**: extreme event prediction, ensemble aggregation, power mean, heat wave classification, climate prediction
+**Keywords**: extreme event prediction, ensemble aggregation, power mean, heat wave classification, climate prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/power_ensemble_aggregation_for_improved_extreme_event_ai_prediction/](https://en.papernotes.org/NeurIPS2025/physics/power_ensemble_aggregation_for_improved_extreme_event_ai_prediction/)  
 
 ## TL;DR
 

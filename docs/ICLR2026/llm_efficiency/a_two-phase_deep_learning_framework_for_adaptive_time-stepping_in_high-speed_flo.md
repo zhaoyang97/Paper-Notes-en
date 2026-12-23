@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3939178c67079d9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Two-Phase Deep Learning Framework for Adaptive Time-Stepping in High-Speed Flow Modeling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=d4gzLgGl7I](https://openreview.net/forum?id=d4gzLgGl7I)  
 **Code**: https://github.com/divelab/AIRS (ShockCast is open-sourced as part of the AIRS library)  
 **Area**: Scientific Computing / Fluid Mechanics / Neural PDE Solvers  
-**Keywords**: High-speed flows, Adaptive time-stepping, Neural PDE solver, CFL condition, Time-step conditioning
+**Keywords**: High-speed flows, Adaptive time-stepping, Neural PDE solver, CFL condition, Time-step conditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/](https://en.papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/)  
 
 ## TL;DR
 ShockCast decouples "adaptive time-stepping for high-speed flows" into two learning problems: first, using a Neural CFL model to predict the next time step $\Delta t$ based on the current flow field; then, using a Neural Solver conditioned on $\Delta t$ to advance the flow field by $\Delta t$. These two modules alternate autoregressively during inference, allowing the neural solver to process supersonic flow fields with shocks by refining or coarsening steps as needed, mirroring classical solvers.

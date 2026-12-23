@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab88b3049bd7f086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # GETReason: Enhancing Image Context Extraction through Hierarchical Multi-Agent Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.21863](https://arxiv.org/abs/2505.21863)  
 **Code**: [github](https://coral-lab-asu.github.io/getreason/)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent reasoning, event understanding, vision-language models, spatio-temporal reasoning, image context extraction
+**Keywords**: Multi-agent reasoning, event understanding, vision-language models, spatio-temporal reasoning, image context extraction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/](https://en.papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/)  
 
 ## TL;DR
 

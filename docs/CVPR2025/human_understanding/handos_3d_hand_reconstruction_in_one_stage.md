@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66c21e0b3cdd5c49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/) for clean math rendering, diagrams, and cross-venue search.
+
 # HandOS: 3D Hand Reconstruction in One Stage
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01537](https://arxiv.org/abs/2412.01537)  
 **Code**: [https://github.com/idea-research/HandOS](https://github.com/idea-research/HandOS)  
 **Area**: Human Understanding  
-**Keywords**: Hand Reconstruction, One-Stage Detection, 2D-3D Interactive Decoding, End-to-End Pose Estimation, DETR
+**Keywords**: Hand Reconstruction, One-Stage Detection, 2D-3D Interactive Decoding, End-to-End Pose Estimation, DETR  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/](https://en.papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/)  
 
 ## TL;DR
 HandOS proposes an end-to-end, single-stage 3D hand reconstruction framework that unifies hand detection, 2D pose estimation, and 3D mesh reconstruction into a single pipeline. By freezing a pre-trained detector and introducing an interactive 2D-3D decoder, it eliminates the redundant calculation and cumulative errors of classical multi-stage methods, achieving state-of-the-art performance with a PA-MPJPE of 5.0 on FreiHand.

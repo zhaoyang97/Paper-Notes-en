@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b8895345b23289d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pitfalls in Evaluating Language Model Forecasters
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z85kARAoyD](https://openreview.net/forum?id=z85kARAoyD)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Forecasting / Temporal Leakage  
-**Keywords**: LLM forecasting, backtesting, temporal leakage, benchmark gaming, evaluation reliability
+**Keywords**: LLM forecasting, backtesting, temporal leakage, benchmark gaming, evaluation reliability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/](https://en.papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/)  
 
 ## TL;DR
 This is a position/analysis paper: the authors systematically categorize two major classes of pitfalls unique to the emerging field of "LLM-based future event forecasting"—various forms of temporal leakage in backtesting that render results untrustworthy, and the difficulty of extrapolating benchmark scores to real-world forecasting capabilities. Using numerous specific examples from existing literature, they argue that claims of LLMs reaching or surpassing human-level forecasting must be seriously questioned.

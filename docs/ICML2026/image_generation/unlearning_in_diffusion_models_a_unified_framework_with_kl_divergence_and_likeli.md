@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52acf67614a5e49c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/unlearning_in_diffusion_models_a_unified_framework_with_kl_divergence_and_likeli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/unlearning_in_diffusion_models_a_unified_framework_with_kl_divergence_and_likeli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forgetting in Diffusion Models: A Unified Framework via KL Divergence and Likelihood Constraints
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30825](https://arxiv.org/abs/2605.30825)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation / Machine Unlearning  
-**Keywords**: Machine Unlearning, Diffusion Models, KL Divergence Constraint, Likelihood Constraint, Strong Duality
+**Keywords**: Machine Unlearning, Diffusion Models, KL Divergence Constraint, Likelihood Constraint, Strong Duality  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/unlearning_in_diffusion_models_a_unified_framework_with_kl_divergence_and_likeli/](https://en.papernotes.org/ICML2026/image_generation/unlearning_in_diffusion_models_a_unified_framework_with_kl_divergence_and_likeli/)  
 
 ## TL;DR
 This paper proposes a unified constrained optimization framework that formalizes machine unlearning in diffusion models as minimizing the deviation from a pre-trained model subject to explicit separation conditions from the unlearning distribution. Through three constraint forms (Reverse KL, Forward KL, and Likelihood constraints), it uniformly handles concept and data unlearning while proving strong duality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 993452826cf4457f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneThinker: All-in-one Reasoning Model for Image and Video
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.03043](https://arxiv.org/abs/2512.03043)  
 **Code**: https://github.com/tulerfeng/OneThinker (Available)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Reasoning Generalist, Reinforcement Learning, GRPO, Multi-task Reward Normalization, Image-Video Unification
+**Keywords**: Multimodal Reasoning Generalist, Reinforcement Learning, GRPO, Multi-task Reward Normalization, Image-Video Unification  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/](https://en.papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/)  
 
 ## TL;DR
 OneThinker utilizes an 8B model to unify 10 basic visual tasks across image and video (QA, captioning, spatio-temporal grounding, tracking, and segmentation) into a "think-then-structured-output" reasoning paradigm. It introduces EMA-GRPO to resolve optimization imbalances caused by significant differences in reward magnitudes and densities across multiple tasks, outperforming specialized models of comparable size across 31 benchmarks.

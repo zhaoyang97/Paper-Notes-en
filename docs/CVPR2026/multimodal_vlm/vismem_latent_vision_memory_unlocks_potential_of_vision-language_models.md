@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1415d6a4805416ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vismem_latent_vision_memory_unlocks_potential_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vismem_latent_vision_memory_unlocks_potential_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisMem: Latent Vision Memory Unlocks Potential of Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_VisMem_Latent_Vision_Memory_Unlocks_Potential_of_Vision_Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/YU-deep/VisMem.git  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, Latent Memory, Long-short-term Memory, Visual Processing Bottleneck, Reinforcement Learning
+**Keywords**: Vision-Language Models, Latent Memory, Long-short-term Memory, Visual Processing Bottleneck, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vismem_latent_vision_memory_unlocks_potential_of_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vismem_latent_vision_memory_unlocks_potential_of_vision-language_models/)  
 
 
 ## TL;DR

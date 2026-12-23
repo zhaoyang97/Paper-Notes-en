@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa230ca7b8513ad4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asynchronous Matching with Dynamic Sampling for Multimodal Dataset Distillation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7SgSMKM2KF](https://openreview.net/forum?id=7SgSMKM2KF)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Dataset Distillation  
-**Keywords**: Multimodal Dataset Distillation, Trajectory Matching, Asynchronous Sampling, Prototype Mining, Cross-modal Retrieval
+**Keywords**: Multimodal Dataset Distillation, Trajectory Matching, Asynchronous Sampling, Prototype Mining, Cross-modal Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/](https://en.papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/)  
 
 ## TL;DR
 Addressing the "asynchronous optimization rhythms of image and text networks" in image-text dataset distillation, this paper proposes the AMD framework. It decouples the sampling origins of image and text expert trajectories for **asynchronous trajectory matching**, utilizes MMD to measure convergence speed differences to **dynamically determine the sampling range for each modality**, and replaces random initialization with **semantic prototype mining**. On Flickr30k and COCO, it significantly refreshes distilled retrieval performance with almost zero extra overhead (e.g., IR@1/@5/@10 Gained by 4.5%/9.6%/10.9% under the Flickr30k 200-pair setting).

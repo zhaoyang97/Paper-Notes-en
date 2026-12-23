@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 866c556533d2685e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomate: Leveraging Generative Models for Co-Creative SVG Animation
 
 **Conference**: NeurIPS 2025 (GenProAI Workshop)  
@@ -22,6 +25,7 @@ content_hash: 866c556533d2685e
 **Code**: [HuggingFace Demo](https://huggingface.co/spaces/PrompTartLAB/Decomate)  
 **Area**: Human-Computer Co-Creation / Creative Computing / SVG Animation  
 **Keywords**: SVG animation, semantic decomposition, MLLM, co-creative design, natural language interaction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/](https://en.papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/)  
 
 ## TL;DR
 This paper proposes Decomate, an interactive system that leverages multimodal large language models (MLLMs) to automatically decompose unstructured SVG graphics into semantic components. Designers specify animation behaviors for each component via natural language, and the system generates production-ready HTML/CSS/JS animation code, supporting iterative co-creative workflows.

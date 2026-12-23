@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 643a6b99989a09cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # LT3SD: Latent Trees for 3D Scene Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.08215](https://arxiv.org/abs/2409.08215)  
 **Code**: [https://quan-meng.github.io/projects/lt3sd](https://quan-meng.github.io/projects/lt3sd)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D scene generation, latent diffusion, latent tree, TUDF, coarse-to-fine, patch-based, unconditional generation
+**Keywords**: 3D scene generation, latent diffusion, latent tree, TUDF, coarse-to-fine, patch-based, unconditional generation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/](https://en.papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/)  
 
 ## TL;DR
 

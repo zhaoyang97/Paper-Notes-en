@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfbf397bb9ccdfda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/self-improving_embodied_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/self-improving_embodied_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Improving Embodied Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15155](https://arxiv.org/abs/2509.15155)  
 **Code**: Not available  
 **Area**: Reinforcement Learning
-**Keywords**: Embodied foundation models, self-improvement, RL post-training, steps-to-go prediction, robot manipulation
+**Keywords**: Embodied foundation models, self-improvement, RL post-training, steps-to-go prediction, robot manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/self-improving_embodied_foundation_models/](https://en.papernotes.org/NeurIPS2025/robotics/self-improving_embodied_foundation_models/)  
 
 ## TL;DR
 This paper proposes a two-stage post-training framework for embodied foundation models: Stage 1 performs supervised fine-tuning via behavior cloning and steps-to-go prediction; Stage 2 leverages the resulting self-reward function and success detector for online RL self-improvement. Using only 1–3% additional data, the method achieves over 1.5× improvement in success rate and, for the first time, demonstrates a robot autonomously acquiring novel skills beyond the distribution of imitation data.

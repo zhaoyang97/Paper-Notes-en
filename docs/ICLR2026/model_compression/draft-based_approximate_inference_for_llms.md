@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0530674355ad5286
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/draft-based_approximate_inference_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/draft-based_approximate_inference_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Draft-based Approximate Inference for LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.08373](https://arxiv.org/abs/2506.08373)  
 **Code**: [GitHub](https://github.com/furiosa-ai/draft-based-approx-llm)  
 **Area**: Model Compression  
-**Keywords**: Approximate inference, KV cache compression, prompt compression, draft model, sparse attention
+**Keywords**: Approximate inference, KV cache compression, prompt compression, draft model, sparse attention  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/draft-based_approximate_inference_for_llms/](https://en.papernotes.org/ICLR2026/model_compression/draft-based_approximate_inference_for_llms/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfb9055916665792
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/leapfactual_reliable_visual_counterfactual_explanation_using_conditional_flow_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/leapfactual_reliable_visual_counterfactual_explanation_using_conditional_flow_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeapFactual: Reliable Visual Counterfactual Explanation Using Conditional Flow Matching
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.14623](https://arxiv.org/abs/2510.14623)  
 **Code**: [GitHub](https://github.com/caicairay/LeapFactual)  
 **Area**: Explainable AI / Counterfactual Explanation
-**Keywords**: Counterfactual Explanation, Conditional Flow Matching, Reliability, Model-Agnostic, Information Blending
+**Keywords**: Counterfactual Explanation, Conditional Flow Matching, Reliability, Model-Agnostic, Information Blending  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/leapfactual_reliable_visual_counterfactual_explanation_using_conditional_flow_ma/](https://en.papernotes.org/NeurIPS2025/image_generation/leapfactual_reliable_visual_counterfactual_explanation_using_conditional_flow_ma/)  
 
 ## TL;DR
 

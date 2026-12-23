@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e256c43b568878b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/dreamstyle_a_unified_framework_for_video_stylization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/dreamstyle_a_unified_framework_for_video_stylization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamStyle: A Unified Framework for Video Stylization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DreamStyle_A_Unified_Framework_for_Video_Stylization_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Video Generation / Video Stylization / Diffusion Models  
-**Keywords**: Video Stylization, Unified Framework, Condition Injection, Token-specific LoRA, Data Construction Pipeline
+**Keywords**: Video Stylization, Unified Framework, Condition Injection, Token-specific LoRA, Data Construction Pipeline  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/dreamstyle_a_unified_framework_for_video_stylization/](https://en.papernotes.org/CVPR2026/video_generation/dreamstyle_a_unified_framework_for_video_stylization/)  
 
 ## TL;DR
 DreamStyle unifies three style conditions—text, style images, and stylized first frames—into a video stylization model based on Wan14B-I2V. It addresses the lack of paired data through a data construction pipeline that "first stylizes the first frame, then generates paired videos via I2V," and utilizes token-specific LoRA to eliminate interference between different condition tokens, outperforming specialized models across three types of stylization tasks.

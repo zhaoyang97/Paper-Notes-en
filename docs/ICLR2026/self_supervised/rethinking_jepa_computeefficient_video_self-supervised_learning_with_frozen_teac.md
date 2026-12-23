@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92d165e5eb0cd168
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking JEPA: Compute-Efficient Video Self-Supervised Learning with Frozen Teachers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3cB9243E9i](https://openreview.net/forum?id=3cB9243E9i)  
 **Code**: TBD  
 **Area**: Video Self-Supervised Representation Learning  
-**Keywords**: Video Self-Supervised, JEPA, Masked Latent Prediction, Frozen Teacher, Compute Efficiency
+**Keywords**: Video Self-Supervised, JEPA, Masked Latent Prediction, Frozen Teacher, Compute Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/](https://en.papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/)  
 
 ## TL;DR
 This paper replaces the "online EMA teacher" in V-JEPA with a "static teacher" that is pre-trained via pixel reconstruction and subsequently frozen. This results in SALT, a simplified two-stage framework that requires no anti-collapse regularization. SALT outperforms V-JEPA 2 in frozen backbone evaluations while saving compute, and unexpectedly reveals that a small, "weak" teacher can effectively supervise a very strong student.

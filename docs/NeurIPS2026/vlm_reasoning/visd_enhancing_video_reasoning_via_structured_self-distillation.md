@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VISD: Enhancing Video Reasoning via Structured Self-Distillation
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=DjpDYAkt81](https://openreview.net/forum?id=DjpDYAkt81)  
 **Code**: [https://github.com/Koreyoshi01/VISD](https://github.com/Koreyoshi01/VISD)  
 **Area**: VLM Reasoning  
-**Keywords**: video reasoning, structured self-distillation, reinforcement learning, spatio-temporal grounding, credit assignment
+**Keywords**: video reasoning, structured self-distillation, reinforcement learning, spatio-temporal grounding, credit assignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/)  
 
 ## TL;DR
 To tackle sparse sequence rewards and lack of token-level credit assignment in long-horizon video reasoning, VISD introduces a video-aware judge guided self-distillation framework with direction–magnitude decoupling, where verifiable rewards determine update directions while structured privileged signals modulate token-level magnitudes, achieving higher accuracy, stronger grounding, and nearly $2\times$ faster convergence.

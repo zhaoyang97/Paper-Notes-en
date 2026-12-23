@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5daf669d0a2fb631
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Projected Coupled Diffusion for Test-Time Constrained Joint Generation
 
 **Conference**: ICLR2026  
@@ -24,6 +27,7 @@ content_hash: 5daf669d0a2fb631
 **Keywords**: Test-time Constrained Generation, Joint Generation, Projected Diffusion, Coupled Diffusion, Multi-model Collaboration
 **Code**: TBD  
 **Area**: generative models  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/](https://en.papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/)  
 This paper proposes Projected Coupled Diffusion (PCD), which enables joint sampling of multiple pre-trained marginal diffusion models via a coupling cost without retraining. It performs projection at each diffusion step to strictly satisfy test-time hard constraints, simultaneously improving correlation and constraint satisfaction across robot trajectories, face pair generation, and object manipulation tasks.
 
 ## TL;DR

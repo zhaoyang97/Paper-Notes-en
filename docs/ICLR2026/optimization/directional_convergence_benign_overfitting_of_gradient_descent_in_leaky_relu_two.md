@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 85ac7712df54fe0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two/) for clean math rendering, diagrams, and cross-venue search.
+
 # Directional Convergence, Benign Overfitting of Gradient Descent in leaky ReLU two-layer Neural Networks
 
 **Conference**: ICLR2026  
 **arXiv**: [2505.16204](https://arxiv.org/abs/2505.16204)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: benign overfitting, directional convergence, leaky ReLU, implicit bias, gradient descent, neural networks
+**Keywords**: benign overfitting, directional convergence, leaky ReLU, implicit bias, gradient descent, neural networks  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two/](https://en.papernotes.org/ICLR2026/optimization/directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two/)  
 
 ## TL;DR
 

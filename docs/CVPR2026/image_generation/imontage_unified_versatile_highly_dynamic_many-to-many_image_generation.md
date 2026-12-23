@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8813dd955df6fe1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # iMontage: Unified, Versatile, Highly Dynamic Many-to-many Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_iMontage_Unified_Versatile_Highly_Dynamic_Many-to-many_Image_Generation_CVPR_2026_paper.html)  
 **Code**: Project Page https://kr1sjfu.github.io/iMontage-web/ (Code and weights promised)  
 **Area**: Image Generation  
-**Keywords**: Many-to-many generation, video diffusion priors, unified image generation, RoPE, data curation
+**Keywords**: Many-to-many generation, video diffusion priors, unified image generation, RoPE, data curation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/)  
 
 ## TL;DR
 iMontage transforms a pretrained video diffusion model (HunyuanVideo) into a unified generator that accepts an arbitrary number of reference images and generates multiple high-dynamic output images based on instructions. By utilizing a **Marginal RoPE** (treating input/output images as "pseudo-frames" at opposite ends of a sequence) that requires minimal modification to the original network, the model preserves motion priors while breaking the dynamic limitations of continuous frames, achieving state-of-the-art open-source performance in image editing, multi-to-one generation, and storyboard generation.

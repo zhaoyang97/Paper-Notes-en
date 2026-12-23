@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c5d2529a90381e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/) for clean math rendering, diagrams, and cross-venue search.
+
 # EffiVMT: Video Motion Transfer via Efficient Spatial-Temporal Decoupled Finetuning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6c5d2529a90381e5
 **Code**: Authors state partial open-sourcing (full repository not public during review)  
 **Area**: Video Generation / Video Editing / Motion Transfer  
 **Keywords**: Video Motion Transfer, Diffusion Transformer, Spatial-Temporal Decoupling, LoRA, Sparse Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/](https://en.papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/)  
 
 ## TL;DR
 EffiVMT addresses the dual challenges of "motion inconsistency" and "slow finetuning" in DiT-based video motion transfer. It proposes a three-stage spatial-temporal decoupled finetuning process (head classification -> spatial LoRA -> temporal LoRA) combined with sparse motion sampling and adaptive RoPE, achieving significant speedups while maintaining higher motion fidelity and temporal consistency.

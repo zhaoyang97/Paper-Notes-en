@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 25df06592ed3c189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGE: Multi-scale Autoregressive Generation for Offline Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 25df06592ed3c189
 **Code**: [https://github.com/xmu-rl-3dv/MAGE](https://github.com/xmu-rl-3dv/MAGE)  
 **Area**: Reinforcement Learning / Offline RL / Generative Decision-Making  
 **Keywords**: Offline Reinforcement Learning, Multi-scale Autoregressive, Trajectory Generation, VAR, Long-horizon Sparse Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/)  
 
 ## TL;DR
 Transferring the "Visual Autoregressive (VAR)" paradigm from the image domain to trajectory modeling in offline RL: a coarse-grained global trajectory sketch is generated first, followed by layer-wise autoregressive refinement to fine granularity. This approach simultaneously ensures global coherence and local controllability in long-horizon sparse-reward tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c03b72a1c77e94d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/exploring_variational_graph_autoencoders_for_distribution_grid_data_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/exploring_variational_graph_autoencoders_for_distribution_grid_data_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Variational Graph Autoencoders for Distribution Grid Data Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.02469](https://arxiv.org/abs/2509.02469)  
 **Code**: [GitHub](https://github.com/SyedZainAbbas/GridGEN)  
 **Area**: Graph Generation / Energy Systems
-**Keywords**: Variational Graph Autoencoder, Distribution Grid Generation, Synthetic Graph Data, Graph Neural Networks, Energy AI
+**Keywords**: Variational Graph Autoencoder, Distribution Grid Generation, Synthetic Graph Data, Graph Neural Networks, Energy AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/exploring_variational_graph_autoencoders_for_distribution_grid_data_generation/](https://en.papernotes.org/NeurIPS2025/image_generation/exploring_variational_graph_autoencoders_for_distribution_grid_data_generation/)  
 
 ## TL;DR
 

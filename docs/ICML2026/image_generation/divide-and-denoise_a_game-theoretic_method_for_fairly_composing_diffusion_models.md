@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b359a67fe0c68f6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/divide-and-denoise_a_game-theoretic_method_for_fairly_composing_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/divide-and-denoise_a_game-theoretic_method_for_fairly_composing_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide-and-Denoise: A Game-Theoretic Method for Fairly Composing Diffusion Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.14756](https://arxiv.org/abs/2606.14756)  
 **Code**: Not publicly available  
 **Area**: Diffusion Models / Image Generation / Model Composition  
-**Keywords**: Composition of Diffusion Models, Fair Division Game, Inference-time Guidance, Cross-attention Utility, Multi-concept Generation
+**Keywords**: Composition of Diffusion Models, Fair Division Game, Inference-time Guidance, Cross-attention Utility, Multi-concept Generation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/divide-and-denoise_a_game-theoretic_method_for_fairly_composing_diffusion_models/](https://en.papernotes.org/ICML2026/image_generation/divide-and-denoise_a_game-theoretic_method_for_fairly_composing_diffusion_models/)  
 
 ## TL;DR
 The paper models the "collaborative sampling of multiple pre-trained diffusion models" as a **fair division game**. At each step, game theory is utilized to assign specific image regions to each model (allocation), ensuring that the composite denoising respects these assigned zones. This allows combinations such as "single-dog model + single-cat model" to generate images containing both a dog and a cat without competing for the same space, all without requiring training or weight sharing. GenEval %images improved from 58% (MultiDiffusion) to 88.5%.

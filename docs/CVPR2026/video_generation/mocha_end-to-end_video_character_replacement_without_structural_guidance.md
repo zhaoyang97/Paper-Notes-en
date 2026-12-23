@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: db0e2d872fc10423
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/mocha_end-to-end_video_character_replacement_without_structural_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/mocha_end-to-end_video_character_replacement_without_structural_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoCha: End-to-End Video Character Replacement without Structural Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_MoCha_End-to-End_Video_Character_Replacement_without_Structural_Guidance_CVPR_2026_paper.html)  
 **Area**: Video Generation / Video Editing  
-**Keywords**: Video Character Replacement, Video Diffusion Models, in-context conditional training, condition-aware RoPE, RL post-training
+**Keywords**: Video Character Replacement, Video Diffusion Models, in-context conditional training, condition-aware RoPE, RL post-training  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/mocha_end-to-end_video_character_replacement_without_structural_guidance/](https://en.papernotes.org/CVPR2026/video_generation/mocha_end-to-end_video_character_replacement_without_structural_guidance/)  
 
 ## TL;DR
 MoCha shifts video character replacement from the "frame-by-frame mask + skeleton/depth-guided reconstruction paradigm" to an end-to-end non-reconstruction paradigm. By providing only a single arbitrary frame mask and no structural guidance, the model leverages the inherent tracking capabilities of video diffusion models to transfer the source character's motion and expressions to a reference identity. Utilizing condition-aware RoPE for multi-modal condition fusion and RL post-training for enhanced facial consistency, it outperforms VACE, HunyuanCustom, and Wan-Animate across both synthetic and real-world benchmarks.

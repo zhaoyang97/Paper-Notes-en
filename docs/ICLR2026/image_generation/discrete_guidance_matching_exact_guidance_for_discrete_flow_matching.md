@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3db4cf83e6f162b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Guidance Matching: Exact Guidance for Discrete Flow Matching
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3db4cf83e6f162b9
 **Code**: [https://github.com/WanZhengyan/Discrete-Guidance-Matching](https://github.com/WanZhengyan/Discrete-Guidance-Matching)  
 **Area**: image_generation (Discrete Flow Matching / Discrete Diffusion Guidance, Posterior Sampling, Preference Alignment)  
 **Keywords**: Discrete Flow Matching, Guided Sampling, Continuous Time Markov Chain, Posterior Guidance, Preference Alignment, Text-to-Image  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/](https://en.papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/)  
 
 ## TL;DR
 Given a pre-trained discrete flow matching/diffusion model and the density ratio between target and source distributions, this paper derives **exact** transition rate guidance formulas. This reduces the sampling overhead from multiple forward passes per step to a **single forward pass** and unifies energy guidance, classifier guidance, and RLHF preference alignment into one framework.

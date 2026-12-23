@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1897cac10abcd9b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/zip2zip_inference-time_adaptive_tokenization_via_online_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/zip2zip_inference-time_adaptive_tokenization_via_online_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # zip2zip: Inference-Time Adaptive Tokenization via Online Compression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01084](https://arxiv.org/abs/2506.01084)  
 **Code**: [https://github.com/epfl-dlab/zip2zip](https://github.com/epfl-dlab/zip2zip)  
 **Area**: Model Compression
-**Keywords**: Adaptive Tokenization, LZW Compression, Hypertoken, Inference Acceleration, Vocabulary Expansion, Dynamic Embedding
+**Keywords**: Adaptive Tokenization, LZW Compression, Hypertoken, Inference Acceleration, Vocabulary Expansion, Dynamic Embedding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/zip2zip_inference-time_adaptive_tokenization_via_online_compression/](https://en.papernotes.org/NeurIPS2025/model_compression/zip2zip_inference-time_adaptive_tokenization_via_online_compression/)  
 
 ## TL;DR
 

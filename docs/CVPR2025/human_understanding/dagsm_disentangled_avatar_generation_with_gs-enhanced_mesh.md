@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1fffc84d6a9d2ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/dagsm_disentangled_avatar_generation_with_gs-enhanced_mesh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/dagsm_disentangled_avatar_generation_with_gs-enhanced_mesh/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAGSM: Disentangled Avatar Generation with GS-enhanced Mesh
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15205](https://arxiv.org/abs/2411.15205)  
 **Code**: [Project Page](https://dagsm.github.io/)  
 **Area**: Human Understanding  
-**Keywords**: Avatar Generation, Disentangled Clothing, 3D Gaussian Mesh, Text-driven, Physical Simulation
+**Keywords**: Avatar Generation, Disentangled Clothing, 3D Gaussian Mesh, Text-driven, Physical Simulation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/dagsm_disentangled_avatar_generation_with_gs-enhanced_mesh/](https://en.papernotes.org/CVPR2025/human_understanding/dagsm_disentangled_avatar_generation_with_gs-enhanced_mesh/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: fe5e645d6de82547
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolutionary One-Step Generators: Fast and Diverse Sampling for Discrete Design
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.08367](https://arxiv.org/abs/2610.08367)  
 **OpenReview**: [https://openreview.net/forum?id=ncIgYIZi4s](https://openreview.net/forum?id=ncIgYIZi4s)  
 **Area**: Computational Biology  
-**Keywords**: One-Step Discrete Generation, Evolution Strategies, Molecular Graph Generation, Scaffold Completion, Candidate Library Diversity
+**Keywords**: One-Step Discrete Generation, Evolution Strategies, Molecular Graph Generation, Scaffold Completion, Candidate Library Diversity  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/](https://en.papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/)  
 
 ## TL;DR
 This paper introduces EGO (Evolutionary Generators with One-step inference), a framework that trains compact one-step discrete graph generators directly on hard-decoded structures using antithetic low-rank evolution strategies with shared Gumbel noise, yielding substantially more distinct qualifying candidates across molecular generation, scaffold completion, and neural architecture search in a single forward pass.

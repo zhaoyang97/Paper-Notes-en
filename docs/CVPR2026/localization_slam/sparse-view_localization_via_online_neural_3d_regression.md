@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d2c7ad95435e701
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/sparse-view_localization_via_online_neural_3d_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/sparse-view_localization_via_online_neural_3d_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse-View Localization via Online Neural 3D Regression
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dillen_Sparse-View_Localization_via_Online_Neural_3D_Regression_CVPR_2026_paper.html)  
 **Code**: https://github.com/ludvigdillen/ON3R  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Camera Localization, Sparse-view, Structure-less Localization, Online Neural Regression, Monocular Depth Prior
+**Keywords**: Camera Localization, Sparse-view, Structure-less Localization, Online Neural Regression, Monocular Depth Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/sparse-view_localization_via_online_neural_3d_regression/](https://en.papernotes.org/CVPR2026/localization_slam/sparse-view_localization_via_online_neural_3d_regression/)  
 
 ## TL;DR
 ON3R addresses extreme sparse-view localization scenarios where database images have minimal overlap (star-topology) and no pre-built 3D maps. It **temporarily trains a small MLP online** for each query image to regress query keypoints into 3D points (supervised by database reprojection residuals and monocular depth priors). Absolute poses are then estimated via P3P-RANSAC and lightweight BA. It outperforms existing structure-less methods and even exceeds structured HLOC on MegaDepth, Cambridge, and sparsified Aachen datasets.

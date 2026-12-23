@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7cd5c28290c406c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/som_directions_are_better_than_one_multi-directional_refusal_suppression_in_lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/som_directions_are_better_than_one_multi-directional_refusal_suppression_in_lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOM Directions are Better than One: Multi-Directional Refusal Suppression in Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08379](https://arxiv.org/abs/2511.08379)  
 **Code**: [GitHub](https://github.com/pralab/som-refusal-directions)  
 **Area**: LLM Alignment / Mechanistic Interpretability
-**Keywords**: Refusal suppression, self-organizing map, multi-directional ablation, representation space, jailbreak attack
+**Keywords**: Refusal suppression, self-organizing map, multi-directional ablation, representation space, jailbreak attack  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/som_directions_are_better_than_one_multi-directional_refusal_suppression_in_lang/](https://en.papernotes.org/AAAI2026/interpretability/som_directions_are_better_than_one_multi-directional_refusal_suppression_in_lang/)  
 
 ## TL;DR
 

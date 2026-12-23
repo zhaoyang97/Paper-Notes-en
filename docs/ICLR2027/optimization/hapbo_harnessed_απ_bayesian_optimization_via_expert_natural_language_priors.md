@@ -14,6 +14,9 @@ date: 2026-12-19
 content_hash: c4b7fa0d010c0d5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # HapBO: Harnessed α–π Bayesian Optimization via Expert Natural Language Priors
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: c4b7fa0d010c0d5c
 **OpenReview**: [https://openreview.net/forum?id=45k9l8zWbL](https://openreview.net/forum?id=45k9l8zWbL)  
 **Code**: [https://github.com/mbonizzato/HapBO](https://github.com/mbonizzato/HapBO)  
 **Area**: Optimization & Theory  
-**Keywords**: Bayesian optimization, natural language priors, Prior Specification Language, acquisition shaping, robust black-box optimization
+**Keywords**: Bayesian optimization, natural language priors, Prior Specification Language, acquisition shaping, robust black-box optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/](https://en.papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/)  
 
 ## TL;DR
 HapBO deterministically compiles natural-language beliefs from human experts or LLMs into a non-Gaussian prior landscape and trust weight once via a closed Prior Specification Language (PSL), then injects them through a bounded positive acquisition multiplier to achieve leading low-budget sample efficiency and robustness across 40 HPOBench tasks, 6–15D synthetic functions, and two real-world applications with zero in-loop LLM cost.

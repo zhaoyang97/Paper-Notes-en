@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa0d32ec34efbb72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # ILIAS: Instance-Level Image Retrieval At Scale
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.11748](https://arxiv.org/abs/2502.11748)  
 **Code**: [https://github.com/ilias-vrg/ilias](https://github.com/ilias-vrg/ilias)  
 **Area**: Image Retrieval / Benchmark Dataset  
-**Keywords**: Instance-Level Retrieval, Large-Scale Benchmarking, Foundation Models, Vision-Language Models, Dataset Benchmark
+**Keywords**: Instance-Level Retrieval, Large-Scale Benchmarking, Foundation Models, Vision-Language Models, Dataset Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/](https://en.papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/)  
 
 ## TL;DR
 ILIAS is a large-scale instance-level image retrieval benchmark consisting of 1,000 instance objects and 100 million distractor images. Through comprehensive benchmarking, it reveals the capabilities and limitations of current foundation models in specific object recognition, providing a far-from-saturated evaluation standard for this field.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0665f17db1fe2674
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Large to Small: Transferring CUDA Optimization Expertise via Reasoning Graph
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0665f17db1fe2674
 **Code**: [https://github.com/blacknickwield/ReGraphT](https://github.com/blacknickwield/ReGraphT)  
 **Area**: Code Intelligence / CUDA Code Generation / Retrieval-Augmented Reasoning  
 **Keywords**: CUDA Optimization, Small Language Models, Reasoning Graph, Monte Carlo Graph Search, Retrieval-Augmented Generation, Privacy-friendly Deployment  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/](https://en.papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/)  
 
 ## TL;DR
 ReGraphT organizes CUDA optimization trajectories accumulated by large models into a reusable "Reasoning Graph." It then uses Monte Carlo Graph Search (MCGS) to guide small models (SLMs) in selecting optimization techniques step-by-step. This allows 7B-scale models to approach the CUDA code generation performance of a 671B model without training or cloud reliance, achieving an average speedup of 2.33×.

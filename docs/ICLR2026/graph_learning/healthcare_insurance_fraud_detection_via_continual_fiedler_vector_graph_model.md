@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7b755a2065e7208b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Healthcare Insurance Fraud Detection via Continual Fiedler Vector Graph Model
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7b755a2065e7208b
 **Code**: [https://github.com/yhzhang1309/ConFVG](https://github.com/yhzhang1309/ConFVG)  
 **Area**: Graph Learning  
 **Keywords**: Fraud Detection, Spectral Graph Theory, Fiedler Vector, Graph Autoencoder, Online Continual Learning, Mean Teacher  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/](https://en.papernotes.org/ICLR2026/graph_learning/healthcare_insurance_fraud_detection_via_continual_fiedler_vector_graph_model/)  
 
 ## TL;DR
 ConFVG utilizes the second smallest eigenvector of the graph Laplacian (Fiedler vector) to guide the masking strategy of a Graph Autoencoder (GAE) for structural-aware representation learning under label scarcity. It then employs subgraph attention fusion and a Mean Teacher framework to continuously adapt to evolving fraud patterns in unlabeled online streams, achieving real-time healthcare fraud detection.

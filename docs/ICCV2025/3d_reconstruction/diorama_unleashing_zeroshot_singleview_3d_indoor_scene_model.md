@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca366c0d844f7cdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diorama: Unleashing Zero-shot Single-view 3D Indoor Scene Modeling
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.19492](https://arxiv.org/abs/2411.19492)  
 **Code**: [https://3dlg-hcvc.github.io/diorama/](https://3dlg-hcvc.github.io/diorama/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: zero-shot 3D scene modeling, CAD retrieval, scene graph, pose estimation, layout optimization
+**Keywords**: zero-shot 3D scene modeling, CAD retrieval, scene graph, pose estimation, layout optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/](https://en.papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 289a2c1d4a400a3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/almguard_safety_shortcuts_and_where_to_find_them_as_guardrails_for_audio-languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/almguard_safety_shortcuts_and_where_to_find_them_as_guardrails_for_audio-languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALMGuard: Safety Shortcuts and Where to Find Them as Guardrails for Audio-Language Models
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.26096](https://arxiv.org/abs/2510.26096)  
 **Code**: [GitHub](https://github.com/WeifeiJin/ALMGuard)  
 **Area**: AI Safety / Audio-Language Models  
-**Keywords**: Audio jailbreak, safety shortcuts, Mel gradient sparse mask, acoustic perturbation, ALM defense
+**Keywords**: Audio jailbreak, safety shortcuts, Mel gradient sparse mask, acoustic perturbation, ALM defense  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/almguard_safety_shortcuts_and_where_to_find_them_as_guardrails_for_audio-languag/](https://en.papernotes.org/NeurIPS2025/llm_safety/almguard_safety_shortcuts_and_where_to_find_them_as_guardrails_for_audio-languag/)  
 
 ## TL;DR
 The first defense framework against jailbreak attacks on audio-language models (ALMs). The work discovers that aligned ALMs possess latent safety shortcuts that can be activated, and proposes a Mel Gradient Sparse Mask (M-GSM) to identify critical frequency bins. By applying Shortcut Activation Perturbations (SAP) to these bins, the average attack success rate is reduced from 41.6% to 4.6% with negligible degradation of normal task performance.

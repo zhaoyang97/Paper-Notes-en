@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 36752f3a9d91baf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mathneuro_math_reasoning_isolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mathneuro_math_reasoning_isolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Math Neurosurgery: Isolating Language Models' Math Reasoning Abilities Using Only Forward Passes
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 36752f3a9d91baf0
 **Code**: [https://github.com/bryanchrist/MathNeuro](https://github.com/bryanchrist/MathNeuro)  
 **Area**: LLM / Interpretability / Mathematical Reasoning  
 **Keywords**: math reasoning, parameter importance, skill localization, pruning, neuron isolation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mathneuro_math_reasoning_isolation/](https://en.papernotes.org/ACL2025/llm_nlp/mathneuro_math_reasoning_isolation/)  
 
 ## TL;DR
 

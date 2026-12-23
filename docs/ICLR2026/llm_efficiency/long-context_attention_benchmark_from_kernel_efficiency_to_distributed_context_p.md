@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4e9e111db1ff27a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Context Attention Benchmark: From Kernel Efficiency to Distributed Context Parallelism
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4e9e111db1ff27a6
 **Code**: [https://github.com/NJUDeepEngine/LongCA-bench](https://github.com/NJUDeepEngine/LongCA-bench)  
 **Area**: LLM Efficient Training / Long Context / Attention Systems  
 **Keywords**: Long-context attention, attention operators, context parallelism, sparse attention, distributed training, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/](https://en.papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/)  
 
 ## TL;DR
 This paper introduces **LongCA-bench**, a long-context attention benchmark that unifies 7 dense operators, 5 sparse operators, and 5 context parallelism mechanisms under a single data interface. Using up to 96 H100 GPUs and 768K sequence lengths, the study systematically evaluates the speed/memory trade-offs of various methods across a three-dimensional space of "mask patterns × sequence length × distributed scale."

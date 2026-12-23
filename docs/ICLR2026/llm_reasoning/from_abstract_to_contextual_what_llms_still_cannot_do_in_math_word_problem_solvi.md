@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d4412b190cbf1dd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Abstract to Contextual: What LLMs Still Cannot Do in Mathematics
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.23048](https://arxiv.org/abs/2601.23048)  
 **Code**: Not disclosed  
 **Area**: LLM Reasoning  
-**Keywords**: Mathematical Reasoning, Contextual Reasoning, Problem Formulation, benchmark, LLM Evaluation, AIME
+**Keywords**: Mathematical Reasoning, Contextual Reasoning, Problem Formulation, benchmark, LLM Evaluation, AIME  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/](https://en.papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d94be9fa2990192
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/pr-magic_prompt_refinement_via_mask_decoder_gradient_flow_for_in-context_segment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/pr-magic_prompt_refinement_via_mask_decoder_gradient_flow_for_in-context_segment/) for clean math rendering, diagrams, and cross-venue search.
+
 # PR-MaGIC: Prompt Refinement Via Mask Decoder Gradient Flow For In-Context Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_PR-MaGIC_Prompt_Refinement_Via_Mask_Decoder_Gradient_Flow_For_In-Context_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://postech-minjaelee.github.io/PR-MaGIC/)  
 **Area**: Semantic Segmentation / In-Context Segmentation / Prompt Refinement  
-**Keywords**: in-context segmentation, SAM, automatic prompt, gradient flow, test-time refinement
+**Keywords**: in-context segmentation, SAM, automatic prompt, gradient flow, test-time refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/pr-magic_prompt_refinement_via_mask_decoder_gradient_flow_for_in-context_segment/](https://en.papernotes.org/CVPR2026/segmentation/pr-magic_prompt_refinement_via_mask_decoder_gradient_flow_for_in-context_segment/)  
 
 ## TL;DR
 PR-MaGIC is a **training-free, test-time** prompt refinement framework. It treats the gradient of the SAM mask decoder as a "discriminator gradient flow" backpropagated to query image embeddings, iteratively "shifting" low-quality automatically generated prompt points to more accurate positions. By using top-1 similarity to select the most robust mask from multiple candidate steps, it serves as a plug-and-play module that consistently improves performance for one/few-shot segmentation frameworks like PerSAM-F and Matcher.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 70de0c8182440e72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSRM: A Unified Speech Reward Model for Fine-Grained Speech Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.23261](https://arxiv.org/abs/2605.23261)  
 **Code**: https://github.com/lavendery/UniSRM  
 **Area**: Speech Evaluation / Reward Model  
-**Keywords**: Speech Reward Model, Multi-dimensional Evaluation, Reasoning Consistency, Speech Synthesis Evaluation
+**Keywords**: Speech Reward Model, Multi-dimensional Evaluation, Reasoning Consistency, Speech Synthesis Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/](https://en.papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/)  
 
 ## TL;DR
 This paper proposes UniSRM, a unified speech reward model. Through two-stage training (SFT + GRPO) and a Reasoning Consistency Reward (RCR) mechanism, it supports multi-dimensional, interpretable speech evaluation ranging from utterance-level quality to dialogue-level coherence, significantly outperforming existing methods across multiple evaluation tasks.

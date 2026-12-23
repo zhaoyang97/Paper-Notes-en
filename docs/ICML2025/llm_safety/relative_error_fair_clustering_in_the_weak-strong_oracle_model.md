@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0195565e936c2fc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/relative_error_fair_clustering_in_the_weak-strong_oracle_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/relative_error_fair_clustering_in_the_weak-strong_oracle_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relative Error Fair Clustering in the Weak-Strong Oracle Model
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.12287](https://arxiv.org/abs/2506.12287)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Fair Clustering, Weak-Strong Oracle, Coreset, Query Complexity, Algorithmic Fairness
+**Keywords**: Fair Clustering, Weak-Strong Oracle, Coreset, Query Complexity, Algorithmic Fairness  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/relative_error_fair_clustering_in_the_weak-strong_oracle_model/](https://en.papernotes.org/ICML2025/llm_safety/relative_error_fair_clustering_in_the_weak-strong_oracle_model/)  
 
 ## TL;DR
 

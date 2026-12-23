@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33ab654698159db9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # ModeSeq: Taming Sparse Multimodal Motion Prediction with Sequential Mode Modeling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.11911](https://arxiv.org/abs/2411.11911)  
 **Code**: None  
 **Area**: Autonomous Driving / Motion Prediction  
-**Keywords**: Multimodal Motion Prediction, Sequential Mode Modeling, Sparse Prediction, Winner-Take-All, Trajectory Diversity
+**Keywords**: Multimodal Motion Prediction, Sequential Mode Modeling, Sparse Prediction, Winner-Take-All, Trajectory Diversity  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/](https://en.papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/)  
 
 ## TL;DR
 Proposes ModeSeq—a novel paradigm that models trajectory modes as a sequence. By decoding multimodal trajectories progressively (instead of one-step parallel decoding), it explicitly captures inter-mode correlations. Combined with the Early-Match-Take-All (EMTA) training strategy, it significantly improves trajectory diversity and confidence calibration in sparse multimodal motion prediction, without relying on dense mode predictions or heuristic post-processing.

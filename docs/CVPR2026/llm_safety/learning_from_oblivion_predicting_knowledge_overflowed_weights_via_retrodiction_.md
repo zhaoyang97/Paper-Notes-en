@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9bf92c7cb9f3f6b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/learning_from_oblivion_predicting_knowledge_overflowed_weights_via_retrodiction_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/learning_from_oblivion_predicting_knowledge_overflowed_weights_via_retrodiction_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Oblivion: Predicting Knowledge-Overflowed Weights via Retrodiction of Forgetting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.05059](https://arxiv.org/abs/2508.05059)  
 **Code**: [jjh6297/KNOW](https://github.com/jjh6297/KNOW)  
 **Area**: Model Training / Weight Prediction / Knowledge Transfer  
-**Keywords**: weight prediction, structured forgetting, meta-learning, hyper-model, knowledge transfer, scaling law, pre-trained weights
+**Keywords**: weight prediction, structured forgetting, meta-learning, hyper-model, knowledge transfer, scaling law, pre-trained weights  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/learning_from_oblivion_predicting_knowledge_overflowed_weights_via_retrodiction_/](https://en.papernotes.org/CVPR2026/llm_safety/learning_from_oblivion_predicting_knowledge_overflowed_weights_via_retrodiction_/)  
 
 ## TL;DR
 

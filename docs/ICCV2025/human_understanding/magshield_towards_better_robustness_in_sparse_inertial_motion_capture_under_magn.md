@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9926414536c747b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/magshield_towards_better_robustness_in_sparse_inertial_motion_capture_under_magn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/magshield_towards_better_robustness_in_sparse_inertial_motion_capture_under_magn/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagShield: Towards Better Robustness in Sparse Inertial Motion Capture Under Magnetic Disturbances
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22907](https://arxiv.org/abs/2506.22907)  
 **Code**: Coming soon  
 **Area**: Human Understanding
-**Keywords**: motion capture, IMU, magnetic disturbance, sensor fusion, human pose estimation
+**Keywords**: motion capture, IMU, magnetic disturbance, sensor fusion, human pose estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/magshield_towards_better_robustness_in_sparse_inertial_motion_capture_under_magn/](https://en.papernotes.org/ICCV2025/human_understanding/magshield_towards_better_robustness_in_sparse_inertial_motion_capture_under_magn/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9413c740293ce59a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Estimation and Inference in Semi-parametric Heterogeneous Clustered Multitask Learning via Neyman Orthogonality
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01907](https://arxiv.org/abs/2605.01907)  
 **Code**: None  
 **Area**: Multitask Learning / Causal Inference / Semi-parametric Statistics  
-**Keywords**: Neyman Orthogonality, Adaptive Fusion, Latent Clustering, Heterogeneous Noise, Asymptotic Normality
+**Keywords**: Neyman Orthogonality, Adaptive Fusion, Latent Clustering, Heterogeneous Noise, Asymptotic Normality  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/](https://en.papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/)  
 
 ## TL;DR
 This paper bridges Double Machine Learning (DML) and clustered multitask learning by proposing an adaptive framework that combines Neyman orthogonality with a data-driven pairwise fusion penalty. In semi-parametric settings with heterogeneous (potentially infinite-dimensional) nuisance parameters, it accurately recovers latent task clusters, achieves oracle-level aggregation rates, and establishes asymptotic normality for valid statistical inference.

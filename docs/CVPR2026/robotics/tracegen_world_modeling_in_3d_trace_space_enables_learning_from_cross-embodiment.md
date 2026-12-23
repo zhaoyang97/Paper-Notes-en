@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 19e6a4753e82e217
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/) for clean math rendering, diagrams, and cross-venue search.
+
 # TraceGen: World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_TraceGen_World_Modeling_in_3D_Trace_Space_Enables_Learning_from_CVPR_2026_paper.html)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: World Models, Cross-Embodiment Learning, 3D Traces, Flow Matching, Few-Shot Manipulation
+**Keywords**: World Models, Cross-Embodiment Learning, 3D Traces, Flow Matching, Few-Shot Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/](https://en.papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/)  
 
 ## TL;DR
 TraceGen shifts "world modeling" from pixel space to a compact scene-level 3D trace space. Accompanied by the TraceForge data engine, it unifies 123,000 human and robot videos into consistent 3D traces to pre-train a cross-embodiment motion prior. Consequently, it achieves an 80% success rate on new robots/tasks with only 5 target demonstrations while inferring 50–600 times faster than video-generative world models.

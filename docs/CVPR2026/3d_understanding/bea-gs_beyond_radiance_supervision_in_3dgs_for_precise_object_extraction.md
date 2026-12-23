@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20eea96b222c064c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEA-GS: BEyond RAdiance Supervision in 3DGS for Precise Object Extraction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.09662](https://arxiv.org/abs/2605.09662)  
 **Code**: None (Unreleased)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Object Extraction, Semantic Segmentation, Boundary Loss, Occupancy Prior
+**Keywords**: 3D Gaussian Splatting, Object Extraction, Semantic Segmentation, Boundary Loss, Occupancy Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/](https://en.papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/)  
 
 ## TL;DR
 Addressing the issue of "hidden Gaussian spikes" appearing after object extraction in 3DGS scenes, BEA-GS introduces two complementary losses during 2DGS optimization: a 2D boundary loss for visible regions (propagating gradients via rasterization to push boundary-crossing Gaussians back) and a 3D occupancy loss for non-visible regions (bypassing rasterization to penalize "unsupported" Gaussian samples based on voxel priors). It achieves the cleanest object boundaries to date across 6 metrics on 4 datasets.

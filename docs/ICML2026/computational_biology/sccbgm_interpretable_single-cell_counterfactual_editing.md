@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82488d353a5f2b26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # scCBGM: Interpretable Single-Cell Counterfactual Editing
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.07760](https://arxiv.org/abs/2606.07760)  
 **Code**: None (No open-source link provided in the paper)  
 **Area**: Computational Biology / Single-cell / Counterfactual Generation  
-**Keywords**: Single-cell, Concept Bottleneck, Counterfactual Editing, Flow Matching, Interpretability
+**Keywords**: Single-cell, Concept Bottleneck, Counterfactual Editing, Flow Matching, Interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/](https://en.papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/)  
 
 ## TL;DR
 This paper proposes scCBGM, a single-cell concept bottleneck generative model. By transferring the "concept bottleneck" architecture to scRNA-seq data and employing decoder skip connections along with cross-covariance decoupling penalties, it achieves interpretable and controllable counterfactual editing of "what would happen if a biological concept were changed" for individual cells. It can also be integrated into flow matching models to enhance generation quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4206293ca7e97b10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/protodepth_unsupervised_continual_depth_completion_with_prototypes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/protodepth_unsupervised_continual_depth_completion_with_prototypes/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProtoDepth: Unsupervised Continual Depth Completion with Prototypes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12745](https://arxiv.org/abs/2503.12745)  
 **Code**: [protodepth.github.io](https://protodepth.github.io/)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Continual Learning, Depth Completion, Prototype Learning, Catastrophic Forgetting, Unsupervised
+**Keywords**: Continual Learning, Depth Completion, Prototype Learning, Catastrophic Forgetting, Unsupervised  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/protodepth_unsupervised_continual_depth_completion_with_prototypes/](https://en.papernotes.org/CVPR2025/depth_stereo/protodepth_unsupervised_continual_depth_completion_with_prototypes/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4170d2349f35b4ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoSh: Using Scene Graphs to Guide LLMs-as-a-Judge for Detailed Image Descriptions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.19060](https://arxiv.org/abs/2510.19060)  
 **Code**: [GitHub](https://github.com/amith-ananthram/posh)  
 **Area**: Interpretability  
-**Keywords**: detailed image description, scene graph, LLM-as-Judge, fine-grained evaluation, assistive text
+**Keywords**: detailed image description, scene graph, LLM-as-Judge, fine-grained evaluation, assistive text  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/](https://en.papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/)  
 
 ## TL;DR
 The paper proposes PoSh, an evaluation metric that extracts scene graphs $G(d) = \langle O(d), E(d), K(d) \rangle$ from both generated and reference descriptions to serve as structured rubrics. These rubrics guide an open-source 14B LLM (Qwen3-14B) in performing QA-style fine-grained error localization. PoSh outperforms GPT-4o-as-Judge by +0.05 Spearman $\rho$ on the DOCENT artwork benchmark and CapArena while remaining fully reproducible.

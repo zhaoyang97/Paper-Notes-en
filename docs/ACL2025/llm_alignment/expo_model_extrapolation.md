@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cf50526fe8ba5898
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/expo_model_extrapolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/expo_model_extrapolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Extrapolation Expedites Alignment
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: cf50526fe8ba5898
 **Code**: [https://github.com/chujiezheng/LLM-Extrapolation](https://github.com/chujiezheng/LLM-Extrapolation)  
 **Area**: Other  
 **Keywords**: Model Extrapolation, Preference Alignment, DPO Acceleration, Parameter Space, First-Order Approximation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/expo_model_extrapolation/](https://en.papernotes.org/ACL2025/llm_alignment/expo_model_extrapolation/)  
 
 ## TL;DR
 Based on the observation that preference alignment only induces minor parameter changes, the ExPO method is proposed. By extrapolating the direction of parameter updates from SFT to DPO ($\theta_2 = \theta_1 + \alpha\Delta\theta$), alignment performance is enhanced at zero additional training cost, allowing a DPO model trained on only 20% of steps to outperform its fully trained counterpart.

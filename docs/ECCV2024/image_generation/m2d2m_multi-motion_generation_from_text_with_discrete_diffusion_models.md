@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 4d8dc0428a18bd1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # M2D2M: Multi-Motion Generation from Text with Discrete Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.14502](https://arxiv.org/abs/2407.14502)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/](https://en.papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/)  
 
 ## TL;DR
 

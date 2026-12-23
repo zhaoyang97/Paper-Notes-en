@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2eb024c4094df6d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/no_pose_at_all_self-supervised_pose-free_3d_gaussian_splatting_from_sparse_views/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/no_pose_at_all_self-supervised_pose-free_3d_gaussian_splatting_from_sparse_views/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Pose at All: Self-Supervised Pose-Free 3D Gaussian Splatting from Sparse Views
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01171](https://arxiv.org/abs/2508.01171)  
 **Code**: [Project Page](https://ranrhuang.github.io/spfsplat/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, pose-free training, self-supervised, sparse views, pose estimation
+**Keywords**: 3D Gaussian Splatting, pose-free training, self-supervised, sparse views, pose estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/no_pose_at_all_self-supervised_pose-free_3d_gaussian_splatting_from_sparse_views/](https://en.papernotes.org/ICCV2025/3d_reconstruction/no_pose_at_all_self-supervised_pose-free_3d_gaussian_splatting_from_sparse_views/)  
 
 ## TL;DR
 

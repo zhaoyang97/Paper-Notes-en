@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 063afd1b373d2371
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-supervised Multiplex Consensus Mamba for General Image Fusion
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.20921](https://arxiv.org/abs/2512.20921)  
 **Code**: N/A  
 **Area**: Medical Imaging / Image Fusion
-**Keywords**: General Image Fusion, Mamba, Mixture of Experts, Contrastive Learning, High-Frequency Preservation
+**Keywords**: General Image Fusion, Mamba, Mixture of Experts, Contrastive Learning, High-Frequency Preservation  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/](https://en.papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/)  
 
 ## TL;DR
 

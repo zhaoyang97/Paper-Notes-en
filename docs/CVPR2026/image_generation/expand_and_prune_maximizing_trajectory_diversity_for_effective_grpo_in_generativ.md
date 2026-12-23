@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f538866cc719120e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expand and Prune: Maximizing Trajectory Diversity for Effective GRPO in Generative Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Expand_and_Prune_Maximizing_Trajectory_Diversity_for_Effective_GRPO_in_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Diffusion Models / RLHF Alignment  
-**Keywords**: GRPO, Text-to-Image Generation, Trajectory Pruning, Reward Variance, RL Alignment
+**Keywords**: GRPO, Text-to-Image Generation, Trajectory Pruning, Reward Variance, RL Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/](https://en.papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/)  
 
 ## TL;DR
 Addressing the dilemma in GRPO alignment for generative models where "large groups are effective but computationally prohibitive," this paper discovers that sample trajectories generally collapse towards the group mean reward (reward clustering), rendering advantage signals ineffective. The authors propose Pro-GRPO: during the denoising process, a single-step ODE preview is used to estimate proxy rewards for each trajectory early, dynamically pruning and early-stopping trajectories according to a "maximum variance" criterion. Coupled with an "Expand-and-Prune" schedule, it maximizes trajectory diversity without incurring the computational cost of a large group, achieving both better alignment and a 1.26–1.41× speedup on both diffusion and flow matching text-to-image (T2I) models.

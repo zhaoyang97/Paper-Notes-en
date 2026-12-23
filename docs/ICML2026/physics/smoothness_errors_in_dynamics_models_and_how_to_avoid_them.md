@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8e80361de0a8fa9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smoothness Errors in Dynamics Models and How to Avoid Them
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.05352](https://arxiv.org/abs/2602.05352)  
 **Code**: Yes (provided at the end of the paper)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: GNN, Mesh Learning, Over-smoothing/Under-smoothing, Unitary Convolution, Rayleigh Quotient, Weather Forecasting
+**Keywords**: GNN, Mesh Learning, Over-smoothing/Under-smoothing, Unitary Convolution, Rayleigh Quotient, Weather Forecasting  
+**Web**: [https://en.papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/](https://en.papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/)  
 
 ## TL;DR
 The authors theoretically demonstrate that the "unitary GNN" by Kiani et al. over-constrains physical systems that are "naturally smoothing" (such as heat diffusion) by strictly maintaining the Rayleigh quotient. They propose "relaxed unitary convolutions" (R-UniGraph / R-UniMesh) and extend the entire Rayleigh quotient-unitary convolution framework from graphs to triangular meshes, outperforming several strong baselines on MeshPDE and WeatherBench22 simultaneously.

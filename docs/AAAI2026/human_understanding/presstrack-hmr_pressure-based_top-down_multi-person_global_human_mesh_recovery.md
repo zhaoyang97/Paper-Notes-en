@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1180918d7832e655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # PressTrack-HMR: Pressure-Based Top-Down Multi-Person Global Human Mesh Recovery
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.09147](https://arxiv.org/abs/2511.09147)  
 **Code**: [github.com/Jiayue-Yuan/PressTrack-HMR](https://github.com/Jiayue-Yuan/PressTrack-HMR)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Pressure Sensing, Multi-Person Tracking, Privacy Protection, Tactile Interaction
+**Keywords**: Human Mesh Recovery, Pressure Sensing, Multi-Person Tracking, Privacy Protection, Tactile Interaction  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/](https://en.papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ tags:
 - Probability Simplex
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Map Language Models: One-step Language Modeling via Continuous Denoising
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=VqiKJfJ98m](https://openreview.net/forum?id=VqiKJfJ98m)  
 **Code**: [https://github.com/david3684/flm](https://github.com/david3684/flm)  
 **Area**: LLM (Other)  
-**Keywords**: Flow Matching, Continuous Diffusion Language Models, Flow Map Distillation, One-step Generation, Probability Simplex
+**Keywords**: Flow Matching, Continuous Diffusion Language Models, Flow Map Distillation, One-step Generation, Probability Simplex  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/](https://en.papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/)  
 
 ## TL;DR
 Addressing the severe quality collapse of discrete diffusion language models in the few-step regime caused by factorization error, this paper introduces Flow Language Models (FLM) over continuous one-hot token embeddings and distills them into Flow Map Language Models (FMLM) via a novel simplex-valued two-time denoiser, surpassing 8-step discrete diffusion generation in a single forward evaluation.

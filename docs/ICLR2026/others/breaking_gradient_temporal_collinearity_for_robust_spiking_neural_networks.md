@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4b30605f3936bbcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/breaking_gradient_temporal_collinearity_for_robust_spiking_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/breaking_gradient_temporal_collinearity_for_robust_spiking_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Gradient Temporal Collinearity for Robust Spiking Neural Networks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=udTDFAshNM](https://openreview.net/forum?id=udTDFAshNM)  
 **Code**: https://github.com/Apple26419/SNN_STOD  
 **Area**: Spiking Neural Networks / Adversarial Robustness  
-**Keywords**: Spiking Neural Networks, Direct Encoding, Adversarial Robustness, Gradient Temporal Collinearity, Orthogonal Kernels
+**Keywords**: Spiking Neural Networks, Direct Encoding, Adversarial Robustness, Gradient Temporal Collinearity, Orthogonal Kernels  
+**Web**: [https://en.papernotes.org/ICLR2026/others/breaking_gradient_temporal_collinearity_for_robust_spiking_neural_networks/](https://en.papernotes.org/ICLR2026/others/breaking_gradient_temporal_collinearity_for_robust_spiking_neural_networks/)  
 
 ## TL;DR
 Addressing the poor robustness of direct encoding Spiking Neural Networks (SNNs), this paper proposes "Gradient Temporal Collinearity" (GTC) as a quantifiable metric to explain why they are less resilient than rate encoding. The authors design STOD—inserting parameterized orthogonal kernels at the input layer for each timestep combined with global orthogonal regularization—to structurally decorrelate gradient directions across timesteps. This achieves significantly higher accuracy under FGSM and PGD attacks on CIFAR/ImageNet/DVS compared to existing SOTA, with nearly zero extra inference overhead.

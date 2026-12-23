@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ed4671ff3525163
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/rotation-equivariant_self-supervised_method_in_image_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/rotation-equivariant_self-supervised_method_in_image_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rotation-Equivariant Self-Supervised Method in Image Denoising
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.19618](https://arxiv.org/abs/2505.19618)  
 **Code**: [https://github.com/liuhanze623/AdaReNet](https://github.com/liuhanze623/AdaReNet)  
 **Area**: Image Restoration  
-**Keywords**: Self-supervised denoising, rotation equivariance, equivariant convolution, U-Net, adaptive fusion
+**Keywords**: Self-supervised denoising, rotation equivariance, equivariant convolution, U-Net, adaptive fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/rotation-equivariant_self-supervised_method_in_image_denoising/](https://en.papernotes.org/CVPR2025/image_restoration/rotation-equivariant_self-supervised_method_in_image_denoising/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87543a09b01ac454
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaScenes: Towards Automated Replica Creation for Real-world 3D Scans
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.02388](https://arxiv.org/abs/2505.02388)  
 **Code**: [https://meta-scenes.github.io/](https://meta-scenes.github.io/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D scene reconstruction, Real-to-Sim, asset replacement, multimodal alignment, embodied AI
+**Keywords**: 3D scene reconstruction, Real-to-Sim, asset replacement, multimodal alignment, embodied AI  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/](https://en.papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/)  
 
 ## TL;DR
 MetaScenes constructs a large-scale simulatable 3D scene dataset (15,366 object instances across 831 categories) by automatically replacing object assets from real-world scans to achieve Real-to-Sim transition. It proposes a multimodal alignment model, Scan2Sim, for automated asset selection, validating the dataset's efficacy on scene synthesis and cross-domain VLN transfer tasks.

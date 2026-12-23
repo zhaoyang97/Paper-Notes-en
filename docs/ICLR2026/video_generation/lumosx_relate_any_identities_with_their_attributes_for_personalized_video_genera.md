@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ae7c2114093ff426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # LumosX: Relate Any Identities with Their Attributes for Personalized Video Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ae7c2114093ff426
 **Code**: [Project Page](https://jiazheng-xing.github.io/lumosx-home/)  
 **Area**: Video Generation / Personalized Multi-Subject Customization  
 **Keywords**: Multi-subject video generation, face-attribute binding, DiT, Rotary Positional Encoding, Attention Mask, Wan2.1  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/](https://en.papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/)  
 
 ## TL;DR
 LumosX introduces "Relational Self-Attention" and "Relational Cross-Attention" into the Wan2.1 video DiT. By utilizing Relational Rotary Positional Encoding (R2PE), Causal Self-Attention Mask (CSAM), and Multi-level Cross-Attention Mask (MCAM), it explicitly binds each face with its attributes (clothing, accessories, hairstyle) into independent subject groups. Combined with a data pipeline featuring face-attribute dependency annotations, it addresses the long-standing "attribute entanglement" issue in personalized multi-subject video generation.

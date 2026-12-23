@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 939e31f7d7bf3001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # UMBRAE: Unified Multimodal Brain Decoding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.07202](https://arxiv.org/abs/2404.07202)  
 **Code**: [https://weihaox.github.io/UMBRAE](https://weihaox.github.io/UMBRAE)  
 **Area**: Multimodal VLM  
-**Keywords**: Brain signal decoding, fMRI, Cross-subject training, Multimodal LLM, Brain-visual alignment
+**Keywords**: Brain signal decoding, fMRI, Cross-subject training, Multimodal LLM, Brain-visual alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/](https://en.papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/)  
 
 ## TL;DR
 

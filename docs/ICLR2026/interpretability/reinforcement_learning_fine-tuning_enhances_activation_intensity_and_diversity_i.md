@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c65f7f5529717347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning Fine-Tuning Enhances Activation Intensity and Diversity in the Internal Circuitry of LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tzS9roOTdj](https://openreview.net/forum?id=tzS9roOTdj)  
 **Code**: https://github.com/tsinghua-fib-lab/llm_rl_probing_analysis  
 **Area**: Interpretability / Mechanistic Analysis / RL Post-training  
-**Keywords**: Edge Attribution Patching (EAP), Internal Circuits, Activation Intensity, Activation Diversity, Online RL vs DPO
+**Keywords**: Edge Attribution Patching (EAP), Internal Circuits, Activation Intensity, Activation Diversity, Online RL vs DPO  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/](https://en.papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/)  
 
 ## TL;DR
 The authors abstract LLM residual computation into a directed graph and use Edge Attribution Patching (EAP) to score the importance of all internal edges in a single forward-backward pass. By comparing edge weight distributions before and after RL fine-tuning, they find that online RL (PPO/GRPO) systematically **increases internal activation intensity and enhances activation diversity** (increased entropy, decreased kurtosis), whereas DPO shows almost no such changes—bridging the gap between "why RL post-training is stronger" and "how internal information pathways change."

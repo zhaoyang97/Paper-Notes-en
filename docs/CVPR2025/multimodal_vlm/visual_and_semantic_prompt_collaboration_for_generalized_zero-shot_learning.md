@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0859a69157bb8b79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/visual_and_semantic_prompt_collaboration_for_generalized_zero-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/visual_and_semantic_prompt_collaboration_for_generalized_zero-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual and Semantic Prompt Collaboration for Generalized Zero-Shot Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23030](https://arxiv.org/abs/2503.23030)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Generalized Zero-Shot Learning, Visual-Semantic Prompt, Prompt Tuning, ViT Adaptation, Knowledge Transfer
+**Keywords**: Generalized Zero-Shot Learning, Visual-Semantic Prompt, Prompt Tuning, ViT Adaptation, Knowledge Transfer  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/visual_and_semantic_prompt_collaboration_for_generalized_zero-shot_learning/](https://en.papernotes.org/CVPR2025/multimodal_vlm/visual_and_semantic_prompt_collaboration_for_generalized_zero-shot_learning/)  
 
 ## TL;DR
 

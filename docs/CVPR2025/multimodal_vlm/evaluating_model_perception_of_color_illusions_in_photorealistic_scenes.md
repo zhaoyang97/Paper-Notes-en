@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89e0a7fcdd946d02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/evaluating_model_perception_of_color_illusions_in_photorealistic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/evaluating_model_perception_of_color_illusions_in_photorealistic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Model Perception of Color Illusions in Photorealistic Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06184](https://arxiv.org/abs/2412.06184)  
 **Code**: [https://github.com/mao1207/RCID](https://github.com/mao1207/RCID)  
 **Area**: Multimodal VLM  
-**Keywords**: Color Illusion, Visual Perception, VLM Evaluation, Human Visual Bias, Perception Alignment
+**Keywords**: Color Illusion, Visual Perception, VLM Evaluation, Human Visual Bias, Perception Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/evaluating_model_perception_of_color_illusions_in_photorealistic_scenes/](https://en.papernotes.org/CVPR2025/multimodal_vlm/evaluating_model_perception_of_color_illusions_in_photorealistic_scenes/)  
 
 ## TL;DR
 

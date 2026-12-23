@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90541b93ebab2f3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/a_simple_data_augmentation_for_feature_distribution_skewed_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/a_simple_data_augmentation_for_feature_distribution_skewed_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Simple Data Augmentation for Feature Distribution Skewed Federated Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2306.09363](https://arxiv.org/abs/2306.09363)  
 **Code**: Coming soon  
 **Area**: Safety  
-**Keywords**: Federated Learning, Feature Distribution Skew, Data Normalization Augmentation, Plug-and-Play, Non-IID Data
+**Keywords**: Federated Learning, Feature Distribution Skew, Data Normalization Augmentation, Plug-and-Play, Non-IID Data  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/a_simple_data_augmentation_for_feature_distribution_skewed_federated_learning/](https://en.papernotes.org/CVPR2025/llm_safety/a_simple_data_augmentation_for_feature_distribution_skewed_federated_learning/)  
 
 ## TL;DR
 

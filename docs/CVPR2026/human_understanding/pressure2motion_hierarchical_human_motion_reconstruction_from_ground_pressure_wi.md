@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 308ac4e84d12b480
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/pressure2motion_hierarchical_human_motion_reconstruction_from_ground_pressure_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/pressure2motion_hierarchical_human_motion_reconstruction_from_ground_pressure_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pressure2Motion: Hierarchical Human Motion Reconstruction from Ground Pressure with Text Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Pressure2Motion_Hierarchical_Human_Motion_Reconstruction_from_Ground_Pressure_with_Text_CVPR_2026_paper.html)  
 **Code**: None (claimed to be open-sourced after publication)  
 **Area**: Human Understanding / Motion Capture / Diffusion Models  
-**Keywords**: Ground Pressure, Motion Reconstruction, Text Guidance, Hierarchical Diffusion, ControlNet
+**Keywords**: Ground Pressure, Motion Reconstruction, Text Guidance, Hierarchical Diffusion, ControlNet  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/pressure2motion_hierarchical_human_motion_reconstruction_from_ground_pressure_wi/](https://en.papernotes.org/CVPR2026/human_understanding/pressure2motion_hierarchical_human_motion_reconstruction_from_ground_pressure_wi/)  
 
 ## TL;DR
 Reconstructs full-body 3D human motion from a sequence of ground pressure maps plus a single text prompt, without cameras or wearables. By injecting sparse and noisy pressure signals into a pre-trained motion diffusion model via "dual-level pressure features + hierarchical pressure-modulated diffusion," it achieves state-of-the-art (SOTA) performance on this novel task using a self-built MPL benchmark.

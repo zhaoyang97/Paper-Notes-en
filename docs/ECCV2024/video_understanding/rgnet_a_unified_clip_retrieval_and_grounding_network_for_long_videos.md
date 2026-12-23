@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02d9b72f5c36dd15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # RGNet: A Unified Clip Retrieval and Grounding Network for Long Videos
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.06729](https://arxiv.org/abs/2312.06729)  
 **Code**: [https://github.com/Tanveer81/RGNet](https://github.com/Tanveer81/RGNet)  
 **Area**: Video Understanding / Temporal Grounding  
-**Keywords**: long video temporal grounding, clip retrieval, unified network, sparse attention, moment localization
+**Keywords**: long video temporal grounding, clip retrieval, unified network, sparse attention, moment localization  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/](https://en.papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/)  
 
 ## TL;DR
 RGNet is proposed to deeply unify the two stages of long video temporal grounding—clip retrieval and temporal localization—into a single network. Through the sparse attention of the RG-Encoder and contrastive clip sampling, end-to-end optimization is achieved, yielding SOTA performance on MAD and Ego4D.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f9b43b2cb161fe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAAS: LLM Agentic System Architecture Search with GRPO
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_RAAS_LLM_Agentic_System_Architecture_Search_with_GRPO_CVPR_2026_paper.html)  
 **Code**: https://github.com/ridlog/raas  
 **Area**: Agent  
-**Keywords**: Multi-Agent Architecture Search, Agentic Supernet, Group Relative Policy Optimization, Evaluation Stability, GRPO
+**Keywords**: Multi-Agent Architecture Search, Agentic Supernet, Group Relative Policy Optimization, Evaluation Stability, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/](https://en.papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/)  
 
 ## TL;DR
 RAAS introduces the concept of "group relative evaluation" into agentic supernet architecture search: multiple candidate architectures compete on the **same problem** (CAO), with each architecture undergoing **multiple independent trials to calculate a trimmed mean** (MTAS). By using zero-centered relative advantage signals to update the generative distribution, it decouples "architecture quality" from "problem difficulty/execution randomness," consistently outperforming the strongest baseline MaAS (average +5.41) across six benchmarks including MATH, HumanEval, and GAIA.

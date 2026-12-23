@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be9dc691bb1a1f32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/arm_adaptive_reasoning_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/arm_adaptive_reasoning_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARM: Adaptive Reasoning Model
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.20258](https://arxiv.org/abs/2505.20258)  
 **Code**: [https://team-arm.github.io/arm](https://team-arm.github.io/arm)  
 **Area**: LLM Reasoning Efficiency / Reinforcement Learning
-**Keywords**: Adaptive Reasoning, Overthinking, GRPO, Reasoning Format Selection, Test-Time Compute
+**Keywords**: Adaptive Reasoning, Overthinking, GRPO, Reasoning Format Selection, Test-Time Compute  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/arm_adaptive_reasoning_model/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/arm_adaptive_reasoning_model/)  
 
 ## TL;DR
 ARM enables models to adaptively select among four reasoning formats (Direct Answer, Short CoT, Code, Long CoT) and introduces Ada-GRPO to address format collapse during training, achieving comparable accuracy to pure Long CoT models while reducing token usage by ~30% on average and up to ~70% on simple tasks.

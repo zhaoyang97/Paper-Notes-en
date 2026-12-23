@@ -15,12 +15,16 @@ content_hash: a35c3a121750ac6f
 
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning Improves Traversal of Parametric Knowledge in LLMs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1147/)  
 **Area**: Safety  
-**Keywords**: Reinforcement Learning, Parametric Knowledge Retrieval, Hierarchical Traversal, Alignment Tax, Structured Prompting
+**Keywords**: Reinforcement Learning, Parametric Knowledge Retrieval, Hierarchical Traversal, Alignment Tax, Structured Prompting  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/](https://en.papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/)  
 
 ## TL;DR
 Challenging the prevailing assumption that reinforcement learning degrades factual recall through an alignment tax, this paper reveals that Instruct models suffer primarily from a knowledge access and navigation deficit rather than memory loss, and demonstrates that RL internalizes structured hierarchical traversal over latent parametric memory driven by iterated on-policy exploration.

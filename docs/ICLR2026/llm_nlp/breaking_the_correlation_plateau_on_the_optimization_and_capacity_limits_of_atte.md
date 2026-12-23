@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71670238c8ca1941
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Correlation Plateau: On the Optimization and Capacity Limits of Attention-Based Regressors
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.17898](https://arxiv.org/abs/2602.17898)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Pearson Correlation Coefficient, Attention Regression, PCC plateau, Convex Aggregation, Optimization Dynamics
+**Keywords**: Pearson Correlation Coefficient, Attention Regression, PCC plateau, Convex Aggregation, Optimization Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/](https://en.papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/)  
 
 ## TL;DR
 This paper provides the first theoretical analysis of the "PCC plateau" phenomenon in attention-based regression models during joint MSE+PCC training. It identifies the root causes as the conflict between MSE optimization and PCC gradients, as well as the capacity upper bound of softmax convex aggregation. It proposes the ECA (Extrapolative Correlation Attention) framework to break these limits using three components: scaled residual aggregation, dispersion-aware temperature softmax, and dispersion-normalized PCC loss.

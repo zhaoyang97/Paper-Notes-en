@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8244540139f58e2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Count Bridges enable Modeling and Deconvolving Transcriptomic Data
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4nOZBufbLC](https://openreview.net/forum?id=4nOZBufbLC)  
 **Code**: Available (Anonymous repository link provided in the paper)  
 **Area**: Computational Biology / Generative Models / Discrete Diffusion / Transcriptomic Deconvolution  
-**Keywords**: Count data, Stochastic Bridges, Poisson Birth-Death Process, Deconvolution, Single-cell Transcriptomics
+**Keywords**: Count data, Stochastic Bridges, Poisson Birth-Death Process, Deconvolution, Single-cell Transcriptomics  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/](https://en.papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/)  
 
 ## TL;DR
 Ours proposes Count Bridges—a stochastic bridge model defined on the integer lattice $\mathbb{Z}^d$ driven by Poisson birth-death processes, providing an exact analytically tractable counterpart of diffusion models for count data. By incorporating "aggregation-only" deconvolution into the same framework via EM, it achieves SOTA results in synthetic distribution matching, nucleotide-level deconvolution of bulk RNA-seq, and spot deconvolution of spatial transcriptomics.

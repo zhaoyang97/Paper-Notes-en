@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3379a3ca02a51e9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/cholectrack20_a_multi-perspective_tracking_dataset_for_surgical_tools/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/cholectrack20_a_multi-perspective_tracking_dataset_for_surgical_tools/) for clean math rendering, diagrams, and cross-venue search.
+
 # CholecTrack20: A Multi-Perspective Tracking Dataset for Surgical Tools
 
 **Conference**: CVPR 2025  
 **arXiv**: [2312.07352](https://arxiv.org/abs/2312.07352)  
 **Code**: [GitHub](https://github.com/camma-public/cholectrack20)  
 **Area**: Medical Imaging / Surgical Tool Tracking  
-**Keywords**: Surgical Tool Tracking, Multi-Perspective Tracking, Laparoscopy, Dataset, Multi-Class Multi-Object
+**Keywords**: Surgical Tool Tracking, Multi-Perspective Tracking, Laparoscopy, Dataset, Multi-Class Multi-Object  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/cholectrack20_a_multi-perspective_tracking_dataset_for_surgical_tools/](https://en.papernotes.org/CVPR2025/medical_imaging/cholectrack20_a_multi-perspective_tracking_dataset_for_surgical_tools/)  
 
 ## TL;DR
 This paper presents the CholecTrack20 dataset, which is the first to introduce three perspective-based trajectory definitions (intraoperative, intra-abdominal, and visibility) for laparoscopic tool tracking. It comprises 20 full surgical videos, 35K+ frames, and over 65K+ annotated tool instances. Benchmarking results indicate that current SOTA methods (<45% HOTA) fall far short of clinical demands.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cb4ac618f236396
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/hierarchical_and_collaborative_llm-based_control_for_multi-uav_motion_and_commun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/hierarchical_and_collaborative_llm-based_control_for_multi-uav_motion_and_commun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical and Collaborative LLM-Based Control for Multi-UAV Motion and Communication in Integrated Terrestrial and Non-Terrestrial Networks
 
 **Conference**: ICML 2025 (Workshop on ML4Wireless)  
 **arXiv**: [2506.06532](https://arxiv.org/abs/2506.06532)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-UAV Control, Large Language Models, Hierarchical Collaboration, Integrated Terrestrial and Non-Terrestrial Networks, Joint Motion and Communication Optimization
+**Keywords**: Multi-UAV Control, Large Language Models, Hierarchical Collaboration, Integrated Terrestrial and Non-Terrestrial Networks, Joint Motion and Communication Optimization  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/hierarchical_and_collaborative_llm-based_control_for_multi-uav_motion_and_commun/](https://en.papernotes.org/ICML2025/autonomous_driving/hierarchical_and_collaborative_llm-based_control_for_multi-uav_motion_and_commun/)  
 
 ## TL;DR
 

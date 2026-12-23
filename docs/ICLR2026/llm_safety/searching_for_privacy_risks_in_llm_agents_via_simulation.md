@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa9eddd47fd2fe75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Searching for Privacy Risks in LLM Agents via Simulation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nz4ZqbrBEi](https://openreview.net/forum?id=nz4ZqbrBEi)  
 **Code**: https://github.com/SALT-NLP/search_privacy_risk  
 **Area**: AI Safety / LLM Agent / Privacy  
-**Keywords**: Agent Privacy, Adversarial Co-evolution, Search Framework, Contextual Integrity, Multi-turn Dialogue Attacks
+**Keywords**: Agent Privacy, Adversarial Co-evolution, Search Framework, Contextual Integrity, Multi-turn Dialogue Attacks  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/](https://en.papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/)  
 
 ## TL;DR
 The authors treat "agent privacy attack/defense strategies" as searchable optimization objects. Within a three-agent simulation, an LLM acts as an optimizer to iteratively reflect on trajectories and co-evolve attack and defense instructions. This process automatically uncovers sophisticated attacks not easily anticipated by humans (e.g., "forged consent" and "multi-turn impersonation") and induces robust defenses like "identity verification state machines." These strategies demonstrate strong transferability across various models and scenarios.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eeda5eae47f99ec5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Detection: A Structure-Aware Framework for Scene Text Tracking
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: eeda5eae47f99ec5
 **Code**: https://github.com/EdisonYCM/SymTrack  
 **Area**: Video Understanding  
 **Keywords**: Scene Text Tracking, Visual Object Tracking, Dual-branch architecture, Text feature calibration, Adaptive inference  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/](https://en.papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/)  
 
 ## TL;DR
 The authors propose SymTrack, a detection-free dual-branch scene text tracking framework. It addresses feature bottlenecks caused by perspective distortion through Predictive Token Rectification (PTR), eliminates high visual ambiguity among text instances using Cross-Expert Calibration (CEC), and stabilizes fine-grained localization with an Adaptive Inference Engine (AIE). It significantly surpasses SOTA on three benchmarks (up to +12.32% AUC).

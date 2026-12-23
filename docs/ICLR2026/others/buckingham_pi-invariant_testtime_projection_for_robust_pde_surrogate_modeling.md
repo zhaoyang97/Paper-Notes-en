@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 793d871b508f346e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Buckingham $\pi$-Invariant Test-Time Projection for Robust PDE Surrogate Modeling
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 793d871b508f346e
 **Code**: To be confirmed  
 **Area**: AI for Science / PDE Surrogate Modeling  
 **Keywords**: PDE surrogate models, Buckingham π theorem, dimensional analysis, test-time projection, OOD generalization, neural operators  
+**Web**: [https://en.papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/](https://en.papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/)  
 
 ## TL;DR
 Utilizing the Buckingham π theorem, this work identifies "OOD shifts caused by different units/scales" as physically equivalent scaling transformations. It proposes a **training-free, model-agnostic** test-time projection: translating test samples along $\pi$-preserving equivalence classes in log space to the nearest training class. This approach reduces the MAE of surrogate models such as FNO/U-Net by up to 91% under extreme OOD conditions.

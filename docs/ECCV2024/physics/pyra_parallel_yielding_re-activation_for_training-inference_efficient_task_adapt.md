@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3214ff5199855851
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/) for clean math rendering, diagrams, and cross-venue search.
+
 # PYRA: Parallel Yielding Re-Activation for Training-Inference Efficient Task Adaptation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.09192](https://arxiv.org/abs/2403.09192)  
 **Code**: [https://github.com/THU-MIG/PYRA](https://github.com/THU-MIG/PYRA)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Parameter-Efficient Fine-Tuning, Model Compression, Token Merging, Vision Transformer, Training-Inference Efficiency
+**Keywords**: Parameter-Efficient Fine-Tuning, Model Compression, Token Merging, Vision Transformer, Training-Inference Efficiency  
+**Web**: [https://en.papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/](https://en.papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/)  
 
 ## TL;DR
 This paper proposes PYRA, which generates decoupled adaptive modulation weights in parallel and modulates features of tokens to be merged using a re-activation strategy. This approach enables Vision Transformers to achieve both training efficiency (tuning only 0.4% parameters) and inference efficiency (approx. 1.7x-3.2x speedup) during downstream task adaptation, achieving comparable or superior performance to uncompressed PEFT methods.

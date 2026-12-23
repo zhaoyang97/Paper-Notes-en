@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f28fef93e0c7dc57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRA: Memory-Integrated Reinforcement Learning Agent with Limited LLM Guidance
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f28fef93e0c7dc57
 **Code**: [Project Page](https://narjesno.github.io/MIRA/)  
 **Area**: Reinforcement Learning / LLM-guided RL  
 **Keywords**: Sparse rewards, advantage shaping, memory graph, LLM priors, sample efficiency, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/](https://en.papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/)  
 
 ## TL;DR
 MIRA **amortizes** LLM sub-goal decomposition and trajectory priors into a continuously evolving memory graph, from which utility signals are derived to **softly shape advantage estimation**. This accelerates learning during the early stages of sparse rewards and decays the shaping term over training to preserve PPO convergence—achieving performance close to "per-step LLM querying" methods with only a few dozen offline/online queries.

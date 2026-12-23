@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: db8ef91f67f8b7bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/router-r1_teaching_llms_multi-round_routing_and_aggregation_via_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/router-r1_teaching_llms_multi-round_routing_and_aggregation_via_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09033](https://arxiv.org/abs/2506.09033)  
 **Code**: [GitHub](https://github.com/ulab-uiuc/Router-R1)  
 **Area**: Reinforcement Learning
-**Keywords**: LLM routing, multi-round interaction, reinforcement learning, model coordination, cost optimization
+**Keywords**: LLM routing, multi-round interaction, reinforcement learning, model coordination, cost optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/router-r1_teaching_llms_multi-round_routing_and_aggregation_via_reinforcement_le/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/router-r1_teaching_llms_multi-round_routing_and_aggregation_via_reinforcement_le/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b2ba7cf3a59d11a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02138](https://arxiv.org/abs/2603.02138)  
 **Code**: To be confirmed (Paper mentions Project Page)  
 **Area**: Video Generation  
-**Keywords**: Lottie, Vector Animation, tokenization, Multi-modal instruction, VLM generation
+**Keywords**: Lottie, Vector Animation, tokenization, Multi-modal instruction, VLM generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/](https://en.papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/)  
 
 ## TL;DR
 OmniLottie proposes a Lottie Tokenizer that converts Lottie JSON files into structured command-parameter sequences. This enables pre-trained VLMs to generate high-quality vector animations based on multi-modal cross-instructions. The work also constructs the MMLottie-2M large-scale dataset to support training.

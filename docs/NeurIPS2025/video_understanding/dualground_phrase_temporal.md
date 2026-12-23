@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b44c7c64878e7c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualGround: Structured Phrase and Sentence-Level Temporal Grounding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20244](https://arxiv.org/abs/2510.20244)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: Video Temporal Grounding, Phrase-Level Semantics, Dual-Branch Architecture, Attention Decoupling, Highlight Detection
+**Keywords**: Video Temporal Grounding, Phrase-Level Semantics, Dual-Branch Architecture, Attention Decoupling, Highlight Detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/](https://en.papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/)  
 
 ## TL;DR
 This paper identifies that existing video temporal grounding (VTG) models over-rely on the global sentence semantics encoded in the [EOS] token while neglecting word-level signals. It proposes DualGround, a dual-branch architecture that explicitly decouples global and local semantics via a sentence-level path (adaptive cross-attention) and a phrase-level path (recurrent phrase generation + Slot Attention), achieving state-of-the-art performance on QVHighlights and Charades-STA.

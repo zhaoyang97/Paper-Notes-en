@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56494bbdead3a567
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solvability of the Viewing Graph Under the Affine Camera Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pedroni_Solvability_of_the_Viewing_Graph_Under_the_Affine_Camera_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/federica-arrigoni/affine-solvability  
 **Area**: Geometric Matching & Localization  
-**Keywords**: viewing graph, affine camera, SfM, solvability, parallel rigidity
+**Keywords**: viewing graph, affine camera, SfM, solvability, parallel rigidity  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/](https://en.papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/)  
 
 ## TL;DR
 This paper conducts the first study on the solvability of the viewing graph under the affine camera model. It characterizes the problem of "whether a given set of two-view relations uniquely determines all cameras" as a **linear system** $Ax=b$. Consequently, a practical testing algorithm based on matrix rank is provided along with several necessary/sufficient conditions. Finally, it is conjectured that "affine solvability = 2D parallel rigidity."

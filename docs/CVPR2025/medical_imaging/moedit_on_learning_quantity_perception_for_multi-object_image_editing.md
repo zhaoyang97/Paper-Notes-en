@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48df2f7f557567b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoEdit: On Learning Quantity Perception for Multi-Object Image Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10112](https://arxiv.org/abs/2503.10112)  
 **Code**: [Tear-kitty/MoEdit](https://github.com/Tear-kitty/MoEdit)  
 **Area**: Medical Images  
-**Keywords**: multi-object editing, quantity perception, feature compensation, Stable Diffusion, SDXL
+**Keywords**: multi-object editing, quantity perception, feature compensation, Stable Diffusion, SDXL  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/](https://en.papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b139a610f1fa7e1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/rs2-sam2_customized_sam2_for_referring_remote_sensing_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/rs2-sam2_customized_sam2_for_referring_remote_sensing_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RS2-SAM2: Customized SAM2 for Referring Remote Sensing Image Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.07266](https://arxiv.org/abs/2503.07266)  
 **Code**: [https://github.com/rongfu-dsb/RS2-SAM2](https://github.com/rongfu-dsb/RS2-SAM2)  
 **Area**: Segmentation
-**Keywords**: SAM2, remote sensing imagery, referring segmentation, multimodal fusion, dense prompts
+**Keywords**: SAM2, remote sensing imagery, referring segmentation, multimodal fusion, dense prompts  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/rs2-sam2_customized_sam2_for_referring_remote_sensing_image_segmentation/](https://en.papernotes.org/AAAI2026/segmentation/rs2-sam2_customized_sam2_for_referring_remote_sensing_image_segmentation/)  
 
 ## TL;DR
 

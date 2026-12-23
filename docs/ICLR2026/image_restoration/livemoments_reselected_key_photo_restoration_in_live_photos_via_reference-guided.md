@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 84c8d3097e8540ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiveMoments: Reselected Key Photo Restoration in Live Photos via Reference-guided Diffusion
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 84c8d3097e8540ac
 **Code**: To be confirmed  
 **Area**: Image Restoration / Reference-guided Super-Resolution  
 **Keywords**: Live Photo, Reference-guided restoration, Diffusion model, Dual-branch network, Motion alignment, Optical flow  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/](https://en.papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/)  
 
 ## TL;DR
 Addressing the real-world pain point of significant quality degradation when "reselecting a key frame" in Live Photos, LiveMoments utilizes an SD3-based dual-branch diffusion network. It treats the original high-quality key frame as a same-sequence reference and employs a two-layer motion alignment strategy—"latent-space motion-guided attention + image-level patch correspondence retrieval"—to restore blurry and misaligned reselected frames to a quality comparable to the original.

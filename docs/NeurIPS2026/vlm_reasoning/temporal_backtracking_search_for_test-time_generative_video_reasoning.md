@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 5dbfc91e92fc2a1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Backtracking Search for Test-time Generative Video Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.13861](https://arxiv.org/abs/2606.13861)  
 **Code**: [https://sejoonjun.github.io/TBS/](https://sejoonjun.github.io/TBS/)  
 **Area**: VLM Reasoning  
-**Keywords**: generative video reasoning, test-time scaling, temporal backtracking search, process verification, conditional reuse
+**Keywords**: generative video reasoning, test-time scaling, temporal backtracking search, process verification, conditional reuse  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/)  
 
 ## TL;DR
 Addressing the fundamental bottlenecks that searching over denoising steps fails to rescue logically flawed rollouts and root-level Best-of-N blindly discards upstream verified progress, this paper introduces Temporal Backtracking Search (TBS). By integrating variable-$K$ conditioning, temporal process verification, and prefix-priority search, TBS reformulates video reasoning as an iterative generate–verify–restart loop, dramatically outperforming matched-budget Best-of-N on long-horizon and out-of-distribution reasoning benchmarks.

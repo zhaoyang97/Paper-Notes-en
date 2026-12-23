@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61c0bf36a8aaa80b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synchronous Diffusion for Unsupervised Smooth Non-Rigid 3D Shape Matching
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08244](https://arxiv.org/abs/2407.08244)  
 **Code**: None  
 **Area**: Graph Learning  
-**Keywords**: Non-rigid 3D shape matching, synchronous diffusion, functional maps, smooth regularization, unsupervised learning
+**Keywords**: Non-rigid 3D shape matching, synchronous diffusion, functional maps, smooth regularization, unsupervised learning  
+**Web**: [https://en.papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/](https://en.papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/)  
 
 ## TL;DR
 A synchronous diffusion regularization method is proposed for unsupervised non-rigid 3D shape matching. The core idea is that "synchronously diffusing the same function on two shapes should yield consistent outputs." Through this simple yet efficient regularization, the matching smoothness of existing deep functional map methods is significantly improved, achieving SOTA performance on several datasets including FAUST, SCAPE, and TOPKIDS.

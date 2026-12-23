@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0503119f939c341a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemVideo: Reconstructs What You Watch from Brain Activity via Hierarchical Semantic Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SemVideo_Reconstructs_What_You_Watch_from_Brain_Activity_via_Hierarchical_CVPR_2026_paper.html)  
 **Code**: https://github.com/yang-minghan/SemVideo  
 **Area**: Video Generation  
-**Keywords**: fMRI video reconstruction, brain activity decoding, hierarchical semantic guidance, text-to-video diffusion, cross-subject decoding
+**Keywords**: fMRI video reconstruction, brain activity decoding, hierarchical semantic guidance, text-to-video diffusion, cross-subject decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/](https://en.papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/)  
 
 ## TL;DR
 SemVideo first employs a Multi-modal Large Language Model (MLLM) to decompose video stimuli into three semantic levels: "anchor description, motion narrative, and holistic summary." It then decodes these semantics hierarchically from fMRI signals and reconstructs motion latents via tri-path attention. Finally, a text-to-video diffusion model generates the video guided by these hierarchical semantics, significantly addressing the persistent issues of "appearance mismatch" and "motion incoherence" in brain-to-video reconstruction.

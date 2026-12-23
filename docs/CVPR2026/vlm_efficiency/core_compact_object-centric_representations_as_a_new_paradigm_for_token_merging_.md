@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50167889f8cfece4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORE: Compact Object-centric REpresentations as a New Paradigm for Token Merging in LVLMs
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 50167889f8cfece4
 **Code**: https://github.com/jingyulei/CORE  
 **Area**: Model Compression  
 **Keywords**: Visual Token Compression, Object-centric Representation, LVLM Acceleration, Token Merging, Centroid Sorting  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/](https://en.papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/)  
 
 ## TL;DR
 CORE shifts the visual token compression of LVLMs from "merging individual tokens by feature similarity" to "merging by objects." By utilizing a built-in segmentation head to generate masks for each object, it performs weighted averaging of tokens within the same object into a single compact token, combined with centroid sorting to preserve spatial order. It achieves SOTA performance in fixed-rate compression across six benchmarks; under extreme compression, it maintains 97.4% of the baseline performance while retaining only 2.2% of tokens.

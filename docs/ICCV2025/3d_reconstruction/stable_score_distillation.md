@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e0c1687c44178213
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/stable_score_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/stable_score_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Score Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09168](https://arxiv.org/abs/2507.09168)  
 **Code**: [https://github.com/Alex-Zhu1/SSD](https://github.com/Alex-Zhu1/SSD)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Score Distillation, 3D Scene Editing, 2D Image Editing, Diffusion Models, Classifier-Free Guidance, NeRF, 3DGS
+**Keywords**: Score Distillation, 3D Scene Editing, 2D Image Editing, Diffusion Models, Classifier-Free Guidance, NeRF, 3DGS  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/stable_score_distillation/](https://en.papernotes.org/ICCV2025/3d_reconstruction/stable_score_distillation/)  
 
 ## TL;DR
 

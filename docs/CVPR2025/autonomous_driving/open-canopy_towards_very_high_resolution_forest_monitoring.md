@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 082e767cbbdaf0dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-Canopy: Towards Very High Resolution Forest Monitoring
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.09392](https://arxiv.org/abs/2407.09392)  
 **Code**: [https://github.com/fajwel/Open-Canopy](https://github.com/fajwel/Open-Canopy)  
 **Area**: Autonomous Driving  
-**Keywords**: Canopy height estimation, very high resolution remote sensing, LiDAR, satellite imagery, forest monitoring
+**Keywords**: Canopy height estimation, very high resolution remote sensing, LiDAR, satellite imagery, forest monitoring  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/](https://en.papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/)  
 
 ## TL;DR
 Open-Canopy proposes the first open-access, nation-wide, very high resolution ($1.5\text{m}$) canopy height estimation benchmark dataset covering over $87,000\text{ km}^2$ in France, combining SPOT satellite imagery and airborne LiDAR data. It also introduces a benchmark task for canopy height change detection, Open-Canopy-$\Delta$, establishing a comprehensive experimental baseline across a series of SOTA models.

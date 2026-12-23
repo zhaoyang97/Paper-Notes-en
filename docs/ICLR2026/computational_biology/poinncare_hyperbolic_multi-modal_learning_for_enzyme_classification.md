@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f9b1fa4f350ffb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoinnCARE: Hyperbolic Multi-Modal Learning for Enzyme Classification
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dGxAYNK6JU](https://openreview.net/forum?id=dGxAYNK6JU)  
 **Code**: https://github.com/kkkkk001/PoinnCARE  
 **Area**: Computational Biology / Enzyme Function Prediction  
-**Keywords**: Enzyme Classification, EC number, Hyperbolic Space, Multi-modal Learning, Graph Diffusion
+**Keywords**: Enzyme Classification, EC number, Hyperbolic Space, Multi-modal Learning, Graph Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/](https://en.papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/)  
 
 ## TL;DR
 PoinnCARE projects enzyme sequences, structures, and active site modalities into hyperbolic (Poincaré ball) space for joint encoding and alignment. It utilizes graph diffusion to complete sparse active site annotations and leverages hyperbolic geometry to faithfully preserve the tree-like hierarchy of the EC numbering system. It outperforms 12 SOTA methods across four test sets of the CARE benchmark, leading CLEAN by up to 10.4% in level-4 EC number prediction accuracy.

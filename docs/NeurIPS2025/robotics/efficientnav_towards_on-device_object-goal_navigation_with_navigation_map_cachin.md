@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e109655f214806c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/) for clean math rendering, diagrams, and cross-venue search.
+
 # EfficientNav: Towards On-Device Object-Goal Navigation with Navigation Map Caching and Retrieval
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18546](https://arxiv.org/abs/2510.18546)  
 **Code**: [GitHub](https://github.com/PKU-SEC-Lab/EfficientNav)  
 **Area**: Robotics / Navigation / On-Device Deployment
-**Keywords**: object-goal navigation, on-device LLM, KV cache optimization, zero-shot navigation, edge deployment
+**Keywords**: object-goal navigation, on-device LLM, KV cache optimization, zero-shot navigation, edge deployment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/](https://en.papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/)  
 
 ## TL;DR
 Through discrete memory caching (group-independent KV cache computation with selective loading), attention-driven clustering (LLM shallow-layer attention guiding grouping), and semantics-aware retrieval (CLIP + knapsack problem adapted to varying memory budgets), EfficientNav is the first system to achieve zero-shot ObjNav on Jetson Orin using LLaMA-3.2-11b, surpassing the GPT-4 baseline by 11.1% SR while reducing real-time latency by 6.7×.

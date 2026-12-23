@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 15444a843cd88834
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hinge Regression Tree: A Newton Method for Oblique Regression Tree Splitting
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/Hongyi-Li-sz/Hinge-Regression-Tree](https://github.com/Hongyi-Li-sz/Hinge-Regression-Tree)  
 **Area**: optimization / explainable machine learning  
 **Keywords**: oblique decision trees, regression tree, Newton's method, Gauss-Newton, hinge function, piecewise linear, universal approximation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/](https://en.papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/)  
 
 ## TL;DR
 This work rewrites the splitting of each node in an oblique regression tree as a nonlinear least squares problem of "taking the max/min envelope of two linear predictors." It proves that alternating fitting is exactly equivalent to the **damped Newton (Gauss-Newton) method** under a fixed partition. By using iterative updates with backtracking line search, the authors obtain compact oblique regression trees that are both fast and stable, with an $O(\delta^2)$ universal approximation rate.

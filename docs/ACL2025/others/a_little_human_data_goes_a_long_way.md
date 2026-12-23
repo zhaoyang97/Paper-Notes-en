@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 24debb6e8833b4a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/a_little_human_data_goes_a_long_way/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/a_little_human_data_goes_a_long_way/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Little Human Data Goes A Long Way
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.13098](https://arxiv.org/abs/2410.13098)  
 **Code**: [GitHub](https://github.com/DhananjayAshok/LittleHumanData)  
 **Area**: Others  
-**Keywords**: Synthetic Data, Human Annotation, Fact Verification, Question Answering, Data Efficiency
+**Keywords**: Synthetic Data, Human Annotation, Fact Verification, Question Answering, Data Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/others/a_little_human_data_goes_a_long_way/](https://en.papernotes.org/ACL2025/others/a_little_human_data_goes_a_long_way/)  
 
 ## TL;DR
 

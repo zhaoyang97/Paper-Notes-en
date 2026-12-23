@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2528bd1d4af2d9fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robustness Under Data Scarcity: Few-Shot Continual Adversarial Training for Evolving Threats
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Robustness_Under_Data_Scarcity_Few-Shot_Continual_Adversarial_Training_for_Evolving_CVPR_2026_paper.html)  
 **Code**: https://github.com/aup520/FS_CAT  
 **Area**: Safety  
-**Keywords**: Adversarial Training, Continual Learning, Few-Shot, Catastrophic Forgetting, Adversarial Boundary
+**Keywords**: Adversarial Training, Continual Learning, Few-Shot, Catastrophic Forgetting, Adversarial Boundary  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/](https://en.papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/)  
 
 ## TL;DR
 In reality, defenders often only obtain a very small number of adversarial samples to counter emerging new attacks. This paper proposes a new setting called "Few-Shot Continual Adversarial Training (FS-CAT)" and introduces a three-component toolkit: the Adversarial Boundary Loss (ADM) that pushes clean samples away from decision boundaries, GMM Prototypical Replay that synthesizes pseudo-features using Gaussian Mixture Models for memory-free replay, and the Multi-domain Balancing Loss (MDB) that pulls the update direction toward the majority of old domains. Together, these components alleviate the difficulties of robust generalization and catastrophic forgetting in few-shot scenarios on ImageNet-1K and CIFAR-100.

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 58a36b9e4d1f2a7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Unitary Tensor Network Representations for Circuit-Efficient Quantum Data Encoding
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 58a36b9e4d1f2a7c
 **OpenReview**: [https://openreview.net/forum?id=aFs3FmmvmA](https://openreview.net/forum?id=aFs3FmmvmA)  
 **Paper**: [https://arxiv.org/abs/2602.16266](https://arxiv.org/abs/2602.16266)  
 **Area**: Physics  
-**Keywords**: Quantum Data Encoding, Tensor Networks, Quantized Tensor Train, Block Unitaries, Quantum Machine Learning
+**Keywords**: Quantum Data Encoding, Tensor Networks, Quantized Tensor Train, Block Unitaries, Quantum Machine Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/](https://en.papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/)  
 
 ## TL;DR
 The paper introduces TNQE, a circuit-efficient quantum data encoding framework based on structured unitary tensor network representations that maps classical data into shallow quantum circuits via quantized tensor train decomposition and learnable block unitaries, cutting circuit depth to 0.04× of amplitude encoding while maintaining downstream accuracy on real quantum processors.

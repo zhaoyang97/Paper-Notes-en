@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b282aa04cfd400c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Physical Dynamics with Counterfactual World Modeling
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.06721](https://arxiv.org/abs/2312.06721)  
 **Code**: Yes (Project Page)  
 **Area**: Causal Inference / Physical Dynamics Understanding  
-**Keywords**: Counterfactual World Modeling, Temporally-Factored Masking, Physical Reasoning, Visual Structure Extraction, Physion Benchmark
+**Keywords**: Counterfactual World Modeling, Temporally-Factored Masking, Physical Reasoning, Visual Structure Extraction, Physion Benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/](https://en.papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/)  
 
 ## TL;DR
 

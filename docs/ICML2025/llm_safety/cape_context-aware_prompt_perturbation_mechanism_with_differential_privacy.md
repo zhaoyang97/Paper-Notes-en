@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86f1e4714d4d719c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cape: Context-Aware Prompt Perturbation Mechanism with Differential Privacy
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05922](https://arxiv.org/abs/2505.05922)  
 **Code**: None  
 **Area**: AI Safety  
-**Keywords**: Differential Privacy, Prompt Perturbation, LLM Inference Privacy, Exponential Mechanism, Context-Awareness
+**Keywords**: Differential Privacy, Prompt Perturbation, LLM Inference Privacy, Exponential Mechanism, Context-Awareness  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/](https://en.papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/)  
 
 ## TL;DR
 Cape is proposed—a context-aware prompt perturbation mechanism that combines a hybrid utility function (integrating token embedding distance and contextual logits) with a bucketized exponential sampling mechanism to achieve a superior privacy-utility trade-off under local DP guarantees compared to existing methods.

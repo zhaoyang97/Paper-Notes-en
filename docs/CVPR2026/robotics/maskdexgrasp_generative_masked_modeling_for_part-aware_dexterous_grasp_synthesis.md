@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: fd9b33fda66ddac6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskDexGrasp: Generative Masked Modeling for Part-Aware Dexterous Grasp Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_MaskDexGrasp_Generative_Masked_Modeling_for_Part_Aware_Dexterous_Grasp_Synthesis_CVPR_2026_paper.html)  
 **Area**: Robotics / Dexterous Grasp Synthesis  
 **Keywords**: Dexterous Grasping, Part-Aware, VQ-VAE, Masked Modeling, Controllable Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/](https://en.papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/)  
 
 ## TL;DR
 MaskDexGrasp decomposes dexterous hand grasping into six components (palm + five fingers) based on hand anatomy, quantizes them into discrete tokens using VQ-VAE, and iteratively samples these tokens via a bidirectional masked Transformer conditioned on object point clouds and task text. This approach generates high-quality, semantically aligned, and per-finger editable grasps, achieving SOTA on the self-built TDG dataset (65k grasps / 260k texts / 11 task categories).

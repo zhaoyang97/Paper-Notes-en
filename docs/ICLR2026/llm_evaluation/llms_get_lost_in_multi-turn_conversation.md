@@ -16,6 +16,9 @@ date: 2026-12-19
 content_hash: a1156db349fb1c24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Get Lost In Multi-Turn Conversation
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: a1156db349fb1c24
 **Code**: [https://github.com/Microsoft/lost_in_conversation](https://github.com/Microsoft/lost_in_conversation)  
 **Area**: LLM Evaluation  
 **Keywords**: Multi-Turn Dialogue, Underspecification, Reliability, Instruction Sharding, Lost-in-Conversation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/](https://en.papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)  
 
 ## TL;DR
 Through an instruction-sharding and controlled multi-turn simulation framework covering 15 LLMs, six generation tasks, and 200,000+ simulated conversations, this paper demonstrates that LLMs suffer an average 39% performance drop in multi-turn underspecified dialogue compared to single-turn full instructions—driven primarily by a 112% surge in unreliability rather than a collapse in aptitude (-16%).

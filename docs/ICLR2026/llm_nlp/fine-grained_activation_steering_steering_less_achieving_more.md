@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5e4d5c79da98914
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Activation Steering: Steering Less, Achieving More
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.04428](https://arxiv.org/abs/2602.04428)  
 **Code**: [https://github.com/zijian678/AUSteer](https://github.com/zijian678/AUSteer)  
 **Area**: LLM NLP  
-**Keywords**: Activation Steering, Atomic Unit, Fine-grained Intervention, Interpretability, Inference-time Alignment
+**Keywords**: Activation Steering, Atomic Unit, Fine-grained Intervention, Interpretability, Inference-time Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/](https://en.papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/)  
 
 ## TL;DR
 AUSteer discovers that block-level activation steering is inherently heterogeneous—different dimensions control different token distributions, and mixed steering amplifies both beneficial and harmful signals. It proposes fine-grained steering at the Atomic Unit (AU) level: using activation momentum to locate discriminative dimensions and adaptively adjusting steering strength. By steering $\leq 100$ dimensions, it significantly outperforms state-of-the-art methods that steer thousands of dimensions.

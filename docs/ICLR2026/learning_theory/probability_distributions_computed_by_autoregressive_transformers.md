@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a694e6126caf80f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probability Distributions Computed by Autoregressive Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gZIcyx1tQY](https://openreview.net/forum?id=gZIcyx1tQY)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Transformer Expressivity  
-**Keywords**: Transformer Expressivity, Autoregressive Language Models, Weighted Automata, Linear Temporal Logic, Formal Languages
+**Keywords**: Transformer Expressivity, Autoregressive Language Models, Weighted Automata, Linear Temporal Logic, Formal Languages  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/](https://en.papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/)  
 
 ## TL;DR
 This paper extends research on Transformer expressivity from the traditional "classifier" setting (accept/reject strings) to the "autoregressive probabilistic language model" setting. It demonstrates that the shifts to "autoregression" and "real-valued weights (probabilities)" alter or even break existing equivalence results—sometimes making Transformers stronger, and sometimes making classifiers and autoregressors incomparable.

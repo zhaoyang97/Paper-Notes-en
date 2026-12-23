@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f04cd1c3af4db378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/magcache_fast_video_generation_with_magnitudeaware_cache/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/magcache_fast_video_generation_with_magnitudeaware_cache/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagCache: Fast Video Generation with Magnitude-Aware Cache
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09045](https://arxiv.org/abs/2506.09045)  
 **Code**: [https://github.com/Zehong-Ma/MagCache](https://github.com/Zehong-Ma/MagCache)  
 **Area**: Image/Video Generation / Model Compression
-**Keywords**: Video diffusion model acceleration, cache reuse, residual magnitude law, timestep skipping, inference acceleration
+**Keywords**: Video diffusion model acceleration, cache reuse, residual magnitude law, timestep skipping, inference acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/magcache_fast_video_generation_with_magnitudeaware_cache/](https://en.papernotes.org/NeurIPS2025/video_generation/magcache_fast_video_generation_with_magnitudeaware_cache/)  
 
 ## TL;DR
 

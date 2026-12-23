@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 335df1030cad459b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/lamogen_language_to_motion_generation_through_llm-guided_symbolic_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/lamogen_language_to_motion_generation_through_llm-guided_symbolic_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaMoGen: Language to Motion Generation Through LLM-Guided Symbolic Inference
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11605](https://arxiv.org/abs/2603.11605)  
 **Code**: Yes ([Project Page](https://jjkislele.github.io/LaMoGen/))  
 **Area**: Human Understanding  
-**Keywords**: Text-driven motion generation, Labanotation, Symbolic inference, LLM Agent, Interpretable motion synthesis
+**Keywords**: Text-driven motion generation, Labanotation, Symbolic inference, LLM Agent, Interpretable motion synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/lamogen_language_to_motion_generation_through_llm-guided_symbolic_inference/](https://en.papernotes.org/CVPR2026/human_understanding/lamogen_language_to_motion_generation_through_llm-guided_symbolic_inference/)  
 
 ## TL;DR
 

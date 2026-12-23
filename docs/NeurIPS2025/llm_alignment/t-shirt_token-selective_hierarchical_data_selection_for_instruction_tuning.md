@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69fdcd327fbe85c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/t-shirt_token-selective_hierarchical_data_selection_for_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/t-shirt_token-selective_hierarchical_data_selection_for_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-SHIRT: Token-Selective Hierarchical Data Selection for Instruction Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01317](https://arxiv.org/abs/2506.01317)  
 **Code**: [GitHub](https://github.com/Dynamite321/T-SHIRT)  
 **Area**: LLM Alignment
-**Keywords**: Instruction Tuning, Data Selection, Token-Level Informativeness, Robustness, IFD Score
+**Keywords**: Instruction Tuning, Data Selection, Token-Level Informativeness, Robustness, IFD Score  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/t-shirt_token-selective_hierarchical_data_selection_for_instruction_tuning/](https://en.papernotes.org/NeurIPS2025/llm_alignment/t-shirt_token-selective_hierarchical_data_selection_for_instruction_tuning/)  
 
 ## TL;DR
 

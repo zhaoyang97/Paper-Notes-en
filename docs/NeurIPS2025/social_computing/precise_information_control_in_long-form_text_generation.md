@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f89b3a94133803c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/precise_information_control_in_long-form_text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/precise_information_control_in_long-form_text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Precise Information Control in Long-Form Text Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06589](https://arxiv.org/abs/2506.06589)  
 **Code**: None  
 **Area**: Social Computing
-**Keywords**: precise information control, faithfulness hallucination, verifiable claims, preference learning, long-form generation
+**Keywords**: precise information control, faithfulness hallucination, verifiable claims, preference learning, long-form generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/precise_information_control_in_long-form_text_generation/](https://en.papernotes.org/NeurIPS2025/social_computing/precise_information_control_in_long-form_text_generation/)  
 
 ## TL;DR
 This paper proposes the Precise Information Control (PIC) task, which requires LLMs to generate long-form text that strictly adheres to a given set of claims (neither omitting nor adding information). The authors construct PIC-Bench to evaluate 8 tasks, finding that over 70% of outputs from state-of-the-art models contain faithfulness hallucinations. Through weakly supervised preference data construction combined with DPO training, the proposed PIC-LM improves the F1 of an 8B model from 69.1% to 91.0%.

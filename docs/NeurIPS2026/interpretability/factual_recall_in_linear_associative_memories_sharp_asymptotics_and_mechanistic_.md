@@ -17,13 +17,17 @@ tags:
 - extreme value statistics
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factual recall in linear associative memories: sharp asymptotics and mechanistic insights
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.10795](https://arxiv.org/abs/2605.10795)  
 **OpenReview**: [https://openreview.net/forum?id=Tv6Zf9bZKi](https://openreview.net/forum?id=Tv6Zf9bZKi)  
 **Area**: Interpretability  
-**Keywords**: linear associative memory, factual recall, storage capacity phase transition, replica method, extreme value statistics
+**Keywords**: linear associative memory, factual recall, storage capacity phase transition, replica method, extreme value statistics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/](https://en.papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/)  
 
 ## TL;DR
 By introducing a decoupled candidate-output model and applying the statistical physics replica method, this work establishes the sharp asymptotic storage capacity threshold $\alpha_c = p \log p / d^2 = 1/2$ for linear associative memories, revealing that the optimal weight matrix achieves recall by deterministically elevating correct scores just above the extreme-value threshold of competing outputs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32fd7d844956465b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # OptMerge: Unifying Multimodal LLM Capabilities and Modalities via Model Merging
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Me0n0iESJY](https://openreview.net/forum?id=Me0n0iESJY)  
 **Code**: Yes (The paper states that all code and checkpoints are publicly available)  
 **Area**: Multimodal VLM / Model Merging  
-**Keywords**: Model Merging, MLLM, Task Vectors, Low-rank Denoising, Omni Models
+**Keywords**: Model Merging, MLLM, Task Vectors, Low-rank Denoising, Omni Models  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/](https://en.papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/)  
 
 ## TL;DR
 This paper establishes the first benchmark for Multimodal Large Language Model (MLLM) merging with clearly defined capability and modality dimensions. It proposes OptMerge, which utilizes SVD low-rank denoising and robust task vector optimization to merge multiple expert MLLMs into a unified model without data, achieving an average gain of 2.48% and even surpassing mixture-of-data training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 971663e449b17590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minimizing Inequity in Facility Location Games
 
 **Conference**: AAAI 2026  
 **arXiv**: [2602.01048](https://arxiv.org/abs/2602.01048)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Facility Location, Group Fairness, Strategyproofness, Approximation Ratio, Social Choice
+**Keywords**: Facility Location, Group Fairness, Strategyproofness, Approximation Ratio, Social Choice  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/](https://en.papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/)  
 
 ## TL;DR
 Investigates the problem of minimizing the maximum weighted group effect (Maximum Group Effect) in facility location games on the real line. The paper proposes two strategyproof mechanisms, BALANCED and MAJOR-PHANTOM, achieving tight approximation ratios in single-facility settings, unifying classical objectives like utilitarian (social cost) and egalitarian (maximum cost) with group fairness objectives, and extending the endpoint mechanism to two-facility settings.

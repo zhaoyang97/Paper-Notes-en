@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d240b0744e9d991e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemTrack: A Large-Scale Dataset for Semantic Tracking in the Wild
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/sutdcv/SemTrack](https://github.com/sutdcv/SemTrack)  
 **Area**: Video Understanding  
-**Keywords**: Semantic Tracking, Dataset, Object Tracking, Interaction Recognition, Semantic Trajectory
+**Keywords**: Semantic Tracking, Dataset, Object Tracking, Interaction Recognition, Semantic Trajectory  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/](https://en.papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/)  
 
 ## TL;DR
 This paper proposes the SemTrack dataset and SemTracker method, expanding traditional object tracking from "locating where the target is" to "understanding what the target is doing"—tracking targets while capturing their semantic trajectories (who/what they interact with, when, where, and how they interact), and introducing a meta-learning strategy to address the challenges of long-tailed interaction categories.

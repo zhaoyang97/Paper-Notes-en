@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fa87c39c485184f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/x-dyna_expressive_dynamic_human_image_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/x-dyna_expressive_dynamic_human_image_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-Dyna: Expressive Dynamic Human Image Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.10021](https://arxiv.org/abs/2501.10021)  
 **Code**: [GitHub](https://github.com/bytedance/X-Dyna)  
 **Area**: Human Understanding  
-**Keywords**: Human Animation, Diffusion Models, Dynamic Generation, Expression Control, Appearance Reference
+**Keywords**: Human Animation, Diffusion Models, Dynamic Generation, Expression Control, Appearance Reference  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/x-dyna_expressive_dynamic_human_image_animation/](https://en.papernotes.org/CVPR2025/human_understanding/x-dyna_expressive_dynamic_human_image_animation/)  
 
 ## TL;DR
 

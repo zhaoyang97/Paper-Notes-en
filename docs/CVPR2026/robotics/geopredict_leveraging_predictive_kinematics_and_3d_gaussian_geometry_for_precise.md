@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81e64b5c57687c41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/geopredict_leveraging_predictive_kinematics_and_3d_gaussian_geometry_for_precise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/geopredict_leveraging_predictive_kinematics_and_3d_gaussian_geometry_for_precise/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoPredict: Leveraging Predictive Kinematics and 3D Gaussian Geometry for Precise VLA Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://jingjingqian75.github.io/GeoPredict-Page/) (Code not yet open source)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: VLA, Robot Manipulation, Predictive Kinematics, 3D Gaussian Geometry, Training-time Supervision
+**Keywords**: VLA, Robot Manipulation, Predictive Kinematics, 3D Gaussian Geometry, Training-time Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/geopredict_leveraging_predictive_kinematics_and_3d_gaussian_geometry_for_precise/](https://en.papernotes.org/CVPR2026/robotics/geopredict_leveraging_predictive_kinematics_and_3d_gaussian_geometry_for_precise/)  
 
 ## TL;DR
 GeoPredict augments a continuous-action VLA policy (based on $\pi_0$) with two "future prediction" auxiliary tasks—predicting multi-step 3D trajectories of robot keypoints and predicting future 3D Gaussian geometry of the workspace. These two modules serve as supervision signals **only during training** and are not executed during inference. This allows the policy to learn internal representations oriented toward 3D space and long-horizon dynamics without increasing deployment overhead, significantly outperforming the $\pi_0$ baseline on RoboCasa, LIBERO, and real-world platforms.

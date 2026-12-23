@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0f18b8de866023d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Markov Random Field Optimisation for Topologically Noisy 3D Shape Matching
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0f18b8de866023d5
 **Code**: https://github.com/paul0noah/sm-mrf  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Non-rigid shape matching, Markov Random Fields, $\alpha$-expansion, Topological noise, Combinatorial optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/](https://en.papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/)  
 
 ## TL;DR
 This paper reformulates non-rigid 3D shape matching as a triangle-based multi-label MRF problem. It ensures neighborhood smoothness using a pairwise pseudometric that measures geodesic distances exclusively on the target shape. By employing a variant of $\alpha$-expansion tailored for the specific label space, the problem is solved in linear time, achieving high accuracy, stability, and speed in scenarios with topological noise (genus changes).

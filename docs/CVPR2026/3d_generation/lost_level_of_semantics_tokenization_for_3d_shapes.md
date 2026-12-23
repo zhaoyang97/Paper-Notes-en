@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7abebc32980f643
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/lost_level_of_semantics_tokenization_for_3d_shapes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/lost_level_of_semantics_tokenization_for_3d_shapes/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoST: Level of Semantics Tokenization for 3D Shapes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17995](https://arxiv.org/abs/2603.17995)  
 **Code**: [Project Page](https://lost3d.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Shape Tokenization, Autoregressive Models, Semantic Hierarchy, Diffusion Decoding
+**Keywords**: 3D Generation, Shape Tokenization, Autoregressive Models, Semantic Hierarchy, Diffusion Decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/lost_level_of_semantics_tokenization_for_3d_shapes/](https://en.papernotes.org/CVPR2026/3d_generation/lost_level_of_semantics_tokenization_for_3d_shapes/)  
 
 ## TL;DR
 

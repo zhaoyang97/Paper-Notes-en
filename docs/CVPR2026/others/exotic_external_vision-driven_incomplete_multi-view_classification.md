@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: be24d2579b1fe439
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # EXOTIC: External Vision-driven Incomplete Multi-view Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EXOTIC_External_Vision-driven_Incomplete_Multi-view_Classification_CVPR_2026_paper.html)  
 **Code**: https://github.com/sstaree/EXOTIC  
 **Area**: Multi-view Learning / Incomplete Multi-view Classification  
-**Keywords**: Incomplete Multi-view Classification, External Visual Knowledge, Missing View Completion, Knowledge Purification, Dual-channel Decoupling
+**Keywords**: Incomplete Multi-view Classification, External Visual Knowledge, Missing View Completion, Knowledge Purification, Dual-channel Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/](https://en.papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/)  
 
 ## TL;DR
 EXOTIC introduces an "external visual knowledge base" to Incomplete Multi-view Classification (IMVC) for the first time. It utilizes pre-trained vision-language models to transform unlabeled image collections into semantic priors. After filtering and purification, these priors are used to complete missing views, breaking the performance ceiling inherent in "internal-only supervision" methods—showing particularly significant improvements at high missing rates (e.g., 80.0% vs. 72.1% second-best on LandUse21 at MR=0.1).

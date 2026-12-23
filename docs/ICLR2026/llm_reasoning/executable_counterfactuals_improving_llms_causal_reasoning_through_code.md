@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 7f5d6bb3e427929b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # Executable Counterfactuals: Improving LLMs' Causal Reasoning Through Code
 
 **Conference**: ICLR 2026  
 **Code**: [AniketVashishtha/Executable_Counterfactuals](https://github.com/AniketVashishtha/Executable_Counterfactuals)  
 **Area**: LLM Reasoning / Causal Reasoning / Post-training  
 **Keywords**: Counterfactual Reasoning, Abduction, Executable Code, RLVR, GRPO, Out-of-Distribution Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/](https://en.papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/)  
 
 ## TL;DR
 This paper restores "counterfactual reasoning" to its three-step process of "abduction $\to$ intervention $\to$ prediction." By constructing executable Python functions (and equivalent GSM math problems) with latent variables that necessitate abduction for correct answers, the authors find that SOTA models experience a 25–40% performance drop from intervention to counterfactual reasoning. While SFT merely memorizes shallow patterns and fails to generalize, RLVR applied solely to code enables the generalization of these three cognitive skills to entirely new control flows and natural language math problems.

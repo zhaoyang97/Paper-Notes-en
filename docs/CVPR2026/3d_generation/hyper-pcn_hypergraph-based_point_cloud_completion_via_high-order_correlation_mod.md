@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f4549abfdd31f87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyper-PCN: Hypergraph-Based Point Cloud Completion via High-Order Correlation Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyper-PCN_Hypergraph-Based_Point_Cloud_Completion_via_High-Order_Correlation_Modeling_CVPR_2026_paper.html)  
 **Code**: https://github.com/Rinfly/Hyper-PCN  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point Cloud Completion, Hypergraph Neural Networks, High-Order Correlation, Encoder-Decoder, 3D Shape Reconstruction
+**Keywords**: Point Cloud Completion, Hypergraph Neural Networks, High-Order Correlation, Encoder-Decoder, 3D Shape Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/](https://en.papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/)  
 
 ## TL;DR
 Addressing the issues where Transformers in point cloud completion only model pairwise correlations and fail to reconstruct complex structures in the absence of symmetry priors, Hyper-PCN introduces hypergraphs to **incomplete** point clouds for the first time. It utilizes a Hypergraph Refinement Stack (HyperRS) with threshold annealing to extract high-order correlations from coarse to fine, and an Anchor-collaborative Hypergraph Neural Network (A-HGNN) to model global many-to-many relationships. Hyper-PCN consistently sets new SOTAs on benchmarks including PCN, ShapeNet-55/34, and MVP.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 582dfc5a4df7940b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsafe2Safe: Controllable Image Anonymization for Downstream Utility
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28605](https://arxiv.org/abs/2603.28605)  
 **Code**: [https://see-ai-lab.github.io/unsafe2safe/](https://see-ai-lab.github.io/unsafe2safe/)  
 **Area**: Safety  
-**Keywords**: Image Anonymization, Privacy Protection, Diffusion Editing, VLM Inspection, Downstream Task Maintenance
+**Keywords**: Image Anonymization, Privacy Protection, Diffusion Editing, VLM Inspection, Downstream Task Maintenance  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/](https://en.papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/)  
 
 ## TL;DR
 

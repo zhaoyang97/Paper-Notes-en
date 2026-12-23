@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18dcac04ae0016d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/rectifying_shortcut_behaviors_in_preference-based_reward_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/rectifying_shortcut_behaviors_in_preference-based_reward_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectifying Shortcut Behaviors in Preference-based Reward Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19050](https://arxiv.org/abs/2510.19050)  
 **Code**: To be confirmed  
 **Area**: Interpretability
-**Keywords**: reward hacking, shortcut learning, group-invariant kernel, RLHF, preference alignment
+**Keywords**: reward hacking, shortcut learning, group-invariant kernel, RLHF, preference alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/rectifying_shortcut_behaviors_in_preference-based_reward_learning/](https://en.papernotes.org/NeurIPS2025/interpretability/rectifying_shortcut_behaviors_in_preference-based_reward_learning/)  
 
 ## TL;DR
 

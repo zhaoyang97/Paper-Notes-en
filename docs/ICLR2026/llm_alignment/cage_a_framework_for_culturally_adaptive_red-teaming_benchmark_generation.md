@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8670f8e34a5c6383
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAGE: A Framework for Culturally Adaptive Red-Teaming Benchmark Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.20170](https://arxiv.org/abs/2602.20170)  
 **Code**: [https://github.com/selectstar-ai/CAGE-paper](https://github.com/selectstar-ai/CAGE-paper)  
 **Area**: LLM Alignment  
-**Keywords**: red teaming, cultural adaptation, semantic mold, multilingual safety, benchmark generation
+**Keywords**: red teaming, cultural adaptation, semantic mold, multilingual safety, benchmark generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/](https://en.papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/)  
 
 ## TL;DR
 The CAGE framework is proposed, which decouples the adversarial structure of red-teaming prompts from cultural content via a Semantic Mold. This allows for the systematic adaptation of English red-teaming benchmarks to diverse cultural contexts, generating culturally grounded prompts that achieve significantly higher ASR (Attack Success Rate) than direct translation.

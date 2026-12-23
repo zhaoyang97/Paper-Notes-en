@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bde11c4a4096eeef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/) for clean math rendering, diagrams, and cross-venue search.
+
 # RNN as Linear Transformer: A Closer Investigation into Representational Potentials of Visual Mamba Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_RNN_as_Linear_Transformer_A_Closer_Investigation_into_Representational_Potentials_CVPR_2026_paper.html)  
 **Code**: https://github.com/yangtiming/Dino-Mamba  
 **Area**: Representation Theory / Vision Mamba  
-**Keywords**: Vision Mamba, Rank Analysis, Linear Attention, Self-supervised DINO, Feature Map Evaluation
+**Keywords**: Vision Mamba, Rank Analysis, Linear Attention, Self-supervised DINO, Feature Map Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/](https://en.papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/)  
 
 ## TL;DR
 This paper unifies Softmax Attention, Linear Attention, and Mamba into a single token-mixing matrix $Y=MX$. Through rank analysis, it proves that Mamba is a "low-rank approximation" of Softmax Attention, with its representational power strictly bounded between the two. The authors propose the Binary-AUC metric to quantify feature map quality and demonstrate that Vision Mamba trained via DINO self-supervision achieves 78.5% ImageNet linear probing accuracy.

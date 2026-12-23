@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f768990ac1854ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/mechanistic_interpretability_of_large-scale_counting_in_llms_through_a_system-2_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/mechanistic_interpretability_of_large-scale_counting_in_llms_through_a_system-2_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanistic Interpretability of Large-Scale Counting in LLMs through a System-2 Strategy
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.02989](https://arxiv.org/abs/2601.02989)  
 **Code**: TBD  
 **Area**: Mechanistic Interpretability / LLM Reasoning / Counting  
-**Keywords**: System-2, Counting, activation patching, causal mediation, attention knockout
+**Keywords**: System-2, Counting, activation patching, causal mediation, attention knockout  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/mechanistic_interpretability_of_large-scale_counting_in_llms_through_a_system-2_/](https://en.papernotes.org/ACL2026/interpretability/mechanistic_interpretability_of_large-scale_counting_in_llms_through_a_system-2_/)  
 
 ## TL;DR
 Addressing the failure of LLMs in large-scale counting (where a single forward pass is limited to ~$10–30$ due to layer depth), this study employs a simple test-time strategy: "slicing the list with `|` + prompting the model to count segments before summing." This approach increases accuracy for Qwen2.5/Llama3/Gemma3/GPT-4o/Gemini-2.5-Pro from 0–20% to 50–95% in scenarios with 50–100 objects. Through attention analysis and four types of causal mediation experiments, a three-stage circuit—"segment counting → intermediate step aggregation → final summation"—was localized to Layer 22 of Qwen2.5-7B (Head 13 for segmentation, Head 1 for aggregation).

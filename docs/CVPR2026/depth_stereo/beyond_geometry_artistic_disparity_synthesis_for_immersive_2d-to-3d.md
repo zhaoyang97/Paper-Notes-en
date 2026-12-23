@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a07fb72eee90d1f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Geometry: Artistic Disparity Synthesis for Immersive 2D-to-3D
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05906](https://arxiv.org/abs/2603.05906)  
 **Code**: None (Not yet open-sourced)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: 2D-to-3D Conversion, Artistic Disparity Synthesis, Stereoscopic Cinema, Dual-path Architecture, Depth Style
+**Keywords**: 2D-to-3D Conversion, Artistic Disparity Synthesis, Stereoscopic Cinema, Dual-path Architecture, Depth Style  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/](https://en.papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/)  
 
 ## TL;DR
 A new paradigm called "Artistic Disparity Synthesis" (Art3D) is proposed, shifting the goal of 2D-to-3D conversion from geometric accuracy to artistic expression. Through a dual-path architecture that decouples global depth style and local artistic effects, the model learns directorial intent from professional 3D movie data.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4b3b9e3e7cd57c78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/mixture_of_prototypes_for_test-time_adaptive_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/mixture_of_prototypes_for_test-time_adaptive_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Prototypes for Test-time Adaptive Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Mixture_of_Prototypes_for_Test-time_Adaptive_Segmentation_CVPR_2026_paper.html)  
 **Area**: Semantic Segmentation / Test-time Adaptation  
-**Keywords**: Test-time Adaptation, Semantic Segmentation, Mixture-of-Experts (MoE), Prototypical Clustering, Entropy Optimization
+**Keywords**: Test-time Adaptation, Semantic Segmentation, Mixture-of-Experts (MoE), Prototypical Clustering, Entropy Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/mixture_of_prototypes_for_test-time_adaptive_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/mixture_of_prototypes_for_test-time_adaptive_segmentation/)  
 
 ## TL;DR
 The conventional "one prototype per class" approach in TTA-Seg is upgraded to a "cluster of experts per class." By using K-means to cluster intra-class prototypes from the source domain into multiple experts, employing a gating network for dynamic instance-wise weighted fusion, and applying min-max entropy optimization to update only the gating module, this method achieves new SOTA results on benchmarks such as Cityscapes→ACDC and GTA5→Real.

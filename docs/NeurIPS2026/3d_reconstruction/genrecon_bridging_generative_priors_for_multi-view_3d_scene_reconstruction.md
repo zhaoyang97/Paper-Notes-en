@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 616e9a23fa903620
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 616e9a23fa903620
 **Paper**: [https://arxiv.org/abs/2605.23888](https://arxiv.org/abs/2605.23888)  
 **Area**: 3D Reconstruction & Rendering
 **Keywords**: 3D scene reconstruction, generative priors, multi-view 3D generation, flow matching, PBR mesh reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/)  
 
 ## TL;DR
 GenRecon formulates multi-view 3D scene reconstruction as conditional 3D generation over overlapping spatial chunks, lifting Trellis.2 object-level generative priors to scene scale via projection-based conditioning to directly synthesize high-fidelity PBR meshes.

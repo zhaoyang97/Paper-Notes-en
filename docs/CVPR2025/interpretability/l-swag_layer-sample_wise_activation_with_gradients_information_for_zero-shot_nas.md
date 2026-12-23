@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a530480065269ce3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/l-swag_layer-sample_wise_activation_with_gradients_information_for_zero-shot_nas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/l-swag_layer-sample_wise_activation_with_gradients_information_for_zero-shot_nas/) for clean math rendering, diagrams, and cross-venue search.
+
 # L-SWAG: Layer-Sample Wise Activation with Gradients Information for Zero-Shot NAS on Vision Transformers
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: Zero-Cost NAS  
-**Keywords**: Zero-Cost Proxy, Neural Architecture Search, ViT, Activation, Gradient Information
+**Keywords**: Zero-Cost Proxy, Neural Architecture Search, ViT, Activation, Gradient Information  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/l-swag_layer-sample_wise_activation_with_gradients_information_for_zero-shot_nas/](https://en.papernotes.org/CVPR2025/interpretability/l-swag_layer-sample_wise_activation_with_gradients_information_for_zero-shot_nas/)  
 
 ## TL;DR
 

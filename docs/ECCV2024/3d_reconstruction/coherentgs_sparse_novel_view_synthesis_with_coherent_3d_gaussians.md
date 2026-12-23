@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d72089d6f77aef9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoherentGS: Sparse Novel View Synthesis with Coherent 3D Gaussians
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.19495](https://arxiv.org/abs/2403.19495)  
 **Code**: [https://people.engr.tamu.edu/nimak/Papers/CoherentGS](https://people.engr.tamu.edu/nimak/Papers/CoherentGS) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse View Synthesis, 3D Gaussian Splatting, Implicit Decoder, Depth Initialization, Regularized Optimization
+**Keywords**: Sparse View Synthesis, 3D Gaussian Splatting, Implicit Decoder, Depth Initialization, Regularized Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/](https://en.papernotes.org/ECCV2024/3d_reconstruction/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/)  
 
 ## TL;DR
 

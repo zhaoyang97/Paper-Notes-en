@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26ce875583e48a23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coordinate-based Speed of Sound Recovery for Aberration-Corrected Photoacoustic Computed Tomography
 
 **Conference**: ICCV 2025
 **arXiv**: [2409.10876](https://arxiv.org/abs/2409.10876)  
 **Code**: [https://lukeli0425.github.io/Coord-SoS-PACT/](https://lukeli0425.github.io/Coord-SoS-PACT/)  
 **Area**: Medical Imaging / Computational Imaging
-**Keywords**: Photoacoustic Computed Tomography, Speed of Sound Recovery, Neural Fields, Self-supervised Learning, Wavefront Aberration Correction
+**Keywords**: Photoacoustic Computed Tomography, Speed of Sound Recovery, Neural Fields, Self-supervised Learning, Wavefront Aberration Correction  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/](https://en.papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/)  
 
 ## TL;DR
 

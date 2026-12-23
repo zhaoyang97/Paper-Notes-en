@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 49a94d875a67970a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/riot_efficient_prompt_refinement_with_residual_optimization_tree/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/riot_efficient_prompt_refinement_with_residual_optimization_tree/) for clean math rendering, diagrams, and cross-venue search.
+
 # RiOT: Efficient Prompt Refinement with Residual Optimization Tree
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 49a94d875a67970a
 **Code**: [github.com/Qing1Zhong/RiOT](https://github.com/Qing1Zhong/RiOT)  
 **Area**: Automatic Prompt Optimization / LLM  
 **Keywords**: prompt optimization, residual connection, perplexity, tree search, semantic drift  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/riot_efficient_prompt_refinement_with_residual_optimization_tree/](https://en.papernotes.org/ACL2025/llm_nlp/riot_efficient_prompt_refinement_with_residual_optimization_tree/)  
 
 ## TL;DR
 

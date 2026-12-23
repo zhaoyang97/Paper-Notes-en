@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11711928a21a4e89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatiotemporal-Untrammelled Mixture of Experts for Multi-Person Motion Prediction
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2512.21707](https://arxiv.org/abs/2512.21707)  
 **Code**: [https://github.com/alanyz106/ST-MoE](https://github.com/alanyz106/ST-MoE)  
 **Area**: Human Understanding
-**Keywords**: Multi-person motion prediction, Mixture of Experts, Mamba, spatiotemporal modeling, efficient inference
+**Keywords**: Multi-person motion prediction, Mixture of Experts, Mamba, spatiotemporal modeling, efficient inference  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/](https://en.papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/)  
 
 ## TL;DR
 

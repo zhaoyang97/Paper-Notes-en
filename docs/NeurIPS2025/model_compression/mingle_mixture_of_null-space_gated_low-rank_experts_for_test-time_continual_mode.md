@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f3bbc0915ffd76cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/mingle_mixture_of_null-space_gated_low-rank_experts_for_test-time_continual_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/mingle_mixture_of_null-space_gated_low-rank_experts_for_test-time_continual_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mingle: Mixture of Null-Space Gated Low-Rank Experts for Test-Time Continual Model Merging
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: f3bbc0915ffd76cf
 **Authors**: Zihuan Qiu, Yi Xu, Chiyuan He, Fanman Meng, Linfeng Xu, Qingbo Wu, Hongliang Li (UESTC, DUT)
 **Code**: [GitHub](https://github.com/zihuanqiu/MINGLE)  
 **Area**: Model Compression
-**Keywords**: Continual Learning, Model Merging, Test-Time Adaptation, Mixture of Experts, Null-Space Constraint, Low-Rank Decomposition
+**Keywords**: Continual Learning, Model Merging, Test-Time Adaptation, Mixture of Experts, Null-Space Constraint, Low-Rank Decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/mingle_mixture_of_null-space_gated_low-rank_experts_for_test-time_continual_mode/](https://en.papernotes.org/NeurIPS2025/model_compression/mingle_mixture_of_null-space_gated_low-rank_experts_for_test-time_continual_mode/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0bf170616f694e23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.09557](https://arxiv.org/abs/2604.09557)  
 **Code**: HuggingFace dataset open-sourced (Paper footnote 1)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Speculative Decoding, Inference Acceleration, Evaluation Benchmark, Throughput-Latency, Production Engines
+**Keywords**: Speculative Decoding, Inference Acceleration, Evaluation Benchmark, Throughput-Latency, Production Engines  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/](https://en.papernotes.org/ICML2026/model_compression/speed-bench_a_unified_and_diverse_benchmark_for_speculative_decoding/)  
 
 ## TL;DR
 SPEED-Bench is a unified benchmark for Speculative Decoding (SD). By combining a *Qualitative split* (880 samples maximizing semantic diversity) and a *Throughput split* (large-batch data organized by 1k–32k input length buckets across three entropy levels) with a measurement framework interfacing with vLLM / TensorRT-LLM / SGLang, it reveals the actual deployment behavior often obscured by "small data + single batch + HuggingFace" evaluations in previous SD papers.

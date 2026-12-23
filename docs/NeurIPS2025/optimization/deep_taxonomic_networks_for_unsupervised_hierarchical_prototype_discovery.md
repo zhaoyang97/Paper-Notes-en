@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41a42d694a430334
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Taxonomic Networks for Unsupervised Hierarchical Prototype Discovery
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23602](https://arxiv.org/abs/2509.23602)  
 **Code**: None (no public code mentioned)  
 **Area**: Unsupervised Learning / Hierarchical Clustering
-**Keywords**: hierarchical clustering, prototype learning, variational inference, binary tree prior, taxonomy discovery
+**Keywords**: hierarchical clustering, prototype learning, variational inference, binary tree prior, taxonomy discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/](https://en.papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/)  
 
 ## TL;DR
 Deep Taxonomic Networks proposes a deep latent variable model with a complete binary tree Gaussian mixture prior. Through variational inference, the model automatically discovers hierarchical taxonomies and multi-level prototype clusters from unlabeled data without requiring a predefined number of classes, substantially outperforming baselines such as TreeVAE across multiple datasets.

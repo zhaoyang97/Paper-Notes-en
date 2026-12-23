@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dda66f9bdb4a6b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling the "What" and "Where" With Polar Coordinate Positional Embeddings
 
 **Conference**: ICML2026  
 **arXiv**: [2509.10534](https://arxiv.org/abs/2509.10534)  
 **Code**: https://github.com/agopal42/pope  
 **Area**: LLM Pre-training / Positional Encoding  
-**Keywords**: Positional Encoding, RoPE, Polar Coordinates, Length Extrapolation, Autoregressive Sequence Modeling
+**Keywords**: Positional Encoding, RoPE, Polar Coordinates, Length Extrapolation, Autoregressive Sequence Modeling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/](https://en.papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/)  
 
 ## TL;DR
 The authors point out that the mainstream positional encoding, RoPE, couples "content (what)" and "position (where)" into the same phase, leading to poor performance on tasks requiring "finding content by position" or "locating position by content." They propose PoPE, which uses softplus to separate magnitude (controlling what) and pure positional phase (controlling where). As a minor modification to RoPE, PoPE consistently outperforms it in diagnostic tasks, music/genomic/language modeling, and achieves **length extrapolation to 10x the training length without any fine-tuning**, surpassing YaRN which is specifically designed for extrapolation.

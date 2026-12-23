@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c3d3e0232869e83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptIQA: Boosting the Performance and Generalization for No-Reference Image Quality Assessment via Prompts
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.04993](https://arxiv.org/abs/2403.04993)  
 **Code**: None (The paper mentions it will be open-sourced but provides no link)  
 **Area**: LLM/NLP  
-**Keywords**: no-reference IQA, image-score pairs prompt, mixed training, data augmentation, assessment requirement adaptation
+**Keywords**: no-reference IQA, image-score pairs prompt, mixed training, data augmentation, assessment requirement adaptation  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/](https://en.papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/)  
 
 ## TL;DR
 The authors propose PromptIQA, which uses a small number of "image-score pairs" (ISPs) as prompts. This allows the trained NR-IQA model to adapt to new quality assessment requirements without fine-tuning, achieving SOTA performance and generalization capabilities across 12 datasets and 5 categories of IQA tasks.

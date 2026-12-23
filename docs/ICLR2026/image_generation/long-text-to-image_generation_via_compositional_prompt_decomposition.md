@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 04ee94d30cbee169
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Text-to-Image Generation via Compositional Prompt Decomposition
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 04ee94d30cbee169
 **Code**: [jy-joy.github.io/PRISM](https://jy-joy.github.io/PRISM) (Project Page)  
 **Area**: Image Generation / Long Text-to-Image  
 **Keywords**: Long Text-to-Image, Compositional Generation, Energy-Based Models, Prompt Decomposition, Diffusion Models, Training-Free Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/](https://en.papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/)  
 
 ## TL;DR
 PRISM "refracts" a lengthy descriptive prompt into several semantic components within the text representation space. It allows frozen pre-trained T2I models to independently denoise each component and adopts the concept conjunction of energy-based models to sum the noise predictions into a single-step compositional denoising. This enables T2I models to render long paragraphs exceeding 500+ tokens without fine-tuning the backbone or losing details.

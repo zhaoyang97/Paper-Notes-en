@@ -14,6 +14,9 @@ date: 2026-10-26
 content_hash: 04f7d80537e0408c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 04f7d80537e0408c
 **Paper**: [https://lizhiqi49.github.io/MoCA](https://lizhiqi49.github.io/MoCA)  
 **Area**: 3D Generation & Editing  
 **Keywords**: compositional 3D generation, sparse attention, diffusion transformer, mixture-of-components attention, part decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/](https://en.papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/)  
 
 ## TL;DR
 

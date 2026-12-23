@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57b7a0ab5f91867d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # One for Two: A Unified Framework for Imbalanced Graph Classification via Dynamic Balanced Prototype
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MraQM41SNS](https://openreview.net/forum?id=MraQM41SNS)  
 **Code**: https://github.com (Available, GitHub link provided in the original paper)  
 **Area**: Graph Learning / Graph Classification / Imbalanced Learning  
-**Keywords**: Imbalanced Graph Classification, Class Imbalance, Topological Imbalance, Dynamic Balanced Prototype, Information Bottleneck
+**Keywords**: Imbalanced Graph Classification, Class Imbalance, Topological Imbalance, Dynamic Balanced Prototype, Information Bottleneck  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/](https://en.papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/)  
 
 ## TL;DR
 UniImb employs a unified framework of "Dynamic Balanced Prototypes + Load Balancing Regularization" to simultaneously address **class imbalance** (too few samples for minority classes) and **topological imbalance** (small graphs being overwhelmed by large graphs) in graph classification. It achieves comprehensive leads across 19 datasets compared to 23 baselines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a389bad0d56f731
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multilingual Encoder Knows More Than You Realize: Shared Weights Pretraining for Extremely Low-Resource Languages
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.10852](https://arxiv.org/abs/2502.10852)  
 **Code**: [https://github.com/asd765973346/xlm-swcm](https://github.com/asd765973346/xlm-swcm)  
 **Area**: Multilingual Translation  
-**Keywords**: weight sharing, multilingual encoder, low-resource languages, Chinese minority languages, XLM-SWCM
+**Keywords**: weight sharing, multilingual encoder, low-resource languages, Chinese minority languages, XLM-SWCM  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/](https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/)  
 
 ## TL;DR
 An encoder-decoder weight sharing framework is proposed, which constructs a decoder by alternately reusing encoder weight layers and randomly initialized layers, efficiently extending the multilingual encoder CINO to the seq2seq model XLM-SWCM. With fewer than 0.5B parameters, it significantly outperforms mBART and 13B LLaMA on four extremely low-resource languages: Tibetan, Uyghur, Kazakh, and Mongolian.

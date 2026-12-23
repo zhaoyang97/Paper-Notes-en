@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fe1c457aa4b581b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiddenDetect: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Hidden States
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14744](https://arxiv.org/abs/2502.14744)  
 **Code**: [GitHub](https://github.com/leigest519/HiddenDetect)  
 **Area**: LLM Alignment  
-**Keywords**: Jailbreak detection, multimodal safety, hidden state analysis, LVLM, tuning-free defense, refusal semantics
+**Keywords**: Jailbreak detection, multimodal safety, hidden state analysis, LVLM, tuning-free defense, refusal semantics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/](https://en.papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7f8d8f50402d9076
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/neurosymbolic_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/neurosymbolic_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neurosymbolic Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13138](https://arxiv.org/abs/2505.13138)  
 **Code**: None  
 **Area**: Autonomous Driving
-**Keywords**: neurosymbolic, diffusion models, discrete diffusion, visual reasoning, autonomous driving
+**Keywords**: neurosymbolic, diffusion models, discrete diffusion, visual reasoning, autonomous driving  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/neurosymbolic_diffusion_models/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/neurosymbolic_diffusion_models/)  
 
 ## TL;DR
 

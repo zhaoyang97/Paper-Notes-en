@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c6b8f367517fbba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Thinking_With_Videos_Multimodal_Tool-Augmented_Reinforcement_Learning_for_Long_Video_CVPR_2026_paper.html)  
 **Code**: Project Page (The paper stating "Code is available at the project page", specific URL not provided ⚠️)  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Long Video Reasoning, Multimodal CoT, Tool Augmentation, Temporal Grounding, GRPO
+**Keywords**: Long Video Reasoning, Multimodal CoT, Tool Augmentation, Temporal Grounding, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/)  
 
 ## TL;DR
 VITAL equips Multimodal Large Language Models (MLLMs) with a "video clipping" tool, allowing them to densely resample suspicious time intervals into new frames during the reasoning chain to form a "multimodal chain-of-thought." Combined with difficulty-aware DGRPO reinforcement learning to stabilize multi-task training, it achieves 7B-level SOTA performance in long video QA and temporal grounding.

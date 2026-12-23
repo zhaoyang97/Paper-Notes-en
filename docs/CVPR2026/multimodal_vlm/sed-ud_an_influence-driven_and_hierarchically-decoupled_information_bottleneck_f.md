@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f033e56ba4c0117
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/sed-ud_an_influence-driven_and_hierarchically-decoupled_information_bottleneck_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/sed-ud_an_influence-driven_and_hierarchically-decoupled_information_bottleneck_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeD-UD: An Influence-Driven and Hierarchically-Decoupled Information Bottleneck for Multimodal Intent Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SeD-UD_An_Influence-Driven_and_Hierarchically_Decoupled_Information_Bottleneck_for_Multimodal_Intent_CVPR_2026_paper.html)  
 **Code**: https://github.com/9meiye/SeD-UD  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Intent Recognition, Information Bottleneck, Adaptive Compression, De-redundancy and Denoising Decoupling, Feature Purification
+**Keywords**: Multimodal Intent Recognition, Information Bottleneck, Adaptive Compression, De-redundancy and Denoising Decoupling, Feature Purification  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/sed-ud_an_influence-driven_and_hierarchically-decoupled_information_bottleneck_f/](https://en.papernotes.org/CVPR2026/multimodal_vlm/sed-ud_an_influence-driven_and_hierarchically-decoupled_information_bottleneck_f/)  
 
 ## TL;DR
 Addressing the coexistence of redundancy and noise in text/audio/visual features for multimodal intent recognition, SeD-UD proposes an Influence-Driven Adaptive Bottleneck (IDAB) that dynamically adjusts the bottleneck dimension per sample. It hierarchically decouples the process into two steps: parallel unimodal de-redundancy followed by unified denoising after fusion, outperforming existing SOTA on MIntRec, MELD-DA, and CH-SIMS.

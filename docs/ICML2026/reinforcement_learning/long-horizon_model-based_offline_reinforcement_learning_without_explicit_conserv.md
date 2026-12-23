@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b73e41d5184f0d8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Horizon Model-Based Offline Reinforcement Learning Without Explicit Conservatism
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.04341](https://arxiv.org/abs/2512.04341)  
 **Code**: https://github.com/twni2016/neubay (Available)  
 **Area**: Offline Reinforcement Learning / Model-Based RL / Bayesian RL  
-**Keywords**: offline RL, model-based RL, Bayesian RL, long-horizon rollout, epistemic POMDP
+**Keywords**: offline RL, model-based RL, Bayesian RL, long-horizon rollout, epistemic POMDP  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/](https://en.papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/)  
 
 ## TL;DR
 This paper challenges the prevailing consensus that "offline RL must be explicitly conservative" and proposes Neubay: utilizing a Bayesian perspective for posterior model ensembles, employing **long-horizon rollouts (hundreds of steps)** to naturally absorb value overestimation, and controlling compounding errors with layer normalization and uncertainty thresholds. It matches SOTA conservative algorithms across 33 datasets in D4RL/NeoRL without pessimistic penalties and sets new records on 7 datasets.

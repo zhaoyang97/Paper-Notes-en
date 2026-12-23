@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f11cdefd80919fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/neighbour-driven_gaussian_process_variational_autoencoders_for_scalable_structur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/neighbour-driven_gaussian_process_variational_autoencoders_for_scalable_structur/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neighbour-Driven Gaussian Process Variational Autoencoders for Scalable Structured Latent Modelling
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.16481](https://arxiv.org/abs/2505.16481)  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: Gaussian Processes, Variational Autoencoders, Nearest Neighbour Approximation, Structured Latent Variables, Scalable Inference
+**Keywords**: Gaussian Processes, Variational Autoencoders, Nearest Neighbour Approximation, Structured Latent Variables, Scalable Inference  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/neighbour-driven_gaussian_process_variational_autoencoders_for_scalable_structur/](https://en.papernotes.org/ICML2025/self_supervised/neighbour-driven_gaussian_process_variational_autoencoders_for_scalable_structur/)  
 
 ## TL;DR
 

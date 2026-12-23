@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bcc5f42dec690295
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/a_square_peg_in_a_square_hole_meta-expert_for_long-tailed_semi-supervised_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/a_square_peg_in_a_square_hole_meta-expert_for_long-tailed_semi-supervised_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Square Peg in a Square Hole: Meta-Expert for Long-Tailed Semi-Supervised Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.16341](https://arxiv.org/abs/2505.16341)  
 **Code**: [Yes](https://github.com/yaxinhou/Meta-Expert)  
 **Area**: Semi-Supervised Learning  
-**Keywords**: Long-tailed semi-supervised learning, multi-expert ensemble, dynamic expert allocation, multi-depth feature fusion, pseudo-labeling
+**Keywords**: Long-tailed semi-supervised learning, multi-expert ensemble, dynamic expert allocation, multi-depth feature fusion, pseudo-labeling  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/a_square_peg_in_a_square_hole_meta-expert_for_long-tailed_semi-supervised_learni/](https://en.papernotes.org/ICML2025/llm_pretraining/a_square_peg_in_a_square_hole_meta-expert_for_long-tailed_semi-supervised_learni/)  
 
 ## TL;DR
 

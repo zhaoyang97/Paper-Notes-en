@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a06b183e0f4aec2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GCIB: Graph Contrastive Information Bottleneck for Multi-Behavior Recommendation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25690](https://arxiv.org/abs/2605.25690)  
 **Code**: https://github.com/akajinchen/GCIB  
 **Area**: Recommender Systems / Information Retrieval  
-**Keywords**: Multi-behavior recommendation, Graph Information Bottleneck, Contrastive Learning, HSIC, Denoising
+**Keywords**: Multi-behavior recommendation, Graph Information Bottleneck, Contrastive Learning, HSIC, Denoising  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/](https://en.papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/)  
 
 ## TL;DR
 GCIB employs a dual approach of "Graph Information Bottleneck + Cross-behavior Contrastive Learning." It first prunes edges in auxiliary behavior graphs that are irrelevant to the target task at the structural level (maximizing mutual information with the target behavior and minimizing mutual information with the original auxiliary graph via HSIC surrogates). It then aligns denoised auxiliary representations with sparse target representations using InfoNCE at the feature level, achieving a 7%–40% relative improvement in HR@10 / NDCG@10 across four multi-behavior recommendation benchmarks.

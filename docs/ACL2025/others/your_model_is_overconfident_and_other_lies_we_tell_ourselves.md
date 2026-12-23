@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8e07c946350d0d84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/your_model_is_overconfident_and_other_lies_we_tell_ourselves/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/your_model_is_overconfident_and_other_lies_we_tell_ourselves/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Model is Overconfident, and Other Lies We Tell Ourselves
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.01235](https://arxiv.org/abs/2503.01235)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Data Complexity, Annotator Disagreement, Model Uncertainty, Calibration Analysis, Intrinsic Difficulty
+**Keywords**: Data Complexity, Annotator Disagreement, Model Uncertainty, Calibration Analysis, Intrinsic Difficulty  
+**Web**: [https://en.papernotes.org/ACL2025/others/your_model_is_overconfident_and_other_lies_we_tell_ourselves/](https://en.papernotes.org/ACL2025/others/your_model_is_overconfident_and_other_lies_we_tell_ourselves/)  
 
 ## TL;DR
 

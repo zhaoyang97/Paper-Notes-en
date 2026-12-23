@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ea712b5fd7f0aeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/sd-psfnet_sequential_and_dynamic_point_spread_function_netwo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/sd-psfnet_sequential_and_dynamic_point_spread_function_netwo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SD-PSFNet: Sequential and Dynamic Point Spread Function Network for Image Deraining
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.17993](https://arxiv.org/abs/2511.17993)  
 **Code**: [https://github.com/Aster-1024/SD-PSFNet](https://github.com/Aster-1024/SD-PSFNet)  
 **Area**: Image Deraining / Physics-Aware Image Restoration
-**Keywords**: image deraining, point spread function, physics-aware, multi-stage restoration, dynamic filtering
+**Keywords**: image deraining, point spread function, physics-aware, multi-stage restoration, dynamic filtering  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/sd-psfnet_sequential_and_dynamic_point_spread_function_netwo/](https://en.papernotes.org/AAAI2026/image_restoration/sd-psfnet_sequential_and_dynamic_point_spread_function_netwo/)  
 
 ## TL;DR
 

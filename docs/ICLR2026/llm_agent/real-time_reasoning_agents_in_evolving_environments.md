@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 909ef068041a274a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Reasoning Agents in Evolving Environments
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n1AvXiU2lu](https://openreview.net/forum?id=n1AvXiU2lu)  
 **Code**: To be open-sourced (authors promise release upon publication)  
 **Area**: Agent / LLM Reasoning  
-**Keywords**: Real-time reasoning, dynamic environments, reactive agents, planning agents, dual-threading
+**Keywords**: Real-time reasoning, dynamic environments, reactive agents, planning agents, dual-threading  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/](https://en.papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/)  
 
 ## TL;DR
 This paper introduces the new problem of "real-time reasoning"—where the environment continues to evolve while the agent is thinking—and constructs the Real-Time Reasoning Gym to measure it. Furthermore, it proposes AgileThinker, which runs a "planning thread" and a "reaction thread" in parallel. The reaction thread can read the ongoing intermediate thoughts of the planning thread, consistently outperforming single-paradigm agents as cognitive load and time pressure increase.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c95aaeb6fc16655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantitative Convergence of Trained Single Layer Neural Networks to Gaussian Processes
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.24544](https://arxiv.org/abs/2509.24544)  
 **Code**: None  
 **Area**: Optimization Theory / Neural Network Theory
-**Keywords**: Neural Tangent Kernel, Gaussian Process, Wasserstein Distance, Finite Width, Infinite-Width Limit
+**Keywords**: Neural Tangent Kernel, Gaussian Process, Wasserstein Distance, Finite Width, Infinite-Width Limit  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/](https://en.papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/)  
 
 ## TL;DR
 

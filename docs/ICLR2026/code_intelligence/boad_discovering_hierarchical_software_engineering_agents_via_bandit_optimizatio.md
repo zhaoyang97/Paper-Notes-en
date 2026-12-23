@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8647aaf4d25fa0f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=O6stE173BD](https://openreview.net/forum?id=O6stE173BD)  
 **Code**: https://github.com/iamxjy/BOAD-SWE-Agent  
 **Area**: LLM Agent / Software Engineering  
-**Keywords**: Software Engineering Agent, Multi-Armed Bandit, Hierarchical Multi-Agent, Credit Assignment, SWE-bench
+**Keywords**: Software Engineering Agent, Multi-Armed Bandit, Hierarchical Multi-Agent, Credit Assignment, SWE-bench  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/](https://en.papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/)  
 
 ## TL;DR
 BOAD reformulates the design of a hierarchical multi-agent system for software engineering as a multi-armed bandit (MAB) problem. Each candidate sub-agent is treated as an arm, and the reward is its "helpfulness" within team collaboration. It employs UCB for exploration-exploitation, uses the Chinese Restaurant Process (CRP) to dynamically expand the agent archive, and applies hindsight credit assignment to avoid the "free-rider" problem. This approach automatically discovers a structure consisting of "one orchestrator + two specialized sub-agents" under a limited evaluation budget. On SWE-bench-Verified, a 36B model achieved 53.2%; on the more out-of-distribution SWE-bench-Live, it reached 20.0%, ranking second on the leaderboard and outperforming larger models like GPT-4o and Claude 3.7.

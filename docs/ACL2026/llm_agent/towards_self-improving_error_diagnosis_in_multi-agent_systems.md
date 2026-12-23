@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd9ba3303b4be95f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/towards_self-improving_error_diagnosis_in_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/towards_self-improving_error_diagnosis_in_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Self-Improving Error Diagnosis in Multi-Agent Systems
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17658](https://arxiv.org/abs/2604.17658)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent fault attribution, Error localization, Self-improving diagnosis, Verified memory, Backward tracing
+**Keywords**: Multi-agent fault attribution, Error localization, Self-improving diagnosis, Verified memory, Backward tracing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/towards_self-improving_error_diagnosis_in_multi-agent_systems/](https://en.papernotes.org/ACL2026/llm_agent/towards_self-improving_error_diagnosis_in_multi-agent_systems/)  
 
 ## TL;DR
 

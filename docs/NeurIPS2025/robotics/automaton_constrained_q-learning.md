@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de8ff6519bf29bb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automaton Constrained Q-Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.05061](https://arxiv.org/abs/2510.05061)  
 **Code**: None  
 **Area**: Reinforcement Learning / Safe RL
-**Keywords**: LTL, Automaton, Safety Constraints, Goal-Conditioned RL, CMDP
+**Keywords**: LTL, Automaton, Safety Constraints, Goal-Conditioned RL, CMDP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/](https://en.papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 40a272d9799cee3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # In Pursuit of Pixel Supervision for Visual Pre-training
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 40a272d9799cee3a
 **Code**: https://github.com/facebookresearch/pixio  
 **Area**: Self-Supervised Learning / Representation Learning  
 **Keywords**: Masked Autoencoders, Data Self-Filtering, Dense Representations, Visual Pre-training, Spatial Intelligence  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/](https://en.papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/)  
 
 ## TL;DR
 The authors scale MAE back up to web-scale data, proposing a reconstruction-loss-based "spatial data self-filtering" strategy named MetaCLIP-S. Coupled with four minimal algorithmic modifications (a deeper decoder, larger mask blocks, and multiple CLS tokens), they train a model named Pixio. This model matches or exceeds DINOv2/v3 on dense prediction tasks such as depth estimation, feed-forward 3D reconstruction, and segmentation, despite DINOv2/v3 relying on extensive benchmark-specific curated filtering.

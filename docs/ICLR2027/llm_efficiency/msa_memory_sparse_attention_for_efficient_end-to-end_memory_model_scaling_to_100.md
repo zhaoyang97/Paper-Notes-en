@@ -14,12 +14,16 @@ content_hash: 66978d96798d4729
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens
 
 **Conference**: ICLR 2027  
 **arXiv**: [2603.23516](https://arxiv.org/abs/2603.23516)  
 **Area**: LLM Efficiency  
-**Keywords**: Memory Sparse Attention, Ultra-Long Context, KV Cache Compression, Document-Wise RoPE, Multi-Hop Reasoning
+**Keywords**: Memory Sparse Attention, Ultra-Long Context, KV Cache Compression, Document-Wise RoPE, Multi-Hop Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/](https://en.papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/)  
 
 ## TL;DR
 This paper introduces Memory Sparse Attention (MSA), an end-to-end trainable latent memory framework combining upper-layer document-level sparse routing, chunk-wise KV compression, document-wise RoPE, and a tiered Memory Parallel inference engine to scale LLM memory linearly to 100M tokens on 2×A800 GPUs with under 9% degradation from 16K to 100M tokens.

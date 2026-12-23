@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9de2a52bd6c2405b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Planning for Multi-Attribute Controllable Summarization with Monte Carlo Tree Search
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.26435](https://arxiv.org/abs/2509.26435)  
 **Code**: Not yet public  
 **Area**: LLM (Other)  
-**Keywords**: Controllable Summarization, Multi-attribute Control, MCTS, Training-free, Sequential Planning
+**Keywords**: Controllable Summarization, Multi-attribute Control, MCTS, Training-free, Sequential Planning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/](https://en.papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/)  
 
 ## TL;DR
 This paper proposes PACO, which reformulates "multi-attribute controllable summarization" as a planning problem to find an "attribute control sequence." Using a customized Monte Carlo Tree Search (where nodes are full summaries and actions are single-attribute adjustments), it identifies the optimal adjustment path during the prompting stage without any attribute-specific training. With Llama-3.2-1B, it achieves controllability comparable to the Llama-3.3-70B baseline, while Llama-3.3-70B + PACO surpasses all existing methods.

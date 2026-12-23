@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: c3fe5b310da7d936
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/color_matching_using_hypernetwork-based_kolmogorov-arnold_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/color_matching_using_hypernetwork-based_kolmogorov-arnold_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Color Matching Using Hypernetwork-Based Kolmogorov-Arnold Networks (cmKAN)
 
 **Conference**: ICCV 2025
@@ -25,7 +28,8 @@ content_hash: c3fe5b310da7d936
 **Code**: [https://github.com/gosha20777/cmKAN](https://github.com/gosha20777/cmKAN)  
 **Institution**: Samara National Research University, University of Wurzburg, York University
 **Area**: Model Compression / Color Matching / Lightweight Networks
-**Keywords**: color matching, KAN, Kolmogorov-Arnold Network, hypernetwork, camera ISP, raw-to-sRGB, color transfer, lightweight
+**Keywords**: color matching, KAN, Kolmogorov-Arnold Network, hypernetwork, camera ISP, raw-to-sRGB, color transfer, lightweight  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/color_matching_using_hypernetwork-based_kolmogorov-arnold_networks/](https://en.papernotes.org/ICCV2025/model_compression/color_matching_using_hypernetwork-based_kolmogorov-arnold_networks/)  
 
 ## TL;DR
 This paper proposes cmKAN, a hypernetwork-driven Kolmogorov-Arnold Network for color matching. A generator predicts spatially varying KAN spline parameters, supporting three scenarios (supervised / unsupervised / pairwise optimization) and three tasks (raw-to-raw / raw-to-sRGB / sRGB-to-sRGB). cmKAN outperforms existing methods by an average of 37.3% across all tasks while remaining extremely lightweight (76.4K parameters).

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 348b8f5461bfde5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/trackingworld_world-centric_monocular_3d_tracking_of_almost_all_pixels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/trackingworld_world-centric_monocular_3d_tracking_of_almost_all_pixels/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrackingWorld: World-centric Monocular 3D Tracking of Almost All Pixels
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.08358](https://arxiv.org/abs/2512.08358)  
 **Code**: [Project Page](https://igl-hkust.github.io/TrackingWorld.github.io/)  
 **Area**: Video Understanding
-**Keywords**: 3D tracking, monocular video, world coordinate system, dense tracking, camera pose estimation
+**Keywords**: 3D tracking, monocular video, world coordinate system, dense tracking, camera pose estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/trackingworld_world-centric_monocular_3d_tracking_of_almost_all_pixels/](https://en.papernotes.org/NeurIPS2025/others/trackingworld_world-centric_monocular_3d_tracking_of_almost_all_pixels/)  
 
 ## TL;DR
 

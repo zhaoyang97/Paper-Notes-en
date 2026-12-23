@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92f4d8e055f8fb5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Chromosome Parallelization for Precision Medicine Genomic Workflows
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.15977](https://arxiv.org/abs/2511.15977)  
 **Code**: None (related to commercial product StrataRisk™)  
 **Area**: Bioinformatics / Precision Medicine
-**Keywords**: Genomic workflows, chromosome parallelization, RAM prediction, scheduling optimization, symbolic regression
+**Keywords**: Genomic workflows, chromosome parallelization, RAM prediction, scheduling optimization, symbolic regression  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/](https://en.papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/)  
 
 ## TL;DR
 

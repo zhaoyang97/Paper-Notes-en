@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87fc1c67183cd2ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/lvface_progressive_cluster_optimization_for_large_vision_models_in_face_recognit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/lvface_progressive_cluster_optimization_for_large_vision_models_in_face_recognit/) for clean math rendering, diagrams, and cross-venue search.
+
 # LVFace: Progressive Cluster Optimization for Large Vision Models in Face Recognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.13420](https://arxiv.org/abs/2501.13420)  
 **Code**: [https://github.com/bytedance/LVFace](https://github.com/bytedance/LVFace)  
 **Area**: Human Understanding
-**Keywords**: face recognition, Vision Transformer, progressive optimization, large vision model, margin-based loss
+**Keywords**: face recognition, Vision Transformer, progressive optimization, large vision model, margin-based loss  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/lvface_progressive_cluster_optimization_for_large_vision_models_in_face_recognit/](https://en.papernotes.org/ICCV2025/human_understanding/lvface_progressive_cluster_optimization_for_large_vision_models_in_face_recognit/)  
 
 ## TL;DR
 

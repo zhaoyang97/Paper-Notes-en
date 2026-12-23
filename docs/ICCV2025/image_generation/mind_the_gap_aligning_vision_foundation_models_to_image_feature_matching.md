@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31ae7999ac857f2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/mind_the_gap_aligning_vision_foundation_models_to_image_feature_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/mind_the_gap_aligning_vision_foundation_models_to_image_feature_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: Aligning Vision Foundation Models to Image Feature Matching
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.10318](https://arxiv.org/abs/2507.10318)  
 **Code**: N/A  
 **Area**: Image Generation
-**Keywords**: Feature Matching, Vision Foundation Models, Diffusion Models, Cross-Image Interaction, Multi-Instance Matching
+**Keywords**: Feature Matching, Vision Foundation Models, Diffusion Models, Cross-Image Interaction, Multi-Instance Matching  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/mind_the_gap_aligning_vision_foundation_models_to_image_feature_matching/](https://en.papernotes.org/ICCV2025/image_generation/mind_the_gap_aligning_vision_foundation_models_to_image_feature_matching/)  
 
 ## TL;DR
 

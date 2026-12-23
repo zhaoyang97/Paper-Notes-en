@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fe4045e9f421990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoMo: A Large-Scale, Richly Organized Dataset and Semantic Taxonomy for Human Motion Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RoMo_A_Large-Scale_Richly_Organized_Dataset_and_Semantic_Taxonomy_for_CVPR_2026_paper.html)  
 **Code**: https://davidzhang73.github.io/romo-website (Project Page)  
 **Area**: Human Understanding / Human Motion Generation  
-**Keywords**: Human Motion Dataset, Semantic Taxonomy, Dynamic Score, Adaptive Filtering, Text-to-Motion Generation
+**Keywords**: Human Motion Dataset, Semantic Taxonomy, Dynamic Score, Adaptive Filtering, Text-to-Motion Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/](https://en.papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/)  
 
 ## TL;DR
 Addressing the long-standing dilemma in 3D human motion generation between "small but clean mocap sets" and "large but noisy in-the-wild sets," RoMo employs a **taxonomy-aware adaptive filtering pipeline** to distill approximately 1% of high-quality motion from 125,000 hours of web videos. It constructs a large-scale dataset featuring 820,000 segments (approx. 1,238 hours), each with 5 rich text descriptions organized by a three-level taxonomy (Category → Subcategory → Atomic action). Accompanied by the Motion Toolbox for unified evaluation, models trained on RoMo achieve SOTA performance in fidelity, diversity, and fine-grained textual understanding.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 34a85c9d06220a06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/sample_complexity_of_distributionally_robust_off-dynamics_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/sample_complexity_of_distributionally_robust_off-dynamics_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample Complexity of Distributionally Robust Off-Dynamics Reinforcement Learning with Online Interaction
 
 **Conference**: ICML2025  
 **arXiv**: [2511.05396](https://arxiv.org/abs/2511.05396)  
 **Code**: [panxulab/Online-Robust-Bellman-Iteration](https://github.com/panxulab/Online-Robust-Bellman-Iteration)  
 **Area**: Image Generation  
-**Keywords**: Robust MDP, Off-dynamics RL, Sample Complexity, online learning, f-divergence, Regret Bounds
+**Keywords**: Robust MDP, Off-dynamics RL, Sample Complexity, online learning, f-divergence, Regret Bounds  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/sample_complexity_of_distributionally_robust_off-dynamics_reinforcement_learning/](https://en.papernotes.org/ICML2025/image_generation/sample_complexity_of_distributionally_robust_off-dynamics_reinforcement_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cb5059ba8a29d8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaleBiO: Scalable Bilevel Optimization for LLM Data Reweighting
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.19976](https://arxiv.org/abs/2406.19976)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: bilevel optimization, data reweighting, LLM training, scalability, first-order method
+**Keywords**: bilevel optimization, data reweighting, LLM training, scalability, first-order method  
+**Web**: [https://en.papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/](https://en.papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/)  
 
 ## TL;DR
 ScaleBiO proposes a fully first-order bilevel optimization algorithm based on penalty function reformulation, applying bilevel optimization to data source reweighting for 30B+ parameter LLMs for the first time, achieving improvements of +9% on GSM8K and +5.8% on MATH for Qwen-2.5-32B.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fa0b62518421656
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/metasynth_meta-prompting-driven_agentic_scaffolds_for_diverse_synthetic_data_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/metasynth_meta-prompting-driven_agentic_scaffolds_for_diverse_synthetic_data_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaSynth: Meta-Prompting-Driven Agentic Scaffolds for Diverse Synthetic Data Generation
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2504.12563](https://arxiv.org/abs/2504.12563)  
 **Code**: None  
 **Area**: Agent / Synthetic Data Generation  
-**Keywords**: Meta-prompting, synthetic data diversity, domain adaptation, multi-agent collaboration, continual pre-training
+**Keywords**: Meta-prompting, synthetic data diversity, domain adaptation, multi-agent collaboration, continual pre-training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/metasynth_meta-prompting-driven_agentic_scaffolds_for_diverse_synthetic_data_gen/](https://en.papernotes.org/ACL2025/llm_agent/metasynth_meta-prompting-driven_agentic_scaffolds_for_diverse_synthetic_data_gen/)  
 
 ## TL;DR
 

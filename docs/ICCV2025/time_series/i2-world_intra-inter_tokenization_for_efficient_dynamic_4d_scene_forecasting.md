@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81b6dd89e246ecf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/time_series/i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/time_series/i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # I²-World: Intra-Inter Tokenization for Efficient Dynamic 4D Scene Forecasting
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09144](https://arxiv.org/abs/2507.09144)  
 **Code**: [GitHub](https://github.com/lzzzzzm/II-World)  
 **Area**: Time Series
-**Keywords**: 4D occupancy forecasting, scene tokenization, world model, autoregressive generation, autonomous driving
+**Keywords**: 4D occupancy forecasting, scene tokenization, world model, autoregressive generation, autonomous driving  
+**Web**: [https://en.papernotes.org/ICCV2025/time_series/i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/](https://en.papernotes.org/ICCV2025/time_series/i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/)  
 
 ## TL;DR
 

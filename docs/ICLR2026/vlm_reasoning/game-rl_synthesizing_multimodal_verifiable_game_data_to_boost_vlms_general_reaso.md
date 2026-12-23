@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: fbe2c78d8e18dc97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/tongjingqi/Game-RL](https://github.com/tongjingqi/Game-RL)  
 **Area**: Multimodal Vision-Language Models / Reinforcement Learning / Reasoning Data Synthesis  
 **Keywords**: VLM, GRPO, Verifiable Reward, Game Data, Code2Logic, General Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/](https://en.papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/)  
 
 ## TL;DR
 The game code is "distilled" into verifiable VQA data with step-by-step analysis (GameQA: 30 games / 158 tasks / 140,000 questions). By performing GRPO reinforcement learning solely on game data, multiple VLMs achieve consistent performance improvements across seven completely out-of-domain (OOD) general vision reasoning benchmarks.

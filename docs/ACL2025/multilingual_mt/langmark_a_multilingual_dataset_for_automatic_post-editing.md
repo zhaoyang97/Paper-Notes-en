@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7d0fa0796d336cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/langmark_a_multilingual_dataset_for_automatic_post-editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/langmark_a_multilingual_dataset_for_automatic_post-editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangMark: A Multilingual Dataset for Automatic Post-Editing
 
 **Conference**: ACL 2025  
 **arXiv**: [2511.17153](https://arxiv.org/abs/2511.17153)  
 **Code**: None (Dataset released on [Zenodo](https://zenodo.org/records/15553365))  
 **Area**: NLP / Machine Translation  
-**Keywords**: automatic post-editing, multilingual dataset, machine translation, LLM, few-shot prompting
+**Keywords**: automatic post-editing, multilingual dataset, machine translation, LLM, few-shot prompting  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/langmark_a_multilingual_dataset_for_automatic_post-editing/](https://en.papernotes.org/ACL2025/multilingual_mt/langmark_a_multilingual_dataset_for_automatic_post-editing/)  
 
 ## TL;DR
 

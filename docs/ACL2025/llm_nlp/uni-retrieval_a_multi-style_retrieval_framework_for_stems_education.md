@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63ddaf717a659837
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/uni-retrieval_a_multi-style_retrieval_framework_for_stems_education/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/uni-retrieval_a_multi-style_retrieval_framework_for_stems_education/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-Retrieval: A Multi-Style Retrieval Framework for STEM's Education
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.05863](https://arxiv.org/abs/2502.05863)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: STEM Education Retrieval, Multi-style Retrieval, Prompt Bank, Prototype Learning, Vision-Language Models
+**Keywords**: STEM Education Retrieval, Multi-style Retrieval, Prompt Bank, Prototype Learning, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/uni-retrieval_a_multi-style_retrieval_framework_for_stems_education/](https://en.papernotes.org/ACL2025/llm_nlp/uni-retrieval_a_multi-style_retrieval_framework_for_stems_education/)  
 
 ## TL;DR
 

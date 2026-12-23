@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59ef90ea0d28cdda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLaSp: In-Context Layer Skip for Self-Speculative Decoding
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24196](https://arxiv.org/abs/2505.24196)  
 **Code**: None  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: speculative decoding, layer skipping, self-speculative, dynamic programming, lossless acceleration
+**Keywords**: speculative decoding, layer skipping, self-speculative, dynamic programming, lossless acceleration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/](https://en.papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/)  
 
 ## TL;DR
 CLaSp proposes a training-free self-speculative decoding method that dynamically adjusts the layer skipping strategy based on context after each verification step using a dynamic programming algorithm. By utilizing the full hidden states of the previous verification step as the target to select the optimal set of skipped layers, it achieves $1.3-1.7\times$ speedup on the LLaMA3 series without altering the generation distribution.

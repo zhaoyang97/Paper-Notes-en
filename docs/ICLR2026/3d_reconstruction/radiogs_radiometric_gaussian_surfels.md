@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ee2a20dc8711204
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/radiogs_radiometric_gaussian_surfels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/radiogs_radiometric_gaussian_surfels/) for clean math rendering, diagrams, and cross-venue search.
+
 # RadioGS: Radiometrically Consistent Gaussian Surfels for Inverse Rendering
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2603.01491](https://arxiv.org/abs/2603.01491)  
 **Code**: [https://qbhan.github.io/radiogs-page/](https://qbhan.github.io/radiogs-page/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Inverse Rendering, Gaussian Splatting, Indirect Illumination, Radiometric Consistency, Ray Tracing
+**Keywords**: Inverse Rendering, Gaussian Splatting, Indirect Illumination, Radiometric Consistency, Ray Tracing  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/radiogs_radiometric_gaussian_surfels/](https://en.papernotes.org/ICLR2026/3d_reconstruction/radiogs_radiometric_gaussian_surfels/)  
 
 ## TL;DR
 

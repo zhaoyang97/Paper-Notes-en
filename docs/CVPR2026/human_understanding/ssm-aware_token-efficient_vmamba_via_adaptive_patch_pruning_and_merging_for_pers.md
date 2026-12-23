@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cf38ea7a726ae88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/ssm-aware_token-efficient_vmamba_via_adaptive_patch_pruning_and_merging_for_pers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/ssm-aware_token-efficient_vmamba_via_adaptive_patch_pruning_and_merging_for_pers/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSM-Aware Token-Efficient VMamba via Adaptive Patch Pruning and Merging for Person Re-Identification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SSM-Aware_Token-Efficient_VMamba_via_Adaptive_Patch_Pruning_and_Merging_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/YuanHuang0982/TE-VMamba  
 **Area**: Human Understanding / Person Re-Identification / Model Efficiency  
-**Keywords**: Person Re-Identification, Visual State Space Models, VMamba, Token Pruning, Token Merging
+**Keywords**: Person Re-Identification, Visual State Space Models, VMamba, Token Pruning, Token Merging  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/ssm-aware_token-efficient_vmamba_via_adaptive_patch_pruning_and_merging_for_pers/](https://en.papernotes.org/CVPR2026/human_understanding/ssm-aware_token-efficient_vmamba_via_adaptive_patch_pruning_and_merging_for_pers/)  
 
 ## TL;DR
 TE-VMamba leverages the SS2D state update intensity (step size $\Delta$) and token similarity to guide token reduction. It prunes redundant tokens that contribute minimally to the state in shallow layers based on $\Delta$ and merges semantically similar tokens in deep layers. On Market-1501, it reduces FLOPs by over 60% while Rank-1 accuracy actually increases.

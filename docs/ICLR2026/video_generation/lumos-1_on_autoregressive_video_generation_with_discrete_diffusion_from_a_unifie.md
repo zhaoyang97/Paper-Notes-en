@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 94a5341567243c3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lumos-1: On Autoregressive Video Generation with Discrete Diffusion from a Unified Model Perspective
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 94a5341567243c3a
 **Code**: [https://github.com/alibaba-damo-academy/Lumos](https://github.com/alibaba-damo-academy/Lumos)  
 **Area**: Diffusion Models / Video Generation  
 **Keywords**: Autoregressive, Discrete Diffusion, RoPE, Unified Model, Video Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/](https://en.papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/)  
 
 ## TL;DR
 

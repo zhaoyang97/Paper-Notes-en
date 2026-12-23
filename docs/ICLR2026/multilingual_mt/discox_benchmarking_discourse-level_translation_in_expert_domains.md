@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 538aec972e82f676
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiscoX: Benchmarking Discourse-Level Translation in Expert Domains
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 538aec972e82f676
 **Code**: [https://github.com/ByteDance-Seed/DiscoX](https://github.com/ByteDance-Seed/DiscoX)  
 **Area**: Multilingual Machine Translation / Evaluation Benchmark  
 **Keywords**: Discourse-level translation, Expert domain translation, ZH-EN translation, LLM-as-a-judge, Reference-free evaluation, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/](https://en.papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/)  
 
 ## TL;DR
 DiscoX constructs the first benchmark for **discourse-level + expert-level** ZH-EN translation (200 articles, average 1712 tokens, 7 domains, 1330 person-hours of manual refinement) and proposes a multi-agent reference-free evaluation system Metric-S, revealing a significant gap where even the strongest LLM (GPT-5-high: 76.66) still lags behind human experts (80.16).

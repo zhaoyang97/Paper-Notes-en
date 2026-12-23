@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2902114b53627a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Learning from Structural Invariance
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.02381](https://arxiv.org/abs/2602.02381)  
 **Code**: [https://github.com/SkrighYZ/AdaSSL](https://github.com/SkrighYZ/AdaSSL)  
 **Area**: Self-Supervised Learning / Causal Representation Learning  
-**Keywords**: Self-Supervised Learning, Latent Variable Models, Structural Invariance, Heteroscedasticity, Causal Representation
+**Keywords**: Self-Supervised Learning, Latent Variable Models, Structural Invariance, Heteroscedasticity, Causal Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/](https://en.papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/)  
 
 ## TL;DR
 AdaSSL is proposed to model conditional uncertainty between positive pairs by introducing latent variables and deriving a variational lower bound of mutual information. This enables SSL to handle complex (multimodal, heteroscedastic) conditional distributions in naturally paired data, outperforming baselines in causal representation learning, fine-grained image understanding, and video world models.

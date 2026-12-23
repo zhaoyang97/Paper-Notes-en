@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 918af2e3c7faa93d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/selective_learning_for_deep_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/selective_learning_for_deep_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selective Learning for Deep Time Series Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25207](https://arxiv.org/abs/2510.25207)  
 **Code**: Unavailable  
 **Area**: Time Series Forecasting
-**Keywords**: time series forecasting, selective learning, overfitting, uncertainty, anomaly detection
+**Keywords**: time series forecasting, selective learning, overfitting, uncertainty, anomaly detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/selective_learning_for_deep_time_series_forecasting/](https://en.papernotes.org/NeurIPS2025/time_series/selective_learning_for_deep_time_series_forecasting/)  
 
 ## TL;DR
 This paper proposes a Selective Learning strategy that employs a dual-mask mechanism—comprising an uncertainty mask and an anomaly mask—to identify generalizable time steps for MSE loss computation. The approach achieves an average MSE reduction of 37.4% for Informer, 8.4% for TimesNet, and 6.5% for iTransformer across 8 benchmark datasets.

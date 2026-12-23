@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4855a1f748740fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Molecular Chirality via Chiral Determinant Kernels
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: a4855a1f748740fe
 **Code**: To be confirmed  
 **Area**: Computational Biology  
 **Keywords**: Molecular Chirality, Chiral Determinant Kernels, Equivariant GNNs, Axial Chirality, SE(3) Invariance  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/](https://en.papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/)  
 
 ## TL;DR
 The paper proposes Chiral Determinant Kernels (ChiDeK) to encode SE(3)-invariant chiral matrices, unifying central and axial chirality within a GNN framework for the first time. By combining this with cross-attention to propagate stereochemical information, it achieves a >7% accuracy improvement on a newly constructed axial chirality benchmark.

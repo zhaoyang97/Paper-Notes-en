@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d8de646e33e77ef7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strongly Convex Sets in Riemannian Manifolds
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4sDszSYKP6](https://openreview.net/forum?id=4sDszSYKP6)  
 **Area**: Optimization Theory / Riemannian Optimization  
-**Keywords**: Strongly convex sets, Riemannian manifold, scaling inequality, Frank-Wolfe, linear convergence
+**Keywords**: Strongly convex sets, Riemannian manifold, scaling inequality, Frank-Wolfe, linear convergence  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/](https://en.papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/)  
 
 ## TL;DR
 This paper systematically generalizes the "strong convexity of sets" from Euclidean (Hilbert) space to Riemannian manifolds for the first time. It provides three non-equivalent definitions of strongly convex sets, their implication relationships, a set of constructive identification tools (lower level sets of smooth strongly convex functions are strongly convex sets), and proves that the Riemannian Frank-Wolfe (RFW) algorithm achieves **linear convergence** under the (Approximate) Riemannian Scaling Inequality (RSI).

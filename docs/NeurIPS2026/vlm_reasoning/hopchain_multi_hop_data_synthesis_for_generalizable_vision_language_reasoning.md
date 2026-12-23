@@ -14,12 +14,16 @@ date: 2026-10-30
 content_hash: 4d08388558e44802
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # HopChain: Multi-Hop Data Synthesis for Generalizable Vision-Language Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.17024](https://arxiv.org/abs/2603.17024)  
 **Area**: VLM Reasoning  
-**Keywords**: Vision-Language Reasoning, Multi-Hop Data Synthesis, RLVR, Long Chain-of-Thought, Visual Re-Grounding
+**Keywords**: Vision-Language Reasoning, Multi-Hop Data Synthesis, RLVR, Long Chain-of-Thought, Visual Re-Grounding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/)  
 
 ## TL;DR
 HopChain proposes a scalable multi-hop data synthesis framework for reinforcement learning with verifiable rewards (RLVR), enforcing continuous visual re-grounding across long reasoning chains and boosting performance on 20 out of 24 multimodal benchmarks.

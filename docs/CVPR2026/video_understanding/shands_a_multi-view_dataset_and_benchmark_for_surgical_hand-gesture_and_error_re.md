@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 690aba0d43d1c719
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/shands_a_multi-view_dataset_and_benchmark_for_surgical_hand-gesture_and_error_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/shands_a_multi-view_dataset_and_benchmark_for_surgical_hand-gesture_and_error_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHANDS: A Multi-View Dataset and Benchmark for Surgical Hand-Gesture and Error Recognition Toward Medical Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_SHands_A_Multi-View_Dataset_and_Benchmark_for_Surgical_Hand_Gesture_and_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Video Understanding / Multi-View Action Recognition / Surgical Skill Assessment  
-**Keywords**: Surgical Training, Multi-View Video, Gesture Recognition, Error Detection, Cross-View Generalization
+**Keywords**: Surgical Training, Multi-View Video, Gesture Recognition, Error Detection, Cross-View Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/shands_a_multi-view_dataset_and_benchmark_for_surgical_hand-gesture_and_error_re/](https://en.papernotes.org/CVPR2026/video_understanding/shands_a_multi-view_dataset_and_benchmark_for_surgical_hand-gesture_and_error_re/)  
 
 ## TL;DR
 SHANDS is the first multi-view RGB video dataset for open surgery training, recording incision and suturing operations from 52 experts/trainees using five synchronized cameras. It provides frame-level annotations for 15 gesture primitives and 8 clinically-validated error categories, establishing benchmarks for mainstream video models across single-view, multi-view, and cross-view protocols.

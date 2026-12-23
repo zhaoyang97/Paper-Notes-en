@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 621b98899290d741
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # NAB: Neural Adaptive Binning for Sparse-View CT Reconstruction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 621b98899290d741
 **Code**: [https://github.com/Wangduo-Xie/NAB_CT_reconstruction](https://github.com/Wangduo-Xie/NAB_CT_reconstruction)  
 **Area**: Self-supervised CT Reconstruction / Implicit Neural Representation / Coordinate Encoding  
 **Keywords**: Sparse-view CT, Shape Prior, Adaptive Binning, Coordinate Encoding, Implicit Neural Representation, Industrial CT  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/](https://en.papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/)  
 
 ## TL;DR
 This work replaces Random Fourier Coding in Implicit Neural Representations (INR) with a set of differentiable "adaptive rectangular bins." By explicitly incorporating the rectangular shape priors common in industrial objects into the coordinate encoding, the position, size, rotation, and steepness of each bin are learned end-to-end from projection data. This approach significantly outperforms INR baselines in sparse-view CT reconstruction.

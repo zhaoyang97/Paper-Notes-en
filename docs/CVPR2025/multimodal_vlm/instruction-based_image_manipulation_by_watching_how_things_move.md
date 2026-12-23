@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26508fe51cd31906
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/instruction-based_image_manipulation_by_watching_how_things_move/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/instruction-based_image_manipulation_by_watching_how_things_move/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruction-based Image Manipulation by Watching How Things Move
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.12087](https://arxiv.org/abs/2412.12087)  
 **Code**: [https://github.com/mingdeng-cao/InstructMove](https://github.com/mingdeng-cao/InstructMove)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Instructed Image Editing, Video Frame Pairs, Spatial Conditioning, Non-rigid Transformation, Multimodal Large Language Models
+**Keywords**: Instructed Image Editing, Video Frame Pairs, Spatial Conditioning, Non-rigid Transformation, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/instruction-based_image_manipulation_by_watching_how_things_move/](https://en.papernotes.org/CVPR2025/multimodal_vlm/instruction-based_image_manipulation_by_watching_how_things_move/)  
 
 ## TL;DR
 This paper proposes InstructMove, which constructs a large-scale real-world image editing dataset by sampling frame pairs from videos and generating editing instructions using multimodal large language models (MLLMs). Combined with a spatial conditioning strategy to fine-tune T2I models, it achieves SOTA performance on non-rigid editing tasks such as pose adjustment and viewpoint transformation.

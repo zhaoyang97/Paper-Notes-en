@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dba2e632ba974d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/vggt-dp_generalizable_robot_control_via_vision_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/vggt-dp_generalizable_robot_control_via_vision_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGGT-DP: Generalizable Robot Control via Vision Foundation Models
 
 **Conference**: AAAI 2026  
 **arXiv**: [2509.18778](https://arxiv.org/abs/2509.18778)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: Visuomotor Policy, Diffusion Policy, VGGT, Proprioception-Guided, Robot Manipulation
+**Keywords**: Visuomotor Policy, Diffusion Policy, VGGT, Proprioception-Guided, Robot Manipulation  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/vggt-dp_generalizable_robot_control_via_vision_foundation_models/](https://en.papernotes.org/AAAI2026/robotics/vggt-dp_generalizable_robot_control_via_vision_foundation_models/)  
 
 ## TL;DR
 

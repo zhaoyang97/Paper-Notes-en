@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3e836b60cafc259
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Once Upon an Input: Reasoning via Per-Instance Program Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22849](https://arxiv.org/abs/2510.22849)  
 **Code**: [https://github.com/adaminsky/pips](https://github.com/adaminsky/pips)  
 **Area**: Code Intelligence
-**Keywords**: Program Synthesis, LLM Reasoning, Code Generation, Neuro-Symbolic, Multi-Step Reasoning
+**Keywords**: Program Synthesis, LLM Reasoning, Code Generation, Neuro-Symbolic, Multi-Step Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/](https://en.papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/)  
 
 ## TL;DR
 This paper proposes PIPS (Per-Instance Program Synthesis), which iteratively refines programs through instance-level program synthesis and structured feedback, while dynamically selecting between direct reasoning and program synthesis via a confidence measure. PIPS achieves an 8.6% improvement in harmonic mean accuracy across 30 benchmarks.

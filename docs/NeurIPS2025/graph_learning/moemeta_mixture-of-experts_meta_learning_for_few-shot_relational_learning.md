@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2983331826f611ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/moemeta_mixture-of-experts_meta_learning_for_few-shot_relational_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/moemeta_mixture-of-experts_meta_learning_for_few-shot_relational_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoEMeta: Mixture-of-Experts Meta Learning for Few-Shot Relational Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23013](https://arxiv.org/abs/2510.23013)  
 **Code**: [GitHub](https://github.com/alexhw15/MoEMeta)  
 **Area**: Graph Learning
-**Keywords**: Knowledge Graphs, Few-Shot Relational Learning, Meta-Learning, Mixture of Experts, Task Adaptation
+**Keywords**: Knowledge Graphs, Few-Shot Relational Learning, Meta-Learning, Mixture of Experts, Task Adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/moemeta_mixture-of-experts_meta_learning_for_few-shot_relational_learning/](https://en.papernotes.org/NeurIPS2025/graph_learning/moemeta_mixture-of-experts_meta_learning_for_few-shot_relational_learning/)  
 
 ## TL;DR
 

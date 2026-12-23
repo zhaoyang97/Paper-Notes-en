@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 689710dea374c531
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feature Segregation by Signed Weights in Artificial Vision Systems and Biological Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 689710dea374c531
 **Code**: To be confirmed  
 **Area**: Mechanistic Interpretability / Computational Neuroscience  
 **Keywords**: Signed weights, Dale's Law, feature visualization, ablation analysis, ventral visual pathway, adversarial robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/](https://en.papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/)  
 
 ## TL;DR
 This study discovers that ImageNet-trained CNNs spontaneously assign "object/foreground" features to positive weights and "background/contextual texture" features to negative weights, even without enforcing the biological Dale's Law. This homologous "feature segregation by sign" strategy is further validated in neural models of the macaque ventral visual cortex (V1/V4/IT).

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4c9e8e2f0dbb9b44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Bias of Spectral Descent and Muon on Multiclass Separable Data
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.04664](https://arxiv.org/abs/2502.04664)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: implicit bias, spectral descent, Muon, margin maximization, multiclass classification, Schatten norm
+**Keywords**: implicit bias, spectral descent, Muon, margin maximization, multiclass classification, Schatten norm  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/](https://en.papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/)  
 
 ## TL;DR
 This paper provides the first complete characterization of the implicit bias of Normalized Steepest Descent (NSD) and Normalized Momentum Descent (NMD) on multiclass linearly separable data: these algorithms converge to the maximum-margin solution under the corresponding $p$-norm at a rate of $\mathcal{O}(1/\sqrt{t})$, with Spectral Descent (spectral norm) and Muon as special cases, and further extended to Adam (max-norm margin).

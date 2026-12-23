@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f052716ca8e7b5a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/region-grounded_report_generation_for_3d_medical_imaging_a_fine-grained_dataset_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/region-grounded_report_generation_for_3d_medical_imaging_a_fine-grained_dataset_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Region-Grounded Report Generation for 3D Medical Imaging: A Fine-Grained Dataset and Graph-Enhanced Framework
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18145](https://arxiv.org/abs/2604.18145)  
 **Code**: Available (GitHub, to be released after paper acceptance)  
 **Area**: Medical NLP  
-**Keywords**: PET/CT Report Generation, ROI Annotation, Graph Neural Networks, 3D Medical Imaging, Low-resource Languages
+**Keywords**: PET/CT Report Generation, ROI Annotation, Graph Neural Networks, 3D Medical Imaging, Low-resource Languages  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/region-grounded_report_generation_for_3d_medical_imaging_a_fine-grained_dataset_/](https://en.papernotes.org/ACL2026/medical_nlp/region-grounded_report_generation_for_3d_medical_imaging_a_fine-grained_dataset_/)  
 
 ## TL;DR
 This paper introduces VietPET-RoI, the first 3D PET/CT dataset (Vietnamese) with fine-grained ROI annotations, and HiRRA, a hierarchical report generation framework that simulates the diagnostic workflow of radiologists. By modeling spatial-morphological relationships between ROIs using Graph Neural Networks, the framework achieves a 19.7% improvement in BLEU-4 and a 45.8% increase in the clinical metric RoIQ.

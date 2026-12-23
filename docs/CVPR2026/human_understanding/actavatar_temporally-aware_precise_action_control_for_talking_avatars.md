@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a744ec2dafd94638
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActAvatar: Temporally-Aware Precise Action Control for Talking Avatars
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_ActAvatar_Temporally-Aware_Precise_Action_Control_for_Talking_Avatars_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://ziqiaopeng.github.io/ActAvatar/) (No public repository found)  
 **Area**: Digital Human / Video Generation / Multimodal  
-**Keywords**: Talking Avatar Video Generation, Action Control, Temporal Alignment, Cross-Attention, Diffusion Transformer
+**Keywords**: Talking Avatar Video Generation, Action Control, Temporal Alignment, Cross-Attention, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/](https://en.papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/)  
 
 ## TL;DR
 ActAvatar utilizes "structured text prompts + phase-aware cross-attention" to allow talking avatar videos to perform specific actions within designated time windows. Combined with "depth-progressive audio influence" and "two-stage training," it maintains lip-sync, action accuracy, and image quality without relying on pose skeletons, achieving 14B-level effects with a 5B model.

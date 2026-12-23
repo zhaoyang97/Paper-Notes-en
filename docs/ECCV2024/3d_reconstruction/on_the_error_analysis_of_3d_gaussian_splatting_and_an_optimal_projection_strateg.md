@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39163511052e5323
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Error Analysis of 3D Gaussian Splatting and an Optimal Projection Strategy
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.00752](https://arxiv.org/abs/2402.00752)  
 **Code**: [https://letianhuang.github.io/op43dgs/](https://letianhuang.github.io/op43dgs/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Projection Error Analysis, Optimal Projection, Real-time Rendering, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Projection Error Analysis, Optimal Projection, Real-time Rendering, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/](https://en.papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)  
 
 ## TL;DR
 

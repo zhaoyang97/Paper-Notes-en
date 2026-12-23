@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef13a825fea9c0d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniBal: Towards Fast Instruction-Tuning for Vision-Language Models via Omniverse Computation Balance
 
 **Conference**: ICML 2025  
 **arXiv**: [2407.20761](https://arxiv.org/abs/2407.20761)  
 **Code**: [github.com/ModelTC/OmniBal](https://github.com/ModelTC/OmniBal)  
 **Area**: Multimodal/Vision-Language Models, Distributed Training, System Optimization  
-**Keywords**: VLM Training Acceleration, 3D Parallelism, Computation Balance, Pipeline Parallelism, Dynamic Batching
+**Keywords**: VLM Training Acceleration, 3D Parallelism, Computation Balance, Pipeline Parallelism, Dynamic Batching  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/](https://en.papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1df9bf724dbffb2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Learning of 3D Gaussian Splatting with Consistent Region Partition and Robust Pose Estimation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yye5kN9jH7](https://openreview.net/forum?id=yye5kN9jH7)  
 **Code**: https://github.com/csrqli/al-3dgs  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Active Reconstruction, Next Best View, Consistent Region Partition, Robust Pose Estimation
+**Keywords**: 3D Gaussian Splatting, Active Reconstruction, Next Best View, Consistent Region Partition, Robust Pose Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/](https://en.papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/)  
 
 ## TL;DR
 This paper proposes an online active learning algorithm for 3D Gaussian Splatting (3DGS). It guides users by suggesting the "next best view" during training. The system partitions the model into consistent regions using visibility features, identifies the most under-reconstructed areas via semantic feature variance, and directly generates the next optimal pose using a von Mises-Fisher distribution. It also incorporates a robust pose optimization module to handle noise from handheld capture, outperforming SOTAs like FisherRF on NeRF-Synthetic in few-shot settings (10/20 views).

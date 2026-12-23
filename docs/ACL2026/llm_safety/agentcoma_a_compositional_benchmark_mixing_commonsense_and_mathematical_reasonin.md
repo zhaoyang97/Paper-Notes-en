@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 49cc3129173822e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentCoMa: A Compositional Benchmark Mixing Commonsense and Mathematical Reasoning in Real-World Scenarios
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 49cc3129173822e3
 **Code**: https://agentcoma.github.io  
 **Area**: LLM Safety / LLM Reasoning Evaluation  
 **Keywords**: Mixed-type Compositional Reasoning, Commonsense Reasoning, Mathematical Reasoning, Agent Evaluation, Model Vulnerability  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/](https://en.papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/)  
 
 ## TL;DR
 AgentCoMa constructs an agentic benchmark that forcibly combines commonsense selection with single-step mathematical operations. Evaluations across 61 LLMs reveal that while models typically solve both sub-problems independently (80%), the average accuracy drops to 51% when combined, exposing significant vulnerabilities in mixed-type compositional reasoning.

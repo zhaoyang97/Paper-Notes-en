@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5048d999443e1483
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamMover: Leveraging the Prior of Diffusion Models for Image Interpolation with Large Motion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.09605](https://arxiv.org/abs/2409.09605)  
 **Code**: [Project Page](https://dreamm0ver.github.io)  
 **Area**: Image Generation  
-**Keywords**: Image Interpolation, Diffusion Model Prior, Optical Flow Estimation, Semantic Consistency, Large Motion
+**Keywords**: Image Interpolation, Diffusion Model Prior, Optical Flow Estimation, Semantic Consistency, Large Motion  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/](https://en.papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/)  
 
 ## TL;DR
 

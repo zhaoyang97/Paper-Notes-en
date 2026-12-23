@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 93064695fb335693
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/) for clean math rendering, diagrams, and cross-venue search.
+
 # Drifting Fields are not Conservative
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 93064695fb335693
 **OpenReview**: [https://openreview.net/forum?id=8pC5fd3IzY](https://openreview.net/forum?id=8pC5fd3IzY)  
 **Code**: [https://github.com/lambertae/drifting](https://github.com/lambertae/drifting)  
 **Area**: Learning Theory  
-**Keywords**: drifting models, generative modeling, conservative vector fields, sharp kernel density estimation, log-KDE loss
+**Keywords**: drifting models, generative modeling, conservative vector fields, sharp kernel density estimation, log-KDE loss  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/](https://en.papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/)  
 
 ## TL;DR
 This paper demonstrates that the vector-valued drift fields in drifting generative models are generally non-conservative due to an order mismatch in local density normalization, and shows that substituting the sharp kernel restores full conservatism as a score-difference flow optimized via a simple scalar log-KDE loss.

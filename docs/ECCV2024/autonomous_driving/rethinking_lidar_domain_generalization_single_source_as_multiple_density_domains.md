@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfd99898f5d43957
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking LiDAR Domain Generalization: Single Source as Multiple Density Domains
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.12098](https://arxiv.org/abs/2312.12098)  
 **Code**: Yes ([https://github.com/dgist-cvlab/MultiDensityDG](https://github.com/dgist-cvlab/MultiDensityDG))  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR semantic segmentation, domain generalization, point cloud density, feature embedding, data augmentation
+**Keywords**: LiDAR semantic segmentation, domain generalization, point cloud density, feature embedding, data augmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/)  
 
 ## TL;DR
 

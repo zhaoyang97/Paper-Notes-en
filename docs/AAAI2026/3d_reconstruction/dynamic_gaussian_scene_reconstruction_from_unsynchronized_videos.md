@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33358f8c83252c22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Gaussian Scene Reconstruction from Unsynchronized Videos
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.11175](https://arxiv.org/abs/2511.11175)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, temporal alignment, dynamic scene reconstruction, multi-view videos, unsynchronized cameras
+**Keywords**: 4D Gaussian Splatting, temporal alignment, dynamic scene reconstruction, multi-view videos, unsynchronized cameras  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/](https://en.papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/)  
 
 ## TL;DR
 Proposes a coarse-to-fine temporal alignment module that can be plugged into existing 4D Gaussian Splatting frameworks. It addresses the degradation of dynamic scene reconstruction quality caused by temporal desynchronization in multi-view videos, significantly improving PSNR/SSIM/LPIPS of multiple baseline methods on the DyNeRF dataset.

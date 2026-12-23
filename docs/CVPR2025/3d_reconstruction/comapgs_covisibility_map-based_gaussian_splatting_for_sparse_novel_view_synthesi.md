@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d5c4863c56e2342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/comapgs_covisibility_map-based_gaussian_splatting_for_sparse_novel_view_synthesi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/comapgs_covisibility_map-based_gaussian_splatting_for_sparse_novel_view_synthesi/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMapGS: Covisibility Map-based Gaussian Splatting for Sparse Novel View Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20998](https://arxiv.org/abs/2503.20998)  
 **Code**: [youngkyoonjang.github.io/projects/comapgs](https://youngkyoonjang.github.io/projects/comapgs)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse View Synthesis, 3D Gaussian Splatting, Covisibility Map, Point Cloud Enhancement, Uncertainty-aware
+**Keywords**: Sparse View Synthesis, 3D Gaussian Splatting, Covisibility Map, Point Cloud Enhancement, Uncertainty-aware  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/comapgs_covisibility_map-based_gaussian_splatting_for_sparse_novel_view_synthesi/](https://en.papernotes.org/CVPR2025/3d_reconstruction/comapgs_covisibility_map-based_gaussian_splatting_for_sparse_novel_view_synthesi/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5d98b6ede800d7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bézier Splatting for Fast and Differentiable Vector Graphics Rendering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.16424](https://arxiv.org/abs/2503.16424)  
 **Code**: [https://xiliu8006.github.io/Bezier_splatting_project](https://xiliu8006.github.io/Bezier_splatting_project)  
 **Area**: Vector Graphics Rendering
-**Keywords**: Differentiable Rendering, Bézier Curves, Gaussian Splatting, Vectorization, Image Optimization
+**Keywords**: Differentiable Rendering, Bézier Curves, Gaussian Splatting, Vectorization, Image Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/](https://en.papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/)  
 
 ## TL;DR
 Bézier Splatting integrates the Gaussian Splatting framework with Bézier curves by uniformly sampling 2D Gaussian points along each curve and rendering via α-blending to achieve differentiable vector graphics. The method achieves 30× forward and 150× backward speedups over DiffVG while maintaining or surpassing the image quality of methods such as LIVE.

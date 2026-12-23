@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2f0798dddac5aca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/semantic_alignment_and_reinforcement_for_data-free_quantization_of_vision_transf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/semantic_alignment_and_reinforcement_for_data-free_quantization_of_vision_transf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Alignment and Reinforcement for Data-Free Quantization of Vision Transformers
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.16553](https://arxiv.org/abs/2412.16553)  
 **Code**: [https://github.com/zysxmu/SARDFQ](https://github.com/zysxmu/SARDFQ)  
 **Area**: Safety  
-**Keywords**: Data-free quantization, Vision Transformer, attention prior alignment, multi-semantic reinforcement, synthetic images
+**Keywords**: Data-free quantization, Vision Transformer, attention prior alignment, multi-semantic reinforcement, synthetic images  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/semantic_alignment_and_reinforcement_for_data-free_quantization_of_vision_transf/](https://en.papernotes.org/ICCV2025/llm_safety/semantic_alignment_and_reinforcement_for_data-free_quantization_of_vision_transf/)  
 
 ## TL;DR
 

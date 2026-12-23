@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a03b3aae2216b0e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/fresa_feedforward_reconstruction_of_personalized_skinned_avatars_from_few_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/fresa_feedforward_reconstruction_of_personalized_skinned_avatars_from_few_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # FRESA: Feedforward Reconstruction of Personalized Skinned Avatars from Few Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19207](https://arxiv.org/abs/2503.19207)  
 **Code**: [https://github.com/rongakowang/FRESA](https://github.com/rongakowang/FRESA)  
 **Area**: Human Understanding  
-**Keywords**: Avatar Reconstruction, Feedforward Inference, Personalized Skinning, Linear Blend Skinning, Animatable
+**Keywords**: Avatar Reconstruction, Feedforward Inference, Personalized Skinning, Linear Blend Skinning, Animatable  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/fresa_feedforward_reconstruction_of_personalized_skinned_avatars_from_few_images/](https://en.papernotes.org/CVPR2025/human_understanding/fresa_feedforward_reconstruction_of_personalized_skinned_avatars_from_few_images/)  
 
 ## TL;DR
 

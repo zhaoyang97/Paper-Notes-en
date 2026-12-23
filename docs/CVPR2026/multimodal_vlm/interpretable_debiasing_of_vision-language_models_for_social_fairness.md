@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fd7eb4e7a11e119
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Debiasing of Vision-Language Models for Social Fairness
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.24014](https://arxiv.org/abs/2602.24014)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: VLM debiasing, social fairness, Sparse Autoencoders (SAE), interpretability, neuron modulation
+**Keywords**: VLM debiasing, social fairness, Sparse Autoencoders (SAE), interpretability, neuron modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/](https://en.papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/)  
 
 ## TL;DR
 DeBiasLens is proposed to locate "social neurons" encoding social attributes by training Sparse Autoencoders (SAEs) on VLM encoders, then selectively deactivating these neurons during inference to mitigate bias. It reduces Max Skew by 9-16% on CLIP and gender bias ratios by 40-50% on InternVL2 while maintaining general performance.

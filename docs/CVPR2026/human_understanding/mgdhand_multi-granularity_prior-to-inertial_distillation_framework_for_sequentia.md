@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82877712a5c9d0ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mgdhand_multi-granularity_prior-to-inertial_distillation_framework_for_sequentia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mgdhand_multi-granularity_prior-to-inertial_distillation_framework_for_sequentia/) for clean math rendering, diagrams, and cross-venue search.
+
 # MGDHand: Multi-Granularity Prior-to-Inertial Distillation Framework for Sequential 3D Hand Pose Estimation from Sparse IMUs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MGDHand_Multi-Granularity_Prior-to-Inertial_Distillation_Framework_for_Sequential_3D_Hand_Pose_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Human Understanding / 3D Hand Pose Estimation  
-**Keywords**: Sparse IMU, Hand Pose Estimation, Knowledge Distillation, MANO, Multi-granularity Decoupling
+**Keywords**: Sparse IMU, Hand Pose Estimation, Knowledge Distillation, MANO, Multi-granularity Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mgdhand_multi-granularity_prior-to-inertial_distillation_framework_for_sequentia/](https://en.papernotes.org/CVPR2026/human_understanding/mgdhand_multi-granularity_prior-to-inertial_distillation_framework_for_sequentia/)  
 
 ## TL;DR
 To address the highly ill-posed problem of directly regressing dense hand poses from sparse IMUs due to the semantic gap, MGDHand pre-trains a MANO-IMU fusion teacher to encode priors into three categories: static shape, dynamic pose, and temporal motion. It then employs multi-granularity decoupled distillation (SSD/DPD/TMD) to transfer these priors to an IMU-only student in their respective semantic domains. On the VIHand dataset, this reduces MPJPE by 40.7% compared to a student without distillation.

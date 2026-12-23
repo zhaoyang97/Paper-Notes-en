@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c870efb86f43e2a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/glance_and_focus_reinforcement_for_pan-cancer_screening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/glance_and_focus_reinforcement_for_pan-cancer_screening/) for clean math rendering, diagrams, and cross-venue search.
+
 # Glance and Focus Reinforcement for Pan-cancer Screening
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19103](https://arxiv.org/abs/2601.19103)  
 **Code**: [GitHub](https://github.com/Luffy03/GF-Screen)  
 **Area**: Medical Imaging/Pan-cancer Screening  
-**Keywords**: Pan-cancer Screening, Reinforcement Learning, GRPO, CT Segmentation, Foreground-Background Imbalance
+**Keywords**: Pan-cancer Screening, Reinforcement Learning, GRPO, CT Segmentation, Foreground-Background Imbalance  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/glance_and_focus_reinforcement_for_pan-cancer_screening/](https://en.papernotes.org/ICLR2026/medical_imaging/glance_and_focus_reinforcement_for_pan-cancer_screening/)  
 
 ## TL;DR
 

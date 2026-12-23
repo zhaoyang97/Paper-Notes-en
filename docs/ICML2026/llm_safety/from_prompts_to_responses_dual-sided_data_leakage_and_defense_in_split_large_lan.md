@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55568cc8b406b2bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Prompts to Responses: Dual-Sided Data Leakage and Defense in Split Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.14210](https://arxiv.org/abs/2606.14210)  
 **Code**: https://github.com/FLAIR-THU/VFLAIR-LLM  
 **Area**: Safety  
-**Keywords**: Split Learning, Model Inversion Attack, Privacy Protection, Mutual Information Regularization, Large Language Models
+**Keywords**: Split Learning, Model Inversion Attack, Privacy Protection, Mutual Information Regularization, Large Language Models  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/](https://en.papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/)  
 
 ## TL;DR
 In "Split Large Language Models (Split-LLM)," private data is leaked from **both ends**—the model head and the model tail. This paper proposes the PIDI attack, which uses dual-sided initialization and patched inversion to reconstruct user input prompts and model-generated responses with high fidelity. Simultaneously, it proposes the ADMI defense, which utilizes adapter local warm-up and mutual information regularization to suppress attack success rates at both ends to near zero with almost no task performance degradation.

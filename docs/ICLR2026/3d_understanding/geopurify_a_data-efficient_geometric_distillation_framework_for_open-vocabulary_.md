@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e2a779e0f091189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/geopurify_a_data-efficient_geometric_distillation_framework_for_open-vocabulary_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/geopurify_a_data-efficient_geometric_distillation_framework_for_open-vocabulary_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoPurify: A Data-Efficient Geometric Distillation Framework for Open-Vocabulary 3D Segmentation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.02186](https://arxiv.org/abs/2510.02186)  
 **Code**: [Yes](https://github.com/tj12323/GeoPurify)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-vocabulary 3D segmentation, Knowledge distillation, Geometric prior, VLM feature purification, Data-efficient
+**Keywords**: Open-vocabulary 3D segmentation, Knowledge distillation, Geometric prior, VLM feature purification, Data-efficient  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/geopurify_a_data-efficient_geometric_distillation_framework_for_open-vocabulary_/](https://en.papernotes.org/ICLR2026/3d_understanding/geopurify_a_data-efficient_geometric_distillation_framework_for_open-vocabulary_/)  
 
 ## TL;DR
 

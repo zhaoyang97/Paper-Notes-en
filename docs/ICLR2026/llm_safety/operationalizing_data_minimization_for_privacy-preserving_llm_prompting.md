@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71b0d8ca0cffe784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Operationalizing Data Minimization for Privacy-Preserving LLM Prompting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rpcnvW33EG](https://openreview.net/forum?id=rpcnvW33EG)  
 **Code**: TBD  
 **Area**: LLM Security / Privacy Protection  
-**Keywords**: Data Minimization, Privacy Protection, Prompt Sanitization, Tree Search, LLM-as-a-Judge
+**Keywords**: Data Minimization, Privacy Protection, Prompt Sanitization, Tree Search, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/](https://en.papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/)  
 
 ## TL;DR
 This paper formalizes the "data minimization" principle in the privacy domain as an optimization problem—finding the strongest sanitization scheme of "RETAIN/ABSTRACT/REDACT" for each sensitive segment without losing task utility. It solves for this oracle using a "freeze-then-search" priority queue tree search algorithm guided by a privacy comparator. The study reveals that stronger frontier models can tolerate more aggressive sanitization (GPT-5 can redact 85.7%, while Qwen2.5-0.5B only 19.3%), yet models consistently lean toward "abstraction" and overshare when predicting minimization schemes themselves.

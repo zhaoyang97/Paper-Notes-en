@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a81f97303d2d4f34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/mergetune_continued_fine-tuning_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/mergetune_continued_fine-tuning_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MergeTune: Continued Fine-Tuning of Vision-Language Models
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: a81f97303d2d4f34
 **Code**: https://github.com/Surrey-UP-Lab/MERGETUNE  
 **Area**: Multimodal VLM  
 **Keywords**: VLM Continued Fine-Tuning, CLIP Adaptation, Model Merging, Linear Mode Connectivity, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/mergetune_continued_fine-tuning_of_vision-language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/mergetune_continued_fine-tuning_of_vision-language_models/)  
 
 ## TL;DR
 

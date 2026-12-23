@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06621b7d8828d5d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Training Large Language Models for Long-Horizon Tasks: An Empirical Study of Horizon Length
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02572](https://arxiv.org/abs/2605.02572)  
 **Code**: Not disclosed  
 **Area**: LLM Agent / Reinforcement Learning / Long-Horizon  
-**Keywords**: horizon reduction, REINFORCE, macro action, subgoal, horizon generalization
+**Keywords**: horizon reduction, REINFORCE, macro action, subgoal, horizon generalization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/](https://en.papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/)  
 
 ## TL;DR
 Using a set of carefully controlled Sudoku/Rush Hour tasks where "reasoning difficulty remains constant while only the horizon length varies," this paper systematically proves that **task horizon itself is an independent root cause for LLM agent RL training collapse**. The authors propose two horizon-reduction mechanisms—macro actions and subgoal decomposition—which not only stabilize training but also enable strong zero-shot generalization across longer horizons (horizon generalization).

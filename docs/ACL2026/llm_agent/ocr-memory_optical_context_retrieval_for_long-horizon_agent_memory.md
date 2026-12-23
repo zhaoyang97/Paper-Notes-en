@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1dcd5da7f63e52dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/ocr-memory_optical_context_retrieval_for_long-horizon_agent_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/ocr-memory_optical_context_retrieval_for_long-horizon_agent_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # OCR-Memory: Optical Context Retrieval for Long-Horizon Agent Memory
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 1dcd5da7f63e52dd
 **Code**: Not disclosed (No link provided in paper)  
 **Area**: LLM Agent / Long-term Memory  
 **Keywords**: Optical Context Compression, Agent Memory, Visual Retrieval, Long Context, Set-of-Mark  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/ocr-memory_optical_context_retrieval_for_long-horizon_agent_memory/](https://en.papernotes.org/ACL2026/llm_agent/ocr-memory_optical_context_retrieval_for_long-horizon_agent_memory/)  
 
 ## TL;DR
 OCR-Memory renders long-horizon agent interaction trajectories into images with numbered anchors, allowing a fine-tuned OCR retriever to first localize relevant segments in visual space and then retrieve original text by index. This approach maintains complete history under strict context budgets and improves long-horizon task performance on Mind2Web and AppWorld.

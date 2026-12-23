@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: efa4065e3eadf584
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/addressing_divergent_representations_causal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/addressing_divergent_representations_causal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Divergent Representations from Causal Interventions on Neural Networks
 
 **Conference**: ICLR 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: efa4065e3eadf584
 **Code**: [GitHub](https://github.com/grantsrb/rep_divergence)  
 **Area**: Others  
 **Keywords**: causal intervention, mechanistic interpretability, representational divergence, Counterfactual Latent loss, DAS  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/addressing_divergent_representations_causal/](https://en.papernotes.org/ICLR2026/interpretability/addressing_divergent_representations_causal/)  
 
 ## TL;DR
 

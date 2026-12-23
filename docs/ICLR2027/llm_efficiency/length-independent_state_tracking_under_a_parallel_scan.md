@@ -15,6 +15,9 @@ content_hash: 6e5e6a7f617c6591
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Length-Independent State Tracking Under a Parallel Scan
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=U4SXtm1SBf](https://openreview.net/forum?id=U4SXtm1SBf)  
 **Code**: [https://julienbrandoit.github.io/length-independent-state-tracking/](https://julienbrandoit.github.io/length-independent-state-tracking/)  
 **Area**: LLM Efficiency  
-**Keywords**: state tracking, parallel scan, finite precision, Neural Finite-State Machine, linear RNN
+**Keywords**: state tracking, parallel scan, finite precision, Neural Finite-State Machine, linear RNN  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/](https://en.papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/)  
 
 ## TL;DR
 This paper proves that under finite-precision perturbations, affine recurrences (SSMs, linear attention, gated linear RNNs) can realize at most definite automata with length independence, and introduces the Neural Finite-State Machine (NFSM), a nonaffine parallel-scan recurrence over discrete transition tables that achieves certified zero-error tracking across algebraic groups, monoids, and textual benchmarks.

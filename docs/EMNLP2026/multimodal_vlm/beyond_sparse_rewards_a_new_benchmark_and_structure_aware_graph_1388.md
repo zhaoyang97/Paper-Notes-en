@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 124d54d752f206ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/beyond_sparse_rewards_a_new_benchmark_and_structure_aware_graph_1388/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/beyond_sparse_rewards_a_new_benchmark_and_structure_aware_graph_1388/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Sparse Rewards: A New Benchmark and Structure-Aware Graph Alignment for Micro-Drama Understanding
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1388/)  
 **Code**: [https://github.com/qyx1121/MDrama_SAGA](https://github.com/qyx1121/MDrama_SAGA)  
 **Area**: Multimodal VLM  
-**Keywords**: micro-drama understanding, reinforcement learning, graph matching reward, structure-aware graph alignment, temporal causal reasoning
+**Keywords**: micro-drama understanding, reinforcement learning, graph matching reward, structure-aware graph alignment, temporal causal reasoning  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/beyond_sparse_rewards_a_new_benchmark_and_structure_aware_graph_1388/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/beyond_sparse_rewards_a_new_benchmark_and_structure_aware_graph_1388/)  
 
 ## TL;DR
 Addressing character identity confusion and temporal hallucinations caused by sparse rewards in hyper-dense micro-dramas, this paper introduces M-Drama—the first large-scale bilingual benchmark spanning 35K+ instances—and proposes SAGA, a structure-aware graph alignment reward that decouples semantic triplet matching and transitive closure temporal order over narrative graphs, substantially outperforming vanilla DAPO and SFT baselines on Qwen3-VL-8B.

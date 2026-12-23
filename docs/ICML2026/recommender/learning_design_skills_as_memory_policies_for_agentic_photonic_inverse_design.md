@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5487b8b1607ac071
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Design Skills as Memory Policies for Agentic Photonic Inverse Design
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 5487b8b1607ac071
 **Code**: To be confirmed  
 **Area**: LLM Agent / Memory Augmentation / AI for Physics  
 **Keywords**: Memory Policy, Skill Library, PPO, Photonic Crystal Fiber (PCF), Simulator-in-the-Loop  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/](https://en.papernotes.org/ICML2026/recommender/learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/)  
 
 ## TL;DR
 SkillPCF reformulates the inverse design of Photonic Crystal Fibers (PCF) as a "memory policy learning" problem. A PPO-trained controller selects Top-K memory operations from an evolvable skill library for each trajectory span. An executor implements these in trajectory memory, while MEEP electromagnetic simulation rewards simultaneously optimize both the controller and the skill library. This approach achieves a superior trade-off between design success rate and simulation budget compared to multiple LLM backends and classical optimization baselines.

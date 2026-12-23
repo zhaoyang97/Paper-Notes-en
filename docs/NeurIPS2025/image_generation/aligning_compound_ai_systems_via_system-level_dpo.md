@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6bd2240fc1e5695
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Compound AI Systems via System-level DPO
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.17721](https://arxiv.org/abs/2502.17721)  
 **Code**: [GitHub](https://github.com/xwx84768/SysDPO/)  
 **Area**: Image Generation
-**Keywords**: compound AI system, DPO, system alignment, DAG, multi-component optimization
+**Keywords**: compound AI system, DPO, system alignment, DAG, multi-component optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/](https://en.papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/)  
 
 ## TL;DR
 This paper models compound AI systems as DAGs and proposes the SysDPO framework, which extends DPO to joint multi-component alignment. By leveraging DAG decomposition, system-level preferences are transformed into an end-to-end optimizable loss function. The authors provide theoretical guarantees of $\beta$-perfect alignment and demonstrate substantial improvements in collaborative quality on both LLM+diffusion model and LLM+LLM systems.

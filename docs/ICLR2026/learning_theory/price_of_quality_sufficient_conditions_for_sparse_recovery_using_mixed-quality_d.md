@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 313fc85b278d7c61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Price of Quality: Sufficient Conditions for Sparse Recovery using Mixed-Quality Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1PIfB5w05x](https://openreview.net/forum?id=1PIfB5w05x)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / High-dimensional Statistics / Compressed Sensing  
-**Keywords**: Sparse Recovery, Mixed-Quality Data, Heteroscedastic Noise, LASSO, Information-Theoretic Threshold
+**Keywords**: Sparse Recovery, Mixed-Quality Data, Heteroscedastic Noise, LASSO, Information-Theoretic Threshold  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/](https://en.papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/)  
 
 ## TL;DR
 This work investigates the sufficient conditions for the sample size required for sparse signal support recovery when observations originate from two heteroscedastic noise sources ("small amount of high-quality + large amount of low-quality" data). It proposes a quantitative metric, "Price of Quality" $\gamma$ (representing how many low-quality samples a single high-quality sample is worth), and reveals a counter-intuitive contrast: information-theoretic thresholds change sensitively with the data quality structure, whereas the LASSO algorithmic threshold depends only on the average noise and is surprisingly robust to data heterogeneity.

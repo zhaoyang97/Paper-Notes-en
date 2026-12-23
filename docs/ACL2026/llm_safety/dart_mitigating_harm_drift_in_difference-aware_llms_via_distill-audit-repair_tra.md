@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eb358f8b854c2045
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # DART: Mitigating Harm Drift in Difference-Aware LLMs via Distill-Audit-Repair Training
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: eb358f8b854c2045
 **Code**: [GitHub](https://github.com/dart-framework)  
 **Area**: Medical Imaging  
 **Keywords**: Difference-aware, harm drift, distill-audit-repair, safety alignment, over-refusal  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/](https://en.papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/)  
 
 ## TL;DR
 DART identifies and addresses the "harm drift" problem—where fine-tuning LLMs to improve difference-aware classification accuracy (e.g., identifying legitimate demographic differences) causes generated explanations to become more harmful. Through a three-stage Distill-Audit-Repair pipeline, DART improves Llama-3-8B accuracy from 39.0% to 68.8% while reducing harm drift cases by 72.6%.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 072f5e478a197091
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/) for clean math rendering, diagrams, and cross-venue search.
+
 # RECODE-H: A Benchmark for Research Code Development with Interactive Human Feedback
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 072f5e478a197091
 **Code**: The paper promises open-sourcing (the benchmark and code are noted to be publicized, though no fixed address is provided yet)  
 **Area**: Code Intelligence / Benchmark  
 **Keywords**: Research code generation, interactive human feedback, multi-turn code refinement, differential testing, LLM Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/](https://en.papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/)  
 
 ## TL;DR
 RECODE-H transforms "research code generation" from a one-shot task into multi-turn human-computer collaboration: it features 102 repository-level tasks from real top-tier conference papers and official repositories, equipped with unit tests and a five-level feedback hierarchy. Using ReCodeAgent (multi-turn ReAct + memory compression) as a strong baseline, the study systematically quantifies how "finer feedback leads to more accurate LLM corrections"—the Recall of GPT-5 increases from 29.4% without feedback to 71.6% with the strongest feedback.

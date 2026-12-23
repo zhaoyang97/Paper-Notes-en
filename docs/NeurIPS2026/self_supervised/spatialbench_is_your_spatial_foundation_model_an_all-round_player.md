@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 5f8b9e1a2c3d4e5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialBench: Is Your Spatial Foundation Model an All-Round Player
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 5f8b9e1a2c3d4e5f
 **OpenReview**: [https://openreview.net/forum?id=5Fvw97JTqm](https://openreview.net/forum?id=5Fvw97JTqm)  
 **Code**: [https://github.com/Ropedia/SpatialBench](https://github.com/Ropedia/SpatialBench)  
 **Area**: 3D Vision  
-**Keywords**: Spatial Foundation Models, 3D Geometry Reconstruction, Deterministic Multi-Density Benchmark, Embodied Domain Generalization, DA-Next
+**Keywords**: Spatial Foundation Models, 3D Geometry Reconstruction, Deterministic Multi-Density Benchmark, Embodied Domain Generalization, DA-Next  
+**Web**: [https://en.papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/](https://en.papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/)  
 
 ## TL;DR
 Addressing fragmented evaluation protocols and severe embodied out-of-distribution blind spots in spatial foundation models, this paper introduces SpatialBench—the first benchmark spanning 6 paradigms and 41 model variants across 19 datasets under deterministic multi-density sampling—reveals fundamental accuracy-scalability trade-offs, and presents the 5.5M-frame DA-Next-5M dataset alongside the DA-Next baseline.

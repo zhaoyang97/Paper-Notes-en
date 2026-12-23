@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c5fe1c0d168e632
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightSplat: Fast and Memory-Efficient Open-Vocabulary 3D Scene Understanding in Five Seconds
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24146](https://arxiv.org/abs/2603.24146)  
 **Code**: [Project Page](https://vision3d-lab.github.io/lightsplat/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-Vocabulary 3D Scene Understanding, 3D Gaussian Splatting, Semantic Index Injection, Training-free Framework, Clustering Inference
+**Keywords**: Open-Vocabulary 3D Scene Understanding, 3D Gaussian Splatting, Semantic Index Injection, Training-free Framework, Clustering Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/](https://en.papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 263b7dfcf1c53e11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dpar_dynamic_patchification_for_efficient_autoregressive_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dpar_dynamic_patchification_for_efficient_autoregressive_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPAR: Dynamic Patchification for Efficient Autoregressive Visual Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 263b7dfcf1c53e11
 **Code**: https://github.com/dsrivastavv/DPAR  
 **Area**: Image Generation  
 **Keywords**: Autoregressive Image Generation, Dynamic Patchification, Entropy-guided Token Merging, Efficient Transformer, VQ-VAE  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dpar_dynamic_patchification_for_efficient_autoregressive_visual_generation/](https://en.papernotes.org/CVPR2026/image_generation/dpar_dynamic_patchification_for_efficient_autoregressive_visual_generation/)  
 
 ## TL;DR
 DPAR utilizes a lightweight entropy model to compute the "next-token prediction entropy" for each image token. Adjacent tokens in low-information regions (e.g., sky, walls) are dynamically merged into variable-length patches, while high-information regions maintain token-level granularity. This allows the decoder-only autoregressive Transformer to perform next-patch prediction on a "reduced number of patches," decreasing token counts by 1.81×/2.06× and training FLOPs by up to 40.4% on ImageNet 256/384, while simultaneously improving FID by up to 29.6%.

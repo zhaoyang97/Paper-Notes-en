@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90f2f4891cacee51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/accelerating_benchmarking_of_functional_connectivity_modeling_via_structure-awar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/accelerating_benchmarking_of_functional_connectivity_modeling_via_structure-awar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Benchmarking of Functional Connectivity Modeling via Structure-aware Core-set Selection
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0RYazbfSzW](https://openreview.net/forum?id=0RYazbfSzW)  
 **Code**: https://github.com/lzhan94swu/SCLCS  
 **Area**: Medical Imaging / Brain Functional Connectivity / fMRI  
-**Keywords**: Functional Connectivity, Core-set Selection, Benchmarking Acceleration, Self-supervised, Attention Structure
+**Keywords**: Functional Connectivity, Core-set Selection, Benchmarking Acceleration, Self-supervised, Attention Structure  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/accelerating_benchmarking_of_functional_connectivity_modeling_via_structure-awar/](https://en.papernotes.org/ICLR2026/medical_imaging/accelerating_benchmarking_of_functional_connectivity_modeling_via_structure-awar/)  
 
 ## TL;DR
 To make the expensive task of "comparing hundreds of functional connectivity (FC) modeling operators on large-scale fMRI data" affordable, this paper reformulates benchmarking as a "rank-preserving subset selection" problem. It proposes a self-supervised framework, SCLCS, which learns the connectivity structure of each sample using an adaptive Transformer, identifies stable "prototype" samples using the Structure Perturbation Score (SPS), and supplements diversity via density-equalized sampling. Using only 10% of the data, it maintains the true ranking of 130 FC operators from the full set, achieving a ranking consistency (nDCG@k) up to 23.2% higher than previous state-of-the-art core-set methods.

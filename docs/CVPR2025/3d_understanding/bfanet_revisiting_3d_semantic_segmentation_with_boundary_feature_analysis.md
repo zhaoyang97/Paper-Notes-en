@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1b2f485816a8425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # BFANet: Revisiting 3D Semantic Segmentation with Boundary Feature Analysis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12539](https://arxiv.org/abs/2503.12539)  
 **Code**: [https://github.com/weiguangzhao/BFANet](https://github.com/weiguangzhao/BFANet)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Semantic Segmentation, Boundary Feature Analysis, Octree, Attention Mechanism, Segmentation Error Classification
+**Keywords**: 3D Semantic Segmentation, Boundary Feature Analysis, Octree, Attention Mechanism, Segmentation Error Classification  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/](https://en.papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/)  
 
 ## TL;DR
 Revisiting 3D semantic segmentation from the perspective of error analysis, this study classifies segmentation errors into four categories (region classification, displacement, merge, and false response) and designs corresponding evaluation metrics. It proposes BFANet, which enhances boundary awareness through a boundary-semantic decoupling module and real-time boundary pseudo-label computation, achieving 36.0 mIoU on the ScanNet200 test set (the highest score without utilizing auxiliary data during training).

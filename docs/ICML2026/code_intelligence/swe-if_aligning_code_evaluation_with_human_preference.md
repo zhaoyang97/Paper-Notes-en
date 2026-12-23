@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4dadb831ee4c16c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE-IF: Aligning Code Evaluation with Human Preference
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.07315](https://arxiv.org/abs/2510.07315)  
 **Code**: See paper (Google DeepMind / UIUC)  
 **Area**: Code Intelligence / Code Evaluation Benchmarks / Instruction Following  
-**Keywords**: Verifiable instructions, vibe coding, instruction following, code evaluation, alignment with human preferences
+**Keywords**: Verifiable instructions, vibe coding, instruction following, code evaluation, alignment with human preferences  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/](https://en.papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/)  
 
 ## TL;DR
 Addressing the issue where "code evaluation only focuses on the functional correctness of pass@k but is disconnected from real user preferences," this paper proposes VERICODE (a taxonomy of 30 verifiable code instructions with deterministic verifiers) and the SWE-IF testbed. By evaluating functional correctness alongside "instruction following" across 31 LLMs, the study finds that a composite score of functional correctness and instruction following aligns most closely with human preferences, with instruction following serving as the true differentiator between high-end models.

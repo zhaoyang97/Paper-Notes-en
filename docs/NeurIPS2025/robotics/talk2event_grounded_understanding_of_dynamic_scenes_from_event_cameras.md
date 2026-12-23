@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9ef34f976dec6cb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/talk2event_grounded_understanding_of_dynamic_scenes_from_event_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/talk2event_grounded_understanding_of_dynamic_scenes_from_event_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Talk2Event: Grounded Understanding of Dynamic Scenes from Event Cameras
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.17664](https://arxiv.org/abs/2507.17664)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: event camera, visual grounding, multimodal, mixture of experts, autonomous driving, benchmark
+**Keywords**: event camera, visual grounding, multimodal, mixture of experts, autonomous driving, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/talk2event_grounded_understanding_of_dynamic_scenes_from_event_cameras/](https://en.papernotes.org/NeurIPS2025/robotics/talk2event_grounded_understanding_of_dynamic_scenes_from_event_cameras/)  
 
 ## TL;DR
 Talk2Event introduces the first large-scale visual grounding benchmark for event cameras (30,690 annotated referring expressions across four grounding attribute types), and proposes the EventRefer framework, which employs a Mixture of Event-Attribute Experts (MoEE) to dynamically fuse appearance, status, viewer-relation, and inter-object-relation features. EventRefer surpasses existing methods across all three evaluation settings: event-only, frame-only, and fusion.

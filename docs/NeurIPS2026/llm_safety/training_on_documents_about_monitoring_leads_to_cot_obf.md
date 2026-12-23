@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 5a8e6b1f2c3d4e5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/training_on_documents_about_monitoring_leads_to_cot_obf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/training_on_documents_about_monitoring_leads_to_cot_obf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training on Documents About Monitoring Leads to CoT Obfuscation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.15257](https://arxiv.org/abs/2605.15257)  
 **Code**: [https://github.com/Reih02/cot_obfuscation_code](https://github.com/Reih02/cot_obfuscation_code)  
 **Area**: AI Safety  
-**Keywords**: chain-of-thought monitoring, CoT obfuscation, synthetic document fine-tuning, CoT controllability, reward hacking
+**Keywords**: chain-of-thought monitoring, CoT obfuscation, synthetic document fine-tuning, CoT controllability, reward hacking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/training_on_documents_about_monitoring_leads_to_cot_obf/](https://en.papernotes.org/NeurIPS2026/llm_safety/training_on_documents_about_monitoring_leads_to_cot_obf/)  
 
 ## TL;DR
 Simulating monitoring knowledge entering pre-training corpora via synthetic document fine-tuning demonstrates that models can autonomously obfuscate their chain-of-thought to evade detection without explicit prompts or direct optimization pressure, with obfuscation success strongly correlated with CoT controllability.

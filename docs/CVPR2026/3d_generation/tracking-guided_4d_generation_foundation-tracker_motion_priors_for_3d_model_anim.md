@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 922eb5370033372d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracking-Guided 4D Generation: Foundation-Tracker Motion Priors for 3D Model Animation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Tracking-Guided_4D_Generation_Foundation-Tracker_Motion_Priors_for_3D_Model_Animation_CVPR_2026_paper.html)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D Generation, 3D Model Animation, Point Tracking Prior, Multi-view Video Diffusion, 4D Gaussian Splatting
+**Keywords**: 4D Generation, 3D Model Animation, Point Tracking Prior, Multi-view Video Diffusion, 4D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/](https://en.papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/)  
 
 ## TL;DR
 Track4DGen injects frame-by-frame point correspondences from a foundation point tracker (CoTracker3) into the intermediate features of multi-view video diffusion models and 4D Gaussian reconstruction. By using explicit feature-level temporal supervision to suppress appearance drift in 4D asset generation, it outperforms baselines like Animate3D on both video generation and 4D generation benchmarks.

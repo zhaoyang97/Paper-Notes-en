@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a46ef8ee9f2ed857
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/universal_3d_shape_matching_via_coarse-to-fine_language_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/universal_3d_shape_matching_via_coarse-to-fine_language_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal 3D Shape Matching via Coarse-to-Fine Language Guidance
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a46ef8ee9f2ed857
 **Code**: None  
 **Area**: Segmentation  
 **Keywords**: 3D Shape Matching, Functional Maps, Language Guidance, Contrastive Learning, Cross-Category Correspondence  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/universal_3d_shape_matching_via_coarse-to-fine_language_guidance/](https://en.papernotes.org/CVPR2026/segmentation/universal_3d_shape_matching_via_coarse-to-fine_language_guidance/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91fc5e37d4a0b6d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoSplatting: Towards Geometry Guided Gaussian Splatting for Physically-based Inverse Rendering
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.24204](https://arxiv.org/abs/2410.24204)  
 **Code**: [Project Page](https://pku-vcl-geometry.github.io/GeoSplatting/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Inverse Rendering, 3D Gaussian Splatting, Material Decomposition, Environment Lighting, Mesh-Guided
+**Keywords**: Inverse Rendering, 3D Gaussian Splatting, Material Decomposition, Environment Lighting, Mesh-Guided  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/](https://en.papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/)  
 
 ## TL;DR
 

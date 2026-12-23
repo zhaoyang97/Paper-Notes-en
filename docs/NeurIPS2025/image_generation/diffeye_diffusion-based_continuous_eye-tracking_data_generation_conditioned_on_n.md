@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6386c7ff75608f4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffEye: Diffusion-Based Continuous Eye-Tracking Data Generation Conditioned on Natural Images
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16767](https://arxiv.org/abs/2509.16767)  
 **Code**: Available ([https://diff-eye.github.io/](https://diff-eye.github.io/))  
 **Area**: Image Generation / Diffusion Models / Eye Tracking
-**Keywords**: Diffusion models, eye movement trajectory generation, scanpath prediction, visual attention modeling, corresponding position embedding
+**Keywords**: Diffusion models, eye movement trajectory generation, scanpath prediction, visual attention modeling, corresponding position embedding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/](https://en.papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/)  
 
 ## TL;DR
 

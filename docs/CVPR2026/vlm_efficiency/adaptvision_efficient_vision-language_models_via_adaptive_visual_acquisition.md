@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d651560d55dc69fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/adaptvision_efficient_vision-language_models_via_adaptive_visual_acquisition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/adaptvision_efficient_vision-language_models_via_adaptive_visual_acquisition/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaptVision: Efficient Vision-Language Models via Adaptive Visual Acquisition
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.03794](https://arxiv.org/abs/2512.03794)  
 **Code**: [github.com/adaptvision/adaptvision](https://github.com/adaptvision/adaptvision)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual token compression, Adaptive visual acquisition, Reinforcement learning, Tool calling, Efficient VLM
+**Keywords**: Visual token compression, Adaptive visual acquisition, Reinforcement learning, Tool calling, Efficient VLM  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/adaptvision_efficient_vision-language_models_via_adaptive_visual_acquisition/](https://en.papernotes.org/CVPR2026/vlm_efficiency/adaptvision_efficient_vision-language_models_via_adaptive_visual_acquisition/)  
 
 ## TL;DR
 AdaptVision is proposed to enable VLMs to autonomously determine the minimum number of visual tokens required for each sample through a coarse-to-fine active vision mechanism and reinforcement learning. Combined with Decoupled Turn Policy Optimization (DTPO), it achieves an optimal balance between efficiency and accuracy.

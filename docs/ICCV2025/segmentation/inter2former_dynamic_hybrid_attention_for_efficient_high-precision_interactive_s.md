@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 052b43918cfc1427
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/inter2former_dynamic_hybrid_attention_for_efficient_high-precision_interactive_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/inter2former_dynamic_hybrid_attention_for_efficient_high-precision_interactive_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inter2Former: Dynamic Hybrid Attention for Efficient High-Precision Interactive Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09612](https://arxiv.org/abs/2507.09612)  
 **Code**: [Inter2Former](https://github.com/YouHuang67/inter2former)  
 **Area**: Interactive Segmentation
-**Keywords**: interactive segmentation, high-precision segmentation, hybrid attention, BSQ attention, dynamic computation allocation
+**Keywords**: interactive segmentation, high-precision segmentation, hybrid attention, BSQ attention, dynamic computation allocation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/inter2former_dynamic_hybrid_attention_for_efficient_high-precision_interactive_s/](https://en.papernotes.org/ICCV2025/segmentation/inter2former_dynamic_hybrid_attention_for_efficient_high-precision_interactive_s/)  
 
 ## TL;DR
 

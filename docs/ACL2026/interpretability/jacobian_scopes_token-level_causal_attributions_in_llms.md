@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c34b062e1297424
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jacobian Scopes: Token-Level Causal Attributions in LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.16407](https://arxiv.org/abs/2601.16407)  
 **Code**: https://huggingface.co/spaces/Typony/JacobianScopes (online demo)  
 **Area**: Interpretability / Causal Attribution / LLM Internal Mechanisms  
-**Keywords**: Jacobian, vector-Jacobian product, Fisher Information, Effective Temperature, token attribution
+**Keywords**: Jacobian, vector-Jacobian product, Fisher Information, Effective Temperature, token attribution  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/](https://en.papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/)  
 
 ## TL;DR
 The authors propose Jacobian Scopes—a unified framework that uses the "projection of the Jacobian from input token embeddings to the last-layer hidden state onto a specific vector" as token attribution strength. Accompanied by three scopes (Semantic / Fisher / Temperature) to explain how a "target logit / entire prediction distribution / model confidence" is driven by various input tokens, it requires only one backpropagation. On AOPC metrics, it matches Input×Gradient and significantly outperforms Integrated Gradients.

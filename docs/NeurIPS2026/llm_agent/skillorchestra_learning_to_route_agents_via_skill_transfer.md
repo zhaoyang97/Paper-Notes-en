@@ -13,6 +13,9 @@ tags:
   - "Pareto optimization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillOrchestra: Learning to Route Agents via Skill Transfer
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5B5fOqwuhG](https://openreview.net/forum?id=5B5fOqwuhG)  
 **Code**: [https://github.com/jiayuww/SkillOrchestra](https://github.com/jiayuww/SkillOrchestra)  
 **Area**: LLM Agent  
-**Keywords**: compound AI systems, agent orchestration, model routing, skill transfer, Pareto optimization
+**Keywords**: compound AI systems, agent orchestration, model routing, skill transfer, Pareto optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/](https://en.papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/)  
 
 ## TL;DR
 SkillOrchestra shifts multi-turn agent orchestration away from end-to-end reinforcement learning by discovering and maintaining a reusable Skill Handbook that models fine-grained agent competencies and costs, achieving superior accuracy while cutting training costs by up to 700x and eliminating routing collapse.

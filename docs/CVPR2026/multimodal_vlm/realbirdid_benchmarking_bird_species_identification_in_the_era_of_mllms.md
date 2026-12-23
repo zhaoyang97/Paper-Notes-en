@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5227ae3b287cac8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/realbirdid_benchmarking_bird_species_identification_in_the_era_of_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/realbirdid_benchmarking_bird_species_identification_in_the_era_of_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealBirdID: Benchmarking Bird Species Identification in the Era of MLLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lawrence_RealBirdID_Benchmarking_Bird_Species_Identification_in_the_Era_of_MLLMs_CVPR_2026_paper.html)  
 **Code**: https://github.com/cvl-umass/RealBirdID  
 **Area**: Multimodal VLM  
-**Keywords**: Fine-grained recognition, abstention, bird benchmark, taxonomic hierarchy, MLLM calibration
+**Keywords**: Fine-grained recognition, abstention, bird benchmark, taxonomic hierarchy, MLLM calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/realbirdid_benchmarking_bird_species_identification_in_the_era_of_mllms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/realbirdid_benchmarking_bird_species_identification_in_the_era_of_mllms/)  
 
 ## TL;DR
 RealBirdID is a fine-grained bird identification benchmark focused on "identifying species if possible, and providing reasons if not." By mining $3.4\text{k}$ "unanswerable" images from real iNaturalist disputes (categorized into three abstention reasons: need vocalization / angle or occlusion / poor quality) paired with "answerable" samples from the same genus, the study evaluates models using three metrics. Results show that top-tier MLLMs like GPT-5 and Gemini-2.5 Pro achieve less than $13\%$ species-level accuracy, struggle to distinguish answerable from unanswerable samples, and mostly provide incorrect reasons for abstention.

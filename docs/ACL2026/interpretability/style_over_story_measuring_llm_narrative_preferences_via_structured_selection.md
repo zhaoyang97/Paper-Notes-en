@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27004f1806fac0c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/style_over_story_measuring_llm_narrative_preferences_via_structured_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/style_over_story_measuring_llm_narrative_preferences_via_structured_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Style over Story: Measuring LLM Narrative Preferences via Structured Selection
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.02025](https://arxiv.org/abs/2510.02025)  
 **Code**: None  
 **Area**: Interpretability / Text Generation  
-**Keywords**: Narrative Preferences, LLM Bias, Constrained Selection, Narratology, Style Preference
+**Keywords**: Narrative Preferences, LLM Bias, Constrained Selection, Narratology, Style Preference  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/style_over_story_measuring_llm_narrative_preferences_via_structured_selection/](https://en.papernotes.org/ACL2026/interpretability/style_over_story_measuring_llm_narrative_preferences_via_structured_selection/)  
 
 ## TL;DR
 

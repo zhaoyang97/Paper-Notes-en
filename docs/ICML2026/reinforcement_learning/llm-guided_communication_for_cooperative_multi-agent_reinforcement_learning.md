@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3662a067a66f3bf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Guided Communication for Cooperative Multi-Agent Reinforcement Learning
 
 **Conference**: ICML2026  
 **arXiv**: [2605.18077](https://arxiv.org/abs/2605.18077)  
 **Code**: https://saaangjun.github.io/LMAC/  
 **Area**: Reinforcement Learning  
-**Keywords**: Multi-agent RL, Cooperative Communication, LLM Protocol Design, CTDE, QMIX
+**Keywords**: Multi-agent RL, Cooperative Communication, LLM Protocol Design, CTDE, QMIX  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes LMAC—using LLMs offline to design executable communication protocol code for cooperative MARL. Based on the "state reconstructability" metric, it performs two rounds of feedback iteration (first improving reconstruction accuracy, then reducing cross-agent imbalance). It significantly outperforms communication baselines such as TarMAC/SMS/T2MAC/MASIA on benchmarks like SMAC-Comm, LBF, GRF, and SMACv2, even exceeding the QMIX+State upper bound (where the global state is provided to all agents) in some scenarios.

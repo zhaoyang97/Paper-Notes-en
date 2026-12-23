@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 000272687d12257f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/videogpa_distilling_geometry_priors_for_3d-consistent_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/videogpa_distilling_geometry_priors_for_3d-consistent_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoGPA: Distilling Geometry Priors for 3D-Consistent Video Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.23286](https://arxiv.org/abs/2601.23286)  
 **Code**: https://hongyang-du.github.io/VideoGPA-Website (Project Page)  
 **Area**: Video Generation / Diffusion Model Alignment  
-**Keywords**: Video Diffusion Models, 3D Consistency, Geometric Foundation Models, DPO Preference Alignment, Self-supervised Reward
+**Keywords**: Video Diffusion Models, 3D Consistency, Geometric Foundation Models, DPO Preference Alignment, Self-supervised Reward  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/videogpa_distilling_geometry_priors_for_3d-consistent_video_generation/](https://en.papernotes.org/ICML2026/video_generation/videogpa_distilling_geometry_priors_for_3d-consistent_video_generation/)  
 
 ## TL;DR
 VideoGPA utilizes a Geometric Foundation Model (GFM) to reconstruct generated videos into 3D point clouds and project them back into the original frames. It uses "reprojection error" as a self-supervised geometric consistency reward to automatically construct preference pairs. By applying DPO (fine-tuning ~1% parameters via LoRA with only ~2500 preference samples), it aligns pre-trained video diffusion models to a 3D-consistent manifold, significantly mitigating object deformation and spatial drift without compromising image quality.

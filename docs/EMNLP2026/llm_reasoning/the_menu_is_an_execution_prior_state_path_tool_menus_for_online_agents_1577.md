@@ -15,6 +15,9 @@ date: 2026-11-10
 content_hash: 3fd4ca69de05ec1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents
 
 **Conference**: EMNLP 2026  
@@ -22,6 +25,7 @@ content_hash: 3fd4ca69de05ec1b
 **Code**: [https://github.com/Met2348/State-Path](https://github.com/Met2348/State-Path)  
 **Area**: LLM Reasoning  
 **Keywords**: Tool Learning, State Path, Tool Menu Construction, Execution Prior, Online Agents  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/](https://en.papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/)  
 
 ## TL;DR
 Addressing the failure of relevance-based tool retrieval to supply prerequisite tools or place them before their consumers, State-Path Tool Menu treats the bounded pre-execution menu as an execution prior over state paths, jointly selecting complementary path roles and enforcing producer-first topological ordering to boost online task success on ToolBench from 0.737 to 0.898 with the agent and budget held constant.

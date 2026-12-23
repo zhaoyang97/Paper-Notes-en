@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b42dd020037712c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/lightmem_lightweight_and_efficient_memory-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/lightmem_lightweight_and_efficient_memory-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightMem: Lightweight and Efficient Memory-Augmented Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.18866](https://arxiv.org/abs/2510.18866)  
 **Code**: [GitHub](https://github.com/zjunlp/LightMem)  
 **Area**: Model Compression  
-**Keywords**: LLM memory systems, sensory memory, short-term memory, long-term memory, sleep-time update
+**Keywords**: LLM memory systems, sensory memory, short-term memory, long-term memory, sleep-time update  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/lightmem_lightweight_and_efficient_memory-augmented_generation/](https://en.papernotes.org/ICLR2026/model_compression/lightmem_lightweight_and_efficient_memory-augmented_generation/)  
 
 ## TL;DR
 LightMem is proposed as a three-stage lightweight memory system inspired by the human Atkinson-Shiffrin memory model. Through cognitive sensory memory pre-compression, topic-aware short-term memory integration, and offline sleep-time updates, it achieves up to a 7.7% accuracy improvement on LongMemEval while reducing token consumption by up to 38x.

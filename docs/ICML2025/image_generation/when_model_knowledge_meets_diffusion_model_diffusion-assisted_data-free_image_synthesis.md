@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9cbecbe05497823
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # DDIS: When Model Knowledge Meets Diffusion Model
 
 **Conference**: ICML2025  
 **arXiv**: [2506.15381](https://arxiv.org/abs/2506.15381)  
 **Code**: None  
 **Area**: Diffusion Models / Data-Free Learning  
-**Keywords**: Data-Free Image Synthesis, Diffusion Model, Domain Alignment, Class Alignment Token, Knowledge Distillation
+**Keywords**: Data-Free Image Synthesis, Diffusion Model, Domain Alignment, Class Alignment Token, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/](https://en.papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/)  
 
 ## TL;DR
 This work proposes DDIS, the first data-free image synthesis method that leverages text-to-image (T2I) diffusion models as image priors. By aligning Batch Normalization (BN) layer statistics during diffusion sampling via Domain Alignment Guidance (DAG), and encoding class-specific attributes through a Class Alignment Token (CAT), DDIS significantly outperforms existing DFIS methods on ImageNet-1k and multi-domain PACS.

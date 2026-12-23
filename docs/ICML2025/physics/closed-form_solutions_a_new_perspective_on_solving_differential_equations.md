@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a5f0917a287d9f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closed-form Symbolic Solutions: A New Perspective on Solving Partial Differential Equations
 
 **Conference**: ICML 2025  
 **arXiv**: [2405.14620](https://arxiv.org/abs/2405.14620)  
 **Code**: None  
 **Area**: Reinforcement Learning / Scientific Computing  
-**Keywords**: Symbolic Regression, Partial Differential Equations, Deep Reinforcement Learning, Closed-form Solutions, PINNs
+**Keywords**: Symbolic Regression, Partial Differential Equations, Deep Reinforcement Learning, Closed-form Solutions, PINNs  
+**Web**: [https://en.papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/](https://en.papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/)  
 
 ## TL;DR
 This paper proposes the SymPDE framework, which utilizes deep reinforcement learning to directly search for closed-form symbolic solutions to PDEs, bypassing the issues of insufficient numerical accuracy and poor interpretability of PINNs. It achieves a 90% recovery rate on Poisson and heat equations.

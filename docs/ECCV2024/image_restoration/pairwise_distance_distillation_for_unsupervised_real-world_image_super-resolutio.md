@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8753772b3f965f6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pairwise Distance Distillation for Unsupervised Real-World Image Super-Resolution
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07302](https://arxiv.org/abs/2407.07302)  
 **Code**: Available  
 **Area**: Image Restoration  
-**Keywords**: Real-World Super-Resolution, Unsupervised Learning, Knowledge Distillation, Pairwise Distance, Degradation Adaptation
+**Keywords**: Real-World Super-Resolution, Unsupervised Learning, Knowledge Distillation, Pairwise Distance, Degradation Adaptation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/](https://en.papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/)  
 
 ## TL;DR
 

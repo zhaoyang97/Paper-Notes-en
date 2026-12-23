@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e11e9d5ca69039fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/) for clean math rendering, diagrams, and cross-venue search.
+
 # RecMem: Recurrence-based Memory Consolidation for Efficient and Effective Long-Running LLM Agents
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: e11e9d5ca69039fa
 **Code**: https://github.com/CaiusDai/RecMem  
 **Area**: LLM Agent / Long-term Memory / Memory System  
 **Keywords**: Long-horizon Agent, Memory Consolidation, Recurrence Triggering, Semantic Memory, Cost Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/](https://en.papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/)  
 
 ## TL;DR
 RecMem draws from the "consolidation through repetition" principle in human memory, placing raw interactions into a lightweight subconscious memory first. It only invokes the LLM to generate episodic and semantic memory upon detecting semantic recurrence, thereby reaching or exceeding the QA accuracy of mainstream memory systems on LoCoMo and LongMemEval-S at significantly lower construction token costs.

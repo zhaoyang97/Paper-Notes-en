@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce318f60e2bf4dcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/fostering_the_ecosystem_of_ai_for_social_impact_requires_expanding_and_strengthe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/fostering_the_ecosystem_of_ai_for_social_impact_requires_expanding_and_strengthe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fostering the Ecosystem of AI for Social Impact Requires Expanding and Strengthening Evaluation Standards
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: ce318f60e2bf4dcd
 **Authors**: Bryan Wilder (Carnegie Mellon University), Angela Zhou (University of Southern California)
 **Code**: None (Position Paper)  
 **Area**: Other
-**Keywords**: AI for Social Impact, evaluation standards, deployment, field experiments, research ecosystem, causal inference
+**Keywords**: AI for Social Impact, evaluation standards, deployment, field experiments, research ecosystem, causal inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/fostering_the_ecosystem_of_ai_for_social_impact_requires_expanding_and_strengthe/](https://en.papernotes.org/NeurIPS2025/others/fostering_the_ecosystem_of_ai_for_social_impact_requires_expanding_and_strengthe/)  
 
 ## TL;DR
 

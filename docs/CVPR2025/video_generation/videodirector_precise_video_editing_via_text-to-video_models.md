@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82c5e48f0cf4b8b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/videodirector_precise_video_editing_via_text-to-video_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/videodirector_precise_video_editing_via_text-to-video_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoDirector: Precise Video Editing via Text-to-Video Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17592](https://arxiv.org/abs/2411.17592)  
 **Code**: [https://VideoDirector.com](https://VideoDirector.com)  
 **Area**: Diffusion Models / Video Editing  
-**Keywords**: Video Editing, Text-to-Video models, Spatiotemporal Decoupled Guidance, Null-Text Optimization, Attention Control
+**Keywords**: Video Editing, Text-to-Video models, Spatiotemporal Decoupled Guidance, Null-Text Optimization, Attention Control  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/videodirector_precise_video_editing_via_text-to-video_models/](https://en.papernotes.org/CVPR2025/video_generation/videodirector_precise_video_editing_via_text-to-video_models/)  
 
 ## TL;DR
 

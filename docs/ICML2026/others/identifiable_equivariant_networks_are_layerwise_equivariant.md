@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45bb812407d7aaef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifiable Equivariant Networks are Layerwise Equivariant
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21645](https://arxiv.org/abs/2601.21645)  
 **Code**: None  
 **Area**: Equivariant Neural Networks / Geometric Deep Learning Theory  
-**Keywords**: Equivariance, Identifiability, Submodel, Latent space symmetry, MLP, Multi-head attention
+**Keywords**: Equivariance, Identifiability, Submodel, Latent space symmetry, MLP, Multi-head attention  
+**Web**: [https://en.papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/](https://en.papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/)  
 
 ## TL;DR
 This paper proves within an architecture-agnostic abstract framework that as long as parameters satisfy "weak identifiability," an end-to-end $G$-equivariant deep network must possess an equivalent parameterization where each layer is equivariant to some latent group action. This provides a theoretical explanation for the long-observed experimental phenomenon where "end-to-end equivariance spontaneously collapses into layerwise equivariance."

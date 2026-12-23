@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff7251891f22131d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/lnem_lunar_neural_elevation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/lnem_lunar_neural_elevation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # LNEM: Lunar Neural Elevation Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_LNEM_Lunar_Neural_Elevation_Model_CVPR_2026_paper.html)  
 **Code**: https://viewlab-group.github.io/LNEM/ (Project Page)  
 **Area**: Remote Sensing / Planetary Mapping / Neural Volume Rendering  
-**Keywords**: Lunar DEM, Pushbroom Camera, Rigorous Sensor Model, Neural Volume Rendering, Shadow Modeling
+**Keywords**: Lunar DEM, Pushbroom Camera, Rigorous Sensor Model, Neural Volume Rendering, Shadow Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/lnem_lunar_neural_elevation_model/](https://en.papernotes.org/CVPR2026/remote_sensing/lnem_lunar_neural_elevation_model/)  
 
 ## TL;DR
 The first lunar DEM reconstruction framework to explicitly embed a pushbroom camera's Rigorous Sensor Model (RSM) into neural volume rendering. It is accompanied by the Lunar Studio data pipeline, which generates geometrically consistent inputs from raw orbital imagery to reconstruct high-fidelity lunar elevation models under multi-sensor and multi-illumination conditions.

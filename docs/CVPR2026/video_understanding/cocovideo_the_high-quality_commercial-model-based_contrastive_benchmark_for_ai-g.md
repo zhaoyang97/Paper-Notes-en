@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8c5d36e7662ff18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCoVideo: The High-Quality Commercial-Model-Based Contrastive Benchmark for AI-Generated Video Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.00101](https://arxiv.org/abs/2606.00101)  
 **Code**: https://github.com/DonoToT/CoCoVideo (Yes)  
 **Area**: Video Understanding / AIGC Detection / Benchmark  
-**Keywords**: AIGC Video Detection, Commercial Generative Models, Contrastive Learning, Paired Real-Fake Data, Confidence-Gated MLLM
+**Keywords**: AIGC Video Detection, Commercial Generative Models, Contrastive Learning, Paired Real-Fake Data, Confidence-Gated MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/](https://en.papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/)  
 
 ## TL;DR
 Addressing the issue where existing AIGC video detection datasets rely on low-quality open-source models and fail to generalize to high-fidelity commercial models, this research constructs the CoCoVideo-26K benchmark covering 13 commercial models with 26,000 "semantically aligned real-fake paired" segments. It proposes the CoCoDetect framework, which captures texture-level differences using dual-head contrastive training with R3D-18 and routes uncertain samples via confidence gating to an MLLM for physical/semantic reasoning, achieving an average Acc of 90.69% and AUC of 95.93%.

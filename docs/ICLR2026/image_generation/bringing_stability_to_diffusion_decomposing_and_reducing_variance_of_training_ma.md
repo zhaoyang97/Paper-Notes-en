@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b57667dbe7f59508
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bringing Stability to Diffusion: Decomposing and Reducing Variance of Training Masked Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b57667dbe7f59508
 **Code**: [https://github.com/Qwen-Applications/StableDLLM](https://github.com/Qwen-Applications/StableDLLM)  
 **Area**: Masked Diffusion Models / Diffusion Language Models / Training Stability  
 **Keywords**: Masked Diffusion Models, Variance Decomposition, Importance Sampling, Inverse Sampling, Training Stability, dLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/](https://en.papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/)  
 
 ## TL;DR
 This paper provides the first **systematic decomposition** of the training variance in Masked Diffusion Models (MDM) into three terms: "mask pattern noise + mask rate noise + data noise." Based on this, six variance reduction methods are designed, centered on P-POTS (Pareto-Optimal $t$-Sampler) and MIRROR (Complementary Mask Inverse Sampling). These methods improve MDM accuracy on complex reasoning by 7–8% and reduce run-to-run fluctuations to levels comparable to Autoregressive Models (ARM).

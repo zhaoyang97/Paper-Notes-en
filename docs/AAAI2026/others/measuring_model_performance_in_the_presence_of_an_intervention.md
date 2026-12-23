@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f414106039774136
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Model Performance in the Presence of an Intervention
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.05805](https://arxiv.org/abs/2511.05805)  
 **Code**: [GitHub](https://github.com/MLD3/NPW)  
 **Area**: Other
-**Keywords**: model evaluation, randomized controlled trials, AUROC, intervention effect, causal inference
+**Keywords**: model evaluation, randomized controlled trials, AUROC, intervention effect, causal inference  
+**Web**: [https://en.papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/](https://en.papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/)  
 
 ## TL;DR
 To address the bias in AI model evaluation under interventions, this paper proposes Nuisance Parameter Weighting (NPW), which applies causal reweighting to the treatment arm of RCT data to achieve unbiased AUROC estimation. The method achieves a 5× improvement in sample efficiency and substantially improves statistical power for model selection and hypothesis testing.

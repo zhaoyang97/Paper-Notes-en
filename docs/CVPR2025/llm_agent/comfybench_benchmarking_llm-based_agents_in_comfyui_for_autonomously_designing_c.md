@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 151b1e90905c86df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComfyBench: Benchmarking LLM-based Agents in ComfyUI for Autonomously Designing Collaborative AI Systems
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.01392](https://arxiv.org/abs/2409.01392)  
 **Code**: [https://github.com/xxyQwQ/ComfyBench](https://github.com/xxyQwQ/ComfyBench)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Workflow Generation, ComfyUI, Collaborative AI System, Benchmark
+**Keywords**: LLM Agent, Workflow Generation, ComfyUI, Collaborative AI System, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/](https://en.papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/)  
 
 ## TL;DR
 

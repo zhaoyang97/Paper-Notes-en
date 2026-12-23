@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 560e4682e07cd4ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/automatic_reward_shaping_from_confounded_offline_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/automatic_reward_shaping_from_confounded_offline_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Reward Shaping from Confounded Offline Data
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: 560e4682e07cd4ed
 **Code**: None  
 **Area**: Reinforcement Learning, Causal Inference  
 **Keywords**: reward shaping, confounded MDP, causal inference, PBRS, offline RL  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/automatic_reward_shaping_from_confounded_offline_data/](https://en.papernotes.org/ICML2025/reinforcement_learning/automatic_reward_shaping_from_confounded_offline_data/)  
 
 ## TL;DR
 

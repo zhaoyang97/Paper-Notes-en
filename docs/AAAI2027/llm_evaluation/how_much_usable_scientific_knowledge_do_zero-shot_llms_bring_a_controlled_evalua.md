@@ -12,6 +12,9 @@ tags:
 content_hash: cf70e48ec351a100
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_evaluation/how_much_usable_scientific_knowledge_do_zero-shot_llms_bring_a_controlled_evalua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_evaluation/how_much_usable_scientific_knowledge_do_zero-shot_llms_bring_a_controlled_evalua/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: cf70e48ec351a100
 **Code**: [https://github.com/USTC-AI4EEE/StormDesk](https://github.com/USTC-AI4EEE/StormDesk)  
 **Area**: LLM Evaluation  
 **Keywords**: LLM evaluation, zero-shot reasoning, tropical cyclones, forecast combination, equivalence testing  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_evaluation/how_much_usable_scientific_knowledge_do_zero-shot_llms_bring_a_controlled_evalua/](https://en.papernotes.org/AAAI2027/llm_evaluation/how_much_usable_scientific_knowledge_do_zero-shot_llms_bring_a_controlled_evalua/)  
 
 ## TL;DR
 

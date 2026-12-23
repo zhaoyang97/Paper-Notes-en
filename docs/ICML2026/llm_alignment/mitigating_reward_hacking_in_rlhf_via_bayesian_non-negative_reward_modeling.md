@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 092a94cd39505b98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2602.10623](https://arxiv.org/abs/2602.10623)  
 **Code**: https://github.com/GuoweiRong/Bayesian-Non-negative-Reward-Model (Available)  
 **Area**: Alignment RLHF  
-**Keywords**: Reward modeling, Reward hacking, Bayesian non-negative factor analysis, Variational inference, Weibull distribution
+**Keywords**: Reward modeling, Reward hacking, Bayesian non-negative factor analysis, Variational inference, Weibull distribution  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/](https://en.papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/)  
 
 ## TL;DR
 This paper reformulates the Bradley–Terry reward model as a generative process of Bayesian Non-negative Factor Analysis (NFA). By simultaneously modeling locally sparse instance latent variables $\bm{\theta}$ and a globally sparse reward dictionary $\Phi$, it suppresses reward hacking caused by shortcut features (e.g., length, style) via a "disentanglement-then-debiasing" mechanism. The entire framework is integrated into modern LLM backbones through amortized variational inference with Weibull reparameterization, consistently outperforming strong baselines like BT, Ensemble, and InfoRM on Unified-Feedback, RewardBench, HHH, and MT-Bench.

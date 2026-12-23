@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1b541f72c3d5f92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/on-policy_self-alignment_with_fine-grained_knowledge_feedback_for_hallucination_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/on-policy_self-alignment_with_fine-grained_knowledge_feedback_for_hallucination_/) for clean math rendering, diagrams, and cross-venue search.
+
 # On-Policy Self-Alignment with Fine-grained Knowledge Feedback for Hallucination Mitigation
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.12221](https://arxiv.org/abs/2406.12221)  
 **Code**: [Yes (GitHub)](https://github.com/AlignRM/RLFH)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Mitigation, Reinforcement Learning, Self-Alignment, Fine-grained Feedback, On-Policy Learning
+**Keywords**: Hallucination Mitigation, Reinforcement Learning, Self-Alignment, Fine-grained Feedback, On-Policy Learning  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/on-policy_self-alignment_with_fine-grained_knowledge_feedback_for_hallucination_/](https://en.papernotes.org/ACL2025/hallucination/on-policy_self-alignment_with_fine-grained_knowledge_feedback_for_hallucination_/)  
 
 ## TL;DR
 

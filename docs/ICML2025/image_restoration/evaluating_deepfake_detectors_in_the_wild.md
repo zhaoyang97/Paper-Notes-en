@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 09e2263ba3b65b0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Deepfake Detectors in the Wild
 
 **Conference**: ICML 2025  
@@ -21,6 +24,7 @@ content_hash: 09e2263ba3b65b0b
 **Code**: [github.com/SumSubstance/Deepfake-Detectors-in-the-Wild](https://github.com/SumSubstance/Deepfake-Detectors-in-the-Wild)  
 **Area**: Image Restoration  
 **Keywords**: Deepfake Detection, Robustness, Face Swapping, In-the-wild Evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/](https://en.papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/)  
 
 ## TL;DR
 A new dataset containing over 500k high-quality deepfake images is constructed. By introducing in-the-wild enhancements such as JPEG compression, resolution reduction, and image restoration, six open-source deepfake detectors are systematically evaluated, revealing that fewer than half achieved an AUC > 60%, with the lowest performance around 50% (random-guess level).

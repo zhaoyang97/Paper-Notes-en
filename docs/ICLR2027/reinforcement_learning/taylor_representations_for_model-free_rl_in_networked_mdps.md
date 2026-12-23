@@ -14,13 +14,17 @@ content_hash: d461ab29ec940a37
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taylor Representations for Model-Free RL in Networked MDPs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.05456](https://arxiv.org/abs/2610.05456)  
 **OpenReview**: [https://openreview.net/forum?id=XZVJs2x43N](https://openreview.net/forum?id=XZVJs2x43N)  
 **Area**: Reinforcement Learning  
-**Keywords**: Networked MDPs, Model-Free RL, Taylor Representations, Actor-Critic, Multi-Agent Control
+**Keywords**: Networked MDPs, Model-Free RL, Taylor Representations, Actor-Critic, Multi-Agent Control  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/](https://en.papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/)  
 
 ## TL;DR
 This paper proves that local $Q$-function Taylor derivatives in networked MDPs decay exponentially with graph distance, enabling scalable model-free Linear and Neural Taylor Centroid critics (LTC/NTC) and a localized actor-critic algorithm that matches or outperforms spectral baselines across LQR, hidden-mode switched LQR, and nonlinear Kuramoto benchmarks while scaling linearly to $N=1000$ agents.

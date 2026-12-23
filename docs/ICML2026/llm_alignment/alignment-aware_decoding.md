@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3dd6bec57e77cbe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment-Aware Decoding
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3dd6bec57e77cbe4
 **Code**: https://github.com/ETH-DISCO/alignment-aware-decoding  
 **Area**: LLM Alignment / Inference-time Decoding / DPO  
 **Keywords**: alignment-aware decoding, DPO, inference-time alignment, token-level reward, preference optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/](https://en.papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/)  
 
 ## TL;DR
 Alignment-Aware Decoding (AAD) directly leverages the token probability ratio of a DPO model relative to an SFT reference model as an implicit alignment reward during inference. Without additional training or external reward models, it generates high-quality aligned responses more stably than greedy, Bo2, and EFT decoding, while also serving as a mechanism to generate synthetic preference data for iterative DPO improvement.

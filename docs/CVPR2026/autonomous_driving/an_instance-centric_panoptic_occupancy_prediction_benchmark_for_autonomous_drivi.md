@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6995ca0dae3cc5cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/an_instance-centric_panoptic_occupancy_prediction_benchmark_for_autonomous_drivi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/an_instance-centric_panoptic_occupancy_prediction_benchmark_for_autonomous_drivi/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Instance-Centric Panoptic Occupancy Prediction Benchmark for Autonomous Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27238](https://arxiv.org/abs/2603.27238)  
 **Code**: [https://mias.group/CarlaOcc](https://mias.group/CarlaOcc)  
 **Area**: Autonomous Driving  
-**Keywords**: Panoptic Occupancy Prediction, 3D Mesh Library, CARLA Simulation, Instance-level Annotation, Occupancy Dataset Quality
+**Keywords**: Panoptic Occupancy Prediction, 3D Mesh Library, CARLA Simulation, Instance-level Annotation, Occupancy Dataset Quality  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/an_instance-centric_panoptic_occupancy_prediction_benchmark_for_autonomous_drivi/](https://en.papernotes.org/CVPR2026/autonomous_driving/an_instance-centric_panoptic_occupancy_prediction_benchmark_for_autonomous_drivi/)  
 
 ## TL;DR
 Ours proposes ADMesh (a high-quality 3D model library with 15K+ assets) and CarlaOcc (a panoptic occupancy dataset with 100k frames and 0.05m precision). It provides the first instance-level annotations and physically consistent ground truth for 3D panoptic occupancy prediction in autonomous driving, along with occupancy quality evaluation metrics and a systematic benchmark.

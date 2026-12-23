@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c2ff5c35395095ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # eRetinexGS: Retinex Modeling for Low-Light Scene Enhancement via Event Streams and 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c2ff5c35395095ec
 **Code**: Project Page https://zju-bmi-lab.github.io/eRetinexGS-homepage/ (Official code repository not yet available)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Low-light enhancement, event camera, Retinex decomposition, 3D Gaussian Splatting, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/](https://en.papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/)  
 
 ## TL;DR
 eRetinexGS integrates "event streams + low-light frames + multi-view consistency" into a unified 3DGS framework. Each Gaussian explicitly stores two attributes—reflectance and illumination. Event signals are utilized to guide Retinex decomposition, and the two modalities are adaptively fused based on confidence. The method reconstructs a normal-light radiance field with sharp details and accurate colors in extremely dark scenes, achieving over 5 dB higher PSNR than previous state-of-the-art event+frame methods while supporting real-time rendering at 83 FPS.

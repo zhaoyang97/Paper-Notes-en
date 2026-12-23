@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc61c3e0a78f2317
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/repo_language_models_with_context_re-positioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/repo_language_models_with_context_re-positioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RePo: Language Models with Context Re-Positioning
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.14391](https://arxiv.org/abs/2512.14391)  
 **Code**: https://github.com/SakanaAI/repo  
 **Area**: LLM Efficiency / Position Encoding / Long Context  
-**Keywords**: Position encoding, Context Re-positioning, RoPE, Long context, Attention allocation
+**Keywords**: Position encoding, Context Re-positioning, RoPE, Long context, Attention allocation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/repo_language_models_with_context_re-positioning/](https://en.papernotes.org/ICML2026/llm_efficiency/repo_language_models_with_context_re-positioning/)  
 
 ## TL;DR
 Existing LLMs force tokens into linear integer indices $0 \dots L-1$, making the attention layers bear the heavy burden of "organizing context structure." RePo introduces a lightweight differentiable module $f_\phi$ that assigns **continuous, non-linear** position values based on token hidden states. This offloads the "extra cognitive load," leading to consistent gains in noisy contexts, structured data, and long-context tasks, with almost no degradation in standard short-context tasks.

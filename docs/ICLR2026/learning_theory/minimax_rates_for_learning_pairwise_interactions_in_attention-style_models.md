@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 28712c81ef7634ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minimax Rates for Learning Pairwise Interactions in Attention-Style Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7Gfheg6seM](https://openreview.net/forum?id=7Gfheg6seM)  
 **Code**: To be confirmed  
 **Area**: learning_theory  
-**Keywords**: Attention Mechanism, Minimax Rates, Non-parametric Estimation, Interacting Particle Systems, Sample Complexity, Curse of Dimensionality
+**Keywords**: Attention Mechanism, Minimax Rates, Non-parametric Estimation, Interacting Particle Systems, Sample Complexity, Curse of Dimensionality  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/](https://en.papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/)  
 
 ## TL;DR
 This paper models single-layer attention as an inverse problem for Interacting Particle Systems (IPS). It proves that the minimax rate for learning the pairwise interaction function $g^\star(x,y)=\phi^\star(x^\top A^\star y)$ from aggregated outputs is $M^{-\frac{2\beta}{2\beta+1}}$. Under low-rank conditions, this rate is independent of the embedding dimension $d$, the number of tokens $N$, and the matrix rank $r$, providing a statistical explanation for how attention mechanisms avoid the curse of dimensionality.

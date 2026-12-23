@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6b34c21817249881
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinReporting: An Agentic Workflow for Localized Reporting of Cross-Jurisdiction Financial Disclosures
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 6b34c21817249881
 **Code**: Demo: https://huggingface.co/spaces/BoomQ/FinReporting-Demo  
 **Area**: Financial NLP / LLM Agent  
 **Keywords**: Financial Disclosures, Cross-Jurisdiction, agentic workflow, canonical ontology, LLM guardrail  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/](https://en.papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/)  
 
 ## TL;DR
 FinReporting decomposes the localization of US, Japanese, and Chinese financial reports into an auditable agent workflow comprising "rule-based extraction + ontological mapping + constrained LLM verification/repair + human review." It utilizes a unified IS/BS/CF schema to mitigate inconsistencies in financial disclosure formats and accounting semantics across different jurisdictions.

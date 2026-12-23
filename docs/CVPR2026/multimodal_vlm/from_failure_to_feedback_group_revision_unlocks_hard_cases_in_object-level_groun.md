@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b1841e617a53a46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Failure to Feedback: Group Revision Unlocks Hard Cases in Object-Level Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_From_Failure_to_Feedback_Group_Revision_Unlocks_Hard_Cases_in_CVPR_2026_paper.html)  
 **Code**: https://github.com/yyliu01/GroupRevision  
 **Area**: Multimodal VLM  
-**Keywords**: Object-level grounding, GRPO, Reinforcement Fine-Tuning, reward shaping, revision sampling
+**Keywords**: Object-level grounding, GRPO, Reinforcement Fine-Tuning, reward shaping, revision sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/)  
 
 ## TL;DR
 Addressing the pain point in GRPO fine-tuning where "hard samples result in zero rewards with no learning signal," this paper proposes the **group-revision** paradigm. It first generates an initial response, then directs the model to produce a group of "revised" responses. By calculating the relative improvement (shaping signal) via Hungarian matching, it weights rewards and scales advantages, consistently outperforming existing GRPO methods in segmentation, REC, and counting tasks.

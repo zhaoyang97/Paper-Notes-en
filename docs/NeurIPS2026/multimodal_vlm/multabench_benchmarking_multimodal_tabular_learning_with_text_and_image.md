@@ -15,6 +15,9 @@ tags:
 content_hash: 49d712a43e319dfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/multabench_benchmarking_multimodal_tabular_learning_with_text_and_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/multabench_benchmarking_multimodal_tabular_learning_with_text_and_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # MulTaBench: Benchmarking Multimodal Tabular Learning with Text and Image
 
 **Conference**: NeurIPS2026 Spotlight (from the supplied list metadata)  
@@ -23,6 +26,7 @@ content_hash: 49d712a43e319dfc
 **Code**: [https://github.com/alanarazi7/MulTaBench](https://github.com/alanarazi7/MulTaBench)  
 **Area**: Multimodal VLM  
 **Keywords**: multimodal tabular learning, target-aware representations, benchmark curation, frozen embeddings, tabular foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/multabench_benchmarking_multimodal_tabular_learning_with_text_and_image/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/multabench_benchmarking_multimodal_tabular_learning_with_text_and_image/)  
 
 ## TL;DR
 

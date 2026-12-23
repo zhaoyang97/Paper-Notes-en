@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 759019362a36e1c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vascular Anatomy-aware Self-supervised Pre-training for X-ray Angiogram Analysis
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.11536](https://arxiv.org/abs/2602.11536)  
 **Code**: [GitHub](https://github.com/Dxhuang-CASIA/XA-SSL)  
 **Area**: Medical Imaging / Self-supervised Pre-training
-**Keywords**: X-ray angiography, self-supervised learning, masked image modeling, vascular anatomy awareness, foundation model, vessel segmentation, stenosis detection
+**Keywords**: X-ray angiography, self-supervised learning, masked image modeling, vascular anatomy awareness, foundation model, vessel segmentation, stenosis detection  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/](https://en.papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/)  
 
 ## TL;DR
 This paper proposes VasoMIM, a domain-specific self-supervised pre-training framework for X-ray angiograms. It introduces an anatomy-guided masking strategy that prioritizes vessel regions, an anatomical consistency loss to preserve vascular topology in reconstructed images, and a newly constructed XA-170K pre-training dataset — the largest of its kind. VasoMIM comprehensively outperforms both general-purpose and medical SSL methods (including DINOv3 pre-trained on 1.69 billion images) across 4 downstream tasks and 6 datasets.

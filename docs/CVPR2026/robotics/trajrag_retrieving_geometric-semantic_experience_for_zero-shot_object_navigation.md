@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 614f1f252bcb2217
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrajRAG: Retrieving Geometric-Semantic Experience for Zero-Shot Object Navigation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01700](https://arxiv.org/abs/2605.01700)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied Navigation  
-**Keywords**: Zero-Shot Object Navigation, Retrieval-Augmented Generation, Topological-Polar Trajectories, Lifelong Memory, LLM Planning
+**Keywords**: Zero-Shot Object Navigation, Retrieval-Augmented Generation, Topological-Polar Trajectories, Lifelong Memory, LLM Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/](https://en.papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/)  
 
 ## TL;DR
 TrajRAG compresses historical navigation trajectories into a "topological-polar" structure stored in a lifelong cumulative RAG knowledge base. During navigation, each candidate frontier generates a hypothetical trajectory to retrieve similar historical experiences in a coarse-to-fine manner. These experiences are then fed into an LLM planner to select the next waypoint, achieving new SOTA results across three zero-shot ObjectNav benchmarks: MP3D, HM3D-v1, and HM3D-v2.

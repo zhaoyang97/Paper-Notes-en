@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 114606a17d486426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/omnicast_a_masked_latent_diffusion_model_for_weather_forecasting_across_time_sca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/omnicast_a_masked_latent_diffusion_model_for_weather_forecasting_across_time_sca/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniCast: A Masked Latent Diffusion Model for Weather Forecasting Across Time Scales
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18707](https://arxiv.org/abs/2510.18707)  
 **Code**: [GitHub](https://github.com/tung-nd/omnicast)  
 **Area**: Weather Forecasting, Generative Models
-**Keywords**: Weather Forecasting, Latent Diffusion Model, Masked Generative Modeling, Subseasonal Forecasting, VAE
+**Keywords**: Weather Forecasting, Latent Diffusion Model, Masked Generative Modeling, Subseasonal Forecasting, VAE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/omnicast_a_masked_latent_diffusion_model_for_weather_forecasting_across_time_sca/](https://en.papernotes.org/NeurIPS2025/time_series/omnicast_a_masked_latent_diffusion_model_for_weather_forecasting_across_time_sca/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00bee5f13716f571
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Leaderboard: Rethinking Medical Benchmarks for Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.04325](https://arxiv.org/abs/2508.04325)  
 **Code**: To be confirmed  
 **Area**: Medical NLP / LLM Evaluation / Benchmark Audit  
-**Keywords**: MedCheck, Medical benchmark, Lifecycle assessment, Clinical validity, Data contamination
+**Keywords**: MedCheck, Medical benchmark, Lifecycle assessment, Clinical validity, Data contamination  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/](https://en.papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/)  
 
 ## TL;DR
 The authors propose MedCheck—the first evaluation framework for the **lifecycle** of medical LLM benchmarks, decomposing benchmark construction into 5 stages with a total of 46 criteria. Auditing 56 medical benchmarks using this framework reveals three systemic issues: (1) 50% do not align with any medical standards (ICD/SNOMED), (2) 88% do not handle data contamination, and (3) 89% do not test model robustness while 91% do not test uncertainty—concluding that current "leaderboard progress" is largely an illusion.

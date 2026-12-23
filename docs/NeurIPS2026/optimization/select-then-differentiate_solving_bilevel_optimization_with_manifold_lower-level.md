@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 76f185c70a84210d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/) for clean math rendering, diagrams, and cross-venue search.
+
 # Select-then-differentiate: Solving Bilevel Optimization with Manifold Lower-level Solution Sets
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.09209](https://arxiv.org/abs/2605.09209)  
 **OpenReview**: [https://openreview.net/forum?id=NLXLf4kGZu](https://openreview.net/forum?id=NLXLf4kGZu)  
 **Area**: Optimization & Theory  
-**Keywords**: bilevel optimization, manifold solution sets, optimistic selection, hyper-gradient, data reweighting
+**Keywords**: bilevel optimization, manifold solution sets, optimistic selection, hyper-gradient, data reweighting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/](https://en.papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/)  
 
 ## TL;DR
 Addressing the challenge where overparameterized and nonconvex neural lower-level problems yield non-isolated solution manifolds rather than singletons, this paper introduces the "select-then-differentiate" framework, proving that uniqueness of the optimistic selection is sufficient for hyper-objective differentiability, deriving an explicit pseudoinverse-based hyper-gradient formula, and developing the HG-MS algorithm whose oracle complexity depends on the intrinsic dimension of the solution manifold.

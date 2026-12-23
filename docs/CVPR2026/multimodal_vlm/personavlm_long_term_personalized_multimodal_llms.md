@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f486eef1a4b5c92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PersonaVLM: Long-Term Personalized Multimodal LLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.13074](https://arxiv.org/abs/2604.13074)  
 **Code**: [Project Homepage](https://PersonaVLM.github.io)  
 **Area**: Multimodal VLM  
-**Keywords**: Personalization, Long-term Memory, Multimodal Agent, Big Five Personality, Agent Framework
+**Keywords**: Personalization, Long-term Memory, Multimodal Agent, Big Five Personality, Agent Framework  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/)  
 
 ## TL;DR
 This paper proposes PersonaVLM, a multimodal agent framework for long-term personalization. By utilizing active memory management (four memory databases), multi-step reasoning retrieval, and a momentum-based personality evolution mechanism, it transforms general MLLMs into personalized assistants capable of adapting to evolving user preferences, outperforming GPT-4o by 5.2% in 128K context scenarios.

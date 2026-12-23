@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: 7c68b8ccc8cbca74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdvJudge-Zero: Binary Decision Flips in LLM-as-a-Judge via Adversarial Control Tokens
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.17375](https://arxiv.org/abs/2512.17375)  
 **Area**: Model Compression  
-**Keywords**: LLM-as-a-Judge, Adversarial Control Tokens, Beam Search, Reward Hacking, Judge Hardening
+**Keywords**: LLM-as-a-Judge, Adversarial Control Tokens, Beam Search, Reward Hacking, Judge Hardening  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/](https://en.papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/)  
 
 ## TL;DR
 AdvJudge-Zero leverages a zero-seed beam search over an LLM judge's own conditional next-token distribution to uncover low-perplexity adversarial control tokens that flip binary rejections to approvals, and introduces a 9-class mechanism-stratified LoRA hardening recipe that completely prevents reward hacking collapses under GRPO.

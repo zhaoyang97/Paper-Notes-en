@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71663aed1988d460
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolutionary Learning in Spatial Agent-Based Models for Physical Climate Risk Assessment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18633](https://arxiv.org/abs/2509.18633)  
 **Code**: [GitHub](https://github.com/yaramohajerani/spatial-climate-ABM) (open source)  
 **Area**: Other
-**Keywords**: geospatial ABM, evolutionary learning, physical climate risk, supply chain systemic risk, RCP8.5, flood damage functions
+**Keywords**: geospatial ABM, evolutionary learning, physical climate risk, supply chain systemic risk, RCP8.5, flood damage functions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/](https://en.papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/)  
 
 ## TL;DR
 This paper proposes an Agent-Based Model (ABM) that integrates geospatial climate hazard data with evolutionary learning mechanisms. Using a simplified economic network comprising a three-tier commodity–manufacturing–retail supply chain, the model simulates economic responses from 2025 to 2100 under RCP8.5 flood projections. Results demonstrate that evolutionary adaptation enables firms to maintain significantly higher levels of production, capital, liquidity, and employment under climate stress, while revealing supply chain systemic risks that traditional asset-level assessments fail to capture.

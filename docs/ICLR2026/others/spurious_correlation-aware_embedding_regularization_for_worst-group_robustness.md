@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 25d34dbdb345881a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spurious Correlation-Aware Embedding Regularization for Worst-Group Robustness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Grb5AOs7WC](https://openreview.net/forum?id=Grb5AOs7WC)  
 **Code**: https://github.com/MLAI-Yonsei/SCER  
 **Area**: Robustness / Spurious Correlation / Worst-Group Generalization  
-**Keywords**: Spurious correlation, Worst-group accuracy, Embedding regularization, Subpopulation shift, GroupDRO
+**Keywords**: Spurious correlation, Worst-group accuracy, Embedding regularization, Subpopulation shift, GroupDRO  
+**Web**: [https://en.papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/](https://en.papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/)  
 
 ## TL;DR
 SCER provides the first theoretical decomposition of "worst-group error = classifier dependence on spurious directions − dependence on core directions." Based on this, a regularization term is added directly in the embedding space to suppress the alignment of classifier weights with "spurious directions" and enhance alignment with "core directions," achieving SOTA worst-group accuracy across six benchmarks: Waterbirds, CelebA, MetaShift, ColorMNIST, CivilComments, and MultiNLI.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3792f66d51f56d6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Codebook-Injected Dialogue Segmentation for Multi-Utterance Constructs Annotation: LLM-Assisted and Gold-Label-Free Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.12061](https://arxiv.org/abs/2601.12061)  
 **Code**: https://github.com/National-Tutoring-Observatory/codebook-injected-segmentation (Yes)  
 **Area**: LLM Evaluation  
-**Keywords**: dialogue act annotation, codebook-injected segmentation, LLM annotation, gold-free evaluation, educational dialogue
+**Keywords**: dialogue act annotation, codebook-injected segmentation, LLM annotation, gold-free evaluation, educational dialogue  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/](https://en.papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/)  
 
 ## TL;DR
 The paper reformulates dialogue act annotation as a two-step "segment-then-label" problem. It proposes two approaches: codebook-injected LLM segmentation (System 1) and Dial-Start with DA-aware retrieval augmentation (System 2). It further introduces three categories of evaluation metrics that do not require gold boundaries (within-segment consistency, adjacent segment divergence, and human-AI distribution alignment). Experiments on TalkMoves and CLASS-annotated educational dialogues demonstrate that DA-aware prompting enables LLMs to produce more homogeneous segments, though coherence-based baselines and LLMs excel in different evaluation dimensions with no single optimal solution.

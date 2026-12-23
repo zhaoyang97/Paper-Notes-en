@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d885ff1b106a6525
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anomaly as Non-Conformity via Training-Free Graph Laplacian Energy Minimization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.28428](https://arxiv.org/abs/2605.28428)  
 **Code**: None (Unreleased as of the time of this note)  
 **Area**: Industrial Anomaly Detection / Few-Shot Anomaly Detection / Training-Free Methods  
-**Keywords**: Anomaly Detection, Graph Laplacian, Non-Conformity, Training-Free, Few-Shot
+**Keywords**: Anomaly Detection, Graph Laplacian, Non-Conformity, Training-Free, Few-Shot  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/](https://en.papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/)  
 
 ## TL;DR
 ANoCo redefines anomaly detection from "how similar is this patch to normal ones" to "**how much cost is required to pull this patch back to the normal manifold**." By minimizing an anchored bipartite graph Laplacian energy to pull query patches toward the normal manifold, the **displacement magnitude itself** serves as the anomaly score. This approach requires no training, no message passing, and provides a closed-form solution, achieving new SOTA results on MVTec-AD / VisA in 1/2/4-shot settings.

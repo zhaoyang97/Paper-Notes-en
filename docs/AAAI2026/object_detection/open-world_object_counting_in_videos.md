@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a3e4668bf73b50f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # CountVid: Open-World Object Counting in Videos
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.15368](https://arxiv.org/abs/2506.15368)  
 **Code**: Available (publicly released)  
 **Area**: Medical Imaging
-**Keywords**: Open-world counting, video counting, tracking, video segmentation, multimodal query
+**Keywords**: Open-world counting, video counting, tracking, video segmentation, multimodal query  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/](https://en.papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/)  
 
 ## TL;DR
 This paper proposes CountVid, a model, and the VideoCount benchmark, presenting the first systematic study of open-world video object counting—given a text or image description specifying target objects, the system enumerates all unique instances in a video. By combining an image counting model with a promptable video segmentation and tracking model, CountVid addresses challenges such as occlusion and re-appearance, achieving substantial improvements over strong baselines across diverse scenarios including TAO, MOT20, penguin colonies, and X-ray metal crystallization.

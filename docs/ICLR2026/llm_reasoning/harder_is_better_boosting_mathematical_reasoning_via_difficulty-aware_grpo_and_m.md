@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b36aa2d8494d41d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/harder_is_better_boosting_mathematical_reasoning_via_difficulty-aware_grpo_and_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/harder_is_better_boosting_mathematical_reasoning_via_difficulty-aware_grpo_and_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harder Is Better: Boosting Mathematical Reasoning via Difficulty-Aware GRPO and Multi-Aspect Question Reformulation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20614](https://arxiv.org/abs/2601.20614)  
 **Code**: [GitHub](https://github.com/AMAP-ML/MathForge)  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: GRPO, difficulty-aware, mathematical reasoning, RLVR, data augmentation
+**Keywords**: GRPO, difficulty-aware, mathematical reasoning, RLVR, data augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/harder_is_better_boosting_mathematical_reasoning_via_difficulty-aware_grpo_and_m/](https://en.papernotes.org/ICLR2026/llm_reasoning/harder_is_better_boosting_mathematical_reasoning_via_difficulty-aware_grpo_and_m/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58c232d3aa66aaed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/founder_grounding_foundation_models_in_world_models_for_open-ended_embodied_deci/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/founder_grounding_foundation_models_in_world_models_for_open-ended_embodied_deci/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOUNDER: Grounding Foundation Models in World Models for Open-Ended Embodied Decision Making
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.12496](https://arxiv.org/abs/2507.12496)  
 **Code**: [Project Homepage](https://sites.google.com/view/founder-rl)  
 **Area**: Robotics  
-**Keywords**: foundation model, world model, Goal-Conditioned RL, Embodied Decision Making, Temporal Distance
+**Keywords**: foundation model, world model, Goal-Conditioned RL, Embodied Decision Making, Temporal Distance  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/founder_grounding_foundation_models_in_world_models_for_open-ended_embodied_deci/](https://en.papernotes.org/ICML2025/robotics/founder_grounding_foundation_models_in_world_models_for_open-ended_embodied_deci/)  
 
 ## TL;DR
 

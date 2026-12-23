@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b19fa9124361c774
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Softplus Attention with Re-weighting Boosts Length Extrapolation in Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2501.13428](https://arxiv.org/abs/2501.13428)  
 **Code**: Not explicitly provided (experiments reproduced based on GPT-2 small + RoPE)  
 **Area**: LLM Efficiency / Attention Mechanism / Length Extrapolation  
-**Keywords**: Softmax Alternatives, Softplus Attention, Length Extrapolation, Attention Sharpening, Attention Sink
+**Keywords**: Softmax Alternatives, Softplus Attention, Length Extrapolation, Attention Sharpening, Attention Sink  
+**Web**: [https://en.papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/](https://en.papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/)  
 
 ## TL;DR
 The authors deconstruct traditional Softmax attention into two independent components: "non-negativity" and "L1 normalization." They demonstrate that L1 normalization, rather than the exponential function, is the critical factor. By replacing the exponential with Softplus paired with a dynamic length scale factor, they derive LSSA. Adding a power-function-based "re-weighting" for sharpening results in LSSAR, which maintains nearly constant validation loss at 16× training length and enables a GPT-109M to "rediscover" Newton's law of universal gravitation from trajectory data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7642fc9fdbe07bd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/legion_learning_to_ground_and_explain_for_synthetic_image_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/legion_learning_to_ground_and_explain_for_synthetic_image_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEGION: Learning to Ground and Explain for Synthetic Image Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.15264](https://arxiv.org/abs/2503.15264)  
 **Code**: [opendatalab.github.io/LEGION](https://opendatalab.github.io/LEGION)  
 **Area**: Image Segmentation
-**Keywords**: Synthetic Image Detection, Artifact Localization, MLLM, Explainability, Image Refinement
+**Keywords**: Synthetic Image Detection, Artifact Localization, MLLM, Explainability, Image Refinement  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/legion_learning_to_ground_and_explain_for_synthetic_image_detection/](https://en.papernotes.org/ICCV2025/segmentation/legion_learning_to_ground_and_explain_for_synthetic_image_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39720665f7d29c28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Generative Adaptive Replay Continual Learning Model for Temporal Knowledge Graph Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04083](https://arxiv.org/abs/2506.04083)  
 **Code**: None  
 **Area**: Graph Learning / Knowledge Graphs  
-**Keywords**: Temporal Knowledge Graph Reasoning, Continual Learning, Catastrophic Forgetting, Diffusion Models, Adaptive Replay
+**Keywords**: Temporal Knowledge Graph Reasoning, Continual Learning, Catastrophic Forgetting, Diffusion Models, Adaptive Replay  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/](https://en.papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/)  
 
 ## TL;DR
 

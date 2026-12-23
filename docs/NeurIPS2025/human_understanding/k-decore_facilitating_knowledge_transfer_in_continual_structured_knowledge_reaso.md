@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9371d5d2f836cc4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/k-decore_facilitating_knowledge_transfer_in_continual_structured_knowledge_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/k-decore_facilitating_knowledge_transfer_in_continual_structured_knowledge_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # K-DeCore: Facilitating Knowledge Transfer in Continual Structured Knowledge Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16929](https://arxiv.org/abs/2509.16929)  
 **Code**: None  
 **Area**: Human Understanding
-**Keywords**: Continual Learning, Structured Knowledge Reasoning, Knowledge Decoupling, Memory Replay, Text-to-SQL
+**Keywords**: Continual Learning, Structured Knowledge Reasoning, Knowledge Decoupling, Memory Replay, Text-to-SQL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/k-decore_facilitating_knowledge_transfer_in_continual_structured_knowledge_reaso/](https://en.papernotes.org/NeurIPS2025/human_understanding/k-decore_facilitating_knowledge_transfer_in_continual_structured_knowledge_reaso/)  
 
 ## TL;DR
 

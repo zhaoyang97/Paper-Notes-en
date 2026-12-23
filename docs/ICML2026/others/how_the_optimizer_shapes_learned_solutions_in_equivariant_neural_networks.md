@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fda2a9c90038a01b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # How the Optimizer Shapes Learned Solutions in Equivariant Neural Networks
 
 **Conference**: ICML2026 (Workshop on Weight-Space Symmetries)  
 **arXiv**: [2605.27662](https://arxiv.org/abs/2605.27662)  
 **Code**: None  
 **Area**: Equivariant Neural Networks / Optimizers / Loss Landscape Analysis  
-**Keywords**: Muon, Adam, Equivariance, Hessian, Spectral Rank, ModelNet40
+**Keywords**: Muon, Adam, Equivariance, Hessian, Spectral Rank, ModelNet40  
+**Web**: [https://en.papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/](https://en.papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/)  
 
 ## TL;DR
 This paper systematically compares the training performance of Muon and Adam on equivariant/geometric networks (EGNN, DGCNN, PointNet, GotenNet, GINE). It finds that Muon consistently outperforms Adam on 3D point cloud tasks and that the solutions converged upon exhibit significant structural differences across three dimensions: Hessian curvature, local smoothness of the loss landscape, and the spectral rank of weights/representations. This work repositions "optimizer choice" as a severely neglected inductive bias in the training of equivariant networks.

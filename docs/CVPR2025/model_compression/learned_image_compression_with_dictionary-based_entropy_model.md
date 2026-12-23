@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb63878c9d18be61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/learned_image_compression_with_dictionary-based_entropy_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/learned_image_compression_with_dictionary-based_entropy_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learned Image Compression with Dictionary-based Entropy Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00496](https://arxiv.org/abs/2504.00496)  
 **Code**: [GitHub](https://github.com/LabShuHangGU/DCAE)  
 **Area**: Model Compression  
-**Keywords**: learned image compression, entropy model, dictionary learning, cross attention, rate-distortion
+**Keywords**: learned image compression, entropy model, dictionary learning, cross attention, rate-distortion  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/learned_image_compression_with_dictionary-based_entropy_model/](https://en.papernotes.org/CVPR2025/model_compression/learned_image_compression_with_dictionary-based_entropy_model/)  
 
 ## TL;DR
 

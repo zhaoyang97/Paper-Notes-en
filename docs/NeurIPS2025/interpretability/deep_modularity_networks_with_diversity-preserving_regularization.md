@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9d2b992c1bb43320
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/deep_modularity_networks_with_diversity-preserving_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/deep_modularity_networks_with_diversity-preserving_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Modularity Networks with Diversity-Preserving Regularization
 
 **Conference**: NEURIPS2025
 **arXiv**: [2501.13451](https://arxiv.org/abs/2501.13451)  
 **Code**: [YasminSalehi/DMoN-DPR](https://github.com/YasminSalehi/DMoN-DPR)  
 **Area**: Interpretability
-**Keywords**: graph clustering, modularity maximization, diversity regularization, GNN pooling
+**Keywords**: graph clustering, modularity maximization, diversity regularization, GNN pooling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/deep_modularity_networks_with_diversity-preserving_regularization/](https://en.papernotes.org/NeurIPS2025/interpretability/deep_modularity_networks_with_diversity-preserving_regularization/)  
 
 ## TL;DR
 

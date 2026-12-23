@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fddf04ac6a8569c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/es-dllm_efficient_inference_for_diffusion_large_language_models_by_early-skippin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/es-dllm_efficient_inference_for_diffusion_large_language_models_by_early-skippin/) for clean math rendering, diagrams, and cross-venue search.
+
 # ES-dLLM: Efficient Inference for Diffusion Large Language Models by Early-Skipping
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.10088](https://arxiv.org/abs/2603.10088)  
 **Code**: [zhuzj19/ES-dLLM](https://github.com/zhuzj19/ES-dLLM)  
 **Area**: Model Compression  
-**Keywords**: Diffusion LLM, Inference Acceleration, Token Skipping, KV Cache, training-free
+**Keywords**: Diffusion LLM, Inference Acceleration, Token Skipping, KV Cache, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/es-dllm_efficient_inference_for_diffusion_large_language_models_by_early-skippin/](https://en.papernotes.org/ICLR2026/model_compression/es-dllm_efficient_inference_for_diffusion_large_language_models_by_early-skippin/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92f5f16392bab6dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/intrinsic_concept_extraction_based_on_compositional_interpretability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/intrinsic_concept_extraction_based_on_compositional_interpretability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Concept Extraction Based on Compositional Interpretability
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11795](https://arxiv.org/abs/2603.11795)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Concept Extraction, Hyperbolic Space, Compositional Interpretability, Diffusion Models, Concept Disentanglement
+**Keywords**: Concept Extraction, Hyperbolic Space, Compositional Interpretability, Diffusion Models, Concept Disentanglement  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/intrinsic_concept_extraction_based_on_compositional_interpretability/](https://en.papernotes.org/CVPR2026/image_generation/intrinsic_concept_extraction_based_on_compositional_interpretability/)  
 
 ## TL;DR
 

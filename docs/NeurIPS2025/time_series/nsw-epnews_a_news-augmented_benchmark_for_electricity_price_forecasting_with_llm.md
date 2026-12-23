@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d71055d7d43c23d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # NSW-EPNews: A News-Augmented Benchmark for Electricity Price Forecasting with LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.11050](https://arxiv.org/abs/2506.11050)  
 **Code**: [Figshare Dataset](https://figshare.com/s/e25f3a98679d347f2a2e)  
 **Area**: Time Series
-**Keywords**: Electricity price forecasting, LLM forecasting, multimodal benchmark, hallucination detection, prompt engineering
+**Keywords**: Electricity price forecasting, LLM forecasting, multimodal benchmark, hallucination detection, prompt engineering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/](https://en.papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/)  
 
 ## TL;DR
 

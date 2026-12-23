@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7e1c45a432765081
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Spectral Differences Between NTK and CNTK and Their Implications for Point Cloud Recognition
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U6SnDgI3gG](https://openreview.net/forum?id=U6SnDgI3gG)  
 **Code**: TBC  
 **Area**: Learning Theory / Neural Tangent Kernel  
-**Keywords**: NTK, CNTK, Spectral Analysis, Convolutional Suitability, Point Cloud Recognition
+**Keywords**: NTK, CNTK, Spectral Analysis, Convolutional Suitability, Point Cloud Recognition  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/](https://en.papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/)  
 
 ## TL;DR
 Under the assumption of tensor data in arbitrary dimensions, this paper provides two **distribution-independent** spectral difference theorems for NTK and CNTK (NTK eigenvalues have a larger mean and a more concentrated spectrum). Based on these, it defines a "Convolutional Suitability" metric to measure "how suitable data is for convolution" and infers that point clouds depend more on convolutional structures than images. Finally, a hybrid CNTK-NTK kernel (PointNTK) significantly outperforms the NTK baseline in few-shot point cloud recognition.

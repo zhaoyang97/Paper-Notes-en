@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71cdb6d3400f6391
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/stitch-a-demo_creating_video_demonstrations_from_multistep_descriptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/stitch-a-demo_creating_video_demonstrations_from_multistep_descriptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stitch-a-Demo: Creating Video Demonstrations from Multistep Descriptions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Stitch-a-Demo_Creating_Video_Demonstrations_from_Multistep_Descriptions_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://vision.cs.utexas.edu/projects/stitch-a-demo/) (UT Austin, code not yet explicitly open-sourced)  
 **Area**: Video Understanding / Instructional Video Retrieval  
-**Keywords**: Multistep Descriptions, Video Demonstration, Cross-Video Stitching, Procedure Evaluator, Contrastive Hard Negatives
+**Keywords**: Multistep Descriptions, Video Demonstration, Cross-Video Stitching, Procedure Evaluator, Contrastive Hard Negatives  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/stitch-a-demo_creating_video_demonstrations_from_multistep_descriptions/](https://en.papernotes.org/CVPR2026/video_understanding/stitch-a-demo_creating_video_demonstrations_from_multistep_descriptions/)  
 
 ## TL;DR
 Given a multi-step text procedure (e.g., a recipe), Stitch-a-Demo utilizes a learned "procedure evaluator" to retrieve and **stitch segments across videos** from thousands of instructional videos, composing a demonstration video that is both accurate for each step and visually coherent. It achieves up to a 29% improvement in recall compared to state-of-the-art (SOTA) retrieve-only or generation-only methods, leading by an overwhelming margin in human preference.

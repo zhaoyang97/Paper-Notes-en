@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64c550a26442f498
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/the_devil_is_in_the_spurious_correlations_boosting_moment_retrieval_with_dynamic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/the_devil_is_in_the_spurious_correlations_boosting_moment_retrieval_with_dynamic/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Devil is in the Spurious Correlations: Boosting Moment Retrieval with Dynamic Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.07305](https://arxiv.org/abs/2501.07305)  
 **Code**: Coming soon  
 **Area**: Object Detection
-**Keywords**: Moment Retrieval, Spurious Correlation, Video Synthesis, Temporal Dynamics, DETR
+**Keywords**: Moment Retrieval, Spurious Correlation, Video Synthesis, Temporal Dynamics, DETR  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/the_devil_is_in_the_spurious_correlations_boosting_moment_retrieval_with_dynamic/](https://en.papernotes.org/ICCV2025/object_detection/the_devil_is_in_the_spurious_correlations_boosting_moment_retrieval_with_dynamic/)  
 
 ## TL;DR
 

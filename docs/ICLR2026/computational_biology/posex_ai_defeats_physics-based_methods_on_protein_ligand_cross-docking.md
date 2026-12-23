@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90d6ae485b6cd82e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseX: AI Defeats Physics-based Methods on Protein Ligand Cross-Docking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qqzxKudD4T](https://openreview.net/forum?id=qqzxKudD4T)  
 **Code**: https://github.com/CataAI/PoseX (Dataset included https://huggingface.co/datasets/CataAI/PoseX)  
 **Area**: Computational Biology / Molecular Docking Benchmark  
-**Keywords**: Protein-ligand docking, cross-docking, benchmark, energy relaxation, AI co-folding
+**Keywords**: Protein-ligand docking, cross-docking, benchmark, energy relaxation, AI co-folding  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/](https://en.papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/)  
 
 ## TL;DR
 PoseX constructs an open-source docking benchmark covering both self-docking and the more realistic cross-docking scenarios. Utilizing 718 + 1312 new crystal structures free of training leakage, evaluation of 23 docking methods across three major categories, a meticulously designed energy relaxation post-processing pipeline, and a real-time leaderboard, it systematically demonstrates that AI methods have comprehensively outperformed traditional physical docking software in the more challenging real-world task of cross-docking.

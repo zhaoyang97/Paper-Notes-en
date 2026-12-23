@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6685514a970c786
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/knowledge_distillation_detection_for_open-weights_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/knowledge_distillation_detection_for_open-weights_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Distillation Detection for Open-weights Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02302](https://arxiv.org/abs/2510.02302)  
 **Code**: [GitHub](https://github.com/shqii1j/distillation_detection)  
 **Area**: Image Generation
-**Keywords**: knowledge distillation detection, model provenance, data-free synthesis, statistical detection, text-to-image generation
+**Keywords**: knowledge distillation detection, model provenance, data-free synthesis, statistical detection, text-to-image generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/knowledge_distillation_detection_for_open-weights_models/](https://en.papernotes.org/NeurIPS2025/model_compression/knowledge_distillation_detection_for_open-weights_models/)  
 
 ## TL;DR
 

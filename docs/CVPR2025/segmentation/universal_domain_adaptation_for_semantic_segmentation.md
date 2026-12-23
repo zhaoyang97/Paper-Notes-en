@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61506ac24be2b276
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/universal_domain_adaptation_for_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/universal_domain_adaptation_for_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Domain Adaptation for Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.22458](https://arxiv.org/abs/2505.22458)  
 **Code**: [https://github.com/KU-VGI/UniMAP](https://github.com/KU-VGI/UniMAP)  
 **Area**: Semantic Segmentation / Domain Adaptation  
-**Keywords**: Universal Domain Adaptation, Semantic Segmentation, Prototype Learning, Image Matching, Pseudo-labeling
+**Keywords**: Universal Domain Adaptation, Semantic Segmentation, Prototype Learning, Image Matching, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/universal_domain_adaptation_for_semantic_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/universal_domain_adaptation_for_semantic_segmentation/)  
 
 ## TL;DR
 

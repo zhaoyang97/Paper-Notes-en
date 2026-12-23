@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7574c8dc2a28444
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable-LoRA: Stabilizing Feature Learning of Low-Rank Adaptation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xSa19DAieH](https://openreview.net/forum?id=xSa19DAieH)  
 **Code**: https://github.com/Yize-Wu/Stable-LoRA  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning (LoRA)  
-**Keywords**: LoRA, Feature Learning Stability, Weight Shrinkage, Parameter-Efficient Fine-Tuning, Training Dynamics
+**Keywords**: LoRA, Feature Learning Stability, Weight Shrinkage, Parameter-Efficient Fine-Tuning, Training Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/](https://en.papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/)  
 
 ## TL;DR
 This paper analyzes LoRA training dynamics from the perspective of feature learning stability, proving that LoRA can be "self-stabilizing" under appropriate hyperparameters and initialization, while the commonly used non-zero initialization $A_0$ disrupts this stability in the long term. Consequently, Stable-LoRA is proposed—applying exponential shrinkage to $A$ during the initial training steps to retain the benefits of non-zero initialization while eliminating the induced instability, consistently outperforming baselines like AdamW across multiple models and tasks with almost no additional memory or computation.

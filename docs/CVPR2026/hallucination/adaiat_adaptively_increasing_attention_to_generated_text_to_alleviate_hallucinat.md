@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5471ee37d6806eaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaIAT: Adaptively Increasing Attention to Generated Text to Alleviate Hallucinations in LVLM
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_AdaIAT_Adaptively_Increasing_Attention_to_Generated_Text_to_Alleviate_Hallucinations_CVPR_2026_paper.html)  
 **Code**: https://github.com/XianguiKang/AdaIAT.git  
 **Area**: Multimodal VLM / Hallucination Mitigation  
-**Keywords**: LVLM Hallucination, Attention Intervention, Adaptive Decoding, Generated Text Attention, Training-free
+**Keywords**: LVLM Hallucination, Attention Intervention, Adaptive Decoding, Generated Text Attention, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/](https://en.papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/)  
 
 ## TL;DR
 Addressing the issue where "amplifying image attention suppresses hallucinations but leads to repetitive and wordy output," this paper discovers that real object tokens possess higher attention to the **previously generated text** $T_p$ than hallucinated tokens. Consequently, the authors propose increasing attention specifically to $T_p$ (IAT). By further employing layer-wise thresholds to control "when to intervene" and a head-wise amplification matrix to control "how much to amplify" (AdaIAT), they significantly reduce hallucination rates (CS/CI) on LLaVA-1.5, Janus-Pro, and Qwen2.5-VL with almost no loss in text diversity.

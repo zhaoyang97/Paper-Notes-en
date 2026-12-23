@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 521e5b723952b30b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gauge Flow Matching: Efficient Constrained Generative Modeling over General Convex Set and Beyond
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 521e5b723952b30b
 **Code**: TBD  
 **Area**: Generative Models / Constrained Generation  
 **Keywords**: Constrained generative modeling, flow matching, gauge mapping, reflective sampling, feasibility assurance  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/](https://en.papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/)  
 
 ## TL;DR
 This paper proposes Gauge Flow Matching (GFM), which uses an explicit bijective gauge mapping to equivalently transform constrained generation problems on arbitrary compact convex sets to a unit ball. This allows for low-complexity reflection/projection within the ball to strictly guarantee feasibility before mapping back to the original space. GFM achieves "100% constraint satisfaction + high quality + high speed" with overhead close to standard flow matching and extends to non-convex sets like star-convex and geodesically convex sets.

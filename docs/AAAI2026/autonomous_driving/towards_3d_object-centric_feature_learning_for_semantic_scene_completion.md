@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad2e324841fd7073
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/towards_3d_object-centric_feature_learning_for_semantic_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/towards_3d_object-centric_feature_learning_for_semantic_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards 3D Object-Centric Feature Learning for Semantic Scene Completion
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13031](https://arxiv.org/abs/2511.13031)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Semantic Scene Completion
-**Keywords**: Semantic Scene Completion, Object-Centric Learning, MobileSAM, Linear Attention, BEV Representation
+**Keywords**: Semantic Scene Completion, Object-Centric Learning, MobileSAM, Linear Attention, BEV Representation  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/towards_3d_object-centric_feature_learning_for_semantic_scene_completion/](https://en.papernotes.org/AAAI2026/autonomous_driving/towards_3d_object-centric_feature_learning_for_semantic_scene_completion/)  
 
 ## TL;DR
 

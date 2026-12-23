@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81378d885b6c78cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_nlp/agent_warpp_workflow_adherence_via_runtime_parallel_personalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_nlp/agent_warpp_workflow_adherence_via_runtime_parallel_personalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent WARPP: Workflow Adherence via Runtime Parallel Personalization
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.19543](https://arxiv.org/abs/2507.19543)  
 **Code**: Yes (mentioned as open-source in the paper, see the original text for links)  
 **Area**: Dialogue Systems  
-**Keywords**: Workflow Adherence, Multi-Agent Orchestration, Runtime Personalization, Task-Oriented Dialogue, Conditional Branch Pruning
+**Keywords**: Workflow Adherence, Multi-Agent Orchestration, Runtime Personalization, Task-Oriented Dialogue, Conditional Branch Pruning  
+**Web**: [https://en.papernotes.org/ICML2025/medical_nlp/agent_warpp_workflow_adherence_via_runtime_parallel_personalization/](https://en.papernotes.org/ICML2025/medical_nlp/agent_warpp_workflow_adherence_via_runtime_parallel_personalization/)  
 
 ## TL;DR
 

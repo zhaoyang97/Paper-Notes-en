@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a285d79527a1896b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/) for clean math rendering, diagrams, and cross-venue search.
+
 # I-RAVEN-X: Benchmarking Generalization and Robustness of Analogical and Mathematical Reasoning in Large Language and Reasoning Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17496](https://arxiv.org/abs/2510.17496)  
 **Code**: [GitHub](https://github.com/IBM/raven-large-language-models)  
 **Area**: LLM Reasoning
-**Keywords**: abstract reasoning, Raven's Progressive Matrices, LRM, analogical reasoning, robustness
+**Keywords**: abstract reasoning, Raven's Progressive Matrices, LRM, analogical reasoning, robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/)  
 
 ## TL;DR
 This paper introduces I-RAVEN-X, an enhanced symbolic reasoning benchmark that evaluates the generalization and robustness of analogical and mathematical reasoning in LLMs and LRMs by increasing operand complexity, attribute range, and perceptual uncertainty. Results show that LRMs significantly outperform LLMs under deterministic reasoning, but suffer sharp performance degradation under uncertain reasoning conditions.

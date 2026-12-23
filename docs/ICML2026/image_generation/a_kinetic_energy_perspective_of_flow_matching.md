@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f021ee5a91e21590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Kinetic Energy Perspective of Flow Matching
 
 **Conference**: ICML2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: f021ee5a91e21590
 **Code**: Code not provided by the paper  
 **Area**: Image Generation / Flow Matching / Generative Model Diagnostics  
 **Keywords**: Flow Matching, Kinetic Path Energy, Memorization, Trajectory Diagnostics, Inference-time Regulation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/](https://en.papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/)  
 
 ## TL;DR
 This paper treats flow matching sampling trajectories as particle motions and defines Kinetic Path Energy (KPE) to measure the cumulative kinetic energy of the generation process for each sample. Based on this, a training-free strategy called Kinetic Trajectory Shaping (KTS) is proposed to enhance generation quality while suppressing memorization caused by late-stage energy spikes.

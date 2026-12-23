@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6ab16310fc3f7ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces
 
 **Conference**: ICML 2025  
 **arXiv**: [2510.11168](https://arxiv.org/abs/2510.11168)  
 **Code**: [xmc-aalto/elmo](https://github.com/xmc-aalto/elmo)  
 **Area**: Recommendation Systems  
-**Keywords**: Extreme Multilabel Classification, Low-precision Training, Peak Memory Optimization, Float8, Large-scale Output Space
+**Keywords**: Extreme Multilabel Classification, Low-precision Training, Peak Memory Optimization, Float8, Large-scale Output Space  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/](https://en.papernotes.org/ICML2025/recommender/elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/)  
 
 ## TL;DR
 

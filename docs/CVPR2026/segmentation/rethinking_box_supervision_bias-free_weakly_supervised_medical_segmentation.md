@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcaee3c368728b22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Box Supervision: Bias-Free Weakly Supervised Medical Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Rethinking_Box_Supervision_Bias-Free_Weakly_Supervised_Medical_Segmentation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Semantic Segmentation / Weakly Supervised Learning / Medical Imaging  
-**Keywords**: Weakly supervised segmentation, box supervision, medical imaging, differentiable transformation, scale consistency
+**Keywords**: Weakly supervised segmentation, box supervision, medical imaging, differentiable transformation, scale consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/)  
 
 ## TL;DR
 Addressing the "box-shaped bias" where box supervision causes predictions to tend toward rectangles, the authors propose the WeakMed framework. It uses a differentiable Mask-to-Box (M2B) transformation to project predicted masks onto box-aligned representations to eliminate shape bias, and a Scale Consistency (SC) loss to compensate for fine-grained information lost by M2B. Both components are only enabled during training, require no architectural changes, and incur zero inference overhead. WeakMed significantly outperforms existing weakly supervised methods across 9 tasks, 9 datasets, and 6 modalities, approaching full supervision performance.

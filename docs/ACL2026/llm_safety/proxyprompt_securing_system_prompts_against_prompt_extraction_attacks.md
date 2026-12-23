@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 269b4c05ee337667
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProxyPrompt: Securing System Prompts against Prompt Extraction Attacks
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2505.11459](https://arxiv.org/abs/2505.11459)  
 **Code**: [GitHub](https://github.com/boschresearch/proxyprompt)  
 **Area**: LLM Security / Prompt Protection / System Prompt Privacy  
-**Keywords**: System Prompt Protection, Prompt Extraction, Soft Prompt, Semantic Leakage Detection, LLM Security
+**Keywords**: System Prompt Protection, Prompt Extraction, Soft Prompt, Semantic Leakage Detection, LLM Security  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/](https://en.papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/)  
 
 ## TL;DR
 Instead of instructing the model "not to leak the system prompt," ProxyPrompt replaces the original prompt with a functionally equivalent but semantically obfuscated proxy prompt. This maintains task utility while ensuring that extracted prompts are difficult to use for replicating the original task, achieving a 94.70% protection rate across 264 configurations, significantly higher than filter-based and instruction-based defenses.

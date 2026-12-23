@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: b7f23fac920d785f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Look-ahead Reasoning with a Learned Model in Imperfect Information Games
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: b7f23fac920d785f
 **Code**: To be confirmed  
 **Area**: reinforcement learning / game theory  
 **Keywords**: imperfect-information games, test-time reasoning, learned environment models, MuZero, abstraction, continual resolving, CFR, Nash equilibrium  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/](https://en.papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/)  
 
 ## TL;DR
 This paper proposes LAMIR, which learns an **imperfect-information game model with abstraction** from interaction trajectories without explicit game rules. This allows the MuZero-style "learn a model then perform look-ahead reasoning" paradigm to operate in large-scale imperfect-information games in a theoretically sound manner for the first time.

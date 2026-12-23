@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5769ee21d6045237
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/adahuman_animatable_detailed_3d_human_generation_with_compositional_multiview_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/adahuman_animatable_detailed_3d_human_generation_with_compositional_multiview_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaHuman: Animatable Detailed 3D Human Generation with Compositional Multiview Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.24877](https://arxiv.org/abs/2505.24877)  
 **Code**: [https://nvlabs.github.io/AdaHuman](https://nvlabs.github.io/AdaHuman) (code and models to be released)  
 **Area**: Human Understanding  
-**Keywords**: 3D human reconstruction, 3D Gaussian splatting, multiview diffusion model, pose-conditioned generation, animatable avatar
+**Keywords**: 3D human reconstruction, 3D Gaussian splatting, multiview diffusion model, pose-conditioned generation, animatable avatar  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/adahuman_animatable_detailed_3d_human_generation_with_compositional_multiview_di/](https://en.papernotes.org/ICCV2025/human_understanding/adahuman_animatable_detailed_3d_human_generation_with_compositional_multiview_di/)  
 
 ## TL;DR
 

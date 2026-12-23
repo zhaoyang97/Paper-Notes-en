@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a6653147a30e12c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=W7YRskO47j](https://openreview.net/forum?id=W7YRskO47j)  
 **Code**: Project Page https://balamuruganthambiraja.github.io/CLUTCH (Commitment to open-source code, data, and models)  
 **Area**: Human Understanding / Hand Motion Generation  
-**Keywords**: Hand Motion Generation, Text-to-Motion, VQ-VAE, Motion Language Model, Auto-labeling
+**Keywords**: Hand Motion Generation, Text-to-Motion, VQ-VAE, Motion Language Model, Auto-labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/](https://en.papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/)  
 
 ## TL;DR
 CLUTCH utilizes a triad of "32,000 VLM-auto-labeled in-the-wild hand motion data (3D-HIW) + a SHIFT decomposed VQ-VAE that discretizes trajectory/pose and left/right hands separately + LLM fine-tuning with geometric reconstruction loss in the motion space." For the first time, text $\leftrightarrow$ hand motion modeling is achieved in "in-the-wild" scenarios (e.g., playing piano, kneading dough, writing), achieving SOTA performance in both text-to-motion and motion-to-text tasks.

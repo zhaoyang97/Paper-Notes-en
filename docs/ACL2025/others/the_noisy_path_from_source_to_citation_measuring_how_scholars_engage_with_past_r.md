@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 49d719f9e2168e53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/the_noisy_path_from_source_to_citation_measuring_how_scholars_engage_with_past_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/the_noisy_path_from_source_to_citation_measuring_how_scholars_engage_with_past_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Noisy Path from Source to Citation: Measuring How Scholars Engage with Past Research
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 49d719f9e2168e53
 **Code**: [hongcchen/citation](https://github.com/hongcchen/citation)  
 **Area**: Bibliometrics / Scientific Citation Analysis  
 **Keywords**: citation fidelity, telephone effect, bibliometrics, scientific information change, knowledge transmission  
+**Web**: [https://en.papernotes.org/ACL2025/others/the_noisy_path_from_source_to_citation_measuring_how_scholars_engage_with_past_r/](https://en.papernotes.org/ACL2025/others/the_noisy_path_from_source_to_citation_measuring_how_scholars_engage_with_past_r/)  
 
 ## TL;DR
 

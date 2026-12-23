@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f864dbd66282d550
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/formal_verification_of_diffusion_auctions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/formal_verification_of_diffusion_auctions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Formal Verification of Diffusion Auctions
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08765](https://arxiv.org/abs/2511.08765)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Diffusion auctions, formal verification, model checking, game theory, strategy logic
+**Keywords**: Diffusion auctions, formal verification, model checking, game theory, strategy logic  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/formal_verification_of_diffusion_auctions/](https://en.papernotes.org/AAAI2026/reinforcement_learning/formal_verification_of_diffusion_auctions/)  
 
 ## TL;DR
 

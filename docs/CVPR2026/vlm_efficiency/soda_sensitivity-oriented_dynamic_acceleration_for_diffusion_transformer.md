@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 137bbfd21acf753a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/soda_sensitivity-oriented_dynamic_acceleration_for_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/soda_sensitivity-oriented_dynamic_acceleration_for_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # SODA: Sensitivity-Oriented Dynamic Acceleration for Diffusion Transformer
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.07057](https://arxiv.org/abs/2603.07057)  
 **Code**: [leaves162/SODA](https://github.com/leaves162/SODA)  
 **Area**: Model Compression  
-**Keywords**: Diffusion Transformer, Training-free Acceleration, Caching, Pruning, Sensitivity Modeling, Dynamic Programming
+**Keywords**: Diffusion Transformer, Training-free Acceleration, Caching, Pruning, Sensitivity Modeling, Dynamic Programming  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/soda_sensitivity-oriented_dynamic_acceleration_for_diffusion_transformer/](https://en.papernotes.org/CVPR2026/vlm_efficiency/soda_sensitivity-oriented_dynamic_acceleration_for_diffusion_transformer/)  
 
 ## TL;DR
 

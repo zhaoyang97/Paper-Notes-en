@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 608568ab5173a81e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Mini Experts: Overcoming the Linear Layer Bottleneck in Multiple Instance Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 608568ab5173a81e
 **Code**: [https://github.com/mahmoodlab/mammoth](https://github.com/mahmoodlab/mammoth)  
 **Area**: Computational Pathology / Whole-Slide Image Classification / Multiple Instance Learning  
 **Keywords**: Multiple Instance Learning, Mixture of Experts, Computational Pathology, Whole-Slide Image, Soft Routing, Low-Rank  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/](https://en.papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/)  
 
 ## TL;DR
 This paper identifies the "task-specific linear layer," often overlooked in Multiple Instance Learning (MIL) pipelines, as the performance bottleneck. It proposes MAMMOTH, a plug-and-play multi-head soft-routing MoE module, to replace this layer. Without increasing the parameter count, MAMMOTH significantly improves the performance of any MIL model (including simple max/mean pooling).

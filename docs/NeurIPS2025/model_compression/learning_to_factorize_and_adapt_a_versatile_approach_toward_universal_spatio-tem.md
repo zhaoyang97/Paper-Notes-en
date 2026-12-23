@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fccddd58aa8c217f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Factorize and Adapt: A Versatile Approach Toward Universal Spatio-Temporal Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.12083](https://arxiv.org/abs/2601.12083)  
 **Code**: [GitHub](https://github.com/CityMind-Lab/FactoST)  
 **Area**: Model Compression
-**Keywords**: spatio-temporal foundation models, time series forecasting, factorization paradigm, spatio-temporal adaptation, zero-shot generalization
+**Keywords**: spatio-temporal foundation models, time series forecasting, factorization paradigm, spatio-temporal adaptation, zero-shot generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/](https://en.papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/)  
 
 ## TL;DR
 

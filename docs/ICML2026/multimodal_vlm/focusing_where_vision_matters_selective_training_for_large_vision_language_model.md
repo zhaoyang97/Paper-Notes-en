@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1515354b8b490cc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/focusing_where_vision_matters_selective_training_for_large_vision_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/focusing_where_vision_matters_selective_training_for_large_vision_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focusing Where Vision Matters: Selective Training for Large Vision Language Models via Visual Information Gain
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.17186](https://arxiv.org/abs/2602.17186)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Information Gain, Selective Training, Language Bias, Token-level Loss Masking, Data-efficient Instruction Tuning
+**Keywords**: Visual Information Gain, Selective Training, Language Bias, Token-level Loss Masking, Data-efficient Instruction Tuning  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/focusing_where_vision_matters_selective_training_for_large_vision_language_model/](https://en.papernotes.org/ICML2026/multimodal_vlm/focusing_where_vision_matters_selective_training_for_large_vision_language_model/)  
 
 ## TL;DR
 This paper proposes **Visual Information Gain (VIG)**—a visual dependency metric based on the log-ratio of perplexity between "with image vs. without image (proxied by a blurred image)." VIG quantifies "to what extent a data sample or a specific token depends on the image." Based on this, selective instruction tuning is performed: loss is computed only on high-VIG samples and tokens. This allows LLaVA-1.5-13B to outperform vanilla training across the board using only 21% of effective tokens, while significantly mitigating language bias and hallucinations.

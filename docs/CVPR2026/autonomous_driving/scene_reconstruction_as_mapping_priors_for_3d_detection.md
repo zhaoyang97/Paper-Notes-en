@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52d9f47f44cafa41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scene Reconstruction as Mapping Priors for 3D Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.22997](https://arxiv.org/abs/2605.22997)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Detection, Scene Reconstruction, Mapping Priors, 3DGS, Gated Fusion
+**Keywords**: 3D Detection, Scene Reconstruction, Mapping Priors, 3DGS, Gated Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/)  
 
 ## TL;DR
 This work repurposes "maps" originally intended for planning in autonomous driving for perception—utilizing automatically reconstructed surfel/3DGS scenes as "mapping priors" to replace expensive manual HD maps. A gated fusion module adaptively integrates these priors with LiDAR/camera inputs, outperforming temporal fusion SOTA using 100 frames with only 4 frames on the Waymo Open Dataset.

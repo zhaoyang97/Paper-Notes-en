@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a52429a58638503
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiVid: LLM-Guided Video Saliency For Content-Aware VOD And Live Streaming
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.14214](https://arxiv.org/abs/2602.14214)  
 **Code**: TBD  
 **Area**: Time Series  
-**Keywords**: video saliency, LLM-as-judge, content-aware streaming, time series forecasting, adaptive bitrate
+**Keywords**: video saliency, LLM-as-judge, content-aware streaming, time series forecasting, adaptive bitrate  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/](https://en.papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/)  
 
 ## TL;DR
 The HiVid framework is proposed, marking the first use of LLMs as human proxies to generate content importance weights for video chunks. Through a perception module (sliding window scoring), a ranking module (LLM-guided merge sort to remove scoring bias), and a prediction module (multimodal time series forecasting for adaptive latency), it achieves content-aware streaming. HiVid improves VOD PLCC by 11.5%, live streaming prediction by 26%, and human MOS correlation by 14.7%.

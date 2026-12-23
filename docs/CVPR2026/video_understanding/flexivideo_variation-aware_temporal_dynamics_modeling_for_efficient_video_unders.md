@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c95d84e6a9c23c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexiVideo: Variation-Aware Temporal Dynamics Modeling for Efficient Video Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_FlexiVideo_Variation-Aware_Temporal_Dynamics_Modeling_for_Efficient_Video_Understanding_CVPR_2026_paper.html)  
 **Code**: https://github.com/AI9Stars/FlexiVideo  
 **Area**: Video Understanding  
-**Keywords**: Video MLLM, Temporal Dynamics Modeling, Efficient Encoding, Visual Confusion, Adaptive Segmentation
+**Keywords**: Video MLLM, Temporal Dynamics Modeling, Efficient Encoding, Visual Confusion, Adaptive Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/](https://en.papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/)  
 
 ## TL;DR
 FlexiVideo replaces the fixed multi-frame encoding window with a mechanism that first segments video into "internally stable" scene clips based on frame differencing. It then employs a shared 3D convolutional kernel with dynamic temporal window adjustment for scene-level encoding. This approach reduces visual tokens by 43.5% while consistently outperforming Qwen2.5-VL-3B across six video benchmarks.

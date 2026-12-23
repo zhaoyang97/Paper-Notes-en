@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 576a9818aa3169fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/well_begun_is_half_done_low-resource_preference_alignment_by_weak-to-strong_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/well_begun_is_half_done_low-resource_preference_alignment_by_weak-to-strong_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Well Begun is Half Done: Low-resource Preference Alignment by Weak-to-Strong Decoding
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.07434](https://arxiv.org/abs/2506.07434)  
 **Code**: Yes (open-sourced code, datasets, and Pilot-3B model)  
 **Area**: Others  
-**Keywords**: preference alignment, low-resource, weak-to-strong decoding, speculative decoding, alignment tax
+**Keywords**: preference alignment, low-resource, weak-to-strong decoding, speculative decoding, alignment tax  
+**Web**: [https://en.papernotes.org/ACL2025/others/well_begun_is_half_done_low-resource_preference_alignment_by_weak-to-strong_deco/](https://en.papernotes.org/ACL2025/others/well_begun_is_half_done_low-resource_preference_alignment_by_weak-to-strong_deco/)  
 
 ## TL;DR
 

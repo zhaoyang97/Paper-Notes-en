@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 544754bb2aa53410
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisualOverload: Probing Visual Understanding of VLMs in Really Dense Scenes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.25339](https://arxiv.org/abs/2509.25339)  
 **Code**: https://paulgavrikov.github.io/visualoverload (Evaluation server + Private ground truth)  
 **Area**: Multimodal VLM  
-**Keywords**: VQA benchmark, Dense scenes, Fine-grained perception, Counting/OCR, Logical consistency
+**Keywords**: VQA benchmark, Dense scenes, Fine-grained perception, Counting/OCR, Logical consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/](https://en.papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/)  
 
 ## TL;DR
 This paper constructs VisualOverload using 150 public domain paintings with ultra 4K resolution and highly dense human activities. It is a VQA benchmark featuring 2,720 human-annotated QA pairs with private ground truth, specifically designed to test foundational perception (Activity/Attribute/Counting/OCR/Reasoning/Scene Classification) of VLMs in "visual overload" scenarios. Experimental results across 37 models show that even the strongest model, o3, achieves only 19.6% accuracy on the hardest subset, suggesting that the notion that "foundational visual understanding has been solved" is an illusion.

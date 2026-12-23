@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 96026ab77276dcfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Directional Non-Commutative Monoidal Structures for Compositional Embeddings in Machine Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15507](https://arxiv.org/abs/2505.15507)  
 **Code**: None (purely theoretical work)  
 **Area**: Other
-**Keywords**: non-commutative algebra, compositional embeddings, monoidal structure, interchange law, positional encoding, SSM, Transformer
+**Keywords**: non-commutative algebra, compositional embeddings, monoidal structure, interchange law, positional encoding, SSM, Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/](https://en.papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/)  
 
 ## TL;DR
 This paper proposes an algebraic framework based on directional non-commutative monoid operators, providing a unified mathematical foundation for multi-dimensional compositional embeddings and unifying SSM recurrence, Transformer self-attention, and RoPE positional encoding as special cases.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d61c105fd111830a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Special Unitary Parameterized Estimators of Rotation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VaS6xcDrTb](https://openreview.net/forum?id=VaS6xcDrTb)  
 **Code**: https://github.com/akschion/SUPER  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Rotation Estimation, Wahba's Problem, SU(2), SO(3), Rotation Representations
+**Keywords**: Rotation Estimation, Wahba's Problem, SU(2), SO(3), Rotation Representations  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/](https://en.papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/)  
 
 ## TL;DR
 This paper re-derives the classical Wahba rotation estimation problem using the special unitary group $SU(2)$, yielding linear quaternion constraints, a closed-form two-point solution, and two network-oriented continuous rotation representations. Among these, 2-vec generally outperforms Gram-Schmidt within the same dimensionality, and QuadMobius achieves state-of-the-art or competitive results across multiple rotation learning tasks.

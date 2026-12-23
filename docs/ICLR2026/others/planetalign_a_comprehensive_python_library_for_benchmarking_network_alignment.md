@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6c09dd243cb1f9e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/planetalign_a_comprehensive_python_library_for_benchmarking_network_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/planetalign_a_comprehensive_python_library_for_benchmarking_network_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlanetAlign: A Comprehensive Python Library for Benchmarking Network Alignment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.21366](https://arxiv.org/abs/2505.21366)  
 **Code**: [GitHub](https://github.com/yq-leo/PlanetAlign)  
 **Area**: LLM Evaluation  
-**Keywords**: Network Alignment, Benchmark Library, Graph Matching, Optimal Transport, Evaluation Framework
+**Keywords**: Network Alignment, Benchmark Library, Graph Matching, Optimal Transport, Evaluation Framework  
+**Web**: [https://en.papernotes.org/ICLR2026/others/planetalign_a_comprehensive_python_library_for_benchmarking_network_alignment/](https://en.papernotes.org/ICLR2026/others/planetalign_a_comprehensive_python_library_for_benchmarking_network_alignment/)  
 
 ## TL;DR
 

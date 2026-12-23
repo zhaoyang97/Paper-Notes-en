@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dff5be4eb3f2edf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/socialgesture_delving_into_multi-person_gesture_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/socialgesture_delving_into_multi-person_gesture_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SocialGesture: Delving into Multi-Person Gesture Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02244](https://arxiv.org/abs/2504.02244)  
 **Code**: [huggingface.co/datasets/IrohXu/SocialGesture](https://huggingface.co/datasets/IrohXu/SocialGesture)  
 **Area**: Human Understanding  
-**Keywords**: Multi-person gesture recognition, social gesture dataset, deictic gestures, video understanding, Visual Question Answering (VQA)
+**Keywords**: Multi-person gesture recognition, social gesture dataset, deictic gestures, video understanding, Visual Question Answering (VQA)  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/socialgesture_delving_into_multi-person_gesture_understanding/](https://en.papernotes.org/CVPR2025/human_understanding/socialgesture_delving_into_multi-person_gesture_understanding/)  
 
 ## TL;DR
 

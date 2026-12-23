@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66cbed2be1652303
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weight Space Representation Learning via Neural Field Adaptation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Weight_Space_Representation_Learning_via_Neural_Field_Adaptation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Self-supervised / Representation Learning (Weight Space Representation, Neural Fields)  
-**Keywords**: Weight space representation, neural field INR, multiplicative LoRA, permutation symmetry, weight diffusion generation
+**Keywords**: Weight space representation, neural field INR, multiplicative LoRA, permutation symmetry, weight diffusion generation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/](https://en.papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/)  
 
 ## TL;DR
 This paper proposes using a "pretrained neural field base model + multiplicative LoRA (mLoRA) + asymmetric masking" to constrain network weights fitted to individual samples into structured representations. This ensures that INR weights possess high-quality reconstructability, support weight diffusion model generation, and maintain semantic separability, significantly outperforming the prior weight space method HyperDiffusion on FFHQ and ShapeNet.

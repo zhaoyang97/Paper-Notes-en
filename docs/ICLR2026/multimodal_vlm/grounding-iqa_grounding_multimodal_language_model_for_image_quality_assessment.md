@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e560671373e332ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding-IQA: Grounding Multimodal Language Models for Image Quality Assessment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2411.17237](https://arxiv.org/abs/2411.17237)  
 **Code**: [https://github.com/zhengchen1999/Grounding-IQA](https://github.com/zhengchen1999/Grounding-IQA)  
 **Area**: Object Detection / Multimodal VLM / Image Quality Assessment  
-**Keywords**: Image Quality Assessment, Spatial Localization, Multimodal LLM, Fine-grained Perception, Grounding
+**Keywords**: Image Quality Assessment, Spatial Localization, Multimodal LLM, Fine-grained Perception, Grounding  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/](https://en.papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/)  
 
 ## TL;DR
 By combining spatial localization (referring + grounding) with image quality assessment, the GIQA-160K dataset was constructed to train multimodal LLMs to generate quality descriptions with bounding boxes and spatial VQA, significantly outperforming general MLLMs in fine-grained quality perception.

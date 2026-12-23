@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7eb144eb66814181
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-HMR: Multi-Person Whole-Body Human Mesh Recovery in a Single Shot
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.14654](https://arxiv.org/abs/2402.14654)  
 **Code**: [https://github.com/naver/multi-hmr](https://github.com/naver/multi-hmr)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Multi-Person Whole-Body Pose Estimation, Single-Shot Detection, SMPL-X, Synthetic Dataset
+**Keywords**: Human Mesh Recovery, Multi-Person Whole-Body Pose Estimation, Single-Shot Detection, SMPL-X, Synthetic Dataset  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/](https://en.papernotes.org/ECCV2024/human_understanding/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/)  
 
 ## TL;DR
 

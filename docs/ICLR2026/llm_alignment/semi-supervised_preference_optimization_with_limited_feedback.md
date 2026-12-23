@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c703fa1ed20d991
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-Supervised Preference Optimization with Limited Feedback
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ghwxbTx7do](https://openreview.net/forum?id=ghwxbTx7do)  
 **Code**: https://github.com/MLAI-Yonsei/SSPO  
 **Area**: Alignment RLHF  
-**Keywords**: Preference Optimization, Semi-supervised Learning, Pseudo-labeling, Reward Threshold, Data Efficiency
+**Keywords**: Preference Optimization, Semi-supervised Learning, Pseudo-labeling, Reward Threshold, Data Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/](https://en.papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/)  
 
 ## TL;DR
 SSPO reformulates preference optimization as a probabilistic classification problem. It learns a reward threshold from a small amount of paired preference labels that can reliably separate "winning" and "losing" responses. This threshold is then used to assign pseudo-labels to a massive amount of unpaired samples (e.g., SFT data), which are jointly trained using a curriculum scheduling. Using only 1% of UltraFeedback, SSPO consistently outperforms strong baselines trained on 10% of the data.

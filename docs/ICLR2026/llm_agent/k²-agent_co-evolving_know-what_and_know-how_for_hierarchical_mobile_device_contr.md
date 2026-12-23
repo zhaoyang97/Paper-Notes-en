@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ecdca714ff3a901a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/) for clean math rendering, diagrams, and cross-venue search.
+
 # K²-Agent: Co-Evolving Know-What and Know-How for Hierarchical Mobile Device Control
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ecdca714ff3a901a
 **Code**: To be confirmed  
 **Area**: LLM Agent / Mobile Device Control / GUI Agent  
 **Keywords**: Mobile Device Control, Hierarchical Agent, Declarative & Procedural Knowledge, GRPO, Self-Evolution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/](https://en.papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/)  
 
 ## TL;DR
 Inspired by the human cognitive systems of "knowing what" (declarative) and "knowing how" (procedural), K²-Agent utilizes a high-level planner running an SRLR self-evolution loop to refine task knowledge and a low-level executor using curriculum C-GRPO to learn operational skills. These two components co-evolve in a closed loop. Using only raw screenshots and open-source 7B/72B backbones, it achieves a new SOTA of 76.1% success rate on AndroidWorld.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d9d2ca83757ecb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Convex Decomposition via Feature Fields
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Learning_Convex_Decomposition_via_Feature_Fields_CVPR_2026_paper.html)  
 **Code**: None (Project page <https://research.nvidia.com/labs/sil/projects/learning-convex-decomp/>)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Convex Decomposition, Feature Fields, Self-Supervised Contrastive Learning, 3D Shapes, Physical Simulation Acceleration
+**Keywords**: Convex Decomposition, Feature Fields, Self-Supervised Contrastive Learning, 3D Shapes, Physical Simulation Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/](https://en.papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/)  
 
 ## TL;DR
 The NP-hard combinatorial search problem of decomposing a 3D shape into several convex parts is reformulated as a feature learning problem: learning a continuous feature field on the shape surface followed by clustering. By designing a self-supervised contrastive loss derived from the geometric definition of convexity, the authors train the **first feed-forward, open-world** convex decomposition model. This model comprehensively outperforms classical methods like V-HACD and CoACD in terms of concavity and reconstruction error, and can directly generalize to meshes, CAD models, point clouds, and 3D Gaussians.

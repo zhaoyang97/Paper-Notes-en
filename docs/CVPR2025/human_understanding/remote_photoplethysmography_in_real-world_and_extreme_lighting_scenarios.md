@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b380a46b50633f08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/remote_photoplethysmography_in_real-world_and_extreme_lighting_scenarios/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/remote_photoplethysmography_in_real-world_and_extreme_lighting_scenarios/) for clean math rendering, diagrams, and cross-venue search.
+
 # Remote Photoplethysmography in Real-World and Extreme Lighting Scenarios
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.11465](https://arxiv.org/abs/2503.11465)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Remote Photoplethysmography (rPPG), Heart Rate Estimation, Illumination Interference, Self-Supervised Decoupling, Video Transformer
+**Keywords**: Remote Photoplethysmography (rPPG), Heart Rate Estimation, Illumination Interference, Self-Supervised Decoupling, Video Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/remote_photoplethysmography_in_real-world_and_extreme_lighting_scenarios/](https://en.papernotes.org/CVPR2025/human_understanding/remote_photoplethysmography_in_real-world_and_extreme_lighting_scenarios/)  
 
 ## TL;DR
 

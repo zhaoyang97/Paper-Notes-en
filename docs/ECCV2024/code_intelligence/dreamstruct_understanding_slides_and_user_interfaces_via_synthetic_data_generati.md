@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dab8edfb82832ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamStruct: Understanding Slides and User Interfaces via Synthetic Data Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2410.00201](https://arxiv.org/abs/2410.00201)  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: Synthetic Data Generation, Slide Understanding, User Interface Understanding, Code Generation, Structured Vision
+**Keywords**: Synthetic Data Generation, Slide Understanding, User Interface Understanding, Code Generation, Structured Vision  
+**Web**: [https://en.papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/](https://en.papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/)  
 
 ## TL;DR
 

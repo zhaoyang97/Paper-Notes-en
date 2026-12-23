@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f1ab5046b8dfd22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/lite_any_stereo_efficient_zero-shot_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/lite_any_stereo_efficient_zero-shot_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lite Any Stereo: Efficient Zero-Shot Stereo Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.16555](https://arxiv.org/abs/2511.16555)  
 **Code**: [tomtomtommi/LiteAnyStereo](https://tomtomtommi.github.io/LiteAnyStereo/)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Matching, Zero-shot Generalization, Efficient Inference, Hybrid Cost Aggregation, Knowledge Distillation
+**Keywords**: Stereo Matching, Zero-shot Generalization, Efficient Inference, Hybrid Cost Aggregation, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/lite_any_stereo_efficient_zero-shot_stereo_matching/](https://en.papernotes.org/CVPR2026/depth_stereo/lite_any_stereo_efficient_zero-shot_stereo_matching/)  
 
 ## TL;DR
 

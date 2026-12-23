@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34020c373b7e6134
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Variational Approach for Mitigating Entity Bias in Relation Extraction
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.11381](https://arxiv.org/abs/2506.11381)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Relation Extraction, Entity Bias, Variational Information Bottleneck, VIB, Debias
+**Keywords**: Relation Extraction, Entity Bias, Variational Information Bottleneck, VIB, Debias  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/](https://en.papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/)  
 
 ## TL;DR
 Proposes applying Variational Information Bottleneck (VIB) to entity debiasing in relation extraction. By mapping entities to a probability distribution $\mathcal{N}(\mu, \sigma)$ to compress entity-specific information while retaining task-relevant features, the variance $\sigma^2$ can quantify the model's level of reliance on entities vs. context. It achieves SOTA on both ID and OOD settings across three domains: TACRED, REFinD, and BioRED.

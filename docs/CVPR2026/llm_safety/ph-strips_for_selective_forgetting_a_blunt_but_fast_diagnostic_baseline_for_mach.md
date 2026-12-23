@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcc9eb38db9b4c5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/ph-strips_for_selective_forgetting_a_blunt_but_fast_diagnostic_baseline_for_mach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/ph-strips_for_selective_forgetting_a_blunt_but_fast_diagnostic_baseline_for_mach/) for clean math rendering, diagrams, and cross-venue search.
+
 # pH-Strips for Selective Forgetting: A Blunt but Fast Diagnostic Baseline for Machine Unlearning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_pH-Strips_for_Selective_Forgetting_A_Blunt_but_Fast_Diagnostic_Baseline_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Machine Unlearning / AI Safety  
-**Keywords**: Machine Unlearning, Concept Erasing, Subspace Projection, Neural Collapse, Training-Free
+**Keywords**: Machine Unlearning, Concept Erasing, Subspace Projection, Neural Collapse, Training-Free  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/ph-strips_for_selective_forgetting_a_blunt_but_fast_diagnostic_baseline_for_mach/](https://en.papernotes.org/CVPR2026/llm_safety/ph-strips_for_selective_forgetting_a_blunt_but_fast_diagnostic_baseline_for_mach/)  
 
 ## TL;DR
 Proposes MUpHT, a **training-free, retention-free, and closed-form** machine unlearning method. By projecting away the low-dimensional subspace spanned by the target unlearning concepts in the features from the model weights, it produces a model "blind" to the target concepts within seconds (0.004 minutes on CIFAR-100, approx. 0.7 seconds for erasing nudity in Stable Diffusion). Positioned as a "litmus strip" for rapid diagnostic baselines in machine unlearning, its performance matches or even exceeds that of SalUn, which typically requires hours of training.

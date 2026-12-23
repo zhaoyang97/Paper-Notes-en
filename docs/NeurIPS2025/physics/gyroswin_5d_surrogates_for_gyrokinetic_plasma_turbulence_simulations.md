@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96220eed6986a43a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/gyroswin_5d_surrogates_for_gyrokinetic_plasma_turbulence_simulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/gyroswin_5d_surrogates_for_gyrokinetic_plasma_turbulence_simulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07314](https://arxiv.org/abs/2510.07314)  
 **Code**: [ml-jku/neural-gyrokinetics](https://github.com/ml-jku/neural-gyrokinetics)  
 **Area**: Scientific Computing
-**Keywords**: plasma turbulence, gyrokinetics, 5D surrogate model, Swin Transformer, nuclear fusion
+**Keywords**: plasma turbulence, gyrokinetics, 5D surrogate model, Swin Transformer, nuclear fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/gyroswin_5d_surrogates_for_gyrokinetic_plasma_turbulence_simulations/](https://en.papernotes.org/NeurIPS2025/physics/gyroswin_5d_surrogates_for_gyrokinetic_plasma_turbulence_simulations/)  
 
 ## TL;DR
 

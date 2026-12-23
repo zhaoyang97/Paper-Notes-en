@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0f04bc44b8f6bc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOT: Hadamard-based Optimized Training
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21261](https://arxiv.org/abs/2503.21261)  
 **Code**: [https://github.com/sungonuni/HOT](https://github.com/sungonuni/HOT)  
 **Area**: Model Compression  
-**Keywords**: Training Acceleration, Hadamard Transform, Gradient Quantization, Activation Compression, Mixed Precision
+**Keywords**: Training Acceleration, Hadamard Transform, Gradient Quantization, Activation Compression, Mixed Precision  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/](https://en.papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/)  
 
 ## TL;DR
 The HOT method is proposed. By analyzing the differentiated sensitivity of different gradient paths ($g_x$ for activation gradients and $g_m$ for weight gradients) in backpropagation, Hadamard transform and quantization are selectively applied: $g_x$ uses HT + INT4 to accelerate computation, while $g_m$ uses HLA + INT8 to save activation memory. This achieves a 75% activation memory saving and 2.6x GPU acceleration, with only a 0.17% accuracy drop on ImageNet for ViT-B.

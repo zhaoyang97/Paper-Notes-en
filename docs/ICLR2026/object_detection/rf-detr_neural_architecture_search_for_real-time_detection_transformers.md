@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cd488bfe83e200c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # RF-DETR: Neural Architecture Search for Real-Time Detection Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qHm5GePxTh](https://openreview.net/forum?id=qHm5GePxTh)  
 **Code**: https://github.com/roboflow/rf-detr (Available)  
 **Area**: Object Detection  
-**Keywords**: Real-Time Detection, DETR, Neural Architecture Search, Weight-Sharing, Accuracy-Latency Trade-off
+**Keywords**: Real-Time Detection, DETR, Neural Architecture Search, Weight-Sharing, Accuracy-Latency Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/](https://en.papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/)  
 
 ## TL;DR
 RF-DETR utilizes DINOv2 internet-scale pre-training combined with end-to-end weight-sharing NAS to train a "supernet." This approach allows a single training session to export an entire accuracy-latency Pareto curve via grid search without retraining. It is the first real-time detector to exceed 60 AP on COCO and outperforms GroundingDINO on the real-world dataset RF100-VL with a 20x speedup.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36b0270979dc7a74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/) for clean math rendering, diagrams, and cross-venue search.
+
 # MusicInfuser: Making Video Diffusion Listen and Dance
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.14505](https://arxiv.org/abs/2503.14505)  
 **Code**: Available (Project page, University of Washington)  
 **Area**: Video Generation / Diffusion Models / Multimodal  
-**Keywords**: Music-driven dance generation, video diffusion adaptation, layer adaptability, zero-initialized cross-attention, prior preservation
+**Keywords**: Music-driven dance generation, video diffusion adaptation, layer adaptability, zero-initialized cross-attention, prior preservation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/](https://en.papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/)  
 
 ## TL;DR
 Instead of training an audio-video model from scratch, MusicInfuser injects zero-initialized music-video modules into a pre-trained text-to-video diffusion model (Mochi). It utilizes a "layer adaptability" criterion to select only a few DiT layers for cross-attention adaptation, enabling the video diffusion model to "dance to music" within one day on a single GPU while preserving the text control and image quality priors of the original model.

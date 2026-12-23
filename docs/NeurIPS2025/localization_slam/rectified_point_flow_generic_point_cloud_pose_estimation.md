@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5f8789cc6d51ec2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectified Point Flow: Generic Point Cloud Pose Estimation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05282](https://arxiv.org/abs/2506.05282)  
 **Code**: [Project Page](https://rectified-pointflow.github.io/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: point cloud pose estimation, rectified flow, shape assembly, registration, symmetry handling
+**Keywords**: point cloud pose estimation, rectified flow, shape assembly, registration, symmetry handling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/](https://en.papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/)  
 
 ## TL;DR
 

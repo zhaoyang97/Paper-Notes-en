@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 297071997cc94e24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Sequence Models Tend to Memorize Geometrically; It Is Unclear Why
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.26745](https://arxiv.org/abs/2510.26745)  
 **Code**: https://github.com/shahriarnz14/geometric_memory  
 **Area**: Safety  
-**Keywords**: Geometric Memory, Associative Memory, Implicit Reasoning, Spectral Bias, Node2Vec, Transformer
+**Keywords**: Geometric Memory, Associative Memory, Implicit Reasoning, Spectral Bias, Node2Vec, Transformer  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/](https://en.papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/)  
 
 ## TL;DR
 This paper demonstrates that when Transformer / Mamba models memorize graph edges, they do not simply degenerate into lookup tables (associative memory). Instead, they spontaneously organize node embeddings into a "geometric memory" that encodes multi-hop global structures. Through path-star experiments, the authors prove this geometry makes implicit reasoning abnormally easy, yet its emergence cannot be attributed to supervision, capacity, or optimization pressure, leaving a new "memorization puzzle."

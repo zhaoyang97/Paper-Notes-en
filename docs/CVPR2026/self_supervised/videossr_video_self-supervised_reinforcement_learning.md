@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4dff06b0ac30d66e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/videossr_video_self-supervised_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/videossr_video_self-supervised_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoSSR: Video Self-Supervised Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Video_Video_Self-Supervised_Reinforcement_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/lcqysl/VideoSSR  
-**Keywords**: Video Understanding, RLVR, GRPO, Self-supervised, Smooth Reward
+**Keywords**: Video Understanding, RLVR, GRPO, Self-supervised, Smooth Reward  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/videossr_video_self-supervised_reinforcement_learning/](https://en.papernotes.org/CVPR2026/self_supervised/videossr_video_self-supervised_reinforcement_learning/)  
 
 ## TL;DR
 To address the dilemma where strong models are saturated by existing video RLVR datasets and manual annotation is too costly, VideoSSR automatically generates training data with verifiable answers from raw videos using three parameterizable self-supervised pretext tasks (anomaly grounding / object counting / temporal jigsaw). Combined with task-specific smooth reward functions for GRPO training, it improves Qwen3-VL-8B by an average of over 5% across 17 benchmarks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3504aa94eba05e93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Midway Network: Learning Representations for Recognition and Motion from Latent Dynamics
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3504aa94eba05e93
 **Code**: Provided in the paper (New York University, Chris Hoang & Mengye Ren)  
 **Area**: Self-Supervised Representation Learning / Video Representation Learning  
 **Keywords**: Self-Supervised Learning, Latent Space Dynamics, Inverse/Forward Dynamics, Optical Flow, Semantic Segmentation, Natural Video  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/](https://en.papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/)  
 
 ## TL;DR
 Midway Network transfers "latent dynamics modeling" from decision-making domains to natural videos. By employing a **midway top-down path** to infer latent motion variables between frames, combined with **dense forward prediction** and a **hierarchical structure**, it is the first method to successfully learn both "object recognition (semantic segmentation)" and "motion understanding (optical flow)" representations using only natural videos.

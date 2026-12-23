@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0023bc3cc1353461
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/low-rank_residual_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/low-rank_residual_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Rank Residual Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Low-Rank_Residual_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/JF-Tan/LRDM  
 **Area**: Diffusion Models / Image Restoration / Low-Rank Modeling  
-**Keywords**: Residual Diffusion, Low-Rank Subspace, Image Deraining, Asymmetric Diffusion, Adaptive Rank
+**Keywords**: Residual Diffusion, Low-Rank Subspace, Image Deraining, Asymmetric Diffusion, Adaptive Rank  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/low-rank_residual_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/low-rank_residual_diffusion_models/)  
 
 ## TL;DR
 LRDM identifies that in "near-domain image restoration" (tasks where source and target domains are already highly similar, such as deraining, deblurring, or deshadowing), degradation residuals are inherently low-rank. Consequently, it constrains the forward diffusion process within a low-rank residual subspace while maintaining the reverse process as full-rank. By adaptively adjusting the rank across time steps, the model theoretically tightens the variational lower bound and achieves superior restoration fidelity with fewer sampling steps.

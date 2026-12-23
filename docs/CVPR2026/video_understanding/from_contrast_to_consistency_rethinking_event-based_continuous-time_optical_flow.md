@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2354654bdf69acf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/from_contrast_to_consistency_rethinking_event-based_continuous-time_optical_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/from_contrast_to_consistency_rethinking_event-based_continuous-time_optical_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Contrast to Consistency: Rethinking Event-based Continuous-Time Optical Flow Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.25570](https://arxiv.org/abs/2605.25570)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Event Camera / Optical Flow Estimation  
-**Keywords**: Event camera, continuous-time optical flow, spatio-temporal structural consistency, self-supervised, curriculum learning
+**Keywords**: Event camera, continuous-time optical flow, spatio-temporal structural consistency, self-supervised, curriculum learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/from_contrast_to_consistency_rethinking_event-based_continuous-time_optical_flow/](https://en.papernotes.org/CVPR2026/video_understanding/from_contrast_to_consistency_rethinking_event-based_continuous-time_optical_flow/)  
 
 ## TL;DR
 Addressing the lack of dense ground truth (GT) for continuous-time event flow and the limitation of Contrast Maximization (CM) focusing only on "alignment to a point" while ignoring trajectory continuity, this paper proposes the **Spatio-Temporal Structural Consistency (STSC)** self-supervised paradigm. It treats events as samples on a spatio-temporal manifold rather than discrete points to be aligned. Combined with a bidirectional multi-scale network and curriculum-guided hybrid supervision, it achieves SOTA results on DSEC-Flow and MVSEC for both standard and high temporal resolution (HTR) flow (DSEC EPE 0.663, an 11.6% reduction relative to BFlow).

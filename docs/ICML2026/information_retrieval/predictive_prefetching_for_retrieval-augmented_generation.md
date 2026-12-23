@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9be8160999a88c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive Prefetching for Retrieval-Augmented Generation
 
 **Conference**: ICML2026  
 **arXiv**: [2605.17989](https://arxiv.org/abs/2605.17989)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval  
-**Keywords**: RAG, Asynchronous Retrieval, Predictive Prefetching, LLM Serving, Latency Optimization
+**Keywords**: RAG, Asynchronous Retrieval, Predictive Prefetching, LLM Serving, Latency Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/](https://en.papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/)  
 
 ## TL;DR
 By learning "semantic precursors appearing 8–16 tokens before uncertainty" from transformer hidden states and attention patterns, this paper introduces a trio consisting of RetrievalPredictor + ContextMonitor + QueryGenerator. This transforms RAG retrieval from a synchronous blocking process into predictive asynchronous prefetching. On benchmarks such as HotpotQA, it reduces end-to-end latency by 43.5% and Time to First Token (TTFT) by 62.4%, while maintaining answer quality within 1% of synchronous RAG.

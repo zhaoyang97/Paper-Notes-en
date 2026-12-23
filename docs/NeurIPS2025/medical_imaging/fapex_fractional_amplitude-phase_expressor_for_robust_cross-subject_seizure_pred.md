@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 47ce9be971c54806
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAPEX: Fractional Amplitude-Phase Expressor for Robust Cross-Subject Seizure Prediction
 
 **Conference**: NEURIPS2025 Spotlight  
@@ -22,6 +25,7 @@ content_hash: 47ce9be971c54806
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
 **Keywords**: seizure prediction, EEG, fractional Fourier transform, state-space model, phase-amplitude coupling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/](https://en.papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/)  
 
 ## TL;DR
 This paper proposes FAPEX, a framework that achieves adaptive time-frequency decomposition via a learnable Fractional Neural Frame Operator (FrNFO), combined with Amplitude-Phase Cross-Encoding (APCE) and Spatial Correlation Aggregation (SCA). FAPEX comprehensively outperforms 33 baseline methods across 12 cross-species, cross-modality seizure prediction benchmarks.

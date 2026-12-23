@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 19598fe4a5aefce6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/dlvp-clip_enhancing_fine-grained_zero-shot_anomaly_detection_via_dynamic_local_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/dlvp-clip_enhancing_fine-grained_zero-shot_anomaly_detection_via_dynamic_local_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # DLVP-CLIP: Enhancing Fine-Grained Zero-Shot Anomaly Detection via Dynamic Local Visual Prompting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 19598fe4a5aefce6
 **Code**: None  
 **Area**: Zero-Shot Anomaly Detection / Multimodal VLM  
 **Keywords**: Zero-Shot Anomaly Detection, CLIP, Dynamic Visual Prompting, Local Features, Wavelet Frequency Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/dlvp-clip_enhancing_fine-grained_zero-shot_anomaly_detection_via_dynamic_local_v/](https://en.papernotes.org/CVPR2026/object_detection/dlvp-clip_enhancing_fine-grained_zero-shot_anomaly_detection_via_dynamic_local_v/)  
 
 ## TL;DR
 To address the inherent contradiction in anomaly detection where CLIP is sensitive only to global semantics and fails to capture local details, DLVP-CLIP dynamically selects key local patches from images using attention maps as "visual prompts" injected into dual visual/textual encoders. Additionally, it separately strengthens high-frequency textures using wavelet frequency decomposition, pushing zero-shot anomaly detection/segmentation to new SOTA on 13 industrial and medical datasets.

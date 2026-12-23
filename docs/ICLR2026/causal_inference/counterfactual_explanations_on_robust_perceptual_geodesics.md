@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e2a83c966410e8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_explanations_on_robust_perceptual_geodesics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_explanations_on_robust_perceptual_geodesics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Explanations on Robust Perceptual Geodesics
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.18678](https://arxiv.org/abs/2601.18678)  
 **Code**: Code provided (anonymous)  
 **Area**: Human Understanding / Explainable AI / Image Generation  
-**Keywords**: Counterfactual Explanations, Geodesic Optimization, Perceptual Metrics, Adversarial Robustness, Interpretability
+**Keywords**: Counterfactual Explanations, Geodesic Optimization, Perceptual Metrics, Adversarial Robustness, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_explanations_on_robust_perceptual_geodesics/](https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_explanations_on_robust_perceptual_geodesics/)  
 
 ## TL;DR
 The PCG (Perceptual Counterfactual Geodesic) method is proposed to generate semantically faithful counterfactual explanations via geodesic optimization on a robust perceptual manifold. A two-stage optimization ensures paths are perceptually natural and reach the target class, achieving an FID of 8.3 on AFHQ, significantly outperforming RSGD's 12.9.

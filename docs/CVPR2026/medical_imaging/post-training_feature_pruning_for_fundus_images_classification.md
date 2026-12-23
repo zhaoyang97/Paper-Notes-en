@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66b6f0348d9cb884
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/post-training_feature_pruning_for_fundus_images_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/post-training_feature_pruning_for_fundus_images_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post-training Feature Pruning for Fundus Images Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pham_Post-training_Feature_Pruning_for_Fundus_Images_Classification_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: Fundus image classification, feature pruning, post-training, greedy algorithm, cross-domain generalization
+**Keywords**: Fundus image classification, feature pruning, post-training, greedy algorithm, cross-domain generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/post-training_feature_pruning_for_fundus_images_classification/](https://en.papernotes.org/CVPR2026/medical_imaging/post-training_feature_pruning_for_fundus_images_classification/)  
 
 ## TL;DR
 GFP is a post-training, architecture-agnostic feature pruning framework that freezes the backbone and performs "greedy + minimum retention ratio" subset selection only on the final flattened feature vector. By removing redundant dimensions, it frequently improves AUROC/AUPRC across 5 fundus datasets while cutting 4%–96% of feature dimensions and improving cross-dataset generalization.

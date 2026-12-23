@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 264a0a5f973b2867
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/switchcraft_training-free_multi-event_video_generation_with_attention_controls/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/switchcraft_training-free_multi-event_video_generation_with_attention_controls/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwitchCraft: Training-Free Multi-Event Video Generation with Attention Controls
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23956](https://arxiv.org/abs/2602.23956)  
 **Code**: Available (To be released)  
 **Area**: Video Generation  
-**Keywords**: Multi-Event Video Generation, Attention Control, Training-Free Framework, Diffusion Models, Temporal Alignment
+**Keywords**: Multi-Event Video Generation, Attention Control, Training-Free Framework, Diffusion Models, Temporal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/switchcraft_training-free_multi-event_video_generation_with_attention_controls/](https://en.papernotes.org/CVPR2026/video_generation/switchcraft_training-free_multi-event_video_generation_with_attention_controls/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e4dba85d972804c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniVLA: Unified Vision-Language-Action Model
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PklMD8PwUy](https://openreview.net/forum?id=PklMD8PwUy)  
 **Project Page**: [https://robertwyq.github.io/univla.github.io](https://robertwyq.github.io/univla.github.io)  
 **Area**: Robotics / Embodied AI / Vision-Language-Action (VLA)  
-**Keywords**: VLA, Unified Discrete Tokens, World Model, Autoregressive, Robot Manipulation
+**Keywords**: VLA, Unified Discrete Tokens, World Model, Autoregressive, Robot Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/](https://en.papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/)  
 
 ## TL;DR
 UniVLA discretizes vision, language, and action into tokens within a shared vocabulary, modeling interleaved observation-action sequences with a single autoregressive Transformer. By introducing a "world model" objective for post-training on 620,000 action-free robot videos before fine-tuning, it sets new SOTA records across CALVIN, LIBERO, and SimplerEnv-Bridge (e.g., 95.5% average on LIBERO, surpassing π0-FAST's 85.5%).

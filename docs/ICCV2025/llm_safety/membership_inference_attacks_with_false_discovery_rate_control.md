@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 149a916e021c6401
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Membership Inference Attacks with False Discovery Rate Control
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.07066](https://arxiv.org/abs/2508.07066)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: membership inference attack, false discovery rate control, conformal inference, multiple hypothesis testing, privacy security
+**Keywords**: membership inference attack, false discovery rate control, conformal inference, multiple hypothesis testing, privacy security  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/](https://en.papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/)  
 
 ## TL;DR
 This paper proposes MIAFdR, the first membership inference attack (MIA) method with theoretical false discovery rate (FDR) guarantees. By designing a novel non-member conformity score function and an adjusted membership decision strategy, MIAFdR controls FDR and can be integrated as a plug-and-play wrapper into existing MIA methods, maintaining attack performance while providing FDR guarantees.

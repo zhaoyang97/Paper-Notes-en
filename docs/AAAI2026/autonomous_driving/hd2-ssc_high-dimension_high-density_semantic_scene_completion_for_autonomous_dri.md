@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc893483d72bb8fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/) for clean math rendering, diagrams, and cross-venue search.
+
 # HD2-SSC: High-Dimension High-Density Semantic Scene Completion for Autonomous Driving
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.07925](https://arxiv.org/abs/2511.07925)  
 **Code**: [https://github.com/PKU-ICST-MIPL/HD2-AAAI2026](https://github.com/PKU-ICST-MIPL/HD2-AAAI2026)  
 **Area**: Autonomous Driving  
-**Keywords**: Semantic Scene Completion, dimension gap, density gap, semantic decoupling, voxel alignment
+**Keywords**: Semantic Scene Completion, dimension gap, density gap, semantic decoupling, voxel alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/](https://en.papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/)  
 
 ## TL;DR
 This paper proposes the HD2-SSC framework. It addresses the 2D-to-3D input-output dimension gap through a High-Dimension Semantic Decoupling (HSD) module (expanding pixel features along pseudo-dimensions and orthogonally decoupling them), and addresses the annotation-reality density gap through a High-Density Occupancy Refinement (HOR) module (aligning geometric and semantic critical voxels via a "detection-refinement" paradigm), achieving SOTA results on SemanticKITTI and SSCBench-KITTI-360.

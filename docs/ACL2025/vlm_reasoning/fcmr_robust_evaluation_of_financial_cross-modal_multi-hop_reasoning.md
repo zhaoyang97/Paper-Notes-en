@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b7b544daf7b5d0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/fcmr_robust_evaluation_of_financial_cross-modal_multi-hop_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/fcmr_robust_evaluation_of_financial_cross-modal_multi-hop_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FCMR: Robust Evaluation of Financial Cross-Modal Multi-Hop Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12567](https://arxiv.org/abs/2412.12567)  
 **Code**: [HYU-NLP/FCMR](https://github.com/HYU-NLP/FCMR)  
 **Area**: Other  
-**Keywords**: Cross-Modal Reasoning, Multi-Hop QA, Financial NLP, benchmark, MLLM Evaluation
+**Keywords**: Cross-Modal Reasoning, Multi-Hop QA, Financial NLP, benchmark, MLLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/fcmr_robust_evaluation_of_financial_cross-modal_multi-hop_reasoning/](https://en.papernotes.org/ACL2025/vlm_reasoning/fcmr_robust_evaluation_of_financial_cross-modal_multi-hop_reasoning/)  
 
 ## TL;DR
 

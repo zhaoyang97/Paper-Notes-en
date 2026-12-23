@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23bb8317921ccc61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/fantastic_features_and_where_to_find_them_a_probing_method_to_combine_features_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/fantastic_features_and_where_to_find_them_a_probing_method_to_combine_features_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fantastic Features and Where to Find Them: A Probing Method to Combine Features from Multiple Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.01405](https://arxiv.org/abs/2512.01405)  
 **Code**: Available (bramtoula.github.io/combo)  
 **Area**: Interpretability
-**Keywords**: foundation model, probing, multi-backbone, feature combination, model selection
+**Keywords**: foundation model, probing, multi-backbone, feature combination, model selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/fantastic_features_and_where_to_find_them_a_probing_method_to_combine_features_f/](https://en.papernotes.org/NeurIPS2025/optimization/fantastic_features_and_where_to_find_them_a_probing_method_to_combine_features_f/)  
 
 ## TL;DR
 

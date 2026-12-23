@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21110f88cc3b6cf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/hunt_instead_of_wait_evaluating_deep_data_research_on_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/hunt_instead_of_wait_evaluating_deep_data_research_on_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hunt Instead of Wait: Evaluating Deep Data Research on Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02039](https://arxiv.org/abs/2602.02039)  
 **Code**: TBD  
 **Area**: LLM Agent / Agentic Benchmark / Data Science Agent  
-**Keywords**: Deep Data Research, Investigatory Intelligence, ReAct Agent, Checklist Evaluation, Long-range Exploration
+**Keywords**: Deep Data Research, Investigatory Intelligence, ReAct Agent, Checklist Evaluation, Long-range Exploration  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/hunt_instead_of_wait_evaluating_deep_data_research_on_large_language_models/](https://en.papernotes.org/ICML2026/llm_agent/hunt_instead_of_wait_evaluating_deep_data_research_on_large_language_models/)  
 
 ## TL;DR
 This paper introduces Deep Data Research (DDR), an open-ended agentic task paradigm where LLMs are provided only with a structured database and a minimal toolset (SQL+Python), without specific questions or turn limits, requiring the model to autonomously explore, hypothesize, and decide when to stop. The authors construct DDR-Bench (MIMIC-IV / GLOBEM / 10-K, featuring 291 entities and 2058 checklist items) using verifiable fact checklists extracted from unstructured text to objectively evaluate "investigatory intelligence." Results show that even Claude 4.5 Sonnet achieves an average accuracy of only 47.7%.

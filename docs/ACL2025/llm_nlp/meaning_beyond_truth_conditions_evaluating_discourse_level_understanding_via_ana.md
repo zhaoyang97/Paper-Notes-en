@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a875fcb3b64cb58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/meaning_beyond_truth_conditions_evaluating_discourse_level_understanding_via_ana/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/meaning_beyond_truth_conditions_evaluating_discourse_level_understanding_via_ana/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meaning Beyond Truth Conditions: Evaluating Discourse Level Understanding via Anaphora Accessibility
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14119](https://arxiv.org/abs/2502.14119)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Discourse Semantic Understanding, Anaphora Accessibility, Dynamic Semantics, LLM Evaluation, Formal Semantics
+**Keywords**: Discourse Semantic Understanding, Anaphora Accessibility, Dynamic Semantics, LLM Evaluation, Formal Semantics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/meaning_beyond_truth_conditions_evaluating_discourse_level_understanding_via_ana/](https://en.papernotes.org/ACL2025/llm_nlp/meaning_beyond_truth_conditions_evaluating_discourse_level_understanding_via_ana/)  
 
 ## TL;DR
 

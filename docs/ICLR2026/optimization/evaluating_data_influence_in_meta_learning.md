@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: f00773c72e218583
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/evaluating_data_influence_in_meta_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/evaluating_data_influence_in_meta_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Data Influence in Meta Learning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: f00773c72e218583
 **Code**: To be confirmed  
 **Area**: Bi-level Optimization / Data Attribution / Meta Learning  
 **Keywords**: Influence Function, Data Attribution, Meta Learning, Bi-level Optimization, MAML, Data Valuation, Model Editing  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/evaluating_data_influence_in_meta_learning/](https://en.papernotes.org/ICLR2026/optimization/evaluating_data_influence_in_meta_learning/)  
 
 ## TL;DR
 This work generalizes influence functions from single-layer M-estimators to the bi-level optimization (BLO) structure of meta-learning. It proposes two closed-form formulas, task-IF and instance-IF, which accurately characterize the direct and indirect contributions of a task or an instance to meta-parameters using the "total gradient / total Hessian." Accelerated by EK-FAC and Neumann series, the method enables retraining-free identification of deleterious data and model editing.

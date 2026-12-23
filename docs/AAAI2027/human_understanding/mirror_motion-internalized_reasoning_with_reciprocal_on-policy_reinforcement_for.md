@@ -13,6 +13,9 @@ tags:
 content_hash: 86346859a99b30f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/human_understanding/mirror_motion-internalized_reasoning_with_reciprocal_on-policy_reinforcement_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/human_understanding/mirror_motion-internalized_reasoning_with_reciprocal_on-policy_reinforcement_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement for Unified Motion Generation and Understanding
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -20,6 +23,7 @@ content_hash: 86346859a99b30f8
 **Paper**: [Project page](https://shenwenhao01.github.io/mirror/)  
 **Area**: Human Understanding  
 **Keywords**: human motion, cross-modal alignment, latent reasoning, on-policy reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2027/human_understanding/mirror_motion-internalized_reasoning_with_reciprocal_on-policy_reinforcement_for/](https://en.papernotes.org/AAAI2027/human_understanding/mirror_motion-internalized_reasoning_with_reciprocal_on-policy_reinforcement_for/)  
 
 ## TL;DR
 

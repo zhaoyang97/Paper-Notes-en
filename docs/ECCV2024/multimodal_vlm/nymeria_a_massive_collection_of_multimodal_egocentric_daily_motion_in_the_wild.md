@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7b9c7fdc0a27133
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nymeria: A Massive Collection of Multimodal Egocentric Daily Motion in the Wild
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.09905](https://arxiv.org/abs/2406.09905)  
 **Code**: [https://www.projectaria.com/datasets/nymeria](https://www.projectaria.com/datasets/nymeria)  
 **Area**: Multimodal VLM  
-**Keywords**: Egocentric perspective, human motion dataset, multimodal, motion-language, daily activities
+**Keywords**: Egocentric perspective, human motion dataset, multimodal, motion-language, daily activities  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/](https://en.papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/)  
 
 ## TL;DR
 

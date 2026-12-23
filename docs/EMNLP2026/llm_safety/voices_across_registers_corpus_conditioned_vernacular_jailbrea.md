@@ -19,13 +19,17 @@ date: 2026-11-10
 content_hash: 6ffd6212f05c5ae1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Voices Across Registers: Corpus-Conditioned Vernacular Jailbreaks against Aligned LLMs via Fanfiction Subgenres
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1148/)  
 **Code**: [https://github.com/T-Lab-CUHKSZ/VAR](https://github.com/T-Lab-CUHKSZ/VAR)  
 **Area**: LLM Safety  
-**Keywords**: LLM Jailbreak, Register Transfer, Fanfiction Subgenres, Corpus Conditioning, Safety Guardrails
+**Keywords**: LLM Jailbreak, Register Transfer, Fanfiction Subgenres, Corpus Conditioning, Safety Guardrails  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/](https://en.papernotes.org/EMNLP2026/llm_safety/voices_across_registers_corpus_conditioned_vernacular_jailbrea/)  
 
 ## TL;DR
 This paper introduces VAR, the first jailbreak family utilizing 12 natural fanfiction subgenres from Archive of Our Own (AO3) as universal carriers to embed harmful behaviors into narrative climaxes. Without adversarial attacker LLMs or token-level optimization, VAR lifts mean attack success rate from 0.278 to 0.731 across eight target LLMs, while a static four-turn extension (VAR-A4) reaches 0.924 ASR.

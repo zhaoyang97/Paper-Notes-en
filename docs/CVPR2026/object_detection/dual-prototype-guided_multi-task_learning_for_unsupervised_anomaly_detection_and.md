@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd94c5ab3bee4634
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/dual-prototype-guided_multi-task_learning_for_unsupervised_anomaly_detection_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/dual-prototype-guided_multi-task_learning_for_unsupervised_anomaly_detection_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Prototype-Guided Multi-task Learning for Unsupervised Anomaly Detection and Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Dual-Prototype-Guided_Multi-task_Learning_for_Unsupervised_Anomaly_Detection_and_Classification_CVPR_2026_paper.html)  
 **Code**: https://github.com/luoqianhao/PG-SFD  
 **Area**: Object Detection  
-**Keywords**: Unsupervised Anomaly Detection, Anomaly Classification, Prototype Learning, Multi-task Learning, Feature Disentanglement
+**Keywords**: Unsupervised Anomaly Detection, Anomaly Classification, Prototype Learning, Multi-task Learning, Feature Disentanglement  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/dual-prototype-guided_multi-task_learning_for_unsupervised_anomaly_detection_and/](https://en.papernotes.org/CVPR2026/object_detection/dual-prototype-guided_multi-task_learning_for_unsupervised_anomaly_detection_and/)  
 
 ## TL;DR
 PG-SFD models "unsupervised anomaly detection (pixel-level localization) + weakly supervised anomaly classification (region-level classification)" as a dual-prototype collaborative optimization problem. By explicitly decoupling normal/anomaly semantics using normal and category prototypes, injecting normal priors into the classification branch via differential gating, and alleviating multi-task gradient conflicts with geometric regularization, it achieves an I-AUROC of 99.4% on MVTec-AD while supporting fine-grained defect classification.

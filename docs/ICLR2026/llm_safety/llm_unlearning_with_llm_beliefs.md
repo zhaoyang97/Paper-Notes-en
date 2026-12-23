@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3edef728d789fafa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/llm_unlearning_with_llm_beliefs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/llm_unlearning_with_llm_beliefs/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Unlearning with LLM Beliefs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.19422](https://arxiv.org/abs/2510.19422)  
 **Code**: [OpenUnlearning](https://github.com/locuslab/openunlearning)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Unlearning, Gradient Ascent, Squeezing Effect, Bootstrapping, Model Beliefs
+**Keywords**: LLM Unlearning, Gradient Ascent, Squeezing Effect, Bootstrapping, Model Beliefs  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/llm_unlearning_with_llm_beliefs/](https://en.papernotes.org/ICLR2026/llm_safety/llm_unlearning_with_llm_beliefs/)  
 
 ## TL;DR
 

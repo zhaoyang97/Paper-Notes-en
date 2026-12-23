@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: edd5e36ba39314e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # BehaviorVLM: Unified Finetuning-Free Behavioral Understanding with Vision-Language Reasoning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12176](https://arxiv.org/abs/2603.12176)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Animal Behavior Analysis  
-**Keywords**: Animal Behavior Understanding, Pose Estimation, Vision-Language Model, Zero-Shot Reasoning, Multi-Stage Pipeline, Quantum Dot Tagging
+**Keywords**: Animal Behavior Understanding, Pose Estimation, Vision-Language Model, Zero-Shot Reasoning, Multi-Stage Pipeline, Quantum Dot Tagging  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/](https://en.papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/)  
 
 ## TL;DR
 

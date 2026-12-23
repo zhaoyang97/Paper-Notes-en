@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0d31ff4237d6c2d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Pretrained Knowledge at Inference Time: LoRA-Gated Contrastive Decoding for Multilingual Factual Language Generation in Adapted LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0d31ff4237d6c2d4
 **Code**: TBD  
 **Area**: Hallucination Mitigation / Multilingual Factuality / Inference-time Decoding  
 **Keywords**: Catastrophic Forgetting, Contrastive Decoding, LoRA, FFN Knowledge Memory, Training-free, Multilingual LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/](https://en.papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/)  
 
 ## TL;DR
 LGCD utilizes SVD to decompose the FFN weight difference between the "original pretrained model vs. language-adapted model" into a set of LoRA matrices. During decoding, it dynamically triggers contrastive decoding based on token confidence to "re-inject" factual knowledge lost during the adaptation process—without requiring training or access to the original pre-training data.

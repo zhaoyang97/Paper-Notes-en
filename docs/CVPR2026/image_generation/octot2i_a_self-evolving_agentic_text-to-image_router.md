@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6de467f875ddf18a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/octot2i_a_self-evolving_agentic_text-to-image_router/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/octot2i_a_self-evolving_agentic_text-to-image_router/) for clean math rendering, diagrams, and cross-venue search.
+
 # OctoT2I: A Self-Evolving Agentic Text-to-Image Router
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_OctoT2I_A_Self-Evolving_Agentic_Text-to-Image_Router_CVPR_2026_paper.html)  
 **Code**: https://github.com/JaxJiang2642081986/OctoT2I  
 **Area**: Diffusion Models / Agents / Image Generation  
-**Keywords**: Agentic Routing, Text-to-Image, Self-Evolution, Inference Efficiency, Tool Choice
+**Keywords**: Agentic Routing, Text-to-Image, Self-Evolution, Inference Efficiency, Tool Choice  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/octot2i_a_self-evolving_agentic_text-to-image_router/](https://en.papernotes.org/CVPR2026/image_generation/octot2i_a_self-evolving_agentic_text-to-image_router/)  
 
 ## TL;DR
 OctoT2I reframes the selection of text-to-image models for a given prompt as a constrained optimization problem: choosing the tool with the minimum cost while satisfying a quality threshold. By employing a multi-turn agentic router supported by a **zero-human-annotation, self-built** tool knowledge base (PSEL self-evolving loop), the method achieves an overall score of 0.96 on GenEval. Compared to the strong baseline Flow-GRPO, it achieves a 90.3% speedup and a 56.6% improvement in energy efficiency.

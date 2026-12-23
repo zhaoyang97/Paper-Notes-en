@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9da85b4c2cd43619
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured and Abstractive Reasoning on Multi-modal Relational Knowledge Images
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 9da85b4c2cd43619
 **Code**: https://github.com/zjukg/STAR  
 **Area**: Multimodal VLM / Knowledge Graphs / Structured Reasoning  
 **Keywords**: MMRK images, STAR task, Multimodal Knowledge Graph, KGRPO, Synthetic instruction data  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/](https://en.papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/)  
 
 ## TL;DR
 This paper proposes the STAR data engine and a two-stage training framework for multi-modal relational knowledge images. By utilizing STAR-64K synthetic data, Chain-of-Thought (CoT) annotations, and knowledge-aware KGRPO, it significantly enhances the capability of Multimodal Large Language Models (MLLMs) to understand and reason over abstract structured knowledge images.

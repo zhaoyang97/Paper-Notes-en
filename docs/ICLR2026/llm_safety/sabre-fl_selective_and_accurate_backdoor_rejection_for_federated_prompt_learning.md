@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff185835b90bca8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SABRE-FL: Selective and Accurate Backdoor Rejection for Federated Prompt Learning
 
 **Conference**: ICLR2026  
 **arXiv**: [2506.22506](https://arxiv.org/abs/2506.22506)  
 **Code**: To be released  
 **Area**: AI Security  
-**Keywords**: federated learning, Prompt Learning, Backdoor Attack, CLIP, Anomaly Detection
+**Keywords**: federated learning, Prompt Learning, Backdoor Attack, CLIP, Anomaly Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/](https://en.papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/)  
 
 ## TL;DR
 The first study to investigate backdoor attack threats in Federated Prompt Learning scenarios, proposing SABRE-FL—a lightweight server-side defense method based on embedding space anomaly detection that effectively filters poisoned prompt updates without accessing raw client data.

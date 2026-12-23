@@ -14,13 +14,17 @@ content_hash: 3c503c3fd881233b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Faithfulness for Theory-Scale Autoformalization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.18498](https://arxiv.org/abs/2610.18498)  
 **OpenReview**: [https://openreview.net/forum?id=dLw1nYoV9l](https://openreview.net/forum?id=dLw1nYoV9l)  
 **Area**: Reasoning  
-**Keywords**: Autoformalization, Faithfulness Evaluation, Phrase-Level Alignment, Lean 4, Underspecification Recognition
+**Keywords**: Autoformalization, Faithfulness Evaluation, Phrase-Level Alignment, Lean 4, Underspecification Recognition  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/](https://en.papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/)  
 
 ## TL;DR
 This paper reformulates theory-scale autoformalization faithfulness evaluation as a context-aware align-then-label task, introduces FaithAlign (460 full-context items, 4,982 annotated phrase-level links) and FaithAlign-Gap (146 context-omitted items), and shows across 8 frontier models that the strongest model (GPT-6 Astra) achieves only 47.8% defect F1, 4.5% all-defects recall on multi-defect items, and 28.2% undecidable-item recognition.

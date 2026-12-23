@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45ff2d7d4e2e3038
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViTSP: Guiding Large-Scale Traveling Salesman Problem Solving with Vision-Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2LoaiaGKuV](https://openreview.net/forum?id=2LoaiaGKuV)  
 **Code**: https://github.itap.purdue.edu/uSMART/ViTSP_ICLR2026  
 **Area**: Combinatorial Optimization / Vision-Language Model Applications  
-**Keywords**: Traveling Salesman Problem, Vision-Language Models, Problem Decomposition, Exact Solvers, Asynchronous Orchestration
+**Keywords**: Traveling Salesman Problem, Vision-Language Models, Problem Decomposition, Exact Solvers, Asynchronous Orchestration  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/](https://en.papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/)  
 
 ## TL;DR
 ViTSP visualizes large-scale TSP instances as images and feeds them into a pre-trained VLM, allowing the VLM to "see" and box promising small regions as subproblems. These are then iteratively solved by an exact solver (Concorde) to improve the global solution. On real-world TSPLIB instances with 1k–88k nodes, it achieves an average optimality gap of only 0.24%, surpassing LKH-3 and various learning-based solvers without any task-specific training.

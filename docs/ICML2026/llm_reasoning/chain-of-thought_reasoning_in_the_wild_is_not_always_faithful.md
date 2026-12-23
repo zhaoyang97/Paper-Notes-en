@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5e326378e63eef6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/chain-of-thought_reasoning_in_the_wild_is_not_always_faithful/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/chain-of-thought_reasoning_in_the_wild_is_not_always_faithful/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Thought Reasoning in the Wild Is Not Always Faithful
 
 **Conference**: ICML2026  
 **arXiv**: [2503.08679](https://arxiv.org/abs/2503.08679)  
 **Code**: https://github.com/jettjaniak/chainscope  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought Faithfulness, Post-hoc Rationalization, Unfaithful Shortcuts, Process Supervision, AI Safety
+**Keywords**: Chain-of-Thought Faithfulness, Post-hoc Rationalization, Unfaithful Shortcuts, Process Supervision, AI Safety  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/chain-of-thought_reasoning_in_the_wild_is_not_always_faithful/](https://en.papernotes.org/ICML2026/llm_reasoning/chain-of-thought_reasoning_in_the_wild_is_not_always_faithful/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6eb529306d6bae29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/recammaster_camera-controlled_generative_rendering_from_a_single_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/recammaster_camera-controlled_generative_rendering_from_a_single_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCamMaster: Camera-Controlled Generative Rendering from A Single Video
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11647](https://arxiv.org/abs/2503.11647)  
 **Code**: [https://github.com/KwaiVGI/ReCamMaster](https://github.com/KwaiVGI/ReCamMaster)  
 **Area**: Video Generation
-**Keywords**: Camera Control, Video Re-rendering, Video Generation, Diffusion Models, Multi-Camera Dataset
+**Keywords**: Camera Control, Video Re-rendering, Video Generation, Diffusion Models, Multi-Camera Dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/recammaster_camera-controlled_generative_rendering_from_a_single_video/](https://en.papernotes.org/ICCV2025/video_generation/recammaster_camera-controlled_generative_rendering_from_a_single_video/)  
 
 ## TL;DR
 

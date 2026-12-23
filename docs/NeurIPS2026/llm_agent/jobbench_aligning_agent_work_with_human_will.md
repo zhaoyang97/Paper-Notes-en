@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 33b05c8e1cc34cb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/) for clean math rendering, diagrams, and cross-venue search.
+
 # JobBench: Aligning Agent Work With Human Will
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 33b05c8e1cc34cb1
 **OpenReview**: [https://openreview.net/forum?id=vnyibVJpri](https://openreview.net/forum?id=vnyibVJpri)  
 **Code**: [https://github.com/Job-Bench/job-bench-eval](https://github.com/Job-Bench/job-bench-eval)  
 **Area**: LLM Agent  
-**Keywords**: Agent Evaluation, Occupational Benchmark, Human Will Alignment, Real Workflows, Chained Rubrics
+**Keywords**: Agent Evaluation, Occupational Benchmark, Human Will Alignment, Real Workflows, Chained Rubrics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/](https://en.papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/)  
 
 ## TL;DR
 JobBench shifts the evaluation of workplace agents from economic replacement to human delegation desire, curating 130 realistic workspace tasks across 35 occupations evaluated under 4,631 fact-anchored chained criteria where frontier models max out at only 45.9%.

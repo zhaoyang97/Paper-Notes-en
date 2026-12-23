@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cb14cee8f76ed40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Real-world Display Inverse Rendering Dataset
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.14411](https://arxiv.org/abs/2508.14411)  
 **Code**: [https://michaelcsj.github.io/DIR/](https://michaelcsj.github.io/DIR/)  
 **Area**: Computer Vision / Inverse Rendering
-**Keywords**: Inverse Rendering, Display-Camera System, OLAT Illumination, Polarization Imaging, Photometric Stereo
+**Keywords**: Inverse Rendering, Display-Camera System, OLAT Illumination, Polarization Imaging, Photometric Stereo  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/](https://en.papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/)  
 
 ## TL;DR
 This paper presents the first real-world inverse rendering dataset built upon an LCD display-camera system, comprising stereo polarization images of 16 objects with diverse materials captured under OLAT illumination patterns alongside high-precision geometric ground truth. A simple yet effective display inverse rendering baseline is proposed, outperforming existing inverse rendering methods.

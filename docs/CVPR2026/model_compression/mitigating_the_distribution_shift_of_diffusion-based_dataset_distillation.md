@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f4c3811aa87b559
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating The Distribution Shift of Diffusion-based Dataset Distillation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Mitigating_The_Distribution_Shift_of_Diffusion-based_Dataset_Distillation_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Model Compression / Dataset Distillation / Diffusion Models  
-**Keywords**: Dataset Distillation, Diffusion Models, Distribution Shift, Sparse Regularization, Determinantal Point Process
+**Keywords**: Dataset Distillation, Diffusion Models, Distribution Shift, Sparse Regularization, Determinantal Point Process  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/](https://en.papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/)  
 
 ## TL;DR
 This paper identifies that using diffusion models for dataset distillation suffers from two types of distribution shifts: training-stage and sampling-stage shifts. It proposes a two-stage framework: during training, L1 sparse regularization (RSM) is used to force the diffusion model to learn a compact and sparse "distillation-aware" manifold; during sampling, greedy i.i.d. generation is replaced by synchronous denoising of the entire batch with Collaborative Guided Sampling (CGS), which integrates DPP diversity and distribution matching. The method achieves SOTA performance on ImageNet subsets and ImageNet-1K with lower computational cost.

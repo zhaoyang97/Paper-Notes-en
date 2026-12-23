@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d62cd8ae5b27e7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pluggable Pruning with Contiguous Layer Distillation for Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.16156](https://arxiv.org/abs/2511.16156)  
 **Code**: [https://github.com/OPPO-Mente-Lab/Qwen-Image-Pruning](https://github.com/OPPO-Mente-Lab/Qwen-Image-Pruning)  
 **Area**: Diffusion Models / Model Compression  
-**Keywords**: Diffusion Transformer Pruning, MMDiT Compression, Contiguous Layer Distillation, Pluggable Inference, Structured Pruning
+**Keywords**: Diffusion Transformer Pruning, MMDiT Compression, Contiguous Layer Distillation, Pluggable Inference, Structured Pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/](https://en.papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/)  
 
 ## TL;DR
 

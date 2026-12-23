@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b581482721205af3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic-PDE GNN: Spectral Graph Neural Networks in the Perspective of A System of Hyperbolic Partial Differential Equations
 
 **Conference**: ICML2025  
 **arXiv**: [2505.23014](https://arxiv.org/abs/2505.23014)  
 **Code**: [GitHub](https://github.com/YueAWu/Hyperbolic-GNN)  
 **Area**: Graph Learning  
-**Keywords**: Graph Neural Networks, Hyperbolic Partial Differential Equations, Spectral Graph Convolution, Polynomial Filters, Message Passing
+**Keywords**: Graph Neural Networks, Hyperbolic Partial Differential Equations, Spectral Graph Convolution, Polynomial Filters, Message Passing  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/](https://en.papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/)  
 
 ## TL;DR
 

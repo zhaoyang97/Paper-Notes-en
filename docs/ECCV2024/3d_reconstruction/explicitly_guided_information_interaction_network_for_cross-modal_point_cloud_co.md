@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7ccb2bf43d1a24a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/explicitly_guided_information_interaction_network_for_cross-modal_point_cloud_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/explicitly_guided_information_interaction_network_for_cross-modal_point_cloud_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explicitly Guided Information Interaction Network for Cross-modal Point Cloud Completion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.02887](https://arxiv.org/abs/2407.02887)  
 **Code**: [https://github.com/WHU-USI3DV/EGIInet](https://github.com/WHU-USI3DV/EGIInet)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Point Cloud Completion, Cross-modal Fusion, View Guidance, Multi-modal Alignment, Information Interaction
+**Keywords**: Point Cloud Completion, Cross-modal Fusion, View Guidance, Multi-modal Alignment, Information Interaction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/explicitly_guided_information_interaction_network_for_cross-modal_point_cloud_co/](https://en.papernotes.org/ECCV2024/3d_reconstruction/explicitly_guided_information_interaction_network_for_cross-modal_point_cloud_co/)  
 
 ## TL;DR
 

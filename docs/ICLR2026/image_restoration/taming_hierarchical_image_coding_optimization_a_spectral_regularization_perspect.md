@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bffc43204f94edf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Hierarchical Image Coding Optimization: A Spectral Regularization Perspective
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lO6I66lweK](https://openreview.net/forum?id=lO6I66lweK)  
 **Code**: None  
 **Area**: Image Compression / Low-level Vision  
-**Keywords**: Learned Image Compression, Hierarchical VAE, Frequency Principle, Spectral Regularization, Training Dynamics
+**Keywords**: Learned Image Compression, Hierarchical VAE, Frequency Principle, Spectral Regularization, Training Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/](https://en.papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/)  
 
 ## TL;DR
 Addressing the contrast where hierarchical learned image compression is "theoretically superior but practically outperformed by single-scale models," this paper analyzes spectral training dynamics. The root causes are identified as cross-scale energy dispersion and spectral aliasing. Two spectral regularizations—intra-scale frequency truncation (gradual specialization from low to high frequencies) and inter-scale latent similarity penalty (suppressing spectral overlap)—are proposed. These are active only during training with zero inference overhead, accelerating training by 2.3× and achieving a 20.65% average bitrate saving relative to VTM-22.0, setting a new SOTA in learned image compression.

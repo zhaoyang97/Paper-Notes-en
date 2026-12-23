@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07f77ef58f9f6d9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Neuron Explanations: A Unified Framework with Sanity Checks
 
 **Conference**: ICML2025  
 **arXiv**: [2506.05774](https://arxiv.org/abs/2506.05774)  
 **Code**: [GitHub](https://github.com/Trustworthy-ML-Lab/Neuron_Eval)  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: Neuron explanations, evaluation metrics, unified framework, sanity checks, mechanistic interpretability
+**Keywords**: Neuron explanations, evaluation metrics, unified framework, sanity checks, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/](https://en.papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/)  
 
 ## TL;DR
 Proposes the NeuronEval unified framework, formalizing 19 existing neuron explanation evaluation methods into the same mathematical paradigm. It introduces two sanity checks (Missing Labels and Extra Labels) to reveal that most commonly used metrics (e.g., Recall, AUC, and Correlation under top-and-random sampling) are unreliable, with only Correlation (Pearson), Cosine, AUPRC, F1, and IoU passing the checks.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 17bd5c9b16097f0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Classical Planning with LLM-Generated Heuristics: Challenging the State of the Art with Python Code
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 17bd5c9b16097f0a
 **Code**: [Publicly Available](https://doi.org/10.5281/zenodo.14964025)  
 **Authors**: Augusto B. Corrêa, André G. Pereira, Jendrik Seipp
 **Area**: AI Planning — Classical Planning, Heuristic Search
-**Keywords**: Classical Planning, LLM Code Generation, Heuristic Function, PDDL, Greedy Best-First Search, Domain-Dependent Planning
+**Keywords**: Classical Planning, LLM Code Generation, Heuristic Function, PDDL, Greedy Best-First Search, Domain-Dependent Planning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/](https://en.papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3697380b649cd8cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Trade-off Between Expressivity and Privacy in Graph Representation Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XXLDvwMwbe](https://openreview.net/forum?id=XXLDvwMwbe)  
 **Code**: [https://github.com/tamaramagdr/private-homcounts](https://github.com/tamaramagdr/private-homcounts)  
 **Area**: Graph Representation Learning / Differential Privacy / Expressivity Theory  
-**Keywords**: Homomorphism Density, Differential Privacy, Graph Expressivity, Smooth Sensitivity, Privacy-Expressivity Trade-off
+**Keywords**: Homomorphism Density, Differential Privacy, Graph Expressivity, Smooth Sensitivity, Privacy-Expressivity Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/](https://en.papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/)  
 
 ## TL;DR
 This paper theoretically characterizes the fundamental tension between "expressivity of graph representations" and "edge-level differential privacy" for the first time. It proposes using **noisy homomorphism density vectors** as graph embeddings: these maintain full discriminative power in expectation while injecting calibrated noise based on the smooth sensitivity of each density to satisfy formal differential privacy guarantees. It further proves an explicit trade-off where more expressive pattern classes require higher noise levels.

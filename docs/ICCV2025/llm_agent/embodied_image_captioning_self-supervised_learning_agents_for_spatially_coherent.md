@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac250a2f46cce5a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_agent/embodied_image_captioning_self-supervised_learning_agents_for_spatially_coherent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_agent/embodied_image_captioning_self-supervised_learning_agents_for_spatially_coherent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embodied Image Captioning: Self-supervised Learning Agents for Spatially Coherent Image Descriptions
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.08531](https://arxiv.org/abs/2504.08531)  
 **Code**: [https://hsp-iit.github.io/embodied-captioning/](https://hsp-iit.github.io/embodied-captioning/)  
 **Area**: LLM Agent / Embodied Intelligence
-**Keywords**: Embodied Perception, Image Captioning, Self-supervised Learning, Pseudo-labeling, Contrastive Learning
+**Keywords**: Embodied Perception, Image Captioning, Self-supervised Learning, Pseudo-labeling, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_agent/embodied_image_captioning_self-supervised_learning_agents_for_spatially_coherent/](https://en.papernotes.org/ICCV2025/llm_agent/embodied_image_captioning_self-supervised_learning_agents_for_spatially_coherent/)  
 
 ## TL;DR
 A three-stage self-supervised framework is proposed that significantly improves cross-view description consistency and accuracy for the same object in indoor environments, achieved through agent-driven multi-view observation collection, LLM consensus-based pseudo-label generation, and contrastive fine-tuning of the captioner.

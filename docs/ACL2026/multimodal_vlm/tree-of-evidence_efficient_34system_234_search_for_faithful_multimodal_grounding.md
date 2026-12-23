@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 901066577bce02b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-of-Evidence: Efficient "System 2" Search for Faithful Multimodal Grounding
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.07692](https://arxiv.org/abs/2604.07692)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal interpretability, evidence search, clinical prediction, beam search, concept bottleneck
+**Keywords**: Multimodal interpretability, evidence search, clinical prediction, beam search, concept bottleneck  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/](https://en.papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/)  
 
 ## TL;DR
 

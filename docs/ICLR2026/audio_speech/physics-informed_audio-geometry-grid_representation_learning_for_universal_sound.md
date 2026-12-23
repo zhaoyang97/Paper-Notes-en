@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf24c78efd3fbfab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Informed Audio-Geometry-Grid Representation Learning for Universal Sound Source Localization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bWXpJFesLS](https://openreview.net/forum?id=bWXpJFesLS)  
 **Code**: TBA  
 **Area**: Audio Representation Learning / Sound Source Localization  
-**Keywords**: Sound Source Localization, Representation Learning, Physical Priors, Microphone Array, Geometry Invariant
+**Keywords**: Sound Source Localization, Representation Learning, Physical Priors, Microphone Array, Geometry Invariant  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/](https://en.papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/)  
 
 ## TL;DR
 This paper proposes AGG-RL, which projects "Audio-Geometry Representations" and "Grid Representations" into a shared latent space and generates spatial spectra via inner product similarity. Combined with two physical prior components (Learnable Non-uniform DFT and Relative Microphone Position Encoding), it achieves **universal sound source localization without retraining for any array geometry or DOA grid**, significantly outperforming existing methods on unseen arrays.

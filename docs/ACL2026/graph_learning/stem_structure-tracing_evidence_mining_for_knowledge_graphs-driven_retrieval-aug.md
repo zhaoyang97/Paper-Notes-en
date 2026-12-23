@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b98e6ea2ce53be6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/stem_structure-tracing_evidence_mining_for_knowledge_graphs-driven_retrieval-aug/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/stem_structure-tracing_evidence_mining_for_knowledge_graphs-driven_retrieval-aug/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2604.22282](https://arxiv.org/abs/2604.22282)  
 **Code**: https://github.com/PennyYu123/STEM_RAG  
 **Area**: Graph Learning / Knowledge Graph Question Answering / KG-RAG  
-**Keywords**: KGQA, Multi-hop Reasoning, Structured Retrieval, GNN, RAG
+**Keywords**: KGQA, Multi-hop Reasoning, Structured Retrieval, GNN, RAG  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/stem_structure-tracing_evidence_mining_for_knowledge_graphs-driven_retrieval-aug/](https://en.papernotes.org/ACL2026/graph_learning/stem_structure-tracing_evidence_mining_for_knowledge_graphs-driven_retrieval-aug/)  
 
 ## TL;DR
 STEM reformulates multi-hop KGQA from step-by-step path searching to a two-stage process: "generating a query schema graph first, then tracing the evidence subgraph by structure." Through semantic-to-structure projection, Triple-GNN global guidance, and structure-matching retrieval, it significantly improves answer accuracy and evidence coverage on WebQSP and CWQ.

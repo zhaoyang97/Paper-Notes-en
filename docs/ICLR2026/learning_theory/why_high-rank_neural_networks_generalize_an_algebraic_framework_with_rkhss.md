@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: b82d9183051d0602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why High-Rank Neural Networks Also Generalize?: An Algebraic Framework Based on RKHS
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nCE7Sli461](https://openreview.net/forum?id=nCE7Sli461)  
 **Area**: Learning Theory / Generalization Theory  
-**Keywords**: Generalization bounds, Rademacher complexity, Koopman operator, Reproducing Kernel Hilbert Space, Group representation
+**Keywords**: Generalization bounds, Rademacher complexity, Koopman operator, Reproducing Kernel Hilbert Space, Group representation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/](https://en.papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/)  
 
 ## TL;DR
 Ours uses Koopman operators, group representations, and Reproducing Kernel Hilbert Spaces (RKHS) to formulate deep networks as an algebraic "product of operators," deriving a new Rademacher complexity bound. The denominator features the determinant of the weight matrix $\det(W_l^*W_l)^{1/4}$, theoretically explaining the empirical phenomenon that "high-rank weight matrices with large singular values generalize well." This work also extends Koopman theory to non-smooth activations (like tanh, sigmoid, Leaky ReLU) and bounded data spaces for the first time.

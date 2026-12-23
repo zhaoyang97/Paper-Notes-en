@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b183b5306349f766
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSD-BEV: Foreground Self-Distillation for Multi-View 3D Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10135](https://arxiv.org/abs/2407.10135)  
 **Code**: [GitHub](https://github.com/CocoBoom/fsd-bev)  
 **Area**: Autonomous Driving  
-**Keywords**: BEV 3D detection, self-distillation, foreground enhancement, point cloud enhancement, multi-view perception
+**Keywords**: BEV 3D detection, self-distillation, foreground enhancement, point cloud enhancement, multi-view perception  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/](https://en.papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/)  
 
 ## TL;DR
 

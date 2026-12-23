@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dab1ad64aa0a2610
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TGT: Text-Grounded Trajectories for Locally Controlled Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TGT_Text-Grounded_Trajectories_for_Locally_Controlled_Video_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Controllable Video Generation, Trajectory Control, Local Text, Cross-Attention, Text-to-Video
+**Keywords**: Controllable Video Generation, Trajectory Control, Local Text, Cross-Attention, Text-to-Video  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/)  
 
 ## TL;DR
 TGT associates each point trajectory in text-to-video generation with a segment of local text. It utilizes a plug-and-play "Location-Aware Cross-Attention (LACA)" to align "which object, appearance, and motion" to the trajectory neighborhood. Combined with a Dual CFG strategy for global/local guidance control, it reduces trajectory error (EPE) by nearly half compared to the strongest baseline while maintaining the visual quality of the foundation model.

@@ -14,12 +14,16 @@ date: 2026-10-30
 content_hash: 0f3171a229064f11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focal Reward: Balanced Reinforcement Learning under Rubric-Based Rewards
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.26579](https://arxiv.org/abs/2605.26579)  
 **Area**: Reinforcement Learning  
 **Keywords**: Rubric-Based Rewards, Reinforcement Learning, Inverse Reward Projection, Focal Reweighting, Multi-Objective Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/)  
 
 ## TL;DR
 Addressing the reward polarization and criterion-level imbalance caused by static scalarizers in rubric-based reinforcement learning for open-ended generation, this paper proposes Focal Reward, which uses inverse reward projection to dynamically measure frontier criterion saturation and adaptively reweights optimization toward high-headroom criteria, outperforming static aggregation baselines across three model scales and six benchmarks.

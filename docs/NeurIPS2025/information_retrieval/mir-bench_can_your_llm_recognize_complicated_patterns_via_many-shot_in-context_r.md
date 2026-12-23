@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 549b1a7c95317e76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/mir-bench_can_your_llm_recognize_complicated_patterns_via_many-shot_in-context_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/mir-bench_can_your_llm_recognize_complicated_patterns_via_many-shot_in-context_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIR-Bench: Can Your LLM Recognize Complicated Patterns via Many-Shot In-Context Reasoning?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.09933](https://arxiv.org/abs/2502.09933)  
 **Code**: [https://github.com/KaiYan289/MIR-Bench](https://github.com/KaiYan289/MIR-Bench)  
 **Area**: Information Retrieval
-**Keywords**: Many-Shot ICL, Pattern Recognition, Inductive Reasoning, Transductive Reasoning, Long-Context Evaluation
+**Keywords**: Many-Shot ICL, Pattern Recognition, Inductive Reasoning, Transductive Reasoning, Long-Context Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/mir-bench_can_your_llm_recognize_complicated_patterns_via_many-shot_in-context_r/](https://en.papernotes.org/NeurIPS2025/information_retrieval/mir-bench_can_your_llm_recognize_complicated_patterns_via_many-shot_in-context_r/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fd92d5adeac61c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pharos-ESG: A Framework for Multimodal Parsing, Contextual Narration, and Hierarchical Labeling of ESG Reports
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16417](https://arxiv.org/abs/2511.16417)  
 **Code**: [https://github.com/liucun-zy/Pharos-ESG](https://github.com/liucun-zy/Pharos-ESG)  
 **Area**: Multimodal VLM
-**Keywords**: ESG report parsing, document understanding, reading order modeling, hierarchical structure reconstruction, multi-level label prediction
+**Keywords**: ESG report parsing, document understanding, reading order modeling, hierarchical structure reconstruction, multi-level label prediction  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/](https://en.papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/)  
 
 ## TL;DR
 This paper proposes Pharos-ESG, a unified framework for structured parsing of ESG reports via four core modules: layout-flow-based reading order modeling, table-of-contents (ToC) anchor-guided hierarchical reconstruction, context-aware multimodal image-to-text conversion, and multi-level financial label prediction. The framework achieves an F1 of 93.59, ROKT of 0.92, and TBTA of 92.46% in comprehensive evaluation, substantially outperforming baselines such as MinerU, GPT-4o, and Gemini 2.5 Pro. The authors also release Aurora-ESG, the first large-scale public ESG report dataset comprising over 24K reports.

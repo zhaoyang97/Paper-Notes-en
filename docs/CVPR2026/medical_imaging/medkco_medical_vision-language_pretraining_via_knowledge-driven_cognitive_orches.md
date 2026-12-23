@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d0005eedcaf3f2bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/medkco_medical_vision-language_pretraining_via_knowledge-driven_cognitive_orches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/medkco_medical_vision-language_pretraining_via_knowledge-driven_cognitive_orches/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedKCO: Medical Vision-Language Pretraining via Knowledge-Driven Cognitive Orchestration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.09101](https://arxiv.org/abs/2603.09101)  
 **Code**: [Available](https://github.com/Mr-Talon/Mr-Talon/MedKCO)  
 **Area**: Medical Imaging  
-**Keywords**: Vision-Language Pretraining, Curriculum Learning, Contrastive Learning, Cognitive Orchestration, Medical Imaging
+**Keywords**: Vision-Language Pretraining, Curriculum Learning, Contrastive Learning, Cognitive Orchestration, Medical Imaging  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/medkco_medical_vision-language_pretraining_via_knowledge-driven_cognitive_orches/](https://en.papernotes.org/CVPR2026/medical_imaging/medkco_medical_vision-language_pretraining_via_knowledge-driven_cognitive_orches/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ffe6a8365fc6662
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProxyThinker: Test-Time Guidance Through Small Visual Reasoners
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dt6fnFypEn](https://openreview.net/forum?id=dt6fnFypEn)  
 **Code**: https://github.com/MrZilinXiao/ProxyThinker  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Visual Reasoning, Decoding-time Guidance, Logit Difference, Reinforcement Fine-Tuning, Slow Thinking
+**Keywords**: Visual Reasoning, Decoding-time Guidance, Logit Difference, Reinforcement Fine-Tuning, Slow Thinking  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/](https://en.papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/)  
 
 ## TL;DR
 ProxyThinker proposes a **completely training-free** test-time method: by adding the token-level logit difference between a small "RFT Expert" and an equivalent-sized "Base Amateur" to the output logits of a large base model (weighted by coefficient $\alpha$), a 32B/72B model can "inherit" the slow-thinking behaviors (e.g., self-verification, self-correction) from RL-tuned small models without any parameter updates. This approach approaches or even exceeds the performance of full-scale RFT models of the same size on mathematical and multimodal reasoning benchmarks, achieving a 38× speedup through asynchronous parallel implementation in vLLM.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04b72a9798586513
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive 3D Perception for Small Aerial Targets Under Sparse Sampling via Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Adaptive_3D_Perception_for_Small_Aerial_Targets_Under_Sparse_Sampling_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Geometric Matching & Localization  
-**Keywords**: LiDAR small target perception, anti-UAV, RL adaptation, temporal dispersion, closed-loop perception control
+**Keywords**: LiDAR small target perception, anti-UAV, RL adaptation, temporal dispersion, closed-loop perception control  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/](https://en.papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/)  
 
 ## TL;DR
 Addressing the issue where small aerial targets (birds, UAVs) under long-range LiDAR yield extremely sparse and jittery point clouds, A3PRL utilizes a lightweight 5D reinforcement learning policy. Based on unlabeled statistics such as sparsity, acceptance rates, and trajectory continuity, it jointly adjusts voxel resolution, detection thresholds, and association gates online. This transforms a "fixed-parameter perception pipeline" into a "closed-loop adaptive perception-control system," reducing 3D localization error by approximately 19% in MMAUD cross-scenario testing.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dd35ff0e000ba32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/crackssm_reviving_ssms_for_crack_segmentation_via_dynamic_scanning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/crackssm_reviving_ssms_for_crack_segmentation_via_dynamic_scanning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrackSSM: Reviving SSMs for Crack Segmentation via Dynamic Scanning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_CrackSSM_Reviving_SSMs_for_Crack_Segmentation_via_Dynamic_Scanning_CVPR_2026_paper.html)  
 **Code**: https://github.com/hby123123/CrackSSM  
 **Area**: Semantic Segmentation / State Space Models  
-**Keywords**: Crack Segmentation, State Space Models, Dynamic Scanning, Adaptive Token Reordering, Wavelet Prior
+**Keywords**: Crack Segmentation, State Space Models, Dynamic Scanning, Adaptive Token Reordering, Wavelet Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/crackssm_reviving_ssms_for_crack_segmentation_via_dynamic_scanning/](https://en.papernotes.org/CVPR2026/segmentation/crackssm_reviving_ssms_for_crack_segmentation_via_dynamic_scanning/)  
 
 ## TL;DR
 Addressing the slender, intermittent, and irregular nature of cracks, CrackSSM replaces the "fixed-path scanning" in Mamba-based vision models with **adaptive token reordering (dynamic scanning)** driven by crack direction intensity. This ensures that adjacent crack pixels remain adjacent in 1D sequences, restoring the causal modeling capability of S6. Combined with a wavelet high-frequency prior-guided decoder, it achieves superior accuracy over SOTAs like SCSegamba on three crack datasets with only **2.95M parameters / 4.69G FLOPs**.

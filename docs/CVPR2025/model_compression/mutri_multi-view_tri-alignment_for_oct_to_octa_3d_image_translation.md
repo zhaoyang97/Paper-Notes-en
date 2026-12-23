@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c2d71dfff9c966e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/mutri_multi-view_tri-alignment_for_oct_to_octa_3d_image_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/mutri_multi-view_tri-alignment_for_oct_to_octa_3d_image_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuTri: Multi-view Tri-alignment for OCT to OCTA 3D Image Translation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01428](https://arxiv.org/abs/2504.01428)  
 **Code**: [https://github.com/xmed-lab/MuTri](https://github.com/xmed-lab/MuTri)  
 **Area**: Model Compression  
-**Keywords**: OCT, OCTA, Vector Quantization, Contrastive Learning, 3D Image Translation, Retinal Vasculature
+**Keywords**: OCT, OCTA, Vector Quantization, Contrastive Learning, 3D Image Translation, Retinal Vasculature  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/mutri_multi-view_tri-alignment_for_oct_to_octa_3d_image_translation/](https://en.papernotes.org/CVPR2025/model_compression/mutri_multi-view_tri-alignment_for_oct_to_octa_3d_image_translation/)  
 
 ## TL;DR
 

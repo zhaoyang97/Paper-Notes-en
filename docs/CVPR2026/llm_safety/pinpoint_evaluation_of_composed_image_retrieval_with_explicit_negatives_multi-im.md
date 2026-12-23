@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b7e261762c2f2b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/) for clean math rendering, diagrams, and cross-venue search.
+
 # PinPoint: Evaluation of Composed Image Retrieval with Explicit Negatives, Multi-Image Queries, and Paraphrase Testing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04598](https://arxiv.org/abs/2603.04598)  
 **Code**: None (Dataset and evaluation code open-sourced)  
 **Area**: Safety  
-**Keywords**: Composed Image Retrieval (CIR), Evaluation Benchmarks, Explicit Negatives, Multi-Image Queries, Linguistic Robustness
+**Keywords**: Composed Image Retrieval (CIR), Evaluation Benchmarks, Explicit Negatives, Multi-Image Queries, Linguistic Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/](https://en.papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/)  
 
 ## TL;DR
 

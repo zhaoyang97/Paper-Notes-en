@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34b9f0f28806fb0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/quadsync_quadrifocal_tensor_synchronization_via_tucker_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/quadsync_quadrifocal_tensor_synchronization_via_tucker_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuadSync: Quadrifocal Tensor Synchronization via Tucker Decomposition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22639](https://arxiv.org/abs/2602.22639)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Quadrifocal Tensor, Tucker Decomposition, Structure from Motion, Global Synchronization, Multi-view Geometry
+**Keywords**: Quadrifocal Tensor, Tucker Decomposition, Structure from Motion, Global Synchronization, Multi-view Geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/quadsync_quadrifocal_tensor_synchronization_via_tucker_decomposition/](https://en.papernotes.org/CVPR2026/localization_slam/quadsync_quadrifocal_tensor_synchronization_via_tucker_decomposition/)  
 
 ## TL;DR
 

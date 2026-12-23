@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d11aef736dbd2398
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/unified_camera_positional_encoding_for_controlled_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/unified_camera_positional_encoding_for_controlled_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Camera Positional Encoding for Controlled Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.07237](https://arxiv.org/abs/2512.07237)  
 **Code**: [https://github.com/chengzhag/UCPE](https://github.com/chengzhag/UCPE)  
 **Area**: Video Generation  
-**Keywords**: Camera Positional Encoding, Ray Encoding, Lens Distortion, Absolute Orientation, Diffusion Transformer
+**Keywords**: Camera Positional Encoding, Ray Encoding, Lens Distortion, Absolute Orientation, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/unified_camera_positional_encoding_for_controlled_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/unified_camera_positional_encoding_for_controlled_video_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30fbb579aea601f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution-Aware Multi-Granularity Phase Coding: Towards Lower Conversion Error for Spike-Driven Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=meDMftHUlX](https://openreview.net/forum?id=meDMftHUlX)  
 **Code**: https://github.com/njzhenghy/SpikingLLM  
 **Area**: Model Compression / Spiking Neural Networks / ANN-to-SNN Conversion  
-**Keywords**: Spiking LLMs, ANN-to-SNN Conversion, Phase Coding, Activation Distribution Alignment, Energy Efficiency
+**Keywords**: Spiking LLMs, ANN-to-SNN Conversion, Phase Coding, Activation Distribution Alignment, Energy Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/](https://en.papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/)  
 
 ## TL;DR
 To address the conversion error caused by the "uniform discretization of non-uniform activations" in Spiking LLMs, this paper proposes **Distribution-Aware Multi-Granularity Phase Coding**. It uses multiple learnable phase bases to align discrete value density with activation distributions, coupled with an alternating optimization paradigm that trains only neurons without updating weights. On LLaMA-2-7B and LLaMA-3-8B, it achieves near-ANN accuracy and the lowest perplexity with extremely short conversion times (~2 minutes), while reducing MAC+AC energy consumption by 42%.

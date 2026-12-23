@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f88ce132949d6551
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/) for clean math rendering, diagrams, and cross-venue search.
+
 # IR-HGP: Physically-Aware Gaussian Inverse Rendering for High-Illumination Scenes via Generative Priors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High_Illumination_Scenes_via_Generative_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Inverse Rendering, High-Illumination Scenes, Visibility Decomposition, Diffusion Illumination Priors, HDR Tone Mapping
+**Keywords**: 3D Gaussian Splatting, Inverse Rendering, High-Illumination Scenes, Visibility Decomposition, Diffusion Illumination Priors, HDR Tone Mapping  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/](https://en.papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/)  
 
 ## TL;DR
 IR-HGP utilizes three collaborative modules—Hybrid Visibility Decomposition (HVD), Generative Illumination Prior (GIFP), and Physically-Aware Radiance Correction (PARC)—to extend 3DGS inverse rendering to high-illumination and strong specular reflection scenes. It solves the challenge of "baked-in shadows and highlights" in materials, achieving SOTA results (mean PSNR 33.61 on synthetic sets) in relighting and novel view synthesis while maintaining real-time rendering.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6631e802ff909b8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cat-PO: Cross-modal Adaptive Token-rewards for Preference Optimization in Truthful Multimodal LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iIbe6qDN0A](https://openreview.net/forum?id=iIbe6qDN0A)  
 **Code**: https://github.com/gavinzzx/CatPO  
 **Area**: Multimodal VLM / Hallucination Mitigation / Preference Optimization  
-**Keywords**: Multimodal Hallucination, DPO, Token-level Reward, Cross-modal Attention, Truthfulness Alignment
+**Keywords**: Multimodal Hallucination, DPO, Token-level Reward, Cross-modal Attention, Truthfulness Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/](https://en.papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/)  
 
 ## TL;DR
 Addressing the hallucination issue in MLLMs, this paper proposes Cat-PO: using only the model's internal cross-modal attention and similarity, it calculates a three-tier visual relevance (global, local, and semantic) for each generated token. These are fused into a smooth token reward to reweight the DPO loss along with a token-level KL regularization for fine-grained hallucination correction, outperforming existing SOTAs by 7%–15% on benchmarks like AMBER-Generation and MM-Hal.

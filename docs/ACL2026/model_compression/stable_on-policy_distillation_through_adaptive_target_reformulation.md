@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bf6b7f506caacd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable On-Policy Distillation through Adaptive Target Reformulation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.07155](https://arxiv.org/abs/2601.07155)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation, On-policy Distillation, Gradient Stability, KL Divergence, Target Reformulation
+**Keywords**: Knowledge Distillation, On-policy Distillation, Gradient Stability, KL Divergence, Target Reformulation  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/](https://en.papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/)  
 
 ## TL;DR
 

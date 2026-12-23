@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0aaa15c7b3f3df7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDBA Revisited: Unleashing the Power of Guided Local Search for Distributed Constraint Optimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.06899](https://arxiv.org/abs/2508.06899)  
 **Code**: [GitHub](https://github.com/ycdeng-ntu/DGLS)  
 **Area**: LLM Evaluation
-**Keywords**: DCOP, Guided Local Search, Penalty Evaporation, Potential Game, Local Optimum Escape
+**Keywords**: DCOP, Guided Local Search, Penalty Evaporation, Potential Game, Local Optimum Escape  
+**Web**: [https://en.papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/](https://en.papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/)  
 
 ## TL;DR
 

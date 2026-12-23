@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f359a30219794112
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/self-training_elicits_concise_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/self-training_elicits_concise_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Training Elicits Concise Reasoning in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.20122](https://arxiv.org/abs/2502.20122)  
 **Code**: [https://github.com/TergelMunkhbat/concise-reasoning](https://github.com/TergelMunkhbat/concise-reasoning)  
 **Area**: LLM/NLP  
-**Keywords**: Concise Reasoning, Self-Training, Best-of-N Sampling, Few-Shot Conditioning, Token Efficiency
+**Keywords**: Concise Reasoning, Self-Training, Best-of-N Sampling, Few-Shot Conditioning, Token Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/self-training_elicits_concise_reasoning_in_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/self-training_elicits_concise_reasoning_in_large_language_models/)  
 
 ## TL;DR
 Discovers that LLM output distributions naturally contain concise reasoning paths and proposes the FS-BoN (Few-Shot conditioning + Best-of-N sampling) self-training framework. By filtering short and correct reasoning samples from the model's own distribution for fine-tuning, the method achieves an average of 30% token reduction across five model families on GSM8K and MATH without sacrificing accuracy, delivering 2.4 times the efficiency of the prior method, Rational Metareasoning.

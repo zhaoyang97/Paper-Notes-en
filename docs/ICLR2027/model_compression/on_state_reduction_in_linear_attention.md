@@ -14,13 +14,17 @@ content_hash: 32ea2aa4c1aa4d2b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # On State Reduction in Linear Attention
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.04852](https://arxiv.org/abs/2602.04852)  
 **Code**: [https://github.com/camail-official/LinearAttentionPruning](https://github.com/camail-official/LinearAttentionPruning)  
 **Area**: Model Compression  
-**Keywords**: linear attention, state reduction, structured pruning, rank-revealing QR, inference acceleration
+**Keywords**: linear attention, state reduction, structured pruning, rank-revealing QR, inference acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/](https://en.papernotes.org/ICLR2027/model_compression/on_state_reduction_in_linear_attention/)  
 
 ## TL;DR
 This paper analyzes why pretrained linear attention models exhibit low-rank recurrent states and introduces an axis-aligned structured pruning framework with Deep Rank Revealing QR (DRRQR) channel selection that halves recurrent state size across DeltaNet, Gated DeltaNet, Mamba-2, and Qwen3.5 9B with modest perplexity degradation and up to 1.47× end-to-end decode speedup without modifying fast kernels.

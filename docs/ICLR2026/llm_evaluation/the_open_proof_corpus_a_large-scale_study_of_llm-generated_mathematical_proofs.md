@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b912d15887563906
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Open Proof Corpus: A Large-Scale Study of LLM-Generated Mathematical Proofs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b912d15887563906
 **Code**: [https://huggingface.co/datasets/INSAIT-Institute/OPC](https://huggingface.co/datasets/INSAIT-Institute/OPC)  
 **Area**: LLM Evaluation / Mathematical Reasoning / Datasets & Benchmarks  
 **Keywords**: Mathematical Proof Evaluation, Human-Annotated Corpus, LLM-as-a-judge, best-of-n, Formal Proofs  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/](https://en.papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/)  
 
 ## TL;DR
 This paper constructs the Open Proof Corpus (OPC), containing 5,062 human-judged LLM mathematical proofs, and uses it to systematically answer key differences between natural language and formal proofs, final answers and complete proofs, best-of-n selection, and proof judge training.

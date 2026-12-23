@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eb9b484732068fe7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/actionswitch_class-agnostic_detection_of_simultaneous_actions_in_streaming_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/actionswitch_class-agnostic_detection_of_simultaneous_actions_in_streaming_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActionSwitch: Class-agnostic Detection of Simultaneous Actions in Streaming Videos
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: eb9b484732068fe7
 **Code**: [https://github.com/hyolim-kang/ActionSwitch](https://github.com/hyolim-kang/ActionSwitch)  
 **Area**: Video Understanding / Online Temporal Action Localization  
 **Keywords**: Online Temporal Action Localization, Class-agnostic Detection, Overlapping Actions, Conservativeness Loss, Finite State Machine  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/actionswitch_class-agnostic_detection_of_simultaneous_actions_in_streaming_video/](https://en.papernotes.org/ECCV2024/video_understanding/actionswitch_class-agnostic_detection_of_simultaneous_actions_in_streaming_video/)  
 
 ## TL;DR
 ActionSwitch is proposed—the first online temporal action localization (On-TAL) framework to detect overlapping action instances in streaming videos without category information. The core idea is to model multi-action detection as a state classification problem for a finite state machine, augmented by a conservativeness loss to reduce fragmented false positives. It achieves SOTA among OAD-extension methods on datasets such as THUMOS14, FineAction, and Epic-Kitchens 100.

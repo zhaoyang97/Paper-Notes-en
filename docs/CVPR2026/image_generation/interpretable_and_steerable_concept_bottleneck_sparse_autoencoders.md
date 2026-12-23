@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fff51e717da8e956
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/interpretable_and_steerable_concept_bottleneck_sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/interpretable_and_steerable_concept_bottleneck_sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable and Steerable Concept Bottleneck Sparse Autoencoders
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10805](https://arxiv.org/abs/2512.10805)  
 **Code**: [GitHub](https://github.com/Trustworthy-ML-Lab/CB-SAE)  
 **Area**: Image Generation  
-**Keywords**: Sparse Autoencoders, Concept Bottleneck, Interpretability, Steerability, Mechanistic Interpretability
+**Keywords**: Sparse Autoencoders, Concept Bottleneck, Interpretability, Steerability, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/interpretable_and_steerable_concept_bottleneck_sparse_autoencoders/](https://en.papernotes.org/CVPR2026/image_generation/interpretable_and_steerable_concept_bottleneck_sparse_autoencoders/)  
 
 ## TL;DR
 

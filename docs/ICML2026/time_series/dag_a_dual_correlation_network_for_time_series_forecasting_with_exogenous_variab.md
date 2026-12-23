@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6adb821d49acbe91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAG: A Dual Correlation Network for Time Series Forecasting with Exogenous Variables
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.14933](https://arxiv.org/abs/2509.14933)  
 **Code**: https://github.com/decisionintelligence/DAG  
 **Area**: Time Series Forecasting / Exogenous Variable Modeling / Attention Mechanisms  
-**Keywords**: Covariate Forecasting, Future Exogenous Variables, Temporal Correlation, Channel Correlation, Attention Injection
+**Keywords**: Covariate Forecasting, Future Exogenous Variables, Temporal Correlation, Channel Correlation, Attention Injection  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/](https://en.papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/)  
 
 ## TL;DR
 For Time Series Forecasting with known future covariates (TSF-X), DAG designs a dual-pathway network: one pathway captures "historical exogenous → future exogenous" attention patterns along the temporal dimension and injects them into "historical endogenous → future endogenous" predictions, while the other captures "historical exogenous → historical endogenous" patterns along the channel dimension and injects them into "future exogenous → future endogenous" predictions. DAG achieves the best MSE on 10/12 public/newly released TSF-X datasets, significantly outperforming TimeXer, TFT, TiDE, CrossLinear, and PatchTST.

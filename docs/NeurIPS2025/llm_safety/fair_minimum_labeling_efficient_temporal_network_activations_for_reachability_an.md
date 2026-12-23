@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5d72a2d9738f816
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/fair_minimum_labeling_efficient_temporal_network_activations_for_reachability_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/fair_minimum_labeling_efficient_temporal_network_activations_for_reachability_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Minimum Labeling: Efficient Temporal Network Activations for Reachability and Equity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.03899](https://arxiv.org/abs/2510.03899)  
 **Code**: [Available](https://gitlab.com/tgdesign/fml)  
 **Area**: Safety  
-**Keywords**: Fairness, Temporal Graphs, Minimum Labeling, Reachability, Approximation Algorithms
+**Keywords**: Fairness, Temporal Graphs, Minimum Labeling, Reachability, Approximation Algorithms  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/fair_minimum_labeling_efficient_temporal_network_activations_for_reachability_an/](https://en.papernotes.org/NeurIPS2025/llm_safety/fair_minimum_labeling_efficient_temporal_network_activations_for_reachability_an/)  
 
 ## TL;DR
 

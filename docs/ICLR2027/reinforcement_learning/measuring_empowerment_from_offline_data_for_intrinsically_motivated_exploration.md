@@ -14,6 +14,9 @@ content_hash: b0d7f0082634cb46
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Empowerment from Offline Data for Intrinsically Motivated Exploration
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=9djgJUGgkg](https://openreview.net/forum?id=9djgJUGgkg)  
 **Code**: [https://github.com/ishirgarg/offline-empowerment](https://github.com/ishirgarg/offline-empowerment)  
 **Area**: Reinforcement Learning  
-**Keywords**: Offline Empowerment, Intrinsically Motivated Exploration, Discounted State Occupancy Measure, Goal-Conditioned RL, Offline-to-Online RL
+**Keywords**: Offline Empowerment, Intrinsically Motivated Exploration, Discounted State Occupancy Measure, Goal-Conditioned RL, Offline-to-Online RL  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/](https://en.papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/)  
 
 ## TL;DR
 This paper introduces the first method to estimate maximal (potential) empowerment in continuous control purely from unlabeled offline trajectories by jointly learning a skill-conditioned policy and its latent Gaussian discounted state occupancy measure via temporal differences, then using a trajectory-max empowerment bonus to guide online sparse-reward goal-conditioned RL.

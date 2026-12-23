@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b89c68c3e8e1b5a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRACE: Graph-Based Contextual Debiasing for Fair Visual Question Answering
 
 **Conference**: ECCV 2024  
 **DOI**: [10.1007/978-3-031-72643-9_11](https://doi.org/10.1007/978-3-031-72643-9_11)  
 **Code**: [GitHub](https://github.com/SuperJohnZhang/ContextGraphKVQA)  
 **Area**: Social Computing  
-**Keywords**: Visual Question Answering, Fairness Debiasing, Graph Structure Learning, In-Context Learning, Knowledge-Enhanced VQA
+**Keywords**: Visual Question Answering, Fairness Debiasing, Graph Structure Learning, In-Context Learning, Knowledge-Enhanced VQA  
+**Web**: [https://en.papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/](https://en.papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/)  
 
 ## TL;DR
 

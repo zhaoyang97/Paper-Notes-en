@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: b2fa49c4f7da8655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vertical Sliced Wasserstein Distances for Meta-Measures
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.20743](https://arxiv.org/abs/2610.20743)  
 **OpenReview**: [https://openreview.net/forum?id=dyRAZ3n57Z](https://openreview.net/forum?id=dyRAZ3n57Z)  
 **Area**: Optimization & Theory  
-**Keywords**: Meta-Measures, Optimal Transport, Sliced Wasserstein Distance, Gaussian Process, Particle Gradient Flow
+**Keywords**: Meta-Measures, Optimal Transport, Sliced Wasserstein Distance, Gaussian Process, Particle Gradient Flow  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/](https://en.papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/)  
 
 ## TL;DR
 This paper introduces the Vertical Sliced Wasserstein (VSW) distance for distributions of distributions (meta-measures), projecting each inner measure to a scalar via Gaussian-process continuous test functions before applying one-dimensional outer optimal transport, yielding a true metric with dimension-free statistical rates, 2.3x-5.7x speedups over DSW across point-cloud, patch, and shape benchmarks, and an explicit particle gradient for optimization.

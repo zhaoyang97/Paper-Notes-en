@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0032bfabc299da0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildPose: A Unified Framework for Robust Pose Estimation in the Wild
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_WildPose_A_Unified_Framework_for_Robust_Pose_Estimation_in_the_CVPR_2026_paper.html)  
 **Code**: https://wildpose.github.io (Project page, code link can be found on the project page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Monocular SLAM, Differentiable BA, Dynamic Scenes, MASt3R Features, Motion Mask
+**Keywords**: Monocular SLAM, Differentiable BA, Dynamic Scenes, MASt3R Features, Motion Mask  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/](https://en.papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/)  
 
 ## TL;DR
 WildPose grafts the robust perceptual front-end of the feed-forward 3D reconstruction model MASt3R into the differentiable bundle adjustment (BA) optimization back-end of DROID-SLAM. Paired with a high-capacity "pairwise" motion mask detector to filter out dynamic interference, it establishes a unified monocular camera pose estimation framework resilient across dynamic, static, and low-displacement short sequences.

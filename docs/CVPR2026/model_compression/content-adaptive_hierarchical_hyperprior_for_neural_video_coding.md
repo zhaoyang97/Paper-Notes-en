@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f5b27c08df248dc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/content-adaptive_hierarchical_hyperprior_for_neural_video_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/content-adaptive_hierarchical_hyperprior_for_neural_video_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Content-Adaptive Hierarchical Hyperprior for Neural Video Coding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f5b27c08df248dc6
 **Code**: None (Not publicly available)  
 **Area**: Model Compression / Neural Video Coding  
 **Keywords**: Neural video coding, hierarchical structure, hyperprior, content-adaptive, rate-distortion optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/content-adaptive_hierarchical_hyperprior_for_neural_video_coding/](https://en.papernotes.org/CVPR2026/model_compression/content-adaptive_hierarchical_hyperprior_for_neural_video_coding/)  
 
 ## TL;DR
 Addressing the long-neglected optimization of "hierarchical structure" (quality structure + reference structure) in neural video coding (NVC), this paper extracts a **hierarchical hyperprior (hh)** from the current frame. This prior uniformly guides the content-adaptive joint optimization of quality allocation and dual-reference fusion, saving 15.51% and 12.20% bitrate compared to the previous SOTA, DCVC-FM, under IP -1 and IP 32 settings respectively.

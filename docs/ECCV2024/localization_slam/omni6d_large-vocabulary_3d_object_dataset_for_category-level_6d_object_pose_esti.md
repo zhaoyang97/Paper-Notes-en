@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79350b17a16e28ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni6D: Large-Vocabulary 3D Object Dataset for Category-Level 6D Object Pose Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.18261](https://arxiv.org/abs/2409.18261)  
 **Code**: Yes (Dataset publicly available)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 6D Pose Estimation, Category-Level, Large-Vocabulary Dataset, Symmetry-Aware Metric, benchmark
+**Keywords**: 6D Pose Estimation, Category-Level, Large-Vocabulary Dataset, Symmetry-Aware Metric, benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/](https://en.papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)  
 
 ## TL;DR
 

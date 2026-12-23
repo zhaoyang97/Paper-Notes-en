@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5460f463799a83c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/counteractive_rl_rethinking_core_principles_for_efficient_and_scalable_deep_rein/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/counteractive_rl_rethinking_core_principles_for_efficient_and_scalable_deep_rein/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counteractive RL: Rethinking Core Principles for Efficient and Scalable Deep Reinforcement Learning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2603.15871](https://arxiv.org/abs/2603.15871)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Sample Efficiency
-**Keywords**: Counteractive TD, Q-value minimization, temporal difference, Atari 100K, zero overhead
+**Keywords**: Counteractive TD, Q-value minimization, temporal difference, Atari 100K, zero overhead  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/counteractive_rl_rethinking_core_principles_for_efficient_and_scalable_deep_rein/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/counteractive_rl_rethinking_core_principles_for_efficient_and_scalable_deep_rein/)  
 
 ## TL;DR
 CoAct TD Learning challenges the random exploration paradigm of ε-greedy by selecting, with probability ε, the action that minimizes $Q(s,a)$ (rather than a random action) to obtain high temporal-difference signals. The paper theoretically proves that this produces larger TD errors, achieves a 248% performance improvement on Atari 100K, and requires only a 2-line code change with zero additional computation.

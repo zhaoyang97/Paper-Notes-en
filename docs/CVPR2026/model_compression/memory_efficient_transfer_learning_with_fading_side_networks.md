@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1a877989318cd18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/memory_efficient_transfer_learning_with_fading_side_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/memory_efficient_transfer_learning_with_fading_side_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Efficient Transfer Learning with Fading Side Networks via Masked Dual Path Distillation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.09088](https://arxiv.org/abs/2604.09088)  
 **Code**: [https://github.com/Zhang-VKk/MDPD](https://github.com/Zhang-VKk/MDPD)  
 **Area**: Model Compression/Efficient Transfer Learning  
-**Keywords**: Memory-Efficient Transfer Learning, Knowledge Distillation, Side Networks, Inference Acceleration, Dual Path Distillation
+**Keywords**: Memory-Efficient Transfer Learning, Knowledge Distillation, Side Networks, Inference Acceleration, Dual Path Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/memory_efficient_transfer_learning_with_fading_side_networks/](https://en.papernotes.org/CVPR2026/model_compression/memory_efficient_transfer_learning_with_fading_side_networks/)  
 
 ## TL;DR
 

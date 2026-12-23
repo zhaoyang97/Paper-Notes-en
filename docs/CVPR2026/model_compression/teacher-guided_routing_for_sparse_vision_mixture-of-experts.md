@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0deefd166da4868b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teacher-Guided Routing for Sparse Vision Mixture-of-Experts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kada_Teacher-Guided_Routing_for_Sparse_Vision_Mixture-of-Experts_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Model Compression / Sparse Mixture-of-Experts  
-**Keywords**: Sparse MoE, Routing Stability, Knowledge Distillation, Vision Transformer, Teacher Guidance
+**Keywords**: Sparse MoE, Routing Stability, Knowledge Distillation, Vision Transformer, Teacher Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/](https://en.papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/)  
 
 ## TL;DR
 A "teacher router" constructed from a frozen dense teacher model generates a stable expert assignment distribution. KL distillation is used to supervise the sparse MoE student's router, mitigating the "gradient only for selected experts" issue that causes routing fluctuation in early training. This achieves stable performance gains on ImageNet-1K / CIFAR-100 with zero additional inference overhead.

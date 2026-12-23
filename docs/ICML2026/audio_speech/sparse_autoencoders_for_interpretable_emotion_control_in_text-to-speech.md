@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b06b8fa5593442d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01479](https://arxiv.org/abs/2606.01479)  
 **Code**: Available (GitHub-Demo link)  
 **Area**: Audio/Speech (TTS Controllable Generation + Interpretability)  
-**Keywords**: Sparse Autoencoders, Emotion-controllable TTS, Activation Steering, Semantic Backbone, Interpretability
+**Keywords**: Sparse Autoencoders, Emotion-controllable TTS, Activation Steering, Semantic Backbone, Interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/](https://en.papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/)  
 
 ## TL;DR
 The authors train a Top-k Sparse Autoencoder (SAE) on the residual stream of the semantic backbone of an LLM-based TTS (IndexTTS2). By using "sentence-level activation rate differences," they identify a small set of sparse latent features strongly correlated with target emotions. During inference, they perform bidirectional emotion induction and suppression by intervening only on these features without modifying backbone parameters. This approach outperforms global mean-difference steering and existing TTS baselines.

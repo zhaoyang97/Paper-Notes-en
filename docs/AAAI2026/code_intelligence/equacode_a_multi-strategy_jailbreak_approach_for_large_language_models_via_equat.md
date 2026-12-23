@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bd78274db3a1b5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/) for clean math rendering, diagrams, and cross-venue search.
+
 # EquaCode: A Multi-Strategy Jailbreak Approach for Large Language Models via Equation Solving and Code Completion
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.23173](https://arxiv.org/abs/2512.23173)  
 **Code**: [GitHub](https://github.com/lzzzr123/Equacode)  
 **Area**: Code Intelligence
-**Keywords**: Jailbreak Attack, LLM Safety, Equation Solving, Code Completion, Cross-Domain Attack
+**Keywords**: Jailbreak Attack, LLM Safety, Equation Solving, Code Completion, Cross-Domain Attack  
+**Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/](https://en.papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/)  
 
 ## TL;DR
 This paper proposes EquaCode, a multi-strategy jailbreak method that decomposes malicious queries into a cross-domain combination of equation solving ($B+C+x=A$) and code completion (completing the `solve()` method of a `Solver` class), achieving an average attack success rate of 92.78% on the GPT series and approaching 100% on the latest models (Gemini/DeepSeek/Grok).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52b804972301ac17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/turboboa_faster_and_exact_attention-aware_quantization_without_backpropagation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/turboboa_faster_and_exact_attention-aware_quantization_without_backpropagation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TurboBoA: Faster and Exact Attention-aware Quantization without Backpropagation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.04929](https://arxiv.org/abs/2602.04929)  
 **Code**: [GitHub](https://github.com/SamsungLabs/TurboBoA)  
 **Area**: Model Compression / Quantization / LLM  
-**Keywords**: post-training quantization, attention-aware, backpropagation-free, low-bit quantization, LLM compression
+**Keywords**: post-training quantization, attention-aware, backpropagation-free, low-bit quantization, LLM compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/turboboa_faster_and_exact_attention-aware_quantization_without_backpropagation/](https://en.papernotes.org/ICLR2026/model_compression/turboboa_faster_and_exact_attention-aware_quantization_without_backpropagation/)  
 
 ## TL;DR
 

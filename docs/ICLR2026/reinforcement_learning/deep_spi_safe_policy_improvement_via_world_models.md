@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d5ec887e95421463
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep SPI: Safe Policy Improvement via World Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.12312](https://arxiv.org/abs/2510.12312)  
 **Area**: Reinforcement Learning / Safe Policy Improvement / World Models  
-**Keywords**: safe policy improvement, world model, representation learning, PPO, importance ratio
+**Keywords**: safe policy improvement, world model, representation learning, PPO, importance ratio  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 670e18d8b8c14570
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.06683](https://arxiv.org/abs/2409.06683)  
 **Code**: [https://github.com/Shishir-reddy/Alignist](https://github.com/Shishir-reddy/Alignist)  
 **Area**: Human Understanding  
-**Keywords**: Pose Distribution, SO(3), CAD Model, Product of Experts, Symmetry
+**Keywords**: Pose Distribution, SO(3), CAD Model, Product of Experts, Symmetry  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/](https://en.papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/)  
 
 ## TL;DR
 Proposes Alignist, the first method that leverages CAD model information (SDF + SurfEmb correspondence features) to train an implicit distribution network to estimate pose distributions over $SO(3)$. By fusing geometric and feature alignment via a product of experts, it significantly outperforms contrastive learning methods in low-data scenarios.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9512732f2f8fa240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balanced Dataset Distillation via Modeling Multiple Visual Pattern Distribution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Balanced_Dataset_Distillation_via_Modeling_Multiple_Visual_Pattern_Distribution_CVPR_2026_paper.html)  
 **Code**: https://github.com/BeCarefulOfYournaoke/BPS  
 **Area**: Model Compression / Dataset Distillation  
-**Keywords**: Dataset distillation, coreset selection, pattern balance, multi-visual pattern modeling, cross-architecture generalization
+**Keywords**: Dataset distillation, coreset selection, pattern balance, multi-visual pattern modeling, cross-architecture generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/](https://en.papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/)  
 
 ## TL;DR
 This work identifies a prevalent "pattern imbalance" in existing dataset distillation methods (either favoring intra-class majority class-general patterns or rare marginal patterns). It proposes the BPS framework: first, each class is modeled as a distribution of multiple visual patterns using a hierarchical semantic structure; then, a pattern-balanced coreset is constructed by taking half of the IPC budget from both the "center" and "margin" of each pattern; finally, a student model is trained via knowledge distillation. BPS comprehensively outperforms previous SOTA across four benchmarks and naturally possesses advantages in cross-architecture generalization and efficiency through its "mode once, reuse for all IPC" approach.

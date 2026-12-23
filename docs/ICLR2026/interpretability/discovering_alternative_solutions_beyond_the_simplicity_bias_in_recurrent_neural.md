@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e2f6ecbde8b468e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering Alternative Solutions Beyond the Simplicity Bias in Recurrent Neural Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e2f6ecbde8b468e7
 **Code**: TBD  
 **Area**: Interpretability / Computational Modeling in Neuroscience  
 **Keywords**: RNN, simplicity bias, dynamic collapse, similarity penalty, fixed-point attractors, neural computation hypotheses  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/](https://en.papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/)  
 
 ## TL;DR
 To address the issue where task-trained RNNs repeatedly collapse into a single "simplest" dynamical solution, this paper proposes Iterative Neural Similarity Decoupling (INSD). By online penalizing the linear predictability of new RNNs relative to existing solutions, the method uncovers novel classes of solutions that rely on dynamically evolving subspaces rather than fixed-point attractors, occasionally outperforming standard solutions under difficult or out-of-distribution (OOD) conditions.

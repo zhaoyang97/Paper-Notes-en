@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a201eed66d2492c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/lingoly-too_disentangling_reasoning_from_knowledge_with_templatised_orthographic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/lingoly-too_disentangling_reasoning_from_knowledge_with_templatised_orthographic/) for clean math rendering, diagrams, and cross-venue search.
+
 # LingOly-TOO: Disentangling Reasoning from Knowledge with Templatised Orthographic Obfuscation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.02972](https://arxiv.org/abs/2503.02972)  
 **Code**: [GitHub](https://github.com/jkhouja/LingOly-TOO)  
 **Area**: LLM Reasoning / Evaluation Benchmarks  
-**Keywords**: reasoning benchmark, orthographic obfuscation, linguistics olympiad, knowledge contamination, LLM evaluation
+**Keywords**: reasoning benchmark, orthographic obfuscation, linguistics olympiad, knowledge contamination, LLM evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/lingoly-too_disentangling_reasoning_from_knowledge_with_templatised_orthographic/](https://en.papernotes.org/ICLR2026/llm_reasoning/lingoly-too_disentangling_reasoning_from_knowledge_with_templatised_orthographic/)  
 
 ## TL;DR
 

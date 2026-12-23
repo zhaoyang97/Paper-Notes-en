@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98ec4698f741792c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/reina_regularized_entropy_information-based_loss_for_efficient_simultaneous_spee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/reina_regularized_entropy_information-based_loss_for_efficient_simultaneous_spee/) for clean math rendering, diagrams, and cross-venue search.
+
 # REINA: Regularized Entropy Information-Based Loss for Efficient Simultaneous Speech Translation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.04946](https://arxiv.org/abs/2508.04946)  
 **Code**: None  
 **Area**: Audio & Speech
-**Keywords**: Simultaneous speech translation, streaming translation, information theory, adaptive policy, speech translation
+**Keywords**: Simultaneous speech translation, streaming translation, information theory, adaptive policy, speech translation  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/reina_regularized_entropy_information-based_loss_for_efficient_simultaneous_spee/](https://en.papernotes.org/AAAI2026/audio_speech/reina_regularized_entropy_information-based_loss_for_efficient_simultaneous_spee/)  
 
 ## TL;DR
 

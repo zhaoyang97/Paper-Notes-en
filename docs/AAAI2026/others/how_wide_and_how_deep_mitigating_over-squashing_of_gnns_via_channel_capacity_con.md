@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4555fa72035e9951
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/how_wide_and_how_deep_mitigating_over-squashing_of_gnns_via_channel_capacity_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/how_wide_and_how_deep_mitigating_over-squashing_of_gnns_via_channel_capacity_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Wide and How Deep? Mitigating Over-Squashing of GNNs via Channel Capacity Constrained Estimation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06443](https://arxiv.org/abs/2511.06443)  
 **Code**: [GitHub](https://github.com/pixelhero98/C3E)  
 **Area**: Others
-**Keywords**: over-squashing, graph neural networks, channel capacity, information theory, hidden dimension estimation
+**Keywords**: over-squashing, graph neural networks, channel capacity, information theory, hidden dimension estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/how_wide_and_how_deep_mitigating_over-squashing_of_gnns_via_channel_capacity_con/](https://en.papernotes.org/AAAI2026/others/how_wide_and_how_deep_mitigating_over-squashing_of_gnns_via_channel_capacity_con/)  
 
 ## TL;DR
 

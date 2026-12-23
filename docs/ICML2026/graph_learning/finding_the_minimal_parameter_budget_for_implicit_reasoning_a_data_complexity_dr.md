@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91c6bc34ec6b3f5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding the Minimal Parameter Budget for Implicit Reasoning: A Data Complexity Driven Scaling Law for Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2504.03635](https://arxiv.org/abs/2504.03635)  
 **Code**: https://github.com/WANGXinyiLinda/reasoning-scaling-law (Available)  
 **Area**: LLM Reasoning / Pre-training Scaling Law  
-**Keywords**: Implicit Reasoning, Minimal Parameter Budget, Graph Search Entropy, U-shaped scaling, Knowledge Graph Completion
+**Keywords**: Implicit Reasoning, Minimal Parameter Budget, Graph Search Entropy, U-shaped scaling, Knowledge Graph Completion  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/](https://en.papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/)  
 
 ## TL;DR
 Starting from the Knowledge Graph Completion (KGC) task, this paper proves and measures that the "minimal parameter budget required for implicit reasoning" follows a linear scaling law based on **Graph Search Entropy** as the complexity metric. Each parameter supports approximately $0.008$ bits of reasoning information, challenging the naive intuition that "larger models always yield stronger reasoning."

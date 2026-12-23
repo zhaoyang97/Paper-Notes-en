@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 47f5957d9281db8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # TopoMA: Topology-Guided Multi-Agent Dense RGB 3D Reconstruction via Distributed Inference
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TopoMA_Topology-Guided_Multi-Agent_Dense_RGB_3D_Reconstruction_via_Distributed_Inference_CVPR_2026_paper.html)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Multi-agent 3D reconstruction, Topological skeleton, Distributed inference, Loop closure detection, End-to-end SLAM
+**Keywords**: Multi-agent 3D reconstruction, Topological skeleton, Distributed inference, Loop closure detection, End-to-end SLAM  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/](https://en.papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/)  
 
 ## TL;DR
 TopoMA utilizes persistent homology to learn a "scene topological skeleton" connecting subgraphs of various agents. This skeleton serves as a unified coordination core for attention bias, loop closure gating, and residual transmission. This allows multiple agents to reconstruct and incrementally optimize local maps under purely distributed, server-free conditions, achieving globally consistent large-scale RGB dense reconstruction using only lightweight topological messages.

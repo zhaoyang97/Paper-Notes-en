@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52e166f3d382648f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws and Symmetry, Evidence from Neural Force Fields
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qyjaVda7t2](https://openreview.net/forum?id=qyjaVda7t2)  
 **Code**: https://github.com/nnkhang19/scaling-laws-and-symmetry  
 **Area**: Neural Network Force Fields / Scaling Laws / Geometric Deep Learning  
-**Keywords**: Scaling Laws, Equivariance, Symmetry, Interatomic Potentials, Compute-optimal
+**Keywords**: Scaling Laws, Equivariance, Symmetry, Interatomic Potentials, Compute-optimal  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/](https://en.papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/)  
 
 ## TL;DR
 This paper conducts systematic scaling law experiments on geometric tasks for "Neural Network Interatomic Potentials (NNIP)". It finds that power-law exponents are **architecture-dependent**: architectures with stronger rotation/permutation symmetry and higher tensor orders exhibit larger scaling exponents with respect to data, parameters, and compute. Consequently, performance gaps **widen** rather than narrow at scale, providing counter-evidence to the popular view that equivariance should be abandoned in favor of large-scale models learning symmetries themselves.

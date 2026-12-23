@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3dfa2d26c61c68d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26733](https://arxiv.org/abs/2605.26733)  
 **Code**: https://github.com/njuyxw/STARS (Yes)  
 **Area**: LLM Reasoning / Latent Reasoning / Recurrent Transformer  
-**Keywords**: Looped LM, Test-time Scaling, Jacobian Spectral Radius, Dynamical System Stability, Stochastic Recurrent Sampling
+**Keywords**: Looped LM, Test-time Scaling, Jacobian Spectral Radius, Dynamical System Stability, Stochastic Recurrent Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/](https://en.papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/)  
 
 ## TL;DR
 This paper diagnoses the root cause of the "gain-then-collapse" phenomenon in Looped Language Models (LoopLM) when scaling depth at test-time from a dynamical systems perspective—a "Stability-Effectiveness" dilemma caused by normalization placement. It proposes STARS: using Jacobian Spectral Radius Regularization (JSRR) + Stochastic Recurrent Sampling to pull latent trajectories toward "asymptotically stable effective fixed points." On GSM8K, it compresses the performance drop at 8 iterations from 20.47% to 8.26%, while increasing peak performance by 4.01%.

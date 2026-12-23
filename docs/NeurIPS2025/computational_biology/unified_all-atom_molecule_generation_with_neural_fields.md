@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b31254532d259292
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/unified_all-atom_molecule_generation_with_neural_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/unified_all-atom_molecule_generation_with_neural_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified All-Atom Molecule Generation with Neural Fields
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.15906](https://arxiv.org/abs/2511.15906)  
 **Code**: [GitHub](https://github.com/prescient-design/funcbind)  
 **Area**: Medical Imaging / Drug Design
-**Keywords**: Neural fields, molecule generation, all-atom representation, structure-based drug design, diffusion models
+**Keywords**: Neural fields, molecule generation, all-atom representation, structure-based drug design, diffusion models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/unified_all-atom_molecule_generation_with_neural_fields/](https://en.papernotes.org/NeurIPS2025/computational_biology/unified_all-atom_molecule_generation_with_neural_fields/)  
 
 ## TL;DR
 

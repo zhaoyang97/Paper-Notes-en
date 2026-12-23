@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cfe8aad3a90fd41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/skillaggregation_reference-free_llm-dependent_aggregation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/skillaggregation_reference-free_llm-dependent_aggregation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillAggregation: Reference-free LLM-Dependent Aggregation
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.10215](https://arxiv.org/abs/2410.10215)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: LLM Evaluation, Multi-Model Aggregation, Reference-Free Aggregation, LLM-as-a-Judge, Crowdsourced Annotation
+**Keywords**: LLM Evaluation, Multi-Model Aggregation, Reference-Free Aggregation, LLM-as-a-Judge, Crowdsourced Annotation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/skillaggregation_reference-free_llm-dependent_aggregation/](https://en.papernotes.org/ACL2025/llm_nlp/skillaggregation_reference-free_llm-dependent_aggregation/)  
 
 ## TL;DR
 

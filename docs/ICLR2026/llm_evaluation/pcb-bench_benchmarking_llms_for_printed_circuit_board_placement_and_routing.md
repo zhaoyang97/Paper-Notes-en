@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ecf8dfaf7715c2bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCB-Bench: Benchmarking LLMs for Printed Circuit Board Placement and Routing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q5QLu7XTWx](https://openreview.net/forum?id=Q5QLu7XTWx)  
 **Code**: https://github.com/digailab/PCB-Bench  
 **Area**: LLM Evaluation / Engineering AI / Multimodal Benchmark  
-**Keywords**: PCB design, EDA, LLM evaluation, multimodal reasoning, benchmark dataset
+**Keywords**: PCB design, EDA, LLM evaluation, multimodal reasoning, benchmark dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/](https://en.papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/)  
 
 ## TL;DR
 PCB-Bench is the first comprehensive benchmark to systematically evaluate the capabilities of (multimodal) large language models in printed circuit board (PCB) placement and routing tasks. By utilizing three types of tasks—"pure text QA/CQ + image-text multimodal + real-world design understanding"—it covers approximately 3,700 text-based questions, 500 image-text questions, and 174 real-world engineering projects, revealing that current state-of-the-art models still have significant shortcomings in spatial layout reasoning, rule constraint following, and engineering drawing interpretation.

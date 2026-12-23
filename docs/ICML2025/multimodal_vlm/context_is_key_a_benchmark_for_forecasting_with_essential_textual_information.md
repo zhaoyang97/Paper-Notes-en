@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89627da8b26b28ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/context_is_key_a_benchmark_for_forecasting_with_essential_textual_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/context_is_key_a_benchmark_for_forecasting_with_essential_textual_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context is Key: A Benchmark for Forecasting with Essential Textual Information
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.18959](https://arxiv.org/abs/2410.18959)  
 **Code**: [GitHub](https://github.com/ServiceNow/context-is-key-forecasting)  
 **Area**: Time Series / Multimodal Forecasting  
-**Keywords**: Context-aided forecasting, Time series benchmark, LLM forecaster, RCRPS, Multimodal
+**Keywords**: Context-aided forecasting, Time series benchmark, LLM forecaster, RCRPS, Multimodal  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/context_is_key_a_benchmark_for_forecasting_with_essential_textual_information/](https://en.papernotes.org/ICML2025/multimodal_vlm/context_is_key_a_benchmark_for_forecasting_with_essential_textual_information/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 2168da4e1ea37475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkyMask: Attack-Agnostic Robust Federated Learning with Fine-Grained Learnable Masks
 
 **Conference**: ECCV2024  
@@ -21,7 +24,8 @@ content_hash: 2168da4e1ea37475
 **Code**: [KoalaYan/SkyMask](https://github.com/KoalaYan/SkyMask)  
 **Area**: Safety  
 **Keywords**: federated learning, Byzantine Attack, Learnable Mask, Robust Aggregation  
-**Affiliations**: Shanghai Jiao Tong University, Stevens Institute of Technology, Queen's University Belfast, Intel
+**Affiliations**: Shanghai Jiao Tong University, Stevens Institute of Technology, Queen's University Belfast, Intel  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/](https://en.papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/)  
 
 ## TL;DR
 

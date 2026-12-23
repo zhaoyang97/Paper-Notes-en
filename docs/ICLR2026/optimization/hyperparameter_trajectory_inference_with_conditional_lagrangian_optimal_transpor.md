@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a0d61785da2d6d32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperparameter Trajectory Inference with Conditional Lagrangian Optimal Transport
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a0d61785da2d6d32
 **Code**: https://github.com/harrya32/hyperparameter-trajectory-inference  
 **Area**: Optimization / Optimal Transport / Hyperparameter Trajectory Inference  
 **Keywords**: Hyperparameter trajectory inference, conditional optimal transport, Lagrangian dynamics, neural optimal transport, inference-time adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor/](https://en.papernotes.org/ICLR2026/optimization/hyperparameter_trajectory_inference_with_conditional_lagrangian_optimal_transpor/)  
 
 ## TL;DR
 

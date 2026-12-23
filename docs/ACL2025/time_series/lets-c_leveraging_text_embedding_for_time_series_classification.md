@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c306a7d1ce919d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # LETS-C: Leveraging Text Embedding for Time Series Classification
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.06533](https://arxiv.org/abs/2407.06533)  
 **Code**: None (uses OpenAI API)  
 **Area**: Time Series  
-**Keywords**: time series classification, text embedding, cross-modal transfer, lightweight model, CNN-MLP
+**Keywords**: time series classification, text embedding, cross-modal transfer, lightweight model, CNN-MLP  
+**Web**: [https://en.papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/](https://en.papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/)  
 
 ## TL;DR
 LETS-C is proposed: it digitizes time series into text strings, encodes them using a text embedding model, merges them with the original time series via element-wise addition, and feeds them into a lightweight CNN-MLP classification head. With only 14.5% of the trainable parameters, it achieves SOTA, outperforming 27 baselines including OneFitsAll (fine-tuned GPT-2) on 10 UEA multivariate time series datasets.

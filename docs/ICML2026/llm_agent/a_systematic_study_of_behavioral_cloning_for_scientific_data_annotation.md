@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34e148801fc02d9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/a_systematic_study_of_behavioral_cloning_for_scientific_data_annotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/a_systematic_study_of_behavioral_cloning_for_scientific_data_annotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Systematic Study of Behavioral Cloning for Scientific Data Annotation
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07568](https://arxiv.org/abs/2606.07568)  
 **Code**: To be confirmed  
 **Area**: LLM Agent / Behavioral Cloning / GUI Agent  
-**Keywords**: Behavioral cloning, scientific data annotation, GUI agent, synthetic benchmark, linear probes
+**Keywords**: Behavioral cloning, scientific data annotation, GUI agent, synthetic benchmark, linear probes  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/a_systematic_study_of_behavioral_cloning_for_scientific_data_annotation/](https://en.papernotes.org/ICML2026/llm_agent/a_systematic_study_of_behavioral_cloning_for_scientific_data_annotation/)  
 
 ## TL;DR
 This paper establishes a controlled framework consisting of 9 procedurally synthetic annotation tasks and virtual annotators to systematically study whether "behavioral cloning" (allowing a VLM to directly mimic full human operation trajectories—clicking, navigating, and undoing within an annotation interface) can replace "direct label prediction." Through four dimensions—training dynamics, scaling laws, transfer capabilities, and linear probes—it reveals findings such as the hierarchical emergence of skills, the phenomenon where models make fewer mistakes than training data but still perform error correction, the necessity of multi-task pre-training for transferability, and task-shared internal representations of "errors."

@@ -15,13 +15,17 @@ content_hash: 26b5ddaf840ee198
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/) for clean math rendering, diagrams, and cross-venue search.
+
 # TACIT: Optimization Models that Learn from Their Mistakes
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38434](https://arxiv.org/abs/2609.38434)  
 **OpenReview**: [https://openreview.net/forum?id=VCf1kb8ntA](https://openreview.net/forum?id=VCf1kb8ntA)  
 **Area**: Optimization  
-**Keywords**: formulation repair, inverse optimization, mixed-integer linear programming, large language models, cuts and templates
+**Keywords**: formulation repair, inverse optimization, mixed-integer linear programming, large language models, cuts and templates  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/](https://en.papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/)  
 
 ## TL;DR
 TACIT pairs LLM semantic reasoning with mathematical optimization through bottom-up cut contextualization and top-down template parameter completion, automatically repairing misspecified LP/MILP formulations solely from historical model recommendations and user overrides to reach 78.9% recoverability across 38 scenarios (vs. 60.5% for the strongest baseline).

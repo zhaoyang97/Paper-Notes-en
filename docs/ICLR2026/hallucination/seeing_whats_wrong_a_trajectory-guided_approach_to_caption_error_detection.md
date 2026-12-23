@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5af83e1bbde75210
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing What's Wrong: A Trajectory-Guided Approach to Caption Error Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=73FGjnKu1P](https://openreview.net/forum?id=73FGjnKu1P)  
 **Code**: https://github.com/mazumder-lab/TRACED  
 **Area**: Multimodal VLM / Data Cleaning / Image-Text Alignment  
-**Keywords**: Caption error detection, image-text alignment, trajectory features, data cleaning, interpretability
+**Keywords**: Caption error detection, image-text alignment, trajectory features, data cleaning, interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/](https://en.papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/)  
 
 ## TL;DR
 This paper proposes TRACED: instead of judging caption correctness via a single image-text similarity score, it iteratively edits the caption to maximize alignment, generating a "caption trajectory." Features derived from the improvement magnitude and semantic shifts of this trajectory are used to train a classifier. TRACED improves detection accuracy by up to 2.8% on MS COCO, Flickr30k, and MM-IMDb, localizes specific erroneous words, and guides VLMs to increase corrected caption alignment scores by up to 14.5%.

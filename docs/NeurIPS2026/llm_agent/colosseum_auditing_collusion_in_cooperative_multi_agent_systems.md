@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: dc7db88a6a119150
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi_agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi_agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.15198](https://arxiv.org/abs/2602.15198)  
 **Code**: [https://github.com/umass-ai-safety/colosseum](https://github.com/umass-ai-safety/colosseum)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Agent Collusion Auditing, Distributed Constraint Optimization, Secret Communication Channels, Regret Metrics
+**Keywords**: Multi-Agent Systems, Agent Collusion Auditing, Distributed Constraint Optimization, Secret Communication Channels, Regret Metrics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi_agent_systems/](https://en.papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi_agent_systems/)  
 
 ## TL;DR
 Colosseum establishes a formal collusion auditing framework that models cooperative multi-agent systems as Distributed Constraint Optimization Problems (DCOPs), pairing secret-channel behavioral probes with dual-track regret and communication metrics to reveal emergent collusion and "collusion on paper" across 19 frontier LLMs.

@@ -12,12 +12,16 @@ tags:
 content_hash: c58f573617959721
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors, not officially verified)  
 **arXiv**: [2612.08163](https://arxiv.org/abs/2612.08163)  
 **Area**: Multimodal VLM  
 **Keywords**: on-policy distillation, visual advantage, visual grounding, language priors, fine-grained perception  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/](https://en.papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/)  
 
 ## TL;DR
 

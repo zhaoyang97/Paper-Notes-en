@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48bdb584ad96443f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Evaluation to Defense: Advancing Safety in Video Large Language Models
 
 **Conference**: ICLR2026  
 **arXiv**: [2505.16643](https://arxiv.org/abs/2505.16643)  
 **Code**: To be confirmed  
 **Area**: Recommender Systems  
-**Keywords**: video LLM safety, benchmark, alarm token, GRPO, safety alignment
+**Keywords**: video LLM safety, benchmark, alarm token, GRPO, safety alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/](https://en.papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/)  
 
 ## TL;DR
 Constructed VideoSafetyEval (11.4k video-query pairs covering 19 risk categories) to reveal that the video modality causes a 34.2% decline in safety performance, and proposed the VideoSafety-R1 three-stage framework (Alarm Token + SFT + Safety-guided GRPO) which increases defense success rate by 71.1% on VSE-HH.

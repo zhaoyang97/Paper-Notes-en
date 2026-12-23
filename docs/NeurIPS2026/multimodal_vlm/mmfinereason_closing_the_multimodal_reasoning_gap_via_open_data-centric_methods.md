@@ -17,9 +17,13 @@ tags:
 - vision-language models
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods
 
 > **English edition / 英文版**  
+> **Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/)  
 > Editorial workflow: standardized glossary alignment → structural review → empirical audit.
 
 **Conference**: NeurIPS 2026  

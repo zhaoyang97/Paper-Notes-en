@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe3d974fd4a4941c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: The Systemic Lack of Agency in Visual Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.14795](https://arxiv.org/abs/2606.14795)  
 **Code**: [Project Page](https://haoychen.github.io/Implicit-Reasoning/)  
 **Area**: Multimodal VLM / Visual Reasoning / Position Paper  
-**Keywords**: Visual Agency, Implicit Reasoning, Position Paper, V-IRD Benchmark, Attention Tunneling
+**Keywords**: Visual Agency, Implicit Reasoning, Position Paper, V-IRD Benchmark, Attention Tunneling  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/](https://en.papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/)  
 
 ## TL;DR
 This position paper argues that current VLMs exhibit a systemic "lack of visual agency"—they can perceive details when explicitly directed but fail to autonomously search for implicit visual cues that are unmentioned in the prompt yet essential for problem-solving. Through a formal framework, a four-quadrant taxonomy, and the specially constructed V-IRD benchmark, the authors demonstrate that even the strongest closed-source models fail primarily because they "did not look for evidence" rather than "could not compute the answer."

@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 200d92da569b1270
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Inference-Time Steering of Protein Diffusion Models via Embedding Optimization
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 200d92da569b1270
 **OpenReview**: [https://openreview.net/forum?id=DUpxIDDWMK](https://openreview.net/forum?id=DUpxIDDWMK)  
 **Code**: [https://github.com/rs-station/embedopt](https://github.com/rs-station/embedopt)  
 **Area**: Computational Biology  
-**Keywords**: Protein Diffusion Models, Inference-Time Steering, Embedding Optimization, Cryo-EM Map Fitting, Bayesian Posterior Sampling
+**Keywords**: Protein Diffusion Models, Inference-Time Steering, Embedding Optimization, Cryo-EM Map Fitting, Bayesian Posterior Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/](https://en.papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/)  
 
 ## TL;DR
 Addressing the instability and geometric distortions of coordinate-space posterior sampling in low-density prior regimes, EmbedOpt directly optimizes conditional sequence and pair embeddings at inference time, delivering hyperparameter robustness across two orders of magnitude and a 4x reduction in diffusion steps.

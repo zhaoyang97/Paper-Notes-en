@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5271dcd2b0c2137b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/emodubber_towards_high_quality_and_emotion_controllable_movie_dubbing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/emodubber_towards_high_quality_and_emotion_controllable_movie_dubbing/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmoDubber: Towards High Quality and Emotion Controllable Movie Dubbing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08988](https://arxiv.org/abs/2412.08988)  
 **Code**: [https://github.com/GalaxyCong/DubFlow](https://github.com/GalaxyCong/DubFlow)  
 **Area**: Diffusion Models  
-**Keywords**: Movie Dubbing, Emotion Controllable, Lip Synchronization, Flow Matching, Positive-Negative Guidance
+**Keywords**: Movie Dubbing, Emotion Controllable, Lip Synchronization, Flow Matching, Positive-Negative Guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/emodubber_towards_high_quality_and_emotion_controllable_movie_dubbing/](https://en.papernotes.org/CVPR2025/image_generation/emodubber_towards_high_quality_and_emotion_controllable_movie_dubbing/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1667daf8dca5c626
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/badthink_triggered_overthinking_attacks_on_chain-of-thought_reasoning_in_large_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/badthink_triggered_overthinking_attacks_on_chain-of-thought_reasoning_in_large_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # BadThink: Triggered Overthinking Attacks on Chain-of-Thought Reasoning in Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10714](https://arxiv.org/abs/2511.10714)  
 **Code**: None  
 **Area**: LLM Reasoning / Security Attacks
-**Keywords**: backdoor attack, chain-of-thought, overthinking, data poisoning, reasoning efficiency
+**Keywords**: backdoor attack, chain-of-thought, overthinking, data poisoning, reasoning efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/badthink_triggered_overthinking_attacks_on_chain-of-thought_reasoning_in_large_l/](https://en.papernotes.org/AAAI2026/llm_safety/badthink_triggered_overthinking_attacks_on_chain-of-thought_reasoning_in_large_l/)  
 
 ## TL;DR
 This paper proposes BadThink — the first training-time backdoor attack targeting CoT reasoning efficiency. By iteratively optimizing verbose reasoning templates via an LLM, it constructs poisoned data that causes the victim model, upon trigger activation, to generate reasoning chains inflated by over 17× (on MATH-500), while preserving final answer correctness and maintaining strong stealthiness.

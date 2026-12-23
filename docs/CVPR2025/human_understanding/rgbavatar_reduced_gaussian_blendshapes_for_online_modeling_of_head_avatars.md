@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8eb3bd0131305f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/) for clean math rendering, diagrams, and cross-venue search.
+
 # RGBAvatar: Reduced Gaussian Blendshapes for Online Modeling of Head Avatars
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12886](https://arxiv.org/abs/2503.12886)  
 **Code**: [github.com/gapszju/RGBAvatar](https://github.com/gapszju/RGBAvatar)  
 **Area**: Human Understanding / 3D Vision  
-**Keywords**: Head Avatar, Gaussian Blendshapes, Real-time Reconstruction, Online Modeling, Facial Animation
+**Keywords**: Head Avatar, Gaussian Blendshapes, Real-time Reconstruction, Online Modeling, Facial Animation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/](https://en.papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 5d4921e84b752bde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow4Agent: Long-form Video Understanding via Motion Prior from Optical Flow
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.05836](https://arxiv.org/abs/2510.05836)  
 **Code**: To be confirmed  
 **Area**: Long-form Video Understanding / Multimodal Large Language Models / Optical Flow Prior
-**Keywords**: long-form video understanding, optical flow, motion prior, token pruning, MLLM, temporal granularity, key content extraction
+**Keywords**: long-form video understanding, optical flow, motion prior, token pruning, MLLM, temporal granularity, key content extraction  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/](https://en.papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/)  
 
 ## TL;DR
 Flow4Agent is the first work to introduce optical flow motion priors into LLM-based video understanding. It employs Temporal Granularity Optimization (TGO) to cluster video events via coarse-grained optical flow and filter redundant scenes using semantic priors, and Motion Token Pruning (MTP) to remove intra-frame static redundant tokens via fine-grained optical flow. The method achieves state-of-the-art performance on long-video benchmarks including VideoMME, MLVU, and LongVideoBench.

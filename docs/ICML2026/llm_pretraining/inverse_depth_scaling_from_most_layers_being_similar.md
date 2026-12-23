@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5889e1ba0cc0e963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inverse Depth Scaling From Most Layers Being Similar
 
 **Conference**: ICML2026  
 **arXiv**: [2602.05970](https://arxiv.org/abs/2602.05970)  
 **Code**: https://github.com/liuyz0/DepthScaling  
 **Area**: LLM Pre-training / Neural Scaling Laws  
-**Keywords**: depth scaling, ensemble averaging, residual networks, Chinchilla, width-depth tradeoff
+**Keywords**: depth scaling, ensemble averaging, residual networks, Chinchilla, width-depth tradeoff  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/](https://en.papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/)  
 
 ## TL;DR
 By measuring LLM hidden state dynamics and conducting controlled experiments with a teacher-student toy model, this paper proves that LLM loss is approximately inversely proportional to depth ($\alpha_\ell \approx 1$). This is attributed to an inefficient but robust "ensemble averaging" mode where the vast majority of layers perform functionally similar small-step updates to cancel out errors.

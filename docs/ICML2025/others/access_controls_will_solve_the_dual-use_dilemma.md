@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5597fbef517e451
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/access_controls_will_solve_the_dual-use_dilemma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/access_controls_will_solve_the_dual-use_dilemma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Access Controls Will Solve the Dual-Use Dilemma
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.09341](https://arxiv.org/abs/2505.09341)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Dual-use dilemma, access control, AI safety, over-refusal, gradient routing, technical AI governance
+**Keywords**: Dual-use dilemma, access control, AI safety, over-refusal, gradient routing, technical AI governance  
+**Web**: [https://en.papernotes.org/ICML2025/others/access_controls_will_solve_the_dual-use_dilemma/](https://en.papernotes.org/ICML2025/others/access_controls_will_solve_the_dual-use_dilemma/)  
 
 ## TL;DR
 

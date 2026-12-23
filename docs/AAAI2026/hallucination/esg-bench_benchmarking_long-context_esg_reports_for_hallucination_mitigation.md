@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 608e710208f5024c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ESG-Bench: Benchmarking Long-Context ESG Reports for Hallucination Mitigation
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.13154](https://arxiv.org/abs/2603.13154)  
 **Code**: Available  
 **Area**: Hallucination Detection
-**Keywords**: ESG Reports, Long-Context, Hallucination Detection, CoT Fine-tuning, Compliance
+**Keywords**: ESG Reports, Long-Context, Hallucination Detection, CoT Fine-tuning, Compliance  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/](https://en.papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/)  
 
 ## TL;DR
 This paper constructs ESG-Bench — 270 manually annotated QA pairs from 94 real ESG reports (2020–2024) — and proposes a three-stage hallucination mitigation pipeline: SFT (with grounded answers + "Not Provided" abstention labels) → CoT Prompting (2/4-step prompt templates) → CoT Fine-tuning (with human-annotated reasoning chains). The 4-step CoT fine-tuned Llama-3 achieves 92.52% with-answer (WA) accuracy and 99.37% without-answer (WoA) accuracy (balanced 96%), with generalization gains on HaluEval and BioASQ.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f601e5864d1195db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/urb_--_urban_routing_benchmark_for_rl-equipped_connected_autonomous_vehicles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/urb_--_urban_routing_benchmark_for_rl-equipped_connected_autonomous_vehicles/) for clean math rendering, diagrams, and cross-venue search.
+
 # URB -- Urban Routing Benchmark for RL-Equipped Connected Autonomous Vehicles
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17734](https://arxiv.org/abs/2505.17734)  
 **Code**: [GitHub](https://github.com/COeXISTENCE-PROJECT/URB)  
 **Area**: Autonomous Driving / Reinforcement Learning for Route Planning
-**Keywords**: Urban routing benchmark, multi-agent reinforcement learning, autonomous driving, traffic simulation, game theory
+**Keywords**: Urban routing benchmark, multi-agent reinforcement learning, autonomous driving, traffic simulation, game theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/urb_--_urban_routing_benchmark_for_rl-equipped_connected_autonomous_vehicles/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/urb_--_urban_routing_benchmark_for_rl-equipped_connected_autonomous_vehicles/)  
 
 ## TL;DR
 

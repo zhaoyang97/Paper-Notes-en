@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0490337aa881dc16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Biomolecular Trajectory Generation via Pretrained Variational Bridge
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07588](https://arxiv.org/abs/2602.07588)  
 **Code**: None  
 **Area**: Computational Biology  
-**Keywords**: Molecular Dynamics, Trajectory Generation, Variational Bridge Matching, Pretraining, RL Finetuning
+**Keywords**: Molecular Dynamics, Trajectory Generation, Variational Bridge Matching, Pretraining, RL Finetuning  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/](https://en.papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/)  
 
 ## TL;DR
 PVB (Pretrained Variational Bridge) unifies the training objectives of single-structure pretraining and paired-trajectory finetuning via an encoder-decoder architecture combined with Enhanced Bridge Matching. It achieves cross-domain biomolecular trajectory generation and accelerates protein-ligand holo-state exploration through RL finetuning.

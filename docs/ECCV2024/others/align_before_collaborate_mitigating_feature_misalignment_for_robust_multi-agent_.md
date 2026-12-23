@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: d789223d78e6b52c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align before Collaborate: Mitigating Feature Misalignment for Robust Multi-Agent Perception
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Collaborative Perception, Feature Alignment, Multi-Agent, 3D Object Detection, Pose Error Robustness
+**Keywords**: Collaborative Perception, Feature Alignment, Multi-Agent, 3D Object Detection, Pose Error Robustness  
+**Web**: [https://en.papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/](https://en.papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/)  
 
 ## TL;DR
 

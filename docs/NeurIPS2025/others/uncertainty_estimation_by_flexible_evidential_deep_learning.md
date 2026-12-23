@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b613d4543e0fbf93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty Estimation by Flexible Evidential Deep Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18322](https://arxiv.org/abs/2510.18322)  
 **Code**: [Available](https://github.com/TaeseongYoon/F-EDL)  
 **Area**: Uncertainty Quantification
-**Keywords**: uncertainty quantification, evidential deep learning, Flexible Dirichlet distribution, OOD detection, single forward pass
+**Keywords**: uncertainty quantification, evidential deep learning, Flexible Dirichlet distribution, OOD detection, single forward pass  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/](https://en.papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/)  
 
 ## TL;DR
 

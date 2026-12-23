@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c7fd72acd971fa1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Approximate Posterior Sampling with Annealed Langevin Monte Carlo
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 8c7fd72acd971fa1
 **Code**: Not yet open-source (subject to updates on the OpenReview page)  
 **Area**: image_generation  
 **Keywords**: posterior sampling, diffusion models, Annealed Langevin, KL-FI dual guarantee, inverse problems  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/](https://en.papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/)  
 
 ## TL;DR
 This work proposes a provable version of Annealed Langevin Monte Carlo (ALMC): starting with a warm start on a strongly convex objective that considers only "measurement consistency," it then anneals along the "posterior path of the noisy prior." This achieves both "KL proximity to the noisy posterior" and "Fisher proximity to the true posterior" within polynomial time.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82f1edc2be8c18d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/question-guided_visual_compression_with_memory_feedback_for_long-term_video_unde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/question-guided_visual_compression_with_memory_feedback_for_long-term_video_unde/) for clean math rendering, diagrams, and cross-venue search.
+
 # Question-guided Visual Compression with Memory Feedback for Long-Term Video Understanding
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.15167](https://arxiv.org/abs/2603.15167)  
 **Code**: [FujitsuResearch/QViC-MF](https://github.com/FujitsuResearch/QViC-MF)  
 **Area**: Video Understanding  
-**Keywords**: Long-term video understanding, visual compression, memory feedback, question-guided attention, large multimodal models
+**Keywords**: Long-term video understanding, visual compression, memory feedback, question-guided attention, large multimodal models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/question-guided_visual_compression_with_memory_feedback_for_long-term_video_unde/](https://en.papernotes.org/CVPR2026/video_understanding/question-guided_visual_compression_with_memory_feedback_for_long-term_video_unde/)  
 
 ## TL;DR
 

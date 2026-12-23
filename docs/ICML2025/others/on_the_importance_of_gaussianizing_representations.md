@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07df55f2441b560d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Importance of Gaussianizing Representations
 
 **Conference**: ICML2025  
 **arXiv**: [2505.00685](https://arxiv.org/abs/2505.00685)  
 **Code**: [GitHub](https://github.com/DanielEftekhari/normality-normalization)  
 **Area**: Representation Learning / Normalization  
-**Keywords**: Gaussianization, Power Transform, Normalization Layer, Mutual Information, Noise Robustness, information theory
+**Keywords**: Gaussianization, Power Transform, Normalization Layer, Mutual Information, Noise Robustness, information theory  
+**Web**: [https://en.papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/](https://en.papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/)  
 
 ## TL;DR
 

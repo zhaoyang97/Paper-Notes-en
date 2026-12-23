@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b7f813361ccb9f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/gem-tfl_bridging_weak_and_full_supervision_for_forgery_localization_through_em-g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/gem-tfl_bridging_weak_and_full_supervision_for_forgery_localization_through_em-g/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEM-TFL: Bridging Weak and Full Supervision for Forgery Localization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05095](https://arxiv.org/abs/2603.05095)  
 **Code**: None  
 **Area**: Speech/Audio  
-**Keywords**: Temporal Forgery Localization, Weak Supervision, EM Algorithm, Graph Diffusion, Temporal Consistency
+**Keywords**: Temporal Forgery Localization, Weak Supervision, EM Algorithm, Graph Diffusion, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/gem-tfl_bridging_weak_and_full_supervision_for_forgery_localization_through_em-g/](https://en.papernotes.org/CVPR2026/audio_speech/gem-tfl_bridging_weak_and_full_supervision_for_forgery_localization_through_em-g/)  
 
 ## TL;DR
 

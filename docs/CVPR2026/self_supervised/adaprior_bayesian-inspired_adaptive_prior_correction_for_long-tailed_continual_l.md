@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7497bff99ba3d8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaPrior: Bayesian-Inspired Adaptive Prior Correction for Long-Tailed Continual Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bhat_AdaPrior_Bayesian-Inspired_Adaptive_Prior_Correction_for_Long-Tailed_Continual_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/Opencoder053/AdaPrior  
 **Area**: Continual Learning / Long-Tail Recognition  
-**Keywords**: Long-Tailed Class Incremental Learning (LTCIL), Bayesian Prior Correction, EMA Prior Estimation, Logit Adjustment, Model-Induced Prior
+**Keywords**: Long-Tailed Class Incremental Learning (LTCIL), Bayesian Prior Correction, EMA Prior Estimation, Logit Adjustment, Model-Induced Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/](https://en.papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/)  
 
 ## TL;DR
 AdaPrior reinterprets Long-Tailed Continual Learning (LTCIL) as a "model-induced prior drift" problem. It uses EMA to online estimate the model's self-learned prior $P_m(y)$, followed by Bayesian alignment for debiasing in both training loss and inference post-processing. This single-stage, plug-and-play approach consistently outperforms recent LTCIL baselines on CIFAR100-LT, ImageNet-subset-LT, and iNaturalist18-subset.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4f3b7d14d8a38ada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/cchall_a_novel_benchmark_for_joint_cross-lingual_and_cross-modal_hallucinations_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/cchall_a_novel_benchmark_for_joint_cross-lingual_and_cross-modal_hallucinations_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CCHall: A Novel Benchmark for Joint Cross-Lingual and Cross-Modal Hallucinations Detection in Large Language Models
 
 **Conference**: ACL2025  
 **arXiv**: [2505.19108](https://arxiv.org/abs/2505.19108)  
 **Code**: [GitHub](https://github.com/BRZ911/CCHall)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination detection, cross-lingual, cross-modal, benchmark, multimodal large models
+**Keywords**: Hallucination detection, cross-lingual, cross-modal, benchmark, multimodal large models  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/cchall_a_novel_benchmark_for_joint_cross-lingual_and_cross-modal_hallucinations_/](https://en.papernotes.org/ACL2025/hallucination/cchall_a_novel_benchmark_for_joint_cross-lingual_and_cross-modal_hallucinations_/)  
 
 ## TL;DR
 

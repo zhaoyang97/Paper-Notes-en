@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: df5148ee3aa35115
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heuristic-inspired Reasoning Priors Facilitate Data-Efficient Referring Object Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: df5148ee3aa35115
 **Code**: https://github.com/xuzhang1199/HeROD  
 **Area**: Object Detection / Multi-modal VLM  
 **Keywords**: Referring Object Detection, Data-Efficient, Reasoning Priors, Grounding Detection, DETR  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/](https://en.papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/)  
 
 ## TL;DR
 To address the sharp performance drop of Referring Object Detection (ROD) models when "annotations are scarce," this paper first defines a low-data/few-shot De-ROD evaluation protocol and subsequently proposes HeROD. Interpretable **spatial orientation priors** and **visual semantic priors**, derived directly from referring phrases, are injected into three stages of the DETR detection pipeline (candidate ranking, final prediction, and Hungarian matching) as heuristic costs similar to A\*. In extremely low-data (0.1%–5%) and few-shot settings on RefCOCO/+/g, HeROD consistently achieves gains of 3–16 points compared to Grounding DINO and UNINEXT.

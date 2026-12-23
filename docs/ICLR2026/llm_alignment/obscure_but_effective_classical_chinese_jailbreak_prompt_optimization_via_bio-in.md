@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 877c1077e32ce1ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/obscure_but_effective_classical_chinese_jailbreak_prompt_optimization_via_bio-in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/obscure_but_effective_classical_chinese_jailbreak_prompt_optimization_via_bio-in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Obscure but Effective: Classical Chinese Jailbreak Prompt Optimization via Bio-Inspired Search
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.22983](https://arxiv.org/abs/2602.22983)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: LLM Safety, Jailbreak Attack, Classical Chinese, Bio-inspired Optimization, Black-box Attack
+**Keywords**: LLM Safety, Jailbreak Attack, Classical Chinese, Bio-inspired Optimization, Black-box Attack  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/obscure_but_effective_classical_chinese_jailbreak_prompt_optimization_via_bio-in/](https://en.papernotes.org/ICLR2026/llm_alignment/obscure_but_effective_classical_chinese_jailbreak_prompt_optimization_via_bio-in/)  
 
 ## TL;DR
 

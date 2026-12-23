@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c3954e52d1bfb5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ePC: Fast and Deep Predictive Coding in Digital Simulation
 
 **Conference**: ICML2026  
 **arXiv**: [2505.20137](https://arxiv.org/abs/2505.20137)  
 **Code**: https://github.com/cgoemaere/error_based_PC  
 **Area**: Optimization / Bio-inspired learning algorithms  
-**Keywords**: Predictive Coding, Backpropagation Alternative, Signal Decay, Deep Scalability, Energy Minimization
+**Keywords**: Predictive Coding, Backpropagation Alternative, Signal Decay, Deep Scalability, Energy Minimization  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/](https://en.papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/)  
 
 ## TL;DR
 This paper identifies a neglected root cause where "state-based Predictive Coding (sPC) exponentially decays training signals with network depth in digital simulations," leading to training failure and extremely slow convergence in deep networks. The authors propose ePC, an equivalent reparameterization that changes the optimization variable from states to errors. It calculates exactly the same state equilibria and weight gradients as sPC but utilizes reverse-mode AD to allow signals to reach all layers in a single step. Consequently, ePC converges over 100 times faster in deep networks and matches the performance of backpropagation on deep architectures.

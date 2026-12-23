@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bc3aace5acc3997a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/bone_soups_multi_objective_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/bone_soups_multi_objective_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bone Soups: A Seek-and-Soup Model Merging Approach for Controllable Multi-Objective Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: bc3aace5acc3997a
 **Code**: [https://github.com/andyclsr/BoneSoups](https://github.com/andyclsr/BoneSoups)  
 **Area**: Others  
 **Keywords**: Model Merging, Multi-objective Generation, Controllable Generation, Pareto Optimality, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/bone_soups_multi_objective_gen/](https://en.papernotes.org/ACL2025/model_compression/bone_soups_multi_objective_gen/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 160c123d88395b45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/delay_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/delay_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Delay Flow Matching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6lH1XblLpo](https://openreview.net/forum?id=6lH1XblLpo)  
 **Code**: To be confirmed  
 **Area**: Generative Models / Flow Matching / Distribution Transfer  
-**Keywords**: Flow Matching, Delay Differential Equations (DDE), Trajectory Crossing, Heterogeneous Distributions, Single-cell Trajectory Inference
+**Keywords**: Flow Matching, Delay Differential Equations (DDE), Trajectory Crossing, Heterogeneous Distributions, Single-cell Trajectory Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/delay_flow_matching/](https://en.papernotes.org/ICLR2026/image_generation/delay_flow_matching/)  
 
 ## TL;DR
 The authors replace the Ordinary Differential Equation (ODE) underlying Flow Matching (FM) with a **Delay Differential Equation (DDE)**. By making the vector field dependent on historical states, the framework naturally supports trajectory crossings, precise transfer between heterogeneous distributions, and modeling of delayed dynamical systems. It outperforms the ODE-based FM on synthetic data, single-cell trajectory inference, and image generation.

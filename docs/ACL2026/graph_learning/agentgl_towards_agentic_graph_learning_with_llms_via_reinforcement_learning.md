@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89bcbfbcbc33a4eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentGL: Towards Agentic Graph Learning with LLMs via Reinforcement Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05846](https://arxiv.org/abs/2604.05846)  
 **Code**: [https://github.com/sunyuanfu/AgentGL](https://github.com/sunyuanfu/AgentGL)  
 **Area**: Graph Learning / LLM Agent  
-**Keywords**: Graph Learning, Reinforcement Learning, Agent Navigation, Text-Attributed Graphs, Tool Use
+**Keywords**: Graph Learning, Reinforcement Learning, Agent Navigation, Text-Attributed Graphs, Tool Use  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning/](https://en.papernotes.org/ACL2026/graph_learning/agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning/)  
 
 ## TL;DR
 AgentGL is proposed as the first reinforcement learning-based Agentic Graph Learning (AGL) framework. It enables LLM agents to autonomously navigate Text-Attributed Graphs (TAGs) using graph-native search tools, achieving absolute accuracy improvements of up to 17.5% in node classification and 28.4% in link prediction.

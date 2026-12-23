@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b63d3db57c23c721
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Generalization of Representation Uncertainty in Earth Observation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07082](https://arxiv.org/abs/2503.07082)  
 **Code**: [GitHub](https://github.com/Orion-AI-Lab/EOUncertaintyGeneralization)  
 **Area**: Image Segmentation
-**Keywords**: Earth Observation, Representation Uncertainty, Zero-Shot Transfer, Semantic Segmentation, Uncertainty Generalization
+**Keywords**: Earth Observation, Representation Uncertainty, Zero-Shot Transfer, Semantic Segmentation, Uncertainty Generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/](https://en.papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/)  
 
 ## TL;DR
 

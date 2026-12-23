@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c0319c09fd2298b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/drivesuprim_towards_precise_trajectory_selection_for_end-to-end_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/drivesuprim_towards_precise_trajectory_selection_for_end-to-end_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveSuprim: Towards Precise Trajectory Selection for End-to-End Planning
 
 **Conference**: AAAI 2026  
 **arXiv**: [2506.06659](https://arxiv.org/abs/2506.06659)  
 **Code**: [Available](https://github.com/William-Yao-2000/DriveSuprim)  
 **Area**: Autonomous Driving  
-**Keywords**: End-to-End Planning, Trajectory Selection, Coarse-to-Fine, Data Augmentation, Self-Distillation
+**Keywords**: End-to-End Planning, Trajectory Selection, Coarse-to-Fine, Data Augmentation, Self-Distillation  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/drivesuprim_towards_precise_trajectory_selection_for_end-to-end_planning/](https://en.papernotes.org/AAAI2026/autonomous_driving/drivesuprim_towards_precise_trajectory_selection_for_end-to-end_planning/)  
 
 ## TL;DR
 

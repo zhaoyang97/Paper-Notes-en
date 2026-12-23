@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e00f37a2a2f36cba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation VAEs for 3D CT Reconstruction, Augmentation, and Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30893](https://arxiv.org/abs/2605.30893)  
 **Code**: https://github.com/qic999/Foundation-VAE  
 **Area**: Medical Imaging / 3D CT / Foundation Model Transfer  
-**Keywords**: Foundation VAE, CT Reconstruction, CT Data Augmentation, Conditional Latent Diffusion, Zero-shot Medical Transfer
+**Keywords**: Foundation VAE, CT Reconstruction, CT Data Augmentation, Conditional Latent Diffusion, Zero-shot Medical Transfer  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/](https://en.papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/)  
 
 ## TL;DR
 This paper demonstrates a counter-intuitive yet practical finding: Foundation VAEs pre-trained on natural images/videos can serve as a unified interface for CT reconstruction, augmentation, and generation without any medical fine-tuning. The reconstruction acts as a boundary-preserving denoiser (improving pancreatic/lung tumor NSD by +3.9%), while its latent space supports conditional CT diffusion generation (FVD −3.9%, CT-CLIP +36.2%, and multi-disease fidelity AUC +2.76%).

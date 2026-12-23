@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5421454cc3e7731f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Response Wide Shut: Surprising Observations in Basic Vision Language Model Capabilities
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: 5421454cc3e7731f
 **Code**: Unreleased  
 **Area**: Multimodal VLM  
 **Keywords**: Vision-Language Models, VLM Analysis, Linear Probe, Intermediate Representation Spaces, Visual Encoder, Information Loss  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/](https://en.papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/)  
 
 ## TL;DR
 

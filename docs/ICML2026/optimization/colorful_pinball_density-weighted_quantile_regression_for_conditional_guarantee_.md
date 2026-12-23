@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3fc30bdf80f0be48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/colorful_pinball_density-weighted_quantile_regression_for_conditional_guarantee_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/colorful_pinball_density-weighted_quantile_regression_for_conditional_guarantee_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Colorful Pinball: Density-Weighted Quantile Regression for Conditional Guarantee of Conformal Prediction
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 3fc30bdf80f0be48
 **Code**: https://github.com/Colorful-Pinball/CPCP  
 **Area**: Optimization  
 **Keywords**: conformal prediction, conditional coverage, quantile regression, density weighting, pinball loss  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/colorful_pinball_density-weighted_quantile_regression_for_conditional_guarantee_/](https://en.papernotes.org/ICML2026/optimization/colorful_pinball_density-weighted_quantile_regression_for_conditional_guarantee_/)  
 
 ## TL;DR
 

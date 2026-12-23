@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30f8a3719971a206
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing Deep Research: A Benchmark and Formal Definition
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5EmpOCq1Ql](https://openreview.net/forum?id=5EmpOCq1Ql)  
 **Code**: https://github.com/microsoft/LiveDRBench  
 **Area**: LLM Evaluation / Deep Research / Agent benchmark  
-**Keywords**: Deep Research, Formal Definition, Claim Evaluation, Problem Inversion, Information Synthesis
+**Keywords**: Deep Research, Formal Definition, Claim Evaluation, Problem Inversion, Information Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/](https://en.papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/)  
 
 ## TL;DR
 This paper provides a formal definition for "Deep Research (DR)," a task frequently claimed by various models but never strictly defined. The core is identified as "high fan-out" during the search process rather than merely "outputting long reports." Accordingly, the authors constructed LIVEDRBENCH, a benchmark of 100 open-web tasks, using claim-based Precision/Recall for objective scoring. It reveals that the strongest current system, OpenAI DR, achieves an average F1 of only 0.55, with systems generally covering only about half of the necessary search queries.

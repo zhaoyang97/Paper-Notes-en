@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39ed6691679827ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/adaptdel_adaptable_deletion_rate_randomized_smoothing_for_ce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/adaptdel_adaptable_deletion_rate_randomized_smoothing_for_ce/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaptDel: Adaptable Deletion Rate Randomized Smoothing for Certified Robustness
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.09316](https://arxiv.org/abs/2511.09316)  
 **Code**: None  
 **Area**: Audio & Speech
-**Keywords**: certified robustness, randomized smoothing, edit distance, adaptable deletion rate, sequence classification
+**Keywords**: certified robustness, randomized smoothing, edit distance, adaptable deletion rate, sequence classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/adaptdel_adaptable_deletion_rate_randomized_smoothing_for_ce/](https://en.papernotes.org/NeurIPS2025/llm_nlp/adaptdel_adaptable_deletion_rate_randomized_smoothing_for_ce/)  
 
 ## TL;DR
 AdaptDel extends the fixed deletion rate used in randomized smoothing for discrete sequences to an adaptable deletion rate that varies according to input properties such as sequence length. The paper provides a theoretical soundness proof for certification under variable rates, and experiments on NLP sequence classification tasks demonstrate improvements in certified region cardinality of up to 30 orders of magnitude.

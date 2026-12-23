@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73eaf38c23531a36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/modality-aware_bias_mitigation_and_invariance_learning_for_unsupervised_visible-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/modality-aware_bias_mitigation_and_invariance_learning_for_unsupervised_visible-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modality-Aware Bias Mitigation and Invariance Learning for Unsupervised Visible-Infrared Person Re-Identification
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.07760](https://arxiv.org/abs/2512.07760)  
 **Code**: [github](https://github.com/Terminator8758/BMIL)  
 **Area**: Human Understanding
-**Keywords**: Cross-Modality Person Re-Identification, Unsupervised Learning, Modality Bias Mitigation, Jaccard Distance Correction, Global Clustering
+**Keywords**: Cross-Modality Person Re-Identification, Unsupervised Learning, Modality Bias Mitigation, Jaccard Distance Correction, Global Clustering  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/modality-aware_bias_mitigation_and_invariance_learning_for_unsupervised_visible-/](https://en.papernotes.org/AAAI2026/human_understanding/modality-aware_bias_mitigation_and_invariance_learning_for_unsupervised_visible-/)  
 
 ## TL;DR
 

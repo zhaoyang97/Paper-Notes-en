@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dfc69967c4bde542
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SketchAgent: Language-Driven Sequential Sketch Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17673](https://arxiv.org/abs/2411.17673)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Agent  
-**Keywords**: Sketch Generation, Language-driven, Zero-training, Bézier Curves, Stroke-by-stroke, Human-AI Collaboration
+**Keywords**: Sketch Generation, Language-driven, Zero-training, Bézier Curves, Stroke-by-stroke, Human-AI Collaboration  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/](https://en.papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/)  
 
 ## TL;DR
 Without any training or fine-tuning, SketchAgent achieves human-level sketch generation (reaching 85% of human Top-1 recognition rate) stroke-by-stroke using a grid-canvas coordinate system, in-context examples, and a Bézier curve fitting post-processing pipeline designed for pre-trained multimodal LLMs. It supports interactive collaborative drawing and conversational editing.

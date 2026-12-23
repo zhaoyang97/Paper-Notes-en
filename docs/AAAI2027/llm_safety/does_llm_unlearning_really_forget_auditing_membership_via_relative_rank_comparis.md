@@ -12,12 +12,16 @@ tags:
 content_hash: 385b034403893a00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison
 
 **Conference**: AAAI 2027 (acceptance attributed to the author manuscript; not independently verified)  
 **arXiv**: [2612.10811](https://arxiv.org/abs/2612.10811)  
 **Area**: Safety  
 **Keywords**: large language models, machine unlearning, privacy auditing, retain-only retraining  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis/](https://en.papernotes.org/AAAI2027/llm_safety/does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis/)  
 
 ## TL;DR
 

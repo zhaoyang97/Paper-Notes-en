@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99908aec1e229aed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaSeg: Harnessing Mamba for Accurate and Efficient Image-Event Semantic Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.24243](https://arxiv.org/abs/2512.24243)  
 **Code**: [https://github.com/CQU-UISC/MambaSeg](https://github.com/CQU-UISC/MambaSeg)  
 **Area**: Autonomous Driving
-**Keywords**: Event Camera, Multimodal Fusion, Mamba/SSM, Semantic Segmentation, Spatiotemporal Interaction
+**Keywords**: Event Camera, Multimodal Fusion, Mamba/SSM, Semantic Segmentation, Spatiotemporal Interaction  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/](https://en.papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/)  
 
 ## TL;DR
 MambaSeg is proposed, employing a dual-branch parallel Mamba encoder to process RGB images and event streams respectively, with a Dual-Dimension Interaction Module (DDIM) for fine-grained cross-modal fusion along both spatial and temporal dimensions. It achieves state-of-the-art performance of 77.56%/75.10% mIoU on DDD17 and DSEC with only 25.44M parameters, offering substantially better efficiency than Transformer-based approaches.

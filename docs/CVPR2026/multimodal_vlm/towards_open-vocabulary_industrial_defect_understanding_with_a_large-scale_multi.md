@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b3d4a53f6cb489b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_open-vocabulary_industrial_defect_understanding_with_a_large-scale_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_open-vocabulary_industrial_defect_understanding_with_a_large-scale_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Open-Vocabulary Industrial Defect Understanding with a Large-Scale Multimodal Dataset
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Towards_Open-Vocabulary_Industrial_Defect_Understanding_with_a_Large-Scale_Multimodal_Dataset_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Industrial Defect Detection / Dataset  
-**Keywords**: Industrial defects, image-text pair dataset, diffusion foundation model, open-vocabulary classification, data-efficient
+**Keywords**: Industrial defects, image-text pair dataset, diffusion foundation model, open-vocabulary classification, data-efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_open-vocabulary_industrial_defect_understanding_with_a_large-scale_multi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_open-vocabulary_industrial_defect_understanding_with_a_large-scale_multi/)  
 
 ## TL;DR
 This paper constructs the first million-scale industrial defect "image-text pair" dataset, IMDD-1M (1.24 million images, 63 manufacturing domains, 421 defect types), and trains a text-conditioned diffusion foundation model from scratch. It unifies segmentation, detection, classification, and generation into a single framework. Downstream tasks achieve performance close to specialized models using only about 200 samples per class (less than 5% of the annotation volume required by expert models).

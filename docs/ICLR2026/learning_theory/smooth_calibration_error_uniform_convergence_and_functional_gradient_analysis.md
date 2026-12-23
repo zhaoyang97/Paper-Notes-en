@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c8a515129ae9b27f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smooth Calibration Error: Uniform Convergence and Functional Gradient Analysis
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c8a515129ae9b27f
 **Code**: Experimental source code provided in appendix (primarily theoretical)  
 **Area**: Learning Theory / Probability Calibration  
 **Keywords**: Calibration error, smooth CE, uniform convergence, functional gradient, gradient boosting  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/](https://en.papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/)  
 
 ## TL;DR
 This paper establishes a **finite-sample** theory for smooth calibration error (smooth CE). It first proves that the population smooth CE can be controlled by "training smooth CE + generalization gap" via uniform convergence. It then demonstrates that the training smooth CE is upper-bounded by the **functional gradient norm** of the loss. Consequently, it provides the first provable guarantees for "calibration + accuracy" for gradient boosted trees, kernel boosting, and two-layer neural networks simultaneously.

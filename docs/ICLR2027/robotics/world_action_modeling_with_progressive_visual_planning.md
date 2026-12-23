@@ -14,6 +14,9 @@ content_hash: 5125d045b97c9533
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # World Action Modeling with Progressive Visual Planning
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=HdtDzNLZoY](https://openreview.net/forum?id=HdtDzNLZoY)  
 **Paper**: [Project Page](https://sii-ferenas.github.io/ProWAM-page)  
 **Area**: Robotics  
-**Keywords**: World Action Model, Progressive Visual Planning, Visual Sub-goals, Long-Horizon Manipulation, Mixture-of-Transformers
+**Keywords**: World Action Model, Progressive Visual Planning, Visual Sub-goals, Long-Horizon Manipulation, Mixture-of-Transformers  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/](https://en.papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/)  
 
 ## TL;DR
 This paper introduces ProWAM, a progressive world action model that natively predicts an ordered sequence of sparse visual sub-goals indexed by normalized task progress and reuses single-pass cached sub-goal KV features to guide lightweight action denoising, achieving strong out-of-distribution generalization on LIBERO-Plus (85.8%), randomized RoboTwin (75.7%), and zero-shot real-world manipulation (70.0%).

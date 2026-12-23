@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fe4caf2b8022742
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/halluaudio_a_comprehensive_benchmark_for_hallucination_detection_in_large_audio-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/halluaudio_a_comprehensive_benchmark_for_hallucination_detection_in_large_audio-/) for clean math rendering, diagrams, and cross-venue search.
+
 # HalluAudio: A Comprehensive Benchmark for Hallucination Detection in Large Audio-Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19300](https://arxiv.org/abs/2604.19300)  
 **Code**: [https://github.com/Feiyuzhao25/halluaudio](https://github.com/Feiyuzhao25/halluaudio)  
 **Area**: Hallucination Detection  
-**Keywords**: Audio Hallucination, Large Audio-Language Models, Benchmark, Adversarial Prompting, Multi-dimensional Analysis
+**Keywords**: Audio Hallucination, Large Audio-Language Models, Benchmark, Adversarial Prompting, Multi-dimensional Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/halluaudio_a_comprehensive_benchmark_for_hallucination_detection_in_large_audio-/](https://en.papernotes.org/ACL2026/hallucination/halluaudio_a_comprehensive_benchmark_for_hallucination_detection_in_large_audio-/)  
 
 ## TL;DR
 

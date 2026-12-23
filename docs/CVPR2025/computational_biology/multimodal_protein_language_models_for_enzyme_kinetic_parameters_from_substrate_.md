@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0ed53f0c3ca989d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12845](https://arxiv.org/abs/2603.12845)  
 **Code**: To be confirmed  
 **Area**: Computational Biology  
-**Keywords**: Enzyme kinetic prediction, Protein language models, Multimodal fusion, Mixture-of-Experts, Distribution alignment
+**Keywords**: Enzyme kinetic prediction, Protein language models, Multimodal fusion, Mixture-of-Experts, Distribution alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/](https://en.papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/)  
 
 ## TL;DR
 

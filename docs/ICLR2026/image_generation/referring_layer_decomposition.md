@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8abed2b0a6e2b09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/referring_layer_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/referring_layer_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Referring Layer Decomposition
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.19358](https://arxiv.org/abs/2602.19358)  
 **Code**: [https://yaojie-shen.github.io/project/RLD/](https://yaojie-shen.github.io/project/RLD/)  
 **Area**: Image Decomposition / Image Editing  
-**Keywords**: Layer Decomposition, RGBA Layers, Multimodal Referring Input, Data Engine, RefLayer
+**Keywords**: Layer Decomposition, RGBA Layers, Multimodal Referring Input, Data Engine, RefLayer  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/referring_layer_decomposition/](https://en.papernotes.org/ICLR2026/image_generation/referring_layer_decomposition/)  
 
 ## TL;DR
 

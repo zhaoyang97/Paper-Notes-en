@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db961c03d7fea875
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Only Erase Once: Erasing Anything without Bringing Unexpected Content
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_You_Only_Erase_Once_Erasing_Anything_without_Bringing_Unexpected_Content_CVPR_2026_paper.html)  
 **Code**: https://zyxunh.github.io/YOEO-ProjectPage/ (Available)  
 **Area**: Diffusion Models / Image Editing / Object Erasure  
-**Keywords**: Object Erasure, Diffusion Distillation, Unpaired Supervision, Sundry Suppression, Entity Coherence
+**Keywords**: Object Erasure, Diffusion Distillation, Unpaired Supervision, Sundry Suppression, Entity Coherence  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content/](https://en.papernotes.org/CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content/)  
 
 ## TL;DR
 YOEO employs a few-step diffusion erasure model trained on **unpaired data (real images without "erased ground truth")**. By utilizing "sundry detector + entity coherence" as two pair-free supervisory signals, it achieves clean object erasure in a single pass without generating unexpected content. Despite having only 860M parameters, it significantly outperforms 12B Flux-based methods in sundry-related metrics.

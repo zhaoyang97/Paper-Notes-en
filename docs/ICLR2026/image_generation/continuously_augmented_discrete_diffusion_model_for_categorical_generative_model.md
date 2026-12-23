@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c47e8d961624b9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuously Augmented Discrete Diffusion model for Categorical Generative Modeling
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 4c47e8d961624b9c
 **Code**: https://github.com/apple/ml-CADD  
 **Area**: Diffusion Models / Discrete Generation  
 **Keywords**: Discrete Diffusion, Masked Diffusion, Continuous Latent Variables, Categorical Generation, Mode Covering-Mode Seeking  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/](https://en.papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/)  
 
 ## TL;DR
 CADD assigns an additional "continuous latent variable" track to each `[MASK]` position in discrete masked diffusion—masked tokens no longer collapse into an uninformative absorbing state but instead carry a continuous vector that is gradually noisy yet retains semantic information. During denoising, this vector acts as a "soft prompt" to guide discrete prediction, achieving consistent improvements over pure masked diffusion baselines across text, image, and code generation tasks.

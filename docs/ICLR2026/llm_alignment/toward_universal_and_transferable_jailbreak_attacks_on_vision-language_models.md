@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dde8faa43ea7d24b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Universal and Transferable Jailbreak Attacks on Vision-Language Models (UltraBreak)
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01025](https://arxiv.org/abs/2602.01025)  
 **Code**: Available (GitHub)  
 **Area**: LLM Alignment  
-**Keywords**: VLM Jailbreak, Adversarial Attack, Universal Adversarial Image, Semantic Loss, Transferable Attack
+**Keywords**: VLM Jailbreak, Adversarial Attack, Universal Adversarial Image, Semantic Loss, Transferable Attack  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/](https://en.papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/)  
 
 ## TL;DR
 The authors propose UltraBreak, which utilizes semantic adversarial objectives (replacing cross-entropy with cosine similarity to optimize for a smooth loss landscape) combined with input space constraints (random transformations + TV regularization to generate transform-invariant features). By training a single universal adversarial image, jailbreaks can be achieved across more than 6 VLM architectures and commercial models, reaching a black-box average ASR of 71% (SafeBench), significantly surpassing prior methods.

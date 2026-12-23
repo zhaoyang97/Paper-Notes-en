@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 598c043671e42e74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/rgb-event_based_pedestrian_attribute_recognition_a_benchmark_dataset_and_an_asym/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/rgb-event_based_pedestrian_attribute_recognition_a_benchmark_dataset_and_an_asym/) for clean math rendering, diagrams, and cross-venue search.
+
 # RGB-Event based Pedestrian Attribute Recognition: A Benchmark Dataset and An Asymmetric RWKV Fusion Framework
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RGB-Event_based_Pedestrian_Attribute_Recognition_A_Benchmark_Dataset_and_An_CVPR_2026_paper.html)  
 **Code**: https://github.com/Event-AHU/OpenPAR  
 **Area**: Human Understanding / Pedestrian Attribute Recognition  
-**Keywords**: Pedestrian Attribute Recognition, RGB-Event Multimodal, RWKV, Emotional Attributes, Benchmark Dataset
+**Keywords**: Pedestrian Attribute Recognition, RGB-Event Multimodal, RWKV, Emotional Attributes, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/rgb-event_based_pedestrian_attribute_recognition_a_benchmark_dataset_and_an_asym/](https://en.papernotes.org/CVPR2026/human_understanding/rgb-event_based_pedestrian_attribute_recognition_a_benchmark_dataset_and_an_asym/)  
 
 ## TL;DR
 This paper introduces the first RGB-Event multimodal pedestrian attribute recognition task and constructs EventPAR, the first large-scale dataset containing 100,000 paired RGB-Event frames with 6 types of emotional attributes. An asymmetric RWKV fusion framework (dual-stream RWKV encoding + OTN-RWKV event token filtering and bidirectional cross-fusion) is proposed, achieving SOTA performance across three datasets.

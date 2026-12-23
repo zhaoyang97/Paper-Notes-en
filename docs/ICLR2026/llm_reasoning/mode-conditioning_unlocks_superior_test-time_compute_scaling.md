@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1e511642f440d27d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/mode-conditioning_unlocks_superior_test-time_compute_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/mode-conditioning_unlocks_superior_test-time_compute_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mode-conditioning unlocks superior test-time compute scaling
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1e511642f440d27d
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Test-time Compute Scaling  
 **Keywords**: Parallel Sampling, Diversity Collapse, Pass@k, Mode-conditioning, Test-time Scaling, Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/mode-conditioning_unlocks_superior_test-time_compute_scaling/](https://en.papernotes.org/ICLR2026/llm_reasoning/mode-conditioning_unlocks_superior_test-time_compute_scaling/)  
 
 ## TL;DR
 Addressing the "diversity collapse" problem in parallel sampling—where models collapse into a single reasoning strategy and repeatedly commit the same errors—this paper proposes the **Mode-conditioning (ModC)** framework. By using expert models or mode prefixes to explicitly distribute test-time compute across different reasoning modes, the framework lifts the Pass@k scaling curves in mathematical reasoning and graph search tasks, achieving approximately a 4× improvement in inference efficiency.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: af7a851e67a6e3db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/quantifying_lexical_semantic_shift_via_unbalanced_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/quantifying_lexical_semantic_shift_via_unbalanced_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Lexical Semantic Shift via Unbalanced Optimal Transport
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12569](https://arxiv.org/abs/2412.12569)  
 **Code**: [GitHub](https://github.com/ryo-lyo/Semantic-Shift-via-UOT)  
 **Area**: Others  
-**Keywords**: lexical semantic shift, unbalanced optimal transport, contextualized word embeddings, SUS metric, semantic broadening/narrowing
+**Keywords**: lexical semantic shift, unbalanced optimal transport, contextualized word embeddings, SUS metric, semantic broadening/narrowing  
+**Web**: [https://en.papernotes.org/ACL2025/others/quantifying_lexical_semantic_shift_via_unbalanced_optimal_transport/](https://en.papernotes.org/ACL2025/others/quantifying_lexical_semantic_shift_via_unbalanced_optimal_transport/)  
 
 ## TL;DR
 

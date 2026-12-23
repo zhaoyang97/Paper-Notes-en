@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59f49852e5291a2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/syntsbench_rethinking_temporal_pattern_learning_in_deep_learning_models_for_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/syntsbench_rethinking_temporal_pattern_learning_in_deep_learning_models_for_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynTSBench: Rethinking Temporal Pattern Learning in Deep Learning Models for Time Series
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20273](https://arxiv.org/abs/2510.20273)  
 **Code**: [GitHub](https://github.com/TanQitai/SynTSBench)  
 **Area**: Time Series Forecasting / Evaluation Benchmarks
-**Keywords**: time series forecasting, synthetic data, model evaluation, theoretical optimal benchmark, robustness analysis
+**Keywords**: time series forecasting, synthetic data, model evaluation, theoretical optimal benchmark, robustness analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/syntsbench_rethinking_temporal_pattern_learning_in_deep_learning_models_for_time/](https://en.papernotes.org/NeurIPS2025/time_series/syntsbench_rethinking_temporal_pattern_learning_in_deep_learning_models_for_time/)  
 
 ## TL;DR
 

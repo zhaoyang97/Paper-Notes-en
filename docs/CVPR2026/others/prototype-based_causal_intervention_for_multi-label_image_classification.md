@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4855a16c54ba0359
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prototype-based Causal Intervention for Multi-Label Image Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Prototype-based_Causal_Intervention_for_Multi-Label_Image_Classification_CVPR_2026_paper.html)  
 **Code**: https://github.com/JustinLiam/ProCI  
 **Area**: Multi-Label Image Classification / Causal Intervention  
-**Keywords**: Backdoor Adjustment, Confounder, Learnable Prototypes, Multi-Label Classification, De-biasing
+**Keywords**: Backdoor Adjustment, Confounder, Learnable Prototypes, Multi-Label Classification, De-biasing  
+**Web**: [https://en.papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/](https://en.papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/)  
 
 ## TL;DR
 ProCI models the "confounding context" in multi-label classification as a set of **learnable category-level prototypes**, storing them in a dynamic memory and using an adaptive module to approximate Pearl's backdoor adjustment in the feature space. Relying **only on image-level labels**, it eliminates reliance on spurious co-occurrences, improving F2CIW by +5.44 points on the heavily confounded industrial dataset Sewer-ML.

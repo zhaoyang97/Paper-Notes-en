@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cbb0a83ccee4c5a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # New Bounds for Kernel Sums via Fast Spherical Embeddings
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01263](https://arxiv.org/abs/2605.01263)  
 **Code**: None  
 **Area**: Algorithm Theory / Kernel Density Estimation / Random Projections  
-**Keywords**: KDE, Gaussian kernel, Fastfood, Randomized Hadamard Transform, Wiener chaos
+**Keywords**: KDE, Gaussian kernel, Fastfood, Randomized Hadamard Transform, Wiener chaos  
+**Web**: [https://en.papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/](https://en.papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/)  
 
 ## TL;DR
 The authors accelerate the "randomized Nash device" spherical embedding theorem of Bartal-Recht-Schulman 2011 using iterative Fastfood transforms (time $\widetilde{O}(d + \Lambda^2 + \varepsilon^{-2})$). This serves as a preprocessing step for Gaussian KDE to compress the effective diameter to $\widetilde{O}(1/\sqrt{\varepsilon})$, yielding a new Gaussian KDE query time bound of $\widetilde{O}(d + \varepsilon \Delta_\sigma^2 + 1/\varepsilon^3)$, which outperforms RFF / FJLT+RFF / Fastfood in the regime of small $\varepsilon$ and medium diameter.

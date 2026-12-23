@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84be9cca10bc30c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dot_absa_template/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dot_absa_template/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Order Template Prediction for Generative Aspect-Based Sentiment Analysis
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.11130](https://arxiv.org/abs/2406.11130)  
 **Code**: [GitHub](https://github.com/imsongpasimin/DOT)  
 **Area**: LLM (Other)  
-**Keywords**: ABSA, Sentiment Quadruple, Dynamic Template, Multi-View Prompting, Generative Sentiment Analysis
+**Keywords**: ABSA, Sentiment Quadruple, Dynamic Template, Multi-View Prompting, Generative Sentiment Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dot_absa_template/](https://en.papernotes.org/ACL2025/llm_nlp/dot_absa_template/)  
 
 ## TL;DR
 

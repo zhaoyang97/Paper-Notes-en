@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: deea0edd03f1a7c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mango-GS: Enhancing Spatio-Temporal Consistency in Dynamic Scenes Reconstruction using Multi-Frame Node-Guided 4D Gaussian Splatting
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: deea0edd03f1a7c7
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 4D Gaussian Splatting, Dynamic scenes, Temporal consistency, Control nodes, Temporal Transformer, Multi-frame modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/](https://en.papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/)  
 
 ## TL;DR
 Mango-GS drives dense 4D Gaussians using a set of sparse control nodes with decoupled "position + latent code," and performs multi-frame temporal Transformer operations in the node space. By shifting from "frame-by-frame memorization of transients" to "modeling motion trends," it achieves SOTA image quality, optimal temporal consistency, and 149.5 FPS real-time rendering for dynamic scene reconstruction.

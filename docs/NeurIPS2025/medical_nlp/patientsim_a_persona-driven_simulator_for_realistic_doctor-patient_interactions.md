@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bcfd729defe9c3d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # PatientSim: A Persona-Driven Simulator for Realistic Doctor-Patient Interactions
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -22,7 +25,8 @@ content_hash: bcfd729defe9c3d6
 **Authors**: Daeun Kyung, Hyunseung Chung, Seongsu Bae, Jiho Kim (KAIST), Jae Ho Sohn (UCSF), Taerim Kim (Samsung Medical Center), Soo Kyung Kim (Ewha Womans University), Edward Choi (KAIST)
 **Code**: [GitHub](https://github.com/dek924/PatientSim)  
 **Area**: Medical Imaging
-**Keywords**: patient simulator, LLM role-playing, doctor-patient dialogue, persona modeling, clinical education
+**Keywords**: patient simulator, LLM role-playing, doctor-patient dialogue, persona modeling, clinical education  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/](https://en.papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74353ecb001ba486
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/see_less_see_right_bi-directional_perceptual_shaping_for_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/see_less_see_right_bi-directional_perceptual_shaping_for_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # See Less, See Right: Bi-directional Perceptual Shaping For Multimodal Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_See_Less_See_Right_Bi-directional_Perceptual_Shaping_For_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://github.com/zss02/BiPS  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Language Models, Reinforcement Learning, Perceptual Shaping, KL Constraint, Chart Understanding
+**Keywords**: Visual Language Models, Reinforcement Learning, Perceptual Shaping, KL Constraint, Chart Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/see_less_see_right_bi-directional_perceptual_shaping_for_multimodal_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/see_less_see_right_bi-directional_perceptual_shaping_for_multimodal_reasoning/)  
 
 ## TL;DR
 BiPS shifts the "where to look" visual cues from inference-time tools or latent tokens to the training phase. By employing a pair of KL constraints (pulling toward "evidence-only" charts and pushing away from "evidence-ablated" charts) within the GRPO framework, it shapes the perceptual strategy of the VLM. Training on only 13K chart samples, Qwen2.5-VL-7B achieves a 7.3% average improvement across eight benchmarks (rising to 8.2% with 39K math data) with zero additional inference overhead.

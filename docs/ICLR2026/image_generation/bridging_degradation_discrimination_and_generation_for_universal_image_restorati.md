@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 81c8a126dd69d69b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Degradation Discrimination and Generation for Universal Image Restoration
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 81c8a126dd69d69b
 **Code**: None  
 **Area**: Image Generation  
 **Keywords**: Universal Image Restoration, GLCM Degradation Representation, Diffusion Models, Three-stage Training, all-in-one restoration  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/](https://en.papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/)  
 
 ## TL;DR
 BDG achieves fine-grained degradation discrimination through Multi-Angle Multi-Scale Gray Level Co-occurrence Matrix (MAS-GLCM) and designs a three-stage diffusion training (generation → bridging → restoration) to seamlessly fuse degradation discrimination capabilities with generative priors, yielding significant fidelity gains in all-in-one restoration and real-world super-resolution tasks.

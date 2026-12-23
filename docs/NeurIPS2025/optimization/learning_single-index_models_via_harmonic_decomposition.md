@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 68eef27aeab9c075
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_single-index_models_via_harmonic_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_single-index_models_via_harmonic_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Single-Index Models via Harmonic Decomposition
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: 68eef27aeab9c075
 **Authors**: Nirmit Joshi (TTIC), Hugo Koubbi (Yale / ENS Paris-Saclay), Theodor Misiakiewicz (Yale), Nathan Srebro (TTIC)
 **Code**: To be confirmed  
 **Area**: Optimization
-**Keywords**: single-index models, spherical harmonics, harmonic decomposition, sample complexity, computational complexity, tensor unfolding, online SGD
+**Keywords**: single-index models, spherical harmonics, harmonic decomposition, sample complexity, computational complexity, tensor unfolding, online SGD  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_single-index_models_via_harmonic_decomposition/](https://en.papernotes.org/NeurIPS2025/optimization/learning_single-index_models_via_harmonic_decomposition/)  
 
 ## TL;DR
 

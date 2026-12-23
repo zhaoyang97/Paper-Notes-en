@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 60960a78585241a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # RI3D: Few-Shot Gaussian Splatting With Repair and Inpainting Diffusion Priors
 
 ## Paper Information
@@ -19,6 +22,7 @@ content_hash: 60960a78585241a7
 - **Code**: [Project Page](https://people.engr.tamu.edu/nimak/Papers/RI3D)
 - **Area**: 3D Vision / Sparse-View Synthesis
 - **Keywords**: 3D Gaussian Splatting, diffusion model priors, sparse-view reconstruction, inpainting, few-shot
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/](https://en.papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/)
 
 ## TL;DR
 RI3D decomposes sparse-view synthesis into two sub-tasks — repairing visible regions and completing missing regions — and introduces two personalized diffusion models (repair + inpainting) combined with a two-stage optimization strategy to achieve high-quality 3DGS reconstruction under extremely sparse inputs.

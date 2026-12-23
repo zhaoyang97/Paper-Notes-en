@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1964208013462d5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # TreeCut: A Synthetic Unanswerable Math Word Problem Dataset for LLM Hallucination Evaluation
 
@@ -22,7 +25,8 @@ content_hash: 1964208013462d5b
 **arXiv**: [2502.13442](https://arxiv.org/abs/2502.13442)  
 **Code**: [j-bagel/treecut-math](https://github.com/j-bagel/treecut-math)  
 **Area**: Hallucination Detection  
-**Keywords**: Unanswerable math word problems, LLM hallucination, synthetic dataset, tree structure, math reasoning evaluation
+**Keywords**: Unanswerable math word problems, LLM hallucination, synthetic dataset, tree structure, math reasoning evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/](https://en.papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/)  
 
 ## TL;DR
 This paper proposes TreeCut, a tree-structure-based synthetic dataset generation method. By systematically removing essential condition edges along tree paths, it generates an infinite number of unanswerable mathematical word problems to evaluate the hallucinating behavior of LLMs when facing unsolvable tasks.

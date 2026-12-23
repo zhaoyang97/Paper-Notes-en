@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: baaf2d29cacd2562
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/pose-guided_enriched_feature_learning_for_federated-by-camera_person_re-identifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/pose-guided_enriched_feature_learning_for_federated-by-camera_person_re-identifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pose-guided Enriched Feature Learning for Federated-by-camera Person Re-identification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oh_Pose-guided_Enriched_Feature_Learning_for_Federated-by-camera_Person_Re-identification_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Human Understanding / Person Re-identification / Federated Learning  
-**Keywords**: Person Re-identification, Federated Learning, Pose Decoupling, Feature Enrichment, Contrastive Learning
+**Keywords**: Person Re-identification, Federated Learning, Pose Decoupling, Feature Enrichment, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/pose-guided_enriched_feature_learning_for_federated-by-camera_person_re-identifi/](https://en.papernotes.org/CVPR2026/human_understanding/pose-guided_enriched_feature_learning_for_federated-by-camera_person_re-identifi/)  
 
 ## TL;DR
 Addressing the "one client = one camera, limited pose visibility" scenario in federated-by-camera person Re-identification, this paper proposes a Pose Extraction Module (PEM) to decouple features into "pose-related" and "pose-unrelated" components. By swapping pose components across identities to synthesize "pose-changed" hard positive samples, and employing Pose-guided Knowledge Distillation (PKD), Semantic Consistency Maintenance (SCM), and Compatibility Regularization (CR) for decoupling quality and global compatibility, the method compensates for the lack of pose diversity in contrastive learning, achieving SOTA results on Market1501 and MSMT17 for FedReID.

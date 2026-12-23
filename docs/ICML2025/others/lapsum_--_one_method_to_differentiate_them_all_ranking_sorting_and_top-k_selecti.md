@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 43e587ee6d3be200
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # LapSum -- One Method to Differentiate Them All: Ranking, Sorting and Top-k Selection
 
 **Conference**: ICML2025  
 **arXiv**: [2503.06242](https://arxiv.org/abs/2503.06242)  
 **Code**: [github.com/gmum/LapSum](https://github.com/gmum/LapSum)  
 **Area**: Differentiable Sorting / Differentiable Optimization  
-**Keywords**: differentiable sorting, differentiable top-k, soft ranking, Laplace distribution, permutation learning
+**Keywords**: differentiable sorting, differentiable top-k, soft ranking, Laplace distribution, permutation learning  
+**Web**: [https://en.papernotes.org/ICML2025/others/lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti/](https://en.papernotes.org/ICML2025/others/lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e9d25f420c620c51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/accelerating_diffusion-based_video_editing_via_heterogeneous_caching_beyond_full/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/accelerating_diffusion-based_video_editing_via_heterogeneous_caching_beyond_full/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Diffusion-based Video Editing via Heterogeneous Caching: Beyond Full Computing at Sampled Denoising Timestep
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e9d25f420c620c51
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Model Acceleration  
 **Keywords**: Video Editing, Diffusion Transformer, Feature Caching, Token Heterogeneity, Training-free Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/accelerating_diffusion-based_video_editing_via_heterogeneous_caching_beyond_full/](https://en.papernotes.org/CVPR2026/video_generation/accelerating_diffusion-based_video_editing_via_heterogeneous_caching_beyond_full/)  
 
 ## TL;DR
 For masked video editing (MV2V) tasks, this paper proposes HetCache, a training-free framework: it categorizes denoising steps into "full, partial, or reuse" based on cumulative change across timesteps, and partitions tokens into "context, margin, or generation" based on mask spatial priors within a single step. By performing attention only on the most semantically representative context tokens, it achieves a 2.67× speedup on Wan2.1-VACE with almost no drop in visual quality.

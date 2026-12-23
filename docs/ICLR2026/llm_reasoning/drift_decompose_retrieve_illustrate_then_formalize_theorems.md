@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6d2289d02c148a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRIFT: Decompose, Retrieve, Illustrate, then Formalize Theorems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IGEs577RFz](https://openreview.net/forum?id=IGEs577RFz)  
 **Code**: https://github.com/Formal-Math-Reasoning/DRIFT  
 **Area**: LLM Reasoning / Autoformalization / Theorem Proving  
-**Keywords**: Autoformalization, Dependency Retrieval, Query Decomposition, Lean, Mathlib
+**Keywords**: Autoformalization, Dependency Retrieval, Query Decomposition, Lean, Mathlib  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/](https://en.papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/)  
 
 ## TL;DR
 DRIFT decomposes the task of "translating natural language mathematical propositions into Lean formal statements" into four steps: Decompose → Retrieve → Illustrate → Formalize. It first directs the LLM to split information-dense informal propositions into atomic sub-queries focused on single concepts to retrieve precise formal definitions from Mathlib. Then, it uses a greedy algorithm to select example theorems demonstrating how these definitions are used. Finally, these are fed to a formalizer to generate formal statements. DRIFT nearly doubles dependency retrieval F1 on ProofNet and achieves a 55-point surge in BEq+@10 on the OOD ConNF dataset, even surpassing the oracle.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04bd33f2b99ef8a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ESCAPE: Equivariant Shape Completion via Anchor Point Encoding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00952](https://arxiv.org/abs/2412.00952)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point Cloud Completion, Rotational Equivariance, Anchor Point Encoding, Shape Reconstruction, Transformer
+**Keywords**: Point Cloud Completion, Rotational Equivariance, Anchor Point Encoding, Shape Reconstruction, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/](https://en.papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/)  
 
 ## TL;DR
 ESCAPE proposes a rotation-equivariant point cloud completion method based on anchor distance encoding. By representing point clouds as distance matrices to high-curvature anchor points, the Transformer is enabled to predict the complete shape within a rotation-invariant distance space, and coordinates are subsequently recovered via optimization. This approach significantly outperforms existing methods under arbitrary input rotations (slashing CD-L1 on the PCN dataset from 26.65 to 10.58).

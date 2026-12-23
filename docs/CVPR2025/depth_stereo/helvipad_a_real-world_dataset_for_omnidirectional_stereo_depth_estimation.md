@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e574491237513cc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/helvipad_a_real-world_dataset_for_omnidirectional_stereo_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/helvipad_a_real-world_dataset_for_omnidirectional_stereo_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Helvipad: A Real-World Dataset for Omnidirectional Stereo Depth Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18335](https://arxiv.org/abs/2411.18335)  
 **Code**: [https://vita-epfl.github.io/Helvipad/](https://vita-epfl.github.io/Helvipad/) (Project Page)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Omnidirectional depth estimation, Stereo matching, Equirectangular projection, 360° camera, Dataset
+**Keywords**: Omnidirectional depth estimation, Stereo matching, Equirectangular projection, 360° camera, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/helvipad_a_real-world_dataset_for_omnidirectional_stereo_depth_estimation/](https://en.papernotes.org/CVPR2025/depth_stereo/helvipad_a_real-world_dataset_for_omnidirectional_stereo_depth_estimation/)  
 
 ## TL;DR
 

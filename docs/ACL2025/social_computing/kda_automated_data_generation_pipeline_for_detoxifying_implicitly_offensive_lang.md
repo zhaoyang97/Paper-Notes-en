@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0271abcbc619fdcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/kda_automated_data_generation_pipeline_for_detoxifying_implicitly_offensive_lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/kda_automated_data_generation_pipeline_for_detoxifying_implicitly_offensive_lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # K/DA: Automated Data Generation Pipeline for Detoxifying Implicitly Offensive Language in Korean
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.13513](https://arxiv.org/abs/2506.13513)  
 **Code**: None (Dataset released under CC BY-NC 4.0)  
 **Area**: Social Computing  
-**Keywords**: Language detoxification, implicitly offensive language, Korean text, RAG data generation, parallel dataset
+**Keywords**: Language detoxification, implicitly offensive language, Korean text, RAG data generation, parallel dataset  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/kda_automated_data_generation_pipeline_for_detoxifying_implicitly_offensive_lang/](https://en.papernotes.org/ACL2025/social_computing/kda_automated_data_generation_pipeline_for_detoxifying_implicitly_offensive_lang/)  
 
 ## TL;DR
 

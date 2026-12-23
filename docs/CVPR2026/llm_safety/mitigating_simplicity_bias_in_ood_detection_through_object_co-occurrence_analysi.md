@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8d5848460a0e253
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Simplicity Bias in OOD Detection through Object Co-occurrence Analysis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Mitigating_Simplicity_Bias_in_OOD_Detection_through_Object_Co_occurrence_Analysis_CVPR_2026_paper.html)  
 **Code**: https://github.com/MichaelMcQueen/OCO  
 **Area**: Safety  
-**Keywords**: Out-of-Distribution Detection, Simplicity Bias, Object Co-occurrence, Slot Attention, Divide-and-Conquer Scoring
+**Keywords**: Out-of-Distribution Detection, Simplicity Bias, Object Co-occurrence, Slot Attention, Divide-and-Conquer Scoring  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/](https://en.papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/)  
 
 ## TL;DR
 This paper identifies that existing OOD detection methods suffer from "simplicity bias," where models focus on the most easily learned local cues, making them ineffective for near-OOD cases. The authors employ Slot Attention to decompose images into object-level slots and explicitly model "object co-occurrence patterns." By categorizing test samples into single, typical, or atypical scenarios based on their co-occurrence alignment with the training distribution and designing dedicated scoring functions for each, the proposed method achieves superior robustness against both near-OOD and covariate shifts on the OpenOOD and full-spectrum OOD benchmarks.

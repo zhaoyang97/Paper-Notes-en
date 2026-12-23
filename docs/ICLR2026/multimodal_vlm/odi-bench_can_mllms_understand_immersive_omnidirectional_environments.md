@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 609632229466a2c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODI-Bench: Can MLLMs Understand Immersive Omnidirectional Environments?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fT8FrhGNo0](https://openreview.net/forum?id=fT8FrhGNo0)  
 **Code**: https://github.com/ylylyl-sjtu/ODI-Bench (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Omnidirectional Image Understanding, MLLM Benchmark, Spatial Reasoning, Chain-of-Thought, Immersive Environments
+**Keywords**: Omnidirectional Image Understanding, MLLM Benchmark, Spatial Reasoning, Chain-of-Thought, Immersive Environments  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/](https://en.papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/)  
 
 ## TL;DR
 This work constructs ODI-Bench, the first benchmark for systematically evaluating the Omnidirectional Image (ODI) understanding capabilities of MLLMs (2,000 real-world panoramas, 4,254 QAs, 10 fine-grained tasks, dual closed+open formats). Evaluating 20 mainstream models reveals that current MLLMs perform only slightly better than random guessing in immersive spatial understanding. A training-free Chain-of-Thought framework, Omni-CoT, is proposed, improving the overall scores of models like o3 by 6–8 percentage points.

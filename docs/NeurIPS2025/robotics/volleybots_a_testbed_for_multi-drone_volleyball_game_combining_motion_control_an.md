@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3309b96580458d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # VolleyBots: A Testbed for Multi-Drone Volleyball Game Combining Motion Control and Strategic Play
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.01932](https://arxiv.org/abs/2502.01932)  
 **Code**: [https://github.com/thu-uav/VolleyBots](https://github.com/thu-uav/VolleyBots)  
 **Area**: Reinforcement Learning
-**Keywords**: Multi-drone systems, robot sports, multi-agent reinforcement learning, game theory, sim-to-real
+**Keywords**: Multi-drone systems, robot sports, multi-agent reinforcement learning, game theory, sim-to-real  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/](https://en.papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/)  
 
 ## TL;DR
 This paper presents VolleyBots, a multi-drone volleyball competition testbed that integrates cooperative-adversarial gameplay, turn-based interaction, and agile 3D motion control. Built on Isaac Sim, it establishes a task curriculum from single-agent training to multi-agent competition. A hierarchical policy achieves a 69.5% win rate on the 3v3 task, with demonstrated zero-shot sim-to-real transfer.

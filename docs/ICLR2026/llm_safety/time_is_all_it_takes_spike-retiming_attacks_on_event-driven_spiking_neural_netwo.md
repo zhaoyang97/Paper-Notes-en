@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c213dacc1adc10eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time Is All It Takes: Spike-Retiming Attacks on Event-Driven Spiking Neural Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03284](https://arxiv.org/abs/2602.03284)  
 **Code**: [github.com/yuyi-sd/Spike-Retiming-Attacks](https://github.com/yuyi-sd/Spike-Retiming-Attacks)  
 **Area**: Safety  
-**Keywords**: Spiking Neural Networks, Adversarial Attacks, Spike Retiming, Event-driven, Temporal Robustness, LIF Neuron
+**Keywords**: Spiking Neural Networks, Adversarial Attacks, Spike Retiming, Event-driven, Temporal Robustness, LIF Neuron  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/](https://en.papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/)  
 
 ## TL;DR
 The authors propose the Spike-Retiming Attack—a temporal attack method that alters spike timestamps without adding or deleting spikes. By formalizing a unified three-norm budget ($\mathcal{B}_\infty$ local jitter, $\mathcal{B}_1$ total delay, and $\mathcal{B}_0$ manipulation count) under a capacity-1 constraint, and utilizing Projected-in-the-Loop (PIL) optimization to decouple strict forward projections from soft backward differentiation, the method achieves >90% ASR on CIFAR10-DVS, DVS-Gesture, and N-MNIST with <2% spike perturbation. This reveals a critical temporal vulnerability in event-driven SNNs.

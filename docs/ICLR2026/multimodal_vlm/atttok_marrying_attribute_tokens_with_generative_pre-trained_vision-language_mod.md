@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5852380dead6c222
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # AttTok: Marrying Attribute Tokens with Generative Pre-trained Vision-Language Models towards Medical Image Understanding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5852380dead6c222
 **Code**: To be confirmed  
 **Area**: Multimodal Large Models / Medical Image Understanding  
 **Keywords**: Medical GPTv, attribute tokens, discriminative representation, cross-modal alignment, instruction tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/](https://en.papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/)  
 
 ## TL;DR
 Addressing the challenge where generative medical multimodal large models lose discriminative power by encoding clinical attributes like "mild/severe DR" into nearly identical text tokens, this paper proposes **Attribute Tokens (AttTok)**. By assigning a dedicated special token to each clinical concept and implementing a multimodal embedding book, Attribute-centric Cross-attention (ACC) adapter, and Attribute-centric Matching (ACM) loss, the authors explicitly inject discriminative medical knowledge into the generative paradigm. This approach achieves consistent performance gains across 5 classification benchmarks and 3 VQA benchmarks.

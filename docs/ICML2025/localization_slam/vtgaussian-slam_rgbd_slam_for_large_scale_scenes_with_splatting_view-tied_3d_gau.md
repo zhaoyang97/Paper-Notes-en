@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: ed101248af9fc6d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau/) for clean math rendering, diagrams, and cross-venue search.
+
 # VTGaussian-SLAM: RGBD SLAM for Large Scale Scenes with Splatting View-Tied 3D Gaussians
 
 **Conference**: ICML2025  
 **arXiv**: [2506.02741](https://arxiv.org/abs/2506.02741)  
 **Code**: [Project Page](https://machineperceptionlab.github.io/VTGaussian-SLAM-Project)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: SLAM, 3D Gaussian Splatting, View-Tied Gaussians, Large-scale Scenes, RGBD, Camera Tracking, Scene Reconstruction
+**Keywords**: SLAM, 3D Gaussian Splatting, View-Tied Gaussians, Large-scale Scenes, RGBD, Camera Tracking, Scene Reconstruction  
+**Web**: [https://en.papernotes.org/ICML2025/localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau/](https://en.papernotes.org/ICML2025/localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau/)  
 
 ## TL;DR
 

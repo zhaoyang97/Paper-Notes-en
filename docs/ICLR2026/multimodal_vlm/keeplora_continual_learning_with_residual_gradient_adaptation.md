@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07f49961def57d4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/keeplora_continual_learning_with_residual_gradient_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/keeplora_continual_learning_with_residual_gradient_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # KeepLoRA: Continual Learning with Residual Gradient Adaptation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19659](https://arxiv.org/abs/2601.19659)  
 **Code**: [GitHub](https://github.com/MaolinLuo/KeepLoRA)  
 **Area**: Multimodal VLM  
-**Keywords**: Continual Learning, LoRA, Gradient Projection, Subspace Constraint, Vision-Language Models
+**Keywords**: Continual Learning, LoRA, Gradient Projection, Subspace Constraint, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/keeplora_continual_learning_with_residual_gradient_adaptation/](https://en.papernotes.org/ICLR2026/multimodal_vlm/keeplora_continual_learning_with_residual_gradient_adaptation/)  
 
 ## TL;DR
 

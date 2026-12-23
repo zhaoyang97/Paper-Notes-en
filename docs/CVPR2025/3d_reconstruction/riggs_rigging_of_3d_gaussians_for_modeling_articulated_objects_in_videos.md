@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48edf0ddf0acb5ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/riggs_rigging_of_3d_gaussians_for_modeling_articulated_objects_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/riggs_rigging_of_3d_gaussians_for_modeling_articulated_objects_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # RigGS: Rigging of 3D Gaussians for Modeling Articulated Objects in Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16822](https://arxiv.org/abs/2503.16822)  
 **Code**: [Project Page](https://yaoyx689.github.io/RigGS.html)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussians, Skeleton Extraction, Articulated Object Modeling, Dynamic Scenes, Template-free Prior
+**Keywords**: 3D Gaussians, Skeleton Extraction, Articulated Object Modeling, Dynamic Scenes, Template-free Prior  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/riggs_rigging_of_3d_gaussians_for_modeling_articulated_objects_in_videos/](https://en.papernotes.org/CVPR2025/3d_reconstruction/riggs_rigging_of_3d_gaussians_for_modeling_articulated_objects_in_videos/)  
 
 ## TL;DR
 

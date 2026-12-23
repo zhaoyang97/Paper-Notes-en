@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb01412ad3866960
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/) for clean math rendering, diagrams, and cross-venue search.
+
 # MERIT: Multilingual Semantic Retrieval with Interleaved Multi-Condition Query
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03144](https://arxiv.org/abs/2506.03144)  
 **Code**: [https://github.com/weichow23/merit](https://github.com/weichow23/merit)  
 **Area**: Multilingual Translation
-**Keywords**: interleaved retrieval, multilingual, multi-condition query, contrastive learning, embedding reconstruction
+**Keywords**: interleaved retrieval, multilingual, multi-condition query, contrastive learning, embedding reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/)  
 
 ## TL;DR
 This paper introduces MERIT, the first multilingual interleaved multi-condition semantic retrieval dataset (320K queries, 135K products, 5 languages, 7 product categories), exposes the bottleneck of existing retrieval models that focus solely on global semantics while neglecting condition-level details, and proposes the Coral fine-tuning framework that combines embedding reconstruction with contrastive learning to achieve a 45.9% improvement in retrieval performance.

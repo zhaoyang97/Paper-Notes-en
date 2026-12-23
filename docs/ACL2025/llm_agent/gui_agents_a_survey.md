@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d6c50d1050ecd886
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/gui_agents_a_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/gui_agents_a_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUI Agents: A Survey
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2412.13501](https://arxiv.org/abs/2412.13501)  
 **Code**: None  
 **Area**: Agent / Human-Computer Interaction  
-**Keywords**: GUI Agent, automated interaction, LLM Agent, benchmark evaluation, multi-platform operation
+**Keywords**: GUI Agent, automated interaction, LLM Agent, benchmark evaluation, multi-platform operation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/gui_agents_a_survey/](https://en.papernotes.org/ACL2025/llm_agent/gui_agents_a_survey/)  
 
 ## TL;DR
 

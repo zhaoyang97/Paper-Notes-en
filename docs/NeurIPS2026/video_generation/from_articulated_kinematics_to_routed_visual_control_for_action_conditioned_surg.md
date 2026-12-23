@@ -11,13 +11,17 @@ tags:
   - Mixture of Experts
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.08712](https://arxiv.org/abs/2605.08712)  
 **Project**: [https://arlo0o.github.io/KVLR-project/](https://arlo0o.github.io/KVLR-project/)  
 **Area**: Video Generation  
-**Keywords**: Surgical Video Generation, Articulated Kinematics, Image-Aligned Action Field, Hierarchical Routing, Action-Adaptive Efficient Generation
+**Keywords**: Surgical Video Generation, Articulated Kinematics, Image-Aligned Action Field, Hierarchical Routing, Action-Adaptive Efficient Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/](https://en.papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/)  
 
 ## TL;DR
 To resolve the representational mismatch between low-dimensional robot kinematics and high-dimensional surgical scene evolution, KVLR lifts articulated controls into a 9-channel pixel-aligned Kinematic-to-Visual Action Field (KVA-Field) and adaptively routes computation across physical modalities and motion scales, delivering state-of-the-art action faithfulness and visual fidelity alongside a $4\times$ latency reduction via significance-driven sparse distillation.

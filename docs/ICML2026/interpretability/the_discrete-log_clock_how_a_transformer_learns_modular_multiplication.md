@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e457c5518e1fa4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Discrete-Log Clock: How a Transformer Learns Modular Multiplication
 
 **Conference**: ICML 2026 (Mechanistic Interpretability Workshop)  
 **arXiv**: [2606.17399](https://arxiv.org/abs/2606.17399)  
 **Code**: https://github.com/danny-cpp/Discrete-Log-Clock (Available)  
 **Area**: Interpretability / Mechanistic Interpretability / Grokking  
-**Keywords**: Modular Multiplication, Discrete Logarithm, Multiplicative Character Transform, Fourier Basis, Clock Algorithm
+**Keywords**: Modular Multiplication, Discrete Logarithm, Multiplicative Character Transform, Fourier Basis, Clock Algorithm  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/](https://en.papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/)  
 
 ## TL;DR
 Previous work found that when a Transformer learns modular multiplication $a\cdot b\bmod p$, the Fourier spectrum of its embeddings is "dense" (requiring all frequencies), appearing much more complex and less interpretable than modular addition. This paper demonstrates that **this is merely an artifact of choosing the wrong analysis basis**. The natural Fourier basis for modular multiplication is not the additive DFT, but the **multiplicative character transform** (Fourier transform over the multiplicative group $(\mathbb{Z}/p\mathbb{Z})^*$). Switching to this basis immediately reveals a sparse spectrum (Gini coefficient increases from 0.07 to 0.58, with only 4 key frequencies remaining, and 96.9% of MLP neurons cleanly tuned to a single frequency). This proves the Transformer **first utilizes the discrete logarithm to convert multiplication into addition**, then applies the same "Clock" trigonometric identity mechanism as modular addition—a mechanism the authors term the "Discrete-Log Clock."

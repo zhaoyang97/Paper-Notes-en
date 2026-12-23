@@ -14,13 +14,17 @@ tags:
   - "Multimodal Representation Learning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/) for clean math rendering, diagrams, and cross-venue search.
+
 # BrainWorld: A Structural-Prior-Conditioned Generative Model for Whole-Brain 4D fMRI Dynamics
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.17742](https://arxiv.org/abs/2606.17742)  
 **Code**: [https://github.com/braindynamics-lab/BrainWorld](https://github.com/braindynamics-lab/BrainWorld)  
 **Area**: Medical Imaging  
-**Keywords**: 4D fMRI Generation, Structural Prior Conditioning, Diffusion Transformer, Foundation Model, Multimodal Representation Learning
+**Keywords**: 4D fMRI Generation, Structural Prior Conditioning, Diffusion Transformer, Foundation Model, Multimodal Representation Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/](https://en.papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/)  
 
 ## TL;DR
 BrainWorld formalizes whole-brain 4D fMRI generation as a structural-prior-conditioned spatiotemporal latent diffusion process, leveraging subject-level sMRI to guide future fMRI denoising and evaluating 400-frame autoregressive rollouts with regional metrics alongside downstream representation transfer.

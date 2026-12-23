@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6880064468cefff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Scale Anchoring: Frequency Representation Learning for Accurate High-Resolution Inference from Low-Resolution Training
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.05132](https://arxiv.org/abs/2512.05132)  
 **Code**: To be confirmed  
 **Area**: Object Detection (Spatiotemporal Forecasting / Zero-shot Super-Resolution)  
-**Keywords**: scale anchoring, frequency representation, zero-shot super-resolution, spatiotemporal forecasting, Nyquist frequency
+**Keywords**: scale anchoring, frequency representation, zero-shot super-resolution, spatiotemporal forecasting, Nyquist frequency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res/](https://en.papernotes.org/ICLR2026/image_restoration/breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res/)  
 
 ## TL;DR
 

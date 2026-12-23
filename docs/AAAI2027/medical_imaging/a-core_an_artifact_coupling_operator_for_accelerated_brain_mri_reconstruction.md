@@ -12,12 +12,16 @@ tags:
 content_hash: c9f77ba5c35b32a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/medical_imaging/a-core_an_artifact_coupling_operator_for_accelerated_brain_mri_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/medical_imaging/a-core_an_artifact_coupling_operator_for_accelerated_brain_mri_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # A-CORE: An Artifact Coupling Operator for Accelerated Brain MRI Reconstruction
 
 **Conference**: AAAI2027 (acceptance reported by the authors)  
 **arXiv**: [2612.10175](https://arxiv.org/abs/2612.10175)  
 **Area**: Medical Imaging  
 **Keywords**: brain MRI reconstruction, k-space undersampling, artifact coupling, neural operators, data consistency  
+**Web**: [https://en.papernotes.org/AAAI2027/medical_imaging/a-core_an_artifact_coupling_operator_for_accelerated_brain_mri_reconstruction/](https://en.papernotes.org/AAAI2027/medical_imaging/a-core_an_artifact_coupling_operator_for_accelerated_brain_mri_reconstruction/)  
 
 ## TL;DR
 

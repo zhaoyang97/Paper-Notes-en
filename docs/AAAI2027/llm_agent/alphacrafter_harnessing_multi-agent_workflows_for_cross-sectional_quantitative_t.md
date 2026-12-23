@@ -11,6 +11,10 @@ tags:
   - Paper Trading
 content_hash: de4b822f946ca8c7
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/alphacrafter_harnessing_multi-agent_workflows_for_cross-sectional_quantitative_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/alphacrafter_harnessing_multi-agent_workflows_for_cross-sectional_quantitative_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlphaCrafter: Harnessing Multi-Agent Workflows for Cross-Sectional Quantitative Trading
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -18,6 +22,7 @@ content_hash: de4b822f946ca8c7
 **Code**: [https://github.com/NJU-LINK/AlphaCrafter](https://github.com/NJU-LINK/AlphaCrafter)  
 **Area**: LLM Agent  
 **Keywords**: multi-agent workflows, execution harness, cross-sectional factors, portfolios, broker paper trading  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/alphacrafter_harnessing_multi-agent_workflows_for_cross-sectional_quantitative_t/](https://en.papernotes.org/AAAI2027/llm_agent/alphacrafter_harnessing_multi-agent_workflows_for_cross-sectional_quantitative_t/)  
 
 ## TL;DR
 

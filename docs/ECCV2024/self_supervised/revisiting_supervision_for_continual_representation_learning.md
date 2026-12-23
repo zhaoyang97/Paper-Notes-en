@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 88467ac9e39cce93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Supervision for Continual Representation Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.13321](https://arxiv.org/abs/2311.13321)  
 **Code**: [GitHub](https://github.com/danielm1405/sl-vs-ssl-cl)  
 **Area**: Self-Supervised Learning / Continual Learning  
-**Keywords**: continual learning, Representation Learning, Self-Supervised Learning, MLP Projector, Feature Transferability
+**Keywords**: continual learning, Representation Learning, Self-Supervised Learning, MLP Projector, Feature Transferability  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/](https://en.papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4b185fa85e89b70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/proxy-fda_proxy-based_feature_distribution_alignment_for_fine-tuning_vision_foun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/proxy-fda_proxy-based_feature_distribution_alignment_for_fine-tuning_vision_foun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proxy-FDA: Proxy-based Feature Distribution Alignment for Fine-tuning Vision Foundation Models without Forgetting
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.24088](https://arxiv.org/abs/2505.24088)  
 **Code**: To be confirmed  
 **Area**: Self-Supervised Learning  
-**Keywords**: robust fine-tuning, concept forgetting, feature distribution alignment, proxy learning, vision foundation model
+**Keywords**: robust fine-tuning, concept forgetting, feature distribution alignment, proxy learning, vision foundation model  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/proxy-fda_proxy-based_feature_distribution_alignment_for_fine-tuning_vision_foun/](https://en.papernotes.org/ICML2025/self_supervised/proxy-fda_proxy-based_feature_distribution_alignment_for_fine-tuning_vision_foun/)  
 
 ## TL;DR
 

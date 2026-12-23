@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbbdee321714e1fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/human_understanding/motiongrpo_overcoming_low_intra-group_diversity_in_grpo-based_egocentric_motion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/human_understanding/motiongrpo_overcoming_low_intra-group_diversity_in_grpo-based_egocentric_motion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionGRPO: Overcoming Low Intra-Group Diversity in GRPO-Based Egocentric Motion Recovery
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05680](https://arxiv.org/abs/2605.05680)  
 **Code**: https://github.com/3DAgentWorld/MotionGRPO/ (Available)  
 **Area**: Human Understanding / First-Person 3D Motion Recovery / Diffusion Models + Reinforcement Learning  
-**Keywords**: Full-body Motion Recovery, HMD, GRPO, Diffusion Model, Perlin Noise Injection
+**Keywords**: Full-body Motion Recovery, HMD, GRPO, Diffusion Model, Perlin Noise Injection  
+**Web**: [https://en.papernotes.org/ICML2026/human_understanding/motiongrpo_overcoming_low_intra-group_diversity_in_grpo-based_egocentric_motion_/](https://en.papernotes.org/ICML2026/human_understanding/motiongrpo_overcoming_low_intra-group_diversity_in_grpo-based_egocentric_motion_/)  
 
 ## TL;DR
 MotionGRPO reformulates first-person full-body motion recovery from head-mounted devices as a Markov Decision Process (MDP) over diffusion sampling. It utilizes Group Relative Policy Optimization (GRPO) post-training with a hybrid reward system consisting of a "trajectory condition-aware perception model + 4 joint-level sub-rewards." Crucially, it identifies that strong input conditions lead to nearly identical intra-group samples, causing advantage variance to vanish—a fatal bottleneck. To resolve this, it injects Perlin noise into the conditioning signal to restore intra-group diversity, reducing MPJPE from EgoAllo's 124.985 mm to 114.207 mm on AMASS/RICH.

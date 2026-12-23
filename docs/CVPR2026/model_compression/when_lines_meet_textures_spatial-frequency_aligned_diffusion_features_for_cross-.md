@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47d4fdb4048ca402
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Lines Meet Textures: Spatial-Frequency Aligned Diffusion Features for Cross-Sparsity Correspondence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_When_Lines_Meet_Textures_Spatial-Frequency_Aligned_Diffusion_Features_for_Cross-Sparsity_CVPR_2026_paper.html)  
 **Code**: https://github.com/Mofr77/SFA-DIFT  
 **Area**: Diffusion Features / Cross-Modal Semantic Correspondence  
-**Keywords**: Sketch-Photo Correspondence, Diffusion Features, Wavelet Low-Frequency Aggregation, LoRA Fine-tuning, Keypoint Matching
+**Keywords**: Sketch-Photo Correspondence, Diffusion Features, Wavelet Low-Frequency Aggregation, LoRA Fine-tuning, Keypoint Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/](https://en.papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/)  
 
 ## TL;DR
 To address the difficulty of establishing semantic keypoint correspondences between "sparse line sketches" and "texture-rich photos," this paper proposes SFA-DIFT. It first fine-tunes CleanDIFT via LoRA into a cross-modally unified "clean diffusion feature" to align the spatial domain, then utilizes a wavelet-based Low-Frequency Feature Aggregation (LoFFA) module to align the frequency domain. It achieves a new SOTA for PCK on the self-constructed MS-PSC6K benchmark.

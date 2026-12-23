@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9ecbda34b317c26a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOMPSNR: Reflourish the Signal-to-Noise Ratio Metric for Audio Generation Tasks
 
 **Conference**: AAAI2026  
@@ -22,6 +25,7 @@ content_hash: 9ecbda34b317c26a
 **Code**: [lingling-dai/GOMPSNR](https://github.com/lingling-dai/GOMPSNR)  
 **Area**: Audio and Speech  
 **Keywords**: signal-to-noise ratio, phase derivatives, audio quality metric, loss function, neural vocoder  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/](https://en.papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/)  
 
 ## TL;DR
 By replacing the instantaneous phase with omnidirectional phase derivatives to reconstruct the SNR metric, GOMPSNR is proposed as a more reliable audio quality evaluation metric, deriving a new family of loss functions that significantly improve neural vocoder performance.

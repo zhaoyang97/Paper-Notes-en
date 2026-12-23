@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: db2ea67472c1e05d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inverse IFEval: Can LLMs Unlearn Stubborn Training Conventions to Follow Real Instructions?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: db2ea67472c1e05d
 **Code**: [Inverse IFEval @ Hugging Face](https://huggingface.co/) (Publicly declared in the paper; specific links are in the text)  
 **Area**: LLM Evaluation / Instruction Following Benchmark  
 **Keywords**: Instruction following, counterintuitive instructions, cognitive inertia, LLM-as-a-Judge, alignment overfitting, OOD instructions  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/](https://en.papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/)  
 
 ## TL;DR
 This paper proposes **Inverse IFEval**, an instruction-following benchmark that systematically reverses the "ideal labeling paradigm" of SFT. Using 8 categories of "counterintuitive instructions" and 1012 bilingual Chinese-English problems, it specifically measures whether LLMs can break free from the "cognitive inertia" implanted by alignment training to execute real-world instructions that conflict with training habits.

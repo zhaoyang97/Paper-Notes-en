@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 901cf22895222377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Change Point Localization and Inference in Dynamic Multilayer Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 901cf22895222377
 **Code**: To be confirmed  
 **Area**: Statistical Learning / Change Point Detection / Dynamic Networks  
 **Keywords**: change point detection, dynamic multilayer networks, D-MRDPG, seeded binary segmentation, low-rank tensor estimation, limiting distribution, confidence interval  
+**Web**: [https://en.papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/](https://en.papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/)  
 
 ## TL;DR
 Addressing the Dynamic Multilayer Random Dot Product Graph (D-MRDPG) where shared latent positions are fixed but connection weights of layers change abruptly over time, this paper proposes a two-stage offline change point localization algorithm combining "Seeded Binary Segmentation + Low-Rank Tensor Refinement." It provides the first consistency guarantee for the number and locations of change points, establishes the limiting distribution of the refined estimator, and constructs data-driven confidence intervals.

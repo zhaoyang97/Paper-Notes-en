@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17263ceffa94a5a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # XQC: Well-Conditioned Optimization Accelerates Deep Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/forum?id=xqc) (Note: Link subject to original source)  
 **Code**: https://danielpalenicek.github.io/projects/xqc  
 **Area**: Reinforcement Learning  
-**Keywords**: Sample Efficiency, Optimization Landscape, Condition Number, BatchNorm, Distributed Critic
+**Keywords**: Sample Efficiency, Optimization Landscape, Condition Number, BatchNorm, Distributed Critic  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning/)  
 
 ## TL;DR
 XQC does not rely on scaling up models or complex architectures. Instead, starting from the "condition number" of the critic loss landscape, it proves that the combination of BatchNorm + Weight Normalization + Categorical Cross-Entropy loss can reduce the Hessian condition number by several orders of magnitude and naturally bound gradient norms. This allows it to achieve SOTA sample efficiency on 70 continuous control tasks using ~4.5× fewer parameters.

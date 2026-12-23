@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3a929cefdf18b8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/) for clean math rendering, diagrams, and cross-venue search.
+
 # What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging
 
 **Conference**: ICLR 2026  
 **Paper**: Published as a conference paper at ICLR 2026  
 **Code**: Not yet available  
 **Area**: Multimodal VLM / Described Object Detection / Negation Understanding  
-**Keywords**: Negation awareness, affirmative bias, token merging, Described Object Detection (DOD), LoRA
+**Keywords**: Negation awareness, affirmative bias, token merging, Described Object Detection (DOD), LoRA  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/](https://en.papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/)  
 
 ## TL;DR
 Addressing the "affirmative bias" in Vision-Language Models (VLMs) for Described Object Detection—where models fail to distinguish "person with a hat" from "person without a hat"—this paper constructs a negation-dense COVAND dataset via a CoT+VQA pipeline. It introduces NegToMe, a module that merges "not + attribute" into a single semantic unit and amplifies negation signals at the tokenization level, combined with deep cross-attention LoRA. Modifying <0.1% of parameters, the method achieves up to a +10.8 mAP improvement in NMS-AP on OVDEval.

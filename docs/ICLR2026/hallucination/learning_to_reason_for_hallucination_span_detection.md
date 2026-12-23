@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b12908ad9d0529af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason for Hallucination Span Detection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b12908ad9d0529af
 **Code**: To be confirmed  
 **Area**: Hallucination Detection / Reinforcement Learning  
 **Keywords**: Hallucination span detection, Reinforcement Learning, GRPO, Reasoning, span-F1, RAGTruth  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/](https://en.papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/)  
 
 ## TL;DR
 This paper proposes RL4HS: using reinforcement learning (GRPO based on span-F1 rewards) to train 7B/14B models to perform "reason-then-locate" for precise hallucination span detection. It introduces Class-Aware Policy Optimization (CAPO) to correct systematic reward biases towards the "no-hallucination" class, outperforming SFT and proprietary large reasoning models (GPT-5, o3) on RAGTruth.

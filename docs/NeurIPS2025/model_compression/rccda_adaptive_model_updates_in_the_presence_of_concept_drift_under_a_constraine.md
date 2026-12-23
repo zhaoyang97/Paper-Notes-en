@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a96dcba0fd01736d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/rccda_adaptive_model_updates_in_the_presence_of_concept_drift_under_a_constraine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/rccda_adaptive_model_updates_in_the_presence_of_concept_drift_under_a_constraine/) for clean math rendering, diagrams, and cross-venue search.
+
 # RCCDA: Adaptive Model Updates in the Presence of Concept Drift under a Constrained Resource Budget
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24149](https://arxiv.org/abs/2505.24149)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: concept drift, resource-constrained, model update policy, Lyapunov optimization, online learning
+**Keywords**: concept drift, resource-constrained, model update policy, Lyapunov optimization, online learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/rccda_adaptive_model_updates_in_the_presence_of_concept_drift_under_a_constraine/](https://en.papernotes.org/NeurIPS2025/model_compression/rccda_adaptive_model_updates_in_the_presence_of_concept_drift_under_a_constraine/)  
 
 ## TL;DR
 

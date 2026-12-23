@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0695607b1cb57ad6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/improving_multimodal_sentiment_analysis_via_modality_optimization_and_dynamic_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/improving_multimodal_sentiment_analysis_via_modality_optimization_and_dynamic_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Multimodal Sentiment Analysis via Modality Optimization and Dynamic Primary Modality Selection
 
 **Conference**: AAAI 2026  
@@ -23,6 +26,7 @@ content_hash: 0695607b1cb57ad6
 **Code**: To be confirmed  
 **Area**: Audio and Speech  
 **Keywords**: multimodal sentiment analysis, dynamic modality selection, graph convolutional network, capsule network, cross-modal attention, sequence compression  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/improving_multimodal_sentiment_analysis_via_modality_optimization_and_dynamic_pr/](https://en.papernotes.org/AAAI2026/audio_speech/improving_multimodal_sentiment_analysis_via_modality_optimization_and_dynamic_pr/)  
 
 ## TL;DR
 

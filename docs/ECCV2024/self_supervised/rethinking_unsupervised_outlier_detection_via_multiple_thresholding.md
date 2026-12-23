@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d7f365dc070b05f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/rethinking_unsupervised_outlier_detection_via_multiple_thresholding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/rethinking_unsupervised_outlier_detection_via_multiple_thresholding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Unsupervised Outlier Detection via Multiple Thresholding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05382](https://arxiv.org/abs/2407.05382)  
 **Code**: Yes ([https://github.com/zhliu-uod/Multi-T](https://github.com/zhliu-uod/Multi-T))  
 **Area**: Self-Supervised Learning  
-**Keywords**: Unsupervised Outlier Detection, Multiple Thresholding, Outlier Scoring, Feature Normalization, Self-Supervised Signals
+**Keywords**: Unsupervised Outlier Detection, Multiple Thresholding, Outlier Scoring, Feature Normalization, Self-Supervised Signals  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/rethinking_unsupervised_outlier_detection_via_multiple_thresholding/](https://en.papernotes.org/ECCV2024/self_supervised/rethinking_unsupervised_outlier_detection_via_multiple_thresholding/)  
 
 ## TL;DR
 

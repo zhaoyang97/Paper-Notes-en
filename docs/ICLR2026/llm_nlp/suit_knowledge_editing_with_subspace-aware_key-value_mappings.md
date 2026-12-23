@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 02953cdfbf25faff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/) for clean math rendering, diagrams, and cross-venue search.
+
 # SUIT: Knowledge Editing with Subspace-Aware Key-Value Mappings
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qz3BkyyHWJ](https://openreview.net/forum?id=qz3BkyyHWJ)  
 **Code**: https://github.com/holi-lab/SUIT  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, locate-then-edit, Linear Representation Hypothesis, subspace constraints, knowledge preservation
+**Keywords**: Knowledge Editing, locate-then-edit, Linear Representation Hypothesis, subspace constraints, knowledge preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/](https://en.papernotes.org/ICLR2026/llm_nlp/suit_knowledge_editing_with_subspace-aware_key-value_mappings/)  
 
 ## TL;DR
 SUIT constrains the "manually calculated" key vector $k$ and residual vector $\delta$ in locate-then-edit knowledge editing into low-dimensional subspaces truly relevant to the target edit. This significantly reduces damage to irrelevant knowledge without sacrificing editing success—doubling Specificity on LLaMA3 / GPT-J / Qwen2.5 compared to the strong baseline AlphaEdit.

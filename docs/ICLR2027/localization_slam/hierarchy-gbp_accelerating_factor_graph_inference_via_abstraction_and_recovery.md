@@ -15,13 +15,17 @@ content_hash: 276d9a937d66c872
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.06978](https://arxiv.org/abs/2610.06978)  
 **OpenReview**: [https://openreview.net/forum?id=GgWqVp2apn](https://openreview.net/forum?id=GgWqVp2apn)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Gaussian Belief Propagation, Factor Graph Inference, Multilevel Abstraction and Recovery, Pose Graph Optimization, Bundle Adjustment
+**Keywords**: Gaussian Belief Propagation, Factor Graph Inference, Multilevel Abstraction and Recovery, Pose Graph Optimization, Bundle Adjustment  
+**Web**: [https://en.papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/](https://en.papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/)  
 
 ## TL;DR
 Hierarchy-GBP (H-GBP) introduces an iterative two-level framework that alternates low-rank coarse-space global error correction with fine-level synchronous Gaussian Belief Propagation (GBP), backed by exact cycle-operator spectral-radius convergence theory and delivering up to 126.6× speedup on large-scale Pose Graph Optimization and state-of-the-art runtime across all tested Bundle Adjustment benchmarks.

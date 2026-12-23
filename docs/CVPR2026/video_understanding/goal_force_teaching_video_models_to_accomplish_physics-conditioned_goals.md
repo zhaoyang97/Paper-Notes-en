@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd9bf3c310eee34a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/goal_force_teaching_video_models_to_accomplish_physics-conditioned_goals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/goal_force_teaching_video_models_to_accomplish_physics-conditioned_goals/) for clean math rendering, diagrams, and cross-venue search.
+
 # GoalForce: Teaching Video Models to Accomplish Physics-Conditioned Goals
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.05848](https://arxiv.org/abs/2601.05848)  
 **Code**: [goal-force.github.io](https://goal-force.github.io/)  
 **Area**: Video Understanding  
-**Keywords**: Video Generation, Physics-Conditioned Goals, world model, Force Prompting, Causal Reasoning
+**Keywords**: Video Generation, Physics-Conditioned Goals, world model, Force Prompting, Causal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/goal_force_teaching_video_models_to_accomplish_physics-conditioned_goals/](https://en.papernotes.org/CVPR2026/video_understanding/goal_force_teaching_video_models_to_accomplish_physics-conditioned_goals/)  
 
 ## TL;DR
 

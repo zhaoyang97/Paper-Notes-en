@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fb44f5a3e1b7d0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoT-based Synthesizer: Enhancing LLM Performance through Answer Synthesis
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.01668](https://arxiv.org/abs/2501.01668)  
 **Code**: [https://github.com/RUCKBReasoning/CoT-based-Synthesizer](https://github.com/RUCKBReasoning/CoT-based-Synthesizer)  
 **Area**: LLM Inference  
-**Keywords**: inference scaling, answer synthesis, chain-of-thought, self-consistency, reward model
+**Keywords**: inference scaling, answer synthesis, chain-of-thought, self-consistency, reward model  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/](https://en.papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/)  
 
 ## TL;DR
 This paper proposes CoT-based Synthesizer—a novel inference scaling strategy that leverages CoT reasoning to analyze complementary information from multiple candidate responses to synthesize a superior final answer. Even when all candidate answers are incorrect, it can still synthesize the correct answer, achieving an 11.8% Gain for Llama3-8B and a 10.3% Gain for GPT-4o on MATH500.

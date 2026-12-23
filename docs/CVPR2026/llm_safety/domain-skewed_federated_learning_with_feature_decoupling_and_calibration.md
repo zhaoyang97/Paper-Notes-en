@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab3abbced617532a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/domain-skewed_federated_learning_with_feature_decoupling_and_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/domain-skewed_federated_learning_with_feature_decoupling_and_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain-Skewed Federated Learning with Feature Decoupling and Calibration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14238](https://arxiv.org/abs/2603.14238)  
 **Code**: [GitHub](https://github.com/mala-lab/F2DC)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Domain Skew, Feature Decoupling, Domain-Aware Aggregation, Representation Calibration
+**Keywords**: Federated Learning, Domain Skew, Feature Decoupling, Domain-Aware Aggregation, Representation Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/domain-skewed_federated_learning_with_feature_decoupling_and_calibration/](https://en.papernotes.org/CVPR2026/llm_safety/domain-skewed_federated_learning_with_feature_decoupling_and_calibration/)  
 
 ## TL;DR
 

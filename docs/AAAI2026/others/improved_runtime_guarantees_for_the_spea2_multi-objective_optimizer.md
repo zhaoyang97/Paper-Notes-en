@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0544ee923c3bb79c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Runtime Guarantees for the SPEA2 Multi-Objective Optimizer
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07150](https://arxiv.org/abs/2511.07150)  
 **Code**: None  
 **Area**: Evolutionary Computation / Theory of Multi-Objective Optimization
-**Keywords**: SPEA2, multi-objective evolutionary algorithms, runtime analysis, population dynamics, Pareto front
+**Keywords**: SPEA2, multi-objective evolutionary algorithms, runtime analysis, population dynamics, Pareto front  
+**Web**: [https://en.papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/](https://en.papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/)  
 
 ## TL;DR
 

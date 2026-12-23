@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c33dfbe61ba096d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/claimpkg_enhancing_claim_verification_via_pseudo-subgraph_generation_with_lightw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/claimpkg_enhancing_claim_verification_via_pseudo-subgraph_generation_with_lightw/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClaimPKG: Enhancing Claim Verification via Pseudo-Subgraph Generation with Lightweight Specialized LLM
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22552](https://arxiv.org/abs/2505.22552)  
 **Code**: [https://github.com/HoangHoang1408/ClaimPKG](https://github.com/HoangHoang1408/ClaimPKG)  
 **Area**: Model Compression  
-**Keywords**: Knowledge Graph, Claim Verification, Pseudo-subgraph Generation, Trie-constrained Decoding, LLM Reasoning
+**Keywords**: Knowledge Graph, Claim Verification, Pseudo-subgraph Generation, Trie-constrained Decoding, LLM Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/claimpkg_enhancing_claim_verification_via_pseudo-subgraph_generation_with_lightw/](https://en.papernotes.org/ACL2025/model_compression/claimpkg_enhancing_claim_verification_via_pseudo-subgraph_generation_with_lightw/)  
 
 ## TL;DR
 

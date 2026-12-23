@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abd69f4031510fb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/decoupled_diffusion_sparks_adaptive_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/decoupled_diffusion_sparks_adaptive_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled Diffusion Sparks Adaptive Scene Generation
 
 **Conference**: ICCV2025
 **arXiv**: [2504.10485](https://arxiv.org/abs/2504.10485)  
 **Code**: [opendrivelab.com/Nexus](https://opendrivelab.com/Nexus)  
 **Area**: Autonomous Driving
-**Keywords**: Scene Generation, Decoupled Diffusion, Autonomous Driving Simulation, Safety-Critical Scenes, Traffic Layout
+**Keywords**: Scene Generation, Decoupled Diffusion, Autonomous Driving Simulation, Safety-Critical Scenes, Traffic Layout  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/decoupled_diffusion_sparks_adaptive_scene_generation/](https://en.papernotes.org/ICCV2025/autonomous_driving/decoupled_diffusion_sparks_adaptive_scene_generation/)  
 
 ## TL;DR
 

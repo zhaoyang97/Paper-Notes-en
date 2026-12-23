@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be9acca8ea4386c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/nbavatar_neural_billboards_avatars_with_realistic_hand-face_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/nbavatar_neural_billboards_avatars_with_realistic_hand-face_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # NBAvatar: Neural Billboards Avatars with Realistic Hand-Face Interaction
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12063](https://arxiv.org/abs/2603.12063)  
 **Code**: [Project Page](https://david-svitov.github.io/NBAvatar_project_page)  
 **Area**: Human Understanding  
-**Keywords**: head avatar, hand-face interaction, neural rendering, billboard splatting, deferred neural rendering
+**Keywords**: head avatar, hand-face interaction, neural rendering, billboard splatting, deferred neural rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/nbavatar_neural_billboards_avatars_with_realistic_hand-face_interaction/](https://en.papernotes.org/CVPR2025/human_understanding/nbavatar_neural_billboards_avatars_with_realistic_hand-face_interaction/)  
 
 ## TL;DR
 NBAvatar proposes the Neural Billboard primitive, which combines learnable planar geometric primitives with deferred neural texture rendering to achieve photorealistic head avatar rendering under hand-face interaction, reducing LPIPS by 30% compared to Gaussian-based methods at megapixel resolution.

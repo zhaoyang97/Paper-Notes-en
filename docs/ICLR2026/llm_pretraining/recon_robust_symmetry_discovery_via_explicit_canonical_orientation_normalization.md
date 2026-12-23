@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c31997f958f8eeaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/recon_robust_symmetry_discovery_via_explicit_canonical_orientation_normalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/recon_robust_symmetry_discovery_via_explicit_canonical_orientation_normalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # RECON: Robust symmetry discovery via Explicit Canonical Orientation Normalization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.13289](https://arxiv.org/abs/2505.13289)  
 **Code**: [ZIB-IOL/recon](https://github.com/ZIB-IOL/recon)  
 **Area**: Symmetry Discovery / Invariance Learning  
-**Keywords**: Symmetry Discovery, Canonical Orientation, Class-pose Decomposition, Plug-and-play, Group Invariance
+**Keywords**: Symmetry Discovery, Canonical Orientation, Class-pose Decomposition, Plug-and-play, Group Invariance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/recon_robust_symmetry_discovery_via_explicit_canonical_orientation_normalization/](https://en.papernotes.org/ICLR2026/llm_pretraining/recon_robust_symmetry_discovery_via_explicit_canonical_orientation_normalization/)  
 
 ## TL;DR
 

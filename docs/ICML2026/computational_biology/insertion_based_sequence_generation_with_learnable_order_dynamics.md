@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cd1ccf192bd0142
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Insertion Based Sequence Generation with Learnable Order Dynamics
 
 **Conference**: ICML2026  
 **arXiv**: [2602.18695](https://arxiv.org/abs/2602.18695)  
 **Code**: https://github.com/dhruvdcoder/LoFlexMDM  
 **Area**: Computational Biology / Discrete Diffusion Generation  
-**Keywords**: Masked Diffusion Models, Discrete Flow Matching, Insertion-based Generation, Learnable Generation Order, Molecule Generation
+**Keywords**: Masked Diffusion Models, Discrete Flow Matching, Insertion-based Generation, Learnable Generation Order, Molecule Generation  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/](https://en.papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/)  
 
 ## TL;DR
 This paper proposes LoFlexMDM—a generation model that replaces the **fixed generation order** of the two-step insertion-based masked diffusion model ("mask insertion + unmasking") with **learnable, sample-dependent order dynamics**. By generalizing discrete flow matching to variable-length sequences, parameterizing learnable insertion/unmasking times with Kumaraswamy CDFs, and jointly training the generator and target order network via REINFORCE, the model learns near-optimal generation orders on molecule and graph tasks. De novo molecule quality is improved by up to 17.5 percentage points compared to FlexMDM.

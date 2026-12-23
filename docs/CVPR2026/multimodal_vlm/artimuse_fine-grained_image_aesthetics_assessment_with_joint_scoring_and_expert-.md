@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f1de3acabab8ab7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/artimuse_fine-grained_image_aesthetics_assessment_with_joint_scoring_and_expert-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/artimuse_fine-grained_image_aesthetics_assessment_with_joint_scoring_and_expert-/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArtiMuse: Fine-Grained Image Aesthetics Assessment with Joint Scoring and Expert-Level Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_ArtiMuse_Fine-Grained_Image_Aesthetics_Assessment_with_Joint_Scoring_and_Expert-Level_CVPR_2026_paper.html)  
 **Code**: The paper states that the model and dataset will be released; no specific link is provided in the text (⚠️ Subject to official release)  
 **Area**: Multimodal VLM / Image Aesthetics Assessment  
-**Keywords**: Image Aesthetics Assessment, Multimodal Large Language Models, Token As Score, Expert-Annotated Dataset, Joint Scoring
+**Keywords**: Image Aesthetics Assessment, Multimodal Large Language Models, Token As Score, Expert-Annotated Dataset, Joint Scoring  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/artimuse_fine-grained_image_aesthetics_assessment_with_joint_scoring_and_expert-/](https://en.papernotes.org/CVPR2026/multimodal_vlm/artimuse_fine-grained_image_aesthetics_assessment_with_joint_scoring_and_expert-/)  
 
 ## TL;DR
 ArtiMuse utilizes an InternVL-3-8B based Multimodal Large Language Model (MLLM) to simultaneously output 8-dimensional fine-grained expert aesthetic textual analysis and a continuous aesthetic score. By introducing "Token As Score," the model integrates continuous scoring into discrete LLM token generation. It also introduces ArtiMuse-10K, the first dataset with 10,000 expert-annotated samples per dimension, achieving SOTA performance on multiple aesthetic scoring benchmarks.

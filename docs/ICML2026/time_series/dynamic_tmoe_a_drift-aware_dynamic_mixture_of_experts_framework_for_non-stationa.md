@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4105969f7ba55d57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/dynamic_tmoe_a_drift-aware_dynamic_mixture_of_experts_framework_for_non-stationa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/dynamic_tmoe_a_drift-aware_dynamic_mixture_of_experts_framework_for_non-stationa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic-TMoE: A Drift-Aware Dynamic Mixture of Experts Framework for Non-Stationary Time Series
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.20678](https://arxiv.org/abs/2605.20678)  
 **Code**: TBD  
 **Area**: Time Series / Mixture of Experts  
-**Keywords**: Time Series Forecasting, Dynamic Experts, Distribution Drift Detection, Mixture-of-Experts (MoE), Non-stationary Data
+**Keywords**: Time Series Forecasting, Dynamic Experts, Distribution Drift Detection, Mixture-of-Experts (MoE), Non-stationary Data  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/dynamic_tmoe_a_drift-aware_dynamic_mixture_of_experts_framework_for_non-stationa/](https://en.papernotes.org/ICML2026/time_series/dynamic_tmoe_a_drift-aware_dynamic_mixture_of_experts_framework_for_non-stationa/)  
 
 ## TL;DR
 By utilizing **MMD to detect distribution drifts** and dynamically expanding a heterogeneous expert pool combined with a **Temporal Memory Router** to ensure selection consistency, Dynamic-TMoE achieves new SOTA results across nine time-series benchmarks—reducing MSE by 10.4% and MAE by 7.8% on average compared to all baselines.

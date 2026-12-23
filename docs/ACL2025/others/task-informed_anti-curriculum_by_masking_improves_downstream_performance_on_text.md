@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3a9bb0e97c58be27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Informed Anti-Curriculum by Masking Improves Downstream Performance on Text
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12953](https://arxiv.org/abs/2502.12953)  
 **Code**: Yes ([https://github.com/JarcaAndrei/TIACBM](https://github.com/JarcaAndrei/TIACBM))  
 **Area**: Other  
-**Keywords**: Masked Language Modeling, Anti-curriculum Learning, Task-informed Masking, Fine-tuning Strategy, Sentiment Analysis
+**Keywords**: Masked Language Modeling, Anti-curriculum Learning, Task-informed Masking, Fine-tuning Strategy, Sentiment Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/](https://en.papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/)  
 
 ## TL;DR
 

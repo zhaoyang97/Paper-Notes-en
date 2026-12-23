@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c10a34165321abe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_neighborhoodconstrained_q_learning_for_offline_rein/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_neighborhoodconstrained_q_learning_for_offline_rein/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Neighborhood-Constrained Q Learning for Offline Reinforcement Learning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.02567](https://arxiv.org/abs/2511.02567)  
 **Code**: [https://github.com/thu-rllab/ANQ](https://github.com/thu-rllab/ANQ)  
 **Area**: Reinforcement Learning / Offline RL
-**Keywords**: offline RL, neighborhood constraint, OOD actions, adaptive conservatism, bilevel optimization
+**Keywords**: offline RL, neighborhood constraint, OOD actions, adaptive conservatism, bilevel optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_neighborhoodconstrained_q_learning_for_offline_rein/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_neighborhoodconstrained_q_learning_for_offline_rein/)  
 
 ## TL;DR
 This paper proposes ANQ (Adaptive Neighborhood-constrained Q learning), which introduces advantage-function-based adaptive neighborhood constraints for offline RL. ANQ offers a flexible middle ground between density constraints (overly conservative) and support constraints (requiring precise behavior policy modeling), and realizes efficient Q learning via a bilevel optimization framework, achieving state-of-the-art performance on the D4RL benchmark.

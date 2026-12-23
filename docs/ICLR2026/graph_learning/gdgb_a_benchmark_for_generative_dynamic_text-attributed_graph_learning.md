@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3606df2229435a05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDGB: A Benchmark for Generative Dynamic Text-Attributed Graph Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3606df2229435a05
 **Code**: [https://github.com/Lucas-PJ/GDGB-ALGO](https://github.com/Lucas-PJ/GDGB-ALGO)  
 **Area**: Graph Learning / Dynamic Text-Attributed Graph / Generative Benchmark  
 **Keywords**: Dynamic Text-Attributed Graph, Graph Generation, LLM Multi-agent, Benchmark, Dynamic Graph  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/](https://en.papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/)  
 
 ## TL;DR
 To address the gap in "Generative Dynamic Text-Attributed Graph (DyTAG) Learning," the authors construct the GDGB benchmark with 8 high-quality text datasets, define two new generative tasks (TDGG and IDGG) with multi-dimensional evaluation protocols, and propose GAG-General, an LLM multi-agent framework, as a reproducible unified baseline.

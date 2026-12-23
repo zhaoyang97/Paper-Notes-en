@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: de5eeb77dd35d293
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/gradient-variation_online_adaptivity_for_accelerated_optimization_with_hölder_sm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/gradient-variation_online_adaptivity_for_accelerated_optimization_with_hölder_sm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Variation Online Adaptivity for Accelerated Optimization with Hölder Smoothness
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: de5eeb77dd35d293
 **Authors**: Yuheng Zhao, Yu-Hu Yan, Kfir Yehuda Levy, Peng Zhao (Nanjing University / Technion)
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning
-**Keywords**: online learning, Hölder smoothness, gradient variation, acceleration, universality, online-to-batch conversion
+**Keywords**: online learning, Hölder smoothness, gradient variation, acceleration, universality, online-to-batch conversion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/gradient-variation_online_adaptivity_for_accelerated_optimization_with_hölder_sm/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/gradient-variation_online_adaptivity_for_accelerated_optimization_with_hölder_sm/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35a2f2dbc69705b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Way You Select Negative Texts: Pursuing the Distance Consistency in OOD Detection with VLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02618](https://arxiv.org/abs/2603.02618)  
 **Code**: [https://github.com/ZhikangXu0112/InterNeg](https://github.com/ZhikangXu0112/InterNeg)  
 **Area**: Multimodal VLM  
-**Keywords**: OOD Detection, CLIP, Cross-modal Distance, Negative Text Selection, Zero-shot
+**Keywords**: OOD Detection, CLIP, Cross-modal Distance, Negative Text Selection, Zero-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/)  
 
 ## TL;DR
 This paper points out that existing VLM-based OOD detection methods use intra-modal distances (text-text or image-image) to select negative texts, which is inconsistent with the cross-modal distance optimized by CLIP. It proposes InterNeg to systematically utilize cross-modal distance from both textual and visual perspectives, achieving a 3.47% reduction in FPR95 on ImageNet.

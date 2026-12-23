@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68dad6524e055842
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/) for clean math rendering, diagrams, and cross-venue search.
+
 # PersonaArena: Dynamic Simulation for Evaluating and Enhancing Persona-Level Role-Playing in Large Language Models
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.17044](https://arxiv.org/abs/2605.17044)  
 **Code**: https://aka.ms/personaarena  
 **Area**: LLM Role-Playing Evaluation / Persona-level Simulation  
-**Keywords**: Role-playing, Persona Evaluation, Multi-agent Simulation, LLM-as-Judge, DPO
+**Keywords**: Role-playing, Persona Evaluation, Multi-agent Simulation, LLM-as-Judge, DPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/](https://en.papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/)  
 
 ## TL;DR
 PersonaArena utilizes user-generated content to construct 1,000 fine-grained personas and evaluates and enhances the persona-level role-playing capabilities of LLMs through dynamic social simulations and multi-judge debates.

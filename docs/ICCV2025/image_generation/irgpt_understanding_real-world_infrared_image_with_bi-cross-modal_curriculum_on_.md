@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33950df3ac6da850
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/irgpt_understanding_real-world_infrared_image_with_bi-cross-modal_curriculum_on_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/irgpt_understanding_real-world_infrared_image_with_bi-cross-modal_curriculum_on_/) for clean math rendering, diagrams, and cross-venue search.
+
 # IRGPT: Understanding Real-world Infrared Image with Bi-cross-modal Curriculum on Large-scale Benchmark
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.14449](https://arxiv.org/abs/2507.14449)  
 **Code**: Dataset is open-sourced  
 **Area**: Image Generation
-**Keywords**: Infrared Image, Multimodal Large Language Model, Curriculum Learning, Cross-modal Transfer, Vision-Language Model
+**Keywords**: Infrared Image, Multimodal Large Language Model, Curriculum Learning, Cross-modal Transfer, Vision-Language Model  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/irgpt_understanding_real-world_infrared_image_with_bi-cross-modal_curriculum_on_/](https://en.papernotes.org/ICCV2025/image_generation/irgpt_understanding_real-world_infrared_image_with_bi-cross-modal_curriculum_on_/)  
 
 ## TL;DR
 

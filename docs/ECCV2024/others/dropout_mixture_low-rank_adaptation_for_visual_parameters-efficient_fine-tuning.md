@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: fbcc267789624402
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dropout Mixture Low-Rank Adaptation for Visual Parameters-Efficient Fine-Tuning
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Model Fine-Tuning / Parameter-Efficient Fine-Tuning  
-**Keywords**: Parameter-Efficient Fine-Tuning, Low-Rank Adaptation, Dropout Regularization, Visual Transformer, VTAB-1k
+**Keywords**: Parameter-Efficient Fine-Tuning, Low-Rank Adaptation, Dropout Regularization, Visual Transformer, VTAB-1k  
+**Web**: [https://en.papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/](https://en.papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/)  
 
 ## TL;DR
 

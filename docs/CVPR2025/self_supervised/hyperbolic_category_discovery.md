@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ae18312a6dc286a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Category Discovery
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.06120](https://arxiv.org/abs/2504.06120)  
 **Code**: [https://visual-ai.github.io/hypcd/](https://visual-ai.github.io/hypcd/)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Generalized Category Discovery, Hyperbolic Space, Poincaré Ball, Hierarchy, Hybrid Similarity
+**Keywords**: Generalized Category Discovery, Hyperbolic Space, Poincaré Ball, Hierarchy, Hybrid Similarity  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/](https://en.papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/)  
 
 ## TL;DR
 This work proposes the HypCD framework, shifting representation learning in Generalized Category Discovery (GCD) from Euclidean/spherical spaces to hyperbolic space (the Poincaré ball model). Capitalizing on the property of hyperbolic space where the volume grows exponentially—making it naturally suitable for encoding hierarchical structures—this work proposes hybrid distance-angle similarity learning and a hyperbolic classifier. It achieves an accuracy improvement on CUB for SelEx from 69.1% to 71.8%, and on ImageNet-100 from 87.1% to 88.3%.

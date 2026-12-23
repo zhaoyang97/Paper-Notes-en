@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95f7326524f7ecc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/dont_settle_too_early_self-reflective_remasking_for_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/dont_settle_too_early_self-reflective_remasking_for_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Settle Too Early: Self-Reflective Remasking for Diffusion Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BsZeTuB5fD](https://openreview.net/forum?id=BsZeTuB5fD)  
 **Code**: https://github.com/maple-research-lab/RemeDi  
 **Area**: Diffusion Language Models / Text Generation / LLM  
-**Keywords**: Diffusion Language Models, Remasking, Self-Reflection, Confidence Prediction, SFT+RL
+**Keywords**: Diffusion Language Models, Remasking, Self-Reflection, Confidence Prediction, SFT+RL  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/dont_settle_too_early_self-reflective_remasking_for_diffusion_language_models/](https://en.papernotes.org/ICLR2026/llm_nlp/dont_settle_too_early_self-reflective_remasking_for_diffusion_language_models/)  
 
 ## TL;DR
 Addressing the inherent flaw in masked diffusion language models where "tokens are fixed once unmasked and cannot be corrected," this paper proposes RemeDi. The model simultaneously predicts token distributions and per-token confidence during each generation step. Based on confidence levels, it decides which positions to unmask and which previously generated tokens to revert to masks for resampling. Coupled with a two-stage "Remask SFT + Remask RL" training protocol, it achieves SOTA results among open-source diffusion language models (GSM8K 89.1%, HumanEval 73.2%).

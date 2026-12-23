@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59043297a7cf04f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/resilience_of_entropy_model_in_distributed_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/resilience_of_entropy_model_in_distributed_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resilience of Entropy Model in Distributed Neural Networks
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.00942](https://arxiv.org/abs/2403.00942)  
 **Code**: [EntropyR](https://github.com/Restuccia-Group/EntropyR)  
 **Area**: Safety  
-**Keywords**: distributed DNN, entropy coding, adversarial attack, communication efficiency, total variation denoising
+**Keywords**: distributed DNN, entropy coding, adversarial attack, communication efficiency, total variation denoising  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/resilience_of_entropy_model_in_distributed_neural_networks/](https://en.papernotes.org/ECCV2024/llm_safety/resilience_of_entropy_model_in_distributed_neural_networks/)  
 
 ## TL;DR
 

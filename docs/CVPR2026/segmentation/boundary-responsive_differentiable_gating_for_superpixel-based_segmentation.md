@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cea2c36ed43388f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/boundary-responsive_differentiable_gating_for_superpixel-based_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/boundary-responsive_differentiable_gating_for_superpixel-based_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boundary-Responsive Differentiable Gating for Superpixel-Based Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ahmed_Boundary-Responsive_Differentiable_Gating_for_Superpixel-Based_Segmentation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Semantic Segmentation / Surgical Scene Understanding  
-**Keywords**: Differentiable Superpixels, Boundary Gating, Selective Refinement, Contrastive Learning, Real-Time Segmentation
+**Keywords**: Differentiable Superpixels, Boundary Gating, Selective Refinement, Contrastive Learning, Real-Time Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/boundary-responsive_differentiable_gating_for_superpixel-based_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/boundary-responsive_differentiable_gating_for_superpixel-based_segmentation/)  
 
 ## TL;DR
 BRDG constructs a three-agent pipeline combining "differentiable superpixels + boundary gating + selective refinement". High-precision refinement heads are activated only on superpixels identified as "boundaries," while stable inner regions bypass them via cheap coarse classification. This design simultaneously achieves high accuracy (mIoU +4.5~7.0, Boundary-F1 +10) and real-time speed (150 FPS, 24M parameters) in surgical segmentation.

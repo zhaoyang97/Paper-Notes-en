@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b18e987c0eb258d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thought Branches: Interpreting LLM Reasoning Requires Resampling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bVsAuIOvJ5](https://openreview.net/forum?id=bVsAuIOvJ5)  
 **Code**: https://github.com/interp-reasoning/thought-branches  
 **Area**: LLM Reasoning / Interpretability  
-**Keywords**: Chain-of-Thought Interpretability, Resampling, Counterfactual Importance, Causal Mediation, CoT Unfaithfulness
+**Keywords**: Chain-of-Thought Interpretability, Resampling, Counterfactual Importance, Causal Mediation, CoT Unfaithfulness  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/](https://en.papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/)  
 
 ## TL;DR
 This paper argues that interpreting reasoning models requires analyzing the **distribution of all possible trajectories** generated under the same prompt rather than a single Chain-of-Thought (CoT). By **resampling subsequent text** starting from a specific sentence in a CoT, the authors measure its causal influence. They propose a suite of methods including counterfactual importance, resilience, Counterfactual++, and graft resampling to re-examine safety-related issues such as whether self-preservation truly drives model extortion, whether manual CoT edits truly manipulate reasoning, and how hidden information functions in unfaithful CoTs.

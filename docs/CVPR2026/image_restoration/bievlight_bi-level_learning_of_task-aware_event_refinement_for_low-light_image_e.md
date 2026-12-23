@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a61d2780109915c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/bievlight_bi-level_learning_of_task-aware_event_refinement_for_low-light_image_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/bievlight_bi-level_learning_of_task-aware_event_refinement_for_low-light_image_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiEvLight: Bi-level Learning of Task-Aware Event Refinement for Low-Light Image Enhancement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yao_BiEvLight_Bi-level_Learning_of_Task-Aware_Event_Refinement_for_Low-Light_Image_CVPR_2026_paper.html)  
 **Code**: https://github.com/iijjlk/BiEvlight  
 **Area**: Image Restoration / Low-Light Enhancement / Event Camera  
-**Keywords**: Low-light image enhancement, Event camera, Event denoising, Bi-level optimization, Gradient guidance
+**Keywords**: Low-light image enhancement, Event camera, Event denoising, Bi-level optimization, Gradient guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/bievlight_bi-level_learning_of_task-aware_event_refinement_for_low-light_image_e/](https://en.papernotes.org/CVPR2026/image_restoration/bievlight_bi-level_learning_of_task-aware_event_refinement_for_low-light_image_e/)  
 
 ## TL;DR
 To address the issues of event streams being contaminated by BA noise and the separation of denoising from enhancement in event-aided low-light enhancement, BiEvLight reformulates event denoising from a static preprocessing step into a task-aware bi-level optimization problem. This allows the enhancement gain from the lower level to calibrate the upper-level denoising, supplemented by a spatially adaptive denoising prior guided by image gradients. It achieves an average gain of 1.30dB PSNR / 0.047 SSIM on the real-world SDE dataset.

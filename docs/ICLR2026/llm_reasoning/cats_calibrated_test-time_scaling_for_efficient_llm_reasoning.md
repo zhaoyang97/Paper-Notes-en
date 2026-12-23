@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 044ef602e8cccd36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaTS: Calibrated Test-Time Scaling for Efficient LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 044ef602e8cccd36
 **Code**: [https://github.com/Chengsong-Huang/Self-Calibration](https://github.com/Chengsong-Huang/Self-Calibration)  
 **Area**: LLM Reasoning / Test-time Scaling  
 **Keywords**: Test-time Scaling, Confidence Calibration, Self-consistency, Best-of-N, Adaptive Sampling, Early Stopping  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/)  
 
 ## TL;DR
 By distilling confidence derived from self-consistency back into the model itself (Self-Calibration), LLMs can provide reliable confidence in a single forward pass. This enables calibrated test-time scaling (CaTS) for repeated sampling methods like Best-of-N and Self-consistency, dynamically allocating compute based on task difficulty. This approach significantly improves accuracy under the same sampling budget and saves substantial compute at the same accuracy level.

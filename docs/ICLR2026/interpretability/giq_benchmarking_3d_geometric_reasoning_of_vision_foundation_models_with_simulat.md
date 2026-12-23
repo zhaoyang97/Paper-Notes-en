@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f693cc7907d00cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/giq_benchmarking_3d_geometric_reasoning_of_vision_foundation_models_with_simulat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/giq_benchmarking_3d_geometric_reasoning_of_vision_foundation_models_with_simulat/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIQ: Benchmarking 3D Geometric Reasoning of Vision Foundation Models with Simulated and Real Polyhedra
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.08194](https://arxiv.org/abs/2506.08194)  
 **Code**: [Yes](https://toomanymatts.github.io/giq-benchmark/)  
 **Area**: Interpretability  
-**Keywords**: Geometric reasoning, benchmark, polyhedra, vision foundation models, VLM evaluation
+**Keywords**: Geometric reasoning, benchmark, polyhedra, vision foundation models, VLM evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/giq_benchmarking_3d_geometric_reasoning_of_vision_foundation_models_with_simulat/](https://en.papernotes.org/ICLR2026/interpretability/giq_benchmarking_3d_geometric_reasoning_of_vision_foundation_models_with_simulat/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b9b6cee177f5a59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/temporal_interaction_in_spiking_transformers_with_multi-delay_mixer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/temporal_interaction_in_spiking_transformers_with_multi-delay_mixer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Interaction in Spiking Transformers with Multi-Delay Mixer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Temporal_Interaction_in_Spiking_Transformers_with_Multi-Delay_Mixer_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Spiking Neural Networks / Spiking Transformer  
-**Keywords**: Spiking Neural Networks, Spiking Transformer, Temporal Modeling, Learnable Delay, Self-Attention
+**Keywords**: Spiking Neural Networks, Spiking Transformer, Temporal Modeling, Learnable Delay, Self-Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/temporal_interaction_in_spiking_transformers_with_multi-delay_mixer/](https://en.papernotes.org/CVPR2026/self_supervised/temporal_interaction_in_spiking_transformers_with_multi-delay_mixer/)  
 
 ## TL;DR
 To address the deficiency where spiking self-attention "models only space and almost no time," this paper first proposes the TIC metric to quantify the issue. It then introduces the Multi-Delay Mixer (multi-branch learnable delays), inspired by biological axonal transmission delays, as a plug-and-play module to inject multi-scale temporal dependencies into Key/Value. This approach consistently refreshes SOTA for Spiking Transformers across static, neuromorphic, and long-sequence benchmarks.

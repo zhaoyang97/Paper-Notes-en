@@ -12,12 +12,16 @@ tags:
 content_hash: 2427c3554ae99ac8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_reconstruction/from_unified_scene_tokens_to_adaptive_gaussians_for_compact_3d_reconstruction_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_reconstruction/from_unified_scene_tokens_to_adaptive_gaussians_for_compact_3d_reconstruction_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding
 
 **Conference**: AAAI2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.09495](https://arxiv.org/abs/2612.09495)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Gaussian Splatting, scene tokens, novel-view synthesis, depth estimation, instance segmentation  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_reconstruction/from_unified_scene_tokens_to_adaptive_gaussians_for_compact_3d_reconstruction_an/](https://en.papernotes.org/AAAI2027/3d_reconstruction/from_unified_scene_tokens_to_adaptive_gaussians_for_compact_3d_reconstruction_an/)  
 
 ## TL;DR
 

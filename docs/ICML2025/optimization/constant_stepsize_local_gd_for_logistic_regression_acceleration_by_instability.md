@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b1257c2b5a352aca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constant Stepsize Local GD for Logistic Regression: Acceleration by Instability
 
 **Conference**: ICML2025  
 **arXiv**: [2506.13974](https://arxiv.org/abs/2506.13974)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Local GD, Logistic Regression, Distributed Optimization, Large Stepsize, Edge of Stability, Federated Learning
+**Keywords**: Local GD, Logistic Regression, Distributed Optimization, Large Stepsize, Edge of Stability, Federated Learning  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/](https://en.papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/)  
 
 ## TL;DR
 It is proven that Local GD can converge with **any positive stepsize** $\eta > 0$ for distributed logistic regression. By allowing non-monotonic objective decrease during an initial unstable phase, it achieves a faster convergence rate of $\widetilde{\mathcal{O}}(M/(\gamma^5 R^2))$ compared to the existing worst-case lower bounds of convex optimization.

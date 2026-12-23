@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50f734841e4816f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phrase-grounded APO for Improving Chest X-ray Report Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mahmood_Phrase-grounded_APO_for_Improving_Chest_X-ray_Report_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging / Radiology Report Generation  
-**Keywords**: Chest X-ray report generation, test-time alignment, automatic preference optimization, phrase-level grounding, fact-checking
+**Keywords**: Chest X-ray report generation, test-time alignment, automatic preference optimization, phrase-level grounding, fact-checking  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/](https://en.papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/)  
 
 ## TL;DR
 This paper proposes "Phrase-grounded Automatic Preference Optimization (APO)": during the inference phase and without any additional ground truth, a fact-checking model + LLM correction converts the radiology report generator's own output into "preferred/rejected" pairs. A new APO loss, combining preference alignment and phrase-grounding terms, is used for lightweight weight updates. This improves report quality by an average of 30–40% across 7 SOTA report generators on multi-institutional chest X-ray datasets.

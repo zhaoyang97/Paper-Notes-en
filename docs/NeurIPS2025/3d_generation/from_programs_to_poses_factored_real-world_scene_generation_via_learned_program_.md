@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c0b11eb7f8d31ead
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/from_programs_to_poses_factored_real-world_scene_generation_via_learned_program_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/from_programs_to_poses_factored_real-world_scene_generation_via_learned_program_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Programs to Poses: Factored Real-World Scene Generation via Learned Program Libraries
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10292](https://arxiv.org/abs/2510.10292)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D scene generation, program synthesis, LLM, layout program library, pose prediction, ScanNet
+**Keywords**: 3D scene generation, program synthesis, LLM, layout program library, pose prediction, ScanNet  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/from_programs_to_poses_factored_real-world_scene_generation_via_learned_program_/](https://en.papernotes.org/NeurIPS2025/3d_generation/from_programs_to_poses_factored_real-world_scene_generation_via_learned_program_/)  
 
 ## TL;DR
 This paper proposes FactoredScenes, which decomposes real-world 3D scene generation into a five-step factorization pipeline — learning a layout program library from synthetic data, generating scene programs via LLM, executing programs to obtain axis-aligned layouts, program-conditioned hierarchical pose prediction, and object retrieval and placement. The method achieves 38.3% FID improvement and 80.4% KID improvement on bedrooms, with human evaluators able to distinguish generated scenes from real ScanNet scenes only 67% of the time.

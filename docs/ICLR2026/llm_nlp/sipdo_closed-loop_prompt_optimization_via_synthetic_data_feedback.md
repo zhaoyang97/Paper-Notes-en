@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ccb995f9b8413816
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIPDO: Closed-Loop Prompt Optimization via Synthetic Data Feedback
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kpT5rbbLdY](https://openreview.net/forum?id=kpT5rbbLdY)  
 **Area**: LLM / NLP (Prompt Optimization)  
-**Keywords**: Prompt Optimization, Synthetic Data, Closed-loop Feedback, Curriculum Learning, Difficulty Gradient
+**Keywords**: Prompt Optimization, Synthetic Data, Closed-loop Feedback, Curriculum Learning, Difficulty Gradient  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/](https://en.papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/)  
 
 ## TL;DR
 SIPDO transforms "data generation" into a real-time feedback signal for prompt optimization: a data generator continuously produces synthetic samples with increasing difficulty that target current prompt weaknesses, while an automatic prompt optimizer diagnoses errors and rewrites prompts per round. This allows prompts to continuously improve and outperform mainstream prompt tuning methods on multiple reasoning benchmarks without relying on external annotations.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d8cb2631e15de6aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Class Purification for Open-Vocabulary Semantic Segmentation
 
 **Conference**: ICCV 2025  
 **arXiv**: [2508.00557](https://arxiv.org/abs/2508.00557)  
 **Code**: [GitHub](https://github.com/chenqi1126/FreeCP)  
 **Area**: Image Segmentation  
-**Keywords**: Open-vocabulary semantic segmentation, training-free, class purification, CLIP, class redundancy, visual-language ambiguity
+**Keywords**: Open-vocabulary semantic segmentation, training-free, class purification, CLIP, class redundancy, visual-language ambiguity  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/)  
 
 ## TL;DR
 

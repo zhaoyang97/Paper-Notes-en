@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a53a0c9cd4038da0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/tree-structured_orthonormal_decomposition_of_the_aitchison_simplex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/tree-structured_orthonormal_decomposition_of_the_aitchison_simplex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-Structured Orthonormal Decomposition of the Aitchison Simplex
 
 **Conference**: ICML2026  
@@ -23,6 +26,7 @@ content_hash: a53a0c9cd4038da0
 **Code**: https://github.com/vsingh-group/polyilr  
 **Area**: Learning Theory / Compositional Data Analysis  
 **Keywords**: Aitchison Geometry, ILR Coordinates, Orthonormal Decomposition, Polytomous Trees, Isometric Isomorphism  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/tree-structured_orthonormal_decomposition_of_the_aitchison_simplex/](https://en.papernotes.org/ICML2026/learning_theory/tree-structured_orthonormal_decomposition_of_the_aitchison_simplex/)  
 
 ## TL;DR
 PolyILR constructs a **canonical, complete, and orthonormal** Aitchison simplex coordinate system for any tree structure (including polytomies). Each internal node contributes $k_u-1$ contrast coordinates through weighted inner products, Helmert contrasts, and expansion by subtree size, ensuring a valid isometric ILR basis where every coordinate corresponds to a specific location on the tree.

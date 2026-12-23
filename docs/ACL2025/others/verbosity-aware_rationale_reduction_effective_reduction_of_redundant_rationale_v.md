@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b50071dfd185688b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/verbosity-aware_rationale_reduction_effective_reduction_of_redundant_rationale_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/verbosity-aware_rationale_reduction_effective_reduction_of_redundant_rationale_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verbosity-Aware Rationale Reduction: Effective Reduction of Redundant Rationale
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.21006](https://arxiv.org/abs/2412.21006)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Rationale reduction, redundant sentences, verbosity, CoT fine-tuning, token saving
+**Keywords**: Rationale reduction, redundant sentences, verbosity, CoT fine-tuning, token saving  
+**Web**: [https://en.papernotes.org/ACL2025/others/verbosity-aware_rationale_reduction_effective_reduction_of_redundant_rationale_v/](https://en.papernotes.org/ACL2025/others/verbosity-aware_rationale_reduction_effective_reduction_of_redundant_rationale_v/)  
 
 ## TL;DR
 

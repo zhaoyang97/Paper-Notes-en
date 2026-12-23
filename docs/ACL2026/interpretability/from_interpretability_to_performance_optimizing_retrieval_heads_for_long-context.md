@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a925475c2093a2aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/from_interpretability_to_performance_optimizing_retrieval_heads_for_long-context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/from_interpretability_to_performance_optimizing_retrieval_heads_for_long-context/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Interpretability to Performance: Optimizing Retrieval Heads for Long-Context Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.11020](https://arxiv.org/abs/2601.11020)  
 **Code**: https://github.com/YoumiMa/RetMask  
 **Area**: Long Context / Mechanistic Interpretability / Retrieval Head / DPO  
-**Keywords**: Retrieval Head, DPO, Long-Context, Mechanistic Interpretability, Head Masking
+**Keywords**: Retrieval Head, DPO, Long-Context, Mechanistic Interpretability, Head Masking  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/from_interpretability_to_performance_optimizing_retrieval_heads_for_long-context/](https://en.papernotes.org/ACL2026/interpretability/from_interpretability_to_performance_optimizing_retrieval_heads_for_long-context/)  
 
 ## TL;DR
 RetMask utilizes retrieval heads identified via "mechanistic interpretability" as a source of contrastive signals. By using the output of an ablated model (with retrieval heads masked) as the rejected sample and the original model's output as the chosen sample for DPO training, it achieves consistent improvements across 128K context lengths for Llama-3.1, Qwen3, and Olmo-3 families without requiring LLM judges or human annotation. Notably, it improves generation-with-citation by +70% and re-ranking by +32%.

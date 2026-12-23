@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b710f41134344d20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaT-GS: Efficient 3DGS Rendering for Large-Scale Scenes with Inter-frame Caching and Tile Scheduling
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b710f41134344d20
 **Code**: TBD (No repository link provided; UAV dataset promised to be open-sourced)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Real-time Rendering, Inter-frame Caching, Speculative Pre-processing, Load Balancing  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/](https://en.papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/)  
 
 ## TL;DR
 CaT-GS transforms the 3DGS rendering pipeline from "per-frame computation" to "frame-group reuse." By employing speculative multi-frame pre-processing and inter-frame caching, it eliminates redundant view-frustum culling, sorting, and tile intersection across consecutive frames. Combined with a load-aware CUDA kernel split for heavy tiles to balance GPU utilization, it achieves up to a 10× speedup over vanilla 3DGS and is up to 70% faster than previous SOTA methods in large-scale scenes.

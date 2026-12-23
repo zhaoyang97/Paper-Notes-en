@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba71754c28bc12f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mX8b64iUaa](https://openreview.net/forum?id=mX8b64iUaa)  
 **Code**: https://github.com/apple/ml-pararnn/  
 **Area**: LLM Efficiency / Sequence Modeling Architectures  
-**Keywords**: Nonlinear RNN, Sequence Parallelism, Newton Iteration, Parallel Reduction, Language Modeling
+**Keywords**: Nonlinear RNN, Sequence Parallelism, Newton Iteration, Parallel Reduction, Language Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/)  
 
 ## TL;DR
 The authors recast the sequential recursion of nonlinear RNNs into a system of $L$ nonlinear equations, solved simultaneously using Newton iteration combined with block bi-diagonal parallel reduction. This enables classic nonlinear RNNs (GRU/LSTM) to be trained in parallel along the sequence length for the first time—achieving up to 665× speedup over naive sequential application and resulting in 7B-scale RNN language models with competitive perplexity against similarly sized Transformer and Mamba2 models.

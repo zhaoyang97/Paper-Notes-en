@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c929703baac07cb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # FocusUI: Efficient UI Grounding via Position-Preserving Visual Token Selection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://showlab.github.io/FocusUI)  
 **Code**: https://showlab.github.io/FocusUI (Project Page)  
 **Area**: Multimodal VLM  
-**Keywords**: UI grounding, visual token selection, position preservation, saliency scoring, efficient inference
+**Keywords**: UI grounding, visual token selection, position preservation, saliency scoring, efficient inference  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/](https://en.papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/)  
 
 ## TL;DR
 FocusUI allow UI grounding VLMs to retain only a few instruction-related visual tokens—first using a lightweight scorer trained with "instruction $\times$ patch" saliency supervision to pick key patches, then using POSPAD to compress discarded continuous tokens into a placeholder mark retaining the final coordinate. This achieves a 1.44× speedup and 17% lower peak VRAM with only a 3.2% accuracy drop when keeping only 30% of visual tokens.

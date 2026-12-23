@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3962b90665f3e32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Optimal Coding for I-ToF under Practical Sensor Constraints
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Revisiting_Optimal_Coding_for_I-ToF_under_Practical_Sensor_Constraints_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Indirect Time-of-Flight, Coding Scheme, Depth Variance, Hardware Constraints, Mutually Exclusive Multi-tap
+**Keywords**: Indirect Time-of-Flight, Coding Scheme, Depth Variance, Hardware Constraints, Mutually Exclusive Multi-tap  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/](https://en.papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/)  
 
 ## TL;DR
 This paper derives the depth error of I-ToF cameras under a realistic noise model into a computable "depth variance metric." It directly integrates hardware constraints—such as peak power, bandwidth, binary waveforms, and mutually exclusive multi-taps—into the design phase. This allows for searching the optimal coding schemes within a constrained feasible space. The two discovered schemes (for high/low SNR) consistently outperform Hamiltonian and double ramp codes in both simulations and on commercial sensors.

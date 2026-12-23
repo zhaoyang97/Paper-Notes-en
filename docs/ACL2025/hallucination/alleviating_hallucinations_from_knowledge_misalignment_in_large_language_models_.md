@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: feff1789cbc93198
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alleviating Hallucinations from Knowledge Misalignment in Large Language Models via Selective Abstention Learning
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Knowledge Misalignment, Selective Abstention, Hallucination Mitigation, Knowledge Boundary Awareness, Rejection Mechanism
+**Keywords**: Knowledge Misalignment, Selective Abstention, Hallucination Mitigation, Knowledge Boundary Awareness, Rejection Mechanism  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/](https://en.papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/)  
 
 ## TL;DR
 To address the hallucination issue in LLMs caused by knowledge misalignment (inconsistency between model parametric knowledge and reality), this paper proposes a Selective Abstention Learning method. This approach enables the model to actively refuse to answer when encountering questions outside its knowledge boundary instead of fabricating content, thereby reducing hallucinations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e6dae83e9a01fd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splat and Distill: Augmenting Teachers with Feed-Forward 3D Reconstruction for 3D-Aware Distillation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.06032](https://arxiv.org/abs/2602.06032)  
 **Code**: Yes (GitHub)  
 **Area**: Self-Supervised Learning  
-**Keywords**: 3D-Aware Distillation, 3D Gaussian Splatting, Feed-Forward Reconstruction, Vision Foundation Models, Student-Teacher
+**Keywords**: 3D-Aware Distillation, 3D Gaussian Splatting, Feed-Forward Reconstruction, Vision Foundation Models, Student-Teacher  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d/](https://en.papernotes.org/ICLR2026/self_supervised/splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9178fb4d596de632
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter-free Dynamic Regret: Time-varying Movement Costs, Delayed Feedback, and Memory
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 9178fb4d596de632
 **Code**: None (Theoretical paper)  
 **Area**: Online Convex Optimization / Dynamic Regret / Parameter-free Algorithms  
 **Keywords**: Dynamic Regret, Movement Costs, Delayed Feedback, Online Learning with Memory, Unconstrained OCO  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/](https://en.papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/)  
 
 ## TL;DR
 This paper presents the first parameter-free algorithm for the triple setting of **unconstrained** online convex optimization (OCO), **time-varying movement costs**, and **dynamic comparator sequences**. By reducing delayed feedback and time-varying memory to OCO with time-varying movement costs, the authors provide a unified refresh of dynamic regret upper bounds for these three scenarios.

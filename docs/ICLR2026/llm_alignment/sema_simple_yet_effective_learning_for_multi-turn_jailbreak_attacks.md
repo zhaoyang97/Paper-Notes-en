@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42be515e31aef3a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEMA: Simple yet Effective Learning for Multi-Turn Jailbreak Attacks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.06854](https://arxiv.org/abs/2602.06854)  
 **Code**: [https://github.com/fmmarkmq/SEMA](https://github.com/fmmarkmq/SEMA)  
 **Area**: RLHF Alignment  
-**Keywords**: Multi-turn jailbreak attacks, RL Red Teaming, Intent drift, Open-loop attacks, LLM safety
+**Keywords**: Multi-turn jailbreak attacks, RL Red Teaming, Intent drift, Open-loop attacks, LLM safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/](https://en.papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/)  
 
 ## TL;DR
 The SEMA framework is proposed, which trains an attacker capable of automatically generating multi-turn jailbreak attacks through two-stage training: prefilling self-tuning and RL with intent-drift-aware rewards. Without requiring any existing attack strategies or external data, it achieves an average ASR@1 of 80.1% across three victim models on AdvBench, surpassing SOTA by 33.9%.

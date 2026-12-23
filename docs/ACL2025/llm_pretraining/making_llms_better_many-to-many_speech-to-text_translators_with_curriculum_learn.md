@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7c41d38e03c88c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/making_llms_better_many-to-many_speech-to-text_translators_with_curriculum_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/making_llms_better_many-to-many_speech-to-text_translators_with_curriculum_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making LLMs Better Many-to-Many Speech-to-Text Translators with Curriculum Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.19510](https://arxiv.org/abs/2409.19510)  
 **Code**: [Available](https://github.com/yxduir/LLM-SRT)  
 **Area**: LLM Pre-training  
-**Keywords**: Speech-to-Text Translation, Curriculum Learning, MLLM, Multilingual, Low-resource
+**Keywords**: Speech-to-Text Translation, Curriculum Learning, MLLM, Multilingual, Low-resource  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/making_llms_better_many-to-many_speech-to-text_translators_with_curriculum_learn/](https://en.papernotes.org/ACL2025/llm_pretraining/making_llms_better_many-to-many_speech-to-text_translators_with_curriculum_learn/)  
 
 ## TL;DR
 

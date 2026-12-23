@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 117d2a41ef9e3124
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Behind Closed Words: Creating and Investigating the forePLay Annotated Dataset for Polish Erotic Discourse
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.17533](https://arxiv.org/abs/2412.17533)  
 **Code**: [GitHub](https://github.com/ZILiAT-NASK/ForePLay)  
 **Area**: Other  
-**Keywords**: content moderation, erotic content detection, Polish NLP, annotation, dataset
+**Keywords**: content moderation, erotic content detection, Polish NLP, annotation, dataset  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/](https://en.papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/)  
 
 ## TL;DR
 This work constructs forePLay (24,768 sentences, 5 categories), the first Polish erotic content detection dataset, and proposes a multidimensional annotation framework covering ambiguity, violence, and socially unacceptable behaviors. Evaluation results show that language-specific Polish models significantly outperform multilingual models, with Transformer encoder models demonstrating the strongest performance in handling unbalanced categories.

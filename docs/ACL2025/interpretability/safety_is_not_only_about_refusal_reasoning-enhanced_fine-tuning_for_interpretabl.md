@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3cc378913e9c4005
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety is Not Only About Refusal: Reasoning-Enhanced Fine-tuning for Interpretable LLM Safety
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 3cc378913e9c4005
 **Code**: None  
 **Area**: Interpretability  
 **Keywords**: LLM Safety, Reasoning Enhancement, Adversarial Attacks, Jailbreak Defense, Interpretable Safety  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/](https://en.papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/)  
 
 ## TL;DR
 

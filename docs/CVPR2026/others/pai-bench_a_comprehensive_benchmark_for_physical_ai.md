@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c596fdaca37b3305
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/pai-bench_a_comprehensive_benchmark_for_physical_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/pai-bench_a_comprehensive_benchmark_for_physical_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAI-Bench: A Comprehensive Benchmark For Physical AI
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_PAI-Bench_A_Comprehensive_Benchmark_For_Physical_AI_CVPR_2026_paper.html)  
 **Code**: https://github.com/SHI-Labs/physical-ai-bench (Available)  
 **Area**: Physical AI / Video Generation Evaluation / Multimodal Understanding / Benchmark  
-**Keywords**: Physical AI, Video Generation, World Models, Conditional Video Generation, Video Understanding
+**Keywords**: Physical AI, Video Generation, World Models, Conditional Video Generation, Video Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/others/pai-bench_a_comprehensive_benchmark_for_physical_ai/](https://en.papernotes.org/CVPR2026/others/pai-bench_a_comprehensive_benchmark_for_physical_ai/)  
 
 ## TL;DR
 PAI-Bench decomposes "Physical AI" into two capability tracks—perception and prediction—and maps them to three tracks: video generation, conditional video generation, and video understanding. Using 2,808 real-world samples paired with task-aligned physical plausibility metrics, the authors systematically evaluate 15 video generation models, 4 controllable generation models, and 16 Multimodal Large Language Models (MLLMs). The findings indicate that while these models produce aesthetically pleasing visuals, they generally fail to learn physical laws, and their understanding capabilities lag significantly behind human performance.

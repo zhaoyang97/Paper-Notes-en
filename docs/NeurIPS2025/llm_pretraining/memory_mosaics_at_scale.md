@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c791288d4283e5a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory Mosaics at Scale
 
 **Conference**: NeurIPS 2025 Oral  
@@ -22,7 +25,8 @@ content_hash: c791288d4283e5a4
 **Code**: [https://github.com/facebookresearch/MemoryMosaics](https://github.com/facebookresearch/MemoryMosaics)  
 **Authors**: Jianyu Zhang, Léon Bottou (NYU & FAIR, Meta)
 **Area**: LLM Pretraining
-**Keywords**: Memory Mosaics, Gaussian kernel regression, in-context learning, compositionality, large-scale scaling
+**Keywords**: Memory Mosaics, Gaussian kernel regression, in-context learning, compositionality, large-scale scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/)  
 
 ## TL;DR
 Memory Mosaics v2 scales associative memory networks to 10B parameters trained on 1T tokens, substantially outperforming same-scale—and even 8T-token-trained—Transformers on new-task learning and in-context learning.

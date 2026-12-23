@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd8f947b3f29a3b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # NePhi: Neural Deformation Fields for Approximately Diffeomorphic Medical Image Registration
 
 **Conference**: ECCV 2024  
 **arXiv**: [2309.07322](https://arxiv.org/abs/2309.07322)  
 **Code**: [https://github.com/uncbiag/NePhi](https://github.com/uncbiag/NePhi)  
 **Area**: Medical Image  
-**Keywords**: Neural Implicit Representation, Diffeomorphic Registration, Deformation Field, Latent Code Prediction, Multi-Resolution Registration
+**Keywords**: Neural Implicit Representation, Diffeomorphic Registration, Deformation Field, Latent Code Prediction, Multi-Resolution Registration  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/](https://en.papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/)  
 
 ## TL;DR
 

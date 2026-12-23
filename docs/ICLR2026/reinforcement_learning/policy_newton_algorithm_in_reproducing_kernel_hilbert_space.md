@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5e72effd849246e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Policy Newton Algorithm in Reproducing Kernel Hilbert Space
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PYnLd91wZY](https://openreview.net/forum?id=PYnLd91wZY)  
 **Code**: To be confirmed (Anonymous supplementary material with full implementation provided)  
 **Area**: Reinforcement Learning / Policy Optimization Theory  
-**Keywords**: RKHS, Second-order Optimization, Policy Newton, Representer Theorem, Quadratic Convergence
+**Keywords**: RKHS, Second-order Optimization, Policy Newton, Representer Theorem, Quadratic Convergence  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/](https://en.papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/)  
 
 ## TL;DR
 This paper proposes the first second-order policy optimization method in RKHS, dubbed Policy Newton in RKHS. By optimizing a cubic-regularized auxiliary objective, the method bypasses the infinite-dimensional Hessian inversion. Leveraging the Representer Theorem, the infinite-dimensional optimization is equivalently transformed into a finite-dimensional problem where the dimension scales with the trajectory data $NT$. The authors theoretically prove convergence to local optima with a local quadratic convergence rate. Empirically, the method demonstrates faster convergence and higher returns compared to first-order RKHS methods and parametric second-order methods.

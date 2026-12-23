@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0731d3b53ba096ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneTok: A Compressed, Diffusable Token Space for 3D Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Asim_SceneTok_A_Compressed_Diffusable_Token_Space_for_3D_Scenes_CVPR_2026_paper.html)  
 **Code**: [geometric-rl.mpi-inf.mpg.de/scenetok/](https://geometric-rl.mpi-inf.mpg.de/scenetok/) (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Scene Tokenizer, Unstructured Tokens, Rectified Flow Decoding, Latent Space Diffusion, Novel View Synthesis
+**Keywords**: Scene Tokenizer, Unstructured Tokens, Rectified Flow Decoding, Latent Space Diffusion, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/](https://en.papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/)  
 
 ## TL;DR
 SceneTok compresses a set of multi-view images into a small set (approx. 1024 tokens, only tens of thousands of 32-bit floats) of **unstructured scene tokens** decoupled from spatial grids. It utilizes a lightweight rectified flow decoder for rendering from arbitrary trajectories and trains a diffusion transformer on this highly compressed latent space to achieve 3D scene generation within 5 seconds, completely decoupling rendering from generation.

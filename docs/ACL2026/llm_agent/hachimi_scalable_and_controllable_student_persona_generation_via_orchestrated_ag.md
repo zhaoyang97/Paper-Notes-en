@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b5960e5a0e254868
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/) for clean math rendering, diagrams, and cross-venue search.
+
 # HACHIMI: Scalable and Controllable Student Persona Generation via Orchestrated Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.04855](https://arxiv.org/abs/2603.04855)  
 **Code**: https://github.com/ZeroLoss-Lab/HACHIMI  
 **Area**: LLM Agent  
-**Keywords**: Student Persona, Multi-Agent, Neuro-symbolic Verification, Stratified Sampling, Population Consistency
+**Keywords**: Student Persona, Multi-Agent, Neuro-symbolic Verification, Stratified Sampling, Population Consistency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/](https://en.papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/)  
 
 ## TL;DR
 HACHIMI formalizes "student persona generation" as the TAD-PG (Theory-Aligned and Distribution-Controllable) task. By employing a "propose-validate-revise" multi-agent framework integrated with neuro-symbolic validators and stratified sampling, it produces 1 million synthetic student personas for grades 1–12. Group-level evaluations on CEPS / PISA 2022 reveal a distinct "fidelity gradient"—high alignment for constructs like mathematics and curiosity, but weak alignment for well-being and family dynamics.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f19ae80268ca8d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering Conceptual Blindspots in Generative Image Models Using Sparse Autoencoders
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2sNrnTTEcv](https://openreview.net/forum?id=2sNrnTTEcv)  
 **Code**: https://conceptual-blindspots.github.io  
 **Area**: Interpretability / Diffusion Models / Generative Evaluation  
-**Keywords**: Sparse Autoencoders, Conceptual Blindspots, Generative Image Models, DINOv2, Energy-Based Models
+**Keywords**: Sparse Autoencoders, Conceptual Blindspots, Generative Image Models, DINOv2, Energy-Based Models  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/](https://en.papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/)  
 
 ## TL;DR
 This paper proposes a framework to systematically diagnose "conceptual blindspots" using Sparse Autoencoders (SAEs). By mapping both real and model-generated images onto 32,000 interpretable concepts learned by an RA-SAE, it introduces an energy delta metric $\delta(k)$ to quantify whether each concept is "suppressed" or "exaggerated" in the generative distribution. This transforms anecdotal generation failures (e.g., inability to draw bird feeders or incorrect finger counts) into quantifiable, comparable, and explorable structured analyses.

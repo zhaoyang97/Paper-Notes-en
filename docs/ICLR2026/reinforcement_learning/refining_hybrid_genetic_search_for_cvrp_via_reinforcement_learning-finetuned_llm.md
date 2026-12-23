@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d02a63dd822857fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refining Hybrid Genetic Search for CVRP via Reinforcement Learning-Finetuned LLM
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aITKXFeivk](https://openreview.net/forum?id=aITKXFeivk)  
 **Code**: None  
 **Area**: Reinforcement Learning / Combinatorial Optimization / LLM Fine-tuning  
-**Keywords**: CVRP, Hybrid Genetic Search, Operator Generation, Reinforcement Fine-tuning, Curriculum Reward
+**Keywords**: CVRP, Hybrid Genetic Search, Operator Generation, Reinforcement Fine-tuning, Curriculum Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/](https://en.papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/)  
 
 ## TL;DR
 This paper proposes RFTHGS, which fine-tunes a 14B small model using reinforcement learning to automatically generate crossover operators for the Hybrid Genetic Search (HGS) solver. The operators generated for CVRP outperform those manually designed by human experts and generalize stably to instances with up to 1000 nodes, surpassing trillion-parameter commercial models such as GPT-4o, o3, and o4-mini.

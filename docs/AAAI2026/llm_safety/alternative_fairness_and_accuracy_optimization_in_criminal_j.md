@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 953ad1062100725a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/alternative_fairness_and_accuracy_optimization_in_criminal_j/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/alternative_fairness_and_accuracy_optimization_in_criminal_j/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alternative Fairness and Accuracy Optimization in Criminal Justice
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: 953ad1062100725a
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Algorithmic Fairness, Criminal Justice, Risk Assessment, Group Fairness, Individual Fairness  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/alternative_fairness_and_accuracy_optimization_in_criminal_j/](https://en.papernotes.org/AAAI2026/llm_safety/alternative_fairness_and_accuracy_optimization_in_criminal_j/)  
 
 ## TL;DR
 

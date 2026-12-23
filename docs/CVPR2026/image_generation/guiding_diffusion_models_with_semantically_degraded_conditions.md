@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52e2ae2312553530
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guiding Diffusion Models with Semantically Degraded Conditions
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.10780](https://arxiv.org/abs/2603.10780)  
 **Code**: [Ming-321/Classifier-Degradation-Guidance](https://github.com/Ming-321/Classifier-Degradation-Guidance)  
 **Area**: Image Generation  
-**Keywords**: Classifier-Free Guidance, Semantically Degraded Guidance, Text-to-Image, Diffusion Models, Compositional Generation
+**Keywords**: Classifier-Free Guidance, Semantically Degraded Guidance, Text-to-Image, Diffusion Models, Compositional Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/](https://en.papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/)  
 
 ## TL;DR
 

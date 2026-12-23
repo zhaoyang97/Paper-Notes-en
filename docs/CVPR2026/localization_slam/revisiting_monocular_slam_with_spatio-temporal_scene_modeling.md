@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d4e3586061826d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Monocular SLAM with Spatio-Temporal Scene Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Piedade_Revisiting_Monocular_SLAM_with_Spatio-Temporal_Scene_Modeling_CVPR_2026_paper.html)  
 **Code**: To be open-sourced (Project page merl.com/research/highlights/slam-mer)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Monocular SLAM, Spatio-temporal modeling, Calibration-free, Feed-forward geometric priors, Real-time localization
+**Keywords**: Monocular SLAM, Spatio-temporal modeling, Calibration-free, Feed-forward geometric priors, Real-time localization  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/](https://en.papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/)  
 
 ## TL;DR
 Addressing the pain point that calibration-free monocular SLAM is "either slow or non-modular," this paper proposes **SLAM-MER**, a pipeline implemented from scratch in C++. It utilizes dual-path 3D point queries—"Temporal Buffer (recent keyframes) + Spatial 3D Grid (early reconstructed regions)"—for localization. By invoking a feed-forward depth model (MASt3R) only on keyframes, it fuses sparse keypoint localization with semi-dense anchor representation, achieving **80+ FPS** real-time performance (significantly exceeding MASt3R-SLAM at ~13 FPS and VGGT-SLAM at <5 FPS) while maintaining comparable or superior localization accuracy.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b5279a5564f45ed0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexRibbon: Joint Sequence and Structure Pretraining for Protein Modeling
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b5279a5564f45ed0
 **Code**: [https://github.com/bjzgcai/FlexRibbon](https://github.com/bjzgcai/FlexRibbon)  
 **Area**: Computational Biology / Protein Foundation Models  
 **Keywords**: Protein Foundation Models, Joint Sequence-Structure Pretraining, Diffusion Models, Masked Language Model, Antibody Design, single-sequence  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/](https://en.papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/)  
 
 ## TL;DR
 FlexRibbon bidirectionally couples amino acid sequences and 3D structures during pretraining using "Masked Language Modeling + Diffusion Denoising." Without relying on MSAs, it refreshes SOTA performance across 12 tasks—including antibody/nanobody CDRs, peptide interfaces, protein-ligand docking, and functional annotation—significantly outperforming MSA-based methods like AlphaFold in high-mutation and low-homology scenarios.

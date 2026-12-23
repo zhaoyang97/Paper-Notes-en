@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 669a6720de76737a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/generating_physically_stable_and_buildable_brick_structures_from_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/generating_physically_stable_and_buildable_brick_structures_from_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Physically Stable and Buildable Brick Structures from Text
 
 **Conference**: ICCV2025
 **arXiv**: [2505.05469](https://arxiv.org/abs/2505.05469)  
 **Code**: [Project Page](https://avalovelace1.github.io/BrickGPT/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: text-to-3D, brick assembly, physical stability, autoregressive LLM, LEGO generation
+**Keywords**: text-to-3D, brick assembly, physical stability, autoregressive LLM, LEGO generation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/generating_physically_stable_and_buildable_brick_structures_from_text/](https://en.papernotes.org/ICCV2025/3d_generation/generating_physically_stable_and_buildable_brick_structures_from_text/)  
 
 ## TL;DR
 

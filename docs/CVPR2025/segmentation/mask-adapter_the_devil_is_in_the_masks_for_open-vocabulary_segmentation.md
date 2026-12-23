@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc13a4ac25818eb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/mask-adapter_the_devil_is_in_the_masks_for_open-vocabulary_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/mask-adapter_the_devil_is_in_the_masks_for_open-vocabulary_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mask-Adapter: The Devil is in the Masks for Open-Vocabulary Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04533](https://arxiv.org/abs/2412.04533)  
 **Code**: [https://github.com/hustvl/MaskAdapter](https://github.com/hustvl/MaskAdapter)  
 **Area**: Segmentation  
-**Keywords**: Open-vocabulary segmentation, CLIP, mask pooling, semantic activation map, SAM
+**Keywords**: Open-vocabulary segmentation, CLIP, mask pooling, semantic activation map, SAM  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/mask-adapter_the_devil_is_in_the_masks_for_open-vocabulary_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/mask-adapter_the_devil_is_in_the_masks_for_open-vocabulary_segmentation/)  
 
 ## TL;DR
 

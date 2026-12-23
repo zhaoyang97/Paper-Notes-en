@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fbd50b765f21f023
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/fape-ir_frequency-aware_planning_and_execution_framework_for_all-in-one_image_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/fape-ir_frequency-aware_planning_and_execution_framework_for_all-in-one_image_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAPE-IR: Frequency-Aware Planning and Execution Framework for All-in-One Image Restoration
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fbd50b765f21f023
 **Code**: https://github.com/Programmergg/FAPE-IR  
 **Area**: Image Restoration / All-in-One Image Restoration  
 **Keywords**: All-in-One Image Restoration, Frequency-Aware, MLLM Planner, LoRA-MoE, Diffusion Model  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/fape-ir_frequency-aware_planning_and_execution_framework_for_all-in-one_image_re/](https://en.papernotes.org/CVPR2026/image_restoration/fape-ir_frequency-aware_planning_and_execution_framework_for_all-in-one_image_re/)  
 
 ## TL;DR
 FAPE-IR utilizes a frozen multimodal large language model (Qwen2.5-VL) as a "planner" to interpret degraded images and generate frequency-aware restoration plans. An execution stage utilizing a LoRA-MoE within a diffusion framework dynamically schedules high- and low-frequency experts based on these plans. Combined with adversarial training and frequency regularization, the method achieves SOTA performance across seven restoration tasks and exhibits strong zero-shot generalization to unseen composite degradations.

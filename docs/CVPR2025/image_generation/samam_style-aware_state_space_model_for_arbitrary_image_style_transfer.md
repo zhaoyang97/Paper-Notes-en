@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d7861a3a5e941a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/samam_style-aware_state_space_model_for_arbitrary_image_style_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/samam_style-aware_state_space_model_for_arbitrary_image_style_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # SaMam: Style-aware State Space Model for Arbitrary Image Style Transfer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15934](https://arxiv.org/abs/2503.15934)  
 **Code**: None  
 **Area**: Image Generation / Style Transfer  
-**Keywords**: Style Transfer, State Space Model, Mamba, Global Receptive Field, Efficient Inference
+**Keywords**: Style Transfer, State Space Model, Mamba, Global Receptive Field, Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/samam_style-aware_state_space_model_for_arbitrary_image_style_transfer/](https://en.papernotes.org/CVPR2025/image_generation/samam_style-aware_state_space_model_for_arbitrary_image_style_transfer/)  
 
 ## TL;DR
 

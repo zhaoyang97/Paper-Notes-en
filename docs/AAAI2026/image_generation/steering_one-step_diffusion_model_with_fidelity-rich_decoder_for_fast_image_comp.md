@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae8e8a4bc823e963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/steering_one-step_diffusion_model_with_fidelity-rich_decoder_for_fast_image_comp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/steering_one-step_diffusion_model_with_fidelity-rich_decoder_for_fast_image_comp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering One-Step Diffusion Model with Fidelity-Rich Decoder for Fast Image Compression
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04979](https://arxiv.org/abs/2508.04979)  
 **Code**: [https://github.com/zhengchen1999/SODEC](https://github.com/zhengchen1999/SODEC)  
 **Area**: Image Generation
-**Keywords**: Image Compression, Diffusion Model, One-Step Decoding, Fidelity Guidance, Rate Annealing
+**Keywords**: Image Compression, Diffusion Model, One-Step Decoding, Fidelity Guidance, Rate Annealing  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/steering_one-step_diffusion_model_with_fidelity-rich_decoder_for_fast_image_comp/](https://en.papernotes.org/AAAI2026/image_generation/steering_one-step_diffusion_model_with_fidelity-rich_decoder_for_fast_image_comp/)  
 
 ## TL;DR
 

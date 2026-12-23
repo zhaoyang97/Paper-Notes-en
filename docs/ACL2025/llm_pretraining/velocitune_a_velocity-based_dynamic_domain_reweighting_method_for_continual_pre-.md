@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 959185df609a702a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/velocitune_a_velocity-based_dynamic_domain_reweighting_method_for_continual_pre-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/velocitune_a_velocity-based_dynamic_domain_reweighting_method_for_continual_pre-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Velocitune: A Velocity-based Dynamic Domain Reweighting Method for Continual Pre-training
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.14318](https://arxiv.org/abs/2411.14318)  
 **Code**: None  
 **Area**: NLP / Pre-training  
-**Keywords**: Continual Pre-training, Domain Reweighting, Learning Velocity, Scaling Law, Data Mixing
+**Keywords**: Continual Pre-training, Domain Reweighting, Learning Velocity, Scaling Law, Data Mixing  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/velocitune_a_velocity-based_dynamic_domain_reweighting_method_for_continual_pre-/](https://en.papernotes.org/ACL2025/llm_pretraining/velocitune_a_velocity-based_dynamic_domain_reweighting_method_for_continual_pre-/)  
 
 ## TL;DR
 

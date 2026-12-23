@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ee7556b869a68f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Branch, or Layer? Zeroth-Order Optimization for Continual Learning of Vision-Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.12409](https://arxiv.org/abs/2506.12409)  
 **Code**: N/A  
 **Area**: Multimodal VLM
-**Keywords**: Zeroth-order optimization, continual learning, CLIP, parameter-efficient fine-tuning, modality-aware optimization
+**Keywords**: Zeroth-order optimization, continual learning, CLIP, parameter-efficient fine-tuning, modality-aware optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/](https://en.papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/)  
 
 ## TL;DR
 This paper systematically investigates the application of zeroth-order (ZO) optimization in PEFT-based vision-language continual learning (VLCL). It finds that naively replacing first-order (FO) optimization with ZO causes training instability, and proposes a progressive ZO-FO hybrid strategy ranging from branch-wise to layer-wise granularity. Building on the theoretical finding that visual modality exhibits larger gradient variance, the paper further proposes MoZO (gradient sign normalization + visual perturbation constraint), achieving state-of-the-art performance across four benchmarks.

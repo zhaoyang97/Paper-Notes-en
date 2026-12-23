@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d1d6d5e9f120642
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gated Tree Cross-Attention for Checkpoint-Compatible Syntax Injection in Decoder-Only LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.15846](https://arxiv.org/abs/2602.15846)  
 **Code**: <https://github.com/Pineandgrass/GatedTreeCrossAttention>  
 **Area**: LLM Architecture / Syntax Injection / Checkpoint-compatible  
-**Keywords**: GTCA, syntax injection, checkpoint-compatible, constituency chunk memory, token update mask
+**Keywords**: GTCA, syntax injection, checkpoint-compatible, constituency chunk memory, token update mask  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/](https://en.papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/)  
 
 ## TL;DR
 The authors attach a Gated Tree Cross-Attention side branch to frozen decoder-only LLMs (Qwen-2.5-7B, Llama-3-8B). An offline Berkeley parser pre-calculates constituency trees, which are indexed into chunk memory by height. Token hidden states retrieve residual updates from this memory via head-wise gated cross-attention, combined with a token update mask and three-stage training to prevent interference. BLiMP accuracy improves from 78.58/79.95 to 83.12/84.61, while performance on MCQA, HellaSwag, and WinoGrande remains stable.

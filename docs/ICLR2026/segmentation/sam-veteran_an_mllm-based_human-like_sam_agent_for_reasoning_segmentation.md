@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c158cf41b63de2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/sam-veteran_an_mllm-based_human-like_sam_agent_for_reasoning_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/sam-veteran_an_mllm-based_human-like_sam_agent_for_reasoning_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM-Veteran: An MLLM-based Human-like SAM Agent for Reasoning Segmentation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oN55r8iJJW](https://openreview.net/forum?id=oN55r8iJJW)  
 **Code**: None  
 **Area**: Multimodal VLM / Reasoning Segmentation / Reinforcement Learning  
-**Keywords**: Reasoning Segmentation, SAM, MLLM, GRPO, Interactive Segmentation
+**Keywords**: Reasoning Segmentation, SAM, MLLM, GRPO, Interactive Segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/sam-veteran_an_mllm-based_human-like_sam_agent_for_reasoning_segmentation/](https://en.papernotes.org/ICLR2026/segmentation/sam-veteran_an_mllm-based_human-like_sam_agent_for_reasoning_segmentation/)  
 
 ## TL;DR
 SAM-Veteran trains an MLLM to become a "seasoned SAM user" by imitating a human-like interactive segmentation workflow: "generating initial boxes $\rightarrow$ observing SAM masks for iterative refinement via points $\rightarrow$ adaptive termination." This behavior is learned through a multi-task reinforcement learning framework based on GRPO, achieving new SOTA on both in-distribution and out-of-distribution reasoning segmentation benchmarks.

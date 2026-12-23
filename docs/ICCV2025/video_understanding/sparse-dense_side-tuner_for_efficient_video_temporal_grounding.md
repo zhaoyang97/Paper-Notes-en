@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a71081c78a9349a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/sparse-dense_side-tuner_for_efficient_video_temporal_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/sparse-dense_side-tuner_for_efficient_video_temporal_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse-Dense Side-Tuner for Efficient Video Temporal Grounding
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07744](https://arxiv.org/abs/2507.07744)  
 **Code**: [GitHub](https://github.com/davidpujol/SDST)  
 **Area**: Video Understanding
-**Keywords**: Video Temporal Grounding, Side-Tuning, Parameter-Efficient Fine-Tuning, Deformable Attention, InternVideo2
+**Keywords**: Video Temporal Grounding, Side-Tuning, Parameter-Efficient Fine-Tuning, Deformable Attention, InternVideo2  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/sparse-dense_side-tuner_for_efficient_video_temporal_grounding/](https://en.papernotes.org/ICCV2025/video_understanding/sparse-dense_side-tuner_for_efficient_video_temporal_grounding/)  
 
 ## TL;DR
 

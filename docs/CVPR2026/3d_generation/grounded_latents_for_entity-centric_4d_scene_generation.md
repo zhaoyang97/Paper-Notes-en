@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a4ac38ac53b8877
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounded Latents for Entity-Centric 4D Scene Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_Grounded_Latents_for_Entity-Centric_4D_Scene_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D Scene Generation, Grounded Latent Representation, Semantic Occupancy, Diffusion Models, Entity-Centric Modeling
+**Keywords**: 4D Scene Generation, Grounded Latent Representation, Semantic Occupancy, Diffusion Models, Entity-Centric Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/](https://en.papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/)  
 
 ## TL;DR
 LatentWorld replaces driving scenes from "dense voxel volumes" to "sparse grounded 3D latent point sets with (X,Y,Z) coordinates and semantic categories." It uses layout diffusion + feature diffusion to generate editable 3D scenes, and then drives these persistent latent points across time using motion diffusion. This achieves SOTA 4D occupancy generation quality on CarlaSC and Waymo, significantly reducing merging, flickering, and splitting artifacts of foreground objects.

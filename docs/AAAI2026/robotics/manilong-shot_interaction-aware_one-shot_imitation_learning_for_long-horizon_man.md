@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df0ce00e4a31e38f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/manilong-shot_interaction-aware_one-shot_imitation_learning_for_long-horizon_man/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/manilong-shot_interaction-aware_one-shot_imitation_learning_for_long-horizon_man/) for clean math rendering, diagrams, and cross-venue search.
+
 # ManiLong-Shot: Interaction-Aware One-Shot Imitation Learning for Long-Horizon Manipulation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.16302](https://arxiv.org/abs/2512.16302)  
 **Code**: [Website](https://sites.google.com/view/manilong-shot)  
 **Area**: Reinforcement Learning
-**Keywords**: One-shot imitation learning, long-horizon manipulation, interaction-awareness, invariant regions, task decomposition
+**Keywords**: One-shot imitation learning, long-horizon manipulation, interaction-awareness, invariant regions, task decomposition  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/manilong-shot_interaction-aware_one-shot_imitation_learning_for_long-horizon_man/](https://en.papernotes.org/AAAI2026/robotics/manilong-shot_interaction-aware_one-shot_imitation_learning_for_long-horizon_man/)  
 
 ## TL;DR
 

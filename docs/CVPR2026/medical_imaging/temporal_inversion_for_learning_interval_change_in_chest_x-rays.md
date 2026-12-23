@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1820bf883961bef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Inversion for Learning Interval Change in Chest X-Rays
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ko_Temporal_Inversion_for_Learning_Interval_Change_in_Chest_X-Rays_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: Chest X-ray, Temporal change, Vision-Language Pre-training, Temporal Inversion, Directional Consistency
+**Keywords**: Chest X-ray, Temporal change, Vision-Language Pre-training, Temporal Inversion, Directional Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/](https://en.papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/)  
 
 ## TL;DR
 TILA utilizes "swapping the order of paired chest X-rays (temporal inversion)" as a supervisory signal. By incorporating inversion-aware objectives during pre-training, fine-tuning, and inference, it enables existing temporal vision-language models to genuinely distinguish whether lesions are "improving or worsening," rather than merely identifying their presence.

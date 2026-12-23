@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96dc29a55a813c7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/) for clean math rendering, diagrams, and cross-venue search.
+
 # River-LLM: Large Language Model Seamless Exit Based on KV Share
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18396](https://arxiv.org/abs/2604.18396)  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: Early Exit, KV Cache, Dynamic Inference, Model Acceleration, Quantization
+**Keywords**: Early Exit, KV Cache, Dynamic Inference, Model Acceleration, Quantization  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/](https://en.papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/)  
 
 ## TL;DR
 This paper proposes River-LLM, a training-free framework that solves the missing KV Cache issue in Early Exit for decoder-only architectures by constructing lightweight KV-shared exit channels (Exit River). It utilizes state transition similarity to guide exit decisions, achieving 1.71×-2.16× wall-clock inference speedup while maintaining near-lossless generation quality.

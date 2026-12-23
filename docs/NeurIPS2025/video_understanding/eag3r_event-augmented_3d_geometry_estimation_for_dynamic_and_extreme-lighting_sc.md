@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e306173d4edc30f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/eag3r_event-augmented_3d_geometry_estimation_for_dynamic_and_extreme-lighting_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/eag3r_event-augmented_3d_geometry_estimation_for_dynamic_and_extreme-lighting_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # EAG3R: Event-Augmented 3D Geometry Estimation for Dynamic and Extreme-Lighting Scenes
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2512.00771](https://arxiv.org/abs/2512.00771)  
 **Code**: To be confirmed  
 **Area**: 3D Vision
-**Keywords**: Event camera, 3D geometry estimation, low-light, point map reconstruction, dynamic scene reconstruction
+**Keywords**: Event camera, 3D geometry estimation, low-light, point map reconstruction, dynamic scene reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/eag3r_event-augmented_3d_geometry_estimation_for_dynamic_and_extreme-lighting_sc/](https://en.papernotes.org/NeurIPS2025/video_understanding/eag3r_event-augmented_3d_geometry_estimation_for_dynamic_and_extreme-lighting_sc/)  
 
 ## TL;DR
 

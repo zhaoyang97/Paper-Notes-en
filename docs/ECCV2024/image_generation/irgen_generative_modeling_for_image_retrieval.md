@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20f86e7d1319a052
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # IRGen: Generative Modeling for Image Retrieval
 
 **Conference**: ECCV 2024  
 **arXiv**: [2303.10126](https://arxiv.org/abs/2303.10126)  
 **Code**: [GitHub](https://github.com/yakt00/IRGen)  
 **Area**: Image Generation  
-**Keywords**: Image Retrieval, Autoregressive Models, Generative Retrieval, Semantic Tokenizer, Sequence-to-Sequence
+**Keywords**: Image Retrieval, Autoregressive Models, Generative Retrieval, Semantic Tokenizer, Sequence-to-Sequence  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/](https://en.papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/)  
 
 ## TL;DR
 

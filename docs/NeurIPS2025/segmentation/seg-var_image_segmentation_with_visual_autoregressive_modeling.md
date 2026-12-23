@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e3246604a8793cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/seg-var_image_segmentation_with_visual_autoregressive_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/seg-var_image_segmentation_with_visual_autoregressive_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seg-VAR: Image Segmentation with Visual Autoregressive Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.12594](https://arxiv.org/abs/2511.12594)  
 **Code**: [GitHub](https://github.com/rkzheng99/Seg-VAR)  
 **Area**: Image Segmentation
-**Keywords**: Visual Autoregressive Modeling, Universal Image Segmentation, Seglat, Spatial-Aware Color Mapping, Generative Segmentation
+**Keywords**: Visual Autoregressive Modeling, Universal Image Segmentation, Seglat, Spatial-Aware Color Mapping, Generative Segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/seg-var_image_segmentation_with_visual_autoregressive_modeling/](https://en.papernotes.org/NeurIPS2025/segmentation/seg-var_image_segmentation_with_visual_autoregressive_modeling/)  
 
 ## TL;DR
 

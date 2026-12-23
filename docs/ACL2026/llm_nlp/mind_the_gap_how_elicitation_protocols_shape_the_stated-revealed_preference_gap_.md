@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d68f3e5885a12c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/mind_the_gap_how_elicitation_protocols_shape_the_stated-revealed_preference_gap_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/mind_the_gap_how_elicitation_protocols_shape_the_stated-revealed_preference_gap_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: How Elicitation Protocols Shape the Stated-Revealed Preference Gap in Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.21975](https://arxiv.org/abs/2601.21975)  
 **Code**: https://github.com/SPAR-SvR/Mind-the-Gap (Available)  
 **Area**: LLM Evaluation / AI Alignment / Preference Modeling  
-**Keywords**: stated-revealed preference, value alignment, elicitation protocol, neutrality, abstention
+**Keywords**: stated-revealed preference, value alignment, elicitation protocol, neutrality, abstention  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/mind_the_gap_how_elicitation_protocols_shape_the_stated-revealed_preference_gap_/](https://en.papernotes.org/ACL2026/llm_nlp/mind_the_gap_how_elicitation_protocols_shape_the_stated-revealed_preference_gap_/)  
 
 ## TL;DR
 The authors upgrade forced-choice to expanded-choice (allowing "Equal Preference" and "Depends" as neutral options) within the LitmusValues / AIRiskDilemmas framework. Systematically evaluating 24 LLMs, they find that allowing neutrality on the stated side significantly increases the SvR Spearman correlation $\rho$ from ~0.2 to ~0.7 (by filtering out weak signals where models lack an inherent stance). Conversely, allowing neutrality on the revealed side collapses $\rho$ toward zero or even negative values (as many models select "Depends/Equal" almost exclusively in contextualized scenarios). They also verify that system prompt steering based on stated ranking is generally unreliable for a large set of 16 values. The conclusion is that the **SvR gap depends heavily on the elicitation protocol, and preference evaluation must explicitly model the state of "having no opinion."**

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c2dc02953984654
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # APEX-MEM: Agentic Semi-Structured Memory with Temporal Reasoning for Long-Term Conversational AI
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14362](https://arxiv.org/abs/2604.14362)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Property Graph, Append-Only Storage, Temporal Reasoning, ReAct Agent, GraphSQL
+**Keywords**: Property Graph, Append-Only Storage, Temporal Reasoning, ReAct Agent, GraphSQL  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/](https://en.papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/)  
 
 ## TL;DR
 The proposed system constructs long-term conversational memory using a trio of "domain-agnostic ontology-supported property graphs + append-only event storage + ReAct multi-tool retrieval agents." By never overwriting during construction and resolving temporal conflicts only at retrieval, it achieves 88.88% on LOCOMO (3.5% higher than MIRIX) and 86.2% on LongMemEval (13.7% higher than the strongest RAG baseline).

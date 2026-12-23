@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85658001cafdd734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/imhead_a_large-scale_implicit_morphable_model_for_localized_head_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/imhead_a_large-scale_implicit_morphable_model_for_localized_head_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImHead: A Large-scale Implicit Morphable Model for Localized Head Modeling
 
 **Conference**: ICCV 2025  
 **arXiv**: [2510.10793](https://arxiv.org/abs/2510.10793)  
 **Code**: [Project Page](https://rolpotamias.github.io/imHead/)  
 **Area**: Human Understanding  
-**Keywords**: 3D morphable model, implicit function, head modeling, local editing, large-scale dataset
+**Keywords**: 3D morphable model, implicit function, head modeling, local editing, large-scale dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/imhead_a_large-scale_implicit_morphable_model_for_localized_head_modeling/](https://en.papernotes.org/ICCV2025/human_understanding/imhead_a_large-scale_implicit_morphable_model_for_localized_head_modeling/)  
 
 ## TL;DR
 

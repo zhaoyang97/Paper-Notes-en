@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3f07d4aabbea4f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Multimodal LLM Safety via Video-Driven Prompting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Breaking_Multimodal_LLM_Safety_via_Video_Driven_Prompting_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / AI Safety  
-**Keywords**: MLLM Jailbreaking, Video Modality, Typographic Attack, Bipartite Graph Matching, AI Safety
+**Keywords**: MLLM Jailbreaking, Video Modality, Typographic Attack, Bipartite Graph Matching, AI Safety  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/](https://en.papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/)  
 
 ## TL;DR
 This paper reveals that the video modality is more susceptible to jailbreaking than the image modality. It proposes SPTV: weaving harmful typographic images into a video that is "proximal to safe data in representation space and sufficiently diverse across frames" via bipartite graph matching. SPTV achieves SOTA jailbreak success rates (average 36.4%) across 16 safety policies and 5 open/closed-source MLLMs, while providing an effective Video-aware System Prompt (VSP) defense.

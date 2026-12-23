@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a99201a742a90c1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe In-Context Reinforcement Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: a99201a742a90c1b
 **Code**: Not yet released  
 **Area**: Reinforcement Learning / Safe RL / In-context Learning  
 **Keywords**: Safe RL, In-context RL, CMDP, exact penalty, cost-to-go  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/)  
 
 ## TL;DR
 This paper introduces safety constraints to in-context reinforcement learning (ICRL) for the first time, proposing SCARED. During pre-training, it utilizes an **exact-penalty Lagrangian with a single multiplier and a hinge function** to enable a Transformer policy to adapt to CMDPs at test-time **without any parameter updates**. By conditioning on cost-to-go context, the policy achieves monotonically increasing rewards and decreasing costs on OOD Grid / MuJoCo / Velocity benchmarks, allowing smooth switching between conservative and aggressive behaviors based on a user-provided budget $\delta$.

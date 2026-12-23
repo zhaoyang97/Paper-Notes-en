@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9934772208eba0f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/) for clean math rendering, diagrams, and cross-venue search.
+
 # AR-1-to-3: Single Image to Consistent 3D Object Generation via Next-View Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12929](https://arxiv.org/abs/2503.12929)  
 **Code**: Available (project page on arXiv)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Single-image 3D generation, autoregressive multi-view synthesis, diffusion models, next-view prediction, multi-view consistency
+**Keywords**: Single-image 3D generation, autoregressive multi-view synthesis, diffusion models, next-view prediction, multi-view consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/](https://en.papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/)  
 
 ## TL;DR
 This paper proposes AR-1-to-3, an autoregressive next-view prediction framework built upon diffusion models. By adopting a progressive "near-to-far" generation strategy, combined with two conditioning mechanisms—Stacked-LE (Stacked Local-feature Encoding) and LSTM-GE (LSTM-based Global-feature Encoding)—the method significantly improves multi-view consistency in single-image-to-multi-view generation. On the GSO dataset, it achieves a PSNR of 13.18 (a 23.5% improvement over InstantMesh's 10.67) and reduces Chamfer Distance to 0.063 (compared to 0.117 for InstantMesh).

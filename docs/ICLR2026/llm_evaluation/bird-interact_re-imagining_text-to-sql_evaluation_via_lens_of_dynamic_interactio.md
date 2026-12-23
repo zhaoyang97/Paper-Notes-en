@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4a4edecaf5b91b5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/) for clean math rendering, diagrams, and cross-venue search.
+
 # BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 4a4edecaf5b91b5a
 **Paper**: [Project Page](https://bird-interact.github.io) (BIRD Team)  
 **Code**: https://bird-interact.github.io (Available)  
 **Area**: LLM Evaluation / Benchmark / Text-to-SQL  
-**Keywords**: text-to-SQL, interactive evaluation, benchmark, user simulator, test-time scaling
+**Keywords**: text-to-SQL, interactive evaluation, benchmark, user simulator, test-time scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/](https://en.papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/)  
 
 ## TL;DR
 BIRD-INTERACT transforms single-turn text-to-SQL evaluation into a dynamic interactive environment featuring a user simulator, knowledge base management, and test case execution. It covers full CRUD operations and intentionally injects ambiguity to evaluate LLM interaction capabilities via two settings: c-Interact (protocol-guided) and a-Interact (autonomous agent). Even the strongest model, GPT-5, achieved only 8.67% (c) / 17.00% (a) on the 600-question full set, exposing a significant gap where current models can write SQL but struggle to clarify tasks through interaction.

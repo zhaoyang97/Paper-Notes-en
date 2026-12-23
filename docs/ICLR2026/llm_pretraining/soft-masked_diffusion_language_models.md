@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91a4065dad82714c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft-Masked Diffusion Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gba02UMvrG](https://openreview.net/forum?id=Gba02UMvrG)  
 **Code**: https://github.com/IBM/soft-masked-diffusion-language-models  
 **Area**: Diffusion Models / LLM Pre-training  
-**Keywords**: Masked Diffusion Language Models, Soft-masking, Continuous Feedback, Self-correcting Decoding, Code Generation
+**Keywords**: Masked Diffusion Language Models, Soft-masking, Continuous Feedback, Self-correcting Decoding, Code Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/](https://en.papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/)  
 
 ## TL;DR
 Addressing the issue where binary "keep mask or replace with prediction" decisions in Masked Diffusion Language Models (MDLM) discard valuable predictive information, this paper proposes **soft-masking (SM)**. By representing retained `[MASK]` positions as a confidence-weighted convex combination of the `[MASK]` embedding and top-k predictions from the previous step, information is propagated across steps. With only 3 additional trainable parameters, this method consistently improves perplexity, MAUVE, and code generation accuracy across training from scratch, continued pre-training, and Dream-7B fine-tuning, with significant gains in low-compute (fewer decoding steps / high-throughput) scenarios.

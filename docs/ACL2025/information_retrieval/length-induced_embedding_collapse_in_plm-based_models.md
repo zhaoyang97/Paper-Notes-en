@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9913edc2e383d3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Length-Induced Embedding Collapse in PLM-based Models
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2410.24200](https://arxiv.org/abs/2410.24200)  
 **Code**: [GitHub](https://github.com/Yuqi-Zhou/Length_Collapse)  
 **Area**: Other  
-**Keywords**: text embedding, length collapse, self-attention, low-pass filter, temperature scaling
+**Keywords**: text embedding, length collapse, self-attention, low-pass filter, temperature scaling  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/](https://en.papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/)  
 
 ## TL;DR
 Identifies and rigorously proves the "length collapse" phenomenon in PLM-based text embedding models—where long-text embeddings tend to cluster together because self-attention acts as a low-pass filter whose filtering effect intensifies as text length increases, over-suppressing high-frequency information. Proposes the TempScale method to mitigate the distributional discrepancy between short and long text embeddings by scaling down the attention temperature, improving MTEB by 0.94% and LongEmbed by 1.10%.

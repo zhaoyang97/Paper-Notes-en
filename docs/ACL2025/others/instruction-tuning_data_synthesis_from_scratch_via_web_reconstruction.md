@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e082db070bd2cdce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/instruction-tuning_data_synthesis_from_scratch_via_web_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/instruction-tuning_data_synthesis_from_scratch_via_web_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruction-Tuning Data Synthesis from Scratch via Web Reconstruction
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.15573](https://arxiv.org/abs/2504.15573)  
 **Code**: [GitHub](https://github.com/YJiangcm/WebR)  
 **Area**: Others  
-**Keywords**: Instruction tuning, Data synthesis, Web reconstruction, Dual-perspective paradigm, Fully automated
+**Keywords**: Instruction tuning, Data synthesis, Web reconstruction, Dual-perspective paradigm, Fully automated  
+**Web**: [https://en.papernotes.org/ACL2025/others/instruction-tuning_data_synthesis_from_scratch_via_web_reconstruction/](https://en.papernotes.org/ACL2025/others/instruction-tuning_data_synthesis_from_scratch_via_web_reconstruction/)  
 
 ## TL;DR
 

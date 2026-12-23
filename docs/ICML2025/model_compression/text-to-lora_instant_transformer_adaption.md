@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5831d0aad6d662ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-to-LoRA: Instant Transformer Adaption
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.06105](https://arxiv.org/abs/2506.06105)  
 **Code**: [https://github.com/SakanaAI/text-to-lora](https://github.com/SakanaAI/text-to-lora)  
 **Area**: Model Compression / Efficient LLM Adaptation  
-**Keywords**: Hypernetworks, LoRA Generation, Text-driven Adaptation, Zero-shot Generalization, Task Description
+**Keywords**: Hypernetworks, LoRA Generation, Text-driven Adaptation, Zero-shot Generalization, Task Description  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/](https://en.papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/)  
 
 ## TL;DR
 Text-to-LoRA (T2L) trains a hypernetwork to generate task-specific LoRA adapters for LLMs in a single forward pass using only natural language task descriptions. It matches the performance of specialized fine-tuned LoRAs on 9 training tasks and generalizes zero-shot to unseen tasks, enabling language-driven instant model adaptation.

@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 1fe07d508c7fcafe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Videoshop: Localized Semantic Video Editing with Noise-Extrapolated Diffusion Inversion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14617](https://arxiv.org/abs/2403.14617)  
-**Area**: Video Generation
+**Area**: Video Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/](https://en.papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/)  
 
 ## TL;DR
 

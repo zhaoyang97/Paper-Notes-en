@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8d173533657f204
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/tagsplat_topology-aware_gaussian_splatting_for_dynamic_mesh_modeling_and_trackin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/tagsplat_topology-aware_gaussian_splatting_for_dynamic_mesh_modeling_and_trackin/) for clean math rendering, diagrams, and cross-venue search.
+
 # TagSplat: Topology-Aware Gaussian Splatting for Dynamic Mesh Modeling and Tracking
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.01329](https://arxiv.org/abs/2512.01329)  
 **Code**: [Project Page](https://haza628.github.io/tagSplat/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Topological Consistency, Dynamic Mesh Reconstruction, 3D Keypoint Tracking, Manifold Preservation
+**Keywords**: Gaussian Splatting, Topological Consistency, Dynamic Mesh Reconstruction, 3D Keypoint Tracking, Manifold Preservation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/tagsplat_topology-aware_gaussian_splatting_for_dynamic_mesh_modeling_and_trackin/](https://en.papernotes.org/CVPR2026/3d_reconstruction/tagsplat_topology-aware_gaussian_splatting_for_dynamic_mesh_modeling_and_trackin/)  
 
 ## TL;DR
 

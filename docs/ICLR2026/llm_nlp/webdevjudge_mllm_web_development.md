@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7aa4c60377ccfce1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/webdevjudge_mllm_web_development/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/webdevjudge_mllm_web_development/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebDevJudge: Evaluating (M)LLMs as Critiques for Web Development Quality
 
 **Conference**: ICLR 2026
 **arXiv**: [2510.18560](https://arxiv.org/abs/2510.18560)
 **Code**: [github.com/lcy2723/WebDevJudge](https://github.com/lcy2723/WebDevJudge)
 **Area**: LLM/NLP
-**Keywords**: LLM-as-a-judge, meta-evaluation, web development, pairwise comparison, agentic workflow
+**Keywords**: LLM-as-a-judge, meta-evaluation, web development, pairwise comparison, agentic workflow  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/webdevjudge_mllm_web_development/](https://en.papernotes.org/ICLR2026/llm_nlp/webdevjudge_mllm_web_development/)  
 
 ## TL;DR
 

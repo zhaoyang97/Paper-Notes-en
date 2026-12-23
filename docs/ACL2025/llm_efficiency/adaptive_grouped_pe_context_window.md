@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a5dcc2edfdab6e53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/adaptive_grouped_pe_context_window/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/adaptive_grouped_pe_context_window/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaMPE: Length-aware Multi-grained Positional Encoding for Adaptive Long-context Scaling Without Training
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: a5dcc2edfdab6e53
 **Code**: [https://github.com/scar-on/LaMPE](https://github.com/scar-on/LaMPE)  
 **Authors**: Sikui Zhang, Guangze Gao, Ziyun Gan, Chunfeng Yuan, Zefeng Lin, Houwen Peng, Bing Li, Weiming Hu  
 **Area**: LLM / NLP — Long-context Modeling, Positional Encoding  
-**Keywords**: Positional Encoding, RoPE, Context Window Extension, training-free, Length Extrapolation, Multi-grained Attention
+**Keywords**: Positional Encoding, RoPE, Context Window Extension, training-free, Length Extrapolation, Multi-grained Attention  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/adaptive_grouped_pe_context_window/](https://en.papernotes.org/ACL2025/llm_efficiency/adaptive_grouped_pe_context_window/)  
 
 ## TL;DR
 

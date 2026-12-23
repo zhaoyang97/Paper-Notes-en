@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 90f6701cf9bc1693
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/on_the_expressive_power_of_mixture-of-experts_for_structured_complex_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/on_the_expressive_power_of_mixture-of-experts_for_structured_complex_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Expressive Power of Mixture-of-Experts for Structured Complex Tasks
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24205](https://arxiv.org/abs/2505.24205)  
 **Code**: None  
 **Area**: LLM Efficiency / MoE Theory / Approximation Theory
-**Keywords**: Mixture-of-Experts, expressive power, approximation theory, compositional sparsity, curse of dimensionality, manifold, piecewise function, gating mechanism
+**Keywords**: Mixture-of-Experts, expressive power, approximation theory, compositional sparsity, curse of dimensionality, manifold, piecewise function, gating mechanism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/on_the_expressive_power_of_mixture-of-experts_for_structured_complex_tasks/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/on_the_expressive_power_of_mixture-of-experts_for_structured_complex_tasks/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6898fca0fb72c0d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/probabilistic_prompt_distribution_learning_for_animal_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/probabilistic_prompt_distribution_learning_for_animal_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Prompt Distribution Learning for Animal Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16120](https://arxiv.org/abs/2503.16120)  
 **Code**: [GitHub](https://github.com/Raojiyong/PPAP)  
 **Area**: Human/Animal Understanding  
-**Keywords**: Animal Pose Estimation, Probabilistic Prompt Learning, Multimodal Fusion, Cross-species Generalization, CLIP
+**Keywords**: Animal Pose Estimation, Probabilistic Prompt Learning, Multimodal Fusion, Cross-species Generalization, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/probabilistic_prompt_distribution_learning_for_animal_pose_estimation/](https://en.papernotes.org/CVPR2025/human_understanding/probabilistic_prompt_distribution_learning_for_animal_pose_estimation/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e07476b9701ae2a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/critic-cot_boosting_the_reasoning_abilities_of_large_language_model_via_chain-of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/critic-cot_boosting_the_reasoning_abilities_of_large_language_model_via_chain-of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critic-CoT: Boosting the Reasoning Abilities of Large Language Model via Chain-of-Thoughts Critic
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2408.16326](https://arxiv.org/abs/2408.16326)  
 **Code**: [GitHub](https://github.com/AlignRM/Critic-CoT)  
 **Area**: LLM Reasoning  
-**Keywords**: Self-Critic, Chain-of-Thought, Step-by-Step Reasoning Critic, Weakly Supervised Data Construction, Iterative Refinement, System-2 Thinking
+**Keywords**: Self-Critic, Chain-of-Thought, Step-by-Step Reasoning Critic, Weakly Supervised Data Construction, Iterative Refinement, System-2 Thinking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/critic-cot_boosting_the_reasoning_abilities_of_large_language_model_via_chain-of/](https://en.papernotes.org/ACL2025/llm_reasoning/critic-cot_boosting_the_reasoning_abilities_of_large_language_model_via_chain-of/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1d4a4233c2fe34b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Readout Representation: Redefining Neural Codes by Input Recovery
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 1d4a4233c2fe34b8
 **Code**: Available (supplementary material)  
 **Area**: Computational Neuroscience / Neural Representation  
 **Keywords**: Neural Coding, Readout Representation, Feature Inversion, Representation Redundancy, Computational Neuroscience  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/](https://en.papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/)  
 
 ## TL;DR
 This paper proposes defining neural representations based on "what can be read out from neural features" rather than "what input causally produced the feature." Through perturbed feature inversion experiments in vision and language models, it demonstrates that a single input often corresponds to a broad recoverable region in the feature space, and the representation size serves as a metric for redundancy, robustness, and single-sample representability.

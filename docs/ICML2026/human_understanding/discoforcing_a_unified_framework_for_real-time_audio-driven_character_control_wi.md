@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22c5777bd637ff94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiscoForcing: A Unified Framework for Real-Time Audio-Driven Character Control with Diffusion Forcing
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28491](https://arxiv.org/abs/2605.28491)  
 **Code**: https://discoforcing.github.io/ (Available)  
 **Area**: Human Understanding / Music-driven Motion Generation / Streaming Diffusion  
-**Keywords**: Audio-driven character control, Diffusion Forcing, Streaming generation, VQ-PAE, Temporal Guidance
+**Keywords**: Audio-driven character control, Diffusion Forcing, Streaming generation, VQ-PAE, Temporal Guidance  
+**Web**: [https://en.papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/](https://en.papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/)  
 
 ## TL;DR
 DiscoForcing reformulates the "music $\to$ full-body dance" offline generation problem into a strictly causal, bounded-latency streaming task. It utilizes a VQ-PAE causal music encoder, latent-space Diffusion Forcing, hybrid temporal noise scheduling, and Temporal Guidance sampling to translate music streams into 30 FPS full-body motions that directly drive Unity avatars and Unitree G1 humanoid robots in real-time.

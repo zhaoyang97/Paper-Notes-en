@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07a6adc9e7527dd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/dynamic_neural_radiance_field_from_defocused_monocular_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/dynamic_neural_radiance_field_from_defocused_monocular_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Neural Radiance Field from Defocused Monocular Video
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05586](https://arxiv.org/abs/2407.05586)  
 **Code**: [Yes](https://github.com/xianrui-luo/D2RF)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic NeRF, Defocus Blur, Depth of Field Rendering, Volume Rendering, Novel View Synthesis
+**Keywords**: Dynamic NeRF, Defocus Blur, Depth of Field Rendering, Volume Rendering, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/dynamic_neural_radiance_field_from_defocused_monocular_video/](https://en.papernotes.org/ECCV2024/3d_reconstruction/dynamic_neural_radiance_field_from_defocused_monocular_video/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9117125f17b45ccb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIGFace: Virtual Identity Generation for Privacy-Free Face Recognition Dataset
 
 **Conference**: ICCV 2025
 **arXiv**: [2403.08277](https://arxiv.org/abs/2403.08277)  
 **Code**: [GitHub](https://github.com/kim1102/VIGFace)  
 **Area**: Diffusion Models / Face Recognition
-**Keywords**: Virtual Identity Generation, Privacy Safety, Synthetic Face Dataset, Diffusion Model, Face Recognition
+**Keywords**: Virtual Identity Generation, Privacy Safety, Synthetic Face Dataset, Diffusion Model, Face Recognition  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/](https://en.papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/)  
 
 ## TL;DR
 

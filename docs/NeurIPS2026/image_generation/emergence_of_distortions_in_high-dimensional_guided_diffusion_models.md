@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: d491dfdd55140163
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergence of Distortions in High-Dimensional Guided Diffusion Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: d491dfdd55140163
 **OpenReview**: [https://openreview.net/forum?id=TxAk7QpMRk](https://openreview.net/forum?id=TxAk7QpMRk)  
 **Paper**: [https://arxiv.org/abs/2602.00716](https://arxiv.org/abs/2602.00716)  
 **Area**: Image Generation  
-**Keywords**: classifier-free guidance, generative distortions, dynamic mean-field theory, random energy model, negative guidance schedule
+**Keywords**: classifier-free guidance, generative distortions, dynamic mean-field theory, random energy model, negative guidance schedule  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/](https://en.papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/)  
 
 ## TL;DR
 Using dynamic mean-field theory and the Random Energy Model (REM) from statistical physics, this paper proves that classifier-free guidance (CFG) distortions inevitably emerge in high dimensions when the number of classes scales exponentially with dimension or is continuous, and proposes a negative-guidance window schedule that simultaneously boosts class separation and sample diversity.

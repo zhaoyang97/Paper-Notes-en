@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a06fbeb5e39e3475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/on_the_edge_of_core_non-emptiness_an_automated_reasoning_approach_to_approval-ba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/on_the_edge_of_core_non-emptiness_an_automated_reasoning_approach_to_approval-ba/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Edge of Core (Non-)Emptiness: An Automated Reasoning Approach to Approval-Based Multi-Winner Voting
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.16895](https://arxiv.org/abs/2512.16895)  
 **Code**: [GitHub](https://github.com/emanueltewolde/Core-MILP)  
 **Area**: Computational Social Choice / Automated Reasoning
-**Keywords**: Core Stability, Multi-Winner Voting, Mixed Integer Linear Programming, Automated Reasoning, Proportional Representation
+**Keywords**: Core Stability, Multi-Winner Voting, Mixed Integer Linear Programming, Automated Reasoning, Proportional Representation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/on_the_edge_of_core_non-emptiness_an_automated_reasoning_approach_to_approval-ba/](https://en.papernotes.org/AAAI2026/others/on_the_edge_of_core_non-emptiness_an_automated_reasoning_approach_to_approval-ba/)  
 
 ## TL;DR
 

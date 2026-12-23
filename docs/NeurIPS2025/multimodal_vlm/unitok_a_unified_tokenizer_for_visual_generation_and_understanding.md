@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2435500da9f5917
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unitok_a_unified_tokenizer_for_visual_generation_and_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unitok_a_unified_tokenizer_for_visual_generation_and_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniTok: A Unified Tokenizer for Visual Generation and Understanding
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.20321](https://arxiv.org/abs/2502.20321)  
 **Code**: [GitHub](https://github.com/FoundationVision/UniTok)  
 **Area**: Multimodal VLM
-**Keywords**: unified tokenizer, VQVAE, CLIP, multi-codebook quantization, visual generation and understanding
+**Keywords**: unified tokenizer, VQVAE, CLIP, multi-codebook quantization, visual generation and understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unitok_a_unified_tokenizer_for_visual_generation_and_understanding/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unitok_a_unified_tokenizer_for_visual_generation_and_understanding/)  
 
 ## TL;DR
 

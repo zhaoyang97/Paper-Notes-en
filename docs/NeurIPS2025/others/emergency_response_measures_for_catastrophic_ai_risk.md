@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9d589816b30af89d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/emergency_response_measures_for_catastrophic_ai_risk/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/emergency_response_measures_for_catastrophic_ai_risk/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergency Response Measures for Catastrophic AI Risk
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05526](https://arxiv.org/abs/2511.05526)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Catastrophic AI risk, emergency response, frontier safety policies, AI governance, dangerous capability evaluation
+**Keywords**: Catastrophic AI risk, emergency response, frontier safety policies, AI governance, dangerous capability evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/emergency_response_measures_for_catastrophic_ai_risk/](https://en.papernotes.org/NeurIPS2025/others/emergency_response_measures_for_catastrophic_ai_risk/)  
 
 ## TL;DR
 

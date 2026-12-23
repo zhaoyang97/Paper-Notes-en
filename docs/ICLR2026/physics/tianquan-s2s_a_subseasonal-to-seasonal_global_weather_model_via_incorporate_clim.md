@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 006e1a457b210bfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/) for clean math rendering, diagrams, and cross-venue search.
+
 # TianQuan-S2S: Constructing Subseasonal-to-Seasonal Global Weather Forecasting Models by Incorporating Climatology
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7Dvmq7MhwU](https://openreview.net/forum?id=7Dvmq7MhwU)  
 **Code**: https://github.com/zhangminglang42/TianQuan  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Subseasonal-to-Seasonal Forecasting, Climatological Fusion, Uncertainty Modeling, Model Collapse, ViT
+**Keywords**: Subseasonal-to-Seasonal Forecasting, Climatological Fusion, Uncertainty Modeling, Model Collapse, ViT  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/](https://en.papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/)  
 
 ## TL;DR
 TianQuan-S2S integrates "long-term climatological means" into patch embeddings via attention fusion and injects learnable Gaussian noise into each layer of a ViT. This specifically addresses the "model collapse" (increasingly blurry predictions) of data-driven models in 15–45 day subseasonal forecasting, outperforming both the numerical model ECMWF-S2S and the data-driven FuXi-S2S on the ERA5 dataset.

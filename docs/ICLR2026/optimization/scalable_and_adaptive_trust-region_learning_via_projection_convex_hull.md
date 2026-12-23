@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce682134cc6db62a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable and Adaptive Trust-Region Learning via Projection Convex Hull
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Kjcs0xJxdg](https://openreview.net/forum?id=Kjcs0xJxdg)  
 **Code**: Available (claimed by the paper)  
 **Area**: Optimization / Trust-Region Learning  
-**Keywords**: Convex hull learning, trust region, mixed-integer optimization, hyperplane budget, constrained learning
+**Keywords**: Convex hull learning, trust region, mixed-integer optimization, hyperplane budget, constrained learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/](https://en.papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/)  
 
 ## TL;DR
 This paper proposes Projection Convex Hull (PCH), which transforms the intractable MINLP of convex hull trust-region learning into a differentiable surrogate optimization with weighted projections. By iteratively learning a small number of supporting hyperplanes, it obtains polyhedral trust regions in high-dimensional data that are tight, interpretable, and directly embeddable into downstream optimization models.

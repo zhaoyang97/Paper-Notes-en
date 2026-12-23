@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9aa93e3c4ce12df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/how_hypocritical_is_your_llm_judge_listener-speaker_asymmetries_in_the_pragmatic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/how_hypocritical_is_your_llm_judge_listener-speaker_asymmetries_in_the_pragmatic/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Hypocritical Is Your LLM Judge? Listener–Speaker Asymmetries in the Pragmatic Competence of Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.15873](https://arxiv.org/abs/2604.15873)  
 **Code**: None  
 **Area**: Speech Processing / Pragmatic Evaluation  
-**Keywords**: Pragmatic competence, listener-speaker asymmetries, LLM-as-a-judge, false presuppositions, deductive reasoning
+**Keywords**: Pragmatic competence, listener-speaker asymmetries, LLM-as-a-judge, false presuppositions, deductive reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/how_hypocritical_is_your_llm_judge_listener-speaker_asymmetries_in_the_pragmatic/](https://en.papernotes.org/ACL2026/llm_evaluation/how_hypocritical_is_your_llm_judge_listener-speaker_asymmetries_in_the_pragmatic/)  
 
 ## TL;DR
 

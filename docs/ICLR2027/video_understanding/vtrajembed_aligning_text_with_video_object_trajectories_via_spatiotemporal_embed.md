@@ -14,13 +14,17 @@ content_hash: 767138835f9bec7a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/) for clean math rendering, diagrams, and cross-venue search.
+
 # VTrajEmbed: Aligning Text with Video Object Trajectories via Spatiotemporal Embeddings
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.22842](https://arxiv.org/abs/2610.22842)  
 **OpenReview**: [https://openreview.net/forum?id=7kbo1DjUvJ](https://openreview.net/forum?id=7kbo1DjUvJ)  
 **Area**: Video Understanding  
-**Keywords**: video object trajectory embedding, cross-modal retrieval, Slow-Fast encoding, mask-guided contrastive learning, fine-grained video grounding
+**Keywords**: video object trajectory embedding, cross-modal retrieval, Slow-Fast encoding, mask-guided contrastive learning, fine-grained video grounding  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/](https://en.papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/)  
 
 ## TL;DR
 VTrajEmbed introduces a multimodal embedding model that treats individual video object trajectories as the basic alignment unit, combining a Slow-Fast dual-branch spatiotemporal encoder with mask-guided bidirectional contrastive learning to outperform Qwen3-VL-Embedding-8B by 15.48 and 18.05 R@1 points on text-to-trajectory and trajectory-to-text retrieval on Text2Traj-Bench while transferring to five global video retrieval benchmarks at 49.48% average R@1.

@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 5eb79ad2939c031a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Joint Audio-Video Generation Models Understand Physics?
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07061](https://arxiv.org/abs/2605.07061)  
 **Code**: [https://github.com/ZijunCui02/AV-Phys-Bench](https://github.com/ZijunCui02/AV-Phys-Bench)  
 **Area**: Video Generation  
-**Keywords**: joint audio-video generation, physical commonsense benchmark, cross-modal physical consistency, scene evolution dynamics, agentic evaluation
+**Keywords**: joint audio-video generation, physical commonsense benchmark, cross-modal physical consistency, scene evolution dynamics, agentic evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/](https://en.papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/)  
 
 ## TL;DR
 This paper introduces AV-Phys Bench, the first benchmark for evaluating physical commonsense in joint audio-video generation across steady-state, event transition, and environment transition dynamics, along with AV-Phys Agent that integrates deterministic audio DSP measurement tools to expose severe physical consistency failures in state-of-the-art models.

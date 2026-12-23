@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfa3a79704406b5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterPrior: Scaling Generative Control for Physics-Based Human-Object Interactions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_InterPrior_Scaling_Generative_Control_for_Physics-Based_Human-Object_Interactions_CVPR_2026_paper.html)  
 **Code**: Project Page https://sirui-xu.github.io/InterPrior  
 **Area**: Human Understanding / Physics-Based Character Interaction / Reinforcement Learning  
-**Keywords**: Human-Object Interaction, Physics Simulation, Generative Controller, Variational Distillation, RL Fine-Tuning
+**Keywords**: Human-Object Interaction, Physics Simulation, Generative Controller, Variational Distillation, RL Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/](https://en.papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/)  
 
 ## TL;DR
 InterPrior utilizes a three-stage recipe of "large-scale imitation distillation + RL fine-tuning" to distill a full-reference imitation expert into a goal-conditioned variational policy. This policy is then refined using RL into a generalizable generative controller capable of generating full-body human-object interactions from sparse goals (snapshots/trajectories/contacts) and self-correcting after failures.

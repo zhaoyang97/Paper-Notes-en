@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4a53f2d7c094fd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossVid: A Comprehensive Benchmark for Evaluating Cross-Video Reasoning in Multimodal Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12263](https://arxiv.org/abs/2511.12263)  
 **Code**: [https://github.com/chuntianli666/CrossVid](https://github.com/chuntianli666/CrossVid)  
 **Area**: Video Understanding / Multimodal VLM
-**Keywords**: Cross-video reasoning, video QA benchmark, multi-video understanding, multimodal large language model evaluation, spatiotemporal reasoning
+**Keywords**: Cross-video reasoning, video QA benchmark, multi-video understanding, multimodal large language model evaluation, spatiotemporal reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/](https://en.papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/)  
 
 ## TL;DR
 This paper introduces CrossVid, the first comprehensive benchmark for systematically evaluating the Cross-Video Reasoning (CVR) capabilities of multimodal large language models (MLLMs). CrossVid encompasses 10 tasks across 4 dimensions, 5,331 videos, and 9,015 QA pairs. Experiments reveal that the current best-performing model, Gemini-2.5-Pro, achieves only 50.4% accuracy, far below the human performance of 89.2%.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 99b50a306979e887
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think&Cite: Improving Attributed Text Generation with Self-Guided Tree Search and Progress Reward Modeling
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 99b50a306979e887
 **Code**: [https://github.com/nusnlp/Think-Cite](https://github.com/nusnlp/Think-Cite)  
 **Area**: LLM Alignment  
 **Keywords**: Attributed Text Generation, Monte Carlo Tree Search, Self-Reflection, Citation Generation, Progress Reward Modeling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/](https://en.papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/)  
 
 ## TL;DR
 This paper models attributed text generation (text generation with citations) as a multi-step reasoning problem, proposing Self-Guided Monte Carlo Tree Search (SG-MCTS) combined with Progress Reward Modeling (PRM). Through multi-path search, intermediate state reflection, and a dual-dimensional progress reward (generation and attribution), the proposed method significantly outperforms all baselines across three datasets on the ALCE benchmark.

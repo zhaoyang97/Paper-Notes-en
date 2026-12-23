@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92e4e7ece5d50625
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9jdQLmPUHW](https://openreview.net/forum?id=9jdQLmPUHW)  
 **Code**: https://github.com/juweipku/CoCo  
 **Area**: Graph Learning / Deep Graph Clustering / Self-supervised Representation Learning  
-**Keywords**: Deep Graph Clustering, Low-rank Subspace, Graph Diffusion, Local-Global Views, Consistency Learning
+**Keywords**: Deep Graph Clustering, Low-rank Subspace, Graph Diffusion, Local-Global Views, Consistency Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/](https://en.papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/)  
 
 ## TL;DR
 CoCo utilizes graph convolutional filtering to extract complementary node representations from two views: local (adjacency graph) and global (graph diffusion matrix). It then employs a shared low-rank subspace to compress these into compact embeddings for redundancy and noise removal (Compactness). Finally, a cross-view similarity distribution consistency loss aligns the semantics of both sides (Consistency), outperforming existing SOTA methods across five graph clustering benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7d691cfc2e8a02a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/ld-mole_learnable_dynamic_routing_for_mixture_of_lora_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/ld-mole_learnable_dynamic_routing_for_mixture_of_lora_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # LD-MoLE: Learnable Dynamic Routing for Mixture of LoRA Experts
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25684](https://arxiv.org/abs/2509.25684)  
 **Code**: [GitHub](https://github.com/eshentw/LD-MoLE)  
 **Area**: Model Compression  
-**Keywords**: LoRA, Mixture-of-Experts, Dynamic Routing, Sparsegen, parameter-efficient fine-tuning
+**Keywords**: LoRA, Mixture-of-Experts, Dynamic Routing, Sparsegen, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/ld-mole_learnable_dynamic_routing_for_mixture_of_lora_experts/](https://en.papernotes.org/ICLR2026/model_compression/ld-mole_learnable_dynamic_routing_for_mixture_of_lora_experts/)  
 
 ## TL;DR
 LD-MoLE is proposed, utilizing the Sparsegen closed-form projection to replace traditional TopK routing. It achieves differentiable, dynamic, and token-adaptive LoRA expert allocation. Combined with a lightweight MLP to predict sparsity factors and an analytic sparsity loss, it outperforms fixed-routing and ReLU-routing baselines across multiple benchmarks.

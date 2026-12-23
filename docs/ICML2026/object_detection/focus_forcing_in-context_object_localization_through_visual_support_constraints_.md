@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f029c13aa382f001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOCUS: Forcing In-Context Object Localization through Visual Support Constraints and Policy Optimization
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: f029c13aa382f001
 **Code**: To be confirmed  
 **Area**: Object Detection / Multimodal VLM / In-Context Learning  
 **Keywords**: In-context Object Localization, Visual Support Constraints, Attention Optimization, GRPO, Category-agnostic  
+**Web**: [https://en.papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/](https://en.papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/)  
 
 ## TL;DR
 FOCUS uses a two-stage training approach—"complete removal of category names + attention mask optimization + GRPO IoU reward"—to force VLMs to perform in-context object localization based on visual support examples rather than semantic priors. The 7B parameter model outperforms 72B models, proving that task-aligned inductive bias is more important than pure scaling.

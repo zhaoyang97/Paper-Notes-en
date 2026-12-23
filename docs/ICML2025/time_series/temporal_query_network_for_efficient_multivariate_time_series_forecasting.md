@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 674158a26daea417
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/temporal_query_network_for_efficient_multivariate_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/temporal_query_network_for_efficient_multivariate_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # TQNet: Temporal Query Network for Efficient Multivariate Time Series Forecasting
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.12917](https://arxiv.org/abs/2505.12917)  
 **Code**: [GitHub - TQNet](https://github.com/ACAT-SCUT/TQNet)  
 **Area**: Time Series Forecasting  
-**Keywords**: Multivariate Time Series Forecasting, Temporal Query, Variable Correlation, Attention Mechanism, Periodic Parameters, Lightweight Models
+**Keywords**: Multivariate Time Series Forecasting, Temporal Query, Variable Correlation, Attention Mechanism, Periodic Parameters, Lightweight Models  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/temporal_query_network_for_efficient_multivariate_time_series_forecasting/](https://en.papernotes.org/ICML2025/time_series/temporal_query_network_for_efficient_multivariate_time_series_forecasting/)  
 
 ## TL;DR
 

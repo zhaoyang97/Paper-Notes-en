@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed8d4d37f6f0746e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMM: A Coherent Interleaved Image-Text Dataset for Multimodal Understanding and Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.10462](https://arxiv.org/abs/2406.10462)  
 **Code**: [GitHub](https://github.com/HKUST-LongGroup/CoMM)  
 **Area**: Multimodal VLM / Dataset  
-**Keywords**: Interleaved image-text dataset, Multimodal coherence, Few-shot learning, Image-text generation, Preference dataset
+**Keywords**: Interleaved image-text dataset, Multimodal coherence, Few-shot learning, Image-text generation, Preference dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/)  
 
 ## TL;DR
 

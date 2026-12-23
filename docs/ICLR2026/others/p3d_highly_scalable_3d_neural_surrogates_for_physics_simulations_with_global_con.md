@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 203fd4964f28d2f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # P3D: Highly Scalable 3D Neural Surrogates for Physics Simulations with Global Context
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 203fd4964f28d2f1
 **Code**: https://github.com/tum-pbs/P3D  
 **Area**: Scientific Machine Learning / Physics Simulation Surrogates  
 **Keywords**: 3D Physics Simulation, PDE Surrogate Models, Turbulence Modeling, Global Context, CNN-Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/](https://en.papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/)  
 
 ## TL;DR
 P3D utilizes a hybrid CNN-Transformer backbone, crop-based pre-training, and an optional global context network to scale neural surrogate models for 3D PDE and turbulence simulations to the $512^3$ level, achieving superior accuracy, speed, and memory efficiency across both deterministic prediction and probabilistic generation tasks.

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 53e9d93064cd0018
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # HORT: Monocular Hand-held Objects Reconstruction with Transformers
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 53e9d93064cd0018
 - **Code**: [https://zerchen.github.io/projects/hort.html](https://zerchen.github.io/projects/hort.html)
 - **Area**: 3D Vision / Hand-held Object Reconstruction
 - **Keywords**: Hand-Object Reconstruction, Point Cloud, Transformer, Coarse-to-Fine, Monocular 3D
+- **Web**: [https://en.papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/](https://en.papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/)
 
 ## TL;DR
 This paper proposes HORT, a coarse-to-fine Transformer-based framework that efficiently reconstructs dense 3D point clouds of hand-held objects from monocular images. By integrating image features with 3D hand geometry, HORT jointly predicts the object point cloud and its pose relative to the hand, achieving state-of-the-art performance in both reconstruction accuracy and inference speed.

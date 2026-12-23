@@ -12,6 +12,10 @@ tags:
 date: 2026-12-19
 content_hash: 2a1816b3f1371921
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Schema: Discovering Unknown Environments via Agentic Program Induction
 
 **Conference**: ICLR 2027  
@@ -19,7 +23,8 @@ content_hash: 2a1816b3f1371921
 **OpenReview**: [https://openreview.net/forum?id=3IWnGo30Hq](https://openreview.net/forum?id=3IWnGo30Hq)  
 **Paper**: [Project Page](https://schema-harness.github.io/)  
 **Area**: LLM Agent  
-**Keywords**: interactive program induction, agentic harness, executable world model, unknown environment exploration, runtime verification
+**Keywords**: interactive program induction, agentic harness, executable world model, unknown environment exploration, runtime verification  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/](https://en.papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/)  
 
 ## TL;DR
 Schema introduces interactive program induction as an agentic harness that enables frozen LLMs to encode unknown environment dynamics as persistent executable programs—combining full-history certification, in-program planning, and step-by-step verified execution to achieve human-level mechanism discovery across ARC-AGI-3, DiG-bench, and MazeBench.

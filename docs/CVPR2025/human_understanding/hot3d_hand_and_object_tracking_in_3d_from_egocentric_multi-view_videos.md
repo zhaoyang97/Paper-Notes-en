@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2240dd2495c44cc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOT3D: Hand and Object Tracking in 3D from Egocentric Multi-View Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19167](https://arxiv.org/abs/2411.19167)  
 **Code**: [https://facebookresearch.github.io/hot3d](https://facebookresearch.github.io/hot3d)  
 **Area**: Human Understanding  
-**Keywords**: Hand-Object Interaction, Egocentric Multi-view, 3D Hand Tracking, 6DoF Object Pose, Dataset Benchmark
+**Keywords**: Hand-Object Interaction, Egocentric Multi-view, 3D Hand Tracking, 6DoF Object Pose, Dataset Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/](https://en.papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 302a153bf9f8a6a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/) for clean math rendering, diagrams, and cross-venue search.
+
 # DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bP48r4dt7Z](https://openreview.net/forum?id=bP48r4dt7Z)  
 **Code**: TBD (Paper promises open source, including evaluation framework and baseline implementation)  
 **Area**: Code Intelligence / AI Agent / Software Engineering Evaluation  
-**Keywords**: DevOps, AI Agent, software engineering benchmark, tool use, long-horizon tasks
+**Keywords**: DevOps, AI Agent, software engineering benchmark, tool use, long-horizon tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/](https://en.papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/)  
 
 ## TL;DR
 DevOps-Gym is the first end-to-end agent evaluation benchmark covering the full software DevOps lifecycle (build configuration, runtime monitoring, issue resolution, test generation). It semi-automatically collects 700+ tasks from 30+ real Java/Go projects and provides a dynamic execution environment with tool-calling interfaces. The evaluation reveals that even the strongest Claude Code + Claude-4-Sonnet only achieves 20%~50% success rates on operations tasks like monitoring and build configuration, while the success rate for end-to-end pipeline tasks is 0% across all evaluated agents.

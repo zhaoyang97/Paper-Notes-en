@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: b1ed9a0274d414b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.18421](https://arxiv.org/abs/2605.18421)  
 **Code**: [https://github.com/DSAIL-Memory/EvoMemBench](https://github.com/DSAIL-Memory/EvoMemBench)  
 **Area**: LLM Agent  
-**Keywords**: LLM agents, self-evolving memory, benchmark, tool use, long-term memory
+**Keywords**: LLM agents, self-evolving memory, benchmark, tool use, long-term memory  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/](https://en.papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/)  
 
 ## TL;DR
 EvoMemBench establishes the first open benchmark to evaluate agent memory from a self-evolving perspective, decoupling memory evaluation along two orthogonal axes—scope (in-episode vs. cross-episode) and content (knowledge vs. execution)—across 15 representative memory systems and uncovering critical bottlenecks in memory revision, context competition, and cross-domain transfer.

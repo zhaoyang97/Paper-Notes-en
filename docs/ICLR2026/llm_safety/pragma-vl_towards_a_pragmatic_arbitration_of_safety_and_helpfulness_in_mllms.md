@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c47aeb87b000283c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pragma-VL: Towards a Pragmatic Arbitration of Safety and Helpfulness in MLLMs
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: c47aeb87b000283c
 **Code**: Not yet public  
 **Area**: Multimodal Large Language Model Safety  
 **Keywords**: Multimodal Safety Alignment, Safety-Helpfulness Trade-off, Reward Model, Visual Risk Perception, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/](https://en.papernotes.org/ICLR2026/llm_safety/pragma-vl_towards_a_pragmatic_arbitration_of_safety_and_helpfulness_in_mllms/)  
 
 ## TL;DR
 Pragma-VL addresses the dual failure in MLLMs—failing to refuse when necessary and over-refusing when helpfulness is required. It achieves fine-grained dynamic arbitration between safety, helpfulness, and general capabilities by first enhancing visual risk identification through risk-aware cold-start, followed by policy alignment using context-regulated parallel reward models and GRPO.

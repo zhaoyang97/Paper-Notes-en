@@ -15,6 +15,9 @@ content_hash: 529d452ed0064b12
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=LZfkjrtKUq](https://openreview.net/forum?id=LZfkjrtKUq)  
 **Paper**: [Project Page](https://pfnet-research.github.io/t3lescope/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Reconstruction, Generative Surface Reconstruction, Coarse-to-Fine Cascade, Flow Matching, Multi-Scale Image Conditioning
+**Keywords**: 3D Reconstruction, Generative Surface Reconstruction, Coarse-to-Fine Cascade, Flow Matching, Multi-Scale Image Conditioning  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/](https://en.papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/)  
 
 ## TL;DR
 T3lescope reuses a single fixed-resolution 3D mesh flow-matching generator in an inference-time coarse-to-fine cascade—paired with a cell-independent multi-scale image tile bank and voxel-queried attention—to reconstruct arbitrary-resolution, high-fidelity 3D surface meshes from posed multi-view images across object-to-city scales without per-scene optimization.

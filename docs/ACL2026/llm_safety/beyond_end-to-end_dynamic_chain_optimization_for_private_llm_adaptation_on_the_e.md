@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc8c24c799bc50ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.06819](https://arxiv.org/abs/2604.06819)  
 **Code**: None  
 **Area**: LLM Efficiency / Federated Learning / Privacy Protection  
-**Keywords**: Federated Fine-tuning, Edge Devices, Memory Wall, Chain Optimization, Adapters
+**Keywords**: Federated Fine-tuning, Edge Devices, Memory Wall, Chain Optimization, Adapters  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/](https://en.papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/)  
 
 ## TL;DR
 ChainFed is proposed as a chain-based federated fine-tuning paradigm to break the memory wall. By sequentially training and freezing adapters layer-by-layer, it enables resource-constrained edge devices to participate in LLM fine-tuning. Combining Functional-Oriented Adaptive Tuning (FOAT), Dynamic Layer Coordination Tuning (DLCT), and Global-Perceptual Optimization (GPO), it achieves an average accuracy improvement of up to 46.46%.

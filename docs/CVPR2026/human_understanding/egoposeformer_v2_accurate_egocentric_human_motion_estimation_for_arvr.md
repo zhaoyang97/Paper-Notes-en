@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 168b31ea25681af0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/egoposeformer_v2_accurate_egocentric_human_motion_estimation_for_arvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/egoposeformer_v2_accurate_egocentric_human_motion_estimation_for_arvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoPoseFormer v2: Accurate Egocentric Human Motion Estimation for AR/VR
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.04090](https://arxiv.org/abs/2603.04090)  
 **Code**: Not open-sourced  
 **Area**: Human Understanding  
-**Keywords**: Egocentric Pose Estimation, Transformer, Semi-Supervised Learning, Automatic Labeling, AR/VR, Temporal Modeling
+**Keywords**: Egocentric Pose Estimation, Transformer, Semi-Supervised Learning, Automatic Labeling, AR/VR, Temporal Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/egoposeformer_v2_accurate_egocentric_human_motion_estimation_for_arvr/](https://en.papernotes.org/CVPR2026/human_understanding/egoposeformer_v2_accurate_egocentric_human_motion_estimation_for_arvr/)  
 
 ## TL;DR
 

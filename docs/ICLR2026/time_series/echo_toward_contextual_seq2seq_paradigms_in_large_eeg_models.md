@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 337f3375ce4c384f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECHO: Toward Contextual Seq2Seq Paradigms in Large EEG Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ClLQ6cLkoR](https://openreview.net/forum?id=ClLQ6cLkoR)  
 **Code**: TBD  
 **Area**: Time Series / Large EEG Models / In-Context Learning  
-**Keywords**: Large EEG Models, decoder-centric, seq2seq, in-context learning, multi-task generalization
+**Keywords**: Large EEG Models, decoder-centric, seq2seq, in-context learning, multi-task generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/](https://en.papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/)  
 
 ## TL;DR
 ECHO shifts Electroencephalogram (EEG) modeling from the "encoder-centric representation + lightweight classification head" paradigm to a "decoder-centric sequence-to-sequence generation" approach. By utilizing a series of support samples as in-context examples, a unified model can automatically identify task types and predict labels without fine-tuning, outperforming task-specific Large EEG Models in multi-task settings.

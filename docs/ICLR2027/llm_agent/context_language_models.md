@@ -12,6 +12,10 @@ tags:
 date: 2026-12-18
 content_hash: e69338d647ce8da4
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/context_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/context_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context Language Models
 
 **Conference**: ICLR 2027  
@@ -19,7 +23,8 @@ content_hash: e69338d647ce8da4
 **OpenReview**: [https://openreview.net/forum?id=U1ObEVC4A7](https://openreview.net/forum?id=U1ObEVC4A7)  
 **Code**: [https://github.com/facebookresearch/context-language-models](https://github.com/facebookresearch/context-language-models)  
 **Area**: LLM Agent  
-**Keywords**: context management, long-horizon agents, reinforcement learning, skill evolution, suffix cache reuse
+**Keywords**: context management, long-horizon agents, reinforcement learning, skill evolution, suffix cache reuse  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/context_language_models/](https://en.papernotes.org/ICLR2027/llm_agent/context_language_models/)  
 
 ## TL;DR
 This paper introduces Context Language Models (CLMs), which mirror a language model's live context as an editable file so the model natively manages its own context via code, and pairs this interface with in-context skill evolution, stepwise GRPO, and Suffix Cache Reuse to outperform harness-based baselines at substantially lower compute across long-horizon tasks.

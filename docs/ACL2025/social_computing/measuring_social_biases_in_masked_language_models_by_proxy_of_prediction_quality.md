@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 159568a0f77f5971
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/measuring_social_biases_in_masked_language_models_by_proxy_of_prediction_quality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/measuring_social_biases_in_masked_language_models_by_proxy_of_prediction_quality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Social Biases in Masked Language Models by Proxy of Prediction Quality
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.13954](https://arxiv.org/abs/2402.13954)  
 **Code**: None (open-source Python package provided for bias computation)  
 **Area**: Social Computing  
-**Keywords**: Social bias, Masked Language Models, Attention weighting, Bias evaluation, Iterative masking experiments
+**Keywords**: Social bias, Masked Language Models, Attention weighting, Bias evaluation, Iterative masking experiments  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/measuring_social_biases_in_masked_language_models_by_proxy_of_prediction_quality/](https://en.papernotes.org/ACL2025/social_computing/measuring_social_biases_in_masked_language_models_by_proxy_of_prediction_quality/)  
 
 ## TL;DR
 

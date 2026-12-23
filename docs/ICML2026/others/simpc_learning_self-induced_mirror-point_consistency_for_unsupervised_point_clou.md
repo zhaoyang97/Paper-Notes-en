@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b695621ac07cd3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIMPC: Learning Self-Induced Mirror-Point Consistency for Unsupervised Point Cloud Denoising
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26894](https://arxiv.org/abs/2605.26894)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Point Cloud Denoising, Unsupervised Learning, Mirror-Point Consistency, Geometric Prior, Deterministic Correspondence
+**Keywords**: Point Cloud Denoising, Unsupervised Learning, Mirror-Point Consistency, Geometric Prior, Deterministic Correspondence  
+**Web**: [https://en.papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/](https://en.papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/)  
 
 ## TL;DR
 SIMPC proposes performing a "symmetric extension" along the denoising vector of the **same noisy point** to obtain a mirror point on the opposite side of the surface. A Mirror-Point Consistency Loss is then used to force the denoising targets of both points to coincide. This shifts unsupervised point cloud denoising from "finding statistical correspondences across multiple noise variants" to "finding deterministic geometric correspondences within a single point." It achieves performance significantly surpassing unsupervised SOTA and even beats several supervised methods on PUNet/PCNet synthetic data and Paris-Rue-Madame / Kinect real scans.

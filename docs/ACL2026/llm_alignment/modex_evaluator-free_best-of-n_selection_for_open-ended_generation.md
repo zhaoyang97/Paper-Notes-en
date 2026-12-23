@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cb23250ea03b942
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ModeX: Evaluator-Free Best-of-N Selection for Open-Ended Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.02535](https://arxiv.org/abs/2601.02535)  
 **Code**: https://github.com/deeplearning-wisc/ModeX  
 **Area**: LLM Inference / Test-time Computing / Best-of-N Sampling  
-**Keywords**: Best-of-N, Self-consistency, Spectral Clustering, Mode Extraction, Evaluator-free
+**Keywords**: Best-of-N, Self-consistency, Spectral Clustering, Mode Extraction, Evaluator-free  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/](https://en.papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/)  
 
 ## TL;DR
 ModeX models Best-of-N selection for open-ended text generation as a problem of "finding modal clusters on a generated text similarity graph." By using n-gram Jaccard graph construction, recursive spectral clustering with Fiedler vectors, and centrality-based centroid selection, it generalizes self-consistency to tasks without standard answers (e.g., summarization, code, math) without requiring any reward models or LLM-judges.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 75bc01b79b4a6e6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Graph-based Normal Integration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Variational_Graph-based_Normal_Integration_CVPR_2026_paper.html)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Normal Integration, Depth Discontinuity, Directed Weighted Graph, Variational Inference, Scattered Point Clouds
+**Keywords**: Normal Integration, Depth Discontinuity, Directed Weighted Graph, Variational Inference, Scattered Point Clouds  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/](https://en.papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/)  
 
 ## TL;DR
 This paper reformulates the "normal map → depth" integration problem as a unified optimization objective on a directed weighted graph. It explicitly models depth discontinuities using triplets combined with a two-component Gaussian Mixture Model (GMM), and employs variational inference to alternatingly solve for depth and graph weights. This approach not only outperforms the current SOTA (BiNI) on regular grids but also directly handles scattered oriented points, which grid-based methods fail to process.

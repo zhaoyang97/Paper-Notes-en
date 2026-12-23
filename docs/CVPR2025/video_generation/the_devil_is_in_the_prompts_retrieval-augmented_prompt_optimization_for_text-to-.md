@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19ccd7c27ac0b1da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/the_devil_is_in_the_prompts_retrieval-augmented_prompt_optimization_for_text-to-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/the_devil_is_in_the_prompts_retrieval-augmented_prompt_optimization_for_text-to-/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Devil is in the Prompts: Retrieval-Augmented Prompt Optimization for Text-to-Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.11739](https://arxiv.org/abs/2504.11739)  
 **Code**: None (GitHub mentioned on project homepage)  
 **Area**: Image Generation / Video Generation  
-**Keywords**: Text-to-Video, Prompt Optimization, Retrieval-Augmented, Relation Graph, LLM Fine-tuning
+**Keywords**: Text-to-Video, Prompt Optimization, Retrieval-Augmented, Relation Graph, LLM Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/the_devil_is_in_the_prompts_retrieval-augmented_prompt_optimization_for_text-to-/](https://en.papernotes.org/CVPR2025/video_generation/the_devil_is_in_the_prompts_retrieval-augmented_prompt_optimization_for_text-to-/)  
 
 ## TL;DR
 

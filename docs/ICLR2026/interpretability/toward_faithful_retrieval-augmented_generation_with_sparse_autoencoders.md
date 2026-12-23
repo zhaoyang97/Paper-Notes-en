@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c8abde055cdfbc53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.08892](https://arxiv.org/abs/2512.08892)  
 **Code**: [GitHub](https://github.com/Teddy-XiongGZ/RAGLens)  
 **Area**: RAG/Explainable AI  
-**Keywords**: Retrieval-Augmented Generation, Sparse Autoencoders, Hallucination Detection, Interpretability, Faithfulness
+**Keywords**: Retrieval-Augmented Generation, Sparse Autoencoders, Hallucination Detection, Interpretability, Faithfulness  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders/](https://en.papernotes.org/ICLR2026/interpretability/toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders/)  
 
 ## TL;DR
 

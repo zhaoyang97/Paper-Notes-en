@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef1cb405a306cfb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # ART: Articulated Reconstruction Transformer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ART_Articulated_Reconstruction_Transformer_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://kyleleey.github.io/ART/) (Open source code not yet available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Articulated Object Reconstruction, Feed-forward Transformer, Part-level Prediction, Kinematic Structure, Simulation Assets
+**Keywords**: Articulated Object Reconstruction, Feed-forward Transformer, Part-level Prediction, Kinematic Structure, Simulation Assets  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/](https://en.papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/)  
 
 ## TL;DR
 ART reformulates "articulated object reconstruction" as a **part-level feed-forward prediction** problem. Using a set of learnable part slots, it decodes geometry, texture, and explicit motion parameters (axis/pivot/motion type) for each rigid part from sparse multi-view, multi-state RGB images in a single pass. This category-agnostic approach eliminates per-object optimization and significantly outperforms both feed-forward and optimization-based baselines in part-level and global geometric metrics.

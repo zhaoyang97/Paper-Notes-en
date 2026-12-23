@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5a1f7e5ba99f4ec5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compress then Merge: From Multiple LoRAs into One Low-Rank Adapter
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 5a1f7e5ba99f4ec5
 **Code**: https://github.com/ZhengbaoHe/compress-then-merge  
 **Area**: Model Compression  
 **Keywords**: LoRA Merging, Low-rank Constraint, Shared Subspace, Tucker Decomposition, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/](https://en.papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/)  
 
 ## TL;DR
 The Compress-then-Merge (CtM) pipeline is proposed to learn a shared $r$-dimensional subspace and project each adapter into $r \times r$ coordinate matrices before merging multiple LoRAs. Merging is then executed in the low-dimensional space, architecturally ensuring the output is a rank-$r$ LoRA and avoiding the performance loss associated with truncated SVD in traditional Merge-then-Compress methods.

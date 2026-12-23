@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260913141sas2026
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260913141sas2026
 **OpenReview**: [https://openreview.net/forum?id=Wgm2AWIzrX](https://openreview.net/forum?id=Wgm2AWIzrX)  
 **Code**: [https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification](https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification)  
 **Area**: LLM Efficiency  
-**Keywords**: Attention Sparsification, Context Ranking, KV Cache Selection, Long-Context Inference, End-to-End Optimization
+**Keywords**: Attention Sparsification, Context Ranking, KV Cache Selection, Long-Context Inference, End-to-End Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/)  
 
 ## TL;DR
 Addressing the gradient blockage and ranking misalignment caused by discrete Top-K selection and layer-wise attention distillation in post-training attention sparsification, SAS injects normalized log-space selector scores directly into attention Softmax, training the context selector end-to-end via standard language modeling loss to achieve superior performance under tight attention budgets.

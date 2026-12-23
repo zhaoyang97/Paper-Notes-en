@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b5a2d07b3ebb36e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/blending_supervised_and_reinforcement_fine-tuning_with_prefix_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/blending_supervised_and_reinforcement_fine-tuning_with_prefix_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blending Supervised and Reinforcement Fine-Tuning with Prefix Sampling
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b5a2d07b3ebb36e1
 **Code**: None  
 **Area**: LLM Reasoning  
 **Keywords**: Post-training, Supervised Fine-Tuning, Reinforcement Fine-Tuning, Prefix Sampling, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/blending_supervised_and_reinforcement_fine-tuning_with_prefix_sampling/](https://en.papernotes.org/ICML2026/llm_reasoning/blending_supervised_and_reinforcement_fine-tuning_with_prefix_sampling/)  
 
 ## TL;DR
 This paper proposes Prefix-RFT, which constructs mixed trajectories by sampling prefixes from expert demonstrations and concatenating model continuations. This approach injects knowledge guidance from SFT while maintaining the objective-oriented optimization of RFT, significantly outperforming independent SFT, RFT, and existing hybrid methods on mathematical reasoning tasks.

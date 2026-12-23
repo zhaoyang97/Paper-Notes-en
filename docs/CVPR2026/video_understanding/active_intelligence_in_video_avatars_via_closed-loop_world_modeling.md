@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f198330a067f8d26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/active_intelligence_in_video_avatars_via_closed-loop_world_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/active_intelligence_in_video_avatars_via_closed-loop_world_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Intelligence in Video Avatars via Closed-loop World Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Active_Intelligence_in_Video_Avatars_via_Closed-loop_World_Modeling_CVPR_2026_paper.html)  
 **Code**: [Project Page ORCA](https://xuanhuahe.github.io/ORCA/) (Public repository not yet visible)  
 **Area**: Video Understanding / Digital Humans / Agents  
-**Keywords**: Video Avatars, Internal World Model, Closed-loop Planning, POMDP, Dual-system Architecture
+**Keywords**: Video Avatars, Internal World Model, Closed-loop Planning, POMDP, Dual-system Architecture  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/active_intelligence_in_video_avatars_via_closed-loop_world_modeling/](https://en.papernotes.org/CVPR2026/video_understanding/active_intelligence_in_video_avatars_via_closed-loop_world_modeling/)  
 
 ## TL;DR
 To address the issue of current video avatars "passively following speech/pose while lacking autonomous goal-driven behavior," this paper proposes the L-IVA task (modeling avatar control as a POMDP with I2V generation models as environment simulators) and the ORCA framework. ORCA utilizes an "Observe-Think-Act-Reflect" (OTAR) closed-loop to counteract generational randomness and a System 2/System 1 dual-system hierarchy for open-domain planning and precise grounding. On a benchmark of 100 tasks, it achieves an average task success rate of 71.0%, significantly exceeding open-loop, reactive, and reflection-free baselines.

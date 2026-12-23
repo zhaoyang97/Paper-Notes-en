@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 110170366ea807b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Hierarchical and Geometry-Aware Graph Representations for Text-to-CAD
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oKMomThD6n](https://openreview.net/forum?id=oKMomThD6n)  
 **Code**: https://github.com/SCUT-MMPR/Graph-CAD  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-CAD, Geometry Decomposition Graph, Intermediate Representation, Curriculum Learning, Geometric Constraints
+**Keywords**: Text-to-CAD, Geometry Decomposition Graph, Intermediate Representation, Curriculum Learning, Geometric Constraints  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/](https://en.papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/)  
 
 ## TL;DR
 Graph-CAD decomposes the long-horizon "text-to-CAD code" task into three stages. It first leverages an LLM to generate an **explicit decomposition graph expressing assembly hierarchies and geometric constraints** as an intermediate representation. It then plans actions and generates bpy code sequentially, integrated with a structure-aware progressive curriculum learning approach to push the model's capability boundaries. This pulls the Geometric Constraint Satisfaction (GCS) rate on CADBench from ~0.40 (end-to-end) to 0.90.

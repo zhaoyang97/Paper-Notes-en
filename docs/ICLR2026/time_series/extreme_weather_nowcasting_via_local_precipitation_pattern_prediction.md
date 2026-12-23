@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f1e804852cc748f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extreme Weather Nowcasting via Local Precipitation Pattern Prediction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f1e804852cc748f1
 **Code**: [https://github.com/tony890048/exPreCast](https://github.com/tony890048/exPreCast)  
 **Area**: Spatiotemporal Sequence Prediction / Radar Precipitation Nowcasting  
 **Keywords**: Precipitation Nowcasting, Extreme Weather, Video Swin Transformer, Upsampling, Radar Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/](https://en.papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/)  
 
 ## TL;DR
 A deterministic nowcasting framework, exPreCast, is proposed. By utilizing local spatiotemporal attention, Cubic Dual-path Upsampling (CDU), and a Temporal Extractor (TE), it approaches the extreme precipitation prediction accuracy of diffusion ensemble models on SEVIR/MeteoNet and a newly constructed balanced KMA radar dataset with only 1/30 of the computational cost.

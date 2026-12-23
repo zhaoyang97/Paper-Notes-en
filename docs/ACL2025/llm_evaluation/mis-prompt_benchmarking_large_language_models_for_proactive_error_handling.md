@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c5107a469d0a98f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/mis-prompt_benchmarking_large_language_models_for_proactive_error_handling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/mis-prompt_benchmarking_large_language_models_for_proactive_error_handling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mis-prompt: Benchmarking Large Language Models for Proactive Error Handling
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00064](https://arxiv.org/abs/2506.00064)  
 **Code**: Not released (dataset will be released)  
 **Area**: LLM NLP / Error Handling and Evaluation  
-**Keywords**: Proactive Error Handling, Error Detection, Error Correction, Error Guidance, benchmark, SFT
+**Keywords**: Proactive Error Handling, Error Detection, Error Correction, Error Guidance, benchmark, SFT  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/mis-prompt_benchmarking_large_language_models_for_proactive_error_handling/](https://en.papernotes.org/ACL2025/llm_evaluation/mis-prompt_benchmarking_large_language_models_for_proactive_error_handling/)  
 
 ## TL;DR
 

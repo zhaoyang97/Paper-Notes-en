@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17cd2f79da08ec84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Geometric Mechanics of Contrastive Representation Learning: Alignment Potentials, Entropic Dispersion, and Cross-modal Divergence
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.19597](https://arxiv.org/abs/2601.19597)  
 **Code**: None  
 **Area**: Representation Theory / Contrastive Learning / Multimodal  
-**Keywords**: InfoNCE, CLIP, Modality Gap, population energy, Gibbs equilibrium
+**Keywords**: InfoNCE, CLIP, Modality Gap, population energy, Gibbs equilibrium  
+**Web**: [https://en.papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/](https://en.papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/)  
 
 ## TL;DR
 This paper employs a measure-theoretic framework to elevate the InfoNCE loss to a deterministic "population energy" over representation distributions. It demonstrates that the unimodal case is convex and converges to a unique Gibbs equilibrium, whereas the symmetric multimodal case exhibits a persistent negative symmetric KL coupling, showing that a modality gap is a geometric necessity.

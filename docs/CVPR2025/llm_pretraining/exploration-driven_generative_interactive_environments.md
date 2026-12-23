@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52f3e1414b465256
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploration-Driven Generative Interactive Environments
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02515](https://arxiv.org/abs/2504.02515)  
 **Code**: [https://github.com/insait-institute/GenieRedux](https://github.com/insait-institute/GenieRedux)  
 **Area**: LLM Pre-training  
-**Keywords**: World Models, Interactive Environments, Exploration Agents, Video Generation, Game Simulation
+**Keywords**: World Models, Interactive Environments, Exploration Agents, Video Generation, Game Simulation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/](https://en.papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/)  
 
 ## TL;DR
 This work provides an open-source implementation of the Genie world model (GenieRedux), which is enhanced to GenieRedux-G by incorporating ground-truth action conditioning, Token Distance Cross-Entropy (TDCE) loss, and token skip connections. Additionally, the AutoExplore agent is proposed to utilize the world model's token prediction uncertainty as an intrinsic reward to drive diverse data collection, improving simulation quality by up to 7.4 PSNR.

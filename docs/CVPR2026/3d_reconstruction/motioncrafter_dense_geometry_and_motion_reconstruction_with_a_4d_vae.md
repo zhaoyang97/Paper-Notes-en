@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd69b423c119b0b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionCrafter: Dense Geometry and Motion Reconstruction with a 4D VAE
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_MotionCrafter_Dense_Geometry_and_Motion_Reconstruction_with_a_4D_VAE_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://ruijiezhu94.github.io/MotionCrafter_Page/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Reconstruction, Scene Flow, Video Diffusion Prior, Point Cloud, VAE Normalization
+**Keywords**: 4D Reconstruction, Scene Flow, Video Diffusion Prior, Point Cloud, VAE Normalization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/](https://en.papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/)  
 
 ## TL;DR
 MotionCrafter places the dense geometry (point clouds) and dense motion (3D scene flow) of a monocular video into the same world coordinate system. It uses a specially designed 4D VAE to encode both into a unified latent variable, and then leverages the spatiotemporal prior of a pretrained video diffusion model for feed-forward reconstruction. It also counter-intuitively demonstrates that "4D data does not need to be forced to align with the distribution of the RGB VAE," ultimately improving geometry and motion reconstruction by 38.64% and 25.0% respectively over SOTA, all without requiring any post-optimization.

@@ -11,6 +11,10 @@ tags:
   - Hessian
 content_hash: d995a7933133ed69
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exact Hessian-Commutant Learning of Orthogonal Multi-Head Softmax Attention
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: d995a7933133ed69
 **Code**: [https://github.com/anetigone/hessian-commutant-attention](https://github.com/anetigone/hessian-commutant-attention)  
 **Area**: Learning Theory  
 **Keywords**: multi-head attention, parameter identifiability, Hessian, commutant, spectral perturbation  
+**Web**: [https://en.papernotes.org/AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention/](https://en.papernotes.org/AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fa82096e6703cccc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/ee-rl_vision_language_guided_reinforcement_learning_with_explorer_and_expert_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/ee-rl_vision_language_guided_reinforcement_learning_with_explorer_and_expert_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # EE-RL: Vision Language Guided Reinforcement Learning with Explorer and Expert model for End-to-End Autonomous Driving
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fa82096e6703cccc
 **Code**: https://github.com/CAVTestLab/EE-RL  
 **Area**: Autonomous Driving / End-to-End Driving  
 **Keywords**: End-to-End Autonomous Driving, Reinforcement Learning, Vision-Language Models, Sparse Critical Scenarios, Experience Replay  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/ee-rl_vision_language_guided_reinforcement_learning_with_explorer_and_expert_mod/](https://en.papernotes.org/CVPR2026/autonomous_driving/ee-rl_vision_language_guided_reinforcement_learning_with_explorer_and_expert_mod/)  
 
 ## TL;DR
 EE-RL establishes an end-to-end driving framework composed of an RL "explorer", two LoRA-fine-tuned VLM "experts", and dual experience replay buffers. In this framework, the VLMs are dedicated to generating rewards and experiences for "sparse but critical" scenarios (such as red lights and pedestrian crossings). Coupled with StateHash to bypass redundant VLM inference, the method increases both the driving score and infraction score on CARLA Town03 by approximately 20%, while achieving a 0% accident rate in red-light violation scenarios.

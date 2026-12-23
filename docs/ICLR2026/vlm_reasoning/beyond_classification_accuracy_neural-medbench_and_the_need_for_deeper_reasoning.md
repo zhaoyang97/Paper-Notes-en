@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 69555c0fa2372da6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Classification Accuracy: Neural-MedBench and the Need for Deeper Reasoning Benchmarks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 69555c0fa2372da6
 **Code**: [https://neuromedbench.github.io/](https://neuromedbench.github.io/)  
 **Area**: Multimodal Medical Reasoning Evaluation / VLM Benchmark  
 **Keywords**: Medical VLM, Clinical Reasoning, Neurology, Evaluation Illusion, Two-Axis Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/)  
 
 ## TL;DR
 This paper identifies that existing medical VLM benchmarks focus only on classification accuracy, creating an "evaluation illusion." It proposes a "Breadth-Depth" two-axis evaluation framework and builds Neural-MedBench, a deep reasoning benchmark for neurology (120 multimodal cases, 200 reasoning tasks). Empirical results show that top models like GPT-5, Claude-4, and MedGemma fail collectively in deep reasoning, with failures primarily stemming from reasoning rather than perception.

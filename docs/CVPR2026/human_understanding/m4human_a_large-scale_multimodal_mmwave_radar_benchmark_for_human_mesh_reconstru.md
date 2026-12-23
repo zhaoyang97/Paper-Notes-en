@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de398747d1dc803f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/) for clean math rendering, diagrams, and cross-venue search.
+
 # M4Human: A Large-Scale Multimodal mmWave Radar Benchmark for Human Mesh Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_M4Human_A_Large-Scale_Multimodal_mmWave_Radar_Benchmark_for_Human_Mesh_CVPR_2026_paper.html)  
 **Code**: https://fanjunqiao.github.io/M4Human-site/  
 **Area**: Human Understanding / Human Mesh Reconstruction / mmWave Radar Sensing / Multimodal Benchmark  
-**Keywords**: mmWave Radar, Human Mesh Reconstruction, Multimodal Dataset, Raw Radar Tensor, Privacy-Preserving Sensing
+**Keywords**: mmWave Radar, Human Mesh Reconstruction, Multimodal Dataset, Raw Radar Tensor, Privacy-Preserving Sensing  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/](https://en.papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/)  
 
 ## TL;DR
 M4Human is the largest multimodal mmWave radar benchmark for Human Mesh Reconstruction (HMR) to date, featuring 661k frames, 50 actions, and 20 subjects. It provides synchronized RGB, Depth, Raw Radar Tensor (RT), and Radar Point Cloud (RPC) modalities with high-fidelity 3D mesh annotations based on optical motion capture (MoCap). It also introduces RT-Mesh, the first lightweight baseline for direct HMR from RT.

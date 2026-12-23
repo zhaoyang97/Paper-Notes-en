@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 12a14f1eeb6e0671
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Internal Evaluation of Density-Based Clusterings with Noise
 
 **Conference**: ICLR2026  
@@ -21,6 +24,7 @@ content_hash: 12a14f1eeb6e0671
 **Code**: https://github.com/pasiweber/DISCO  
 **Area**: Cluster Evaluation / Data Mining / Others  
 **Keywords**: density clustering, internal cluster validity index, noise labels, DISCO, density-connectivity  
+**Web**: [https://en.papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/](https://en.papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/)  
 
 ## TL;DR
 

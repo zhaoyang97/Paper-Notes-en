@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abe88aad92ae7975
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/query-specific_causal_graph_pruning_under_tiered_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/query-specific_causal_graph_pruning_under_tiered_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Query-Specific Causal Graph Pruning under Tiered Knowledge
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bOfiLeoUJf](https://openreview.net/forum?id=bOfiLeoUJf)  
 **Code**: None  
 **Area**: Causal Inference  
-**Keywords**: Causal Identification, Graph Pruning, Tiered Knowledge, Causal Discovery, Identifiability
+**Keywords**: Causal Identification, Graph Pruning, Tiered Knowledge, Causal Discovery, Identifiability  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/query-specific_causal_graph_pruning_under_tiered_knowledge/](https://en.papernotes.org/ICLR2026/causal_inference/query-specific_causal_graph_pruning_under_tiered_knowledge/)  
 
 ## TL;DR
 This paper proposes a method to **prune edges** from a causal graph using "tiered knowledge" while maintaining the identifiability of (conditional) causal effects. By reducing the identification problem to a smaller subgraph, it designs a query-specific causal discovery algorithm that achieves exponential speedup compared to existing methods.

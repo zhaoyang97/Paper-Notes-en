@@ -6,13 +6,17 @@ date: 2026-10-30
 content_hash: 4077e106c5717b36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # FML-bench: A Controlled Study of AI Research Agent Strategies from the Perspective of Search Dynamics
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.17373](https://arxiv.org/abs/2605.17373)  
 **Code**: [https://github.com/qrzou/FML-bench](https://github.com/qrzou/FML-bench)  
 **Area**: LLM Agent  
-**Keywords**: AI research agents, search dynamics, benchmark, greedy hill-climbing, process-level diagnostics
+**Keywords**: AI research agents, search dynamics, benchmark, greedy hill-climbing, process-level diagnostics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/](https://en.papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/)  
 
 ## TL;DR
 FML-bench introduces an 18-task benchmark spanning 10 ML domains that decouples agent search strategies from execution infrastructure and tracks 12 process-level behavioral metrics, revealing that strategy complexity does not guarantee performance, greedy search suits opportunity-dense tasks while multi-branch exploration suits opportunity-sparse ones, and validating an adaptive switching agent that outperforms both.

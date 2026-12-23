@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67fa4ad3192d157b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTR-DuplexBench: Towards a Comprehensive Evaluation of Multi-Round Conversations for Full-Duplex Speech Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2511.10262](https://arxiv.org/abs/2511.10262)  
 **Code**: [https://github.com/ZhangHe0918/MTR-DuplexBench](https://github.com/ZhangHe0918/MTR-DuplexBench)  
 **Area**: Speech Language Models / Evaluation Benchmarks  
-**Keywords**: Full-duplex speech models, multi-round conversation evaluation, turn segmentation, conversation quality, safety evaluation
+**Keywords**: Full-duplex speech models, multi-round conversation evaluation, turn segmentation, conversation quality, safety evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/](https://en.papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/)  
 
 ## TL;DR
 

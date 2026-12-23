@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c7395be8c60b9de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/viewsrd_3d_visual_grounding_via_structured_multi-view_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/viewsrd_3d_visual_grounding_via_structured_multi-view_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViewSRD: 3D Visual Grounding via Structured Multi-View Decomposition
 
 **Conference**: ICCV 2025  
 **arXiv**: [2507.11261](https://arxiv.org/abs/2507.11261)  
 **Code**: [https://github.com/visualjason/ViewSRD](https://github.com/visualjason/ViewSRD)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D visual grounding, multi-view, query decomposition, cross-modal view token, spatial reasoning
+**Keywords**: 3D visual grounding, multi-view, query decomposition, cross-modal view token, spatial reasoning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/viewsrd_3d_visual_grounding_via_structured_multi-view_decomposition/](https://en.papernotes.org/ICCV2025/multimodal_vlm/viewsrd_3d_visual_grounding_via_structured_multi-view_decomposition/)  
 
 ## TL;DR
 

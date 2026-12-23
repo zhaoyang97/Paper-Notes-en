@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00b7bb5b17814665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedLA: A Logic-Driven Multi-Agent Framework for Complex Medical Reasoning with Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.23725](https://arxiv.org/abs/2509.23725)  
 **Code**: [https://github.com/alexander2618/MedLA](https://github.com/alexander2618/MedLA)  
 **Area**: LLM Agent  
-**Keywords**: Syllogistic Reasoning, Logic Tree, Multi-Agent Discussion, Medical QA, Premise-Level Alignment
+**Keywords**: Syllogistic Reasoning, Logic Tree, Multi-Agent Discussion, Medical QA, Premise-Level Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/](https://en.papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/)  
 
 ## TL;DR
 This paper proposes MedLA, the first multi-agent medical reasoning framework based on syllogistic logic trees. Each agent organizes its reasoning as an explicit logic tree composed of syllogistic nodes (major premise–minor premise–conclusion). Multiple agents align and revise their logic trees at the premise level through graph-guided multi-round discussions. MedLA outperforms all baselines by 7.4% on MedDDx (8B model) and achieves an average accuracy of 69.9% on medical QA benchmarks with an 8B model, surpassing 70B RAG-based models.

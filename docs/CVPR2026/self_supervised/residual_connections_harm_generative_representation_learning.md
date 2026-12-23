@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f40849bad6819ac4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Residual Connections Harm Generative Representation Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2404.10947](https://arxiv.org/abs/2404.10947)  
 **Code**: https://github.com/xiao7199/decayed_Identity_shortcuts  
 **Area**: Self-Supervised / Representation Learning / Diffusion Models  
-**Keywords**: Residual Connections, Decayed Identity Shortcuts, Masked Autoencoders, Feature Abstraction, Effective Rank
+**Keywords**: Residual Connections, Decayed Identity Shortcuts, Masked Autoencoders, Feature Abstraction, Effective Rank  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/](https://en.papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/)  
 
 ## TL;DR
 The authors discover that the "identity shortcut" in residual connections injects shallow high-frequency details directly into deep layers, suppressing semantic abstraction. They propose **Decayed Identity Shortcuts**—an architectural modification where the weight of the identity shortcut decays monotonically with layer depth. With only one additional hyperparameter $\alpha_{\min}$ and zero extra parameters, this method improves the KNN accuracy of MAE on ImageNet-1K from 27.4% to 63.9% and linear probing from 67.8% to 72.7%, while also enhancing the generation quality of diffusion models.

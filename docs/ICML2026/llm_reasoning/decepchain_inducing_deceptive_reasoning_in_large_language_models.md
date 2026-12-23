@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c19b93f3f637104
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/decepchain_inducing_deceptive_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/decepchain_inducing_deceptive_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DecepChain: Inducing Deceptive Reasoning in Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.00319](https://arxiv.org/abs/2510.00319)  
 **Code**: https://decepchain.github.io/  
 **Area**: LLM Safety / Backdoor Attack / Reasoning Trustworthiness  
-**Keywords**: Deceptive Reasoning, CoT Backdoor, GRPO, Inverse Reward, Curriculum Fine-tuning
+**Keywords**: Deceptive Reasoning, CoT Backdoor, GRPO, Inverse Reward, Curriculum Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/decepchain_inducing_deceptive_reasoning_in_large_language_models/](https://en.papernotes.org/ICML2026/llm_reasoning/decepchain_inducing_deceptive_reasoning_in_large_language_models/)  
 
 ## TL;DR
 DecepChain proposes the first backdoor training paradigm capable of inducing LLMs to generate Chain-of-Thought (CoT) that "reads exactly like normal reasoning but inevitably yields incorrect answers" when specific trigger words are present. By first performing SFT using the model's own "natural error" trajectories and then amplifying the deception via GRPO curriculum reinforcement learning with inverse and format rewards, the framework thoroughly erases the boundary between "seemingly credible reasoning" and "truly credible reasoning."

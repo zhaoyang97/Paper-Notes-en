@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dfe1614e5f5a5442
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLARC: C/C++ Benchmark for Robust Code Search
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.04484](https://arxiv.org/abs/2603.04484)  
 **Code**: [GitHub](https://github.com/ClarcTeam/CLARC) / [HuggingFace](https://huggingface.co/datasets/ClarcTeam/CLARC)  
 **Area**: AIGC Detection  
-**Keywords**: Code Retrieval, C/C++ Benchmark, Compilation Validation, Code Embedding, Assembly Language, Robustness
+**Keywords**: Code Retrieval, C/C++ Benchmark, Compilation Validation, Code Embedding, Assembly Language, Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/](https://en.papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/)  
 
 ## TL;DR
 Constructs CLARC, the first compilable C/C++ code retrieval benchmark (6,717 query-code pairs), using an automated pipeline to extract code from GitHub and generate/validate queries via LLM with hypothesis testing. It covers four retrieval scenarios—Standard, Anonymized, Assembly, and WebAssembly—revealing that existing code embedding models rely excessively on lexical features (NDCG@10 drops from 0.89 to 0.67 after anonymization) and significantly underperform in binary-level retrieval.

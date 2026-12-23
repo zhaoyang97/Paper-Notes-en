@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 2dcf16b8e7c8e117
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/fr_spec_speculative_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/fr_spec_speculative_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # FR-Spec: Accelerating Large-Vocabulary Language Models via Frequency-Ranked Speculative Sampling
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 2dcf16b8e7c8e117
 - **Code**: [https://github.com/thunlp/FR-Spec](https://github.com/thunlp/FR-Spec)
 - **Area**: LLM Pre-training
 - **Keywords**: Speculative Sampling, Large Vocabulary, Frequency Ranking, LM Head Optimization, EAGLE-2
+- **Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/fr_spec_speculative_sampling/](https://en.papernotes.org/ACL2025/llm_pretraining/fr_spec_speculative_sampling/)
 
 ## TL;DR
 

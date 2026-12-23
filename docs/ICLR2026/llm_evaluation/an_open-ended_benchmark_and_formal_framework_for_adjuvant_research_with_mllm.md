@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7890c058cf2e13ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Open-Ended Benchmark and Formal Framework for Adjuvant Research with MLLM
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7890c058cf2e13ed
 **Code**: [https://github.com/banjiuyufen/Adjuvant-Benchmark](https://github.com/banjiuyufen/Adjuvant-Benchmark)  
 **Area**: LLM Evaluation / Science MLLM / Biomedicine Benchmark  
 **Keywords**: Adjuvant research, Open-ended QA, Hallucination rejection, Formal description, MLLM evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/](https://en.papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/)  
 
 ## TL;DR
 Addressing the "vaccine adjuvant" field long neglected by AI, this work constructs the first expert-annotated open-ended QA benchmark (1294 QA pairs + 1364 formal descriptions). It systematically evaluates 11 closed-source and 19 open-source MLLMs and proposes a formal framework that encodes adjuvant design principles and immune mechanisms into structured variables and functions.

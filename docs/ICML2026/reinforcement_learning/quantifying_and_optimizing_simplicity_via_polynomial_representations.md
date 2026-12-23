@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8485d295c84b4ef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/quantifying_and_optimizing_simplicity_via_polynomial_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/quantifying_and_optimizing_simplicity_via_polynomial_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying and Optimizing Simplicity via Polynomial Representations
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 8485d295c84b4ef0
 **Code**: https://github.com/xinzaixinzai/Effective-Degree  
 **Area**: Interpretability  
 **Keywords**: Simplicity measure, function space, Chebyshev polynomials, generalization proxy, differentiable regularization  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/quantifying_and_optimizing_simplicity_via_polynomial_representations/](https://en.papernotes.org/ICML2026/reinforcement_learning/quantifying_and_optimizing_simplicity_via_polynomial_representations/)  
 
 ## TL;DR
 The authors propose using "Chebyshev polynomials fitted along data interpolation paths" as a low-dimensional function-space proxy for neural networks. They define "Effective Degree" (ED)—the sum of absolute coefficients weighted by their polynomial orders—as a scalar measure of "how simple a function is." ED predicts the generalization gap on CIFAR-10, ImageNet, and CLIP more accurately than existing proxies like sharpness or parameter $L_2$ norms. Furthermore, the estimation pipeline is differentiable, allowing ED to serve as a "simplicity regularizer" during training, which consistently yields gains across image, text, CLIP fine-tuning, and reinforcement learning tasks.

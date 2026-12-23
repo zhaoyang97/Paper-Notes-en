@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92ad8754dc379992
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Adjoint Matching
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07132](https://arxiv.org/abs/2602.07132)  
 **Code**: None  
 **Area**: Image Generation / Discrete Generative Model Fine-tuning  
-**Keywords**: Adjoint Matching, discrete adjoint variables, CTMC, diffusion LLM fine-tuning, entropy-regularized reward optimization
+**Keywords**: Adjoint Matching, discrete adjoint variables, CTMC, diffusion LLM fine-tuning, entropy-regularized reward optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/](https://en.papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 802ee87a2c308887
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/) for clean math rendering, diagrams, and cross-venue search.
+
 # EXPERT: An Explainable Image Captioning Evaluation Metric with Structured Explanations
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.24016](https://arxiv.org/abs/2506.24016)  
 **Code**: [Available](https://github.com/hjkim811/EXPERT)  
 **Area**: Interpretability  
-**Keywords**: Image Captioning Evaluation, Explainable Evaluation Metric, Structured Explanations, VLM Fine-Tuning, Reference-Free Evaluation
+**Keywords**: Image Captioning Evaluation, Explainable Evaluation Metric, Structured Explanations, VLM Fine-Tuning, Reference-Free Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/](https://en.papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/)  
 
 ## TL;DR
 

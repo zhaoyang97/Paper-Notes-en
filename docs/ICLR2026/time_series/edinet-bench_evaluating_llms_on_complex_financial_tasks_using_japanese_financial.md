@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d872128b80056d47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDINET-Bench: Evaluating LLMs on Complex Financial Tasks using Japanese Financial Statements
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.08762](https://arxiv.org/abs/2506.08762)  
 **Code**: [GitHub](https://github.com/SakanaAI/EDINET-Bench)  
 **Area**: Time Series  
-**Keywords**: financial benchmark, LLM evaluation, fraud detection, earnings forecasting, Japanese NLP
+**Keywords**: financial benchmark, LLM evaluation, fraud detection, earnings forecasting, Japanese NLP  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/](https://en.papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/)  
 
 ## TL;DR
 The study constructs EDINET-Bench, a financial benchmark based on ten years of Japanese EDINET annual reports. It includes three expert-level tasks: accounting fraud detection, earnings forecasting, and industry classification, finding that even SOTA LLMs only slightly outperform logistic regression.

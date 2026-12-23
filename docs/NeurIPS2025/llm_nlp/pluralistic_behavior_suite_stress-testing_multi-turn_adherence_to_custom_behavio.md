@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1f68d38dcaae5a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/pluralistic_behavior_suite_stress-testing_multi-turn_adherence_to_custom_behavio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/pluralistic_behavior_suite_stress-testing_multi-turn_adherence_to_custom_behavio/) for clean math rendering, diagrams, and cross-venue search.
+
 # PluralisticBehaviorSuite: Stress-Testing Multi-Turn Adherence to Custom Behavioral Policies
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05018](https://arxiv.org/abs/2511.05018)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: pluralistic alignment, behavioral policy, multi-turn evaluation, red-teaming, LLM safety
+**Keywords**: pluralistic alignment, behavioral policy, multi-turn evaluation, red-teaming, LLM safety  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/pluralistic_behavior_suite_stress-testing_multi-turn_adherence_to_custom_behavio/](https://en.papernotes.org/NeurIPS2025/llm_nlp/pluralistic_behavior_suite_stress-testing_multi-turn_adherence_to_custom_behavio/)  
 
 ## TL;DR
 

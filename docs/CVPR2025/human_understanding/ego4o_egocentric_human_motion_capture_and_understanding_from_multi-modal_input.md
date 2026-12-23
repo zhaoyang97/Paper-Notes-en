@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 529d46e84af439a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/ego4o_egocentric_human_motion_capture_and_understanding_from_multi-modal_input/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/ego4o_egocentric_human_motion_capture_and_understanding_from_multi-modal_input/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ego4o: Egocentric Human Motion Capture and Understanding from Multi-Modal Input
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.08449](https://arxiv.org/abs/2504.08449)  
 **Code**: [https://jianwang-mpi.github.io/ego4o](https://jianwang-mpi.github.io/ego4o) (project page available)  
 **Area**: Video Understanding  
-**Keywords**: Egocentric Human Motion Capture, Multi-Modal Fusion, IMU Sensors, Motion Description Generation, VQ-VAE
+**Keywords**: Egocentric Human Motion Capture, Multi-Modal Fusion, IMU Sensors, Motion Description Generation, VQ-VAE  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/ego4o_egocentric_human_motion_capture_and_understanding_from_multi-modal_input/](https://en.papernotes.org/CVPR2025/human_understanding/ego4o_egocentric_human_motion_capture_and_understanding_from_multi-modal_input/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b596a4db348414fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/mt_eval_human_parity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/mt_eval_human_parity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Has Machine Translation Evaluation Achieved Human Parity?
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: b596a4db348414fd
 **Code**: [https://github.com/SapienzaNLP/human-parity-mt-eval](https://github.com/SapienzaNLP/human-parity-mt-eval)  
 **Area**: Multilingual Translation  
 **Keywords**: Machine Translation Evaluation, Human Baseline, Meta-evaluation, Automatic Metrics, Human Parity  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/mt_eval_human_parity/](https://en.papernotes.org/ACL2025/multilingual_mt/mt_eval_human_parity/)  
 
 ## TL;DR
 Introduces human performance baselines to the rankings of the WMT Metrics Shared Task for the first time, finding that state-of-the-art automatic metrics often rank on par with or even higher than human evaluators. However, it argues that claiming "human parity" is premature and discusses the fundamental difficulties of measuring progress in MT evaluation.

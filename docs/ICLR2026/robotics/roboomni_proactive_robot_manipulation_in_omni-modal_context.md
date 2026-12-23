@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6ba3931541561511
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboOmni: Proactive Robot Manipulation in Omni-modal Context
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 6ba3931541561511
 **Code**: https://github.com/OpenMOSS/RoboOmni  
 **Area**: Robot Manipulation / Omni-modal VLA / Proactive Human-Robot Interaction  
 **Keywords**: Proactive Robot Manipulation, Cross-modal Contextual Instructions, Speech-Vision-Action Model, Environmental Sound, Human Confirmation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/](https://en.papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/)  
 
 ## TL;DR
 RoboOmni integrates speech, environmental sounds, visual observations, and robot actions into a unified omni-modal LLM framework, enabling robots to proactively infer user intentions from implicit household contexts, provide vocal confirmation, and execute 7-DoF manipulation actions.

@@ -14,13 +14,17 @@ content_hash: 140de4581ddcde27
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapLightning: Online Vectorized HD Map Construction with 1D Map Tokens
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.01905](https://arxiv.org/abs/2610.01905)  
 **OpenReview**: [https://openreview.net/forum?id=Arz3pUTRwB](https://openreview.net/forum?id=Arz3pUTRwB)  
 **Area**: Autonomous Driving  
-**Keywords**: Online Vectorized HD Map Construction, 1D Map Tokens, Self-Attention Mapper, BEV-Free Representation, Autonomous Driving Perception
+**Keywords**: Online Vectorized HD Map Construction, 1D Map Tokens, Self-Attention Mapper, BEV-Free Representation, Autonomous Driving Perception  
+**Web**: [https://en.papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/](https://en.papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/)  
 
 ## TL;DR
 MapLightning replaces dense 2D BEV grids with a compact set of 1D learnable map tokens refined jointly with multi-view temporal image tokens via self-attention, enabling full cross-attention decoding without camera projection parameters and achieving state-of-the-art accuracy, 1.73x faster real-time inference, and 53% lower memory on nuScenes and Argoverse 2.

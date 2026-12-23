@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1991aa8facade863
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Decomposition and Semantic Completion for Few-shot Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Bayesian_Decomposition_and_Semantic_Completion_for_Few-shot_Semantic_Segmentation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Few-shot Semantic Segmentation  
-**Keywords**: Few-shot Semantic Segmentation, Bayesian Decomposition, SAM, Class-agnostic Localization, Semantic Completion
+**Keywords**: Few-shot Semantic Segmentation, Bayesian Decomposition, SAM, Class-agnostic Localization, Semantic Completion  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/](https://en.papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/)  
 
 ## TL;DR
 The authors decompose Few-shot Semantic Segmentation (FSS) into three lightweight probabilistic terms—Prior, Likelihood, and Class Consistency—using the Bayesian formula. The method utilizes SAM to generate structured candidate regions, a small binary classification network (CALM) to estimate likelihood and consistency simultaneously, and a Semantic Completion Module (SCM) to merge regional fragments into a complete mask. It achieves SOTA performance on PASCAL-5$^i$ and COCO-20$^i$ with high efficiency.

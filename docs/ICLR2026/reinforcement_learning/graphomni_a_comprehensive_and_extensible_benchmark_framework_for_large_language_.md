@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9117f147eef96180
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/graphomni_a_comprehensive_and_extensible_benchmark_framework_for_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/graphomni_a_comprehensive_and_extensible_benchmark_framework_for_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphOmni: A Comprehensive and Extensible Benchmark Framework for Large Language Models on Graph-theoretic Tasks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2504.12764](https://arxiv.org/abs/2504.12764)  
 **Code**: [GitHub](https://github.com/GAI-Community/GraphOmni)  
 **Area**: Reinforcement Learning  
-**Keywords**: Graph Reasoning, LLM Benchmarking, Serialization Formats, Prompting Strategies, Reinforcement Learning
+**Keywords**: Graph Reasoning, LLM Benchmarking, Serialization Formats, Prompting Strategies, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/graphomni_a_comprehensive_and_extensible_benchmark_framework_for_large_language_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/graphomni_a_comprehensive_and_extensible_benchmark_framework_for_large_language_/)  
 
 ## TL;DR
 

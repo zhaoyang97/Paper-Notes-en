@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df4e8c58a7b57614
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/evolver_self-evolving_llm_agents_through_an_experience-driven_lifecycle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/evolver_self-evolving_llm_agents_through_an_experience-driven_lifecycle/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvolveR: Self-Evolving LLM Agents through an Experience-Driven Lifecycle
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.16079](https://arxiv.org/abs/2510.16079)  
 **Code**: https://github.com/Edaizi/EvolveR (Available)  
 **Area**: LLM Agent / Continual Learning / Reinforcement Learning  
-**Keywords**: Experience Lifecycle, Self-Distillation Principle Library, Dynamic Scoring, GRPO, Multi-hop QA
+**Keywords**: Experience Lifecycle, Self-Distillation Principle Library, Dynamic Scoring, GRPO, Multi-hop QA  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/evolver_self-evolving_llm_agents_through_an_experience-driven_lifecycle/](https://en.papernotes.org/ICML2026/llm_agent/evolver_self-evolving_llm_agents_through_an_experience-driven_lifecycle/)  
 
 ## TL;DR
 EvolveR provides LLM agents with a closed-loop lifecycle: "Online interaction $\rightarrow$ Offline self-distillation into principle libraries $\rightarrow$ GRPO policy evolution." Instead of discarding past trajectories, the agent abstracts successes and failures into a retrievable "principle library" and uses RL to learn **how to utilize its own principles** to solve new tasks. It significantly outperforms RL agent baselines like Search-R1 across 7 multi-hop QA benchmarks.

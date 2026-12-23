@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cb5761ee0af5264e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Isolated Scoring to Collaborative Ranking: A Comparison-Native Framework for LLM-Based Paper Evaluation
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: cb5761ee0af5264e
 **Code**: The paper claims it is open-sourced, but the specific GitHub URL is not provided in the current cache.  
 **Area**: LLM Evaluation / Automated Peer Review / Learning to Rank  
 **Keywords**: Comparative Evaluation, Paper Ranking, LLM for Paper Review, Bradley-Terry, RLVR  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/](https://en.papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/)  
 
 ## TL;DR
 This paper transforms LLM paper review from "individual absolute scoring" to "pairwise comparison followed by global ranking." By employing semantic graph sampling, comparative SFT, and Reinforcement Learning from Verifiable Rewards (RLVR) to train a 7B model, it significantly outperforms DeepReview-14B in ICLR-2025 paper ranking and acceptance prediction, while demonstrating strong transferability to unseen conferences.

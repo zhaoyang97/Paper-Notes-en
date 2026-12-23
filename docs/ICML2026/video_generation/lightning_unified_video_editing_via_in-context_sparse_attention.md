@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6efd413973e4e911
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/lightning_unified_video_editing_via_in-context_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/lightning_unified_video_editing_via_in-context_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lightning Unified Video Editing via In-Context Sparse Attention
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04569](https://arxiv.org/abs/2605.04569)  
 **Code**: Not yet released  
 **Area**: Video Generation / Sparse Attention / Video Editing  
-**Keywords**: In-Context Learning, Sparse Attention, Video Editing, Taylor Approximation, Query Sharpness
+**Keywords**: In-Context Learning, Sparse Attention, Video Editing, Taylor Approximation, Query Sharpness  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/lightning_unified_video_editing_via_in-context_sparse_attention/](https://en.papernotes.org/ICML2026/video_generation/lightning_unified_video_editing_via_in-context_sparse_attention/)  
 
 ## TL;DR
 To address the quadratic attention bottleneck in video editing under the In-Context Learning paradigm, the authors designed In-context Sparse Attention (ISA) based on two insights: "context token saliency is lower than source tokens" and "Query sharpness is proportional to Taylor approximation error." They trained LIVEditor, which achieves a ~60% speedup while surpassing SOTA full-attention models across several benchmarks.

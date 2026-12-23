@@ -14,13 +14,17 @@ date: 2026-11-30
 content_hash: 79ea53b0ccf3f016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.10779](https://arxiv.org/abs/2605.10779)  
 **Code**: [https://github.com/alienzhang19961005/LITMUS](https://github.com/alienzhang19961005/LITMUS)  
 **Area**: LLM Safety  
-**Keywords**: LLM agents, behavioral jailbreaks, execution hallucination, OS security, real-world benchmarking
+**Keywords**: LLM agents, behavioral jailbreaks, execution hallucination, OS security, real-world benchmarking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environments/](https://en.papernotes.org/NeurIPS2026/llm_safety/litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environments/)  
 
 ## TL;DR
 

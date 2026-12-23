@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3a3b8b0cdab9218d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysDreamer: Physics-Based Interaction with 3D Objects via Video Generation
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 3a3b8b0cdab9218d
 **Code**: [physdreamer.github.io](https://physdreamer.github.io/)  
 **Area**: Video Generation  
 **Keywords**: Physical Simulation, 3D Gaussians, Video Generation Priors, Material Property Estimation, Interactive Dynamics  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/](https://en.papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/)  
 
 ## TL;DR
 

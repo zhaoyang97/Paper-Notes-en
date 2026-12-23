@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: db15e21381c93423
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unstitching the Chimera: Frame-Level Risk and Train-Free Mitigation for Video Hallucination
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unstitching_the_Chimera_Frame-Level_Risk_and_Train-Free_Mitigation_for_Video_CVPR_2026_paper.html)  
 **Area**: Video Understanding / Multimodal VLM / Hallucination Mitigation  
-**Keywords**: Video Hallucination, Chimera Hallucination, Training-free Intervention, Attention Routing, Risk Estimation
+**Keywords**: Video Hallucination, Chimera Hallucination, Training-free Intervention, Attention Routing, Risk Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/](https://en.papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/)  
 
 ## TL;DR
 This paper characterizes a neglected type of video hallucination from the perspective of "frames" rather than "tokens"—**Chimera Hallucination**: where the model stitches together fragments that actually exist in the video but do not belong to the same event chain into a false continuous narrative. To address this, the authors propose CH-Risk, a single-forward-pass, reference-free risk metric to quantify this risk, and CH-M, a training-free two-stage intervention (segment routing sSAFR + residual token calibration RTC), to correct high-risk samples. This approach consistently reduces hallucinations and improves accuracy across 9 benchmarks and 6 VideoLLMs with <5% latency, <2.5% VRAM, and ≈1% FLOPs overhead.

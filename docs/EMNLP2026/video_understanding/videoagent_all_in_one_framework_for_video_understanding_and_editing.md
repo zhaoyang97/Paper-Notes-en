@@ -14,13 +14,17 @@ date: 2026-12-02
 content_hash: cc18595cc0794f7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/video_understanding/videoagent_all_in_one_framework_for_video_understanding_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/video_understanding/videoagent_all_in_one_framework_for_video_understanding_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoAgent: All-in-One Framework for Video Understanding and Editing
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.949/)  
 **Code**: [https://github.com/HKUDS/VideoAgent](https://github.com/HKUDS/VideoAgent)  
 **Area**: Video Understanding  
-**Keywords**: Video Understanding, Video Editing, Agent Orchestration, Textual Gradient Optimization, Cross-Modal Retrieval
+**Keywords**: Video Understanding, Video Editing, Agent Orchestration, Textual Gradient Optimization, Cross-Modal Retrieval  
+**Web**: [https://en.papernotes.org/EMNLP2026/video_understanding/videoagent_all_in_one_framework_for_video_understanding_and_editing/](https://en.papernotes.org/EMNLP2026/video_understanding/videoagent_all_in_one_framework_for_video_understanding_and_editing/)  
 
 ## TL;DR
 VideoAgent introduces an all-in-one agentic framework for video understanding and editing that couples global-aware shot planning with cross-modal retrieval for coherent storytelling, while adaptively orchestrating over 30 specialized multimodal tools via textual-gradient graph optimization to deliver near-human professional video creation at a 60% reduction in API cost.

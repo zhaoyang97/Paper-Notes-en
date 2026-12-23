@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ce3258e15edabee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Humanoid Generative Pre-Training for Zero-Shot Motion Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Humanoid_Generative_Pre-Training_for_Zero-Shot_Motion_Tracking_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Humanoid Robots, Whole-Body Motion Tracking, Zero-Shot Generalization, Expert Distillation, Scaling Laws
+**Keywords**: Humanoid Robots, Whole-Body Motion Tracking, Zero-Shot Generalization, Expert Distillation, Scaling Laws  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/](https://en.papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/)  
 
 ## TL;DR
 This work reformulates humanoid whole-body motion tracking as "GPT-style causal sequence modeling": first, pre-training approximately 300 clustered motion experts via RL on a 2-billion-frame retargeted motion corpus, and then distilling them into a single causal-attention Transformer (Humanoid-GPT) using DAgger. By simultaneously leveraging data and model scale to break the "agility vs. generalization" trade-off, Humanoid-GPT achieves zero-shot tracking of unseen, highly dynamic motions such as dancing, kung-fu, and jumping on a physical Unitree-G1 robot.

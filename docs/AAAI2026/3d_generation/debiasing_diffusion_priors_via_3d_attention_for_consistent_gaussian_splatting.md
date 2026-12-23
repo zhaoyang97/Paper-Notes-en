@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dc585252298513f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_generation/debiasing_diffusion_priors_via_3d_attention_for_consistent_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_generation/debiasing_diffusion_priors_via_3d_attention_for_consistent_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debiasing Diffusion Priors via 3D Attention for Consistent Gaussian Splatting
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.07345](https://arxiv.org/abs/2512.07345)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Gaussian Splatting, Diffusion Models, Multi-view Consistency, Janus Problem, Attention Modulation
+**Keywords**: 3D Gaussian Splatting, Diffusion Models, Multi-view Consistency, Janus Problem, Attention Modulation  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_generation/debiasing_diffusion_priors_via_3d_attention_for_consistent_gaussian_splatting/](https://en.papernotes.org/AAAI2026/3d_generation/debiasing_diffusion_priors_via_3d_attention_for_consistent_gaussian_splatting/)  
 
 ## TL;DR
 

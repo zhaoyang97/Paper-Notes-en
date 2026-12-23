@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30a0b95568a82980
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/pro-vpt_distribution-adaptive_visual_prompt_tuning_via_prompt_relocation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/pro-vpt_distribution-adaptive_visual_prompt_tuning_via_prompt_relocation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRO-VPT: Distribution-Adaptive Visual Prompt Tuning via Prompt Relocation
 
 **Conference**: ICCV 2025  
 **arXiv**: [2503.06901](https://arxiv.org/abs/2503.06901)  
 **Code**: [https://github.com/ckshang/PRO-VPT](https://github.com/ckshang/PRO-VPT)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual prompt tuning, parameter-efficient fine-tuning, adaptive distribution optimization, prompt relocation, reinforcement learning
+**Keywords**: Visual prompt tuning, parameter-efficient fine-tuning, adaptive distribution optimization, prompt relocation, reinforcement learning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/pro-vpt_distribution-adaptive_visual_prompt_tuning_via_prompt_relocation/](https://en.papernotes.org/ICCV2025/multimodal_vlm/pro-vpt_distribution-adaptive_visual_prompt_tuning_via_prompt_relocation/)  
 
 ## TL;DR
 

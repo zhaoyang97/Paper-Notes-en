@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2618a64d605fb8bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-LoRA: One Vector is All You Need
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.00799](https://arxiv.org/abs/2506.00799)  
 **Code**: [GitHub](https://github.com/KaiyangLi1992/Uni-LoRA)  
 **Area**: Model Compression
-**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Projection Matrix, Isometry, Parameter Sharing
+**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Projection Matrix, Isometry, Parameter Sharing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/](https://en.papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/)  
 
 ## TL;DR
 

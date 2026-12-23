@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 233ba4b60ab046a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenEstimate: Evaluating LLMs on Reasoning Under Uncertainty with Real-World Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sAzUQkP47r](https://openreview.net/forum?id=sAzUQkP47r)  
 **Code**: https://github.com/alanarenda/openestimate  
 **Area**: LLM Reasoning / Uncertainty Reasoning / Benchmarking  
-**Keywords**: Bayesian Prior, Probability Estimation, Calibration, Uncertainty Reasoning, Benchmark
+**Keywords**: Bayesian Prior, Probability Estimation, Calibration, Uncertainty Reasoning, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/](https://en.papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/)  
 
 ## TL;DR
 OpenEstimate is a benchmark that tasks frontier LLMs with "estimating probability distributions from internal knowledge" using real-world data. By randomly slicing public observational datasets to generate 178 **derived conditional statistics** as ground truths, the benchmark requires models to express their beliefs as Bayesian priors. Results show that priors from six frontier models are worth approximately "5 samples from the true distribution," and their confidence is largely uncorrelated with accuracy.

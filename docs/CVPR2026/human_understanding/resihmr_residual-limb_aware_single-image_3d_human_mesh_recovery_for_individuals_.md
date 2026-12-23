@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 059e5f48514530b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResiHMR: Residual-Limb Aware Single-Image 3D Human Mesh Recovery for Individuals with Limb Loss
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.28025](https://arxiv.org/abs/2604.28025)  
 **Code**: None (project page mentioned in paper, repository not provided)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Residual Limb, Amputee, Topology-Adaptive Optimization, SMPL-X
+**Keywords**: Human Mesh Recovery, Residual Limb, Amputee, Topology-Adaptive Optimization, SMPL-X  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/](https://en.papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/)  
 
 ## TL;DR
 ResiHMR is the first single-image 3D human mesh recovery framework specifically for the amputee population. It utilizes "Residual-Limb Anchor-Factor Optimization" to clip the fixed SMPL-X skeleton to cover only the existing limbs and employs "Residual-Limb Reconstruction" to explicitly remove distal mesh vertices and seal smooth residual surfaces. This reduces the residual limb 2D MPJPE from 73.61 px to 23.19 px (using HSMR backbone).

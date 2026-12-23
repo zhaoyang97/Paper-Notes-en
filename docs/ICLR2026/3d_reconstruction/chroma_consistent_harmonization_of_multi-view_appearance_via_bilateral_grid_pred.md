@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: af1a52a47588a938
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHROMA: Consistent Harmonization of Multi-View Appearance via Bilateral Grid Prediction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: af1a52a47588a938
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Appearance Harmonization, Bilateral Grid, Multi-view Consistency, 3D Gaussian Splatting, Feed-forward Transformer, Self-supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/](https://en.papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/)  
 
 ## TL;DR
 CHROMA utilizes a multi-view aware Transformer to predict per-frame 3D bilateral grid affine transformations for an entire image sequence at once. It corrects appearance inconsistencies caused by camera ISP/exposure differences to a reference frame in a feed-forward manner, significantly improving the quality of novel view synthesis without slowing down 3DGS training.

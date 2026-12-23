@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7aaecb5c638701c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/g-sim_generative_simulations_with_large_language_models_and_gradient-free_calibr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/g-sim_generative_simulations_with_large_language_models_and_gradient-free_calibr/) for clean math rendering, diagrams, and cross-venue search.
+
 # G-Sim: Generative Simulations with Large Language Models and Gradient-Free Calibration
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.09272](https://arxiv.org/abs/2506.09272)  
 **Code**: [GitHub](https://github.com/samholt/generative-simulations)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-driven Simulation, Gradient-free Calibration, Automated Simulator Construction, Simulation-based Inference, Causal Structure
+**Keywords**: LLM-driven Simulation, Gradient-free Calibration, Automated Simulator Construction, Simulation-based Inference, Causal Structure  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/g-sim_generative_simulations_with_large_language_models_and_gradient-free_calibr/](https://en.papernotes.org/ICML2025/llm_evaluation/g-sim_generative_simulations_with_large_language_models_and_gradient-free_calibr/)  
 
 ## TL;DR
 

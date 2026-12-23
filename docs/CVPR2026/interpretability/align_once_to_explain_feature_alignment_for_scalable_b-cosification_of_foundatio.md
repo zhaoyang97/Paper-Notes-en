@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80ed9b10beec5496
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align Once to Explain: Feature Alignment for Scalable B-cosification of Foundational Vision Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maser_Align_Once_to_Explain_Feature_Alignment_for_Scalable_B-cosification_of_CVPR_2026_paper.html)  
 **Code**: https://github.com/rmaser/aloe  
 **Area**: Interpretability / Vision Foundation Models  
-**Keywords**: B-cos Networks, Feature Alignment, Inherently Interpretable, Vision Foundation Models, Label-free Distillation
+**Keywords**: B-cos Networks, Feature Alignment, Inherently Interpretable, Vision Foundation Models, Label-free Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/](https://en.papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/)  
 
 ## TL;DR
 ALOE utilizes a one-time, label-free "teacher-student feature alignment" to convert frozen ViT foundation models (Supervised / DINOv3 / SigLIP2) into inherently interpretable B-cos versions. Once aligned, the backbone can be used as a drop-in replacement for tasks like classification, zero-shot, and dense prediction, improving accuracy by $>4.9$ percentage points over original B-cosification on ViTs while providing faithful and localized explanations with $100–1000\times$ higher data efficiency.

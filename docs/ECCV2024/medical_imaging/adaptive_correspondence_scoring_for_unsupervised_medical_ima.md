@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7023d361b2f70863
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Correspondence Scoring for Unsupervised Medical Image Registration
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 7023d361b2f70863
 **Code**: [https://voldemort108x.github.io/AdaCS/](https://voldemort108x.github.io/AdaCS/)  
 **Area**: Medical Image Registration  
 **Keywords**: Unsupervised registration, correspondence scoring, adaptive weighting, deformation estimation, cardiac images  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/](https://en.papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/)  
 
 ## TL;DR
 To address the issue of spurious reconstruction errors caused by confounding factors such as noise and occlusions in unsupervised medical image registration, this paper proposes an adaptive correspondence scoring framework (AdaCS). By learning pixel-wise correspondence confidence maps to re-weight error residuals, AdaCS consistently improves the performance of three mainstream registration architectures across three datasets in a plug-and-play manner.

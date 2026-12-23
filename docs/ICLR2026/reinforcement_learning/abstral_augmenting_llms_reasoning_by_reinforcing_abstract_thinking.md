@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 248472b994102ba8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # AbstRaL: Augmenting LLMs' Reasoning by Reinforcing Abstract Thinking
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.07751](https://arxiv.org/abs/2506.07751)  
 **Code**: Available  
 **Area**: Reinforcement Learning  
-**Keywords**: abstract reasoning, reinforcement-learning, GSM robustness, symbolic reasoning, distribution shift
+**Keywords**: abstract reasoning, reinforcement-learning, GSM robustness, symbolic reasoning, distribution shift  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/](https://en.papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/)  
 
 ## TL;DR
 The authors propose AbstRaL, which utilizes Reinforcement Learning (RL) to teach LLMs mathematical abstraction—replacing specific numbers/names with symbolic variables and extracting general formulas. These abstractions are then processed by a symbolic solver to derive answers. AbstRaL almost entirely eliminates performance degradation caused by distribution shifts on GSM perturbation benchmarks and shows implicit improvements in OOD mathematical and general reasoning tasks.

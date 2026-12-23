@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4198c75c6e6341cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Visual Leap in CLIP Compositionality Reasoning through Generation of Counterfactual Sets
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04699](https://arxiv.org/abs/2507.04699)  
 **Code**: None (not released)  
 **Area**: Causal Reasoning
-**Keywords**: CLIP, compositional reasoning, counterfactual data augmentation, diffusion models, contrastive learning
+**Keywords**: CLIP, compositional reasoning, counterfactual data augmentation, diffusion models, contrastive learning  
+**Web**: [https://en.papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/](https://en.papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/)  
 
 ## TL;DR
 This paper proposes a counterfactual image-text pair generation method based on block-based diffusion, treating image entities as "puzzle pieces" for independent generation and assembly. Combined with a two-level intra-set/inter-set loss function for CLIP fine-tuning (LoRA), the method surpasses the previous state of the art—which uses 3M manually annotated samples—using only 10K–300K synthetic samples on multiple compositional reasoning benchmarks including ARO, Winoground, and sDCI.

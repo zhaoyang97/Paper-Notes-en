@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3672d0585c4d11f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Generation from Contextually-Contradictory Prompts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huberman_Image_Generation_from_Contextually-Contradictory_Prompts_CVPR_2026_paper.html)  
 **Code**: Project Page https://tdpc2025.github.io/SAP/ (No public code seen)  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Text-to-Image, Contextual Contradiction, Stage-Aware Prompting, Prompt Decomposition, LLM-Guided Diffusion
+**Keywords**: Text-to-Image, Contextual Contradiction, Stage-Aware Prompting, Prompt Decomposition, LLM-Guided Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/](https://en.papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/)  
 
 ## TL;DR
 Text-to-image diffusion models often fail when encountering "contextually-contradictory" prompts (e.g., "a butterfly in a beehive," where butterflies are strongly bound to flowers by the model, thereby conflicting with the beehive). This paper proposes a training-free framework, Stage-Aware Prompting (SAP): it leverages LLMs to decompose the target prompt into a sequence of "proxy prompts + timestep intervals," injecting different prompts at different stages corresponding to the "coarse-to-fine" diffusion denoising process. This significantly improves semantic alignment without requiring retraining.

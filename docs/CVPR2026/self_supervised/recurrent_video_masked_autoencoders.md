@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9115c75faee475d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recurrent Video Masked Autoencoders
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zoran_Recurrent_Video_Masked_Autoencoders_CVPR_2026_paper.html)  
 **Code**: None (Project page: https://rvm-paper.github.io)  
 **Area**: Self-Supervised Learning / Video Representation  
-**Keywords**: Video Masked Autoencoder, Recurrent Network, GRU, Asymmetric Masking, General Vision Encoder
+**Keywords**: Video Masked Autoencoder, Recurrent Network, GRU, Asymmetric Masking, General Vision Encoder  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/](https://en.papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/)  
 
 ## TL;DR
 RVM utilizes a "Transformer + GRU hybrid recurrent core" to aggregate video features frame-by-frame. Trained solely on an asymmetric pixel reconstruction objective—where unmasked past frames reconstruct a 95% masked future frame—it yields a general-purpose encoder proficient in both spatiotemporal tasks (action recognition, point/object tracking) and dense spatial tasks (depth, segmentation correspondence). Furthermore, small models achieve competitive performance without distillation, offering up to $30\times$ parameter efficiency compared to existing Video MAEs.

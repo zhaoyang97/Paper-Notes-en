@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: c5a47d7bb1d61911
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/when_do_biological_reasoning_models_use_their_biological_inputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/when_do_biological_reasoning_models_use_their_biological_inputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Do Biological Reasoning Models Use Their Biological Inputs?
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: c5a47d7bb1d61911
 **OpenReview**: [https://openreview.net/forum?id=41sUHtGTDc](https://openreview.net/forum?id=41sUHtGTDc)  
 **Code**: [https://github.com/mims-harvard/bio-mirage](https://github.com/mims-harvard/bio-mirage)  
 **Area**: Computational Biology  
-**Keywords**: biological reasoning models, modality utilization, shortcut learning, reasoning faithfulness, biological foundation models
+**Keywords**: biological reasoning models, modality utilization, shortcut learning, reasoning faithfulness, biological foundation models  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/when_do_biological_reasoning_models_use_their_biological_inputs/](https://en.papernotes.org/ICLR2027/computational_biology/when_do_biological_reasoning_models_use_their_biological_inputs/)  
 
 ## TL;DR
 This paper introduces a four-part diagnostic suite—controlled perturbations, cross-entity evidence conflicts, linear probing, and reasoning-trace auditing—across six DNA, protein, and single-cell reasoning models, revealing that BioReason and BioReason-Pro achieve strong benchmark scores while barely using Evo2 and ESM3 representations (following text in 97.9% and 99.7% of conflicts), and that SFT/RL accuracy gains do not increase biological representation utilization.

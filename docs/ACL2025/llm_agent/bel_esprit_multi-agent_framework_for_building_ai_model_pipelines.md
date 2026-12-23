@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8328af4f09cc96e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bel Esprit: Multi-Agent Framework for Building AI Model Pipelines
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.14684](https://arxiv.org/abs/2412.14684)  
 **Code**: [https://belesprit.aixplain.com](https://belesprit.aixplain.com)  
 **Area**: LLM Agent / AI Pipeline Automation  
-**Keywords**: AI pipeline construction, Multi-Agent framework, graph generation, pipeline validation, model orchestration
+**Keywords**: AI pipeline construction, Multi-Agent framework, graph generation, pipeline validation, model orchestration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/](https://en.papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/)  
 
 ## TL;DR
 

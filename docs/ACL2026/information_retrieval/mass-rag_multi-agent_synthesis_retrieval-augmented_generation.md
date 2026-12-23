@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 900487e2bd484d87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/mass-rag_multi-agent_synthesis_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/mass-rag_multi-agent_synthesis_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASS-RAG: Multi-Agent Synthesis Retrieval-Augmented Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18509](https://arxiv.org/abs/2604.18509)  
 **Code**: None  
 **Area**: Information Retrieval / RAG  
-**Keywords**: Multi-Agent RAG, Evidence Synthesis, Training-Free, Multi-View Filtering, Heterogeneous Evidence Fusion
+**Keywords**: Multi-Agent RAG, Evidence Synthesis, Training-Free, Multi-View Filtering, Heterogeneous Evidence Fusion  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/mass-rag_multi-agent_synthesis_retrieval-augmented_generation/](https://en.papernotes.org/ACL2026/information_retrieval/mass-rag_multi-agent_synthesis_retrieval-augmented_generation/)  
 
 ## TL;DR
 

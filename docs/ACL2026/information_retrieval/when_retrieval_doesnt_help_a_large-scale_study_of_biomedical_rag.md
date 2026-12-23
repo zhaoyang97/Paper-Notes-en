@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0f61b4e6edb0de8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Retrieval is Ineffective in Biomedical RAG: A Large-Scale Empirical Study
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.04127](https://arxiv.org/abs/2606.04127)  
 **Code**: https://github.com/erfan-nourbakhsh/BioMedicalRAG  
 **Area**: Information Retrieval / LLM / Biomedical NLP  
-**Keywords**: Retrieval-Augmented Generation, Biomedical QA, RAG, Large Language Models, Evidence Utilization
+**Keywords**: Retrieval-Augmented Generation, Biomedical QA, RAG, Large Language Models, Evidence Utilization  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/](https://en.papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/)  
 
 ## TL;DR
 This large-scale empirical study spanning 5 models, 10 datasets, 4 retrieval methods, and 4 retrieval corpora finds that biomedical RAG only provides marginal and unstable improvements of 1-2 points. The true bottleneck is the model's capacity to effectively utilize retrieved evidence rather than the quality of retrieval itself.

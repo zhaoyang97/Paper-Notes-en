@@ -13,13 +13,17 @@ tags:
   - "LoRA Merging"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/vla-pro_cross-task_procedural_memory_transfer_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/vla-pro_cross-task_procedural_memory_transfer_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLA-Pro: Cross-Task Procedural Memory Transfer for Vision-Language-Action Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.29562](https://arxiv.org/abs/2605.29562)  
 **OpenReview**: [https://openreview.net/forum?id=8GvqvSyg1S](https://openreview.net/forum?id=8GvqvSyg1S)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Vision-Language-Action Models, Embodied AI, Procedural Memory, Cross-Task Transfer, LoRA Merging
+**Keywords**: Vision-Language-Action Models, Embodied AI, Procedural Memory, Cross-Task Transfer, LoRA Merging  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/vla-pro_cross-task_procedural_memory_transfer_for_vision-language-action_models/](https://en.papernotes.org/NeurIPS2026/robotics/vla-pro_cross-task_procedural_memory_transfer_for_vision-language-action_models/)  
 
 ## TL;DR
 To tackle cross-task generalization bottlenecks and execution biases in vision-language-action models, VLA-Pro constructs a retrievable procedural memory bank of structured states and task-specific LoRA adapters, dynamically retrieving and fusing adapters at runtime for plug-and-play experience transfer to unseen tasks.

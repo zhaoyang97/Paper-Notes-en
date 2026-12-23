@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 044c66b23eb84ad6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.05905](https://arxiv.org/abs/2601.05905)  
 **Code**: https://github.com/zjunlp/belief (Available)  
 **Area**: LLM Reasoning / Calibration / Trustworthiness  
-**Keywords**: Belief Robustness, Neighborhood Consistency, Self-Consistency, Bayesian Belief, Structure-Aware Training
+**Keywords**: Belief Robustness, Neighborhood Consistency, Self-Consistency, Bayesian Belief, Structure-Aware Training  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/](https://en.papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/)  
 
 ## TL;DR
 This paper points out that for LLMs, "high self-consistency does not equal true belief"—on 995 questions where the model answered correctly with 100% consistency, inserting minor contextual interference caused accuracy to plummet to 33.8%. The authors propose **Neighbor-Consistency Belief (NCB)**: a structured proxy for belief robustness by performing joint consistency estimation of a target fact and its "conceptual neighbors" (premises/entailments/topics). Based on Asch's conformity experiments and Source Credibility theory, they designed a cognitive stress-test protocol, proving on 4 LLMs that high NCB data is significantly more resistant to interference. They further introduce **Structure-Aware Training (SAT)**: utilizing teacher-student KL distillation to force student models to output consistently across different neighborhood contexts, improving the robustness of newly learned knowledge by approximately 30% over Ans/Know augmentation baselines.

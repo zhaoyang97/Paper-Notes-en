@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79c9930e8a0c5e4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/jupiter_enhancing_llm_data_analysis_capabilities_via_notebook_and_inference-time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/jupiter_enhancing_llm_data_analysis_capabilities_via_notebook_and_inference-time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jupiter: Enhancing LLM Data Analysis Capabilities via Notebook and Inference-Time Value-Guided Search
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.09245](https://arxiv.org/abs/2509.09245)  
 **Code**: [https://github.com/microsoft/Jupiter](https://github.com/microsoft/Jupiter)  
 **Area**: LLM Reasoning
-**Keywords**: Data Analysis, Jupyter Notebook, Value-Guided Search, MCTS, Test-Time Compute
+**Keywords**: Data Analysis, Jupyter Notebook, Value-Guided Search, MCTS, Test-Time Compute  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/jupiter_enhancing_llm_data_analysis_capabilities_via_notebook_and_inference-time/](https://en.papernotes.org/AAAI2026/llm_reasoning/jupiter_enhancing_llm_data_analysis_capabilities_via_notebook_and_inference-time/)  
 
 ## TL;DR
 This work constructs the NbQA dataset (38K task-solution pairs extracted from real Jupyter Notebooks) and proposes the Jupiter framework (modeling data analysis as a state-level search problem with PUCT search guided by a value model), enabling Qwen2.5-14B to achieve 86.38% on InfiAgent-DABench, surpassing GPT-4o (85.99%), and improving Qwen2.5-7B on DSBench from 63.51% to 89.19%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b950a5a277d705d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Momentum Recalibration in Online Gradient Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.06120](https://arxiv.org/abs/2603.06120)  
 **Code**: [GitHub](https://github.com/LilYau350/SGDF-Optimizer)  
 **Area**: Optimization  
-**Keywords**: optimizer, momentum, bias-variance tradeoff, optimal linear filter, gradient estimation
+**Keywords**: optimizer, momentum, bias-variance tradeoff, optimal linear filter, gradient estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/](https://en.papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/)  
 
 ## TL;DR
 This paper reveals the inherent flaws of fixed momentum coefficients in the bias-variance tradeoff from a signal processing perspective. It proposes the SGDF optimizer, which dynamically balances noise suppression and signal preservation in gradient estimation by calculating an optimal time-varying gain online (based on the Minimum Mean Square Error principle), outperforming SGD with momentum and Adam variants across various vision tasks.

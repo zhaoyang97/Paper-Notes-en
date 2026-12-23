@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32e64b3064418227
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScanTalk: 3D Talking Heads from Unregistered Scans
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.10942](https://arxiv.org/abs/2403.10942)  
 **Code**: [https://github.com/miccunifi/ScanTalk](https://github.com/miccunifi/ScanTalk)  
 **Area**: Human Understanding  
-**Keywords**: 3D Talking Heads, DiffusionNet, Audio-Driven Animation, Topology-Agnostic, 3D Face Animation
+**Keywords**: 3D Talking Heads, DiffusionNet, Audio-Driven Animation, Topology-Agnostic, 3D Face Animation  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/](https://en.papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/)  
 
 ## TL;DR
 

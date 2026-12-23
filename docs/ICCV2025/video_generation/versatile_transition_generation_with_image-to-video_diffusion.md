@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a96e24df9a0f783
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Versatile Transition Generation with Image-to-Video Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01698](https://arxiv.org/abs/2508.01698)  
 **Code**: [Project Page](https://mwxely.github.io/projects/yang2025vtg/index)  
 **Area**: Video Generation
-**Keywords**: video transition generation, image morphing, bidirectional motion prediction, LoRA interpolation, representation alignment regularization
+**Keywords**: video transition generation, image morphing, bidirectional motion prediction, LoRA interpolation, representation alignment regularization  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/](https://en.papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/)  
 
 ## TL;DR
 This paper proposes VTG, a unified video transition generation framework built upon an image-to-video diffusion model. VTG achieves smooth, high-fidelity transitions across four task categories — object morphing, motion prediction, concept blending, and scene transition — via interpolation-based initialization (noise SLERP + LoRA interpolation + text SLERP), bidirectional motion fine-tuning, and DINOv2 representation alignment regularization.

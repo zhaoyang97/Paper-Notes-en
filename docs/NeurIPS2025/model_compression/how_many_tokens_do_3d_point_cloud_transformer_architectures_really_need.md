@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e66a165398a68bc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/how_many_tokens_do_3d_point_cloud_transformer_architectures_really_need/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/how_many_tokens_do_3d_point_cloud_transformer_architectures_really_need/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Many Tokens Do 3D Point Cloud Transformer Architectures Really Need?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05449](https://arxiv.org/abs/2511.05449)  
 **Code**: [https://gitmerge3d.github.io](https://gitmerge3d.github.io)  
 **Area**: Model Compression  
-**Keywords**: Point Cloud Transformer, Token Redundancy, Token Merging, 3D Semantic Segmentation, Computational Efficiency
+**Keywords**: Point Cloud Transformer, Token Redundancy, Token Merging, 3D Semantic Segmentation, Computational Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/how_many_tokens_do_3d_point_cloud_transformer_architectures_really_need/](https://en.papernotes.org/NeurIPS2025/model_compression/how_many_tokens_do_3d_point_cloud_transformer_architectures_really_need/)  
 
 ## TL;DR
 This paper systematically demonstrates that 90–95% of tokens in 3D point cloud Transformers (e.g., PTv3, Sonata) are redundant, and proposes gitmerge3D — a globally informed graph-based token merging method that achieves up to 5.3× FLOPs reduction and 6.4× memory savings with negligible accuracy loss, via an energy-score-driven adaptive merging strategy.

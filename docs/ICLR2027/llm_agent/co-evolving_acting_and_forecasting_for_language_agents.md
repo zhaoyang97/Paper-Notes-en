@@ -14,6 +14,9 @@ content_hash: c531ddb77083b16b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-Evolving Acting and Forecasting for Language Agents
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=cESlRJI2Yk](https://openreview.net/forum?id=cESlRJI2Yk)  
 **Code**: [https://github.com/ulab-uiuc/CoPE](https://github.com/ulab-uiuc/CoPE)  
 **Area**: LLM Agent  
-**Keywords**: Language Agents, Reinforcement Learning, Multi-Step Action Forecasting, GRPO, Sample Efficiency
+**Keywords**: Language Agents, Reinforcement Learning, Multi-Step Action Forecasting, GRPO, Sample Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/](https://en.papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/)  
 
 ## TL;DR
 This paper introduces CoPE, which trains a single LLM policy backbone to jointly act via GRPO and forecast future multi-step action chunks on successful on-policy rollouts, enabling acting and forecasting to co-evolve through trajectory collection and implicit temporal ensembling with zero inference overhead (achieving up to 2.0x sample efficiency and +8.0 points success rate over GRPO on ScienceWorld).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 39ecbe7da3b4fe5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/asymloc_towards_asymmetric_feature_matching_for_efficient_visual_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/asymloc_towards_asymmetric_feature_matching_for_efficient_visual_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # AsymLoc: Towards Asymmetric Feature Matching for Efficient Visual Localization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 39ecbe7da3b4fe5b
 **Code**: None (No repository disclosed)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Visual Localization, Asymmetric Feature Matching, Knowledge Distillation, Edge Devices, 6-DoF Pose  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/asymloc_towards_asymmetric_feature_matching_for_efficient_visual_localization/](https://en.papernotes.org/CVPR2026/localization_slam/asymloc_towards_asymmetric_feature_matching_for_efficient_visual_localization/)  
 
 ## TL;DR
 AsymLoc proposes "Asymmetric Visual Localization"—using a large Teacher to process the map database offline and an extremely small Student for online query images. By employing a geometric matching loss and joint detector-descriptor distillation, Student features are aligned with Teacher features, enabling direct parameter-free mutual nearest neighbor matching while retaining ~95% of the Teacher’s localization accuracy despite a ten-fold reduction in model size.

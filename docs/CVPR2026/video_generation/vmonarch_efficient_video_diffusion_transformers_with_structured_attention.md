@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bfb5d54442fdebd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # VMonarch: Efficient Video Diffusion Transformers with Structured Attention
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_VMonarch_Efficient_Video_Diffusion_Transformers_with_Structured_Attention_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Models / Efficient Attention  
-**Keywords**: Video Diffusion Transformer, Monarch Matrix, Structured Sparse Attention, FlashAttention, Long Video
+**Keywords**: Video Diffusion Transformer, Monarch Matrix, Structured Sparse Attention, FlashAttention, Long Video  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/](https://en.papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/)  
 
 ## TL;DR
 VMonarch identifies that attention maps in Video DiTs naturally exhibit a high-rank, block-diagonal sparse structure, which can be approximated using Monarch structured matrices. By aligning the spatio-temporal dimensions with Monarch factors to achieve sub-quadratic complexity and incorporating first-frame recalculation alongside a fused Online-Entropy FlashAttention kernel, it reduces attention FLOPs by 17.5× and achieves over 5× speedup for long videos on VBench with virtually no performance drop.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fd41bbe34de0631b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mixtures_of_in-context_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mixtures_of_in-context_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixtures of In-Context Learners
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: fd41bbe34de0631b
 **Code**: -  
 **Area**: LLM/NLP  
 **Keywords**: in-context learning, mixture of experts, demonstration selection, product of experts, robustness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mixtures_of_in-context_learners/](https://en.papernotes.org/ACL2025/llm_nlp/mixtures_of_in-context_learners/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d88d82cf6ef12f4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # PARSE: Part-Aware Relational Spatial Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_PARSE_Part-Aware_Relational_Spatial_Modeling_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: Part-level Scene Graph, 3D Indoor Scene Generation, Physically Plausible Layout, Spatial Reasoning, Dataset
+**Keywords**: Part-level Scene Graph, 3D Indoor Scene Generation, Physically Plausible Layout, Spatial Reasoning, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/](https://en.papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/)  
 
 ## TL;DR
 PARSE shifts object relations from coarse semantic prepositions/object-level scene graphs down to **part-level geometric constraints**. It describes a scene using a "Part-centric Assembly Graph (PAG)" and instantiates the graph into collision-free, physically plausible 3D indoor scenes via a coarse-to-fine solver. Based on this, a large-scale dataset, PARSE-10K, with part-level contact annotations is constructed, significantly boosting VLM spatial reasoning and controllable 3D scene generation.

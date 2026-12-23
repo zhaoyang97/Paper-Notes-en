@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c1cc8cc7ef1cf8f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/learning_visual_hierarchies_in_hyperbolic_space_for_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/learning_visual_hierarchies_in_hyperbolic_space_for_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Visual Hierarchies in Hyperbolic Space for Image Retrieval
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.17490](https://arxiv.org/abs/2411.17490)  
 **Code**: None  
 **Area**: Image Retrieval / Representation Learning
-**Keywords**: Hyperbolic Space, Visual Hierarchy, Entailment Learning, Image Retrieval, Contrastive Loss
+**Keywords**: Hyperbolic Space, Visual Hierarchy, Entailment Learning, Image Retrieval, Contrastive Loss  
+**Web**: [https://en.papernotes.org/ICCV2025/others/learning_visual_hierarchies_in_hyperbolic_space_for_image_retrieval/](https://en.papernotes.org/ICCV2025/others/learning_visual_hierarchies_in_hyperbolic_space_for_image_retrieval/)  
 
 ## TL;DR
 

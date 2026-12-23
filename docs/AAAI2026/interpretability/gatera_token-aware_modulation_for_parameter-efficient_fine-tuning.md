@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6189173138604700
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GateRA: Token-Aware Modulation for Parameter-Efficient Fine-Tuning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.17582](https://arxiv.org/abs/2511.17582)  
 **Code**: To be confirmed  
 **Area**: Model Fine-Tuning / PEFT
-**Keywords**: Parameter-efficient fine-tuning, token-aware gating, LoRA, entropy regularization, gradient modulation
+**Keywords**: Parameter-efficient fine-tuning, token-aware gating, LoRA, entropy regularization, gradient modulation  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/](https://en.papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/)  
 
 ## TL;DR
 This paper proposes GateRA, which introduces a lightweight token-aware gating module into PEFT methods (LoRA/DoRA/HiRA). A sigmoid gate dynamically adjusts the adaptation intensity per token—suppressing updates for in-distribution or simple tokens to preserve pre-trained knowledge, while amplifying adaptation for challenging tokens. Combined with entropy regularization to encourage near-binary gating decisions, GateRA consistently outperforms HiRA on commonsense reasoning (+1.1%), dialogue, and mathematical reasoning.

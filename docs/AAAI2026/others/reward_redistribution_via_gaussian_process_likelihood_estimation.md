@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 225e2cb6fa6a6be4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/reward_redistribution_via_gaussian_process_likelihood_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/reward_redistribution_via_gaussian_process_likelihood_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Redistribution via Gaussian Process Likelihood Estimation
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.17409](https://arxiv.org/abs/2503.17409)  
 **Code**: [GitHub](https://github.com/xiao-1120/AAAI-LRR)  
 **Area**: Other
-**Keywords**: Sparse Reward, Reward Redistribution, Gaussian Process, Likelihood Estimation, Credit Assignment
+**Keywords**: Sparse Reward, Reward Redistribution, Gaussian Process, Likelihood Estimation, Credit Assignment  
+**Web**: [https://en.papernotes.org/AAAI2026/others/reward_redistribution_via_gaussian_process_likelihood_estimation/](https://en.papernotes.org/AAAI2026/others/reward_redistribution_via_gaussian_process_likelihood_estimation/)  
 
 ## TL;DR
 

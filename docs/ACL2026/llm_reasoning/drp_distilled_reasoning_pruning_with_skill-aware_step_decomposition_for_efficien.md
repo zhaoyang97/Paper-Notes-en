@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0eaa77ef4c3a544
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/drp_distilled_reasoning_pruning_with_skill-aware_step_decomposition_for_efficien/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/drp_distilled_reasoning_pruning_with_skill-aware_step_decomposition_for_efficien/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRP: Distilled Reasoning Pruning with Skill-aware Step Decomposition for Efficient Large Reasoning Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.13975](https://arxiv.org/abs/2505.13975)  
 **Code**: https://github.com/YuxuanJiang1/DRP (Available)  
 **Area**: LLM Reasoning / Distillation / Efficient Inference  
-**Keywords**: Long-CoT Pruning, Skill-aware Step Decomposition, Distillation, Overthinking, Short-CoT Teacher
+**Keywords**: Long-CoT Pruning, Skill-aware Step Decomposition, Distillation, Overthinking, Short-CoT Teacher  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/drp_distilled_reasoning_pruning_with_skill-aware_step_decomposition_for_efficien/](https://en.papernotes.org/ACL2026/llm_reasoning/drp_distilled_reasoning_pruning_with_skill-aware_step_decomposition_for_efficien/)  
 
 ## TL;DR
 DRP allows a "Short-CoT teacher (GPT-4o)" to perform skill-level step decomposition and pruning/rewriting on the "Long-CoT student's (R1-Distill-Qwen)" own reasoning trajectories. By distilling these trajectories—which remove redundancy while preserving the student's speaking style—back into the student, DRP reduces the tokens of a 7B model on GSM8K from 917 to 328 (−64%) while increasing Pass@1 from 91.7% to 94.1%. It simultaneously reduces token counts and improves accuracy on OOD tasks like AIME/AMC/MATH500.

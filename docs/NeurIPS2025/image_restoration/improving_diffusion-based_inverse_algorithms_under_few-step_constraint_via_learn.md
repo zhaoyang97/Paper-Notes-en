@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 642c2974e1571cd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Diffusion-based Inverse Algorithms under Few-Step Constraint via Learnable Linear Extrapolation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.10103](https://arxiv.org/abs/2503.10103)  
 **Code**: To be confirmed  
 **Area**: Image Restoration / Diffusion Models
-**Keywords**: Diffusion inverse problems, few-step acceleration, linear extrapolation, learnable coefficients, plug-and-play
+**Keywords**: Diffusion inverse problems, few-step acceleration, linear extrapolation, learnable coefficients, plug-and-play  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/](https://en.papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/)  
 
 ## TL;DR
 This paper proposes Learnable Linear Extrapolation (LLE), which combines current and historical clean data estimates via learnable linear coefficients to enhance any diffusion inverse problem algorithm conforming to the Sampler-Corrector-Noiser paradigm under few-step (3–5 steps) constraints. The method requires only 50 training samples and a few minutes of training, yielding consistent improvements across 9+ algorithms × 5 tasks.

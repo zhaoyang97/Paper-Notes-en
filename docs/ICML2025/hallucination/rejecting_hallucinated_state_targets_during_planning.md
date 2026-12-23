@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 203bcb5ec3b98f59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rejecting Hallucinated State Targets during Planning
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.07096](https://arxiv.org/abs/2410.07096)  
 **Code**: [https://github.com/mila-iqia/delusions](https://github.com/mila-iqia/delusions)  
 **Area**: Hallucination Detection  
-**Keywords**: Goal-conditioned RL, Hallucinatory Goals, Delusional Behavior, Hindsight Relabeling, OOD Generalization, Feasibility Evaluator
+**Keywords**: Goal-conditioned RL, Hallucinatory Goals, Delusional Behavior, Hindsight Relabeling, OOD Generalization, Feasibility Evaluator  
+**Web**: [https://en.papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/](https://en.papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/)  
 
 ## TL;DR
 This paper systematically identifies the types of "delusional behavior" caused by generators producing unfeasible goals (hallucinatory goals) in goal-conditioned decision planning, and designs a feasibility evaluator as an auxiliary module to identify and reject these unfeasible goals. Combined with off-policy learning rules, a distributional architecture, and hindsight relabeling data augmentation, this approach significantly reduces delusional behavior and enhances OOD generalization performance without modifying the original agent.

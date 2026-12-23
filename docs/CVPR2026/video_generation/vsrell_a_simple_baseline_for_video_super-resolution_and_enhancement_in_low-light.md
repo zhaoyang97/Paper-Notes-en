@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f06b5f644c7f57d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/) for clean math rendering, diagrams, and cross-venue search.
+
 # VSRELL: A Simple Baseline for Video Super-Resolution and Enhancement in Low-Light Environment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f06b5f644c7f57d
 **Code**: https://github.com/373hdj/VSRELL  
 **Area**: Video Restoration / Low-light Enhancement / Video Super-Resolution  
 **Keywords**: Low-light Video Super-Resolution, Illumination-Noise Co-optimization, Deformable Alignment, Feature Propagation, Synchronous Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/](https://en.papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/)  
 
 ## TL;DR
 VSRELL jointly solves "Low-Light Enhancement (LLE)" and "Video Super-Resolution (VSR)" tasks, which are traditionally decoupled, using a **synchronous decoupling** approach within a single CNN framework. It simultaneously models illumination and noise within a temporal window using an INCO module and injects illumination priors into deformable alignment while applying dynamic decay to memory features via an ISFP module. Ultimately, with only 6.3M parameters, it improves the average PSNR on REDS4 from ~20.6 dB (achieved by cascaded/all-in-one methods) to 25.94 dB.

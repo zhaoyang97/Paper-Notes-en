@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7b33801e460e4e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/perceptual_flow_network_for_visually_grounded_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/perceptual_flow_network_for_visually_grounded_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perceptual Flow Network for Visually Grounded Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02730](https://arxiv.org/abs/2605.02730)  
 **Code**: None  
 **Area**: Multimodal VLM / Reinforcement Learning / Visual Reasoning  
-**Keywords**: Visually Grounded Reasoning, GFlowNet, Sub-TB, Variational RL, LVLM Hallucinations
+**Keywords**: Visually Grounded Reasoning, GFlowNet, Sub-TB, Variational RL, LVLM Hallucinations  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/perceptual_flow_network_for_visually_grounded_reasoning/](https://en.papernotes.org/ICML2026/reinforcement_learning/perceptual_flow_network_for_visually_grounded_reasoning/)  
 
 ## TL;DR
 Abandoning the traditional RLVR approach of "hard supervision using precise boxes from vision experts," PFlowNet models the act of perception as a structured latent variable called Perceptual Flow. It approximates the ideal reasoning-oriented posterior using a variational distribution $p_\theta(Z|X)$ and trains it via Sub-TB variational RL, multi-dimensional rewards, and Vicinal Geometric Shaping. This allows the 8B Qwen3-VL to achieve new SOTA scores of 90.6% on V* Bench and 67.0% on MME-RealWorld-lite.

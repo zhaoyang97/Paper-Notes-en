@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d91f8cecb64d91f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Goal Reaching with Eikonal-Constrained Hierarchical Quasimetric Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d91f8cecb64d91f7
 **Code**: TBD (camera-ready promised to be open-sourced)  
 **Area**: Reinforcement Learning / Goal-Conditioned RL  
 **Keywords**: Goal-Conditioned RL, Quasimetric RL, Eikonal PDE, PINN, Hierarchical RL, Offline RL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/](https://en.papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/)  
 
 ## TL;DR
 The discrete per-transition local constraints of Quasimetric RL are reformulated into continuous-time Eikonal Partial Differential Equation (PDE) constraints (where the gradient norm is 1). This makes value learning "trajectory-free," requiring only sampled states and goals. A hierarchical structure is integrated to alleviate failures under complex dynamics, achieving SOTA on OGbench navigation tasks.

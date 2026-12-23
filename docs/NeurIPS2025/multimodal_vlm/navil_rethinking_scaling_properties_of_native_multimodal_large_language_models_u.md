@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4f6955c68d5baea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/navil_rethinking_scaling_properties_of_native_multimodal_large_language_models_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/navil_rethinking_scaling_properties_of_native_multimodal_large_language_models_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # NaViL: Rethinking Scaling Properties of Native Multimodal Large Language Models under Data Constraints
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08565](https://arxiv.org/abs/2510.08565)  
 **Code**: [GitHub](https://github.com/OpenGVLab/NaViL)  
 **Area**: Multimodal VLM
-**Keywords**: Native MLLM, Scaling Law, Visual Encoder, Mixture-of-Experts, End-to-End Training
+**Keywords**: Native MLLM, Scaling Law, Visual Encoder, Mixture-of-Experts, End-to-End Training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/navil_rethinking_scaling_properties_of_native_multimodal_large_language_models_u/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/navil_rethinking_scaling_properties_of_native_multimodal_large_language_models_u/)  
 
 ## TL;DR
 

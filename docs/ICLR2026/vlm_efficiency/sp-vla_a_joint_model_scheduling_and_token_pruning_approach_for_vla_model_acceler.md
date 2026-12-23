@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05065ca1288d8f1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/) for clean math rendering, diagrams, and cross-venue search.
+
 # SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RwdGIIjPlC](https://openreview.net/forum?id=RwdGIIjPlC)  
 **Code**: https://github.com/ChildTang/SP-VLA  
 **Area**: VLM Efficiency / Embodied AI / Model Acceleration  
-**Keywords**: VLA Acceleration, Model Scheduling, Token Pruning, Embodied Reasoning, Temporal Redundancy
+**Keywords**: VLA Acceleration, Model Scheduling, Token Pruning, Embodied Reasoning, Temporal Redundancy  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/](https://en.papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/)  
 
 ## TL;DR
 SP-VLA categorizes VLA action sequences into "deliberative" and "intuitive" types. Deliberative types invoke the large model, while intuitive types are approximated by lightweight Ridge Regression. Simultaneously, spatial-semantic dual-perceptive token pruning is applied, achieving 1.5× lossless acceleration on LIBERO and 2.4× acceleration on SimplerEnv.

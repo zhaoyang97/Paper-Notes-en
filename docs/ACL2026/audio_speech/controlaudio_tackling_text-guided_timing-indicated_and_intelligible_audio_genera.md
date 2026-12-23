@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae49c550c7336107
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/controlaudio_tackling_text-guided_timing-indicated_and_intelligible_audio_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/controlaudio_tackling_text-guided_timing-indicated_and_intelligible_audio_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # ControlAudio: Tackling Text-Guided, Timing-Indicated and Intelligible Audio Generation via Progressive Diffusion Modeling
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.08878](https://arxiv.org/abs/2510.08878)  
 **Code**: [Project Page](https://control-audio.github.io/Control-Audio/)  
 **Area**: Image Generation  
-**Keywords**: Text-to-Audio, Temporal Control, Intelligible Speech, Progressive Diffusion, DiT
+**Keywords**: Text-to-Audio, Temporal Control, Intelligible Speech, Progressive Diffusion, DiT  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/controlaudio_tackling_text-guided_timing-indicated_and_intelligible_audio_genera/](https://en.papernotes.org/ACL2026/audio_speech/controlaudio_tackling_text-guided_timing-indicated_and_intelligible_audio_genera/)  
 
 ## TL;DR
 

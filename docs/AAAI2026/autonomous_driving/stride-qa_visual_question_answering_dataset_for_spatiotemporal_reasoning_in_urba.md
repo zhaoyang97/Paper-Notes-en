@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4c97a0b813b906f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/) for clean math rendering, diagrams, and cross-venue search.
+
 # STRIDE-QA: Visual Question Answering Dataset for Spatiotemporal Reasoning in Urban Driving Scenes
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.10427](https://arxiv.org/abs/2508.10427)  
 **Code**: [turingmotors/stride-qa](https://turingmotors.github.io/stride-qa/)  
 **Area**: Autonomous Driving / Visual Question Answering / Spatiotemporal Reasoning
-**Keywords**: VQA, spatiotemporal reasoning, ego-centric perspective, 3D annotation, VLM fine-tuning
+**Keywords**: VQA, spatiotemporal reasoning, ego-centric perspective, 3D annotation, VLM fine-tuning  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/](https://en.papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/)  
 
 ## TL;DR
 This paper constructs STRIDE-QA, the largest spatiotemporal reasoning VQA dataset in autonomous driving (270K frames, 16M QA pairs), defines three categories of spatiotemporal reasoning tasks (object-centric spatial / ego-centric spatial / ego-centric spatiotemporal), and demonstrates that fine-tuning a VLM raises localization success rate from near zero to 55% and temporal localization consistency from 0 to 28.4%.

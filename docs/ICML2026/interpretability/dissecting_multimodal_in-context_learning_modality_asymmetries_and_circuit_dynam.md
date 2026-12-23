@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3d5980e9d4c8dca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dissecting Multimodal In-Context Learning: Modality Asymmetries and Circuit Dynamics in modern Transformers
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2601.20796](https://arxiv.org/abs/2601.20796)  
 **Code**: https://github.com/YiranHuangIrene/multimodal-icl (Available)  
 **Area**: Interpretability / Mechanistic Interpretability / Multimodal  
-**Keywords**: Multimodal ICL, induction head, RoPE, modality asymmetry, circuit dynamics
+**Keywords**: Multimodal ICL, induction head, RoPE, modality asymmetry, circuit dynamics  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/](https://en.papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/)  
 
 ## TL;DR
 The authors disassemble the training data requirements and attention circuits of multimodal in-context learning (ICL) using a controllable two-layer Transformer and synthetic GMM data. They identify a "primary-secondary modality asymmetry": after pre-training on a high-diversity primary modality, the secondary modality requires significantly lower data complexity to unlock multimodal ICL. Through head knockout experiments on Qwen2.5-VL-3B, they validate a circuit landscape where "induction heads dominate multimodal ICL, and multimodal training primarily refines rather than reconstructs these circuits."

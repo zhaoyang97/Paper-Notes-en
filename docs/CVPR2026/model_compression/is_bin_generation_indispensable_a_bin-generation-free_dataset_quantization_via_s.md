@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34d60e8e7699e130
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/is_bin_generation_indispensable_a_bin-generation-free_dataset_quantization_via_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/is_bin_generation_indispensable_a_bin-generation-free_dataset_quantization_via_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Bin Generation Indispensable? A Bin-Generation-Free Dataset Quantization via Semantic Perspective
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Is_Bin_Generation_Indispensable_A_Bin-Generation-Free_Dataset_Quantization_via_Semantic_CVPR_2026_paper.html)  
 **Code**: https://github.com/MaijieDeng/BGFDQ  
 **Area**: Model Compression / Dataset Quantization / Coreset Selection  
-**Keywords**: Dataset Quantization, Coreset Selection, KNN, Adaptive Patch Dropping, Scalability
+**Keywords**: Dataset Quantization, Coreset Selection, KNN, Adaptive Patch Dropping, Scalability  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/is_bin_generation_indispensable_a_bin-generation-free_dataset_quantization_via_s/](https://en.papernotes.org/CVPR2026/model_compression/is_bin_generation_indispensable_a_bin-generation-free_dataset_quantization_via_s/)  
 
 ## TL;DR
 Addressing the pain points of the "bin generation" step scaling cubically with the number of intra-class samples and fixed patch dropping ratios being unable to adapt to sample redundancy, BGFDQ replaces expensive bin generation with lightweight KNN identification, uses neighbor-aware coreset selection to ensure coverage and remove redundancy, and adaptively selects dropping ratios for each image via semantic offset. This reduces complexity from $O(CM^3)$ to $O(CM^2)$, consistently outperforming SOTA across four classification benchmarks (up to +5% on CIFAR-100) and scaling to 200,000 samples per class where bin generation methods fail due to OOM.

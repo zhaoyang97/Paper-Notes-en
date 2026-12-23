@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd4c7899e4d01970
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tool4POI: A Tool-Augmented LLM Framework for Next POI Recommendation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06405](https://arxiv.org/abs/2511.06405)  
 **Code**: N/A  
 **Area**: Recommender Systems
-**Keywords**: POI Recommendation, Tool-Augmented LLM, Agent, Open-Set Recommendation, Location-Based Services
+**Keywords**: POI Recommendation, Tool-Augmented LLM, Agent, Open-Set Recommendation, Location-Based Services  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/](https://en.papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/)  
 
 ## TL;DR
 This paper is the first to introduce the tool-augmented LLM paradigm to the next POI recommendation task. Through three modules—preference extraction, multi-round candidate retrieval, and reranking—the framework enables LLMs to retrieve recommendations from the full POI pool. It achieves over 40% accuracy in Out-of-History (OOH) scenarios (where existing methods yield 0%), with average Acc@5/10 improvements of 20%/30%.

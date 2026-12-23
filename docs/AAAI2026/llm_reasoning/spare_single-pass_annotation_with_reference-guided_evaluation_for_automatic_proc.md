@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72d6d0892fa535c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/spare_single-pass_annotation_with_reference-guided_evaluation_for_automatic_proc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/spare_single-pass_annotation_with_reference-guided_evaluation_for_automatic_proc/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARE: Single-Pass Annotation with Reference-Guided Evaluation for Automatic Process Supervision
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2506.15498](https://arxiv.org/abs/2506.15498)  
 **Code**: [https://github.com/UKPLab/aaai2026-spare-prm](https://github.com/UKPLab/aaai2026-spare-prm)  
 **Area**: LLM Reasoning
-**Keywords**: Process Reward Model, Automatic Annotation, Reference-Guided, Single-Pass Generation, Data Efficiency
+**Keywords**: Process Reward Model, Automatic Annotation, Reference-Guided, Single-Pass Generation, Data Efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/spare_single-pass_annotation_with_reference-guided_evaluation_for_automatic_proc/](https://en.papernotes.org/AAAI2026/llm_reasoning/spare_single-pass_annotation_with_reference-guided_evaluation_for_automatic_proc/)  
 
 ## TL;DR
 

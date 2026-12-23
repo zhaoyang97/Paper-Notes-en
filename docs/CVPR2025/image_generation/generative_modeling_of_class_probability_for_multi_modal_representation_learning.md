@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e09256c220a1b183
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Modeling of Class Probability for Multi-Modal Representation Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17417](https://arxiv.org/abs/2503.17417)  
 **Code**: None  
 **Area**: Multimodal VLM / Video-Text Retrieval  
-**Keywords**: Multimodal Alignment, Class-Anchor Probability Distribution, Variational Autoencoder, Video-Text Retrieval, Cross-Modal Generative Modeling
+**Keywords**: Multimodal Alignment, Class-Anchor Probability Distribution, Variational Autoencoder, Video-Text Retrieval, Cross-Modal Generative Modeling  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/](https://en.papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/)  
 
 ## TL;DR
 CALM proposes a generative multimodal representation learning method based on class-anchor alignment. By introducing class labels from an independent dataset as anchors to bridge the modality gap between video and text, it models uncertainty using a cross-modal probabilistic variational autoencoder. This approach significantly outperforms existing methods across four benchmarks, particularly in out-of-domain evaluations.

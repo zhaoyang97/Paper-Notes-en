@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6a752d556a54c25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/beyond_self-repellent_kernels_history-driven_target_towards_efficient_nonlinear_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/beyond_self-repellent_kernels_history-driven_target_towards_efficient_nonlinear_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Self-Repellent Kernels: History-Driven Target Towards Efficient Nonlinear MCMC on General Graphs
 
 **Conference**: ICML 2025 (Oral)  
 **arXiv**: [2505.18300](https://arxiv.org/abs/2505.18300)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: MCMC, Graph Sampling, Nonlinear Markov Chains, Stochastic Approximation, Self-Repellent Random Walk
+**Keywords**: MCMC, Graph Sampling, Nonlinear Markov Chains, Stochastic Approximation, Self-Repellent Random Walk  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/beyond_self-repellent_kernels_history-driven_target_towards_efficient_nonlinear_/](https://en.papernotes.org/ICML2025/optimization/beyond_self-repellent_kernels_history-driven_target_towards_efficient_nonlinear_/)  
 
 ## TL;DR
 

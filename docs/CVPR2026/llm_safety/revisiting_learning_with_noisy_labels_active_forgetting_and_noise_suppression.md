@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bd2b29e5777252f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Learning with Noisy Labels: Active Forgetting and Noise Suppression
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_Revisiting_Learning_with_Noisy_Labels_Active_Forgetting_and_Noise_Suppression_CVPR_2026_paper.html)  
 **Code**: https://github.com/NUST-Machine-Intelligence-Laboratory/FINE  
 **Area**: Noisy Label Learning / Robust Training / Loss Regularization  
-**Keywords**: Noisy label learning, Machine unlearning, Negative learning, Plug-and-play regularization, Robust training
+**Keywords**: Noisy label learning, Machine unlearning, Negative learning, Plug-and-play regularization, Robust training  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/](https://en.papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/)  
 
 ## TL;DR
 To address the overfitting bottleneck in noisy label learning (LNL) caused by long-term "clean sample selection," this paper proposes FINE, a plug-and-play framework. It uses Active Forgetting via Machine Unlearning (AFMU) to "actively forget" noise absorbed during early stages and Noise Suppression via Negative Learning (NSNL) to "suppress" overfitting in later stages. Integrated into existing SOTA methods like SED or ACT, it consistently improves robustness and generalization.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b5a1e020e90ae75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/uground_towards_unified_visual_grounding_with_unrolled_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/uground_towards_unified_visual_grounding_with_unrolled_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # UGround: Towards Unified Visual Grounding with Unrolled Transformers
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.03853](https://arxiv.org/abs/2510.03853)  
 **Code**: https://github.com/rui-qian/UGround (Available)  
 **Area**: Segmentation / Multimodal VLM / Visual Grounding  
-**Keywords**: Visual Grounding, Reasoning Segmentation, Similarity Map, Reinforcement Learning Layer Selection, SAM
+**Keywords**: Visual Grounding, Reasoning Segmentation, Similarity Map, Reinforcement Learning Layer Selection, SAM  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/uground_towards_unified_visual_grounding_with_unrolled_transformers/](https://en.papernotes.org/ICML2026/segmentation/uground_towards_unified_visual_grounding_with_unrolled_transformers/)  
 
 ## TL;DR
 UGround flips the LMM-based visual grounding paradigm from "using the $\langle\text{SEG}\rangle$ token of the last layer as a prompt" to "using the similarity maps of dynamically selected intermediate layers as prompts." Through a reinforcement learning strategy (SSC), the $\langle\text{SEG}\rangle$ token slides through all transformer layers, treating the similarity map simultaneously as a soft logit mask for SAM and a backward supervision signal. This approach unifies five visual grounding tasks—RES, RS, FP-RES, gRES, and Multi-RS—within a single framework for the first time, achieving +9.0% cIoU on ReasonSeg test and +12.1% N-acc on gRefCOCO val.

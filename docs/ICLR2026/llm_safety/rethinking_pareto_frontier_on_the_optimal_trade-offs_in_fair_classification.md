@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8ca336a8d0fc0ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Pareto Frontier: On the Optimal Trade-offs in Fair Classification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L8pyycR4wW](https://openreview.net/forum?id=L8pyycR4wW)  
 **Code**: https://github.com/cjy24/Pareto-frontier  
 **Area**: Safety  
-**Keywords**: Fair Classification, Pareto Frontier, Fairness-Accuracy Trade-off, Convex Optimization, Last-layer Retraining
+**Keywords**: Fair Classification, Pareto Frontier, Fairness-Accuracy Trade-off, Convex Optimization, Last-layer Retraining  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/)  
 
 ## TL;DR
 This paper reformulates the optimal fairness-accuracy trade-off achievable under a given model architecture (model-specific Pareto frontier) as a convex optimization problem over confusion vectors. It proves that existing post-processing frontiers are suboptimal and proposes a last-layer retraining framework with group-dependent biases, theoretically demonstrating its strict superiority over post-processing baselines such as randomized flipping.

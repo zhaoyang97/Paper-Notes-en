@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c2162ee21171239
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Time Series Forecasting via Instance-aware Post-hoc Revision (PIR)
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23583](https://arxiv.org/abs/2505.23583)  
 **Code**: [https://github.com/icantnamemyself/PIR](https://github.com/icantnamemyself/PIR)  
 **Area**: Time Series Forecasting
-**Keywords**: Instance-level revision, uncertainty estimation, retrieval augmentation, post-hoc processing, long-tail distribution
+**Keywords**: Instance-level revision, uncertainty estimation, retrieval augmentation, post-hoc processing, long-tail distribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/](https://en.papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/)  
 
 ## TL;DR
 PIR proposes an instance-aware post-hoc revision framework that identifies poorly predicted instances via uncertainty estimation and applies a residual combination of local correction (covariate + exogenous variable Transformer) and global correction (retrieval-based weighted average over similar training instances) as a plug-and-play module, reducing SparseTSF MSE by 25.87% and PatchTST MSE by 8.99%.

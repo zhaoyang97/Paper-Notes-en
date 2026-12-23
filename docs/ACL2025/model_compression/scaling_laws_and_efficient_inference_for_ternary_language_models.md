@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83cd364a0194a0ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/scaling_laws_and_efficient_inference_for_ternary_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/scaling_laws_and_efficient_inference_for_ternary_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectra 1.1: Scaling Laws and Efficient Inference for Ternary Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.23025](https://arxiv.org/abs/2506.23025)  
 **Code**: To be open-sourced soon (Spectra-1.1 models + TriRun inference kernel, MIT license)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Ternary Quantization, Scaling Laws, Inference Acceleration, Weight Packing, GPU Kernels
+**Keywords**: Ternary Quantization, Scaling Laws, Inference Acceleration, Weight Packing, GPU Kernels  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/scaling_laws_and_efficient_inference_for_ternary_language_models/](https://en.papernotes.org/ACL2025/model_compression/scaling_laws_and_efficient_inference_for_ternary_language_models/)  
 
 ## TL;DR
 

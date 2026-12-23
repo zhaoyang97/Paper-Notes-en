@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f150624c587215cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOLAR-RL: Semi-Online Long-horizon Assignment Reinforcement Learning
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.22558](https://arxiv.org/abs/2604.22558)  
 **Code**: No public code (paper states implementation based on verl)  
 **Area**: GUI Agent / Reinforcement Learning / Robotics & Embodied AI  
-**Keywords**: GUI Agent, Semi-online Reinforcement Learning, Long-horizon Tasks, Credit Assignment, Reward Shaping
+**Keywords**: GUI Agent, Semi-online Reinforcement Learning, Long-horizon Tasks, Credit Assignment, Reward Shaping  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/](https://en.papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/)  
 
 ## TL;DR
 SOLAR-RL utilizes offline trajectory reconstruction, failure point detection, and target-aligned reward shaping to process static GUI data into long-horizon training signals with pseudo-online feedback. This allows the Qwen2.5-VL-7B scale GUI agent to achieve stable performance on Android Control, GUI-Odyssey, and Android World, matching or exceeding strong offline baselines.

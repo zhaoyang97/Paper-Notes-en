@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b51d13c09afe497
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/hear_what_matters_text-conditioned_selective_video-to-audio_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/hear_what_matters_text-conditioned_selective_video-to-audio_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hear What Matters! Text-conditioned Selective Video-to-Audio Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.02650](https://arxiv.org/abs/2512.02650)  
 **Code**: [https://jnwnlee.github.io/selva-demo/](https://jnwnlee.github.io/selva-demo/)  
 **Area**: Video Understanding / Audio Generation  
-**Keywords**: Selective Audio Generation, Video-to-Audio, Text-conditioned, Cross-modal Attention, Self-supervised Video Mixing
+**Keywords**: Selective Audio Generation, Video-to-Audio, Text-conditioned, Cross-modal Attention, Self-supervised Video Mixing  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/hear_what_matters_text-conditioned_selective_video-to-audio_generation/](https://en.papernotes.org/CVPR2026/video_understanding/hear_what_matters_text-conditioned_selective_video-to-audio_generation/)  
 
 ## TL;DR
 

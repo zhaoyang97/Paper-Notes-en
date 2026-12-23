@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 78f5e1571d875982
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-SLNR: A Super Lightweight Neural Representation for Large-scale 3D Mapping
 
 **Conference**: CVPR 2025  
 **Code**: Unreleased  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: SDF, Super Lightweight, Neural Mapping, Local SDF, Support Points, Geometric Transformation Modulation, Prune-and-Expand
+**Keywords**: SDF, Super Lightweight, Neural Mapping, Local SDF, Support Points, Geometric Transformation Modulation, Prune-and-Expand  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/)  
 
 ## TL;DR
 This paper proposes 3D-SLNR, a super lightweight neural 3D representation. It defines the global Signed Distance Function (SDF) based on a collection of band-limited local SDFs anchored on support points of a point cloud. Each local SDF is parameterized by a single shared tiny MLP (without latent feature vectors). The output of the MLP is modulated by learnable geometric attributes (position, rotation, and scale) to adapt to complex geometries in different regions. Combined with a parallel query algorithm and a prune-and-expand strategy, it achieves SOTA reconstruction quality with less than 1/5 of the memory footprint of previous methods.

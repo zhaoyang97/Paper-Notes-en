@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a523e2d6e51b7c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Interpretable Queries for Explainable Image Classification with Information Pursuit
 
 **Conference**: ICCV 2025
 **arXiv**: [2312.11548](https://arxiv.org/abs/2312.11548)  
 **Code**: None  
 **Area**: Explainable AI / Image Classification
-**Keywords**: Explainable classification, Information Pursuit, sparse dictionary learning, CLIP, query dictionary optimization
+**Keywords**: Explainable classification, Information Pursuit, sparse dictionary learning, CLIP, query dictionary optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/](https://en.papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/)  
 
 ## TL;DR
 

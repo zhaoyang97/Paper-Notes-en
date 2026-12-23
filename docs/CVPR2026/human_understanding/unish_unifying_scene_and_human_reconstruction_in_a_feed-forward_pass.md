@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e56a15a9e3ec3cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSH: Unifying Scene and Human Reconstruction in a Feed-Forward Pass
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9e56a15a9e3ec3cf
 **Code**: Project Page https://murphylmf.github.io/UniSH/ (Code TBD)  
 **Area**: Human Understanding  
 **Keywords**: Joint Scene-Human Reconstruction, Feed-forward, SMPL, Metric Scale Alignment, sim-to-real  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/](https://en.papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/)  
 
 ## TL;DR
 UniSH employs a feed-forward network to simultaneously output scene geometry, camera parameters, and metric-scale SMPL humans from monocular videos. By utilizing "expert depth model distillation + coarse-to-fine human-scene alignment," it transfers priors trained on synthetic data to real-world in-the-wild videos, achieving joint scene and human reconstruction in a single forward pass.

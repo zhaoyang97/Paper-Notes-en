@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 462d73996f80bd7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynMotion: Semantic-Visual Adaptation for Motion Customized Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_SynMotion_Semantic-Visual_Adaptation_for_Motion_Customized_Video_Generation_CVPR_2026_paper.html)  
 **Code**: [lucariaacademy.github.io/SynMotion](https://lucariaacademy.github.io/SynMotion/) (Project page, weights to be open-sourced)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Motion Customization, Video Generation, Semantic Decoupling, Parameter-Efficient Adaptation, Diffusion Models
+**Keywords**: Motion Customization, Video Generation, Semantic Decoupling, Parameter-Efficient Adaptation, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/)  
 
 ## TL;DR
 SynMotion performs "motion customized video generation" by adapting at both the semantic level (decoupling text embeddings into subject/motion paths with learnable residues) and the visual level (inserting lightweight motion LoRA adapters into MM-DiT). Combined with an alternating optimization strategy for subject and motion embeddings, it enables motions learned from a few example videos to be transferred to arbitrary subjects, such as a "crocodile doing a handstand" or "Marilyn Monroe punching," outperforming SOTA in both T2V and I2V settings.

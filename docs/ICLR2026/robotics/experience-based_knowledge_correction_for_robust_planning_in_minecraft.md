@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c8f7741a5775382
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/) for clean math rendering, diagrams, and cross-venue search.
+
 # Experience-based Knowledge Correction for Robust Planning in Minecraft
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.24157](https://arxiv.org/abs/2505.24157)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: LLM planning, knowledge correction, Minecraft, embodied agent, self-correction failure
+**Keywords**: LLM planning, knowledge correction, Minecraft, embodied agent, self-correction failure  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/](https://en.papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/)  
 
 ## TL;DR
 The study demonstrates that LLMs cannot self-correct erroneous planning priors (item dependencies) through prompting alone. It proposes XENON—an algorithmic knowledge management system (Adaptive Dependency Graph ADG + Failure-aware Action Memory FAM) that learns from binary feedback, enabling a 7B LLM to outperform SOTA methods using GPT-4V + oracle knowledge in long-term Minecraft planning.

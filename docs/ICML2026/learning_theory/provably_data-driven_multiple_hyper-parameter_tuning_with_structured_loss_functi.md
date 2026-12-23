@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3cecfcce59f89146
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Data-driven Multiple Hyper-parameter Tuning with Structured Loss Function
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02406](https://arxiv.org/abs/2602.02406)  
 **Code**: None  
 **Area**: Learning Theory / Automated Hyper-parameter Tuning / Data-driven Algorithm Design  
-**Keywords**: data-driven algorithm design, pseudo-dimension, quantifier elimination, multi-dimensional hyperparameter, semi-algebraic
+**Keywords**: data-driven algorithm design, pseudo-dimension, quantifier elimination, multi-dimensional hyperparameter, semi-algebraic  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/](https://en.papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/)  
 
 ## TL;DR
 This paper utilizes "real algebraic geometry + first-order logic quantifier elimination" to provide the first provable generalization bound for multi-dimensional hyper-parameter tuning. It extends the Balcan 2025 framework, which was limited to scalar hyper-parameters, to arbitrary $p$-dimensions, bi-level validation loss, and approximate inner-level optimization, while providing the first matching lower bound.

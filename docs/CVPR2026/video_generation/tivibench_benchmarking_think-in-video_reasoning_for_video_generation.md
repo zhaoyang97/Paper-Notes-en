@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2913df2494ad27e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/tivibench_benchmarking_think-in-video_reasoning_for_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/tivibench_benchmarking_think-in-video_reasoning_for_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TiViBench: Benchmarking Think-in-Video Reasoning for Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_TiViBench_Benchmarking_Think-in-Video_Reasoning_for_Video_Generation_CVPR_2026_paper.html)  
 **Code**: None (The paper provides the project homepage TiViBench, but does not explicitly specify an open-source repository ⚠️ subject to the original text)  
 **Area**: Video Generation / Benchmark / Visual Reasoning  
-**Keywords**: Image-to-Video, Visual Reasoning Evaluation, Test-time Optimization, Preference Optimization, chain-of-frames
+**Keywords**: Image-to-Video, Visual Reasoning Evaluation, Test-time Optimization, Preference Optimization, chain-of-frames  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/tivibench_benchmarking_think-in-video_reasoning_for_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/tivibench_benchmarking_think-in-video_reasoning_for_video_generation/)  
 
 ## TL;DR
 TiViBench structures the question of "whether image-to-video (I2V) models can reason" into a hierarchical benchmark containing four dimensions, 24 tasks, three difficulty levels, and 595 samples. It finds that commercial models (Sora 2, Veo 3.1) significantly outperform open-source models, but all models fail on tasks requiring rule-based/symbolic reasoning. Along with the benchmark, a **training-free** test-time method, VideoTPO, is proposed. It uses a VLM to self-compare two candidate videos to iteratively rewrite the prompt, boosting the overall accuracy of Wan2.1 from 8.40% to 18.15%.

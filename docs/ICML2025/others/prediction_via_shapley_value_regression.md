@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89d51a85c5f2e72c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/prediction_via_shapley_value_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/prediction_via_shapley_value_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prediction via Shapley Value Regression (ViaSHAP)
 
 **Conference**: ICML2025  
 **arXiv**: [2505.04775](https://arxiv.org/abs/2505.04775)  
 **Code**: [GitHub](https://github.com/amrmalkhatib/ViaSHAP)  
 **Area**: Explainable Prediction / Explainable ML  
-**Keywords**: Shapley values, Explainability, KAN, Feature attribution, Tabular data, Self-interpretable models
+**Keywords**: Shapley values, Explainability, KAN, Feature attribution, Tabular data, Self-interpretable models  
+**Web**: [https://en.papernotes.org/ICML2025/others/prediction_via_shapley_value_regression/](https://en.papernotes.org/ICML2025/others/prediction_via_shapley_value_regression/)  
 
 ## TL;DR
 

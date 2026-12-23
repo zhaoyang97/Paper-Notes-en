@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0c86b3c48579dea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/) for clean math rendering, diagrams, and cross-venue search.
+
 # RecToM: A Benchmark for Evaluating Machine Theory of Mind in LLM-based Conversational Recommender Systems
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.22275](https://arxiv.org/abs/2511.22275)  
 **Code**: [github.com/CGCL-codes/RecToM](https://github.com/CGCL-codes/RecToM)  
 **Area**: Video Understanding / Conversational Recommendation
-**Keywords**: Theory of Mind, Conversational Recommender Systems, LLM Evaluation, Cognitive Reasoning, Behavioral Prediction
+**Keywords**: Theory of Mind, Conversational Recommender Systems, LLM Evaluation, Cognitive Reasoning, Behavioral Prediction  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/](https://en.papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/)  
 
 ## TL;DR
 

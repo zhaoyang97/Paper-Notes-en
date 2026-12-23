@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5bd69450b1b85ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterAgent: Physics-based Multi-agent Command Execution via Diffusion on Interaction Graphs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_InterAgent_Physics-based_Multi-agent_Command_Execution_via_Diffusion_on_Interaction_Graphs_CVPR_2026_paper.html)  
 **Code**: Project Page https://binlee26.github.io/InterAgent-Page (Code not explicitly released)  
 **Area**: Human Understanding / Physics Simulation / Diffusion Models  
-**Keywords**: Multi-agent interaction, physics-based humanoid control, text-driven motion generation, interaction graph, sparse attention
+**Keywords**: Multi-agent interaction, physics-based humanoid control, text-driven motion generation, interaction graph, sparse attention  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/](https://en.papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/)  
 
 ## TL;DR
 InterAgent is the first text-driven, physics-based **dual-humanoid agent** control framework. It employs a multi-stream autoregressive diffusion Transformer (Inter-DiT) to decouple proprioception, exteroception, and action, and utilizes an "Interaction Graph + Sparse Edge Attention" to characterize fine-grained joint-to-joint relationships, generating physically plausible and semantically faithful dual-humanoid interactions from a single text command.

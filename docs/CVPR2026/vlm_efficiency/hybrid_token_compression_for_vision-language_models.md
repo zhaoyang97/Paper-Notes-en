@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a402f20afc24d156
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Token Compression for Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Hybrid_Token_Compression_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/jushengzhang/HybridToken-VLM  
 **Area**: Model Compression / Multimodal VLM  
-**Keywords**: Visual token compression, VLM, Discrete quantization, Semantic-appearance decoupling, Single token bottleneck
+**Keywords**: Visual token compression, VLM, Discrete quantization, Semantic-appearance decoupling, Single token bottleneck  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/](https://en.papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/)  
 
 ## TL;DR
 Addressing the dilemma where "continuous compression loses semantics and discrete quantization loses details" when visual tokens are compressed to 1, HTC-VLM utilizes a dual-path decoupling of a continuous channel (ViT patches for details) and a discrete channel (MGVQ for 4 semantic anchors). Through a decoupled attention mask and a `<voco>` bottleneck, 580 tokens are compressed into 1, improving performance retention from 81.0% to 87.2% across 7 benchmarks.

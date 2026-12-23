@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fc6f1f4a21adc44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neuro-Symbolic Decoding of Neural Activity
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.03343](https://arxiv.org/abs/2603.03343)  
 **Code**: None  
 **Area**: Neuroscience / Multimodal  
-**Keywords**: fMRI decoding, Neuro-symbolic, Conceptual grounding, Language of Thought hypothesis, VQA
+**Keywords**: fMRI decoding, Neuro-symbolic, Conceptual grounding, Language of Thought hypothesis, VQA  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/](https://en.papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/)  
 
 ## TL;DR
 The paper proposes NEURONA, a neuro-symbolic framework for fMRI decoding and conceptual grounding. By decomposing visual scenes into symbolic programs (logical combinations of concepts), it significantly outperforms end-to-end neural decoding and linear models in fMRI question-answering tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59563d53cc61d335
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOG-Layout: Hierarchical 3D Scene Generation, Optimization and Editing via Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.10772](https://arxiv.org/abs/2604.10772)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: 3D scene generation, scene editing, vision-language models, hierarchical optimization, RAG
+**Keywords**: 3D scene generation, scene editing, vision-language models, hierarchical optimization, RAG  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/](https://en.papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/)  
 
 ## TL;DR
 Ours proposes HOG-Layout, a hierarchical 3D indoor scene generation, optimization, and editing framework based on VLMs and LLMs. By enhancing semantic consistency with RAG and ensuring physical plausibility through force-guided hierarchical optimization, it outperforms LayoutVLM on SceneEval with 4.5x faster speed.

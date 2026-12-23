@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0ed64ea5e57a542e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/ltd-bench_evaluating_large_language_models_by_letting_them_draw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/ltd-bench_evaluating_large_language_models_by_letting_them_draw/) for clean math rendering, diagrams, and cross-venue search.
+
 # LTD-Bench: Evaluating Large Language Models by Letting Them Draw
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02347](https://arxiv.org/abs/2511.02347)  
 **Code**: [walktaster/LTD-Bench](https://github.com/walktaster/LTD-Bench)  
 **Area**: LLM Evaluation
-**Keywords**: LLM evaluation, spatial reasoning, visual generation, benchmark, drawing ability
+**Keywords**: LLM evaluation, spatial reasoning, visual generation, benchmark, drawing ability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/ltd-bench_evaluating_large_language_models_by_letting_them_draw/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/ltd-bench_evaluating_large_language_models_by_letting_them_draw/)  
 
 ## TL;DR
 

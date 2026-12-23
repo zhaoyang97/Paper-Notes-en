@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fd4891eb533c0ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/llm_circuit_analyses_consistent_across_training_and_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/llm_circuit_analyses_consistent_across_training_and_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Circuit Analyses Are Consistent Across Training and Scale
 
 **Conference**: AAAI 2026
 **arXiv**: [2407.10827](https://arxiv.org/abs/2407.10827)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Mechanistic Interpretability, Circuit Analysis, Training Dynamics, Model Scale, Attention Heads
+**Keywords**: Mechanistic Interpretability, Circuit Analysis, Training Dynamics, Model Scale, Attention Heads  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/llm_circuit_analyses_consistent_across_training_and_scale/](https://en.papernotes.org/AAAI2026/interpretability/llm_circuit_analyses_consistent_across_training_and_scale/)  
 
 ## TL;DR
 This paper presents the first systematic tracking of internal circuits in decoder-only LLMs across 300 billion tokens of training and model scales ranging from 70M to 2.8B parameters. It finds that while specific attention heads may be replaced over the course of training, the underlying algorithms remain stable and consistent across scales, suggesting that circuit analyses conducted on smaller models generalize to larger models and longer training runs.

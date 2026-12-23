@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 457e2b38e0dc8a8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/openvision_2_a_family_of_generative_pretrained_visual_encoders_for_multimodal_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/openvision_2_a_family_of_generative_pretrained_visual_encoders_for_multimodal_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenVision 2: A Family of Generative Pretrained Visual Encoders for Multimodal Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_OpenVision_2_A_Family_of_Generative_Pretrained_Visual_Encoders_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/UCSC-VLAA/OpenVision  
 **Area**: Self-supervised / Representation Learning  
-**Keywords**: Visual encoder pretraining, generative pretraining, caption-only, token masking, multimodal
+**Keywords**: Visual encoder pretraining, generative pretraining, caption-only, token masking, multimodal  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/openvision_2_a_family_of_generative_pretrained_visual_encoders_for_multimodal_le/](https://en.papernotes.org/CVPR2026/self_supervised/openvision_2_a_family_of_generative_pretrained_visual_encoders_for_multimodal_le/)  
 
 ## TL;DR
 OpenVision 2 removes the text encoder and contrastive loss from the previous generation (OpenVision), retaining only the "image encoder + text decoder" for pure generative caption-only pretraining. By randomly masking approximately 2/3 of visual tokens, it reduces ViT-L/14 training time by ~1.5× and memory usage by ~1.8× with almost no performance degradation, while enabling scaling the visual encoder up to 1 billion parameters.

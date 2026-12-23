@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 857cd5c6cf067f3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # SketchingReality: From Hand-Drawn Scene Sketches to Photo-Realistic Images
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g5QqkCLbog](https://openreview.net/forum?id=g5QqkCLbog)  
 **Code**: Provided on project page (repository URL not in paper)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Hand-drawn sketches, Sketch-to-image, Noise modulation, Attention supervision, Latent space diffusion
+**Keywords**: Hand-drawn sketches, Sketch-to-image, Noise modulation, Attention supervision, Latent space diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/](https://en.papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/)  
 
 ## TL;DR
 This paper proposes SketchingReality, a "semantic modulation + attention supervision" scheme that transforms abstract and distorted **hand-drawn** scene sketches (rather than neat edge maps) into images that are both faithful to sketch semantics and photo-realistic. It also introduces a training loss that does not require pixel-aligned ground truth images.

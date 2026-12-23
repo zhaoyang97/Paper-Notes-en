@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcba6b8b0cf81627
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/) for clean math rendering, diagrams, and cross-venue search.
+
 # taz2024full: Analysing German Newspapers for Gender Bias and Discrimination across Decades
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05388](https://arxiv.org/abs/2506.05388)  
 **Code**: [Ognatai/corpus_pipeline](https://github.com/Ognatai/corpus_pipeline)  
 **Area**: Social Computing / Bias Detection  
-**Keywords**: German Corpus, Gender Bias, Media Analysis, Longitudinal Study, NER
+**Keywords**: German Corpus, Gender Bias, Media Analysis, Longitudinal Study, NER  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/](https://en.papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/)  
 
 ## TL;DR
 

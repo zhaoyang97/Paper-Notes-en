@@ -12,12 +12,16 @@ tags:
 content_hash: 456a3b4b843fe57e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/audio_speech/one_voice_unlimited_singing_zero-shot_speech-based_singing_voice_cloning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/audio_speech/one_voice_unlimited_singing_zero-shot_speech-based_singing_voice_cloning/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.10275](https://arxiv.org/abs/2612.10275)  
 **Area**: Audio & Speech  
 **Keywords**: singing evaluation, lyric fidelity, cross-domain timbre, authorized synthesis  
+**Web**: [https://en.papernotes.org/AAAI2027/audio_speech/one_voice_unlimited_singing_zero-shot_speech-based_singing_voice_cloning/](https://en.papernotes.org/AAAI2027/audio_speech/one_voice_unlimited_singing_zero-shot_speech-based_singing_voice_cloning/)  
 
 ## TL;DR
 

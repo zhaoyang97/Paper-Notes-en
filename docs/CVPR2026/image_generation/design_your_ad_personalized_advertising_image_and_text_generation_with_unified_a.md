@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43d902834a01a5cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/design_your_ad_personalized_advertising_image_and_text_generation_with_unified_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/design_your_ad_personalized_advertising_image_and_text_generation_with_unified_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Design Your Ad: Personalized Advertising Image and Text Generation with Unified Autoregressive Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.12138](https://arxiv.org/abs/2605.12138)  
 **Code**: https://github.com/JD-GenX/Uni-AdGen (Available)  
 **Area**: Image Generation / Multimodal / Autoregressive Generation / E-commerce Advertising  
-**Keywords**: Personalized ad generation, unified autoregressive model, joint image-text generation, user preference modeling, coarse-to-fine denoising
+**Keywords**: Personalized ad generation, unified autoregressive model, joint image-text generation, user preference modeling, coarse-to-fine denoising  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/design_your_ad_personalized_advertising_image_and_text_generation_with_unified_a/](https://en.papernotes.org/CVPR2026/image_generation/design_your_ad_personalized_advertising_image_and_text_generation_with_unified_a/)  
 
 ## TL;DR
 To address the issues in e-commerce advertising where "images and copy use separate models and rely on group CTR to reflect average preferences," this paper proposes Uni-AdGen, a unified autoregressive model. It integrates ad images and copy into a single next-token prediction workflow for joint generation. It further employs a "coarse-to-fine preference understanding module" to extract personalized interests from noisy multimodal historical clicks and introduces PAd1M, the first large-scale personalized ad dataset, along with a background-sensitive evaluation metric (PBS). The results outperform baselines in both general and personalized settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 388c08715cbe9485
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/the_knowledge_microscope_features_as_better_analytical_lenses_than_neurons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/the_knowledge_microscope_features_as_better_analytical_lenses_than_neurons/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Knowledge Microscope: Features as Better Analytical Lenses than Neurons
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12483](https://arxiv.org/abs/2502.12483)  
 **Code**: None (The paper mentions "Code and dataset will be available")  
 **Area**: Other  
-**Keywords**: Sparse Autoencoders, Knowledge Neurons, Feature Analysis, Monosemanticity, Private Knowledge Erasing
+**Keywords**: Sparse Autoencoders, Knowledge Neurons, Feature Analysis, Monosemanticity, Private Knowledge Erasing  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/the_knowledge_microscope_features_as_better_analytical_lenses_than_neurons/](https://en.papernotes.org/ACL2025/interpretability/the_knowledge_microscope_features_as_better_analytical_lenses_than_neurons/)  
 
 ## TL;DR
 

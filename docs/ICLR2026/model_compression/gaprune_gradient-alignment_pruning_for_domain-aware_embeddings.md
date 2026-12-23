@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 91b795a40b696a66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAPrune: Gradient-Alignment Pruning for Domain-Aware Embeddings
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 91b795a40b696a66
 **Code**: [https://github.com/yixuantt/GAPrune](https://github.com/yixuantt/GAPrune)  
 **Area**: Model Compression / Domain-Adaptive Embedding Model Pruning  
 **Keywords**: Model Pruning, Embedding Models, Domain Adaptation, Fisher Information, Gradient Alignment, Information Bottleneck  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/](https://en.papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/)  
 
 ## TL;DR
 GAPrune measures parameter domain importance via Fisher Information and cross-domain alignment via the cosine similarity between general and domain gradients. These are fused into a Domain-Alignment Importance (DAI) score for one-shot pruning, ensuring compressed embedding models retain general language capabilities while strengthening domain expertise on finance and chemistry benchmarks.

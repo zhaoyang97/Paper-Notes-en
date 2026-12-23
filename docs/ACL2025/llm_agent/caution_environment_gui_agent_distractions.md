@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5416cf935cfb2b85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Caution for the Environment: Multimodal LLM Agents are Susceptible to Environmental Distractions
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.02544](https://arxiv.org/abs/2408.02544)  
 **Code**: [https://github.com/xbmxb/EnvDistraction](https://github.com/xbmxb/EnvDistraction)  
 **Area**: LLM Agent / GUI Agent / Security  
-**Keywords**: GUI agent, environmental distraction, faithfulness, multimodal agent, robustness
+**Keywords**: GUI agent, environmental distraction, faithfulness, multimodal agent, robustness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/](https://en.papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/)  
 
 ## TL;DR
 This paper presents the first systematic study on the vulnerability of multimodal GUI agents to environmental distractions (e.g., pop-up ads, recommended content). In natural, non-adversarial scenarios, even the most advanced MLLMs (including GPT-4o) exhibit a 20-40% probability of being distracted by irrelevant environmental content, leading them to execute actions that deviate from the user's objectives.

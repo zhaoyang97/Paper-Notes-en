@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1429d2e48eaa2c2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # OccGen: Generative Multi-modal 3D Occupancy Prediction for Autonomous Driving
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.15014](https://arxiv.org/abs/2404.15014)  
 **Code**: [https://occgen-ad.github.io/](https://occgen-ad.github.io/)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Occupancy Prediction, diffusion model, Multi-modal Fusion, Generative Perception, Coarse-to-Fine Refinement
+**Keywords**: 3D Occupancy Prediction, diffusion model, Multi-modal Fusion, Generative Perception, Coarse-to-Fine Refinement  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/](https://en.papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/)  
 
 ## TL;DR
 

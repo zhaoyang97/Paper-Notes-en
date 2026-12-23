@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e747df42fe1429cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ego: Embedding-Guided Personalization of Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e747df42fe1429cf
 **Code**: None (Authors state implementation will be public; link not yet provided)  
 **Area**: Multimodal VLM  
 **Keywords**: VLM Personalization, Training-free, Visual Token Selection, Cross-modal Attention, Concept Memory  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/)  
 
 ## TL;DR
 Ego identifies a small set of visual tokens that best represent a personalized concept (e.g., "my cup," "my dog") directly from the LVLM's internal cross-modal attention. These are stored as "concept memory" and injected as soft prompts into the context during inference. This approach is completely training-free, independent of external vision modules, and achieves SOTA performance across single-concept, multi-concept, and video personalization scenarios.

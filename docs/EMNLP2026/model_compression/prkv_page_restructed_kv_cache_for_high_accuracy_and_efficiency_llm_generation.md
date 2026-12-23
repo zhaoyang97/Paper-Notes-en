@@ -14,12 +14,16 @@ date: 2026-11-08
 content_hash: b3b251d471474aa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/prkv_page_restructed_kv_cache_for_high_accuracy_and_efficiency_llm_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/prkv_page_restructed_kv_cache_for_high_accuracy_and_efficiency_llm_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRKV: Page Restructed KV Cache for High Accuracy and Efficiency LLM Generation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.100/)  
 **Area**: Model Compression  
-**Keywords**: KV Cache, Page Restructuring, Hybrid Retrieval, Long-context Inference, Offloading
+**Keywords**: KV Cache, Page Restructuring, Hybrid Retrieval, Long-context Inference, Offloading  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/prkv_page_restructed_kv_cache_for_high_accuracy_and_efficiency_llm_generation/](https://en.papernotes.org/EMNLP2026/model_compression/prkv_page_restructed_kv_cache_for_high_accuracy_and_efficiency_llm_generation/)  
 
 ## TL;DR
 To tackle inaccurate coarse-grained token selection and high data-transfer communication latency in offloaded KV cache retrieval for long-context LLM serving, PRKV introduces a co-designed page restructuring framework that couples an adaptive hybrid static-dynamic retrieval algorithm with HND contiguous memory indexing and pinned-buffer batched transfers, achieving up to 6.75x decoding speedup while preserving full-cache accuracy.

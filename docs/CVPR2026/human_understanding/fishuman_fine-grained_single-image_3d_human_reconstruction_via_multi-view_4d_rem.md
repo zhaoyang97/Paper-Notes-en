@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 27b4bad53fc7d6ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/) for clean math rendering, diagrams, and cross-venue search.
+
 # FISHuman: Fine-grained Single-image 3D Human Reconstruction via Multi-view 4D Remeshing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 27b4bad53fc7d6ca
 **Code**: None  
 **Area**: Human Understanding  
 **Keywords**: Single-image human reconstruction, multi-view video diffusion, 4D Remeshing, vertex deformation, unified UV texture  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/](https://en.papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/)  
 
 ## TL;DR
 FISHuman utilizes a "3D-aware dual-stream video diffusion model" to expand a single photo into multi-view aligned RGB+normal sequences. It then employs a "4D Remeshing" module to transform pixel drifts from **inconsistent** multi-view frames into controllable per-vertex deformations. This allows for the reconstruction of 3D humans with fine geometry, realistic textures, and animation-ready meshes from a single image, outperforming SOTAs like PSHuman and Human3Diffusion in geometry and appearance metrics on 2K2K / Sizer.

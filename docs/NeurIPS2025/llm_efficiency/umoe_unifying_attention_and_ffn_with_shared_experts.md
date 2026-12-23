@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c8c0246270cc181
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/umoe_unifying_attention_and_ffn_with_shared_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/umoe_unifying_attention_and_ffn_with_shared_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # UMoE: Unifying Attention and FFN with Shared Experts
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.07260](https://arxiv.org/abs/2505.07260)  
 **Code**: [github.com/ysngki/UMoE](https://github.com/ysngki/UMoE)  
 **Area**: LLM Efficiency
-**Keywords**: Unified MoE Architecture, Pre-Mixing Attention, Expert Sharing, Attention-FFN Fusion, Parameter Efficiency
+**Keywords**: Unified MoE Architecture, Pre-Mixing Attention, Expert Sharing, Attention-FFN Fusion, Parameter Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/umoe_unifying_attention_and_ffn_with_shared_experts/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/umoe_unifying_attention_and_ffn_with_shared_experts/)  
 
 ## TL;DR
 

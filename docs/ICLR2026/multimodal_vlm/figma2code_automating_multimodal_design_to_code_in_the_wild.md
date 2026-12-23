@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c48813dea3e277a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Figma2Code: Automating Multimodal Design to Code in the Wild
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c48813dea3e277a8
 **Code**: GitHub + Hugging Face (Addresses to be confirmed from the paper)  
 **Area**: Multimodal / Design-to-Code / UI Code Generation  
 **Keywords**: Figma2Code, Multimodal Design-to-Code, MLLM, UI Code Generation, Benchmark, Figma Metadata  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/](https://en.papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/)  
 
 ## TL;DR
 This paper introduces **Figma2Code**, a novel task and dataset that advances design-to-code from unimodal image-based "screenshot-to-code" to a realistic multimodal scenario incorporating Figma metadata, design assets, and screenshots. It provides an evaluation framework measuring **visual fidelity, layout responsiveness, and code maintainability**, revealing a core contradiction where current MLLMs struggle to balance visual fidelity with code quality.

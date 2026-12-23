@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0ec6ddcb8274337
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Decompositional Human Motion Generation with Energy-Based Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Towards_Decompositional_Human_Motion_Generation_with_Energy_Based_Diffusion_Models_CVPR_2026_paper.html)  
 **Project Page**: https://jiro-zhang.github.io/DeMoGen/  
 **Area**: Human Motion Generation / Diffusion Models  
-**Keywords**: Text-to-Motion, Energy Diffusion, Motion Decomposition, Concept Recomposition, Compositional Training
+**Keywords**: Text-to-Motion, Energy Diffusion, Motion Decomposition, Concept Recomposition, Compositional Training  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/](https://en.papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/)  
 
 ## TL;DR
 DeMoGen reverses "text-to-motion" generation: it utilizes energy-based diffusion models to decompose a holistic motion into several semantically interpretable motion concepts (e.g., "walking in a Z-shape" + "waving left hand") without decomposition-level ground truth. These concepts can be freely recombined to generate unseen motions. It achieves improvements across text-to-motion, composition, and multi-concept tasks on HumanML3D and MTT.

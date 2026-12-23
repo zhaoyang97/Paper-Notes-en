@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a7efb2fca42066b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProbMoE: Differentiable Probabilistic Routing for Mixture-of-Experts
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01509](https://arxiv.org/abs/2606.01509)  
 **Code**: https://github.com/HengHugoZhao/ProbMoE.git (Available)  
 **Area**: LLM Efficiency / MoE Routing  
-**Keywords**: Mixture-of-Experts, Probabilistic Routing, Subset Sampling, SIMPLE Gradient Estimator, Dynamic Expert Allocation
+**Keywords**: Mixture-of-Experts, Probabilistic Routing, Subset Sampling, SIMPLE Gradient Estimator, Dynamic Expert Allocation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/](https://en.papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/)  
 
 ## TL;DR
 ProbMoE reformulates MoE top-$k$ routing as "probabilistic inference over a cardinality-constrained subset distribution." The forward pass uses the SIMPLE estimator to sample from an exact-$k$ subset distribution, while the backward pass uses analytically computed conditional marginal expert probabilities $m_j=\partial \log Z_k/\partial \log p_j$ as a differentiable proxy for discrete selection. It significantly improves GSM/Law/Translation tasks on OLMoE/Qwen1.5-MoE and enhances expert utilization, while naturally extending to a Dynamic-$k$ variant that adaptively activates experts based on token difficulty.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d5ef428a5f00364
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretability and Generalization Bounds for Learning Spatial Physics
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2d5ef428a5f00364
 **Code**: To be confirmed  
 **Area**: Scientific Computing / SciML / Generalization Theory  
 **Keywords**: Neural Operators, Green's Functions, Generalization Bounds, Mechanistic Interpretability, PINN  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/](https://en.papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/)  
 
 ## TL;DR
 This paper employs numerical analysis tools to prove that a learned solution operator $\mathbf{W}$ for linear PDEs (e.g., 1D Poisson) converges only to the projection of the true operator $\mathbf{A}$ onto the training function space, denoted as $\mathbf{A}\mathbf{U}\mathbf{U}^\top$. Consequently, the **function space itself**—rather than data volume or grid fineness—determines OOD generalization. The authors propose a mechanistic interpretability technique that visualizes whether the Green's function structure is learned by applying the weight matrix to one-hot vectors. Using a 25×25 cross-dataset evaluation, they identify the failure modes of eight classes of SciML models, including PINNs, DeepONets, and FNOs.

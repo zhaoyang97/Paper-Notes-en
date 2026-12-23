@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10613c6e8ce99729
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ab Initio Nonparametric Variable Selection for Scalable Symbolic Regression with Large p
 
 **Conference**: ICML2025  
 **arXiv**: [2410.13681](https://arxiv.org/abs/2410.13681)  
 **Code**: [GitHub - PAN_SR](https://github.com/mattsheng/PAN_SR)  
 **Area**: Interpretability  
-**Keywords**: Symbolic Regression, Variable Selection, Nonparametric Methods, BART, High-Dimensional Data
+**Keywords**: Symbolic Regression, Variable Selection, Nonparametric Methods, BART, High-Dimensional Data  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/](https://en.papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/)  
 
 ## TL;DR
 Proposed the PAN+SR framework, which reduces high-dimensional symbolic regression problems to low-dimensional subspaces through BART-based nonparametric variable pre-screening, achieving significant performance improvements for 19 existing SR methods in high-dimensional scenarios.

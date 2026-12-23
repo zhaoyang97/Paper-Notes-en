@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c9f3ac8b522218b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatio-Temporal Proximity-Aware Dual-Path Model for Panoramic Activity Recognition
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14113](https://arxiv.org/abs/2403.14113)  
 **Code**: Not released  
 **Area**: Other  
-**Keywords**: Panoramic Activity Recognition, Social Group Detection, Spatio-Temporal Proximity, Dual-Path Transformer, Multi-Granular Activity
+**Keywords**: Panoramic Activity Recognition, Social Group Detection, Spatio-Temporal Proximity, Dual-Path Transformer, Multi-Granular Activity  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/](https://en.papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/)  
 
 ## TL;DR
 

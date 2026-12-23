@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ada170dbf7004ba0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Otters: An Energy-Efficient Spiking Transformer via Optical Time-to-First-Spike Encoding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oK0ISeb5Dw](https://openreview.net/forum?id=oK0ISeb5Dw)  
 **Code**: https://github.com/zhangluyan9/ICLR26Otters  
 **Area**: Model Compression / Spiking Neural Networks / Energy Efficiency Optimization  
-**Keywords**: Spiking Transformer, TTFS Encoding, Photoelectronic Synapse, QNN-to-SNN, Hardware-Software Co-design
+**Keywords**: Spiking Transformer, TTFS Encoding, Photoelectronic Synapse, QNN-to-SNN, Hardware-Software Co-design  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/](https://en.papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/)  
 
 ## TL;DR
 This paper reinterprets the "natural signal decay" of optoelectronic devices—originally considered a physical defect—as the temporal decay function required for Time-to-First-Spike (TTFS) encoding. By combining a stepped dynamic threshold and a lossless QNN-to-SNN conversion algorithm, the authors develop a 1-bit KV Spiking Transformer. It achieves SOTA performance among SNNs across seven GLUE tasks while improving energy efficiency by 1.77x compared to the previous best spiking language models.

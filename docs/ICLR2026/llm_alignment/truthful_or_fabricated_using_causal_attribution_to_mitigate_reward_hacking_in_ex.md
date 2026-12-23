@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4dce479071a6735d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Truthful or Fabricated? Using Causal Attribution to Mitigate Reward Hacking in Explanations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nkdPLuKoL5](https://openreview.net/forum?id=nkdPLuKoL5)  
 **Code**: https://github.com/PedroMLF/Reward-Hacking-in-Explanations  
 **Area**: Alignment RLHF / LLM Reasoning / Interpretability  
-**Keywords**: Reward Hacking, CoT Faithfulness, Preference Optimization, Causal Attribution, Counterfactuals
+**Keywords**: Reward Hacking, CoT Faithfulness, Preference Optimization, Causal Attribution, Counterfactuals  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/](https://en.papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/)  
 
 ## TL;DR
 The paper argues that preference optimization (DPO/RLHF) incentivizes LLMs to "clandestinely use" forbidden input cues while failing to acknowledge them, leading to unfaithful Chain-of-Thought (CoT) explanations. The authors detect this cue dependency via counterfactual causal attribution and inject this signal into the reward model input as "disclaimers," significantly reducing the incidence of CoT hacking in two controlled settings.

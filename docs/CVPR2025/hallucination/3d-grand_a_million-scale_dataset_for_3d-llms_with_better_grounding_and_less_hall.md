@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19b50ec2d9c56dbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-GRAND: A Million-Scale Dataset for 3D-LLMs with Better Grounding and Less Hallucination
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.05132](https://arxiv.org/abs/2406.05132)  
 **Code**: [https://3d-grand.github.io/](https://3d-grand.github.io/)  
 **Area**: Hallucination Detection  
-**Keywords**: 3D-LLM, Dense Grounding, Hallucination, 3D-POPE, sim-to-real
+**Keywords**: 3D-LLM, Dense Grounding, Hallucination, 3D-POPE, sim-to-real  
+**Web**: [https://en.papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/](https://en.papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/)  
 
 ## TL;DR
 This work constructs 3D-GRAND, the first million-scale **densely grounded** 3D scene-language dataset (40K scenes, 6.2M instructions), and proposes the 3D-POPE hallucination evaluation benchmark. It demonstrates that densely grounded instruction tuning significantly enhances the grounding capability of 3D-LLMs and reduces hallucinations, while also showcasing effective sim-to-real transfer.

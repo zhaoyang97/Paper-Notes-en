@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: edf488a7aa9f8392
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/zero-shot_hoi_detection_with_mllm-based_detector-agnostic_interaction_recognitio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/zero-shot_hoi_detection_with_mllm-based_detector-agnostic_interaction_recognitio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-shot HOI Detection with MLLM-based Detector-agnostic Interaction Recognition
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: edf488a7aa9f8392
 **Code**: [https://github.com/SY-Xuan/DA-HOI](https://github.com/SY-Xuan/DA-HOI)  
 **Authors**: Shiyu Xuan, Dongkai Wang, Zechao Li, Jinhui Tang  
 **Area**: Multimodal VLM  
-**Keywords**: HOI detection, zero-shot, MLLM, interaction recognition, detector-agnostic
+**Keywords**: HOI detection, zero-shot, MLLM, interaction recognition, detector-agnostic  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/zero-shot_hoi_detection_with_mllm-based_detector-agnostic_interaction_recognitio/](https://en.papernotes.org/ICLR2026/multimodal_vlm/zero-shot_hoi_detection_with_mllm-based_detector-agnostic_interaction_recognitio/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ tags:
   - "reverse second-price auction"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/test_time_compute_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/test_time_compute_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Compute Games
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=bS1tznbzuA](https://openreview.net/forum?id=bS1tznbzuA)  
 **Code**: [https://github.com/Human-Centric-Machine-Learning/strategic-ttc](https://github.com/Human-Centric-Machine-Learning/strategic-ttc)  
 **Area**: LLM Reasoning  
-**Keywords**: test-time compute, LLM-as-a-service, game theory, Nash equilibrium, reverse second-price auction
+**Keywords**: test-time compute, LLM-as-a-service, game theory, Nash equilibrium, reverse second-price auction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/test_time_compute_games/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/test_time_compute_games/)  
 
 ## TL;DR
 This paper models the strategic allocation of test-time compute (TTC) in the LLM-as-a-service market as a normal-form game, proves that the current pay-for-compute paradigm inevitably settles into an inefficient pure-strategy Nash equilibrium with a Price of Anarchy up to 1.19, and introduces a reverse second-price scoring auction mechanism that provably restores social welfare optimality.

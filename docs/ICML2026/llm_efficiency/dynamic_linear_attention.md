@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53ed67c59c353bf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/dynamic_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/dynamic_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Linear Attention
 
 **Conference**: ICML2026  
 **arXiv**: [2606.10650](https://arxiv.org/abs/2606.10650)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Linear Attention / Long Context Modeling  
-**Keywords**: Linear Attention, Multi-state Memory, Dynamic State Merging, Capacity-constrained Cache, Long Context
+**Keywords**: Linear Attention, Multi-state Memory, Dynamic State Merging, Capacity-constrained Cache, Long Context  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/dynamic_linear_attention/](https://en.papernotes.org/ICML2026/llm_efficiency/dynamic_linear_attention/)  
 
 ## TL;DR
 Addressing the issue where existing "multi-state linear attention" mechanisms merge memory using fixed rules, causing critical tokens to be compressed into coarse summaries prematurely and accumulating errors, DLA proposes an **information-aware + capacity-constrained** dynamic memory framework. By using a lightweight "state information score" to adaptively determine when to create or merge memory states based on token-level information changes, and employing a fixed-size temporal cache to suppress state explosion, DLA consistently outperforms SOTA Log-Linear Attention across 16 datasets. Furthermore, the DLA version of Mamba-2 matches the performance of a full-attention Transformer with an equivalent number of parameters.

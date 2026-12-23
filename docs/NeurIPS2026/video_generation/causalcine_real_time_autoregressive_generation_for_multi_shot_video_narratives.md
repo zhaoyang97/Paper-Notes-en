@@ -13,13 +13,17 @@ tags:
   - "Real-Time Generation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/) for clean math rendering, diagrams, and cross-venue search.
+
 # CausalCine: Real-Time Autoregressive Generation for Multi-Shot Video Narratives
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.12496](https://arxiv.org/abs/2605.12496)  
 **Paper**: [https://arxiv.org/abs/2605.12496](https://arxiv.org/abs/2605.12496)  
 **Area**: Video Generation  
-**Keywords**: Autoregressive Video Generation, Multi-Shot Video Narratives, Content-Aware Memory Routing, Distribution Matching Distillation, Real-Time Generation
+**Keywords**: Autoregressive Video Generation, Multi-Shot Video Narratives, Content-Aware Memory Routing, Distribution Matching Distillation, Real-Time Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/](https://en.papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/)  
 
 ## TL;DR
 Addressing motion stagnation and semantic drift in autoregressive long-video generation across multi-shot narratives, CausalCine trains a causal base model on native multi-shot sequences, introduces parameter-free Content-Aware Memory Routing (CAMR) with Block-Relative RoPE, and distills the model into a 4-step generator via DMD with adversarial regularization, unlocking 16 FPS interactive streaming generation.

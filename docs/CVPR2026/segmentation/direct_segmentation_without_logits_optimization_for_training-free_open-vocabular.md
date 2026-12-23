@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e829b4f6a02a923
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/direct_segmentation_without_logits_optimization_for_training-free_open-vocabular/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/direct_segmentation_without_logits_optimization_for_training-free_open-vocabular/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direct Segmentation without Logits Optimization for Training-Free Open-Vocabulary Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.07723](https://arxiv.org/abs/2604.07723)  
 **Code**: [GitHub](https://github.com/liblacklucy/DSLO)  
 **Area**: Image Segmentation  
-**Keywords**: Open-vocabulary semantic segmentation, Training-free, Distribution discrepancy, Optimal transport, Markov process
+**Keywords**: Open-vocabulary semantic segmentation, Training-free, Distribution discrepancy, Optimal transport, Markov process  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/direct_segmentation_without_logits_optimization_for_training-free_open-vocabular/](https://en.papernotes.org/CVPR2026/segmentation/direct_segmentation_without_logits_optimization_for_training-free_open-vocabular/)  
 
 ## TL;DR
 

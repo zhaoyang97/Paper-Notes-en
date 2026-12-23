@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cec6a93018455d9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/multi-faceted_self-consistent_preference_alignment_for_query_rewriting_in_conver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/multi-faceted_self-consistent_preference_alignment_for_query_rewriting_in_conver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Faceted Self-Consistent Preference Alignment for Query Rewriting in Conversational Search
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.06771](https://arxiv.org/abs/2604.06771)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Conversational Query Rewriting, Preference Alignment, Self-Consistency Scoring, Multi-Dimensional DPO, Conversational Search
+**Keywords**: Conversational Query Rewriting, Preference Alignment, Self-Consistency Scoring, Multi-Dimensional DPO, Conversational Search  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/multi-faceted_self-consistent_preference_alignment_for_query_rewriting_in_conver/](https://en.papernotes.org/ACL2026/information_retrieval/multi-faceted_self-consistent_preference_alignment_for_query_rewriting_in_conver/)  
 
 ## TL;DR
 

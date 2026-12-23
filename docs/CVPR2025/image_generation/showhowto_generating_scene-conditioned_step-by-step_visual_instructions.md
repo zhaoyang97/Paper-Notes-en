@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 36516ae9187bb544
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShowHowTo: Generating Scene-Conditioned Step-by-Step Visual Instructions
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 36516ae9187bb544
 **Code**: [https://soczech.github.io/showhowto/](https://soczech.github.io/showhowto/)  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Visual Instruction Generation, Video Diffusion Models, Instructional Videos, Scene Consistency, Step-by-Step Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/](https://en.papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/)  
 
 ## TL;DR
 

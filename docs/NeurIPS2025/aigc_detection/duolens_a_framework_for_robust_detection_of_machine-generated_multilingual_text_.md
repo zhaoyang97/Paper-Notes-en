@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5eb17c181ba477f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuoLens: A Framework for Robust Detection of Machine-Generated Multilingual Text and Code
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18904](https://arxiv.org/abs/2510.18904)  
 **Code**: Available (includes training and evaluation scripts)  
 **Area**: AIGC Detection
-**Keywords**: AI-generated text detection, code detection, multilingual, SLM, BERT
+**Keywords**: AI-generated text detection, code detection, multilingual, SLM, BERT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/](https://en.papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/)  
 
 ## TL;DR
 DuoLens is proposed — an AI-generated content detection framework based on dual-encoder fusion of CodeBERT and CodeBERTa — achieving AUROC of 0.97–0.99 on multilingual text (8 languages) and source code (7 programming languages) at significantly reduced computational cost (8–12× lower latency, 3–5× lower VRAM), substantially outperforming large models such as GPT-4o.

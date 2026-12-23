@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc1a1e42a6d3053c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy Amplification in Differentially Private Zeroth-Order Optimization with Hidden States
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.00158](https://arxiv.org/abs/2506.00158)  
 **Code**: None (Theoretical paper)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Zeroth-Order Optimization, PABI, hidden-state analysis, coupling analysis
+**Keywords**: Differential Privacy, Zeroth-Order Optimization, PABI, hidden-state analysis, coupling analysis  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/](https://en.papernotes.org/ICML2026/llm_safety/privacy_amplification_in_differentially_private_zeroth-order_optimization_with_h/)  
 
 ## TL;DR
 The authors provide the first convergent **hidden-state DP upper bound** for "Differentially Private Zeroth-Order Gradient Descent (DP-ZOGD)". By designing a hybrid "directional + isotropic" noise mechanism and constructing an auxiliary process between two adjacent trajectories, they bypass the technical barrier of zeroth-order updates lacking global Lipschitz continuity. This reveals a previously unknown DP algorithm design principle: "increasing the number of sampling directions $K$ per step actually reduces privacy loss."

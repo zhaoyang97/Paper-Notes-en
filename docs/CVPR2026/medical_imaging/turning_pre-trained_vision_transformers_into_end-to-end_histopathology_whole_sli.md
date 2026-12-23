@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1ca95ed2dad6bd83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/turning_pre-trained_vision_transformers_into_end-to-end_histopathology_whole_sli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/turning_pre-trained_vision_transformers_into_end-to-end_histopathology_whole_sli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turning Pre-Trained Vision Transformers into End-to-End Histopathology Whole Slide Image Models for Survival Prediction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1ca95ed2dad6bd83
 **Code**: https://github.com/WonderLandxD/E2E-ViT  
 **Area**: Medical Image / Computational Pathology  
 **Keywords**: Whole Slide Images, Survival Prediction, ViT, End-to-End, Sequence Extrapolation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/turning_pre-trained_vision_transformers_into_end-to-end_histopathology_whole_sli/](https://en.papernotes.org/CVPR2026/medical_imaging/turning_pre-trained_vision_transformers_into_end-to-end_histopathology_whole_sli/)  
 
 ## TL;DR
 The authors discovered that the cross-patch interaction priors learned by pre-trained ViTs on pathology images can extrapolate to longer token sequences. Consequently, they proposed E2E-ViT: by only modifying the input arrangement, adding a parameter-free patch merger, and replacing absolute position encodings with ALiBi, **without adding any learnable parameters**, a tile-level ViT is directly transformed into an end-to-end WSI model. It outperforms both two-stage MIL and Slide Foundation Models (SFMs) simultaneously across five survival prediction tasks.

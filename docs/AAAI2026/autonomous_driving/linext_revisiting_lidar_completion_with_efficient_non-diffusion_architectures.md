@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3f831902563f695
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/linext_revisiting_lidar_completion_with_efficient_non-diffusion_architectures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/linext_revisiting_lidar_completion_with_efficient_non-diffusion_architectures/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiNeXt: Revisiting LiDAR Completion with Efficient Non-Diffusion Architectures
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10209](https://arxiv.org/abs/2511.10209)  
 **Code**: N/A  
 **Area**: Autonomous Driving
-**Keywords**: LiDAR scene completion, point cloud completion, non-diffusion model, sparse convolution, real-time inference
+**Keywords**: LiDAR scene completion, point cloud completion, non-diffusion model, sparse convolution, real-time inference  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/linext_revisiting_lidar_completion_with_efficient_non-diffusion_architectures/](https://en.papernotes.org/AAAI2026/autonomous_driving/linext_revisiting_lidar_completion_with_efficient_non-diffusion_architectures/)  
 
 ## TL;DR
 

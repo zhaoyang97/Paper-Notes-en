@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f685bceac3a61d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineCaption: Compositional Image Captioning Focusing on Wherever You Want at Any Granularity
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15411](https://arxiv.org/abs/2411.15411)  
 **Code**: [https://hanghuacs.github.io/FineCaption/](https://hanghuacs.github.io/FineCaption/)  
 **Area**: Segmentation / Multimodal VLM  
-**Keywords**: Region Captioning, Vision-Language Models, Mask Referencing, High-Resolution Encoding, Compositional Attributes
+**Keywords**: Region Captioning, Vision-Language Models, Mask Referencing, High-Resolution Encoding, Compositional Attributes  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/](https://en.papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/)  
 
 ## TL;DR
 

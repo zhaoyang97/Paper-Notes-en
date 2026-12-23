@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 65d2f8657413cabe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/compatibility-aware_dynamic_fine-tuning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/compatibility-aware_dynamic_fine-tuning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compatibility-Aware Dynamic Fine-Tuning for Large Language Models
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 65d2f8657413cabe
 **Code**: TBD  
 **Area**: Alignment RLHF / LLM Training  
 **Keywords**: Supervised Fine-Tuning, Gradient Variance Control, Sample-level Compatibility, DFT, Cold-start RL  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/compatibility-aware_dynamic_fine-tuning_for_large_language_models/](https://en.papernotes.org/ACL2026/llm_alignment/compatibility-aware_dynamic_fine-tuning_for_large_language_models/)  
 
 ## TL;DR
 Building on the token-level stabilization method DFT, CADFT introduces a "sample-level compatibility" signal calculated from the model's own likelihood to re-weight supervised gradients. It further employs a delayed, low-frequency "compatibility-guided rewriting" to transform stubborn, difficult samples into learnable targets. This suppresses high-variance gradients without reward models or RL, enhancing SFT stability, generalization, and the quality of cold-start RL initialization.

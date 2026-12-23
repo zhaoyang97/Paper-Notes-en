@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 32982f2983aa8f24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Part-Level Point Grounding for Any Open-Source MLLMs
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 32982f2983aa8f24
 **Code**: None (Not released)  
 **Area**: Multimodal VLM  
 **Keywords**: Part-level point grounding, MLLM attention, frozen backbone, query synthesis, robot perception  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/)  
 
 ## TL;DR
 Without fine-tuning any MLLM parameters, by "synthesizing a grounding-aware query" in the intermediate layers to reshape text-to-image attention and using a lightweight decoder to upsample it into a point heatmap, the **part-level point grounding** accuracy of open-source MLLMs is significantly improved. This method can be plug-and-played into any model with an attention mechanism.

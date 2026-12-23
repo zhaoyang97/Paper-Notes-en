@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7fd02b3f083bd79a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/craftmesh_high-fidelity_generative_mesh_manipulation_via_poisson_seamless_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/craftmesh_high-fidelity_generative_mesh_manipulation_via_poisson_seamless_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # CraftMesh: High-Fidelity Generative Mesh Manipulation via Poisson Seamless Fusion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7fd02b3f083bd79a
 **Code**: Project Page https://jameshu.org/CraftMesh (Code not yet released)  
 **Area**: 3D Generation & Editing  
 **Keywords**: Mesh Editing, Generative 3D, Poisson Seamless Fusion, SDF Representation, Texture Coordination  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/craftmesh_high-fidelity_generative_mesh_manipulation_via_poisson_seamless_fusion/](https://en.papernotes.org/CVPR2026/3d_generation/craftmesh_high-fidelity_generative_mesh_manipulation_via_poisson_seamless_fusion/)  
 
 ## TL;DR
 CraftMesh decomposes high-fidelity mesh editing into a three-stage pipeline: "2D image editing → image-to-mesh → seamless fusion." It utilizes Poisson normal fusion (geometry) and Poisson texture coordination (color) within the SDF domain to seamlessly integrate generated editing regions into the original mesh, significantly outperforming SDS-based and multi-view diffusion-based baselines in complex insertion, deletion, and local editing tasks.

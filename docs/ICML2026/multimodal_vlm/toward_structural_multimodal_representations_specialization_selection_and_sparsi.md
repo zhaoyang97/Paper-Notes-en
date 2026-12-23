@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a02d80246c0c8168
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/toward_structural_multimodal_representations_specialization_selection_and_sparsi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/toward_structural_multimodal_representations_specialization_selection_and_sparsi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Structural Multimodal Representations: Specialization, Selection, and Sparsification via Mixture-of-Experts
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03348](https://arxiv.org/abs/2605.03348)  
 **Code**: None  
 **Area**: Multimodal VLM / MoE / Representation Learning  
-**Keywords**: Multimodal representation, MoE, Task-sufficiency, Information-minimality, Inference-time pruning
+**Keywords**: Multimodal representation, MoE, Task-sufficiency, Information-minimality, Inference-time pruning  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/toward_structural_multimodal_representations_specialization_selection_and_sparsi/](https://en.papernotes.org/ICML2026/multimodal_vlm/toward_structural_multimodal_representations_specialization_selection_and_sparsi/)  
 
 ## TL;DR
 Ours proposes the S3 framework, which decomposes multimodal representations into concept-level experts (Specialization) using MoE, activates relevant experts via task-based routing (Selection), and prunes low-contribution paths by routing scores during inference (Sparsification). Across four MultiBench benchmarks, it reveals an inverted U-curve where "performance peaks at intermediate sparsity," presenting a third paradigm for multimodal representation beyond contrastive learning and InfoMax.

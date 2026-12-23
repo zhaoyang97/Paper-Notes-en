@@ -18,12 +18,16 @@ date: 2026-05-08
 content_hash: eee29c99691b4d26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/understanding_the_emergence_of_multimodal_representation_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/understanding_the_emergence_of_multimodal_representation_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Emergence of Multimodal Representation Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.16282](https://arxiv.org/abs/2502.16282)  
 **Area**: Object Detection  
-**Keywords**: Multimodal Alignment, Representation Learning, Implicit Alignment, Platonic Representation Hypothesis, CKA, Redundancy, Uniqueness, Heterogeneity
+**Keywords**: Multimodal Alignment, Representation Learning, Implicit Alignment, Platonic Representation Hypothesis, CKA, Redundancy, Uniqueness, Heterogeneity  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/understanding_the_emergence_of_multimodal_representation_alignment/](https://en.papernotes.org/ICML2025/object_detection/understanding_the_emergence_of_multimodal_representation_alignment/)  
 
 ## TL;DR
 

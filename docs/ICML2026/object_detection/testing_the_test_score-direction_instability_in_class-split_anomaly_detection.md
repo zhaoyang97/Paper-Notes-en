@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 53b828381fb03394
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Testing the Test: Score-Direction Instability in Class-Split Anomaly Detection
 
 **Conference**: ICML2026  
 **arXiv**: [2606.02601](https://arxiv.org/abs/2606.02601)  
 **Code**: None  
 **Area**: AI Safety / Anomaly Detection / OOD Evaluation  
-**Keywords**: Anomaly Detection, OOD Detection, Class-Split Benchmark, AUROC Reversal, Score-Direction Instability, Neighborhood Class Leakage
+**Keywords**: Anomaly Detection, OOD Detection, Class-Split Benchmark, AUROC Reversal, Score-Direction Instability, Neighborhood Class Leakage  
+**Web**: [https://en.papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/](https://en.papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/)  
 
 ## TL;DR
 The authors point out that "class-split" anomaly detection benchmarks are ill-posed when the anomaly class and the normal mixture distribution overlap in the representation space—AUROC collapses to random or even reverses, with the direction depending on the unknown anomaly class. A training-free "neighborhood class leakage" metric $L_k$ is proposed to diagnose such benchmark failure before evaluation.

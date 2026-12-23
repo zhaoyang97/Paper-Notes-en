@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 50f70fda0b112df5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Note 5: ReSearch — Learning to Reason with Search
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.19470](https://arxiv.org/abs/2503.19470)  
 **Code**: [GitHub](https://github.com/Agent-RL/ReSearch)  
 **Area**: Other
-**Keywords**: Reasoning-search integration, GRPO, multi-step retrieval augmentation, unsupervised reasoning
+**Keywords**: Reasoning-search integration, GRPO, multi-step retrieval augmentation, unsupervised reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/)  
 
 ## TL;DR
 ReSearch embeds search operations as first-class primitives within reasoning chains and leverages GRPO reinforcement learning to automatically learn when and how to search—without any supervision on intermediate reasoning steps—achieving an average relative improvement of 15.81% over baselines on multi-hop QA benchmarks.

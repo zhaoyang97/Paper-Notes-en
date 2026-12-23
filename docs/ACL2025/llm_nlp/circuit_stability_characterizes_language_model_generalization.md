@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ff4ecb621af79d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/circuit_stability_characterizes_language_model_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/circuit_stability_characterizes_language_model_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Circuit Stability Characterizes Language Model Generalization
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24731](https://arxiv.org/abs/2505.24731)  
 **Code**: [github](https://github.com/alansun17904/circuit-stability)  
 **Area**: LLM/NLP  
-**Keywords**: Circuit stability, mechanistic interpretability, generalization, soft circuits, persistent homology
+**Keywords**: Circuit stability, mechanistic interpretability, generalization, soft circuits, persistent homology  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/circuit_stability_characterizes_language_model_generalization/](https://en.papernotes.org/ACL2025/llm_nlp/circuit_stability_characterizes_language_model_generalization/)  
 
 ## TL;DR
 

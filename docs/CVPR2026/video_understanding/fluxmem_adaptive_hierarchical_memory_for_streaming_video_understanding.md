@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57df2e6d8d875a5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # FluxMem: Adaptive Hierarchical Memory for Streaming Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02096](https://arxiv.org/abs/2603.02096)  
 **Code**: [https://github.com/YiwengXie/FluxMem](https://github.com/YiwengXie/FluxMem)  
 **Area**: Video Understanding  
-**Keywords**: Streaming Video Understanding, Hierarchical Memory, Visual Token Compression, Adaptive Threshold, training-free
+**Keywords**: Streaming Video Understanding, Hierarchical Memory, Visual Token Compression, Adaptive Threshold, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/)  
 
 ## TL;DR
 FluxMem is a training-free streaming video understanding framework that utilizes a hierarchical memory design (Short/Medium/Long-term) and two adaptive token compression modules (TAS for temporal redundancy + SDC for spatial redundancy). It achieves new SOTA on StreamingBench and OVO-Bench while discarding 60-70% of visual tokens.

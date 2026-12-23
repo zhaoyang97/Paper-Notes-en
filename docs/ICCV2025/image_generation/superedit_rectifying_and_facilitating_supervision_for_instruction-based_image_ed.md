@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 14846695d5d7ee8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/superedit_rectifying_and_facilitating_supervision_for_instruction-based_image_ed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/superedit_rectifying_and_facilitating_supervision_for_instruction-based_image_ed/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuperEdit: Rectifying and Facilitating Supervision for Instruction-Based Image Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.02370](https://arxiv.org/abs/2505.02370)  
 **Area**: Diffusion Models · Image Editing
-**Keywords**: instruction-based editing, supervision rectification, contrastive learning, diffusion prior, VLM, triplet loss
+**Keywords**: instruction-based editing, supervision rectification, contrastive learning, diffusion prior, VLM, triplet loss  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/superedit_rectifying_and_facilitating_supervision_for_instruction-based_image_ed/](https://en.papernotes.org/ICCV2025/image_generation/superedit_rectifying_and_facilitating_supervision_for_instruction-based_image_ed/)  
 
 ## TL;DR
 

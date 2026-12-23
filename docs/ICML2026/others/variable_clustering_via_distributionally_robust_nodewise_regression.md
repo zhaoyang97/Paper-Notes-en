@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 426ec240ff6d5efd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/variable_clustering_via_distributionally_robust_nodewise_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/variable_clustering_via_distributionally_robust_nodewise_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variable Clustering via Distributionally Robust Nodewise Regression
 
 **Conference**: ICML 2026  
 **arXiv**: [2212.07944](https://arxiv.org/abs/2212.07944)  
 **Code**: https://github.com/xuxiao2695/dro-subspace-clustering  
 **Area**: Optimization / Variable Clustering  
-**Keywords**: Variable Clustering, Subspace Clustering, Nodewise Regression, Distributionally Robust Optimization, Uncertainty Quantification
+**Keywords**: Variable Clustering, Subspace Clustering, Nodewise Regression, Distributionally Robust Optimization, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/ICML2026/others/variable_clustering_via_distributionally_robust_nodewise_regression/](https://en.papernotes.org/ICML2026/others/variable_clustering_via_distributionally_robust_nodewise_regression/)  
 
 ## TL;DR
 The study utilizes a Distributionally Robust Optimization (DRO) framework to transform the parameter tuning problem of nodewise regression into a convex optimization problem with spectral norm regularization—achieving a parameter-free clustering method that significantly outperforms Lasso sparse clustering on simulated, facial, and financial data.

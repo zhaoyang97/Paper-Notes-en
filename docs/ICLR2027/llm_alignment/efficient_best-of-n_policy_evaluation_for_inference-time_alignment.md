@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 15eb8c31e8f353e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Best-of-N Policy Evaluation for Inference-Time Alignment
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 15eb8c31e8f353e5
 **OpenReview**: [https://openreview.net/forum?id=S2wu8zXYWH](https://openreview.net/forum?id=S2wu8zXYWH)  
 **Code**: [https://github.com/JSchweisthal/Efficient-BoN](https://github.com/JSchweisthal/Efficient-BoN)  
 **Area**: Alignment & RLHF  
-**Keywords**: Best-of-N sampling, inference-time alignment, off-policy evaluation, doubly robust estimation, reward overoptimization
+**Keywords**: Best-of-N sampling, inference-time alignment, off-policy evaluation, doubly robust estimation, reward overoptimization  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/](https://en.papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/)  
 
 ## TL;DR
 This paper introduces BoN-DR, a likelihood-free doubly robust off-policy estimator for Best-of-N (BoN) policies under sample-only API access, paired with an uncertainty-aware budget selection rule that achieves asymptotic efficiency and a high-probability no-harm guarantee against reward overoptimization.

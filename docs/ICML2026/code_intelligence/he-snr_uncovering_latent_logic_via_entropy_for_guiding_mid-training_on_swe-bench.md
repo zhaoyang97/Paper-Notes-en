@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56016547870273be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/he-snr_uncovering_latent_logic_via_entropy_for_guiding_mid-training_on_swe-bench/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/he-snr_uncovering_latent_logic_via_entropy_for_guiding_mid-training_on_swe-bench/) for clean math rendering, diagrams, and cross-venue search.
+
 # HE-SNR: Uncovering Latent Logic via Entropy for Guiding Mid-Training on SWE-bench
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.20255](https://arxiv.org/abs/2601.20255)  
 **Code**: None (Meituan LongCat Team)  
 **Area**: Code Intelligence / LLM Evaluation / Mid-training Metrics  
-**Keywords**: SWE-bench, Mid-training Evaluation, Top-k Entropy, High-entropy Decision Points, Entropy Compression
+**Keywords**: SWE-bench, Mid-training Evaluation, Top-k Entropy, High-entropy Decision Points, Entropy Compression  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/he-snr_uncovering_latent_logic_via_entropy_for_guiding_mid-training_on_swe-bench/](https://en.papernotes.org/ICML2026/code_intelligence/he-snr_uncovering_latent_logic_via_entropy_for_guiding_mid-training_on_swe-bench/)  
 
 ## TL;DR
 Traditional PPL on SWE-bench is disrupted by the "long context tax" and fails to predict agent capability after SFT. This paper proposes the "Entropy Compression Hypothesis" and the HE-SNR metric, which calculates the signal-to-noise ratio only at "high-entropy decision points" where Top-10 entropy exceeds $(\ln 3 + \ln 4)/2$. This achieves a Pearson correlation of 0.96 and a Kendall consistency of 0.98 with downstream SWE-bench scores.

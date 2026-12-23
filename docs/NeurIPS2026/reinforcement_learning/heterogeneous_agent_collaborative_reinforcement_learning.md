@@ -12,13 +12,17 @@ tags:
   - "sample reuse"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Agent Collaborative Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.02604](https://arxiv.org/abs/2603.02604)  
 **Code**: [https://zzx-peter.github.io/hacrl/](https://zzx-peter.github.io/hacrl/)  
 **Area**: Reinforcement Learning  
-**Keywords**: reinforcement learning, RLVR, heterogeneous agent collaboration, advantage estimation, sample reuse
+**Keywords**: reinforcement learning, RLVR, heterogeneous agent collaboration, advantage estimation, sample reuse  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/)  
 
 ## TL;DR
 This paper introduces Heterogeneous Agent Collaborative Reinforcement Learning (HACRL) and the HACPO algorithm, which uses capability-aware baseline scaling, capability discrepancy gradient modulation, exponential importance sampling, and stepwise clipping to enable cross-agent rollout sharing during training while preserving strictly independent inference.

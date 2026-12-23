@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02512f97923d671e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/e2e-vguard_adversarial_prevention_for_production_llm-based_end-to-end_speech_syn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/e2e-vguard_adversarial_prevention_for_production_llm-based_end-to-end_speech_syn/) for clean math rendering, diagrams, and cross-venue search.
+
 # E2E-VGuard: Adversarial Prevention for Production LLM-based End-To-End Speech Synthesis
 
 **Conference**: NEURIPS2025  
 **arXiv**: [2511.07099](https://arxiv.org/abs/2511.07099)  
 **Code**: [wxzyd123/e2e-vguard](https://wxzyd123.github.io/e2e-vguard/)  
 **Area**: Audio & Speech  
-**Keywords**: voice cloning defense, adversarial examples, speech synthesis, psychoacoustic model, LLM-based TTS
+**Keywords**: voice cloning defense, adversarial examples, speech synthesis, psychoacoustic model, LLM-based TTS  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/e2e-vguard_adversarial_prevention_for_production_llm-based_end-to-end_speech_syn/](https://en.papernotes.org/NeurIPS2025/audio_speech/e2e-vguard_adversarial_prevention_for_production_llm-based_end-to-end_speech_syn/)  
 
 ## TL;DR
 

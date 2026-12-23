@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: c94b8e21f7a01d5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/recommender/simple_projection-free_algorithm_for_contextual_recommendation_with_logarithmic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/recommender/simple_projection-free_algorithm_for_contextual_recommendation_with_logarithmic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simple Projection-Free Algorithm for Contextual Recommendation with Logarithmic Regret and Robustness
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: c94b8e21f7a01d5b
 **OpenReview**: [https://openreview.net/forum?id=uGztbZRzrg](https://openreview.net/forum?id=uGztbZRzrg)  
 **Paper**: [https://arxiv.org/abs/2603.20826](https://arxiv.org/abs/2603.20826)  
 **Area**: Recommender  
-**Keywords**: Contextual Recommendation, Online Inverse Linear Optimization, Projection-Free Algorithm, Logarithmic Regret, Second-Order Perceptron
+**Keywords**: Contextual Recommendation, Online Inverse Linear Optimization, Projection-Free Algorithm, Logarithmic Regret, Second-Order Perceptron  
+**Web**: [https://en.papernotes.org/NeurIPS2026/recommender/simple_projection-free_algorithm_for_contextual_recommendation_with_logarithmic_/](https://en.papernotes.org/NeurIPS2026/recommender/simple_projection-free_algorithm_for_contextual_recommendation_with_logarithmic_/)  
 
 ## TL;DR
 By exploiting the positive scale-invariance of action selection in contextual recommendation, this paper eliminates the expensive Mahalanobis projection step of Online Newton Step methods, introducing a simple projection-free second-order perceptron algorithm (CoRectron) that achieves optimal $O(d \log T)$ logarithmic regret and natural robustness to suboptimal action feedback.

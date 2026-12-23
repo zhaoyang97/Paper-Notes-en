@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4056a219b76a62a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/longvpo_from_anchored_cues_to_selfreasoning_for_longform_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/longvpo_from_anchored_cues_to_selfreasoning_for_longform_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongVPO: From Anchored Cues to Self-Reasoning for Long-Form Video Preference Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.02341](https://arxiv.org/abs/2602.02341)  
 **Code**: [GitHub](https://github.com/MCG-NJU/LongVPO)  
 **Area**: LLM Alignment
-**Keywords**: Long video understanding, DPO, vision-language models, preference optimization, short-to-long transfer
+**Keywords**: Long video understanding, DPO, vision-language models, preference optimization, short-to-long transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/longvpo_from_anchored_cues_to_selfreasoning_for_longform_vid/](https://en.papernotes.org/NeurIPS2025/video_understanding/longvpo_from_anchored_cues_to_selfreasoning_for_longform_vid/)  
 
 ## TL;DR
 

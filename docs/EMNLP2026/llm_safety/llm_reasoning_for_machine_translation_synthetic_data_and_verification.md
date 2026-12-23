@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: e0001188ff094b41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Reasoning for Machine Translation: Synthetic Data and Verification
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1302/)  
 **Code**: [https://github.com/ArmelRandy/llm-reasoning-mt](https://github.com/ArmelRandy/llm-reasoning-mt)  
 **Area**: LLM Safety  
-**Keywords**: Large Reasoning Models, Machine Translation, Chain-of-Thought Distillation, Synthetic Data Augmentation, Quality Verification
+**Keywords**: Large Reasoning Models, Machine Translation, Chain-of-Thought Distillation, Synthetic Data Augmentation, Quality Verification  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/](https://en.papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/)  
 
 ## TL;DR
 This work demonstrates through rigorous multi-scale empirical benchmarks that intermediate thinking tokens in Large Reasoning Models offer no tangible benefits for machine translation, revealing that performance gains from distilling modular translation traces stem entirely from embedded translation attempts rather than reasoning explanations, and showing that leveraging teacher models to polish target references or synthesize parallel data (IOFT-BoA) drastically outperforms "thinking" models while incurring zero test-time inference overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68e45b844f198243
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZipMap: Linear-Time Stateful 3D Reconstruction via Test-Time Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://haian-jin.github.io/ZipMap)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Feed-forward 3D Reconstruction, Test-Time Training, Linear Complexity, Stateful Representation, Implicit Scenes
+**Keywords**: Feed-forward 3D Reconstruction, Test-Time Training, Linear Complexity, Stateful Representation, Implicit Scenes  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/](https://en.papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/)  
 
 ## TL;DR
 ZipMap "compresses" an entire image collection into a fixed-size fast-weight MLP using Test-Time Training (TTT) layers, enabling bidirectional feed-forward 3D reconstruction (camera pose + depth + point cloud) in **linear time**. It achieves or exceeds the accuracy of quadratic-complexity methods like VGGT/π³, reconstructing over 700 frames in under 10 seconds (20× faster than VGGT), while the resulting implicit scene state can be queried in real-time for novel view geometry and appearance.

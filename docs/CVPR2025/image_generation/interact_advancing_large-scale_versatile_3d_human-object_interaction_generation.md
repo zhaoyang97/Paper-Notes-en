@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b46b0c32218f2cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterAct: Advancing Large-Scale Versatile 3D Human-Object Interaction Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2509.09555](https://arxiv.org/abs/2509.09555)  
 **Code**: [https://github.com/wzyabcas/InterAct](https://github.com/wzyabcas/InterAct)  
 **Area**: Image Generation  
-**Keywords**: Human-Object Interaction, Motion Generation, Dataset, Interaction Correction and Augmentation, Multi-Task Learning
+**Keywords**: Human-Object Interaction, Motion Generation, Dataset, Interaction Correction and Augmentation, Multi-Task Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/](https://en.papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/)  
 
 ## TL;DR
 This paper Mojo presents the InterAct benchmark, which consolidates and standardizes 21.81 hours of 3D human-object interaction data (expanded to 30.70 hours). Through a unified optimization framework, it corrects motion capture artifacts and augments the data, defining six generation tasks and a unified modeling approach to achieve SOTA performance across multiple HOI generation tasks.

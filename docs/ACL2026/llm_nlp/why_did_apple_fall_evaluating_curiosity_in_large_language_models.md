@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00faa23ca28633d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Did Apple Fall: Evaluating Curiosity in Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.20635](https://arxiv.org/abs/2510.20635)  
 **Code**: [https://github.com/Yukijudaii1352/CuriosityEval](https://github.com/Yukijudaii1352/CuriosityEval)  
 **Area**: LLM Evaluation / Cognitive Science  
-**Keywords**: Curiosity, LLM Behavioral Evaluation, Psychological Scales, Behavioral Experiments, Reasoning Enhancement
+**Keywords**: Curiosity, LLM Behavioral Evaluation, Psychological Scales, Behavioral Experiments, Reasoning Enhancement  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/](https://en.papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/)  
 
 ## TL;DR
 

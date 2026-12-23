@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85b2ec9f3877ccf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/visiontrim_unified_vision_token_compression_for_training-free_mllm_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/visiontrim_unified_vision_token_compression_for_training-free_mllm_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionTrim: Unified Vision Token Compression for Training-Free MLLM Acceleration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=57IXIg6nZ0](https://openreview.net/forum?id=57IXIg6nZ0)  
 **Code**: https://github.com/hanxunyu/VisionTrim  
 **Area**: Multimodal VLM / Vision Token Compression / MLLM Inference Acceleration  
-**Keywords**: Vision Token Compression, Training-free Acceleration, Text-guided Pruning, Local Spatial Continuity, Multi-stage Pruning
+**Keywords**: Vision Token Compression, Training-free Acceleration, Text-guided Pruning, Local Spatial Continuity, Multi-stage Pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/visiontrim_unified_vision_token_compression_for_training-free_mllm_acceleration/](https://en.papernotes.org/ICLR2026/vlm_efficiency/visiontrim_unified_vision_token_compression_for_training-free_mllm_acceleration/)  
 
 ## TL;DR
 VisionTrim is a training-free acceleration framework for Multi-modal Large Language Models (MLLMs). It employs two plug-and-play modules: DVTS (selecting dominant vision tokens by balancing global semantics and local spatial continuity) and TGVC (re-clustering discarded tokens into supplementary tokens via text guidance). By compressing vision tokens during both vision encoding and LLM decoding stages, it maintains 98.8% average performance on LLaVA-1.5 while removing 88.9% of vision tokens.

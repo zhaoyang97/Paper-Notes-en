@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 328a16400f16045a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # KASER: Knowledge-Aligned Student Error Simulator for Open-Ended Coding Tasks
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 328a16400f16045a
 **Code**: https://github.com/umass-ml4ed/code_personalization  
 **Area**: Reinforcement Learning / Education AI / Code Generation  
 **Keywords**: Student Modeling, Programming Education, Error Simulation, GRPO, Knowledge Tracing  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/](https://en.papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/)  
 
 ## TL;DR
 KASER first estimates student mastery of knowledge components, then trains a code generator using GRPO with a hybrid reward of "code similarity + error matching + diversity" to simulate programming errors consistent with the student's knowledge state.

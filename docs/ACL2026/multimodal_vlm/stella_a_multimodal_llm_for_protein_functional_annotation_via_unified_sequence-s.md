@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a19c02f23fd628dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/stella_a_multimodal_llm_for_protein_functional_annotation_via_unified_sequence-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/stella_a_multimodal_llm_for_protein_functional_annotation_via_unified_sequence-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # STELLA: A Multimodal LLM for Protein Functional Annotation via Unified Sequence-Structure Encoding
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2506.03800](https://arxiv.org/abs/2506.03800)  
 **Code**: https://github.com/ocx-lab/STELLA  
 **Area**: Multimodal VLM / Protein Functional Annotation  
-**Keywords**: Protein Functional Annotation, Multimodal LLM, ESM3, Structure-Sequence Encoding, OPI-Struc
+**Keywords**: Protein Functional Annotation, Multimodal LLM, ESM3, Structure-Sequence Encoding, OPI-Struc  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/stella_a_multimodal_llm_for_protein_functional_annotation_via_unified_sequence-s/](https://en.papernotes.org/ACL2026/multimodal_vlm/stella_a_multimodal_llm_for_protein_functional_annotation_via_unified_sequence-s/)  
 
 ## TL;DR
 STELLA integrates the unified sequence-structure protein representations of ESM3 into Llama-3.1-8B-Instruct. Through two-stage multimodal instruction tuning, it performs protein functional description and enzyme catalytic reaction prediction, setting new benchmarks for functional annotation on the OPI-Struc series.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a36e83122b1e9d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Invertible Neural Warp for NeRF
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12354](https://arxiv.org/abs/2407.12354)  
 **Code**: [Project Page](https://sfchng.github.io/ineurowarping-github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF, Pose Estimation, Invertible Neural Networks, Over-parameterization, Joint Optimization
+**Keywords**: NeRF, Pose Estimation, Invertible Neural Networks, Over-parameterization, Joint Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/](https://en.papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/)  
 
 ## TL;DR
 

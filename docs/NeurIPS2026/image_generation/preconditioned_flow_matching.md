@@ -13,13 +13,17 @@ date: 2026-10-28
 content_hash: 1a3b9b43e486a914
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preconditioned Flow Matching
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.02337](https://arxiv.org/abs/2603.02337)  
 **OpenReview**: [https://openreview.net/forum?id=H9J2nlJCjx](https://openreview.net/forum?id=H9J2nlJCjx)  
 **Area**: Image Generation  
-**Keywords**: Flow Matching, Diffusion Models, Preconditioning, Optimization Geometry, Anisotropy
+**Keywords**: Flow Matching, Diffusion Models, Preconditioning, Optimization Geometry, Anisotropy  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/](https://en.papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/)  
 
 ## TL;DR
 By identifying an optimization bottleneck where ill-conditioned intermediate covariances trap gradient descent on low-variance directions, this paper proposes a precondition-then-match framework that maps data into an isotropic representation before training the flow, substantially improving convergence and generation fidelity across multiple resolutions.

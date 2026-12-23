@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7bfc61a45db027b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/taming_actor-observer_asymmetry_in_agents_via_dialectical_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/taming_actor-observer_asymmetry_in_agents_via_dialectical_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Actor-Observer Asymmetry in Agents via Dialectical Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19548](https://arxiv.org/abs/2604.19548)  
 **Code**: [https://unikcc.github.io/ReTAS/](https://unikcc.github.io/ReTAS/)  
 **Area**: LLM Reasoning  
-**Keywords**: Actor-observer asymmetry, attribution bias, dialectical alignment, multi-agent collaboration, self-reflection
+**Keywords**: Actor-observer asymmetry, attribution bias, dialectical alignment, multi-agent collaboration, self-reflection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/taming_actor-observer_asymmetry_in_agents_via_dialectical_alignment/](https://en.papernotes.org/ACL2026/llm_agent/taming_actor-observer_asymmetry_in_agents_via_dialectical_alignment/)  
 
 ## TL;DR
 

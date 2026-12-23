@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ad3007546c1ac7ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/learning_from_noisy_supervision_a_denoising-debiasing_framework_for_weakly_super/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/learning_from_noisy_supervision_a_denoising-debiasing_framework_for_weakly_super/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Noisy Supervision: A Denoising-Debiasing Framework for Weakly Supervised Video Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Learning_from_Noisy_Supervision_A_Denoising-Debiasing_Framework_for_Weakly_Supervised_CVPR_2026_paper.html)  
 **Area**: Video Understanding  
-**Keywords**: Weakly Supervised Video Anomaly Detection, Multiple Instance Learning, Noisy Labels, VLM Debiasing, Curriculum Learning
+**Keywords**: Weakly Supervised Video Anomaly Detection, Multiple Instance Learning, Noisy Labels, VLM Debiasing, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/learning_from_noisy_supervision_a_denoising-debiasing_framework_for_weakly_super/](https://en.papernotes.org/CVPR2026/video_understanding/learning_from_noisy_supervision_a_denoising-debiasing_framework_for_weakly_super/)  
 
 ## TL;DR
 Addressing the noise supervision problem in the MIL framework—where normal snippets in abnormal bags are misidentified as anomalies—this paper proposes the plug-and-play D2MIL framework. It dynamically discards high-loss noise based on the observation that "noise samples exhibit higher loss," and subsequently recovers mis-deleted hard samples using a frozen VLM. D2MIL provides consistent improvements across five mainstream MIL baselines on ShanghaiTech, UCF-Crime, and MSAD.

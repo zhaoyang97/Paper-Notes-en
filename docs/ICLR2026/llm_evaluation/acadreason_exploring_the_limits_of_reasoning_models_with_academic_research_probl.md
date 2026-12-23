@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1411ef0b96e3f24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACADREASON: Exploring the Limits of Reasoning Models with Academic Research Problems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vl0hQuluv4](https://openreview.net/forum?id=vl0hQuluv4)  
 **Code**: https://github.com/OPPO-PersonalAI/Acadreason-benchmark  
 **Area**: LLM Evaluation / Reasoning Benchmark  
-**Keywords**: Academic Reasoning, Research-level Evaluation, LLM-as-Judge, Agent, Checklist Scoring
+**Keywords**: Academic Reasoning, Research-level Evaluation, LLM-as-Judge, Agent, Checklist Scoring  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/](https://en.papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/)  
 
 ## TL;DR
 AcadReason utilizes 50 research questions from top-tier journal papers across 5 high-reasoning disciplines (Computer Science, Economics, Law, Mathematics, Philosophy) to specifically test whether LLMs and Agents can acquire and reason through academic knowledge "like a researcher." The results show that most LLMs score below 20, with even GPT-5 only reaching 16 points and the strongest Agent, OAgents, peaking at 34 points, revealing a significant gap in "super-intelligent academic research" capabilities.

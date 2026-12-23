@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfebe9da45904f2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimulMEGA: MoE Routers are Advanced Policy Makers for Simultaneous Speech Translation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.01200](https://arxiv.org/abs/2509.01200)  
 **Code**: [GitHub](https://github.com/nethermanpro/simulmega)  
 **Area**: Speech Translation, Simultaneous Interpretation, Mixture of Experts
-**Keywords**: Simultaneous Speech Translation, MoE, Unsupervised Policy Learning, Streaming TTS, Multilingual Translation
+**Keywords**: Simultaneous Speech Translation, MoE, Unsupervised Policy Learning, Streaming TTS, Multilingual Translation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/](https://en.papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/)  
 
 ## TL;DR
 This paper proposes SimulMEGA, a framework combining prefix training with a Mixture-of-Experts (MoE) refinement module to achieve unsupervised read/write policy learning. A 500M-parameter model achieves <7% BLEU degradation at 1.5-second latency across simultaneous speech translation in 6 languages, and extends to streaming TTS.

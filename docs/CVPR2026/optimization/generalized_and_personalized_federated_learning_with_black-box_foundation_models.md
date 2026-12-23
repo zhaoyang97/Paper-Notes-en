@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 3ba8b598e0ca1977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized and Personalized Federated Learning with Black-Box Foundation Models via Orthogonal Transformations
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 3ba8b598e0ca1977
 **Code**: Not disclosed  
 **Area**: Optimization  
 **Keywords**: Federated Learning, Black-Box Foundation Models, Orthogonal Transformations, Generalization and Personalization, Dual Privacy  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/](https://en.papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/)  
 
 ## TL;DR
 FEDOT treats frozen black-box foundation models (FM) as pure feature extractors. Each client stacks a **local orthogonal transformation** on the output embeddings for personalization, while all clients share and aggregate a **global classifier** for generalization. The authors prove that the orthogonal constraint (condition number $\kappa=1$) minimizes the upper bound of cross-client gradient conflicts, achieving SOTA generalization and personalization under severe non-IID conditions without accessing FM internal parameters.

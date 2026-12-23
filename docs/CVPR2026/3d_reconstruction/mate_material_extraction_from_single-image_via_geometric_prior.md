@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ed822bff6e0f11b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatE: Material Extraction from Single-Image via Geometric Prior
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MatE_Material_Extraction_from_Single-Image_via_Geometric_Prior_CVPR_2026_paper.html)  
 **Code**: https://tiptoehigherz.github.io/Material-Extraction/ (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: PBR Material Extraction, Geometric Prior Rectification, Dual-branch Diffusion, Data Synthesis, Single-image Inverse Rendering
+**Keywords**: PBR Material Extraction, Geometric Prior Rectification, Dual-branch Diffusion, Data Synthesis, Single-image Inverse Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/](https://en.papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/)  
 
 ## TL;DR
 MatE employs a coarse-to-fine framework with "coarse rectification via depth geometric prior + refinement via dual-branch diffusion" to extract four tileable PBR material maps (albedo / normal / roughness / height) in parallel from a specified region in a single real-world image. This approach overcomes the limitations of existing methods, such as viewpoint overfitting in LoRA-based methods and sequential error accumulation in video DiT-based methods.

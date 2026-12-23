@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f95c5f51fb0bda01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/) for clean math rendering, diagrams, and cross-venue search.
+
 # TestNUC: Enhancing Test-Time Computing Approaches and Scaling through Neighboring Unlabeled Data Consistency
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19163](https://arxiv.org/abs/2502.19163)  
 **Code**: Yes ([https://github.com/HenryPengZou/TestNUC](https://github.com/HenryPengZou/TestNUC))  
 **Area**: Others  
-**Keywords**: Test-time computing, neighborhood consistency, unlabeled data, majority voting, LLM inference scaling
+**Keywords**: Test-time computing, neighborhood consistency, unlabeled data, majority voting, LLM inference scaling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/](https://en.papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/)  
 
 ## TL;DR
 

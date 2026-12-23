@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 4c4e19dadaf55541
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # CapTrack: Multifaceted Evaluation of Forgetting in LLM Post-Training
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.06610](https://arxiv.org/abs/2603.06610)  
 **Code**: [https://github.com/thomsonreuters/captrack](https://github.com/thomsonreuters/captrack)  
 **Area**: Safety  
-**Keywords**: LLM post-training, catastrophic forgetting, capability evaluation benchmark, behavioral drift, protocol compliance
+**Keywords**: LLM post-training, catastrophic forgetting, capability evaluation benchmark, behavioral drift, protocol compliance  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/](https://en.papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/)  
 
 ## TL;DR
 CapTrack extends the definition of catastrophic forgetting in LLM post-training from parametric factual loss to systematic drift in behavior and execution reliability, revealing that instruction fine-tuning induces significantly more severe capability loss than preference optimization and that model scale does not eliminate fundamental stability-plasticity trade-offs.

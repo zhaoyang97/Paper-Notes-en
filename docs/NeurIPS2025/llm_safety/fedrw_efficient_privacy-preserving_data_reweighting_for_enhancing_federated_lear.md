@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf3ccda74da80679
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedRW: Efficient Privacy-Preserving Data Reweighting for Enhancing Federated Learning of Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.07505](https://arxiv.org/abs/2511.07505)  
 **Code**: None  
 **Area**: AI Security
-**Keywords**: Federated Learning, Privacy Preservation, Data Deduplication, Sample Weighting, Secure Multi-Party Computation
+**Keywords**: Federated Learning, Privacy Preservation, Data Deduplication, Sample Weighting, Secure Multi-Party Computation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/](https://en.papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/)  
 
 ## TL;DR
 FedRW proposes the first privacy-preserving soft deduplication framework for federated learning that requires no trusted third party. By leveraging secure multi-party computation to obtain global sample frequencies and performing frequency-aware sample reweighting, it achieves up to 28.78× preprocessing speedup and approximately 11.42% improvement in perplexity over prior methods.

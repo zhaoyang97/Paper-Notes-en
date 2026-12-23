@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8812be5acae14775
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principal-Agent Bandit Games with Self-Interested and Exploratory Learning Agents
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.16318](https://arxiv.org/abs/2412.16318)  
 **Code**: None  
 **Area**: Reinforcement Learning / Game Theory  
-**Keywords**: principal-agent, multi-armed bandits, incentive design, regret bound, exploration
+**Keywords**: principal-agent, multi-armed bandits, incentive design, regret bound, exploration  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/](https://en.papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/)  
 
 ## TL;DR
 This paper investigates repeated principal-agent bandit games where agents make decisions based on empirical means (instead of known true means) and potentially explore randomly. It designs incentive algorithms for the principal that achieve regret bounds of $\tilde{O}(\sqrt{T})$ or $\tilde{O}(T^{2/3})$, significantly improving upon the prior $\tilde{O}(T^{11/12})$ results.

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 43d1f5c5d7024696
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Training from Random Initialization: Aligning Lottery Ticket Masks using Weight Symmetry
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: 43d1f5c5d7024696
 - **Code**: GitHub (Public)
 - **Area**: Others
 - **Keywords**: Lottery Ticket Hypothesis, Weight Symmetry, Permutation Matching, Sparse Training, Linear Mode Connectivity
+- **Web**: [https://en.papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/](https://en.papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/)
 
 ## TL;DR
 This work explains why Lottery Ticket Hypothesis (LTH) masks cannot transfer to new initializations from the perspective of weight symmetry, and proposes to achieve sparse training by aligning LTH masks with the optimization basins of new initializations via permutation matching.

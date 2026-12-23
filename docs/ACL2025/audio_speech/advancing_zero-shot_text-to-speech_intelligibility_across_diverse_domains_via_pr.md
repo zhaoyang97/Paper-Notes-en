@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4958252eaefb6ce8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/advancing_zero-shot_text-to-speech_intelligibility_across_diverse_domains_via_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/advancing_zero-shot_text-to-speech_intelligibility_across_diverse_domains_via_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Zero-shot Text-to-Speech Intelligibility across Diverse Domains via Preference Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.04113](https://arxiv.org/abs/2505.04113)  
 **Code**: None (Demo page: [https://intalign.github.io/](https://intalign.github.io/))  
 **Area**: Speech Synthesis / Audio & Speech  
-**Keywords**: Zero-shot TTS, Intelligibility, Preference Alignment, DPO, Dataset Construction
+**Keywords**: Zero-shot TTS, Intelligibility, Preference Alignment, DPO, Dataset Construction  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/advancing_zero-shot_text-to-speech_intelligibility_across_diverse_domains_via_pr/](https://en.papernotes.org/ACL2025/audio_speech/advancing_zero-shot_text-to-speech_intelligibility_across_diverse_domains_via_pr/)  
 
 ## TL;DR
 

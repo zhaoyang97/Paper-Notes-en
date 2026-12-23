@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 317a7c67ef6acbda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide-Then-Align: Honest Alignment based on the Knowledge Boundary of RAG
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20871](https://arxiv.org/abs/2505.20871)  
 **Code**: [https://github.com/Divide-Then-Align](https://github.com/Divide-Then-Align)  
 **Area**: LLM Agent / RAG / Alignment  
-**Keywords**: RAG knowledge boundary, honest alignment, DPO, abstention, RAFT
+**Keywords**: RAG knowledge boundary, honest alignment, DPO, abstention, RAFT  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/](https://en.papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/)  
 
 ## TL;DR
 DTA proposes dividing RAG queries into four quadrants based on parametric knowledge boundaries and retrieval knowledge boundaries. For queries where "both are unknown," DTA constructs preference data and applies DPO to train the model to answer "I don't know." This addresses the issue of RAFT models generating answers even when retrieval is entirely noisy, achieving an effective balance between accuracy and appropriate abstention.

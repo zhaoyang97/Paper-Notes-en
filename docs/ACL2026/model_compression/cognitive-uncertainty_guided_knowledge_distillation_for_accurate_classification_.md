@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e5a160e3968ef96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cognitive-Uncertainty Guided Knowledge Distillation for Accurate Classification of Student Misconceptions
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.14752](https://arxiv.org/abs/2605.14752)  
 **Code**: https://github.com/RoschildRui/acl2026_map (Available)  
 **Area**: Model Compression / Knowledge Distillation / Education AI  
-**Keywords**: Student Misconception Classification, Two-stage Distillation, Uncertainty-based Sample Selection, Difficulty-Adaptive Loss, Edge Deployment
+**Keywords**: Student Misconception Classification, Two-stage Distillation, Uncertainty-based Sample Selection, Difficulty-Adaptive Loss, Edge Deployment  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/](https://en.papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/)  
 
 ## TL;DR
 This paper proposes a two-stage knowledge distillation framework using "Dual-level Marginal Sample Selection" based on teacher cognitive uncertainty and a difficulty-adaptive loss. Utilizing only 10.30% of real samples for incremental training, the 4B student model achieves MAP@3 = 0.9585 (+17.8% Gain) on MAP-Charting. On a benchmark of 220 middle school algebra misconceptions, it reaches 84.38% accuracy, surpassing GPT-5 (67.73%) and the directly fine-tuned 72B teacher (81.25%), while being 23× faster during inference.

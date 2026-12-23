@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3a1d892682a956fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynBridge: Bridging Imagination and Control through Interaction Dynamics for Robot Manipulation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3a1d892682a956fd
 **Code**: https://github.com/Wang-Alexz/DynBridge  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Robot Manipulation, Interaction Dynamics, Imitation Learning, Trajectory Generation, Action Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/](https://en.papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/)  
 
 ## TL;DR
 DynBridge proposes "interaction dynamics" as a latent representation to end-to-end couple "imagining the future (trajectory generation)" and "control decision-making (action prediction)". This allows the robot to learn not just "where" the environment changes but also "how" actions cause these changes. It outperforms methods like ATM and GraphMimic on simulation and real-world benchmarks (LIBERO / Meta-World) without requiring pre-training on additional robot data.

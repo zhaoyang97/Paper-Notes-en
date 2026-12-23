@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: babdf8120d161f60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/dynamicscaler_panoramic_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/dynamicscaler_panoramic_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynamicScaler: Seamless and Scalable Video Generation for Panoramic Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11100](https://arxiv.org/abs/2412.11100)  
 **Code**: [https://dynamic-scaler.pages.dev/new](https://dynamic-scaler.pages.dev/new)  
 **Area**: Video Generation / Panoramic Generation  
-**Keywords**: Panoramic Video Generation, Offset Shifting Denoising, 360-degree Panorama, Training-free, Scalable
+**Keywords**: Panoramic Video Generation, Offset Shifting Denoising, 360-degree Panorama, Training-free, Scalable  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/dynamicscaler_panoramic_video/](https://en.papernotes.org/CVPR2025/video_generation/dynamicscaler_panoramic_video/)  
 
 ## TL;DR
 

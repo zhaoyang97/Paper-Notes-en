@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e4b6fdd78e3b857
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proximal Diffusion Neural Sampler
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XTHQqS7ObC](https://openreview.net/forum?id=XTHQqS7ObC)  
 **Code**: https://github.com/AlexandreGUO2001/PDNS  
 **Area**: Diffusion Models / Neural Samplers / Statistical Physics  
-**Keywords**: Boltzmann Sampling, Stochastic Optimal Control, Proximal Point Method, Mode Collapse, Path Measure
+**Keywords**: Boltzmann Sampling, Stochastic Optimal Control, Proximal Point Method, Mode Collapse, Path Measure  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/](https://en.papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/)  
 
 ## TL;DR
 This paper proposes PDNS (Proximal Diffusion Neural Sampler), which models "sampling from unnormalized target distributions" as a stochastic optimal control problem in path measure space. It utilizes the **Proximal Point Method** to decompose a one-shot global optimization into a sequence of sub-problems with KL proximity constraints. This allows the sampler to gradually approach the target along a geometric interpolation path between $\pi$ and a reference distribution, alleviating mode collapse in strongly multi-modal tasks (Molecular Dynamics, Ising/Potts, etc.) and achieving SOTA on multiple continuous and discrete benchmarks.

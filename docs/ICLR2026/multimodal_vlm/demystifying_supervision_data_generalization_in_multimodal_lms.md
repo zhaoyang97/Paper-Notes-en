@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e72ef87431f7fc83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/) for clean math rendering, diagrams, and cross-venue search.
+
 # DataProphet: Demystifying Supervision Data Generalization in Multimodal LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e72ef87431f7fc83
 **Code**: [https://dataprophet26.github.io/](https://dataprophet26.github.io/)  
 **Area**: Multimodal / Data Selection / MLLM Instruction Tuning  
 **Keywords**: Data influence prediction, training data selection, multimodal perplexity, cross-domain transfer, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/)  
 
 ## TL;DR
 This paper systematically reveals that the common intuition "intuitively similar training data is more helpful" is unreliable for multimodal LLMs. It proposes DataProphet, a training-free metric that uses the product of multimodal perplexity, cross-domain similarity, and problem diversity to predict the impact ranking of a supervised dataset on a target benchmark with high precision before training (reaching a Kendall's τ of 86%). This guides data selection, outperforming training-based SoTA methods and even approaching oracle performance.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 48d20e8071eb8ac5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptLoop: Plug-and-Play Prompt Refinement via Latent Feedback for Diffusion Model Alignment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 48d20e8071eb8ac5
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Reward Alignment / Reinforcement Learning  
 **Keywords**: Diffusion Model Alignment, prompt refinement, closed-loop RL, latent feedback, MLLM policy  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/](https://en.papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/)  
 
 ## TL;DR
 PromptLoop utilizes a multimodal large language model (MLLM) trained via Reinforcement Learning (RL) as a policy to **step-by-step** read intermediate latent variables and iteratively rewrite prompts during the diffusion sampling process. This allows a "prompt refinement only, no weight modification" alignment approach to achieve a closed-loop structure isomorphic to direct fine-tuning of diffusion model weights, thereby improving reward alignment, enhancing cross-model generalization, and suppressing reward hacking in a plug-and-play manner, with an inference overhead increase of only approximately 20%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60a8e994b5b085df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining Object Detectors via Collective Contribution of Pixels
 
 **Conference**: CVPR 2026  
 **arXiv**: [2412.00666](https://arxiv.org/abs/2412.00666)  
 **Code**: https://github.com/tttt-0814/VX-CODE (Available)  
 **Area**: Object Detection / Explainability  
-**Keywords**: Detector Explainability, Shapley Value, Pixel Interaction, Greedy Patch Selection, Faithfulness
+**Keywords**: Detector Explainability, Shapley Value, Pixel Interaction, Greedy Patch Selection, Faithfulness  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/](https://en.papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/)  
 
 ## TL;DR
 This paper proposes VX-CODE, which explains object detectors using Shapley values (individual contribution) and interactions (collective contribution) from game theory. By utilizing a self-context variant and greedy patch selection, the exponential computation is reduced to a practical level, generating faithful heatmaps that cover both "primary features + collaborative background cues." Insertion/deletion AUC is improved by up to approximately 19% compared to the state-of-the-art (SOTA).

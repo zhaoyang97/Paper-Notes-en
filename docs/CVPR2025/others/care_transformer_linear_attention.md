@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fed312d508e91672
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/care_transformer_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/care_transformer_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARE Transformer: Mobile-Friendly Linear Visual Transformer via Decoupled Dual Interaction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16170](https://arxiv.org/abs/2411.16170)  
 **Code**: [https://github.com/zhouyuan888888/CARE-Transformer](https://github.com/zhouyuan888888/CARE-Transformer)  
 **Area**: Others  
-**Keywords**: Linear Attention, Lightweight Transformer, Mobile Deployment, Feature Decoupling, Dual Interaction
+**Keywords**: Linear Attention, Lightweight Transformer, Mobile Deployment, Feature Decoupling, Dual Interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/others/care_transformer_linear_attention/](https://en.papernotes.org/CVPR2025/others/care_transformer_linear_attention/)  
 
 ## TL;DR
 This paper proposes CARE Transformer, which decouples the learning of local inductive bias and long-range dependencies through asymmetrical feature decoupling. Fueled by a dynamic memory unit and a dual interaction module that fully exploit feature complementarity, it delivers a mobile-friendly linear-complexity vision Transformer. It achieves 78.4% top-1 accuracy on ImageNet with only 0.7 GMACs.

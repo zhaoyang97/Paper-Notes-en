@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: fd549abb11d9b247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near-Optimal Sample Complexity Bounds for Constrained Average-Reward MDPs
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: fd549abb11d9b247
 **Code**: None (Pure theory)  
 **Area**: Learning Theory / Reinforcement Learning Theory  
 **Keywords**: Constrained Average-Reward MDP (CAMDP), Sample Complexity, Generative Model, Primal-Dual, Minimax Lower Bound, Slater Constant  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/](https://en.papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/)  
 
 ## TL;DR
 This paper provides the **first near minimax-optimal sample complexity upper and lower bounds for learning $\varepsilon$-optimal policies in Constrained Average-Reward MDPs (CAMDPs) under a generative model**: $\tilde O\big(SA(B+H)/\varepsilon^2\big)$ for the relaxed feasibility setting and $\tilde O\big(SA(B+H)/(\varepsilon^2\zeta^2)\big)$ for the strict feasibility setting. These results, complemented by matching lower bounds, characterize how long-term constraints affect learning difficulty.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 07091dd2ac9a255f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/ergodic_generative_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/ergodic_generative_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ergodic Generative Flows
 
 **Conference**: ICML2025  
 **arXiv**: [2505.03561](https://arxiv.org/abs/2505.03561)  
 **Code**: To be confirmed  
 **Area**: Generative Flows / Reinforcement Learning / Imitation Learning  
-**Keywords**: Generative Flow Networks, Ergodicity, Diffeomorphism, Flow-matching, Imitation Learning, Normalizing Flows
+**Keywords**: Generative Flow Networks, Ergodicity, Diffeomorphism, Flow-matching, Imitation Learning, Normalizing Flows  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/ergodic_generative_flows/](https://en.papernotes.org/ICML2025/reinforcement_learning/ergodic_generative_flows/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6880aa7b3e627caf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Neural Combinatorial Optimization for Vehicle Routing Problems with Different Constraint Tightness Degrees
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24627](https://arxiv.org/abs/2505.24627)  
 **Code**: [GitHub](https://github.com/CIAM-Group/Rethinking_Constraint_Tightness)  
 **Area**: Optimization
-**Keywords**: Neural Combinatorial Optimization, Vehicle Routing Problem, Constraint Tightness, Multiple Expert Module, Generalization
+**Keywords**: Neural Combinatorial Optimization, Vehicle Routing Problem, Constraint Tightness, Multiple Expert Module, Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/](https://en.papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/)  
 
 ## TL;DR
 

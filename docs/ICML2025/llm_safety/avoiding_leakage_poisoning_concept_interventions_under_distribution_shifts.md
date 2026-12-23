@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 452e2cac84aa44e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Avoiding Leakage Poisoning: Concept Interventions Under Distribution Shifts
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.17921](https://arxiv.org/abs/2504.17921)  
 **Code**: [https://github.com/mateoespinosa/cem](https://github.com/mateoespinosa/cem)  
 **Area**: Safety  
-**Keywords**: Concept Bottleneck Models, Concept Intervention, Distribution Shift, Leakage Poisoning, Interpretability
+**Keywords**: Concept Bottleneck Models, Concept Intervention, Distribution Shift, Leakage Poisoning, Interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/](https://en.papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/)  
 
 ## TL;DR
 This paper reveals the "leakage poisoning" phenomenon in Concept Bottleneck Models (CBMs)—where information bypassing the concept bottleneck hurts prediction accuracy under distribution shifts, leading to failed concept interventions. It proposes MixCEM, which utilizes a confidence gate to dynamically decide when to use or discard leaked information, maintaining both high accuracy and effective interventions under both in-distribution and out-of-distribution scenarios.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dbba2d60403d9e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Histopathology-Genomics Multi-modal Structural Representation Learning for Data-Efficient Precision Oncology
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=24QX6XpvSL](https://openreview.net/forum?id=24QX6XpvSL)  
 **Code**: [https://github.com/WkEEn/MSRL](https://github.com/WkEEn/MSRL)  
 **Area**: Medical Image / Computational Pathology / Multimodal Representation Learning  
-**Keywords**: Pathology-genomics multimodal, missing modality, Graph Structural Learning (GSL), survival prediction, data-efficient inference
+**Keywords**: Pathology-genomics multimodal, missing modality, Graph Structural Learning (GSL), survival prediction, data-efficient inference  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/](https://en.papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/)  
 
 ## TL;DR
 MSRL uses Graph Structural Learning to pre-train a "pathology-genomics" cross-case association graph. During the fine-tuning stage, it utilizes a buffer storing real genomic features, allowing cases with only Whole Slide Images (WSI) during inference to "borrow" genomic information from diagnostically related cases. This enables the model to approach the accuracy of full multimodal fusion in scenarios where genomics are missing.

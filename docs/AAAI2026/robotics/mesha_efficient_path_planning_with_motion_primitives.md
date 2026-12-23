@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7b957ac506753492
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshA*: Efficient Path Planning With Motion Primitives
 
 **Conference**: AAAI 2026  
 **arXiv**: [2412.10320](https://arxiv.org/abs/2412.10320)  
 **Code**: [https://github.com/PathPlanning/MeshAStar](https://github.com/PathPlanning/MeshAStar)  
 **Area**: Robotics  
-**Keywords**: Motion Primitives, lattice-based planning, A*, expanded grid, branching factor reduction, mobile robots
+**Keywords**: Motion Primitives, lattice-based planning, A*, expanded grid, branching factor reduction, mobile robots  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/](https://en.papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/)  
 
 ## TL;DR
 

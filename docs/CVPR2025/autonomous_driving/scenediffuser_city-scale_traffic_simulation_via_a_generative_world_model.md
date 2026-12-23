@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 313d76c6998c20f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/scenediffuser_city-scale_traffic_simulation_via_a_generative_world_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/scenediffuser_city-scale_traffic_simulation_via_a_generative_world_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneDiffuser++: City-Scale Traffic Simulation via a Generative World Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.21976](https://arxiv.org/abs/2506.21976)  
 **Code**: None  
 **Area**: Autonomous Driving / Traffic Simulation  
-**Keywords**: Traffic Simulation, Diffusion Models, City-Scale, Soft Clipping, Sparse Tensors
+**Keywords**: Traffic Simulation, Diffusion Models, City-Scale, Soft Clipping, Sparse Tensors  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/scenediffuser_city-scale_traffic_simulation_via_a_generative_world_model/](https://en.papernotes.org/CVPR2025/autonomous_driving/scenediffuser_city-scale_traffic_simulation_via_a_generative_world_model/)  
 
 ## TL;DR
 

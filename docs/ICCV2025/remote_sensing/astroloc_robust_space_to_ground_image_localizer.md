@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed46b519b5c68d2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/astroloc_robust_space_to_ground_image_localizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/astroloc_robust_space_to_ground_image_localizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # AstroLoc: Robust Space to Ground Image Localizer
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.07003](https://arxiv.org/abs/2502.07003)  
 **Code**: None (dataset available at [https://eol.jsc.nasa.gov/](https://eol.jsc.nasa.gov/))  
 **Area**: Remote Sensing / Image Retrieval / Geo-Localization
-**Keywords**: astronaut photo localization, cross-domain image retrieval, contrastive learning, unsupervised mining, space-to-ground observation
+**Keywords**: astronaut photo localization, cross-domain image retrieval, contrastive learning, unsupervised mining, space-to-ground observation  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/astroloc_robust_space_to_ground_image_localizer/](https://en.papernotes.org/ICCV2025/remote_sensing/astroloc_robust_space_to_ground_image_localizer/)  
 
 ## TL;DR
 This paper proposes AstroLoc, the first space-to-ground localization model trained on 300K manually annotated astronaut photographs. Through a query-satellite pairwise loss and unsupervised mining technique, the model learns robust representations of Earth's surface, achieving an average improvement of 35% in Recall@1, consistently exceeding 99% in Recall@100, and has already localized over 500K photographs in real-world deployment.

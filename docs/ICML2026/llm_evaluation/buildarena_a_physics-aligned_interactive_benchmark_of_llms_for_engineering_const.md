@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 16b6265f411832d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/buildarena_a_physics-aligned_interactive_benchmark_of_llms_for_engineering_const/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/buildarena_a_physics-aligned_interactive_benchmark_of_llms_for_engineering_const/) for clean math rendering, diagrams, and cross-venue search.
+
 # BuildArena: A Physics-Aligned Interactive Benchmark of LLMs for Engineering Construction
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 16b6265f411832d3
 **Code**: https://github.com/AI4Science-WestlakeU/BuildArena  
 **Area**: LLM Evaluation / Embodied AI / Engineering Construction  
 **Keywords**: LLM Benchmark, Physics Simulation, 3D Construction, Agent Workflow, Besiege  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/buildarena_a_physics-aligned_interactive_benchmark_of_llms_for_engineering_const/](https://en.papernotes.org/ICML2026/llm_evaluation/buildarena_a_physics-aligned_interactive_benchmark_of_llms_for_engineering_const/)  
 
 ## TL;DR
 BuildArena places LLMs into the physical sandbox game Besiege, requiring them to use natural language to build bridges, vehicles, and rockets brick by brick. By using a physics engine for simulation and scoring, it systematically evaluates for the first time the engineering construction capability of LLMs to "translate language into functional physical structures." Results indicate that only GPT-5 is marginally competent on hard tasks, while most other models almost entirely fail at the Hard level.

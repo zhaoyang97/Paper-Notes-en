@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: 7a8f9c0e1b2d3e4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strong Stochastic Flow Maps
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: 7a8f9c0e1b2d3e4f
 **OpenReview**: [https://openreview.net/forum?id=ppj0Eq4Y6y](https://openreview.net/forum?id=ppj0Eq4Y6y)  
 **Paper**: [https://arxiv.org/abs/2606.01086](https://arxiv.org/abs/2606.01086)  
 **Area**: Image Generation  
-**Keywords**: Stochastic Flow Maps, Neural SDE, Itô Map, Rough Path Theory, Self-Distillation
+**Keywords**: Stochastic Flow Maps, Neural SDE, Itô Map, Rough Path Theory, Self-Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/](https://en.papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/)  
 
 ## TL;DR
 Strong Stochastic Flow Maps (SSFMs) use composable shifted Legendre coefficients and semigroup self-distillation to approximate additive-noise stochastic differential equation (SDE) solutions under a given Brownian driving signal in few network evaluations, achieving lower FID than the reported weak stochastic baselines on both image benchmarks.

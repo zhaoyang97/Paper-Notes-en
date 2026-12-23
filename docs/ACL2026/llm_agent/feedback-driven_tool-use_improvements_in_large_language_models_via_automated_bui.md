@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7a67f7e64a5bb1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/feedback-driven_tool-use_improvements_in_large_language_models_via_automated_bui/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/feedback-driven_tool-use_improvements_in_large_language_models_via_automated_bui/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feedback-Driven Tool-Use Improvements in Large Language Models via Automated Build Environments
 
 **Conference**: ACL 2026
 **arXiv**: [2508.08791](https://arxiv.org/abs/2508.08791)  
 **Code**: [https://github.com/bytedance/FTRL](https://github.com/bytedance/FTRL)  
 **Area**: Reinforcement Learning / Tool Use
-**Keywords**: Tool invocation, Reinforcement Learning, Automated Environment Construction, Verifiable Reward, LLM Training
+**Keywords**: Tool invocation, Reinforcement Learning, Automated Environment Construction, Verifiable Reward, LLM Training  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/feedback-driven_tool-use_improvements_in_large_language_models_via_automated_bui/](https://en.papernotes.org/ACL2026/llm_agent/feedback-driven_tool-use_improvements_in_large_language_models_via_automated_bui/)  
 
 ## TL;DR
 

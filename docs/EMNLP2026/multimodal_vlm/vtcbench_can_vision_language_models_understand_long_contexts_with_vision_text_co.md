@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: ab6fa615760e40c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # VTCBench: Can Vision-Language Models Understand Long Contexts with Vision-Text Compression?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.145/)  
 **Code**: [https://moenupa.github.io/VTCBench/](https://moenupa.github.io/VTCBench/)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Text Compression, Vision-Language Models, Long-Context Understanding, Associative Reasoning, Optical Context Compression
+**Keywords**: Vision-Text Compression, Vision-Language Models, Long-Context Understanding, Associative Reasoning, Optical Context Compression  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/)  
 
 ## TL;DR
 

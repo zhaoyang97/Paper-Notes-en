@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec38113f08757b56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/investigating_language_preference_of_multilingual_rag_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/investigating_language_preference_of_multilingual_rag_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating Language Preference of Multilingual RAG Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11175](https://arxiv.org/abs/2502.11175)  
 **Code**: [GitHub](https://github.com/jeonghyunpark2002/LanguagePreference.git)  
 **Area**: NLP / Multilingual Retrieval-Augmented Generation  
-**Keywords**: multilingual RAG, language preference, MLRS, DKM-RAG, cross-lingual retrieval
+**Keywords**: multilingual RAG, language preference, MLRS, DKM-RAG, cross-lingual retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/investigating_language_preference_of_multilingual_rag_systems/](https://en.papernotes.org/ACL2025/information_retrieval/investigating_language_preference_of_multilingual_rag_systems/)  
 
 ## TL;DR
 

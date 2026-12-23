@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf3b0f537270c0cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/veu-bench_towards_comprehensive_understanding_of_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/veu-bench_towards_comprehensive_understanding_of_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # VEU-Bench: Towards Comprehensive Understanding of Video Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.17828](https://arxiv.org/abs/2504.17828)  
 **Code**: Project page  
 **Area**: Video Understanding / Video Editing  
-**Keywords**: Video Editing Understanding, Video-LLM Benchmarking, Edit Understanding, Shot Analysis, Abstract Reasoning
+**Keywords**: Video Editing Understanding, Video-LLM Benchmarking, Edit Understanding, Shot Analysis, Abstract Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/veu-bench_towards_comprehensive_understanding_of_video_editing/](https://en.papernotes.org/CVPR2025/video_generation/veu-bench_towards_comprehensive_understanding_of_video_editing/)  
 
 ## TL;DR
 

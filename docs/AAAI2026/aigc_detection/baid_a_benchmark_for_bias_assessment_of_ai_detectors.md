@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 950d6af4c546f654
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAID: A Benchmark for Bias Assessment of AI Detectors
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.11505](https://arxiv.org/abs/2512.11505)  
 **Code**: To be confirmed  
 **Area**: AIGC Detection / Fairness  
-**Keywords**: AI text detection, bias assessment, fairness benchmark, sociolinguistics, detector auditing
+**Keywords**: AI text detection, bias assessment, fairness benchmark, sociolinguistics, detector auditing  
+**Web**: [https://en.papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/](https://en.papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/)  
 
 ## TL;DR
 Proposes the BAID benchmark dataset (208k sample pairs covering 7 bias dimensions and 41 subgroups) to systematically evaluate the fairness performance of four open-source AI text detectors across various demographic and linguistic subgroups, revealing significant recall disparities of detectors on dialects, informal English, and minority texts.

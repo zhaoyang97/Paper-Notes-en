@@ -17,6 +17,9 @@ tags:
 - Process Reward
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anti-Self-Distillation for Reasoning RL via Pointwise Mutual Information
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=m54c3b8Evb](https://openreview.net/forum?id=m54c3b8Evb)  
 **Code**: [https://github.com/FloyedShen/AntiSD](https://github.com/FloyedShen/AntiSD)  
 **Area**: Reasoning  
-**Keywords**: Reinforcement Learning, Self-Distillation, Pointwise Mutual Information, Reasoning Models, Process Reward
+**Keywords**: Reinforcement Learning, Self-Distillation, Pointwise Mutual Information, Reasoning Models, Process Reward  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/)  
 
 ## TL;DR
 This paper demonstrates that privileged on-policy self-distillation inherently amounts to conditional pointwise mutual information (PMI), which systematically inflates shortcut tokens and penalizes deliberation; to resolve this, the authors propose Anti-Self-Distillation (AntiSD) by ascending Jensen-Shannon divergence under an entropy-triggered gate, achieving 2-10x training speedups and up to +11.5 pp accuracy gains over GRPO without external models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 093b178f9a2c840f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/riskprop_collision-anchored_self-supervised_risk_propagation_for_early_accident_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/riskprop_collision-anchored_self-supervised_risk_propagation_for_early_accident_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RiskProp: Collision-Anchored Self-Supervised Risk Propagation for Early Accident Anticipation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27165](https://arxiv.org/abs/2603.27165)  
 **Code**: [https://github.com/xingyueye5/RiskProp/](https://github.com/xingyueye5/RiskProp/)  
 **Area**: Interpretability  
-**Keywords**: Accident Anticipation, Self-Supervised Risk Propagation, Temporal Modeling, Monotonicity Constraint, Dashcam Videos
+**Keywords**: Accident Anticipation, Self-Supervised Risk Propagation, Temporal Modeling, Monotonicity Constraint, Dashcam Videos  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/riskprop_collision-anchored_self-supervised_risk_propagation_for_early_accident_/](https://en.papernotes.org/CVPR2026/interpretability/riskprop_collision-anchored_self-supervised_risk_propagation_for_early_accident_/)  
 
 ## TL;DR
 

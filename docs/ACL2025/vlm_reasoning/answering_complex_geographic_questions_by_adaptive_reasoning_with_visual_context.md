@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 43a64b7dcbbd1ebf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge
 
 **Conference**: ACL 2025  
 **Area**: Multimodal VLM / Geographic QA  
-**Keywords**: Geographic Visual Question Answering, Adaptive Reasoning, Commonsense Knowledge, Multimodal Fusion, Spatial Reasoning
+**Keywords**: Geographic Visual Question Answering, Adaptive Reasoning, Commonsense Knowledge, Multimodal Fusion, Spatial Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/](https://en.papernotes.org/ACL2025/vlm_reasoning/answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/)  
 
 ## TL;DR
 This paper proposes an adaptive reasoning framework for complex geographic questions. It combines visual context (such as maps and satellite images) with external commonsense knowledge bases for multi-step reasoning, dynamically selecting reasoning paths based on question complexity, and significantly outperforms direct end-to-end answering methods on geographic VQA tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22813bf8fddca61f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/itdpdm_information-theoretic_discrete_poisson_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/itdpdm_information-theoretic_discrete_poisson_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # ItDPDM: Information-Theoretic Discrete Poisson Diffusion Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.05082](https://arxiv.org/abs/2505.05082)  
 **Code**: Available (link provided in the paper)  
 **Area**: Image Generation
-**Keywords**: Discrete Diffusion, Poisson Process, Information Theory, Likelihood Estimation, Symbolic Music
+**Keywords**: Discrete Diffusion, Poisson Process, Information Theory, Likelihood Estimation, Symbolic Music  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/itdpdm_information-theoretic_discrete_poisson_diffusion_model/](https://en.papernotes.org/NeurIPS2025/image_generation/itdpdm_information-theoretic_discrete_poisson_diffusion_model/)  
 
 ## TL;DR
 

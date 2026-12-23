@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ca922fc33d57792
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Words to Structured Visuals: A Benchmark and Framework for Text-to-Diagram Generation and Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.11916](https://arxiv.org/abs/2411.11916)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Text-to-Diagram Generation, Structured Visualization, Multi-Agent Framework, Code Generation, Benchmark
+**Keywords**: Text-to-Diagram Generation, Structured Visualization, Multi-Agent Framework, Code Generation, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/](https://en.papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/)  
 
 ## TL;DR
 This paper defines the text-to-diagram generation task, constructs DiagramGenBenchmark (covering 8 categories of diagrams), and proposes a multi-agent framework called DiagramAgent (Plan + Code + Check + Diagram-to-Code), which significantly outperforms existing text-to-image/code methods on diagram generation, coding, and editing tasks.

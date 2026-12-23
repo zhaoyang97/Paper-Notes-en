@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c63d53764839af09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/instant_adversarial_purification_with_adversarial_consistency_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/instant_adversarial_purification_with_adversarial_consistency_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instant Adversarial Purification with Adversarial Consistency Distillation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.17064](https://arxiv.org/abs/2408.17064)  
 **Code**: To be confirmed  
 **Area**: image_generation (adversarial defense / diffusion models)  
-**Keywords**: adversarial purification, consistency distillation, OSCP, GAND, ControlNet, one-step defense
+**Keywords**: adversarial purification, consistency distillation, OSCP, GAND, ControlNet, one-step defense  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/instant_adversarial_purification_with_adversarial_consistency_distillation/](https://en.papernotes.org/CVPR2025/image_generation/instant_adversarial_purification_with_adversarial_consistency_distillation/)  
 
 ## TL;DR
 

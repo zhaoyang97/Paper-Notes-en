@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c11e4ec3a1cee5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # NOVA3R: Non-pixel-aligned Visual Transformer for Amodal 3D Reconstruction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.04179](https://arxiv.org/abs/2603.04179)  
 **Code**: [Project Page](https://wrchen530.github.io/nova3r)  
 **Area**: Others  
-**Keywords**: Non-pixel-aligned, amodal 3D reconstruction, scene tokens, flow-matching, complete point clouds
+**Keywords**: Non-pixel-aligned, amodal 3D reconstruction, scene tokens, flow-matching, complete point clouds  
+**Web**: [https://en.papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/](https://en.papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/)  
 
 ## TL;DR
 NOVA3R is proposed for non-pixel-aligned complete 3D reconstruction from unposed images. It employs learnable scene tokens to aggregate global information across views and a flow-matching-based diffusion 3D decoder to generate complete point clouds (including occluded areas). This addresses two fundamental limitations of pixel-aligned methods—only reconstructing visible surfaces and creating redundant geometry in overlapping regions—outperforming SOTA in both scene-level and object-level reconstruction on SCRREAM and GSO datasets.

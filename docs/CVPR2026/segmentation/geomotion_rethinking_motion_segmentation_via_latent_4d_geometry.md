@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b388659efd00f803
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoMotion: Rethinking Motion Segmentation via Latent 4D Geometry
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b388659efd00f803
 **Code**: https://github.com/zjutcvg/GeoMotion  
 **Area**: Motion Segmentation / Video Understanding  
 **Keywords**: Motion segmentation, 4D geometric priors, feed-forward model, optical flow, π3 reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/](https://en.papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/)  
 
 ## TL;DR
 GeoMotion reformulates motion segmentation from "explicit estimation of camera pose and point correspondence + iterative optimization" to "direct feed-forward decoding of motion masks from latent geometric features of a pre-trained 4D reconstruction model (π3)". Utilizing a feature aggregation module and a 5-layer self-attention decoder, it decouples object motion from camera motion in a single forward pass. It achieves SOTA on multiple zero-shot benchmarks and runs at 0.31s per frame, more than 20x faster than iterative optimization methods.

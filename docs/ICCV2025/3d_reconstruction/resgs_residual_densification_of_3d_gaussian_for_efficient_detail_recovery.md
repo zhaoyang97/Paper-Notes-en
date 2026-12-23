@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 35252b6359a0c9f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResGS: Residual Densification of 3D Gaussian for Efficient Detail Recovery
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 35252b6359a0c9f6
 - **Code**: [Project Page](https://yanzhelyu.github.io/resgs.github.io/)
 - **Area**: 3D Vision · Novel View Synthesis
 - **Keywords**: 3D Gaussian Splatting, Residual Densification, Progressive Training, Novel View Synthesis, Detail Recovery
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/](https://en.papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/)
 
 ## TL;DR
 This paper proposes a residual split operation to replace the binary split/clone mechanism in 3D-GS, combined with image pyramid progressive supervision and a variable gradient threshold selection strategy, to adaptively address both over-reconstruction and under-reconstruction simultaneously, achieving state-of-the-art rendering quality while reducing the number of Gaussians.

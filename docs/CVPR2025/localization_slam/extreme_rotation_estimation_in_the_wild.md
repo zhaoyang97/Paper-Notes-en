@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19e2270cdcc413bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/extreme_rotation_estimation_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/extreme_rotation_estimation_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extreme Rotation Estimation in the Wild
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.07096](https://arxiv.org/abs/2411.07096)  
 **Code**: [https://tau-vailab.github.io/ExtremeRotationsInTheWild/](https://tau-vailab.github.io/ExtremeRotationsInTheWild/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Extreme Rotation Estimation, Camera Pose Estimation, Non-overlapping Views, Internet Images, Progressive Learning
+**Keywords**: Extreme Rotation Estimation, Camera Pose Estimation, Non-overlapping Views, Internet Images, Progressive Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/extreme_rotation_estimation_in_the_wild/](https://en.papernotes.org/CVPR2025/localization_slam/extreme_rotation_estimation_in_the_wild/)  
 
 ## TL;DR
 

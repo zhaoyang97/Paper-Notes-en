@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 738959c1901987c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # DemandCast: Global hourly electricity demand forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08000](https://arxiv.org/abs/2510.08000)  
 **Code**: [GitHub](https://github.com/open-energy-transition/demandcast)  
 **Area**: Time Series Forecasting / Energy
-**Keywords**: Electricity demand forecasting, XGBoost, global scale, ERA5 meteorological data, normalized target
+**Keywords**: Electricity demand forecasting, XGBoost, global scale, ERA5 meteorological data, normalized target  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/](https://en.papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/)  
 
 ## TL;DR
 

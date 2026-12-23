@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1463a4d05b50d426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-GSW: 3D Gaussian Splatting for Robust Watermarking
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 1463a4d05b50d426
 **Code**: [https://kuai-lab.github.io/cvpr20253dgsw/](https://kuai-lab.github.io/cvpr20253dgsw/)  
 **Area**: Safety  
 **Keywords**: Watermarking, 3D-GS, Frequency-Guided Densification, Gradient Mask, DWT  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/](https://en.papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/)  
 
 ## TL;DR
 This paper proposes 3D-GSW, the first robust digital watermarking method designed specifically for 3D Gaussian Splatting. It enhances watermark robustness by removing redundant Gaussians and splitting Gaussians in high-frequency regions via Frequency-Guided Densification (FGD). Combined with a gradient mask and wavelet sub-band loss to maintain rendering quality, 3D-GSW achieves superior watermark robustness and rendering quality across the Blender, LLFF, and Mip-NeRF 360 datasets.

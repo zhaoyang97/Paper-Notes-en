@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adf6bb83ae20250e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/if-geo_conflict-aware_instruction_fusion_for_multi-query_generative_engine_optim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/if-geo_conflict-aware_instruction_fusion_for_multi-query_generative_engine_optim/) for clean math rendering, diagrams, and cross-venue search.
+
 # IF-GEO: Conflict-Aware Instruction Fusion for Multi-Query Generative Engine Optimization
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.13938](https://arxiv.org/abs/2601.13938)  
 **Code**: Not declared by authors (as of acceptance)  
 **Area**: Information Retrieval / Generative Engine Optimization (GEO) / RAG  
-**Keywords**: GEO, Generative Search, Multi-query Optimization, Conflict-aware Instruction Fusion, Risk-aware Stability
+**Keywords**: GEO, Generative Search, Multi-query Optimization, Conflict-aware Instruction Fusion, Risk-aware Stability  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/if-geo_conflict-aware_instruction_fusion_for_multi-query_generative_engine_optim/](https://en.papernotes.org/ACL2026/information_retrieval/if-geo_conflict-aware_instruction_fusion_for_multi-query_generative_engine_optim/)  
 
 ## TL;DR
 This paper treats "optimizing a single document for multiple potential queries simultaneously" as a constrained multi-objective optimization problem and proposes IF-GEO. It follows a "diverge-then-converge" strategy: first, LLMs perform reverse-retrieval of representative queries and generate structured edit requests; then, through **Priority × Necessity scoring + Deduplication + Conflict Resolution + Global Revision Blueprint**, multiple conflicting edit instructions are fused into one executable revision blueprint. Additionally, WCP/DR/WTR risk-aware stability metrics are introduced. On GEO-Bench, it pushes the objective overall from Auto-GEO's 7.59 up to 11.03, while reducing the worst single-query performance drop from -0.0511 to -0.0090.

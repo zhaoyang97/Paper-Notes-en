@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4db933b97cd563e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/oric_benchmarking_object_recognition_under_contextual_incongruity_in_large_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/oric_benchmarking_object_recognition_under_contextual_incongruity_in_large_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORIC: Benchmarking Object Recognition under Contextual Incongruity in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ORIC_Benchmarking_Object_Recognition_under_Contextual_Incongruity_in_Large_Vision-Language_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZhaoyangLi-1/ORIC  
 **Area**: Multimodal VLM  
-**Keywords**: Object recognition, contextual incongruity, hallucination, uncertainty, benchmark
+**Keywords**: Object recognition, contextual incongruity, hallucination, uncertainty, benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/oric_benchmarking_object_recognition_under_contextual_incongruity_in_large_visio/](https://en.papernotes.org/CVPR2026/multimodal_vlm/oric_benchmarking_object_recognition_under_contextual_incongruity_in_large_visio/)  
 
 ## TL;DR
 ORIC formalizes **contextual incongruity**—where objects appear in unexpected scenes or are missing from expected ones—as a source of uncertainty. Using LLM-guided and CLIP-guided sampling strategies, the authors construct ORIC-Bench from MSCOCO to test this specific scenario. Results reveal that the Macro F1 of 18 mainstream LVLMs drops from near-perfect to approximately 60–80. Performance is recovered and aligned more closely with human judgment using Visual-RFT fine-tuning on 600 ORIC-style samples.

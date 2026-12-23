@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42c30bc51a54c928
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/lazyvar_accelerating_visual_autoregressive_models_via_scale-wise_token_pruning_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/lazyvar_accelerating_visual_autoregressive_models_via_scale-wise_token_pruning_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # LazyVAR: Accelerating Visual Autoregressive Models via Scale-wise Token Pruning and Parallel Group Decoding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_LazyVAR_Accelerating_Visual_Autoregressive_Models_via_Scale-wise_Token_Pruning_and_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Model Compression / Generative Model Acceleration  
-**Keywords**: Visual Autoregressive (VAR), Training-free Acceleration, Token Pruning, Parallel Decoding, Text-to-Image
+**Keywords**: Visual Autoregressive (VAR), Training-free Acceleration, Token Pruning, Parallel Decoding, Text-to-Image  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/lazyvar_accelerating_visual_autoregressive_models_via_scale-wise_token_pruning_a/](https://en.papernotes.org/CVPR2026/vlm_efficiency/lazyvar_accelerating_visual_autoregressive_models_via_scale-wise_token_pruning_a/)  
 
 ## TL;DR
 LazyVAR discovers that aggregated latent features in VAR on adjacent scales become increasingly similar as the scale increases. Therefore, it leverages a "scale update index" for training-free token pruning, and then groups and decodes scales with minimal updates in parallel. This accelerates the Infinity-2B text-to-image model by up to 2.94× (taking only 0.5 seconds for 1024×1024 resolution on a single RTX 4090 card) with almost no degradation in generation quality.

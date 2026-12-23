@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 149b4e020b699836
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/mdit-bench_evaluating_the_dual-implicit_toxicity_in_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/mdit-bench_evaluating_the_dual-implicit_toxicity_in_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDiT-Bench: Evaluating the Dual-Implicit Toxicity in Large Multimodal Models
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 149b4e020b699836
 **Code**: [nuo1nuo/MDIT-Bench](https://github.com/nuo1nuo/MDIT-Bench)  
 **Area**: Social Computing  
 **Keywords**: Multimodal Safety, Implicit Toxicity, Dual-Implicit Toxicity, Safety Evaluation of Large Models, Long-Context Jailbreaking  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/mdit-bench_evaluating_the_dual-implicit_toxicity_in_large_multimodal_models/](https://en.papernotes.org/ACL2025/social_computing/mdit-bench_evaluating_the_dual-implicit_toxicity_in_large_multimodal_models/)  
 
 ## TL;DR
 

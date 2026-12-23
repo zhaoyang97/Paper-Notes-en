@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8736b270b6772b7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diverse Text Decoding via Iterative Reweighting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2Xd5RlypLx](https://openreview.net/forum?id=2Xd5RlypLx)  
 **Code**: https://github.com/shi-rq/OverRIDE  
 **Area**: LLM (Other)  
-**Keywords**: Diverse Decoding, Reweighting, Test-time Fine-tuning, Guidance Model, Parallel Decoding
+**Keywords**: Diverse Decoding, Reweighting, Test-time Fine-tuning, Guidance Model, Parallel Decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/](https://en.papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/)  
 
 ## TL;DR
 This paper proposes OverRIDE (Reweighting-based Iterative DEcoding), which incrementally fine-tunes a "guidance model" using historical generated results during multi-round sampling. By suppressing the probabilities of tokens that lead to historical pattern recurrence, it significantly enhances diversity across multiple responses with minimal quality loss and can be integrated into serving systems like vLLM with only 6.4% throughput loss (72B).

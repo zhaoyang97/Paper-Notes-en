@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 04546fe029c87c25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/rise_error_inject_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/rise_error_inject_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # RISE: Subtle Errors in Reasoning: Preference Learning via Error-injected Self-editing
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.06638](https://arxiv.org/abs/2410.06638)  
 **Code**: [available](https://github.com)  
 **Area**: LLM Alignment / Mathematical Reasoning  
-**Keywords**: math reasoning, error injection, preference learning, DPO, hard negatives, subtle errors
+**Keywords**: math reasoning, error injection, preference learning, DPO, hard negatives, subtle errors  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/rise_error_inject_preference/](https://en.papernotes.org/ACL2025/llm_alignment/rise_error_inject_preference/)  
 
 ## TL;DR
 

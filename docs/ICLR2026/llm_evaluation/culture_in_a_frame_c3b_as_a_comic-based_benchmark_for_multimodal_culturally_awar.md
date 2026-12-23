@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe21d196e8a2884b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Culture In a Frame: C$^3$B as a Comic-Based Benchmark for Multimodal Culturally Awareness
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jvPdTOSTVl](https://openreview.net/forum?id=jvPdTOSTVl)  
 **Code**: https://c3b-benchmark.github.io/  
 **Area**: Multimodal VLM / Evaluation Benchmark  
-**Keywords**: Cultural Awareness, Comics, Multimodal Evaluation, Multilingual, MLLM
+**Keywords**: Cultural Awareness, Comics, Multimodal Evaluation, Multilingual, MLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/](https://en.papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/)  
 
 ## TL;DR
 C3B (Comics Cross-Cultural Benchmark) utilizes 2,220 comic panels and 18,789 QA pairs to establish a task chain of three progressive difficulty levels: "Identifying Cultural Objects → Judging Cultural Conflicts → Cross-lingual Cultural Content Generation." It specifically evaluates the cultural awareness of Multimodal Large Language Models (MLLMs). Evaluations across 11 open-source MLLMs demonstrate a significant performance gap compared to human levels.

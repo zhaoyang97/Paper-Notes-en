@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8401a992ef57e8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/towards_understanding_safety_alignment_a_mechanistic_perspective_from_safety_neu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/towards_understanding_safety_alignment_a_mechanistic_perspective_from_safety_neu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding Safety Alignment: A Mechanistic Perspective from Safety Neurons
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2406.14144](https://arxiv.org/abs/2406.14144)  
 **Code**: [THU-KEG/SafetyNeuron](https://github.com/THU-KEG/SafetyNeuron)  
 **Area**: LLM Alignment
-**Keywords**: safety alignment, mechanistic interpretability, safety neurons, activation patching, alignment tax
+**Keywords**: safety alignment, mechanistic interpretability, safety neurons, activation patching, alignment tax  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/towards_understanding_safety_alignment_a_mechanistic_perspective_from_safety_neu/](https://en.papernotes.org/NeurIPS2025/llm_alignment/towards_understanding_safety_alignment_a_mechanistic_perspective_from_safety_neu/)  
 
 ## TL;DR
 

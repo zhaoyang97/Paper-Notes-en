@@ -15,12 +15,16 @@ content_hash: 2cb4201d1bbf7fd7
 
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/) for clean math rendering, diagrams, and cross-venue search.
+
 # OBJECTION! Lawyer Agents Mitigate Guilty Bias in Legal Judgment Prediction
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1497/)  
 **Area**: LLM Reasoning  
-**Keywords**: Legal Judgment Prediction, Guilty Bias, Adversarial Lawyer Agent, Trichotomous Reasoning, Inference-time Debiasing
+**Keywords**: Legal Judgment Prediction, Guilty Bias, Adversarial Lawyer Agent, Trichotomous Reasoning, Inference-time Debiasing  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/](https://en.papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/)  
 
 ## TL;DR
 

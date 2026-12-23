@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a21901673c7aa8ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/model_collapse_is_not_a_bug_but_a_feature_in_machine_unlearning_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/model_collapse_is_not_a_bug_but_a_feature_in_machine_unlearning_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Collapse Is Not a Bug but a Feature in Machine Unlearning for LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.04219](https://arxiv.org/abs/2507.04219)  
 **Code**: [TUM DAML - Partial Model Collapse](https://www.cs.cit.tum.de/daml/partial-model-collapse/)  
 **Area**: LLM Security  
-**Keywords**: machine unlearning, model collapse, partial model collapse, LLM privacy, iterative relearning
+**Keywords**: machine unlearning, model collapse, partial model collapse, LLM privacy, iterative relearning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/model_collapse_is_not_a_bug_but_a_feature_in_machine_unlearning_for_llms/](https://en.papernotes.org/ICLR2026/llm_safety/model_collapse_is_not_a_bug_but_a_feature_in_machine_unlearning_for_llms/)  
 
 ## TL;DR
 

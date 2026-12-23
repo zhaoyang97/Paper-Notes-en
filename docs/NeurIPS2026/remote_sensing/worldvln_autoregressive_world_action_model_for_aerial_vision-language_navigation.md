@@ -13,6 +13,9 @@ tags:
   - "Action-aware GRPO"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=etFmM8ijdJ](https://openreview.net/forum?id=etFmM8ijdJ)  
 **Code**: [https://embodiedcity.github.io/WorldVLN/](https://embodiedcity.github.io/WorldVLN/)  
 **Area**: Remote Sensing  
-**Keywords**: Aerial Vision-Language Navigation, Autoregressive World Action Model, UAV Embodied Control, Reinforcement Learning, Action-aware GRPO
+**Keywords**: Aerial Vision-Language Navigation, Autoregressive World Action Model, UAV Embodied Control, Reinforcement Learning, Action-aware GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/](https://en.papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/)  
 
 ## TL;DR
 Addressing dramatic viewpoint shifts, error accumulation, and the lack of causal dynamics in conventional VLAs, WorldVLN introduces a latent autoregressive world action model with a two-stage training scheme and Action-aware GRPO for closed-loop waypoint generation and zero-shot real-drone deployment.

@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: bb93d806bd671041
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Objective Generative Optimization via Expected Hypervolume Fine-Tuning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.05207](https://arxiv.org/abs/2611.05207)  
 **OpenReview**: [https://openreview.net/forum?id=PZtabdsl7E](https://openreview.net/forum?id=PZtabdsl7E)  
 **Area**: Optimization & Theory  
-**Keywords**: multi-objective generative optimization, expected hypervolume, distributional fine-tuning, diffusion model, flow matching
+**Keywords**: multi-objective generative optimization, expected hypervolume, distributional fine-tuning, diffusion model, flow matching  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/](https://en.papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/)  
 
 ## TL;DR
 Hypervolume Fine-Tuning (HVFT) adapts a single pretrained generator to maximize expected hypervolume by turning its first variation into an unbiased, sample-based marginal hypervolume reward within sequential KL-proximal scalar fine-tuning, achieving state-of-the-art hypervolume and diversity across peptide and small-molecule design tasks.

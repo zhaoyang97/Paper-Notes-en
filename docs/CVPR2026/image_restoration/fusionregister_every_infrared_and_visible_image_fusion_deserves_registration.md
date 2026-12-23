@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e290be5518bc67f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/fusionregister_every_infrared_and_visible_image_fusion_deserves_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/fusionregister_every_infrared_and_visible_image_fusion_deserves_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # FusionRegister: Every Infrared and Visible Image Fusion Deserves Registration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bian_FusionRegister_Every_Infrared_and_Visible_Image_Fusion_Deserves_Registration_CVPR_2026_paper.html)  
 **Code**: https://github.com/bociic/FusionRegister  
 **Area**: Image Restoration / Low-Level Vision (Infrared and Visible Image Fusion + Registration)  
-**Keywords**: Infrared and Visible Image Fusion, Cross-Modal Registration, Visual Prior, Post-Registration, gMLP
+**Keywords**: Infrared and Visible Image Fusion, Cross-Modal Registration, Visual Prior, Post-Registration, gMLP  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/fusionregister_every_infrared_and_visible_image_fusion_deserves_registration/](https://en.papernotes.org/CVPR2026/image_restoration/fusionregister_every_infrared_and_visible_image_fusion_deserves_registration/)  
 
 ## TL;DR
 Addressing the pain points of "register-then-fuse" in infrared-visible image fusion (IVIF)—such as high computational cost, reliance on synthetic deformations, and poor adaptation to real-world scenarios—FusionRegister reverses this paradigm to "fuse first, then perform post-registration solely on misaligned regions." Grafted onto any frozen fusion backbone, it leverages the fusion results as visual priors to locate misaligned areas, performs bidirectional warping for correction, and restores textures using a gMLP module. With only 2.94M parameters and a 19ms inference time, it improves the registration accuracy (SAM IoU) of five mainstream fusion methods by an average of approximately 5%, while completely preserving the original fusion quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 329e55972b4bd220
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # WSM: Decay-free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/) (ICLR 2026 Accepted, no arXiv ID yet, link subject to original)  
 **Code**: None (not public)  
 **Area**: LLM Efficiency / Pre-training Optimization  
-**Keywords**: LR schedule, checkpoint merging, model averaging, decay-free, pre-training annealing
+**Keywords**: LR schedule, checkpoint merging, model averaging, decay-free, pre-training annealing  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/](https://en.papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/)  
 
 ## TL;DR
 WSM theoretically equates "learning rate decay" with "weighted checkpoint merging"—showing that constant learning rate training followed by merging recent checkpoints with derived weights can simulate any decay curve (cosine, linear, 1-sqrt, etc.). This removes the decay phase from training entirely and consistently outperforms the mainstream WSD scheme on benchmarks like MATH, HumanEval, and MMLU-Pro.

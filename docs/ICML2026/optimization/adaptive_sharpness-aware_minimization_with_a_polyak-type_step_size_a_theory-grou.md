@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1d0170d9a6d502ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Sharpness-Aware Minimization with a Polyak-type Step size: A Theory-Grounded Scheduler
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 1d0170d9a6d502ee
 **Code**: https://github.com/dimitris-oik/sam_sps  
 **Area**: Optimization / Sharpness-Aware Minimization  
 **Keywords**: SAM, USAM, Polyak step size, Adaptive learning rate, Convergence theory  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/](https://en.papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/)  
 
 ## TL;DR
 This paper generalizes the Polyak step size to USAM/SAM, providing a sharpness-aware scheduler that does not rely on manual learning rate tuning. Its stability and performance are verified through convex optimization theory and CIFAR experiments.

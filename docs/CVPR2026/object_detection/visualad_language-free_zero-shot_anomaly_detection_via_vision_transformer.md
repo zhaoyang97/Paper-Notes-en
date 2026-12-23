@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 57d0f76a5e1fa696
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Transformer
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: 57d0f76a5e1fa696
 **Code**: None  
 **Area**: Object Detection  
 **Keywords**: Zero-shot anomaly detection, Vision Transformer, Language-free branch, Learnable tokens, Industrial + Medical  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/](https://en.papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8813bcc3b5ca5582
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/test-time_adaptation_with_binary_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/test-time_adaptation_with_binary_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Adaptation with Binary Feedback
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.18514](https://arxiv.org/abs/2505.18514)  
 **Code**: [GitHub](https://github.com/taeckyung/BiTTA)  
 **Area**: Machine Learning / Test-Time Adaptation  
-**Keywords**: Test-Time Adaptation, Binary Feedback, Reinforcement Learning, Domain Shift, Online Learning
+**Keywords**: Test-Time Adaptation, Binary Feedback, Reinforcement Learning, Domain Shift, Online Learning  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/test-time_adaptation_with_binary_feedback/](https://en.papernotes.org/ICML2025/reinforcement_learning/test-time_adaptation_with_binary_feedback/)  
 
 ## TL;DR
 

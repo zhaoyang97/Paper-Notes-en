@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d660691a217600ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/seuf_is_unlearning_one_expert_enough_for_mixture-of-experts_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/seuf_is_unlearning_one_expert_enough_for_mixture-of-experts_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEUF: Is Unlearning One Expert Enough for Mixture-of-Experts LLMs?
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.18797](https://arxiv.org/abs/2411.18797)  
 **Code**: None  
 **Area**: LLM Safety  
-**Keywords**: Machine Unlearning, MoE, Expert Routing, Parameter-Efficient, Knowledge Deletion
+**Keywords**: Machine Unlearning, MoE, Expert Routing, Parameter-Efficient, Knowledge Deletion  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/seuf_is_unlearning_one_expert_enough_for_mixture-of-experts_llms/](https://en.papernotes.org/ACL2025/llm_safety/seuf_is_unlearning_one_expert_enough_for_mixture-of-experts_llms/)  
 
 ## TL;DR
 

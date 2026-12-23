@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90c177c654ef408e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/camit_a_time-aware_car_model_dataset_for_classification_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/camit_a_time-aware_car_model_dataset_for_classification_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaMiT: A Time-Aware Car Model Dataset for Classification and Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17626](https://arxiv.org/abs/2510.17626)  
 **Code**: [GitHub](https://github.com/lin-frederic/CaMiT)  
 **Area**: Image Generation
-**Keywords**: temporal dataset, fine-grained classification, continual learning, time-aware generation, car model recognition
+**Keywords**: temporal dataset, fine-grained classification, continual learning, time-aware generation, car model recognition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/camit_a_time-aware_car_model_dataset_for_classification_and_generation/](https://en.papernotes.org/NeurIPS2025/image_generation/camit_a_time-aware_car_model_dataset_for_classification_and_generation/)  
 
 ## TL;DR
 

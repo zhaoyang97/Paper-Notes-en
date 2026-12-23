@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2f2f6f856692c2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cambrian-S: Towards Spatial Supersensing in Video
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rBFDvZu6pb](https://openreview.net/forum?id=rBFDvZu6pb)  
 **Code**: TBD  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Spatial Supersensing, Video MLLM, Predictive Sensing, Surprise Signal, Streaming Memory
+**Keywords**: Spatial Supersensing, Video MLLM, Predictive Sensing, Surprise Signal, Streaming Memory  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/](https://en.papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/)  
 
 ## TL;DR
 This paper proposes "spatial supersensing," a paradigm shift from passive task-driven sensing to active world modeling. It first proves via the VSI-SUPER benchmark that brute-force context expansion (including Gemini-2.5 and the self-trained Cambrian-S) fails completely on spatial recall and counting tasks in arbitrarily long videos. It then introduces a self-supervised "Latent Frame Prediction" head that uses prediction error ("surprise") as a control signal to drive memory management and event segmentation, significantly outperforming strong commercial baselines on long-video spatial tasks.

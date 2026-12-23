@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d07c4bf6b335b68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/timeguard_channel-wise_pool_training_for_backdoor_defense_in_time_series_forecas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/timeguard_channel-wise_pool_training_for_backdoor_defense_in_time_series_forecas/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeGuard: Channel-wise Pool Training for Backdoor Defense in Time Series Forecasting
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.22365](https://arxiv.org/abs/2605.22365)  
 **Code**: https://github.com/qducnguyen/TimeGuard  
 **Area**: Safety  
-**Keywords**: Time Series Forecasting, Backdoor Attack, Training-phase Defense, Channel-wise Training, Trustworthy Machine Learning
+**Keywords**: Time Series Forecasting, Backdoor Attack, Training-phase Defense, Channel-wise Training, Trustworthy Machine Learning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/timeguard_channel-wise_pool_training_for_backdoor_defense_in_time_series_forecas/](https://en.papernotes.org/ICML2026/llm_safety/timeguard_channel-wise_pool_training_for_backdoor_defense_in_time_series_forecas/)  
 
 ## TL;DR
 TimeGuard reconstructs backdoor defense in multivariate time series forecasting (TSF) from "window-level discarding" to "channel-wise + time-step" reliable pool training. It initializes a high-purity pool using the intersection of Reverse Consistency (RCF) and Neighborhood Diversity (NDF), then progressively expands it using Distance-Regularized Loss Selection (DRLS). Without relying on any clean data, it improves $\text{MAE}_{\text{P}}$ against SOTA attacks like BackTime to 1.96x that of the strongest baseline PDB.

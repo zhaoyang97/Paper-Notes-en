@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06d8f6291ff4b8de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/muvr_a_multi-modal_untrimmed_video_retrieval_benchmark_with_multi-level_visual_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/muvr_a_multi-modal_untrimmed_video_retrieval_benchmark_with_multi-level_visual_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUVR: A Multi-Modal Untrimmed Video Retrieval Benchmark with Multi-Level Visual Correspondence
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21406](https://arxiv.org/abs/2510.21406)  
 **Code**: [GitHub](https://github.com/debby-0527/MUVR)  
 **Area**: Video Understanding
-**Keywords**: Video Retrieval, Multi-Modal Query, Untrimmed Video, Multi-Level Visual Correspondence, Benchmark Dataset
+**Keywords**: Video Retrieval, Multi-Modal Query, Untrimmed Video, Multi-Level Visual Correspondence, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/muvr_a_multi-modal_untrimmed_video_retrieval_benchmark_with_multi-level_visual_c/](https://en.papernotes.org/NeurIPS2025/video_understanding/muvr_a_multi-modal_untrimmed_video_retrieval_benchmark_with_multi-level_visual_c/)  
 
 ## TL;DR
 

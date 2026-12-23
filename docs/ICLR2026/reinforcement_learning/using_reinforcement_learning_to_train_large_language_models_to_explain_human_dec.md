@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 1475c304416b8732
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Using Reinforcement Learning to Train Large Language Models to Explain Human Decisions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=coJPBEZ9Te](https://openreview.net/forum?id=coJPBEZ9Te)  
 **Area**: Reinforcement Learning / Cognitive Modeling  
-**Keywords**: Reinforcement Learning, GRPO, Cognitive Model, Chain-of-Thought, Risky Decision Making
+**Keywords**: Reinforcement Learning, GRPO, Cognitive Model, Chain-of-Thought, Risky Decision Making  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/](https://en.papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/)  
 
 ## TL;DR
 The authors post-train an LLM using outcome-based reinforcement learning (GRPO) to predict human risky decision proportions while explicitly generating reasoning as a Chain-of-Thought (CoT). these CoT sequences serve as "interpretable cognitive theories" of human decision-making, achieving predictive accuracy comparable to Supervised Fine-Tuning (SFT) while providing natural language explanations unattainable through SFT.

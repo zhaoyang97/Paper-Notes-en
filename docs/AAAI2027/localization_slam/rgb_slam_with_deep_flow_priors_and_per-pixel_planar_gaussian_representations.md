@@ -12,6 +12,9 @@ tags:
 content_hash: 2990ed026edeff8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 2990ed026edeff8f
 **Code**: [https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project](https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: monocular SLAM, optical flow prior, bundle adjustment, planar Gaussians, view synthesis  
+**Web**: [https://en.papernotes.org/AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations/](https://en.papernotes.org/AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations/)  
 
 ## TL;DR
 

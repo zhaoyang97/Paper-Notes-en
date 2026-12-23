@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14c6b3a9df291d5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/the_coupling_within_flow_matching_via_distilled_normalizing_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/the_coupling_within_flow_matching_via_distilled_normalizing_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Coupling Within: Flow Matching via Distilled Normalizing Flows
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.09014](https://arxiv.org/abs/2603.09014)  
 **Code**: https://github.com/apple/ml-nfm  
 **Area**: Diffusion Models / Generative Models / Flow Matching  
-**Keywords**: Flow Matching, Normalizing Flow, coupling, distillation, TarFlow
+**Keywords**: Flow Matching, Normalizing Flow, coupling, distillation, TarFlow  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/the_coupling_within_flow_matching_via_distilled_normalizing_flows/](https://en.papernotes.org/ICML2026/image_generation/the_coupling_within_flow_matching_via_distilled_normalizing_flows/)  
 
 ## TL;DR
 This paper introduces Normalized Flow Matching (NFM), which utilizes the "accurate deterministic data-to-noise bijection" produced by a pre-trained TarFlow (an autoregressive normalizing flow) as the noise-data coupling for Flow Matching. This advances FM's convergence speed and low-step FID to new levels while significantly exceeding the inference speed of the teacher NF model.

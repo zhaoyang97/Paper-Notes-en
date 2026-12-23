@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45d10f4a6d7b846e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/enhancing_linguistic_competence_of_language_models_through_pre-training_with_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/enhancing_linguistic_competence_of_language_models_through_pre-training_with_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03448](https://arxiv.org/abs/2601.03448)  
 **Code**: [https://github.com/gucci-j/l2t](https://github.com/gucci-j/l2t)  
 **Area**: LLM Evaluation  
-**Keywords**: Linguistic Competence, Pre-training, Language Learning Tasks, Language Acquisition, Structured Stimuli
+**Keywords**: Linguistic Competence, Pre-training, Language Learning Tasks, Language Acquisition, Structured Stimuli  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/enhancing_linguistic_competence_of_language_models_through_pre-training_with_lan/](https://en.papernotes.org/ACL2026/llm_evaluation/enhancing_linguistic_competence_of_language_models_through_pre-training_with_lan/)  
 
 ## TL;DR
 

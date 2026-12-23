@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 7ce6d525adb20306
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Direct Feedback Learning with Jacobian Alignment Guarantees
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kasbbmwk3s](https://openreview.net/forum?id=kasbbmwk3s)  
 **Area**: Training Algorithms / Biologically Plausible Learning / Backpropagation Alternatives  
-**Keywords**: Direct Feedback Alignment (DFA), Forward Gradient, Jacobian Alignment, Parallel Training, Backpropagation Alternatives
+**Keywords**: Direct Feedback Alignment (DFA), Forward Gradient, Jacobian Alignment, Parallel Training, Backpropagation Alternatives  
+**Web**: [https://en.papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/](https://en.papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/)  
 
 ## TL;DR
 Addressing the collapse of Direct Feedback Alignment (DFA) in deep convolutional networks and Transformers, this paper proposes GrAPE. By using forward-mode JVP to estimate rank-1 Jacobians and applying a local cosine alignment loss to "correct" random feedback matrices toward the true gradient direction—supplemented by periodic sparse single-batch Backpropagation (BP) calibration—the authors successfully scale DFA-like methods to VGG-16, ResNet, and Transformers for the first time, closing a significant portion of the performance gap with BP while maintaining layer-wise parallel updates.

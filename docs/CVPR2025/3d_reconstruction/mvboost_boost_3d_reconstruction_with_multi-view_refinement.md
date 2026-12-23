@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23ca2833bf898b5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVBoost: Boost 3D Reconstruction with Multi-View Refinement
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17772](https://arxiv.org/abs/2411.17772)  
 **Code**: [https://github.com/Piggy-ch/MVBoost](https://github.com/Piggy-ch/MVBoost)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-image 3D Reconstruction, Multi-view Refinement, Pseudo-ground-truth Generation, Gaussian Splatting, LoRA Fine-tuning
+**Keywords**: Single-image 3D Reconstruction, Multi-view Refinement, Pseudo-ground-truth Generation, Gaussian Splatting, LoRA Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/](https://en.papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/)  
 
 ## TL;DR
 MVBoost proposes a framework to boost 3D reconstruction by generating pseudo-ground-truth data through a multi-view refinement strategy. It elegantly combines the high precision of multi-view generative models with the consistency advantages of 3D reconstruction models, achieving SOTA single-image-to-3D reconstruction performance on the GSO dataset (PSNR 18.561, CD 0.101).

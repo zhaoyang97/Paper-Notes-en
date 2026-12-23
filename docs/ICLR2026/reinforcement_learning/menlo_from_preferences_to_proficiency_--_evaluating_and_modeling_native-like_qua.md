@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6af789850d9e4c44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Menlo: From Preferences to Proficiency – Evaluating and Modeling Native-like Quality Across 47 Languages
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.26601](https://arxiv.org/abs/2509.26601)  
 **Code**: [https://huggingface.co/datasets/facebook/menlo](https://huggingface.co/datasets/facebook/menlo)  
 **Area**: Reinforcement Learning  
-**Keywords**: Multilingual Evaluation, Native-like Quality, LLM-as-Judge, Preference Learning, Audience Design
+**Keywords**: Multilingual Evaluation, Native-like Quality, LLM-as-Judge, Preference Learning, Audience Design  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/](https://en.papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/)  
 
 ## TL;DR
 The Menlo framework is proposed to decompose native-like response quality into four dimensions based on Audience Design theory. It constructs a dataset of 6,423 annotated preference pairs across 47 language variants and demonstrates that an LLM judge trained with pairwise evaluation and Reinforcement Learning (RL) can achieve performance nearing that of human annotators.

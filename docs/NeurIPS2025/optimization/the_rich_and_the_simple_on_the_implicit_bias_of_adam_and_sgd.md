@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1f72b4d22ea4518
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Rich and the Simple: On the Implicit Bias of Adam and SGD
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24022](https://arxiv.org/abs/2505.24022)  
 **Code**: Unavailable  
 **Area**: Optimization
-**Keywords**: Implicit bias, Adam, SGD, simplicity bias, feature learning
+**Keywords**: Implicit bias, Adam, SGD, simplicity bias, feature learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/](https://en.papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/)  
 
 ## TL;DR
 

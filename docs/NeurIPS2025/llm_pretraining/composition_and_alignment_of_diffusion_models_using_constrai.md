@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef42474dcd8c8f70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/composition_and_alignment_of_diffusion_models_using_constrai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/composition_and_alignment_of_diffusion_models_using_constrai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composition and Alignment of Diffusion Models using Constrained Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.19104](https://arxiv.org/abs/2508.19104)  
 **Code**: [GitHub](https://github.com/shervinkhalafi/constrained_comp_align)  
 **Area**: Image Generation
-**Keywords**: Diffusion Models, Constrained Optimization, Model Alignment, Model Composition, Lagrangian Duality
+**Keywords**: Diffusion Models, Constrained Optimization, Model Alignment, Model Composition, Lagrangian Duality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/composition_and_alignment_of_diffusion_models_using_constrai/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/composition_and_alignment_of_diffusion_models_using_constrai/)  
 
 ## TL;DR
 

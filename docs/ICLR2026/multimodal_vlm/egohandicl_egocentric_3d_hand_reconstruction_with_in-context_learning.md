@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fee74a7ef98681f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/egohandicl_egocentric_3d_hand_reconstruction_with_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/egohandicl_egocentric_3d_hand_reconstruction_with_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoHandICL: Egocentric 3D Hand Reconstruction with In-Context Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19850](https://arxiv.org/abs/2601.19850)  
 **Code**: [Available](https://github.com/Nicous20/EgoHandICL)  
 **Area**: Multi-modal VLM  
-**Keywords**: Egocentric perspective, 3D hand reconstruction, In-context learning, Vision-language models, MANO
+**Keywords**: Egocentric perspective, 3D hand reconstruction, In-context learning, Vision-language models, MANO  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/egohandicl_egocentric_3d_hand_reconstruction_with_in-context_learning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/egohandicl_egocentric_3d_hand_reconstruction_with_in-context_learning/)  
 
 ## TL;DR
 

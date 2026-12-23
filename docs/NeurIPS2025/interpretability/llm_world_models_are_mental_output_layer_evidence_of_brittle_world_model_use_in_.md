@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81abf85d7adeecbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM World Models Are Mental: Output Layer Evidence of Brittle World Model Use in LLM Mechanical Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.15521](https://arxiv.org/abs/2507.15521)  
 **Code**: [Experiment Scripts](https://osf.io/mn9hy/) (available, OSF platform)  
 **Area**: Robotics
-**Keywords**: LLM world models, mechanical reasoning, pulley systems, mental models, brittleness
+**Keywords**: LLM world models, mechanical reasoning, pulley systems, mental models, brittleness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/](https://en.papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/)  
 
 ## TL;DR
 

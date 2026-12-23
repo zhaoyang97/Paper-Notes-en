@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9154f46e4a39e2df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/singakids_a_multilingual_multimodal_dialogic_tutor_for_language_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/singakids_a_multilingual_multimodal_dialogic_tutor_for_language_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SingaKids: A Multilingual Multimodal Dialogic Tutor for Language Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02412](https://arxiv.org/abs/2506.02412)  
 **Code**: None  
 **Area**: Multimodal/Educational AI  
-**Keywords**: Intelligent Tutoring Systems, Multilingual Dialogue, Picture Description, Language Learning, Scaffolding
+**Keywords**: Intelligent Tutoring Systems, Multilingual Dialogue, Picture Description, Language Learning, Scaffolding  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/singakids_a_multilingual_multimodal_dialogic_tutor_for_language_learning/](https://en.papernotes.org/ACL2025/multimodal_vlm/singakids_a_multilingual_multimodal_dialogic_tutor_for_language_learning/)  
 
 ## TL;DR
 

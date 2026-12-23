@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35dc17534d259546
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Process Reward Models are Symbolic Vision Learners
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Hierarchical_Process_Reward_Models_are_Symbolic_Vision_Learners_CVPR_2026_paper.html)  
 **Code**: Project Page https://vi-ocean.github.io/projects/SymVAE  
 **Area**: Multimodal VLM  
-**Keywords**: Symbolic Vision, Process Reward Models, Geometric Diagram Parsing, Self-supervised Autoencoder, GRPO
+**Keywords**: Symbolic Vision, Process Reward Models, Geometric Diagram Parsing, Self-supervised Autoencoder, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/](https://en.papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/)  
 
 ## TL;DR
 This work redefines "geometric diagram understanding" as a **symbolic auto-encoding** problem—the encoder parses the diagram into a logical form of points/lines/shapes/relations (latents are symbolic graphs rather than pixel vectors), and an executable rendering engine redraws the logical form back into the original image. A **Hierarchical Process Reward (SymHPR) + Stabilized GRPO** is used to supervise this non-differentiable pipeline, enabling a 7B model to achieve a 98.2% reduction in reconstruction MSE and gains of +13% / +3% on perception and reasoning benchmarks, respectively.

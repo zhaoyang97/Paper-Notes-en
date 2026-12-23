@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fcbedcbedaba5e9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minimax Sample Complexity of Graph Neural Networks: Lower Bounds and Structural Effects
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fcbedcbedaba5e9d
 **Code**: TBD  
 **Area**: learning theory  
 **Keywords**: GNN, minimax lower bounds, sample complexity, spectral-homophily, Fano’s inequality, effective sample size  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/](https://en.papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/)  
 
 ## TL;DR
 This paper establishes two minimax lower bounds for ReLU message-passing GNNs: on arbitrary graphs, the error is no faster than the classic $\sqrt{\log d / n}$. However, under "strong homophily + weak spectral expansion" (spectral-homophily), the transductive node prediction error is as slow as $d/\log n$—revealing that the sample complexity of real-world graph tasks is primarily dictated by graph topology rather than neural architecture.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 067552678def559d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding the Calibration Benefits of Sharpness-Aware Minimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c0ERcCz6lD](https://openreview.net/forum?id=c0ERcCz6lD)  
 **Code**: None  
 **Area**: Optimization Theory / Model Calibration / SAM  
-**Keywords**: Sharpness-Aware Minimization, Model Calibration, Maximum Entropy Regularization, Overconfidence, CSAM
+**Keywords**: Sharpness-Aware Minimization, Model Calibration, Maximum Entropy Regularization, Overconfidence, CSAM  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/](https://en.papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/)  
 
 ## TL;DR
 This paper theoretically proves that the effectiveness of Sharpness-Aware Minimization (SAM) in mitigating "overconfidence" in deep networks stems from its implicit regularization of the negative entropy of the predictive distribution (equivalent to implicit maximum entropy). Based on this, it proposes an improved version, CSAM, which specifically suppresses overconfident samples and achieves lower calibration errors than SAM and various calibration methods across multiple datasets (including ImageNet-1K).

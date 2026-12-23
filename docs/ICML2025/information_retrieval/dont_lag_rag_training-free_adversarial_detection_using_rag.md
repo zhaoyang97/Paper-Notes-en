@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a249cf0c50c4f88c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Lag, RAG: Training-Free Adversarial Detection Using RAG
 
 **Conference**: ICML 2025 (VecDB Workshop)  
 **arXiv**: [2504.04858](https://arxiv.org/abs/2504.04858)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Adversarial Attack Detection, Adversarial Patch Attacks, Vision RAG, VLM Inference, Training-Free Defense
+**Keywords**: Adversarial Attack Detection, Adversarial Patch Attacks, Vision RAG, VLM Inference, Training-Free Defense  
+**Web**: [https://en.papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/](https://en.papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/)  
 
 ## TL;DR
 This paper proposes the VRAG framework, which constructs a training-free pipeline using an adversarial patch database + Vision Retrieval-Augmented Generation (VRAG) + VLM inference. It achieves highly efficient detection of various adversarial patch attacks, with Gemini-2.0 reaching 98% accuracy and the open-source model UI-TARS-72B-DPO reaching 95%.

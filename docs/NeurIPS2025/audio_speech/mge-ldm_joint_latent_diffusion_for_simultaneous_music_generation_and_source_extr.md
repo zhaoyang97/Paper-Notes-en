@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b44178c1ad64b8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/) for clean math rendering, diagrams, and cross-venue search.
+
 # MGE-LDM: Joint Latent Diffusion for Simultaneous Music Generation and Source Extraction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23305](https://arxiv.org/abs/2505.23305)  
 **Code**: N/A (audio demo page provided)  
 **Area**: Image Generation / Audio Generation
-**Keywords**: music generation, source separation, latent diffusion model, multi-track modeling, CLAP
+**Keywords**: music generation, source separation, latent diffusion model, multi-track modeling, CLAP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/](https://en.papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 37bf67f03070f253
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/vector_prism_animating_vector_graphics_by_stratifying_semantic_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/vector_prism_animating_vector_graphics_by_stratifying_semantic_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yun_Vector_Prism_Animating_Vector_Graphics_by_Stratifying_Semantic_Structure_CVPR_2026_paper.html)  
 **Area**: Video Generation / Vector Graphics Animation / VLM Applications  
-**Keywords**: SVG Animation, Semantic Structure Recovery, Dawid-Skene, Multi-view Inference, VLM
+**Keywords**: SVG Animation, Semantic Structure Recovery, Dawid-Skene, Multi-view Inference, VLM  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/vector_prism_animating_vector_graphics_by_stratifying_semantic_structure/](https://en.papernotes.org/CVPR2026/video_generation/vector_prism_animating_vector_graphics_by_stratifying_semantic_structure/)  
 
 ## TL;DR
 Addressing the issue where VLMs often produce "chaotic" motion when directly animating SVGs, Vector Prism first employs multiple rendering views to obtain weak labels for each primitive from a VLM. It then utilizes Dawid-Skene statistical inference to aggregate these noisy labels into reliable semantic groupings and reconstructs an "animatable" SVG hierarchy. This allows the VLM to generate animations at a meaningful part granularity, outperforming AniClipart, GPT-5, and even commercial video generation models like Sora 2 in terms of instruction alignment and visual quality.

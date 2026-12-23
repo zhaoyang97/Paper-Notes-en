@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 803648a21f475cf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VinTAGe: Joint Video and Text Conditioning for Holistic Audio Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10768](https://arxiv.org/abs/2412.10768)  
 **Code**: To be released  
 **Area**: Audio & Speech / Generative Models  
-**Keywords**: Joint Video-Text Audio Generation, Flow Transformer, Modality Bias, Teacher Guidance, Off-screen Sound
+**Keywords**: Joint Video-Text Audio Generation, Flow Transformer, Modality Bias, Teacher Guidance, Off-screen Sound  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/](https://en.papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/)  
 
 ## TL;DR
 

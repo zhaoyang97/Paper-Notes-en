@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 551364d3fb215f13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/) for clean math rendering, diagrams, and cross-venue search.
+
 # TawPipe: Topology-Aware Weight Pipeline Parallelism for Accelerating Long-Context Large Models Training
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09741](https://arxiv.org/abs/2511.09741)  
 **Code**: [github.com/wuhouming/TawPipe](https://github.com/wuhouming/TawPipe)  
 **Area**: Distributed Training / System Optimization
-**Keywords**: Pipeline Parallelism, Weight Passing, Topology-Aware, Long-Context Training, LLM Training Acceleration
+**Keywords**: Pipeline Parallelism, Weight Passing, Topology-Aware, Long-Context Training, LLM Training Acceleration  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/](https://en.papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/)  
 
 ## TL;DR
 

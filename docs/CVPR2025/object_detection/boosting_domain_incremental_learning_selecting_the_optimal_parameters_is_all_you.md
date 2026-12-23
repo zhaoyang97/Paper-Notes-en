@@ -13,13 +13,17 @@ date: 2026-05-08
 content_hash: b9e2066023bb8dca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Domain Incremental Learning: Selecting the Optimal Parameters Is All You Need
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.23744](https://arxiv.org/abs/2505.23744)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: domain incremental learning, parameter selection, continual learning, object detection
+**Keywords**: domain incremental learning, parameter selection, continual learning, object detection  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/](https://en.papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/)  
 
 ## TL;DR
 Discovers that selecting the optimal subset of parameters is more effective than fine-tuning all parameters in domain incremental learning, and proposes a parameter selection strategy to resolve catastrophic forgetting in domain incremental object detection.

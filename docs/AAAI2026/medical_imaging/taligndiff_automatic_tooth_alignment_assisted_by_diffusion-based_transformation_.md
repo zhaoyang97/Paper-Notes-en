@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 274d04a69be24575
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAlignDiff: Automatic Tooth Alignment assisted by Diffusion-based Transformation Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04565](https://arxiv.org/abs/2508.04565)  
 **Code**: Unavailable (to be released upon acceptance)  
 **Area**: Medical Imaging / 3D Vision
-**Keywords**: Tooth alignment, orthodontic treatment, diffusion model, transformation matrix, point cloud regression
+**Keywords**: Tooth alignment, orthodontic treatment, diffusion model, transformation matrix, point cloud regression  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/](https://en.papernotes.org/AAAI2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/)  
 
 ## TL;DR
 

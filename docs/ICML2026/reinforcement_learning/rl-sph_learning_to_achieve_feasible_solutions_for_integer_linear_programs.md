@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8ed86bd317e918a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL-SPH: Learning to Achieve Feasible Solutions for Integer Linear Programs
 
 **Conference**: ICML 2026  
 **arXiv**: [2411.19517](https://arxiv.org/abs/2411.19517)  
 **Code**: Repository address not directly provided in the paper  
 **Area**: Reinforcement Learning / Combinatorial Optimization  
-**Keywords**: Integer Linear Programming, Start Primal Heuristic, Reinforcement Learning, Graph Transformer, Feasibility Reward
+**Keywords**: Integer Linear Programming, Start Primal Heuristic, Reinforcement Learning, Graph Transformer, Feasibility Reward  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/](https://en.papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/)  
 
 ## TL;DR
 This paper proposes RL-SPH — an end-to-end Reinforcement Learning (RL) heuristic that does not rely on external ILP solvers and independently produces 100% feasible solutions. By utilizing "feasibility rewards + two-phase strategy + feasibility-aware neighborhood search," the Graph Transformer agent reduces the average primal gap by 28.6x on ILPs containing non-binary integer variables.

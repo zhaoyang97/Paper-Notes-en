@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6f1a09e6c825e773
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatRIS: Toward Reliable and Efficient Pretrained Machine Learning Interatomic Potentials
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6f1a09e6c825e773
 **Code**: To be confirmed  
 **Area**: Machine Learning Interatomic Potentials / Computational Materials Science / Equivariant vs. Invariant Networks  
 **Keywords**: MLIP, Three-body Interactions, Linear Complexity Attention, Invariant Models, Matbench-Discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/](https://en.papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/)  
 
 ## TL;DR
 MatRIS explicitly models three-body (bond angle) interactions using a set of "separable attention" mechanisms with $O(N)$ complexity. It demonstrates that carefully designed **invariant models** can achieve or even surpass the accuracy of computationally expensive equivariant models on benchmarks like material discovery, while reducing training costs by 6–13 times.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c106be462a1f6b20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional Adversarial Attacks and Training in Deep Hedging
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.14757](https://arxiv.org/abs/2508.14757)  
 **Code**: [github.com/Guangyi-Mira/Distributional-Adversarial-Attacks-and-Training-in-Deep-Hedging](https://github.com/Guangyi-Mira/Distributional-Adversarial-Attacks-and-Training-in-Deep-Hedging)  
 **Area**: Safety  
-**Keywords**: Adversarial Training, Distributionally Robust Optimization, Deep Hedging, Wasserstein Distance, Financial Derivatives
+**Keywords**: Adversarial Training, Distributionally Robust Optimization, Deep Hedging, Wasserstein Distance, Financial Derivatives  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/](https://en.papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/)  
 
 ## TL;DR
 This paper is the first to introduce distributional adversarial attacks into the deep hedging framework. It proposes computationally tractable adversarial training methods based on Wasserstein balls (WPGD and WBPGD), achieving substantial improvements in robustness and out-of-sample performance under distribution shift and real market data.

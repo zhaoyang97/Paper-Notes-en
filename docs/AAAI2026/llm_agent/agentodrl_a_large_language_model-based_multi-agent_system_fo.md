@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 671cae0761e69ae6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/agentodrl_a_large_language_model-based_multi-agent_system_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/agentodrl_a_large_language_model-based_multi-agent_system_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentODRL: A Large Language Model-based Multi-agent System for ODRL Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.00602v1](https://arxiv.org/abs/2512.00602v1)  
 **Code**: [https://github.com/RUC-MAS/AgentODRL](https://github.com/RUC-MAS/AgentODRL)  
 **Area**: LLM Agent  
-**Keywords**: ODRL Generation, Multi-agent System, LLM, Data Usage Policy, Orchestrator-Workers
+**Keywords**: ODRL Generation, Multi-agent System, LLM, Data Usage Policy, Orchestrator-Workers  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/agentodrl_a_large_language_model-based_multi-agent_system_fo/](https://en.papernotes.org/AAAI2026/llm_agent/agentodrl_a_large_language_model-based_multi-agent_system_fo/)  
 
 ## TL;DR
 This paper proposes AgentODRL, an LLM-based multi-agent system built on an Orchestrator-Workers architecture that converts natural language data usage rules into high-quality ODRL policies through task decomposition, a syntax validation loop, and a LoRA-driven semantic reflection mechanism.

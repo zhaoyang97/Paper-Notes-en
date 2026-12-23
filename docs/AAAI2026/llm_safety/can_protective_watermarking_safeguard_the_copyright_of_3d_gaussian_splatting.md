@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 306f762f0a3f9141
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.22262](https://arxiv.org/abs/2511.22262)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: 3D Gaussian Splatting, watermark purification, copyright protection, HDBSCAN clustering
+**Keywords**: 3D Gaussian Splatting, watermark purification, copyright protection, HDBSCAN clustering  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/](https://en.papernotes.org/AAAI2026/llm_safety/can_protective_watermarking_safeguard_the_copyright_of_3d_gaussian_splatting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b7c950c21d96b3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/motionrefit_motion_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/motionrefit_motion_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionReFit: Dynamic Motion Blending for Versatile Motion Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20724](https://arxiv.org/abs/2503.20724)  
 **Code**: [https://awfuact.github.io/motionrefit/](https://awfuact.github.io/motionrefit/)  
 **Area**: Human Understanding / Motion Editing  
-**Keywords**: Text-guided Motion Editing, Motion Blending, Diffusion Models, Autoregressive, Style Transfer
+**Keywords**: Text-guided Motion Editing, Motion Blending, Diffusion Models, Autoregressive, Style Transfer  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/motionrefit_motion_editing/](https://en.papernotes.org/CVPR2025/human_understanding/motionrefit_motion_editing/)  
 
 ## TL;DR
 

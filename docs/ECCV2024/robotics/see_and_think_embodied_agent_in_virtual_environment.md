@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9c2d364eae6255c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # See and Think: Embodied Agent in Virtual Environment
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.15209](https://arxiv.org/abs/2311.15209)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: Embodied Agent, Minecraft, Multi-modal LLM, Open-world, Skill Retrieval
+**Keywords**: Embodied Agent, Minecraft, Multi-modal LLM, Open-world, Skill Retrieval  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/](https://en.papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/)  
 
 ## TL;DR
 

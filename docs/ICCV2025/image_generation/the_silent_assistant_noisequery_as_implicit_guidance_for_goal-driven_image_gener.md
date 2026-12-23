@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27d42ac2ff4b9612
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/the_silent_assistant_noisequery_as_implicit_guidance_for_goal-driven_image_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/the_silent_assistant_noisequery_as_implicit_guidance_for_goal-driven_image_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Silent Assistant: NoiseQuery as Implicit Guidance for Goal-Driven Image Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.05101](https://arxiv.org/abs/2412.05101)  
 **Code**: [https://github.com/wangruoyu02/NoiseQuery](https://github.com/wangruoyu02/NoiseQuery)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Initial noise optimization, Noise Library, cross-model consistency, low-level visual attribute control, T2I enhancement
+**Keywords**: Initial noise optimization, Noise Library, cross-model consistency, low-level visual attribute control, T2I enhancement  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/the_silent_assistant_noisequery_as_implicit_guidance_for_goal-driven_image_gener/](https://en.papernotes.org/ICCV2025/image_generation/the_silent_assistant_noisequery_as_implicit_guidance_for_goal-driven_image_gener/)  
 
 ## TL;DR
 

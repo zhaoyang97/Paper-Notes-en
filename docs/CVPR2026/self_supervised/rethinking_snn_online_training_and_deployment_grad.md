@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9b8f995a7880237
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking SNN Online Training and Deployment: Gradient-Coherent Learning via Hybrid-Driven LIF Model
 
 **Conference**: CVPR 2026  
 **arXiv**: [2410.07547](https://arxiv.org/abs/2410.07547)  
 **Code**: [GitHub](https://github.com/hzc1208/HD_LIF)  
 **Area**: Spiking Neural Networks / Model Compression  
-**Keywords**: SNN, online training, LIF model, gradient separability, low-power inference
+**Keywords**: SNN, online training, LIF model, gradient separability, low-power inference  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/](https://en.papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/)  
 
 ## TL;DR
 

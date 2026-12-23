@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: c5d224d1f7d3a999
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: c5d224d1f7d3a999
 **OpenReview**: [https://openreview.net/forum?id=fRtcETLCZ2](https://openreview.net/forum?id=fRtcETLCZ2)  
 **Code**: [https://github.com/duykhuongnguyen/AVSD](https://github.com/duykhuongnguyen/AVSD)  
 **Area**: Model Compression  
-**Keywords**: self-distillation, privileged information, on-policy learning, geometric consensus, mathematical reasoning
+**Keywords**: self-distillation, privileged information, on-policy learning, geometric consensus, mathematical reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/](https://en.papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/)  
 
 ## TL;DR
 To tackle distribution shifts and ungeneralizable artifacts from committing to a single privileged teacher view, AVSD extracts stable update directions from cross-view geometric consensus and selectively integrates arithmetic marginal residuals via an alignment- and magnitude-constrained gate for on-policy self-distillation.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f8de708d549b36c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/the_counting_power_of_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/the_counting_power_of_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Counting Power of Transformers
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.11199](https://arxiv.org/abs/2505.11199)  
 **Code**: None  
 **Area**: Transformer Theory / Formal Languages  
-**Keywords**: Transformer expressivity, counting properties, semi-algebraic properties, undecidability, formal languages
+**Keywords**: Transformer expressivity, counting properties, semi-algebraic properties, undecidability, formal languages  
+**Web**: [https://en.papernotes.org/ICLR2026/others/the_counting_power_of_transformers/](https://en.papernotes.org/ICLR2026/others/the_counting_power_of_transformers/)  
 
 ## TL;DR
 

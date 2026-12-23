@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10fc362a18916865
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/bitmark_watermarking_bitwise_autoregressive_image_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/bitmark_watermarking_bitwise_autoregressive_image_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # BitMark: Watermarking Bitwise Autoregressive Image Generative Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.21209](https://arxiv.org/abs/2506.21209)  
 **Code**: [https://github.com/sprintml/BitMark](https://github.com/sprintml/BitMark)  
 **Area**: Image Generation / Watermarking / AI Safety
-**Keywords**: Bit-level watermarking, autoregressive image generation, model collapse prevention, radioactive watermarking, Infinity
+**Keywords**: Bit-level watermarking, autoregressive image generation, model collapse prevention, radioactive watermarking, Infinity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/bitmark_watermarking_bitwise_autoregressive_image_generative_models/](https://en.papernotes.org/NeurIPS2025/image_generation/bitmark_watermarking_bitwise_autoregressive_image_generative_models/)  
 
 ## TL;DR
 This paper proposes BitMark—the first watermarking scheme for bitwise autoregressive image generative models (Infinity, Instella). During generation, it steers bit sequences toward a "green list" by adding logit biases, enabling reliable detection (z-test), high image fidelity (negligible FID change), robustness against diverse attacks, and radioactivity (downstream models trained on watermarked images also carry the watermark), providing a critical tool for preventing model collapse.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0bb1fed54e31abda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/drivepi_spatial-aware_4d_mllm_for_unified_autonomous_driving_understanding_perce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/drivepi_spatial-aware_4d_mllm_for_unified_autonomous_driving_understanding_perce/) for clean math rendering, diagrams, and cross-venue search.
+
 # DrivePI: Spatial-aware 4D MLLM for Unified Autonomous Driving Understanding, Perception, Prediction and Planning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0bb1fed54e31abda
 **Code**: https://github.com/happinesslz/DrivePI (To be open-sourced)  
 **Area**: Autonomous Driving / Multimodal VLM  
 **Keywords**: 4D MLLM, End-to-end driving, 3D occupancy, occupancy flow, VLA  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/drivepi_spatial-aware_4d_mllm_for_unified_autonomous_driving_understanding_perce/](https://en.papernotes.org/CVPR2026/autonomous_driving/drivepi_spatial-aware_4d_mllm_for_unified_autonomous_driving_understanding_perce/)  
 
 ## TL;DR
 DrivePI utilizes a Qwen2.5 backbone of only 0.5B parameters to integrate LiDAR point clouds, multi-view images, and language instructions into a single MLLM. Through four specialized heads, it simultaneously outputs scene descriptions, 3D occupancy, occupancy flow, and planned trajectories. This allows the VLA model to possess language interaction capabilities while recovering the fine-grained spatial perception typical of VA models. End-to-end joint training enables it to surpass 7B-scale VLA and specialized VA methods.

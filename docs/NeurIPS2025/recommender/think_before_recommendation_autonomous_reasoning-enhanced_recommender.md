@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cd020e3e3a5b2e86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think before Recommendation: Autonomous Reasoning-enhanced Recommender
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23077](https://arxiv.org/abs/2510.23077)  
 **Code**: [https://github.com/AkaliKong/RecZero](https://github.com/AkaliKong/RecZero)  
 **Area**: Recommender Systems / LLM Reasoning
-**Keywords**: LLM, Recommender System, Reinforcement Learning, GRPO, Rating Prediction, Chain-of-Thought
+**Keywords**: LLM, Recommender System, Reinforcement Learning, GRPO, Rating Prediction, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/](https://en.papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/)  
 
 ## TL;DR
 This paper proposes RecZero (a pure RL paradigm) and RecOne (a hybrid SFT+RL paradigm), abandoning conventional teacher-student distillation. Both approaches leverage GRPO-based reinforcement learning to train a single LLM to autonomously develop reasoning capabilities for rating prediction. A structured "Think-before-Recommendation" template guides step-by-step reasoning (user analysis → item analysis → matching → rating), achieving significant improvements over existing baselines across four datasets.

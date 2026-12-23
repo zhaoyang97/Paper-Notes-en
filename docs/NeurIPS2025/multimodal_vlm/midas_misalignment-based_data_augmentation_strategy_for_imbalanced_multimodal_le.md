@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d8e140aaea1028d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIDAS: Misalignment-based Data Augmentation Strategy for Imbalanced Multimodal Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25831](https://arxiv.org/abs/2509.25831)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Multimodal Learning / Data Augmentation
-**Keywords**: modality imbalance, data augmentation, misaligned samples, weak-modality weighting, hard-sample weighting
+**Keywords**: modality imbalance, data augmentation, misaligned samples, weak-modality weighting, hard-sample weighting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/)  
 
 ## TL;DR
 This work is the first to propose using cross-modal misaligned samples as supervised training signals—rather than treating them as noise or interference—to alleviate modality imbalance in multimodal learning. The proposed MIDAS data augmentation framework combines three complementary mechanisms: confidence-based labeling of misaligned samples, weak-modality weighting, and hard-sample weighting. MIDAS substantially outperforms existing methods across four multimodal classification benchmarks.

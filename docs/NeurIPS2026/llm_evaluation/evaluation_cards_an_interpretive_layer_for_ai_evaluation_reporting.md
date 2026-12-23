@@ -14,6 +14,9 @@ tags:
   - "evaluation cards"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluation Cards: An Interpretive Layer for AI Evaluation Reporting
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=jGvGY7wh7Q](https://openreview.net/forum?id=jGvGY7wh7Q)  
 **Code**: [https://evalevalai.com/](https://evalevalai.com/)  
 **Area**: LLM Evaluation  
-**Keywords**: AI evaluation reporting, interpretive layer, reproducibility signals, cross-source comparability, evaluation cards
+**Keywords**: AI evaluation reporting, interpretive layer, reproducibility signals, cross-source comparability, evaluation cards  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/)  
 
 ## TL;DR
 To address the fragmentation and lack of contextual metadata in AI evaluation reporting, this paper introduces Evaluation Cards, an operational reporting framework and pipeline that unifies benchmark, run, and model metadata through a five-level rollout hierarchy and four interpretive signals, accompanied by an empirical audit of 5,816 models revealing widespread reproducibility and comparability gaps.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90bc82de02279489
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/pretraining_scaling_laws_for_generative_evaluations_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/pretraining_scaling_laws_for_generative_evaluations_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pretraining Scaling Laws for Generative Evaluations of Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ym33xJYINV](https://openreview.net/forum?id=Ym33xJYINV)  
 **Code**: TBD  
 **Area**: LLM Pretraining / Scaling Laws  
-**Keywords**: Scaling Laws, Generative Evaluation, pass@k, Compute-Optimal, Pythia
+**Keywords**: Scaling Laws, Generative Evaluation, pass@k, Compute-Optimal, Pythia  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/pretraining_scaling_laws_for_generative_evaluations_of_language_models/](https://en.papernotes.org/ICLR2026/llm_pretraining/pretraining_scaling_laws_for_generative_evaluations_of_language_models/)  
 
 ## TL;DR
 This paper proposes and systematically compares three sets of pretraining scaling laws for "generative evaluation" (tasks with verifiable binary rewards like math problem-solving, scored via pass@k). These laws use **pretraining compute**, **parameters + training tokens**, and **log-likelihood of gold reference solutions** as independent variables to fit and extrapolate pass@k. It reveals that the sampling count $k$ is a new lever for controlling scaling behavior and predictability, discovers that the parameters of the "gold reference likelihood" law are exceptionally stable across nearly five orders of magnitude, and theoretically proves that the compute law is the "compute-optimal envelope" of the parameter + token law.

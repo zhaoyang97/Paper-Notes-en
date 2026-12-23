@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 89face5149bbf993
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/summdiff_generative_modeling_of_video_summarization_with_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/summdiff_generative_modeling_of_video_summarization_with_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SummDiff: Generative Modeling of Video Summarization with Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.08458](https://arxiv.org/abs/2510.08458)  
 **Area**: Image Generation
-**Keywords**: Video Summarization, Diffusion Models, Conditional Generation, Subjectivity Modeling, Knapsack Problem
+**Keywords**: Video Summarization, Diffusion Models, Conditional Generation, Subjectivity Modeling, Knapsack Problem  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/summdiff_generative_modeling_of_video_summarization_with_diffusion/](https://en.papernotes.org/ICCV2025/image_generation/summdiff_generative_modeling_of_video_summarization_with_diffusion/)  
 
 ## TL;DR
 

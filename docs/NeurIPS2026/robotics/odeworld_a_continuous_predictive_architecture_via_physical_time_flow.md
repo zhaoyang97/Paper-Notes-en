@@ -15,13 +15,17 @@ tags:
 - Robotic Policy Learning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODEWorld: A Continuous Predictive Architecture via Physical-Time Flow
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.27924](https://arxiv.org/abs/2607.27924)  
 **Code**: [https://github.com/AIR-Zhan/ODEWorld](https://github.com/AIR-Zhan/ODEWorld)  
 **Area**: Robotics  
-**Keywords**: Continuous-Time World Models, Physical-Time Flow, Ordinary Differential Equations, Dynamical Representation Decoupling, Robotic Policy Learning
+**Keywords**: Continuous-Time World Models, Physical-Time Flow, Ordinary Differential Equations, Dynamical Representation Decoupling, Robotic Policy Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/](https://en.papernotes.org/NeurIPS2026/robotics/odeworld_a_continuous_predictive_architecture_via_physical_time_flow/)  
 
 ## TL;DR
 Presents ODEWorld, a continuous-time latent world model built upon Physical-Time Flow (PT-Flow), which explicitly decouples static context from dynamics and applies direct first-order velocity supervision via Jacobian-vector products, reformulating future state prediction into compact ODE integration while eliminating representation collapse.

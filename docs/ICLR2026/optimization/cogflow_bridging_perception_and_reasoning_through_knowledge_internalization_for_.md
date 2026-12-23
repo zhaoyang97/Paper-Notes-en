@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe72e8a96e42c88c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogFlow: Bridging Perception and Reasoning through Knowledge Internalization for Visual Mathematical Problem Solving
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.01874](https://arxiv.org/abs/2601.01874)  
 **Code**: [https://shchen233.github.io/cogflow/](https://shchen233.github.io/cogflow/)  
 **Area**: Optimization  
-**Keywords**: Visual Mathematical Reasoning, Knowledge Internalization, GRPO, Perception-Reasoning Alignment, Cognitive-inspired
+**Keywords**: Visual Mathematical Reasoning, Knowledge Internalization, GRPO, Perception-Reasoning Alignment, Cognitive-inspired  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/](https://en.papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/)  
 
 ## TL;DR
 CogFlow proposes a cognitive-inspired three-stage visual mathematical reasoning framework (Perception → Internalization → Reasoning). By employing Synergistic Visual Rewards to enhance perception, a Knowledge Internalization Reward to bridge perception and reasoning, and Visual-Gated Policy Optimization to anchor visual reasoning, it addresses the core issue of "correct perception but drifted reasoning" in existing methods.

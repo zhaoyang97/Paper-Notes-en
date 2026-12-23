@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e4424f3202d0a77f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/rep_robust_knowledge_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/rep_robust_knowledge_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # REP: Keys to Robust Edits — From Theoretical Insights to Practical Advances
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.09338](https://arxiv.org/abs/2410.09338)  
 **Code**: [GitHub](https://github.com/ElliottYan/RobustKeyEdit)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Robustness, Key-Value Memory, Contrastive Learning, Locate-and-Edit
+**Keywords**: Knowledge Editing, Robustness, Key-Value Memory, Contrastive Learning, Locate-and-Edit  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/rep_robust_knowledge_editing/](https://en.papernotes.org/ACL2025/llm_nlp/rep_robust_knowledge_editing/)  
 
 ## TL;DR
 

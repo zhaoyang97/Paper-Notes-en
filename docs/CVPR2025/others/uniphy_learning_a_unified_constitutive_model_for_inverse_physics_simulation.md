@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6a48177bf605804f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/uniphy_learning_a_unified_constitutive_model_for_inverse_physics_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/uniphy_learning_a_unified_constitutive_model_for_inverse_physics_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPhy: Learning a Unified Constitutive Model for Inverse Physics Simulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.16971](https://arxiv.org/abs/2505.16971)  
 **Code**: [https://himangim.github.io/UniPhy](https://himangim.github.io/UniPhy)  
 **Area**: Others / Physics Simulation  
-**Keywords**: Inverse physics simulation, constitutive model, latent variable optimization, MPM simulation, material parameter estimation
+**Keywords**: Inverse physics simulation, constitutive model, latent variable optimization, MPM simulation, material parameter estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/others/uniphy_learning_a_unified_constitutive_model_for_inverse_physics_simulation/](https://en.papernotes.org/CVPR2025/others/uniphy_learning_a_unified_constitutive_model_for_inverse_physics_simulation/)  
 
 ## TL;DR
 

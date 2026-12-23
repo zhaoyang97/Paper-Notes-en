@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8012dafe9d3e45b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/xseg_a_large-scale_x-ray_contraband_segmentation_benchmark_for_real-world_securi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/xseg_a_large-scale_x-ray_contraband_segmentation_benchmark_for_real-world_securi/) for clean math rendering, diagrams, and cross-venue search.
+
 # XSeg: A Large-scale X-ray Contraband Segmentation Benchmark for Real-World Security Screening
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03706](https://arxiv.org/abs/2604.03706)  
 **Code**: None  
 **Area**: Semantic Segmentation  
-**Keywords**: X-ray contraband segmentation, security screening datasets, SAM adaptation, dual-energy encoder, adaptive point prompts
+**Keywords**: X-ray contraband segmentation, security screening datasets, SAM adaptation, dual-energy encoder, adaptive point prompts  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/xseg_a_large-scale_x-ray_contraband_segmentation_benchmark_for_real-world_securi/](https://en.papernotes.org/CVPR2026/segmentation/xseg_a_large-scale_x-ray_contraband_segmentation_benchmark_for_real-world_securi/)  
 
 ## TL;DR
 

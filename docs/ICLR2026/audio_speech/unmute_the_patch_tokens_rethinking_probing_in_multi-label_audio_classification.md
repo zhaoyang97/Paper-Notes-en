@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 782bb99e4fb8fbbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unmute the Patch Tokens: Rethinking Probing in Multi-Label Audio Classification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FbY5Co2NWk](https://openreview.net/forum?id=FbY5Co2NWk)  
 **Area**: Audio/Speech / Self-Supervised Representation  
-**Keywords**: Audio Self-Supervision, Probing Evaluation, Multi-Label Classification, Prototype Pooling, AudioSet
+**Keywords**: Audio Self-Supervision, Probing Evaluation, Multi-Label Classification, Prototype Pooling, AudioSet  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/](https://en.papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/)  
 
 ## TL;DR
 The authors point out that audio self-supervised models (SSL) rely on expensive fine-tuning to achieve SOTA on AudioSet because lightweight linear probing performs poorly. The root cause is not the embedding quality, but a "global pooling bottleneck": the `[cls]`-token compresses scattered, local sound events into a single vector, losing critical information. They propose **protobin (Binarized Prototype Probe)**, which uses a set of on-the-fly binarized, class-agnostic prototypes to perform per-class, multi-vector aggregation on the full token map. By simply adding a single prototype layer, it significantly outperforms linear and attentive probes, re-establishing probing as an efficient and reliable paradigm for evaluating audio SSL.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a452fbcf5989dee7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoE-DiffIR: Task-customized Diffusion Priors for Universal Compressed Image Restoration
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10833](https://arxiv.org/abs/2407.10833)  
 **Code**: [Project Page](https://renyulin-f.github.io/MoE-DiffIR.github.io/)  
 **Area**: Image Restoration / Compressed Image Restoration  
-**Keywords**: Compressed Image Restoration, Mixture of Experts, Prompt Learning, Stable Diffusion, Universal Image Restoration
+**Keywords**: Compressed Image Restoration, Mixture of Experts, Prompt Learning, Stable Diffusion, Universal Image Restoration  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/](https://en.papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/)  
 
 ## TL;DR
 

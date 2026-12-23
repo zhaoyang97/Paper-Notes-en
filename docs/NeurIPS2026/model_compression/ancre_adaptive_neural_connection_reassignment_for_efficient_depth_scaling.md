@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 807e1fadf8dd37cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # ANCRe: Adaptive Neural Connection Reassignment for Efficient Depth Scaling
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 807e1fadf8dd37cf
 **OpenReview**: [https://openreview.net/forum?id=PDLcIMayHD](https://openreview.net/forum?id=PDLcIMayHD)  
 **Code**: [https://github.com/zhangyilang/ANCRe](https://github.com/zhangyilang/ANCRe)  
 **Area**: Model Compression  
-**Keywords**: Residual Connections, Depth Scaling, Neural Network Optimization, Adaptive Topology, Foundation Model Pre-training
+**Keywords**: Residual Connections, Depth Scaling, Neural Network Optimization, Adaptive Topology, Foundation Model Pre-training  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/](https://en.papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/)  
 
 ## TL;DR
 Addressing the issue where deep layers in scaled foundation models often degrade into underutilized near-identity mappings, this paper theoretically proves that residual shortcut placement causes an exponential gap in convergence rates, and proposes Adaptive Neural Connection Reassignment (ANCRe) to dynamically learn inter-layer skip connections via ingoing normalization with under 1% overhead.

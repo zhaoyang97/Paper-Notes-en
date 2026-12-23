@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 793f8e689d889ce0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/mimo_a_medical_vision_language_model_with_visual_referring_multimodal_input_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/mimo_a_medical_vision_language_model_with_visual_referring_multimodal_input_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIMO: A Medical Vision Language Model with Visual Referring Multimodal Input and Pixel Grounding Multimodal Output
 
 **Conference**: CVPR 2025  
 **arXiv**: [2510.10011](https://arxiv.org/abs/2510.10011)  
 **Code**: [https://github.com/pkusixspace/MIMO](https://github.com/pkusixspace/MIMO)  
 **Area**: Multimodal VLM  
-**Keywords**: Medical Visual Question Answering, Visual Referring, Pixel-level Grounding, Multimodal Input/Output, Medical Image Segmentation
+**Keywords**: Medical Visual Question Answering, Visual Referring, Pixel-level Grounding, Multimodal Input/Output, Medical Image Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/mimo_a_medical_vision_language_model_with_visual_referring_multimodal_input_and_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/mimo_a_medical_vision_language_model_with_visual_referring_multimodal_input_and_/)  
 
 ## TL;DR
 

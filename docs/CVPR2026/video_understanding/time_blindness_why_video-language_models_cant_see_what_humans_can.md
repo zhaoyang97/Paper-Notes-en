@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5359463c6ab327a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time Blindness: Why Video-Language Models Can't See What Humans Can?
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Upadhyay_Time_Blindness_Why_Video-Language_Models_Cant_See_What_Humans_Can_CVPR_2026_paper.html)  
 **Code**: https://timeblindness.github.io/ (Project page containing dataset and generator)  
 **Area**: Video Understanding  
-**Keywords**: Temporal Reasoning, Video-Language Models, Diagnostic Benchmark, Motion Perception, SpookyBench
+**Keywords**: Temporal Reasoning, Video-Language Models, Diagnostic Benchmark, Motion Perception, SpookyBench  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/](https://en.papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/)  
 
 ## TL;DR
 Authors constructed SpookyBench, a synthetic benchmark where information exists "purely in inter-frame temporal dynamics while single frames are total noise." While humans can read text or identify objects with 98% accuracy using motion grouping, 15 state-of-the-art Video-VLMs (including GPT-4o, Gemini 2.5 Pro, and Qwen2.5-VL-72B) all achieved 0% accuracy. This clearly exposes a "time blindness" in current video models—they rely on per-frame spatial features and lack mechanisms for processing pure temporal information.

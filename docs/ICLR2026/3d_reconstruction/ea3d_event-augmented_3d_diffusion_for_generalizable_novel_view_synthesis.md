@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e414b9631b97d37c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # EA3D: Event-Augmented 3D Diffusion for Generalizable Novel View Synthesis
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: e414b9631b97d37c
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Event camera, Novel View Synthesis, Video Diffusion, Generalizable, Cost Volume  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/](https://en.papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/)  
 
 ## TL;DR
 EA3D integrates continuous geometric cues from event cameras with appearance cues from sparse RGB frames into view-dependent 3D features. These are then decoded by a 3D-aware video diffusion model (modified from CogVideoX) to generate temporally consistent novel view videos. This enables generalizable novel view synthesis **without per-scene optimization** under fast camera motion, wide baselines, and cross-scene settings.

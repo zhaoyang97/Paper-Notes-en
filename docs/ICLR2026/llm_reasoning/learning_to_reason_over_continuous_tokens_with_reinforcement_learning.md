@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3a9115e8b70c1c62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason over Continuous Tokens with Reinforcement Learning (HyRea)
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3a9115e8b70c1c62
 **Code**: [https://github.com/zhaoyiran924/HyRea](https://github.com/zhaoyiran924/HyRea)  
 **Area**: LLM Reasoning / Efficient Inference / Latent Reasoning  
 **Keywords**: Hybrid Reasoning, Latent Reasoning, Continuous Token, Chain-of-Thought, GRPO, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/)  
 
 ## TL;DR
 HyRea enables LLMs to **autonomously and dynamically switch between "explicit token reasoning" and "implicit embedding reasoning"** during inference. By replacing low-entropy CoT steps with continuous embeddings through entropy-guided cold-start SFT, and training the model with GRPO reinforcement learning to learn optimal switching timing, it reduces output tokens by approximately 50% in mathematical reasoning while maintaining near-identical accuracy.

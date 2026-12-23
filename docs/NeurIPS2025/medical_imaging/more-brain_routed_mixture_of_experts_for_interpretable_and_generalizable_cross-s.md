@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acf74a290340e772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/more-brain_routed_mixture_of_experts_for_interpretable_and_generalizable_cross-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/more-brain_routed_mixture_of_experts_for_interpretable_and_generalizable_cross-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRE-Brain: Routed Mixture of Experts for Interpretable and Generalizable Cross-Subject fMRI Visual Decoding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15946](https://arxiv.org/abs/2505.15946)  
 **Code**: [GitHub](https://github.com/yuxiangwei0808/MoRE-Brain)  
 **Area**: 3D Vision
-**Keywords**: fMRI visual decoding, mixture of experts, interpretability, cross-subject generalization, diffusion model
+**Keywords**: fMRI visual decoding, mixture of experts, interpretability, cross-subject generalization, diffusion model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/more-brain_routed_mixture_of_experts_for_interpretable_and_generalizable_cross-s/](https://en.papernotes.org/NeurIPS2025/medical_imaging/more-brain_routed_mixture_of_experts_for_interpretable_and_generalizable_cross-s/)  
 
 ## TL;DR
 

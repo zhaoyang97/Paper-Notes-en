@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f012b7bcd6de70d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/robust_neural_rendering_in_the_wild_with_asymmetric_dual_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/robust_neural_rendering_in_the_wild_with_asymmetric_dual_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Neural Rendering in the Wild with Asymmetric Dual 3D Gaussian Splatting
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.03538](https://arxiv.org/abs/2506.03538)  
 **Code**: [GitHub](https://steveli88.github.io/AsymGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3DGS, in-the-wild scene reconstruction, dual-model consistency, transient distractors, EMA proxy
+**Keywords**: 3DGS, in-the-wild scene reconstruction, dual-model consistency, transient distractors, EMA proxy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/robust_neural_rendering_in_the_wild_with_asymmetric_dual_3d_gaussian_splatting/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/robust_neural_rendering_in_the_wild_with_asymmetric_dual_3d_gaussian_splatting/)  
 
 ## TL;DR
 

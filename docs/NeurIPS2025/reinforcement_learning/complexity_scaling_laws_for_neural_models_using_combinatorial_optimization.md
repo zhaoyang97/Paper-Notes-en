@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fe1e7f04bcc5e920
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/complexity_scaling_laws_for_neural_models_using_combinatorial_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/complexity_scaling_laws_for_neural_models_using_combinatorial_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Complexity Scaling Laws for Neural Models using Combinatorial Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.12932](https://arxiv.org/abs/2506.12932)  
 **Code**: [GitHub](https://github.com/lowellw6/complexity-scaling-laws)  
 **Area**: Reinforcement Learning
-**Keywords**: neural scaling laws, combinatorial optimization, TSP, problem complexity, reinforcement learning
+**Keywords**: neural scaling laws, combinatorial optimization, TSP, problem complexity, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/complexity_scaling_laws_for_neural_models_using_combinatorial_optimization/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/complexity_scaling_laws_for_neural_models_using_combinatorial_optimization/)  
 
 ## TL;DR
 

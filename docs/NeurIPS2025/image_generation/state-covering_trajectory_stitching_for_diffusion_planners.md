@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8873c35066da525
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/state-covering_trajectory_stitching_for_diffusion_planners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/state-covering_trajectory_stitching_for_diffusion_planners/) for clean math rendering, diagrams, and cross-venue search.
+
 # State-Covering Trajectory Stitching for Diffusion Planners
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00895](https://arxiv.org/abs/2506.00895)  
 **Code**: [GitHub](https://github.com/leekwoon/scots/)  
 **Area**: Diffusion Models / Trajectory Planning
-**Keywords**: Diffusion planner, trajectory stitching, state coverage, offline reinforcement learning, data augmentation
+**Keywords**: Diffusion planner, trajectory stitching, state coverage, offline reinforcement learning, data augmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/state-covering_trajectory_stitching_for_diffusion_planners/](https://en.papernotes.org/NeurIPS2025/image_generation/state-covering_trajectory_stitching_for_diffusion_planners/)  
 
 ## TL;DR
 

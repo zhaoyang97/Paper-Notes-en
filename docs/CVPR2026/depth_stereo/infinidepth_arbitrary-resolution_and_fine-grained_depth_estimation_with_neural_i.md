@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a2fd44325a9a4a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfiniDepth: Arbitrary-Resolution and Fine-Grained Depth Estimation with Neural Implicit Fields
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_InfiniDepth_Arbitrary-Resolution_and_Fine-Grained_Depth_Estimation_with_Neural_Implicit_Fields_CVPR_2026_paper.html)  
 **Code**: https://github.com/zju3dv/InfiniDepth  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Neural Implicit Fields, Arbitrary Resolution, Fine-Grained Geometry, Novel View Synthesis
+**Keywords**: Monocular Depth Estimation, Neural Implicit Fields, Arbitrary Resolution, Fine-Grained Geometry, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/](https://en.papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/)  
 
 ## TL;DR
 InfiniDepth reformulates depth from "pixel-wise values on a discrete grid" to a "neural implicit field from continuous 2D coordinates to depth." Using a multi-scale local implicit decoder, it queries depth at any $(x,y)$ coordinate, thereby bypassing training resolution limits to directly predict razor-sharp depth maps at arbitrary resolutions. It also introduces a query strategy that allocates sampling budgets based on surface area to improve novel view synthesis (NVS) under large viewpoints.

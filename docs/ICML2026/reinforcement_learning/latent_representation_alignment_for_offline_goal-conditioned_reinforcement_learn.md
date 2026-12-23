@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5e16826fbe7999c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Representation Alignment for Offline Goal-Conditioned Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25740](https://arxiv.org/abs/2605.25740)  
 **Code**: https://github.com/oh-lab/LAVL.git (Available)  
 **Area**: Reinforcement Learning / Offline Goal-Conditioned RL / Representation Learning  
-**Keywords**: Offline GCRL, Value Function Architecture, Latent Representation Alignment, Quasimetric, Hierarchical Policy
+**Keywords**: Offline GCRL, Value Function Architecture, Latent Representation Alignment, Quasimetric, Hierarchical Policy  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/](https://en.papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/)  
 
 ## TL;DR
 By explicitly parameterizing the goal-conditioned value function as the **negative Euclidean distance in an asymmetric latent space** $V(s,g)=-\|\varphi_S(s)-\varphi_G(g)\|_2$, combined with continuity regularization and a HIQL-style hierarchical structure, LAVL achieves SOTA on 20 out of 22 OGBench datasets. It increases the success rate on long-range tasks like giant maze and stitch datasets from nearly zero to over 80%.

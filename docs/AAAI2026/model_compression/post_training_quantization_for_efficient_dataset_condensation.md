@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76e30ca86ebef321
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post Training Quantization for Efficient Dataset Condensation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2603.13346](https://arxiv.org/abs/2603.13346)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Dataset Distillation, Post-Training Quantization, Low-Bit Storage, Image Compression, Patch Quantization
+**Keywords**: Dataset Distillation, Post-Training Quantization, Low-Bit Storage, Image Compression, Patch Quantization  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/](https://en.papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/)  
 
 ## TL;DR
 This work is the first to apply post-training quantization (PTQ) to dataset distillation, proposing a patch-based quantization framework (PAQ + grouping + refinement) that nearly doubles test accuracy of distilled datasets at the extreme 2-bit regime (e.g., DM IPC=1 improves from 26.0% to 54.1%). The framework is plug-and-play and can be applied to various distillation methods.

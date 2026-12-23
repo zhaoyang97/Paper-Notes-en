@@ -17,9 +17,13 @@ date: 2026-05-08
 content_hash: f04f60242a79d9f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIMPLEMIX: Frustratingly Simple Mixing of Off- and On-policy Data in Language Model Preference Learning
 
-**Conference**: ICML 2025
+**Conference**: ICML 2025  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/](https://en.papernotes.org/ICML2025/recommender/simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/)  
 
 **arXiv**: [2505.02363](https://arxiv.org/abs/2505.02363)
 

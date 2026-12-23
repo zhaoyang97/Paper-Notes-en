@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c46b897a2013b0fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/k-prism_a_knowledge-guided_and_prompt_integrated_universal_medical_image_segment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/k-prism_a_knowledge-guided_and_prompt_integrated_universal_medical_image_segment/) for clean math rendering, diagrams, and cross-venue search.
+
 # K-Prism: A Knowledge-Guided and Prompt Integrated Universal Medical Image Segmentation Model
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gvRf95K4im](https://openreview.net/forum?id=gvRf95K4im)  
 **Code**: https://github.com/bangwayne/K-Prism  
 **Area**: Medical Image  
-**Keywords**: Medical image segmentation, Universal segmentation, In-context learning, Interactive segmentation, Mixture-of-Experts
+**Keywords**: Medical image segmentation, Universal segmentation, In-context learning, Interactive segmentation, Mixture-of-Experts  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/k-prism_a_knowledge-guided_and_prompt_integrated_universal_medical_image_segment/](https://en.papernotes.org/ICLR2026/medical_imaging/k-prism_a_knowledge-guided_and_prompt_integrated_universal_medical_image_segment/)  
 
 ## TL;DR
 K-Prism unifies semantic priors, few-shot reference examples, and user interactive feedback into 1-D sparse and 2-D dense prompts, dynamically routed by a Mixture-of-Experts (MoE) decoder. It establishes new benchmarks across 18 medical image datasets for semantic, in-context, and interactive segmentation.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d6bd249f1e83bcc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/nft_bridging_supervised_learning_and_reinforcement_learning_in_math_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/nft_bridging_supervised_learning_and_reinforcement_learning_in_math_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # NFT: Bridging Supervised Learning and Reinforcement Learning in Math Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d6bd249f1e83bcc1
 **Code**: [https://research.nvidia.com/labs/dir/Negative-aware-Fine-Tuning](https://research.nvidia.com/labs/dir/Negative-aware-Fine-Tuning)  
 **Area**: LLM Reasoning / Post-training Algorithms  
 **Keywords**: Mathematical Reasoning, Negative Sample Utilization, Supervised Learning, Reinforcement Learning, GRPO, Implicit Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/nft_bridging_supervised_learning_and_reinforcement_learning_in_math_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/nft_bridging_supervised_learning_and_reinforcement_learning_in_math_reasoning/)  
 
 ## TL;DR
 NFT (Negative-aware Fine-Tuning) demonstrates that supervised learning can achieve "verification-driven" self-improvement. By constructing a negative policy implicitly parameterized by the target positive policy for negative samples, it unifies all self-generated answers (correct and incorrect) into maximum likelihood training. Its performance matches or exceeds GRPO/DAPO, and it is theoretically equivalent to the GRPO gradient under strict on-policy conditions.

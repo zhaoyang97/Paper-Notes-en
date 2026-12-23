@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3573e375958e48b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Correspondence as Video: Test-Time Adaption on SAM2 for Reference Segmentation in the Wild
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.07759](https://arxiv.org/abs/2508.07759)  
 **Code**: [https://github.com/wanghr64/cav-sam](https://github.com/wanghr64/cav-sam)  
 **Area**: Image Segmentation / Few-Shot Segmentation
-**Keywords**: Reference Segmentation, SAM2, Video Object Segmentation, Diffusion-Based Semantic Transition, Test-Time Adaptation
+**Keywords**: Reference Segmentation, SAM2, Video Object Segmentation, Diffusion-Based Semantic Transition, Test-Time Adaptation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/](https://en.papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/)  
 
 ## TL;DR
 

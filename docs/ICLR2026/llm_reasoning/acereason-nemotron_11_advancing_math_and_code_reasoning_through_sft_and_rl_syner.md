@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dee1f6780e7a0724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/acereason-nemotron_11_advancing_math_and_code_reasoning_through_sft_and_rl_syner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/acereason-nemotron_11_advancing_math_and_code_reasoning_through_sft_and_rl_syner/) for clean math rendering, diagrams, and cross-venue search.
+
 # AceReason-Nemotron 1.1: Advancing Math and Code Reasoning through SFT and RL Synergy
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IaEqjWXd1d](https://openreview.net/forum?id=IaEqjWXd1d)  
 **Code**: TBD  
 **Area**: LLM Reasoning  
-**Keywords**: Math and Code Reasoning, SFT-RL Synergy, Curriculum RL, Sampling Temperature, Overlength Filtering
+**Keywords**: Math and Code Reasoning, SFT-RL Synergy, Curriculum RL, Sampling Temperature, Overlength Filtering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/acereason-nemotron_11_advancing_math_and_code_reasoning_through_sft_and_rl_syner/](https://en.papernotes.org/ICLR2026/llm_reasoning/acereason-nemotron_11_advancing_math_and_code_reasoning_through_sft_and_rl_syner/)  
 
 ## TL;DR
 NVIDIA systematically decomposes the synergistic relationship between "Supervised Fine-Tuning (SFT) + Large-scale Reinforcement Learning (RL)" in building reasoning models. By expanding SFT data, tuning RL sampling temperature to target "entropy $\approx 0.3$", and staging response lengths, a 7B model (AceReason-Nemotron-1.1) achieves new SOTA results for math/code reasoning among 7B-scale models (AIME25 64.8, LiveCodeBench v6 52.1).

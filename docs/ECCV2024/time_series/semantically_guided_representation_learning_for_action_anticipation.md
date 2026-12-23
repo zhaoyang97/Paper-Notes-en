@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe2fda009b11c12a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantically Guided Representation Learning For Action Anticipation
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.02309](https://arxiv.org/abs/2407.02309)  
 **Code**: [github.com/ADiko1997/S-GEAR](https://github.com/ADiko1997/S-GEAR)  
 **Area**: Self-Supervised  
-**Keywords**: Action Anticipation, Prototype Learning, Semantically Guided, Vision-Language Prototypes, Geometric Association Transfer
+**Keywords**: Action Anticipation, Prototype Learning, Semantically Guided, Vision-Language Prototypes, Geometric Association Transfer  
+**Web**: [https://en.papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/](https://en.papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/)  
 
 ## TL;DR
 The S-GEAR framework is proposed, which learns visual action prototypes and utilizes the semantic associations of language models to guide the geometric relationships among these prototypes. This enables the model to comprehend the semantic interconnectedness among actions, thereby enhancing action anticipation performance. S-GEAR achieves SOTA or highly competitive results across four benchmarks: Epic-Kitchens 55/100, EGTEA Gaze+, and 50 Salads.

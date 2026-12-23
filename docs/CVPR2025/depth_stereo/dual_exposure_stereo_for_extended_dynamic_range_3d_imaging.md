@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 03f28480d4eb2704
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_for_extended_dynamic_range_3d_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_for_extended_dynamic_range_3d_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Exposure Stereo for Extended Dynamic Range 3D Imaging
+
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_for_extended_dynamic_range_3d_imaging/](https://en.papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_for_extended_dynamic_range_3d_imaging/)  
 
 ## TL;DR
 

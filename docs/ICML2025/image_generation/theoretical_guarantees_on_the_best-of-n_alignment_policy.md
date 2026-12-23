@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5105e99b1663b8fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/theoretical_guarantees_on_the_best-of-n_alignment_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/theoretical_guarantees_on_the_best-of-n_alignment_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretical Guarantees on the Best-of-n Alignment Policy
 
 **Conference**: ICML2025  
 **arXiv**: [2401.01879](https://arxiv.org/abs/2401.01879)  
 **Code**: None (Pure theoretical work)  
 **Area**: Image Generation  
-**Keywords**: best-of-n sampling, KL divergence, alignment policy, inference-time compute, win rate, theoretical guarantee
+**Keywords**: best-of-n sampling, KL divergence, alignment policy, inference-time compute, win rate, theoretical guarantee  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/theoretical_guarantees_on_the_best-of-n_alignment_policy/](https://en.papernotes.org/ICML2025/image_generation/theoretical_guarantees_on_the_best-of-n_alignment_policy/)  
 
 ## TL;DR
 

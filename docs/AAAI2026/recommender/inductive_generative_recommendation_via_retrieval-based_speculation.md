@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c8abb27c1903287
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/inductive_generative_recommendation_via_retrieval-based_speculation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/inductive_generative_recommendation_via_retrieval-based_speculation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inductive Generative Recommendation via Retrieval-based Speculation
 
 **Conference**: AAAI 2026 (Oral)  
 **arXiv**: [2410.02939](https://arxiv.org/abs/2410.02939)  
 **Code**: [GitHub](https://github.com/Jamesding000/SpecGR)  
 **Area**: Recommender Systems  
-**Keywords**: Generative Recommendation, Inductive Recommendation, Speculative Verification, New Item Recommendation, Retrieval Augmentation
+**Keywords**: Generative Recommendation, Inductive Recommendation, Speculative Verification, New Item Recommendation, Retrieval Augmentation  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/inductive_generative_recommendation_via_retrieval-based_speculation/](https://en.papernotes.org/AAAI2026/recommender/inductive_generative_recommendation_via_retrieval-based_speculation/)  
 
 ## TL;DR
 

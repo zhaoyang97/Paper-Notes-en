@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ffc9bf03fa1b270
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/reliable_decision_making_via_calibration_oriented_retrieval_augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/reliable_decision_making_via_calibration_oriented_retrieval_augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.08891](https://arxiv.org/abs/2411.08891)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval
-**Keywords**: RAG, calibration, decision-making, retrieval augmented generation, confidence estimation
+**Keywords**: RAG, calibration, decision-making, retrieval augmented generation, confidence estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/reliable_decision_making_via_calibration_oriented_retrieval_augmented_generation/](https://en.papernotes.org/NeurIPS2025/information_retrieval/reliable_decision_making_via_calibration_oriented_retrieval_augmented_generation/)  
 
 ## TL;DR
 

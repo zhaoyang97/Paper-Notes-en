@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e3fee46cb95ce20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIM: Adaptive Inference of Multi-Modal LLMs via Token Merging and Pruning
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.03248](https://arxiv.org/abs/2412.03248)  
 **Code**: [https://github.com/LaVi-Lab/AIM](https://github.com/LaVi-Lab/AIM)  
 **Area**: Video Understanding
-**Keywords**: Multimodal LLM, adaptive inference, token merging, token pruning, video understanding efficiency
+**Keywords**: Multimodal LLM, adaptive inference, token merging, token pruning, video understanding efficiency  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/](https://en.papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/)  
 
 ## TL;DR
 This paper proposes AIM, a training-free adaptive inference method for multimodal LLMs that achieves a 6.8× FLOPs reduction while maintaining performance, through similarity-based iterative visual token merging before the LLM and progressive PageRank-based token pruning within LLM layers. Under equal compute budgets, AIM even surpasses SOTA on long video understanding (+4.6 MLVU).

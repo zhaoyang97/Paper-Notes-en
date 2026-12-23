@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4194efd366dd1df1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/open_object-wise_position_embedding_for_multi-view_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/open_object-wise_position_embedding_for_multi-view_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPEN: Object-wise Position Embedding for Multi-view 3D Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10753](https://arxiv.org/abs/2407.10753)  
 **Code**: [https://github.com/AlmoonYsl/OPEN](https://github.com/AlmoonYsl/OPEN)  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-view 3D Detection, Depth Estimation, Position Embedding, DETR, nuScenes
+**Keywords**: Multi-view 3D Detection, Depth Estimation, Position Embedding, DETR, nuScenes  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/open_object-wise_position_embedding_for_multi-view_3d_object_detection/](https://en.papernotes.org/ECCV2024/autonomous_driving/open_object-wise_position_embedding_for_multi-view_3d_object_detection/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 42a36265044c1950
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Entity Correlations: Disentangling Event Causal Puzzles in Temporal Knowledge Graphs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 42a36265044c1950
 **Code**: To be confirmed  
 **Area**: Temporal Knowledge Graph / Graph Representation Learning / Causal Disentanglement  
 **Keywords**: Temporal Knowledge Graph, Event Prediction, Causal Disentanglement, Instrumental Variable, Structural Causal Model  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/](https://en.papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/)  
 
 ## TL;DR
 This paper proposes HEDRA, the first representation learning framework for heterogeneous causal disentanglement at the **event level** in Temporal Knowledge Graphs (TKGs). By using three modules—counterfactual detection, instrumental variable guidance, and evolutionary orthogonality—it sequentially strips away non-causal and pseudo-causal relations while separating dynamic and static causality, achieving SOTA on five real-world datasets.

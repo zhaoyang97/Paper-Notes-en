@@ -13,12 +13,16 @@ tags:
   - "architecture scaling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth-Recurrent Attention Mixtures: Giving Latent Reasoning the Attention it Deserves
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.21582](https://arxiv.org/abs/2601.21582)  
 **Area**: Reasoning  
-**Keywords**: depth recurrence; latent reasoning; depth attention; mixture of experts; architecture scaling
+**Keywords**: depth recurrence; latent reasoning; depth attention; mixture of experts; architecture scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/)  
 
 ## TL;DR
 To tackle both the layer-size and hidden-size bottlenecks in depth-recurrent architectures, this paper proposes Dreamer, a modular single-layer framework that orthogonalizes sequence, depth, and expert attention, delivering 2–8× data efficiency gains under strictly matched FLOPs, parameters, and memory.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 678f4434bb86c51d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # TCC-Det: Temporarily Consistent Cues for Weakly-Supervised 3D Detection
 
 **Conference**: ECCV 2024  
 **Paper Link**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3732_ECCV_2024_paper.php)  
 **Code**: [GitHub](https://github.com/jskvrna/TCC-Det)  
 **Area**: Autonomous Driving  
-**Keywords**: Weakly-Supervised 3D Detection, Pseudo-label Generation, Temporal Consistency, Point Cloud Object Detection, LiDAR
+**Keywords**: Weakly-Supervised 3D Detection, Pseudo-label Generation, Temporal Consistency, Point Cloud Object Detection, LiDAR  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/](https://en.papernotes.org/ECCV2024/autonomous_driving/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/)  
 
 ## TL;DR
 

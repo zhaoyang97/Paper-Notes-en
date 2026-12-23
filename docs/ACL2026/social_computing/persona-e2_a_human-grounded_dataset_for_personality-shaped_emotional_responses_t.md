@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60e09e4563571541
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Persona-E2: A Human-Grounded Dataset for Personality-Shaped Emotional Responses to Textual Events
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.09162](https://arxiv.org/abs/2604.09162)  
 **Code**: [HuggingFace](https://huggingface.co/datasets/CRIS-Yang/Persona-E2-Dataset)  
 **Area**: Social Computing / Affective Computing  
-**Keywords**: Personality Modeling, Affective Evaluation, Reader Perspective, MBTI, Big Five
+**Keywords**: Personality Modeling, Affective Evaluation, Reader Perspective, MBTI, Big Five  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/](https://en.papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/)  
 
 ## TL;DR
 The authors constructed Persona-E2, the first large-scale dataset linking personality traits (MBTI + Big Five) with reader emotional responses. It contains 112,000 annotations from 3,111 events $\times$ 36 annotators, revealing "personality illusion" in LLMs during simulated emotional responses and demonstrating that Big Five traits mitigate this issue more effectively than MBTI.

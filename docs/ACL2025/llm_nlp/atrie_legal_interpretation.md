@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3aed7dfb6eef4deb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/atrie_legal_interpretation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/atrie_legal_interpretation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATRIE: Automating Legal Interpretation with LLMs: Retrieval, Generation, and Evaluation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 3aed7dfb6eef4deb
 **Code**: [GitHub](https://github.com/lkc233/ATRIE)  
 **Area**: Legal NLP / Retrieval-Augmented Generation  
 **Keywords**: Legal Interpretation, RAG, Legal Concept Entailment, Doctrinal Legal Research, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/atrie_legal_interpretation/](https://en.papernotes.org/ACL2025/llm_nlp/atrie_legal_interpretation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ tags:
 - Distortion-Free Constraint
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArcMark: Distortion-Free Multi-Byte LLM Watermark via Optimal Transport
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.07235](https://arxiv.org/abs/2602.07235)  
 **OpenReview**: [https://openreview.net/forum?id=FoM8DBv8MZ](https://openreview.net/forum?id=FoM8DBv8MZ)  
 **Area**: Safety  
-**Keywords**: Large Language Model Watermark, Multi-Byte Embedding, Optimal Transport, Channel Coding, Distortion-Free Constraint
+**Keywords**: Large Language Model Watermark, Multi-Byte Embedding, Optimal Transport, Channel Coding, Distortion-Free Constraint  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/](https://en.papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/)  
 
 ## TL;DR
 By casting distortion-free LLM watermarking as channel coding with shared side information, ArcMark combines random linear codes on the unit circle with optimal transport to embed multi-byte payloads within hundreds of tokens while achieving theoretical channel capacity.

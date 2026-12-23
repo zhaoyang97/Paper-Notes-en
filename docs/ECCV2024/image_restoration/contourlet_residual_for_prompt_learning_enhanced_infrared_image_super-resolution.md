@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: afb21a51dd2d3997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contourlet Residual for Prompt Learning Enhanced Infrared Image Super-Resolution
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/hey-it-s-me/CoRPLE](https://github.com/hey-it-s-me/CoRPLE)  
 **Area**: Image Super-Resolution / Infrared Image Enhancement  
-**Keywords**: Infrared Image Super-Resolution, Contourlet Transform, Prompt Learning, Multi-scale Multi-directional Decomposition, Vision-Language Models
+**Keywords**: Infrared Image Super-Resolution, Contourlet Transform, Prompt Learning, Multi-scale Multi-directional Decomposition, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/](https://en.papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/)  
 
 ## TL;DR
 

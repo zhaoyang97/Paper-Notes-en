@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8fc923ff072923d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any Large Language Model Can Be a Reliable Judge: Debiasing with a Reasoning-based Bias Detector
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17100](https://arxiv.org/abs/2505.17100)  
 **Code**: [GitHub](https://github.com/Joyyang158/Reasoning-Bias-Detector)  
 **Area**: Social Computing
-**Keywords**: LLM-as-judge, bias detection, reasoning-based debiasing, self-correction, evaluation reliability
+**Keywords**: LLM-as-judge, bias detection, reasoning-based debiasing, self-correction, evaluation reliability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/](https://en.papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/)  
 
 ## TL;DR
 This paper proposes the Reasoning-based Bias Detector (RBD), a plug-and-play debiasing module for LLM judges. By externally detecting four types of evaluation bias (verbosity, position, bandwagon, and sentiment), RBD generates structured feedback with reasoning chains to guide judges toward self-correction. RBD-8B achieves an average accuracy improvement of 18.5% and consistency improvement of 10.9% across 8 LLM judges.

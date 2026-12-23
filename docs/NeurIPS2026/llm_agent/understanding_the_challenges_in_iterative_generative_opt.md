@@ -13,13 +13,17 @@ tags:
   - "experience batching"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Challenges in Iterative Generative Optimization with LLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.23994](https://arxiv.org/abs/2603.23994)  
 **Code**: [https://github.com/ameliakuang/LLM-Game-Playing-Agents](https://github.com/ameliakuang/LLM-Game-Playing-Agents)  
 **Area**: LLM Agent  
-**Keywords**: LLM generative optimization, learning loop, starting artifact, credit horizon, experience batching
+**Keywords**: LLM generative optimization, learning loop, starting artifact, credit horizon, experience batching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/](https://en.papernotes.org/NeurIPS2026/llm_agent/understanding_the_challenges_in_iterative_generative_opt/)  
 
 ## TL;DR
 Systematically analyzes the fragility of LLM-based iterative generative optimization across code, workflows, and prompts, formalizing how three hidden design choices—starting artifacts, credit horizon, and experience batching—determine optimization outcomes, and provides practical guidelines.

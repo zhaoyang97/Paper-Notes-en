@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a98a360ef85e7c4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/ofmu_optimization-driven_framework_for_machine_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/ofmu_optimization-driven_framework_for_machine_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # OFMU: Optimization-Driven Framework for Machine Unlearning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22483](https://arxiv.org/abs/2509.22483)  
 **Code**: None  
 **Area**: AI Safety / Machine Unlearning  
-**Keywords**: Machine Unlearning, Bi-level Optimization, Gradient Decorrelation, Forget-Retain Trade-off, LLM Privacy
+**Keywords**: Machine Unlearning, Bi-level Optimization, Gradient Decorrelation, Forget-Retain Trade-off, LLM Privacy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/ofmu_optimization-driven_framework_for_machine_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/ofmu_optimization-driven_framework_for_machine_unlearning/)  
 
 ## TL;DR
 Machine unlearning is modeled as a bi-level optimization problem: the inner layer maximizes forget loss while employing gradient decorrelation to prevent retention set damage, and the outer layer minimizes retain loss with a penalty term to enforce inner-layer stationarity. On the TOFU benchmark, it simultaneously achieves high forget quality and model utility, surpassing existing GA/GradDiff/NPO/RMU methods in balancing trade-offs.

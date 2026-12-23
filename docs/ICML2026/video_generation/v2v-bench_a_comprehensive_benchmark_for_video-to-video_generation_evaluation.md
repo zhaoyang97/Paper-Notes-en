@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 871839bd56576a86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # V2V-Bench: A Comprehensive Benchmark for Video-to-Video Generation Evaluation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 871839bd56576a86
 **Code**: To be confirmed  
 **Area**: Video Generation / Evaluation Benchmarks  
 **Keywords**: Video-to-Video Generation, Evaluation Benchmarks, Frame-level Correspondence, Temporal Consistency, Edit Faithfulness  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/](https://en.papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/)  
 
 ## TL;DR
 Addressing the core challenge in Video-to-Video (V2V) editing—following instructions while maintaining frame-level alignment with the source video—which existing T2V/I2V metrics fail to capture, this paper proposes V2V-Bench. It introduces a benchmark with 11 decoupled dimensions across 5 categories (6 of which are V2V-exclusive) and uses a four-stage pipeline that first checks compliance before detailed evaluation. It achieves a Spearman correlation of 0.905 with human judgment across 6 core V2V dimensions.

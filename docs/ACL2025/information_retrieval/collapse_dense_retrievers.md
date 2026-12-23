@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cfaa5bbd5f0a2454
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/collapse_dense_retrievers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/collapse_dense_retrievers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collapse of Dense Retrievers: Short, Early, and Literal Biases Outranking Factual Evidence
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.05037](https://arxiv.org/abs/2503.05037)  
 **Area**: Information Retrieval / NLP  
 **Keywords**: Dense Retrievers, Retrieval Biases, RAG Robustness, Adversarial Attacks, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/collapse_dense_retrievers/](https://en.papernotes.org/ACL2025/information_retrieval/collapse_dense_retrievers/)  
 
 ## TL;DR
 

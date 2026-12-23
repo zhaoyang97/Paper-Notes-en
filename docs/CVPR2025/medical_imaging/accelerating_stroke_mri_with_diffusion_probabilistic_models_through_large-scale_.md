@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e768dc943b4c0079
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/accelerating_stroke_mri_with_diffusion_probabilistic_models_through_large-scale_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/accelerating_stroke_mri_with_diffusion_probabilistic_models_through_large-scale_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Stroke MRI with Diffusion Probabilistic Models through Large-Scale Pre-training and Target-Specific Fine-Tuning
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13007](https://arxiv.org/abs/2603.13007)  
 **Code**: Not publicly available  
 **Area**: Medical Imaging  
-**Keywords**: Diffusion Probabilistic Models, MRI Reconstruction, Foundation Models, Stroke MRI, Fine-tuning
+**Keywords**: Diffusion Probabilistic Models, MRI Reconstruction, Foundation Models, Stroke MRI, Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/accelerating_stroke_mri_with_diffusion_probabilistic_models_through_large-scale_/](https://en.papernotes.org/CVPR2025/medical_imaging/accelerating_stroke_mri_with_diffusion_probabilistic_models_through_large-scale_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6823ac890198fbd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/) for clean math rendering, diagrams, and cross-venue search.
+
 # RetouchIQ: MLLM Agents for Instruction-Based Image Retouching with Generalist Reward
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_RetouchIQ_MLLM_Agents_for_Instruction_Based_Image_Retouching_with_Generalist_Reward_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Agent / Multimodal VLM / Image Retouching  
-**Keywords**: MLLM agent, Image Retouching, Reinforcement Learning, Generalist Reward Model, Lightroom
+**Keywords**: MLLM agent, Image Retouching, Reinforcement Learning, Generalist Reward Model, Lightroom  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/](https://en.papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/)  
 
 ## TL;DR
 Addressing the challenges that "creative retouching is inherently subjective" and "rule-based rewards from single reference images are unreliable," this paper proposes RetouchIQ. The framework enables an MLLM agent to translate natural language instructions into executable Lightroom parameters. It utilizes a Generalist Reward Model (GRM) that "generates case-by-case evaluation metrics and then assigns scores," combined with Policy-Guided Reward Training (PGRT) for RL. Experimental results on the self-built RetouchEval and the MIT-Adobe5K dataset demonstrate superior semantic consistency and perceptual quality compared to MLLM and Diffusion baselines.

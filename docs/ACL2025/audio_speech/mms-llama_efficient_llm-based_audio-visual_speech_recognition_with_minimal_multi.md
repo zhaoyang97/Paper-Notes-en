@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e511c98cffab6ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMS-LLaMA: Efficient LLM-based Audio-Visual Speech Recognition with Minimal Multimodal Speech Tokens
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.11315](https://arxiv.org/abs/2503.11315)  
 **Code**: [https://github.com/JeongHun0716/MMS-LLaMA](https://github.com/JeongHun0716/MMS-LLaMA)  
 **Area**: Speech  
-**Keywords**: Audio-Visual Speech Recognition, LLM-based Speech Recognition, Token Compression, Q-Former, Speech Rate Prediction
+**Keywords**: Audio-Visual Speech Recognition, LLM-based Speech Recognition, Token Compression, Q-Former, Speech Rate Prediction  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/](https://en.papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/)  
 
 ## TL;DR
 

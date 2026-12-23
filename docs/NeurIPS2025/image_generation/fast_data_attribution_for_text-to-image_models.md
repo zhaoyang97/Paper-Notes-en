@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 820b638d01dd0628
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/fast_data_attribution_for_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/fast_data_attribution_for_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Data Attribution for Text-to-Image Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10721](https://arxiv.org/abs/2511.10721)  
 **Code**: [https://peterwang512.github.io/FastGDA](https://peterwang512.github.io/FastGDA)  
 **Area**: Image Generation
-**Keywords**: Data Attribution, Text-to-Image Models, Learning-to-Rank, Feature Distillation, Efficient Retrieval
+**Keywords**: Data Attribution, Text-to-Image Models, Learning-to-Rank, Feature Distillation, Efficient Retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/fast_data_attribution_for_text-to-image_models/](https://en.papernotes.org/NeurIPS2025/image_generation/fast_data_attribution_for_text-to-image_models/)  
 
 ## TL;DR
 

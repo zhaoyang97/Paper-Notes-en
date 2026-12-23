@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33021f23292fcf1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Answer Leakage Robustness of LLM Tutors against Adversarial Student Attacks
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18660](https://arxiv.org/abs/2604.18660)  
 **Code**: Provided in the paper (this link)  
 **Area**: LLM Alignment / Education / Robustness Evaluation  
-**Keywords**: LLM tutor, answer leakage, adversarial student, multi-turn jailbreak, educational safety
+**Keywords**: LLM tutor, answer leakage, adversarial student, multi-turn jailbreak, educational safety  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/](https://en.papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/)  
 
 ## TL;DR
 This paper systematically evaluates the answer leakage robustness of LLM tutors in scenarios where "students attempt to deceive the tutor into providing answers." It defines 6 categories of adversarial/persuasive techniques, compares 4 types of adversarial student agents (Base, Reasoning-enhanced, Multi-agent, SFT-tuned), and verifies that two simple defenses (Reasoning-first and Multi-agent tutor) can compress the leakage rate from 70–85% to $< 10\%$ across most models.

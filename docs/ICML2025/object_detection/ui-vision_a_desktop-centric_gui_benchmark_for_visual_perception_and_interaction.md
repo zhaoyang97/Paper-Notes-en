@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 23bc88d08e7bcf8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/ui-vision_a_desktop-centric_gui_benchmark_for_visual_perception_and_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/ui-vision_a_desktop-centric_gui_benchmark_for_visual_perception_and_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # UI-Vision: A Desktop-centric GUI Benchmark for Visual Perception and Interaction
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: 23bc88d08e7bcf8d
 **Code**: Open source (MIT License)  
 **Area**: Object Detection  
 **Keywords**: GUI benchmark, desktop agent, element grounding, layout grounding, action prediction  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/ui-vision_a_desktop-centric_gui_benchmark_for_visual_perception_and_interaction/](https://en.papernotes.org/ICML2025/object_detection/ui-vision_a_desktop-centric_gui_benchmark_for_visual_perception_and_interaction/)  
 
 ## TL;DR
 

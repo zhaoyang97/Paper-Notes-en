@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de668a8404c00626
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowDIS: Language-Guided Dichotomous Image Segmentation with Flow Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.05077](https://arxiv.org/abs/2605.05077)  
 **Code**: https://github.com/Picsart-AI-Research/FlowDIS (Available)  
 **Area**: Image Segmentation / Flow Matching Generation / Language Guidance  
-**Keywords**: Dichotomous Image Segmentation (DIS), Flow Matching, Language-controllable, Instance Pairing, Deterministic Generation
+**Keywords**: Dichotomous Image Segmentation (DIS), Flow Matching, Language-controllable, Instance Pairing, Deterministic Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/](https://en.papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/)  
 
 ## TL;DR
 FlowDIS reformulates high-precision Dichotomous Image Segmentation (DIS) as a **flow matching** problem—directly learning a time-dependent velocity field to transport the "image distribution" to the "mask distribution," replacing the stochastic denoising process of diffusion models with a deterministic ODE. Combined with the PAIP instance-pairing training strategy to enhance language controllability, it achieves new SOTA results on all DIS5K test sets. With only 1-step inference, it achieves a approximately 5.5% higher $F_\beta^\omega$ and 43% lower MAE on DIS-TE compared to the runner-up LawDIS.

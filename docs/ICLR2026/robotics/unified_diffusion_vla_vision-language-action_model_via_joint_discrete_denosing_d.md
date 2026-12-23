@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac57a3de0ceaba8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Diffusion VLA: Vision-Language-Action Model via Joint Discrete Denoising Diffusion Process
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UvQOcw2oCD](https://openreview.net/forum?id=UvQOcw2oCD)  
 **Code**: Yes (Project page, provided as a link in the paper)  
 **Area**: Robotics / Embodied AI / Vision-Language-Action Models / Discrete Diffusion  
-**Keywords**: VLA, Unified Discrete Diffusion, Joint Denoising, Future Frame Prediction, Mixed Attention
+**Keywords**: VLA, Unified Discrete Diffusion, Joint Denoising, Future Frame Prediction, Mixed Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/](https://en.papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/)  
 
 ## TL;DR
 UD-VLA integrates "visual instruction understanding → future scene generation → action inference" into a **single joint discrete denoising trajectory** (JD3P). This allows action tokens to iteratively refine themselves by "attending to" increasingly clear future image tokens during each denoising step. It achieves SOTA performance on CALVIN, LIBERO, and SimplerEnv while reaching an inference speed 4x faster than autoregressive methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9960568266bf52f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-the-wild Audio Spatialization with Flexible Text-guided Localization
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00927](https://arxiv.org/abs/2506.00927)  
 **Code**: [GitHub](https://github.com/Alice01010101/TASU)  
 **Area**: Audio & Speech  
-**Keywords**: audio spatialization, binaural audio, text-guided, latent diffusion, spatial reasoning
+**Keywords**: audio spatialization, binaural audio, text-guided, latent diffusion, spatial reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/](https://en.papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/)  
 
 ## TL;DR
 This paper proposes the TAS (Text-guided Audio Spatialization) framework, which utilizes flexible text prompts (e.g., 3D spatial location descriptions or relative positions between sound sources) to guide a latent diffusion model in converting monaural audio into binaural audio. A SpatialTAS dataset containing 376K samples is constructed. This method outperforms existing approaches on both simulated and real-recorded data, and a spatial semantic consistency evaluation model is developed based on Llama-3.1-8B.

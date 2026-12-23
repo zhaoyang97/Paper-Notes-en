@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 542e7402d96ab49e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/enhancing_llm_training_via_spectral_clipping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/enhancing_llm_training_via_spectral_clipping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing LLM Training via Spectral Clipping
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.14315](https://arxiv.org/abs/2603.14315)  
 **Code**: https://github.com/mlolab/llm-spectral-clipping (Available)  
 **Area**: LLM Efficiency / Optimizers / Spectral Methods  
-**Keywords**: Spectral Clipping, Frank-Wolfe, Newton-Schulz, LLM Pre-training, AdamW
+**Keywords**: Spectral Clipping, Frank-Wolfe, Newton-Schulz, LLM Pre-training, AdamW  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/enhancing_llm_training_via_spectral_clipping/](https://en.papernotes.org/ICML2026/optimization/enhancing_llm_training_via_spectral_clipping/)  
 
 ## TL;DR
 This paper proposes SPECTRA: an optimizer-agnostic wrapper that applies **post-spectral clipping** to the update matrix and optional **pre-spectral clipping** to the original gradients. Theoretically equivalent to the composite Frank-Wolfe algorithm with weight regularization, it consistently reduces validation loss for AdamW / Signum / Mars / AdEMAMix in 124M–1.5B LLM pre-training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00f2f61864e2d729
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/gift_global_irreplaceability_frame_targeting_for_efficient_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/gift_global_irreplaceability_frame_targeting_for_efficient_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIFT: Global Irreplaceability Frame Targeting for Efficient Video Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_GIFT_Global_Irreplaceability_Frame_Targeting_for_Efficient_Video_Understanding_CVPR_2026_paper.html)  
 **Code**: None (Repository not publicly released)  
 **Area**: Video Understanding / Video Large Language Model Efficiency  
-**Keywords**: Keyframe Selection, Video VLM, Training-free, Global Irreplaceability, Long Video Understanding
+**Keywords**: Keyframe Selection, Video VLM, Training-free, Global Irreplaceability, Long Video Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/gift_global_irreplaceability_frame_targeting_for_efficient_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/gift_global_irreplaceability_frame_targeting_for_efficient_video_understanding/)  
 
 ## TL;DR
 GIFT is a training-free keyframe selection framework that reformulates the problem of "which frames to feed into a Video VLM" from a greedy frame-by-frame addition to a global evaluation of each frame's "irreplaceability" (high relevance $\times$ visual isolation among more relevant frames). Utilizing "Budget-Aware Refinement," it gradually recovers temporal context as the frame budget increases, achieving a maximum average improvement of 12.5% over uniform sampling on LLaVA-Video-7B.

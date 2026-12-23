@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0278a622465500f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-Guided Video Masked Autoencoder
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.00759](https://arxiv.org/abs/2408.00759)  
 **Code**: Not mentioned  
 **Area**: Video Understanding / Self-Supervised Learning  
-**Keywords**: video MAE, text-guided masking, contrastive learning, self-supervised pretraining, action recognition
+**Keywords**: video MAE, text-guided masking, contrastive learning, self-supervised pretraining, action recognition  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/](https://en.papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/)  
 
 ## TL;DR
 A text-guided masking (TGM) strategy is proposed to mask salient video regions by utilizing natural language descriptions instead of motion priors, unifying MAE with video-text contrastive learning to achieve state-of-the-art relative performance on five action recognition datasets and one egocentric dataset.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1debccacea55f07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Devil is in the Details: Enhancing Video Virtual Try-On via Keyframe-Driven Details Injection
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.20340](https://arxiv.org/abs/2512.20340)  
 **Code**: [ViT-HD Dataset](https://huggingface.co/datasets/zijiyingcai/ViT-HD)  
 **Area**: Video Generation  
-**Keywords**: video virtual try-on, diffusion transformer, keyframe injection, garment fidelity, background integrity
+**Keywords**: video virtual try-on, diffusion transformer, keyframe injection, garment fidelity, background integrity  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/](https://en.papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/)  
 
 ## TL;DR
 

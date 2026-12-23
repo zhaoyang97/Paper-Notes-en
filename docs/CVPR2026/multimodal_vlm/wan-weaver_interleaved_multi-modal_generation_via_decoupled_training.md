@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edd12f7438236760
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/wan-weaver_interleaved_multi-modal_generation_via_decoupled_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/wan-weaver_interleaved_multi-modal_generation_via_decoupled_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wan-Weaver: Interleaved Multi-modal Generation via Decoupled Training
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25706](https://arxiv.org/abs/2603.25706)  
 **Code**: [https://doubiiu.github.io/projects/WanWeaver](https://doubiiu.github.io/projects/WanWeaver)  
 **Area**: Multi-modal VLM  
-**Keywords**: Interleaved multi-modal generation, decoupled training, textual-proxy data, visual consistency, planning-visualization
+**Keywords**: Interleaved multi-modal generation, decoupled training, textual-proxy data, visual consistency, planning-visualization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/wan-weaver_interleaved_multi-modal_generation_via_decoupled_training/](https://en.papernotes.org/CVPR2026/multimodal_vlm/wan-weaver_interleaved_multi-modal_generation_via_decoupled_training/)  
 
 ## TL;DR
 

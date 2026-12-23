@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6372ef8417d9ba80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Generalization of SFT: A Reinforcement Learning Perspective with Reward Rectification
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.05629](https://arxiv.org/abs/2508.05629)  
 **Code**: [GitHub](https://github.com/yongliang-wu/DFT)  
 **Area**: Reinforcement Learning  
-**Keywords**: SFT Generalization, Policy Gradient, Inverse Probability Weighting, Dynamic Fine-Tuning, Reward Rectification
+**Keywords**: SFT Generalization, Policy Gradient, Inverse Probability Weighting, Dynamic Fine-Tuning, Reward Rectification  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re/](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re/)  
 
 ## TL;DR
 This work mathematically proves from an RL policy gradient perspective that the SFT gradient implicitly encodes a pathological reward structure of inverse probability weighting ($1/\pi_\theta$). This causes excessively large gradients for low-probability tokens, which limits generalization. The authors propose DFT (Dynamic Fine-Tuning), which eliminates this weighting via a one-line code modification (multiplying CE loss by the token probability: $-p\log p$). DFT significantly outperforms SFT in mathematical reasoning, code generation, and multimodal tasks, and even surpasses GRPO/PPO in offline RL settings.

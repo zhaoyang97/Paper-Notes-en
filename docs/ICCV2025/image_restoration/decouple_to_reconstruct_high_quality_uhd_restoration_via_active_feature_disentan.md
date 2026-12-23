@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 430ae9884a689b4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/decouple_to_reconstruct_high_quality_uhd_restoration_via_active_feature_disentan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/decouple_to_reconstruct_high_quality_uhd_restoration_via_active_feature_disentan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decouple to Reconstruct: High Quality UHD Restoration via Active Feature Disentanglement and Reversible Fusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12764](https://arxiv.org/abs/2503.12764)  
 **Code**: N/A  
 **Area**: Image Restoration / Ultra-High-Definition Image Processing
-**Keywords**: UHD image restoration, VAE, feature disentanglement, invertible networks, complex-domain fusion
+**Keywords**: UHD image restoration, VAE, feature disentanglement, invertible networks, complex-domain fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/decouple_to_reconstruct_high_quality_uhd_restoration_via_active_feature_disentan/](https://en.papernotes.org/ICCV2025/image_restoration/decouple_to_reconstruct_high_quality_uhd_restoration_via_active_feature_disentan/)  
 
 ## TL;DR
 

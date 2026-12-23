@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 5b6c3d9a1f2e4b8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReLoop: Structured Modeling and Behavioral Verification for Reliable LLM-Based Optimization
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 5b6c3d9a1f2e4b8a
 **OpenReview**: [https://openreview.net/forum?id=L82BI6w4zr](https://openreview.net/forum?id=L82BI6w4zr)  
 **Code**: [https://github.com/junbolian/ReLoop](https://github.com/junbolian/ReLoop)  
 **Area**: LLM (Other)  
-**Keywords**: LLM code generation, operations research modeling, behavioral verification, perturbation sensitivity, silent failures
+**Keywords**: LLM code generation, operations research modeling, behavioral verification, perturbation sensitivity, silent failures  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/](https://en.papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/)  
 
 ## TL;DR
 ReLoop integrates four-stage structured generation with solver-based parameter perturbation testing to detect and repair semantic "silent failures" in LLM-generated optimization formulations without requiring ground truth.

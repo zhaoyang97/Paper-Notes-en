@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3155641d7f1113b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/diffusion-based_3d_hand_motion_recovery_with_intuitive_physics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/diffusion-based_3d_hand_motion_recovery_with_intuitive_physics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-based 3D Hand Motion Recovery with Intuitive Physics
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01835](https://arxiv.org/abs/2508.01835)  
 **Code**: None  
 **Area**: 3D Hand Reconstruction / Motion Recovery
-**Keywords**: Diffusion Models, 3D Hand Reconstruction, Motion Refinement, Intuitive Physics, Hand-Object Interaction
+**Keywords**: Diffusion Models, 3D Hand Reconstruction, Motion Refinement, Intuitive Physics, Hand-Object Interaction  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/diffusion-based_3d_hand_motion_recovery_with_intuitive_physics/](https://en.papernotes.org/ICCV2025/image_generation/diffusion-based_3d_hand_motion_recovery_with_intuitive_physics/)  
 
 ## TL;DR
 

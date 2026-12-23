@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e34c95846f6ee60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Nets with Subsampling Layers Unwittingly Discard Useful Activations at Test-Time
 
 **Conference**: ECCV 2024  
 **arXiv**: [2410.01083](https://arxiv.org/abs/2410.01083)  
 **Code**: [https://github.com/ca-joe-yang/discard-in-subsampling](https://github.com/ca-joe-yang/discard-in-subsampling)  
 **Area**: Image Segmentation / Image Classification  
-**Keywords**: Test-Time Augmentation, Subsampling Layers, Activation Map Search, Attention Aggregation, Semantic Segmentation
+**Keywords**: Test-Time Augmentation, Subsampling Layers, Activation Map Search, Attention Aggregation, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/](https://en.papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a003e8a1f3a0784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReFrame: Layer Caching for Accelerated Inference in Real-Time Rendering
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.13814](https://arxiv.org/abs/2506.13814)  
 **Code**: [https://ubc-aamodt-group.github.io/reframe-layer-caching/](https://ubc-aamodt-group.github.io/reframe-layer-caching/)  
 **Area**: Image Generation  
-**Keywords**: Layer Caching, Real-Time Rendering, U-Net, Temporal Consistency, Inference Acceleration
+**Keywords**: Layer Caching, Real-Time Rendering, U-Net, Temporal Consistency, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/](https://en.papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/)  
 
 ## TL;DR
 Extends the intermediate layer caching technique (DeepCache) from diffusion models to U-Net/U-Net++ networks in real-time rendering pipelines, achieving an average of 1.4× inference speedup with negligible image quality degradation through a frame-difference adaptive caching strategy.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4e60ed38f730872e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Squeezed Attention: Accelerating Long Context Length LLM Inference
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 4e60ed38f730872e
 **Code**: [GitHub](https://github.com/SqueezeAILab/SqueezedAttention)  
 **Area**: LLM Efficiency  
 **Keywords**: Long Context Inference, Attention Acceleration, KV Cache Compression, K-means Clustering, Sparse Attention  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/](https://en.papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/)  
 
 ## TL;DR
 

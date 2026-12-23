@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20519f22018411f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/flexrag_a_flexible_and_comprehensive_framework_for_retrieval-augmented_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/flexrag_a_flexible_and_comprehensive_framework_for_retrieval-augmented_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexRAG: A Flexible and Comprehensive Framework for Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.12494](https://arxiv.org/abs/2506.12494)  
 **Code**: [ictnlp/FlexRAG](https://github.com/ictnlp/FlexRAG)  
 **Area**: NLP / RAG Framework  
-**Keywords**: Retrieval-Augmented Generation, RAG Framework, Dense Retrieval, Web Retrieval, Multimodal RAG
+**Keywords**: Retrieval-Augmented Generation, RAG Framework, Dense Retrieval, Web Retrieval, Multimodal RAG  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/flexrag_a_flexible_and_comprehensive_framework_for_retrieval-augmented_generatio/](https://en.papernotes.org/ACL2025/information_retrieval/flexrag_a_flexible_and_comprehensive_framework_for_retrieval-augmented_generatio/)  
 
 ## TL;DR
 

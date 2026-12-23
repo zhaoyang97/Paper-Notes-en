@@ -9,9 +9,14 @@ tags:
 date: 2026-05-08
 content_hash: 4388fefd55cf793d
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/intuitive_fine_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/intuitive_fine_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intuitive Fine-Tuning: Towards Simplifying Alignment into a Single Process
 
-**Paper**: [ACL Anthology](https://aclanthology.org/2025.acl-long.6/)
+**Paper**: [ACL Anthology](https://aclanthology.org/2025.acl-long.6/)  
+**Web**: [https://en.papernotes.org/ACL2025/others/intuitive_fine_tuning/](https://en.papernotes.org/ACL2025/others/intuitive_fine_tuning/)  
 
 | Conference | Area | Keywords |
 |------|------|--------|

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d14cb21ef34957b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # π-Flow: Policy-Based Few-Step Generation via Imitation Distillation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.14974](https://arxiv.org/abs/2510.14974)  
 **Code**: Available (see paper Comments)  
 **Area**: Image Generation / Diffusion Model Distillation  
-**Keywords**: Flow matching model distillation, few-step generation, policy learning, imitation distillation, DiT
+**Keywords**: Flow matching model distillation, few-step generation, policy learning, imitation distillation, DiT  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/](https://en.papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/)  
 
 ## TL;DR
 

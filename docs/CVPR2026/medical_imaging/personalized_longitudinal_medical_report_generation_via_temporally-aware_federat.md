@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a77b474dae7f5ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized Longitudinal Medical Report Generation via Temporally-Aware Federated Adaptation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Personalized_Longitudinal_Medical_Report_Generation_via_Temporally-Aware_Federated_Adaptation_CVPR_2026_paper.html)  
 **Code**: https://github.com/zhuhe98/FedTAR-MedicalReport-Generation  
 **Area**: Medical Imaging / Federated Learning  
-**Keywords**: Longitudinal Medical Report Generation, Federated Learning, Temporal Drift, Personalized LoRA, Meta-Learning Aggregation
+**Keywords**: Longitudinal Medical Report Generation, Federated Learning, Temporal Drift, Personalized LoRA, Meta-Learning Aggregation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/](https://en.papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/)  
 
 ## TL;DR
 This paper proposes "Federated Temporal Adaptation" (FTA), a federated learning setting that treats temporal evolution as a first-class citizen. Using the FedTAR framework—featuring demographic-driven personalized LoRA and meta-learned temporal residual aggregation—it models longitudinal changes in patient follow-ups under privacy constraints. It improves linguistic accuracy, temporal coherence, and cross-institutional generalization on J-MID (~1 million examinations) and MIMIC-CXR.

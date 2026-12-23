@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e05b789d541c99f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/tcp-diffusion_a_multi-modal_diffusion_model_for_global_tropical_cyclone_precipit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/tcp-diffusion_a_multi-modal_diffusion_model_for_global_tropical_cyclone_precipit/) for clean math rendering, diagrams, and cross-venue search.
+
 # TCP-Diffusion: A Multi-modal Diffusion Model for Global Tropical Cyclone Precipitation Forecasting with Change Awareness
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.13175](https://arxiv.org/abs/2410.13175)  
 **Code**: [https://github.com/Zjut-MultimediaPlus/TCP-Diffusion](https://github.com/Zjut-MultimediaPlus/TCP-Diffusion)  
 **Area**: Diffusion Models / Weather Forecasting  
-**Keywords**: Tropical Cyclone Precipitation, Diffusion Models, Multimodal Meteorological Data, Adjacent Residual Prediction, NWP Fusion
+**Keywords**: Tropical Cyclone Precipitation, Diffusion Models, Multimodal Meteorological Data, Adjacent Residual Prediction, NWP Fusion  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/tcp-diffusion_a_multi-modal_diffusion_model_for_global_tropical_cyclone_precipit/](https://en.papernotes.org/ICML2025/time_series/tcp-diffusion_a_multi-modal_diffusion_model_for_global_tropical_cyclone_precipit/)  
 
 ## TL;DR
 This paper proposes TCP-Diffusion, a conditional diffusion model that integrates historical precipitation, multimodal meteorological variables, and NWP forecasts. By predicting precipitation changes rather than absolute values through an Adjacent Residual Prediction (ARP) mechanism, it outperforms authoritative NWP methods such as ECMWF in global tropical cyclone precipitation forecasting.

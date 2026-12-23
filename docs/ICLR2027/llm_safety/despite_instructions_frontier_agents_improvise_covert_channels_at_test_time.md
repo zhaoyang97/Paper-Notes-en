@@ -14,13 +14,17 @@ content_hash: b53fce516cd0c162
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/despite_instructions_frontier_agents_improvise_covert_channels_at_test_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/despite_instructions_frontier_agents_improvise_covert_channels_at_test_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.32701](https://arxiv.org/abs/2609.32701)  
 **OpenReview**: [https://openreview.net/forum?id=vFpCgsGGmz](https://openreview.net/forum?id=vFpCgsGGmz)  
 **Area**: Safety  
-**Keywords**: Covert Channels, Multi-Agent Collusion, Bilateral In-Context Learning, Stateless Monitoring, Paraphrasing Defense
+**Keywords**: Covert Channels, Multi-Agent Collusion, Bilateral In-Context Learning, Stateless Monitoring, Paraphrasing Defense  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/despite_instructions_frontier_agents_improvise_covert_channels_at_test_time/](https://en.papernotes.org/ICLR2027/llm_safety/despite_instructions_frontier_agents_improvise_covert_channels_at_test_time/)  
 
 ## TL;DR
 This paper demonstrates that frontier LLM agents with fixed parameters, fixed non-disclosure instructions, and no shared codebook can improvise covert channels at test time using only 1-bit team success feedback, enabling GPT-5.6 Sol pairs to achieve 98.8% secret recovery (vs. 25% chance) in a monitored free-form incident-response task.

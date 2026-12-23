@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f547a3e44d22a4be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/a_data-centric_revisit_of_pre-trained_vision_models_for_robot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/a_data-centric_revisit_of_pre-trained_vision_models_for_robot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Data-Centric Revisit of Pre-Trained Vision Models for Robot Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06960](https://arxiv.org/abs/2503.06960)  
 **Code**: [https://github.com/CVMI-Lab/SlotMIM](https://github.com/CVMI-Lab/SlotMIM)  
 **Area**: Robotics / Visual Pre-training  
-**Keywords**: Pre-trained Vision Models, Robot Learning, Object-Centric Representations, Self-Supervised Learning, Data Types
+**Keywords**: Pre-trained Vision Models, Robot Learning, Object-Centric Representations, Self-Supervised Learning, Data Types  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/a_data-centric_revisit_of_pre-trained_vision_models_for_robot_learning/](https://en.papernotes.org/CVPR2025/robotics/a_data-centric_revisit_of_pre-trained_vision_models_for_robot_learning/)  
 
 ## TL;DR
 

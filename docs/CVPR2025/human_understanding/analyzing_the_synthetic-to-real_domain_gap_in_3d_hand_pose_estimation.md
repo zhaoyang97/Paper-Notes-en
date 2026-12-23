@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3077a5422d40cc8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analyzing the Synthetic-to-Real Domain Gap in 3D Hand Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19307](https://arxiv.org/abs/2503.19307)  
 **Code**: [https://github.com/delaprada/HandSynthesis](https://github.com/delaprada/HandSynthesis)  
 **Area**: Human Understanding / 3D Hand Pose Estimation  
-**Keywords**: Synthetic-to-real domain transfer, 3D hand pose estimation, domain gap analysis, data synthesis pipeline, occlusion analysis
+**Keywords**: Synthetic-to-real domain transfer, 3D hand pose estimation, domain gap analysis, data synthesis pipeline, occlusion analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/](https://en.papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/)  
 
 ## TL;DR
 

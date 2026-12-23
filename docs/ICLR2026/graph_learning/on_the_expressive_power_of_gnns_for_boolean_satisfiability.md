@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b03bb2256499347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnns_for_boolean_satisfiability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnns_for_boolean_satisfiability/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Expressive Power of GNNs for Boolean Satisfiability
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.08745](https://arxiv.org/abs/2602.08745)  
 **Code**: [GitHub](https://github.com/sakupeltonen/sat-expressivity)  
 **Area**: Graph Learning  
-**Keywords**: GNN Expressivity, Boolean Satisfiability, Weisfeiler-Leman Test, SAT Solving, Theoretical Analysis
+**Keywords**: GNN Expressivity, Boolean Satisfiability, Weisfeiler-Leman Test, SAT Solving, Theoretical Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnns_for_boolean_satisfiability/](https://en.papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnns_for_boolean_satisfiability/)  
 
 ## TL;DR
 

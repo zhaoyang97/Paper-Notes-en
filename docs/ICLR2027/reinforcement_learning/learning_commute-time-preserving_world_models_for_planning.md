@@ -14,6 +14,9 @@ content_hash: c04e645aeab26a11
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/learning_commute-time-preserving_world_models_for_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/learning_commute-time-preserving_world_models_for_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Commute-Time-Preserving World Models for Planning
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=p3geD5SoOp](https://openreview.net/forum?id=p3geD5SoOp)  
 **Code**: [https://github.com/fmi-basel/commute-time-preserving-world-models](https://github.com/fmi-basel/commute-time-preserving-world-models)  
 **Area**: Reinforcement Learning  
-**Keywords**: world models, latent planning, commute-time distance, Laplacian representation, self-supervised learning
+**Keywords**: world models, latent planning, commute-time distance, Laplacian representation, self-supervised learning  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/learning_commute-time-preserving_world_models_for_planning/](https://en.papernotes.org/ICLR2027/reinforcement_learning/learning_commute-time-preserving_world_models_for_planning/)  
 
 ## TL;DR
 This paper introduces CTWM, a reconstruction-free JEPA-style world model that pairs action-conditioned residual displacement prediction with log-determinant covariance regularization to provably recover the eigenvalue-scaled graph Laplacian representation, aligning latent Euclidean distances with environment commute times and matching or outperforming LeWM across six pixel-based continuous planning benchmarks using half the parameters (9M vs. 18M).

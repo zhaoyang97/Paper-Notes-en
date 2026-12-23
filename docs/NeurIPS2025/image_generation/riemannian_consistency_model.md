@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e921a8226db9b33f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/riemannian_consistency_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/riemannian_consistency_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Consistency Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.00983](https://arxiv.org/abs/2510.00983)  
 **Code**: [GitHub](https://github.com/ccr-cheng/riemannian-consistency-model)  
 **Area**: Diffusion Models / Generative Models / Manifold Learning
-**Keywords**: Consistency Model, Riemannian Manifold, Flow Matching, Few-Step Generation, Covariant Derivative
+**Keywords**: Consistency Model, Riemannian Manifold, Flow Matching, Few-Step Generation, Covariant Derivative  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/riemannian_consistency_model/](https://en.papernotes.org/NeurIPS2025/image_generation/riemannian_consistency_model/)  
 
 ## TL;DR
 

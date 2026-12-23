@@ -12,6 +12,9 @@ tags:
 content_hash: abebfb4f5e8dbf45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_understanding/unpaired_video-to-point-cloud_action_recognition_via_topology-guided_relational_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_understanding/unpaired_video-to-point-cloud_action_recognition_via_topology-guided_relational_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unpaired Video-to-Point-Cloud Action Recognition via Topology-Guided Relational Alignment
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: abebfb4f5e8dbf45
 **Code**: [https://github.com/agenthong/Topo-RA](https://github.com/agenthong/Topo-RA)  
 **Area**: Video Understanding  
 **Keywords**: action recognition, point-cloud sequences, unpaired cross-modal transfer, class prototypes, relational alignment  
+**Web**: [https://en.papernotes.org/AAAI2027/video_understanding/unpaired_video-to-point-cloud_action_recognition_via_topology-guided_relational_/](https://en.papernotes.org/AAAI2027/video_understanding/unpaired_video-to-point-cloud_action_recognition_via_topology-guided_relational_/)  
 
 ## TL;DR
 

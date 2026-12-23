@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: b4392c5ab33950f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Translation, Found in Embeddings: Sign Language Translation and Alignment
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.08040](https://arxiv.org/abs/2512.08040)  
 **Code**: [https://www.robots.ox.ac.uk/~vgg/research/litfie/](https://www.robots.ox.ac.uk/~vgg/research/litfie/)  
 **Area**: Human Understanding  
-**Keywords**: Sign Language Translation, Sign-Subtitle Alignment, Pose and Lip Backbones, Sliding Perceiver, Cross-Lingual Generalisation
+**Keywords**: Sign Language Translation, Sign-Subtitle Alignment, Pose and Lip Backbones, Sliding Perceiver, Cross-Lingual Generalisation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/](https://en.papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/)  
 
 ## TL;DR
 This paper introduces a unified sign language understanding model that integrates a lightweight decoupled pose-lip visual backbone, a Sliding Perceiver mapping network aggregating local lexical visual context, and a multi-task training curriculum with soft-decoding alignment, achieving state-of-the-art performance on both sign language translation (SLT) and sign-subtitle alignment (SSA) across BOBSL and How2Sign.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4241a4fe14ff48f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faster Vision Transformers with Adaptive Patches
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4241a4fe14ff48f6
 **Code**: Project page available (noted in the abstract; specific repository not provided)  
 **Area**: Model Compression / ViT Acceleration / Token Reduction  
 **Keywords**: Vision Transformer, Adaptive Patch, Entropy, Token Reduction, Sequence Packing, Zero-initialized MLP  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/](https://en.papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/)  
 
 ## TL;DR
 APT (Adaptive Patch Transformer) employs multiple patch sizes within a single image—using large patches for flat regions and small patches for complex regions—to reduce the number of tokens at the source. This provides 30–50% speedup for any pretrained ViT with almost no performance drop, requiring only 1 epoch of fine-tuning to converge.

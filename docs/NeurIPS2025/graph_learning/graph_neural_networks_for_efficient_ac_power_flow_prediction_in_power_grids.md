@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7c429432ee41495
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Neural Networks for Efficient AC Power Flow Prediction in Power Grids
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.05702](https://arxiv.org/abs/2502.05702)  
 **Code**: [GitHub](https://github.com/Amirtalebi83/GNN-OptimalPowerFlow)  
 **Area**: Graph Learning / Power Systems
-**Keywords**: GNN, AC Power Flow, Power Systems, Graph Convolution, Optimal Power Flow
+**Keywords**: GNN, AC Power Flow, Power Systems, Graph Convolution, Optimal Power Flow  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/](https://en.papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/)  
 
 ## TL;DR
 

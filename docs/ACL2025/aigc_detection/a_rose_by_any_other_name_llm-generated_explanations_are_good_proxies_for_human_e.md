@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8da30f2fa37b217d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Rose by Any Other Name: LLM-Generated Explanations Are Good Proxies for Human Explanations to Collect Label Distributions on NLI
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.13942](https://arxiv.org/abs/2412.13942)  
 **Code**: [https://github.com/mainlp/MJD-Estimator](https://github.com/mainlp/MJD-Estimator)  
 **Area**: Annotation Disagreement / Human Judgment Distribution  
-**Keywords**: Human Judgment Distribution, NLI, LLM Explanation Generation, Label Variation, Annotation Disagreement
+**Keywords**: Human Judgment Distribution, NLI, LLM Explanation Generation, Label Variation, Annotation Disagreement  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/](https://en.papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/)  
 
 ## TL;DR
 

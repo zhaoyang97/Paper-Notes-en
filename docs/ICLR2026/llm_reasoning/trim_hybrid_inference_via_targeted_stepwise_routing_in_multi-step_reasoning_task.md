@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e10dd0761f939f1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRIM: Hybrid Inference via Targeted Stepwise Routing in Multi-Step Reasoning Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MoKrugWUfC](https://openreview.net/forum?id=MoKrugWUfC)  
 **Code**: None  
 **Area**: LLM Inference / Inference Efficiency  
-**Keywords**: Step-wise Routing, Hybrid Inference, Process Reward Model, POMDP, Cost-Accuracy Trade-off
+**Keywords**: Step-wise Routing, Hybrid Inference, Process Reward Model, POMDP, Cost-Accuracy Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/](https://en.papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/)  
 
 ## TL;DR
 TRIM refines the routing granularity of "large vs. small models" from the entire query to individual reasoning steps. It uses a Process Reward Model (PRM) to identify "critical steps that cause solution failure," assigning only these steps to an expensive large model for rewriting while allowing a cheap small model to continue the remaining routine steps. This achieves the accuracy of large models on benchmarks like MATH-500 and AIME using as little as 20% of expensive tokens.

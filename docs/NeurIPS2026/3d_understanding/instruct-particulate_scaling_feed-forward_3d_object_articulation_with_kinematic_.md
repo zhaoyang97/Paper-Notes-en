@@ -13,6 +13,9 @@ tags:
   - "Multimodal Instruction"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2606.14699](https://arxiv.org/abs/2606.14699)  
 **Code**: [https://instruct-particulate.github.io](https://instruct-particulate.github.io)  
 **Area**: 3D Representation & Scene Understanding
-**Keywords**: Articulated 3D Objects, Kinematic Control, Feed-Forward Part Segmentation, Joint Parameter Estimation, Multimodal Instruction
+**Keywords**: Articulated 3D Objects, Kinematic Control, Feed-Forward Part Segmentation, Joint Parameter Estimation, Multimodal Instruction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/](https://en.papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/)  
 
 ## TL;DR
 Addressing training data scarcity and part-granularity ambiguity, Instruct-Particulate introduces kinematic specification conditioning (text prompts, 3D point prompts, and kinematic trees) to scale feed-forward 3D part segmentation and joint parameter estimation across 150k+ heterogeneous assets.

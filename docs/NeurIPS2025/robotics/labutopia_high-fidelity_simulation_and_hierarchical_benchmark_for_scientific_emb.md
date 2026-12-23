@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c82f1b633e1ac08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/) for clean math rendering, diagrams, and cross-venue search.
+
 # LabUtopia: High-Fidelity Simulation and Hierarchical Benchmark for Scientific Embodied Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22634](https://arxiv.org/abs/2505.22634)  
 **Code**: Available (project page)  
 **Area**: Embodied AI / Scientific Experimentation / Simulation Platform
-**Keywords**: embodied agent, laboratory simulation, chemical reaction, hierarchical benchmark, imitation learning
+**Keywords**: embodied agent, laboratory simulation, chemical reaction, hierarchical benchmark, imitation learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/](https://en.papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/)  
 
 ## TL;DR
 This paper proposes LabUtopia — a high-fidelity simulation and hierarchical benchmark suite for scientific laboratory environments. It comprises the LabSim simulator with chemical reaction modeling, LabScene for procedural laboratory scene generation, and LabBench, a five-level benchmark spanning atomic operations to long-horizon mobile manipulation. The suite reveals significant bottlenecks in existing imitation learning methods with respect to long-horizon experimental workflows and object generalization.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f57dd1fd3a2aa663
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/shapecraft_llm_agents_for_structured_textured_and_interactive_3d_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/shapecraft_llm_agents_for_structured_textured_and_interactive_3d_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShapeCraft: LLM Agents for Structured, Textured and Interactive 3D Modeling
 
 **Conference**: NEURIPS2025
 **arXiv**: [2510.17603](https://arxiv.org/abs/2510.17603)  
 **Code**: [GitHub](https://sanbingyouyong.github.io/shapecraft)  
 **Area**: LLM Agent
-**Keywords**: text-to-3D, multi-agent, procedural modeling, shape program, Blender
+**Keywords**: text-to-3D, multi-agent, procedural modeling, shape program, Blender  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/shapecraft_llm_agents_for_structured_textured_and_interactive_3d_modeling/](https://en.papernotes.org/NeurIPS2025/llm_agent/shapecraft_llm_agents_for_structured_textured_and_interactive_3d_modeling/)  
 
 ## TL;DR
 

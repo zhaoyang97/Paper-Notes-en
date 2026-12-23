@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54972d4dd112e652
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/beyond_the_mean_fisher-orthogonal_projection_for_natural_gradient_descent_in_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/beyond_the_mean_fisher-orthogonal_projection_for_natural_gradient_descent_in_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Mean: Fisher-Orthogonal Projection for Natural Gradient Descent in Large Batch Training
 
 **Conference**: AAAI2026
 **arXiv**: [2508.13898](https://arxiv.org/abs/2508.13898)  
 **Code**: [yishunlu-222/fop](https://github.com/yishunlu-222/fop)  
 **Area**: Optimization
-**Keywords**: Natural Gradient Descent, Fisher Information Matrix, KFAC, Large Batch Training, Second-Order Optimization
+**Keywords**: Natural Gradient Descent, Fisher Information Matrix, KFAC, Large Batch Training, Second-Order Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/beyond_the_mean_fisher-orthogonal_projection_for_natural_gradient_descent_in_lar/](https://en.papernotes.org/AAAI2026/optimization/beyond_the_mean_fisher-orthogonal_projection_for_natural_gradient_descent_in_lar/)  
 
 ## TL;DR
 This paper proposes Fisher-Orthogonal Projection (FOP), which supplements variance information by orthogonally projecting sub-batch gradient differences under the Fisher metric, enabling the second-order optimizer KFAC to remain effective in ultra-large batch training and achieving up to ×7.5 speedup.

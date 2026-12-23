@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72ff0b404260d83e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeepleLM: A Virtual Playtester Simulating Diverse Subjective Experiences
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.07251](https://arxiv.org/abs/2601.07251)  
 **Code**: https://github.com/leroy9472/MeepleLM  
 **Area**: Human-AI Collaboration / LLM Simulation / Board Game Design  
-**Keywords**: Virtual Playtesting, MDA Reasoning, Persona Simulation, board game, persona-conditional fine-tuning
+**Keywords**: Virtual Playtesting, MDA Reasoning, Persona Simulation, board game, persona-conditional fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/](https://en.papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/)  
 
 ## TL;DR
 The authors develop a "virtual playtester" for board game designers. By providing official rulebooks and five distinct player personas to a fine-tuned Qwen3-8B (MeepleLM), the system performs three-step reasoning via the Mechanics→Dynamics→Aesthetics (MDA) framework to generate ratings and reviews. Across 207 games, MeepleLM outperforms GPT-5.1 and Gemini3-Pro in community distribution alignment (Wasserstein 0.22 vs. GPT-5.1's 0.95), content diversity (Div 4.34 vs. 4.26), and Opinion Recovery (69.77 vs. 63.44), while achieving over 70% preference in blind A/B testing.

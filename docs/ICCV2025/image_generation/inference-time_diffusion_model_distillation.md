@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50d3e7a0b232de75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/inference-time_diffusion_model_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/inference-time_diffusion_model_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Diffusion Model Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.08871](https://arxiv.org/abs/2412.08871)  
 **Code**: [GitHub](https://github.com/geon-yeong/Distillation-pp)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Diffusion Distillation, Inference-Time Distillation, Score Distillation Sampling, Teacher-Guided Sampling, Few-Step Generation
+**Keywords**: Diffusion Distillation, Inference-Time Distillation, Score Distillation Sampling, Teacher-Guided Sampling, Few-Step Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/inference-time_diffusion_model_distillation/](https://en.papernotes.org/ICCV2025/image_generation/inference-time_diffusion_model_distillation/)  
 
 ## TL;DR
 

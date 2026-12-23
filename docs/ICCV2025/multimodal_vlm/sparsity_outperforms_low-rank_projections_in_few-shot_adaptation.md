@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 105a9dd61acf75a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparsity Outperforms Low-Rank Projections in Few-Shot Adaptation
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.12436](https://arxiv.org/abs/2504.12436)  
 **Code**: [https://github.com/nairouz/SO](https://github.com/nairouz/SO)  
 **Area**: Multimodal VLM
-**Keywords**: Sparse optimization, few-shot adaptation, CLIP, low-rank decomposition, parameter-efficient fine-tuning
+**Keywords**: Sparse optimization, few-shot adaptation, CLIP, low-rank decomposition, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/](https://en.papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/)  
 
 ## TL;DR
 This paper proposes Sparse Optimization (SO), a framework that replaces low-rank adaptation methods (e.g., LoRA) via dynamic sparse gradient selection and importance-based momentum pruning. SO achieves state-of-the-art performance on few-shot VLM adaptation across 11 datasets while reducing memory overhead.

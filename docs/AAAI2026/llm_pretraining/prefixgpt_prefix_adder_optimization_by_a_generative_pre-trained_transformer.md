@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbccc55114b2eee2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_pretraining/prefixgpt_prefix_adder_optimization_by_a_generative_pre-trained_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_pretraining/prefixgpt_prefix_adder_optimization_by_a_generative_pre-trained_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19472](https://arxiv.org/abs/2511.19472)  
 **Code**: [https://github.com/Mightlaus/PrefixGPT-AAAI26](https://github.com/Mightlaus/PrefixGPT-AAAI26)  
 **Area**: LLM Pretraining
-**Keywords**: prefix adder optimization, GPT generative model, hardware design automation, reinforcement learning fine-tuning, legality mask
+**Keywords**: prefix adder optimization, GPT generative model, hardware design automation, reinforcement learning fine-tuning, legality mask  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_pretraining/prefixgpt_prefix_adder_optimization_by_a_generative_pre-trained_transformer/](https://en.papernotes.org/AAAI2026/llm_pretraining/prefixgpt_prefix_adder_optimization_by_a_generative_pre-trained_transformer/)  
 
 ## TL;DR
 PrefixGPT frames prefix adder optimization as a sequence generation problem. A customized GPT model is pretrained to learn design rules, then fine-tuned via RL to generate optimized designs, achieving state-of-the-art area-delay product (ADP) with robustness to initialization.

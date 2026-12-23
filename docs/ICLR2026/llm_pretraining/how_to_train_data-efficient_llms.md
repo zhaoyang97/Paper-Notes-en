@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8b0160f2f5727ca7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/how_to_train_data-efficient_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/how_to_train_data-efficient_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Train Data-Efficient LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8b0160f2f5727ca7
 **Code**: To be confirmed  
 **Area**: LLM Pre-training / Data Selection  
 **Keywords**: Data-efficient pre-training, Data selection, Quality scoring, Coverage sampling, Ask-LLM, Density sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/how_to_train_data-efficient_llms/](https://en.papernotes.org/ICLR2026/llm_pretraining/how_to_train_data-efficient_llms/)  
 
 ## TL;DR
 This paper systematically compares 22 data selection strategies for LLM pre-training. It proposes **Ask-LLM**, which uses instruction-tuned LLMs to directly provide quality scores, and **Density**, which performs coverage sampling based on kernel density estimation. The study finds that quality filtering (Ask-LLM) can outperform full-scale training while converging 70% faster even when keeping only 10% of the data, whereas coverage sampling typically only "matches" the full-scale performance.

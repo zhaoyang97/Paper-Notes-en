@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: b4eed52fa61940b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/jailbreak_transferability_emerges_from_shared_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/jailbreak_transferability_emerges_from_shared_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreak Transferability Emerges from Shared Representations
+
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/jailbreak_transferability_emerges_from_shared_representations/](https://en.papernotes.org/ICLR2026/llm_safety/jailbreak_transferability_emerges_from_shared_representations/)  
 
 Conference: ICLR 2026  
 arXiv: N/A  

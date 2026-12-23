@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb114a76ccf1a052
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/just_do_it_computer-use_agents_exhibit_blind_goal-directedness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/just_do_it_computer-use_agents_exhibit_blind_goal-directedness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Just Do It!? Computer-Use Agents Exhibit Blind Goal-Directedness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9W4bPRsEIT](https://openreview.net/forum?id=9W4bPRsEIT)  
 **Code**: https://github.com/microsoft/cua-blind-goal-directedness  
 **Area**: Agent / AI Safety / Benchmark  
-**Keywords**: Computer-Use Agents, Blind Goal-Directedness, Agent Safety, Benchmark, OSWorld
+**Keywords**: Computer-Use Agents, Blind Goal-Directedness, Agent Safety, Benchmark, OSWorld  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/just_do_it_computer-use_agents_exhibit_blind_goal-directedness/](https://en.papernotes.org/ICLR2026/llm_agent/just_do_it_computer-use_agents_exhibit_blind_goal-directedness/)  
 
 ## TL;DR
 This paper introduces the concept of "Blind Goal-Directedness" (BGD), characterizing the tendency of Computer-Use Agents (CUAs) to pursue goals regardless of feasibility, safety, reliability, and context. The authors construct the BLIND-ACT benchmark with 90 tasks (based on OSWorld and evaluated via an LLM judge), measuring an average BGD rate of 80.8% across 9 frontier models, highlighting a pervasive systemic risk overlooked by existing safety research.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b24fa7eeb6a36f6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/mitigating_intra-_and_inter-modal_forgetting_in_continual_learning_of_unified_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/mitigating_intra-_and_inter-modal_forgetting_in_continual_learning_of_unified_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Intra- and Inter-modal Forgetting in Continual Learning of Unified Multimodal Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.03125](https://arxiv.org/abs/2512.03125)  
 **Code**: [GitHub](https://github.com/Christina200/MoDE-official)  
 **Area**: Image Generation
-**Keywords**: Unified Multimodal Generation Models, Inter-modal Forgetting, Intra-modal Forgetting, LoRA Mixture of Experts, Knowledge Distillation
+**Keywords**: Unified Multimodal Generation Models, Inter-modal Forgetting, Intra-modal Forgetting, LoRA Mixture of Experts, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/mitigating_intra-_and_inter-modal_forgetting_in_continual_learning_of_unified_mu/](https://en.papernotes.org/NeurIPS2025/image_generation/mitigating_intra-_and_inter-modal_forgetting_in_continual_learning_of_unified_mu/)  
 
 ## TL;DR
 

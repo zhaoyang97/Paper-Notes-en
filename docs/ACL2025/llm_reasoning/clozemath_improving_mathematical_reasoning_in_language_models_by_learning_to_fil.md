@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da978245cd7b7dab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/clozemath_improving_mathematical_reasoning_in_language_models_by_learning_to_fil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/clozemath_improving_mathematical_reasoning_in_language_models_by_learning_to_fil/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClozeMath: Improving Mathematical Reasoning in Language Models by Learning to Fill Equations
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03763](https://arxiv.org/abs/2506.03763)  
 **Code**: None (Qualcomm AI Research)  
 **Area**: LLM Reasoning  
-**Keywords**: Mathematical Reasoning, Text Infilling, Equation Masking, PrefixLM, Chain-of-Thought
+**Keywords**: Mathematical Reasoning, Text Infilling, Equation Masking, PrefixLM, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/clozemath_improving_mathematical_reasoning_in_language_models_by_learning_to_fil/](https://en.papernotes.org/ACL2025/llm_reasoning/clozemath_improving_mathematical_reasoning_in_language_models_by_learning_to_fil/)  
 
 ## TL;DR
 

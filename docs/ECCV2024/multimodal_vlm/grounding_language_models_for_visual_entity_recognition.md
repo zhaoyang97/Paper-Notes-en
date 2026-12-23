@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e53a4ae5511d4bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/grounding_language_models_for_visual_entity_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/grounding_language_models_for_visual_entity_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding Language Models for Visual Entity Recognition
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.18695](https://arxiv.org/abs/2402.18695)  
 **Code**: [https://github.com/MrZilinXiao/AutoVER](https://github.com/MrZilinXiao/AutoVER)  
 **Area**: Information Retrieval  
-**Keywords**: Visual Entity Recognition, Multimodal Large Language Models, Retrieval-Augmented Generation, Constrained Decoding, Knowledge Grounding
+**Keywords**: Visual Entity Recognition, Multimodal Large Language Models, Retrieval-Augmented Generation, Constrained Decoding, Knowledge Grounding  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/grounding_language_models_for_visual_entity_recognition/](https://en.papernotes.org/ECCV2024/multimodal_vlm/grounding_language_models_for_visual_entity_recognition/)  
 
 ## TL;DR
 

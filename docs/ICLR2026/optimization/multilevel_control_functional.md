@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c96a94d6f7dcac19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/multilevel_control_functional/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/multilevel_control_functional/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multilevel Control Functional
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c96a94d6f7dcac19
 **Code**: TBD  
 **Area**: Monte Carlo / Variance Reduction / Bayesian Inference  
 **Keywords**: Control Variables, Control Functionals, Multilevel Monte Carlo, Multi-fidelity, Stein Method, Variational Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/multilevel_control_functional/](https://en.papernotes.org/ICLR2026/optimization/multilevel_control_functional/)  
 
 ## TL;DR
 This paper proposes **Multilevel Control Functionals (MLCF)**, which graft non-parametric Stein control functionals onto the telescopic sum of Multilevel Monte Carlo (MLMC). By using control functionals to further suppress the variance of differences between adjacent fidelity models at each level, MLCF achieves faster convergence rates than MLMC when the integrand and density are smooth and the dimensionality is moderate. The authors also provide optimal sample allocation strategies and extensions to variational inference.

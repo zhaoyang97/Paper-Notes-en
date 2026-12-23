@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8332da60197245c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/envsocial-diff_a_diffusion-based_crowd_simulation_model_with_environmental_condi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/envsocial-diff_a_diffusion-based_crowd_simulation_model_with_environmental_condi/) for clean math rendering, diagrams, and cross-venue search.
+
 # EnvSocial-Diff: A Diffusion-Based Crowd Simulation Model with Environmental Conditioning and Individual-Group Interaction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8332da60197245c7
 **Code**: To be confirmed  
 **Area**: Pedestrian Trajectory Prediction / Crowd Simulation  
 **Keywords**: Crowd Simulation, Diffusion Model, Social Force Model, Environmental Condition, Pedestrian Trajectory Prediction, Graph Neural Network  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/envsocial-diff_a_diffusion-based_crowd_simulation_model_with_environmental_condi/](https://en.papernotes.org/ICLR2026/autonomous_driving/envsocial-diff_a_diffusion-based_crowd_simulation_model_with_environmental_condi/)  
 
 ## TL;DR
 Building upon the "social force + diffusion" framework of SPDiff, this work explicitly decomposes the environment into three categories of structured conditions: obstacles, Objects of Interest (OOI), and lighting. It supplements this with a graph-based "Individual-Group Interaction" (IGI) module for two-level social modeling, resulting in more realistic crowd trajectory simulations in complex outdoor scenarios.

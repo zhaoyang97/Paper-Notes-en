@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c01c94e9c5766a92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiMaCon: Discovering Hierarchical Manipulation Concepts from Unlabeled Multi-Modal Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11321](https://arxiv.org/abs/2510.11321)  
 **Code**: [HiMaCon](https://github.com/zrllrz/HiMaCon)  
 **Area**: Robot Manipulation / Representation Learning / Imitation Learning
-**Keywords**: manipulation concepts, hierarchical representation, cross-modal correlation, multi-timescale subgoals, self-supervised learning
+**Keywords**: manipulation concepts, hierarchical representation, cross-modal correlation, multi-timescale subgoals, self-supervised learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/](https://en.papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/)  
 
 ## TL;DR
 This paper proposes a self-supervised framework that learns hierarchical manipulation concepts from unlabeled multi-modal robot demonstrations. It organizes representations via a cross-modal correlation network and a multi-horizon future predictor, enhancing the generalization of imitation learning policies to novel objects, unseen obstacles, and new environments.

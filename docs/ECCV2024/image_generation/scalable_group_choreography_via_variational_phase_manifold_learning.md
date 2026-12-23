@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8ff98968a0d4523
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Group Choreography via Variational Phase Manifold Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.18839](https://arxiv.org/abs/2407.18839)  
 **Code**: None (by AIOZ)  
 **Area**: Image Generation  
-**Keywords**: Group Choreography, Phase Manifold, Variational Autoencoder, Music-driven Dance, Scalable Generation
+**Keywords**: Group Choreography, Phase Manifold, Variational Autoencoder, Music-driven Dance, Scalable Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/](https://en.papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/)  
 
 ## TL;DR
 This paper proposes PDVAE (Phase-conditioned Dance VAE), a phase-conditioned variational generative model for scalable group choreography. By learning the phase manifold (amplitude, frequency, offset, phase shift) of dance motion in the frequency domain, it achieves high-quality group dance generation for **an arbitrary number** of dancers with constant memory consumption, comprehensively outperforming existing methods on the AIOZ-GDance and AIST-M datasets.

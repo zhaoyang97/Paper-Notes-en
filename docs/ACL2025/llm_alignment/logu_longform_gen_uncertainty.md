@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 92f370d5b050bb4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoGU: Long-form Generation with Uncertainty Expressions
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 92f370d5b050bb4a
 **Code**: [https://github.com/rhyang2021/LoGU](https://github.com/rhyang2021/LoGU)  
 **Area**: Others  
 **Keywords**: uncertainty expressions, long-form generation, hallucination mitigation, SFT+DPO, factual accuracy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/](https://en.papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/)  
 
 ## TL;DR
 This work defines the "Long-form Generation with Uncertainty Expressions" (LoGU) task, identifies two sub-challenges (uncertainty suppression and uncertainty misalignment), and proposes a decomposition-based data construction framework and an SFT+DPO two-stage training pipeline. This enables LLMs to explicitly express uncertainty for uncertain facts in long-form generation, improving Llama3-8B's factual accuracy from 51.9% to 71.6% and reducing the number of incorrect claims from 20.4 to 5.81 across three datasets.

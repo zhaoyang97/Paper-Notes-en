@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5bb08306c93858c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event Ellipsometer: Event-based Mueller-Matrix Video Imaging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17313](https://arxiv.org/abs/2411.17313)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Event Camera, Mueller Matrix, Polarization Imaging, High-Speed Imaging, HDR
+**Keywords**: Event Camera, Mueller Matrix, Polarization Imaging, High-Speed Imaging, HDR  
+**Web**: [https://en.papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/](https://en.papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/)  
 
 ## TL;DR
 The first system to achieve 30fps video-rate Mueller matrix imaging. By capturing intensity modulations caused by a rapidly rotating QWP via an event camera, the system maps event time differences to Mueller matrix ratios and reconstructs physically valid Mueller matrix videos using SVD estimation combined with spatiotemporal propagation.

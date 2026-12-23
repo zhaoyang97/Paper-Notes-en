@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d11641ed758dcd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comprehensiveness Metrics for Automatic Evaluation of Factual Recall in Text Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.07926](https://arxiv.org/abs/2510.07926)  
 **Code**: Not provided by authors (N/A)  
 **Area**: LLM Evaluation / Factuality / Information Coverage  
-**Keywords**: Comprehensive Evaluation, Factual Recall, NLI Graph, Q&A Comparison, End-to-End LLM Evaluation
+**Keywords**: Comprehensive Evaluation, Factual Recall, NLI Graph, Q&A Comparison, End-to-End LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/](https://en.papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/)  
 
 ## TL;DR
 To address the difficulty of quantifying "missing key information" in long-form generation, this work proposes three comprehensiveness metrics—NLI decomposition + graph analysis, QA comparison, and end-to-end LLM identification. Coverage $S = |\mathcal{A}_{in}| / (|\mathcal{A}_{in}| + |\mathcal{A}_{out}|)$ is calculated against a reference corpus $\mathcal{C}$ as the benchmark. Meta-evaluation on WikiContradict / ConflictBank reveals that the simplest E2E method is strongest on average (best LMR=0.85), but Q&A exhibits better robustness (cross-model std of only 0.009 vs. 0.044 for E2E), indicating specific application scenarios for each.

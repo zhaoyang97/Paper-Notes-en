@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 127928cb66fa6e90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kontinuous Kontext: Continuous Strength Control for Instruction-based Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Parihar_Kontinuous_Kontext_Continuous_Strength_Control_for_Instruction-based_Image_Editing_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Instruction-based Image Editing, Editing Strength, Continuous Control, Modulation Space, Synthetic Data
+**Keywords**: Instruction-based Image Editing, Editing Strength, Continuous Control, Modulation Space, Synthetic Data  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/](https://en.papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/)  
 
 ## TL;DR
 By introducing an additional scalar "editing strength" input to an instruction-based image editing model (Flux Kontext), this work utilizes a lightweight projection network to map the combination of strength and instruction into offsets within the DiT modulation space. This enables any edit to transition smoothly from "no change" to "full edit" without requiring separate training for each individual attribute.

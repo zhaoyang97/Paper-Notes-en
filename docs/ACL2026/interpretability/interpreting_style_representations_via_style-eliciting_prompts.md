@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ac4a0562bef6586c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpreting Style Representations via Style-Eliciting Prompts
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: ac4a0562bef6586c
 **Code**: https://github.com/junghwanjkim/style-decoding  
 **Area**: Interpretability / Style Control  
 **Keywords**: Style Representation, Style Prompts, Interpretable Representation, Text Style Control, Synthetic Supervision  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/](https://en.papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/)  
 
 ## TL;DR
 This paper decodes difficult-to-interpret text style vectors into style-eliciting prompts that can directly drive LLM writing. Using "controllability" as an interpretability criterion, the method outperforms baselines that rely on direct LLM descriptions of target styles in tasks involving style recovery, synthetic text style control, and human text style imitation.

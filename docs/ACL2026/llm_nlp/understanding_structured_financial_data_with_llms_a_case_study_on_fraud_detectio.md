@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b97b3be52ca74b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/understanding_structured_financial_data_with_llms_a_case_study_on_fraud_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/understanding_structured_financial_data_with_llms_a_case_study_on_fraud_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Structured Financial Data with LLMs: A Case Study on Fraud Detection
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.13040](https://arxiv.org/abs/2512.13040)  
 **Code**: None  
 **Area**: Information Retrieval / Financial NLP  
-**Keywords**: Fraud Detection, Tabular Data, Retrieval-Augmented Generation, Feature Selection, In-Context Learning
+**Keywords**: Fraud Detection, Tabular Data, Retrieval-Augmented Generation, Feature Selection, In-Context Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/understanding_structured_financial_data_with_llms_a_case_study_on_fraud_detectio/](https://en.papernotes.org/ACL2026/llm_nlp/understanding_structured_financial_data_with_llms_a_case_study_on_fraud_detectio/)  
 
 ## TL;DR
 

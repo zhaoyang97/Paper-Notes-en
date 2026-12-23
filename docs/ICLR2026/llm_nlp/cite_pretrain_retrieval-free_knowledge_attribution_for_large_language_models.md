@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c021222114779d15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cite Pretrain: Retrieval-Free Knowledge Attribution for Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=D9bLUj7wUW](https://openreview.net/forum?id=D9bLUj7wUW)  
 **Code**: [https://github.com/kkkevinkkkkk/CitePretrain](https://github.com/kkkevinkkkkk/CitePretrain)  
 **Area**: LLM / NLP (Knowledge Attribution / Citation Generation)  
-**Keywords**: Internal Citation, Knowledge Attribution, Continued Pretraining, Active Indexing, Data Augmentation, Retrieval-Free
+**Keywords**: Internal Citation, Knowledge Attribution, Continued Pretraining, Active Indexing, Data Augmentation, Retrieval-Free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/)  
 
 ## TL;DR
 By utilizing "Active Indexing" during the continued pretraining phase to bidirectionally bind facts to document identifiers, LLMs can provide verifiable citations while answering in a closed-book setting without any external retrieval, improving citation precision by up to 30.2%.

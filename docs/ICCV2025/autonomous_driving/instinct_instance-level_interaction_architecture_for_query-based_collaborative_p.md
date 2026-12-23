@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bf15d2646ef4912
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/instinct_instance-level_interaction_architecture_for_query-based_collaborative_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/instinct_instance-level_interaction_architecture_for_query-based_collaborative_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # INSTINCT: Instance-Level Interaction Architecture for Query-Based Collaborative Perception
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.23700](https://arxiv.org/abs/2509.23700)  
 **Code**: [https://github.com/CrazyShout/INSTINCT](https://github.com/CrazyShout/INSTINCT)  
 **Area**: Autonomous Driving
-**Keywords**: collaborative perception, instance-level fusion, V2X, LiDAR, bandwidth efficiency
+**Keywords**: collaborative perception, instance-level fusion, V2X, LiDAR, bandwidth efficiency  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/instinct_instance-level_interaction_architecture_for_query-based_collaborative_p/](https://en.papernotes.org/ICCV2025/autonomous_driving/instinct_instance-level_interaction_architecture_for_query-based_collaborative_p/)  
 
 ## TL;DR
 

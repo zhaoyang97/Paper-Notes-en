@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1fd05030c65ef64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/reason_from_future_reverse_thought_chain_enhances_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/reason_from_future_reverse_thought_chain_enhances_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reason from Future: Reverse Thought Chain Enhances LLM Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03673](https://arxiv.org/abs/2506.03673)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Reverse Reasoning, Bidirectional Chain of Thought, Search Space Reduction, Goal-driven Reasoning, Chain-of-Thought
+**Keywords**: Reverse Reasoning, Bidirectional Chain of Thought, Search Space Reduction, Goal-driven Reasoning, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/reason_from_future_reverse_thought_chain_enhances_llm_reasoning/](https://en.papernotes.org/ACL2025/llm_nlp/reason_from_future_reverse_thought_chain_enhances_llm_reasoning/)  
 
 ## TL;DR
 

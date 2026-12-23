@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b206ea4907e09c91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Collaboration via Cross-Team Orchestration
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.08979](https://arxiv.org/abs/2406.08979)  
 **Code**: [GitHub](https://github.com/OpenBMB/ChatDev/tree/macnet)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Collaboration, Cross-Team Orchestration, Solution Aggregation, Software Development, Story Generation
+**Keywords**: Multi-Agent Collaboration, Cross-Team Orchestration, Solution Aggregation, Software Development, Story Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/](https://en.papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/)  
 
 ## TL;DR
 

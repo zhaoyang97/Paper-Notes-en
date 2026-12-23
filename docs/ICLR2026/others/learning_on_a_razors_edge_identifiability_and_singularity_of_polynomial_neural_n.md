@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 05a52ef5482f6ebd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning on a Razor's Edge: Identifiability and Singularity of Polynomial Neural Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.11846](https://arxiv.org/abs/2505.11846)  
 **Code**: None  
 **Area**: Deep Learning Theory / Algebraic Geometry  
-**Keywords**: Identifiability, Neuromanifold Singularity, Polynomial Neural Networks, Sparse Bias, Algebraic Geometry
+**Keywords**: Identifiability, Neuromanifold Singularity, Polynomial Neural Networks, Sparse Bias, Algebraic Geometry  
+**Web**: [https://en.papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/](https://en.papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/)  
 
 ## TL;DR
 

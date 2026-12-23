@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44d402dcd4fda76e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/divot_diffusion_powers_video_tokenizer_for_comprehension_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/divot_diffusion_powers_video_tokenizer_for_comprehension_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divot: Diffusion Powers Video Tokenizer for Comprehension and Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04432](https://arxiv.org/abs/2412.04432)  
 **Code**: [GitHub](https://github.com/TencentARC/Divot)  
 **Area**: Image Generation  
-**Keywords**: Video Tokenizer, Diffusion Models, Unified Video Comprehension and Generation, Gaussian Mixture Model, Large Language Models
+**Keywords**: Video Tokenizer, Diffusion Models, Unified Video Comprehension and Generation, Gaussian Mixture Model, Large Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/divot_diffusion_powers_video_tokenizer_for_comprehension_and_generation/](https://en.papernotes.org/CVPR2025/image_generation/divot_diffusion_powers_video_tokenizer_for_comprehension_and_generation/)  
 
 ## TL;DR
 This paper proposes Divot, a continuous video tokenizer that utilizes a diffusion process for self-supervised video representation learning. By training representations through a diffusion model conditioned on tokenizer features for denoising, and using a Gaussian Mixture Model (GMM) to model the continuous video feature distribution output by the LLM, a unified framework for video comprehension and generation is achieved.

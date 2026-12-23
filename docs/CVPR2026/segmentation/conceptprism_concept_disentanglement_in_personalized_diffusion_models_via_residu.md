@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a43ce34942503f61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/conceptprism_concept_disentanglement_in_personalized_diffusion_models_via_residu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/conceptprism_concept_disentanglement_in_personalized_diffusion_models_via_residu/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConceptPrism: Concept Disentanglement in Personalized Diffusion Models via Residual Token Optimization
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.19575](https://arxiv.org/abs/2602.19575)  
 **Code**: TBD  
 **Area**: Image Segmentation  
-**Keywords**: Personalized Diffusion Models, Concept Disentanglement, Residual Token Optimization, Textual Inversion, LoRA, Contrastive Learning
+**Keywords**: Personalized Diffusion Models, Concept Disentanglement, Residual Token Optimization, Textual Inversion, LoRA, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/conceptprism_concept_disentanglement_in_personalized_diffusion_models_via_residu/](https://en.papernotes.org/CVPR2026/segmentation/conceptprism_concept_disentanglement_in_personalized_diffusion_models_via_residu/)  
 
 ## TL;DR
 

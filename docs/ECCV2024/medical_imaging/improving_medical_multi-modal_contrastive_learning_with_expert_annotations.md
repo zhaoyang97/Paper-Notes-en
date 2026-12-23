@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 345f94c24678aad2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/improving_medical_multi-modal_contrastive_learning_with_expert_annotations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/improving_medical_multi-modal_contrastive_learning_with_expert_annotations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Medical Multi-modal Contrastive Learning with Expert Annotations
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.10153](https://arxiv.org/abs/2403.10153)  
 **Code**: Yes (source code mentioned as available in the paper)  
 **Area**: Medical Image  
-**Keywords**: Contrastive Learning, Medical Imaging, Expert Annotations, Eye-tracking Heatmap, Modality Gap
+**Keywords**: Contrastive Learning, Medical Imaging, Expert Annotations, Eye-tracking Heatmap, Modality Gap  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/improving_medical_multi-modal_contrastive_learning_with_expert_annotations/](https://en.papernotes.org/ECCV2024/medical_imaging/improving_medical_multi-modal_contrastive_learning_with_expert_annotations/)  
 
 ## TL;DR
 

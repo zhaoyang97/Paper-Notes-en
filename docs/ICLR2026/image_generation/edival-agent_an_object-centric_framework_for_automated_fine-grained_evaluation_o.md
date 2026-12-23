@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2c620f2483aea55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # EdiVal-Agent: An Object-Centric Framework for Automated, Fine-Grained Evaluation of Multi-Turn Editing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YkV0fnXgJA](https://openreview.net/forum?id=YkV0fnXgJA)  
 **Code**: https://github.com/TianyuCodings/EdiVal  
 **Area**: Image Generation / Image Editing Evaluation  
-**Keywords**: Multi-turn image editing, automated evaluation, object-centric evaluation, instruction following, content consistency
+**Keywords**: Multi-turn image editing, automated evaluation, object-centric evaluation, instruction following, content consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/](https://en.papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/)  
 
 ## TL;DR
 EdiVal-Agent decomposes multi-turn image editing evaluation into object decomposition, object state tracking, instruction generation, and tool-assisted scoring. It utilizes three metrics—EdiVal-IF, EdiVal-CC, and EdiVal-VQ—to provide a fine-grained assessment of whether the model correctly edits targets, preserves unedited content, and maintains visual quality.

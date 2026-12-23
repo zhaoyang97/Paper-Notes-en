@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d7ec1b327ce9272
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/position_agentic_ai_orchestration_should_be_bayes-consistent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/position_agentic_ai_orchestration_should_be_bayes-consistent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Agentic AI Orchestration Should Be Bayes-Consistent
 
 **Conference**: ICML 2026 (Position Paper)  
@@ -22,6 +25,7 @@ content_hash: 2d7ec1b327ce9272
 **Code**: None  
 **Area**: Agent / Bayesian Decision Theory / LLM Orchestration / Uncertainty Quantification  
 **Keywords**: Bayesian Control Layer, Expected Utility, Value of Information, Agent Orchestration, Composite Likelihood  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/position_agentic_ai_orchestration_should_be_bayes-consistent/](https://en.papernotes.org/ICML2026/llm_agent/position_agentic_ai_orchestration_should_be_bayes-consistent/)  
 
 ## TL;DR
 This position paper argues against trying to make LLMs themselves "Bayesian" (a path fraught with engineering and theoretical roadblocks). Instead, it proposes moving the Bayesian structure to the **orchestration control layer** of agentic AI. Here, the controller maintains beliefs over low-dimensional task-level latent variables, updates these beliefs following Bayes' rule based on "message observations" from agents/tools, and employs expected utility or Value of Information (VOI) for routing, stopping, escalation, and budget allocation.

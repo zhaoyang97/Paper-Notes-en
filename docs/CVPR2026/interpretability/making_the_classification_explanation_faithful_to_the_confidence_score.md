@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2aa389ee4d47aefc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making the Classification Explanation Faithful to the Confidence Score
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mi_Making_the_Classification_Explanation_Faithful_to_the_Confidence_Score_CVPR_2026_paper.html)  
 **Code**: https://github.com/helloAI007/MHE  
 **Area**: Interpretability  
-**Keywords**: Black-box explanation, confidence faithfulness, Metropolis-Hastings sampling, perturbation-based explanation, negative contribution regions
+**Keywords**: Black-box explanation, confidence faithfulness, Metropolis-Hastings sampling, perturbation-based explanation, negative contribution regions  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/](https://en.papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/)  
 
 ## TL;DR
 This paper proposes MHE (Metropolis-Hastings Explainer), a black-box explanation method that uses MH sampling to search for masks where "the confidence remains close to the original image after partial occlusion." This ensures the confidence of the explained region strictly approximates the model's original confidence—by simultaneously identifying both positive and negative contribution regions—thereby upgrading the explanation from "class faithfulness" to "confidence faithfulness."

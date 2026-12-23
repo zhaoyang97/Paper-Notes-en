@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f90ea096eb25326
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/approximately_aligned_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/approximately_aligned_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Approximately Aligned Decoding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.01103](https://arxiv.org/abs/2410.01103)  
 **Code**: None (detailed implementation description in appendix)  
 **Area**: LLM Efficiency
-**Keywords**: constrained decoding, error avoidance, speculative sampling, probability amplification, lipogram
+**Keywords**: constrained decoding, error avoidance, speculative sampling, probability amplification, lipogram  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/approximately_aligned_decoding/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/approximately_aligned_decoding/)  
 
 ## TL;DR
 This paper proposes Approximately Aligned Decoding (AprAD), a method for constrained generation in LLMs that leverages the prefix-selection algorithm from speculative decoding. Upon encountering a constraint violation, AprAD neither reverts only one token (as in constrained generation, which causes extreme probability amplification) nor resamples entirely from scratch (as in ASAp, which incurs prohibitive computational cost). Instead, it intelligently selects a rollback position via speculative sampling, achieving a favorable trade-off between output distribution distortion and computational efficiency.

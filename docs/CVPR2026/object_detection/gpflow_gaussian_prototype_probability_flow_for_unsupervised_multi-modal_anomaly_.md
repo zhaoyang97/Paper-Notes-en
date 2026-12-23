@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6614ef9bccc322c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPFlow: Gaussian Prototype Probability Flow for Unsupervised Multi-Modal Anomaly Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6614ef9bccc322c1
 **Code**: TBD  
 **Area**: Multi-Modal Anomaly Detection (Industrial Inspection)  
 **Keywords**: Multi-modal anomaly detection, Gaussian prototypes, posterior mean flow, anisotropic contraction, few-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/](https://en.papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/)  
 
 ## TL;DR
 GPFlow models the continuous distribution of "normal" samples using a set of learnable Gaussian prototypes (mean + diagonal covariance + mixture weights), then iteratively contracts input features towards the posterior mean of the Gaussian mixture via an analytically solvable "Posterior Mean Path (PMP) router." This naturally realizes a "covariance-aware information bottleneck," significantly outperforming Prev. SOTA such as FIND in few-shot industrial multi-modal (RGB+3D) anomaly detection with only 5/10/50 normal samples.

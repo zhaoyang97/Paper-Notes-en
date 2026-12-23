@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260600995subdist
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Subliminal Learning Is Steering Vector Distillation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260600995subdist
 **OpenReview**: [https://openreview.net/forum?id=HTU3jyiPs0](https://openreview.net/forum?id=HTU3jyiPs0)  
 **Code**: [https://github.com/agu18dec/steering-vector-distillation](https://github.com/agu18dec/steering-vector-distillation)  
 **Area**: Model Compression  
-**Keywords**: subliminal learning, steering vector distillation, activation engineering, knowledge distillation, adaptive optimizers
+**Keywords**: subliminal learning, steering vector distillation, activation engineering, knowledge distillation, adaptive optimizers  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/](https://en.papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/)  
 
 ## TL;DR
 This paper demonstrates that subliminal learning in large language models is fundamentally an instance of steering vector distillation, showing that adaptive optimizers install the teacher's latent residual-stream steering direction into student parameters by suppressing outlier gradients.

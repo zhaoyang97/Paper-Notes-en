@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f2ed69ffa1ec54f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tokenization to Transfer: Do Genomic Foundation Models Learn Good Representations?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f2ed69ffa1ec54f0
 **Code**: https://github.com/m42-health/gfm-random-eval  
 **Area**: Computational Biology / Representation Learning / Foundation Model Evaluation  
 **Keywords**: Genomic Foundation Models, Unsupervised Pre-training, Tokenizer Inductive Bias, Randomly Initialized Baseline, Variant Sensitivity  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/](https://en.papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/)  
 
 ## TL;DR
 The authors systematically benchmarked 7 Genomic Foundation Models (GFMs) against their "randomly initialized weight" counterparts across 52 genomic tasks. They found that random baselines are surprisingly strong, pre-training gains are strictly gated by the tokenizer (gains are negligible for character-level but significant for subword-level), and these models fail to perceive clinically relevant single-nucleotide variants regardless of pre-training. The conclusion is that the current NLP-mimicking pre-training paradigm in genomics brings only "tokenizer-gated marginal improvements."

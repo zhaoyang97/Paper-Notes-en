@@ -14,13 +14,17 @@ content_hash: 7807e13a6146dcfd
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/riemannian_newton_methods_with_statistical_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/riemannian_newton_methods_with_statistical_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Newton Methods with Statistical Inference
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.00949](https://arxiv.org/abs/2611.00949)  
 **OpenReview**: [https://openreview.net/forum?id=gDRLZbhBji](https://openreview.net/forum?id=gDRLZbhBji)  
 **Area**: Optimization & Theory  
-**Keywords**: Riemannian Newton methods, statistical inference, Polyak-Ruppert averaging, randomized linear solvers, online covariance estimation
+**Keywords**: Riemannian Newton methods, statistical inference, Polyak-Ruppert averaging, randomized linear solvers, online covariance estimation  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/riemannian_newton_methods_with_statistical_inference/](https://en.papernotes.org/ICLR2027/optimization/riemannian_newton_methods_with_statistical_inference/)  
 
 ## TL;DR
 This paper develops a local asymptotic theory and one-pass online statistical inference framework for Polyak-Ruppert averages of inexact randomized Newton iterates on Riemannian manifolds, characterizing fresh-solver covariance inflation, an exact $1/m$ replication reduction law, and predictable preconditioner cancellation while achieving faster finite-sample convergence and valid Wald coverage over RSGD on ill-conditioned problems.

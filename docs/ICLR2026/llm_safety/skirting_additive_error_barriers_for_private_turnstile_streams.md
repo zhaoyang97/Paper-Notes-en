@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8648cf19a3ceef5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skirting Additive Error Barriers for Private Turnstile Streams
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.10360](https://arxiv.org/abs/2602.10360)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: differential privacy, continual release, turnstile stream, distinct elements, F2 moment
+**Keywords**: differential privacy, continual release, turnstile stream, distinct elements, F2 moment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/](https://en.papernotes.org/ICLR2026/llm_safety/skirting_additive_error_barriers_for_private_turnstile_streams/)  
 
 ## TL;DR
 

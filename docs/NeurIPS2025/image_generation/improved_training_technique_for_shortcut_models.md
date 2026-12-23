@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: b0281df00b71b54c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/improved_training_technique_for_shortcut_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/improved_training_technique_for_shortcut_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Training Technique for Shortcut Models (iSM)
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21250](https://arxiv.org/abs/2510.21250)  
 **Code**: Not released  
 **Area**: Image Generation
-**Keywords**: Shortcut Models, Flow Matching, Few-step Generation, CFG Guidance, Wavelet Loss, Optimal Transport, EMA Strategy
+**Keywords**: Shortcut Models, Flow Matching, Few-step Generation, CFG Guidance, Wavelet Loss, Optimal Transport, EMA Strategy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/improved_training_technique_for_shortcut_models/](https://en.papernotes.org/NeurIPS2025/image_generation/improved_training_technique_for_shortcut_models/)  
 
 ## TL;DR
 Targeting five key performance bottlenecks of Shortcut Models (compounding guidance, fixed guidance, frequency bias, self-consistency deviation, and curved trajectories), this paper proposes iSM, a unified training framework that incorporates intrinsic guidance, multi-level wavelet loss, scaling optimal transport, and twin EMA strategy, achieving substantial improvements on ImageNet 256×256 with one-step FID 5.27 and four-step FID 2.05.

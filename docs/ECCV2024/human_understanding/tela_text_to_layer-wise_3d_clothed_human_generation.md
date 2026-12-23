@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b52bf0c0dedf5db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TELA: Text to Layer-wise 3D Clothed Human Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.16748](https://arxiv.org/abs/2404.16748)  
 **Code**: [http://jtdong.com/tela_layer/](http://jtdong.com/tela_layer/)  
 **Area**: Human Understanding / 3D Generation  
-**Keywords**: 3D Human Generation, Garment Generation, Layer-wise Representation, Text-to-3D, Virtual Try-on
+**Keywords**: 3D Human Generation, Garment Generation, Layer-wise Representation, Text-to-3D, Virtual Try-on  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/](https://en.papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/)  
 
 ## TL;DR
 TELA proposes a layer-wise 3D clothed human representation and a progressive optimization strategy to generate garment-decoupled 3D human models from text descriptions, supporting applications such as layer-by-layer clothing generation and virtual try-on.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: da2b290083b01130
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Autoregressive Video Diffusion via History-Guided Cache and Residual Correction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: da2b290083b01130
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Model Acceleration  
 **Keywords**: Autoregressive Video Diffusion, Feature Caching, Error Accumulation, Training-free Acceleration, Residual Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/](https://en.papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/)  
 
 ## TL;DR
 To address the critical issue in Autoregressive Video Diffusion Models (ARDMs) where "cache approximation errors accumulate and amplify over time" during segment-by-segment generation, this paper proposes the training-free ARCache. It uses History-Guided Cache to schedule caching based on changes in history tokens (suppressing intra-segment errors) and Enhanced Residual Correction to calibrate subsequent segments using the clean residual trajectory of the first segment (preventing inter-segment drift). It achieves up to $3.13\times$ acceleration across three ARDMs with nearly lossless image quality.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 83b36f9474bf5d31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # ChordEdit: One-Step Low-Energy Transport for Image Editing
 
@@ -22,7 +25,8 @@ content_hash: 83b36f9474bf5d31
 **arXiv**: [2602.19083](https://arxiv.org/abs/2602.19083)  
 **Code**: Available (Project Page: [https://chordedit.github.io](https://chordedit.github.io))  
 **Area**: Image Generation  
-**Keywords**: Image Editing, Optimal Transport, One-step Inference, Diffusion Distillation Models, Training-free Editing
+**Keywords**: Image Editing, Optimal Transport, One-step Inference, Diffusion Distillation Models, Training-free Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/)  
 
 ## TL;DR
 

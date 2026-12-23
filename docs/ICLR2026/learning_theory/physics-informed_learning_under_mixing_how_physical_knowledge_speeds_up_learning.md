@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a75b503438c4e45e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-informed learning under mixing: How physical knowledge speeds up learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IvLVPbeoRx](https://openreview.net/forum?id=IvLVPbeoRx)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Statistical Learning  
-**Keywords**: Physics-informed regularization, dependent data, excess risk bound, Sobolev minimax rate, martingale offset complexity
+**Keywords**: Physics-informed regularization, dependent data, excess risk bound, Sobolev minimax rate, martingale offset complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/](https://en.papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/)  
 
 ## TL;DR
 Ours derives high-probability and expectation bounds for excess risk of "empirical risk minimization with physics-informed regularization" under **non-i.i.d. (dependent/mixing) data**. It proves that as long as the physical prior is "aligned" with the ground truth ($\|D(f^\star)\|_{L^2}^2\simeq 0$), the learning rate accelerates from the slow Sobolev minimax rate $O(T^{-d})$ to the $O(1/T)$ rate consistent with the i.i.d. optimal rate, **without losing effective sample size due to data dependence**.

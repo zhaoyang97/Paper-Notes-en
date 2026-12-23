@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08618d37b857bcd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/polyconf_unlocking_polymer_conformation_generation_through_hierarchical_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/polyconf_unlocking_polymer_conformation_generation_through_hierarchical_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolyConf: Unlocking Polymer Conformation Generation through Hierarchical Generative Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.08859](https://arxiv.org/abs/2504.08859)  
 **Code**: [https://polyconf-icml25.github.io](https://polyconf-icml25.github.io) (Code, models, and data are publicly available)  
 **Area**: Molecular Modeling / AI4Science  
-**Keywords**: Polymer Conformation Generation, Hierarchical Generative Models, Masked Autoregressive Models, SO(3) Diffusion Models, Molecular Dynamics
+**Keywords**: Polymer Conformation Generation, Hierarchical Generative Models, Masked Autoregressive Models, SO(3) Diffusion Models, Molecular Dynamics  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/polyconf_unlocking_polymer_conformation_generation_through_hierarchical_generati/](https://en.papernotes.org/ICML2025/computational_biology/polyconf_unlocking_polymer_conformation_generation_through_hierarchical_generati/)  
 
 ## TL;DR
 

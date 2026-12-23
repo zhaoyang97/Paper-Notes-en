@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83f5119e9f7c9a40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/copy-paste_to_mitigate_large_language_model_hallucinations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/copy-paste_to_mitigate_large_language_model_hallucinations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Copy-Paste to Mitigate Large Language Model Hallucinations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00508](https://arxiv.org/abs/2510.00508)  
 **Code**: [https://github.com/longyongchao/CopyPasteLLM](https://github.com/longyongchao/CopyPasteLLM)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Mitigation, RAG, Copy-Paste, DPO, Faithfulness
+**Keywords**: Hallucination Mitigation, RAG, Copy-Paste, DPO, Faithfulness  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/copy-paste_to_mitigate_large_language_model_hallucinations/](https://en.papernotes.org/ICLR2026/hallucination/copy-paste_to_mitigate_large_language_model_hallucinations/)  
 
 ## TL;DR
 The authors propose the Copy-Paste generation paradigm, which trains LLMs to prioritize directly copying segments from the retrieval context rather than free paraphrasing. Combined with DPO training for high copy preference, this approach improves faithfulness from 80.2% to 92.8% on counterfactual RAG benchmarks.

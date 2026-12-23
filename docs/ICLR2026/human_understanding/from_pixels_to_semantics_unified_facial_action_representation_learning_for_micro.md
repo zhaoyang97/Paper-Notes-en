@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6c23ad1ce5fb007a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Pixels to Semantics: Unified Facial Action Representation Learning for Micro-Expression Analysis
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6c23ad1ce5fb007a
 **Code**: Open-sourced (GitHub, specific link not provided in the paper)  
 **Area**: Micro-Expression Recognition / Facial Action Representation Learning / Affective Computing  
 **Keywords**: Micro-Expression Recognition (MER), Discrete Facial Action Encoding, VQ-VAE, Action Tokens, CLIP Alignment, Sparse Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/](https://en.papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/)  
 
 ## TL;DR
 This paper proposes D-FACE, which utilizes a conditional VQ-VAE pre-trained on large-scale face videos to discretize facial muscle movements between two frames into "identity- and domain-invariant" semantic-level action tokens. By employing a Transformer with sparse attention pooling and emotion-description guided CLIP alignment for micro-expression recognition, it marks the first shift in MER from relying on pixel-level motion descriptors (optical flow/frame difference) to semantic-level tokens, while simultaneously enabling cross-identity/cross-domain micro-expression generation.

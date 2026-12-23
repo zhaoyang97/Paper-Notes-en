@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24f4e437f22e088d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinePseudo: Improving Pseudo-Labelling through Temporal-Alignability for Semi-Supervised Fine-Grained Action Recognition
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.01448](https://arxiv.org/abs/2409.01448)  
 **Code**: [Available](https://daveishan.github.io/finepsuedo-webpage/)  
 **Area**: Video Understanding / Semi-Supervised Learning  
-**Keywords**: Fine-Grained Action Recognition, Pseudo-Labelling, Temporal Alignment, Semi-Supervised Learning, Metric Learning
+**Keywords**: Fine-Grained Action Recognition, Pseudo-Labelling, Temporal Alignment, Semi-Supervised Learning, Metric Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/](https://en.papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/)  
 
 ## TL;DR
 

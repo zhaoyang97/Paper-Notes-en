@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fb6bb62ea6b240a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Appearance Codes and Bilateral Grids for Driving Scene Gaussian Splatting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05280](https://arxiv.org/abs/2506.05280)  
 **Code**: [https://bigcileng.github.io/bilateral-driving](https://bigcileng.github.io/bilateral-driving)  
 **Area**: Autonomous Driving / Neural Rendering
-**Keywords**: Gaussian Splatting, Bilateral Grid, Appearance Modeling, Driving Scene, Photometric Consistency
+**Keywords**: Gaussian Splatting, Bilateral Grid, Appearance Modeling, Driving Scene, Photometric Consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/)  
 
 ## TL;DR
 A multi-scale bilateral grid pyramid is proposed to unify global appearance codes and pixel-level bilateral grids. A 3-level hierarchy (coarse→medium→fine) captures global/regional/pixel-level photometric variation respectively. By employing a luminance-guided slice-and-blend pipeline and adaptive regularization, the method addresses photometric inconsistency in driving scene 3DGS, achieving a 28.2% improvement in Chamfer Distance over OmniRe on Waymo.

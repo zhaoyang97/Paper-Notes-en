@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e56b1204aec0abc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aurora: Towards Universal Generative Multimodal Time Series Forecasting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VVJ6Ck9JBl](https://openreview.net/forum?id=VVJ6Ck9JBl)  
 **Code**: https://github.com/decisionintelligence/Aurora; Weights: https://huggingface.co/DecisionIntelligence/Aurora  
 **Area**: Time Series Forecasting / Multimodal Foundation Models  
-**Keywords**: Time Series Forecasting, Multimodal Foundation Models, Flow Matching, Zero-shot Prediction, Cross-domain Generalization
+**Keywords**: Time Series Forecasting, Multimodal Foundation Models, Flow Matching, Zero-shot Prediction, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/](https://en.papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/)  
 
 ## TL;DR
 Aurora is the first **multimodal time series foundation model**: it is pre-trained on a cross-domain corpus of "time series + textual description + endogenous images." It utilizes modality-guided attention to inject domain knowledge from text/images into time series modeling and employs "prototype-guided flow matching" for generative probabilistic forecasting. This allows it to achieve SOTA performance in both deterministic and probabilistic forecasting under zero-shot and few-shot cross-domain scenarios.

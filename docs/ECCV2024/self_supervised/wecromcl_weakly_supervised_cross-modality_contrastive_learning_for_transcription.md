@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be747accc01f8095
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeCromCL: Weakly Supervised Cross-Modality Contrastive Learning for Transcription-only Supervised Text Spotting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.19507](https://arxiv.org/abs/2407.19507)  
 **Code**: Yes ([https://github.com/ZhengyaoFang/WeCromCL](https://github.com/ZhengyaoFang/WeCromCL))  
 **Area**: Self-Supervised  
-**Keywords**: Text Detection, Weakly Supervised Learning, Cross-Modality Contrastive Learning, Transcription Supervision, Scene Text Recognition
+**Keywords**: Text Detection, Weakly Supervised Learning, Cross-Modality Contrastive Learning, Transcription Supervision, Scene Text Recognition  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/](https://en.papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/)  
 
 ## TL;DR
 

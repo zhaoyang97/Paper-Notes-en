@@ -14,13 +14,17 @@ content_hash: 4af4601b40b938ac
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teach Yourself Where to Look: On-Policy Attention Self-Distillation for Reasoning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33200](https://arxiv.org/abs/2609.33200)  
 **OpenReview**: [https://openreview.net/forum?id=3GvThWswFd](https://openreview.net/forum?id=3GvThWswFd)  
 **Area**: Reasoning  
-**Keywords**: On-Policy Self-Distillation, Attention Distillation, Privileged Information, Mathematical Reasoning, LLM Post-Training
+**Keywords**: On-Policy Self-Distillation, Attention Distillation, Privileged Information, Mathematical Reasoning, LLM Post-Training  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/](https://en.papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/)  
 
 ## TL;DR
 This paper introduces On-Policy Attention Self-Distillation (OPASD), which projects and renormalizes a privileged teacher's solution-conditioned attention onto student-visible positions to supervise where the student attends, outperforming token-only OPSD by 4.98–8.40 percentage points across three Qwen3 scales while reducing rollout tokens by 73.9% and speeding up training by 1.53x.

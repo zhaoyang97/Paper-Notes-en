@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9381471baeaf5e39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/) for clean math rendering, diagrams, and cross-venue search.
+
 # RExBench: Can coding agents autonomously implement AI research extensions?
 
 **Conference**: ACL2026  
 **arXiv**: [2506.22598](https://arxiv.org/abs/2506.22598)  
 **Code**: https://rexbench.com/  
 **Area**: Code Intelligence  
-**Keywords**: Coding Agent, AI Research Agent, Research Extension, Automated Evaluation, Code Generation Benchmark
+**Keywords**: Coding Agent, AI Research Agent, Research Extension, Automated Evaluation, Code Generation Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/](https://en.papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/)  
 
 ## TL;DR
 RExBench places coding agents into real AI paper repositories to implement expert-designed research extensions. Performance is scored via controlled execution results, revealing that even the strongest current agents achieve only about a one-third success rate, indicating a significant gap in autonomous research capabilities.

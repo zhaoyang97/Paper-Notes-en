@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 252e52f26ddd69ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/once-for-all_scalable_simultaneous_forecasting_via_equilibrium_state_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/once-for-all_scalable_simultaneous_forecasting_via_equilibrium_state_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Once-for-All: Scalable Simultaneous Forecasting via Equilibrium State Estimation
 
 **Conference**: ICML2026  
 **arXiv**: [2606.13285](https://arxiv.org/abs/2606.13285)  
 **Code**: TBD  
 **Area**: Time Series Forecasting  
-**Keywords**: Multi-system Forecasting, Equilibrium State Estimation, Cointegration Convergence, Linear Complexity, Plug-and-play
+**Keywords**: Multi-system Forecasting, Equilibrium State Estimation, Cointegration Convergence, Linear Complexity, Plug-and-play  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/once-for-all_scalable_simultaneous_forecasting_via_equilibrium_state_estimation/](https://en.papernotes.org/ICML2026/time_series/once-for-all_scalable_simultaneous_forecasting_via_equilibrium_state_estimation/)  
 
 ## TL;DR
 Aiming at scenarios where "multiple interacting systems must be predicted simultaneously" (e.g., exchange rates of 16 countries, new COVID-19 cases in hundreds of counties), this paper proposes Equilibrium State Estimation (ESE). It first estimates the "equilibrium state proportions" of all systems in one go, then performs single-pass forecasting based on the direction of current state deviation from equilibrium. This replaces the $O(n)$ training of repeated individual system predictions with linear-time single inference, achieving parity with SOTA accuracy while being 10–70× faster and providing a plug-and-play wrapper for any existing predictor.

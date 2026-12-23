@@ -14,13 +14,17 @@ content_hash: 159a65e9d6905e0c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastOPD: On-Policy Distillation for Lightweight VLA Deployment
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.02832](https://arxiv.org/abs/2610.02832)  
 **OpenReview**: [https://openreview.net/forum?id=ccYdNI4WnD](https://openreview.net/forum?id=ccYdNI4WnD)  
 **Area**: Robotics  
-**Keywords**: Vision-Language-Action, On-Policy Distillation, Flow Map, Few-Step Generation, Robot Manipulation
+**Keywords**: Vision-Language-Action, On-Policy Distillation, Flow Map, Few-Step Generation, Robot Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/](https://en.papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/)  
 
 ## TL;DR
 FastOPD combines single-state on-policy velocity distillation with arbitrary-interval midpoint self-consistency to distill 3B-6B VLA and World Action Model teachers into a 451M few-step flow-map student, retaining 84% of $\pi_{0.5}$ success rate on LIBERO in just 2 steps while cutting inference latency by 78.1% and accelerating distillation training by 5.7x over conventional on-policy distillation.

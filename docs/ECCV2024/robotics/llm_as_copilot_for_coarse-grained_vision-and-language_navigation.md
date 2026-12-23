@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 644a0ffa2a973ca8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM as Copilot for Coarse-Grained Vision-and-Language Navigation
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: LLM Agent / Robotic Navigation  
-**Keywords**: Vision-and-Language Navigation, Large Language Models, Coarse-Grained Instructions, Confusion Score, Active Help-Seeking
+**Keywords**: Vision-and-Language Navigation, Large Language Models, Coarse-Grained Instructions, Confusion Score, Active Help-Seeking  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/](https://en.papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/)  
 
 ## TL;DR
 This paper proposes the VLN-Copilot framework, where a vision-and-language navigation agent actively seeks help from an LLM when confused under coarse-grained (short and ambiguous) instructions. Acting as a copilot, the LLM generates real-time, fine-grained navigation guidance, significantly improving navigation success rates on two coarse-grained VLN datasets.

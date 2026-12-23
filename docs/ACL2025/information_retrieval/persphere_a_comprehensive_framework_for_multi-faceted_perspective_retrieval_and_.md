@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: d356819dca769fce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/persphere_a_comprehensive_framework_for_multi-faceted_perspective_retrieval_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/persphere_a_comprehensive_framework_for_multi-faceted_perspective_retrieval_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PerSphere: A Comprehensive Framework for Multi-Faceted Perspective Retrieval and Summarization
+
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/persphere_a_comprehensive_framework_for_multi-faceted_perspective_retrieval_and_/](https://en.papernotes.org/ACL2025/information_retrieval/persphere_a_comprehensive_framework_for_multi-faceted_perspective_retrieval_and_/)  
 
 | Information | Content |
 |------|------|

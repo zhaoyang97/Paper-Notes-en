@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84e7a3b4627c422d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cancer-Myth: Evaluating Large Language Models on Patient Questions with False Presuppositions
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fOXLhZIaUj](https://openreview.net/forum?id=fOXLhZIaUj)  
 **Code**: https://github.com/Bill1235813/cancer-myth  
 **Area**: Medical NLP / LLM Evaluation  
-**Keywords**: Oncology Patient Q&A, False Presuppositions, LLM Safety, Adversarial Dataset, Medical Benchmark
+**Keywords**: Oncology Patient Q&A, False Presuppositions, LLM Safety, Adversarial Dataset, Medical Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/](https://en.papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/)  
 
 ## TL;DR
 This paper constructs Cancer-Myth—an adversarial dataset verified by hemato-oncologists containing 585 oncology patient questions with false presuppositions. The study finds that leading LLMs, including GPT-5, Gemini-2.5-Pro, and Claude-4-Sonnet, achieve a success rate of no more than 43% in correcting these false presuppositions. Furthermore, mitigation techniques such as defensive prompting trigger significant over-corrections on "no-false-presupposition" questions and degrade performance on other medical benchmarks, highlighting a critical safety gap in medical LLM patient communication.

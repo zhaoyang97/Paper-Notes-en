@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 993a078c7b6d041a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skill Path: Unveiling Language Skills from Circuit Graphs
 
 **Conference**: AAAI2026 Oral  
 **arXiv**: [2410.01334](https://arxiv.org/abs/2410.01334)  
 **Code**: [GitHub](https://github.com/Zodiark-ch/Language-Skill-of-LLMs)  
 **Area**: Causal Inference
-**Keywords**: Mechanistic Interpretability, Circuit Discovery, Skill Path, Causal Mediation, Language Models
+**Keywords**: Mechanistic Interpretability, Circuit Discovery, Skill Path, Causal Mediation, Language Models  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/](https://en.papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/)  
 
 ## TL;DR
 

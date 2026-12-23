@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3fec8b61c4ef095
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Limits Virtual Agent Application? OmniBench: A Scalable Multi-Dimensional Benchmark for Essential Virtual Agent Capabilities
 
 **Conference**: ICML 2025 (Oral)  
 **arXiv**: [2506.08933](https://arxiv.org/abs/2506.08933)  
 **Code**: [https://omni-bench.github.io/](https://omni-bench.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: virtual agent, benchmark, graph-based tasks, multi-dimensional evaluation, automated pipeline
+**Keywords**: virtual agent, benchmark, graph-based tasks, multi-dimensional evaluation, automated pipeline  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/](https://en.papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/)  
 
 ## TL;DR
 This paper proposes OmniBench, a graph-based, scalable virtual agent benchmark. By synthesizing tasks of controllable complexity through an automated pipeline, combined with the OmniEval multi-dimensional evaluation framework, it generates 36K tasks across 20 application scenarios, systematically revealing the weaknesses of virtual agents across different capability dimensions.

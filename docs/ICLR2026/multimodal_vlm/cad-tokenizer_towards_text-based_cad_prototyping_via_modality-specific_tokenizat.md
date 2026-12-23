@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f74f769e702a1ad2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAD-Tokenizer: Towards Text-Based CAD Prototyping via Modality-Specific Tokenization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f74f769e702a1ad2
 **Code**: To be confirmed  
 **Area**: Multimodal / LLM for CAD  
 **Keywords**: Text-to-CAD, CAD Editing, VQ-VAE Tokenizer, Primitive-level tokens, Finite State Automata Decoding, LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/](https://en.papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/)  
 
 ## TL;DR
 A "primitive-level VQ-VAE tokenizer" is designed for CAD sequences to replace default LLM subword tokenization. It compresses sketch-extrusion pairs into discrete tokens aligned with the LLM vocabulary and employs Finite State Automata (FSA) constrained decoding. This approach unifies Text-to-CAD generation and text-driven CAD editing within a single model for the first time.

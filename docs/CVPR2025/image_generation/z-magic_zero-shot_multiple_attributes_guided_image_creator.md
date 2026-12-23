@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dd5862112fb5020
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/z-magic_zero-shot_multiple_attributes_guided_image_creator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/z-magic_zero-shot_multiple_attributes_guided_image_creator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Z-Magic: Zero-shot Multiple Attributes Guided Image Creator
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12124](https://arxiv.org/abs/2503.12124)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Multi-attribute guidance, conditional diffusion models, zero-shot generation, multi-task learning, conditional dependence modeling
+**Keywords**: Multi-attribute guidance, conditional diffusion models, zero-shot generation, multi-task learning, conditional dependence modeling  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/z-magic_zero-shot_multiple_attributes_guided_image_creator/](https://en.papernotes.org/CVPR2025/image_generation/z-magic_zero-shot_multiple_attributes_guided_image_creator/)  
 
 ## TL;DR
 

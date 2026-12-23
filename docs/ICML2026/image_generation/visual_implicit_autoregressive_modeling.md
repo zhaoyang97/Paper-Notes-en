@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d058f157b11decd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/visual_implicit_autoregressive_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/visual_implicit_autoregressive_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Implicit Autoregressive Modeling
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01220](https://arxiv.org/abs/2605.01220)  
 **Code**: https://github.com/mobiushy/VIAR  
 **Area**: Image Generation / Autoregressive Generation / Implicit Deep Models  
-**Keywords**: VAR, Deep Equilibrium, Jacobian-Free Backprop, Next-scale prediction, Adaptive Inference
+**Keywords**: VAR, Deep Equilibrium, Jacobian-Free Backprop, Next-scale prediction, Adaptive Inference  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/visual_implicit_autoregressive_modeling/](https://en.papernotes.org/ICML2026/image_generation/visual_implicit_autoregressive_modeling/)  
 
 ## TL;DR
 This paper integrates Deep Equilibrium (DEQ) implicit fixed-point layers into the next-scale autoregressive framework of VAR. By utilizing Stochastic Jacobian-Free Backpropagation to achieve constant-memory training, the authors compress the 2 billion parameters of VAR-d30 to 770 million. At inference, the number of iterations per scale becomes a "tunable knob"—maintaining an FID of 2.16 and sFID of 8.07 on ImageNet-256, while reducing the peak memory on a single 4090 from 19.24GB to 8.53GB and increasing throughput from 15.16 to 32.08 img/s.

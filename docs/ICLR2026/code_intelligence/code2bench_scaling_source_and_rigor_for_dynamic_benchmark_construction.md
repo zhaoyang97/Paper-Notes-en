@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6de217ca11403e7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Code2Bench: Scaling Source and Rigor for Dynamic Benchmark Construction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QZmKyAy1VK](https://openreview.net/forum?id=QZmKyAy1VK)  
 **Code**: https://code2bench.github.io/  
 **Area**: Code Intelligence / Benchmarking  
-**Keywords**: Code Generation Evaluation, Dynamic Benchmarks, Property-Based Testing (PBT), Data Contamination, Dependency Classification
+**Keywords**: Code Generation Evaluation, Dynamic Benchmarks, Property-Based Testing (PBT), Data Contamination, Dependency Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/](https://en.papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/)  
 
 ## TL;DR
 To address the persistent issues of "static sources prone to contamination" and "superficial testing" in code generation evaluation, this paper proposes the **Dual Scaling** philosophy. It dynamically extracts problems from real-world repositories based on model knowledge cutoff dates (Scaling the Source) and automatically generates high-rigor test suites using Property-Based Testing (PBT) coupled with a 100% branch-coverage "Great Filter" (Scaling the Rigor). The instantiated end-to-end framework, Code2Bench, produces a benchmark (Code2Bench-2509) featuring native Python and Java instances, providing fine-grained diagnostics for 10 mainstream LLMs.

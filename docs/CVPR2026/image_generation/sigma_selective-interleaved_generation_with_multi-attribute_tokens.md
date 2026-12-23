@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f595d2f956f159c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIGMA: Selective-Interleaved Generation with Multi-Attribute Tokens
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SIGMA_Selective-Interleaved_Generation_with_Multi-Attribute_Tokens_CVPR_2026_paper.html)  
 **Code**: https://github.com/auihund/SIGMA  
 **Area**: Image Generation / Diffusion Models / Controllable Generation  
-**Keywords**: Multi-conditional generation, unified diffusion Transformer, attribute tokens, interleaved conditions, attention mask
+**Keywords**: Multi-conditional generation, unified diffusion Transformer, attribute tokens, interleaved conditions, attention mask  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/](https://en.papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/)  
 
 ## TL;DR
 SIGMA performs post-training on the unified diffusion Transformer (Bagel) by assigning dedicated attribute tokens like "style / subject / identity / layout" to each reference image. It inputs multiple reference images and text as a "text-image interleaved" sequence into the model, and utilizes an "intra-group attention mask" to prevent attribute leakage between different reference images. This represents the first study to enable a unified generative model to support multi-conditional, multi-reference combinatorial controllable generation.

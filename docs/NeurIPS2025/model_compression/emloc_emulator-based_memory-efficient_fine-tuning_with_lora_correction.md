@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0d81892050a34ddd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMLoC: Emulator-based Memory-efficient Fine-tuning with LoRA Correction
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.12015](https://arxiv.org/abs/2506.12015)  
 **Code**: [https://hsi-che-lin.github.io/EMLoC](https://hsi-che-lin.github.io/EMLoC)  
 **Area**: Model Compression  
-**Keywords**: Memory-efficient fine-tuning, LoRA, Model compression, SVD, Low-rank approximation
+**Keywords**: Memory-efficient fine-tuning, LoRA, Model compression, SVD, Low-rank approximation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/](https://en.papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/)  
 
 ## TL;DR
 EMLoC performs activation-aware SVD on the original model to build a lightweight emulator for LoRA fine-tuning, and introduces a LoRA correction algorithm to resolve the misalignment between the emulator and the original model. This reduces fine-tuning memory overhead to the level of inference, allowing a 38B model to be fine-tuned on a single 24GB GPU.

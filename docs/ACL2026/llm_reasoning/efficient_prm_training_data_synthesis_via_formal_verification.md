@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 993a0372e8efc124
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/efficient_prm_training_data_synthesis_via_formal_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/efficient_prm_training_data_synthesis_via_formal_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient PRM Training Data Synthesis via Formal Verification
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2505.15960](https://arxiv.org/abs/2505.15960)  
 **Code**: [GitHub](https://github.com/psunlpgroup/FoVer)  
 **Area**: LLM Reasoning  
-**Keywords**: PRM, Formal Verification, Step-level Labels, Z3, Isabelle
+**Keywords**: PRM, Formal Verification, Step-level Labels, Z3, Isabelle  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/efficient_prm_training_data_synthesis_via_formal_verification/](https://en.papernotes.org/ACL2026/llm_reasoning/efficient_prm_training_data_synthesis_via_formal_verification/)  
 
 ## TL;DR
 

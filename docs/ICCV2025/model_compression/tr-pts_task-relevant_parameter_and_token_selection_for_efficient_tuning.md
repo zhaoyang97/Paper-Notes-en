@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bcac8f08f93876b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TR-PTS: Task-Relevant Parameter and Token Selection for Efficient Tuning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22872](https://arxiv.org/abs/2507.22872)  
 **Code**: [https://github.com/synbol/TR-PTS](https://github.com/synbol/TR-PTS)  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning
-**Keywords**: PEFT, Vision Transformer, Token Selection, Fisher Information Matrix, Parameter Selection
+**Keywords**: PEFT, Vision Transformer, Token Selection, Fisher Information Matrix, Parameter Selection  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/](https://en.papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/)  
 
 ## TL;DR
 

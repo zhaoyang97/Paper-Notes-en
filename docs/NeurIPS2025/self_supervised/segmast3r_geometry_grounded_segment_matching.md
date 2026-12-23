@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e2d35ebcc1d8fd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegMASt3R: Geometry Grounded Segment Matching
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.05051](https://arxiv.org/abs/2510.05051)  
 **Code**: To be confirmed  
 **Area**: Robotics
-**Keywords**: Wide-baseline matching, MASt3R, semantic segmentation, Sinkhorn matching, 3D instance mapping
+**Keywords**: Wide-baseline matching, MASt3R, semantic segmentation, Sinkhorn matching, 3D instance mapping  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/](https://en.papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/)  
 
 ## TL;DR
 SegMASt3R augments the pretrained MASt3R 3D foundation model with a lightweight segmentation feature head and a differentiable Sinkhorn matching layer. By leveraging 3D geometric priors, it achieves robust semantic segment matching under extreme viewpoint changes (up to 180°), attaining an AUPRC of 83.6% on the 135–180° baseline (vs. 17% for SAM2).

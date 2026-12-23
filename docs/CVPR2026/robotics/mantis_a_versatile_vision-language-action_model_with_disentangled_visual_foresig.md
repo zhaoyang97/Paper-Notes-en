@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05c0d6e7f4a17959
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mantis: A Versatile Vision-Language-Action Model with Disentangled Visual Foresight
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Mantis_A_Versatile_Vision_Language_Action_Model_with_Disentangled_Visual_Foresight_CVPR_2026_paper.html)  
 **Code**: https://github.com/SJTU-DENG-Lab/Mantis  
 **Area**: Robotics / VLA Models  
-**Keywords**: Vision-Language-Action model, visual foresight, latent actions, DiT, progressive training
+**Keywords**: Vision-Language-Action model, visual foresight, latent actions, DiT, progressive training  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/](https://en.papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/)  
 
 ## TL;DR
 Mantis decouples "future frame prediction" from the VLA backbone—using a set of latent action queries and an independent Diffusion Transformer (DiT) head to generate future frames. This allows the backbone to output only compact inter-frame dynamics as action supervision signals, preserving the benefits of visual foresight while maintaining backbone capacity for language understanding and reasoning. It achieves a 96.7% success rate on LIBERO and outperforms π0.5 in instruction following and generalization on real robots.

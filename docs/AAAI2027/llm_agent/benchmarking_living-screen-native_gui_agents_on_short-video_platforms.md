@@ -12,6 +12,9 @@ tags:
 content_hash: f1b4b073b0243ce2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: f1b4b073b0243ce2
 **Code**: [https://github.com/BITHLP/LivingScreen](https://github.com/BITHLP/LivingScreen)  
 **Area**: LLM Agent  
 **Keywords**: GUI agents, short video, active observation, information efficiency  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/](https://en.papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/)  
 
 ## TL;DR
 

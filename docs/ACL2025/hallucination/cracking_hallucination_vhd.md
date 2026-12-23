@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfb3d7c6e3fc5905
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/cracking_hallucination_vhd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/cracking_hallucination_vhd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cracking the Code of Hallucination in LVLMs with Vision-aware Head Divergence
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.13949](https://arxiv.org/abs/2412.13949)  
 **Code**: [VHR](https://github.com/jinghan1he/VHR)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Mitigation, Vision-aware Head Divergence, Attention Head Analysis, Language Bias, Training-free Decoding
+**Keywords**: Hallucination Mitigation, Vision-aware Head Divergence, Attention Head Analysis, Language Bias, Training-free Decoding  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/cracking_hallucination_vhd/](https://en.papernotes.org/ACL2025/hallucination/cracking_hallucination_vhd/)  
 
 ## TL;DR
 

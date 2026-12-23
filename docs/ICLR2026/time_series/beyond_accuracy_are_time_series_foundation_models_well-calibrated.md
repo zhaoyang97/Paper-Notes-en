@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f2955c096984cea0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Accuracy: Are Time Series Foundation Models Well-Calibrated?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f2955c096984cea0
 **Code**: [https://github.com/Coaster41/Beyond-Accuracy-TSFM-Calibration](https://github.com/Coaster41/Beyond-Accuracy-TSFM-Calibration)  
 **Area**: Time Series Foundation Models / Uncertainty Calibration  
 **Keywords**: Time Series Foundation Models, Probabilistic Calibration, PCE, Overconfidence, Autoregressive Forecasting, Prediction Heads  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/](https://en.papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/)  
 
 ## TL;DR
 The authors evaluate 5 Time Series Foundation Models (TSFMs) and 2 traditional baselines using a metric system specifically designed to measure "calibration rather than sharpness." They find that TSFMs not only provide more accurate point predictions but also consistently outperform baselines in probabilistic calibration, without exhibiting the systematic overconfidence typical of vision or language foundation models.

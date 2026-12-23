@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a419af87113e025
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/affordgrasp_cross-modal_diffusion_for_affordance-aware_grasp_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/affordgrasp_cross-modal_diffusion_for_affordance-aware_grasp_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # AffordGrasp: Cross-Modal Diffusion for Affordance-Aware Grasp Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.08021](https://arxiv.org/abs/2603.08021)  
 **Code**: [Project Page](https://affordgrasp.github.io/)  
 **Area**: Robotics  
-**Keywords**: Grasp Synthesis, Affordance, Cross-Modal Diffusion, Hand-Object Interaction, Semantic Instructions
+**Keywords**: Grasp Synthesis, Affordance, Cross-Modal Diffusion, Hand-Object Interaction, Semantic Instructions  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/affordgrasp_cross-modal_diffusion_for_affordance-aware_grasp_synthesis/](https://en.papernotes.org/CVPR2026/robotics/affordgrasp_cross-modal_diffusion_for_affordance-aware_grasp_synthesis/)  
 
 ## TL;DR
 AffordGrasp presents a diffusion-based cross-modal framework that synthesizes physically feasible and semantically consistent human hand grasp poses from text instructions and object point clouds. By leveraging affordance-guided latent space diffusion and a Distribution Adjustment Module (DAM), it significantly outperforms existing methods across four benchmarks.

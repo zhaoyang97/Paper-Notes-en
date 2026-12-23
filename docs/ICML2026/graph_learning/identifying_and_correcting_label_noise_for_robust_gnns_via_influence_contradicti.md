@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 331b5fe9665a600d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/identifying_and_correcting_label_noise_for_robust_gnns_via_influence_contradicti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/identifying_and_correcting_label_noise_for_robust_gnns_via_influence_contradicti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifying and Correcting Label Noise for Robust GNNs via Influence Contradiction
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.17469](https://arxiv.org/abs/2601.17469)  
 **Code**: https://github.com/wayc04/ICGNN  
 **Area**: Graph Learning / GNN Robustness / Noisy Labels  
-**Keywords**: Graph Neural Networks, Noisy Labels, Influence Contradiction, Graph Diffusion, GMM
+**Keywords**: Graph Neural Networks, Noisy Labels, Influence Contradiction, Graph Diffusion, GMM  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/identifying_and_correcting_label_noise_for_robust_gnns_via_influence_contradicti/](https://en.papernotes.org/ICML2026/graph_learning/identifying_and_correcting_label_noise_for_robust_gnns_via_influence_contradicti/)  
 
 ## TL;DR
 ICGNN defines the "Influence Contradiction Score" (ICS) on graph diffusion matrices to measure the suspicion of node labels from both structural and attribute perspectives. It utilizes a Gaussian Mixture Model (GMM) soft thresholding to identify dirty labels and performs convex combination soft correction based on neighbor predictions, outperforming specialized methods such as NRGNN, RTGNN, CGNN, and ProCon across six graph benchmarks.

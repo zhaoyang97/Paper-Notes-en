@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: e0bc49cb32eb0c43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoBench: Rethinking Multimodal Geometric Problem-Solving via Hierarchical Evaluation
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/FrontierX-Lab/GeoBench](https://github.com/FrontierX-Lab/GeoBench)  
 **Area**: Multimodal / VLM Geometric Reasoning Evaluation  
 **Keywords**: Geometric problem solving, hierarchical evaluation, formal verification, MLLM, reasoning diagnosis, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/](https://en.papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/)  
 
 ## TL;DR
 GeoBench utilizes the formal engine TrustGeoGen to generate 1021 verifiable synthetic geometry problems. Based on the van Hiele cognitive model, geometric reasoning is decomposed into four levels and six tasks ("Visual Perception → Goal Planning → Theorem Application → Self-reflection & Backtracking"), shifting VLM evaluation from "final answer only" to "diagnosing specific bottlenecks."

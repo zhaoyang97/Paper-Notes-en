@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50c155e23d69afb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/training-free_detection_of_generated_videos_via_spatial-temporal_likelihoods/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/training-free_detection_of_generated_videos_via_spatial-temporal_likelihoods/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-free Detection of Generated Videos via Spatial-Temporal Likelihoods
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 50c155e23d69afb4
 **Code**: Available  
 **Area**: Image Generation  
 **Keywords**: Zero-shot detection, generated video detection, likelihood estimation, whitening transform, spatial-temporal modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/training-free_detection_of_generated_videos_via_spatial-temporal_likelihoods/](https://en.papernotes.org/CVPR2026/image_generation/training-free_detection_of_generated_videos_via_spatial-temporal_likelihoods/)  
 
 ## TL;DR
 

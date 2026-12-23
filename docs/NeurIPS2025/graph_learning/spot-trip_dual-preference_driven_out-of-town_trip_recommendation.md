@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f00273e117be14bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/spot-trip_dual-preference_driven_out-of-town_trip_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/spot-trip_dual-preference_driven_out-of-town_trip_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPOT-Trip: Dual-Preference Driven Out-of-Town Trip Recommendation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01705](https://arxiv.org/abs/2506.01705)  
 **Code**: Not available  
 **Area**: Graph Learning
-**Keywords**: Trip recommendation, knowledge graph, neural ODE, temporal point process, static-dynamic preference fusion
+**Keywords**: Trip recommendation, knowledge graph, neural ODE, temporal point process, static-dynamic preference fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/spot-trip_dual-preference_driven_out-of-town_trip_recommendation/](https://en.papernotes.org/NeurIPS2025/graph_learning/spot-trip_dual-preference_driven_out-of-town_trip_recommendation/)  
 
 ## TL;DR
 

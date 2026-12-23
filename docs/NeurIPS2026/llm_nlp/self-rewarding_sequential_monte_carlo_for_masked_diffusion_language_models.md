@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: 5db53040eeb2e361
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Rewarding Sequential Monte Carlo for Masked Diffusion Language Models
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: 5db53040eeb2e361
 **OpenReview**: [https://openreview.net/forum?id=gFBldFk335](https://openreview.net/forum?id=gFBldFk335)  
 **Code**: [https://github.com/Algolzw/self-rewarding-smc](https://github.com/Algolzw/self-rewarding-smc)  
 **Area**: LLM (Other)  
-**Keywords**: Masked Diffusion Language Models, Sequential Monte Carlo, Self-Rewarding, Inference-time Scaling, Particle Resampling
+**Keywords**: Masked Diffusion Language Models, Sequential Monte Carlo, Self-Rewarding, Inference-time Scaling, Particle Resampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/](https://en.papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/)  
 
 ## TL;DR
 Addressing the myopic path collapse of masked diffusion language models caused by greedy step-wise confidence remasking, this paper proposes Self-Rewarding Sequential Monte Carlo (SR-SMC), which rigorously derives trajectory-level cumulative confidence as particle importance weights to steer diffusion sampling toward globally high-confidence solutions without extra training or external reward verifiers.

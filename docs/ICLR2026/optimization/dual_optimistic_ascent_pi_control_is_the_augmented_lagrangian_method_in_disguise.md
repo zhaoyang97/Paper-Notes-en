@@ -15,10 +15,14 @@ date: 2026-05-08
 content_hash: 75fbf3b459572d57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Optimistic Ascent (PI Control) is the Augmented Lagrangian Method in Disguise
 
 **Conference**: ICLR 2026  
-**arXiv**: [2509.22500](https://arxiv.org/abs/2509.22500)
+**arXiv**: [2509.22500](https://arxiv.org/abs/2509.22500)  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise/](https://en.papernotes.org/ICLR2026/optimization/dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise/)  
 
 **Code**: [GitHub](https://github.com/juan43ramirez/pi-control-is-alm)  
 **Area**: Optimization Theory  

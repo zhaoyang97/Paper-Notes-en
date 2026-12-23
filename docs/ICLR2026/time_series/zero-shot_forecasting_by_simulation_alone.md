@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af0149ef72164b04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-shot Forecasting by Simulation Alone
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZOLUTSU5gk](https://openreview.net/forum?id=ZOLUTSU5gk)  
 **Code**: To be confirmed  
 **Area**: Time-series Forecasting / Zero-shot Learning / Synthetic Data  
-**Keywords**: Zero-shot forecasting, Time-series simulation, SARIMA, Synthetic data pre-training, Foundation models
+**Keywords**: Zero-shot forecasting, Time-series simulation, SARIMA, Synthetic data pre-training, Foundation models  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/](https://en.papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/)  
 
 ## TL;DR
 This paper proposes SarSim0—a fast time-series simulator based entirely on stable SARIMA processes. It is used to generate approximately 1 billion purely synthetic sequences online to pre-train general forecasting backbones. This enables small models to match or even exceed the forecasting accuracy of large foundation models (Chronos, MOIRAI, TimesFM) trained on real data under a strict zero-shot protocol. Furthermore, a "student surpasses teacher" phenomenon (neural networks exceeding the AutoARIMA that generated their training data) is observed on GiftEval.

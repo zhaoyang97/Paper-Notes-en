@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29da0c5e6e2f80e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # DASH: Deterministic Attention Scheduling for High-throughput Reproducible LLM Training
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bMi5ssfPoM](https://openreview.net/forum?id=bMi5ssfPoM)  
 **Code**: https://github.com/SJTU-Liquid/deterministic-FA3  
 **Area**: LLM Efficiency / GPU Kernel Optimization / Training Systems / Reproducibility / Attention  
-**Keywords**: Deterministic Training, FlashAttention, Backward Scheduling, Critical Path, Pipeline Bubble
+**Keywords**: Deterministic Training, FlashAttention, Backward Scheduling, Critical Path, Pipeline Bubble  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/](https://en.papernotes.org/ICLR2026/llm_efficiency/dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/)  
 
 ## TL;DR
 DASH abstracts deterministic attention backward propagation as a DAG scheduling problem with the goal of minimizing critical path length. By employing two complementary strategies—"Descending Q-Tile Iteration" and "Shift Scheduling"—it eliminates pipeline bubbles, achieving up to a $1.28\times$ throughput improvement for deterministic attention backward operators on H800 compared to FlashAttention-3's deterministic mode, making reproducible LLM training nearly cost-free.

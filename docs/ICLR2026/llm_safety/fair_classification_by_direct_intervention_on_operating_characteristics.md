@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 6536f12425fd5b65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Classification by Direct Intervention on Operating Characteristics
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 6536f12425fd5b65
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Group fairness, ROC convex hull, post-processing, linear fractional constraints, demographic parity, equalized odds, predictive parity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/](https://en.papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/)  
 
 ## TL;DR
 Instead of searching in the classifier space, this work directly performs geometric optimization on the **group-level ROC convex hulls (operating characteristic space)** of a pre-trained classifier. It first locates the optimal operating point that satisfies multiple fairness constraints and then post-processes the base classifier using minimal label flipping to reach that point, satisfying multiple fairness metrics like DP, EO, and PP with near-oracle accuracy loss.

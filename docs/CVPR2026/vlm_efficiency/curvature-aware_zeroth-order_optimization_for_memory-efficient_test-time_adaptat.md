@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4bcad65adeaa3198
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curvature-Aware Zeroth-Order Optimization for Memory-Efficient Test-Time Adaptation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4bcad65adeaa3198
 **Code**: https://github.com/Hollyming/CAZO  
 **Area**: Model Compression / Test-Time Adaptation  
 **Keywords**: Zeroth-Order Optimization, Test-Time Adaptation, Curvature-Aware, Low-Rank Hessian, Memory-Efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/](https://en.papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/)  
 
 ## TL;DR
 For memory-constrained on-device Test-Time Adaptation (TTA), this paper utilizes **forward-only, backpropagation-free** Zeroth-Order (ZO) optimization to fine-tune a lightweight adapter. Observing that the Hessian remains low-rank and changes slowly during TTA, the authors replace isotropic random perturbations with **curvature-aware anisotropic perturbations**. This significantly reduces the variance of ZO gradient estimates, achieving a SOTA 69.0% on ImageNet-C while saving approximately 70% VRAM compared to BP-based methods.

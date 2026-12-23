@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e4055dc99cc31b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLoE: Expert Consistency Learning for Missing Modality Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.09316](https://arxiv.org/abs/2603.09316)  
 **Code**: None  
 **Area**: Medical Images  
-**Keywords**: missing modality, multimodal segmentation, expert consistency, brain tumor, MRI
+**Keywords**: missing modality, multimodal segmentation, expert consistency, brain tumor, MRI  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/](https://en.papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/)  
 
 ## TL;DR
 This paper proposes the CLoE framework, which reformulates the robustness challenge of missing modality segmentation as a decision-level expert consistency control problem. It reduces expert drift through dual-branch constraints: Modality Expert Consistency (MEC) globally and Region Expert Consistency (REC) regionally. A lightweight gating network is employed to convert consistency scores into reliability weights to guide feature fusion, outperforming SOTA methods on BraTS 2020 and MSD Prostate.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e3f9772ff33348f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaffold Diffusion: Sparse Multi-Category Voxel Structure Generation with Discrete Diffusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.00062](https://arxiv.org/abs/2509.00062)  
 **Code**: [https://scaffold.deepexploration.org/](https://scaffold.deepexploration.org/) (Online Demo)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Discrete diffusion models, voxel generation, sparse structures, 3D generation, Minecraft
+**Keywords**: Discrete diffusion models, voxel generation, sparse structures, 3D generation, Minecraft  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/](https://en.papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/)  
 
 ## TL;DR
 

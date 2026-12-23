@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6029b8398b1104d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/streambridge_turning_your_offline_video_large_language_model_into_a_proactive_st/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/streambridge_turning_your_offline_video_large_language_model_into_a_proactive_st/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamBridge: Turning Your Offline Video Large Language Model into a Proactive Streaming Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.05467](https://arxiv.org/abs/2505.05467)  
 **Code**: N/A  
 **Area**: Video Understanding / Streaming Video LLM
-**Keywords**: Streaming Video Understanding, Video-LLM, Proactive Response, Multi-turn Interaction, Activation Model
+**Keywords**: Streaming Video Understanding, Video-LLM, Proactive Response, Multi-turn Interaction, Activation Model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/streambridge_turning_your_offline_video_large_language_model_into_a_proactive_st/](https://en.papernotes.org/NeurIPS2025/llm_nlp/streambridge_turning_your_offline_video_large_language_model_into_a_proactive_st/)  
 
 ## TL;DR
 

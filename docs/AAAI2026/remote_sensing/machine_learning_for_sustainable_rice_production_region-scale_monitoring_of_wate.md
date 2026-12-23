@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64561613662c93ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/remote_sensing/machine_learning_for_sustainable_rice_production_region-scale_monitoring_of_wate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/remote_sensing/machine_learning_for_sustainable_rice_production_region-scale_monitoring_of_wate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Machine Learning for Sustainable Rice Production: Region-Scale Monitoring of Water-Saving Practices in Punjab, India
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.08605](https://arxiv.org/abs/2507.08605)  
 **Code**: [GitHub](https://github.com/microsoft/rice-irrigation-mapping-s1s2)  
 **Area**: Remote Sensing / Agricultural Monitoring
-**Keywords**: Rice cultivation monitoring, water-saving practices, Sentinel-1 SAR, dimensional classification, direct-seeded rice (DSR)
+**Keywords**: Rice cultivation monitoring, water-saving practices, Sentinel-1 SAR, dimensional classification, direct-seeded rice (DSR)  
+**Web**: [https://en.papernotes.org/AAAI2026/remote_sensing/machine_learning_for_sustainable_rice_production_region-scale_monitoring_of_wate/](https://en.papernotes.org/AAAI2026/remote_sensing/machine_learning_for_sustainable_rice_production_region-scale_monitoring_of_wate/)  
 
 ## TL;DR
 This paper proposes a dimensional classification approach that decouples the recognition of water-saving rice practices into two independent binary classification tasks — a seeding dimension (DSR vs. PTR) and an irrigation dimension (AWD vs. CF). Using only Sentinel-1 SAR imagery, the method achieves seeding F1=0.80 and irrigation F1=0.74, and performs large-scale inference over 3 million+ parcels in Punjab, with district-level adoption rates strongly correlated with government statistics (Spearman ρ=0.69).

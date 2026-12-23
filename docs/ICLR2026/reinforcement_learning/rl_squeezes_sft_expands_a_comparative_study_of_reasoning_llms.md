@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a5f44c5c165bc65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_squeezes_sft_expands_a_comparative_study_of_reasoning_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_squeezes_sft_expands_a_comparative_study_of_reasoning_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL Squeezes, SFT Expands: A Comparative Study of Reasoning LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N2lMNqJsBw](https://openreview.net/forum?id=N2lMNqJsBw)  
 **Code**: https://github.com/kohseim/rl_squeezes_sft_expands (Available)  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: RLVR, SFT Distillation, Reasoning Path, Reasoning Graph, Two-stage Training
+**Keywords**: RLVR, SFT Distillation, Reasoning Path, Reasoning Graph, Two-stage Training  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_squeezes_sft_expands_a_comparative_study_of_reasoning_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_squeezes_sft_expands_a_comparative_study_of_reasoning_llms/)  
 
 ## TL;DR
 Transcending the "accuracy-only" perspective, this paper proposes an analysis framework to quantify reasoning processes at both **trajectory-level** and **step-level (reasoning graph)** granularities. By systematically comparing the distinct shaping effects of RL and SFT on reasoning LLMs, it concludes that RL "squeezes" while SFT "expands" the reasoning space, providing a mechanistic explanation for why the "SFT followed by RL" two-stage training paradigm is effective.

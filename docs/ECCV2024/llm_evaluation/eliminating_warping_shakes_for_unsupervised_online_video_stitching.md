@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd0e89adbc995bc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eliminating Warping Shakes for Unsupervised Online Video Stitching
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.06378](https://arxiv.org/abs/2403.06378)  
 **Code**: Yes ([https://github.com/nie-lang/StabStitch](https://github.com/nie-lang/StabStitch))  
 **Area**: LLM Evaluation  
-**Keywords**: Video stitching, video stabilization, warping shake, unsupervised learning, online processing
+**Keywords**: Video stitching, video stabilization, warping shake, unsupervised learning, online processing  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/](https://en.papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/)  
 
 ## TL;DR
 

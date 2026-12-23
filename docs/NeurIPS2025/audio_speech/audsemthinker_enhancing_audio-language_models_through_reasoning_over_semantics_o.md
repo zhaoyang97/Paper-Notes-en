@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26b7ca5c1f661ba0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # AudSemThinker: Enhancing Audio-Language Models through Reasoning over Semantics of Sound
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.14142](https://arxiv.org/abs/2505.14142)  
 **Code**: [https://github.com/GLJS/AudSemThinker](https://github.com/GLJS/AudSemThinker)  
 **Area**: Audio & Speech
-**Keywords**: Audio Reasoning, Semantic Descriptors, GRPO, Chain-of-Thought, Multimodal
+**Keywords**: Audio Reasoning, Semantic Descriptors, GRPO, Chain-of-Thought, Multimodal  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/](https://en.papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/)  
 
 ## TL;DR
 AudSemThinker introduces a structured semantic reasoning framework for audio-language models by defining 9 categories of sound semantic descriptors (who/what/how/when/where, etc.). Built on Qwen2.5-Omni-7B and trained via SFT + GRPO (with verifiable rewards and length constraints), the model produces three-stage outputs in the format \<think\>\<semantic_elements\>\<answer\>, achieving 66.70% on the MMAU benchmark—surpassing Audio-Reasoner (61.71%) and Qwen2.5-Omni (65.60%).

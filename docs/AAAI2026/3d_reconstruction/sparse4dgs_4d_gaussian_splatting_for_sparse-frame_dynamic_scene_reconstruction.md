@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 12b8e19813e75b1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/sparse4dgs_4d_gaussian_splatting_for_sparse-frame_dynamic_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/sparse4dgs_4d_gaussian_splatting_for_sparse-frame_dynamic_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse4DGS: 4D Gaussian Splatting for Sparse-Frame Dynamic Scene Reconstruction
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: 12b8e19813e75b1b
 **Code**: [Project Page](https://ChangyueShi.github.io/Sparse4DGS)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Dynamic Scene Reconstruction, 4D Gaussian Splatting, Sparse Frames, Texture-Aware, Stochastic Gradient Langevin Dynamics  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/sparse4dgs_4d_gaussian_splatting_for_sparse-frame_dynamic_scene_reconstruction/](https://en.papernotes.org/AAAI2026/3d_reconstruction/sparse4dgs_4d_gaussian_splatting_for_sparse-frame_dynamic_scene_reconstruction/)  
 
 ## TL;DR
 

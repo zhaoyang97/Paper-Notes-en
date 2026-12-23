@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bf2da9856a55a7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoL: Longer than Longer, Scaling Video Generation to Hour
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_LoL_Longer_than_Longer_Scaling_Video_Generation_to_Hour_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Autoregressive long video, attention sink, RoPE, sink-collapse, streaming generation
+**Keywords**: Autoregressive long video, attention sink, RoPE, sink-collapse, streaming generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/](https://en.papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/)  
 
 ## TL;DR
 Addressing the "sink-collapse" phenomenon in autoregressive ultra-long video generation—where the video suddenly reverts to the first few frames—this paper identifies its root cause as "multi-dimensional phase synchronization + multi-head attention homogenization" induced by RoPE periodicity. The authors propose **Multi-Head RoPE Jitter**, a **training-free** method that perturbs the RoPE base frequency per head to break such synchronization. Combined with causal VAE sliding window decoding, this work achieves real-time, streaming, and nearly quality-lossless **infinite** video generation for the first time (demonstrated up to 12 hours).

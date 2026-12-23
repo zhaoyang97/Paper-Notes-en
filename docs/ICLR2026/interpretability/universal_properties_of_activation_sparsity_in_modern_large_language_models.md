@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f9a02553b43fa5f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Properties of Activation Sparsity in Modern Large Language Models
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.00454](https://arxiv.org/abs/2509.00454)  
 **Code**: [GitHub](https://github.com/fszatkowski/activation-sparsity-benchmarking)  
 **Area**: Interpretability  
-**Keywords**: activation sparsity, LLM acceleration, GLU architecture, critical sparsity, top-p sparsification, diffusion LLM
+**Keywords**: activation sparsity, LLM acceleration, GLU architecture, critical sparsity, top-p sparsification, diffusion LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/](https://en.papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/)  
 
 ## TL;DR
 This paper provides a systematic study of activation sparsity in modern LLMs (GLU architecture + SiLU/GELU). It proposes a universal top-p sparsification framework and a "critical sparsity" metric, finding that activation sparsity increases monotonically with model scale. Input sparsification is identified as the most practical training-free acceleration scheme, and the authors demonstrate for the first time that diffusion-based LLMs also exhibit significant activation sparsity.

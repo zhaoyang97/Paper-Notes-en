@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b501b2d79e5e668
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Bayesianization for Low-Rank Adapters of Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.05723](https://arxiv.org/abs/2412.05723)  
 **Code**: [https://github.com/Wang-ML-Lab/bayesian-peft](https://github.com/Wang-ML-Lab/bayesian-peft)  
 **Area**: Optimization
-**Keywords**: Bayesian inference, LoRA, uncertainty estimation, LLM, training-free
+**Keywords**: Bayesian inference, LoRA, uncertainty estimation, LLM, training-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/](https://en.papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/)  
 
 ## TL;DR
 

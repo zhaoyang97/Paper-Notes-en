@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35dffd2146a74c2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisualLens: Personalization through Task-Agnostic Visual History
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.16034](https://arxiv.org/abs/2411.16034)  
 **Code**: None  
 **Area**: Recommender Systems
-**Keywords**: Multimodal Recommendation, Visual History, Personalization, MLLM, User Profiling
+**Keywords**: Multimodal Recommendation, Visual History, Personalization, MLLM, User Profiling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/](https://en.papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/)  
 
 ## TL;DR
 This paper proposes VisualLens, a framework that leverages users' task-agnostic visual history (everyday photos) to enable cross-domain personalized recommendation via spectrum user profiles and multimodal large language models. On the newly constructed Google Review-V and Yelp-V datasets, VisualLens surpasses GPT-4o by 2–5% in Hit@3.

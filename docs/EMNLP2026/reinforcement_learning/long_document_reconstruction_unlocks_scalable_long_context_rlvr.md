@@ -14,12 +14,16 @@ date: 2026-11-08
 content_hash: 214f11d312a8f0cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/reinforcement_learning/long_document_reconstruction_unlocks_scalable_long_context_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/reinforcement_learning/long_document_reconstruction_unlocks_scalable_long_context_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long Document Reconstruction Unlocks Scalable Long-Context RLVR
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.135/)  
 **Area**: Reinforcement Learning  
-**Keywords**: Reinforcement Learning, Long-Context Understanding, Document Reconstruction, Verifiable Rewards, GRPO
+**Keywords**: Reinforcement Learning, Long-Context Understanding, Document Reconstruction, Verifiable Rewards, GRPO  
+**Web**: [https://en.papernotes.org/EMNLP2026/reinforcement_learning/long_document_reconstruction_unlocks_scalable_long_context_rlvr/](https://en.papernotes.org/EMNLP2026/reinforcement_learning/long_document_reconstruction_unlocks_scalable_long_context_rlvr/)  
 
 ## TL;DR
 This paper introduces an unsupervised Reinforcement Learning with Verifiable Rewards (RLVR) framework that masks paragraphs in raw long documents and trains LLMs via GRPO to reconstruct their original order, deriving objective, automated verifiable rewards and complexity curricula directly from intrinsic text structures without any human QA annotation or teacher model distillation.

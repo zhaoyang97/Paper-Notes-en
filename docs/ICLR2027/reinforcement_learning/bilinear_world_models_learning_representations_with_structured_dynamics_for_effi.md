@@ -14,13 +14,17 @@ content_hash: bf33ffcffd6c7d78
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bilinear World Models: Learning Representations with Structured Dynamics for Efficient Control
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36305](https://arxiv.org/abs/2609.36305)  
 **OpenReview**: [https://openreview.net/forum?id=EKdVFcc2Vm](https://openreview.net/forum?id=EKdVFcc2Vm)  
 **Area**: Reinforcement Learning  
-**Keywords**: World Models, JEPA, Bilinear Dynamics, Koopman Embeddings, Gauss–Newton Planning
+**Keywords**: World Models, JEPA, Bilinear Dynamics, Koopman Embeddings, Gauss–Newton Planning  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/](https://en.papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/)  
 
 ## TL;DR
 Bilinear World Models restrict JEPA latent dynamics to a Cholesky-QR normalized bilinear parameterization that enforces action recoverability by construction, enabling a reduced-subspace Gauss–Newton planner that matches or exceeds SOTA control success while cutting planning time by nearly three orders of magnitude and unlocking long-horizon and 20 Hz real-time control.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97be1487085b5485
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoSANE: Learning Geospatial Representations from Models, Not Data
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hanna_GeoSANE_Learning_Geospatial_Representations_from_Models_Not_Data_CVPR_2026_paper.html)  
 **Code**: https://hsg-aiml.github.io/GeoSANE/  
 **Area**: Remote Sensing / Weight-Space Learning  
-**Keywords**: Remote Sensing Foundation Models, Weight-Space Learning, Model Foundry, Weight Generation, Latent Space Sampling
+**Keywords**: Remote Sensing Foundation Models, Weight-Space Learning, Model Foundry, Weight Generation, Latent Space Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/](https://en.papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/)  
 
 ## TL;DR
 GeoSANE treats the **weights themselves** of 103 off-the-shelf remote sensing models as training data. It utilizes a weight-space autoencoder to learn a shared latent representation across all models. New "ready-to-fine-tune" model weights are then sampled and decoded from this latent space for a target architecture. This shifts remote sensing pre-training from "learning from satellite data" to "learning from models." Generated models consistently outperform training-from-scratch and rival or exceed SOTA Remote Sensing Foundation Models (RSFMs) across ten datasets for classification, segmentation, and detection.

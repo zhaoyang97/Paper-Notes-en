@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4b48c67db7edc29f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Length Controlled Generation for Black-box LLMs
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 4b48c67db7edc29f
 **Authors**: Yuxuan Gu, Wenjie Wang, Xiaocheng Feng, Weihong Zhong, Kun Zhu, Lei Huang, Tat-Seng Chua, Bing Qin  
 **Institution**: Harbin Institute of Technology, National University of Singapore, Peng Cheng Laboratory  
 **Area**: LLM/NLP / Controllable Text Generation  
-**Keywords**: Length Control, Black-box LLMs, Metropolis-Hastings Sampling, Importance Sampling, Iterative Inference, Tuning-Free
+**Keywords**: Length Control, Black-box LLMs, Metropolis-Hastings Sampling, Importance Sampling, Iterative Inference, Tuning-Free  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/](https://en.papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/)  
 
 ## TL;DR
 

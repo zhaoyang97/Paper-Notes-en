@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31481f9b908650b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Train Till You Drop: Towards Stable and Robust Source-free Unsupervised 3D Domain Adaptation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.04409](https://arxiv.org/abs/2409.04409)  
 **Code**: Yes  
 **Area**: Autonomous Driving  
-**Keywords**: Source-Free Domain Adaptation, 3D Semantic Segmentation, LiDAR, Training Stability, Hyperparameter Selection
+**Keywords**: Source-Free Domain Adaptation, 3D Semantic Segmentation, LiDAR, Training Stability, Hyperparameter Selection  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/](https://en.papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/)  
 
 ## TL;DR
 

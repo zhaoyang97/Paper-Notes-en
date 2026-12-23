@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0728472f8a78a49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/) for clean math rendering, diagrams, and cross-venue search.
+
 # UPLiFT: Efficient Pixel-Dense Feature Upsampling with Local Attenders
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Walmer_UPLiFT_Efficient_Pixel_Dense_Feature_Upsampling_with_Local_Attenders_CVPR_2026_paper.html)  
 **Code**: https://github.com/mwalmer-umd/UPLiFT/ (Available)  
 **Area**: Representation Learning / Feature Upsampling / General Vision  
-**Keywords**: Feature Upsampling, Local Attention, Linear Complexity, DINOv2, VAE Features
+**Keywords**: Feature Upsampling, Local Attention, Linear Complexity, DINOv2, VAE Features  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/](https://en.papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/)  
 
 ## TL;DR
 UPLiFT uses a weight-sharing convolutional $2\times$ decoder to iteratively upsample low-resolution features from pretrained backbones (e.g., DINOv2) to pixel-level density. It introduces a **Local Attender** operator based entirely on fixed local offsets to replace cross-attention, reducing complexity from quadratic to linear while maintaining semantic consistency and avoiding "upsampling semantic drift"—outperforming existing upsamplers in segmentation and depth estimation with faster speeds.

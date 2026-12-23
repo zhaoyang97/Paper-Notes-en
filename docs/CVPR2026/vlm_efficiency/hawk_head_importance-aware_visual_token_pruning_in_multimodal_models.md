@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 971978518694059a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/hawk_head_importance-aware_visual_token_pruning_in_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/hawk_head_importance-aware_visual_token_pruning_in_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAWK: Head Importance-Aware Visual Token Pruning in Multimodal Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.07812](https://arxiv.org/abs/2604.07812)  
 **Code**: [https://github.com/peppery77/HAWK.git](https://github.com/peppery77/HAWK.git)  
 **Area**: Multimodal VLM / LLM Efficiency  
-**Keywords**: visual token pruning, attention head importance, multimodal inference acceleration, training-free, text-guided attention
+**Keywords**: visual token pruning, attention head importance, multimodal inference acceleration, training-free, text-guided attention  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/hawk_head_importance-aware_visual_token_pruning_in_multimodal_models/](https://en.papernotes.org/CVPR2026/vlm_efficiency/hawk_head_importance-aware_visual_token_pruning_in_multimodal_models/)  
 
 ## TL;DR
 Ours proposes HAWK, a head importance-aware visual token pruning method. It dynamically evaluates visual token importance by combining offline-calculated head contribution weights with text-guided attention scores. On Qwen2.5-VL, it retains 96.0% of original performance after pruning 80.2% of visual tokens, while reducing inference latency by 26%.

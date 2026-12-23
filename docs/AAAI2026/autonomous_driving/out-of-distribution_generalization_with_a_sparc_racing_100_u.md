@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8b7d9a4aa5b443d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/out-of-distribution_generalization_with_a_sparc_racing_100_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/out-of-distribution_generalization_with_a_sparc_racing_100_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARC: OOD Generalization for Controlling 100 Unseen Vehicles with a Single Policy
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.09737](https://arxiv.org/abs/2511.09737)  
 **Code**: [https://github.com/bramgrooten/sparc](https://github.com/bramgrooten/sparc)  
 **Area**: Reinforcement Learning / Policy Generalization / Autonomous Driving
-**Keywords**: OOD Generalization, Contextual Reinforcement Learning, Single-Phase Adaptation, Gran Turismo, SPARC
+**Keywords**: OOD Generalization, Contextual Reinforcement Learning, Single-Phase Adaptation, Gran Turismo, SPARC  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/out-of-distribution_generalization_with_a_sparc_racing_100_u/](https://en.papernotes.org/AAAI2026/autonomous_driving/out-of-distribution_generalization_with_a_sparc_racing_100_u/)  
 
 ## TL;DR
 

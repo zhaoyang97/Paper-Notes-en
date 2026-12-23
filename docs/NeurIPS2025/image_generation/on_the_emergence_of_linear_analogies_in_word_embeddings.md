@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc0bf53903bacbdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Emergence of Linear Analogies in Word Embeddings
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18651](https://arxiv.org/abs/2505.18651)  
 **Code**: [GitHub](https://github.com/DJKorchinski/linear-analogies-word-embedding-reproduction)  
 **Area**: Representation Learning / NLP Theory
-**Keywords**: Word Embeddings, Linear Analogies, Word2Vec, PMI Matrix, Semantic Attributes
+**Keywords**: Word Embeddings, Linear Analogies, Word2Vec, PMI Matrix, Semantic Attributes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/](https://en.papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/)  
 
 ## TL;DR
 

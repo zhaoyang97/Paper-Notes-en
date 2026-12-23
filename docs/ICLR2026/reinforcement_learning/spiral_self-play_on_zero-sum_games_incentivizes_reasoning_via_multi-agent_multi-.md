@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 866708162ac8ba8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: 866708162ac8ba8e
 - **Code**: [https://github.com/spiral-rl/spiral](https://github.com/spiral-rl/spiral)
 - **Area**: Reinforcement Learning
 - **Keywords**: self-play, zero-sum games, multi-agent RL, reasoning, LLM, transfer learning
+- **Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-/](https://en.papernotes.org/ICLR2026/reinforcement_learning/spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-/)
 
 ## TL;DR
 The SPIRAL framework is proposed, enabling LLMs to undergo self-play training in multi-turn zero-sum games. By stabilizing training through Role-conditioned Advantage Estimation (RAE), it improves reasoning capabilities by up to 10% without domain-specific data and identifies complementary cognitive skills developed across different games.

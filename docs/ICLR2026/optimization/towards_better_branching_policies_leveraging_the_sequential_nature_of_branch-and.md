@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 89aa1c93a128f38b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Better Branching Policies: Leveraging the Sequential Nature of Branch-and-Bound Tree
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 89aa1c93a128f38b
 **Code**: https://github.com/doctor-watson626/Mamba-Branching/  
 **Area**: Combinatorial Optimization / Learned Branching Policies  
 **Keywords**: Branch-and-Bound, MILP, Variable Branching, Mamba, Contrastive Learning, Imitation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/](https://en.papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/)  
 
 ## TL;DR
 This paper proposes Mamba-Branching: explicitly modeling the Branch-and-Bound (B&B) solving process as a sequence of branching paths from the root to the optimal solution node. By utilizing Mamba with linear complexity for ultra-long sequence modeling and pre-training discriminative embeddings for candidate variables via contrastive learning, it outperforms all existing neural branching policies on heterogeneous MILPs and surpasses SCIP's default `relpscost` rule with faster convergence on difficult instances.

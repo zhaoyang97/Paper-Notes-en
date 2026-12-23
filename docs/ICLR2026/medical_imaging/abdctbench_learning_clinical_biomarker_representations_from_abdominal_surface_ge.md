@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 77aefb372a76f763
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # AbdCTBench: Learning Clinical Biomarker Representations from Abdominal Surface Geometry
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 77aefb372a76f763
 **Paper**: [Project Page](https://stair-lab.github.io/AbdCTBench/)  
 **Code**: https://stair-lab.github.io/AbdCTBench/ (Available)  
 **Area**: Medical Imaging  
-**Keywords**: Body composition analysis, surface geometry, clinical biomarkers, dataset benchmark, non-invasive screening
+**Keywords**: Body composition analysis, surface geometry, clinical biomarkers, dataset benchmark, non-invasive screening  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/](https://en.papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/)  
 
 ## TL;DR
 The authors extracted 2D body surface mesh images from 23,506 abdominal CT scans of 18,719 patients, paired them with 16 CT biomarkers and hundreds of disease/comorbidity labels to construct AbdCTBench—the first and largest "surface geometry $\rightarrow$ internal body composition" dataset. Systematically evaluating 7 mainstream vision architectures, they demonstrated that external abdominal geometry alone can predict clinical indicators such as age (MAE 6.22 years), mortality (AUROC 0.839), and diabetes with chronic complications (AUROC 0.801), paving the way for radiation-free, low-cost consumer-grade health screening.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b84e8a45706b226d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniM2AE: Multi-modal Masked Autoencoders with Unified 3D Representation for 3D Perception in Autonomous Driving
 
 **Conference**: ECCV 2024  
 **arXiv**: [2308.10421](https://arxiv.org/abs/2308.10421)  
 **Code**: [https://github.com/hollow-503/UniM2AE](https://github.com/hollow-503/UniM2AE)  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-modal Masked Autoencoders, Self-Supervised Pre-training, 3D Voxel Space, LiDAR-Camera Fusion, BEV Perception
+**Keywords**: Multi-modal Masked Autoencoders, Self-Supervised Pre-training, 3D Voxel Space, LiDAR-Camera Fusion, BEV Perception  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/](https://en.papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/)  
 
 ## TL;DR
 This paper proposes UniM2AE, a multi-modal self-supervised pre-training framework. By projecting image and LiDAR point cloud features into a unified 3D voxel space (which retains the height dimension unlike BEV) and designing a Multi-modal 3D Interactive Module (MMIM) for efficient cross-modal interaction, it achieves superior performance improvements in 3D detection (+1.2% NDS) and BEV segmentation (+6.5% mIoU) compared to independent pre-training and simple concatenation baselines.

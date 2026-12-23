@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fbf9ccbc6713fbf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantics-Enhanced Retrieval-Augmented Time Series Forecasting
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: fbf9ccbc6713fbf1
 **Code**: To be confirmed  
 **Area**: Time Series Forecasting / Retrieval-Augmentation  
 **Keywords**: Time Series Forecasting, Retrieval-Augmented Generation, Multi-modal Retrieval, Semantic Retrieval, Non-stationary  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/](https://en.papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/)  
 
 ## TL;DR
 SERAF adds a "semantic retrieval" path to retrieval-augmented time series forecasting: it automatically translates each historical time series segment into a structured text description (season/trend/volatility). By retrieving two sets of "similar past + corresponding future" based on both numerical and text semantic similarity and adaptively fusing them, the model can identify historical patterns that are "numerically dissimilar but inherently isomorphic" in non-stationary series. It outperforms pure numerical retrieval SOTAs across seven real-world datasets.

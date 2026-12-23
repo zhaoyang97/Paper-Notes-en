@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a9fccab70252632
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/ng_gs_nerf_guided_3d_gaussian_splatting_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/ng_gs_nerf_guided_3d_gaussian_splatting_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # NG-GS: NeRF-Guided 3D Gaussian Splatting Segmentation
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.14706](https://arxiv.org/abs/2604.14706)  
 **Code**: [github.com/BJTU-KD3D/NG-GS](https://github.com/BJTU-KD3D/NG-GS)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, segmentation, NeRF, boundary refinement, hash encoding
+**Keywords**: 3D Gaussian Splatting, segmentation, NeRF, boundary refinement, hash encoding  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/ng_gs_nerf_guided_3d_gaussian_splatting_segmentation/](https://en.papernotes.org/CVPR2026/3d_understanding/ng_gs_nerf_guided_3d_gaussian_splatting_segmentation/)  
 
 ## TL;DR
 

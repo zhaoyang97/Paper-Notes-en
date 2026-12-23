@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 64259c6867d42d68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Learning on Large Graphs using a Densifying Regularity Lemma
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 64259c6867d42d68
 **Code**: [https://anonymous.4open.science/r/IBGNN](https://anonymous.4open.science/r/IBGNN)  
 **Area**: Graph Learning / Large-scale Graph Neural Networks  
 **Keywords**: Weak Regularity Lemma, Low-rank Graph Approximation, Directed Graphs, Sparse Graph Densification, Weighted Cut Norm, IBG-NN  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/](https://en.papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/)  
 
 ## TL;DR
 This paper proposes "Intersecting Block Graphs" (IBG)—a low-rank decomposition representing large directed sparse graphs as a superposition of $K \ll N$ intersecting bipartite blocks. It proves a "densifying" version of the Weak Regularity Lemma, ensuring that the required number of blocks $K$ depends only on the approximation precision and is independent of graph scale or sparsity. Consequently, IBG-based neural networks achieve SOTA performance on node classification, spatio-temporal prediction, and knowledge graph completion with $O(N)$ (rather than $O(E)$) time and space complexity.

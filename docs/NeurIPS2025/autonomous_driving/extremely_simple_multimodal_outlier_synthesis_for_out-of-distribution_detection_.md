@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b6f8e4cffccc5d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/extremely_simple_multimodal_outlier_synthesis_for_out-of-distribution_detection_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/extremely_simple_multimodal_outlier_synthesis_for_out-of-distribution_detection_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extremely Simple Multimodal Outlier Synthesis for Out-of-Distribution Detection and Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16985](https://arxiv.org/abs/2505.16985)  
 **Code**: [https://github.com/mona4399/FeatureMixing](https://github.com/mona4399/FeatureMixing)  
 **Area**: Autonomous Driving
-**Keywords**: OOD Detection, OOD Segmentation, Multimodal, Outlier Synthesis, Feature Mixing
+**Keywords**: OOD Detection, OOD Segmentation, Multimodal, Outlier Synthesis, Feature Mixing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/extremely_simple_multimodal_outlier_synthesis_for_out-of-distribution_detection_/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/extremely_simple_multimodal_outlier_synthesis_for_out-of-distribution_detection_/)  
 
 ## TL;DR
 This paper proposes Feature Mixing — an extremely simple multimodal outlier synthesis method that generates OOD samples by randomly swapping $N$ dimensions across features from two modalities for training regularization. It provides theoretical guarantees that synthesized outliers reside in low-likelihood regions of the ID distribution with bounded deviation, achieves state-of-the-art performance across 8 datasets and 4 modality combinations, and runs 10×–370× faster than NP-Mix.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84e92ac01e51d457
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Black Hole to Galaxy: Neural Operator Framework for Accretion and Feedback Dynamics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.01576](https://arxiv.org/abs/2512.01576)  
 **Code**: None  
 **Area**: Scientific Computing
-**Keywords**: Neural Operator, Black Hole Accretion, Multi-scale Simulation, Sub-grid Model, GRMHD
+**Keywords**: Neural Operator, Black Hole Accretion, Multi-scale Simulation, Sub-grid Model, GRMHD  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/](https://en.papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/)  
 
 ## TL;DR
 A Neural Operator-based "sub-grid black hole" model is proposed to learn the small-scale (GR)MHD time-evolution operator $u_t \to u_{t+\Delta T}$, replacing hand-crafted closure rules embedded in a multi-level direct numerical simulation framework. This work achieves, for the first time, the capture of intrinsic variability in accretion-driven feedback, with a speedup of $\sim 10^5\times$.

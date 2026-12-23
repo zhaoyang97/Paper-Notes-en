@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e2dca4bdd6cc58a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/mitigating_multimodal_hallucinations_via_gradient-based_self-reflection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/mitigating_multimodal_hallucinations_via_gradient-based_self-reflection/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # Mitigating Multimodal Hallucinations via Gradient-based Self-Reflection
 
@@ -23,7 +26,8 @@ content_hash: e2dca4bdd6cc58a8
 **arXiv**: [2509.03113](https://arxiv.org/abs/2509.03113)  
 **Code**: Undisclosed  
 **Area**: Hallucination Detection  
-**Keywords**: Multimodal Hallucination, Gradient Attribution, Constrained Decoding, Co-occurrence Bias, Text-Visual Bias, Inference-stage Mitigation
+**Keywords**: Multimodal Hallucination, Gradient Attribution, Constrained Decoding, Co-occurrence Bias, Text-Visual Bias, Inference-stage Mitigation  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/mitigating_multimodal_hallucinations_via_gradient-based_self-reflection/](https://en.papernotes.org/CVPR2026/hallucination/mitigating_multimodal_hallucinations_via_gradient-based_self-reflection/)  
 
 ## TL;DR
 

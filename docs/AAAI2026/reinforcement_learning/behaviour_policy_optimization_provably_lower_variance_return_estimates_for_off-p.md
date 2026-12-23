@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95d7c3804fe70122
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/behaviour_policy_optimization_provably_lower_variance_return_estimates_for_off-p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/behaviour_policy_optimization_provably_lower_variance_return_estimates_for_off-p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Behaviour Policy Optimization: Provably Lower Variance Return Estimates for Off-Policy Reinforcement Learning
 
 **Conference**: AAAI2026
 **arXiv**: [2511.10843](https://arxiv.org/abs/2511.10843)  
 **Code**: [sacktock/BPO](https://github.com/sacktock/BPO)  
 **Area**: Reinforcement Learning
-**Keywords**: off-policy reinforcement learning, variance reduction, importance sampling, behaviour policy, policy gradient
+**Keywords**: off-policy reinforcement learning, variance reduction, importance sampling, behaviour policy, policy gradient  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/behaviour_policy_optimization_provably_lower_variance_return_estimates_for_off-p/](https://en.papernotes.org/AAAI2026/reinforcement_learning/behaviour_policy_optimization_provably_lower_variance_return_estimates_for_off-p/)  
 
 ## TL;DR
 

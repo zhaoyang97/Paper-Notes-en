@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a7efa7b3a6e4a60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartAgent: A Multimodal Agent for Visually Grounded Reasoning in Complex Chart Question Answering
 
 **Conference**: ACL2026  
 **arXiv**: [2510.04514](https://arxiv.org/abs/2510.04514)  
 **Code**: TBD  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: Chart Question Answering, Visually Grounded Reasoning, Tool-Augmented Agent, ReAct, Visual Self-Verification
+**Keywords**: Chart Question Answering, Visually Grounded Reasoning, Tool-Augmented Agent, ReAct, Visual Self-Verification  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/](https://en.papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/)  
 
 ## TL;DR
 ChartAgent transforms chart question answering from "textual chain-of-thought" to "acting on the image itself." By using a suite of chart-specific visual tools (segmenting pie slices, isolating bars, locating axes) within a ReAct loop and performing self-verification on intermediate visualizations, it achieves gains of up to 16.07% on ChartBench / ChartX for unannotated and numerical-heavy challenges, with a 17.31% improvement on the unannotated subset.

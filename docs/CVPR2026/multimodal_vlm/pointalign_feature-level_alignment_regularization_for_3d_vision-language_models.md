@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8088eefeb835106a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointAlign: Feature-Level Alignment Regularization for 3D Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00412](https://arxiv.org/abs/2603.00412)  
 **Code**: [https://github.com/yharoldsu0627/PointAlign](https://github.com/yharoldsu0627/PointAlign)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D point cloud understanding, Vision-language models, Feature alignment, Geometry preservation, Regularization
+**Keywords**: 3D point cloud understanding, Vision-language models, Feature alignment, Geometry preservation, Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/)  
 
 ## TL;DR
 PointAlign is proposed to apply feature-level alignment regularization on point cloud tokens in the intermediate layers of a 3D VLM's LLM (aligned with Q-Former outputs). By training only lightweight alignment projectors and LoRA adapters, it effectively prevents the degradation of geometric information during language modeling, achieving a 7.50pp improvement in open-vocabulary classification.

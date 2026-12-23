@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 43786ff906dab400
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/provable_scaling_laws_for_the_testtime_compute_of_large_lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/provable_scaling_laws_for_the_testtime_compute_of_large_lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable Scaling Laws for the Test-Time Compute of Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.19477](https://arxiv.org/abs/2411.19477)  
 **Code**: [GitHub](https://github.com/pan-x-c/AgentScope/tree/feature/pxc/paper_provable/examples/paper_provable_scaling_law)  
 **Area**: LLM Reasoning
-**Keywords**: test-time compute, scaling laws, knockout, league, pairwise comparison, Best-of-N, provable guarantees
+**Keywords**: test-time compute, scaling laws, knockout, league, pairwise comparison, Best-of-N, provable guarantees  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/provable_scaling_laws_for_the_testtime_compute_of_large_lang/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/provable_scaling_laws_for_the_testtime_compute_of_large_lang/)  
 
 ## TL;DR
 

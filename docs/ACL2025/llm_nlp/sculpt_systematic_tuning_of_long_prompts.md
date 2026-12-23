@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e0c910abd45134d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/sculpt_systematic_tuning_of_long_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/sculpt_systematic_tuning_of_long_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCULPT: Systematic Tuning of Long Prompts
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 9e0c910abd45134d
 **Code**: None  
 **Area**: LLM NLP  
 **Keywords**: prompt optimization, long prompts, hierarchical tree structure, critic-actor framework, prompt engineering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/sculpt_systematic_tuning_of_long_prompts/](https://en.papernotes.org/ACL2025/llm_nlp/sculpt_systematic_tuning_of_long_prompts/)  
 
 ## TL;DR
 

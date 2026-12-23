@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 2ef600d974b9bc88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/sparse_imagination_for_efficient_visual_world_model_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/sparse_imagination_for_efficient_visual_world_model_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Imagination for Efficient Visual World Model Planning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.01392](https://arxiv.org/abs/2506.01392)  
 **Code**: None (based on DINO-WM framework)  
 **Area**: Robotics  
-**Keywords**: world model, sparse tokens, MPC, DINO, VLA, token dropout, planning efficiency
+**Keywords**: world model, sparse tokens, MPC, DINO, VLA, token dropout, planning efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/sparse_imagination_for_efficient_visual_world_model_planning/](https://en.papernotes.org/ICLR2026/robotics/sparse_imagination_for_efficient_visual_world_model_planning/)  
 
 ## TL;DR
 This paper proposes Sparse Imagination, which achieves significant inference acceleration (reducing planning time by ~50% at a 50% dropout rate) in ViT patch token-based world model planning through random token dropout and random grouped attention training. A key finding is that simple random dropout outperforms complex token selection methods because static importance ranking suffers from a "blind spot problem" in dynamic planning scenarios.

@@ -9,13 +9,17 @@ date: 2026-05-08
 content_hash: d75b2a57c5dd32d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/scalable_non-equivariant_3d_molecule_generation_via_rotational_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/scalable_non-equivariant_3d_molecule_generation_via_rotational_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Non-Equivariant 3D Molecule Generation via Rotational Alignment
 
 > **Conference**: ICML 2025
 > **arXiv**: [2506.10186](https://arxiv.org/abs/2506.10186)
 > **Code**: [GitHub](https://github.com/skeletondyh/RADM)
 > **Area**: Molecule Generation / Diffusion Models
-> **Keywords**: 3D Molecule Generation, Non-Equivariant, Rotational Alignment, Latent Diffusion, AutoEncoder
+> **Keywords**: 3D Molecule Generation, Non-Equivariant, Rotational Alignment, Latent Diffusion, AutoEncoder  
+> **Web**: [https://en.papernotes.org/ICML2025/computational_biology/scalable_non-equivariant_3d_molecule_generation_via_rotational_alignment/](https://en.papernotes.org/ICML2025/computational_biology/scalable_non-equivariant_3d_molecule_generation_via_rotational_alignment/)  
 
 ## TL;DR
 

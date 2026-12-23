@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 699a4d69f31ba75e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProFuser: Progressive Fusion of Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2408.04998](https://arxiv.org/abs/2408.04998)  
 **Code**: None  
 **Area**: LLM NLP
-**Keywords**: model fusion, progressive fusion, multi-model ensemble, knowledge distillation
+**Keywords**: model fusion, progressive fusion, multi-model ensemble, knowledge distillation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/](https://en.papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/)  
 
 ## TL;DR
 ProFuser is proposed to comprehensively identify the strengths of each source model across different dimensions via dual-mode advantage assessment (training-mode Min-CE + inference-mode Reward Model voting), and then integrates the complementary capabilities of heterogeneous LLMs into a single target model through a progressive fusion strategy (inference mode first → training mode second, as an easy-to-hard curriculum), achieving an average improvement of 1.65% across 6 benchmarks covering knowledge, reasoning, and safety.

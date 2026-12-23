@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c849aa0f50354873
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/reinforcement_learning/bypass_back-propagation_optimization-based_structural_pruning_for_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/reinforcement_learning/bypass_back-propagation_optimization-based_structural_pruning_for_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bypass Back-propagation: Optimization-based Structural Pruning for Large Language Models via Policy Gradient
 
 **Conference**: ACL 2025  
 **Link**: [ACL Anthology](https://aclanthology.org/2025.acl-long.1421/)
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Structural Pruning, Policy Gradient, Backpropagation-Free, Bernoulli Distribution, LLM Compression
+**Keywords**: Structural Pruning, Policy Gradient, Backpropagation-Free, Bernoulli Distribution, LLM Compression  
+**Web**: [https://en.papernotes.org/ACL2025/reinforcement_learning/bypass_back-propagation_optimization-based_structural_pruning_for_large_language/](https://en.papernotes.org/ACL2025/reinforcement_learning/bypass_back-propagation_optimization-based_structural_pruning_for_large_language/)  
 
 ## TL;DR
 

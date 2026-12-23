@@ -12,6 +12,9 @@ tags:
   - "credit assignment"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning from Rich Feedback with Distributional DAgger
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=6ux7PyTXx9](https://openreview.net/forum?id=6ux7PyTXx9)  
 **Code**: [https://github.com/rishabh-1086/distIL](https://github.com/rishabh-1086/distIL)  
 **Area**: Reinforcement Learning  
-**Keywords**: reinforcement learning, imitation learning, DAgger, self-distillation, credit assignment
+**Keywords**: reinforcement learning, imitation learning, DAgger, self-distillation, credit assignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/)  
 
 ## TL;DR
 Addressing the lack of credit assignment in RLVR and the failure of prior self-distillation objectives (reverse KL, Jensen-Shannon) to guarantee monotonic policy improvement, this paper proposes DistIL, a distributional DAgger algorithm with forward cross-entropy and future-aware sequence-level credit assignment, achieving monotonic improvement guarantees, sublinear regret, and significant Pass@N improvements.

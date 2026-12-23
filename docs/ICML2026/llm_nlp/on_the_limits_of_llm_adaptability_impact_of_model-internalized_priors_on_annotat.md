@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 955f1b174e27533a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Limits of LLM Adaptability: Impact of Model-Internalized Priors on Annotation
 
 **Conference**: ICML 2026 Oral Spotlight  
 **arXiv**: [2606.00467](https://arxiv.org/abs/2606.00467)  
 **Code**: To be confirmed  
 **Area**: Social Computing / LLM Reliability  
-**Keywords**: LLM Annotation, Model-Internalized Priors, Decision Stickiness, Prompt Steerability, Confidence Calibration
+**Keywords**: LLM Annotation, Model-Internalized Priors, Decision Stickiness, Prompt Steerability, Confidence Calibration  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/](https://en.papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/)  
 
 ## TL;DR
 Through large-scale experiments on toxicity detection (9 models × 5 datasets), this paper finds that LLM annotation performance is primarily determined by **definition alignment** rather than text memorization. Model-internalized priors render the vast majority of zero-shot errors "resilient" to prompt-based correction—even when explicit definitions and examples are provided, **two-thirds of errors** remain uncorrectable (rescue rate of only 34.8%), and confidence scores cannot be used to detect definition errors.

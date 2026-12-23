@@ -14,13 +14,17 @@ content_hash: f1d72aac052dc6cc
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive Dual Smoothing for Column Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.34740](https://arxiv.org/abs/2609.34740)  
 **OpenReview**: [https://openreview.net/forum?id=Q07fDe8K4W](https://openreview.net/forum?id=Q07fDe8K4W)  
 **Area**: Optimization  
-**Keywords**: Column Generation, Dual Smoothing, Dual Stabilization, Linear Programming, ML for Optimization
+**Keywords**: Column Generation, Dual Smoothing, Dual Stabilization, Linear Programming, ML for Optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/](https://en.papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/)  
 
 ## TL;DR
 This paper introduces Predictive Dual Smoothing, which trains a lightweight row-wise MLP offline on standard column generation trajectories to predict RMP duals $k$ iterations ahead as a forward-looking smoothing reference point, reducing paired runtime ratios to 0.630 on cutting stock and 0.041 on generalized assignment while preserving exact LP optimality via reduced-cost checks and fallback pricing.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 25595f12993ce9f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/sama_towards_multi-turn_referential_grounded_video_chat_with_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/sama_towards_multi-turn_referential_grounded_video_chat_with_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAMA: Towards Multi-Turn Referential Grounded Video Chat with Large Language Models
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 25595f12993ce9f5
 **Authors**: Ye Sun, Hao Zhang, Henghui Ding, Tiehua Zhang, Xingjun Ma, Yu-Gang Jiang
 **Code**: None  
 **Area**: Video Understanding / Video Dialogue
-**Keywords**: Video grounding, multi-turn dialogue, spatio-temporal understanding, SAM, Video LMM
+**Keywords**: Video grounding, multi-turn dialogue, spatio-temporal understanding, SAM, Video LMM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/sama_towards_multi-turn_referential_grounded_video_chat_with_large_language_mode/](https://en.papernotes.org/NeurIPS2025/video_understanding/sama_towards_multi-turn_referential_grounded_video_chat_with_large_language_mode/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce630ac4f980d155
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Transformers in Time Series Forecasting: A Case Study on MOIRAI
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iAPSx90gwJ](https://openreview.net/forum?id=iAPSx90gwJ)  
 **Code**: None  
 **Area**: Time Series  
-**Keywords**: Time Series Forecasting, Transformer Theory, In-context Learning, Autoregressive, Generalization Bound
+**Keywords**: Time Series Forecasting, Transformer Theory, In-context Learning, Autoregressive, Generalization Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai/](https://en.papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai/)  
 
 ## TL;DR
 This paper theoretically answers "why Transformers (especially MOIRAI) are so powerful in time series forecasting" by proving that a Transformer can fit an autoregressive (AR) model on input sequences via gradient descent through in-context learning. It further demonstrates how MOIRAI's any-variate encoding and attention mechanism automatically parallelize AR regressions of arbitrary numbers of covariates into a single set of weights, providing a pre-training generalization bound of $O(1/\sqrt{nT})$ under Dobrushin conditions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4aef9a9c64a7499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/scalable_circuit_learning_for_interpreting_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/scalable_circuit_learning_for_interpreting_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Circuit Learning for Interpreting Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.16939](https://arxiv.org/abs/2606.16939)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: Mechanistic Interpretability, Circuit Discovery, Sparse Autoencoders, Sparse Regression, Lasso
+**Keywords**: Mechanistic Interpretability, Circuit Discovery, Sparse Autoencoders, Sparse Regression, Lasso  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/scalable_circuit_learning_for_interpreting_large_language_models/](https://en.papernotes.org/ICML2026/interpretability/scalable_circuit_learning_for_interpreting_large_language_models/)  
 
 ## TL;DR
 CircuitLasso transforms "circuit discovery in mechanistic interpretability" from expensive intervention-based methods into a **sparse linear regression (Lasso) surrogate**. By using only observational data and relying on $\ell_1$ penalties plus block upper-triangular constraints to identify sparse dependency skeletons between components, it enables circuit discovery directly in high-dimensional SAE feature spaces for the first time. It achieves near-SOTA structural accuracy on InterpBench with a 2–3× speedup and applies the discovered circuits to downstream domain generalization debiasing.

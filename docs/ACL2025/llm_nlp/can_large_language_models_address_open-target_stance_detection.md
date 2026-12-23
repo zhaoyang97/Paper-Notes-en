@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cd4224ee976478a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Large Language Models Address Open-Target Stance Detection?
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.00222](https://arxiv.org/abs/2409.00222)  
 **Code**: [AbuUbaida/opentarget](https://github.com/AbuUbaida/opentarget)  
 **Area**: LLM/NLP  
-**Keywords**: stance detection, open-target, zero-shot, LLM evaluation, target generation, NLP
+**Keywords**: stance detection, open-target, zero-shot, LLM evaluation, target generation, NLP  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/](https://en.papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/)  
 
 ## TL;DR
 This paper proposes the Open-Target Stance Detection (OTSD) task—where targets are unseen during training and not provided as input. It systematically evaluates the performance of 8 LLMs across four families (GPT, Gemini, LLaMA, Mistral) in both target generation and stance detection stages, finding that LLMs generally outperform existing TSE methods, but their performance drops significantly when targets are non-explicit.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1b4d6fdff78cbf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeiT++: Masked Token Modeling Improves Storage-Efficient Training
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.10105](https://arxiv.org/abs/2312.10105)  
 **Code**: Yes ([https://github.com/naver-ai/seit](https://github.com/naver-ai/seit))  
 **Area**: Segmentation / Image Classification  
-**Keywords**: Storage-Efficient Training, Vector Quantization, Masked Modeling, Data Augmentation, Self-Supervised Learning
+**Keywords**: Storage-Efficient Training, Vector Quantization, Masked Modeling, Data Augmentation, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/](https://en.papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/)  
 
 ## TL;DR
 

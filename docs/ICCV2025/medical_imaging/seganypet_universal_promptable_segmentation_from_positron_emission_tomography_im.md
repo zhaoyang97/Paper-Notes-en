@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 359180ae83c838af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegAnyPET: Universal Promptable Segmentation from Positron Emission Tomography Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.14351](https://arxiv.org/abs/2502.14351)  
 **Code**: [https://github.com/](https://github.com/) (project page to be released)  
 **Area**: Medical Imaging
-**Keywords**: PET segmentation, foundation model, 3D segmentation, noisy label learning, SAM adaptation
+**Keywords**: PET segmentation, foundation model, 3D segmentation, noisy label learning, SAM adaptation  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/](https://en.papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/)  
 
 ## TL;DR
 This paper introduces PETS-5k, the largest PET segmentation dataset to date (5,731 3D whole-body PET scans, over 1.3 million 2D slices), and proposes SegAnyPET — the first 3D promptable segmentation foundation model tailored for PET imaging. Through a Cross-Prompt Confidence Learning (CPCL) strategy to handle inconsistent annotation quality, SegAnyPET substantially outperforms existing foundation models and task-specific models on both seen and unseen targets.

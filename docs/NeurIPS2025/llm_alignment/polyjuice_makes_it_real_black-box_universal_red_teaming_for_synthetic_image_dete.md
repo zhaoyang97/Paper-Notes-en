@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 994dd76cc4faa7ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/polyjuice_makes_it_real_black-box_universal_red_teaming_for_synthetic_image_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/polyjuice_makes_it_real_black-box_universal_red_teaming_for_synthetic_image_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolyJuice Makes It Real: Black-Box, Universal Red Teaming for Synthetic Image Detectors
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15551](https://arxiv.org/abs/2509.15551)  
 **Code**: [Project Page](https://sepehrdehdashtian.github.io/Papers/PolyJuice)  
 **Area**: LLM Alignment
-**Keywords**: synthetic image detection, red teaming, adversarial attack, text-to-image, black-box attack
+**Keywords**: synthetic image detection, red teaming, adversarial attack, text-to-image, black-box attack  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/polyjuice_makes_it_real_black-box_universal_red_teaming_for_synthetic_image_dete/](https://en.papernotes.org/NeurIPS2025/llm_alignment/polyjuice_makes_it_real_black-box_universal_red_teaming_for_synthetic_image_dete/)  
 
 ## TL;DR
 

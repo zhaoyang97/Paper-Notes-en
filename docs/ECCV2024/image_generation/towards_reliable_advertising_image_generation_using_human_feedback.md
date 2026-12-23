@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f01940ebf8c11b21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reliable Advertising Image Generation Using Human Feedback
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.00418](https://arxiv.org/abs/2408.00418)  
 **Code**: [Yes](https://github.com/ZhenbangDu/Reliable_AD)  
 **Area**: Image Generation  
-**Keywords**: Advertising Image Generation, Human Feedback, Diffusion Model Fine-Tuning, Multimodal Detection, E-commerce Applications
+**Keywords**: Advertising Image Generation, Human Feedback, Diffusion Model Fine-Tuning, Multimodal Detection, E-commerce Applications  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/](https://en.papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/)  
 
 ## TL;DR
 

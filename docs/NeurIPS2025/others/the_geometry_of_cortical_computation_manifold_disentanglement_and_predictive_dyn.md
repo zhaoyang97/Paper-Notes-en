@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4057b0fa0c1ba3b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/the_geometry_of_cortical_computation_manifold_disentanglement_and_predictive_dyn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/the_geometry_of_cortical_computation_manifold_disentanglement_and_predictive_dyn/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Geometry of Cortical Computation: Manifold Disentanglement and Predictive Dynamics in VCNet
 
 **Conference**: NeurIPS 2025 (Workshop: NeurReps & CogInterp)  
 **arXiv**: [2508.02995](https://arxiv.org/abs/2508.02995)  
 **Code**: None  
 **Area**: Neuroscience-Inspired Computer Vision / Geometric Deep Learning  
-**Keywords**: visual cortex network, manifold disentanglement, predictive coding, dual-stream processing, biologically inspired architecture
+**Keywords**: visual cortex network, manifold disentanglement, predictive coding, dual-stream processing, biologically inspired architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/the_geometry_of_cortical_computation_manifold_disentanglement_and_predictive_dyn/](https://en.papernotes.org/NeurIPS2025/others/the_geometry_of_cortical_computation_manifold_disentanglement_and_predictive_dyn/)  
 
 ## TL;DR
 

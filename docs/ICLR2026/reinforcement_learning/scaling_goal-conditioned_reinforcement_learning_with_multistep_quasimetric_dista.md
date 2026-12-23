@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 650cde03ac3a228c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multistep Quasimetric Learning for Scalable Goal-Conditioned Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 650cde03ac3a228c
 **Paper**: [Project Page](https://mqe-paper.github.io)  
 **Code**: https://mqe-paper.github.io (Project page contains code)  
 **Area**: Reinforcement Learning / Goal-Conditioned RL / Offline RL / Robotic Manipulation  
-**Keywords**: Goal-Conditioned Reinforcement Learning, Quasimetric Learning, Multistep Returns, Temporal Distance, Long-range Generalization
+**Keywords**: Goal-Conditioned Reinforcement Learning, Quasimetric Learning, Multistep Returns, Temporal Distance, Long-range Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/](https://en.papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/)  
 
 ## TL;DR
 This paper proposes MQE (Multistep Quasimetric Estimation), which integrates multistep Monte Carlo returns into a quasimetric distance architecture. It learns a goal-conditioned Q-function that satisfies the triangle inequality end-to-end. This enables non-hierarchical, planner-free "stitching" and compositional generalization for the first time in offline GCRL tasks spanning up to 4000 steps and real-world multi-stage robotic arm manipulation.

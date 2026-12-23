@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 791fbcb1b83beb05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/boosting_adversarial_transferability_with_spatial_adversarial_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/boosting_adversarial_transferability_with_spatial_adversarial_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Adversarial Transferability with Spatial Adversarial Alignment
 
 **Conference**: NEURIPS2025
 **arXiv**: [2501.01015](https://arxiv.org/abs/2501.01015)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: adversarial transferability, model alignment, cross-architecture attack, spatial features, adversarial features
+**Keywords**: adversarial transferability, model alignment, cross-architecture attack, spatial features, adversarial features  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/boosting_adversarial_transferability_with_spatial_adversarial_alignment/](https://en.papernotes.org/NeurIPS2025/llm_safety/boosting_adversarial_transferability_with_spatial_adversarial_alignment/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 93cbb9e72730711d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Gap: Studio-Like Avatar Creation from a Monocular Phone Capture
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.19593](https://arxiv.org/abs/2407.19593)  
 **Code**: No public code  
 **Area**: Image Generation  
-**Keywords**: avatar creation, texture map, StyleGAN2, diffusion model, phone capture, studio lighting
+**Keywords**: avatar creation, texture map, StyleGAN2, diffusion model, phone capture, studio lighting  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/](https://en.papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/)  
 
 ## TL;DR
 

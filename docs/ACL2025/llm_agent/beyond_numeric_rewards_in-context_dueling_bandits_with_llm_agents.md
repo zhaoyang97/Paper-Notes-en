@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f17b381d7d3ace24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/beyond_numeric_rewards_in-context_dueling_bandits_with_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/beyond_numeric_rewards_in-context_dueling_bandits_with_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Numeric Rewards: In-Context Dueling Bandits with LLM Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.01887](https://arxiv.org/abs/2407.01887)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: In-Context Reinforcement Learning, Dueling Bandits, LLM Decision Making, LEAD Framework, Regret Bounds
+**Keywords**: In-Context Reinforcement Learning, Dueling Bandits, LLM Decision Making, LEAD Framework, Regret Bounds  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/beyond_numeric_rewards_in-context_dueling_bandits_with_llm_agents/](https://en.papernotes.org/ACL2025/llm_agent/beyond_numeric_rewards_in-context_dueling_bandits_with_llm_agents/)  
 
 ## TL;DR
 

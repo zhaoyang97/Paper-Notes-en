@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a8bad15d2c129957
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-as-Answer: Predict and Generate Next Video Event with Joint-GRPO
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Video-as-Answer_Predict_and_Generate_Next_Video_Event_with_Joint-GRPO_CVPR_2026_paper.html)  
 **Code**: https://github.com/KlingTeam/VANS  
 **Area**: Video Generation / Multimodal Reasoning / RL Alignment  
-**Keywords**: Video Next-Event Prediction, Video Generation, GRPO, VLM-VDM Alignment, Multi-model Collaboration
+**Keywords**: Video Next-Event Prediction, Video Generation, GRPO, VLM-VDM Alignment, Multi-model Collaboration  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/](https://en.papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/)  
 
 ## TL;DR
 This work upgrades "Next-Event Prediction" from text to video: a VLM first reasons what should happen next, followed by a video diffusion model (VDM) to visualize it. It proposes **Joint-GRPO**, a two-stage reinforcement learning framework that synthesizes independent reasoning and generation models using a shared reward, achieving SOTA results in both text prediction and video generation on procedural and predictive benchmarks.

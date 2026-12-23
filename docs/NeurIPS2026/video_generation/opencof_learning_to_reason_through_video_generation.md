@@ -12,6 +12,9 @@ tags:
   - "Diffusion Transformer (DiT)"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/opencof_learning_to_reason_through_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/opencof_learning_to_reason_through_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenCoF: Learning to Reason Through Video Generation
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=txkEmHILO7](https://openreview.net/forum?id=txkEmHILO7)  
 **Code**: [https://opencof.github.io/](https://opencof.github.io/)  
 **Area**: Video Generation  
-**Keywords**: video generation, Chain-of-Frame (CoF) reasoning, visual reasoning tokens, textual reasoning tokens, Diffusion Transformer (DiT)
+**Keywords**: video generation, Chain-of-Frame (CoF) reasoning, visual reasoning tokens, textual reasoning tokens, Diffusion Transformer (DiT)  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/opencof_learning_to_reason_through_video_generation/](https://en.papernotes.org/NeurIPS2026/video_generation/opencof_learning_to_reason_through_video_generation/)  
 
 ## TL;DR
 Introduces OpenCoF-17K, a diverse 17K-video temporal reasoning dataset spanning 11 task families, alongside complementary Visual (vt) and Textual (tt) Reasoning Tokens that significantly enhance Chain-of-Frame reasoning in the Wan2.2-I2V-A14B video diffusion model.

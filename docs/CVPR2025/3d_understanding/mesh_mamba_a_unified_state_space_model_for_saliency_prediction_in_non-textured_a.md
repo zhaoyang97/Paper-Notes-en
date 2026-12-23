@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48c45d9900d25df5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mesh Mamba: A Unified State Space Model for Saliency Prediction in Non-Textured and Textured Meshes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01466](https://arxiv.org/abs/2504.01466)  
 **Code**: [https://github.com/kaviezhang/MeshMamba](https://github.com/kaviezhang/MeshMamba)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Mesh Saliency, State Space Model, Mamba, Texture Alignment, Subgraph Embedding
+**Keywords**: Mesh Saliency, State Space Model, Mamba, Texture Alignment, Subgraph Embedding  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/](https://en.papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/)  
 
 ## TL;DR
 This paper proposes Mesh Mamba, the first unified mesh saliency prediction model based on State Space Models (SSMs). By incorporating texture alignment, subgraph embedding, and bidirectional SSMs, it achieves high-quality visual attention prediction for both textured and non-textured 3D meshes. Additionally, it constructs the first dataset that systematically compares saliency differences under textured and non-textured conditions.

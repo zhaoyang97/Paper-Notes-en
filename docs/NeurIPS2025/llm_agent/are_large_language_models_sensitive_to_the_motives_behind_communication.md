@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 30b09f48e2570765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/are_large_language_models_sensitive_to_the_motives_behind_communication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/are_large_language_models_sensitive_to_the_motives_behind_communication/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Large Language Models Sensitive to the Motives Behind Communication?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19687](https://arxiv.org/abs/2510.19687)  
 **Code**: None  
 **Area**: LLM Agent / Social Cognition
-**Keywords**: motivational vigilance, strategic communication, information credibility, rational model
+**Keywords**: motivational vigilance, strategic communication, information credibility, rational model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/are_large_language_models_sensitive_to_the_motives_behind_communication/](https://en.papernotes.org/NeurIPS2025/llm_agent/are_large_language_models_sensitive_to_the_motives_behind_communication/)  
 
 ## TL;DR
 

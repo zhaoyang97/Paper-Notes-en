@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59e20ab9619851de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mango: Multi-Agent Web Navigation via Global-View Optimization
 
 **Conference**: ACL2026  
 **arXiv**: [2604.18779](https://arxiv.org/abs/2604.18779)  
 **Code**: https://github.com/VichyTong/Mango  
 **Area**: Web Agent / LLM Agent / Web Navigation  
-**Keywords**: Web Navigation, Global Structure Analysis, Multi-Armed Bandit, Thompson Sampling, Episodic Memory
+**Keywords**: Web Navigation, Global Structure Analysis, Multi-Armed Bandit, Thompson Sampling, Episodic Memory  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/](https://en.papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/)  
 
 ## TL;DR
 Mango constructs a global approximate structure of a website before navigation and employs Thompson Sampling to dynamically allocate a limited navigation budget among candidate URLs. This prevents LLM web agents from blindly exploring from the homepage and significantly outperforms baselines such as AgentOccam and WebWalker on WebVoyager and WebWalkerQA.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c1ca1cf86cd868d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/mining_instance-centric_vision-language_contexts_for_human-object_interaction_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/mining_instance-centric_vision-language_contexts_for_human-object_interaction_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mining Instance-Centric Vision-Language Contexts for Human-Object Interaction Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02071](https://arxiv.org/abs/2604.02071)  
 **Code**: [https://github.com/nowuss/InCoM-Net](https://github.com/nowuss/InCoM-Net)  
 **Area**: Object Detection / Human-Object Interaction Detection  
-**Keywords**: HOI Detection, Vision-Language Models, Instance-level Context, Multi-context Features, Attention Mechanisms
+**Keywords**: HOI Detection, Vision-Language Models, Instance-level Context, Multi-context Features, Attention Mechanisms  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/mining_instance-centric_vision-language_contexts_for_human-object_interaction_de/](https://en.papernotes.org/CVPR2026/object_detection/mining_instance-centric_vision-language_contexts_for_human-object_interaction_de/)  
 
 ## TL;DR
 

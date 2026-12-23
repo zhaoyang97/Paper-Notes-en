@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 848fa21016c365c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # KScope: A Framework for Characterizing the Knowledge Status of Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07458](https://arxiv.org/abs/2506.07458)  
 **Code**: [https://github.com/xiaoyuxin1002/KScope](https://github.com/xiaoyuxin1002/KScope)  
 **Area**: LLM (Other)  
-**Keywords**: knowledge status characterization, knowledge conflict, hierarchical statistical testing, RAG knowledge updating, LLM reliability
+**Keywords**: knowledge status characterization, knowledge conflict, hierarchical statistical testing, RAG knowledge updating, LLM reliability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/](https://en.papernotes.org/NeurIPS2025/llm_nlp/kscope_a_framework_for_characterizing_the_knowledge_status_of_language_models/)  
 
 ## TL;DR
 This paper proposes a five-category taxonomy of LLM knowledge status (Consistent Correct / Conflicting Correct / Missing / Conflicting Incorrect / Consistent Incorrect) and the KScope hierarchical statistical testing framework. By combining repeated sampling with multi-step hypothesis testing, KScope precisely characterizes the modal structure of an LLM's knowledge for a given question, and systematically investigates how context updates each knowledge state. The study finds that constrained context summarization combined with credibility augmentation improves knowledge update success rates by an average of 4.3%.

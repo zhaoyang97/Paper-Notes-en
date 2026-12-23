@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 916c37b022441dd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/guiodyssey_a_comprehensive_dataset_for_cross-app_gui_navigation_on_mobile_device/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/guiodyssey_a_comprehensive_dataset_for_cross-app_gui_navigation_on_mobile_device/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUIOdyssey: A Comprehensive Dataset for Cross-App GUI Navigation on Mobile Devices
 
 **Conference**: ICCV 2025  
 **arXiv**: [2406.08451](https://arxiv.org/abs/2406.08451)  
 **Code**: [GitHub](https://github.com/OpenGVLab/GUI-Odyssey)  
 **Area**: Robotics  
-**Keywords**: GUI navigation, cross-app, mobile agent, multimodal large language model, history information modeling
+**Keywords**: GUI navigation, cross-app, mobile agent, multimodal large language model, history information modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/guiodyssey_a_comprehensive_dataset_for_cross-app_gui_navigation_on_mobile_device/](https://en.papernotes.org/ICCV2025/robotics/guiodyssey_a_comprehensive_dataset_for_cross-app_gui_navigation_on_mobile_device/)  
 
 ## TL;DR
 

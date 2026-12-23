@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e55b35ccf66939cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # PureProof: Diffusion-Resistant Black-box Targeted Attack on Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_PureProof_Diffusion-Resistant_Black-box_Targeted_Attack_on_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: VLM Security, Targeted Adversarial Attack, Black-box Attack, Diffusion Purification, Adversarial Robustness
+**Keywords**: VLM Security, Targeted Adversarial Attack, Black-box Attack, Diffusion Purification, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/](https://en.papernotes.org/CVPR2026/llm_safety/pureproof_diffusion-resistant_black-box_targeted_attack_on_large_vision-language/)  
 
 ## TL;DR
 PureProof is the first black-box targeted attack capable of resisting "Diffusion-Based Purification (DBP)": it utilizes a diffusion proxy for single-step reverse prediction to align target semantics (SRA), uses timestep-adaptive re-noising to stabilize gradients (ARA), and applies self-consistency regularization for local coherence (SCR), ensuring adversarial images induce the attacker-specified target text even after being purified by filters like DiffPure.

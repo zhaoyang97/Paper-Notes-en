@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dacb512a7f5efeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoSeek: Long-Horizon Video Agent with Tool-Guided Seeking
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20185](https://arxiv.org/abs/2603.20185)  
 **Code**: [https://github.com/jylins/videoseek](https://github.com/jylins/videoseek)  
 **Area**: Video Understanding / Agent  
-**Keywords**: Video Agent, Long Video Understanding, Tool-use, Logical Flow, think-act-observe
+**Keywords**: Video Agent, Long Video Understanding, Tool-use, Logical Flow, think-act-observe  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/](https://en.papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/)  
 
 ## TL;DR
 VideoSeek proposes a long-horizon video agent that utilizes video logical flow to actively "seek" key evidence rather than exhaustively parsing all frames. Through a think-act-observe loop and a multi-granularity toolkit (overview/skim/focus), it achieves a 10.2-point improvement over the base GPT-5 model on LVBench while reducing frame usage by 93%.

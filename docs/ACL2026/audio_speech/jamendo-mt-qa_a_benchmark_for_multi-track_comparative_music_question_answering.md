@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dbc52ccd7ba3b76d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/jamendo-mt-qa_a_benchmark_for_multi-track_comparative_music_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/jamendo-mt-qa_a_benchmark_for_multi-track_comparative_music_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jamendo-MT-QA: A Benchmark for Multi-Track Comparative Music Question Answering
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: dbc52ccd7ba3b76d
 **Code**: None  
 **Area**: Audio & Speech / Music Understanding  
 **Keywords**: Music Question Answering, Multi-track Comparative Reasoning, Audio-Language Models, Benchmark Datasets, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/jamendo-mt-qa_a_benchmark_for_multi-track_comparative_music_question_answering/](https://en.papernotes.org/ACL2026/audio_speech/jamendo-mt-qa_a_benchmark_for_multi-track_comparative_music_question_answering/)  
 
 ## TL;DR
 

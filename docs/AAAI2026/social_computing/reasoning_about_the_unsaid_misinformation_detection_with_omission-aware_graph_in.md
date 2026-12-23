@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4b1d4331bfed777
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/social_computing/reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/social_computing/reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning About the Unsaid: Misinformation Detection with Omission-Aware Graph Inference
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.01728](https://arxiv.org/abs/2512.01728)  
 **Code**: [GitHub](https://github.com/ICTMCG/OmiGraph)  
 **Area**: Social Computing
-**Keywords**: Misinformation Detection, Omission-Aware, Graph Neural Networks, Large Language Models, Information Manipulation
+**Keywords**: Misinformation Detection, Omission-Aware, Graph Neural Networks, Large Language Models, Information Manipulation  
+**Web**: [https://en.papernotes.org/AAAI2026/social_computing/reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/](https://en.papernotes.org/AAAI2026/social_computing/reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/)  
 
 ## TL;DR
 

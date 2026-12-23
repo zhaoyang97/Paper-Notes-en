@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3637d0c36ba9016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreaking Vision-Language Models Through the Visual Modality
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00583](https://arxiv.org/abs/2605.00583)  
 **Code**: Not disclosed  
 **Area**: Multimodal VLM / AI Safety / Jailbreak Attacks  
-**Keywords**: VLM Safety, Jailbreak Attack, Visual Cipher, Cross-modal Alignment Gap, Red Teaming
+**Keywords**: VLM Safety, Jailbreak Attack, Visual Cipher, Cross-modal Alignment Gap, Red Teaming  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/](https://en.papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/)  
 
 ## TL;DR
 The authors propose four types of jailbreak attacks that bypass frontier VLM security solely through visual inputs (Visual Cipher / Object Replacement / Text Replacement / Visual Analogy Riddle). They systematically demonstrate across six frontier VLMs that "safety alignment on the text side does not automatically transfer to the vision side" and reveal the underlying hierarchical mechanisms through mechanistic analysis.

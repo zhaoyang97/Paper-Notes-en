@@ -13,6 +13,9 @@ tags:
   - "Probabilistic Guarantees"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Remember with Confidence: Uncertainty Quantification for Spatio-temporal Memory with Probabilistic Guarantees
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=TjgsCOJn16](https://openreview.net/forum?id=TjgsCOJn16)  
 **Paper**: [https://arxiv.org/abs/2606.08277](https://arxiv.org/abs/2606.08277)  
 **Area**: Optimization & Theory  
-**Keywords**: Uncertainty Quantification, Bayesian Optimal Experimental Design, Spatio-temporal Memory, 3D Scene Graphs, Probabilistic Guarantees
+**Keywords**: Uncertainty Quantification, Bayesian Optimal Experimental Design, Spatio-temporal Memory, 3D Scene Graphs, Probabilistic Guarantees  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/](https://en.papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/)  
 
 ## TL;DR
 To tackle noisy multi-view VLM descriptions and silent hallucinations in embodied 4D spatio-temporal memory, this work introduces an object-level semantic uncertainty metric based on the log-determinant of a weighted semantic scatter matrix and proves a probabilistic guarantee under first-order stochastic dominance linking view-quality heuristics to uncertainty reduction, enabling budget-constrained active refinement and stage-aware multi-view caption fusion.

@@ -11,12 +11,17 @@ tags:
   - Local Support
 content_hash: 7694c9fd24a0c13c
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_efficiency/eaar_reliability-controlled_verification_for_visual_autoregressive_speculative_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_efficiency/eaar_reliability-controlled_verification_for_visual_autoregressive_speculative_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.09566](https://arxiv.org/abs/2612.09566)  
 **Area**: Multimodal Efficiency  
 **Keywords**: speculative decoding, visual autoregression, target entropy, local support, inference acceleration  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_efficiency/eaar_reliability-controlled_verification_for_visual_autoregressive_speculative_d/](https://en.papernotes.org/AAAI2027/vlm_efficiency/eaar_reliability-controlled_verification_for_visual_autoregressive_speculative_d/)  
 
 ## TL;DR
 

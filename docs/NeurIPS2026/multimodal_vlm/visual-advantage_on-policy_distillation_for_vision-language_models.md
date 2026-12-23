@@ -13,12 +13,16 @@ tags:
   - "Fine-Grained Visual Reasoning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual-Advantage On-Policy Distillation for Vision-Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.21924](https://arxiv.org/abs/2605.21924)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, On-Policy Distillation, Visual Advantage, Multimodal Hallucination, Fine-Grained Visual Reasoning
+**Keywords**: Vision-Language Models, On-Policy Distillation, Visual Advantage, Multimodal Hallucination, Fine-Grained Visual Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/)  
 
 ## TL;DR
 Addressing the issue where standard on-policy distillation with uniform KL loss dilutes critical visual supervision signals in VLMs, this paper proposes visual advantage counterfactual probing and two-level on-policy distillation (VA-OPD) to reweight trajectories and group tokens, significantly boosting visual reliance and reasoning.

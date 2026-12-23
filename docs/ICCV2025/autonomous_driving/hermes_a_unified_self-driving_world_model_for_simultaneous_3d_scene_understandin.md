@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bc7956709402eb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/hermes_a_unified_self-driving_world_model_for_simultaneous_3d_scene_understandin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/hermes_a_unified_self-driving_world_model_for_simultaneous_3d_scene_understandin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hermes: A Unified Self-Driving World Model for Simultaneous 3D Scene Understanding and Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.14729](https://arxiv.org/abs/2501.14729)  
 **Code**: [https://github.com/LMD0311/HERMES](https://github.com/LMD0311/HERMES)  
 **Area**: Autonomous Driving / World Models
-**Keywords**: Driving world model, 3D scene understanding, point cloud generation, BEV, large language model
+**Keywords**: Driving world model, 3D scene understanding, point cloud generation, BEV, large language model  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/hermes_a_unified_self-driving_world_model_for_simultaneous_3d_scene_understandin/](https://en.papernotes.org/ICCV2025/autonomous_driving/hermes_a_unified_self-driving_world_model_for_simultaneous_3d_scene_understandin/)  
 
 ## TL;DR
 

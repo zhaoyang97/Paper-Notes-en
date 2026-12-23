@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90ba8de4ac691a02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trade-offs in Large Reasoning Models: An Empirical Analysis of Deliberative and Adaptive Reasoning over Foundational Capabilities
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.17979](https://arxiv.org/abs/2503.17979)  
 **Code**: [https://github.com/SCIR-SC-Qiaoban-Team/FreeEvalLM](https://github.com/SCIR-SC-Qiaoban-Team/FreeEvalLM)  
 **Area**: LLM Reasoning
-**Keywords**: Large Reasoning Models, Reasoning–Foundational Capability Trade-offs, Adaptive Reasoning, Zero-Thinking, Safety
+**Keywords**: Large Reasoning Models, Reasoning–Foundational Capability Trade-offs, Adaptive Reasoning, Zero-Thinking, Safety  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/](https://en.papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/)  
 
 ## TL;DR
 This paper systematically evaluates the negative impact of deliberative reasoning on foundational capabilities (helpfulness and harmlessness) in Large Reasoning Models (LRMs) such as DeepSeek-R1, QwQ, and OpenThinker. It finds that deliberative reasoning significantly degrades instruction-following and safety, and proposes adaptive reasoning modes—Zero-Thinking, Less-Thinking, and Summary-Thinking—that effectively mitigate these deficiencies.

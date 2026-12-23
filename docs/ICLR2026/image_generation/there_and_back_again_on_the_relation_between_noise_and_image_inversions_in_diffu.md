@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c26631e58d41388
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/) for clean math rendering, diagrams, and cross-venue search.
+
 # There and Back Again: On the Relation between Noise and Image Inversions in Diffusion Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2410.23530](https://arxiv.org/abs/2410.23530)  
 **Code**: [GitHub](https://github.com/luk-st/taba)  
 **Area**: Diffusion Models / Inversion Analysis / Image Editing  
-**Keywords**: DDIM Inversion, Latent Encoding, Noise Correlation, Smooth Regions, Forward Diffusion Fix
+**Keywords**: DDIM Inversion, Latent Encoding, Noise Correlation, Smooth Regions, Forward Diffusion Fix  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/](https://en.papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/)  
 
 ## TL;DR
 

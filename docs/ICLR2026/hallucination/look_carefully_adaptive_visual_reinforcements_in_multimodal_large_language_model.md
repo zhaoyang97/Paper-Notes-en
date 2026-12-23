@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8c7c123200b8ab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.24041](https://arxiv.org/abs/2602.24041)  
 **Code**: Not yet released  
 **Area**: Hallucination Detection  
-**Keywords**: MLLM Hallucination Mitigation, Visual Reinforcement, Optimal Transport, Token Pruning, Training-free Inference
+**Keywords**: MLLM Hallucination Mitigation, Visual Reinforcement, Optimal Transport, Token Pruning, Training-free Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/](https://en.papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/)  
 
 ## TL;DR
 The AIR (Adaptive vIsual Reinforcement) framework is proposed to reduce MLLM hallucinations during inference without training by utilizing prototype distance-based token pruning and Optimal Transport-guided selective patch reinforcement (LLaVA-1.5-7B CHAIR_S: 22→18.4, POPE Accuracy +5.3%), while maintaining general multimodal performance.

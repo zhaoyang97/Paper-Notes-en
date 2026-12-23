@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9097e166a832d9b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/reinforcing_the_weakest_links_modernizing_siena_with_targeted_deep_learning_inte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/reinforcing_the_weakest_links_modernizing_siena_with_targeted_deep_learning_inte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcing the Weakest Links: Modernizing SIENA with Targeted Deep Learning Integration
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12951](https://arxiv.org/abs/2603.12951)  
 **Code**: [GitHub](https://github.com/Raciti/Enhanced-SIENA)  
 **Area**: Medical Imaging  
-**Keywords**: brain atrophy, SIENA, PBVC, SynthStrip, SynthSeg, longitudinal MRI, neurodegeneration
+**Keywords**: brain atrophy, SIENA, PBVC, SynthStrip, SynthSeg, longitudinal MRI, neurodegeneration  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/reinforcing_the_weakest_links_modernizing_siena_with_targeted_deep_learning_inte/](https://en.papernotes.org/CVPR2025/medical_imaging/reinforcing_the_weakest_links_modernizing_siena_with_targeted_deep_learning_inte/)  
 
 ## TL;DR
 

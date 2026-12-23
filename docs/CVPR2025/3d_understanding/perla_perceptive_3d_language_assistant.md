@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e7ef1d3fee18b37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/perla_perceptive_3d_language_assistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/perla_perceptive_3d_language_assistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # PerLA: Perceptive 3D Language Assistant
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19774](https://arxiv.org/abs/2411.19774)  
 **Code**: [Project Page](https://gfmei.github.io/PerLA)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Language Assistant, Point Cloud Understanding, Local-Global Fusion, Hilbert Curve, Graph Neural Networks
+**Keywords**: 3D Language Assistant, Point Cloud Understanding, Local-Global Fusion, Hilbert Curve, Graph Neural Networks  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/perla_perceptive_3d_language_assistant/](https://en.papernotes.org/CVPR2025/3d_understanding/perla_perceptive_3d_language_assistant/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ae24f78e7ac3f63b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hippoformer: Integrating Hippocampus-inspired Spatial Memory with Transformers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ae24f78e7ac3f63b
 **Code**: To be confirmed  
 **Area**: Brain-inspired Architecture / Sequence Modeling / Spatial Memory  
 **Keywords**: Hippocampus, Entorhinal Cortex, TEM, Grid Cells, Spatial Reasoning, Transformer, Test-time Memory  
+**Web**: [https://en.papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/](https://en.papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/)  
 
 ## TL;DR
 This paper replaces the expensive tensor-product Hebbian memory in TEM with a "Meta-MLP fast weight" relational memory, resulting in mm-TEM—a structured spatial memory that is training-efficient, exhibits spontaneous grid cell emergence, and generalizes to long sequences. By paralleling mm-TEM with a single-layer Transformer to form Hippoformer, the model complements the Transformer's precise short-range memory with structured long-range memory, achieving stronger long-range generalization in 2D/3D prediction tasks.

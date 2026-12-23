@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 13004035440c7b1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/fedsdr_federated_self-distillation_with_rectification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/fedsdr_federated_self-distillation_with_rectification/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedSDR: Federated Self-Distillation with Rectification
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 13004035440c7b1b
 **Code**: To be confirmed  
 **Area**: Model Compression / Federated Fine-tuning / Self-Distillation  
 **Keywords**: Federated Learning, LLM Instruction Tuning, Self-Distillation, Dual-Stream LoRA, Selective Aggregation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/fedsdr_federated_self-distillation_with_rectification/](https://en.papernotes.org/ICML2026/model_compression/fedsdr_federated_self-distillation_with_rectification/)  
 
 ## TL;DR
 To address "weight drift" caused by heterogeneous client data distributions in federated LLM fine-tuning, this work first uses the model itself to rewrite original instructions into a "model-understandable space" for data-level alignment (FedSD). It then employs a LoRA-S/LoRA-R dual-stream structure to absorb style noise and anchor factual correctness, respectively, while aggregating only LoRA-R. This decouples alignment from faithfulness, achieving SOTA results under various Non-IID settings.

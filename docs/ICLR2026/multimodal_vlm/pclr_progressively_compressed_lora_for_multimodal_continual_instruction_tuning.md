@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 501f9a09f3850d0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCLR: Progressively Compressed LoRA for Multimodal Continual Instruction Tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WdP1NVSzsz](https://openreview.net/forum?id=WdP1NVSzsz)  
 **Code**: https://github.com/SII-HITclearlove777/PCLR  
 **Area**: Multimodal VLM / Continual Learning / LoRA  
-**Keywords**: Multimodal Continual Instruction Tuning, LoRA, Rank-level Experts, Compress-Integrate-Learn, Catastrophic Forgetting
+**Keywords**: Multimodal Continual Instruction Tuning, LoRA, Rank-level Experts, Compress-Integrate-Learn, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/)  
 
 ## TL;DR
 Decomposes a LoRA adapter into "rank-level atomic experts" to form an extremely fine-grained MoE (LRP). Drawing inspiration from human memory consolidation during sleep, it designs a "Compression–Integration–Learning" (CIL) pipeline: compression prunes redundant rank experts to free up capacity, integration uses distillation to recover knowledge from pruned ranks, and learning uses the freed capacity to accommodate new tasks. Combined with a progressive compression schedule, the model enables persistent learning of new tasks while keeping memory growth near the level of "non-expansion" methods. On the CoIN benchmark, it reduces forgetting from 37.29 in LoRA to 3.39.

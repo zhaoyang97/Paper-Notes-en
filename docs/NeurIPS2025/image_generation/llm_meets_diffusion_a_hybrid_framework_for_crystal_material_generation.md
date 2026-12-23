@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e045a32d247ece8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/llm_meets_diffusion_a_hybrid_framework_for_crystal_material_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/llm_meets_diffusion_a_hybrid_framework_for_crystal_material_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Meets Diffusion: A Hybrid Framework for Crystal Material Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23040](https://arxiv.org/abs/2510.23040)  
 **Code**: [GitHub](https://github.com/kdmsit/crysllmgen)  
 **Area**: Diffusion Models / Crystal Material Generation
-**Keywords**: Crystal Material Generation, LLM, Diffusion Model, Hybrid Framework, Conditional Generation
+**Keywords**: Crystal Material Generation, LLM, Diffusion Model, Hybrid Framework, Conditional Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/llm_meets_diffusion_a_hybrid_framework_for_crystal_material_generation/](https://en.papernotes.org/NeurIPS2025/image_generation/llm_meets_diffusion_a_hybrid_framework_for_crystal_material_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74a2cad9f6c7ad64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explore How to Inject Beneficial Noise in MLLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12917](https://arxiv.org/abs/2511.12917)  
 **Code**: [https://github.com/zhuruishu0848/MuNG](https://github.com/zhuruishu0848/MuNG)  
 **Area**: Multimodal VLM
-**Keywords**: Positive-Incentive Noise, Parameter-Efficient Fine-Tuning, Multimodal Large Language Models, Variational Inference, Cross-Modal Alignment
+**Keywords**: Positive-Incentive Noise, Parameter-Efficient Fine-Tuning, Multimodal Large Language Models, Variational Inference, Cross-Modal Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/](https://en.papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/)  
 
 ## TL;DR
 This paper proposes the Multimodal Noise Generator (MuNG), which dynamically generates "beneficial noise" from image-text pairs via a variational inference framework and injects it into the frozen visual features of an MLLM. The approach suppresses task-irrelevant semantics and enhances cross-modal representation alignment, requiring only ~1% additional parameters while outperforming full fine-tuning and PEFT methods such as LoRA.

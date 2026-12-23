@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e35dee1623b7d200
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaborative Tree Search for Enhancing Embodied Multi-Agent Collaboration
 
 **Conference**: CVPR 2025  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: Embodied AI, Multi-Agent, Collaborative Planning, Monte Carlo Tree Search, LLM, Task Allocation
+**Keywords**: Embodied AI, Multi-Agent, Collaborative Planning, Monte Carlo Tree Search, LLM, Task Allocation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/](https://en.papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/)  
 
 ## TL;DR
 This paper proposes the Cooperative Tree Search (CoTS) framework, which integrates a modified Monte Carlo Tree Search with an LLM-driven reward function to guide multiple embodied agents in long-term strategic planning and highly efficient collaboration. By incorporating a plan evaluation module to prevent action confusion caused by frequent plan updates, CoTS significantly outperforms existing methods in both CWAH and TDW-MAT environments.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 310fac98dd9bc38d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/unlocking_the_power_of_rehearsal_in_continual_learning_a_theoretical_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/unlocking_the_power_of_rehearsal_in_continual_learning_a_theoretical_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Power of Rehearsal in Continual Learning: A Theoretical Perspective
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.00205](https://arxiv.org/abs/2506.00205)  
 **Code**: None  
 **Area**: Continual Learning  
-**Keywords**: continual learning, rehearsal, experience replay, catastrophic forgetting, theoretical analysis
+**Keywords**: continual learning, rehearsal, experience replay, catastrophic forgetting, theoretical analysis  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/unlocking_the_power_of_rehearsal_in_continual_learning_a_theoretical_perspective/](https://en.papernotes.org/ICML2025/llm_safety/unlocking_the_power_of_rehearsal_in_continual_learning_a_theoretical_perspective/)  
 
 ## TL;DR
 This work rigorously proves the effectiveness mechanism of the rehearsal strategy in continual learning from a theoretical perspective. Rehearsal approximates multi-task sequential learning as joint training by controlling the gradient direction bias. The forgetting bound grows sublinearly at $O(\sqrt{T/m})$ with respect to the buffer size $m$, providing precise guidance of $O(d/\epsilon^2)$ for buffer configuration in practical systems.

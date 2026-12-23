@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d644cb446b9cee5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Unnecessary Reflection: Training LRMs for Efficient Reasoning with Adaptive Reflection and Length Coordinated Penalty
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.12113](https://arxiv.org/abs/2602.12113)  
 **Code**: [https://github.com/ZeweiYu1/ARLCP](https://github.com/ZeweiYu1/ARLCP)  
 **Area**: Reinforcement Learning  
-**Keywords**: Large Reasoning Models, Excessive Reflection, Adaptive Penalty, Efficient Reasoning, RLVR
+**Keywords**: Large Reasoning Models, Excessive Reflection, Adaptive Penalty, Efficient Reasoning, RLVR  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f394ede7c16317d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/scalable_offline_model-based_rl_with_action_chunks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/scalable_offline_model-based_rl_with_action_chunks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Offline Model-Based RL with Action Chunks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8f394ede7c16317d
 **Code**: https://github.com/kwanyoungpark/MAC  
 **Area**: Reinforcement Learning / Offline Model-Based Reinforcement Learning  
 **Keywords**: Offline RL, Model-Based RL, Action Chunks, Value Expansion, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/scalable_offline_model-based_rl_with_action_chunks/](https://en.papernotes.org/ICLR2026/reinforcement_learning/scalable_offline_model-based_rl_with_action_chunks/)  
 
 ## TL;DR
 MAC utilizes action chunk models to compress multiple single-step model calls in long-horizon offline MBRL into fewer multi-step predictions. By employing rejection sampling from a flow-based behavioral policy to select conservative and high-value action chunks, it significantly outperforms existing offline MBRL methods on 100M-scale OGBench long-horizon manipulation tasks.

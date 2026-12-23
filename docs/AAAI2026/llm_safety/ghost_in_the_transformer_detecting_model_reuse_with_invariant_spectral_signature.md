@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d6196211f30e5300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/ghost_in_the_transformer_detecting_model_reuse_with_invariant_spectral_signature/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/ghost_in_the_transformer_detecting_model_reuse_with_invariant_spectral_signature/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ghost in the Transformer: Detecting Model Reuse with Invariant Spectral Signatures
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: d6196211f30e5300
 - **Code**: [DX0369/GhostSpec](https://github.com/DX0369/GhostSpec)
 - **Area**: AI Safety / Model Intellectual Property Protection
 - **Keywords**: LLM provenance, model fingerprinting, singular value decomposition, attention matrices, spectral invariants
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_safety/ghost_in_the_transformer_detecting_model_reuse_with_invariant_spectral_signature/](https://en.papernotes.org/AAAI2026/llm_safety/ghost_in_the_transformer_detecting_model_reuse_with_invariant_spectral_signature/)
 
 ## TL;DR
 

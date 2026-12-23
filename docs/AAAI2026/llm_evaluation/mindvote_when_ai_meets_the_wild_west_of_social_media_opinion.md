@@ -12,13 +12,17 @@ date: 2026-05-08
 content_hash: 92023434a9155cf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/mindvote_when_ai_meets_the_wild_west_of_social_media_opinion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/mindvote_when_ai_meets_the_wild_west_of_social_media_opinion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindVote: When AI Meets the Wild West of Social Media Opinion
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2505.14422](https://arxiv.org/abs/2505.14422)  
 **Code**: Available  
 **Area**: LLM Evaluation
-**Keywords**: Opinion prediction, social media, LLM benchmark, cultural bias, context dependency
+**Keywords**: Opinion prediction, social media, LLM benchmark, cultural bias, context dependency  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/mindvote_when_ai_meets_the_wild_west_of_social_media_opinion/](https://en.papernotes.org/AAAI2026/llm_evaluation/mindvote_when_ai_meets_the_wild_west_of_social_media_opinion/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e26afb8917fb553d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory as a Markov Matrix: Sample Efficient Knowledge Expansion via Token-to-Dictionary Mapping
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04308](https://arxiv.org/abs/2605.04308)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Markov Process, Vocabulary Expansion, embedding tuning, zero forgetting, sample complexity
+**Keywords**: Markov Process, Vocabulary Expansion, embedding tuning, zero forgetting, sample complexity  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/](https://en.papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/)  
 
 ## TL;DR
 The next-token distribution of an autoregressive LLM is interpreted as the state transition matrix of a Markov chain. Consequently, "learning new words" becomes "adding new states to the state space and representing them as sparse combinations of existing states." Theoretically, this requires only $O(s)$ samples (where $s$ is the number of mapped old tokens), and in practice, fine-tuning only the new token embeddings achieves cross-lingual or new concept expansion with strictly zero forgetting.

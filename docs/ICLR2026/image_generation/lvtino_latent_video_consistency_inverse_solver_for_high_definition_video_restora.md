@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50ef6a63822d497d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/lvtino_latent_video_consistency_inverse_solver_for_high_definition_video_restora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/lvtino_latent_video_consistency_inverse_solver_for_high_definition_video_restora/) for clean math rendering, diagrams, and cross-venue search.
+
 # LVTINO: LAtent Video consisTency INverse sOlver for High Definition Video Restoration
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01339](https://arxiv.org/abs/2510.01339)  
 **Code**: [GitHub](https://github.com/aspagnoletti/LVTINO)  
 **Area**: Video Restoration / Diffusion Models  
-**Keywords**: Video Restoration, Consistency Models, Inverse Problem Solving, Zero-shot, Diffusion Models
+**Keywords**: Video Restoration, Consistency Models, Inverse Problem Solving, Zero-shot, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/lvtino_latent_video_consistency_inverse_solver_for_high_definition_video_restora/](https://en.papernotes.org/ICLR2026/image_generation/lvtino_latent_video_consistency_inverse_solver_for_high_definition_video_restora/)  
 
 ## TL;DR
 

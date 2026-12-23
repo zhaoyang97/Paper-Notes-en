@@ -15,6 +15,9 @@ date: 2026-10-31
 content_hash: c193a012b36faf15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/oases_outcome_aligned_search_evaluation_co_training_for_agentic_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/oases_outcome_aligned_search_evaluation_co_training_for_agentic_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # OASES: Outcome-Aligned Search-Evaluation Co-Training for Agentic Search
 
 **Conference**: NeurIPS 2026  
@@ -23,6 +26,7 @@ content_hash: c193a012b36faf15
 **Code**: [https://github.com/RUC-GSAI/OASES](https://github.com/RUC-GSAI/OASES)  
 **Area**: LLM Agent  
 **Keywords**: agentic search, process rewards, reinforcement learning, co-training, multi-hop QA, credit assignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/oases_outcome_aligned_search_evaluation_co_training_for_agentic_search/](https://en.papernotes.org/NeurIPS2026/llm_agent/oases_outcome_aligned_search_evaluation_co_training_for_agentic_search/)  
 
 ## TL;DR
 

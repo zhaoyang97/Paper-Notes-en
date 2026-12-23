@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2d05f28d9310d36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/) for clean math rendering, diagrams, and cross-venue search.
+
 # IntroSVG: Learning from Rendering Feedback for Text-to-SVG Generation via an Introspective Generator-Critic Framework
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_IntroSVG_Learning_from_Rendering_Feedback_for_Text-to-SVG_Generation_via_an_CVPR_2026_paper.html)  
 **Code**: https://gitcat-404.github.io/IntroSVGProject/ (Project Page)  
 **Area**: Image Generation / Vector Graphics Generation / Multimodal VLM  
-**Keywords**: Text-to-SVG, Visual Feedback, Generate-Evaluate-Refine loop, DPO, Learning from Errors
+**Keywords**: Text-to-SVG, Visual Feedback, Generate-Evaluate-Refine loop, DPO, Learning from Errors  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/](https://en.papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/)  
 
 ## TL;DR
 IntroSVG treats a unified VLM as both a "Generator" and a "Critic," enabling it to render its own SVG code during inference, evaluate scores based on visual feedback, and refine the output. Combined with a training pipeline involving "constructing training data from failed samples + DPO alignment," it achieves SOTA performance across multiple Text-to-SVG metrics (RSR 99.26%, FID 26.18, Aesthetic 4.89).

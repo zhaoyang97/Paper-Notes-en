@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e8e7adfb70d62ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MdaIF: Robust One-Stop Multi-Degradation-Aware Image Fusion with Language-Driven Semantics
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12525](https://arxiv.org/abs/2511.12525)  
 **Code**: [https://github.com/doudou845133/MdaIF](https://github.com/doudou845133/MdaIF)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Infrared-Visible Fusion, Degradation-Aware, Mixture of Experts, Vision-Language Model, Channel Attention
+**Keywords**: Infrared-Visible Fusion, Degradation-Aware, Mixture of Experts, Vision-Language Model, Channel Attention  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/](https://en.papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/)  
 
 ## TL;DR
 

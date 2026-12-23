@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46a813cd084d714b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/) for clean math rendering, diagrams, and cross-venue search.
+
 # OCN: Effectively Utilizing Higher-Order Common Neighbors for Better Link Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19719](https://arxiv.org/abs/2505.19719)  
 **Code**: [GitHub](https://github.com/qingpingmo/OCN)  
 **Area**: Graph Learning / Link Prediction
-**Keywords**: Link Prediction, Higher-Order Common Neighbors, Orthogonalization, Gram-Schmidt, Resource Allocation Heuristic
+**Keywords**: Link Prediction, Higher-Order Common Neighbors, Orthogonalization, Gram-Schmidt, Resource Allocation Heuristic  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/](https://en.papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/)  
 
 ## TL;DR
 This paper identifies redundancy and over-smoothing issues in higher-order common neighbors (CN) for link prediction, and proposes orthogonalization (Gram-Schmidt to remove inter-order linear dependence) combined with normalization (dividing by path count, a generalized resource allocation heuristic) as a solution. The method achieves an average improvement of 7.7% in HR@100 across 7 datasets, with a 13.3% gain on the DDI dataset.

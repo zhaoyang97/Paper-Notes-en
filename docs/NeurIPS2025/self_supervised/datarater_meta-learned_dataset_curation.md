@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94ada40bc64282ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DataRater: Meta-Learned Dataset Curation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17895](https://arxiv.org/abs/2505.17895)  
 **Code**: None  
 **Area**: Data Curation / Meta-Learning / LLM Pre-training
-**Keywords**: Data curation, meta-learning, meta-gradient, data quality assessment, pre-training efficiency
+**Keywords**: Data curation, meta-learning, meta-gradient, data quality assessment, pre-training efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/](https://en.papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/)  
 
 ## TL;DR
 This paper proposes DataRater, a meta-gradient-based data valuation framework that employs meta-learning to automatically score and filter low-quality training samples. It achieves up to 46.6% net compute savings across multiple pre-training datasets, and a DataRater trained on a 400M internal model generalizes directly to LLM training at scales ranging from 50M to 1B parameters.

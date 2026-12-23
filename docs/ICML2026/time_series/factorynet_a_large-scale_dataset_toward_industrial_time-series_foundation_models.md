@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 38e87db744ef6989
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/factorynet_a_large-scale_dataset_toward_industrial_time-series_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/factorynet_a_large-scale_dataset_toward_industrial_time-series_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FactoryNet: A Large-Scale Dataset toward Industrial Time-Series Foundation Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 38e87db744ef6989
 **Code**: https://github.com/Forgis-Labs/FactoryNet  
 **Area**: Time-Series Anomaly Detection / Industrial Time-Series Foundation Models / Datasets  
 **Keywords**: Industrial Time-Series, Anomaly Detection, Cross-Entity Transfer, S-E-F-C Pattern, Predictive Maintenance  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/factorynet_a_large-scale_dataset_toward_industrial_time-series_foundation_models/](https://en.papernotes.org/ICML2026/time_series/factorynet_a_large-scale_dataset_toward_industrial_time-series_foundation_models/)  
 
 ## TL;DR
 FactoryNet is the first large-scale industrial time-series dataset with a unified control-loop structure—51 million data points / 23k end-to-end task executions (13.3k real + 9,800 simulated) across 6 machine entities, aligning all signals according to the Setpoint-Effort-Feedback-Context (S-E-F-C) cybernetic classification; 27 types of labeled anomalies + health baselines + counterfactual pairs enable zero-shot cross-entity transfer and parameter-efficient anomaly detection.

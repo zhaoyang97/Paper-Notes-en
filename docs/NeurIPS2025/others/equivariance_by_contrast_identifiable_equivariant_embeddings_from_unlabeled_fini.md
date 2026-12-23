@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: efc9782f5a211492
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/) for clean math rendering, diagrams, and cross-venue search.
+
 # Equivariance by Contrast: Identifiable Equivariant Embeddings from Unlabeled Finite Group Actions
 
 **Conference**: NeurIPS 2025  
@@ -21,6 +24,7 @@ content_hash: efc9782f5a211492
 **Code**: Not provided  
 **Area**: Representation Learning / Group Theory  
 **Keywords**: Equivariant Representations, Contrastive Learning, Nonlinear ICA, Group Representations, Identifiability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/](https://en.papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7423a58d737d928
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/sharp_short-window_streaming_for_accurate_and_robust_prediction_in_motion_foreca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/sharp_short-window_streaming_for_accurate_and_robust_prediction_in_motion_foreca/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHARP: Short-Window Streaming for Accurate and Robust Prediction in Motion Forecasting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28091](https://arxiv.org/abs/2603.28091)  
 **Code**: None  
 **Area**: Autonomous Driving / Trajectory Prediction  
-**Keywords**: Streaming Motion Forecasting, Heterogeneous Observation Lengths, Instance-Aware Context Stream, Short-Window Inference, Multi-Agent Prediction
+**Keywords**: Streaming Motion Forecasting, Heterogeneous Observation Lengths, Instance-Aware Context Stream, Short-Window Inference, Multi-Agent Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/sharp_short-window_streaming_for_accurate_and_robust_prediction_in_motion_foreca/](https://en.papernotes.org/CVPR2026/autonomous_driving/sharp_short-window_streaming_for_accurate_and_robust_prediction_in_motion_foreca/)  
 
 ## TL;DR
 

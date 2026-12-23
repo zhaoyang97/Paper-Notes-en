@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f14bf0d0557a281a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/bd-tp_self-supervised_speech_models_discover_phonological_vector_arithmetic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/bd-tp_self-supervised_speech_models_discover_phonological_vector_arithmetic/) for clean math rendering, diagrams, and cross-venue search.
+
 # [b] = [d] − [t] + [p]: Self-supervised Speech Models Discover Phonological Vector Arithmetic
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2602.18899](https://arxiv.org/abs/2602.18899)  
 **Area**: Audio & Speech / Speech Representation Learning  
-**Keywords**: Self-supervised speech models, Phonological vector arithmetic, Speech representation structure, Acoustically controllable synthesis, Cross-lingual generalization
+**Keywords**: Self-supervised speech models, Phonological vector arithmetic, Speech representation structure, Acoustically controllable synthesis, Cross-lingual generalization  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/bd-tp_self-supervised_speech_models_discover_phonological_vector_arithmetic/](https://en.papernotes.org/ACL2026/audio_speech/bd-tp_self-supervised_speech_models_discover_phonological_vector_arithmetic/)  
 
 ## TL;DR
 

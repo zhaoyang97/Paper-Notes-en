@@ -15,13 +15,17 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/3d-moe_towards_spatial_intelligence_with_mixture-of-experts_for_3d_reasoning_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/3d-moe_towards_spatial_intelligence_with_mixture-of-experts_for_3d_reasoning_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-MoE: Towards Spatial Intelligence with Mixture-of-Experts for 3D Reasoning and Action Generation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1301/)  
 **Code**: [https://github.com/yueen-ma/3D-MoE](https://github.com/yueen-ma/3D-MoE)  
 **Area**: LLM Reasoning  
-**Keywords**: Spatial Intelligence, Mixture of Experts, Routing Curriculum, Embodied AI, Rectified Flow
+**Keywords**: Spatial Intelligence, Mixture of Experts, Routing Curriculum, Embodied AI, Rectified Flow  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/3d-moe_towards_spatial_intelligence_with_mixture-of-experts_for_3d_reasoning_and/](https://en.papernotes.org/EMNLP2026/llm_reasoning/3d-moe_towards_spatial_intelligence_with_mixture-of-experts_for_3d_reasoning_and/)  
 
 ## TL;DR
 3D-MoE establishes a sparse 3D multimodal foundation model by cultivating specialist and fusion experts via a two-phase routing curriculum with penalty-adaptive load balancing, seamlessly integrating a single-step rectified flow action head (Pose-DiT) to excel across 3D vision-language reasoning benchmarks and real-time embodied robot manipulation.

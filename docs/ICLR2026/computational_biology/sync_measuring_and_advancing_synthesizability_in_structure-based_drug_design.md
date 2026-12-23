@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88fbdd79fe496b51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # SYNC: Measuring and Advancing Synthesizability in Structure-Based Drug Design
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y1tPw4Uuzg](https://openreview.net/forum?id=y1tPw4Uuzg)  
 **Code**: https://github.com/XYxiyang/SYNC  
 **Area**: Computational Biology / Drug Design / Diffusion Models  
-**Keywords**: Structure-Based Drug Design, Synthesizability, SE(3)-Invariance, Guided Diffusion, DPO
+**Keywords**: Structure-Based Drug Design, Synthesizability, SE(3)-Invariance, Guided Diffusion, DPO  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/](https://en.papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/)  
 
 ## TL;DR
 This paper benchmarks 8 classic synthesizability metrics across 11 SBDD models, revealing inconsistencies between these metrics. It proposes SYNC, a lightweight SE(3)-invariant synthesizability classifier, and integrates it as a plug-and-play module into the diffusion process (via Guided Diffusion and DPO), significantly improving the synthesizability of generated molecules with minimal loss in binding affinity.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 339bff7aca5b368c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Abstain-R1: Calibrated Abstention and Post-Refusal Clarification via Verifiable RL
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17073](https://arxiv.org/abs/2604.17073)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Refusal Calibration, Post-Refusal Clarification, Verifiable Rewards, GRPO, Unanswerable Queries
+**Keywords**: Refusal Calibration, Post-Refusal Clarification, Verifiable Rewards, GRPO, Unanswerable Queries  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/](https://en.papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/)  
 
 ## TL;DR
 Abstain-R1 proposes a **clarification-aware RLVR reward** to jointly optimize "explicit refusal" and "providing helpful clarifications (pointing out missing information) post-refusal" on unanswerable queries. This allows 3B models to approach or even surpass large models such as DeepSeek-R1 in refusal and clarification quality.

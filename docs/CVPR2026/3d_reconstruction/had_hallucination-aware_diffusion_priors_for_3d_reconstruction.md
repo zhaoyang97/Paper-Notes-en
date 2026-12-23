@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95514f180cd06a18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAD: Hallucination-Aware Diffusion Priors for 3D Reconstruction
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.16873](https://arxiv.org/abs/2605.16873)  
 **Code**: Project Page (The paper claims it is public, but no specific repository link is provided)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view Reconstruction, 3D Gaussian Splatting, Diffusion Priors, Hallucination Suppression, Novel View Synthesis
+**Keywords**: Sparse-view Reconstruction, 3D Gaussian Splatting, Diffusion Priors, Hallucination Suppression, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/)  
 
 ## TL;DR
 Addressing the issue where diffusion priors improve image quality but generate non-existent content (hallucination) in sparse-view 3D reconstruction, HAD utilizes a pre-trained feed-forward NVS network (LVSM) as a multi-view encoder paired with a lightweight branch to predict pixel-wise "hallucination score maps." During 3DGS training, high-score (unreliable) pixels are masked, and multi-sampling fusion is employed to further decrease the hallucination ratio. Ultimately, the method achieves SOTA performance with a PSNR improvement of 0.78dB on DL3DV and 0.69dB on MipNeRF360.

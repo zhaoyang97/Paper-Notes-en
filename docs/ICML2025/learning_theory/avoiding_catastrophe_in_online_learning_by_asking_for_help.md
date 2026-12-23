@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: ff92dabd43aaf14b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/) for clean math rendering, diagrams, and cross-venue search.
+
 # Avoiding Catastrophe in Online Learning by Asking for Help
 
 **Conference**: ICML2025  
 **arXiv**: [2402.08062](https://arxiv.org/abs/2402.08062)  
 **Code**: None  
 **Area**: Online Learning / AI Safety  
-**Keywords**: Online Learning, Catastrophic Risk, Querying Mechanism, Regret Bounds, Local Generalization, VC Dimension, Littlestone Dimension
+**Keywords**: Online Learning, Catastrophic Risk, Querying Mechanism, Regret Bounds, Local Generalization, VC Dimension, Littlestone Dimension  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/](https://en.papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/)  
 
 ## TL;DR
 A novel theoretical framework for online learning is proposed to address catastrophic (irreversible) errors: payoffs are defined as catastrophe avoidance probabilities, and the objective function is the product of payoffs (overall catastrophe avoidance probability). By introducing an instructor querying mechanism and a Local Generalization assumption, the paper establishes an impossibility result (catastrophe is inevitable without query) and a possibility result (if the policy class is learnable, both regret and query rate vanish simultaneously), elevating sublinear regret in standard online learning to subconstant regret.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fdc8b09527437f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-Driven 6-DoF Grasp Detection Using Negative Prompt Guidance
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13842](https://arxiv.org/abs/2407.13842)  
 **Code**: [https://airvlab.github.io/grasp-anything](https://airvlab.github.io/grasp-anything)  
 **Area**: Robotics  
-**Keywords**: 6-DoF Grasp Detection, Language Guidance, Diffusion Models, Negative Prompt Guidance, Robotic Manipulation
+**Keywords**: 6-DoF Grasp Detection, Language Guidance, Diffusion Models, Negative Prompt Guidance, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/](https://en.papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/)  
 
 ## TL;DR
 

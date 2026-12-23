@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 73f0fe89703e4655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # InTrain: Intrinsic Trainability for Zero-Cost Neural Architecture Search
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_InTrain_Intrinsic_Trainability_for_Zero-Cost_Neural_Architecture_Search_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: AutoML / Neural Architecture Search  
-**Keywords**: Zero-cost proxies, Neural Architecture Search, Trainability, Participation Ratio, Gradient Health
+**Keywords**: Zero-cost proxies, Neural Architecture Search, Trainability, Participation Ratio, Gradient Health  
+**Web**: [https://en.papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/](https://en.papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/)  
 
 ## TL;DR
 InTrain formalizes "whether an architecture can be trained effectively" as an intrinsic invariant independent of the training process. By combining the **Geometric Capacity** (via Participation Ratio) of forward activations and the **Optimization Resilience** (via Gradient Health) of backward gradients through scale-invariant **multiplicative coupling**, it achieves ranking correlations on NAS-Bench-101/201 that match ensemble proxies and surpass all single-index proxies.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ebf81e256777db2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMD-Balls as Credal Sets: A PAC-Bayesian Framework for Epistemic Uncertainty in Test-Time Adaptation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21783](https://arxiv.org/abs/2605.21783)  
 **Code**: Not publicly available  
 **Area**: Test-time adaptation / PAC-Bayes theory / Uncertainty quantification  
-**Keywords**: PAC-Bayes bounds, MMD, credal set, test-time adaptation, epistemic uncertainty
+**Keywords**: PAC-Bayes bounds, MMD, credal set, test-time adaptation, epistemic uncertainty  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/](https://en.papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/)  
 
 ## TL;DR
 The paper provides the first PAC-Bayes upper bound for test-time adaptation in the form of "target risk $\le$ source empirical risk + KL complexity + MMD distribution shift." It interprets MMD-balls as credal sets in the sense of Walley, naturally separating aleatoric and epistemic uncertainty via "upper/lower risk intervals," and providing computable criteria for "when to adapt and when to abstain."

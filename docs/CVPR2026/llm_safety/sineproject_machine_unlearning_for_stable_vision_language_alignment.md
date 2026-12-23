@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34d0069a8f451c2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # SineProject: Machine Unlearning for Stable Vision–Language Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18444](https://arxiv.org/abs/2511.18444)  
 **Code**: [Yes](https://github.com/arpit2412/SineProject)  
 **Area**: LLM Security  
-**Keywords**: Machine Unlearning, Multimodal Large Language Models, Vision-Language Alignment, Projector Stability, Jacobian Condition Number
+**Keywords**: Machine Unlearning, Multimodal Large Language Models, Vision-Language Alignment, Projector Stability, Jacobian Condition Number  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/](https://en.papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/)  
 
 ## TL;DR
 

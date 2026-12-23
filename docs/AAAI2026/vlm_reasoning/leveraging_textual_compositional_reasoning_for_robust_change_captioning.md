@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1baaff715ea7c0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/leveraging_textual_compositional_reasoning_for_robust_change_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/leveraging_textual_compositional_reasoning_for_robust_change_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Textual Compositional Reasoning for Robust Change Captioning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.22903](https://arxiv.org/abs/2511.22903)  
 **Code**: [https://github.com/VisualAIKHU/CORTEX](https://github.com/VisualAIKHU/CORTEX)  
 **Area**: Multimodal VLM
-**Keywords**: Change Captioning, Compositional Reasoning, Vision-Language Models, Image-Text Alignment, Scene Change Description
+**Keywords**: Change Captioning, Compositional Reasoning, Vision-Language Models, Image-Text Alignment, Scene Change Description  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/leveraging_textual_compositional_reasoning_for_robust_change_captioning/](https://en.papernotes.org/AAAI2026/vlm_reasoning/leveraging_textual_compositional_reasoning_for_robust_change_captioning/)  
 
 ## TL;DR
 

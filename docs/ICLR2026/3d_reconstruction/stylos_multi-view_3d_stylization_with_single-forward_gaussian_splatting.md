@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f954164ffbf30f78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/stylos_multi-view_3d_stylization_with_single-forward_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/stylos_multi-view_3d_stylization_with_single-forward_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stylos: Multi-View 3D Stylization with Single-Forward Gaussian Splatting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.26455](https://arxiv.org/abs/2509.26455)  
 **Code**: [https://github.com/HanzhouLiu/Stylos](https://github.com/HanzhouLiu/Stylos)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Style Transfer, Gaussian Splatting, Cross-view Consistency, Voxel Style Loss, Feed-forward Model
+**Keywords**: 3D Style Transfer, Gaussian Splatting, Cross-view Consistency, Voxel Style Loss, Feed-forward Model  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/stylos_multi-view_3d_stylization_with_single-forward_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/stylos_multi-view_3d_stylization_with_single-forward_gaussian_splatting/)  
 
 ## TL;DR
 

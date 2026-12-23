@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c291f1c2e62ee82e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/can_llms_truly_embody_human_personality_analyzing_ai_and_human_behavior_alignmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/can_llms_truly_embody_human_personality_analyzing_ai_and_human_behavior_alignmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Truly Embody Human Personality? Analyzing AI and Human Behavior Alignment in Dispute Resolution
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.07414](https://arxiv.org/abs/2602.07414)  
 **Code**: [Available](https://github.com/DSincerity/Personality-LLM-BehavAlign-Dispute)  
 **Area**: Interpretability
-**Keywords**: LLM personality simulation, dispute resolution, Big Five personality, behavioral alignment, social simulation
+**Keywords**: LLM personality simulation, dispute resolution, Big Five personality, behavioral alignment, social simulation  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/can_llms_truly_embody_human_personality_analyzing_ai_and_human_behavior_alignmen/](https://en.papernotes.org/AAAI2026/interpretability/can_llms_truly_embody_human_personality_analyzing_ai_and_human_behavior_alignmen/)  
 
 ## TL;DR
 

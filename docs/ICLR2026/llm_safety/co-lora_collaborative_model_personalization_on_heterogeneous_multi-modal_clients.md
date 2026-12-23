@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb3c88eecf241b8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-LoRA: Collaborative Model Personalization on Heterogeneous Multi-Modal Clients
 
 **Conference**: ICLR2026  
 **arXiv**: [2506.11024](https://arxiv.org/abs/2506.11024)  
 **Code**: [https://github.com/snumprlab/fedmosaic](https://github.com/snumprlab/fedmosaic)  
 **Area**: Safety  
-**Keywords**: personalized federated learning, LoRA, model heterogeneity, multimodal, knowledge sharing
+**Keywords**: personalized federated learning, LoRA, model heterogeneity, multimodal, knowledge sharing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/](https://en.papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/)  
 
 ## TL;DR
 Proposed the FedMosaic framework to address dual heterogeneity in personalized federated learning (PFL): RELA achieves customized aggregation via gradient similarity to measure task relevance (addressing data heterogeneity), and Co-LoRA enables knowledge sharing across heterogeneous architectures (e.g., Llama vs. Qwen) via dimension-invariant $P \in \mathbb{R}^{r \times r}, Q \in \mathbb{R}^r$ modules (addressing model heterogeneity). It significantly outperforms SOTA methods on the newly proposed 40-task multimodal PFL benchmark, DRAKE.

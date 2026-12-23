@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62c65108b5321613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Vision-Language Models Answer Face to Face Questions in the Real-World?
 
 **Conference**: ICLR2026  
 **arXiv**: [2503.19356](https://arxiv.org/abs/2503.19356)  
 **Code**: [https://www.qualcomm.com/developer/software/qualcomm-interactive-video-dataset-qivd](https://www.qualcomm.com/developer/software/qualcomm-interactive-video-dataset-qivd)  
 **Area**: Multimodal VLM  
-**Keywords**: situated understanding, real-time interaction, video QA, multimodal benchmark, streaming VLM
+**Keywords**: situated understanding, real-time interaction, video QA, multimodal benchmark, streaming VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/](https://en.papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/)  
 
 ## TL;DR
 The authors propose QIVD (Qualcomm Interactive Video Dataset), a face-to-face real-time QA benchmark containing 2,900 videos with audio and timestamp annotations. The study reveals that existing VLMs significantly lag behind humans in real-time situated understanding (Best model 60% vs. Human 87%). The main bottlenecks are identified as referential disambiguation, timing judgment for responses, and situational common sense, though fine-tuning can significantly narrow this gap.

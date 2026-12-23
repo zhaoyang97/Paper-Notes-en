@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51235dffe9eb8ddd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/scene_grounding_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/scene_grounding_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scene Grounding In the Wild
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26584](https://arxiv.org/abs/2603.26584)  
 **Code**: [https://tau-vailab.github.io/SceneGround/](https://tau-vailab.github.io/SceneGround/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Scene grounding, 3D reconstruction, Gaussian Splatting, semantic features, cross-domain alignment
+**Keywords**: Scene grounding, 3D reconstruction, Gaussian Splatting, semantic features, cross-domain alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/scene_grounding_in_the_wild/](https://en.papernotes.org/CVPR2026/localization_slam/scene_grounding_in_the_wild/)  
 
 ## TL;DR
 

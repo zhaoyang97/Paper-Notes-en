@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c2de5c915cdf1a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strictly Constrained Generative Modeling via Split Augmented Langevin Sampling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aDJcWNmfce](https://openreview.net/forum?id=aDJcWNmfce)  
 **Code**: TBD  
 **Area**: Diffusion Models / Constrained Sampling / Scientific Generative Modeling  
-**Keywords**: Constrained Langevin, Variable Splitting, Primal-Dual, Diffusion Posterior Sampling, Physical Conservation
+**Keywords**: Constrained Langevin, Variable Splitting, Primal-Dual, Diffusion Posterior Sampling, Physical Conservation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/](https://en.papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/)  
 
 ## TL;DR
 Addressing the issue where generative models fail to strictly satisfy physical constraints in scientific sampling, this paper draws from the variational perspective of Langevin dynamics and Lagrangian duality to propose **CASAL (Constrained Alternated Split Augmented Langevin)**. By using variable splitting to decouple "exploration" and "constraint satisfaction" into two separate variables and employing a dual variable for correction, the method maintains Langevin's exploration capability while **strictly satisfying non-convex constraints**. It can be applied zero-shot to pre-trained diffusion models and significantly outperforms projection and penalty methods in constrained field generation, data assimilation, and optimal control feasibility tasks.

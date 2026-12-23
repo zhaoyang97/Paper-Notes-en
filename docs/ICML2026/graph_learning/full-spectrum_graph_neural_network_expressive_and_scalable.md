@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ba7cd724851b6375
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Full-Spectrum Graph Neural Network: Expressive and Scalable
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05759](https://arxiv.org/abs/2605.05759)  
 **Code**: None  
 **Area**: Graph Learning / Spectral Graph Neural Networks / Expressivity Theory  
-**Keywords**: Spectral GNNs, Node-pair Domain, Bivariate Filtering, Heterophilic Graphs, Local 2-GNN, Kronecker Product
+**Keywords**: Spectral GNNs, Node-pair Domain, Bivariate Filtering, Heterophilic Graphs, Local 2-GNN, Kronecker Product  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/](https://en.papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/)  
 
 ## TL;DR
 This paper generalizes the univariate eigenvalue filter $g(\lambda_i)$ of classical spectral GNNs to a bivariate filter $g(\lambda_i,\lambda_j)$, lifting signals from the node domain to the node-pair domain. Theoretically, this approach can approximate Local 2-GNNs (surpassing 1-WL). By utilizing low-rank tensor decomposition, it avoids explicit $n^2\times n^2$ calculations, achieving strong results in heterophilic graph node classification and substructure counting.

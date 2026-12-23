@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 985e28d43c89ee7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Editing as a Double-Edged Sword: Steering Agent Ethical Behavior
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2506.20606](https://arxiv.org/abs/2506.20606)  
 **Code**: [GitHub](https://github.com/baixianghuang/behavior-edit)  
 **Area**: LLM (Other)  
-**Keywords**: Model Editing, Ethical Behavior, Agent Safety, Moral Alignment, BehaviorBench
+**Keywords**: Model Editing, Ethical Behavior, Agent Safety, Moral Alignment, BehaviorBench  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/](https://en.papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/)  
 
 ## TL;DR
 This paper frames the steering of agent ethical behavior as a model editing task (Behavior Editing), proposes a three-tier BehaviorBench grounded in psychological moral theory, and validates on 9 open-source and 20 closed-source models that model editing can precisely steer agents toward either benevolent or malicious behavior, with a single edit potentially causing global moral alignment drift.

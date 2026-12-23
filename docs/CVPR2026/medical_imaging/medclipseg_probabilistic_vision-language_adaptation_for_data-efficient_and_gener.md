@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1a72c921d4054a2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/medclipseg_probabilistic_vision-language_adaptation_for_data-efficient_and_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/medclipseg_probabilistic_vision-language_adaptation_for_data-efficient_and_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedCLIPSeg: Probabilistic Vision-Language Adaptation for Data-Efficient and Generalizable Medical Image Segmentation
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.20423](https://arxiv.org/abs/2602.20423)  
 **Code**: [HealthX-Lab/MedCLIPSeg](https://github.com/HealthX-Lab/MedCLIPSeg)  
 **Area**: Medical Imaging  
-**Keywords**: Medical Image Segmentation, CLIP Adaptation, Probabilistic Attention, Uncertainty Modeling, Cross-modal Fusion, Data-efficient
+**Keywords**: Medical Image Segmentation, CLIP Adaptation, Probabilistic Attention, Uncertainty Modeling, Cross-modal Fusion, Data-efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/medclipseg_probabilistic_vision-language_adaptation_for_data-efficient_and_gener/](https://en.papernotes.org/CVPR2026/medical_imaging/medclipseg_probabilistic_vision-language_adaptation_for_data-efficient_and_gener/)  
 
 ## TL;DR
 

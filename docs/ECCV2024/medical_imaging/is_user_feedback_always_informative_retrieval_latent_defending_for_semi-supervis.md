@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 425f9609d0b68b16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is User Feedback Always Informative? Retrieval Latent Defending for Semi-Supervised Domain Adaptation without Source Data
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.15383](https://arxiv.org/abs/2407.15383)  
 **Code**: [Yes](https://github.com/junha1125/RLD-SemiSDA)  
 **Area**: Medical Images / Domain Adaptation  
-**Keywords**: Semi-supervised Domain Adaptation, Negatively Biased Feedback, Source-Free, User Feedback, Pseudo-labeling
+**Keywords**: Semi-supervised Domain Adaptation, Negatively Biased Feedback, Source-Free, User Feedback, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/](https://en.papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/)  
 
 ## TL;DR
 

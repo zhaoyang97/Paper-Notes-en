@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88551ec27b8080c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Silent Data Corruption in LLM Training
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12340](https://arxiv.org/abs/2502.12340)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Silent Data Corruption, LLM Training, Hardware Failures, Training Stability, Gradient Noise
+**Keywords**: Silent Data Corruption, LLM Training, Hardware Failures, Training Stability, Gradient Noise  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/](https://en.papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/)  
 
 ## TL;DR
 

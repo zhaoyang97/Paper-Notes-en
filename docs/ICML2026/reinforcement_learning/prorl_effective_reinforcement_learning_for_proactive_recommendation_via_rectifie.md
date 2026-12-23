@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b01f9194a2ebfe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProRL: Effective Reinforcement Learning for Proactive Recommendation via Rectified Policy Gradient Estimation
 
 **Conference**: ICML2026  
 **arXiv**: [2605.28293](https://arxiv.org/abs/2605.28293)  
 **Code**: https://github.com/hongruhou89/ProRL  
 **Area**: Reinforcement Learning / Recommender Systems  
-**Keywords**: Proactive Recommendation, Policy Gradient, Length Shortcut, Position-Specific Advantage, Multi-Objective Reward
+**Keywords**: Proactive Recommendation, Policy Gradient, Length Shortcut, Position-Specific Advantage, Multi-Objective Reward  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/](https://en.papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/)  
 
 ## TL;DR
 Addressing the issue where naive policy gradients collapse into "equal-length repetitive paths" in proactive recommendation tasks, the authors theoretically attribute the failure to the "length shortcut" and high variance induced by positive mean stepwise rewards after path-level reward decomposition. They propose ProRL: using Stepwise Reward Centering to subtract a constant baseline from the expected reward at each step to eliminate length bias, and Position-Specific Advantage Estimation to reduce variance via GRPO-style group baselines based on step positions. Experimental results on three real-world datasets show that ProRL outperforms heuristic, supervised, and LLM-based SOTA methods across four metrics: IoI, IoR, CTR, and Coherence.

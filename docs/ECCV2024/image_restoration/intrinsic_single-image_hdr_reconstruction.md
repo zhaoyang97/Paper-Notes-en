@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 9aeff9c598da46e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Single-Image HDR Reconstruction
 
-**Conference**: ECCV 2024
+**Conference**: ECCV 2024  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/](https://en.papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/)  
 
 **Paper Link**: [https://arxiv.org/abs/2409.13803](https://arxiv.org/abs/2409.13803)
 

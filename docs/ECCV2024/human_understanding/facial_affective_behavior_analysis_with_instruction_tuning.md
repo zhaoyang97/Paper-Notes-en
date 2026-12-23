@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3f2d4ebc8001cbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Facial Affective Behavior Analysis with Instruction Tuning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.05052](https://arxiv.org/abs/2404.05052)  
 **Code**: [Yes](https://johnx69.github.io/FABA/)  
 **Area**: Human Understanding  
-**Keywords**: Facial Affective Behavior Analysis, Instruction Tuning, Multimodal Large Language Models, Action Unit Recognition, LoRA
+**Keywords**: Facial Affective Behavior Analysis, Instruction Tuning, Multimodal Large Language Models, Action Unit Recognition, LoRA  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/](https://en.papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/)  
 
 ## TL;DR
 

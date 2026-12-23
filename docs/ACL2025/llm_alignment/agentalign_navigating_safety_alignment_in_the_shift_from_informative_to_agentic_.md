@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23422fb3feef9b78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentAlign: Navigating Safety Alignment in the Shift from Informative to Agentic LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23020](https://arxiv.org/abs/2505.23020)  
 **Code**: [https://github.com/](https://github.com/) (Open-sourced; see paper for the specific link)  
 **Area**: LLM Alignment / Agent Safety  
-**Keywords**: agent safety alignment, behavior chain, agentic LLM, tool use, safety-utility trade-off
+**Keywords**: agent safety alignment, behavior chain, agentic LLM, tool use, safety-utility trade-off  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/](https://en.papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/)  
 
 ## TL;DR
 This paper proposes the AgentAlign framework, which leverages abstract behavior chains as an intermediary to synthesize high-quality agent safety alignment data (both harmful and benign) in simulated environments. Through Supervised Fine-Tuning (SFT), AgentAlign improves the agent safety of three open-source model families by 35.8%–79.5% while maintaining or even enhancing their task capabilities.

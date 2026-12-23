@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: f0f5b548b29e797a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/human_understanding/llava-reid_selective_multi-image_questioner_for_interactive_person_re-identifica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/human_understanding/llava-reid_selective_multi-image_questioner_for_interactive_person_re-identifica/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaVA-ReID: Selective Multi-Image Questioner for Interactive Person Re-Identification
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.10174](https://arxiv.org/abs/2504.10174)  
 **Area**: Human Understanding  
+**Web**: [https://en.papernotes.org/ICML2025/human_understanding/llava-reid_selective_multi-image_questioner_for_interactive_person_re-identifica/](https://en.papernotes.org/ICML2025/human_understanding/llava-reid_selective_multi-image_questioner_for_interactive_person_re-identifica/)  
 
 ## TL;DR
 

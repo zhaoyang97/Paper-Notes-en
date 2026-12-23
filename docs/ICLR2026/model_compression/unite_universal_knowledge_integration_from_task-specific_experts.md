@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6d9ef388eac4c20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNITE: Universal Knowledge Integration from Task-Specific Experts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WnW0zndglL](https://openreview.net/forum?id=WnW0zndglL)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Mixture-of-Experts, Universal Knowledge Extraction, Tucker Decomposition, Fisher Information, learngene
+**Keywords**: Mixture-of-Experts, Universal Knowledge Extraction, Tucker Decomposition, Fisher Information, learngene  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/](https://en.papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/)  
 
 ## TL;DR
 Addressing the issues of "fragmented and cross-layer redundant" expert knowledge in Mixture-of-Experts (MoE) models, UNITE first uses Fisher information to weighted-fuse multiple experts per layer into a single expert, then applies Tucker decomposition to decouple cross-layer shared low-rank input/output subspaces (as "universal knowledge / learngene") from layer-specific coefficients. Finally, this set of shared subspaces is extracted once and reassembled repeatedly to construct lightweight target models of any depth—outperforming random initialization baselines by over +6% on reasoning tasks with only a fraction of the parameters compared to compression baselines.

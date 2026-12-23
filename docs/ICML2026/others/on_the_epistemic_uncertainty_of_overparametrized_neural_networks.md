@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b991241de417a0fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Epistemic Uncertainty of Overparametrized Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25234](https://arxiv.org/abs/2605.25234)  
 **Code**: None  
 **Area**: Bayesian Neural Networks / Uncertainty Quantification / Learning Theory  
-**Keywords**: Epistemic Uncertainty, Overparameterization, Unidentifiability, ReLU Network Posterior, Dirichlet Splitting
+**Keywords**: Epistemic Uncertainty, Overparameterization, Unidentifiability, ReLU Network Posterior, Dirichlet Splitting  
+**Web**: [https://en.papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/](https://en.papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/)  
 
 ## TL;DR
 This paper points out that the "epistemic uncertainty" of overparameterized neural networks does not vanish as the data volume increases. Due to parameter unidentifiability (permutation + neuron splitting), even if the function is fully identified, the parameter space posterior still retains continuous uncertainty on the splitting manifold. Using single-hidden-layer ReLU networks as an example, the authors provide a precise posterior description (Dirichlet on simplex) and empirical validation.

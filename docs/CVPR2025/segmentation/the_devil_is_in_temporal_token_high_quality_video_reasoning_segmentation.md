@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 497270b9c4fd2601
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/the_devil_is_in_temporal_token_high_quality_video_reasoning_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/the_devil_is_in_temporal_token_high_quality_video_reasoning_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Devil is in Temporal Token: High Quality Video Reasoning Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.08549](https://arxiv.org/abs/2501.08549)  
 **Code**: [VRS-HQ](https://github.com/sitong-gong/VRS-HQ)  
 **Area**: Image Segmentation  
-**Keywords**: Video Reasoning Segmentation, Temporal Token Aggregation, Keyframe Selection, SAM2, Multimodal Large Language Models
+**Keywords**: Video Reasoning Segmentation, Temporal Token Aggregation, Keyframe Selection, SAM2, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/the_devil_is_in_temporal_token_high_quality_video_reasoning_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/the_devil_is_in_temporal_token_high_quality_video_reasoning_segmentation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98188b9a1c97f603
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/the_lock-in_hypothesis_stagnation_by_algorithm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/the_lock-in_hypothesis_stagnation_by_algorithm/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Lock-in Hypothesis: Stagnation by Algorithm
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.06166](https://arxiv.org/abs/2506.06166)  
 **Code**: None (Website: thelockinhypothesis.com)  
 **Area**: LLM/NLP  
-**Keywords**: Feedback loop, Belief lock-in, Diversity loss, Human-AI interaction, Bayesian modeling
+**Keywords**: Feedback loop, Belief lock-in, Diversity loss, Human-AI interaction, Bayesian modeling  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/the_lock-in_hypothesis_stagnation_by_algorithm/](https://en.papernotes.org/ICML2025/llm_nlp/the_lock-in_hypothesis_stagnation_by_algorithm/)  
 
 ## TL;DR
 

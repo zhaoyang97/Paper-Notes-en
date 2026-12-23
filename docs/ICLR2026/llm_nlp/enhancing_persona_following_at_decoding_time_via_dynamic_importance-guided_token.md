@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5b8193e24c5ae437
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/enhancing_persona_following_at_decoding_time_via_dynamic_importance-guided_token/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/enhancing_persona_following_at_decoding_time_via_dynamic_importance-guided_token/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Persona Following at Decoding Time via Dynamic Importance-Guided Token Estimation for Role-Playing Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5b8193e24c5ae437
 **Code**: Not released  
 **Area**: LLM/NLP  
 **Keywords**: Role-playing agents, Persona following, Inference-time alignment, Conditional mutual information, Multi-objective reward decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/enhancing_persona_following_at_decoding_time_via_dynamic_importance-guided_token/](https://en.papernotes.org/ICLR2026/llm_nlp/enhancing_persona_following_at_decoding_time_via_dynamic_importance-guided_token/)  
 
 ## TL;DR
 

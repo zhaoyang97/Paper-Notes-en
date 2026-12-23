@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f424037eef5b762e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/gated_integration_of_low-rank_adaptation_for_continual_learning_of_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/gated_integration_of_low-rank_adaptation_for_continual_learning_of_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gated Integration of Low-Rank Adaptation for Continual Learning of Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15424](https://arxiv.org/abs/2505.15424)  
 **Code**: [GitHub](https://github.com/liangyanshuo/gainlora)  
 **Area**: Model Compression / LLM Efficiency
-**Keywords**: Continual Learning, LoRA, Gating Mechanism, Catastrophic Forgetting, Parameter-Efficient Fine-Tuning
+**Keywords**: Continual Learning, LoRA, Gating Mechanism, Catastrophic Forgetting, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/gated_integration_of_low-rank_adaptation_for_continual_learning_of_large_languag/](https://en.papernotes.org/NeurIPS2025/model_compression/gated_integration_of_low-rank_adaptation_for_continual_learning_of_large_languag/)  
 
 ## TL;DR
 

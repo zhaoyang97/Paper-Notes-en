@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cc12d2ac9b42c513
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Guided Concept Bottleneck Models for Interpretable Continual Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23283](https://arxiv.org/abs/2503.23283)  
 **Code**: [https://github.com/FisherCats/CLG-CBM](https://github.com/FisherCats/CLG-CBM)  
 **Area**: LLM Efficiency  
-**Keywords**: Continual Learning, Concept Bottleneck Models, Interpretability, CLIP, Catastrophic Forgetting
+**Keywords**: Continual Learning, Concept Bottleneck Models, Interpretability, CLIP, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/](https://en.papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/)  
 
 ## TL;DR
 This paper introduces language-guided Concept Bottleneck Models (CBMs) into continual learning. It uses ChatGPT to generate human-interpretable concepts and the CLIP text encoder to encode concept embeddings, constructing a concept bottleneck layer. This provides transparent decision explanations while mitigating catastrophic forgetting, outperforming the SOTA on ImageNet-subset by 3.06%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a07d14265b9a7720
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent3D-Zero: An Agent for Zero-shot 3D Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11835](https://arxiv.org/abs/2403.11835)  
 **Code**: None  
 **Area**: LLM Agent / 3D Scene Understanding  
-**Keywords**: Zero-shot 3D Understanding, VLM Agent, Visual Prompting, Multi-view Reasoning, Set-of-Line Prompting
+**Keywords**: Zero-shot 3D Understanding, VLM Agent, Visual Prompting, Multi-view Reasoning, Set-of-Line Prompting  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/](https://en.papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/)  
 
 ## TL;DR
 

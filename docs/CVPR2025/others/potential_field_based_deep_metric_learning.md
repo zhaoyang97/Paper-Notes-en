@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 54b5efdf4f0d41f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/potential_field_based_deep_metric_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/potential_field_based_deep_metric_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Potential Field Based Deep Metric Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.18560](https://arxiv.org/abs/2405.18560)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Deep Metric Learning, Potential Field, Proxy, Decay Property, Physics-inspired
+**Keywords**: Deep Metric Learning, Potential Field, Proxy, Decay Property, Physics-inspired  
+**Web**: [https://en.papernotes.org/CVPR2025/others/potential_field_based_deep_metric_learning/](https://en.papernotes.org/CVPR2025/others/potential_field_based_deep_metric_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0edaa695c27f6ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Resource-Efficient LLMs: End-to-End Energy Accounting of Distillation Pipelines
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13981](https://arxiv.org/abs/2605.13981)  
 **Code**: https://github.com/StellarLuminosity/Energy (Available)  
 **Area**: LLM Efficiency / Green AI / Knowledge Distillation  
-**Keywords**: Distillation energy consumption, end-to-end accounting, teacher-side costs, Pareto front, teacher reuse
+**Keywords**: Distillation energy consumption, end-to-end accounting, teacher-side costs, Pareto front, teacher reuse  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/](https://en.papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/)  
 
 ## TL;DR
 The authors developed a staged GPU energy collection framework based on NVML, decomposing the distillation pipeline into "teacher side + student side + evaluation" for stepwise measurement. Findings indicate that for one-off runs, teacher logit caching and synthetic data generation represent the primary energy costs, causing KD and synthetic SFT to consume approximately $2.4\times$ more energy than direct SFT on 1B–13B OLMo-2 students. A closed-form break-even formula is provided, showing that distillation only becomes "energy-efficient" when teacher outputs are reused more than $N^*$ times.

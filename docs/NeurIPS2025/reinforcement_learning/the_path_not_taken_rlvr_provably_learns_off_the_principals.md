@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c88eebb72bf10cd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_path_not_taken_rlvr_provably_learns_off_the_principals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_path_not_taken_rlvr_provably_learns_off_the_principals/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Path Not Taken: RLVR Provably Learns Off the Principals
 
 **Conference**: NeurIPS 2025 Workshop on Efficient Reasoning (Spotlight)  
@@ -22,6 +25,7 @@ content_hash: c88eebb72bf10cd5
 **Code**: None  
 **Area**: LLM Training / Reinforcement Learning  
 **Keywords**: RLVR, training dynamics, Three-Gate Theory, parameter-efficient fine-tuning, SFT comparison  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_path_not_taken_rlvr_provably_learns_off_the_principals/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_path_not_taken_rlvr_provably_learns_off_the_principals/)  
 
 ## TL;DR
 

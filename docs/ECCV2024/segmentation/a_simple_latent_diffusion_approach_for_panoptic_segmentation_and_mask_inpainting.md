@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7bc49cad953e5772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Simple Latent Diffusion Approach for Panoptic Segmentation and Mask Inpainting
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 7bc49cad953e5772
 **Code**: [https://github.com/segments-ai/latent-diffusion-segmentation](https://github.com/segments-ai/latent-diffusion-segmentation)  
 **Area**: Panoptic Segmentation / Diffusion Models / Dense Prediction  
 **Keywords**: [Latent Diffusion Models, Panoptic Segmentation, mask inpainting, multi-task learning, generative segmentation]  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/](https://en.papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/)  
 
 ## TL;DR
 Based on Stable Diffusion, a minimalist latent diffusion segmentation framework named LDMSeg is proposed. It compresses segmentation masks into a latent space using a shallow autoencoder and then trains an image-conditioned diffusion model to generate panoptic segmentation results. This bypasses object detection modules, Hungarian matching, and complex post-processing found in traditional methods, while naturally supporting mask inpainting and multi-task extensions.

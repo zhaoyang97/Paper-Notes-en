@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11ef0a8acc0ab301
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guided Speculative Inference for Efficient Test-Time Alignment of LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=miNzDqDENd](https://openreview.net/forum?id=miNzDqDENd)  
 **Code**: https://github.com/j-geuter/GSI  
 **Area**: LLM Efficiency / Test-Time Alignment / Speculative Decoding  
-**Keywords**: Speculative Decoding, Reward-Guided Decoding, Soft Best-of-n, Test-Time Scaling, Distribution Guarantee
+**Keywords**: Speculative Decoding, Reward-Guided Decoding, Soft Best-of-n, Test-Time Scaling, Distribution Guarantee  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/](https://en.papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/)  
 
 ## TL;DR
 GSI utilizes a small draft model to sample reasoning steps and performs soft best-of-n using a "tilted reward" corrected by reward and log-likelihood ratios. It falls back to the target model for resampling when scores are too low. On mathematical reasoning benchmarks, GSI approaches or even exceeds the precision of the large model's best-of-n while reducing end-to-end latency by up to 28%. It is the first speculative test-time expansion method with distribution guarantees for the optimal tilted policy.

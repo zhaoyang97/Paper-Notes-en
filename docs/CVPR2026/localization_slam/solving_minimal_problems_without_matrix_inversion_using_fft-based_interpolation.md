@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15e0339d627ec8ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Minimal Problems Without Matrix Inversion Using FFT-Based Interpolation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.06572](https://arxiv.org/abs/2605.06572)  
 **Code**: https://github.com/hayden-86/fft-minimal-solvers (Available)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Minimal Problems, Sparse Resultant, Hidden Variable Elimination, FFT Interpolation, Cramer's Rule
+**Keywords**: Minimal Problems, Sparse Resultant, Hidden Variable Elimination, FFT Interpolation, Cramer's Rule  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/](https://en.papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/)  
 
 ## TL;DR
 This paper proposes a **matrix-inversion-free** construction method for minimal problem solvers. By using hidden variable sparse resultants, multivariate polynomial systems are reduced to a univariate determinantal polynomial in $x_1$. Then, **IFFT interpolation** is employed to numerically reconstruct the polynomial coefficients from sampling values on the unit circle (bypassing symbolic expansion). Finally, Cramer's rule combined with a GCD criterion is used for robust back-substitution of remaining unknowns. The method achieves a **zero failure rate** in numerical stability across 14 camera pose minimal problems and provides an average speedup of approximately 30% for small-scale problems.

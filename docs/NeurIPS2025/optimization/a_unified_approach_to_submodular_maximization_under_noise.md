@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a3e5b59b9abc9e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/a_unified_approach_to_submodular_maximization_under_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/a_unified_approach_to_submodular_maximization_under_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Approach to Submodular Maximization Under Noise
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21128](https://arxiv.org/abs/2510.21128)  
 **Code**: None  
 **Area**: Combinatorial Optimization / Theory
-**Keywords**: submodular maximization, noisy value oracle, meta-algorithm, approximation algorithms, matroid constraints
+**Keywords**: submodular maximization, noisy value oracle, meta-algorithm, approximation algorithms, matroid constraints  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/a_unified_approach_to_submodular_maximization_under_noise/](https://en.papernotes.org/NeurIPS2025/optimization/a_unified_approach_to_submodular_maximization_under_noise/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efac5b1471bc7176
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/perturbing_best_responses_in_zero-sum_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/perturbing_best_responses_in_zero-sum_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perturbing Best Responses in Zero-Sum Games
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12523](https://arxiv.org/abs/2511.12523)  
 **Code**: [github](https://github.com/geoborek/perturbing-best-responses)  
 **Area**: Reinforcement Learning
-**Keywords**: Zero-sum games, Nash equilibrium, perturbed best response, fictitious play, double oracle
+**Keywords**: Zero-sum games, Nash equilibrium, perturbed best response, fictitious play, double oracle  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/perturbing_best_responses_in_zero-sum_games/](https://en.papernotes.org/AAAI2026/reinforcement_learning/perturbing_best_responses_in_zero-sum_games/)  
 
 ## TL;DR
 

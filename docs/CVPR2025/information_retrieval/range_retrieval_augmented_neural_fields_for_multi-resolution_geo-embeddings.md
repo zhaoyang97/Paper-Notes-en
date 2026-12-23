@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eecd4d639f57568e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/range_retrieval_augmented_neural_fields_for_multi-resolution_geo-embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/range_retrieval_augmented_neural_fields_for_multi-resolution_geo-embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # RANGE: Retrieval Augmented Neural Fields for Multi-Resolution Geo-Embeddings
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19781](https://arxiv.org/abs/2502.19781)  
 **Code**: [https://github.com/mvrl/RANGE](https://github.com/mvrl/RANGE)  
 **Area**: Information Retrieval  
-**Keywords**: Geographic embeddings, retrieval augmentation, multi-resolution representation, contrastive learning, geospatial tasks
+**Keywords**: Geographic embeddings, retrieval augmentation, multi-resolution representation, contrastive learning, geospatial tasks  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/range_retrieval_augmented_neural_fields_for_multi-resolution_geo-embeddings/](https://en.papernotes.org/CVPR2025/information_retrieval/range_retrieval_augmented_neural_fields_for_multi-resolution_geo-embeddings/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54d08c8e5eb41313
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoundObj: Self-supervised Foundation Models as Rewards for Label-free 3D Object Segmentation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.27178](https://arxiv.org/abs/2605.27178)  
 **Code**: https://github.com/vLAR-group/FoundObj  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Label-free 3D segmentation, superpoint merging, RL reward, DINOv2, TRELLIS
+**Keywords**: Label-free 3D segmentation, superpoint merging, RL reward, DINOv2, TRELLIS  
+**Web**: [https://en.papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/](https://en.papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/)  
 
 ## TL;DR
 This paper proposes FoundObj, which utilizes 2D/3D self-supervised foundation models (DINOv2 + TRELLIS) as rewarders. By employing a "superpoint merging + PPO" RL agent, it achieves multi-class 3D object segmentation in complex indoor scenes without any scene-level human annotations, improving the unsupervised SOTA AP from 19.6 to 24.2 on ScanNet/S3DIS/ScanNet200.

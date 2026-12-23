@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce64b81ecb16ca25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SR-LLM: Rethinking the Structured Representation in Large Language Model
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14352](https://arxiv.org/abs/2502.14352)  
 **Code**: None  
 **Area**: NLP / Structured Representation  
-**Keywords**: Abstract Meaning Representation, Structured Information, LLM Enhancement, Natural Language Description, Fine-tuning
+**Keywords**: Abstract Meaning Representation, Structured Information, LLM Enhancement, Natural Language Description, Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/](https://en.papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/)  
 
 ## TL;DR
 

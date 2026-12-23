@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef643ed775605301
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/) for clean math rendering, diagrams, and cross-venue search.
+
 # HarmoniCa: Harmonizing Training and Inference for Better Feature Caching in Diffusion Transformer Acceleration
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.01723](https://arxiv.org/abs/2410.01723)  
 **Code**: [https://github.com/YSGuoUST/HarmoniCa](https://github.com/YSGuoUST/HarmoniCa)  
 **Area**: Image Restoration  
-**Keywords**: Diffusion Transformer, Feature Caching, Inference Acceleration, Training-Inference Alignment, Denoising Training
+**Keywords**: Diffusion Transformer, Feature Caching, Inference Acceleration, Training-Inference Alignment, Denoising Training  
+**Web**: [https://en.papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/](https://en.papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/)  
 
 ## TL;DR
 This work proposes the HarmoniCa framework, which addresses the misalignment between training and inference in existing learning-based feature caching methods through two core designs: Step-Wise Denoising Training (SDT) and Image Error Proxy-Guided Objective (IEPO). It achieves over a 40% reduction in latency (2.07× theoretical speedup) without compromising generation quality across 8 different models including PixArt-α.

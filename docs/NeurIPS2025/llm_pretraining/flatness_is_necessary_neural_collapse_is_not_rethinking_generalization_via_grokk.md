@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d45a162306c73d1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flatness is Necessary, Neural Collapse is Not: Rethinking Generalization via Grokking
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: d45a162306c73d1b
 **Authors**: Ting Han, Linara Adilova, Henning Petzka, Jens Kleesiek, Michael Kamp
 **Affiliations**: TU Dortmund / Lamarr Institute / Ruhr University Bochum / UK Essen
 **Area**: LLM Pretraining
-**Keywords**: neural collapse, relative flatness, generalization, grokking, loss landscape
+**Keywords**: neural collapse, relative flatness, generalization, grokking, loss landscape  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/)  
 
 ## TL;DR
 

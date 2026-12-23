@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6ecb901cfee441a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/muse_a_run-centric_platform_for_multimodal_unified_safety_evaluation_of_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/muse_a_run-centric_platform_for_multimodal_unified_safety_evaluation_of_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUSE: A Run-Centric Platform for Multimodal Unified Safety Evaluation of Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.02482](https://arxiv.org/abs/2603.02482)  
 **Code**: Private repository; the paper provides only a demo video at https://youtu.be/xHTUJlXJSmc  
 **Area**: Multimodal Safety Evaluation / Audio & Speech / Red Teaming Platform  
-**Keywords**: Multimodal Safety Evaluation, Automated Red Teaming, Multi-turn Jailbreaking, Cross-modal Attack, LLM-as-Judge
+**Keywords**: Multimodal Safety Evaluation, Automated Red Teaming, Multi-turn Jailbreaking, Cross-modal Attack, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/muse_a_run-centric_platform_for_multimodal_unified_safety_evaluation_of_large_la/](https://en.papernotes.org/ACL2026/llm_safety/muse_a_run-centric_platform_for_multimodal_unified_safety_evaluation_of_large_la/)  
 
 ## TL;DR
 MUSE integrates cross-modal payload generation, multi-turn red teaming attacks, unified model routing, and a five-level safety judge into a run-centric reproducible experimental platform. Through approximately 3,700 experiments, the study demonstrates that multi-turn strategies can breach multimodal LLMs that otherwise show near-perfect refusal in single-turn settings. Furthermore, inter-turn modality switching acts more as a mechanism to accelerate the erosion of safety defenses rather than a universal "silver bullet" for increasing final ASR.

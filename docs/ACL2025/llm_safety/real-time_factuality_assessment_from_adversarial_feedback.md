@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bebd7cf6627563ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/real-time_factuality_assessment_from_adversarial_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/real-time_factuality_assessment_from_adversarial_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-time Factuality Assessment from Adversarial Feedback
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.14651](https://arxiv.org/abs/2410.14651)  
 **Code**: None  
 **Area**: LLM Safety / Factuality Assessment  
-**Keywords**: Factuality Assessment, Adversarial Feedback, Real-time News, Retrieval-Augmented Generation, Misinformation Detection
+**Keywords**: Factuality Assessment, Adversarial Feedback, Real-time News, Retrieval-Augmented Generation, Misinformation Detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/real-time_factuality_assessment_from_adversarial_feedback/](https://en.papernotes.org/ACL2025/llm_safety/real-time_factuality_assessment_from_adversarial_feedback/)  
 
 ## TL;DR
 

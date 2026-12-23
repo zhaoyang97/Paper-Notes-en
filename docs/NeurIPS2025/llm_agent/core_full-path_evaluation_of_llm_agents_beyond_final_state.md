@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9f2ff433556e9a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORE: Full-Path Evaluation of LLM Agents Beyond Final State
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20998](https://arxiv.org/abs/2509.20998)  
 **Code**: [https://github.com/Synkrasis-Labs/CORE](https://github.com/Synkrasis-Labs/CORE)  
 **Area**: Agent
-**Keywords**: Agent Evaluation, Full-Path Evaluation, Deterministic Finite Automaton, Safety, Tool Calling
+**Keywords**: Agent Evaluation, Full-Path Evaluation, Deterministic Finite Automaton, Safety, Tool Calling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/](https://en.papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/)  
 
 ## TL;DR
 This paper proposes CORE, a framework that encodes legitimate tool-calling paths for agent tasks using deterministic finite automata (DFA) and introduces five complementary metrics (path correctness, order correctness, prefix criticality, harm rate, and efficiency) to evaluate agent behavior along the full execution path rather than the final state alone, revealing safety and efficiency differences invisible to conventional final-state evaluation.

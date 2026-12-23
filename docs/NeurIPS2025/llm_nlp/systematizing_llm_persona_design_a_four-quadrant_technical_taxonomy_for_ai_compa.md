@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d21c333fc1bb9f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Systematizing LLM Persona Design: A Four-Quadrant Technical Taxonomy for AI Companions
 
 **Conference**: NeurIPS 2025 (LLM Persona Workshop)
 **arXiv**: [2511.02979](https://arxiv.org/abs/2511.02979)  
 **Code**: None  
 **Area**: AI Safety / LLM Applications
-**Keywords**: LLM Persona, AI Companion, Taxonomy, Virtual Companionship, Embodied Intelligence
+**Keywords**: LLM Persona, AI Companion, Taxonomy, Virtual Companionship, Embodied Intelligence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/](https://en.papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/)  
 
 ## TL;DR
 

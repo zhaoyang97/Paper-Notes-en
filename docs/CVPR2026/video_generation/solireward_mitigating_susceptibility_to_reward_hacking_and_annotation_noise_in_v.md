@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5955a3335ba48fa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/solireward_mitigating_susceptibility_to_reward_hacking_and_annotation_noise_in_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/solireward_mitigating_susceptibility_to_reward_hacking_and_annotation_noise_in_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoliReward: Mitigating Susceptibility to Reward Hacking and Annotation Noise in Video Generation Reward Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lian_SoliReward_Mitigating_Susceptibility_to_Reward_Hacking_and_Annotation_Noise_in_CVPR_2026_paper.html)  
 **Code**: https://github.com/lian700/SoliReward  
 **Area**: Video Generation / Reward Models  
-**Keywords**: Video Reward Model, RLHF, Reward Hacking, Annotation Noise, Bradley-Terry
+**Keywords**: Video Reward Model, RLHF, Reward Hacking, Annotation Noise, Bradley-Terry  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/solireward_mitigating_susceptibility_to_reward_hacking_and_annotation_noise_in_v/](https://en.papernotes.org/CVPR2026/video_generation/solireward_mitigating_susceptibility_to_reward_hacking_and_annotation_noise_in_v/)  
 
 ## TL;DR
 SoliReward systematically reformulates video generation reward models across "data annotation + training loss + model architecture": it uses single-item binary annotation (Pass/Fail) with cross-prompt pairing to reduce annotation noise, employs a Bradley-Terry loss with Wide Ties (BT-WT) to compress positive samples into a compact interval to suppress reward hacking, and integrates Hierarchical Progressive Query Attention (HPQA) to aggregate multi-layer VLM features. It outperforms existing baselines in RM accuracy and downstream GRPO post-training.

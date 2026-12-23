@@ -12,6 +12,9 @@ tags:
 content_hash: 6fba797f78fec214
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/object_detection/focus_and_supplement_dual-enhanced_vision_transformer_for_multi-class_anomaly_cl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/object_detection/focus_and_supplement_dual-enhanced_vision_transformer_for_multi-class_anomaly_cl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focus and Supplement: Dual-Enhanced Vision Transformer for Multi-Class Anomaly Classification
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 6fba797f78fec214
 **Code**: [https://github.com/HUST-SLOW/MACO](https://github.com/HUST-SLOW/MACO)  
 **Area**: Object Detection  
 **Keywords**: industrial anomaly classification, novel class discovery, Vision Transformer, soft-focused attention, class count estimation  
+**Web**: [https://en.papernotes.org/AAAI2027/object_detection/focus_and_supplement_dual-enhanced_vision_transformer_for_multi-class_anomaly_cl/](https://en.papernotes.org/AAAI2027/object_detection/focus_and_supplement_dual-enhanced_vision_transformer_for_multi-class_anomaly_cl/)  
 
 ## TL;DR
 

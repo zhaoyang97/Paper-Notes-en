@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ecdbde550c6cfc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving 2D Feature Representations by 3D-Aware Fine-Tuning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.20229](https://arxiv.org/abs/2407.20229)  
 **Code**: [https://ywyue.github.io/FiT3D](https://ywyue.github.io/FiT3D) (has project page)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Representation learning, 3D Gaussian Splatting, Foundation model fine-tuning, Feature distillation, Multi-view consistency
+**Keywords**: Representation learning, 3D Gaussian Splatting, Foundation model fine-tuning, Feature distillation, Multi-view consistency  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/](https://en.papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/)  
 
 ## TL;DR
 

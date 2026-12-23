@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d192f3a4e4d8884e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/) for clean math rendering, diagrams, and cross-venue search.
+
 # HandDreamer: Zero-Shot Text to 3D Hand Model Generation using Corrective Hand Shape Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rosh_HandDreamer_Zero-Shot_Text_to_3D_Hand_Model_Generation_using_Corrective_CVPR_2026_paper.html)  
 **Code**: None (Not provided in the paper)  
 **Area**: Human Understanding  
-**Keywords**: Text-to-3D Hand Generation, Score Distillation Sampling, MANO Prior, ControlNet Skeleton Guidance, View Consistency
+**Keywords**: Text-to-3D Hand Generation, Score Distillation Sampling, MANO Prior, ControlNet Skeleton Guidance, View Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/](https://en.papernotes.org/CVPR2026/human_understanding/handdreamer_zero-shot_text_to_3d_hand_model_generation_using_corrective_hand_sha/)  
 
 ## TL;DR
 HandDreamer is the first zero-shot "Text-to-3D Hand Model" method. It utilizes MANO hand models for low-score initialization, employs 2D hand skeletons as ControlNet conditions to compress the number of modes in the probability distribution, and introduces a corrective hand shape (CHS) loss to rectify geometry throughout the SDS process. This enables the generation of view-consistent, highly detailed, and animatable 3D hands without introducing Janus multi-face artifacts.

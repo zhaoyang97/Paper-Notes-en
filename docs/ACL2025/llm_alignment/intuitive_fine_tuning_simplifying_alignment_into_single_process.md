@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed65922422d5120c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/intuitive_fine_tuning_simplifying_alignment_into_single_process/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/intuitive_fine_tuning_simplifying_alignment_into_single_process/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intuitive Fine-Tuning: Towards Simplifying Alignment into a Single Process
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.11870](https://arxiv.org/abs/2405.11870)  
 **Code**: [https://github.com/TsinghuaC3I/Intuitive-Fine-Tuning](https://github.com/TsinghuaC3I/Intuitive-Fine-Tuning)  
 **Area**: LLM Alignment  
-**Keywords**: SFT, Preference Optimization, Unified Alignment, MDP, Temporal Residual Connection
+**Keywords**: SFT, Preference Optimization, Unified Alignment, MDP, Temporal Residual Connection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/intuitive_fine_tuning_simplifying_alignment_into_single_process/](https://en.papernotes.org/ACL2025/llm_alignment/intuitive_fine_tuning_simplifying_alignment_into_single_process/)  
 
 ## TL;DR
 By unifying the analysis of SFT and Preference Optimization (PO) through an MDP framework, SFT is identified as a special case of PO where preference estimation and transition optimization are insufficient. IFT (Intuitive Fine-Tuning) is proposed to utilize temporal residual connections, allowing the model to achieve alignment performance comparable to or even surpassing the SFT+PO pipeline without requiring preference data.

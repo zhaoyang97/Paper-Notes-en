@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b7ac1219bfed32c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Online Mapping and Behavior Prediction via Direct BEV Feature Attention
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: b7ac1219bfed32c7
 **Code**: No public code  
 **Area**: Autonomous Driving / Online Map Estimation / Behavior Prediction  
 **Keywords**: BEV features, online mapping, trajectory prediction, attention mechanism, inference acceleration  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/](https://en.papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/)  
 
 ## TL;DR
 This paper proposes to directly expose internal BEV features from online map estimation models to downstream trajectory prediction models (instead of just passing decoded vectorized maps). Through three BEV feature injection strategies, the proposed method achieves up to a 73% acceleration in inference and up to a 29% improvement in prediction accuracy.

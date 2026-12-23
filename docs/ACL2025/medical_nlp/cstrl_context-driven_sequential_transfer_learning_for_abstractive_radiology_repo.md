@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8c531d862f151a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/cstrl_context-driven_sequential_transfer_learning_for_abstractive_radiology_repo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/cstrl_context-driven_sequential_transfer_learning_for_abstractive_radiology_repo/) for clean math rendering, diagrams, and cross-venue search.
+
 # CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.05750](https://arxiv.org/abs/2503.05750)  
 **Code**: [GitHub](https://github.com/fahmidahossain/Report_Summarization)  
 **Area**: Medical NLP  
-**Keywords**: radiology report summarization, sequential transfer learning, knowledge distillation, Fisher matrix regularization, gap sentence generation
+**Keywords**: radiology report summarization, sequential transfer learning, knowledge distillation, Fisher matrix regularization, gap sentence generation  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/cstrl_context-driven_sequential_transfer_learning_for_abstractive_radiology_repo/](https://en.papernotes.org/ACL2025/medical_nlp/cstrl_context-driven_sequential_transfer_learning_for_abstractive_radiology_repo/)  
 
 ## TL;DR
 

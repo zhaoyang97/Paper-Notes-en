@@ -11,6 +11,10 @@ tags:
 date: 2026-05-08
 content_hash: 0002c50b0b8ead3c
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_input-label_mapping_in_in-context_learning_with_contrastive_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_input-label_mapping_in_in-context_learning_with_contrastive_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Input-Label Mapping in In-Context Learning with Contrastive Decoding
 
 ## Basic Information
@@ -21,6 +25,7 @@ content_hash: 0002c50b0b8ead3c
 - **Area**: LLM / NLP (LLM NLP)
 - **Keywords**: In-Context Learning, Contrastive Decoding, Input-Label Mapping, NLU, LLM
 - **TL;DR**: Proposes ICCD (In-Context Contrastive Decoding), which enhances LLM's utilization of input-label mapping information in ICL by contrasting the output distributions of positive and negative in-context examples, yielding consistent and significant performance improvements across 7 NLU tasks without requiring training.
+- **Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enhancing_input-label_mapping_in_in-context_learning_with_contrastive_decoding/](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_input-label_mapping_in_in-context_learning_with_contrastive_decoding/)
 
 ## TL;DR
 

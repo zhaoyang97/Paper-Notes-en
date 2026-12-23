@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb19ebf57f5ff5f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Period-LLM: Extending the Periodic Capability of Multimodal Large Language Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.24476](https://arxiv.org/abs/2505.24476)  
 **Code**: [https://github.com/keke-nice/Period-LLM](https://github.com/keke-nice/Period-LLM)  
 **Area**: Multimodal VLM  
-**Keywords**: Periodic tasks, Multimodal Large Language Model, Progressive training, Gradient optimization, Repetition counting
+**Keywords**: Periodic tasks, Multimodal Large Language Model, Progressive training, Gradient optimization, Repetition counting  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/](https://en.papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/)  
 
 ## TL;DR
 This paper proposes Period-LLM—the first MLLM equipped with period-perception capabilities. It adopts an "easy-to-hard" progressive training paradigm (text repetition $\rightarrow$ macro-periodic video $\rightarrow$ micro-periodic signals) paired with a "Resisting Logical Oblivion" (RLO) gradient optimization strategy, significantly outperforming existing MLLMs on cross-modal periodic tasks such as repetitive action counting and rPPG heart rate estimation.

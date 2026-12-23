@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a65850b288f9b85c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/convex_markov_games_a_new_frontier_for_multi-agent_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/convex_markov_games_a_new_frontier_for_multi-agent_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convex Markov Games: A New Frontier for Multi-Agent Reinforcement Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2410.16600](https://arxiv.org/abs/2410.16600)  
 **Code**: Not open-sourced  
 **Area**: Safety  
-**Keywords**: Convex Markov Game, Nash Equilibrium, Occupancy Measure, Multi-Agent RL, convex optimization, safety, fairness
+**Keywords**: Convex Markov Game, Nash Equilibrium, Occupancy Measure, Multi-Agent RL, convex optimization, safety, fairness  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/convex_markov_games_a_new_frontier_for_multi-agent_reinforcement_learning/](https://en.papernotes.org/ICML2025/llm_safety/convex_markov_games_a_new_frontier_for_multi-agent_reinforcement_learning/)  
 
 ## TL;DR
 

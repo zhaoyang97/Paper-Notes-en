@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1d1ac6f1fe0766af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ref-Long: Benchmarking the Long-Context Referencing Capability of Long-Context Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.09506](https://arxiv.org/abs/2507.09506)  
 **Code**: [github.com/wujunjie1998/Ref-Long](https://github.com/wujunjie1998/Ref-Long)  
 **Area**: LLM Efficiency / Long-Context Evaluation  
-**Keywords**: Long-context referencing, benchmark, document index identification, human comparison, LCLM evaluation, error analysis
+**Keywords**: Long-context referencing, benchmark, document index identification, human comparison, LCLM evaluation, error analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/](https://en.papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e6996d75ebd3ea1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Misleading Queries to Accurate Answers: A Three-Stage Fine-Tuning Method for LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.11277](https://arxiv.org/abs/2504.11277)  
 **Code**: [https://github.com/cong03/FMQAA](https://github.com/cong03/FMQAA)  
 **Area**: LLM Safety  
-**Keywords**: misleading queries, hallucination, fine-tuning, query correction, robustness
+**Keywords**: misleading queries, hallucination, fine-tuning, query correction, robustness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/](https://en.papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/)  
 
 ## TL;DR
 Proposes a three-stage fine-tuning method (misleading detection -> query correction -> accurate response) to enhance the capability of LLMs in processing inputs containing misleading information, significantly improving accuracy in misleading detection and QA tasks while reducing hallucination generation.

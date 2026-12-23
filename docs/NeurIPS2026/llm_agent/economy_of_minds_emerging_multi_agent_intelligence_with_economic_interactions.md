@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 36d2eae3d8cb2ea9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.02859](https://arxiv.org/abs/2606.02859)  
 **Code**: [https://github.com/zhentingqi/Economy-of-Minds](https://github.com/zhentingqi/Economy-of-Minds)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent systems, market mechanisms, decentralized coordination, credit assignment, evolutionary adaptation
+**Keywords**: multi-agent systems, market mechanisms, decentralized coordination, credit assignment, evolutionary adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/](https://en.papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/)  
 
 ## TL;DR
 Inspired by Friedrich Hayek's decentralized market theory, Economy of Minds (EoM) organizes weak partial LLM agents through local competitive auctions, peer-to-peer bucket-brigade payments, and wealth-based evolutionary selection, enabling global multi-step planning and specialization to emerge without centralized coordination.

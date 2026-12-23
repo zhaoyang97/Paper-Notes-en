@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bf9497c0592bf0ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ctrl-World: A Controllable Generative World Model for Robot Manipulation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bf9497c0592bf0ab
 **Project Page**: [https://ctrl-world.github.io](https://ctrl-world.github.io)  
 **Area**: Robotics / Embodied AI, World Models, Video Generation  
 **Keywords**: World Model, VLA Policy, Multi-View Prediction, Action Conditioning, Policy Evaluation, DROID  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/](https://en.papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/)  
 
 ## TL;DR
 Ours transforms pre-trained passive video diffusion models into a **controllable, multi-view, and long-term consistent** robotic world model. This allows general-purpose VLA policies to perform closed-loop rollouts in "imaginary space," enabling policy evaluation without real robots and improving success rates by 44.7% through fine-tuning on synthesized success trajectories.

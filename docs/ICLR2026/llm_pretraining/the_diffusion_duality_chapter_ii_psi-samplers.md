@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f01d32701533859
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Diffusion Duality, Chapter II: Ψ-Samplers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RSIoYWIzaP](https://openreview.net/forum?id=RSIoYWIzaP)  
 **Code**: https://s-sahoo.com/duo-ch2 (Available)  
 **Area**: Diffusion Models / Discrete Diffusion Language Models  
-**Keywords**: Discrete Diffusion, Uniform State Diffusion, Predictor-Corrector Sampling, Curriculum Learning, Language Modeling
+**Keywords**: Discrete Diffusion, Uniform State Diffusion, Predictor-Corrector Sampling, Curriculum Learning, Language Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/](https://en.papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/)  
 
 ## TL;DR
 Addressing the issue where Uniform State Discrete Diffusion (USDM) quality saturates rather than improves at high sampling steps, this paper proposes a family of "superposition posteriors" (Ψ-posterior) and its corresponding Ψ-sampler (Predictor-Corrector sampler). This generalizes correction methods like ReMDM to arbitrary noise priors, allowing USDM text/image generation quality to scale with sampling steps. Additionally, an efficient curriculum using top-k order statistics to approximate softmax is introduced, reducing training memory by 33% and time by 25%.

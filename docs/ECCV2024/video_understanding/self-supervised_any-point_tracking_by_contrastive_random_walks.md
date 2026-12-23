@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 361389d4fec0d05a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Any-Point Tracking by Contrastive Random Walks
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.16288](https://arxiv.org/abs/2409.16288)  
 **Code**: [https://ayshrv.com/gmrw](https://ayshrv.com/gmrw)  
 **Area**: Video Understanding (Point Tracking / Self-Supervised Learning)  
-**Keywords**: Tracking Any Point, Self-Supervised Learning, Contrastive Random Walk, Global Matching Transformer, Cycle Consistency
+**Keywords**: Tracking Any Point, Self-Supervised Learning, Contrastive Random Walk, Global Matching Transformer, Cycle Consistency  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/](https://en.papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/)  
 
 ## TL;DR
 

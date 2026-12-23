@@ -15,13 +15,17 @@ content_hash: fca12366d949bc92
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # JARQ: Joint Alternating Refinement for Quantization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38599](https://arxiv.org/abs/2609.38599)  
 **Code**: [https://github.com/Euphoria040201/JARQ](https://github.com/Euphoria040201/JARQ)  
 **Area**: Model Compression  
-**Keywords**: Post-Training Quantization, Group-wise Quantization, Mixed-Integer Least Squares, Alternating Optimization, Large Language Models
+**Keywords**: Post-Training Quantization, Group-wise Quantization, Mixed-Integer Least Squares, Alternating Optimization, Large Language Models  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/](https://en.papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/)  
 
 ## TL;DR
 JARQ is a backpropagation-free plug-in refiner for any group-wise uniform LLM quantizer that preserves bit width, grouping, zero points, and inference cost while alternating joint least-squares scale fitting with bounded Babai block code updates, lowering perplexity in 90 of 96 comparisons and cutting 3-bit RTN perplexity by up to 36.2%.

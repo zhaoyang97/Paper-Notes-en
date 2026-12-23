@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b99acfbc6d11891a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/compact_example-based_explanations_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/compact_example-based_explanations_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compact Example-Based Explanations for Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.03786](https://arxiv.org/abs/2601.03786)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Training Data Influence, Example-based Explanation, Selection Relevance, Gradient Reconstruction, Redundancy Elimination
+**Keywords**: Training Data Influence, Example-based Explanation, Selection Relevance, Gradient Reconstruction, Redundancy Elimination  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/compact_example-based_explanations_for_language_models/](https://en.papernotes.org/ACL2026/llm_pretraining/compact_example-based_explanations_for_language_models/)  
 
 ## TL;DR
 

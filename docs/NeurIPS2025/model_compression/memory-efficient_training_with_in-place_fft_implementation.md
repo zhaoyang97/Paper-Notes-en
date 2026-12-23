@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b51ec3841036a82a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/memory-efficient_training_with_in-place_fft_implementation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/memory-efficient_training_with_in-place_fft_implementation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Efficient Training with In-Place FFT Implementation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01385](https://arxiv.org/abs/2511.01385)  
 **Code**: [PyTorch Issue #171022](https://github.com/pytorch/pytorch/issues/171022) (upstream merge under discussion)  
 **Area**: Model Compression / Efficient Training
-**Keywords**: FFT, in-place computation, memory optimization, circulant matrix, parameter-efficient fine-tuning
+**Keywords**: FFT, in-place computation, memory optimization, circulant matrix, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/memory-efficient_training_with_in-place_fft_implementation/](https://en.papernotes.org/NeurIPS2025/model_compression/memory-efficient_training_with_in-place_fft_implementation/)  
 
 ## TL;DR
 

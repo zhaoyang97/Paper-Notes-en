@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 93d708fdc9c71f45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/nexusflow_unifying_disparate_tasks_under_partial_supervision_via_invertible_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/nexusflow_unifying_disparate_tasks_under_partial_supervision_via_invertible_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # NexusFlow: Unifying Disparate Tasks under Partial Supervision via Invertible Flow Networks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_NexusFlow_Unifying_Disparate_Tasks_under_Partial_Supervision_via_Invertible_Flow_CVPR_2026_paper.html)  
 **Code**: https://github.com/ark1234/NexusFlow  
 **Area**: Multi-Task Learning / Partial Supervision  
-**Keywords**: Partially Supervised Multi-task Learning, Invertible Flow Networks, Affine Coupling Layer, Latent Space Alignment, Autonomous Driving Perception
+**Keywords**: Partially Supervised Multi-task Learning, Invertible Flow Networks, Affine Coupling Layer, Latent Space Alignment, Autonomous Driving Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/others/nexusflow_unifying_disparate_tasks_under_partial_supervision_via_invertible_flow/](https://en.papernotes.org/CVPR2026/others/nexusflow_unifying_disparate_tasks_under_partial_supervision_via_invertible_flow/)  
 
 ## TL;DR
 NexusFlow utilizes a set of "surrogate networks" with invertible affine coupling layers to map intermediate features of structurally disparate tasks (e.g., sparse object tracking vs. dense map reconstruction) into a unified standard latent space with aligned distributions. In extreme partial supervision scenarios where labels are partitioned by geographic domain (e.g., tasks labeled only in different cities), it achieves performance nearly approaching full supervision as a plug-and-play module without altering the original model architecture.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1d4682fd5501e2d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/) for clean math rendering, diagrams, and cross-venue search.
+
 # LayerSync: Self-aligning Intermediate Layers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1d4682fd5501e2d1
 **Code**: https://github.com/vita-epfl/LayerSync.git  
 **Area**: Image Generation / Diffusion Model Training Acceleration / Mid-layer Representation Alignment  
 **Keywords**: Diffusion Models, Mid-layer Alignment, Self-supervised Regularization, Training Acceleration, Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/](https://en.papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/)  
 
 ## TL;DR
 LayerSync discovers that deep intermediate representations of diffusion Transformers can inherently serve as semantic teachers. Through parameter-free inter-layer cosine alignment, it encourages shallower layers to align with stronger representative layers, enhancing generation quality and accelerating training without relying on external models or extra data, and generalizes to image, audio, video, and human motion generation.

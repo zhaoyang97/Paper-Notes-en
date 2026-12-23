@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 26dd64c821728e21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FFP-300K: Scaling First-Frame Propagation for Generalizable Video Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 26dd64c821728e21
 **Code**: https://ffp-300k.github.io (Project Page)  
 **Area**: Video Generation / Video Editing  
 **Keywords**: First-Frame Propagation, Video Editing, Dataset Construction, Rotary Positional Embedding (RoPE), Self-Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/](https://en.papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/)  
 
 ## TL;DR
 Addressing the limitation that "First-Frame Propagation (FFP) video editing relies on run-time guidance," this work first constructs FFP-300K, a high-fidelity dataset of 290,000 pairs of 720p, 81-frame edited videos via a dual-track pipeline. It then introduces FreeProp, a guidance-free framework that dynamically decouples "first-frame appearance" from "source motion" using AST-RoPE and employs self-distillation, treating the model’s own ideal representation of the source video as regularization. This approach outperforms all methods on EditVerseBench, including the commercial model Aleph.

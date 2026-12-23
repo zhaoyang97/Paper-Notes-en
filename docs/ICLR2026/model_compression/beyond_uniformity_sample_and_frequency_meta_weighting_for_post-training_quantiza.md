@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 74b921d462acda62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Uniformity: Sample and Frequency Meta Weighting for Post-Training Quantization of Diffusion Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 74b921d462acda62
 **Code**: Not released  
 **Area**: Model Compression / Diffusion Model Quantization  
 **Keywords**: Post-Training Quantization, Diffusion Models, Calibration Sample Weighting, Frequency Domain Loss, Meta-Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/](https://en.papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/)  
 
 ## TL;DR
 This paper proposes a sample and frequency meta-weighting method for post-training quantization (PTQ) of diffusion models. Instead of treating all calibration samples and frequency components equally, it automatically learns which samples and which timestep-specific frequency components should influence quantization calibration through bi-level optimization, stably reducing FID in low-bit diffusion models.

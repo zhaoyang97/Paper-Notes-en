@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b43212dcc16e9d8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/sao-instruct_free-form_audio_editing_using_natural_language_instructions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/sao-instruct_free-form_audio_editing_using_natural_language_instructions/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAO-Instruct: Free-form Audio Editing using Natural Language Instructions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22795](https://arxiv.org/abs/2510.22795)  
 **Code**: [GitHub](https://eth-disco.github.io/sao-instruct)  
 **Area**: Image Generation
-**Keywords**: Audio Editing, Natural Language Instructions, Stable Audio Open, Prompt-to-Prompt, Diffusion Models
+**Keywords**: Audio Editing, Natural Language Instructions, Stable Audio Open, Prompt-to-Prompt, Diffusion Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/sao-instruct_free-form_audio_editing_using_natural_language_instructions/](https://en.papernotes.org/NeurIPS2025/image_generation/sao-instruct_free-form_audio_editing_using_natural_language_instructions/)  
 
 ## TL;DR
 

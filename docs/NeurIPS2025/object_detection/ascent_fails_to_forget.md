@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8aa08110a99e94a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/ascent_fails_to_forget/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/ascent_fails_to_forget/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ascent Fails to Forget
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.26427](https://arxiv.org/abs/2509.26427)  
 **Code**: None  
 **Area**: Object Detection
-**Keywords**: machine unlearning, gradient ascent, statistical dependence, descent-ascent, logistic regression
+**Keywords**: machine unlearning, gradient ascent, statistical dependence, descent-ascent, logistic regression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/ascent_fails_to_forget/](https://en.papernotes.org/NeurIPS2025/object_detection/ascent_fails_to_forget/)  
 
 ## TL;DR
 

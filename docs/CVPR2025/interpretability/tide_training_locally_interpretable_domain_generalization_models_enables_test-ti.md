@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4203d4ac9c960650
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: Domain Generalization  
-**Keywords**: Single-Source Domain Generalization, Local Interpretability, Concept Alignment, Test-time Correction, Diffusion Models
+**Keywords**: Single-Source Domain Generalization, Local Interpretability, Concept Alignment, Test-time Correction, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/](https://en.papernotes.org/CVPR2025/interpretability/tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/)  
 
 ## TL;DR
 

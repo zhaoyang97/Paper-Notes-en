@@ -12,6 +12,9 @@ tags:
 content_hash: f6393064f4065b56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: f6393064f4065b56
 **Code**: [https://ea510chan.github.io/PRISM](https://ea510chan.github.io/PRISM)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: point cloud registration, large rotations, rotation equivariance, prompt querying, pose estimation  
+**Web**: [https://en.papernotes.org/AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou/](https://en.papernotes.org/AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou/)  
 
 ## TL;DR
 

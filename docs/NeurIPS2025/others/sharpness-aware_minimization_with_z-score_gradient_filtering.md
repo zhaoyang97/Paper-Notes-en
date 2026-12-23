@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fd522bf17e60ecba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/sharpness-aware_minimization_with_z-score_gradient_filtering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/sharpness-aware_minimization_with_z-score_gradient_filtering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharpness-Aware Minimization with Z-Score Gradient Filtering
 
 **Conference**: NeurIPS 2025 (OPT Workshop)
 **arXiv**: [2505.02369](https://arxiv.org/abs/2505.02369)  
 **Code**: [Available](https://github.com/YUNBLAK/Sharpness-Aware-Minimization-with-Z-Score-Gradient-Filtering)  
 **Area**: Other
-**Keywords**: Sharpness-Aware Minimization, Gradient Filtering, Z-Score, Generalization, Flat Minima
+**Keywords**: Sharpness-Aware Minimization, Gradient Filtering, Z-Score, Generalization, Flat Minima  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/sharpness-aware_minimization_with_z-score_gradient_filtering/](https://en.papernotes.org/NeurIPS2025/others/sharpness-aware_minimization_with_z-score_gradient_filtering/)  
 
 ## TL;DR
 

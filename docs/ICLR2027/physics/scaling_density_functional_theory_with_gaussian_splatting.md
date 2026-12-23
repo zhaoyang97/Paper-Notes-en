@@ -14,6 +14,9 @@ content_hash: b319baf8bb7ac846
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Density Functional Theory with Gaussian Splatting
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=WJmxx7weU2](https://openreview.net/forum?id=WJmxx7weU2)  
 **Code**: [https://github.com/andresguzco/gs-dft](https://github.com/andresguzco/gs-dft)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Density Functional Theory, 3D Gaussian Splatting, Floating Gaussian Basis, Adaptive Density Fitting, Differentiable Quantum Chemistry
+**Keywords**: Density Functional Theory, 3D Gaussian Splatting, Floating Gaussian Basis, Adaptive Density Fitting, Differentiable Quantum Chemistry  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/](https://en.papernotes.org/ICLR2027/physics/scaling_density_functional_theory_with_gaussian_splatting/)  
 
 ## TL;DR
 This paper introduces GS-DFT, a data-free variational Kohn-Sham DFT solver that represents occupied molecular orbitals as a learnable cloud of floating anisotropic 3D Gaussians (splats) with adaptive density fitting and regularized orthogonalization, achieving 2.3x sharper accuracy scaling and $\mathcal{O}(M^2)$ peak memory to simulate protein-scale systems of up to 2,742 atoms (10,406 electrons) on a single four-H100 node.

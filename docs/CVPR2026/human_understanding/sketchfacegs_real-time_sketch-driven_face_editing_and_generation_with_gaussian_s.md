@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be65a401d6554769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.19202](https://arxiv.org/abs/2604.19202)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, Sketch-driven, Face generation, Real-time editing, UV features
+**Keywords**: 3D Gaussian Splatting, Sketch-driven, Face generation, Real-time editing, UV features  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/](https://en.papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/)  
 
 ## TL;DR
 SketchFaceGS utilizes a feed-forward, coarse-to-fine architecture to map a single hand-drawn sketch (plus an optional reference image) to a real-time renderable photorealistic 3D Gaussian face in a single pass. By employing UV Mask Fusion and layer-wise feature fusion, it achieves free-view, optimization-free local real-time editing, outperforming SketchFaceNeRF in both generation fidelity (FID 92.65) and editing latency (~0.3s / 243 FPS).

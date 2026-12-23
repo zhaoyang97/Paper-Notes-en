@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 697691c4859411f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedCART: Tackling Long-Tailed Distributions in Federated Adversarial Training via Classifier Refinement
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 697691c4859411f9
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Federated Adversarial Training, Long-Tailed Distribution, Classifier Calibration, Gradient Prototype, Contrastive Feature Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/](https://en.papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/)  
 
 ## TL;DR
 To address the performance collapse of Federated Adversarial Training (FAT) under long-tailed data, FedCART decomposes the global model into a "shared feature extractor + dual classifiers." Clients utilize contrastive loss to align natural and adversarial features for robustness. The server synthesizes class-balanced virtual features using aggregated gradient prototypes and retrains an auxiliary classifier for de-biasing. FedCART outperforms SOTA methods like CalFAT in both natural and robust accuracy on long-tailed variants of CIFAR, SVHN, and FMNIST.

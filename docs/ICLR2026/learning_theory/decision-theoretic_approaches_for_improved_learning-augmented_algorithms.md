@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0824396f65774d19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decision-Theoretic Approaches for Improved Learning-Augmented Algorithms
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XGEZ9q02Ys](https://openreview.net/forum?id=XGEZ9q02Ys)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Learning-Augmented Algorithms / Online Algorithms  
-**Keywords**: Learning-Augmented Algorithms, Decision Theory, CVaR, Consistency-Robustness Trade-off, Online Decision Making
+**Keywords**: Learning-Augmented Algorithms, Decision Theory, CVaR, Consistency-Robustness Trade-off, Online Decision Making  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/](https://en.papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/)  
 
 ## TL;DR
 This paper introduces "distance measures" and "risk measures" from decision theory into the analysis of online algorithms with predictions. By using a quantifiable metric relative to an "ideal algorithm," it identifies the "globally best" algorithm from a family of otherwise incomparable Pareto-optimal/smooth algorithms. It provides computable optimal thresholds for three classical problems: ski rental, unimodal search, and contract scheduling.

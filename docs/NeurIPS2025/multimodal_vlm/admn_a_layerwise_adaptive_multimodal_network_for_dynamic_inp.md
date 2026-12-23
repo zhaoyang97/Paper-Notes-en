@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: fc12723bc103714c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADMN: A Layer-Wise Adaptive Multimodal Network for Dynamic Input Noise and Compute Resources
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.07862](https://arxiv.org/abs/2502.07862)  
 **Code**: [https://github.com/nesl/ADMN](https://github.com/nesl/ADMN)  
 **Area**: Multimodal VLM / Model Compression
-**Keywords**: multimodal, adaptive depth, LayerDrop, quality-of-information, dynamic compute budget, layer allocation, sensor corruption
+**Keywords**: multimodal, adaptive depth, LayerDrop, quality-of-information, dynamic compute budget, layer allocation, sensor corruption  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/)  
 
 ## TL;DR
 This paper proposes ADMN (Adaptive Depth Multimodal Network), a two-stage training framework: (1) Multimodal LayerDrop fine-tuning to make the backbone robust to arbitrary layer configurations, and (2) a QoI-aware controller that dynamically allocates layer budgets across modalities. ADMN adaptively assigns layers based on per-modality quality-of-information (QoI) under strict compute constraints, matching full-model accuracy while reducing FLOPs by 75% and latency by 60%.

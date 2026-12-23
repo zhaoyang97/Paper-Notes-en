@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: fac8ecc33721cd64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Parameter-Efficient and Fine-Grained Prompt Learning for Vision-Language Models
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Multimodal VLM / Parameter-Efficient Fine-Tuning  
-**Keywords**: Vision-Language Models, Prompt Learning, Parameter-Efficient, Fine-Grained Alignment, Low-Entropy Information Concentration
+**Keywords**: Vision-Language Models, Prompt Learning, Parameter-Efficient, Fine-Grained Alignment, Low-Entropy Information Concentration  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/](https://en.papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/)  
 
 ## TL;DR
 This paper proposes the DoPL (Detail-oriented Prompt Learning) method. Based on the theory of low-entropy information concentration, it discovers shared-interest tokens between text and vision. It uses these to construct alignment weights to enhance text and visual prompts. With only 0.25M (0.12%) trainable parameters, it achieves fine-grained multimodal semantic alignment, surpassing full-parameter fine-tuning methods on six benchmarks.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 95962fba60cc9f42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Pass@k: A Bayesian Framework for Large Language Model Evaluation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 95962fba60cc9f42
 **Code**: [https://github.com/mohsenhariri/scorio](https://github.com/mohsenhariri/scorio)  
 **Area**: LLM Evaluation / Benchmarking Methodology  
 **Keywords**: Pass@k, Bayesian evaluation, Dirichlet prior, credible intervals, rank stability, computationally efficient evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/](https://en.papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/)  
 
 ## TL;DR
 This paper reformulates "LLM evaluation" as a statistical inference problem. It replaces Pass@k and avg@N with a Bayesian posterior estimate under a Dirichlet prior (Bayes@N). By utilizing closed-form posterior means and credible intervals, it provides stable rankings with fewer samples and introduces transparent decision rules where winners are declared only when intervals do not overlap.

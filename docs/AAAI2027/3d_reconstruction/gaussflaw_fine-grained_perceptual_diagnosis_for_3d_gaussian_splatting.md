@@ -11,12 +11,17 @@ tags:
   - Rendering Artifacts
 content_hash: b1daeed2700cc7b4
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_reconstruction/gaussflaw_fine-grained_perceptual_diagnosis_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_reconstruction/gaussflaw_fine-grained_perceptual_diagnosis_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussFlaw: Fine-Grained Perceptual Diagnosis for 3D Gaussian Splatting
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2611.02767](https://arxiv.org/abs/2611.02767)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Gaussian Splatting, novel-view synthesis, rendering artifacts, saliency localization, targeted rectification  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_reconstruction/gaussflaw_fine-grained_perceptual_diagnosis_for_3d_gaussian_splatting/](https://en.papernotes.org/AAAI2027/3d_reconstruction/gaussflaw_fine-grained_perceptual_diagnosis_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 

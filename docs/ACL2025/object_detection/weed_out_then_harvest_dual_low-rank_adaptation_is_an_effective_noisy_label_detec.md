@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f2856178959705d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weed Out, Then Harvest: Dual Low-Rank Adaptation is an Effective Noisy Label Detector for Noise-Robust Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2510.10208](https://arxiv.org/abs/2510.10208)  
 **Code**: None (No public link provided in the paper)  
 **Area**: Noisy Label Learning/Parameter-Efficient Fine-Tuning  
-**Keywords**: noisy label learning, LoRA, sample selection, parameter-efficient fine-tuning, LLM fine-tuning
+**Keywords**: noisy label learning, LoRA, sample selection, parameter-efficient fine-tuning, LLM fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/](https://en.papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/)  
 
 ## TL;DR
 This paper proposes the Delora framework, which constructs a noisy label detector by introducing clean LoRA and noisy LoRA modules. By decoupling sample selection from model training, Delora breaks the vicious catch-22 cycle of mutual influence between sample selection and training in traditional "small-loss" approaches.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30979bdbd45e0265
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapDistill: Boosting Efficient Camera-based HD Map Construction via Camera-LiDAR Fusion Model Distillation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11682](https://arxiv.org/abs/2407.11682)  
 **Code**: None (unreleased)  
 **Area**: Autonomous Driving / HD Map Construction / Knowledge Distillation  
-**Keywords**: HD Map, Knowledge Distillation, BEV Perception, Cross-modal Distillation, Lightweight Deployment
+**Keywords**: HD Map, Knowledge Distillation, BEV Perception, Cross-modal Distillation, Lightweight Deployment  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/](https://en.papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/)  
 
 ## TL;DR
 

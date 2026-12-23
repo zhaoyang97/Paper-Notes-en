@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a863ae7fe5f6ab5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Pre-trained LLM is Secretly an Unsupervised Confidence Calibrator
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16690](https://arxiv.org/abs/2505.16690)  
 **Code**: [GitHub](https://github.com/ml-stat-Sustech/Disagreement-Aware-Calibration)  
 **Area**: LLM Evaluation
-**Keywords**: confidence calibration, temperature scaling, pre-trained LM, post-trained LM, unsupervised calibration, DACA
+**Keywords**: confidence calibration, temperature scaling, pre-trained LM, post-trained LM, unsupervised calibration, DACA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/)  
 
 ## TL;DR
 

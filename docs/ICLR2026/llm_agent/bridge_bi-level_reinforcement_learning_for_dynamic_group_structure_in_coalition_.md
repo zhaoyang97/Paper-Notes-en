@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 694582b75b8fb565
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BRIDGE: Bi-level Reinforcement Learning for Dynamic Group Structure in Coalition Formation Games
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kIIG4Km1lu](https://openreview.net/forum?id=kIIG4Km1lu)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: Coalition Structure Generation, Bi-level Reinforcement Learning, Multi-Agent Systems, Stackelberg Games, MADDPG
+**Keywords**: Coalition Structure Generation, Bi-level Reinforcement Learning, Multi-Agent Systems, Stackelberg Games, MADDPG  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/](https://en.papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/)  
 
 ## TL;DR
 This paper models the "optimally partitioning a group of agents into several coalitions" (the NP-complete Coalition Structure Generation problem) as a compact, RL-solvable MDP. By employing bi-level RL (where the upper level learns to merge coalitions and the lower level learns optimal individual policies), models trained on only 3 agents can generalize to 100 agents, outperforming traditional heuristics in both inference speed and performance in mixed-motive Markov games.

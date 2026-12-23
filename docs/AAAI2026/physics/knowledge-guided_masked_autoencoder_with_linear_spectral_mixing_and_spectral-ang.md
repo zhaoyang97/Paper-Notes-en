@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b1764051c825ba20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/knowledge-guided_masked_autoencoder_with_linear_spectral_mixing_and_spectral-ang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/knowledge-guided_masked_autoencoder_with_linear_spectral_mixing_and_spectral-ang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge-Guided Masked Autoencoder with Linear Spectral Mixing and Spectral-Angle-Aware Reconstruction
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.12445](https://arxiv.org/abs/2512.12445)  
 **Code**: To be confirmed  
 **Area**: Scientific Computing
-**Keywords**: Masked Autoencoder, hyperspectral, LSMM, SAM loss, physics-informed, knowledge-guided ML
+**Keywords**: Masked Autoencoder, hyperspectral, LSMM, SAM loss, physics-informed, knowledge-guided ML  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/knowledge-guided_masked_autoencoder_with_linear_spectral_mixing_and_spectral-ang/](https://en.papernotes.org/AAAI2026/physics/knowledge-guided_masked_autoencoder_with_linear_spectral_mixing_and_spectral-ang/)  
 
 ## TL;DR
 

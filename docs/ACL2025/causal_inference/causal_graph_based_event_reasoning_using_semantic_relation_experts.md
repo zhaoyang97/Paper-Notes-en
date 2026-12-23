@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a103cb8303ba35dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/causal_inference/causal_graph_based_event_reasoning_using_semantic_relation_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/causal_inference/causal_graph_based_event_reasoning_using_semantic_relation_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Graph based Event Reasoning using Semantic Relation Experts
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.06910](https://arxiv.org/abs/2506.06910)  
 **Code**: [github](https://github.com/StonyBrookNLP/causal-graphs)  
 **Area**: Causal Reasoning  
-**Keywords**: Causal Graph Generation, Event Reasoning, Multi-agent Collaboration, Semantic Relation Experts, Explainable Prediction
+**Keywords**: Causal Graph Generation, Event Reasoning, Multi-agent Collaboration, Semantic Relation Experts, Explainable Prediction  
+**Web**: [https://en.papernotes.org/ACL2025/causal_inference/causal_graph_based_event_reasoning_using_semantic_relation_experts/](https://en.papernotes.org/ACL2025/causal_inference/causal_graph_based_event_reasoning_using_semantic_relation_experts/)  
 
 ## TL;DR
 

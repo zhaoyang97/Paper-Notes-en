@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: aaea238b288d16c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpecAttn: Speculating Sparse Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.27641](https://arxiv.org/abs/2510.27641)  
 **Area**: Model Compression
-**Keywords**: Sparse Attention, Speculative Decoding, KV Cache Pruning, KL Divergence Layer Mapping, Sorting-Free Top-p Selection, Triton Kernel
+**Keywords**: Sparse Attention, Speculative Decoding, KV Cache Pruning, KL Divergence Layer Mapping, Sorting-Free Top-p Selection, Triton Kernel  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/](https://en.papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/)  
 
 ## TL;DR
 SpecAttn proposes a training-free method that leverages attention weights already computed by the draft model in speculative decoding to predict important tokens for the verification model. Through KL divergence layer mapping, sorting-free top-p nucleus selection, and dynamic KV cache pruning, it achieves a 78.4% reduction in KV cache accesses with only a 15.29% increase in perplexity, significantly outperforming existing sparse attention methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed2cf9761f7365fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Eigenstructures of Unstructured Data Manifolds
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Velich_Learning_Eigenstructures_of_Unstructured_Data_Manifolds_CVPR_2026_paper.html)  
 **Code**: https://github.com/royvelich/learning-eigenstructures  
 **Area**: Self-supervised / Geometric Processing / Manifold Learning / Spectral Methods  
-**Keywords**: Spectral Basis, Laplacian Operator, Optimal Approximation Theory, Point Clouds, Manifold Learning
+**Keywords**: Spectral Basis, Laplacian Operator, Optimal Approximation Theory, Point Clouds, Manifold Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/](https://en.papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/)  
 
 ## TL;DR
 This paper moves away from the traditional "select operator, discretize, then decompose" pipeline. Instead, it uses a neural network to directly learn spectral bases from unstructured data of arbitrary dimensions (point clouds, image manifolds). Rooted in optimal approximation theory, the network simultaneously recovers spectral bases, implicit metrics (sampling density), and eigenvalues by minimizing the reconstruction error of probe functions, approximating the cotangent Laplacian oracle on 3D surfaces while scaling to high-dimensional image manifolds.

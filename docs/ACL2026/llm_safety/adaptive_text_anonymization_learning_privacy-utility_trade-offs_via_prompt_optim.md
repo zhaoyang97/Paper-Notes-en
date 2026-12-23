@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4448b4b3ec5daad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/adaptive_text_anonymization_learning_privacy-utility_trade-offs_via_prompt_optim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/adaptive_text_anonymization_learning_privacy-utility_trade-offs_via_prompt_optim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Text Anonymization: Learning Privacy-Utility Trade-offs via Prompt Optimization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2602.20743](https://arxiv.org/abs/2602.20743)  
 **Code**: [https://github.com/gabrielloiseau/adaptive-text-anonymization](https://github.com/gabrielloiseau/adaptive-text-anonymization)  
 **Area**: AI Safety  
-**Keywords**: Text Anonymization, Privacy Protection, Prompt Optimization, Evolutionary Algorithms, Privacy-Utility Trade-off
+**Keywords**: Text Anonymization, Privacy Protection, Prompt Optimization, Evolutionary Algorithms, Privacy-Utility Trade-off  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/adaptive_text_anonymization_learning_privacy-utility_trade-offs_via_prompt_optim/](https://en.papernotes.org/ACL2026/llm_safety/adaptive_text_anonymization_learning_privacy-utility_trade-offs_via_prompt_optim/)  
 
 ## TL;DR
 

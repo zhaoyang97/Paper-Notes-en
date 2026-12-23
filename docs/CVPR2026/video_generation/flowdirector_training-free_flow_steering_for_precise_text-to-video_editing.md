@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 834c5377452a5c45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/flowdirector_training-free_flow_steering_for_precise_text-to-video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/flowdirector_training-free_flow_steering_for_precise_text-to-video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowDirector: Training-Free Flow Steering for Precise Text-to-Video Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 834c5377452a5c45
 **Code**: The paper states it will be open-sourced (URL TBD)  
 **Area**: Video Generation / Video Editing / Diffusion Models  
 **Keywords**: Text-driven video editing, training-free, inversion-free editing, Rectified Flow, flow steering  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/flowdirector_training-free_flow_steering_for_precise_text-to-video_editing/](https://en.papernotes.org/CVPR2026/video_generation/flowdirector_training-free_flow_steering_for_precise_text-to-video_editing/)  
 
 ## TL;DR
 FlowDirector models text-driven video editing as a "direct evolution" driven by ODEs in the data space, completely bypassing the traditional inversion step. By employing three training-free flow steering strategies (Direction-Aware, Motion-Appearance Decoupled, and Differential Average Guidance), it effectively manages "thorough modification," "motion preservation," and "trajectory stability," simultaneously achieving SOTA performance in instruction following, temporal consistency, and background preservation.

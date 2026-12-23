@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5950f079e851587
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_distributions_geometric_action_control_for_continuous_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_distributions_geometric_action_control_for_continuous_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Distributions: Geometric Action Control for Continuous Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6VqCOnTVXa](https://openreview.net/forum?id=6VqCOnTVXa)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Continuous Control  
-**Keywords**: Continuous control, geometric action generation, spherical policy, distribution-free policy, SAC
+**Keywords**: Continuous control, geometric action generation, spherical policy, distribution-free policy, SAC  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_distributions_geometric_action_control_for_continuous_reinforcement_learn/](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_distributions_geometric_action_control_for_continuous_reinforcement_learn/)  
 
 ## TL;DR
 Addressing the geometric distortion caused by the "unbounded support + tanh squashing" of Gaussian policies in bounded action spaces, this paper proposes GAC (Geometric Action Control). It decomposes action generation into a "unit direction vector on a sphere + a learnable concentration scalar," replacing probabilistic sampling with spherical interpolation. This reduces parameter count from $2d$ to $d+1$ and sampling complexity from $O(dk)$ to $O(d)$, matching or outperforming SAC across 6 MuJoCo and 6 DMControl tasks (e.g., Ant-v4 +37.6%, quadruped-run +112%).

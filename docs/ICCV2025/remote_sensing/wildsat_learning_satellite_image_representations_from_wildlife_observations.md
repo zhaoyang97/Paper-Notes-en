@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad4593a67ff4651d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/wildsat_learning_satellite_image_representations_from_wildlife_observations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/wildsat_learning_satellite_image_representations_from_wildlife_observations/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildSAT: Learning Satellite Image Representations from Wildlife Observations
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.14428](https://arxiv.org/abs/2412.14428)  
 **Code**: [https://github.com/cvl-umass/wildsat](https://github.com/cvl-umass/wildsat)  
 **Area**: Remote Sensing / Representation Learning
-**Keywords**: remote sensing representation learning, contrastive learning, wildlife observations, cross-modal, satellite imagery
+**Keywords**: remote sensing representation learning, contrastive learning, wildlife observations, cross-modal, satellite imagery  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/wildsat_learning_satellite_image_representations_from_wildlife_observations/](https://en.papernotes.org/ICCV2025/remote_sensing/wildsat_learning_satellite_image_representations_from_wildlife_observations/)  
 
 ## TL;DR
 

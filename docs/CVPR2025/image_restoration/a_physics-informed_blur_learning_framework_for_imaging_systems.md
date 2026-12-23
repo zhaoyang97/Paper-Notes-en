@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 123700ec4d1283d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Physics-Informed Blur Learning Framework for Imaging Systems
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.11382](https://arxiv.org/abs/2502.11382)  
 **Code**: Publicly available  
 **Area**: Image Restoration / Computational Optics  
-**Keywords**: PSF estimation, wavefront aberration, curriculum learning, SFR, deblurring, imaging systems
+**Keywords**: PSF estimation, wavefront aberration, curriculum learning, SFR, deblurring, imaging systems  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/](https://en.papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/)  
 
 ## TL;DR
 A physics-informed PSF learning framework is proposed, designing a new wavefront basis (where each basis only affects a single SFR direction) to eliminate gradient conflicts. Combined with curriculum learning (from center to periphery), it accurately estimates the spatially-varying PSF of imaging systems without requiring lens parameters.

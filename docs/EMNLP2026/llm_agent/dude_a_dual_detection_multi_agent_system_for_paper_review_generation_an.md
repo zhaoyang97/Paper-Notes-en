@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 2bb337b67646fb6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/dude_a_dual_detection_multi_agent_system_for_paper_review_generation_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/dude_a_dual_detection_multi_agent_system_for_paper_review_generation_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dude: A Dual-Detection Multi-Agent System for Paper-Code Discrepancy Detection
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1017/)  
 **Code**: [https://github.com/VinnyLiu0817/Dude](https://github.com/VinnyLiu0817/Dude)  
 **Area**: LLM Agent  
-**Keywords**: Paper-Code Discrepancy Detection, Multi-Agent Collaboration, Dual-Detection Pipeline, Granularity-Aligned Negotiation, Salience Filtering
+**Keywords**: Paper-Code Discrepancy Detection, Multi-Agent Collaboration, Dual-Detection Pipeline, Granularity-Aligned Negotiation, Salience Filtering  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/dude_a_dual_detection_multi_agent_system_for_paper_review_generation_an/](https://en.papernotes.org/EMNLP2026/llm_agent/dude_a_dual_detection_multi_agent_system_for_paper_review_generation_an/)  
 
 ## TL;DR
 Dude is the first dual-detection multi-agent system designed for automated paper-code discrepancy auditing, resolving the chronic blind spot of single-agent models toward paper omissions and mitigating the precision collapse of naive multi-agent setups through checklist-guided negotiation and two-stage salience filtering, attaining an 86.55% F1 score on SciCoQA with over 93% precision.

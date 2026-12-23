@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: b91daa6548d2220b
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distractor-free Generalizable 3D Gaussian Splatting
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: b91daa6548d2220b
 **Full-Text Cache**: paper_cache/ICLR2026/or-distractor-free_generalizable_3d_gaussian_splatting.txt  
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: TBD
+**Keywords**: TBD  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 TBD

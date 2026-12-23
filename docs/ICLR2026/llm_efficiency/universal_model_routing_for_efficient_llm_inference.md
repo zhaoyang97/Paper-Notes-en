@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 540b820f41bf63aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Model Routing for Efficient LLM Inference
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ka82fvJ5f1](https://openreview.net/forum?id=ka82fvJ5f1)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: Model Routing, Dynamic LLM Pool, Inference Cost, Zero-shot Generalization, Clustering Representation
+**Keywords**: Model Routing, Dynamic LLM Pool, Inference Cost, Zero-shot Generalization, Clustering Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/](https://en.papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/)  
 
 ## TL;DR
 This paper proposes UniRoute, which encodes each LLM into a "prediction error vector on a small batch of representative prompts." Paired with a bilinear scorer, it allows the trained router to route to new LLMs appearing only at test time **without retraining**, achieving a better cost-quality trade-off across 30+ unseen models.

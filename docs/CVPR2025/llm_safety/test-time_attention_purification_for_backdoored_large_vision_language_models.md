@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca1da4d12d1727cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/test-time_attention_purification_for_backdoored_large_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/test-time_attention_purification_for_backdoored_large_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CleanSight: Test-Time Attention Purification for Backdoored Large Vision Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12989](https://arxiv.org/abs/2603.12989)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / AI Safety  
-**Keywords**: backdoor attack, LVLM defense, attention mechanism, test-time defense, visual token pruning
+**Keywords**: backdoor attack, LVLM defense, attention mechanism, test-time defense, visual token pruning  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/test-time_attention_purification_for_backdoored_large_vision_language_models/](https://en.papernotes.org/CVPR2025/llm_safety/test-time_attention_purification_for_backdoored_large_vision_language_models/)  
 
 ## TL;DR
 CleanSight reveals that the backdoor attack mechanism in LVLMs lies not in the pixel space but in the attention map—the trigger activates the backdoor via "attention stealing" (where trigger tokens hijack the attention of text tokens). Based on this, a training-free, plug-and-play test-time defense method is proposed: identifying poisoned inputs by detecting anomalies in cross-modal attention ratios, and neutralizing the backdoor by pruning high-attention visual tokens. This reduces the ASR to near 0% with almost no impact on model performance.

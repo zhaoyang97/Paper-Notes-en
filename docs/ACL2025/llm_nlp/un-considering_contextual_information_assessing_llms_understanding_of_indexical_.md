@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d80e9e114356b400
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/un-considering_contextual_information_assessing_llms_understanding_of_indexical_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/un-considering_contextual_information_assessing_llms_understanding_of_indexical_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Un-considering Contextual Information: Assessing LLMs' Understanding of Indexical Elements
 
 **Conference**: ACL2025  
 **arXiv**: [2506.01089](https://arxiv.org/abs/2506.01089)  
 **Code**: [metehanoguzz/LLMs-Indexicals-English](https://github.com/metehanoguzz/LLMs-Indexicals-English)  
 **Area**: LLM/NLP  
-**Keywords**: Indexical understanding, coreference resolution, LLM evaluation, pragmatics
+**Keywords**: Indexical understanding, coreference resolution, LLM evaluation, pragmatics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/un-considering_contextual_information_assessing_llms_understanding_of_indexical_/](https://en.papernotes.org/ACL2025/llm_nlp/un-considering_contextual_information_assessing_llms_understanding_of_indexical_/)  
 
 ## TL;DR
 

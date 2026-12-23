@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6ec4dee7ee389224
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/e3_learning_to_explore_enables_extrapolation_of_test-time_compute_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/e3_learning_to_explore_enables_extrapolation_of_test-time_compute_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # e3: Learning to Explore Enables Extrapolation of Test-Time Compute for LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6ec4dee7ee389224
 **Code**: [https://matthewyryang.github.io/e3/](https://matthewyryang.github.io/e3/)  
 **Area**: LLM Inference / Test-time Compute Scaling / Reinforcement Learning Post-training  
 **Keywords**: test-time scaling, extrapolation, in-context exploration, verification-generation asymmetry, negative gradient, RL curriculum  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/e3_learning_to_explore_enables_extrapolation_of_test-time_compute_for_llms/](https://en.papernotes.org/ICLR2026/llm_reasoning/e3_learning_to_explore_enables_extrapolation_of_test-time_compute_for_llms/)  
 
 ## TL;DR
 This paper points out that most open-source reasoning models fail to "extrapolate" test-time compute beyond their training budgets. It proposes the e3 recipe—linking the asymmetric capabilities of base models + RL negative gradients + coupled curricula—to enable in-context exploration. This allows a 1.7B model to continuously improve when extrapolating to 2.5× its training budget on AIME/HMMT'25, surpassing all models $\le$ 2B.

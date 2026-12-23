@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cabb86c9e2a5ea2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # FailureAtlas: Mapping the Failure Landscape of T2I Models via Active Exploration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_FailureAtlas_Mapping_the_Failure_Landscape_of_T2I_Models_via_Active_CVPR_2026_paper.html)  
 **Code**: https://github.com/curelab/FailureAtlas  
 **Area**: T2I Evaluation / Diffusion Models  
-**Keywords**: T2I Evaluation, Error Slice Discovery, Active Exploration, Tree Search, Data Scarcity Attribution
+**Keywords**: T2I Evaluation, Error Slice Discovery, Active Exploration, Tree Search, Data Scarcity Attribution  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/](https://en.papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/)  
 
 ## TL;DR
 Instead of passively scoring T2I models with fixed prompt sets, this work formalizes "error finding" as a structured tree search over an entity × attribute combinatorial space. By utilizing rule-based pruning and learned prioritization, the astronomical search space is reduced to a feasible scale. The framework automatically uncovers 247,000 previously unknown "minimal failure slices" on SD1.5 and provides large-scale evidence correlating these failures with data scarcity in training sets.

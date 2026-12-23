@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4c24551b29ce5f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/tamas_benchmarking_adversarial_risks_in_multi-agent_llm_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/tamas_benchmarking_adversarial_risks_in_multi-agent_llm_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems
 
 **Conference**: ICML 2025  
 **arXiv**: [2511.05269](https://arxiv.org/abs/2511.05269)  
 **Code**: [https://github.com/microsoft/TAMAS](https://github.com/microsoft/TAMAS)  
 **Area**: Agent  
-**Keywords**: Multi-agent safety, Adversarial attacks, LLM Agent, Safety benchmark, Robustness evaluation
+**Keywords**: Multi-agent safety, Adversarial attacks, LLM Agent, Safety benchmark, Robustness evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/tamas_benchmarking_adversarial_risks_in_multi-agent_llm_systems/](https://en.papernotes.org/ICML2025/llm_safety/tamas_benchmarking_adversarial_risks_in_multi-agent_llm_systems/)  
 
 ## TL;DR
 

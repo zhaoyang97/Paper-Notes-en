@@ -10,6 +10,9 @@ date: 2026-05-08
 content_hash: 73b78131d956e7eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/elaboration_competitive_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/elaboration_competitive_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELABORATION: A Comprehensive Benchmark on Human-LLM Competitive Programming
 
 **Conference**: ACL 2025  
@@ -17,7 +20,8 @@ content_hash: 73b78131d956e7eb
 **Code**: [Yes](https://github.com/SCUNLP/ELABORATION)  
 **Area**: LLM Evaluation  
 **Institution**: Sichuan University, Tianjin University of Science and Technology, Vanderbilt University  
-**Authors**: Xinwei Yang, Zhaofeng Liu, Chen Huang, Jiashuai Zhang, Tong Zhang, Yifan Zhang, Wenqiang Lei
+**Authors**: Xinwei Yang, Zhaofeng Liu, Chen Huang, Jiashuai Zhang, Tong Zhang, Yifan Zhang, Wenqiang Lei  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/elaboration_competitive_programming/](https://en.papernotes.org/ACL2025/llm_evaluation/elaboration_competitive_programming/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9aeb0c15c4a581d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstructing People, Places, and Cameras
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.17806](https://arxiv.org/abs/2412.17806)  
 **Code**: [https://muelea.github.io/hsfm](https://muelea.github.io/hsfm)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Multi-view Reconstruction, Human Pose Estimation, Structure from Motion, Metric Scale Recovery, Joint Optimization
+**Keywords**: Multi-view Reconstruction, Human Pose Estimation, Structure from Motion, Metric Scale Recovery, Joint Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/](https://en.papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/)  
 
 ## TL;DR
 HSfM unifies human mesh estimation with the traditional SfM framework. By jointly optimizing humans, scene point clouds, and camera parameters, it achieves metric-scale world coordinate reconstruction from uncalibrated sparse multi-view images, reducing human localization error from 3.59m to 0.50m.

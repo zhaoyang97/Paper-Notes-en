@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eceba9e635893b8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/beyond_single-sample_reliable_multi-sample_distillation_for_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/beyond_single-sample_reliable_multi-sample_distillation_for_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Single-Sample: Reliable Multi-Sample Distillation for Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11423](https://arxiv.org/abs/2603.11423)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Knowledge Distillation  
-**Keywords**: Knowledge Distillation, Video Understanding, Multi-Sample Supervision, Adversarial Training, Large Vision-Language Models, Teacher Sampling Variance
+**Keywords**: Knowledge Distillation, Video Understanding, Multi-Sample Supervision, Adversarial Training, Large Vision-Language Models, Teacher Sampling Variance  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/beyond_single-sample_reliable_multi-sample_distillation_for_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/beyond_single-sample_reliable_multi-sample_distillation_for_video_understanding/)  
 
 ## TL;DR
 

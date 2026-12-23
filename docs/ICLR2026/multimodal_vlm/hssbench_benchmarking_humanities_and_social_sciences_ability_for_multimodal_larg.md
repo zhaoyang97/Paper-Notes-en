@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0da6848061b6f522
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/hssbench_benchmarking_humanities_and_social_sciences_ability_for_multimodal_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/hssbench_benchmarking_humanities_and_social_sciences_ability_for_multimodal_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # HSSBench: Benchmarking Humanities and Social Sciences Ability for Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0da6848061b6f522
 **Code**: [https://github.com/Zhaolu-K/HSSBench](https://github.com/Zhaolu-K/HSSBench)  
 **Area**: Multimodal Evaluation / Benchmark  
 **Keywords**: Multimodal Large Language Models, Humanities and Social Sciences, VQA Benchmark, Multilingual Evaluation, Multi-agent Data Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/hssbench_benchmarking_humanities_and_social_sciences_ability_for_multimodal_larg/](https://en.papernotes.org/ICLR2026/multimodal_vlm/hssbench_benchmarking_humanities_and_social_sciences_ability_for_multimodal_larg/)  
 
 ## TL;DR
 Ours proposes HSSBench—the first large-scale multimodal benchmark focused on Humanities and Social Sciences (HSS), covering 6 main categories and 45 subcategories with 13,152 multiple-choice questions in the six official UN languages. Constructed through an "Expert + Multi-agent" collaborative pipeline, HSSBench demonstrates that HSS tasks remain a significant challenge for current mainstream MLLMs (with accuracies generally below 60%).

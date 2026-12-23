@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 359e21b3974c34db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/synermedgen_synergizing_medical_multimodal_understanding_with_generation_via_tas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/synermedgen_synergizing_medical_multimodal_understanding_with_generation_via_tas/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynerMedGen: Synergizing Medical Multimodal Understanding with Generation via Task Alignment
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.08724](https://arxiv.org/abs/2605.08724)  
 **Code**: https://github.com/Mhilab/SynerMedGen (Available)  
 **Area**: Medical Image / Multimodal VLM / Cross-modal Synthesis  
-**Keywords**: Unified Medical MLLM, Generation-aligned Understanding, Cross-modal Synthesis, CTS/MI/TIA, SynerMed Dataset
+**Keywords**: Unified Medical MLLM, Generation-aligned Understanding, Cross-modal Synthesis, CTS/MI/TIA, SynerMed Dataset  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/synermedgen_synergizing_medical_multimodal_understanding_with_generation_via_tas/](https://en.papernotes.org/ICML2026/medical_imaging/synermedgen_synergizing_medical_multimodal_understanding_with_generation_via_tas/)  
 
 ## TL;DR
 SynerMedGen proposes the "generation-aligned understanding" principle—deriving understanding tasks directly from the same paired synthetic data (via CTS, MI, and TIA tasks). By employing a two-stage training process, the understanding branch first learns representations beneficial for synthesis before transitioning to the latent flow matching generation branch. This approach outperforms both specialized synthesis models and existing unified MLLMs across 22 medical synthesis tasks.

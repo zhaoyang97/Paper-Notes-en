@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ea91a0c7cd016951
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Ignorance of MLLMs: Seeing Clearly, Answering Incorrectly
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.10638](https://arxiv.org/abs/2406.10638)  
 **Code**: [https://github.com/BAAI-DCAI/MMVU](https://github.com/BAAI-DCAI/MMVU)  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM evaluation, visual understanding, misleading questions, positive-negative sample pairs, attention analysis, robustness
+**Keywords**: MLLM evaluation, visual understanding, misleading questions, positive-negative sample pairs, attention analysis, robustness  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/](https://en.papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/)  
 
 ## TL;DR
 Reveals the prevalent phenomenon in MLLMs of "**understanding visual content but still giving incorrect answers**", constructs the **MMVU benchmark** consisting of 12 categories of positive-negative question pairs, discovers that the root causes lie in training data bias towards positive samples and insufficient attention on visual tokens, and proposes a three-pronged solution: the **MMVU-Train dataset** (112K positive-negative pairs) + **Content Guided Refinement (CGR)** + **Visual Attention Refinement (VAR)**.

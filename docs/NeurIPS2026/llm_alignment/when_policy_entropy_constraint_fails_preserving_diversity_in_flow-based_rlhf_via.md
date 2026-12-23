@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 2aab58c6a0d3d442
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Policy Entropy Constraint Fails: Preserving Diversity in Flow-based RLHF via Perceptual Entropy
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.12112](https://arxiv.org/abs/2605.12112)  
 **OpenReview**: [https://openreview.net/forum?id=2TmlUKr7RZ](https://openreview.net/forum?id=2TmlUKr7RZ)  
 **Area**: Alignment & RLHF  
-**Keywords**: Flow Matching, RLHF, Flow Model Alignment, Diversity Collapse, Perceptual Entropy
+**Keywords**: Flow Matching, RLHF, Flow Model Alignment, Diversity Collapse, Perceptual Entropy  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/](https://en.papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/)  
 
 ## TL;DR
 With a fixed noise schedule, per-step policy entropy stays constant during flow-based RLHF even as visual diversity can collapse; shaping rewards with perceptual feature dispersion improves the measured quality–diversity trade-off.

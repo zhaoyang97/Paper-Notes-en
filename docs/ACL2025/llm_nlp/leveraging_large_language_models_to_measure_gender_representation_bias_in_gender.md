@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 104a43084ceacf74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/leveraging_large_language_models_to_measure_gender_representation_bias_in_gender/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/leveraging_large_language_models_to_measure_gender_representation_bias_in_gender/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Large Language Models to Measure Gender Representation Bias in Gendered Language Corpora
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/leveraging_large_language_models_to_measure_gender_representation_bias_in_gender/](https://en.papernotes.org/ACL2025/llm_nlp/leveraging_large_language_models_to_measure_gender_representation_bias_in_gender/)  
 
 | Information | Content |
 |------|------|

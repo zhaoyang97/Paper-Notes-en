@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a13847d0d4770666
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coarse-to-Fine Learning of Dynamic Causal Structures
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ooqnLFagKq](https://openreview.net/forum?id=ooqnLFagKq)  
 **Code**: To be confirmed  
 **Area**: Causal Discovery / Temporal Causal  
-**Keywords**: Dynamic causal structures, Granger causality, acyclicity constraints, linear interpolation, time-varying graphs
+**Keywords**: Dynamic causal structures, Granger causality, acyclicity constraints, linear interpolation, time-varying graphs  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/](https://en.papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/)  
 
 ## TL;DR
 This paper proposes **DyCausal**, which utilizes sliding convolutional windows to first capture "coarse-grained" causal structures of time series across multiple time steps. It then refines the causal matrices for each time step using first-order Taylor linear interpolation, coupled with an "always differentiable" acyclicity constraint $h_\text{norm}$ based on matrix 1-norm scaling. This approach enables the stable and efficient recovery of **fully dynamic** (both instantaneous and lagged causality vary over time) time-varying causal graphs for the first time, significantly outperforming existing methods on both synthetic and real-world data.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 95acea2dc56b3029
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/ranked_entropy_minimization_for_continual_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/ranked_entropy_minimization_for_continual_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ranked Entropy Minimization for Continual Test-Time Adaptation
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.16441](https://arxiv.org/abs/2505.16441)  
 **Code**: [https://github.com/pilsHan/rem](https://github.com/pilsHan/rem)  
 **Area**: LLM Evaluation  
-**Keywords**: Test-Time Adaptation, Continual Test-Time Adaptation, Entropy Minimization, Model Collapse, Vision Transformer
+**Keywords**: Test-Time Adaptation, Continual Test-Time Adaptation, Entropy Minimization, Model Collapse, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/others/ranked_entropy_minimization_for_continual_test-time_adaptation/](https://en.papernotes.org/ICML2025/others/ranked_entropy_minimization_for_continual_test-time_adaptation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2bbc30471fb3659
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/a_modular_approach_for_clinical_slms_driven_by_synthetic_data_with_pre-instructi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/a_modular_approach_for_clinical_slms_driven_by_synthetic_data_with_pre-instructi/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Modular Approach for Clinical SLMs Driven by Synthetic Data with Pre-Instruction Tuning, Model Merging, and Clinical-Tasks Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.10717](https://arxiv.org/abs/2505.10717)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: Clinical Small Language Models, Synthetic Data, Pre-Instruction Tuning, Model Merging, Clinical-Tasks Alignment
+**Keywords**: Clinical Small Language Models, Synthetic Data, Pre-Instruction Tuning, Model Merging, Clinical-Tasks Alignment  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/a_modular_approach_for_clinical_slms_driven_by_synthetic_data_with_pre-instructi/](https://en.papernotes.org/ACL2025/medical_nlp/a_modular_approach_for_clinical_slms_driven_by_synthetic_data_with_pre-instructi/)  
 
 ## TL;DR
 

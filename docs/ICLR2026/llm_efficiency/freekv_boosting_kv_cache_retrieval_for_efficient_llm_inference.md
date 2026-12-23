@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd925bf766798143
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeKV: Boosting KV Cache Retrieval for Efficient LLM Inference
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wXAn7orB1H](https://openreview.net/forum?id=wXAn7orB1H)  
 **Code**: https://github.com/sjtu-zhao-lab/FreeKV  
 **Area**: LLM Efficiency  
-**Keywords**: KV cache, retrieval-based compression, speculative retrieval, long-context inference, algorithm-system co-optimization
+**Keywords**: KV cache, retrieval-based compression, speculative retrieval, long-context inference, algorithm-system co-optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/](https://en.papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/)  
 
 ## TL;DR
 FreeKV is a **training-free algorithm-system co-optimization framework**. It removes KV page selection and recall from the inference critical path via "speculative retrieval," compensates for accuracy loss with "fine-grained correction," and utilizes a hybrid CPU/GPU memory layout with double-buffering streaming recall. This allows retrieval-based KV cache compression to achieve up to **13×** speedup over SOTA retrieval methods with almost no loss in accuracy.

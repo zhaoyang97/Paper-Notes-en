@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d97ef088f0c313e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/motion_prompting_controlling_video_generation_with_motion_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/motion_prompting_controlling_video_generation_with_motion_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion Prompting: Controlling Video Generation with Motion Trajectories
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02700](https://arxiv.org/abs/2412.02700)  
 **Code**: [https://motion-prompting.github.io/](https://motion-prompting.github.io/)  
 **Area**: Video Generation  
-**Keywords**: motion prompting, video diffusion, point trajectories, ControlNet, camera control, object control, motion transfer
+**Keywords**: motion prompting, video diffusion, point trajectories, ControlNet, camera control, object control, motion transfer  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/motion_prompting_controlling_video_generation_with_motion_trajectories/](https://en.papernotes.org/CVPR2025/video_generation/motion_prompting_controlling_video_generation_with_motion_trajectories/)  
 
 ## TL;DR
 

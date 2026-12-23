@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da55b427d650eda2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/the_ai_gap_how_socioeconomic_status_affects_language_technology_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/the_ai_gap_how_socioeconomic_status_affects_language_technology_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # The AI Gap: How Socioeconomic Status Affects Language Technology Interactions
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12158](https://arxiv.org/abs/2505.12158)  
 **Code**: [https://huggingface.co/datasets/MilaNLProc/survey-language-technologies](https://huggingface.co/datasets/MilaNLProc/survey-language-technologies)  
 **Area**: Other  
-**Keywords**: Socioeconomic status, language technology, digital divide, LLM interaction, user survey
+**Keywords**: Socioeconomic status, language technology, digital divide, LLM interaction, user survey  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/the_ai_gap_how_socioeconomic_status_affects_language_technology_interactions/](https://en.papernotes.org/ACL2025/llm_nlp/the_ai_gap_how_socioeconomic_status_affects_language_technology_interactions/)  
 
 ## TL;DR
 

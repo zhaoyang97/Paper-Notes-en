@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 373fd8124df6dce9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/wheres_the_plan_locating_latent_planning_in_language_models_with_lightweight_mec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/wheres_the_plan_locating_latent_planning_in_language_models_with_lightweight_mec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where's the Plan? Locating Latent Planning in Language Models with Lightweight Mechanistic Interventions
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07984](https://arxiv.org/abs/2605.07984)  
 **Code**: To be confirmed  
 **Area**: Mechanistic Interpretability / Large Language Models / Latent Planning  
-**Keywords**: Latent Planning, Activation Patching, Linear Probes, Path Patching, Attention Head Localization
+**Keywords**: Latent Planning, Activation Patching, Linear Probes, Path Patching, Attention Head Localization  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/wheres_the_plan_locating_latent_planning_in_language_models_with_lightweight_mec/](https://en.papernotes.org/ICML2026/interpretability/wheres_the_plan_locating_latent_planning_in_language_models_with_lightweight_mec/)  
 
 ## TL;DR
 This paper employs "rhyming couplet completion" as a clean test for look-ahead constraints. Using only lightweight tools—linear probes and activation patching—the study investigates "planning site formation" across more than ten scales in three model families: Qwen3, Gemma-3, and Llama-3. Probing reveals that information regarding future rhymes is linearly decodable at the newline character and strengthens with model scale. however, activation patching demonstrates that **only Gemma-3-27B truly exhibits a causal dependence on this encoding**. A "representational handoff," where causal drive transitions from the rhyme word to the newline character, occurs around layer 30. This handoff is ultimately localized to 5 attention heads, which recover approximately 90% of the rhyme-routing capability at the newline character.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40d1d54323349873
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/towards_effective_extraction_and_evaluation_of_factual_claims/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/towards_effective_extraction_and_evaluation_of_factual_claims/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Effective Extraction and Evaluation of Factual Claims
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.10855](https://arxiv.org/abs/2502.10855)  
 **Code**: None  
 **Area**: LLM Safety  
-**Keywords**: Factual Claim Extraction, Fact-Checking, Evaluation Framework, Decontextualization, LLM-Generated Content Validation
+**Keywords**: Factual Claim Extraction, Fact-Checking, Evaluation Framework, Decontextualization, LLM-Generated Content Validation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/towards_effective_extraction_and_evaluation_of_factual_claims/](https://en.papernotes.org/ACL2025/llm_safety/towards_effective_extraction_and_evaluation_of_factual_claims/)  
 
 ## TL;DR
 

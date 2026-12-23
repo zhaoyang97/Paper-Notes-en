@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 099c6d50fd8887bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNICBench: UNIfied Counting Benchmark for MLLM
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 099c6d50fd8887bc
 **Code**: Public evaluation toolkit  
 **Area**: Multimodal benchmark / MLLM evaluation  
 **Keywords**: counting benchmark, multimodal LLM, image-text-audio, unified evaluation, stratified difficulty  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/](https://en.papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/)  
 
 ## TL;DR
 

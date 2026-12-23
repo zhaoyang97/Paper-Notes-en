@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0a9a05f866cfe19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEDiff: Unveiling Spatio-Temporal Redundancy in Backdoor Attacks on Text-to-Image Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O02qsgSUtY](https://openreview.net/forum?id=O02qsgSUtY)  
 **Code**: https://github.com/paoche11/STEDiff  
 **Area**: Safety  
-**Keywords**: Backdoor Attack, Diffusion Model, Spatio-Temporal Redundancy, Enrichment Phenomenon, Backdoor Detection
+**Keywords**: Backdoor Attack, Diffusion Model, Spatio-Temporal Redundancy, Enrichment Phenomenon, Backdoor Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/](https://en.papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/)  
 
 ## TL;DR
 The authors first reveal significant "spatio-temporal redundancy" in diffusion model backdoor attacks—only a few key weights (enrichment phenomenon) and a few key timesteps (marginal effect) are truly involved in backdoor injection. Based on this, a unified framework STEDiff is proposed. On the attack side, STEBA accelerates backdoor injection by up to 15.07× while saving 82% VRAM. On the defense side, STEDF utilizes spatio-temporal features to achieve real-time backdoor detection of up to 99.8%.

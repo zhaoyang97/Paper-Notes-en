@@ -13,13 +13,17 @@ tags:
   - "classifier-free guidance"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/elf_embedded_language_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/elf_embedded_language_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELF: Embedded Language Flows
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.10938](https://arxiv.org/abs/2605.10938)  
 **Code**: [https://github.com/lillian039/ELF](https://github.com/lillian039/ELF)  
 **Area**: LLM Pretraining  
-**Keywords**: continuous diffusion language model, flow matching, continuous embedding space, weight-sharing decoder, classifier-free guidance
+**Keywords**: continuous diffusion language model, flow matching, continuous embedding space, weight-sharing decoder, classifier-free guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/elf_embedded_language_flows/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/elf_embedded_language_flows/)  
 
 ## TL;DR
 ELF introduces a continuous diffusion language model based on continuous-time Flow Matching that operates entirely within a continuous bidirectional embedding space and repurposes the shared-weight backbone as a discrete decoder only at the final step, dramatically outperforming discrete and continuous DLM baselines with fewer sampling steps and 10× fewer training tokens.

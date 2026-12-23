@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0756acb820f1480b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/o-mama_learning_object_mask_matching_between_egocentric_and_exocentric_views/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/o-mama_learning_object_mask_matching_between_egocentric_and_exocentric_views/) for clean math rendering, diagrams, and cross-venue search.
+
 # O-MaMa: Learning Object Mask Matching between Egocentric and Exocentric Views
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.06026](https://arxiv.org/abs/2506.06026)  
 **Code**: [Maria-SanVil/O-MaMa](https://github.com/Maria-SanVil/O-MaMa)  
 **Area**: Image Segmentation
-**Keywords**: Cross-View Segmentation, Mask Matching, Ego-Exo Correspondences, Contrastive Learning, DINOv2
+**Keywords**: Cross-View Segmentation, Mask Matching, Ego-Exo Correspondences, Contrastive Learning, DINOv2  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/o-mama_learning_object_mask_matching_between_egocentric_and_exocentric_views/](https://en.papernotes.org/ICCV2025/segmentation/o-mama_learning_object_mask_matching_between_egocentric_and_exocentric_views/)  
 
 ## TL;DR
 

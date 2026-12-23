@@ -14,12 +14,16 @@ content_hash: 7ef81cf0429dba6e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal and Interpretable Structures in LLM Compositional Tasks
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35970](https://arxiv.org/abs/2609.35970)  
 **Area**: Interpretability  
-**Keywords**: Mechanistic Interpretability, Functional ANOVA, Compositional Relational Representations, Causal Intervention, Activation Steering
+**Keywords**: Mechanistic Interpretability, Functional ANOVA, Compositional Relational Representations, Causal Intervention, Activation Steering  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/](https://en.papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/)  
 
 ## TL;DR
 Using exact functional ANOVA decomposition on residual-stream activations across four LLM families and four cyclic domains, this paper uncovers a consistent layerwise progression—from a causally active pairwise relation representation ($\gamma = B - A$) in middle layers to a three-way answer representation ($D = C + \gamma$) in later layers—and shows that retaining only the three-way interaction improves accuracy while relational representations transfer across domains.

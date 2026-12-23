@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e2e3c22b73e52a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/designx_human-competitive_algorithm_designer_for_black-box_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/designx_human-competitive_algorithm_designer_for_black-box_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DesignX: Human-Competitive Algorithm Designer for Black-Box Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17866](https://arxiv.org/abs/2505.17866)  
 **Code**: [GitHub](https://github.com/MetaEvo/DesignX)  
 **Area**: Medical Imaging / Optimization Algorithm Design
-**Keywords**: Black-Box Optimization, Automated Algorithm Design, Dual-Agent Reinforcement Learning, MetaBBO, Transformer
+**Keywords**: Black-Box Optimization, Automated Algorithm Design, Dual-Agent Reinforcement Learning, MetaBBO, Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/designx_human-competitive_algorithm_designer_for_black-box_optimization/](https://en.papernotes.org/NeurIPS2025/computational_biology/designx_human-competitive_algorithm_designer_for_black-box_optimization/)  
 
 ## TL;DR
 This paper proposes DesignX, the first automated algorithm design framework that jointly learns two sub-tasks—optimizer workflow generation and dynamic hyperparameter control—through dual Transformer agents pre-trained at scale on 10k synthetic problems. DesignX surpasses human-designed optimizers on both synthetic benchmarks and real-world tasks including protein docking, AutoML, and UAV path planning.

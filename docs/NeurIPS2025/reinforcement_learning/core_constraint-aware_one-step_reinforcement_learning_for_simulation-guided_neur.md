@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f40e70b37473fcf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORE: Constraint-Aware One-Step Reinforcement Learning for Simulation-Guided Neural Network Accelerator Design
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03474](https://arxiv.org/abs/2506.03474)  
 **Code**: Not open-sourced  
 **Area**: Reinforcement Learning
-**Keywords**: one-step RL, design space exploration, DNN accelerator, constraint-aware, scaling graph
+**Keywords**: one-step RL, design space exploration, DNN accelerator, constraint-aware, scaling graph  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/)  
 
 ## TL;DR
 This paper proposes CORE (Constraint-aware One-step REinforcement learning), a critic-free single-step RL framework that efficiently explores the joint hardware–mapping design space of DNN accelerators via structured distribution sampling, a scaling-graph decoder, and constraint-aware reward shaping, achieving at least 15× latency improvement across 7 DNN models.

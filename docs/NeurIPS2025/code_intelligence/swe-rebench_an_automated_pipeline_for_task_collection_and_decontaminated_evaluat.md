@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a14a0ad82398f388
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/swe-rebench_an_automated_pipeline_for_task_collection_and_decontaminated_evaluat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/swe-rebench_an_automated_pipeline_for_task_collection_and_decontaminated_evaluat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20411](https://arxiv.org/abs/2505.20411)  
 **Code**: [https://huggingface.co/datasets/nebius/SWE-rebench](https://huggingface.co/datasets/nebius/SWE-rebench)  
 **Area**: Agent / Code Generation
-**Keywords**: SWE-bench, data contamination, automated pipeline, agent evaluation, software engineering
+**Keywords**: SWE-bench, data contamination, automated pipeline, agent evaluation, software engineering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/swe-rebench_an_automated_pipeline_for_task_collection_and_decontaminated_evaluat/](https://en.papernotes.org/NeurIPS2025/code_intelligence/swe-rebench_an_automated_pipeline_for_task_collection_and_decontaminated_evaluat/)  
 
 ## TL;DR
 

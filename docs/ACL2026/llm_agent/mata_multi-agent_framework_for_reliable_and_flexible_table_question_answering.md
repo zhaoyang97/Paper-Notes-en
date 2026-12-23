@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54cdbef3e253e6cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # MATA: Multi-Agent Framework for Reliable and Flexible Table Question Answering
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2602.09642](https://arxiv.org/abs/2602.09642)  
 **Code**: [GitHub](https://github.com/AIDASLab/MATA)  
 **Area**: LLM Agent  
-**Keywords**: Table Question Answering, Multi-Agent Framework, Multi-Reasoning Paths, Model-Agnostic, LLM Efficiency
+**Keywords**: Table Question Answering, Multi-Agent Framework, Multi-Reasoning Paths, Model-Agnostic, LLM Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/](https://en.papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/)  
 
 ## TL;DR
 The authors propose MATA, a multi-agent framework for TableQA that uses a scheduler to prioritize reasoning paths (CoT/PoT/text2SQL), a confidence checker to filter answers, and a judge agent for arbitration. This model-agnostic, efficient framework achieves an average EM improvement of 40.1% across 10 LLMs.

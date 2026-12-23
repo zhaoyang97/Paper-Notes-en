@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bff5da60654164dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Human-Level AI Tales to AI Leveling Human Scales
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.18911](https://arxiv.org/abs/2602.18911)  
 **Code**: None  
 **Area**: AI evaluation / psychometrics  
-**Keywords**: AI evaluation, psychometrics, ADeLe, world population calibration, LLM as annotator
+**Keywords**: AI evaluation, psychometrics, ADeLe, world population calibration, LLM as annotator  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/](https://en.papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/)  
 
 ## TL;DR
 This paper employs LLMs as population extrapolators to calibrate 18 capability dimensions on a logarithmic scale $L=-\log_B p_W$ according to "world population accuracy." It reveals that the Volume and Attention dimensions have a true base $B \gg 10$, while the Comprehension dimension has $B \approx 1$, uncovering a severe misalignment in current comparisons between AI and humans.

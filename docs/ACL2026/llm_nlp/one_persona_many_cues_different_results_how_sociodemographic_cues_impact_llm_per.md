@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4430efa9f2fce474
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Persona, Many Cues, Different Results: How Sociodemographic Cues Impact LLM Personalization
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.18572](https://arxiv.org/abs/2601.18572)  
 **Code**: [GitHub](https://github.com/frawee/persona_cues)  
 **Area**: LLM Fairness / Personalization  
-**Keywords**: Persona Prompting, Sociodemographic Cues, LLM Personalization Bias, Ecological Validity, Prompt Robustness
+**Keywords**: Persona Prompting, Sociodemographic Cues, LLM Personalization Bias, Ecological Validity, Prompt Robustness  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/](https://en.papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/)  
 
 ## TL;DR
 

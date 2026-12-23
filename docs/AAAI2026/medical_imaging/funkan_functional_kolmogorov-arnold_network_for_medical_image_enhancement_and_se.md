@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51c75c036102a791
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/funkan_functional_kolmogorov-arnold_network_for_medical_image_enhancement_and_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/funkan_functional_kolmogorov-arnold_network_for_medical_image_enhancement_and_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # FunKAN: Functional Kolmogorov-Arnold Network for Medical Image Enhancement and Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.13508](https://arxiv.org/abs/2509.13508)  
 **Code**: [GitHub](https://github.com/MaksimPenkin/MedicalKAN)  
 **Area**: Medical Image Analysis / Network Architecture Design
-**Keywords**: Kolmogorov-Arnold Network, Medical Image Enhancement, Medical Image Segmentation, MRI De-artifacting, Hermite Functions
+**Keywords**: Kolmogorov-Arnold Network, Medical Image Enhancement, Medical Image Segmentation, MRI De-artifacting, Hermite Functions  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/funkan_functional_kolmogorov-arnold_network_for_medical_image_enhancement_and_se/](https://en.papernotes.org/AAAI2026/medical_imaging/funkan_functional_kolmogorov-arnold_network_for_medical_image_enhancement_and_se/)  
 
 ## TL;DR
 

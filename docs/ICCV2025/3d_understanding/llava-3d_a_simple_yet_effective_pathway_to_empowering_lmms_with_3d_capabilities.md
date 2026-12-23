@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38dec77920b0aca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaVA-3D: A Simple yet Effective Pathway to Empowering LMMs with 3D Capabilities
 
 **Conference**: ICCV 2025
 **arXiv**: [2409.18125](https://arxiv.org/abs/2409.18125)  
 **Code**: [https://zcmax.github.io/projects/LLaVA-3D](https://zcmax.github.io/projects/LLaVA-3D)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Scene Understanding, Large Multimodal Models, 3D Patch, Positional Encoding, Visual Grounding
+**Keywords**: 3D Scene Understanding, Large Multimodal Models, 3D Patch, Positional Encoding, Visual Grounding  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/](https://en.papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/)  
 
 ## TL;DR
 

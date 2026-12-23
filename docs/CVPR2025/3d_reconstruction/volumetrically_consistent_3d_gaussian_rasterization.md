@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f76f7f57362964b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/volumetrically_consistent_3d_gaussian_rasterization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/volumetrically_consistent_3d_gaussian_rasterization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Volumetrically Consistent 3D Gaussian Rasterization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03378](https://arxiv.org/abs/2412.03378)  
 **Code**: [https://github.com/chinmay0301ucsd/Vol3DGS](https://github.com/chinmay0301ucsd/Vol3DGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Volumetric Consistency, Analytical Transmittance, Novel View Synthesis, Computed Tomography
+**Keywords**: 3D Gaussian Splatting, Volumetric Consistency, Analytical Transmittance, Novel View Synthesis, Computed Tomography  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/volumetrically_consistent_3d_gaussian_rasterization/](https://en.papernotes.org/CVPR2025/3d_reconstruction/volumetrically_consistent_3d_gaussian_rasterization/)  
 
 ## TL;DR
 

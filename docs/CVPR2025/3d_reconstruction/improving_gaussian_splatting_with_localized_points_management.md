@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f224bc89e2deaa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/improving_gaussian_splatting_with_localized_points_management/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/improving_gaussian_splatting_with_localized_points_management/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Gaussian Splatting with Localized Points Management
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.04251](https://arxiv.org/abs/2406.04251)  
 **Code**: [https://happy-hsy.github.io/projects/LPM/](https://happy-hsy.github.io/projects/LPM/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Point Management, Adaptive Density Control, Novel View Synthesis, Geometric Calibration
+**Keywords**: 3D Gaussian Splatting, Point Management, Adaptive Density Control, Novel View Synthesis, Geometric Calibration  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/improving_gaussian_splatting_with_localized_points_management/](https://en.papernotes.org/CVPR2025/3d_reconstruction/improving_gaussian_splatting_with_localized_points_management/)  
 
 ## TL;DR
 

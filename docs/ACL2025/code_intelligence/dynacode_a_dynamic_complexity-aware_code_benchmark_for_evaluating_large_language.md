@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1004a9e816f64a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/dynacode_a_dynamic_complexity-aware_code_benchmark_for_evaluating_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/dynacode_a_dynamic_complexity-aware_code_benchmark_for_evaluating_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaCode: A Dynamic Complexity-Aware Code Benchmark for Evaluating Large Language Models in Code Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.10452](https://arxiv.org/abs/2503.10452)  
 **Code**: [https://github.com/HWH-2000/DynaCode](https://github.com/HWH-2000/DynaCode)  
 **Area**: Code Intelligence  
-**Keywords**: Code Generation, Dynamic Evaluation, Data Contamination, Complexity-aware, Call Graph
+**Keywords**: Code Generation, Dynamic Evaluation, Data Contamination, Complexity-aware, Call Graph  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/dynacode_a_dynamic_complexity-aware_code_benchmark_for_evaluating_large_language/](https://en.papernotes.org/ACL2025/code_intelligence/dynacode_a_dynamic_complexity-aware_code_benchmark_for_evaluating_large_language/)  
 
 ## TL;DR
 

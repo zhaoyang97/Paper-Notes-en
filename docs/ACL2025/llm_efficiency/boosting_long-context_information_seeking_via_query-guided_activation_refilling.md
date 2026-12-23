@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d6349a64323ab09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/boosting_long-context_information_seeking_via_query-guided_activation_refilling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/boosting_long-context_information_seeking_via_query-guided_activation_refilling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Long-Context Information Seeking via Query-Guided Activation Refilling
 
 **Conference**: ACL 2025 Main  
 **arXiv**: [2412.12486](https://arxiv.org/abs/2412.12486)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: Long Context, KV Cache, Information Retrieval, Dynamic Attention, Activation Refilling
+**Keywords**: Long Context, KV Cache, Information Retrieval, Dynamic Attention, Activation Refilling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/boosting_long-context_information_seeking_via_query-guided_activation_refilling/](https://en.papernotes.org/ACL2025/llm_efficiency/boosting_long-context_information_seeking_via_query-guided_activation_refilling/)  
 
 ## TL;DR
 This paper proposes ACRE (Activation Refilling), which constructs a bi-layer KV Cache architecture—consisting of an L1 layer to compactly capture global information and an L2 layer to provide detailed local information. By using the input query to dynamically replenish relevant items from L2 to L1, ACRE achieves highly efficient processing of long-context information retrieval tasks, with significant improvements in both performance and efficiency.

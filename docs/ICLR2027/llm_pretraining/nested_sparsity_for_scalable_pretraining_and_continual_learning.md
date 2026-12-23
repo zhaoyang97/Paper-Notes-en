@@ -14,13 +14,17 @@ content_hash: e4ae137967f32907
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nested Sparsity for Scalable Pretraining and Continual Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.31818](https://arxiv.org/abs/2610.31818)  
 **OpenReview**: [https://openreview.net/forum?id=iSO6eRGxSg](https://openreview.net/forum?id=iSO6eRGxSg)  
 **Area**: LLM Pretraining  
-**Keywords**: Nested Sparsity, Conditional Computation, Mixture of Experts, Column-Routed Attention, Continual Pretraining
+**Keywords**: Nested Sparsity, Conditional Computation, Mixture of Experts, Column-Routed Attention, Continual Pretraining  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/](https://en.papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/)  
 
 ## TL;DR
 This paper introduces NESTOR, a Transformer architecture with nested sparsity that hierarchically composes block-level column-routed attention with column-local MoE experts, delivering 1.13–1.29× pretraining compute efficiency over iso-sparsity MoE Transformers from 100M to 1B active parameters while reducing forgetting during domain adaptation and widening its compute advantage up to 64k context lengths.

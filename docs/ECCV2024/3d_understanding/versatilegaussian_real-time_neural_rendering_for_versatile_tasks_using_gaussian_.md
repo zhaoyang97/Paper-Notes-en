@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63a80ea154d86304
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VersatileGaussian: Real-Time Neural Rendering for Versatile Tasks Using Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03032.pdf)
 **Code**: No public code  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Multi-Task Learning, Neural Rendering, Real-Time Rendering, Semantic Segmentation
+**Keywords**: 3D Gaussian Splatting, Multi-Task Learning, Neural Rendering, Real-Time Rendering, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/](https://en.papernotes.org/ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/)  
 
 ## TL;DR
 

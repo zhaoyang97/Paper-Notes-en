@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cf7d08149a049fd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/tinns_time-induced_neural_networks_for_solving_time-dependent_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/tinns_time-induced_neural_networks_for_solving_time-dependent_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # TINNs: Time-Induced Neural Networks for Solving Time-Dependent PDEs
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: cf7d08149a049fd5
 **Code**: https://github.com/CYDai-ml/TINN  
 **Area**: Scientific Computing / Physics-Informed Neural Networks (PINN)  
 **Keywords**: Time-varying PDEs, PINN, time-entanglement, hypernetwork, Levenberg–Marquardt  
+**Web**: [https://en.papernotes.org/ICML2026/physics/tinns_time-induced_neural_networks_for_solving_time-dependent_pdes/](https://en.papernotes.org/ICML2026/physics/tinns_time-induced_neural_networks_for_solving_time-dependent_pdes/)  
 
 ## TL;DR
 To address the "time-entanglement" issue where standard spatio-temporal PINNs treat time as an extra input and share a single set of weights, TINNs formulate the network weights themselves as a function of time $u_{\theta(t)}(\mathbf{x})$. This allows spatial representations to evolve over time. By utilizing a compact layer-wise time embedding to avoid parameter explosion and a Levenberg–Marquardt second-order optimizer, TINNs reduce relative $L^2$ error by up to $4\times$ and accelerate convergence by $\approx 10\times$ across various time-dependent PDEs.

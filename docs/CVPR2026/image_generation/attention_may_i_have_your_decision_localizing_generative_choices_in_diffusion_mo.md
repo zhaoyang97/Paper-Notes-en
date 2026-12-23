@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f4fcd76b667f3a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention, May I Have Your Decision? Localizing Generative Choices in Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.06052](https://arxiv.org/abs/2604.06052)  
 **Code**: [https://github.com/kzaleskaa/icm](https://github.com/kzaleskaa/icm)  
 **Area**: Image Generation / Diffusion Model Interpretability  
-**Keywords**: Diffusion Model Interpretability, Self-Attention, Debiasing, Linear Probing, Implicit Decision
+**Keywords**: Diffusion Model Interpretability, Self-Attention, Debiasing, Linear Probing, Implicit Decision  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/](https://en.papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/)  
 
 ## TL;DR
 This paper discovers through linear probing that **implicit decisions** in diffusion models (e.g., defaulting to generating a male when gender is unspecified) are primarily controlled by self-attention layers rather than cross-attention layers. Based on this, the ICM method is proposed, achieving SOTA debiasing effects by intervening only on a few key self-attention layers while minimizing image quality degradation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49d23d04802f617c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/) for clean math rendering, diagrams, and cross-venue search.
+
 # COPYLENS: Towards Copyrighted Characters Infringement Detection via Copyright-Aware Prompt Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_COPYLENS_Towards_Copyrighted_Characters_Infringement_Detection_via_Copyright_Aware_Prompt_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/yaoyujin-qm/copylens  
 **Area**: Safety  
-**Keywords**: Copyrighted Character Detection, Prompt Optimization, Vision-Language Models, Closed-loop Feedback, AIGC Governance
+**Keywords**: Copyrighted Character Detection, Prompt Optimization, Vision-Language Models, Closed-loop Feedback, AIGC Governance  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/](https://en.papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/)  
 
 ## TL;DR
 Addressing the governance challenge where text-to-image models unintentionally replicate copyrighted characters (e.g., Disney characters), COPYLENS employs an LVLM as a detector and an LLM as a prompt optimizer. Using Cohen's Kappa (alignment with human annotations) as a feedback signal, it automatically rewrites detection prompts in a closed loop to maximize human-like judgment, achieving a $5\%–10\%$ improvement in alignment on the new COPYCHARS dataset compared to existing methods.

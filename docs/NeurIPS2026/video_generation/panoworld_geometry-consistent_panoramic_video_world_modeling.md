@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 7fa6b8241d91ac38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanoWorld: Geometry-Consistent Panoramic Video World Modeling
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7fa6b8241d91ac38
 **OpenReview**: [https://openreview.net/forum?id=vq6RcMt70J](https://openreview.net/forum?id=vq6RcMt70J)  
 **Code**: [https://github.com/ostadabbas/PanoWorld](https://github.com/ostadabbas/PanoWorld)  
 **Area**: Video Generation  
-**Keywords**: Panoramic Video Generation, Video World Model, Geometric Consistency, Diffusion Transformer, 3D Trajectory Supervision
+**Keywords**: Panoramic Video Generation, Video World Model, Geometric Consistency, Diffusion Transformer, 3D Trajectory Supervision  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/](https://en.papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/)  
 
 ## TL;DR
 PanoWorld reformulates panoramic video generation as geometry- and dynamics-consistent latent world-state modeling, incorporating spherical adaptation (latitude-aware RoPE, area weighting, circular shift) and offline pseudo-labeled depth and 3D trajectory consistency losses onto a pretrained perspective DiT to synthesize coherent 360° video from a single image and prompt.

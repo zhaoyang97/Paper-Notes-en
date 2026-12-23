@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf62aef34b123c3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Community-Aware Assessment of Social Textual Engagement and Resonance: A Human-Centric Perspective on User-Generated Content Evaluation
 
 **Conference**: ACL2026  
 **arXiv**: [2606.01897](https://arxiv.org/abs/2606.01897)  
 **Code**: To be confirmed  
 **Area**: Multimodal Evaluation / RL Alignment  
-**Keywords**: UGC Quality Assessment, Social-CoT, Community Resonance, GRPO, Multimodal Reasoning
+**Keywords**: UGC Quality Assessment, Social-CoT, Community Resonance, GRPO, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/](https://en.papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/)  
 
 ## TL;DR
 This paper introduces the CASTER task and CASTER-Bench, proposing MEDEA to simulate community responses via Social-CoT, SFT, and process-supervised Reinforcement Learning (RL) with Social Alignment Reward. MEDEA improves High-Quality F1 to 0.650 and Macro-F1 to 0.749 on CASTER-Bench, significantly outperforming traditional VQA and general LMM baselines.

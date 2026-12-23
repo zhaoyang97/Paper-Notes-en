@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 326ccabc326a9b86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/soundvista_novel-view_ambient_sound_synthesis_via_visual-acoustic_binding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/soundvista_novel-view_ambient_sound_synthesis_via_visual-acoustic_binding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoundVista: Novel-View Ambient Sound Synthesis via Visual-Acoustic Binding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.05576](https://arxiv.org/abs/2504.05576)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Novel-view acoustic synthesis, visual-acoustic binding, binaural audio, spatial audio rendering, ambient sound field
+**Keywords**: Novel-view acoustic synthesis, visual-acoustic binding, binaural audio, spatial audio rendering, ambient sound field  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/soundvista_novel-view_ambient_sound_synthesis_via_visual-acoustic_binding/](https://en.papernotes.org/CVPR2025/audio_speech/soundvista_novel-view_ambient_sound_synthesis_via_visual-acoustic_binding/)  
 
 ## TL;DR
 

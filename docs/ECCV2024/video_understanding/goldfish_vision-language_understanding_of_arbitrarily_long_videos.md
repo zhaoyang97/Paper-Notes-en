@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95dff71b62752398
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Goldfish: Vision-Language Understanding of Arbitrarily Long Videos
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12679](https://arxiv.org/abs/2407.12679)  
 **Code**: [Yes (GitHub)](https://github.com/Vision-CAIR/Goldfish)  
 **Area**: Video Understanding  
-**Keywords**: Long Video Understanding, Retrieval-Augmented Generation, Vision-Language Model, Video QA, MiniGPT4-Video
+**Keywords**: Long Video Understanding, Retrieval-Augmented Generation, Vision-Language Model, Video QA, MiniGPT4-Video  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/](https://en.papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/)  
 
 ## TL;DR
 

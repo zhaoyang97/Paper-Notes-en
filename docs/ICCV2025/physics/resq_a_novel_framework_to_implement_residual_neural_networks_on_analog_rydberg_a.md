@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a6b5b737093790d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/physics/resq_a_novel_framework_to_implement_residual_neural_networks_on_analog_rydberg_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/physics/resq_a_novel_framework_to_implement_residual_neural_networks_on_analog_rydberg_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResQ: A Novel Framework to Implement Residual Neural Networks on Analog Rydberg Atom Quantum Computers
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21537](https://arxiv.org/abs/2506.21537)  
 **Code**: [github.com/positivetechnologylab/ResQ](https://github.com/positivetechnologylab/ResQ)  
 **Area**: Quantum Computing / Physics-Inspired Computing
-**Keywords**: Quantum Machine Learning, Residual Networks, Rydberg Atoms, Analog Quantum Computing, Neural ODE
+**Keywords**: Quantum Machine Learning, Residual Networks, Rydberg Atoms, Analog Quantum Computing, Neural ODE  
+**Web**: [https://en.papernotes.org/ICCV2025/physics/resq_a_novel_framework_to_implement_residual_neural_networks_on_analog_rydberg_a/](https://en.papernotes.org/ICCV2025/physics/resq_a_novel_framework_to_implement_residual_neural_networks_on_analog_rydberg_a/)  
 
 ## TL;DR
 

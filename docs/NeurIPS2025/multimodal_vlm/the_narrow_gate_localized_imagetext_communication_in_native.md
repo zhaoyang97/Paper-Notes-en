@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b46a0012b69fc751
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_narrow_gate_localized_imagetext_communication_in_native/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_narrow_gate_localized_imagetext_communication_in_native/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Narrow Gate: Localized Image-Text Communication in Native Multimodal Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.06646](https://arxiv.org/abs/2412.06646)  
 **Code**: [https://ritareasciencepark.github.io/Narrow-gate](https://ritareasciencepark.github.io/Narrow-gate)  
 **Area**: Information Retrieval
-**Keywords**: native multimodal, EOI token, narrow gate, cross-modal information flow, activation patching
+**Keywords**: native multimodal, EOI token, narrow gate, cross-modal information flow, activation patching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_narrow_gate_localized_imagetext_communication_in_native/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/the_narrow_gate_localized_imagetext_communication_in_native/)  
 
 ## TL;DR
 

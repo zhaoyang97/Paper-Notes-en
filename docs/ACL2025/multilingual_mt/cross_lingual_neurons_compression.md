@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d67f50dea563cbf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Lingual Generalization and Compression: From Language-Specific to Shared Neurons
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: d67f50dea563cbf0
 **Code**: [https://github.com/Heidelberg-NLP/cross-lingual-generalization](https://github.com/Heidelberg-NLP/cross-lingual-generalization)  
 **Area**: Multilingual Translation  
 **Keywords**: Multilingual Language Models, Cross-Lingual Generalization, Compression Hypothesis, Neuron Analysis, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/](https://en.papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/)  
 
 ## TL;DR
 By tracking checkpoints during the pre-training of multilingual language models, this paper discovers that models gradually compress language-specific representations into cross-lingual shared representations: language identification ability in the middle layers decreases, "expert neurons" for semantic concepts align cross-lingually, and manipulating concept neurons extracted from Spanish data unexpectedly causes the model to generate semantically related English text.

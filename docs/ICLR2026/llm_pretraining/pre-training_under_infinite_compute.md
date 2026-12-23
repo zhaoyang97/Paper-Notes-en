@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90ab968b67193fb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pre-training under Infinite Compute
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ck0aZTAnwK](https://openreview.net/forum?id=ck0aZTAnwK)  
 **Code**: Open-sourced on GitHub + WandB (exact links not provided in the paper body, ⚠️ refer to the original text)  
 **Area**: LLM Pre-training / Data Efficiency / Scaling Law  
-**Keywords**: Data-constrained pre-training, regularization, ensemble, distillation, asymptotic Scaling Law
+**Keywords**: Data-constrained pre-training, regularization, ensemble, distillation, asymptotic Scaling Law  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/](https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/)  
 
 ## TL;DR
 When compute far exceeds available web data, the authors use "heavy regularization + model ensemble + joint parameter/ensemble scaling + distillation" to compress the pre-training loss of a fixed 200M token budget to an asymptotic value of 3.17. This achieves a 5.17× data efficiency gain over standard recipes, with 83% of the ensemble benefits retained even when distilled into an 8× smaller student model.

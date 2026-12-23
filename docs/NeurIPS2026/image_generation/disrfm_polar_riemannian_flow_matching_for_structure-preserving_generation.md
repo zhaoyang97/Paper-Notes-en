@@ -13,12 +13,16 @@ date: 2026-12-01
 content_hash: 2602006560000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.00656](https://arxiv.org/abs/2602.00656)  
 **Area**: Image Generation  
-**Keywords**: Graph Domain Adaptation, Riemannian Flow Matching, Geodesic Polar Coordinates, Structure Preservation, Polar Disentanglement
+**Keywords**: Graph Domain Adaptation, Riemannian Flow Matching, Geodesic Polar Coordinates, Structure Preservation, Polar Disentanglement  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/](https://en.papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/)  
 
 ## TL;DR
 DisRFM addresses structural degeneration and minimax optimization instability in graph domain adaptation by decomposing constant-curvature Riemannian embeddings into geodesic polar coordinates, regularizing radial scale and angular semantics, and replacing adversarial domain confusion with topology-conditioned polar flow matching along geodesic paths.

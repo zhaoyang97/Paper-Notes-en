@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb36d642f6946339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/cpmobius_iterative_coach-player_reasoning_for_data-free_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/cpmobius_iterative_coach-player_reasoning_for_data-free_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CPMöbius: Iterative Coach–Player Reasoning for Data-Free Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02979](https://arxiv.org/abs/2602.02979)  
 **Code**: https://github.com/thunlp/CPMobius  
 **Area**: LLM Reasoning / Reinforcement Learning / Self-play  
-**Keywords**: Data-Free RL, Coach-Player, Curriculum Generation, GRPO, Multi-agent Collaboration
+**Keywords**: Data-Free RL, Coach-Player, Curriculum Generation, GRPO, Multi-agent Collaboration  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/cpmobius_iterative_coach-player_reasoning_for_data-free_reinforcement_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/cpmobius_iterative_coach-player_reasoning_for_data-free_reinforcement_learning/)  
 
 ## TL;DR
 The adversarial nature of self-play is replaced with "collaboration": a Coach generates problems, a Player solves them, and the Coach receives a reward based on "Player improvement $\times$ Player success rate." Without any external training data, Qwen2.5-Math-7B-Instruct achieves an average score increase of +4.9 and an OOD gain of +5.4 across six math benchmarks, outperforming existing unsupervised methods like RENT and R-Zero.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7602dde6b468d1d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concepts from Representations: Post-hoc Concept Bottleneck Models via Sparse Decomposition of Visual Representations
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.12303](https://arxiv.org/abs/2601.12303)  
 **Code**: [GitHub](https://github.com/peterant330/PCBM_ReD)  
 **Area**: Interpretability
-**Keywords**: Concept Bottleneck Models, Interpretability, CLIP, Sparse Decomposition, Representation Learning
+**Keywords**: Concept Bottleneck Models, Interpretability, CLIP, Sparse Decomposition, Representation Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/](https://en.papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/)  
 
 ## TL;DR
 

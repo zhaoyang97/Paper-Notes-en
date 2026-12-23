@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d28108ee98efe8d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frozen Policy Iteration: Computationally Efficient RL under Linear $Q^{\pi}$ Realizability for Deterministic Dynamics
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d28108ee98efe8d6
 **Code**: To be confirmed  
 **Area**: RL Theory / Linear Function Approximation  
 **Keywords**: linear $Q^\pi$ realizability, policy iteration, online RL, regret bound, deterministic dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/](https://en.papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/)  
 
 ## TL;DR
 Under the mild assumption that "the Q-function of any policy is linearly representable" (linear $Q^\pi$ realizability), this paper proposes **Frozen Policy Iteration (FPI)**—the first computationally and statistically efficient online RL algorithm without a simulator for deterministic MDPs. It achieves a regret of $\tilde O(\sqrt{d^2 H^6 T})$, answering an open problem posed by Weisz et al. (2023).

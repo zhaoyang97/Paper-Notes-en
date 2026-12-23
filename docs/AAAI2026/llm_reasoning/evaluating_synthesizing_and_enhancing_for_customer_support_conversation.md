@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 081aeed46be59bf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating, Synthesizing, and Enhancing for Customer Support Conversation
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04423](https://arxiv.org/abs/2508.04423)  
 **Code**: [https://github.com/aliyun/qwen-dianjin](https://github.com/aliyun/qwen-dianjin)  
 **Area**: LLM Reasoning / Dialogue Systems
-**Keywords**: Customer support conversation, COPC standard, role-playing, data synthesis, strategy alignment
+**Keywords**: Customer support conversation, COPC standard, role-playing, data synthesis, strategy alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/](https://en.papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/)  
 
 ## TL;DR
 This paper defines five dialogue phases and twelve support strategies based on the COPC industry standard, generates 11,232 strategy-rich synthetic dialogues (RoleCS) via five-agent role-playing, and constructs a 1,855-sample evaluation set (CSConv) by rewriting real conversations. Fine-tuning on these resources substantially improves strategy-aligned response quality and issue resolution rates.

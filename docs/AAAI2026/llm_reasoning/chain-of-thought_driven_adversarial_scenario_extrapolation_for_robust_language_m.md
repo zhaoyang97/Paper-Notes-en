@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc61099419d4163c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Thought Driven Adversarial Scenario Extrapolation for Robust Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.17089](https://arxiv.org/abs/2505.17089)  
 **Code**: None  
 **Area**: LLM Reasoning / Safety Defense
-**Keywords**: adversarial defense, chain-of-thought, jailbreak, seamless response, inference-time defense
+**Keywords**: adversarial defense, chain-of-thought, jailbreak, seamless response, inference-time defense  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/](https://en.papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/)  
 
 ## TL;DR
 This paper proposes ASE (Adversarial Scenario Extrapolation), an inference-time CoT defense framework that enables LLMs to autonomously simulate adversarial scenarios and formulate defensive strategies prior to responding. ASE achieves near-zero attack success rates across four categories of safety threats (jailbreak, toxicity, hallucination, and bias), while reducing direct refusal rates to ≤4%, effectively balancing robustness and user experience.

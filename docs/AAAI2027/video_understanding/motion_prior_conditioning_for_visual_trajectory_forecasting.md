@@ -12,6 +12,9 @@ tags:
 content_hash: 77b59ac839c418eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_understanding/motion_prior_conditioning_for_visual_trajectory_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_understanding/motion_prior_conditioning_for_visual_trajectory_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion Prior Conditioning for Visual Trajectory Forecasting
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: 77b59ac839c418eb
 **Code**: [https://github.com/Zhang-vu/MPC-forecasting](https://github.com/Zhang-vu/MPC-forecasting)  
 **Area**: Video Understanding  
 **Keywords**: video understanding, sparse trajectory forecasting, motion prior, feature modulation, flow matching  
+**Web**: [https://en.papernotes.org/AAAI2027/video_understanding/motion_prior_conditioning_for_visual_trajectory_forecasting/](https://en.papernotes.org/AAAI2027/video_understanding/motion_prior_conditioning_for_visual_trajectory_forecasting/)  
 
 ## TL;DR
 

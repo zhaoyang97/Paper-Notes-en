@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d16b0c0b23fcf336
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smooth Reading: Bridging the Gap of Recurrent LLM to Self-Attention LLM on Long-Context Understanding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GoaWSQWtOE](https://openreview.net/forum?id=GoaWSQWtOE)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency  
-**Keywords**: Recurrent LLM, Long Context, Multi-round Inference, Architecture-Inference Co-design, Sliding Window Attention
+**Keywords**: Recurrent LLM, Long Context, Multi-round Inference, Architecture-Inference Co-design, Sliding Window Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/](https://en.papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/)  
 
 ## TL;DR
 Addressing the performance gap where recurrent LLMs (linear complexity with fixed memory) underperform self-attention LLMs on long-context tasks, this paper proposes Smooth Reading. It transforms the "single-pass reading" of the entire context into an "End-to-End Multi-Round (EMR)" inference paradigm—involving chunk-based processing, summarizing-while-reading, and cross-round hidden state accumulation. Furthermore, it identifies that this inference paradigm favors sliding window architectures with strong length extrapolation. Ultimately, this approach improves recurrent models on LongBench from 5.68% behind self-attention to 3.61% ahead, while maintaining a 2.5× training and 2× inference efficiency advantage.

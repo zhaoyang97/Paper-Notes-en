@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 59cde921fb2e4aae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/visual_lexicon_rich_image_features_in_language_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/visual_lexicon_rich_image_features_in_language_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Lexicon: Rich Image Features in Language Space
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06774](https://arxiv.org/abs/2412.06774)  
 **Code**: None  
 **Area**: Image Generation / Visual Representation Learning  
-**Keywords**: Visual Lexicon, Image Representation, Diffusion Models, Image Generation, Vision-Language Models
+**Keywords**: Visual Lexicon, Image Representation, Diffusion Models, Image Generation, Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/visual_lexicon_rich_image_features_in_language_space/](https://en.papernotes.org/CVPR2025/image_generation/visual_lexicon_rich_image_features_in_language_space/)  
 
 ## TL;DR
 

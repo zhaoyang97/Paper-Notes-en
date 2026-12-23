@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a5e8cbd181edfb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mA78uXqcnl](https://openreview.net/forum?id=mA78uXqcnl)  
 **Code**: To be confirmed  
 **Area**: Causal Inference / Causal Discovery  
-**Keywords**: Hawkes processes, causal structure learning, latent confounding, rank constraints, identifiability
+**Keywords**: Hawkes processes, causal structure learning, latent confounding, rank constraints, identifiability  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/](https://en.papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/)  
 
 ## TL;DR
 When a multivariate Hawkes process contains an unknown number of latent subprocesses at unknown locations, this paper first proves that the Hawkes process is equivalent to a discrete-time linear autoregressive causal model after discretizing continuous-time event sequences using minimal windows. It then utilizes the **rank constraints of the cross-covariance matrix** of observed counts to provide necessary and sufficient conditions for identifying latent confounding subprocesses and all causal edges. Based on this, a two-stage iterative algorithm is designed that does not require prior knowledge of the existence, number, or connections of latent variables.

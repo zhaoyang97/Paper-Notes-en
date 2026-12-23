@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa9722c42198bec2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTP-4o: Modality-Prompted Heterogeneous Graph Learning for Omni-Modal Biomedical Representation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05540](https://arxiv.org/abs/2407.05540)  
 **Code**: Yes ([https://gtp-4-o.github.io/](https://gtp-4-o.github.io/))  
 **Area**: Medical Image  
-**Keywords**: Multimodal Learning, Heterogeneous Graph, Modality Missing Completion, Biomedical Representation, Graph Prompt
+**Keywords**: Multimodal Learning, Heterogeneous Graph, Modality Missing Completion, Biomedical Representation, Graph Prompt  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/](https://en.papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/)  
 
 ## TL;DR
 

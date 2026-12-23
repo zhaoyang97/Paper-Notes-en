@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3dd235b8300eb90d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/) for clean math rendering, diagrams, and cross-venue search.
+
 # Score-based Greedy Search for Structure Identification of Partially Observed Causal Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BNHplerBYE](https://openreview.net/forum?id=BNHplerBYE)  
 **Code**: https://github.com/dongxinshuai/scm-identify (Available)  
 **Area**: Causal Discovery / Causal Structure Learning with Latent Variables  
-**Keywords**: Causal Discovery, Latent Variables, Score-based Greedy Search, Markov Equivalence Class, N Factor Model
+**Keywords**: Causal Discovery, Latent Variables, Score-based Greedy Search, Markov Equivalence Class, N Factor Model  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/](https://en.papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/)  
 
 ## TL;DR
 This paper proposes LGES, the first score-based greedy search method for causal models with latent variables that provides identifiability guarantees. It establishes an "algebraic equivalence" criterion using likelihood score and minimum dimensionality, then tightens this equivalence to the Markov Equivalence Class (MEC) using a weak structural assumption called the Generalized N Factor Model (GNFM). Finally, it employs a two-phase greedy search driven by two edge-deletion operators to efficiently recover the entire structure including latent variables, outperforming existing constraint-based methods on small samples and real-world psychological data.

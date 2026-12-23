@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00fea2bd9a31d59e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeGRPO: Self-Rewarded Multimodal Safety Alignment via Rule-Governed Policy Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rong_SafeGRPO_Self-Rewarded_Multimodal_Safety_Alignment_via_Rule-Governed_Policy_Optimization_CVPR_2026_paper.html)  
 **Code**: https://github.com/XuankunRong/SafeGRPO  
 **Area**: Alignment RLHF / Multimodal VLM / AI Safety  
-**Keywords**: Multimodal Safety Alignment, GRPO, Rule-governed Reward, Self-reward, Compositional Safety Risk
+**Keywords**: Multimodal Safety Alignment, GRPO, Rule-governed Reward, Self-reward, Compositional Safety Risk  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/](https://en.papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/)  
 
 ## TL;DR
 SafeGRPO integrates "verifiable rule-governed rewards" into GRPO, allowing Multimodal Large Language Models (MLLMs) to learn self-rewarded safety through a "step-guided reasoning process" (analyzing visual, text, and combined risks) without manual preference annotations. This approach enhances jailbreak defense, safety awareness, and stability across multiple safety benchmarks while minimizing degradation of general capabilities and avoiding excessive refusal.

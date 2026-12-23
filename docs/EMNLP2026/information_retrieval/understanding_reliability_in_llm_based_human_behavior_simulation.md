@@ -15,13 +15,17 @@ date: '2026-11-10'
 content_hash: '0000000000000000'
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/information_retrieval/understanding_reliability_in_llm_based_human_behavior_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/information_retrieval/understanding_reliability_in_llm_based_human_behavior_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Reliability in LLM-based Human Behavior Simulation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1269/)  
 **Code**: [https://yupei-wang.github.io/understand_reliability/](https://yupei-wang.github.io/understand_reliability/)  
 **Area**: Information Retrieval  
-**Keywords**: Large Language Models, Human Behavior Simulation, Reliability Auditing, Hierarchical Generative Process, Population Distribution Alignment
+**Keywords**: Large Language Models, Human Behavior Simulation, Reliability Auditing, Hierarchical Generative Process, Population Distribution Alignment  
+**Web**: [https://en.papernotes.org/EMNLP2026/information_retrieval/understanding_reliability_in_llm_based_human_behavior_simulation/](https://en.papernotes.org/EMNLP2026/information_retrieval/understanding_reliability_in_llm_based_human_behavior_simulation/)  
 
 ## TL;DR
 ReliMap decomposes LLM-based human behavior simulation into a three-layer generative framework to audit individual and population reliability across model capacity, profile completeness, and population coverage, revealing that individual accuracy gains decouple from macro-distribution alignment and increasing sample coverage reduces variance but never systematic bias.

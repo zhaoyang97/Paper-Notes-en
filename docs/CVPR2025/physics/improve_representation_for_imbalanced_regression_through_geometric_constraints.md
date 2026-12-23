@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8dba97afa1f0ac2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improve Representation for Imbalanced Regression through Geometric Constraints
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00876](https://arxiv.org/abs/2503.00876)  
 **Code**: Yes  
 **Area**: Representation Learning / Human Understanding  
-**Keywords**: Imbalanced Regression, Geometric Constraints, Representation Uniformity, Enveloping Loss, Surrogate-driven Learning
+**Keywords**: Imbalanced Regression, Geometric Constraints, Representation Uniformity, Enveloping Loss, Surrogate-driven Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/](https://en.papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/)  
 
 ## TL;DR
 This work is the first to study representation space uniformity in deep imbalanced regression (DIR). It proposes two geometric constraints, namely enveloping loss and homogeneity loss, to ensure that regression representations are uniformly distributed on the hypersphere. It also designs a surrogate-driven representation learning (SRL) framework to integrate global geometric constraints into mini-batch training, achieving SOTA on several DIR tasks such as age estimation.

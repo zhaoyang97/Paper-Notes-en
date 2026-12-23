@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68077a9fb6f93eaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning for Long-Horizon Multi-Turn Search Agents
 
 **Conference**: NeurIPS 2025 Workshop  
 **arXiv**: [2510.24126](https://arxiv.org/abs/2510.24126)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: RL agent, multi-turn search, legal document retrieval, GRPO, tool use
+**Keywords**: RL agent, multi-turn search, legal document retrieval, GRPO, tool use  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/)  
 
 ## TL;DR
 This paper demonstrates that a 14B-parameter search agent trained with RL can surpass frontier models on legal document retrieval (85% vs. GPT o3's 81%) through multi-turn interaction, enabled by a carefully designed segmented reward structure and a sufficiently long interaction horizon.

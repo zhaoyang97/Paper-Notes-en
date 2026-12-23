@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 311c54b6452ef289
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: A Comprehensive Evaluation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cVc74MLspe](https://openreview.net/forum?id=cVc74MLspe)  
 **Code**: https://github.com/SEU-VIPGroup/FG-BMK  
 **Area**: Multimodal VLM  
-**Keywords**: Fine-grained Vision, LVLM Evaluation, FG-BMK, Feature Discriminativeness, Modality Alignment
+**Keywords**: Fine-grained Vision, LVLM Evaluation, FG-BMK, Feature Discriminativeness, Modality Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/](https://en.papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/)  
 
 ## TL;DR
 This paper constructs the first large-scale evaluation benchmark for fine-grained image tasks, FG-BMK (1.01 million questions, 280,000 images). It systematically interrogates 12 mainstream LVLMs/VLMs from two perspectives: "human-oriented dialogue" and "machine-oriented features." The study reveals how contrastive training paradigms, modality alignment, perturbation robustness, and hierarchical category reasoning influence fine-grained performance, discovering that LVLMs still significantly lag behind specialized models in fine-grained tasks.

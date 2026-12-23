@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 16a64582c0621765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motus: A Unified Latent Action World Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bi_Motus_A_Unified_Latent_Action_World_Model_CVPR_2026_paper.html)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Embodied Foundation Model, World Model, Latent Action, Optical Flow, Mixture-of-Transformers  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/](https://en.papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/)  
 
 ## TL;DR
 Motus employs a Mixture-of-Transformers (MoT) architecture to integrate three pre-trained experts—Understanding, Video Generation, and Action—via shared self-attention (Tri-model Joint Attention) and UniDiffuser-style asynchronous scheduling. It unifies five embodied paradigms—VLA, World Model, IDM, video generation, and joint video-action prediction—within a single model. By extracting pixel-level "latent actions" from optical flow, the action expert can be pre-trained on massive unlabeled videos. Motus outperforms $\pi 0.5$ by 45% and X-VLA by 15% in simulation, with real-world improvements ranging from 11% to 48%.

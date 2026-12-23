@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af84c76ff809d287
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/whats_in_the_image_a_deep-dive_into_the_vision_of_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/whats_in_the_image_a_deep-dive_into_the_vision_of_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # What's in the Image? A Deep-Dive into the Vision of Vision Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17491](https://arxiv.org/abs/2411.17491)  
 **Code**: [https://vision-of-vlm.github.io/](https://vision-of-vlm.github.io/) (with project page)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM interpretability, attention mechanism, visual information compression, middle-layer analysis, Image Re-prompting
+**Keywords**: VLM interpretability, attention mechanism, visual information compression, middle-layer analysis, Image Re-prompting  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/whats_in_the_image_a_deep-dive_into_the_vision_of_vision_language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/whats_in_the_image_a_deep-dive_into_the_vision_of_vision_language_models/)  
 
 ## TL;DR
 This paper systematically analyzes the visual information processing mechanism of VLMs (InternVL2-76B and LLaVA-1.5-7B) through Attention Knockout experiments, revealing three key findings: (1) query text tokens act as global image describers that compress high-level visual information, (2) the middle layers (~25%) dominate the cross-modal information transfer while early and late layers contribute minimally, and (3) fine-grained object details are extracted from image tokens through spatial localization. Based on these findings, an Image Re-prompting application is proposed, which maintains 96% of VQA performance using only 5% of the image tokens.

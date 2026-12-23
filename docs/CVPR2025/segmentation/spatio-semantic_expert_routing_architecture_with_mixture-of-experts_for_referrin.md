@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 48f27db9762c9123
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatio-Semantic Expert Routing Architecture with Mixture-of-Experts for Referring Image Segmentation
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12538](https://arxiv.org/abs/2603.12538)  
 **Code**: To be confirmed  
 **Area**: Image Segmentation  
-**Keywords**: Referring Image Segmentation, Mixture of Experts, Expert Routing, Parameter-Efficient Fine-Tuning, Vision-Language Models, DINOv2, CLIP
+**Keywords**: Referring Image Segmentation, Mixture of Experts, Expert Routing, Parameter-Efficient Fine-Tuning, Vision-Language Models, DINOv2, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/](https://en.papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/)  
 
 ## TL;DR
 Proposed the SERA framework, which introduces lightweight expression-aware Mixture-of-Experts (MoE) refinement into pre-trained vision-language models. It performs expert routing at both the backbone level (SERA-Adapter) and the fusion level (SERA-Fusion), achieving state-of-the-art (SOTA) performance on referring image segmentation benchmarks while updating less than 1% of the parameters.

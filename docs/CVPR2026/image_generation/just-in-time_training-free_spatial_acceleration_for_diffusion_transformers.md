@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f44a5ee44faef7b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/just-in-time_training-free_spatial_acceleration_for_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/just-in-time_training-free_spatial_acceleration_for_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Just-in-Time: Training-Free Spatial Acceleration for Diffusion Transformers
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.10744](https://arxiv.org/abs/2603.10744)  
 **Code**: [Project Homepage](https://wenhao-sun77.github.io/JiT/)  
 **Area**: Image Generation / Diffusion Model Acceleration  
-**Keywords**: Diffusion Transformer, Spatial Acceleration, training-free, Flow Matching, token sparsity, ODE solving
+**Keywords**: Diffusion Transformer, Spatial Acceleration, training-free, Flow Matching, token sparsity, ODE solving  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/just-in-time_training-free_spatial_acceleration_for_diffusion_transformers/](https://en.papernotes.org/CVPR2026/image_generation/just-in-time_training-free_spatial_acceleration_for_diffusion_transformers/)  
 
 ## TL;DR
 

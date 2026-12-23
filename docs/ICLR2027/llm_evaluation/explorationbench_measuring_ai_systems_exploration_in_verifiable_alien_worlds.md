@@ -14,13 +14,17 @@ content_hash: 610bc23cfa055582
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExplorationBench: Measuring AI Systems' Exploration in Verifiable Alien Worlds
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.30199](https://arxiv.org/abs/2609.30199)  
 **OpenReview**: [https://openreview.net/forum?id=p2caASr8D3](https://openreview.net/forum?id=p2caASr8D3)  
 **Area**: LLM Evaluation  
-**Keywords**: active exploration benchmark, verifiable sandbox, rule induction, tool use, closed-book transfer
+**Keywords**: active exploration benchmark, verifiable sandbox, rule induction, tool use, closed-book transfer  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/](https://en.papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/)  
 
 ## TL;DR
 This paper introduces ExplorationBench, an evaluation framework built on two deterministic, prior-conflicting sandboxes—AlienCode and AlienLogic—to measure how frontier AI systems design probes, infer hidden rules, and transfer them to unseen closed-book tasks, revealing strong peak gains (up to 89.0% on AlienCode) paired with up to 73.3-point trajectory variance and a persistent gap between stating a rule and applying it.

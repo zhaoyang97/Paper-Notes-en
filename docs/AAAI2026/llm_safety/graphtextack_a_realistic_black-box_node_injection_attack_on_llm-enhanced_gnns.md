@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 286ebe736e3cb8d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphTextack: A Realistic Black-Box Node Injection Attack on LLM-Enhanced GNNs
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12423](https://arxiv.org/abs/2511.12423)  
 **Code**: To be confirmed  
 **Area**: AI Security / Adversarial Attacks
-**Keywords**: Text-attributed graphs, adversarial attacks, node injection, LLM-enhanced GNN, evolutionary optimization, black-box attack, multimodal attack
+**Keywords**: Text-attributed graphs, adversarial attacks, node injection, LLM-enhanced GNN, evolutionary optimization, black-box attack, multimodal attack  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/](https://en.papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/)  
 
 ## TL;DR
 

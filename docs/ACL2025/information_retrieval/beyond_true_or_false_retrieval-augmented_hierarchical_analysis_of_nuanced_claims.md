@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9e29b67b34a3d5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond True or False: Retrieval-Augmented Hierarchical Analysis of Nuanced Claims
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.10728](https://arxiv.org/abs/2506.10728)  
 **Code**: [Available](https://github.com/pkargupta/claimspect)  
 **Area**: Information Retrieval  
-**Keywords**: Fine-grained claim analysis, hierarchical aspect tree, retrieval-augmented generation, stance detection, consensus discovery
+**Keywords**: Fine-grained claim analysis, hierarchical aspect tree, retrieval-augmented generation, stance detection, consensus discovery  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/](https://en.papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/)  
 
 ## TL;DR
 

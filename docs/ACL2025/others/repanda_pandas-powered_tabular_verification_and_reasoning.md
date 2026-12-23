@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d6f027dc0517a775
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/repanda_pandas-powered_tabular_verification_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/repanda_pandas-powered_tabular_verification_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RePanda: Pandas-powered Tabular Verification and Reasoning
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: d6f027dc0517a775
 **Authors**: Atoosa Malemir Chegini, Keivan Rezaei, Hamid Eghbalzadeh, Soheil Feizi  
 **Institutions**: University of Maryland, AI at Meta  
 **Area**: Others  
-**Keywords**: Tabular Fact Verification, pandas query, interpretable reasoning, knowledge distillation, execution-based reasoning, OOD generalization
+**Keywords**: Tabular Fact Verification, pandas query, interpretable reasoning, knowledge distillation, execution-based reasoning, OOD generalization  
+**Web**: [https://en.papernotes.org/ACL2025/others/repanda_pandas-powered_tabular_verification_and_reasoning/](https://en.papernotes.org/ACL2025/others/repanda_pandas-powered_tabular_verification_and_reasoning/)  
 
 ## TL;DR
 

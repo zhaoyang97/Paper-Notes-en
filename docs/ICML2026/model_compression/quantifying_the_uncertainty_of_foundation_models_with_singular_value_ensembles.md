@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 036d743552ac2062
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/quantifying_the_uncertainty_of_foundation_models_with_singular_value_ensembles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/quantifying_the_uncertainty_of_foundation_models_with_singular_value_ensembles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying the Uncertainty of Foundation Models with Singular Value Ensembles
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 036d743552ac2062
 **Code**: https://github.com/moturkoglu/Singular-Value-Ensemble  
 **Area**: AI Safety / Uncertainty Quantification  
 **Keywords**: Uncertainty Quantification, Implicit Ensemble, Singular Value Fine-tuning, Parameter-efficient, Calibration  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/quantifying_the_uncertainty_of_foundation_models_with_singular_value_ensembles/](https://en.papernotes.org/ICML2026/model_compression/quantifying_the_uncertainty_of_foundation_models_with_singular_value_ensembles/)  
 
 ## TL;DR
 Singular Value Ensemble (SVE) expresses "ensemble diversity" purely through the distinct re-weighting of SVD singular values—freezing the left and right singular vectors (shared "knowledge basis") of pre-trained weights while training an independent set of singular values for each ensemble member. With a parameter overhead of $\lesssim 1\%$, its calibration quality approaches that of a true Deep Ensemble, bringing UQ into PEFT-friendly, resource-constrained scenarios.

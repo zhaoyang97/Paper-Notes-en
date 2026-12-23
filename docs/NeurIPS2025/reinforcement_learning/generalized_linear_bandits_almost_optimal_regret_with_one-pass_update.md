@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1761aef900dc569
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/generalized_linear_bandits_almost_optimal_regret_with_one-pass_update/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/generalized_linear_bandits_almost_optimal_regret_with_one-pass_update/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Linear Bandits: Almost Optimal Regret with One-Pass Update
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.11847](https://arxiv.org/abs/2507.11847)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Generalized linear bandits, online learning, confidence sets, online mirror descent, mix loss
+**Keywords**: Generalized linear bandits, online learning, confidence sets, online mirror descent, mix loss  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/generalized_linear_bandits_almost_optimal_regret_with_one-pass_update/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/generalized_linear_bandits_almost_optimal_regret_with_one-pass_update/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85130c8b0deded70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/boosting_mllm_reasoning_with_text-debiased_hint-grpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/boosting_mllm_reasoning_with_text-debiased_hint-grpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting MLLM Reasoning with Text-Debiased Hint-GRPO
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.23905](https://arxiv.org/abs/2503.23905)  
 **Code**: [github.com/hqhQAQ/Hint-GRPO](https://github.com/hqhQAQ/Hint-GRPO)  
 **Area**: Multimodal Learning / MLLM Reasoning
-**Keywords**: MLLM reasoning, GRPO reinforcement learning, data utilization, text bias, hint-guided training
+**Keywords**: MLLM reasoning, GRPO reinforcement learning, data utilization, text bias, hint-guided training  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/boosting_mllm_reasoning_with_text-debiased_hint-grpo/](https://en.papernotes.org/ICCV2025/vlm_reasoning/boosting_mllm_reasoning_with_text-debiased_hint-grpo/)  
 
 ## TL;DR
 

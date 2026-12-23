@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bb63a5bbfbaab0dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/neural_hamilton--jacobi_characteristic_flows_for_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/neural_hamilton--jacobi_characteristic_flows_for_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Hamilton–Jacobi Characteristic Flows for Optimal Transport
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bb63a5bbfbaab0dd
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Optimal Transport, Hamilton–Jacobi Equations, Method of Characteristics, Viscosity Solution, Neural PDE Solver, Bidirectional Transport Map  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/neural_hamilton--jacobi_characteristic_flows_for_optimal_transport/](https://en.papernotes.org/ICLR2026/optimization/neural_hamilton--jacobi_characteristic_flows_for_optimal_transport/)  
 
 ## TL;DR
 This paper reformulates Optimal Transport (OT) maps as gradients of viscosity solutions to Hamilton–Jacobi (HJ) equations. By leveraging the "Method of Characteristics," it collapses dynamic integration into straight lines, enabling a **single-network, pure minimization loss** framework to obtain **closed-form, bidirectional, and provably optimal** transport maps, completely eliminating adversarial training and numerical ODE integration.

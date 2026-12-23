@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc27ad6a8c0ecb45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/localization_slam/symmetry-robust_3d_orientation_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/localization_slam/symmetry-robust_3d_orientation_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symmetry-Robust 3D Orientation Estimation
 
 **Conference**: ICML2025  
 **arXiv**: [2410.02101](https://arxiv.org/abs/2410.02101)  
 **Code**: [GitHub](https://github.com/cscarv/3d-orienter)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D orientation estimation, rotational symmetry, quotient regression, octahedral group, conformal prediction
+**Keywords**: 3D orientation estimation, rotational symmetry, quotient regression, octahedral group, conformal prediction  
+**Web**: [https://en.papernotes.org/ICML2025/localization_slam/symmetry-robust_3d_orientation_estimation/](https://en.papernotes.org/ICML2025/localization_slam/symmetry-robust_3d_orientation_estimation/)  
 
 ## TL;DR
 

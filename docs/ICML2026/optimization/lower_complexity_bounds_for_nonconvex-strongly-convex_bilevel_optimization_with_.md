@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e04bc83fc8bac56f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lower Complexity Bounds for Nonconvex-Strongly-Convex Bilevel Optimization with First-Order Oracles
 
 **Conference**: ICML2026  
 **arXiv**: [2511.19656](https://arxiv.org/abs/2511.19656)  
 **Code**: None (Theoretical paper)  
 **Area**: Optimization Theory / Bilevel Optimization / Lower Bounds  
-**Keywords**: Bilevel optimization, First-order oracles, Lower complexity bounds, zero-chain, Condition number
+**Keywords**: Bilevel optimization, First-order oracles, Lower complexity bounds, zero-chain, Condition number  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/](https://en.papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/)  
 
 ## TL;DR
 This paper provides the first complexity lower bounds for smooth "nonconvex-strongly-convex" bilevel optimization under standard (deterministic/stochastic) first-order oracles that are strongly related to the condition number $\kappa$. The established bounds are $\Omega(\kappa^{3/2}\epsilon^{-2})$ for the deterministic case and $\Omega(\kappa^{5/2}\epsilon^{-4})$ for the stochastic case. These results demonstrate that bilevel problems are inherently more difficult than single-level nonconvex and min-max optimization, exposing a significant power gap in $\kappa$ between existing upper and lower bounds.

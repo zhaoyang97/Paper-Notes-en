@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d269aaa5198644fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dehallu3D: Hallucination-Mitigated 3D Generation from a Single Image via Cyclic View Consistency Refinement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Dehallu3D_Hallucination-Mitigated_3D_Generation_from_a_Single_Image_via_Cyclic_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-image 3D generation, Large Reconstruction Model hallucination, mesh optimization, depth consistency, outlier measurement
+**Keywords**: Single-image 3D generation, Large Reconstruction Model hallucination, mesh optimization, depth consistency, outlier measurement  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/](https://en.papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/)  
 
 ## TL;DR
 Addressing the hallucination issue where Large Reconstruction Models "imagine" sparse multi-views as outlier structures (holes, spikes), Dehallu3D introduces a plug-and-play Cyclic View Consistency Refinement (CVCR) module following the single-image-to-mesh reconstruction pipeline. It smooths out outliers via 360° circular dense adjacent-view depth consistency constraints while preserving sharp features through adaptive smoothing. It also proposes the ORM metric to specifically quantify the degree of outliers, achieving a comprehensive lead in geometry and appearance metrics on the GSO dataset.

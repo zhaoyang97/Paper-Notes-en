@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22f66a0dc1a77fb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/enabling_your_forensic_detector_know_how_well_it_performs_on_distorted_samples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/enabling_your_forensic_detector_know_how_well_it_performs_on_distorted_samples/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enabling Your Forensic Detector Know How Well It Performs on Distorted Samples
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jz5SA2KoFt](https://openreview.net/forum?id=Jz5SA2KoFt)  
 **Code**: To be confirmed  
 **Area**: AIGI Detection / Image Forensics  
-**Keywords**: Image Forensics, Confidence Estimation, Image Distortion, AIGI Detection, Multi-detector Routing
+**Keywords**: Image Forensics, Confidence Estimation, Image Distortion, AIGI Detection, Multi-detector Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/enabling_your_forensic_detector_know_how_well_it_performs_on_distorted_samples/](https://en.papernotes.org/ICLR2026/aigc_detection/enabling_your_forensic_detector_know_how_well_it_performs_on_distorted_samples/)  
 
 ## TL;DR
 

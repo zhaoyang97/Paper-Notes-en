@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6803d31c7e8e8b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # NegRefine: Refining Negative Label-Based Zero-Shot OOD Detection
 
 **Conference**: ICCV 2025  
 **arXiv**: [2507.09795](https://arxiv.org/abs/2507.09795)  
 **Code**: [https://github.com/ah-ansari/NegRefine](https://github.com/ah-ansari/NegRefine)  
 **Area**: Multimodal VLM  
-**Keywords**: OOD Detection, Zero-Shot, CLIP, Negative Labels, Multi-Label Matching
+**Keywords**: OOD Detection, Zero-Shot, CLIP, Negative Labels, Multi-Label Matching  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/](https://en.papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/)  
 
 ## TL;DR
 This paper proposes NegRefine, which leverages an LLM to filter proper nouns and subcategory labels from the negative label set, and designs a multi-label matching scoring function to handle cases where an image simultaneously matches both in-distribution and negative labels. On the ImageNet-1K benchmark, NegRefine achieves an average AUROC improvement of 1.82% and FPR95 reduction of 4.35%, establishing a new state of the art in zero-shot OOD detection.

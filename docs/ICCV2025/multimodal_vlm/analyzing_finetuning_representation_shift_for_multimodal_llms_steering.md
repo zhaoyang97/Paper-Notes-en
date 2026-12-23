@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff0108ac2634dd00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/analyzing_finetuning_representation_shift_for_multimodal_llms_steering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/analyzing_finetuning_representation_shift_for_multimodal_llms_steering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analyzing Finetuning Representation Shift for Multimodal LLMs Steering
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.03012](https://arxiv.org/abs/2501.03012)  
 **Code**: [Project Page](https://pegah-kh.github.io/projects/lmm-finetuning-analysis-and-steering/)  
 **Area**: Multimodal VLM
-**Keywords**: MLLM Interpretability, Concept Drift, Representation Shift, Model Steering, Debiasing
+**Keywords**: MLLM Interpretability, Concept Drift, Representation Shift, Model Steering, Debiasing  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/analyzing_finetuning_representation_shift_for_multimodal_llms_steering/](https://en.papernotes.org/ICCV2025/multimodal_vlm/analyzing_finetuning_representation_shift_for_multimodal_llms_steering/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 715c8d3a5b4c9ced
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finer Parameter Steps for Low-Rank PEFT: A Controlled Study with CP Tensor Adapters
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 715c8d3a5b4c9ced
 **Code**: Not yet public  
 **Area**: Model Compression  
 **Keywords**: Parameter-Efficient Fine-Tuning, CP Tensor Decomposition, LoRA, Budget Granularity, Ablation Study  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/](https://en.papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/)  
 
 ## TL;DR
 The authors replace LoRA's "growth by rank" with "growth by CP tensor component," reducing the single-step parameter increment from 4096 to 193 (a 21× reduction). Through a strict controlled study on OPT-1.3B / SST-2/RTE/BoolQ, they prove that finer parameter granularity serves as a tool for "diagnosing PEFT budget sensitivity," but does not inherently yield a better accuracy-budget curve—yielding a sober negative-neutral conclusion rather than "our method is stronger" propaganda.

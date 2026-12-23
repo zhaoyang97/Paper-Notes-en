@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0918936f670e0c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Demoiréing in RAW and sRGB Domains
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.09063](https://arxiv.org/abs/2312.09063)  
 **Code**: [https://github.com/rebeccaeexu/RRID](https://github.com/rebeccaeexu/RRID)  
 **Area**: Others  
-**Keywords**: Image demoiréing, RAW domain processing, ISP learning, Frequency domain filtering, Dual-domain fusion
+**Keywords**: Image demoiréing, RAW domain processing, ISP learning, Frequency domain filtering, Dual-domain fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/](https://en.papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/)  
 
 ## TL;DR
 This paper proposes the RRID framework to jointly utilize RAW and sRGB dual-domain data for image demoiréing. It designs the SCDM demoiréing module equipped with GFM (Gated Feedback Module) and FSM (Frequency Selection Module), along with RGISP to implement device-specific ISP learning for color restoration assistance, outperforming the state-of-the-art (SOTA) by 0.62dB in PSNR.

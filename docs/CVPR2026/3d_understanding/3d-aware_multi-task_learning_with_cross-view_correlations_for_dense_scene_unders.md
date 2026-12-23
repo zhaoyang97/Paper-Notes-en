@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d9fd468978523664
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-Aware Multi-Task Learning with Cross-View Correlations for Dense Scene Understanding
 
 **Conference**: CVPR 2026  
 **Code**: https://github.com/WeiHongLee/CrossView3DMTL  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Multi-Task Learning, Cross-View Correlation, Cost Volume, Geometric Consistency, Dense Prediction
+**Keywords**: Multi-Task Learning, Cross-View Correlation, Cost Volume, Geometric Consistency, Dense Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/](https://en.papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/)  
 
 ## TL;DR
 Append a lightweight, task-agnostic "geometric bypass"—the Cross-View Module (CvM, consisting of a spatial-aware encoder + multi-view Transformer + cost volume)—to standard Multi-Task Learning (MTL) networks. By injecting geometric correspondences between adjacent views into shared features as geometric consistency, the single network develops a better "understanding of 3D" when simultaneously predicting depth, segmentation, surface normals, and boundaries. This yields plug-and-play performance gains on NYUv2 and PASCAL-Context (max $\Delta$MTL +3.09).

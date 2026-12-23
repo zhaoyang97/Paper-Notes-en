@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2cdb56e08686132
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/initialization_schemes_for_kolmogorov-arnold_networks_an_empirical_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/initialization_schemes_for_kolmogorov-arnold_networks_an_empirical_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Initialization Schemes for Kolmogorov-Arnold Networks: An Empirical Study
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.03417](https://arxiv.org/abs/2509.03417)  
 **Code**: [GitHub](https://github.com/srigas/KAN_Initialization_Schemes)  
 **Area**: Deep Learning Theory/KAN  
-**Keywords**: KAN, Initialization Schemes, Variance Preservation, Power-Law Initialization, Neural Tangent Kernel
+**Keywords**: KAN, Initialization Schemes, Variance Preservation, Power-Law Initialization, Neural Tangent Kernel  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/initialization_schemes_for_kolmogorov-arnold_networks_an_empirical_study/](https://en.papernotes.org/ICLR2026/physics/initialization_schemes_for_kolmogorov-arnold_networks_an_empirical_study/)  
 
 ## TL;DR
 

@@ -9,13 +9,17 @@ date: 2026-05-08
 content_hash: 51cf2d103d68abf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/motionstreamer_streaming_motion_generation_via_diffusion-based_autoregressive_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/motionstreamer_streaming_motion_generation_via_diffusion-based_autoregressive_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionStreamer: Streaming Motion Generation via Diffusion-based Autoregressive Model in Causal Latent Space
 
 > **Conference**: ICCV 2025
 > **arXiv**: [2503.15451](https://arxiv.org/abs/2503.15451)
 > **Code**: [Project Page](https://zju3dv.github.io/MotionStreamer/)
 > **Area**: Motion Generation · Diffusion Models · Autoregressive
-> **Keywords**: streaming motion generation, causal latent space, diffusion head, autoregressive, text-to-motion
+> **Keywords**: streaming motion generation, causal latent space, diffusion head, autoregressive, text-to-motion  
+> **Web**: [https://en.papernotes.org/ICCV2025/image_generation/motionstreamer_streaming_motion_generation_via_diffusion-based_autoregressive_mo/](https://en.papernotes.org/ICCV2025/image_generation/motionstreamer_streaming_motion_generation_via_diffusion-based_autoregressive_mo/)  
 
 ## TL;DR
 

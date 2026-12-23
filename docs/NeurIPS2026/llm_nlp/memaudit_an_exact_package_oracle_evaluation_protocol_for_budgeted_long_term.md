@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: a117adbd4c482611
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/memaudit_an_exact_package_oracle_evaluation_protocol_for_budgeted_long_term/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/memaudit_an_exact_package_oracle_evaluation_protocol_for_budgeted_long_term/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemAudit: An Exact Package-Oracle Evaluation Protocol for Budgeted Long-Term LLM Memory Writing
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: a117adbd4c482611
 **Code**: [https://github.com/purdue-memaudit/memaudit](https://github.com/purdue-memaudit/memaudit)  
 **Area**: LLM (Other)  
 **Keywords**: long-term memory, memory evaluation, package oracle, submodular coverage, storage budget optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/memaudit_an_exact_package_oracle_evaluation_protocol_for_budgeted_long_term/](https://en.papernotes.org/NeurIPS2026/llm_nlp/memaudit_an_exact_package_oracle_evaluation_protocol_for_budgeted_long_term/)  
 
 ## TL;DR
 

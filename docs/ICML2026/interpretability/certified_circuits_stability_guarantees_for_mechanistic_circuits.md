@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3a58d45143d181c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Certified Circuits: Stability Guarantees for Mechanistic Circuits
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3a58d45143d181c0
 **Code**: https://github.com/AlaaAnani/certified-circuits  
 **Area**: AI Safety / Interpretability  
 **Keywords**: Mechanistic Interpretability, Circuit Discovery, Randomized Smoothing, Robustness Certification, Dataset Stability  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/](https://en.papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/)  
 
 ## TL;DR
 The authors propose the Certified Circuits framework, which provides provable dataset-level stability guarantees for circuit discovery in mechanistic interpretability via deletion-based randomized smoothing. This ensures that discovered circuits remain invariant under bounded edit distance perturbations of the concept dataset, resulting in more compact, accurate circuits with superior OOD generalization.

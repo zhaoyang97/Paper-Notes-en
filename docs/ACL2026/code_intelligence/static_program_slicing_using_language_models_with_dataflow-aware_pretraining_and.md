@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 018c8119ec841f85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Static Program Slicing Using Language Models With Dataflow-Aware Pretraining and Constrained Decoding
 
 **Conference**: ACL2026  
 **arXiv**: [2604.26961](https://arxiv.org/abs/2604.26961)  
 **Code**: https://anonymous.4open.science/r/staticsliceT5-4E22  
 **Area**: Code Intelligence / Program Analysis  
-**Keywords**: Program Slicing, Dataflow Pretraining, Constrained Decoding, CodeT5+, Static Analysis
+**Keywords**: Program Slicing, Dataflow Pretraining, Constrained Decoding, CodeT5+, Static Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/](https://en.papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/)  
 
 ## TL;DR
 Sliceformer reformulates static program slicing as a seq2seq task for small code language models. It learns dependencies through dataflow-aware pretraining and utilizes lexical and syntactic constrained decoding to prevent hallucinations, significantly improving ExactMatch on Java and Python slicing benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d1c600656f37954
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/re-hold_video_hand_object_interaction_reenactment_via_adaptive_layout-instructed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/re-hold_video_hand_object_interaction_reenactment_via_adaptive_layout-instructed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Re-HOLD: Video Hand Object Interaction Reenactment via Adaptive Layout-instructed Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16942](https://arxiv.org/abs/2503.16942)  
 **Code**: [Project Page](https://fyycs.github.io/Re-HOLD)  
 **Area**: Image Generation  
-**Keywords**: Hand-Object Interaction, Video Reenactment, Layout Guidance, Diffusion Models, Texture Enhancement
+**Keywords**: Hand-Object Interaction, Video Reenactment, Layout Guidance, Diffusion Models, Texture Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/re-hold_video_hand_object_interaction_reenactment_via_adaptive_layout-instructed/](https://en.papernotes.org/CVPR2025/image_generation/re-hold_video_hand_object_interaction_reenactment_via_adaptive_layout-instructed/)  
 
 ## TL;DR
 

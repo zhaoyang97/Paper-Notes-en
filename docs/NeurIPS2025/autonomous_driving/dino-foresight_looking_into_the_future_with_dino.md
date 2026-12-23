@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2c1c6c86eca68a02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/) for clean math rendering, diagrams, and cross-venue search.
+
 # DINO-Foresight: Looking into the Future with DINO
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.11673](https://arxiv.org/abs/2412.11673)  
 **Homepage**: [https://dino-foresight.github.io/](https://dino-foresight.github.io/)
 **Area**: Autonomous Driving
-**Keywords**: Future Prediction, VFM Feature Forecasting, DINOv2, Multi-Task Dense Prediction, Masked Feature Transformer, Self-Supervised Learning
+**Keywords**: Future Prediction, VFM Feature Forecasting, DINOv2, Multi-Task Dense Prediction, Masked Feature Transformer, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fb7317db4253865
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/simultaneous_motion_and_noise_estimation_with_event_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/simultaneous_motion_and_noise_estimation_with_event_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simultaneous Motion And Noise Estimation with Event Cameras
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.04029](https://arxiv.org/abs/2504.04029)  
 **Code**: [GitHub](https://github.com/tub-rip/ESMD)  
 **Area**: Video Understanding
-**Keywords**: Event cameras, denoising, motion estimation, contrast maximization, joint estimation
+**Keywords**: Event cameras, denoising, motion estimation, contrast maximization, joint estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/simultaneous_motion_and_noise_estimation_with_event_cameras/](https://en.papernotes.org/ICCV2025/video_understanding/simultaneous_motion_and_noise_estimation_with_event_cameras/)  
 
 ## TL;DR
 

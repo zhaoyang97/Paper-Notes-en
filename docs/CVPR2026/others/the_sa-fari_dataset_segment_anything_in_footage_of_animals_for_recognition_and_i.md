@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 838af9156dcae500
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # The SA-FARI Dataset: Segment Anything in Footage of Animals for Recognition and Identification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wasmuht_The_SA-FARI_Dataset_Segment_Anything_in_Footage_of_Animals_for_CVPR_2026_paper.html)  
 **Code**: https://conservationxlabs.com/SA-FARI (Dataset Homepage)  
 **Area**: Video Segmentation / Multi-Object Tracking  
-**Keywords**: Multi-animal tracking, video segmentation, camera traps, wildlife conservation, masklet annotation
+**Keywords**: Multi-animal tracking, video segmentation, camera traps, wildlife conservation, masklet annotation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/](https://en.papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/)  
 
 ## TL;DR
 SA-FARI is the largest in-the-wild multi-animal tracking (MAT) dataset to date, aggregating 11,609 camera trap videos spanning 10 years across 4 continents, 741 stations, and 99 species. It provides the first large-scale **human-verified spatiotemporal segment masklets** (16,224 individual trajectories, 940k boxes/masks). Experiments demonstrate that training on SA-FARI improves SAM 3 on HOTA-like metrics by over 20 points.

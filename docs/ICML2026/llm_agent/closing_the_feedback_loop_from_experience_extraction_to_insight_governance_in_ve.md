@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0698be3950d9b328
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/closing_the_feedback_loop_from_experience_extraction_to_insight_governance_in_ve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/closing_the_feedback_loop_from_experience_extraction_to_insight_governance_in_ve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closing the Feedback Loop: From Experience Extraction to Insight Governance in Verbal Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.17591](https://arxiv.org/abs/2606.17591)  
 **Code**: TBD  
 **Area**: LLM Agent / Agent Memory  
-**Keywords**: Verbal Reinforcement Learning, World Feedback, Knowledge Governance, Agent Memory, Non-stationary Environments
+**Keywords**: Verbal Reinforcement Learning, World Feedback, Knowledge Governance, Agent Memory, Non-stationary Environments  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/closing_the_feedback_loop_from_experience_extraction_to_insight_governance_in_ve/](https://en.papernotes.org/ICML2026/llm_agent/closing_the_feedback_loop_from_experience_extraction_to_insight_governance_in_ve/)  
 
 ## TL;DR
 This paper identifies an overlooked "retention-forgetting dilemma" in training-free Verbal Reinforcement Learning (which distills experience into rules in the context without updating parameters) within non-stationary environments. It proposes a transition from experience accumulation to governance via a "Rule/Evidence/Skill" three-layer architecture and a critic-proposer-curator loop. This approach flips the performance of accumulated experience from "dropping below the zero-shot baseline" to achieving "+5.3pp directional accuracy and doubling the Sharpe ratio."

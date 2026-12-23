@@ -13,13 +13,17 @@ tags:
   - "Trajectory Diagnostics"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lean4Agent: Formal Modeling and Verification for Agent Workflow and Trajectory
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.06523](https://arxiv.org/abs/2606.06523)  
 **Code**: [https://github.com/RickySkywalker/Lean4Agent](https://github.com/RickySkywalker/Lean4Agent)  
 **Area**: LLM Agent  
-**Keywords**: Agent Workflows, Formal Verification, Lean4, Dependent Type Theory, Trajectory Diagnostics
+**Keywords**: Agent Workflows, Formal Verification, Lean4, Dependent Type Theory, Trajectory Diagnostics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/](https://en.papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/)  
 
 ## TL;DR
 The first framework applying the dependent-type proof assistant Lean4 to model and verify LLM agent workflows and execution trajectories, introducing a three-layer library FormalAgentLib for structural, static semantic, and runtime verification alongside a formal-guided evolution module LeanEvolve.

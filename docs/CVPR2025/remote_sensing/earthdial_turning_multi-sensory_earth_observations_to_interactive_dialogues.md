@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df5d6fdfd1ddaf7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/) for clean math rendering, diagrams, and cross-venue search.
+
 # EarthDial: Turning Multi-sensory Earth Observations to Interactive Dialogues
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15190](https://arxiv.org/abs/2412.15190)  
 **Code**: [https://github.com/hiyamdebary/EarthDial](https://github.com/hiyamdebary/EarthDial)  
 **Area**: Remote Sensing / Multimodal VLM  
-**Keywords**: Remote Sensing VLM, Earth Observation, Multispectral, Multi-temporal, Instruction Tuning
+**Keywords**: Remote Sensing VLM, Earth Observation, Multispectral, Multi-temporal, Instruction Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/](https://en.papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/)  
 
 ## TL;DR
 This work proposes EarthDial, a conversational vision-language model tailored for Earth Observation (EO) data. It supports the unified understanding of multispectral (SAR/NIR/infrared), multi-temporal, and multi-resolution remote sensing imagery. Trained on an 11.11 million instruction-tuning dataset, it outperforms existing remote sensing VLMs across 44 downstream datasets.

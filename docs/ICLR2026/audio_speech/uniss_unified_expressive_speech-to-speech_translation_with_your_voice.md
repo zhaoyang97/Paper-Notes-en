@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5c54bfe2d770206f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSS: Unified Expressive Speech-to-Speech Translation with Your Voice
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5c54bfe2d770206f
 **Code**: None (Demo page only: https://cmots.github.io/uniss-demo/)  
 **Area**: Speech Translation / Speech Generation  
 **Keywords**: Speech-to-Speech Translation, Expressiveness Preservation, Cross-modal Chain-of-Thought, Unified Language Model, S2ST Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/](https://en.papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/)  
 
 ## TL;DR
 UniSS discretizes speech into three types of tokens—speaker, linguistic, and semantic—and integrates them directly into a pre-trained text LLM (Qwen2.5-1.5B). By employing a single-stage autoregressive model with a "Listen-Translate-Speak" cross-modal Chain-of-Thought (CoT) prompt, it transfers the LLM's inherent text translation capabilities to the speech domain. This approach achieves accurate translation while preserving the original speaker's timbre, emotion, and duration, and additionally releases UniST, a 44.8k-hour Chinese-English expressive S2ST dataset.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab238f60bf969ec6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Creativity or Brute Force? Using Brainteasers as a Window into the Problem-Solving Abilities of Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.10844](https://arxiv.org/abs/2505.10844)  
 **Code**: [https://github.com/stephenxia1/brainteasers](https://github.com/stephenxia1/brainteasers)  
 **Area**: LLM Evaluation
-**Keywords**: brainteasers, creative reasoning, brute-force search, reasoning strategy analysis, benchmark
+**Keywords**: brainteasers, creative reasoning, brute-force search, reasoning strategy analysis, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/)  
 
 ## TL;DR
 This work constructs the Braingle Brainteaser benchmark (242 math + 236 logic puzzles) and systematically evaluates LLM reasoning strategies on brainteasers. The findings reveal that models occasionally produce creative, insight-driven solutions, but frequently fall back on brute-force enumeration even when elegant solutions exist; self-correction ability is limited; and translating narrative formats into mathematical formats yields modest performance gains.

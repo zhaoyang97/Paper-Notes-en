@@ -14,13 +14,17 @@ content_hash: a7a03472f3cd0cfa
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Manifold-Stable Flow Matching
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35454](https://arxiv.org/abs/2609.35454)  
 **OpenReview**: [https://openreview.net/forum?id=QCbrLkzuUX](https://openreview.net/forum?id=QCbrLkzuUX)  
 **Area**: Robotics  
-**Keywords**: flow matching, manifold stability, contraction theory, robotic manipulation policies, local PCA proxies
+**Keywords**: flow matching, manifold stability, contraction theory, robotic manipulation policies, local PCA proxies  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/](https://en.papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/)  
 
 ## TL;DR
 This paper introduces Manifold-Stable Flow Matching (MSFM), which decouples neural tangential transport from prescribed normal contraction grounded in nonlinear contraction theory so trajectories starting from arbitrary ambient priors provably converge to known or unknown data manifolds in finite time, reducing off-manifold error by 4–5 orders of magnitude and improving success rates on Push-T and Robomimic Square.

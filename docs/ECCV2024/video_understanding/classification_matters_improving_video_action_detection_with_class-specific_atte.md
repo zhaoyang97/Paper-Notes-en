@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a575589e767bae75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Classification Matters: Improving Video Action Detection with Class-Specific Attention
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.19698](https://arxiv.org/abs/2407.19698)  
 **Code**: [jinsingsangsung/ClassificationMatters](https://jinsingsangsung.github.io/ClassificationMatters/)  
 **Area**: Video Understanding  
-**Keywords**: video action detection, class-specific attention, transformer decoder, class queries, spatio-temporal tube
+**Keywords**: video action detection, class-specific attention, transformer decoder, class queries, spatio-temporal tube  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/](https://en.papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/)  
 
 ## TL;DR
 

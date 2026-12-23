@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55b3c5f2ad729dab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/cryosplat_gaussian_splatting_for_cryo-em_homogeneous_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/cryosplat_gaussian_splatting_for_cryo-em_homogeneous_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # CryoSplat: Gaussian Splatting for Cryo-EM Homogeneous Reconstruction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dLaUZKBzta](https://openreview.net/forum?id=dLaUZKBzta)  
 **Code**: https://github.com/Chen-Suyi/cryosplat (To be released)  
 **Area**: Computational Biology / Cryo-EM Reconstruction / Gaussian Splatting  
-**Keywords**: cryo-EM, Gaussian Mixture Model, Gaussian Splatting, Homogeneous Reconstruction, Differentiable Rendering
+**Keywords**: cryo-EM, Gaussian Mixture Model, Gaussian Splatting, Homogeneous Reconstruction, Differentiable Rendering  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/cryosplat_gaussian_splatting_for_cryo-em_homogeneous_reconstruction/](https://en.papernotes.org/ICLR2026/computational_biology/cryosplat_gaussian_splatting_for_cryo-em_homogeneous_reconstruction/)  
 
 ## TL;DR
 CryoSplat transforms 3D Gaussian Splatting (3DGS) into a differentiable renderer compliant with cryo-EM imaging physics. Using an anisotropic Gaussian Mixture Model (GMM), it achieves stable cryo-EM homogeneous reconstruction directly from raw noisy particle images starting from random initialization—without requiring any external consensus maps or atomic models. It outperforms cryoSPARC and cryoDRGN in resolution across four real datasets while maintaining superior memory and speed efficiency.

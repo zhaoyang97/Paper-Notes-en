@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 512f763695de204d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # FisherPoser: Human Motion Estimation from Sparse Observations with Hierarchical Region-Wise Fisher-Matrix Uncertainty Modeling
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 512f763695de204d
 **Code**: None  
 **Area**: Human Understanding / 3D Pose Estimation  
 **Keywords**: Sparse VR Motion Capture, Matrix-Fisher Distribution, SO(3) Uncertainty, Regional Modeling, Kinematic Hierarchical Decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/](https://en.papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/)  
 
 ## TL;DR
 FisherPoser models the estimation of full-body poses from three 6-DoF signals (HMD + two controllers) as probabilistic inference on the $SO(3)$ manifold. Instead of a single rotation, each joint outputs a Matrix-Fisher distribution. By utilizing "five-region tokens + parent-to-child recursion along kinematic chains," both pose and uncertainty are propagated hierarchically. This approach sets new SOTA records for MPJPE/MPJRE on the AMASS sparse VR benchmark while providing well-calibrated per-joint confidence.

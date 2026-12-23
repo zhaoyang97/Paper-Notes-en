@@ -15,6 +15,9 @@ content_hash: 9a1febbd00153acc
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/) for clean math rendering, diagrams, and cross-venue search.
+
 # VibeEdit: Image Editing with Canvas Instructions
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=mqfod2aQXG](https://openreview.net/forum?id=mqfod2aQXG)  
 **Paper**: [Project Page](https://zhaojingjing713.github.io/VibeEdit/)  
 **Area**: Image Generation  
-**Keywords**: Image Editing, Canvas Instructions, Layer-Decoupled Conditioning, Diffusion RL, Multi-Instance Grounding
+**Keywords**: Image Editing, Canvas Instructions, Layer-Decoupled Conditioning, Diffusion RL, Multi-Instance Grounding  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/](https://en.papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/)  
 
 ## TL;DR
 VibeEdit introduces a canvas-instruction interface that overlays spatial marks and optional short notes directly onto an image, adapting Qwen-Image-Edit with layer-decoupled conditioning, region-weighted SFT, and rubric-guided diffusion RL to achieve a 79.9% VLM rubric score and 32.8 dB outside-region PSNR on a 419-case multi-object benchmark without any separate text prompt.

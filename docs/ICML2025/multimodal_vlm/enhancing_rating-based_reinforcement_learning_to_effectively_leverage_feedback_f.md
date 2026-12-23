@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebe8710ecda04603
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/enhancing_rating-based_reinforcement_learning_to_effectively_leverage_feedback_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/enhancing_rating-based_reinforcement_learning_to_effectively_leverage_feedback_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # ERL-VLM: Enhancing Rating-Based RL to Leverage Feedback from Large VLMs
 
 **Conference**: ICML2025  
 **arXiv**: [2506.12822](https://arxiv.org/abs/2506.12822)  
 **Code**: [tunglm2203/erlvlm](https://github.com/tunglm2203/erlvlm)  
 **Area**: Multimodal RL / VLM Feedback-Driven Reward Learning  
-**Keywords**: RLHF, Rating-based RL, VLM Feedback, Reward Learning, AI Feedback
+**Keywords**: RLHF, Rating-based RL, VLM Feedback, Reward Learning, AI Feedback  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/enhancing_rating-based_reinforcement_learning_to_effectively_leverage_feedback_f/](https://en.papernotes.org/ICML2025/multimodal_vlm/enhancing_rating-based_reinforcement_learning_to_effectively_leverage_feedback_f/)  
 
 ## TL;DR
 

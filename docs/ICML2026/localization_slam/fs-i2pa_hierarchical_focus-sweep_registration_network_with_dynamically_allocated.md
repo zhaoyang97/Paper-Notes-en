@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a740723babdbf18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSI2P: A Hierarchical Focus–Sweep Registration Network with Dynamically Allocated Depth
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07607](https://arxiv.org/abs/2605.07607)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Image-to-Point Cloud Registration, Mamba/SSM, RL Layer Selection, Focus-Sweep, Multi-scale Interaction
+**Keywords**: Image-to-Point Cloud Registration, Mamba/SSM, RL Layer Selection, Focus-Sweep, Multi-scale Interaction  
+**Web**: [https://en.papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/](https://en.papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/)  
 
 ## TL;DR
 This paper abstracts the human observation process of "glancing first, then examining block-by-block" into a two-stage Focus-Sweep paradigm. It replaces Transformer with Mamba for image-to-point cloud interaction and utilizes reinforcement learning to dynamically determine the number of interaction layers at each scale, achieving SOTA performance in I2P registration on RGB-D Scenes V2 and 7-Scenes.

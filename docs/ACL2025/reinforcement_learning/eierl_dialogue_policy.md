@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 59decb0cedc83ce4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/reinforcement_learning/eierl_dialogue_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/reinforcement_learning/eierl_dialogue_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Efficient Task-Oriented Dialogue Policy: Evolutionary Reinforcement Learning Injected by Elite Individuals
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03519](https://arxiv.org/abs/2506.03519)  
 **Code**: [GitHub](https://github.com/niulinbiao/eierl)  
 **Area**: Reinforcement Learning  
-**Keywords**: task-oriented dialogue, reinforcement learning, evolutionary algorithm, elite injection, exploration-exploitation
+**Keywords**: task-oriented dialogue, reinforcement learning, evolutionary algorithm, elite injection, exploration-exploitation  
+**Web**: [https://en.papernotes.org/ACL2025/reinforcement_learning/eierl_dialogue_policy/](https://en.papernotes.org/ACL2025/reinforcement_learning/eierl_dialogue_policy/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8a1a9fd5e4ac51f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRA: Mobility as the Backbone for Geospatial Representation Learning at Scale
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8a1a9fd5e4ac51f0
 **Code**: [https://github.com/ylzhouchris/MoRA](https://github.com/ylzhouchris/MoRA)  
 **Area**: Geospatial Representation Learning / Multimodal Alignment / Self-Supervised  
 **Keywords**: Human mobility graph, geospatial representation, multimodal contrastive learning, spatial tokenization, GNN, scaling laws  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/](https://en.papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/)  
 
 ## TL;DR
 MoRA treats human mobility graphs as the "structural backbone" for multimodal fusion. Using CLIP-style asymmetric contrastive learning, it aligns POIs, satellite imagery, and demographics with a billion-edge mobility graph. It outperforms SOTA by an average of 12.9% across 9 socioeconomic downstream tasks using 128-dimensional representations and provides the first empirical evidence of scaling laws in geospatial representation learning.

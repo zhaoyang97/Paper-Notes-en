@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28e52226fc288aa1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/) for clean math rendering, diagrams, and cross-venue search.
+
 # TongUI: Internet-Scale Trajectories from Multimodal Web Tutorials for Generalized GUI Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.12679](https://arxiv.org/abs/2504.12679)  
 **Code**: [https://github.com/TongUI-agent/TongUI-agent](https://github.com/TongUI-agent/TongUI-agent)  
 **Area**: GUI Agent / Multimodal VLM
-**Keywords**: GUI Agent, Trajectory Data, Multimodal Tutorials, VLM Fine-tuning, Cross-platform Generalization
+**Keywords**: GUI Agent, Trajectory Data, Multimodal Tutorials, VLM Fine-tuning, Cross-platform Generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/](https://en.papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/)  
 
 ## TL;DR
 TongUI proposes a framework that automatically converts multimodal web tutorials (videos and illustrated articles) into GUI operation trajectories, constructing the million-scale GUI-Net-1M dataset for fine-tuning Qwen2.5-VL. The resulting models surpass or approach state-of-the-art methods such as UI-TARS across multiple grounding and navigation benchmarks.

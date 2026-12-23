@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e86051df8b2b0be8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Defense Against Resource-Targeting Attack in 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12796](https://arxiv.org/abs/2603.12796)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: 3D Gaussian Splatting, Adversarial Defense, Resource Attack, Frequency Domain Analysis, Frequency-Aware Pruning
+**Keywords**: 3D Gaussian Splatting, Adversarial Defense, Resource Attack, Frequency Domain Analysis, Frequency-Aware Pruning  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/)  
 
 ## TL;DR
 Against resource-targeting attacks on 3DGS (which trigger Gaussian overgrowth via poisoned training images to deplete resources), this paper proposes a spectral defense: a 3D frequency filter achieves frequency-aware pruning by relating Gaussian covariance to spectral response, and 2D spectral regularization suppresses attack noise by penalizing the angular energy anisotropy of rendered images with entropy. This achieves a 5.92× compression in Gaussian count, a 3.66× reduction in memory, and a 4.34× speedup.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55b1288b4ddc7cc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # MENTOR: Efficient Autoregressive Image Generation with Balanced Multimodal Control
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2507.09574](https://arxiv.org/abs/2507.09574)  
 **Code**: Project Page https://haozhezhao.github.io/MENTOR.page (GitHub link not provided in cache)  
 **Area**: Multimodal Conditional Image Generation / Autoregressive Generation  
-**Keywords**: Autoregressive Image Generation, Multimodal Control, Two-stage Training, DreamBench++, Generation Efficiency
+**Keywords**: Autoregressive Image Generation, Multimodal Control, Two-stage Training, DreamBench++, Generation Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/](https://en.papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/)  
 
 ## TL;DR
 MENTOR utilizes a unified autoregressive decoder and two-stage multimodal training to align reference images and text instructions into the same generation prefix. With only 3M training data and a budget of approximately 1.5 days on 8 A100 GPUs, it achieves a superior balance between concept preservation and prompt following.

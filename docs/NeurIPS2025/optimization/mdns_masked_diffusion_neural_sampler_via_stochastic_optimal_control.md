@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 06b508f73abe3535
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/mdns_masked_diffusion_neural_sampler_via_stochastic_optimal_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/mdns_masked_diffusion_neural_sampler_via_stochastic_optimal_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDNS: Masked Diffusion Neural Sampler via Stochastic Optimal Control
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 06b508f73abe3535
 **Authors**: Yuchen Zhu, Wei Guo, Jaemoo Choi (Georgia Tech), Guan-Horng Liu (FAIR at Meta), Yongxin Chen, Molei Tao (Georgia Tech)
 **Code**: [github.com/yuchen-zhu-zyc/MDNS](https://github.com/yuchen-zhu-zyc/MDNS)  
 **Area**: Optimization
-**Keywords**: Discrete diffusion models, neural sampler, stochastic optimal control, continuous-time Markov chain, Ising model, Potts model
+**Keywords**: Discrete diffusion models, neural sampler, stochastic optimal control, continuous-time Markov chain, Ising model, Potts model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/mdns_masked_diffusion_neural_sampler_via_stochastic_optimal_control/](https://en.papernotes.org/NeurIPS2025/optimization/mdns_masked_diffusion_neural_sampler_via_stochastic_optimal_control/)  
 
 ## TL;DR
 

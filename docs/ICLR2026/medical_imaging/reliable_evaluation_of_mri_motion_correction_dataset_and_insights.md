@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c0b4cfe3413b445
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Evaluation of MRI Motion Correction: Dataset and Insights
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5PY8HR2Zz6](https://openreview.net/forum?id=5PY8HR2Zz6)  
 **Code**: https://github.com/MLI-lab/PMoC3D (Dataset: https://huggingface.co/datasets/mli-lab/PMoC3D)  
 **Area**: Medical Imaging  
-**Keywords**: MRI Motion Correction, Evaluation Benchmark, Paired Dataset, Perceptual Metrics, Self-supervised
+**Keywords**: MRI Motion Correction, Evaluation Benchmark, Paired Dataset, Perceptual Metrics, Self-supervised  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/](https://en.papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/)  
 
 ## TL;DR
 Addressing the fundamental dilemma that "3D MRI motion correction methods cannot be reliably evaluated," this paper releases PMoC3D, a paired real-motion dataset, and proposes MoMRISim, a feature-space metric trained via self-supervision. By systematically auditing three evaluation paradigms—real-paired, simulated-motion, and no-reference—the study concludes that "Real-Paired + MoMRISim" is the most reliable despite being imperfect, whereas simulated motion systematically overestimates algorithms, and no-reference metrics favor over-smoothed deep learning outputs.

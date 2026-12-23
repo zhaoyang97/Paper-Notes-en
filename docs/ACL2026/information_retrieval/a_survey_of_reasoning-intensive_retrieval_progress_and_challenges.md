@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be61838b5a4d00b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey of Reasoning-Intensive Retrieval: Progress and Challenges
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.00063](https://arxiv.org/abs/2605.00063)  
 **Code**: None  
 **Area**: Information Retrieval (Survey)  
-**Keywords**: Reasoning-Intensive Retrieval, RIR, Reranking, Iterative Retrieval, LLM Embeddings
+**Keywords**: Reasoning-Intensive Retrieval, RIR, Reranking, Iterative Retrieval, LLM Embeddings  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/](https://en.papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/)  
 
 ## TL;DR
 This paper systematically organizes the emerging direction of "Reasoning-Intensive Retrieval (RIR)." It provides the first comprehensive three-part survey—benchmarks, methods, and challenges—following the pipeline of query/index/retriever/reranker/iteration, and points out that current evaluations rely excessively on traditional IR metrics like nDCG.

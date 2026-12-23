@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c90fa2833630eb3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Fully Random Masking: Attention-Guided Denoising and Optimization for Diffusion Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.12273](https://arxiv.org/abs/2606.12273)  
 **Code**: TBD  
 **Area**: Diffusion Language Models / Post-training (SFT+RL)  
-**Keywords**: Diffusion Language Models, Attention-Guided Denoising, Masking Strategy, GRPO, Reasoning Enhancement
+**Keywords**: Diffusion Language Models, Attention-Guided Denoising, Masking Strategy, GRPO, Reasoning Enhancement  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/](https://en.papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/)  
 
 ## TL;DR
 This paper identifies that in diffusion language models (dLLMs), "tokens that attend more to determined contexts exhibit more stable generation and are more critical for reasoning." Consequently, it proposes AGDO—a method that derives denoising order from attention and emphasizes these "attention hub" tokens via weighting during supervised fine-tuning (SFT) and reinforcement learning (RL). This approach consistently outperforms existing post-training methods for dLLMs that rely on random masking in mathematical and code reasoning tasks.

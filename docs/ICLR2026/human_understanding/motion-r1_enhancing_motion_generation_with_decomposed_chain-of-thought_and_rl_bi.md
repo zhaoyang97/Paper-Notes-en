@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 04396c79ab0e39ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion-R1: Enhancing Motion Generation with Decomposed Chain-of-Thought and RL Binding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 04396c79ab0e39ca
 **Project Page**: [https://motion-r1.github.io/](https://motion-r1.github.io/)  
 **Area**: Human Understanding / Text-to-Motion  
 **Keywords**: Text-to-Motion, Decomposed Chain-of-Thought, Reinforcement Learning, GRPO, Multi-modal Alignment, LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/](https://en.papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/)  
 
 ## TL;DR
 Motion-R1 combines a "Decomposed Chain-of-Thought (CoT) Data Engine" with "RL Binding": the former uses an LLM to decompose high-level instructions into temporal/causal sub-action chains for cold-start SFT; the latter uses GRPO to directly incorporate "motion similarity + semantic similarity + format" as rewards, eliminating the need for expensive human preference annotations while generating semantically aligned and realistic 3D human motions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 504992474a692bc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mesh Interpolation Graph Network for Dynamic and Spatially Irregular Global Weather Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20911](https://arxiv.org/abs/2509.20911)  
 **Code**: [Available](https://github.com/compasszzn/MIGN)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Graph Neural Networks, Global Weather Forecasting, Mesh Interpolation, Spherical Harmonics, Spatial Generalization
+**Keywords**: Graph Neural Networks, Global Weather Forecasting, Mesh Interpolation, Spherical Harmonics, Spatial Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/](https://en.papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b8740db5675c43c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/) for clean math rendering, diagrams, and cross-venue search.
+
 # POLAR: A Portrait OLAT Dataset and Generative Framework for Illumination-Aware Face Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_POLAR_A_Portrait_OLAT_Dataset_and_Generative_Framework_for_Illumination-Aware_CVPR_2026_paper.html)  
 **Code**: None (Project page https://rex0191.github.io/POLAR/)  
 **Area**: Image Generation / Portrait Relighting  
-**Keywords**: OLAT, Face Relighting, Light Stage, Flow/Bridge Matching, HDR Environment Lighting
+**Keywords**: OLAT, Face Relighting, Light Stage, Flow/Bridge Matching, HDR Environment Lighting  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/](https://en.papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/)  
 
 ## TL;DR
 The authors simultaneously collected the largest open-source face OLAT (One-Light-at-a-Time) dataset, POLAR (220 subjects, 156 light directions, 32 views, 16 expressions, 4K), and trained a generative model, POLARNet, based on "latent bridge matching." POLARNet generates single-light responses in various directions directly from a flat-lit portrait in a single step, followed by linear composition for relighting under arbitrary HDR environment lighting, achieving physical consistency and cross-identity generalization.

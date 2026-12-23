@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c42a4191a9766eac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Testing Most Influential Sets
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1a9daUteZn](https://openreview.net/forum?id=1a9daUteZn)  
 **Code**: https://github.com/konradld/testingMIS  
 **Area**: Statistical Learning Theory / Robustness / Interpretability  
-**Keywords**: Most influential subsets, extreme value theory, influence testing, least squares, Fréchet/Gumbel distributions
+**Keywords**: Most influential subsets, extreme value theory, influence testing, least squares, Fréchet/Gumbel distributions  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/](https://en.papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/)  
 
 ## TL;DR
 Addressing the phenomenon where "a few samples can overturn model conclusions," this paper derives an exact closed-form formula for subset influence in linear least squares and characterizes the asymptotic distribution of the "maximum influence" using extreme value theory (heavy-tailed Fréchet for fixed-size subsets and light-tailed Gumbel for growing subsets). This transforms empirical heuristics about whether "this influence is too outrageous" into a rigorous hypothesis test with p-values.

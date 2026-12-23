@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15873c62d9a233c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/event-based_mosaicing_bundle_adjustment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/event-based_mosaicing_bundle_adjustment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-based Mosaicing Bundle Adjustment
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.07365](https://arxiv.org/abs/2409.07365)  
 **Code**: [Yes](https://github.com/tub-rip/emba)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Event Cameras, Bundle Adjustment, Panoramic Mosaicing, Sparse Optimization, Gradient Map Reconstruction
+**Keywords**: Event Cameras, Bundle Adjustment, Panoramic Mosaicing, Sparse Optimization, Gradient Map Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/event-based_mosaicing_bundle_adjustment/](https://en.papernotes.org/ECCV2024/localization_slam/event-based_mosaicing_bundle_adjustment/)  
 
 ## TL;DR
 

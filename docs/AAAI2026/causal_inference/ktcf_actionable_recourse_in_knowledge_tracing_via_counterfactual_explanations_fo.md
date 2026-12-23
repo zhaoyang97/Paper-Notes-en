@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6df7768097c766de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/causal_inference/ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/causal_inference/ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # KTCF: Actionable Recourse in Knowledge Tracing via Counterfactual Explanations for Education
 
 **Conference**: AAAI2026  
@@ -22,6 +25,7 @@ content_hash: 6df7768097c766de
 **Code**: To be confirmed  
 **Area**: Causal Inference  
 **Keywords**: Knowledge Tracing, Counterfactual Explanation, XAI, Actionable Recourse, Education  
+**Web**: [https://en.papernotes.org/AAAI2026/causal_inference/ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/](https://en.papernotes.org/AAAI2026/causal_inference/ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/)  
 
 ## TL;DR
 This paper proposes KTCF, a counterfactual explanation generation method for Knowledge Tracing (KT) that leverages inter-concept relationships to produce sparse and actionable counterfactuals, subsequently post-processed into sequentially ordered instructional recommendations. KTCF comprehensively outperforms baseline methods across validity, sparsity, and actionability metrics.

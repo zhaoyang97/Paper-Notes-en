@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13a29a6f911405fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangDAug: Langevin Data Augmentation for Multi-Source Domain Generalization in Medical Image Segmentation
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.19659](https://arxiv.org/abs/2505.19659)  
 **Code**: [https://github.com/backpropagator/LangDAug](https://github.com/backpropagator/LangDAug)  
 **Area**: Medical Imaging  
-**Keywords**: Data Augmentation, Domain Generalization, Langevin Dynamics, Energy-Based Models, Medical Image Segmentation
+**Keywords**: Data Augmentation, Domain Generalization, Langevin Dynamics, Energy-Based Models, Medical Image Segmentation  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/](https://en.papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/)  
 
 ## TL;DR
 LangDAug utilizes an energy-based model (EBM) trained via contrastive divergence to generate intermediate samples by traversing between source domains using Langevin dynamics, thereby achieving multi-source domain generalization for medical image segmentation, and theoretically proving its induced regularization effect while bounding the Rademacher complexity.

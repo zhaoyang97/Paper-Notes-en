@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 193a4b8700696899
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Transformer: Learning to Generate Updates for LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.27591](https://arxiv.org/abs/2605.27591)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: update vector, weak-to-strong distillation, Grad-Transformer, LoRA, differential privacy
+**Keywords**: update vector, weak-to-strong distillation, Grad-Transformer, LoRA, differential privacy  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/](https://en.papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/)  
 
 ## TL;DR
 This paper proposes Grad-Transformer, which "translates" the update vector obtained by a client fine-tuning a small model (TinyLM) on private data into an update vector for a target large language model (LLM) using an encoder-decoder Transformer. This achieves weak-to-strong knowledge distillation without touching private data. It achieves an average PGR of 91.88% across 6 reasoning/summarization datasets, a 55.89% improvement over the best baseline (58.94%), and demonstrates robustness to differential privacy perturbations.

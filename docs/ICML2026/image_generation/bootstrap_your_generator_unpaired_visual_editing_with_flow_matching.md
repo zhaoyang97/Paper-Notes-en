@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f4ce93fe3c74e212
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bootstrap Your Generator: Unpaired Visual Editing with Flow Matching
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: f4ce93fe3c74e212
 **Code**: https://research.nvidia.com/labs/par/byg/ (Project Page)  
 **Area**: Image Generation  
 **Keywords**: Unpaired training, flow matching, image editing, video editing, cycle consistency  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/](https://en.papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/)  
 
 ## TL;DR
 The authors propose Bootstrap Your Generator (ByG), an editing training framework for flow matching that does not require paired data. It extracts editing direction priors from a frozen base model, maintains source structure via cycle consistency, and bridges the training-inference gap using gradient routing. It outperforms supervised baselines trained on millions of paired samples in both image and video editing.

@@ -13,6 +13,9 @@ date: 2026-12-18
 content_hash: 1a10c8a6b09def34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-folding with a Soup of Representations
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 1a10c8a6b09def34
 **OpenReview**: [https://openreview.net/forum?id=Jn7WiQ9LtS](https://openreview.net/forum?id=Jn7WiQ9LtS)  
 **Code**: [https://github.com/hsjang0/soupfold](https://github.com/hsjang0/soupfold)  
 **Area**: Computational Biology  
-**Keywords**: Biomolecular Co-folding, Representation Ensembling, Pair Representations, Protein Complex Structure Prediction, Diffusion Models
+**Keywords**: Biomolecular Co-folding, Representation Ensembling, Pair Representations, Protein Complex Structure Prediction, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/](https://en.papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/)  
 
 ## TL;DR
 SOUPFOLD ensembles pair representations from multiple off-the-shelf co-folding models (AlphaFold3, Protenix, ESMFold2, and OpenDDE) in a shared anchor representation space via lightweight single-layer MLPs without retraining any base model, consistently outperforming standalone models and sample-level ensembling across antibody-antigen, protein-ligand, molecular glue, GPCR, and oligomer benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d02e00ae561623a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # RIDER: 3D RNA Inverse Design with Reinforcement Learning-Guided Diffusion
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.16548](https://arxiv.org/abs/2602.16548)  
 **Code**: —  
 **Area**: Biomolecular Design / Diffusion Models / Reinforcement Learning  
-**Keywords**: RNA Inverse Design, 3D Structural Similarity, Diffusion Models, Reinforcement Learning Fine-tuning, DDPO
+**Keywords**: RNA Inverse Design, 3D Structural Similarity, Diffusion Models, Reinforcement Learning Fine-tuning, DDPO  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/](https://en.papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/)  
 
 ## TL;DR
 

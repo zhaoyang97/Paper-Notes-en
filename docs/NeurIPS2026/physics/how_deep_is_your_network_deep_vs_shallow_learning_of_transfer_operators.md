@@ -13,12 +13,16 @@ tags:
   - "Spectral decomposition"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/) for clean math rendering, diagrams, and cross-venue search.
+
 # How deep is your network? Deep vs. shallow learning of transfer operators
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.19930](https://arxiv.org/abs/2509.19930)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Transfer operators, Koopman operator, Randomized neural networks, Variational principles, Spectral decomposition
+**Keywords**: Transfer operators, Koopman operator, Randomized neural networks, Variational principles, Spectral decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/](https://en.papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/)  
 
 ## TL;DR
 This paper introduces RaNNDy, a randomized neural network framework combined with variational principles for learning transfer operators in dynamical systems; by freezing random hidden layer weights and training only the output layer via closed-form generalized eigenvalue solutions, it achieves competitive accuracy with deep VAMPnets while speeding up training by two to three orders of magnitude.

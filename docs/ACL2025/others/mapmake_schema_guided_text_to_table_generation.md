@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d4f11dcccdc7b665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/mapmake_schema_guided_text_to_table_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/mapmake_schema_guided_text_to_table_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Map&Make: Schema Guided Text to Table Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23174](https://arxiv.org/abs/2505.23174)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Text-to-Table, Schema-Guided, Propositional Decomposition, Structured Summarization, Information Extraction
+**Keywords**: Text-to-Table, Schema-Guided, Propositional Decomposition, Structured Summarization, Information Extraction  
+**Web**: [https://en.papernotes.org/ACL2025/others/mapmake_schema_guided_text_to_table_generation/](https://en.papernotes.org/ACL2025/others/mapmake_schema_guided_text_to_table_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d8a3699e3540a02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Lossless Memory-efficient Training of Spiking Neural Networks via Gradient Checkpointing and Spike Compression
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nrBJ0Uvj7c](https://openreview.net/forum?id=nrBJ0Uvj7c)  
 **Code**: https://github.com/AllenYolk/snn-gradient-checkpointing  
 **Area**: Model Compression / Spiking Neural Networks / Efficient Training  
-**Keywords**: SNN, BPTT, Gradient Checkpointing, Lossless Spike Compression, Memory Optimization
+**Keywords**: SNN, BPTT, Gradient Checkpointing, Lossless Spike Compression, Memory Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/](https://en.papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/)  
 
 ## TL;DR
 Addressing the $O(LT)$ memory explosion issue in Spiking Neural Networks (SNNs) during direct training with BPTT, this work packages "layer-wise gradient checkpointing + lossless binary spike compression + multi-stage checkpoint adjustment" into an automatic optimization pass. It reduces peak memory to 0.12×–0.47× without accuracy loss and with less than 20% slowdown.

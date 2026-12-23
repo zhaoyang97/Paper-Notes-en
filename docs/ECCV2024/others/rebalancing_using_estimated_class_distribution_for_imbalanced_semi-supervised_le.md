@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 5663f3969543a94b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rebalancing Using Estimated Class Distribution for Imbalanced Semi-Supervised Learning under Class Distribution Mismatch
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Semi-supervised Learning  
-**Keywords**: Class Imbalance, Semi-Supervised Learning, Class Distribution Estimation, Distribution Mismatch, Feature Cluster Compression
+**Keywords**: Class Imbalance, Semi-Supervised Learning, Class Distribution Estimation, Distribution Mismatch, Feature Cluster Compression  
+**Web**: [https://en.papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/](https://en.papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4ba1ad8a1396e1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLM-Loc: Localization in Point Cloud Maps via Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.09826](https://arxiv.org/abs/2603.09826)  
 **Code**: Yes (see paper repository)  
 **Area**: Multimodal VLM  
-**Keywords**: Text-to-point cloud localization, BEV, Scene graph, VLM spatial reasoning, Autonomous driving
+**Keywords**: Text-to-point cloud localization, BEV, Scene graph, VLM spatial reasoning, Autonomous driving  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/)  
 
 ## TL;DR
 The VLM-Loc framework is proposed, which converts 3D point cloud maps into BEV images and scene graphs for structured spatial reasoning by VLMs. Combined with a Partial Node Assignment (PNA) mechanism for fine-grained text-to-point cloud alignment, it significantly outperforms previous SOTA on the self-built CityLoc benchmark with a 14.20% improvement in Recall@5m.

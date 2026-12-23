@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7bd9417192c2cb0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/dont_show_pixels_show_cues_unlocking_visual_tool_reasoning_in_language_models_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/dont_show_pixels_show_cues_unlocking_visual_tool_reasoning_in_language_models_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Show Pixels, Show Cues: Unlocking Visual Tool Reasoning in Language Models via Perception Programs
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7bd9417192c2cb0a
 **Code**: https://github.com/AISmartPerception/perception-programs  
 **Area**: Multimodal VLM  
 **Keywords**: Visual Tool Reasoning, Perception Program, Training-free, Multimodal LLM, Representation Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/dont_show_pixels_show_cues_unlocking_visual_tool_reasoning_in_language_models_vi/](https://en.papernotes.org/CVPR2026/vlm_reasoning/dont_show_pixels_show_cues_unlocking_visual_tool_reasoning_in_language_models_vi/)  
 
 ## TL;DR
 When connecting MLLMs to visual tools like depth, optical flow, or matching, the bottleneck is not the number of tool calls or model size, but "how the tool output is fed." This paper proposes Perception Program (P2), which **rewrites raw dense pixel-level tool outputs into compact, structured, language-native symbolic summaries**. It can be inserted into any MLLM without training or architectural changes. It achieves an average improvement of 19.66% across six BLINK perception tasks, with multi-view reasoning in GPT-5 Mini soaring from 41.35% to 86.47%.

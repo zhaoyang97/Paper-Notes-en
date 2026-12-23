@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4c445473cfc161a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # QWHA: Quantization-Aware Walsh-Hadamard Adaptation for Parameter-Efficient Fine-Tuning on Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QMN4ERDdp4](https://openreview.net/forum?id=QMN4ERDdp4)  
 **Code**: https://github.com/vantaa89/qwha  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Quantization-Aware PEFT, Walsh-Hadamard Transform, Sparse Adapter, Quantization Error Compensation, Parameter Initialization
+**Keywords**: Quantization-Aware PEFT, Walsh-Hadamard Transform, Sparse Adapter, Quantization Error Compensation, Parameter Initialization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/](https://en.papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/)  
 
 ## TL;DR
 QWHA utilizes the Walsh-Hadamard Transform (WHT) as the transform kernel for adapters, combined with a quantization-aware initialization scheme featuring "per-channel budget allocation + maximum magnitude selection + numerical refinement." This allows Fourier-like sparse adapters to be effectively applied to low-bit quantization scenarios for the first time, achieving stable accuracy superior to LoRA-based and other FT adapters at 2~4 bits, with training speeds several times faster than existing FT adapters.

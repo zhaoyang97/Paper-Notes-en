@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d15de1f0b2121fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/tinyfusion_diffusion_transformers_learned_shallow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/tinyfusion_diffusion_transformers_learned_shallow/) for clean math rendering, diagrams, and cross-venue search.
+
 # TinyFusion: Diffusion Transformers Learned Shallow
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01199](https://arxiv.org/abs/2412.01199)  
 **Code**: [GitHub](https://github.com/VainF/TinyFusion)  
 **Area**: Image Generation/Model Compression  
-**Keywords**: Diffusion Transformers, Depth Pruning, Learnable Compression, Recoverability, Gumbel-Softmax
+**Keywords**: Diffusion Transformers, Depth Pruning, Learnable Compression, Recoverability, Gumbel-Softmax  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/tinyfusion_diffusion_transformers_learned_shallow/](https://en.papernotes.org/CVPR2025/image_generation/tinyfusion_diffusion_transformers_learned_shallow/)  
 
 ## TL;DR
 

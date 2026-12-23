@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0ac86600ee676c01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/open_vision_reasoner_transferring_linguistic_cognitive_behavior_for_visual_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/open_vision_reasoner_transferring_linguistic_cognitive_behavior_for_visual_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open Vision Reasoner: Transferring Linguistic Cognitive Behavior for Visual Reasoning
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2507.05255](https://arxiv.org/abs/2507.05255)  
 **Code**: Open-sourced (model, data, and training dynamics)  
 **Area**: Reinforcement Learning  
-**Keywords**: Multimodal reasoning, cognitive behavior transfer, reinforcement learning, visual reasoning, cold-start fine-tuning
+**Keywords**: Multimodal reasoning, cognitive behavior transfer, reinforcement learning, visual reasoning, cold-start fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/open_vision_reasoner_transferring_linguistic_cognitive_behavior_for_visual_reaso/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/open_vision_reasoner_transferring_linguistic_cognitive_behavior_for_visual_reaso/)  
 
 ## TL;DR
 

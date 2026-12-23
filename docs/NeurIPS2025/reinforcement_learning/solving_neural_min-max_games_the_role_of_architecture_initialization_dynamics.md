@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dceb0dd670967f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/solving_neural_min-max_games_the_role_of_architecture_initialization_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/solving_neural_min-max_games_the_role_of_architecture_initialization_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Neural Min-Max Games: The Role of Architecture, Initialization & Dynamics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00389](https://arxiv.org/abs/2512.00389)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Neural network games, min-max optimization, overparameterization, hidden convexity, AltGDA
+**Keywords**: Neural network games, min-max optimization, overparameterization, hidden convexity, AltGDA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/solving_neural_min-max_games_the_role_of_architecture_initialization_dynamics/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/solving_neural_min-max_games_the_role_of_architecture_initialization_dynamics/)  
 
 ## TL;DR
 

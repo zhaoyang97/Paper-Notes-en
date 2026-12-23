@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 473dc786ed0900fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Team Anotheroption at SemEval-2025 Task 8: Bridging the Gap Between Open-Source and Proprietary LLMs in Table QA
 
 **Conference**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2506.09657](https://arxiv.org/abs/2506.09657)  
 **Code**: [GitHub](https://github.com/Nickolas-option/QA_on_Tabular_Data_SemEval2025_Task8)  
 **Area**: LLM / NLP  
-**Keywords**: Table QA, Text-to-SQL, Multi-model orchestration, RAG, Open-source LLM
+**Keywords**: Table QA, Text-to-SQL, Multi-model orchestration, RAG, Open-source LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/](https://en.papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/)  
 
 ## TL;DR
 

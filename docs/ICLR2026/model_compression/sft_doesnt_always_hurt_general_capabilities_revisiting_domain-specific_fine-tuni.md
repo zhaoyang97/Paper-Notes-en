@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 970ad44393496f5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/) for clean math rendering, diagrams, and cross-venue search.
+
 # SFT Doesn't Always Hurt General Capabilities: Revisiting Domain-Specific Fine-Tuning in LLMs
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.20758](https://arxiv.org/abs/2509.20758)  
 **Code**: Not open-sourced  
 **Area**: Model Compression  
-**Keywords**: SFT, domain fine-tuning, general capability degradation, learning rate, token-adaptive reweighting, continual learning, LLM
+**Keywords**: SFT, domain fine-tuning, general capability degradation, learning rate, token-adaptive reweighting, continual learning, LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/](https://en.papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/)  
 
 ## TL;DR
 

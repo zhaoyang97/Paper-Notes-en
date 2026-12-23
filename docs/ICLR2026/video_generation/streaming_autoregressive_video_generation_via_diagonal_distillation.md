@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8a91f66cc6ce6610
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/streaming_autoregressive_video_generation_via_diagonal_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/streaming_autoregressive_video_generation_via_diagonal_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Autoregressive Video Generation via Diagonal Distillation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.09488](https://arxiv.org/abs/2603.09488)  
 **Code**: [Project Page](https://SphereLab.ai/diagdistill)  
 **Area**: Video Generation  
-**Keywords**: Video Generation, Autoregressive Generation, Distillation, Streaming Generation, Real-time Video
+**Keywords**: Video Generation, Autoregressive Generation, Distillation, Streaming Generation, Real-time Video  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/streaming_autoregressive_video_generation_via_diagonal_distillation/](https://en.papernotes.org/ICLR2026/video_generation/streaming_autoregressive_video_generation_via_diagonal_distillation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7a9f966f4556de6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/leapalign_post_training_flow_matching_models_at_any_generation_step/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/leapalign_post_training_flow_matching_models_at_any_generation_step/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeapAlign: Post-Training Flow Matching Models at Any Generation Step by Building Two-Step Trajectories
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.15311](https://arxiv.org/abs/2604.15311)  
 **Code**: [rockeycoss.github.io/leapalign/](https://rockeycoss.github.io/leapalign/)  
 **Area**: Image Generation  
-**Keywords**: flow matching, post-training, reward alignment, human preference, diffusion model
+**Keywords**: flow matching, post-training, reward alignment, human preference, diffusion model  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/leapalign_post_training_flow_matching_models_at_any_generation_step/](https://en.papernotes.org/CVPR2026/image_generation/leapalign_post_training_flow_matching_models_at_any_generation_step/)  
 
 ## TL;DR
 

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: ea087f97cf3cc82e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/sequential_keypoint_density_estimator_an_overlooked_baseline_of_skeleton-based_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/sequential_keypoint_density_estimator_an_overlooked_baseline_of_skeleton-based_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Keypoint Density Estimator: An Overlooked Baseline of Skeleton-Based Video Anomaly Detection
 
 - **Conference**: ICCV 2025
@@ -16,6 +19,7 @@ content_hash: ea087f97cf3cc82e
 - **Code**: https://github.com/adelic99/seeker
 - **Area**: Human Understanding
 - **Keywords**: Video Anomaly Detection, Skeleton Sequences, Autoregressive Density Estimation, Keypoint-Level, Gaussian Distribution
+- **Web**: [https://en.papernotes.org/ICCV2025/human_understanding/sequential_keypoint_density_estimator_an_overlooked_baseline_of_skeleton-based_v/](https://en.papernotes.org/ICCV2025/human_understanding/sequential_keypoint_density_estimator_an_overlooked_baseline_of_skeleton-based_v/)
 
 ## TL;DR
 

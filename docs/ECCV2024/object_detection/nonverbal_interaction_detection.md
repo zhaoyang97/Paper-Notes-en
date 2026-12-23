@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99d2eeb85c358fb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonverbal Interaction Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08133](https://arxiv.org/abs/2407.08133)  
 **Code**: [Available](https://github.com/weijianan1/NVI)  
 **Area**: Object Detection / Social Signal Processing  
-**Keywords**: Nonverbal Interaction, Hypergraph Learning, Social Intelligence, Human Detection, High-Order Relation Modeling
+**Keywords**: Nonverbal Interaction, Hypergraph Learning, Social Intelligence, Human Detection, High-Order Relation Modeling  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/](https://en.papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/)  
 
 ## TL;DR
 

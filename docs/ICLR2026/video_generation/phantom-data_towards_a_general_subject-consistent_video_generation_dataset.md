@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e326fe9ba81839da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phantom-Data: Towards a General Subject-Consistent Video Generation Dataset
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: e326fe9ba81839da
 **Project Page**: [https://phantom-video.github.io/Phantom-Data/](https://phantom-video.github.io/Phantom-Data/)  
 **Code**: See project page  
 **Area**: Video Generation / Subject Consistency / Datasets  
-**Keywords**: Subject-consistent video generation, cross-pair data, copy-paste, identity consistency, data pipeline
+**Keywords**: Subject-consistent video generation, cross-pair data, copy-paste, identity consistency, data pipeline  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/](https://en.papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/)  
 
 ## TL;DR
 Addressing the prevalent "copy-paste" issue in subject-to-video (S2V) generation, this paper constructs Phantom-Data, the first general cross-pair subject-consistent dataset. It contains approximately 1 million identity-consistent pairs. Through a three-stage pipeline (S2V Detection → Contextually Diverse Retrieval → Prior-Based Identity Verification), the method finds reference images in different scenarios for each subject from 53 million videos and 3 billion images, significantly improving text-following capabilities and image quality while maintaining identity consistency.

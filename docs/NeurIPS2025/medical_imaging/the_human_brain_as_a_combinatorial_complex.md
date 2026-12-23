@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3b358f95b481dfa9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/the_human_brain_as_a_combinatorial_complex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/the_human_brain_as_a_combinatorial_complex/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Human Brain as a Combinatorial Complex
 
 **Conference**: NeurIPS 2025 (Workshop: NeurReps)
 **arXiv**: [2511.20692](https://arxiv.org/abs/2511.20692)  
 **Code**: [TopoBrainX](https://github.com/)  
 **Area**: Topological Deep Learning / Brain Network Analysis / Medical Imaging
-**Keywords**: Combinatorial Complexes, Higher-Order Networks, Information Theory, S-Information, O-Information, fMRI
+**Keywords**: Combinatorial Complexes, Higher-Order Networks, Information Theory, S-Information, O-Information, fMRI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/the_human_brain_as_a_combinatorial_complex/](https://en.papernotes.org/NeurIPS2025/medical_imaging/the_human_brain_as_a_combinatorial_complex/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fd0798ef134033d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dr. Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.19399](https://arxiv.org/abs/2511.19399)  
 **Code**: Available  
 **Area**: Reinforcement Learning / LLM Agent / Deep Research  
-**Keywords**: Evolving rubrics, deep research agent, long-form response, verifiable citations, RLVR extension
+**Keywords**: Evolving rubrics, deep research agent, long-form response, verifiable citations, RLVR extension  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/](https://en.papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/)  
 
 ## TL;DR
 Dr. Tulu proposes RLER (Reinforcement Learning with Evolving Rubrics), allowing evaluation rubrics to co-evolve with the policy during training. This extends RLVR from short-form QA to long-form deep research tasks with citations. Ultimately, DR Tulu-8B, trained from Qwen3-8B, outperforms Tongyi DR-30B by an average of 15.6 points across four long-form deep research benchmarks and reaches competitive performance with OpenAI Deep Research at a 1000x lower cost.

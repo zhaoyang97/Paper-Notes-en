@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3721e1471c0fd79e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rhetorical Questions in LLM Representations: A Linear Probing Study
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14128](https://arxiv.org/abs/2604.14128)  
 **Code**: [GitHub](https://github.com/ruyi101/rq-representation-probing)  
 **Area**: Interpretability  
-**Keywords**: Rhetorical questions, linear probing, LLM representations, cross-dataset transfer, rhetorical analysis
+**Keywords**: Rhetorical questions, linear probing, LLM representations, cross-dataset transfer, rhetorical analysis  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/](https://en.papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/)  
 
 ## TL;DR
 Through linear probing analysis of how LLMs internally represent rhetorical questions, it is discovered that rhetorical questions are linearly separable in the representation space and transferable across datasets. However, the probe directions learned from different datasets are inconsistent—rhetorical questions are encoded by multiple heterogeneous linear directions rather than a single unified dimension.

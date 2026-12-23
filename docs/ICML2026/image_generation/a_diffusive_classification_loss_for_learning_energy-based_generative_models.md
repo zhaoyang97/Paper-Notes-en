@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5ee365ef1e3effb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/a_diffusive_classification_loss_for_learning_energy-based_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/a_diffusive_classification_loss_for_learning_energy-based_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Diffusive Classification Loss for Learning Energy-based Generative Models
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 5ee365ef1e3effb0
 **Code**: https://github.com/h2o64/diffclf  
 **Area**: Image Generation / Diffusion Models / Energy-based Models  
 **Keywords**: Diffusive classification loss, energy-based models, denoising score matching, mode blindness, Boltzmann Generator  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/a_diffusive_classification_loss_for_learning_energy-based_generative_models/](https://en.papernotes.org/ICML2026/image_generation/a_diffusive_classification_loss_for_learning_energy-based_generative_models/)  
 
 ## TL;DR
 This paper proposes DiffCLF, which reformulates energy estimation across temporal noise levels as a classification problem. By training jointly with DSM, it learns more reliable energy functions without requiring expensive maximum likelihood sampling, specifically alleviating the "mode blindness" of score matching regarding multi-modal weights.

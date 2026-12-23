@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fe39999fd643f123
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/digital_gatekeepers_googles_role_in_curating_hashtags_and_subreddits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/digital_gatekeepers_googles_role_in_curating_hashtags_and_subreddits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Digital Gatekeepers: Google's Role in Curating Hashtags and Subreddits
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.14370](https://arxiv.org/abs/2506.14370)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Search Engine Bias, Content Moderation, Information Gatekeeping, Social Media Visibility, Algorithmic Curation
+**Keywords**: Search Engine Bias, Content Moderation, Information Gatekeeping, Social Media Visibility, Algorithmic Curation  
+**Web**: [https://en.papernotes.org/ACL2025/others/digital_gatekeepers_googles_role_in_curating_hashtags_and_subreddits/](https://en.papernotes.org/ACL2025/others/digital_gatekeepers_googles_role_in_curating_hashtags_and_subreddits/)  
 
 ## TL;DR
 

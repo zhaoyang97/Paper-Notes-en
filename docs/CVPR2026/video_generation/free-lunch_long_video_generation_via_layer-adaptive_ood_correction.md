@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa94226b0dd76db8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free-Lunch Long Video Generation via Layer-Adaptive O.O.D Correction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25209](https://arxiv.org/abs/2603.25209)  
 **Code**: [https://github.com/Westlake-AGI-Lab/FreeLOC](https://github.com/Westlake-AGI-Lab/FreeLOC)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Long Video Generation, Training-free, Positional Encoding Extrapolation, Sparse Attention, Layer-adaptive
+**Keywords**: Long Video Generation, Training-free, Positional Encoding Extrapolation, Sparse Attention, Layer-adaptive  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/](https://en.papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/)  
 
 ## TL;DR
 FreeLOC introduces a training-free, layer-adaptive framework that identifies the varying sensitivities of different layers in Video DiTs to "frame-level relative position OOD" and "context length OOD." By selectively applying Multi-granularity Positional Recoding (VRPR) and Tiered Sparse Attention (TSA) to sensitive layers, it achieves SOTA long video generation quality without additional training costs.

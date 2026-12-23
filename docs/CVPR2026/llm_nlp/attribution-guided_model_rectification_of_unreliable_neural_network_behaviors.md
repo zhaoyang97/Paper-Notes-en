@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15d0b7d16c8a15c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attribution-Guided Model Rectification of Unreliable Neural Network Behaviors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.15656](https://arxiv.org/abs/2603.15656)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: rank-one model editing, attribution analysis, backdoor defense, spurious correlation, model rectification
+**Keywords**: rank-one model editing, attribution analysis, backdoor defense, spurious correlation, model rectification  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/](https://en.papernotes.org/CVPR2026/llm_nlp/attribution-guided_model_rectification_of_unreliable_neural_network_behaviors/)  
 
 ## TL;DR
 This paper proposes an attribution-guided dynamic model rectification framework that repositions rank-one model editing from domain adaptation to behavior rectification. By quantifying layer editability via Integrated Gradients to automatically locate suspect layers, it repairs three types of unreliable behaviors—backdoor attacks, spurious correlations, and feature leakage—using only a single clean sample.

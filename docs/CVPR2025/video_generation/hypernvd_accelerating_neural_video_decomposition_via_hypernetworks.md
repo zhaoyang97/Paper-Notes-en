@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2f8de99e928ba215
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/hypernvd_accelerating_neural_video_decomposition_via_hypernetworks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/hypernvd_accelerating_neural_video_decomposition_via_hypernetworks/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperNVD: Accelerating Neural Video Decomposition via Hypernetworks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17276](https://arxiv.org/abs/2503.17276)  
 **Code**: [https://hypernvd.github.io/](https://hypernvd.github.io/)  
 **Area**: Video Understanding/Video Editing  
-**Keywords**: Video Decomposition, Hypernetworks, Implicit Neural Representations, Meta-Learning, Video Editing, Layered Decomposition
+**Keywords**: Video Decomposition, Hypernetworks, Implicit Neural Representations, Meta-Learning, Video Editing, Layered Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/hypernvd_accelerating_neural_video_decomposition_via_hypernetworks/](https://en.papernotes.org/CVPR2025/video_generation/hypernvd_accelerating_neural_video_decomposition_via_hypernetworks/)  
 
 ## TL;DR
 

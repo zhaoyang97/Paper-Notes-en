@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: b607a59c104ee2e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FARI: Robust One-Step Inversion for Watermarking in Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: b607a59c104ee2e2
 **Code**: Available in supplementary materials (Reproducibility Statement promises open source)  
 **Area**: Image Generation / Diffusion Model Watermarking  
 **Keywords**: Diffusion model watermarking, DDIM inversion, one-step inversion, trajectory distillation, adversarial training, LoRA, robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/)  
 
 ## TL;DR
 FARI identifies a geometric asymmetry where the "curvature of the inversion trajectory is significantly lower than that of the generation trajectory." Based on this, it distills multi-step DDIM inversion into a single step and employs lightweight adversarial LoRA fine-tuning to specifically enhance watermark extraction robustness. With just 20 minutes of fine-tuning on a single A6000, one-step inversion surpasses 50-step DDIM in watermark verification robustness.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18e0138f4c04a61c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSSD: Simply-Scalable Speculative Decoding
 
 **Conference**: ACL2026  
 **arXiv**: [2411.05894](https://arxiv.org/abs/2411.05894)  
 **Code**: [GitHub](https://github.com/huawei-csl/sssd_speculator)  
 **Area**: Model Compression  
-**Keywords**: Speculative Decoding, LLM Inference Acceleration, n-gram matching, training-free, hardware-aware
+**Keywords**: Speculative Decoding, LLM Inference Acceleration, n-gram matching, training-free, hardware-aware  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/](https://en.papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/)  
 
 ## TL;DR
 

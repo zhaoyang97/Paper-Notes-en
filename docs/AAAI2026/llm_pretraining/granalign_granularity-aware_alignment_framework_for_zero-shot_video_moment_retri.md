@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01655ad3d72981c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_pretraining/granalign_granularity-aware_alignment_framework_for_zero-shot_video_moment_retri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_pretraining/granalign_granularity-aware_alignment_framework_for_zero-shot_video_moment_retri/) for clean math rendering, diagrams, and cross-venue search.
+
 # GranAlign: Granularity-Aware Alignment Framework for Zero-Shot Video Moment Retrieval
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.00584](https://arxiv.org/abs/2601.00584)  
 **Code**: N/A  
 **Area**: LLM Evaluation
-**Keywords**: zero-shot video moment retrieval, semantic granularity alignment, query rewriting, LLM, vision-language models
+**Keywords**: zero-shot video moment retrieval, semantic granularity alignment, query rewriting, LLM, vision-language models  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_pretraining/granalign_granularity-aware_alignment_framework_for_zero-shot_video_moment_retri/](https://en.papernotes.org/AAAI2026/llm_pretraining/granalign_granularity-aware_alignment_framework_for_zero-shot_video_moment_retri/)  
 
 ## TL;DR
 

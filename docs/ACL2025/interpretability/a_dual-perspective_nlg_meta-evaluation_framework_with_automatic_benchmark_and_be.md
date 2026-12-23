@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 62655dffdd0b864f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Dual-Perspective NLG Meta-Evaluation Framework with Automatic Benchmark and Better Interpretability
+
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be/](https://en.papernotes.org/ACL2025/interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be/)  
 
 | Conference | arXiv | Code | Area | Keywords |
 |------|-------|------|------|--------|

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b0f187bb10bc806
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Real-world Text Image Forgery Localization: Structured and Interpretable Data Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.12658](https://arxiv.org/abs/2511.12658)  
 **Code**: [Project Page](https://github.com/)（The paper mentions a Project Page for dataset release）  
 **Area**: Interpretability
-**Keywords**: Text image forgery, synthetic data, invisible distribution modeling, Fourier series, forgery parameters
+**Keywords**: Text image forgery, synthetic data, invisible distribution modeling, Fourier series, forgery parameters  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/](https://en.papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/)  
 
 ## TL;DR
 

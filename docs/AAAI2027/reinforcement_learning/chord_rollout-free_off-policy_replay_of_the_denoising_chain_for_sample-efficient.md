@@ -12,12 +12,16 @@ tags:
 content_hash: b9d246b10902a6c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/chord_rollout-free_off-policy_replay_of_the_denoising_chain_for_sample-efficient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/chord_rollout-free_off-policy_replay_of_the_denoising_chain_for_sample-efficient/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.02746](https://arxiv.org/abs/2612.02746)  
 **Area**: Reinforcement Learning  
 **Keywords**: diffusion policies, off-policy replay, proximal policy optimization, sample efficiency  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/chord_rollout-free_off-policy_replay_of_the_denoising_chain_for_sample-efficient/](https://en.papernotes.org/AAAI2027/reinforcement_learning/chord_rollout-free_off-policy_replay_of_the_denoising_chain_for_sample-efficient/)  
 
 ## TL;DR
 

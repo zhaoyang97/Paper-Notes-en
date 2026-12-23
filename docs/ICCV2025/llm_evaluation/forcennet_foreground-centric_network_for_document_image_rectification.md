@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8089a920a597963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForCenNet: Foreground-Centric Network for Document Image Rectification
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19804](https://arxiv.org/abs/2507.19804)  
 **Code**: [https://github.com/caipeng328/ForCenNet](https://github.com/caipeng328/ForCenNet)  
 **Area**: Document Analysis / Image Rectification
-**Keywords**: document image rectification, foreground guidance, curvature consistency loss, mask guidance, deformation field prediction
+**Keywords**: document image rectification, foreground guidance, curvature consistency loss, mask guidance, deformation field prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/](https://en.papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/)  
 
 ## TL;DR
 

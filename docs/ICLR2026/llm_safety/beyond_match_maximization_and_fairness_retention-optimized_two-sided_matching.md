@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8aa7de25ea571df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/beyond_match_maximization_and_fairness_retention-optimized_two-sided_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/beyond_match_maximization_and_fairness_retention-optimized_two-sided_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Match Maximization and Fairness: Retention-Optimized Two-Sided Matching
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.15752](https://arxiv.org/abs/2602.15752)  
 **Code**: [GitHub](https://github.com/kishi6/ICLR2026_MRet)  
 **Area**: Safety  
-**Keywords**: Two-sided matching, user retention, learning to rank, online dating platforms, retention optimization
+**Keywords**: Two-sided matching, user retention, learning to rank, online dating platforms, retention optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/beyond_match_maximization_and_fairness_retention-optimized_two-sided_matching/](https://en.papernotes.org/ICLR2026/llm_safety/beyond_match_maximization_and_fairness_retention-optimized_two-sided_matching/)  
 
 ## TL;DR
 

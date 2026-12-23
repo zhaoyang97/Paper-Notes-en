@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c08b57a82bf7a26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the GAP! The Challenges of Scale in Pixel-based Deep Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17749](https://arxiv.org/abs/2505.17749)  
 **Code**: [Dopamine](https://github.com/google/dopamine)  
 **Area**: Reinforcement Learning
-**Keywords**: Deep Reinforcement Learning, Network Scaling, Global Average Pooling, Bottleneck Layer, Atari
+**Keywords**: Deep Reinforcement Learning, Network Scaling, Global Average Pooling, Bottleneck Layer, Atari  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/)  
 
 ## TL;DR
 

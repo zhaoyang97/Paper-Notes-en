@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02032641378a174b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # PyraTok: Language-Aligned Pyramidal Tokenizer for Video Understanding and Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Susladkar_PyraTok_Language-Aligned_Pyramidal_Tokenizer_for_Video_Understanding_and_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Project page https://plan-lab.github.io/pyratok )  
 **Area**: Video Understanding / Video Generation / Discrete Video VAE  
-**Keywords**: Video Tokenizer, Pyramidal Quantization, Language Alignment, Discrete VAE, Zero-Shot Video Understanding
+**Keywords**: Video Tokenizer, Pyramidal Quantization, Language Alignment, Discrete VAE, Zero-Shot Video Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/](https://en.papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/)  
 
 ## TL;DR
 PyraTok is a language-aligned, pyramidal video tokenizer. It performs layered pyramidal quantization (LaPQ) across multiple encoder depths of a frozen video VAE, combined with a shared large-vocabulary binary codebook and "local cross-attention + global autoregressive" dual-semantic alignment. This approach not only achieves SOTA reconstruction quality but also sets new records for the same set of discrete tokens in zero-shot video segmentation, temporal action localization, and video understanding/classification.

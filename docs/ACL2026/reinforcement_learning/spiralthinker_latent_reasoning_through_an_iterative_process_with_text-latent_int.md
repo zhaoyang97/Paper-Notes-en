@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69430711dfb015a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/spiralthinker_latent_reasoning_through_an_iterative_process_with_text-latent_int/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/spiralthinker_latent_reasoning_through_an_iterative_process_with_text-latent_int/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpiralThinker: Latent Reasoning through an Iterative Process with Text-Latent Interleaving
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2511.08983](https://arxiv.org/abs/2511.08983)  
 **Code**: [GitHub](https://github.com/shengminp/SpiralThinker)  
 **Area**: Reinforcement Learning  
-**Keywords**: Latent Reasoning, Iterative Refinement, Text-Latent Interleaving, Progressive Alignment, Implicit Chain-of-Thought
+**Keywords**: Latent Reasoning, Iterative Refinement, Text-Latent Interleaving, Progressive Alignment, Implicit Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/spiralthinker_latent_reasoning_through_an_iterative_process_with_text-latent_int/](https://en.papernotes.org/ACL2026/reinforcement_learning/spiralthinker_latent_reasoning_through_an_iterative_process_with_text-latent_int/)  
 
 ## TL;DR
 

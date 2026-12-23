@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c182cb3dce9c62e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/cot-fm_cluster-wise_optimal_transport_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/cot-fm_cluster-wise_optimal_transport_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # COT-FM: Cluster-wise Optimal Transport Flow Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.13395](https://arxiv.org/abs/2603.13395)  
 **Code**: [Project Page](https://embodiedai-ntu.github.io/cotfm)  
 **Area**: Generative Models / Flow Matching  
-**Keywords**: Flow Matching, Optimal Transport, Clustering, Vector Field Straightening, Accelerated Sampling
+**Keywords**: Flow Matching, Optimal Transport, Clustering, Vector Field Straightening, Accelerated Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/cot-fm_cluster-wise_optimal_transport_flow_matching/](https://en.papernotes.org/CVPR2026/vlm_reasoning/cot-fm_cluster-wise_optimal_transport_flow_matching/)  
 
 ## TL;DR
 

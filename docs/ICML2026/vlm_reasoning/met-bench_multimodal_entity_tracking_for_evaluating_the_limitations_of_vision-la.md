@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 420e00753f93f032
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/) for clean math rendering, diagrams, and cross-venue search.
+
 # MET-Bench: Multimodal Entity Tracking for Evaluating the Limitations of Vision-Language and Reasoning Models
 
 **Conference**: ICML2026  
 **arXiv**: [2502.10886](https://arxiv.org/abs/2502.10886)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Multimodal VLM  
-**Keywords**: Entity State Tracking, Vision-Language Models, Multimodal Reasoning, Reinforcement Learning, GRPO
+**Keywords**: Entity State Tracking, Vision-Language Models, Multimodal Reasoning, Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/](https://en.papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/)  
 
 ## TL;DR
 This paper proposes MET-Bench, a multimodal entity tracking benchmark across three domains (Chess, Shell Game, and Minecraft). It requires vision-language models to track entity state changes from sequences of actions presented in either text or image format. Findings show that "image-based actions" are significantly more difficult than "text-based actions," and this gap originates from visual reasoning rather than perception. While GRPO reinforcement learning yields substantial improvements within a single modality, it fails to transfer across modalities.

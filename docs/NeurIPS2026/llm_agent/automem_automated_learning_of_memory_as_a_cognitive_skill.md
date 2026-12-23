@@ -16,6 +16,9 @@ tags:
 - long-horizon decision-making agents
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoMem: Automated Learning of Memory as a Cognitive Skill
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gOtWoYZuUo](https://openreview.net/forum?id=gOtWoYZuUo)  
 **Code**: [https://github.com/autoLearnMem/AutoMem](https://github.com/autoLearnMem/AutoMem)  
 **Area**: LLM Agent  
-**Keywords**: metamemory, file-system external memory, agent scaffold optimization, memory specialist, long-horizon decision-making agents
+**Keywords**: metamemory, file-system external memory, agent scaffold optimization, memory specialist, long-horizon decision-making agents  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/](https://en.papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/)  
 
 ## TL;DR
 AutoMem reframes memory management as an agent's self-directed cognitive skill over file-system primitives, employing two automated meta-LLM outer loops to optimize memory scaffold architecture and fine-tune a dedicated memory specialist, delivering a 2x to 4x performance boost on long-horizon games without altering the underlying world-action model weights.

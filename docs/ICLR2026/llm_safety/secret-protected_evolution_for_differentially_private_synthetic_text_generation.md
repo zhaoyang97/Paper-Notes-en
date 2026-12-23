@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 076ade6690a39f43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Secret-Protected Evolution for Differentially Private Synthetic Text Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1vacZJxi56](https://openreview.net/forum?id=1vacZJxi56)  
 **Code**: None  
 **Area**: LLM Security / Differential Privacy / Synthetic Data Generation  
-**Keywords**: Differential Privacy, Synthetic Text, Secret Protection, Private Evolution, GDP Relaxation
+**Keywords**: Differential Privacy, Synthetic Text, Secret Protection, Private Evolution, GDP Relaxation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/](https://en.papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/)  
 
 ## TL;DR
 To address the utility loss and computational waste caused by Differential Privacy (DP) synthetic text generation "treating non-sensitive content the same as sensitive content by adding uniform noise," this paper proposes **SecPE (Secret-Protected Evolution)**. It shifts the protection target from "membership" to "predefined secrets," utilizes single-point relaxation of Gaussian DP (GDP) to reduce noise, and employs "secret clustering + representative center voting" to reduce the similarity computation complexity of Private Evolution from $O(MN_{\text{syn}})$ to $O(KN_{\text{syn}})$. SecPE achieves lower FID, higher downstream accuracy, and approximately 10,000× voting speedup across OpenReview, PubMed, and Yelp datasets.

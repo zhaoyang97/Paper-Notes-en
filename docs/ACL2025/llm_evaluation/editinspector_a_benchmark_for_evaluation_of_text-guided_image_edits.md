@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4042e894299c71bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/editinspector_a_benchmark_for_evaluation_of_text-guided_image_edits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/editinspector_a_benchmark_for_evaluation_of_text-guided_image_edits/) for clean math rendering, diagrams, and cross-venue search.
+
 # EditInspector: A Benchmark for Evaluation of Text-Guided Image Edits
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.09988](https://arxiv.org/abs/2506.09988)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Text-guided image editing, editing quality evaluation, benchmark, artifact detection, difference description generation
+**Keywords**: Text-guided image editing, editing quality evaluation, benchmark, artifact detection, difference description generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/editinspector_a_benchmark_for_evaluation_of_text-guided_image_edits/](https://en.papernotes.org/ACL2025/llm_evaluation/editinspector_a_benchmark_for_evaluation_of_text-guided_image_edits/)  
 
 ## TL;DR
 

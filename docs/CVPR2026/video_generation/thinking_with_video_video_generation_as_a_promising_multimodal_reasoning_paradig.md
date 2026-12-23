@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ea72f9d44634016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/thinking_with_video_video_generation_as_a_promising_multimodal_reasoning_paradig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/thinking_with_video_video_generation_as_a_promising_multimodal_reasoning_paradig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tong_Thinking_with_Video_Video_Generation_as_a_Promising_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://github.com/tongjingqi/Thinking-with-Video  
 **Area**: Video Generation / Multimodal Reasoning  
-**Keywords**: Video Generation Reasoning, Sora-2, Multimodal Unification, VideoThinkBench, Test-Time Scaling
+**Keywords**: Video Generation Reasoning, Sora-2, Multimodal Unification, VideoThinkBench, Test-Time Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/thinking_with_video_video_generation_as_a_promising_multimodal_reasoning_paradig/](https://en.papernotes.org/CVPR2026/video_generation/thinking_with_video_video_generation_as_a_promising_multimodal_reasoning_paradig/)  
 
 ## TL;DR
 This paper introduces "Thinking with Video," a new multimodal reasoning paradigm where video generation models like Sora-2 are utilized to depict the reasoning process within video frames. The authors construct VideoThinkBench, a five-level capability hierarchy covering "Geometric Intuition → Visual Induction → Abstract Rules → Spatial Planning → Language Reasoning." Evaluation reveals that Sora-2 outperforms GPT-5 by ~10% in "eyeballing" geometry puzzles and achieves 92% accuracy in MATH via audio output, demonstrating that video generation models can serve as unified reasoning vehicles for understanding and generation.

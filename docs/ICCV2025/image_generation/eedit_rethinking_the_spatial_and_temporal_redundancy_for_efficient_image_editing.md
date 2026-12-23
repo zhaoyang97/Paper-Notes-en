@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: ca256e76539c0df0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # EEdit: Rethinking the Spatial and Temporal Redundancy for Efficient Image Editing
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: ca256e76539c0df0
 - **Code**: [yuriYanZeXuan/EEdit](https://github.com/yuriYanZeXuan/EEdit)
 - **Area**: Image Generation / Image Editing
 - **Keywords**: Diffusion Model, Image Editing, Inversion, Cache Acceleration, Spatial Redundancy, Temporal Redundancy
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/](https://en.papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/)
 
 ## TL;DR
 

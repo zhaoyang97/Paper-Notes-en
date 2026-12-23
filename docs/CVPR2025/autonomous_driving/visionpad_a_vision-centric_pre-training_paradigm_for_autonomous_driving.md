@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 332edbcdf17034d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionPAD: A Vision-Centric Pre-training Paradigm for Autonomous Driving
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14716](https://arxiv.org/abs/2411.14716)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Self-Supervised Pre-training, 3D Gaussian Splatting, Voxel Velocity Estimation, Photometric Consistency, Autonomous Driving Perception
+**Keywords**: Self-Supervised Pre-training, 3D Gaussian Splatting, Voxel Velocity Estimation, Photometric Consistency, Autonomous Driving Perception  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/](https://en.papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/)  
 
 ## TL;DR
 

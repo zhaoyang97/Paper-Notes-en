@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ee012d3c095f4175
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.24059](https://arxiv.org/abs/2602.24059)  
 **Code**: None  
 **Area**: Model Compression / VLM Quantization  
-**Keywords**: post-training quantization, VLM, MoE, token-aware, low-rank adapter, channel importance
+**Keywords**: post-training quantization, VLM, MoE, token-aware, low-rank adapter, channel importance  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/](https://en.papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbaab43789c3d2be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/out-of-distribution_graph_models_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/out-of-distribution_graph_models_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Out-of-Distribution Graph Models Merging
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=93Y7jSUSpk](https://openreview.net/forum?id=93Y7jSUSpk)  
 **Code**: https://github.com/siriuslay/OGMM  
 **Area**: Graph Learning / Model Merging / Domain Generalization  
-**Keywords**: Graph Model Merging, Out-of-Distribution Generalization, Mixture of Experts, Graph Generation, Data-free Fine-tuning
+**Keywords**: Graph Model Merging, Out-of-Distribution Generalization, Mixture of Experts, Graph Generation, Data-free Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/out-of-distribution_graph_models_merging/](https://en.papernotes.org/ICLR2026/graph_learning/out-of-distribution_graph_models_merging/)  
 
 ## TL;DR
 This paper proposes OGMM to investigate the novel problem of "Out-of-Distribution Graph Model Merging." Without access to any source or target domain data and assuming potentially heterogeneous GNN architectures, each pre-trained GNN first inverts a small batch of labeled synthetic graphs. Subsequently, a sparse MoE with masked experts fine-tunes and merges these models into a unified model capable of generalizing to unseen distributions.

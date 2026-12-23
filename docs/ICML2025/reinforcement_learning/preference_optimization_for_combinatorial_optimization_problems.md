@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d1e3a2c85071179
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference Optimization for Combinatorial Optimization Problems
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.08735](https://arxiv.org/abs/2505.08735)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: Preference Optimization, Combinatorial Optimization, REINFORCE, Entropy Regularization, Local Search
+**Keywords**: Preference Optimization, Combinatorial Optimization, REINFORCE, Entropy Regularization, Local Search  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/](https://en.papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 498e663e2cc1af08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide and Conquer: Reliable Multi-View Evidential Learning for Deepfake Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01885](https://arxiv.org/abs/2606.01885)  
 **Code**: https://github.com/kxl0825/DiCoME.git (Available)  
 **Area**: AI Security / Deepfake Detection  
-**Keywords**: Deepfake Detection, Multi-view Learning, Evidential Learning, Geometric Orthogonal Decomposition, Uncertainty Quantification
+**Keywords**: Deepfake Detection, Multi-view Learning, Evidential Learning, Geometric Orthogonal Decomposition, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/](https://en.papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/)  
 
 ## TL;DR
 This paper proposes the DiCoME framework, which uses geometric orthogonal projection to force the decoupling of CLIP semantic features and forgery artifact features into two complementary "expert views." It then employs Dempster–Shafer evidence fusion to explicitly model "epistemic conflict" between these views to output reliable uncertainty. The framework improves average AUC from 0.923 to 0.939 (cross-dataset) and 0.976 (cross-manipulation) on deepfake detection benchmarks.

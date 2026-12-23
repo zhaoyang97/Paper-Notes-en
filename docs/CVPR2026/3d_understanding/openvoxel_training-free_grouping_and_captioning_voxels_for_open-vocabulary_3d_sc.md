@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8f36deec7ee145a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_OpenVoxel_Training-Free_Grouping_and_Captioning_Voxels_for_Open-Vocabulary_3D_Scene_CVPR_2026_paper.html)  
 **Code**: None (The paper states that the code will be open-sourced, "The code will be open")  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Sparse Voxels, Training-Free, Open-Vocabulary Segmentation, Referring Expression Segmentation, MLLM
+**Keywords**: Sparse Voxels, Training-Free, Open-Vocabulary Segmentation, Referring Expression Segmentation, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/](https://en.papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/)  
 
 ## TL;DR
 OpenVoxel proposes a **fully training-free** open-vocabulary 3D scene understanding pipeline. For a pre-trained Sparse Voxel Reconstruction (SVR) model, 2D masks from SAM2 are used to cluster voxels into object-level groups via spatial voting. Then, an MLLM is employed to generate structured textual descriptions for each group, constructing a "scene map". Finally, user queries are rewritten into the same format to perform **text-to-text retrieval**, completely bypassing CLIP/BERT embedding alignment. It outperforms ReferSplat (which requires labeled training) by 13 points on Referring Expression Segmentation (RES), while completing processing for a single scene in about 3 minutes (over 10 times faster).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc7fbe35a6efcea9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Operator Theory-Driven Autoformulation of MDPs for Control of Queueing Systems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hPOImB2mZW](https://openreview.net/forum?id=hPOImB2mZW)  
 **Code**: The paper states that datasets and code are publicly available ("available here"); refer to the original text for the specific repository.  
 **Area**: Reinforcement Learning / Sequential Decision Making / Operations Research  
-**Keywords**: Autoformulation, MDP, Operator Theory, Queueing Systems, Monte Carlo Tree Search
+**Keywords**: Autoformulation, MDP, Operator Theory, Queueing Systems, Monte Carlo Tree Search  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/](https://en.papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/)  
 
 ## TL;DR
 This paper utilizes Large Language Models (LLMs) to automatically translate natural language descriptions of queueing control problems into Bellman equations in the form of "operator graphs." By leveraging a rigorously proven "universal three-layer topology" to prune the vast modeling search space, it employs a customized MCTS for graph construction and low-complexity dynamic programming to automatically identify the structure of optimal policies (e.g., threshold/monotone types). On a self-constructed dataset of 36 problems, the modeling accuracy was improved from single digits in baselines to 83.3%.

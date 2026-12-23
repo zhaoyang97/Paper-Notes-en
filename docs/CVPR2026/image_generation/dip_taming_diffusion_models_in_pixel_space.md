@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afe737dfaf1ae4fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiP: Taming Diffusion Models in Pixel Space
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18822](https://arxiv.org/abs/2511.18822)  
 **Code**: [GitHub](https://github.com/NJU-PCALab/DiP)  
 **Area**: Image Generation / Pixel-space Diffusion  
-**Keywords**: Pixel-space Diffusion, Patch Detailer Head, Global-Local Decoupling, End-to-End Generation, Efficient Inference
+**Keywords**: Pixel-space Diffusion, Patch Detailer Head, Global-Local Decoupling, End-to-End Generation, Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/](https://en.papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/)  
 
 ## TL;DR
 Ours proposes DiP, an efficient pixel-space diffusion framework. By utilizing a DiT backbone to model global structures with large patches and a lightweight Patch Detailer Head to recover local details, it achieves computational efficiency comparable to LDMs without requiring a VAE, reaching a 1.79 FID on ImageNet 256×256.

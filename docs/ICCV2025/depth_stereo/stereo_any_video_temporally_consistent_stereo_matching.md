@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a8ff680dd7abb4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stereo Any Video: Temporally Consistent Stereo Matching
 
 **Conference**: ICCV2025
 **arXiv**: [2503.05549](https://arxiv.org/abs/2503.05549)  
 **Code**: [Project Page](https://tomtomtommi.github.io/StereoAnyVideo/)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Video stereo matching, temporal consistency, monocular depth prior, cost volume, disparity estimation
+**Keywords**: Video stereo matching, temporal consistency, monocular depth prior, cost volume, disparity estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/](https://en.papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/)  
 
 ## TL;DR
 This paper proposes Stereo Any Video, a framework that achieves spatially accurate and temporally consistent video stereo matching without relying on camera poses or optical flow. It integrates three core modules — monocular video depth foundation model priors (Video Depth Anything), all-to-all-pair correlation, and temporal convex upsampling — attaining state-of-the-art performance under zero-shot settings across multiple benchmarks.

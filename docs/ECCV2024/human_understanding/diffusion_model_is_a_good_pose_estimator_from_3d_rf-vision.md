@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26b8a63cc96dae8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Model is a Good Pose Estimator from 3D RF-Vision
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.16198](https://arxiv.org/abs/2403.16198)  
 **Code**: [https://fanjunqiao.github.io/mmDiff-site/](https://fanjunqiao.github.io/mmDiff-site/)  
 **Area**: Human Understanding  
-**Keywords**: Human Pose Estimation, Millimeter-Wave Radar, Diffusion Models, Point Clouds, RF-Vision
+**Keywords**: Human Pose Estimation, Millimeter-Wave Radar, Diffusion Models, Point Clouds, RF-Vision  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/](https://en.papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/)  
 
 ## TL;DR
 

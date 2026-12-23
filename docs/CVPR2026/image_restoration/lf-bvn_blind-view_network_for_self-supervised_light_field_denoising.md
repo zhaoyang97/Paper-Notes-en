@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfde9ac966129fc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/lf-bvn_blind-view_network_for_self-supervised_light_field_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/lf-bvn_blind-view_network_for_self-supervised_light_field_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # LF-BVN: Blind-View Network for Self-Supervised Light Field Denoising
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_LF-BVN_Blind-View_Network_for_Self-Supervised_Light_Field_Denoising_CVPR_2026_paper.html)  
 **Code**: https://github.com/shuozh/LF-BVN (Code availability as stated in the paper)  
 **Area**: Image Restoration / Light Field Denoising / Self-supervised  
-**Keywords**: Light Field Denoising, Self-supervised, Blind-view, Geometric Invariant Mask, Cross-view Consistency
+**Keywords**: Light Field Denoising, Self-supervised, Blind-view, Geometric Invariant Mask, Cross-view Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/lf-bvn_blind-view_network_for_self-supervised_light_field_denoising/](https://en.papernotes.org/CVPR2026/image_restoration/lf-bvn_blind-view_network_for_self-supervised_light_field_denoising/)  
 
 ## TL;DR
 The "blind-spot" ideology from single-image denoising is extended to "blind-view" for light fields (LF). By masking a subset of views and reconstructing them using the multi-view consistency of the remaining views, the network is trained without clean images. A Geometric Invariant Mask (GIM) enables a single weight-shared network to denoise all views. The method achieves or surpasses supervised counterparts on synthetic, real-world, and microscopic light fields.

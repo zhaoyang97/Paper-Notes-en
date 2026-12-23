@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1a3a6e28312eb7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Preference: Redefining Training Paradigm of Human Preference Model for Text-to-Image Synthesis
 
 **Conference**: ECCV 2024  
 **Institution**: University of Science and Technology of China
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Human Preference Model, Text-to-Image Generation, Training Paradigm, Anti-Interference Loss, Preference Modeling
+**Keywords**: Human Preference Model, Text-to-Image Generation, Training Paradigm, Anti-Interference Loss, Preference Modeling  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/](https://en.papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/)  
 
 ## TL;DR
 

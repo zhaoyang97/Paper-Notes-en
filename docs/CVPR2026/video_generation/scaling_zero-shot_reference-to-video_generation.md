@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f4b464caaf44f26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/scaling_zero-shot_reference-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/scaling_zero-shot_reference-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Zero-Shot Reference-to-Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Scaling_Zero-Shot_Reference-to-Video_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Reference-to-Video (R2V), Zero-Shot, Masked Training, Identity Preservation, Attention Mask
+**Keywords**: Reference-to-Video (R2V), Zero-Shot, Masked Training, Identity Preservation, Attention Mask  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/scaling_zero-shot_reference-to-video_generation/](https://en.papernotes.org/CVPR2026/video_generation/scaling_zero-shot_reference-to-video_generation/)  
 
 ## TL;DR
 This paper proposes Saber—the first reference-to-video (R2V) framework that **does not rely on R2V triplet data**. Trained solely on massive video-text pairs, it utilizes a masked training strategy that treats randomly masked video frames as reference images, combined with tailored attention masks and mask augmentation. Consequently, Saber achieves zero-shot performance on OpenS2V-Eval that outperforms all methods trained with explicit R2V data, including the commercial closed-source model Kling 1.6.

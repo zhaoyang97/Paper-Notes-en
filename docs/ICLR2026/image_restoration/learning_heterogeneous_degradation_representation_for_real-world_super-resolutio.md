@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3702ac43d262bf2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Heterogeneous Degradation Representation for Real-World Super-Resolution
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3702ac43d262bf2e
 **Code**: TBD  
 **Area**: Image Restoration / Real-World Super-Resolution  
 **Keywords**: Real-World SR, Degradation Representation, Variational Inference, Mutual Information Suppression, Spatially Heterogeneous Degradation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/](https://en.papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/)  
 
 ## TL;DR
 This paper proposes SAVL (Spatially Amortized Variational Learning), which models the degradation of each pixel as a "spatially-varying Gaussian distribution" inferred from local neighborhoods. A mutual information suppression term is employed to decouple degradation from image content, resulting in an implicit representation that is both spatially heterogeneous and highly discriminative of degradation factors. The SR network is subsequently guided by a dual-path posterior of "mean (channel modulation) + variance (spatial modulation)" for reconstruction.

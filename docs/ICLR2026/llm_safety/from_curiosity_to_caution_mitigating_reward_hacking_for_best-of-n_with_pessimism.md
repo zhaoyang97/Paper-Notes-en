@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e2d62be85e2d0589
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Curiosity to Caution: Mitigating Reward Hacking for Best-of-$N$ with Pessimism
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e2d62be85e2d0589
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Best-of-N, Reward Hacking, Pessimism, Uncertainty Estimation, RND, OOD Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/](https://en.papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/)  
 
 ## TL;DR
 This paper reverses the idea of using "curiosity" reward prediction error as an exploration signal in Reinforcement Learning. Instead, it trains a predictor to fit the internal features of a reward model on typical responses and uses the prediction error as an "out-of-distribution uncertainty" penalty for reward scores. This ensures that Best-of-$N$ sampling no longer degrades as $N$ increases but rather improves monotonically.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25ce5e75b1f9d6f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/lucid_learning-enabled_uncertainty-aware_certification_of_stochastic_dynamical_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/lucid_learning-enabled_uncertainty-aware_certification_of_stochastic_dynamical_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # LUCID: Learning-Enabled Uncertainty-Aware Certification of Stochastic Dynamical Systems
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11750](https://arxiv.org/abs/2512.11750)  
 **Code**: None  
 **Area**: Autonomous Driving / Formal Verification
-**Keywords**: Safety Certification, Stochastic Systems, Control Barrier Certificates, Kernel Methods, Robust Verification
+**Keywords**: Safety Certification, Stochastic Systems, Control Barrier Certificates, Kernel Methods, Robust Verification  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/lucid_learning-enabled_uncertainty-aware_certification_of_stochastic_dynamical_s/](https://en.papernotes.org/AAAI2026/medical_nlp/lucid_learning-enabled_uncertainty-aware_certification_of_stochastic_dynamical_s/)  
 
 ## TL;DR
 

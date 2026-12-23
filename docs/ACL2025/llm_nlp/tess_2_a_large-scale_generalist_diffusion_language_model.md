@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ae93dee15bca0a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # TESS 2: A Large-Scale Generalist Diffusion Language Model
 
 **Conference**: ACL2025  
 **arXiv**: [2502.13917](https://arxiv.org/abs/2502.13917)  
 **Code**: [hamishivi/tess-2](https://github.com/hamishivi/tess-2)  
 **Area**: LLM/NLP  
-**Keywords**: diffusion language model, simplex diffusion, instruction tuning, reward guidance, inference-time compute
+**Keywords**: diffusion language model, simplex diffusion, instruction tuning, reward guidance, inference-time compute  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/](https://en.papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/)  
 
 ## TL;DR
 

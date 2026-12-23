@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8ef78d2553aaa003
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/global-to-pixel_regression_for_human_mesh_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/global-to-pixel_regression_for_human_mesh_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global-to-Pixel Regression for Human Mesh Recovery
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Global-to-Local Regression, Keypoint Guidance, Dynamic Matching, Pixel-level Features
+**Keywords**: Human Mesh Recovery, Global-to-Local Regression, Keypoint Guidance, Dynamic Matching, Pixel-level Features  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/global-to-pixel_regression_for_human_mesh_recovery/](https://en.papernotes.org/ECCV2024/human_understanding/global-to-pixel_regression_for_human_mesh_recovery/)  
 
 ## TL;DR
 

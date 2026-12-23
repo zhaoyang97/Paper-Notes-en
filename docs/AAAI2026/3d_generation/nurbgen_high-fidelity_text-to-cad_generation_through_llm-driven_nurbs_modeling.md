@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8944c35ec00811d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # NURBGen: High-Fidelity Text-to-CAD Generation through LLM-Driven NURBS Modeling
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.06194](https://arxiv.org/abs/2511.06194)  
 **Code**: Coming soon  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-CAD, NURBS, LLM, BRep, 3D Generation
+**Keywords**: Text-to-CAD, NURBS, LLM, BRep, 3D Generation  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/](https://en.papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/)  
 
 ## TL;DR
 

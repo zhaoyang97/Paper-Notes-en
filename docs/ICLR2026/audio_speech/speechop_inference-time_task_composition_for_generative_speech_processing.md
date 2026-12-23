@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efa9e32267e860e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeechOp: Inference-Time Task Composition for Generative Speech Processing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eLsEjjFODE](https://openreview.net/forum?id=eLsEjjFODE)  
 **Project Page**: [https://justinlovelace.github.io/projects/speechop](https://justinlovelace.github.io/projects/speechop)  
 **Area**: Speech Processing / Diffusion Models / Generative Speech  
-**Keywords**: Latent Diffusion, Multi-task Speech Processing, TTS Pretraining, Inference-time Task Composition, Classifier-Free Guidance
+**Keywords**: Latent Diffusion, Multi-task Speech Processing, TTS Pretraining, Inference-time Task Composition, Classifier-Free Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/](https://en.papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/)  
 
 ## TL;DR
 SpeechOp transforms a pretrained TTS diffusion model into a "universal speech processor." By using a single multi-task latent diffusion model, it simultaneously handles synthesis, enhancement, and separation. Crucially, it introduces the TC-CFG guidance strategy, allowing independently learned capabilities to be freely combined at **inference time** (e.g., using ASR-generated transcripts to guide enhancement), achieving SOTA in content fidelity for speech enhancement (WER reduced by 46% relative to HiFi-GAN-2).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7366255fc258958
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Realism from Simulation: Efficient Video Transfer for Vision-Language-Action Data Augmentation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02757](https://arxiv.org/abs/2605.02757)  
 **Code**: Public (Link provided at end of paper)  
 **Area**: Robotics / Embodied AI / VLA / Video Generation and Data Augmentation  
-**Keywords**: Sim-to-Real, VLA, Video Diffusion, Velocity Caching, Coreset Sampling
+**Keywords**: Sim-to-Real, VLA, Video Diffusion, Velocity Caching, Coreset Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/](https://en.papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/)  
 
 ## TL;DR
 Addressing the performance collapse of Vision-Language-Action (VLA) models under simple perturbations, this paper proposes a video transfer pipeline consisting of "semantic/geometric condition extraction → caption rewriting → conditional video diffusion rendering" to augment simulation data with visual and environmental diversity. Combined with a three-stage velocity caching mechanism that reduces generation time by 61% and a difficulty + diversity dual-driven coreset sampling strategy that selects only 10% of key trajectories, it achieves a 5–15% performance gain for RDT-1B / $\pi_0$ on Robotwin 2.0, LIBERO-Plus, and real-world robots.

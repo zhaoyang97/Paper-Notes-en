@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec382d509b84320b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/vladva_discriminative_fine-tuning_of_lvlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/vladva_discriminative_fine-tuning_of_lvlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # VladVA: Discriminative Fine-tuning of LVLMs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04378](https://arxiv.org/abs/2412.04378)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Discriminative fine-tuning, LVLM, Contrastive learning, Image-text retrieval, Compositional understanding
+**Keywords**: Discriminative fine-tuning, LVLM, Contrastive learning, Image-text retrieval, Compositional understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/vladva_discriminative_fine-tuning_of_lvlms/](https://en.papernotes.org/CVPR2025/multimodal_vlm/vladva_discriminative_fine-tuning_of_lvlms/)  
 
 ## TL;DR
 

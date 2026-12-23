@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7abab75b7f55343d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimePro: Efficient Multivariate Long-term Time Series Forecasting with Variable- and Time-Aware Hyper-state
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.20774](https://arxiv.org/abs/2505.20774)  
 **Code**: [Available](https://github.com/xwmaxwma/TimePro)  
 **Area**: Time Series  
-**Keywords**: Time Series Forecasting, Mamba, State Space Models, Multivariate Modeling, Multi-delay Issue
+**Keywords**: Time Series Forecasting, Mamba, State Space Models, Multivariate Modeling, Multi-delay Issue  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_/](https://en.papernotes.org/ICML2025/time_series/timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_/)  
 
 ## TL;DR
 

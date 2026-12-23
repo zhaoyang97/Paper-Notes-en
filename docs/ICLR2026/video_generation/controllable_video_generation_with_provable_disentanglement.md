@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8296b924699543dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Video Generation with Provable Disentanglement
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OcLNKpcY4J](https://openreview.net/forum?id=OcLNKpcY4J)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Controllable Video Generation  
-**Keywords**: Controllable Video Generation, Representation Disentanglement, Identifiability, Temporal Dynamic Modeling, GAN
+**Keywords**: Controllable Video Generation, Representation Disentanglement, Identifiability, Temporal Dynamic Modeling, GAN  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/](https://en.papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/)  
 
 ## TL;DR
 This paper proposes CoVoGAN, which models static content variables and time-varying dynamic style variables separately. It provides identifiability guarantees through the principle of minimal change, sufficient change properties, and temporal conditional independence constraints, enabling more independent control over factors such as head movement, blinking, and camera displacement in video generation.

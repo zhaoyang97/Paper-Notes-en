@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 989f7b1801580ecf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/faithful_group_shapley_value/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/faithful_group_shapley_value/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faithful Group Shapley Value
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19013](https://arxiv.org/abs/2505.19013)  
 **Code**: [KiljaeL/Faithful_GSV](https://github.com/KiljaeL/Faithful_GSV)  
 **Area**: Others (Data Valuation / Cooperative Game Theory)
-**Keywords**: Data Shapley, Group-Level Data Valuation, Faithfulness Axiom, Shell Company Attack, Copyright Attribution, Explainable AI
+**Keywords**: Data Shapley, Group-Level Data Valuation, Faithfulness Axiom, Shell Company Attack, Copyright Attribution, Explainable AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/faithful_group_shapley_value/](https://en.papernotes.org/NeurIPS2025/others/faithful_group_shapley_value/)  
 
 ## TL;DR
 

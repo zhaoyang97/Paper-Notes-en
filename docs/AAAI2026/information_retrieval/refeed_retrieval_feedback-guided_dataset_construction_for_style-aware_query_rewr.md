@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfc98cb7bef5a0a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReFeed: Retrieval Feedback-Guided Dataset Construction for Style-Aware Query Rewriting
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.01417](https://arxiv.org/abs/2603.01417)  
 **Code**: None  
 **Area**: Alignment RLHF / Information Retrieval & RAG
-**Keywords**: query rewriting, retrieval feedback, style-aware, data-centric IR, RAG
+**Keywords**: query rewriting, retrieval feedback, style-aware, data-centric IR, RAG  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/](https://en.papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/)  
 
 ## TL;DR
 This paper proposes a retrieval feedback-driven dataset construction framework that automatically builds high-quality style-aware query rewriting datasets through a closed-loop pipeline of three steps: identifying retrieval failure cases, LLM-based stylistic rewriting, and re-retrieval verification. The resulting dataset provides a data foundation for training retrieval-aligned rewriting models.

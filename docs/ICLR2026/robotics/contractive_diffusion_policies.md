@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93d558240e0459e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contractive Diffusion Policies
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iKJbmx1iuQ](https://openreview.net/forum?id=iKJbmx1iuQ)  
 **Code**: contractive-diffusion.github.io (Project Page)  
 **Area**: Robotics / Offline Policy Learning / Diffusion Policy  
-**Keywords**: Diffusion Policy, Contraction Theory, Offline RL, Imitation Learning, score Jacobian
+**Keywords**: Diffusion Policy, Contraction Theory, Offline RL, Imitation Learning, score Jacobian  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/](https://en.papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/)  
 
 ## TL;DR
 To address the issue where "sampler error + score estimation error" progressively accumulates/pushes actions away from data support in offline control, this paper uses contraction theory to transform "bringing adjacent denoising trajectories closer" into a differentiable penalty on the maximum eigenvalue of the score network's Jacobian. By adding only one hyperparameter and a lightweight loss term, it can be integrated into existing diffusion policies, with particularly significant gains in data-scarce scenarios.

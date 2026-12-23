@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bf1d60b315f9c9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/basic_boosting_visual_alignment_with_intrinsic_refined_embeddings_in_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/basic_boosting_visual_alignment_with_intrinsic_refined_embeddings_in_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BASIC: Boosting Visual Alignment with Intrinsic Refined Embeddings in Multimodal Large Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.06895](https://arxiv.org/abs/2508.06895)  
 **Code**: None  
 **Area**: Multimodal VLM / Vision-Language Alignment
-**Keywords**: MLLM, Visual Embedding, Self-Distillation, Modality Alignment, LLM Interpretability
+**Keywords**: MLLM, Visual Embedding, Self-Distillation, Modality Alignment, LLM Interpretability  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/basic_boosting_visual_alignment_with_intrinsic_refined_embeddings_in_multimodal_/](https://en.papernotes.org/ICCV2025/multimodal_vlm/basic_boosting_visual_alignment_with_intrinsic_refined_embeddings_in_multimodal_/)  
 
 ## TL;DR
 

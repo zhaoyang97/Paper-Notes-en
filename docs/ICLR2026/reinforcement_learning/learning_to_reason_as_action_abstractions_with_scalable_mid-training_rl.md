@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 33a15319bd9fe937
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason as Action Abstractions with Scalable Mid-Training RL
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 33a15319bd9fe937
 **Code**: TBD  
 **Area**: Reinforcement Learning / LLM Mid-Training  
 **Keywords**: mid-training, action abstraction, temporal abstraction (options), self-supervised RL, EM, RLVR, code generation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/)  
 
 ## TL;DR
 This paper provides the first theoretical characterization of "how mid-training shapes post-training RL," pointing out that effective mid-training should occur within **temporal action abstractions** rather than the raw token space. Based on this, it proposes RA3—a scalable mid-training algorithm that discovers latent reasoning structures via self-supervised RL and feeds them back through SFT.

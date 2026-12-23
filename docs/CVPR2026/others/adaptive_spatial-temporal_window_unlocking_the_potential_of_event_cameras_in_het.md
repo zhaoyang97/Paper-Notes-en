@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c4dfdbf47e83cfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Spatial-Temporal Window: Unlocking the Potential of Event Cameras in Heterogeneous Velocity Scenarios
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sui_Adaptive_Spatial-Temporal_Window_Unlocking_the_Potential_of_Event_Cameras_in_CVPR_2026_paper.html)  
 **Code**: None (Links not public in paper)  
 **Area**: Others  
-**Keywords**: Event Camera, Event Partitioning, Maximum Entropy, Heterogeneous Velocity Scenarios, Object Detection and Tracking
+**Keywords**: Event Camera, Event Partitioning, Maximum Entropy, Heterogeneous Velocity Scenarios, Object Detection and Tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/](https://en.papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/)  
 
 ## TL;DR
 Addressing "Heterogeneous Velocity Scenarios" (HVS) containing both fast and slow objects, this paper proposes the ASTW event partitioning strategy: the pixel plane is divided into small patches, and an analytical formula for the optimal time window $\Delta t = \gamma / D$ (where $D$ is event density) is derived based on the Maximum Entropy principle. Implemented with $O(N)$ vectorization, ASTW allows each spatial region to adaptively select windows, achieving up to +2.6 mAP in object detection and +2.2 SR in tracking.

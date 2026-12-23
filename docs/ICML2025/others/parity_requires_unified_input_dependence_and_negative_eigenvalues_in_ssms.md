@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5cbf1eaba84e53cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parity Requires Unified Input Dependence and Negative Eigenvalues in SSMs
 
 **Conference**: ICML2025  
 **arXiv**: [2508.07395](https://arxiv.org/abs/2508.07395)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: State Space Models, Parity, Expressivity, Negative Eigenvalues, Mamba
+**Keywords**: State Space Models, Parity, Expressivity, Negative Eigenvalues, Mamba  
+**Web**: [https://en.papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/](https://en.papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/)  
 
 ## TL;DR
 This paper theoretically proves that linear SSMs (such as S4/Mamba) cannot compute the parity function—even when input-dependent parameterization is allowed—unless the state transition matrix contains negative eigenvalues, providing a precise mathematical characterization of the expressivity bottleneck of SSMs.

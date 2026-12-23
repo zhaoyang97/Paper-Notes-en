@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cbc52516a256fdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/aria_an_agent_for_retrieval_and_iterative_auto-formalization_via_dependency_grap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/aria_an_agent_for_retrieval_and_iterative_auto-formalization_via_dependency_grap/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aria: an Agent for Retrieval and Iterative Auto-Formalization via Dependency Graph
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CPxZClPMiy](https://openreview.net/forum?id=CPxZClPMiy)  
 **Code**: To be confirmed  
 **Area**: LLM Agent / Auto-formalization / Theorem Proving  
-**Keywords**: Auto-formalization, Lean, Graph-of-Thought, Retrieval-Augmented Generation, Semantic Validation
+**Keywords**: Auto-formalization, Lean, Graph-of-Thought, Retrieval-Augmented Generation, Semantic Validation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/aria_an_agent_for_retrieval_and_iterative_auto-formalization_via_dependency_grap/](https://en.papernotes.org/ICLR2026/llm_agent/aria_an_agent_for_retrieval_and_iterative_auto-formalization_via_dependency_grap/)  
 
 ## TL;DR
 Aria transforms the translation of natural language mathematical propositions into Lean formal code into a **retrieval + iterative synthesis** agent. It employs a "Graph-of-Thought" (GoT) to decompose propositions top-down into a concept dependency graph. Concepts found in Mathlib are anchored, while missing ones are synthesized bottom-up into new definitions. A semantic checker, AriaScorer, validates results by pulling real definitions for every Lean term from Mathlib. On research-level conjecture datasets where prior methods scored 0%, Aria achieves 42.9%.

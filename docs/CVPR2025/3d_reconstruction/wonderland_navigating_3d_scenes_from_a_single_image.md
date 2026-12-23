@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 080a5cc1ac1a8f67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/wonderland_navigating_3d_scenes_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/wonderland_navigating_3d_scenes_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wonderland: Navigating 3D Scenes from a Single Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.12091](https://arxiv.org/abs/2412.12091)  
 **Code**: [https://snap-research.github.io/wonderland/](https://snap-research.github.io/wonderland/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Scene Generation, Video Diffusion Models, Single-Image Reconstruction, 3D Gaussian Splatting, Feed-Forward Reconstruction
+**Keywords**: 3D Scene Generation, Video Diffusion Models, Single-Image Reconstruction, 3D Gaussian Splatting, Feed-Forward Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/wonderland_navigating_3d_scenes_from_a_single_image/](https://en.papernotes.org/CVPR2025/3d_reconstruction/wonderland_navigating_3d_scenes_from_a_single_image/)  
 
 ## TL;DR
 

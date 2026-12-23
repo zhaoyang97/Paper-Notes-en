@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ad9b2e9fec67f699
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/a_measure_of_the_system_dependence_of_automated_metrics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/a_measure_of_the_system_dependence_of_automated_metrics/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Measure of the System Dependence of Automated Metrics
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.03152](https://arxiv.org/abs/2412.03152)  
 **Code**: None (core code provided in the appendix)  
 **Area**: NLP Evaluation / Machine Translation  
-**Keywords**: Automated Metrics, System Dependence, Machine Translation, Isotonic Regression, Evaluation
+**Keywords**: Automated Metrics, System Dependence, Machine Translation, Isotonic Regression, Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/others/a_measure_of_the_system_dependence_of_automated_metrics/](https://en.papernotes.org/ACL2025/others/a_measure_of_the_system_dependence_of_automated_metrics/)  
 
 ## TL;DR
 

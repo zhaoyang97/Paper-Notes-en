@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f521f4e6d4157690
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/progressive_supernet_training_for_efficient_visual_autoregressive_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/progressive_supernet_training_for_efficient_visual_autoregressive_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Supernet Training for Efficient Visual Autoregressive Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Progressive_Supernet_Training_for_Efficient_Visual_Autoregressive_Modeling_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Model Compression / Efficient Inference / Visual Autoregressive Generation  
-**Keywords**: Visual Autoregressive, supernet, elastic depth, KV cache, progressive training
+**Keywords**: Visual Autoregressive, supernet, elastic depth, KV cache, progressive training  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/progressive_supernet_training_for_efficient_visual_autoregressive_modeling/](https://en.papernotes.org/CVPR2026/model_compression/progressive_supernet_training_for_efficient_visual_autoregressive_modeling/)  
 
 ## TL;DR
 VARiant identifies a "scale-depth asymmetric dependence" in Visual Autoregressive (VAR) models: early low-resolution scales are highly dependent on network depth, while later high-resolution scales are robust to depth reductions. Based on this, a 30-layer VAR is trained as a **weight-sharing elastic depth supernet** (early scales use the full network; late scales use 2–16 layer subnets). Using a three-stage dynamic ratio progressive training to break the fixed-ratio Pareto frontier, d16/d8 subnets achieve near-lossless performance on ImageNet (FID 2.05/2.15 vs. 1.95) while saving 40–65% GPU memory.

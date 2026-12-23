@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc0353d91e1ff347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/diffbmp_differentiable_rendering_with_bitmap_primitives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/diffbmp_differentiable_rendering_with_bitmap_primitives/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffBMP: Differentiable Rendering with Bitmap Primitives
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.22625](https://arxiv.org/abs/2602.22625)  
 **Code**: [diffbmp.com](https://diffbmp.com)  
 **Area**: others (Differentiable Rendering / Computer Graphics)  
-**Keywords**: differentiable rendering, bitmap primitives, CUDA kernel, soft rasterization, alpha compositing, creative workflow
+**Keywords**: differentiable rendering, bitmap primitives, CUDA kernel, soft rasterization, alpha compositing, creative workflow  
+**Web**: [https://en.papernotes.org/CVPR2026/others/diffbmp_differentiable_rendering_with_bitmap_primitives/](https://en.papernotes.org/CVPR2026/others/diffbmp_differentiable_rendering_with_bitmap_primitives/)  
 
 ## TL;DR
 

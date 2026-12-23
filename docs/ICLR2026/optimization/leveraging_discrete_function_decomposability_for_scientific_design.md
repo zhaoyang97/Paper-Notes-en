@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a0414ea631a31f45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/leveraging_discrete_function_decomposability_for_scientific_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/leveraging_discrete_function_decomposability_for_scientific_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Discrete Function Decomposability for Scientific Design
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: a0414ea631a31f45
 **Code**: https://github.com/james-bowden/DADO  
 **Area**: Discrete Optimization / Scientific Design  
 **Keywords**: Discrete design, distributional optimization, function decomposition, junction tree, protein design  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/leveraging_discrete_function_decomposability_for_scientific_design/](https://en.papernotes.org/ICLR2026/optimization/leveraging_discrete_function_decomposability_for_scientific_design/)  
 
 ## TL;DR
 DADO explicitly incorporates the decomposable structure of discrete objective functions in scientific design into the distributional optimization process. By using message passing on a junction tree to provide coordinated weights for each local generative factor, it identifies high-scoring designs in massive discrete search spaces more efficiently than standard Estimation of Distribution Algorithms (EDA).

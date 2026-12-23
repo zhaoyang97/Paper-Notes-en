@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5059ddb31eff9541
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Human and LLM Judgments: Understanding and Narrowing the Gap
 
 **Conference**: NEURIPS2025
 **arXiv**: [2508.12792](https://arxiv.org/abs/2508.12792)  
 **Code**: [https://github.com/felipemaiapolo/bridge](https://github.com/felipemaiapolo/bridge)  
 **Area**: LLM (Other)  
-**Keywords**: LLM-as-Judge, Human-LLM Alignment, Statistical Framework, Calibration, Bias Testing
+**Keywords**: LLM-as-Judge, Human-LLM Alignment, Statistical Framework, Calibration, Bias Testing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/](https://en.papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/)  
 
 ## TL;DR
 This paper proposes Bridge, a statistical framework that models the latent relationship between human and LLM judgments via ordinal logistic regression. With a small number of human labels, Bridge improves the calibration and alignment of LLM judgments while supporting formal statistical hypothesis testing for systematic biases.

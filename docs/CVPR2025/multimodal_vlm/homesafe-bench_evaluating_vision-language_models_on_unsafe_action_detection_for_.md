@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99bee1dbc0b31e18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HomeSafe-Bench: Evaluating Vision-Language Models on Unsafe Action Detection for Embodied Agents in Household Scenarios
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11975](https://arxiv.org/abs/2603.11975)  
 **Code**: Yes  
 **Area**: Multimodal VLM / AI Safety  
-**Keywords**: Household safety, unsafe action detection, VLM evaluation, embodied AI, dual-brain architecture
+**Keywords**: Household safety, unsafe action detection, VLM evaluation, embodied AI, dual-brain architecture  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/)  
 
 ## TL;DR
 HomeSafe-Bench is the first benchmark to evaluate VLMs on unsafe action detection in household scenarios (438 cases covering 6 functional areas), and proposes HD-Guard, a hierarchical streaming architecture that coordinates a lightweight FastBrain and a large-scale SlowBrain to achieve real-time safety monitoring.

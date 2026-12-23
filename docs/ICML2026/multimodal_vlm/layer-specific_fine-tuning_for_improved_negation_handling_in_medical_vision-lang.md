@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba422afbeabeb841
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/layer-specific_fine-tuning_for_improved_negation_handling_in_medical_vision-lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/layer-specific_fine-tuning_for_improved_negation_handling_in_medical_vision-lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layer-Specific Fine-Tuning for Improved Negation Handling in Medical Vision-Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.12498](https://arxiv.org/abs/2602.12498)  
 **Code**: https://github.com/healthylaife/NAST  
 **Area**: Multimodal VLM / Medical Imaging / Interpretability-guided Training  
-**Keywords**: Medical CLIP, Negation Understanding, Causal Tracing, Layer-wise Fine-tuning, LoRA
+**Keywords**: Medical CLIP, Negation Understanding, Causal Tracing, Layer-wise Fine-tuning, LoRA  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/layer-specific_fine-tuning_for_improved_negation_handling_in_medical_vision-lang/](https://en.papernotes.org/ICML2026/multimodal_vlm/layer-specific_fine-tuning_for_improved_negation_handling_in_medical_vision-lang/)  
 
 ## TL;DR
 NAST utilizes causal tracing to calculate the Causal Trace Effect (CTE) of each layer in the CLIP text encoder for negation understanding. These CTEs are then used as layer-wise gradient scaling factors for LoRA fine-tuning, significantly enhancing the semantic sensitivity of medical VLMs in distinguishing between the presence and absence of symptoms, and narrowing the affirmative-negative accuracy gap from 21.6% to 4.2%.

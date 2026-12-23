@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: add8885c83a66f91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dc-ar_efficient_masked_autoregressive_image_generation_with_deep_compression_hyb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dc-ar_efficient_masked_autoregressive_image_generation_with_deep_compression_hyb/) for clean math rendering, diagrams, and cross-venue search.
+
 # DC-AR: Efficient Masked Autoregressive Image Generation with Deep Compression Hybrid Tokenizer
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04947](https://arxiv.org/abs/2507.04947)  
 **Code**: [https://github.com/dc-ai-projects/DC-AR](https://github.com/dc-ai-projects/DC-AR)  
 **Area**: Image Generation
-**Keywords**: Autoregressive image generation, image tokenizer, masked autoregressive, deep compression, text-to-image
+**Keywords**: Autoregressive image generation, image tokenizer, masked autoregressive, deep compression, text-to-image  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/dc-ar_efficient_masked_autoregressive_image_generation_with_deep_compression_hyb/](https://en.papernotes.org/ICCV2025/image_generation/dc-ar_efficient_masked_autoregressive_image_generation_with_deep_compression_hyb/)  
 
 ## TL;DR
 

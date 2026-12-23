@@ -13,13 +13,17 @@ tags:
   - "embodied AI"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaFLIP: Rethinking Robotics Perception via Tri-Modal-Dynamics Guided Representation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.30350](https://arxiv.org/abs/2605.30350)  
 **Paper**: [https://dynaflip-robotics.github.io](https://dynaflip-robotics.github.io)  
 **Area**: Robotics  
-**Keywords**: robot perception, dynamics-aware representation, multimodal alignment, simplex volume minimization, embodied AI
+**Keywords**: robot perception, dynamics-aware representation, multimodal alignment, simplex volume minimization, embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/](https://en.papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/)  
 
 ## TL;DR
 DynaFLIP pushes motion understanding upstream into robot visual perception by learning from image transition, language, and 3D flow triplets via simplex volume minimization with cosine regularization and contrastive learning, yielding a highly transferable single-image dynamics-aware visual encoder.

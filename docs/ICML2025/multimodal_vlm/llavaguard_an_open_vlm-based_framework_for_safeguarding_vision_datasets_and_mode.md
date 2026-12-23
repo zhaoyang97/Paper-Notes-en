@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26ce212675a60787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/llavaguard_an_open_vlm-based_framework_for_safeguarding_vision_datasets_and_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/llavaguard_an_open_vlm-based_framework_for_safeguarding_vision_datasets_and_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # LlavaGuard: An Open VLM-based Framework for Safeguarding Vision Datasets and Models
 
 **Conference**: ICML2025  
 **arXiv**: [2406.05113](https://arxiv.org/abs/2406.05113)  
 **Code**: [GitHub](https://ml-research.github.io/human-centered-genai/projects/llavaguard)  
 **Area**: VLM Safety / Content Moderation  
-**Keywords**: VLM safeguard, content safety, safety taxonomy, policy adaptation, image moderation
+**Keywords**: VLM safeguard, content safety, safety taxonomy, policy adaptation, image moderation  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/llavaguard_an_open_vlm-based_framework_for_safeguarding_vision_datasets_and_mode/](https://en.papernotes.org/ICML2025/multimodal_vlm/llavaguard_an_open_vlm-based_framework_for_safeguarding_vision_datasets_and_mode/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48517041b0e6b31b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/) for clean math rendering, diagrams, and cross-venue search.
+
 # iTimER: Reconstruction Error-Guided Irregularly Sampled Time Series Representation Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06854](https://arxiv.org/abs/2511.06854)  
 **Code**: N/A  
 **Area**: Time Series / Self-Supervised Learning
-**Keywords**: Irregularly sampled time series, reconstruction error, self-supervised pretraining, Wasserstein alignment, pseudo-observations
+**Keywords**: Irregularly sampled time series, reconstruction error, self-supervised pretraining, Wasserstein alignment, pseudo-observations  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/](https://en.papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/)  
 
 ## TL;DR
 This paper proposes iTimER, which leverages the model's own reconstruction error distribution as a learning signal. By estimating the error distribution from observed points and sampling from it to generate pseudo-observations at unobserved timestamps, the method aligns the error distributions of observed and pseudo-observed regions via Wasserstein distance combined with contrastive learning, achieving state-of-the-art performance on classification, interpolation, and forecasting tasks for irregularly sampled time series.

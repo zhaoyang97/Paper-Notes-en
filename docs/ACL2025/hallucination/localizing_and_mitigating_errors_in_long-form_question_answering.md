@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 835140e0c77b25c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/localizing_and_mitigating_errors_in_long-form_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/localizing_and_mitigating_errors_in_long-form_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-grained Hallucination Detection and Mitigation in Long-form Question Answering
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2407.11930](https://arxiv.org/abs/2407.11930)  
 **Code**: Yes (provided in paper)  
 **Area**: Hallucination Detection  
-**Keywords**: Long-form Question Answering, Hallucination Detection, Fine-grained Annotation, Feedback Model, Answer Refinement
+**Keywords**: Long-form Question Answering, Hallucination Detection, Fine-grained Annotation, Feedback Model, Answer Refinement  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/localizing_and_mitigating_errors_in_long-form_question_answering/](https://en.papernotes.org/ACL2025/hallucination/localizing_and_mitigating_errors_in_long-form_question_answering/)  
 
 ## TL;DR
 

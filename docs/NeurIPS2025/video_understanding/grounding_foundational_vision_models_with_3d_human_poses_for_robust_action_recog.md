@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f6e0f0f1c0403cbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding Foundational Vision Models with 3D Human Poses for Robust Action Recognition
 
 **Conference**: NEURIPS2025
 **arXiv**: [2511.05622](https://arxiv.org/abs/2511.05622)  
 **Code**: [nbabey20/groundactrec](https://github.com/nbabey20/groundactrec)  
 **Area**: Video Understanding
-**Keywords**: action recognition, multimodal fusion, 3D human pose, cross-attention, V-JEPA 2, CoMotion
+**Keywords**: action recognition, multimodal fusion, 3D human pose, cross-attention, V-JEPA 2, CoMotion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/](https://en.papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/)  
 
 ## TL;DR
 

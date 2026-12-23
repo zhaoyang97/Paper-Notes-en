@@ -14,13 +14,17 @@ content_hash: 32344822e62a75de
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Super-Resolving Unseen Hyperspectral Sensors at Any Scale via Spatial Operators
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.39926](https://arxiv.org/abs/2609.39926)  
 **OpenReview**: [https://openreview.net/forum?id=7X5bkYR9dA](https://openreview.net/forum?id=7X5bkYR9dA)  
 **Area**: Image Restoration  
-**Keywords**: Hyperspectral Super-Resolution, Cross-Sensor Generalization, Arbitrary-Scale Super-Resolution, Spatial Operators, 2D Gaussian Splatting
+**Keywords**: Hyperspectral Super-Resolution, Cross-Sensor Generalization, Arbitrary-Scale Super-Resolution, Spatial Operators, 2D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/](https://en.papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/)  
 
 ## TL;DR
 OmniHSR replaces direct spectral-value prediction with band-shared local spatial operators composed into a continuous 2D Gaussian operator field, allowing a single 0.538M-parameter model trained only on 31-band ARAD to achieve zero-shot SOTA across six unseen sensors and arbitrary scales from $\times 2$ to $\times 48$ at up to 36.5× faster inference.

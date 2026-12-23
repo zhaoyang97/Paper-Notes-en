@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2c11add79b51d1e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/wikiautogen_towards_multi-modal_wikipedia-style_article_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/wikiautogen_towards_multi-modal_wikipedia-style_article_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WikiAutoGen: Towards Multi-Modal Wikipedia-Style Article Generation
 
 **Conference**: ICCV2025  
@@ -22,6 +25,7 @@ content_hash: 2c11add79b51d1e5
 **Code**: [wikiautogen.github.io](https://wikiautogen.github.io/)  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal Article Generation, Multi-Agent Framework, Self-Reflection Mechanism, Wikipedia, Knowledge Retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/wikiautogen_towards_multi-modal_wikipedia-style_article_generation/](https://en.papernotes.org/ICCV2025/multimodal_vlm/wikiautogen_towards_multi-modal_wikipedia-style_article_generation/)  
 
 ## TL;DR
 

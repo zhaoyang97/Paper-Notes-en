@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 939001ef06226206
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protecting NeRFs' Copyright via Plug-And-Play Watermarking Base Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07735](https://arxiv.org/abs/2407.07735)  
 **Code**: [https://qsong2001.github.io/NeRFProtector](https://qsong2001.github.io/NeRFProtector)  
 **Area**: Safety  
-**Keywords**: NeRF copyright protection, digital watermarking, plug-and-play, progressive global rendering, knowledge distillation
+**Keywords**: NeRF copyright protection, digital watermarking, plug-and-play, progressive global rendering, knowledge distillation  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/](https://en.papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a681f70c867042b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asymmetric Proximal Policy Optimization: Mini-Critics Boost LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a681f70c867042b6
 **Code**: TBD  
 **Area**: LLM Reasoning / RL4LLM  
 **Keywords**: PPO, asymmetric actor-critic, mini-critic ensemble, value estimation, entropy regularization, RLVR  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/)  
 
 ## TL;DR
 AsyPPO replaces the bulky critic (same size as the actor) with two lightweight mini-critics trained on non-overlapping data shards at the prompt level. This restores the utility of the PPO value function while maintaining GRPO-level overhead. Furthermore, it leverages the "disagreement" signal between the two critics for advantage masking and entropy filtering, stably outperforming GRPO and classic PPO on Qwen3-4B/8B/14B.

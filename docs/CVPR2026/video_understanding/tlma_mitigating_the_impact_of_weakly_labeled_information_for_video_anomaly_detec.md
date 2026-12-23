@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 41852da99ed53050
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/tlma_mitigating_the_impact_of_weakly_labeled_information_for_video_anomaly_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/tlma_mitigating_the_impact_of_weakly_labeled_information_for_video_anomaly_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # TLMA: Mitigating the Impact of Weakly Labeled Information for Video Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_TLMA_Mitigating_the_Impact_of_Weakly_Labeled_Information_for_Video_CVPR_2026_paper.html)  
 **Area**: Video Understanding  
-**Keywords**: Weakly Supervised Video Anomaly Detection (WSVAD), Triplet Learning, Multiple Instance Learning, Motion-aware, Weakly Labeled Information
+**Keywords**: Weakly Supervised Video Anomaly Detection (WSVAD), Triplet Learning, Multiple Instance Learning, Motion-aware, Weakly Labeled Information  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/tlma_mitigating_the_impact_of_weakly_labeled_information_for_video_anomaly_detec/](https://en.papernotes.org/CVPR2026/video_understanding/tlma_mitigating_the_impact_of_weakly_labeled_information_for_video_anomaly_detec/)  
 
 ## TL;DR
 To mitigate the interference of "Weakly Labeled Information (WLI)" arising from video-level labels in WSVAD, TLMA utilizes a triplet learning strategy dynamically constructed from model predictions to push WLI away from true anomalies in the feature space. Combined with a motion-aware feature enhancement module based on frame-wise Sobel edge differences to highlight foreground dynamics, the method achieves SOTA performance on UCF-Crime, XD-Violence, and MSAD benchmarks while significantly reducing false alarm rates.

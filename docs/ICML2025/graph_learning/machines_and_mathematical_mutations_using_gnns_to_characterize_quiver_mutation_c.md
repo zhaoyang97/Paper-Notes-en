@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed3888bb3d8c4c74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/machines_and_mathematical_mutations_using_gnns_to_characterize_quiver_mutation_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/machines_and_mathematical_mutations_using_gnns_to_characterize_quiver_mutation_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Machines and Mathematical Mutations: Using GNNs to Characterize Quiver Mutation Classes
 
 **Conference**: ICML2025  
 **arXiv**: [2411.07467](https://arxiv.org/abs/2411.07467)  
 **Code**: Not released  
 **Area**: Graph Learning  
-**Keywords**: GNN, explainability, quiver mutation, cluster algebra, AI for Math
+**Keywords**: GNN, explainability, quiver mutation, cluster algebra, AI for Math  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/machines_and_mathematical_mutations_using_gnns_to_characterize_quiver_mutation_c/](https://en.papernotes.org/ICML2025/graph_learning/machines_and_mathematical_mutations_using_gnns_to_characterize_quiver_mutation_c/)  
 
 ## TL;DR
 

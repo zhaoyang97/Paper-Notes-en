@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1bf4acfee6e562c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/plan_in_sandbox_navigate_in_open_worlds_learning_physics-grounded_abstracted_exp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/plan_in_sandbox_navigate_in_open_worlds_learning_physics-grounded_abstracted_exp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plan in Sandbox, Navigate in Open Worlds: Learning Physics-Grounded Abstracted Experience for Embodied Navigation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10118](https://arxiv.org/abs/2605.10118)  
 **Code**: Not released  
 **Area**: Embodied Navigation / VLM Reinforcement Learning / Sim2Real  
-**Keywords**: Physics Sandbox, Generative Experience, GRPO, Asymmetric Clipping, A-EQA, GOAT-Bench
+**Keywords**: Physics Sandbox, Generative Experience, GRPO, Asymmetric Clipping, A-EQA, GOAT-Bench  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/plan_in_sandbox_navigate_in_open_worlds_learning_physics-grounded_abstracted_exp/](https://en.papernotes.org/ICML2026/robotics/plan_in_sandbox_navigate_in_open_worlds_learning_physics-grounded_abstracted_exp/)  
 
 ## TL;DR
 This paper proposes SAGE: automatically synthesizing large-scale navigation tasks and IF-THEN experience rules within a physics-constrained semantic sandbox. These experiences are distilled into a VLM policy using GRPO with mixed-prompt sampling and asymmetric adaptive clipping, improving the LLM-Match success rate on A-EQA from 43.5% to 53.2% (2B) / 60.2% (4B), with successful zero-shot transfer to real indoor robots.

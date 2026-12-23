@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2f16d220acdd992
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/exploring_surround-view_fisheye_camera_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/exploring_surround-view_fisheye_camera_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Surround-View Fisheye Camera 3D Object Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18695](https://arxiv.org/abs/2511.18695)  
 **Code**: [https://github.com/weiyangdaren/Fisheye3DOD](https://github.com/weiyangdaren/Fisheye3DOD)  
 **Area**: 3D Vision / Autonomous Driving
-**Keywords**: fisheye camera, 3D object detection, BEV perception, spherical representation, surround-view perception
+**Keywords**: fisheye camera, 3D object detection, BEV perception, spherical representation, surround-view perception  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/exploring_surround-view_fisheye_camera_3d_object_detection/](https://en.papernotes.org/AAAI2026/autonomous_driving/exploring_surround-view_fisheye_camera_3d_object_detection/)  
 
 ## TL;DR
 

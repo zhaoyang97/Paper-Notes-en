@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c06d9835619aaccc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point2RBox-v3: Self-Bootstrapping from Point Annotations via Integrated Pseudo-Label Refinement and Utilization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c06d9835619aaccc
 **Code**: https://github.com/VisionXLab/Point2RBox-v3  
 **Area**: Rotated Object Detection / Weakly Supervised Detection  
 **Keywords**: Point-supervised, Rotated Object Detection, Pseudo-label, Label Assignment, SAM, Watershed  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/](https://en.papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/)  
 
 ## TL;DR
 Aiming at the weakly supervised task of "training rotated object detectors with only a single point annotation," this paper proposes Point2RBox-v3. It utilizes Progressive Label Assignment (PLA) to feed scale information from pseudo-labels into multi-level FPN label assignment and adopts Prior-Guided Dynamic Mask Loss (PGDM-Loss) to use SAM for sparse scenes and Watershed for dense scenes. It achieves a new SOTA on six remote sensing benchmarks including DOTA-v1.0 (66.09% for the two-stage version).

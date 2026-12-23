@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 8a363233ddbd22f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Hamiltonian Systems on Observation-Induced Fiber Bundles: Theory of Symmetry and Integrability
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2505.22824](https://arxiv.org/abs/2505.22824)  
 **Code**: None  
 **Area**: Physics/Geometry (Constrained Dynamics, Fiber Bundle Theory, Symplectic Geometry)  
-**Keywords**: Hamiltonian Systems, Fiber Bundles, Observational Constraints, Dirac Constraint Theory, Symplectic Structures, Integrability, Lax Pairs, Noether's Theorem, Safe Control
+**Keywords**: Hamiltonian Systems, Fiber Bundles, Observational Constraints, Dirac Constraint Theory, Symplectic Structures, Integrability, Lax Pairs, Noether's Theorem, Safe Control  
+**Web**: [https://en.papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/](https://en.papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/)  
 
 ## TL;DR
 This work proposes a geometric framework of "observation-induced fiber bundles" that internalizes observational uncertainty in partially observable systems from external perturbations into intrinsic variations of fiber coordinates. On this structure, it unifies the treatment of state and observational constraints, establishing a complete theory of symplectic geometry, integrability, symmetry, and conservation laws.

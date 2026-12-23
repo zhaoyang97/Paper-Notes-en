@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 767e21fff5996de6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # GSNR: Graph Smooth Null-Space Representation for Inverse Problems
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20328](https://arxiv.org/abs/2602.20328)  
 **Code**: None  
 **Area**: Image Restoration / Inverse Problems  
-**Keywords**: Inverse problems, null-space representation, graph smoothing, spectral graph theory, plug-and-play
+**Keywords**: Inverse problems, null-space representation, graph smoothing, spectral graph theory, plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/](https://en.papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/)  
 
 ## TL;DR
 

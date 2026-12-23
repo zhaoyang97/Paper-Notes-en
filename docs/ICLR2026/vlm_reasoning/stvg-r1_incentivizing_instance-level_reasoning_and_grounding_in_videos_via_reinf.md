@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 79a7c1ba3ee05971
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/) for clean math rendering, diagrams, and cross-venue search.
+
 # STVG-R1: Incentivizing Instance-Level Reasoning and Grounding in Videos via Reinforcement Learning
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 79a7c1ba3ee05971
 **Paper**: [Project Page](https://stvg-r1.github.io/)  
 **Code**: Not disclosed  
 **Area**: Multimodal VLM / Spatial-Temporal Video Grounding / Reinforcement Learning  
-**Keywords**: Spatial-Temporal Video Grounding, Instance-level Reasoning, Visual Prompting, GRPO, Video Object Grounding
+**Keywords**: Spatial-Temporal Video Grounding, Instance-level Reasoning, Visual Prompting, GRPO, Video Object Grounding  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/](https://en.papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/)  
 
 ## TL;DR
 

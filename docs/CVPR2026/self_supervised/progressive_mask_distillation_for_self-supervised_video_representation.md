@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22ea327a32229e14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Mask Distillation for Self-supervised Video Representation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Progressive_Mask_Distillation_for_Self-supervised_Video_Representation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Self-supervised Learning / Video Understanding  
-**Keywords**: Self-supervised video representation, masked video modeling, progressive distillation, dynamic masking rate, knowledge distillation
+**Keywords**: Self-supervised video representation, masked video modeling, progressive distillation, dynamic masking rate, knowledge distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/](https://en.papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/)  
 
 ## TL;DR
 PMD addresses the issue where "a single masking rate cannot fully capture complex semantics" in masked video self-supervision. It employs four students with progressively increasing masking rates (75%→80%→85%→90%) for progressive distillation. Low-masking-rate students learn low-level semantics first and then serve as auxiliary teachers to guide high-masking-rate students in learning high-level semantics. Supplemented by difficulty-aware region enhancement and cross-layer feature alignment, it achieves SOTA on SSv2/K400/UCF-101/HMDB-51.

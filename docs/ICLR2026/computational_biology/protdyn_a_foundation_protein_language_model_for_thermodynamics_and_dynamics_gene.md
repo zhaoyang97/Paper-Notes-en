@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5534ff894adbee99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProTDyn: A Foundation Protein Language Model for Thermodynamics and Dynamics Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fvCHkWbdgX](https://openreview.net/forum?id=fvCHkWbdgX)  
 **Code**: https://github.com/Harrydirk41/ProTDyn  
 **Area**: Computational Biology / Protein Language Models / Generative Molecular Dynamics  
-**Keywords**: Protein Language Models, Conformational Ensembles, Molecular Dynamics, Autoregressive Generation, Multi-time scales
+**Keywords**: Protein Language Models, Conformational Ensembles, Molecular Dynamics, Autoregressive Generation, Multi-time scales  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/](https://en.papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/)  
 
 ## TL;DR
 ProTDyn discretizes protein conformations into structural tokens and utilizes a 1.4-billion-parameter autoregressive Transformer to simultaneously learn "thermodynamics" (sampling equilibrium conformational ensembles) and "dynamics" (generating multi-time-scale trajectories) within a single framework. By employing inpainting to refine coarse-grained trajectories into fine-grained ones, it serves as a surrogate for expensive molecular dynamics (MD) simulations and demonstrates generalization to proteins outside the training set.

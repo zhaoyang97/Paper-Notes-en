@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 415050e147f4d142
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLaRE-ty Amid Chaos: Quantifying Representational Entanglement to Predict Ripple Effects in LLM Editing
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2603.19297](https://arxiv.org/abs/2603.19297)  
 **Code**: [https://github.com/manitbaser/CLaRE](https://github.com/manitbaser/CLaRE)  
 **Area**: LLM (Other)  
-**Keywords**: Model editing, ripple effects, representational entanglement, forward activations, entanglement graph
+**Keywords**: Model editing, ripple effects, representational entanglement, forward activations, entanglement graph  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/](https://en.papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/)  
 
 ## TL;DR
 

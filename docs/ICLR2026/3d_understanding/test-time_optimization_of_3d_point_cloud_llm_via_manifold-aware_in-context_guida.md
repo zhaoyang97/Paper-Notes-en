@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eae35a0135eb28bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Optimization of 3D Point Cloud LLM via Manifold-Aware In-Context Guidance and Refinement
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qsra0EsUpe](https://openreview.net/forum?id=qsra0EsUpe)  
 **Code**: https://github.com/handsome999KK/PGLLM  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Point Cloud LLM, Test-Time Optimization, In-Context Learning, Label Propagation, OOD Detection
+**Keywords**: 3D Point Cloud LLM, Test-Time Optimization, In-Context Learning, Label Propagation, OOD Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/](https://en.papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/)  
 
 ## TL;DR
 This paper proposes Point-Graph LLM (PGLLM), which organizes unlabeled support sets into a KNN graph at test time without retraining. It injects 3D captions of neighboring samples as in-context guidance into a second-stage LLM and performs score refinement via label propagation to correct noisy predictions. This approach improves the accuracy and robustness of 3D recognition, OOD detection, and captioning with almost zero additional computational overhead.

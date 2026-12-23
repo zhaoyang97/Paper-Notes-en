@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6164c420e553b0df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # SQS: Enhancing Sparse Perception Models via Query-based Splatting in Autonomous Driving
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.16588](https://arxiv.org/abs/2509.16588)  
 **Code**: N/A  
 **Area**: Autonomous Driving
-**Keywords**: sparse perception model, 3D Gaussian splatting, pre-training, query interaction, autonomous driving
+**Keywords**: sparse perception model, 3D Gaussian splatting, pre-training, query interaction, autonomous driving  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/)  
 
 ## TL;DR
 

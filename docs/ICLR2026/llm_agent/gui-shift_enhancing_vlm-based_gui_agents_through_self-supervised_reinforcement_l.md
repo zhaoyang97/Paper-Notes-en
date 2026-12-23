@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66f1e776c9701621
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/gui-shift_enhancing_vlm-based_gui_agents_through_self-supervised_reinforcement_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/gui-shift_enhancing_vlm-based_gui_agents_through_self-supervised_reinforcement_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUI-Shift: Enhancing VLM-Based GUI Agents through Self-supervised Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NakMHPljT7](https://openreview.net/forum?id=NakMHPljT7)  
 **Code**: https://github.com/UbiquitousLearning/GUI-Shift (To be open-sourced)  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: GUI Agent, Self-supervised Learning, Inverse Dynamics, GRPO, Reinforcement Learning
+**Keywords**: GUI Agent, Self-supervised Learning, Inverse Dynamics, GRPO, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/gui-shift_enhancing_vlm-based_gui_agents_through_self-supervised_reinforcement_l/](https://en.papernotes.org/ICLR2026/llm_agent/gui-shift_enhancing_vlm-based_gui_agents_through_self-supervised_reinforcement_l/)  
 
 ## TL;DR
 This paper proposes **K-step GUI Transition**, a self-supervised inverse dynamics task that predicts the first action to trigger a state transition given only a pair of screenshots $(S_t, S_{t+k})$, thereby eliminating the need for natural language instruction labels. By combining the GUI-Shift reinforcement learning framework (based on GRPO) with data filtering, multiple VLMs achieved up to an 11.2% Gain on GUI automation tasks using only 2K samples, with zero-shot transferability to GUI grounding tasks.

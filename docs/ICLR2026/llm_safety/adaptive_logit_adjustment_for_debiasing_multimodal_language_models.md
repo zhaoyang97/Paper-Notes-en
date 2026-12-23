@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6428ad36bd634f1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Logit Adjustment for Debiasing Multimodal Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=u02Tgg4UYg](https://openreview.net/forum?id=u02Tgg4UYg)  
 **Code**: Yes (The paper claims it is open-sourced on GitHub; link TBD)  
 **Area**: Safety  
-**Keywords**: Multimodal debiasing, logit adjustment, fairness, integrated gradients, post-processing intervention
+**Keywords**: Multimodal debiasing, logit adjustment, fairness, integrated gradients, post-processing intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/)  
 
 ## TL;DR
 ALA is a **post-processing** debiasing method. During each step of autoregressive generation, it utilizes external image and text classifiers to measure the discrepancy between the "attributes the image should have" and the "current bias expressed in the text." It then performs proportional fine-tuning **only on the logits of bias-related tokens** along the gradient direction. This aligns image-text attributes or neutralizes harmful stereotypes without modifying internal representations or retraining, while maintaining model utility.

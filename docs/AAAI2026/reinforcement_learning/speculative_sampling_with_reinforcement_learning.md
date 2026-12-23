@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ac6e9527da934c7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speculative Sampling with Reinforcement Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.12212](https://arxiv.org/abs/2601.12212)  
 **Code**: [github.com/wmd3i/ReSpS](https://github.com/wmd3i/ReSpS)  
 **Area**: Reinforcement Learning
-**Keywords**: Speculative Sampling, LLM Inference Acceleration, Reinforcement Learning, Draft Tree Optimization, PPO
+**Keywords**: Speculative Sampling, LLM Inference Acceleration, Reinforcement Learning, Draft Tree Optimization, PPO  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/](https://en.papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/)  
 
 ## TL;DR
 

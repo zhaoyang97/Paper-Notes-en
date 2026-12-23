@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6a5092974e0a756
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # FMIP: Joint Continuous-Integer Flow for Mixed-Integer Linear Programming
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kyvW6S0u3z](https://openreview.net/forum?id=kyvW6S0u3z)  
 **Code**: https://github.com/Lhongpei/FMIP  
 **Area**: Optimization / Generative Models / Flow Matching  
-**Keywords**: Mixed-Integer Linear Programming, Flow Matching, Joint Distribution Modeling, Guided Sampling, Learned Heuristics
+**Keywords**: Mixed-Integer Linear Programming, Flow Matching, Joint Distribution Modeling, Guided Sampling, Learned Heuristics  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/](https://en.papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/)  
 
 ## TL;DR
 Addressing the limitation that existing generative MILP heuristics only model integer variables and ignore integer-continuous coupling, FMIP utilizes flow matching to jointly model the solution distribution on the "integer + continuous" mixed solution space. Utilizing this complete solution candidate, it designs a holistic guidance mechanism to push the generation trajectory toward "better and more feasible" solutions, reducing the primal gap by an average of 41.34% across 8 standard benchmarks.

@@ -18,9 +18,13 @@ date: 2026-05-08
 content_hash: 29712f81620a3455
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/morphtok_morphologically_grounded_tokenization_for_indian_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/morphtok_morphologically_grounded_tokenization_for_indian_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # MorphTok: Morphologically Grounded Tokenization for Indian Languages
 
-**Conference**: ICML 2025 (TokShop Workshop)
+**Conference**: ICML 2025 (TokShop Workshop)  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/morphtok_morphologically_grounded_tokenization_for_indian_languages/](https://en.papernotes.org/ICML2025/segmentation/morphtok_morphologically_grounded_tokenization_for_indian_languages/)  
 
 **arXiv**: [2504.10335](https://arxiv.org/abs/2504.10335)
 

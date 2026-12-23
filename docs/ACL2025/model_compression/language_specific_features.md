@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e386ad01e464aa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/language_specific_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/language_specific_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Language-Specific Features in Large Language Models via Sparse Autoencoders
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.05111](https://arxiv.org/abs/2505.05111)  
 **Code**: [https://github.com/Aatrox103/multilingual-llm-features](https://github.com/Aatrox103/multilingual-llm-features)  
 **Area**: Model Compression  
-**Keywords**: Sparse Autoencoders, Multilingual LLM, Language-Specific Features, mechanistic interpretability, Steering Vectors
+**Keywords**: Sparse Autoencoders, Multilingual LLM, Language-Specific Features, mechanistic interpretability, Steering Vectors  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/language_specific_features/](https://en.papernotes.org/ACL2025/model_compression/language_specific_features/)  
 
 ## TL;DR
 

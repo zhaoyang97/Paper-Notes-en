@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 435a1adf6f832d71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can MLLMs Reason Beyond Language? VisReason: A Comprehensive Benchmark for Vision-Centric Reasoning
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.25364](https://arxiv.org/abs/2605.25364)  
 **Code**: https://github.com/CASIA-IVA-Lab/VisReason  
 **Area**: Multimodal VLM / Visual Reasoning / Benchmark  
-**Keywords**: Vision-centric reasoning, multimodal evaluation, visual grounding, CoT, capability diagnosis
+**Keywords**: Vision-centric reasoning, multimodal evaluation, visual grounding, CoT, capability diagnosis  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/](https://en.papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/)  
 
 ## TL;DR
 VisReason constructs a multimodal benchmark containing 1,505 daily visual reasoning problems to specifically test whether models can reason directly based on visual evidence. Results show that even the strongest model achieves an average accuracy of only 47.5%, significantly lower than the human performance of 71.4%, and that CoT and larger reasoning budgets provide limited improvements.

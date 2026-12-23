@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: b378e12a500124fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Aware Minimization: Implicit Bias for Sparsity
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: b378e12a500124fd
 **Code**: Included with the paper (Appendix G)  
 **Area**: optimization  
 **Keywords**: implicit bias, sparse training, mirror flow, Riemannian gradient flow, hyperbolic geometry, sign flip, over-parameterization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/](https://en.papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/)  
 
 ## TL;DR
 HAM alternates a lightweight "hyperbolic mirror step" with a standard optimizer step. Without increasing parameters or memory, it replicates the sparse implicit bias brought by `m⊙w` pointwise over-parameterization, while fixing its inherent "inverse metric collapse" near the origin that stalls sign flips, leading to gains in both dense and sparse training.

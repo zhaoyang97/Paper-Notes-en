@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 333cfde590d6bdfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evoking User Memory: Personalizing LLM via Recollection-Familiarity Adaptive Retrieval
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.09250](https://arxiv.org/abs/2603.09250)  
 **Code**: See paper Reproducibility Statement  
 **Area**: Personalization / Information Retrieval  
-**Keywords**: LLM Personalization, Memory Retrieval, Dual-Process Theory, Adaptive Retrieval, Cognitive Science
+**Keywords**: LLM Personalization, Memory Retrieval, Dual-Process Theory, Adaptive Retrieval, Cognitive Science  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/](https://en.papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/)  
 
 ## TL;DR
 

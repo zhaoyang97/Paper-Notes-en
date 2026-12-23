@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f447a1ee735cef6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/implicit_regularisation_in_diffusion_models_an_algorithm-dependent_generalisatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/implicit_regularisation_in_diffusion_models_an_algorithm-dependent_generalisatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Regularisation in Diffusion Models: An Algorithm-Dependent Generalisation Analysis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3lSqgESdPu](https://openreview.net/forum?id=3lSqgESdPu)  
 **Code**: None (Theoretical)  
 **Area**: Learning Theory / Diffusion Models / Generalization Analysis  
-**Keywords**: Diffusion Models, Implicit Regularization, Algorithmic Stability, Generalization Bounds, Score Matching
+**Keywords**: Diffusion Models, Implicit Regularization, Algorithmic Stability, Generalization Bounds, Score Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/implicit_regularisation_in_diffusion_models_an_algorithm-dependent_generalisatio/](https://en.papernotes.org/ICLR2026/learning_theory/implicit_regularisation_in_diffusion_models_an_algorithm-dependent_generalisatio/)  
 
 ## TL;DR
 This paper proposes "score stability," an **algorithm-dependent** generalization analysis framework that directly translates the sensitivity of a diffusion model to a single training sample into an upper bound on the generalization gap. Using this framework, the authors reveal three previously overlooked sources of implicit regularization: the denoising objective itself, the coarse-grained discretization of the sampler, and the gradient noise of SGD.

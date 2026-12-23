@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e2ed677492f3f92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformers without Normalization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10622](https://arxiv.org/abs/2503.10622)  
 **Code**: [https://jiachenzhu.github.io/DyT](https://jiachenzhu.github.io/DyT)  
 **Area**: Self-Supervised Learning / Network Architecture  
-**Keywords**: Dynamic Tanh, Normalization Alternative, LayerNorm, Transformer Architecture, Activation Compression
+**Keywords**: Dynamic Tanh, Normalization Alternative, LayerNorm, Transformer Architecture, Activation Compression  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/](https://en.papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/)  
 
 ## TL;DR
 

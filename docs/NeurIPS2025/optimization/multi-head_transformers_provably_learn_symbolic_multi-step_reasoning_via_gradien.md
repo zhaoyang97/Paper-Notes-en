@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2362b608ff1ef80b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/multi-head_transformers_provably_learn_symbolic_multi-step_reasoning_via_gradien/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/multi-head_transformers_provably_learn_symbolic_multi-step_reasoning_via_gradien/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-head Transformers Provably Learn Symbolic Multi-step Reasoning via Gradient Descent
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.08222](https://arxiv.org/abs/2508.08222)  
 **Code**: None  
 **Area**: Optimization / Theoretical Analysis
-**Keywords**: Transformer, multi-step reasoning, Chain-of-Thought, gradient descent dynamics, attention head specialization
+**Keywords**: Transformer, multi-step reasoning, Chain-of-Thought, gradient descent dynamics, attention head specialization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/multi-head_transformers_provably_learn_symbolic_multi-step_reasoning_via_gradien/](https://en.papernotes.org/NeurIPS2025/optimization/multi-head_transformers_provably_learn_symbolic_multi-step_reasoning_via_gradien/)  
 
 ## TL;DR
 

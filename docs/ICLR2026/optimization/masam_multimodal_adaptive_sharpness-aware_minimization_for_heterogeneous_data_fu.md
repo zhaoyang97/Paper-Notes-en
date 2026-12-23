@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3316e8de014b3e3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASAM: Multimodal Adaptive Sharpness-Aware Minimization for Heterogeneous Data Fusion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3316e8de014b3e3f
 **Code**: [https://github.com/Orange2107/MASAM-Multimodal-Adaptive-SAM](https://github.com/Orange2107/MASAM-Multimodal-Adaptive-SAM)  
 **Area**: Multimodal Optimization / Balanced Multimodal Learning  
 **Keywords**: Modality Imbalance, Sharpness-Aware Minimization, Loss Surface Flatness, Heterogeneous Data Fusion, Adaptive Perturbation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/](https://en.papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/)  
 
 ## TL;DR
 The authors adapt SAM, originally used in unimodal learning to find flat minima, into a "modality-adaptive" version. By using an adaptive perturbation score, the method identifies the current dominant modality and applies a decoupled perturbation only to it along the fusion gradient direction. This simultaneously mitigates modality imbalance and pulls each modality's encoder into flat regions during heterogeneous fusion.

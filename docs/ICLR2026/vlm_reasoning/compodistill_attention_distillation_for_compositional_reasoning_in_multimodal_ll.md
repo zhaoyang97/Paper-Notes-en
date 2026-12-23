@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10344be059204907
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompoDistill: Attention Distillation for Compositional Reasoning in Multimodal LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Wa9Bg9b50B](https://openreview.net/forum?id=Wa9Bg9b50B)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / LLM Reasoning / Knowledge Distillation  
-**Keywords**: Multimodal Large Language Models, Knowledge Distillation, Visual Attention Alignment, Compositional Reasoning, Visual Perception
+**Keywords**: Multimodal Large Language Models, Knowledge Distillation, Visual Attention Alignment, Compositional Reasoning, Visual Perception  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/](https://en.papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/)  
 
 ## TL;DR
 CompoDistill finds that existing knowledge distillation (KD) for Multimodal Large Language Models (MLLMs) only acquires "visual recognition" but fails in "visual perception," rooted in the misalignment of visual attention distributions between teacher and student. It introduces a VAT module to align student visual attention to the teacher and a TAF module to reuse the teacher's adapter. With a three-stage training strategy, it elevates a 2B student's Compositional Reasoning (CR) average from 61.5 to 66.7, approaching a 4B teacher without degrading VQA performance.

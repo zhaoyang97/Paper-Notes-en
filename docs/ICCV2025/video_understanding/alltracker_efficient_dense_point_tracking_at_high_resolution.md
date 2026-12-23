@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 144a8f9fa8303075
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/alltracker_efficient_dense_point_tracking_at_high_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/alltracker_efficient_dense_point_tracking_at_high_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # AllTracker: Efficient Dense Point Tracking at High Resolution
 
 **Conference**: ICCV 2025  
 **arXiv**: [2506.07310](https://arxiv.org/abs/2506.07310)  
 **Code**: [https://alltracker.github.io](https://alltracker.github.io)  
 **Area**: Video Understanding / Dense Point Tracking  
-**Keywords**: dense point tracking, optical flow, long-range correspondence, high-resolution tracking, recurrent network
+**Keywords**: dense point tracking, optical flow, long-range correspondence, high-resolution tracking, recurrent network  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/alltracker_efficient_dense_point_tracking_at_high_resolution/](https://en.papernotes.org/ICCV2025/video_understanding/alltracker_efficient_dense_point_tracking_at_high_resolution/)  
 
 ## TL;DR
 AllTracker reformulates point tracking as a multi-frame long-range optical flow problem, iteratively refining correspondence estimates on low-resolution grids via 2D convolutions and pixel-aligned temporal attention, followed by upsampling. With only 16M parameters, it achieves state-of-the-art accuracy and enables high-resolution (768×1024) dense tracking of all pixels at speeds approaching optical flow methods.

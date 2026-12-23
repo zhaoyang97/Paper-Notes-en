@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5e75d2bd598c83c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/mitigating_confounding_in_speech-based_dementia_detection_through_weight_masking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/mitigating_confounding_in_speech-based_dementia_detection_through_weight_masking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Confounding in Speech-Based Dementia Detection through Weight Masking
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05610](https://arxiv.org/abs/2506.05610)  
 **Code**: [GitHub](https://github.com/LinguisticAnomalies/DualFilter.git)  
 **Area**: Audio & Speech  
-**Keywords**: dementia detection, confounding bias, weight masking, Transformer debiasing, gender fairness
+**Keywords**: dementia detection, confounding bias, weight masking, Transformer debiasing, gender fairness  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/mitigating_confounding_in_speech-based_dementia_detection_through_weight_masking/](https://en.papernotes.org/ACL2025/audio_speech/mitigating_confounding_in_speech-based_dementia_detection_through_weight_masking/)  
 
 ## TL;DR
 

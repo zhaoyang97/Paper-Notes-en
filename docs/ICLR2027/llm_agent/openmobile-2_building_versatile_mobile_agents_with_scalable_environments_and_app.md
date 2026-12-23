@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 66759dbf4d5020ce
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.14157](https://arxiv.org/abs/2610.14157)  
 **OpenReview**: [https://openreview.net/forum?id=y9sRfrKe7T](https://openreview.net/forum?id=y9sRfrKe7T)  
 **Area**: LLM Agent  
-**Keywords**: Mobile Agents, Environment Scaling, Commercial App Simulation, Hybrid GUI and App-Native Tools, Verifiable Reinforcement Learning
+**Keywords**: Mobile Agents, Environment Scaling, Commercial App Simulation, Hybrid GUI and App-Native Tools, Verifiable Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/](https://en.papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/)  
 
 ## TL;DR
 OpenMobile-2 introduces MobileGym++, a controllable 110+ app playground combining 35 replicated commercial apps with Android emulator apps, releases 11.6K SFT trajectories and 2,475 verifiable RL tasks, and unifies GUI actions with app-native tool calls over shared state—reaching 79.9 on AndroidWorld, 50.4 on MobileWorld, and lifting real-device SPA-Bench performance from 31.9 to 59.6.

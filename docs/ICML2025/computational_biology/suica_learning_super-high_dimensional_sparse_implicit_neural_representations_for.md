@@ -15,7 +15,12 @@ date: 2026-05-08
 content_hash: efc53ce1bc66cb64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/suica_learning_super-high_dimensional_sparse_implicit_neural_representations_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/suica_learning_super-high_dimensional_sparse_implicit_neural_representations_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # SUICA: Learning Super-high Dimensional Sparse Implicit Neural Representations for Spatial Transcriptomics
+
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/suica_learning_super-high_dimensional_sparse_implicit_neural_representations_for/](https://en.papernotes.org/ICML2025/computational_biology/suica_learning_super-high_dimensional_sparse_implicit_neural_representations_for/)  
 
 ---
 

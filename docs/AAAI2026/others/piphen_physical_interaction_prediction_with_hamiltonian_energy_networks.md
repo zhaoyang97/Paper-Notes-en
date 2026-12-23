@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 41a3440ad669c596
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/piphen_physical_interaction_prediction_with_hamiltonian_energy_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/piphen_physical_interaction_prediction_with_hamiltonian_energy_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIPHEN: Physical Interaction Prediction with Hamiltonian Energy Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16200](https://arxiv.org/abs/2511.16200)  
 **Code**: None  
 **Area**: Other
-**Keywords**: multi-robot collaboration, semantic communication, Hamiltonian energy networks, knowledge distillation, physical interaction prediction
+**Keywords**: multi-robot collaboration, semantic communication, Hamiltonian energy networks, knowledge distillation, physical interaction prediction  
+**Web**: [https://en.papernotes.org/AAAI2026/others/piphen_physical_interaction_prediction_with_hamiltonian_energy_networks/](https://en.papernotes.org/AAAI2026/others/piphen_physical_interaction_prediction_with_hamiltonian_energy_networks/)  
 
 ## TL;DR
 

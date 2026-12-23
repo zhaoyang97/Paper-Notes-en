@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 90722e70f69c399f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/) for clean math rendering, diagrams, and cross-venue search.
+
 # Presenting a Paper is an Art: Self-Improvement Aesthetic Agents for Academic Presentations
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 90722e70f69c399f
 **Project Page**: [https://evopresent.github.io/](https://evopresent.github.io/)  
 **Code**: To be confirmed  
 **Area**: Agent / Multimodal / Reinforcement Learning  
-**Keywords**: Academic Presentation Generation, Multi-Agent, Aesthetic Evaluation, Multi-task GRPO, Self-improvement
+**Keywords**: Academic Presentation Generation, Multi-Agent, Aesthetic Evaluation, Multi-task GRPO, Self-improvement  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/](https://en.papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/)  
 
 ## TL;DR
 EvoPresent connects four agents—Storyline, Scholar, Design, and Checker—into a "draft-feedback-revision" self-improvement pipeline, transforming papers into narrative-driven, aesthetically pleasing presentation videos with virtual explanations. Its core is PresAesth, an aesthetic model trained via multi-task reinforcement learning, which provides reliable scoring, defect diagnosis, and comparative feedback, enabling the system to iterate autonomously with minimal labeled data.

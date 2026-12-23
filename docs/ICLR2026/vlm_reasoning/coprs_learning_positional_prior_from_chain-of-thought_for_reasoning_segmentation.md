@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c0c4f843e4bfa11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoPRS: Learning Positional Prior from Chain-of-Thought for Reasoning Segmentation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Fcsop01h40](https://openreview.net/forum?id=Fcsop01h40)  
 **Code**: https://github.com/ZhenyuLU-Heliodore/CoPRS  
 **Area**: Multimodal VLM / Reasoning Segmentation  
-**Keywords**: Reasoning Segmentation, Chain-of-Thought, Positional Prior, Heatmap, GRPO
+**Keywords**: Reasoning Segmentation, Chain-of-Thought, Positional Prior, Heatmap, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/](https://en.papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/)  
 
 ## TL;DR
 CoPRS enables multimodal large models to perform chain-of-thought reasoning before outputting a "focus token," which is converted into a dense, differentiable heatmap serving as a positional prior. A lightweight decoder سپس refines this prior into a segmentation mask, achieving SOTA performance on RefCOCO series and ReasonSeg with interpretably aligned reasoning and segmentation.

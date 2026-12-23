@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cef5546e459f215
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/vgr_visual_grounded_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/vgr_visual_grounded_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGR: Visual Grounded Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kDhAiaGzrn](https://openreview.net/forum?id=kDhAiaGzrn)  
 **Code**: https://huggingface.co/BytedanceDouyinContent/VGR (Data public)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Reasoning, Visual Grounding, Visual Memory Replay, Chain-of-Thought, SFT Data Construction
+**Keywords**: Multimodal Reasoning, Visual Grounding, Visual Memory Replay, Chain-of-Thought, SFT Data Construction  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/vgr_visual_grounded_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/vgr_visual_grounded_reasoning/)  
 
 ## TL;DR
 VGR enables Multimodal Large Language Models (MLLMs) to "replay visual memory" during the thinking process—autonomously framing key regions during reasoning and retrieving high-resolution visual tokens to continue thinking. Coupled with a set of VGR-SFT data containing grounding signals, it significantly outperforms baselines on fine-grained image understanding tasks such as ChartQA, AI2D, and MMStar, while using only 30% of LLaVA-NeXT's visual tokens.

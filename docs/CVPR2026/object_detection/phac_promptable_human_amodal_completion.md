@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45d37e6d1aa2c534
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/phac_promptable_human_amodal_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/phac_promptable_human_amodal_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PHAC: Promptable Human Amodal Completion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14741](https://arxiv.org/abs/2603.14741)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Human amodal completion, Diffusion models, ControlNet, Pose-guided generation, Image inpainting
+**Keywords**: Human amodal completion, Diffusion models, ControlNet, Pose-guided generation, Image inpainting  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/phac_promptable_human_amodal_completion/](https://en.papernotes.org/CVPR2026/object_detection/phac_promptable_human_amodal_completion/)  
 
 ## TL;DR
 

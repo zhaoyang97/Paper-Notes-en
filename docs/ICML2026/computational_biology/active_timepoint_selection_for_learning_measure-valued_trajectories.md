@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 203322008b16810e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/active_timepoint_selection_for_learning_measure-valued_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/active_timepoint_selection_for_learning_measure-valued_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Timepoint Selection for Learning Measure-Valued Trajectories
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 203322008b16810e
 **Code**: https://github.com/nicolashuynh/active_wass  
 **Area**: Time Series / Measure-Valued Trajectory Learning  
 **Keywords**: Active Sampling, Wasserstein Trajectory, Linearized Optimal Transport, Gaussian Process, Single-cell Time Series  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/active_timepoint_selection_for_learning_measure-valued_trajectories/](https://en.papernotes.org/ICML2026/computational_biology/active_timepoint_selection_for_learning_measure-valued_trajectories/)  
 
 ## TL;DR
 This paper investigates "when a distribution snapshot is most valuable to sample." It uses Linearized Optimal Transport (LOT) to linearize measure trajectories in Wasserstein space and employs a multi-output Gaussian Process (GP) with time warping to provide epistemic uncertainty, enabling the active selection of timepoints that best reduce trajectory reconstruction error.

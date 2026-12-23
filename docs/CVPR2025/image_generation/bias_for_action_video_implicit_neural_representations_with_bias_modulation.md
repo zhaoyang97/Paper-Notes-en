@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d1abf24b13994ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/bias_for_action_video_implicit_neural_representations_with_bias_modulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/bias_for_action_video_implicit_neural_representations_with_bias_modulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias for Action: Video Implicit Neural Representations with Bias Modulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.09277](https://arxiv.org/abs/2501.09277)  
 **Code**: None (not mentioned)  
 **Area**: Image Generation  
-**Keywords**: Implicit Neural Representation, Video Modeling, Bias Modulation, Slow-Motion Generation, Video Inpainting
+**Keywords**: Implicit Neural Representation, Video Modeling, Bias Modulation, Slow-Motion Generation, Video Inpainting  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/bias_for_action_video_implicit_neural_representations_with_bias_modulation/](https://en.papernotes.org/CVPR2025/image_generation/bias_for_action_video_implicit_neural_representations_with_bias_modulation/)  
 
 ## TL;DR
 Proposes ActINR, which achieves continuous video representation by sharing weights across frames and modeling motion solely through biases in INR. Under 10× slow-motion, 4× spatial + 2× temporal super-resolution, video denoising, and inpainting tasks, it significantly outperforms existing methods (with average improvements of 3-6dB).

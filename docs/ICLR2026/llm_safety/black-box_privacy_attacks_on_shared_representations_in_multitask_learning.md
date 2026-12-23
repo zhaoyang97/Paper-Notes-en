@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 07c26ade5b5ad5c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Black-Box Privacy Attacks on Shared Representations in Multitask Learning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 07c26ade5b5ad5c6
 **Code**: https://github.com/johnmath/task-inference-attacks  
 **Area**: Safety  
 **Keywords**: Multitask Learning, Shared Representations, Task Inference, Privacy Leakage, Black-box Attack  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/](https://en.papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/)  
 
 ## TL;DR
 This paper proposes the "task-inference" threat model, demonstrating that by querying the shared representation of multitask learning (MTL) in a black-box manner and obtaining embeddings for samples of the same task, an attacker can determine whether a specific task was included in the training set. This is achieved without training shadow models or using any reference data, leveraging the strong collaborative dependency between embeddings of the same task.

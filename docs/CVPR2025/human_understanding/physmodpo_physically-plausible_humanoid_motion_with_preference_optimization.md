@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd55adf4a47b3468
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysMoDPO: Physically-Plausible Humanoid Motion with Preference Optimization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13228](https://arxiv.org/abs/2603.13228)  
 **Code**: [https://mael-zys.github.io/PhysMoDPO/](https://mael-zys.github.io/PhysMoDPO/)  
 **Area**: LLM Alignment / Human Motion Generation  
-**Keywords**: Motion Generation, DPO, Physical Plausibility, Humanoid Robot, Whole-Body Controller
+**Keywords**: Motion Generation, DPO, Physical Plausibility, Humanoid Robot, Whole-Body Controller  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/](https://en.papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/)  
 
 ## TL;DR
 This paper proposes PhysMoDPO, which applies Direct Preference Optimization (DPO) to text-driven human motion generation. By integrating a Whole-Body Controller (WBC) into the training pipeline to calculate physics-based rewards and construct preference data, the generated motions satisfy both physical constraints and text instructions. Zero-shot deployment is achieved on the Unitree G1 robot.

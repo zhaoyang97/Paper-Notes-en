@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1489ce7766b5ae7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Generative Geospatial Diffusion Models Excel as Discriminative Geospatial Foundation Models?
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07890](https://arxiv.org/abs/2503.07890)  
 **Code**: [https://github.com/yurujaja/SatDiFuser](https://github.com/yurujaja/SatDiFuser)  
 **Area**: Semantic Segmentation / Remote Sensing
-**Keywords**: Remote Sensing Foundation Models, Diffusion Models, Feature Fusion, Self-Supervised Learning, Satellite Imagery
+**Keywords**: Remote Sensing Foundation Models, Diffusion Models, Feature Fusion, Self-Supervised Learning, Satellite Imagery  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/](https://en.papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/)  
 
 ## TL;DR
 

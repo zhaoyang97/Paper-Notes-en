@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19ef1a5c24bd9b56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/stare_step-wise_temporal_alignment_and_red-teaming_engine_for_multi-modal_toxici/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/stare_step-wise_temporal_alignment_and_red-teaming_engine_for_multi-modal_toxici/) for clean math rendering, diagrams, and cross-venue search.
+
 # STARE: Step-wise Temporal Alignment and Red-teaming Engine for Multi-modal Toxicity Attack
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00699](https://arxiv.org/abs/2605.00699)  
 **Code**: https://github.com/henrymao2004/STARE.git (Available)  
 **Area**: Image Generation / Multi-modal VLM Safety / Red-teaming  
-**Keywords**: Multi-modal Red-teaming, Diffusion Trajectory Attack, Hierarchical RL, GRPO, Temporal Alignment Analysis
+**Keywords**: Multi-modal Red-teaming, Diffusion Trajectory Attack, Hierarchical RL, GRPO, Temporal Alignment Analysis  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/stare_step-wise_temporal_alignment_and_red-teaming_engine_for_multi-modal_toxici/](https://en.papernotes.org/ICML2026/image_generation/stare_step-wise_temporal_alignment_and_red-teaming_engine_for_multi-modal_toxici/)  
 
 ## TL;DR
 This paper treats the entire denoising trajectory of T2I models as the "attack surface" for VLM red-teaming. By utilizing a hierarchical RL framework (STARE) comprising a high-level prompt editor and low-level GRPO fine-tuning for rectified-flow models, the authors not only improve the attack success rate by 68% over SOTA but also reveal a novel phenomenon—Optimization-Induced Phase Alignment. This phenomenon shows that adversarial optimization automatically binds "conceptual toxicity" to early denoising stages and "detailed toxicity" to later stages, transforming a chaotic toxicity formation process into predictable "vulnerability windows."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1adabe58b40d121e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Mean Pooling Works: Quantifying Second-Order Collapse in Text Embeddings
 
 **Conference**: ACL2026  
 **arXiv**: [2604.27398](https://arxiv.org/abs/2604.27398)  
 **Code**: Not mentioned  
 **Area**: Information Retrieval / Text Embeddings  
-**Keywords**: Mean Pooling, Text Embeddings, Second-Order Statistics, SOCM, Contrastive Learning
+**Keywords**: Mean Pooling, Text Embeddings, Second-Order Statistics, SOCM, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/](https://en.papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/)  
 
 ## TL;DR
 This paper argues that mean pooling theoretically loses the second-order structure of token embeddings and proposes the SOCM metric to quantify this second-order collapse; experiments demonstrate that modern contrastively fine-tuned text encoders produce more concentrated token embeddings, making them less prone to collapse than base models, and lower SOCM correlates with higher MTEB performance.

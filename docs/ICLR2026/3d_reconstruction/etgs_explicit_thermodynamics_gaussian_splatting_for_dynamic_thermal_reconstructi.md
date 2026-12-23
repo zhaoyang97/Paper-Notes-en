@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f7dd2d3f8a8364f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETGS: Explicit Thermodynamics Gaussian Splatting for Dynamic Thermal Reconstruction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P2Nw2LMkjH](https://openreview.net/forum?id=P2Nw2LMkjH)  
 **Code**: https://github.com/jankin-wang/ETGS  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Thermal Reconstruction, Dynamic Scenes, Thermodynamic Modeling, Closed-form Solution
+**Keywords**: Gaussian Splatting, Thermal Reconstruction, Dynamic Scenes, Thermodynamic Modeling, Closed-form Solution  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/](https://en.papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/)  
 
 ## TL;DR
 ETGS embeds an explicit thermodynamic model, where each Gaussian follows a first-order heat transfer ODE, into 3D Gaussian Splatting. By deriving an analytical closed-form solution for the ODE that can be directly evaluated at any time, ETGS reconstructs rapidly changing dynamic thermal scenes with training and rendering efficiency close to static 3DGS, achieving an average PSNR ~5 dB higher than previous state-of-the-art methods on the self-built RHD dataset.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce4d034839bd31e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/transition_models_rethinking_the_generative_learning_objective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/transition_models_rethinking_the_generative_learning_objective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transition Models: Rethinking the Generative Learning Objective
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Transition_Models_Rethinking_the_Generative_Learning_Objective_CVPR_2026_paper.html)  
 **Code**: https://github.com/WZDTHU/TiM  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: State Transition, Any-step Sampling, PF-ODE, Consistency Models, Generative Objective
+**Keywords**: State Transition, Any-step Sampling, PF-ODE, Consistency Models, Generative Objective  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/transition_models_rethinking_the_generative_learning_objective/](https://en.papernotes.org/CVPR2026/image_generation/transition_models_rethinking_the_generative_learning_objective/)  
 
 ## TL;DR
 TiM generalizes the "infinitesimal step" PF-ODE supervision of diffusion models into a **state transition identity that holds exactly for any time interval $\Delta t$**. This allows an 865M small model to both perform 1-step generation and improve monotonically with increased sampling steps, outperforming SD3.5 (8B) and FLUX.1 (12B) despite its significantly smaller parameter count on GenEval.

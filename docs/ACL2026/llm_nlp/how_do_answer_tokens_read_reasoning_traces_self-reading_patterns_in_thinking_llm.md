@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de6a843668c762cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/how_do_answer_tokens_read_reasoning_traces_self-reading_patterns_in_thinking_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/how_do_answer_tokens_read_reasoning_traces_self-reading_patterns_in_thinking_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Do Answer Tokens Read Reasoning Traces? Self-Reading Patterns in Thinking LLMs
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: de6a843668c762cc
 **Code**: None  
 **Area**: LLM/NLP  
 **Keywords**: Reasoning models, self-reading patterns, attention analysis, activation steering, quantitative reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/how_do_answer_tokens_read_reasoning_traces_self-reading_patterns_in_thinking_llm/](https://en.papernotes.org/ACL2026/llm_nlp/how_do_answer_tokens_read_reasoning_traces_self-reading_patterns_in_thinking_llm/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ tags:
 content_hash: 5954823d28ff2590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Selection Effect: Why Compact LLM Verifiers for Emotion Classification Fail Behind Encoder Confidence Gates
 
 **Conference**: EMNLP 2026  
 **Paper**: [https://aclanthology.org/2026.emnlp-main.1049/](https://aclanthology.org/2026.emnlp-main.1049/)  
 **Code**: [https://github.com/tikhomirovd/selective-emotion-classification](https://github.com/tikhomirovd/selective-emotion-classification)  
 **Area**: Reasoning  
-**Keywords**: Selective Prediction, LLM Verifiers, Emotion Classification, Confidence Gating, Conformal Prediction
+**Keywords**: Selective Prediction, LLM Verifiers, Emotion Classification, Confidence Gating, Conformal Prediction  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_b/](https://en.papernotes.org/EMNLP2026/llm_reasoning/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_b/)  
 
 ## TL;DR
 Cascading compact LLM verifiers behind confidence gates fails to improve the cost-quality Pareto frontier when an in-domain supervised encoder exists, because gating induces a selection effect that isolates inherently ambiguous and minority-heavy examples where LLMs offer no advantage over the encoder itself.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6cbf64c7db571873
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards RAW Object Detection in Diverse Conditions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15678](https://arxiv.org/abs/2411.15678)  
 **Code**: [GitHub](https://github.com/lzyhha/AODRaw)  
 **Area**: Object Detection  
-**Keywords**: RAW Image Detection, Adverse Condition Perception, Cross-Domain Distillation, Dataset
+**Keywords**: RAW Image Detection, Adverse Condition Perception, Cross-Domain Distillation, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/](https://en.papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/)  
 
 ## TL;DR
 

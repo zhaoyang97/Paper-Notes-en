@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4593f7c43ef6256c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparsity as a Key: Unlocking New Insights from Latent Structures for Out-of-Distribution Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.26409](https://arxiv.org/abs/2604.26409)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Sparse Autoencoders, OOD Detection, ViT Interpretability, Class Activation Profiles, KL Divergence Score
+**Keywords**: Sparse Autoencoders, OOD Detection, ViT Interpretability, Class Activation Profiles, KL Divergence Score  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/](https://en.papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/)  
 
 ## TL;DR
 This paper applies Top-k Sparse Autoencoders (SAE) to the ViT [CLS] token for the first time, disentangling entangled dense features into an interpretable sparse latent space. It finds that ID samples of the same class form stable "Class Activation Profiles" (CAP), whereas OOD samples, despite activating core features of the predicted class, fail to replicate the energy distribution shape. Based on this, it proposes the EPD score, achieving the best average FPR95 (40.96%) across multiple benchmarks.

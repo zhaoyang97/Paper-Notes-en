@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be2b70047c72f20d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/rayzer_a_self-supervised_large_view_synthesis_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/rayzer_a_self-supervised_large_view_synthesis_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # RayZer: A Self-supervised Large View Synthesis Model
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.00702](https://arxiv.org/abs/2505.00702)  
 **Code**: [Project Page](https://hwjiang1510.github.io/RayZer/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Self-supervised Learning, Novel View Synthesis, Camera Pose Estimation, Plücker Rays, Transformer
+**Keywords**: Self-supervised Learning, Novel View Synthesis, Camera Pose Estimation, Plücker Rays, Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/rayzer_a_self-supervised_large_view_synthesis_model/](https://en.papernotes.org/ICCV2025/3d_reconstruction/rayzer_a_self-supervised_large_view_synthesis_model/)  
 
 ## TL;DR
 

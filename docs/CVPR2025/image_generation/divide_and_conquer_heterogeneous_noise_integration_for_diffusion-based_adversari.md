@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eff3331ff7c16bd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/divide_and_conquer_heterogeneous_noise_integration_for_diffusion-based_adversari/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/divide_and_conquer_heterogeneous_noise_integration_for_diffusion-based_adversari/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide and Conquer: Heterogeneous Noise Integration for Diffusion-based Adversarial Purification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01407](https://arxiv.org/abs/2503.01407)  
 **Code**: [GitHub](https://github.com/GaozhengPei/Purification)  
 **Area**: Image Generation/Adversarial Robustness  
-**Keywords**: Adversarial Purification, Diffusion Models, Heterogeneous Noise, Attention Mask, Adversarial Defense
+**Keywords**: Adversarial Purification, Diffusion Models, Heterogeneous Noise, Attention Mask, Adversarial Defense  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/divide_and_conquer_heterogeneous_noise_integration_for_diffusion-based_adversari/](https://en.papernotes.org/CVPR2025/image_generation/divide_and_conquer_heterogeneous_noise_integration_for_diffusion-based_adversari/)  
 
 ## TL;DR
 

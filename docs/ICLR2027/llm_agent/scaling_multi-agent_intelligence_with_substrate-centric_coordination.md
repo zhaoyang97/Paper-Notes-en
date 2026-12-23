@@ -14,13 +14,17 @@ content_hash: 2286e0d1fcc4b9cf
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Multi-Agent Intelligence with Substrate-Centric Coordination
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.16120](https://arxiv.org/abs/2610.16120)  
 **OpenReview**: [https://openreview.net/forum?id=70D4hbURD3](https://openreview.net/forum?id=70D4hbURD3)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Substrate-Centric Coordination, Citation-Weighted Retrieval, Asynchronous Communication, Scalability
+**Keywords**: Multi-Agent Systems, Substrate-Centric Coordination, Citation-Weighted Retrieval, Asynchronous Communication, Scalability  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/](https://en.papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/)  
 
 ## TL;DR
 This paper introduces ScaleMAS, a substrate-centric coordination framework where asynchronous LLM agents interact through an append-only datastore of linked messages with bounded, citation-weighted retrieval, outperforming agent-centric and blackboard baselines at lower compute while scaling up to 128 agents and tolerating mid-run failures.

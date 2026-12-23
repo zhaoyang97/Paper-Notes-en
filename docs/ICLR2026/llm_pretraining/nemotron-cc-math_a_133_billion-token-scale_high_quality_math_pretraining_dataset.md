@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 63ba614ecb779cec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nemotron-CC-Math: A 133 Billion-Token-Scale High Quality Math Pretraining Dataset
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 63ba614ecb779cec
 **Code**: [NVIDIA-NeMo/Curator (tutorials/math)](https://github.com/NVIDIA-NeMo/Curator/tree/main/tutorials/math) · [Dataset](https://huggingface.co/datasets/nvidia/Nemotron-CC-Math-v1)  
 **Area**: LLM Pre-training Data / Math Corpus Construction  
 **Keywords**: Math Pre-training Corpus, Common Crawl, HTML Extraction, LaTeX Standardization, Data Cleaning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/](https://en.papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/)  
 
 ## TL;DR
 A domain-agnostic pipeline utilizing "lynx layout rendering + lightweight LLM cleaning" is proposed to reliably extract and standardize math/code content from Common Crawl. This constructs Nemotron-CC-Math (133B tokens), the highest-quality open-source math pre-training corpus to date, which consistently outperforms FineMath, MegaMath, and OpenWebMath across math, code, and general knowledge tasks.

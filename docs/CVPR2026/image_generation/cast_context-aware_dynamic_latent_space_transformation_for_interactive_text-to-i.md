@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82bcf7155bf99684
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cast_context-aware_dynamic_latent_space_transformation_for_interactive_text-to-i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cast_context-aware_dynamic_latent_space_transformation_for_interactive_text-to-i/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAST: Context-Aware Dynamic Latent Space Transformation for Interactive Text-to-Image Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_CAST_Context-Aware_Dynamic_Latent_Space_Transformation_for_Interactive_Text-to-Image_Retrieval_CVPR_2026_paper.html)  
 **Code**: https://github.com/HuiGuanLab/CAST  
 **Area**: Interactive Text-to-Image Retrieval / Multimodal VLM  
-**Keywords**: Interactive Retrieval, Dynamic Latent Space, Low-rank Projection, Contextual Modulation, Plug-and-play
+**Keywords**: Interactive Retrieval, Dynamic Latent Space, Low-rank Projection, Contextual Modulation, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cast_context-aware_dynamic_latent_space_transformation_for_interactive_text-to-i/](https://en.papernotes.org/CVPR2026/image_generation/cast_context-aware_dynamic_latent_space_transformation_for_interactive_text-to-i/)  
 
 ## TL;DR
 To address the limitation in Interactive Text-to-Image Retrieval (I-TIR) where "all dialog turns share a static feature space," CAST introduces a lightweight module, CASR. This module dynamically "deforms" the latent space containing text and image features based on the context of each dialog turn. The Contextual Low-rank Projector (CLP) determines the semantic direction of the deformation, while the Context-Guided Modulator (CGM) determines the magnitude. On VisDial, CAST improves the 10-turn average R@1 from 48.44% (ChatIR) to 51.85%, with increasing advantages in later turns and negligible parameter overhead.

@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 7431c8962af48caf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-LCB: Extending LiveCodeBench to Multiple Programming Languages
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/Multi-LCB/Multi-LCB](https://github.com/Multi-LCB/Multi-LCB)  
 **Area**: Code Intelligence / Code Generation Benchmarks  
 **Keywords**: LiveCodeBench, Multi-lingual Code Generation, Contamination-aware Evaluation, Pass@1, STDIN/STDOUT, Python Overfitting  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/](https://en.papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/)  
 
 ## TL;DR
 Multi-LCB extends the Python-only LiveCodeBench to 12 programming languages via a transformation pipeline that converts functional LeetCode tasks into a unified STDIN/STDOUT format. It enables cross-language comparisons on identical problems without compromising contamination control, revealing prevalent "Python overfitting" and language-specific data contamination in current LLMs.

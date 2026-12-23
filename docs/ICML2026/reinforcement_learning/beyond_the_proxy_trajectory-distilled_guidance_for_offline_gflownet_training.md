@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8afdcda9b4b9b82e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Proxy: Trajectory-Distilled Guidance for Offline GFlowNet Training
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 8afdcda9b4b9b82e
 **Code**: https://github.com/Chenruishuo/TD-GFN  
 **Area**: Reinforcement Learning  
 **Keywords**: GFlowNet, offline training, inverse reinforcement learning, DAG pruning, proxy-free rewards  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/](https://en.papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/)  
 
 ## TL;DR
 The paper proposes TD-GFN, an offline GFlowNet training framework that eliminates the need for proxy reward models. It extracts edge-level rewards from offline trajectories via inverse reinforcement learning, followed by indirect policy guidance through DAG pruning and prioritized backward sampling. This approach ensures that gradient updates rely exclusively on ground-truth terminal rewards, significantly outperforming existing baselines in tasks such as molecular design and sequence generation.

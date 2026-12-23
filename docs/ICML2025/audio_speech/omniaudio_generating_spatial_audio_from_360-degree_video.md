@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95e9955be346a594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/omniaudio_generating_spatial_audio_from_360-degree_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/omniaudio_generating_spatial_audio_from_360-degree_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniAudio: Generating Spatial Audio from 360-Degree Video
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.14906](https://arxiv.org/abs/2504.14906)  
 **Code**: [github.com/liuhuadai/OmniAudio](https://github.com/liuhuadai/OmniAudio)  
 **Area**: Audio & Speech  
-**Keywords**: Spatial Audio Generation, 360-Degree Video, First-order Ambisonics, Flow Matching, Self-Supervised Pre-training
+**Keywords**: Spatial Audio Generation, 360-Degree Video, First-order Ambisonics, Flow Matching, Self-Supervised Pre-training  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/omniaudio_generating_spatial_audio_from_360-degree_video/](https://en.papernotes.org/ICML2025/audio_speech/omniaudio_generating_spatial_audio_from_360-degree_video/)  
 
 ## TL;DR
 

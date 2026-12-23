@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a524458b73e7304a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/mug_meta-path-aware_universal_heterogeneous_graph_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/mug_meta-path-aware_universal_heterogeneous_graph_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUG: Meta-path-aware Universal Heterogeneous Graph Pre-Training
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.22645](https://arxiv.org/abs/2602.22645)  
 **Code**: [github.com/slz1024/MUG](https://github.com/slz1024/MUG)  
 **Area**: Graph Learning / Heterogeneous Graph Pre-Training
-**Keywords**: Heterogeneous graph, universal graph pre-training, meta-path, graph foundation model, cross-domain transfer, self-supervised learning, masked autoencoding
+**Keywords**: Heterogeneous graph, universal graph pre-training, meta-path, graph foundation model, cross-domain transfer, self-supervised learning, masked autoencoding  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/mug_meta-path-aware_universal_heterogeneous_graph_pre-training/](https://en.papernotes.org/AAAI2026/graph_learning/mug_meta-path-aware_universal_heterogeneous_graph_pre-training/)  
 
 ## TL;DR
 

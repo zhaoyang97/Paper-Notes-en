@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abe6df5bd8446c8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Really Matters in Many-Shot Attacks? An Empirical Study of Long-Context Vulnerabilities in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19773](https://arxiv.org/abs/2505.19773)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: many-shot jailbreaking, long-context, LLM security, alignment, context length vulnerability
+**Keywords**: many-shot jailbreaking, long-context, LLM security, alignment, context length vulnerability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/](https://en.papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/)  
 
 ## TL;DR
 This study systematically analyzes the key factors of Many-Shot Jailbreaking (MSJ) attacks, finding that context length is the decisive factor in attack success, while content harmfulness, topic, and format are nearly irrelevant—even repeating safe content or random meaningless text (Lorem Ipsum) can break the safety alignment of the model in long contexts.

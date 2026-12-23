@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d13145e9bbfa48e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Exploration in Hybrid-Policy RLVR for Multi-Modal Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.20197](https://arxiv.org/abs/2602.20197)  
 **Code**: [https://github.com/zhh6425/CalibRL](https://github.com/zhh6425/CalibRL)  
 **Area**: Multi-modal VLM / Reinforcement Learning  
-**Keywords**: RLVR, Hybrid Policy Optimization, Multi-modal Reasoning, Entropy Collapse, Controllable Exploration
+**Keywords**: RLVR, Hybrid Policy Optimization, Multi-modal Reasoning, Entropy Collapse, Controllable Exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/)  
 
 ## TL;DR
 CalibRL redefines expert data as a distribution calibration baseline (rather than a strict imitation target), achieving fine-grained control over the exploration-exploitation balance in MLLM reasoning training through LeakyReLU asymmetric activation and advantage weighting. This effectively addresses the entropy collapse problem in RLVR and significantly outperforms GRPO/DAPO on geometric reasoning tasks.

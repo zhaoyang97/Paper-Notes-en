@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 821c3f38cf0a8700
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/differentially_private_submodular_maximization_with_a_knapsack_constraint/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/differentially_private_submodular_maximization_with_a_knapsack_constraint/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private Submodular Maximization with a Knapsack Constraint
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.14951](https://arxiv.org/abs/2606.14951)  
 **Code**: To be confirmed  
 **Area**: Optimization / Differential Privacy  
-**Keywords**: Submodular Maximization, Knapsack Constraint, Differential Privacy, Approximation Algorithms, Combinatorial Optimization
+**Keywords**: Submodular Maximization, Knapsack Constraint, Differential Privacy, Approximation Algorithms, Combinatorial Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/differentially_private_submodular_maximization_with_a_knapsack_constraint/](https://en.papernotes.org/ICML2026/optimization/differentially_private_submodular_maximization_with_a_knapsack_constraint/)  
 
 ## TL;DR
 This paper introduces differentially private algorithms for submodular maximization with a knapsack constraint (SMK). For monotone objectives, it achieves the optimal $(1-1/e)$ approximation while improving the additive error from polynomial dependency on $n$ to polylogarithmic dependency and reducing query complexity from exponential to polynomial. Additionally, it provides the first DP algorithm with provable guarantees ($1/4$ approximation) for non-monotone objectives.

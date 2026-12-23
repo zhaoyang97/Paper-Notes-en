@@ -12,6 +12,9 @@ tags:
 content_hash: 062409f92295a2f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/medical_imaging/piad_prior-internalized_adaptive_decomposition_of_motion-semantic_layers_in_x-ra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/medical_imaging/piad_prior-internalized_adaptive_decomposition_of_motion-semantic_layers_in_x-ra/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: 062409f92295a2f3
 **Code**: [https://github.com/bigOrange123456789/PIAD](https://github.com/bigOrange123456789/PIAD)  
 **Area**: Medical Imaging  
 **Keywords**: coronary angiography, video decomposition, implicit neural representation, vessel segmentation, capacity adaptation  
+**Web**: [https://en.papernotes.org/AAAI2027/medical_imaging/piad_prior-internalized_adaptive_decomposition_of_motion-semantic_layers_in_x-ra/](https://en.papernotes.org/AAAI2027/medical_imaging/piad_prior-internalized_adaptive_decomposition_of_motion-semantic_layers_in_x-ra/)  
 
 ## TL;DR
 

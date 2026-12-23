@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df37a7627367cd26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/reasoning_over_video_evaluating_how_mllms_extract_integrate_and_reconstruct_spat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/reasoning_over_video_evaluating_how_mllms_extract_integrate_and_reconstruct_spat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning over Video: Evaluating How MLLMs Extract, Integrate, and Reconstruct Spatiotemporal Evidence
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13091](https://arxiv.org/abs/2603.13091)  
 **Code**: Coming soon  
 **Area**: Multimodal VLM  
-**Keywords**: Video reasoning, Spatiotemporal reasoning, Abstract reasoning, Egocentric video, Benchmark
+**Keywords**: Video reasoning, Spatiotemporal reasoning, Abstract reasoning, Egocentric video, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/reasoning_over_video_evaluating_how_mllms_extract_integrate_and_reconstruct_spat/](https://en.papernotes.org/CVPR2025/vlm_reasoning/reasoning_over_video_evaluating_how_mllms_extract_integrate_and_reconstruct_spat/)  
 
 ## TL;DR
 

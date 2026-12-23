@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8649bfdb151feb93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Is Diversity Rewarded in Cooperative Multi-Agent Learning?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uJCGMBO6Qx](https://openreview.net/forum?id=uJCGMBO6Qx)  
 **Code**: https://sites.google.com/view/hetgps  
 **Area**: Reinforcement Learning / Multi-Agent  
-**Keywords**: Multi-agent reinforcement learning, behavioral heterogeneity, task allocation, Schur-convexity, reward design
+**Keywords**: Multi-agent reinforcement learning, behavioral heterogeneity, task allocation, Schur-convexity, reward design  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/)  
 
 ## TL;DR
 This paper attributes the long-standing question of "when does a multi-agent team need division of labor" to a curvature criterion of the reward function. By decomposing the team reward into a two-step process—an "inner operator" aggregating agent efforts on individual tasks and an "outer operator" aggregating task scores—it proves that whenever the inner operator is Schur-convex (or the outer is Schur-concave), a heterogeneous team strictly outperforms the optimal homogeneous team. Furthermore, a gradient search algorithm based on differentiable simulators, HetGPS, is used to automatically discover "heterogeneity-demanding" reward structures in embodied MARL environments, yielding results perfectly consistent with theoretical predictions.

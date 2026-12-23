@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Video Generation Propels Real-World Beyond-the-View Vision-Language Navigation
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=6xFifx1LaW](https://openreview.net/forum?id=6xFifx1LaW)  
 **Code**: [https://github.com/OpenDriveLab/SparseVideoNav](https://github.com/OpenDriveLab/SparseVideoNav)  
 **Area**: Video Generation  
-**Keywords**: sparse video generation, vision-language navigation, beyond-the-view navigation, diffusion distillation, embodied AI
+**Keywords**: sparse video generation, vision-language navigation, beyond-the-view navigation, diffusion distillation, embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/](https://en.papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/)  
 
 ## TL;DR
 To tackle dead-end trapping and unexpected spinning caused by short-horizon supervision in LLM-based navigation, this paper introduces SparseVideoNav—the first world model navigation system driven by sparse video generation—achieving a 20-second prediction horizon and sub-second continuous action inference via a four-stage progressive training and distillation pipeline.

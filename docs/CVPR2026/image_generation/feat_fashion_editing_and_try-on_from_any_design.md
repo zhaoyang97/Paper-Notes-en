@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7db04c9e564b7d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # FEAT: Fashion Editing and Try-On from Any Design
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_FEAT_Fashion_Editing_and_Try-On_from_Any_Design_CVPR_2026_paper.html)  
 **Code**: The authors declare publicity (including code, results, and a new dataset), specific repository address TBD ⚠️  
 **Area**: Diffusion Models / Image Editing / Virtual Try-On  
-**Keywords**: Virtual Try-On, Content-Style Disentanglement, Orthogonal Projection, Regional Noise Fusion, Training-free
+**Keywords**: Virtual Try-On, Content-Style Disentanglement, Orthogonal Projection, Regional Noise Fusion, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/](https://en.papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/)  
 
 ## TL;DR
 FEAT integrates "obtaining design inspiration from any image (artistic paintings, natural photos, abstract images)" and "performing virtual try-ons for full outfits (including accessories)" into a single diffusion framework. It utilizes Disentangled Dual Injection (DDI) to separate content (shapes/contours) and style (color/texture) in image prompts, injecting them into different U-Net attention blocks to suppress content leakage. Furthermore, it employs a training-free Orthogonal-Guided Noise Fusion (OGNF) mechanism to remove original clothing via orthogonal projection and applies distinct noise strategies to three regions, surpassing existing methods in sketch fidelity, prompt consistency, and realism.

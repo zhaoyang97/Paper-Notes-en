@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18a961b0c7053d12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuetMerging: Synergizing Dynamic and Static Strategies for Mitigating Task Interference in Model Merging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DuetMerging_Synergizing_Dynamic_and_Static_Strategies_for_Mitigating_Task_Interference_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Model Compression / Model Merging  
-**Keywords**: Model Merging, Task Interference, Tucker Decomposition, Neuron Sparsification, MoE Routing
+**Keywords**: Model Merging, Task Interference, Tucker Decomposition, Neuron Sparsification, MoE Routing  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/](https://en.papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/)  
 
 ## TL;DR
 DuetMerging stacks task vectors from multiple expert models into a 3D tensor and applies Tucker decomposition to derive a "shared core tensor"-driven dynamic expert pool for suppressing task conflicts. It further employs neuron activation-guided sparsification to "surgically" salvage task-specific knowledge from decomposition residuals as a static correction. This "dynamic-static duet" achieves SOTA performance on 8 image classification tasks (99.2% normalized accuracy on ViT-B/32).

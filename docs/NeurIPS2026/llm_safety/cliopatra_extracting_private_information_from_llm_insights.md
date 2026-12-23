@@ -14,6 +14,9 @@ tags:
   - "Heuristic Defense Evaluation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cliopatra: Extracting Private Information from LLM Insights
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=SNNm5MJ9dg](https://openreview.net/forum?id=SNNm5MJ9dg)  
 **Area**: Safety  
 **Keywords**: LLM Privacy, Prompt Injection, Data Poisoning, Attribute Inference, Heuristic Defense Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/](https://en.papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/)  
 
 ## TL;DR
 Cliopatra's local Clio experiments show that aggregate summaries can reveal diagnoses from synthetic conversations; in the one-symptom setting, the abstaining variant made predictions for only some targets, with 98.4%–100.0% precision on those predictions.

@@ -12,6 +12,9 @@ tags:
 content_hash: 9f515f84c51e9ce1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/information_retrieval/unbind_edit_then_rebind_on_adaptive_editing_for_composed_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/information_retrieval/unbind_edit_then_rebind_on_adaptive_editing_for_composed_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: 9f515f84c51e9ce1
 **Code**: [https://github.com/9rz9rz/AAAI27-REBIND](https://github.com/9rz9rz/AAAI27-REBIND)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: composed image retrieval, partial optimal transport, invertible mapping, adaptive editing  
+**Web**: [https://en.papernotes.org/AAAI2027/information_retrieval/unbind_edit_then_rebind_on_adaptive_editing_for_composed_image_retrieval/](https://en.papernotes.org/AAAI2027/information_retrieval/unbind_edit_then_rebind_on_adaptive_editing_for_composed_image_retrieval/)  
 
 ## TL;DR
 

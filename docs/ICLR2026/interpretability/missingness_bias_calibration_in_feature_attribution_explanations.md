@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0c86913534f58d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/missingness_bias_calibration_in_feature_attribution_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/missingness_bias_calibration_in_feature_attribution_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Missingness Bias Calibration in Feature Attribution Explanations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b0c86913534f58d6
 **Code**: To be confirmed  
 **Area**: Explainability / Feature Attribution  
 **Keywords**: missingness bias, feature attribution, post-hoc calibration, LIME/SHAP, model-agnostic  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/missingness_bias_calibration_in_feature_attribution_explanations/](https://en.papernotes.org/ICLR2026/interpretability/missingness_bias_calibration_in_feature_attribution_explanations/)  
 
 ## TL;DR
 This paper proposes **MCal**: by fine-tuning a single affine transformation head (matrix scaling) only on the output logits of a frozen model, it cheaply and model-agnostically corrects "missingness bias" in feature attributions. The effectiveness rivals or even exceeds heavyweight solutions such as retraining or architectural modifications.

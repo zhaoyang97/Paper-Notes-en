@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5343f4643ffed8df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4D Primitive-Mâché: Glueing Primitives for Persistent 4D Scene Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mazur_4D_Primitive-Mache_Glueing_Primitives_for_Persistent_4D_Scene_Reconstruction_CVPR_2026_paper.html)  
 **Code**: Project page https://makezur.github.io/4DPM/ (Code repository not explicitly provided)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, dynamic scenes, rigid primitives, monocular video, object permanence
+**Keywords**: 4D reconstruction, dynamic scenes, rigid primitives, monocular video, object permanence  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/)  
 
 ## TL;DR
 4DPM decomposes casual monocular RGB videos into a set of rigidly moving 3D primitives. By "glueing" each primitive over time using dense 2D correspondences, it only requires estimating an $SE(3)$ pose per primitive to remap all historical observations to any moment. This enables a **complete and persistent** scene geometry at every frame, even maintaining the positions of occluded objects (object permanence).

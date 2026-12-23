@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5498b0b697232643
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Festina Lente Proactivity—Risk-Sensitive, Uncertainty-Aware Deliberation for Proactive Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rH6IsmeJrv](https://openreview.net/forum?id=rH6IsmeJrv)  
 **Code**: https://prism-festinalente.github.io/  
 **Area**: Agent  
-**Keywords**: Proactive agents, cost-sensitive gating, selective slow reasoning, calibrated probabilities, knowledge distillation
+**Keywords**: Proactive agents, cost-sensitive gating, selective slow reasoning, calibrated probabilities, knowledge distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/](https://en.papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/)  
 
 ## TL;DR
 PRISM models the decision of "whether a proactive agent should speak" as a **cost-sensitive selective intervention problem**. It first estimates two calibrated probabilities—"whether the user needs help" and "whether the user will accept"—and uses an adaptive threshold derived from false alarm/missed detection costs for gating. A single "slow reasoning" pass is triggered only near the decision boundary. By employing gate-aligned distillation to train student models, PRISM reduces the false alarm rate by 22.78% and improves F1 by 20.14% on PROACTIVEBENCH.

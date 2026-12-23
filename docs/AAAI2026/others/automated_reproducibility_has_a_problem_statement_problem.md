@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 26bd84e96168c106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Reproducibility Has a Problem Statement Problem
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.04226](https://arxiv.org/abs/2601.04226)  
 **Code**: [Available](https://github.com/thijssnelleman/automated-reproducibility)  
 **Area**: Other
-**Keywords**: Reproducibility, Scientific Method, Problem Formalization, LLM Automation, Empirical Study
+**Keywords**: Reproducibility, Scientific Method, Problem Formalization, LLM Automation, Empirical Study  
+**Web**: [https://en.papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/](https://en.papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/)  
 
 ## TL;DR
 

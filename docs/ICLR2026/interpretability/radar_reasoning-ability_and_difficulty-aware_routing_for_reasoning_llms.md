@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb86abd25a28911b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # RADAR: Reasoning-Ability and Difficulty-Aware Routing for Reasoning LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25426](https://arxiv.org/abs/2509.25426)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Reasoning LLMs, Model Routing, Item Response Theory, Multi-objective Optimization, Adaptive Reasoning
+**Keywords**: Reasoning LLMs, Model Routing, Item Response Theory, Multi-objective Optimization, Adaptive Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms/](https://en.papernotes.org/ICLR2026/interpretability/radar_reasoning-ability_and_difficulty-aware_routing_for_reasoning_llms/)  
 
 ## TL;DR
 

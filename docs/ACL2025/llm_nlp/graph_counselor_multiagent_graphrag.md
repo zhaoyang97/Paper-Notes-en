@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bb2b15c55754765d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Counselor: Adaptive Graph Exploration via Multi-Agent Synergy to Enhance LLM Reasoning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: bb2b15c55754765d
 **Code**: [https://github.com/Graph-Counselor](https://github.com/Graph-Counselor)  
 **Area**: LLM/NLP  
 **Keywords**: Graph Retrieval-Augmented Generation, Multi-Agent Collaboration, Knowledge Graph Reasoning, Self-Reflection, Graph Structure Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/](https://en.papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/)  
 
 ## TL;DR
 Graph Counselor proposes a multi-agent collaborative GraphRAG reasoning framework. It adaptively extracts graph structural information through three agents (Planning/Thought/Execution) and introduces a multi-perspective self-reflection mechanism to correct reasoning biases, outperforming existing methods on multiple graph reasoning tasks.

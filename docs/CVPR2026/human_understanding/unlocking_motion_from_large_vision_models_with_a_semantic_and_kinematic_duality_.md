@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23d110627ded4d06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Motion from Large Vision Models with a Semantic and Kinematic Duality for Gait Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Unlocking_Motion_from_Large_Vision_Models_with_a_Semantic_and_CVPR_2026_paper.html)  
 **Code**: https://zbhuang.com/gait-max  
 **Area**: Human Understanding / Gait Recognition  
-**Keywords**: Gait Recognition, Motion Modeling, Large Vision Models, Decoupled Learning, Vision-Language Supervision
+**Keywords**: Gait Recognition, Motion Modeling, Large Vision Models, Decoupled Learning, Vision-Language Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/](https://en.papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/)  
 
 ## TL;DR
 GaitMax utilizes a frozen DINOv3 Large Vision Model (LVM) to concurrently deploy a "Semantic Branch" (capturing global, order-invariant silhouettes) and a "Kinematic Branch" (tracking spatio-temporal trajectories of body parts via learnable queries). It incorporates a Conditional Decoupling Loss (CDLoss) to suppress shortcuts by de-correlating gait embeddings from textual descriptions of distractors (e.g., clothing, viewpoint) using second-order statistics. Supported by the self-constructed GCaption dataset with natural language labels, GaitMax achieves new SOTA performance across multiple cross-domain gait benchmarks.

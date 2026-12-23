@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 92580092e2d16858
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobiEdit: Resource-efficient Knowledge Editing for Personalized On-device LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 92580092e2d16858
 **Code**: [https://github.com/UbiquitousLearning/MobiEdit](https://github.com/UbiquitousLearning/MobiEdit)  
 **Area**: LLM (Other)  
 **Keywords**: Knowledge Editing, locate-and-edit, zeroth-order optimization, mobile NPU, quantization, on-device personalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/](https://en.papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/)  
 
 ## TL;DR
 MobiEdit replaces the resource-heavy backpropagation in the classic locate-and-edit knowledge editing (ROME) with "quantization + forward zeroth-order gradient estimation," coupled with two system optimizations: early stopping and prefix activation reuse. This allows real-time knowledge editing for 3B LLMs to run on commercial smartphone NPUs for the first time, reducing memory by 7.1×, energy consumption by 15.8×, and latency by 3.4×.

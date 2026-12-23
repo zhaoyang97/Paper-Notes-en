@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 502e6da8ab7546b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSPO: Object-Centric Self-Improving Preference Optimization for Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oh_OSPO_Object-Centric_Self-Improving_Preference_Optimization_for_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **Code**: https://ku-agi.github.io/OSPO/ (Project Page)  
 **Area**: Image Generation / Diffusion Models / Preference Optimization  
-**Keywords**: Text-to-Image, Self-Improving Preference Optimization, Object-level Alignment, MLLM, Object Hallucination
+**Keywords**: Text-to-Image, Self-Improving Preference Optimization, Object-level Alignment, MLLM, Object Hallucination  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/](https://en.papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/)  
 
 ## TL;DR
 OSPO enables a unified Multimodal Large Language Model (Unified MLLM) to self-generate preference image pairs that share global semantics but differ in object details. By utilizing object masks derived from attention to weight the SimPO loss, it significantly enhances fine-grained object-level alignment and suppresses object hallucinations in T2I generation without relying on external data or models.

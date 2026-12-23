@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ef3d32dde5276a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/whispernet_a_scalable_solution_for_bandwidth-efficient_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/whispernet_a_scalable_solution_for_bandwidth-efficient_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # WhisperNet: A Scalable Solution for Bandwidth-Efficient Collaboration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_WhisperNet_A_Scalable_Solution_for_Bandwidth-Efficient_Collaboration_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Autonomous Driving / Collaborative Perception  
-**Keywords**: Collaborative Perception, V2X Communication, Bandwidth Efficiency, Channel Redundancy, Receiver-Side Coordination
+**Keywords**: Collaborative Perception, V2X Communication, Bandwidth Efficiency, Channel Redundancy, Receiver-Side Coordination  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/whispernet_a_scalable_solution_for_bandwidth-efficient_collaboration/](https://en.papernotes.org/CVPR2026/autonomous_driving/whispernet_a_scalable_solution_for_bandwidth-efficient_collaboration/)  
 
 ## TL;DR
 WhisperNet flips the collaborative perception communication strategy from "senders choosing spatial regions" to "receiver-centric global scheduling." Based on lightweight metadata reported by all parties, the receiver simultaneously determines "where (spatial)" and "what (channels)" to transmit, improving AP@0.7 by 2.4% while using only 0.5% bandwidth on OPV2V.

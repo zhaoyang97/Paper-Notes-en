@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 396364349adaaa18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Multimodal Understanding via Byte-Pair Visual Encoding
 
 **Conference**: ICCV2025  
 **arXiv**: [2506.23639](https://arxiv.org/abs/2506.23639)  
 **Code**: [https://beingbeyond.github.io/Being-VL-0.5](https://beingbeyond.github.io/Being-VL-0.5)  
 **Area**: Multimodal VLM  
-**Keywords**: BPE Visual Tokenization, Discrete Visual Tokens, Multimodal LLM, Vocabulary Construction, Curriculum Training
+**Keywords**: BPE Visual Tokenization, Discrete Visual Tokens, Multimodal LLM, Vocabulary Construction, Curriculum Training  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/](https://en.papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/)  
 
 ## TL;DR
 This paper applies the Byte-Pair Encoding (BPE) strategy from NLP to visual tokenization, proposing a priority-guided encoding scheme (combining frequency and spatial consistency), curriculum-based data mixing, and a progressive three-stage parameter unfreezing training strategy. The resulting Being-VL-0.5 (8B) approaches the mainstream performance of continuous embedding methods in the discrete token paradigm.

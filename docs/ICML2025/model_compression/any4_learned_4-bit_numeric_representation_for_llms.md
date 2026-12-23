@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df4f172524d81330
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # any4: Learned 4-bit Numeric Representation for LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.04610](https://arxiv.org/abs/2507.04610)  
 **Code**: [https://github.com/facebookresearch/any4](https://github.com/facebookresearch/any4)  
 **Area**: Model Compression  
-**Keywords**: Quantization, 4-bit, LLM Inference, Non-uniform Quantization, Lookup Table
+**Keywords**: Quantization, 4-bit, LLM Inference, Non-uniform Quantization, Lookup Table  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/](https://en.papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/)  
 
 ## TL;DR
 This paper proposes any4, a method that learns the optimal 4-bit non-uniform quantization codebook for each row of the weight matrix via k-means clustering. Without requiring weight/activation preprocessing, any4 outperforms int4/fp4/nf4 on Llama 2/3, Mistral, and Mixtral, using only a single calibration sample.

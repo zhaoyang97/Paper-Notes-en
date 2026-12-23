@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36e3180df37f4582
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeCrash: Exposing LLM Fragility to Misleading Natural Language in Code Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.14119](https://arxiv.org/abs/2504.14119)  
 **Code**: [Website](https://cuhk-arise.github.io/CodeCrash/)  
 **Area**: Medical Imaging
-**Keywords**: LLM robustness, code reasoning, natural language perturbation, reasoning collapse, benchmark
+**Keywords**: LLM robustness, code reasoning, natural language perturbation, reasoning collapse, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/](https://en.papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/)  
 
 ## TL;DR
 This paper proposes CodeCrash, a stress-testing framework that systematically evaluates the code reasoning robustness of 17 LLMs through functionally equivalent structural perturbations and misleading natural language injections (comments, print statements, and hints). The framework reveals an average performance drop of 23.2% across models, with CoT recovering only to 13.8%, and is the first to identify the "Reasoning Collapse" phenomenon in large reasoning models (LRMs).

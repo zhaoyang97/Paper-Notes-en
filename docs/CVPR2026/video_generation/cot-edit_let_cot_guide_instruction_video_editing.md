@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 222133bb43da4fe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoT-Edit: Let CoT Guide Instruction Video Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 222133bb43da4fe2
 **Code**: https://github.com/flying-sky999/CoTEdit  
 **Area**: Video Generation / Instruction Video Editing  
 **Keywords**: Instruction Video Editing, Chain-of-Thought, MLLM Planner, Box-guided Mask, Diffusion Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/](https://en.papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/)  
 
 ## TL;DR
 Addressing the issues of inaccurate target localization and physically implausible object additions in complex scenarios for text-only instruction video editing, this paper proposes a three-stage **Plan–Guide–Edit** framework. A Multimodal Large Language Model (MLLM) with Chain-of-Thought (CoT) first "translates" instructions into a sequence of keyframe bounding boxes and enhanced instructions. A box-constrained mask branch then converts spatial priors into temporally consistent masks. Finally, a diffusion editor integrates the masks, enhanced instructions, and video features to complete the editing, significantly outperforming existing open-source baselines in physical plausibility and spatial relations.

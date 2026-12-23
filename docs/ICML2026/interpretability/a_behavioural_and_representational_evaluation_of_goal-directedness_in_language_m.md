@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7673d5d8f5189aab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/a_behavioural_and_representational_evaluation_of_goal-directedness_in_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/a_behavioural_and_representational_evaluation_of_goal-directedness_in_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7673d5d8f5189aab
 **Code**: https://github.com/SPAR-Telos/interp; https://github.com/SPAR-Telos/reveng  
 **Area**: Interpretability / Agent Evaluation / AI Safety  
 **Keywords**: Goal-directedness, LLM Agent, Representational Probing, Cognitive Map, GridWorld  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/a_behavioural_and_representational_evaluation_of_goal-directedness_in_language_m/](https://en.papernotes.org/ICML2026/interpretability/a_behavioural_and_representational_evaluation_of_goal-directedness_in_language_m/)  
 
 ## TL;DR
 This paper proposes an evaluation framework for LLM Agent goal-directedness that integrates behavioral assessment with internal representation probing. In grid navigation tasks using GPT-OSS-20B, it was discovered that while the agent behaviorally follows goals, and internally encodes coarse-grained spatial maps and short-term plans, it can be misled by non-functional goal-like objects.

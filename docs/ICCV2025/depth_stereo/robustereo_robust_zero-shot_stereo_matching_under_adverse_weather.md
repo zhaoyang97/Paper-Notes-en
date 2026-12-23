@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7506123b643493ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/) for clean math rendering, diagrams, and cross-venue search.
+
 # RobuSTereo: Robust Zero-Shot Stereo Matching under Adverse Weather
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.01653](https://arxiv.org/abs/2507.01653)  
 **Code**: To be confirmed  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: stereo matching, adverse weather, zero-shot generalization, diffusion-based data generation, robust feature encoder, depth estimation
+**Keywords**: stereo matching, adverse weather, zero-shot generalization, diffusion-based data generation, robust feature encoder, depth estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/](https://en.papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/)  
 
 ## TL;DR
 

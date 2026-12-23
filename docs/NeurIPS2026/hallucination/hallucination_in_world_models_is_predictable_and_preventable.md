@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2606273260000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucination in World Models is Predictable and Preventable
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.27326](https://arxiv.org/abs/2606.27326)  
 **Code**: [https://nicklashansen.com/mmbench2](https://nicklashansen.com/mmbench2)  
 **Area**: Hallucination  
-**Keywords**: world models, hallucination prediction, data coverage, targeted data collection, flow matching
+**Keywords**: world models, hallucination prediction, data coverage, targeted data collection, flow matching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/](https://en.papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/)  
 
 ## TL;DR
 The paper reveals that hallucinations in generative world models are fundamentally data-coverage failures, dissects them into perceptual, action-marginalized, and scene-diverging modes, and develops unsupervised internal predictors alongside coverage-aware resampling and curiosity-driven active data collection to prevent them.

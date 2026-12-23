@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5de92e9d1132daeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/poly-autoregressive_prediction_for_modeling_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/poly-autoregressive_prediction_for_modeling_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAR: Poly-Autoregressive Prediction for Modeling Interactions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.08646](https://arxiv.org/abs/2502.08646)  
 **Code**: Open-sourced  
 **Area**: Autonomous Driving (Trajectory Prediction)  
-**Keywords**: Multi-agent Interaction, Autoregressive Prediction, Transformer, Trajectory Prediction, Behavior Prediction
+**Keywords**: Multi-agent Interaction, Autoregressive Prediction, Transformer, Trajectory Prediction, Behavior Prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/poly-autoregressive_prediction_for_modeling_interactions/](https://en.papernotes.org/CVPR2025/autonomous_driving/poly-autoregressive_prediction_for_modeling_interactions/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 364e55b1e292a858
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/star_attention_efficient_llm_inference_over_long_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/star_attention_efficient_llm_inference_over_long_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Star Attention: Efficient LLM Inference over Long Sequences
 
 **Conference**: ICML2025  
 **arXiv**: [2411.17116](https://arxiv.org/abs/2411.17116)  
 **Code**: [GitHub - Star-Attention](https://github.com/NVIDIA/Star-Attention)  
 **Area**: LLM/NLP  
-**Keywords**: Long-sequence inference, sparse attention, distributed inference, Anchor Block, KV cache
+**Keywords**: Long-sequence inference, sparse attention, distributed inference, Anchor Block, KV cache  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/star_attention_efficient_llm_inference_over_long_sequences/](https://en.papernotes.org/ICML2025/llm_nlp/star_attention_efficient_llm_inference_over_long_sequences/)  
 
 ## TL;DR
 Proposes Star Attention, a two-phase block-sparse attention mechanism: Phase 1 encodes partitioned context blocks via local attention across multiple hosts, and Phase 2 generates queries by aggregating global attention. It is compatible with existing LLMs without fine-tuning, achieving up to an 11x speedup in inference while retaining 97-100% accuracy.

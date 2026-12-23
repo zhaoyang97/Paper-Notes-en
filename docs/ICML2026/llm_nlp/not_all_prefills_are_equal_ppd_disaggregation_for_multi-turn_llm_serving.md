@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbd82732e77639ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Prefills Are Equal: PPD Disaggregation for Multi-turn LLM Serving
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.13358](https://arxiv.org/abs/2603.13358)  
 **Code**: None (Based on vLLM disaggregated serving prototype)  
 **Area**: LLM (Other)  
-**Keywords**: PD Disaggregation, Multi-turn Dialogue, KV cache reuse, Dynamic Routing, SLO
+**Keywords**: PD Disaggregation, Multi-turn Dialogue, KV cache reuse, Dynamic Routing, SLO  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/](https://en.papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/)  
 
 ## TL;DR
 This paper points out that traditional Prefill-Decode (PD) disaggregated architectures are significantly inefficient in multi-turn dialogue scenarios due to the repeated P→D recomputation and transmission of KV caches for each turn. It proposes PPD (Prefill-capable Decode), a dynamic routing system that allows decode nodes to decide whether to process Turn 2+ append-prefills locally based on SLO weights, reducing Turn 2+ TTFT by approximately 68%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94462cfa7d5a3f75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/turboreg_turboclique_for_robust_and_efficient_point_cloud_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/turboreg_turboclique_for_robust_and_efficient_point_cloud_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # TurboReg: TurboClique for Robust and Efficient Point Cloud Registration
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.01439](https://arxiv.org/abs/2507.01439)  
 **Code**: [GitHub](https://github.com/ShaochengYan/TurboReg)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Point cloud registration, graph matching, maximum clique search, spatial consistency, robust estimation
+**Keywords**: Point cloud registration, graph matching, maximum clique search, spatial consistency, robust estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/turboreg_turboclique_for_robust_and_efficient_point_cloud_registration/](https://en.papernotes.org/ICCV2025/localization_slam/turboreg_turboclique_for_robust_and_efficient_point_cloud_registration/)  
 
 ## TL;DR
 

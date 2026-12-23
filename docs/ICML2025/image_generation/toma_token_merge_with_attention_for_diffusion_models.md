@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf33d1cd16894e38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/toma_token_merge_with_attention_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/toma_token_merge_with_attention_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToMA: Token Merge with Attention for Diffusion Models
 
 **Conference**: ICML2025  
 **arXiv**: [2509.10918](https://arxiv.org/abs/2509.10918)  
 **Code**: [github.com/WenboLuu/ToMA](https://github.com/WenboLuu/ToMA)  
 **Area**: Image Generation  
-**Keywords**: token merging, diffusion model acceleration, submodular optimization, GPU-aligned efficiency, training-free
+**Keywords**: token merging, diffusion model acceleration, submodular optimization, GPU-aligned efficiency, training-free  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/toma_token_merge_with_attention_for_diffusion_models/](https://en.papernotes.org/ICML2025/image_generation/toma_token_merge_with_attention_for_diffusion_models/)  
 
 ## TL;DR
 

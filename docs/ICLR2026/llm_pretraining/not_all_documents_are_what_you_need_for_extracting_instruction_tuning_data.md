@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 51ab2cc7d27c94a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Documents Are What You Need for Extracting Instruction Tuning Data
 
 **Conference**: ICLR 2026  
 **Code**: https://anonymous.4open.science/r/EQUAL-DD20  
 **Area**: LLM Pre-training / Instruction Tuning Data / Data Selection  
-**Keywords**: Instruction Tuning, Data Extraction, Multi-armed Bandit, Optimal Transport, Contrastive Learning
+**Keywords**: Instruction Tuning, Data Extraction, Multi-armed Bandit, Optimal Transport, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/](https://en.papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/)  
 
 ## TL;DR
 Addressing the issue that "extracting instruction tuning QA data from web corpora is expensive and noisy," this paper proposes EQUAL. It aligns document and QA feature spaces using contrastive learning before clustering, treats each document cluster as an arm of a Multi-Armed Bandit (MAB), and utilizes Optimal Transport (OT) scores to measure how closely a cluster's projected QA distribution matches the target distribution. Through iterative "cluster selection—extraction—update," it reduces extraction costs by 5–10 times while increasing downstream accuracy by approximately 2.5%.

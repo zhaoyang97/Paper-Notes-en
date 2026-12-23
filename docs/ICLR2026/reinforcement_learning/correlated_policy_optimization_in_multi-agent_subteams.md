@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce616c67f3bdd311
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/) for clean math rendering, diagrams, and cross-venue search.
+
 # Correlated Policy Optimization in Multi-Agent Subteams
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Tke3BVwUz6](https://openreview.net/forum?id=Tke3BVwUz6)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Multi-Agent Collaboration / Policy Gradient Theory  
-**Keywords**: Multi-Agent RL, Bayesian Network Policy, Subteams, Policy Gradient Convergence, Decomposability
+**Keywords**: Multi-Agent RL, Bayesian Network Policy, Subteams, Policy Gradient Convergence, Decomposability  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/](https://en.papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/)  
 
 ## TL;DR
 The joint policy in cooperative multi-agent systems is decomposed using a Directed Acyclic Graph (DAG/Bayesian Network) where agents are fully correlated within "subteams" and independent across teams. Under the condition of decomposable rewards/transitions, it is proven that regularized policy gradients converge to near-optimal policies. A heuristic for dynamic subteam assembly based on "dependency scores + edge budget" is provided and integrated into MAPPO/MADDPG, outperforming standard baselines across multiple benchmarks.

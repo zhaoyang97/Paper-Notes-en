@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6da8e308c40a05fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/social_computing/no_more_sibling_rivalry_debiasing_human-object_interaction_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/social_computing/no_more_sibling_rivalry_debiasing_human-object_interaction_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # No More Sibling Rivalry: Debiasing Human-Object Interaction Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.00760](https://arxiv.org/abs/2509.00760)  
 **Code**: None  
 **Area**: Social Computing
-**Keywords**: Human-Object Interaction Detection, Toxic Siblings Bias, Contrastive-Calibration Learning, Merge-then-Split Strategy, Debiasing
+**Keywords**: Human-Object Interaction Detection, Toxic Siblings Bias, Contrastive-Calibration Learning, Merge-then-Split Strategy, Debiasing  
+**Web**: [https://en.papernotes.org/ICCV2025/social_computing/no_more_sibling_rivalry_debiasing_human-object_interaction_detection/](https://en.papernotes.org/ICCV2025/social_computing/no_more_sibling_rivalry_debiasing_human-object_interaction_detection/)  
 
 ## TL;DR
 

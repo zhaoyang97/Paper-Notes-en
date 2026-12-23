@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d5603a6fb5c2f61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/) for clean math rendering, diagrams, and cross-venue search.
+
 # GigaSpeech 2: An Evolving, Large-Scale and Multi-domain ASR Corpus for Low-Resource Languages
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.11546](https://arxiv.org/abs/2406.11546)  
 **Code**: None (Dataset publicly available)  
 **Area**: Speech Recognition / Low-Resource Languages  
-**Keywords**: Automatic Speech Recognition, Low-Resource Languages, Large-Scale Corpus, Noisy Student Training, Pseudo-Label Refinement
+**Keywords**: Automatic Speech Recognition, Low-Resource Languages, Large-Scale Corpus, Noisy Student Training, Pseudo-Label Refinement  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/](https://en.papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/)  
 
 ## TL;DR
 GigaSpeech 2 constructs a large-scale ASR corpus of approximately 30,000 hours for low-resource languages (Thai, Indonesian, and Vietnamese). Through an automated crawling-transcription-refinement pipeline, high-quality pseudo-labels are generated from unlabeled YouTube videos. The trained model reduces WER by 25%-40% compared to Whisper large-v3 while utilizing only 10% of its parameters.

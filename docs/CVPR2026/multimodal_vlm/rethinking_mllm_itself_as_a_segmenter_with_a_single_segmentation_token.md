@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c2cd544d1935e36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_mllm_itself_as_a_segmenter_with_a_single_segmentation_token/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_mllm_itself_as_a_segmenter_with_a_single_segmentation_token/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking MLLM Itself as a Segmenter with a Single Segmentation Token
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19026](https://arxiv.org/abs/2603.19026)  
 **Code**: [https://github.com/ANDYZAQ/SELF1E](https://github.com/ANDYZAQ/SELF1E)  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM Segmentation, Decoder-free Segmentation, Single-token Segmentation, Pixel-Unshuffle, Feature Refinement
+**Keywords**: MLLM Segmentation, Decoder-free Segmentation, Single-token Segmentation, Pixel-Unshuffle, Feature Refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_mllm_itself_as_a_segmenter_with_a_single_segmentation_token/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_mllm_itself_as_a_segmenter_with_a_single_segmentation_token/)  
 
 ## TL;DR
 This paper proposes SELF1E, the first MLLM segmentation method that operates without a dedicated mask decoder and uses only a single [SEG] token. By employing Residual Features Refilling (RFR) and Residual Features Amplifier (RFA), the approach restores resolution loss caused by pixel-shuffle compression, achieving performance competitive with decoder-based methods across multiple segmentation tasks.

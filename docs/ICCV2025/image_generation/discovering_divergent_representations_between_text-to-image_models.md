@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b811a795a6625cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering Divergent Representations between Text-to-Image Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.08940](https://arxiv.org/abs/2509.08940)  
 **Code**: [https://github.com/adobe-research/CompCon](https://github.com/adobe-research/CompCon)  
 **Area**: Diffusion Models / Model Analysis
-**Keywords**: text-to-image model comparison, divergent representation discovery, evolutionary search, visual attributes, model bias
+**Keywords**: text-to-image model comparison, divergent representation discovery, evolutionary search, visual attributes, model bias  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/](https://en.papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9fc159a1837e0d01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIGMark: Scalable In-Generation Watermark with Blind Extraction for Video Diffusion
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.02882](https://arxiv.org/abs/2603.02882)  
 **Code**: [https://github.com/JeremyZhao1998/SIGMark-release](https://github.com/JeremyZhao1998/SIGMark-release)  
 **Area**: Video Generation/Watermarking  
-**Keywords**: Video Diffusion Models, Watermarking, Blind Extraction, Pseudo-Random Coding, Causal 3D VAE, Scalability
+**Keywords**: Video Diffusion Models, Watermarking, Blind Extraction, Pseudo-Random Coding, Causal 3D VAE, Scalability  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi/](https://en.papernotes.org/ICLR2026/video_generation/sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi/)  
 
 ## TL;DR
 SIGMark proposes the first blind-extraction in-generation watermarking framework for modern video diffusion models. It achieves constant-time blind extraction via Global Frame-level Pseudo-Random Coding (GF-PRC) and enhances temporal robustness under Causal 3D VAE via a Segmented Group Ordering (SGO) module. It reaches 90%+ bit accuracy with a capacity of 512×16 bits on HunyuanVideo and Wan-2.2.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40b2f8353926974a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment Tuning for Large Language Models: A Data-Centric Lens on Alignment Data Pipelines
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.26442](https://arxiv.org/abs/2605.26442)  
 **Code**: No public code / Not applicable (Survey paper)  
 **Area**: LLM Alignment / Alignment Data Pipelines  
-**Keywords**: Alignment Tuning, Preference Data, RLHF, DPO, Data-centric AI
+**Keywords**: Alignment Tuning, Preference Data, RLHF, DPO, Data-centric AI  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/](https://en.papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/)  
 
 ## TL;DR
 This paper reinterprets LLM alignment tuning as a dynamic data pipeline design problem: what the model ultimately learns depends not only on optimization algorithms like PPO, DPO, or GRPO, but also on how candidate responses are generated, how preferences are evaluated, and how preference signals are instantiated as training objectives.

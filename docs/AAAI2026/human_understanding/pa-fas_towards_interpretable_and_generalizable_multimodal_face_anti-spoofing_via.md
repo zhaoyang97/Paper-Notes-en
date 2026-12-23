@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be38212334cb36e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/pa-fas_towards_interpretable_and_generalizable_multimodal_face_anti-spoofing_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/pa-fas_towards_interpretable_and_generalizable_multimodal_face_anti-spoofing_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # PA-FAS: Towards Interpretable and Generalizable Multimodal Face Anti-Spoofing via Path-Augmented Reinforcement Learning
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.17927](https://arxiv.org/abs/2511.17927)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Face Anti-Spoofing, Multimodal Fusion, Domain Generalization, Reinforcement Learning, Interpretability
+**Keywords**: Face Anti-Spoofing, Multimodal Fusion, Domain Generalization, Reinforcement Learning, Interpretability  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/pa-fas_towards_interpretable_and_generalizable_multimodal_face_anti-spoofing_via/](https://en.papernotes.org/AAAI2026/human_understanding/pa-fas_towards_interpretable_and_generalizable_multimodal_face_anti-spoofing_via/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5e682a5c596b541
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.21426](https://arxiv.org/abs/2603.21426)  
 **Code**: [github.com/Jingchensun/beta-kd](https://github.com/Jingchensun/beta-kd)  
 **Area**: Multimodal VLM  
-**Keywords**: Knowledge Distillation, Uncertainty Weighting, Bayesian Inference, Gibbs Prior, Multi-task Balancing
+**Keywords**: Knowledge Distillation, Uncertainty Weighting, Bayesian Inference, Gibbs Prior, Multi-task Balancing  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/)  
 
 ## TL;DR
 Proposes Beta-KD, an uncertainty-aware knowledge distillation framework from a Bayesian perspective. By modeling teacher supervision as a Gibbs prior and deriving a closed-form solution via Laplace approximation, it automatically adjusts the balance between data and teacher signals, consistently improving distillation performance on multimodal VQA benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4aa9dee0a410e98c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/sketch2colab_sketch-conditioned_multi-human_animation_via_controllable_flow_dist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/sketch2colab_sketch-conditioned_multi-human_animation_via_controllable_flow_dist/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sketch2Colab: Sketch-Conditioned Multi-Human Animation via Controllable Flow Distillation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02190](https://arxiv.org/abs/2603.02190)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Multi-person motion generation, Sketch-guided, Rectified flow distillation, Human-Object-Human collaboration, CTMC discrete events
+**Keywords**: Multi-person motion generation, Sketch-guided, Rectified flow distillation, Human-Object-Human collaboration, CTMC discrete events  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/sketch2colab_sketch-conditioned_multi-human_animation_via_controllable_flow_dist/](https://en.papernotes.org/CVPR2026/human_understanding/sketch2colab_sketch-conditioned_multi-human_animation_via_controllable_flow_dist/)  
 
 ## TL;DR
 

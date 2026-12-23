@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9566b35c0ec8b2fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/how_does_misinformation_affect_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/how_does_misinformation_affect_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # How does Misinformation Affect Large Language Model Behaviors and Preferences?
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.21608](https://arxiv.org/abs/2505.21608)  
 **Code**: [https://github.com/GKNL/MisBench](https://github.com/GKNL/MisBench)  
 **Area**: Social Computing  
-**Keywords**: misinformation, knowledge conflict, MisBench, LLM robustness, Reconstruct to Discriminate
+**Keywords**: misinformation, knowledge conflict, MisBench, LLM robustness, Reconstruct to Discriminate  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/how_does_misinformation_affect_large_language/](https://en.papernotes.org/ACL2025/social_computing/how_does_misinformation_affect_large_language/)  
 
 ## TL;DR
 This study constructs MisBench (10.34 million entries of misinformation), the largest misinformation evaluation benchmark to date. It systematically analyzes LLM behaviors and preferences toward misinformation across the dimensions of knowledge conflict types and text styles, and proposes the RtD method to enhance misinformation detection by integrating external knowledge sources.

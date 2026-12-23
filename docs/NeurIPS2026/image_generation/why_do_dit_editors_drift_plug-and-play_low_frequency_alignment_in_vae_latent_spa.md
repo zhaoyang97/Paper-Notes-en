@@ -12,13 +12,17 @@ tags:
   - "semantic drift"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Do DiT Editors Drift? Plug-and-Play Low Frequency Alignment in VAE Latent Space
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.08250](https://arxiv.org/abs/2605.08250)  
 **Paper**: [https://arxiv.org/abs/2605.08250](https://arxiv.org/abs/2605.08250)  
 **Area**: Image Generation  
-**Keywords**: image editing, diffusion transformers, VAE latent space, low frequency alignment, semantic drift
+**Keywords**: image editing, diffusion transformers, VAE latent space, low frequency alignment, semantic drift  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/](https://en.papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/)  
 
 ## TL;DR
 Investigating multi-turn semantic drift in diffusion transformer (DiT) image editors from a latent frequency perspective, this work reveals that drift stems predominantly from DiT-induced low-frequency deviations rather than VAE round trips, and introduces VAE-LFA—a training-free, plug-and-play low-frequency alignment method that effectively stabilizes multi-turn editing across both white-box and black-box models.

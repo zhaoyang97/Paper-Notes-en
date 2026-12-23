@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0385b360c00f0b9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/difficulty-aware_label-guided_denoising_for_monocular_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/difficulty-aware_label-guided_denoising_for_monocular_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Difficulty-Aware Label-Guided Denoising for Monocular 3D Object Detection
 
 **Conference**: AAAI2026
 **arXiv**: [2511.13195](https://arxiv.org/abs/2511.13195)  
 **Code**: [lsy010857/MonoDLGD](https://github.com/lsy010857/MonoDLGD)  
 **Area**: Autonomous Driving
-**Keywords**: monocular 3D object detection, denoising, uncertainty estimation, DETR, autonomous driving
+**Keywords**: monocular 3D object detection, denoising, uncertainty estimation, DETR, autonomous driving  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/difficulty-aware_label-guided_denoising_for_monocular_3d_object_detection/](https://en.papernotes.org/AAAI2026/autonomous_driving/difficulty-aware_label-guided_denoising_for_monocular_3d_object_detection/)  
 
 ## TL;DR
 

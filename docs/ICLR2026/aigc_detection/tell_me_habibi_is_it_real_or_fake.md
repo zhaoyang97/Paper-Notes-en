@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7efffadf42c9d153
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tell me Habibi, is it Real or Fake?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EbrPXZTVJ9](https://openreview.net/forum?id=EbrPXZTVJ9)  
 **Code**: Dataset public (as stated in the paper; refer to the original text for specific links)  
 **Area**: AIGC Detection / Audio-Visual Deepfake / Dataset & Benchmark  
-**Keywords**: Deepfake Detection, Arabic-English Code-Switching, Audio-Visual Dataset, Temporal Localization, Multilingual
+**Keywords**: Deepfake Detection, Arabic-English Code-Switching, Audio-Visual Dataset, Temporal Localization, Multilingual  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/](https://en.papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/)  
 
 ## TL;DR
 This paper introduces **ArEnAV**, the first large-scale audio-visual deepfake dataset targeting "Arabic-English intra-sentential code-switching (CSW)" (387k videos, 765+ hours). Utilizing an integrated generation pipeline with 4 TTS paths and 2 lip-sync models, the authors perform "content-driven" semantic manipulation of real YouTube videos. They systematically demonstrate that existing SOTA detection/localization models and human evaluators almost entirely fail in these multilingual, code-switching scenarios.

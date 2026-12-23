@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8daaa4aa49884130
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/amdp_asynchronous_multi-directional_pipeline_parallelism_for_large-scale_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/amdp_asynchronous_multi-directional_pipeline_parallelism_for_large-scale_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMDP: Asynchronous Multi-Directional Pipeline Parallelism for Large-Scale Models Training
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 8daaa4aa49884130
 **Code**: https://github.com/Vinsmoke86/AMDP  
 **Area**: LLM Efficiency / Distributed Training  
 **Keywords**: pipeline parallelism, asynchronous training, parameter mismatch, gradient accumulation, ZeRO  
+**Web**: [https://en.papernotes.org/ICML2026/others/amdp_asynchronous_multi-directional_pipeline_parallelism_for_large-scale_models_/](https://en.papernotes.org/ICML2026/others/amdp_asynchronous_multi-directional_pipeline_parallelism_for_large-scale_models_/)  
 
 ## TL;DR
 AMDP utilizes multi-directional asynchronous pipelines, a one-step parameter mismatch upper bound, gradient accumulation, and ZeRO state sharding to improve the throughput of large-scale model pipeline parallel training while maintaining near-synchronous convergence. In 8-GPU GPT/BERT experiments, it achieves a maximum improvement of approximately 17% relative to the strongest asynchronous baselines.

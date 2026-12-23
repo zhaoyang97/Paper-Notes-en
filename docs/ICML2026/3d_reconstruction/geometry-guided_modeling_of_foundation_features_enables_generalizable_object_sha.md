@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4464c83eb6b3a651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Guided Modeling of Foundation Features Enables Generalizable Object Shape Deformation Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29661](https://arxiv.org/abs/2605.29661)  
 **Code**: https://GODeform.github.io/ (Project page, code status to be confirmed)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Template Deformation, Foundation Model Features, Geometry-Guided Propagation, Viewpoint Adaptation, Flow Matching
+**Keywords**: Template Deformation, Foundation Model Features, Geometry-Guided Propagation, Viewpoint Adaptation, Flow Matching  
+**Web**: [https://en.papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/](https://en.papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/)  
 
 ## TL;DR
 This paper proposes GODeform, which attaches 2D foundation model (e.g., DINOv3) features onto category template surfaces for geometry-guided propagation and cross-view fusion. It employs Flow Matching to learn a point-wise deformation field from template to target, enabling 3D shape recovery from a single image under large deformations, arbitrary viewpoints, and unseen categories, directly supporting dexterous grasping transfer.

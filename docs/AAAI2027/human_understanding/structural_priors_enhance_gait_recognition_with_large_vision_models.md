@@ -11,6 +11,10 @@ tags:
   - Feature Alignment
 content_hash: 86f1fa4966c928cc
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/human_understanding/structural_priors_enhance_gait_recognition_with_large_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/human_understanding/structural_priors_enhance_gait_recognition_with_large_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structural Priors Enhance Gait Recognition with Large Vision Models
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 86f1fa4966c928cc
 **Code**: [https://github.com/ShiqiYu/OpenGait](https://github.com/ShiqiYu/OpenGait)  
 **Area**: Human Understanding  
 **Keywords**: gait representation, structural priors, large vision models, feature alignment  
+**Web**: [https://en.papernotes.org/AAAI2027/human_understanding/structural_priors_enhance_gait_recognition_with_large_vision_models/](https://en.papernotes.org/AAAI2027/human_understanding/structural_priors_enhance_gait_recognition_with_large_vision_models/)  
 
 ## TL;DR
 

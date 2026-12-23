@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e00e156b7bba59b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/language_reconstruction_with_brain_predictive_coding_from_fmri_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/language_reconstruction_with_brain_predictive_coding_from_fmri_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Reconstruction with Brain Predictive Coding from fMRI Data
 
 **Conference**: ACL 2026  
 **arXiv**: [2405.11597](https://arxiv.org/abs/2405.11597)  
 **Code**: None  
 **Area**: Brain-Computer Interface / Language Decoding  
-**Keywords**: fMRI language reconstruction, predictive coding, brain signal decoding, neurolinguistics, lateral network
+**Keywords**: fMRI language reconstruction, predictive coding, brain signal decoding, neurolinguistics, lateral network  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/language_reconstruction_with_brain_predictive_coding_from_fmri_data/](https://en.papernotes.org/ACL2026/medical_nlp/language_reconstruction_with_brain_predictive_coding_from_fmri_data/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 213c3b25a829b32f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/hierarchical_point-patch_fusion_with_adaptive_patch_codebook_for_3d_shape_anomal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/hierarchical_point-patch_fusion_with_adaptive_patch_codebook_for_3d_shape_anomal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Point-Patch Fusion with Adaptive Patch Codebook for 3D Shape Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Hierarchical_Point-Patch_Fusion_with_Adaptive_Patch_Codebook_for_3D_Shape_CVPR_2026_paper.html)  
 **Code**: https://github.com/Shape-AnomalyCodebook (The paper provides github.com/Shape-AnomalyCodebook.git, ⚠️ the full repository path is subject to the original text)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Shape Anomaly Detection, Multi-scale patch, Feature codebook, Point-patch fusion, Offset regression
+**Keywords**: 3D Shape Anomaly Detection, Multi-scale patch, Feature codebook, Point-patch fusion, Offset regression  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/hierarchical_point-patch_fusion_with_adaptive_patch_codebook_for_3d_shape_anomal/](https://en.papernotes.org/CVPR2026/3d_understanding/hierarchical_point-patch_fusion_with_adaptive_patch_codebook_for_3d_shape_anomal/)  
 
 ## TL;DR
 This paper proposes a hierarchical "point-patch" fusion network that constructs a position-independent normal patch feature codebook using adaptive multi-scale patching. It then injects patch-level priors into point-wise features via RoPE cross-attention to regress anomaly offsets. The method significantly outperforms previous point-wise approaches in detecting large-scale structural defects (planar displacement, angular misalignment) on public benchmarks and self-constructed industrial datasets.

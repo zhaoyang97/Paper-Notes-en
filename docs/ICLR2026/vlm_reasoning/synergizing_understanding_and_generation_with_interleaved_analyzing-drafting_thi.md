@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fab71818fe701938
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synergizing Understanding and Generation with Interleaved Analyzing-Drafting Thinking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GtqmPJf00A](https://openreview.net/forum?id=GtqmPJf00A)  
 **Code**: Project Page AD-Loop.io  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Unified Vision-Language Models, Understanding-Generation Synergy, Interleaved Thinking, Latent Visual Thinking, Reinforcement Learning
+**Keywords**: Unified Vision-Language Models, Understanding-Generation Synergy, Interleaved Thinking, Latent Visual Thinking, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/](https://en.papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/)  
 
 ## TL;DR
 To address the issue where Unified Vision-Language Models (UVLMs) treat "understanding" and "generation" as two parallel skills that do not interact during problem-solving, this paper proposes **AD-Loop**. This method allows models to interleave "textual thinking (Analyzing)" and "latent visual thinking (Drafting)" during the reasoning process. Through a two-stage training of SFT + Adaptive RL, the model learns to switch between these two capabilities as needed, achieving a +2.3% average improvement in understanding and a GenEval total score of 86%.

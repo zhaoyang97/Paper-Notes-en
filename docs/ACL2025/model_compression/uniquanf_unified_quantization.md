@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f53734aa470177dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniQuanF: Unifying Uniform and Binary-coding Quantization for Accurate Compression of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03781](https://arxiv.org/abs/2506.03781)  
 **Code**: [https://github.com/snudm-starlab/UniQuanF](https://github.com/snudm-starlab/UniQuanF)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: quantization, binary-coding, uniform quantization, LLM compression, non-uniform levels
+**Keywords**: quantization, binary-coding, uniform quantization, LLM compression, non-uniform levels  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/](https://en.papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/)  
 
 ## TL;DR
 UniQuanF unifies the strengths of Uniform Quantization (UQ, high optimizability but low representational capacity) and Binary-Coding Quantization (BCQ, high representational capacity but low optimizability). Through unified initialization, local periodic mapping, and a unification theorem, it achieves highly accurate LLM quantization without any extra deployment overhead, yielding up to 4.60% improvement on GSM8K.

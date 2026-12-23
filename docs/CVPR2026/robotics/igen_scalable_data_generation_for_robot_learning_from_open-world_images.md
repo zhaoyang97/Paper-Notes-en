@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f87846508ddec242
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # IGen: Scalable Data Generation for Robot Learning from Open-World Images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.01773](https://arxiv.org/abs/2512.01773)  
 **Code**: [https://chenghaogu.github.io/IGen/](https://chenghaogu.github.io/IGen/)  
 **Area**: Robotics  
-**Keywords**: Robot learning, Data generation, Open-world images, Visuomotor policy, 3D reconstruction
+**Keywords**: Robot learning, Data generation, Open-world images, Visuomotor policy, 3D reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/](https://en.papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/)  
 
 ## TL;DR
 IGen starts from a single open-world image and automatically generates large-scale vision-action training data through a pipeline of 3D scene reconstruction → VLM task planning → SE(3) action generation → point cloud synthesis → frame rendering. Policies trained solely on this generated data can successfully perform real-world manipulation tasks.

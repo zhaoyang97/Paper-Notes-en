@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3c5abfaf0c81f6df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/dgs_dual_gradient_and_semantic-shift_guided_low-rank_adaptation_for_class_increm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/dgs_dual_gradient_and_semantic-shift_guided_low-rank_adaptation_for_class_increm/) for clean math rendering, diagrams, and cross-venue search.
+
 # DGS: Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation for Class Incremental Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3c5abfaf0c81f6df
 **Code**: Not yet public (The paper states "Code will be available")  
 **Area**: Continual Learning / Class Incremental Learning  
 **Keywords**: Class Incremental Learning, LoRA, Gradient Projection, Stability-Plasticity, Semantic Shift  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/dgs_dual_gradient_and_semantic-shift_guided_low-rank_adaptation_for_class_increm/](https://en.papernotes.org/CVPR2026/self_supervised/dgs_dual_gradient_and_semantic-shift_guided_low-rank_adaptation_for_class_increm/)  
 
 ## TL;DR
 To address the issue where orthogonal gradient constraints are "too rigid and suppress plasticity" when using pre-trained models + LoRA for Class Incremental Learning, DGS replaces hard orthogonal constraints with an **interpolated fusion gradient** (original gradient $\oplus$ gradient projected onto the pre-trained subspace). Combined with **semantic-shift calibrated unified classifier alignment** and a **patch-token alignment loss**, it outperforms existing PEFT-CIL methods across six standard benchmarks.

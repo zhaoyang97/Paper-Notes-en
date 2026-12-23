@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c7464754dd206c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/fedara_resource-adaptive_low-rank_personalized_federated_learning_via_anchor-dri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/fedara_resource-adaptive_low-rank_personalized_federated_learning_via_anchor-dri/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedARA: Resource-adaptive Low-rank Personalized Federated Learning via Anchor-driven Representation Alignment on Heterogeneous Edge Devices
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedARA_Resource-adaptive_Low-rank_Personalized_Federated_Learning_via_Anchor-driven_Representation_Alignment_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Personalized Federated Learning, Low-Rank Decomposition, Model Heterogeneity, Representation Alignment, Edge Devices
+**Keywords**: Personalized Federated Learning, Low-Rank Decomposition, Model Heterogeneity, Representation Alignment, Edge Devices  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/fedara_resource-adaptive_low-rank_personalized_federated_learning_via_anchor-dri/](https://en.papernotes.org/CVPR2026/optimization/fedara_resource-adaptive_low-rank_personalized_federated_learning_via_anchor-dri/)  
 
 ## TL;DR
 FedARA designs the shared feature extractor into a low-rank structure that can be adaptively decomposed and reconstructed by the server based on client-specific resources, allowing heterogeneous edge devices to utilize their desired ranks. Concurrently, it computes "consistency anchors" using the aggregated global features from the server to regularize local representations, mitigating feature drift and global knowledge forgetting under non-IID settings. It outperforms 17 SOTA baselines on three datasets with lower communication and computation overhead.

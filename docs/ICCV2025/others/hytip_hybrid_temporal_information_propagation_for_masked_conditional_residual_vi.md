@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 091fd0d011cc6fd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/hytip_hybrid_temporal_information_propagation_for_masked_conditional_residual_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/hytip_hybrid_temporal_information_propagation_for_masked_conditional_residual_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyTIP: Hybrid Temporal Information Propagation for Masked Conditional Residual Video Coding
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.02072](https://arxiv.org/abs/2508.02072)  
 **Code**: [https://github.com/NYCU-MAPL/HyTIP](https://github.com/NYCU-MAPL/HyTIP)  
 **Area**: Video Coding / Learned Video Compression
-**Keywords**: Video Compression, Temporal Information Propagation, Hybrid Buffer Strategy, RNN, Conditional Residual Coding
+**Keywords**: Video Compression, Temporal Information Propagation, Hybrid Buffer Strategy, RNN, Conditional Residual Coding  
+**Web**: [https://en.papernotes.org/ICCV2025/others/hytip_hybrid_temporal_information_propagation_for_masked_conditional_residual_vi/](https://en.papernotes.org/ICCV2025/others/hytip_hybrid_temporal_information_propagation_for_masked_conditional_residual_vi/)  
 
 ## TL;DR
 

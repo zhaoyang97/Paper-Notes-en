@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fbf2673debb65a41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Improved Model-free Decision-estimation Coefficient with Applications in Adversarial MDPs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lbLAgGF8OO](https://openreview.net/forum?id=lbLAgGF8OO)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Reinforcement Learning Theory  
-**Keywords**: Decision-Estimation Coefficient (DEC), Model-free Learning, Adversarial MDPs, Information Gain, Regret Bound
+**Keywords**: Decision-Estimation Coefficient (DEC), Model-free Learning, Adversarial MDPs, Information Gain, Regret Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/](https://en.papernotes.org/ICLR2026/learning_theory/an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/)  
 
 ## TL;DR
 This paper proposes Dig-DEC—a model-free Decision-Estimation Coefficient driven purely by information gain without optimism. It is consistently no larger than the existing optimistic DEC, enabling the first model-free learning for mixed MDPs (stochastic transitions + adversarial rewards) under bandit feedback, while tightening regret rates for online function estimation from $T^{3/4}/T^{5/6}/T^{2/3}$ to $T^{2/3}/T^{7/9}/\sqrt{T}$.

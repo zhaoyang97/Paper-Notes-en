@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0233c0e30cb8e610
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_check_grounded_claim_factuality_with_human_test-taki/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_check_grounded_claim_factuality_with_human_test-taki/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching Language Models to Check Grounded Claim Factuality with Human Test-Taking Strategies
 
 **Conference**: ACL2026  
 **arXiv**: [2605.29712](https://arxiv.org/abs/2605.29712)  
 **Code**: https://github.com/Haruhi07/Test-Taking  
 **Area**: LLM Evaluation  
-**Keywords**: Fact-checking, Grounded fact-checking, LLM hallucination detection, Reading comprehension strategies, Small language model distillation
+**Keywords**: Fact-checking, Grounded fact-checking, LLM hallucination detection, Reading comprehension strategies, Small language model distillation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_check_grounded_claim_factuality_with_human_test-taki/](https://en.papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_check_grounded_claim_factuality_with_human_test-taki/)  
 
 ## TL;DR
 

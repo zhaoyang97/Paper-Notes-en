@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34e252c4b15d60d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/roma_scaling_up_mamba-based_foundation_models_for_remote_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/roma_scaling_up_mamba-based_foundation_models_for_remote_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoMA: Scaling up Mamba-based Foundation Models for Remote Sensing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.10392](https://arxiv.org/abs/2503.10392)  
 **Code**: [GitHub](https://github.com/VisionXLab/RoMA)  
 **Area**: Image Segmentation
-**Keywords**: Remote sensing foundation models, Mamba, autoregressive pre-training, rotation invariance, multi-scale prediction
+**Keywords**: Remote sensing foundation models, Mamba, autoregressive pre-training, rotation invariance, multi-scale prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/roma_scaling_up_mamba-based_foundation_models_for_remote_sensing/](https://en.papernotes.org/NeurIPS2025/segmentation/roma_scaling_up_mamba-based_foundation_models_for_remote_sensing/)  
 
 ## TL;DR
 

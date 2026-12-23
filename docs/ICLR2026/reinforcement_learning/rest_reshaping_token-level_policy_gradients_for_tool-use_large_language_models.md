@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea16f592f50a8dbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResT: Reshaping Token-Level Policy Gradients for Tool-Use Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gNZlaKRWki](https://openreview.net/forum?id=gNZlaKRWki)  
 **Code**: https://github.com/1229095296/ResT_Tool_use_LLM  
 **Area**: Alignment RLHF / LLM Agent / Reinforcement Learning  
-**Keywords**: Tool-use, Policy Gradient, Token-level Reweighting, Entropy-aware, Curriculum Learning
+**Keywords**: Tool-use, Policy Gradient, Token-level Reweighting, Entropy-aware, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/)  
 
 ## TL;DR
 ResT targets RL training for tool-use LLMs. It theoretically proves that "low-entropy structured tokens (tool names, parameters, format tags) are the primary determinants of rewards, and reducing average entropy minimizes policy gradient variance." Based on this, it proposes inverse reweighting of token-level policy gradients by regional average entropy and employs curriculum annealing to transition weights from "format correctness" to "semantic reasoning." It achieves up to an 8.76% improvement over GRPO on BFCL/API-Bank, with the 4B model outperforming GPT-4o by 1.50% on multi-turn base tasks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 116e49ec0f57f756
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Prediction of Large Protein Complexes via Subunit-Guided Hierarchical Refinement
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 116e49ec0f57f756
 **Code**: https://github.com/Luchixiang/HierAFold  
 **Area**: Computational Biology / Protein Complex Structure Prediction  
 **Keywords**: Protein Complex Prediction, AlphaFold3, PAE, Subunit Decomposition, Large-scale Structural Assembly  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/](https://en.papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/)  
 
 ## TL;DR
 HIERAFOLD uses PAE to automatically segment rigid subunits and cross-chain interfaces from coarse-grained pairwise predictions, performs high-precision refinement only on "focal chain + relevant interface subunits," and finally assembles them via confidence-weighted alignment. This reduces the peak VRAM of large protein complexes to a runnable range while maintaining accuracy close to AlphaFold3.

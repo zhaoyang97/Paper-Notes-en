@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: db31cc5e085d3944
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/improved_exploration_in_gflownets_via_enhanced_epistemic_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/improved_exploration_in_gflownets_via_enhanced_epistemic_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Exploration in GFlowNets via Enhanced Epistemic Neural Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.16313](https://arxiv.org/abs/2506.16313)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: GFlowNets, epistemic uncertainty, Epistemic Neural Networks, Thompson sampling, exploration
+**Keywords**: GFlowNets, epistemic uncertainty, Epistemic Neural Networks, Thompson sampling, exploration  
+**Web**: [https://en.papernotes.org/ICML2025/others/improved_exploration_in_gflownets_via_enhanced_epistemic_neural_networks/](https://en.papernotes.org/ICML2025/others/improved_exploration_in_gflownets_via_enhanced_epistemic_neural_networks/)  
 
 ## TL;DR
 This paper integrates Epistemic Neural Networks (ENN/epinet) into GFlowNets to achieve uncertainty-driven exploration, proposing the ENN-GFN-Enhanced algorithm. It significantly improves mode discovery efficiency and distribution learning quality on HyperGrid and sequence generation tasks.

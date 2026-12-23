@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ea88c27bb4f8ab9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/rethinking_consistent_multi-label_classification_under_inexact_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/rethinking_consistent_multi-label_classification_under_inexact_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Consistent Multi-Label Classification Under Inexact Supervision
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04091](https://arxiv.org/abs/2510.04091)  
 **Area**: Optimization  
 **Keywords**: Multi-label classification, weakly supervised learning, partial multi-label learning, complementary multi-label learning, risk consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/rethinking_consistent_multi-label_classification_under_inexact_supervision/](https://en.papernotes.org/ICLR2026/optimization/rethinking_consistent_multi-label_classification_under_inexact_supervision/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3feb1ade6a78a905
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAgger: Backwards Aggregation for Mitigating Drift in Autoregressive Video Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3feb1ade6a78a905
 **Code**: None  
 **Area**: Video Generation  
 **Keywords**: Autoregressive Video Diffusion, Exposure Bias, Drift, DAgger, World Models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/](https://en.papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/)  
 
 ## TL;DR
 To address the error accumulation and subsequent image quality drift over long videos in autoregressive video diffusion, BAgger **reverses the timeline** of the model's own degradation rollouts to construct error-correcting trajectories that "recover from poor frames to good frames". Under a DAgger-style data aggregation and fine-tuning scheme utilizing standard diffusion objectives, BAgger enables the model to self-correct from its own faulty states without requiring a bidirectional teacher or distribution-matching losses, thereby achieving highly stable long-horizon generation.

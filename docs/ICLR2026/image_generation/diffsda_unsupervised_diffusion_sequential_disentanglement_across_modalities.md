@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0725bab0cc728188
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffSDA: Unsupervised Diffusion Sequential Disentanglement Across Modalities
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tooDJHBSvO](https://openreview.net/forum?id=tooDJHBSvO)  
 **Code**: https://github.com/azencot-group/DiffSDA  
 **Area**: Diffusion Models / Unsupervised Representation Learning / Sequential Disentanglement  
-**Keywords**: Sequential Disentanglement, Diffusion Models, Static/Dynamic Factors, Modality-Agnostic, Unsupervised Representation Learning
+**Keywords**: Sequential Disentanglement, Diffusion Models, Static/Dynamic Factors, Modality-Agnostic, Unsupervised Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/](https://en.papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/)  
 
 ## TL;DR
 DiffSDA utilizes a diffusion-based probabilistic framework to unsupervisedly decompose video, audio, and time-series data into "static factors" and "dynamic factors." It achieves disentanglement using only a **single score matching loss** (instead of the usual array of regularization terms in VAE/GANs). It is the first to achieve high-quality swapping, zero-shot transfer, and multi-factor exploration on real high-resolution videos.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55712464580313cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Capacity Autoregressive Visual Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Adaptive_Capacity_Autoregressive_Visual_Tracking_CVPR_2026_paper.html)  
 **Code**: https://github.com/MIVXJTU/ARTrackAC  
 **Area**: Video Understanding / Visual Object Tracking  
-**Keywords**: Autoregressive Tracking, Adaptive Capacity, Diffusion Trajectory Prediction, Difficulty-aware Scheduling, Parallel Inference
+**Keywords**: Autoregressive Tracking, Adaptive Capacity, Diffusion Trajectory Prediction, Difficulty-aware Scheduling, Parallel Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/)  
 
 ## TL;DR
 ARTrack-AC extends autoregressive tracking from "fixed-capacity per-frame prediction" to "system-level autoregression." It uses a lightweight diffusion trajectory estimator to pre-judge the stability of future video segments. A controller then switches to a low-capacity parallel mode for simple segments and a high-capacity sequential mode for difficult frames, achieving 66.7% AUC on LaSOT while being 2.9x faster than its predecessor.

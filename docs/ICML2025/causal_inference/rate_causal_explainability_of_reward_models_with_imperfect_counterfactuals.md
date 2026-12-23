@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cb442c30f0519f38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/rate_causal_explainability_of_reward_models_with_imperfect_counterfactuals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/rate_causal_explainability_of_reward_models_with_imperfect_counterfactuals/) for clean math rendering, diagrams, and cross-venue search.
+
 # RATE: Causal Explainability of Reward Models with Imperfect Counterfactuals
 
 **Conference**: ICML2025  
 **arXiv**: [2410.11348](https://arxiv.org/abs/2410.11348)  
 **Code**: [toddnief/RATE](https://github.com/toddnief/RATE)  
 **Area**: Causal Inference  
-**Keywords**: Causal Inference, Reward Model Interpretability, Average Treatment Effect, Counterfactual Rewriting, RLHF
+**Keywords**: Causal Inference, Reward Model Interpretability, Average Treatment Effect, Counterfactual Rewriting, RLHF  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/rate_causal_explainability_of_reward_models_with_imperfect_counterfactuals/](https://en.papernotes.org/ICML2025/causal_inference/rate_causal_explainability_of_reward_models_with_imperfect_counterfactuals/)  
 
 ## TL;DR
 

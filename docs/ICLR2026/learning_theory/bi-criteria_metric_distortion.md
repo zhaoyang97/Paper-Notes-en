@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e0d693091a5db330
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-Criteria Metric Distortion
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QBgHVmvN5S](https://openreview.net/forum?id=QBgHVmvN5S)  
 **Code**: TBD  
 **Area**: Learning Theory / Computational Social Choice  
-**Keywords**: Metric Distortion, Social Choice Theory, Voting Mechanisms, Committee Selection, Approximation Bounds
+**Keywords**: Metric Distortion, Social Choice Theory, Voting Mechanisms, Committee Selection, Approximation Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/](https://en.papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/)  
 
 ## TL;DR
 This paper generalizes the "metric distortion" framework from "selecting a single winner" to "committees of $k$ candidates compared against the optimal single candidate." It proves that on a 1D line, only 2 candidates (for the sum objective) or 4 candidates (for the maximum objective) are sufficient to eliminate distortion (1-distortion = 1). In contrast, this is unachievable in 2D Euclidean or tree metrics even with $m-1$ candidates, revealing a sharp divide between line metrics and higher-dimensional metrics.

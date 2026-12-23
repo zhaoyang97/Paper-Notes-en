@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9da4f61751dd3aa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEA-RAFT: Simple, Efficient, Accurate RAFT for Optical Flow
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.14793](https://arxiv.org/abs/2405.14793)  
 **Code**: [https://github.com/princeton-vl/SEA-RAFT](https://github.com/princeton-vl/SEA-RAFT)  
 **Area**: Video Understanding / Optical Flow Estimation  
-**Keywords**: Optical Flow, RAFT, Mixture of Laplace, Iterative Optimization, Efficient Inference
+**Keywords**: Optical Flow, RAFT, Mixture of Laplace, Iterative Optimization, Efficient Inference  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/](https://en.papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/)  
 
 ## TL;DR
 

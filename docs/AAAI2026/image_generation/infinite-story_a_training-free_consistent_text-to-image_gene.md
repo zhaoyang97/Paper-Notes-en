@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33a81107d646c33c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Infinite-Story: A Training-Free Consistent Text-to-Image Generation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13002](https://arxiv.org/abs/2511.13002)  
 **Code**: N/A  
 **Area**: Image Generation / Consistent Generation
-**Keywords**: consistent text-to-image generation, visual storytelling, autoregressive generation, training-free, style consistency
+**Keywords**: consistent text-to-image generation, visual storytelling, autoregressive generation, training-free, style consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/](https://en.papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/)  
 
 ## TL;DR
 Built upon a scale-wise autoregressive model (Infinity), this work introduces three training-free techniques—Identity Prompt Replacement (eliminating contextual bias in the text encoder), Adaptive Style Injection (reference image feature injection), and Synchronized Guidance Adaptation (synchronizing both branches of CFG)—to achieve identity- and style-consistent multi-image generation at 6× the speed of diffusion-based methods (1.72 s/image).

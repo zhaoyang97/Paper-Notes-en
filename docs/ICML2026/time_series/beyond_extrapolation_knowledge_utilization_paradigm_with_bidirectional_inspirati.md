@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4ac64c2eae607083
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/beyond_extrapolation_knowledge_utilization_paradigm_with_bidirectional_inspirati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/beyond_extrapolation_knowledge_utilization_paradigm_with_bidirectional_inspirati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Extrapolation: Knowledge Utilization Paradigm with Bidirectional Inspiration for Time Series Forecasting
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 4ac64c2eae607083
 **Code**: To be confirmed  
 **Area**: Time Series Forecasting  
 **Keywords**: Time Series Forecasting, Retrieval Augmentation, Post-target Continuation, Bidirectional Inspiration, Gated Fusion  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/beyond_extrapolation_knowledge_utilization_paradigm_with_bidirectional_inspirati/](https://en.papernotes.org/ICML2026/time_series/beyond_extrapolation_knowledge_utilization_paradigm_with_bidirectional_inspirati/)  
 
 ## TL;DR
 

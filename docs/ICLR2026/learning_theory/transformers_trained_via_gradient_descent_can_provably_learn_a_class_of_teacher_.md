@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 416225bf47775d12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformers Trained via Gradient Descent Can Provably Learn a Class of Teacher Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ukiRIdgoIF](https://openreview.net/forum?id=ukiRIdgoIF)  
 **Code**: None  
 **Area**: Learning Theory / Transformer Theory / Provable Optimization  
-**Keywords**: Transformer theory, Gradient Descent, teacher-student learning, bilinear structure, OOD generalization
+**Keywords**: Transformer theory, Gradient Descent, teacher-student learning, bilinear structure, OOD generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/](https://en.papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/)  
 
 ## TL;DR
 This paper proves that a one-layer Transformer with position-only attention, when trained via gradient descent on population risk, can learn a large class of teacher models sharing a bilinear structure at a tight $\Theta(1/T)$ rate and inherits the teacher's out-of-distribution (OOD) generalization under mild second-moment conditions.

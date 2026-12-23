@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1381cd6bdf1845fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ref4D-VideoBench: Four-Dimensional Reference-Based Evaluation of Text-to-Video Generative Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Ref4D-VideoBench_Four-Dimensional_Reference-Based_Evaluation_of_Text-to-Video_Generative_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/TAILab-W/Ref4D-VideoBench  
 **Area**: Video Generation Evaluation / Benchmark  
-**Keywords**: Text-to-video evaluation, Reference video, Multi-dimensional benchmark, Event graph alignment, World knowledge consistency
+**Keywords**: Text-to-video evaluation, Reference video, Multi-dimensional benchmark, Event graph alignment, World knowledge consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/](https://en.papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/)  
 
 ## TL;DR
 To address the issue where sample-level failures in existing text-to-video (T2V) evaluations cannot be attributed due to "no-reference, prompt-only" paradigms, this paper proposes Ref4D-VideoBench. Using 600 real reference videos as structured spatio-temporal evidence, it designs 12 interpretable atomic metrics across four dimensions: semantic alignment, motion consistency, event temporal order, and world knowledge. It achieves significantly higher correlation with human scores across 8 T2V models compared to no-reference baselines (e.g., world knowledge SRCC 0.847 vs. baseline ≤0.42).

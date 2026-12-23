@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b3aeb015f94de08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/bluref_unsupervised_image_deblurring_with_dense-matching_references/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/bluref_unsupervised_image_deblurring_with_dense-matching_references/) for clean math rendering, diagrams, and cross-venue search.
+
 # BluRef: Unsupervised Image Deblurring with Dense-Matching References
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14176](https://arxiv.org/abs/2603.14176)  
 **Code**: [Project Page](https://qualcomm-ai-research.github.io/BluRef/)  
 **Area**: Image Restoration  
-**Keywords**: Unsupervised Deblurring, Dense Matching, Pseudo-Sharp Image Generation, Reference Images, Iterative Optimization
+**Keywords**: Unsupervised Deblurring, Dense Matching, Pseudo-Sharp Image Generation, Reference Images, Iterative Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/bluref_unsupervised_image_deblurring_with_dense-matching_references/](https://en.papernotes.org/CVPR2026/image_restoration/bluref_unsupervised_image_deblurring_with_dense-matching_references/)  
 
 ## TL;DR
 

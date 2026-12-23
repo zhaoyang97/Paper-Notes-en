@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 517538c029b388af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/robust_deep_reinforcement_learning_against_adversarial_behavior_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/robust_deep_reinforcement_learning_against_adversarial_behavior_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Deep Reinforcement Learning against Adversarial Behavior Manipulation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 517538c029b388af
 **Code**: None  
 **Area**: AI Safety / Reinforcement Learning  
 **Keywords**: Behavior-targeted attack, Adversarial robustness, Imitation learning attack, Time-discounted defense, Policy smoothing  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/robust_deep_reinforcement_learning_against_adversarial_behavior_manipulation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/robust_deep_reinforcement_learning_against_adversarial_behavior_manipulation/)  
 
 ## TL;DR
 This paper investigates a new type of threat in RL—behavior-targeted attacks (where an adversary guides the victim to execute a specific target policy by tampering with observations). It proposes the BIA attack method, which does not require white-box access, and the TDRT defense method based on time discounting. TDRT maintains robustness against attacks while achieving 28.2% higher original task performance than existing defenses (SA-PPO).

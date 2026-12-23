@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 413c411c1be5150e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/voteflow_enforcing_local_rigidity_in_self-supervised_scene_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/voteflow_enforcing_local_rigidity_in_self-supervised_scene_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoteFlow: Enforcing Local Rigidity in Self-Supervised Scene Flow
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22328](https://arxiv.org/abs/2503.22328)  
 **Code**: [https://github.com/tudelft-iv/VoteFlow](https://github.com/tudelft-iv/VoteFlow)  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: Scene Flow Estimation, Local Rigidity, Voting Mechanism, Self-Supervised Learning, LiDAR Point Clouds
+**Keywords**: Scene Flow Estimation, Local Rigidity, Voting Mechanism, Self-Supervised Learning, LiDAR Point Clouds  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/voteflow_enforcing_local_rigidity_in_self-supervised_scene_flow/](https://en.papernotes.org/CVPR2025/autonomous_driving/voteflow_enforcing_local_rigidity_in_self-supervised_scene_flow/)  
 
 ## TL;DR
 

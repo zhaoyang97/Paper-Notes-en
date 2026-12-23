@@ -13,13 +13,17 @@ date: 2026-10-25
 content_hash: e5108bdba2c8ec5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking How to Remember: Beyond Atomic Facts in Lifelong LLM Agent Memory
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.19952](https://arxiv.org/abs/2605.19952)  
 **Code**: [https://TMLR-TriMem.github.io](https://TMLR-TriMem.github.io)  
 **Area**: LLM Agent  
-**Keywords**: lifelong memory, tri-granularity representation, entity profile, prompt evolution, long-term interaction
+**Keywords**: lifelong memory, tri-granularity representation, entity profile, prompt evolution, long-term interaction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/](https://en.papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/)  
 
 ## TL;DR
 Addressing detail loss and shallow reasoning in existing LLM agent memory systems that rely on static prompts to extract atomic facts, this paper proposes TriMem—a tri-granularity architecture combining verbatim dialogue anchors, atomic facts, and synthesized entity profiles, coupled with TextGrad-based lifelong prompt optimization without parameter tuning.

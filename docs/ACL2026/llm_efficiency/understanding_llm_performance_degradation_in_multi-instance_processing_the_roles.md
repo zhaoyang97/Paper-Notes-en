@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0437fe5c9d414354
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding LLM Performance Degradation in Multi-Instance Processing: The Roles of Instance Count and Context Length
 
 **Conference**: ACL2026  
 **arXiv**: [2603.22608](https://arxiv.org/abs/2603.22608)  
 **Code**: https://github.com/jingxuanchen916/multi-instance-processing  
 **Area**: LLM Efficiency / Long-context Evaluation / Multi-instance Processing  
-**Keywords**: Multi-instance Processing, Long Context, Aggregated Reasoning, Failure Modes, Instance Count
+**Keywords**: Multi-instance Processing, Long Context, Aggregated Reasoning, Failure Modes, Instance Count  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/](https://en.papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/)  
 
 ## TL;DR
 This paper systematically evaluates the degradation patterns of 16 LLMs in multi-instance processing (MIP). It finds that performance decline is not solely caused by increasing context length; the instance count itself exerts a stronger influence on success rates. Specifically, almost all models collapse when processing over 1,000 instances and rarely proactively alert the user.

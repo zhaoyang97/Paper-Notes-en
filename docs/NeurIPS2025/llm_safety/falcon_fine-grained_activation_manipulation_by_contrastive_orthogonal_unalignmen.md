@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47a1072219e5af0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # FALCON: Fine-grained Activation Manipulation by Contrastive Orthogonal Unalignment for Large Language Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.01472](https://arxiv.org/abs/2502.01472)  
 **Code**: [FALCON](https://github.com/CharlesJW222/FALCON)  
 **Area**: AI Safety / Machine Unlearning / LLM Alignment
-**Keywords**: machine unlearning, contrastive learning, gradient orthogonal projection, mutual information, knowledge disentanglement
+**Keywords**: machine unlearning, contrastive learning, gradient orthogonal projection, mutual information, knowledge disentanglement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/](https://en.papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/)  
 
 ## TL;DR
 This paper proposes FALCON, a representation-guided LLM unlearning framework that employs mutual information for parameter selection, a contrastive mechanism for fine-grained knowledge separation, and gradient orthogonal projection to resolve forgetting–retention conflicts. FALCON consistently outperforms existing methods on harmful knowledge, copyright, and entity unlearning benchmarks.

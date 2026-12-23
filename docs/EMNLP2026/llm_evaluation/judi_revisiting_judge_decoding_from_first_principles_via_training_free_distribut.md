@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: c717783999fc7213
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/) for clean math rendering, diagrams, and cross-venue search.
+
 # JuDi: Revisiting Judge Decoding from First Principles via Training-Free Distributional Divergence
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.150/)  
 **Code**: [https://github.com/sunshy-1/JuDi](https://github.com/sunshy-1/JuDi)  
 **Area**: LLM Evaluation  
-**Keywords**: speculative decoding, judge decoding, KL divergence, training-free verification, logic-pivoting tokens
+**Keywords**: speculative decoding, judge decoding, KL divergence, training-free verification, logic-pivoting tokens  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/](https://en.papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/)  
 
 ## TL;DR
 Uncovering that token criticality learned by costly supervised judges is fundamentally encoded in draft-target distributional divergence, JuDi establishes a training-free verification mechanism via token-level KL divergence with high-confidence fallback, matching or outperforming learned judges while eliminating supervision bottlenecks.

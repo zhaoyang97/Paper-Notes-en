@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0a8b755e968d99a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zeroth-Order Non-Log-Concave Sampling with Variance Reduction and Applications to Inverse Problems
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 0a8b755e968d99a1
 **Code**: None  
 **Area**: Optimization / Sampling Algorithms / Black-box Inverse Problems  
 **Keywords**: Zeroth-order sampling, non-log-concave distribution, variance reduction, Langevin Monte Carlo, inverse problems  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/](https://en.papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/)  
 
 ## TL;DR
 This paper proposes a zeroth-order Langevin sampling method with variance reduction, replacing the $O(d)$ function queries per step with intermittent large-batch estimates and recursive small-batch updates. It extends the method to ZO-APMC, utilizing pre-trained score-based priors for posterior sampling with convergence guarantees in black-box inverse problems where only forward model queries are available.

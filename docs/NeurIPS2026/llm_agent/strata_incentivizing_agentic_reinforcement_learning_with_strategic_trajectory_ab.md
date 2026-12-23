@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: b8d4a92e10f3c761
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/) for clean math rendering, diagrams, and cross-venue search.
+
 # StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: b8d4a92e10f3c761
 **OpenReview**: [https://openreview.net/forum?id=Tyr5VMW1pW](https://openreview.net/forum?id=Tyr5VMW1pW)  
 **Code**: [https://github.com/xxyQwQ/StraTA](https://github.com/xxyQwQ/StraTA)  
 **Area**: Others  
-**Keywords**: agentic reinforcement learning, strategic trajectory abstraction, hierarchical GRPO, farthest point sampling, critical self-judgment
+**Keywords**: agentic reinforcement learning, strategic trajectory abstraction, hierarchical GRPO, farthest point sampling, critical self-judgment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/](https://en.papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/)  
 
 ## TL;DR
 To resolve the exploration paralysis and credit assignment bottlenecks of reactive agents in long-horizon tasks, StraTA explicitly samples a compact global strategy upfront to guide all subsequent actions, training both strategy formulation and action execution jointly via hierarchical GRPO enhanced with semantic farthest point sampling and critical self-judgment.

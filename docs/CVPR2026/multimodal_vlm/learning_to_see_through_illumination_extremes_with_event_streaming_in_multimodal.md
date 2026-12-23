@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67d0c617abaafd9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_to_see_through_illumination_extremes_with_event_streaming_in_multimodal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_to_see_through_illumination_extremes_with_event_streaming_in_multimodal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to See through Illumination Extremes with Event Streaming in Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Learning_to_See_through_Illumination_Extremes_with_Event_Streaming_in_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: Event Camera, Extreme Illumination, MLLM, Adaptive Fusion, Feature Alignment
+**Keywords**: Event Camera, Extreme Illumination, MLLM, Adaptive Fusion, Feature Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_to_see_through_illumination_extremes_with_event_streaming_in_multimodal/](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_to_see_through_illumination_extremes_with_event_streaming_in_multimodal/)  
 
 ## TL;DR
 To address the issues of irreversible RGB degradation and subsequent hallucinations in Multimodal Large Language Models (MLLMs) under overexposed/extremely dark conditions, Event-MLLM introduces event streams as a complementary modality. It utilizes an "illumination indicator" learned from a DINOv2 branch to adaptively regulate Event-RGB fusion, combined with an "Illumination Correction Loss" to align fused features with normal illumination semantics. This enables stable reasoning and counting across extreme brightness ranges from $0.05\times$ to $20\times$.

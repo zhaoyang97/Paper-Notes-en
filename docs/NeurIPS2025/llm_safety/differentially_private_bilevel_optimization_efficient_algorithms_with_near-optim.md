@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12d19e453712fa17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private Bilevel Optimization: Efficient Algorithms with Near-Optimal Rates
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.12994](https://arxiv.org/abs/2506.12994)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Bilevel Optimization, Differential Privacy, Exponential Mechanism, Log-Concave Sampling, Non-Convex Optimization
+**Keywords**: Bilevel Optimization, Differential Privacy, Exponential Mechanism, Log-Concave Sampling, Non-Convex Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/](https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/)  
 
 ## TL;DR
 This paper systematically studies bilevel optimization under differential privacy (DP). For the convex setting, it establishes near-tight upper and lower bounds via the exponential mechanism and regularized exponential mechanism, matching the optimal rate of single-level DP-ERM. For the non-convex setting, it proposes a second-order DP method achieving state-of-the-art convergence rates that are independent of the inner-level dimension.

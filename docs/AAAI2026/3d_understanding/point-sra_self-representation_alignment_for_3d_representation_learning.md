@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df0d12ac23d1f2cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/point-sra_self-representation_alignment_for_3d_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/point-sra_self-representation_alignment_for_3d_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point-SRA: Self-Representation Alignment for 3D Representation Learning
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.01746](https://arxiv.org/abs/2601.01746)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D representation learning, masked autoencoder, self-distillation, MeanFlow, point cloud
+**Keywords**: 3D representation learning, masked autoencoder, self-distillation, MeanFlow, point cloud  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/point-sra_self-representation_alignment_for_3d_representation_learning/](https://en.papernotes.org/AAAI2026/3d_understanding/point-sra_self-representation_alignment_for_3d_representation_learning/)  
 
 ## TL;DR
 

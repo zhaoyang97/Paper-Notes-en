@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2acf4447c7db6236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # DroneSplat: 3D Gaussian Splatting for Robust 3D Reconstruction from In-the-Wild Drone Imagery
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16964](https://arxiv.org/abs/2503.16964)  
 **Code**: [https://bityia.github.io/DroneSplat/](https://bityia.github.io/DroneSplat/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: drone 3D reconstruction, 3D Gaussian Splatting, dynamic distractor removal, sparse-view reconstruction, adaptive masking
+**Keywords**: drone 3D reconstruction, 3D Gaussian Splatting, dynamic distractor removal, sparse-view reconstruction, adaptive masking  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/](https://en.papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/)  
 
 ## TL;DR
 DroneSplat proposes a robust 3DGS framework for in-the-wild drone imagery, mitigating dynamic distractors via an adaptive local-global masking strategy, addressing reconstruction quality under limited views using Multi-View Stereo (MVS)-based geometry-aware point sampling and voxel-guided optimization, and presenting a dataset of 24 drone reconstruction scenes.

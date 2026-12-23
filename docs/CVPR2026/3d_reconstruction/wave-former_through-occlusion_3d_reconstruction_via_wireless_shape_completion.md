@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7cf6215dcc48cb38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wave-Former: Through-Occlusion 3D Reconstruction via Wireless Shape Completion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7cf6215dcc48cb38
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: mmWave sensing, through-occlusion reconstruction, shape completion, specular reflection, physics-aware learning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/](https://en.papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/)  
 
 ## TL;DR
 Wave-Former utilizes millimeter-wave (mmWave) wireless signals to penetrate occlusions such as cardboard boxes and clutter, completing sparse point clouds that "only see the front-facing surfaces" into complete 3D shapes of hidden objects. This is achieved through a "physics-aware shape completion" framework that directly encodes mmWave physical characteristics (specular reflection, anisotropic visibility, and strong noise) into the training data and losses. Consequently, trained **entirely on synthetic point clouds**, the model generalizes well to real-world measurements, improving the recall rate from 54% to 72% on real-world occluded datasets while maintaining a precision of 85%.

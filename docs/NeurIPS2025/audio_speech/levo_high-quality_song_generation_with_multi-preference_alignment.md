@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f25955a96eb70223
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-preference_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-preference_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeVo: High-Quality Song Generation with Multi-Preference Alignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07520](https://arxiv.org/abs/2506.07520)  
 **Code**: [GitHub](https://github.com/tencent-ailab/songgeneration)  
 **Area**: Audio & Speech Generation
-**Keywords**: song generation, language model, multi-preference alignment, DPO, music codec
+**Keywords**: song generation, language model, multi-preference alignment, DPO, music codec  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-preference_alignment/](https://en.papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-preference_alignment/)  
 
 ## TL;DR
 

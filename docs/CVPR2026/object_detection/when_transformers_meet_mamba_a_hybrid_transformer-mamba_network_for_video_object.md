@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 001c798511734cff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Transformers Meet Mamba: A Hybrid Transformer-Mamba Network for Video Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_When_Transformers_Meet_Mamba_A_Hybrid_Transformer-Mamba_Network_for_Video_CVPR_2026_paper.html)  
 **Area**: Video Object Detection  
-**Keywords**: Video object detection, Transformer-Mamba hybrid, State Space Model, Deformable Attention, Temporal modeling
+**Keywords**: Video object detection, Transformer-Mamba hybrid, State Space Model, Deformable Attention, Temporal modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/](https://en.papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/)  
 
 ## TL;DR
 TMambaDet establishes a clear division of labor between Transformer and Mamba in video object detection: intra-frame spatial modeling is performed by an adaptive deformable Transformer, inter-frame temporal modeling is handled by a bidirectional Mamba with linear complexity, and the decoder interleaves both to align queries with spatio-temporal features. It achieves 87.9% mAP on ImageNet VID with ResNet-101 at 20.6 ms per frame.

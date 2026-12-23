@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e458c9cdf613db6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/foundir_unleashing_million-scale_training_data_to_advance_foundation_models_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/foundir_unleashing_million-scale_training_data_to_advance_foundation_models_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoundIR: Unleashing Million-scale Training Data to Advance Foundation Models for Image Restoration
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.01427](https://arxiv.org/abs/2412.01427)  
 **Code**: [Project Page](https://www.foundir.net)  
 **Area**: Image Restoration
-**Keywords**: Foundation Model, Universal Image Restoration, Million-scale Dataset, Incremental Learning, Diffusion Model
+**Keywords**: Foundation Model, Universal Image Restoration, Million-scale Dataset, Incremental Learning, Diffusion Model  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/foundir_unleashing_million-scale_training_data_to_advance_foundation_models_for_/](https://en.papernotes.org/ICCV2025/image_restoration/foundir_unleashing_million-scale_training_data_to_advance_foundation_models_for_/)  
 
 ## TL;DR
 

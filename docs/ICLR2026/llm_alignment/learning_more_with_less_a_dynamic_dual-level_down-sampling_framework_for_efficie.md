@@ -16,10 +16,14 @@ date: 2026-05-08
 content_hash: e0f64c7f721daf75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/learning_more_with_less_a_dynamic_dual-level_down-sampling_framework_for_efficie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/learning_more_with_less_a_dynamic_dual-level_down-sampling_framework_for_efficie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning More with Less: A Dynamic Dual-Level Down-Sampling Framework for Efficient Policy Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22115](https://arxiv.org/abs/2509.22115)  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/learning_more_with_less_a_dynamic_dual-level_down-sampling_framework_for_efficie/](https://en.papernotes.org/ICLR2026/llm_alignment/learning_more_with_less_a_dynamic_dual-level_down-sampling_framework_for_efficie/)  
 
 **Authors**: Chao Wang, Tao Yang, Hongtao Tian et al. (Tsinghua University & Tencent WeChat)  
 **Code**: Publicly available (Supplementary Materials)  

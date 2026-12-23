@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b03d4f2582c9671b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/density_ratio_estimation-based_bayesian_optimization_with_semi-supervised_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/density_ratio_estimation-based_bayesian_optimization_with_semi-supervised_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Density Ratio Estimation-based Bayesian Optimization with Semi-Supervised Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2305.15612](https://arxiv.org/abs/2305.15612)  
 **Code**: [https://github.com/jungtaekkim/bayeso](https://github.com/jungtaekkim/bayeso)  
 **Area**: LLM Pre-training  
-**Keywords**: Bayesian Optimization, Density Ratio Estimation, Semi-Supervised Learning, Label Propagation, Label Spreading
+**Keywords**: Bayesian Optimization, Density Ratio Estimation, Semi-Supervised Learning, Label Propagation, Label Spreading  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/density_ratio_estimation-based_bayesian_optimization_with_semi-supervised_learni/](https://en.papernotes.org/ICML2025/llm_pretraining/density_ratio_estimation-based_bayesian_optimization_with_semi-supervised_learni/)  
 
 ## TL;DR
 

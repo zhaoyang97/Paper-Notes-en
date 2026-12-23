@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6fc9f1b754deaaed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRI: Learning Motivation-Grounded Reasoning for Scientific Ideation in Large Language Models
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 6fc9f1b754deaaed
 **Code**: See the paper's GitHub (The paper mentions "The code is available on GitHub" but provides no specific URL)  
 **Area**: Scientific Ideation / LLM Reasoning / RL for Reasoning  
 **Keywords**: Scientific Ideation, Motivation-grounded Reasoning, GRPO, Entropy-Aware Information Gain, Contrastive Semantic Gain  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/](https://en.papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/)  
 
 ## TL;DR
 Scientific ideation is explicitly modeled as a two-stage conditional reasoning task: "context → motivation → reasoning → method." Based on SFT cold-starting, a 14B model is trained using GRPO and a pair of novel verifiable rewards (**Entropy-Aware Information Gain, EAIG** and **Contrastive Semantic Gain, CSG**). The model outperforms agentic frameworks such as GPT-4o, Claude-3.5-Sonnet, and AI-Scientist-V2 on held-out test sets from ICLR/NeurIPS.

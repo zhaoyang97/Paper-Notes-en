@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: e7c0d4a39615be61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Single Architecture for Representing Invariance Under Any Space Group
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: e7c0d4a39615be61
 **Code**: None  
 **Area**: Geometric Deep Learning / Materials Science  
 **Keywords**: Space groups, symmetry invariance, Fourier basis, crystal structure, zero-shot generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/](https://en.papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/)  
 
 ## TL;DR
 Designed a single architecture (Crystal Fourier Transformer) adaptable to any space group invariance. It constructs symmetry-adapted Fourier bases by analytically deriving constraints on Fourier coefficients from group operations, achieving parameter sharing and zero-shot generalization across 230 space groups via a dual graph representation of constraints.

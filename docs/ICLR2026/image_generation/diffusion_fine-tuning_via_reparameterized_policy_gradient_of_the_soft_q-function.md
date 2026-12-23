@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f844422b4676927
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diffusion_fine-tuning_via_reparameterized_policy_gradient_of_the_soft_q-function/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diffusion_fine-tuning_via_reparameterized_policy_gradient_of_the_soft_q-function/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.04559](https://arxiv.org/abs/2512.04559)  
 **Code**: [https://github.com/Shin-woocheol/SQDF](https://github.com/Shin-woocheol/SQDF)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Model Fine-Tuning, KL-Regularized RL, Soft Q-Function, Reward Over-optimization, Text-to-Image Alignment
+**Keywords**: Diffusion Model Fine-Tuning, KL-Regularized RL, Soft Q-Function, Reward Over-optimization, Text-to-Image Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diffusion_fine-tuning_via_reparameterized_policy_gradient_of_the_soft_q-function/](https://en.papernotes.org/ICLR2026/image_generation/diffusion_fine-tuning_via_reparameterized_policy_gradient_of_the_soft_q-function/)  
 
 ## TL;DR
 

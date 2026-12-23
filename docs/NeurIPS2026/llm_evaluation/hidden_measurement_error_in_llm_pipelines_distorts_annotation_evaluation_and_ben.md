@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 992283bf533b0901
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.11581](https://arxiv.org/abs/2604.11581)  
 **Code**: [https://github.com/SolomonMg/totalevalerror](https://github.com/SolomonMg/totalevalerror)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM evaluation, total evaluation error, variance decomposition, confidence interval coverage, benchmark hacking
+**Keywords**: LLM evaluation, total evaluation error, variance decomposition, confidence interval coverage, benchmark hacking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/)  
 
 ## TL;DR
 Addressing how standard LLM evaluations ignore pipeline variance across judge models, prompt phrasings, and temperatures—causing severe confidence interval under-coverage and leaderboard gaming—this paper introduces the Total Evaluation Error (TEE) framework grounded in generalizability theory to decompose multi-source variance and guide decision study (D-study) allocations, halving estimation error at equal cost and cutting the benchmark gaming surface by 43%.

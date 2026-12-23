@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3ffbf01c64806251
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/) for clean math rendering, diagrams, and cross-venue search.
+
 # Democratic AI is Possible. The Democracy Levels Framework Shows How It Might Work
 
 **Conference**: ICML2025  
 **arXiv**: [2411.09222](https://arxiv.org/abs/2411.09222)  
 **Code**: None (position paper / framework proposal)  
 **Area**: AI Governance / Democratic AI  
-**Keywords**: democratic AI, participatory AI, pluralistic alignment, collective decision-making, AI governance
+**Keywords**: democratic AI, participatory AI, pluralistic alignment, collective decision-making, AI governance  
+**Web**: [https://en.papernotes.org/ICML2025/others/democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/](https://en.papernotes.org/ICML2025/others/democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/)  
 
 ## TL;DR
 

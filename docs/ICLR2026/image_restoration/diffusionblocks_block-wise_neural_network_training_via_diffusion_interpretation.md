@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e37761afad1c38c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffusionBlocks: Block-wise Neural Network Training via Diffusion Interpretation
 
 **Conference**: ICLR2026  
 **arXiv**: [2506.14202](https://arxiv.org/abs/2506.14202)  
 **Code**: [SakanaAI/DiffusionBlocks](https://github.com/SakanaAI/DiffusionBlocks)  
 **Area**: Image Restoration  
-**Keywords**: block-wise training, diffusion models, score matching, memory efficiency, residual networks
+**Keywords**: block-wise training, diffusion models, score matching, memory efficiency, residual networks  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation/](https://en.papernotes.org/ICLR2026/image_restoration/diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation/)  
 
 ## TL;DR
 

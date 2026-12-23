@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f09f477358aa398
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating 3D House Wireframes with Semantics
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12267](https://arxiv.org/abs/2407.12267)  
 **Code**: [Available](https://vcc.tech/research/2024/3DWire)  
 **Area**: Image Generation / 3D Generation  
-**Keywords**: 3D Wireframe Generation, Autoregressive Models, Semantic Grouping, Residual Quantization, Transformer
+**Keywords**: 3D Wireframe Generation, Autoregressive Models, Semantic Grouping, Residual Quantization, Transformer  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/](https://en.papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/)  
 
 ## TL;DR
 

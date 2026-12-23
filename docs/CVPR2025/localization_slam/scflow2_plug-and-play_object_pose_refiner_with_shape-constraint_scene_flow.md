@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb0c980890181928
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/scflow2_plug-and-play_object_pose_refiner_with_shape-constraint_scene_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/scflow2_plug-and-play_object_pose_refiner_with_shape-constraint_scene_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCFlow2: Plug-and-Play Object Pose Refiner with Shape-Constraint Scene Flow
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.09160](https://arxiv.org/abs/2504.09160)  
 **Code**: [https://scflow2.github.io](https://scflow2.github.io)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 6D Pose Refinement, Scene Flow, Shape Constraint, Plug-and-Play, Zero-Shot Generalization
+**Keywords**: 6D Pose Refinement, Scene Flow, Shape Constraint, Plug-and-Play, Zero-Shot Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/scflow2_plug-and-play_object_pose_refiner_with_shape-constraint_scene_flow/](https://en.papernotes.org/CVPR2025/localization_slam/scflow2_plug-and-play_object_pose_refiner_with_shape-constraint_scene_flow/)  
 
 ## TL;DR
 

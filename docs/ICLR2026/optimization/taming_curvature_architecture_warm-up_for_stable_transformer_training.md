@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 193d42fc9e124f93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Curvature: Architecture Warm-up for Stable Transformer Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DuNf2vPTTK](https://openreview.net/forum?id=DuNf2vPTTK)  
 **Area**: LLM Efficiency / Training Stability / Optimization  
-**Keywords**: Training stability, Edge of Stability, Curvature tracking, Hessian, Progressive depth
+**Keywords**: Training stability, Edge of Stability, Curvature tracking, Hessian, Progressive depth  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/](https://en.papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/)  
 
 ## TL;DR
 This paper employs "hot-start power iteration" to reduce the online tracking cost of the (preconditioned) Hessian's maximum eigenvalue for billion-parameter Transformers to $<5$ HVPs per step. It confirms that training loss spikes are accompanied by curvature surges and that curvature increases with depth. Consequently, it proposes "Architecture Warm-up"—freezing most layers as identity early in training and progressively unfreezing them as the learning rate decays—to significantly suppress divergence and spikes without slowing convergence.

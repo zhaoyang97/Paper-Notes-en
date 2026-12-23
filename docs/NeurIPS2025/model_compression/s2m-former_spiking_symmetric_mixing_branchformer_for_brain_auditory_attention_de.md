@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 958014dcbd027652
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/s2m-former_spiking_symmetric_mixing_branchformer_for_brain_auditory_attention_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/s2m-former_spiking_symmetric_mixing_branchformer_for_brain_auditory_attention_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2M-Former: Spiking Symmetric Mixing Branchformer for Brain Auditory Attention Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.05164](https://arxiv.org/abs/2508.05164)  
 **Code**: [GitHub](https://github.com/JackieWang9811/S2M-Former)  
 **Area**: Model Compression
-**Keywords**: Spiking Neural Networks, Auditory Attention Detection, Symmetric Mixing Architecture, Energy-Efficient Computing, EEG
+**Keywords**: Spiking Neural Networks, Auditory Attention Detection, Symmetric Mixing Architecture, Energy-Efficient Computing, EEG  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/s2m-former_spiking_symmetric_mixing_branchformer_for_brain_auditory_attention_de/](https://en.papernotes.org/NeurIPS2025/model_compression/s2m-former_spiking_symmetric_mixing_branchformer_for_brain_auditory_attention_de/)  
 
 ## TL;DR
 

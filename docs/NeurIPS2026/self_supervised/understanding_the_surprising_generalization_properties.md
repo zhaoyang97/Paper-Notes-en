@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Surprising Generalization Properties of Tabular Foundation Models
 
 **Conference**: NeurIPS 2026  
@@ -19,6 +22,7 @@ date: 2026-10-30
 **Code**: [https://github.com/Layer6AI-Research/TabDPT](https://github.com/Layer6AI-Research/TabDPT)  
 **Area**: Self-Supervised Learning  
 **Keywords**: Tabular Foundation Models, In-Context Learning, Self-Supervised Pre-Training, Retrieval and Aggregation, Task Diversity  
+**Web**: [https://en.papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/](https://en.papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/)  
 
 ## TL;DR
 This paper demonstrates that tabular foundation models (TFMs) can achieve surprisingly robust out-of-domain in-context generalization from self-supervised pre-training on just a single real table, showing that feature-induced task diversity rather than instance count governs transferability and establishing a task-centric, retrieval-and-aggregation theoretical framework.

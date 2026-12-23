@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31c777bf4a2e038a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Diffusion Transformer for Controllable Real-World Image Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.html)  
 **Code**: https://github.com/RedMediaTech/ODTSR  
 **Area**: Image Restoration / Diffusion Models  
-**Keywords**: Real-World Image Super-Resolution, One-Step Diffusion, Diffusion Transformer, Controllable Generation, Adversarial Training
+**Keywords**: Real-World Image Super-Resolution, One-Step Diffusion, Diffusion Transformer, Controllable Generation, Adversarial Training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/](https://en.papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/)  
 
 ## TL;DR
 Based on Qwen-Image, the One-Step Diffusion Transformer (ODTSR) utilizes "Noise-Mixed Visual Streams" (NVS) to achieve simultaneous fidelity and prompt controllability, continuously adjustable via a fidelity weight $f$. Combined with "Fidelity-Aware Adversarial Training" (FAA) to compress multi-step denoising into single-step inference, it achieves SOTA performance in both general Real-ISR and Chinese/English scene text SR.

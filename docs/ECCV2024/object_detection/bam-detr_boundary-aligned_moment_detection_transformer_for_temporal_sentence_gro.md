@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b849f8c345904a20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/bam-detr_boundary-aligned_moment_detection_transformer_for_temporal_sentence_gro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/bam-detr_boundary-aligned_moment_detection_transformer_for_temporal_sentence_gro/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAM-DETR: Boundary-Aligned Moment Detection Transformer for Temporal Sentence Grounding in Videos
 
 **Conference**: ECCV2024  
 **arXiv**: [2312.00083](https://arxiv.org/abs/2312.00083)  
 **Code**: [GitHub](https://github.com/Pilhyeon/BAM-DETR)  
 **Area**: Object Detection  
-**Keywords**: Temporal Sentence Grounding, Detection Transformer, Boundary Alignment, video understanding, Moment Retrieval
+**Keywords**: Temporal Sentence Grounding, Detection Transformer, Boundary Alignment, video understanding, Moment Retrieval  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/bam-detr_boundary-aligned_moment_detection_transformer_for_temporal_sentence_gro/](https://en.papernotes.org/ECCV2024/object_detection/bam-detr_boundary-aligned_moment_detection_transformer_for_temporal_sentence_gro/)  
 
 ## TL;DR
 

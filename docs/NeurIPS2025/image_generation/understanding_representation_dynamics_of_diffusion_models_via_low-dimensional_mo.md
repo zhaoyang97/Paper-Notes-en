@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d3cb80edef45b63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/understanding_representation_dynamics_of_diffusion_models_via_low-dimensional_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/understanding_representation_dynamics_of_diffusion_models_via_low-dimensional_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Representation Dynamics of Diffusion Models via Low-Dimensional Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.05743](https://arxiv.org/abs/2502.05743)  
 **Code**: None  
 **Area**: Image Generation / Diffusion Model Theory
-**Keywords**: Diffusion Models, Representation Learning, Unimodal Dynamics, Low-Rank Gaussian Mixture, Generalization-Memorization
+**Keywords**: Diffusion Models, Representation Learning, Unimodal Dynamics, Low-Rank Gaussian Mixture, Generalization-Memorization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/understanding_representation_dynamics_of_diffusion_models_via_low-dimensional_mo/](https://en.papernotes.org/NeurIPS2025/image_generation/understanding_representation_dynamics_of_diffusion_models_via_low-dimensional_mo/)  
 
 ## TL;DR
 

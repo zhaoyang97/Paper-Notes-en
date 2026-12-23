@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 196623c9ef712ac0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/coam_corpus_of_all-type_multiword_expressions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/coam_corpus_of_all-type_multiword_expressions/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoAM: Corpus of All-Type Multiword Expressions
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.18151](https://arxiv.org/abs/2412.18151)  
 **Code**: [https://github.com/Yusuke196/CAIGen](https://github.com/Yusuke196/CAIGen)  
 **Area**: Others  
-**Keywords**: Multiword Expressions, MWE Identification, Dataset Construction, Sequence Labeling, LLM Fine-tuning
+**Keywords**: Multiword Expressions, MWE Identification, Dataset Construction, Sequence Labeling, LLM Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/others/coam_corpus_of_all-type_multiword_expressions/](https://en.papernotes.org/ACL2025/others/coam_corpus_of_all-type_multiword_expressions/)  
 
 ## TL;DR
 

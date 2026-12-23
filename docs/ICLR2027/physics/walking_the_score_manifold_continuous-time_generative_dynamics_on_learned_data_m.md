@@ -14,13 +14,17 @@ content_hash: 91cedd1dc1b1c5ea
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Walking the Score Manifold: Continuous-time Generative Dynamics on Learned Data Manifolds
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.17901](https://arxiv.org/abs/2609.17901)  
 **OpenReview**: [https://openreview.net/forum?id=PtLnLKwE1k](https://openreview.net/forum?id=PtLnLKwE1k)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Continuous-Time Generative Dynamics, Score Manifold, Simulation-Free Training, Transverse Exponential Stability, Spatiotemporal Physics Modeling
+**Keywords**: Continuous-Time Generative Dynamics, Score Manifold, Simulation-Free Training, Transverse Exponential Stability, Spatiotemporal Physics Modeling  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/](https://en.papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/)  
 
 ## TL;DR
 This paper uses a pretrained score-based model as a Riemannian geometric prior to construct manifold-aware interpolation paths, turning continuous-time generative modeling of PDEs, molecular dynamics, and natural videos into simulation-free local velocity regression stabilized by path-relative transverse exponential contraction and a latent-conditioned CVAE framework.

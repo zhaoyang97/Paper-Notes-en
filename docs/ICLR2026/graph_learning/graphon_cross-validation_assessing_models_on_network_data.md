@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2e9eb6d323a5dcfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/graphon_cross-validation_assessing_models_on_network_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/graphon_cross-validation_assessing_models_on_network_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graphon Cross-Validation: Assessing Models on Network Data
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2e9eb6d323a5dcfa
 **Code**: TBD  
 **Area**: Graph Learning / Network Statistical Inference  
 **Keywords**: graphon, cross-validation, model selection, network data, link prediction, hyperparameter tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/graphon_cross-validation_assessing_models_on_network_data/](https://en.papernotes.org/ICLR2026/graph_learning/graphon_cross-validation_assessing_models_on_network_data/)  
 
 ## TL;DR
 To address the challenge where traditional cross-validation (CV) fails due to the non-independence of edges in network data, this paper proposes **CV-imputation**. By treating edges in the validation set as missing values and filling them with Bernoulli random variables at a fixed probability to construct the training graph, the method uses an affine transformation to recover the probability matrix. This allows for hyperparameter tuning and model selection for graphon estimation methods while preserving the graph topology, theoretically ensuring that the CV score is asymptotically parallel to the true estimation error.

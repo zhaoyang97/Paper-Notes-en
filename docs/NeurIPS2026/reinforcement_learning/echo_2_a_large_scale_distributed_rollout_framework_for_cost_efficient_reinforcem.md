@@ -13,13 +13,17 @@ tags:
   - "peer-to-peer pipelined broadcast"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECHO-2: A Large-Scale Distributed Rollout Framework for Cost-Efficient Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.02192](https://arxiv.org/abs/2602.02192)  
 **Code**: [https://github.com/gradient-ai/echo-2](https://github.com/gradient-ai/echo-2)  
 **Area**: Reinforcement Learning  
-**Keywords**: distributed reinforcement learning, LLM post-training, rollout disaggregation, bounded staleness, peer-to-peer pipelined broadcast
+**Keywords**: distributed reinforcement learning, LLM post-training, rollout disaggregation, bounded staleness, peer-to-peer pipelined broadcast  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/)  
 
 ## TL;DR
 ECHO-2 reduces LLM reinforcement learning post-training costs by disaggregating centralized policy learning from a distributed, wide-area pool of heterogeneous rollout workers, leveraging a bounded staleness execution model, an overlap-based closed-form capacity provisioning rule, and peer-assisted pipelined broadcast.

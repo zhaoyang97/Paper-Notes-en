@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 87b94ec49af19f3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETCH: Generalizing Body Fitting to Clothed Humans via Equivariant Tightness
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10624](https://arxiv.org/abs/2503.10624)  
 **Code**: [https://boqian-li.github.io/ETCH](https://boqian-li.github.io/ETCH)  
 **Area**: Human Understanding  
-**Keywords**: Body Fitting, Clothed Humans, SE(3) Equivariance, Tightness Vector, SMPL, Point Cloud
+**Keywords**: Body Fitting, Clothed Humans, SE(3) Equivariance, Tightness Vector, SMPL, Point Cloud  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/](https://en.papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/)  
 
 ## TL;DR
 This paper proposes ETCH, a framework that models SE(3)-equivariant tightness vectors from clothing surfaces to body surfaces, reducing clothed human body fitting to a tightness-aware sparse marker fitting task. On the CAPE and 4D-Dress datasets, ETCH achieves 16.7%–69.5% reduction in joint error on loose garments and an average 49.9% improvement in shape accuracy compared to state-of-the-art methods (both tightness-agnostic and tightness-aware).

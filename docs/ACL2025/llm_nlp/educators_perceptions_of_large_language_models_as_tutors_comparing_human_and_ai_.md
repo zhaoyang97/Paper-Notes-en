@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3dcc36b5bcb24724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Educators' Perceptions of Large Language Models as Tutors: Comparing Human and AI Tutors in a Blind Text-only Setting
 
 **Conference**: ACL 2025 (BEA Workshop)  
 **arXiv**: [2506.08702](https://arxiv.org/abs/2506.08702)  
 **Code**: None  
 **Area**: NLP Applications / Educational AI  
-**Keywords**: LLM Tutoring, Human-AI Comparison, Blind Evaluation Experiment, Math Tutoring, Educational Assessment
+**Keywords**: LLM Tutoring, Human-AI Comparison, Blind Evaluation Experiment, Math Tutoring, Educational Assessment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/](https://en.papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/)  
 
 ## TL;DR
 

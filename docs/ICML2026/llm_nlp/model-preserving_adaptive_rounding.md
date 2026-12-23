@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dff60eb42a66b248
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # YAQA: End-to-End KL Minimizing Adaptive Weight Quantization for LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.22988](https://arxiv.org/abs/2505.22988)  
 **Code**: Not yet released  
 **Area**: Model Compression / LLM Quantization  
-**Keywords**: Quantization, Adaptive Rounding, End-to-end KL, Hessian Sketching, Kronecker Decomposition
+**Keywords**: Quantization, Adaptive Rounding, End-to-end KL, Hessian Sketching, Kronecker Decomposition  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/](https://en.papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/)  
 
 ## TL;DR
 YAQA shifts the proxy objective of LLM weight quantization from "layer-wise activation error" to "end-to-end model output KL divergence." Using a Hessian sketch via Kronecker decomposition, it provides the first end-to-end error bound. It reduces KL divergence by approximately 30% compared to GPTQ/LDLQ, even outperforming Quantization-Aware Training (QAT) in accuracy, while maintaining the same inference speed.

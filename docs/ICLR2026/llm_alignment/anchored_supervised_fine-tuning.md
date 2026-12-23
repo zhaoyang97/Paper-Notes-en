@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d1364111b0b4461
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/anchored_supervised_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/anchored_supervised_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchored Supervised Fine-Tuning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2d1364111b0b4461
 **Code**: [https://github.com/zhuchichi56/ASFT](https://github.com/zhuchichi56/ASFT)  
 **Area**: LLM Alignment / Post-training  
 **Keywords**: Supervised Fine-Tuning, Dynamic Fine-Tuning, reward-weighted regression, KL anchoring, distribution drift  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/anchored_supervised_fine-tuning/](https://en.papernotes.org/ICLR2026/llm_alignment/anchored_supervised_fine-tuning/)  
 
 ## TL;DR
 This paper provides a rigorous interpretation of the nature of Dynamic Fine-Tuning (DFT) being "tighter but prone to drift" using the reward-weighted regression (RWR) framework. It proposes ASFT, which superimposes a lightweight KL anchoring term onto the DFT reweighting objective, achieving stable gains in both reasoning and knowledge tasks with SFT-level computational costs.

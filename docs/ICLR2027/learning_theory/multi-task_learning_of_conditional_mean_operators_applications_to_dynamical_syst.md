@@ -16,13 +16,17 @@ content_hash: 9bc2a4196ca105cd
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35429](https://arxiv.org/abs/2609.35429)  
 **OpenReview**: [https://openreview.net/forum?id=amp4csaVmS](https://openreview.net/forum?id=amp4csaVmS)  
 **Area**: Learning Theory  
-**Keywords**: Conditional Mean Operator, Multi-Task Learning, Transfer Learning, Dynamical Systems, Uncertainty Quantification
+**Keywords**: Conditional Mean Operator, Multi-Task Learning, Transfer Learning, Dynamical Systems, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/](https://en.papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/)  
 
 ## TL;DR
 This paper introduces MTL-CMO, a multi-task framework that jointly learns shared input and output neural function spaces alongside task-specific low-rank operators across related conditional distributions, and T-CMO, a closed-form transfer estimator that outperforms single-task and domain-specific baselines on uncertainty quantification, Langevin dynamical systems, and turbulent plasma parameter identification.

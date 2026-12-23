@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 21f2e9fb735f5614
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Lattice Representation Hypothesis of Large Language Models
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 21f2e9fb735f5614
 **Authors**: Bo Xiong (Stanford University)  
 **Area**: LLM/NLP (Representation Learning / Interpretability)  
 **Keywords**: Linear Representation Hypothesis, Formal Concept Analysis, Concept Lattice, Half-space Model, Embedding Geometry, Symbolic Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/](https://en.papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/)  
 
 ## TL;DR
 

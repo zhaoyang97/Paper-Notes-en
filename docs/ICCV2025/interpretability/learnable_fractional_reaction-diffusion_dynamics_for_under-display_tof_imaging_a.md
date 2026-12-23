@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e05c3c44dd129d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnable Fractional Reaction-Diffusion Dynamics for Under-Display ToF Imaging and Beyond
 
 **Conference**: ICCV 2025
 **arXiv**: [2511.01704](https://arxiv.org/abs/2511.01704)  
 **Code**: [https://github.com/wudiqx106/LFRD2](https://github.com/wudiqx106/LFRD2)  
 **Area**: Depth Restoration / Computational Imaging
-**Keywords**: Under-display ToF imaging, fractional reaction-diffusion, continuous convolution, depth restoration, physics-driven
+**Keywords**: Under-display ToF imaging, fractional reaction-diffusion, continuous convolution, depth restoration, physics-driven  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/](https://en.papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/)  
 
 ## TL;DR
 

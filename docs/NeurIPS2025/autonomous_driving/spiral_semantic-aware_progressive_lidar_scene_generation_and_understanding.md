@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 768f23a54e55204a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/spiral_semantic-aware_progressive_lidar_scene_generation_and_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/spiral_semantic-aware_progressive_lidar_scene_generation_and_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPIRAL: Semantic-Aware Progressive LiDAR Scene Generation and Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22643](https://arxiv.org/abs/2505.22643)  
 **Code**: [GitHub](https://github.com/worldbench/SPIRAL)  
 **Area**: Autonomous Driving / LiDAR Generation
-**Keywords**: LiDAR Generation, Diffusion Models, Semantic Segmentation, Range-View, Closed-Loop Inference
+**Keywords**: LiDAR Generation, Diffusion Models, Semantic Segmentation, Range-View, Closed-Loop Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/spiral_semantic-aware_progressive_lidar_scene_generation_and_understanding/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/spiral_semantic-aware_progressive_lidar_scene_generation_and_understanding/)  
 
 ## TL;DR
 

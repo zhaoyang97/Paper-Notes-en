@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: feb0319fd4ddd564
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-order Equivariant Flow Matching for Density Functional Theory Hamiltonian Prediction
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18817](https://arxiv.org/abs/2505.18817)  
 **Code**: [seongsukim-ml/QHFlow](https://github.com/seongsukim-ml/QHFlow)  
 **Area**: Image Generation
-**Keywords**: flow matching, DFT, Hamiltonian prediction, SE(3)-equivariance, quantum chemistry, SCF acceleration
+**Keywords**: flow matching, DFT, Hamiltonian prediction, SE(3)-equivariance, quantum chemistry, SCF acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p/](https://en.papernotes.org/NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p/)  
 
 ## TL;DR
 

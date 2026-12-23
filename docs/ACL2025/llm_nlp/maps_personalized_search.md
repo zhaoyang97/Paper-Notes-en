@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2df3c0435630cc68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/maps_personalized_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/maps_personalized_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAPS: Motivation-Aware Personalized Search via LLM-Driven Consultation Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.01711](https://arxiv.org/abs/2503.01711)  
 **Area**: LLM NLP  
 **Keywords**: Personalized Search, Search Motivation, Consultation Alignment, Mixture of Attention Experts, E-commerce Search  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/maps_personalized_search/](https://en.papernotes.org/ACL2025/llm_nlp/maps_personalized_search/)  
 
 ## TL;DR
 

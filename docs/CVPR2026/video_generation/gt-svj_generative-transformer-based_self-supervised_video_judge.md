@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a8b000fd77d8f75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # GT-SVJ: Generative-Transformer-Based Self-Supervised Video Judge For Efficient Video Reward Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Shekhar_GT-SVJ_Generative-Transformer-Based_Self-Supervised_Video_Judge_For_Efficient_Video_Reward_Modeling_CVPR_2026_paper.html)  
 **Code**: https://huggingface.co/sasuke-ss1/GT-SVJ (Available)  
 **Area**: Video Generation / Reward Modeling / Self-Supervised  
-**Keywords**: Video Reward Model, Energy-Based Model, Contrastive Learning, Temporal Alignment, RLHF
+**Keywords**: Video Reward Model, Energy-Based Model, Contrastive Learning, Temporal Alignment, RLHF  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/](https://en.papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/)  
 
 ## TL;DR
 This paper repurposes an off-the-shelf video generation model (CogVideoX) into a video reward model. By using an Energy-Based Model (EBM) with contrastive learning to train a "real/degraded" video discriminator followed by two-step preference alignment, the method outperforms VLM-based reward models trained on millions of samples using only 30K human annotations on GenAI-Bench and MonteBench.

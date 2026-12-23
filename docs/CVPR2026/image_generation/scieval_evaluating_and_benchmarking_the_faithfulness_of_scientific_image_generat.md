@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed7d2596aeb718f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCIEval: Evaluating and Benchmarking the Faithfulness of Scientific Image Generation and Interpretation with Large Multimodal Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_SCIEval_Evaluating_and_Benchmarking_the_Faithfulness_of_Scientific_Image_Generation_CVPR_2026_paper.html)  
 **Code**: Project Page https://SCIEval.github.io  
 **Area**: Diffusion Models / Image Generation Evaluation  
-**Keywords**: Scientific Images, Faithfulness Evaluation, CLIP Contrastive Learning, Explainable Evaluation, Benchmark
+**Keywords**: Scientific Images, Faithfulness Evaluation, CLIP Contrastive Learning, Explainable Evaluation, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/](https://en.papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/)  
 
 ## TL;DR
 SCIEval is a faithfulness evaluator specifically designed for "scientific images" (line charts, binary trees, molecular formulas, etc., containing precise numerical/attribute data). It decomposes faithfulness into three dimensions: relevance, accuracy, and explainability. By training two scoring sub-modules via CLIP contrastive learning and fine-tuning a lightweight LMM to generate error explanations, it provides a comprehensive assessment. Accompanied by the manually annotated SCIEval-Bench (6,000 samples), SCIEval achieves significantly higher correlation with human judgment compared to 24 competitors, including GPT-4o.

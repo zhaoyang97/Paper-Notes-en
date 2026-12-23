@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 408ddbbcb8543b1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Galaxy Walker: Geometry-aware VLMs For Galaxy-scale Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18578](https://arxiv.org/abs/2503.18578)  
 **Code**: None  
 **Area**: Physics  
-**Keywords**: Vision-Language Models, Non-Euclidean Geometry, Astronomy, Mixture-of-Experts, Riemannian Manifolds
+**Keywords**: Vision-Language Models, Non-Euclidean Geometry, Astronomy, Mixture-of-Experts, Riemannian Manifolds  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/](https://en.papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/)  
 
 ## TL;DR
 Galaxy-Walker is proposed as the first geometry-aware vision-language model framework. By performing random walks across Euclidean, spherical, and hyperbolic spaces to generate Geometry Prompts, coupled with a Mixture-of-Geometry-Experts adapter (Geometry Adapter), it substantially outperforms general VLMs and domain-specific models on galaxy attribute estimation (with $R^2$ up to 0.91) and morphological classification tasks (with an F1 score improvement of +0.17).

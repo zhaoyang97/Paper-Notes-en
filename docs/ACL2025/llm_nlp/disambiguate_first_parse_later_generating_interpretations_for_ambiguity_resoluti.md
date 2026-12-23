@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6a0e72f7ce9109ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disambiguate First, Parse Later: Generating Interpretations for Ambiguity Resolution in Semantic Parsing
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 6a0e72f7ce9109ce
 **Code**: [github.com/saparina/disambiguate-then-parse](https://github.com/saparina/disambiguate-then-parse)  
 **Area**: LLM (Other)  
 **Keywords**: Ambiguity resolution, Semantic parsing, Text-to-SQL, Natural language explanations, LLM preference  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/](https://en.papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/)  
 
 ## TL;DR
 

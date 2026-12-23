@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47794bde00102d51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoComp: Learning Visual Token Compression for Multimodal Large Language Models via Semantic-Guided Evolutionary Labeling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.17087](https://arxiv.org/abs/2604.17087)  
 **Code**: None (Not provided in the paper)  
 **Area**: Multimodal VLM / LLM Efficiency / Visual Token Compression  
-**Keywords**: Visual token compression, evolutionary search labeling, MLLM inference acceleration, GHM loss, edge deployment
+**Keywords**: Visual token compression, evolutionary search labeling, MLLM inference acceleration, GHM loss, edge deployment  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/](https://en.papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/)  
 
 ## TL;DR
 EvoComp inserts a lightweight compressor between the MLLM's alignment module and the LLM. It is trained using supervision labels generated via an "evolutionary algorithm that finds the token subset minimizing task loss." This approach maintains 99.3%–94.9% of original accuracy under 3×–9× compression and achieves up to 2.0× speedup on mobile NPUs.

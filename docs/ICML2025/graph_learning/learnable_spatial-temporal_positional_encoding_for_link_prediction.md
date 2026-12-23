@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a65d127a46c981c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/learnable_spatial-temporal_positional_encoding_for_link_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/learnable_spatial-temporal_positional_encoding_for_link_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # L-STEP: Learnable Spatial-Temporal Positional Encoding for Link Prediction
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08309](https://arxiv.org/abs/2506.08309)  
 **Code**: [https://github.com/kthrn22/L-STEP](https://github.com/kthrn22/L-STEP)  
 **Area**: Graph Learning / Temporal Link Prediction  
-**Keywords**: Temporal Graphs, Positional Encoding, Link Prediction, Discrete Fourier Transform, Lightweight Architecture
+**Keywords**: Temporal Graphs, Positional Encoding, Link Prediction, Discrete Fourier Transform, Lightweight Architecture  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/learnable_spatial-temporal_positional_encoding_for_link_prediction/](https://en.papernotes.org/ICML2025/graph_learning/learnable_spatial-temporal_positional_encoding_for_link_prediction/)  
 
 ## TL;DR
 L-STEP is proposed as a lightweight temporal link prediction model based on learnable spatial-temporal positional encoding. It captures the temporal evolution of positional encoding through Discrete Fourier Transform, replacing Transformer attention mechanisms with MLPs to achieve SOTA performance with faster execution.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 656b6acd315495ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAB: A First-Order AB-based Gradient Algorithm for Distributed Bilevel Optimization over Time-Varying Directed Graphs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.06328](https://arxiv.org/abs/2605.06328)  
 **Code**: https://anonymous.4open.science/r/FAB-HE66 (Anonymous)  
 **Area**: Distributed Optimization / Bilevel Optimization / Reinforcement Learning  
-**Keywords**: Push-Pull/AB, Time-Varying Directed Graphs, Bilevel Optimization, First-Order Algorithm, Consensus Error
+**Keywords**: Push-Pull/AB, Time-Varying Directed Graphs, Bilevel Optimization, First-Order Algorithm, Consensus Error  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/](https://en.papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/)  
 
 ## TL;DR
 This paper proposes FAB—the first purely first-order algorithm for distributed bilevel optimization over time-varying directed graphs. By combining AB/Push-Pull communication with the value function penalty method, it achieves a non-asymptotic $\mathcal{O}(K^{-2/3})$ convergence rate and simultaneously resolves the long-standing open problem regarding the convergence rate of AB/Push-Pull in non-convex scenarios over time-varying directed graphs.

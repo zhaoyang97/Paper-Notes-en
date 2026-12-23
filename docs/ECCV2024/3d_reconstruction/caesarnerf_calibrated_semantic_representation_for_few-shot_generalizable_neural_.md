@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 124ad0727fd0e4af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaesarNeRF: Calibrated Semantic Representation for Few-Shot Generalizable Neural Rendering
 
 **Conference**: ECCV2024  
 **arXiv**: [2311.15510](https://arxiv.org/abs/2311.15510)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Few-shot novel view synthesis, Generalizable NeRF, Semantic representation calibration, Transformer, Sequential refinement
+**Keywords**: Few-shot novel view synthesis, Generalizable NeRF, Semantic representation calibration, Transformer, Sequential refinement  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/](https://en.papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)  
 
 ## TL;DR
 This paper proposes CaesarNeRF, which introduces scene-level semantic representations built upon generalizable NeRF (such as GNT). By leveraging camera pose calibration (aligning feature rotations with the target view) and sequential refinement (gradually updating global features across Transformer layers), CaesarNeRF improves PSNR by 1.74dB (on LLFF) compared to GNT in a 1-view setup, and seamlessly enhances other baselines like IBRNet and MatchNeRF.

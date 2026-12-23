@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ca3f399f0dd19aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Binomial Gradient-Based Meta-Learning for Enhanced Meta-Gradient Estimation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mKgUAO41zf](https://openreview.net/forum?id=mKgUAO41zf)  
 **Code**: To be confirmed  
 **Area**: Optimization / Meta-Learning / Bi-level Optimization  
-**Keywords**: Meta-Learning, Meta-Gradient Estimation, MAML, Binomial Expansion, Truncated Backpropagation
+**Keywords**: Meta-Learning, Meta-Gradient Estimation, MAML, Binomial Expansion, Truncated Backpropagation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/](https://en.papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/)  
 
 ## TL;DR
 Addressing the pain point in gradient-based meta-learning (GBML) like MAML where "meta-gradient backpropagation scales linearly with adaptation steps $K$," this paper applies **truncated binomial expansion** to the meta-gradient product sequence $\prod_{k}(I-\alpha H_k)$ instead of simply truncating the tail. The resulting estimator, BinomMAML, preserves more second-order information at the same truncation order $L$, with error decaying at a **super-exponential rate** relative to $L$. It supports parallel HVP computation and achieves precision significantly closer to full MAML on miniImageNet/tieredImageNet with only a slight increase in overhead.

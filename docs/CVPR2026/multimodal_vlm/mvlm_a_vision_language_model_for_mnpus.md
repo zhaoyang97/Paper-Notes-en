@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f94e4ee0c0baa289
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/) for clean math rendering, diagrams, and cross-venue search.
+
 # µVLM: A Vision Language Model for µNPUs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_mVLM_A_Vision_Language_Model_for_mNPUs_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: µNPU, On-device Image Captioning, Lightweight VLM, State Space Model, Hardware-aware Quantization
+**Keywords**: µNPU, On-device Image Captioning, Lightweight VLM, State Space Model, Hardware-aware Quantization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/)  
 
 > ⚠️ The original paper title uses the Greek letter µ (micro), i.e., **µVLM / µNPU**; the "mVLM / mNPU" in stubs and CVF links refers to the same thing. This note consistently uses µ.
 

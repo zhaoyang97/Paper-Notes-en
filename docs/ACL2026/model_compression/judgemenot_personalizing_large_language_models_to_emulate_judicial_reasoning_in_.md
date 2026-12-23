@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a206e4f0dc44939c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # JudgeMeNot: Personalizing Large Language Models to Emulate Judicial Reasoning in Hebrew
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18041](https://arxiv.org/abs/2604.18041)  
 **Code**: [GitHub](https://github.com/Socially-Embedded-Lab/JudgeMeNot)  
 **Area**: Model Compression  
-**Keywords**: LLM Personalization, Judicial Reasoning, Low-resource language, PEFT, Synthetic instruction data
+**Keywords**: LLM Personalization, Judicial Reasoning, Low-resource language, PEFT, Synthetic instruction data  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/](https://en.papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/)  
 
 ## TL;DR
 This paper proposes a synthetic-organic supervision pipeline to transform raw judicial rulings into reasoning instruction tuning data. It achieves high-fidelity simulation of individual judges' reasoning styles through a "Chain-of-LoRA" strategy (CLM → Instruction Tuning). In Hebrew low-resource scenarios, the generated content is indistinguishable from real judicial writing.

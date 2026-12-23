@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a61194a4080fc8cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/joint_adaptation_of_uni-modal_foundation_models_for_multi-modal_alzheimers_disea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/joint_adaptation_of_uni-modal_foundation_models_for_multi-modal_alzheimers_disea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Adaptation of Uni-modal Foundation Models for Multi-modal Alzheimer's Disease Diagnosis
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a61194a4080fc8cd
 **Code**: To be confirmed  
 **Area**: Medical Imaging / Multi-modal Alzheimer's Disease Diagnosis  
 **Keywords**: Alzheimer's Disease Diagnosis, Multi-modal Fusion, Foundation Model Adaptation, Q-former, Modality-Anchored Interaction, LoRA  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/joint_adaptation_of_uni-modal_foundation_models_for_multi-modal_alzheimers_disea/](https://en.papernotes.org/ICLR2026/medical_imaging/joint_adaptation_of_uni-modal_foundation_models_for_multi-modal_alzheimers_disea/)  
 
 ## TL;DR
 This paper proposes a "modality-anchored interaction" framework that combines uni-modal foundation models from four domains—sMRI, fMRI, clinical text, and genetics—for Alzheimer's disease diagnosis. By rotating each modality as an anchor and freezing most of its parameters, a modality-aware Q-former selectively projects features from auxiliary modalities into the anchor's feature space. This achieves deep cross-modal interaction without destroying the integrity of the individual pre-trained representations.

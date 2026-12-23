@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cba080b8ab374b4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/fakexplain_ai-generated_image_detection_via_human-aligned_grounded_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/fakexplain_ai-generated_image_detection_via_human-aligned_grounded_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FakeXplain: AI-Generated Image Detection via Human-Aligned Grounded Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cba080b8ab374b4a
 **Code**: [https://github.com/Gennadiyev/FakeXplain](https://github.com/Gennadiyev/FakeXplain)  
 **Area**: AIGC Detection / Multimodal Explainable Reasoning  
 **Keywords**: AI-Generated Image Detection, Visual Grounded Reasoning, MLLM, GRPO, Human-Aligned Annotation, Artifact Localization  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/fakexplain_ai-generated_image_detection_via_human-aligned_grounded_reasoning/](https://en.papernotes.org/ICLR2026/aigc_detection/fakexplain_ai-generated_image_detection_via_human-aligned_grounded_reasoning/)  
 
 ## TL;DR
 By constructing the FakeXplained dataset with human-annotated bounding boxes and descriptions and fine-tuning an MLLM using SFT + progressive GRPO, the model detects AI-generated images while providing spatially grounded, human-aligned explanations of "where and why" it is fake, achieving 98.2% detection accuracy and 36.0% IoU.

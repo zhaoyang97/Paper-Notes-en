@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b65a1ed11c8a27bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanoVOS: Bridging Non-panoramic and Panoramic Views with Transformer for Video Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2309.12303](https://arxiv.org/abs/2309.12303)  
 **Code**: [https://github.com/shilinyan99/PanoVOS](https://github.com/shilinyan99/PanoVOS)  
 **Area**: Autonomous Driving  
-**Keywords**: Panoramic Video Segmentation, Video Object Segmentation, Dataset, Transformer, Spatial Consistency
+**Keywords**: Panoramic Video Segmentation, Video Object Segmentation, Dataset, Transformer, Spatial Consistency  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/](https://en.papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/)  
 
 ## TL;DR
 

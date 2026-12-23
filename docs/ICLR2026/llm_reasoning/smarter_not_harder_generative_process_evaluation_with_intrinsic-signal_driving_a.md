@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bc6a34aef8ba879
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smarter Not Harder: Generative Process Evaluation with Intrinsic-Signal Driving and Ability-Adaptive Reward Shaping
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LZZENDlZt9](https://openreview.net/forum?id=LZZENDlZt9)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Process Reward, GenPRM, Reinforcement Learning, Mathematical Reasoning, Training Efficiency
+**Keywords**: Process Reward, GenPRM, Reinforcement Learning, Mathematical Reasoning, Training Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/](https://en.papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/)  
 
 ## TL;DR
 To address three major pitfalls of Generative Process Reward Models (GenPRM) in Reinforcement Learning (RL)—scoring dependence on reasoning ability, dense step rewards triggering reward hacking, and static rewards suppressing exploration—this paper proposes "using intrinsic semantic signals (reflection/matching) in reasoning trajectories to determine correctness" + "merging consecutive steps with the same correctness into 'thoughts' before awarding" + "adaptively scaling rewards based on current difficulty." Integrated into process-supervised GRPO as TP-GRPO, it outperforms outcome-only GRPO on 1.5B/7B models using 5× fewer samples.

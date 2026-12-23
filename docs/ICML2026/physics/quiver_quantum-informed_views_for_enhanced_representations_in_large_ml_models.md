@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8df4364ce0a745f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quiver: Quantum-Informed Views for Enhanced Representations in Large ML Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 8df4364ce0a745f8
 **Code**: None (Repository not disclosed in the paper)  
 **Area**: Physics / Hybrid Quantum-Classical Learning / High-Energy Physics + Molecular Chemistry  
 **Keywords**: Variational Quantum Circuit (VQC), Quantum Fisher Information Matrix (QFIM), Multimodal Representation, Particle Transformer, DimeNet++  
+**Web**: [https://en.papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/](https://en.papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/)  
 
 ## TL;DR
 Quiver feeds categorical inputs into an additional Variational Quantum Circuit (VQC) to extract the Quantum Fisher Information Matrix (QFIM) as a "quantum geometric view." It then injects this into classical backbones using cross-attention (for Transformers) or residual gating (for GNNs), achieving consistent improvements across distinct physical tasks: JetClass top quark tagging and QM9 HOMO-LUMO gap regression.

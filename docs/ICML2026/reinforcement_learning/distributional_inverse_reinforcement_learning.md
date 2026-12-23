@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e693f794e85a0ce1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/distributional_inverse_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/distributional_inverse_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional Inverse Reinforcement Learning
 
 **Conference**: ICML 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: e693f794e85a0ce1
 **Code**: Not released  
 **Area**: Reinforcement Learning / Inverse Reinforcement Learning / Distributional RL / Risk-sensitive Imitation  
 **Keywords**: Offline IRL, Reward Distribution, First-order Stochastic Dominance (FSD), Distortion Risk Measures (DRM), Neural Behavioral Modeling  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/distributional_inverse_reinforcement_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/distributional_inverse_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes DistIRL: it models rewards as conditional distributions in offline Inverse Reinforcement Learning and upgrades the "expert is superior to the learner" constraint from expectation to First-order Stochastic Dominance (FSD). By relaxing the intractable 0/1 indicator function of FSD into an optimizable risk-weighted objective using Distortion Risk Measures (DRM), the framework systematically learns both complete reward distributions and distribution-aware policies from offline demonstrations for the first time.

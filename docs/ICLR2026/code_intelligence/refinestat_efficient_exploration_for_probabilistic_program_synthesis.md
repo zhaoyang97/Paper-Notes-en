@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7906bc4f0105714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefineStat: Efficient Exploration for Probabilistic Program Synthesis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SAl337ZX5d](https://openreview.net/forum?id=SAl337ZX5d)  
 **Code**: https://github.com/structuredllm/RefineStat  
 **Area**: Code Intelligence / Program Synthesis  
-**Keywords**: Probabilistic Program Synthesis, Constrained Decoding, Bayesian Workflow, Small Language Models, Diagnostic-Driven Refinement
+**Keywords**: Probabilistic Program Synthesis, Constrained Decoding, Bayesian Workflow, Small Language Models, Diagnostic-Driven Refinement  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/](https://en.papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/)  
 
 ## TL;DR
 RefineStat enables Small Language Models (SLMs) of 7~8B to reliably synthesize probabilistic programs (PyMC/NumPyro). During the generation phase, it utilizes semantic constrained decoding to prune illegal distributions/parameters segment-by-segment. In the refinement phase, it backtracks and resamples priors or likelihoods based on Bayesian diagnostic metrics. This allows a single open-source SLM to produce programs whose statistical reliability matches or even exceeds that of closed-source Large Language Models (LLMs) such as GPT-4 or OpenAI o3.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f4016127ec95a929
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/fedmpt_federated_multi-label_prompt_tuning_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/fedmpt_federated_multi-label_prompt_tuning_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedMPT: Federated Multi-Label Prompt Tuning of Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f4016127ec95a929
 **Code**: https://xuc865.github.io/fedmpt/index.html (Project Page)  
 **Area**: Multimodal VLM  
 **Keywords**: Federated Learning, Multi-Label Recognition, Prompt Learning, Causal Adjustment, Optimal Transport  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/fedmpt_federated_multi-label_prompt_tuning_of_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/fedmpt_federated_multi-label_prompt_tuning_of_vision-language_models/)  
 
 ## TL;DR
 FedMPT models Federated Multi-Label Recognition (MLR) as a causal front-door adjustment problem. It uses an LLM to generate a set of universal "conditions" (e.g., spatial layout, object poses) as mediating variables to constrain label co-occurrence. Through a three-step pipeline—conditional prompts, optimal transport, and gated aggregation—these conditions are aligned to image regions and adaptively weighted. This significantly suppresses spurious correlation overfitting, such as "falsely reporting a chair whenever a cat is seen," especially when client data is heterogeneous.

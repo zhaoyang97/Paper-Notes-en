@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7532379df7051cbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Augmented LLM-based Multi-Agent System for Automated Feature Generation on Tabular Data
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.20261](https://arxiv.org/abs/2604.20261)  
 **Code**: [GitHub](https://github.com/fxdong24/MALMAS)  
 **Area**: LLM Agent  
-**Keywords**: Automated Feature Engineering, Multi-Agent System, Memory Augmentation, Tabular Data, AutoML
+**Keywords**: Automated Feature Engineering, Multi-Agent System, Memory Augmentation, Tabular Data, AutoML  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/](https://en.papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/)  
 
 ## TL;DR
 MALMAS is proposed as a memory-augmented LLM multi-agent system for automated feature generation on tabular data. Through a workforce of six specialized Agents exploring different feature space dimensions and a three-level memory mechanism (Procedural/Feedback/Conceptual) for cross-iteration optimization, it outperforms existing baselines across 16 classification and 7 regression datasets.

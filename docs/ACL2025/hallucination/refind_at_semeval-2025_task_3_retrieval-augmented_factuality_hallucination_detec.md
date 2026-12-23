@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8acf007514e02bcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/refind_at_semeval-2025_task_3_retrieval-augmented_factuality_hallucination_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/refind_at_semeval-2025_task_3_retrieval-augmented_factuality_hallucination_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # REFIND at SemEval-2025 Task 3: Retrieval-Augmented Factuality Hallucination Detection in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13622](https://arxiv.org/abs/2502.13622)  
 **Code**: [https://github.com/oneonlee/REFIND](https://github.com/oneonlee/REFIND)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination detection, retrieval augmentation, context sensitivity, multilingual, token-level analysis
+**Keywords**: Hallucination detection, retrieval augmentation, context sensitivity, multilingual, token-level analysis  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/refind_at_semeval-2025_task_3_retrieval-augmented_factuality_hallucination_detec/](https://en.papernotes.org/ACL2025/hallucination/refind_at_semeval-2025_task_3_retrieval-augmented_factuality_hallucination_detec/)  
 
 ## TL;DR
 

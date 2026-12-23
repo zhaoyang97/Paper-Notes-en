@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e05b9a76de714f31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Robustness Control: A New Strategy for Robust Decision
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bt4Ahpemmi](https://openreview.net/forum?id=bt4Ahpemmi)  
 **Code**: To be confirmed  
 **Area**: Robust Optimization / Conformal Prediction / Decision Theory  
-**Keywords**: Conformal Prediction, Conditional Robust Optimization, Risk-Sensitive Decision Making, Prediction Set Optimization, Finite-Sample Guarantees
+**Keywords**: Conformal Prediction, Conditional Robust Optimization, Risk-Sensitive Decision Making, Prediction Set Optimization, Finite-Sample Guarantees  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/](https://en.papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/)  
 
 ## TL;DR
 Targeting the pain point of "overly conservative coverage constraints" when using conformal prediction for robust decision-making, this paper proposes Conformal Robustness Control (CRC). It optimizes prediction set construction **directly under explicit robustness constraints** (rather than requiring set coverage). The problem is solved using smooth proxies and alternating Lagrangian gradients, with non-asymptotic theoretical guarantees and test-time finite-sample calibration. CRC achieves lower risk certificates and decision losses in tasks like portfolio optimization, stocks, and battery energy storage while precisely hitting target robustness levels.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7ba61b94ce415b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Reasoning LLMs Robust to Interventions on Their Chain-of-Thought?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07470](https://arxiv.org/abs/2602.07470)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: reasoning LLM, chain-of-thought, robustness, self-correction, doubt mechanism
+**Keywords**: reasoning LLM, chain-of-thought, robustness, self-correction, doubt mechanism  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/](https://en.papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/)  
 
 ## TL;DR
 This paper systematically evaluates the robustness of reasoning LLMs to various interventions (benign, neutral, adversarial) in their Chain-of-Thought (CoT). It finds that while models are generally robust and can recover from interventions, paraphrasing the CoT suppresses "self-doubt" expressions, leading to decreased accuracy. Furthermore, the recovery process incurs significant computational overhead, with CoT expansion reaching up to 665%.

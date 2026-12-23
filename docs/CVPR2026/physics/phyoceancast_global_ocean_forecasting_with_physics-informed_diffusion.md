@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 518baa24791e831c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhyOceanCast: Global Ocean Forecasting with Physics-Informed Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PhyOceanCast_Global_Ocean_Forecasting_with_Physics-Informed_Diffusion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Global Ocean Forecasting, Physics-Constrained Diffusion, Spherical Graph Attention, Wavelet Temporal Decomposition, Advection-Diffusion
+**Keywords**: Global Ocean Forecasting, Physics-Constrained Diffusion, Spherical Graph Attention, Wavelet Temporal Decomposition, Advection-Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/](https://en.papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/)  
 
 ## TL;DR
 PhyOceanCast models global ocean forecasting as a **residual diffusion** problem. It utilizes a Spherical Graph Attention Network (SGAN-MOC) to address "high-latitude projection distortion + variable coupling" and a Physics-informed Wavelet Temporal Connection module (PWTC) to handle "multi-scale dynamics + conservation constraints". The framework predicts 145 ocean variables across 36 depth layers simultaneously, reducing the 30-day forecast RMSE by approximately 13.7% compared to the strongest baseline.

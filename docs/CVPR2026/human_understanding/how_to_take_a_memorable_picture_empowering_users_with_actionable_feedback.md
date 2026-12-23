@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba45bcea59a5d20b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/how_to_take_a_memorable_picture_empowering_users_with_actionable_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/how_to_take_a_memorable_picture_empowering_users_with_actionable_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Take a Memorable Picture? Empowering Users with Actionable Feedback
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21877](https://arxiv.org/abs/2102.21877)  
 **Code**: [https://laitifranz.github.io/MemCoach](https://laitifranz.github.io/MemCoach)  
 **Area**: Human Understanding  
-**Keywords**: Image Memorability, Actionable Feedback, Activation Steering, MLLM, Photography Assistance
+**Keywords**: Image Memorability, Actionable Feedback, Activation Steering, MLLM, Photography Assistance  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/how_to_take_a_memorable_picture_empowering_users_with_actionable_feedback/](https://en.papernotes.org/CVPR2026/human_understanding/how_to_take_a_memorable_picture_empowering_users_with_actionable_feedback/)  
 
 ## TL;DR
 This paper defines a new task of Memorability Feedback (MemFeed) and proposes MemCoach—a training-free activation steering method for Multimodal Large Language Models (MLLMs). By injecting memorability-aware knowledge into the model's activation space using a teacher-student strategy, it enables MLLMs to generate natural language actionable suggestions for improving photo memorability.

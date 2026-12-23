@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 02d670953011a9ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/global-aware_monocular_semantic_scene_completion_with_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/global-aware_monocular_semantic_scene_completion_with_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global-Aware Monocular Semantic Scene Completion with State Space Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06569](https://arxiv.org/abs/2503.06569)  
 **Code**: Coming soon  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Semantic Scene Completion, Indoor Scene, State Space Models, Mamba, Monocular, Transformer
+**Keywords**: Semantic Scene Completion, Indoor Scene, State Space Models, Mamba, Monocular, Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/global-aware_monocular_semantic_scene_completion_with_state_space_models/](https://en.papernotes.org/ICCV2025/3d_understanding/global-aware_monocular_semantic_scene_completion_with_state_space_models/)  
 
 ## TL;DR
 

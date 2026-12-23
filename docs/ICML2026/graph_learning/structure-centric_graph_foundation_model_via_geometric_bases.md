@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edcc40e8eeccf46a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/structure-centric_graph_foundation_model_via_geometric_bases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/structure-centric_graph_foundation_model_via_geometric_bases/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Centric Graph Foundation Model via Geometric Bases
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.08689](https://arxiv.org/abs/2605.08689)  
 **Code**: https://github.com/Xd-He/SCGFM  
 **Area**: Graph Foundation Models / Cross-domain Transfer / Gromov–Wasserstein / Metric Geometry  
-**Keywords**: Structure-Centric GFM, Geometric Bases, Sliced GW, Structural Coordinates, Feature Re-encoding
+**Keywords**: Structure-Centric GFM, Geometric Bases, Sliced GW, Structural Coordinates, Feature Re-encoding  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/structure-centric_graph_foundation_model_via_geometric_bases/](https://en.papernotes.org/ICML2026/graph_learning/structure-centric_graph_foundation_model_via_geometric_bases/)  
 
 ## TL;DR
 SCGFM reformulates cross-domain graph foundation models as a "triangulation" problem in metric-measure spaces: it learns a set of $K$ trainable geometric bases $\{B_k\}$, where each graph is mapped to a set of structural coordinates $\mathbf{w}$ via a softmax of its Gromov–Wasserstein distances $\delta_k$ to each basis. Node features are then aggregated into a uniform dimension using OT plans on the bases. This approach moves beyond the limitations of traditional GFMs that require aligned node feature spaces, outperforming baselines in both in-domain and OOD few-shot graph/node classification.

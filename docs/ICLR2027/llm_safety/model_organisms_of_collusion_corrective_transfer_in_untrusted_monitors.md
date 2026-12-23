@@ -16,13 +16,17 @@ content_hash: b4a5bc252c7c079e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Organisms of Collusion: Corrective Transfer in Untrusted Monitors
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.30582](https://arxiv.org/abs/2610.30582)  
 **OpenReview**: [https://openreview.net/forum?id=koUcOtZD0e](https://openreview.net/forum?id=koUcOtZD0e)  
 **Area**: Safety  
-**Keywords**: AI Control, Untrusted Monitoring, Model Collusion, Corrective Transfer, Model Organisms
+**Keywords**: AI Control, Untrusted Monitoring, Model Collusion, Corrective Transfer, Model Organisms  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/](https://en.papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/)  
 
 ## TL;DR
 This paper installs five paired policy-misbehavior and monitor-collusion modes into Llama-3.3-70B and Qwen2.5-72B, showing that fine-tuning the monitor on 300 honest reviews of one caught collusion (reward hacking) reduces collusion on the four uncaught behaviors in unseen prompt formats from 91–92% to 14–20%, though transfer strength and residual risks vary sharply across training methods.

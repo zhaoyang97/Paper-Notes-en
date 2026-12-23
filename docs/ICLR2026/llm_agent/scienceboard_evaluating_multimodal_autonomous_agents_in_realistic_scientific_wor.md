@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 82bec7622f0eb3ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 82bec7622f0eb3ac
 **Code**: ScienceBoard Homepage  
 **Area**: LLM Agent / Multimodal Autonomous Agent Evaluation  
 **Keywords**: Scientific Workflows, Computer-using Agents, GUI/CLI Interaction, Multimodal Evaluation, Scientific Discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/](https://en.papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/)  
 
 ## TL;DR
 ScienceBoard constructs an Ubuntu virtual machine environment integrated with real scientific software and 169 cross-disciplinary tasks. By utilizing state-level execution evaluation, it examines the capabilities of multimodal computer-using agents in realistic scientific workflows. The results show that the success rate of even the strongest models remains significantly lower than that of humans.

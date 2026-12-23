@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34ed6fa73d749081
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/) for clean math rendering, diagrams, and cross-venue search.
+
 # SolidCoder: Bridging the Mental-Reality Gap in LLM Code Generation through Concrete Execution
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19825](https://arxiv.org/abs/2604.19825)  
 **Code**: [https://github.com/10kH/SolidCoder](https://github.com/10kH/SolidCoder)  
 **Area**: Code Generation / LLM Agent  
-**Keywords**: Code Generation, Mental Simulation, Execution Verification, Multi-agent, Property Testing
+**Keywords**: Code Generation, Mental Simulation, Execution Verification, Multi-agent, Property Testing  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/](https://en.papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/)  
 
 ## TL;DR
 

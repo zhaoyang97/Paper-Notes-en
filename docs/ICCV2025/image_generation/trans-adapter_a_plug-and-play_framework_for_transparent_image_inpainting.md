@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 80dd59bfdec1a666
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/trans-adapter_a_plug-and-play_framework_for_transparent_image_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/trans-adapter_a_plug-and-play_framework_for_transparent_image_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trans-Adapter: A Plug-and-Play Framework for Transparent Image Inpainting
+
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/trans-adapter_a_plug-and-play_framework_for_transparent_image_inpainting/](https://en.papernotes.org/ICCV2025/image_generation/trans-adapter_a_plug-and-play_framework_for_transparent_image_inpainting/)  
 
 | Info | Content |
 |------|------|

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a5933757ae120eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Autonomous Micromobility through Scalable Urban Simulation
 
 **Conference**: CVPR 2025 (Highlight)  
 **arXiv**: [2505.00690](https://arxiv.org/abs/2505.00690)  
 **Code**: None (project page is offline)  
 **Area**: Autonomous Driving / Embodied AI  
-**Keywords**: Micromobility, Urban Simulation, Robot Learning, Embodied Agents, Benchmark
+**Keywords**: Micromobility, Urban Simulation, Robot Learning, Embodied Agents, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/](https://en.papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/)  
 
 ## TL;DR
 This paper proposes URBAN-SIM (a high-performance urban robot learning simulation platform) and URBAN-BENCH (a benchmark with 8 micromobility tasks). By incorporating three core modules—hierarchical urban scene generation, interactive dynamics generation, and asynchronous scene sampling—the framework enables training and evaluation of embodied agents in large-scale, diverse urban environments, serving as a systematic simulation solution for driving autonomous micromobility forward.

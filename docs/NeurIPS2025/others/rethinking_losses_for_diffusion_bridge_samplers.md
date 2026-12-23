@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f15fc7ff65c41e57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Losses for Diffusion Bridge Samplers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10982](https://arxiv.org/abs/2506.10982)  
 **Code**: [GitHub](https://github.com/sanokows/RethinkingLossesForDiffusionBridgeSamplers)  
 **Area**: LLM Evaluation
-**Keywords**: diffusion bridge samplers, loss functions, reverse KL divergence, Log Variance loss, learnable diffusion coefficients
+**Keywords**: diffusion bridge samplers, loss functions, reverse KL divergence, Log Variance loss, learnable diffusion coefficients  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/](https://en.papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c787dae3b9618012
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # UAlign: Leveraging Uncertainty Estimations for Factuality Alignment on Large Language Models
 
 **Conference**: ACL2025  
 **arXiv**: [2412.11803](https://arxiv.org/abs/2412.11803)  
 **Code**: [AmourWaltz/UAlign](https://github.com/AmourWaltz/UAlign)  
 **Area**: LLM Safety  
-**Keywords**: Uncertainty Estimation, Factuality Alignment, Knowledge Boundary, PPO, Semantic Entropy, Confidence
+**Keywords**: Uncertainty Estimation, Factuality Alignment, Knowledge Boundary, PPO, Semantic Entropy, Confidence  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/](https://en.papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6e1ef2c088a3bd6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent Learning via Early Experience
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 6e1ef2c088a3bd6f
 **Code**: None  
 **Area**: Reinforcement Learning / LLM Agent  
 **Keywords**: Early Experience, Implicit World Model, Self-Reflection, Imitation Learning, Agent Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/](https://en.papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/)  
 
 ## TL;DR
 This paper proposes the "early experience" paradigm, which allows language agents to utilize the future states of their own actions to learn environment dynamics and decision-making reflections without external rewards. This approach consistently outperforms pure imitation learning across 8 agent environments and provides a superior initialization for subsequent GRPO reinforcement learning.

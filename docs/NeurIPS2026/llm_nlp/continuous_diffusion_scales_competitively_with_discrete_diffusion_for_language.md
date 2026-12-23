@@ -13,13 +13,17 @@ tags:
   - "language generation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Diffusion Scales Competitively with Discrete Diffusion for Language
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.18530](https://arxiv.org/abs/2605.18530)  
 **Code**: [https://github.com/NVlabs/RePlaid](https://github.com/NVlabs/RePlaid)  
 **Area**: LLM (Other)  
-**Keywords**: continuous diffusion, discrete diffusion, scaling laws, variational inference, language generation
+**Keywords**: continuous diffusion, discrete diffusion, scaling laws, variational inference, language generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/](https://en.papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/)  
 
 ## TL;DR
 This paper revisits likelihood-based continuous diffusion language models and introduces RePlaid by aligning the architecture with modern discrete diffusion baselines, proving that continuous diffusion scales on par with discrete diffusion and establishes a new state of the art among continuous models.

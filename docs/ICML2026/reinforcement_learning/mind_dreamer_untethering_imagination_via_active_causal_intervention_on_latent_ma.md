@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41cb961a68e8956c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind Dreamer: Untethering Imagination via Active Causal Intervention on Latent Manifolds
 
 **Conference**: ICML2026  
 **arXiv**: [2605.16030](https://arxiv.org/abs/2605.16030)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning  
-**Keywords**: Model-based RL, Latent Space Imagination, Active Causal Intervention, Free Energy, Dreamer
+**Keywords**: Model-based RL, Latent Space Imagination, Active Causal Intervention, Free Energy, Dreamer  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/](https://en.papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/)  
 
 ## TL;DR
 This paper proposes Mind Dreamer for Model-Based Reinforcement Learning (MBRL), which utilizes an adversarial generator to "jump" to key anchors on the learned latent manifold of the world model that are not covered by historical trajectories. It resolves credit assignment across breakpoints through newly designed Relay Value/Uncertainty functions (incorporating a $\gamma^2$ discount), achieving an average $1.67\times$ speedup over DreamerV3 on DMC and up to $8.8\times$ on sparse reward tasks.

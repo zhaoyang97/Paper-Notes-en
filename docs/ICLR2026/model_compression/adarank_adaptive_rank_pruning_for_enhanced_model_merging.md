@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d0e974f716a2259
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/adarank_adaptive_rank_pruning_for_enhanced_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/adarank_adaptive_rank_pruning_for_enhanced_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaRank: Adaptive Rank Pruning for Enhanced Model Merging
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.22178](https://arxiv.org/abs/2503.22178)  
 **Code**: To be confirmed  
 **Area**: Object Detection (Model Merging/Multi-task Learning)  
-**Keywords**: Model Merging, SVD, Task Vectors, Test-time Adaptation, Multi-task Learning
+**Keywords**: Model Merging, SVD, Task Vectors, Test-time Adaptation, Multi-task Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/adarank_adaptive_rank_pruning_for_enhanced_model_merging/](https://en.papernotes.org/ICLR2026/model_compression/adarank_adaptive_rank_pruning_for_enhanced_model_merging/)  
 
 ## TL;DR
 

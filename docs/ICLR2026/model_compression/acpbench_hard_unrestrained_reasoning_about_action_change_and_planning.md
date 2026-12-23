@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbf2ea76cc105afb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/acpbench_hard_unrestrained_reasoning_about_action_change_and_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/acpbench_hard_unrestrained_reasoning_about_action_change_and_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACPBench Hard: Unrestrained Reasoning about Action, Change, and Planning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.24378](https://arxiv.org/abs/2503.24378)  
 **Code**: [https://ibm.github.io/ACPBench](https://ibm.github.io/ACPBench)  
 **Area**: Model Compression  
-**Keywords**: planning benchmark, PDDL, generative evaluation, symbolic validator, action reasoning
+**Keywords**: planning benchmark, PDDL, generative evaluation, symbolic validator, action reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/acpbench_hard_unrestrained_reasoning_about_action_change_and_planning/](https://en.papernotes.org/ICLR2026/model_compression/acpbench_hard_unrestrained_reasoning_about_action_change_and_planning/)  
 
 ## TL;DR
 

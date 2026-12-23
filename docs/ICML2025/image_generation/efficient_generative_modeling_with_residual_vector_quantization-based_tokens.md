@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf64be86c36ab52a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Generative Modeling with Residual Vector Quantization-Based Tokens
 
 **Conference**: ICML2025  
 **arXiv**: [2412.10208](https://arxiv.org/abs/2412.10208)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: ResGen, Residual Vector Quantization, Masked Prediction, Discrete Diffusion, Efficient Generation
+**Keywords**: ResGen, Residual Vector Quantization, Masked Prediction, Discrete Diffusion, Efficient Generation  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/](https://en.papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/)  
 
 ## TL;DR
 ResGen decouples the number of generation iterations from both sequence length and quantization depth by directly predicting cumulative RVQ embeddings instead of individual tokens, achieving an efficient generative model with high fidelity and rapid sampling.

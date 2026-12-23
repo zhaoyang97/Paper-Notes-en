@@ -13,13 +13,17 @@ date: 2026-10-27
 content_hash: d188775685f3d6c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pathways of Visual Information Flow in Vision-Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.03358](https://arxiv.org/abs/2607.03358)  
 **Code**: [https://github.com/israfelsr/vlm-pathways](https://github.com/israfelsr/vlm-pathways)  
 **Area**: Multimodal VLM
-**Keywords**: Vision-Language Models, Mechanistic Interpretability, Causal Patching, Information Flow Pathways, Fallback Circuit
+**Keywords**: Vision-Language Models, Mechanistic Interpretability, Causal Patching, Information Flow Pathways, Fallback Circuit  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/)  
 
 ## TL;DR
 By integrating layer-wise counterfactual causal patching and attention knockout interventions, this work reveals that vision-language models route visual information through two distinct pathways—direct readout and text-mediated transfer—demonstrating that pathway selection is dynamically modulated by task complexity and data distribution, with text mediation acting as an adaptive fallback circuit when the direct route is disrupted.

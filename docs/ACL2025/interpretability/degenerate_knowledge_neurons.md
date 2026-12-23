@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97e913332483053a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cracking Factual Knowledge: A Comprehensive Analysis of Degenerate Knowledge Neurons in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.13731](https://arxiv.org/abs/2402.13731)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Knowledge Neurons, Degeneracy, Factual Knowledge Storage, Robustness, Evolvability
+**Keywords**: Knowledge Neurons, Degeneracy, Factual Knowledge Storage, Robustness, Evolvability  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/](https://en.papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/)  
 
 ## TL;DR
 This paper redefines degenerate knowledge neurons (DKNs) in LLMs from both structural and functional perspectives, proposes a neural topological clustering (NTC) method to identify DKNs of arbitrary sizes and structures, and reveals the intrinsic relationships of DKNs with LLM robustness, evolvability, and complexity through 34 experiments.

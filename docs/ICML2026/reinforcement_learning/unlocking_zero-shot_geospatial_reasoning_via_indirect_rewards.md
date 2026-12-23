@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ee8a4625aa5a15d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/unlocking_zero-shot_geospatial_reasoning_via_indirect_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/unlocking_zero-shot_geospatial_reasoning_via_indirect_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Zero-Shot Geospatial Reasoning via Indirect Rewards
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.00072](https://arxiv.org/abs/2510.00072)  
 **Code**: https://github.com/miniHuiHui/Geo-R1  
 **Area**: Reinforcement Learning / Multimodal VLM / Geospatial Reasoning  
-**Keywords**: Indirect Rewards, RLVR, Cross-View Pairing, Geospatial Reasoning, Zero-Shot Generalization
+**Keywords**: Indirect Rewards, RLVR, Cross-View Pairing, Geospatial Reasoning, Zero-Shot Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/unlocking_zero-shot_geospatial_reasoning_via_indirect_rewards/](https://en.papernotes.org/ICML2026/reinforcement_learning/unlocking_zero-shot_geospatial_reasoning_via_indirect_rewards/)  
 
 ## TL;DR
 The authors utilize "whether ground-level street views and satellite images can be localized to the same coordinates" as a verifiable indirect reward. Using GRPO, they perform two-stage post-training (CoT scaffolding + RL self-exploring) on Qwen2.5-VL-7B. This allows the model to learn general reasoning capabilities from GPS metadata alone, which generalizes zero-shot to 25+ geospatial tasks.

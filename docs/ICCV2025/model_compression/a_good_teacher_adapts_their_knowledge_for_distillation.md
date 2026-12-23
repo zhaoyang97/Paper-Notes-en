@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e9a57dc96b940c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Good Teacher Adapts Their Knowledge for Distillation
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: 0e9a57dc96b940c6
 **Code**: No public code  
 **Area**: Knowledge Distillation
 **Keywords**: Knowledge distillation, capacity gap, intra-class distribution, teacher adaptation, distribution alignment
-**Authors**: Chengyao Qian, Trung Le, Mehrtash Harandi (Monash University)
+**Authors**: Chengyao Qian, Trung Le, Mehrtash Harandi (Monash University)  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/](https://en.papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/)  
 
 ## TL;DR
 This paper identifies the root cause of the teacher–student capacity gap in knowledge distillation as **intra-class distribution mismatch in the output distributions**, and proposes AID (Adapted Intra-class Distribution), a method that fine-tunes the teacher model prior to distillation to align its intra-class distribution with the student's learning capacity, achieving state-of-the-art performance across diverse architecture combinations.

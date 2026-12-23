@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b5e6c1e5e135128
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tokenisation over Bounded Alphabets is Hard
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xhf9YqwlM4](https://openreview.net/forum?id=Xhf9YqwlM4)  
 **Code**: None  
 **Area**: Learning Theory / Computational Complexity  
-**Keywords**: Tokenisation, Computational Complexity, NP-complete, APX-hard, Inapproximability
+**Keywords**: Tokenisation, Computational Complexity, NP-complete, APX-hard, Inapproximability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/](https://en.papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/)  
 
 ## TL;DR
 While finding an "optimal tokeniser" was previously proven to be NP-complete, those proofs assumed an infinite alphabet (unrealistic). This paper restricts tokenisation to **finite, even binary or unary alphabets**, proving it remains NP-complete and APX-hard (precluding polynomial-time approximation schemes unless P=NP). This establishes the theoretical necessity of heuristic algorithms like BPE and UnigramLM.

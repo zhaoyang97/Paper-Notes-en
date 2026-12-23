@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fd8309a2f21b1b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/openkd_opening_prompt_diversity_for_zero-_and_few-shot_keypoint_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/openkd_opening_prompt_diversity_for_zero-_and_few-shot_keypoint_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenKD: Opening Prompt Diversity for Zero- and Few-shot Keypoint Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.19899](https://arxiv.org/abs/2409.19899)  
 **Code**: [https://github.com/AlanLuSun/OpenKD](https://github.com/AlanLuSun/OpenKD)  
 **Area**: Keypoint Detection / Object Detection  
-**Keywords**: Zero-shot Keypoint Detection, few-shot learning, CLIP, Multimodal Prompting, LLM Parsing
+**Keywords**: Zero-shot Keypoint Detection, few-shot learning, CLIP, Multimodal Prompting, LLM Parsing  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/openkd_opening_prompt_diversity_for_zero-_and_few-shot_keypoint_detection/](https://en.papernotes.org/ECCV2024/object_detection/openkd_opening_prompt_diversity_for_zero-_and_few-shot_keypoint_detection/)  
 
 ## TL;DR
 

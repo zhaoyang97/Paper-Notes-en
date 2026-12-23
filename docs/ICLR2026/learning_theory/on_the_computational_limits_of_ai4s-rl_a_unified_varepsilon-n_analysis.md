@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 33c27aa89ca5f021
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Computational Limits of AI4S-RL: A Unified $\varepsilon$-$N$ Analysis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BZnnIeeQox](https://openreview.net/forum?id=BZnnIeeQox)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Reinforcement Learning Theory / AI for Science  
-**Keywords**: AI4Science, Surrogate Models, PAC Sample Complexity, Discretization Error, Computational Cost Trade-off
+**Keywords**: AI4Science, Surrogate Models, PAC Sample Complexity, Discretization Error, Computational Cost Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/](https://en.papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/)  
 
 ## TL;DR
 When using AI surrogate models (neural operators) as RL simulation environments to replace expensive PDE solvers, this paper proposes a unified $\varepsilon$-$N$ theoretical framework. By putting the surrogate discretization accuracy, RL agent grid resolution, and policy learning quality into a single probabilistic language, it derives the minimum computational cost $N^*(\varepsilon)$ required for unbiased value function estimation under a given precision $\varepsilon$ and confidence $1-\delta$. It also provides closed-form optimal allocation ratios $K^*$ for "surrogate accuracy vs. RL accuracy" across different physical systems.

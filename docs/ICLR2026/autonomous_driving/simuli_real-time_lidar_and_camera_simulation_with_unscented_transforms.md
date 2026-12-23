@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 17385ad05ce0517e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/simuli_real-time_lidar_and_camera_simulation_with_unscented_transforms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/simuli_real-time_lidar_and_camera_simulation_with_unscented_transforms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimULi: Real-Time LiDAR and Camera Simulation with Unscented Transforms
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 17385ad05ce0517e
 **Code**: None  
 **Area**: Autonomous Driving  
 **Keywords**: LiDAR Simulation, Camera Simulation, 3D Gaussian Splatting, Unscented Transform, Multi-sensor Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/simuli_real-time_lidar_and_camera_simulation_with_unscented_transforms/](https://en.papernotes.org/ICLR2026/autonomous_driving/simuli_real-time_lidar_and_camera_simulation_with_unscented_transforms/)  
 
 ## TL;DR
 SimULi utilizes factorized 3D Gaussian representations to separately carry camera and LiDAR information, extending 3DGUT to the irregular sampling of spinning LiDAR, thereby achieving real-time autonomous driving sensor simulation that supports complex camera models and LiDAR scanning simultaneously.

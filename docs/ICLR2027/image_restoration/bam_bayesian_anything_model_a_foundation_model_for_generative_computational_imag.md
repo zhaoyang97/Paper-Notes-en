@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 4b9350257640f6f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAM! Bayesian Anything Model: a foundation model for generative computational imaging
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 4b9350257640f6f3
 **OpenReview**: [https://openreview.net/forum?id=yOjWFGknrm](https://openreview.net/forum?id=yOjWFGknrm)  
 **Paper**: [Project Page](https://bayesian-anything-model.github.io/)  
 **Area**: Image Restoration  
-**Keywords**: computational imaging, inverse problems, conditional flow map, posterior sampling, foundation model
+**Keywords**: computational imaging, inverse problems, conditional flow map, posterior sampling, foundation model  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/](https://en.papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/)  
 
 ## TL;DR
 BAM upgrades the 36M-parameter operator-conditioned RAM backbone into a conditional flow map via noise-aware measurement conditioning and Lagrangian self-distillation, drawing high-quality, physics-aware Bayesian posterior samples in just 3 steps across diverse linear and mildly nonlinear inverse problems without likelihood approximations or guidance tuning.

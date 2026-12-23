@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3ca5660955b57297
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/towards_a_principled_evaluation_of_knowledge_editors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/towards_a_principled_evaluation_of_knowledge_editors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Principled Evaluation of Knowledge Editors
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.05937](https://arxiv.org/abs/2507.05937)  
 **Code**: Yes (Open-source evaluation framework)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Model Editing, Evaluation Methodology, MEMIT, Edit Batch Size
+**Keywords**: Knowledge Editing, Model Editing, Evaluation Methodology, MEMIT, Edit Batch Size  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/towards_a_principled_evaluation_of_knowledge_editors/](https://en.papernotes.org/ACL2025/llm_nlp/towards_a_principled_evaluation_of_knowledge_editors/)  
 
 ## TL;DR
 

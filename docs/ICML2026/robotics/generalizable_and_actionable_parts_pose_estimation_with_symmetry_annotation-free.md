@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 844a70198ab71b34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/generalizable_and_actionable_parts_pose_estimation_with_symmetry_annotation-free/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/generalizable_and_actionable_parts_pose_estimation_with_symmetry_annotation-free/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAFAG: Generalizable Actionable Part Pose Estimation without Symmetry Annotation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.17033](https://arxiv.org/abs/2605.17033)  
 **Code**: TBD  
 **Area**: Robotics / Embodied AI / 6D Pose Estimation  
-**Keywords**: GAParts, 6D Pose, Symmetry Self-Supervision, Quaternion Refinement, Robotic Manipulation
+**Keywords**: GAParts, 6D Pose, Symmetry Self-Supervision, Quaternion Refinement, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/generalizable_and_actionable_parts_pose_estimation_with_symmetry_annotation-free/](https://en.papernotes.org/ICML2026/robotics/generalizable_and_actionable_parts_pose_estimation_with_symmetry_annotation-free/)  
 
 ## TL;DR
 SAFAG decomposes GAPart 6D pose estimation into a two-stage framework of "candidate quaternion generation + tangent space refinement." By utilizing adaptive probability distributions to implicitly learn symmetry axes/planes across $x, y, z$ axes, it reduces cross-category rotation error for actionable parts from 5.51° to 3.23° in the complete absence of symmetry annotations.

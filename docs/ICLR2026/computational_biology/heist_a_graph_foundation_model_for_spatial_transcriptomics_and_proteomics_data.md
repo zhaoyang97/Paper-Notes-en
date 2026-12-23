@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: fdcdefb2e068a0c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # HEIST: A Graph Foundation Model for Spatial Transcriptomics and Proteomics Data
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/Graph-and-Geometric-Learning/HEIST](https://github.com/Graph-and-Geometric-Learning/HEIST)  
 **Area**: Computational Biology / Spatial Omics Foundation Models / Graph Neural Networks  
 **Keywords**: Spatial transcriptomics, spatial proteomics, hierarchical graph Transformer, gene co-expression network, cross-level message passing, self-supervised pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/](https://en.papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/)  
 
 ## TL;DR
 HEIST models tissue as a two-layer hierarchical graph consisting of a "spatial cell graph + intracellular gene co-expression networks." Through cross-level directed attention, gene representations are modulated by the spatial microenvironment while cell representations are shaped by internal transcriptional states. This approach overcomes fixed gene vocabularies, enables zero-shot migration to proteomics, and sets new SOTA performance in clinical prediction, cell annotation, and gene imputation tasks.

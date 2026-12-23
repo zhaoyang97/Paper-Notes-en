@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a32a9aac48448203
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifying Robust Neural Pathways: Few-Shot Adversarial Mask Tuning for Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a32a9aac48448203
 **Code**: [https://github.com/wonjeongchoi/AdvMask](https://github.com/wonjeongchoi/AdvMask)  
 **Area**: Safety  
 **Keywords**: CLIP, Adversarial Robustness, Binary Mask, Few-Shot, Robust Neural Pathways, Feature Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/](https://en.papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/)  
 
 ## TL;DR
 This paper proposes AdvMask: instead of modifying pre-trained CLIP weights, it learns a set of binary masks for the vision encoder to "unearth" an inherently attack-resistant robust neural pathway by deactivating parameters sensitive to adversarial perturbations. This is combined with a Layer-wise Adaptive Feature Alignment (LAFA) loss specifically designed for adversarial robust fine-tuning in few-shot scenarios.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9486a5522ada3a75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeSieve: From Heuristics to Experience in Progressive Pruning for LLM-based Multi-Agent Communication
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.11733](https://arxiv.org/abs/2508.11733)  
 **Code**: [https://github.com/csgen/SafeSieve](https://github.com/csgen/SafeSieve)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, communication pruning, 0-extension clustering, LLM collaboration, adversarial robustness
+**Keywords**: Multi-agent systems, communication pruning, 0-extension clustering, LLM collaboration, adversarial robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/](https://en.papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/)  
 
 ## TL;DR
 SafeSieve is proposed as a progressive adaptive multi-agent communication pruning framework. Through a two-stage edge scoring mechanism combining semantic-heuristic initialization and history-feedback-driven refinement, together with 0-extension clustering, SafeSieve achieves 94.01% average accuracy across 6 benchmarks while reducing token consumption by 12.4%–27.8%, and demonstrates inherent robustness against prompt injection attacks.

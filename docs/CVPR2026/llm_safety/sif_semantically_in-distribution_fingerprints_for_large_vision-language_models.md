@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99d96035c91b1762
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIF: Semantically In-Distribution Fingerprints for Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.17041](https://arxiv.org/abs/2604.17041)  
 **Code**: https://github.com/UCF-ML-Research/SIF-VLM-Fingerprint (Available)  
 **Area**: Safety  
-**Keywords**: Model Fingerprinting, Copyright Verification, Vision-Language Models, Text Watermark Distillation, Adversarial Robustness
+**Keywords**: Model Fingerprinting, Copyright Verification, Vision-Language Models, Text Watermark Distillation, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/](https://en.papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/)  
 
 ## TL;DR
 To address the copyright tracking of misappropriated open-source Large Vision-Language Models (LVLMs), SIF first utilizes a Semantic Divergence Attack (SDA) to expose the fatal flaw of existing fingerprints—being "semantically anomalous and easily detected." It then proposes a non-intrusive fingerprinting scheme that distills text decoding watermarks into trigger images and performs robust optimization against worst-case representation perturbations. This ensures stolen models generate "semantically natural yet verifiable watermarked" responses under standard decoding. SIF achieves several times higher FMR than baselines like PLA under quantization, fine-tuning, input perturbations, and SDA defense.

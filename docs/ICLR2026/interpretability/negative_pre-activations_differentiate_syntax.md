@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cc2dfbde2cbda76d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/negative_pre-activations_differentiate_syntax/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/negative_pre-activations_differentiate_syntax/) for clean math rendering, diagrams, and cross-venue search.
+
 # Negative Pre-activations Differentiate Syntax
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cc2dfbde2cbda76d
 **Code**: [https://github.com/Shavit-Lab/Negative-Differentiation](https://github.com/Shavit-Lab/Negative-Differentiation)  
 **Area**: Interpretability / Mechanistic Interpretability  
 **Keywords**: Wasserstein neurons, negative pre-activations, smooth activation functions, syntactic processing, causal ablation, double dissociation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/negative_pre-activations_differentiate_syntax/](https://en.papernotes.org/ICLR2026/interpretability/negative_pre-activations_differentiate_syntax/)  
 
 ## TL;DR
 This paper discovers that in modern LLMs using smooth activations like GELU/SiLU, a small subset of "Wasserstein neurons" (approx. 1%) specifically utilize the **negative pre-activation region** to differentiate syntax. Zeroing out the negative pre-activations of only these 1% of neurons significantly impairs grammatical capabilities while causing minimal damage to other tasks, revealing that the long-neglected negative region is an active carrier for syntactic computation.

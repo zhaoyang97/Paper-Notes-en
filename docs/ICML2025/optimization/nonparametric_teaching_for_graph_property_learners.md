@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f469e308801b4cc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonparametric Teaching for Graph Property Learners
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2505.14170](https://arxiv.org/abs/2505.14170)  
 **Code**: [Project Homepage](https://chen2hang.github.io/_publications/nonparametric_teaching_for_graph_proerty_learners/grant.html)  
 **Area**: Optimization / Graph Learning  
-**Keywords**: Nonparametric teaching, graph convolutional networks, training efficiency, graph neural tangent kernel, greedy sample selection
+**Keywords**: Nonparametric teaching, graph convolutional networks, training efficiency, graph neural tangent kernel, greedy sample selection  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/](https://en.papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/)  
 
 ## TL;DR
 This paper proposes the GraNT paradigm to extend nonparametric teaching theory to graph property learning scenarios. By greedily choosing a subset of graph samples with the "largest prediction deviation," GraNT accelerates GCN training, reducing training time by 30%–47% while maintaining generalization performance.

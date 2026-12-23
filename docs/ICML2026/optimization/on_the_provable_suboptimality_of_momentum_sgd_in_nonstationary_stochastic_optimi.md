@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fc49fb8f82b555b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Provable Suboptimality of Momentum SGD in Nonstationary Stochastic Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.12238](https://arxiv.org/abs/2601.12238)  
 **Code**: To be confirmed  
 **Area**: Optimization Theory  
-**Keywords**: Momentum methods, nonstationary optimization, tracking error, distribution shift, information-theoretic lower bounds
+**Keywords**: Momentum methods, nonstationary optimization, tracking error, distribution shift, information-theoretic lower bounds  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/](https://en.papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/)  
 
 ## TL;DR
 This paper theoretically proves that in nonstationary strongly convex stochastic optimization where the optimum drifts over time, Momentum SGD is systematically inferior to vanilla SGD due to "inertial lag," with performance degradation amplified by a factor of the order $(1 - \beta)^{-2}$. Through information-theoretic lower bounds, it demonstrates that this cost is a fundamental obstacle rather than an analytical artifact.

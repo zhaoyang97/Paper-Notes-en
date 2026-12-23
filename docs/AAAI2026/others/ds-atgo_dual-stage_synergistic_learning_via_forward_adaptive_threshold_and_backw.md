@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 05386a45f53f195d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/ds-atgo_dual-stage_synergistic_learning_via_forward_adaptive_threshold_and_backw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/ds-atgo_dual-stage_synergistic_learning_via_forward_adaptive_threshold_and_backw/) for clean math rendering, diagrams, and cross-venue search.
+
 # DS-ATGO: Dual-Stage Synergistic Learning via Forward Adaptive Threshold and Backward Gradient Optimization for Spiking Neural Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13050](https://arxiv.org/abs/2511.13050)  
 **Code**: [github.com/jqjiang1999/DS-ATGO](https://github.com/jqjiang1999/DS-ATGO)  
 **Area**: Spiking Neural Networks / Neuromorphic Computing
-**Keywords**: Spiking Neural Networks, Adaptive Threshold, Surrogate Gradient Optimization, Membrane Potential Dynamics, Low-Latency Inference
+**Keywords**: Spiking Neural Networks, Adaptive Threshold, Surrogate Gradient Optimization, Membrane Potential Dynamics, Low-Latency Inference  
+**Web**: [https://en.papernotes.org/AAAI2026/others/ds-atgo_dual-stage_synergistic_learning_via_forward_adaptive_threshold_and_backw/](https://en.papernotes.org/AAAI2026/others/ds-atgo_dual-stage_synergistic_learning_via_forward_adaptive_threshold_and_backw/)  
 
 ## TL;DR
 

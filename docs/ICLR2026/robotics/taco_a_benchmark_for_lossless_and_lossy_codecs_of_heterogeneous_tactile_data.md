@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d82df1bff9ca0f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaCo: A Benchmark for Lossless and Lossy Codecs of Heterogeneous Tactile Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1PYXFkS6Hy](https://openreview.net/forum?id=1PYXFkS6Hy)  
 **Code**: https://github.com/sjtu-medialab/RwkvCompress (TaCo-L is based on LALIC and reuses this repository's setup)  
 **Area**: Robotics / Embodied AI / Tactile Perception / Data Compression / Benchmark  
-**Keywords**: Tactile data compression, Lossless/Lossy codecs, Heterogeneous tactile sensors, Dexterous grasping, Neural codecs
+**Keywords**: Tactile data compression, Lossless/Lossy codecs, Heterogeneous tactile sensors, Dexterous grasping, Neural codecs  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/](https://en.papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/)  
 
 ## TL;DR
 This paper proposes TaCo—the first comprehensive benchmark for tactile data codecs. It systematically evaluates lossless and lossy compression across 5 heterogeneous tactile datasets, 30 codecs, and 4 types of downstream tasks. The authors train TaCo-LL (lossless) and TaCo-L (lossy), the first codecs driven purely by tactile data, which achieve new SOTA results across all tasks.

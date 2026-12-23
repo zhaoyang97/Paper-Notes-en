@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 5d3c7c94da9140a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Descent Dynamics of Rank-One Matrix Denoising
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 5d3c7c94da9140a2
 **Code**: To be confirmed  
 **Area**: learning theory / high-dimensional statistics  
 **Keywords**: matrix denoising, gradient descent dynamics, random matrix theory, BBP transition, spiked model, closed-form solution  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/](https://en.papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/)  
 
 ## TL;DR
 This paper provides a **closed-form deterministic approximation of the gradient descent learning trajectory in the rectangular (Wishart) rank-one matrix denoising problem** using high-dimensional random matrix theory. It proves the almost sure convergence of the inner product between the estimate and the ground truth, revealing an asymptotic limit corresponding to a signed BBP transition.

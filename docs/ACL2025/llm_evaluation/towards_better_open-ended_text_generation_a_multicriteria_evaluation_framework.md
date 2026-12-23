@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 596ac352dec22fa6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Better Open-Ended Text Generation: A Multicriteria Evaluation Framework
 
 **Conference**: ACL 2025 (workshop GEM²)  
 **arXiv**: [2410.18653](https://arxiv.org/abs/2410.18653)  
 **Code**: [GitHub](https://github.com/YecanLee/2BeOETG)  
 **Area**: LLM Evaluation  
-**Keywords**: open-ended text generation, multicriteria evaluation, decoding strategies, Bradley-Terry model, text quality metric
+**Keywords**: open-ended text generation, multicriteria evaluation, decoding strategies, Bradley-Terry model, text quality metric  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/](https://en.papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/)  
 
 ## TL;DR
 To address the trade-off among multiple metrics (coherence/diversity/perplexity) in open-ended text generation, this paper proposes three complementary multi-criteria evaluation methods: the Extended Bradley-Terry model (ordinal ranking), Union-Free Generic Depth (partial ordering allowing incomparability), and Q\*Text (cardinal comprehensive evaluation metric). Validated on over 1.8 million generated texts across 6 LLMs, 59 decoding strategies, and 3 datasets, the results show that moderate hyperparameter configurations generally outperform extreme ones, and smaller models with appropriate decoding strategies can match the performance of larger models.

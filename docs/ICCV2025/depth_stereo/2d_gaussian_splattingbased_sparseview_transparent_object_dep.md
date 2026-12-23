@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 554d30fb39628fbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/2d_gaussian_splattingbased_sparseview_transparent_object_dep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/2d_gaussian_splattingbased_sparseview_transparent_object_dep/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRAN-D: 2D Gaussian Splatting-based Sparse-view Transparent Object Depth Reconstruction via Physics Simulation for Scene Update
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.11069](https://arxiv.org/abs/2507.11069)  
 **Code**: [Project Page](https://jeongyun0609.github.io/TRAN-D/)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: 2D Gaussian Splatting, transparent object depth reconstruction, sparse-view, physics simulation, scene update
+**Keywords**: 2D Gaussian Splatting, transparent object depth reconstruction, sparse-view, physics simulation, scene update  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/2d_gaussian_splattingbased_sparseview_transparent_object_dep/](https://en.papernotes.org/ICCV2025/depth_stereo/2d_gaussian_splattingbased_sparseview_transparent_object_dep/)  
 
 ## TL;DR
 

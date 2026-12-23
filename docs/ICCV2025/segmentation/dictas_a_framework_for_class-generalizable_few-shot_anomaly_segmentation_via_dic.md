@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2142c07f0c4be0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/) for clean math rendering, diagrams, and cross-venue search.
+
 # DictAS: A Framework for Class-Generalizable Few-Shot Anomaly Segmentation via Dictionary Lookup
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.13560](https://arxiv.org/abs/2508.13560)  
 **Code**: [github.com/xiaozhen228/DictAS](https://github.com/xiaozhen228/DictAS)  
 **Area**: Medical Imaging
-**Keywords**: Anomaly Detection, Few-Shot Anomaly Segmentation, Dictionary Lookup, CLIP, Self-Supervised Learning
+**Keywords**: Anomaly Detection, Few-Shot Anomaly Segmentation, Dictionary Lookup, CLIP, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/](https://en.papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/)  
 
 ## TL;DR
 

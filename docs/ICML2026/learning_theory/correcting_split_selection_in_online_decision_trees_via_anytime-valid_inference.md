@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a13ccad436a5f251
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Correcting Split Selection in Online Decision Trees via Anytime-Valid Inference
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.31239](https://arxiv.org/abs/2605.31239)  
 **Code**: None  
 **Area**: Data Stream Learning / Decision Trees / Sequential Inference  
-**Keywords**: Online Decision Trees, anytime-valid inference, testing-by-betting, Hoeffding Tree, Adaptive Random Forest
+**Keywords**: Online Decision Trees, anytime-valid inference, testing-by-betting, Hoeffding Tree, Adaptive Random Forest  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/](https://en.papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/)  
 
 ## TL;DR
 The authors point out that the "fixed sample size" concentration inequalities used by the classic Hoeffding Tree (HT) for splitting on data streams are violated by its own "data-dependent stopping rule." They reformulate the split criterion using testing-by-betting + Universal Portfolio, allowing both single trees and Adaptive Random Forests to maintain controlled Type-I errors at any stopping time, while achieving higher accuracy and smaller tree sizes across 12 real-world streams.

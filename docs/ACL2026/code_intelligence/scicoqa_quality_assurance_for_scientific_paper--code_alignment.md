@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31440c73ca5ed6d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/scicoqa_quality_assurance_for_scientific_paper--code_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/scicoqa_quality_assurance_for_scientific_paper--code_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciCoQA: Quality Assurance for Scientific Paper–Code Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.12910](https://arxiv.org/abs/2601.12910)  
 **Code**: [https://github.com/ukplab/scicoqa](https://github.com/ukplab/scicoqa)  
 **Area**: Scientific Reproducibility/Paper-Code Alignment Verification  
-**Keywords**: Paper-code discrepancy detection, scientific reproducibility, cross-modal verification, LLM evaluation, quality assurance
+**Keywords**: Paper-code discrepancy detection, scientific reproducibility, cross-modal verification, LLM evaluation, quality assurance  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/scicoqa_quality_assurance_for_scientific_paper--code_alignment/](https://en.papernotes.org/ACL2026/code_intelligence/scicoqa_quality_assurance_for_scientific_paper--code_alignment/)  
 
 ## TL;DR
 

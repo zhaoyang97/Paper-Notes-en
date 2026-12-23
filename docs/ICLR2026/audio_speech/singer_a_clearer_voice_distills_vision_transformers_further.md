@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 696fc86a333760ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/) for clean math rendering, diagrams, and cross-venue search.
+
 # SiNGER: A Clearer Voice Distills Vision Transformers Further
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 696fc86a333760ad
 **Code**: [github.com/AIRLABkhu/SiNGER](https://github.com/AIRLABkhu/SiNGER)  
 **Area**: Audio & Speech  
 **Keywords**: Vision Transformer, Knowledge Distillation, High-norm artifacts, Nullspace guidance, LoRA adapters  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/](https://en.papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/)  
 
 ## TL;DR
 The SiNGER (Singular Nullspace-Guided Energy Reallocation) framework is proposed to suppress high-norm artifacts in ViTs by imposing perturbations in the nullspace direction of teacher features while preserving information signals. Combined with lightweight LoRA adapters for efficient distillation, it achieves SOTA performance across multiple downstream tasks and generates clearer, more interpretable representations.

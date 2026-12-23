@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48f196b2f6edb2e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Manga109-v2026: Revisiting Manga109 Annotations for Modern Manga Understanding
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21182](https://arxiv.org/abs/2605.21182)  
 **Code**: None (Project Page: https://manga109.github.io/manga109-project-website/en/ )  
 **Area**: Multimodal VLM  
-**Keywords**: Manga Understanding, OCR Evaluation, Dataset Revision, Onomatopoeia, Speech Bubble Segmentation
+**Keywords**: Manga Understanding, OCR Evaluation, Dataset Revision, Onomatopoeia, Speech Bubble Segmentation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/](https://en.papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/)  
 
 ## TL;DR
 The authors revisit Manga109, the foundational dataset for manga AI research, identifying five categories of dialogue text annotation issues. By combining commercial OCR + dual LLM voting (GPT-5/Gemini 3 Flash) + human verification, they revised approximately 29,000 annotations (19.6% of the total 147,887 text annotations) to release Manga109-v2026, improving end-to-end OCR evaluation H-mean from 48.5 to 62.9 (+14.4 pp).

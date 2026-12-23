@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 942f536535ea324b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Error Propagation and Model Collapse in Diffusion Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.16601](https://arxiv.org/abs/2602.16601)  
 **Code**: None  
 **Area**: Diffusion Models / Generative Model Theory  
-**Keywords**: Diffusion models, model collapse, recursive training, score matching, error accumulation
+**Keywords**: Diffusion models, model collapse, recursive training, score matching, error accumulation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/](https://en.papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/)  
 
 ## TL;DR
 This work provides the first set of paired upper and lower bounds for the phenomenon of "model collapse induced by recursive training with synthetic data" in score-based diffusion models. Specifically, it establishes that the single-generation divergence satisfies $\chi^2(\hat p^{i+1}\|q_i)\asymp \varepsilon_{\star,i}^2$, and the multi-generation cumulative divergence $D_N$ is a weighted sum of previous score error energies decaying geometrically by $(1-\alpha)^{2m}$. This effectively transforms the empirical observation that "adding fresh data alleviates collapse" into a precise decay law.

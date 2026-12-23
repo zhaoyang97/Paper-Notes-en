@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 760d48a08c795db5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/benchmarking_quantum_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/benchmarking_quantum_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Quantum Reinforcement Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.15893](https://arxiv.org/abs/2501.15893)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Quantum Reinforcement Learning, benchmark, sample complexity, variational quantum circuits, statistical testing
+**Keywords**: Quantum Reinforcement Learning, benchmark, sample complexity, variational quantum circuits, statistical testing  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/benchmarking_quantum_reinforcement_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/benchmarking_quantum_reinforcement_learning/)  
 
 ## TL;DR
 Proposes a rigorous benchmarking methodology for quantum reinforcement learning (QRL)—introducing a statistical estimator based on sample complexity and the concept of "surpassing" defined by statistical significance. Conducts the largest-scale (100 seeds) comparison of QRL vs. classical RL to date on a newly designed 6G beam management environment, revealing that prior claims regarding QRL superiority need to be treated with greater caution.

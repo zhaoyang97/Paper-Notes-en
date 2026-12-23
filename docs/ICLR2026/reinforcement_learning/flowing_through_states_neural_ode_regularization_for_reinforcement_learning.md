@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4f9f25e7eb0ab93e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/flowing_through_states_neural_ode_regularization_for_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/flowing_through_states_neural_ode_regularization_for_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flowing Through States: Neural ODE Regularization for Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4f9f25e7eb0ab93e
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Representation Learning  
 **Keywords**: Neural ODE, Representation Learning, Actor-Critic, A2C, Latent Space Regularization, MDP Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/flowing_through_states_neural_ode_regularization_for_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/flowing_through_states_neural_ode_regularization_for_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes **FlowReg**: using a neural ODE to fit a smooth and continuous trajectory flow in the latent space, and forcing the agent's state encoder to align the latent representations of adjacent states along this ODE flow via an alignment loss. This explicitly injects "environment transition dynamics" into representation learning, achieving significant performance improvements on Atari (A2C) and MiniGrid (PPO).

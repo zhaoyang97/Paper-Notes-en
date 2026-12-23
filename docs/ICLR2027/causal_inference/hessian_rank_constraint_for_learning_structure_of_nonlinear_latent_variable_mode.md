@@ -14,13 +14,17 @@ content_hash: 3547fce40f777e13
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hessian Rank Constraint for Learning Structure of Nonlinear Latent Variable Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.24241](https://arxiv.org/abs/2609.24241)  
 **OpenReview**: [https://openreview.net/forum?id=CRO4nTqblR](https://openreview.net/forum?id=CRO4nTqblR)  
 **Area**: Causal Inference  
-**Keywords**: Latent Causal Discovery, Cross-Hessian Rank Constraint, Nonlinear Measurement Models, Rank Constraints, FOFC
+**Keywords**: Latent Causal Discovery, Cross-Hessian Rank Constraint, Nonlinear Measurement Models, Rank Constraints, FOFC  
+**Web**: [https://en.papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/](https://en.papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/)  
 
 ## TL;DR
 This paper introduces the cross-Hessian Rank Constraint (HRC), which uses the rank of the observed marginal log-density cross-Hessian to identify the dimension of minimal latent d-separating sets under general nonlinear mixing, and plugs it into FOFC clustering and PC search to locate latent variables and recover their Markov equivalence class with 0.974 average F1 across five nonlinear mechanisms (vs. 0.442 for the strongest baseline).

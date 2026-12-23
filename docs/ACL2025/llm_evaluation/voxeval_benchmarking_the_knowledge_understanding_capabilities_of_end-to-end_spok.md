@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 077c6f1de45c4e9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/voxeval_benchmarking_the_knowledge_understanding_capabilities_of_end-to-end_spok/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/voxeval_benchmarking_the_knowledge_understanding_capabilities_of_end-to-end_spok/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoxEval: Benchmarking the Knowledge Understanding Capabilities of End-to-End Spoken Language Models
 
 **Conference**: ACL2025  
 **arXiv**: [2501.04962](https://arxiv.org/abs/2501.04962)  
 **Code**: [dreamtheater123/VoxEval](https://github.com/dreamtheater123/VoxEval)  
 **Area**: LLM Evaluation  
-**Keywords**: spoken language model, speech QA, benchmark, end-to-end evaluation, robustness
+**Keywords**: spoken language model, speech QA, benchmark, end-to-end evaluation, robustness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/voxeval_benchmarking_the_knowledge_understanding_capabilities_of_end-to-end_spok/](https://en.papernotes.org/ACL2025/llm_evaluation/voxeval_benchmarking_the_knowledge_understanding_capabilities_of_end-to-end_spok/)  
 
 ## TL;DR
 

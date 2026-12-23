@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2f5f6005aaf708a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # KV-Tracker: Real-Time Pose Tracking with Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Taher_KV-Tracker_Real-Time_Pose_Tracking_with_Transformers_CVPR_2026_paper.html)  
 **Code**: Project Page https://marwan99.github.io/kv_tracker/ (Code not explicitly open-sourced)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Multi-view geometry, Real-time pose tracking, KV-cache, Online reconstruction, Object tracking
+**Keywords**: Multi-view geometry, Real-time pose tracking, KV-cache, Online reconstruction, Object tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/](https://en.papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/)  
 
 ## TL;DR
 KV-Tracker transforms offline multi-view geometry large models (π3) into real-time systems: the Key-Value pairs calculated by keyframes during the global attention of the mapping phase are cached as a scene representation. During tracking, only a single-frame query is used to attend to this cache, reducing per-frame inference complexity from $O((NM)^2)$ to $O(M^2(N+1))$. It achieves drift-free 6-DoF camera and zero-prior object tracking at approximately 27 FPS on TUM/7-Scenes/ARCTIC/OnePose.

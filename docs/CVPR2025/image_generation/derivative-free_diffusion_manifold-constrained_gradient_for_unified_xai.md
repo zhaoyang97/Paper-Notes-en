@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 852e7ad8a77413da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Derivative-Free Diffusion Manifold-Constrained Gradient for Unified XAI
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15265](https://arxiv.org/abs/2411.15265)  
 **Code**: None  
 **Area**: Explainable AI / XAI  
-**Keywords**: Derivative-free gradient estimation, diffusion models, Ensemble Kalman Filter, counterfactual explanations, feature attribution
+**Keywords**: Derivative-free gradient estimation, diffusion models, Ensemble Kalman Filter, counterfactual explanations, feature attribution  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/](https://en.papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/)  
 
 ## TL;DR
 This paper proposes FreeMCG, which utilizes diffusion models to generate particle sets on the data manifold and combines them with the Ensemble Kalman Filter (EnKF) to approximate the projection of model gradients onto the manifold. FreeMCG represents the first framework to unify feature attribution and counterfactual explanations while requiring only black-box model access.

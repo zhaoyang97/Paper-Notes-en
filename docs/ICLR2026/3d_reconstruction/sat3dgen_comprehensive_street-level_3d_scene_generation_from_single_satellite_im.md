@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f8cf4fdc5ac500ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sat3DGen: Comprehensive Street-level 3D Scene Generation from Single Satellite Image
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f8cf4fdc5ac500ce
 **Code**: https://github.com/qianmingduowan/Sat3DGen  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Satellite-to-3D, Street view synthesis, Feed-forward image-to-3D, Geometric priors, NeRF  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/](https://en.papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/)  
 
 ## TL;DR
 Given a single top-down satellite image, Sat3DGen injects three types of geometric constraints (gravity density prior, satellite-view depth prior, spatial boundary tokens) and panorama-to-perspective view augmentation into a feed-forward tri-plane NeRF framework. This approach reduces street-level 3D geometric RMSE from 6.76m to 5.20m and improves rendering FID from ~40 to 19.

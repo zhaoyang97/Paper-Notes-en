@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5b169925f2aa81b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Road Less Seen: Segment Exploration for Weakly Supervised Video Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Acharya_The_Road_Less_Seen_Segment_Exploration_for_Weakly_Supervised_Video_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Understanding  
-**Keywords**: Weakly Supervised Video Anomaly Detection (WSVAD), Multiple Instance Learning (MIL), Segment-level Exploration, Uncertainty Sampling, VLM Fusion
+**Keywords**: Weakly Supervised Video Anomaly Detection (WSVAD), Multiple Instance Learning (MIL), Segment-level Exploration, Uncertainty Sampling, VLM Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/](https://en.papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/)  
 
 ## TL;DR
 Addressing the issue where top-k selection in WSVAD focuses only on the highest-scoring segments and misses dispersed or vague anomalies, this paper proposes a **Temporal Clustering + Uncertainty Dual Exploration** strategy to cover diverse and ambiguous anomaly segments. It advocates using Recall@FPR and AP to replace AUROC, which is heavily "inflated" by class imbalance, improving AP on UCF-Crime from 35.48% to 38.33%.

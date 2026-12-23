@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71d99f13ba94b383
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing the Unseen: The Hidden Influence of Intrinsic Knowledge in Long-Context Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.08202](https://arxiv.org/abs/2504.08202)  
 **Code**: [GitHub](https://github.com/FYYFU/Hybrid-NIAH)  
 **Area**: LLM Efficiency / Long-Context Evaluation
-**Keywords**: Long-context language models, parametric knowledge, extrinsic retrieval ability, Needle-in-a-Haystack, knowledge conflict
+**Keywords**: Long-context language models, parametric knowledge, extrinsic retrieval ability, Needle-in-a-Haystack, knowledge conflict  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/](https://en.papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/)  
 
 ## TL;DR
 This paper presents the first systematic study of how parametric knowledge influences generation in long-context language models (LCLMs), finding that such influence grows with context length and that methods designed to improve extrinsic retrieval suppress parametric recall. Based on these findings, the paper proposes the Hybrid Needle-in-a-Haystack (Hybrid NIAH) benchmark to jointly evaluate both capabilities.

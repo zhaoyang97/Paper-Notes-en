@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f57e786e147ea56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representing Topological Self-Similarity Using Fractal Feature Maps for Accurate Segmentation of Tubular Structures
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.14754](https://arxiv.org/abs/2407.14754)  
 **Code**: Yes ([https://github.com/cbmi-group/FFM-Multi-Decoder-Network](https://github.com/cbmi-group/FFM-Multi-Decoder-Network))  
 **Area**: Segmentation  
-**Keywords**: Tubular structure segmentation, fractal feature map, topological self-similarity, multi-decoder network, boundary and skeleton
+**Keywords**: Tubular structure segmentation, fractal feature map, topological self-similarity, multi-decoder network, boundary and skeleton  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/](https://en.papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/)  
 
 ## TL;DR
 

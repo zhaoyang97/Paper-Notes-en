@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4aa119b05088af0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dense2moe_restructuring_diffusion_transformer_to_moe_for_efficient_text-to-image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dense2moe_restructuring_diffusion_transformer_to_moe_for_efficient_text-to-image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense2MoE: Restructuring Diffusion Transformer to MoE for Efficient Text-to-Image Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.09094](https://arxiv.org/abs/2510.09094)  
 **Code**: N/A  
 **Area**: Image Generation
-**Keywords**: Diffusion Models, Mixture of Experts, Model Compression, Knowledge Distillation, FLUX
+**Keywords**: Diffusion Models, Mixture of Experts, Model Compression, Knowledge Distillation, FLUX  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/dense2moe_restructuring_diffusion_transformer_to_moe_for_efficient_text-to-image/](https://en.papernotes.org/ICCV2025/image_generation/dense2moe_restructuring_diffusion_transformer_to_moe_for_efficient_text-to-image/)  
 
 ## TL;DR
 

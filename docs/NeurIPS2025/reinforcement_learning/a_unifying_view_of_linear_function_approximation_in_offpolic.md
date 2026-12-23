@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07bb8dfaa8180307
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unifying View of Linear Function Approximation in Off-Policy RL Through Matrix Splitting and Preconditioning
 
 **Conference**: NeurIPS 2025 (Spotlight, top 3%)
 **arXiv**: [2501.01774](https://arxiv.org/abs/2501.01774)  
 **Code**: None  
 **Area**: Reinforcement Learning / Policy Evaluation / Theoretical Analysis
-**Keywords**: temporal difference learning, fitted Q-iteration, matrix splitting, preconditioning, convergence analysis
+**Keywords**: temporal difference learning, fitted Q-iteration, matrix splitting, preconditioning, convergence analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/)  
 
 ## TL;DR
 This work is the first to introduce matrix splitting theory, unifying TD, FQI, and PFQI under linear function approximation as iterative methods for solving the same target linear system $(\Sigma_{cov} - \gamma\Sigma_{cr})\theta = \theta_{\phi,r}$, differing only in their preconditioners. It establishes necessary and sufficient conditions for the convergence of each algorithm, introduces the novel concept of rank invariance, and reveals that target networks are fundamentally a continuous transformation of the preconditioner from a constant to a data-adaptive form.

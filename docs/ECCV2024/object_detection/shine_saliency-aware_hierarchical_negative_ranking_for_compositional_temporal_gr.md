@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b159d8ff88d266c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/shine_saliency-aware_hierarchical_negative_ranking_for_compositional_temporal_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/shine_saliency-aware_hierarchical_negative_ranking_for_compositional_temporal_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHINE: Saliency-aware HIerarchical NEgative Ranking for Compositional Temporal Grounding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05118](https://arxiv.org/abs/2407.05118)  
 **Code**: [https://github.com/zxccade/SHINE](https://github.com/zxccade/SHINE)  
 **Area**: Object Detection  
-**Keywords**: temporal grounding, compositional generalization, hard negatives, saliency ranking, DETR
+**Keywords**: temporal grounding, compositional generalization, hard negatives, saliency ranking, DETR  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/shine_saliency-aware_hierarchical_negative_ranking_for_compositional_temporal_gr/](https://en.papernotes.org/ECCV2024/object_detection/shine_saliency-aware_hierarchical_negative_ranking_for_compositional_temporal_gr/)  
 
 ## TL;DR
 

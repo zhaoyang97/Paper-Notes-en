@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 308902d5b32ca3c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion-prior Contrast Maximization for Dense Continuous-Time Motion Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10802](https://arxiv.org/abs/2407.10802)  
 **Code**: [GitHub](https://github.com/tub-rip/MotionPriorCMax)  
 **Area**: Video Understanding  
-**Keywords**: Event Camera, contrast maximization, motion estimation, self-supervised learning, optical flow
+**Keywords**: Event Camera, contrast maximization, motion estimation, self-supervised learning, optical flow  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/](https://en.papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/)  
 
 ## TL;DR
 

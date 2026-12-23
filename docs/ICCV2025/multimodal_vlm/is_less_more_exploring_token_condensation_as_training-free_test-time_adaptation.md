@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aca4b25588bc5fd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/is_less_more_exploring_token_condensation_as_training-free_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/is_less_more_exploring_token_condensation_as_training-free_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Less More? Exploring Token Condensation as Training-free Test-time Adaptation
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.14729](https://arxiv.org/abs/2410.14729)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Test-time adaptation, Token pruning and merging, CLIP, Training-free, Vision-language models
+**Keywords**: Test-time adaptation, Token pruning and merging, CLIP, Training-free, Vision-language models  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/is_less_more_exploring_token_condensation_as_training-free_test-time_adaptation/](https://en.papernotes.org/ICCV2025/multimodal_vlm/is_less_more_exploring_token_condensation_as_training-free_test-time_adaptation/)  
 
 ## TL;DR
 

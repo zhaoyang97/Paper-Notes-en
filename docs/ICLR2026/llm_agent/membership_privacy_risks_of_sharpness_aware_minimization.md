@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4e3f7d1694108c0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # FeatureBench: Benchmarking Agentic Coding for Complex Feature Development
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.10975](https://arxiv.org/abs/2602.10975)  
 **Code**: [github.com/LiberCoders/FeatureBench](https://github.com/LiberCoders/FeatureBench)  
 **Area**: LLM Agent  
-**Keywords**: agentic coding, benchmark, feature development, test-driven, SWE-bench, code agent
+**Keywords**: agentic coding, benchmark, feature development, test-driven, SWE-bench, code agent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/](https://en.papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/)  
 
 ## TL;DR
 The authors propose FeatureBench—a benchmark for evaluating code agents in feature-level software development. Using a test-driven automated pipeline to extract verifiable feature implementation tasks from open-source repositories, the results show that the strongest model, Claude Opus 4.5, solves only 11.0%, revealing a substantial performance gap in complex feature development.

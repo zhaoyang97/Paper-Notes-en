@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e181f7be7bd233c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/process_reward_agents_for_steering_knowledge-intensive_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/process_reward_agents_for_steering_knowledge-intensive_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Process Reward Agents for Steering Knowledge-Intensive Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.09482](https://arxiv.org/abs/2604.09482)  
 **Code**: https://process-reward-agents.github.io/ (Available)  
 **Area**: LLM Agent / Process Reward / Medical Reasoning  
-**Keywords**: Process Reward Model, Beam Search, Retrieval Augmented, Medical Reasoning, Frozen Policy
+**Keywords**: Process Reward Model, Beam Search, Retrieval Augmented, Medical Reasoning, Frozen Policy  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/process_reward_agents_for_steering_knowledge-intensive_reasoning/](https://en.papernotes.org/ICML2026/llm_agent/process_reward_agents_for_steering_knowledge-intensive_reasoning/)  
 
 ## TL;DR
 Reconstructs the Process Reward Model (PRM) from "post-hoc scoring" into an **online agent**: it decides in real-time whether to retrieve evidence and provides rewards at each reasoning step. By using beam search to prune candidate trajectories from a frozen policy, Qwen3-4B achieves a 4B-scale SOTA of 81.9% on MedQA and demonstrates direct transferability to various unseen backbones from 0.5B to 8B (yielding up to a 25.7% gain).

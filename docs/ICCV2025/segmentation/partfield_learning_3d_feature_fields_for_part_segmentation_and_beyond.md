@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b44ea05daf912c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/partfield_learning_3d_feature_fields_for_part_segmentation_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/partfield_learning_3d_feature_fields_for_part_segmentation_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # PartField: Learning 3D Feature Fields for Part Segmentation and Beyond
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.11451](https://arxiv.org/abs/2504.11451)  
 **Code**: [https://research.nvidia.com/labs/toronto-ai/partfield-release/](https://research.nvidia.com/labs/toronto-ai/partfield-release/) (project page)  
 **Area**: Semantic Segmentation
-**Keywords**: 3D part segmentation, feature field, contrastive learning, feed-forward model, hierarchical decomposition
+**Keywords**: 3D part segmentation, feature field, contrastive learning, feed-forward model, hierarchical decomposition  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/partfield_learning_3d_feature_fields_for_part_segmentation_and_beyond/](https://en.papernotes.org/ICCV2025/segmentation/partfield_learning_3d_feature_fields_for_part_segmentation_and_beyond/)  
 
 ## TL;DR
 

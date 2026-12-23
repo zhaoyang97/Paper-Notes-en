@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 700d1b33308e19ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/aid_adapting_image2video_diffusion_models_for_instruction-guided_video_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/aid_adapting_image2video_diffusion_models_for_instruction-guided_video_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # AID: Adapting Image2Video Diffusion Models for Instruction-guided Video Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2406.06465](https://arxiv.org/abs/2406.06465)  
 **Code**: [https://chenhsing.github.io/AID](https://chenhsing.github.io/AID)  
 **Area**: Image Generation
-**Keywords**: Video Prediction, Diffusion Models, Text-Guided, Stable Video Diffusion, Adapter
+**Keywords**: Video Prediction, Diffusion Models, Text-Guided, Stable Video Diffusion, Adapter  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/aid_adapting_image2video_diffusion_models_for_instruction-guided_video_predictio/](https://en.papernotes.org/ICCV2025/image_generation/aid_adapting_image2video_diffusion_models_for_instruction-guided_video_predictio/)  
 
 ## TL;DR
 

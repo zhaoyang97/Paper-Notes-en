@@ -14,6 +14,9 @@ content_hash: 26d17e1138f99534
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Residual Modeling Closes the Regression and Generative Policy Gap in Robot Learning
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=fKq8qGzBwD](https://openreview.net/forum?id=fKq8qGzBwD)  
 **Paper**: [Project Page](https://projects.thelabone.org/regression-policy/)  
 **Area**: Robotics  
-**Keywords**: robot policy learning, imitation learning, heteroscedastic Student-t regression, residual modeling, vision-language-action models
+**Keywords**: robot policy learning, imitation learning, heteroscedastic Student-t regression, residual modeling, vision-language-action models  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/](https://en.papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/)  
 
 ## TL;DR
 This paper traces the performance gap between direct MSE action regression and generative robot policies to input-dependent residual scales and heavy-tailed action residuals, introducing single-pass heteroscedastic Student-t policies (HT-Policies) that match or surpass generative baselines across simulation and real-robot benchmarks while accelerating inference by up to 17.83x.

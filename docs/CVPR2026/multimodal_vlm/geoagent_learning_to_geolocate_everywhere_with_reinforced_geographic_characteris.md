@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3604b97a20e0f62c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoAgent: Learning to Geolocate Everywhere with Reinforced Geographic Characteristics
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3604b97a20e0f62c
 **Code**: Available (The paper states "Code and data are available," but no specific URL is provided ⚠️ subject to the original text)  
 **Area**: Multimodal VLM / Image Geolocation / Reinforcement Learning  
 **Keywords**: Image Geolocation, Vision Large Language Models (VLLM), GRPO, Geographic Similarity Reward, CoT Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/](https://en.papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/)  
 
 ## TL;DR
 GeoAgent approaches image geolocation as a human-like task of "hierarchical reasoning to a precise address." It first performs a cold start on a VLLM using GeoSeek, a Chain-of-Thought (CoT) dataset annotated by geographic experts and professional players. It then undergoes Group Relative Policy Optimization (GRPO) fine-tuning using two rewards tailored for geographic tasks: a Geographic Similarity Reward (measuring correctness) and a Consistency Reward (measuring reasoning validity). GeoAgent outperforms existing methods and general-purpose VLLMs across multiple granularities.

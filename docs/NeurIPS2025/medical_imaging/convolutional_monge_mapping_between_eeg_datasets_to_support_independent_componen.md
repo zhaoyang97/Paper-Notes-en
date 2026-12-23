@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3fe6fc6ac62d235
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convolutional Monge Mapping between EEG Datasets to Support Independent Component Labeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.01721](https://arxiv.org/abs/2509.01721)  
 **Code**: [https://github.com/cniel-ud/ICWaves](https://github.com/cniel-ud/ICWaves)  
 **Area**: EEG Signal Processing / Domain Adaptation
-**Keywords**: EEG, Domain Adaptation, Optimal Transport, Convolutional Monge Mapping, Independent Component Classification
+**Keywords**: EEG, Domain Adaptation, Optimal Transport, Convolutional Monge Mapping, Independent Component Classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/](https://en.papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/)  
 
 ## TL;DR
 This paper extends CMMN (Convolutional Monge Mapping Normalization) by proposing two strategies — channel-averaged PSD with $\ell_1$-normalized barycenter and subject-to-subject matching — to generate a single time-domain filter for domain adaptation across EEG datasets with differing channel counts. On independent component (IC) brain/non-brain classification, the F1 score improves from 0.77 to 0.84, surpassing ICLabel (0.88→0.91).

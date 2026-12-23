@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d5919003b4b0b333
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/federated_admm_from_bayesian_duality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/federated_admm_from_bayesian_duality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated ADMM from Bayesian Duality
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.13150](https://arxiv.org/abs/2506.13150)  
 **Code**: [Available](https://github.com/xxx)  
 **Area**: Others  
-**Keywords**: ADMM, Variational Bayes, Natural Gradient, Federated Learning, Bayesian Duality
+**Keywords**: ADMM, Variational Bayes, Natural Gradient, Federated Learning, Bayesian Duality  
+**Web**: [https://en.papernotes.org/ICLR2026/others/federated_admm_from_bayesian_duality/](https://en.papernotes.org/ICLR2026/others/federated_admm_from_bayesian_duality/)  
 
 ## TL;DR
 The Bayesian duality structure of ADMM is derived from a Variational Bayes (VB) perspective, proving that classic ADMM is a special case of VB on the isotropic Gaussian family. Two new extensions are derived: Newton-like (one-round convergence for quadratic objectives) and Adam-like (+7% accuracy in deep heterogeneous scenarios).

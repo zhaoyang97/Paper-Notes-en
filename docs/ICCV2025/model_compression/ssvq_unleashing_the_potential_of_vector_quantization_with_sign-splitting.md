@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80c9c1159940ccc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/ssvq_unleashing_the_potential_of_vector_quantization_with_sign-splitting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/ssvq_unleashing_the_potential_of_vector_quantization_with_sign-splitting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSVQ: Unleashing the Potential of Vector Quantization with Sign-Splitting
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08668](https://arxiv.org/abs/2503.08668)  
 **Code**: [https://github.com/list0830/SSVQ](https://github.com/list0830/SSVQ)  
 **Area**: Model Compression / Vector Quantization
-**Keywords**: vector quantization, sign splitting, learnable sign bits, iterative freezing, hardware acceleration
+**Keywords**: vector quantization, sign splitting, learnable sign bits, iterative freezing, hardware acceleration  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/ssvq_unleashing_the_potential_of_vector_quantization_with_sign-splitting/](https://en.papernotes.org/ICCV2025/model_compression/ssvq_unleashing_the_potential_of_vector_quantization_with_sign-splitting/)  
 
 ## TL;DR
 

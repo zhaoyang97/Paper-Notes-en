@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bf0199c42ab982c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/semi-supervised_conformal_prediction_with_unlabeled_nonconformity_score/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/semi-supervised_conformal_prediction_with_unlabeled_nonconformity_score/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-Supervised Conformal Prediction With Unlabeled Nonconformity Score
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.21147](https://arxiv.org/abs/2505.21147)  
 **Code**: Yes (Integrated into TorchCP library)  
 **Area**: Optimization  
-**Keywords**: Conformal prediction, semi-supervised learning, uncertainty quantification, prediction sets, nearest neighbor matching
+**Keywords**: Conformal prediction, semi-supervised learning, uncertainty quantification, prediction sets, nearest neighbor matching  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/semi-supervised_conformal_prediction_with_unlabeled_nonconformity_score/](https://en.papernotes.org/CVPR2026/optimization/semi-supervised_conformal_prediction_with_unlabeled_nonconformity_score/)  
 
 ## TL;DR
 

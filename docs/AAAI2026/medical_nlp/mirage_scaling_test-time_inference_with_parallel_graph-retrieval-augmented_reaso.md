@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bade342edb21c06c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRAGE: Scaling Test-Time Inference with Parallel Graph-Retrieval-Augmented Reasoning Chains
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.18260](https://arxiv.org/abs/2508.18260)  
 **Code**: [GitHub](https://github.com/Despacitobei/MIRAGE/)  
 **Area**: Medical Imaging
-**Keywords**: Medical QA, Knowledge Graph, Multi-Chain Reasoning, Test-Time Inference Scaling, Retrieval-Augmented Generation
+**Keywords**: Medical QA, Knowledge Graph, Multi-Chain Reasoning, Test-Time Inference Scaling, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/](https://en.papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/)  
 
 ## TL;DR
 

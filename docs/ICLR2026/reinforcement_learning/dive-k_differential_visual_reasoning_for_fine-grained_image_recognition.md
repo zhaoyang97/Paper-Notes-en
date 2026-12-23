@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3ec53b1a74a4075f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/dive-k_differential_visual_reasoning_for_fine-grained_image_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/dive-k_differential_visual_reasoning_for_fine-grained_image_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiVE-k: Differential Visual Reasoning for Fine-grained Image Recognition
 
 **Conference**: ICLR2026  
 **arXiv**: [2511.18305](https://arxiv.org/abs/2511.18305)  
 **Code**: [raja-kumar/DiVE-k](https://github.com/raja-kumar/DiVE-k)  
 **Area**: Reinforcement Learning  
-**Keywords**: fine-grained recognition, reinforcement-learning, GRPO, visual reasoning, multiple-choice question, LVLM
+**Keywords**: fine-grained recognition, reinforcement-learning, GRPO, visual reasoning, multiple-choice question, LVLM  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/dive-k_differential_visual_reasoning_for_fine-grained_image_recognition/](https://en.papernotes.org/ICLR2026/reinforcement_learning/dive-k_differential_visual_reasoning_for_fine-grained_image_recognition/)  
 
 ## TL;DR
 

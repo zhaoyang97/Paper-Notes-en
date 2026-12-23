@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7312c98814ddd1d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/text-guided_controllable_diffusion_for_realistic_camouflage_images_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/text-guided_controllable_diffusion_for_realistic_camouflage_images_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-guided Controllable Diffusion for Realistic Camouflage Images Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.20218](https://arxiv.org/abs/2511.20218)  
 **Code**: [github.com/NikoNairre/CT-CIG](https://github.com/NikoNairre/CT-CIG)  
 **Area**: Segmentation
-**Keywords**: Camouflage Image Generation, Diffusion Models, Text-guided, Frequency Interaction, Vision Language Model
+**Keywords**: Camouflage Image Generation, Diffusion Models, Text-guided, Frequency Interaction, Vision Language Model  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/text-guided_controllable_diffusion_for_realistic_camouflage_images_generation/](https://en.papernotes.org/AAAI2026/segmentation/text-guided_controllable_diffusion_for_realistic_camouflage_images_generation/)  
 
 ## TL;DR
 

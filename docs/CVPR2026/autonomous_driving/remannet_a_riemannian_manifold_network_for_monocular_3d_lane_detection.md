@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f94200a5ac34455
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReManNet: A Riemannian Manifold Network for Monocular 3D Lane Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hong_ReManNet_A_Riemannian_Manifold_Network_for_Monocular_3D_Lane_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/changehome717/ReManNet  
 **Area**: Autonomous Driving / 3D Lane Detection  
-**Keywords**: Monocular 3D Lane Detection, Riemannian Manifold, SPD Matrix, Manifold Learning, Geometric Consistency
+**Keywords**: Monocular 3D Lane Detection, Riemannian Manifold, SPD Matrix, Manifold Learning, Geometric Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/)  
 
 ## TL;DR
 To address the issue where "2D-to-3D lifting collapses (forming dips, bumps, or twists) due to a lack of geometric invariants" in monocular 3D lane detection, this paper proposes the road manifold hypothesis: "roads are smooth 2D manifolds in $\mathbb{R}^3$, and lanes are 1D submanifolds embedded upon them." Lane geometry is encoded as Riemannian Gaussian descriptors on Symmetric Positive Definite (SPD) manifolds and integrated into visual features via gated fusion. A sliced 3D tunnel lane IoU loss is introduced, achieving an +8.2% F1 improvement over the baseline and +1.8% over the previous SOTA on OpenLane.

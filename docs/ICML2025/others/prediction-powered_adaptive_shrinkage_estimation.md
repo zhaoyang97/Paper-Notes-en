@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c71998150b12ec10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prediction-Powered Adaptive Shrinkage Estimation
 
 **Conference**: ICML2025  
 **arXiv**: [2502.14166](https://arxiv.org/abs/2502.14166)  
 **Code**: None  
 **Area**: Statistical Inference / Empirical Bayes  
-**Keywords**: Prediction-Powered Inference, Empirical Bayes, Shrinkage Estimation, James-Stein, Compound Mean Estimation
+**Keywords**: Prediction-Powered Inference, Empirical Bayes, Shrinkage Estimation, James-Stein, Compound Mean Estimation  
+**Web**: [https://en.papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/](https://en.papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/)  
 
 ## TL;DR
 By organically combining Prediction-Powered Inference (PPI) with Empirical Bayes shrinkage, this work proposes the PAS two-stage estimation method. It first utilizes ML predictions for within-problem variance reduction, and then performs across-problem adaptive shrinkage with the ML predictions as shrinkage targets. The shrinkage parameters are automatically tuned via the Correlation-Unbiased Risk Estimator (CURE), with theoretical guarantees of asymptotic optimality.

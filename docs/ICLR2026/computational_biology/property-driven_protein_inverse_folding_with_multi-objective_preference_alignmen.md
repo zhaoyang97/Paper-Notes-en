@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a17786741dd5eac3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Property-Driven Protein Inverse Folding with Multi-Objective Preference Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m826DekCpp](https://openreview.net/forum?id=m826DekCpp)  
 **Code**: https://github.com/Qivon7/MoMPNN  
 **Area**: Computational Biology / Protein Design / Preference Alignment  
-**Keywords**: Inverse folding, protein sequence design, multi-objective preference alignment, semi-online DPO, developability
+**Keywords**: Inverse folding, protein sequence design, multi-objective preference alignment, semi-online DPO, developability  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/](https://en.papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/)  
 
 ## TL;DR
 Ours proposes ProtAlign, a semi-online DPO framework with "elastic preference margins" to fine-tune pre-trained inverse folding models. It optimizes multiple conflicting "developability" attributes (solubility, thermal stability) while maintaining "designability" (sequence-to-structure fidelity). MoMPNN, implemented on ProteinMPNN, outperforms baselines specialized for single attributes across crystal structures, de novo backbones, and real binder design tasks.

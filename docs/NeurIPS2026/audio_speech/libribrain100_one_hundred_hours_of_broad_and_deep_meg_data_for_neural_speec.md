@@ -17,13 +17,17 @@ date: 2026-10-30
 content_hash: c3b3ee742d3847e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/) for clean math rendering, diagrams, and cross-venue search.
+
 # LibriBrain100: One Hundred Hours of Broad and Deep MEG Data for Neural Speech Decoding at Scale
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.25204](https://arxiv.org/abs/2608.25204)  
 **Code**: [https://huggingface.co/datasets/pnpl/LibriBrain2](https://huggingface.co/datasets/pnpl/LibriBrain2)  
 **Area**: Audio & Speech  
-**Keywords**: Brain-Computer Interface, Neural Speech Decoding, Magnetoencephalography (MEG), Word Classification, Cross-Subject Generalization
+**Keywords**: Brain-Computer Interface, Neural Speech Decoding, Magnetoencephalography (MEG), Word Classification, Cross-Subject Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/](https://en.papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/)  
 
 ## TL;DR
 LibriBrain100 introduces an open-source, 104-hour non-invasive MEG continuous speech decoding benchmark combining an 80.5-hour deep single-subject repository with a 32-subject broad cohort, demonstrating that supervised fine-tuning of foundation models on deep data effectively transfers to data-constrained new subjects on word classification.

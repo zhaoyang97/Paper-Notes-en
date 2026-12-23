@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5c1319730d56c12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference Leakage: A Contamination Problem in LLM-as-a-judge
 
 **Conference**: ICLR2026  
 **arXiv**: [2502.01534](https://arxiv.org/abs/2502.01534)  
 **Code**: [David-Li0406/Preference-Leakage](https://github.com/David-Li0406/Preference-Leakage)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-as-a-Judge, Preference Leakage, Data Contamination, Evaluation Bias, Synthetic Data
+**Keywords**: LLM-as-a-Judge, Preference Leakage, Data Contamination, Evaluation Bias, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/](https://en.papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/)  
 
 ## TL;DR
 

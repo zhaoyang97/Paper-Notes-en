@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a80206951ca697b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Prediction in The Loop: A Feedback-Based Uncertainty Model for Trajectory Optimization
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.16376](https://arxiv.org/abs/2510.16376)  
 **Code**: [github.com/DOCU-Lab/Feedback-based_Conformal_Prediction](https://github.com/DOCU-Lab/Feedback-based_Conformal_Prediction)  
 **Area**: LLM Evaluation  
-**Keywords**: Conformal Prediction, Trajectory Optimization, Uncertainty Quantization, Closed-Loop Feedback, Risk Allocation
+**Keywords**: Conformal Prediction, Trajectory Optimization, Uncertainty Quantization, Closed-Loop Feedback, Risk Allocation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/](https://en.papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/)  
 
 ## TL;DR
 A Feedback-Based Conformal Prediction (Fb-CP) framework is proposed, which feeds back information from the executed trajectory to CP to dynamically adjust prediction region sizes, simultaneously guaranteeing coverage and significantly improving trajectory performance in receding-horizon trajectory optimization.

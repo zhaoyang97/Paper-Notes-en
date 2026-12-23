@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65bffced5234d30d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token-Efficient Change Detection in LLM APIs
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11083](https://arxiv.org/abs/2602.11083)  
 **Code**: https://github.com/timothee-chauvin/token-efficient-change-detection-llm-apis  
 **Area**: Trustworthy LLM Deployment / Model Change Detection  
-**Keywords**: Black-box change detection, Border Inputs (BI), Low-temperature phase transition, Local Asymptotic Normality, B3IT
+**Keywords**: Black-box change detection, Border Inputs (BI), Low-temperature phase transition, Local Asymptotic Normality, B3IT  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/](https://en.papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/)  
 
 ## TL;DR
 The authors demonstrate that under low-temperature sampling, specific inputs where "two token logits are nearly tied" (Border Inputs) are extremely sensitive to parameter perturbations—theoretically, the SNR diverges as $T \to 0$. This allows for LLM API change detection using minimal requests by observing only output tokens (strict black-box). The proposed B3IT matches gray-box logprob methods at 1/30th the cost on the TinyChange benchmark and detected 8 real-world model replacements during 23 days of continuous monitoring across 93 commercial endpoints.

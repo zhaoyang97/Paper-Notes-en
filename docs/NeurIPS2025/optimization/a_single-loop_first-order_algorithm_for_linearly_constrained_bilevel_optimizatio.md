@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3ad2866e06275c0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/a_single-loop_first-order_algorithm_for_linearly_constrained_bilevel_optimizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/a_single-loop_first-order_algorithm_for_linearly_constrained_bilevel_optimizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Single-Loop First-Order Algorithm for Linearly Constrained Bilevel Optimization
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 3ad2866e06275c0e
 **Code**: [ShenGroup/SFLCB](https://github.com/ShenGroup/SFLCB)  
 **Area**: Optimization
 **Keywords**: bilevel optimization, constrained optimization, first-order methods, augmented Lagrangian, single-loop algorithm
-**Authors**: Wei Shen, Jiawei Zhang, Minhui Huang, Cong Shen (UVA, UW-Madison, Meta)
+**Authors**: Wei Shen, Jiawei Zhang, Minhui Huang, Cong Shen (UVA, UW-Madison, Meta)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/a_single-loop_first-order_algorithm_for_linearly_constrained_bilevel_optimizatio/](https://en.papernotes.org/NeurIPS2025/optimization/a_single-loop_first-order_algorithm_for_linearly_constrained_bilevel_optimizatio/)  
 
 ## TL;DR
 

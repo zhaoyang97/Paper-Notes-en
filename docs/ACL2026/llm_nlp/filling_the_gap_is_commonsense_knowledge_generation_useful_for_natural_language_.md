@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5846b233e3342653
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Filling the Gap: Is Commonsense Knowledge Generation useful for Natural Language Inference?
 
 **Conference**: ACL 2026  
 **arXiv**: [2507.15100](https://arxiv.org/abs/2507.15100)  
 **Code**: None (Link not provided in paper)  
 **Area**: LLM (Other)  
-**Keywords**: NLI, Commonsense Axiom, SNLI, ANLI, Selective Knowledge Injection
+**Keywords**: NLI, Commonsense Axiom, SNLI, ANLI, Selective Knowledge Injection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/](https://en.papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/)  
 
 ## TL;DR
 The paper proposes a method where LLMs generate natural language "commonsense axioms" to bridge premises and hypotheses. A "factuality judge" filters unreliable axioms, and high-quality ones are injected back into the NLI prompt. Consequently, Llama-3.1-70B and gpt-oss-120b achieve accuracy gains of 1.99-6.88% on SNLI/ANLI and significantly mitigate the "Neutral" safety bias.

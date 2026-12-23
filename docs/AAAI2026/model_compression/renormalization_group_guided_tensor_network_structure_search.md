@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba6b1a6181542a6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/renormalization_group_guided_tensor_network_structure_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/renormalization_group_guided_tensor_network_structure_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Renormalization Group Guided Tensor Network Structure Search
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.24663](https://arxiv.org/abs/2512.24663)  
 **Code**: [Available](https://github.com/Applied-Machine-Learning-Lab/RGTN)  
 **Area**: Model Compression
-**Keywords**: Tensor Network, Structure Search, Renormalization Group, Multi-Scale Optimization, Tensor Decomposition
+**Keywords**: Tensor Network, Structure Search, Renormalization Group, Multi-Scale Optimization, Tensor Decomposition  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/renormalization_group_guided_tensor_network_structure_search/](https://en.papernotes.org/AAAI2026/model_compression/renormalization_group_guided_tensor_network_structure_search/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 237f9f0905dc621f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoding Scientific Experimental Images: The SPUR Benchmark for Perception, Understanding, and Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.27604](https://arxiv.org/abs/2604.27604)  
 **Code**: https://github.com/BUPT-Reasoning-Lab/SPUR (Available)  
 **Area**: Multimodal VLM / Scientific Image Understanding / AI4S  
-**Keywords**: Experimental Images, Multi-panel Understanding, Quantitative Reasoning, MCoT, PMC
+**Keywords**: Experimental Images, Multi-panel Understanding, Quantitative Reasoning, MCoT, PMC  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/](https://en.papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/)  
 
 ## TL;DR
 SPUR is the first benchmark designed for the "Perception $\rightarrow$ Understanding $\rightarrow$ Reasoning" three-stage evaluation of biomedical experimental images (multi-panel staining, Western blots, and statistical charts). It contains 4,264 expert-verified MCQs, revealing that current MLLMs (with Gemini 3 Pro Preview barely exceeding 60%) generally perform 12.76%–31.41% lower in quantitative reasoning than in qualitative reasoning.

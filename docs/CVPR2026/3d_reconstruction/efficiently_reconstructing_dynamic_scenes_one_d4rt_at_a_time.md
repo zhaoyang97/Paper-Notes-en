@@ -16,6 +16,9 @@ date: 2026-12-19
 content_hash: 20106dea5a8283f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficiently Reconstructing Dynamic Scenes One D4RT at a Time
 
 **Conference**: CVPR 2026  
@@ -23,7 +26,8 @@ content_hash: 20106dea5a8283f9
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Efficiently_Reconstructing_Dynamic_Scenes_One_D4RT_at_a_Time_CVPR_2026_paper.html)  
 **Code**: [Project Page (d4rt-paper.github.io)](https://d4rt-paper.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic 4D reconstruction, point trajectory tracking, feed-forward Transformer, on-demand query decoding, camera pose estimation
+**Keywords**: Dynamic 4D reconstruction, point trajectory tracking, feed-forward Transformer, on-demand query decoding, camera pose estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/](https://en.papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)  
 
 ## TL;DR
 D4RT uses a unified encoder-decoder Transformer to encode a video once into a fixed global scene representation, then independently queries the 3D position of any spatio-temporal point through a single decoding interface to recover depth, point clouds, 3D point trajectories, and camera intrinsics/extrinsics—setting new SOTA across dynamic 4D reconstruction and tracking while reaching 200+ FPS on pose estimation (~9× faster than VGGT, ~100× faster than MegaSaM) and 18–300× higher 3D tracking throughput.

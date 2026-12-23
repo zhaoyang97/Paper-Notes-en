@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d28b1b480da05e74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.00807](https://arxiv.org/abs/2602.00807)  
 **Code**: https://xianzhefan.github.io/Any3D-VLA.github.io  
 **Area**: Robotics / VLA / Multimodal 3D Representation  
-**Keywords**: Point Cloud Fusion, sim-to-real, Domain Generalization, Data Augmentation, Grasping
+**Keywords**: Point Cloud Fusion, sim-to-real, Domain Generalization, Data Augmentation, Grasping  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/](https://en.papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/)  
 
 ## TL;DR
 Through a pilot study, the authors discovered that "explicitly lifting vision to point clouds and fusing them with 2D patches" is the most effective way to inject 3D information into VLA models. To address 3D data scarcity and domain gaps across different point cloud sources (simulation, sensor, or monocular estimation), Any3D-VLA is proposed. By employing hybrid point cloud training to learn source-agnostic geometric representations, it achieves a 29.2% zero-shot improvement over the strongest baseline (62.5% vs 33.3%) in real-world grasping tasks.

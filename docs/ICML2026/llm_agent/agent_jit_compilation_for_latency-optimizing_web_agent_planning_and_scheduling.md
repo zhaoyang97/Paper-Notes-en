@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de534a9a7f499101
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent JIT Compilation for Latency-Optimizing Web Agent Planning and Scheduling
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: de534a9a7f499101
 **Code**: No public code  
 **Area**: LLM Agent / Web Automation  
 **Keywords**: computer-use agent, JIT compilation, web automation, tool protocol, cost-aware scheduling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/](https://en.papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/)  
 
 ## TL;DR
 This paper transforms the web Computer-Use Agent from a step-by-step screenshot-LLM call-execution loop into a system similar to a JIT compiler: compiling natural language tasks into verifiable, cacheable, and parallel-schedulable code plans. This allows JIT-Planner to be 10.4× faster than Browser-Use with 28pp higher accuracy, and JIT-Scheduler to be 2.4× faster than OpenAI CUA with 9pp higher accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 796329332b586914
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/scaling_languagefree_visual_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/scaling_languagefree_visual_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Language-Free Visual Representation Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.01017](https://arxiv.org/abs/2504.01017)  
 **Code**: [https://davidfan.io/webssl/](https://davidfan.io/webssl/)  
 **Area**: Self-Supervised Learning / Representation Learning
-**Keywords**: visual self-supervised learning, CLIP contrastive, scaling law, VQA evaluation, language-free supervision
+**Keywords**: visual self-supervised learning, CLIP contrastive, scaling law, VQA evaluation, language-free supervision  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/scaling_languagefree_visual_representation_learning/](https://en.papernotes.org/ICCV2025/self_supervised/scaling_languagefree_visual_representation_learning/)  
 
 ## TL;DR
 By training DINOv2/MAE-series models (1B–7B parameters) on MetaCLIP's 2 billion web images, this work systematically demonstrates that purely visual self-supervised learning (SSL) exhibits superior scaling behavior compared to CLIP in both model and data dimensions, surpassing CLIP on average VQA performance at 5B+ parameters—including OCR/Chart tasks conventionally assumed to require language supervision.

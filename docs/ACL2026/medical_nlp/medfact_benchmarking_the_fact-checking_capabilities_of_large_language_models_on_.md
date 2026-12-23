@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8094388fe6a2bc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedFact: Benchmarking the Fact-Checking Capabilities of Large Language Models on Chinese Medical Texts
 
 **Conference**: ACL2026  
 **arXiv**: [2509.12440](https://arxiv.org/abs/2509.12440)  
 **Code**: Project Page https://iflytek-medical-southchina.github.io/MedFact/  
 **Area**: Medical NLP  
-**Keywords**: Chinese Medical Text, Fact-Checking, Error Localization, Medical LLM Evaluation, Over-criticism
+**Keywords**: Chinese Medical Text, Fact-Checking, Error Localization, Medical LLM Evaluation, Over-criticism  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/](https://en.papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/)  
 
 ## TL;DR
 MedFact establishes an expert-annotated fact-checking benchmark covering real-world Chinese medical texts. Testing 20 LLMs proves that while current models can easily judge "whether an error exists," they struggle to precisely locate errors. RAG is beneficial, whereas multi-agent systems and reasoning-time scaling tend to amplify "over-criticism."

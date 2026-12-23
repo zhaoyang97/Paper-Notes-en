@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04c2e3d99cf8823e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/splat-sap_feed-forward_gaussian_splatting_for_human-centered_scene_with_scale-aw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/splat-sap_feed-forward_gaussian_splatting_for_human-centered_scene_with_scale-aw/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splat-SAP: Feed-Forward Gaussian Splatting for Human-Centered Scene with Scale-Aware Point Map Reconstruction
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.22704](https://arxiv.org/abs/2511.22704)  
 **Code**: [Project Page](https://yaourtb.github.io/Splat-SAP)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-Forward Gaussian Splatting, Human-Centered Scene, Scale-Aware, Point Map Reconstruction, Free-Viewpoint Rendering
+**Keywords**: Feed-Forward Gaussian Splatting, Human-Centered Scene, Scale-Aware, Point Map Reconstruction, Free-Viewpoint Rendering  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/splat-sap_feed-forward_gaussian_splatting_for_human-centered_scene_with_scale-aw/](https://en.papernotes.org/AAAI2026/3d_reconstruction/splat-sap_feed-forward_gaussian_splatting_for_human-centered_scene_with_scale-aw/)  
 
 ## TL;DR
 

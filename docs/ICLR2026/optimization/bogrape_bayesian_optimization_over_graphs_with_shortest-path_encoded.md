@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b744cb56eefac12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoGrape: Bayesian optimization over graphs with shortest-path encoded
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=g0EbJrKFQJ](https://openreview.net/forum?id=g0EbJrKFQJ)  
 **Code**: To be confirmed  
 **Area**: optimization  
-**Keywords**: Bayesian optimization, Graph optimization, Shortest-path graph kernel, Mixed-integer programming, Molecular design
+**Keywords**: Bayesian optimization, Graph optimization, Shortest-path graph kernel, Mixed-integer programming, Molecular design  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/](https://en.papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/)  
 
 ## TL;DR
 BoGrape transforms the challenging task of "Bayesian optimization over the graph structure itself" into a Mixed-Integer Programming (MIP) problem. It precisely characterizes the shortest-path structure of an unknown graph using decision variables and encodes the shortest-path graph kernel along with the Gaussian Process (GP) posterior into the MIP. This allows for **global** optimization of the acquisition function and the integration of task constraints like molecular feasibility, outperforming existing graph BO methods on synthetic benchmarks and QM7/QM9 molecular design tasks.

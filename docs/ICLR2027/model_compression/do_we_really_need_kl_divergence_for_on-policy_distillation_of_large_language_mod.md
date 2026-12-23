@@ -13,13 +13,17 @@ date: 2026-12-18
 content_hash: 3aee24717858dc32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do We Really Need KL Divergence for On-Policy Distillation of Large Language Models?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33791](https://arxiv.org/abs/2609.33791)  
 **OpenReview**: [https://openreview.net/forum?id=kK5dgC2n6K](https://openreview.net/forum?id=kK5dgC2n6K)  
 **Area**: Model Compression  
-**Keywords**: On-Policy Distillation, KL Divergence, Binary Directional Reward, High-Disagreement Tokens, Multi-Teacher Distillation
+**Keywords**: On-Policy Distillation, KL Divergence, Binary Directional Reward, High-Disagreement Tokens, Multi-Teacher Distillation  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/](https://en.papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/)  
 
 ## TL;DR
 This paper challenges the necessity of reverse KL divergence in LLM on-policy distillation (OPD), demonstrating that preserving only the binary update direction toward the teacher—specifically on fewer than 2% high-disagreement tokens—reproduces or surpasses standard OPD, and leverages this insight to introduce Consensus Multi-Teacher OPD (C-MOPD), which consistently outperforms MOPD across math and code benchmarks.

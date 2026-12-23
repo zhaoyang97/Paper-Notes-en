@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 917670bcc2ba3e80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/why_reinforcement_fine-tuning_enables_mllms_preserve_prior_knowledge_better_a_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/why_reinforcement_fine-tuning_enables_mllms_preserve_prior_knowledge_better_a_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Reinforcement Fine-Tuning Preserves Prior Knowledge Better: A Data Perspective
+
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/why_reinforcement_fine-tuning_enables_mllms_preserve_prior_knowledge_better_a_da/](https://en.papernotes.org/ICLR2026/multimodal_vlm/why_reinforcement_fine-tuning_enables_mllms_preserve_prior_knowledge_better_a_da/)  
 
 ## Meta Info
 - **Conference**: ICLR 2026

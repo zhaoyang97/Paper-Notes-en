@@ -15,13 +15,17 @@ date: 2026-10-27
 content_hash: 22bab782737fe17f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theory of Time-Sensitive Language Generation: Sparse Hallucination Beats Mode Collapse
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.11302](https://arxiv.org/abs/2605.11302)  
 **OpenReview**: [https://openreview.net/forum?id=AAGGtvkuee](https://openreview.net/forum?id=AAGGtvkuee)  
 **Area**: Hallucination Detection  
-**Keywords**: Language Generation in the Limit, Time-Sensitive Language Generation, Sparse Hallucination, Mode Collapse, Lower Density Bounds
+**Keywords**: Language Generation in the Limit, Time-Sensitive Language Generation, Sparse Hallucination, Mode Collapse, Lower Density Bounds  
+**Web**: [https://en.papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/](https://en.papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/)  
 
 ## TL;DR
 This paper introduces a "timeliness" deadline constraint into the game-theoretic framework of language generation in the limit, proving that any eventually consistent (hallucination-free) generator inevitably suffers mode collapse (zero lower density) under any deadline function, while proposing a Speculative Blackbox Generation (SBG) reduction that restores the optimal $1/2$ timely lower density under arbitrary superlinear deadlines by permitting a vanishing rate of sparse hallucinations.

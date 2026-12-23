@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 02b292ad4e071c6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/who_taught_you_that_tracing_teachers_in_model_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/who_taught_you_that_tracing_teachers_in_model_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who Taught You That? Tracing Teachers in Model Distillation
+
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/who_taught_you_that_tracing_teachers_in_model_distillation/](https://en.papernotes.org/ACL2025/model_compression/who_taught_you_that_tracing_teachers_in_model_distillation/)  
 
 | Conference | arXiv | Code | Area | Keywords |
 |------|-------|------|------|--------|

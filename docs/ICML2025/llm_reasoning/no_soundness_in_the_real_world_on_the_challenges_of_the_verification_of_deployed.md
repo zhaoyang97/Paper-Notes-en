@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3bae76e0daebf7c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Soundness in the Real World: On the Challenges of the Verification of Deployed Neural Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.01054](https://arxiv.org/abs/2506.01054)  
 **Code**: [https://github.com/szasza1/no_soundness](https://github.com/szasza1/no_soundness)  
 **Area**: Audio and Speech  
-**Keywords**: Neural network verification, floating-point arithmetic, soundness, deployment environment, adversarial backdoor, interval analysis
+**Keywords**: Neural network verification, floating-point arithmetic, soundness, deployment environment, adversarial backdoor, interval analysis  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/](https://en.papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/)  
 
 ## TL;DR
 

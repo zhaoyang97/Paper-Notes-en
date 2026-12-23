@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63c6b08bc2d2d1cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sculpt4D: Generating 4D Shapes via Sparse-Attention Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Sculpt4D_Generating_4D_Shapes_via_Sparse-Attention_Diffusion_Transformers_CVPR_2026_paper.html)  
 **Code**: Project Page https://visual-ai.github.io/sculpt4d (Code not explicitly open-sourced)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D shape generation, sparse attention, diffusion Transformer, temporal consistency, Hunyuan3D
+**Keywords**: 4D shape generation, sparse attention, diffusion Transformer, temporal consistency, Hunyuan3D  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/](https://en.papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/)  
 
 ## TL;DR
 Sculpt4D natively extends a pre-trained 3D Diffusion Transformer (Hunyuan3D 2.1) into a 4D generation model: temporal attention modules are inserted into the DiT, and the expensive global spatio-temporal attention is replaced by a "first-frame anchor + temporal decay sparse mask" Block Sparse Attention. This reduces the total computational cost of the network by 56% while maintaining geometric quality and temporal consistency, generating temporally coherent 4D mesh sequences from videos.

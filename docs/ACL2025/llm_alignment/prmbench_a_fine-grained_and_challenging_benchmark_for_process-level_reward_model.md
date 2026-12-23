@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fa7d8f3c06d92fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/prmbench_a_fine-grained_and_challenging_benchmark_for_process-level_reward_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/prmbench_a_fine-grained_and_challenging_benchmark_for_process-level_reward_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRMBench: A Fine-grained and Challenging Benchmark for Process-Level Reward Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.03124](https://arxiv.org/abs/2501.03124)  
 **Code**: [PRMBench](https://github.com/PRMBench/PRMBench)  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: Process-level Reward Models, Fine-grained Evaluation, Reasoning Error Detection, Step-level Annotation, Benchmark
+**Keywords**: Process-level Reward Models, Fine-grained Evaluation, Reasoning Error Detection, Step-level Annotation, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/prmbench_a_fine-grained_and_challenging_benchmark_for_process-level_reward_model/](https://en.papernotes.org/ACL2025/llm_alignment/prmbench_a_fine-grained_and_challenging_benchmark_for_process-level_reward_model/)  
 
 ## TL;DR
 

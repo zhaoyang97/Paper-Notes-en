@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52258c7ed29f3fb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/do_llms_feel_teaching_emotion_recognition_with_prompts_retrieval_and_curriculum_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/do_llms_feel_teaching_emotion_recognition_with_prompts_retrieval_and_curriculum_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do LLMs Feel? Teaching Emotion Recognition with Prompts, Retrieval, and Curriculum Learning
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.07061](https://arxiv.org/abs/2511.07061)  
 **Code**: [LiXinran6/PRC-Emo](https://github.com/LiXinran6/PRC-Emo)  
 **Area**: Audio and Speech  
-**Keywords**: Emotion Recognition in Conversation, Prompt Engineering, Retrieval-Augmented Generation, Curriculum Learning, LLM Fine-tuning
+**Keywords**: Emotion Recognition in Conversation, Prompt Engineering, Retrieval-Augmented Generation, Curriculum Learning, LLM Fine-tuning  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/do_llms_feel_teaching_emotion_recognition_with_prompts_retrieval_and_curriculum_/](https://en.papernotes.org/AAAI2026/audio_speech/do_llms_feel_teaching_emotion_recognition_with_prompts_retrieval_and_curriculum_/)  
 
 ## TL;DR
 

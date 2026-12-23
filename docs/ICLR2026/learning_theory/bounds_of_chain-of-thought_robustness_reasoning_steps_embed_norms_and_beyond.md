@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: de2cc10540664227
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bounds of Chain-of-Thought Robustness: Reasoning Steps, Embed Norms, and Beyond
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cusZbViSLd](https://openreview.net/forum?id=cusZbViSLd)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / LLM Reasoning  
-**Keywords**: Chain-of-Thought Robustness, Input Perturbation, Lipschitz Continuity, Linear Self-Attention, Embedding Norms
+**Keywords**: Chain-of-Thought Robustness, Input Perturbation, Lipschitz Continuity, Linear Self-Attention, Embedding Norms  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/](https://en.papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/)  
 
 ## TL;DR
 This paper establishes the first set of theoretical upper bounds for the robustness of Chain-of-Thought (CoT) against input perturbations. Under the Lipschitz continuity assumption, it is proven that "more reasoning steps result in a smaller upper bound for output fluctuation, yet perturbations cannot be eliminated even with infinite steps." Taking Linear Self-Attention (LSA) as a case study, the work demonstrates that the "tolerable input perturbation radius is negatively correlated with the norms of input embeddings and hidden state vectors," with experimental curves across 4 mainstream LLMs and 3 reasoning datasets aligning with the theory.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cff80626f95e1e02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Accumulation Is Wasteful
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.07101](https://arxiv.org/abs/2507.07101)  
 **Code**: [https://github.com/martin-marek/batch-size](https://github.com/martin-marek/batch-size)  
 **Area**: Optimization
-**Keywords**: small batch training, SGD, Adam, gradient accumulation, language models
+**Keywords**: small batch training, SGD, Adam, gradient accumulation, language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/](https://en.papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/)  
 
 ## TL;DR
 This paper systematically investigates the behavior of small batch sizes (down to batch size = 1) in language model pre-training and fine-tuning. It proposes a scaling rule for Adam $\beta_2$ based on fixing the "token half-life," demonstrates that small-batch training is stable, shows that vanilla SGD becomes competitive with adaptive optimizers under small batches, and recommends avoiding gradient accumulation.

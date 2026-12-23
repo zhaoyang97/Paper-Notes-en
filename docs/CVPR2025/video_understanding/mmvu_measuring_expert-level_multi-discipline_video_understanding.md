@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d1e5161941444b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/mmvu_measuring_expert-level_multi-discipline_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/mmvu_measuring_expert-level_multi-discipline_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMVU: Measuring Expert-Level Multi-Discipline Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.12380](https://arxiv.org/abs/2501.12380)  
 **Code**: [https://github.com/yale-nlp/MMVU](https://github.com/yale-nlp/MMVU)  
 **Area**: Video Understanding  
-**Keywords**: Video understanding benchmark, expert-level reasoning, multi-disciplinary evaluation, domain knowledge, multimodal foundation models
+**Keywords**: Video understanding benchmark, expert-level reasoning, multi-disciplinary evaluation, domain knowledge, multimodal foundation models  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/mmvu_measuring_expert-level_multi-discipline_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/mmvu_measuring_expert-level_multi-discipline_video_understanding/)  
 
 ## TL;DR
 

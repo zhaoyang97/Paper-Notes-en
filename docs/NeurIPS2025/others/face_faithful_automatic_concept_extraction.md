@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 151bec278a9b4044
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # FACE: Faithful Automatic Concept Extraction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11675](https://arxiv.org/abs/2510.11675)  
 **Code**: [GitHub](https://github.com/dipkamal/FACE)  
 **Area**: Explainable AI / Concept Discovery
-**Keywords**: concept explanation, NMF, KL divergence, faithfulness, non-negative matrix factorization, interpretability
+**Keywords**: concept explanation, NMF, KL divergence, faithfulness, non-negative matrix factorization, interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/](https://en.papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/)  
 
 ## TL;DR
 This paper proposes FACE, a framework that incorporates a KL divergence regularization term into non-negative matrix factorization (NMF) to constrain reconstructed activations to remain consistent with the original model's predictions, thereby extracting concept explanations that are truly faithful to the model's decision process. FACE comprehensively outperforms CRAFT and ICE on ImageNet, COCO, and CelebA.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7c5ae009d72e25c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interaction Field Matching: Overcoming Limitations of Electrostatic Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7c5ae009d72e25c8
 **Code**: [https://github.com/justkolesov/InteractionFieldMatching](https://github.com/justkolesov/InteractionFieldMatching)  
 **Area**: Generative Models / Distribution Shift  
 **Keywords**: Electrostatic Field Matching, Strong Interaction, Physics-inspired Generative Models, Distribution Shift, Optimal Transport  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/](https://en.papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/)  
 
 ## TL;DR
 The authors generalize Electrostatic Field Matching (EFM) into a framework of "arbitrary pairwise interaction fields" (IFM). By designing a specific field inspired by strong interaction between quarks, they ensure field lines are straight, non-leaking, and non-reversing, fundamentally solving EFM's issues of reverse field lines, out-of-bounds termination, and uncontrollable training volume.

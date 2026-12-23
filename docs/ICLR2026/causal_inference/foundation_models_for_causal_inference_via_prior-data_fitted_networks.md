@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cf60b69e6a1beac2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Models for Causal Inference via Prior-Data Fitted Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cf60b69e6a1beac2
 **Code**: [https://github.com/yccm/CausalFM](https://github.com/yccm/CausalFM)  
 **Area**: Causal Inference / Tabular Foundation Models / In-Context Learning  
 **Keywords**: PFN, Causal Inference, CATE, Structural Causal Model, Bayesian Inference, Instrumental Variables, Front-door Adjustment  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/](https://en.papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/)  
 
 ## TL;DR
 CausalFM adapts the "tabular foundation model" PFN to causal inference: it uses Structural Causal Models (SCMs) to generate synthetic priors and pre-trains a Transformer on synthetic data. This enables the model to directly provide Bayesian-style CATE estimates for backdoor, front-door, and instrumental variable settings via in-context learning without retraining.

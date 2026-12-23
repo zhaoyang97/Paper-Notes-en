@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25263b015f7a4037
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/anti-adversarial_learning_desensitizing_prompts_for_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/anti-adversarial_learning_desensitizing_prompts_for_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anti-adversarial Learning: Desensitizing Prompts for Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.01273v2](https://arxiv.org/abs/2505.01273v2)  
 **Code**: [https://github.com/riken01/PromptObfus](https://github.com/riken01/PromptObfus)  
 **Area**: AI Safety / LLM Privacy Protection
-**Keywords**: prompt desensitization, anti-adversarial learning, privacy protection, masked language model, surrogate model gradients
+**Keywords**: prompt desensitization, anti-adversarial learning, privacy protection, masked language model, surrogate model gradients  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/anti-adversarial_learning_desensitizing_prompts_for_large_la/](https://en.papernotes.org/AAAI2026/llm_safety/anti-adversarial_learning_desensitizing_prompts_for_large_la/)  
 
 ## TL;DR
 This paper proposes PromptObfus, which adopts an "anti-adversarial learning" paradigm to replace sensitive tokens in user prompts with semantically distinct yet task-preserving alternatives. The approach eliminates explicit privacy leakage entirely and reduces implicit privacy inference attack success rates by 62.70%, without degrading the task performance of remote LLMs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81ac50aa4d892638
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critic-V: VLM Critics Help Catch VLM Errors in Multimodal Reasoning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18203](https://arxiv.org/abs/2411.18203)  
 **Code**: [GitHub](https://github.com/kyrieLei/Critic-V)  
 **Area**: Multimodal VLMs  
-**Keywords**: VLM Reasoning Correction, Actor-Critic, DPO Preference Optimization, Natural Language Feedback, Multimodal Reasoning
+**Keywords**: VLM Reasoning Correction, Actor-Critic, DPO Preference Optimization, Natural Language Feedback, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/](https://en.papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/)  
 
 ## TL;DR
 This paper proposes the Critic-V framework, which decouples the VLM reasoning process into a Reasoner and a Critic. By utilizing a DPO-trained Critic model to provide natural language feedback for iteratively optimizing the reasoning path, this approach outperforms GPT-4V on 5 out of 8 benchmarks, showing particularly significant improvements on mathematical reasoning tasks (MathVista +11.8%).

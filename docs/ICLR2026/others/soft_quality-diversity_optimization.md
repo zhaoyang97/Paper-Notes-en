@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 0c0f63c18c0b2351
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/soft_quality-diversity_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/soft_quality-diversity_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Quality-Diversity Optimization
+
+**Web**: [https://en.papernotes.org/ICLR2026/others/soft_quality-diversity_optimization/](https://en.papernotes.org/ICLR2026/others/soft_quality-diversity_optimization/)  
 
 ## Meta-Information
 - **Conference**: ICLR 2026

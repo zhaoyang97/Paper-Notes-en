@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c797f2fd80a4f33d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/rethinking_explainable_machine_learning_as_applied_statistics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/rethinking_explainable_machine_learning_as_applied_statistics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Explainable Machine Learning as Applied Statistics
 
 **Conference**: ICML2025  
 **arXiv**: [2402.02870](https://arxiv.org/abs/2402.02870)  
 **Code**: None (Position Paper, no code implementation)  
 **Area**: Explainability  
-**Keywords**: Explainable ML, Applied Statistics, Post-hoc Explanations, SHAP, Interpretation
+**Keywords**: Explainable ML, Applied Statistics, Post-hoc Explanations, SHAP, Interpretation  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/rethinking_explainable_machine_learning_as_applied_statistics/](https://en.papernotes.org/ICML2025/interpretability/rethinking_explainable_machine_learning_as_applied_statistics/)  
 
 ## TL;DR
 

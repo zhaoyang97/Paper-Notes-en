@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a156354524449a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/native_hybrid_attention_for_efficient_sequence_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/native_hybrid_attention_for_efficient_sequence_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Native Hybrid Attention for Efficient Sequence Modeling
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.07019](https://arxiv.org/abs/2510.07019)  
 **Code**: [GitHub](https://github.com/JusenD/NHA)  
 **Area**: LLM Efficiency / Attention Mechanism  
-**Keywords**: Hybrid Attention, Linear Attention, Sliding Window, Fusion of Long-short Term Memory, Efficient Sequence Modeling
+**Keywords**: Hybrid Attention, Linear Attention, Sliding Window, Fusion of Long-short Term Memory, Efficient Sequence Modeling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/native_hybrid_attention_for_efficient_sequence_modeling/](https://en.papernotes.org/ACL2026/llm_efficiency/native_hybrid_attention_for_efficient_sequence_modeling/)  
 
 ## TL;DR
 

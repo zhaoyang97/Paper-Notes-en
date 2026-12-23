@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3cdfc17725a9b0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/) for clean math rendering, diagrams, and cross-venue search.
+
 # MixFlow Training: Alleviating Exposure Bias with Slowed Interpolation Mixture
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MixFlow_Training_Alleviating_Exposure_Bias_with_Slowed_Interpolation_Mixture_CVPR_2026_paper.html)  
 **Code**: Project Page https://mixflowgen.github.io/  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Diffusion Models, Flow Matching, Exposure Bias, Training-Test Mismatch, Post-Training
+**Keywords**: Diffusion Models, Flow Matching, Exposure Bias, Training-Test Mismatch, Post-Training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/](https://en.papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/)  
 
 ## TL;DR
 Addressing the exposure bias in diffusion and flow matching models—where training uses ground-truth interpolation but testing relies on self-generated noisy data—this work identifies a "Slow Flow" phenomenon. Specifically, the ground-truth interpolation closest to the noisy data generated at sampling timestep $t$ actually corresponds to a higher-noise (slower) timestep $m_t \le t$. Consequently, MixFlow is proposed: it replaces the training input interpolation with a mixture of interpolations within a slowed timestep interval. Performing post-training by modifying only 5 lines of code improves RAE to 1.43 FID (without guidance) and 1.10 FID (with guidance) on ImageNet.

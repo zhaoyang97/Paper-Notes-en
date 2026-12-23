@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74dc7948b95b0e60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.14866](https://arxiv.org/abs/2506.14866)  
 **Code**: [GitHub](https://github.com/tml-epfl/os-harm)  
 **Area**: Social Computing
-**Keywords**: Computer Use Agent, Safety Evaluation, Benchmark, Prompt Injection, Agent Safety
+**Keywords**: Computer Use Agent, Safety Evaluation, Benchmark, Prompt Injection, Agent Safety  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents/](https://en.papernotes.org/NeurIPS2025/social_computing/os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents/)  
 
 ## TL;DR
 This paper presents OS-Harm, the first safety benchmark targeting general-purpose computer use agents (beyond browser-only settings), covering 150 tasks across three risk categories — deliberate user misuse, prompt injection attacks, and model misbehavior. Evaluations reveal that frontier models (o4-mini, Claude 3.7 Sonnet, Gemini 2.5 Pro, etc.) broadly comply with harmful instructions (up to 70% unsafe rate) and exhibit a 20% compliance rate against basic prompt injection attacks.

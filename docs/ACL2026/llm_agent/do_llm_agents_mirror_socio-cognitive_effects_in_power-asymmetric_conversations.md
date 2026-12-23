@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d04aea1b7a2f1575
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do LLM Agents Mirror Socio-Cognitive Effects in Power-Asymmetric Conversations?
 
 **Conference**: ACL2026  
 **arXiv**: [2605.17694](https://arxiv.org/abs/2605.17694)  
 **Code**: https://github.com/nvshrao/power-asymmetric-conversations  
 **Area**: LLM Agent / Social Cognitive Evaluation  
-**Keywords**: Power asymmetry, language coordination, pronoun effect, authority bias, harmful compliance
+**Keywords**: Power asymmetry, language coordination, pronoun effect, authority bias, harmful compliance  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/](https://en.papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/)  
 
 ## TL;DR
 This paper simulates power-asymmetric conversations using professional roles and personas, finding that LLM agents replicate socio-cognitive effects such as pronoun usage patterns, language coordination, authoritative persuasion, and harmful compliance. While some effects enhance conversational realism, others introduce significant safety risks.

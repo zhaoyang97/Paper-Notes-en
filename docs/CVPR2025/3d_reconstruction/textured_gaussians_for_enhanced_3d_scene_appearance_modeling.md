@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61b8125e771d6866
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/textured_gaussians_for_enhanced_3d_scene_appearance_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/textured_gaussians_for_enhanced_3d_scene_appearance_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Textured Gaussians for Enhanced 3D Scene Appearance Modeling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18625](https://arxiv.org/abs/2411.18625)  
 **Code**: [https://textured-gaussians.github.io](https://textured-gaussians.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Texture Mapping, Novel View Synthesis, Appearance Modeling, Alpha Mapping
+**Keywords**: 3D Gaussian Splatting, Texture Mapping, Novel View Synthesis, Appearance Modeling, Alpha Mapping  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/textured_gaussians_for_enhanced_3d_scene_appearance_modeling/](https://en.papernotes.org/CVPR2025/3d_reconstruction/textured_gaussians_for_enhanced_3d_scene_appearance_modeling/)  
 
 ## TL;DR
 Textured Gaussians introduces traditional graphics texture mapping and alpha mapping into 3DGS. By assigning an independent 2D RGBA texture map to each Gaussian, a single Gaussian can represent spatially varying color and opacity. This significantly enhances the representation capability of 3DGS, improving rendering quality given the same budget of Gaussians and yielding an almost 2dB PSNR gain at 1% Gaussian count.

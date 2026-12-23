@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edbc775f851631c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Detect Objects from Multi-Agent LiDAR Scans without Manual Labels
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08421](https://arxiv.org/abs/2503.08421)  
 **Code**: [https://github.com/xmuqimingxia/DOtA](https://github.com/xmuqimingxia/DOtA)  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-agent LiDAR, Unsupervised Detection, Cooperative Perception, Pseudo-labels, Multi-scale Encoding
+**Keywords**: Multi-agent LiDAR, Unsupervised Detection, Cooperative Perception, Pseudo-labels, Multi-scale Encoding  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/](https://en.papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/)  
 
 ## TL;DR
 This paper proposes DOtA (Detect Objects from Multi-Agent), a multi-agent LiDAR 3D object detection method that requires no manual annotations. By leveraging the shared ego-pose and ego-shape within cooperative agents to initialize the detector, it encodes complementary observations across agents at multiple scales. It then decodes high- and low-quality pseudo-labels to guide feature learning, achieving high-quality 3D object detection in a completely unsupervised manner.

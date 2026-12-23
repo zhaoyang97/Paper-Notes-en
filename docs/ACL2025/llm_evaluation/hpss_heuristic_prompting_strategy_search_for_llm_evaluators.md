@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 850399c3fd372a05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/hpss_heuristic_prompting_strategy_search_for_llm_evaluators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/hpss_heuristic_prompting_strategy_search_for_llm_evaluators/) for clean math rendering, diagrams, and cross-venue search.
+
 # HPSS: Heuristic Prompting Strategy Search for LLM Evaluators
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13031](https://arxiv.org/abs/2502.13031)  
 **Code**: [https://github.com/thu-coai/HPSS](https://github.com/thu-coai/HPSS)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Evaluation, Prompting Strategy Search, Genetic Algorithm, Heuristics, Automatic Evaluation Optimization
+**Keywords**: LLM Evaluation, Prompting Strategy Search, Genetic Algorithm, Heuristics, Automatic Evaluation Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/hpss_heuristic_prompting_strategy_search_for_llm_evaluators/](https://en.papernotes.org/ACL2025/llm_evaluation/hpss_heuristic_prompting_strategy_search_for_llm_evaluators/)  
 
 ## TL;DR
 

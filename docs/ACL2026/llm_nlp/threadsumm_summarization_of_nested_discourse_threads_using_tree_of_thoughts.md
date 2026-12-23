@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d8db35a3ecc79b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/threadsumm_summarization_of_nested_discourse_threads_using_tree_of_thoughts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/threadsumm_summarization_of_nested_discourse_threads_using_tree_of_thoughts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThreadSumm: Summarization of Nested Discourse Threads Using Tree of Thoughts
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17648](https://arxiv.org/abs/2604.17648)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Nested Discourse Thread Summarization, Tree of Thoughts, Atomic Content Units, Multi-stage LLM Pipeline, Coherence and Coverage
+**Keywords**: Nested Discourse Thread Summarization, Tree of Thoughts, Atomic Content Units, Multi-stage LLM Pipeline, Coherence and Coverage  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/threadsumm_summarization_of_nested_discourse_threads_using_tree_of_thoughts/](https://en.papernotes.org/ACL2026/llm_nlp/threadsumm_summarization_of_nested_discourse_threads_using_tree_of_thoughts/)  
 
 ## TL;DR
 

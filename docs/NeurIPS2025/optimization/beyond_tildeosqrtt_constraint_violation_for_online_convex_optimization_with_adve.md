@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 036816452f5d5d32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/beyond_tildeosqrtt_constraint_violation_for_online_convex_optimization_with_adve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/beyond_tildeosqrtt_constraint_violation_for_online_convex_optimization_with_adve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Õ(√T) Constraint Violation for Online Convex Optimization with Adversarial Constraints
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.06709](https://arxiv.org/abs/2505.06709)  
 **Code**: None  
 **Area**: Online Optimization / Constrained Optimization
-**Keywords**: Online convex optimization, adversarial constraints, constraint violation, regret-violation tradeoff, safety constraints
+**Keywords**: Online convex optimization, adversarial constraints, constraint violation, regret-violation tradeoff, safety constraints  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/beyond_tildeosqrtt_constraint_violation_for_online_convex_optimization_with_adve/](https://en.papernotes.org/NeurIPS2025/optimization/beyond_tildeosqrtt_constraint_violation_for_online_convex_optimization_with_adve/)  
 
 ## TL;DR
 

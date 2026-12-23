@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d2c40f3bd34b3d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/tami_taming_heterogeneity_in_temporal_interactions_for_temporal_graph_link_predi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/tami_taming_heterogeneity_in_temporal_interactions_for_temporal_graph_link_predi/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAMI: Taming Heterogeneity in Temporal Interactions for Temporal Graph Link Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23577](https://arxiv.org/abs/2510.23577)  
 **Code**: [GitHub](https://github.com/Alleinx/TAMI_temporal_graph)  
 **Area**: Graph Learning
-**Keywords**: Temporal graphs, link prediction, time encoding, heterogeneity, interaction frequency
+**Keywords**: Temporal graphs, link prediction, time encoding, heterogeneity, interaction frequency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/tami_taming_heterogeneity_in_temporal_interactions_for_temporal_graph_link_predi/](https://en.papernotes.org/NeurIPS2025/graph_learning/tami_taming_heterogeneity_in_temporal_interactions_for_temporal_graph_link_predi/)  
 
 ## TL;DR
 

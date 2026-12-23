@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: e5ce4d573679f0a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/mfmamba_a_multi-function_network_for_panchromatic_image_resolution_restoration_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/mfmamba_a_multi-function_network_for_panchromatic_image_resolution_restoration_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # MFmamba: A Multi-function Network for Panchromatic Image Resolution Restoration Based on State-Space Model
 
 **Conference**: AAAI 2026
@@ -24,7 +27,8 @@ content_hash: e5ce4d573679f0a0
 **Authors**: Qian Jiang, Qianqian Wang, Xin Jin, Michal Wozniak, Shaowen Yao, Wei Zhou
 **Code**: [GitHub](https://github.com/QianqianWang1325/MFmamba)  
 **Area**: Image Restoration
-**Keywords**: Remote sensing imagery, panchromatic image, super-resolution, spectral restoration, Mamba, state-space model, UNet++
+**Keywords**: Remote sensing imagery, panchromatic image, super-resolution, spectral restoration, Mamba, state-space model, UNet++  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/mfmamba_a_multi-function_network_for_panchromatic_image_resolution_restoration_b/](https://en.papernotes.org/AAAI2026/image_restoration/mfmamba_a_multi-function_network_for_panchromatic_image_resolution_restoration_b/)  
 
 ## TL;DR
 

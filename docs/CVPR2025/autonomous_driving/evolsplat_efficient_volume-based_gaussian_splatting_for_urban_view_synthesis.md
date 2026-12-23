@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a074f9a6e9fcba8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVolSplat: Efficient Volume-based Gaussian Splatting for Urban View Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20168](https://arxiv.org/abs/2503.20168)  
 **Code**: [https://xdimlab.github.io/EVolSplat/](https://xdimlab.github.io/EVolSplat/)  
 **Area**: Autonomous Driving / Novel View Synthesis  
-**Keywords**: 3D Gaussian Splatting, Urban Scenes, Feed-forward Reconstruction, Sparse 3D Convolution, Real-time Rendering
+**Keywords**: 3D Gaussian Splatting, Urban Scenes, Feed-forward Reconstruction, Sparse 3D Convolution, Real-time Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/](https://en.papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/)  
 
 ## TL;DR
 

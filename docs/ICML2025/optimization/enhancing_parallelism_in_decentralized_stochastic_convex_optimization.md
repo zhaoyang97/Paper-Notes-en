@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79480d177dce1c7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/enhancing_parallelism_in_decentralized_stochastic_convex_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/enhancing_parallelism_in_decentralized_stochastic_convex_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Parallelism in Decentralized Stochastic Convex Optimization
 
 **Conference**: ICML2025  
 **arXiv**: [2506.00961](https://arxiv.org/abs/2506.00961)  
 **Code**: None  
 **Area**: Decentralized Optimization / Distributed Learning  
-**Keywords**: Decentralized SGD, Stochastic Convex Optimization, Upper Bound of Parallelism, Gossip Communication, Anytime SGD
+**Keywords**: Decentralized SGD, Stochastic Convex Optimization, Upper Bound of Parallelism, Gossip Communication, Anytime SGD  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/enhancing_parallelism_in_decentralized_stochastic_convex_optimization/](https://en.papernotes.org/ICML2025/optimization/enhancing_parallelism_in_decentralized_stochastic_convex_optimization/)  
 
 ## TL;DR
 

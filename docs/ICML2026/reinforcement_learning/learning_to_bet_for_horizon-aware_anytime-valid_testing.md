@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: de7f52e822048e2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Bet for Horizon-Aware Anytime-Valid Testing
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: de7f52e822048e2a
 **Code**: https://github.com/egetaga/learning-to-bet (Available)  
 **Area**: Sequential Hypothesis Testing / Anytime-Valid Inference / Finite-Horizon Optimal Control  
 **Keywords**: Testing martingales, Kelly betting, Confidence sequences, Phase portrait, DQN, Finite-horizon decision-making  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/)  
 
 ## TL;DR
 This paper reformulates the design of anytime-valid sequential tests under a strict observation limit $N$ as a finite-horizon optimal control problem with state space $(t,\log W_t)$. It theoretically proves a three-zone "phase portrait"—optimal Kelly betting in the "on-schedule" middle band, aggressive betting when falling behind, and conservative betting when ahead. A unified DQN agent, trained on various synthetic Beta distributions, automatically learns state-dependent strategies consistent with this phase portrait, achieving higher rejection rates within the deadline and narrower confidence sequences on both synthetic and real data while maintaining anytime-validity via Ville’s inequality.

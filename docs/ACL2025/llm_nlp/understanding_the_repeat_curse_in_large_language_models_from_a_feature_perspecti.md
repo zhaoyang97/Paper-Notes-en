@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 607e241ff760a197
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Repeat Curse in Large Language Models from a Feature Perspective
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.14218](https://arxiv.org/abs/2504.14218)  
 **Code**: [https://github.com/kaustpradalab/repeat-curse-llm](https://github.com/kaustpradalab/repeat-curse-llm)  
 **Area**: LLM NLP  
-**Keywords**: Repetitive generation, Sparse Autoencoder, Mechanistic Interpretability, Feature Steering, Detoxification
+**Keywords**: Repetitive generation, Sparse Autoencoder, Mechanistic Interpretability, Feature Steering, Detoxification  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/](https://en.papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/)  
 
 ## TL;DR
 Investigates the repeat curse in LLMs from the perspective of mechanistic interpretability. Specifically, Sparse Autoencoders (SAEs) are used to extract monosemantic features to locate "repeat features" in the middle and final layers. Activating these features induces repetition, whereas turning them off mitigates repetition without compromising model performance.

@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 97f8174c29ccc245
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UP-MOPD: Update Projection in Multi-Teacher On-Policy Distillation
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 97f8174c29ccc245
 **OpenReview**: [https://openreview.net/forum?id=LZxfSX1Oqu](https://openreview.net/forum?id=LZxfSX1Oqu)  
 **Code**: [https://anonymous.4open.science/r/UP-MOPD/](https://anonymous.4open.science/r/UP-MOPD/)  
 **Area**: Model Compression  
-**Keywords**: On-Policy Distillation, Multi-Teacher Distillation, Update Projection, Optimizer Interference, Capability Consolidation
+**Keywords**: On-Policy Distillation, Multi-Teacher Distillation, Update Projection, Optimizer Interference, Capability Consolidation  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/](https://en.papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/)  
 
 ## TL;DR
 To resolve the mismatch in multi-teacher on-policy distillation (M-OPD) where AdamW's momentum, adaptive scaling, and weight decay turn conflict-free gradients into harmful parameter updates, UP-MOPD minimally projects violating candidate displacements before commit, achieving top aggregate scores in both medical-general (60.03) and public math-code-instruction (32.67) consolidation.

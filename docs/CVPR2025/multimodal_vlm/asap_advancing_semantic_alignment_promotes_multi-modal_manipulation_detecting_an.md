@@ -9,11 +9,16 @@ tags:
 date: 2026-05-08
 content_hash: 8d3d31dbaf5a905f
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASAP: Advancing Semantic Alignment for Multi-Modal Manipulation Detection
 
 **Conference**: CVPR 2025  
 **Institution**: Hefei University of Technology  
 **Keywords**: Multimodal Manipulation Detection, Semantic Alignment, LLM-Assisted, Cross-Attention  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/](https://en.papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_detecting_an/)  
 
 ## TL;DR
 

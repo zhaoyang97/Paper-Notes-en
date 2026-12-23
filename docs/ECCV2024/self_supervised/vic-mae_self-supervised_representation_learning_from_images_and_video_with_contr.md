@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 23f729c4dd8bda25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViC-MAE: Self-Supervised Representation Learning from Images and Video with Contrastive Masked Autoencoders
 
 **Conference**: ECCV 2024  
 **arXiv**: [2303.12001](https://arxiv.org/abs/2303.12001)  
 **Code**: [https://github.com/jeffhernandez1995/ViC-MAE](https://github.com/jeffhernandez1995/ViC-MAE)  
 **Area**: Self-Supervised Learning / Video-Image Representation Learning  
-**Keywords**: Self-supervised Learning, Masked Autoencoder, Contrastive Learning, Video Representation, Vision Transformer
+**Keywords**: Self-supervised Learning, Masked Autoencoder, Contrastive Learning, Video Representation, Vision Transformer  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/](https://en.papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/)  
 
 ## TL;DR
 

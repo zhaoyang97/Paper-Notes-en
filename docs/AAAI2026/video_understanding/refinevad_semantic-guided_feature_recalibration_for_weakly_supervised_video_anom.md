@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8756e2103b510e37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/refinevad_semantic-guided_feature_recalibration_for_weakly_supervised_video_anom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/refinevad_semantic-guided_feature_recalibration_for_weakly_supervised_video_anom/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefineVAD: Semantic-Guided Feature Recalibration for Weakly Supervised Video Anomaly Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13204](https://arxiv.org/abs/2511.13204)  
 **Code**: [GitHub](https://github.com/VisualScienceLab-KHU/RefineVAD)  
 **Area**: LLM Evaluation
-**Keywords**: Weakly supervised video anomaly detection, multiple instance learning, semantic guidance, temporal modeling, category prototypes
+**Keywords**: Weakly supervised video anomaly detection, multiple instance learning, semantic guidance, temporal modeling, category prototypes  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/refinevad_semantic-guided_feature_recalibration_for_weakly_supervised_video_anom/](https://en.papernotes.org/AAAI2026/video_understanding/refinevad_semantic-guided_feature_recalibration_for_weakly_supervised_video_anom/)  
 
 ## TL;DR
 

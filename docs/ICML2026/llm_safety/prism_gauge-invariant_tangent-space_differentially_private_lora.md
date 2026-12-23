@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ae9d2a8e76a8671
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA
 
 **Conference**: ICML2026 Oral  
 **arXiv**: [2606.00944](https://arxiv.org/abs/2606.00944)  
 **Code**: https://github.com/osu-srml/PRISM-DP-LoRA  
 **Area**: Safety  
-**Keywords**: Differential Privacy, LoRA, gauge invariance, tangent space, DP-SGD
+**Keywords**: Differential Privacy, LoRA, gauge invariance, tangent space, DP-SGD  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/](https://en.papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/)  
 
 ## TL;DR
 PRISM shifts DP-SGD from the LoRA factor space $(A,B)$ to the tangent space of the rank-$r$ manifold to perform clipping, noise addition, and retraction. This yields a DP-LoRA mechanism that is gauge-invariant, lacks bilinear second-order noise, and possesses a closed-form intrinsic noise energy of $\sigma C/b\cdot\sqrt{r(m+n-r)}$.

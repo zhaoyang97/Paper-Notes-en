@@ -13,13 +13,17 @@ tags:
   - "stateful environments"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.05661](https://arxiv.org/abs/2606.05661)  
 **Code**: [https://www.continual-learning-bench.com](https://www.continual-learning-bench.com)  
 **Area**: LLM Evaluation  
-**Keywords**: continual learning, LLM agents, benchmark evaluation, gain metric, stateful environments
+**Keywords**: continual learning, LLM agents, benchmark evaluation, gain metric, stateful environments  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/)  
 
 ## TL;DR
 CL-Bench introduces the first expert-validated continual learning benchmark across six diverse real-world domains, employing an explicit stateful-versus-stateless gain metric to rigorously isolate genuine online experience accumulation from static base model capabilities.

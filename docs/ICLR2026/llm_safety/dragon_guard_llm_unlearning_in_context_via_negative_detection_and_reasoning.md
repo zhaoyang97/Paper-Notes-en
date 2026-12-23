@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7bc95184f7954b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vQLUAkl5SG](https://openreview.net/forum?id=vQLUAkl5SG)  
 **Code**: TBD  
 **Area**: LLM Safety / Unlearning  
-**Keywords**: LLM Unlearning, In-context Intervention, Chain-of-Thought, Black-box safety, Continual unlearning
+**Keywords**: LLM Unlearning, In-context Intervention, Chain-of-Thought, Black-box safety, Continual unlearning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/](https://en.papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
 
 ## TL;DR
 DRAGON shifts LLM unlearning from "weight modification" to "context modification": it first utilizes a dual-layer detection module, independent of retain data, to determine if an input falls within the unlearning scope. Upon a match, a fine-tuned CoT guider model dynamically generates reasoning instructions, which are prepended to the prompt along with retrieved safety policies. This achieves "on-demand shielding" of target knowledge without fine-tuning the base model, while supporting black-box models and continual unlearning requests.

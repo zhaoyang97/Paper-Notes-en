@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0640c4667997bd08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCDM: Diffusion-Conditioned-Diffusion Model for Scene Text Image Super-Resolution
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/shreygithub/DCDM](https://github.com/shreygithub/DCDM) (Code not yet released)  
 **Area**: Diffusion Models / Text Image Super-Resolution  
-**Keywords**: Scene Text Super-Resolution, Diffusion Models, Character-Level Text Embeddings, CLIP Alignment, Conditional Generation
+**Keywords**: Scene Text Super-Resolution, Diffusion Models, Character-Level Text Embeddings, CLIP Alignment, Conditional Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/](https://en.papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/)  
 
 ## TL;DR
 

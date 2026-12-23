@@ -13,13 +13,17 @@ tags:
   - "Real-Time Inference"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Streaming Video in the Wild
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.08615](https://arxiv.org/abs/2606.08615)  
 **Code**: [https://github.com/yaodingyu/StreamingHarness](https://github.com/yaodingyu/StreamingHarness)  
 **Area**: Video Understanding  
-**Keywords**: Streaming Video Understanding, Vision-Language Models, Proactive Interaction, Long-Horizon Memory, Real-Time Inference
+**Keywords**: Streaming Video Understanding, Vision-Language Models, Proactive Interaction, Long-Horizon Memory, Real-Time Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/](https://en.papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/)  
 
 ## TL;DR
 This paper introduces an end-to-end stack—Streaming-Train-248K dataset with asymmetric control loss, the StreamingHarness inference framework supporting 12-hour context with sub-second latency, and the Streaming-Eval benchmark—establishing state-of-the-art performance across in-the-wild streaming video tasks.

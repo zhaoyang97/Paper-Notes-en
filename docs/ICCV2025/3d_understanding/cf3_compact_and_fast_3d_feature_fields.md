@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03e4a0080d999b57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # CF³: Compact and Fast 3D Feature Fields
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.05254](https://arxiv.org/abs/2508.05254)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Feature Field, Sparsification, Feature Compression, Open-Vocabulary Segmentation
+**Keywords**: 3D Gaussian Splatting, Feature Field, Sparsification, Feature Compression, Open-Vocabulary Segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/](https://en.papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/)  
 
 ## TL;DR
 

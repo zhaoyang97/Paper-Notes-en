@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d4f041a1476cbd3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGG-T3: Offline Feed-Forward 3D Reconstruction at Scale
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d4f041a1476cbd3c
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Reconstruction, Test-Time Training, Linear Complexity, KV Compression, Visual Localization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/](https://en.papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/)  
 
 ## TL;DR
 

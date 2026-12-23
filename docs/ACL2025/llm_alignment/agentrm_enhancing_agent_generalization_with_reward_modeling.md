@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c6b3616f87762d3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/agentrm_enhancing_agent_generalization_with_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/agentrm_enhancing_agent_generalization_with_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentRM: Enhancing Agent Generalization with Reward Modeling
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: c6b3616f87762d3a
 **Code**: -  
 **Area**: LLM Alignment  
 **Keywords**: agent, reward model, generalization, test-time search, MCTS, Best-of-N  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/agentrm_enhancing_agent_generalization_with_reward_modeling/](https://en.papernotes.org/ACL2025/llm_alignment/agentrm_enhancing_agent_generalization_with_reward_modeling/)  
 
 ## TL;DR
 

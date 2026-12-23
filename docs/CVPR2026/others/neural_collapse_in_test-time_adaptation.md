@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b2ec9d2e723f9a07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Collapse in Test-Time Adaptation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10421](https://arxiv.org/abs/2512.10421)  
 **Code**: [https://github.com/Cevaaa/NCTTA](https://github.com/Cevaaa/NCTTA)  
 **Area**: Others  
-**Keywords**: Neural Collapse, Test-Time Adaptation, Out-of-Distribution Robustness, Feature-Classifier Alignment, Mixed Objective
+**Keywords**: Neural Collapse, Test-Time Adaptation, Out-of-Distribution Robustness, Feature-Classifier Alignment, Mixed Objective  
+**Web**: [https://en.papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/](https://en.papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/)  
 
 ## TL;DR
 The authors extend Neural Collapse (NC) theory from the class level to the sample level, discovering the NC3+ phenomenon (alignment between sample feature embeddings and corresponding classifier weights). Based on this, they reveal that performance degradation under distribution shift is fundamentally caused by sample-level feature-classifier misalignment. They propose the NCTTA method, which uses a mixed objective of geometric proximity and prediction confidence to guide feature realignment, achieving a 14.52% improvement over Tent on ImageNet-C.

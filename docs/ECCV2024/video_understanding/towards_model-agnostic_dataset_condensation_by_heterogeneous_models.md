@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffa950de45e759ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Model-Agnostic Dataset Condensation by Heterogeneous Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.14538](https://arxiv.org/abs/2409.14538)  
 **Code**: [Available](https://github.com/KHU-AGI/HMDC)  
 **Area**: Video Understanding  
-**Keywords**: Dataset Condensation, Model-Agnostic, Heterogeneous Models, Gradient Balancing, Knowledge Distillation
+**Keywords**: Dataset Condensation, Model-Agnostic, Heterogeneous Models, Gradient Balancing, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/](https://en.papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/)  
 
 ## TL;DR
 

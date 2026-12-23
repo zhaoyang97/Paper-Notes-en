@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 68e14f746b2457a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/how_far_are_llms_from_professional_poker_players_revisiting_game-theoretic_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/how_far_are_llms_from_professional_poker_players_revisiting_game-theoretic_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far Are LLMs from Professional Poker Players? Revisiting Game-Theoretic Reasoning with Agentic Tool Use
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 68e14f746b2457a7
 **Code**: TBD  
 **Area**: LLM/NLP  
 **Keywords**: LLM poker, game-theoretic reasoning, tool-augmented LLM, CFR solver, incomplete information game  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/how_far_are_llms_from_professional_poker_players_revisiting_game-theoretic_reaso/](https://en.papernotes.org/ICLR2026/llm_nlp/how_far_are_llms_from_professional_poker_players_revisiting_game-theoretic_reaso/)  
 
 ## TL;DR
 This paper systematically analyzes three major reasoning flaws of LLMs in poker (Heuristic Reasoning, Factual Misunderstanding, and the Knowing-Doing Gap) and proposes ToolPoker—the first tool-integrated LLM reasoning system for incomplete information games. By integrating an external CFR solver to provide game-theoretic optimal (GTO) guidance, the framework enables a 7B model to approach Nash equilibrium in Limit Hold'em.

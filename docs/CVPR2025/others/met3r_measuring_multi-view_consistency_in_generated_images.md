@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb15b48d356739e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/met3r_measuring_multi-view_consistency_in_generated_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/met3r_measuring_multi-view_consistency_in_generated_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEt3R: Measuring Multi-View Consistency in Generated Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.06336](https://arxiv.org/abs/2501.06336)  
 **Code**: [https://geometric-rl.mpi-inf.mpg.de/met3r/](https://geometric-rl.mpi-inf.mpg.de/met3r/)  
 **Area**: Others  
-**Keywords**: Multi-view consistency, evaluation metric, diffusion models, DUSt3R, feature similarity
+**Keywords**: Multi-view consistency, evaluation metric, diffusion models, DUSt3R, feature similarity  
+**Web**: [https://en.papernotes.org/CVPR2025/others/met3r_measuring_multi-view_consistency_in_generated_images/](https://en.papernotes.org/CVPR2025/others/met3r_measuring_multi-view_consistency_in_generated_images/)  
 
 ## TL;DR
 This paper proposes MEt3R, a multi-view consistency evaluation metric based on DUSt3R reconstruction and DINO feature comparison. It measures the 3D consistency of generated images without requiring camera poses, and open-sources MV-LDM, a multi-view latent diffusion model.

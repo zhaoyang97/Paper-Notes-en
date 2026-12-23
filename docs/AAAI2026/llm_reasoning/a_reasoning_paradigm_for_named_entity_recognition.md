@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c17fa303cff51fee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Reasoning Paradigm for Named Entity Recognition
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11978](https://arxiv.org/abs/2511.11978)  
 **Code**: [https://github.com/HuiResearch/ReasoningIE](https://github.com/HuiResearch/ReasoningIE)  
 **Area**: LLM Reasoning
-**Keywords**: NER, Chain-of-Thought, Reasoning Paradigm, GRPO Reinforcement Learning, Zero-Shot Generalization
+**Keywords**: NER, Chain-of-Thought, Reasoning Paradigm, GRPO Reinforcement Learning, Zero-Shot Generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/](https://en.papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/)  
 
 ## TL;DR
 This paper proposes ReasoningNER, which reframes named entity recognition from "implicit pattern matching" to an "explicit reasoning" paradigm. Through a three-stage pipeline (CoT data construction → CoT fine-tuning → GRPO reinforcement enhancement), the model first reasons and then extracts entities. Under zero-shot settings, ReasoningNER surpasses GPT-4 by 12.3 F1 points, and the 8B model achieves an average F1 of 72.4 on CrossNER.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5830b201c2a805ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Encoder Barrier for Seamless Video-Language Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.18422](https://arxiv.org/abs/2503.18422)  
 **Code**: None  
 **Area**: Video Understanding / Video Large Language Models
-**Keywords**: encoder-free, Video-LLM, token merging, video guidance, hybrid resolution
+**Keywords**: encoder-free, Video-LLM, token merging, video guidance, hybrid resolution  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/](https://en.papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/)  
 
 ## TL;DR
 

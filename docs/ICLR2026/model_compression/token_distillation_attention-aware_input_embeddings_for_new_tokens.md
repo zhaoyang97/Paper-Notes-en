@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97ed30bbd287cf2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Distillation: Attention-Aware Input Embeddings for New Tokens
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.20133](https://arxiv.org/abs/2505.20133)  
 **Code**: [https://github.com/konstantinjdobler/token-distillation](https://github.com/konstantinjdobler/token-distillation)  
 **Area**: Model Compression  
-**Keywords**: Vocabulary Expansion, Token Embedding Initialization, Knowledge Distillation, Domain Adaptation, Language Adaptation
+**Keywords**: Vocabulary Expansion, Token Embedding Initialization, Knowledge Distillation, Domain Adaptation, Language Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/](https://en.papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/)  
 
 ## TL;DR
 

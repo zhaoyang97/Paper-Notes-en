@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5372b6282e78663
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpaCE-10: A Comprehensive Benchmark for Multimodal Large Language Models in Compositional Spatial Intelligence
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Df7UjwEgIle](https://openreview.net/forum?id=Df7UjwEgIle)  
 **Code**: https://github.com/VisionXLab/SpaCE-10  
 **Area**: Multimodal VLM  
-**Keywords**: Compositional Spatial Intelligence, Multimodal Large Language Model Evaluation, Spatial Reasoning, 3D Scene Understanding, Multi-view Fusion
+**Keywords**: Compositional Spatial Intelligence, Multimodal Large Language Model Evaluation, Spatial Reasoning, 3D Scene Understanding, Multi-view Fusion  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/](https://en.papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/)  
 
 ## TL;DR
 SpaCE-10 constructs a benchmark for compositional spatial intelligence in MLLMs by decomposing spatial capabilities in real indoor scenes into 10 atomic capabilities, which are then recomposed into 8 categories of QA tasks. Utilizing 811 real-world scenes and 5k+ high-quality QA pairs, it reveals significant weaknesses in current models regarding multi-view integration, counting, inverse reasoning, and situational perspective understanding.

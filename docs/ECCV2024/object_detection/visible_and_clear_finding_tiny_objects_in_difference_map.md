@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c371779cbbba433f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visible and Clear: Finding Tiny Objects in Difference Map
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.11276](https://arxiv.org/abs/2405.11276)  
 **Code**: [https://github.com/Hiyuur/SR-TOD](https://github.com/Hiyuur/SR-TOD)  
 **Area**: Object Detection  
-**Keywords**: Tiny Object Detection, Self-Reconstruction, Difference Map, Feature Enhancement, Anti-UAV
+**Keywords**: Tiny Object Detection, Self-Reconstruction, Difference Map, Feature Enhancement, Anti-UAV  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/](https://en.papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/)  
 
 ## TL;DR
 

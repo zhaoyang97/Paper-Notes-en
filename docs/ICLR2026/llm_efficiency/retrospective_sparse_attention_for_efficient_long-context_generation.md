@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f47f6a50b0f4a5a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/retrospective_sparse_attention_for_efficient_long-context_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/retrospective_sparse_attention_for_efficient_long-context_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrospective Sparse Attention for Efficient Long-Context Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ql0G1Zsobn](https://openreview.net/forum?id=Ql0G1Zsobn)  
 **Code**: https://github.com/csh3695/RetroAttention  
 **Area**: LLM Efficiency  
-**Keywords**: KV Cache Compression, Sparse Attention, Long-Context Generation, Attention Error Accumulation, Memory-Constrained Inference
+**Keywords**: KV Cache Compression, Sparse Attention, Long-Context Generation, Attention Error Accumulation, Memory-Constrained Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/retrospective_sparse_attention_for_efficient_long-context_generation/](https://en.papernotes.org/ICLR2026/llm_efficiency/retrospective_sparse_attention_for_efficient_long-context_generation/)  
 
 ## TL;DR
 This paper proposes RetroAttention, a "retrospective" sparse attention mechanism. When new KV pairs are loaded during subsequent decoding steps, it retroactively corrects the already computed attention outputs of past queries. This allows historical queries to access more KV pairs without increasing the KV budget, mitigating error accumulation during long generation. Compared to the SOTA method Quest, it improves accuracy by up to 21.9% and expands effective KV exposure by up to 1.6×.

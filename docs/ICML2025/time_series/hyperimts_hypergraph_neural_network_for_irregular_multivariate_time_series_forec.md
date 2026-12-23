@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 886514b07553ba72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperIMTS: Hypergraph Neural Network for Irregular Multivariate Time Series Forecasting
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.17431](https://arxiv.org/abs/2505.17431)  
 **Code**: [https://github.com/qianlima-lab/PyOmniTS](https://github.com/qianlima-lab/PyOmniTS)  
 **Area**: Time Series Forecasting  
-**Keywords**: Irregular Multivariate Time Series, Hypergraph Neural Networks, Time-Aware Message Passing, Variable Dependency Modeling, Forecasting
+**Keywords**: Irregular Multivariate Time Series, Hypergraph Neural Networks, Time-Aware Message Passing, Variable Dependency Modeling, Forecasting  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/](https://en.papernotes.org/ICML2025/time_series/hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/)  
 
 ## TL;DR
 HyperIMTS is proposed to represent the observations and their dependencies in irregular multivariate time series (IMTS) using a hypergraph structure. By leveraging three message passing mechanisms (node-to-hyperedge, hyperedge-to-hyperedge, and hyperedge-to-node), it achieves irregularity-aware temporal and variable dependency learning. It achieves SOTA performance on 5 IMTS datasets with superior computational efficiency compared to padding methods.

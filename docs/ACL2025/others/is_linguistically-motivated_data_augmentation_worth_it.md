@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fd1c7062df5b7795
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/is_linguistically-motivated_data_augmentation_worth_it/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/is_linguistically-motivated_data_augmentation_worth_it/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Linguistically-Motivated Data Augmentation Worth It?
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03593](https://arxiv.org/abs/2506.03593)  
 **Code**: [GitHub](https://github.com/lecs-lab/is-ling-augmentation-worth-it)  
 **Area**: Others  
-**Keywords**: Data Augmentation, Linguistic Knowledge, Low-Resource Languages, Machine Translation, Morphological Analysis
+**Keywords**: Data Augmentation, Linguistic Knowledge, Low-Resource Languages, Machine Translation, Morphological Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/others/is_linguistically-motivated_data_augmentation_worth_it/](https://en.papernotes.org/ACL2025/others/is_linguistically-motivated_data_augmentation_worth_it/)  
 
 ## TL;DR
 

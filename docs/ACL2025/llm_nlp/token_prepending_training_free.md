@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e033c88de4d2163a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/token_prepending_training_free/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/token_prepending_training_free/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Prepending: A Training-Free Approach for Eliciting Better Sentence Embeddings from LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.11556](https://arxiv.org/abs/2412.11556)  
 **Code**: [https://github.com/fuyuchenIfyw/token_prepending.git](https://github.com/fuyuchenIfyw/token_prepending.git)  
 **Area**: LLM NLP / Sentence Representation Learning  
-**Keywords**: Sentence Embedding, Token Prepending, Causal Attention, training-free, LLM
+**Keywords**: Sentence Embedding, Token Prepending, Causal Attention, training-free, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/token_prepending_training_free/](https://en.papernotes.org/ACL2025/llm_nlp/token_prepending_training_free/)  
 
 ## TL;DR
 

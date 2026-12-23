@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02796b5f67145d71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learned Subspace Compression for Communication-Efficient Pipeline Parallelism
 
 **Conference**: ICML2026  
 **arXiv**: [2606.05484](https://arxiv.org/abs/2606.05484)  
 **Code**: TBD  
 **Area**: Model Compression / Distributed Training  
-**Keywords**: Pipeline Parallelism, Activation Compression, Stiefel Manifold, Learned Subspace, Vector Quantization
+**Keywords**: Pipeline Parallelism, Activation Compression, Stiefel Manifold, Learned Subspace, Vector Quantization  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/](https://en.papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/)  
 
 ## TL;DR
 To address the "inter-stage communication" bottleneck of pipeline parallelism in low-bandwidth networks, this paper proposes MAPL: allowing each pipeline stage to **learn its own orthogonal projection** on the Stiefel manifold to compress boundary activations. Combined with factorized anchor embeddings to decouple token shifts and residual vector quantization (RVQ), it achieves 4–16× communication compression on 150M–1B LLaMA models with only ~1% performance degradation compared to uncompressed baselines, significantly outperforming the fixed-subspace SSN.

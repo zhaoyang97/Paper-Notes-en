@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: dde629916e96072c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/jarvis-vla_post-training_large-scale_vision_language_models_to_play_visual_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/jarvis-vla_post-training_large-scale_vision_language_models_to_play_visual_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # JARVIS-VLA: Post-Training Large-Scale Vision Language Models to Play Visual Games
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: dde629916e96072c
 **Code**: [Open Source](https://craftjarvis.github.io/JarvisVLA)  
 **Area**: Multimodal VLM  
 **Keywords**: Vision-Language-Action Models, Post-Training, Minecraft, Imitation Learning, Decision Making, Spatial Grounding  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/jarvis-vla_post-training_large-scale_vision_language_models_to_play_visual_games/](https://en.papernotes.org/ACL2025/multimodal_vlm/jarvis-vla_post-training_large-scale_vision_language_models_to_play_visual_games/)  
 
 ## TL;DR
 

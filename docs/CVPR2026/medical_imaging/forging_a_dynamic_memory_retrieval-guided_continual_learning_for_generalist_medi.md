@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21068d903c41de09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/forging_a_dynamic_memory_retrieval-guided_continual_learning_for_generalist_medi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/forging_a_dynamic_memory_retrieval-guided_continual_learning_for_generalist_medi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Forging_a_Dynamic_Memory_Retrieval-Guided_Continual_Learning_for_Generalist_Medical_CVPR_2026_paper.html)  
 **Code**: Available (Marked "Code available" in the paper; refer to the original text for the repository address ⚠️)  
 **Area**: Medical Imaging / Continual Learning / Multi-modal VLM  
-**Keywords**: Continual Learning, Retrieval-Augmented Generation (RAG), Knowledge Distillation, Medical VLM, Catastrophic Forgetting
+**Keywords**: Continual Learning, Retrieval-Augmented Generation (RAG), Knowledge Distillation, Medical VLM, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/forging_a_dynamic_memory_retrieval-guided_continual_learning_for_generalist_medi/](https://en.papernotes.org/CVPR2026/medical_imaging/forging_a_dynamic_memory_retrieval-guided_continual_learning_for_generalist_medi/)  
 
 ## TL;DR
 PRIMED introduces Retrieval-Augmented Generation (RAG) into the continual learning of medical VLMs. It utilizes an 18-million-scale multi-modal medical retrieval library and a 3,000-item question pool as "dynamic memory." During fine-tuning, image-text pairs are retrieved in real-time as replay data. Combined with Contrastive Knowledge Distillation and Dynamic Fisher Weight constraints, it achieves SOTA across all metrics on the self-developed MGTIL benchmark.

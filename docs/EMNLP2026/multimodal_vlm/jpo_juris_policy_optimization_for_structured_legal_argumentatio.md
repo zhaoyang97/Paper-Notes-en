@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: a66f759b1d60d96d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # JPO: Juris Policy Optimization for Structured Legal Argumentation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1071/)  
 **Area**: Multimodal VLM  
-**Keywords**: Legal Judgment Prediction, Policy Optimization, Reinforcement Learning, Structured Legal Reasoning, Cross-Step Consistency
+**Keywords**: Legal Judgment Prediction, Policy Optimization, Reinforcement Learning, Structured Legal Reasoning, Cross-Step Consistency  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/)  
 
 ## TL;DR
 JPO introduces a two-stage post-training framework that first establishes a standardized four-step legal reasoning scaffold (fact extraction → statutory analysis → charge determination → sentence prediction) via structured SFT, and subsequently optimizes the policy with reinforcement learning under a composite reward balancing legal accuracy, structural completeness, and cross-step logical consistency, augmented by token-level advantage reweighting and adaptive gradient clipping.

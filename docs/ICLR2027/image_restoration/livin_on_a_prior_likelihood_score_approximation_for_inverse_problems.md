@@ -14,6 +14,9 @@ content_hash: a20075a335e5809e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Livin' on a Prior: Likelihood Score Approximation for Inverse Problems
 
 **Conference**: ICLR 2027  
@@ -21,6 +24,7 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=PojV5P2w7y](https://openreview.net/forum?id=PojV5P2w7y)  
 **Area**: Image Restoration  
 **Keywords**: Inverse Problems, Likelihood Score Approximation, Diffusion Models, Stochastic Interpolants, Image and Speech Restoration  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/](https://en.papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/)  
 
 ## TL;DR
 This paper introduces Likelihood Score Approximation (LSA), which keeps a pretrained unconditional generative prior frozen and trains an independent, lightweight likelihood-score network from either scarce real pairs or prior self-generated samples, outperforming posterior-sampling and low-data adaptation baselines across image and speech inverse problems with orders-of-magnitude fewer NFEs while enabling post-training prior swapping without retraining.

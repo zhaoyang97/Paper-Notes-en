@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4dcd93c746d4070
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PT2-LLM: Post-Training Ternarization for Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03267](https://arxiv.org/abs/2510.03267)  
 **Code**: [GitHub](https://github.com/XIANGLONGYAN/PT2-LLM)  
 **Area**: LLM/NLP  
-**Keywords**: Ternarization, Post-Training Quantization, Extreme Low-bit, LLM Compression, Column Reordering
+**Keywords**: Ternarization, Post-Training Quantization, Extreme Low-bit, LLM Compression, Column Reordering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/)  
 
 ## TL;DR
 

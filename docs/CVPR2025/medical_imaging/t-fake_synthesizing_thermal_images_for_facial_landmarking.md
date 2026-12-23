@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0da4d1a4d5fde57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/t-fake_synthesizing_thermal_images_for_facial_landmarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/t-fake_synthesizing_thermal_images_for_facial_landmarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-FAKE: Synthesizing Thermal Images for Facial Landmarking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.15127](https://arxiv.org/abs/2408.15127)  
 **Code**: [github.com/phflot/tfake](https://github.com/phflot/tfake)  
 **Area**: Medical Imaging / Facial Analysis  
-**Keywords**: Thermal Image Synthesis, Facial Landmark Detection, Synthetic Dataset, Domain Adaptation, Wasserstein Distance
+**Keywords**: Thermal Image Synthesis, Facial Landmark Detection, Synthetic Dataset, Domain Adaptation, Wasserstein Distance  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/t-fake_synthesizing_thermal_images_for_facial_landmarking/](https://en.papernotes.org/CVPR2025/medical_imaging/t-fake_synthesizing_thermal_images_for_facial_landmarking/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ff4507fb67ddb69e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # InsightEdit: Towards Better Instruction Following for Image Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17323](https://arxiv.org/abs/2411.17323)  
 **Code**: [Project Page](https://poppyxu.github.io/InsightEdit_web/)  
 **Area**: Image Generation  
-**Keywords**: image editing, instruction following, MLLM, diffusion model, two-stream bridging, AdvancedEdit dataset
+**Keywords**: image editing, instruction following, MLLM, diffusion model, two-stream bridging, AdvancedEdit dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/](https://en.papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/)  
 
 ## TL;DR
 

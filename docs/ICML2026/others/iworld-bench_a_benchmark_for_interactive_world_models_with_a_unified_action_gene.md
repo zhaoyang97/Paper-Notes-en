@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d0a5875c5c146806
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # iWorld-Bench: A Benchmark for Interactive World Models with a Unified Action Generation Framework
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03941](https://arxiv.org/abs/2605.03941)  
 **Code**: iWorld-Bench.com (Project Homepage)  
 **Area**: Interactive World Models / Benchmark / Video Generation Evaluation  
-**Keywords**: World Models, Action-controllable Video Generation, Camera Control, Memory Capacity, Cross-modal Evaluation
+**Keywords**: World Models, Action-controllable Video Generation, Camera Control, Memory Capacity, Cross-modal Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/](https://en.papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/)  
 
 ## TL;DR
 iWorld-Bench is the first unified evaluation benchmark specifically designed for "interactive world models." It proposes an Action Generation Framework capable of converting text, one-hot, and camera intrinsic/extrinsic action inputs into a unified instruction space. Based on 330K videos, 4.9K tasks and 9 metrics were refined to perform a comprehensive comparison across 14 mainstream models.

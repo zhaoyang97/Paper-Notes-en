@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 636852f699399a94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prior-based Noisy Text Data Filtering: Fast and Strong Alternative for Perplexity
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.18577](https://arxiv.org/abs/2509.18577)  
 **Code**: [GitHub](https://github.com/ybseo-ac/prior_filter)  
 **Area**: Safety  
-**Keywords**: Data Filtering, Pre-training, Perplexity, Word Frequency Prior, Data Quality
+**Keywords**: Data Filtering, Pre-training, Perplexity, Word Frequency Prior, Data Quality  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/](https://en.papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/)  
 
 ## TL;DR
 

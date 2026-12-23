@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9755055a12b2656
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Prompt Engineering: Robust Behavior Control in LLMs via Steering Target Atoms
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20322](https://arxiv.org/abs/2505.20322)  
 **Code**: [https://github.com/zjunlp/steer-target-atoms](https://github.com/zjunlp/steer-target-atoms)  
 **Area**: LLM / Interpretability / AI Safety  
-**Keywords**: Behavior Control, steering vector, SAE, Sparse Autoencoder, Safety Alignment
+**Keywords**: Behavior Control, steering vector, SAE, Sparse Autoencoder, Safety Alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/](https://en.papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/)  
 
 ## TL;DR
 This work proposes STA (Steering Target Atoms), which leverages Sparse Autoencoders (SAEs) to disentangle LLM representations into atomic knowledge components. By filtering and manipulating target atoms based on activation magnitude and frequency, STA achieves more robust and fine-grained behavior control compared to prompt engineering. It outperforms existing steering methods on both safety detoxification and reasoning control tasks.

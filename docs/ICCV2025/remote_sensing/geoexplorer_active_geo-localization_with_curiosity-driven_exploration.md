@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69c96fc94289346d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/geoexplorer_active_geo-localization_with_curiosity-driven_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/geoexplorer_active_geo-localization_with_curiosity-driven_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoExplorer: Active Geo-Localization with Curiosity-Driven Exploration
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00152](https://arxiv.org/abs/2508.00152)  
 **Code**: [Project Page](https://limirs.github.io/GeoExplorer/)  
 **Area**: Remote Sensing
-**Keywords**: Active Geo-Localization, Curiosity-Driven Exploration, Reinforcement Learning, UAV Navigation, Multi-Modal Target
+**Keywords**: Active Geo-Localization, Curiosity-Driven Exploration, Reinforcement Learning, UAV Navigation, Multi-Modal Target  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/geoexplorer_active_geo-localization_with_curiosity-driven_exploration/](https://en.papernotes.org/ICCV2025/remote_sensing/geoexplorer_active_geo-localization_with_curiosity-driven_exploration/)  
 
 ## TL;DR
 

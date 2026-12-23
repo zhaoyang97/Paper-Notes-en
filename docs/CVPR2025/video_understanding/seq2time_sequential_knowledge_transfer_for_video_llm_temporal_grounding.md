@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73b9232a21195c2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/seq2time_sequential_knowledge_transfer_for_video_llm_temporal_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/seq2time_sequential_knowledge_transfer_for_video_llm_temporal_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seq2Time: Sequential Knowledge Transfer for Video LLM Temporal Grounding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16932](https://arxiv.org/abs/2411.16932)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video Temporal Understanding, Large Language Models, Temporal Grounding, Dense Video Captioning, Knowledge Transfer
+**Keywords**: Video Temporal Understanding, Large Language Models, Temporal Grounding, Dense Video Captioning, Knowledge Transfer  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/seq2time_sequential_knowledge_transfer_for_video_llm_temporal_grounding/](https://en.papernotes.org/CVPR2025/video_understanding/seq2time_sequential_knowledge_transfer_for_video_llm_temporal_grounding/)  
 
 ## TL;DR
 

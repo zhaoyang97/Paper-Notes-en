@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 758e03a155bc563e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/no_pixel_left_behind_a_detail-preserving_architecture_for_robust_high-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/no_pixel_left_behind_a_detail-preserving_architecture_for_robust_high-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Pixel Left Behind: A Detail-Preserving Architecture for Robust High-Resolution AI-Generated Image Detection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 758e03a155bc563e
 **Code**: TBD  
 **Area**: AIGI Detection / Image Forensics / High-Resolution Vision  
 **Keywords**: AI-generated image detection, high-resolution, full-resolution patching, feature aggregation, JPEG robustness, forgery localization  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/no_pixel_left_behind_a_detail-preserving_architecture_for_robust_high-resolution/](https://en.papernotes.org/ICLR2026/aigc_detection/no_pixel_left_behind_a_detail-preserving_architecture_for_robust_high-resolution/)  
 
 ## TL;DR
 The authors propose HiDA-Net: a dual-path input architecture using "global thumbnail + full-resolution patches covering the whole image," combined with feature aggregation, token-level forgery localization, and JPEG quality factor estimation. It achieves "no pixel left behind" and significantly advances the SOTA in high-resolution AIGI detection.

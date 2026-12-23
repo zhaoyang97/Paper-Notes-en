@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a59138d2fea6fd9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/gpsformer_a_global_perception_and_local_structure_fitting-based_transformer_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/gpsformer_a_global_perception_and_local_structure_fitting-based_transformer_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPSFormer: A Global Perception and Local Structure Fitting-Based Transformer for Point Cloud Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13519](https://arxiv.org/abs/2407.13519)  
 **Code**: [https://github.com/changshuowang/GPSFormer](https://github.com/changshuowang/GPSFormer)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Understanding, Global Perception, Deformable Graph Convolution, Local Structure Fitting, Taylor Series
+**Keywords**: Point Cloud Understanding, Global Perception, Deformable Graph Convolution, Local Structure Fitting, Taylor Series  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/gpsformer_a_global_perception_and_local_structure_fitting-based_transformer_for_/](https://en.papernotes.org/ECCV2024/3d_understanding/gpsformer_a_global_perception_and_local_structure_fitting-based_transformer_for_/)  
 
 ## TL;DR
 

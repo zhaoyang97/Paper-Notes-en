@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1735d5e2d0a7d4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Prototype Conditioned Focal Region Generation for UAV-Based Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Visual_Prototype_Conditioned_Focal_Region_Generation_for_UAV-Based_Object_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/Sirius-Li/UAVGen  
 **Area**: Object Detection / UAV Vision / Diffusion Model Data Augmentation  
-**Keywords**: UAV object detection, layout-to-image, visual prototype, focal region, label refinement
+**Keywords**: UAV object detection, layout-to-image, visual prototype, focal region, label refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/](https://en.papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/)  
 
 ## TL;DR
 UAVGen uses diffusion models to synthesize annotated training data for UAV object detection. It replaces blurry small object layout conditions with high-quality reference instances via "visual prototypes," generates images only within target-dense "focal regions," and refines labels using a detector back-check. On VisDrone, it improved mAP from 24.5 to 25.9 using only 738 synthetic images.

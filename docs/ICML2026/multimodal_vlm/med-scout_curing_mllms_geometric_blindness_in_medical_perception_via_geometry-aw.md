@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0ade2de96f7f0ae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/) for clean math rendering, diagrams, and cross-venue search.
+
 # Med-Scout: Curing MLLMs' Geometric Blindness in Medical Perception via Geometry-Aware RL Post-Training
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 0ade2de96f7f0ae9
 **Code**: https://github.com/HKUSTGZ-ML4Health-Lab/Med-Scout  
 **Area**: Medical Imaging  
 **Keywords**: Medical MLLM, GRPO, Geometry-Aware, Proxy Tasks, Dense Reward  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/](https://en.papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/)  
 
 ## TL;DR
 Med-Scout defines the systematic failure of medical MLLMs to adhere to image geometric constraints during lesion localization as "geometric blindness." It utilizes three geometric proxy tasks (Hierarchical Scale Localization / Topological Jigsaw / Anomaly Consistency) that do not require expert annotation, combined with Dense Geometric Rewards (DGR) under the GRPO framework for post-training. The authors also release Med-Scout-Bench for quantifying geometric blindness, demonstrating consistent improvements across four backbones and eight medical benchmarks, with open-source models even surpassing GPT-5 / Gemini-3-Flash.

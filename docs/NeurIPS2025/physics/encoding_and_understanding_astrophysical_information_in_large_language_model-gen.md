@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa455fb1a526a137
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Encoding and Understanding Astrophysical Information in Large Language Model-Generated Summaries
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.14685](https://arxiv.org/abs/2511.14685)  
 **Code**: None  
 **Area**: Physics / LLM Scientific Reasoning
-**Keywords**: LLM embeddings, astrophysics, sparse autoencoders, X-ray astronomy, physical encoding
+**Keywords**: LLM embeddings, astrophysics, sparse autoencoders, X-ray astronomy, physical encoding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/](https://en.papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/)  
 
 ## TL;DR
 This work investigates whether LLM embeddings encode physically meaningful quantities derived from X-ray astronomical observations—specifically hardness ratios, power-law indices, and variability indices. Results show that structured prompt design improves clustering purity of physical attributes by 5.9%–57.5%, and sparse autoencoders reveal that LLMs infer physical parameters not explicitly stated by recognizing object types.

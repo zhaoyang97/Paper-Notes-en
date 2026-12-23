@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1dc2dfa07ead0fe8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/learnability-guided_diffusion_for_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/learnability-guided_diffusion_for_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnability-Guided Diffusion for Dataset Distillation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.00519](https://arxiv.org/abs/2604.00519)  
 **Code**: [https://jachansantiago.github.io/learnability-guided-distillation/](https://jachansantiago.github.io/learnability-guided-distillation/)  
 **Area**: Image Generation / Dataset Distillation  
-**Keywords**: Dataset Distillation, Learnability Guidance, Diffusion Models, Incremental Synthesis, Redundancy Analysis
+**Keywords**: Dataset Distillation, Learnability Guidance, Diffusion Models, Incremental Synthesis, Redundancy Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/learnability-guided_diffusion_for_dataset_distillation/](https://en.papernotes.org/CVPR2026/image_generation/learnability-guided_diffusion_for_dataset_distillation/)  
 
 ## TL;DR
 

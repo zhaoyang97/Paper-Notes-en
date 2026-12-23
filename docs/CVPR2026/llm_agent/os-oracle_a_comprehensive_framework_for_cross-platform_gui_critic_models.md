@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40bfeccb5516d903
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/os-oracle_a_comprehensive_framework_for_cross-platform_gui_critic_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/os-oracle_a_comprehensive_framework_for_cross-platform_gui_critic_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OS-Oracle: A Comprehensive Framework for Cross-Platform GUI Critic Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_OS-Oracle_A_Comprehensive_Framework_for_Cross-Platform_GUI_Critic_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/numbmelon/OS-Oracle  
 **Area**: Agent  
-**Keywords**: GUI Agent, Critic Model, Hard Negative Synthesis, GRPO, Cross-platform Benchmark
+**Keywords**: GUI Agent, Critic Model, Hard Negative Synthesis, GRPO, Cross-platform Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/os-oracle_a_comprehensive_framework_for_cross-platform_gui_critic_models/](https://en.papernotes.org/CVPR2026/llm_agent/os-oracle_a_comprehensive_framework_for_cross-platform_gui_critic_models/)  
 
 ## TL;DR
 Addressing the lack of reliable step-by-step error detectors for "screen-based" GUI agents, OS-Oracle introduces a data pipeline that automatically synthesizes four types of typical error actions from positive trajectories. This generates 310,000 critic samples used to train a 7B critic model through two-stage SFT and Consistency-Preserving GRPO (CP-GRPO). The work also provides OS-Critic Bench, the first human-annotated critic benchmark covering Mobile, Web, and Desktop platforms. The model achieves SOTA among open-source models and demonstratedly improves the success rate of the UI-TARS agent.

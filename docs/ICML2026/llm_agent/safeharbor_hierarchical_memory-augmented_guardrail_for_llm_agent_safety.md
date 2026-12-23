@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0144603452307ba8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeHarbor: Defining Precise Decision Boundaries via Hierarchical Memory-Augmented Guardrail for LLM Agent Safety
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05704](https://arxiv.org/abs/2605.05704)  
 **Code**: [ljj-cyber/SafeHarbor](https://github.com/ljj-cyber/SafeHarbor)  
 **Area**: AI Safety / LLM Agent  
-**Keywords**: Guardrail, Agent Safety, Hierarchical Memory, Contrastive Learning, Over-Refusal
+**Keywords**: Guardrail, Agent Safety, Hierarchical Memory, Contrastive Learning, Over-Refusal  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/](https://en.papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/)  
 
 ## TL;DR
 SafeHarbor upgrades LLM Agent safety defense from "static coarse-grained classifiers" to a "dynamic hierarchical memory tree + dual-score gating." Through adversarial rule generation and entropy-based self-evolution, it enables GPT-4o to maintain a 93%+ refusal rate while increasing the success rate of benign tool calls to 63.6%, significantly alleviating the over-refusal problem.

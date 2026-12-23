@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9dda0862ee277e5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flexible Concept Bottleneck Model
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06678](https://arxiv.org/abs/2511.06678)  
 **Code**: [https://github.com/deepopo/FCBM](https://github.com/deepopo/FCBM)  
 **Area**: Interpretability
-**Keywords**: Concept Bottleneck Model, Interpretability, Hypernetwork, Sparse Activation, VLM
+**Keywords**: Concept Bottleneck Model, Interpretability, Hypernetwork, Sparse Activation, VLM  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/](https://en.papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/)  
 
 ## TL;DR
 This paper proposes the Flexible Concept Bottleneck Model (FCBM), which introduces a hypernetwork to dynamically generate concept weights and a sparsemax module with a learnable temperature parameter, enabling dynamic adaptation of the concept pool—including complete replacement. FCBM achieves accuracy comparable to state-of-the-art baselines with a similar number of effective concepts across five public datasets, and requires only a single epoch of fine-tuning to adapt to an entirely new concept set.

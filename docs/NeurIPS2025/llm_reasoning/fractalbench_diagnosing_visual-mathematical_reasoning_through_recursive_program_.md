@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4f98dad2c01b904
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FractalBench: Diagnosing Visual-Mathematical Reasoning Through Recursive Program Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.06522](https://arxiv.org/abs/2511.06522)  
 **Code**: [https://github.com/NaiveNeuron/FractalBench](https://github.com/NaiveNeuron/FractalBench)  
 **Area**: Code Intelligence
-**Keywords**: Fractals, Visual-Mathematical Reasoning, Program Synthesis, MLLM Evaluation, Recursive Abstraction
+**Keywords**: Fractals, Visual-Mathematical Reasoning, Program Synthesis, MLLM Evaluation, Recursive Abstraction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/)  
 
 ## TL;DR
 This paper introduces FractalBench, a benchmark for diagnosing visual-mathematical reasoning in MLLMs via fractal image program synthesis. Comprising 12 classical fractals, 610 test images, and evaluations across 4 MLLMs, it reveals that while 76% of generated code is executable, only 4% is visually correct, exposing fundamental deficiencies in recursive abstraction capabilities.

@@ -13,6 +13,9 @@ tags:
   - "Elastic-Net Regularization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steer2Edit: From Activation Steering to Component-Level Editing
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2602.09870](https://arxiv.org/abs/2602.09870)  
 **Code**: [https://github.com/Trustworthy-ML-Lab/Steer2Edit](https://github.com/Trustworthy-ML-Lab/Steer2Edit)  
 **Area**: LLM (Other)  
-**Keywords**: Activation Steering, Weight Editing, LLM Behavioral Control, Rank-1 Updates, Elastic-Net Regularization
+**Keywords**: Activation Steering, Weight Editing, LLM Behavioral Control, Rank-1 Updates, Elastic-Net Regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/](https://en.papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/)  
 
 ## TL;DR
 Steer2Edit introduces a theoretically grounded, training-free framework with closed-form solutions that converts activation steering vectors into component-level rank-1 parameter edits on attention heads and MLP neurons, yielding superior attribute-utility trade-offs across safety alignment, truthfulness promotion, and reasoning efficiency control.

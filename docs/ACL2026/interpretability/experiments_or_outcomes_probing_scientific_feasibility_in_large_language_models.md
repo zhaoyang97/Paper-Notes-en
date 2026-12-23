@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85be623a944ca4fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/experiments_or_outcomes_probing_scientific_feasibility_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/experiments_or_outcomes_probing_scientific_feasibility_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Experiments or Outcomes? Probing Scientific Feasibility in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18786](https://arxiv.org/abs/2604.18786)  
 **Code**: [https://github.com/mohammadi-ali/scify](https://github.com/mohammadi-ali/scify)  
 **Area**: Interpretability  
-**Keywords**: Scientific feasibility assessment, controlled knowledge framework, evidence robustness, experiments vs. outcomes, LLM reasoning
+**Keywords**: Scientific feasibility assessment, controlled knowledge framework, evidence robustness, experiments vs. outcomes, LLM reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/experiments_or_outcomes_probing_scientific_feasibility_in_large_language_models/](https://en.papernotes.org/ACL2026/interpretability/experiments_or_outcomes_probing_scientific_feasibility_in_large_language_models/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c29c362b87e025dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/) for clean math rendering, diagrams, and cross-venue search.
+
 # TusoAI: Agentic Optimization for Scientific Methods
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0M6BfcAVMW](https://openreview.net/forum?id=0M6BfcAVMW)  
 **Code**: https://github.com/Alistair-Turcan/TusoAI  
 **Area**: Agent / Scientific Discovery / AutoML  
-**Keywords**: Scientific Method Optimization, LLM Agent, Knowledge Tree, Bayesian Sampling, Single-cell Analysis
+**Keywords**: Scientific Method Optimization, LLM Agent, Knowledge Tree, Bayesian Sampling, Single-cell Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/](https://en.papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/)  
 
 ## TL;DR
 TusoAI is an agent specifically designed for "scientific computing method development." Given a task description, data, and an evaluation function $h(\cdot)$, it organizes domain knowledge into a knowledge tree and utilizes hierarchical planning with Bayesian updates combined with diagnostic fine-grained optimization to iteratively improve solutions within a candidate pool. TusoAI consistently outperforms expert methods, MLE agents, and general scientific agents across 11 scientific tasks. Furthermore, it improved SOTA methods on two genetics challenges and discovered new biological insights missed by previous methods.

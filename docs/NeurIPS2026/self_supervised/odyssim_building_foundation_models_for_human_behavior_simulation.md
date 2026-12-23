@@ -15,6 +15,9 @@ date: 2026-10-31
 content_hash: 1316edcd9feb5f7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OdysSim: Building Foundation Models for Human Behavior Simulation
 
 **Conference**: NeurIPS 2026  
@@ -24,6 +27,7 @@ content_hash: 1316edcd9feb5f7b
 **Code**: [https://github.com/cmu-lti/odyssim](https://github.com/cmu-lti/odyssim)  
 **Area**: Self-Supervised Learning  
 **Keywords**: Behavior Foundation Models, Human Behavior Simulation, Midtraining, Reinforcement Learning, Reward Hacking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/](https://en.papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/)  
 
 ## TL;DR
 

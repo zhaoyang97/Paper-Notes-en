@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f23c52fbba46a56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # WaDi: Weight Direction-aware Distillation for One-step Image Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.08258](https://arxiv.org/abs/2603.08258)  
 **Code**: [https://github.com/gudaochangsheng/WaDi](https://github.com/gudaochangsheng/WaDi)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Distillation, Weight Direction, Low-Rank Rotation, One-step Synthesis, Parameter Efficiency
+**Keywords**: Diffusion Distillation, Weight Direction, Low-Rank Rotation, One-step Synthesis, Parameter Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/](https://en.papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/)  
 
 ## TL;DR
 Through analyzing the norm-direction decomposition of weight changes during distillation, it is discovered that direction change is the primary driver of distillation (change magnitude is $22\times$ larger than norm). The authors propose LoRaD (Low-Rank weight Direction rotation) adapter and integrate it into the VSD framework to form WaDi, achieving SOTA one-step FID on COCO with only ~10% trainable parameters.

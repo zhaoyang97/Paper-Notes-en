@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c4bd615171694d92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-to-3D by Stitching a Multi-view Reconstruction Network to a Video Generator
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2510.13454](https://arxiv.org/abs/2510.13454)  
 **Code**: [Project Page](https://gohyojun15.github.io/VIST3A/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D, Model Stitching, Video Generator, 3D Reconstruction, 3DGS, Direct Reward Finetuning, Pointmap
+**Keywords**: Text-to-3D, Model Stitching, Video Generator, 3D Reconstruction, 3DGS, Direct Reward Finetuning, Pointmap  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/](https://en.papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/)  
 
 ## TL;DR
 The VIST3A framework is proposed, which seamlessly interfaces the latent space of a pretrained video generator with feed-forward 3D reconstruction models (such as AnySplat/MVDUSt3R/VGGT) via model stitching. Subsequently, direct reward finetuning is employed to align the generative model with the stitched 3D decoder, achieving high-quality end-to-end text-to-3DGS and text-to-pointmap generation. It consistently outperforms existing methods on T3Bench, SceneBench, and DPG-Bench.

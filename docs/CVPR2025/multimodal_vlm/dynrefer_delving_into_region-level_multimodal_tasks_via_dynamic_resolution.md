@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e1d9e6819feceac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynRefer: Delving into Region-level Multimodal Tasks via Dynamic Resolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.16071](https://arxiv.org/abs/2405.16071)  
 **Code**: [https://github.com/callsys/DynRefer](https://github.com/callsys/DynRefer)  
 **Area**: Multimodal VLMs  
-**Keywords**: Region-level understanding, dynamic resolution, multi-view fusion, human gaze bionics, dense captioning
+**Keywords**: Region-level understanding, dynamic resolution, multi-view fusion, human gaze bionics, dense captioning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/](https://en.papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/)  
 
 ## TL;DR
 Modeling the dynamic resolution mechanism of human "fixation + saccade", this work constructs multi-level nested views around target regions with random sampling during training and selective combination during inference based on task or image priors, outperforming 7B+ models on region captioning, attribute detection, and dense captioning with only 4.2B parameters.

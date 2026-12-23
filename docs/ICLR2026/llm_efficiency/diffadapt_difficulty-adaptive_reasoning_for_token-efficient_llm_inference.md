@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 345506346f4f4f9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffAdapt: Difficulty-Adaptive Reasoning for Token-Efficient LLM Inference
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=644FH1vVIl](https://openreview.net/forum?id=644FH1vVIl)  
 **Code**: To be confirmed (authors committed to open-sourcing upon publication)  
 **Area**: LLM Inference Efficiency  
-**Keywords**: Reasoning LLMs, Overthinking, Token Budget, Difficulty-Adaptive, Hidden State Probe
+**Keywords**: Reasoning LLMs, Overthinking, Token Budget, Difficulty-Adaptive, Hidden State Probe  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/](https://en.papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/)  
 
 ## TL;DR
 Authors discovered that reasoning LLMs present a "U-shaped entropy curve" across different problem difficulties—easy problems are answered correctly but with high entropy (overthinking). Consequently, a lightweight probe reading only the model's hidden states is trained to dynamically select among Easy, Normal, and Hard reasoning strategies for each problem. Without fine-tuning the base model, this method reduces token consumption by up to 22.4% and end-to-end latency to 1/6 of the original, while maintaining or even improving accuracy.

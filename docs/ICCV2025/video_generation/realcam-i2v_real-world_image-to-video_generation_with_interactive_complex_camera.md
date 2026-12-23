@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 365d41ce249e913b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealCam-I2V: Real-World Image-to-Video Generation with Interactive Complex Camera Control
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.10059](https://arxiv.org/abs/2502.10059)  
 **Code**: [https://zgctroy.github.io/RealCam-I2V](https://zgctroy.github.io/RealCam-I2V)  
 **Area**: 3D Vision / Controllable Video Generation / Camera Control
-**Keywords**: Camera Control, Metric Depth, Video Diffusion, Noise Shaping, I2V
+**Keywords**: Camera Control, Metric Depth, Video Diffusion, Noise Shaping, I2V  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/](https://en.papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/)  
 
 ## TL;DR
 RealCam-I2V integrates monocular metric depth estimation to construct 3D scenes for metric-scale-aligned training, provides an interactive 3D scene trajectory drawing interface, and introduces a scene-constrained noise shaping mechanism, addressing the scale inconsistency and real-world usability issues inherent in existing trajectory-guided I2V methods.

@@ -14,6 +14,9 @@ content_hash: 6b3459b9bd181506
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldSculpt: Generating Compositional Worlds from Grounded Videos
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=OU5l8NvsOq](https://openreview.net/forum?id=OU5l8NvsOq)  
 **Code**: [https://github.com/AlayaLab/WorldSculpt](https://github.com/AlayaLab/WorldSculpt)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Compositional 3D Scene Generation, Multi-View Conditioning, Single-Object 3D Generative Prior, Amodal Completion, 3DGS-to-Mesh Conversion
+**Keywords**: Compositional 3D Scene Generation, Multi-View Conditioning, Single-Object 3D Generative Prior, Amodal Completion, 3DGS-to-Mesh Conversion  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/](https://en.papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/)  
 
 ## TL;DR
 WorldSculpt augments the single-image, single-object native-3D prior Pixal3D with a multi-view conditioning pathway finetuned purely on canonical single objects, generalizing zero-shot to cluttered scenes of hundreds of occluded objects as individually addressable world-frame meshes and improving UE-MeshyScene F-Score from 0.813 (ShapeR) to 0.951.

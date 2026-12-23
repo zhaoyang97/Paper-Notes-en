@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 01eb6d245eda71ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Scaling of Diffusion Models Through Classical Search
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 01eb6d245eda71ac
 **Code**: TBD  
 **Area**: Image Generation / Diffusion Inference-Time Scaling / Decision Planning  
 **Keywords**: inference-time scaling, diffusion models, tree search (BFS/DFS), Langevin MCMC, verifier guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/](https://en.papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/)  
 
 ## TL;DR
 This work systematically transfers classical AI search (BFS/DFS global tree search + annealed Langevin MCMC local search) to the diffusion model inference stage, jointly scaling "local search" and "global search" for the first time to refresh the efficiency-performance Pareto frontier across image generation, long-horizon planning, and offline RL.

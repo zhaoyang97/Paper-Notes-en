@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ff5b9f7f89444af9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/improving_the_diffusability_of_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/improving_the_diffusability_of_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving the Diffusability of Autoencoders
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.14831](https://arxiv.org/abs/2502.14831)  
 **Code**: [GitHub](https://github.com/snap-research/diffusability)  
 **Area**: Image Generation  
-**Keywords**: latent diffusion, autoencoder, spectral analysis, diffusability, scale equivariance, VAE
+**Keywords**: latent diffusion, autoencoder, spectral analysis, diffusability, scale equivariance, VAE  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/improving_the_diffusability_of_autoencoders/](https://en.papernotes.org/ICML2025/image_generation/improving_the_diffusability_of_autoencoders/)  
 
 ## TL;DR
 

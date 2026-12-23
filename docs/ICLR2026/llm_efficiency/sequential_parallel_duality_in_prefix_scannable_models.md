@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e2a098e1df97d08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/sequential_parallel_duality_in_prefix_scannable_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/sequential_parallel_duality_in_prefix_scannable_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Parallel Duality in Prefix Scannable Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tuLF84azND](https://openreview.net/forum?id=tuLF84azND)  
 **Code**: Not yet public (authors promise release upon acceptance)  
 **Area**: LLM Efficiency / Efficient Sequence Modeling  
-**Keywords**: Prefix Scan, Efficient Inference, State Space Models, Linear Attention, Sequence Model Theory
+**Keywords**: Prefix Scan, Efficient Inference, State Space Models, Linear Attention, Sequence Model Theory  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/sequential_parallel_duality_in_prefix_scannable_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/sequential_parallel_duality_in_prefix_scannable_models/)  
 
 ## TL;DR
 This paper utilizes parallel prefix scans to provide a unified characterization of efficient sequence models that are "parallelizable during training and streamable during inference." It extends this class of models to Prefix-Scannable Models (PSMs) by allowing non-associative aggregation operators, enabling Transformer-style softmax aggregation to achieve approximately linear training and $O(\log n)$ memory streaming inference under fixed chunking.

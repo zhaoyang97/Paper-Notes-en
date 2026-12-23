@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0b508c766d2d9693
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/) for clean math rendering, diagrams, and cross-venue search.
+
 # Byzantine-Robust Federated Learning with Learnable Aggregation Weights
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0b508c766d2d9693
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Federated Learning, Byzantine-robust, adaptive aggregation weights, alternating minimization, convergence analysis, data heterogeneity  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/](https://en.papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/)  
 
 ## TL;DR
 The paper reformulates the discrete decision of "detecting and removing malicious clients" into a continuous optimization of aggregation weights $w$. By jointly solving this with the global model $\theta$, the authors propose FedLAW—a federated learning framework that suppresses Byzantine clients while adaptively re-weighting honest clients in data-heterogeneous scenarios, backed by provable robustness and convergence guarantees.

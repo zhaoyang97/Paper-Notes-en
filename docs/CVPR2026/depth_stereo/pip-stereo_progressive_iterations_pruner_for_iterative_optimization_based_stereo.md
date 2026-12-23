@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 766f5f7ce6c66454
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIP-Stereo: Progressive Iterations Pruner for Iterative Optimization based Stereo Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20496](https://arxiv.org/abs/2602.20496)  
 **Code**: [GitHub](https://github.com/XPENG-Aridge-AI)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Matching, Iterative Optimization Pruning, Edge Deployment, FlashGRU, Monocular Depth Prior Transfer
+**Keywords**: Stereo Matching, Iterative Optimization Pruning, Edge Deployment, FlashGRU, Monocular Depth Prior Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/](https://en.papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/)  
 
 ## TL;DR
 Reveals spatial sparsity and temporal redundancy in iterative stereo matching disparity updates. Proposes Progressive Iterations Pruner (PIP) to compress 32 iterations into 1, a collaborative learning paradigm for depth prior transfer without independent monocular encoders, and a hardware-aware FlashGRU operator (7.28× speedup). This enables high-precision iterative stereo matching to achieve real-time inference on Jetson Orin NX (75ms/frame, 320×640) for the first time.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4cd590c6bbaed2c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRL-SNAM: Geometric Reinforcement Learning with Differential Hamiltonians for Navigation and Mapping in Unknown Environments
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4cd590c6bbaed2c6
 **Code**: [https://github.com/CVC-Lab/GRL-SNAM](https://github.com/CVC-Lab/GRL-SNAM)  
 **Area**: reinforcement learning  
 **Keywords**: Geometric Reinforcement Learning, Hamiltonian Dynamics, Simultaneous Navigation and Mapping (SNAM), Differential Policy Optimization, Energy Landscapes, Deformable Robots  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/](https://en.papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/)  
 
 ## TL;DR
 The paper reformulates "navigation + mapping" as a Hamiltonian energy optimization problem on the cotangent bundle. Control actions are generated directly from the gradients of a learned energy landscape, replacing the Bellman bootstrapping common in mainstream RL. This allows for high-quality navigation with only local observations and minimal global mapping, while generalizing well to unseen environments.

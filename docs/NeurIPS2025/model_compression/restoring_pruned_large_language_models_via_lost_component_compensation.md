@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4eee1bdc07c098f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/restoring_pruned_large_language_models_via_lost_component_compensation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/restoring_pruned_large_language_models_via_lost_component_compensation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Restoring Pruned Large Language Models via Lost Component Compensation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.21834](https://arxiv.org/abs/2510.21834)  
 **Code**: [GitHub](https://github.com/zijian678/restorelcc/)  
 **Area**: Model Compression / LLM Pruning Recovery
-**Keywords**: LLM pruning, performance restoration, attention activation, component compensation, PEFT
+**Keywords**: LLM pruning, performance restoration, attention activation, component compensation, PEFT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/restoring_pruned_large_language_models_via_lost_component_compensation/](https://en.papernotes.org/NeurIPS2025/model_compression/restoring_pruned_large_language_models_via_lost_component_compensation/)  
 
 ## TL;DR
 

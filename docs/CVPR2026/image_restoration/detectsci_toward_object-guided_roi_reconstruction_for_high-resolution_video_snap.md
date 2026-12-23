@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2791ee2ed7698e1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/detectsci_toward_object-guided_roi_reconstruction_for_high-resolution_video_snap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/detectsci_toward_object-guided_roi_reconstruction_for_high-resolution_video_snap/) for clean math rendering, diagrams, and cross-venue search.
+
 # DetectSCI: Toward Object-Guided ROI Reconstruction for High-Resolution Video Snapshot Compressive Imaging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_DetectSCI_Toward_Object-Guided_ROI_Reconstruction_for_High-Resolution_Video_Snapshot_Compressive_CVPR_2026_paper.html)  
 **Code**: Not yet open-sourced (Paper states: Code will be released)  
 **Area**: Image Restoration / Video Snapshot Compressive Imaging  
-**Keywords**: Snapshot Compressive Imaging, ROI Reconstruction, Object Detection, Mamba, Frequency Domain Attention
+**Keywords**: Snapshot Compressive Imaging, ROI Reconstruction, Object Detection, Mamba, Frequency Domain Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/detectsci_toward_object-guided_roi_reconstruction_for_high-resolution_video_snap/](https://en.papernotes.org/CVPR2026/image_restoration/detectsci_toward_object-guided_roi_reconstruction_for_high-resolution_video_snap/)  
 
 ## TL;DR
 Addressing the pain points of high-resolution video Snapshot Compressive Imaging (SCI), where "full-frame reconstruction consumes excessive memory while backgrounds dominate but lack information," DetectSCI proposes a workflow that performs **object detection directly on encoded measurements** and reconstructs only the Regions of Interest (ROI) based on detected boxes. Its detector utilizes weight-sharing Mamba-Implicit modules to counter spatio-temporal aliasing and Frequency Mamba to recover suppressed high-frequency details, achieving 80.9 AP on a modified SportsMOT SCI dataset, outperforming the best CNN detector by $\ge 2.8$ AP and the best Transformer detector by $\ge 4.1$ AP.

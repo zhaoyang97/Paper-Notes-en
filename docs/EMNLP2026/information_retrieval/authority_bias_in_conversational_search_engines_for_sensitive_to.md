@@ -14,6 +14,9 @@ date: 2026-11-10
 content_hash: 4eb68a6cbeded741
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/information_retrieval/authority_bias_in_conversational_search_engines_for_sensitive_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/information_retrieval/authority_bias_in_conversational_search_engines_for_sensitive_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # Authority Bias in Conversational Search Engines for Academic Paper Recommendation
 
 **Conference**: EMNLP 2026  
@@ -21,6 +24,7 @@ content_hash: 4eb68a6cbeded741
 **Code**: [https://github.com/jinaduuthman/Authority-Bias-In-Conversational-Search-Engine](https://github.com/jinaduuthman/Authority-Bias-In-Conversational-Search-Engine)  
 **Area**: Information Retrieval  
 **Keywords**: Authority Bias, Conversational Search Engines, Paper Recommendation, Counterfactual Causal Audit, Large Language Models  
+**Web**: [https://en.papernotes.org/EMNLP2026/information_retrieval/authority_bias_in_conversational_search_engines_for_sensitive_to/](https://en.papernotes.org/EMNLP2026/information_retrieval/authority_bias_in_conversational_search_engines_for_sensitive_to/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1bfbec39579de26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/eventgpt_event_stream_understanding_with_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/eventgpt_event_stream_understanding_with_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # EventGPT: Event Stream Understanding with Multimodal Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00832](https://arxiv.org/abs/2412.00832)  
 **Code**: [https://github.com/EventGPT](https://github.com/EventGPT) (TBD)  
 **Area**: Multimodal VLM  
-**Keywords**: Event Camera, MLLM, Spatio-Temporal Aggregation, Three-Stage Training, Event-Language Alignment
+**Keywords**: Event Camera, MLLM, Spatio-Temporal Aggregation, Three-Stage Training, Event-Language Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/eventgpt_event_stream_understanding_with_multimodal_large_language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/eventgpt_event_stream_understanding_with_multimodal_large_language_models/)  
 
 ## TL;DR
 The first MLLM specifically designed for event camera streams. By employing a three-stage progressive training paradigm (vision-language alignment $\to$ event-language alignment $\to$ instruction tuning), it bridges the massive domain gap between asynchronous event data and language, substantially outperforming general MLLMs in event scene description and VQA.

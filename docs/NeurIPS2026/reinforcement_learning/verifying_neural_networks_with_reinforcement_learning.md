@@ -14,12 +14,16 @@ tags:
 content_hash: 3af1f4e0254ac49e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/verifying_neural_networks_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/verifying_neural_networks_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verifying Neural Networks with Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2609.34553](https://arxiv.org/abs/2609.34553)  
 **Area**: Reinforcement Learning  
 **Keywords**: neural network verification, branch-and-bound, heuristic reweighting, dual-successor reinforcement learning, graph neural networks  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/verifying_neural_networks_with_reinforcement_learning/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/verifying_neural_networks_with_reinforcement_learning/)  
 
 ## TL;DR
 

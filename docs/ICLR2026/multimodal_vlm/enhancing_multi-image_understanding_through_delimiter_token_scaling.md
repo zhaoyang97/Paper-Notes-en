@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00ff8c0570acd6c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Multi-Image Understanding through Delimiter Token Scaling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01984](https://arxiv.org/abs/2602.01984)  
 **Code**: [GitHub](https://github.com/MYMY-young/DelimScaling)  
 **Area**: Multimodal / VLM  
-**Keywords**: Multi-image understanding, Large Vision-Language Models, Delimiter tokens, Cross-image information leakage, Attention mechanism
+**Keywords**: Multi-image understanding, Large Vision-Language Models, Delimiter tokens, Cross-image information leakage, Attention mechanism  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/](https://en.papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/)  
 
 ## TL;DR
 By scaling the hidden states of image delimiter tokens in vision-language models, the ability to isolate information between images is enhanced. This achieves performance gains across multi-image (Mantis/MuirBench/MIRB/QBench2) and multi-document/multi-table (TQABench/MultiNews/WCEP-10) benchmarks without any additional training or inference costs.

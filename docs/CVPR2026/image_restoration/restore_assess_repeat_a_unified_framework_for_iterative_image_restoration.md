@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53fb1d9a1c1df8ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Restore, Assess, Repeat: A Unified Framework for Iterative Image Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Restore_Assess_Repeat_A_Unified_Framework_for_Iterative_Image_Restoration_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://restore-assess-repeat.github.io/)  
 **Area**: Image Restoration  
-**Keywords**: All-in-one Image Restoration, Composite Degradation, Image Quality Assessment, Flow Matching, Iterative Restoration
+**Keywords**: All-in-one Image Restoration, Composite Degradation, Image Quality Assessment, Flow Matching, Iterative Restoration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/](https://en.papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/)  
 
 ## TL;DR
 RAR integrates "Image Quality Assessment (IQA)" and "Image Restoration (IR)" into the same latent space to form an end-to-end trainable model. By repeatedly executing "assess $\rightarrow$ restore $\rightarrow$ reassess" in the latent space, it cleans up images under unknown/composite degradations both accurately and rapidly (11.27× faster than SOTA).

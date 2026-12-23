@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 726be71722587cf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/pga_prior-free_generative_attack_for_practical_no-box_scenario/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/pga_prior-free_generative_attack_for_practical_no-box_scenario/) for clean math rendering, diagrams, and cross-venue search.
+
 # PGA: Prior-free Generative Attack for Practical No-box Scenario
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_PGA_Prior-free_Generative_Attack_for_Practical_No-box_Scenario_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: No-box Attack, Generative Adversarial Attack, Transferability, Self-supervised Proxy Model, Curriculum Learning
+**Keywords**: No-box Attack, Generative Adversarial Attack, Transferability, Self-supervised Proxy Model, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/pga_prior-free_generative_attack_for_practical_no-box_scenario/](https://en.papernotes.org/CVPR2026/llm_safety/pga_prior-free_generative_attack_for_practical_no-box_scenario/)  
 
 ## TL;DR
 PGA is the first **generative** adversarial attack designed for the "Practical No-box Scenario" (PNS, where the attacker has only a small amount of unlabeled images, no pre-trained proxies, and no labels). It trains a stable self-supervised proxy from scratch using curriculum micro-robust optimization and then trains a generator via region-aware consistent perturbation learning. It produces highly transferable adversarial examples in a single inference step, surpassing existing PNS methods by over 10 percentage points in success rate while being over 100 times faster in inference.

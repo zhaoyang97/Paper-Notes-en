@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1536ff5dfb08cce6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/physskin_real-time_and_generalizable_physics-based_animation_via_self-supervised/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/physskin_real-time_and_generalizable_physics-based_animation_via_self-supervised/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysSkin: Real-Time and Generalizable Physics-Based Skin Simulation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23194](https://arxiv.org/abs/2603.23194)  
 **Code**: [Project Page](https://zju3dv.github.io/PhysSkin/)  
 **Area**: Physics Simulation / 3D Animation  
-**Keywords**: Physics Animation, Neural Skinning Field, Self-supervised Learning, Subspace Physics, Linear Blend Skinning
+**Keywords**: Physics Animation, Neural Skinning Field, Self-supervised Learning, Subspace Physics, Linear Blend Skinning  
+**Web**: [https://en.papernotes.org/CVPR2026/others/physskin_real-time_and_generalizable_physics-based_animation_via_self-supervised/](https://en.papernotes.org/CVPR2026/others/physskin_real-time_and_generalizable_physics-based_animation_via_self-supervised/)  
 
 ## TL;DR
 

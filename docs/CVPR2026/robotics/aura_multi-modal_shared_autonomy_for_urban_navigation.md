@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88776fe0b04ed401
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AURA: Multi-modal Shared Autonomy for Urban Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_AURA_Multi-modal_Shared_Autonomy_for_Urban_Navigation_CVPR_2026_paper.html)  
 **Code**: Project Page https://vail-ucla.github.io/aura/ (No independent repository found)  
 **Area**: Embodied AI / Robot Navigation  
-**Keywords**: Shared Autonomy, Vision-Language-Action (VLA), Urban Sidewalk Navigation, Diffusion Policy, Instruction Following
+**Keywords**: Shared Autonomy, Vision-Language-Action (VLA), Urban Sidewalk Navigation, Diffusion Policy, Instruction Following  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/](https://en.papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/)  
 
 ## TL;DR
 AURA decomposes urban sidewalk navigation into hierarchical shared autonomy where "humans provide high-level instructions and AI handles low-level control." By using a Spatial-Aware Instruction Encoder (SIE) to align text, sketches, and arrows with scene semantics and geometry, and an anchor-based diffusion policy to generate trajectories, it reduces human takeover frequency by 44% and operational costs by over 70% in both simulation and real-world environments.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a6c2e31c83caf5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/) for clean math rendering, diagrams, and cross-venue search.
+
 # SecureVibeBench: Evaluating Secure Coding Capabilities of Code Agents with Realistic Vulnerability Scenarios
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.22097](https://arxiv.org/abs/2509.22097)  
 **Code**: [GitHub](https://github.com/iCSawyer/SecureVibeBench)  
 **Area**: LLM Agent  
-**Keywords**: Secure coding, code agent, vulnerability introduction, benchmark, repository-level code generation
+**Keywords**: Secure coding, code agent, vulnerability introduction, benchmark, repository-level code generation  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/](https://en.papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/)  
 
 ## TL;DR
 

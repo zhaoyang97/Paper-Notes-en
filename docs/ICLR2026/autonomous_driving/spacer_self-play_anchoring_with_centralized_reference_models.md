@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 44407c237f4a19dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPACeR: Self-Play Anchoring with Centralized Reference Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 44407c237f4a19dc
 **Code**: None  
 **Area**: Autonomous Driving / Reinforcement Learning  
 **Keywords**: Self-play Reinforcement Learning, Traffic Simulation, tokenized models, KL divergence alignment, human driving distribution  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/](https://en.papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/)  
 
 ## TL;DR
 SPACeR proposes a "human-like self-play" framework that utilizes a pre-trained tokenized autoregressive motion model as a centralized reference policy. Through log-likelihood rewards and KL divergence constraints, it guides decentralized self-play RL policies to align with human driving distributions. It outperforms pure self-play methods on WOSAC while achieving 10x faster inference and 50x fewer parameters than imitation learning models.

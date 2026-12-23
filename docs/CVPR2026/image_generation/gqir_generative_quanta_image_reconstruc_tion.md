@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4422958be0b8abe6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/) for clean math rendering, diagrams, and cross-venue search.
+
 # gQIR: Generative Quanta Image Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20417](https://arxiv.org/abs/2602.20417)  
 **Code**: [GitHub](https://github.com/Aryan-Garg/gQIR)  
 **Area**: Image Generation / Image Reconstruction / Computational Imaging  
-**Keywords**: Single-photon sensors, Diffusion models, Image reconstruction, burst imaging, VAE alignment
+**Keywords**: Single-photon sensors, Diffusion models, Image reconstruction, burst imaging, VAE alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/](https://en.papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/)  
 
 ## TL;DR
 

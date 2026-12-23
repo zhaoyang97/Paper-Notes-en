@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e025a3af94043e04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MA-Bench: Towards Fine-grained Micro-Action Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26586](https://arxiv.org/abs/2603.26586)  
 **Code**: [https://MA-Bench.github.io](https://MA-Bench.github.io)  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Micro-action understanding, Fine-grained action recognition, Multimodal Large Model evaluation, Sentiment analysis, VideoQA
+**Keywords**: Micro-action understanding, Fine-grained action recognition, Multimodal Large Model evaluation, Sentiment analysis, VideoQA  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/)  
 
 ## TL;DR
 

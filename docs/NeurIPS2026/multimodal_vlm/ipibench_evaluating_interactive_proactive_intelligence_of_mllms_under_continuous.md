@@ -13,6 +13,9 @@ tags:
   - "Temporal-Gating Mechanism"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/) for clean math rendering, diagrams, and cross-venue search.
+
 # IPIBench: Evaluating Interactive Proactive Intelligence of MLLMs under Continuous Streams
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.27074](https://arxiv.org/abs/2605.27074)  
 **Code**: [https://lijinzhao30.github.io/IPIBench/](https://lijinzhao30.github.io/IPIBench/)  
 **Area**: Multimodal VLM  
-**Keywords**: Continuous Video Streams, Proactive Intelligence, Interactive Evaluation, Interaction-Control Policy, Temporal-Gating Mechanism
+**Keywords**: Continuous Video Streams, Proactive Intelligence, Interactive Evaluation, Interaction-Control Policy, Temporal-Gating Mechanism  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/)  
 
 ## TL;DR
 This paper introduces IPIBench, the first benchmark for evaluating the interactive proactive intelligence of MLLMs under streaming video settings, and presents IPI-Agent, a training-free framework featuring an interaction-control policy and a temporal-gating mechanism that significantly enhances proactive triggering stability and multi-turn coordination.

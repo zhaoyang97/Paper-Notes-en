@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63f4da0ac66fb6bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grid Distillation: Compositional Image Distillation via Structured Generative Grids
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Das_Grid_Distillation_Compositional_Image_Distillation_via_Structured_Generative_Grids_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Dataset Distillation / Model Compression  
-**Keywords**: Dataset Distillation, Submodular Optimization, Spectral Decomposition, Diffusion Inversion, Grid Composition
+**Keywords**: Dataset Distillation, Submodular Optimization, Spectral Decomposition, Diffusion Inversion, Grid Composition  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/](https://en.papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/)  
 
 ## TL;DR
 Grid Distillation compresses an entire image class into a "structured generative grid": it first uses Spectral-Submodular Image Selection (SSDIM) to select $L^2$ representative images from CLIP embeddings—balancing coverage, diversity, and manifold geometry—to form a grid which is then downsampled. Subsequently, a single-step diffusion inversion (based on SD Turbo) restores high-frequency details lost during downsampling, followed by grid-aware cropping for training augmentation. The method significantly outperforms existing dataset distillation approaches across ImageWoof, ImageNette, ImageIDC, and ImageNet-1K, achieving 65.5% on ImageWoof IPC=10 (compared to 39.9% for VLCP).

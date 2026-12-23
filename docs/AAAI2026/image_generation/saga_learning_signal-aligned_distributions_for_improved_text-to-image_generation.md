@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f56d7b8ace484b47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGA: Learning Signal-Aligned Distributions for Improved Text-to-Image Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.13866](https://arxiv.org/abs/2508.13866)  
 **Code**: [GitHub](https://github.com/grimalPaul/gsn-factory)  
 **Area**: Diffusion Models / Text-to-Image Generation
-**Keywords**: Diffusion Models, Text Alignment, Gaussian Distribution Learning, Training-Free Method, Flow Matching
+**Keywords**: Diffusion Models, Text Alignment, Gaussian Distribution Learning, Training-Free Method, Flow Matching  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/](https://en.papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/)  
 
 ## TL;DR
 This paper proposes SAGA, a training-free method that learns prompt-aligned Gaussian distributions to improve semantic alignment in text-to-image generation models. Supporting both text and spatial conditioning, SAGA achieves substantial alignment gains on SD 1.4 and SD 3 (TIAM-3 improves from 8.4% to 50.7%).

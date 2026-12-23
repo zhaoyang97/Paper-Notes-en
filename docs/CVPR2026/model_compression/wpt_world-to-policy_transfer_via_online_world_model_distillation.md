@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7af2beb869db478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WPT: World-to-Policy Transfer via Online World Model Distillation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.20095](https://arxiv.org/abs/2511.20095)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: World Model, Policy Distillation, Reward Model, Autonomous Driving, Online Distillation
+**Keywords**: World Model, Policy Distillation, Reward Model, Autonomous Driving, Online Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/](https://en.papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/)  
 
 ## TL;DR
 WPT proposes a world-to-policy transfer training paradigm. It injects future prediction knowledge from a world model into a teacher policy via a trainable reward model, and subsequently transfers this knowledge to a lightweight student policy through policy distillation and world reward distillation, achieving a 79.23 driving score (closed-loop) and a 4.9x inference speedup.

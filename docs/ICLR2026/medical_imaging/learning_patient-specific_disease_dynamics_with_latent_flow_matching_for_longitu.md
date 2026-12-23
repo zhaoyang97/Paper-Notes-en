@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64a9a8de66d7317c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Patient-Specific Disease Dynamics with Latent Flow Matching for Longitudinal Imaging Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.09185](https://arxiv.org/abs/2512.09185)  
 **Code**: None  
 **Area**: Medical Imaging / Disease Progression Modeling  
-**Keywords**: disease progression, flow matching, patient-specific, longitudinal MRI, ArcRank loss
+**Keywords**: disease progression, flow matching, patient-specific, longitudinal MRI, ArcRank loss  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/](https://en.papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/)  
 
 ## TL;DR
 The study proposes the Δ-LFM framework: utilizing ArcRank loss to construct patient-specific temporally aligned trajectories in latent space (consistent angle + monotonically increasing magnitude), extending the flow matching time range from $[0, 1]$ to $[0, T]$ actual time intervals for arbitrary time-point prediction. It outperforms 8 baseline methods across three Alzheimer's longitudinal MRI benchmarks and introduces a progression-specific metric, Δ-RMAE.

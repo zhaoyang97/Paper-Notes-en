@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b144a6188e88a54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shifted Autoencoders for Point Annotation Restoration in Object Counting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.07190](https://arxiv.org/abs/2312.07190)  
 **Code**: Yes (code and corrected annotations will be released)  
 **Area**: Object Counting  
-**Keywords**: Object Counting, Point Annotation Restoration, Denoising Autoencoder, Annotation Consistency, General Preprocessing
+**Keywords**: Object Counting, Point Annotation Restoration, Denoising Autoencoder, Annotation Consistency, General Preprocessing  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/](https://en.papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/)  
 
 ## TL;DR
 

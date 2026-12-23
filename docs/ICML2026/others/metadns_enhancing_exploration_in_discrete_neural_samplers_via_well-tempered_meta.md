@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e4356f04869c0d60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaDNS: Enhancing Exploration in Discrete Neural Samplers via Well-Tempered Metadynamics
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21722](https://arxiv.org/abs/2605.21722)  
 **Code**: https://github.com/xiaochendu/metadns  
 **Area**: Statistical Physics / Neural Samplers / Enhanced Sampling  
-**Keywords**: Discrete Diffusion, Metadynamics, Mode Collapse, Free Energy Reconstruction, Boltzmann Sampling
+**Keywords**: Discrete Diffusion, Metadynamics, Mode Collapse, Free Energy Reconstruction, Boltzmann Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/](https://en.papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/)  
 
 ## TL;DR
 This work adapts "well-tempered metadynamics" from molecular dynamics into discrete neural samplers. By accumulating a history-dependent bias potential $V_t(s)$ along low-dimensional collective variables to flatten visited energy basins, it forces MDNS-like models to cross energy barriers and cover multimodal Boltzmann distributions, while preserving unbiased estimation through importance reweighting.

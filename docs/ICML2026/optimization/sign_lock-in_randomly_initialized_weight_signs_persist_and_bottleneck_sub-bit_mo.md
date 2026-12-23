@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29deb4e6ec44eb82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sign Lock-In: Randomly Initialized Weight Signs Persist and Bottleneck Sub-Bit Model Compression
 
 **Conference**: ICML2026  
 **arXiv**: [2602.17063](https://arxiv.org/abs/2602.17063)  
 **Code**: TBD  
 **Area**: Model Compression / Quantization / Optimization Dynamics  
-**Keywords**: Sub-bit compression, sign bit, lock-in theory, geometric tail law, low-rank template
+**Keywords**: Sub-bit compression, sign bit, lock-in theory, geometric tail law, low-rank template  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/](https://en.papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/)  
 
 ## TL;DR
 This paper reveals that post-training weight sign matrices are indistinguishable from i.i.d. Rademacher noise across all architectures, forming a "one-bit wall" for sub-bit compression. Using stopping time analysis, it proves this pseudo-randomness is actually a "lock-in" of initialized signs. Consequently, it proposes a from-scratch training scheme using low-rank sign templates + gap initialization + outer-zone log-barrier regularization, amortizing sign bits to nearly 0 bit/weight.

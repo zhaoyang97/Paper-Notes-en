@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9add36722c3011a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # FantasyStyle: Controllable Stylized Distillation for 3D Gaussian Splatting
 
 **Conference**: AAAI 2026  
 **arXiv**: [2508.08136](https://arxiv.org/abs/2508.08136)  
 **Code**: [https://github.com/yangyt46/FantasyStyle](https://github.com/yangyt46/FantasyStyle)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3DGS Style Transfer, Diffusion Model Distillation, Multi-view Consistency, Frequency Analysis, Negative Guidance
+**Keywords**: 3DGS Style Transfer, Diffusion Model Distillation, Multi-view Consistency, Frequency Analysis, Negative Guidance  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/](https://en.papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 This paper proposes FantasyStyle, the first 3DGS style transfer framework entirely based on diffusion model distillation. It utilizes a Multi-view Frequency Consistency (MVFC) mechanism to suppress low-frequency components and reduce inconsistencies between perspectives, and designs Controllable Stylized Distillation (CSD) to introduce negative guidance, eliminating content leakage from style images. It outperforms existing VGG and diffusion-based methods in both stylization quality and content preservation.

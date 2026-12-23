@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b60d1a6824431a24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/acquisition_and_application_of_novel_knowledge_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/acquisition_and_application_of_novel_knowledge_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Acquisition and Application of Novel Knowledge in Large Language Models
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: New Knowledge Acquisition, Permuted Language Modeling, Knowledge Graphs, Bidirectional Knowledge Acquisition, Autoregressive Models
+**Keywords**: New Knowledge Acquisition, Permuted Language Modeling, Knowledge Graphs, Bidirectional Knowledge Acquisition, Autoregressive Models  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/acquisition_and_application_of_novel_knowledge_in_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/acquisition_and_application_of_novel_knowledge_in_large_language_models/)  
 
 ## TL;DR
 

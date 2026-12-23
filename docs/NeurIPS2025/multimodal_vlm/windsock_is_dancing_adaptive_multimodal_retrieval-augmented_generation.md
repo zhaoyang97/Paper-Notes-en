@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a83133d63fae4260
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/windsock_is_dancing_adaptive_multimodal_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/windsock_is_dancing_adaptive_multimodal_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Windsock is Dancing: Adaptive Multimodal Retrieval-Augmented Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22694](https://arxiv.org/abs/2510.22694)  
 **Code**: Not available  
 **Area**: Information Retrieval
-**Keywords**: Multimodal RAG, Adaptive Retrieval, Modality Selection, Noise-Robust Training, Retrieval-Augmented Generation
+**Keywords**: Multimodal RAG, Adaptive Retrieval, Modality Selection, Noise-Robust Training, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/windsock_is_dancing_adaptive_multimodal_retrieval-augmented_generation/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/windsock_is_dancing_adaptive_multimodal_retrieval-augmented_generation/)  
 
 ## TL;DR
 

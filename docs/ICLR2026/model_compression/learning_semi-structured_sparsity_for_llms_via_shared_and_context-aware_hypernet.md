@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 792c371a7af2ef4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Semi-Structured Sparsity for LLMs via Shared and Context-Aware Hypernetwork
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 792c371a7af2ef4a
 **Code**: [https://github.com/futuresun912/HyperPrune](https://github.com/futuresun912/HyperPrune)  
 **Area**: Model Compression / LLM Pruning  
 **Keywords**: n:m semi-structured sparsity, hypernetwork, layer-wise pruning, continual learning, feature outlier regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/](https://en.papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/)  
 
 ## TL;DR
 This work employs a lightweight hypernetwork, shared across layers and conditioned on layer/component embeddings, to directly generate n:m semi-structured sparsity masks for LLMs layer-by-layer. By merging the advantages of "fast but coarse" heuristics and "refined but expensive" optimization, it enables pruning LLaMA-2 models ranging from 7B to 70B on a single A100 while achieving the state-of-the-art precision-sparsity trade-off.

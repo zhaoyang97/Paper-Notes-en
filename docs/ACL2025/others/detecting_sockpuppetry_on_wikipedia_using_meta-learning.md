@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8a8d0bf7da4d8c5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/detecting_sockpuppetry_on_wikipedia_using_meta-learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/detecting_sockpuppetry_on_wikipedia_using_meta-learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Sockpuppetry on Wikipedia Using Meta-Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.10314](https://arxiv.org/abs/2506.10314)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Sockpuppet detection, meta-learning, Wikipedia, writing style, few-shot learning
+**Keywords**: Sockpuppet detection, meta-learning, Wikipedia, writing style, few-shot learning  
+**Web**: [https://en.papernotes.org/ACL2025/others/detecting_sockpuppetry_on_wikipedia_using_meta-learning/](https://en.papernotes.org/ACL2025/others/detecting_sockpuppetry_on_wikipedia_using_meta-learning/)  
 
 ## TL;DR
 

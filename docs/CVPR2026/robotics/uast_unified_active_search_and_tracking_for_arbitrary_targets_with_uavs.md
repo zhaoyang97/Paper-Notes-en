@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e19f18d592fa647
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/) for clean math rendering, diagrams, and cross-venue search.
+
 # UAST: Unified Active Search and Tracking for Arbitrary Targets with UAVs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_UAST_Unified_Active_Search_and_Tracking_for_Arbitrary_Targets_with_CVPR_2026_paper.html)  
 **Code**: https://github.com/qinliangql/UAST  
 **Area**: Robotics / Embodied AI (UAV Active Tracking and Search)  
-**Keywords**: UAVs, Active Tracking, Active Search, Mapless Navigation, End-to-End Control
+**Keywords**: UAVs, Active Tracking, Active Search, Mapless Navigation, End-to-End Control  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/](https://en.papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/)  
 
 ## TL;DR
 UAST utilizes a mapless RGB-D framework to unify "active search for arbitrary targets" and "persistent tracking" into a single perception-control pipeline. A dual-branch perception combined with a regulated point search strategy adaptively switches between "Visible Tracking," "Short-term Occlusion Compensation," and "Lost Exploration" states. A lightweight control network directly outputs dynamically feasible trajectories, improving high-speed long-range tracking success rates by over 50% compared to SOTA and increasing search speed by approximately 3x in both simulation and real-world experiments.

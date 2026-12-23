@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab673c8d285e3b29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # TG-Field: Geometry-Aware Radiative Gaussian Fields for Tomographic Reconstruction
 
 **Conference**: AAAI 2026  
 **arXiv**: [2602.11705](https://arxiv.org/abs/2602.11705)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: CT Reconstruction, 3D Gaussian Splatting, Sparse-view, Dynamic CT, Deformation Field
+**Keywords**: CT Reconstruction, 3D Gaussian Splatting, Sparse-view, Dynamic CT, Deformation Field  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/](https://en.papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/)  
 
 ## TL;DR
 

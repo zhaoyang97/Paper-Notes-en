@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd1437b3e7aa90db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Global Optimality of Policy Gradient Methods in General Utility Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.04108](https://arxiv.org/abs/2410.04108)  
 **Code**: None  
 **Area**: Reinforcement Learning Theory
-**Keywords**: general utility reinforcement learning, policy gradient, gradient dominance inequality, occupancy measure estimation, maximum likelihood estimation
+**Keywords**: general utility reinforcement learning, policy gradient, gradient dominance inequality, occupancy measure estimation, maximum likelihood estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/)  
 
 ## TL;DR
 

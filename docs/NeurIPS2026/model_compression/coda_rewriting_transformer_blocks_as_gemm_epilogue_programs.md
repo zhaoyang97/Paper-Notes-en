@@ -13,13 +13,17 @@ tags:
   - "CuTeDSL"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/) for clean math rendering, diagrams, and cross-venue search.
+
 # CODA: Rewriting Transformer Blocks as GEMM-Epilogue Programs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.19269](https://arxiv.org/abs/2605.19269)  
 **Code**: [https://github.com/HanGuo97/coda-kernels](https://github.com/HanGuo97/coda-kernels)  
 **Area**: Model Compression  
-**Keywords**: GEMM-Epilogue, operator fusion, memory-bound bottlenecks, Transformer acceleration, CuTeDSL
+**Keywords**: GEMM-Epilogue, operator fusion, memory-bound bottlenecks, Transformer acceleration, CuTeDSL  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/](https://en.papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/)  
 
 ## TL;DR
 CODA introduces a GPU kernel abstraction for Transformers that reparameterizes non-attention memory-bound operations as composable epilogue programs attached to fixed high-performance GEMM mainloops, eliminating intermediate tensor materialization in global memory.

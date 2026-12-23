@@ -14,13 +14,17 @@ tags:
 content_hash: bb1702fe890a7783
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SUNDER: Selective Unmasking for Text Understanding
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.825/)  
 **Code**: [https://github.com/alphaeusdm/SUNDER.git](https://github.com/alphaeusdm/SUNDER.git)  
 **Area**: LLM (Other)  
-**Keywords**: text understanding, causal mask, selective unmasking, named entity recognition, bidirectional attention
+**Keywords**: text understanding, causal mask, selective unmasking, named entity recognition, bidirectional attention  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/](https://en.papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/)  
 
 ## TL;DR
 To overcome the limitation where autoregressive decoder-only LLMs lose backward context on sequence understanding tasks like NER and ABSA, SUNDER selectively unmasks the causal attention matrix strictly within the input text boundaries, achieving up to 17.3 percentage points Micro F1 gains while strictly preserving autoregressive generation.

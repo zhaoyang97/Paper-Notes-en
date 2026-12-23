@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 21a5e603cc400d02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/ethics_statements_in_ai_music_papers_the_effective_and_the_ineffective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/ethics_statements_in_ai_music_papers_the_effective_and_the_ineffective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ethics Statements in AI Music Papers: The Effective and the Ineffective
 
 **Conference**: NeurIPS 2025 (AI for Music Workshop)
 **arXiv**: [2509.25496](https://arxiv.org/abs/2509.25496)  
 **Code**: None  
 **Area**: AI Ethics / Music AI
-**Keywords**: ethics statements, AI music, broader impact, responsible AI, ISMIR, NIME, music generation
+**Keywords**: ethics statements, AI music, broader impact, responsible AI, ISMIR, NIME, music generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/ethics_statements_in_ai_music_papers_the_effective_and_the_ineffective/](https://en.papernotes.org/NeurIPS2025/audio_speech/ethics_statements_in_ai_music_papers_the_effective_and_the_ineffective/)  
 
 ## TL;DR
 

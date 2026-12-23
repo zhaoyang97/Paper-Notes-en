@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d41863eae0cc4da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Global Dependencies Necessary? Scalable Time Series Forecasting via Local Cross-Variate Modeling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CNVL194fO5](https://openreview.net/forum?id=CNVL194fO5)  
 **Code**: https://github.com/iuaku/VPNet/  
 **Area**: Time Series Forecasting  
-**Keywords**: Multivariate Time Series Forecasting, Cross-Variate Dependency, Local Modeling, Depthwise Separable Convolution, Linear Complexity
+**Keywords**: Multivariate Time Series Forecasting, Cross-Variate Dependency, Local Modeling, Depthwise Separable Convolution, Linear Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/](https://en.papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/)  
 
 ## TL;DR
 Addressing the bottleneck in multivariate time series forecasting where global attention for modeling cross-variate dependencies leads to quadratic complexity growth relative to the number of variables, this paper proposes the "Local Sufficiency Hypothesis"—suggesting that in dense systems, a finite local neighborhood likely contains sufficient predictive signals. Based on this, VPNet is designed: it rearranges patch embeddings into a 2D "Variate $\times$ Patch" field and uses depthwise separable 2D convolutions for local mixing. This ensures complexity grows linearly with the number of variables, achieving SOTA accuracy and significant efficiency advantages across 8 benchmarks.

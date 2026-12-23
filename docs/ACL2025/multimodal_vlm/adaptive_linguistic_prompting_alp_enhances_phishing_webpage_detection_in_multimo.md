@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e3a4290888066f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/adaptive_linguistic_prompting_alp_enhances_phishing_webpage_detection_in_multimo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/adaptive_linguistic_prompting_alp_enhances_phishing_webpage_detection_in_multimo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Linguistic Prompting (ALP) Enhances Phishing Webpage Detection in Multimodal Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.13357](https://arxiv.org/abs/2507.13357)  
 **Code**: [https://github.com/atharvab167/Adaptive-Linguistic-Prompting-ALP-Multimodal-LLM-Phishing-Detection](https://github.com/atharvab167/Adaptive-Linguistic-Prompting-ALP-Multimodal-LLM-Phishing-Detection)  
 **Area**: Multimodal VLM / AI Security  
-**Keywords**: Phishing Webpage Detection, Multimodal LLM, few-shot prompting, GPT-4o, Gemini 1.5 Pro
+**Keywords**: Phishing Webpage Detection, Multimodal LLM, few-shot prompting, GPT-4o, Gemini 1.5 Pro  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/adaptive_linguistic_prompting_alp_enhances_phishing_webpage_detection_in_multimo/](https://en.papernotes.org/ACL2025/multimodal_vlm/adaptive_linguistic_prompting_alp_enhances_phishing_webpage_detection_in_multimo/)  
 
 ## TL;DR
 Proposes Adaptive Linguistic Prompting (ALP), an 8-shot structured prompting approach that guides multimodal LLMs to jointly reason across HTML text, screenshots, and URLs to detect phishing webpages. Combined analysis achieves an F1-score of $0.93$ on GPT-4o, outperforming traditional zero-shot baselines.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d676f59339d81f44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Than What Was Chosen: LLM-based Explainable Recommendation Beyond Noisy User Preferences
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d676f59339d81f44
 **Code**: [https://github.com/cpark88/C-APO](https://github.com/cpark88/C-APO)  
 **Area**: Recommendation Systems / Explainable Recommendation / LLM Preference Alignment  
 **Keywords**: LLM Recommendation, Preference Alignment, DPO, Explainable Recommendation, Revealed Preference, Coherent Preference  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/](https://en.papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/)  
 
 ## TL;DR
 Items clicked by users are not necessarily truly liked—this paper proposes "Coherent Preference" (CP) to supplement traditional "Revealed Preference" (RP), and designs a conflict-aware DPO variant, C-APO. It amplifies the influence when RP and CP are consistent and suppresses it when they conflict, thereby simultaneously improving recommendation accuracy and the persuasiveness of rationales.

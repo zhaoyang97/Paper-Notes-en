@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cb97fea125ba0eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/peoat_personalization-guided_evolutionary_question_assembly_for_one-shot_adaptiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/peoat_personalization-guided_evolutionary_question_assembly_for_one-shot_adaptiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # PEOAT: Personalization-Guided Evolutionary Question Assembly for One-Shot Adaptive Testing
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.00439](https://arxiv.org/abs/2512.00439)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: Adaptive Testing, Evolutionary Algorithm, Personalization, Combinatorial Optimization, Intelligent Education
+**Keywords**: Adaptive Testing, Evolutionary Algorithm, Personalization, Combinatorial Optimization, Intelligent Education  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/peoat_personalization-guided_evolutionary_question_assembly_for_one-shot_adaptiv/](https://en.papernotes.org/AAAI2026/optimization/peoat_personalization-guided_evolutionary_question_assembly_for_one-shot_adaptiv/)  
 
 ## TL;DR
 

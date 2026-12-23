@@ -13,6 +13,9 @@ tags:
   - "Out-of-Distribution Generalization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=61KKW28Kgg](https://openreview.net/forum?id=61KKW28Kgg)  
 **Code**: [https://github.com/IRVLUTD/VLAReplica](https://github.com/IRVLUTD/VLAReplica)  
 **Area**: Robotics  
-**Keywords**: Vision-Language-Action Models, Real-World Benchmark, Robot Manipulation, Cross-Lab Reproducibility, Out-of-Distribution Generalization
+**Keywords**: Vision-Language-Action Models, Real-World Benchmark, Robot Manipulation, Cross-Lab Reproducibility, Out-of-Distribution Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/](https://en.papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/)  
 
 ## TL;DR
 Addressing the high hardware cost and poor cross-laboratory reproducibility of real-world Vision-Language-Action (VLA) evaluations, VLA-REPLICA introduces a standardized ~$1,050 benchmark featuring controlled light-box illumination, dual AprilTag and video overlay calibration, universal action normalization, and 90 test scenes covering in-distribution adaptation and out-of-distribution generalization, enabling highly reproducible decentralized local robot evaluations.

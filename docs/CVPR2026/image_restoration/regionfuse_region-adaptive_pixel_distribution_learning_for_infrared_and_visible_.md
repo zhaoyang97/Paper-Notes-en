@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee88ea22cb0c485a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegionFuse: Region-Adaptive Pixel Distribution Learning for Infrared and Visible Image Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_RegionFuse_Region-Adaptive_Pixel_Distribution_Learning_for_Infrared_and_Visible_Image_CVPR_2026_paper.html)  
 **Code**: https://github.com/DarkIceField/RegionFuse (Available)  
 **Area**: Image Restoration / Infrared and Visible Image Fusion  
-**Keywords**: Infrared and visible fusion, region-adaptive, pixel distribution, region-attention MoE, dynamic fusion weights
+**Keywords**: Infrared and visible fusion, region-adaptive, pixel distribution, region-attention MoE, dynamic fusion weights  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/](https://en.papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/)  
 
 ## TL;DR
 RegionFuse refines the fusion weights of Infrared-Visible Image Fusion (IVIF) from "global uniformity" to "region-adaptive according to local pixel distribution." By utilizing a region-level Mixture-of-Region Attention (MoRA) to dispatch regions with different pixel distributions to various masked attention experts, and enhancing effective regions while suppressing redundancy via a Region Feature Compression Module (RFCM), it achieves SOTA performance on four IVIF benchmarks and exhibits particular robustness against non-uniform illumination and exposure.

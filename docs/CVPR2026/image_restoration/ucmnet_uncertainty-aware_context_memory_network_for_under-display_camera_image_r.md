@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cb920478d3da9490
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/ucmnet_uncertainty-aware_context_memory_network_for_under-display_camera_image_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/ucmnet_uncertainty-aware_context_memory_network_for_under-display_camera_image_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # UCMNet: Uncertainty-Aware Context Memory Network for Under-Display Camera Image Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_UCMNet_Uncertainty-Aware_Context_Memory_Network_for_Under-Display_Camera_Image_Restoration_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://kdhrick2222.github.io/projects/UCMNet) (code promised to be released after publication)  
 **Area**: Image Restoration / Under-Display Camera  
-**Keywords**: Under-Display Camera (UDC), Image Restoration, Uncertainty Modeling, Memory Bank, Frequency Domain Enhancement
+**Keywords**: Under-Display Camera (UDC), Image Restoration, Uncertainty Modeling, Memory Bank, Frequency Domain Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/ucmnet_uncertainty-aware_context_memory_network_for_under-display_camera_image_r/](https://en.papernotes.org/CVPR2026/image_restoration/ucmnet_uncertainty-aware_context_memory_network_for_under-display_camera_image_r/)  
 
 ## TL;DR
 UCMNet uses a pixel-wise uncertainty map to calibrate "where the degradation is most irregular and difficult to restore" in under-display camera (UDC) images. It then leverages a pair of learnable Memory/Context Banks to retrieve corresponding high-frequency context based on uncertainty patterns, enabling adaptive restoration of spatially non-uniform degradations. It achieves SOTA on POLED, TOLED, and SYNTH with approximately 30% fewer parameters compared to BNUDC (3.2M vs. 4.6M).

@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: 58a9e73b2c140df6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # SUGAR: A Scalable Human-Video-Driven Generalizable Humanoid Loco-Manipulation Learning Framework
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: 58a9e73b2c140df6
 **OpenReview**: [https://openreview.net/forum?id=pgPiH1SLrT](https://openreview.net/forum?id=pgPiH1SLrT)  
 **Code**: [https://tianshuwu.github.io/sugar-humanoid/](https://tianshuwu.github.io/sugar-humanoid/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: humanoid robotics, loco-manipulation, video learning, physics refinement, diffusion policy
+**Keywords**: humanoid robotics, loco-manipulation, video learning, physics refinement, diffusion policy  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/](https://en.papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/)  
 
 ## TL;DR
 Addressing the severe occlusion, contact artifacts, and poor generalization of raw video-derived kinematic priors, SUGAR establishes an end-to-end learning framework featuring automated prior extraction, privileged physics refinement, and hierarchical autonomous distillation, achieving zero-shot deployment and closed-loop failure recovery across six loco-manipulation tasks on a Unitree G1 humanoid.

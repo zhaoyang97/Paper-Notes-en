@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1038891b8486f1bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/qqsum_a_novel_task_and_model_of_quantitative_query-focused_summarization_for_rev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/qqsum_a_novel_task_and_model_of_quantitative_query-focused_summarization_for_rev/) for clean math rendering, diagrams, and cross-venue search.
+
 # QQSUM: A Novel Task and Model of Quantitative Query-Focused Summarization for Review-based Product Question Answering
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 1038891b8486f1bc
 **Code**: None  
 **Area**: LLM (Other)  
 **Keywords**: query-focused summarization, key point analysis, product QA, RAG, opinion mining  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/qqsum_a_novel_task_and_model_of_quantitative_query-focused_summarization_for_rev/](https://en.papernotes.org/ACL2025/llm_nlp/qqsum_a_novel_task_and_model_of_quantitative_query-focused_summarization_for_rev/)  
 
 **Conference**: ACL2025  
 **arXiv**: [2506.04020](https://arxiv.org/abs/2506.04020)  

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f9a5341d46557aa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # When and Where to Reset Matters for Long-Term Test-Time Adaptation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.03796](https://arxiv.org/abs/2603.03796)  
 **Code**: [https://github.com/YonseiML/asr](https://github.com/YonseiML/asr)  
 **Area**: Audio & Speech  
-**Keywords**: Test-time adaptation, Model collapse, Adaptive reset, Selective reset, Fisher information, Long-term domain shift
+**Keywords**: Test-time adaptation, Model collapse, Adaptive reset, Selective reset, Fisher information, Long-term domain shift  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/](https://en.papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/)  
 
 ## TL;DR
 ASR proposes an adaptive selective reset scheme that dynamically determines *when* to reset via prediction concentration $\mathcal{C}_t$ (avoiding the suboptimality of fixed cycles) and *where* to reset via a progressive layer selection strategy from the output layer to the input layer (preserving valuable adaptation knowledge). Combined with importance-aware regularization to recover key reset knowledge and on-the-fly adjustments, it achieves a 44.12% improvement over the SOTA on CCC-Hard.

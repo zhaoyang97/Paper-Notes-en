@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cf25cfce5521c78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/multi-cache_enhanced_prototype_learning_for_test-time_generalization_of_vision-l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/multi-cache_enhanced_prototype_learning_for_test-time_generalization_of_vision-l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Cache Enhanced Prototype Learning for Test-Time Generalization of Vision-Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01225](https://arxiv.org/abs/2508.01225)  
 **Code**: [Project Page](https://zhaihaotian.github.io/MCP-ICCV25/)  
 **Area**: Multimodal VLM
-**Keywords**: Test-time adaptation, vision-language models, CLIP, cache mechanism, prototype learning
+**Keywords**: Test-time adaptation, vision-language models, CLIP, cache mechanism, prototype learning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/multi-cache_enhanced_prototype_learning_for_test-time_generalization_of_vision-l/](https://en.papernotes.org/ICCV2025/multimodal_vlm/multi-cache_enhanced_prototype_learning_for_test-time_generalization_of_vision-l/)  
 
 ## TL;DR
 

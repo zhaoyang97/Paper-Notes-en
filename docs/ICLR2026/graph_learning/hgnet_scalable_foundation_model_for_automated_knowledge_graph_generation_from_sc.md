@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2513df6190c234ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # HGNet: Scalable Foundation Model for Automated Knowledge Graph Generation from Scientific Literature
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2513df6190c234ca
 **Code**: [https://github.com/basiralab/HGNet](https://github.com/basiralab/HGNet) (Dataset [SPHERE](https://github.com/basiralab/SPHERE))  
 **Area**: Graph Learning / Scientific Knowledge Graph Construction  
 **Keywords**: Knowledge Graph Construction, Named Entity Recognition, Relation Extraction, Hierarchy-aware GNN, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/](https://en.papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/)  
 
 ## TL;DR
 A two-stage framework with ~300M parameters is proposed: Z-NERD utilizes "Orthogonal Semantic Decomposition + Multi-scale TCQK Attention" for domain-agnostic multi-word entity recognition, while HGNet employs "Parent/Child/Peer three-channel message passing + Differentiable Hierarchy Loss + Continuous Abstraction Field Loss" to constrain relation extraction into a logically consistent and geometrically ordered Directed Acyclic Graph (DAG), achieving new SOTA results on SciERC, SciER, and SPHERE.

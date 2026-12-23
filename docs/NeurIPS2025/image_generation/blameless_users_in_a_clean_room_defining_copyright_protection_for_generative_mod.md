@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f43f3a367fee3a55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blameless Users in a Clean Room: Defining Copyright Protection for Generative Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.19881](https://arxiv.org/abs/2506.19881)  
 **Code**: Available  
 **Area**: AI Ethics / Copyright Theory
-**Keywords**: Copyright Protection, Clean-Room Principle, Generative Models, Differential Privacy, NAF
+**Keywords**: Copyright Protection, Clean-Room Principle, Generative Models, Differential Privacy, NAF  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/](https://en.papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/)  
 
 ## TL;DR
 This paper reconstructs the theoretical foundations of provable copyright protection for generative models. It demonstrates that the existing Near Access-Freeness (NAF) definition fails to prevent verbatim reproduction ("tainted" models), proposes a "blameless user" framework and a clean-room copyright protection definition ($(\kappa,\beta)$-clean), under which users who would not reproduce content in a counterfactual "clean-room setting" are also unlikely to reproduce it in the real world. The paper further proves that differentially private training implies clean-room copyright protection under a "golden dataset" assumption.

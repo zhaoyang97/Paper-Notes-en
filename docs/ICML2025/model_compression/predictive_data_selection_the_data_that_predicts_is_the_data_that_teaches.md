@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76d1460429713f2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive Data Selection: The Data That Predicts Is the Data That Teaches
 
 **Conference**: ICML2025  
 **arXiv**: [2503.00808](https://arxiv.org/abs/2503.00808)  
 **Code**: [hkust-nlp/PreSelect](https://github.com/hkust-nlp/PreSelect)  
 **Area**: Data Selection  
-**Keywords**: Pre-training data selection, compression is intelligence, predictive strength, fastText classifier, data quality
+**Keywords**: Pre-training data selection, compression is intelligence, predictive strength, fastText classifier, data quality  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches/](https://en.papernotes.org/ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches/)  
 
 ## TL;DR
 

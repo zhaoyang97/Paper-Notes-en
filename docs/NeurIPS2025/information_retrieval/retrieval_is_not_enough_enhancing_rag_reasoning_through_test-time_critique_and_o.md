@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e96bdde4fb174409
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieval is Not Enough: Enhancing RAG Reasoning through Test-Time Critique and Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.14858](https://arxiv.org/abs/2504.14858)  
 **Code**: [GitHub](https://github.com/AlignRAG/AlignRAG)  
 **Area**: Information Retrieval
-**Keywords**: RAG, reasoning misalignment, critique-driven alignment, test-time refinement, retrieval-augmented reasoning
+**Keywords**: RAG, reasoning misalignment, critique-driven alignment, test-time refinement, retrieval-augmented reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/](https://en.papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/)  
 
 ## TL;DR
 

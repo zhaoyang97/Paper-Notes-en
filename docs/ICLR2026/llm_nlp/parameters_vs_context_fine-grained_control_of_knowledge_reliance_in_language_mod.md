@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4baed4d9785688c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameters vs. Context: Fine-Grained Control of Knowledge Reliance in Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TJ3DqFiGau](https://openreview.net/forum?id=TJ3DqFiGau)  
 **Code**: https://github.com/byronBBL/CK-PLUG  
 **Area**: LLM / NLP  
-**Keywords**: RAG, Knowledge Conflict, Decoding Intervention, Parametric Knowledge, Contextual Faithfulness
+**Keywords**: RAG, Knowledge Conflict, Decoding Intervention, Parametric Knowledge, Contextual Faithfulness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/](https://en.papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/)  
 
 ## TL;DR
 This paper proposes CK-PLUG, a plug-and-play, training-free decoding-stage method. It uses "Confidence Gain (CG)" to detect conflicts between parametric knowledge and retrieved context at the token level, then blends "parameter-side" and "context-side" probability distributions using a single hyperparameter $\alpha$. This enables continuous, bidirectional, and controllable adjustment between "the model's own memory" and "retrieved context"—allowing the Memory Recall (MR) on LLaMA3-8B to be tuned anywhere between 9.9% and 71.9% while maintaining generation fluency.

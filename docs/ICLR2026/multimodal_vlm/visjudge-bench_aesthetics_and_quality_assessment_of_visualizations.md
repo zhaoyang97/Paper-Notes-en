@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: f165f44ecf251bcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/visjudge-bench_aesthetics_and_quality_assessment_of_visualizations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/visjudge-bench_aesthetics_and_quality_assessment_of_visualizations/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisJudge-Bench: Aesthetics and Quality Assessment of Visualizations
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: f165f44ecf251bcd
 - **Code**: [GitHub](https://github.com/HKUSTDial/VisJudgeBench)
 - **Area**: Multimodal Large Language Models / Visualization Quality Assessment
 - **Keywords**: Visualization Evaluation, Aesthetic Quality, MLLM-as-a-Judge, Data Visualization, benchmark
+- **Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/visjudge-bench_aesthetics_and_quality_assessment_of_visualizations/](https://en.papernotes.org/ICLR2026/multimodal_vlm/visjudge-bench_aesthetics_and_quality_assessment_of_visualizations/)
 
 ## TL;DR
 

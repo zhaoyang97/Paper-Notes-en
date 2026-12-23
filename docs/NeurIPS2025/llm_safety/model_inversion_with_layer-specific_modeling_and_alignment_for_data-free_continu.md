@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d626e8a9a05f98fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Inversion with Layer-Specific Modeling and Alignment for Data-Free Continual Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26311](https://arxiv.org/abs/2510.26311)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Model inversion, data-free continual learning, per-layer optimization, feature alignment, privacy preservation
+**Keywords**: Model inversion, data-free continual learning, per-layer optimization, feature alignment, privacy preservation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/](https://en.papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/)  
 
 ## TL;DR
 

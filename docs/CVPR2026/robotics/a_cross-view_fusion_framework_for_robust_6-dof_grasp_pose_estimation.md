@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c4e7992f9b853e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Cross-view Fusion Framework for Robust 6-DoF Grasp Pose Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_A_Cross-view_Fusion_Framework_for_Robust_6-DoF_Grasp_Pose_Estimation_CVPR_2026_paper.html)  
 **Code**: Available (Open sourced per paper, link in GitHub body)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: 6-DoF Grasping, Cross-view Fusion, Self-supervised Contrastive Learning, Point Cloud Registration, Cylindrical Coordinates
+**Keywords**: 6-DoF Grasping, Cross-view Fusion, Self-supervised Contrastive Learning, Point Cloud Registration, Cylindrical Coordinates  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/](https://en.papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/)  
 
 ## TL;DR
 Addressing the issue of unstable 6-DoF grasping caused by occluded geometric information in "corner views" of single-view point clouds, this paper proposes a **post-fusion** framework utilizing an **auxiliary view** captured easily by a robotic arm. By employing self-supervised contrastive learning, cross-view point features are mapped to be "spatially consistent + directionally discriminable." A "Cross-view Aligned Cylindrical Integration" module fuses geometry from two views within a grasp-related cylindrical neighborhood. On GraspNet-1Billion, the Seen split AP reaches 74.08 (RealSense, +3.55 Gain), with a 96% clearing success rate on a real robotic arm.

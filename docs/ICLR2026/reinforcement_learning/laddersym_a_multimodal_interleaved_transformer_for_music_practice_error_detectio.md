@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44f33a81218e372f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # LadderSym: A Multimodal Interleaved Transformer for Music Practice Error Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.08580](https://arxiv.org/abs/2510.08580)  
 **Code**: [GitHub](https://github.com/ben2002chou/LadderSYM)  
 **Area**: Reinforcement Learning  
-**Keywords**: Music Practice Error Detection, Multimodal Fusion, Cross-attention, Symbolic Prompting, Alignment Module
+**Keywords**: Music Practice Error Detection, Multimodal Fusion, Cross-attention, Symbolic Prompting, Alignment Module  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/](https://en.papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/)  
 
 ## TL;DR
 The LadderSym architecture is proposed to solve music practice error detection. By overcoming alignment deficiencies in late fusion via an interleaved cross-stream alignment module (Ladder) and reducing frequency ambiguity in pure audio scores with symbolic score prompting (Sym), it improves the omission F1 from 26.8% to 56.3% on MAESTRO-E.

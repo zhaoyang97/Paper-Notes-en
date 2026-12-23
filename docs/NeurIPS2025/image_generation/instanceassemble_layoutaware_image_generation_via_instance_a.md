@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a109177f1ec6e4cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/instanceassemble_layoutaware_image_generation_via_instance_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/instanceassemble_layoutaware_image_generation_via_instance_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # InstanceAssemble: Layout-Aware Image Generation via Instance Assembling Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16691](https://arxiv.org/abs/2509.16691)  
 **Code**: [https://github.com/FireRedTeam/InstanceAssemble](https://github.com/FireRedTeam/InstanceAssemble)  
 **Area**: Object Detection
-**Keywords**: layout-to-image, instance assembling attention, DiT, LoRA, DenseLayout benchmark
+**Keywords**: layout-to-image, instance assembling attention, DiT, LoRA, DenseLayout benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/instanceassemble_layoutaware_image_generation_via_instance_a/](https://en.papernotes.org/NeurIPS2025/image_generation/instanceassemble_layoutaware_image_generation_via_instance_a/)  
 
 ## TL;DR
 

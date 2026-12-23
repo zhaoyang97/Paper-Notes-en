@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f91bf25180dce47d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # RobustSpring: Benchmarking Robustness to Image Corruptions for Optical Flow, Scene Flow and Stereo
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RebPBMrMmk](https://openreview.net/forum?id=RebPBMrMmk)  
 **Code**: Integrated into [https://spring-benchmark.org/](https://spring-benchmark.org/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Optical Flow, Scene Flow, Stereo Matching, Robustness Benchmark, Image Corruption
+**Keywords**: Optical Flow, Scene Flow, Stereo Matching, Robustness Benchmark, Image Corruption  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/](https://en.papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/)  
 
 ## TL;DR
 Ours proposes RobustSpring—the first benchmark for image corruption robustness in optical flow, scene flow, and stereo matching (dense matching). It injects 20 corruptions into the high-resolution Spring dataset in a temporal, stereo, and depth-consistent manner. Equipped with a Lipschitz-based robustness metric decoupled from accuracy, it evaluates 17 models, revealing hidden weaknesses where "high accuracy $\neq$ high robustness."

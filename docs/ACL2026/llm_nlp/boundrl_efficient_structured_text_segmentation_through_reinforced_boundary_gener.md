@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbfe9cd12e04192a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/boundrl_efficient_structured_text_segmentation_through_reinforced_boundary_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/boundrl_efficient_structured_text_segmentation_through_reinforced_boundary_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoundRL: Efficient Structured Text Segmentation through Reinforced Boundary Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.20151](https://arxiv.org/abs/2510.20151)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Structured Text Segmentation, Boundary Generation, RLVR, Entropy Collapse, Intermediate Candidates
+**Keywords**: Structured Text Segmentation, Boundary Generation, RLVR, Entropy Collapse, Intermediate Candidates  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/boundrl_efficient_structured_text_segmentation_through_reinforced_boundary_gener/](https://en.papernotes.org/ACL2026/llm_nlp/boundrl_efficient_structured_text_segmentation_through_reinforced_boundary_gener/)  
 
 ## TL;DR
 

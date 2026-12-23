@@ -12,13 +12,18 @@ tags:
 date: 2026-12-19
 content_hash: 0a8500d7c1546745
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disaggregated Quantization: Specializing LLM Prefill and Decode
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.26333](https://arxiv.org/abs/2609.26333)  
 **OpenReview**: [https://openreview.net/forum?id=pBIUl16cPA](https://openreview.net/forum?id=pBIUl16cPA)  
 **Area**: Model Compression  
-**Keywords**: Model Quantization, Disaggregated Inference, NVFP4, Weight Offloading, Quantization-Aware Distillation
+**Keywords**: Model Quantization, Disaggregated Inference, NVFP4, Weight Offloading, Quantization-Aware Distillation  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode/](https://en.papernotes.org/ICLR2027/model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode/)  
 
 ## TL;DR
 This paper introduces Disaggregated Quantization (DQ), a phase-aware quantization framework that specializes compute formats, weights, and storage residency independently for compute-bound prefill and memory-bound decode, substantially improving 1–4-bit accuracy while delivering up to 1.78x TTFT speedup with zero extra device weight memory via SSD streaming.

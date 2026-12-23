@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d94e392a0ffed02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/high-precision_dichotomous_image_segmentation_via_depth_integrity-prior_and_fine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/high-precision_dichotomous_image_segmentation_via_depth_integrity-prior_and_fine/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Precision Dichotomous Image Segmentation via Depth Integrity-Prior and Fine-Grained Patch Strategy
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_High-Precision_Dichotomous_Image_Segmentation_via_Depth_Integrity-Prior_and_Fine-Grained_Patch_CVPR_2026_paper.html)  
 **Code**: https://tennine2077.github.io/PDFNet.github.io/ (Available)  
 **Area**: Dichotomous Image Segmentation / High-Precision Segmentation  
-**Keywords**: Dichotomous Image Segmentation (DIS), Pseudo-depth Prior, Cross-modal Attention, Fine-grained Patching, High-resolution Segmentation
+**Keywords**: Dichotomous Image Segmentation (DIS), Pseudo-depth Prior, Cross-modal Attention, Fine-grained Patching, High-resolution Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/high-precision_dichotomous_image_segmentation_via_depth_integrity-prior_and_fine/](https://en.papernotes.org/CVPR2026/segmentation/high-precision_dichotomous_image_segmentation_via_depth_integrity-prior_and_fine/)  
 
 ## TL;DR
 Addressing the dilemma in high-precision Dichotomous Image Segmentation (DIS) where "non-diffusion models are fast but semantically weak, while diffusion models are accurate but heavy and slow," this paper observes that complete objects in depth maps exhibit "low variance, smooth interiors, and sharp boundaries," while the background shows "high variance and chaos." Termed the **depth integrity-prior**, the authors utilize a pre-existing monocular depth estimation model (DAM-v2) to generate pseudo-depth as a new modality. Combined with the cross-modal fusion network PDFNet, a depth integrity loss, and an 8×8 fine-grained patch strategy, the method achieves SOTA results on DIS-VD with $F^{max}_\beta=0.915$ using less than half the parameters of diffusion-based methods.

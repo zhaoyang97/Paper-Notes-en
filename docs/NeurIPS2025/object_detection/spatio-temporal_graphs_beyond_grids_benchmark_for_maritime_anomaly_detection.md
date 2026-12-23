@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17b5bed26ce0d6ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatio-Temporal Graphs Beyond Grids: Benchmark for Maritime Anomaly Detection
 
 **Conference**: NeurIPS 2025 (Workshop: AI for Science)  
 **arXiv**: [2512.20086](https://arxiv.org/abs/2512.20086)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: maritime anomaly detection, spatio-temporal graphs, non-grid environments, LLM agents, AIS data
+**Keywords**: maritime anomaly detection, spatio-temporal graphs, non-grid environments, LLM agents, AIS data  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/](https://en.papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/)  
 
 ## TL;DR
 This paper proposes the first graph anomaly detection benchmark for non-grid spatio-temporal systems in the maritime domain. It extends the OMTAD dataset to support node/edge/graph-level anomaly detection, and plans to employ LLM agents for trajectory synthesis and anomaly injection.

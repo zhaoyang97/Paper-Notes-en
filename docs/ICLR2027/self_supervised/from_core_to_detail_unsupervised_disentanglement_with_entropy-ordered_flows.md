@@ -15,13 +15,17 @@ content_hash: a5ad8d0cf72300a2
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Core to Detail: Unsupervised Disentanglement with Entropy-Ordered Flows
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.06940](https://arxiv.org/abs/2602.06940)  
 **OpenReview**: [https://openreview.net/forum?id=gXi2tEYJiw](https://openreview.net/forum?id=gXi2tEYJiw)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Unsupervised Disentanglement, Normalizing Flows, Independent Mechanism Analysis, Manifold Entropy, Nonlinear PCA
+**Keywords**: Unsupervised Disentanglement, Normalizing Flows, Independent Mechanism Analysis, Manifold Entropy, Nonlinear PCA  
+**Web**: [https://en.papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/](https://en.papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/)  
 
 ## TL;DR
 This paper introduces Entropy-Ordered Flows (EOFlows), a bijective normalizing flow framework that combines a stochastic Hadamard orthogonality regularizer with noise inflation to achieve unsupervised geometric disentanglement and post-hoc manifold-entropy ordering at image scale, reproducing up to 154 sparse, interpretable features across random seeds on CelebA (an order of magnitude more than tuned $\beta$-VAE variants).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38bb4bd472dd9c90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23141](https://arxiv.org/abs/2509.23141)  
 **Code**: [opendatalab/Earth-Agent](https://github.com/opendatalab/Earth-Agent)  
 **Area**: Remote Sensing / LLM Agent  
-**Keywords**: Earth Observation, Agent Framework, MCP Tool Ecosystem, Multimodal Remote Sensing, benchmark
+**Keywords**: Earth Observation, Agent Framework, MCP Tool Ecosystem, Multimodal Remote Sensing, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/](https://en.papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/)  
 
 ## TL;DR
 Earth-Agent is the first Earth Observation (EO) Agent framework based on the Model Context Protocol (MCP) tool ecosystem. it unifies RGB and spectral remote sensing data, achieving cross-modal, multi-step, and quantitative spatio-temporal reasoning by dynamically invoking 104 expert tools. The proposed Earth-Bench benchmark includes 248 expert tasks and 13,729 images. Experiments demonstrate that Earth-Agent significantly outperforms general-purpose Agents and remote sensing MLLMs.

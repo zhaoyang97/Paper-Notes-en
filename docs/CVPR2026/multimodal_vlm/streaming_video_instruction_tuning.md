@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4eb85ea95400613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/streaming_video_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/streaming_video_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Video Instruction Tuning (Streamo)
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_Streaming_Video_Instruction_Tuning_CVPR_2026_paper.html)  
 **Code**: None (Paper states code/model/dataset will be released)  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Streaming Video Understanding, Video Large Language Models, Instruction Tuning, Response Timing Decision, Focal Loss
+**Keywords**: Streaming Video Understanding, Video Large Language Models, Instruction Tuning, Response Timing Decision, Focal Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/streaming_video_instruction_tuning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/streaming_video_instruction_tuning/)  
 
 ## TL;DR
 Streamo integrates the decision of "when to speak" directly into the next-token prediction of video large models. By using three state tokens (Silence/Standby/Response), the model judges response timing frame-by-frame. Combined with a 465,000-sample multi-task streaming instruction dataset for end-to-end training, it transforms offline video models into online assistants capable of real-time narration, localization, and QA, outperforming the previous Prev. SOTA Dispider by 13.83% on OVO-Bench.

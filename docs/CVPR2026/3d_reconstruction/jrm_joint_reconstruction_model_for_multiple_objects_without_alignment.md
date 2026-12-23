@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2f3957c1a420140c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/jrm_joint_reconstruction_model_for_multiple_objects_without_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/jrm_joint_reconstruction_model_for_multiple_objects_without_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # JRM: Joint Reconstruction Model for Multiple Objects without Alignment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2f3957c1a420140c
 **Code**: Project Page https://qiruiw.github.io/jrm  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Object-centric reconstruction, Flow-matching generation, Repeated objects, Implicit aggregation, Articulated objects  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/jrm_joint_reconstruction_model_for_multiple_objects_without_alignment/](https://en.papernotes.org/CVPR2026/3d_reconstruction/jrm_joint_reconstruction_model_for_multiple_objects_without_alignment/)  
 
 ## TL;DR
 JRM reformulates the reconstruction problem of "the same object being repeatedly observed in a scene" as **personalized generation**. By using a 3D flow-matching model to implicitly aggregate multiple unaligned observations in the latent space, it jointly reconstructs a group of objects without explicit matching or rigid registration. This approach is more robust to association errors and articulated deformations, outperforming independent reconstruction and alignment-based baselines.

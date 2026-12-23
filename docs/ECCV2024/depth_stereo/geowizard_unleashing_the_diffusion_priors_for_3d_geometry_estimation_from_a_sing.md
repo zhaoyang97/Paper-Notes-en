@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1418ddccd55ce407
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoWizard: Unleashing the Diffusion Priors for 3D Geometry Estimation from a Single Image
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12013](https://arxiv.org/abs/2403.12013)  
 **Code**: [https://github.com/fuxiao0719/GeoWizard](https://github.com/fuxiao0719/GeoWizard)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Depth Estimation, Normal Estimation, Diffusion Priors, Joint Estimation, Scene Distribution Decoupling
+**Keywords**: Depth Estimation, Normal Estimation, Diffusion Priors, Joint Estimation, Scene Distribution Decoupling  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/](https://en.papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0ff6c0b659acbf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Fidelity Mobile Avatars with Pruned Local Blendshapes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01854](https://arxiv.org/abs/2605.01854)  
 **Code**: https://gapszju.github.io/webavatar/ (Available)  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, Digital Human, Blendshape Pruning, Mobile Rendering, WebGPU
+**Keywords**: 3D Gaussian Splatting, Digital Human, Blendshape Pruning, Mobile Rendering, WebGPU  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/](https://en.papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/)  
 
 ## TL;DR
 This work pushes the pose-dependent appearance decoding of 3DGS-based full-body digital humans to the extreme using "local linear blendshapes + 90% blendshape pruning." Through end-to-end training (without pre-trained large models), it achieves 2K resolution at 120 FPS in mobile browsers with a model size of only 19.4 MB.

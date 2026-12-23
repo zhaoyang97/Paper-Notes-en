@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d82e916aa645d14a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLAY: Geometry-Aware Spherical Linearized Attention with Yat-Kernel
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d82e916aa645d14a
 **Code**: None  
 **Area**: Linear Attention / Transformer Efficiency / Long Context Modeling / Kernel Methods  
 **Keywords**: Yat-kernel, Spherical Normalization, Bernstein's Theorem, Positive Random Features, Gauss–Laguerre Quadrature  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/](https://en.papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/)  
 
 ## TL;DR
 SLAY linearizes the Yat-kernel, inspired by the physical "inverse-square interaction," through a four-step sequence: (1) spherical normalization, (2) Laplace integral representation via Bernstein's Theorem, (3) Gauss-Laguerre quadrature, and (4) tensor product positive random features of polynomial and exponential kernels. This achieves $O(L)$ time complexity with performance nearly indistinguishable from softmax attention.

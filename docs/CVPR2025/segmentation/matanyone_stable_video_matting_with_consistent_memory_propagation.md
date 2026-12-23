@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ab7a17d3e8f8ebd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/matanyone_stable_video_matting_with_consistent_memory_propagation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/matanyone_stable_video_matting_with_consistent_memory_propagation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatAnyone: Stable Video Matting with Consistent Memory Propagation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.14677](https://arxiv.org/abs/2501.14677)  
 **Code**: [https://pq-yang.github.io/projects/MatAnyone](https://pq-yang.github.io/projects/MatAnyone)  
 **Area**: Video Matting / Segmentation  
-**Keywords**: Video Matting, Memory Propagation, Region-Adaptive Fusion, alpha matte, Object Specification
+**Keywords**: Video Matting, Memory Propagation, Region-Adaptive Fusion, alpha matte, Object Specification  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/matanyone_stable_video_matting_with_consistent_memory_propagation/](https://en.papernotes.org/CVPR2025/segmentation/matanyone_stable_video_matting_with_consistent_memory_propagation/)  
 
 ## TL;DR
 

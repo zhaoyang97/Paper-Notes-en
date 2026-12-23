@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc6fa3e97cb5688a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional-ARC: Assessing Systematic Generalization in Abstract Spatial Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2504.01445](https://arxiv.org/abs/2504.01445)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP  
-**Keywords**: systematic generalization, meta-learning for compositionality, ARC, abstract reasoning, few-shot learning
+**Keywords**: systematic generalization, meta-learning for compositionality, ARC, abstract reasoning, few-shot learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/](https://en.papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/)  
 
 ## TL;DR
 The authors propose the Compositional-ARC dataset to evaluate the systematic generalization capabilities of models in abstract spatial reasoning—specifically, generalizing from known basic geometric transformations (e.g., translation, rotation) to unseen combinations of these transformations. An MLC-trained encoder-decoder model with only 5.7M parameters reaches 78.26% on systematic tasks, matching the performance of the ARC Prize 2024 winner's 8B model + TTT, while significantly outperforming GPT-4o and o3-mini (<3%).

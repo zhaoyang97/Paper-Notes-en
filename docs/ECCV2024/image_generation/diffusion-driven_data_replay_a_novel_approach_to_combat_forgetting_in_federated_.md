@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e367844ec9ea2575
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-Driven Data Replay: A Novel Approach to Combat Forgetting in Federated Class Continual Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.01128](https://arxiv.org/abs/2409.01128)  
 **Code**: [Yes (GitHub)](https://github.com/jinglin-liang/DDDR)  
 **Area**: Diffusion Models / Federated Learning  
-**Keywords**: Federated Class Continual Learning, Catastrophic Forgetting, Diffusion Models, Data Replay, Contrastive Learning
+**Keywords**: Federated Class Continual Learning, Catastrophic Forgetting, Diffusion Models, Data Replay, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/](https://en.papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/)  
 
 ## TL;DR
 

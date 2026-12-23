@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4caecd7a75c3043c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gazing at Rewards: Eye Movements as a Lens into Human and AI Decision-Making in Hybrid Visual Foraging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.09176](https://arxiv.org/abs/2411.09176)  
 **Code**: [https://github.com/ZhangLab-DeepNeuroCogLab/visual-forager](https://github.com/ZhangLab-DeepNeuroCogLab/visual-forager)  
 **Area**: Reinforcement Learning  
-**Keywords**: Visual search, eye movement modeling, reinforcement learning, gaze strategy, hybrid search
+**Keywords**: Visual search, eye movement modeling, reinforcement learning, gaze strategy, hybrid search  
+**Web**: [https://en.papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/](https://en.papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/)  
 
 ## TL;DR
 The Visual Forager (VF) model is proposed, which simulates human eye-movement strategies in hybrid visual search tasks through target feature modulation, target value modulation, and a ViT-based Actor-Critic decision-making network. It achieves a normalized score of 72.6% (compared to 87.4% for humans), with a saccade amplitude difference of only 0.01° (4.06° vs. 4.05° for humans), revealing for the first time how target value and prevalence jointly influence human search decisions.

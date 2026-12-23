@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 765a2a4e95550a71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Generalization of Stochastic Gradient Adam in Learning Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11354](https://arxiv.org/abs/2510.11354)  
 **Code**: None  
 **Area**: Optimization Theory / Deep Learning Theory
-**Keywords**: Adam, AdamW, batch size, weight decay, generalization, feature learning
+**Keywords**: Adam, AdamW, batch size, weight decay, generalization, feature learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/](https://en.papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/)  
 
 ## TL;DR
 This work presents the first theoretical analysis of the generalization behavior of mini-batch Adam. It proves that large-batch Adam/AdamW converges to solutions with high test error even with weight decay, whereas small-batch variants achieve near-zero test error through a combination of implicit regularization from stochastic gradients and explicit regularization from weight decay. Moreover, the effective weight decay upper bound for Adam is strictly smaller than that for AdamW.

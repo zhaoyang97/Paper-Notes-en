@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c0af046a3d147d07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # ColorFLUX: A Structure-Color Decoupling Framework for Old Photo Colorization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c0af046a3d147d07
 **Code**: None (Not publicly available)  
 **Area**: Image Restoration / Diffusion Models  
 **Keywords**: Old photo colorization, structure-color decoupling, FLUX diffusion, progressive DPO, visual semantic prompt  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/](https://en.papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/)  
 
 ## TL;DR
 ColorFLUX decouples "structure preservation" and "color completion" into two mutually frozen training stages. This allows the FLUX generative diffusion model to learn accurate semantic colorization without interference from structural tasks. Subsequently, a coarse-to-fine progressive DPO post-training corrects fading unique to old photos, surpassing existing open-source and closed-source commercial models on both synthetic and real old photos.

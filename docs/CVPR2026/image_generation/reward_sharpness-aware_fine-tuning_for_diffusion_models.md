@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64b8324e7435a345
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/reward_sharpness-aware_fine-tuning_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/reward_sharpness-aware_fine-tuning_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Sharpness-Aware Fine-Tuning for Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Reward_Sharpness-Aware_Fine-Tuning_for_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation / RLHF Alignment  
-**Keywords**: Reward hacking, Diffusion model fine-tuning, Sharpness-Aware, Adversarial robustness, Plug-and-play
+**Keywords**: Reward hacking, Diffusion model fine-tuning, Sharpness-Aware, Adversarial robustness, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/reward_sharpness-aware_fine-tuning_for_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/reward_sharpness-aware_fine-tuning_for_diffusion_models/)  
 
 ## TL;DR
 This paper diagnoses "reward hacking" (where reward scores increase while visual quality degrades) in Reward-Directed Reinforcement Learning (RDRL) for diffusion models as a form of "adversarial attack." The core issue is that reward models lack robustness in directions where their loss surfaces are steep. To address this, RSA-FT is proposed. Instead of retraining the reward model, it utilizes the gradient of a "smoothed" reward model. This is achieved by simultaneously applying perturbations in the **image space** (adversarial input perturbation) and **parameter space** (SAM-style weight perturbation) to find the local worst reward. This dual approach significantly mitigates reward hacking and can be integrated as a plug-and-play module into various RDRL frameworks such as ReFL, DRaFT-K, AlignProp, and DRTune across multiple diffusion backbones.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 87d06c7e9c296847
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Removal of Hallucination on Hallucination: Debate-Augmented RAG
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 87d06c7e9c296847
 **Code**: [GitHub](https://github.com/Huenao/Debate-Augmented-RAG)  
 **Area**: Hallucination Detection  
 **Keywords**: Retrieval-Augmented Generation, Hallucination Elimination, Multi-Agent Debate, Training-Free, Factual Accuracy  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/](https://en.papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/)  
 
 ## TL;DR
 DRAG (Debate-Augmented RAG) proposes introducing a Multi-Agent Debate (MAD) mechanism in both the retrieval and generation stages of RAG systems. Through a structured process of proponent-opponent debate and judge arbitration, it eliminates the "hallucination on hallucination" problem caused by erroneous retrieval, significantly improving factual accuracy across six QA benchmarks.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2c802e8b2b99599f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mindref_mimicking_human_memory_hierarchical_reference_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mindref_mimicking_human_memory_hierarchical_reference_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindRef: Mimicking Human Memory for Hierarchical Reference Retrieval with Fine-Grained Location Awareness
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.17010](https://arxiv.org/abs/2402.17010)  
 **Area**: Knowledge-Intensive Retrieval / Generative Retrieval  
-**Keywords**: Generative Retrieval, Parametric Knowledge, Hierarchical Recall, Constrained Decoding, FM-Index
+**Keywords**: Generative Retrieval, Parametric Knowledge, Hierarchical Recall, Constrained Decoding, FM-Index  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mindref_mimicking_human_memory_hierarchical_reference_retrieval/](https://en.papernotes.org/ACL2025/llm_nlp/mindref_mimicking_human_memory_hierarchical_reference_retrieval/)  
 
 ## TL;DR
 

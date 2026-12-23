@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4a5975d4a58f6b52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Map Learning via Non-Gradient Vector Flow
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4a5975d4a58f6b52
 **Code**: TBD  
 **Area**: Image Generation / Diffusion and Flow Model Acceleration  
 **Keywords**: flow map, consistency model, few-step sampling, stop-gradient, non-conservative dynamics, JVP  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/](https://en.papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/)  
 
 ## TL;DR
 SGFlow utilizes a partial differential equation (PDE) identity containing only Jacobian-vector products (JVP)—without model inversion—to transform flow map learning into a non-conservative dynamics objective with stop-gradients. Training from scratch ensures the true flow map is the unique stationary point, achieving few-step sampling on CIFAR-10 with lower memory usage and superior FID.

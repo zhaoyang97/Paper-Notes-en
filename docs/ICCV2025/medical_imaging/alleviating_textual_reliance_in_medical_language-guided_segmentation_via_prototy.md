@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89ccedae42f61af5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alleviating Textual Reliance in Medical Language-guided Segmentation via Prototype-driven Semantic Approximation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.11055](https://arxiv.org/abs/2507.11055)  
 **Code**: [https://github.com/ShuchangYe-bib/ProLearn](https://github.com/ShuchangYe-bib/ProLearn)  
 **Area**: Medical Image Segmentation / Multimodal Learning
-**Keywords**: Medical image segmentation, language-guided segmentation, prototype learning, textual reliance, semantic approximation
+**Keywords**: Medical image segmentation, language-guided segmentation, prototype learning, textual reliance, semantic approximation  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/](https://en.papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/)  
 
 ## TL;DR
 This paper proposes ProLearn, a framework that introduces a Prototype-driven Semantic Approximation (PSA) module to fundamentally alleviate textual reliance in medical language-guided segmentation. The prototype space is initialized from a small number of image-text pairs; thereafter, both training and inference require no text input. ProLearn maintains strong performance under 1% text availability (QaTa-COV19 Dice = 0.857), with parameters 1000× fewer than LLM-based solutions and inference speed 100× faster.

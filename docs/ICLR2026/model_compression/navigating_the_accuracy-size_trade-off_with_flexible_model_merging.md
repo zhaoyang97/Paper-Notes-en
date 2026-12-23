@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cca116aa649dcac9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Navigating the Accuracy-Size Trade-Off with Flexible Model Merging
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cca116aa649dcac9
 **Code**: [https://github.com/sacs-epfl/flexmerge](https://github.com/sacs-epfl/flexmerge)  
 **Area**: Model Merging / Model Compression / Multi-task Learning  
 **Keywords**: Model Merging, Data-free Merging, Accuracy-Size Trade-off, Task Vectors, Block-level Greedy Merging  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/](https://en.papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/)  
 
 ## TL;DR
 This paper proposes FLEXMERGE, a data-free model merging framework that decomposes each fine-tuned model into sequential blocks and greedily merges them in pairs based on block-level cosine similarity. This approach generates models of any size (including decimals) between "1× single merged model" and "M× retaining all models," providing the first systematic characterization of the "accuracy-size" trade-off curve for different merging algorithms.

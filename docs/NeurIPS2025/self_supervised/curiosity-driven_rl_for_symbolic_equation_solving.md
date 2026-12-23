@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab1bcc79b6d7626f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curiosity-driven RL for Symbolic Equation Solving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17022](https://arxiv.org/abs/2510.17022)  
 **Code**: None  
 **Area**: Self-Supervised
-**Keywords**: Reinforcement Learning, Symbolic Mathematics, Curiosity-driven Exploration, PPO, Expression Tree
+**Keywords**: Reinforcement Learning, Symbolic Mathematics, Curiosity-driven Exploration, PPO, Expression Tree  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/](https://en.papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5327d82ea5bf3d92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Impact of Scaling Training Data on Adversarial Robustness
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25927](https://arxiv.org/abs/2509.25927)  
 **Code**: None  
 **Area**: Audio/Speech (Adversarial Robustness)
-**Keywords**: Adversarial Robustness, Scaling Laws, Black-box Attacks, Data Quality, Vision Models
+**Keywords**: Adversarial Robustness, Scaling Laws, Black-box Attacks, Data Quality, Vision Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/](https://en.papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/)  
 
 ## TL;DR
 

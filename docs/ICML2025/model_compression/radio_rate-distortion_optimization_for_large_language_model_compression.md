@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fc0c2f053d7cae8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # RADIO: Rate-Distortion Optimization for Large Language Model Compression
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.03031](https://arxiv.org/abs/2505.03031)  
 **Code**: No public code  
 **Area**: Model Compression / LLM Quantization  
-**Keywords**: Rate-Distortion Theory, Post-Training Quantization, Rate-Distortion Optimization, LLM Compression, Information Theory
+**Keywords**: Rate-Distortion Theory, Post-Training Quantization, Rate-Distortion Optimization, LLM Compression, Information Theory  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/](https://en.papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/)  
 
 ## TL;DR
 Starting from the rate-distortion theory in information theory, RADIO establishes a theoretical foundation for LLM quantization and proposes a concise quantization technique based on rate-distortion optimization. This technique can be scaled to models with hundreds of billions of parameters and allows users to flexibly specify the target model size or accuracy for post-training compression.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 47663a8ebc13b57f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Talk, Evaluate, Diagnose: User-aware Agent Evaluation with Automated Error Analysis
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 47663a8ebc13b57f
 **Code**: [GitHub](https://github.com/SAP-samples/agent-quality-inspect)  
 **Area**: LLM Evaluation  
 **Keywords**: Agent evaluation, User-aware, LLM-as-judge, Error analysis, Efficiency metrics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis/](https://en.papernotes.org/ICLR2026/llm_evaluation/talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis/)  
 
 ## TL;DR
 

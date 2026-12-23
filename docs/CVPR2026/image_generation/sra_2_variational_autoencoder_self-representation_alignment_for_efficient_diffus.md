@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ab442c8fee3e0d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRA 2: Variational Autoencoder Self-Representation Alignment for Efficient Diffusion Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SRA_2_Variational_Autoencoder_Self_Representation_Alignment__for_Efficient_Diffusion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion Transformer, Training Acceleration, Representation Alignment, VAE Features, SiT
+**Keywords**: Diffusion Transformer, Training Acceleration, Representation Alignment, VAE Features, SiT  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/](https://en.papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/)  
 
 ## TL;DR
 SRA 2 directly utilizes the existing SD-VAE encoding features from the first stage of latent diffusion as supervision signals. By using a lightweight MLP to project intermediate SiT features for alignment, it accelerates diffusion Transformer training convergence by up to $7\times$ with only a 4% increase in GFLOPs, without introducing external representation encoders or maintaining a dual-model teacher.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31f83d81edf88239
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12167](https://arxiv.org/abs/2605.12167)  
 **Code**: https://logosroboticsgroup.github.io/MoLA (Available)  
 **Area**: Robotics  
-**Keywords**: Latent Actions, Inverse Dynamics, Video Generation, Robot Manipulation, Modality-aware
+**Keywords**: Latent Actions, Inverse Dynamics, Video Generation, Robot Manipulation, Modality-aware  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/](https://en.papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/)  
 
 ## TL;DR
 MoLA utilizes a set of "Modality-aware Inverse Dynamics Models (IDM)" pre-trained on large-scale robotic data to translate future frames predicted by a video generation model into three-way discrete latent actions (semantic, depth, and optical flow). A policy head then performs control based on these action-centric representations, making the "imagine-execute" interface both stable and precise across CALVIN, LIBERO, LIBERO-Plus, and real UR5e platforms.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7b9255a98822b63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Logical Hypothesis Generation for Abductive Reasoning in Knowledge Graphs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oTgJg0M9kY](https://openreview.net/forum?id=oTgJg0M9kY)  
 **Code**: https://github.com/HKUST-KnowComp/CtrlHGen  
 **Area**: Knowledge Graph Reasoning / Abductive Reasoning / Controllable Generation  
-**Keywords**: Knowledge Graphs, Abductive Reasoning, Logical Hypothesis Generation, Controllable Generation, Reinforcement Learning (GRPO)
+**Keywords**: Knowledge Graphs, Abductive Reasoning, Logical Hypothesis Generation, Controllable Generation, Reinforcement Learning (GRPO)  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/](https://en.papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/)  
 
 ## TL;DR
 This paper proposes CtrlHGen, upgrading abductive reasoning on knowledge graphs (inferring rational logical hypotheses from observed entities) into a "controllable" task. This allows users to specify the semantic direction and structural complexity of hypotheses. Through data augmentation via sub-logic decomposition, it mitigates the "scarcity of long hypothesis samples." By using a smooth semantic reward involving Dice/Overlap alongside a condition-following reward, it addresses "reward oversensitivity." On three KG datasets, CtrlHGen demonstrates better adherence to control signals and superior semantic similarity compared to baselines.

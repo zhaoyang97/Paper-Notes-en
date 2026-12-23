@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bde16388c61a786
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAEMark: Steering Personalized Multilingual LLM Watermarks with Sparse Autoencoders
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.08211](https://arxiv.org/abs/2508.08211)  
 **Code**: [Project Page](https://zhuohaoyu.github.io/SAEMark)  
 **Area**: AI Safety
-**Keywords**: LLM Watermarking, Sparse Autoencoders, Multilingual Watermarking, Black-box Watermarking, Personalized Attribution
+**Keywords**: LLM Watermarking, Sparse Autoencoders, Multilingual Watermarking, Black-box Watermarking, Personalized Attribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/](https://en.papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/)  
 
 ## TL;DR
 

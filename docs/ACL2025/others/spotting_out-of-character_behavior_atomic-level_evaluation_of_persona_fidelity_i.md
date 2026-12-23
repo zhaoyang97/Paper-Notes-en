@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ac9a2b16c6862b61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/spotting_out-of-character_behavior_atomic-level_evaluation_of_persona_fidelity_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/spotting_out-of-character_behavior_atomic-level_evaluation_of_persona_fidelity_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spotting Out-of-Character Behavior: Atomic-Level Evaluation of Persona Fidelity in Open-Ended Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.19352](https://arxiv.org/abs/2506.19352)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: persona fidelity, LLM evaluation, personality, out-of-character, atomic evaluation
+**Keywords**: persona fidelity, LLM evaluation, personality, out-of-character, atomic evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/others/spotting_out-of-character_behavior_atomic-level_evaluation_of_persona_fidelity_i/](https://en.papernotes.org/ACL2025/others/spotting_out-of-character_behavior_atomic-level_evaluation_of_persona_fidelity_i/)  
 
 ## TL;DR
 

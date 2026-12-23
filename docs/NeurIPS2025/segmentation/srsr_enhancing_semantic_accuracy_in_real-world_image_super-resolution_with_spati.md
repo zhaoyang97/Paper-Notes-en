@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d5f79a9fcb325fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/srsr_enhancing_semantic_accuracy_in_real-world_image_super-resolution_with_spati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/srsr_enhancing_semantic_accuracy_in_real-world_image_super-resolution_with_spati/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRSR: Enhancing Semantic Accuracy in Real-World Image Super-Resolution with Spatially Re-Focused Text-Conditioning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22534](https://arxiv.org/abs/2510.22534)  
 **Code**: N/A  
 **Area**: Image Segmentation
-**Keywords**: Super-Resolution, Semantic Accuracy, Cross-Attention, Classifier-Free Guidance, Plug-and-Play
+**Keywords**: Super-Resolution, Semantic Accuracy, Cross-Attention, Classifier-Free Guidance, Plug-and-Play  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/srsr_enhancing_semantic_accuracy_in_real-world_image_super-resolution_with_spati/](https://en.papernotes.org/NeurIPS2025/segmentation/srsr_enhancing_semantic_accuracy_in_real-world_image_super-resolution_with_spati/)  
 
 ## TL;DR
 

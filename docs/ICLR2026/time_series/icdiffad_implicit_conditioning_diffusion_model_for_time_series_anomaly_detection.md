@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a6504c2cce8833a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICDiffAD: Implicit Conditioning Diffusion Model for Time Series Anomaly Detection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a6504c2cce8833a4
 **Code**: TBD  
 **Area**: Time Series Anomaly Detection / Diffusion Models  
 **Keywords**: Time Series Anomaly Detection, Diffusion Models, SNR Noise Scheduling, Implicit Conditioning Generation, Input-Consistent Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/](https://en.papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/)  
 
 ## TL;DR
 Addressing the inherent stochasticity issues in diffusion models for time series anomaly detection—such as "random reconstruction from Gaussian noise" and "reconstructing sine waves as cosine waves"—ICDiffAD utilizes a Signal-to-Noise Ratio (SNR) based noise scheduler and a per-sample implicit conditioning mechanism. This allows the reverse diffusion to start from a "partially corrupted input" rather than pure noise, achieving input-consistent reconstruction while maintaining generative flexibility, thereby reducing the false positive rate by 60%.

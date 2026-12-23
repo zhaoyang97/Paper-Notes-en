@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6214e44c68fdccf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/training_data_provenance_verification_did_your_model_use_synthetic_data_from_my_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/training_data_provenance_verification_did_your_model_use_synthetic_data_from_my_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Data Provenance Verification: Did Your Model Use Synthetic Data from My Generative Model for Training?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.09122](https://arxiv.org/abs/2503.09122)  
 **Code**: [GitHub](https://github.com/xieyc99/TrainProVe)  
 **Area**: Image Generation  
-**Keywords**: Data Provenance, Intellectual Property Protection, Diffusion Models, Hypothesis Testing, Synthetic Data
+**Keywords**: Data Provenance, Intellectual Property Protection, Diffusion Models, Hypothesis Testing, Synthetic Data  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/training_data_provenance_verification_did_your_model_use_synthetic_data_from_my_/](https://en.papernotes.org/CVPR2025/image_generation/training_data_provenance_verification_did_your_model_use_synthetic_data_from_my_/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7d8f2a1b9e0c345a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/why_muon_outperforms_adam_a_curvature_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/why_muon_outperforms_adam_a_curvature_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Muon Outperforms Adam: A Curvature Perspective
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: 7d8f2a1b9e0c345a
 **Code**: [https://github.com/KellerJordan/modded-nanogpt](https://github.com/KellerJordan/modded-nanogpt)  
 **Area**: Optimization  
 **Keywords**: Muon optimizer, Adam, curvature perspective, normalized directional sharpness, Hessian spectrum  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/why_muon_outperforms_adam_a_curvature_perspective/](https://en.papernotes.org/NeurIPS2026/optimization/why_muon_outperforms_adam_a_curvature_perspective/)  
 
 ## TL;DR
 This paper takes a first step toward demystifying Muon's training superiority over Adam from a local curvature perspective, proving that while both optimizers share comparable step sizes and first-order gains, Muon achieves significantly smaller normalized directional sharpness (NDS), which substantially mitigates the second-order curvature penalty and balances update energy across curvature modes.

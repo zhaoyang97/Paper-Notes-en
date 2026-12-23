@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4bc77606ac1fdd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/personalized_federated_learning_with_bidirectional_communication_compression_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/personalized_federated_learning_with_bidirectional_communication_compression_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # pFed1BS: Personalized Federated Learning with Bidirectional Communication Compression via One-Bit Random Sketching
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13144](https://arxiv.org/abs/2511.13144)  
 **Code**: To be confirmed  
 **Area**: Optimization / Federated Learning
-**Keywords**: Federated Learning, Communication Efficiency, Personalization, one-bit compression, random sketching
+**Keywords**: Federated Learning, Communication Efficiency, Personalization, one-bit compression, random sketching  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/personalized_federated_learning_with_bidirectional_communication_compression_via/](https://en.papernotes.org/AAAI2026/optimization/personalized_federated_learning_with_bidirectional_communication_compression_via/)  
 
 ## TL;DR
 

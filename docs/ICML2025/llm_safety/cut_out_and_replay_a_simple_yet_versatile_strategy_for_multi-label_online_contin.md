@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e90305e3add5340b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/cut_out_and_replay_a_simple_yet_versatile_strategy_for_multi-label_online_contin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/cut_out_and_replay_a_simple_yet_versatile_strategy_for_multi-label_online_contin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cut out and Replay: A Simple yet Versatile Strategy for Multi-Label Online Continual Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.19680](https://arxiv.org/abs/2505.19680)  
 **Code**: [GitHub](https://github.com/wxr99/Cut-Replay)  
 **Area**: LLM Safety  
-**Keywords**: Multi-label learning, online continual learning, experience replay, spectral clustering, object localization
+**Keywords**: Multi-label learning, online continual learning, experience replay, spectral clustering, object localization  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/cut_out_and_replay_a_simple_yet_versatile_strategy_for_multi-label_online_contin/](https://en.papernotes.org/ICML2025/llm_safety/cut_out_and_replay_a_simple_yet_versatile_strategy_for_multi-label_online_contin/)  
 
 ## TL;DR
 

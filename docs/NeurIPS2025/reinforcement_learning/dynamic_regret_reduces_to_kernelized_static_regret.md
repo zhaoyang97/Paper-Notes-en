@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 321bac05906b24b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dynamic_regret_reduces_to_kernelized_static_regret/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dynamic_regret_reduces_to_kernelized_static_regret/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Regret Reduces to Kernelized Static Regret
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.05478](https://arxiv.org/abs/2507.05478)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: dynamic regret, online convex optimization, RKHS, kernel methods, path-length
+**Keywords**: dynamic regret, online convex optimization, RKHS, kernel methods, path-length  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dynamic_regret_reduces_to_kernelized_static_regret/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/dynamic_regret_reduces_to_kernelized_static_regret/)  
 
 ## TL;DR
 This paper reformulates dynamic regret minimization as a static regret problem in a reproducing kernel Hilbert space (RKHS), achieving the optimal path-length-dependent bound $\widetilde{\mathcal{O}}(\sqrt{MP_TT})$ via carefully designed shift-invariant kernels, without requiring prior knowledge of the time horizon.

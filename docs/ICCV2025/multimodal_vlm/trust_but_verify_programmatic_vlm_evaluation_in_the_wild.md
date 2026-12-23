@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ced8555d4f591190
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/trust_but_verify_programmatic_vlm_evaluation_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/trust_but_verify_programmatic_vlm_evaluation_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust but Verify: Programmatic VLM Evaluation in the Wild
 
 **Conference**: ICCV 2025  
 **arXiv**: [2410.13121](https://arxiv.org/abs/2410.13121)  
 **Code**: [Project Page](https://prove-explorer.netlify.app/)  
 **Area**: Multimodal VLMs  
-**Keywords**: VLM Evaluation, Hallucination Detection, Scene Graph, Programmatic Verification, Open-ended QA, Helpfulness-Truthfulness Trade-off
+**Keywords**: VLM Evaluation, Hallucination Detection, Scene Graph, Programmatic Verification, Open-ended QA, Helpfulness-Truthfulness Trade-off  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/trust_but_verify_programmatic_vlm_evaluation_in_the_wild/](https://en.papernotes.org/ICCV2025/multimodal_vlm/trust_but_verify_programmatic_vlm_evaluation_in_the_wild/)  
 
 ## TL;DR
 

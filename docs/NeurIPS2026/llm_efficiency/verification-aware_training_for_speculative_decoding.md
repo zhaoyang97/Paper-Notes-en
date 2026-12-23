@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: d3a8e97f1c24b605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/verification-aware_training_for_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/verification-aware_training_for_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verification-Aware Training for Speculative Decoding
 
 **Conference**: NeurIPS 2026  
@@ -23,6 +26,7 @@ content_hash: d3a8e97f1c24b605
 **Code**: [https://github.com/naver-ai/VAT](https://github.com/naver-ai/VAT)  
 **Area**: LLM Efficiency  
 **Keywords**: speculative decoding, verification-aware training, verification head, adaptive weighting, early-exit drafting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/verification-aware_training_for_speculative_decoding/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/verification-aware_training_for_speculative_decoding/)  
 
 ## TL;DR
 

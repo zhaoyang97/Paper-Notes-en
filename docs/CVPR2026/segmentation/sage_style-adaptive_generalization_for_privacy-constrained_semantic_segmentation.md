@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44c64a3650ddf7e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Style-Adaptive Generalization for Privacy-Constrained Semantic Segmentation Across Domains
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SAGE_Style-Adaptive_Generalization_for_Privacy-Constrained_Semantic_Segmentation_Across_Domains_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Semantic Segmentation / Domain Generalization  
-**Keywords**: Domain Generalization Semantic Segmentation, Privacy Constraints, Visual Prompting, Style Transfer, Cross-Attention Fusion
+**Keywords**: Domain Generalization Semantic Segmentation, Privacy Constraints, Visual Prompting, Style Transfer, Cross-Attention Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/)  
 
 ## TL;DR
 Addressing privacy-constrained deployment scenarios where "segmentation models are frozen and internal parameters cannot be accessed," SAGE avoids fine-tuning the backbone. Instead, it learns a generator for each style to produce border-shaped visual prompts, then adaptively fuses these prompts using cross-attention based on the input style to re-apply them to the input image. This allows a frozen model to surpass similar privacy-preserving methods across five DGSS benchmarks and outperform full fine-tuning in all settings.

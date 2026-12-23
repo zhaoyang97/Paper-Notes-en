@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 07bcbb1ab493190d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReacTOD: Bounded Neuro-Symbolic Agentic NLU for Zero-Shot Dialogue State Tracking
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 07bcbb1ab493190d
 **Code**: Not provided in cache  
 **Area**: LLM (Other)  
 **Keywords**: Zero-shot DST, Neuro-symbolic System, ReAct, Tool Calling, Symbolic Validation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/](https://en.papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/)  
 
 ## TL;DR
 ReacTOD decomposes task-oriented Dialogue State Tracking (DST) into bounded tool calls and uses a deterministic symbolic validator to intercept and provide feedback on LLM errors. This allows 8B to 32B-scale models to achieve Joint Goal Accuracy (JGA) on zero-shot MultiWOZ and SGD that surpasses previous large-scale LLM prompting methods.

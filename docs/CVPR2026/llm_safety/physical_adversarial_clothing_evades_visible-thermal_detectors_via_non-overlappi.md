@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11e891cbb2e09cab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physical Adversarial Clothing Evades Visible-Thermal Detectors via Non-Overlapping RGB-T Pattern
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.04675](https://arxiv.org/abs/2605.04675)  
 **Code**: https://github.com/zxp555/RGBT-Clothing  
 **Area**: Safety  
-**Keywords**: RGB-T detection, Physical adversarial attack, Adversarial clothing, Multi-modal fusion, Discrete-continuous optimization
+**Keywords**: RGB-T detection, Physical adversarial attack, Adversarial clothing, Multi-modal fusion, Discrete-continuous optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/](https://en.papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/)  
 
 ## TL;DR
 This paper constructs a 3D adversarial clothing (NORP) made of two mutually non-overlapping materials—"visible-light printed fabric + aluminum film." Combined with the Spatially Discrete-Continuous Optimization (SDCO) method, which simultaneously optimizes continuous RGB pixels and discrete thermal pixels, the wearer can evade RGB-T pedestrian detectors in both visible and thermal modalities across all viewpoints (0°–360°). The digital world achieves an average ASR of 99.6%, and the physical world reaches 71.0%.

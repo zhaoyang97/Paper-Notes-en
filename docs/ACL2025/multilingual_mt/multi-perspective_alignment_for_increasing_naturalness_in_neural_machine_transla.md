@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a3ddf8e66aede66b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/multi-perspective_alignment_for_increasing_naturalness_in_neural_machine_transla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/multi-perspective_alignment_for_increasing_naturalness_in_neural_machine_transla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-perspective Alignment for Increasing Naturalness in Neural Machine Translation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: a3ddf8e66aede66b
 **Code**: [GitHub](https://github.com/laihuiyuan/alignment4naturalness)  
 **Area**: Multilingual Translation  
 **Keywords**: Machine Translation, Naturalness, Translationese Elimination, Reinforcement Learning, Multi-perspective Alignment  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/multi-perspective_alignment_for_increasing_naturalness_in_neural_machine_transla/](https://en.papernotes.org/ACL2025/multilingual_mt/multi-perspective_alignment_for_increasing_naturalness_in_neural_machine_transla/)  
 
 ## TL;DR
 

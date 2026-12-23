@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c33428b2ea3c31bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Modular Dataset to Demonstrate LLM Abstraction Capability
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.17645](https://arxiv.org/abs/2503.17645)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: LLM Reasoning, Internal Representations, Activation Classifiers, Intermediate Transformer Layers, Abstract Reasoning
+**Keywords**: LLM Reasoning, Internal Representations, Activation Classifiers, Intermediate Transformer Layers, Abstract Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/](https://en.papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/)  
 
 ## TL;DR
 

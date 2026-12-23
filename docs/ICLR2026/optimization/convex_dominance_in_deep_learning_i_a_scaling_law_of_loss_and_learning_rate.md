@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59ee2b0d24ee1fa4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convex Dominance in Deep Learning I: A Scaling Law of Loss and Learning Rate
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07145](https://arxiv.org/abs/2602.07145)  
 **Code**: Not public  
 **Area**: Optimization  
-**Keywords**: Scaling Law, Learning Rate Schedule, Convex Optimization, Loss Convergence, Training Planning
+**Keywords**: Scaling Law, Learning Rate Schedule, Convex Optimization, Loss Convergence, Training Planning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/](https://en.papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/)  
 
 ## TL;DR
 Starting from convex optimization theory, this work proves that deep learning training loss converges at a rate of $O(1/\sqrt{T})$ and the optimal learning rate scales with $1/\sqrt{T}$. This scaling law is validated on models ranging from GPT-2 to 12.5B parameter models ($R^2 \ge 0.978$), achieving learning rate extrapolation for up to 80x the training steps.

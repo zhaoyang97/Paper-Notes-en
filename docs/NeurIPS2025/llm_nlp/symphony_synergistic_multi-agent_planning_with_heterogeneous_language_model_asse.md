@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3463a989f863d18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/) for clean math rendering, diagrams, and cross-venue search.
+
 # SYMPHONY: Synergistic Multi-agent Planning with Heterogeneous Language Model Assemblies
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2601.22623](https://arxiv.org/abs/2601.22623)  
 **Code**: [https://github.com/ZHUWEI-hub/SYMPHONY](https://github.com/ZHUWEI-hub/SYMPHONY)  
 **Area**: LLM/NLP  
-**Keywords**: multi-agent planning, MCTS, heterogeneous models, LLM collaboration, tree search
+**Keywords**: multi-agent planning, MCTS, heterogeneous models, LLM collaboration, tree search  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/](https://en.papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/)  
 
 ## TL;DR
 This paper proposes SYMPHONY, an MCTS-based multi-agent planning framework that leverages diversity-driven search over a heterogeneous LLM pool, UCB-based adaptive scheduling, entropy-modulated confidence scoring, and pool-level memory sharing to substantially improve planning diversity and efficiency.

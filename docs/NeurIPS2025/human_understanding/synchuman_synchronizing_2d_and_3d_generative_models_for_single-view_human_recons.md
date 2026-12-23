@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18f3ce23836e94a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/synchuman_synchronizing_2d_and_3d_generative_models_for_single-view_human_recons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/synchuman_synchronizing_2d_and_3d_generative_models_for_single-view_human_recons/) for clean math rendering, diagrams, and cross-venue search.
+
 # SyncHuman: Synchronizing 2D and 3D Generative Models for Single-View Human Reconstruction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07723](https://arxiv.org/abs/2510.07723)  
 **Code**: [GitHub](https://xishuxishu.github.io/SyncHuman.github.io)  
 **Area**: Human Understanding  
-**Keywords**: Single-view human reconstruction, 2D-3D generative model synchronization, multi-view generation, 3D Gaussian splatting, textured mesh
+**Keywords**: Single-view human reconstruction, 2D-3D generative model synchronization, multi-view generation, 3D Gaussian splatting, textured mesh  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/synchuman_synchronizing_2d_and_3d_generative_models_for_single-view_human_recons/](https://en.papernotes.org/NeurIPS2025/human_understanding/synchuman_synchronizing_2d_and_3d_generative_models_for_single-view_human_recons/)  
 
 ## TL;DR
 

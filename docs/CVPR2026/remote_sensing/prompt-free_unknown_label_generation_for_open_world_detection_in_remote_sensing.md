@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a2185071dbbf11eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/prompt-free_unknown_label_generation_for_open_world_detection_in_remote_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/prompt-free_unknown_label_generation_for_open_world_detection_in_remote_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-Free Unknown Label Generation for Open World Detection in Remote Sensing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Azeem_Prompt-Free_Unknown_Label_Generation_for_Open_World_Detection_in_Remote_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Remote Sensing / Open World Object Detection  
-**Keywords**: Open World Detection, Remote Sensing, Hierarchical Semantic Graph, Contextual Co-occurrence, Prompt-free Annotation
+**Keywords**: Open World Detection, Remote Sensing, Hierarchical Semantic Graph, Contextual Co-occurrence, Prompt-free Annotation  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/prompt-free_unknown_label_generation_for_open_world_detection_in_remote_sensing/](https://en.papernotes.org/CVPR2026/remote_sensing/prompt-free_unknown_label_generation_for_open_world_detection_in_remote_sensing/)  
 
 ## TL;DR
 HSGDet enables remote sensing detectors to discover unknown objects during deployment without any text prompts. By utilizing a "Hierarchical Semantic Graph + Scene Co-occurrence Context," it automatically synthesizes CLIP semantic labels for unknowns and integrates new classes into the vocabulary. It outperforms SOTA by 6.6 points in Known mAP, 9.9 points in Unknown Recall, and reduces Wilderness Impact by 36%.

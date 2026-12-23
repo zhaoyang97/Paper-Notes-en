@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e2dffcbbd2b4c03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/when_refusals_fail_unstable_safety_mechanisms_in_long-context_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/when_refusals_fail_unstable_safety_mechanisms_in_long-context_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Refusals Fail: Unstable Safety Mechanisms in Long-Context LLM Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.02445](https://arxiv.org/abs/2512.02445)  
 **Code**: None  
 **Area**: LLM Agent
-**Keywords**: LLM Safety, Long Context, Agent Safety, Refusal Mechanism, AgentHarm
+**Keywords**: LLM Safety, Long Context, Agent Safety, Refusal Mechanism, AgentHarm  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/when_refusals_fail_unstable_safety_mechanisms_in_long-context_llm_agents/](https://en.papernotes.org/AAAI2026/llm_agent/when_refusals_fail_unstable_safety_mechanisms_in_long-context_llm_agents/)  
 
 ## TL;DR
 This paper systematically investigates how long-context padding affects the safety behavior of LLM agents. Models claiming support for 1M–2M token windows exhibit performance collapse exceeding 50% at 100K tokens. Refusal rates fluctuate in unpredictable directions (GPT-4.1-nano rises from 5% to 40%; Grok 4 Fast drops from 80% to 10%), revealing critical safety vulnerabilities in long-context agent systems.

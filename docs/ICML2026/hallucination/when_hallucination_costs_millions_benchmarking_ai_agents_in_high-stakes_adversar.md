@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cebe0693c7e97a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets (CAIA)
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.00332](https://arxiv.org/abs/2510.00332)  
 **Code**: https://github.com/SurfAI/CAIA (Available, including Leaderboard and HuggingFace dataset)  
 **Area**: Hallucination Detection  
-**Keywords**: Adversarial Evaluation, Cryptocurrency, Tool Selection, Pass@k Trap, Temporally Anchored Benchmark
+**Keywords**: Adversarial Evaluation, Cryptocurrency, Tool Selection, Pass@k Trap, Temporally Anchored Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/](https://en.papernotes.org/ICML2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/)  
 
 ## TL;DR
 CAIA establishes the first "adversarial high-stakes" agent benchmark using 17 frontier LLMs across 178 temporally anchored real-world cryptocurrency tasks. Key findings: without tools, all models achieve only 12–28% accuracy (near random guess); with tools, the strongest GPT-5 reaches only 67.4% vs. 80% for junior human analysts. Critically, 55.5% of tool calls are biased toward "unreliable web searches" bypassing authoritative on-chain data, and the Pass@k metric systematically masks dangerous "trial-and-error" behaviors.

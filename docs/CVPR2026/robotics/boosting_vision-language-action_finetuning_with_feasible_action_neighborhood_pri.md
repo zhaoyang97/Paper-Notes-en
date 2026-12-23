@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40387d38a6fe30b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Vision-Language-Action Finetuning with Feasible Action Neighborhood Prior
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01570](https://arxiv.org/abs/2604.01570)  
 **Code**: None  
 **Area**: Robot Manipulation / VLA Finetuning  
-**Keywords**: VLA Finetuning, Feasible Action Neighborhood, Gaussian Regularization, Reinforcement Finetuning, Sample Efficiency
+**Keywords**: VLA Finetuning, Feasible Action Neighborhood, Gaussian Regularization, Reinforcement Finetuning, Sample Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/](https://en.papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/)  
 
 ## TL;DR
 This paper proposes the Feasible Action Neighborhood (FAN) regularizer, which shapes the output distribution of VLA models into a Gaussian form that matches physical action tolerances. It significantly improves success rates, generalization, and sample efficiency in both SFT and RFT paradigms (RFT achieves a 90% success rate with only 1/3 of the training steps).

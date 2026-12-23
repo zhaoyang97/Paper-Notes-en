@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27c7cc5087772750
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/certifiably_optimal_anisotropic_rotation_averaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/certifiably_optimal_anisotropic_rotation_averaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Certifiably Optimal Anisotropic Rotation Averaging
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07353](https://arxiv.org/abs/2503.07353)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: rotation averaging, anisotropic optimization, semidefinite programming, convex relaxation, structure from motion
+**Keywords**: rotation averaging, anisotropic optimization, semidefinite programming, convex relaxation, structure from motion  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/certifiably_optimal_anisotropic_rotation_averaging/](https://en.papernotes.org/ICCV2025/robotics/certifiably_optimal_anisotropic_rotation_averaging/)  
 
 ## TL;DR
 

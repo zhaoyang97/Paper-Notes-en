@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f215c157435d75c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/on_evaluating_llm_alignment_by_evaluating_llms_as_judges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/on_evaluating_llm_alignment_by_evaluating_llms_as_judges/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Evaluating LLM Alignment by Evaluating LLMs as Judges
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.20604](https://arxiv.org/abs/2511.20604)  
 **Code**: [yale-nlp/AlignEval](https://github.com/yale-nlp/AlignEval)  
 **Area**: LLM Evaluation
-**Keywords**: LLM alignment, LLM-as-Judge, evaluation benchmark, generation-evaluation consistency, preference oracle
+**Keywords**: LLM alignment, LLM-as-Judge, evaluation benchmark, generation-evaluation consistency, preference oracle  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/on_evaluating_llm_alignment_by_evaluating_llms_as_judges/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/on_evaluating_llm_alignment_by_evaluating_llms_as_judges/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43f916be0b3160ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoAtlas: A Foundation Model for Zero-Shot Statistical Dependence Estimation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00241](https://arxiv.org/abs/2606.00241)  
 **Code**: The paper mentions the InfoAtlas-project page (Project page link in the paper)  
 **Area**: Self-supervised / Foundation Models / Mutual Information Estimation  
-**Keywords**: Mutual Information, Foundation Models, Hypernetwork, Sliced Mutual Information, Synthetic Data Pre-training
+**Keywords**: Mutual Information, Foundation Models, Hypernetwork, Sliced Mutual Information, Synthetic Data Pre-training  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/](https://en.papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/)  
 
 ## TL;DR
 InfoAtlas transforms mutual information estimation from an optimization problem where an evaluation network is trained from scratch for each dataset into a "single forward pass" problem using a hypernetwork pre-trained on large-scale synthetic data. This achieves accuracy comparable to neural estimators like MINE/MINDE while providing a 100× speedup.

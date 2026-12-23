@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d86841029f9a5229
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniVTON: Training-Free Universal Virtual Try-On
 
 **Conference**: ICCV2025
 **arXiv**: [2507.15037](https://arxiv.org/abs/2507.15037)  
 **Code**: [GitHub](https://github.com/Jerome-Young/OmniVTON)  
 **Area**: Image Generation
-**Keywords**: virtual try-on, training-free, diffusion model, garment warping, pose alignment
+**Keywords**: virtual try-on, training-free, diffusion model, garment warping, pose alignment  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/](https://en.papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/)  
 
 ## TL;DR
 

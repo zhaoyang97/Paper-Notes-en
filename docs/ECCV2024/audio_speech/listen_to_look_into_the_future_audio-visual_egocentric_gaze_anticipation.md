@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74ec630b770c1051
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Listen to Look into the Future: Audio-Visual Egocentric Gaze Anticipation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2305.03907](https://arxiv.org/abs/2305.03907)  
 **Code**: [https://github.com/bolinlai/CSTS-EgoGazeAnticipation](https://github.com/bolinlai/CSTS-EgoGazeAnticipation)  
 **Area**: Audio & Speech / Egocentric Vision  
-**Keywords**: Egocentric Gaze Anticipation, Audio-Visual Fusion, Contrastive Learning, Spatial-Temporal Separable Fusion, Augmented Reality
+**Keywords**: Egocentric Gaze Anticipation, Audio-Visual Fusion, Contrastive Learning, Spatial-Temporal Separable Fusion, Augmented Reality  
+**Web**: [https://en.papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/](https://en.papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/)  
 
 ## TL;DR
 

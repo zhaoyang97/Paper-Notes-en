@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 59b56e77cf9f723b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI4SLT: Empirical Processes in Lean 4 for Formal Statistical Learning Theory
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02285](https://arxiv.org/abs/2602.02285)  
 **Code**: https://github.com/YuanheZ/lean-stat-learning-theory  
 **Area**: Learning Theory / Formal Verification  
-**Keywords**: Statistical Learning Theory, Lean 4, Empirical Processes, Concentration Inequalities, Human-AI Collaborative Formalization
+**Keywords**: Statistical Learning Theory, Lean 4, Empirical Processes, Concentration Inequalities, Human-AI Collaborative Formalization  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/](https://en.papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/)  
 
 ## TL;DR
 This work presents the first systematic formalization of "Empirical Process-based Statistical Learning Theory (SLT)" from scratch in Lean 4. It fills gaps in Mathlib by implementing Gaussian Lipschitz concentration, the Dudley entropy integral theorem, and sharp rates for least squares regression (including $\ell_1$ constraints). The project consists of approximately 30,000 lines of Lean code without `sorry` or `axiom`, completed through a human-AI collaborative paradigm where humans designed proof strategies and agents (Claude Code + Opus-4.5) executed tactical proofs.

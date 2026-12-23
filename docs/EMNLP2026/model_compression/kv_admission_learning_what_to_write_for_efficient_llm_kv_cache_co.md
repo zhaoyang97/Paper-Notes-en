@@ -15,13 +15,17 @@ date: '2026-11-10'
 content_hash: b97ef57808f881cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # KV Admission: Learning What to Write for Efficient LLM KV Cache Compression
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1063/)  
 **Code**: [https://github.com/EMCLab-Sinica/WG-KV](https://github.com/EMCLab-Sinica/WG-KV)  
 **Area**: Model Compression  
-**Keywords**: KV Cache Compression, KV Admission, Sparse Attention, Long-Context Inference, PagedAttention
+**Keywords**: KV Cache Compression, KV Admission, Sparse Attention, Long-Context Inference, PagedAttention  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/](https://en.papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/)  
 
 ## TL;DR
 Introducing Write-Gated KV (WG-KV), an end-to-end learnable KV admission mechanism that predicts token utility prior to cache write and couples sliding local windows with paged global cache, achieving near-lossless long-context inference at extreme sparsity and delivering multi-fold wall-clock speedups.

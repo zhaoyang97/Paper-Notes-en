@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 463e77a35e1f4884
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/breaking_smooth-motion_assumptions_a_uav_benchmark_for_multi-object_tracking_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/breaking_smooth-motion_assumptions_a_uav_benchmark_for_multi-object_tracking_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Smooth-Motion Assumptions: A UAV Benchmark for Multi-Object Tracking in Complex and Adverse Conditions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Breaking_Smooth-Motion_Assumptions_A_UAV_Benchmark_for_Multi-Object_Tracking_in_CVPR_2026_paper.html)  
 **Code**: https://github.com/kxzhang-lab/DynUAV  
 **Area**: Video Understanding / UAV Perception / Multi-Object Tracking  
-**Keywords**: UAV-MOT, ego-motion, tracking benchmark, motion blur, trajectory fragmentation
+**Keywords**: UAV-MOT, ego-motion, tracking benchmark, motion blur, trajectory fragmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/breaking_smooth-motion_assumptions_a_uav_benchmark_for_multi-object_tracking_in_/](https://en.papernotes.org/CVPR2026/video_understanding/breaking_smooth-motion_assumptions_a_uav_benchmark_for_multi-object_tracking_in_/)  
 
 ## TL;DR
 The authors propose DynUAV—a multi-object tracking benchmark (42 videos, 1.7M+ bounding boxes, 8 categories) that intentionally creates intense ego-motion through aggressive UAV maneuvers. It breaks the implicit "smooth near-linear motion" assumption of existing UAV-MOT datasets. Experiments with 11 SOTA trackers demonstrate that existing methods' detection and association simultaneously collapse under drastic viewpoint and scale mutations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78ab2344bc4a9cd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Retain Set All You Need in Machine Unlearning? Restoring Performance of Unlearned Models with Out-Of-Distribution Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.12922](https://arxiv.org/abs/2404.12922)  
 **Code**: [Yes](https://github.com/jbonato1/SCAR)  
 **Area**: Model Compression / Machine Unlearning  
-**Keywords**: Machine Unlearning, Knowledge Distillation, Mahalanobis Distance, Retain-Set-Free, OOD Data
+**Keywords**: Machine Unlearning, Knowledge Distillation, Mahalanobis Distance, Retain-Set-Free, OOD Data  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/](https://en.papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/)  
 
 ## TL;DR
 

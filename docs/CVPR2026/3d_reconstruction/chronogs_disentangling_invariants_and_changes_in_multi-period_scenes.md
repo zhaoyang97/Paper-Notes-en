@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e64c38033808eb6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChronoGS: Disentangling Invariants and Changes in Multi-Period Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ChronoGS_Disentangling_Invariants_and_Changes_in_Multi-Period_Scenes_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZhongtaoWang/ChronoGS  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Multi-Period Scene Reconstruction, Temporal Disentanglement, Anchor Scaffold, Geometric Activation
+**Keywords**: 3D Gaussian Splatting, Multi-Period Scene Reconstruction, Temporal Disentanglement, Anchor Scaffold, Geometric Activation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/](https://en.papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/)  
 
 ## TL;DR
 ChronoGS uses a mechanism of "cross-period shared anchor scaffold + period-modulated features + opacity geometric activation" to unify the reconstruction of multi-period images captured months or years apart, which exhibit discontinuous changes in both geometry and appearance, into a single differentiable Gaussian model. This approach not only disentangles invariant structures from period-wise changes, but also comprehensively outperforms static, in-the-wild, and dynamic Gaussian baselines across 12 real-world and synthetic scenes.

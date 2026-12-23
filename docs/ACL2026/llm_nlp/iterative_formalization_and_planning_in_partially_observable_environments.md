@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd9b244868c3be58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/iterative_formalization_and_planning_in_partially_observable_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/iterative_formalization_and_planning_in_partially_observable_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iterative Formalization and Planning in Partially Observable Environments
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2505.13126](https://arxiv.org/abs/2505.13126)  
 **Code**: [GitHub](https://github.com/zharry29/pddlego-plus)  
 **Area**: LLM NLP / AI Planning  
-**Keywords**: Partially observable environments, PDDL formalization, Iterative planning, LLM-as-Formalizer, Error correction
+**Keywords**: Partially observable environments, PDDL formalization, Iterative planning, LLM-as-Formalizer, Error correction  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/iterative_formalization_and_planning_in_partially_observable_environments/](https://en.papernotes.org/ACL2026/llm_nlp/iterative_formalization_and_planning_in_partially_observable_environments/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: f24f19a6d64b68ba
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nice Fold or Hero Call: Learning Budget-Efficient Thinking under Policy-Dependent Solvability
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.11625](https://arxiv.org/abs/2605.11625)  
 **Code**: [https://github.com/houqiii/BET](https://github.com/houqiii/BET)  
 **Area**: Reasoning  
-**Keywords**: Adaptive Reasoning, Budget-Efficient Thinking, Policy-Dependent Solvability, Reinforcement Learning, Early Abstention
+**Keywords**: Adaptive Reasoning, Budget-Efficient Thinking, Policy-Dependent Solvability, Reinforcement Learning, Early Abstention  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/](https://en.papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/)  
 
 ## TL;DR
 This paper introduces Budget-Efficient Thinking (Bet), a two-stage framework that formulates test-time compute allocation as investment under uncertainty by combining behavioral cold-start SFT with investment-cost-aware GRPO grounded in online rollout-derived solvability, inducing short solve, hero call, and nice fold behaviors to cut reasoning tokens by 54% on average while improving accuracy by up to 3.2% across seven benchmarks and three backbones.

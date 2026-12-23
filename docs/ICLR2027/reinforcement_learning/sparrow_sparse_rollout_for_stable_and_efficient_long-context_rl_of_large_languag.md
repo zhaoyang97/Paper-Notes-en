@@ -14,13 +14,18 @@ date: 2026-12-19
 content_hash: 48ccdc17226f5bf7
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.08446](https://arxiv.org/abs/2606.08446)  
 **Code**: [https://github.com/Infini-AI-Lab/Sparrow](https://github.com/Infini-AI-Lab/Sparrow)  
 **Area**: Reinforcement Learning  
-**Keywords**: Sparse Rollout, Long-Context RL, Sparse Attention, Actor-Policy Mismatch, On-Policy Distillation
+**Keywords**: Sparse Rollout, Long-Context RL, Sparse Attention, Actor-Policy Mismatch, On-Policy Distillation  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/](https://en.papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/)  
 
 ## TL;DR
 Sparrow identifies lower-tail per-token distribution mismatch as the true driver of sparse-rollout collapse in long-context RLVR, and introduces 5th-percentile dynamic sparsity scheduling plus rollout-only online LoRA distillation (DistillSparse) to achieve 1.48×–2.41× rollout speedups across Qwen3 thinking models (1.7B–14B) while matching dense-rollout convergence.

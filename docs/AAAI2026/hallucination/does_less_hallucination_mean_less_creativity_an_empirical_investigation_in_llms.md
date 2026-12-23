@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbb7f3f8ca9edd8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Less Hallucination Mean Less Creativity? An Empirical Investigation in LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11509](https://arxiv.org/abs/2512.11509)  
 **Code**: None  
 **Area**: Hallucination Detection
-**Keywords**: Hallucination Mitigation, Creativity, LLM, Divergent Thinking, Convergent Thinking
+**Keywords**: Hallucination Mitigation, Creativity, LLM, Divergent Thinking, Convergent Thinking  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/](https://en.papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/)  
 
 ## TL;DR
 This paper systematically investigates how three hallucination mitigation methods (CoVe, DoLa, RAG) affect LLM creativity, finding that they exert diametrically opposite effects on divergent creativity—CoVe enhances it, DoLa suppresses it, and RAG has no significant impact—while convergent creativity remains largely unaffected. These patterns hold consistently across model families and parameter scales.

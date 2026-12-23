@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ef8f9f1a475a4acd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/) for clean math rendering, diagrams, and cross-venue search.
+
 # NextStep-1: Toward Autoregressive Image Generation with Continuous Tokens at Scale
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ef8f9f1a475a4acd
 **Code**: [https://github.com/stepfun-ai/NextStep-1](https://github.com/stepfun-ai/NextStep-1)  
 **Area**: Image Generation / Autoregressive Generation / Multimodal  
 **Keywords**: Autoregressive image generation, continuous tokens, Flow Matching, image tokenizer, text-to-image  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/](https://en.papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/)  
 
 ## TL;DR
 A 14B causal Transformer is utilized to perform next-token prediction directly on **continuous image tokens**, paired with a lightweight 157M flow matching head as a sampler. Without relying on heavy diffusion backbones or vector quantization, this approach achieves pure autoregressive text-to-image quality comparable to top-tier diffusion models.

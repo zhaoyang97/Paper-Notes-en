@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56f4d8c2ccec59b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HoWToBench: Holistic Evaluation for LLM's Capability in Human-level Writing using Tree of Writing
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19071](https://arxiv.org/abs/2604.19071)  
 **Code**: https://github.com/ZhuoerFeng/ACL2026-Tree-of-Writing (Available)  
 **Area**: LLM Evaluation / Writing / LLM-as-a-judge  
-**Keywords**: Tree-of-Writing, Writing Evaluation, negotiation bias, length paradox, robustness
+**Keywords**: Tree-of-Writing, Writing Evaluation, negotiation bias, length paradox, robustness  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/](https://en.papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/)  
 
 ## TL;DR
 This paper identifies that LLM-as-a-judge exhibits "negotiation inconsistency" in long-form open-ended writing—where sub-score aggregation is unstable and uninterpretable. It proposes Tree-of-Writing (ToW), which explicitly models writing evaluation as a tree pipeline consisting of three main nodes (Content / Format / Impression), leaf nodes, and an explicit LLM-negotiator for weights. On HoWToBench (1,302 Chinese samples across 12 genres), it increases system-level Pearson correlation from 0.85-0.89 to **0.93** while remaining robust to text perturbations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0a3fc7e03359ace
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/) for clean math rendering, diagrams, and cross-venue search.
+
 # YOLOE: Real-Time Seeing Anything
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07465](https://arxiv.org/abs/2503.07465)  
 **Code**: [https://github.com/THU-MIG/yoloe](https://github.com/THU-MIG/yoloe)  
 **Area**: Object Detection / Instance Segmentation / Open-Vocabulary
-**Keywords**: open-vocabulary detection, YOLO, text/visual/prompt-free, re-parameterization, real-time
+**Keywords**: open-vocabulary detection, YOLO, text/visual/prompt-free, re-parameterization, real-time  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/](https://en.papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/)  
 
 ## TL;DR
 This paper proposes YOLOE, which unifies text prompt, visual prompt, and prompt-free open-scenario detection and segmentation within the YOLO architecture. Through three key designs — RepRTA (Re-parameterizable Region-Text Alignment), SAVPE (Semantic-Activated Visual Prompt Encoder), and LRPC (Lazy Region-Prompt Contrast) — YOLOE achieves high efficiency and strong performance, surpassing YOLO-World v2 on LVIS with 3× lower training cost.

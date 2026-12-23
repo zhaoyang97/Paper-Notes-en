@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 27517df6d473067a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOFA-Video: Controllable Image Animation via Generative Motion Field Adaptions in Frozen Image-to-Video Diffusion Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.20222](https://arxiv.org/abs/2405.20222)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/](https://en.papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/)  
 
 ## TL;DR
 

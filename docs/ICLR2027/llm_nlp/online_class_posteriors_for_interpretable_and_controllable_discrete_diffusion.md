@@ -15,6 +15,9 @@ content_hash: e51d2b8ba13e2d90
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Class Posteriors for Interpretable and Controllable Discrete Diffusion
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=UKXQRoxbh5](https://openreview.net/forum?id=UKXQRoxbh5)  
 **Code**: [https://github.com/Gianni-Van-de-Velde/Online-Class-Posteriors-for-Interpretable-and-Controllable-Discrete-Diffusion](https://github.com/Gianni-Van-de-Velde/Online-Class-Posteriors-for-Interpretable-and-Controllable-Discrete-Diffusion)  
 **Area**: LLM (Other)  
-**Keywords**: Discrete Diffusion Models, Online Class Posterior, Logical Guidance, Classifier-Free Guidance, Interpretable Generation
+**Keywords**: Discrete Diffusion Models, Online Class Posterior, Logical Guidance, Classifier-Free Guidance, Interpretable Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/](https://en.papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/)  
 
 ## TL;DR
 This paper tracks the class-conditional posterior $p_t(c\mid x_t)$ online during discrete diffusion sampling directly from conditional and unconditional model predictions, derives posterior-weighted `and`/`or`/`not` logical operators over discrete rate functions, and formalizes the data-level vs. marginal-level mismatch between discrete and continuous classifier-free guidance.

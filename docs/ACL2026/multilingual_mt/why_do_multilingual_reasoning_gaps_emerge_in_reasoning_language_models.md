@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8cfdf777dd8ad05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/why_do_multilingual_reasoning_gaps_emerge_in_reasoning_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/why_do_multilingual_reasoning_gaps_emerge_in_reasoning_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Do Multilingual Reasoning Gaps Emerge in Reasoning Language Models?
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.27269](https://arxiv.org/abs/2510.27269)  
 **Code**: [GitHub](https://github.com/deokhk/multilingual-reasoning-gap)  
 **Area**: Multilingual / Reasoning  
-**Keywords**: Multilingual Reasoning Gap, Understanding Failure Detection, Selective Translation, Reasoning Language Models, Stage-wise Attribution Analysis
+**Keywords**: Multilingual Reasoning Gap, Understanding Failure Detection, Selective Translation, Reasoning Language Models, Stage-wise Attribution Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/why_do_multilingual_reasoning_gaps_emerge_in_reasoning_language_models/](https://en.papernotes.org/ACL2026/multilingual_mt/why_do_multilingual_reasoning_gaps_emerge_in_reasoning_language_models/)  
 
 ## TL;DR
 

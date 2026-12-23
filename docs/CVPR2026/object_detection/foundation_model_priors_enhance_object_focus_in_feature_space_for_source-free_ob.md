@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d84c2f217e18d47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/foundation_model_priors_enhance_object_focus_in_feature_space_for_source-free_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/foundation_model_priors_enhance_object_focus_in_feature_space_for_source-free_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Model Priors Enhance Object Focus in Feature Space for Source-Free Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.17514](https://arxiv.org/abs/2512.17514)  
 **Code**: To be confirmed  
 **Area**: Object Detection  
-**Keywords**: Source-Free Domain Adaptive Object Detection, Foundation Model Priors, Feature Space Regularization, Noise-Robust Pseudo-Labels, Mean-Teacher
+**Keywords**: Source-Free Domain Adaptive Object Detection, Foundation Model Priors, Feature Space Regularization, Noise-Robust Pseudo-Labels, Mean-Teacher  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/foundation_model_priors_enhance_object_focus_in_feature_space_for_source-free_ob/](https://en.papernotes.org/CVPR2026/object_detection/foundation_model_priors_enhance_object_focus_in_feature_space_for_source-free_ob/)  
 
 ## TL;DR
 

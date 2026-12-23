@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6f9fd7bf207ac16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointCSP: Cross-Sample Semantic Propagation and Stability Preservation in Self-Supervised Point Cloud Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_PointCSP_Cross-Sample_Semantic_Propagation_and_Stability_Preservation_in_Self-Supervised_Point_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Self-supervised Learning  
-**Keywords**: Point cloud self-supervision, State Space Models, Cross-sample propagation, Self-distillation, Semantic consistency
+**Keywords**: Point cloud self-supervision, State Space Models, Cross-sample propagation, Self-distillation, Semantic consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/](https://en.papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/)  
 
 ## TL;DR
 Addressing the issue of "semantic inconsistency across scenes caused by sample-independent modeling" in scene-level point cloud self-supervision, PointCSP utilizes State Space Models to serialize samples within a batch into long sequences for **Cross-Sample Semantic Propagation (CSP)** to establish a globally consistent semantic space. It then employs an asymmetric teacher-student **Stability Preservation Distillation (SPD)** to eliminate batch-dependency shifts during single-scene testing, achieving new SOTA results across S3DIS, 3DSES, ScanObjectNN, ModelNet40, and ShapeNetPart.

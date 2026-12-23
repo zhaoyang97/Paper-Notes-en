@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b75a70876bcdaf69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Backdoor Attacks in Federated Learning via Direction Alignment Inspection
 
 **Conference**: CVPR 2025  
@@ -23,7 +26,8 @@ content_hash: b75a70876bcdaf69
 **Code**: [JiiahaoXU/AlignIns](https://github.com/JiiahaoXU/AlignIns)  
 **Institution**: University of Nevada, Reno  
 **Area**: Safety  
-**Keywords**: federated learning, backdoor attack, defense, direction alignment, sign analysis, anomaly detection
+**Keywords**: federated learning, backdoor attack, defense, direction alignment, sign analysis, anomaly detection  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/](https://en.papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/)  
 
 ## TL;DR
 Proposes the AlignIns defense method, which identifies malicious model updates in federated learning through dual-granularity direction alignment detection (global direction + fine-grained sign analysis), outperforming existing defense methods under both IID and non-IID settings.

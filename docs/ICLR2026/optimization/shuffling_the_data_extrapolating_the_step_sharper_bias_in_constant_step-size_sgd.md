@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2d3ad56a7b5f46c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shuffling the Data, Stretching the Step-Size: Sharper Bias in Constant Step-Size SGD
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QQZ53UtXgf](https://openreview.net/forum?id=QQZ53UtXgf)  
 **Area**: Optimization Theory / Stochastic Optimization  
-**Keywords**: Constant Step-Size SGD, Random Reshuffling, Richardson-Romberg Extrapolation, Variational Inequalities, Bias Analysis
+**Keywords**: Constant Step-Size SGD, Random Reshuffling, Richardson-Romberg Extrapolation, Variational Inequalities, Bias Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/](https://en.papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/)  
 
 ## TL;DR
 This paper rigorously combines two classic heuristics—**Random Reshuffling (RR1)** and **Richardson–Romberg Extrapolation (RR2)**—into a unified algorithm for the first time. It proves that on quasi-strongly monotone Variational Inequality Problems (VIPs), their synergy can compress the asymptotic bias of constant step-size SGD from $O(\gamma)$ to $O(\gamma^3)$, while maintaining the $O(\gamma^2)$ mean squared error (MSE) provided by RR1. Both theory and experiments validate this "1+1>2" synergy.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 567960a1abebab5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMLRIS: Alignment-aware Masked Learning for Referring Image Segmentation
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 567960a1abebab5b
 **Code**: [GitHub](https://github.com/pipashu1/AMLRIS)  
 **Area**: Image Segmentation  
 **Keywords**: referring image segmentation, vision-language alignment, masked learning, cross-modal similarity  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/](https://en.papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/)  
 
 ## TL;DR
 The authors propose an Alignment-aware Masked Learning (AML) strategy that quantifies vision-language patch-level alignment and filters low-alignment pixels. This allows the RIS model to focus on reliable regions during training, achieving SOTA results across all 8 RefCOCO splits without any architectural modifications.

@@ -19,6 +19,9 @@ date: 2026-05-08
 content_hash: 941dfb46198106bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interactive Learning of Single-Index Models via Stochastic Gradient Descent
 
 **Conference**: ICLR 2026  
@@ -26,6 +29,7 @@ content_hash: 941dfb46198106bd
 **Code**: Not available  
 **Area**: Learning Theory / Bandit Theory  
 **Keywords**: Single-index model, SGD, generalized linear bandit, ridge bandit, feature learning, burn-in, sample complexity, regret bound  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/](https://en.papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/)  
 
 ## TL;DR
 This paper proves that when learning single-index models in an interactive (bandit) environment, a naive normalized SGD equipped with appropriate learning rate and exploration intensity schedules achieves near-optimal sample complexity and regret bounds in both "burn-in" and "learning" phases, without requiring zero-order exploration algorithms customized for specific link functions.

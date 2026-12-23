@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: deb23d80ef444203
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/brainomni_a_brain_foundation_model_for_unified_eeg_and_meg_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/brainomni_a_brain_foundation_model_for_unified_eeg_and_meg_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18185](https://arxiv.org/abs/2505.18185)  
 **Code**: [OpenTSLab/BrainOmni](https://github.com/OpenTSLab/BrainOmni)  
 **Area**: Self-Supervised Learning / Brain Signal Foundation Models
-**Keywords**: EEG, MEG, foundation model, BrainTokenizer, Sensor Encoder, cross-device generalization, RVQ
+**Keywords**: EEG, MEG, foundation model, BrainTokenizer, Sensor Encoder, cross-device generalization, RVQ  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/brainomni_a_brain_foundation_model_for_unified_eeg_and_meg_signals/](https://en.papernotes.org/NeurIPS2025/medical_imaging/brainomni_a_brain_foundation_model_for_unified_eeg_and_meg_signals/)  
 
 ## TL;DR
 

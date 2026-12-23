@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ddff94322db34ae2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/tc-padé_trajectory-consistent_padé_approximation_for_diffusion_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/tc-padé_trajectory-consistent_padé_approximation_for_diffusion_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # TC-Padé: Trajectory-Consistent Padé Approximation for Diffusion Acceleration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02943](https://arxiv.org/abs/2603.02943)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Model Acceleration, Feature Caching, Padé Approximation, Trajectory Consistency, Residual Prediction
+**Keywords**: Diffusion Model Acceleration, Feature Caching, Padé Approximation, Trajectory Consistency, Residual Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/tc-padé_trajectory-consistent_padé_approximation_for_diffusion_acceleration/](https://en.papernotes.org/CVPR2026/image_generation/tc-padé_trajectory-consistent_padé_approximation_for_diffusion_acceleration/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0da736eb27056cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Counterfactual Explanation for Temporal Graph Model Inference
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NqtYz3A8tQ](https://openreview.net/forum?id=NqtYz3A8tQ)  
 **Code**: https://github.com/nicej1899/TemGX/  
 **Area**: Graph Learning / Temporal Graph Neural Networks / Explainability  
-**Keywords**: Temporal Graph Neural Networks, Counterfactual Explanation, Temporal Influence, Submodular Optimization, Queryable Explanations
+**Keywords**: Temporal Graph Neural Networks, Counterfactual Explanation, Temporal Influence, Submodular Optimization, Queryable Explanations  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/](https://en.papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/)  
 
 ## TL;DR
 TemGX is a training-free, model-agnostic, and queryable explanation framework for Temporal Graph Neural Networks (TGNNs). It formalizes the question "which historical subgraph led to the current prediction" as a sliding-window counterfactual analysis. Using an explainability score that integrates "cascade influence + temporal effective resistance + temporal decay," it identifies nodes that truly impact decisions. The framework efficiently generates explanations via a greedy "Select-Verify" algorithm with a $(1-1/e)$ approximation guarantee, significantly outperforming existing TGNN explainers in fidelity and speed.

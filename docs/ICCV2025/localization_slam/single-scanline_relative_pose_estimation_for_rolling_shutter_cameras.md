@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6c24dcb825bd0c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/single-scanline_relative_pose_estimation_for_rolling_shutter_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/single-scanline_relative_pose_estimation_for_rolling_shutter_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single-Scanline Relative Pose Estimation for Rolling Shutter Cameras
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22069](https://arxiv.org/abs/2506.22069)  
 **Code**: Coming soon  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Rolling shutter, relative pose estimation, minimal solvers, motion artifact, line field motion
+**Keywords**: Rolling shutter, relative pose estimation, minimal solvers, motion artifact, line field motion  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/single-scanline_relative_pose_estimation_for_rolling_shutter_cameras/](https://en.papernotes.org/ICCV2025/localization_slam/single-scanline_relative_pose_estimation_for_rolling_shutter_cameras/)  
 
 ## TL;DR
 

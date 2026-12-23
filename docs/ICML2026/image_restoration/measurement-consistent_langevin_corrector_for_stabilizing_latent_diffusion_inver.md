@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d6ab584d158efaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measurement-Consistent Langevin Corrector for Stabilizing Latent Diffusion Inverse Problem Solvers
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.04791](https://arxiv.org/abs/2601.04791)  
 **Code**: TBD  
 **Area**: Diffusion Models / Image Restoration / Inverse Problem Solving  
-**Keywords**: Latent Diffusion, Inverse Problems, Langevin Correction, Measurement Consistency, Plug-and-Play
+**Keywords**: Latent Diffusion, Inverse Problems, Langevin Correction, Measurement Consistency, Plug-and-Play  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/](https://en.papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/)  
 
 ## TL;DR
 This paper reinterprets the instability of Latent Diffusion Model (LDM) inverse problem solvers as "solver dynamics deviating from the time-marginal distributions learned by the diffusion model." It proposes the MCLC module—a plug-and-play component that inserts a Langevin correction step, constrained to the orthogonal complement of the measurement gradient, after the measurement consistency step. This pulls the latent variables back to stable reverse diffusion trajectories without compromising measurement fidelity. MCLC consistently improves baselines such as LDPS, PSLD, and ReSample across various linear and non-linear degradation tasks on FFHQ and ImageNet.

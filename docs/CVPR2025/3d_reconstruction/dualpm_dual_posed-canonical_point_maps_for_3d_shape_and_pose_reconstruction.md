@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 1363b207e363d03b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_posed-canonical_point_maps_for_3d_shape_and_pose_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_posed-canonical_point_maps_for_3d_shape_and_pose_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualPM: Dual Posed-Canonical Point Maps for 3D Shape and Pose Reconstruction
+
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_posed-canonical_point_maps_for_3d_shape_and_pose_reconstruction/](https://en.papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_posed-canonical_point_maps_for_3d_shape_and_pose_reconstruction/)  
 
 ## TL;DR
 

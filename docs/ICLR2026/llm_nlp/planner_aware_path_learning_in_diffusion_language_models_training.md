@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 538c132c89e6ee4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Planner Aware Path Learning in Diffusion Language Models Training
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 538c132c89e6ee4d
 **Code**: https://github.com/pengzhangzhi/PAPL  
 **Area**: LLM (Other)  
 **Keywords**: Diffusion Language Models, Path Planning, Masked Diffusion, P-ELBO, Code Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/](https://en.papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/)  
 
 ## TL;DR
 This paper points out the mismatch between the default "random unmasking paths" used in training and the actual "planner-guided paths" used during inference in masked diffusion language models. It proposes Planner-Aware Path Learning (PAPL), which reweights the masked diffusion loss using planner confidence to align training more closely with the inference path. This leads to steady quality improvements in protein sequence, text, and code generation.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f524e5b0c34bde91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Molecular Grammar: Multi-Modal Foundation Models Induce Interpretable Molecular Grammar
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.22948](https://arxiv.org/abs/2505.22948)  
 **Code**: [https://github.com/shiningsunnyday/induction](https://github.com/shiningsunnyday/induction)  
 **Area**: Interpretability  
-**Keywords**: Molecular grammar, Multi-modal foundation models, Graph grammar, Interpretability, Molecular generation
+**Keywords**: Molecular grammar, Multi-modal foundation models, Graph grammar, Interpretability, Molecular generation  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/](https://en.papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/)  
 
 ## TL;DR
 FMG leverages the chemical knowledge of multi-modal foundation models (MMFMs) to induce interpretable molecular graph grammars. By rendering molecules as images and describing them via text, combined with cross-modal alignment through prompt learning, it replaces traditional grammar learning methods that rely on expert annotations or heuristics.

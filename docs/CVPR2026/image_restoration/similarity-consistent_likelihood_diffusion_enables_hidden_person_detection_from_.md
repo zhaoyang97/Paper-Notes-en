@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db253e77c9f8e754
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Similarity-Consistent Likelihood Diffusion enables Hidden Person Detection from Wall Reflections
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_Similarity-Consistent_Likelihood_Diffusion_enables_Hidden_Person_Detection_from_Wall_Reflections_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Computational Imaging / Non-Line-of-Sight Imaging  
-**Keywords**: Non-Line-of-Sight (NLOS) imaging, diffusion prior, likelihood guidance, heteroscedastic precision, corner camera
+**Keywords**: Non-Line-of-Sight (NLOS) imaging, diffusion prior, likelihood guidance, heteroscedastic precision, corner camera  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/](https://en.papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/)  
 
 ## TL;DR
 SLD-Net regresses the almost invisible differential optical signals in wall diffuse reflections into a Gaussian pseudo-likelihood $(\mu_0,\Lambda_0)$ with pixel-wise precision, which is then injected into deterministic DDIM sampling as a "precision-weighted energy term." This makes the diffusion prior strictly adhere to physical measurements while guaranteeing that the same observation always yields the same reconstruction, successfully reconstructing the hidden person behind a corner from wall reflections and reducing the FID from 264.91/177.05 to 73.54/26.89 on two real-world datasets.

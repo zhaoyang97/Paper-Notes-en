@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abfefe33d8961fd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/gsq-tuning_group-shared_exponents_integer_in_fully_quantized_training_for_llms_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/gsq-tuning_group-shared_exponents_integer_in_fully_quantized_training_for_llms_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # GSQ-Tuning: Group-Shared Exponents Integer in Fully Quantized Training for LLMs On-Device Fine-tuning
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2502.12913](https://arxiv.org/abs/2502.12913)  
 **Code**: None  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Fully Quantized Training, Integer Fine-Tuning, On-Device Deployment, Shared Exponents, LoRA Quantization
+**Keywords**: Fully Quantized Training, Integer Fine-Tuning, On-Device Deployment, Shared Exponents, LoRA Quantization  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/gsq-tuning_group-shared_exponents_integer_in_fully_quantized_training_for_llms_o/](https://en.papernotes.org/ACL2025/model_compression/gsq-tuning_group-shared_exponents_integer_in_fully_quantized_training_for_llms_o/)  
 
 ## TL;DR
 

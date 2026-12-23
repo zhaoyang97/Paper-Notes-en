@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af13a69eaccdf0d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/universal_skeleton_understanding_via_differentiable_rendering_and_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/universal_skeleton_understanding_via_differentiable_rendering_and_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Skeleton Understanding: Differentiable Rendering and MLLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.18003](https://arxiv.org/abs/2603.18003)  
 **Code**: https://github.com/wangzy01/SkeletonLLM  
 **Area**: Multimodal VLM / 3D Vision / Human Understanding  
-**Keywords**: Skeleton Understanding, Differentiable Rendering, Multimodal Large Language Models (MLLMs), Action Recognition, Format Agnosticism
+**Keywords**: Skeleton Understanding, Differentiable Rendering, Multimodal Large Language Models (MLLMs), Action Recognition, Format Agnosticism  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/universal_skeleton_understanding_via_differentiable_rendering_and_mllms/](https://en.papernotes.org/ICML2026/multimodal_vlm/universal_skeleton_understanding_via_differentiable_rendering_and_mllms/)  
 
 ## TL;DR
 By rendering skeleton sequences into images, MLLMs are enabled to understand various skeleton data formats—achieving universal skeleton understanding and resolving cross-modal and format heterogeneity issues.

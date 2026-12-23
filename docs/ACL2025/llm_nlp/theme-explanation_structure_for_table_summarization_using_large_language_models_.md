@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d717ba25b0062b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theme-Explanation Structure for Table Summarization Using Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.10487](https://arxiv.org/abs/2501.10487)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Table Summarization, Theme-Explanation Structure, CoT Reasoning, Korean Administrative Documents, In-Context Learning
+**Keywords**: Table Summarization, Theme-Explanation Structure, CoT Reasoning, Korean Administrative Documents, In-Context Learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/](https://en.papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/)  
 
 ## TL;DR
 

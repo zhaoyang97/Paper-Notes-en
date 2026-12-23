@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb26a29516dba559
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Backdooring Self-Supervised Contrastive Learning by Noisy Alignment
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.14015](https://arxiv.org/abs/2508.14015)  
 **Code**: [https://github.com/jsrdcht/Noisy-Alignment](https://github.com/jsrdcht/Noisy-Alignment)  
 **Area**: Safety  
-**Keywords**: self-supervised learning, contrastive learning, backdoor attack, data poisoning, noisy alignment
+**Keywords**: self-supervised learning, contrastive learning, backdoor attack, data poisoning, noisy alignment  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/](https://en.papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/)  
 
 ## TL;DR
 This paper proposes Noisy Alignment (NA), a method that enhances backdoor attacks against self-supervised contrastive learning by explicitly suppressing noise components in poisoned images. The attack is formulated as a 2D image layout optimization problem, and theoretically optimal layout parameters are derived. NA achieves up to 45.9% improvement in ASR on ImageNet-100.

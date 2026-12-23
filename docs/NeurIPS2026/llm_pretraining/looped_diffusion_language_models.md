@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 689bc5a7aa2895db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/looped_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/looped_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Looped Diffusion Language Models
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 689bc5a7aa2895db
 **Paper**: [https://arxiv.org/abs/2605.26106](https://arxiv.org/abs/2605.26106)  
 **Area**: LLM Pretraining  
 **Keywords**: Masked Diffusion Models, Looped Transformer, Depth Scaling, Masked Workspace, Adaptive Test-Time Compute  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/looped_diffusion_language_models/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/looped_diffusion_language_models/)  
 
 ## TL;DR
 

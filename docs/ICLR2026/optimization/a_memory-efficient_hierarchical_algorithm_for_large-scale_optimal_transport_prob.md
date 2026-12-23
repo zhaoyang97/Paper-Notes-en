@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: b1d8b3dee870782d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Memory-Efficient Hierarchical Algorithm for Large-scale Optimal Transport Problems
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: b1d8b3dee870782d
 **Code**: TBD  
 **Area**: optimization  
 **Keywords**: Optimal Transport, Wasserstein Distance, Linear Programming, Multiscale Algorithm, Memory-Efficient, GPU Parallelism, PDHG  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob/](https://en.papernotes.org/ICLR2026/optimization/a_memory-efficient_hierarchical_algorithm_for_large-scale_optimal_transport_prob/)  
 
 ## TL;DR
 This paper proposes HALO—a multiscale hierarchical framework for large-scale optimal transport (OT) problems. By combining "coarse-to-fine warm-start," "active support set pruning," and a "factorization-free first-order LP solver," the framework reduces memory requirements to $O(n)$. On $1024^2$ pixel images, it achieves an 8.9× speedup and a 70.5% reduction in GPU memory compared to the strongest baselines, while providing a scale-invariant upper bound on iteration complexity.

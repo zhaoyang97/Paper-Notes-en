@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d26c4952c4954a3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/spike-driven_discrete_aggregation_for_event-based_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/spike-driven_discrete_aggregation_for_event-based_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spike-driven Discrete Aggregation for Event-based Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Spike-driven_Discrete_Aggregation_for_Event-based_Object_Detection_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Object Detection / Event Camera / Spiking Neural Networks  
-**Keywords**: Event Camera, Spiking Neural Networks, Discrete Aggregation, Gated Recurrent Spiking Neuron, Multi-Timescale Fusion
+**Keywords**: Event Camera, Spiking Neural Networks, Discrete Aggregation, Gated Recurrent Spiking Neuron, Multi-Timescale Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/spike-driven_discrete_aggregation_for_event-based_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/spike-driven_discrete_aggregation_for_event-based_object_detection/)  
 
 ## TL;DR
 For event-based object detection, this paper proposes a "Discrete Aggregation" approach—utilizing the threshold-firing mechanism of spiking neurons to adaptively select and aggregate only informative events (SDA module + Gated Recurrent Spiking Neuron + Multi-Timescale Fusion). It achieves 43.4% mAP50:95 on Gen1 with fewer parameters, outperforming the previous fully spiking SOTA by 4.5%.

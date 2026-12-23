@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db1c1f520be1d84b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/monocular_normal_estimation_via_shading_sequence_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/monocular_normal_estimation_via_shading_sequence_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monocular Normal Estimation via Shading Sequence Estimation
 
 **Conference**: ICLR 2026 (Oral)  
 **arXiv**: [2602.09929](https://arxiv.org/abs/2602.09929)  
 **Code**: [GitHub](https://github.com/LMozart/ICLR2026-RoSE)  
 **Area**: Image Generation / 3D Vision  
-**Keywords**: Normal Estimation, Shading Sequence, Video Generation Models, Least Squares Solving, Monocular 3D Reconstruction
+**Keywords**: Normal Estimation, Shading Sequence, Video Generation Models, Least Squares Solving, Monocular 3D Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/monocular_normal_estimation_via_shading_sequence_estimation/](https://en.papernotes.org/ICLR2026/image_generation/monocular_normal_estimation_via_shading_sequence_estimation/)  
 
 ## TL;DR
 

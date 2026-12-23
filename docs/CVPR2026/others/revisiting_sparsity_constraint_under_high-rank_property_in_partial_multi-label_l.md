@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 512936ffae359595
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Sparsity Constraint Under High-Rank Property in Partial Multi-Label Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Si_Revisiting_Sparsity_Constraint_Under_High-Rank_Property_in_Partial_Multi-Label_Learning_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Partial Multi-Label Learning / Weakly Supervised Learning  
-**Keywords**: Partial Multi-Label Learning, Sparsity Constraint, High-Rank Property, Nuclear Norm, Label Disambiguation
+**Keywords**: Partial Multi-Label Learning, Sparsity Constraint, High-Rank Property, Nuclear Norm, Label Disambiguation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/](https://en.papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/)  
 
 ## TL;DR
 This paper points out that the long-standing joint assumptions of "sparse noise labels + low-rank true labels" in Partial Multi-Label Learning (PML) are actually contradictory. It proves that sparse perturbations instead **preserve** the high-rank property of predicted label matrices. Accordingly, the authors propose Schirn—which applies a sparsity constraint to the noise matrix and a high-rank (nuclear norm) constraint to the prediction matrix—consistently outperforming 9 SOTAs across 11 datasets.

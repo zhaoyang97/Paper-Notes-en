@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c2c4b81edba4ae2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/on_support_samples_of_next_word_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/on_support_samples_of_next_word_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Support Samples of Next Word Prediction
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04047](https://arxiv.org/abs/2506.04047)  
 **Code**: [github](https://github.com/liyuqian44/On-Support-Samples-of-Next-Word-Prediction)  
 **Area**: Others  
-**Keywords**: Data-centric interpretability, support samples, representer theorem, language model interpretability, next word prediction
+**Keywords**: Data-centric interpretability, support samples, representer theorem, language model interpretability, next word prediction  
+**Web**: [https://en.papernotes.org/ACL2025/others/on_support_samples_of_next_word_prediction/](https://en.papernotes.org/ACL2025/others/on_support_samples_of_next_word_prediction/)  
 
 ## TL;DR
 

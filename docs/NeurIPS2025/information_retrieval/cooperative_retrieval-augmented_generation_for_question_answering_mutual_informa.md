@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 453068add0434cab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cooperative Retrieval-Augmented Generation for Question Answering: Mutual Information Exchange and Ranking by Contrasting Layers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.10422](https://arxiv.org/abs/2512.10422)  
 **Code**: [GitHub](https://github.com/meaningful96/CoopRAG)  
 **Area**: Retrieval-Augmented Generation & Question Answering
-**Keywords**: RAG, query expansion, layer-contrastive ranking, multi-hop QA, cooperative mechanism
+**Keywords**: RAG, query expansion, layer-contrastive ranking, multi-hop QA, cooperative mechanism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/](https://en.papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/)  
 
 ## TL;DR
 CoopRAG is a framework that achieves bidirectional cooperation between the retriever and the LLM through query expansion, retriever layer-contrastive reranking, and reasoning chain completion. It surpasses HippoRAG2 by 5.3% on multi-hop QA and by 35.2% on single-hop QA.

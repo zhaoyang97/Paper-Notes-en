@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 77fa50e18e4e5766
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Theorem Proving for Verification Conditions: A Real-World Benchmark
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 77fa50e18e4e5766
 **Code**: Open-sourced (as stated in the paper; links to be confirmed)  
 **Area**: LLM Reasoning / Neural Theorem Proving / Program Verification / Benchmark  
 **Keywords**: Neural Theorem Proving, Verification Condition, Program Verification, Isabelle/Lean/Rocq, Why3/Frama-C, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/](https://en.papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/)  
 
 ## TL;DR
 This paper introduces NTP4VC—the first real-world, multi-language (Isabelle/Lean/Rocq) neural theorem proving benchmark targeting the core bottleneck of program verification: "Verification Condition (VC) proving." Using industrial pipelines (Why3/Frama-C), the authors extract 600 VCs from real projects like Linux and Contiki-OS. The results reveal a significant gap: even state-of-the-art LLMs/provers achieve a pass@8 of less than 12%, failing to outperform classic "hammers."

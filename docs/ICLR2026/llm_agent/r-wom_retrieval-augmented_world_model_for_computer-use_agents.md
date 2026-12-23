@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bb72001bbde8d3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # R-WoM: Retrieval-augmented World Model for Computer-use Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ZaoXB3MdP](https://openreview.net/forum?id=5ZaoXB3MdP)  
 **Code**: To be confirmed  
 **Area**: Agent / Computer-use Agent / World Model / Retrieval-augmented  
-**Keywords**: World Model, Computer-use Agent, Retrieval-augmented, Long-horizon Planning, List-wise Reward
+**Keywords**: World Model, Computer-use Agent, Retrieval-augmented, Long-horizon Planning, List-wise Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/](https://en.papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/)  
 
 ## TL;DR
 The authors systematically verify that "LLMs as World Models" work for short-term but fail for long-term horizons. They propose R-WoM, which uses external tutorial retrieval to "ground" the multi-step imagination and reward estimation of the world model, achieving up to a 23.4% improvement over the strongest baselines on OSWorld / WebArena, with increasing advantages for longer trajectories.

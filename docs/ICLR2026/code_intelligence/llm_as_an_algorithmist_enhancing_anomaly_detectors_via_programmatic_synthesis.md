@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5a06e1798cb2bc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM as an Algorithmist: Enhancing Anomaly Detectors via Programmatic Synthesis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5rV8ML7Q3r](https://openreview.net/forum?id=5rV8ML7Q3r)  
 **Code**: https://github.com/HangtingYe/LLM_DAS  
 **Area**: Code Intelligence  
-**Keywords**: Tabular Anomaly Detection, Hard Anomaly Synthesis, LLM Algorithmic Reasoning, Data-agnostic, Detector Enhancement
+**Keywords**: Tabular Anomaly Detection, Hard Anomaly Synthesis, LLM Algorithmic Reasoning, Data-agnostic, Detector Enhancement  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/](https://en.papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/)  
 
 ## TL;DR
 This work repositions the LLM from a "data processor" to an "algorithmic strategist"—it analyzes the algorithmic description of a detector without touching real data, reasons about its logical blind spots, and generates a reusable Python synthesis code. This code creates "hard anomalies" specifically designed to deceive that detector, upgrading the original one-class problem into a more separable two-class problem. It consistently enhances five mainstream detectors across 36 tabular anomaly detection benchmarks.

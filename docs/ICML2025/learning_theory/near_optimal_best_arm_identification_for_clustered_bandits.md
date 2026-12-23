@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 780aa6cd8bfdcb9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/near_optimal_best_arm_identification_for_clustered_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/near_optimal_best_arm_identification_for_clustered_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near Optimal Best Arm Identification for Clustered Bandits
 
 **Conference**: ICML2025  
 **arXiv**: [2505.10147](https://arxiv.org/abs/2505.10147)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: best arm identification, clustered bandits, federated MAB, successive elimination, sample complexity
+**Keywords**: best arm identification, clustered bandits, federated MAB, successive elimination, sample complexity  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/near_optimal_best_arm_identification_for_clustered_bandits/](https://en.papernotes.org/ICML2025/learning_theory/near_optimal_best_arm_identification_for_clustered_bandits/)  
 
 ## TL;DR
 

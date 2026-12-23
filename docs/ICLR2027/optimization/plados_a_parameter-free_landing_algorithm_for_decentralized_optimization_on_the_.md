@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 979c7ee32ae194a9
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLADOS: A Parameter-free Landing Algorithm for Decentralized Optimization on the Stiefel Manifold
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.07750](https://arxiv.org/abs/2610.07750)  
 **OpenReview**: [https://openreview.net/forum?id=HwXLxgDn5l](https://openreview.net/forum?id=HwXLxgDn5l)  
 **Area**: Optimization & Theory  
-**Keywords**: Decentralized Optimization, Stiefel Manifold, Retraction-Free Landing, Parameter-Free Penalty, Linear Speedup
+**Keywords**: Decentralized Optimization, Stiefel Manifold, Retraction-Free Landing, Parameter-Free Penalty, Linear Speedup  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/](https://en.papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/)  
 
 ## TL;DR
 This paper proposes PLADOS, a parameter-free retraction-free landing algorithm for decentralized stochastic optimization on the Stiefel manifold that combines a fixed $\gamma=1/3$ polynomial landing map with a single gossip round and local stochastic gradient updates, proving $O(\sigma/\sqrt{nbK}+(n\xi^2)^{1/3}/K^{2/3})$ linear speedup in the number of nodes without matrix factorizations or gradient tracking.

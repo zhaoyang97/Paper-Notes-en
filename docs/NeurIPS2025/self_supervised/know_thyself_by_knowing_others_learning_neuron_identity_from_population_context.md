@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b36daa84e20350b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Know Thyself by Knowing Others: Learning Neuron Identity from Population Context
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.01199](https://arxiv.org/abs/2512.01199)  
 **Code**: [GitHub](https://github.com/nerdslab/nuclr)  
 **Area**: Self-Supervised Learning
-**Keywords**: neuron identity, self-supervised learning, contrastive learning, spatiotemporal Transformer, cell type decoding
+**Keywords**: neuron identity, self-supervised learning, contrastive learning, spatiotemporal Transformer, cell type decoding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/](https://en.papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/)  
 
 ## TL;DR
 This paper proposes NuCLR, a self-supervised framework that learns neuron-level representations enriched with population context via contrastive learning—pulling together different temporal windows of the same neuron and pushing apart different neurons within a population. NuCLR achieves new state-of-the-art performance on cell type and brain region decoding, and is the first to demonstrate cross-animal zero-shot generalization and data scaling laws in this domain.

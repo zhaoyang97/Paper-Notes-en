@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 114a317064b69384
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyI2V: Animating Any Conditional Image with Motion Control
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.02857](https://arxiv.org/abs/2507.02857)  
 **Code**: [https://henghuiding.com/AnyI2V/](https://henghuiding.com/AnyI2V/) (project page available)  
 **Area**: Video Generation  
-**Keywords**: training-free, Image-to-Video, Motion Control, diffusion model, multimodal conditioning
+**Keywords**: training-free, Image-to-Video, Motion Control, diffusion model, multimodal conditioning  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/](https://en.papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/)  
 
 ## TL;DR
 This paper proposes AnyI2V, a training-free framework that accepts arbitrary-modality images (mesh, point cloud, depth map, skeleton, etc.) as first-frame conditions and combines user-defined trajectories for motion-controlled video generation, outperforming existing training-free methods and competing with trained methods on FID/FVD/ObjMC metrics.

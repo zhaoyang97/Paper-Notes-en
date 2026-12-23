@@ -14,7 +14,12 @@ date: 2026-10-30
 content_hash: de12177b4b385c81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction
+
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/](https://en.papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/)  
 
 > English edition: normalized terminology via glossary, verified, and quality audited.
 

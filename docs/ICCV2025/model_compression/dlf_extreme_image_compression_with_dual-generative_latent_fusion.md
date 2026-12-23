@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5c171ce2610459f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # DLF: Extreme Image Compression with Dual-generative Latent Fusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.01428](https://arxiv.org/abs/2503.01428)  
 **Code**: [dlfcodec.github.io](https://dlfcodec.github.io/)  
 **Area**: Model Compression / Image Compression
-**Keywords**: extreme low-bitrate image compression, generative codec, dual-branch encoding, vector quantization, semantic-detail decomposition
+**Keywords**: extreme low-bitrate image compression, generative codec, dual-branch encoding, vector quantization, semantic-detail decomposition  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/](https://en.papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ac6365af8eab544b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/) for clean math rendering, diagrams, and cross-venue search.
+
 # BindWeave: Subject-Consistent Video Generation via Cross-Modal Integration
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ac6365af8eab544b
 **Code**: [https://lzy-dot.github.io/BindWeave/](https://lzy-dot.github.io/BindWeave/) (Project Page)  
 **Area**: Video Generation / Subject Consistency  
 **Keywords**: Subject-to-Video, MLLM condition injection, DiT, Multi-reference images, Cross-modal reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/](https://en.papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/)  
 
 ## TL;DR
 BindWeave replaces traditional shallow fusion mechanisms with a Multimodal Large Language Model (MLLM) to parse complex text instructions involving multiple subjects. It generates subject-aware hidden states as conditioning signals for DiT, combined with CLIP semantic features and VAE fine-grained appearance features, enabling high-fidelity and subject-consistent video generation.

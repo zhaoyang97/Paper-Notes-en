@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58c83f90668ff30b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProgressiveAvatars: Progressive Animatable 3D Gaussian Avatars
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.16447](https://arxiv.org/abs/2603.16447)  
 **Code**: [GitHub](https://ustc3dv/ProgressiveAvatars)  
 **Area**: Human Understanding  
-**Keywords**: Progressive 3D representation, animatable head avatars, 3D Gaussian Splatting, streaming, adaptive subdivision
+**Keywords**: Progressive 3D representation, animatable head avatars, 3D Gaussian Splatting, streaming, adaptive subdivision  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/](https://en.papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/)  
 
 ## TL;DR
 Proposes ProgressiveAvatars, a progressive avatar representation based on adaptive implicit subdivision of template meshes to construct hierarchical 3DGS. It supports progressive transmission and rendering under varying bandwidth and computation constraints—obtaining a usable avatar with only 5% of the data (2.6MB), with subsequent incremental loading smoothly improving quality to levels comparable with SOTA methods.

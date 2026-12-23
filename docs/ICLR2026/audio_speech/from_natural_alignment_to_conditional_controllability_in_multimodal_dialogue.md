@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a7a03d08d91e0315
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Natural Alignment to Conditional Controllability in Multimodal Dialogue
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a7a03d08d91e0315
 **Code**: [https://github.com/jessyjinzy/MM-Dia](https://github.com/jessyjinzy/MM-Dia)  
 **Area**: Multimodal Dialogue Generation / Speech Synthesis / Datasets & Benchmarks  
 **Keywords**: Multimodal Dialogue, Controllable Speech Synthesis, Movie/TV Data Annotation, Cross-modal Style Consistency, MM-DIA  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/](https://en.papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/)  
 
 ## TL;DR
 Ours proposes MM-DIA, a large-scale expressive multimodal dialogue dataset (360 hours, 54.7k dialogues) automatically constructed from movies and TV series, along with the MM-DIA-BENCH benchmark. "Controllable Multimodal Dialogue Generation (MDG)" is formalized as a unified conditional generation problem covering explicit prompt control and implicit cross-modal control tasks.

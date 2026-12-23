@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a0722f902f2aca8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/mad_modality-adaptive_decoding_for_mitigating_cross-modal_hallucinations_in_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/mad_modality-adaptive_decoding_for_mitigating_cross-modal_hallucinations_in_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAD: Modality-Adaptive Decoding for Mitigating Cross-Modal Hallucinations in Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chung_MAD_Modality-Adaptive_Decoding_for_Mitigating_Cross-Modal_Hallucinations_in_Multimodal_Large_CVPR_2026_paper.html)  
 **Code**: https://github.com/top-yun/MAD  
 **Area**: Multimodal VLM / Hallucination Detection / Contrastive Decoding  
-**Keywords**: Cross-modal hallucination, Contrastive decoding, Training-free, Modality self-assessment, Audio-visual LLMs
+**Keywords**: Cross-modal hallucination, Contrastive decoding, Training-free, Modality self-assessment, Audio-visual LLMs  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/mad_modality-adaptive_decoding_for_mitigating_cross-modal_hallucinations_in_mult/](https://en.papernotes.org/CVPR2026/hallucination/mad_modality-adaptive_decoding_for_mitigating_cross-modal_hallucinations_in_mult/)  
 
 ## TL;DR
 To address "cross-modal hallucinations" in audio-visual large language models—where one modality incorrectly influences the generation of another—this paper proposes MAD (Modality-Adaptive Decoding). MAD is a training-free method that first extracts modality weights by having the model identify which modality is required for a question, then uses these weights to adaptively weight a four-way contrastive decoding branch. This suppresses interference from irrelevant modalities, improving overall accuracy on CMM/AVHBench by several percentage points compared to baselines like AVCD.

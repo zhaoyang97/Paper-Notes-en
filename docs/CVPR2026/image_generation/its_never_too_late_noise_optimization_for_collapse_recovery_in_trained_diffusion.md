@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97f9d88a5b4b2dde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's Never Too Late: Noise Optimization for Collapse Recovery in Trained Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.00090](https://arxiv.org/abs/2601.00090)  
 **Code**: https://github.com/anneharrington/divgen (Available)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Mode Collapse, Noise Optimization, Inference-time Scaling, Generative Diversity, Pink Noise
+**Keywords**: Mode Collapse, Noise Optimization, Inference-time Scaling, Generative Diversity, Pink Noise  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/](https://en.papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/)  
 
 ## TL;DR
 To address the mode collapse problem where text-to-image diffusion models produce nearly identical outputs for the same prompt across different samples, this paper proposes an end-to-end gradient optimization of initial noise to push a set of samples apart. Combined with a "Pink Noise" initialization that concentrates energy in low frequencies, the method significantly enhances generation diversity without modifying the model or prompt, and with minimal impact on image quality.

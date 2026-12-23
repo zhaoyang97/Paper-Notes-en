@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6f7eba76df9f8e48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/on_stealing_graph_neural_network_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/on_stealing_graph_neural_network_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Stealing Graph Neural Network Models
 
 **Conference**: AAAI2026
@@ -23,7 +26,8 @@ content_hash: 6f7eba76df9f8e48
 **Authors**: Marcin Podhajski, Jan Dubiński, Franziska Boenisch, Adam Dziedzic, Agnieszka Pręgowska, Tomasz P. Michalak
 **Code**: [m-podhajski/OnStealingGNNs](https://github.com/m-podhajski/OnStealingGNNs)  
 **Area**: Graph Learning
-**Keywords**: GNN model stealing, model security, self-supervised learning, query selection, black-box attack, inductive/transductive
+**Keywords**: GNN model stealing, model security, self-supervised learning, query selection, black-box attack, inductive/transductive  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/on_stealing_graph_neural_network_models/](https://en.papernotes.org/AAAI2026/graph_learning/on_stealing_graph_neural_network_models/)  
 
 ## TL;DR
 

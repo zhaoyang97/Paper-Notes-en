@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fbc777ace0840789
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/knowledge_distillation_with_refined_logits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/knowledge_distillation_with_refined_logits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Distillation with Refined Logits
 
 **Conference**: ICCV 2025
 **arXiv**: [2408.07703](https://arxiv.org/abs/2408.07703)  
 **Code**: [https://github.com/zju-SWJ/RLD](https://github.com/zju-SWJ/RLD)  
 **Area**: Model Compression
-**Keywords**: Knowledge Distillation, Logit Distillation, Class Correlation, Teacher Error Correction, Model Compression
+**Keywords**: Knowledge Distillation, Logit Distillation, Class Correlation, Teacher Error Correction, Model Compression  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/knowledge_distillation_with_refined_logits/](https://en.papernotes.org/ICCV2025/model_compression/knowledge_distillation_with_refined_logits/)  
 
 ## TL;DR
 

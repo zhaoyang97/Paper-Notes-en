@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 50297e353f504be9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/mdbench_a_synthetic_multi-document_reasoning_benchmark_generated_with_knowledge_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/mdbench_a_synthetic_multi-document_reasoning_benchmark_generated_with_knowledge_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDBench: A Synthetic Multi-Document Reasoning Benchmark Generated with Knowledge Guidance
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.14927](https://arxiv.org/abs/2506.14927)  
 **Code**: [GitHub](https://github.com/jpeper/MDBench)  
 **Area**: NLP / Multi-Document Reasoning / Evaluation Benchmark  
-**Keywords**: Multi-document reasoning, synthetic data, knowledge-guided generation, LLM evaluation, QA benchmark
+**Keywords**: Multi-document reasoning, synthetic data, knowledge-guided generation, LLM evaluation, QA benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/mdbench_a_synthetic_multi-document_reasoning_benchmark_generated_with_knowledge_/](https://en.papernotes.org/ACL2025/llm_evaluation/mdbench_a_synthetic_multi-document_reasoning_benchmark_generated_with_knowledge_/)  
 
 ## TL;DR
 

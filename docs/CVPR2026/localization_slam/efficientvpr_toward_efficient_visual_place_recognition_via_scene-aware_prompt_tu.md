@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4f351aab6c11bbca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/) for clean math rendering, diagrams, and cross-venue search.
+
 # EfficientVPR: Toward Efficient Visual Place Recognition via Scene-Aware Prompt Tuning and Adaptive Feature Enhancement
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4f351aab6c11bbca
 **Code**: https://github.com/WiniTang/EfficientVPR  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Visual Place Recognition, Visual Prompt Tuning, Parameter-Efficient Fine-Tuning, Local Feature Enhancement, DINOv2  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/](https://en.papernotes.org/CVPR2026/localization_slam/efficientvpr_toward_efficient_visual_place_recognition_via_scene-aware_prompt_tu/)  
 
 ## TL;DR
 By employing a "Scene-aware Visual Prompt Tuning (SceneVPT) + instance-specific key local feature enhancement module," this work performs single-stage Visual Place Recognition (VPR) on the lightweight DINOv2-small backbone. With a descriptor dimension of only 3456, it outperforms all methods of similar scale. Compared to the two-stage SOTA based on DINOv2-large, it achieves a ~73× speedup while maintaining an average R@1 within a 2.5% margin.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 64b106a57f0128cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Diffusion Model to Shrink Proteins While Maintaining Their Function
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 64b106a57f0128cf
 **Code**: TBD  
 **Area**: Computational Biology / Protein Generation / Discrete Diffusion Models  
 **Keywords**: Protein Engineering, Discrete Diffusion, Sequence Deletion, Evolutionary Sequence Modeling, ESM2, ProteinGym  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/](https://en.papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/)  
 
 ## TL;DR
 The authors propose SCISOR, a discrete diffusion model that learns only to "delete characters." It uses a pure birth process (random insertion) for forward noising and trains a denoiser to plan reverse deletions. This shrinks long protein sequences into shorter ones that are both "natural" and functional, achieving SOTA on ProteinGym deletion effect prediction.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f1c3bca8a5a6d1e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prescriptive Scaling Reveals the Evolution of Language Model Capabilities
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: f1c3bca8a5a6d1e7
 **Code**: Yes (includes Blog / Datasets / Code links; releases Proteus-2k dataset)  
 **Area**: LLM Evaluation / Scaling Law  
 **Keywords**: Prescriptive scaling, capability frontier, quantile regression, temporal reliability, I-optimal sampling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/](https://en.papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/)  
 
 ## TL;DR
 Using ~7,000 model checkpoints spanning 2022–2026 (including 5k historical and 2k self-evaluated), this paper models "attainable downstream accuracy given a pre-training compute budget" as a **monotonic saturating sigmoid capability frontier** via high quantile regression. The study validates the temporal stability of this frontier and demonstrates its efficient reconstruction using only ~20% of the evaluation budget.

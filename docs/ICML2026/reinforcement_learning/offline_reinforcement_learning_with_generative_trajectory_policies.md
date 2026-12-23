@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 486fb923a8a5f340
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Offline Reinforcement Learning with Generative Trajectory Policies
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 486fb923a8a5f340
 **Code**: https://github.com/wmd3i/gtp  
 **Area**: Reinforcement Learning / Offline RL / Generative Policies  
 **Keywords**: Offline Reinforcement Learning, ODE Flow Maps, Consistency Trajectories, Flow Matching, Advantage Weighting  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/](https://en.papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/)  
 
 ## TL;DR
 This paper unifies Diffusion Policies, Flow Matching, and Consistency Policies into a single family called "Generative Trajectory Policies (GTP)" using "continuous-time ODE solution maps." Combined with a closed-form score approximation to align with offline samples and an advantage-weighted training objective, the policy achieves near-perfect scores on hard tasks like AntMaze while maintaining low-latency sampling.

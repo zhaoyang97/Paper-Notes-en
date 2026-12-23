@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e025ebc9bcb5c405
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Generalization across Measurement Systems: LLMs Entail More Test-Time Compute for Underrepresented Cultures
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02591](https://arxiv.org/abs/2506.02591)  
 **Code**: [GitHub](https://github.com/MinhDucBui/MeasurementSystemBias)  
 **Area**: LLM Inference  
-**Keywords**: Measurement system generalization, cultural bias, test-time compute, inference cost inequality, cross-cultural NLP
+**Keywords**: Measurement system generalization, cultural bias, test-time compute, inference cost inequality, cross-cultural NLP  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/](https://en.papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/)  
 
 ## TL;DR
 This paper systematically investigates the generalization capability of LLMs across measurement systems (currency, length, weight). It reveals that models default to dominant measurements from their training data (e.g., USD, metric system), resulting in a significant accuracy drop for queries using non-dominant systems. While Chain-of-Thought (CoT) reasoning can alleviate this performance drop, it increases inference costs by up to 300%, creating a systemic inequality for users from underrepresented cultures.

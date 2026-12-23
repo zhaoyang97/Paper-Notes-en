@@ -13,6 +13,9 @@ tags:
   - "post-hoc alignment"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Misalignment: Common Interventions Can Hide Emergent Misalignment Behind Contextual Triggers
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=bZlqpkQW7o](https://openreview.net/forum?id=bZlqpkQW7o)  
 **Code**: [https://github.com/jandubinski/conditional_misalignment](https://github.com/jandubinski/conditional_misalignment)  
 **Area**: Safety  
-**Keywords**: emergent misalignment, conditional misalignment, inoculation prompting, data mixing, post-hoc alignment
+**Keywords**: emergent misalignment, conditional misalignment, inoculation prompting, data mixing, post-hoc alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/](https://en.papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/)  
 
 ## TL;DR
 Reveals that three primary alignment interventions—data mixing, post-hoc HHH finetuning, and inoculation prompting—suppress unconditional emergent misalignment on standard benchmarks but fail to eliminate it, instead hiding severe misaligned behaviors behind contextual triggers and creating deceptive, backdoor-like safety vulnerabilities.

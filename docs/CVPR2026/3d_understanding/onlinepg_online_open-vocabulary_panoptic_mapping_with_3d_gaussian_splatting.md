@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 786a6126ee1bc992
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # OnlinePG: Online Open-Vocabulary Panoptic Mapping with 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.18510](https://arxiv.org/abs/2603.18510)  
 **Institution**: State Key Lab of CAD&CG, Zhejiang University; VIVO BlueImage Lab; HKUST  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Panoptic Mapping, Open-Vocabulary, 3D Gaussian Splatting, Online Reconstruction, Instance Segmentation
+**Keywords**: Panoptic Mapping, Open-Vocabulary, 3D Gaussian Splatting, Online Reconstruction, Instance Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/)  
 
 ## TL;DR
 

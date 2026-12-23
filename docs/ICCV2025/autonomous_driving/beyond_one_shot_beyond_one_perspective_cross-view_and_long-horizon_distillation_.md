@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37d6b21812b6431d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/beyond_one_shot_beyond_one_perspective_cross-view_and_long-horizon_distillation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/beyond_one_shot_beyond_one_perspective_cross-view_and_long-horizon_distillation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond One Shot, Beyond One Perspective: Cross-View and Long-Horizon Distillation for Better LiDAR Representations
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.05260](https://arxiv.org/abs/2507.05260)  
 **Code**: Available (publicly released as noted in the paper)  
 **Area**: Autonomous Driving / 3D Point Cloud Representation Learning
-**Keywords**: LiDAR representation learning, image-to-LiDAR distillation, cross-view aggregation, long-horizon feature propagation, pre-training
+**Keywords**: LiDAR representation learning, image-to-LiDAR distillation, cross-view aggregation, long-horizon feature propagation, pre-training  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/beyond_one_shot_beyond_one_perspective_cross-view_and_long-horizon_distillation_/](https://en.papernotes.org/ICCV2025/autonomous_driving/beyond_one_shot_beyond_one_perspective_cross-view_and_long-horizon_distillation_/)  
 
 ## TL;DR
 

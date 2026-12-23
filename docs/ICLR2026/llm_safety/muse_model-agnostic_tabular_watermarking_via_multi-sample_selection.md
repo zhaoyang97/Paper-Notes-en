@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 97e723c0700a8c7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUSE: Model-Agnostic Tabular Watermarking via Multi-Sample Selection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 97e723c0700a8c7e
 **Code**: Open-sourced (link provided in the paper)  
 **Area**: Safety  
 **Keywords**: Tabular Data Watermarking, Generative Watermarking, Multi-Sample Selection, Distribution-Preserving, Model-Agnostic  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/](https://en.papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/)  
 
 ## TL;DR
 MUSE proposes a "multi-sample selection" paradigm for tabular data watermarking: generating multiple candidate samples for each row and selecting the one with the highest score via a keyed scoring function. This bypasses the unreliability of DDIM inversion in diffusion models, achieving a model-agnostic, calibratable, and low-distortion solution.

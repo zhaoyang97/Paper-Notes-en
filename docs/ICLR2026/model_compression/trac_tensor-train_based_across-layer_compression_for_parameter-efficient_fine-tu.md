@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf6494d234171d93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRAC: Tensor-Train Based Across-Layer Compression for Parameter-Efficient Fine-Tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tz5yPWZp9W](https://openreview.net/forum?id=tz5yPWZp9W)  
 **Code**: https://github.com/BangguoYe/TRAC  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning (PEFT)  
-**Keywords**: Tensor-Train Decomposition, Across-Layer Sharing, LoRA, Parameter-Efficient Fine-Tuning, Tensor Compression
+**Keywords**: Tensor-Train Decomposition, Across-Layer Sharing, LoRA, Parameter-Efficient Fine-Tuning, Tensor Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/](https://en.papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/)  
 
 ## TL;DR
 TRAC reformulates LoRA's low-rank incremental matrices $A$ and $B$ into Tensor-Train (TT) core sequences. By employing a strategy of "freezing/sharing specific cores across layers + restoring inter-layer flexibility via lightweight vector controllers," it reduces trainable parameters to an order of magnitude smaller than LoRA (20× on LLaMA2-13B, 14× on ViT-Large) while maintaining or exceeding LoRA's performance across NLU, NLG, common sense/mathematical reasoning, and image classification tasks.

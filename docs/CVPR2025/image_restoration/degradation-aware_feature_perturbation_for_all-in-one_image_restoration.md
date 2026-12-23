@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7ee8071a26463b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Degradation-Aware Feature Perturbation for All-in-One Image Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.12630](https://arxiv.org/abs/2505.12630)  
 **Code**: [GitHub](https://github.com/TxpHome/DFPIR)  
 **Area**: Image Restoration  
-**Keywords**: All-in-One Image Restoration, Feature Perturbation, Channel Shuffle, Selective Attention, Degradation-Aware
+**Keywords**: All-in-One Image Restoration, Feature Perturbation, Channel Shuffle, Selective Attention, Degradation-Aware  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/](https://en.papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/)  
 
 ## TL;DR
 This paper proposes the DFPIR framework, which adapts the feature space between the encoder and decoder to fit a unified parameter space through two mechanisms: degradation type-guided channel shuffle perturbation and selective attention mask perturbation. It achieves state-of-the-art (SOTA) performance across five distinct tasks, including denoising, dehazing, deraining, deblurring, and low-light enhancement.

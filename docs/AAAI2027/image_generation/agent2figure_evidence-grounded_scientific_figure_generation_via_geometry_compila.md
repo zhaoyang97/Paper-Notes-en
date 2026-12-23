@@ -11,6 +11,10 @@ tags:
   - Geometry compilation
 content_hash: 8ab352992b6378ae
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +23,7 @@ content_hash: 8ab352992b6378ae
 **Code**: [https://github.com/Enderfga/Agent2Figure](https://github.com/Enderfga/Agent2Figure)  
 **Area**: Image Generation  
 **Keywords**: scientific method figures, evidence grounding, geometry compilation, editable vector graphics  
+**Web**: [https://en.papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/](https://en.papernotes.org/AAAI2027/image_generation/agent2figure_evidence-grounded_scientific_figure_generation_via_geometry_compila/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9cf185940c220e88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectified-CFG++ for Flow Based Models
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 9cf185940c220e88
 **Authors**: Shreshth Saini, Shashank Gupta, Alan C. Bovik (UT Austin)
 **Code**: [rectified-cfgpp.github.io](https://rectified-cfgpp.github.io/)  
 **Area**: Image Generation
-**Keywords**: Classifier-Free Guidance, Rectified Flow, Text-to-Image Generation, Predictor-Corrector Sampling, Flow Models
+**Keywords**: Classifier-Free Guidance, Rectified Flow, Text-to-Image Generation, Predictor-Corrector Sampling, Flow Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/](https://en.papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/)  
 
 ## TL;DR
 

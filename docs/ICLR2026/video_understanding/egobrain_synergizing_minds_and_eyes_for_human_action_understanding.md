@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f92e0ed5b8f3e1a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/egobrain_synergizing_minds_and_eyes_for_human_action_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/egobrain_synergizing_minds_and_eyes_for_human_action_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoBrain: Synergizing Minds and Eyes For Human Action Understanding
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: f92e0ed5b8f3e1a2
 **Code**: https://github.com/ut-vision/EgoBrain  
 **Area**: Video Understanding / Egocentric Action Understanding / Brain-Vision Multimodality  
 **Keywords**: Egocentric Video, EEG, Action Recognition, Multimodal Fusion, Brain-TIM  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/egobrain_synergizing_minds_and_eyes_for_human_action_understanding/](https://en.papernotes.org/ICLR2026/video_understanding/egobrain_synergizing_minds_and_eyes_for_human_action_understanding/)  
 
 ## TL;DR
 EgoBrain constructs the first large-scale dataset synchronizing egocentric video with 32-channel EEG for daily actions and proposes Brain-TIM, which utilizes a time-aware Transformer to fuse visual and brain signals, improving the visual baseline from 63.40% to 66.70% in cross-subject and cross-scene 29-category action recognition.

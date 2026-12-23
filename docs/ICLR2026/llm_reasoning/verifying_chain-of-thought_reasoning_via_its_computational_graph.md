@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d59f5e5987f8e120
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/verifying_chain-of-thought_reasoning_via_its_computational_graph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/verifying_chain-of-thought_reasoning_via_its_computational_graph/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verifying Chain-of-Thought Reasoning via Its Computational Graph
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2510.09312](https://arxiv.org/abs/2510.09312)  
 **Code**: [Available](https://github.com/facebookresearch/CRV)  
 **Area**: LLM Reasoning / Mechanistic Interpretability  
-**Keywords**: Chain-of-Thought, Attribution Graph, Transcoder, Reasoning Verification, Causal Intervention
+**Keywords**: Chain-of-Thought, Attribution Graph, Transcoder, Reasoning Verification, Causal Intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/verifying_chain-of-thought_reasoning_via_its_computational_graph/](https://en.papernotes.org/ICLR2026/llm_reasoning/verifying_chain-of-thought_reasoning_via_its_computational_graph/)  
 
 ## TL;DR
 

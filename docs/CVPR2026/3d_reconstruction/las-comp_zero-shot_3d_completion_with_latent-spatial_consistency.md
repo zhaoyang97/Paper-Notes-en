@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18d179d2227487a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaS-Comp: Zero-shot 3D Completion with Latent-Spatial Consistency
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.18735](https://arxiv.org/abs/2602.18735)  
 **Code**: [https://github.com/wylyan/LaS-Comp](https://github.com/wylyan/LaS-Comp)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Shape Completion, Zero-shot, 3D Foundation Model, Latent-Spatial Consistency, Point Cloud Completion
+**Keywords**: 3D Shape Completion, Zero-shot, 3D Foundation Model, Latent-Spatial Consistency, Point Cloud Completion  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/](https://en.papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/)  
 
 ## TL;DR
 LaS-Comp is proposed as a zero-shot, category-agnostic 3D shape completion framework. By injecting known geometry in the spatial domain through an Explicit Replacement Stage and optimizing boundary consistency via the Implicit Alignment Stage, it bridges the gap between the latent and spatial domains of pretrained 3D foundation models, achieving SOTA performance across various partial observation modes.

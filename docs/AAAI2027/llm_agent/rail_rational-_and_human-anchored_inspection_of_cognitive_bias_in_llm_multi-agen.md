@@ -12,6 +12,9 @@ tags:
 content_hash: 196c6268bf988e47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 196c6268bf988e47
 **Code**: [https://warren118.github.io/rail-project/](https://warren118.github.io/rail-project/)  
 **Area**: LLM Agent  
 **Keywords**: multi-agent systems, cognitive bias, dual anchors, prompt attribution, interaction trajectories  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/](https://en.papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/)  
 
 ## TL;DR
 

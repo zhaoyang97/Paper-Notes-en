@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09d09528affdc2ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/) for clean math rendering, diagrams, and cross-venue search.
+
 # FALQON: Accelerating LoRA Fine-tuning with Low-Bit Floating-Point Arithmetic
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24061](https://arxiv.org/abs/2510.24061)  
 **Code**: [https://github.com/iamkanghyunchoi/falqon](https://github.com/iamkanghyunchoi/falqon)  
 **Area**: Model Compression
-**Keywords**: LoRA acceleration, FP8 quantization, low-precision training, LLM fine-tuning, quantization overhead
+**Keywords**: LoRA acceleration, FP8 quantization, low-precision training, LLM fine-tuning, quantization overhead  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/](https://en.papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/)  
 
 ## TL;DR
 FALQON eliminates the small-matrix quantization overhead introduced by standalone LoRA paths by directly melding LoRA adapters into FP8-quantized backbone weights. Combined with efficient gradient computation and a row-wise proxy update mechanism, it achieves approximately 3× training speedup over existing quantized LoRA methods.

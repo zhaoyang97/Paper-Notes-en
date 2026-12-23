@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9a9cc3e33aacf38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # RadarMP: Motion Perception for 4D mmWave Radar in Autonomous Driving
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12117](https://arxiv.org/abs/2511.12117)  
 **Code**: [github.com/chengrui7/RadarMP](https://github.com/chengrui7/RadarMP)  
 **Area**: Autonomous Driving
-**Keywords**: 4D mmWave radar, scene flow estimation, object detection, self-supervised learning, motion perception
+**Keywords**: 4D mmWave radar, scene flow estimation, object detection, self-supervised learning, motion perception  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/](https://en.papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/)  
 
 ## TL;DR
 

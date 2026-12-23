@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3108614ca42a2ab6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/mulo_compute-efficient_meta-generalization_of_learned_optimizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/mulo_compute-efficient_meta-generalization_of_learned_optimizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\mu$LO: Compute-Efficient Meta-Generalization of Learned Optimizers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3108614ca42a2ab6
 **Code**: [https://github.com/bentherien/mu_learned_optimization](https://github.com/bentherien/mu_learned_optimization)  
 **Area**: Optimization / Learned Optimizers / Meta-Learning  
 **Keywords**: Learned Optimizer (LO), Maximal Update Parametrization ($\mu$P), Meta-generalization, Hyperparameter Transfer, Width Extrapolation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/mulo_compute-efficient_meta-generalization_of_learned_optimizers/](https://en.papernotes.org/ICLR2026/optimization/mulo_compute-efficient_meta-generalization_of_learned_optimizers/)  
 
 ## TL;DR
 This paper derives the Maximal Update Parametrization ($\mu$P) for two state-of-the-art learned optimizers (small_fc_lopt and VeLO) and pairs it with a low-cost "multi-width single-task" meta-training recipe. This allows optimizers meta-trained only on small MLPs to generalize to much wider, deeper, and longer-trained unseen tasks with zero additional computational overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06ecaa12a330d0dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/novel_architecture_of_rpa_in_oral_cancer_lesion_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/novel_architecture_of_rpa_in_oral_cancer_lesion_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Novel Architecture of RPA In Oral Cancer Lesion Detection
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.10928](https://arxiv.org/abs/2603.10928)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: Oral cancer detection, RPA, EfficientNetV2B1, Design patterns, Batch processing
+**Keywords**: Oral cancer detection, RPA, EfficientNetV2B1, Design patterns, Batch processing  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/novel_architecture_of_rpa_in_oral_cancer_lesion_detection/](https://en.papernotes.org/CVPR2025/medical_imaging/novel_architecture_of_rpa_in_oral_cancer_lesion_detection/)  
 
 ## TL;DR
 

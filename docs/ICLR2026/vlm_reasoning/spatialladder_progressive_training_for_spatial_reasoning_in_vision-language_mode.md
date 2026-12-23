@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 224f1e4b6e28d7a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialLadder: Building Spatial Reasoning Capabilities for Vision-Language Models via Progressive Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KtrFXlvgrK](https://openreview.net/forum?id=KtrFXlvgrK)  
 **Code**: https://github.com/ZJU-REAL/SpatialLadder  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Spatial Reasoning, Progressive Training, GRPO, Curriculum Learning, VLM
+**Keywords**: Spatial Reasoning, Progressive Training, GRPO, Curriculum Learning, VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/)  
 
 ## TL;DR
 This paper proposes SpatialLadder, which first constructs a 26k spatial dataset covering localization, single-image, multi-view, and video using ScanNet reconstruction. It then employs a three-stage progressive training strategy: "Perception-Localization → Spatial Understanding → Reinforced Reasoning." This approach trains a 3B Qwen2.5-VL to reach spatial reasoning SOTA, achieving a 23.4% overall improvement over the base model and surpassing GPT-4o by 20.8%.

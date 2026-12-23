@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fce3570d65c7e8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PEAR: Pairwise Evaluation for Automatic Relative Scoring in Machine Translation
 
 **Conference**: ACL2026  
 **arXiv**: [2601.18006](https://arxiv.org/abs/2601.18006)  
 **Code**: https://github.com/prosho-97/pear  
 **Area**: Machine Translation Evaluation / Quality Estimation  
-**Keywords**: Pairwise evaluation, Machine Translation, Quality Estimation, MQM, MBR decoding
+**Keywords**: Pairwise evaluation, Machine Translation, Quality Estimation, MQM, MBR decoding  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/](https://en.papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/)  
 
 ## TL;DR
 PEAR transforms reference-free MT quality estimation from "assigning absolute scores to single translations" to "directly comparing the relative differences between two candidate translations." It outperforms matched single-candidate QE baselines and some large-scale metrics in the WMT24 MQM evaluation with a smaller model size.

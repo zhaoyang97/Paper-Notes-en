@@ -11,12 +11,17 @@ tags:
   - Bounded Calibration
 content_hash: d72e9d4fd8f0e086
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/fire_fisher-inspired_representation_enhancement_for_vision-language_model_adapta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/fire_fisher-inspired_representation_enhancement_for_vision-language_model_adapta/) for clean math rendering, diagrams, and cross-venue search.
+
 # FIRE: Fisher-Inspired Representation Enhancement for Vision-Language Model Adaptation
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.04957](https://arxiv.org/abs/2612.04957)  
 **Area**: Multimodal VLM  
 **Keywords**: Vision-language model adaptation, empirical Fisher information, multimodal memory, hierarchical retrieval, bounded calibration  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/fire_fisher-inspired_representation_enhancement_for_vision-language_model_adapta/](https://en.papernotes.org/AAAI2027/multimodal_vlm/fire_fisher-inspired_representation_enhancement_for_vision-language_model_adapta/)  
 
 ## TL;DR
 

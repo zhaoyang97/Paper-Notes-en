@@ -9,11 +9,16 @@ tags:
 date: 2026-05-08
 content_hash: 712dfdd1f75cafd2
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/test-time_mixture_of_world_models_for_embodied_agents_in_dynamic_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/test-time_mixture_of_world_models_for_embodied_agents_in_dynamic_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.22647](https://arxiv.org/abs/2601.22647)  
-**Area**: Robotics / Embodied AI
+**Area**: Robotics / Embodied AI  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/test-time_mixture_of_world_models_for_embodied_agents_in_dynamic_environments/](https://en.papernotes.org/ICLR2026/robotics/test-time_mixture_of_world_models_for_embodied_agents_in_dynamic_environments/)  
 
 ## Rating
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c63bd856308af287
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/reducing_peak_memory_usage_for_modern_multimodal_large_language_model_pipelines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/reducing_peak_memory_usage_for_modern_multimodal_large_language_model_pipelines/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reducing Peak Memory Usage for Modern Multimodal Large Language Model Pipelines
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16734](https://arxiv.org/abs/2604.16734)  
 **Code**: Not disclosed  
 **Area**: Multimodal VLM / Inference Efficiency / KV Cache Compression  
-**Keywords**: Multimodal Large Models, KV Cache, Prefill Compression, Memory Optimization, Visual Tokens
+**Keywords**: Multimodal Large Models, KV Cache, Prefill Compression, Memory Optimization, Visual Tokens  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/reducing_peak_memory_usage_for_modern_multimodal_large_language_model_pipelines/](https://en.papernotes.org/ACL2026/multimodal_vlm/reducing_peak_memory_usage_for_modern_multimodal_large_language_model_pipelines/)  
 
 ## TL;DR
 The paper shifts the memory bottleneck of Multimodal Large Language Models (MLLMs) from "long-context caching in the decoding stage" to the "peak visual token caching in the prefill stage." It proposes a structure-aware KV-cache framework that performs computation and compression concurrently during prefill, maintaining peak memory within a fixed budget while preserving image and video understanding capabilities.

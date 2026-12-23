@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: add8fc176fe95cfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/kvpop_-_key-value_cache_compression_with_predictive_online_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/kvpop_-_key-value_cache_compression_with_predictive_online_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # KVpop - Key-Value Cache Compression with Predictive Online Pruning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.05061](https://arxiv.org/abs/2607.05061)  
 **OpenReview**: [https://openreview.net/forum?id=QbNnbiHvpL](https://openreview.net/forum?id=QbNnbiHvpL)  
 **Area**: LLM Efficiency  
-**Keywords**: KV cache compression, sparse attention, online eviction policy, future-attention supervision, mLSTM
+**Keywords**: KV cache compression, sparse attention, online eviction policy, future-attention supervision, mLSTM  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/kvpop_-_key-value_cache_compression_with_predictive_online_pruning/](https://en.papernotes.org/ICLR2027/llm_efficiency/kvpop_-_key-value_cache_compression_with_predictive_online_pruning/)  
 
 ## TL;DR
 KVpop is a sparse-attention retrofit that trains lightweight per-head importance scorers at the eviction boundary using future-attention targets computed via a training-only transposed-attention pass, and supports delayed mLSTM scoring to leverage near-future window context, preserving 97% and 100% of dense mathematical reasoning accuracy on Qwen3-4B and Qwen3-8B at 88% KV cache compression.

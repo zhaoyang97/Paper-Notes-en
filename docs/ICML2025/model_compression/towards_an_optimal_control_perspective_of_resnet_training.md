@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6885ed4632b5c3d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/towards_an_optimal_control_perspective_of_resnet_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/towards_an_optimal_control_perspective_of_resnet_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards an Optimal Control Perspective of ResNet Training
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 6885ed4632b5c3d5
 **Code**: -  
 **Area**: Theory / Neural Network Training  
 **Keywords**: ResNet, optimal control, stage cost, layer pruning, self-regularization  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/towards_an_optimal_control_perspective_of_resnet_training/](https://en.papernotes.org/ICML2025/model_compression/towards_an_optimal_control_perspective_of_resnet_training/)  
 
 ## TL;DR
 

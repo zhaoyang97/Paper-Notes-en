@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 69c4d882874aace5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # ByteFlow: Language Modeling through Adaptive Byte Compression without a Tokenizer
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 69c4d882874aace5
 **Code**: Not disclosed  
 **Area**: NLP / tokenizer-free LM (Categorized under segmentation)  
 **Keywords**: byte-level LM, tokenizer-free, coding rate, hierarchical architecture, self-tokenization  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/](https://en.papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/)  
 
 ## TL;DR
 The authors propose ByteFlow Net, a hierarchical byte-level language model that operates without a tokenizer. It utilizes the information-theoretic metric of coding rate to adaptively compress raw byte streams into semantic units, outperforming BPE-based baselines and existing byte-level architectures in both pre-training loss and downstream tasks.

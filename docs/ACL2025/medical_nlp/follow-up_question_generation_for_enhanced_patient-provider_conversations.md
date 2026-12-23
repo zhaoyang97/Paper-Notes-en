@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ca71c459b1447378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/follow-up_question_generation_for_enhanced_patient-provider_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/follow-up_question_generation_for_enhanced_patient-provider_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Follow-up Question Generation for Enhanced Patient-Provider Conversations
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: ca71c459b1447378
 **Authors**: Joseph Gatto, Parker Seegmiller, Timothy Burdick, Inas S. Khayal, Sarah DeLozier, Sarah M. Preum  
 **Institutions**: Dartmouth College  
 **Area**: Medical NLP  
-**Keywords**: Follow-up question generation, asynchronous patient-provider conversations, multi-agent framework, electronic health records, differential diagnosis
+**Keywords**: Follow-up question generation, asynchronous patient-provider conversations, multi-agent framework, electronic health records, differential diagnosis  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/follow-up_question_generation_for_enhanced_patient-provider_conversations/](https://en.papernotes.org/ACL2025/medical_nlp/follow-up_question_generation_for_enhanced_patient-provider_conversations/)  
 
 ## TL;DR
 

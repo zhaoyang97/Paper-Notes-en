@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 786d2b149fea4973
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Visual Relocalization with Nearest View Synthesis from Feature Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29185](https://arxiv.org/abs/2603.29185)  
 **Code**: [https://hqitao.github.io/SplatHLoc](https://hqitao.github.io/SplatHLoc)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Visual Relocalization, Gaussian Splatting, Feature Matching, Novel View Synthesis, Hierarchical Localization
+**Keywords**: Visual Relocalization, Gaussian Splatting, Feature Matching, Novel View Synthesis, Hierarchical Localization  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/](https://en.papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/)  
 
 ## TL;DR
 

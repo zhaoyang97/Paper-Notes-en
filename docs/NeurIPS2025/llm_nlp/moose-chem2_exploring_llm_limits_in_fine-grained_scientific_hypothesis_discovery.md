@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 927b5f7a36608b8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOOSE-Chem2: Exploring LLM Limits in Fine-Grained Scientific Hypothesis Discovery
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19209](https://arxiv.org/abs/2505.19209)  
 **Code**: [https://github.com/ZonglinY/MOOSE-Chem2](https://github.com/ZonglinY/MOOSE-Chem2)  
 **Area**: LLM / Scientific Discovery
-**Keywords**: Hypothesis Generation, Hierarchical Search, Chemistry, LLM Reasoning, Combinatorial Optimization
+**Keywords**: Hypothesis Generation, Hierarchical Search, Chemistry, LLM Reasoning, Combinatorial Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/](https://en.papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/)  
 
 ## TL;DR
 This work formalizes fine-grained scientific hypothesis generation as a combinatorial optimization problem and proposes Hierarchical Heuristic Search (HHS)—using LLM pairwise comparisons as gradient signals to navigate the hypothesis space, with hierarchical abstraction smoothing the reward landscape to reduce local optima entrapment. On an expert-annotated benchmark of 51 post-2024 chemistry papers, Soft Recall improves from 19.99% to 40.35%.

@@ -11,12 +11,16 @@ date: "2026-10-30"
 content_hash: 7c3d1ac9f78601ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Patches to Trajectories: Privileged Process Supervision for Software-Engineering Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.21996](https://arxiv.org/abs/2605.21996)  
 **Area**: Code Intelligence  
-**Keywords**: Software Engineering Agents, Process Supervision, Privileged Information, Trajectory Curation, Bi-Objective Optimization
+**Keywords**: Software Engineering Agents, Process Supervision, Privileged Information, Trajectory Curation, Bi-Objective Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/](https://en.papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/)  
 
 ## TL;DR
 P2T (Patches-to-Trajectories) distills developer reference patches as privileged information into leakage-free latent process graphs and uses a receding-horizon bi-objective selection rule to curate short, grounded process-supervision trajectories that boost SWE-bench Pass@1 while reducing inference costs.

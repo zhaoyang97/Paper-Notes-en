@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fa60eb46d08bdf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Zero Initialization: Investigating the Impact of Non-Zero Initialization on LoRA Fine-Tuning Dynamics
 
 **Conference**: ICML2025  
 **arXiv**: [2505.23194](https://arxiv.org/abs/2505.23194)  
 **Code**: [Leopold1423/non_zero_lora-icml25](https://github.com/Leopold1423/non_zero_lora-icml25)  
 **Area**: Model Compression  
-**Keywords**: LoRA, Parameter-Efficient Fine-Tuning, Initialization Strategy, Learning Rate Robustness, Infinite-Width Theory
+**Keywords**: LoRA, Parameter-Efficient Fine-Tuning, Initialization Strategy, Learning Rate Robustness, Infinite-Width Theory  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/](https://en.papernotes.org/ICML2025/model_compression/beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/)  
 
 ## TL;DR
 

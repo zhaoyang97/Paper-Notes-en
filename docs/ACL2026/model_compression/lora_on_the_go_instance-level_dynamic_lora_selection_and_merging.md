@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f32c15b48dfc9ee7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/lora_on_the_go_instance-level_dynamic_lora_selection_and_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/lora_on_the_go_instance-level_dynamic_lora_selection_and_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRA on the Go: Instance-level Dynamic LoRA Selection and Merging
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.07129](https://arxiv.org/abs/2511.07129)  
 **Code**: [GitHub](https://github.com/archon159/LoGo)  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
-**Keywords**: LoRA Dynamic Selection, Multi-adapter Merging, Training-free Framework, Instance-level Adaptation, PEFT
+**Keywords**: LoRA Dynamic Selection, Multi-adapter Merging, Training-free Framework, Instance-level Adaptation, PEFT  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/lora_on_the_go_instance-level_dynamic_lora_selection_and_merging/](https://en.papernotes.org/ACL2026/model_compression/lora_on_the_go_instance-level_dynamic_lora_selection_and_merging/)  
 
 ## TL;DR
 

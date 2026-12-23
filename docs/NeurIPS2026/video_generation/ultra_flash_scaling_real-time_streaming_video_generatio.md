@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7c8e54a9f3b21601
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ultra Flash: Scaling Real-Time Streaming Video Generation to High Resolutions
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 7c8e54a9f3b21601
 **Project Page**: [https://xin1u.github.io/UltraFlash/](https://xin1u.github.io/UltraFlash/)  
 **Area**: Video Generation  
 **Keywords**: real-time streaming video generation, cascaded generation, latent upsampler, self-forcing preference optimization, dynamic block-sparse attention  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/](https://en.papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/)  
 
 ## TL;DR
 Ultra Flash introduces a cascaded streaming framework combining an architecture-preserving generative super-resolution paradigm, a lightweight causal latent upsampler, and cascaded self-forcing preference optimization, achieving real-time streaming video generation at ~30 FPS at 1K and ~18 FPS at 2K resolution on a single GPU.

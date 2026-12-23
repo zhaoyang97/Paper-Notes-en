@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40a1cf32d0a1c105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/hypergs_hyperspectral_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/hypergs_hyperspectral_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperGS: Hyperspectral 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.12849](https://arxiv.org/abs/2412.12849)  
 **Code**: Unreleased  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: hyperspectral imaging, 3D Gaussian Splatting, novel view synthesis, latent space, spectral reconstruction
+**Keywords**: hyperspectral imaging, 3D Gaussian Splatting, novel view synthesis, latent space, spectral reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/hypergs_hyperspectral_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/hypergs_hyperspectral_3d_gaussian_splatting/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 7652ace014994a08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Variational Manifold Embedding Framework for Nonlinear Dimensionality Reduction
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: 7652ace014994a08
 **Code**: [GitHub](https://github.com/john-vastola/varembed-neurreps25)  
 **Authors**: John J. Vastola, Samuel J. Gershman, Kanaka Rajan (Harvard University)
 **Area**: Medical Imaging
-**Keywords**: dimensionality reduction, manifold embedding, variational framework, PCA, Euler-Lagrange, Noether's theorem, score vector
+**Keywords**: dimensionality reduction, manifold embedding, variational framework, PCA, Euler-Lagrange, Noether's theorem, score vector  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/](https://en.papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/)  
 
 ## TL;DR
 

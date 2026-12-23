@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 40512f67b0e004f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/advancing_fact_checking_for_large_language_models_via_argument/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/advancing_fact_checking_for_large_language_models_via_argument/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Fact-Checking for Large Language Models via Argumentative Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1207/)  
 **Code**: [https://github.com/ZyraChen/ArgCheck](https://github.com/ZyraChen/ArgCheck)  
 **Area**: LLM Reasoning / Fact-Checking / Neuro-Symbolic Reasoning  
-**Keywords**: Fact-Checking, Argumentative Reasoning, Abstract Argumentation Framework, Adversarial Retrieval, Evidence Conflict Resolution
+**Keywords**: Fact-Checking, Argumentative Reasoning, Abstract Argumentation Framework, Adversarial Retrieval, Evidence Conflict Resolution  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/advancing_fact_checking_for_large_language_models_via_argument/](https://en.papernotes.org/EMNLP2026/llm_reasoning/advancing_fact_checking_for_large_language_models_via_argument/)  
 
 ## TL;DR
 Addressing confirmation bias in single-agent retrieval and the lack of principled conflict resolution over heterogeneous web sources, this paper presents MAVEN, a real-world benchmark with fine-grained error taxonomy and ruling-style justifications, alongside ArgCheck, a neuro-symbolic framework coupling multi-round adversarial retrieval with Dung's abstract argumentation grounded semantics, boosting Macro-F1 over the strongest baselines by 5.39 on MAVEN and 11.10 on AVeriTeC.

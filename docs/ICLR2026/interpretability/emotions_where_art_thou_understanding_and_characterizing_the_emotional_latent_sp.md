@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f4d3976bef59c807
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emotions Where Art Thou: Understanding and Characterizing the Emotional Latent Space of Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f4d3976bef59c807
 **Code**: To be confirmed  
 **Area**: Interpretability / Representation Geometry  
 **Keywords**: Emotion Representation, Latent Space Geometry, SVD Subspace, Cross-lingual Alignment, Activation Steering  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/](https://en.papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/)  
 
 ## TL;DR
 This paper systematically characterizes the "emotional latent space" within LLM hidden states using SVD subspaces, geometric alignment, neuronal selectivity (ML-AURA), and learned steering modules. It identifies emotion as a directional, cross-layer, and cross-lingual low-dimensional manifold (generalizing across 8 datasets and 5 languages) that can be precisely manipulated while preserving semantics.

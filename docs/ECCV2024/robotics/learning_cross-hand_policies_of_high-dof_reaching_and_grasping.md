@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa75efae1da0536f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Cross-Hand Policies of High-DOF Reaching and Grasping
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.09150](https://arxiv.org/abs/2404.09150)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: Dexterous Grasping, Policy Transfer, Cross-Hand Generalization, Transformer, Interaction Bisector Surface (IBS)
+**Keywords**: Dexterous Grasping, Policy Transfer, Cross-Hand Generalization, Transformer, Interaction Bisector Surface (IBS)  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/](https://en.papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/)  
 
 ## TL;DR
 

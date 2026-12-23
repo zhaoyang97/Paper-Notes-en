@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33d316cb38e7e2bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/pacgdc_label-efficient_generalizable_depth_completion_with_projection_ambiguity_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/pacgdc_label-efficient_generalizable_depth_completion_with_projection_ambiguity_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PacGDC: Label-Efficient Generalizable Depth Completion with Projection Ambiguity and Consistency
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07374](https://arxiv.org/abs/2507.07374)  
 **Code**: [https://github.com/Wang-xjtu/PacGDC](https://github.com/Wang-xjtu/PacGDC)  
 **Area**: Robotics
-**Keywords**: Depth Completion, Label-Efficient, Projection Ambiguity, Data Synthesis, Generalizability
+**Keywords**: Depth Completion, Label-Efficient, Projection Ambiguity, Data Synthesis, Generalizability  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/pacgdc_label-efficient_generalizable_depth_completion_with_projection_ambiguity_/](https://en.papernotes.org/ICCV2025/robotics/pacgdc_label-efficient_generalizable_depth_completion_with_projection_ambiguity_/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: acf15b679eba5786
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # NExCO: Native Solution Expansion for Diffusion-based Combinatorial Optimization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: acf15b679eba5786
 **Code**: [https://github.com/yuuuuwang/NExCO](https://github.com/yuuuuwang/NExCO)  
 **Area**: Neural Combinatorial Optimization / Diffusion Models / Graph Neural Networks  
 **Keywords**: Neural Combinatorial Optimization, Masked Diffusion, Adaptive Expansion, TSP/MIS/CVRP, Time-agnostic Denoiser  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/](https://en.papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/)  
 
 ## TL;DR
 NExCO transforms "adaptive expansion" from an external wrapper around global predictors into an intrinsic decoding mechanism for CO-specific masked diffusion models. Every intermediate state of diffusion is a valid partial solution; the model constructs full solutions by progressively "unmasking" high-confidence variables with feasibility projections, achieving approximately 50% quality improvement and up to 4× inference acceleration across TSP, MIS, and CVRP.

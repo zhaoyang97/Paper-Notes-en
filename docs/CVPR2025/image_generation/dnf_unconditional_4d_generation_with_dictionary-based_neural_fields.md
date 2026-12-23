@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50e025ae04b3d5cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dnf_unconditional_4d_generation_with_dictionary-based_neural_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dnf_unconditional_4d_generation_with_dictionary-based_neural_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # DNF: Unconditional 4D Generation with Dictionary-Based Neural Fields
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.05161](https://arxiv.org/abs/2412.05161)  
 **Code**: [https://xzhang-t.github.io/project/DNF](https://xzhang-t.github.io/project/DNF)  
 **Area**: Image Generation / 3D Vision  
-**Keywords**: 4D Generation, Dictionary Learning, Neural Fields, Deformation Modeling, Diffusion Models
+**Keywords**: 4D Generation, Dictionary Learning, Neural Fields, Deformation Modeling, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dnf_unconditional_4d_generation_with_dictionary-based_neural_fields/](https://en.papernotes.org/CVPR2025/image_generation/dnf_unconditional_4d_generation_with_dictionary-based_neural_fields/)  
 
 ## TL;DR
 

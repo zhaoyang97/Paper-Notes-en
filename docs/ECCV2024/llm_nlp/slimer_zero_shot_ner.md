@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fa4732e13fe20dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/slimer_zero_shot_ner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/slimer_zero_shot_ner/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLIMER: Show Less, Instruct More - Enriching Prompts with Definitions and Guidelines for Zero-Shot NER
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.01272](https://arxiv.org/abs/2407.01272)  
 **Code**: [HuggingFace](https://huggingface.co/expertai/SLIMER)  
 **Area**: LLM (Other)  
-**Keywords**: Zero-Shot NER, Instruction Tuning, LLMs, Entity Definitions, Prompt Engineering
+**Keywords**: Zero-Shot NER, Instruction Tuning, LLMs, Entity Definitions, Prompt Engineering  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/slimer_zero_shot_ner/](https://en.papernotes.org/ECCV2024/llm_nlp/slimer_zero_shot_ner/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d57199659c8eb60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/fedawa_adaptive_optimization_of_aggregation_weights_in_federated_learning_using_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/fedawa_adaptive_optimization_of_aggregation_weights_in_federated_learning_using_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedAWA: Adaptive Optimization of Aggregation Weights in Federated Learning Using Client Vectors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15842](https://arxiv.org/abs/2503.15842)  
 **Code**: [https://github.com/ChanglongShi/FedAWA](https://github.com/ChanglongShi/FedAWA)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Aggregation Weight Optimization, Client Vectors, Task Arithmetic, Non-IID Data
+**Keywords**: Federated Learning, Aggregation Weight Optimization, Client Vectors, Task Arithmetic, Non-IID Data  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/fedawa_adaptive_optimization_of_aggregation_weights_in_federated_learning_using_/](https://en.papernotes.org/CVPR2025/llm_safety/fedawa_adaptive_optimization_of_aggregation_weights_in_federated_learning_using_/)  
 
 ## TL;DR
 

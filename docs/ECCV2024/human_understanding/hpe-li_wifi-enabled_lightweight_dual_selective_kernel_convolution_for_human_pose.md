@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 53728450cc9bd14e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/) for clean math rendering, diagrams, and cross-venue search.
+
 # HPE-Li: WiFi-Enabled Lightweight Dual Selective Kernel Convolution for Human Pose Estimation
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Human Understanding / Pose Estimation  
-**Keywords**: WiFi Pose Estimation, Selective Kernel Attention, Lightweight Network, Multimodal Fusion, Channel State Information
+**Keywords**: WiFi Pose Estimation, Selective Kernel Attention, Lightweight Network, Multimodal Fusion, Channel State Information  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/](https://en.papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/)  
 
 ## TL;DR
 

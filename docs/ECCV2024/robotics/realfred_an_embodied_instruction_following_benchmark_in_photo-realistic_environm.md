@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef21dadeb496c883
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReALFRED: An Embodied Instruction Following Benchmark in Photo-Realistic Environments
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.18550](https://arxiv.org/abs/2407.18550)  
 **Code**: [GitHub](https://github.com/snumprlab/realfred)  
 **Area**: Robotics  
-**Keywords**: Embodied AI, Instruction Following, 3D Scanned Environments, Multi-Room Navigation, Benchmark Dataset
+**Keywords**: Embodied AI, Instruction Following, 3D Scanned Environments, Multi-Room Navigation, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/](https://en.papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/)  
 
 ## TL;DR
 

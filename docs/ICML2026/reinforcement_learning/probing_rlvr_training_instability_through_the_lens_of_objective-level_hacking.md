@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b21fa52e622b9e7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing RLVR Training Instability through the Lens of Objective-Level Hacking
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01103](https://arxiv.org/abs/2602.01103)  
 **Code**: None  
 **Area**: LLM Alignment / RLHF / RL Training Stability / MoE  
-**Keywords**: RLVR, GRPO, MoE, Training-Inference Discrepancy, Objective-Level Hacking
+**Keywords**: RLVR, GRPO, MoE, Training-Inference Discrepancy, Objective-Level Hacking  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/](https://en.papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/)  
 
 ## TL;DR
 The authors propose the "objective-level hacking" framework, attributing the phenomenon of growing training-inference discrepancy in MoE models during RLVR to biased pseudo-signals introduced into the optimization objective by token-level weight distortions. Experiments on a 30B MoE model verify that "bias (not variance) is the culprit."

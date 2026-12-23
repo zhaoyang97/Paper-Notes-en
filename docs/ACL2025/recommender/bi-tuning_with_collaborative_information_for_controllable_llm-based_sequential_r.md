@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f28c5ec9dd3c6431
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Laser: Bi-Tuning with Collaborative Information for Controllable LLM-Based Sequential Recommendation
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.01605](https://arxiv.org/abs/2409.01605)  
 **Code**: None  
 **Area**: Recommendation Systems  
-**Keywords**: Sequential Recommendation, Large Language Models, Bi-Tuning, Collaborative Information, Parameter-Efficient
+**Keywords**: Sequential Recommendation, Large Language Models, Bi-Tuning, Collaborative Information, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/](https://en.papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/)  
 
 ## TL;DR
 This paper proposes the Laser framework, which inserts trainable virtual tokens as prefixes and suffixes to a frozen LLM (Bi-Tuning) to inject user-item collaborative information, and designs an MoE-based M-Former to capture diverse characteristics of different users, achieving parameter-efficient sequential recommendation.

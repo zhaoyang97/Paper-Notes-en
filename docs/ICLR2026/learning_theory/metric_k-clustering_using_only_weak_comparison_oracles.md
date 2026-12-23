@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: bc9b41c677e3270a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Metric $k$-Clustering using only Weak Comparison Oracles
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: bc9b41c677e3270a
 **Code**: To be confirmed  
 **Area**: learning theory  
 **Keywords**: clustering, k-median/k-means, coreset, quadruplet comparison oracle, noisy comparison, doubling dimension, query complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/](https://en.papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/)  
 
 ## TL;DR
 Using only a noisy "quadruplet comparison oracle" (answering "is A closer to B, or C closer to D?") without any real distances, this work constructs a constant-approximation Coreset+ for $k$-median/$k$-means with $O(nk\,\mathrm{polylog}\,n)$ queries. The approximation ratio is further improved to $1+\varepsilon$ under bounded doubling dimension.

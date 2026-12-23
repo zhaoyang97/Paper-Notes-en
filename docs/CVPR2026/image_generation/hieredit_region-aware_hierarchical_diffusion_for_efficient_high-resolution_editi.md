@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92b17fea53fe0b2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/) for clean math rendering, diagrams, and cross-venue search.
+
 # HierEdit: Region-Aware Hierarchical Diffusion for Efficient High-Resolution Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HierEdit_Region-Aware_Hierarchical_Diffusion_for_Efficient_High-Resolution_Editing_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Project Page provided in the paper)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: High-Resolution Editing, Local Window Attention, Hierarchical Diffusion, Low-Resolution Proxy, Inference Acceleration
+**Keywords**: High-Resolution Editing, Local Window Attention, Hierarchical Diffusion, Low-Resolution Proxy, Inference Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/](https://en.papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/)  
 
 ## TL;DR
 HierEdit adopts a hierarchical approach where editing is performed on a low-resolution proxy first and then mapped back to high resolution. By computing sparse attention only on edited local windows, it achieves 4K local editing **without requiring any 4K training data** while running over 6x faster than existing methods at 1K resolution.

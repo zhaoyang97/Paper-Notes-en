@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: dd255c33b8e6172d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning What Reinforcement Learning Can't: Interleaved Online Fine-Tuning for Hardest Questions
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: dd255c33b8e6172d
 **Code**: Open-sourced (link provided in the paper abstract)  
 **Area**: LLM Reasoning / Post-training (RL + SFT)  
 **Keywords**: RLVR, GRPO, Supervised Fine-Tuning, Online Fine-Tuning, Mathematical Reasoning, Hard Problem Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/)  
 
 ## TL;DR
 By analyzing the training dynamics of RL and SFT across different difficulty levels, this work discovers that RL excels at "getting known problems right" but fails to learn "out-of-syllabus" questions. The authors propose ReLIFT, which dynamically identifies the hardest questions where the model fails all attempts during RL training, collects high-quality CoT solutions online, and interleaves sparse SFT steps. Using significantly less demonstration data and training time, ReLIFT outperforms pure RL/SFT and various hybrid methods by an average of +6.7 points across six reasoning benchmarks.

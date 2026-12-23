@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: caf3b14e04bdc70c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Corners to Fiducial Tags: Revisiting Checkerboard Calibration for Event Cameras
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: caf3b14e04bdc70c
 **Code**: [Project Page](https://vision3dlab.github.io/corner2tag/)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Event camera, camera calibration, checkerboard corners, IWE, AprilTag  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/](https://en.papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/)  
 
 ## TL;DR
 This paper proposes the first event camera calibration framework that detects checkerboard corners directly in the event domain without relying on intensity reconstruction. By mathematically proving that "almost no events are generated at corners," the method uses edge cues to initialize corners and refines them to sub-pixel accuracy at local minima of event density. The same detection scheme is extended to AprilTags, achieving stable calibration on both self-collected and public datasets.

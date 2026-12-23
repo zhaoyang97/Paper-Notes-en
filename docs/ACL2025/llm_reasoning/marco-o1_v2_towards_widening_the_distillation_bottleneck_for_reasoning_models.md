@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7dbac5e643c2ab03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Marco-o1 v2: Towards Widening The Distillation Bottleneck for Reasoning Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 7dbac5e643c2ab03
 **Code**: [AIDC-AI/Marco-o1](https://github.com/AIDC-AI/Marco-o1)  
 **Area**: LLM Reasoning / Knowledge Distillation  
 **Keywords**: Reasoning Distillation, MCTS, Chain-of-Thought, DPO, Formalistic Thinking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/](https://en.papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/)  
 
 ## TL;DR
 

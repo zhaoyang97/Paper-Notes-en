@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8d6ba567594fd444
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Real: Imaginary Extension of Rotary Position Embeddings for Long-Context LLMs
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 8d6ba567594fd444
 **Code**: https://github.com/OpenMOSS/rope_pp  
 **Area**: LLM Efficiency  
 **Keywords**: Long Context, RoPE, Position Embedding, KV Cache, Length Extrapolation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/](https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/)  
 
 ## TL;DR
 RoPE++ reclaims the negative imaginary part discarded in standard RoPE complex attention and utilizes it as a parallel imaginary attention head, enhancing long-context modeling capabilities without increasing KV cache or while directly halving the cache configuration.

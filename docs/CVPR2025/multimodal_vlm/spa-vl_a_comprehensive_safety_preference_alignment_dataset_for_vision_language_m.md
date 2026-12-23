@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10f8e4edc29bcb1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPA-VL: A Comprehensive Safety Preference Alignment Dataset for Vision Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.12030](https://arxiv.org/abs/2406.12030)  
 **Code**: [https://sqrtizhang.github.io/SPA-VL/](https://sqrtizhang.github.io/SPA-VL/)  
 **Area**: Multimodal VLM  
-**Keywords**: Safety Alignment, Preference Learning, RLHF, VLM Safety, Dataset
+**Keywords**: Safety Alignment, Preference Learning, RLHF, VLM Safety, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/](https://en.papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/)  
 
 ## TL;DR
 SPA-VL constructs a large-scale safety preference alignment dataset for VLMs containing 100,788 quadruplets (query, image, preferred response, dispreferred response), covering 6 domains, 13 categories, and 53 subcategories of harmful content. Based on diverse responses from 12 VLMs and a fully automated annotation pipeline, models trained with DPO/PPO achieve significant safety improvements while maintaining helpfulness.

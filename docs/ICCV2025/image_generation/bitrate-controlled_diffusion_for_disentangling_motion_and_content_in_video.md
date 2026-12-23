@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff2360740c89d603
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/bitrate-controlled_diffusion_for_disentangling_motion_and_content_in_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/bitrate-controlled_diffusion_for_disentangling_motion_and_content_in_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bitrate-Controlled Diffusion for Disentangling Motion and Content in Video
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.08376](https://arxiv.org/abs/2509.08376)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: video disentanglement, motion-content separation, information bottleneck, vector quantization, diffusion models
+**Keywords**: video disentanglement, motion-content separation, information bottleneck, vector quantization, diffusion models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/bitrate-controlled_diffusion_for_disentangling_motion_and_content_in_video/](https://en.papernotes.org/ICCV2025/image_generation/bitrate-controlled_diffusion_for_disentangling_motion_and_content_in_video/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f64d03d8da3c6619
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post-Training LLMs as Better Decision-Making Agents: A Regret-Minimization Approach
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.04393](https://arxiv.org/abs/2511.04393)  
 **Code**: Not yet released  
 **Area**: LLM Agent / Online Decision Making / Post-training  
-**Keywords**: Regret Minimization, Iterative SFT, Online Decision Making, Multi-Armed Bandits, Self-generated Reasoning
+**Keywords**: Regret Minimization, Iterative SFT, Online Decision Making, Multi-Armed Bandits, Self-generated Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/](https://en.papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/)  
 
 ## TL;DR
 The authors propose Iterative RMFT, which ranks decision trajectories rolled out by the LLM itself based on regret from low to high. The top $k$ optimal trajectories are selected for iterative SFT. This approach allows LLMs to automatically emerge with no-regret behavior and a reasonable exploration-exploitation balance across three types of verbalized decision tasks—Multi-Armed Bandits (MAB), online learning, and non-stationary bandits—without relying on known optimal algorithms (e.g., UCB/FTRL) or manually designed CoT templates.

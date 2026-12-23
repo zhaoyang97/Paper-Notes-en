@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2c4f87c57cefaf0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/let_it_snow_animating_3d_gaussian_scenes_with_dynamic_weather_effects_via_physic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/let_it_snow_animating_3d_gaussian_scenes_with_dynamic_weather_effects_via_physic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let it Snow! Animating 3D Gaussian Scenes with Dynamic Weather Effects via Physics-Guided Score Distillation
 
 **Conference**: CVPR2026  
 **arXiv**: [2504.05296](https://arxiv.org/abs/2504.05296)  
 **Code**: [Project Page](https://galfiebelman.github.io/let-it-snow/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Gaussian Splatting, Dynamic scene editing, Weather effects, Physics simulation, Score Distillation Sampling, MPM
+**Keywords**: 3D Gaussian Splatting, Dynamic scene editing, Weather effects, Physics simulation, Score Distillation Sampling, MPM  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/let_it_snow_animating_3d_gaussian_scenes_with_dynamic_weather_effects_via_physic/](https://en.papernotes.org/CVPR2026/3d_generation/let_it_snow_animating_3d_gaussian_scenes_with_dynamic_weather_effects_via_physic/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fddf2fda2e4ac5ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Insight-V: Exploring Long-Chain Visual Reasoning with Multimodal Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14432](https://arxiv.org/abs/2411.14432)  
 **Code**: [https://github.com/dongyh20/Insight-V](https://github.com/dongyh20/Insight-V)  
 **Area**: Multimodal VLM  
-**Keywords**: Long-Chain Reasoning, Multi-Agent System, Visual Reasoning, Preference Optimization, Data Generation
+**Keywords**: Long-Chain Reasoning, Multi-Agent System, Visual Reasoning, Preference Optimization, Data Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/](https://en.papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/)  
 
 ## TL;DR
 Insight-V proposes a visual reasoning enhancement scheme consisting of a data generation pipeline and a multi-agent reasoning system: it constructs high-quality long-chain reasoning data through progressive generation and multi-granular evaluation, designs a Reasoning Agent and a Summary Agent to collaboratively solve problems, and incorporates iterative DPO to further improve reasoning quality, achieving an average improvement of 7% across seven visual reasoning benchmarks.

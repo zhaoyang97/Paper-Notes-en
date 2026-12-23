@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 0411dd41c82e7c23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Temporal Causality for Interpretable Multivariate Time Series Anomaly Detection
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: 0411dd41c82e7c23
 **Authors**: Dongchan Cho, Jiho Han, Keumyeong Kang, Minsang Kim, Honggyu Ryu, Namsoon Jung (SimPlatform Co. Ltd.)
 **Code**: Not released  
 **Area**: Time Series
-**Keywords**: Multivariate time series, anomaly detection, temporal causal modeling, stable latent structure, interpretability, LSTM, self-attention
+**Keywords**: Multivariate time series, anomaly detection, temporal causal modeling, stable latent structure, interpretability, LSTM, self-attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/](https://en.papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/)  
 
 ## TL;DR
 

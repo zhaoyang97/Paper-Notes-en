@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a03fbdeb4705730
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/) for clean math rendering, diagrams, and cross-venue search.
+
 # RMAAT: Astrocyte-Inspired Memory Compression and Replay for Efficient Long-Context Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sTkJdbVxsI](https://openreview.net/forum?id=sTkJdbVxsI)  
 **Code**: https://github.com/NeuroCompLab-psu/RMAAT.git  
 **Area**: LLM Efficiency / Long Context / Neuromorphic Computing  
-**Keywords**: Long Context, Linear Attention, Recurrent Memory, Astrocytes, Memory Compression
+**Keywords**: Long Context, Linear Attention, Recurrent Memory, Astrocytes, Memory Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/](https://en.papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/)  
 
 ## TL;DR
 RMAAT incorporates two types of biological astrocyte mechanisms for memory regulation into Transformers: it replaces $O(N^2)$ self-attention with a linear complexity attention inspired by short-term plasticity (STP), and uses a "memory retention factor" derived from long-term plasticity (LTP) saturation curves to adaptively compress cross-segment memory tokens. Complemented by the AMRB training algorithm, which caches only memory tokens and recomputes the forward pass during backpropagation, it improves average accuracy on the Long Range Arena from RMT's 63.6% to 68.0%, while peak memory usage is only about 1/4 of the recurrent baseline.

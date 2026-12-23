@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fc8ca0f1fe201ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/implicitmembench_measuring_unconscious_behavioral_adaptation_in_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/implicitmembench_measuring_unconscious_behavioral_adaptation_in_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImplicitMemBench: Measuring Unconscious Behavioral Adaptation in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08064](https://arxiv.org/abs/2604.08064)  
 **Code**: [https://github.com/ImplicitMemBench](https://github.com/ImplicitMemBench)  
 **Area**: LLM Agent / LLM Evaluation  
-**Keywords**: Implicit memory, behavioral adaptation, procedural memory, priming effect, classical conditioning
+**Keywords**: Implicit memory, behavioral adaptation, procedural memory, priming effect, classical conditioning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/implicitmembench_measuring_unconscious_behavioral_adaptation_in_large_language_m/](https://en.papernotes.org/ACL2026/llm_agent/implicitmembench_measuring_unconscious_behavioral_adaptation_in_large_language_m/)  
 
 ## TL;DR
 Ours proposes ImplicitMemBench, the first benchmark for systematically evaluating implicit memory in LLMs. It includes 300 test items across three cognitive paradigms: procedural memory, priming, and classical conditioning. Evaluations across 17 models reveal severe limitations: the best model achieves only 66% overall accuracy, far below the human baseline.

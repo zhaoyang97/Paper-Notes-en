@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce649e748527a9dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/lscd_lomb-scargle_conditioned_diffusion_for_time_series_imputation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/lscd_lomb-scargle_conditioned_diffusion_for_time_series_imputation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LSCD: Lomb-Scargle Conditioned Diffusion for Time Series Imputation
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.17039](https://arxiv.org/abs/2506.17039)  
 **Code**: None  
 **Area**: Diffusion Models / Time Series  
-**Keywords**: Time series imputation, Lomb-Scargle periodogram, frequency-domain conditional generation, irregular sampling, differentiable spectral layer
+**Keywords**: Time series imputation, Lomb-Scargle periodogram, frequency-domain conditional generation, irregular sampling, differentiable spectral layer  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/lscd_lomb-scargle_conditioned_diffusion_for_time_series_imputation/](https://en.papernotes.org/ICML2025/image_generation/lscd_lomb-scargle_conditioned_diffusion_for_time_series_imputation/)  
 
 ## TL;DR
 This paper proposes LSCD, which integrates a differentiable Lomb-Scargle periodogram layer into a score-based diffusion model for time series imputation. Through frequency-domain conditioning information and a spectral consistency loss, the approach simultaneously improves time-domain imputation accuracy and frequency-domain recovery consistency under high missing rates.

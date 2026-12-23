@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: f464d26372039b91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Long-Horizon Learning for Learned Optimization
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: f464d26372039b91
 **OpenReview**: [https://openreview.net/forum?id=xLkfjG1wVy](https://openreview.net/forum?id=xLkfjG1wVy)  
 **Code**: [https://github.com/xiaol827/ELO](https://github.com/xiaol827/ELO)  
 **Area**: Optimization & Theory  
-**Keywords**: Learned Optimization, Long-Horizon Meta-Training, Resume Buffer, Progressive Expert Supervision, Persistent Evolution Strategies
+**Keywords**: Learned Optimization, Long-Horizon Meta-Training, Resume Buffer, Progressive Expert Supervision, Persistent Evolution Strategies  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/](https://en.papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/)  
 
 ## TL;DR
 This paper introduces Efficient Long-hOrizon (ELO) learning, a meta-training algorithm for learned optimizers that pairs a progress-based resume buffer with decoupled progressive expert supervision, enabling learned optimizers trained in under 7 H100 GPU-hours to outperform well-tuned AdamW and Muon on ImageNet-1K classification and GPT-2 language pretraining.

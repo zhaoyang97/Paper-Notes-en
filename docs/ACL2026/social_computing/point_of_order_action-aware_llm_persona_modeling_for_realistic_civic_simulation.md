@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5fcd302c005feff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point of Order: Action-Aware LLM Persona Modeling for Realistic Civic Simulation
 
 **Conference**: ACL2026  
 **arXiv**: [2511.17813](https://arxiv.org/abs/2511.17813)  
 **Code**: Not disclosed  
 **Area**: Audio & Speech  
-**Keywords**: Speaker attribution, action tags, persona modeling, civic deliberation simulation, QLoRA
+**Keywords**: Speaker attribution, action tags, persona modeling, civic deliberation simulation, QLoRA  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/](https://en.papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/)  
 
 ## TL;DR
 This paper converts public Zoom meeting videos into a government deliberation corpus with cross-video traceable speakers, action tags, and persona metadata. By fine-tuning LLMs with QLoRA to generate specific participant utterances, perplexity was reduced by up to 67%, and humans found it difficult to distinguish simulated dialogues from real meeting segments in Turing-style tests.

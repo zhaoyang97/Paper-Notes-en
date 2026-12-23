@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c2ec12e16b50fe8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/small_language_models_for_efficient_agentic_tool_calling_outperforming_large_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/small_language_models_for_efficient_agentic_tool_calling_outperforming_large_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small Language Models for Efficient Agentic Tool Calling: Outperforming Large Models with Targeted Fine-tuning
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.15943](https://arxiv.org/abs/2512.15943)  
 **Code**: None  
 **Area**: LLM Reasoning
-**Keywords**: Small Language Models, Tool Calling, SFT Fine-tuning, OPT-350M, ToolBench
+**Keywords**: Small Language Models, Tool Calling, SFT Fine-tuning, OPT-350M, ToolBench  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/small_language_models_for_efficient_agentic_tool_calling_outperforming_large_mod/](https://en.papernotes.org/AAAI2026/llm_reasoning/small_language_models_for_efficient_agentic_tool_calling_outperforming_large_mod/)  
 
 ## TL;DR
 

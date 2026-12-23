@@ -13,12 +13,16 @@ tags:
   - "hypothesis refinement"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.26087](https://arxiv.org/abs/2605.26087)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: scientific discovery benchmark, LLM evaluation, interactive experimentation, non-canonical physics, hypothesis refinement
+**Keywords**: scientific discovery benchmark, LLM evaluation, interactive experimentation, non-canonical physics, hypothesis refinement  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/](https://en.papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/)  
 
 ## TL;DR
 DiscoverPhysics introduces an interactive scientific discovery benchmark spanning 22 simulated worlds with non-canonical physics laws, evaluating LLM agents on both held-out trajectory prediction MSE and expert-rubric conceptual explanations through multi-round active experimentation.

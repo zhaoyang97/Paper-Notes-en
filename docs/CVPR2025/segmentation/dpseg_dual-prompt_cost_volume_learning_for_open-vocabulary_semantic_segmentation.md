@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5320e7a7e2ab8f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/dpseg_dual-prompt_cost_volume_learning_for_open-vocabulary_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/dpseg_dual-prompt_cost_volume_learning_for_open-vocabulary_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPSeg: Dual-Prompt Cost Volume Learning for Open-Vocabulary Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.11676](https://arxiv.org/abs/2505.11676)  
 **Code**: None  
 **Area**: Segmentation / Multimodal VLM  
-**Keywords**: Open-vocabulary segmentation, dual prompts, cost volume, visual prompt, CLIP
+**Keywords**: Open-vocabulary segmentation, dual prompts, cost volume, visual prompt, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/dpseg_dual-prompt_cost_volume_learning_for_open-vocabulary_semantic_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/dpseg_dual-prompt_cost_volume_learning_for_open-vocabulary_semantic_segmentation/)  
 
 ## TL;DR
 

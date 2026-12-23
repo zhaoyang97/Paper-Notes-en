@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e49a8ddb48eec98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/random_conditioning_for_diffusion_model_compression_with_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/random_conditioning_for_diffusion_model_compression_with_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Conditioning for Diffusion Model Compression with Distillation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02011](https://arxiv.org/abs/2504.02011)  
 **Code**: [https://dohyun-as.github.io/Random-Conditioning](https://dohyun-as.github.io/Random-Conditioning)  
 **Area**: Diffusion Models / Model Compression  
-**Keywords**: Knowledge Distillation, Diffusion Model Compression, Random Conditioning, Image-Free Distillation, Stable Diffusion
+**Keywords**: Knowledge Distillation, Diffusion Model Compression, Random Conditioning, Image-Free Distillation, Stable Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/random_conditioning_for_diffusion_model_compression_with_distillation/](https://en.papernotes.org/CVPR2025/image_generation/random_conditioning_for_diffusion_model_compression_with_distillation/)  
 
 ## TL;DR
 

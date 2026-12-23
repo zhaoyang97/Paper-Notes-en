@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7011d54906f69e71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/) for clean math rendering, diagrams, and cross-venue search.
+
 # HCL-FF: Hierarchical and Contrastive Learning for Forward-Forward Algorithm
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.24797](https://arxiv.org/abs/2605.24797)  
 **Code**: None  
 **Area**: Self-Supervised / Non-Backpropagation Training / Representation Learning  
-**Keywords**: Forward-Forward, Hierarchical Learning, Supervised Contrastive, Goodness Decoupling, Biologically Plausible Training
+**Keywords**: Forward-Forward, Hierarchical Learning, Supervised Contrastive, Goodness Decoupling, Biologically Plausible Training  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/](https://en.papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/)  
 
 ## TL;DR
 Addressing the "lack of cross-layer coordination in layer-wise independent training" and the "semantic collapse of features after goodness decoupling" in the Forward-Forward (FF) algorithm, HCL-FF introduces "coarse-to-fine hierarchical supervision" and "supervised contrastive learning on decoupled features" as two local objectives for each layer. Without breaking the layer-wise independence of FF, it improves CIFAR-100 accuracy from 53.09% to 70.09% (+17.00%), setting a new SOTA for FF-based methods.

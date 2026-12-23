@@ -17,6 +17,9 @@ tags:
 - Information Flow Control
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agent_security_is_a_systems_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agent_security_is_a_systems_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent Security is a Systems Problem
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=8gDb2bnWWf](https://openreview.net/forum?id=8gDb2bnWWf)  
 **Paper**: [https://arxiv.org/abs/2605.18991](https://arxiv.org/abs/2605.18991)  
 **Area**: LLM Agent  
-**Keywords**: Agent Security, Systems Security, Instruction-Data Separation, Verifiable Policy Generation, Information Flow Control
+**Keywords**: Agent Security, Systems Security, Instruction-Data Separation, Verifiable Policy Generation, Information Flow Control  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agent_security_is_a_systems_problem/](https://en.papernotes.org/NeurIPS2026/llm_agent/agent_security_is_a_systems_problem/)  
 
 ## TL;DR
 Reframing agent security as a systems security problem, this work argues that the underlying AI model must be treated as an untrusted component, enforcing deterministic security invariants at the encompassing system level via instruction-data separation, verifiable least-privilege policy generation, and information flow control (IFC).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4edb7be5179612c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # EditLens: Quantifying the Extent of AI Editing in Text
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gOkitaPCfZ](https://openreview.net/forum?id=gOkitaPCfZ)  
 **Code**: https://github.com/pangramlabs/EditLens  
 **Area**: AIGC Detection / AI Text Detection / Authorship Attribution  
-**Keywords**: AI Editing Detection, Mixed Authorship Attribution, Similarity Supervision, Regression Detection, Content Moderation
+**Keywords**: AI Editing Detection, Mixed Authorship Attribution, Similarity Supervision, Regression Detection, Content Moderation  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/](https://en.papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/)  
 
 ## TL;DR
 EditLens moves beyond binary "Human vs. AI" classification by using lightweight similarity metrics (cosine distance, soft n-grams) as intermediate supervision to fine-tune a regression model. It continuously predicts "how much the text was edited by AI," achieving SOTA performance in both binary (F1=95.6%) and ternary (macro-F1=90.4%) classification tasks.

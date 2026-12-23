@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 82f00a56e73a0831
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/) for clean math rendering, diagrams, and cross-venue search.
+
 # MRMR: A Realistic and Expert-Level Multidisciplinary Benchmark for Reasoning-Intensive Multimodal Retrieval
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 82f00a56e73a0831
 **Code**: [https://github.com/rebeccaz4/MRMR](https://github.com/rebeccaz4/MRMR) · [Dataset](https://huggingface.co/datasets/MRMRbenchmark)  
 **Area**: Information Retrieval / Multimodal Retrieval / Benchmark  
 **Keywords**: Multimodal Retrieval, Reasoning-Intensive Retrieval, Expert Domain, Contradiction Retrieval, Interleaved Image-Text, MMMU-Pro  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/](https://en.papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/)  
 
 ## TL;DR
 MRMR constructs the first multimodal retrieval benchmark targeting **expert-level, multidisciplinary, and reasoning-intensive** scenarios. It includes 1,435 queries spanning 23 domains, represents both queries and documents as interleaved image-text sequences, and introduces a novel "Contradiction Retrieval" task. Evaluations reveal that current multimodal retrieval models significantly lag behind a naive "text retriever + image captioning" approach in tasks requiring reasoning.

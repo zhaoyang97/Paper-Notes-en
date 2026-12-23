@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31ae28070e7162f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/efficient_audio-visual_speech_separation_with_discrete_lip_semantics_and_multi-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/efficient_audio-visual_speech_separation_with_discrete_lip_semantics_and_multi-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Audio-Visual Speech Separation with Discrete Lip Semantics and Multi-Scale Global-Local Attention
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23610](https://arxiv.org/abs/2509.23610)  
 **Code**: Available ([https://cslikai.cn/Dolphin](https://cslikai.cn/Dolphin))  
 **Area**: Audio & Speech  
-**Keywords**: Audio-Visual Speech Separation, Discrete Lip Semantics, Vector Quantization, Global-Local Attention, Lightweight
+**Keywords**: Audio-Visual Speech Separation, Discrete Lip Semantics, Vector Quantization, Global-Local Attention, Lightweight  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/efficient_audio-visual_speech_separation_with_discrete_lip_semantics_and_multi-s/](https://en.papernotes.org/ICLR2026/audio_speech/efficient_audio-visual_speech_separation_with_discrete_lip_semantics_and_multi-s/)  
 
 ## TL;DR
 

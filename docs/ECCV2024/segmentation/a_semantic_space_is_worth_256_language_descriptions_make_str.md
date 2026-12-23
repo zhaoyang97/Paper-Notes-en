@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c970696ceef4b554
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Semantic Space is Worth 256 Language Descriptions: Make Stronger Segmentation Models with Descriptive Properties
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: c970696ceef4b554
 **Code**: [https://github.com/lambert-x/ProLab](https://github.com/lambert-x/ProLab)  
 **Area**: Semantic Segmentation / Open-Vocabulary / Semantic Space Construction  
 **Keywords**: Attribute-level Label Space, LLM Knowledge Retrieval, Descriptive Properties, Interpretable Segmentation, K-Means Clustering  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/](https://en.papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/)  
 
 ## TL;DR
 ProLab uses LLMs to generate common-sense descriptions of categories, compressing them into 256 interpretable descriptive properties via sentence embeddings and K-Means clustering. This constructs an attribute-level multi-hot label space to supervise the segmentation model, replacing traditional one-hot category labels. It consistently outperforms category-level supervision across five classic benchmarks and shows emergent out-of-domain generalization capabilities.

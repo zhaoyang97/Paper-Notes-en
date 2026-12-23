@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c6ae53fb2a6fe4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steepest Descent Density Control for Compact 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.05587](https://arxiv.org/abs/2505.05587)  
 **Code**: [https://vita-group.github.io/SteepGS](https://vita-group.github.io/SteepGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, density control, saddle point escape, splitting matrix, compact representation
+**Keywords**: 3D Gaussian Splatting, density control, saddle point escape, splitting matrix, compact representation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/)  
 
 ## TL;DR
 

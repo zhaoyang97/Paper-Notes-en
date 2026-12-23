@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bbd76aa5fdf168c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying Language Model Forgetting with Low-Rank Example Associations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2406.14026](https://arxiv.org/abs/2406.14026)  
 **Code**: [GitHub](https://github.com/AuCson/low-rank-forgetting)  
 **Area**: LLM Safety
-**Keywords**: Catastrophic Forgetting, Low-Rank Association, Matrix Completion, Forgetting Prediction, Selective Replay
+**Keywords**: Catastrophic Forgetting, Low-Rank Association, Matrix Completion, Forgetting Prediction, Selective Replay  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/](https://en.papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/)  
 
 ## TL;DR
 This paper discovers that the association matrix between upstream sample forgetting and newly learned tasks exhibits a low-rank structure (rank-3 achieves $R^2 > 0.69$) after LLM fine-tuning, and leverages matrix completion to predict forgetting induced by unseen tasks, thereby guiding selective replay to mitigate forgetting.

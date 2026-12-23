@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 59dab847ea340846
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Adaptation by Causal Trimming
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11133](https://arxiv.org/abs/2510.11133)  
 **Code**: [GitHub](https://github.com/NancyQuris/TACT)  
 **Area**: Test-Time Adaptation / Distribution Shift Robustness
-**Keywords**: test-time adaptation, causal features, PCA, non-causal feature trimming, distribution shift
+**Keywords**: test-time adaptation, causal features, PCA, non-causal feature trimming, distribution shift  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/](https://en.papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/)  
 
 ## TL;DR
 

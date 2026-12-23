@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 15f10c32312635d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FabricGen: Microstructure-Aware Woven Fabric Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 15f10c32312635d1
 **Code**: Not open sourced  
 **Area**: Diffusion Models / Material Generation  
 **Keywords**: Fabric material generation, microstructure, procedural geometry, WeavingLLM, text-to-material  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/](https://en.papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/)  
 
 ## TL;DR
 FabricGen decouples woven fabric generation into two paths: "macro texture" and "micro weaving structure." Specifically, a diffusion model fine-tuned on microstructure-free data generates albedo maps without microstructure, while a Language Model (WeavingLLM) designs weaving drafts and yarn parameters directly from text. These drive an enhanced procedural geometry model to synthesize yarn-level microstructures. The final fused rendering produces realistic fabrics with far richer details than previous methods while adhering to physical weaving rules.

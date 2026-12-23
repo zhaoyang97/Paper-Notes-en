@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fed2034a74ad7bc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/sparselanestp_leveraging_spatio-temporal_priors_with_sparse_transformers_for_3d_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/sparselanestp_leveraging_spatio-temporal_priors_with_sparse_transformers_for_3d_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseLaneSTP: Leveraging Spatio-Temporal Priors with Sparse Transformers for 3D Lane Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2601.04968](https://arxiv.org/abs/2601.04968)  
 **Code**: N/A  
 **Area**: Autonomous Driving
-**Keywords**: 3D lane detection, sparse Transformer, spatio-temporal priors, Catmull-Rom spline, temporal fusion
+**Keywords**: 3D lane detection, sparse Transformer, spatio-temporal priors, Catmull-Rom spline, temporal fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/sparselanestp_leveraging_spatio-temporal_priors_with_sparse_transformers_for_3d_/](https://en.papernotes.org/ICCV2025/autonomous_driving/sparselanestp_leveraging_spatio-temporal_priors_with_sparse_transformers_for_3d_/)  
 
 ## TL;DR
 

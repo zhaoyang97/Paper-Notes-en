@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c975a523a8a5da7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/color_when_it_counts_grayscale-guided_online_triggering_for_always-on_streaming_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/color_when_it_counts_grayscale-guided_online_triggering_for_always-on_streaming_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Color When It Counts: Grayscale-Guided Online Triggering for Always-On Streaming Video Sensing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22466](https://arxiv.org/abs/2603.22466)  
 **Code**: [lvgd.github.io/ColorTrigger](https://lvgd.github.io/ColorTrigger/)  
 **Area**: Video Understanding  
-**Keywords**: Streaming Video Understanding, Edge Devices, Grayscale-Guided Triggering, Energy-Aware, Dynamic Token Routing
+**Keywords**: Streaming Video Understanding, Edge Devices, Grayscale-Guided Triggering, Energy-Aware, Dynamic Token Routing  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/color_when_it_counts_grayscale-guided_online_triggering_for_always-on_streaming_/](https://en.papernotes.org/CVPR2026/video_understanding/color_when_it_counts_grayscale-guided_online_triggering_for_always-on_streaming_/)  
 
 ## TL;DR
 

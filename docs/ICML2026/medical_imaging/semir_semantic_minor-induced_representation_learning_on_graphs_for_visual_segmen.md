@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3d28d804eee6e4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEMIR: Semantic Minor-Induced Representation Learning on Graphs for Visual Segmentation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12389](https://arxiv.org/abs/2605.12389)  
 **Code**: None (Repository link not provided in the paper)  
 **Area**: Medical Image Segmentation / Graph Neural Networks  
-**Keywords**: Graph minor, few-shot boundary alignment, superpixel, tumor segmentation, exact lifting
+**Keywords**: Graph minor, few-shot boundary alignment, superpixel, tumor segmentation, exact lifting  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/](https://en.papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/)  
 
 ## TL;DR
 SEMIR treats the voxel grid as a parent graph $G$ and compresses it into a "boundary-aligned" graph minor $H$ via parameterized edge contraction, node deletion, and edge deletion (reducing nodes from $\sim10^7$ to $\sim10^3$). It utilizes 5–20 few-shot samples to maximize boundary Dice via black-box optimization of $\Theta$, uses a GNN for supernode classification on the minor, and finally returns to the original grid through a bijective exact lifting. It consistently outperforms nnU-Net on minority class Dice for BraTS, KiTS, and LiTS tumor segmentation tasks while requiring only a 16GB T4 GPU.

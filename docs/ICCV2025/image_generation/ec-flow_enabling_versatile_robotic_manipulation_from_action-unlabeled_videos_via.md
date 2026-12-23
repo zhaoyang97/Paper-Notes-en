@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d063860ae2ed7977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/ec-flow_enabling_versatile_robotic_manipulation_from_action-unlabeled_videos_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/ec-flow_enabling_versatile_robotic_manipulation_from_action-unlabeled_videos_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # EC-Flow: Enabling Versatile Robotic Manipulation from Action-Unlabeled Videos via Equivariant Flow Matching
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.06224](https://arxiv.org/abs/2507.06224)  
 **Code**: [ec-flow1.github.io](https://ec-flow1.github.io)  
 **Area**: Image Generation
-**Keywords**: robotic manipulation, action-unlabeled video learning, optical flow prediction, URDF kinematics, diffusion models
+**Keywords**: robotic manipulation, action-unlabeled video learning, optical flow prediction, URDF kinematics, diffusion models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/ec-flow_enabling_versatile_robotic_manipulation_from_action-unlabeled_videos_via/](https://en.papernotes.org/ICCV2025/image_generation/ec-flow_enabling_versatile_robotic_manipulation_from_action-unlabeled_videos_via/)  
 
 ## TL;DR
 

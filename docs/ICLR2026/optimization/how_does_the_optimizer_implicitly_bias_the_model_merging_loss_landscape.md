@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 30ceee77c02e1952
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/) for clean math rendering, diagrams, and cross-venue search.
+
 # How does the optimizer implicitly bias the model merging loss landscape?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 30ceee77c02e1952
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: model merging, loss landscape, implicit optimizer bias, effective noise scale, linear mode connectivity, task arithmetic  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/](https://en.papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/)  
 
 ## TL;DR
 This paper proposes using a single physical quantity, "effective noise scale," to uniformly characterize the impact of optimization hyperparameters—such as learning rate, weight decay, batch size, momentum, and data augmentation—on **model merging**. It proves that merging benefits are a **non-monotonic** function of this noise (with an optimal critical point), thereby extending the implicit bias of the optimizer from "flatness of a single minimum" to the "global loss landscape geometry between different solutions."

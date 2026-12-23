@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06dce8b604fa1ec8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/autodiscovery_open-ended_scientific_discovery_via_bayesian_surprise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/autodiscovery_open-ended_scientific_discovery_via_bayesian_surprise/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoDiscovery: Open-ended Scientific Discovery via Bayesian Surprise
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.00310](https://arxiv.org/abs/2507.00310)  
 **Code**: [https://github.com/allenai/autodiscovery](https://github.com/allenai/autodiscovery)  
 **Area**: Automated Scientific Discovery
-**Keywords**: Bayesian Surprise, Open-ended Discovery, MCTS, Hypothesis Generation, LLM Agent
+**Keywords**: Bayesian Surprise, Open-ended Discovery, MCTS, Hypothesis Generation, LLM Agent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/autodiscovery_open-ended_scientific_discovery_via_bayesian_surprise/](https://en.papernotes.org/NeurIPS2025/llm_nlp/autodiscovery_open-ended_scientific_discovery_via_bayesian_surprise/)  
 
 ## TL;DR
 AutoDiscovery proposes Bayesian Surprise as an objective reward signal for open-ended scientific discovery — estimating the KL divergence between prior and posterior belief distributions via LLM sampling, combined with MCTS and progressive widening to explore the hypothesis space. On 21 real-world datasets, the method produces 5–29% more surprising discoveries than greedy/beam search baselines. Human evaluation confirms that Bayesian Surprise aligns with expert "surprise" ratings (0.67), substantially outperforming LLM self-evaluated "novelty" and "usefulness."

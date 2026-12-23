@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0e257087ab2903e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/) for clean math rendering, diagrams, and cross-venue search.
+
 # SToRe3D: Sparse Token Relevance in ViTs for Efficient Multi-View 3D Object Detection
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.14110](https://arxiv.org/abs/2605.14110)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / Multi-View 3D Detection  
-**Keywords**: Multi-View 3D Detection, ViT Sparsification, Token/Query Pruning, Planning Relevance, nuScenes
+**Keywords**: Multi-View 3D Detection, ViT Sparsification, Token/Query Pruning, Planning Relevance, nuScenes  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/](https://en.papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/)  
 
 ## TL;DR
 SToRe3D introduces a "planning-aligned" joint sparsity framework for ViT-based multi-view 3D detectors. It utilizes a lightweight relevance head to simultaneously score 2D image tokens and 3D object queries. Low-relevance items are stored in a buffer rather than discarded and are reactivated in the final layer. This achieve up to 3× inference speedup with negligible precision loss, particularly maintaining near-zero loss for "planning-critical agents."

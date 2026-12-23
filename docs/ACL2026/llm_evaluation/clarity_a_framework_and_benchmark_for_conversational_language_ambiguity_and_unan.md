@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bbd11e4ffe5ee6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLARITY: A Framework and Benchmark for Conversational Language Ambiguity and Unanswerability in Interactive NL2SQL Systems
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.22313](https://arxiv.org/abs/2604.22313)  
 **Code**: None (Oracle Internal Framework)  
 **Area**: LLM Evaluation / Conversational NL2SQL / Ambiguity Detection  
-**Keywords**: NL2SQL Evaluation, Multi-facet Ambiguity, Unanswerability, Schema Grounding, Conversational Clarification
+**Keywords**: NL2SQL Evaluation, Multi-facet Ambiguity, Unanswerability, Schema Grounding, Conversational Clarification  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/](https://en.papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/)  
 
 ## TL;DR
 CLARITY is the first diagnostic benchmark for NL2SQL proposed by Oracle that supports "**multi-facet ambiguity + unanswerability** + single/multi-turn dialogue + diverse user clarification behaviors". Using a controllable LLM pipeline (SQL → pivot term → rewriting → dialogue → screening), it automatically extends Spider/BIRD into approximately 30,000 instances. Through schema-level pivot/group annotations, it reveals a failure mode where SOTA LLMs "can detect ambiguity but cannot locate specific schema elements."

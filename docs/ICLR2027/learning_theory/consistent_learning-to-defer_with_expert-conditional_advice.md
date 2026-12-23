@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: eb5f47a88dd03cd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Learning-to-Defer with Expert-Conditional Advice
 
 **Conference**: ICLR 2027  
 **arXiv**: [2603.14324](https://arxiv.org/abs/2603.14324)  
 **OpenReview**: [https://openreview.net/forum?id=4URcCTVNZQ](https://openreview.net/forum?id=4URcCTVNZQ)  
 **Area**: Learning Theory  
-**Keywords**: Learning-to-Defer, Surrogate Consistency, Variance Reduction, Active Information Acquisition, Inverse-Probability Weighting
+**Keywords**: Learning-to-Defer, Surrogate Consistency, Variance Reduction, Active Information Acquisition, Inverse-Probability Weighting  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/](https://en.papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/)  
 
 ## TL;DR
 This paper introduces learning-to-defer with expert-conditional advice and proposes reference-conditional classification, a consistent surrogate that models each expert–source action's error conditional on an always-observed no-advice reference expert, avoiding product-surrogate inconsistency, reducing acquisition variance under limited training observations, and achieving the lowest mean dev loss across all evaluated fees on FEVER and Sensitive.

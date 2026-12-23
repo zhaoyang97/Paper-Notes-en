@@ -14,13 +14,17 @@ content_hash: e1a37ae79e8542d2
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/unmerge_efficient_machine_unlearning_via_task_arithmetic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/unmerge_efficient_machine_unlearning_via_task_arithmetic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unmerge: Efficient Machine Unlearning via Task Arithmetic
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38895](https://arxiv.org/abs/2609.38895)  
 **OpenReview**: [https://openreview.net/forum?id=i7Qt8F1GO0](https://openreview.net/forum?id=i7Qt8F1GO0)  
 **Area**: LLM Safety  
-**Keywords**: Machine Unlearning, Task Arithmetic, Activation Subspace, Inverse Model Merging, Gradient-Free Weight Editing
+**Keywords**: Machine Unlearning, Task Arithmetic, Activation Subspace, Inverse Model Merging, Gradient-Free Weight Editing  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/unmerge_efficient_machine_unlearning_via_task_arithmetic/](https://en.papernotes.org/ICLR2027/llm_safety/unmerge_efficient_machine_unlearning_via_task_arithmetic/)  
 
 ## TL;DR
 This paper recasts approximate machine unlearning as the inverse of model merging, constructing per-layer forget and retain activation bases to solve a gradient-free low-rank convex objective and subtract the forget task vector, achieving superior forget-retain tradeoffs and representation fidelity on ResNet-50, ViT-S/16, and Llama-3.2-3B at a fraction of the runtime.

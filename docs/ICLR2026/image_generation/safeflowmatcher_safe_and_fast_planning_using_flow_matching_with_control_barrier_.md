@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 531c57b6026ce4fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/safeflowmatcher_safe_and_fast_planning_using_flow_matching_with_control_barrier_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/safeflowmatcher_safe_and_fast_planning_using_flow_matching_with_control_barrier_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeFlowMatcher: Safe and Fast Planning using Flow Matching with Control Barrier Functions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24243](https://arxiv.org/abs/2509.24243)  
 **Code**: See project page  
 **Area**: Image Generation  
-**Keywords**: Flow Matching, Control Barrier Functions (CBF), Safe Planning, Predictor-Corrector Integrator, Finite-time convergence
+**Keywords**: Flow Matching, Control Barrier Functions (CBF), Safe Planning, Predictor-Corrector Integrator, Finite-time convergence  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/safeflowmatcher_safe_and_fast_planning_using_flow_matching_with_control_barrier_/](https://en.papernotes.org/ICLR2026/image_generation/safeflowmatcher_safe_and_fast_planning_using_flow_matching_with_control_barrier_/)  
 
 ## TL;DR
 

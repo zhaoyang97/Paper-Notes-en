@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6a51b0b8930bc7ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/aerodgs_physically_consistent_dynamic_gaussian_splatting_for_single-sequence_aer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/aerodgs_physically_consistent_dynamic_gaussian_splatting_for_single-sequence_aer/) for clean math rendering, diagrams, and cross-venue search.
+
 # AeroDGS: Physically Consistent Dynamic Gaussian Splatting for Single-Sequence Aerial 4D Reconstruction
 
 **Conference**: CVPR2026  
@@ -23,7 +26,8 @@ content_hash: 6a51b0b8930bc7ff
 **Author**: Hanyang Liu, Rongjun Qin
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, 3D Gaussian Splatting, Physical Prior, Monocular UAV Video, Dynamic Scene, Aerial Photography
+**Keywords**: 4D reconstruction, 3D Gaussian Splatting, Physical Prior, Monocular UAV Video, Dynamic Scene, Aerial Photography  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/aerodgs_physically_consistent_dynamic_gaussian_splatting_for_single-sequence_aer/](https://en.papernotes.org/CVPR2026/3d_reconstruction/aerodgs_physically_consistent_dynamic_gaussian_splatting_for_single-sequence_aer/)  
 
 ## TL;DR
 

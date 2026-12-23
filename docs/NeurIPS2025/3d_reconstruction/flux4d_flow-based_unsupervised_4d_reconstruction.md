@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f8290d02e1cb9bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/flux4d_flow-based_unsupervised_4d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/flux4d_flow-based_unsupervised_4d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flux4D: Flow-based Unsupervised 4D Reconstruction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.03210](https://arxiv.org/abs/2512.03210)  
 **Code**: [https://waabi.ai/flux4d](https://waabi.ai/flux4d)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, unsupervised, 3D Gaussian, scene flow, autonomous driving
+**Keywords**: 4D reconstruction, unsupervised, 3D Gaussian, scene flow, autonomous driving  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/flux4d_flow-based_unsupervised_4d_reconstruction/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/flux4d_flow-based_unsupervised_4d_reconstruction/)  
 
 ## TL;DR
 Flux4D is proposed as an unsupervised and generalizable 4D dynamic driving scene reconstruction framework. It employs a feed-forward network to directly predict 3D Gaussians and their motion velocities, achieving large-scale scene reconstruction using only photometric loss and a static-preference regularization. The method surpasses all unsupervised approaches on PandaSet and Waymo while approaching the performance of supervised methods.

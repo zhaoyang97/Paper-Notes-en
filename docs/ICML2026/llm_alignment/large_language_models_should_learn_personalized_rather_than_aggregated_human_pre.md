@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6626f653cacc7a26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Models Should Learn Personalized Rather Than Aggregated Human Preferences
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.07629](https://arxiv.org/abs/2606.07629)  
 **Code**: None (Position paper)  
 **Area**: Alignment RLHF / LLM Personalization  
-**Keywords**: Preference Aggregation, Personalized Alignment, RLHF, Social Choice Theory, Bounded Personalization
+**Keywords**: Preference Aggregation, Personalized Alignment, RLHF, Social Choice Theory, Bounded Personalization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/](https://en.papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/)  
 
 ## TL;DR
 This position paper argues that current RLHF practices, which aggregate diverse human preferences into a single reward signal, essentially optimize for a "representative average" user who does not actually exist. Drawing from social choice theory and cross-demographic empirical evidence, the authors advocate for personalized alignment. They propose a "bounded personalization" framework that maintains universal safety constraints while personalizing only across legitimate dimensions.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f9c583b19be5e758
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaSTA*: Fast-Slow Toolpath Agent with Subroutine Mining for Efficient Multi-turn Image Editing
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f9c583b19be5e758
 **Code**: The paper claims to be open-source (Our code and data can be accessed here)  
 **Area**: LLM Agent / Neuro-symbolic Tool Use / Multi-turn Image Editing  
 **Keywords**: Toolpath Planning, Neuro-symbolic Agent, A* Search, Subroutine Mining, Fast-and-Slow Thinking, In-Context RL  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/](https://en.papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/)  
 
 ## TL;DR
 FaSTA* integrates LLM "fast planning" with A* search "slow planning" into a learning neuro-symbolic agent: it utilizes inductive reasoning to mine reusable symbolic subroutines—acting as "high-level tools"—from historical successful toolpaths. Most subtasks are solved instantly by applying these subroutines, with expensive A* search triggered only upon failure. Compared to CoSTA*, it reduces costs by 49.3% in multi-turn image editing with only a 3.2% decrease in quality.

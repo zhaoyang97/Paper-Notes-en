@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3038031ab6292605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/global_plane_waves_from_local_gaussians_periodic_charge_densities_in_a_blink/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/global_plane_waves_from_local_gaussians_periodic_charge_densities_in_a_blink/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Plane Waves from Local Gaussians: Periodic Charge Densities in a Blink
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.19966](https://arxiv.org/abs/2601.19966)  
 **Code**: https://github.com/Jotels/ELECTRAFI (Available)  
 **Area**: Scientific Computing / Machine Learning + DFT / Electronic Structure  
-**Keywords**: Charge density prediction, Plane wave basis sets, Anisotropic Gaussians, Poisson summation, DFT initial guess acceleration
+**Keywords**: Charge density prediction, Plane wave basis sets, Anisotropic Gaussians, Poisson summation, DFT initial guess acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/global_plane_waves_from_local_gaussians_periodic_charge_densities_in_a_blink/](https://en.papernotes.org/ICML2026/interpretability/global_plane_waves_from_local_gaussians_periodic_charge_densities_in_a_blink/)  
 
 ## TL;DR
 ELECTRAFI predicts the parameters of a set of anisotropic Gaussians in real space, then utilizes the analytical Fourier transform of Gaussians combined with the Poisson summation formula to compute the plane wave coefficients of the periodic crystal's charge density in reciprocal space in a single pass. A single inverse FFT yields the full-field density. While its NMAE is comparable to or better than ChargE3Net, the inference is $463\times \sim 633\times$ faster, truly reducing the total end-to-end DFT time by $\sim 20\%$.

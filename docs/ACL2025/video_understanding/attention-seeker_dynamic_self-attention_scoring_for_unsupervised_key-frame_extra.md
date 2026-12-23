@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 329881cf4fad58f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention-Seeker: Dynamic Self-Attention Scoring for Unsupervised Key-Frame Extraction
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Video Understanding / Unsupervised Learning  
-**Keywords**: Key-Frame Extraction, Self-Attention Mechanism, Dynamic Scoring, Unsupervised Method, Video Summarization
+**Keywords**: Key-Frame Extraction, Self-Attention Mechanism, Dynamic Scoring, Unsupervised Method, Video Summarization  
+**Web**: [https://en.papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/](https://en.papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/)  
 
 ## TL;DR
 This paper proposes Attention-Seeker, an unsupervised method that dynamically analyzes the attention score distribution in self-attention layers of Transformer models to extract the most representative key-frames from videos without any supervision signals. It outperforms existing unsupervised methods on multiple video summarization benchmarks.

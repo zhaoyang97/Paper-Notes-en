@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 39038c573863c90e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Speech Models: Teaching Speech Models to Converse about Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Royer_Vision-Speech_Models_Teaching_Speech_Models_to_Converse_about_Images_CVPR_2026_paper.html)  
 **Area**: Multimodal VLM / Speech Dialogue  
-**Keywords**: Vision-Speech Models, Gated Cross-Attention, Parameter-Efficient Fine-Tuning, Full-duplex Dialogue, Synthetic Speech Dialogue
+**Keywords**: Vision-Speech Models, Gated Cross-Attention, Parameter-Efficient Fine-Tuning, Full-duplex Dialogue, Synthetic Speech Dialogue  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/)  
 
 ## TL;DR
 This paper proposes MoshiVis, which uses a set of lightweight gated cross-attention adaptation modules to transform Moshi, a real-time full-duplex speech dialogue large model, into a Vision-Speech Model (VSM) capable of "seeing images and chatting via speech." By utilizing single-stage mixed fine-tuning with "speechless image-text data + a small amount of image-speech data," the training cost is compressed to one day on 8×H100, with an added inference latency of only about 7ms per step.

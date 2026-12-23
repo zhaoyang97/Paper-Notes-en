@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1965162d0899a570
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPEAR-1: Scaling Beyond Robot Demonstrations via 3D Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nikolov_SPEAR-1_Scaling_Beyond_Robot_Demonstrations_via_3D_Understanding_CVPR_2026_paper.html)  
 **Code**: spear.insait.ai (Open weights + 3D annotated data)  
 **Area**: Robotics / Embodied AI (3D-aware VLA)  
-**Keywords**: Robot foundation models, VLA, 3D perception, monocular depth, flow matching
+**Keywords**: Robot foundation models, VLA, 3D perception, monocular depth, flow matching  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/](https://en.papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/)  
 
 ## TL;DR
 SPEAR-1 argues that the poor generalization of robot foundation models stems from the base VLM only understanding 2D. Therefore, the VLM is first trained into a 3D-aware **SPEAR-VLM** capable of predicting 3D coordinates using "easy-to-collect non-robot 2D images + automatically generated 3D annotations." An action expert is then trained on top of it for VLA. Ultimately, its zero-shot performance in unseen Franka (DROID) environments matches $\pi$0.5 and exceeds $\pi$0-FAST, while using $20\times$ less robot demonstration data.

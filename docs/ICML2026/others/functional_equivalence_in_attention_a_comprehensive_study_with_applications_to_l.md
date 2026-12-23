@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9c65e600588cc7d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Functional Equivalence in Attention: A Comprehensive Study with Applications to Linear Mode Connectivity
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.17830](https://arxiv.org/abs/2606.17830)  
 **Code**: Not mentioned  
 **Area**: Neural Network Theory / Parameter Symmetry / Optimization Geometry  
-**Keywords**: Functional equivalence, positional encoding, RoPE, linear mode connectivity, weight matching
+**Keywords**: Functional equivalence, positional encoding, RoPE, linear mode connectivity, weight matching  
+**Web**: [https://en.papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/](https://en.papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/)  
 
 ## TL;DR
 This paper theoretically characterizes the "functional equivalence" symmetry groups of Transformer attention with positional encodings—proving that sinusoidal positional encodings preserve the original attention's symmetry structure, while RoPE significantly compresses the symmetry group to enhance expressivity. Based on this, it designs a two-stage weight matching algorithm adaptable to both positional encodings and systematically validates linear mode connectivity (LMC) across various settings.

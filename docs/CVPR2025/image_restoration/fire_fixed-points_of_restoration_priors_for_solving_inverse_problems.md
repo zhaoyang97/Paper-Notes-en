@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e13de5c97ba5d852
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/fire_fixed-points_of_restoration_priors_for_solving_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/fire_fixed-points_of_restoration_priors_for_solving_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # FiRe: Fixed-points of Restoration Priors for Solving Inverse Problems
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18970](https://arxiv.org/abs/2411.18970)  
 **Code**: [https://github.com/matthieutrs/fire](https://github.com/matthieutrs/fire)  
 **Area**: Image Restoration  
-**Keywords**: Inverse Problems, Plug-and-Play, Image Priors, Fixed-points, Ensemble of Restoration Models
+**Keywords**: Inverse Problems, Plug-and-Play, Image Priors, Fixed-points, Ensemble of Restoration Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/fire_fixed-points_of_restoration_priors_for_solving_inverse_problems/](https://en.papernotes.org/CVPR2025/image_restoration/fire_fixed-points_of_restoration_priors_for_solving_inverse_problems/)  
 
 ## TL;DR
 

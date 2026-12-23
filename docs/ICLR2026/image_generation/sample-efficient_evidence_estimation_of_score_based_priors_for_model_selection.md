@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b09650bb9e9e52f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sample-efficient_evidence_estimation_of_score_based_priors_for_model_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sample-efficient_evidence_estimation_of_score_based_priors_for_model_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample-Efficient Evidence Estimation of Score-Based Priors for Model Selection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.20549](https://arxiv.org/abs/2602.20549)  
 **Code**: —  
 **Area**: Bayesian Inference / Diffusion Models  
-**Keywords**: Model Evidence, Diffusion Prior, Posterior Sampling, Model Selection, Black Hole Imaging
+**Keywords**: Model Evidence, Diffusion Prior, Posterior Sampling, Model Selection, Black Hole Imaging  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sample-efficient_evidence_estimation_of_score_based_priors_for_model_selection/](https://en.papernotes.org/ICLR2026/image_generation/sample-efficient_evidence_estimation_of_score_based_priors_for_model_selection/)  
 
 ## TL;DR
 

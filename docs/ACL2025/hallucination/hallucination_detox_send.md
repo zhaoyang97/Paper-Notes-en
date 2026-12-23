@@ -14,6 +14,12 @@ tags:
 date: 2026-05-08
 content_hash: ec040b4ce403ad1b
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/) for clean math rendering, diagrams, and cross-venue search.
+
+**Web**: [https://en.papernotes.org/ACL2025/](https://en.papernotes.org/ACL2025/)  
+
 ## Related Papers
 
 - [\[ICLR 2026\] Copy-Paste to Mitigate Large Language Model Hallucinations](../../ICLR2026/hallucination/copy-paste_to_mitigate_large_language_model_hallucinations.md)

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08dddb93cbe69c69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stackelberg Learning from Human Feedback: Preference Optimization as a Sequential Game
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vc9Tj11LNE](https://openreview.net/forum?id=vc9Tj11LNE)  
 **Code**: None  
 **Area**: Alignment RLHF  
-**Keywords**: Preference Optimization, Stackelberg Game, Non-transitive Preferences, Inference-time Refinement, Sequential Game
+**Keywords**: Preference Optimization, Stackelberg Game, Non-transitive Preferences, Inference-time Refinement, Sequential Game  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/](https://en.papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/)  
 
 ## TL;DR
 Ours remodels LLM preference alignment as a "Leader-Follower" **sequential game** (SLHF): the Leader first commits to a response, and the Follower provides an improved version after observing this response. This naturally yields a deterministic equilibrium robust to non-transitive preferences and supports **training-free iterative self-refinement at inference time**, consistently outperforming RLHF (RLOO) and NLHF (Nash-MD-PG) baselines on 0.5B–8B models.

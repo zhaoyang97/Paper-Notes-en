@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb17a66b56c7f913
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildChat-50m: A Deep Dive Into the Role of Synthetic Data in Post-Training
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18511](https://arxiv.org/abs/2501.18511)  
 **Code**: [https://github.com/penfever/wildchat-50m](https://github.com/penfever/wildchat-50m)  
 **Area**: Model Compression/LLM Post-Training  
-**Keywords**: Synthetic Data, SFT, Data Generation Models, LLM Post-Training, Data Mixing
+**Keywords**: Synthetic Data, SFT, Data Generation Models, LLM Post-Training, Data Mixing  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/](https://en.papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/)  
 
 ## TL;DR
 

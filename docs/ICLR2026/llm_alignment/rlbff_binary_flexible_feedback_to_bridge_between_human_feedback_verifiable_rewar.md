@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee567876ea3a8bfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLBFF: Binary Flexible Feedback to Bridge Between Human Feedback & Verifiable Rewards
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P3R3S6S5Km](https://openreview.net/forum?id=P3R3S6S5Km)  
 **Code**: https://huggingface.co/collections/nvidia/reward-models-10-2025 (Open source models and data)  
 **Area**: Alignment RLHF  
-**Keywords**: Reward Model, RLHF, Verifiable Rewards, Binary Principles, Entailment Judgment
+**Keywords**: Reward Model, RLHF, Verifiable Rewards, Binary Principles, Entailment Judgment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/](https://en.papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/)  
 
 ## TL;DR
 This paper proposes RLBFF (Reinforcement Learning with Binary Flexible Feedback), which extracts "binary-answerable principles" from natural language feedback (e.g., "Information accuracy: Yes", "Code readability: No"). It reformulates reward model training as an entailment task—determining whether a response satisfies a specific principle—thereby achieving the broad coverage of RLHF and the interpretability/reward-hacking resistance of RLVR. The resulting scalar reward model outperforms Bradley-Terry models on RM-Bench (83.6) and JudgeBench (76.3). A GenRM further pushes RM-Bench/JudgeBench to 86.2/81.4 (SOTA), and is used to align Qwen3-32B to a level comparable to o3-mini/DeepSeek R1 with less than 5% of the inference cost.

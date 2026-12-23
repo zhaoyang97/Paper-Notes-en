@@ -13,13 +13,17 @@ date: 2026-12-18
 content_hash: bc00d9b32565092f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.28609](https://arxiv.org/abs/2607.28609)  
 **OpenReview**: [https://openreview.net/forum?id=eQAELNKt4a](https://openreview.net/forum?id=eQAELNKt4a)  
 **Area**: LLM Agent  
-**Keywords**: Computer-Use Agents, Reward Model, VLM-as-a-Judge, Cross-Platform Evaluation, Leniency Bias
+**Keywords**: Computer-Use Agents, Reward Model, VLM-as-a-Judge, Cross-Platform Evaluation, Leniency Bias  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/](https://en.papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/)  
 
 ## TL;DR
 This paper introduces OSReward, the first scratch-built, cross-platform human-gold benchmark (spanning Web, Windows, Ubuntu, and Android, plus OSReward-Hard and OSReward-Multi) for evaluating VLM judges on computer-use agent trajectories, uncovers a field-wide leniency bias across 27 VLM judges, and releases OS-Shepherd-100K along with open reward models OS-Shepherd (9B and 35B-A3B) that rival commercial judges at 30-60x lower cost.

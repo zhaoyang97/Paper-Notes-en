@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8342bbb1190a94d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # General and Task-Oriented Video Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.06540](https://arxiv.org/abs/2407.06540)  
 **Code**: [https://github.com/kagawa588/GvSeg](https://github.com/kagawa588/GvSeg)  
 **Area**: Image Segmentation  
-**Keywords**: Video Segmentation, Universal Framework, Task-Oriented, Query Matching, Temporal Contrastive Learning
+**Keywords**: Video Segmentation, Universal Framework, Task-Oriented, Query Matching, Temporal Contrastive Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/)  
 
 ## TL;DR
 

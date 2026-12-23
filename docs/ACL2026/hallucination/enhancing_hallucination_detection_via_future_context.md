@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b003c803ee549af7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/enhancing_hallucination_detection_via_future_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/enhancing_hallucination_detection_via_future_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Hallucination Detection via Future Context
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2507.20546](https://arxiv.org/abs/2507.20546)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Detection, Future Context, Black-box Generator, Sampling Methods, Snowball Effect
+**Keywords**: Hallucination Detection, Future Context, Black-box Generator, Sampling Methods, Snowball Effect  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/enhancing_hallucination_detection_via_future_context/](https://en.papernotes.org/ACL2026/hallucination/enhancing_hallucination_detection_via_future_context/)  
 
 ## TL;DR
 

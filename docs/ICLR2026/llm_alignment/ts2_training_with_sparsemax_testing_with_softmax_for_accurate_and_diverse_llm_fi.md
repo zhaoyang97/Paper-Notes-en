@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10eb2b3bfb287be9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/) for clean math rendering, diagrams, and cross-venue search.
+
 # TS²: Sparsemax+ for Training and Softmax for Testing for Accurate and Diverse LLM Fine-tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CylRqa82Rk](https://openreview.net/forum?id=CylRqa82Rk)  
 **Code**: https://github.com/xzy-bit/TS-2-ICLR-2026  
 **Area**: Alignment RLHF / LLM Fine-tuning  
-**Keywords**: Supervised Fine-Tuning, Output Diversity, Sparsemax, Fenchel-Young Loss, Alignment Tax
+**Keywords**: Supervised Fine-Tuning, Output Diversity, Sparsemax, Fenchel-Young Loss, Alignment Tax  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/](https://en.papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/)  
 
 ## TL;DR
 Addressing the issue where Cross-Entropy (CE) supervised fine-tuning collapses probability distributions into one-hot vectors and crushes output diversity, this paper proposes TS²: employing a Sparsemax+ loss with tail suppression (sparse support + explicit tail pruning) during training while reverting to softmax decoding during inference. This approach enhances accuracy and diversity for Llama-3.1-8B / Qwen-2.5-7B across chat, code, and open-ended generation without altering model architecture.

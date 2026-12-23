@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be7b4dde5fb30e5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/) for clean math rendering, diagrams, and cross-venue search.
+
 # milliFlow: Scene Flow Estimation on mmWave Radar Point Cloud for Human Motion Sensing
 
 **Conference**: ECCV2024  
 **arXiv**: [2306.17010](https://arxiv.org/abs/2306.17010)  
 **Code**: [https://github.com/Toytiny/milliFlow](https://github.com/Toytiny/milliFlow)  
 **Area**: Human Understanding  
-**Keywords**: mmWave Radar, Scene Flow, Human Motion Sensing, Point Cloud, Auto-labeling
+**Keywords**: mmWave Radar, Scene Flow, Human Motion Sensing, Point Cloud, Auto-labeling  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/](https://en.papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/)  
 
 ## TL;DR
 This work proposes milliFlow, the first scene flow estimation method for mmWave radar point clouds. By leveraging multi-scale feature extraction, global aggregation, GRU temporal propagation, and constrained regression, it reduces EPE3D from the sub-optimal 0.107m to 0.046m (centimeter-level accuracy) on a self-collected dataset. It also demonstrates the enhancement effects of scene flow features on downstream tasks, including human activity recognition (+7.9%), human body parsing (+3.6%), and human tracking.

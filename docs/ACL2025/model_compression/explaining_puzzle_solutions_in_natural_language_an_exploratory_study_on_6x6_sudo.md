@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b5bdc3157606509
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/explaining_puzzle_solutions_in_natural_language_an_exploratory_study_on_6x6_sudo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/explaining_puzzle_solutions_in_natural_language_an_exploratory_study_on_6x6_sudo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining Puzzle Solutions in Natural Language: An Exploratory Study on 6×6 Sudoku
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 2b5bdc3157606509
 **Code**: Pending  
 **Area**: Model Compression  
 **Keywords**: LLM reasoning, Sudoku, explanation generation, human-AI collaboration, puzzle solving  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/explaining_puzzle_solutions_in_natural_language_an_exploratory_study_on_6x6_sudo/](https://en.papernotes.org/ACL2025/model_compression/explaining_puzzle_solutions_in_natural_language_an_exploratory_study_on_6x6_sudo/)  
 
 ## TL;DR
 

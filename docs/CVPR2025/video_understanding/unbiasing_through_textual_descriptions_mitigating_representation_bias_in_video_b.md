@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce637f40f2c4d084
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/unbiasing_through_textual_descriptions_mitigating_representation_bias_in_video_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/unbiasing_through_textual_descriptions_mitigating_representation_bias_in_video_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unbiasing through Textual Descriptions: Mitigating Representation Bias in Video Benchmarks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18637](https://arxiv.org/abs/2503.18637)  
 **Code**: [https://utd-project.github.io/](https://utd-project.github.io/) (Project Page)  
 **Area**: Video Understanding  
-**Keywords**: Video benchmark unbiasing, representation bias, textual descriptions, VLM/LLM, dataset analysis
+**Keywords**: Video benchmark unbiasing, representation bias, textual descriptions, VLM/LLM, dataset analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/unbiasing_through_textual_descriptions_mitigating_representation_bias_in_video_b/](https://en.papernotes.org/CVPR2025/video_understanding/unbiasing_through_textual_descriptions_mitigating_representation_bias_in_video_b/)  
 
 ## TL;DR
 

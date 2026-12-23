@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 62da2fe4f7a05124
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/group_graph_policy_optimization_for_long_horizon_agentic_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/group_graph_policy_optimization_for_long_horizon_agentic_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group-Graph Policy Optimization for Long-Horizon Agentic Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 62da2fe4f7a05124
 **Code**: [https://github.com/Nala-YN/G2PO](https://github.com/Nala-YN/G2PO)  
 **Area**: LLM Agent  
 **Keywords**: reinforcement learning, LLM agent, credit assignment, state transition graph, temporal difference error  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/group_graph_policy_optimization_for_long_horizon_agentic_reinforcement_learning/](https://en.papernotes.org/NeurIPS2026/llm_agent/group_graph_policy_optimization_for_long_horizon_agentic_reinforcement_learning/)  
 
 ## TL;DR
 To tackle severe reward sparsity, high-variance state valuation, and myopic credit assignment in long-horizon agentic RL, G2PO transforms multi-trajectory rollouts into a global state-transition graph, employing group-aggregation state-value estimation and edge-centric advantage estimation to achieve up to 22.2% higher success rates over GRPO on ALFWorld and WebShop with virtually zero computational overhead.

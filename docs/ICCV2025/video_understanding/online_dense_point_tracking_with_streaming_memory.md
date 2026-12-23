@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f658202f76140c5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/online_dense_point_tracking_with_streaming_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/online_dense_point_tracking_with_streaming_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Dense Point Tracking with Streaming Memory
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06471](https://arxiv.org/abs/2503.06471)  
 **Code**: [Project Page](https://dqiaole.github.io/SPOT/)  
 **Area**: Video Understanding
-**Keywords**: Dense point tracking, streaming memory, optical flow, online processing, visibility estimation
+**Keywords**: Dense point tracking, streaming memory, optical flow, online processing, visibility estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/online_dense_point_tracking_with_streaming_memory/](https://en.papernotes.org/ICCV2025/video_understanding/online_dense_point_tracking_with_streaming_memory/)  
 
 ## TL;DR
 

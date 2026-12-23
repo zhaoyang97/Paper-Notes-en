@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0b0b1ac9e053a0c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/implicit_reasoning_in_transformers_is_reasoning_through_shortcuts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/implicit_reasoning_in_transformers_is_reasoning_through_shortcuts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Reasoning in Transformers is Reasoning through Shortcuts
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2503.07604](https://arxiv.org/abs/2503.07604)  
 **Code**: [GitHub](https://github.com/TianheL/LM-Implicit-Reasoning)  
 **Area**: Others  
-**Keywords**: Implicit Reasoning, Transformer, Shortcut Learning, Multi-step Mathematical Reasoning, Generalization Capability
+**Keywords**: Implicit Reasoning, Transformer, Shortcut Learning, Multi-step Mathematical Reasoning, Generalization Capability  
+**Web**: [https://en.papernotes.org/ACL2025/others/implicit_reasoning_in_transformers_is_reasoning_through_shortcuts/](https://en.papernotes.org/ACL2025/others/implicit_reasoning_in_transformers_is_reasoning_through_shortcuts/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd71cf0d6f18de9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decisive: Guiding User Decisions with Optimal Preference Elicitation from Unstructured Documents
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18122](https://arxiv.org/abs/2604.18122)  
 **Code**: None  
 **Area**: Recommender Systems  
-**Keywords**: Decision Support, Preference Elicitation, Bayesian Inference, Document Anchoring, Interactive Systems
+**Keywords**: Decision Support, Preference Elicitation, Bayesian Inference, Document Anchoring, Interactive Systems  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc/](https://en.papernotes.org/ACL2026/recommender/decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc/)  
 
 ## TL;DR
 

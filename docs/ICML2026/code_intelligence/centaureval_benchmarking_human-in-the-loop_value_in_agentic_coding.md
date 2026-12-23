@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d7f23a95c4b4c1fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/centaureval_benchmarking_human-in-the-loop_value_in_agentic_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/centaureval_benchmarking_human-in-the-loop_value_in_agentic_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # CentaurEval: Benchmarking Human-in-the-Loop Value in Agentic Coding
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d7f23a95c4b4c1fa
 **Code**: Yes (Open-source evaluation toolkit + 450 task dataset)  
 **Area**: Code Intelligence  
 **Keywords**: Human-AI collaboration evaluation, Code agents, Benchmark, Collaborative programming, High-order reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/centaureval_benchmarking_human-in-the-loop_value_in_agentic_coding/](https://en.papernotes.org/ICML2026/code_intelligence/centaureval_benchmarking_human-in-the-loop_value_in_agentic_coding/)  
 
 ## TL;DR
 

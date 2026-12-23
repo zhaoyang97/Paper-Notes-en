@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 692174d2a3c0b809
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReTrace: Reinforcement Learning-Guided Reconstruction Attacks on Machine Unlearning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wKi4Jeqqrb](https://openreview.net/forum?id=wKi4Jeqqrb)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Reconstruction Attack, Reinforcement Learning, Unlearning Trace, Privacy Leakage
+**Keywords**: Machine Unlearning, Reconstruction Attack, Reinforcement Learning, Unlearning Trace, Privacy Leakage  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/](https://en.papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/)  
 
 ## TL;DR
 The authors model the recovery of "unlearned data" as a reinforcement learning (RL) problem. By treating the residual differences (traces) between the pre-unlearning and post-unlearning models as reward signals, they guide a generator to search for high-reward regions in the input space. This approach successfully reconstructs samples and class distributions on large-scale models like ResNet and DistilBERT, achieving an instance-level recovery success rate of up to 73.1%.

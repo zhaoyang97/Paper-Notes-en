@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: e2ec658a34e26306
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # AmbientFM: A Foundation Model for Ambient Sensing
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: e2ec658a34e26306
 **Paper**: [https://arxiv.org/abs/2602.11200](https://arxiv.org/abs/2602.11200)  
 **Code**: [https://ai-sensing.github.io/ambient-fm/index.html](https://ai-sensing.github.io/ambient-fm/index.html)  
 **Area**: Self-Supervised Learning  
-**Keywords**: WiFi Sensing, Channel State Information (CSI), Foundation Models, Self-Supervised Learning, Ambient Intelligence
+**Keywords**: WiFi Sensing, Channel State Information (CSI), Foundation Models, Self-Supervised Learning, Ambient Intelligence  
+**Web**: [https://en.papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/](https://en.papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/)  
 
 ## TL;DR
 AmbientFM pre-trains a unified foundation backbone on 9.2 million unlabeled in-the-wild WiFi CSI samples collected over 439 days from 20 commercial IoT device types, combining adaptive frequency aggregation, wireless-tailored contrastive learning, masked reconstruction, and physics-informed autocorrelation prediction to transfer to 9 downstream sensing tasks with >0.90 AUROC under lightweight adaptation.

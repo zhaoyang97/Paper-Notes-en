@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 237276563545444f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoltzNCE: Learning Likelihoods for Boltzmann Generation with Stochastic Interpolants
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.00846](https://arxiv.org/abs/2507.00846)  
 **Code**: Available  
 **Area**: Generative Models / Molecular Simulation
-**Keywords**: Boltzmann distribution, noise contrastive estimation, stochastic interpolants, molecular conformation, free energy
+**Keywords**: Boltzmann distribution, noise contrastive estimation, stochastic interpolants, molecular conformation, free energy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/](https://en.papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/)  
 
 ## TL;DR
 BoltzNCE trains an Energy-Based Model (EBM) via a hybrid Score Matching + InfoNCE objective to approximate the likelihood of a Boltzmann Generator, eliminating expensive Jacobian trace computations. On alanine dipeptide conformation generation, it achieves a 100× inference speedup with a free energy error of only 0.02 $k_BT$.

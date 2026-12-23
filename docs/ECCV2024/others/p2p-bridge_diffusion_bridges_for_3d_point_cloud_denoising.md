@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f250006bf4022b0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # P2P-Bridge: Diffusion Bridges for 3D Point Cloud Denoising
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: f250006bf4022b0d
 **Code**: [Project Page](https://p2p-bridge.github.io)  
 **Area**: Others  
 **Keywords**: Point Cloud Denoising, Schrödinger Bridge, Diffusion Models, Optimal Transport, DINOv2  
+**Web**: [https://en.papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/](https://en.papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)  
 
 ## TL;DR
 

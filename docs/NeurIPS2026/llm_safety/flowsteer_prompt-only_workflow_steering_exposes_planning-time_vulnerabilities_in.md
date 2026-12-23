@@ -12,12 +12,16 @@ tags:
   - social influence
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.11514](https://arxiv.org/abs/2605.11514)  
 **Area**: Safety  
-**Keywords**: multi-agent systems, planning-time safety, workflow steering, prompt injection, social influence diagnosis
+**Keywords**: multi-agent systems, planning-time safety, workflow steering, prompt injection, social influence diagnosis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/](https://en.papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/)  
 
 ## TL;DR
 Revealing planning-time vulnerabilities in LLM planner-executor architectures, FlowSteer manipulates task decomposition and routing topologies via ordinary user prompts without touching internal system components, boosting malicious success by up to 55%, and introduces the input-boundary defense FlowGuard.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 817a8b2f93158b72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/polychromic_objectives_for_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/polychromic_objectives_for_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polychromic Objectives for Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zzTQISAGUp](https://openreview.net/forum?id=zzTQISAGUp)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / RLFT / Exploration  
-**Keywords**: RL Fine-tuning, Entropy Collapse, Diversity Exploration, Set RL, Vine Sampling, PPO
+**Keywords**: RL Fine-tuning, Entropy Collapse, Diversity Exploration, Set RL, Vine Sampling, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/polychromic_objectives_for_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/polychromic_objectives_for_reinforcement_learning/)  
 
 ## TL;DR
 To address the problem where Reinforcement Learning Fine-tuning (RLFT) tends to collapse the policy into a few high-reward behaviors and discard the diversity of the pre-trained model, this paper proposes "polychromic objectives." This method couples reward with diversity, assigning high scores only to sets of trajectories that are both "successful and diverse." By integrating vine sampling and set-shared advantages into PPO (Polychromic PPO), the method achieves higher success rates, greater pass@k coverage, and stronger perturbation robustness across BabyAI, Minigrid, and Algorithmic Creativity tasks.

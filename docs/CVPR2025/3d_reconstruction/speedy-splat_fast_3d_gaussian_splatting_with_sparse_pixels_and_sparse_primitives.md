@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c2f81a730b7c3e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/speedy-splat_fast_3d_gaussian_splatting_with_sparse_pixels_and_sparse_primitives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/speedy-splat_fast_3d_gaussian_splatting_with_sparse_pixels_and_sparse_primitives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speedy-Splat: Fast 3D Gaussian Splatting with Sparse Pixels and Sparse Primitives
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00578](https://arxiv.org/abs/2412.00578)  
 **Code**: [Project Page](https://speedysplat.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Rendering Acceleration, Pruning, Exact Tile Intersection, Real-time Rendering
+**Keywords**: 3D Gaussian Splatting, Rendering Acceleration, Pruning, Exact Tile Intersection, Real-time Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/speedy-splat_fast_3d_gaussian_splatting_with_sparse_pixels_and_sparse_primitives/](https://en.papernotes.org/CVPR2025/3d_reconstruction/speedy-splat_fast_3d_gaussian_splatting_with_sparse_pixels_and_sparse_primitives/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba642a54db466c33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # 7DGS: Unified Spatial-Temporal-Angular Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07946](https://arxiv.org/abs/2503.07946)  
 **Code**: [https://gaozhongpai.github.io/7dgs/](https://gaozhongpai.github.io/7dgs/) (project page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Dynamic Scene Rendering, View-Dependent Effects, Real-Time Rendering, Novel View Synthesis
+**Keywords**: Gaussian Splatting, Dynamic Scene Rendering, View-Dependent Effects, Real-Time Rendering, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/](https://en.papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/)  
 
 ## TL;DR
 This work extends 3DGS to seven dimensions (spatial 3D + temporal 1D + directional 3D). A conditional slicing mechanism projects 7D Gaussians into 3D Gaussians compatible with the standard 3DGS pipeline, achieving up to 7.36 dB PSNR improvement on dynamic scenes with view-dependent effects while maintaining 401 FPS real-time rendering.

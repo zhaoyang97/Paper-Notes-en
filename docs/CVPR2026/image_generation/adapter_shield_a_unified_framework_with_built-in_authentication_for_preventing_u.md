@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9904f717cb6e5c20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapter Shield: A Unified Framework with Built-in Authentication for Preventing Unauthorized Zero-Shot Image-to-Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Adapter_Shield_A_Unified_Framework_with_Built-in_Authentication_for_Preventing_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Copyright Protection  
-**Keywords**: Zero-shot Image Generation, Adversarial Perturbation, Identity Protection, Style Anti-plagiarism, Authenticatable Encryption
+**Keywords**: Zero-shot Image Generation, Adversarial Perturbation, Identity Protection, Style Anti-plagiarism, Authenticatable Encryption  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/](https://en.papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/)  
 
 ## TL;DR
 Aiming at zero-shot image-to-image generation methods like IP-Adapter and InstantID that "clone faces or styles with a single image," this paper proposes Adapter Shield. It utilizes a pair of trainable "encryptor/decryptor" modules to map image encoder embeddings into garbled code based on a password. Multi-objective adversarial perturbations are then used to "anchor" the original image to these garbled embeddings. This causes unauthorized users to generate distorted results, while authorized users with the correct password can decrypt the embeddings for normal use—marking the first unified framework in this field to combine "protection" and "authentication."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd2c5907ef798ba6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/hallugen_synthesizing_realistic_and_controllable_hallucinations_for_evaluating_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/hallugen_synthesizing_realistic_and_controllable_hallucinations_for_evaluating_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # HalluGen: Synthesizing Realistic and Controllable Hallucinations for Evaluating Image Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.html)  
 **Code**: https://github.com/edshkim98/HalluGen (Available)  
 **Area**: Hallucination Evaluation / Diffusion Models / Image Restoration  
-**Keywords**: Hallucination Synthesis, Diffusion Posterior Sampling, Controllable Hallucinations, Medical Image Restoration, Hallucination Evaluation Benchmark
+**Keywords**: Hallucination Synthesis, Diffusion Posterior Sampling, Controllable Hallucinations, Medical Image Restoration, Hallucination Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/hallugen_synthesizing_realistic_and_controllable_hallucinations_for_evaluating_i/](https://en.papernotes.org/CVPR2026/hallucination/hallugen_synthesizing_realistic_and_controllable_hallucinations_for_evaluating_i/)  
 
 ## TL;DR
 HalluGen utilizes diffusion posterior sampling combined with masked gradient guidance to **proactively inject** "controllable type, location, and severity" realistic hallucinations into image restoration results. This enables the creation of the first hallucination dataset with ground-truth labels (4350 brain MRIs), establishment of a benchmark, proposal of the hallucination-sensitive SHAFE metric, and training of a no-reference detector that generalizes to real restoration failures.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 63f2ef999efb8fd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/grammamt_improving_machine_translation_with_grammar-informed_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/grammamt_improving_machine_translation_with_grammar-informed_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GrammaMT: Improving Machine Translation with Grammar-Informed In-Context Learning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 63f2ef999efb8fd3
 **Code**: None  
 **Area**: Multilingual Translation  
 **Keywords**: Machine Translation, Grammatical Information, In-Context Learning, Low-Resource Languages, Interlinear Glossed Text  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/grammamt_improving_machine_translation_with_grammar-informed_in-context_learning/](https://en.papernotes.org/ACL2025/multilingual_mt/grammamt_improving_machine_translation_with_grammar-informed_in-context_learning/)  
 
 ## TL;DR
 

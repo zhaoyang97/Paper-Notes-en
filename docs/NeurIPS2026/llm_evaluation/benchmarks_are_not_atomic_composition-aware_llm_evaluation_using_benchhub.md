@@ -12,13 +12,17 @@ tags:
   - "Leaderboard Analysis"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarks Are Not Atomic: Composition-Aware LLM Evaluation using BenchHub
 
 **Conference**: NeurIPS 2026 Datasets and Benchmarks Track  
 **arXiv**: [2506.00482](https://arxiv.org/abs/2506.00482)  
 **Code**: [https://github.com/rladmstn1714/BenchHub](https://github.com/rladmstn1714/BenchHub)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Evaluation, Benchmark Composition, Instance-level Annotation, Controllable Evaluation, Leaderboard Analysis
+**Keywords**: LLM Evaluation, Benchmark Composition, Instance-level Annotation, Controllable Evaluation, Leaderboard Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/)  
 
 ## TL;DR
 Introduces BenchHub, a composition-aware framework that treats LLM benchmarks as distributions over multi-dimensional instance-level attributes across 54 datasets (839K questions in 10 languages), showing that aggregate scores mask critical category variations and ranking shifts.

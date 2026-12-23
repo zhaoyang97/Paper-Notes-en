@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9b842daa36ad5929
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chart-based Reasoning: Transferring Capabilities from LLMs to VLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2403.12596](https://arxiv.org/abs/2403.12596)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Chart QA, VLM reasoning, knowledge distillation, ChartQA, reasoning enhancement
+**Keywords**: Chart QA, VLM reasoning, knowledge distillation, ChartQA, reasoning enhancement  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/](https://en.papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/)  
 
 ## TL;DR
 This paper proposes a method to transfer the reasoning capabilities of LLMs to VLMs. Through improved chart representation pre-training, construction of large-scale synthetic reasoning datasets, and multi-task fine-tuning, the 5B-parameter PaLI-3 model outperforms models 10 times its size on ChartQA.

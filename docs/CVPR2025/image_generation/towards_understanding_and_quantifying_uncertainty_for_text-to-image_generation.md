@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c634901e4d9e091e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/towards_understanding_and_quantifying_uncertainty_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/towards_understanding_and_quantifying_uncertainty_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding and Quantifying Uncertainty for Text-to-Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03178](https://arxiv.org/abs/2412.03178)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Uncertainty Quantification, Text-to-Image, Semantic Uncertainty, LVLM, Bias Detection
+**Keywords**: Uncertainty Quantification, Text-to-Image, Semantic Uncertainty, LVLM, Bias Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/towards_understanding_and_quantifying_uncertainty_for_text-to-image_generation/](https://en.papernotes.org/CVPR2025/image_generation/towards_understanding_and_quantifying_uncertainty_for_text-to-image_generation/)  
 
 ## TL;DR
 

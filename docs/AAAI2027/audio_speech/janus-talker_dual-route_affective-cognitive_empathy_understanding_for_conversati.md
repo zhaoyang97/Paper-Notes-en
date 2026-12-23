@@ -13,12 +13,16 @@ tags:
 content_hash: 664d806795c31adc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/audio_speech/janus-talker_dual-route_affective-cognitive_empathy_understanding_for_conversati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/audio_speech/janus-talker_dual-route_affective-cognitive_empathy_understanding_for_conversati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.09697](https://arxiv.org/abs/2612.09697)  
 **Area**: Audio & Speech  
 **Keywords**: conversational speech synthesis, affective empathy, cognitive empathy, group relative policy optimization  
+**Web**: [https://en.papernotes.org/AAAI2027/audio_speech/janus-talker_dual-route_affective-cognitive_empathy_understanding_for_conversati/](https://en.papernotes.org/AAAI2027/audio_speech/janus-talker_dual-route_affective-cognitive_empathy_understanding_for_conversati/)  
 
 ## TL;DR
 

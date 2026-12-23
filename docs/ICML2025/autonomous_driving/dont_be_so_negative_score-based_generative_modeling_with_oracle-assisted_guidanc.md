@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f66beedd445cca75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't be so Negative! Score-based Generative Modeling with Oracle-assisted Guidance
 
 **Conference**: ICML 2025  
 **arXiv**: [2307.16463](https://arxiv.org/abs/2307.16463)  
 **Code**: [GitHub](https://github.com/plai-group/gen-neg)  
 **Area**: Autonomous Driving  
-**Keywords**: diffusion model, classifier guidance, constrained generation, oracle, collision avoidance, negative examples
+**Keywords**: diffusion model, classifier guidance, constrained generation, oracle, collision avoidance, negative examples  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/](https://en.papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/)  
 
 ## TL;DR
 

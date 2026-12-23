@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5ea5d6da98c6750c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/expectation_confirmation_preference_optimization_for_multi-turn_conversational_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/expectation_confirmation_preference_optimization_for_multi-turn_conversational_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expectation Confirmation Preference Optimization for Multi-Turn Conversational Recommendation Agent
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.14302](https://arxiv.org/abs/2506.14302)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: conversational recommendation, multi-turn preference optimization, expectation confirmation theory, user simulator, DPO, LLM agent
+**Keywords**: conversational recommendation, multi-turn preference optimization, expectation confirmation theory, user simulator, DPO, LLM agent  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/expectation_confirmation_preference_optimization_for_multi-turn_conversational_r/](https://en.papernotes.org/ACL2025/llm_alignment/expectation_confirmation_preference_optimization_for_multi-turn_conversational_r/)  
 
 ## TL;DR
 

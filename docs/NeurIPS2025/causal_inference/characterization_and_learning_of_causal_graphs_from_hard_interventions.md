@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 180114b1e2dfe3fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/characterization_and_learning_of_causal_graphs_from_hard_interventions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/characterization_and_learning_of_causal_graphs_from_hard_interventions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterization and Learning of Causal Graphs from Hard Interventions
 
 **Conference**: NeurIPS 2025  
@@ -23,7 +26,8 @@ content_hash: 180114b1e2dfe3fa
 **Author**: Zihan Zhou, Muhammad Qasim Elahi, Murat Kocaoglu (Johns Hopkins / Purdue)  
 **Code**: To be confirmed  
 **Area**: Audio and Speech  
-**Keywords**: hard intervention, causal discovery, Markov equivalence class, twin augmented MAG, do-calculus, latent variables
+**Keywords**: hard intervention, causal discovery, Markov equivalence class, twin augmented MAG, do-calculus, latent variables  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/characterization_and_learning_of_causal_graphs_from_hard_interventions/](https://en.papernotes.org/NeurIPS2025/causal_inference/characterization_and_learning_of_causal_graphs_from_hard_interventions/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8f668b845523061c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedMuon: Federated Learning with Bias-corrected LMO-based Optimization
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 8f668b845523061c
 **Code**: TBD  
 **Area**: optimization  
 **Keywords**: Federated Learning, Muon, LMO, Bias correction, Newton-Schulz, SCAFFOLD, Convergence analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/](https://en.papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/)  
 
 ## TL;DR
 This paper points out that directly using Muon (an optimizer based on the Linear Minimization Oracle, LMO) as a local optimizer for FedAvg fails to converge because LMO is a biased operator. It proposes FedMuon, which utilizes SCAFFOLD-like control variables for bias correction, and provides the first proof that it converges for any number of Newton-Schulz iterations, with faster convergence as iterations increase.

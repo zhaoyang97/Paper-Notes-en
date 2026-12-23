@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35e450a6bc11d6e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Superficial Safety Alignment Hypothesis
 
 **Conference**: ICLR 2026  
 **arXiv**: [2410.10862](https://arxiv.org/abs/2410.10862)  
 **Code**: [https://ssa-h.github.io/](https://ssa-h.github.io/)  
 **Area**: AI Safety / LLM Alignment  
-**Keywords**: Safety alignment, safety vulnerability, neuron-level analysis, alignment tax, model pruning
+**Keywords**: Safety alignment, safety vulnerability, neuron-level analysis, alignment tax, model pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/](https://en.papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/)  
 
 ## TL;DR
 Proposes the "Superficial Safety Alignment Hypothesis" (SSAH): safety alignment essentially teaches the model to perform an implicit binary classification task (execute vs. refuse). Only ~1.3% of neurons are required to establish safety guardrails; freezing these safety-critical units maintains safety during fine-tuning, and utilizing redundant units as an "alignment budget" can eliminate the alignment tax.

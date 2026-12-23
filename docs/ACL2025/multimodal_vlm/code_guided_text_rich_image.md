@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 46b8566336fb9f18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Text-Rich Image Understanding via Code-Guided Synthetic Multimodal Data Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 46b8566336fb9f18
 **Code**: [https://yueyang1996.github.io/cosyn](https://yueyang1996.github.io/cosyn)  
 **Area**: Multimodal VLM  
 **Keywords**: Synthetic Data, Code Guidance, Text-Rich Images, VLM Instruction Tuning, Chart & Document Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/](https://en.papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/)  
 
 ## TL;DR
 The CoSyn framework is proposed to automatically create 400K text-rich images (charts, documents, diagrams, etc.) and 2.7M instruction-tuning data using the code generation capabilities of text-only LLMs. The trained 7B VLM achieves state-of-the-art (SOTA) performance across 7 benchmarks, outperforming GPT-4V and Gemini 1.5 Flash.

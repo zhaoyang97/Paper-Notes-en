@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 52f954fca1de4d62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.22675](https://arxiv.org/abs/2602.22675)  
 **Code**: [https://github.com/WoooooGen/SMTL](https://github.com/WoooooGen/SMTL)  
 **Area**: LLM Agent  
-**Keywords**: Deep Research Agents, Search Efficiency, Parallel Agentic Workflow, Subgraph Data Synthesis, Reinforcement Learning
+**Keywords**: Deep Research Agents, Search Efficiency, Parallel Agentic Workflow, Subgraph Data Synthesis, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/](https://en.papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/)  
 
 ## TL;DR
 SMTL addresses the inference latency and generalization bottlenecks of deep research agents by replacing linear sequential reasoning with parallel evidence acquisition and plan-centric context resets, combined with unified subgraph data synthesis and RLOO training to set new SOTA results with 70.7% fewer steps on BrowseComp.

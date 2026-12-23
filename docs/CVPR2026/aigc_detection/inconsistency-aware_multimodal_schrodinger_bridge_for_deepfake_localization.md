@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88478a079e79d1ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/aigc_detection/inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/aigc_detection/inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inconsistency-aware Multimodal Schrodinger Bridge for Deepfake Localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Inconsistency-aware_Multimodal_Schrodinger_Bridge_for_Deepfake_Localization_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: AIGC Detection / Deepfake Forensics  
-**Keywords**: Deepfake Localization, Schrödinger Bridge, Audio-Visual Forensics, Cross-modal Consistency, Optimal Transport
+**Keywords**: Deepfake Localization, Schrödinger Bridge, Audio-Visual Forensics, Cross-modal Consistency, Optimal Transport  
+**Web**: [https://en.papernotes.org/CVPR2026/aigc_detection/inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/](https://en.papernotes.org/CVPR2026/aigc_detection/inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/)  
 
 ## TL;DR
 IaMSB reformulates "temporal interval localization" of audio-visual deepfakes as a Schrödinger Bridge (SB) generation problem—directly reading cross-modal consistency scores from the bridge's transmission cost and asymmetrically allocating computation steps to the more suspicious modality, resulting in a 3-10% gain over existing methods on strict IoU (AP@0.95).

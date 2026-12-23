@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 04d834f6eb2e9b6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/sequential_data_poisoning_in_llm_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/sequential_data_poisoning_in_llm_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Data Poisoning in LLM Post-Training
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 04d834f6eb2e9b6c
 **OpenReview**: [https://openreview.net/forum?id=ZbDn4z3C2B](https://openreview.net/forum?id=ZbDn4z3C2B)  
 **Code**: [https://github.com/jcksanderson/sequential-poisoning](https://github.com/jcksanderson/sequential-poisoning)  
 **Area**: LLM Safety  
-**Keywords**: Data Poisoning, Backdoor Attacks, LLM Post-Training, DPO, RLHF
+**Keywords**: Data Poisoning, Backdoor Attacks, LLM Post-Training, DPO, RLHF  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/sequential_data_poisoning_in_llm_post-training/](https://en.papernotes.org/ICLR2027/llm_safety/sequential_data_poisoning_in_llm_post-training/)  
 
 ## TL;DR
 This paper introduces a sequential data poisoning threat model for multi-stage LLM post-training, exposes the "single-attacker illusion" of per-stage safety audits, and demonstrates that cross-stage poisoning exhibits additive collaboration in SFT→DPO and complementary collaboration in SFT→PPO pipelines.

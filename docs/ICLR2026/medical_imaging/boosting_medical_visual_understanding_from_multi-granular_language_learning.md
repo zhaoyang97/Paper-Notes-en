@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f978295dea5a7dc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/boosting_medical_visual_understanding_from_multi-granular_language_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/boosting_medical_visual_understanding_from_multi-granular_language_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Medical Visual Understanding From Multi-Granular Language Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.15943](https://arxiv.org/abs/2511.15943)  
 **Code**: [https://github.com/HUANGLIZI/MGLL](https://github.com/HUANGLIZI/MGLL)  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: Medical Image Pre-training, Multi-label Contrastive Learning, Multi-granular Alignment, CLIP Improvement, Vision-Language Pre-training
+**Keywords**: Medical Image Pre-training, Multi-label Contrastive Learning, Multi-granular Alignment, CLIP Improvement, Vision-Language Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/boosting_medical_visual_understanding_from_multi-granular_language_learning/](https://en.papernotes.org/ICLR2026/medical_imaging/boosting_medical_visual_understanding_from_multi-granular_language_learning/)  
 
 ## TL;DR
 This paper proposes Multi-Granular Language Learning (MGLL), a plug-and-play contrastive learning framework. By jointly optimizing soft CLIP loss, point-wise loss, and smooth KL divergence, MGLL aligns medical images with multi-label, multi-granular textual descriptions. It consistently outperforms SOTA methods on fundus and X-ray datasets and can be embedded into multimodal large language models (MLLMs) as a vision encoder, improving diagnostic accuracy by up to 34.1%.

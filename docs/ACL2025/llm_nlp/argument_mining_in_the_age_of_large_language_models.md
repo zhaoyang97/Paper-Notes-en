@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 98b522eb43d91a21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/argument_mining_in_the_age_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/argument_mining_in_the_age_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Argument Mining in the Age of Large Language Models
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Argument Mining, Large Language Models, Argument Structure Identification, Stance Detection, Argument Quality Assessment
+**Keywords**: Argument Mining, Large Language Models, Argument Structure Identification, Stance Detection, Argument Quality Assessment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/argument_mining_in_the_age_of_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/argument_mining_in_the_age_of_large_language_models/)  
 
 ## TL;DR
 This paper systematically investigates the current status and challenges of Argument Mining (AM) tasks in the era of Large Language Models. Through comprehensive experiments, it evaluates the performance of LLMs on subtasks such as argument component identification, argument relation classification, and argument quality assessment, proposes targeted improvement strategies, and reveals the advantages and limitations of LLMs in structured argument understanding.

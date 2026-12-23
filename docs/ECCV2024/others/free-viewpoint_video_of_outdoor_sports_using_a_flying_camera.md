@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 6df681264a7579b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free-Viewpoint Video of Outdoor Sports Using a Flying Camera
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Free-viewpoint video, UAV, outdoor sports, 4D reconstruction, Neural Radiance Fields
+**Keywords**: Free-viewpoint video, UAV, outdoor sports, 4D reconstruction, Neural Radiance Fields  
+**Web**: [https://en.papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/](https://en.papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/)  
 
 ## TL;DR
 

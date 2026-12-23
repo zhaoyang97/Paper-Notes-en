@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7769694d2858b530
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DMN: A Compositional Framework for Jailbreaking Multimodal LLMs with Multi-Image Inputs
 
 **Conference**: ACL2026  
 **arXiv**: [2605.18915](https://arxiv.org/abs/2605.18915)  
 **Code**: Not reported in cache  
 **Area**: Multimodal VLM / AI Safety  
-**Keywords**: Multi-image inputs, MLLM safety, Jailbreak evaluation, Multimodal defense, Safety alignment
+**Keywords**: Multi-image inputs, MLLM safety, Jailbreak evaluation, Multimodal defense, Safety alignment  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/](https://en.papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/)  
 
 ## TL;DR
 This paper proposes DMN, a multi-image jailbreak evaluation framework that combines distributed instructions, multimodal evidence, and digit chain auxiliary tasks. It demonstrates that current MLLMs supporting multi-image inputs exhibit significant weaknesses in cross-image safety alignment and provides a multi-image-aware filter as a preliminary defense.

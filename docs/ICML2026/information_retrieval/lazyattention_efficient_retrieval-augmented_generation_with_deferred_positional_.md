@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: deea70e26e48af70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LazyAttention: Efficient Retrieval-Augmented Generation with Deferred Positional Encoding
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04302](https://arxiv.org/abs/2606.04302)  
 **Code**: https://github.com/illinoisdata/lazy-attention  
 **Area**: LLM Serving Efficiency / RAG / KV Cache  
-**Keywords**: KV cache reuse, RoPE decoupling, fused attention kernel, position-agnostic cache, vLLM
+**Keywords**: KV cache reuse, RoPE decoupling, fused attention kernel, position-agnostic cache, vLLM  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/](https://en.papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/)  
 
 ## TL;DR
 LazyAttention defers RoPE positional encoding from the KV cache write stage to on-the-fly execution within the attention kernel. This allows a single physical KV copy to be reused by any logical position. On skewed RAG workloads, it reduces TTFT by 1.37× and improves throughput by 1.40× compared to SOTA Block-Attention, with negligible loss in generation quality.

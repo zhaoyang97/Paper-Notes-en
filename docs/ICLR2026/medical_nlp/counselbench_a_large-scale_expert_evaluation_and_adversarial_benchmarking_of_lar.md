@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb600dba0e69768c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmarking of Large Language Models in Mental Health Question Answering
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8MBYRZHVWT](https://openreview.net/forum?id=8MBYRZHVWT)  
 **Code**: https://github.com/llm-eval-mental-health/CounselBench  
 **Area**: NLP Understanding / Medical QA / LLM Evaluation  
-**Keywords**: Mental Health QA, Expert Evaluation, Adversarial Benchmarking, LLM-as-Judge, Open-ended Generation
+**Keywords**: Mental Health QA, Expert Evaluation, Adversarial Benchmarking, LLM-as-Judge, Open-ended Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/](https://en.papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/)  
 
 ## TL;DR
 The authors collaborated with 100 licensed mental health professionals to construct CounselBench, a dual-component benchmark for **open-ended mental health QA**. It includes 2,000 expert evaluations with dimension-level scoring and span annotations (CounselBench-Eval), and 120 clinician-authored adversarial prompts designed to induce specific failure modes (CounselBench-Adv). The study reveals that LLMs currently exhibit "high scores alongside persistent safety hazards" in counseling scenarios and demonstrates that LLM-as-Judge is unreliable in this high-risk domain.

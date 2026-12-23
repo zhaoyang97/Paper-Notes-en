@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 260214030mc2mark
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion-free_multi-bit_watermarking_for_long_messages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion-free_multi-bit_watermarking_for_long_messages/) for clean math rendering, diagrams, and cross-venue search.
+
 # MC$^2$Mark: Distortion-Free Multi-Bit Watermarking for Long Messages
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260214030mc2mark
 **OpenReview**: [https://openreview.net/forum?id=tAD91Biw8h](https://openreview.net/forum?id=tAD91Biw8h)  
 **Paper**: [https://arxiv.org/abs/2602.14030](https://arxiv.org/abs/2602.14030)  
 **Area**: Safety  
-**Keywords**: LLM Watermarking, Multi-Bit Watermark, Distortion-Free, Long Message Provenance, Multi-Channel Reweighting
+**Keywords**: LLM Watermarking, Multi-Bit Watermark, Distortion-Free, Long Message Provenance, Multi-Channel Reweighting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion-free_multi-bit_watermarking_for_long_messages/](https://en.papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion-free_multi-bit_watermarking_for_long_messages/)  
 
 ## TL;DR
 MC$^2$Mark introduces multi-channel colored reweighting and multi-layer sequential scaling to achieve mathematically unbiased, distortion-free multi-bit text watermarking for payloads up to 256/512 bits, enabling robust, model-free message recovery that outperforms prior methods by nearly 30%.

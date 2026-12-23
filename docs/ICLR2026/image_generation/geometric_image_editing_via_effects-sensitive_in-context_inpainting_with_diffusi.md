@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 66cb103712d9e79a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Image Editing via Effects-Sensitive In-Context Inpainting with Diffusion Transformers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 66cb103712d9e79a
 **Code**: TBD  
 **Area**: Image Editing / Diffusion Models / Geometric Editing  
 **Keywords**: Geometric Image Editing, In-Context Inpainting, Diffusion Transformer, Lighting Effects, Attention Modulation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/](https://en.papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/)  
 
 ## TL;DR
 GeoEdit utilizes 3D reconstruction-driven geometric transformations + DiT-based in-context inpainting, coupled with a soft-biased Effects-Sensitive Attention specifically for lighting and shadows. This enables object translation, rotation, and scaling that are both geometrically precise and physically realistic.

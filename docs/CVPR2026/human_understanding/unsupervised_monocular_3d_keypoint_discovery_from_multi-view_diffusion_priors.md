@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9290f05c132db3e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Monocular 3D Keypoint Discovery from Multi-View Diffusion Priors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2507.12336](https://arxiv.org/abs/2507.12336)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Unsupervised Keypoints, Monocular 3D, Multi-view Diffusion Priors, Voxel Features, Self-supervised Reconstruction
+**Keywords**: Unsupervised Keypoints, Monocular 3D, Multi-view Diffusion Priors, Voxel Features, Self-supervised Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/](https://en.papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/)  
 
 ## TL;DR
 KeyDiff3D treats pre-trained multi-view diffusion models as "sources of geometric priors"—using them both to generate multi-view images from a single image for self-supervision and to extract implicit 3D geometric cues from intermediate features to be lifted into explicit voxels. Consequently, it predicts accurate and generalizable 3D keypoints from a single image without any 3D annotations, camera parameters, or multi-view acquisition (achieving 119mm MPJPE on Human3.6M single-view, surpassing all single-view unsupervised baselines and matching some multi-view methods).

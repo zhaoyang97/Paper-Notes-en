@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 14247b27f4f016c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Did It Go Wrong? Attributing Undesirable LLM Behaviors via Representation Gradient Tracing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MN1qlAVJLV](https://openreview.net/forum?id=MN1qlAVJLV)  
 **Code**: https://github.com/plumprc/RepT  
 **Area**: AI Safety / Data Attribution / Interpretability  
-**Keywords**: Data Attribution, Representation Gradient, Influence Functions, Harmful Fine-tuning, Backdoor Detection, Knowledge Pollution
+**Keywords**: Data Attribution, Representation Gradient, Influence Functions, Harmful Fine-tuning, Backdoor Detection, Knowledge Pollution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/](https://en.papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/)  
 
 ## TL;DR
 When a fine-tuned LLM generates harmful or incorrect responses, this paper proposes RepT (Representation Gradient Tracing). Instead of using expensive and noisy parameter gradients, it utilizes "representation gradients" in the model's **representation (activation) space**. This approach precisely traces bad behaviors back to culprit samples or even specific tokens in the training set, achieving nearly 100% auPRC across harmful fine-tuning, backdoor poisoning, and knowledge pollution tasks, while reducing memory and time overhead by one to two orders of magnitude compared to influence-function-based methods.

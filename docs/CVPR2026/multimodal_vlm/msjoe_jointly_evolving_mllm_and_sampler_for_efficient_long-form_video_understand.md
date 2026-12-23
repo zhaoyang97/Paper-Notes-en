@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e840de65b4c0cd16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSJoE: Jointly Evolving MLLM and Sampler for Efficient Long-Form Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22932](https://arxiv.org/abs/2602.22932)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Long-form Video Understanding, Keyframe Sampling, Reinforcement Learning, GRPO, Joint Optimization
+**Keywords**: Long-form Video Understanding, Keyframe Sampling, Reinforcement Learning, GRPO, Joint Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/](https://en.papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/)  
 
 ## TL;DR
 The MSJoE framework is proposed to jointly evolve an MLLM and a lightweight keyframe sampler via reinforcement learning. The MLLM generates visual queries to guide frame retrieval, and a 1D U-Net sampler learns to select frames from a CLIP similarity matrix. End-to-end joint optimization achieves an +8% accuracy improvement in long-form video QA.

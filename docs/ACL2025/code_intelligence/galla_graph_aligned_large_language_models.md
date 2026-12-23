@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c410bd26746daf3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/galla_graph_aligned_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/galla_graph_aligned_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GALLa: Graph Aligned Large Language Models for Improved Source Code Understanding
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.04183](https://arxiv.org/abs/2409.04183)  
 **Code**: [https://github.com/codefuse-ai/GALLa](https://github.com/codefuse-ai/GALLa)  
 **Area**: Code Intelligence  
-**Keywords**: code understanding, graph alignment, GNN, AST/DFG, model-agnostic
+**Keywords**: code understanding, graph alignment, GNN, AST/DFG, model-agnostic  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/galla_graph_aligned_large_language_models/](https://en.papernotes.org/ACL2025/code_intelligence/galla_graph_aligned_large_language_models/)  
 
 ## TL;DR
 This paper proposes GALLa, which encodes the AST/DFG structural graph of code using a GNN and aligns it to the LLM embedding space via a cross-modal adapter. It injects code structural information as an auxiliary task during fine-tuning, and discards the GNN and adapter during inference to achieve zero extra overhead, yielding consistent improvements across 5 code tasks and 7 baseline LLMs (ranging from 350M to 14B parameters).

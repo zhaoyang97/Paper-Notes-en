@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a94827d51d6cb1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wait, that's not an option: LLMs Robustness with Incorrect Multiple-Choice Options
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.00113](https://arxiv.org/abs/2409.00113)  
 **Code**: [GitHub](https://github.com/GracjanGoral/When-All-Options-Are-Wrong)  
 **Area**: LLM/NLP  
-**Keywords**: reflective judgment, LLM alignment, multiple-choice, instruction following, critical reasoning
+**Keywords**: reflective judgment, LLM alignment, multiple-choice, instruction following, critical reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/](https://en.papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/)  
 
 ## TL;DR
 Proposes the concept of "Reflective Judgment" to measure the ability of LLMs to reject choosing when all multiple-choice options are incorrect. It reveals that aligned models (such as GPT-4o) tend to blindly follow instructions to select incorrect options, whereas base models often perform better, and this ability emerges as model scale increases.

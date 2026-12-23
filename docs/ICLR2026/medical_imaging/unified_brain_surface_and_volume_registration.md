@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04a5c143521f22d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Brain Surface and Volume Registration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7FvUJu63zq](https://openreview.net/forum?id=7FvUJu63zq)  
 **Code**: https://github.com/mabulnaga/neuralign  
 **Area**: Medical Image  
-**Keywords**: Brain MRI registration, cortical surface registration, spherical registration, differentiable deformation, consistency loss
+**Keywords**: Brain MRI registration, cortical surface registration, spherical registration, differentiable deformation, consistency loss  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/](https://en.papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/)  
 
 ## TL;DR
 NeurAlign trains a "volume registration network" and a "spherical registration network" simultaneously within a shared framework, coupled via a cortical consistency loss. This allows the cortical (surface) and subcortical (volume) structures of brain MRI to be aligned consistently in a single forward pass. At inference, it requires only a single MRI without the need for meshes or segmentations. Registration accuracy leads significantly (up to +7 cortical Dice points), and speed is orders of magnitude faster than the standard CVS method.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c012466b0339c2c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bitnet.cpp: Efficient Edge Inference for Ternary LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11880](https://arxiv.org/abs/2502.11880)  
 **Code**: [https://github.com/microsoft/BitNet/tree/paper](https://github.com/microsoft/BitNet/tree/paper)  
 **Area**: LLM/NLP  
-**Keywords**: ternary quantization, edge inference, mixed-precision matrix multiplication, lookup tables, BitNet
+**Keywords**: ternary quantization, edge inference, mixed-precision matrix multiplication, lookup tables, BitNet  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/](https://en.papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/)  
 
 ## TL;DR
 This paper proposes the Bitnet.cpp inference system, which achieves efficient and lossless inference of ternary LLMs (such as BitNet b1.58) on edge devices through two innovative mixed-precision matrix multiplication (mpGEMM) kernels: the element-level lookup table (TL) and the Int2+Scale-based (I2_S) kernels, speeding up inference by up to 6.25x compared to full-precision baselines and up to 2.32x compared to low-bit baselines.

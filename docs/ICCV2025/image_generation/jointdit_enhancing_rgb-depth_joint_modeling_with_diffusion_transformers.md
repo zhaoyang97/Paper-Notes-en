@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: b21bba4f344c5ed3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # JointDiT: Enhancing RGB-Depth Joint Modeling with Diffusion Transformers
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: b21bba4f344c5ed3
 - **Code**: [Project Page](https://byungki-k.github.io/JointDiT/)
 - **Area**: 3D Vision
 - **Keywords**: Diffusion Transformer, RGB-Depth Joint Generation, Depth Estimation, Joint Distribution Modeling, Flow Matching
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/](https://en.papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/)
 
 ## TL;DR
 JointDiT builds an RGB-Depth joint distribution model upon the Flux diffusion Transformer. Through adaptive scheduling weights and an unbalanced timestep sampling strategy, a single model can flexibly perform three tasks—joint generation, depth estimation, and depth-conditioned image generation—by controlling the timestep of each modality.

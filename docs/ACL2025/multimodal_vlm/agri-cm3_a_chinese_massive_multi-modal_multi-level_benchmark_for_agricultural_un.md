@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8585fae7c61f4fd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/agri-cm3_a_chinese_massive_multi-modal_multi-level_benchmark_for_agricultural_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/agri-cm3_a_chinese_massive_multi-modal_multi-level_benchmark_for_agricultural_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGRI-CM3: A Chinese Massive Multi-Modal Multi-Level Benchmark for Agricultural Understanding
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Multimodal VLM / Agricultural AI  
-**Keywords**: Agricultural Multimodal Benchmark, Chinese Agricultural Understanding, Multi-level Evaluation, Vision-Language Models, Domain-specific Evaluation
+**Keywords**: Agricultural Multimodal Benchmark, Chinese Agricultural Understanding, Multi-level Evaluation, Vision-Language Models, Domain-specific Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/agri-cm3_a_chinese_massive_multi-modal_multi-level_benchmark_for_agricultural_un/](https://en.papernotes.org/ACL2025/multimodal_vlm/agri-cm3_a_chinese_massive_multi-modal_multi-level_benchmark_for_agricultural_un/)  
 
 ## TL;DR
 This paper introduces AGRI-CM3, a large-scale Chinese multimodal and multi-level evaluation benchmark for the agricultural domain. It covers various agricultural subtasks, including crop identification, pest and disease diagnosis, and farming operation understanding, to systematically evaluate the capabilities of VLMs in the agricultural vertical domain.

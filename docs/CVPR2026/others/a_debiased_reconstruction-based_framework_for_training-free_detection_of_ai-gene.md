@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c19c5b2b021d2b7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Debiased Reconstruction-based Framework for Training-Free Detection of AI-Generated Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_A_Debiased_Reconstruction-based_Framework_for_Training_Free_Detection_of_AI-Generated_Images_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: AI-Generated Image Detection  
-**Keywords**: Training-free Detection, AIGI Forensics, Reconstruction Debiasing, Latent Diffusion, Data Augmentation
+**Keywords**: Training-free Detection, AIGI Forensics, Reconstruction Debiasing, Latent Diffusion, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/](https://en.papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/)  
 
 ## TL;DR
 To address the issue where "reconstruction-based training-free AI image detection" is biased by simple backgrounds or large latent norms, this paper proposes using augmentations like **rotation + low-pass filtering**—which "preserve bias factors but destroy forensic information"—to normalize reconstruction errors. By computing debiased scores at both the image and latent levels and fusing them into a unified RDD score, the method achieves training-free SOTA performance (average AUROC 0.981 / 0.940) across 18 sub-benchmarks including GenImage and LSUN-Bedroom.

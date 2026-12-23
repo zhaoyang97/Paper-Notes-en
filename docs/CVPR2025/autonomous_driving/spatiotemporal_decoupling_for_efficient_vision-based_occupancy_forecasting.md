@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 659e20cc9528fffa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/spatiotemporal_decoupling_for_efficient_vision-based_occupancy_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/spatiotemporal_decoupling_for_efficient_vision-based_occupancy_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatiotemporal Decoupling for Efficient Vision-Based Occupancy Forecasting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14169](https://arxiv.org/abs/2411.14169)  
 **Code**: None  
 **Area**: Autonomous Driving / Occupancy Forecasting  
-**Keywords**: Occupancy Forecasting, Spatiotemporal Decoupling, BEV Representation, Instance-Aware, Autonomous Driving
+**Keywords**: Occupancy Forecasting, Spatiotemporal Decoupling, BEV Representation, Instance-Aware, Autonomous Driving  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/spatiotemporal_decoupling_for_efficient_vision-based_occupancy_forecasting/](https://en.papernotes.org/CVPR2025/autonomous_driving/spatiotemporal_decoupling_for_efficient_vision-based_occupancy_forecasting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95aa6cd3a0309584
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/deris_decoupling_perception_and_cognition_for_enhanced_referring_image_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/deris_decoupling_perception_and_cognition_for_enhanced_referring_image_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeRIS: Decoupling Perception and Cognition for Enhanced Referring Image Segmentation through Loopback Synergy
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.01738](https://arxiv.org/abs/2507.01738)  
 **Code**: Available (link mentioned in paper)  
 **Area**: Image Segmentation
-**Keywords**: referring image segmentation, perception-cognition decoupling, loopback synergy, non-referent, GRES
+**Keywords**: referring image segmentation, perception-cognition decoupling, loopback synergy, non-referent, GRES  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/deris_decoupling_perception_and_cognition_for_enhanced_referring_image_segmentat/](https://en.papernotes.org/ICCV2025/segmentation/deris_decoupling_perception_and_cognition_for_enhanced_referring_image_segmentat/)  
 
 ## TL;DR
 This paper proposes DeRIS, a framework that decouples referring image segmentation into two branches — perception and cognition — and introduces a Loopback Synergy mechanism to iteratively enhance cross-branch interaction. A non-referent sample conversion augmentation strategy is also introduced. DeRIS achieves state-of-the-art performance on RefCOCO/+/g and gRefCOCO benchmarks.

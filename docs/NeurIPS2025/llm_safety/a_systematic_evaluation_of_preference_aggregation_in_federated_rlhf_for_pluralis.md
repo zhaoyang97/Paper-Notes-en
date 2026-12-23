@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3594a35cc520c0ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/a_systematic_evaluation_of_preference_aggregation_in_federated_rlhf_for_pluralis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/a_systematic_evaluation_of_preference_aggregation_in_federated_rlhf_for_pluralis/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Systematic Evaluation of Preference Aggregation in Federated RLHF for Pluralistic Alignment of LLMs
 
 **Conference**: NEURIPS2025
 **arXiv**: [2512.08786](https://arxiv.org/abs/2512.08786)  
 **Code**: To be confirmed  
 **Area**: LLM Alignment
-**Keywords**: federated learning, RLHF, Pluralistic Alignment, Preference Aggregation, Fairness
+**Keywords**: federated learning, RLHF, Pluralistic Alignment, Preference Aggregation, Fairness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/a_systematic_evaluation_of_preference_aggregation_in_federated_rlhf_for_pluralis/](https://en.papernotes.org/NeurIPS2025/llm_safety/a_systematic_evaluation_of_preference_aggregation_in_federated_rlhf_for_pluralis/)  
 
 ## TL;DR
 

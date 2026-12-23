@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44df3eac252b39ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/graph_learning/adaptive_learned_image_compression_with_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/graph_learning/adaptive_learned_image_compression_with_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Learned Image Compression with Graph Neural Networks
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25316](https://arxiv.org/abs/2603.25316)  
 **Code**: [https://github.com/UnoC-727/GLIC](https://github.com/UnoC-727/GLIC)  
 **Area**: Graph Learning / Learned Image Compression  
-**Keywords**: Image Compression, GNN, Dual-scale Sampling, RMS Gradient, Content-adaptive Connection
+**Keywords**: Image Compression, GNN, Dual-scale Sampling, RMS Gradient, Content-adaptive Connection  
+**Web**: [https://en.papernotes.org/CVPR2026/graph_learning/adaptive_learned_image_compression_with_graph_neural_networks/](https://en.papernotes.org/CVPR2026/graph_learning/adaptive_learned_image_compression_with_graph_neural_networks/)  
 
 ## TL;DR
 

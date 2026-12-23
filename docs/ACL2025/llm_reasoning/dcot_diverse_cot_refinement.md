@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 55945a8510700c3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/dcot_diverse_cot_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/dcot_diverse_cot_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Tuning on Diverse Reasoning Chains Drives Within-Inference CoT Refinement in LLMs
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 55945a8510700c3f
 **Code**: [https://github.com/UKPLab/acl2025-diverse-cot](https://github.com/UKPLab/acl2025-diverse-cot)  
 **Area**: LLM Reasoning  
 **Keywords**: Chain-of-Thought, Diverse Reasoning Chains, Test-time Self-Correction, Instruction Fine-tuning, Reasoning Enhancement  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/dcot_diverse_cot_refinement/](https://en.papernotes.org/ACL2025/llm_reasoning/dcot_diverse_cot_refinement/)  
 
 ## TL;DR
 Proposes the Diverse Chain of Thought (DCoT) training method, which enables "within-inference refinement" by generating multiple sequential reasoning chains in a single inference session. It consistently outperforms standard CoT baselines across models ranging from 1.3B to 70B, with particularly significant improvements in large output space tasks (numerical/extractive).

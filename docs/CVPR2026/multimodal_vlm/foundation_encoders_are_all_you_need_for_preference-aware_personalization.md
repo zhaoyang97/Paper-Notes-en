@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e92786183a45f7ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Encoders Are All You Need for Preference-Aware Personalization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e92786183a45f7ad
 **Code**: https://github.com/Burf/FAN  
 **Area**: Multimodal VLM / Personalized Image Generation  
 **Keywords**: Preference-aware personalization, foundation encoders, personalized attention, condition-level personalization, tuning-free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/](https://en.papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/)  
 
 ## TL;DR
 FAN does not add any additional structures or fine-tuning to text-to-image models. Instead, it "repurposes" the self-attention within pre-trained text encoders into personalized attention and pairs it with a target-query-oriented profiling strategy. This enables personalized synthesis across various base models like SD V1/XL/V3 and FLUX that aligns with user preferences without sacrificing target semantics.

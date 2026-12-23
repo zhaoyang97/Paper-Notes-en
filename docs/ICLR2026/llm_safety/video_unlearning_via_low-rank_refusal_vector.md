@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8d1e5f3d663123e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Unlearning via Low-Rank Refusal Vector
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 8d1e5f3d663123e5
 **Paper**: [Project Page](https://www.pinlab.org/video-unlearning)  
 **Code**: See project page (Repository not yet explicitly provided)  
 **Area**: Safety  
-**Keywords**: Video Unlearning, Refusal Vector, Contrastive Low-Rank Decomposition, Closed-form Weight Update, Safe Generation
+**Keywords**: Video Unlearning, Refusal Vector, Contrastive Low-Rank Decomposition, Closed-form Weight Update, Safe Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/](https://en.papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/)  
 
 ## TL;DR
 This work proposes the first training-free, closed-form weight update framework for concept erasure in video diffusion models. By using only 5 pairs of safe/unsafe prompts to estimate a "refusal vector" and applying contrastive low-rank decomposition to decouple target concepts from unrelated semantics, the authors analytically incorporate corrections into model weights. This approach reduces unsafe generation rates in OPEN-SORA and ZEROSCOPET2V by an average of 36.3% and 58.2%, respectively, without compromising video quality or adding inference overhead.

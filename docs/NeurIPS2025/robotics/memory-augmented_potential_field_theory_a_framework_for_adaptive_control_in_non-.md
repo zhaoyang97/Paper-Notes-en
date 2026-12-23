@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20acf0e3c91cc94a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Augmented Potential Field Theory: A Framework for Adaptive Control in Non-Convex Domains
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19672](https://arxiv.org/abs/2509.19672)  
 **Code**: [GitHub](https://anonymous.4open.science/r/MA_MPPI-6555)  
 **Area**: Control Theory / Robot Control / Optimization
-**Keywords**: potential field, memory augmentation, MPPI, non-convex optimization, stochastic optimal control
+**Keywords**: potential field, memory augmentation, MPPI, non-convex optimization, stochastic optimal control  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/](https://en.papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/)  
 
 ## TL;DR
 This paper proposes Memory-Augmented Potential Field Theory (MAPFT), which maintains a dynamic memory module within stochastic optimal control to detect and encode topological features of the state space (local minima, low-gradient regions, etc.), and adaptively reshapes the value function landscape to enable control in non-convex environments. On tasks such as Humanoid-v4, the method achieves a 27% improvement in cumulative reward over the best RL baseline (SAC), and raises the local optima escape rate from ~30% to ~72%.

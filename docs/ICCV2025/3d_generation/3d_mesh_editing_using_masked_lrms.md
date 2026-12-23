@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e727517c3004e16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Mesh Editing using Masked LRMs
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.08641](https://arxiv.org/abs/2412.08641)  
 **Code**: [https://chocolatebiscuit.github.io/MaskedLRM/](https://chocolatebiscuit.github.io/MaskedLRM/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: LRM, Masked Reconstruction, 3D Editing, Conditional Inpainting, Multi-view Consistency
+**Keywords**: LRM, Masked Reconstruction, 3D Editing, Conditional Inpainting, Multi-view Consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/](https://en.papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/)  
 
 ## TL;DR
 This paper proposes MaskedLRM, which reformulates 3D shape editing as a conditional reconstruction problem. During training, randomly generated 3D occluders mask multi-view inputs, and a single clean conditioning view guides completion of the occluded regions. At inference, the user defines an edit region and provides a single edited image; the model produces an edited 3D mesh in a **single forward pass in under 3 seconds** — 2–10× faster than optimization-based methods — while supporting topological changes (e.g., adding holes or handles) and achieving reconstruction quality on par with state-of-the-art methods.

@@ -14,6 +14,9 @@ content_hash: 12095c3863888014
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # GSLM2: Multi-Stream Speech Representation Learning and Generative Spoken Language Modeling
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=y7pGlnqLdE](https://openreview.net/forum?id=y7pGlnqLdE)  
 **Code**: [https://github.com/facebookresearch/gslm2](https://github.com/facebookresearch/gslm2)  
 **Area**: Audio & Speech  
-**Keywords**: Spoken Language Modeling, Multi-Stream Speech Representation, Self-Supervised Learning, Differentiable Tokenization, Discrete Speech Units
+**Keywords**: Spoken Language Modeling, Multi-Stream Speech Representation, Self-Supervised Learning, Differentiable Tokenization, Discrete Speech Units  
+**Web**: [https://en.papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/](https://en.papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/)  
 
 ## TL;DR
 This paper introduces GSLM2, a textless spoken language modeling framework that induces stable discrete speech units across multiple encoder layers via SpidR 2.0's shared differentiable heads and entropy regularization, then jointly models those complementary streams with a multi-stream SLM using transition-level self-distillation and a depth-Transformer generative head, shrinking the data-efficiency gap to text LMs by about two orders of magnitude up to 6M hours and 6.5B parameters.

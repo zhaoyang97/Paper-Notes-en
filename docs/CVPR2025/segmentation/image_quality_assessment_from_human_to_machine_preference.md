@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a17d7e2a62858e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/image_quality_assessment_from_human_to_machine_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/image_quality_assessment_from_human_to_machine_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Quality Assessment: From Human to Machine Preference
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10078](https://arxiv.org/abs/2503.10078)  
 **Code**: [https://github.com/lcysyzxdxc/MPD](https://github.com/lcysyzxdxc/MPD)  
 **Area**: Image Segmentation  
-**Keywords**: Image Quality Assessment, Machine Preference, Multimodal Large Language Models, Downstream Tasks, Database Construction
+**Keywords**: Image Quality Assessment, Machine Preference, Multimodal Large Language Models, Downstream Tasks, Database Construction  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/image_quality_assessment_from_human_to_machine_preference/](https://en.papernotes.org/CVPR2025/segmentation/image_quality_assessment_from_human_to_machine_preference/)  
 
 ## TL;DR
 

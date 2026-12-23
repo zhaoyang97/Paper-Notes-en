@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Teacher Can’t Help You Here: Combating Supervision Fidelity Decay in On-Policy Distillation
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=FKhBVYNfpr](https://openreview.net/forum?id=FKhBVYNfpr)  
 **Code**: [https://github.com/zui-jiang/LGR](https://github.com/zui-jiang/LGR)  
 **Area**: Model Compression  
-**Keywords**: On-Policy Distillation, Knowledge Distillation, Supervision Fidelity Decay, Lookahead Group Reward, Tree Attention
+**Keywords**: On-Policy Distillation, Knowledge Distillation, Supervision Fidelity Decay, Lookahead Group Reward, Tree Attention  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/](https://en.papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/)  
 
 ## TL;DR
 To tackle Supervision Fidelity Decay (SFD)—where teacher corrective signals collapse on long student rollouts—this paper introduces Lookahead Group Reward (LGR) and entropy-triggered tree attention to actively maintain supervision quality in on-policy distillation.

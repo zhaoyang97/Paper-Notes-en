@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 6fe00cddc06f3d60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiplicative Diffusion Models: Beyond Gaussian Latents
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 6fe00cddc06f3d60
 **Code**: To be confirmed  
 **Area**: Generative Models / Diffusion Models  
 **Keywords**: Multiplicative noise, diffusion models, non-Gaussian latent space, heavy-tailed distribution, extreme events, sliced score matching, physics-inspired  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/](https://en.papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/)  
 
 ## TL;DR
 This paper proposes Multiplicative Score-based Generative Models (MSGM), which replace the classical additive Gaussian noise in diffusion models with **skew-symmetric multiplicative noise**. This ensures the forward process converges to a non-Gaussian latent distribution that naturally aligns with the data while keeping the data norm distribution invariant, enabling more accurate generation of rare extreme events in heavy-tailed and anisotropic data.

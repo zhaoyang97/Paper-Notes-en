@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e111b834f5c8ea40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # M3SR: Multi-Scale Multi-Perceptual Mamba for Efficient Spectral Reconstruction
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.08293](https://arxiv.org/abs/2601.08293)  
 **Code**: [https://github.com/zhangyuzecn/M3SR](https://github.com/zhangyuzecn/M3SR)  
 **Area**: Remote Sensing / Hyperspectral Image Reconstruction
-**Keywords**: Spectral Reconstruction, Mamba, State Space Model, Multi-Scale, Hyperspectral Imaging
+**Keywords**: Spectral Reconstruction, Mamba, State Space Model, Multi-Scale, Hyperspectral Imaging  
+**Web**: [https://en.papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/](https://en.papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/)  
 
 ## TL;DR
 This paper proposes M3SR, a Mamba-based multi-scale multi-perceptual architecture that integrates spatial, frequency, and spectral branches in parallel within a U-Net multi-scale structure. With only 2.17M parameters and 100.9G FLOPs, M3SR surpasses existing state-of-the-art methods on four spectral reconstruction benchmarks.

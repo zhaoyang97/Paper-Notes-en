@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d408b0838aede025
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/) for clean math rendering, diagrams, and cross-venue search.
+
 # FVGen: Accelerating Novel-View Synthesis with Adversarial Video Diffusion Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.06392](https://arxiv.org/abs/2508.06392)  
 **Code**: [https://wbteng9526.github.io/fvgen/](https://wbteng9526.github.io/fvgen/)  
 **Area**: Video Generation
-**Keywords**: Novel-view synthesis, video diffusion distillation, adversarial training, softened reverse KL divergence, few-step sampling
+**Keywords**: Novel-view synthesis, video diffusion distillation, adversarial training, softened reverse KL divergence, few-step sampling  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/](https://en.papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/)  
 
 ## TL;DR
 

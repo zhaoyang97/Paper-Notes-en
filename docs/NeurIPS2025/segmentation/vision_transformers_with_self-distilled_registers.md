@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb4a32fe2df5a4d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/vision_transformers_with_self-distilled_registers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/vision_transformers_with_self-distilled_registers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision Transformers with Self-Distilled Registers
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.21501](https://arxiv.org/abs/2505.21501)  
 **Code**: [GitHub](https://github.com/yinjiechen/PH-Reg)  
 **Area**: Image Segmentation
-**Keywords**: Vision Transformer, Register Token, Self-Distillation, Feature Denoising, Open-Vocabulary Segmentation
+**Keywords**: Vision Transformer, Register Token, Self-Distillation, Feature Denoising, Open-Vocabulary Segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/vision_transformers_with_self-distilled_registers/](https://en.papernotes.org/NeurIPS2025/segmentation/vision_transformers_with_self-distilled_registers/)  
 
 ## TL;DR
 

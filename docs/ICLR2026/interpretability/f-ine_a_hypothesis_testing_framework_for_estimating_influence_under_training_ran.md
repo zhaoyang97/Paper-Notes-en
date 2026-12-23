@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c3cffeaa5f87a5d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/) for clean math rendering, diagrams, and cross-venue search.
+
 # f-INE: A Hypothesis Testing Framework for Estimating Influence under Training Randomness
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c3cffeaa5f87a5d8
 **Code**: TBD  
 **Area**: Interpretability / Data Attribution (Influence Estimation)  
 **Keywords**: Data Attribution, Influence Estimation, Hypothesis Testing, f-Differential Privacy, Training Randomness, LLM Data Poisoning Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/](https://en.papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/)  
 
 ## TL;DR
 The study redefines "how important a sample is" as "whether the change in loss after its removal is statistically significantly different from training randomness." By leveraging the hypothesis testing framework of f-differential privacy, the authors propose f-influence and the f-INE algorithm, which enables estimation via a single training run. This ensures that influence scores remain consistent across different random seeds and allows for reliable detection of poisoned samples in Llama-3.1-8B.

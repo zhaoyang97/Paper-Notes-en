@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a7c10f09feb5b38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Functional Correctness and Runtime Efficiency Gaps in LLM-Based Code Translation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.17683](https://arxiv.org/abs/2606.17683)  
 **Code**: TBD  
 **Area**: Code Intelligence / Code Translation / LLM  
-**Keywords**: Code Translation, Runtime Efficiency, Parallel ICL, LLM-as-a-judge, Hierarchical Guidance
+**Keywords**: Code Translation, Runtime Efficiency, Parallel ICL, LLM-as-a-judge, Hierarchical Guidance  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/](https://en.papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/)  
 
 ## TL;DR
 Addressing the neglected problem where "LLM-translated code is functionally correct but slower than human-written code," this work proposes the SwiftTrans framework. It generates multi-perspective candidates using parallel ICL and selects the optimal candidate in linear time via a difference-aware pairwise judge using bubble-scan. Combined with Hierarchical Guidance and Ordinal Guidance training strategies, a Qwen2.5-3B model surpasses GPT-5 in both functional correctness and runtime efficiency.

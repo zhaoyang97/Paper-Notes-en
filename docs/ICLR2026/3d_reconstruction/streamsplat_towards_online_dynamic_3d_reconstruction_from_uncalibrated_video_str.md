@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f3ec2d41e187d6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/streamsplat_towards_online_dynamic_3d_reconstruction_from_uncalibrated_video_str/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/streamsplat_towards_online_dynamic_3d_reconstruction_from_uncalibrated_video_str/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamSplat: Towards Online Dynamic 3D Reconstruction from Uncalibrated Video Streams
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.08862](https://arxiv.org/abs/2506.08862)  
 **Code**: [https://streamsplat3d.github.io/](https://streamsplat3d.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic 3D Reconstruction, 3D Gaussian Splatting, Online Reconstruction, Feed-forward Model, Video Streams
+**Keywords**: Dynamic 3D Reconstruction, 3D Gaussian Splatting, Online Reconstruction, Feed-forward Model, Video Streams  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/streamsplat_towards_online_dynamic_3d_reconstruction_from_uncalibrated_video_str/](https://en.papernotes.org/ICLR2026/3d_reconstruction/streamsplat_towards_online_dynamic_3d_reconstruction_from_uncalibrated_video_str/)  
 
 ## TL;DR
 

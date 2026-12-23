@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 190ededabf1be929
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/demystifying_spectral_feature_learning_for_instrumental_variable_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/demystifying_spectral_feature_learning_for_instrumental_variable_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying Spectral Feature Learning for Instrumental Variable Regression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10899](https://arxiv.org/abs/2506.10899)  
 **Code**: None  
 **Area**: Causal Inference
-**Keywords**: Instrumental Variables, Spectral Features, Two-Stage Least Squares, Contrastive Learning, Causal Effect Estimation
+**Keywords**: Instrumental Variables, Spectral Features, Two-Stage Least Squares, Contrastive Learning, Causal Effect Estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/demystifying_spectral_feature_learning_for_instrumental_variable_regression/](https://en.papernotes.org/NeurIPS2025/causal_inference/demystifying_spectral_feature_learning_for_instrumental_variable_regression/)  
 
 ## TL;DR
 

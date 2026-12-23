@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad68827c6a6474de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Primitive with Experts: Dynamic Feature Alignment for Compositional Zero-Shot Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hUtTGobe1r](https://openreview.net/forum?id=hUtTGobe1r)
 **Code**: TBD  
 **Area**: Multimodal VLM / Compositional Zero-Shot Learning  
-**Keywords**: Compositional Zero-Shot Learning, Mixture-of-Experts, CLIP, Primitive Decoupling, Cross-modal Alignment
+**Keywords**: Compositional Zero-Shot Learning, Mixture-of-Experts, CLIP, Primitive Decoupling, Cross-modal Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/](https://en.papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/)  
 
 ## TL;DR
 To address the "same primitive has different semantics in different compositions" pain point in Compositional Zero-Shot Learning (CZSL), this paper proposes EVA—using Mixture-of-Experts (MoE) adapters to decouple primitives into multiple semantic variants for learning, and then employing semantic variant alignment to select the variant that best matches the image for fine-grained cross-modal matching. SOTA results are achieved on three benchmarks in both closed-world and open-world settings.

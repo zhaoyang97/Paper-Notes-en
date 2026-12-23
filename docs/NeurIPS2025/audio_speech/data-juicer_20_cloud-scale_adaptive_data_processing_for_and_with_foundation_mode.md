@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cac0ffe846a445b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-Juicer 2.0: Cloud-Scale Adaptive Data Processing for and with Foundation Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.14755](https://arxiv.org/abs/2501.14755)  
 **Code**: [GitHub](https://github.com/modelscope/data-juicer)  
 **Area**: Audio & Speech
-**Keywords**: Data processing systems, multimodal data, distributed computing, data quality, foundation models
+**Keywords**: Data processing systems, multimodal data, distributed computing, data quality, foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/](https://en.papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/)  
 
 ## TL;DR
 Data-Juicer 2.0 is a cloud-scale multimodal data processing system for foundation models, featuring 150+ operators spanning text, image, video, and audio. It supports adaptive distributed execution (Ray/MaxCompute), efficiently processes TB-scale data on 10,000+ CPU cores, and has been widely adopted in products such as Alibaba Cloud PAI.

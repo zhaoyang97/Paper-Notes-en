@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a24284c69fa71c6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/counterfactual_identifiability_via_dynamic_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/counterfactual_identifiability_via_dynamic_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Identifiability via Dynamic Optimal Transport
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08294](https://arxiv.org/abs/2510.08294)  
 **Code**: To be confirmed  
 **Area**: Causal Inference / Generative Models / Optimal Transport
-**Keywords**: counterfactual identification, optimal transport, flow matching, structural causal model, monotone transport map
+**Keywords**: counterfactual identification, optimal transport, flow matching, structural causal model, monotone transport map  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/counterfactual_identifiability_via_dynamic_optimal_transport/](https://en.papernotes.org/NeurIPS2025/image_generation/counterfactual_identifiability_via_dynamic_optimal_transport/)  
 
 ## TL;DR
 This paper leverages dynamic optimal transport (dynamic OT) theory to resolve—for the first time—the counterfactual identifiability problem in high-dimensional multivariate Markovian SCMs. It proves that the OT flow mechanism yields a unique monotone order-preserving counterfactual transport map, and extends the results to non-Markovian settings (IV/BC/FC criteria).

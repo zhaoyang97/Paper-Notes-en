@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d9c70b288d6c2f58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Scale World Memory for LLM Agents towards Hard-Exploration Problems
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d9c70b288d6c2f58
 **Code**: [https://github.com/mnskim/glow](https://github.com/mnskim/glow)  
 **Area**: LLM Agent / Exploration & Decision Making  
 **Keywords**: Hard-exploration, LLM Agent, World Memory, Go-Explore, Advantage Learning, Jericho  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/](https://en.papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/)  
 
 ## TL;DR
 GLoW is proposed to equip LLM agents with a dual-scale textual world memory—combining a "global trajectory frontier" and "local multi-path advantage reflection." It achieves new SOTA among LLM-based methods on sparse-reward hard-exploration tasks in Jericho text games, approaching the performance of the strongest RL methods with $100\times–800\times$ fewer environmental interactions.

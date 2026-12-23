@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b854bad9bae4c5f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowCut: Rethinking Redundancy via Information Flow for Efficient Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19536](https://arxiv.org/abs/2505.19536)  
 **Code**: [https://github.com/TungChintao/FlowCut](https://github.com/TungChintao/FlowCut)  
 **Area**: Model Compression / Multimodal VLM
-**Keywords**: visual token pruning, information flow, VLM efficiency, attention analysis, training-free
+**Keywords**: visual token pruning, information flow, VLM efficiency, attention analysis, training-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/)  
 
 ## TL;DR
 Reexamining visual token redundancy in VLMs through the lens of Information Flow: the CLS token acts as an information relay, redundancy emerges progressively, and single-layer single-criterion scoring is unreliable. FlowCut—an information-flow-aware multi-criteria cumulative importance pruning framework—surpasses SOTA by 1.6% on LLaVA-1.5-7B at an 88.9% token reduction rate, and by 4.3% on LLaVA-NeXT-7B.
